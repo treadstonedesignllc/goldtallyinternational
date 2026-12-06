@@ -23,6 +23,7 @@ NAV = [("/gold-price/", "Live prices", "price"), ("/tools/", "Tools", "tools"), 
        ("/methodology/", "Methodology", "method"), ("/about/", "About", "about")]
 
 TOOLS = [
+    ("/gold-market-signal/", "Gold Market Signal", "AI reading of trend, rates, central banks and news, scored bearish to bullish.", "price"),
     ("/my-gold/", "My Gold Vault", "Add your gold in vori, tola or grams and see every piece and your total valued live.", "save"),
     ("/gold-price/", "Live Gold Price", "Spot per ounce, gram, kilo and tola in 36 currencies, by karat, with history.", "price"),
     ("/tools/gold-value-calculator/", "Gold Value Calculator", "Karat and weight in, melt value out, plus what buyers usually pay.", "value"),

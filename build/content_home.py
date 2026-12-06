@@ -2,6 +2,8 @@
 from registry import page, DOMAIN, BRAND, COMPANY, COMPANY_URL, tool_grid
 import art, ui
 from content_guides import G, card, newest
+from registry import TOOLS as _T
+_n_tools = {8: "Eight", 9: "Nine", 10: "Ten", 11: "Eleven", 12: "Twelve"}.get(len(_T), str(len(_T)))
 
 POP = [("/gold-price/aed/", "Gold rate in Dubai"), ("/gold-price/inr/", "Gold rate in India"), ("/gold-price/pkr/", "Gold rate in Pakistan"),
        ("/gold-price/usd/", "Gold price in USD"), ("/gold-price/gbp/", "Gold price in GBP"), ("/gold-price/sar/", "Saudi Arabia"),
@@ -60,7 +62,7 @@ body = f'''<style>
 </div></section>
 
 <section class="band band-cream2"><div class="wrap">
-<div class="sec-head"><div><h2>Eight tools for every gold question</h2><p>From the price of a gram to the bill at the counter. Every tool shows its formula with your numbers.</p></div><a class="btn btn-ink" href="/tools/">All tools</a></div>
+<div class="sec-head"><div><h2>{_n_tools} tools for every gold question</h2><p>From the price of a gram to the bill at the counter. Every tool shows its formula with your numbers.</p></div><a class="btn btn-ink" href="/tools/">All tools</a></div>
 {tool_grid(lambda x: x)}
 </div></section>
 

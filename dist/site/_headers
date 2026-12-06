@@ -15,6 +15,10 @@
 
 /assets/js/vault.*
   Cache-Control: public, max-age=31536000, immutable
+/assets/js/signal.*
+  Cache-Control: public, max-age=31536000, immutable
+/data/*
+  Cache-Control: public, max-age=300
 
 /assets/js/config.js
   Cache-Control: public, max-age=300

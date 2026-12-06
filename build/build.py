@@ -45,6 +45,7 @@ FONTS = "https://fonts.googleapis.com/css2?family=Fraunces:wght@700&family=Inter
 CSS_INLINE = ""
 JS_NAME = "gt.js"
 VAULT_NAME = "vault.js"
+SIGNAL_NAME = "signal.js"
 
 
 def head(p, link):
@@ -87,6 +88,7 @@ def header(p, link):
     kar = "".join(f'<a class="chip" href="{link(f"/gold-price/{k}k/")}">{k}K</a>' for k in (24, 22, 21, 18, 14, 10, 9))
     curs = "".join(f'<a class="chip" href="{link(f"/gold-price/{c.lower()}/")}">{c}</a>' for c in ("USD", "GBP", "EUR", "AED", "SAR", "QAR", "KWD", "INR", "PKR", "BDT", "CAD", "AUD"))
     navl = (f'<a class="nav-vault" href="{link("/my-gold/")}"{cur("vault")}><i></i><span data-i18n="nav_vault">My Gold</span></a>'
+            f'<a class="nav-signal" href="{link("/gold-market-signal/")}"{cur("signal")}><i></i><span data-i18n="nav_signal">Signal</span></a>'
             f'<div class="dd"><a href="{link("/gold-price/")}"{cur("price")} data-i18n="nav_prices">Live prices</a><div class="dd-panel dd-prices">'
             f'<div><div class="dd-h">By karat</div><div class="chipgrid">{kar}</div></div>'
             f'<div><div class="dd-h">By currency</div><div class="chipgrid">{curs}</div></div>'
@@ -148,7 +150,7 @@ def footer(link):
 def render(p):
     link = make_link(p["path"])
     body = p["body"](link) if callable(p["body"]) else p["body"]
-    body = body.replace("{VAULT_JS}", link("/assets/js/" + VAULT_NAME)).replace("{BOARD_ART}", art.board_art()).replace("{THANKS}", "/thank-you/").replace("{CRUMBS}", crumbs_html(p, link))
+    body = body.replace("{VAULT_JS}", link("/assets/js/" + VAULT_NAME)).replace("{SIGNAL_JS}", link("/assets/js/" + SIGNAL_NAME)).replace("{BOARD_ART}", art.board_art()).replace("{THANKS}", "/thank-you/").replace("{CRUMBS}", crumbs_html(p, link))
     body = re.sub(r"\{MORE:([a-z0-9-]+)\}", lambda m: more_links(m.group(1)), body)
     body = re.sub(r"\{KEEP:([a-z0-9-]+)\}", lambda m: keep_reading(m.group(1)), body)
     if MODE == "preview":
@@ -179,7 +181,7 @@ def out_path(path):
 
 
 def build():
-    import content_home, content_tools, content_prices, content_guides, content_pages, content_vault  # noqa: registers pages
+    import content_home, content_tools, content_prices, content_guides, content_pages, content_vault, content_signal  # noqa: registers pages
     if os.path.exists(OUT):
         shutil.rmtree(OUT)
     shutil.copytree(os.path.join(SRC, "static"), OUT)
@@ -201,6 +203,12 @@ def build():
     VAULT_NAME = "vault." + hashlib.sha1(vmini.encode()).hexdigest()[:10] + ".js"
     open(os.path.join(js, VAULT_NAME), "w").write(vmini)
     os.remove(os.path.join(js, "vault.js"))
+    global SIGNAL_NAME
+    ssrc = open(os.path.join(js, "signal.js")).read()
+    smini = subprocess.run([ESB, "--minify", "--target=es2017", "--loader=js"], input=ssrc, capture_output=True, text=True, check=True).stdout if ESB else ssrc
+    SIGNAL_NAME = "signal." + hashlib.sha1(smini.encode()).hexdigest()[:10] + ".js"
+    open(os.path.join(js, SIGNAL_NAME), "w").write(smini)
+    os.remove(os.path.join(js, "signal.js"))
     cfg = open(os.path.join(js, "config.js")).read()
     css_src = open(os.path.join(OUT, "assets", "css", "site.css")).read()
     CSS_INLINE = subprocess.run([ESB, "--minify", "--loader=css"], input=css_src, capture_output=True, text=True, check=True).stdout.strip() if ESB else css_src
