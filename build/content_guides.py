@@ -14,6 +14,22 @@ def live(cur, label=None):
             f'<span class="mk-h"><b>{cur}</b><small>{label or "Live price"}</small></span><span class="mk-v">…<small>24K per gram</small></span><span class="mk-s">22K …</span></a></div>')
 
 
+def featured(city):
+    """Labelled sponsored jewellers for a city, from src/static/data/partners.json. Renders nothing when empty."""
+    import json as _j, os as _o
+    try:
+        P = _j.load(open(_o.path.join(_o.path.dirname(__file__), "..", "src", "static", "data", "partners.json"), encoding="utf-8")).get("cities", {})
+    except Exception:
+        return ""
+    rows = P.get(city) or []
+    if not rows:
+        return ('<p class="sm">Are you a jeweller in this city? <a href="/partners/">Be listed here</a>.</p>')
+    from html import escape as _e
+    items = "".join(f'<li><b>{_e(x["name"])}</b>{(" · " + _e(x["area"])) if x.get("area") else ""}{(" · " + _e(x["phone"])) if x.get("phone") else ""}'
+                    f'{(f' · <a href="{_e(x["url"])}" rel="sponsored noopener" target="_blank">Website</a>') if x.get("url") else ""}</li>' for x in rows)
+    return f'<aside class="sponsored"><p class="sp-l">Sponsored</p><h3>Featured jewellers</h3><ul>{items}</ul><p class="sm">Paid listings. We do not check or rate these businesses. <a href="/partners/">List your shop</a>.</p></aside>'
+
+
 def tbl(head, rows, cap=""):
     h = "".join(f'<th scope="col">{x}</th>' for x in head)
     r = "".join("<tr>" + f'<th scope="row">{row[0]}</th>' + "".join(f"<td>{c}</td>" for c in row[1:]) + "</tr>" for row in rows)

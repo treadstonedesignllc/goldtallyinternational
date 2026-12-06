@@ -13,6 +13,7 @@
 - [Karat and Purity](https://www.goldtallyinternational.com/tools/karat-purity-converter/): Karat to percentage to hallmark to value, in both directions.
 - [Dubai vs Home](https://www.goldtallyinternational.com/tools/dubai-vs-home-gold-price/): Dubai against your country, spot figures kept apart from retail.
 - [Gold Savings Planner](https://www.goldtallyinternational.com/tools/gold-savings-planner/): The monthly saving to own a set amount of gold by a date.
+- [Free Gold Price Widget](https://www.goldtallyinternational.com/tools/gold-price-widget/): Live gold prices by karat for your own website, in any currency and unit.
 
 ## Live gold prices
 - [Gold price today in US dollars (USD)](https://www.goldtallyinternational.com/gold-price/usd/): Gold price today in USD: live 24K, 22K, 21K and 18K gold price per ounce and gram in US dollars, with a price history chart and the source of every figure.
@@ -73,12 +74,6 @@
 - [How to invest in gold: the main ways compared](https://www.goldtallyinternational.com/guides/how-to-invest-in-gold/): The main ways to own gold: bars and coins, vaulted gold, gold ETFs, funds, mining shares and futures. What each one costs, what you actually own and the risks.
 
 ## Articles
-- [Gold facts and figures: units, karats, weights and formulas](https://www.goldtallyinternational.com/guides/gold-facts-and-figures/): Every key gold number in one place: troy ounce, tola, vori and tael in grams, karat purity and hallmarks, coin weights, bar standards, zakat nisab and the price formulas.
-- [How to check a BIS hallmark and HUID on gold jewellery](https://www.goldtallyinternational.com/guides/check-bis-hallmark-huid/): What the three marks on Indian hallmarked gold mean, how to read the purity grade, and how to verify a six digit HUID in the BIS Care app in under a minute.
-- [Gold making charges explained: how to compare quotes](https://www.goldtallyinternational.com/guides/gold-making-charges-explained/): What gold making charges are, the four ways jewellers quote them, how wastage works, how tax is added, and how to turn any quote into a number you can compare.
-- [21K gold explained: purity, price and where it is sold](https://www.goldtallyinternational.com/guides/21k-gold-explained/): 21K gold is 87.5% pure and hallmarked 875. See why it is the main jewellery karat in Saudi Arabia, Egypt and the Gulf, and how to work out its value.
-- [What is 916 gold? The 22K hallmark explained](https://www.goldtallyinternational.com/guides/what-is-916-gold/): 916 gold is 22 karat gold, 91.6% pure. See where the number comes from, how it is stamped in India and the Gulf, and what 916 gold is worth per gram.
-- [How to buy gold in Dubai: rates, making charges and VAT](https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-dubai/): How Dubai gold is priced, what the daily rate board means, how making charges and 5% VAT are added, and how visitors claim the VAT back at departure.
 - [Gold plated vs gold filled vs vermeil](https://www.goldtallyinternational.com/guides/gold-plated-vs-gold-filled-vs-vermeil/): What gold plated, gold filled and vermeil jewellery contain, how long each lasts, and what each is worth when sold.
 - [How to tell if gold is real](https://www.goldtallyinternational.com/guides/how-to-tell-if-gold-is-real/): Simple checks you can do at home, what each one can and cannot prove, and when to ask for a professional test.
 - [18K vs 14K gold: price, durability and colour](https://www.goldtallyinternational.com/guides/18k-vs-14k-gold/): 18K gold has more gold and a richer colour; 14K is harder and cheaper. A clear comparison for rings, chains and everyday jewellery.
@@ -92,6 +87,12 @@
 - [Gold hallmarks: what 375, 585, 750, 916 and 999 mean](https://www.goldtallyinternational.com/guides/gold-hallmarks-explained/): Read the numbers and symbols stamped on gold, from karat marks to national hallmarks, and spot the marks that mean plated, not solid.
 - [22K vs 24K gold: which should you buy?](https://www.goldtallyinternational.com/guides/22k-vs-24k-gold/): How 22K and 24K gold differ in purity, strength, colour, price and resale, and which one suits jewellery, gifts and saving.
 - [How much is a 14K gold chain worth?](https://www.goldtallyinternational.com/guides/how-much-is-a-14k-gold-chain-worth/): Work out the melt value of a 14K chain from its weight, see why buyers offer less, and learn what lowers or raises the price you get.
+- [Gold facts and figures: units, karats, weights and formulas](https://www.goldtallyinternational.com/guides/gold-facts-and-figures/): Every key gold number in one place: troy ounce, tola, vori and tael in grams, karat purity and hallmarks, coin weights, bar standards, zakat nisab and the price formulas.
+- [How to check a BIS hallmark and HUID on gold jewellery](https://www.goldtallyinternational.com/guides/check-bis-hallmark-huid/): What the three marks on Indian hallmarked gold mean, how to read the purity grade, and how to verify a six digit HUID in the BIS Care app in under a minute.
+- [Gold making charges explained: how to compare quotes](https://www.goldtallyinternational.com/guides/gold-making-charges-explained/): What gold making charges are, the four ways jewellers quote them, how wastage works, how tax is added, and how to turn any quote into a number you can compare.
+- [21K gold explained: purity, price and where it is sold](https://www.goldtallyinternational.com/guides/21k-gold-explained/): 21K gold is 87.5% pure and hallmarked 875. See why it is the main jewellery karat in Saudi Arabia, Egypt and the Gulf, and how to work out its value.
+- [What is 916 gold? The 22K hallmark explained](https://www.goldtallyinternational.com/guides/what-is-916-gold/): 916 gold is 22 karat gold, 91.6% pure. See where the number comes from, how it is stamped in India and the Gulf, and what 916 gold is worth per gram.
+- [How to buy gold in Dubai: rates, making charges and VAT](https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-dubai/): How Dubai gold is priced, what the daily rate board means, how making charges and 5% VAT are added, and how visitors claim the VAT back at departure.
 
 ## Trust and methodology
 - [Methodology and data sources](https://www.goldtallyinternational.com/methodology/): How Gold Tally International gets its gold and currency prices, the formulas and constants every tool uses, rounding rules and known limits.

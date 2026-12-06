@@ -33,6 +33,7 @@ TOOLS = [
     ("/tools/karat-purity-converter/", "Karat and Purity", "Karat to percentage to hallmark to value, in both directions.", "karat"),
     ("/tools/dubai-vs-home-gold-price/", "Dubai vs Home", "Dubai against your country, spot figures kept apart from retail.", "compare"),
     ("/tools/gold-savings-planner/", "Gold Savings Planner", "The monthly saving to own a set amount of gold by a date.", "save"),
+    ("/tools/gold-price-widget/", "Free Gold Price Widget", "Live gold prices by karat for your own website, in any currency and unit.", "price"),
 ]
 
 

@@ -133,7 +133,7 @@ def footer(link):
     prices = [("/gold-price/usd/", "Gold price in USD"), ("/gold-price/gbp/", "Gold price in GBP"), ("/gold-price/eur/", "Gold price in EUR"),
               ("/gold-price/aed/", "Gold rate in Dubai (AED)"), ("/gold-price/sar/", "Gold price in Saudi Arabia"), ("/gold-price/inr/", "Gold rate in India"),
               ("/gold-price/pkr/", "Gold rate in Pakistan"), ("/gold-price/22k/", "22K gold price"), ("/gold-price/18k/", "18K gold price"), ("/gold-price/", "All 36 currencies")]
-    co = [("/guides/", "Guides"), ("/gold-market-report/", "Daily market reports"), ("/guides/gold-facts-and-figures/", "Gold facts and figures"), ("/about/", "About Gold Tally International"), ("/methodology/", "Methodology and sources"), ("/editorial-policy/", "Editorial policy"),
+    co = [("/guides/", "Guides"), ("/gold-market-report/", "Daily market reports"), ("/guides/gold-facts-and-figures/", "Gold facts and figures"), ("/about/", "About Gold Tally International"), ("/methodology/", "Methodology and sources"), ("/editorial-policy/", "Editorial policy"), ("/partners/", "Partner with us"), ("/tools/gold-price-widget/", "Free gold price widget"),
           ("/disclosures/", "Disclosures"), ("/contact/", "Contact"), ("/privacy/", "Privacy"), ("/terms/", "Terms of use")]
     return f'''</main>
 <footer class="ftr"><div class="wrap"><div class="ftr-grid">
@@ -182,7 +182,7 @@ def out_path(path):
 
 
 def build():
-    import content_home, content_tools, content_prices, content_guides, content_pages, content_vault, content_signal, content_reports  # noqa: registers pages
+    import content_home, content_tools, content_prices, content_guides, content_pages, content_vault, content_signal, content_reports, content_partners  # noqa: registers pages
     if os.path.exists(OUT):
         shutil.rmtree(OUT)
     shutil.copytree(os.path.join(SRC, "static"), OUT)
