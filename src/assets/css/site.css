@@ -912,3 +912,4 @@ main>section:not(:first-of-type),.ftr{content-visibility:auto;contain-intrinsic-
 .h2-tools b{display:block;font:700 17px/1.3 var(--serif)}.h2-tools b::after{content:" →";color:var(--gold-d)}.h2-tools span{display:block;font-size:13.5px;color:var(--muted);margin-top:4px;line-height:1.45}
 @media (max-width:1000px){.h2-grid,.h2-split{grid-template-columns:minmax(0,1fr)}.h2-tools{grid-template-columns:repeat(2,minmax(0,1fr))}.hs-float{left:0}}
 @media (max-width:560px){.h2-tools{grid-template-columns:minmax(0,1fr)}.hs-forces{grid-template-columns:minmax(0,1fr)}.h2-card{grid-template-columns:auto minmax(0,1fr) auto}.h2-n{display:none}.hs-float{position:relative;margin-top:-30px;align-self:center}.h2-visual{flex-direction:column;align-items:center}}
+.markets-one{grid-template-columns:minmax(0,420px)!important;margin:18px 0}

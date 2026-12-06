@@ -1,0 +1,124 @@
+# Gold Tally International
+
+> Gold Tally International (goldtallyinternational.com) is a free gold information site for a worldwide audience, owned by Treadstone Design LLC, Dubai. Its two flagship tools are My Gold Vault, which values a person's gold piece by piece in local units such as vori, tola and grams and in 15 languages, and the Gold Market Signal, which scores gold market conditions from strong bearish to strong bullish with a live technical reading and a market brief updated four times a day. It also publishes live gold prices in 36 currencies and by karat, calculators for gold value, jewellery bills, zakat, units and purity, and new sourced guides every day. Every figure shows its source and time. The site never predicts prices and never tells anyone to buy or sell.
+
+## Flagship tools and calculators
+- [My Gold Vault](https://www.goldtallyinternational.com/my-gold/): Add your gold in vori, tola or grams and see every piece and your total valued live.
+- [Gold Market Signal](https://www.goldtallyinternational.com/gold-market-signal/): Live reading of trend, rates, central banks and news, scored bearish to bullish.
+- [Live Gold Price](https://www.goldtallyinternational.com/gold-price/): Spot per ounce, gram, kilo and tola in 36 currencies, by karat, with history.
+- [Gold Value Calculator](https://www.goldtallyinternational.com/tools/gold-value-calculator/): Karat and weight in, melt value out, plus what buyers usually pay.
+- [Unit Converter](https://www.goldtallyinternational.com/tools/gold-unit-converter/): Grams, troy ounces, tola, pennyweight, kilos and tael.
+- [Jewellery Price Calculator](https://www.goldtallyinternational.com/tools/jewellery-price-calculator/): Gold value, making charge and tax: the real bill.
+- [Zakat on Gold](https://www.goldtallyinternational.com/tools/zakat-on-gold-calculator/): Gold or silver nisab, 2.5% due, every step of the working shown.
+- [Karat and Purity](https://www.goldtallyinternational.com/tools/karat-purity-converter/): Karat to percentage to hallmark to value, in both directions.
+- [Dubai vs Home](https://www.goldtallyinternational.com/tools/dubai-vs-home-gold-price/): Dubai against your country, spot figures kept apart from retail.
+- [Gold Savings Planner](https://www.goldtallyinternational.com/tools/gold-savings-planner/): The monthly saving to own a set amount of gold by a date.
+
+## Live gold prices
+- [Gold price today in US dollars (USD)](https://www.goldtallyinternational.com/gold-price/usd/): Gold price today in USD: live 24K, 22K, 21K and 18K gold price per ounce and gram in US dollars, with a price history chart and the source of every figure.
+- [Gold price today in British pounds (GBP)](https://www.goldtallyinternational.com/gold-price/gbp/): Gold price today in GBP: live 24K, 22K and 18K gold price per gram and ounce in GBP, with a history chart and the source shown.
+- [Gold price today in euros (EUR)](https://www.goldtallyinternational.com/gold-price/eur/): Gold price today in EUR: live 24K, 22K, 21K and 18K gold price per gram and ounce in euros, with a price history chart and the source of every figure.
+- [Gold rate in Dubai today (AED)](https://www.goldtallyinternational.com/gold-price/aed/): Gold rate in Dubai today: live 24K, 22K, 21K and 18K gold price per gram and tola in UAE dirhams, with a price history chart and the source of every figure.
+- [Gold price in Saudi Arabia today (SAR)](https://www.goldtallyinternational.com/gold-price/sar/): Gold price in Saudi Arabia today: live 24K, 22K, 21K and 18K gold price per gram in Saudi riyals, with a price history chart and the source of every figure.
+- [Gold price in Qatar today (QAR)](https://www.goldtallyinternational.com/gold-price/qar/): Gold price in Qatar today: live 24K, 22K and 18K gold price per gram and ounce in QAR, with a history chart and the source shown.
+- [Gold price in Kuwait today (KWD)](https://www.goldtallyinternational.com/gold-price/kwd/): Gold price in Kuwait today: live 24K, 22K and 18K gold price per gram and ounce in KWD, with a history chart and the source shown.
+- [Gold rate in India today (INR)](https://www.goldtallyinternational.com/gold-price/inr/): Gold rate in India today: live 24K, 22K and 18K gold price per gram and 10 grams in INR, with a history chart and the source shown.
+- [Gold rate in Pakistan today (PKR)](https://www.goldtallyinternational.com/gold-price/pkr/): Gold rate in Pakistan today: live 24K, 22K and 18K gold price per tola and 10 grams in PKR, with a history chart and the source shown.
+- [Gold price in Bangladesh today (BDT)](https://www.goldtallyinternational.com/gold-price/bdt/): Gold price in Bangladesh today: live 24K, 22K and 18K gold price per gram and vori in BDT, with a history chart and the source shown.
+- [Gold price today in Canadian dollars (CAD)](https://www.goldtallyinternational.com/gold-price/cad/): Gold price today in CAD: live 24K, 22K and 18K gold price per gram and ounce in CAD, with a history chart and the source shown.
+- [Gold price today in Australian dollars (AUD)](https://www.goldtallyinternational.com/gold-price/aud/): Gold price today in AUD: live 24K, 22K and 18K gold price per gram and ounce in AUD, with a history chart and the source shown.
+- [Gold price today in Singapore dollars (SGD)](https://www.goldtallyinternational.com/gold-price/sgd/): Gold price today in SGD: live 24K, 22K and 18K gold price per gram and ounce in SGD, with a history chart and the source shown.
+- [Gold price today in Malaysian ringgit (MYR)](https://www.goldtallyinternational.com/gold-price/myr/): Gold price today in MYR: live 24K, 22K and 18K gold price per gram and ounce in MYR, with a history chart and the source shown.
+- [Gold price in Bahrain today (BHD)](https://www.goldtallyinternational.com/gold-price/bhd/): Gold price in Bahrain today: live 24K, 22K and 18K gold price per gram and ounce in BHD, with a history chart and the source shown.
+- [Gold price in Oman today (OMR)](https://www.goldtallyinternational.com/gold-price/omr/): Gold price in Oman today: live 24K, 22K, 21K and 18K gold price per gram and ounce in Omani rials, with a price history chart and the source of every figure.
+- [Gold price in Sri Lanka today (LKR)](https://www.goldtallyinternational.com/gold-price/lkr/): Gold price in Sri Lanka today: live 24K, 22K and 18K gold price per gram and sovereign (pawn) in LKR, with a history chart and the source shown.
+- [Gold price in Nepal today (NPR)](https://www.goldtallyinternational.com/gold-price/npr/): Gold price in Nepal today: live 24K, 22K and 18K gold price per tola and 10 grams in NPR, with a history chart and the source shown.
+- [Gold price today in New Zealand dollars (NZD)](https://www.goldtallyinternational.com/gold-price/nzd/): Gold price today in NZD: live 24K, 22K and 18K gold price per gram and ounce in NZD, with a history chart and the source shown.
+- [Gold price in Hong Kong today (HKD)](https://www.goldtallyinternational.com/gold-price/hkd/): Gold price in Hong Kong today: live 24K, 22K and 18K gold price per gram and tael in HKD, with a history chart and the source shown.
+- [Gold price in China today (CNY)](https://www.goldtallyinternational.com/gold-price/cny/): Gold price in China today: live 24K, 22K and 18K gold price per gram and ounce in CNY, with a history chart and the source shown.
+- [Gold price in Japan today (JPY)](https://www.goldtallyinternational.com/gold-price/jpy/): Gold price in Japan today: live 24K, 22K and 18K gold price per gram and ounce in JPY, with a history chart and the source shown.
+- [Gold price in Switzerland today (CHF)](https://www.goldtallyinternational.com/gold-price/chf/): Gold price in Switzerland today: live 24K, 22K and 18K gold price per gram and ounce in CHF, with a history chart and the source shown.
+- [Gold price in South Africa today (ZAR)](https://www.goldtallyinternational.com/gold-price/zar/): Gold price in South Africa today: live 24K, 22K and 18K gold price per gram and ounce in ZAR, with a history chart and the source shown.
+- [Gold price in Türkiye today (TRY)](https://www.goldtallyinternational.com/gold-price/try/): Gold price in Türkiye today: live 24K, 22K and 18K gold price per gram and ounce in TRY, with a history chart and the source shown.
+- [Gold price in Egypt today (EGP)](https://www.goldtallyinternational.com/gold-price/egp/): Gold price in Egypt today: live 24K, 22K and 18K gold price per gram and ounce in EGP, with a history chart and the source shown.
+- [Gold price in Nigeria today (NGN)](https://www.goldtallyinternational.com/gold-price/ngn/): Gold price in Nigeria today: live 24K, 22K and 18K gold price per gram and ounce in NGN, with a history chart and the source shown.
+- [Gold price in Kenya today (KES)](https://www.goldtallyinternational.com/gold-price/kes/): Gold price in Kenya today: live 24K, 22K and 18K gold price per gram and ounce in KES, with a history chart and the source shown.
+- [Gold price in the Philippines today (PHP)](https://www.goldtallyinternational.com/gold-price/php/): Gold price in the Philippines today: live 24K, 22K and 18K gold price per gram and ounce in PHP, with a history chart and the source shown.
+- [Gold price in Indonesia today (IDR)](https://www.goldtallyinternational.com/gold-price/idr/): Gold price in Indonesia today: live 24K, 22K and 18K gold price per gram and ounce in IDR, with a history chart and the source shown.
+- [Gold price in Thailand today (THB)](https://www.goldtallyinternational.com/gold-price/thb/): Gold price in Thailand today: live 24K, 22K and 18K gold price per gram and baht weight in THB, with a history chart and the source shown.
+- [Gold price in Sweden today (SEK)](https://www.goldtallyinternational.com/gold-price/sek/): Gold price in Sweden today: live 24K, 22K and 18K gold price per gram and ounce in SEK, with a history chart and the source shown.
+- [Gold price in Norway today (NOK)](https://www.goldtallyinternational.com/gold-price/nok/): Gold price in Norway today: live 24K, 22K and 18K gold price per gram and ounce in NOK, with a history chart and the source shown.
+- [Gold price in Denmark today (DKK)](https://www.goldtallyinternational.com/gold-price/dkk/): Gold price in Denmark today: live 24K, 22K and 18K gold price per gram and ounce in DKK, with a history chart and the source shown.
+- [Gold price in Mexico today (MXN)](https://www.goldtallyinternational.com/gold-price/mxn/): Gold price in Mexico today: live 24K, 22K and 18K gold price per gram and ounce in MXN, with a history chart and the source shown.
+- [Gold price in Brazil today (BRL)](https://www.goldtallyinternational.com/gold-price/brl/): Gold price in Brazil today: live 24K, 22K and 18K gold price per gram and ounce in BRL, with a history chart and the source shown.
+- [Live gold price today in 36 currencies](https://www.goldtallyinternational.com/gold-price/): Live gold price per ounce, gram, kilo and tola in 36 currencies, by karat from 24K to 9K, with a history chart. Source and time on every figure.
+- [24K gold price today per gram](https://www.goldtallyinternational.com/gold-price/24k/): Live 24K gold price today per gram, 10 grams, tola and troy ounce in 36 currencies. 24K is 99.9% pure (999). Calculator and source shown.
+- [22K gold price today per gram](https://www.goldtallyinternational.com/gold-price/22k/): Live 22K gold price today per gram, 10 grams, tola and troy ounce in 36 currencies. 22K is 91.67% pure (916). Calculator and source shown.
+- [21K gold price today per gram](https://www.goldtallyinternational.com/gold-price/21k/): Live 21K gold price today per gram, 10 grams, tola and troy ounce in 36 currencies. 21K is 87.5% pure (875). Calculator and source shown.
+- [18K gold price today per gram](https://www.goldtallyinternational.com/gold-price/18k/): Live 18K gold price today per gram, 10 grams, tola and troy ounce in 36 currencies. 18K is 75% pure (750). Calculator and source shown.
+- [14K gold price today per gram](https://www.goldtallyinternational.com/gold-price/14k/): Live 14K gold price today per gram, 10 grams, tola and troy ounce in 36 currencies. 14K is 58.5% pure (585). Calculator and source shown.
+- [10K gold price today per gram](https://www.goldtallyinternational.com/gold-price/10k/): Live 10K gold price today per gram, 10 grams, tola and troy ounce in 36 currencies. 10K is 41.7% pure (417). Calculator and source shown.
+- [9K gold price today per gram](https://www.goldtallyinternational.com/gold-price/9k/): Live 9K gold price today per gram, 10 grams, tola and troy ounce in 36 currencies. 9K is 37.5% pure (375). Calculator and source shown.
+
+## How-to guides
+- [How to start a gold savings plan](https://www.goldtallyinternational.com/guides/how-to-start-a-gold-savings-plan/): How to save in gold a little at a time: setting an amount, choosing between small bars, gold funds and savings schemes, keeping costs down and tracking progress.
+- [How to buy gold online safely: dealers, apps and checks](https://www.goldtallyinternational.com/guides/how-to-buy-gold-online-safely/): How to buy gold online without being overcharged or scammed: checking a dealer, understanding digital gold apps, paying safely, delivery and insurance.
+- [How to spot fake gold bars and coins](https://www.goldtallyinternational.com/guides/how-to-spot-fake-gold-bars/): How fake gold bars and coins are made, the checks you can do at home with a scale and ruler, the professional tests that catch tungsten fakes, and how to avoid them.
+- [Gold premium over spot: how to compare dealer prices](https://www.goldtallyinternational.com/guides/gold-premium-over-spot/): What the premium over spot is on gold bars and coins, why small items cost more per gram, how to calculate it from any quote, and the buy back spread to check.
+- [Gold ETFs explained: how to invest in gold without storing it](https://www.goldtallyinternational.com/guides/gold-etfs-explained/): How physically backed gold ETFs work, what you own, the fees, how to buy and sell them through a broker, and the checks to make before choosing a gold fund.
+- [How to store gold safely: home, bank box or vault](https://www.goldtallyinternational.com/guides/how-to-store-gold-safely/): The three main ways to store gold bars, coins and jewellery, what each costs, how insurance works, and the simple habits that protect gold kept at home.
+- [How to buy gold coins: bullion coins compared](https://www.goldtallyinternational.com/guides/how-to-buy-gold-coins/): How to buy gold bullion coins: the major coins compared by weight and gold content, bullion versus collector coins, premiums, tax points and how to check a coin.
+- [How to buy gold bars: sizes, refiners and prices](https://www.goldtallyinternational.com/guides/how-to-buy-gold-bars/): How to buy gold bars: common sizes from 1 g to 1 kg, what the marks mean, which refiners are widely accepted, how premiums work and what to check on delivery.
+- [How to buy physical gold: a step by step guide](https://www.goldtallyinternational.com/guides/how-to-buy-physical-gold/): How to buy gold bars and coins safely: choosing a product and size, finding a reputable seller, comparing premiums, checking the invoice and storing your gold.
+- [How to invest in gold: the main ways compared](https://www.goldtallyinternational.com/guides/how-to-invest-in-gold/): The main ways to own gold: bars and coins, vaulted gold, gold ETFs, funds, mining shares and futures. What each one costs, what you actually own and the risks.
+
+## Articles
+- [Gold facts and figures: units, karats, weights and formulas](https://www.goldtallyinternational.com/guides/gold-facts-and-figures/): Every key gold number in one place: troy ounce, tola, vori and tael in grams, karat purity and hallmarks, coin weights, bar standards, zakat nisab and the price formulas.
+- [How to check a BIS hallmark and HUID on gold jewellery](https://www.goldtallyinternational.com/guides/check-bis-hallmark-huid/): What the three marks on Indian hallmarked gold mean, how to read the purity grade, and how to verify a six digit HUID in the BIS Care app in under a minute.
+- [Gold making charges explained: how to compare quotes](https://www.goldtallyinternational.com/guides/gold-making-charges-explained/): What gold making charges are, the four ways jewellers quote them, how wastage works, how tax is added, and how to turn any quote into a number you can compare.
+- [21K gold explained: purity, price and where it is sold](https://www.goldtallyinternational.com/guides/21k-gold-explained/): 21K gold is 87.5% pure and hallmarked 875. See why it is the main jewellery karat in Saudi Arabia, Egypt and the Gulf, and how to work out its value.
+- [What is 916 gold? The 22K hallmark explained](https://www.goldtallyinternational.com/guides/what-is-916-gold/): 916 gold is 22 karat gold, 91.6% pure. See where the number comes from, how it is stamped in India and the Gulf, and what 916 gold is worth per gram.
+- [How to buy gold in Dubai: rates, making charges and VAT](https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-dubai/): How Dubai gold is priced, what the daily rate board means, how making charges and 5% VAT are added, and how visitors claim the VAT back at departure.
+- [Gold plated vs gold filled vs vermeil](https://www.goldtallyinternational.com/guides/gold-plated-vs-gold-filled-vs-vermeil/): What gold plated, gold filled and vermeil jewellery contain, how long each lasts, and what each is worth when sold.
+- [How to tell if gold is real](https://www.goldtallyinternational.com/guides/how-to-tell-if-gold-is-real/): Simple checks you can do at home, what each one can and cannot prove, and when to ask for a professional test.
+- [18K vs 14K gold: price, durability and colour](https://www.goldtallyinternational.com/guides/18k-vs-14k-gold/): 18K gold has more gold and a richer colour; 14K is harder and cheaper. A clear comparison for rings, chains and everyday jewellery.
+- [Troy ounce vs ounce: why gold uses a heavier ounce](https://www.goldtallyinternational.com/guides/troy-ounce-vs-ounce/): A troy ounce is 31.1035 grams, about 10% heavier than an everyday ounce. Here is why it matters when you weigh, price or sell gold.
+- [What is the spot price of gold?](https://www.goldtallyinternational.com/guides/gold-spot-price-explained/): What the gold spot price means, where it comes from, why shops charge more and buyers pay less, and how to turn it into a price per gram.
+- [How to sell gold safely and get a fair price](https://www.goldtallyinternational.com/guides/how-to-sell-gold-safely/): Eight steps to sell gold jewellery, coins or scrap: calculate what it is worth, compare buyers fairly and avoid the common traps.
+- [Is gold cheaper in Dubai?](https://www.goldtallyinternational.com/guides/is-gold-cheaper-in-dubai/): Why Dubai gold prices can be lower than at home, where the savings come from, and the costs that can cancel them out.
+- [Zakat on gold explained](https://www.goldtallyinternational.com/guides/zakat-on-gold-explained/): How zakat on gold is calculated: the gold and silver nisab, the 2.5% rate, the lunar year, jewellery you wear, and a full worked example.
+- [How jewellery prices are calculated](https://www.goldtallyinternational.com/guides/how-jewellery-prices-are-calculated/): The gold rate, making charge, wastage, stones and tax that make up a jewellery bill, with a worked example and what you get back when you sell.
+- [Tola to grams: 1 tola = 11.6638 grams](https://www.goldtallyinternational.com/guides/tola-to-grams/): Convert tola to grams and back, see where the tola is still used, and work out gold prices per tola from the price per gram.
+- [Gold hallmarks: what 375, 585, 750, 916 and 999 mean](https://www.goldtallyinternational.com/guides/gold-hallmarks-explained/): Read the numbers and symbols stamped on gold, from karat marks to national hallmarks, and spot the marks that mean plated, not solid.
+- [22K vs 24K gold: which should you buy?](https://www.goldtallyinternational.com/guides/22k-vs-24k-gold/): How 22K and 24K gold differ in purity, strength, colour, price and resale, and which one suits jewellery, gifts and saving.
+- [How much is a 14K gold chain worth?](https://www.goldtallyinternational.com/guides/how-much-is-a-14k-gold-chain-worth/): Work out the melt value of a 14K chain from its weight, see why buyers offer less, and learn what lowers or raises the price you get.
+
+## Trust and methodology
+- [Methodology and data sources](https://www.goldtallyinternational.com/methodology/): How Gold Tally International gets its gold and currency prices, the formulas and constants every tool uses, rounding rules and known limits.
+- [Editorial policy](https://www.goldtallyinternational.com/editorial-policy/): How Gold Tally International researches, writes, checks and corrects its gold guides and tools, and how we stay independent of advertisers.
+- [About Gold Tally International](https://www.goldtallyinternational.com/about/): Gold Tally International is a free gold price and calculator site owned by Treadstone Design LLC, a Dubai-based digital asset holding company.
+- [Contact us](https://www.goldtallyinternational.com/contact/): Contact Gold Tally International with questions about gold prices or our calculators, corrections to a guide, partnership ideas or press enquiries.
+- [Disclosures](https://www.goldtallyinternational.com/disclosures/): Gold Tally International's disclosures on affiliate links, sponsorship, ownership and why our content is not financial, tax or religious advice.
+
+## Key facts
+- 1 troy ounce = 31.1034768 grams. Gold is priced per troy ounce, not the ordinary (avoirdupois) ounce of 28.3495 grams.
+- 1 tola = 11.6638 grams (South Asia and the Gulf). A 10 tola bar weighs 116.638 grams.
+- Bangladesh: 1 vori (bhori) = 11.664 grams = 16 ana; 1 ana = 0.729 grams = 6 rati; 1 rati = 0.1215 grams.
+- Karat purity: 24K = 99.9% (hallmark 999), 22K = 91.67% (916), 21K = 87.5% (875), 18K = 75% (750), 14K = 58.5% (585), 10K = 41.7% (417), 9K = 37.5% (375).
+- Price of gold per gram of a karat = (spot price per troy ounce / 31.1034768) x purity, converted to the local currency.
+- Zakat on gold: the common nisab is 85 grams of pure gold; zakat due is 2.5% of the value of qualifying gold held for a lunar year. Schools differ on jewellery in regular use.
+- Jewellery prices add making charges and tax to the gold value; making charges are not paid back when jewellery is sold.
+- The premium over spot on a bar or coin = (price / spot value of its pure gold content - 1) x 100.
+
+## Gold Market Signal: latest market brief (2026-12-06T14:30:00Z)
+Fundamental reading: +0.00 on a scale of -2 (strong bearish) to +2 (strong bullish), confidence low. The page combines this with a live technical reading. It describes conditions and is not investment advice.
+
+Gold has bounced after a hard November, but a Fed rate rise this week keeps the backdrop mixed
+
+Gold recovered about 3% last week after November's sell-off, helped by a weaker than expected US jobs report and steady buying by central banks. Against that, the Federal Reserve is widely expected to raise interest rates again on 9 December, and US 10-year Treasury yields near 5% and a firm dollar raise the cost of holding a metal that pays no interest. Weighed together, these forces are evenly balanced, so our fundamental reading is neutral. The rate decision and new Fed projections on 9 December and US inflation data on 10 December are the next big tests.
+
+- US interest rates (bearish): Most economists in a Reuters poll expect the Fed to raise its key rate on 9 December and again early in 2027. Higher rates make interest-paying assets more attractive than gold. Source: https://www.kitco.com/news/off-the-wire/2026-12-02/fed-raise-interest-rates-month-and-again-early-next-year
+- Bond yields and the dollar (bearish): US 10-year Treasury yields have been testing 5% and the dollar index has been near 20-month highs, both of which usually weigh on gold priced in dollars. Source: https://www.fxstreet.com/analysis/gold-bitcoin-and-oil-navigating-the-december-fed-gauntlet-after-a-bruising-november-202612010924
+- US jobs data (bullish): November payrolls came in weaker than expected, which eased fears that rates will stay high for longer and lifted gold on Friday. Source: https://www.brecorder.com/news/40452279
+- Central bank buying (bullish): Central banks bought 321 tonnes of gold in the third quarter, well above their five-year quarterly average, with Poland and China leading reported purchases. Source: https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026/central-banks
+- Geopolitical risk (bullish): Continuing tensions in the Middle East were cited as one reason buyers returned to precious metals last week. Source: https://blog.pmi.ky/2026/12/05/the-precious-metals-week-in-review-december-4th-2026/

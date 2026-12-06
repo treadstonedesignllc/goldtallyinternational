@@ -7,6 +7,13 @@ EX = (f'<p class="callout">Worked examples in this guide use an <strong>example<
       f'which is {money(g())} per gram of pure gold. They show the method. For today\'s figures, use the calculator linked in each section.</p>')
 
 
+def live(cur, label=None):
+    """Live 24K and 22K price card for one currency, filled in the browser from the live feed."""
+    cur = cur.upper()
+    return (f'<div class="markets markets-one" data-markets="{cur}" data-base="{{CURBASE}}" data-suffix="{{CURSUFFIX}}"><a class="mk" href="/gold-price/{cur.lower()}/">'
+            f'<span class="mk-h"><b>{cur}</b><small>{label or "Live price"}</small></span><span class="mk-v">…<small>24K per gram</small></span><span class="mk-s">22K …</span></a></div>')
+
+
 def tbl(head, rows, cap=""):
     h = "".join(f'<th scope="col">{x}</th>' for x in head)
     r = "".join("<tr>" + f'<th scope="row">{row[0]}</th>' + "".join(f"<td>{c}</td>" for c in row[1:]) + "</tr>" for row in rows)

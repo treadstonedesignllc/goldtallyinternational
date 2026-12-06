@@ -5,3 +5,5 @@ Helpers available without imports: guide, tbl, EX, money, g, melt, TOLA, OZT, SP
 Two streams share this folder:
 - Daily articles (5 a day) from CONTENT_PLAN.md: file names `YYYY-MM-DD-NN-slug.py` with NN 01 to 09.
 - Daily how-to guides (10 a day) from GUIDES_PLAN.md: file names `YYYY-MM-DD-gNN-slug.py` with NN 01 to 10, and pass `cat="howto"` to guide(). Use `howto=[(step name, step text), ...]` when the guide is a sequence of steps; it becomes HowTo schema.
+
+`live("BDT", "Dhaka")` inserts a live 24K and 22K price card for that currency (use it on city and country pages).

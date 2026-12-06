@@ -3,6 +3,34 @@
 The daily writer takes the first five unchecked topics, publishes them, and ticks them here in the same commit.
 Order = expected search demand and fit with existing tools. Each guide must link to at least one tool and two other guides.
 
+
+## City pages (high search demand; write these first)
+Each city page must be genuinely local: the body that sets or publishes local rates, the main gold markets or districts by name, local units, taxes and customs points that apply, how shops there price making charges, with sources. Put `live("<CUR>", "<City>")` near the top. Never publish a page that only swaps the city name.
+- [ ] gold-rate-in-dhaka-today | "gold price in Dhaka today" | BAJUS rates per vori and gram, Dhaka markets, VAT on jewellery, receipts | tools: My Gold Vault, BDT page
+- [ ] gold-rate-in-chattogram-today | "gold price in Chittagong today" | BAJUS rates, local markets, buying and selling | tools: BDT page
+- [ ] gold-rate-in-karachi-today | "gold rate in Karachi today" | sarafa association rates per tola, markets, testing | tools: PKR page
+- [ ] gold-rate-in-lahore-today | "gold rate in Lahore today" | rates per tola, markets, buying tips | tools: PKR page
+- [ ] gold-rate-in-mumbai-today | "gold rate in Mumbai today" | IBJA rates, Zaveri Bazaar, GST, HUID | tools: INR page
+- [ ] gold-rate-in-delhi-today | "gold rate in Delhi today" | how Delhi rates differ, markets, GST | tools: INR page
+- [ ] gold-rate-in-chennai-today | "gold rate in Chennai today" | 22K per 8 g sovereign, T. Nagar, GST | tools: INR page
+- [ ] gold-rate-in-kerala-today | "gold rate in Kerala today" | per pavan (8 g), AKGSMA rates, GST | tools: INR page
+- [ ] gold-rate-in-hyderabad-today | "gold rate in Hyderabad today" | rates, markets, GST | tools: INR page
+- [ ] gold-rate-in-kolkata-today | "gold rate in Kolkata today" | rates, Bowbazar, GST | tools: INR page
+- [ ] gold-rate-in-abu-dhabi-today | "gold rate in Abu Dhabi today" | rates, souks, VAT and refunds | tools: AED page
+- [ ] gold-rate-in-sharjah-today | "gold rate in Sharjah today" | rates, Central Souk, VAT | tools: AED page
+- [ ] gold-rate-in-riyadh-today | "gold price in Riyadh today" | 21K per gram, VAT, markets | tools: SAR page
+- [ ] gold-rate-in-jeddah-today | "gold price in Jeddah today" | 21K per gram, Balad souk, VAT | tools: SAR page
+- [ ] gold-rate-in-doha-today | "gold rate in Qatar today" | rates, Gold Souq, no VAT status with source | tools: QAR page
+- [ ] gold-rate-in-kuwait-today | "gold rate in Kuwait today" | rates per gram, Mubarakiya | tools: KWD page
+- [ ] gold-rate-in-muscat-today | "gold rate in Oman today" | rates, Muttrah souq, VAT | tools: OMR page
+- [ ] gold-rate-in-bahrain-today | "gold rate in Bahrain today" | rates, Gold City, VAT | tools: BHD page
+- [ ] gold-price-in-istanbul-today | "gram altın Istanbul" | Grand Bazaar, çeyrek, bank gold | tools: TRY page
+- [ ] gold-price-in-cairo-today | "21 karat gold price Cairo" | Sagha market, workmanship fees | tools: EGP page
+- [ ] gold-price-in-kuala-lumpur-today | "harga emas 916 hari ini" | 916 and 999, upah | tools: MYR page
+- [ ] gold-price-in-lagos-today | "gold price in Lagos" | buyers, testing, scams | tools: NGN page
+
+## General topics
+
 - [x] how-to-buy-gold-in-dubai | "buy gold in Dubai" | Gold Souk, daily rates, making charges per gram, VAT and tourist refund, invoices | tools: Dubai vs Home, Jewellery Price
 - [x] what-is-916-gold | "916 gold meaning" | 22K, BIS 22K916, Gulf stamps, value per gram | tools: Karat and Purity
 - [x] 21k-gold-explained | "21k gold" | 87.5%, Saudi and Egypt, Saudi gold in the Philippines | tools: Karat and Purity, 21K price page

@@ -133,7 +133,7 @@ def footer(link):
     prices = [("/gold-price/usd/", "Gold price in USD"), ("/gold-price/gbp/", "Gold price in GBP"), ("/gold-price/eur/", "Gold price in EUR"),
               ("/gold-price/aed/", "Gold rate in Dubai (AED)"), ("/gold-price/sar/", "Gold price in Saudi Arabia"), ("/gold-price/inr/", "Gold rate in India"),
               ("/gold-price/pkr/", "Gold rate in Pakistan"), ("/gold-price/22k/", "22K gold price"), ("/gold-price/18k/", "18K gold price"), ("/gold-price/", "All 36 currencies")]
-    co = [("/guides/", "Guides"), ("/about/", "About Gold Tally International"), ("/methodology/", "Methodology and sources"), ("/editorial-policy/", "Editorial policy"),
+    co = [("/guides/", "Guides"), ("/guides/gold-facts-and-figures/", "Gold facts and figures"), ("/about/", "About Gold Tally International"), ("/methodology/", "Methodology and sources"), ("/editorial-policy/", "Editorial policy"),
           ("/disclosures/", "Disclosures"), ("/contact/", "Contact"), ("/privacy/", "Privacy"), ("/terms/", "Terms of use")]
     return f'''</main>
 <footer class="ftr"><div class="wrap"><div class="ftr-grid">
@@ -225,6 +225,8 @@ def build():
                    for p in PAGES if not p["noindex"] and p["path"] != "/404.html")
     from content_guides import feed_xml
     open(os.path.join(OUT, "guides", "feed.xml"), "w").write(feed_xml())
+    import llms
+    llms.build(OUT)
     open(os.path.join(OUT, "sitemap.xml"), "w").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n')
     if MODE == "preview":
         for f in ("_headers", "_redirects", "netlify.toml", "robots.txt", "package.json"):
