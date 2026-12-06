@@ -1,0 +1,45 @@
+_r916 = [[f"{_w} g", f"{_w * 0.9167:.3f} g", money(melt(_w, 22)), money(melt(_w, 22, "INR"), "INR", 0), money(melt(_w, 22, "AED"), "AED")] for _w in (1, 5, 10, 20, 50)]
+
+guide("what-is-916-gold", "What is 916 gold? The 22K hallmark explained", "916 gold",
+      "916 gold is 22 karat gold, 91.6% pure. See where the number comes from, how it is stamped in India and the Gulf, and what 916 gold is worth per gram.",
+      "karat", 7, EX + f'''
+<p><strong>916 gold is 22 karat gold.</strong> The number means 916 parts of pure gold in every 1,000, or 91.6%. The remaining 8.4% is other metals, usually copper and silver, which make the gold harder and adjust its colour. If a ring, chain or bangle is stamped 916, it is being sold as 22K.</p>
+
+<h2>Where the number 916 comes from</h2>
+<p>Karats measure gold in parts of 24. 22 karat means 22 parts gold out of 24, and 22 divided by 24 is 0.9167. Hallmarks express purity in parts per thousand, so 0.9167 becomes 916 (some markets round it to 917). Both describe the same alloy.</p>
+{tbl(["Hallmark", "Karat", "Pure gold"], [["999 or 995", "24K", "99.9% or 99.5%"], ["958", "23K", "95.8%"], ["916", "22K", "91.6%"], ["875", "21K", "87.5%"], ["750", "18K", "75%"], ["585", "14K", "58.5%"], ["375", "9K", "37.5%"]], "Hallmark numbers and karats")}
+<p>For any other purity, the <a href="/tools/karat-purity-converter/">karat and purity converter</a> gives the percentage, the hallmark and the value per gram.</p>
+
+<h2>How 916 is stamped in different countries</h2>
+<ul>
+<li><strong>India:</strong> hallmarked 22K jewellery carries the BIS logo, the purity grade written as 22K916, and a six digit HUID code that is unique to the piece. Since 1 April 2023, hallmarked gold jewellery sold in India must carry a HUID. Our guide on <a href="/guides/check-bis-hallmark-huid/">checking a BIS hallmark and HUID</a> shows how to verify it.</li>
+<li><strong>UAE and the Gulf:</strong> 22K jewellery is usually stamped 916 or 22K, often with the maker's or shop's mark.</li>
+<li><strong>United Kingdom:</strong> 22 carat is one of the legal standards and carries the 916 fineness mark inside a hallmark struck by an assay office.</li>
+<li><strong>Elsewhere:</strong> many jewellers stamp 916 or 22K without an independent assay. A stamp on its own is the maker's claim, so buy from sellers who give a written invoice stating the karat.</li>
+</ul>
+
+<h2>What 916 gold is worth</h2>
+<p>The value of 916 gold is its weight multiplied by 0.9167 and by the price of pure gold. The table uses the example price to show the method in three currencies.</p>
+{tbl(["Weight", "Pure gold inside", "Value in USD", "Value in INR", "Value in AED"], _r916, "Example values of 916 gold")}
+<p>For today's figure, use the <a href="/tools/gold-value-calculator/">gold value calculator</a> or the <a href="/gold-price/22k/">22K gold price</a> page, which shows the live price per gram, per 10 grams and per tola in 36 currencies.</p>
+
+<h2>Why 22K is so popular for jewellery</h2>
+<p>22K sits at a balance point. It is close enough to pure gold to hold its value well and keep a deep yellow colour, while the small share of other metals makes it firm enough for bangles, chains and wedding sets. In India, Pakistan, Bangladesh and among South Asian buyers in the Gulf, it is the standard karat for traditional jewellery. Pure 24K gold is too soft for most jewellery that is worn every day.</p>
+<p>The trade off is that 22K scratches and bends more easily than 18K or 14K. It is less suited to settings that hold small stones, which is why diamond jewellery is usually made in 18K. Our comparison of <a href="/guides/22k-vs-24k-gold/">22K and 24K gold</a> goes into the differences.</p>
+
+<h2>916 and KDM</h2>
+<p>Older shops sometimes describe 22K jewellery as "KDM". The term refers to cadmium based solder once used to join pieces, not to the purity of the gold. Purity is shown by the hallmark, so judge a piece by its 916 or 22K916 mark and the invoice, not by the word KDM.</p>
+
+<h2>Buying and selling 916 gold</h2>
+<ul>
+<li>When buying, the price is the 22K rate per gram times the weight, plus making charges and tax. See <a href="/guides/how-jewellery-prices-are-calculated/">how jewellery prices are calculated</a>.</li>
+<li>When selling, buyers pay a share of the melt value. Work out the melt value first, then compare offers as a percentage of it.</li>
+<li>Exchanging 916 jewellery for new pieces at the same shop usually gets a better rate than a cash sale, but ask for both figures in writing.</li>
+</ul>''',
+      faqs=[("Is 916 gold real gold?", "Yes. 916 gold is 22 karat gold, containing 91.6% pure gold. The rest is other metals that make it harder."),
+            ("Is 916 the same as 22K?", "Yes. 916 is the hallmark for 22 karat gold. 22 divided by 24 is 0.9167, written as 916 or sometimes 917."),
+            ("Is 916 gold better than 24K?", "Not better or worse, but different. 24K is purer and softer and is mostly used for bars and coins. 916 is harder and is the standard for traditional jewellery."),
+            ("What does 22K916 mean on Indian jewellery?", "It is the BIS purity grade for 22 karat gold. It appears with the BIS logo and a six digit HUID code on hallmarked jewellery sold in India.")],
+      tools=[("/gold-price/22k/", "22K gold price today"), ("/tools/karat-purity-converter/", "Karat and Purity Converter"), ("/tools/gold-value-calculator/", "Gold Value Calculator")],
+      keyfigs=[("916 gold", "22 karat"), ("Pure gold", "91.67%"), ("Other metals", "8.33%")],
+      date="2026-12-06")

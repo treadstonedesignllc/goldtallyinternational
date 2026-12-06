@@ -1,0 +1,49 @@
+guide("check-bis-hallmark-huid", "How to check a BIS hallmark and HUID on gold jewellery", "BIS hallmark and HUID",
+      "What the three marks on Indian hallmarked gold mean, how to read the purity grade, and how to verify a six digit HUID in the BIS Care app in under a minute.",
+      "mark", 7, f'''
+<p><strong>Hallmarked gold jewellery sold in India carries three marks: the BIS logo, a purity grade such as 22K916, and a six character HUID code.</strong> The HUID is unique to each piece. You can check it in the free BIS Care app by choosing "Verify HUID" and typing the code. If the app returns no record, or the details do not match the piece, ask the jeweller to explain before you pay.</p>
+
+<h2>The three marks</h2>
+{tbl(["Mark", "What it shows", "What to look for"], [
+    ["BIS logo", "The piece was tested and marked under the Bureau of Indian Standards scheme", "A small triangle shaped logo"],
+    ["Purity grade", "Karat and fineness, for example 22K916", "Matches the karat on your bill"],
+    ["HUID", "A six character code of letters and numbers, unique to the piece", "Clear and complete, six characters"]], "The marks in a BIS hallmark")}
+<p>Older hallmarks had four marks, including the jeweller's mark, the assay centre's mark and a year letter. The six character HUID replaced that system in July 2021. Since 1 April 2023, jewellers may only sell hallmarked gold jewellery that carries a HUID.</p>
+
+<h2>Reading the purity grade</h2>
+<p>The grade states the karat and the fineness in parts per thousand. The common jewellery grades are:</p>
+{tbl(["Grade", "Karat", "Pure gold"], [["24K995", "24K", "99.5%"], ["23K958", "23K", "95.8%"], ["22K916", "22K", "91.6%"], ["20K833", "20K", "83.3%"], ["18K750", "18K", "75%"], ["14K585", "14K", "58.5%"]], "BIS gold purity grades")}
+<p>Most traditional Indian jewellery is 22K916. Diamond and gem set pieces are usually 18K750. Our guide <a href="/guides/what-is-916-gold/">What is 916 gold?</a> explains the 22K standard, and the <a href="/tools/karat-purity-converter/">karat and purity converter</a> covers every grade.</p>
+
+<h2>How to verify a HUID, step by step</h2>
+<ol>
+<li>Install the BIS Care app from the Google Play Store or the Apple App Store. It is published by the Bureau of Indian Standards.</li>
+<li>Open the app and choose "Verify HUID".</li>
+<li>Read the HUID on the piece. It is very small, so use the shop's loupe or your phone camera's zoom.</li>
+<li>Type the six characters and submit.</li>
+<li>Compare what the app shows with the piece in front of you and with your bill, in particular the purity and the type of article.</li>
+</ol>
+<p>A valid record confirms that the code was issued for a hallmarked article. It does not show the weight on your bill, so check the weight separately on the shop's scale.</p>
+
+<h2>What to do if something does not match</h2>
+<ul>
+<li>If the app finds no record, check that you typed the code correctly. Letters such as O and the number 0 are easy to confuse.</li>
+<li>If the purity or article type does not match, do not buy until the jeweller explains the difference in writing.</li>
+<li>Consumers can raise complaints about hallmarking through the BIS Care app.</li>
+</ul>
+
+<h2>Why the hallmark matters for value</h2>
+<p>The value of gold jewellery depends on how much pure gold it contains. A 20 gram piece marked 22K916 should contain about 18.3 g of pure gold. If it were really 18K, it would contain only 15 g. On a piece that size, that gap is worth a large sum at any gold price. Check the karat, then work out the gold value with the <a href="/tools/gold-value-calculator/">gold value calculator</a> or see today's <a href="/gold-price/inr/">gold rate in India</a>.</p>
+
+<h2>Old jewellery without a HUID</h2>
+<p>The HUID rule applies to jewellers selling hallmarked jewellery. It does not stop you owning, wearing or selling your own older jewellery that was bought before HUID, or that was never hallmarked. When you sell or exchange such a piece, the jeweller will test its purity, often with an XRF machine, and price it on the result. Ask to see the test result and compare offers. Our guide on <a href="/guides/how-to-sell-gold-safely/">selling gold safely</a> explains what to ask.</p>
+
+<h2>Hallmarks outside India</h2>
+<p>Other countries use their own systems. The United Kingdom uses assay office hallmarks, the Gulf states use fineness stamps such as 916 and 875, and many countries have no compulsory hallmarking at all. Our guide to <a href="/guides/gold-hallmarks-explained/">gold hallmarks</a> explains the numbers you will see around the world.</p>''',
+      faqs=[("What is HUID on gold?", "HUID stands for Hallmark Unique Identification. It is a six character code of letters and numbers stamped on each piece of hallmarked gold jewellery in India, unique to that piece."),
+            ("How do I check a HUID number?", "Open the BIS Care app, choose Verify HUID, and type the six character code. Compare the details shown with the piece and your bill."),
+            ("Is jewellery without a HUID fake?", "Not necessarily. Older jewellery bought before HUID, or never hallmarked, can be genuine. Have its purity tested before you sell it."),
+            ("Since when is HUID mandatory in India?", "Six character HUID marking started on 1 July 2021. From 1 April 2023, only hallmarked gold jewellery with a HUID may be sold.")],
+      tools=[("/tools/karat-purity-converter/", "Karat and Purity Converter"), ("/gold-price/inr/", "Gold rate in India today"), ("/tools/gold-value-calculator/", "Gold Value Calculator")],
+      keyfigs=[("HUID length", "6 characters"), ("HUID started", "1 July 2021"), ("HUID only sales", "from 1 April 2023")],
+      date="2026-12-06")
