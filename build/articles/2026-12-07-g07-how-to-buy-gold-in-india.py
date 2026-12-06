@@ -44,7 +44,7 @@ guide("how-to-buy-gold-in-india", "How to buy gold in India: hallmark, GST and b
 
 <h2>Paying for gold</h2>
 <p>Under section 269ST of the Income-tax Act, 1961, a person cannot receive Rs 2 lakh or more in cash from one person in a day, for one transaction or for one event, and the penalty equals the amount received. Expect jewellers to ask for a non cash payment for large purchases, and keep the payment record with the bill. Tax laws in India are being restructured, so check the current provision with the Income Tax Department.</p>
-<p>For live rates, see the <a href="/gold-price/inr/">gold price in India</a> page.</p>''',
+<p>For live rates, see the <a href="/gold-price/inr/">gold price in India</a> page. For how the benchmark is set in Mumbai, see the <a href="/guides/gold-rate-in-mumbai-today/">gold rate in Mumbai</a>.</p>''',
       faqs=[("Is hallmarking compulsory for gold jewellery in India?", "Yes, in notified districts. Since 1 April 2023, hallmarked gold jewellery must carry a six character HUID along with the BIS logo and purity grade."),
             ("How do I check if a hallmark is genuine?", "Enter the HUID in the verify HUID feature of the BIS CARE app. It shows the jeweller, purity, type of article and hallmarking centre."),
             ("Is GST charged on making charges for gold jewellery?", "Yes. GST of 3% applies to the full transaction value of the jewellery, including the making charge."),

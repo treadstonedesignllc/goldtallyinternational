@@ -6,11 +6,11 @@ Order = expected search demand and fit with existing tools. Each guide must link
 
 ## City pages (high search demand; write these first)
 Each city page must be genuinely local: the body that sets or publishes local rates, the main gold markets or districts by name, local units, taxes and customs points that apply, how shops there price making charges, with sources. Put `live("<CUR>", "<City>")` near the top and `featured("<page-slug>")` right after it. Never publish a page that only swaps the city name.
-- [ ] gold-rate-in-dhaka-today | "gold price in Dhaka today" | BAJUS rates per vori and gram, Dhaka markets, VAT on jewellery, receipts | tools: My Gold Vault, BDT page
-- [ ] gold-rate-in-chattogram-today | "gold price in Chittagong today" | BAJUS rates, local markets, buying and selling | tools: BDT page
-- [ ] gold-rate-in-karachi-today | "gold rate in Karachi today" | sarafa association rates per tola, markets, testing | tools: PKR page
-- [ ] gold-rate-in-lahore-today | "gold rate in Lahore today" | rates per tola, markets, buying tips | tools: PKR page
-- [ ] gold-rate-in-mumbai-today | "gold rate in Mumbai today" | IBJA rates, Zaveri Bazaar, GST, HUID | tools: INR page
+- [x] gold-rate-in-dhaka-today | "gold price in Dhaka today" | BAJUS rates per vori and gram, Dhaka markets, VAT on jewellery, receipts | tools: My Gold Vault, BDT page
+- [x] gold-rate-in-chattogram-today | "gold price in Chittagong today" | BAJUS rates, local markets, buying and selling | tools: BDT page
+- [x] gold-rate-in-karachi-today | "gold rate in Karachi today" | sarafa association rates per tola, markets, testing | tools: PKR page
+- [x] gold-rate-in-lahore-today | "gold rate in Lahore today" | rates per tola, markets, buying tips | tools: PKR page
+- [x] gold-rate-in-mumbai-today | "gold rate in Mumbai today" | IBJA rates, Zaveri Bazaar, GST, HUID | tools: INR page
 - [ ] gold-rate-in-delhi-today | "gold rate in Delhi today" | how Delhi rates differ, markets, GST | tools: INR page
 - [ ] gold-rate-in-chennai-today | "gold rate in Chennai today" | 22K per 8 g sovereign, T. Nagar, GST | tools: INR page
 - [ ] gold-rate-in-kerala-today | "gold rate in Kerala today" | per pavan (8 g), AKGSMA rates, GST | tools: INR page

@@ -24,7 +24,7 @@ guide("how-to-buy-gold-in-bangladesh", "How to buy gold in Bangladesh: BAJUS rat
 <h2>How BAJUS sets gold prices</h2>
 <p>BAJUS publishes the selling price of gold per vori (also written bhori) for four grades: 22K, 21K, 18K and traditional gold. Jewellers across the country use these rates. Prices move often: by 21 July 2026, The Business Standard reported that BAJUS had revised gold prices 92 times that year. The table shows the rates BAJUS announced on 21 July 2026, including VAT, with the price per gram and per ana worked out from them. They are a dated record, not today's price.</p>
 {tbl(["Grade", "Per vori, 21 July 2026", "Per gram (calculated)", "Per ana (calculated)"], _bd_rows, "BAJUS gold prices announced on 21 July 2026, VAT included")}
-<p>For the current figure in taka, see the <a href="/gold-price/bdt/">gold price in Bangladesh</a> page.</p>
+<p>For the current figure in taka, see the <a href="/gold-price/bdt/">gold price in Bangladesh</a> page. City pages cover the <a href="/guides/gold-rate-in-dhaka-today/">gold price in Dhaka</a> and the <a href="/guides/gold-rate-in-chattogram-today/">gold price in Chattogram</a>.</p>
 
 <h2>VAT on gold: the June 2026 change</h2>
 <p>Until June 2026, buyers paid 5% VAT on top of the BAJUS price. The revised Finance Bill passed in June 2026 replaced this with a fixed VAT of Tk 2,500 per vori on gold. From 18 June 2026, BAJUS began announcing gold prices with VAT already included, and jewellers may not collect VAT separately on gold. Silver kept a percentage VAT. Tax rules can change with each budget, so confirm the current treatment with the National Board of Revenue.</p>
