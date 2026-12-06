@@ -38,6 +38,14 @@ Quality comes before count: if a topic cannot meet this standard, skip it and ta
   where one fits, and at least two other guides. Add a link to the new guide from one related older guide.
 - Prices in examples come from figs.py and are labelled as examples (use the `EX` callout).
 
+## Writing so search engines and answer engines cite us
+- Put the exact answer in the first two sentences, with the number and unit ("1 tola is 11.6638 grams").
+- Use question headings people actually ask, and answer each directly under it.
+- State facts as clean, self-contained sentences that make sense when quoted alone.
+- Name primary sources in the text ("according to the World Gold Council") and link them.
+- Include at least one table of figures; answer engines lift tables and lists.
+- Link the facts page (/guides/gold-facts-and-figures/) when you use a standard unit or purity figure.
+
 ## Rules (from the owner)
 - The audience is the whole world. Plain, calm, exact English. No filler, no cliches, no hype, no AI phrasing
   ("in today's world", "delve", "navigate", "unlock", "game changer" and the like).
