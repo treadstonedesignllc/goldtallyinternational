@@ -1,0 +1,62 @@
+_inv = 10000.0
+_erows = [[f"{r:.2f}%", money(_inv * r / 100), money(_inv * r / 100 * 5), money(_inv * r / 100 * 10)] for r in (0.10, 0.25, 0.40, 0.60, 1.00)]
+
+guide("gold-etfs-explained", "Gold ETFs explained: how to invest in gold without storing it", "Gold ETFs",
+      "How physically backed gold ETFs work, what you own, the fees, how to buy and sell them through a broker, and the checks to make before choosing a gold fund.",
+      "bill", 9, f'''
+<p><strong>A gold ETF is a fund listed on a stock exchange that holds gold, so its share price follows the gold price.</strong> You buy and sell shares through a broker like any other share, and the fund stores the gold in a vault. You avoid storage and insurance, but you pay a yearly fund fee and you never hold the metal. Before choosing one, check that it is physically backed, how much it charges, and who looks after the gold.</p>
+
+<h2>How a physically backed gold ETF works</h2>
+<ol>
+<li>The fund raises money from investors and buys gold bars, usually large wholesale bars.</li>
+<li>A custodian, often a major bank, stores the bars in a vault, commonly in London, New York or Zurich.</li>
+<li>Each share represents a small, set amount of gold, which falls slowly over time as the yearly fee is paid out of the gold.</li>
+<li>Shares trade on the exchange during market hours, so the price moves with the gold price through the day.</li>
+</ol>
+<p>The World Gold Council groups physically backed ETFs, exchange traded commodities (ETCs) and similar products as exchange traded vehicles that invest in gold bullion.</p>
+
+<h2>Not every gold fund holds gold</h2>
+<ul>
+<li><strong>Physically backed ETFs and ETCs</strong> hold bars.</li>
+<li><strong>Synthetic or futures based products</strong> follow the gold price through contracts, not metal.</li>
+<li><strong>Gold mining ETFs</strong> hold shares in mining companies, which can behave very differently from gold.</li>
+</ul>
+<p>The fund's factsheet and prospectus state what it holds. Many physically backed funds publish a daily list of the bars in the vault.</p>
+
+<h2>What it costs</h2>
+<p>The main cost is the expense ratio, a yearly percentage of what you hold. Brokers may also charge a commission and there is a small difference between the buying and selling price. The table shows how yearly fees add up on a holding of {money(_inv)}, if the value stayed the same.</p>
+{tbl(["Expense ratio", "1 year", "5 years", "10 years"], _erows, "How fund fees add up")}
+<p>Compare that with physical gold, where you pay a premium when you buy, a spread when you sell, and storage and insurance in between. Our guide to the <a href="/guides/gold-premium-over-spot/">premium over spot</a> covers the physical side.</p>
+
+<h2>ETF or physical gold?</h2>
+{tbl(["", "Gold ETF", "Physical bars and coins"], [
+    ["What you own", "Fund shares", "The metal"],
+    ["Buying cost", "Commission and spread", "Premium over spot"],
+    ["Holding cost", "Yearly expense ratio", "Storage and insurance"],
+    ["Selling", "Instant during market hours", "Through a dealer, needs the item"],
+    ["Small amounts", "One share or less with some brokers", "Small bars cost more per gram"],
+    ["Main risks", "Fund structure, broker, custodian", "Theft, loss, fakes"]], "Gold ETFs compared with physical gold")}
+<p>See <a href="/guides/how-to-buy-physical-gold/">how to buy physical gold</a> for the other side of the comparison and <a href="/guides/how-to-invest-in-gold/">how to invest in gold</a> for all the main routes.</p>
+
+<h2>How to buy a gold ETF</h2>
+<ol>
+<li>Open an account with a regulated broker or investment platform in your country.</li>
+<li>Find the gold funds available to you and read each factsheet: what it holds, the expense ratio, the custodian and the vault location.</li>
+<li>Check the fund's size and trading volume. Larger, frequently traded funds usually have a narrower spread between buying and selling prices.</li>
+<li>Place an order for the number of shares or the amount you want. A limit order sets the highest price you will pay.</li>
+<li>Keep records of each purchase for tax.</li>
+</ol>
+
+<h2>Gold ETFs in India</h2>
+<p>In India, gold ETFs are regulated by SEBI and trade on the stock exchanges, and gold mutual funds let you invest small regular amounts. In November 2025, SEBI separately cautioned that "digital gold" sold on apps is not a security and sits outside its oversight, and pointed investors towards regulated products such as gold ETFs and electronic gold receipts. Read <a href="/guides/how-to-buy-gold-online-safely/">buying gold online safely</a> for more.</p>
+
+<h2>Tax</h2>
+<p>Gold ETFs are taxed differently from physical gold in many countries, and the rules change. Some countries tax gains on gold funds at higher rates than on shares. Check current rules with your tax authority or adviser.</p>
+<p>To see what a given amount of gold is worth today, use the <a href="/tools/gold-value-calculator/">gold value calculator</a> or the <a href="/gold-price/">live gold price</a>.</p>''',
+      faqs=[("Does a gold ETF own real gold?", "A physically backed gold ETF holds gold bars in a vault. Some gold products use futures instead, so check the fund's documents."),
+            ("Can I exchange gold ETF shares for physical gold?", "Usually not for ordinary investors. Most funds only deliver gold to large authorised participants. Check the fund's rules."),
+            ("What fees do gold ETFs charge?", "A yearly expense ratio taken from the fund's gold, plus any broker commission and the spread when you trade."),
+            ("Is a gold ETF safer than holding gold?", "It removes the risk of theft or fakes at home but adds reliance on the fund, the custodian and your broker. The risks are different, not absent.")],
+      tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/gold-savings-planner/", "Gold Savings Planner"), ("/gold-price/", "Live gold price today")],
+      keyfigs=[("Main fee", "Expense ratio"), ("Trading", "Market hours"), ("Check first", "Physically backed?")],
+      date="2026-12-06", cat="howto")

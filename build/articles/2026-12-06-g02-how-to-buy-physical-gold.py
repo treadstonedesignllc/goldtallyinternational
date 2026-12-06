@@ -1,0 +1,62 @@
+_steps = [
+    ("Decide bars or coins", "Bars usually carry lower premiums per gram; coins are easier to sell in small amounts and are recognised worldwide."),
+    ("Choose a size", "Smaller pieces cost more per gram but give flexibility when selling part of your holding."),
+    ("Pick a reputable seller", "Use a bank, a national mint, an established bullion dealer or a refiner, with a physical address and clear buy back prices."),
+    ("Compare the premium", "Convert each quote into a percentage above the spot value of the gold it contains."),
+    ("Pay and get a full invoice", "The invoice should show the product, weight, fineness, serial number for bars, price and any tax."),
+    ("Check the item on arrival", "Match the weight, fineness, serial number and packaging to the invoice before you sign for delivery."),
+    ("Store and insure it", "Decide between a home safe, a bank box or a professional vault, and confirm insurance cover."),
+]
+
+guide("how-to-buy-physical-gold", "How to buy physical gold: a step by step guide", "Buying physical gold",
+      "How to buy gold bars and coins safely: choosing a product and size, finding a reputable seller, comparing premiums, checking the invoice and storing your gold.",
+      "tola", 9, EX + f'''
+<p><strong>To buy physical gold, choose bars or coins of 999 or 999.9 fineness, buy from a reputable bank, mint or bullion dealer, compare prices as a premium over the spot value, and keep a full invoice.</strong> Then plan where to store and insure it. The steps below take you through each part, with the checks that protect you from overpaying or buying a fake.</p>
+
+<h2>Step by step</h2>
+<ol>{"".join(f"<li><strong>{a}.</strong> {b}</li>" for a, b in _steps)}</ol>
+
+<h2>Investment gold and jewellery are different</h2>
+<p>Investment bars and coins are priced close to the value of the gold they contain. Jewellery is priced on gold plus making charges and often tax, and the making charge is not paid back when you sell. If your aim is to hold gold, bars and bullion coins cost much less over the metal value. See <a href="/guides/gold-making-charges-explained/">making charges explained</a>.</p>
+
+<h2>Bars or coins?</h2>
+{tbl(["", "Bars", "Bullion coins"], [
+    ["Typical fineness", "999.9 (24K)", "999.9, or 916.7 (22K) for some classic coins"],
+    ["Premium over spot", "Usually lower, falls as size rises", "Usually higher than bars of the same weight"],
+    ["Recognition", "Depends on the refiner", "Very high for major national mints"],
+    ["Selling part of a holding", "Harder with large bars", "Easy, one coin at a time"],
+    ["Tax", "Varies by country", "Some coins have tax advantages, for example UK legal tender coins and capital gains tax"]], "Bars compared with coins")}
+<p>Our guides on <a href="/guides/how-to-buy-gold-bars/">buying gold bars</a> and <a href="/guides/how-to-buy-gold-coins/">buying gold coins</a> go deeper into each.</p>
+
+<h2>Who to buy from</h2>
+<ul>
+<li><strong>National mints</strong> such as the Royal Mint, the Royal Canadian Mint and the Perth Mint sell directly in many countries.</li>
+<li><strong>Banks</strong> in some countries sell bars and coins over the counter.</li>
+<li><strong>Bullion dealers</strong> publish live buy and sell prices. Look for a long trading record, a physical address, clear policies and membership of a trade body where one exists.</li>
+<li><strong>Refiners</strong> on the LBMA Good Delivery list produce bars that are widely accepted for resale.</li>
+</ul>
+<p>Be wary of sellers who contact you first, push you to decide quickly, refuse to show a buy back price, or offer gold well below the market price.</p>
+
+<h2>How to judge the price</h2>
+<p>Every quote can be compared the same way: the price divided by the value of the pure gold in the item. At the example price, 1 troy ounce of pure gold is worth {money(SPOT)}. A 1 oz coin offered at {money(SPOT * 1.05)} carries a 5% premium. Our guide to the <a href="/guides/gold-premium-over-spot/">premium over spot</a> explains what is normal and why small items cost more per gram. Check today's spot value with the <a href="/gold-price/24k/">24K gold price</a> page.</p>
+
+<h2>Checking what you receive</h2>
+<ul>
+<li>Bars from major refiners carry the refiner's mark, weight, fineness and usually a serial number. Many small bars come sealed in a tamper evident card (an assay card).</li>
+<li>Weigh the item on an accurate scale and compare it with the stated weight. Our <a href="/tools/gold-unit-converter/">unit converter</a> handles grams, troy ounces and tola.</li>
+<li>Keep sealed packaging intact. Resellers may pay less for opened or damaged packs.</li>
+<li>Learn the signs of fakes in <a href="/guides/how-to-spot-fake-gold-bars/">how to spot fake gold bars</a>.</li>
+</ul>
+
+<h2>Storage and insurance</h2>
+<p>Gold kept at home needs a secure safe and usually a specific insurance cover. Bank boxes and professional vaults add a yearly cost. Compare options in <a href="/guides/how-to-store-gold-safely/">how to store gold safely</a>.</p>
+
+<h2>Tax</h2>
+<p>Tax on physical gold depends on where you live. In the UK and the EU, investment gold that meets the legal definition is exempt from VAT. In India, gold bars and coins carry 3% GST. Capital gains rules also differ. Check the current rules with your tax authority before you buy.</p>''',
+      faqs=[("Where is the safest place to buy physical gold?", "From a national mint, a bank or an established bullion dealer that publishes buy and sell prices, has a physical address and gives a full invoice."),
+            ("Is it better to buy gold bars or coins?", "Bars usually cost less over the gold value, while coins are easier to recognise and to sell one at a time. Many buyers hold some of each."),
+            ("How much more than spot will I pay for physical gold?", "It depends on the product and size. Large bars carry small premiums and small bars and coins carry larger ones. Compare quotes as a percentage above the spot value."),
+            ("Do I need to declare physical gold I buy?", "Rules differ by country, especially for carrying gold across borders. Check customs and tax rules where you live.")],
+      tools=[("/gold-price/24k/", "24K gold price today"), ("/tools/gold-unit-converter/", "Unit Converter"), ("/tools/gold-value-calculator/", "Gold Value Calculator")],
+      keyfigs=[("Bar fineness", "999.9"), ("1 troy ounce", "31.1035 g"), ("Main check", "Premium over spot")],
+      howto=_steps, date="2026-12-06", cat="howto")

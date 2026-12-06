@@ -1,7 +1,6 @@
 {
   "name": "goldtally",
   "private": true,
-  "type": "module",
   "description": "Gold Tally International static site and Netlify Functions",
   "dependencies": {
     "@netlify/blobs": "^8.1.0"

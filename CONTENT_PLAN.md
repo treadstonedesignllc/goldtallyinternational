@@ -9,8 +9,10 @@ Order = expected search demand and fit with existing tools. Each guide must link
 - [x] gold-making-charges-explained | "making charges on gold" | percentage vs per gram vs flat, wastage, how to compare | tools: Jewellery Price
 - [x] check-bis-hallmark-huid | "HUID check" | BIS logo, purity grade, six digit HUID, BIS Care app | tools: Karat and Purity
 - [ ] ten-tola-bar-guide | "10 tola gold bar" | 116.638 g, 999.9, where traded, premium over spot | tools: Unit Converter
-- [ ] gold-bar-sizes-explained | "gold bar sizes" | 1 g to 1 kg, tola bars, tael bars, LBMA 400 oz | tools: Unit Converter
-- [ ] gold-coins-guide | "best known gold coins" | Krugerrand, Maple Leaf, Britannia, Eagle, Sovereign, Centenario, fine gold content table | tools: Gold Value Calculator
+- [x] gold-bar-sizes-explained | "gold bar sizes" | 1 g to 1 kg, tola bars, tael bars, LBMA 400 oz | tools: Unit Converter
+  Skipped: covered by how-to-buy-gold-bars.
+- [x] gold-coins-guide | "best known gold coins" | Krugerrand, Maple Leaf, Britannia, Eagle, Sovereign, Centenario, fine gold content table | tools: Gold Value Calculator
+  Skipped: covered by how-to-buy-gold-coins.
 - [ ] white-gold-vs-yellow-gold | "white gold vs yellow gold" | alloys, rhodium plating, value by karat | tools: Karat and Purity
 - [ ] rose-gold-explained | "what is rose gold" | copper alloy, karats, value | tools: Karat and Purity
 - [ ] carat-vs-karat | "carat vs karat" | purity vs gemstone weight | tools: Karat and Purity
@@ -28,7 +30,8 @@ Order = expected search demand and fit with existing tools. Each guide must link
 - [ ] zakat-on-silver | "zakat on silver" | 595 g nisab, 2.5%, worked example | tools: Zakat on Gold
 - [ ] how-to-clean-gold-jewellery | "clean gold jewellery" | safe methods, what to avoid with stones | tools: none required, link hallmark guide
 - [ ] gold-purity-tests-explained | "XRF gold test" | XRF, acid, electronic testers, fire assay | tools: Karat and Purity
-- [ ] digital-gold-explained | "digital gold" | how it works, storage, fees, questions to ask (no advice) | tools: Gold Savings Planner
+- [x] digital-gold-explained | "digital gold" | how it works, storage, fees, questions to ask (no advice) | tools: Gold Savings Planner
+  Skipped: covered by how-to-buy-gold-online-safely and gold-etfs-explained.
 - [ ] lbma-gold-price-explained | "LBMA gold price" | auctions, benchmark, spot vs fix | tools: Live Gold Price
 - [ ] gold-weight-units-around-the-world | "gold weight units" | tola, tael, baht, pawn, bhori, mithqal, chi | tools: Unit Converter
 - [ ] mithqal-to-grams | "mithqal to grams" | 4.25 g in the zakat calculation, regional variants with their sources | tools: Unit Converter, Zakat

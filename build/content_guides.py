@@ -17,12 +17,12 @@ def tbl(head, rows, cap=""):
 G = []  # guide metadata for cards
 
 
-def guide(slug, title, seo, desc, kind, minutes, body, faqs=None, tools=None, keyfigs=None, howto=None, date=None, updated=None):
+def guide(slug, title, seo, desc, kind, minutes, body, faqs=None, tools=None, keyfigs=None, howto=None, date=None, updated=None, cat="article"):
     if any(x['slug'] == slug for x in G):
         raise ValueError('duplicate guide slug: ' + slug)
     pub = date or TODAY
     mod = updated or pub
-    G.append(dict(slug=slug, title=title, desc=desc, kind=kind, minutes=minutes, date=pub, seq=len(G)))
+    G.append(dict(slug=slug, title=title, desc=desc, kind=kind, minutes=minutes, date=pub, seq=len(G), cat=cat))
     path = f"/guides/{slug}/"
     faq_html = ""
     schema = [{"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc,
@@ -444,8 +444,9 @@ _AZ = sorted(G, key=lambda x: x["title"].lower())
 page("/guides/", "Gold guides: prices, karats, zakat and selling", "Clear, sourced guides on gold prices, karats, hallmarks, tola and vori, jewellery pricing, zakat, buying and selling gold in every country.",
      f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>Gold guides</h1><p class="lede">Plain explanations with the working shown. Each guide links to the calculator that does the maths for you with today's price. New guides are added every day.</p></div>
 <div class="art">{art.art_karat()}</div></div></section>
-<section class="band band-ink"><div class="wrap"><div class="sec-head"><div><h2>Latest guides</h2></div><a class="btn" href="/guides/feed.xml">RSS feed</a></div>{cards(_ALL[:24])}</div></section>
-<section class="band"><div class="wrap"><div class="sec-head"><div><h2>All {len(G)} guides, A to Z</h2></div></div>
+<section class="band band-ink"><div class="wrap"><div class="sec-head"><div><h2>How-to guides</h2><p>Step by step: investing in gold, buying bars and coins, storing and selling.</p></div></div>{cards([x for x in _ALL if x["cat"] == "howto"][:12])}</div></section>
+<section class="band"><div class="wrap"><div class="sec-head"><div><h2>Latest articles</h2><p>Prices, karats, hallmarks and local markets explained.</p></div><a class="btn" href="/guides/feed.xml">RSS feed</a></div>{cards([x for x in _ALL if x["cat"] != "howto"][:12])}</div></section>
+<section class="band band-cream2"><div class="wrap"><div class="sec-head"><div><h2>All {len(G)} guides, A to Z</h2></div></div>
 <ul class="az">{"".join(f'<li><a href="/guides/{x["slug"]}/">{x["title"]}</a></li>' for x in _AZ)}</ul></div></section>''',
      schema=[{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Gold Tally International guides", "url": DOMAIN + "/guides/",
               "hasPart": [{"@type": "Article", "headline": x["title"], "url": f'{DOMAIN}/guides/{x["slug"]}/'} for x in _ALL[:100]]}],

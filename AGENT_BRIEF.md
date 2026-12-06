@@ -1,6 +1,9 @@
-# Brief for the daily writer (Gold Tally International)
+# Brief for the daily writers (Gold Tally International)
 
-Each daily run publishes FIVE finished, sourced guides to www.goldtallyinternational.com.
+Two daily streams publish to www.goldtallyinternational.com/guides/:
+- **Articles:** FIVE a day from CONTENT_PLAN.md (prices, karats, hallmarks, units, local markets). File names `YYYY-MM-DD-NN-slug.py`.
+- **How-to guides:** TEN a day from GUIDES_PLAN.md (investing in gold, buying, storing, checking, selling, inheriting). File names `YYYY-MM-DD-gNN-slug.py`, and pass `cat="howto"` to guide(). Use `howto=[...]` steps when the guide is a sequence.
+Everything below applies to both streams. Before pushing, run `git pull --rebase` so the two streams never overwrite each other.
 Quality comes before count: if a topic cannot meet this standard, skip it and take the next one.
 
 ## Steps
@@ -41,6 +44,7 @@ Quality comes before count: if a topic cannot meet this standard, skip it and ta
 - Never use em dashes or en dashes. Use commas, colons or "to".
 - No placeholders, no brackets to fill in later, nothing unfinished.
 - Never predict prices. Never tell readers to buy or sell. No "buy now".
+- Investment topics: explain how each option works, what it costs, who regulates it and its risks. Never recommend a product, provider or allocation, and never promise returns. Point readers to a licensed adviser for personal decisions.
 - Religious topics: explain the common method, note where schools differ, ask readers to confirm with a trusted scholar.
 - Tax, duty and customs: state the rule with its source and date, and tell readers to confirm the current rate.
 - Never invent statistics, quotes, reviews, testimonials or experts.
