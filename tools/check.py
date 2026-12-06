@@ -17,6 +17,8 @@ for f in glob.glob("**/*.html", recursive=True):
     d = re.search(r'<meta name="description" content="(.*?)"', s)
     if not t or not d: fails.append(f"{f}: missing title or description")
     if re.search(r"lorem|\[insert|TODO|TBD", s, re.I): fails.append(f"{f}: placeholder text")
+    _vis = re.sub(r"<script.*?</script>|<style.*?</style>|<[^>]+>", " ", s, flags=re.S)
+    if re.search(r"\bAI\b|(?i:artificial intelligence)", _vis + (t.group(1) if t else "") + (d.group(1) if d else "")) and not re.search(r"\bAI\b", f): fails.append(f"{f}: mentions AI")
     if d and len(d.group(1)) > 160: fails.append(f"{f}: description over 160 characters")
     # article quality gate (new daily guides)
     if f.startswith("guides/") and f.count("/") == 2:

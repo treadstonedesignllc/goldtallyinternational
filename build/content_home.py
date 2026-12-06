@@ -15,7 +15,7 @@ POP = [("/gold-price/aed/", "AED", "United Arab Emirates"), ("/gold-price/inr/",
 
 HOME_FAQ = [
     ("What is My Gold Vault?", "A free tool that values every piece of gold you own. Answer five quick questions per piece, in your own units such as vori, tola or grams, and see each piece and your total valued at today's price, in your language. Use it without an account; sign in only if you want to save it."),
-    ("What is the Gold Market Signal?", "A free AI reading of the gold market. It combines a live technical analysis of the price with a brief on interest rates, the dollar, central banks, economic data and news, updated four times a day and scored from strong bearish to strong bullish. It describes conditions and is not investment advice."),
+    ("What is the Gold Market Signal?", "A free reading of the gold market from our analysis desk. It combines a live technical analysis of the price with a brief on interest rates, the dollar, central banks, economic data and news, updated four times a day and scored from strong bearish to strong bullish. It describes conditions and is not investment advice."),
     ("What is the gold price per gram today?", "The price bar at the top of every page shows 24K, 22K, 21K, 18K and 14K gold per gram in your chosen currency, with its source. The live gold price page has per tola, per ounce and per kilo prices in 36 currencies."),
     ("How is the price of 22K gold calculated?", "Take the price of one gram of pure gold and multiply by 0.9167. Pure gold per gram is the spot price per troy ounce divided by 31.1034768, converted to your currency."),
     ("Does Gold Tally International predict gold prices?", "No. We report prices with their source and time, show the working behind every calculation, and never forecast prices or tell anyone to buy or sell."),
@@ -90,10 +90,10 @@ body = f'''<div class="home2">
 <div class="h2-copy">
 <p class="sx-kicker"><span class="sx-ping"></span>Two free tools for everyone who owns or follows gold</p>
 <h1>Know what your gold is worth. <span class="sx-shine">Understand what moves it.</span></h1>
-<p class="sx-lede">Value every piece you own, in your own units and language, with My Gold Vault. Then see what is pushing the gold price today with the AI Gold Market Signal. Free, live, and no sign-up needed.</p>
+<p class="sx-lede">Value every piece you own, in your own units and language, with My Gold Vault. Then see what is pushing the gold price today with the Gold Market Signal. Free, live, and no sign-up needed.</p>
 <div class="h2-pick">
 <a class="h2-card h2-card-v" href="/my-gold/"><span class="h2-n">01</span><span class="h2-ic">{{VAULT_ICON}}</span><span><b>My Gold Vault</b><small>Value every piece you own, live</small></span><i>→</i></a>
-<a class="h2-card h2-card-s" href="/gold-market-signal/"><span class="h2-n">02</span><span class="h2-ic">{{SIGNAL_ICON}}</span><span><b>Gold Market Signal</b><small>AI reading of the market, updated daily</small></span><i>→</i></a>
+<a class="h2-card h2-card-s" href="/gold-market-signal/"><span class="h2-n">02</span><span class="h2-ic">{{SIGNAL_ICON}}</span><span><b>Gold Market Signal</b><small>A clear reading of the market, updated daily</small></span><i>→</i></a>
 </div>
 <p class="h2-trust"><span>15 languages</span><span>Vori, tola, grams and more</span><span>Sources on every figure</span></p>
 </div>
@@ -135,8 +135,8 @@ body = f'''<div class="home2">
 </div>
 <div class="rv" style="--d:120ms"><p class="h2-num">02</p><p class="sx-eye">Gold Market Signal</p>
 <h2>The gold market, read for you. Four times a day.</h2>
-<p class="h2-p">An AI analyst reads central bank decisions, economic data and financial news, and a live engine reads the price chart. Together they give one clear reading, with every reason and source shown.</p>
-<div class="hs-brief"><p class="hs-k">Latest AI brief <span id="sg-ago">{BRIEF["updated"][:10]}</span></p><b>{e(BRIEF["headline"])}</b><ul class="hs-forces">{forces}</ul></div>
+<p class="h2-p">Our analysis desk reads central bank decisions, economic data and financial news, and a live engine reads the price chart. Together they give one clear reading, with every reason and source shown.</p>
+<div class="hs-brief"><p class="hs-k">Latest market brief <span id="sg-ago">{BRIEF["updated"][:10]}</span></p><b>{e(BRIEF["headline"])}</b><ul class="hs-forces">{forces}</ul></div>
 {nxt_html}
 <div class="sx-cta"><a class="btn v-big" href="/gold-market-signal/">Open the Market Signal</a><a class="btn sx-btn-glass" href="/gold-market-signal/#how">How it works</a></div>
 <p class="sx-disc">A reading of market conditions, not advice to buy or sell.</p>
@@ -174,11 +174,11 @@ VAULT_ICON = '<svg viewBox="0 0 40 40"><rect x="5" y="7" width="30" height="26" 
 SIGNAL_ICON = '<svg viewBox="0 0 40 40"><path d="M7 28a13 13 0 0 1 26 0" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M20 28 27 16" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><circle cx="20" cy="28" r="2.6" fill="currentColor"/></svg>'
 body = body.replace("{VAULT_ICON}", VAULT_ICON).replace("{SIGNAL_ICON}", SIGNAL_ICON)
 
-page("/", "Gold price today, My Gold Vault and AI gold market signal",
-     "Value all your gold live in vori, tola or grams with My Gold Vault, and read the market with our free AI Gold Market Signal. Live prices in 36 currencies.",
+page("/", "Gold price today, My Gold Vault and gold market signal",
+     "Value all your gold live in vori, tola or grams with My Gold Vault, and read the market with our free Gold Market Signal. Live prices in 36 currencies.",
      body, schema=[
          {"@context": "https://schema.org", "@type": "Organization", "name": BRAND, "url": DOMAIN + "/", "logo": DOMAIN + "/assets/img/logo-512.png",
           "parentOrganization": {"@type": "Organization", "name": COMPANY, "url": COMPANY_URL}},
-         {"@context": "https://schema.org", "@type": "WebSite", "name": BRAND, "url": DOMAIN + "/", "description": "Value your gold live and read the gold market with AI."},
+         {"@context": "https://schema.org", "@type": "WebSite", "name": BRAND, "url": DOMAIN + "/", "description": "Value your gold live and read the gold market clearly."},
          {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in HOME_FAQ]}],
      nav=None, priority="1.0")

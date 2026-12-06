@@ -42,6 +42,7 @@ Quality comes before count: if a topic cannot meet this standard, skip it and ta
 - The audience is the whole world. Plain, calm, exact English. No filler, no cliches, no hype, no AI phrasing
   ("in today's world", "delve", "navigate", "unlock", "game changer" and the like).
 - Never use em dashes or en dashes. Use commas, colons or "to".
+- Never mention AI or artificial intelligence when describing Gold Tally International or its tools. The market tool is the "Gold Market Signal" from "our analysis desk".
 - No placeholders, no brackets to fill in later, nothing unfinished.
 - Never predict prices. Never tell readers to buy or sell. No "buy now".
 - Investment topics: explain how each option works, what it costs, who regulates it and its risks. Never recommend a product, provider or allocation, and never promise returns. Point readers to a licensed adviser for personal decisions.

@@ -1,5 +1,5 @@
 /* Gold Market Signal: live technical reading, animated gauge, particle field, chart with
- * crosshair, price ladder, meters, radar, countdowns and reveal motion. The AI brief
+ * crosshair, price ladder, meters, radar, countdowns and reveal motion. The market brief
  * (fundamentals and news) is rendered into the page at build time.
  * It reads market conditions. It is not a recommendation to buy or sell. */
 (function () {

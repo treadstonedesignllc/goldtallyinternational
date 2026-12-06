@@ -1,4 +1,4 @@
-"""Gold Market Signal: an animated market command centre. A scheduled AI brief (fundamentals,
+"""Gold Market Signal: an animated market command centre. A scheduled market brief (fundamentals,
 news, calendar) is rendered into the page at build time; the technical reading, chart, meters,
 radar, price ladder, countdowns and particle field run live in the browser.
 It reads market conditions and never tells anyone to buy or sell."""
@@ -64,9 +64,9 @@ body = f'''<div id="signal" class="sx" data-fund="{f}" data-updated="{B["updated
 <section class="sx-hero"><canvas id="sx-flow" aria-hidden="true"></canvas><div class="sx-grid-bg" aria-hidden="true"></div>
 <div class="wrap sx-hero-grid">
 <div class="sx-hero-copy">{{CRUMBS}}
-<p class="sx-kicker"><span class="sx-ping"></span>AI market reading <b>·</b> updated <span id="sg-ago">{fmt_when(B["updated"])}</span></p>
+<p class="sx-kicker"><span class="sx-ping"></span>Live market reading <b>·</b> updated <span id="sg-ago">{fmt_when(B["updated"])}</span></p>
 <h1><span class="sx-shine">Gold Market</span> Signal</h1>
-<p class="sx-lede">Read the gold market the way a professional desk does. Live technical analysis of the price, combined with an AI analyst that tracks interest rates, the dollar, central banks, economic data and the news, all turned into one clear reading.</p>
+<p class="sx-lede">Read the gold market the way a professional desk does. Live technical analysis of the price, combined with a market brief from our analysis desk that tracks interest rates, the dollar, central banks, economic data and the news, all turned into one clear reading.</p>
 <div class="sx-chips">
 <div class="sx-chip"><span>Spot gold</span><b id="sg-price" class="sx-num">…</b><em id="sg-chg"></em></div>
 <div class="sx-chip"><span>Technical</span><b id="sg-tech-l">…</b><em id="sg-tech-s"></em></div>
@@ -90,7 +90,7 @@ body = f'''<div id="signal" class="sx" data-fund="{f}" data-updated="{B["updated
 
 <section class="sx-sec sx-dark" id="forces"><div class="wrap">
 <div class="sx-head rv"><p class="sx-eye">Balance of forces</p><h2>What is pushing gold up, and what is holding it down</h2>
-<p>Our AI analyst weighs every major force on the gold price and places it on the scale. Heavier blocks matter more right now.</p></div>
+<p>Our analysis desk weighs every major force on the gold price and places it on the scale. Heavier blocks matter more right now.</p></div>
 <div class="sx-scale rv" style="--tilt:{tilt}deg">
 <div class="sx-beam"><div class="sx-pan sx-pan-l"><p>Bearish forces <b>{wr}</b></p>{blocks(bear, "dn")}</div><div class="sx-pan sx-pan-r"><p>Bullish forces <b>{wb}</b></p>{blocks(bull, "up")}</div></div>
 <div class="sx-pivot"><span></span></div>
@@ -100,7 +100,7 @@ body = f'''<div id="signal" class="sx" data-fund="{f}" data-updated="{B["updated
 </div></section>
 
 <section class="sx-sec sx-brief-sec"><div class="wrap sx-briefgrid">
-<div class="sx-brief rv"><div class="sx-ai"><div class="sx-orb"><i></i><i></i><i></i></div><div><b>AI analyst brief</b><span>{fmt_when(B["updated"])}</span></div><div class="sx-wave" aria-hidden="true">{"<i></i>" * 14}</div></div>
+<div class="sx-brief rv"><div class="sx-ai"><div class="sx-orb"><i></i><i></i><i></i></div><div><b>Market brief</b><span>{fmt_when(B["updated"])}</span></div><div class="sx-wave" aria-hidden="true">{"<i></i>" * 14}</div></div>
 <h2 id="sx-type">{e(B["headline"])}</h2>
 <p class="sx-sum">{e(B["summary"])}</p><p class="sx-pn">{e(B["price_note"])}</p></div>
 <div class="sx-watch rv" style="--d:100ms"><h3>What to watch next</h3><ol>{watch}</ol></div>
@@ -126,7 +126,7 @@ body = f'''<div id="signal" class="sx" data-fund="{f}" data-updated="{B["updated
 
 <section class="sx-sec"><div class="wrap sx-two">
 <div><div class="sx-head rv"><p class="sx-eye sx-eye-d">News pulse</p><h2>The stories behind the reading</h2></div><ol class="sx-tl">{news}</ol></div>
-<div><div class="sx-head rv"><p class="sx-eye sx-eye-d">Reading history</p><h2>How the fundamentals have shifted</h2><p>Each bar is one AI brief, oldest on the left. Green above the line is bullish, red below is bearish.</p></div>
+<div><div class="sx-head rv"><p class="sx-eye sx-eye-d">Reading history</p><h2>How the fundamentals have shifted</h2><p>Each bar is one market brief, oldest on the left. Green above the line is bullish, red below is bearish.</p></div>
 <div class="sx-hist rv"><div class="sx-hbars">{hbars}</div><div class="sx-hzero"></div></div></div>
 </div></section>
 
@@ -135,7 +135,7 @@ body = f'''<div id="signal" class="sx" data-fund="{f}" data-updated="{B["updated
 <div class="sx-flow rv"><svg viewBox="0 0 900 40" aria-hidden="true" preserveAspectRatio="none"><path d="M150 20 H750" class="sx-fl"/><path d="M150 20 H750" class="sx-fl-dash"/></svg>
 <div class="sx-steps">
 <div class="sx-step"><span>1</span><h3>Live technicals</h3><p>Six checks on daily closes: the 50-day and 200-day averages, their crossover, MACD, the 14-day RSI and 20-day momentum. Scored from −2 to +2.</p></div>
-<div class="sx-step"><span>2</span><h3>AI fundamentals</h3><p>Four times a day our AI analyst reads central bank and government releases, the economic calendar and financial news, weighs each force and scores the backdrop from −2 to +2.</p></div>
+<div class="sx-step"><span>2</span><h3>Fundamentals and news</h3><p>Four times a day our analysis desk reads central bank and government releases, the economic calendar and financial news, weighs each force and scores the backdrop from −2 to +2.</p></div>
 <div class="sx-step"><span>3</span><h3>One reading</h3><p>The two scores are averaged. When both point the same way agreement is high; when they disagree it is low. Every reason and source is shown.</p></div>
 </div></div>
 <p class="sx-scale-key rv">Readings: −2 to −1.2 strong bearish · −1.2 to −0.4 bearish · −0.4 to +0.4 neutral · +0.4 to +1.2 bullish · +1.2 to +2 strong bullish. Full details in our <a href="/methodology/">methodology</a>.</p>
@@ -151,17 +151,17 @@ body = f'''<div id="signal" class="sx" data-fund="{f}" data-updated="{B["updated
 </div>
 <script src="{{SIGNAL_JS}}" defer></script>'''
 
-faqs = [("What does the gold market signal show?", "A score from strong bearish to strong bullish that combines a live technical reading of the gold price with an AI brief on interest rates, the dollar, central banks, economic data and news."),
+faqs = [("What does the gold market signal show?", "A score from strong bearish to strong bullish that combines a live technical reading of the gold price with a brief on interest rates, the dollar, central banks, economic data and news."),
         ("Is the gold market signal a buy or sell recommendation?", "No. It describes market conditions. It does not tell anyone to buy, sell or hold, and it is not investment advice."),
-        ("How often is the gold signal updated?", "The technical reading recalculates every time the page opens, and the spot price refreshes every minute. The AI brief on fundamentals and news is updated four times a day."),
+        ("How often is the gold signal updated?", "The technical reading recalculates every time the page opens, and the spot price refreshes every minute. The market brief on fundamentals and news is updated four times a day."),
         ("Where does the data come from?", "Daily gold prices from xaus.com, and official sources such as the US Federal Reserve, the US Bureau of Labor Statistics and the World Gold Council, plus financial news. Each item links to its source.")]
 body = body.replace("[[FAQ]]", '<section class="sx-sec sx-faq"><div class="wrap narrow"><h2>Questions</h2>' + "".join(f"<details class=faq><summary>{q}</summary><p>{a}</p></details>" for q, a in faqs) + "</div></section>")
 
-page("/gold-market-signal/", "Gold market signal today: AI analysis of trend and news",
-     "Free AI gold market signal: a live technical reading plus analysis of rates, the dollar, central banks and news, scored bearish to bullish with sources shown.",
+page("/gold-market-signal/", "Gold market signal today: analysis of trend and news",
+     "Free gold market signal: a live technical reading plus analysis of rates, the dollar, central banks and news, scored bearish to bullish with sources shown.",
      body,
      schema=[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Gold Market Signal", "url": DOMAIN + "/gold-market-signal/",
               "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
-              "description": "AI reading of the gold market combining live technical analysis with a regularly updated brief on fundamentals and news.", "dateModified": B["updated"]},
+              "description": "Reading of the gold market combining live technical analysis with a regularly updated brief on fundamentals and news.", "dateModified": B["updated"]},
              {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]}],
      crumbs=[(None, "Gold market signal")], nav="signal", priority="0.9")
