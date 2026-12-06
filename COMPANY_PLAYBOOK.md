@@ -50,5 +50,16 @@ Be the place people worldwide go to know what their gold is worth (My Gold Vault
 3. In the repository, move topics up CONTENT_PLAN.md and GUIDES_PLAN.md that match queries with impressions but no page, add new topics for rising queries, and add a short "Growth notes" entry with the date and figures to the CEO log.
 4. Do not change any Search Console settings. Commit "Growth review <date>" and push.
 
+## Revenue plan
+Live now (2026-12-07):
+- /partners/: Featured jeweller USD 49 per city per month, Market Signal sponsor USD 299 per month, white-label widget USD 19 per month, gold data API from USD 99 per month. Enquiries arrive through the Netlify form "partners". Invoiced by Treadstone Design LLC.
+- /tools/gold-price-widget/: free embeddable widget with a link back to us. Every install is a backlink and a sales lead for the white-label plan.
+- Sponsored listing slots on every city page: featured("<slug>") reads src/static/data/partners.json. Add an entry only for a signed and paid partner, always labelled Sponsored.
+Next, needing the owner's identity or bank details (agents must never sign up or enter these):
+- Google AdSense: apply once the site has about 30 days of steady publishing. Ads must stay out of calculators, the vault and the Signal analysis.
+- Affiliate programmes for the how-to guides, with clear labels: BullionVault referral programme (25% of its commission), BullionStar, and an Awin or ShareASale account for dealers such as BGASC and Pure. Links only in buying guides, labelled, never in calculators.
+Rules: every paid placement is labelled; sponsors never influence prices, tools or the market analysis; no "buy now" language even in sponsored slots.
+
 ## CEO log
+- 2026-12-07: Revenue launch: partner packages page with enquiry form, free gold price widget, sponsored slots on city pages.
 - 2026-12-06: Launched two flagship tools on the homepage, Gold Market Signal, daily writers (15 a day), Search Console verified and sitemap submitted (93 pages found), IndexNow on deploy, llms.txt, facts page, city page plan, daily report archive, local rates file.
