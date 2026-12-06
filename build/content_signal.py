@@ -116,7 +116,7 @@ body = f'''<div id="signal" class="signal" data-fund="{f}" data-updated="{B["upd
 <h2>Important: this is not investment advice</h2>
 <p>The Gold Market Signal describes market conditions using public data and an automated analysis. It is general information for everyone, not a personal recommendation, and it does not tell you to buy, sell or hold gold or any product. {BRAND} is not licensed to give investment advice. Readings can be wrong, can change quickly and do not predict future prices. Gold prices can fall as well as rise, and trading with leverage, such as futures, CFDs or margin accounts, can lose more than your deposit. Make your own decisions and speak to a licensed financial adviser in your country before you invest or trade.</p>
 <p class="sm">Price data: xaus.com. News and data sources are linked beside each item.</p>
-<p class="mt2"><a class="btn" href="/alerts/">Get a free gold price alert</a> <a class="btn btn-ghost" href="/guides/how-to-invest-in-gold/">How to invest in gold</a></p>
+<p class="mt2"><a class="btn" href="/alerts/">Get a free gold price alert</a> <a class="btn btn-line" href="/guides/how-to-invest-in-gold/">How to invest in gold</a></p>
 </div></section>
 </div>
 <script src="{{SIGNAL_JS}}" defer></script>'''
