@@ -1,107 +1,124 @@
 {
-  "updated": "2026-12-06T14:30:00Z",
-  "price_note": "Spot gold ended Friday 4 December near $3,770 to $3,790 an ounce, up a little over 3% on the week.",
+  "updated": "2026-12-06T18:20:00Z",
+  "price_note": "Spot gold traded near $3,795 an ounce late on Friday 4 December, about 6.4% above where it opened the week at $3,654.",
   "fundamental": {
     "score": 0.0,
     "confidence": "Low"
   },
-  "headline": "Gold has bounced after a hard November, but a Fed rate rise this week keeps the backdrop mixed",
-  "summary": "Gold recovered about 3% last week after November's sell-off, helped by a weaker than expected US jobs report and steady buying by central banks. Against that, the Federal Reserve is widely expected to raise interest rates again on 9 December, and US 10-year Treasury yields near 5% and a firm dollar raise the cost of holding a metal that pays no interest. Weighed together, these forces are evenly balanced, so our fundamental reading is neutral. The rate decision and new Fed projections on 9 December and US inflation data on 10 December are the next big tests.",
+  "headline": "Gold ends a strong week near $3,795 as markets await an expected Fed rate rise on 9 December",
+  "summary": "Gold rose about 6.4% last week, from a low near $3,571 on Tuesday to near $3,795 on Friday, after US payrolls unexpectedly fell by 6,000 in November. Central banks also kept buying, with a net 40 tonnes added in October. Against that, futures markets fully price a Fed rate rise on 9 December, and the dollar near a 20-month high with 10-year Treasury yields near 5.1% raise the cost of holding a metal that pays no interest. Weighed together, these forces are evenly balanced, so our fundamental reading is neutral. The Fed decision and projections on 9 December and US inflation data on 10 December are the next big tests.",
   "factors": [
     {
       "name": "US interest rates",
       "direction": "bearish",
       "weight": 3,
-      "detail": "Most economists in a Reuters poll expect the Fed to raise its key rate on 9 December and again early in 2027. Higher rates make interest-paying assets more attractive than gold.",
+      "detail": "Futures markets fully price a 0.25 percentage point Fed rate rise on 9 December, with about a 10% chance of 0.5, and about a 75% chance that the policy rate reaches 4.50% to 4.75% by the end of 2027. Higher rates make interest-paying assets more attractive than gold.",
       "source": {
-        "title": "Reuters via Kitco: Fed to raise interest rates this month and again early next year",
-        "url": "https://www.kitco.com/news/off-the-wire/2026-12-02/fed-raise-interest-rates-month-and-again-early-next-year"
+        "title": "FXStreet: Gold weekly forecast, Fed decision and US CPI",
+        "url": "https://www.fxstreet.com/analysis/gold-weekly-forecast-fed-policy-decision-us-cpi-to-dictate-direction-into-year-end-202612041433"
       }
     },
     {
       "name": "Bond yields and the dollar",
       "direction": "bearish",
       "weight": 2,
-      "detail": "US 10-year Treasury yields have been testing 5% and the dollar index has been near 20-month highs, both of which usually weigh on gold priced in dollars.",
+      "detail": "The US dollar index reached a 20-month high near 105.2 on 3 December and the US 10-year Treasury yield stood near 5.07%. A strong dollar and high yields usually weigh on gold priced in dollars.",
       "source": {
-        "title": "FXStreet: navigating the December Fed after a bruising November",
-        "url": "https://www.fxstreet.com/analysis/gold-bitcoin-and-oil-navigating-the-december-fed-gauntlet-after-a-bruising-november-202612010924"
+        "title": "FXStreet: USD hits new 20-month high",
+        "url": "https://www.fxstreet.com/news/gold-soars-as-bitcoin-plunges-11-usd-hits-new-20-month-high-202612031945"
       }
     },
     {
       "name": "US jobs data",
       "direction": "bullish",
       "weight": 2,
-      "detail": "November payrolls came in weaker than expected, which eased fears that rates will stay high for longer and lifted gold on Friday.",
+      "detail": "US employers cut 6,000 jobs in November against forecasts of about 90,000 added, and October was revised down to 144,000 from 165,000. Weaker hiring eases pressure for rates to stay high for longer.",
       "source": {
-        "title": "Business Recorder (Reuters): gold higher as weak US jobs data eases higher-rate worries",
-        "url": "https://www.brecorder.com/news/40452279"
+        "title": "Kitco: Wall Street abandons bearish bias after gold flirts with $3,800",
+        "url": "https://www.kitco.com/news/article/2026-12-04/wall-street-abandons-bearish-bias-after-gold-flirts-3800-main-street"
       }
     },
     {
       "name": "Central bank buying",
       "direction": "bullish",
       "weight": 2,
-      "detail": "Central banks bought 321 tonnes of gold in the third quarter, well above their five-year quarterly average, with Poland and China leading reported purchases.",
+      "detail": "Central banks added a net 40 tonnes of gold in October, the seventh month in a row of net buying. China added 26 tonnes and Poland 17 tonnes, while Russia sold 9 tonnes.",
       "source": {
-        "title": "World Gold Council: Gold Demand Trends Q3 2026, central banks",
-        "url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026/central-banks"
+        "title": "World Gold Council: Central bank gold buying marches on in October",
+        "url": "https://www.gold.org/goldhub/gold-focus/2026/12/central-bank-gold-buying-marches-october"
       }
     },
     {
-      "name": "Geopolitical risk",
+      "name": "Market sentiment",
       "direction": "bullish",
       "weight": 1,
-      "detail": "Continuing tensions in the Middle East were cited as one reason buyers returned to precious metals last week.",
+      "detail": "In Kitco's weekly survey, 5 of 11 Wall Street analysts were bullish on gold and 2 were bearish, a shift away from the bearish view after November's fall.",
       "source": {
-        "title": "PMI: The precious metals week in review, 4 December 2026",
-        "url": "https://blog.pmi.ky/2026/12/05/the-precious-metals-week-in-review-december-4th-2026/"
+        "title": "Kitco: weekly gold survey, 4 December 2026",
+        "url": "https://www.kitco.com/news/article/2026-12-04/wall-street-abandons-bearish-bias-after-gold-flirts-3800-main-street"
+      }
+    },
+    {
+      "name": "US inflation",
+      "direction": "neutral",
+      "weight": 1,
+      "detail": "November consumer prices are forecast flat on the month, with core prices up 0.2%. The release on 10 December could push rate expectations either way.",
+      "source": {
+        "title": "FXStreet: Gold weekly forecast, Fed decision and US CPI",
+        "url": "https://www.fxstreet.com/analysis/gold-weekly-forecast-fed-policy-decision-us-cpi-to-dictate-direction-into-year-end-202612041433"
       }
     }
   ],
   "news": [
     {
-      "date": "2026-12-06",
-      "title": "Gold heads for a second weekly gain after weak US jobs data",
-      "source": "Business Recorder (Reuters)",
-      "url": "https://www.brecorder.com/news/40452279",
+      "date": "2026-12-04",
+      "title": "US payrolls fall by 6,000 in November against forecasts of a 90,000 gain",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/analysis/gold-weekly-forecast-fed-policy-decision-us-cpi-to-dictate-direction-into-year-end-202612041433",
       "impact": "bullish",
       "why": "Weaker hiring lowers the chance of rates staying high for longer."
     },
     {
-      "date": "2026-12-02",
-      "title": "Economists expect Fed rate rises in December and early 2027",
-      "source": "Kitco (Reuters poll)",
-      "url": "https://www.kitco.com/news/off-the-wire/2026-12-02/fed-raise-interest-rates-month-and-again-early-next-year",
+      "date": "2026-12-04",
+      "title": "Wall Street analysts drop their bearish stance as gold nears $3,800",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-04/wall-street-abandons-bearish-bias-after-gold-flirts-3800-main-street",
+      "impact": "bullish",
+      "why": "Fewer analysts are bearish after gold's 6% weekly rise."
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Markets fully price a 0.25 point Fed rate rise and see more in 2027",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/analysis/gold-weekly-forecast-fed-policy-decision-us-cpi-to-dictate-direction-into-year-end-202612041433",
       "impact": "bearish",
       "why": "Rising rates increase the cost of holding gold."
     },
     {
-      "date": "2026-12-02",
-      "title": "Gold climbs ahead of next week's Fed decision; LBMA adds a recycled-gold refiner",
-      "source": "USAGOLD",
-      "url": "https://www.usagold.com/daily-precious-metals-market-report-december-2-2026/",
-      "impact": "neutral",
-      "why": "Gold is recovering but remains well below where it started 2026."
+      "date": "2026-12-03",
+      "title": "Central banks add a net 40 tonnes of gold in October, led by China and Poland",
+      "source": "World Gold Council",
+      "url": "https://www.gold.org/goldhub/gold-focus/2026/12/central-bank-gold-buying-marches-october",
+      "impact": "bullish",
+      "why": "Seven months of net official buying support demand."
     },
     {
-      "date": "2026-12-01",
-      "title": "Dollar near 20-month highs and 10-year yields near 5% after sticky inflation",
+      "date": "2026-12-03",
+      "title": "Dollar index reaches a 20-month high as 10-year yields hold near 5.07%",
       "source": "FXStreet",
-      "url": "https://www.fxstreet.com/analysis/gold-bitcoin-and-oil-navigating-the-december-fed-gauntlet-after-a-bruising-november-202612010924",
+      "url": "https://www.fxstreet.com/news/gold-soars-as-bitcoin-plunges-11-usd-hits-new-20-month-high-202612031945",
       "impact": "bearish",
       "why": "A strong dollar and high yields usually weigh on gold."
-    },
-    {
-      "date": "2026-11-03",
-      "title": "Central banks bought 321 tonnes of gold in the third quarter",
-      "source": "World Gold Council",
-      "url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026/central-banks",
-      "impact": "bullish",
-      "why": "Steady official buying supports demand."
     }
   ],
   "calendar": [
+    {
+      "when": "2026-12-08T13:30:00Z",
+      "event": "US international trade in goods and services for October",
+      "country": "US",
+      "why": "Trade data feed into growth estimates and the dollar.",
+      "source": "https://www.bea.gov/news/schedule"
+    },
     {
       "when": "2026-12-09T19:00:00Z",
       "event": "US Federal Reserve rate decision and new economic projections",
@@ -121,7 +138,7 @@
       "event": "US consumer price index (CPI) for November",
       "country": "US",
       "why": "Hotter inflation supports more rate rises; cooler inflation eases pressure on gold.",
-      "source": "https://www.bls.gov/schedule/news_release/cpi.htm"
+      "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
     },
     {
       "when": "2026-12-15T13:30:00Z",
@@ -131,22 +148,34 @@
       "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
     },
     {
-      "when": "2026-12-30T19:00:00Z",
-      "event": "Minutes of the December Fed meeting",
+      "when": "2026-12-16T14:15:00Z",
+      "event": "US industrial production for November",
       "country": "US",
-      "why": "Show how many officials favour further rises.",
+      "why": "A read on the strength of the economy that shapes rate expectations.",
       "source": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    },
+    {
+      "when": "2026-12-17T13:30:00Z",
+      "event": "US import and export prices for November",
+      "country": "US",
+      "why": "Another input on inflation pressure ahead of the next Fed meeting.",
+      "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
     }
   ],
   "watch": [
     "Whether the Fed raises by 0.25 or 0.5 percentage points on 9 December, and how many more rises its projections show for 2027.",
-    "US inflation on 10 December: a hotter reading would add to pressure on gold, a cooler one would ease it.",
-    "US 10-year Treasury yields around 5% and the dollar index.",
-    "Whether gold holds last week's rebound or slips back towards November's lows."
+    "US inflation on 10 December: forecasts are flat on the month and 0.2% for core prices; a hotter reading would add to pressure on gold, a cooler one would ease it.",
+    "The US 10-year Treasury yield near 5.1% and the dollar index near its 20-month high.",
+    "Whether central banks keep up their net buying after seven straight months.",
+    "Whether gold holds near $3,800 after last week's 6% rise."
   ],
   "history": [
     {
       "updated": "2026-12-06T14:30:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-06T18:20:00Z",
       "fundamental": 0.0
     }
   ]
