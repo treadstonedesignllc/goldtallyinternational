@@ -1,0 +1,229 @@
+/* Gold Tally International: country detection and language switching.
+ * Works without any network call: the visitor's country is read from the browser's time zone
+ * and language settings, confirmed by the visitor, then remembered.
+ * Elements with data-i18n="key" are translated; pages with data-i18n-full on <html> also switch direction (RTL).
+ */
+(function () {
+  var GT = window.GT = window.GT || {};
+
+  var LANGS = {
+    en: { name: "English", font: "" },
+    bn: { name: "বাংলা", font: "Noto+Sans+Bengali:wght@400;600;700" },
+    hi: { name: "हिन्दी", font: "Noto+Sans+Devanagari:wght@400;600;700" },
+    ur: { name: "اردو", font: "Noto+Naskh+Arabic:wght@400;600;700", rtl: true },
+    ar: { name: "العربية", font: "Noto+Naskh+Arabic:wght@400;600;700", rtl: true },
+    fa: { name: "فارسی", font: "Noto+Naskh+Arabic:wght@400;600;700", rtl: true },
+    tr: { name: "Türkçe" }, id: { name: "Bahasa Indonesia" }, ms: { name: "Bahasa Melayu" },
+    zh: { name: "中文" }, es: { name: "Español" }, fr: { name: "Français" },
+    pt: { name: "Português" }, ru: { name: "Русский" }, de: { name: "Deutsch" }
+  };
+  GT.LANGS = LANGS;
+
+  // Country to language (countries not listed use English)
+  var C2L = {
+    BD: "bn", IN: "hi", PK: "ur", AE: "ar", SA: "ar", QA: "ar", KW: "ar", BH: "ar", OM: "ar", EG: "ar", JO: "ar", LB: "ar", IQ: "ar",
+    SY: "ar", YE: "ar", LY: "ar", TN: "ar", DZ: "ar", MA: "ar", SD: "ar", PS: "ar", MR: "ar", IR: "fa", AF: "fa", TR: "tr", ID: "id",
+    MY: "ms", BN: "ms", CN: "zh", TW: "zh", HK: "zh", MO: "zh", SG: "en", ES: "es", MX: "es", AR: "es", CO: "es", PE: "es", CL: "es",
+    VE: "es", EC: "es", GT: "es", CU: "es", BO: "es", DO: "es", HN: "es", PY: "es", SV: "es", NI: "es", CR: "es", PA: "es", UY: "es",
+    FR: "fr", BE: "fr", SN: "fr", CI: "fr", CM: "fr", ML: "fr", BF: "fr", NE: "fr", TD: "fr", GN: "fr", BJ: "fr", TG: "fr", MG: "fr",
+    CD: "fr", CG: "fr", GA: "fr", HT: "fr", LU: "fr", MC: "fr", BR: "pt", PT: "pt", AO: "pt", MZ: "pt", CV: "pt", GW: "pt",
+    RU: "ru", BY: "ru", KZ: "ru", KG: "ru", DE: "de", AT: "de", CH: "de", LI: "de"
+  };
+  GT.C2L = C2L;
+
+  // Time zone to country, for the most common zones (fallback: language region)
+  var TZ = {
+    "Asia/Dhaka": "BD", "Asia/Kolkata": "IN", "Asia/Calcutta": "IN", "Asia/Karachi": "PK", "Asia/Dubai": "AE", "Asia/Riyadh": "SA",
+    "Asia/Qatar": "QA", "Asia/Kuwait": "KW", "Asia/Bahrain": "BH", "Asia/Muscat": "OM", "Africa/Cairo": "EG", "Asia/Amman": "JO",
+    "Asia/Beirut": "LB", "Asia/Baghdad": "IQ", "Asia/Tehran": "IR", "Asia/Kabul": "AF", "Europe/Istanbul": "TR", "Asia/Jakarta": "ID",
+    "Asia/Makassar": "ID", "Asia/Jayapura": "ID", "Asia/Kuala_Lumpur": "MY", "Asia/Singapore": "SG", "Asia/Shanghai": "CN",
+    "Asia/Hong_Kong": "HK", "Asia/Taipei": "TW", "Asia/Tokyo": "JP", "Asia/Seoul": "KR", "Asia/Manila": "PH", "Asia/Bangkok": "TH",
+    "Asia/Ho_Chi_Minh": "VN", "Asia/Kathmandu": "NP", "Asia/Colombo": "LK", "Asia/Yangon": "MM", "Europe/London": "GB",
+    "Europe/Dublin": "IE", "Europe/Paris": "FR", "Europe/Berlin": "DE", "Europe/Madrid": "ES", "Europe/Rome": "IT",
+    "Europe/Amsterdam": "NL", "Europe/Brussels": "BE", "Europe/Vienna": "AT", "Europe/Zurich": "CH", "Europe/Lisbon": "PT",
+    "Europe/Stockholm": "SE", "Europe/Oslo": "NO", "Europe/Copenhagen": "DK", "Europe/Warsaw": "PL", "Europe/Moscow": "RU",
+    "Africa/Lagos": "NG", "Africa/Nairobi": "KE", "Africa/Johannesburg": "ZA", "Africa/Casablanca": "MA", "Africa/Algiers": "DZ",
+    "Africa/Tunis": "TN", "Africa/Accra": "GH", "Africa/Addis_Ababa": "ET", "Africa/Dakar": "SN", "Africa/Abidjan": "CI",
+    "America/New_York": "US", "America/Chicago": "US", "America/Denver": "US", "America/Los_Angeles": "US", "America/Phoenix": "US",
+    "America/Anchorage": "US", "Pacific/Honolulu": "US", "America/Toronto": "CA", "America/Vancouver": "CA", "America/Edmonton": "CA",
+    "America/Winnipeg": "CA", "America/Halifax": "CA", "America/Mexico_City": "MX", "America/Sao_Paulo": "BR",
+    "America/Argentina/Buenos_Aires": "AR", "America/Bogota": "CO", "America/Lima": "PE", "America/Santiago": "CL",
+    "Australia/Sydney": "AU", "Australia/Melbourne": "AU", "Australia/Brisbane": "AU", "Australia/Perth": "AU", "Australia/Adelaide": "AU",
+    "Pacific/Auckland": "NZ"
+  };
+
+  // Country to currency (countries not listed use US dollars)
+  var C2C = {
+    BD: "BDT", IN: "INR", PK: "PKR", AE: "AED", SA: "SAR", QA: "QAR", KW: "KWD", BH: "BHD", OM: "OMR", EG: "EGP", JO: "JOD", LB: "LBP",
+    IQ: "IQD", IR: "IRR", AF: "AFN", TR: "TRY", ID: "IDR", MY: "MYR", SG: "SGD", CN: "CNY", HK: "HKD", TW: "TWD", JP: "JPY", KR: "KRW",
+    PH: "PHP", TH: "THB", VN: "VND", NP: "NPR", LK: "LKR", MM: "MMK", GB: "GBP", IE: "EUR", FR: "EUR", DE: "EUR", ES: "EUR", IT: "EUR",
+    NL: "EUR", BE: "EUR", AT: "EUR", PT: "EUR", FI: "EUR", GR: "EUR", LU: "EUR", CH: "CHF", SE: "SEK", NO: "NOK", DK: "DKK", PL: "PLN",
+    RU: "RUB", NG: "NGN", KE: "KES", ZA: "ZAR", MA: "MAD", DZ: "DZD", TN: "TND", GH: "GHS", ET: "ETB", US: "USD", CA: "CAD", MX: "MXN",
+    BR: "BRL", AR: "ARS", CO: "COP", PE: "PEN", CL: "CLP", AU: "AUD", NZ: "NZD", BN: "BND", SN: "XOF", CI: "XOF", ML: "XOF", BF: "XOF",
+    NE: "XOF", TG: "XOF", BJ: "XOF", CM: "XAF", TD: "XAF", GA: "XAF", CG: "XAF", KZ: "KZT", UZ: "UZS", MV: "MVR"
+  };
+  GT.C2C = C2C;
+
+  // Global interface strings. Vault strings live in vault.js.
+  var D = {
+    nav_prices: { bn: "আজকের দাম", hi: "आज के भाव", ur: "آج کے نرخ", ar: "الأسعار المباشرة", fa: "قیمت لحظه‌ای", tr: "Canlı fiyatlar", id: "Harga langsung", ms: "Harga semasa", zh: "实时 Gold 价格", es: "Precios en vivo", fr: "Prix en direct", pt: "Preços ao vivo", ru: "Цены онлайн", de: "Live-Preise" },
+    nav_tools: { bn: "টুলস", hi: "टूल्स", ur: "ٹولز", ar: "الأدوات", fa: "ابزارها", tr: "Araçlar", id: "Alat", ms: "Alat", zh: "工具", es: "Herramientas", fr: "Outils", pt: "Ferramentas", ru: "Инструменты", de: "Rechner" },
+    nav_guides: { bn: "গাইড", hi: "गाइड", ur: "رہنما", ar: "الأدلة", fa: "راهنماها", tr: "Rehberler", id: "Panduan", ms: "Panduan", zh: "指南", es: "Guías", fr: "Guides", pt: "Guias", ru: "Руководства", de: "Ratgeber" },
+    nav_method: { bn: "পদ্ধতি", hi: "कार्यप्रणाली", ur: "طریقہ کار", ar: "المنهجية", fa: "روش‌شناسی", tr: "Yöntem", id: "Metodologi", ms: "Metodologi", zh: "方法", es: "Metodología", fr: "Méthodologie", pt: "Metodologia", ru: "Методология", de: "Methodik" },
+    nav_about: { bn: "আমাদের সম্পর্কে", hi: "हमारे बारे में", ur: "ہمارے بارے میں", ar: "من نحن", fa: "درباره ما", tr: "Hakkımızda", id: "Tentang", ms: "Tentang", zh: "关于", es: "Acerca de", fr: "À propos", pt: "Sobre", ru: "О нас", de: "Über uns" },
+    nav_alerts: { bn: "দামের সতর্কতা", hi: "भाव अलर्ट", ur: "قیمت الرٹ", ar: "تنبيهات الأسعار", fa: "هشدار قیمت", tr: "Fiyat uyarıları", id: "Peringatan harga", ms: "Amaran harga", zh: "价格提醒", es: "Alertas de precio", fr: "Alertes de prix", pt: "Alertas de preço", ru: "Уведомления", de: "Preisalarme" },
+    nav_vault: { bn: "আমার Gold", hi: "मेरा Gold", ur: "میرا Gold", ar: "Gold الخاص بي", fa: "Gold من", tr: "Gold'um", id: "Gold Saya", ms: "Gold Saya", zh: "我的 Gold", es: "Mi Gold", fr: "Mon Gold", pt: "Meu Gold", ru: "Мой Gold", de: "Mein Gold" },
+    live: { bn: "লাইভ", hi: "लाइव", ur: "لائیو", ar: "مباشر", fa: "زنده", tr: "Canlı", id: "Langsung", ms: "Langsung", zh: "实时", es: "En vivo", fr: "En direct", pt: "Ao vivo", ru: "Онлайн", de: "Live" },
+    ask_title: { bn: "মনে হচ্ছে আপনি {c} থেকে দেখছেন", hi: "लगता है आप {c} से देख रहे हैं", ur: "لگتا ہے آپ {c} سے دیکھ رہے ہیں", ar: "يبدو أنك تتصفح من {c}", fa: "به نظر می‌رسد از {c} بازدید می‌کنید", tr: "{c} konumundan geliyor gibisiniz", id: "Sepertinya Anda berada di {c}", ms: "Nampaknya anda berada di {c}", zh: "您似乎在{c}", es: "Parece que nos visitas desde {c}", fr: "Vous semblez être en {c}", pt: "Parece que você está em {c}", ru: "Похоже, вы находитесь в стране: {c}", de: "Sie scheinen in {c} zu sein" },
+    ask_body: { en: "Choose your country to see prices in your currency and local units.", bn: "আপনার দেশ বেছে নিন, তাহলে দাম আপনার মুদ্রা ও স্থানীয় এককে দেখাবে।", hi: "अपना देश चुनें ताकि भाव आपकी मुद्रा और स्थानीय इकाइयों में दिखें।", ur: "اپنا ملک منتخب کریں تاکہ قیمتیں آپ کی کرنسی اور مقامی اکائیوں میں نظر آئیں۔", ar: "اختر بلدك لعرض الأسعار بعملتك ووحداتك المحلية.", fa: "کشور خود را انتخاب کنید تا قیمت‌ها با واحد پول و واحدهای محلی شما نمایش داده شوند.", tr: "Fiyatları kendi para biriminiz ve yerel birimlerinizle görmek için ülkenizi seçin.", id: "Pilih negara Anda untuk melihat harga dalam mata uang dan satuan lokal.", ms: "Pilih negara anda untuk melihat harga dalam mata wang dan unit tempatan.", zh: "选择您的国家，以本地货币和单位查看价格。", es: "Elige tu país para ver los precios en tu moneda y unidades locales.", fr: "Choisissez votre pays pour voir les prix dans votre devise et vos unités locales.", pt: "Escolha seu país para ver os preços na sua moeda e unidades locais.", ru: "Выберите страну, чтобы видеть цены в вашей валюте и местных единицах.", de: "Wählen Sie Ihr Land, um Preise in Ihrer Währung und Ihren Einheiten zu sehen." },
+    ask_yes: { en: "Continue", bn: "চালিয়ে যান", hi: "जारी रखें", ur: "جاری رکھیں", ar: "متابعة", fa: "ادامه", tr: "Devam", id: "Lanjutkan", ms: "Teruskan", zh: "继续", es: "Continuar", fr: "Continuer", pt: "Continuar", ru: "Продолжить", de: "Weiter" },
+    ask_country: { en: "Country", bn: "দেশ", hi: "देश", ur: "ملک", ar: "البلد", fa: "کشور", tr: "Ülke", id: "Negara", ms: "Negara", zh: "国家", es: "País", fr: "Pays", pt: "País", ru: "Страна", de: "Land" },
+    ask_lang: { en: "Language", bn: "ভাষা", hi: "भाषा", ur: "زبان", ar: "اللغة", fa: "زبان", tr: "Dil", id: "Bahasa", ms: "Bahasa", zh: "语言", es: "Idioma", fr: "Langue", pt: "Idioma", ru: "Язык", de: "Sprache" }
+  };
+  GT.I18N_GLOBAL = D;
+
+  function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+
+  GT.detectCountry = function () {
+    var tz = "";
+    try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (e) {}
+    if (TZ[tz]) return TZ[tz];
+    var langs = navigator.languages || [navigator.language || ""];
+    for (var i = 0; i < langs.length; i++) { var m = /-([A-Z]{2})$/i.exec(langs[i]); if (m) return m[1].toUpperCase(); }
+    return "US";
+  };
+  GT.countryName = function (code, lang) {
+    try { return new Intl.DisplayNames([lang || GT.lang || "en"], { type: "region" }).of(code); } catch (e) { return code; }
+  };
+  GT.getCountry = function () { return store("gt-country") || null; };
+  GT.homeLang = function () { var c = GT.getCountry() || GT.detectCountry(); return store("gt-home-lang") || C2L[c] || "en"; };
+
+  var DICTS = [D];
+  GT.addDict = function (d) { DICTS.push(d); };
+  GT.t = function (key, vars) {
+    var lang = GT.lang || "en", s = null;
+    for (var i = DICTS.length - 1; i >= 0; i--) { var e = DICTS[i][key]; if (e) { s = e[lang] || e.en || null; if (s) break; } }
+    if (s === null) s = key;
+    if (vars) Object.keys(vars).forEach(function (k) { s = s.split("{" + k + "}").join(vars[k]); });
+    return s;
+  };
+
+  function loadFont(lang) {
+    var f = LANGS[lang] && LANGS[lang].font;
+    if (!f || document.getElementById("font-" + lang)) return;
+    var l = document.createElement("link");
+    l.rel = "stylesheet"; l.id = "font-" + lang;
+    l.href = "https://fonts.googleapis.com/css2?family=" + f + "&display=swap";
+    document.head.appendChild(l);
+  }
+
+  GT.applyLang = function (lang) {
+    if (!LANGS[lang]) lang = "en";
+    GT.lang = lang;
+    var html = document.documentElement;
+    html.setAttribute("data-lang", lang);
+    if (html.hasAttribute("data-i18n-full")) { html.lang = lang; html.dir = LANGS[lang].rtl ? "rtl" : "ltr"; }
+    loadFont(lang);
+    Array.prototype.forEach.call(document.querySelectorAll("[data-i18n]"), function (el) {
+      if (!el.hasAttribute("data-i18n-en")) el.setAttribute("data-i18n-en", el.textContent);
+      var k = el.getAttribute("data-i18n");
+      el.textContent = lang === "en" ? el.getAttribute("data-i18n-en") : GT.t(k);
+    });
+    Array.prototype.forEach.call(document.querySelectorAll("[data-i18n-ph]"), function (el) {
+      if (!el.hasAttribute("data-i18n-ph-en")) el.setAttribute("data-i18n-ph-en", el.placeholder);
+      el.placeholder = lang === "en" ? el.getAttribute("data-i18n-ph-en") : GT.t(el.getAttribute("data-i18n-ph"));
+    });
+    paintToggle();
+    document.dispatchEvent(new CustomEvent("gt:lang", { detail: lang }));
+  };
+
+  /* Floating language button: always visible; one tap switches between English and the visitor's language */
+  var btn;
+  function paintToggle() {
+    if (!btn) return;
+    var home = GT.homeLang();
+    var target = GT.lang === "en" ? (home === "en" ? null : home) : "en";
+    btn.hidden = false;
+    btn.querySelector("b").textContent = target ? LANGS[target].name : "English";
+    btn.setAttribute("aria-label", target ? "Switch language to " + LANGS[target].name : "Choose language");
+    btn.dataset.target = target || "";
+  }
+  function buildToggle() {
+    btn = document.createElement("button");
+    btn.type = "button"; btn.className = "lang-fab";
+    btn.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2.5 12h19M12 2.5c3 3.2 3 15.8 0 19M12 2.5c-3 3.2-3 15.8 0 19" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><b></b>';
+    btn.addEventListener("click", function () {
+      var t = btn.dataset.target;
+      if (!t) { openPicker(); return; }
+      store("gt-lang", t); GT.applyLang(t);
+    });
+    btn.addEventListener("contextmenu", function (e) { e.preventDefault(); openPicker(); });
+    var more = document.createElement("button");
+    more.type = "button"; more.className = "lang-more"; more.setAttribute("aria-label", "Country and language settings");
+    more.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2"/></svg>';
+    more.addEventListener("click", openPicker);
+    var wrap = document.createElement("div"); wrap.className = "lang-dock";
+    wrap.appendChild(btn); wrap.appendChild(more);
+    document.body.appendChild(wrap);
+  }
+
+  /* Country and language picker (shown on first visit, and from the dock) */
+  var ALL = "AF AL DZ AD AO AG AR AM AU AT AZ BS BH BD BB BY BE BZ BJ BT BO BA BW BR BN BG BF BI KH CM CA CV CF TD CL CN CO KM CG CD CR CI HR CU CY CZ DK DJ DM DO EC EG SV GQ ER EE SZ ET FJ FI FR GA GM GE DE GH GR GD GT GN GW GY HT HN HK HU IS IN ID IR IQ IE IL IT JM JP JO KZ KE KI KW KG LA LV LB LS LR LY LI LT LU MO MG MW MY MV ML MT MH MR MU MX FM MD MC MN ME MA MZ MM NA NR NP NL NZ NI NE NG MK NO OM PK PW PS PA PG PY PE PH PL PT QA RO RU RW KN LC VC WS SM ST SA SN RS SC SL SG SK SI SB SO ZA KR SS ES LK SD SR SE CH SY TW TJ TZ TH TL TG TO TT TN TR TM TV UG UA AE GB US UY UZ VU VE VN YE ZM ZW".split(" ");
+  var picker;
+  function openPicker(first) {
+    if (picker) { picker.remove(); picker = null; }
+    var detected = GT.getCountry() || GT.detectCountry();
+    var lang = C2L[detected] || "en";
+    var uiLang = first ? lang : (GT.lang || "en");
+    if (first && uiLang !== "en") loadFont(uiLang);
+    var prev = GT.lang; GT.lang = uiLang;
+    var names = ALL.map(function (c) { return [c, GT.countryName(c, uiLang)]; }).sort(function (a, b) { return a[1].localeCompare(b[1], uiLang); });
+    picker = document.createElement("div");
+    picker.className = "lang-modal"; picker.setAttribute("role", "dialog"); picker.setAttribute("aria-modal", "true");
+    picker.setAttribute("dir", LANGS[uiLang].rtl ? "rtl" : "ltr"); picker.setAttribute("lang", uiLang);
+    picker.innerHTML = '<div class="lang-card"><div class="lang-globe" aria-hidden="true"></div>' +
+      '<h2></h2><p></p>' +
+      '<label class="lang-f"><span data-k="ask_country"></span><select data-c></select></label>' +
+      '<label class="lang-f"><span data-k="ask_lang"></span><select data-l></select></label>' +
+      '<button type="button" class="btn lang-go"></button></div>';
+    picker.querySelector("h2").textContent = GT.t("ask_title", { c: GT.countryName(detected, uiLang) });
+    picker.querySelector("p").textContent = GT.t("ask_body");
+    picker.querySelector('[data-k="ask_country"]').textContent = GT.t("ask_country");
+    picker.querySelector('[data-k="ask_lang"]').textContent = GT.t("ask_lang");
+    picker.querySelector(".lang-go").textContent = GT.t("ask_yes");
+    GT.lang = prev;
+    var cs = picker.querySelector("[data-c]"), ls = picker.querySelector("[data-l]");
+    cs.innerHTML = names.map(function (n) { return '<option value="' + n[0] + '">' + n[1].replace(/[<&]/g, "") + "</option>"; }).join("");
+    cs.value = detected;
+    ls.innerHTML = Object.keys(LANGS).map(function (k) { return '<option value="' + k + '">' + LANGS[k].name + "</option>"; }).join("");
+    ls.value = first ? lang : (GT.lang || lang);
+    cs.addEventListener("change", function () { ls.value = C2L[cs.value] || "en"; });
+    picker.querySelector(".lang-go").addEventListener("click", function () {
+      store("gt-country", cs.value);
+      store("gt-home-lang", ls.value === "en" ? (C2L[cs.value] || "en") : ls.value);
+      store("gt-lang", ls.value);
+      var cur = C2C[cs.value];
+      if (cur && GT.setCurrency) GT.setCurrency(cur);
+      picker.remove(); picker = null;
+      GT.applyLang(ls.value);
+      document.dispatchEvent(new CustomEvent("gt:country", { detail: cs.value }));
+    });
+    picker.addEventListener("keydown", function (e) { if (e.key === "Escape" && !first) { picker.remove(); picker = null; } });
+    picker.addEventListener("click", function (e) { if (e.target === picker && !first) { picker.remove(); picker = null; } });
+    document.body.appendChild(picker);
+    setTimeout(function () { var b = picker && picker.querySelector(".lang-go"); if (b) b.focus(); }, 30);
+  }
+  GT.openLangPicker = openPicker;
+
+  function init() {
+    buildToggle();
+    var saved = store("gt-lang");
+    GT.applyLang(saved || "en");
+    if (!GT.getCountry()) {
+      var c = GT.detectCountry();
+      // Ask on first visit when we would offer a different language, and always on the vault page
+      if ((C2L[c] && C2L[c] !== "en") || document.documentElement.hasAttribute("data-i18n-full")) setTimeout(function () { openPicker(true); }, 700);
+    }
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init); else init();
+})();

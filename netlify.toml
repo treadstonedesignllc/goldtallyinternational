@@ -1,0 +1,8 @@
+# Repository deploys: Netlify publishes the committed, already built site.
+[build]
+  publish = "dist/site"
+  command = ""
+  functions = "dist/site/netlify/functions"
+
+[functions."check-alerts"]
+  schedule = "*/30 * * * *"

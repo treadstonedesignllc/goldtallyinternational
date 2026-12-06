@@ -1,0 +1,224 @@
+"""Gold Tally International static site generator.
+python3 build.py            -> ../dist/site     (production, clean URLs for Netlify)
+python3 build.py preview    -> ../dist/preview  (relative links ending in index.html, for review)
+"""
+import json, os, re, shutil, sys, html
+from datetime import date
+
+import art, ui
+
+MODE = "preview" if len(sys.argv) > 1 and sys.argv[1] == "preview" else "prod"
+ROOT = os.path.dirname(os.path.abspath(__file__))
+SRC = os.path.join(ROOT, "..", "src")
+OUT = os.path.join(ROOT, "..", "dist", "preview" if MODE == "preview" else "site")
+from registry import *  # noqa
+import registry
+
+# ---------- links ----------
+def rel_prefix(path):
+    if path.endswith(".html"):
+        depth = path.strip("/").count("/")
+    else:
+        depth = len([p for p in path.strip("/").split("/") if p])
+    return "../" * depth
+
+
+def make_link(cur_path):
+    pre = rel_prefix(cur_path)
+
+    def link(target):
+        if target.startswith("http") or target.startswith("#") or target.startswith("mailto:"):
+            return target
+        if MODE == "prod":
+            return target
+        t = target.lstrip("/")
+        hash_ = ""
+        if "#" in t:
+            t, hash_ = t.split("#", 1); hash_ = "#" + hash_
+        if t == "" or t.endswith("/"):
+            t += "index.html"
+        return pre + t + hash_
+    return link
+
+
+FONTS = "https://fonts.googleapis.com/css2?family=Fraunces:wght@700&family=Inter:wght@400..700&display=swap"
+CSS_INLINE = ""
+JS_NAME = "gt.js"
+VAULT_NAME = "vault.js"
+
+
+def head(p, link):
+    url = DOMAIN + p["path"].replace("index.html", "")
+    if p["path"] == "/404.html":
+        url = DOMAIN + "/404.html"
+    title = p["title"] if p["path"] == "/" or len(p["title"]) + len(BRAND) > 60 else f'{p["title"]} | {BRAND}'
+    ld = "".join(f'<script type="application/ld+json">{json.dumps(s, ensure_ascii=False, separators=(",", ":"))}</script>' for s in p["schema"])
+    robots = '<meta name="robots" content="noindex">' if p["noindex"] else ""
+    thumb = f'<link rel="artifact-thumbnail" href="{link("/assets/img/og-default.png")}">' if MODE == "preview" and p["path"] == "/" else ""
+    return f'''<!DOCTYPE html>
+<html lang="en" data-mode="{MODE}"{' data-i18n-full' if p["path"] == "/my-gold/" else ''}>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{html.escape(title)}</title>
+<meta name="description" content="{html.escape(p["desc"])}">
+{robots}<link rel="canonical" href="{url}">
+<meta property="og:type" content="{p["og_type"]}"><meta property="og:site_name" content="{BRAND}">
+<meta property="og:title" content="{html.escape(p["title"])}"><meta property="og:description" content="{html.escape(p["desc"])}">
+<meta property="og:url" content="{url}"><meta property="og:image" content="{DOMAIN}/assets/img/og-default.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0F0E0C">
+<link rel="icon" href="{link("/favicon.ico")}" sizes="48x48"><link rel="icon" href="{link("/favicon-32.png")}" sizes="32x32" type="image/png"><link rel="icon" href="{link("/favicon-16.png")}" sizes="16x16" type="image/png">
+<link rel="apple-touch-icon" href="{link("/apple-touch-icon.png")}"><link rel="manifest" href="{link("/site.webmanifest")}">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://xaus.com" crossorigin><link rel="preconnect" href="https://open.er-api.com" crossorigin>
+<link rel="preload" as="style" href="{FONTS}"><link rel="stylesheet" href="{FONTS}" media="print" data-font>
+<noscript><link rel="stylesheet" href="{FONTS}"></noscript>
+<style>{CSS_INLINE}</style>
+{thumb}{ld}
+<script src="{link("/assets/js/config.js")}" defer></script><script src="{link("/assets/js/" + JS_NAME)}" defer></script>
+</head>'''
+
+
+def header(p, link):
+    cur = lambda k: " aria-current=page" if p["nav"] == k else ""
+    tools_panel = "".join(f'<a class="dd-i" href="{link(h)}"><span class="ic">{art.icon(ic)}</span><span><b>{n}</b><small>{d}</small></span></a>' for h, n, d, ic in TOOLS)
+    kar = "".join(f'<a class="chip" href="{link(f"/gold-price/{k}k/")}">{k}K</a>' for k in (24, 22, 21, 18, 14, 10, 9))
+    curs = "".join(f'<a class="chip" href="{link(f"/gold-price/{c.lower()}/")}">{c}</a>' for c in ("USD", "GBP", "EUR", "AED", "SAR", "QAR", "KWD", "INR", "PKR", "BDT", "CAD", "AUD"))
+    navl = (f'<a class="nav-vault" href="{link("/my-gold/")}"{cur("vault")}><i></i><span data-i18n="nav_vault">My Gold</span></a>'
+            f'<div class="dd"><a href="{link("/gold-price/")}"{cur("price")} data-i18n="nav_prices">Live prices</a><div class="dd-panel dd-prices">'
+            f'<div><div class="dd-h">By karat</div><div class="chipgrid">{kar}</div></div>'
+            f'<div><div class="dd-h">By currency</div><div class="chipgrid">{curs}</div></div>'
+            f'<a class="dd-all" href="{link("/gold-price/")}">All 36 currencies, with chart</a></div></div>'
+            f'<div class="dd"><a href="{link("/tools/")}"{cur("tools")} data-i18n="nav_tools">Tools</a><div class="dd-panel dd-tools">{tools_panel}</div></div>'
+            + "".join(f'<a href="{link(h)}"{cur(k)} data-i18n="{ {"guides": "nav_guides", "method": "nav_method", "about": "nav_about"}[k] }">{t}</a>' for h, t, k in NAV[2:]))
+    return f'''<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="hdr"><div class="wrap">
+<a class="brand" href="{link("/")}" aria-label="Gold Tally International home"><picture><source srcset="{link("/assets/img/logo.webp")}" type="image/webp"><img class="logo" src="{link("/assets/img/logo.png")}" width="207" height="44" alt="Gold Tally International" fetchpriority="high"></picture></a>
+<nav class="nav" id="site-nav" aria-label="Main">{navl}</nav>
+<div class="hdr-tools"><select class="cur-mini" data-cur-select aria-label="Display currency"><option>USD</option></select>
+<a class="btn" href="{link("/alerts/")}" data-i18n="nav_alerts">Price alerts</a>
+<button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menu"><span></span></button></div>
+</div></header>
+<div class="ticker" aria-label="Gold prices by karat"><div class="wrap" data-ticker></div></div>
+<main id="main">'''
+
+
+def crumbs_html(p, link):
+    if not p["crumbs"]:
+        return ""
+    items = [f'<a href="{link("/")}">Home</a>'] + [f'<span><a href="{link(h)}">{t}</a></span>' if h else f"<span>{t}</span>" for h, t in p["crumbs"]]
+    return '<nav class="crumbs" aria-label="Breadcrumb">' + "".join(items) + "</nav>"
+
+
+def crumbs_ld(p):
+    if not p["crumbs"]:
+        return None
+    items = [{"@type": "ListItem", "position": 1, "name": "Home", "item": DOMAIN + "/"}]
+    for i, (h, t) in enumerate(p["crumbs"]):
+        it = {"@type": "ListItem", "position": i + 2, "name": t}
+        it["item"] = DOMAIN + (h if h else p["path"])
+        items.append(it)
+    return {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": items}
+
+
+def footer(link):
+    col = lambda t, items: f'<div><h2>{t}</h2><ul>' + "".join(f'<li><a href="{link(h)}">{n}</a></li>' for h, n in items) + "</ul></div>"
+    tools = [(h, n) for h, n, _, _ in TOOLS]
+    prices = [("/gold-price/usd/", "Gold price in USD"), ("/gold-price/gbp/", "Gold price in GBP"), ("/gold-price/eur/", "Gold price in EUR"),
+              ("/gold-price/aed/", "Gold rate in Dubai (AED)"), ("/gold-price/sar/", "Gold price in Saudi Arabia"), ("/gold-price/inr/", "Gold rate in India"),
+              ("/gold-price/pkr/", "Gold rate in Pakistan"), ("/gold-price/22k/", "22K gold price"), ("/gold-price/18k/", "18K gold price"), ("/gold-price/", "All 36 currencies")]
+    co = [("/guides/", "Guides"), ("/about/", "About Gold Tally International"), ("/methodology/", "Methodology and sources"), ("/editorial-policy/", "Editorial policy"),
+          ("/disclosures/", "Disclosures"), ("/contact/", "Contact"), ("/privacy/", "Privacy"), ("/terms/", "Terms of use")]
+    return f'''</main>
+<footer class="ftr"><div class="wrap"><div class="ftr-grid">
+<div><a class="brand" href="{link("/")}" aria-label="Gold Tally International home"><picture><source srcset="{link("/assets/img/logo.webp")}" type="image/webp"><img class="logo" src="{link("/assets/img/logo.png")}" width="207" height="44" alt="Gold Tally International" fetchpriority="high"></picture></a>
+<p class="mt1" style="max-width:26em">Every gold calculation, in one place. Prices with their source and time, formulas on every tool, and no predictions.</p>
+<p class="small" style="color:#9B9281;max-width:28em">Gold Tally International is owned and operated by <a href="{COMPANY_URL}" rel="noopener">{COMPANY}</a>, Dubai, United Arab Emirates. Information only: not financial, tax or religious advice.</p></div>
+{col("Tools", tools)}{col("Gold prices", prices)}{col("Gold Tally International", co)}
+</div>
+<p class="small" style="color:#9B9281;margin:28px 0 0">Gold and silver prices: xaus.com. <a href="https://www.exchangerate-api.com" rel="noopener">Rates By Exchange Rate API</a>. Figures are spot-based, before tax and making charges.</p>
+<div class="ftr-legal"><span>© <span data-year>{date.today().year}</span> {COMPANY}. All rights reserved.</span><span>Figures are for information. Confirm prices with your dealer before you buy or sell.</span></div>
+</div></footer>
+</body></html>'''
+
+
+def render(p):
+    link = make_link(p["path"])
+    body = p["body"](link) if callable(p["body"]) else p["body"]
+    body = body.replace("{VAULT_JS}", link("/assets/js/" + VAULT_NAME)).replace("{BOARD_ART}", art.board_art()).replace("{THANKS}", "/thank-you/").replace("{CRUMBS}", crumbs_html(p, link))
+    body = re.sub(r"\{MORE:([a-z0-9-]+)\}", lambda m: more_links(m.group(1)), body)
+    if MODE == "preview":
+        body = body.replace("{CURBASE}", link("/gold-price/").replace("index.html", "")).replace("{CURSUFFIX}", "index.html")
+        body = re.sub(r'(href|action)="(/[^"]*)"', lambda m: f'{m.group(1)}="{link(m.group(2))}"', body)
+    else:
+        body = body.replace("{CURBASE}", "/gold-price/").replace("{CURSUFFIX}", "")
+    cl = crumbs_ld(p)
+    if cl:
+        p = dict(p, schema=p["schema"] + [cl])
+    return head(p, link) + header(p, link) + body + footer(link)
+
+
+def more_links(slug):
+    from content_guides import G
+    i = [x["slug"] for x in G].index(slug)
+    picks = [G[(i + k) % len(G)] for k in range(1, 5)]
+    return "".join(f'<li><a href="/guides/{x["slug"]}/">{x["title"]}</a></li>' for x in picks)
+
+
+def out_path(path):
+    if path.endswith(".html"):
+        return os.path.join(OUT, path.lstrip("/"))
+    return os.path.join(OUT, path.strip("/"), "index.html") if path != "/" else os.path.join(OUT, "index.html")
+
+
+def build():
+    import content_home, content_tools, content_prices, content_guides, content_pages, content_vault  # noqa: registers pages
+    if os.path.exists(OUT):
+        shutil.rmtree(OUT)
+    shutil.copytree(os.path.join(SRC, "static"), OUT)
+    os.makedirs(os.path.join(OUT, "assets"), exist_ok=True)
+    shutil.copytree(os.path.join(SRC, "assets"), os.path.join(OUT, "assets"), dirs_exist_ok=True)
+    global CSS_INLINE, JS_NAME
+    import subprocess, hashlib
+    ESB = shutil.which("esbuild") or next((p for p in ("/opt/npm-tools/node_modules/esbuild/bin/esbuild", os.path.join(ROOT, "..", "node_modules", ".bin", "esbuild")) if os.path.exists(p)), None)
+    js = os.path.join(OUT, "assets", "js")
+    bundle = "\n".join(open(os.path.join(js, f)).read() for f in ("data.js", "calc.js", "i18n.js", "app.js"))
+    mini = subprocess.run([ESB, "--minify", "--target=es2017", "--loader=js"], input=bundle, capture_output=True, text=True, check=True).stdout if ESB else bundle
+    JS_NAME = "gt." + hashlib.sha1(mini.encode()).hexdigest()[:10] + ".js"
+    open(os.path.join(js, JS_NAME), "w").write(mini)
+    for f in ("data.js", "calc.js", "i18n.js", "app.js"):
+        os.remove(os.path.join(js, f))
+    global VAULT_NAME
+    vsrc = open(os.path.join(js, "vault.js")).read()
+    vmini = subprocess.run([ESB, "--minify", "--target=es2017", "--loader=js"], input=vsrc, capture_output=True, text=True, check=True).stdout if ESB else vsrc
+    VAULT_NAME = "vault." + hashlib.sha1(vmini.encode()).hexdigest()[:10] + ".js"
+    open(os.path.join(js, VAULT_NAME), "w").write(vmini)
+    os.remove(os.path.join(js, "vault.js"))
+    cfg = open(os.path.join(js, "config.js")).read()
+    css_src = open(os.path.join(OUT, "assets", "css", "site.css")).read()
+    CSS_INLINE = subprocess.run([ESB, "--minify", "--loader=css"], input=css_src, capture_output=True, text=True, check=True).stdout.strip() if ESB else css_src
+    shutil.rmtree(os.path.join(OUT, "assets", "css"))
+    for p in PAGES:
+        fp = out_path(p["path"])
+        os.makedirs(os.path.dirname(fp), exist_ok=True)
+        html_out = render(p).replace("{FONTS}", FONTS).replace("{CSS_INLINE}", CSS_INLINE)
+        html_out = re.sub(r"\n\s+", "\n", html_out)
+        open(fp, "w").write(html_out)
+    # sitemap
+    urls = "".join(f'<url><loc>{DOMAIN}{p["path"]}</loc><lastmod>{TODAY}</lastmod><priority>{p["priority"]}</priority></url>'
+                   for p in PAGES if not p["noindex"] and p["path"] != "/404.html")
+    open(os.path.join(OUT, "sitemap.xml"), "w").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n')
+    if MODE == "preview":
+        for f in ("_headers", "_redirects", "netlify.toml", "robots.txt", "package.json"):
+            fp = os.path.join(OUT, f)
+            if os.path.exists(fp):
+                os.remove(fp)
+        shutil.rmtree(os.path.join(OUT, "netlify"), ignore_errors=True)
+    print(f"built {len(PAGES)} pages -> {OUT}")
+
+
+if __name__ == "__main__":
+    build()

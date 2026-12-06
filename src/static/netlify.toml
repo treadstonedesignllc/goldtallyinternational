@@ -1,0 +1,25 @@
+# Gold Tally International on Netlify. Primary domain: www.goldtallyinternational.com
+[build]
+  publish = "."
+  functions = "netlify/functions"
+
+[functions]
+  node_bundler = "esbuild"
+
+# Friendly short paths
+[[redirects]]
+  from = "/zakat"
+  to = "/tools/zakat-on-gold-calculator/"
+  status = 301
+[[redirects]]
+  from = "/calculator"
+  to = "/tools/gold-value-calculator/"
+  status = 301
+[[redirects]]
+  from = "/dubai"
+  to = "/gold-price/aed/"
+  status = 301
+
+# Scheduled alert checks (runs only once functions are deployed and env vars are set)
+[functions."check-alerts"]
+  schedule = "*/30 * * * *"

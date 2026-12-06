@@ -1,0 +1,445 @@
+"""Guides hub and finished articles."""
+from registry import page, DOMAIN, AUTHOR, BRAND, COMPANY, TODAY
+from figs import g, money, melt, TOLA, OZT, SPOT, SILVER
+import art
+
+EX = (f'<p class="callout">Worked examples in this guide use an <strong>example</strong> spot price of {money(SPOT)} per troy ounce, '
+      f'which is {money(g())} per gram of pure gold. They show the method. For today\'s figures, use the calculator linked in each section.</p>')
+
+
+def tbl(head, rows, cap=""):
+    h = "".join(f'<th scope="col">{x}</th>' for x in head)
+    r = "".join("<tr>" + f'<th scope="row">{row[0]}</th>' + "".join(f"<td>{c}</td>" for c in row[1:]) + "</tr>" for row in rows)
+    c = f"<caption class=\"sr\">{cap}</caption>" if cap else ""
+    return f'<div class="tbl-wrap"><table class="tbl">{c}<thead><tr>{h}</tr></thead><tbody>{r}</tbody></table></div>'
+
+
+G = []  # guide metadata for cards
+
+
+def guide(slug, title, seo, desc, kind, minutes, body, faqs=None, tools=None, keyfigs=None, howto=None, date=None, updated=None):
+    if any(x['slug'] == slug for x in G):
+        raise ValueError('duplicate guide slug: ' + slug)
+    G.append(dict(slug=slug, title=title, desc=desc, kind=kind, minutes=minutes))
+    pub = date or TODAY
+    mod = updated or pub
+    path = f"/guides/{slug}/"
+    faq_html = ""
+    schema = [{"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc,
+               "author": {"@type": "Organization", "name": AUTHOR, "url": DOMAIN + "/editorial-policy/"},
+               "publisher": {"@type": "Organization", "name": BRAND, "logo": {"@type": "ImageObject", "url": DOMAIN + "/assets/img/logo-512.png"}},
+               "datePublished": pub, "dateModified": mod, "mainEntityOfPage": DOMAIN + path, "image": DOMAIN + "/assets/img/og-default.png"}]
+    if faqs:
+        faq_html = '<h2 id="faq">Common questions</h2><div class="faq">' + "".join(
+            f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
+        schema.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]})
+    if howto:
+        schema.append({"@context": "https://schema.org", "@type": "HowTo", "name": title, "description": desc,
+                       "step": [{"@type": "HowToStep", "position": i + 1, "name": n, "text": t} for i, (n, t) in enumerate(howto)]})
+    tl = "".join(f'<li><a href="{h}">{n}</a></li>' for h, n in (tools or []))
+    kf = "".join(f'<div class="lbl">{a}</div><div class="v">{b}</div>' for a, b in (keyfigs or []))
+    body_html = f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>{title}</h1><p class="lede">{desc}</p>
+<div class="byline"><span>By <b>{AUTHOR}</b></span><span>Reviewed against our <a href="/methodology/">methodology</a></span><span>{minutes} min read</span></div></div>
+<div class="art">{art.art_guide(kind).replace('class=""', 'class="" style="border-radius:16px;background:#0F0E0C"')}</div></div></section>
+<section class="band"><div class="wrap layout"><article class="prose">{body}{faq_html}
+<p class="muted small mt2">This guide is general information, not financial, tax or religious advice. Read our <a href="/disclosures/">disclosures</a> and <a href="/editorial-policy/">editorial policy</a>.</p></article>
+<aside class="aside">{('<div class="keyfig">' + kf + '</div>') if kf else ''}<div class="card"><h2>Tools for this guide</h2><ul>{tl}</ul></div>
+<div class="card"><h2>More guides</h2><ul>{{MORE:{slug}}}</ul></div></aside></div></section>'''
+    page(path, title, desc if len(desc) < 160 else desc[:157] + "...", body_html, schema=schema, crumbs=[("/guides/", "Guides"), (None, seo)],
+         nav="guides", og_type="article", priority="0.8")
+
+
+# 1 ---------------------------------------------------------------
+w14 = [5, 10, 20, 30, 50]
+guide("how-much-is-a-14k-gold-chain-worth", "How much is a 14K gold chain worth?", "14K chain value",
+      "Work out the melt value of a 14K chain from its weight, see why buyers offer less, and learn what lowers or raises the price you get.",
+      "chain", 7, EX + f'''
+<p>A 14K gold chain is worth the value of the pure gold inside it, less what a buyer deducts to refine and resell it. The pure gold part is easy to calculate yourself in under a minute, and knowing it puts you in a far stronger position when you ask for quotes.</p>
+<h2>The formula</h2>
+<p><strong>Melt value = weight in grams × 0.585 × spot price per gram of pure gold.</strong></p>
+<p>14K gold is 14 parts gold out of 24. Most 14K jewellery is made to the international 585 standard, which means 58.5% pure gold, and that is the figure Gold Tally International uses. The other 41.5% is copper, silver, zinc or nickel, which add strength and colour but carry little value.</p>
+<p>Worked example: a 10 gram 14K chain at the example price contains 5.85 g of pure gold. 5.85 × {money(g())} = <strong>{money(melt(10, 14))}</strong>. That is its melt value.</p>
+{tbl(["Chain weight", "Pure gold inside", "Melt value (example)"], [[f"{w} g", f"{w*0.585:.3f} g", money(melt(w, 14))] for w in w14], "14K chain melt values")}
+<p>Try your own weight in the <a href="/tools/gold-value-calculator/">gold value calculator</a>. It uses the current price and shows the working.</p>
+<h2>Step 1: confirm it is 14K</h2>
+<p>Look on the clasp, the end rings or a small tag near the clasp. You are looking for <strong>14K</strong>, <strong>14KT</strong>, <strong>14ct</strong> or <strong>585</strong>. A magnifying glass or your phone's camera zoom helps. Marks such as <strong>14K GF</strong>, <strong>14K GP</strong>, <strong>HGE</strong> or <strong>RGP</strong> mean gold filled or gold plated: a thin layer of gold over base metal, worth very little as scrap. Our guide to <a href="/guides/gold-hallmarks-explained/">gold hallmarks</a> covers every common mark.</p>
+<h2>Step 2: weigh it in grams</h2>
+<p>A digital kitchen scale that reads to 0.1 g gets you close. A jewellery scale that reads to 0.01 g is better and costs little. Weigh the chain on its own, without a pendant if the pendant is a different karat or carries stones. If your buyer quotes in pennyweight or troy ounces, convert with the <a href="/tools/gold-unit-converter/">unit converter</a> so you compare like with like.</p>
+<h2>Why buyers pay less than melt value</h2>
+<p>A buyer has to send your chain to a refiner, wait for settlement and earn a living, so they pay a percentage of melt value. Refiners and dealers who buy in bulk tend to pay a higher share than pawnbrokers, jewellery shops and mail-in services. The percentage varies widely between buyers and over time, which is why the only useful question to ask is: <em>what percentage of melt value do you pay for 14K?</em></p>
+<p>Once you know the melt value, every quote becomes easy to judge. If a buyer offers {money(melt(10, 14) * 0.6, dp=0)} for the 10 g chain above, they are paying about 60% of melt. Another buyer offering {money(melt(10, 14) * 0.85, dp=0)} is paying about 85%.</p>
+<h2>What lowers the value</h2>
+<ul><li><strong>Hollow links.</strong> Hollow rope and box chains look heavy but weigh less. Value follows weight, not size.</li>
+<li><strong>Steel springs in clasps.</strong> Spring-ring clasps contain a small steel spring. Serious buyers deduct a fraction of a gram.</li>
+<li><strong>Mixed karats.</strong> A 10K clasp on a 14K chain is common in some markets. Buyers may grade the whole piece at the lower karat unless you point it out.</li>
+<li><strong>Solder and repairs.</strong> Low karat solder in old repairs can pull an assay result down slightly.</li></ul>
+<h2>What can raise the value</h2>
+<p>Some chains are worth more than melt. Pieces from well-known designers, antique chains with collectable work, and chains in excellent condition can sell for more through resale jewellers, consignment or auction. If a piece is signed or unusual, get a resale quote before you accept a scrap price.</p>
+<h2>Getting the best price</h2>
+<ol class="steps-list"><li>Calculate the melt value at today's price before you leave home.</li>
+<li>Ask at least three buyers what percentage of melt they pay for 14K.</li>
+<li>Watch your chain being weighed on a scale you can read, in grams.</li>
+<li>Get the offer in writing, with weight, karat and price per gram shown.</li></ol>
+<p>Our step-by-step guide on <a href="/guides/how-to-sell-gold-safely/">how to sell gold safely</a> covers each of these in more detail.</p>''',
+      faqs=[("How much is 1 gram of 14K gold worth?", f"One gram of 14K gold contains 0.585 g of pure gold, so it is worth 58.5% of the price of one gram of pure gold. At the example price of {money(g())} per gram, that is {money(g(14))}. Gold Tally International's live price board shows the current figure in 36 currencies."),
+            ("Is a chain stamped 585 the same as 14K?", "Yes. 585 means 585 parts gold per 1,000, or 58.5%. It is the European way of marking 14K gold."),
+            ("Will a pawn shop pay the melt value?", "Rarely. A pawn shop or any buyer needs a margin to cover refining and risk, so offers are below melt value. Knowing the melt value lets you see exactly what share you are being offered."),
+            ("Does a 14K GF chain have scrap value?", "Very little. GF means gold filled: a thin layer of gold bonded to a base metal core. The gold content is a small fraction of the total weight.")],
+      tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/gold-unit-converter/", "Unit Converter"), ("/tools/karat-purity-converter/", "Karat and Purity")],
+      keyfigs=[("14K purity", "58.5%"), ("Hallmark", "585"), ("10 g of 14K, example price", money(melt(10, 14)))])
+
+# 2 ---------------------------------------------------------------
+guide("22k-vs-24k-gold", "22K vs 24K gold: which should you buy?", "22K vs 24K",
+      "How 22K and 24K gold differ in purity, strength, colour, price and resale, and which one suits jewellery, gifts and saving.",
+      "karat", 6, EX + f'''
+<p>24K gold is as pure as gold gets in everyday trade. 22K gold is 22 parts gold to 2 parts other metals. That small difference changes how the gold wears, how it looks and what you pay per gram.</p>
+{tbl(["", "24K", "22K"], [["Gold content", "99.9% and above", "91.67%"], ["Hallmark", "999 (bullion also 999.9)", "916"], ["Hardness", "Soft, scratches and bends easily", "Harder, holds shape and settings"],
+                          ["Colour", "Deep, rich yellow", "Warm yellow, a shade lighter"], ["Typical use", "Bars, coins, some plain jewellery", "Everyday and bridal jewellery in South Asia and the Gulf"],
+                          ["Price per gram (example)", money(g(24)), money(g(22))]], "22K and 24K compared")}
+<h2>Purity and price</h2>
+<p>22K gold contains 91.67% pure gold, so one gram of 22K is worth 91.67% of a gram of 24K. At the example price that is {money(g(22))} against {money(g(24))}, a difference of {money(g(24) - g(22))} per gram. On a 20 gram bangle the metal difference is {money(20 * (g(24) - g(22)))}. Gold Tally International calculates 24K at full purity, because pure gold bars and coins are sold as 999 or finer and priced from the spot price.</p>
+<h2>Strength and wear</h2>
+<p>Pure gold is soft. A 24K ring can pick up scratches and lose its shape with daily wear, and stones are harder to hold securely. The 8.33% of copper, silver or zinc in 22K gold makes it noticeably harder while keeping a deep colour. That is why 22K is the standard for bangles, necklaces and bridal sets across India, Pakistan, Bangladesh and much of the Gulf, while 21K is also widely sold in Saudi Arabia, Egypt and the wider Middle East.</p>
+<h2>Colour</h2>
+<p>24K has the deepest yellow. 22K is close, with a touch more warmth from copper. The difference is easy to see side by side and hard to see on its own. Lower karats such as 18K and 14K look paler, or white or rose when alloyed for that purpose.</p>
+<h2>Which is better for saving?</h2>
+<p>If you are buying gold mainly to hold its value, 24K bars and coins usually make more sense. You pay a small premium over spot instead of the making charges that come with jewellery, and when you sell, buyers price bullion close to spot. Jewellery is valued on its gold content when sold back, and the making charge and tax you paid are not usually recovered. Our <a href="/guides/how-jewellery-prices-are-calculated/">guide to jewellery prices</a> shows how large that difference can be.</p>
+<h2>Which is better for jewellery?</h2>
+<p>For pieces you plan to wear often, 22K balances colour and durability. For delicate designs or pieces with stones, 18K is stronger again. 24K jewellery suits occasional wear and gifts where purity matters most.</p>
+<h2>How to check what you are buying</h2>
+<p>Look for the hallmark. In India, hallmarked 22K jewellery carries 22K916 with a six-digit HUID code. In the Gulf and many other markets you will see 916 or 22K. Bars and coins are stamped 999 or 999.9 along with the refiner's mark and, on most bars, the weight. See <a href="/guides/gold-hallmarks-explained/">what hallmarks mean</a>.</p>''',
+      faqs=[("Is 22K gold real gold?", "Yes. 22K gold is 91.67% pure gold, alloyed with small amounts of other metals for strength. It is solid gold, not plated."),
+            ("Why is 24K cheaper to sell back than jewellery?", "It is not cheaper. Both are bought back on gold content, but jewellery buyers do not refund the making charges and taxes you paid, so jewellery loses more of its purchase price on resale."),
+            ("What is 916 gold?", "916 is the hallmark for 22K gold: 916 parts gold per 1,000, or 91.6% to 91.67% depending on the standard used.")],
+      tools=[("/tools/karat-purity-converter/", "Karat and Purity"), ("/gold-price/", "Live Gold Price"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator")],
+      keyfigs=[("22K purity", "91.67%"), ("24K purity", "99.9%"), ("22K hallmark", "916")])
+
+# 3 ---------------------------------------------------------------
+guide("gold-hallmarks-explained", "Gold hallmarks explained: what 375, 585, 750, 916 and 999 mean", "Gold hallmarks",
+      "Read the numbers and symbols stamped on gold, from karat marks to national hallmarks, and spot the marks that mean plated, not solid.",
+      "mark", 7, f'''
+<p>A hallmark is a stamp that tells you how much gold an item contains. The most useful part is a three-digit number: the parts of pure gold per 1,000. Once you can read that number, you can work out the value of almost any piece.</p>
+{tbl(["Mark", "Karat", "Pure gold", "Common in"], [["375", "9K", "37.5%", "United Kingdom, Ireland, Australia"], ["417", "10K", "41.7%", "United States, Canada"],
+                                               ["585", "14K", "58.5%", "Worldwide"], ["750", "18K", "75%", "Worldwide, fine jewellery"], ["875", "21K", "87.5%", "Gulf states, Egypt"],
+                                               ["916", "22K", "91.6% to 91.67%", "India, Pakistan, Bangladesh, Gulf"], ["999", "24K", "99.9%", "Bars, coins, some jewellery"], ["999.9", "24K", "99.99%", "Investment bars and coins"]], "Gold fineness marks")}
+<p>The <a href="/tools/karat-purity-converter/">karat and purity converter</a> turns any of these marks into a value per gram at today's price.</p>
+<h2>Karat marks</h2>
+<p>Alongside or instead of the fineness number you may see a karat mark: 14K, 14KT, 18ct or 22K. "K" and "KT" are common in North America, Asia and the Gulf; "ct" is common in the United Kingdom and Australia. Karat marks alone are applied by the maker. Many countries also have an independent testing system that adds its own marks.</p>
+<h2>United Kingdom</h2>
+<p>UK hallmarking is among the oldest systems in the world. Under the Hallmarking Act 1973, gold items over 1 gram must be hallmarked by one of the four assay offices before they can be described as gold. A full UK hallmark has three compulsory parts:</p>
+<ul><li><strong>Sponsor's mark</strong>: the initials of the maker or importer, inside a shield.</li>
+<li><strong>Fineness mark</strong>: the purity number, such as 375, 585 or 750.</li>
+<li><strong>Assay office mark</strong>: a leopard's head for London, an anchor for Birmingham, a rose for Sheffield and a castle for Edinburgh.</li></ul>
+<p>A date letter and traditional symbols are optional extras.</p>
+<h2>India</h2>
+<p>Hallmarked gold jewellery in India is certified under the Bureau of Indian Standards (BIS) scheme. The mark has three parts: the BIS logo, the purity grade (for example 22K916 or 18K750), and a six-digit alphanumeric HUID code unique to the piece. You can check an HUID with the official BIS Care app before you buy.</p>
+<h2>United States and Canada</h2>
+<p>There is no compulsory independent hallmarking in the United States. Makers stamp a quality mark such as 14K or 585, and federal law requires a karat mark to be accompanied by the registered trademark of the company responsible for it. Canada has a similar framework under its Precious Metals Marking Act.</p>
+<h2>The Gulf and the wider Middle East</h2>
+<p>Jewellery in the Gulf is commonly stamped 875 for 21K, 916 for 22K and 750 for 18K, often with the mark of the national testing laboratory or the maker. If a seller cannot tell you the purity, or the piece carries no stamp at all, ask for it to be tested before you pay.</p>
+<h2>International Convention marks</h2>
+<p>Countries that have signed the Hallmarking Convention recognise a Common Control Mark: a pair of scales with the fineness number between them. Items carrying it can be sold in member states without retesting.</p>
+<h2>Marks that mean it is not solid gold</h2>
+{tbl(["Mark", "Meaning"], [["GP, GEP", "Gold plated or gold electroplated: a very thin layer of gold over base metal"], ["HGE, HGP", "Heavy gold electroplate: a thicker plate, still not solid"],
+                          ["GF, 1/20 14K GF", "Gold filled: a gold layer bonded to a base metal core, 1/20 of the weight in the example shown"], ["RGP", "Rolled gold plate: similar to gold filled with a thinner layer"],
+                          ["Vermeil", "Gold over sterling silver"]], "Non-solid gold marks")}
+<h2>A stamp is evidence, not proof</h2>
+<p>Stamps can be worn away, and counterfeit stamps exist. Reputable buyers test gold with an electronic tester, acid test or X-ray fluorescence (XRF) analyser. If you are buying a valuable piece without an independent hallmark, ask for a test result or buy from a seller who offers one.</p>''',
+      faqs=[("What does 750 mean on gold?", "750 means 750 parts gold per 1,000, or 75% pure gold. It is 18K gold."),
+            ("Is 916 gold 22 carat?", "Yes. 916 is the fineness mark for 22K gold."),
+            ("What does 14K GF mean?", "Gold filled. The item has a layer of 14K gold bonded to a base metal core. It is not solid 14K gold and has little scrap value.")],
+      tools=[("/tools/karat-purity-converter/", "Karat and Purity"), ("/tools/gold-value-calculator/", "Gold Value Calculator")],
+      keyfigs=[("375", "9K, 37.5%"), ("750", "18K, 75%"), ("916", "22K, 91.67%")])
+
+# 4 ---------------------------------------------------------------
+tola_rows = [[f"{t} tola", f"{t*TOLA:,.4f} g", money(t * TOLA * g(24)), money(t * TOLA * g(22))] for t in (1, 2, 5, 10, 20)]
+gram_rows = [[f"{x} g", f"{x/TOLA:.4f} tola"] for x in (1, 5, 8, 10, 50, 100)]
+guide("tola-to-grams", "Tola to grams: 1 tola = 11.6638 grams", "Tola to grams",
+      "Convert tola to grams and back, see where the tola is still used, and work out gold prices per tola from the price per gram.",
+      "tola", 5, f'''
+<p><strong>One tola equals 11.6638 grams.</strong> To convert tola to grams, multiply by 11.6638. To convert grams to tola, divide by 11.6638.</p>
+<p>The tola was standardised at 180 grains under British rule in the nineteenth century, which works out to exactly three eighths of a troy ounce. It remains the everyday unit for gold in Pakistan and Nepal, and it is widely understood in India, Bangladesh (where it is often called a bhori or vori), and among South Asian communities in the Gulf.</p>
+{tbl(["Tola", "Grams", "24K value (example)", "22K value (example)"], tola_rows, "Tola to grams")}
+{tbl(["Grams", "Tola"], gram_rows, "Grams to tola")}
+<p>For any other amount, the <a href="/tools/gold-unit-converter/">unit converter</a> handles tola, grams, troy ounces, pennyweight, kilos and tael in one step.</p>
+<h2>The ten tola bar</h2>
+<p>The ten tola bar, often called a TT bar, weighs 116.638 g and is one of the most traded gold bars in Dubai, India and Pakistan. It is usually 999 or 999.9 fine. Its price is close to ten times the 24K price per tola, plus a small premium for the bar itself.</p>
+<h2>Masha and ratti</h2>
+<p>Smaller weights still appear on jewellers' receipts in Pakistan and parts of India:</p>
+<ul><li>1 tola = 12 masha, so 1 masha ≈ 0.972 g</li><li>1 masha = 8 ratti, so 1 ratti ≈ 0.1215 g</li></ul>
+<h2>Price per tola from price per gram</h2>
+<p>Multiply the price per gram by 11.6638. At the example price of {money(g())} per gram of 24K gold, one tola costs {money(g() * TOLA)}. For 22K, multiply by 0.9167 as well: {money(g(22) * TOLA)} per tola. Gold Tally International's <a href="/gold-price/pkr/">Pakistan</a> and <a href="/gold-price/inr/">India</a> price pages show per tola and per 10 gram prices side by side.</p>
+<h2>A note on "10 grams"</h2>
+<p>In India, retail rates are usually quoted per 10 grams rather than per tola. The two are close but not the same: 10 grams is about 0.857 tola. When you compare rates from different countries, check which unit each one uses.</p>''',
+      faqs=[("How many grams is 1 tola of gold?", "One tola is 11.6638 grams."), ("How many tola is 10 grams?", "10 grams is 0.8574 tola."),
+            ("How many grams is a 10 tola bar?", "A ten tola bar weighs 116.638 grams.")],
+      tools=[("/tools/gold-unit-converter/", "Unit Converter"), ("/gold-price/pkr/", "Gold rate in Pakistan"), ("/gold-price/inr/", "Gold rate in India")],
+      keyfigs=[("1 tola", "11.6638 g"), ("1 troy ounce", "2.6667 tola"), ("10 tola bar", "116.638 g")])
+
+# 5 ---------------------------------------------------------------
+jw = 20; jr = g(22); jg = jw * jr; jm = jg * 0.12; js = jg + jm; jt = js * 0.05
+guide("how-jewellery-prices-are-calculated", "How jewellery prices are calculated", "Jewellery prices",
+      "The gold rate, making charge, wastage, stones and tax that make up a jewellery bill, with a worked example and what you get back when you sell.",
+      "bill", 7, EX + f'''
+<p>A gold jewellery bill has a few parts, and only one of them is gold. Knowing each part lets you compare shops properly and avoid paying twice for the same thing.</p>
+<p><strong>Total = (weight × gold rate for the karat) + making charge + stones and other charges + tax.</strong></p>
+<h2>1. The gold value</h2>
+<p>Shops display a daily rate per gram (or per 10 grams, or per tola) for each karat. Multiply it by the net weight of gold in the piece. If the piece has stones, the gold weight should be the gross weight minus the stone weight, and a good bill shows both.</p>
+<h2>2. The making charge</h2>
+<p>The making charge pays for design, labour and the shop's margin. It comes in three common forms:</p>
+<ul><li><strong>Percentage of gold value</strong>, common in India and the Gulf. Machine-made chains sit at the low end; handmade and intricate pieces cost more.</li>
+<li><strong>Fixed amount per gram</strong>, common in Dubai and Pakistan, and easy to compare between shops.</li>
+<li><strong>A flat price</strong> for the whole piece.</li></ul>
+<p>Some shops in India also add <strong>wastage</strong> or <strong>value addition</strong>: a percentage of gold said to be lost in manufacturing. Treat it as part of the making charge and add the two together when comparing shops.</p>
+<h2>3. Stones and other charges</h2>
+<p>Diamonds, gemstones and certification are priced separately. A hallmarking fee may also appear. None of these are gold, and stones in particular are rarely bought back at the price you paid.</p>
+<h2>4. Tax</h2>
+<p>Tax rules differ by country. India charges GST on gold jewellery, the UAE charges 5% VAT, Saudi Arabia charges 15% VAT, and the United Kingdom charges 20% VAT. In the United States sales tax depends on the state. Investment gold bars and coins are often taxed differently from jewellery or not taxed at all. Ask the shop how tax is applied, and make sure it is shown on the bill.</p>
+<h2>A worked example</h2>
+<p>A {jw} g 22K necklace in a shop charging 12% making and 5% VAT, at the example 22K rate of {money(jr)} per gram:</p>
+{tbl(["Line", "Working", "Amount"], [["Gold value", f"{jw} g × {money(jr)}", money(jg)], ["Making charge", "12% of gold value", money(jm)], ["Subtotal", "", money(js)],
+                                      ["VAT", "5% of subtotal", money(jt)], ["<b>Total</b>", "", f"<b>{money(js + jt)}</b>"]], "Jewellery bill example")}
+<p>The effective price is {money((js + jt) / jw)} per gram, {((js + jt) / jg - 1) * 100:.1f}% above the value of the gold. Run your own numbers in the <a href="/tools/jewellery-price-calculator/">jewellery price calculator</a>.</p>
+<h2>What you get back when you sell</h2>
+<p>When you sell or exchange jewellery, the buyer values the gold content at the current rate, then deducts a percentage. The making charge, wastage and tax are not refunded. Some jewellers offer better terms when you exchange old gold for new pieces from the same shop. Ask for the buyback and exchange policy in writing at the time of purchase.</p>
+<h2>How to compare two shops</h2>
+<ol class="steps-list"><li>Check that both quote the same karat and that pieces are hallmarked.</li>
+<li>Compare the gold rate per gram for that karat.</li><li>Convert both making charges to the same basis: total amount for the piece.</li>
+<li>Add stones, wastage and other charges, then tax.</li><li>Compare totals, and the buyback terms.</li></ol>''',
+      faqs=[("What is a normal making charge?", "It depends on the country, the piece and the shop. Plain machine-made chains carry the lowest charges and intricate handmade work the highest. Compare the charge on the same piece across several shops rather than relying on a single typical figure."),
+            ("Is tax charged on the making charge?", "In most countries tax applies to the full selling price, which includes the making charge. Rules vary, so check the bill."),
+            ("Do I get the making charge back when I sell?", "No. Buyers value the gold content only. Making charges and tax are part of what you pay to own the piece.")],
+      tools=[("/tools/jewellery-price-calculator/", "Jewellery Price Calculator"), ("/tools/dubai-vs-home-gold-price/", "Dubai vs Home"), ("/gold-price/", "Live Gold Price")],
+      keyfigs=[("Example bill, 20 g of 22K", money(js + jt)), ("Above gold value by", f"{((js + jt) / jg - 1) * 100:.1f}%")])
+
+# 6 ---------------------------------------------------------------
+zp = 100 * 0.9167; zv = zp * g(); zn = 85 * g(); zs = 595 * SILVER / OZT
+guide("zakat-on-gold-explained", "Zakat on gold explained", "Zakat on gold",
+      "How zakat on gold is calculated: the gold and silver nisab, the 2.5% rate, the lunar year, jewellery you wear, and a full worked example.",
+      "zakat", 8, f'''
+<p class="callout">Gold Tally International explains the common method of calculating zakat on gold. Scholars differ on some points, especially jewellery worn regularly and which nisab to use. Please confirm the ruling that applies to you with a scholar you trust.</p>
+<p>Zakat is an annual obligation on wealth that has stayed at or above a minimum threshold, the <strong>nisab</strong>, for a full lunar year (<strong>hawl</strong>). On gold, the rate is <strong>2.5%</strong>, paid on the full zakatable amount, not only the part above the nisab.</p>
+<h2>The nisab</h2>
+<ul><li><strong>Gold nisab: 85 grams of pure gold</strong>, based on the classical measure of 20 mithqal.</li>
+<li><strong>Silver nisab: 595 grams of pure silver</strong>, based on 200 dirhams.</li></ul>
+<p>Because silver is far cheaper than gold, the silver nisab is a much lower amount of money. At example prices, the gold nisab is {money(zn)} and the silver nisab is {money(zs)}. Many scholars and zakat organisations advise using the silver nisab when gold is held together with cash and other assets, because it brings more wealth into zakat for the benefit of those who receive it. Others use the gold nisab for gold held on its own. The <a href="/tools/zakat-on-gold-calculator/">zakat calculator</a> lets you choose either.</p>
+<h2>Only the pure gold counts</h2>
+<p>Gold jewellery is an alloy, so zakat is assessed on its pure gold content. 100 g of 22K gold contains 91.67 g of pure gold. 100 g of 18K contains 75 g.</p>
+<h2>Gold you wear</h2>
+<p>This is the main point of difference. The Hanafi school holds that zakat is due on all gold, including jewellery worn regularly. The majority view in the Maliki, Shafi'i and Hanbali schools is that jewellery kept for permissible personal use is exempt, within customary limits. Gold held as savings, investment or for trade is zakatable in all schools. If you are unsure which applies to you, ask your scholar, and enter only the gold that is zakatable for you.</p>
+<h2>A worked example</h2>
+<p>Using an <strong>example</strong> gold price of {money(g())} per gram of pure gold and the gold nisab:</p>
+<ol class="steps-list"><li>Holdings: 100 g of 22K gold, owned for a full lunar year.</li>
+<li>Pure gold: 100 × 91.67% = {zp:.2f} g.</li>
+<li>Value: {zp:.2f} g × {money(g())} = {money(zv)}.</li>
+<li>Nisab: 85 g × {money(g())} = {money(zn)}. The holding is above it.</li>
+<li>Zakat: 2.5% × {money(zv)} = <strong>{money(zv * 0.025)}</strong>, or {zp * 0.025:.3f} g of pure gold if given in gold.</li></ol>
+<p>The same holding of 50 g of 22K gold (45.84 g pure) would fall below the gold nisab, so no zakat would be due on the gold alone. If you also hold cash, add it and compare the total with the nisab you follow.</p>
+<h2>Which price to use</h2>
+<p>Use the market value of gold on the day your zakat falls due. Buyers' prices, which sit below melt value, are sometimes used by people who want the value they could actually realise. Both approaches are followed; the spot-based figure is the more common basis and the one Gold Tally International shows.</p>
+<h2>Paying in money or in gold</h2>
+<p>Zakat on gold may be paid in money at the current value or in gold. Most people pay in money. Recalculate each year, since both your holdings and the price will have changed.</p>''',
+      faqs=[("What is the nisab for gold?", "85 grams of pure gold. In money terms it changes with the gold price, so check it on the day your zakat is due."),
+            ("Is zakat due on gold jewellery I wear?", "Scholars differ. The Hanafi school says yes; the majority view in the other three Sunni schools is that jewellery for permissible personal use is exempt. Please ask a scholar you trust."),
+            ("Do I pay zakat on 22K gold by its full weight?", "No. Zakat is assessed on the pure gold content. Multiply the weight by 91.67% for 22K, 87.5% for 21K or 75% for 18K."),
+            ("Should I use the gold or silver nisab?", "Both are followed. Many scholars recommend the silver nisab when gold is combined with cash and other assets. Gold Tally International lets you choose and shows the working for each.")],
+      tools=[("/tools/zakat-on-gold-calculator/", "Zakat on Gold calculator"), ("/tools/karat-purity-converter/", "Karat and Purity"), ("/tools/gold-unit-converter/", "Unit Converter")],
+      keyfigs=[("Gold nisab", "85 g"), ("Silver nisab", "595 g"), ("Rate", "2.5%")])
+
+# 7 ---------------------------------------------------------------
+guide("is-gold-cheaper-in-dubai", "Is gold cheaper in Dubai?", "Gold in Dubai",
+      "Why Dubai gold prices can be lower than at home, where the savings come from, and the costs that can cancel them out.",
+      "dubai", 7, f'''
+<p>Often, yes, but not because the gold itself is cheaper. Gold trades at one international price. What differs from country to country is everything added on top: import duty, tax, dealer premiums and making charges. Dubai tends to add less.</p>
+<h2>The spot price is the same everywhere</h2>
+<p>A gram of pure gold in Dubai and a gram in Mumbai, Karachi or London are worth the same at the international spot price. Converted at the same exchange rate, the spot-based figures match. That is why Gold Tally International's <a href="/tools/dubai-vs-home-gold-price/">Dubai vs Home</a> tool shows spot-based values separately from estimated retail prices: the first part is the same metal at the same price, and the second part is where the real differences live.</p>
+<h2>Where the savings come from</h2>
+<ul><li><strong>Duty and local premiums.</strong> Some countries add customs duty and other levies on imported gold, which lifts every local price. India is the best-known example.</li>
+<li><strong>Tax.</strong> The UAE charges 5% VAT on jewellery. That is lower than the UK's 20% or Saudi Arabia's 15%. Investment gold of 99% purity or higher is zero rated in the UAE.</li>
+<li><strong>Competition on making charges.</strong> Hundreds of retailers in the Gold Souk and malls compete on making charges, which are often quoted per gram and can be negotiated.</li>
+<li><strong>Published daily rates.</strong> Retail rates for 24K, 22K, 21K and 18K are published each day by the Dubai Gold and Jewellery Group, which makes the base gold price easy to check.</li></ul>
+<h2>The costs that can cancel the saving</h2>
+<ul><li><strong>Customs at home.</strong> Your home country may limit how much jewellery you can bring in duty free, and charge duty above that. Allowances depend on your residency and how long you have been abroad. Check before you travel.</li>
+<li><strong>Exchange and card fees.</strong> A card foreign transaction fee or a poor exchange rate can take 2% to 4% off any saving. Pay in dirhams, not in your home currency, at the terminal.</li>
+<li><strong>VAT refunds are partial.</strong> Visitors may reclaim VAT through the UAE tourist refund scheme, subject to its conditions and a processing fee. Do not assume the full 5% comes back.</li>
+<li><strong>Making charges on intricate work.</strong> Heavy, handmade pieces can carry high making charges anywhere.</li></ul>
+<h2>Comparing properly</h2>
+<ol class="steps-list"><li>Pick a specific piece: karat and weight.</li>
+<li>Get the Dubai making charge from the shop and add VAT.</li>
+<li>Get a full quote at home, or use the gold rate, making charge and tax you would pay there.</li>
+<li>Convert both totals into the same currency at the rate you will actually get.</li>
+<li>Subtract any duty you would owe when you bring the piece home.</li></ol>
+<p>The <a href="/tools/dubai-vs-home-gold-price/">Dubai vs Home tool</a> does steps 2 to 4 for twelve countries, with starting tax values you can change.</p>
+<h2>Bars and coins</h2>
+<p>For 24K bars and coins, Dubai's advantage is usually smaller and comes down to the premium over spot and any duty at home. Buy from established dealers, keep the invoice, and check the refiner's mark and serial number on bars.</p>''',
+      faqs=[("Is Dubai gold real?", "Gold sold by established retailers in Dubai is tested and stamped with its purity. Buy from recognised shops, ask for an itemised invoice and check the hallmark."),
+            ("Is there VAT on gold in Dubai?", "5% VAT applies to gold jewellery in the UAE. Investment gold of 99% purity or higher is zero rated. Visitors may reclaim part of the VAT on eligible purchases through the tourist refund scheme."),
+            ("How much gold can I take home from Dubai?", "That depends on your home country's customs rules, not the UAE's. Check your customs authority's allowance for jewellery and bullion before you buy.")],
+      tools=[("/tools/dubai-vs-home-gold-price/", "Dubai vs Home"), ("/gold-price/aed/", "Gold rate in Dubai"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator")],
+      keyfigs=[("UAE VAT on jewellery", "5%"), ("Investment gold, 99%+", "Zero rated")])
+
+# 8 ---------------------------------------------------------------
+sell_steps = [
+    ("Sort your gold by karat", "Group pieces by their stamp: 9K, 10K, 14K, 18K, 22K and so on. Keep unmarked items aside to be tested. Buyers price each karat separately."),
+    ("Weigh each group in grams", "Use a scale that reads to at least 0.1 g. Remove stones, pearls and non-gold parts where you can, or note them separately."),
+    ("Calculate the melt value", "Use the gold value calculator with today's price. This is the most a buyer could pay for the metal alone."),
+    ("Set aside pieces worth more than melt", "Designer, antique, signed or gemstone pieces may sell for more through a resale jeweller, consignment or auction. Get a resale quote first."),
+    ("Get at least three quotes", "Ask each buyer what percentage of melt they pay for each karat, and about any fees. Compare offers as a percentage of your melt value."),
+    ("Watch the weighing and testing", "Make sure your gold is weighed in grams on a scale you can see, and tested in front of you."),
+    ("Get the offer in writing", "A proper receipt shows weight, karat, price per gram, fees and the total. Keep it, along with your ID details if the buyer records them."),
+    ("Be careful with mail-in buyers", "Use insured, tracked shipping, photograph and weigh everything first, and choose a buyer who will return your gold free if you decline the offer.")]
+guide("how-to-sell-gold-safely", "How to sell gold safely and get a fair price", "Selling gold",
+      "Eight steps to sell gold jewellery, coins or scrap: calculate what it is worth, compare buyers fairly and avoid the common traps.",
+      "sell", 8, EX + "".join(
+          f"<h2>{i + 1}. {n}</h2><p>{t}</p>" for i, (n, t) in enumerate(sell_steps[:3])) + f'''
+<p>For example, 30 g of 18K gold contains 22.5 g of pure gold. At the example price, its melt value is {money(melt(30, 18))}. Every offer can now be read as a share of that number.</p>''' + "".join(
+          f"<h2>{i + 4}. {n}</h2><p>{t}</p>" for i, (n, t) in enumerate(sell_steps[3:])) + f'''
+<h2>Traps to watch for</h2>
+<ul><li><strong>Pennyweight pricing.</strong> A price "per pennyweight" sounds higher than a price per gram because one pennyweight is 1.555 g. Convert every quote to grams with the <a href="/tools/gold-unit-converter/">unit converter</a>.</li>
+<li><strong>Weighing everything together.</strong> Mixing 18K and 9K lets a buyer price the lot at 9K. Keep karats apart.</li>
+<li><strong>Pressure to decide now.</strong> A fair buyer will give you a written quote to think about.</li>
+<li><strong>Temporary "we buy gold" events.</strong> Pop-up buyers in hotels and shopping centres may be legitimate, but you have little recourse if something goes wrong. Prefer established businesses with a fixed address and reviews you can check.</li>
+<li><strong>Unclear fees.</strong> Ask about testing, assay, shipping and payment fees before you agree.</li></ul>
+<h2>Personal safety</h2>
+<p>Carry gold discreetly, sell in business hours at the buyer's premises, and avoid showing valuables in public. Many buyers must check identification by law; this protects you too. Bank transfer leaves a clear record.</p>
+<h2>Tax</h2>
+<p>In some countries a profit on gold is subject to capital gains tax, especially for bullion and coins. If you are selling a large amount, check the rules where you live or ask a tax adviser.</p>''',
+      faqs=[("Where can I sell gold for the best price?", "Buyers who refine in bulk, such as bullion dealers and refiners, often pay a higher share of melt value than jewellery shops or pawnbrokers, but offers vary. Compare at least three quotes as a percentage of melt."),
+            ("Should I sell gold by weight or by item?", "Scrap gold is always sold by weight and karat. Designer or antique pieces may be worth more as items, so get a resale quote before selling them as scrap."),
+            ("Is it safe to sell gold by mail?", "It can be, with an established buyer that offers insured shipping, a clear written offer and free return if you decline. Photograph and weigh everything before you send it.")],
+      tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/gold-unit-converter/", "Unit Converter"), ("/tools/karat-purity-converter/", "Karat and Purity")],
+      keyfigs=[("1 pennyweight", "1.555 g"), ("30 g of 18K, example", money(melt(30, 18)))],
+      howto=sell_steps)
+
+
+# 9 ---------------------------------------------------------------
+guide("gold-spot-price-explained", "What is the spot price of gold?", "Spot price explained",
+      "What the gold spot price means, where it comes from, why shops charge more and buyers pay less, and how to turn it into a price per gram.",
+      "karat", 6, EX + f'''
+<p>The spot price is the price for gold delivered now, in large quantities, between banks, refiners and dealers. It is quoted in US dollars per troy ounce of pure gold and moves almost continuously through the trading week, from the Asian open on Monday morning to the New York close on Friday.</p>
+<h2>Where the price comes from</h2>
+<ul><li><strong>The London market.</strong> Most physical gold trades over the counter in London between banks and dealers. Twice each business day, an electronic auction sets the LBMA Gold Price, a benchmark used in many contracts.</li>
+<li><strong>Futures markets.</strong> Gold futures trade on exchanges such as COMEX in New York and the Shanghai Futures Exchange. Their prices feed into the spot quote.</li>
+<li><strong>Regional markets.</strong> The Shanghai Gold Exchange, Dubai and Mumbai have their own physical markets, where local premiums or discounts to spot reflect demand and duties.</li></ul>
+<h2>Bid, ask and spot</h2>
+<p>Dealers quote two prices: a <strong>bid</strong> at which they buy and an <strong>ask</strong> at which they sell. The spot price usually shown is the middle of the two. The gap is small in wholesale markets and wider in shops.</p>
+<h2>From ounces to grams, and to your currency</h2>
+<p><strong>Price per gram = spot per troy ounce × exchange rate ÷ 31.1034768.</strong></p>
+<p>At the example spot price of {money(SPOT)}, one gram of pure gold is {money(g())}. Multiply by purity for each karat: {money(g(22))} for 22K and {money(g(18))} for 18K. The <a href="/gold-price/">live price board</a> does this for 36 currencies.</p>
+<h2>Why you never pay exactly spot</h2>
+<p>Bars and coins cost spot plus a premium for manufacturing, distribution and the dealer's margin. Jewellery adds making charges and usually tax. When you sell, buyers pay below spot to cover refining and their margin. Spot is the reference that every one of these prices is measured against.</p>
+<h2>What moves the spot price</h2>
+<p>Interest rates, the US dollar, central bank buying, investment demand and world events all affect the price. Gold Tally International reports the price and its source; we do not forecast it.</p>''',
+      faqs=[("Is the spot price the price I pay?", "No. Spot is the wholesale price for pure gold. Retail buyers pay a premium, and sellers receive a little less than spot."),
+            ("Why is the spot price quoted per troy ounce?", "The troy ounce of 31.1035 g is the traditional unit for precious metals and is used by every major market."),
+            ("When does the gold price change?", "Almost continuously through the trading week, from the Asian open on Monday to the New York close on Friday.")],
+      tools=[("/gold-price/", "Live Gold Price"), ("/tools/gold-unit-converter/", "Unit Converter"), ("/tools/karat-purity-converter/", "Karat and Purity")],
+      keyfigs=[("1 troy ounce", "31.1035 g"), ("Example spot", money(SPOT))])
+
+# 10 --------------------------------------------------------------
+guide("troy-ounce-vs-ounce", "Troy ounce vs ounce: why gold uses a heavier ounce", "Troy ounce vs ounce",
+      "A troy ounce is 31.1035 grams, about 10% heavier than an everyday ounce. Here is why it matters when you weigh, price or sell gold.",
+      "tola", 4, f'''
+<p><strong>One troy ounce = 31.1034768 grams. One ordinary (avoirdupois) ounce = 28.3495 grams.</strong> The troy ounce is 9.7% heavier.</p>
+{tbl(["Unit", "Grams", "Used for"], [["Troy ounce (oz t)", "31.1035", "Gold, silver, platinum"], ["Avoirdupois ounce (oz)", "28.3495", "Food, post, everyday goods"], ["Pennyweight (dwt)", "1.5552", "Some jewellery buyers, 1/20 troy oz"], ["Tola", "11.6638", "South Asia and the Gulf"]], "Ounce comparison")}
+<h2>Why it matters</h2>
+<p>A kitchen scale set to ounces measures avoirdupois ounces. If you weigh a chain at 1.0 oz on that scale and multiply by the gold price per troy ounce, you will overestimate its gold by nearly 10%. Always weigh in grams, then convert.</p>
+<h2>Where the troy ounce comes from</h2>
+<p>Troy weight is named after the medieval market town of Troyes in France. It survived for precious metals while everyday trade moved to the avoirdupois system, and it remains the global standard for bullion.</p>
+<h2>Pennyweight and troy pounds</h2>
+<p>There are 20 pennyweight in a troy ounce. A troy pound has 12 troy ounces, while an everyday pound has 16 ordinary ounces. Buyers who quote per pennyweight are quoting per 1.555 g, so convert before you compare with a price per gram.</p>
+<p>Switch between all of these units in the <a href="/tools/gold-unit-converter/">unit converter</a>.</p>''',
+      faqs=[("How many grams in a troy ounce of gold?", "31.1034768 grams."), ("Is a troy ounce heavier than an ounce?", "Yes, by about 9.7%."),
+            ("How many troy ounces in a kilo?", "32.15 troy ounces.")],
+      tools=[("/tools/gold-unit-converter/", "Unit Converter"), ("/gold-price/", "Live Gold Price")],
+      keyfigs=[("1 troy ounce", "31.1035 g"), ("1 ounce", "28.3495 g"), ("1 kilo", "32.15 oz t")])
+
+# 11 --------------------------------------------------------------
+guide("18k-vs-14k-gold", "18K vs 14K gold: price, durability and colour", "18K vs 14K",
+      "18K gold has more gold and a richer colour; 14K is harder and cheaper. A clear comparison for rings, chains and everyday jewellery.",
+      "karat", 5, EX + f'''
+{tbl(["", "18K", "14K"], [["Gold content", "75%", "58.5%"], ["Hallmark", "750", "585"], ["Price per gram (example)", money(g(18)), money(g(14))], ["Durability", "Good", "Very good"], ["Colour", "Richer yellow", "Lighter yellow"], ["Skin sensitivity", "Less likely to react", "More alloy, slightly more likely"]], "18K and 14K compared")}
+<h2>Price</h2>
+<p>18K contains 28% more gold than 14K by weight (75% against 58.5%), so its metal value per gram is higher by the same proportion. At the example price, that is {money(g(18))} against {money(g(14))} per gram. Retail prices also reflect design and brand, so the gap in shops can be larger or smaller.</p>
+<h2>Durability</h2>
+<p>The extra alloy makes 14K harder and more resistant to scratches and bending. It is a practical choice for rings, chains and bracelets worn every day. 18K is durable enough for fine jewellery and is the standard for watches and diamond settings in Europe and the Middle East.</p>
+<h2>Colour and skin</h2>
+<p>18K yellow gold is a warmer, deeper yellow. 14K is paler. In white gold, both are usually rhodium plated, so they look alike when new. People with sensitive skin sometimes react to nickel in white gold alloys; ask for a nickel-free alloy if that applies to you.</p>
+<h2>Resale</h2>
+<p>When sold for scrap, each is valued by gold content. A 10 g 18K piece has a melt value of {money(melt(10, 18))} at the example price; a 10 g 14K piece, {money(melt(10, 14))}.</p>''',
+      faqs=[("Is 18K or 14K better for an engagement ring?", "Both are used. 14K is harder; 18K has more gold and a richer colour. Choose by budget, wear and colour preference."),
+            ("Which holds value better?", "Each holds value in proportion to its gold content. 18K contains more gold per gram.")],
+      tools=[("/tools/karat-purity-converter/", "Karat and Purity"), ("/gold-price/18k/", "18K gold price"), ("/gold-price/14k/", "14K gold price")],
+      keyfigs=[("18K", "75% gold"), ("14K", "58.5% gold")])
+
+# 12 --------------------------------------------------------------
+guide("how-to-tell-if-gold-is-real", "How to tell if gold is real", "Is my gold real?",
+      "Simple checks you can do at home, what each one can and cannot prove, and when to ask for a professional test.",
+      "mark", 6, f'''
+<p>No home test proves that gold is genuine. Home checks can raise doubts or reassure you; a professional test settles the question. Start with the simplest checks and stop if one gives a clear warning.</p>
+<h2>1. Look for a hallmark</h2>
+<p>Find a fineness number such as 375, 585, 750, 916 or 999, or a karat mark such as 14K or 18ct. Marks such as GP, GF, HGE or RGP mean plated or filled. Our <a href="/guides/gold-hallmarks-explained/">hallmark guide</a> explains each mark. A genuine mark is good evidence but can be faked.</p>
+<h2>2. Check for wear</h2>
+<p>Look closely at edges, clasps and the inside of rings. A different colour metal showing through suggests plating.</p>
+<h2>3. The magnet check</h2>
+<p>Gold is not magnetic. If a strong magnet pulls the piece, it contains a magnetic base metal. If it does not, the piece may still not be gold, since many metals are not magnetic. Clasps often contain a steel spring, so test the main body.</p>
+<h2>4. Weight for size</h2>
+<p>Gold is very dense. A solid gold piece feels heavier than a similar plated piece. With an accurate scale and some care, a density measurement by water displacement can be revealing for solid items without stones: pure gold is about 19.3 g per cubic centimetre, and lower karats are lighter.</p>
+<h2>Tests to leave to professionals</h2>
+<ul><li><strong>Acid testing</strong> uses corrosive chemicals and scratches the piece.</li>
+<li><strong>Electronic testers</strong> measure conductivity and are quick and non-destructive.</li>
+<li><strong>XRF analysers</strong> give an exact composition without damage and are the most reliable option.</li></ul>
+<p>Many jewellers and gold buyers will test an item for free or a small fee. Ask for the result in writing before you buy or sell.</p>''',
+      faqs=[("Does real gold stick to a magnet?", "No. If a piece is attracted to a magnet, it is not solid gold, though a non-magnetic piece is not proven gold either."),
+            ("What is the most reliable gold test?", "An XRF analyser, used by many refiners, assay offices and larger buyers.")],
+      tools=[("/tools/karat-purity-converter/", "Karat and Purity"), ("/tools/gold-value-calculator/", "Gold Value Calculator")],
+      keyfigs=[("Density of pure gold", "19.3 g/cm³")])
+
+# 13 --------------------------------------------------------------
+guide("gold-plated-vs-gold-filled-vs-vermeil", "Gold plated vs gold filled vs vermeil", "Plated, filled, vermeil",
+      "What gold plated, gold filled and vermeil jewellery contain, how long each lasts, and what each is worth when sold.",
+      "bill", 5, f'''
+{tbl(["Type", "What it is", "Marks", "Scrap value"], [["Solid gold", "Gold alloy all the way through", "9K to 24K, 375 to 999", "Full gold content"], ["Gold filled", "A thick gold layer bonded to a base metal core, at least 1/20 of the weight", "GF, 1/20 14K GF", "Small"], ["Vermeil", "Gold plating over sterling silver", "925 with vermeil", "Mostly the silver"], ["Gold plated", "A very thin gold layer over base metal", "GP, GEP, HGE, RGP", "Negligible"]], "Gold jewellery types")}
+<h2>Gold plated</h2>
+<p>Plating deposits a very thin film of gold, often measured in microns, over brass, copper or steel. It looks like gold when new and wears through with use. It has almost no gold value.</p>
+<h2>Gold filled</h2>
+<p>Gold filled jewellery has a much thicker layer of gold alloy bonded to its core. In the United States, the gold layer must make up at least 1/20 of the total weight. It can last many years, but scrap buyers pay little because most of the weight is base metal.</p>
+<h2>Vermeil</h2>
+<p>Vermeil is sterling silver coated in gold. It is a good middle ground for appearance and price. Its resale value comes mainly from the silver.</p>
+<h2>Which to choose</h2>
+<p>For pieces you will wear daily for years or want to hold value, solid gold is the only option that keeps its metal value. For fashion pieces, gold filled and vermeil wear better than plating at a fraction of the price.</p>''',
+      faqs=[("Is gold filled worth anything?", "A little. The gold layer is at least 1/20 of the weight, so the gold content is small compared with solid gold."),
+            ("Does vermeil tarnish?", "The gold layer can wear over time, exposing the silver beneath, which can tarnish.")],
+      tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/karat-purity-converter/", "Karat and Purity")],
+      keyfigs=[("Gold filled minimum", "1/20 by weight")])
+
+
+# ---------- one file per article in build/articles/ (newest last) ----------
+import os as _os
+_AD = _os.path.join(_os.path.dirname(__file__), "articles")
+for _f in sorted(_os.listdir(_AD)) if _os.path.isdir(_AD) else []:
+    if _f.endswith(".py") and not _f.startswith("_"):
+        exec(compile(open(_os.path.join(_AD, _f), encoding="utf-8").read(), _f, "exec"), globals())
+
+# ---------- hub ----------
+def card(gd, light=False):
+    return (f'<a class="gcard" href="/guides/{gd["slug"]}/"><div class="gart">{art.art_guide(gd["kind"])}</div>'
+            f'<div class="gt"><span class="meta">{gd["minutes"]} min read</span><h3>{gd["title"]}</h3><p>{gd["desc"]}</p></div></a>')
+
+
+def cards(items):
+    return '<div class="ggrid">' + "".join(card(x) for x in items) + "</div>"
+
+
+page("/guides/", "Gold guides: prices, karats, zakat and selling", "Clear, finished guides on gold value, karats, hallmarks, tola, jewellery pricing, zakat, Dubai prices and selling gold safely.",
+     f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>Gold guides</h1><p class="lede">Plain explanations with the working shown. Each guide links to the calculator that does the maths for you with today's price.</p></div>
+<div class="art">{art.art_karat()}</div></div></section>
+<section class="band band-ink"><div class="wrap">{cards(G)}</div></section>''',
+     schema=[{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Gold Tally International guides", "url": DOMAIN + "/guides/",
+              "hasPart": [{"@type": "Article", "headline": x["title"], "url": f'{DOMAIN}/guides/{x["slug"]}/'} for x in G]}],
+     crumbs=[(None, "Guides")], nav="guides", priority="0.8")
+
+
+def more_links(slug):
+    return "".join(f'<li><a href="/guides/{x["slug"]}/">{x["title"]}</a></li>' for x in G if x["slug"] != slug)[:5000]

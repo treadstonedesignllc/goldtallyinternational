@@ -1,0 +1,349 @@
+"""Live price hub and per-currency price pages."""
+from registry import page, DOMAIN, BRAND, tool_grid, placeholder_rows
+import art, ui
+
+CUR_PAGES = [
+    ("usd", "USD", "US dollars", "Gold price today in US dollars (USD)", "Gold price today in USD",
+     "Spot gold per ounce, gram and kilo in US dollars, by karat from 24K to 9K, with a price history chart.",
+     ["The international gold price is set in US dollars per troy ounce, so the USD price is the reference every other currency on Gold Tally International is converted from.",
+      "In the United States, 14K and 10K are the most common jewellery karats. Some buyers quote in pennyweight (1.555 g), which makes a price look larger than the same price per gram, so convert before you compare.",
+      "There is no federal sales tax. State and local sales tax on jewellery varies, and many states exempt investment bullion. Check your state's rules."],
+     [("Is the gold price per ounce a troy ounce?", "Yes. Gold is always priced per troy ounce of 31.1035 g, which is heavier than the everyday ounce of 28.35 g."),
+      ("What is 14K gold worth per gram in USD?", "14K gold is 58.5% pure, so one gram is worth 58.5% of the 24K price per gram. The board above shows the figure.")]),
+    ("gbp", "GBP", "British pounds", "Gold price today in British pounds (GBP)", "Gold price today in GBP",
+     "Gold per gram, ounce and kilo in pounds sterling, for 24K, 22K, 18K, 14K and 9K, with history.",
+     ["UK jewellery is most often 9ct, 18ct or 22ct, and gold items over 1 g must carry a UK hallmark showing the fineness, such as 375 for 9ct or 750 for 18ct.",
+      "VAT at 20% applies to gold jewellery. Investment gold, such as bars and many bullion coins, is exempt from VAT.",
+      "Sovereigns and Britannias are UK legal tender, which is why gains on them are generally exempt from Capital Gains Tax. Check HMRC guidance for your circumstances."],
+     [("What is 9ct gold worth per gram?", "9ct gold is 37.5% pure, so a gram is worth 37.5% of the 24ct price per gram shown above."),
+      ("Is there VAT on gold in the UK?", "Jewellery carries 20% VAT. Investment gold that meets HMRC's definition is VAT exempt.")]),
+    ("eur", "EUR", "euros", "Gold price today in euros (EUR)", "Gold price today in EUR",
+     "Gold per gram, ounce and kilo in euros, from 24K to 9K, with history.",
+     ["Across the European Union, investment gold is exempt from VAT under a common scheme, while jewellery carries each country's standard VAT rate.",
+      "18K (750) is the standard for fine jewellery in Italy, France and Spain. 14K (585) and 8K (333) are common in Germany and Central Europe.",
+      "Many European countries recognise the Common Control Mark, which shows the fineness between a pair of scales."],
+     [("What does 750 mean on European gold?", "750 parts per 1,000, or 75% gold: 18K."),
+      ("Is gold VAT free in the EU?", "Investment gold bars and qualifying coins are VAT exempt across the EU. Jewellery is not.")]),
+    ("aed", "AED", "UAE dirhams", "Gold rate in Dubai today (AED)", "Gold rate in Dubai today",
+     "Gold rate per gram in UAE dirhams for 24K, 22K, 21K and 18K, plus per tola, ounce and kilo, with history.",
+     ["Retail gold rates in Dubai are quoted per gram for 24K, 22K, 21K and 18K, and published daily by the Dubai Gold and Jewellery Group. The dirham is pegged to the US dollar at 3.6725.",
+      "5% VAT applies to gold jewellery in the UAE, while investment gold of 99% purity or higher is zero rated. Visitors may reclaim part of the VAT on eligible purchases through the tourist refund scheme.",
+      "Ten tola bars (116.64 g) are widely traded. Making charges are added to the gold value and often quoted per gram, so compare them between shops."],
+     [("What is the 22K gold rate in Dubai today?", "The board above shows the 22K price per gram in dirhams, with its source and update time."),
+      ("Is gold cheaper in Dubai than in India?", "Often, because of lower tax and no Indian customs duty, but customs allowances at home, exchange rates and making charges can change the result. Use the Dubai vs Home tool.")]),
+    ("sar", "SAR", "Saudi riyals", "Gold price in Saudi Arabia today (SAR)", "Gold price in Saudi Arabia today",
+     "Gold per gram in Saudi riyals for 24K, 22K, 21K and 18K, with per ounce, tola and kilo prices and history.",
+     ["21K is the most popular jewellery karat in Saudi Arabia, followed by 18K and 22K. The riyal is pegged to the US dollar at 3.75.",
+      "VAT of 15% applies to gold jewellery. Investment gold of 99% purity or higher is zero rated.",
+      "Making charges are added to the gold value and are often quoted per gram. Ask for an itemised invoice showing weight, karat and charges."],
+     [("What is 21K gold?", "Gold that is 87.5% pure, marked 875. It is the most common jewellery karat in Saudi Arabia."),
+      ("Is there VAT on gold in Saudi Arabia?", "15% VAT applies to jewellery. Investment gold of 99% purity or higher is zero rated.")]),
+    ("qar", "QAR", "Qatari riyals", "Gold price in Qatar today (QAR)", "Gold price in Qatar today",
+     "Gold per gram in Qatari riyals for 24K, 22K, 21K and 18K, with history.",
+     ["The Qatari riyal is pegged to the US dollar at 3.64, so local gold prices follow the dollar spot price closely.",
+      "22K and 21K are the most common jewellery karats, with 18K for diamond and designer pieces.",
+      "Making charges are quoted separately from the gold rate. Compare them between shops for the same piece."],
+     [("What is the 22K price per gram in Qatar?", "The board above shows it in riyals, with its source and update time.")]),
+    ("kwd", "KWD", "Kuwaiti dinars", "Gold price in Kuwait today (KWD)", "Gold price in Kuwait today",
+     "Gold per gram in Kuwaiti dinars for 24K, 22K, 21K and 18K, with history.",
+     ["The Kuwaiti dinar is one of the highest-valued currencies, so gold prices per gram are small numbers shown to three decimal places, in fils.",
+      "21K and 22K are popular for jewellery, and 18K for diamond pieces.",
+      "Ask for an invoice that shows weight, karat, gold rate and making charge separately."],
+     [("Why are Kuwait gold prices shown to three decimals?", "The dinar is divided into 1,000 fils, so prices are quoted to three decimal places.")]),
+    ("inr", "INR", "Indian rupees", "Gold rate in India today (INR)", "Gold rate in India today",
+     "Gold rate per gram and per 10 grams in rupees for 24K, 22K and 18K, with per tola prices and history.",
+     ["Retail gold rates in India are usually quoted per 10 grams for 24K and 22K. Rates differ slightly between cities and jewellers.",
+      "Local prices sit above the converted international price because of customs duty on imported gold. GST also applies to jewellery purchases.",
+      "Hallmarked jewellery carries the BIS logo, a purity grade such as 22K916 and a six-digit HUID code, which you can verify with the BIS Care app."],
+     [("Why is the Indian gold rate higher than the spot price?", "The spot price converted to rupees excludes customs duty, GST and dealer margins, which are added to local retail rates. The board shows the spot-based figure."),
+      ("What is 916 gold in India?", "22 karat gold, 91.6% pure, marked 22K916 under the BIS hallmark.")]),
+    ("pkr", "PKR", "Pakistani rupees", "Gold rate in Pakistan today (PKR)", "Gold rate in Pakistan today",
+     "Gold rate per tola and per 10 grams in rupees for 24K, 22K, 21K and 18K, with history.",
+     ["Gold in Pakistan is priced per tola of 11.6638 g, and per 10 grams. Daily retail rates are announced by jewellers' associations and can differ from the converted international price.",
+      "22K and 24K are the most common for jewellery and savings. Smaller weights appear as masha (0.972 g) and ratti (0.1215 g).",
+      "The board shows the spot-based price in rupees. Local association rates and jewellers' rates include their own premiums."],
+     [("How many grams is 1 tola in Pakistan?", "11.6638 grams."),
+      ("Why is the local tola rate different from Gold Tally International's figure?", "Gold Tally International converts the international spot price. Local rates add dealer premiums and reflect the exchange rate in the local market.")]),
+    ("bdt", "BDT", "Bangladeshi taka", "Gold price in Bangladesh today (BDT)", "Gold price in Bangladesh today",
+     "Gold price per gram and per bhori in taka for 22K, 21K and 18K, with history.",
+     ["In Bangladesh gold is sold per bhori (also written vori), the same weight as a tola, about 11.664 g. Retail rates are set by the Bangladesh Jewellers Association for 22K, 21K, 18K and traditional gold.",
+      "Retail rates include taxes and dealer margins, so they differ from the converted international price shown here.",
+      "Making charges are added per piece. Ask for the weight in grams and bhori on your receipt."],
+     [("How many grams is 1 bhori?", "About 11.664 grams, the same as one tola."),
+      ("Which karats are sold in Bangladesh?", "22K, 21K and 18K, plus traditional gold of lower purity.")]),
+    ("cad", "CAD", "Canadian dollars", "Gold price today in Canadian dollars (CAD)", "Gold price today in CAD",
+     "Gold per ounce, gram and kilo in Canadian dollars, from 24K to 10K, with history.",
+     ["Canadian jewellery is most commonly 10K, 14K and 18K. The Royal Canadian Mint's Gold Maple Leaf is 99.99% pure.",
+      "Investment gold of 99.5% purity or higher is generally exempt from GST and HST, while jewellery is taxable at your provincial rate.",
+      "Quality marks on Canadian gold are governed by the Precious Metals Marking Act."],
+     [("Is there GST on gold in Canada?", "Jewellery is taxable. Investment-grade gold of 99.5% purity or higher is generally exempt.")]),
+    ("aud", "AUD", "Australian dollars", "Gold price today in Australian dollars (AUD)", "Gold price today in AUD",
+     "Gold per ounce, gram and kilo in Australian dollars, from 24K to 9K, with history.",
+     ["9ct, 14ct and 18ct are the common jewellery grades in Australia. The Perth Mint produces widely traded bullion bars and coins.",
+      "GST of 10% applies to jewellery. Investment-grade bullion is generally not subject to GST.",
+      "Buyers often quote per gram for each karat. Compare offers as a share of the melt value."],
+     [("Is there GST on gold in Australia?", "Jewellery carries 10% GST. Investment-grade bullion generally does not.")]),
+    ("sgd", "SGD", "Singapore dollars", "Gold price today in Singapore dollars (SGD)", "Gold price today in SGD",
+     "Gold per gram, ounce and kilo in Singapore dollars, from 24K to 14K, with history.",
+     ["Investment precious metals, including gold of 99.5% purity or higher in qualifying forms, are exempt from GST in Singapore. Jewellery is taxed at the standard GST rate.",
+      "916 (22K) and 999 (24K) jewellery is widely sold, alongside 18K for diamond pieces.",
+      "Compare workmanship charges, which are added to the gold value."],
+     [("Is investment gold GST free in Singapore?", "Yes, qualifying investment precious metals are exempt. Jewellery is not.")]),
+    ("myr", "MYR", "Malaysian ringgit", "Gold price today in Malaysian ringgit (MYR)", "Gold price today in MYR",
+     "Gold per gram in ringgit for 24K (999), 22K (916) and 18K, with history.",
+     ["Malaysian jewellers sell 916 (22K) and 999 (24K) gold, and price per gram plus a workmanship charge.",
+      "Gold savings accounts and small bars are popular for regular buying. Compare the spread between buying and selling prices.",
+      "Ask for weight, purity and charges on the receipt."],
+     [("What is emas 916?", "Gold that is 91.6% pure, which is 22K.")]),
+]
+
+CUR_PAGES += [
+    ("bhd", "BHD", "Bahraini dinars", "Gold price in Bahrain today (BHD)", "Gold price in Bahrain today",
+     "Gold per gram in Bahraini dinars for 24K, 22K, 21K and 18K, with history.",
+     ["The Bahraini dinar is pegged to the US dollar at 0.376, so local gold prices follow the dollar spot price closely. Prices per gram are shown to three decimal places because the dinar is divided into 1,000 fils.",
+      "21K and 22K are the most popular jewellery karats, and 18K is common for diamond pieces. Making charges are quoted separately from the gold rate.",
+      "Ask whether VAT is included in the quoted price, and keep an itemised invoice showing weight, karat and charges."],
+     [("Why are Bahrain gold prices shown to three decimals?", "The dinar is divided into 1,000 fils, so prices are quoted to three decimal places.")]),
+    ("omr", "OMR", "Omani rials", "Gold price in Oman today (OMR)", "Gold price in Oman today",
+     "Gold per gram in Omani rials for 24K, 22K, 21K and 18K, with history.",
+     ["The Omani rial is pegged to the US dollar at 0.3845 and is divided into 1,000 baisa, so prices per gram are shown to three decimal places.",
+      "22K and 21K jewellery are the most common, with traditional Omani designs often made in 21K.",
+      "Compare making charges between shops for the same piece, and check whether VAT is included in the quote."],
+     [("What karat is most common in Oman?", "22K and 21K are the most widely sold jewellery karats.")]),
+    ("lkr", "LKR", "Sri Lankan rupees", "Gold price in Sri Lanka today (LKR)", "Gold price in Sri Lanka today",
+     "Gold price per gram and per pawn (sovereign) in Sri Lankan rupees for 24K and 22K, with history.",
+     ["In Sri Lanka gold is commonly priced per pawn, also called a sovereign, which weighs 8 grams. Rates are quoted for 24K and 22K.",
+      "To convert a per gram price to a per pawn price, multiply by 8. Gold Tally International's figures are spot-based; local dealer rates add their own margins.",
+      "Pawning gold is common in Sri Lanka. The amount advanced is based on gold content, so know the weight and karat of each piece."],
+     [("How many grams is one pawn of gold?", "One pawn, or sovereign, is 8 grams."),
+      ("How do I get the price of one pawn?", "Multiply the price per gram for the karat by 8.")]),
+    ("npr", "NPR", "Nepalese rupees", "Gold price in Nepal today (NPR)", "Gold price in Nepal today",
+     "Gold rate per tola and per 10 grams in Nepalese rupees, with history.",
+     ["Gold in Nepal is quoted per tola of 11.6638 g. Daily rates for fine (hallmark) gold and tejabi gold are announced by the Federation of Nepal Gold and Silver Dealers' Association.",
+      "Fine gold is close to 24K. Tejabi gold is slightly lower in purity and is priced a little below fine gold.",
+      "Local rates include import duty and dealer margins, so they sit above the converted international price shown here."],
+     [("What is tejabi gold?", "Gold of slightly lower purity than fine gold, quoted separately by Nepal's dealers' federation."),
+      ("How many grams is a tola in Nepal?", "11.6638 grams.")]),
+    ("nzd", "NZD", "New Zealand dollars", "Gold price today in New Zealand dollars (NZD)", "Gold price today in NZD",
+     "Gold per ounce, gram and kilo in New Zealand dollars, from 24K to 9K, with history.",
+     ["9ct, 14ct and 18ct are the common jewellery grades in New Zealand.",
+      "GST of 15% applies to jewellery. Fine metal, including gold of 99.5% purity or higher, is exempt from GST.",
+      "When selling, compare offers as a share of the melt value at today's price."],
+     [("Is there GST on gold in New Zealand?", "Jewellery carries 15% GST. Fine metal of 99.5% purity or higher is exempt.")]),
+    ("hkd", "HKD", "Hong Kong dollars", "Gold price in Hong Kong today (HKD)", "Gold price in Hong Kong today",
+     "Gold per gram, per tael and per ounce in Hong Kong dollars, with history.",
+     ["Hong Kong traders quote gold per tael (leung) of 37.429 g. The Chinese Gold and Silver Exchange Society has run a gold market in Hong Kong for more than a century.",
+      "Chuk kam jewellery is 99.9% pure gold and is sold by weight. 18K is used for diamond and designer pieces.",
+      "Hong Kong has no sales tax or VAT on gold. Use the unit converter to switch between taels and grams."],
+     [("How many grams is a tael in Hong Kong?", "37.429 grams. Mainland China's market tael is 50 grams."),
+      ("What is chuk kam gold?", "Pure 24K gold jewellery, typically 99.9% fine, sold by weight.")]),
+    ("cny", "CNY", "Chinese yuan", "Gold price in China today (CNY)", "Gold price in China today",
+     "Gold per gram in Chinese yuan for 24K, 22K and 18K, with history.",
+     ["Gold in China is priced per gram. The Shanghai Gold Exchange is the country's main physical gold market and publishes a benchmark price in yuan.",
+      "Pure gold jewellery (zu jin, 99.9% and above) is the most popular category, alongside 18K for gem-set pieces.",
+      "Retail prices per gram include the jeweller's margin and tax and are higher than the spot-based figure."],
+     [("What is zu jin gold?", "Pure gold jewellery of 99.9% purity or higher, sold widely in mainland China.")]),
+    ("jpy", "JPY", "Japanese yen", "Gold price in Japan today (JPY)", "Gold price in Japan today",
+     "Gold per gram in Japanese yen for 24K, 18K and 14K, with history.",
+     ["Japanese dealers quote gold per gram, and retail prices usually include the 10% consumption tax.",
+      "Jewellery is marked with the karat before the number, such as K18 or K24, and sometimes with a national hallmark.",
+      "Buying and selling prices are both published by dealers. The gap between them is the dealer's spread."],
+     [("What does K18 mean?", "18 karat gold, 75% pure. Japan writes the K before the number.")]),
+    ("chf", "CHF", "Swiss francs", "Gold price in Switzerland today (CHF)", "Gold price in Switzerland today",
+     "Gold per gram, ounce and kilo in Swiss francs, from 24K to 9K, with history.",
+     ["Switzerland is home to several of the world's largest gold refineries, and Swiss-made bars are traded worldwide.",
+      "Investment gold is exempt from Swiss VAT. Jewellery carries the standard rate.",
+      "18K is the usual standard for Swiss watches and fine jewellery."],
+     [("Is investment gold VAT free in Switzerland?", "Yes, qualifying investment gold is exempt. Jewellery is taxed at the standard rate.")]),
+    ("zar", "ZAR", "South African rand", "Gold price in South Africa today (ZAR)", "Gold price in South Africa today",
+     "Gold per gram, ounce and kilo in rand, from 24K to 9K, with history.",
+     ["The Krugerrand, first issued in 1967, is made of 22K gold and contains exactly one troy ounce of fine gold.",
+      "9ct and 18ct are the most common jewellery grades.",
+      "Because the rand moves against the dollar, local gold prices can change even when the dollar price is flat."],
+     [("How much gold is in a Krugerrand?", "One troy ounce of fine gold, in a 22K alloy coin weighing about 33.93 g.")]),
+    ("try", "TRY", "Turkish lira", "Gold price in Türkiye today (TRY)", "Gold price in Türkiye today",
+     "Gram gold (gram altın), 22K and 14K prices in Turkish lira, with history.",
+     ["Gold in Türkiye is widely bought as gram gold (gram altın), 24K bars of one gram, and as traditional coins such as the çeyrek, a quarter coin of about 1.75 g of 22K gold.",
+      "22K (22 ayar) is popular for bracelets and wedding gifts; 14K is common for everyday jewellery.",
+      "The lira's movements against the dollar strongly affect local gold prices."],
+     [("What is gram altın?", "A one gram bar of 24K gold, one of the most popular ways to save in gold in Türkiye."),
+      ("How much does a çeyrek altın weigh?", "About 1.75 grams of 22K gold.")]),
+    ("egp", "EGP", "Egyptian pounds", "Gold price in Egypt today (EGP)", "Gold price in Egypt today",
+     "Gold price per gram in Egyptian pounds for 24K, 21K and 18K, with history.",
+     ["21K is the most traded karat in Egypt, followed by 18K and 24K. Prices are quoted per gram for each.",
+      "The Egyptian gold pound (geneih dahab) is a coin of 8 grams of 21K gold.",
+      "Local prices can differ from the converted international price when the exchange market is tight."],
+     [("What is the most common karat in Egypt?", "21K."), ("How much does an Egyptian gold pound weigh?", "8 grams of 21K gold.")]),
+    ("ngn", "NGN", "Nigerian naira", "Gold price in Nigeria today (NGN)", "Gold price in Nigeria today",
+     "Gold per gram, ounce and kilo in naira, from 24K to 9K, with history.",
+     ["Gold jewellery in Nigeria is sold by the gram, with 18K and 21K common in markets.",
+      "Exchange rates can move quickly, so check the date and time of any naira price before you buy or sell.",
+      "Ask for the karat to be tested and the weight shown in grams on your receipt."],
+     [("How is gold priced in Nigeria?", "Per gram by karat, based on the international price converted to naira plus dealer margins.")]),
+    ("kes", "KES", "Kenyan shillings", "Gold price in Kenya today (KES)", "Gold price in Kenya today",
+     "Gold per gram, ounce and kilo in Kenyan shillings, from 24K to 9K, with history.",
+     ["Gold is sold by the gram in Kenya. 18K is common for jewellery.",
+      "Buy from licensed dealers and ask for a written receipt showing weight, karat and price.",
+      "Use the melt value to judge any offer when selling."],
+     [("How do I check a gold price in Kenya?", "Multiply the weight in grams by the price per gram for the karat shown above, then compare dealers' quotes with that figure.")]),
+    ("php", "PHP", "Philippine pesos", "Gold price in the Philippines today (PHP)", "Gold price in the Philippines today",
+     "Gold per gram in Philippine pesos for 24K, 21K, 18K and 14K, with history.",
+     ["18K and 14K are common in local jewellery shops. 21K pieces bought in the Gulf, often called Saudi gold, are popular with families of overseas workers.",
+      "Pawnshops are a major part of the gold market and lend against gold content, so know the karat and weight of each piece.",
+      "Compare pawn appraisals with the melt value at today's price."],
+     [("What is Saudi gold?", "A local name for 21K gold jewellery, often bought in Saudi Arabia and the Gulf.")]),
+    ("idr", "IDR", "Indonesian rupiah", "Gold price in Indonesia today (IDR)", "Gold price in Indonesia today",
+     "Gold per gram in Indonesian rupiah for 24K, 22K and 18K, with history.",
+     ["Antam's Logam Mulia bars are the best-known 24K gold product in Indonesia and are sold in sizes from half a gram upward.",
+      "Jewellery purity is often described as a percentage, such as 75% for 18K.",
+      "Dealers publish buying and selling prices; the difference between them is the spread."],
+     [("What is Logam Mulia?", "Gold bars produced by Antam, Indonesia's state mining company.")]),
+    ("thb", "THB", "Thai baht", "Gold price in Thailand today (THB)", "Gold price in Thailand today",
+     "Gold per gram and per baht weight in Thai baht, with history.",
+     ["Thai gold is traditionally 96.5% pure and sold by the baht weight: 15.244 g for bullion and 15.16 g for ornaments.",
+      "The Gold Traders Association publishes official buying and selling prices for 96.5% gold through the day.",
+      "Gold Tally International shows prices for standard karats per gram. For a Thai baht weight, multiply the gram price by the weight and by 0.965 instead of the karat purity."],
+     [("How much does one baht of gold weigh?", "15.244 g for bars and 15.16 g for ornaments."),
+      ("What purity is Thai gold?", "96.5%, between 22K and 24K.")]),
+    ("sek", "SEK", "Swedish kronor", "Gold price in Sweden today (SEK)", "Gold price in Sweden today",
+     "Gold per gram, ounce and kilo in Swedish kronor, from 24K to 9K, with history.",
+     ["18K (750) is the standard for jewellery in Sweden.",
+      "As an EU member, Sweden exempts investment gold from VAT. Jewellery carries 25% VAT.",
+      "When selling, compare offers as a share of the melt value."],
+     [("Is there VAT on gold in Sweden?", "Investment gold is exempt; jewellery carries 25% VAT.")]),
+    ("nok", "NOK", "Norwegian kroner", "Gold price in Norway today (NOK)", "Gold price in Norway today",
+     "Gold per gram, ounce and kilo in Norwegian kroner, from 24K to 9K, with history.",
+     ["Norwegian jewellery is most often 14K (585) or 18K (750).",
+      "Jewellery carries 25% VAT. Ask your dealer how investment gold is treated before you buy.",
+      "Compare buying and selling prices to understand the dealer's spread."],
+     [("What karat is common in Norway?", "14K and 18K.")]),
+    ("dkk", "DKK", "Danish kroner", "Gold price in Denmark today (DKK)", "Gold price in Denmark today",
+     "Gold per gram, ounce and kilo in Danish kroner, from 24K to 9K, with history.",
+     ["14K (585) and 18K (750) are the common jewellery grades in Denmark.",
+      "Investment gold is exempt from VAT under the EU scheme. Jewellery carries 25% VAT.",
+      "The krone is pegged closely to the euro, so DKK prices track EUR prices."],
+     [("Is investment gold VAT free in Denmark?", "Yes, under the EU investment gold scheme.")]),
+    ("mxn", "MXN", "Mexican pesos", "Gold price in Mexico today (MXN)", "Gold price in Mexico today",
+     "Gold per gram, ounce and kilo in Mexican pesos, from 24K to 10K, with history.",
+     ["The Centenario is Mexico's best-known gold coin and contains 37.5 g of fine gold.",
+      "10K, 14K and 18K are common in jewellery.",
+      "Compare offers as a share of melt value and ask for a written receipt."],
+     [("How much gold is in a Centenario?", "37.5 grams of fine gold, about 1.2057 troy ounces.")]),
+    ("brl", "BRL", "Brazilian reais", "Gold price in Brazil today (BRL)", "Gold price in Brazil today",
+     "Gold per gram in Brazilian reais for 24K and 18K, with history.",
+     ["18K (ouro 18k, 750) is the standard for jewellery in Brazil.",
+      "Investment gold is traded as a financial asset on the B3 exchange as well as sold in bars by dealers.",
+      "When selling, ask buyers for their price per gram for 18K and compare it with the melt value."],
+     [("What is ouro 18k?", "18 karat gold, 75% pure, the standard for Brazilian jewellery.")]),
+]
+
+
+def price_page(slug, code, plural, title, h1, desc, paras, faqs):
+    path = f"/gold-price/{slug}/"
+    others = "".join(f'<a class="chip" href="/gold-price/{s}/">{c}</a>' for s, c, *_ in CUR_PAGES if s != slug)
+    faqs = faqs + [("Are these prices live?", "When the live feed is connected, prices update during market hours and every figure shows its source and update time. Any figure marked as an example is for illustration only."),
+                   ("Do these prices include tax or making charges?", "No. They are spot-based prices: the international price converted to the currency, before any duty, tax, dealer premium or making charge.")]
+    fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
+    body = f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>{h1}</h1><p class="lede">{desc} Spot-based figures, before tax and making charges.</p></div><div class="art">{art.art_price()}</div></div></section>
+<section class="band" style="padding-top:clamp(28px,4vw,48px)"><div class="wrap" style="display:grid;gap:20px">{ui.board(True, code)}{ui.chart(code)}</div></section>
+<section class="band band-cream2"><div class="wrap two"><div class="prose"><h2>Buying and selling gold in {plural}</h2>{"".join(f"<p>{p}</p>" for p in paras)}
+<p>To price a piece of jewellery, use the <a href="/tools/jewellery-price-calculator/">jewellery price calculator</a>. To value gold you want to sell, use the <a href="/tools/gold-value-calculator/">gold value calculator</a>.</p></div>
+<div><h2 style="margin-bottom:12px">Questions</h2>{fq}</div></div></section>
+<section class="band"><div class="wrap"><div class="sec-head"><div><h2>Gold price in other currencies</h2><p>Or see <a href="/gold-price/">all 36 currencies</a> on one page.</p></div></div>
+<div class="chipgrid">{others}</div>
+<div class="sec-head mt2"><div><h2>Gold tools</h2></div></div>{tool_grid(lambda x: x, exclude="/gold-price/")}</div></section>'''
+    schema = [{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]}]
+    page(path, title, desc, body, schema=schema, crumbs=[("/gold-price/", "Gold price"), (None, code)], nav="price", priority="0.9")
+
+
+for row in CUR_PAGES:
+    price_page(*row)
+
+slugs = ",".join(s for s, *_ in CUR_PAGES)
+page("/gold-price/", "Live gold price today in 36 currencies", "Live gold price per ounce, gram, kilo and tola in 36 currencies, by karat from 24K to 9K, with a history chart. Source and time on every figure.",
+     f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>Gold price today</h1><p class="lede">Spot gold per ounce, gram, kilo and tola, by karat, in the currency you choose. Change currency from the menu at the top of any page.</p></div><div class="art">{art.art_price()}</div></div></section>
+<section class="band" style="padding-top:clamp(28px,4vw,48px)"><div class="wrap" style="display:grid;gap:20px">{ui.board(True)}{ui.chart()}</div></section>
+<section class="band band-cream2"><div class="wrap"><div class="sec-head"><div><h2>Gold price in every currency</h2><p>Spot-based prices before tax, duty and making charges. Select a currency name for its own page.</p></div><div class="stamp" data-stamp></div></div>
+<div class="tbl-wrap"><table class="tbl"><caption class="sr">Gold price in 36 currencies</caption><thead><tr><th scope="col">Currency</th><th scope="col">24K per gram</th><th scope="col">22K per gram</th><th scope="col">24K per tola</th><th scope="col">Per troy ounce</th></tr></thead>
+<tbody data-cur-table data-pages="{slugs}" data-base="{{CURBASE}}" data-suffix="{{CURSUFFIX}}">{placeholder_rows(4, "/gold-price/")}</tbody></table></div></div></section>
+<section class="band"><div class="wrap two"><div class="prose"><h2>How these prices are worked out</h2>
+<p>The spot price of gold is quoted in US dollars per troy ounce. Gold Tally International converts it to each currency at the current exchange rate, divides by 31.1034768 for the price per gram, and multiplies by purity for each karat.</p>
+<p><strong>Price per gram (karat) = spot per ounce × exchange rate ÷ 31.1034768 × purity.</strong></p>
+<p>A tola is 11.6638 g and a kilo is 1,000 g. Retail prices in shops add duty, tax, dealer premiums and making charges, which differ by country. Read our <a href="/methodology/">methodology and data sources</a>.</p></div>
+<div class="prose"><h2>Purity used for each karat</h2><div class="tbl-wrap"><table class="tbl"><thead><tr><th scope="col">Karat</th><th scope="col">Purity used</th><th scope="col">Hallmark</th></tr></thead><tbody>
+<tr><th scope="row">24K</th><td>100% (sold as 99.9%)</td><td>999</td></tr><tr><th scope="row">22K</th><td>91.67%</td><td>916</td></tr><tr><th scope="row">21K</th><td>87.5%</td><td>875</td></tr><tr><th scope="row">18K</th><td>75%</td><td>750</td></tr><tr><th scope="row">14K</th><td>58.5%</td><td>585</td></tr><tr><th scope="row">10K</th><td>41.7%</td><td>417</td></tr><tr><th scope="row">9K</th><td>37.5%</td><td>375</td></tr></tbody></table></div></div></div></section>''',
+     schema=[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Live Gold Price | Gold Tally International", "url": DOMAIN + "/gold-price/",
+              "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "isAccessibleForFree": True,
+              "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Gold price per ounce, gram, kilo and tola in 36 currencies by karat."}],
+     crumbs=[(None, "Gold price")], nav="price", priority="1.0")
+
+
+KARAT_PAGES = [
+    (24, "999", "99.9%", "24K gold price today per gram", "24K gold price today",
+     "24K gold price per gram, per 10 grams, per tola and per ounce in 36 currencies, with the formula and a value calculator.",
+     ["24K gold is pure gold, sold as 99.9% (999) or 99.99% (999.9) fine. It is the gold of bullion bars and coins, and of pure gold jewellery in parts of Asia and the Gulf.",
+      "Because it is pure, the 24K price per gram is simply the spot price per troy ounce divided by 31.1034768, converted to your currency. Every other karat is priced from it.",
+      "Pure gold is soft. It scratches and bends easily, which is why most jewellery uses an alloy."],
+     [("Is 24K gold the same as 999 gold?", "Yes. 999 means 999 parts gold per 1,000. Investment bars are often 999.9."),
+      ("Why is 24K gold not used for most jewellery?", "It is too soft for everyday wear. Alloys such as 22K and 18K are harder and hold stones more securely.")]),
+    (22, "916", "91.67%", "22K gold price today per gram", "22K gold price today",
+     "22K gold price per gram, per 10 grams, per tola and per ounce in 36 currencies, with a value calculator.",
+     ["22K gold is 22 parts gold in 24, or 91.67% pure, and is hallmarked 916. It is the standard for bridal and everyday jewellery in India, Pakistan, Bangladesh and across the Gulf.",
+      "The 22K price per gram is the 24K price multiplied by 0.9167. Retail prices add making charges and tax.",
+      "22K keeps a deep yellow colour while being noticeably harder than pure gold."],
+     [("What is 916 gold?", "22K gold: 916 parts gold per 1,000."),
+      ("How do I work out the 22K price from the 24K price?", "Multiply the 24K price by 0.9167.")]),
+    (21, "875", "87.5%", "21K gold price today per gram", "21K gold price today",
+     "21K gold price per gram, per tola and per ounce in 36 currencies, with a value calculator.",
+     ["21K gold is 87.5% pure and is hallmarked 875. It is the most popular jewellery karat in Saudi Arabia and Egypt and is widely sold across the Gulf.",
+      "The 21K price per gram is the 24K price multiplied by 0.875.",
+      "In the Philippines and among Gulf workers' families, 21K pieces are often called Saudi gold."],
+     [("What is 875 gold?", "21K gold, 87.5% pure."), ("Where is 21K gold most common?", "Saudi Arabia, Egypt and the wider Middle East.")]),
+    (18, "750", "75%", "18K gold price today per gram", "18K gold price today",
+     "18K gold price per gram, per 10 grams and per ounce in 36 currencies, with a value calculator.",
+     ["18K gold is 75% pure and hallmarked 750. It is the international standard for fine jewellery, watches and diamond settings.",
+      "The 18K price per gram is the 24K price multiplied by 0.75.",
+      "18K can be yellow, white or rose depending on the metals mixed with the gold."],
+     [("What is 750 gold?", "18K gold: 75% pure."), ("Is 18K white gold real gold?", "Yes. It is 75% gold alloyed with white metals and usually rhodium plated.")]),
+    (14, "585", "58.5%", "14K gold price today per gram", "14K gold price today",
+     "14K gold price per gram, per pennyweight and per ounce in 36 currencies, with a value calculator.",
+     ["14K gold is 58.5% pure and hallmarked 585. It is the most common jewellery karat in the United States and is widely used in Europe.",
+      "The 14K price per gram is the 24K price multiplied by 0.585.",
+      "14K is durable, which makes it a good choice for rings and chains worn every day."],
+     [("What is 585 gold?", "14K gold: 58.5% pure."), ("How much is a 14K gold chain worth?", "Multiply its weight in grams by the 14K price per gram. Our 14K chain guide explains what buyers deduct.")]),
+    (10, "417", "41.7%", "10K gold price today per gram", "10K gold price today",
+     "10K gold price per gram and per ounce in 36 currencies, with a value calculator.",
+     ["10K gold is 41.7% pure and hallmarked 417. It is the lowest karat that can be sold as gold in the United States and is common in class rings and budget jewellery.",
+      "The 10K price per gram is the 24K price multiplied by 0.417."],
+     [("Is 10K gold real gold?", "Yes. It contains 41.7% gold and is solid gold, not plated."), ("What is 417 gold?", "10K gold.")]),
+    (9, "375", "37.5%", "9K gold price today per gram", "9K gold price today",
+     "9ct gold price per gram and per ounce in 36 currencies, with a value calculator.",
+     ["9ct gold is 37.5% pure and hallmarked 375. It is widely sold in the United Kingdom, Ireland and Australia.",
+      "The 9K price per gram is the 24K price multiplied by 0.375. One gram of 9K gold contains the same gold as 0.375 g of pure gold."],
+     [("What is 375 gold?", "9 carat gold, 37.5% pure."), ("Is 9ct gold worth selling?", "Yes, by weight. Calculate its melt value first and compare offers.")]),
+]
+
+
+def karat_page(k, mark, pct, title, h1, desc, paras, faqs):
+    path = f"/gold-price/{k}k/"
+    fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
+    others = "".join(f'<a class="chip" href="/gold-price/{x[0]}k/">{x[0]}K</a>' for x in KARAT_PAGES if x[0] != k)
+    body = f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>{h1}</h1><p class="lede">{desc}</p>
+<div class="kfacts"><span><b>{pct}</b>pure gold</span><span><b>{mark}</b>hallmark</span><span><b>{k}/24</b>parts gold</span></div></div><div class="art">{art.art_karat(mark)}</div></div></section>
+<section class="band band-cream2" style="padding-top:clamp(28px,4vw,48px)"><div class="wrap">
+<div class="sec-head"><div><h2>{k}K gold price in every currency</h2><p>Spot-based prices before tax and making charges.</p></div><div class="stamp" data-stamp></div></div>
+<div class="tbl-wrap"><table class="tbl"><caption class="sr">{k}K gold price in 36 currencies</caption><thead><tr><th scope="col">Currency</th><th scope="col">Per gram</th><th scope="col">Per 10 g</th><th scope="col">Per tola</th><th scope="col">Per troy oz</th></tr></thead>
+<tbody data-karat-table="{k}" data-base="{{CURBASE}}" data-suffix="{{CURSUFFIX}}">{placeholder_rows(4, "/gold-price/")}</tbody></table></div></div></section>
+<section class="band"><div class="wrap"><div class="sec-head"><div><h2>What is your {k}K gold worth?</h2></div></div>{ui.value_tool("kp", heading=False, k=k)}</div></section>
+<section class="band band-cream2"><div class="wrap two"><div class="prose"><h2>About {k}K gold</h2>{"".join(f"<p>{x}</p>" for x in paras)}
+<p><strong>{k}K price per gram = 24K price per gram × {GT_P[k]}</strong></p><p>Other karats: </p><div class="chipgrid">{others}</div></div>
+<div><h2 style="margin-bottom:12px">Questions</h2>{fq}</div></div></section>'''
+    schema = [{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]}]
+    page(path, title, desc, body, schema=schema, crumbs=[("/gold-price/", "Gold price"), (None, f"{k}K")], nav="price", priority="0.9")
+
+
+GT_P = {24: "1.0", 22: "0.9167", 21: "0.875", 18: "0.75", 14: "0.585", 10: "0.417", 9: "0.375"}
+for row in KARAT_PAGES:
+    karat_page(*row)
