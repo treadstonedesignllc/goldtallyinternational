@@ -1,48 +1,22 @@
-"""Gold Market Signal page: a scheduled AI brief (fundamentals, news, calendar) plus a live
-technical reading computed in the browser. It reads market conditions and never tells
-readers to buy or sell."""
-import json, math, os, datetime
+"""Gold Market Signal: an animated market command centre. A scheduled AI brief (fundamentals,
+news, calendar) is rendered into the page at build time; the technical reading, chart, meters,
+radar, price ladder, countdowns and particle field run live in the browser.
+It reads market conditions and never tells anyone to buy or sell."""
+import json, os, datetime
 from html import escape as e
 from registry import page, DOMAIN, BRAND
 
 HERE = os.path.dirname(__file__)
 B = json.load(open(os.path.join(HERE, "..", "src", "static", "data", "market-brief.json"), encoding="utf-8"))
 
-ZONES = [(-2, -1.2, "#8E3B2A"), (-1.2, -0.4, "#B5523B"), (-0.4, 0.4, "#C9A24B"), (0.4, 1.2, "#3E8E63"), (1.2, 2, "#2C6B48")]
-
-
-def _pt(s, r):
-    a = math.pi * (1 - (s + 2) / 4)
-    return 200 + r * math.cos(a), 200 - r * math.sin(a)
-
-
-def gauge():
-    arcs = ""
-    for a, b, c in ZONES:
-        x1, y1 = _pt(a + 0.03, 160)
-        x2, y2 = _pt(b - 0.03, 160)
-        arcs += f'<path d="M{x1:.1f} {y1:.1f} A160 160 0 0 1 {x2:.1f} {y2:.1f}" stroke="{c}" stroke-width="30" fill="none" stroke-linecap="butt"/>'
-    ticks = "".join(f'<line x1="{_pt(s, 128)[0]:.1f}" y1="{_pt(s, 128)[1]:.1f}" x2="{_pt(s, 118)[0]:.1f}" y2="{_pt(s, 118)[1]:.1f}" stroke="#6B6457" stroke-width="2"/>' for s in (-2, -1, 0, 1, 2))
-    labels = (f'<text x="{_pt(-2, 186)[0] + 8:.0f}" y="222" class="sg-gl" text-anchor="start">Bearish</text>'
-              f'<text x="200" y="18" class="sg-gl" text-anchor="middle">Neutral</text>'
-              f'<text x="{_pt(2, 186)[0] - 8:.0f}" y="222" class="sg-gl" text-anchor="end">Bullish</text>')
-    return (f'<svg class="sg-gauge" viewBox="0 0 400 232" role="img" aria-label="Gold market reading gauge">{arcs}{ticks}{labels}'
-            f'<g id="sg-needle" class="sg-needle"><path d="M196 200 L200 62 L204 200 Z" fill="#F6F1E6"/></g>'
-            f'<circle cx="200" cy="200" r="14" fill="#F6F1E6"/><circle cx="200" cy="200" r="6" fill="#C9A24B"/></svg>')
-
 
 def fmt_when(iso):
     d = datetime.datetime.fromisoformat(iso.replace("Z", "+00:00"))
-    return d.strftime("%a %d %b %Y, %H:%M UTC").replace(" 0", " ")
+    return d.strftime("%a %d %b, %H:%M UTC").replace(" 0", " ")
 
 
 def fmt_date(s):
-    d = datetime.date.fromisoformat(s)
-    return d.strftime("%d %b %Y").lstrip("0")
-
-
-def pill(d):
-    return f'<span class="sg-pill sg-{d}">{d.capitalize()}</span>'
+    return datetime.date.fromisoformat(s).strftime("%d %b %Y").lstrip("0")
 
 
 def band_label(s):
@@ -51,81 +25,137 @@ def band_label(s):
             return name
 
 
+def pill(d):
+    return f'<span class="sx-pill sx-{d}">{d.capitalize()}</span>'
+
+
 f = B["fundamental"]["score"]
-factors = "".join(f'''<div class="sg-factor"><div class="sg-fh"><h3>{e(x["name"])}</h3>{pill(x["direction"])}</div>
-<p>{e(x["detail"])}</p><div class="sg-w" aria-label="Weight {x["weight"]} of 3">{"".join("<i class=on></i>" if i < x["weight"] else "<i></i>" for i in range(3))}<span>Weight</span></div>
-<a class="sg-src" href="{e(x["source"]["url"])}" rel="noopener nofollow" target="_blank">{e(x["source"]["title"])}</a></div>''' for x in B["factors"])
-news = "".join(f'''<li><div class="sg-nmeta"><time datetime="{x["date"]}">{fmt_date(x["date"])}</time>{pill(x["impact"])}</div>
-<a href="{e(x["url"])}" rel="noopener nofollow" target="_blank">{e(x["title"])}</a><span class="sg-nsrc">{e(x["source"])}</span><p>{e(x["why"])}</p></li>''' for x in B["news"])
-cal = "".join(f'''<li><time datetime="{x["when"]}" data-lt>{fmt_when(x["when"])}</time><div><b>{e(x["event"])}</b> <small>{e(x["country"])}</small><p>{e(x["why"])}</p></div></li>''' for x in B["calendar"])
-watch = "".join(f"<li>{e(x)}</li>" for x in B["watch"])
-hist = B.get("history", [])[-30:]
-hbars = "".join(f'<div class="sg-hb" title="{fmt_when(h["updated"])}: {band_label(h["fundamental"])} ({h["fundamental"]:+.2f})"><i style="height:{abs(h["fundamental"]) / 2 * 50 + 2:.0f}%;{"bottom:50%" if h["fundamental"] >= 0 else "top:50%"}" class="{"up" if h["fundamental"] >= 0 else "dn"}"></i></div>' for h in hist)
+F = B["factors"]
+bull = [x for x in F if x["direction"] == "bullish"]
+bear = [x for x in F if x["direction"] == "bearish"]
+neu = [x for x in F if x["direction"] == "neutral"]
+wb, wr = sum(x["weight"] for x in bull), sum(x["weight"] for x in bear)
+tot = max(1, wb + wr + sum(x["weight"] for x in neu))
+tilt = round((wb - wr) / tot * 14, 2)  # degrees; positive tips the bullish (right) side down
 
-body = f'''<div id="signal" class="signal" data-fund="{f}" data-updated="{B["updated"]}">
-<section class="sg-hero"><div class="wrap sg-hero-grid">
-<div>{{CRUMBS}}<p class="v-kicker"><span class="v-live-dot"></span>AI market reading · updated <span id="sg-ago">{fmt_when(B["updated"])}</span></p>
-<h1>Gold market signal today</h1>
-<p class="lede">An AI reading of the gold market that combines a live technical analysis of the price with a regularly updated brief on interest rates, the dollar, central banks, economic data and the news. Scored from strong bearish to strong bullish, with every reason and source shown.</p>
-<p class="sg-disc-s">A reading of market conditions, not advice to buy or sell. <a href="#disclaimer">Read the disclaimer</a>.</p>
-<p id="sg-stale" class="sg-stale" hidden>This brief is older than usual. The technical reading below is still live.</p>
+
+def blocks(items, side):
+    return "".join(f'<div class="sx-blk sx-blk-{side}" style="--w:{x["weight"]}"><b>{e(x["name"])}</b><i>{"●" * x["weight"]}</i></div>' for x in items) or '<div class="sx-blk sx-blk-empty">None this round</div>'
+
+
+factor_cards = "".join(f'''<article class="sx-fc sx-fc-{x["direction"]} rv" style="--d:{i * 70}ms"><header><span class="sx-fdot"></span><h3>{e(x["name"])}</h3>{pill(x["direction"])}</header>
+<p>{e(x["detail"])}</p><footer><span class="sx-wt" aria-label="Weight {x["weight"]} of 3">{"".join("<i class=on></i>" if j < x["weight"] else "<i></i>" for j in range(3))}</span>
+<a href="{e(x["source"]["url"])}" rel="noopener nofollow" target="_blank">{e(x["source"]["title"])}</a></footer></article>''' for i, x in enumerate(F))
+
+news = "".join(f'''<li class="sx-tl-{x["impact"]} rv" style="--d:{i * 60}ms"><span class="sx-node"></span><div class="sx-tlc"><div class="sx-tlm"><time datetime="{x["date"]}">{fmt_date(x["date"])}</time>{pill(x["impact"])}<span>{e(x["source"])}</span></div>
+<a href="{e(x["url"])}" rel="noopener nofollow" target="_blank">{e(x["title"])}</a><p>{e(x["why"])}</p></div></li>''' for i, x in enumerate(B["news"]))
+
+events = "".join(f'''<article class="sx-ev rv" style="--d:{i * 70}ms" data-when="{x["when"]}"><div class="sx-cd" data-cd="{x["when"]}"><span><b>--</b>d</span><span><b>--</b>h</span><span><b>--</b>m</span><span><b>--</b>s</span></div>
+<h3>{e(x["event"])}</h3><p class="sx-evt"><time datetime="{x["when"]}" data-lt>{fmt_when(x["when"])}</time><span>{e(x["country"])}</span></p><p>{e(x["why"])}</p>
+<a class="sx-evs" href="{e(x["source"])}" rel="noopener nofollow" target="_blank">Official calendar</a></article>''' for i, x in enumerate(B["calendar"]))
+
+watch = "".join(f'<li class="rv" style="--d:{i * 60}ms"><span>{i + 1:02d}</span>{e(x)}</li>' for i, x in enumerate(B["watch"]))
+hist = B.get("history", [])[-40:]
+hbars = "".join(f'<i class="{"up" if h["fundamental"] > 0.05 else "dn" if h["fundamental"] < -0.05 else "nt"}" style="--h:{max(4, abs(h["fundamental"]) / 2 * 100):.0f}%" title="{fmt_when(h["updated"])}: {band_label(h["fundamental"])} ({h["fundamental"]:+.2f})"></i>' for h in hist)
+
+ticks = "".join(f'<line x1="150" y1="{6 if k % 5 == 0 else 10}" x2="150" y2="16" transform="rotate({k * 6} 150 150)"/>' for k in range(60))
+
+body = f'''<div id="signal" class="sx" data-fund="{f}" data-updated="{B["updated"]}">
+<section class="sx-hero"><canvas id="sx-flow" aria-hidden="true"></canvas><div class="sx-grid-bg" aria-hidden="true"></div>
+<div class="wrap sx-hero-grid">
+<div class="sx-hero-copy">{{CRUMBS}}
+<p class="sx-kicker"><span class="sx-ping"></span>AI market reading <b>·</b> updated <span id="sg-ago">{fmt_when(B["updated"])}</span></p>
+<h1><span class="sx-shine">Gold Market</span> Signal</h1>
+<p class="sx-lede">Read the gold market the way a professional desk does. Live technical analysis of the price, combined with an AI analyst that tracks interest rates, the dollar, central banks, economic data and the news, all turned into one clear reading.</p>
+<div class="sx-chips">
+<div class="sx-chip"><span>Spot gold</span><b id="sg-price" class="sx-num">…</b><em id="sg-chg"></em></div>
+<div class="sx-chip"><span>Technical</span><b id="sg-tech-l">…</b><em id="sg-tech-s"></em></div>
+<div class="sx-chip"><span>Fundamental</span><b>{band_label(f)}</b><em>{f:+.2f}</em></div>
 </div>
-<div class="sg-gcard"><div class="sg-gtop"><span id="sg-status" class="sg-status">Loading live data</span><span class="sg-price" id="sg-price">…</span></div>
-{gauge()}
-<div class="sg-read"><b id="sg-label">{band_label(f)}</b><span id="sg-conf"></span></div>
-<p class="sg-scoreline">Overall score <b id="sg-score">…</b> on a scale of −2 to +2</p></div>
+<div class="sx-cta"><a class="btn" href="#forces">See what is moving gold</a><a class="btn sx-btn-glass" href="#how">How the signal works</a></div>
+<p class="sx-disc">A reading of market conditions, not advice to buy or sell. <a href="#disclaimer">Disclaimer</a></p>
+<p id="sg-stale" class="sx-stale" hidden>This brief is older than usual. The technical reading is still live.</p>
+</div>
+<div class="sx-core" id="sx-core">
+<div class="sx-ring-out"><svg viewBox="0 0 300 300" aria-hidden="true"><g class="sx-tickring">{ticks}</g></svg></div>
+<div class="sx-arc"></div><div class="sx-arc-glow"></div>
+<svg class="sx-needle-svg" viewBox="0 0 300 300" aria-hidden="true"><g id="sg-needle" class="sx-needle"><path d="M146 150 L150 44 L154 150 Z"/><circle cx="150" cy="150" r="8"/></g></svg>
+<div class="sx-center"><span class="sx-cl">Overall</span><b id="sg-score" class="sx-num">0.00</b><strong id="sg-label">{band_label(f)}</strong><span id="sg-conf" class="sx-conf">Calculating</span></div>
+<span class="sx-end sx-end-l">Bearish</span><span class="sx-end sx-end-r">Bullish</span>
+<div class="sx-status" id="sg-status">Connecting to live data</div>
+</div>
+</div>
+<div class="sx-tape" aria-label="Live indicator readings"><div class="sx-tape-in" id="sx-tape"><span>Loading live indicators</span></div></div>
+</section>
+
+<section class="sx-sec sx-dark" id="forces"><div class="wrap">
+<div class="sx-head rv"><p class="sx-eye">Balance of forces</p><h2>What is pushing gold up, and what is holding it down</h2>
+<p>Our AI analyst weighs every major force on the gold price and places it on the scale. Heavier blocks matter more right now.</p></div>
+<div class="sx-scale rv" style="--tilt:{tilt}deg">
+<div class="sx-beam"><div class="sx-pan sx-pan-l"><p>Bearish forces <b>{wr}</b></p>{blocks(bear, "dn")}</div><div class="sx-pan sx-pan-r"><p>Bullish forces <b>{wb}</b></p>{blocks(bull, "up")}</div></div>
+<div class="sx-pivot"><span></span></div>
+<p class="sx-verdict">Fundamental reading: <b class="sx-c-{"u" if f > 0.4 else "b" if f < -0.4 else "n"}">{band_label(f)}</b> ({f:+.2f}) · confidence {B["fundamental"]["confidence"].lower()}</p>
+</div>
+<div class="sx-fgrid">{factor_cards}</div>
 </div></section>
 
-<section class="band band-ink sg-cards-band"><div class="wrap"><div class="sg-cards">
-<div class="sg-card"><p class="sg-ct">Technical reading <small>live</small></p><div class="sg-cv" id="sg-tech">…</div><p>Trend, momentum and strength from daily closing prices, recalculated every time you open this page.</p></div>
-<div class="sg-card"><p class="sg-ct">Fundamentals and news <small>AI brief</small></p><div class="sg-cv" id="sg-fundc"><b>{band_label(f)}</b><span>{f:+.2f}</span></div><p>Interest rates, the dollar, inflation, central banks, geopolitics and the latest news, weighed by our AI analyst.</p></div>
-<div class="sg-card sg-card-main"><p class="sg-ct">Overall reading</p><div class="sg-cv" id="sg-overall">…</div><p>The average of the two. Agreement shows whether they point the same way.</p></div>
-</div></div></section>
-
-<section class="band"><div class="wrap">
-<div class="sg-brief"><p class="sg-kick">AI brief · {fmt_when(B["updated"])}</p><h2>{e(B["headline"])}</h2>
-<p class="sg-sum">{e(B["summary"])}</p><p class="sg-pn">{e(B["price_note"])}</p></div>
-<h2 class="mt2">What is driving gold</h2><div class="sg-factors">{factors}</div>
+<section class="sx-sec sx-brief-sec"><div class="wrap sx-briefgrid">
+<div class="sx-brief rv"><div class="sx-ai"><div class="sx-orb"><i></i><i></i><i></i></div><div><b>AI analyst brief</b><span>{fmt_when(B["updated"])}</span></div><div class="sx-wave" aria-hidden="true">{"<i></i>" * 14}</div></div>
+<h2 id="sx-type">{e(B["headline"])}</h2>
+<p class="sx-sum">{e(B["summary"])}</p><p class="sx-pn">{e(B["price_note"])}</p></div>
+<div class="sx-watch rv" style="--d:100ms"><h3>What to watch next</h3><ol>{watch}</ol></div>
 </div></section>
 
-<section class="band band-cream2"><div class="wrap">
-<div class="sec-head"><div><h2>Technical analysis</h2><p>Gold price over the last year with its 50-day and 200-day moving averages. Live from daily closes.</p></div></div>
-<div class="sg-tgrid"><div class="sg-chartwrap"><div id="sg-chart" class="sg-chart"></div>
-<div class="sg-legend"><span class="lp">Gold price</span><span class="l50">50-day average</span><span class="l200">200-day average</span></div></div>
-<div class="sg-levels" id="sg-levels"></div></div>
-<div class="tbl-wrap mt2"><table class="tbl sg-ind"><caption>Technical indicators</caption><thead><tr><th>Indicator</th><th>Value</th><th>Reading</th><th>What it means</th></tr></thead><tbody id="sg-ind"></tbody></table></div>
+<section class="sx-sec sx-lab"><div class="wrap">
+<div class="sx-head rv"><p class="sx-eye sx-eye-d">Technical lab · live</p><h2>The price, its trends and its momentum</h2><p>Recalculated from daily closing prices every time you open this page.</p></div>
+<div class="sx-labgrid">
+<div class="sx-panel sx-chartp rv"><div class="sx-ptop"><b>Gold price, US dollars per ounce</b><div class="sx-tabs"><button type="button" data-range="66">3M</button><button type="button" data-range="130">6M</button><button type="button" data-range="252" class="on">1Y</button><button type="button" data-range="756">3Y</button></div></div>
+<div id="sg-chart" class="sx-chart"></div><div class="sx-legend"><span class="lp">Price</span><span class="l50">50-day average</span><span class="l200">200-day average</span></div></div>
+<div class="sx-panel sx-ladderp rv" style="--d:80ms"><b>Price ladder</b><p class="sx-sm">Where today's price sits between key levels.</p><div id="sx-ladder" class="sx-ladder"></div></div>
+</div>
+<div class="sx-labgrid2">
+<div class="sx-panel rv"><b>Indicator meters</b><p class="sx-sm">Left of centre is bearish, right is bullish. Longer bars are stronger readings.</p><div id="sx-meters" class="sx-meters"></div></div>
+<div class="sx-panel sx-radarp rv" style="--d:80ms"><b>Signal radar</b><p class="sx-sm">The larger the gold shape, the more bullish the indicators are together.</p><div id="sx-radar"></div></div>
+</div>
 </div></section>
 
-<section class="band"><div class="wrap sg-two">
-<div><h2>Latest news</h2><ul class="sg-news">{news}</ul></div>
-<div><h2>Economic calendar</h2><p class="sm">Scheduled events that often move gold. Times shown in your local time where your browser allows.</p>
-<ul class="sg-calist">{cal}</ul>
-<h2 class="mt2">What to watch</h2><ul class="sg-watch">{watch}</ul></div>
+<section class="sx-sec sx-dark"><div class="wrap">
+<div class="sx-head rv"><p class="sx-eye">Event radar</p><h2>The next events that can move gold</h2><p>Live countdowns to scheduled releases from official calendars, shown in your local time.</p></div>
+<div class="sx-evgrid">{events}</div>
 </div></section>
 
-<section class="band band-ink"><div class="wrap sg-two">
-<div><h2>Reading history</h2><p>The fundamentals and news score from each AI brief, oldest on the left. Above the line is bullish, below is bearish.</p><div class="sg-hist">{hbars}</div></div>
-<div><h2>How the signal works</h2>
-<ol class="sg-how"><li><b>Technical reading (live).</b> Six checks on daily closing prices: price against its 50-day and 200-day averages, the 50-day against the 200-day, MACD, the 14-day RSI and 20-day momentum. Each counts as bullish, bearish or neutral and the total is scaled from −2 to +2.</li>
-<li><b>Fundamentals and news (AI brief).</b> Several times a day our AI analyst reads central bank and government releases, the economic calendar and financial news, weighs each factor and scores the backdrop from −2 to +2. Every factor links to its source.</li>
-<li><b>Overall.</b> The average of the two. When both point the same way, agreement is high. When they point opposite ways, it is low.</li></ol>
-<p class="sm">Readings: −2 to −1.2 strong bearish, −1.2 to −0.4 bearish, −0.4 to +0.4 neutral, +0.4 to +1.2 bullish, +1.2 to +2 strong bullish. See also our <a href="/methodology/">methodology</a>.</p></div>
+<section class="sx-sec"><div class="wrap sx-two">
+<div><div class="sx-head rv"><p class="sx-eye sx-eye-d">News pulse</p><h2>The stories behind the reading</h2></div><ol class="sx-tl">{news}</ol></div>
+<div><div class="sx-head rv"><p class="sx-eye sx-eye-d">Reading history</p><h2>How the fundamentals have shifted</h2><p>Each bar is one AI brief, oldest on the left. Green above the line is bullish, red below is bearish.</p></div>
+<div class="sx-hist rv"><div class="sx-hbars">{hbars}</div><div class="sx-hzero"></div></div></div>
 </div></section>
 
-<section class="band" id="disclaimer"><div class="wrap narrow">
+<section class="sx-sec sx-dark" id="how"><div class="wrap">
+<div class="sx-head rv"><p class="sx-eye">How it works</p><h2>From raw data to one clear reading</h2></div>
+<div class="sx-flow rv"><svg viewBox="0 0 900 40" aria-hidden="true" preserveAspectRatio="none"><path d="M150 20 H750" class="sx-fl"/><path d="M150 20 H750" class="sx-fl-dash"/></svg>
+<div class="sx-steps">
+<div class="sx-step"><span>1</span><h3>Live technicals</h3><p>Six checks on daily closes: the 50-day and 200-day averages, their crossover, MACD, the 14-day RSI and 20-day momentum. Scored from −2 to +2.</p></div>
+<div class="sx-step"><span>2</span><h3>AI fundamentals</h3><p>Four times a day our AI analyst reads central bank and government releases, the economic calendar and financial news, weighs each force and scores the backdrop from −2 to +2.</p></div>
+<div class="sx-step"><span>3</span><h3>One reading</h3><p>The two scores are averaged. When both point the same way agreement is high; when they disagree it is low. Every reason and source is shown.</p></div>
+</div></div>
+<p class="sx-scale-key rv">Readings: −2 to −1.2 strong bearish · −1.2 to −0.4 bearish · −0.4 to +0.4 neutral · +0.4 to +1.2 bullish · +1.2 to +2 strong bullish. Full details in our <a href="/methodology/">methodology</a>.</p>
+</div></section>
+
+<section class="sx-sec sx-disc-sec" id="disclaimer"><div class="wrap narrow">
 <h2>Important: this is not investment advice</h2>
 <p>The Gold Market Signal describes market conditions using public data and an automated analysis. It is general information for everyone, not a personal recommendation, and it does not tell you to buy, sell or hold gold or any product. {BRAND} is not licensed to give investment advice. Readings can be wrong, can change quickly and do not predict future prices. Gold prices can fall as well as rise, and trading with leverage, such as futures, CFDs or margin accounts, can lose more than your deposit. Make your own decisions and speak to a licensed financial adviser in your country before you invest or trade.</p>
 <p class="sm">Price data: xaus.com. News and data sources are linked beside each item.</p>
-<p class="mt2"><a class="btn" href="/alerts/">Get a free gold price alert</a> <a class="btn btn-line" href="/guides/how-to-invest-in-gold/">How to invest in gold</a></p>
+<div class="sx-cta"><a class="btn" href="/alerts/">Get a free gold price alert</a><a class="btn btn-line" href="/guides/how-to-invest-in-gold/">How to invest in gold</a></div>
 </div></section>
+[[FAQ]]
 </div>
 <script src="{{SIGNAL_JS}}" defer></script>'''
 
 faqs = [("What does the gold market signal show?", "A score from strong bearish to strong bullish that combines a live technical reading of the gold price with an AI brief on interest rates, the dollar, central banks, economic data and news."),
         ("Is the gold market signal a buy or sell recommendation?", "No. It describes market conditions. It does not tell anyone to buy, sell or hold, and it is not investment advice."),
-        ("How often is the gold signal updated?", "The technical reading recalculates every time the page opens. The AI brief on fundamentals and news is updated several times a day."),
+        ("How often is the gold signal updated?", "The technical reading recalculates every time the page opens, and the spot price refreshes every minute. The AI brief on fundamentals and news is updated four times a day."),
         ("Where does the data come from?", "Daily gold prices from xaus.com, and official sources such as the US Federal Reserve, the US Bureau of Labor Statistics and the World Gold Council, plus financial news. Each item links to its source.")]
-body = body.replace("</div>\n<script", '<section class="band band-cream2"><div class="wrap narrow"><h2>Questions</h2>' + "".join(f"<details class=faq><summary>{q}</summary><p>{a}</p></details>" for q, a in faqs) + "</div></section></div>\n<script", 1)
+body = body.replace("[[FAQ]]", '<section class="sx-sec sx-faq"><div class="wrap narrow"><h2>Questions</h2>' + "".join(f"<details class=faq><summary>{q}</summary><p>{a}</p></details>" for q, a in faqs) + "</div></section>")
 
 page("/gold-market-signal/", "Gold market signal today: AI analysis of trend and news",
      "Free AI gold market signal: a live technical reading plus analysis of rates, the dollar, central banks and news, scored bearish to bullish with sources shown.",
