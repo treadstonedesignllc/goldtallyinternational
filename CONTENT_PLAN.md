@@ -3,11 +3,11 @@
 The daily writer takes the first five unchecked topics, publishes them, and ticks them here in the same commit.
 Order = expected search demand and fit with existing tools. Each guide must link to at least one tool and two other guides.
 
-- [ ] how-to-buy-gold-in-dubai | "buy gold in Dubai" | Gold Souk, daily rates, making charges per gram, VAT and tourist refund, invoices | tools: Dubai vs Home, Jewellery Price
-- [ ] what-is-916-gold | "916 gold meaning" | 22K, BIS 22K916, Gulf stamps, value per gram | tools: Karat and Purity
-- [ ] 21k-gold-explained | "21k gold" | 87.5%, Saudi and Egypt, Saudi gold in the Philippines | tools: Karat and Purity, 21K price page
-- [ ] gold-making-charges-explained | "making charges on gold" | percentage vs per gram vs flat, wastage, how to compare | tools: Jewellery Price
-- [ ] check-bis-hallmark-huid | "HUID check" | BIS logo, purity grade, six digit HUID, BIS Care app | tools: Karat and Purity
+- [x] how-to-buy-gold-in-dubai | "buy gold in Dubai" | Gold Souk, daily rates, making charges per gram, VAT and tourist refund, invoices | tools: Dubai vs Home, Jewellery Price
+- [x] what-is-916-gold | "916 gold meaning" | 22K, BIS 22K916, Gulf stamps, value per gram | tools: Karat and Purity
+- [x] 21k-gold-explained | "21k gold" | 87.5%, Saudi and Egypt, Saudi gold in the Philippines | tools: Karat and Purity, 21K price page
+- [x] gold-making-charges-explained | "making charges on gold" | percentage vs per gram vs flat, wastage, how to compare | tools: Jewellery Price
+- [x] check-bis-hallmark-huid | "HUID check" | BIS logo, purity grade, six digit HUID, BIS Care app | tools: Karat and Purity
 - [ ] ten-tola-bar-guide | "10 tola gold bar" | 116.638 g, 999.9, where traded, premium over spot | tools: Unit Converter
 - [ ] gold-bar-sizes-explained | "gold bar sizes" | 1 g to 1 kg, tola bars, tael bars, LBMA 400 oz | tools: Unit Converter
 - [ ] gold-coins-guide | "best known gold coins" | Krugerrand, Maple Leaf, Britannia, Eagle, Sovereign, Centenario, fine gold content table | tools: Gold Value Calculator
