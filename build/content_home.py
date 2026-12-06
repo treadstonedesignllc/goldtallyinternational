@@ -40,9 +40,11 @@ BN = str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯")
 # Bangladesh example uses BAJUS shop rates per gram (22K 17,955, 21K 17,145) and 1 vori = 11.664 g, 1 ana = 0.729 g, 1 rati = 0.1215 g
 _bd = [("নেকলেস", "21K", "১ ভরি ১ আনা ৩ রতি", (11.664 + 0.729 + 3 * 0.1215) * 17145), ("ব্রেসলেট", "22K", "১ ভরি", 11.664 * 17955),
        ("পাকা Gold", "22K", "১২ আনা", 12 * 0.729 * 17955), ("আংটি", "21K", "২ আনা", 2 * 0.729 * 17145)]
+_en = [("Necklace", "22K", "20 g", melt(20, 22)), ("Wedding ring", "18K", "6 g", melt(6, 18)), ("Gold coin", "24K", "1 oz", melt(31.1035, 24))]
 _ae = [("سوار", "22K", "25 g", melt(25, 22, "AED")), ("سلسلة", "21K", "12 g", melt(12, 21, "AED")), ("خاتم", "18K", "5 g", melt(5, 18, "AED"))]
 _in = [("हार", "22K", "2 tola", melt(2 * 11.6638, 22, "INR")), ("कंगन", "22K", "1.5 tola", melt(1.5 * 11.6638, 22, "INR")), ("सिक्का", "24K", "10 g", melt(10, 24, "INR"))]
 SLIDES = [
+    ("en", "ltr", "My Gold Vault", "Your gold is worth", f"${sum(x[3] for x in _en):,.0f}", [(a, b, c, f"${d:,.0f}") for a, b, c, d in _en], "United States · US dollars"),
     ("bn", "ltr", "আমার Gold ভল্ট", "আপনার Gold-এর মোট মূল্য", "৳" + ind(sum(x[3] for x in _bd)).translate(BN), [(a, b, c, "৳" + ind(d).translate(BN)) for a, b, c, d in _bd], "Bangladesh · BAJUS shop rate"),
     ("ar", "rtl", "خزنة Gold الخاصة بي", "قيمة Gold الخاص بك", "AED " + f"{sum(x[3] for x in _ae):,.0f}", [(a, b, c, f"AED {d:,.0f}") for a, b, c, d in _ae], "UAE · dirhams"),
     ("hi", "ltr", "मेरा Gold खज़ाना", "आपके Gold की कुल कीमत", "₹" + ind(sum(x[3] for x in _in)), [(a, b, c, "₹" + ind(d)) for a, b, c, d in _in], "India · tola"),
@@ -58,7 +60,7 @@ def slide(i, s):
 
 
 phone = (f'<div class="vm-phone" id="vmock" aria-hidden="true"><div class="vm-notch"></div><div class="vm-screen">'
-         + "".join(slide(i, s) for i, s in enumerate(SLIDES)) + '<div class="vm-dots"><i class="on"></i><i></i><i></i></div></div></div>')
+         + "".join(slide(i, s) for i, s in enumerate(SLIDES)) + '<div class="vm-dots"><i class="on"></i><i></i><i></i><i></i></div></div></div>')
 
 LANGS = ["English", "বাংলা", "हिन्दी", "اردو", "العربية", "فارسی", "Türkçe", "Bahasa Indonesia", "Bahasa Melayu", "中文", "Español", "Français", "Português", "Русский", "Deutsch"]
 lang_strip = "".join(f"<span>{l}</span>" for l in LANGS)
