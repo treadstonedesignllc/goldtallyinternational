@@ -10,13 +10,13 @@ try:
             errs = []
             pg.on("pageerror", lambda e: errs.append(str(e)))
             pg.add_init_script("try{localStorage.setItem('gt.lang','en');localStorage.setItem('gt.country','AE');localStorage.setItem('gt.langAsked','1')}catch(e){}")
-            pg.goto("http://localhost:8766/gold-market-signal/index.html")
+            pg.goto("http://localhost:8766/" + (sys.argv[2] if len(sys.argv) > 2 else "gold-market-signal/index.html"))
             pg.add_style_tag(content="main>section,.ftr{content-visibility:visible!important}.lang-modal{display:none!important}")
             h = pg.evaluate("document.body.scrollHeight")
             for y in range(0, h, 500):
                 pg.evaluate(f"window.scrollTo(0,{y})"); pg.wait_for_timeout(120)
             pg.evaluate("window.scrollTo(0,0)"); pg.wait_for_timeout(2600)
-            pg.screenshot(path=f"/tmp/shots/sx_{w}.png", full_page=True)
+            pg.screenshot(path=f"/tmp/shots/" + (sys.argv[3] if len(sys.argv) > 3 else "sx") + f"_{w}.png", full_page=True)
             print(w, pg.evaluate("document.documentElement.scrollWidth"), errs[:3])
         b.close()
 finally:

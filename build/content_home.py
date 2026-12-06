@@ -1,109 +1,184 @@
-"""Home page."""
-from registry import page, DOMAIN, BRAND, COMPANY, COMPANY_URL, tool_grid
-import art, ui
-from content_guides import G, card, newest
-from registry import TOOLS as _T
-_n_tools = {8: "Eight", 9: "Nine", 10: "Ten", 11: "Eleven", 12: "Twelve"}.get(len(_T), str(len(_T)))
+"""Home page: built around the two flagship tools, My Gold Vault and the Gold Market Signal.
+Everything else (prices, other tools, guides) supports them further down the page."""
+import json, os, datetime
+from html import escape as e
+from registry import page, DOMAIN, BRAND, COMPANY, COMPANY_URL, TOOLS
+import ui
+from figs import melt
+from content_guides import card, newest
 
-POP = [("/gold-price/aed/", "Gold rate in Dubai"), ("/gold-price/inr/", "Gold rate in India"), ("/gold-price/pkr/", "Gold rate in Pakistan"),
-       ("/gold-price/usd/", "Gold price in USD"), ("/gold-price/gbp/", "Gold price in GBP"), ("/gold-price/sar/", "Saudi Arabia"),
-       ("/gold-price/eur/", "Gold price in EUR"), ("/gold-price/cad/", "Canada"), ("/gold-price/aud/", "Australia"), ("/gold-price/bdt/", "Bangladesh")]
+HERE = os.path.dirname(__file__)
+BRIEF = json.load(open(os.path.join(HERE, "..", "src", "static", "data", "market-brief.json"), encoding="utf-8"))
 
-TRUST_ICON = {
-    "src": '<svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#0F0E0C"/><circle cx="20" cy="20" r="9" fill="none" stroke="#E4C77F" stroke-width="2.5"/><path d="M20 15v5l3 3" stroke="#C9A24B" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>',
-    "fx": '<svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#0F0E0C"/><text x="20" y="26" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="700" font-size="15" fill="#E4C77F">f(x)</text></svg>',
-    "no": '<svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#0F0E0C"/><polyline points="10,26 17,19 22,23 30,14" fill="none" stroke="#C9A24B" stroke-width="2.5" stroke-linecap="round"/><line x1="10" y1="12" x2="30" y2="30" stroke="#E4C77F" stroke-width="2.5" stroke-linecap="round"/></svg>',
-}
-
+POP = [("/gold-price/aed/", "AED", "United Arab Emirates"), ("/gold-price/inr/", "INR", "India"), ("/gold-price/pkr/", "PKR", "Pakistan"), ("/gold-price/sar/", "SAR", "Saudi Arabia"),
+       ("/gold-price/usd/", "USD", "United States"), ("/gold-price/gbp/", "GBP", "United Kingdom"), ("/gold-price/eur/", "EUR", "Eurozone"), ("/gold-price/bdt/", "BDT", "Bangladesh")]
 
 HOME_FAQ = [
-    ("What is the gold price per gram today?", "The live board at the top of this page shows the price per gram for 24K, 22K, 21K, 18K and 14K gold in your chosen currency, with its source and update time. Change currency from the menu at the top of any page."),
+    ("What is My Gold Vault?", "A free tool that values every piece of gold you own. Answer five quick questions per piece, in your own units such as vori, tola or grams, and see each piece and your total valued at today's price, in your language. Use it without an account; sign in only if you want to save it."),
+    ("What is the Gold Market Signal?", "A free AI reading of the gold market. It combines a live technical analysis of the price with a brief on interest rates, the dollar, central banks, economic data and news, updated four times a day and scored from strong bearish to strong bullish. It describes conditions and is not investment advice."),
+    ("What is the gold price per gram today?", "The price bar at the top of every page shows 24K, 22K, 21K, 18K and 14K gold per gram in your chosen currency, with its source. The live gold price page has per tola, per ounce and per kilo prices in 36 currencies."),
     ("How is the price of 22K gold calculated?", "Take the price of one gram of pure gold and multiply by 0.9167. Pure gold per gram is the spot price per troy ounce divided by 31.1034768, converted to your currency."),
-    ("How much is 1 tola of gold in grams?", "One tola is 11.6638 grams. The price per tola is the price per gram multiplied by 11.6638."),
-    ("Why do gold buyers offer less than the price shown?", "The prices shown are spot-based. Buyers deduct refining costs and their margin, so they pay a percentage of melt value. Use the gold value calculator to see what any offer is worth as a share of melt."),
-    ("Does Gold Tally International predict gold prices?", "No. We report prices with their source and time and show the working behind every calculation. We never forecast prices or tell anyone to buy or sell."),
+    ("Does Gold Tally International predict gold prices?", "No. We report prices with their source and time, show the working behind every calculation, and never forecast prices or tell anyone to buy or sell."),
 ]
 
-body = f'''<style>
-.hero .tool{{grid-template-columns:minmax(0,1fr) minmax(0,.92fr)}}
-.hero .tool-in,.hero .tool-out{{padding:20px}}
-.hero .tool .fgrid{{grid-template-columns:minmax(0,1fr)}}
-.hero .tool .big{{font-size:clamp(32px,3.2vw,42px)}}
-.hero .tool .note,.hero .tool-out .stamp{{display:none}}
-.hero h1{{font-size:clamp(34px,3.7vw,50px)}}
-.hero .tool .formula{{font-size:13px;padding:11px 13px}}
-.hero .seg span{{min-width:46px;height:40px;padding:0 9px}}
-.chips{{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}}
-.chips a{{background:var(--paper);border:1px solid var(--line);padding:7px 13px;border-radius:999px;text-decoration:none;font-weight:600;font-size:14px;white-space:nowrap}}
-.chips a:hover{{background:var(--ink);color:var(--gold-l);border-color:var(--ink)}}
-.pop{{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}}
-.pop a{{display:flex;justify-content:space-between;align-items:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;padding:15px 16px;border-radius:12px;font-weight:600;font-size:15px}}
-.pop a::after{{content:"→";color:var(--gold)}}
-.pop a:hover{{background:var(--ink3)}}
-@media (max-width:1000px){{.pop{{grid-template-columns:repeat(2,minmax(0,1fr))}}}}
-@media (max-width:620px){{.hero .tool{{grid-template-columns:minmax(0,1fr)}}}}
-</style>
-<section class="hero"><div class="wrap hero-grid">
-<div><h1>Every gold calculation, in one place.</h1>
-<p class="lede">Gold prices in every major currency, what your gold is really worth, the true jewellery bill and zakat in seconds. Numbers first, sources always.</p>
-<div class="chips"><a href="/gold-price/">22K price per gram</a><a href="/guides/tola-to-grams/">Tola to grams</a><a href="/tools/zakat-on-gold-calculator/">Zakat on gold</a><a href="/tools/dubai-vs-home-gold-price/">Dubai or home?</a></div>
-{ui.value_tool("h", heading=False)}
+
+def ind(n):
+    """Indian and Bangladeshi digit grouping: 6,10,222."""
+    s = str(int(round(n)))
+    if len(s) <= 3:
+        return s
+    head, tail, parts = s[:-3], s[-3:], []
+    while len(head) > 2:
+        parts.insert(0, head[-2:])
+        head = head[:-2]
+    if head:
+        parts.insert(0, head)
+    return ",".join(parts) + "," + tail
+
+
+BN = str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯")
+# Bangladesh example uses BAJUS shop rates per gram (22K 17,955, 21K 17,145) and 1 vori = 11.664 g, 1 ana = 0.729 g, 1 rati = 0.1215 g
+_bd = [("নেকলেস", "21K", "১ ভরি ১ আনা ৩ রতি", (11.664 + 0.729 + 3 * 0.1215) * 17145), ("ব্রেসলেট", "22K", "১ ভরি", 11.664 * 17955),
+       ("পাকা Gold", "22K", "১২ আনা", 12 * 0.729 * 17955), ("আংটি", "21K", "২ আনা", 2 * 0.729 * 17145)]
+_ae = [("سوار", "22K", "25 g", melt(25, 22, "AED")), ("سلسلة", "21K", "12 g", melt(12, 21, "AED")), ("خاتم", "18K", "5 g", melt(5, 18, "AED"))]
+_in = [("हार", "22K", "2 tola", melt(2 * 11.6638, 22, "INR")), ("कंगन", "22K", "1.5 tola", melt(1.5 * 11.6638, 22, "INR")), ("सिक्का", "24K", "10 g", melt(10, 24, "INR"))]
+SLIDES = [
+    ("bn", "ltr", "আমার Gold ভল্ট", "আপনার Gold-এর মোট মূল্য", "৳" + ind(sum(x[3] for x in _bd)).translate(BN), [(a, b, c, "৳" + ind(d).translate(BN)) for a, b, c, d in _bd], "Bangladesh · BAJUS shop rate"),
+    ("ar", "rtl", "خزنة Gold الخاصة بي", "قيمة Gold الخاص بك", "AED " + f"{sum(x[3] for x in _ae):,.0f}", [(a, b, c, f"AED {d:,.0f}") for a, b, c, d in _ae], "UAE · dirhams"),
+    ("hi", "ltr", "मेरा Gold खज़ाना", "आपके Gold की कुल कीमत", "₹" + ind(sum(x[3] for x in _in)), [(a, b, c, "₹" + ind(d)) for a, b, c, d in _in], "India · tola"),
+]
+ICONS = ["◆", "◎", "▣", "○"]
+
+
+def slide(i, s):
+    lang, d, title, tlabel, total, items, note = s
+    rows = "".join(f'<li style="--i:{j}"><i>{ICONS[j % 4]}</i><span><b>{e(a)}</b><small>{b} · {e(c)}</small></span><em>{e(v)}</em></li>' for j, (a, b, c, v) in enumerate(items))
+    return (f'<div class="vm-slide{" on" if i == 0 else ""}" lang="{lang}" dir="{d}"><p class="vm-t">{e(title)}</p><div class="vm-total"><span>{e(tlabel)}</span><b>{total}</b>'
+            f'<div class="vm-bar"><i></i><i></i><i></i></div></div><ul class="vm-items">{rows}</ul><p class="vm-note" dir="ltr">Example · {e(note)}</p></div>')
+
+
+phone = (f'<div class="vm-phone" id="vmock" aria-hidden="true"><div class="vm-notch"></div><div class="vm-screen">'
+         + "".join(slide(i, s) for i, s in enumerate(SLIDES)) + '<div class="vm-dots"><i class="on"></i><i></i><i></i></div></div></div>')
+
+LANGS = ["English", "বাংলা", "हिन्दी", "اردو", "العربية", "فارسی", "Türkçe", "Bahasa Indonesia", "Bahasa Melayu", "中文", "Español", "Français", "Português", "Русский", "Deutsch"]
+lang_strip = "".join(f"<span>{l}</span>" for l in LANGS)
+
+f = BRIEF["fundamental"]["score"]
+now = datetime.datetime.now(datetime.timezone.utc)
+nxt = next((x for x in BRIEF["calendar"] if datetime.datetime.fromisoformat(x["when"].replace("Z", "+00:00")) > now), None)
+forces = "".join(f'<li class="hs-{x["direction"]}"><i></i>{e(x["name"])}<b>{x["direction"].capitalize()}</b></li>' for x in sorted(BRIEF["factors"], key=lambda x: -x["weight"])[:4])
+ticks = "".join(f'<line x1="150" y1="{6 if k % 5 == 0 else 10}" x2="150" y2="16" transform="rotate({k * 6} 150 150)"/>' for k in range(60))
+
+
+def band_label(s):
+    for hi, name in ((-1.2, "Strong bearish"), (-0.4, "Bearish"), (0.4, "Neutral"), (1.2, "Bullish"), (9, "Strong bullish")):
+        if s <= hi:
+            return name
+
+
+more = [t for t in TOOLS if t[0] not in ("/my-gold/", "/gold-market-signal/")]
+more_html = "".join(f'<a href="{h}"><b>{e(n)}</b><span>{e(d)}</span></a>' for h, n, d, _ in more)
+
+nxt_html = ""
+if nxt:
+    nxt_html = (f'<div class="hs-next"><p>Next market event</p><b>{e(nxt["event"])}</b><time datetime="{nxt["when"]}" data-lt>{nxt["when"][:16].replace("T", " ")} UTC</time>'
+                f'<div class="sx-cd" data-cd="{nxt["when"]}"><span><b>--</b>d</span><span><b>--</b>h</span><span><b>--</b>m</span><span><b>--</b>s</span></div></div>')
+
+body = f'''<div class="home2">
+<section class="h2-hero"><canvas id="sx-flow" aria-hidden="true"></canvas><div class="sx-grid-bg" aria-hidden="true"></div>
+<div class="wrap h2-grid">
+<div class="h2-copy">
+<p class="sx-kicker"><span class="sx-ping"></span>Two free tools for everyone who owns or follows gold</p>
+<h1>Know what your gold is worth. <span class="sx-shine">Understand what moves it.</span></h1>
+<p class="sx-lede">Value every piece you own, in your own units and language, with My Gold Vault. Then see what is pushing the gold price today with the AI Gold Market Signal. Free, live, and no sign-up needed.</p>
+<div class="h2-pick">
+<a class="h2-card h2-card-v" href="/my-gold/"><span class="h2-n">01</span><span class="h2-ic">{{VAULT_ICON}}</span><span><b>My Gold Vault</b><small>Value every piece you own, live</small></span><i>→</i></a>
+<a class="h2-card h2-card-s" href="/gold-market-signal/"><span class="h2-n">02</span><span class="h2-ic">{{SIGNAL_ICON}}</span><span><b>Gold Market Signal</b><small>AI reading of the market, updated daily</small></span><i>→</i></a>
 </div>
-<div>{ui.board(False)}<p class="small muted mt1" style="margin-bottom:0">Spot-based prices before tax and making charges. <a href="/gold-price/">Full price table and chart</a></p></div>
+<p class="h2-trust"><span>15 languages</span><span>Vori, tola, grams and more</span><span>Sources on every figure</span></p>
+</div>
+<div class="h2-visual">{phone}
+<a class="hs-float" href="/gold-market-signal/" aria-label="Open the Gold Market Signal"><div class="hs-mini"><div class="sx-arc"></div><svg viewBox="0 0 300 300" aria-hidden="true"><g class="sx-needle" data-sig="needle"><path d="M146 150 L150 52 L154 150 Z"/><circle cx="150" cy="150" r="12"/></g></svg></div>
+<span><small>Market signal · live</small><b data-sig="label">{band_label(f)}</b><em data-sig="score">…</em></span></a>
+</div>
 </div></section>
 
-<section class="band v-promo"><div class="wrap v-promo-grid">
-<div><p class="v-kicker"><span class="v-live-dot"></span><span data-i18n="nav_vault">My Gold</span></p>
-<h2>What is all your gold worth today?</h2>
-<p class="lede">Add each necklace, ring, bangle or bar in your own units, such as vori, tola or grams. See every piece valued live, your total, and what a shop would pay. In your language.</p>
-<p class="mt2"><a class="btn v-big" href="/my-gold/">Open My Gold Vault</a></p></div>
-<div class="v-promo-cards" aria-hidden="true"><div class="vp-total"><span>Your gold is worth</span><b>৳6,10,222</b><small>Example</small></div>
-<div class="vp-item"><i></i><span>Necklace · 21K</span><b>1 vori 1 ana 3 rati</b></div><div class="vp-item"><i></i><span>Bracelet · 22K</span><b>1 vori</b></div></div>
+<section class="h2-sec h2-vault"><div class="wrap h2-split">
+<div class="rv"><p class="h2-num">01</p><p class="sx-eye sx-eye-d">My Gold Vault</p>
+<h2>All your gold, valued live. Piece by piece.</h2>
+<p class="h2-p">Most families know what they paid for their gold, not what it is worth today. Add each necklace, bangle, ring, coin or bar in the units you actually use, and the vault values every piece and your total at today's price.</p>
+<ul class="h2-feats">
+<li><b>Your units.</b> Vori, ana and rati, tola, grams or troy ounces.</li>
+<li><b>Local shop rates.</b> In Bangladesh, BAJUS rates with exchange and cash values shown.</li>
+<li><b>Your language.</b> 15 languages, chosen for your country automatically.</li>
+<li><b>Private by default.</b> Use it without an account. Sign in only to save it across devices.</li>
+</ul>
+<div class="sx-cta"><a class="btn v-big" href="/my-gold/">Open My Gold Vault, free</a><a class="btn btn-line" href="/my-gold/#example">See an example</a></div>
+</div>
+<div class="h2-steps rv" style="--d:120ms">
+<div class="h2-step"><span>1</span><div><b>Add a piece</b><p>Necklace, bangle, ring, chain, earrings, coin or bar.</p><div class="h2-tiles"><i>Necklace</i><i>Bangle</i><i>Ring</i><i>Coin</i><i>Bar</i></div></div></div>
+<div class="h2-step"><span>2</span><div><b>Answer five quick questions</b><p>Type, weight, karat, stones, and when you bought it.</p><div class="h2-q"><i style="--w:100%"></i></div></div></div>
+<div class="h2-step"><span>3</span><div><b>See it valued, live</b><p>Each piece and your total at today's price, with charts, karat breakdown and zakat.</p><div class="h2-bars"><i style="--h:60%"></i><i style="--h:85%"></i><i style="--h:45%"></i><i style="--h:70%"></i><i style="--h:95%"></i></div></div></div>
+</div>
+</div>
+<div class="h2-langs" aria-label="Available languages"><div>{lang_strip}{lang_strip}</div></div>
+</section>
+
+<section class="h2-sec h2-signal sx" id="hsig" data-fund="{f}" data-updated="{BRIEF["updated"]}"><div class="wrap h2-split h2-split-r">
+<div class="h2-gauge rv">
+<div class="sx-core"><div class="sx-ring-out"><svg viewBox="0 0 300 300" aria-hidden="true"><g class="sx-tickring">{ticks}</g></svg></div>
+<div class="sx-arc"></div><div class="sx-arc-glow"></div>
+<svg class="sx-needle-svg" viewBox="0 0 300 300" aria-hidden="true"><g id="sg-needle" class="sx-needle"><path d="M146 150 L150 44 L154 150 Z"/><circle cx="150" cy="150" r="8"/></g></svg>
+<div class="sx-center"><span class="sx-cl">Overall</span><b id="sg-score" class="sx-num">0.00</b><strong id="sg-label">{band_label(f)}</strong><span id="sg-conf" class="sx-conf">Calculating</span></div>
+<span class="sx-end sx-end-l">Bearish</span><span class="sx-end sx-end-r">Bullish</span><div class="sx-status" id="sg-status">Connecting to live data</div></div>
+<div class="sx-chips h2-chips"><div class="sx-chip"><span>Spot gold</span><b id="sg-price" class="sx-num">…</b><em id="sg-chg"></em></div><div class="sx-chip"><span>Technical</span><b id="sg-tech-l">…</b><em id="sg-tech-s"></em></div><div class="sx-chip"><span>Fundamental</span><b>{band_label(f)}</b><em>{f:+.2f}</em></div></div>
+</div>
+<div class="rv" style="--d:120ms"><p class="h2-num">02</p><p class="sx-eye">Gold Market Signal</p>
+<h2>The gold market, read for you. Four times a day.</h2>
+<p class="h2-p">An AI analyst reads central bank decisions, economic data and financial news, and a live engine reads the price chart. Together they give one clear reading, with every reason and source shown.</p>
+<div class="hs-brief"><p class="hs-k">Latest AI brief <span id="sg-ago">{BRIEF["updated"][:10]}</span></p><b>{e(BRIEF["headline"])}</b><ul class="hs-forces">{forces}</ul></div>
+{nxt_html}
+<div class="sx-cta"><a class="btn v-big" href="/gold-market-signal/">Open the Market Signal</a><a class="btn sx-btn-glass" href="/gold-market-signal/#how">How it works</a></div>
+<p class="sx-disc">A reading of market conditions, not advice to buy or sell.</p>
+</div>
 </div></section>
 
-<section class="band band-cream2"><div class="wrap">
-<div class="sec-head"><div><h2>{_n_tools} tools for every gold question</h2><p>From the price of a gram to the bill at the counter. Every tool shows its formula with your numbers.</p></div><a class="btn btn-ink" href="/tools/">All tools</a></div>
-{tool_grid(lambda x: x)}
+<section class="h2-sec h2-prices"><div class="wrap">
+<div class="sec-head"><div><p class="sx-eye sx-eye-d">Live prices</p><h2>Gold price in your currency</h2><p>24K and 22K per gram in the markets our readers ask about most.</p></div><a class="btn btn-line" href="/gold-price/">All 36 currencies</a></div>
+<div class="markets" data-markets="{",".join(c for _, c, _ in POP)}" data-base="{{CURBASE}}" data-suffix="{{CURSUFFIX}}">{"".join(f'<a class="mk" href="{h}"><span class="mk-h"><b>{c}</b><small>{n}</small></span><span class="mk-v">…<small>24K per gram</small></span><span class="mk-s">22K …</span></a>' for h, c, n in POP)}</div>
 </div></section>
 
-<section class="band" style="padding-top:clamp(36px,5vw,64px);padding-bottom:clamp(36px,5vw,64px)"><div class="wrap">
-<div class="sec-head"><div><h2>Gold price in your currency</h2><p>24K and 22K per gram in the markets our readers ask about most. Select a market for per tola, per ounce and per kilo prices.</p></div><a class="btn btn-line" href="/gold-price/">All 36 currencies</a></div>
-<div class="markets" data-markets="AED,INR,PKR,SAR,USD,GBP,EUR,BDT" data-base="{{CURBASE}}" data-suffix="{{CURSUFFIX}}"><a class="mk" href="/gold-price/aed/"><span class="mk-h"><b>AED</b><small>United Arab Emirates</small></span><span class="mk-v">…<small>24K per gram</small></span><span class="mk-s">22K …</span></a><a class="mk" href="/gold-price/inr/"><span class="mk-h"><b>INR</b><small>India</small></span><span class="mk-v">…<small>24K per gram</small></span><span class="mk-s">22K …</span></a><a class="mk" href="/gold-price/pkr/"><span class="mk-h"><b>PKR</b><small>Pakistan</small></span><span class="mk-v">…<small>24K per gram</small></span><span class="mk-s">22K …</span></a><a class="mk" href="/gold-price/sar/"><span class="mk-h"><b>SAR</b><small>Saudi Arabia</small></span><span class="mk-v">…<small>24K per gram</small></span><span class="mk-s">22K …</span></a><a class="mk" href="/gold-price/usd/"><span class="mk-h"><b>USD</b><small>United States</small></span><span class="mk-v">…<small>24K per gram</small></span><span class="mk-s">22K …</span></a><a class="mk" href="/gold-price/gbp/"><span class="mk-h"><b>GBP</b><small>United Kingdom</small></span><span class="mk-v">…<small>24K per gram</small></span><span class="mk-s">22K …</span></a><a class="mk" href="/gold-price/eur/"><span class="mk-h"><b>EUR</b><small>Eurozone</small></span><span class="mk-v">…<small>24K per gram</small></span><span class="mk-s">22K …</span></a><a class="mk" href="/gold-price/bdt/"><span class="mk-h"><b>BDT</b><small>Bangladesh</small></span><span class="mk-v">…<small>24K per gram</small></span><span class="mk-s">22K …</span></a></div>
-</div></section>
-
-<section class="band band-cream2"><div class="wrap two" style="align-items:center">
-<div class="prose"><h2>Know your karat</h2><p>Karat tells you how much of a piece is pure gold. Every price on Gold Tally International starts from pure gold and multiplies by purity. Here is how much gold each grade really contains, with the hallmark you will find stamped inside.</p>
-<p><a class="btn btn-ink" href="/tools/karat-purity-converter/">Open the karat converter</a></p></div>
-<div class="kscale anim" aria-label="Gold content by karat"><a class="ks-row" href="/gold-price/24k/"><span class="ks-k">24K</span><span class="ks-bar"><i style="width:100%"></i></span><span class="ks-m">999</span><span class="ks-p">99.9%</span></a><a class="ks-row" href="/gold-price/22k/"><span class="ks-k">22K</span><span class="ks-bar"><i style="width:91.67%"></i></span><span class="ks-m">916</span><span class="ks-p">91.67%</span></a><a class="ks-row" href="/gold-price/21k/"><span class="ks-k">21K</span><span class="ks-bar"><i style="width:87.5%"></i></span><span class="ks-m">875</span><span class="ks-p">87.5%</span></a><a class="ks-row" href="/gold-price/18k/"><span class="ks-k">18K</span><span class="ks-bar"><i style="width:75%"></i></span><span class="ks-m">750</span><span class="ks-p">75%</span></a><a class="ks-row" href="/gold-price/14k/"><span class="ks-k">14K</span><span class="ks-bar"><i style="width:58.5%"></i></span><span class="ks-m">585</span><span class="ks-p">58.5%</span></a><a class="ks-row" href="/gold-price/10k/"><span class="ks-k">10K</span><span class="ks-bar"><i style="width:41.7%"></i></span><span class="ks-m">417</span><span class="ks-p">41.7%</span></a><a class="ks-row" href="/gold-price/9k/"><span class="ks-k">9K</span><span class="ks-bar"><i style="width:37.5%"></i></span><span class="ks-m">375</span><span class="ks-p">37.5%</span></a></div>
+<section class="h2-sec h2-more"><div class="wrap">
+<div class="sec-head"><div><p class="sx-eye sx-eye-d">More free tools</p><h2>Every other gold calculation</h2></div><a class="btn btn-ink" href="/tools/">All tools</a></div>
+<div class="h2-tools">{more_html}</div>
 </div></section>
 
 <section class="band band-ink"><div class="wrap">
-<div class="sec-head"><div><h2>Latest guides</h2><p>Finished, plain-English answers to the questions people ask most, with the working shown.</p></div><a class="btn" href="/guides/">All guides</a></div>
+<div class="sec-head"><div><h2>Latest guides</h2><p>Plain answers to the questions people ask most, with the working shown. New guides every day.</p></div><a class="btn" href="/guides/">All guides</a></div>
 <div class="ggrid">{"".join(card(x) for x in newest(4))}</div>
 </div></section>
 
-<section class="band"><div class="wrap">
-<div class="sec-head"><div><h2>Numbers first. Sources always.</h2><p>How Gold Tally International earns your trust, one figure at a time.</p></div><a class="btn btn-line" href="/methodology/">Our methodology</a></div>
-<div class="trust">
-<div>{TRUST_ICON["src"]}<h3>Source and time on every price</h3><p>Every figure names where it comes from and when it was updated. Example figures are always labelled as examples.</p></div>
-<div>{TRUST_ICON["fx"]}<h3>Formulas you can check</h3><p>Each tool shows its formula filled in with your numbers, so you can follow the working and repeat it by hand.</p></div>
-<div>{TRUST_ICON["no"]}<h3>No predictions, no hype</h3><p>We never forecast prices or tell you to buy. Sponsors and affiliate links are labelled and kept out of every calculator.</p></div>
-</div></div></section>
-
 <section class="band band-cream2"><div class="wrap two">
-<div><h2>Gold questions, answered</h2><p class="muted mt1">Short answers to what people ask us most. Each one links to the tool or guide with the full working.</p>
-<p class="mt2"><a class="btn btn-ink" href="/guides/">Read the guides</a></p></div>
+<div><h2>Numbers first. Sources always.</h2><p class="muted mt1">Every price names its source and time. Every tool shows its formula with your numbers. We never forecast prices or tell anyone to buy or sell.</p>
+<p class="mt2"><a class="btn btn-ink" href="/methodology/">Our methodology</a></p></div>
 <div class="faq">{"".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in HOME_FAQ)}</div></div></section>
 
 <section class="band band-gold" id="alerts"><div class="wrap alert-grid">
 <div><h2>Get a price alert</h2><p class="mt1">Choose a price per gram in your currency. We email you once when 24K gold reaches it, and you can add a short weekly summary of prices and new guides.</p></div>
 {ui.alert_form("home-al")}
-</div></section>'''
+</div></section>
+</div>
+<script src="{{SIGNAL_JS}}" defer></script>'''
 
-page("/", "Gold price today and gold calculators: Gold Tally International", "Live gold prices in 30+ currencies, gold value, jewellery price and zakat calculators, unit converter and clear guides. Every number shows its source.",
+VAULT_ICON = '<svg viewBox="0 0 40 40"><rect x="5" y="7" width="30" height="26" rx="5" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="20" cy="20" r="6" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 14v-2M20 28v-2M14 20h-2M28 20h-2" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>'
+SIGNAL_ICON = '<svg viewBox="0 0 40 40"><path d="M7 28a13 13 0 0 1 26 0" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M20 28 27 16" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><circle cx="20" cy="28" r="2.6" fill="currentColor"/></svg>'
+body = body.replace("{VAULT_ICON}", VAULT_ICON).replace("{SIGNAL_ICON}", SIGNAL_ICON)
+
+page("/", "Gold price today, My Gold Vault and AI gold market signal",
+     "Value all your gold live in vori, tola or grams with My Gold Vault, and read the market with our free AI Gold Market Signal. Live prices in 36 currencies.",
      body, schema=[
          {"@context": "https://schema.org", "@type": "Organization", "name": BRAND, "url": DOMAIN + "/", "logo": DOMAIN + "/assets/img/logo-512.png",
           "parentOrganization": {"@type": "Organization", "name": COMPANY, "url": COMPANY_URL}},
-         {"@context": "https://schema.org", "@type": "WebSite", "name": BRAND, "url": DOMAIN + "/", "description": "Every gold calculation, in one place."},
+         {"@context": "https://schema.org", "@type": "WebSite", "name": BRAND, "url": DOMAIN + "/", "description": "Value your gold live and read the gold market with AI."},
          {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in HOME_FAQ]}],
      nav=None, priority="1.0")

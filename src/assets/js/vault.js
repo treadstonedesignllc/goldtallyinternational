@@ -526,6 +526,7 @@
     SNAP = r[0];
     if (r[2] && r[2].points) HIST = r[2].points;
     render(true);
+    if (location.hash === "#example") loadExample();
     if (session) syncFromServer().catch(function () {});
   });
   document.addEventListener("gt:lang", function () { paintStatic(); paintAccount(); if (!wiz.hidden) paintWizard(); render(); });

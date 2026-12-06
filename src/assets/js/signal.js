@@ -4,7 +4,7 @@
  * It reads market conditions. It is not a recommendation to buy or sell. */
 (function () {
   "use strict";
-  var root = document.getElementById("signal");
+  var root = document.getElementById("signal") || document.getElementById("hsig");
   if (!root || !window.GT) return;
   var REDUCED = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
   var $ = function (id) { return document.getElementById(id); };
@@ -91,6 +91,12 @@
     items.push("<span><b>52W HIGH</b> " + usd(res.hi, 0) + "</span>", "<span><b>52W LOW</b> " + usd(res.lo, 0) + "</span>", "<span><b>VOL 20D</b> " + (res.vol ? res.vol.toFixed(1) + "%" : "n/a") + "</span>", '<span><b>OVERALL</b> <em class="sx-c-' + L[2] + '">' + L[1] + "</em></span>");
     var t = items.join('<i class="sx-sep">◆</i>'); set("sx-tape", t + '<i class="sx-sep">◆</i>' + t + '<i class="sx-sep">◆</i>');
     meters(res.rows); radar(res.rows); ladder(res);
+    document.querySelectorAll("[data-sig]").forEach(function (el) {
+      var k = el.getAttribute("data-sig");
+      if (k === "label") { el.textContent = L[1]; el.className = "sx-c-" + L[2]; }
+      else if (k === "score") el.textContent = (overall > 0 ? "+" : "") + overall.toFixed(2) + " · " + conf.toLowerCase();
+      else if (k === "needle") setTimeout(function () { el.style.transform = "rotate(" + clamp(overall, -2, 2) * 67.5 + "deg)"; }, 600);
+    });
     var up = root.getAttribute("data-updated");
     if (up) { set("sg-ago", ago(up)); if ((Date.now() - new Date(up).getTime()) / 36e5 > 36) { var w = $("sg-stale"); if (w) w.hidden = false; } }
   }
@@ -176,9 +182,9 @@
   /* ---------- countdowns and local times ---------- */
   try {
     var fmt = new Intl.DateTimeFormat(undefined, { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZoneName: "short" });
-    root.querySelectorAll("time[data-lt]").forEach(function (t) { t.textContent = fmt.format(new Date(t.getAttribute("datetime"))); });
+    document.querySelectorAll("time[data-lt]").forEach(function (t) { t.textContent = fmt.format(new Date(t.getAttribute("datetime"))); });
   } catch (err) { /* keep UTC */ }
-  var cds = root.querySelectorAll("[data-cd]");
+  var cds = document.querySelectorAll("[data-cd]");
   function tick() {
     var now = Date.now();
     cds.forEach(function (c) {
@@ -192,9 +198,9 @@
   if (cds.length) { tick(); setInterval(tick, 1000); }
 
   /* ---------- reveal on scroll ---------- */
-  var rvs = root.querySelectorAll(".rv");
+  var rvs = document.querySelectorAll(".rv");
   if ("IntersectionObserver" in window && !REDUCED) {
-    root.classList.add("sx-anim");
+    document.body.classList.add("sx-anim");
     var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }); }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
     rvs.forEach(function (el) { io.observe(el); });
   } else rvs.forEach(function (el) { el.classList.add("in"); });
@@ -209,6 +215,18 @@
     }, { threshold: 0.5 });
     io2.observe(tw);
   }
+
+  /* ---------- home: vault phone rotates through languages ---------- */
+  (function () {
+    var vm = $("vmock"); if (!vm) return;
+    var sl = vm.querySelectorAll(".vm-slide"), dots = vm.querySelectorAll(".vm-dots i"), k = 0;
+    if (REDUCED || sl.length < 2) return;
+    setInterval(function () {
+      if (document.hidden) return;
+      sl[k].classList.remove("on"); dots[k].classList.remove("on");
+      k = (k + 1) % sl.length; sl[k].classList.add("on"); dots[k].classList.add("on");
+    }, 4600);
+  })();
 
   /* ---------- particle field ---------- */
   (function flow() {
