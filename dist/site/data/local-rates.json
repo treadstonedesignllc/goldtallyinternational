@@ -1,0 +1,26 @@
+{
+  "_note": "Local shop rates per gram, published by the national jewellers body. Updated by the rates desk agent from published announcements. The vault uses whichever is newer: this file or the database.",
+  "BD": {
+    "currency": "BDT",
+    "body": "Bangladesh Jewellers Association (BAJUS)",
+    "source_url": "https://www.bajus.org/gold-price",
+    "announced": "2026-12-06",
+    "updated": "2026-12-06T09:00:00Z",
+    "gold": {
+      "22": 17955,
+      "21": 17145,
+      "18": 14730,
+      "trad": 12005
+    },
+    "silver": {
+      "22": 290,
+      "21": 275,
+      "18": 240,
+      "trad": 180
+    },
+    "deductions": {
+      "exchange_pct": 9,
+      "cash_pct": 15
+    }
+  }
+}

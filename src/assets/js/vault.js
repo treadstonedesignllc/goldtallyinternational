@@ -198,12 +198,20 @@
     return null;
   }
   function loadLocalRates() {
-    var c = country();
+    var c = country(), db = {}, dbAt = null, dbSrc = "";
     LOCAL = {}; LOCAL_AT = null; LOCAL_SRC = "";
-    return sb("/rest/v1/local_rates?select=karat,price_per_gram,currency,source,fetched_at&metal=eq.gold&country=eq." + encodeURIComponent(c), {}, false)
+    var fromDb = sb("/rest/v1/local_rates?select=karat,price_per_gram,currency,source,fetched_at&metal=eq.gold&country=eq." + encodeURIComponent(c), {}, false)
       .then(function (rows) {
-        (rows || []).forEach(function (r) { if (r.currency === currency()) { LOCAL[r.karat] = +r.price_per_gram; LOCAL_AT = new Date(r.fetched_at); LOCAL_SRC = r.source; } });
+        (rows || []).forEach(function (r) { if (r.currency === currency()) { db[r.karat] = +r.price_per_gram; dbAt = new Date(r.fetched_at); dbSrc = r.source; } });
       }).catch(function () {});
+    var fromFile = fetch("/data/local-rates.json", { cache: "no-cache" }).then(function (x) { return x.json(); }).catch(function () { return {}; });
+    return Promise.all([fromDb, fromFile]).then(function (r) {
+      var f = r[1] && r[1][c], fAt = f && f.updated ? new Date(f.updated) : null;
+      if (f && f.currency === currency() && f.gold && (!dbAt || (fAt && fAt > dbAt))) {
+        Object.keys(f.gold).forEach(function (k) { LOCAL[k] = +f.gold[k]; }); LOCAL_AT = fAt; LOCAL_SRC = f.body;
+        if (f.deductions) DEDUCT[c] = { exch: f.deductions.exchange_pct, cash: f.deductions.cash_pct, src: (DEDUCT[c] && DEDUCT[c].src) || "" };
+      } else { LOCAL = db; LOCAL_AT = dbAt; LOCAL_SRC = dbSrc; }
+    });
   }
 
   function valueOf(it) {

@@ -38,6 +38,9 @@ confidence: High when factors clearly agree, Low when they are evenly split, oth
 - watch: 3 to 5 plain points.
 - history: append { updated, fundamental } for this run and keep only the last 60 entries.
 
+## Archive (the daily report pages are built from this)
+After writing market-brief.json, save an identical copy as `src/static/data/briefs/<updated as YYYY-MM-DDTHHMMZ>.json` (for example 2026-12-07T0015Z.json). Never edit or delete older archive files. The latest brief of each day becomes that day's page at /gold-market-report/<date>/.
+
 ## Publishing
 Run python3 build/build.py and python3 tools/check.py. Both must pass. git pull --rebase, then commit
 "Signal brief: <headline shortened>" and push to main with git -c push.negotiate=true push.
