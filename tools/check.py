@@ -3,6 +3,7 @@ import re, os, json, glob, sys
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "dist", "site"))
 fails = []
 for f in glob.glob("**/*.html", recursive=True):
+    if re.match(r"google[0-9a-f]+\.html$", f): continue
     s = open(f).read()
     for m in re.findall(r'<script type="application/ld\+json">(.*?)</script>', s):
         try: json.loads(m)
