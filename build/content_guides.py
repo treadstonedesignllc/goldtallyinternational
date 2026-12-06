@@ -20,9 +20,9 @@ G = []  # guide metadata for cards
 def guide(slug, title, seo, desc, kind, minutes, body, faqs=None, tools=None, keyfigs=None, howto=None, date=None, updated=None):
     if any(x['slug'] == slug for x in G):
         raise ValueError('duplicate guide slug: ' + slug)
-    G.append(dict(slug=slug, title=title, desc=desc, kind=kind, minutes=minutes))
     pub = date or TODAY
     mod = updated or pub
+    G.append(dict(slug=slug, title=title, desc=desc, kind=kind, minutes=minutes, date=pub, seq=len(G)))
     path = f"/guides/{slug}/"
     faq_html = ""
     schema = [{"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc,
@@ -42,12 +42,14 @@ def guide(slug, title, seo, desc, kind, minutes, body, faqs=None, tools=None, ke
     body_html = f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>{title}</h1><p class="lede">{desc}</p>
 <div class="byline"><span>By <b>{AUTHOR}</b></span><span>Reviewed against our <a href="/methodology/">methodology</a></span><span>{minutes} min read</span></div></div>
 <div class="art">{art.art_guide(kind).replace('class=""', 'class="" style="border-radius:16px;background:#0F0E0C"')}</div></div></section>
-<section class="band"><div class="wrap layout"><article class="prose">{body}{faq_html}
+<section class="band"><div class="wrap layout"><article class="prose"{" data-daily" if date else ""}>{body}{{KEEP:{slug}}}{faq_html}
 <p class="muted small mt2">This guide is general information, not financial, tax or religious advice. Read our <a href="/disclosures/">disclosures</a> and <a href="/editorial-policy/">editorial policy</a>.</p></article>
 <aside class="aside">{('<div class="keyfig">' + kf + '</div>') if kf else ''}<div class="card"><h2>Tools for this guide</h2><ul>{tl}</ul></div>
 <div class="card"><h2>More guides</h2><ul>{{MORE:{slug}}}</ul></div></aside></div></section>'''
     page(path, title, desc if len(desc) < 160 else desc[:157] + "...", body_html, schema=schema, crumbs=[("/guides/", "Guides"), (None, seo)],
          nav="guides", og_type="article", priority="0.8")
+    import registry as _r
+    _r.PAGES[-1]["lastmod"] = mod
 
 
 # 1 ---------------------------------------------------------------
@@ -116,7 +118,7 @@ guide("22k-vs-24k-gold", "22K vs 24K gold: which should you buy?", "22K vs 24K",
       keyfigs=[("22K purity", "91.67%"), ("24K purity", "99.9%"), ("22K hallmark", "916")])
 
 # 3 ---------------------------------------------------------------
-guide("gold-hallmarks-explained", "Gold hallmarks explained: what 375, 585, 750, 916 and 999 mean", "Gold hallmarks",
+guide("gold-hallmarks-explained", "Gold hallmarks: what 375, 585, 750, 916 and 999 mean", "Gold hallmarks",
       "Read the numbers and symbols stamped on gold, from karat marks to national hallmarks, and spot the marks that mean plated, not solid.",
       "mark", 7, f'''
 <p>A hallmark is a stamp that tells you how much gold an item contains. The most useful part is a three-digit number: the parts of pure gold per 1,000. Once you can read that number, you can work out the value of almost any piece.</p>
@@ -432,14 +434,58 @@ def cards(items):
     return '<div class="ggrid">' + "".join(card(x) for x in items) + "</div>"
 
 
-page("/guides/", "Gold guides: prices, karats, zakat and selling", "Clear, finished guides on gold value, karats, hallmarks, tola, jewellery pricing, zakat, Dubai prices and selling gold safely.",
-     f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>Gold guides</h1><p class="lede">Plain explanations with the working shown. Each guide links to the calculator that does the maths for you with today's price.</p></div>
+def newest(n=None):
+    out = sorted(G, key=lambda x: (x["date"], x["seq"]), reverse=True)
+    return out[:n] if n else out
+
+
+_ALL = newest()
+_AZ = sorted(G, key=lambda x: x["title"].lower())
+page("/guides/", "Gold guides: prices, karats, zakat and selling", "Clear, sourced guides on gold prices, karats, hallmarks, tola and vori, jewellery pricing, zakat, buying and selling gold in every country.",
+     f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>Gold guides</h1><p class="lede">Plain explanations with the working shown. Each guide links to the calculator that does the maths for you with today's price. New guides are added every day.</p></div>
 <div class="art">{art.art_karat()}</div></div></section>
-<section class="band band-ink"><div class="wrap">{cards(G)}</div></section>''',
+<section class="band band-ink"><div class="wrap"><div class="sec-head"><div><h2>Latest guides</h2></div><a class="btn" href="/guides/feed.xml">RSS feed</a></div>{cards(_ALL[:24])}</div></section>
+<section class="band"><div class="wrap"><div class="sec-head"><div><h2>All {len(G)} guides, A to Z</h2></div></div>
+<ul class="az">{"".join(f'<li><a href="/guides/{x["slug"]}/">{x["title"]}</a></li>' for x in _AZ)}</ul></div></section>''',
      schema=[{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Gold Tally International guides", "url": DOMAIN + "/guides/",
-              "hasPart": [{"@type": "Article", "headline": x["title"], "url": f'{DOMAIN}/guides/{x["slug"]}/'} for x in G]}],
+              "hasPart": [{"@type": "Article", "headline": x["title"], "url": f'{DOMAIN}/guides/{x["slug"]}/'} for x in _ALL[:100]]}],
      crumbs=[(None, "Guides")], nav="guides", priority="0.8")
+
+_STOP = set("a an and the of to in for is are how what why gold vs or on per with your my do does can i it its by at".split())
+
+
+def _words(x):
+    import re as _re
+    return set(w for w in _re.findall(r"[a-z0-9]+", (x["slug"] + " " + x["title"]).lower()) if w not in _STOP)
 
 
 def more_links(slug):
-    return "".join(f'<li><a href="/guides/{x["slug"]}/">{x["title"]}</a></li>' for x in G if x["slug"] != slug)[:5000]
+    me = next((x for x in G if x["slug"] == slug), None)
+    if not me:
+        return ""
+    mw = _words(me)
+    ranked = sorted((x for x in G if x["slug"] != slug), key=lambda x: (-len(mw & _words(x)), x["seq"]))
+    return "".join(f'<li><a href="/guides/{x["slug"]}/">{x["title"]}</a></li>' for x in ranked[:6])
+
+
+def _rfc(d):
+    import datetime as _d, email.utils as _u
+    return _u.format_datetime(_d.datetime.fromisoformat(d + "T06:00:00+00:00"))
+
+
+def keep_reading(slug):
+    me = next((x for x in G if x["slug"] == slug), None)
+    if not me:
+        return ""
+    mw = _words(me)
+    ranked = sorted((x for x in G if x["slug"] != slug), key=lambda x: (-len(mw & _words(x)), x["seq"]))[:3]
+    lis = "".join(f'<li><a href="/guides/{x["slug"]}/">{x["title"]}</a></li>' for x in ranked)
+    return f'<h2>Keep reading</h2><ul>{lis}<li><a href="/gold-price/">Live gold price today in 36 currencies</a></li></ul>'
+
+
+def feed_xml():
+    from html import escape as _e
+    items = "".join(f"<item><title>{_e(x['title'])}</title><link>{DOMAIN}/guides/{x['slug']}/</link><guid>{DOMAIN}/guides/{x['slug']}/</guid>"
+                    f"<pubDate>{_rfc(x['date'])}</pubDate><description>{_e(x['desc'])}</description></item>" for x in _ALL[:50])
+    return (f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>{BRAND} guides</title><link>{DOMAIN}/guides/</link>'
+            f'<description>New gold guides from {BRAND}</description>{items}</channel></rss>\n')

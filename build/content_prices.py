@@ -238,6 +238,21 @@ CUR_PAGES += [
 ]
 
 
+UNITS = {"bdt": "gram and vori", "inr": "gram and 10 grams", "pkr": "tola and 10 grams", "npr": "tola and 10 grams",
+         "lkr": "gram and sovereign (pawn)", "aed": "gram and tola", "sar": "gram", "hkd": "gram and tael", "thb": "gram and baht weight",
+         "usd": "ounce and gram", "gbp": "gram and ounce", "try": "gram and ounce"}
+
+
+def seo_desc(slug, code, plural, h1):
+    u = UNITS.get(slug, "gram and ounce")
+    d = f"{h1}: live 24K, 22K, 21K and 18K gold price per {u} in {plural}, with a price history chart and the source of every figure."
+    if len(d) > 158:
+        d = f"{h1}: live 24K, 22K and 18K gold price per {u} in {code}, with a history chart and the source shown."
+    if len(d) > 158:
+        d = f"{h1}: live 24K, 22K and 18K price per {u} in {code}, with history and sources."
+    return d
+
+
 def price_page(slug, code, plural, title, h1, desc, paras, faqs):
     path = f"/gold-price/{slug}/"
     others = "".join(f'<a class="chip" href="/gold-price/{s}/">{c}</a>' for s, c, *_ in CUR_PAGES if s != slug)
@@ -254,7 +269,7 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
 <div class="sec-head mt2"><div><h2>Gold tools</h2></div></div>{tool_grid(lambda x: x, exclude="/gold-price/")}</div></section>'''
     schema = [{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]}]
-    page(path, title, desc, body, schema=schema, crumbs=[("/gold-price/", "Gold price"), (None, code)], nav="price", priority="0.9")
+    page(path, title, seo_desc(slug, code, plural, h1), body, schema=schema, crumbs=[("/gold-price/", "Gold price"), (None, code)], nav="price", priority="0.9")
 
 
 for row in CUR_PAGES:
@@ -341,7 +356,7 @@ def karat_page(k, mark, pct, title, h1, desc, paras, faqs):
 <div><h2 style="margin-bottom:12px">Questions</h2>{fq}</div></div></section>'''
     schema = [{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]}]
-    page(path, title, desc, body, schema=schema, crumbs=[("/gold-price/", "Gold price"), (None, f"{k}K")], nav="price", priority="0.9")
+    page(path, title, f"Live {k}K gold price today per gram, 10 grams, tola and troy ounce in 36 currencies. {k}K is {pct} pure ({mark}). Calculator and source shown.", body, schema=schema, crumbs=[("/gold-price/", "Gold price"), (None, f"{k}K")], nav="price", priority="0.9")
 
 
 GT_P = {24: "1.0", 22: "0.9167", 21: "0.875", 18: "0.75", 14: "0.585", 10: "0.417", 9: "0.375"}

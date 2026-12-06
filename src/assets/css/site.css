@@ -617,3 +617,4 @@ main>section:not(:first-of-type),.ftr{content-visibility:auto;contain-intrinsic-
 .vp-item i{width:12px;height:12px;border-radius:50%;background:var(--gold)}
 .vp-item span{color:#D8D0BE}.vp-item b{color:var(--gold-l);font-weight:700}
 @media (max-width:860px){.v-promo-grid{grid-template-columns:minmax(0,1fr)}}
+.az{columns:3 260px;column-gap:32px;list-style:none;padding:0;margin:0}.az li{break-inside:avoid;padding:6px 0;border-bottom:1px solid rgba(15,14,12,.1)}.az a{color:#0F0E0C;text-decoration:none;font-weight:500}.az a:hover{color:#8a6a1f;text-decoration:underline}

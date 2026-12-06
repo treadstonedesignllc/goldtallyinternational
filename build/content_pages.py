@@ -168,7 +168,7 @@ contact_form = f'''<form class="card calc-card" name="contact" method="POST" dat
 <div class="field full"><label for="ct-m">Message</label><textarea id="ct-m" name="message" required></textarea></div>
 <div class="field full"><button class="btn btn-ink" type="submit">Send message</button><small>We use your details only to reply. See our <a href="/privacy/">privacy policy</a>.</small><p class="form-msg" role="status" hidden></p></div></div></form>'''
 
-page("/contact/", "Contact Gold Tally International", "Contact Gold Tally International with questions, corrections, partnership or press enquiries.",
+page("/contact/", "Contact us", "Contact Gold Tally International with questions about gold prices or our calculators, corrections to a guide, partnership ideas or press enquiries.",
      f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>Contact us</h1><p class="lede">Questions about a tool, a correction, or a partnership idea. We read every message.</p></div><div class="art">{art.art_convert()}</div></div></section>
 <section class="band"><div class="wrap layout"><div>{contact_form}</div>
 <aside class="aside"><div class="card"><h2>Email</h2><p class="mb0">{EMAIL}</p></div>
@@ -177,7 +177,7 @@ page("/contact/", "Contact Gold Tally International", "Contact Gold Tally Intern
      crumbs=[(None, "Contact")], priority="0.5",
      schema=[{"@context": "https://schema.org", "@type": "ContactPage", "name": "Contact Gold Tally International", "url": DOMAIN + "/contact/"}])
 
-page("/alerts/", "Gold price alerts", "Free gold price alerts by email in your currency, plus an optional weekly summary. No predictions, no spam.",
+page("/alerts/", "Gold price alerts", "Free gold price alerts by email: choose a price per gram in your currency and we tell you once 24K gold reaches it. Optional weekly summary, no spam.",
      f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>Gold price alerts</h1><p class="lede">Pick a price per gram in your currency. We email you once when 24K gold reaches it. Free, and one click to stop.</p></div><div class="art">{art.art_price()}</div></div></section>
 <section class="band band-gold"><div class="wrap alert-grid"><div><h2>Set an alert</h2>
 <ul class="steps-list mt1"><li>Enter your email, currency and target price per gram of 24K gold.</li><li>Confirm your email with the link we send.</li><li>We email you when the price reaches your target, with its source and time.</li></ul></div>

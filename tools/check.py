@@ -17,5 +17,17 @@ for f in glob.glob("**/*.html", recursive=True):
     d = re.search(r'<meta name="description" content="(.*?)"', s)
     if not t or not d: fails.append(f"{f}: missing title or description")
     if re.search(r"lorem|\[insert|TODO|TBD", s, re.I): fails.append(f"{f}: placeholder text")
+    if d and len(d.group(1)) > 160: fails.append(f"{f}: description over 160 characters")
+    # article quality gate (new daily guides)
+    if f.startswith("guides/") and f.count("/") == 2:
+        art_m = re.search(r'<article class="prose" data-daily>(.*?)</article>', s, re.S)
+        if not art_m: continue
+        body = art_m.group(1)
+        words = len(re.sub(r"<[^>]+>", " ", body).split())
+        links = set(re.findall(r'href="(/(?:guides|tools|gold-price|my-gold)/[^"]*)"', body))
+        if words < 700: fails.append(f"{f}: article has {words} words, needs 700+")
+        if len(links) < 3: fails.append(f"{f}: article needs 3+ internal links, has {len(links)}")
+        if len(t.group(1)) > 70: fails.append(f"{f}: title over 70 characters")
+        if re.search(r"\b(delve|game[- ]changer|in today's world|unlock the|navigate the world|buy now)\b", body, re.I): fails.append(f"{f}: banned phrase")
 print("\n".join(fails) if fails else "ALL CHECKS PASS")
 sys.exit(1 if fails else 0)

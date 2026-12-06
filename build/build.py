@@ -51,7 +51,7 @@ def head(p, link):
     url = DOMAIN + p["path"].replace("index.html", "")
     if p["path"] == "/404.html":
         url = DOMAIN + "/404.html"
-    title = p["title"] if p["path"] == "/" or len(p["title"]) + len(BRAND) > 60 else f'{p["title"]} | {BRAND}'
+    title = p["title"] if p["path"] == "/" or len(p["title"]) + len(BRAND) + 3 > 60 else f'{p["title"]} | {BRAND}'
     ld = "".join(f'<script type="application/ld+json">{json.dumps(s, ensure_ascii=False, separators=(",", ":"))}</script>' for s in p["schema"])
     robots = '<meta name="robots" content="noindex">' if p["noindex"] else ""
     thumb = f'<link rel="artifact-thumbnail" href="{link("/assets/img/og-default.png")}">' if MODE == "preview" and p["path"] == "/" else ""
@@ -150,6 +150,7 @@ def render(p):
     body = p["body"](link) if callable(p["body"]) else p["body"]
     body = body.replace("{VAULT_JS}", link("/assets/js/" + VAULT_NAME)).replace("{BOARD_ART}", art.board_art()).replace("{THANKS}", "/thank-you/").replace("{CRUMBS}", crumbs_html(p, link))
     body = re.sub(r"\{MORE:([a-z0-9-]+)\}", lambda m: more_links(m.group(1)), body)
+    body = re.sub(r"\{KEEP:([a-z0-9-]+)\}", lambda m: keep_reading(m.group(1)), body)
     if MODE == "preview":
         body = body.replace("{CURBASE}", link("/gold-price/").replace("index.html", "")).replace("{CURSUFFIX}", "index.html")
         body = re.sub(r'(href|action)="(/[^"]*)"', lambda m: f'{m.group(1)}="{link(m.group(2))}"', body)
@@ -162,10 +163,13 @@ def render(p):
 
 
 def more_links(slug):
-    from content_guides import G
-    i = [x["slug"] for x in G].index(slug)
-    picks = [G[(i + k) % len(G)] for k in range(1, 5)]
-    return "".join(f'<li><a href="/guides/{x["slug"]}/">{x["title"]}</a></li>' for x in picks)
+    from content_guides import more_links as _m
+    return _m(slug)
+
+
+def keep_reading(slug):
+    from content_guides import keep_reading as _k
+    return _k(slug)
 
 
 def out_path(path):
@@ -208,8 +212,10 @@ def build():
         html_out = re.sub(r"\n\s+", "\n", html_out)
         open(fp, "w").write(html_out)
     # sitemap
-    urls = "".join(f'<url><loc>{DOMAIN}{p["path"]}</loc><lastmod>{TODAY}</lastmod><priority>{p["priority"]}</priority></url>'
+    urls = "".join(f'<url><loc>{DOMAIN}{p["path"]}</loc><lastmod>{p.get("lastmod") or TODAY}</lastmod><priority>{p["priority"]}</priority></url>'
                    for p in PAGES if not p["noindex"] and p["path"] != "/404.html")
+    from content_guides import feed_xml
+    open(os.path.join(OUT, "guides", "feed.xml"), "w").write(feed_xml())
     open(os.path.join(OUT, "sitemap.xml"), "w").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n')
     if MODE == "preview":
         for f in ("_headers", "_redirects", "netlify.toml", "robots.txt", "package.json"):

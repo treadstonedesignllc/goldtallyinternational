@@ -1,7 +1,7 @@
 """Home page."""
 from registry import page, DOMAIN, BRAND, COMPANY, COMPANY_URL, tool_grid
 import art, ui
-from content_guides import G, card
+from content_guides import G, card, newest
 
 POP = [("/gold-price/aed/", "Gold rate in Dubai"), ("/gold-price/inr/", "Gold rate in India"), ("/gold-price/pkr/", "Gold rate in Pakistan"),
        ("/gold-price/usd/", "Gold price in USD"), ("/gold-price/gbp/", "Gold price in GBP"), ("/gold-price/sar/", "Saudi Arabia"),
@@ -76,8 +76,8 @@ body = f'''<style>
 </div></section>
 
 <section class="band band-ink"><div class="wrap">
-<div class="sec-head"><div><h2>Popular guides</h2><p>Finished, plain-English answers to the questions people ask most, with the working shown.</p></div><a class="btn" href="/guides/">All guides</a></div>
-<div class="ggrid">{"".join(card(x) for x in G[:4])}</div>
+<div class="sec-head"><div><h2>Latest guides</h2><p>Finished, plain-English answers to the questions people ask most, with the working shown.</p></div><a class="btn" href="/guides/">All guides</a></div>
+<div class="ggrid">{"".join(card(x) for x in newest(4))}</div>
 </div></section>
 
 <section class="band"><div class="wrap">
@@ -98,7 +98,7 @@ body = f'''<style>
 {ui.alert_form("home-al")}
 </div></section>'''
 
-page("/", "Gold Tally International: gold price today and gold calculators", "Live gold prices in 30+ currencies, gold value, jewellery price and zakat calculators, unit converter and clear guides. Every number shows its source.",
+page("/", "Gold price today and gold calculators: Gold Tally International", "Live gold prices in 30+ currencies, gold value, jewellery price and zakat calculators, unit converter and clear guides. Every number shows its source.",
      body, schema=[
          {"@context": "https://schema.org", "@type": "Organization", "name": BRAND, "url": DOMAIN + "/", "logo": DOMAIN + "/assets/img/logo-512.png",
           "parentOrganization": {"@type": "Organization", "name": COMPANY, "url": COMPANY_URL}},

@@ -50,7 +50,7 @@ tool_page("/tools/gold-value-calculator/", "Gold Value Calculator", "Gold value 
           [G("how-much-is-a-14k-gold-chain-worth", "How much is a 14K chain worth?", "Melt value, deductions and how to get a better offer."),
            G("how-to-sell-gold-safely", "How to sell gold safely", "Eight steps to a fair price."), G("gold-hallmarks-explained", "Gold hallmarks explained", "Read the stamp before you weigh.")], "1.0")
 
-tool_page("/tools/gold-unit-converter/", "Unit Converter", "Gold unit converter: grams, troy ounces, tola, pennyweight, tael",
+tool_page("/tools/gold-unit-converter/", "Unit Converter", "Gold unit converter: grams, ounces, tola, vori, tael",
           "Convert gold weights between grams, troy ounces, tola, pennyweight, kilograms and tael, and see the value at any karat.",
           "Gold unit converter", "Grams, troy ounces, tola, pennyweight, kilograms and tael, converted at once, with the value at the karat you choose.",
           art.art_convert(), ui.convert_tool(),
@@ -66,7 +66,7 @@ tool_page("/tools/gold-unit-converter/", "Unit Converter", "Gold unit converter:
           [G("tola-to-grams", "Tola to grams", "The full tola table, plus masha and ratti."), G("how-to-sell-gold-safely", "How to sell gold safely", "Why pennyweight quotes can mislead."),
            G("22k-vs-24k-gold", "22K vs 24K gold", "Purity, price and which to buy.")])
 
-tool_page("/tools/jewellery-price-calculator/", "Jewellery Price Calculator", "Jewellery price calculator: gold value, making charge and tax",
+tool_page("/tools/jewellery-price-calculator/", "Jewellery Price Calculator", "Jewellery price calculator: gold, making charge, tax",
           "Work out the real price of gold jewellery: gold value plus making charge (percentage or per gram), stones and local tax, in any currency.",
           "Jewellery price calculator", "Gold value, making charge, stones and tax, added up the way a shop does it. Use the spot-based rate or type the rate on your jeweller's board.",
           art.art_jewel(), ui.jewel_tool(),
@@ -99,7 +99,7 @@ tool_page("/tools/zakat-on-gold-calculator/", "Zakat on Gold", "Zakat on gold ca
           [G("zakat-on-gold-explained", "Zakat on gold explained", "Nisab, hawl, jewellery and a worked example."), G("tola-to-grams", "Tola to grams", "For weights recorded in tola."),
            G("gold-hallmarks-explained", "Gold hallmarks explained", "Find the karat of each piece.")])
 
-tool_page("/tools/karat-purity-converter/", "Karat and Purity", "Karat to purity converter: karat, percentage, hallmark and value",
+tool_page("/tools/karat-purity-converter/", "Karat and Purity", "Karat to purity converter: percentage and hallmark",
           "Convert gold karat to percentage purity, hallmark number and value per gram, in either direction, for 9K to 24K and any custom grade.",
           "Karat and purity converter", "Type a karat, a percentage or pick a hallmark. The other two fill in, with the value per gram, per tola and per ounce at today's price.",
           art.art_karat(), ui.karat_tool(),
