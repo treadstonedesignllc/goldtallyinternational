@@ -14,16 +14,16 @@ Before writing, check that no existing guide or article (build/content_guides.py
 - [x] how-to-spot-fake-gold-bars | "fake gold bars" | tungsten, home checks, pro tests | tools: Unit Converter
 - [x] how-to-buy-gold-online-safely | "buy gold online safely" | dealers, digital gold, payment, delivery | tools: Gold price
 - [x] how-to-start-a-gold-savings-plan | "gold savings plan" | regular buying, routes, costs | tools: Savings Planner
-- [ ] how-to-sell-gold-coins | "where to sell gold coins" | dealers, buy back prices, proof coins, tax records | tools: Gold Value
-- [ ] how-to-sell-gold-bars | "sell gold bar" | dealers, refiners, testing, packaging, ID checks | tools: Gold Value, Unit Converter
-- [ ] how-to-get-the-best-price-selling-gold-jewellery | "best place to sell gold jewellery" | melt value, offers as % of melt, exchange vs cash | tools: Gold Value
-- [ ] how-to-buy-gold-jewellery-as-an-investment | "is gold jewellery a good investment" | making charges, resale, karat choice (no advice) | tools: Jewellery Price
-- [ ] how-to-calculate-gold-value-at-home | "how to calculate gold value" | weigh, karat, price per gram, worked examples | tools: Gold Value
-- [ ] how-to-read-a-gold-assay-card | "gold assay card" | marks, serial, verification apps, tampering | tools: Karat and Purity
-- [ ] how-to-buy-gold-in-india | "how to buy gold in India" | hallmark, HUID, GST, bill checks, ETFs and EGRs | tools: INR page, Jewellery Price
-- [ ] how-to-buy-gold-in-bangladesh | "how to buy gold in Bangladesh" | BAJUS rates, vori, VAT, receipts | tools: BDT page, My Gold Vault
-- [ ] how-to-buy-gold-in-pakistan | "how to buy gold in Pakistan" | tola rates, sarafa, testing, receipts | tools: PKR page
-- [ ] how-to-buy-gold-in-the-uk | "how to buy gold UK" | VAT exempt investment gold, CGT free coins, dealers | tools: GBP page
+- [x] how-to-sell-gold-coins | "where to sell gold coins" | dealers, buy back prices, proof coins, tax records | tools: Gold Value
+- [x] how-to-sell-gold-bars | "sell gold bar" | dealers, refiners, testing, packaging, ID checks | tools: Gold Value, Unit Converter
+- [x] how-to-get-the-best-price-selling-gold-jewellery | "best place to sell gold jewellery" | melt value, offers as % of melt, exchange vs cash | tools: Gold Value
+- [x] how-to-buy-gold-jewellery-as-an-investment | "is gold jewellery a good investment" | making charges, resale, karat choice (no advice) | tools: Jewellery Price
+- [x] how-to-calculate-gold-value-at-home | "how to calculate gold value" | weigh, karat, price per gram, worked examples | tools: Gold Value
+- [x] how-to-read-a-gold-assay-card | "gold assay card" | marks, serial, verification apps, tampering | tools: Karat and Purity
+- [x] how-to-buy-gold-in-india | "how to buy gold in India" | hallmark, HUID, GST, bill checks, ETFs and EGRs | tools: INR page, Jewellery Price
+- [x] how-to-buy-gold-in-bangladesh | "how to buy gold in Bangladesh" | BAJUS rates, vori, VAT, receipts | tools: BDT page, My Gold Vault
+- [x] how-to-buy-gold-in-pakistan | "how to buy gold in Pakistan" | tola rates, sarafa, testing, receipts | tools: PKR page
+- [x] how-to-buy-gold-in-the-uk | "how to buy gold UK" | VAT exempt investment gold, CGT free coins, dealers | tools: GBP page
 - [ ] how-to-buy-gold-in-the-usa | "how to buy gold in the US" | dealers, Eagles, sales tax by state, IRS collectibles rule | tools: USD page
 - [ ] how-to-buy-gold-in-saudi-arabia | "how to buy gold in Saudi Arabia" | 21K, VAT, invoices, investment gold | tools: SAR page
 - [ ] how-to-buy-gold-in-singapore | "how to buy gold in Singapore" | IPM GST exemption, dealers | tools: SGD page

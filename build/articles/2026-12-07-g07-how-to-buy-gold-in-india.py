@@ -1,0 +1,55 @@
+_in_steps = [
+    ("Check the day's rate", "Look up the 22K and 24K rate per gram or per 10 g in your city before you go, and ask the jeweller which rate it is using."),
+    ("Choose the form of gold", "Decide between jewellery, coins and bars, or a regulated paper route such as a gold ETF. Each has different costs."),
+    ("Insist on a BIS hallmark with HUID", "Jewellery must carry the BIS logo, the purity grade and a six character HUID. Verify the HUID in the BIS CARE app."),
+    ("Get the making charge in writing", "Ask for it as an amount for the piece, then compare it as a percentage of the gold value across shops."),
+    ("Check the bill line by line", "The bill should show each item, its net gold weight, karat and fineness, the hallmarking charge, the making charge and GST."),
+    ("Pay by a traceable method", "Use card, UPI or bank transfer for large amounts. Indian law bars a seller from receiving Rs 2 lakh or more in cash from one person for one transaction."),
+    ("Keep the bill and the HUID record", "You will need the bill for any purity complaint, for resale or exchange, and for tax records."),
+]
+
+guide("how-to-buy-gold-in-india", "How to buy gold in India: hallmark, GST and bill checks", "Buying gold in India",
+      "How to buy gold in India: BIS hallmark and HUID checks, GST, the 2026 import duty rise, making charges, payment rules and what your bill must show.",
+      "mark", 9, live("INR", "India") + f'''
+<p><strong>To buy gold jewellery in India, check the day's rate, buy only pieces with a BIS hallmark that includes a six character HUID, compare making charges in writing, and make sure the bill shows weight, karat, making charge and 3% GST.</strong> Coins and bars are sold by jewellers, banks and refiners, and gold ETFs regulated by SEBI give exposure to the gold price without storage. The steps below cover each check.</p>
+
+<h2>Step by step</h2>
+<ol>{"".join(f"<li><strong>{a}.</strong> {b}</li>" for a, b in _in_steps)}</ol>
+
+<h2>BIS hallmarking and HUID</h2>
+<p>Hallmarking of gold jewellery has been mandatory in notified districts since 23 June 2021. According to the Ministry of Consumer Affairs, from 1 April 2023 hallmarked jewellery cannot be sold without a six digit alphanumeric HUID (Hallmark Unique Identification). A current hallmark has three marks: the BIS logo, the purity grade, and the HUID. Older pieces with the earlier four mark hallmark remain valid for consumers to keep.</p>
+{tbl(["BIS grade", "Karat", "Pure gold"], [["24K995", "24K", "99.5%"], ["23K958", "23K", "95.8%"], ["22K916", "22K", "91.6%"], ["20K833", "20K", "83.3%"], ["18K750", "18K", "75%"], ["14K585", "14K", "58.5%"]], "BIS gold purity grades")}
+<p>You can check any HUID with the "verify HUID" feature in the BIS CARE app, which shows the jeweller's registration, the purity, the type of article and the hallmarking centre. If a hallmarked piece is later found to be below the marked purity, the BIS Rules entitle the buyer to twice the value of the shortfall plus testing charges. Our guide to <a href="/guides/check-bis-hallmark-huid/">checking a BIS hallmark and HUID</a> walks through the app.</p>
+
+<h2>GST on gold</h2>
+<p>GST on gold and gold jewellery is 3%. The Central Board of Indirect Taxes and Customs explains that for jewellery, the 3% applies to the full transaction value, whether or not the making charge is shown separately. So on a piece with gold worth Rs 1,00,000 and a making charge of Rs 10,000, GST is Rs 3,300.</p>
+
+<h2>Import duty: the 2026 change</h2>
+<p>India's gold price includes import duty, which is why it differs from the international spot price converted to rupees. In mid May 2026 the government raised the duty on gold from 6% to 15%: basic customs duty from 5% to 10%, and the agriculture infrastructure and development cess from 1% to 5%.</p>
+{tbl(["", "Basic customs duty", "AIDC", "Duty total", "With 3% IGST"], [["Before May 2026", "5%", "1%", "6%", "about 9.2%"], ["From May 2026", "10%", "5%", "15%", "about 18.4%"]], "India gold import duty, 2026")}
+<p>Duty rates change with budgets and notifications. Confirm the current rate with the Central Board of Indirect Taxes and Customs before relying on it. Our <a href="/tools/dubai-vs-home-gold-price/">Dubai vs home price tool</a> shows how duty affects the gap between markets.</p>
+
+<h2>Bringing gold jewellery from abroad</h2>
+<p>Under the Customs Baggage Rules, 2026, eligible passengers who have lived abroad for more than a year may bring gold jewellery duty free up to 40 g for women and 20 g for men. The 2026 rules removed the earlier value caps, so only the weight limit now applies. Read the official rules before travel and declare anything above the allowance.</p>
+
+<h2>Making charges and how to compare them</h2>
+<p>Jewellers quote making charges per gram, as a percentage of gold value or per piece. Convert each to a total for the piece and then to a percentage of the gold value to compare shops. Ask whether there is a wastage charge as well. Our guides to <a href="/guides/gold-making-charges-explained/">making charges</a> and <a href="/guides/how-jewellery-prices-are-calculated/">how jewellery prices are calculated</a> show worked bills, and the <a href="/tools/jewellery-price-calculator/">jewellery price calculator</a> builds a full price.</p>
+
+<h2>Coins, bars and paper gold</h2>
+<ul>
+<li><strong>Coins and bars.</strong> Sold by jewellers, some banks and refiners, usually in 24K 995 or 999 fineness. Compare the price per gram with the 24K rate.</li>
+<li><strong>Gold ETFs.</strong> Exchange traded funds regulated by SEBI that hold physical gold. You need a demat and trading account. See <a href="/guides/gold-etfs-explained/">gold ETFs explained</a>.</li>
+<li><strong>Digital gold.</strong> Sold by apps and platforms. Check who holds the gold, who audits it and which regulator, if any, oversees the product before you use one.</li>
+</ul>
+
+<h2>Paying for gold</h2>
+<p>Under section 269ST of the Income-tax Act, 1961, a person cannot receive Rs 2 lakh or more in cash from one person in a day, for one transaction or for one event, and the penalty equals the amount received. Expect jewellers to ask for a non cash payment for large purchases, and keep the payment record with the bill. Tax laws in India are being restructured, so check the current provision with the Income Tax Department.</p>
+<p>For live rates, see the <a href="/gold-price/inr/">gold price in India</a> page.</p>''',
+      faqs=[("Is hallmarking compulsory for gold jewellery in India?", "Yes, in notified districts. Since 1 April 2023, hallmarked gold jewellery must carry a six character HUID along with the BIS logo and purity grade."),
+            ("How do I check if a hallmark is genuine?", "Enter the HUID in the verify HUID feature of the BIS CARE app. It shows the jeweller, purity, type of article and hallmarking centre."),
+            ("Is GST charged on making charges for gold jewellery?", "Yes. GST of 3% applies to the full transaction value of the jewellery, including the making charge."),
+            ("What is the import duty on gold in India?", "From May 2026, duty on gold rose from 6% to 15% (10% basic customs duty and 5% AIDC). With 3% IGST the effective rate is about 18.4%. Confirm the current rate before relying on it."),
+            ("How much gold jewellery can I bring into India?", "Under the Customs Baggage Rules, 2026, eligible passengers who have lived abroad for over a year may bring 40 g (women) or 20 g (men) duty free. Check the official rules before travel.")],
+      tools=[("/gold-price/inr/", "Gold price in India"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator"), ("/tools/dubai-vs-home-gold-price/", "Dubai vs Home")],
+      keyfigs=[("GST on gold", "3%"), ("Import duty from May 2026", "15%"), ("HUID", "6 characters")],
+      howto=_in_steps, date="2026-12-07", cat="howto")

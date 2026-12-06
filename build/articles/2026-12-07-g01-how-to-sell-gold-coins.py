@@ -1,0 +1,61 @@
+_sc_coins = [("Britannia, 1 oz", 31.104), ("Maple Leaf, 1 oz", 31.104), ("Krugerrand, 1 oz", 31.104), ("American Eagle, 1 oz", 31.104),
+             ("Sovereign", 7.322), ("Half sovereign", 3.661), ("1/10 oz bullion coin", 3.110)]
+_sc_rows = [[n, f"{w:.3f} g", money(melt(w, 24)), money(melt(w, 24) * 0.98), money(melt(w, 24) * 0.95)] for n, w in _sc_coins]
+
+_sc_steps = [
+    ("Identify each coin", "Write down the name, year, weight and condition of every coin, and whether it is a bullion coin, a proof coin or an older collectable coin."),
+    ("Work out the gold value", "Multiply the pure gold content by today's price per gram of 24K gold. This is the number every offer is measured against."),
+    ("Ask several buyers for a written quote", "Ask bullion dealers, the issuing mint if it buys back, and coin dealers for collectable pieces. Ask for the price per coin and any fees."),
+    ("Compare offers as a share of gold value", "Divide each offer by the gold value. A higher percentage is a better offer for bullion coins."),
+    ("Check how and when you are paid", "Prefer bank transfer, confirm when payment is sent, and read the terms for posted coins before you ship."),
+    ("Keep the paperwork", "Keep the buyer's invoice with your original purchase invoice. You may need both for tax."),
+]
+
+guide("how-to-sell-gold-coins", "How to sell gold coins: where to sell and what you get", "Selling gold coins",
+      "Where to sell gold coins and how to judge an offer: work out the gold value, compare buyers, understand proof coins, and keep the records tax rules need.",
+      "sell", 8, EX + f'''
+<p><strong>To sell gold coins, work out the value of the gold they contain, then ask at least three buyers, such as bullion dealers, coin dealers and the issuing mint where it buys back, for a written price per coin.</strong> For bullion coins, the best offer is the one closest to the gold value. Collectable and proof coins are different: ask a specialist coin dealer first, because a bullion buyer may pay only for the gold.</p>
+
+<h2>Step by step</h2>
+<ol>{"".join(f"<li><strong>{a}.</strong> {b}</li>" for a, b in _sc_steps)}</ol>
+
+<h2>How much gold is in your coins?</h2>
+<p>A 1 ounce bullion coin contains one troy ounce (31.104 g) of pure gold, whether it is 24K like the Britannia or 22K like the Krugerrand. The 22K coins simply weigh more. The table shows the gold value of common coins at the example price, and what offers at 98% and 95% of that value would be. These percentages are examples to show the arithmetic, not typical prices.</p>
+{tbl(["Coin", "Pure gold", "Gold value (example)", "Offer at 98% (example)", "Offer at 95% (example)"], _sc_rows, "Gold content of common coins and example offers")}
+<p>For today's value, enter the pure gold weight in the <a href="/tools/gold-value-calculator/">gold value calculator</a>, or read the price per gram on the <a href="/gold-price/24k/">24K gold price</a> page. Our <a href="/guides/how-to-buy-gold-coins/">bullion coins guide</a> lists the weight and fineness of each major coin.</p>
+
+<h2>Where can you sell gold coins?</h2>
+<ul>
+<li><strong>Bullion dealers.</strong> Most publish a buy back price for each popular coin. Widely known coins are easy for them to resell, so they usually pay close to the gold value.</li>
+<li><strong>The issuing mint.</strong> Some national mints buy back their own coins. Ask about fees, minimum amounts and how long payment takes.</li>
+<li><strong>Coin dealers and auction houses.</strong> These are the right place for rare dates, older coins in fine condition and proof sets, where the value can be above the gold content. Auction houses charge a commission, so ask for the rate in writing.</li>
+<li><strong>Jewellers and pawnbrokers.</strong> They buy coins, but some price them as scrap gold, so compare their offer against the gold value before you accept.</li>
+</ul>
+
+<h2>Bullion coins, proof coins and collectable coins</h2>
+<p>Bullion coins are made in large numbers and trade close to their gold value. Proof coins and limited editions sell new at well above their gold value. The US Federal Trade Commission explains that the premium is the amount by which a coin's price exceeds its gold content, and that a seller can recover only part of that premium at resale. In practice, many buyers will pay little more than gold value for a modern proof coin, so do not assume you will get back what you paid.</p>
+<p>Keep proof coins in their original capsules, boxes and certificates. A missing certificate or a damaged box can lower the price a specialist dealer offers.</p>
+
+<h2>What lowers the price you are offered?</h2>
+<ul>
+<li>Scratches, dents, cleaning marks or jewellery mounts. Do not clean coins before selling: see our guide on <a href="/guides/how-to-tell-if-gold-is-real/">checking whether gold is real</a> for the tests buyers use instead.</li>
+<li>Coins the buyer does not recognise, which may need testing before they pay.</li>
+<li>Selling very small quantities, where fixed fees take a larger share.</li>
+<li>Fractional coins, which often have a wider gap between the buy and sell price per gram.</li>
+</ul>
+
+<h2>Identity checks and reporting</h2>
+<p>Expect to show identification. Many countries require dealers in precious metals to check identity under anti money laundering rules, especially for large or cash transactions. In the United States, businesses must report cash payments of more than $10,000 on IRS Form 8300, and dealers have long reported sales of certain coins, such as the 1 oz Krugerrand, Maple Leaf and Mexican Onza in lots of 25 or more, on Form 1099-B. Dealers interpret these rules in slightly different ways, so ask your buyer what they report.</p>
+
+<h2>Tax on selling gold coins</h2>
+<p>Tax depends on where you live. In the United Kingdom, the Royal Mint and HMRC treat Britannias and sovereigns as legal tender British currency, so UK residents pay no capital gains tax on profits from them. Gains on most other gold coins and bars can be taxable in the UK and in many other countries. Keep your purchase invoice, the sale invoice and a note of dates, because they set your gain or loss. Confirm the current rules with your tax authority or a tax adviser.</p>
+
+<h2>Selling coins by post</h2>
+<p>Many dealers buy by post. Before you ship, get the price locked in writing, check that the dealer's insured shipping covers the full value, photograph each coin and keep proof of posting. Ask what happens if the coins arrive and the dealer disputes the condition. For the wider checks that apply to any sale, read <a href="/guides/how-to-sell-gold-safely/">how to sell gold safely</a>, and see <a href="/guides/gold-premium-over-spot/">gold premium over spot</a> for how the gap between buy and sell prices works.</p>''',
+      faqs=[("Where is the best place to sell gold coins?", "For bullion coins, bullion dealers and mints that buy back usually pay closest to the gold value. For rare or proof coins, ask a specialist coin dealer or auction house. Compare at least three written quotes."),
+            ("Do dealers pay spot price for gold coins?", "Dealers usually pay slightly below the spot value of the gold in a coin, because they need a margin to resell it. Compare each offer as a percentage of the gold value."),
+            ("Are proof gold coins worth more when selling?", "Sometimes, but often not. Proof coins sell new at a large premium, and many buyers pay little more than the gold value for modern proofs. Rare older proofs can be different."),
+            ("Do I pay tax when I sell gold coins?", "It depends on your country. UK residents pay no capital gains tax on Britannias and sovereigns. Gains on other coins may be taxable. Check with your tax authority.")],
+      tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/gold-price/24k/", "24K gold price today"), ("/tools/gold-unit-converter/", "Unit Converter")],
+      keyfigs=[("1 oz coin gold", "31.104 g"), ("Sovereign gold", "7.322 g"), ("US cash report", "Over $10,000")],
+      howto=_sc_steps, date="2026-12-07", cat="howto")

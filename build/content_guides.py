@@ -329,7 +329,8 @@ guide("how-to-sell-gold-safely", "How to sell gold safely and get a fair price",
 <h2>Personal safety</h2>
 <p>Carry gold discreetly, sell in business hours at the buyer's premises, and avoid showing valuables in public. Many buyers must check identification by law; this protects you too. Bank transfer leaves a clear record.</p>
 <h2>Tax</h2>
-<p>In some countries a profit on gold is subject to capital gains tax, especially for bullion and coins. If you are selling a large amount, check the rules where you live or ask a tax adviser.</p>''',
+<p>In some countries a profit on gold is subject to capital gains tax, especially for bullion and coins. If you are selling a large amount, check the rules where you live or ask a tax adviser.</p>
+<p>For detail on particular items, read <a href="/guides/how-to-sell-gold-coins/">how to sell gold coins</a>, <a href="/guides/how-to-sell-gold-bars/">how to sell a gold bar</a> and <a href="/guides/how-to-get-the-best-price-selling-gold-jewellery/">the best place to sell gold jewellery</a>. To work out melt value yourself, see <a href="/guides/how-to-calculate-gold-value-at-home/">how to calculate gold value at home</a>.</p>''',
       faqs=[("Where can I sell gold for the best price?", "Buyers who refine in bulk, such as bullion dealers and refiners, often pay a higher share of melt value than jewellery shops or pawnbrokers, but offers vary. Compare at least three quotes as a percentage of melt."),
             ("Should I sell gold by weight or by item?", "Scrap gold is always sold by weight and karat. Designer or antique pieces may be worth more as items, so get a resale quote before selling them as scrap."),
             ("Is it safe to sell gold by mail?", "It can be, with an established buyer that offers insured shipping, a clear written offer and free return if you decline. Photograph and weigh everything before you send it.")],

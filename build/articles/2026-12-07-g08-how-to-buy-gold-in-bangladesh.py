@@ -1,0 +1,54 @@
+_bd_vori = 11.664
+_bd_bajus = [("22K", 221441), ("21K", 211468), ("18K", 181608), ("Traditional", 148366)]
+_bd_rows = [[k, f"Tk {p:,}", f"Tk {p / _bd_vori:,.0f}", f"Tk {p / 16:,.0f}"] for k, p in _bd_bajus]
+_bd_w = [("1 ana", _bd_vori / 16), ("4 ana (quarter vori)", _bd_vori / 4), ("8 ana (half vori)", _bd_vori / 2), ("1 vori", _bd_vori), ("2 vori", _bd_vori * 2), ("5 vori", _bd_vori * 5)]
+_bd_wrows = [[n, f"{w:.3f} g", money(melt(w, 22, "BDT"), "BDT", 0)] for n, w in _bd_w]
+
+_bd_steps = [
+    ("Check the BAJUS rate for the day", "BAJUS announces prices per vori for 22K, 21K, 18K and traditional gold, and changes them often. Check the latest announcement before you shop."),
+    ("Decide the karat", "22K is the most common for jewellery; 21K and 18K cost less per vori because they contain less gold; traditional gold is priced lowest."),
+    ("Ask for the weight in vori, ana and grams", "Ask the shop to weigh the piece in front of you and write the weight in grams as well as vori and ana."),
+    ("Agree the making charge", "Making charges vary by design and are added on top of the gold price. Get the amount in writing before the piece is made or packed."),
+    ("Confirm the price includes VAT", "Since June 2026 BAJUS prices for gold include VAT, and jewellers may not add VAT on gold separately."),
+    ("Get a full receipt", "It should show the karat, the weight, the gold rate used, the making charge and the total. Keep it for resale or exchange."),
+]
+
+guide("how-to-buy-gold-in-bangladesh", "How to buy gold in Bangladesh: BAJUS rates, vori and VAT", "Buying gold in Bangladesh",
+      "How to buy gold in Bangladesh: reading BAJUS rates per vori, the fixed VAT on gold from June 2026, making charges, weights and the receipt to ask for.",
+      "tola", 8, live("BDT", "Bangladesh") + EX + f'''
+<p><strong>To buy gold in Bangladesh, check the latest Bangladesh Jewellers Association (BAJUS) rate for your karat, ask the shop to weigh the piece in vori and grams, agree the making charge in writing, and get a receipt that shows the karat, weight, rate and total.</strong> Since June 2026, BAJUS rates for gold include VAT, which is now a fixed Tk 2,500 per vori instead of a percentage. Making charges still come on top.</p>
+
+<h2>Step by step</h2>
+<ol>{"".join(f"<li><strong>{a}.</strong> {b}</li>" for a, b in _bd_steps)}</ol>
+
+<h2>How BAJUS sets gold prices</h2>
+<p>BAJUS publishes the selling price of gold per vori (also written bhori) for four grades: 22K, 21K, 18K and traditional gold. Jewellers across the country use these rates. Prices move often: by 21 July 2026, The Business Standard reported that BAJUS had revised gold prices 92 times that year. The table shows the rates BAJUS announced on 21 July 2026, including VAT, with the price per gram and per ana worked out from them. They are a dated record, not today's price.</p>
+{tbl(["Grade", "Per vori, 21 July 2026", "Per gram (calculated)", "Per ana (calculated)"], _bd_rows, "BAJUS gold prices announced on 21 July 2026, VAT included")}
+<p>For the current figure in taka, see the <a href="/gold-price/bdt/">gold price in Bangladesh</a> page.</p>
+
+<h2>VAT on gold: the June 2026 change</h2>
+<p>Until June 2026, buyers paid 5% VAT on top of the BAJUS price. The revised Finance Bill passed in June 2026 replaced this with a fixed VAT of Tk 2,500 per vori on gold. From 18 June 2026, BAJUS began announcing gold prices with VAT already included, and jewellers may not collect VAT separately on gold. Silver kept a percentage VAT. Tax rules can change with each budget, so confirm the current treatment with the National Board of Revenue.</p>
+
+<h2>Vori, ana and grams</h2>
+<p>One vori is 11.664 g and is divided into 16 ana. The table converts common weights and shows the value of 22K gold at our example price. It shows the method only; Bangladeshi retail prices follow the BAJUS rate, not this example.</p>
+{tbl(["Weight", "Grams", "22K gold value (example)"], _bd_wrows, "Vori and ana in grams with example 22K values")}
+<p>The <a href="/tools/gold-unit-converter/">unit converter</a> converts vori, tola, grams and ounces. To keep a record of what you own by weight and karat, use <a href="/my-gold/">My Gold Vault</a>.</p>
+
+<h2>Making charges</h2>
+<p>BAJUS announcements state that making charges apply depending on design, so they differ from shop to shop and piece to piece. Ask for the making charge as a total amount, and compare it across shops as a share of the gold price. Our guide to <a href="/guides/gold-making-charges-explained/">making charges explained</a> shows how to compare quotes, and the <a href="/tools/jewellery-price-calculator/">jewellery price calculator</a> builds a full price from weight, rate and making charge.</p>
+
+<h2>Traditional gold</h2>
+<p>Traditional (sanaton) gold is the lowest priced grade in the BAJUS list, below 18K, which reflects a lower gold content. Ask the shop what purity it assigns to a traditional piece and write it on the receipt, because it affects what you will be offered when you sell or exchange.</p>
+
+<h2>Checking purity</h2>
+<p>Ask whether the shop can test the piece with an electronic or XRF tester and show you the reading. A stamp on the piece is useful, but a written karat on the receipt gives you something to rely on later. Our guide on <a href="/guides/how-to-tell-if-gold-is-real/">how to tell if gold is real</a> explains what each test can and cannot show.</p>
+
+<h2>Selling or exchanging later</h2>
+<p>Shops usually deduct an amount when they buy back or exchange gold, and the deduction can differ between cash and exchange. Keep your receipt and ask for both figures. Our guide to <a href="/guides/how-to-get-the-best-price-selling-gold-jewellery/">getting the best price for gold jewellery</a> shows how to compare offers against melt value.</p>''',
+      faqs=[("Who sets the gold price in Bangladesh?", "The Bangladesh Jewellers Association (BAJUS) announces gold prices per vori for 22K, 21K, 18K and traditional gold, and revises them often."),
+            ("Is VAT included in the BAJUS gold price?", "Yes. Since 18 June 2026, BAJUS prices for gold include VAT, which is a fixed Tk 2,500 per vori. Jewellers may not add VAT on gold separately. Making charges are extra."),
+            ("How many grams is 1 vori of gold?", "One vori (bhori) is 11.664 g, and it is divided into 16 ana."),
+            ("What is traditional gold in Bangladesh?", "Traditional gold is a lower purity grade that BAJUS prices below 18K. Ask the shop what purity it assigns and write it on your receipt.")],
+      tools=[("/gold-price/bdt/", "Gold price in Bangladesh"), ("/my-gold/", "My Gold Vault"), ("/tools/gold-unit-converter/", "Unit Converter")],
+      keyfigs=[("1 vori", "11.664 g"), ("VAT on gold", "Tk 2,500 per vori"), ("1 ana", "0.729 g")],
+      howto=_bd_steps, date="2026-12-07", cat="howto")
