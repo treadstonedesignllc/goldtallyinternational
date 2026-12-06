@@ -13,8 +13,9 @@ Be the place people worldwide go to know what their gold is worth (My Gold Vault
 | Article writer | 03:17 daily | 5 articles, city pages first | AGENT_BRIEF.md, CONTENT_PLAN.md |
 | Local rates desk | 09:23 and 19:23 daily | Update shop rates in src/static/data/local-rates.json from official announcements | this file |
 | Site reliability | 07:37 daily | Check the live site, feeds, deploys and the latest commits; fix what is broken | this file |
+| Growth review, cloud backup | Sunday 17:19 | Web search visibility check when the live review did not run; complements it |
 | SEO maintainer | Friday 04:41 | Expand thin guides, re-check old facts, check feeds | AGENT_BRIEF.md |
-| Growth review | Sunday 11:19 (needs the owner's computer) | Read Google Search Console, steer the content plans to what earns impressions | this file |
+| Growth review, live | Sunday 10:47 reminder to the owner; run in the main chat with the owner's Chrome | Read Google Search Console, steer the content plans to what earns impressions | this file |
 | CEO weekly report | Monday 09:07 | Report to the owner: output, health, growth, decisions | this file |
 
 ## Goals and KPIs
@@ -43,7 +44,7 @@ Be the place people worldwide go to know what their gold is worth (My Gold Vault
 4. Check that market-brief.json "updated" is less than 9 hours old and local-rates.json "updated" is less than 4 days old; report if not.
 5. Fix only clear breakages with minimal changes, push, and report in three lines.
 
-## Growth review procedure (runs on the owner's computer in Chrome)
+## Growth review procedure (Sunday, live with the owner's Chrome; the cloud backup uses web search instead)
 1. Open https://search.google.com/search-console/performance/search-analytics?resource_id=https%3A%2F%2Fwww.goldtallyinternational.com%2F&num_of_days=28 and read the top queries and pages (impressions, clicks, position).
 2. Open the Pages report and note indexed versus not indexed counts and the main reasons.
 3. In the repository, move topics up CONTENT_PLAN.md and GUIDES_PLAN.md that match queries with impressions but no page, add new topics for rising queries, and add a short "Growth notes" entry with the date and figures to the CEO log.
