@@ -11,10 +11,10 @@ Be the place people worldwide go to know what their gold is worth (My Gold Vault
 | Market brief desk | 00:13, 06:13, 12:13, 18:13 daily | Update the market brief and archive it (daily report pages) | SIGNAL_BRIEF.md |
 | Guide writer | 01:47 daily | 10 how-to guides | AGENT_BRIEF.md, GUIDES_PLAN.md |
 | Article writer | 03:17 daily | 5 articles, city pages first | AGENT_BRIEF.md, CONTENT_PLAN.md |
-| Local rates desk | 09:23 and 19:23 daily | Update shop rates in src/static/data/local-rates.json from official announcements | this file |
+| Local rates desk (awaiting owner approval) | 09:23 and 19:23 daily | Update shop rates in src/static/data/local-rates.json from official announcements | this file |
 | Site reliability | 07:37 daily | Check the live site, feeds, deploys and the latest commits; fix what is broken | this file |
 | SEO maintainer | Friday 04:41 | Expand thin guides, re-check old facts, check feeds | AGENT_BRIEF.md |
-| Growth review | Sunday 11:19 (needs the owner's computer) | Read Google Search Console, steer the content plans to what earns impressions | this file |
+| Growth review (awaiting owner approval) | Sunday 11:19 (needs the owner's computer) | Read Google Search Console, steer the content plans to what earns impressions | this file |
 | CEO weekly report | Monday 09:07 | Report to the owner: output, health, growth, decisions | this file |
 
 ## Goals and KPIs
