@@ -1,6 +1,33 @@
 """Live price hub and per-currency price pages."""
 from registry import page, DOMAIN, BRAND, tool_grid, placeholder_rows
 import art, ui
+import os, re
+
+
+def _city_pages():
+    """City rate pages by currency, read from the published articles (live("CUR", "City") calls)."""
+    d = os.path.join(os.path.dirname(__file__), "articles")
+    out = {}
+    for f in sorted(os.listdir(d)):
+        if not f.endswith(".py"):
+            continue
+        t = open(os.path.join(d, f), encoding="utf-8").read()
+        m = re.search(r'guide\(\s*"((?:gold-rate|gold-price)-in-[a-z0-9-]+)"', t)
+        c = re.search(r'live\("([A-Z]{3})",\s*"([^"]+)"\)', t)
+        if m and c:
+            out.setdefault(c.group(1), []).append((m.group(1), c.group(2)))
+    return out
+
+
+CITY_PAGES = _city_pages()
+
+
+def city_block(code=None):
+    items = [(s, c) for k, v in sorted(CITY_PAGES.items()) if code in (None, k) for s, c in v]
+    if not items:
+        return ""
+    chips = "".join(f'<a class="chip" href="/guides/{s}/">Gold rate in {c}</a>' for s, c in items)
+    return f'<div class="sec-head"><div><h2>Gold rate by city</h2><p>Local shop rates, markets, units and taxes, with sources.</p></div></div><div class="chipgrid">{chips}</div><div class="mt2"></div>'
 
 CUR_PAGES = [
     ("usd", "USD", "US dollars", "Gold price today in US dollars (USD)", "Gold price today in USD",
@@ -264,7 +291,7 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
 <section class="band band-cream2"><div class="wrap two"><div class="prose"><h2>Buying and selling gold in {plural}</h2>{"".join(f"<p>{p}</p>" for p in paras)}
 <p>To price a piece of jewellery, use the <a href="/tools/jewellery-price-calculator/">jewellery price calculator</a>. To value gold you want to sell, use the <a href="/tools/gold-value-calculator/">gold value calculator</a>.</p></div>
 <div><h2 style="margin-bottom:12px">Questions</h2>{fq}</div></div></section>
-<section class="band"><div class="wrap"><div class="sec-head"><div><h2>Gold price in other currencies</h2><p>Or see <a href="/gold-price/">all 36 currencies</a> on one page.</p></div></div>
+<section class="band"><div class="wrap">{city_block(code)}<div class="sec-head"><div><h2>Gold price in other currencies</h2><p>Or see <a href="/gold-price/">all 36 currencies</a> on one page.</p></div></div>
 <div class="chipgrid">{others}</div>
 <div class="sec-head mt2"><div><h2>Gold tools</h2></div></div>{tool_grid(lambda x: x, exclude="/gold-price/")}</div></section>'''
     schema = [{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
@@ -282,6 +309,7 @@ page("/gold-price/", "Live gold price today in 36 currencies", "Live gold price 
 <section class="band band-cream2"><div class="wrap"><div class="sec-head"><div><h2>Gold price in every currency</h2><p>Spot-based prices before tax, duty and making charges. Select a currency name for its own page.</p></div><div class="stamp" data-stamp></div></div>
 <div class="tbl-wrap"><table class="tbl"><caption class="sr">Gold price in 36 currencies</caption><thead><tr><th scope="col">Currency</th><th scope="col">24K per gram</th><th scope="col">22K per gram</th><th scope="col">24K per tola</th><th scope="col">Per troy ounce</th></tr></thead>
 <tbody data-cur-table data-pages="{slugs}" data-base="{{CURBASE}}" data-suffix="{{CURSUFFIX}}">{placeholder_rows(4, "/gold-price/")}</tbody></table></div></div></section>
+<section class="band"><div class="wrap">{city_block()}</div></section>
 <section class="band"><div class="wrap two"><div class="prose"><h2>How these prices are worked out</h2>
 <p>The spot price of gold is quoted in US dollars per troy ounce. Gold Tally International converts it to each currency at the current exchange rate, divides by 31.1034768 for the price per gram, and multiplies by purity for each karat.</p>
 <p><strong>Price per gram (karat) = spot per ounce × exchange rate ÷ 31.1034768 × purity.</strong></p>
