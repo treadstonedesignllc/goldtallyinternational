@@ -11,11 +11,11 @@ Each city page must be genuinely local: the body that sets or publishes local ra
 - [x] gold-rate-in-karachi-today | "gold rate in Karachi today" | sarafa association rates per tola, markets, testing | tools: PKR page
 - [x] gold-rate-in-lahore-today | "gold rate in Lahore today" | rates per tola, markets, buying tips | tools: PKR page
 - [x] gold-rate-in-mumbai-today | "gold rate in Mumbai today" | IBJA rates, Zaveri Bazaar, GST, HUID | tools: INR page
-- [ ] gold-rate-in-delhi-today | "gold rate in Delhi today" | how Delhi rates differ, markets, GST | tools: INR page
-- [ ] gold-rate-in-chennai-today | "gold rate in Chennai today" | 22K per 8 g sovereign, T. Nagar, GST | tools: INR page
-- [ ] gold-rate-in-kerala-today | "gold rate in Kerala today" | per pavan (8 g), AKGSMA rates, GST | tools: INR page
-- [ ] gold-rate-in-hyderabad-today | "gold rate in Hyderabad today" | rates, markets, GST | tools: INR page
-- [ ] gold-rate-in-kolkata-today | "gold rate in Kolkata today" | rates, Bowbazar, GST | tools: INR page
+- [x] gold-rate-in-delhi-today | "gold rate in Delhi today" | how Delhi rates differ, markets, GST | tools: INR page
+- [x] gold-rate-in-chennai-today | "gold rate in Chennai today" | 22K per 8 g sovereign, T. Nagar, GST | tools: INR page
+- [x] gold-rate-in-kerala-today | "gold rate in Kerala today" | per pavan (8 g), AKGSMA rates, GST | tools: INR page
+- [x] gold-rate-in-hyderabad-today | "gold rate in Hyderabad today" | rates, markets, GST | tools: INR page
+- [x] gold-rate-in-kolkata-today | "gold rate in Kolkata today" | rates, Bowbazar, GST | tools: INR page
 - [ ] gold-rate-in-abu-dhabi-today | "gold rate in Abu Dhabi today" | rates, souks, VAT and refunds | tools: AED page
 - [ ] gold-rate-in-sharjah-today | "gold rate in Sharjah today" | rates, Central Souk, VAT | tools: AED page
 - [ ] gold-rate-in-riyadh-today | "gold price in Riyadh today" | 21K per gram, VAT, markets | tools: SAR page

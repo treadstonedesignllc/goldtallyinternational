@@ -38,7 +38,8 @@ guide("gold-rate-in-mumbai-today", "Gold rate in Mumbai today: IBJA rates, GST a
 <li><strong>The bill.</strong> It should show each item with its net weight, karat, HUID, rate, making charge, hallmarking charge and GST.</li>
 <li><strong>Buy back.</strong> Ask what the shop deducts when it buys back or exchanges its own jewellery, and whether the deduction differs for cash.</li>
 </ul>
-<p>Our guide on <a href="/guides/how-to-buy-gold-in-india/">how to buy gold in India</a> covers these checks in more detail. Tax rules and duty rates change with budgets, so confirm current rates with CBIC and the Income Tax Department.</p>''',
+<p>Our guide on <a href="/guides/how-to-buy-gold-in-india/">how to buy gold in India</a> covers these checks in more detail. Tax rules and duty rates change with budgets, so confirm current rates with CBIC and the Income Tax Department.</p>
+<p>Other Indian city pages: <a href="/guides/gold-rate-in-delhi-today/">Delhi</a>, <a href="/guides/gold-rate-in-chennai-today/">Chennai</a>, <a href="/guides/gold-rate-in-kerala-today/">Kerala</a>, <a href="/guides/gold-rate-in-hyderabad-today/">Hyderabad</a> and <a href="/guides/gold-rate-in-kolkata-today/">Kolkata</a>.</p>''',
       faqs=[("Who decides the gold rate in Mumbai?", "Most quotes start from the India Bullion and Jewellers Association (IBJA), based in Zaveri Bazaar, which publishes AM and PM benchmark rates for 999, 995, 916, 750 and 585 gold. Jewellers add their margin, making charges and GST."),
             ("What was the 22K gold rate in Mumbai on 4 December 2026?", "IBJA's 916 (22K) rate was ₹11,697 per gram, or ₹1,16,970 per 10 g, before making charges and GST."),
             ("Is GST charged on making charges in Mumbai?", "Yes. GST of 3% applies to the full value of gold jewellery, including the making charge."),
