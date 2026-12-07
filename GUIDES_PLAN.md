@@ -24,16 +24,16 @@ Before writing, check that no existing guide or article (build/content_guides.py
 - [x] how-to-buy-gold-in-bangladesh | "how to buy gold in Bangladesh" | BAJUS rates, vori, VAT, receipts | tools: BDT page, My Gold Vault
 - [x] how-to-buy-gold-in-pakistan | "how to buy gold in Pakistan" | tola rates, sarafa, testing, receipts | tools: PKR page
 - [x] how-to-buy-gold-in-the-uk | "how to buy gold UK" | VAT exempt investment gold, CGT free coins, dealers | tools: GBP page
-- [ ] how-to-buy-gold-in-the-usa | "how to buy gold in the US" | dealers, Eagles, sales tax by state, IRS collectibles rule | tools: USD page
-- [ ] how-to-buy-gold-in-saudi-arabia | "how to buy gold in Saudi Arabia" | 21K, VAT, invoices, investment gold | tools: SAR page
-- [ ] how-to-buy-gold-in-singapore | "how to buy gold in Singapore" | IPM GST exemption, dealers | tools: SGD page
-- [ ] how-to-buy-gold-in-malaysia | "how to buy gold Malaysia" | 916 and 999, upah, bank gold accounts | tools: MYR page
-- [ ] how-to-buy-gold-in-turkey | "how to buy gold in Turkey" | gram altın, çeyrek, bank gold accounts | tools: TRY page
-- [ ] how-to-buy-gold-in-nigeria | "how to buy gold in Nigeria" | sellers, testing, scams | tools: NGN page
-- [ ] how-to-buy-gold-in-canada | "how to buy gold in Canada" | Maple Leaf, GST exempt investment gold | tools: CAD page
-- [ ] how-to-buy-gold-in-australia | "how to buy gold in Australia" | Perth Mint, GST rules for precious metal | tools: AUD page
-- [ ] how-to-buy-gold-in-germany | "Gold kaufen Deutschland" (English guide) | VAT free, tax free after one year rule with source | tools: EUR page
-- [ ] how-to-invest-in-gold-with-little-money | "invest in gold with small amount" | small bars, funds, regulated apps, costs | tools: Savings Planner
+- [x] how-to-buy-gold-in-the-usa | "how to buy gold in the US" | dealers, Eagles, sales tax by state, IRS collectibles rule | tools: USD page
+- [x] how-to-buy-gold-in-saudi-arabia | "how to buy gold in Saudi Arabia" | 21K, VAT, invoices, investment gold | tools: SAR page
+- [x] how-to-buy-gold-in-singapore | "how to buy gold in Singapore" | IPM GST exemption, dealers | tools: SGD page
+- [x] how-to-buy-gold-in-malaysia | "how to buy gold Malaysia" | 916 and 999, upah, bank gold accounts | tools: MYR page
+- [x] how-to-buy-gold-in-turkey | "how to buy gold in Turkey" | gram altın, çeyrek, bank gold accounts | tools: TRY page
+- [x] how-to-buy-gold-in-nigeria | "how to buy gold in Nigeria" | sellers, testing, scams | tools: NGN page
+- [x] how-to-buy-gold-in-canada | "how to buy gold in Canada" | Maple Leaf, GST exempt investment gold | tools: CAD page
+- [x] how-to-buy-gold-in-australia | "how to buy gold in Australia" | Perth Mint, GST rules for precious metal | tools: AUD page
+- [x] how-to-buy-gold-in-germany | "Gold kaufen Deutschland" (English guide) | VAT free, tax free after one year rule with source | tools: EUR page
+- [x] how-to-invest-in-gold-with-little-money | "invest in gold with small amount" | small bars, funds, regulated apps, costs | tools: Savings Planner
 - [ ] how-to-diversify-with-gold | "how much gold in a portfolio" | what studies and institutions say, no personal advice | tools: Gold price
 - [ ] how-to-track-the-gold-price | "how to track gold price" | spot, alerts, charts, local rates | tools: Alerts, Gold price
 - [ ] how-to-set-a-gold-price-alert | "gold price alert" | how alerts work, using ours | tools: Alerts

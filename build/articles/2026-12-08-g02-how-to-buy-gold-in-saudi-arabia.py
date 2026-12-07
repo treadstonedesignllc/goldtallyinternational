@@ -1,0 +1,72 @@
+_sa_steps = [
+    ("Decide what you want to hold", "Choose between 21K or 22K jewellery, investment bars and coins of 99% purity or more, or a gold fund listed on the Saudi Exchange."),
+    ("Check the VAT position", "Jewellery carries VAT at 15%. Investment metal of at least 99% purity that is tradable on the international bullion market can be zero rated under ZATCA's guideline."),
+    ("Look up the day's rate", "Check the price per gram for the karat you want before you visit a shop, so you can compare quotes on the gold value."),
+    ("Check the mark and the karat", "Gold offered for sale must carry the Kingdom's official mark or a registered mark showing its purity standard."),
+    ("Get the making charge separately", "Ask for the gold weight, the rate per gram and the making charge as separate figures, then compare shops."),
+    ("Ask for a full tax invoice", "VAT registered sellers must issue invoices through a compliant electronic system. Check that it shows weight, karat, price and VAT."),
+    ("Keep the invoice", "You will need it for any purity complaint, for resale and to show what you paid."),
+]
+
+guide("how-to-buy-gold-in-saudi-arabia", "How to buy gold in Saudi Arabia: VAT, 21K and marks", "Buying gold in Saudi Arabia",
+      "How to buy gold in Saudi Arabia: 15% VAT on jewellery, the zero rate for 99% investment gold, 21K pricing, official marks and the invoice you should get.",
+      "karat", 9, live("SAR", "Saudi Arabia") + EX + f'''
+<p><strong>In Saudi Arabia, gold jewellery, most of it 21K, is sold by weight at the day's rate plus a making charge, and VAT at 15% is added. Investment bars and coins of at least 99% purity that are tradable on the international bullion market can be zero rated under ZATCA's rules.</strong> Buy pieces that carry an official purity mark, get the making charge as a separate figure, and keep the electronic tax invoice.</p>
+
+<h2>Step by step</h2>
+<ol>{"".join(f"<li><strong>{a}.</strong> {b}</li>" for a, b in _sa_steps)}</ol>
+
+<h2>21K is the usual jewellery karat</h2>
+<p>Most jewellery in Saudi shops is 21K, which is 87.5% pure gold. 22K and 18K are also sold, and bars and coins are usually 24K. Shops quote a separate rate per gram for each karat, so a 21K price and a 24K price are not directly comparable. Our <a href="/guides/21k-gold-explained/">21K gold guide</a> explains the alloy, and the <a href="/gold-price/21k/">21K gold price</a> page shows the current rate per gram.</p>
+{tbl(["Karat", "Pure gold", "Gold per 10 g item", "Value of 1 g at our example price"], [
+    ["24K", "99.9%", "about 10 g", money(g(24, "SAR"), "SAR")],
+    ["22K", "91.6%", "9.16 g", money(g(22, "SAR"), "SAR")],
+    ["21K", "87.5%", "8.75 g", money(g(21, "SAR"), "SAR")],
+    ["18K", "75%", "7.5 g", money(g(18, "SAR"), "SAR")],
+], "Gold content and example value per gram by karat in Saudi riyals")}
+<p>The purity figures are the standard values listed on our <a href="/guides/gold-facts-and-figures/">gold facts and figures</a> page. To convert between karats, use the <a href="/tools/karat-purity-converter/">Karat and Purity Converter</a>.</p>
+
+<h2>VAT on gold in Saudi Arabia</h2>
+<p>ZATCA's Guideline for the Investment Metals Sector under VAT Provisions (Issue 2, May 2026) sets out the rules. In summary:</p>
+<ul>
+<li><strong>Investment metal.</strong> Gold, silver and platinum count as investment metal when supplied for investment, at a purity of not less than 99%, and in a form tradable on the international bullion market. Ingots, plates, wafers and minted coins for investment qualify.</li>
+<li><strong>First supply.</strong> The first supply of qualifying metal by the producer or processor is zero rated.</li>
+<li><strong>Later supplies.</strong> A later sale in the supply chain is zero rated only if the metal meets the investment metal definition, or if it is exported. Otherwise VAT is charged at the standard rate of 15%.</li>
+<li><strong>Jewellery.</strong> Jewellery and other precious articles are generally not investment metal, even when gold is the main component, and their sale in the Kingdom carries VAT at 15%.</li>
+</ul>
+<p>ZATCA notes that the Arabic version of the guideline prevails over the English one. Check the current guideline on the ZATCA website, or ask a tax adviser, before relying on the zero rate for a particular bar or coin.</p>
+
+<h2>Marks, purity and who regulates gold shops</h2>
+<p>The Law of Precious Metals and Gemstones says gold products may not be sold or displayed unless they carry the Kingdom's official mark, and products must be marked according to their purity standard. According to the Ministry of Commerce, items for sale must carry the Kingdom's mark or a registered trademark, and a foreign fineness stamp is accepted when it shows an actual fineness that matches a Saudi legal standard.</p>
+<p>Amendments made by Cabinet Resolution No. 269 took effect on 11 October 2025. They moved licensing and supervision of manufacturing to the Ministry of Industry and Mineral Resources, left oversight of trade and shops with the Ministry of Commerce, and removed the tolerance of up to four karats that the legal standard had allowed. Advertisements must state the type, weight, fineness and price of each item.</p>
+<p>When an inspector doubts an item's karat, the Ministry of Commerce says it takes a sample and tests it by fire assay under the standard SASO ISO 11426. Violations can be referred to the public prosecution, with penalties of up to two years in prison, a fine of up to SAR 400,000, or both. Our guide to <a href="/guides/gold-hallmarks-explained/">gold hallmarks</a> explains how fineness numbers work.</p>
+
+<h2>How a jewellery price is built</h2>
+<p>A jeweller multiplies the weight by the day's rate for that karat, adds a making charge for the design and work, then adds VAT. Making charges vary by shop and by piece, so ask for them separately. The example below uses a making charge of SAR 30 per gram only to show the method.</p>
+{tbl(["Line", "Example 10 g 21K bracelet"], [
+    ["Gold value: 10 g at the 21K rate", money(melt(10, 21, "SAR"), "SAR")],
+    ["Making charge: 10 g at SAR 30 per gram", money(300, "SAR")],
+    ["Subtotal", money(melt(10, 21, "SAR") + 300, "SAR")],
+    ["VAT at 15%", money((melt(10, 21, "SAR") + 300) * 0.15, "SAR")],
+    ["Total", money((melt(10, 21, "SAR") + 300) * 1.15, "SAR")],
+], "Worked example of a 21K jewellery price in Saudi Arabia at our example price")}
+<p>All figures are at our example price. The <a href="/tools/jewellery-price-calculator/">Jewellery Price Calculator</a> runs the same sum with today's rate, and our guide to <a href="/guides/gold-making-charges-explained/">making charges</a> shows how to compare them as a percentage of the gold value.</p>
+
+<h2>Where to buy gold in Saudi Arabia</h2>
+<ul>
+<li><strong>Gold souqs and jewellers.</strong> Cities such as Riyadh, Jeddah and Makkah have gold markets with many shops side by side, which makes it easy to compare rates and making charges.</li>
+<li><strong>Bars and coins.</strong> Jewellers and bullion traders sell 24K bars and coins. A 1 oz bar contains 31.1035 g of pure gold, worth {money(OZT * g(24, "SAR"), "SAR")} at our example price, so a quote of {money(OZT * g(24, "SAR") * 1.03, "SAR")} is a premium of 3%. See <a href="/guides/how-to-buy-gold-bars/">how to buy gold bars</a> and the <a href="/guides/gold-premium-over-spot/">premium over spot</a> guide.</li>
+<li><strong>Gold funds.</strong> At least one exchange traded fund backed by physical gold bars trades on the Saudi Exchange (Tadawul), bought through a licensed broker. Read <a href="/guides/gold-etfs-explained/">gold ETFs explained</a> for how these funds work and what they cost.</li>
+</ul>
+<p>Whichever route you use, check that the seller holds a commercial registration for precious metals, which Ministry of Commerce inspectors verify in shop inspections. For checks on websites, see <a href="/guides/how-to-buy-gold-online-safely/">how to buy gold online safely</a>.</p>
+
+<h2>The invoice you should get</h2>
+<p>ZATCA's e-invoicing rules have applied since 4 December 2021: resident taxpayers must generate and store tax invoices through a compliant electronic system, and a second integration phase has been rolled out in waves since 1 January 2023. Check that your invoice names the seller and its VAT number and lists each item with its weight, karat, price, making charge and VAT. When you later sell gold to a shop, the October 2025 amendments require the shop to issue a special invoice showing your name, ID number and nationality, so take your ID with you.</p>
+<p>The <a href="/gold-price/sar/">gold price in Saudi riyals</a> page gives today's rate per gram and per ounce, and the <a href="/guides/how-to-buy-gold-in-dubai/">Dubai buying guide</a> covers the market across the border. For personal investment decisions, speak to a licensed adviser.</p>''',
+      faqs=[("Is there VAT on gold in Saudi Arabia?", "Yes. Gold jewellery carries VAT at 15%. Under ZATCA's investment metals guideline, gold of at least 99% purity that is tradable on the international bullion market and supplied for investment can be zero rated."),
+            ("What karat is gold jewellery in Saudi Arabia?", "Most jewellery sold in Saudi Arabia is 21K, which is 87.5% pure gold. 22K and 18K jewellery is also sold, and investment bars and coins are usually 24K."),
+            ("Do gold items in Saudi Arabia need a hallmark?", "Yes. The Law of Precious Metals and Gemstones says gold products may not be sold or displayed without the Kingdom's official mark or an accepted registered mark showing their purity standard."),
+            ("Do I need ID to sell gold in Saudi Arabia?", "Yes. Since amendments that took effect on 11 October 2025, a shop buying gold from an individual must issue a special invoice that records the seller's name, ID number and nationality.")],
+      tools=[("/gold-price/sar/", "Gold price in Saudi riyals"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator"), ("/tools/karat-purity-converter/", "Karat and Purity Converter")],
+      keyfigs=[("VAT on jewellery", "15%"), ("Investment metal purity", "99% or more"), ("Common jewellery karat", "21K, 87.5% gold")],
+      howto=_sa_steps, date="2026-12-08", cat="howto")

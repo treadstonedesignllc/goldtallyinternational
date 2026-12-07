@@ -74,6 +74,7 @@ Each city page must be genuinely local: the body that sets or publishes local ra
 - [ ] masha-and-ratti | "masha to gram" | 0.972 g and 0.1215 g, table, where used | tools: Unit Converter
 - [ ] gold-price-saudi-arabia-explained | "gold price in Saudi Arabia 21k" | per gram in SAR, 21K and 18K, VAT on gold in KSA with source | tools: SAR page, 21K page
 - [ ] buying-gold-in-saudi-arabia | "buy gold in Saudi Arabia" | markets, making charges, invoices, VAT | tools: Jewellery Price, Dubai vs Home
+  Note: overlaps the how-to guide how-to-buy-gold-in-saudi-arabia (published 2026-12-08); skip or refocus.
 - [ ] gold-price-kuwait-qatar-oman-bahrain | "gold price in Kuwait per gram" | Gulf currencies, karats sold, VAT status by country with sources | tools: KWD, QAR, OMR, BHD pages
 - [ ] dubai-gold-customs-allowance | "how much gold can I take from Dubai" | allowances for main destination countries with official sources, declaring | tools: Dubai vs Home
 - [ ] dubai-gold-vat-refund | "VAT refund on gold Dubai" | 5% VAT, tourist refund scheme, what is refunded on gold and making charges | tools: Dubai vs Home, Jewellery Price
