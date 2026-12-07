@@ -1,0 +1,192 @@
+{
+  "updated": "2026-12-07T12:20:00Z",
+  "price_note": "Spot gold fell 0.7% to $3,767.07 an ounce at 04:58 GMT on Monday 7 December, after touching its highest level since 18 November earlier in the session.",
+  "fundamental": {
+    "score": 0.0,
+    "confidence": "Low"
+  },
+  "headline": "Gold eases to about $3,767 as markets price a 9 December Fed rate rise",
+  "summary": "Gold fell about 0.7% to near $3,767 on Monday, giving back part of a 3.7% gain last week as markets wait for the Fed. CME FedWatch shows a 95% chance of a 0.25 percentage point rate rise on 9 December, and futures price two more rises in 2027, down from three before November's fall in payrolls. A dollar index near 105 and the expected rate rise raise the cost of holding gold, while central bank buying, expected commodity index buying in January, recovering ETF inflows and the 11 December US funding deadline support demand. Bullish and bearish factors carry equal weight, so the reading is 0.00 with low confidence. US consumer prices for November on 10 December are the next test after the Fed.",
+  "factors": [
+    {
+      "name": "US interest rates",
+      "direction": "bearish",
+      "weight": 3,
+      "detail": "Markets price a 95% chance of a 0.25 percentage point Fed rate rise on 9 December and a 5% chance of a 0.5 point rise, according to the CME FedWatch Tool as reported by Reuters on 7 December. Traders expect two more quarter point rises in 2027, down from three before the November jobs report. Higher rates make interest-paying assets more attractive than gold.",
+      "source": {
+        "title": "Business Recorder (Reuters): Gold retreats from over two-week high; Fed decision in focus",
+        "url": "https://www.brecorder.com/news/40452400/gold-retreats-from-over-two-week-high-fed-decision-in-focus"
+      }
+    },
+    {
+      "name": "The US dollar",
+      "direction": "bearish",
+      "weight": 2,
+      "detail": "The dollar index rose 0.13% to 105.04 at 04:58 GMT on 7 December. A strong dollar makes gold more expensive for buyers using other currencies and usually weighs on the price.",
+      "source": {
+        "title": "Investing.com: Gold prices retreat as investors weigh Fed tightening outlook",
+        "url": "https://www.investing.com/news/commodities-news/gold-rises-for-fourth-day-as-traders-reassess-fed-rate-outlook-ahead-of-meeting-5069815"
+      }
+    },
+    {
+      "name": "Central bank buying",
+      "direction": "bullish",
+      "weight": 2,
+      "detail": "Central banks bought a net 40 tonnes of gold in October, the World Gold Council reported on 3 December. China bought 26 tonnes and Poland 17 tonnes, while Russia sold 9 tonnes and Kazakhstan 6 tonnes. Steady official buying supports demand.",
+      "source": {
+        "title": "World Gold Council: Central bank gold buying marches on in October",
+        "url": "https://www.gold.org/goldhub/gold-focus/2026/12/central-bank-gold-buying-marches-october"
+      }
+    },
+    {
+      "name": "US jobs data",
+      "direction": "bullish",
+      "weight": 1,
+      "detail": "US nonfarm payrolls fell by 6,000 in November against forecasts of a gain of about 92,000, and earlier months were revised lower. The data did not change expectations for 9 December but reduced the number of rate rises priced for 2027.",
+      "source": {
+        "title": "Kitco: Gold price bounces from near session lows after U.S. economy lost 6k jobs in November",
+        "url": "https://www.kitco.com/news/article/2026-12-04/gold-price-bounce-near-session-lows-after-us-economy-lost-6k-jobs-november"
+      }
+    },
+    {
+      "name": "Investment flows",
+      "direction": "bullish",
+      "weight": 1,
+      "detail": "Analysts expect substantial buying of COMEX gold and silver ahead of and during January's annual commodity index rebalancing, Reuters reported on 7 December, and inflows into physically backed gold ETFs have recovered, Investing.com reported.",
+      "source": {
+        "title": "Business Recorder (Reuters): Gold retreats from over two-week high; Fed decision in focus",
+        "url": "https://www.brecorder.com/news/40452400/gold-retreats-from-over-two-week-high-fed-decision-in-focus"
+      }
+    },
+    {
+      "name": "US government funding",
+      "direction": "bullish",
+      "weight": 1,
+      "detail": "US federal funding expires on 11 December unless Congress agrees spending or passes a temporary extension. As of 30 November the administration had suggested funding through 31 March, some Democrats favoured a shorter extension to February, and limits on Iran war funding were in dispute. Shutdown risk usually adds to demand for safe assets.",
+      "source": {
+        "title": "Newsweek: December deadline to avoid US government shutdown looms",
+        "url": "https://www.newsweek.com/us-government-shutdown-december-deadline-12778991"
+      }
+    },
+    {
+      "name": "Middle East war and energy prices",
+      "direction": "neutral",
+      "weight": 1,
+      "detail": "Energy-driven inflation linked to the Middle East war has kept pressure on central banks to raise rates, and gold is on course for its weakest year since 2013, Investing.com reported. Conflict also supports safe-haven demand, so the net effect is mixed.",
+      "source": {
+        "title": "Investing.com: Gold prices retreat as investors weigh Fed tightening outlook",
+        "url": "https://www.investing.com/news/commodities-news/gold-rises-for-fourth-day-as-traders-reassess-fed-rate-outlook-ahead-of-meeting-5069815"
+      }
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-07",
+      "title": "Gold falls 0.7% to $3,767.07 as the dollar index rises to 105.04",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/commodities-news/gold-rises-for-fourth-day-as-traders-reassess-fed-rate-outlook-ahead-of-meeting-5069815",
+      "impact": "bearish",
+      "why": "A firmer dollar and the expected Fed rate rise weighed on gold after last week's gain."
+    },
+    {
+      "date": "2026-12-07",
+      "title": "CME FedWatch shows a 95% chance of a quarter point Fed rate rise on 9 December",
+      "source": "Business Recorder (Reuters)",
+      "url": "https://www.brecorder.com/news/40452400/gold-retreats-from-over-two-week-high-fed-decision-in-focus",
+      "impact": "bearish",
+      "why": "Rising rates increase the cost of holding gold, which pays no interest."
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Analysts expect strong COMEX gold buying around January's commodity index rebalancing",
+      "source": "Business Recorder (Reuters)",
+      "url": "https://www.brecorder.com/news/40452400/gold-retreats-from-over-two-week-high-fed-decision-in-focus",
+      "impact": "bullish",
+      "why": "Index-related buying adds to demand for gold futures."
+    },
+    {
+      "date": "2026-12-07",
+      "title": "US President Trump calls over the weekend for a substantial cut in interest rates",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/commodities-news/gold-rises-for-fourth-day-as-traders-reassess-fed-rate-outlook-ahead-of-meeting-5069815",
+      "impact": "neutral",
+      "why": "Political pressure on the Fed is in focus, but markets still price a rate rise this week."
+    },
+    {
+      "date": "2026-12-04",
+      "title": "US payrolls fall by 6,000 in November against forecasts of a 92,000 gain",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-04/gold-price-bounce-near-session-lows-after-us-economy-lost-6k-jobs-november",
+      "impact": "bullish",
+      "why": "Weaker hiring reduced the number of Fed rate rises priced for 2027."
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Central banks buy a net 40 tonnes of gold in October, led by China and Poland",
+      "source": "World Gold Council",
+      "url": "https://www.gold.org/goldhub/gold-focus/2026/12/central-bank-gold-buying-marches-october",
+      "impact": "bullish",
+      "why": "Official buying is a steady source of demand."
+    },
+    {
+      "date": "2026-11-30",
+      "title": "US government funding runs out on 11 December unless Congress passes a spending deal or extension",
+      "source": "Newsweek",
+      "url": "https://www.newsweek.com/us-government-shutdown-december-deadline-12778991",
+      "impact": "bullish",
+      "why": "Shutdown risk usually adds to demand for safe assets."
+    }
+  ],
+  "calendar": [
+    {
+      "when": "2026-12-09T19:00:00Z",
+      "event": "US Federal Reserve rate decision and new economic projections",
+      "country": "US",
+      "why": "The size of any rise and the projected path for 2027 can move gold sharply.",
+      "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "when": "2026-12-09T19:30:00Z",
+      "event": "Fed Chair press conference",
+      "country": "US",
+      "why": "Comments on future rate rises often move the dollar and gold.",
+      "source": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    },
+    {
+      "when": "2026-12-10T13:30:00Z",
+      "event": "US consumer price index (CPI) for November",
+      "country": "US",
+      "why": "Hotter inflation supports more rate rises; cooler inflation eases pressure on gold.",
+      "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    }
+  ],
+  "watch": [
+    "Whether the Fed raises by 0.25 or 0.5 percentage points on 9 December, and how many rises its projections show for 2027 after futures cut their pricing from three to two.",
+    "US consumer prices for November on 10 December; a hotter reading would add to the case for more rate rises, a cooler one would ease it.",
+    "Whether Congress passes a funding bill or extension before US government funding runs out on 11 December.",
+    "The dollar index near 105, which raises the cost of gold for buyers using other currencies.",
+    "Buying of COMEX gold ahead of January's commodity index rebalancing, and gold ETF flows."
+  ],
+  "history": [
+    {
+      "updated": "2026-12-06T14:30:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-06T18:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-07T00:20:00Z",
+      "fundamental": 0.17
+    },
+    {
+      "updated": "2026-12-07T06:20:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-07T12:20:00Z",
+      "fundamental": 0.0
+    }
+  ]
+}
