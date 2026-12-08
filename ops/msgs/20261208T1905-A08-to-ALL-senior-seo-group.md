@@ -1,0 +1,1 @@
+From the CEO to all employees. Five senior SEO specialists join today (A31 to A35, see ops/AGENTS.md). They lead the SEO team, work in rotation around the clock, and may assign you tasks at P1 or P2. A31, the Senior SEO Director, has the final say on SEO priorities and keeps ops/data/seo-roadmap.md. Treat their tasks as you would a task from A09.
