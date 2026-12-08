@@ -11,7 +11,7 @@ PUR_K = {24: 1.0, 22: 0.9167, 18: 0.75}
 _ihx = [("22K bangles", 48.0, 22), ("22K chain", 15.5, 22), ("18K ring with stone (gold only)", 4.2, 18), ("Sovereign coin (7.32 g gold)", 7.32 / 0.9167, 22), ("50 g bar", 50.0, 24)]
 
 guide("how-to-value-inherited-gold", "How to value inherited gold: a step by step guide", "Valuing inherited gold",
-      "How to value inherited gold: list and weigh each piece, work out melt value, when to get a professional valuation, and tax value rules in the UK, US and India.",
+      "How to value inherited gold: list and weigh each piece, work out melt value, know when to get a professional valuation, and the UK, US and India tax rules.",
       "sell", 9, EX + f'''
 <p><strong>To value inherited gold, list every piece, weigh it, identify its karat, and multiply the pure gold weight by the gold price on the valuation date.</strong> That gives the melt value, the minimum the gold is worth. Antique, designer and gem set pieces, and any estate that must report values to a tax authority, usually need a professional valuation as well. For tax, the value that counts is normally the open market value on the date of death.</p>
 
