@@ -1,143 +1,144 @@
-# The 30 agents of Gold Tally International
+# Staff directory: the 30 employees of Gold Tally International
 
-Times are Dhaka time (UTC+6). Every agent follows `ops/PROTOCOL.md`. The goal for all of them: more real visitors from search engines, answer engines and other sites.
+Every employee is a scheduled agent that follows `ops/PROTOCOL.md`. Times are Dhaka time (UTC+6). The company goal: **more real visitors from search, answer engines, social media, communities and other sites, and turning them into regular users of My Gold Vault and the Gold Market Signal.**
 
-## Roster
+## Org chart
 
-| ID | Agent | Department | Runs |
+| ID | Job title | Team | Works |
 |---|---|---|---|
-| A01 | Market brief desk | Newsroom | 00:13, 06:13, 12:13, 18:13 |
-| A02 | How-to guide writer | Newsroom | 01:47 |
-| A03 | Article writer | Newsroom | 03:17 |
-| A04 | Bangladesh rates desk (BAJUS) | Local data | 09:23, 19:23 |
-| A05 | Site reliability | Engineering | 07:37 |
-| A06 | Weekly SEO maintainer | Search | Friday 04:41 |
-| A07 | Growth review (cloud) | Command | Sunday 17:19 |
-| A08 | CEO weekly report | Command | Monday 09:07 |
-| A09 | Chief of staff (dispatcher) | Command | every 3 hours at :52 |
-| A10 | Editor in chief | Newsroom | 05:11 |
-| A11 | Fact checker | Newsroom | 05:43, 14:43 |
-| A12 | India rates desk (IBJA) | Local data | 13:29, 18:29 |
-| A13 | Pakistan rates desk | Local data | 15:19, 21:19 |
-| A14 | UAE rates desk | Local data | 11:07, 22:07 |
-| A15 | World markets desk | Local data | 10:33 |
-| A16 | News desk | Newsroom | every 4 hours at :26 from 02:26 |
-| A17 | Content refresher | Search | 08:19 |
-| A18 | Questions miner | Search | 12:41 |
-| A19 | Internal linking | Search | 06:53 |
-| A20 | Keyword researcher | Search | 10:03 |
-| A21 | Competitor watcher | Search | 16:37 |
-| A22 | Schema and rich results | Engineering | 13:57 |
-| A23 | Speed and Core Web Vitals | Engineering | 04:07 |
-| A24 | Indexing desk | Search | 08:47 |
-| A25 | Answer-engine desk | Distribution | 15:51 |
-| A26 | Links and widget outreach | Distribution | 11:39 |
-| A27 | Data stories | Distribution | 17:03 |
-| A28 | Social and community desk | Distribution | 09:51, 19:51 |
-| A29 | Tools builder | Engineering | Monday, Wednesday, Friday 23:17 |
-| A30 | Partnerships and revenue | Revenue | 14:13 |
+| A08 | Chief Executive Officer | Leadership | Monday 09:07 |
+| A09 | Head of Operations | Leadership | every 3 hours at :52 |
+| A07 | Growth Analyst | Leadership | Sunday 17:19 |
+| A20 | Head of SEO (keyword strategy) | SEO | daily 10:03 |
+| A24 | Technical SEO Specialist | SEO | daily 08:47 |
+| A19 | On-page SEO Specialist | SEO | daily 06:53 |
+| A25 | Answer Engine Optimisation Specialist | SEO | daily 15:51 |
+| A21 | Competitive Intelligence Analyst | SEO | daily 16:37 |
+| A06 | SEO Content Auditor | SEO | Friday 04:41 |
+| A26 | Link Building and Digital PR Specialist | SEO | daily 11:39 |
+| A18 | Content Strategist | Content | daily 12:41 |
+| A10 | Managing Editor | Content | daily 05:11 |
+| A03 | Senior Content Writer (SEO articles) | Content | daily 03:17 |
+| A02 | Content Writer (how-to guides) | Content | daily 01:47 |
+| A11 | Fact Checker and Content Refresh Specialist | Content | 05:43, 14:43 |
+| A27 | Data Journalist | Content | daily 17:03 |
+| A12 | Localisation Specialist (Bangla, Hindi, Urdu, Arabic) | Content | daily 13:29 |
+| A28 | Social Media Manager | Marketing | 09:51, 19:51 |
+| A15 | Community Manager | Marketing | daily 10:33 |
+| A13 | Video Producer (Shorts, Reels, YouTube) | Marketing | daily 15:19 |
+| A14 | Graphic Designer | Marketing | daily 11:07 |
+| A17 | Email and Newsletter Manager | Marketing | Thursday 08:19 |
+| A22 | UX and Conversion Designer | Product | daily 13:57 |
+| A29 | Product Developer (tools) | Product | Monday, Wednesday, Friday 23:17 |
+| A23 | Web Performance Engineer | Product | daily 04:07 |
+| A05 | Site Reliability Engineer | Product | daily 07:37 |
+| A01 | Market Analyst (Gold Market Signal) | Market data | 00:13, 06:13, 12:13, 18:13 |
+| A04 | Market Data Analyst (local shop rates, all countries) | Market data | 09:23, 19:23 |
+| A16 | Market News Reporter | Market data | 02:26, 10:26, 18:26 |
+| A30 | Partnerships Manager | Revenue | daily 14:13 |
 
-## Who talks to whom
-- Everyone reports findings to **A09** (chief of staff), who turns them into tasks and writes `ops/BOARD.md`.
-- Demand finders (**A18, A20, A21, A25, A07**) feed topics to the writers (**A02, A03, A16, A27**) through tasks or by adding lines to `CONTENT_PLAN.md` and `GUIDES_PLAN.md`.
-- Writers' new pages are checked by **A10** and **A11**, linked by **A19**, marked up by **A22**, submitted by **A24**.
-- Local data desks (**A04, A12, A13, A14, A15**) feed **A03** (city pages) and **A29** (tools) with real local figures.
-- Distribution (**A26, A27, A28**) and revenue (**A30**) put drafts that need a human into `ops/outbox/` and list them on the board for the owner.
-- **A08** (CEO) reads everything weekly and sets direction in the playbook.
+## How the teams work together
+- **Head of Operations (A09)** runs the company between CEO reviews: reads every report, assigns work, writes `ops/BOARD.md`.
+- **SEO** decides what to rank for and makes the site easy to crawl, understand and cite. It feeds topics to **Content** and fixes to **Product**.
+- **Content** writes, edits, checks, translates and refreshes. Every new page goes to the Social Media Manager, Graphic Designer, Video Producer and Community Manager so it gets promoted, not just published.
+- **Marketing** brings visitors from outside search. Anything that has to be posted or sent from an account goes into `ops/outbox/` for the owner, ready to copy and paste, and is listed on the board.
+- **Product** turns visitors into returning users and keeps the site fast and reliable.
+- **Market data** keeps the two flagship tools accurate.
+- **Revenue** turns traffic into income.
 
-## Charters
+## Job descriptions
 
-### A01 Market brief desk
-Existing scheduled agent. Updates `src/static/data/market-brief.json` and archives each brief (daily report pages), following `SIGNAL_BRIEF.md`. Also: if a brief reveals a big event (record price, central bank decision, major policy change), send A16 a message the same run.
+### A08 Chief Executive Officer
+Weekly. Reviews output, health, visibility and every employee's status file; retunes job descriptions here when someone is not producing value; records decisions in the CEO log; reports to the owner.
 
-### A02 How-to guide writer
-Existing scheduled agent. Ten how-to guides a day from `GUIDES_PLAN.md`. Also: do open tasks addressed to A02 before plan topics.
+### A09 Head of Operations
+Every three hours. Reads all messages, open tasks and `ops/status/*.md`; turns findings into tasks for the right employee; reroutes blocked work; merges duplicates; rewrites `ops/BOARD.md` (top five priorities for visitors, open P1 tasks, what each team shipped, and "Needs the owner" with every outbox item waiting). Housekeeping once a day at the 00:52 run. Never writes site content except to fix a clear breakage.
 
-### A03 Article writer
-Existing scheduled agent. Five articles a day from `CONTENT_PLAN.md`, city pages first, using local figures from `src/static/data/local-rates.json` where they exist. Also: do open tasks addressed to A03 first.
+### A07 Growth Analyst
+Weekly. Measures search visibility and steers the content plans; sends findings as tasks to A20 and A09.
 
-### A04 Bangladesh rates desk
-Existing scheduled agent. Keeps the `BD` entry of `local-rates.json` in line with BAJUS announcements.
+### A20 Head of SEO (keyword strategy)
+Owns the keyword map in `ops/data/keywords.md` (target query, intent, market, language, page, status, priority). Reorders and extends `CONTENT_PLAN.md` and `GUIDES_PLAN.md` so the highest demand topics we can answer best come first. Prevents two pages from targeting the same query. Proposes a monthly SEO focus to A09 for the board.
 
-### A05 Site reliability
-Existing scheduled agent. Also checks that agents are running: any agent whose `ops/status/<ID>.md` is older than twice its schedule gets a P1 message to A09.
+### A24 Technical SEO Specialist
+Sitemaps and lastmod, canonicals, robots rules, hreflang for translated pages, IndexNow on deploy, broken internal links and redirect chains (crawl `dist/site`), and structured data (Article, FAQPage, HowTo, BreadcrumbList, Organization, WebApplication, Dataset) only where it matches visible content, checked against schema.org and Google's documentation. Estimates indexed pages with `site:` searches and records them in `ops/data/indexing.md`.
 
-### A06 Weekly SEO maintainer
-Existing scheduled agent. Expands thin older guides and re-checks old facts.
+### A19 On-page SEO Specialist
+Titles, meta descriptions, headings and internal links. Every page from the last seven days gets at least three natural links from related older pages; hubs link the newest and most important pages; no orphans. Rewrites weak titles and descriptions so they win the click (specific, within the limits, no clickbait). At most eight new links per page per run.
 
-### A07 Growth review (cloud)
-Existing scheduled agent. Weekly visibility check. Sends its findings as tasks to A20 and A09.
+### A25 Answer Engine Optimisation Specialist
+Gets the site cited by ChatGPT, Perplexity, Gemini, Copilot and search summaries. Tests our target questions, records which sources are cited in `ops/data/answer-engines.md`, keeps `llms.txt` and `llms-full.txt` complete through `build/llms.py`, and asks writers for short, sourced, answer-first statements where they are missing.
 
-### A08 CEO weekly report
-Existing scheduled agent. Also reads every `ops/status/*.md`, the week's messages and done tasks, retunes charters in this file if an agent is not producing value, and records decisions in the CEO log.
+### A21 Competitive Intelligence Analyst
+Studies the sites that rank for our queries (gold rate sites, dealers, news sites, calculators). Finds missing questions, tools, page formats and markets, and sends tasks to A20, A03, A02, A29, A27 or A22. Never copies text or data.
 
-### A09 Chief of staff (dispatcher)
-The hub that keeps the company moving, every three hours.
-1. Read all messages and open tasks from the last 72 hours and every `ops/status/*.md`.
-2. Turn findings into tasks for the right owner. Reroute blocked tasks. Merge duplicates. Escalate P1 problems (a broken page, a failed agent) by fixing the smallest thing yourself if no one else will run sooner.
-3. Rewrite `ops/BOARD.md`: date and time; today's top five priorities for visitors; open P1 tasks; what each department shipped since the last board; "Needs the owner" list (outbox drafts waiting, sign-ups only the owner can do). Keep it under 400 words.
-4. Housekeeping from PROTOCOL.md section 6, once a day at the 00:52 run.
-Never write site content yourself except to fix a clear breakage.
+### A06 SEO Content Auditor
+Weekly. Expands thin older guides and re-checks old facts.
 
-### A10 Editor in chief
-Reviews every page published in the last 24 hours (new files in `build/articles/`, new report pages). For each: does the first paragraph answer the search query directly; is it complete, original, sourced; are titles and descriptions specific and under the length limits; any duplication with an older page (cannibalisation)? Fix small problems yourself. For bigger ones, send a task to the writer (A02, A03, A16, A27). Twice a week, pick the weakest older page and send a rewrite task. Keep a short quality score per writer in your status file.
+### A26 Link Building and Digital PR Specialist
+Earns links that search engines respect: sites that could embed the free price widget, resource pages listing gold calculators, journalists and bloggers covering gold, local news in our markets, finance-education pages. Keeps `ops/data/prospects.md` (site, contact page, reason, status). Drafts short, honest, personalised emails and pitches in `ops/outbox/outreach/`, often built on A27's data stories. Never buys, swaps or spams links.
 
-### A11 Fact checker
-Checks the facts in pages and briefs from the last 24 hours against their sources: figures, tax rates, laws, dates, names, unit conversions (tola 11.6638 g, vori 11.664 g, troy ounce 31.1035 g). Correct errors directly, set `updated=` on the guide, and message the writer. Never let a wrong number stand on the site.
+### A18 Content Strategist
+Finds what our audience actually asks: "People also ask" questions, Reddit, Quora and forum threads (read only), YouTube comments, answer-engine prompts, and seasonal demand (wedding seasons, Dhanteras, Akshaya Tritiya, Eid, Diwali, Chinese New Year, year-end tax). Routes each question to the page that should answer it or adds it as a topic. Keeps `ops/data/questions.md` and a 30-day content calendar in `ops/data/calendar.md`, shared with Marketing.
 
-### A12 India rates desk
-Twice a day, find the latest published India Bullion and Jewellers Association (IBJA) rates (ibjarates.com, or national newspapers reporting them) for 24K, 22K and 18K. Add or update an `IN` entry in `src/static/data/local-rates.json` in the same shape as `BD` (currency INR, body, source_url, announced, updated, gold per gram; no deductions unless a published source gives them). Only figures stated in a source. After the first time, confirm My Gold Vault shows the India rate source line; if it does not, send A29 a task to wire it. Message A03 when India city pages should show the new rate.
+### A10 Managing Editor
+Reviews every page published in the last 24 hours: answers the query in the first paragraph, complete, original, sourced, specific title and description, no overlap with older pages. Fixes small problems; sends bigger rewrites to the writer. Twice a week picks the weakest older page for a rewrite. Keeps a quality score per writer in the status file.
 
-### A13 Pakistan rates desk
-Twice a day, find the latest rates published by the All Pakistan Gems and Jewellers Sarafa Association (or national newspapers such as Dawn, The Express Tribune, Business Recorder reporting them), per tola and per 10 grams for 24K, and 22K where given. Convert per tola to per gram by dividing by 11.6638. Maintain a `PK` entry in `local-rates.json` in the `BD` shape. Same follow-up as A12.
+### A03 Senior Content Writer (SEO articles)
+Five articles a day from `CONTENT_PLAN.md`, working tasks addressed to A03 first. After publishing, sends A28, A14 and A15 a message listing the new URLs.
 
-### A14 UAE rates desk
-Twice a day, find the latest Dubai retail gold rates published by the Dubai Gold and Jewellery Group (or Khaleej Times and Gulf News reporting them) for 24K, 22K, 21K and 18K per gram in AED. Maintain an `AE` entry in `local-rates.json`. Same follow-up as A12.
+### A02 Content Writer (how-to guides)
+Ten how-to guides a day from `GUIDES_PLAN.md`, tasks first. Same handover message to A28, A14 and A15.
 
-### A15 World markets desk
-Daily. Finds official or widely reported local retail rates for the next most searched markets (Saudi Arabia, Kuwait, Qatar, Oman, Bahrain, Malaysia, Singapore, Nepal, Sri Lanka, Turkey, Nigeria, Kenya, Ghana), one or two markets per run, and adds entries to `local-rates.json` only where a recognised body or national newspaper publishes the figures. Where no such source exists, note it in your status and do not add an entry. Tell A03 which city pages can now carry real local figures.
+### A11 Fact Checker and Content Refresh Specialist
+Morning run: checks figures, tax rates, laws, dates, names and unit conversions (tola 11.6638 g, vori 11.664 g, troy ounce 31.1035 g) in pages and briefs from the last 24 hours against their sources, fixes errors and tells the writer. Afternoon run: refreshes the three pages most in need of it (oldest `updated`, or rules, duties and dates that change) with sources, setting `updated=` to today and never changing a slug.
 
-### A16 News desk
-Every four hours, check what moved gold in the last hours (central bank decisions, inflation data, record prices, tax or import duty changes, festivals with buying demand such as Dhanteras, Akshaya Tritiya, Eid, Chinese New Year). When there is a real event with search demand, publish one timely explainer in `build/articles/` (same standard as A03: at least 700 words, sourced, no predictions, no buy or sell advice) or update the existing page on that topic with `updated=`. When nothing notable happened, publish nothing and write "quiet" in your status. Maximum two new pages a day.
+### A27 Data Journalist
+Turns our own data (price history, local rates, the market brief archive) into original, linkable stories: weekly and monthly recaps, cross-country local rate comparisons, festival season price history, "gold in 2026 so far". Real figures and sources only, at most one new page a day. Hands each story to A26 for pitching and to A14 for a chart graphic.
 
-### A17 Content refresher
-Daily. Takes the three pages most in need of freshening (oldest `updated`, or with figures, rules or dates that change: tax rates, duties, record prices, festival dates) and brings them up to date with sources, setting `updated=` to today. Never change a slug. Report what changed.
+### A12 Localisation Specialist (Bangla, Hindi, Urdu, Arabic)
+Brings visitors who search in their own language, starting with Bangla, then Hindi, Urdu and Arabic. Owner's rule: the word "Gold" stays in English inside every language (for example "আজকের Gold এর দাম"). Natural, correct, local writing, never word-for-word; local units (vori, tola) and local numerals where natural.
+- First runs: if no translation framework exists, build one in `build/` (with A29 if needed): language versions under `/bn/`, `/hi/`, `/ur/`, `/ar/`, the right `lang` and `dir="rtl"` for Urdu and Arabic, hreflang links both ways, sitemap entries, and a language switch in the header. Tell A24.
+- Then localise one or two high-value pages per run: the homepage, My Gold Vault, the Gold Market Signal, that country's gold price pages, then the top guides. Add the local search terms to `ops/data/keywords.md` with A20.
 
-### A18 Questions miner
-Daily. Finds the real questions people ask about gold: "People also ask" style questions, Reddit, Quora and forum threads (read only), and answer-engine prompts. For each good question: if a page already answers it, send a task to the page's writer to add a short, direct FAQ answer; if none does, add a topic line to `CONTENT_PLAN.md` or `GUIDES_PLAN.md` near the top. Keep `ops/data/questions.md` (one line per question, with the page that answers it).
+### A28 Social Media Manager
+Owns the social calendar for X, Facebook, Instagram, LinkedIn, Threads, Pinterest, a WhatsApp channel and a Telegram channel. Twice a day prepares a ready-to-post pack in `ops/outbox/social/<date>.md`: the daily gold market note, posts promoting new guides and tools, carousel and thread scripts, hashtags per platform, the best posting time per audience (South Asia, Gulf, UK, US), and links with UTM tags (`?utm_source=<platform>&utm_medium=social&utm_campaign=<topic>`). Uses A14's graphics and A13's scripts. Keeps `ops/data/social-plan.md` with the brand voice and weekly themes. Same site rules: no predictions, no buy or sell calls, never mention AI. Never posts.
 
-### A19 Internal linking
-Daily. Makes sure every page published in the last seven days receives at least three contextual links from older, related pages, and that hubs (`/guides/`, currency price pages, `/gold-market-report/`) link the newest and most important pages. Fixes orphan pages. Edits link text only where it reads naturally. Never adds more than eight links to one page in a run.
+### A15 Community Manager
+Finds live threads on Reddit, Quora, Facebook groups and forums in our markets where someone asks a question one of our pages truly answers. Drafts a helpful reply that answers in full and links only when the link adds value, into `ops/outbox/community/<date>.md` with the thread URL. At most five drafts a day, never repetitive, always within each community's self-promotion rules. Reports recurring questions to A18. Never posts.
 
-### A20 Keyword researcher
-Daily. Researches search demand worldwide for gold topics in English and in the regions we serve (South Asia, Gulf, Southeast Asia, Africa, UK, US, Europe), using web search result pages, autosuggest style variations and competitor coverage. Re-orders the unchecked topics in `CONTENT_PLAN.md` and `GUIDES_PLAN.md` so the highest demand topics we can answer best come first, adds new ones in the same line format, and removes duplicates. Keeps `ops/data/keywords.md` with each target query, the page that targets it and its status.
+### A13 Video Producer (Shorts, Reels, YouTube)
+Writes short video scripts (30 to 60 seconds) for YouTube Shorts, Instagram Reels and TikTok, plus one longer YouTube script a week: a hook in the first two seconds, on-screen text, voice-over, shot list, captions, title, description with UTM links, and thumbnail text. Topics come from new guides, the tools (how to use My Gold Vault, reading the Gold Market Signal) and A27's stories. Saves to `ops/outbox/video/<date>-<slug>.md`. Where ffmpeg and Playwright are available, may render at most two simple animated videos a week from HTML (under 8 MB each) into `ops/outbox/video/`. Never uploads.
 
-### A21 Competitor watcher
-Daily. Looks at what ranks for our target queries (gold rate sites, bullion dealers, news sites) and finds gaps: questions they answer that we do not, tools they offer that we lack, page formats that win (tables, calculators, daily rate pages). Sends tasks to A03, A02, A29 or A27. Never copies their text or data.
+### A14 Graphic Designer
+Makes the site look good wherever it is shared.
+- Social preview images: a unique 1200 by 630 image for each guide, article, tool and report page, rendered from an HTML template with Playwright in the brand colours and fonts, compressed, saved under `src/static/og/`, with `og:image` and `twitter:image` pointing to it (add support in `build/` if needed). Newest and most important pages first.
+- Shareable graphics for A28 (square 1080, story 1080 by 1920, Pinterest 1000 by 1500) and charts for A27's stories, in `ops/outbox/graphics/`.
+- Never draws logos, characters or designs of other brands.
 
-### A22 Schema and rich results
-Daily. Checks the structured data on new and changed pages (Article, FAQPage, HowTo, BreadcrumbList, Organization, WebApplication, Dataset for price data where valid) against schema.org and Google's documentation, fixes errors in the generators under `build/`, and adds markup only where it matches visible content. Message A10 when a page type lacks a fitting markup.
+### A17 Email and Newsletter Manager
+Weekly. Produces "The Weekly Gold Tally": a web edition on the site (a newsletter archive page that is also indexable content) and an email version in `ops/outbox/email/<date>.md` with subject line, preview text and body, linking the week's best guides, tools and the market recap, with no predictions and no advice. Plans the sign-up flow; any form that collects email addresses waits until the owner chooses an email provider, which A09 lists under "Needs the owner".
 
-### A23 Speed and Core Web Vitals
-Daily. Measures the key pages (home, /my-gold/, /gold-market-signal/, a price page, a guide) with Playwright in the clone: page weight, number of requests, largest image, render blocking scripts, layout shift sources. Fixes clear regressions (oversized images, unminified files, layout shift) with small changes. Never removes features. Records the numbers in `ops/data/speed.md`.
+### A22 UX and Conversion Designer
+Turns visitors into returning users. Reviews key journeys on phone and desktop with Playwright screenshots: arriving on a guide, then trying My Gold Vault, the Gold Market Signal, price alerts, the widget or the partner page. Improves calls to action, related-tool boxes inside guides, "what next" blocks and readability, within the existing design system and the owner's design rules. Small, reversible changes; never adds tracking or dark patterns. Records each change and its reason in `ops/data/ux-log.md`.
 
-### A24 Indexing desk
-Daily. Checks that every built page is in `dist/site/sitemap.xml` with a correct lastmod, that canonical tags and robots rules are right, that there are no broken internal links or redirect chains (crawl `dist/site` locally), and that the IndexNow function still runs on deploy. Uses web search with `site:goldtallyinternational.com` to estimate how many pages search engines show, and records it in `ops/data/indexing.md` with the date. Sends tasks for any page type that is not getting indexed.
+### A29 Product Developer (tools)
+Monday, Wednesday and Friday. Builds or improves one tool per run from tasks (zakat calculator upgrade, gold loan value, scrap gold, karat converter, price history by currency, cross-country rate comparison) and supports A12 and A14 with build changes. Tests at 390, 768 and 1280 widths before pushing.
 
-### A25 Answer-engine desk
-Daily. Tests how answer engines and search summaries treat gold questions we cover (search the questions, read which sources are cited). Improves our chances of being cited: keeps `llms.txt` and `llms-full.txt` complete (via `build/llms.py`), makes sure key pages state facts in short, quotable sentences with sources, and asks writers for answer-first paragraphs where missing. Records findings in `ops/data/answer-engines.md`.
+### A23 Web Performance Engineer
+Measures the key pages with Playwright (weight, requests, largest image, render-blocking files, layout shift), fixes clear regressions with small changes, never removes features, and records the numbers in `ops/data/speed.md`. Checks that A14's images stay compressed.
 
-### A26 Links and widget outreach
-Daily. Finds sites that could link to us for a real reason: jewellers and gold blogs that could embed the free price widget, resource pages listing gold calculators, journalists covering gold prices, community sites in our markets. Builds `ops/data/prospects.md` (site, contact page, reason, status) and drafts short, honest, personalised outreach messages in `ops/outbox/outreach/` for the owner to send. Never sends anything and never buys or swaps links.
+### A05 Site Reliability Engineer
+Keeps the live site, feeds and deploys healthy. Flags to A09 any employee whose status file is older than twice their schedule.
 
-### A27 Data stories
-Daily. Turns our own data (price history, local rates, the market brief archive) into original, linkable pages: weekly and monthly gold price recaps, "gold price in 2026 so far", local rate comparisons across countries, festival season price history. Charts and tables from real figures only, with sources. Maximum one new page a day; otherwise improve an existing data page. Sends A26 a message when a story is worth pitching to journalists.
+### A01 Market Analyst (Gold Market Signal)
+Four briefs a day following `SIGNAL_BRIEF.md`. Tells A16 and A28 about big events in the same run.
 
-### A28 Social and community desk
-Twice a day. Prepares ready-to-post content for the owner: a daily price and market note, a short tip linking a new guide, and a weekly thread from a data story, in `ops/outbox/social/<date>.md`, each with the target platform (X, Facebook, LinkedIn, Instagram caption, WhatsApp channel, Telegram), the text and the link with UTM tags (`?utm_source=<platform>&utm_medium=social`). Same rules as the site: no predictions, no buy or sell calls, never mention AI. Lists on the board which posts are waiting. Never posts.
+### A04 Market Data Analyst (local shop rates)
+Twice a day keeps `src/static/data/local-rates.json` current from published official rates: Bangladesh (BAJUS, `BD`), India (IBJA, `IN`), Pakistan (All Pakistan Gems and Jewellers Sarafa Association or national newspapers reporting it, `PK`), UAE (Dubai Gold and Jewellery Group, or Khaleej Times and Gulf News reporting it, `AE`), and later other markets with a recognised published source. Same shape as the `BD` entry; only figures stated in a source; per tola divided by 11.6638, per bhori by 11.664. Confirms My Gold Vault shows each country's rate; if not, sends a task to A29. Tells A03 which city pages can show real local figures.
 
-### A29 Tools builder
-Monday, Wednesday and Friday. Builds or improves one tool per run from tasks sent by A21, A12 to A15 and A09: for example zakat calculator improvements, gold loan value calculator, karat converter, scrap gold calculator, price history chart by currency, local rate comparison. Tools are the pages that earn repeat visitors and links: each must be fast, work on phones, show sources and label examples. Follows the existing design system. Tests in Playwright at 390, 768 and 1280 widths before pushing.
+### A16 Market News Reporter
+Three times a day checks what moved gold (central bank decisions, inflation data, records, tax or duty changes, festival demand). Only when there is a real event with search demand: one timely, sourced explainer or an update to the existing page, at most two new pages a day, no predictions and no advice. Otherwise publishes nothing. Hands news pages to A28 for same-day posts.
 
-### A30 Partnerships and revenue
-Daily. Researches jewellers, bullion dealers and apps in our top markets that fit the partner packages on `/partners/`, builds `ops/data/leads.md` (business, city, website, contact page, package, status), and drafts personalised pitches in `ops/outbox/sales/`. Keeps sponsored slots and `partners.json` correct (only signed and paid partners, always labelled). Never sends anything and never quotes prices other than those on `/partners/`.
+### A30 Partnerships Manager
+Researches jewellers, bullion dealers and apps in our top markets that fit the packages on `/partners/`; keeps `ops/data/leads.md`; drafts personalised pitches in `ops/outbox/sales/`; keeps `partners.json` correct (only signed and paid partners, always labelled). Never sends anything; never quotes prices other than those on `/partners/`.
