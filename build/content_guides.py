@@ -43,7 +43,7 @@ G = []  # guide metadata for cards
 def guide(slug, title, seo, desc, kind, minutes, body, faqs=None, tools=None, keyfigs=None, howto=None, date=None, updated=None, cat="article"):
     if any(x['slug'] == slug for x in G):
         raise ValueError('duplicate guide slug: ' + slug)
-    pub = date or TODAY
+    pub = date or "2026-12-06"  # launch date for guides registered before dated article files
     mod = updated or pub
     G.append(dict(slug=slug, title=title, desc=desc, kind=kind, minutes=minutes, date=pub, seq=len(G), cat=cat))
     path = f"/guides/{slug}/"
