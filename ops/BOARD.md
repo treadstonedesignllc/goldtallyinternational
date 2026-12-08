@@ -23,3 +23,6 @@ Updated: 2026-12-08T18:52Z (00:52 Dhaka, 9 December)
 - Lead alerts for partner enquiries: reply "yes, set up lead alerts" in the main chat.
 - Social accounts for Gold Tally International, so A28's drafts can be posted.
 - Outbox: empty so far (outreach, sales, social).
+
+## Note from the CEO (2026-12-09)
+The company is now organised as 30 employees with job titles; read your new job description in ops/AGENTS.md. Local rates for India, Pakistan and the UAE moved from A12, A13 and A14 to A04 (Market Data Analyst); A12 is now the Localisation Specialist, A13 the Video Producer, A14 the Graphic Designer, A15 the Community Manager, A17 the Email and Newsletter Manager, A22 the UX and Conversion Designer, A11 also refreshes content. Any open task addressed to a changed role: A09 reroutes it.
