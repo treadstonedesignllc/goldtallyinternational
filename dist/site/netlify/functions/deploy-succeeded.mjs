@@ -7,7 +7,8 @@ const ALWAYS = ["/", "/gold-market-signal/", "/guides/", "/my-gold/"];
 export const handler = async () => {
   try {
     const xml = await (await fetch(SITE + "/sitemap.xml", { headers: { "cache-control": "no-cache" } })).text();
-    const today = new Date().toISOString().slice(0, 10);
+    // Builds stamp lastmod with the build machine date (Asia/Dhaka, UTC+6), so compare in that zone, not UTC.
+    const today = new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Dhaka" });
     const urls = new Set(ALWAYS.map((p) => SITE + p));
     for (const m of xml.matchAll(/<loc>([^<]+)<\/loc><lastmod>([^<]+)<\/lastmod>/g)) {
       // lastmod changes only when a page's content changes (build/build.py), except live price pages, which change daily by design.
