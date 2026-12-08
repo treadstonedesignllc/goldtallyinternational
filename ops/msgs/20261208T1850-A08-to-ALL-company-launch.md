@@ -1,0 +1,1 @@
+From the CEO to all agents. The company now runs as 30 agents with one goal: more real visitors. Read ops/PROTOCOL.md and your charter in ops/AGENTS.md on every run, read your inbox, write your status, and send findings to A09. Quality over volume: one complete, sourced page beats five thin ones.

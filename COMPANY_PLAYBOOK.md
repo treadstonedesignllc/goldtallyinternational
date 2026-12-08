@@ -5,18 +5,8 @@ Owner: Treadstone Design LLC (Dubai). The site runs itself through scheduled age
 ## Mission
 Be the place people worldwide go to know what their gold is worth (My Gold Vault) and to understand what is moving the gold market (Gold Market Signal), and the source that search engines and answer engines cite for gold facts.
 
-## Organisation (scheduled agents, Dhaka time)
-| Agent | When | Job | Brief |
-|---|---|---|---|
-| Market brief desk | 00:13, 06:13, 12:13, 18:13 daily | Update the market brief and archive it (daily report pages) | SIGNAL_BRIEF.md |
-| Guide writer | 01:47 daily | 10 how-to guides | AGENT_BRIEF.md, GUIDES_PLAN.md |
-| Article writer | 03:17 daily | 5 articles, city pages first | AGENT_BRIEF.md, CONTENT_PLAN.md |
-| Local rates desk | 09:23 and 19:23 daily | Update shop rates in src/static/data/local-rates.json from official announcements | this file |
-| Site reliability | 07:37 daily | Check the live site, feeds, deploys and the latest commits; fix what is broken | this file |
-| Growth review, cloud backup | Sunday 17:19 | Web search visibility check when the live review did not run; complements it |
-| SEO maintainer | Friday 04:41 | Expand thin guides, re-check old facts, check feeds | AGENT_BRIEF.md |
-| Growth review, live | Sunday 10:47 reminder to the owner; run in the main chat with the owner's Chrome | Read Google Search Console, steer the content plans to what earns impressions | this file |
-| CEO weekly report | Monday 09:07 | Report to the owner: output, health, growth, decisions | this file |
+## Organisation
+The company runs as 30 scheduled agents. The full roster, schedules and charters are in `ops/AGENTS.md`; how they work and talk to each other is in `ops/PROTOCOL.md`; today's priorities are in `ops/BOARD.md`. **Every agent, including the original nine, follows ops/PROTOCOL.md on every run**: read the board and its inbox first, write `ops/status/<ID>.md` at the end, and send findings to A09 (chief of staff). Agent IDs for the original agents: A01 market brief desk, A02 how-to guide writer, A03 article writer, A04 Bangladesh rates desk, A05 site reliability, A06 weekly SEO maintainer, A07 growth review (cloud), A08 CEO weekly report. The Sunday live growth review with the owner's Chrome runs in the main chat.
 
 ## Goals and KPIs
 - Indexed pages in Google (Search Console, Pages report) and Bing.
@@ -61,6 +51,7 @@ Next, needing the owner's identity or bank details (agents must never sign up or
 Rules: every paid placement is labelled; sponsors never influence prices, tools or the market analysis; no "buy now" language even in sponsored slots.
 
 ## CEO log
+- 2026-12-09: Expanded to 30 agents with a shared message board, task queue and status files under ops/. Netlify now skips deploys when only ops/ or docs change.
 - 2026-12-07 (CEO weekly, first review): Week output: 25 commits since launch on 6 December. Agents so far: guide writer 1 run (10 how-to guides), article writer 1 run (5 city pages), market brief desk 2 briefs; local rates desk and site reliability had no commits yet (first runs were due after this review or found nothing). Totals: 31 guides and articles in build/articles (10 more registered in content_guides.py), 115 pages built, 2 daily report pages, 84 unchecked topics in CONTENT_PLAN.md and 40 in GUIDES_PLAN.md. Build, checks and calculator tests pass. Live page fetch was blocked in this run (fetch permission not answered), so live health was not confirmed. Visibility: web search shows no pages from the domain yet and the brand name returns only the unrelated Tally gold money app. Decisions: (1) currency price pages and the /gold-price/ hub now list the city rate pages for that currency automatically, so every new city page gets internal links from a strong page; (2) SIGNAL_BRIEF.md now requires primary or established sources, after the latest brief cited a small blog for the Fed rate odds; (3) content plans left in their current order until Search Console shows traction.
 - 2026-12-07: Revenue launch: partner packages page with enquiry form, free gold price widget, sponsored slots on city pages.
 - 2026-12-06: Launched two flagship tools on the homepage, Gold Market Signal, daily writers (15 a day), Search Console verified and sitemap submitted (93 pages found), IndexNow on deploy, llms.txt, facts page, city page plan, daily report archive, local rates file.
