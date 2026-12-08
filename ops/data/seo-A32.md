@@ -1,0 +1,25 @@
+# A32 audit log (Senior International and Local SEO Specialist)
+
+## 2026-12-09T03:00Z (first run)
+- Finding: /gold-price/pkr/, /sar/ and /gbp/ read as one template with the currency swapped (3 short generic paras, 2 FAQs, no source links). These pages own the country queries ("gold rate in Pakistan", "gold price in Saudi Arabia", "gold price UK") after A31 folded 15 "explained" guides into them.
+  Action (P1 task from A31, part 1 of 15): rewrote paras and added FAQs with linked primary sources.
+  - PKR: 24K tola rate and karat derivation (0.9167, 0.875, 0.75), tola/10 g conversion, sarafa associations, Competition Commission of Pakistan report 26 Nov 2025 (rates set by associations, over 90% informal, 60 to 90 t a year, weak hallmarking), sales tax in Eighth Schedule of Sales Tax Act 1990 (rate left out: only a 2019 source found; task to A11). FAQs 2 to 4.
+  - SAR: per gram pricing, price build, ZATCA investment metals guideline Issue 2 May 2026 (99%, tradable, jewellery 15%), Law of Precious Metals marks and 11 Oct 2025 amendments, link to the Saudi buying guide. FAQs 2 to 3.
+  - GBP: LBMA Gold Price 10:30 and 15:00 UK time by IBA, Hallmarking Act (1 g, three marks, four assay offices), HMRC Notice 701/21 definitions (995 bars, 900 coins after 1800, 180%) and 701/21A list. FAQs 2 to 4.
+  Expected effect: unique, citable local facts on three country pillars; better match for "VAT on gold UK/Saudi", "LBMA gold price time", "tola rate to gram".
+- Finding: no hreflang anywhere. Correct for now: the site has one English URL per page and no language or regional alternates, so hreflang would add nothing. Geo signals come from local units, currency, local sources and city names on each page. Revisit only if A12 ships translated pages (then reciprocal hreflang plus x-default).
+- Finding: city pages exist only for BD (2), PK (2), IN (6). None for the Gulf, Turkey, Malaysia, Singapore, Nigeria, Kenya, UK, US. Dubai intent is owned by /gold-price/aed/ (h1 "Gold rate in Dubai today"). Saudi, Qatar, Kuwait, Bahrain rates are national, so city pages there would be near duplicates of the currency page: do not build them without distinct local facts.
+
+## Market map (owner page per local query)
+| Market | Local query forms | Owner page | Gap |
+|---|---|---|---|
+| Bangladesh | gold price in BD, vori/bhori rate, BAJUS rate | /gold-price/bdt/, Dhaka, Chattogram pages | Sylhet only if distinct facts |
+| India | gold rate today, 22 carat rate per 10 grams, 916 gold rate, city rates | /gold-price/inr/, 6 city pages | Bengaluru, Ahmedabad, Pune |
+| Pakistan | gold rate in Pakistan, tola rate, sarafa rate | /gold-price/pkr/, Karachi, Lahore | Islamabad only with distinct facts |
+| UAE | gold rate in Dubai, 22K rate Dubai, gold rate per tola Dubai | /gold-price/aed/ | country query "gold price UAE" shares the page (fine) |
+| Saudi | gold price in Saudi Arabia, 21 carat price, Saudi gold | /gold-price/sar/, /gold-price/21k/ | none |
+| Malaysia | harga emas hari ini, emas 916 | /gold-price/myr/ | Malay keyword map with A12 |
+| Singapore | gold price Singapore, 916 gold price | /gold-price/sgd/ | none |
+| Türkiye | gram altın, çeyrek altın, 22 ayar | /gold-price/try/ | Grand Bazaar (Kapalıçarşı) rates page, Turkish keyword map with A12 |
+| Nigeria, Kenya | gold price per gram in naira/shillings | /gold-price/ngn/, /kes/ | thin pages, country sections due |
+| UK, US, CA, AU | gold price per gram, 9ct/14k/10k gold price, scrap gold price | currency and karat pages | 9ct and 10k scrap value pages (check plans) |
