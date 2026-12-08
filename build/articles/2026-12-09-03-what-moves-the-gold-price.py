@@ -1,0 +1,62 @@
+_dr = [
+    ["Central bank buying", "Central banks bought 1,050.8 t in 2023 and 1,044.6 t in 2024, above 1,000 t for the third year in a row", "World Gold Council"],
+    ["Investment flows (ETFs)", "Gold ETF holdings fell by 244.2 t in 2023 and were almost unchanged in 2024 (minus 6.8 t)", "World Gold Council"],
+    ["The price itself", "The LBMA price averaged US$1,940.5/oz in 2023 and US$2,386.2/oz in 2024, with 40 record highs in 2024", "World Gold Council"],
+    ["Crisis demand", "Gold rose 25% in US dollar terms in 2020, the year of the pandemic", "World Gold Council"],
+    ["Local import duty", "India cut gold duty from 15% to 6% from 24 July 2024; the Indian price fell 7% after the budget", "World Gold Council"],
+]
+_fx_rows = []
+for _r in (84.0, 88.4, 92.0):
+    _fx_rows.append([f"₹{_r:.2f}", money(g()), f"₹{g() * _r:,.0f}", f"₹{g() * _r * 10:,.0f}"])
+
+guide("what-moves-the-gold-price", "What affects the price of gold? The main drivers", "What moves the gold price",
+      "What affects the price of gold: interest rates and the Fed, the US dollar, central bank buying, ETF flows, crises, and local duty and currency, with examples.",
+      "bill", 9, f'''
+<p><strong>The price of gold is set by supply and demand in the world market, and the forces that move that demand most are interest rates, the US dollar, central bank buying, investment flows and fear during crises.</strong> The price you pay locally then also moves with your currency and your country's duty and taxes. This guide explains each driver with a dated example from primary sources. It does not forecast prices.</p>
+
+<h2>The drivers at a glance</h2>
+{tbl(["Driver", "A dated example", "Source"], _dr, "Gold price drivers with sourced examples")}
+<p>Gold has a small and steady supply. According to the Banque de France, mining provided about 75% of supply in 2023 and recycling about 25%. Because new supply changes slowly, most short term moves in price come from changes in demand.</p>
+
+<h2>Interest rates and the Federal Reserve</h2>
+<p>Gold pays no interest. When interest rates after inflation, known as real rates, are high, holding gold means giving up a real return elsewhere, and when they are low or negative that cost falls. This is why markets watch decisions by the US Federal Reserve so closely. The World Gold Council's 2021 analysis of data since 1970 found that gold's average annual real return was 6.10% when US real rates were between 0% and 2.5%, and minus 0.60% when they were above 2.5%. It concluded that real rates would need to rise above 2.5% to have a meaningful long term negative effect on gold.</p>
+<p>The link is not fixed. The Banque de France noted in September 2024 that rising real rates, falling inflation and a strong dollar should have pulled gold down, yet the price rose, and that the correlation with US real rates had broken down since the start of the war in Ukraine. It put the rise down to buying by central banks and individuals during high geopolitical tension. Our <a href="/gold-market-signal/">Gold Market Signal</a> from our analysis desk tracks rates, the dollar and other inputs each day.</p>
+
+<h2>The US dollar</h2>
+<p>Gold is priced in US dollars per troy ounce. When the dollar weakens, gold becomes cheaper for buyers using other currencies, and the dollar price tends to rise; when the dollar strengthens, the reverse tends to happen. The World Gold Council has shown a consistently negative correlation between gold and the US dollar using weekly data from January 1971 to March 2018. A tendency is not a rule, and the two can move together in a crisis.</p>
+
+<h2>Central bank buying</h2>
+<p>Central banks hold gold as a reserve asset that carries no default risk. Their buying has become one of the largest sources of demand. The World Gold Council reports that central banks bought 1,050.8 tonnes in 2023 and 1,044.6 tonnes in 2024, the third year in a row above 1,000 tonnes. The Banque de France found that central bank demand doubled between March 2021 and March 2023, led by Russia and China, and noted that the US dollar's share of global central bank reserves had fallen to 59%, a 25 year low according to the IMF.</p>
+
+<h2>Investment demand and ETFs</h2>
+<p>Exchange traded funds that hold physical gold let investors move large sums quickly, so their flows can push the price either way. In 2023 holdings fell by 244.2 tonnes as investors sold. In 2024 they were almost unchanged, the first year since 2020 without heavy outflows, according to the World Gold Council. Bar and coin buying, especially in China and India, is the other large part of investment demand. Our guide to <a href="/guides/gold-etfs-explained/">gold ETFs</a> explains how they work.</p>
+
+<h2>Crises, inflation and uncertainty</h2>
+<p>Gold is widely held as a store of value, so demand often rises when markets, banks or governments look fragile. The World Gold Council recorded a 25% rise in the dollar gold price in 2020, the year of the pandemic, followed by a fall of about 5% in early 2021 as rates rose. Inflation can lift gold when it lowers real rates, but the effect depends on what interest rates do at the same time.</p>
+
+<h2>Local duty, tax and currency</h2>
+<p>Two prices can move in different directions: the world price in dollars, and your local price. Your local price also changes when your currency moves against the dollar, and when your government changes import duty or tax.</p>
+<p>India gives a clear example. The 2024 to 2025 Union Budget cut customs duty on gold from 15% to 6%, effective 24 July 2024, which the World Gold Council called the sharpest cut on record. The Indian price fell 7% after the budget while the world price did not. In May 2026 the duty was raised back to 15%, which lifted the Indian price against the world price. See <a href="/guides/gold-rate-in-mumbai-today/">the gold rate in Mumbai</a> for how this shows in local rates, and <a href="/guides/is-gold-cheaper-in-dubai/">is gold cheaper in Dubai?</a> for how duty changes compare across countries.</p>
+<p>The currency effect alone is simple arithmetic. The table holds our <strong>example</strong> dollar price of {money(g())} per gram fixed and changes only the rupee rate.</p>
+{tbl(["USD to INR", "24K per gram in USD (example)", "24K per gram in INR", "Per 10 g in INR"], _fx_rows, "Example: the same dollar price at three rupee rates")}
+<p>A 4% fall in the rupee raises the local price by about 4% even when the world price does not move. The same applies to the pound, the naira, the lira or any currency not pegged to the dollar. Gulf currencies such as the dirham and the riyal are pegged to the dollar, so their gold prices track the dollar price closely.</p>
+
+<h2>How to follow these drivers</h2>
+<p>You do not need to watch every indicator. Our <a href="/gold-market-report/">daily gold market report</a> records what moved the price each day, with sources, and the <a href="/guides/gold-spot-price-explained/">spot price guide</a> explains the benchmark itself. To see your local price, use the <a href="/gold-price/">live gold price</a> in 36 currencies, and read <a href="/guides/how-to-track-the-gold-price/">how to track the gold price</a> for the benchmarks banks and dealers use. None of these tools tell you whether to buy or sell. For personal decisions, speak to a licensed adviser.</p>
+
+<h2>Sources</h2>
+<ul class="sm">
+<li>World Gold Council, Gold Demand Trends full year 2024 (5 February 2025): central bank purchases, ETF flows, LBMA averages and record highs.</li>
+<li>World Gold Council, Investment Update, April 2021: gold returns by real rate level and 2020 performance.</li>
+<li>World Gold Council, Investment Update, April 2018: correlation between gold and the US dollar.</li>
+<li>World Gold Council, Gold Focus, 26 July 2024: Indian gold import duty cut and price reaction.</li>
+<li>Banque de France, "How can we account for the increase in the price of gold?", Eco Notepad No. 365, 13 September 2024.</li>
+</ul>''',
+      faqs=[("What is the biggest factor in the price of gold?", "No single factor always dominates. Interest rates and the US dollar have long been the main influences, but from 2022 central bank buying above 1,000 tonnes a year became a major source of demand, according to the World Gold Council."),
+            ("Why does gold go up when interest rates fall?", "Gold pays no interest, so lower real interest rates reduce the return given up by holding it. The link is a tendency, and the Banque de France found it broke down after the start of the war in Ukraine."),
+            ("Why is gold priced in US dollars?", "The world market trades gold in US dollars per troy ounce, so a weaker dollar makes gold cheaper in other currencies and a stronger dollar makes it dearer."),
+            ("Why did my local gold price rise when the world price did not?", "Your currency may have weakened against the dollar, or your government may have raised duty or tax. India's duty rise to 15% in May 2026 lifted local prices against the world price."),
+            ("Can anyone predict the gold price?", "No one can reliably predict it. Gold Tally International explains what has moved the price in the past and does not publish forecasts.")],
+      tools=[("/gold-market-signal/", "Gold Market Signal"), ("/gold-price/", "Live gold price"), ("/gold-market-report/", "Daily gold market report")],
+      keyfigs=[("Central bank buying 2024", "1,044.6 t"), ("LBMA average 2024", "US$2,386/oz"), ("Record highs in 2024", "40")],
+      date="2026-12-09")

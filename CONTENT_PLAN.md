@@ -6,9 +6,9 @@ Order = expected search demand and fit with existing tools. Each guide must link
 
 ## Pillar pages (A31, 2026-12-08: write these before anything else)
 A pillar covers a whole topic cluster and links to every guide in it (see the cluster list in ops/data/seo-roadmap.md). The hub and every guide in the cluster link up to the pillar automatically once it is published (build/content_guides.py TOPICS).
-- [ ] gold-karats-explained | "gold karat chart" | 24K to 9K: purity %, fineness marks (999, 916, 875, 750, 585, 417, 375), where each is sold, colour and durability, value per gram of each relative to 24K in one table; link every karat guide and /gold-price/<karat>/ page | tools: Karat and Purity, karat price pages
-- [ ] gold-weight-units-around-the-world | "gold weight units" | tola, tael, baht, pawn, bhori, mithqal, chi | tools: Unit Converter (units pillar: link every unit guide and the facts page)
-- [ ] what-moves-the-gold-price | "what affects the price of gold" | US dollar, real interest rates and Fed decisions, central bank buying, ETF flows, inflation, crises, local duty and currency; each driver explained with a sourced past example, no predictions; link the spot price guide, the Gold Market Signal and the daily reports | tools: Gold Market Signal, Live Gold Price
+- [x] gold-karats-explained | "gold karat chart" | 24K to 9K: purity %, fineness marks (999, 916, 875, 750, 585, 417, 375), where each is sold, colour and durability, value per gram of each relative to 24K in one table; link every karat guide and /gold-price/<karat>/ page | tools: Karat and Purity, karat price pages
+- [x] gold-weight-units-around-the-world | "gold weight units" | tola, tael, baht, pawn, bhori, mithqal, chi | tools: Unit Converter (units pillar: link every unit guide and the facts page)
+- [x] what-moves-the-gold-price | "what affects the price of gold" | US dollar, real interest rates and Fed decisions, central bank buying, ETF flows, inflation, crises, local duty and currency; each driver explained with a sourced past example, no predictions; link the spot price guide, the Gold Market Signal and the daily reports | tools: Gold Market Signal, Live Gold Price
 
 ## City pages (high search demand; write these first)
 Each city page must be genuinely local: the body that sets or publishes local rates, the main gold markets or districts by name, local units, taxes and customs points that apply, how shops there price making charges, with sources. Put `live("<CUR>", "<City>")` near the top and `featured("<page-slug>")` right after it. Never publish a page that only swaps the city name.
@@ -22,8 +22,8 @@ Each city page must be genuinely local: the body that sets or publishes local ra
 - [x] gold-rate-in-kerala-today | "gold rate in Kerala today" | per pavan (8 g), AKGSMA rates, GST | tools: INR page
 - [x] gold-rate-in-hyderabad-today | "gold rate in Hyderabad today" | rates, markets, GST | tools: INR page
 - [x] gold-rate-in-kolkata-today | "gold rate in Kolkata today" | rates, Bowbazar, GST | tools: INR page
-- [ ] gold-rate-in-abu-dhabi-today | "gold rate in Abu Dhabi today" | rates, souks, VAT and refunds | tools: AED page
-- [ ] gold-rate-in-sharjah-today | "gold rate in Sharjah today" | rates, Central Souk, VAT | tools: AED page
+- [x] gold-rate-in-abu-dhabi-today | "gold rate in Abu Dhabi today" | rates, souks, VAT and refunds | tools: AED page
+- [x] gold-rate-in-sharjah-today | "gold rate in Sharjah today" | rates, Central Souk, VAT | tools: AED page
 - [ ] gold-rate-in-riyadh-today | "gold price in Riyadh today" | 21K per gram, VAT, markets | tools: SAR page
 - [ ] gold-rate-in-jeddah-today | "gold price in Jeddah today" | 21K per gram, Balad souk, VAT | tools: SAR page
 - [ ] gold-rate-in-doha-today | "gold rate in Doha today" | rates, Gold Souq, no VAT status with source | tools: QAR page

@@ -1,0 +1,74 @@
+_kc = [
+    (24, "999 or 999.9", 1.0, "Bars and coins worldwide; some plain jewellery in China, Hong Kong and India"),
+    (23, "958", 23 / 24, "Thai jewellery and bars (96.5%); a BIS grade in India"),
+    (22, "916", 0.9167, "South Asian, Gulf and UK jewellery; sovereigns, Krugerrands, Eagles"),
+    (21, "875", 0.875, "Saudi Arabia, the Gulf and Egypt"),
+    (20, "833", 20 / 24, "A BIS grade in India; less common elsewhere"),
+    (18, "750", 0.75, "Gem set and designer jewellery worldwide"),
+    (14, "585", 0.585, "United States and Europe; a Dubai rate since November 2025"),
+    (10, "417", 0.417, "United States, the lowest karat sold there as gold"),
+    (9, "375", 0.375, "United Kingdom, Ireland and Australia"),
+]
+_kc_rows = [[f"{k}K", m, f"{p * 100:.2f}%".replace(".00%", "%"), f"{p * 100:.1f}%", money(SPOT / OZT * p), w] for k, m, p, w in _kc]
+
+guide("gold-karats-explained", "Gold karat chart: 24K to 9K purity and value", "Gold karat chart",
+      "Gold karat chart from 24K to 9K: purity, hallmark numbers, where each karat is sold, colour and strength, and how much each is worth per gram against 24K.",
+      "karat", 9, EX + f'''
+<p><strong>A karat is one part in 24, so the karat number tells you how much of a piece is pure gold: 24K is pure gold, 22K is 91.67% gold, 18K is 75% and 9K is 37.5%.</strong> Hallmarks give the same figure in parts per thousand, which is why 22K is stamped 916 and 18K is stamped 750. The value of gold jewellery follows its purity, so a gram of 18K holds three quarters of the gold in a gram of 24K.</p>
+
+<h2>The gold karat chart</h2>
+<p>The table lists every karat in common use, its fineness mark, its share of pure gold, its value per gram as a share of 24K, and where it is mostly sold. The last price column applies our <strong>example</strong> spot price to show the method.</p>
+{tbl(["Karat", "Fineness mark", "Pure gold", "Value vs 24K", "Gold value per gram (example)", "Where it is mostly sold"], _kc_rows, "Gold karat chart, 24K to 9K")}
+<p>For today's figures in your currency, open the price page for each karat: <a href="/gold-price/24k/">24K</a>, <a href="/gold-price/22k/">22K</a>, <a href="/gold-price/21k/">21K</a>, <a href="/gold-price/18k/">18K</a>, <a href="/gold-price/14k/">14K</a>, <a href="/gold-price/10k/">10K</a> and <a href="/gold-price/9k/">9K</a>. The <a href="/tools/karat-purity-converter/">karat and purity converter</a> works out any other figure.</p>
+
+<h2>How karat and fineness relate</h2>
+<p>Fineness is karat divided by 24, times 1,000. 18 ÷ 24 × 1,000 = 750, so an 18K ring carries a 750 mark. The 22K mark is rounded: 22 ÷ 24 is 0.91666, which the UK Hallmarking Act 1973 writes as 916.6 and stamps as 916. A 24K item is not always 1,000: bullion is usually 999.9 or 999, and the London Bullion Market Association accepts large Good Delivery bars from 995. Our <a href="/guides/gold-facts-and-figures/">gold facts and figures</a> page has every standard purity and unit in one place.</p>
+
+<h2>Who sets the legal standards</h2>
+<ul>
+<li><strong>United Kingdom.</strong> Schedule 2 of the Hallmarking Act 1973 sets six standards of fineness for gold: 375, 585, 750, 916, 990 and 999. Items of 1 gram or more described as gold must carry a hallmark from one of the four UK assay offices in Birmingham, Edinburgh, London and Sheffield.</li>
+<li><strong>India.</strong> The Bureau of Indian Standards hallmarks gold to IS 1417, which was amended to allow six grades: 14, 18, 20, 22, 23 and 24 carat. Our guide to <a href="/guides/check-bis-hallmark-huid/">checking a BIS hallmark and HUID</a> explains the marks.</li>
+<li><strong>United States.</strong> The Federal Trade Commission's Jewelry Guides (16 CFR Part 23) say the word "gold" alone should only describe 24 karat gold, and an alloy should carry its karat before the word, as in "14 Karat Gold". Gold plate and gold filled marks must use an alloy of at least 10 karat.</li>
+<li><strong>Thailand.</strong> The standard fineness is 965, or 96.5%, which BullionStar notes is commonly called 23 karat. The Gold Traders Association publishes prices for 965 and 9999 gold.</li>
+</ul>
+
+<h2>Colour and strength by karat</h2>
+<p>Pure gold is deep yellow and soft. The metals added to make a lower karat, usually silver, copper and zinc, make the alloy harder and change its colour. Copper warms it towards red, which is how rose gold is made, and nickel or palladium with rhodium plating gives white gold. As a rule of thumb:</p>
+<ul>
+<li><strong>24K and 23K</strong> are the richest yellow and scratch and bend easily, so they suit bars, coins and plain heavy pieces.</li>
+<li><strong>22K and 21K</strong> keep a strong yellow and are hard enough for bangles and chains worn daily, which is why they dominate in South Asia and the Gulf.</li>
+<li><strong>18K</strong> holds stones securely and comes in yellow, white and rose. It is the usual choice for diamond rings.</li>
+<li><strong>14K, 10K and 9K</strong> are paler and the most hard wearing, and cost far less per gram because most of the metal is not gold.</li>
+</ul>
+<p>Our comparisons of <a href="/guides/22k-vs-24k-gold/">22K vs 24K</a> and <a href="/guides/18k-vs-14k-gold/">18K vs 14K</a> go into price, durability and resale for each pair.</p>
+
+<h2>How much is each karat worth?</h2>
+<p>The gold in a piece is worth its weight times its purity times the price of pure gold. A 10 g bracelet in 22K holds 9.167 g of pure gold; the same bracelet in 14K holds 5.85 g. That is why the "Value vs 24K" column above is all you need to compare karats: at any price, a gram of 21K is worth 87.5% of a gram of 24K.</p>
+{tbl(["10 g item in", "Pure gold inside", "Gold value (example)"], [[f"{k}K", f"{10 * p:.3f} g", money(10 * SPOT / OZT * p)] for k, _m, p, _w in _kc if k in (24, 22, 21, 18, 14, 9)], "Pure gold in a 10 gram item by karat")}
+<p>What you pay in a shop is higher than this, because jewellery adds a making charge and often tax, and what a buyer pays you is lower, because they deduct refining and margin. See <a href="/guides/how-jewellery-prices-are-calculated/">how jewellery prices are calculated</a> and <a href="/guides/how-to-sell-gold-safely/">how to sell gold safely</a>. To value a piece you own, use the <a href="/tools/gold-value-calculator/">gold value calculator</a>.</p>
+
+<h2>Guides to each karat</h2>
+<ul>
+<li><a href="/guides/what-is-916-gold/">What is 916 gold?</a> The 22K mark in India, the Gulf and the UK.</li>
+<li><a href="/guides/21k-gold-explained/">21K gold explained</a>: the Saudi and Egyptian standard.</li>
+<li><a href="/guides/how-much-is-a-14k-gold-chain-worth/">How much is a 14K gold chain worth?</a></li>
+<li><a href="/guides/gold-hallmarks-explained/">Gold hallmarks: what 375, 585, 750, 916 and 999 mean</a></li>
+<li><a href="/guides/gold-plated-vs-gold-filled-vs-vermeil/">Gold plated vs gold filled vs vermeil</a>, for marks such as GP and GF that do not mean solid gold.</li>
+</ul>
+
+<h2>Sources</h2>
+<ul class="sm">
+<li>UK standards of fineness: Hallmarking Act 1973, Schedule 2 (legislation.gov.uk); weight exemptions and assay offices: Office for Product Safety and Standards, "Hallmarking is the law" guidance.</li>
+<li>Indian grades: Bureau of Indian Standards, hallmarking FAQ on IS 1417.</li>
+<li>US marking rules: Federal Trade Commission, Guides for the Jewelry, Precious Metals, and Pewter Industries, 16 CFR 23.3.</li>
+<li>Thai fineness and the Gold Traders Association: BullionStar, Thailand gold market.</li>
+<li>14K rates in Dubai: Khaleej Times, 29 November 2025, reporting Dubai Jewellery Group data.</li>
+</ul>''',
+      faqs=[("What does the karat number on gold mean?", "It is the number of parts of pure gold out of 24. 18K is 18 parts gold and 6 parts other metals, so it is 75% gold."),
+            ("Which karat is the purest gold?", "24K, which is pure gold. Bullion is usually 999.9 or 999 fine. Anything marked 22K or lower has other metals mixed in."),
+            ("Is 23K gold real gold?", "Yes. 23K is about 95.8% gold. In Thailand the standard is 96.5%, which is commonly called 23 karat, and India's BIS allows a 23 carat grade."),
+            ("What is the lowest karat that counts as gold?", "It depends on the country. The UK hallmarks gold from 9K (375). In the United States, 10K is the lowest karat commonly sold as gold, and the FTC requires gold plate and gold filled marks to use at least 10 karat alloy."),
+            ("Is 18K gold worth more than 14K?", "Per gram, yes. 18K holds 75% gold and 14K holds 58.5%, so a gram of 18K contains about 28% more gold.")],
+      tools=[("/tools/karat-purity-converter/", "Karat and Purity Converter"), ("/gold-price/22k/", "22K gold price"), ("/gold-price/18k/", "18K gold price"), ("/tools/gold-value-calculator/", "Gold Value Calculator")],
+      keyfigs=[("1 karat", "1/24 of the total"), ("22K", "91.67%, mark 916"), ("18K", "75%, mark 750")],
+      date="2026-12-09")

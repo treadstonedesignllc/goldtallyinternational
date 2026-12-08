@@ -148,7 +148,7 @@ guide("gold-hallmarks-explained", "Gold hallmarks: what 375, 585, 750, 916 and 9
 {tbl(["Mark", "Karat", "Pure gold", "Common in"], [["375", "9K", "37.5%", "United Kingdom, Ireland, Australia"], ["417", "10K", "41.7%", "United States, Canada"],
                                                ["585", "14K", "58.5%", "Worldwide"], ["750", "18K", "75%", "Worldwide, fine jewellery"], ["875", "21K", "87.5%", "Gulf states, Egypt"],
                                                ["916", "22K", "91.6% to 91.67%", "India, Pakistan, Bangladesh, Gulf"], ["999", "24K", "99.9%", "Bars, coins, some jewellery"], ["999.9", "24K", "99.99%", "Investment bars and coins"]], "Gold fineness marks")}
-<p>The <a href="/tools/karat-purity-converter/">karat and purity converter</a> turns any of these marks into a value per gram at today's price.</p>
+<p>The <a href="/tools/karat-purity-converter/">karat and purity converter</a> turns any of these marks into a value per gram at today's price, and the <a href="/guides/gold-karats-explained/">gold karat chart</a> compares every karat from 24K to 9K.</p>
 <h2>Karat marks</h2>
 <p>Alongside or instead of the fineness number you may see a karat mark: 14K, 14KT, 18ct or 22K. "K" and "KT" are common in North America, Asia and the Gulf; "ct" is common in the United Kingdom and Australia. Karat marks alone are applied by the maker. Many countries also have an independent testing system that adds its own marks.</p>
 <h2>United Kingdom</h2>
@@ -187,7 +187,7 @@ guide("tola-to-grams", "Tola to grams: 1 tola = 11.6638 grams", "Tola to grams",
 <p>The tola was standardised at 180 grains under British rule in the nineteenth century, which works out to exactly three eighths of a troy ounce. It remains the everyday unit for gold in Pakistan and Nepal, and it is widely understood in India, Bangladesh (where it is often called a bhori or vori), and among South Asian communities in the Gulf.</p>
 {tbl(["Tola", "Grams", "24K value (example)", "22K value (example)"], tola_rows, "Tola to grams")}
 {tbl(["Grams", "Tola"], gram_rows, "Grams to tola")}
-<p>For any other amount, the <a href="/tools/gold-unit-converter/">unit converter</a> handles tola, grams, troy ounces, pennyweight, kilos and tael in one step.</p>
+<p>For any other amount, the <a href="/tools/gold-unit-converter/">unit converter</a> handles tola, grams, troy ounces, pennyweight, kilos and tael in one step. For tael, baht, pawn, mithqal and other local units, see <a href="/guides/gold-weight-units-around-the-world/">gold weight units around the world</a>.</p>
 <h2>The ten tola bar</h2>
 <p>The ten tola bar, often called a TT bar, weighs 116.638 g and is one of the most traded gold bars in Dubai, India and Pakistan. It is usually 999 or 999.9 fine. Its price is close to ten times the 24K price per tola, plus a small premium for the bar itself.</p>
 <h2>Masha and ratti</h2>
@@ -358,7 +358,7 @@ guide("gold-spot-price-explained", "What is the spot price of gold?", "Spot pric
 <h2>Why you never pay exactly spot</h2>
 <p>Bars and coins cost spot plus a premium for manufacturing, distribution and the dealer's margin. Jewellery adds making charges and usually tax. When you sell, buyers pay below spot to cover refining and their margin. Spot is the reference that every one of these prices is measured against.</p>
 <h2>What moves the spot price</h2>
-<p>Interest rates, the US dollar, central bank buying, investment demand and world events all affect the price. Gold Tally International reports the price and its source; we do not forecast it.</p>
+<p>Interest rates, the US dollar, central bank buying, investment demand and world events all affect the price. Gold Tally International reports the price and its source; we do not forecast it. Our guide to <a href="/guides/what-moves-the-gold-price/">what affects the price of gold</a> explains each driver with past examples.</p>
 <p>To follow spot, the LBMA benchmark and local rates day to day, read <a href="/guides/how-to-track-the-gold-price/">how to track the gold price</a>, or <a href="/guides/how-to-set-a-gold-price-alert/">set a gold price alert</a> to be emailed at a target.</p>''',
       faqs=[("Is the spot price the price I pay?", "No. Spot is the wholesale price for pure gold. Retail buyers pay a premium, and sellers receive a little less than spot."),
             ("Why is the spot price quoted per troy ounce?", "The troy ounce of 31.1035 g is the traditional unit for precious metals and is used by every major market."),
