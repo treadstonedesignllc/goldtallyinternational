@@ -1,0 +1,189 @@
+{
+  "updated": "2026-12-08T00:21:00Z",
+  "price_note": "Spot gold was near $3,761.70 an ounce at 8:28 a.m. New York time on Monday 7 December, down 0.85% on the day, and Kitco's afternoon report had it still below $3,800 as a Wall Street selloff deepened.",
+  "fundamental": {
+    "score": 0.0,
+    "confidence": "Low"
+  },
+  "headline": "Gold holds below $3,800 as the Fed meeting opens with a quarter point rise expected",
+  "summary": "Gold fell on Monday to near $3,762 after touching $3,822.83 in Asian hours, its highest since 18 November, as the dollar held at its highest level this year. The Fed's meeting runs on 8 and 9 December, and CME FedWatch prices about a 97% chance of a 0.25 percentage point rate rise, so the projections for 2027 are the main unknown. China's central bank bought about 20 tonnes of gold in November, its 25th month of buying, and November's fall in US payrolls, expected index buying in January and the 11 December US funding deadline also support demand. Bullish and bearish factors carry equal weight, so the reading is 0.00 with low confidence. US consumer prices for November follow on 10 December.",
+  "factors": [
+    {
+      "name": "US interest rates",
+      "direction": "bearish",
+      "weight": 3,
+      "detail": "Markets largely expect a 0.25 percentage point Fed rate rise at the 8 to 9 December meeting, Reuters reported on 7 December, and CME FedWatch put the chance at about 97%, with 3% for a 0.5 point rise. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
+      "source": {
+        "title": "MarketScreener (Reuters): Gold falls as firm dollar shifts focus to Fed meeting",
+        "url": "https://www.marketscreener.com/news/gold-falls-as-firm-dollar-shifts-focus-to-fed-meeting-ce7851d2d08ff120"
+      }
+    },
+    {
+      "name": "The US dollar",
+      "direction": "bearish",
+      "weight": 2,
+      "detail": "The US dollar held firm at its highest level this year on Monday 7 December, Reuters reported. A strong dollar makes gold more expensive for buyers using other currencies and usually weighs on the price.",
+      "source": {
+        "title": "Kitco (Reuters): Gold eases after touching two-week high, Fed meeting in spotlight",
+        "url": "https://www.kitco.com/news/off-the-wire/2026-12-07/gold-eases-after-touching-two-week-high-fed-meeting-spotlight"
+      }
+    },
+    {
+      "name": "Central bank buying",
+      "direction": "bullish",
+      "weight": 2,
+      "detail": "China's central bank bought roughly 20 tonnes of gold in November, its 25th straight month of buying, lifting its additions this year to 149 tonnes and its holdings to 2,455 tonnes, according to World Gold Council figures reported by Kitco on 7 December. Poland's central bank governor said he sees no reason to stop buying. Steady official buying supports demand.",
+      "source": {
+        "title": "Kitco: China extends gold-buying streak to 25 months as central bank demand remains strong",
+        "url": "https://www.kitco.com/news/article/2026-12-07/china-extends-gold-buying-streak-25-months-central-bank-demand-remains"
+      }
+    },
+    {
+      "name": "US jobs data",
+      "direction": "bullish",
+      "weight": 1,
+      "detail": "US nonfarm payrolls fell by 6,000 in November against expectations of a gain, and the unemployment rate was 4.0%. Reuters said the data raised questions about how much further the Fed will raise rates in 2027. Weaker hiring can limit the rate path.",
+      "source": {
+        "title": "Kitco: Gold, silver retreat as U.S. payrolls unexpectedly decline (Kitco AM Report)",
+        "url": "https://www.kitco.com/news/article/2026-12-07/gold-silver-retreat-us-payrolls-unexpectedly-decline-kitco-am-report"
+      }
+    },
+    {
+      "name": "Index rebalancing demand",
+      "direction": "bullish",
+      "weight": 1,
+      "detail": "Analysts expect robust buying of COMEX gold and silver around January's annual commodity index rebalancing, Reuters reported on 7 December. Index-related buying adds to demand for gold futures.",
+      "source": {
+        "title": "Kitco (Reuters): Gold eases after touching two-week high, Fed meeting in spotlight",
+        "url": "https://www.kitco.com/news/off-the-wire/2026-12-07/gold-eases-after-touching-two-week-high-fed-meeting-spotlight"
+      }
+    },
+    {
+      "name": "US government funding",
+      "direction": "bullish",
+      "weight": 1,
+      "detail": "US federal funding expires on Friday 11 December and a shutdown could begin on 12 December without new legislation. As of Monday 7 December no final agreement had been announced; Pentagon funding and limits on military operations against Iran are the main points in dispute. Shutdown risk usually adds to demand for safe assets.",
+      "source": {
+        "title": "Yahoo News (USA TODAY Network): When is the next vote on the government shutdown?",
+        "url": "https://www.yahoo.com/news/politics/articles/next-vote-government-shutdown-senate-135843624.html"
+      }
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-07",
+      "title": "Gold stays below $3,800 and silver slides as a Wall Street selloff deepens",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-07/gold-retreats-below-3800-silver-slides-wall-street-selloff-deepens-kitco-pm",
+      "impact": "bearish",
+      "why": "Gold held its losses through the US session while the dollar stayed near its high for the year."
+    },
+    {
+      "date": "2026-12-07",
+      "title": "China's central bank buys about 20 tonnes of gold in November, its 25th straight month",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-07/china-extends-gold-buying-streak-25-months-central-bank-demand-remains",
+      "impact": "bullish",
+      "why": "Official holdings rose to 2,455 tonnes; steady central bank buying is a source of demand."
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Poland's central bank governor says he sees no reason to stop buying gold",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-07/china-extends-gold-buying-streak-25-months-central-bank-demand-remains",
+      "impact": "bullish",
+      "why": "Poland is among the largest official buyers this year."
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Gold eases after touching $3,822.83, its highest since 18 November, as the dollar holds at a yearly high",
+      "source": "Kitco (Reuters)",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-07/gold-eases-after-touching-two-week-high-fed-meeting-spotlight",
+      "impact": "bearish",
+      "why": "A firm dollar and the expected Fed rate rise weighed on gold."
+    },
+    {
+      "date": "2026-12-07",
+      "title": "No final US funding deal announced with four days left before the 11 December deadline",
+      "source": "Yahoo News (USA TODAY Network)",
+      "url": "https://www.yahoo.com/news/politics/articles/next-vote-government-shutdown-senate-135843624.html",
+      "impact": "bullish",
+      "why": "Shutdown risk usually adds to demand for safe assets."
+    },
+    {
+      "date": "2026-12-04",
+      "title": "US payrolls fall by 6,000 in November against forecasts of a gain",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-07/gold-silver-retreat-us-payrolls-unexpectedly-decline-kitco-am-report",
+      "impact": "bullish",
+      "why": "Weaker hiring can limit how far the Fed raises rates in 2027."
+    }
+  ],
+  "calendar": [
+    {
+      "when": "2026-12-09T19:00:00Z",
+      "event": "US Federal Reserve rate decision (FOMC meeting 8 to 9 December)",
+      "country": "US",
+      "why": "The size of any rise and the projected path for 2027 can move gold sharply.",
+      "source": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    },
+    {
+      "when": "2026-12-09T19:30:00Z",
+      "event": "FOMC press conference",
+      "country": "US",
+      "why": "Comments on future rate rises often move the dollar and gold.",
+      "source": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    },
+    {
+      "when": "2026-12-10T13:30:00Z",
+      "event": "US consumer price index (CPI) for November",
+      "country": "US",
+      "why": "Hotter inflation supports more rate rises; cooler inflation eases pressure on gold.",
+      "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    },
+    {
+      "when": "2026-12-15T13:30:00Z",
+      "event": "US producer price index (PPI) for November",
+      "country": "US",
+      "why": "Producer prices feed into the inflation outlook that drives Fed rate expectations.",
+      "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    }
+  ],
+  "watch": [
+    "Whether the Fed raises by 0.25 or 0.5 percentage points on 9 December, and how many further rises its projections show for 2027.",
+    "US consumer prices for November on 10 December; a hotter reading would add to the case for more rate rises, a cooler one would ease it.",
+    "Whether Congress passes a funding bill or temporary extension before US government funding runs out on 11 December.",
+    "The dollar near its highest level this year, which raises the cost of gold for buyers in other currencies.",
+    "Central bank buying after China's 25th month of purchases, and COMEX buying ahead of January's commodity index rebalancing."
+  ],
+  "history": [
+    {
+      "updated": "2026-12-06T14:30:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-06T18:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-07T00:20:00Z",
+      "fundamental": 0.17
+    },
+    {
+      "updated": "2026-12-07T06:20:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-07T12:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-07T18:22:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T00:21:00Z",
+      "fundamental": 0.0
+    }
+  ]
+}
