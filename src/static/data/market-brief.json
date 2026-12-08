@@ -1,138 +1,130 @@
 {
-  "updated": "2026-12-08T06:35:00Z",
-  "price_note": "Spot gold was at $3,774.75 an ounce at 05:14 GMT on Tuesday 8 December, down 0.2% on the day, while US gold futures were up 0.4% at $3,799.75.",
+  "updated": "2026-12-08T12:20:00Z",
+  "price_note": "Spot gold was at $3,774.75 an ounce at 05:14 GMT on Tuesday 8 December, down 0.2% on the day, after reaching $3,822.83 on Monday, its highest level since 18 November.",
   "fundamental": {
     "score": 0.0,
     "confidence": "Low"
   },
-  "headline": "Gold steadies near $3,775 as the Fed's two-day meeting begins with a rate rise priced in",
-  "summary": "Spot gold was near $3,775 in Asian trade on Tuesday after falling in the previous session from its highest level in more than two weeks. The Fed's two-day meeting begins today and CME FedWatch prices a 95% chance of a 0.25 percentage point rate rise on 9 December, so the projections for 2027 are the main unknown. A firmer dollar and the expected rate rise weigh on gold, while China's 25th month of central bank buying, November's fall in US payrolls, expected index buying in January and the 11 December US funding deadline support demand. Bullish and bearish factors carry equal weight, so the reading is 0.00 with low confidence. US consumer prices for November follow on 10 December.",
+  "headline": "Gold holds below $3,800 as markets price a 94% chance of a Fed rate rise on Wednesday",
+  "summary": "Spot gold was near $3,775 on Tuesday after reaching its highest level since 18 November on Monday. CME FedWatch prices a 94% chance of a 0.25 percentage point Fed rate rise on 9 December and a 6% chance of a 0.5 point rise, and the US 10-year Treasury yield is above 5%, which weighs on gold. China's continued central bank buying, November's fall in US payrolls, lower near-term inflation expectations in a New York Fed survey and the risk of a US government shutdown after 11 December support demand. Bullish and bearish factors carry equal weight, so the reading is 0.00 with low confidence. The Fed decision on Wednesday and US consumer prices for November on Thursday are the next scheduled tests.",
   "factors": [
     {
       "name": "US interest rates",
       "direction": "bearish",
       "weight": 3,
-      "detail": "Markets price a 95% chance of a 0.25 percentage point Fed rate rise at the meeting that ends on 9 December and a 5% chance of a 0.5 point rise, according to the CME FedWatch Tool as reported by Reuters on 7 December. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
+      "detail": "Markets price a 94% chance of a 0.25 percentage point Fed rate rise at the meeting that ends on 9 December and a 6% chance of a 0.5 point rise, according to the CME FedWatch Tool as reported by Reuters on 8 December. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
       "source": {
-        "title": "Business Recorder (Reuters): Gold retreats from over two-week high; Fed decision in focus",
-        "url": "https://www.brecorder.com/news/40452400/gold-retreats-from-over-two-week-high-fed-decision-in-focus"
+        "title": "Business Recorder (Reuters): Gold holds steady as markets await Fed decision",
+        "url": "https://www.brecorder.com/news/40452596/gold-holds-steady-as-markets-await-fed-decision"
       }
     },
     {
-      "name": "The US dollar",
+      "name": "US Treasury yields",
       "direction": "bearish",
       "weight": 2,
-      "detail": "The US dollar index rose 0.1% to 104.76 by 05:14 GMT on Tuesday 8 December, Investing.com reported. A stronger dollar makes gold more expensive for buyers using other currencies and usually weighs on the price.",
+      "detail": "The US 10-year Treasury yield was 5.029% and the 2-year yield 4.809% in Asian trade on Monday 7 December, Dow Jones Newswires reported, citing Tradeweb. Higher yields raise the cost of holding gold.",
       "source": {
-        "title": "Investing.com: Gold prices mixed as investors weigh Fed outlook ahead of policy meeting",
-        "url": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-investors-weigh-fed-outlook-ahead-of-policy-meeting-5072260"
+        "title": "MarketScreener (Dow Jones Newswires): U.S. Treasury yields edge up, Fed's Wednesday policy decision awaited",
+        "url": "https://www.marketscreener.com/news/u-s-treasury-yields-edge-up-fed-s-wednesday-policy-decision-awaited-ce7851d3d98cff21"
       }
     },
     {
       "name": "Central bank buying",
       "direction": "bullish",
       "weight": 2,
-      "detail": "The People's Bank of China extended its gold buying to 25 consecutive months in November, and Investing.com said central bank purchases supported gold over the past two weeks. Steady official buying is a source of demand.",
+      "detail": "The People's Bank of China extended its gold buying streak in November, and China likely overtook France and Italy in the rankings of official gold reserves, Reuters reported on 8 December. Steady official buying is a source of demand.",
       "source": {
-        "title": "Investing.com: Gold prices mixed as investors weigh Fed outlook ahead of policy meeting",
-        "url": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-investors-weigh-fed-outlook-ahead-of-policy-meeting-5072260"
+        "title": "Business Recorder (Reuters): Gold holds steady as markets await Fed decision",
+        "url": "https://www.brecorder.com/news/40452596/gold-holds-steady-as-markets-await-fed-decision"
       }
     },
     {
       "name": "US jobs data",
       "direction": "bullish",
       "weight": 1,
-      "detail": "The US economy unexpectedly shed jobs in November, and after the report traders expect two more quarter point Fed rate rises in 2027, down from three, Reuters reported. A shorter expected path of rate rises tends to ease pressure on gold.",
+      "detail": "Gold gained 3.7% last week after data on Friday showed the US economy unexpectedly shed jobs in November, Reuters reported. Weaker jobs data tends to ease pressure for further rate rises.",
       "source": {
-        "title": "Business Recorder (Reuters): Gold retreats from over two-week high; Fed decision in focus",
-        "url": "https://www.brecorder.com/news/40452400/gold-retreats-from-over-two-week-high-fed-decision-in-focus"
+        "title": "Business Recorder (Reuters): Gold holds steady as markets await Fed decision",
+        "url": "https://www.brecorder.com/news/40452596/gold-holds-steady-as-markets-await-fed-decision"
       }
     },
     {
-      "name": "Index rebalancing demand",
+      "name": "Inflation expectations",
       "direction": "bullish",
       "weight": 1,
-      "detail": "Analysts expect January's annual commodity index rebalancing to support gold and silver, Reuters reported on 7 December. Index-related buying adds to demand for gold futures.",
+      "detail": "A New York Fed survey showed near-term inflation expectations retreated in November toward their levels before the Middle East war, Reuters reported on 8 December. Lower expected inflation weakens the case for more rate rises.",
       "source": {
-        "title": "Business Recorder (Reuters): Gold retreats from over two-week high; Fed decision in focus",
-        "url": "https://www.brecorder.com/news/40452400/gold-retreats-from-over-two-week-high-fed-decision-in-focus"
+        "title": "Business Recorder (Reuters): Gold holds steady as markets await Fed decision",
+        "url": "https://www.brecorder.com/news/40452596/gold-holds-steady-as-markets-await-fed-decision"
       }
     },
     {
       "name": "US government funding",
       "direction": "bullish",
       "weight": 1,
-      "detail": "US federal funding expires on Friday 11 December and a shutdown could begin on 12 December. In the latest report we found, updated 2 December, Congress had no final agreement and no announced vote date; senators were discussing an extension into February or March 2027, with Pentagon funding and limits on operations against Iran in dispute. Shutdown risk usually adds to demand for safe assets.",
+      "detail": "US federal funding expires on Friday 11 December. A Senate test vote on a stopgap bill planned for Monday evening was postponed, and Republican leaders in the House and Senate are divided on how to extend agency spending, Bloomberg Government reported on 7 December. Shutdown risk usually adds to demand for safe assets.",
       "source": {
-        "title": "Yahoo News (USA TODAY Network): Government shutdown 2026 latest updates",
-        "url": "https://www.yahoo.com/news/politics/articles/government-shutdown-2026-latest-updates-181031414.html"
+        "title": "Bloomberg Government: Senate punts test vote on stopgap as shutdown deadline nears",
+        "url": "https://news.bgov.com/bloomberg-government-news/senate-punts-test-vote-on-stopgap-as-shutdown-deadline-nears"
       }
     }
   ],
   "news": [
     {
       "date": "2026-12-08",
-      "title": "Gold trades mixed near $3,775 in Asia as the Fed's final meeting of the year begins",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-investors-weigh-fed-outlook-ahead-of-policy-meeting-5072260",
+      "title": "Gold holds steady in Asian trade after touching its highest level since 18 November",
+      "source": "Business Recorder (Reuters)",
+      "url": "https://www.brecorder.com/news/40452596/gold-holds-steady-as-markets-await-fed-decision",
       "impact": "neutral",
-      "why": "Spot gold slipped 0.2% while futures rose, with a rate rise fully priced in for December."
+      "why": "Spot gold was little changed at $3,785.74 at 01:52 GMT as markets waited for the Fed decision."
     },
     {
       "date": "2026-12-08",
-      "title": "Markets price a Fed rate rise as a certainty and tech shares lead a Wall Street selloff",
-      "source": "Investing.com (Reuters Morning Bid)",
-      "url": "https://www.investing.com/news/economy-news/morning-bid-the-fed-after-peak-trump-5072530",
+      "title": "CME FedWatch prices a 94% chance of a quarter point Fed rate rise this week",
+      "source": "Business Recorder (Reuters)",
+      "url": "https://www.brecorder.com/news/40452596/gold-holds-steady-as-markets-await-fed-decision",
       "impact": "bearish",
-      "why": "Reuters linked persistently high inflation to the effect of the Iran war on oil prices, which supports the case for higher rates."
+      "why": "Higher rates raise the cost of holding gold, which pays no interest."
     },
     {
       "date": "2026-12-08",
-      "title": "The dollar index rises 0.1% to 104.76 ahead of the Fed decision",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-investors-weigh-fed-outlook-ahead-of-policy-meeting-5072260",
-      "impact": "bearish",
-      "why": "A firmer dollar raises the cost of gold for buyers in other currencies."
-    },
-    {
-      "date": "2026-12-07",
-      "title": "Traders cut expected Fed rate rises in 2027 to two from three after November payrolls",
+      "title": "New York Fed survey shows near-term inflation expectations eased in November",
       "source": "Business Recorder (Reuters)",
-      "url": "https://www.brecorder.com/news/40452400/gold-retreats-from-over-two-week-high-fed-decision-in-focus",
+      "url": "https://www.brecorder.com/news/40452596/gold-holds-steady-as-markets-await-fed-decision",
       "impact": "bullish",
-      "why": "A shorter expected path of rate rises tends to ease pressure on gold."
+      "why": "Lower expected inflation weakens the case for further rate rises."
     },
     {
-      "date": "2026-12-07",
-      "title": "Gold retreats from its highest level in more than two weeks after a 3.7% weekly gain",
+      "date": "2026-12-08",
+      "title": "China likely overtakes France and Italy in gold reserve rankings after more buying in November",
       "source": "Business Recorder (Reuters)",
-      "url": "https://www.brecorder.com/news/40452400/gold-retreats-from-over-two-week-high-fed-decision-in-focus",
+      "url": "https://www.brecorder.com/news/40452596/gold-holds-steady-as-markets-await-fed-decision",
+      "impact": "bullish",
+      "why": "Central bank buying is a steady source of demand."
+    },
+    {
+      "date": "2026-12-08",
+      "title": "A selloff in technology shares prompts liquidity selling of gold as the dollar index edges up to 104.76",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-mixed-ahead-federal-101829821.html",
       "impact": "bearish",
-      "why": "The expected Fed rate rise drew selling after two weekly gains."
+      "why": "Selling to cover losses elsewhere and a firmer dollar can weigh on gold."
     },
     {
       "date": "2026-12-07",
-      "title": "China's central bank extends its gold buying to 25 consecutive months",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-investors-weigh-fed-outlook-ahead-of-policy-meeting-5072260",
+      "title": "Senate postpones a test vote on a stopgap funding bill ahead of the 11 December deadline",
+      "source": "Bloomberg Government",
+      "url": "https://news.bgov.com/bloomberg-government-news/senate-punts-test-vote-on-stopgap-as-shutdown-deadline-nears",
       "impact": "bullish",
-      "why": "Steady central bank buying is a source of demand."
+      "why": "Shutdown risk usually adds to demand for safe assets."
     },
     {
-      "date": "2026-12-02",
-      "title": "Analysts link gold's recent weakness to a hawkish Fed, higher yields and a stronger dollar",
-      "source": "Kitco",
-      "url": "https://www.kitco.com/news/article/2026-12-02/gold-risks-falling-low-3000s-hawkish-fed-fuels-us-dollar-rally-analysts",
+      "date": "2026-12-07",
+      "title": "US 10-year Treasury yield trades above 5% before the Fed decision",
+      "source": "MarketScreener (Dow Jones Newswires)",
+      "url": "https://www.marketscreener.com/news/u-s-treasury-yields-edge-up-fed-s-wednesday-policy-decision-awaited-ce7851d3d98cff21",
       "impact": "bearish",
-      "why": "Rising yields and a firmer dollar usually weigh on gold."
-    },
-    {
-      "date": "2026-12-02",
-      "title": "No final US funding deal as senators discuss an extension into early 2027",
-      "source": "Yahoo News (USA TODAY Network)",
-      "url": "https://www.yahoo.com/news/politics/articles/government-shutdown-2026-latest-updates-181031414.html",
-      "impact": "bullish",
-      "why": "Shutdown risk before the 11 December deadline usually adds to demand for safe assets."
+      "why": "Higher yields raise the cost of holding gold."
     }
   ],
   "calendar": [
@@ -156,21 +148,14 @@
       "country": "US",
       "why": "Hotter inflation supports more rate rises; cooler inflation eases pressure on gold.",
       "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
-    },
-    {
-      "when": "2026-12-15T13:30:00Z",
-      "event": "US producer price index (PPI) for November",
-      "country": "US",
-      "why": "Producer prices feed into the inflation outlook that drives Fed rate expectations.",
-      "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
     }
   ],
   "watch": [
     "Whether the Fed raises by 0.25 or 0.5 percentage points on 9 December, and how many further rises its projections show for 2027.",
     "US consumer prices for November on 10 December; a hotter reading would add to the case for more rate rises, a cooler one would ease it.",
-    "Whether Congress passes a funding bill or temporary extension before US government funding runs out on 11 December.",
-    "The dollar index near 104.8 and Treasury yields, which raise the cost of holding gold when they rise.",
-    "Central bank buying after China's 25th month of purchases, and futures buying ahead of January's commodity index rebalancing."
+    "Whether the Senate holds its postponed vote and Congress extends US government funding before it runs out on 11 December.",
+    "The US 10-year Treasury yield near 5% and the dollar index near 104.8, which raise the cost of holding gold when they rise.",
+    "Further central bank buying after China's purchases in November."
   ],
   "history": [
     {
@@ -203,6 +188,10 @@
     },
     {
       "updated": "2026-12-08T06:35:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T12:20:00Z",
       "fundamental": 0.0
     }
   ]
