@@ -448,6 +448,56 @@ for _f in sorted(_os.listdir(_AD)) if _os.path.isdir(_AD) else []:
     if _f.endswith(".py") and not _f.startswith("_"):
         exec(compile(open(_os.path.join(_AD, _f), encoding="utf-8").read(), _f, "exec"), globals())
 
+# ---------- topic clusters (owned by A31, see ops/data/seo-roadmap.md) ----------
+# Each guide is placed in one cluster by its slug. The pillar is the page that covers the whole topic;
+# every other guide in the cluster links up to it and to its siblings, and the hub lists clusters in this order.
+# The first pillar candidate that exists is used, so a planned pillar takes over as soon as it is published.
+import re as _re_t
+TOPICS = [
+    ("zakat", "Zakat and Islamic rules on gold", "Nisab, the 2.5% rate and worked examples, with the points where schools differ.",
+     ["zakat-on-gold-explained"], r"zakat|nisab|islamic|halal|riba"),
+    ("market", "How the gold price works", "Spot price, benchmarks, interest rates and the events that move the market.",
+     ["what-moves-the-gold-price", "gold-spot-price-explained"], r"spot-price|lbma|fed|interest|inflation|central-bank|history|moves|drivers|differ-by-country|track|alert"),
+    ("prices", "Gold prices by country and city", "How gold is priced where you live, with local units, taxes and the bodies that publish rates.",
+     ["/gold-price/"], r"gold-rate-in|gold-price-in|price-explained|priced-in|cheaper-in"),
+    ("testing", "Hallmarks, testing and fakes", "How to read hallmarks and assay cards, test purity and avoid fake gold and scams.",
+     ["how-to-tell-if-gold-is-real", "gold-hallmarks-explained"], r"hallmarks?|huid|real|fake|assay|tests?|xrf|magnet|marks|stamp|scams|purity"),
+    ("selling", "Selling, exchanging and gold loans", "What buyers deduct, how to compare offers and how exchange and gold loans work.",
+     ["how-to-sell-gold-safely"], r"sell|selling|buyback|exchange|scrap|dental|pawning|loan"),
+    ("storing", "Storing, insuring and inheriting gold", "Safes, vaults and bank lockers, insurance, records and dividing family gold.",
+     ["how-to-store-gold-safely"], r"store|storage|insure|inherit|inherited|divide|records|locker"),
+    ("investing", "Investing in gold", "Bars, coins, ETFs and savings plans compared on cost, regulation and risk.",
+     ["how-to-invest-in-gold"], r"invest|etfs?|savings|diversify|digital|silver-vs"),
+    ("jewellery", "Jewellery prices and value", "Making charges, the full jewellery bill and what a chain, ring or bangle is worth.",
+     ["how-jewellery-prices-are-calculated"], r"jewell?ery|making|chain|ring|bangle|necklace|wedding|bridal|clean|value|bill"),
+    ("karats", "Karats and purity", "What 24K, 22K, 21K, 18K, 14K and 9K mean, hallmark numbers and plated gold.",
+     ["gold-karats-explained", "22k-vs-24k-gold"], r"[0-9]+k|916|karats?|carat|white-gold|rose-gold|plated|filled|vermeil|chuk|traditional"),
+    ("units", "Gold units and weights", "Tola, vori, troy ounce, tael, baht, mithqal and grams, with exact conversions.",
+     ["gold-weight-units-around-the-world", "tola-to-grams"], r"tola|vori|bhori|ounce|grams?|mithqal|masha|ratti|pennyweight|baht|tael|sovereign|pawn|units|facts"),
+    ("buying", "Buying gold", "Where and how to buy bars, coins and jewellery, premiums, invoices, customs and VAT.",
+     ["how-to-buy-physical-gold"], r"buy|buying|premium|bars?|coins?|mint|customs|declare|travel|vat|allowance|bringing"),
+]
+_OTHER = ("other", "More gold guides", "Other guides from our editorial team.", [], r"$^")
+
+
+def topic_of(slug):
+    for t in TOPICS:
+        if _re_t.search(r"(?:^|-)(?:" + t[4] + r")(?:-|$)", slug):
+            return t
+    return _OTHER
+
+
+def pillar_of(t):
+    """Path and title of the pillar page for a topic, or None if no candidate exists yet."""
+    for c in t[3]:
+        if c.startswith("/"):
+            return c, "Live gold price today in 36 currencies"
+        x = next((g for g in G if g["slug"] == c), None)
+        if x:
+            return f"/guides/{c}/", x["title"]
+    return None
+
+
 # ---------- hub ----------
 def card(gd, light=False):
     return (f'<a class="gcard" href="/guides/{gd["slug"]}/"><div class="gart">{art.art_guide(gd["kind"])}</div>'
@@ -465,13 +515,28 @@ def newest(n=None):
 
 _ALL = newest()
 _AZ = sorted(G, key=lambda x: x["title"].lower())
+
+
+def _topic_sections():
+    out = []
+    for t in TOPICS + [_OTHER]:
+        items = [x for x in _AZ if topic_of(x["slug"])[0] == t[0]]
+        pl = pillar_of(t)
+        if not items and not pl:
+            continue
+        lis = []
+        if pl:
+            lis.append(f'<li><a href="{pl[0]}"><b>Start here: {pl[1]}</b></a></li>')
+        lis += [f'<li><a href="/guides/{x["slug"]}/">{x["title"]}</a></li>' for x in items if not pl or pl[0] != f'/guides/{x["slug"]}/']
+        out.append(f'<h3 id="topic-{t[0]}" class="mt2">{t[1]}</h3><p class="muted small">{t[2]}</p><ul class="az">{"".join(lis)}</ul>')
+    return "".join(out)
 page("/guides/", "Gold guides: prices, karats, zakat and selling", "Clear, sourced guides on gold prices, karats, hallmarks, tola and vori, jewellery pricing, zakat, buying and selling gold in every country.",
      f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>Gold guides</h1><p class="lede">Plain explanations with the working shown. Each guide links to the calculator that does the maths for you with today's price. New guides are added every day.</p></div>
 <div class="art">{art.art_karat()}</div></div></section>
 <section class="band band-ink"><div class="wrap"><div class="sec-head"><div><h2>How-to guides</h2><p>Step by step: investing in gold, buying bars and coins, storing and selling.</p></div></div>{cards([x for x in _ALL if x["cat"] == "howto"][:12])}</div></section>
 <section class="band"><div class="wrap"><div class="sec-head"><div><h2>Latest articles</h2><p>Prices, karats, hallmarks and local markets explained.</p></div><a class="btn" href="/guides/feed.xml">RSS feed</a></div>{cards([x for x in _ALL if x["cat"] != "howto"][:12])}</div></section>
-<section class="band band-cream2"><div class="wrap"><div class="sec-head"><div><h2>All {len(G)} guides, A to Z</h2></div></div>
-<ul class="az">{"".join(f'<li><a href="/guides/{x["slug"]}/">{x["title"]}</a></li>' for x in _AZ)}</ul></div></section>''',
+<section class="band band-cream2"><div class="wrap"><div class="sec-head"><div><h2>All {len(G)} guides by topic</h2><p>Each topic starts with the guide that covers it in full.</p></div></div>
+{_topic_sections()}</div></section>''',
      schema=[{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Gold Tally International guides", "url": DOMAIN + "/guides/",
               "hasPart": [{"@type": "Article", "headline": x["title"], "url": f'{DOMAIN}/guides/{x["slug"]}/'} for x in _ALL[:100]]}],
      crumbs=[(None, "Guides")], nav="guides", priority="0.8")
@@ -488,9 +553,24 @@ def more_links(slug):
     me = next((x for x in G if x["slug"] == slug), None)
     if not me:
         return ""
+    t = topic_of(slug)
+    pl = pillar_of(t)
+    out = []
+    if pl and pl[0] != f"/guides/{slug}/":
+        out.append(f'<li><a href="{pl[0]}"><b>{pl[1]}</b></a></li>')
+    for x in _related(slug)[:6 - len(out)]:
+        out.append(f'<li><a href="/guides/{x["slug"]}/">{x["title"]}</a></li>')
+    return "".join(out)
+
+
+def _related(slug):
+    """Other guides, same topic cluster first, then by shared words, excluding the cluster pillar."""
+    me = next((x for x in G if x["slug"] == slug), None)
     mw = _words(me)
-    ranked = sorted((x for x in G if x["slug"] != slug), key=lambda x: (-len(mw & _words(x)), x["seq"]))
-    return "".join(f'<li><a href="/guides/{x["slug"]}/">{x["title"]}</a></li>' for x in ranked[:6])
+    t = topic_of(slug)[0]
+    pl = pillar_of(topic_of(slug))
+    return sorted((x for x in G if x["slug"] != slug and (not pl or pl[0] != f'/guides/{x["slug"]}/')),
+                  key=lambda x: (topic_of(x["slug"])[0] != t, -len(mw & _words(x)), x["seq"]))
 
 
 def _rfc(d):
@@ -502,9 +582,12 @@ def keep_reading(slug):
     me = next((x for x in G if x["slug"] == slug), None)
     if not me:
         return ""
-    mw = _words(me)
-    ranked = sorted((x for x in G if x["slug"] != slug), key=lambda x: (-len(mw & _words(x)), x["seq"]))[:3]
-    lis = "".join(f'<li><a href="/guides/{x["slug"]}/">{x["title"]}</a></li>' for x in ranked)
+    t = topic_of(slug)
+    pl = pillar_of(t)
+    lis = ""
+    if pl and pl[0] not in (f"/guides/{slug}/", "/gold-price/"):
+        lis += f'<li>The full guide to {t[1][0].lower() + t[1][1:]}: <a href="{pl[0]}">{pl[1]}</a></li>'
+    lis += "".join(f'<li><a href="/guides/{x["slug"]}/">{x["title"]}</a></li>' for x in _related(slug)[:3])
     return f'<h2>Keep reading</h2><ul>{lis}<li><a href="/gold-price/">Live gold price today in 36 currencies</a></li></ul>'
 
 
@@ -514,3 +597,27 @@ def feed_xml():
                     f"<pubDate>{_rfc(x['date'])}</pubDate><description>{_e(x['desc'])}</description></item>" for x in _ALL[:50])
     return (f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>{BRAND} guides</title><link>{DOMAIN}/guides/</link>'
             f'<description>New gold guides from {BRAND}</description>{items}</channel></rss>\n')
+
+
+# Country cluster: the currency price page is the pillar for "gold price in <country>" and links down to every
+# guide written for that country (city pages are listed separately by content_prices.city_block).
+_COUNTRY_TOKENS = {
+    "USD": ["usa", "us", "united-states", "american"], "GBP": ["uk", "britain", "british"], "EUR": ["germany", "europe", "eu", "euro"],
+    "AED": ["dubai", "uae", "abu-dhabi", "sharjah"], "SAR": ["saudi", "saudi-arabia", "riyadh", "jeddah"], "INR": ["india", "indian", "bis", "huid"],
+    "BDT": ["bangladesh", "bajus", "vori", "bhori"], "PKR": ["pakistan"], "TRY": ["turkey"], "EGP": ["egypt", "egyptian"],
+    "MYR": ["malaysia"], "SGD": ["singapore"], "NGN": ["nigeria"], "CAD": ["canada"], "AUD": ["australia"],
+}
+
+
+def country_guides(code):
+    from registry import CURRENCIES
+    country = next((c for k, _, c in CURRENCIES if k == code), "")
+    toks = set(_COUNTRY_TOKENS.get(code, [])) | {_re_t.sub(r"[^a-z]+", "-", country.lower()).strip("-")}
+    toks.discard("")
+    rx = _re_t.compile(r"(?:^|-)(?:" + "|".join(_re_t.escape(t) for t in sorted(toks)) + r")(?:-|$)")
+    items = [x for x in _AZ if rx.search(x["slug"]) and not _re_t.match(r"gold-(?:rate|price)-in-", x["slug"])]
+    if not items:
+        return ""
+    chips = "".join(f'<a class="chip" href="/guides/{x["slug"]}/">{x["title"]}</a>' for x in items)
+    return (f'<div class="sec-head"><div><h2>Guides for {country}</h2><p>Guides written for readers in {country}, with local rules and sources.</p></div></div>'
+            f'<div class="chipgrid">{chips}</div><div class="mt2"></div>')

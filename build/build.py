@@ -154,6 +154,7 @@ def render(p):
     body = body.replace("{VAULT_JS}", link("/assets/js/" + VAULT_NAME)).replace("{SIGNAL_JS}", link("/assets/js/" + SIGNAL_NAME)).replace("{BOARD_ART}", art.board_art()).replace("{THANKS}", "/thank-you/").replace("{CRUMBS}", crumbs_html(p, link))
     body = re.sub(r"\{MORE:([a-z0-9-]+)\}", lambda m: more_links(m.group(1)), body)
     body = re.sub(r"\{KEEP:([a-z0-9-]+)\}", lambda m: keep_reading(m.group(1)), body)
+    body = re.sub(r"\{CGUIDES:([A-Z]{3})\}", lambda m: country_guides(m.group(1)), body)
     if MODE == "preview":
         body = body.replace("{CURBASE}", link("/gold-price/").replace("index.html", "")).replace("{CURSUFFIX}", "index.html")
         body = re.sub(r'(href|action)="(/[^"]*)"', lambda m: f'{m.group(1)}="{link(m.group(2))}"', body)
@@ -173,6 +174,11 @@ def more_links(slug):
 def keep_reading(slug):
     from content_guides import keep_reading as _k
     return _k(slug)
+
+
+def country_guides(code):
+    from content_guides import country_guides as _c
+    return _c(code)
 
 
 def out_path(path):

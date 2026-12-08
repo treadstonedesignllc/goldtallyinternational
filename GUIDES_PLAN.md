@@ -41,18 +41,23 @@ Before writing, check that no existing guide or article (build/content_guides.py
 - [ ] how-to-value-inherited-gold | "inherited gold value" | listing items, testing, valuations, tax and probate pointers | tools: My Gold Vault, Gold Value
 - [ ] how-to-divide-family-gold | "dividing gold inheritance" | weights, karats, valuation, records (no legal advice) | tools: My Gold Vault
 - [ ] how-to-pay-zakat-on-gold-step-by-step | "how to pay zakat on gold" | weigh, value, nisab, rate, examples | tools: Zakat
-- [ ] how-to-check-gold-purity-at-home | "check gold purity at home" | what home tests can and cannot show | tools: Karat and Purity
-- [ ] how-to-test-gold-with-xrf | "XRF gold test" | how it works, limits, where to get one | tools: Karat and Purity
+- [x] how-to-check-gold-purity-at-home | "check gold purity at home" | what home tests can and cannot show | tools: Karat and Purity
+  Skipped (A31 2026-12-08, cannibalisation): covered by the published how-to-tell-if-gold-is-real; add missing home tests there instead.
+- [x] how-to-test-gold-with-xrf | "XRF gold test" | how it works, limits, where to get one | tools: Karat and Purity
+  Skipped (A31 2026-12-08, cannibalisation): merged into gold-purity-tests-explained in CONTENT_PLAN.md (same query).
 - [ ] how-to-clean-gold-coins-and-bars | "should I clean gold coins" | why not to, handling | tools: none required, link coins guide
 - [ ] how-to-buy-gold-for-a-wedding | "buying wedding gold" | budgeting by weight, karat choice, bills | tools: Savings Planner, Jewellery Price
-- [ ] how-to-exchange-old-gold-for-new | "exchange old gold jewellery" | deductions, testing, comparing offers | tools: Gold Value, Jewellery Price
+- [x] how-to-exchange-old-gold-for-new | "exchange old gold jewellery" | deductions, testing, comparing offers | tools: Gold Value, Jewellery Price
+  Skipped (A31 2026-12-08, cannibalisation): merged into gold-buyback-and-exchange-policies in CONTENT_PLAN.md.
 - [ ] how-to-avoid-gold-scams | "gold scams" | common schemes, warning signs, reporting | tools: Gold price
 - [ ] how-to-buy-gold-from-a-bank | "buy gold from bank" | which banks sell, premiums, buy back limits | tools: 24K page
 - [ ] how-to-buy-gold-from-a-mint | "buy direct from mint" | Royal Mint, RCM, Perth Mint, US Mint programmes | tools: Gold Value
 - [ ] how-to-understand-gold-buy-and-sell-prices | "gold bid ask spread" | spread, dealer pricing | tools: Gold price
-- [ ] how-to-convert-gold-weight-units | "gold weight conversion" | gram, oz, tola, vori, tael, baht | tools: Unit Converter
+- [x] how-to-convert-gold-weight-units | "gold weight conversion" | gram, oz, tola, vori, tael, baht | tools: Unit Converter
+  Skipped (A31 2026-12-08, cannibalisation): merged into the units pillar gold-weight-units-around-the-world in CONTENT_PLAN.md.
 - [ ] how-to-calculate-gold-price-per-tola | "gold price per tola calculation" | method and table | tools: Unit Converter, PKR page
-- [ ] how-to-calculate-gold-price-per-vori | "vori gold price calculation" | method, BAJUS context | tools: My Gold Vault, BDT page
+- [x] how-to-calculate-gold-price-per-vori | "vori gold price calculation" | method, BAJUS context | tools: My Gold Vault, BDT page
+  Skipped (A31 2026-12-08, cannibalisation): same query as gold-price-per-vori-calculation in CONTENT_PLAN.md, which keeps it.
 - [ ] how-to-calculate-jewellery-bill | "jewellery bill calculation" | full worked bills in 4 currencies | tools: Jewellery Price
 - [ ] how-to-buy-gold-during-travel | "buying gold abroad" | receipts, VAT refunds, customs declarations | tools: Dubai vs Home
 - [ ] how-to-declare-gold-at-customs | "declare gold at airport" | general process, where to find official rules | tools: Dubai vs Home
@@ -61,6 +66,8 @@ Before writing, check that no existing guide or article (build/content_guides.py
 - [ ] how-to-buy-silver-vs-gold | "gold or silver investment" | differences in volatility, storage, tax (no advice) | tools: Gold price
 - [ ] how-to-buy-gold-sovereigns | "buy gold sovereigns" | weights, dates, premiums, CGT status in UK | tools: GBP page
 - [ ] how-to-buy-krugerrands | "buy Krugerrand" | weight, 22K, premiums | tools: Gold Value
-- [ ] how-to-buy-10-tola-bars | "buy 10 tola bar" | weight, refiners, where traded | tools: Unit Converter
+- [x] how-to-buy-10-tola-bars | "buy 10 tola bar" | weight, refiners, where traded | tools: Unit Converter
+  Skipped (A31 2026-12-08, cannibalisation): same query as ten-tola-bar-guide in CONTENT_PLAN.md, which keeps it.
 - [ ] how-to-buy-1-kg-gold-bar | "1 kg gold bar" | weight, value, premium, storage | tools: Unit Converter
-- [ ] how-to-use-a-gold-loan-responsibly | "gold loan" | loan to value, interest, risks (information only) | tools: Gold Value
+- [x] how-to-use-a-gold-loan-responsibly | "gold loan" | loan to value, interest, risks (information only) | tools: Gold Value
+  Skipped (A31 2026-12-08, cannibalisation): same query (gold loan) as pawning-gold-explained in CONTENT_PLAN.md, which keeps it.
