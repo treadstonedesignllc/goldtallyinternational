@@ -34,22 +34,22 @@ Before writing, check that no existing guide or article (build/content_guides.py
 - [x] how-to-buy-gold-in-australia | "how to buy gold in Australia" | Perth Mint, GST rules for precious metal | tools: AUD page
 - [x] how-to-buy-gold-in-germany | "Gold kaufen Deutschland" (English guide) | VAT free, tax free after one year rule with source | tools: EUR page
 - [x] how-to-invest-in-gold-with-little-money | "invest in gold with small amount" | small bars, funds, regulated apps, costs | tools: Savings Planner
-- [ ] how-to-diversify-with-gold | "how much gold in a portfolio" | what studies and institutions say, no personal advice | tools: Gold price
-- [ ] how-to-track-the-gold-price | "how to track gold price" | spot, alerts, charts, local rates | tools: Alerts, Gold price
-- [ ] how-to-set-a-gold-price-alert | "gold price alert" | how alerts work, using ours | tools: Alerts
-- [ ] how-to-insure-gold | "insure gold jewellery and bullion" | home cover limits, specified items, vault cover | tools: My Gold Vault
-- [ ] how-to-value-inherited-gold | "inherited gold value" | listing items, testing, valuations, tax and probate pointers | tools: My Gold Vault, Gold Value
-- [ ] how-to-divide-family-gold | "dividing gold inheritance" | weights, karats, valuation, records (no legal advice) | tools: My Gold Vault
-- [ ] how-to-pay-zakat-on-gold-step-by-step | "how to pay zakat on gold" | weigh, value, nisab, rate, examples | tools: Zakat
+- [x] how-to-diversify-with-gold | "how much gold in a portfolio" | what studies and institutions say, no personal advice | tools: Gold price
+- [x] how-to-track-the-gold-price | "how to track gold price" | spot, alerts, charts, local rates | tools: Alerts, Gold price
+- [x] how-to-set-a-gold-price-alert | "gold price alert" | how alerts work, using ours | tools: Alerts
+- [x] how-to-insure-gold | "insure gold jewellery and bullion" | home cover limits, specified items, vault cover | tools: My Gold Vault
+- [x] how-to-value-inherited-gold | "inherited gold value" | listing items, testing, valuations, tax and probate pointers | tools: My Gold Vault, Gold Value
+- [x] how-to-divide-family-gold | "dividing gold inheritance" | weights, karats, valuation, records (no legal advice) | tools: My Gold Vault
+- [x] how-to-pay-zakat-on-gold-step-by-step | "how to pay zakat on gold" | weigh, value, nisab, rate, examples | tools: Zakat
 - [x] how-to-check-gold-purity-at-home | "check gold purity at home" | what home tests can and cannot show | tools: Karat and Purity
   Skipped (A31 2026-12-08, cannibalisation): covered by the published how-to-tell-if-gold-is-real; add missing home tests there instead.
 - [x] how-to-test-gold-with-xrf | "XRF gold test" | how it works, limits, where to get one | tools: Karat and Purity
   Skipped (A31 2026-12-08, cannibalisation): merged into gold-purity-tests-explained in CONTENT_PLAN.md (same query).
-- [ ] how-to-clean-gold-coins-and-bars | "should I clean gold coins" | why not to, handling | tools: none required, link coins guide
-- [ ] how-to-buy-gold-for-a-wedding | "buying wedding gold" | budgeting by weight, karat choice, bills | tools: Savings Planner, Jewellery Price
+- [x] how-to-clean-gold-coins-and-bars | "should I clean gold coins" | why not to, handling | tools: none required, link coins guide
+- [x] how-to-buy-gold-for-a-wedding | "buying wedding gold" | budgeting by weight, karat choice, bills | tools: Savings Planner, Jewellery Price
 - [x] how-to-exchange-old-gold-for-new | "exchange old gold jewellery" | deductions, testing, comparing offers | tools: Gold Value, Jewellery Price
   Skipped (A31 2026-12-08, cannibalisation): merged into gold-buyback-and-exchange-policies in CONTENT_PLAN.md.
-- [ ] how-to-avoid-gold-scams | "gold scams" | common schemes, warning signs, reporting | tools: Gold price
+- [x] how-to-avoid-gold-scams | "gold scams" | common schemes, warning signs, reporting | tools: Gold price
 - [ ] how-to-buy-gold-from-a-bank | "buy gold from bank" | which banks sell, premiums, buy back limits | tools: 24K page
 - [ ] how-to-buy-gold-from-a-mint | "buy direct from mint" | Royal Mint, RCM, Perth Mint, US Mint programmes | tools: Gold Value
 - [ ] how-to-understand-gold-buy-and-sell-prices | "gold bid ask spread" | spread, dealer pricing | tools: Gold price
@@ -71,3 +71,45 @@ Before writing, check that no existing guide or article (build/content_guides.py
 - [ ] how-to-buy-1-kg-gold-bar | "1 kg gold bar" | weight, value, premium, storage | tools: Unit Converter
 - [x] how-to-use-a-gold-loan-responsibly | "gold loan" | loan to value, interest, risks (information only) | tools: Gold Value
   Skipped (A31 2026-12-08, cannibalisation): same query (gold loan) as pawning-gold-explained in CONTENT_PLAN.md, which keeps it.
+
+Added 2026-12-09 by the daily guide writer (40 topics). Price queries stay with the city and currency pages; these target buying, holding, tax and checking intents.
+- [ ] how-to-buy-gold-in-egypt | "how to buy gold in Egypt" | 21K, workmanship fee (masna'eya), gold pound, stamps, receipts | tools: EGP page, Jewellery Price
+- [ ] how-to-buy-gold-in-qatar | "how to buy gold in Qatar" | souq and malls, 22K and 21K, receipts, investment gold | tools: QAR page
+- [ ] how-to-buy-gold-in-kuwait | "how to buy gold in Kuwait" | Mubarakiya, karats, hallmark control by the ministry, receipts | tools: KWD page
+- [ ] how-to-buy-gold-in-indonesia | "how to buy gold in Indonesia" | Antam bars, Pegadaian, tax on purchase, certificates | tools: IDR page, Unit Converter
+- [ ] how-to-buy-gold-in-the-philippines | "how to buy gold in the Philippines" | jewellers, pawnshops, BSP rules, karats | tools: PHP page
+- [ ] how-to-buy-gold-in-thailand | "how to buy gold in Thailand" | baht weight, 96.5% gold, Gold Traders Association price, shop buyback | tools: THB page, Unit Converter
+- [ ] how-to-buy-gold-in-vietnam | "how to buy gold in Vietnam" | SJC bars, chi and luong, State Bank rules, spread | tools: VND page, Unit Converter
+- [ ] how-to-buy-gold-in-hong-kong | "how to buy gold in Hong Kong" | tael bars, CGSE, no sales tax, jewellery marks | tools: HKD page, Unit Converter
+- [ ] how-to-buy-gold-in-switzerland | "buy gold in Switzerland" | refiners, VAT exempt investment gold, banks, storage | tools: CHF page
+- [ ] how-to-buy-gold-in-france | "acheter de l'or en France" (English guide) | dealers, Napoleon coin, tax on precious metals sales with source | tools: EUR page
+- [ ] how-to-buy-gold-in-ireland | "how to buy gold in Ireland" | VAT exempt investment gold, dealers, CGT | tools: EUR page
+- [ ] how-to-buy-gold-in-south-africa | "how to buy gold in South Africa" | Krugerrand, banks and dealers, VAT, exchange control pointers | tools: ZAR page
+- [ ] how-to-buy-gold-in-mexico | "how to buy gold in Mexico" | Centenario, Libertad, Banco de Mexico, banks | tools: MXN page
+- [ ] how-to-buy-gold-in-kenya | "how to buy gold in Kenya" | licensed dealers, Mining Act rules, scams, testing | tools: KES page
+- [ ] how-to-buy-gold-in-ghana | "how to buy gold in Ghana" | GoldBod licensing, export rules, scams, testing | tools: Gold price
+- [ ] how-to-buy-gold-in-sri-lanka | "how to buy gold in Sri Lanka" | pawn (8 g), 22K, sovereigns, receipts | tools: LKR page, Unit Converter
+- [ ] how-to-buy-gold-in-nepal | "how to buy gold in Nepal" | tola rates set by FENEGOSIDA, import limits, hallmarking | tools: NPR page, Unit Converter
+- [ ] how-to-buy-gold-in-new-zealand | "how to buy gold NZ" | GST exempt fine metal, dealers, storage | tools: NZD page
+- [ ] how-to-redeem-sovereign-gold-bonds | "SGB redemption" | maturity, early redemption windows, RBI price, tax on redemption | tools: INR page
+- [ ] how-to-buy-gold-in-instalments | "jewellery gold scheme" | jeweller monthly schemes, rules on deposits, what happens if you stop paying | tools: Savings Planner
+- [ ] how-to-buy-gold-with-a-credit-card | "buy gold with credit card" | card surcharges, cash advance rules, fraud checks, receipts | tools: Gold Value
+- [ ] how-to-ship-gold-safely | "how to ship gold" | insured couriers, postal rules on precious metals, packaging, declarations | tools: My Gold Vault
+- [ ] how-to-sell-gold-by-mail | "mail in gold buyers" | how mail in buyers work, insurance, offers, returns, reviews (no provider named) | tools: Gold Value
+- [ ] how-to-hold-gold-in-an-ira | "gold IRA rules" | IRS fineness and approved coins, custodians, storage, fees, risks | tools: USD page
+- [ ] how-to-hold-gold-in-a-uk-pension | "gold in a SIPP" | HMRC rules on investment grade bullion, storage, costs | tools: GBP page
+- [ ] how-to-understand-gold-mining-stocks | "gold mining stocks vs gold" | how miners differ from bullion, costs, risks, funds (no advice) | tools: Gold price
+- [ ] how-to-understand-gold-futures | "how gold futures work" | contracts, margin, rolling, risks, who regulates | tools: Gold price
+- [ ] how-to-choose-allocated-or-unallocated-gold | "allocated vs unallocated gold" | ownership, counterparty risk, fees, audits | tools: My Gold Vault
+- [ ] how-to-give-gold-as-a-gift | "gift tax on gold" | gift rules in India, UK and US with sources, records, receipts | tools: Gold Value
+- [ ] how-to-buy-gold-on-dhanteras-and-akshaya-tritiya | "Dhanteras gold buying" | festival demand, hallmark and bill checks, coin options, prices | tools: INR page, Jewellery Price
+- [ ] how-to-read-a-gold-price-chart | "gold price chart explained" | axes, time frames, candles, units and currencies (no forecasting) | tools: Gold price
+- [ ] how-to-move-gold-when-relocating-abroad | "moving abroad with gold" | customs, shipping, insurance, records, local tax | tools: Dubai vs Home, My Gold Vault
+- [ ] how-to-know-when-gold-dealers-report-to-the-irs | "do gold dealers report to IRS" | Form 8300 cash rule, 1099-B on certain sales, records | tools: USD page
+- [ ] how-to-pay-tax-on-selling-gold-in-india | "tax on selling gold India" | short and long term gains, 24 month rule, 12.5%, jewellery and ETFs | tools: INR page, Gold Value
+- [ ] how-to-pay-tax-on-selling-gold-in-the-uk | "capital gains tax on gold UK" | CGT free coins, chattels rule, allowances, records | tools: GBP page
+- [ ] how-to-pay-tax-on-selling-gold-in-the-us | "tax on selling gold US" | collectibles rate, basis, holding period, reporting | tools: USD page
+- [ ] how-to-choose-a-gold-chain | "how to choose a gold chain" | chain styles, weight, karat, clasp, price per gram (no product named) | tools: Jewellery Price, Gold Value
+- [ ] how-to-think-about-gold-and-inflation | "is gold a hedge against inflation" | what long run data shows, periods when it did not hold (no prediction) | tools: Gold price
+- [ ] how-to-spot-fake-gold-coins | "fake gold coins" | weight and size specs from mints, ping and magnet limits, pro tests | tools: Unit Converter, Gold Value
+- [ ] how-to-pay-zakat-on-gold-business-stock | "zakat on jewellery shop stock" | trade goods rule, valuing stock, worked example (confirm with a scholar) | tools: Zakat

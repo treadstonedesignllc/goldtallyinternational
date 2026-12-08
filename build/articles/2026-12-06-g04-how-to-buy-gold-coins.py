@@ -52,7 +52,8 @@ guide("how-to-buy-gold-coins", "How to buy gold coins: bullion coins compared", 
 </ol>
 
 <h2>Storing coins</h2>
-<p>Keep coins in their capsules or tubes and handle them by the edge. Scratches do not change the gold content but can reduce what a buyer offers. For storage options, see <a href="/guides/how-to-store-gold-safely/">how to store gold safely</a>.</p>''',
+<p>Keep coins in their capsules or tubes and handle them by the edge. Scratches do not change the gold content but can reduce what a buyer offers. For storage options, see <a href="/guides/how-to-store-gold-safely/">how to store gold safely</a>.</p>
+<p>Once you own coins, <a href="/guides/how-to-clean-gold-coins-and-bars/">should you clean gold coins and bars?</a> explains why not, and how to handle and store them.</p>''',
       faqs=[("Which gold coin is best for investment?", "The major bullion coins all contain a set amount of gold and are widely recognised. Differences come down to premium, local recognition and tax treatment where you live."),
             ("Does a Krugerrand contain a full ounce of gold?", "Yes. A 1 oz Krugerrand weighs about 33.93 g at 22K and contains one troy ounce (31.104 g) of pure gold."),
             ("How much gold is in a sovereign?", "A full sovereign weighs about 7.99 g at 22K and contains about 7.32 g of pure gold."),

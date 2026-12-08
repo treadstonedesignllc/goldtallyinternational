@@ -231,7 +231,8 @@ guide("how-jewellery-prices-are-calculated", "How jewellery prices are calculate
 <h2>How to compare two shops</h2>
 <ol class="steps-list"><li>Check that both quote the same karat and that pieces are hallmarked.</li>
 <li>Compare the gold rate per gram for that karat.</li><li>Convert both making charges to the same basis: total amount for the piece.</li>
-<li>Add stones, wastage and other charges, then tax.</li><li>Compare totals, and the buyback terms.</li></ol>''',
+<li>Add stones, wastage and other charges, then tax.</li><li>Compare totals, and the buyback terms.</li></ol>
+<p>Planning a set for a marriage? <a href="/guides/how-to-buy-gold-for-a-wedding/">How to buy gold for a wedding</a> prices whole bridal sets by weight and karat.</p>''',
       faqs=[("What is a normal making charge?", "It depends on the country, the piece and the shop. Plain machine-made chains carry the lowest charges and intricate handmade work the highest. Compare the charge on the same piece across several shops rather than relying on a single typical figure."),
             ("Is tax charged on the making charge?", "In most countries tax applies to the full selling price, which includes the making charge. Rules vary, so check the bill."),
             ("Do I get the making charge back when I sell?", "No. Buyers value the gold content only. Making charges and tax are part of what you pay to own the piece.")],
@@ -264,7 +265,8 @@ guide("zakat-on-gold-explained", "Zakat on gold explained", "Zakat on gold",
 <h2>Which price to use</h2>
 <p>Use the market value of gold on the day your zakat falls due. Buyers' prices, which sit below melt value, are sometimes used by people who want the value they could actually realise. Both approaches are followed; the spot-based figure is the more common basis and the one Gold Tally International shows.</p>
 <h2>Paying in money or in gold</h2>
-<p>Zakat on gold may be paid in money at the current value or in gold. Most people pay in money. Recalculate each year, since both your holdings and the price will have changed.</p>''',
+<p>Zakat on gold may be paid in money at the current value or in gold. Most people pay in money. Recalculate each year, since both your holdings and the price will have changed.</p>
+<p>For the method in order, from fixing your zakat date to recording the payment, read <a href="/guides/how-to-pay-zakat-on-gold-step-by-step/">how to pay zakat on gold step by step</a>.</p>''',
       faqs=[("What is the nisab for gold?", "85 grams of pure gold. In money terms it changes with the gold price, so check it on the day your zakat is due."),
             ("Is zakat due on gold jewellery I wear?", "Scholars differ. The Hanafi school says yes; the majority view in the other three Sunni schools is that jewellery for permissible personal use is exempt. Please ask a scholar you trust."),
             ("Do I pay zakat on 22K gold by its full weight?", "No. Zakat is assessed on the pure gold content. Multiply the weight by 91.67% for 22K, 87.5% for 21K or 75% for 18K."),
@@ -356,7 +358,8 @@ guide("gold-spot-price-explained", "What is the spot price of gold?", "Spot pric
 <h2>Why you never pay exactly spot</h2>
 <p>Bars and coins cost spot plus a premium for manufacturing, distribution and the dealer's margin. Jewellery adds making charges and usually tax. When you sell, buyers pay below spot to cover refining and their margin. Spot is the reference that every one of these prices is measured against.</p>
 <h2>What moves the spot price</h2>
-<p>Interest rates, the US dollar, central bank buying, investment demand and world events all affect the price. Gold Tally International reports the price and its source; we do not forecast it.</p>''',
+<p>Interest rates, the US dollar, central bank buying, investment demand and world events all affect the price. Gold Tally International reports the price and its source; we do not forecast it.</p>
+<p>To follow spot, the LBMA benchmark and local rates day to day, read <a href="/guides/how-to-track-the-gold-price/">how to track the gold price</a>, or <a href="/guides/how-to-set-a-gold-price-alert/">set a gold price alert</a> to be emailed at a target.</p>''',
       faqs=[("Is the spot price the price I pay?", "No. Spot is the wholesale price for pure gold. Retail buyers pay a premium, and sellers receive a little less than spot."),
             ("Why is the spot price quoted per troy ounce?", "The troy ounce of 31.1035 g is the traditional unit for precious metals and is used by every major market."),
             ("When does the gold price change?", "Almost continuously through the trading week, from the Asian open on Monday to the New York close on Friday.")],
@@ -416,7 +419,8 @@ guide("how-to-tell-if-gold-is-real", "How to tell if gold is real", "Is my gold 
 <ul><li><strong>Acid testing</strong> uses corrosive chemicals and scratches the piece.</li>
 <li><strong>Electronic testers</strong> measure conductivity and are quick and non-destructive.</li>
 <li><strong>XRF analysers</strong> give an exact composition without damage and are the most reliable option.</li></ul>
-<p>Many jewellers and gold buyers will test an item for free or a small fee. Ask for the result in writing before you buy or sell.</p>''',
+<p>Many jewellers and gold buyers will test an item for free or a small fee. Ask for the result in writing before you buy or sell.</p>
+<p>Fake gold is often sold through scams. <a href="/guides/how-to-avoid-gold-scams/">Gold scams: warning signs and how to avoid them</a> lists the common schemes and where to report them.</p>''',
       faqs=[("Does real gold stick to a magnet?", "No. If a piece is attracted to a magnet, it is not solid gold, though a non-magnetic piece is not proven gold either."),
             ("What is the most reliable gold test?", "An XRF analyser, used by many refiners, assay offices and larger buyers.")],
       tools=[("/tools/karat-purity-converter/", "Karat and Purity"), ("/tools/gold-value-calculator/", "Gold Value Calculator")],

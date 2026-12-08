@@ -47,7 +47,8 @@ guide("how-to-store-gold-safely", "How to store gold safely: home, bank box or v
 
 <h2>Travelling with gold</h2>
 <p>Many countries limit how much gold you can carry across a border and require you to declare it. Check customs rules for every country on your route before you travel. Our guide <a href="/guides/is-gold-cheaper-in-dubai/">Is gold cheaper in Dubai?</a> explains how duty on returning travellers works.</p>
-<p>For the buying side, see <a href="/guides/how-to-buy-physical-gold/">how to buy physical gold</a>.</p>''',
+<p>For the buying side, see <a href="/guides/how-to-buy-physical-gold/">how to buy physical gold</a>.</p>
+<p>Storage and cover go together: <a href="/guides/how-to-insure-gold/">how to insure gold jewellery and bullion</a> explains policy limits and bank locker liability.</p>''',
       faqs=[("Is it safe to keep gold at home?", "It can be, with a rated safe fixed in place, discretion, and insurance that covers gold specifically. It carries more risk than a bank box or vault."),
             ("Are bank lockers insured?", "Often not. Many banks do not know or insure the contents of safe deposit boxes. Check the rental terms and your own insurance."),
             ("What is allocated gold storage?", "Storage where specific bars or coins are recorded as belonging to you, rather than a general claim on the provider."),
