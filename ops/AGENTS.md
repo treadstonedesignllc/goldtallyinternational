@@ -17,7 +17,7 @@ Times are Dhaka time (UTC+6). Every agent follows `ops/PROTOCOL.md`. The goal fo
 | A09 | Chief of staff (dispatcher) | Command | every 3 hours at :52 |
 | A10 | Editor in chief | Newsroom | 05:11 |
 | A11 | Fact checker | Newsroom | 05:43, 14:43 |
-| A12 | India rates desk (IBJA) | Local data | 13:29, 18:47 |
+| A12 | India rates desk (IBJA) | Local data | 13:29, 18:29 |
 | A13 | Pakistan rates desk | Local data | 15:19, 21:19 |
 | A14 | UAE rates desk | Local data | 11:07, 22:07 |
 | A15 | World markets desk | Local data | 10:33 |
