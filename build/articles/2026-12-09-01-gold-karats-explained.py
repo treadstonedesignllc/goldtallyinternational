@@ -54,15 +54,6 @@ guide("gold-karats-explained", "Gold karat chart: 24K to 9K purity and value", "
 <li><a href="/guides/how-much-is-a-14k-gold-chain-worth/">How much is a 14K gold chain worth?</a></li>
 <li><a href="/guides/gold-hallmarks-explained/">Gold hallmarks: what 375, 585, 750, 916 and 999 mean</a></li>
 <li><a href="/guides/gold-plated-vs-gold-filled-vs-vermeil/">Gold plated vs gold filled vs vermeil</a>, for marks such as GP and GF that do not mean solid gold.</li>
-</ul>
-
-<h2>Sources</h2>
-<ul class="sm">
-<li>UK standards of fineness: Hallmarking Act 1973, Schedule 2 (legislation.gov.uk); weight exemptions and assay offices: Office for Product Safety and Standards, "Hallmarking is the law" guidance.</li>
-<li>Indian grades: Bureau of Indian Standards, hallmarking FAQ on IS 1417.</li>
-<li>US marking rules: Federal Trade Commission, Guides for the Jewelry, Precious Metals, and Pewter Industries, 16 CFR 23.3.</li>
-<li>Thai fineness and the Gold Traders Association: BullionStar, Thailand gold market.</li>
-<li>14K rates in Dubai: Khaleej Times, 29 November 2025, reporting Dubai Jewellery Group data.</li>
 </ul>''',
       faqs=[("What does the karat number on gold mean?", "It is the number of parts of pure gold out of 24. 18K is 18 parts gold and 6 parts other metals, so it is 75% gold."),
             ("Which karat is the purest gold?", "24K, which is pure gold. Bullion is usually 999.9 or 999 fine. Anything marked 22K or lower has other metals mixed in."),
@@ -71,4 +62,5 @@ guide("gold-karats-explained", "Gold karat chart: 24K to 9K purity and value", "
             ("Is 18K gold worth more than 14K?", "Per gram, yes. 18K holds 75% gold and 14K holds 58.5%, so a gram of 18K contains about 28% more gold.")],
       tools=[("/tools/karat-purity-converter/", "Karat and Purity Converter"), ("/gold-price/22k/", "22K gold price"), ("/gold-price/18k/", "18K gold price"), ("/tools/gold-value-calculator/", "Gold Value Calculator")],
       keyfigs=[("1 karat", "1/24 of the total"), ("22K", "91.67%, mark 916"), ("18K", "75%, mark 750")],
+      sources=[('UK Hallmarking Act 1973, Schedule 2: standards of fineness', 'https://www.legislation.gov.uk/ukpga/1973/43/schedules'), ('Office for Product Safety and Standards: Hallmarking practical guidance (weight exemptions and the four assay offices)', 'https://www.gov.uk/government/publications/hallmarking-guidance-notes/hallmarking-is-the-law-guidance-summary'), ('Bureau of Indian Standards: hallmarking FAQ (IS 1417 grades)', 'https://www.bis.gov.in/hallmarking-overview/hallmarking-faqs/hallmarking-faq'), ('US Federal Trade Commission: Guides for the Jewelry, Precious Metals, and Pewter Industries, 16 CFR 23.3', None), ('BullionStar: Thailand gold market', 'https://www.bullionstar.com/gold-university/thailand-gold-market'), ('14K rates in Dubai: Khaleej Times, 29 November 2025, reporting Dubai Jewellery Group data', None)],
       date="2026-12-09")

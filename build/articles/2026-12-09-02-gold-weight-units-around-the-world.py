@@ -51,17 +51,7 @@ guide("gold-weight-units-around-the-world", "Gold weight units: tola, tael, baht
 <h2>What one unit of pure gold is worth</h2>
 <p>A price per unit is the price per gram times the grams in the unit. The table uses our <strong>example</strong> price of {money(g())} per gram of pure gold. Where the local unit is normally quoted for a lower purity, such as the Thai baht or the Sri Lankan sovereign, multiply again by that purity.</p>
 {tbl(["Unit of pure gold", "Value (example)"], _wu_val, "Example value of one unit of pure gold")}
-<p>For live prices per gram, tola and ounce in 36 currencies, see the <a href="/gold-price/">live gold price</a>. To compare karats as well as units, use the <a href="/tools/karat-purity-converter/">karat and purity converter</a> or read our <a href="/guides/gold-karats-explained/">gold karat chart</a>.</p>
-
-<h2>Sources</h2>
-<ul class="sm">
-<li>Troy ounce, grain and pennyweight: NIST Handbook 44, Appendix C.</li>
-<li>Hong Kong tael and mainland liang: BullionStar, Hong Kong gold market; Chinese units table: Hong Kong Customs and Excise Department, weights and measures.</li>
-<li>Vietnam lượng, chỉ and SJC bars: BullionStar, Vietnam gold market; LBMA and Metals Focus, Spotlight on Vietnam.</li>
-<li>Thai baht weight and the Gold Traders Association: BullionStar, Thailand gold market.</li>
-<li>Sri Lankan sovereign: The Sunday Times (Sri Lanka), 14 September 2025.</li>
-<li>Mithqal: Wikipedia, Mithqal; Iranian mesghal: Alanchand.</li>
-</ul>''',
+<p>For live prices per gram, tola and ounce in 36 currencies, see the <a href="/gold-price/">live gold price</a>. To compare karats as well as units, use the <a href="/tools/karat-purity-converter/">karat and purity converter</a> or read our <a href="/guides/gold-karats-explained/">gold karat chart</a>.</p>''',
       faqs=[("How many grams is 1 tola of gold?", "1 tola is 11.6638 grams, which is 180 grains."),
             ("How many grams is 1 tael of gold?", "A Hong Kong gold tael is 37.429 grams. A Vietnamese lượng, also called a tael, is 37.5 grams."),
             ("How many grams is 1 baht of gold in Thailand?", "One baht weight is 15.244 grams of 96.5% gold."),
@@ -69,4 +59,5 @@ guide("gold-weight-units-around-the-world", "Gold weight units: tola, tael, baht
             ("How many grams is a mithqal of gold?", "The mithqal used for gold is 4.25 grams. In Iran the mesghal used in the gold market is about 4.608 grams.")],
       tools=[("/tools/gold-unit-converter/", "Unit Converter"), ("/gold-price/", "Live gold price"), ("/tools/karat-purity-converter/", "Karat and Purity Converter")],
       keyfigs=[("1 troy ounce", "31.1035 g"), ("1 tola", "11.6638 g"), ("1 Hong Kong tael", "37.429 g")],
+      sources=[('NIST Handbook 44 (2026), Appendix C: General Tables of Units of Measurement', 'https://www.nist.gov/document/2026-nist-handbook-44-appendix-c'), ('BullionStar: Hong Kong gold market (tael, mace, candareen)', 'https://bullionstar.com/gold-university/hong-kong-gold-market'), ('Hong Kong Customs and Excise Department: weights and measures (Chinese units table)', 'https://customs.gov.hk/en/service-enforcement-information/consumer-protection/weights-measures/index.html'), ('BullionStar: Vietnam gold market (lượng and chỉ)', 'https://www.bullionstar.com/gold-university/vietnam-gold-market'), ('LBMA and Metals Focus: Spotlight on Vietnam', None), ('BullionStar: Thailand gold market', 'https://www.bullionstar.com/gold-university/thailand-gold-market'), ('Sri Lankan sovereign: The Sunday Times (Sri Lanka), 14 September 2025', None), ('Iranian mesghal: Alanchand', None)],
       date="2026-12-09")

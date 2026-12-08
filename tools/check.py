@@ -31,6 +31,12 @@ for f in glob.glob("**/*.html", recursive=True):
         if words < 700: fails.append(f"{f}: article has {words} words, needs 700+")
         if len(links) < 3: fails.append(f"{f}: article needs 3+ internal links, has {len(links)}")
         if len(t.group(1)) > 70: fails.append(f"{f}: title over 70 characters")
+        # cited primary sources (A33, E-E-A-T): guides published from 2026-12-10 need guide(sources=[...]) with 2+ linked sources
+        pub_m = re.search(r'Published <time datetime="(\d{4}-\d{2}-\d{2})"', s)
+        if pub_m and pub_m.group(1) >= "2026-12-10":
+            src_m = re.search(r'<h2 id="sources">Sources</h2><ol class="sources[^"]*">(.*?)</ol>', body, re.S)
+            n_src = len(set(re.findall(r'href="(https?://[^"]+)"', src_m.group(1)))) if src_m else 0
+            if n_src < 2: fails.append(f"{f}: needs guide(sources=[...]) with 2+ linked primary sources, has {n_src}")
         if re.search(r"\b(delve|game[- ]changer|in today's world|unlock the|navigate the world|buy now)\b", body, re.I): fails.append(f"{f}: banned phrase")
 print("\n".join(fails) if fails else "ALL CHECKS PASS")
 sys.exit(1 if fails else 0)

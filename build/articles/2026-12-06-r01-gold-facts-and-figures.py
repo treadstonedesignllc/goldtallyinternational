@@ -55,16 +55,7 @@ guide("gold-facts-and-figures", "Gold facts and figures: units, karats, weights 
 <p>Tungsten's density is so close to gold's that it is used in fakes. See <a href="/guides/how-to-spot-fake-gold-bars/">how to spot fake gold bars</a>.</p>
 
 <h2>Zakat on gold</h2>
-<p>The common nisab for gold is 85 grams of pure gold (about 7.29 tola). Zakat due is 2.5% of the value of qualifying gold held for a full lunar year. Schools of thought differ on jewellery in regular use, so confirm with a scholar you trust. The <a href="/tools/zakat-on-gold-calculator/">zakat calculator</a> does the working, and our guide <a href="/guides/zakat-on-gold-explained/">zakat on gold explained</a> covers the rules.</p>
-
-<h2>Sources</h2>
-<ul class="sm">
-<li>Troy ounce: National Institute of Standards and Technology (NIST) Handbook 44, Appendix C.</li>
-<li>Good Delivery bars: London Bullion Market Association, Good Delivery rules.</li>
-<li>Coin specifications: the Royal Mint, Royal Canadian Mint, Rand Refinery, United States Mint and Austrian Mint.</li>
-<li>Indian purity grades: Bureau of Indian Standards, IS 1417.</li>
-<li>Bangladesh units and shop rates: Bangladesh Jewellers Association (BAJUS).</li>
-</ul>''',
+<p>The common nisab for gold is 85 grams of pure gold (about 7.29 tola). Zakat due is 2.5% of the value of qualifying gold held for a full lunar year. Schools of thought differ on jewellery in regular use, so confirm with a scholar you trust. The <a href="/tools/zakat-on-gold-calculator/">zakat calculator</a> does the working, and our guide <a href="/guides/zakat-on-gold-explained/">zakat on gold explained</a> covers the rules.</p>''',
       faqs=[("How many grams are in a troy ounce of gold?", "31.1034768 grams. Gold is always priced per troy ounce, which is about 9.7% heavier than an ordinary ounce."),
             ("How many grams is 1 tola of gold?", "1 tola is 11.6638 grams."),
             ("How many grams is 1 vori (bhori) of gold?", "1 vori is 11.664 grams. It is divided into 16 ana, and each ana into 6 rati."),
@@ -72,4 +63,5 @@ guide("gold-facts-and-figures", "Gold facts and figures: units, karats, weights 
             ("What is the nisab for zakat on gold?", "The common nisab is 85 grams of pure gold. Zakat due is 2.5% of the value of qualifying gold held for a lunar year.")],
       tools=[("/tools/gold-unit-converter/", "Unit Converter"), ("/tools/karat-purity-converter/", "Karat and Purity Converter"), ("/gold-price/", "Live gold price today")],
       keyfigs=[("1 troy ounce", "31.1035 g"), ("1 tola", "11.6638 g"), ("1 vori", "11.664 g")],
-      date="2026-12-06")
+      sources=[('NIST Handbook 44 (2026), Appendix C: General Tables of Units of Measurement', 'https://www.nist.gov/document/2026-nist-handbook-44-appendix-c'), ('LBMA Good Delivery Rules: technical specifications for gold bars', 'https://www.lbma.org.uk/publications/good-delivery-rules/technical-specifications'), ('UK Hallmarking Act 1973, Schedule 2: standards of fineness', 'https://www.legislation.gov.uk/ukpga/1973/43/schedules'), ('Bureau of Indian Standards: hallmarking FAQ (IS 1417 grades)', 'https://www.bis.gov.in/hallmarking-overview/hallmarking-faqs/hallmarking-faq'), ('Coin specifications: the Royal Mint, Royal Canadian Mint, Rand Refinery, United States Mint and Austrian Mint', None), ('Bangladesh units and shop rates: Bangladesh Jewellers Association (BAJUS)', None)],
+      updated="2026-12-09", date="2026-12-06")

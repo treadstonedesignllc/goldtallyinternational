@@ -40,7 +40,15 @@ def tbl(head, rows, cap=""):
 G = []  # guide metadata for cards
 
 
-def guide(slug, title, seo, desc, kind, minutes, body, faqs=None, tools=None, keyfigs=None, howto=None, date=None, updated=None, cat="article"):
+def _human_date(iso):
+    from datetime import date as _d
+    return _d.fromisoformat(iso).strftime("%-d %B %Y")
+
+
+def guide(slug, title, seo, desc, kind, minutes, body, faqs=None, tools=None, keyfigs=None, howto=None, date=None, updated=None, cat="article",
+          sources=None, corrections=None):
+    """sources: [(label, url or None), ...] primary sources, shown as a linked list and as Article citation schema.
+    corrections: [(YYYY-MM-DD, what was corrected), ...] shown at the end of the guide (see /editorial-policy/#corrections)."""
     if any(x['slug'] == slug for x in G):
         raise ValueError('duplicate guide slug: ' + slug)
     pub = date or "2026-12-06"  # launch date for guides registered before dated article files
@@ -52,6 +60,20 @@ def guide(slug, title, seo, desc, kind, minutes, body, faqs=None, tools=None, ke
                "author": {"@type": "Organization", "name": AUTHOR, "url": DOMAIN + "/editorial-policy/"},
                "publisher": {"@type": "Organization", "name": BRAND, "logo": {"@type": "ImageObject", "url": DOMAIN + "/assets/img/logo-512.png"}},
                "datePublished": pub, "dateModified": mod, "mainEntityOfPage": DOMAIN + path, "image": DOMAIN + "/assets/img/og-default.png"}]
+    from html import escape as _esc
+    src_html = ""
+    if sources:
+        schema[0]["citation"] = [{"@type": "CreativeWork", "name": n, "url": u} for n, u in sources if u]
+        src_html = ('<h2 id="sources">Sources</h2><ol class="sources sm">' + "".join(
+            (f'<li><a href="{_esc(u)}" rel="noopener">{n}</a></li>' if u else f"<li>{n}</li>") for n, u in sources) + "</ol>")
+    cor_html = ""
+    if corrections:
+        cor_html = ('<div class="callout" id="corrections"><p><strong>Corrections</strong></p><ul>' + "".join(
+            f'<li><time datetime="{d}">{_human_date(d)}</time>: {t}</li>' for d, t in corrections) +
+            '</ul><p class="sm">How we handle errors: <a href="/editorial-policy/#corrections">corrections policy</a>.</p></div>')
+    dates = f'<span>Published <time datetime="{pub}">{_human_date(pub)}</time></span>'
+    if mod != pub:
+        dates += f'<span>Updated <time datetime="{mod}">{_human_date(mod)}</time></span>'
     if faqs:
         faq_html = '<h2 id="faq">Common questions</h2><div class="faq">' + "".join(
             f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
@@ -63,9 +85,9 @@ def guide(slug, title, seo, desc, kind, minutes, body, faqs=None, tools=None, ke
     tl = "".join(f'<li><a href="{h}">{n}</a></li>' for h, n in (tools or []))
     kf = "".join(f'<div class="lbl">{a}</div><div class="v">{b}</div>' for a, b in (keyfigs or []))
     body_html = f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>{title}</h1><p class="lede">{desc}</p>
-<div class="byline"><span>By <b>{AUTHOR}</b></span><span>Reviewed against our <a href="/methodology/">methodology</a></span><span>{minutes} min read</span></div></div>
+<div class="byline"><span>By <b>{AUTHOR}</b></span>{dates}<span>Reviewed against our <a href="/methodology/">methodology</a></span><span>{minutes} min read</span></div></div>
 <div class="art">{art.art_guide(kind).replace('class=""', 'class="" style="border-radius:16px;background:#0F0E0C"')}</div></div></section>
-<section class="band"><div class="wrap layout"><article class="prose"{" data-daily" if date else ""}>{body}{{KEEP:{slug}}}{faq_html}
+<section class="band"><div class="wrap layout"><article class="prose"{" data-daily" if date else ""}>{body}{{KEEP:{slug}}}{faq_html}{src_html}{cor_html}
 <p class="muted small mt2">This guide is general information, not financial, tax or religious advice. Read our <a href="/disclosures/">disclosures</a> and <a href="/editorial-policy/">editorial policy</a>.</p></article>
 <aside class="aside">{('<div class="keyfig">' + kf + '</div>') if kf else ''}<div class="card"><h2>Tools for this guide</h2><ul>{tl}</ul></div>
 <div class="card"><h2>More guides</h2><ul>{{MORE:{slug}}}</ul></div></aside></div></section>'''

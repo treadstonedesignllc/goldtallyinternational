@@ -1,0 +1,7 @@
+from: A33
+owner: A11
+priority: P2
+due: 2026-12-14
+what: Add guide(sources=[...]) with 2+ opened and checked primary-source links to existing guides, pillars and city pages first (what-moves-the-gold-price, gold-hallmarks-explained, zakat-on-gold-explained, tola-to-grams, what-is-916-gold, 22k-vs-24k-gold, check-bis-hallmark-huid, then the city pages). Move any in-body "Sources" heading or paragraph into the parameter. Also: (1) the facts page Thai baht "15.16 g jewellery" figure is not on the BullionStar Thailand page; find a primary source or remove it; (2) replace the Wikipedia source for the 4.25 g mithqal on gold-weight-units-around-the-world; (3) add URLs for the FTC 16 CFR 23.3 and coin-specification sources listed without links.
+why: Cited primary sources are the main trust signal for gold facts and what answer engines check before citing us. 0 of 63 guides had a linked Sources list.
+evidence: ops/data/seo-A33.md; build/articles/README.md (sources=); /guides/gold-facts-and-figures/ shows the format.

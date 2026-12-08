@@ -43,6 +43,7 @@ Quality comes before count: if a topic cannot meet this standard, skip it and ta
 - Use question headings people actually ask, and answer each directly under it.
 - State facts as clean, self-contained sentences that make sense when quoted alone.
 - Name primary sources in the text ("according to the World Gold Council") and link them.
+- List the sources with `guide(sources=[(label, url), ...])`: at least two linked primary sources, each URL opened before you list it. tools/check.py fails new guides without them (see build/articles/README.md).
 - Include at least one table of figures; answer engines lift tables and lists.
 - Link the facts page (/guides/gold-facts-and-figures/) when you use a standard unit or purity figure.
 

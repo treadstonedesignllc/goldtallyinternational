@@ -3,7 +3,9 @@ from registry import page, DOMAIN, BRAND, COMPANY, COMPANY_URL, EMAIL, AUTHOR, T
 import art, ui
 from datetime import date
 
-UPDATED = date.today().strftime("%-d %B %Y")
+# Real review dates, changed by hand only when the page's content changes. A date that moves on every build would misstate freshness.
+UPDATED = "6 December 2026"
+EDITORIAL_UPDATED = "9 December 2026"
 
 
 def simple(path, title, desc, h1, lede, prose, artsvg=None, nav=None, crumbs=None, noindex=False, aside="", priority="0.5", schema=None):
@@ -38,23 +40,27 @@ simple("/about/", "About Gold Tally International", "Gold Tally International is
 
 simple("/editorial-policy/", "Editorial policy", "How Gold Tally International researches, writes, checks and corrects its gold guides and tools, and how we stay independent of advertisers.",
        "Editorial policy", "How we research, write, check and correct everything on Gold Tally International.",
-       f'''<p class="muted small">Last updated {UPDATED}</p>
+       f'''<p class="muted small">Last updated {EDITORIAL_UPDATED}</p>
 <h2>Who writes our content</h2>
-<p>Guides and tool explanations are written and maintained by the {AUTHOR}. Every guide carries a byline and links to the methodology it follows.</p>
+<p>Guides and tool explanations are written and maintained by the {AUTHOR}. Every guide carries a byline, the date it was first published and, when it has changed since, the date it was last updated.</p>
 <h2>Our standards</h2>
-<ul><li><strong>Accuracy.</strong> Facts about purity, weights, tax rules and hallmarking are checked against primary sources such as government agencies, assay offices and standards bodies.</li>
+<ul><li><strong>Accuracy.</strong> Facts about purity, weights, tax rules and hallmarking are checked against primary sources such as government agencies, assay offices, standards bodies, central banks, mints and exchanges.</li>
 <li><strong>Working shown.</strong> Every worked example can be repeated by hand from the figures on the page.</li>
 <li><strong>Example figures are labelled.</strong> Where a guide uses an example price to illustrate a method, we say so next to it.</li>
 <li><strong>No predictions or promotion.</strong> We do not forecast gold prices, rate gold as a good or bad investment, or urge anyone to buy or sell.</li>
 <li><strong>Plain language.</strong> We write for a worldwide audience and explain local terms such as tola, bhori and making charge.</li></ul>
+<h2 id="sources">How we choose and cite sources</h2>
+<p>We prefer, in this order: laws and official notices; government agencies, regulators and central banks; standards bodies and assay offices; exchanges, mints and trade associations; established news organisations reporting those bodies. We use other sources only when no primary source covers a fact, and we name them in the text.</p>
+<p>Guides list their sources at the end under "Sources", with links where the source is online. Where a fact depends on a date, such as a tax rate or a local shop rate, the guide states the date and asks readers to confirm the current figure. If we cannot find a source for a fact, we leave the fact out.</p>
 <h2>Religious topics</h2>
 <p>Our zakat tools and guide explain the common method of calculation and describe where schools of thought differ. They are not religious rulings. We ask readers to confirm what applies to them with a scholar they trust.</p>
 <h2>Independence</h2>
 <p>Advertisers, sponsors and affiliate partners have no say in what we write, which tools we build or how any calculation works. Paid placements are labelled and are never placed inside a calculator or the price board. See our <a href="/disclosures/">disclosures</a>.</p>
 <h2>Reviews and updates</h2>
-<p>We review guides when a rule they describe changes, such as a tax rate or a hallmarking requirement, and at least once a year. Each guide shows its last update date in its structured data.</p>
-<h2>Corrections</h2>
-<p>If you find an error, please tell us through the <a href="/contact/">contact page</a> or at {EMAIL}. We check every report, correct confirmed errors promptly and note significant corrections on the page.</p>''',
+<p>We review guides when a rule they describe changes, such as a tax rate or a hallmarking requirement, and at least once a year. When we change the substance of a guide, we change its "Updated" date. We do not change the date for small edits such as fixing a typo or a link.</p>
+<h2 id="corrections">Corrections</h2>
+<p>If you find an error, please tell us through the <a href="/contact/">contact page</a> or at {EMAIL}, with the page address and, if you can, a source. We check every report against primary sources and correct confirmed errors promptly.</p>
+<p>When a correction changes a fact, figure or calculation, we add a dated note in a "Corrections" box at the end of the guide that says what was wrong and what it says now. Small fixes to spelling, wording or broken links are made without a note.</p>''',
        nav=None, aside=POLICY_ASIDE)
 
 simple("/methodology/", "Methodology and data sources", "How Gold Tally International gets its gold and currency prices, the formulas and constants every tool uses, rounding rules and known limits.",
