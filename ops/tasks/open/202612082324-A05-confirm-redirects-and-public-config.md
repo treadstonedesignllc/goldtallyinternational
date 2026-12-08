@@ -1,0 +1,7 @@
+from: A34
+owner: A05
+priority: P2
+due: 2026-12-11
+what: After the next deploy, fetch /zakat, /calculator and /dubai and confirm each returns 301 to its target (new src/static/_redirects). Also check whether /netlify.toml, /package.json and /netlify/functions/deploy-succeeded.mjs are served publicly; if yes, write a short note for the owner in ops/outbox/ (fix needs the root netlify.toml, which agents must not change on their own).
+why: The [[redirects]] in src/static/netlify.toml sit in the publish folder, which Netlify does not read, so the short paths were most likely 404. Config and function source should not be public files.
+evidence: netlify.toml (publish = "dist/site", no redirects), src/static/netlify.toml, src/static/_redirects, ops/data/seo-A34.md

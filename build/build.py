@@ -187,8 +187,55 @@ def out_path(path):
     return os.path.join(OUT, path.strip("/"), "index.html") if path != "/" else os.path.join(OUT, "index.html")
 
 
+# ---------- sitemap lastmod ----------
+# Pages whose visible figures change every day keep the build date. Every other page without its own
+# lastmod keeps the date from the last build until its content changes, so lastmod stays an honest signal.
+LIVE_PREFIXES = ("/gold-price/", "/gold-market-signal/")
+_ASSET_HASH = re.compile(r"\b(gt|vault|signal)\.[0-9a-f]{10}\.js")
+
+
+def content_key(doc):
+    """Hash of what a reader sees as the page's content: title, description and main, without asides and scripts."""
+    import hashlib
+    title = re.search(r"<title>(.*?)</title>", doc, re.S)
+    desc = re.search(r'<meta name="description" content="([^"]*)"', doc)
+    main = re.search(r'<main id="main">(.*)</main>', doc, re.S)
+    body = main.group(1) if main else doc
+    body = re.sub(r"<aside\b.*?</aside>", "", body, flags=re.S)
+    body = re.sub(r"<script\b.*?</script>", "", body, flags=re.S)
+    body = _ASSET_HASH.sub("", body)
+    body = re.sub(r"\s+", " ", body)
+    raw = "|".join([title.group(1) if title else "", desc.group(1) if desc else "", body])
+    return hashlib.sha1(raw.encode()).hexdigest()
+
+
+def previous_lastmods():
+    """Read lastmod dates and content keys from the committed build before it is replaced."""
+    mods, keys = {}, {}
+    if MODE != "prod":
+        return mods, keys
+    sm = os.path.join(OUT, "sitemap.xml")
+    if os.path.exists(sm):
+        for loc, mod in re.findall(r"<loc>([^<]+)</loc><lastmod>([^<]+)</lastmod>", open(sm).read()):
+            mods[loc[len(DOMAIN):] if loc.startswith(DOMAIN) else loc] = mod
+    for p in PAGES:
+        fp = out_path(p["path"])
+        if p["path"] in mods and os.path.exists(fp):
+            keys[p["path"]] = content_key(open(fp).read())
+    return mods, keys
+
+
+def real_lastmod(path, doc, prev_mod, prev_key):
+    if path.startswith(LIVE_PREFIXES):
+        return TODAY
+    if path in prev_mod and prev_key.get(path) == content_key(doc):
+        return prev_mod[path]
+    return TODAY
+
+
 def build():
     import content_home, content_tools, content_prices, content_guides, content_pages, content_vault, content_signal, content_reports, content_partners  # noqa: registers pages
+    prev_mod, prev_key = previous_lastmods()
     if os.path.exists(OUT):
         shutil.rmtree(OUT)
     shutil.copytree(os.path.join(SRC, "static"), OUT)
@@ -226,6 +273,8 @@ def build():
         html_out = render(p).replace("{FONTS}", FONTS).replace("{CSS_INLINE}", CSS_INLINE)
         html_out = re.sub(r"\n\s+", "\n", html_out)
         open(fp, "w").write(html_out)
+        if not p.get("lastmod"):
+            p["lastmod"] = real_lastmod(p["path"], html_out, prev_mod, prev_key)
     # sitemap
     urls = "".join(f'<url><loc>{DOMAIN}{p["path"]}</loc><lastmod>{p.get("lastmod") or TODAY}</lastmod><priority>{p["priority"]}</priority></url>'
                    for p in PAGES if not p["noindex"] and p["path"] != "/404.html")

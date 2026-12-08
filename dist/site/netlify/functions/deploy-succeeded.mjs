@@ -10,7 +10,8 @@ export const handler = async () => {
     const today = new Date().toISOString().slice(0, 10);
     const urls = new Set(ALWAYS.map((p) => SITE + p));
     for (const m of xml.matchAll(/<loc>([^<]+)<\/loc><lastmod>([^<]+)<\/lastmod>/g)) {
-      if (m[1].includes("/guides/") && m[2] === today) urls.add(m[1]);
+      // lastmod changes only when a page's content changes (build/build.py), except live price pages, which change daily by design.
+      if (m[2] === today && !m[1].includes("/gold-price/") && !m[1].includes("/gold-market-signal/")) urls.add(m[1]);
     }
     const res = await fetch("https://api.indexnow.org/indexnow", {
       method: "POST",
