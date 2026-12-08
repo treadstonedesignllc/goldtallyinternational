@@ -42,6 +42,9 @@ guide("how-to-buy-gold-in-pakistan", "How to buy gold in Pakistan: tola rates an
 <h2>Bars and coins</h2>
 <p>Gold bars, including the 10 tola bar, are sold by bullion traders and some jewellers. They are priced close to the day's 24K rate plus a premium. Check the refiner's name, weight, fineness and serial number on the bar, and keep the receipt. Our guide on <a href="/guides/how-to-buy-gold-bars/">how to buy gold bars</a> covers sizes and marks.</p>
 
+<h2>Sales tax on gold jewellery</h2>
+<p>Sales tax on locally made gold jewellery in Pakistan is 3%, with no input tax adjustment, under serial 78 of Table 1 of the Eighth Schedule to the Sales Tax Act, 1990, according to the Act as published by the <a href="https://download1.fbr.gov.pk/Docs/20267171373418951SalesTaxAct1990updatedupto30.06.2026.pdf" rel="noopener" target="_blank">Federal Board of Revenue</a> and updated to 30 June 2026. Monetary gold is exempt under the Sixth Schedule. The rate can change with each Finance Act, so confirm the current rate with the FBR and check that your receipt shows the tax as a separate line.</p>
+
 <h2>Paying and keeping records</h2>
 <p>For large purchases, a bank transfer or card payment leaves a record that supports your receipt. Keep the receipt, a photo of the piece and the test reading together. To track what you own by weight and karat, use <a href="/my-gold/">My Gold Vault</a>.</p>''',
       faqs=[("Who sets the gold rate in Pakistan?", "Sarafa associations announce the daily rate per tola and per 10 g. Newspapers such as Dawn report the rate set by the All Pakistan Sarafa Gems and Jewellers Association."),
@@ -50,4 +53,5 @@ guide("how-to-buy-gold-in-pakistan", "How to buy gold in Pakistan: tola rates an
             ("What should a gold receipt in Pakistan show?", "The karat, weight, rate per tola or gram, making charge, total price, date and the shop's name and address.")],
       tools=[("/gold-price/pkr/", "Gold price in Pakistan"), ("/tools/gold-unit-converter/", "Unit Converter"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator")],
       keyfigs=[("1 tola", "11.6638 g"), ("10 g", "0.857 tola"), ("Rate quoted for", "24K gold")],
-      howto=_pk_steps, date="2026-12-07", cat="howto")
+      howto=_pk_steps, date="2026-12-07", updated="2026-12-09", cat="howto",
+      sources=[("Federal Board of Revenue: Sales Tax Act, 1990, updated up to 30 June 2026", "https://download1.fbr.gov.pk/Docs/20267171373418951SalesTaxAct1990updatedupto30.06.2026.pdf")])
