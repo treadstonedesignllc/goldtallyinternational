@@ -56,14 +56,15 @@
     "expr": "surprised",
     "pose": "point"
    },
-   "say": "Nope! It's about 224,000 tonnes. Sounds huge. But gold is crazy dense."
+   "say": "Nope! It's about 224,000 tonnes. Sounds huge. But gold is crazy dense.",
+   "sub_after": true
   },
   {
    "type": "cube",
    "title": "Melt it all into one block",
    "build_cue": "melt",
    "size_cue": "22",
-   "compare_cue": "buses",
+   "compare_cue": "two",
    "side_m": 22.6,
    "compare_m": 24,
    "size_label": "22.6 m",
@@ -73,7 +74,8 @@
     "expr": "surprised",
     "pose": "cheer"
    },
-   "say": "Melt it all into one block, and each side is only about 22 metres. That's about two city buses long!"
+   "say": "Melt it all into one block, and each side is only about 22 metres. That's about two city buses long!",
+   "hold": 0.9
   },
   {
    "type": "breakdown",
@@ -117,7 +119,8 @@
     "expr": "happy",
     "pose": "point"
    },
-   "say": "Share that cube between eight billion people, and you get about 27 grams each. Less than one ounce!"
+   "say": "Share that cube between eight billion people, and you get about 27 grams each. Less than one ounce!",
+   "sub_after": true
   },
   {
    "type": "story",
