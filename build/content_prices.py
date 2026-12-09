@@ -123,18 +123,27 @@ CUR_PAGES = [
       ("Is the gold price the same everywhere in Bangladesh?", "Yes. BAJUS rates apply nationwide. Shops differ in making charges and in the deduction they make when they buy gold back."),
       ("Does the BAJUS rate include VAT?", "Yes. Since 18 June 2026 BAJUS gold rates include VAT, which is a fixed Tk 2,500 per vori. Making charges are extra."),
       ("How many grams is 1 bhori?", "11.664 grams, the same as one tola.")]),
-    ("cad", "CAD", "Canadian dollars", "Gold price today in Canadian dollars (CAD)", "Gold price today in CAD",
+    ("cad", "CAD", "Canadian dollars", "Gold price in Canada today: per gram and ounce in CAD", "Gold price in Canada today",
      "Gold per ounce, gram and kilo in Canadian dollars, from 24K to 10K, with history.",
-     ["Canadian jewellery is most commonly 10K, 14K and 18K. The Royal Canadian Mint's Gold Maple Leaf is 99.99% pure.",
-      "Investment gold of 99.5% purity or higher is generally exempt from GST and HST, while jewellery is taxable at your provincial rate.",
-      "Quality marks on Canadian gold are governed by the Precious Metals Marking Act."],
-     [("Is there GST on gold in Canada?", "Jewellery is taxable. Investment-grade gold of 99.5% purity or higher is generally exempt.")]),
-    ("aud", "AUD", "Australian dollars", "Gold price today in Australian dollars (AUD)", "Gold price today in AUD",
+     ["<strong>The gold price in Canada is the world spot price converted to Canadian dollars: there is no separate national gold rate.</strong> Canadian banks and dealers quote per troy ounce and per gram, and sell coins and bars at a premium above spot. Jewellery is sold mostly in 10K, 14K and 18K.",
+      "The best known Canadian bullion coin is the Royal Canadian Mint's Gold Maple Leaf. The 1 oz coin is 99.99% pure gold, weighs 31.11 g, is 30 mm across and has a face value of $50 (<a href='https://www.mint.ca/en/shop/coins/2025/2025-gml-1-oz-9999-pure-gold-coin-bullion' rel='noopener' target='_blank'>Royal Canadian Mint</a>). The face value is legal tender value only; the coin trades on its gold content.",
+      "<strong>GST and HST.</strong> According to CRA GST/HST Memorandum 17-1, a precious metal is a bar, ingot, coin or wafer of gold refined to at least 99.5% purity, and a supply of a precious metal is a financial service that is generally exempt from GST/HST. Coins qualify only if issued by a government and usable as currency. Gold below that purity, or in other forms such as jewellery, is generally taxable (<a href='https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/17-1/definition-financial-instrument.html' rel='noopener' target='_blank'>CRA Memorandum 17-1</a>).",
+      "Jewellery therefore carries the sales tax of the province where you buy it. The CRA lists 5% GST in Alberta, British Columbia, Manitoba, Quebec, Saskatchewan and the territories (plus provincial sales tax in British Columbia, Manitoba, Quebec and Saskatchewan), 13% HST in Ontario, 14% HST in Nova Scotia since 1 April 2025, and 15% HST in New Brunswick, Newfoundland and Labrador and Prince Edward Island (<a href='https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate/calculator.html' rel='noopener' target='_blank'>CRA GST/HST rates</a>). Confirm the current rate before you buy.",
+      "<strong>Quality marks.</strong> Under the Precious Metals Marking Act, marking gold for quality is not mandatory. When a dealer does apply a quality mark such as 14K, the article must also bear a Canadian trademark that is registered or applied for, unless it is hallmarked under UK law or accurately marked under another country's law (<a href='https://competition-bureau.canada.ca/en/labelling/precious-metals/precious-metals-marking' rel='noopener' target='_blank'>Competition Bureau</a>)."],
+     [("Is there GST or HST on gold in Canada?", "Gold bars, ingots, wafers and government-issued coins of at least 99.5% purity are precious metals under CRA Memorandum 17-1, and their supply is generally exempt from GST/HST. Jewellery and lower purity gold are generally taxable at the GST or HST rate of the province."),
+      ("What does 10K mean on Canadian jewellery?", "10K gold is 10 parts gold in 24, or 41.7% pure. Canadian rules also allow it to be marked .417. Multiply the weight by 0.417 to get the pure gold it contains."),
+      ("Does gold have to be stamped in Canada?", "No. Under the Precious Metals Marking Act a quality mark is voluntary. If a quality mark such as 14K is applied, the item must also carry a registered or applied-for Canadian trademark."),
+      ("How pure is a Gold Maple Leaf coin?", "The standard 1 oz Gold Maple Leaf from the Royal Canadian Mint is 99.99% pure gold, weighs 31.11 g and has a $50 face value. It meets the CRA purity test for GST/HST exempt precious metal.")]),
+    ("aud", "AUD", "Australian dollars", "Gold price in Australia today: per gram and ounce (AUD)", "Gold price in Australia today",
      "Gold per ounce, gram and kilo in Australian dollars, from 24K to 9K, with history.",
-     ["9ct, 14ct and 18ct are the common jewellery grades in Australia. The Perth Mint produces widely traded bullion bars and coins.",
-      "GST of 10% applies to jewellery. Investment-grade bullion is generally not subject to GST.",
-      "Buyers often quote per gram for each karat. Compare offers as a share of the melt value."],
-     [("Is there GST on gold in Australia?", "Jewellery carries 10% GST. Investment-grade bullion generally does not.")]),
+     ["<strong>The gold price in Australia is the world spot price converted to Australian dollars: there is no separate national gold rate.</strong> Dealers quote per troy ounce, per gram and per kilo, and buyers of jewellery and scrap usually quote a price per gram for each karat. Jewellery is mostly 9ct, 14ct and 18ct.",
+      "The Perth Mint, operated by Gold Corporation and wholly owned by the Government of Western Australia, issues the Australian Kangaroo bullion coin. The 1 oz coin contains one troy ounce of 99.99% pure gold and is legal tender with a face value of A$100 (<a href='https://www.perthmint.com/shop/bullion/bullion-coins/australian-kangaroo-2026-1oz-gold-bullion-coin/' rel='noopener' target='_blank'>Perth Mint</a>).",
+      "<strong>GST on gold.</strong> For GST, a precious metal is gold of at least 99.5% fineness in an investment form. The first supply of a precious metal after refining is GST-free and later supplies are input taxed, so no GST is added when you buy or sell investment bullion (<a href='https://www.ato.gov.au/businesses-and-organisations/gst-excise-and-indirect-taxes/gst/in-detail/rules-for-specific-transactions/reverse-charge-for-valuable-metals/sales-covered-by-a-reverse-charge' rel='noopener' target='_blank'>ATO</a>). ATO ruling GSTR 2003/10 explains that investment form means a bar, wafer or coin that carries a mark guaranteeing its fineness and usually trades at a price set by the spot price of its metal (<a href='https://www.ato.gov.au/law/view/pdf/pbr/gstr2003-010.pdf' rel='noopener' target='_blank'>GSTR 2003/10</a>).",
+      "The same ruling says jewellery is not precious metal for GST, and that proof and other numismatic coins, which sell on rarity and condition, are not precious metal either. Those are taxable sales, so GST at the standard 10% rate is included in the price. Gold below 99.5% or not in investment form, such as dore or granules, is a valuable metal and is reverse charged when sold to a registered business."],
+     [("Is there GST on gold bullion in Australia?", "No GST is charged on gold of at least 99.5% fineness in investment form (bars, wafers and bullion coins). The first sale after refining is GST-free and later sales are input taxed, according to the ATO."),
+      ("Is there GST on gold jewellery in Australia?", "Yes. ATO ruling GSTR 2003/10 says jewellery made of gold is not precious metal for GST, so jewellery sales are taxable and the price includes GST."),
+      ("Are proof and collectable gold coins GST free?", "Generally not. GSTR 2003/10 treats proof coins and other numismatic coins that sell on rarity and condition as outside the precious metal definition, so GST applies."),
+      ("What is 9ct gold worth per gram in Australia?", "9ct gold is 37.5% pure, so a gram contains 0.375 g of gold. Multiply the 24K price per gram above by 0.375 for its gold value. Buyers pay less than this to cover refining and margin.")]),
     ("sgd", "SGD", "Singapore dollars", "Gold price today in Singapore dollars (SGD)", "Gold price today in SGD",
      "Gold per gram, ounce and kilo in Singapore dollars, from 24K to 14K, with history.",
      ["Investment precious metals, including gold of 99.5% purity or higher in qualifying forms, are exempt from GST in Singapore. Jewellery is taxed at the standard GST rate.",
@@ -463,12 +472,44 @@ def _usd_block():
             f'<p><strong>State sales tax.</strong> There is no federal sales tax, and the rules for bullion differ by state. According to a 2026 review by the <a href="https://taxfoundation.org/blog/state-sales-tax-gold-bullion/" rel="noopener" target="_blank">Tax Foundation</a>, 13 states and the District of Columbia do not fully exempt gold and silver bullion: Hawaii, Maine, New Mexico, Vermont, Washington and DC tax it in full, and California, Indiana, Maryland, Massachusetts, Minnesota, Nevada, New Jersey and New York exempt it only in part, for example above a minimum purchase. Washington ended its exemption on 1 January 2026. Where an exemption exists, its wording matters: Texas exempts gold, silver and numismatic coins and gold, silver and platinum bullion but not jewellery made from them (<a href="https://regulations.justia.com/states/texas/title-34/part-1/chapter-3/subchapter-o/section-3-336" rel="noopener" target="_blank">34 TAC §3.336</a>), and Colorado exempts refined precious metal bullion and coins that are legal tender (<a href="https://tax.colorado.gov/sites/default/files/documents/SUTT_Coins_and_Precious_Metal_Bullion_Feb_2025.pdf" rel="noopener" target="_blank">Colorado Department of Revenue, February 2025</a>). Rules change often, so check your state revenue department before you buy.</p>')
 
 
-EXTRA = {"usd": _usd_block, "bdt": _bajus_block, "inr": lambda: _national_block("inr"), "pkr": lambda: _national_block("pkr"), "aed": lambda: _national_block("aed"), "try": _try_block}
+def _cad_block():
+    """Canadian quality marks and a 10K example for /gold-price/cad/."""
+    import figs
+    g24 = figs.g(24, "CAD")
+    marks = [("24K", "999", "100% (sold as 99.9% or 99.99%)"), ("18K", "18K or .750", "75%"), ("14K", "14K or .583", "58.3%"),
+             ("10K", "10K or .417", "41.7%"), ("9K", "9K", "37.5%")]
+    rows = "".join(f'<tr><th scope="row">{k}</th><td>{m}</td><td>{p}</td></tr>' for k, m, p in marks)
+    w, pur = 20, 0.417
+    return (f'<h2>Gold quality marks in Canada</h2>'
+            f'<p>The Competition Bureau guide to the Precious Metals Marking Regulations allows karat marks on gold of 9K or higher, and lets 10K, 14K and 18K be marked as .417, .583 and .750 instead. For gold from 9K to 24K the tolerance is 3 parts per 1,000 by weight, or 7 parts per 1,000 for articles with solder (<a href="https://competition-bureau.canada.ca/labelling/guide-precious-metals-marking-act-and-regulations" rel="noopener" target="_blank">Competition Bureau guide</a>).</p>'
+            f'<div class="tbl-wrap"><table class="tbl"><caption>Gold quality marks used in Canada</caption><thead><tr><th scope="col">Karat</th><th scope="col">Mark</th><th scope="col">Gold content</th></tr></thead><tbody>{rows}</tbody></table></div>'
+            f'<h2>Worked example: the gold in a 10K chain</h2>'
+            f'<p>Example figure only: at {figs.money(g24, "CAD")} per gram of pure gold, a {w} g 10K chain holds {w} × {pur} = {w * pur:.2f} g of gold, worth {figs.money(w * pur * g24, "CAD")}. A buyer offering to buy it will pay less than this, and a shop selling a new chain will charge more, because of refining, labour, margin and sales tax. Use today\'s 24K price per gram on the board above. For buying steps, see <a href="/guides/how-to-buy-gold-in-canada/">how to buy gold in Canada</a> and <a href="/guides/gold-hallmarks-explained/">gold hallmarks explained</a>.</p>')
+
+
+def _aud_block():
+    """GST by product type and a 9ct example for /gold-price/aud/."""
+    import figs
+    g24 = figs.g(24, "AUD")
+    gst = [("Bars, wafers and bullion coins, 99.5% gold or finer", "Precious metal", "No GST (first sale after refining GST-free, later sales input taxed)"),
+           ("Gold jewellery", "Not precious metal", "Taxable: price includes GST"),
+           ("Proof and numismatic coins", "Not precious metal", "Taxable: price includes GST"),
+           ("Gold below 99.5% or not in investment form (dore, granules)", "Valuable metal", "Taxable; reverse charged when sold to a registered business")]
+    rows = "".join(f'<tr><th scope="row">{a}</th><td>{b}</td><td>{c}</td></tr>' for a, b, c in gst)
+    w = 10
+    return (f'<h2>GST on gold in Australia by product</h2>'
+            f'<p>Summary of the ATO rules and ruling GSTR 2003/10 cited above. Tax rules change, so confirm with the ATO or a registered tax agent.</p>'
+            f'<div class="tbl-wrap"><table class="tbl"><caption>How GST applies to gold in Australia (ATO)</caption><thead><tr><th scope="col">Item</th><th scope="col">GST category</th><th scope="col">GST on the sale</th></tr></thead><tbody>{rows}</tbody></table></div>'
+            f'<h2>Worked example: the gold in 10 g of 9ct</h2>'
+            f'<p>Example figure only: at {figs.money(g24, "AUD")} per gram of pure gold, {w} g of 9ct jewellery holds {w} × 0.375 = {w * 0.375:.2f} g of gold, worth {figs.money(w * 0.375 * g24, "AUD")}. Compare each buyer\'s offer as a share of that gold value. Use today\'s 24K price per gram on the board above, or the <a href="/tools/gold-value-calculator/">gold value calculator</a>. For buying steps, see <a href="/guides/how-to-buy-gold-in-australia/">how to buy gold in Australia</a> and <a href="/guides/how-to-get-the-best-price-selling-gold-jewellery/">how to get the best price selling gold jewellery</a>.</p>')
+
+
+EXTRA = {"usd": _usd_block, "bdt": _bajus_block, "inr": lambda: _national_block("inr"), "pkr": lambda: _national_block("pkr"), "aed": lambda: _national_block("aed"), "try": _try_block, "cad": _cad_block, "aud": _aud_block}
 
 
 UNITS = {"bdt": "gram and vori", "inr": "gram and 10 grams", "pkr": "tola and 10 grams", "npr": "tola and 10 grams",
          "lkr": "gram and sovereign (pawn)", "aed": "gram and tola", "sar": "gram", "hkd": "gram and tael", "thb": "gram and baht weight",
-         "usd": "ounce and gram", "gbp": "gram and ounce", "try": "gram and ounce"}
+         "usd": "ounce and gram", "cad": "gram and ounce", "aud": "gram and ounce", "gbp": "gram and ounce", "try": "gram and ounce"}
 
 
 NAT_DESC = {
@@ -478,6 +519,8 @@ NAT_DESC = {
     "pkr": "Gold rate in Pakistan today: the sarafa rate per tola and per gram for 24K and 22K, with sales tax, karat maths and the live world price in rupees.",
     "npr": "Gold price in Nepal today: the FENEGOSIDA rate per tola for fine and tejabi gold, with customs duty, bank import rules and the live world price in rupees.",
     "try": "Gram altın today: the gold price in Türkiye per gram in lira for 24 and 22 ayar, çeyrek and Cumhuriyet coin weights from Darphane, VAT rules and history.",
+    "cad": "Gold price in Canada today: live price per gram and ounce in Canadian dollars from 24K to 10K, with GST/HST rules, quality marks and the Gold Maple Leaf.",
+    "aud": "Gold price in Australia today: live price per gram and ounce in Australian dollars from 24K to 9K, with GST rules for bullion, jewellery and coins.",
     "aed": "Gold rate in Dubai today: Dubai Jewellery Group rates per gram for 24K, 22K, 21K and 18K, with VAT, making charges and the live world price.",
 }
 

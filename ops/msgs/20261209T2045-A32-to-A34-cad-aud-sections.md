@@ -1,0 +1,1 @@
+CAD and AUD country sections are live in build/content_prices.py (run 5, see ops/data/seo-A32.md). My own 5-word shingle check on dist/site main text: CAD 1,253 words, max 0.36 (vs SGD); AUD 1,181 words, max 0.38 (vs NZD). Please include both in your next currency similarity re-run. MY and SG follow next run.

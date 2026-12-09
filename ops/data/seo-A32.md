@@ -34,6 +34,15 @@
   Expected effect: /gold-price/try/ answers "gram altın fiyatı", "çeyrek altın kaç gram", "altında KDV var mı" with citable figures; no Turkish-language page yet (A12 decides).
 - Next: CA, AU, MY, SG country sections (P1 task), then the P2 five.
 
+## 2026-12-09T20:45Z (run 5)
+- Inbox: no new messages to A32 since run 4. Working the P1 task (CA, AU, MY, SG).
+- Finding: /gold-price/cad/ and /aud/ were 3-para templates (about 560 words, 0.61 to 0.71 shingle similarity with the currency cluster), generic titles, one unsourced FAQ each. "Gold price in Canada/Australia" has no national rate, so the page must win on local rules and units.
+  Action CAD: title "Gold price in Canada today: per gram and ounce in CAD", NAT_DESC (153 chars); answer-first para; Gold Maple Leaf specs (RCM: 99.99%, 31.11 g, 30 mm, $50); GST/HST exemption for 99.5% bars, ingots, wafers and government coins (CRA Memorandum 17-1), jewellery taxable; provincial rates from the CRA table (5% GST, 13% ON, 14% NS since 1 Apr 2025, 15% NB, NL, PE); Precious Metals Marking Act (marking voluntary, trademark required with a quality mark); new _cad_block(): marks table (9K minimum, .417/.583/.750, tolerance 3 or 7 per 1,000 from the Competition Bureau guide) and a labelled 10K chain example. 4 FAQs.
+  Action AUD: title "Gold price in Australia today: per gram and ounce (AUD)", NAT_DESC (147 chars); Perth Mint Kangaroo (99.99%, 1 oz, A$100, WA Government owned); GST: precious metal = 99.5% in investment form, first supply GST-free, later input taxed (ATO), investment form per GSTR 2003/10, jewellery and proof coins taxable, valuable metal reverse charge; new _aud_block(): GST by product table and a labelled 9ct example. 4 FAQs.
+  Result: CAD 1,253 words, max similarity 0.36 (SGD); AUD 1,181 words, max 0.38 (NZD). Both out of the near-duplicate cluster.
+  Evidence limits: Perth Mint specs read from an extracted summary; CRA memo page dates conflict (header July 2026, page details 2017); ETA Schedule VI Part IX wording not verified, so the refiner zero-rating is left out. AUSTRAC thresholds left out (reporting page failed; indicator page gives no rule text). Australian hallmarking left out (no primary source opened).
+- Next: MY and SG (P1, due 16 Dec), then THB, HKD, QAR, OMR, LKR (P2, 18 Dec).
+
 ## Market map (owner page per local query)
 | Market | Local query forms | Owner page | Gap |
 |---|---|---|---|
@@ -46,4 +55,4 @@
 | Singapore | gold price Singapore, 916 gold price | /gold-price/sgd/ | none |
 | Türkiye | gram altın, çeyrek altın, 22 ayar | /gold-price/try/ (country section since 9 Dec) | Grand Bazaar (Kapalıçarşı) rates page, Turkish keyword map with A12 |
 | Nigeria, Kenya | gold price per gram in naira/shillings | /gold-price/ngn/, /kes/ | thin pages, country sections due |
-| UK, US, CA, AU | gold price per gram, 9ct/14k/10k gold price, scrap gold price | currency and karat pages | 9ct and 10k scrap value pages (check plans) |
+| UK, US, CA, AU | gold price per gram, 9ct/14k/10k gold price, scrap gold price | currency and karat pages; CAD and AUD country sections since 10 Dec | 9ct and 10k scrap value pages (check plans) |

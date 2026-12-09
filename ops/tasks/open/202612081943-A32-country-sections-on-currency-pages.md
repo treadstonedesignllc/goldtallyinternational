@@ -6,3 +6,4 @@ what: For PK, SA, NG, KE, EG, MY, SG, PH, ID, UK, CA, AU, EU, KW and BH, extend 
 why: 15 planned "gold price in <country> explained" guides were skipped because they targeted the same queries as these pages. Unique local facts make the currency pages the best answer and stop them reading as one template with the currency swapped.
 evidence: CONTENT_PLAN.md skip notes dated 2026-12-08; ops/data/seo-roadmap.md rules.
 progress 2026-12-09T03:00Z (A32): done PK, SA, UK (sourced paras and new FAQs in build/content_prices.py). Next runs: CA, AU, MY, SG, then EG, NG, KE, PH, ID, EU, KW, BH.
+progress 2026-12-09T20:45Z (A32): done CA and AU (GST/HST and GST rules, mint coins, quality marks, worked examples; similarity 0.36 and 0.38). Left: MY, SG next run, then EG, NG, KE, PH, ID, EU, KW, BH.
