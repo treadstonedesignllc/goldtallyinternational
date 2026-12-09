@@ -1,0 +1,15 @@
+{
+  "id": "sample-02", "series": "gold-in-30-seconds", "series_label": "Gold in 30 seconds",
+  "title": "What 916 stamped on gold means",
+  "scenes": [
+    {"type": "hook", "text": "That 916 stamp on your gold is not a serial number", "highlight": ["916"], "say": "That nine one six stamp on your gold is not a serial number."},
+    {"type": "number", "label": "It is the purity, in parts per thousand", "value": 91.6, "decimals": 1, "suffix": "%", "sub": "916 parts gold in every 1,000", "say": "It means nine hundred and sixteen parts of every thousand are pure gold."},
+    {"type": "compare", "title": "So 916 is 22 karat", "left": {"label": "916", "value": "22K", "note": "Most jewellery in India, Bangladesh, the Gulf", "win": true}, "right": {"label": "999", "value": "24K", "note": "Bars and coins, too soft for daily wear"}, "verdict": "The rest is copper and silver, for strength.", "say": "That makes it twenty-two karat. The rest is copper and silver, which make it strong enough to wear."},
+    {"type": "list", "title": "Other stamps you will see", "items": ["750 is 18 karat", "875 is 21 karat", "585 is 14 karat"], "say": "Seven fifty is eighteen karat, eight seventy-five is twenty-one, and five eight five is fourteen."},
+    {"type": "end", "line": "Find what your 916 gold is worth today", "cta": "Open My Gold Vault", "say": "Check what your gold is worth today with My Gold Vault."}
+  ],
+  "caption": "916 on gold means 91.6% pure, which is 22 karat. Here is how to read every purity stamp. Value your own jewellery free in My Gold Vault.",
+  "hashtags": ["#916gold", "#22kgold", "#goldjewellery", "#hallmark", "#gold"],
+  "link": "https://www.goldtallyinternational.com/my-gold/?utm_source=instagram&utm_medium=social&utm_campaign=916",
+  "sources": ["Bureau of Indian Standards hallmarking scheme", "World Gold Council"]
+}

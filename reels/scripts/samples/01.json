@@ -1,0 +1,15 @@
+{
+  "id": "sample-01", "series": "morning-price", "series_label": "Morning price",
+  "title": "What one gram of gold costs this morning",
+  "scenes": [
+    {"type": "hook", "kicker": "{{date}}", "text": "What one gram of gold costs this morning", "highlight": ["gold"], "say": "Here is what one gram of gold costs this morning."},
+    {"type": "number", "label": "24K gold, per gram (USD)", "value": "{{price:USD:24:g}}", "prefix": "$", "decimals": 2, "sub": "Spot gold ${{spot}} per troy ounce", "say": "Pure twenty-four karat is {{sym:USD}}{{price:USD:24:g}} a gram."},
+    {"type": "rows", "title": "Per gram, by karat", "rows": [["24K", "${{price:USD:24:g}}", "99.9% pure"], ["22K", "${{price:USD:22:g}}", "91.67%, most jewellery"], ["21K", "${{price:USD:21:g}}", "87.5%, the Gulf standard"], ["18K", "${{price:USD:18:g}}", "75%, set stones"]], "note": "Metal value before making charges and tax", "say": "Twenty-two karat, the jewellery standard, is {{sym:USD}}{{price:USD:22:g}}. Eighteen karat is {{sym:USD}}{{price:USD:18:g}}."},
+    {"type": "statement", "kicker": "Before you visit a jeweller", "text": "Shops add making charges on top of this price.", "highlight": ["making", "charges"], "say": "And remember, shops add making charges on top of the metal price."},
+    {"type": "end", "line": "Today's price in your currency", "cta": "Live prices, free", "say": "See it in your own currency at Gold Tally International."}
+  ],
+  "caption": "Gold price per gram this morning, by karat. Metal value only; shops add making charges and tax. Live prices in 36 currencies at the link in bio.",
+  "hashtags": ["#goldprice", "#gold", "#22k", "#24k", "#goldrate"],
+  "link": "https://www.goldtallyinternational.com/gold-price/?utm_source=instagram&utm_medium=social&utm_campaign=morning-price",
+  "sources": ["xaus.com spot price", "ExchangeRate-API"]
+}

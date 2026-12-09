@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,600;1,9..144,800&family=Inter:wght@500;600;700;800&display=block" rel="stylesheet">
+<style>
+:root{--ink:#0B0A08;--ink2:#17140F;--ink3:#241F17;--gold:#C9A24B;--gold-l:#F0D48A;--gold-d:#8C6A1E;--cream:#F7F1E3;--muted:#B7AD98;--up:#4FBF8B;--down:#E0705F;
+  --serif:"Fraunces","Lora",Georgia,serif;--sans:"Inter","Inter Display",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--ink)}
+body{font-family:var(--sans);color:var(--cream);-webkit-font-smoothing:antialiased;font-feature-settings:"tnum","cv11"}
+#bg,#fx,#stage,#chrome,#caps{position:absolute;inset:0}
+#bg{background:radial-gradient(1200px 900px at 80% -10%,#3A2C12 0%,transparent 60%),radial-gradient(1000px 800px at -10% 110%,#2A2010 0%,transparent 55%),linear-gradient(180deg,#120F0A 0%,#0B0A08 100%)}
+#glow{position:absolute;width:1400px;height:1400px;border-radius:50%;background:radial-gradient(circle,rgba(201,162,75,.20) 0%,rgba(201,162,75,0) 62%);left:-160px;top:200px}
+#grain{position:absolute;inset:0;opacity:.07;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.p{position:absolute;border-radius:50%;background:radial-gradient(circle,#FFE7A8 0%,#C9A24B 45%,rgba(201,162,75,0) 70%)}
+/* chrome: brand bar, series chip, progress */
+#brand{position:absolute;left:72px;top:96px;display:flex;align-items:center;gap:18px}
+#brand img{height:58px;width:auto;filter:drop-shadow(0 4px 14px rgba(201,162,75,.35))}
+#brand b{font:800 30px/1 var(--sans);letter-spacing:.16em;color:var(--cream)}
+#brand small{display:block;font:600 15px/1 var(--sans);letter-spacing:.42em;color:var(--gold);margin-top:8px}
+#chip{position:absolute;right:72px;top:104px;font:700 22px/1 var(--sans);letter-spacing:.18em;color:var(--ink);background:linear-gradient(135deg,var(--gold-l),var(--gold));padding:14px 22px;border-radius:999px;text-transform:uppercase}
+#bar{position:absolute;left:72px;right:72px;top:64px;height:6px;border-radius:6px;background:rgba(247,241,227,.12);overflow:hidden}
+#bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold-d),var(--gold-l));border-radius:6px}
+/* scenes */
+.sc{position:absolute;left:72px;right:72px;top:250px;bottom:520px;display:flex;flex-direction:column;justify-content:center;opacity:0;will-change:transform,opacity}
+.kicker{font:700 28px/1.2 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:34px}
+.kicker:before{content:"";display:inline-block;width:56px;height:4px;background:var(--gold);vertical-align:middle;margin-right:20px;border-radius:2px}
+.hook{font:800 108px/1.02 var(--serif);letter-spacing:-.025em;color:var(--cream)}
+.hook .w,.statement .w{display:inline-block;will-change:transform,opacity}
+.hook .hl{color:var(--gold-l);font-style:italic;position:relative}
+.hook .hl:after{content:"";position:absolute;left:0;right:0;bottom:-.02em;height:.09em;background:linear-gradient(90deg,var(--gold-d),var(--gold-l));transform-origin:left;transform:scaleX(var(--u,0));border-radius:4px}
+.num-label{font:700 34px/1.25 var(--sans);color:var(--muted);margin-bottom:22px}
+.num{font:800 196px/1 var(--sans);letter-spacing:-.045em;background:linear-gradient(180deg,#FFF3D1 0%,#F0D48A 42%,#C9A24B 70%,#9C7629 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 12px 40px rgba(201,162,75,.30))}
+.num-sub{font:600 36px/1.3 var(--sans);color:var(--cream);margin-top:22px}
+.delta{display:inline-flex;align-items:center;gap:12px;margin-top:34px;font:800 38px/1 var(--sans);padding:18px 28px;border-radius:999px;align-self:flex-start}
+.delta.up{color:var(--up);background:rgba(79,191,139,.12);border:2px solid rgba(79,191,139,.45)}
+.delta.down{color:var(--down);background:rgba(224,112,95,.12);border:2px solid rgba(224,112,95,.45)}
+.title{font:800 76px/1.05 var(--serif);letter-spacing:-.02em;margin-bottom:46px}
+.row{display:flex;justify-content:space-between;align-items:center;padding:30px 34px;margin-bottom:18px;border-radius:24px;background:linear-gradient(90deg,rgba(201,162,75,.16),rgba(201,162,75,.04));border:1.5px solid rgba(201,162,75,.30);will-change:transform,opacity}
+.row b{font:800 46px/1 var(--sans);color:var(--gold-l)}
+.row span{font:800 50px/1 var(--sans);color:var(--cream);letter-spacing:-.02em}
+.row em{display:block;font:600 24px/1.2 var(--sans);font-style:normal;color:var(--muted);margin-top:8px}
+.note{font:600 26px/1.35 var(--sans);color:var(--muted);margin-top:18px}
+.item{display:flex;gap:30px;align-items:flex-start;margin-bottom:38px;will-change:transform,opacity}
+.item i{flex:none;width:84px;height:84px;border-radius:50%;display:grid;place-items:center;font:800 40px/1 var(--sans);font-style:normal;color:var(--ink);background:linear-gradient(135deg,var(--gold-l),var(--gold))}
+.item p{font:700 50px/1.18 var(--sans);letter-spacing:-.01em;padding-top:12px}
+.statement{font:800 92px/1.06 var(--serif);letter-spacing:-.02em}
+.statement .hl{color:var(--gold-l);font-style:italic}
+.source{margin-top:44px;font:600 26px/1.3 var(--sans);color:var(--muted)}
+.cards{display:flex;gap:28px}
+.card{flex:1;padding:44px 34px;border-radius:32px;background:var(--ink2);border:2px solid rgba(201,162,75,.30);will-change:transform,opacity}
+.card.win{border-color:var(--gold);background:linear-gradient(180deg,rgba(201,162,75,.22),rgba(201,162,75,.06))}
+.card small{display:block;font:700 26px/1.2 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:24px}
+.card b{display:block;font:800 84px/1 var(--sans);letter-spacing:-.03em}
+.card p{font:600 28px/1.3 var(--sans);color:var(--muted);margin-top:18px}
+.verdict{margin-top:44px;font:700 44px/1.2 var(--sans)}
+.gwrap{position:relative;width:860px;height:520px;align-self:center}
+.gwrap svg{position:absolute;inset:0}
+.greading{text-align:center;font:800 96px/1 var(--serif);margin-top:30px}
+.gscore{text-align:center;font:700 32px/1.2 var(--sans);color:var(--muted);margin-top:16px}
+.end{align-items:center;text-align:center}
+.end img{height:190px;margin-bottom:46px;filter:drop-shadow(0 10px 40px rgba(201,162,75,.45))}
+.end .line{font:800 80px/1.06 var(--serif);letter-spacing:-.02em;margin-bottom:40px}
+.end .url{font:800 44px/1 var(--sans);color:var(--gold-l);letter-spacing:.01em;margin-bottom:46px}
+.end .cta{font:800 38px/1 var(--sans);color:var(--ink);background:linear-gradient(135deg,var(--gold-l),var(--gold));padding:30px 54px;border-radius:999px;box-shadow:0 18px 50px -10px rgba(201,162,75,.6)}
+.disc{position:absolute;left:72px;right:72px;bottom:112px;text-align:center;font:600 21px/1.3 var(--sans);color:rgba(247,241,227,.45)}
+/* captions: kept clear of the platform buttons on the right and the caption area at the bottom */
+#caps{top:auto;bottom:430px;height:auto;left:72px;right:150px;text-align:left}
+#caps .cl{display:inline;font:800 54px/1.25 var(--sans);letter-spacing:-.01em;color:#fff;-webkit-text-stroke:0;text-shadow:0 4px 20px rgba(0,0,0,.65)}
+#caps .cw{opacity:.55}
+#caps .cw.on{opacity:1;color:var(--gold-l)}
+#caps .cw.done{opacity:1}
+</style>
+</head>
+<body>
+<div id="bg"><div id="glow"></div></div>
+<div id="fx"></div>
+<div id="grain"></div>
+<div id="stage"></div>
+<div id="chrome">
+  <div id="bar"><i></i></div>
+  <div id="brand"><img src="__LOGO__" alt=""><div><b>GOLD TALLY</b><small>INTERNATIONAL</small></div></div>
+  <div id="chip"></div>
+  <div class="disc">Information only, not financial advice. goldtallyinternational.com</div>
+</div>
+<div id="caps"></div>
+<script>
+const R = __REEL_JSON__;
+const LOGO = "__LOGO__";
+const $ = (h) => { const d = document.createElement("div"); d.innerHTML = h.trim(); return d.firstChild; };
+const esc = (s) => String(s == null ? "" : s).replace(/[&<>]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
+const eo = (x) => 1 - Math.pow(1 - clamp(x, 0, 1), 3);              // ease out cubic
+const eb = (x) => { x = clamp(x, 0, 1); const c = 1.55; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); }; // ease out back
+const prog = (t, a, d) => clamp((t - a) / d, 0, 1);
+function fmt(v, dec, pre, suf) { const s = Number(v).toLocaleString("en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec }); return (pre || "") + s + (suf || ""); }
+function hlText(text, hls) {
+  const set = (hls || []).map(w => w.toLowerCase().replace(/[^a-z0-9$%.,]/g, ""));
+  return text.split(/\s+/).map(w => { const k = w.toLowerCase().replace(/[^a-z0-9$%.,]/g, ""); return '<span class="w' + (set.includes(k) ? ' hl' : '') + '">' + esc(w) + '</span>'; }).join(" ");
+}
+document.getElementById("chip").textContent = R.series_label || "";
+
+/* particles: seeded, deterministic per frame */
+let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const P = []; const fx = document.getElementById("fx");
+for (let i = 0; i < 34; i++) { const s = 4 + rnd() * 16; const el = document.createElement("div"); el.className = "p"; el.style.width = el.style.height = s + "px"; fx.appendChild(el); P.push({ el, x: rnd() * 1080, y: rnd() * 1920, v: 18 + rnd() * 40, ph: rnd() * 6.28, a: .25 + rnd() * .55 }); }
+
+/* build scenes */
+const stage = document.getElementById("stage");
+const S = R.scenes.map((sc) => {
+  let el;
+  switch (sc.type) {
+    case "hook": el = $('<div class="sc"><div class="kicker">' + esc(sc.kicker || "") + '</div><div class="hook">' + hlText(sc.text, sc.highlight) + '</div></div>'); if (!sc.kicker) el.querySelector(".kicker").remove(); break;
+    case "number": el = $('<div class="sc"><div class="num-label">' + esc(sc.label) + '</div><div class="num">0</div>' + (sc.sub ? '<div class="num-sub">' + esc(sc.sub) + '</div>' : '') + (sc.change != null ? '<div class="delta ' + (sc.change >= 0 ? 'up' : 'down') + '">' + (sc.change >= 0 ? '▲ ' : '▼ ') + esc(sc.change_text || (Math.abs(sc.change).toFixed(2) + "%")) + '</div>' : '') + '</div>'); break;
+    case "rows": el = $('<div class="sc"><div class="title">' + esc(sc.title) + '</div>' + sc.rows.map(r => '<div class="row"><div><b>' + esc(r[0]) + '</b>' + (r[2] ? '<em>' + esc(r[2]) + '</em>' : '') + '</div><span>' + esc(r[1]) + '</span></div>').join("") + (sc.note ? '<div class="note">' + esc(sc.note) + '</div>' : '') + '</div>'); break;
+    case "list": el = $('<div class="sc"><div class="title">' + esc(sc.title) + '</div>' + sc.items.map((it, i) => '<div class="item"><i>' + (i + 1) + '</i><p>' + esc(it) + '</p></div>').join("") + '</div>'); break;
+    case "statement": el = $('<div class="sc">' + (sc.kicker ? '<div class="kicker">' + esc(sc.kicker) + '</div>' : '') + '<div class="statement">' + hlText(sc.text, sc.highlight) + '</div>' + (sc.source ? '<div class="source">' + esc(sc.source) + '</div>' : '') + '</div>'); break;
+    case "compare": el = $('<div class="sc"><div class="title">' + esc(sc.title) + '</div><div class="cards">' + [sc.left, sc.right].map(c => '<div class="card' + (c.win ? ' win' : '') + '"><small>' + esc(c.label) + '</small><b>' + esc(c.value) + '</b>' + (c.note ? '<p>' + esc(c.note) + '</p>' : '') + '</div>').join("") + '</div>' + (sc.verdict ? '<div class="verdict">' + esc(sc.verdict) + '</div>' : '') + '</div>'); break;
+    case "gauge": el = $('<div class="sc"><div class="kicker">' + esc(sc.label || "Gold Market Signal") + '</div><div class="gwrap"><svg viewBox="0 0 860 520"><defs><linearGradient id="ga" x1="0" x2="1"><stop offset="0" stop-color="#E0705F"/><stop offset=".5" stop-color="#C9A24B"/><stop offset="1" stop-color="#4FBF8B"/></linearGradient></defs><path d="M70 430 A360 360 0 0 1 790 430" fill="none" stroke="rgba(247,241,227,.10)" stroke-width="56" stroke-linecap="round"/><path class="garc" d="M70 430 A360 360 0 0 1 790 430" fill="none" stroke="url(#ga)" stroke-width="56" stroke-linecap="round" stroke-dasharray="1131" stroke-dashoffset="1131"/><g class="needle" style="transform-origin:430px 430px"><path d="M422 430 L430 120 L438 430 Z" fill="#F7F1E3"/><circle cx="430" cy="430" r="30" fill="#F0D48A"/></g><text x="70" y="512" fill="#B7AD98" font-size="28" font-family="Inter" text-anchor="middle">Bearish</text><text x="790" y="512" fill="#B7AD98" font-size="28" font-family="Inter" text-anchor="middle">Bullish</text></svg></div><div class="greading">' + esc(sc.reading) + '</div>' + (sc.score_text ? '<div class="gscore">' + esc(sc.score_text) + '</div>' : '') + '</div>'); break;
+    case "end": el = $('<div class="sc end"><img src="' + LOGO + '" alt=""><div class="line">' + esc(sc.line) + '</div><div class="url">' + esc(sc.url || "goldtallyinternational.com") + '</div><div class="cta">' + esc(sc.cta || "Open My Gold Vault") + '</div></div>'); break;
+    default: el = $('<div class="sc"><div class="statement">' + esc(sc.text || "") + '</div></div>');
+  }
+  stage.appendChild(el);
+  return { sc, el, words: [...el.querySelectorAll(".w")], rows: [...el.querySelectorAll(".row,.item,.card")], num: el.querySelector(".num"), delta: el.querySelector(".delta"), arc: el.querySelector(".garc"), needle: el.querySelector(".needle"), hls: [...el.querySelectorAll(".hl")] };
+});
+
+/* captions */
+const caps = document.getElementById("caps");
+const W = R.words || [];
+const groups = []; { let g = []; W.forEach((w, i) => { g.push(i); const end = /[.!?,:;]$/.test(w.w) || g.length >= 4; if (end) { groups.push(g); g = []; } }); if (g.length) groups.push(g); }
+
+function render(t) {
+  const T = R.duration;
+  document.querySelector("#bar i").style.width = (clamp(t / T, 0, 1) * 100) + "%";
+  document.getElementById("glow").style.transform = "translate(" + (Math.sin(t * .35) * 120) + "px," + (Math.cos(t * .27) * 160) + "px)";
+  P.forEach(p => { const y = (p.y - t * p.v + 1920 * 4) % 1920; const x = p.x + Math.sin(t * .8 + p.ph) * 26; p.el.style.transform = "translate(" + x + "px," + y + "px)"; p.el.style.opacity = p.a * (.6 + .4 * Math.sin(t * 1.3 + p.ph)); });
+  S.forEach((s, i) => {
+    const a = s.sc.start, b = s.sc.end, d = b - a, lt = t - a;
+    const fin = prog(t, a, .45), fout = i === S.length - 1 ? 0 : prog(t, b - .3, .3);
+    const vis = t >= a - .01 && t < b + .01;
+    s.el.style.opacity = vis ? (eo(fin) * (1 - fout)) : 0;
+    if (!vis) return;
+    const push = (1 - eo(fin)) * 60 - eo(fout) * 60;
+    s.el.style.transform = "translateY(" + push + "px) scale(" + (1 + lt / Math.max(d, 1) * .035) + ")";
+    s.words.forEach((w, k) => { const q = eb(prog(lt, .05 + k * .07, .5)); w.style.opacity = clamp(q, 0, 1); w.style.transform = "translateY(" + ((1 - q) * 70) + "px)"; });
+    s.hls.forEach(h => h.style.setProperty("--u", eo(prog(lt, .35 + s.words.length * .07, .6))));
+    s.rows.forEach((r, k) => { const q = eb(prog(lt, .25 + k * .16, .55)); r.style.opacity = clamp(q * 1.3, 0, 1); r.style.transform = "translateX(" + ((1 - q) * 140) + "px)"; });
+    if (s.num) { const q = eo(prog(lt, .2, 1.3)); s.num.textContent = fmt(s.sc.value * q, s.sc.decimals || 0, s.sc.prefix, s.sc.suffix); }
+    if (s.delta) { const q = eb(prog(lt, 1.4, .5)); s.delta.style.opacity = clamp(q, 0, 1); s.delta.style.transform = "scale(" + (.6 + .4 * q) + ")"; }
+    if (s.arc) { const f = (clamp(s.sc.score, -2, 2) + 2) / 4; const q = eo(prog(lt, .2, 1.4)); s.arc.style.strokeDashoffset = 1131 * (1 - f * q); const ang = -90 + 180 * f; const nq = eb(prog(lt, .2, 1.6)); s.needle.style.transform = "rotate(" + (-90 + (ang + 90) * nq) + "deg)"; }
+    if (s.sc.type === "end") { const q = eb(prog(lt, .1, .7)); s.el.querySelector("img").style.transform = "scale(" + (.5 + .5 * q) + ")"; const c = s.el.querySelector(".cta"); c.style.transform = "scale(" + (1 + Math.max(0, Math.sin((lt - 1) * 4)) * .04 * (lt > 1)) + ")"; }
+  });
+  /* captions */
+  let gi = -1; for (let k = 0; k < groups.length; k++) { const g = groups[k]; const s0 = W[g[0]].start, e0 = W[g[g.length - 1]].end; if (t >= s0 - .05 && t <= e0 + .25) { gi = k; break; } }
+  if (gi < 0) { caps.innerHTML = ""; return; }
+  caps.innerHTML = groups[gi].map(i => { const w = W[i]; const cls = t >= w.end ? "cw done" : (t >= w.start ? "cw on" : "cw"); return '<span class="cl ' + cls + '">' + esc(w.w) + ' </span>'; }).join("");
+}
+window.render = render;
+window.READY = (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => { render(0); return true; });
+</script>
+</body>
+</html>

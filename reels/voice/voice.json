@@ -1,0 +1,7 @@
+{
+  "_note": "Owned by A38 Voice Director. voice_id is a starting stock voice; A38 picks and tests the brand voice once ElevenLabs is connected. Pronunciations replace a word with a respelling of ONE word so captions stay in sync.",
+  "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+  "model_id": "eleven_multilingual_v2",
+  "voice_settings": {"stability": 0.45, "similarity_boost": 0.8, "style": 0.25, "use_speaker_boost": true, "speed": 1.05},
+  "pronunciations": {"BAJUS": "Ba-joos", "IBJA": "Eye-bee-jay-ay", "LBMA": "El-bee-em-ay", "HUID": "Aitch-you-eye-dee"}
+}

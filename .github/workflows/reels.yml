@@ -1,0 +1,58 @@
+# Renders the day's reels four times a day: each run builds the scripts whose slot falls in the next six and a half hours,
+# so prices in a reel are never more than a few hours old. Videos are kept as workflow artifacts until publishing is connected.
+name: Reels
+
+on:
+  schedule:
+    - cron: "30 19 * * *"   # 01:30 Dhaka
+    - cron: "30 1 * * *"    # 07:30 Dhaka
+    - cron: "30 7 * * *"    # 13:30 Dhaka
+    - cron: "30 13 * * *"   # 19:30 Dhaka
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Render every script for this date (YYYY-MM-DD), or 'samples'"
+        required: false
+        default: ""
+
+concurrency:
+  group: reels
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install renderer
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-inter > /dev/null
+          mkdir -p ~/.fonts && curl -sSL -o ~/.fonts/Fraunces.ttf "https://github.com/google/fonts/raw/main/ofl/fraunces/Fraunces%5BSOFT,WONK,opsz,wght%5D.ttf" && fc-cache -f > /dev/null
+          pip install -q playwright==1.48.0 && python -m playwright install --with-deps chromium > /dev/null
+      - name: Pick scripts
+        id: pick
+        run: |
+          if [ "${{ github.event.inputs.date }}" = "samples" ]; then L="$(ls reels/scripts/samples/*.json | tr '\n' ' ')";
+          elif [ -n "${{ github.event.inputs.date }}" ]; then L="$(python reels/engine/batch.py --all ${{ github.event.inputs.date }})";
+          else L="$(python reels/engine/batch.py)"; fi
+          echo "list=$L" >> "$GITHUB_OUTPUT"; echo "Scripts: $L"
+      - name: Quality gate
+        if: steps.pick.outputs.list != ''
+        run: python reels/engine/check.py ${{ steps.pick.outputs.list }}
+      - name: Render
+        if: steps.pick.outputs.list != ''
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_VOICE_ID: ${{ secrets.ELEVENLABS_VOICE_ID }}
+        run: python reels/engine/render.py ${{ steps.pick.outputs.list }} --out reels/out --workers 2
+      - name: Keep the videos
+        if: steps.pick.outputs.list != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: reels-${{ github.run_id }}
+          path: reels/out/
+          retention-days: 14

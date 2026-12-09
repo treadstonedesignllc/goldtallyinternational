@@ -1,0 +1,15 @@
+{
+  "id": "sample-03", "series": "market-signal", "series_label": "Market Signal",
+  "title": "Gold Market Signal before the Fed decision",
+  "scenes": [
+    {"type": "hook", "kicker": "Gold Market Signal", "text": "Markets give a 95% chance of a Fed rate rise tonight", "highlight": ["95%"], "say": "Markets give a ninety-five percent chance of a Fed rate rise tonight."},
+    {"type": "gauge", "label": "Today's reading", "score": -0.1, "reading": "Neutral", "score_text": "Score -0.1 on a scale of -2 to +2", "say": "Our Gold Market Signal reads neutral, at minus zero point one."},
+    {"type": "list", "title": "What is pulling on gold", "items": ["A rate rise is almost fully priced in", "A firmer dollar weighs on gold", "Central bank buying stays strong"], "say": "A rise is almost fully priced in, a firmer dollar weighs on gold, and central bank buying stays strong."},
+    {"type": "statement", "kicker": "Not a forecast", "text": "A reading of today's forces, never a buy or sell call.", "highlight": ["today's", "forces,"], "say": "This is a reading of today's forces, not a forecast."},
+    {"type": "end", "line": "See the full reading, updated four times a day", "cta": "Open the Market Signal", "say": "See the full reading at Gold Tally International."}
+  ],
+  "caption": "Gold Market Signal: Neutral before the Fed decision. A reading of today's forces, not a forecast or advice. Full reading at the link in bio.",
+  "hashtags": ["#gold", "#goldprice", "#fed", "#markets", "#xauusd"],
+  "link": "https://www.goldtallyinternational.com/gold-market-signal/?utm_source=instagram&utm_medium=social&utm_campaign=signal",
+  "sources": ["Gold Tally International market brief, 9 December 2026"]
+}

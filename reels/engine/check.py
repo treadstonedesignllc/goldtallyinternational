@@ -1,0 +1,70 @@
+#!/usr/bin/env python3
+"""Quality gate for reel scripts. Fails (exit 1) on any script that breaks the rules.
+Usage: python3 reels/engine/check.py reels/scripts/2026-12-10/*.json"""
+import json, re, sys
+from pathlib import Path
+
+TYPES = {"hook", "number", "rows", "list", "statement", "compare", "gauge", "end"}
+BANNED = [r"\bbuy now\b", r"\bsell now\b", r"\byou should (buy|sell)\b", r"\btime to (buy|sell)\b", r"\b(will|is going to|set to) (rise|fall|soar|crash|climb|drop)\b",
+          r"\bguarantee", r"\bprediction\b", r"\bforecast says\b", r"\bAI\b", r"artificial intelligence", r"\bdon'?t miss\b", r"\bsecret\b", r"\bshocking\b", r"\bto the moon\b", "—", "–"]
+REQ = ["id", "series", "series_label", "title", "scenes", "caption", "hashtags", "link", "sources"]
+
+
+def words(s):
+    return len(re.sub(r"\{\{[^}]+\}\}", "9", s).split())
+
+
+def check(path):
+    errs = []
+    try:
+        j = json.loads(Path(path).read_text())
+    except Exception as e:
+        return [f"invalid JSON: {e}"]
+    for k in REQ:
+        if not j.get(k):
+            errs.append(f"missing {k}")
+    sc = j.get("scenes") or []
+    if not 4 <= len(sc) <= 7:
+        errs.append("needs 4 to 7 scenes")
+    if sc and sc[0].get("type") != "hook":
+        errs.append("first scene must be the hook")
+    if sc and sc[-1].get("type") != "end":
+        errs.append("last scene must be the end card")
+    for i, s in enumerate(sc):
+        if s.get("type") not in TYPES:
+            errs.append(f"scene {i + 1}: unknown type {s.get('type')}")
+        if s.get("type") != "end" and not s.get("say"):
+            errs.append(f"scene {i + 1}: no voice line (say)")
+    if sc and sc[0].get("type") == "hook":
+        hw = words(sc[0].get("text", ""))
+        if hw > 12:
+            errs.append(f"hook text has {hw} words; keep it to 12 or fewer")
+        if words(sc[0].get("say", "")) > 16:
+            errs.append("hook voice line is longer than 16 words; the first 2 seconds must land")
+    total = sum(words(s.get("say", "")) for s in sc)
+    if not 45 <= total <= 115:
+        errs.append(f"voice-over is {total} words; aim for 45 to 115 (about 18 to 42 seconds)")
+    blob = json.dumps(j, ensure_ascii=False)
+    for b in BANNED:
+        if re.search(b, blob, flags=re.I if b not in (r"\bAI\b",) else 0):
+            errs.append(f"banned wording: {b}")
+    link = j.get("link", "")
+    if not link.startswith("https://www.goldtallyinternational.com/") or "utm_source=" not in link:
+        errs.append("link must be a goldtallyinternational.com page with utm tags")
+    if len(j.get("caption", "")) > 2000:
+        errs.append("caption over 2,000 characters")
+    if not 3 <= len(j.get("hashtags") or []) <= 8:
+        errs.append("use 3 to 8 hashtags")
+    return errs
+
+
+if __name__ == "__main__":
+    bad = 0
+    for p in sys.argv[1:]:
+        e = check(p)
+        if e:
+            bad += 1
+            print(f"FAIL {p}"); [print("   -", x) for x in e]
+        else:
+            print(f"ok   {p}")
+    sys.exit(1 if bad else 0)
