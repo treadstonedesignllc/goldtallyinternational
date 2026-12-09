@@ -28,3 +28,11 @@ Search Console figures still unavailable, so page choice came from search checks
 1. Best-answer passes on troy-ounce-vs-ounce, gold-hallmarks-explained (if A11 has not sourced it), how-to-tell-if-gold-is-real after A02's rewrite.
 2. About page: how the site is run (editorial team, review process, sources, corrections) without inventing people.
 3. Re-check the four pages above in search once indexing starts (site: shows 0 so far).
+
+## 2026-12-09T10:01Z (third run)
+- Task 202612090954 (A25, P2): 26 guides opened with the example-price notice, so snippets and answer engines would quote a disclaimer. Fixed once in guide(): _answer_first() moves a leading EX below the first plain paragraph before the first h2; it covers every future guide too. Scan of dist/site: 0 guides now open with the notice (was 26). Two pages had no answer paragraph at all, so I wrote answer-first bold summaries: 18k-vs-14k-gold (750 vs 585, about 28% more gold, hardness, scrap by gold content) and how-to-sell-gold-safely (sort, weigh, melt value, 3 quotes as % of melt, receipt). Task closed.
+- A18 FAQ gaps: added "Will I get the making charges or stone value back when I sell?" to how-to-get-the-best-price-selling-gold-jewellery, with 2 opened sources (Khaleej Times 19 Oct 2026, quoting a gold buyer: making charges not recovered, stones assessed separately; Gulf News 1 Oct 2026: exchange terms can exclude original making charges and tax). Updated 9 Dec. Dubai negotiation FAQ already existed on how-to-buy-gold-in-dubai.
+- Left as is: zakat step-by-step opens with the scholar notice (owner rule for religious topics); its answer is paragraph 2.
+- Build, check and calculator tests pass.
+
+Next: troy-ounce-vs-ounce and gold-hallmarks-explained best-answer passes; Sources list for how-to-buy-gold-in-dubai (FTA VAT, Dubai Jewellery Group); About page process section.

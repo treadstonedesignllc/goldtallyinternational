@@ -52,7 +52,10 @@ guide("how-to-get-the-best-price-selling-gold-jewellery", "Best place to sell go
       faqs=[("Who pays the most for gold jewellery?", "It varies by buyer and by item. For plain or broken jewellery, the buyer offering the highest percentage of melt value in writing pays the most. For designer or antique pieces, a resale jeweller or auction house may pay more than melt value."),
             ("Do jewellers pay full price for old gold?", "Rarely. A buyer pays below melt value to cover refining and margin. Ask for the price per gram for each karat and compare it with the melt value."),
             ("Is it better to exchange old gold or sell it for cash?", "Ask for both figures. An exchange credit can be higher than a cash offer, but compare the full cost of the new piece, including making charges and tax, before deciding."),
-            ("Should I remove stones before selling gold?", "Ask the buyer first. Stones add weight that the buyer will deduct, and valuable stones may be worth selling separately to a gem dealer.")],
+            ("Should I remove stones before selling gold?", "Ask the buyer first. Stones add weight that the buyer will deduct, and valuable stones may be worth selling separately to a gem dealer."),
+            ("Will I get the making charges or stone value back when I sell?", "Usually not. Buyers of old gold generally pay for the gold content only, so the making charge you paid is not recovered, and stones are assessed separately or not at all. Some jewellers also leave the original making charge and tax out of exchange valuations. Ask how the buyer treats stones before you agree a price.")],
       tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator"), ("/gold-price/22k/", "22K gold price today")],
       keyfigs=[("22K purity", "91.67%"), ("18K purity", "75%"), ("1 pennyweight", "1.555 g")],
-      date="2026-12-07", cat="howto")
+      sources=[("Khaleej Times, Selling old gold in UAE before Diwali? Avoid these five mistakes, 19 October 2026", "https://www.khaleejtimes.com/business/selling-old-gold-in-uae-before-diwali-avoid-these-five-mistakes"),
+               ("Gulf News, Buying gold in the UAE: how making charges affect your profits when selling, 1 October 2026", "https://gulfnews.com/business/retail/buying-gold-in-the-uae-how-making-charges-affect-your-profits-when-selling-1.500694154")],
+      date="2026-12-07", updated="2026-12-09", cat="howto")

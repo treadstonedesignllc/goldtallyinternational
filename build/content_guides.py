@@ -45,6 +45,22 @@ def _human_date(iso):
     return _d.fromisoformat(iso).strftime("%-d %B %Y")
 
 
+def _answer_first(body):
+    """Snippets and answer engines quote the first paragraph, so a leading example-price notice (EX) moves
+    below the first answer paragraph (the first plain <p> before the first <h2>). If there is none, it stays."""
+    b = body.lstrip()
+    if not b.startswith(EX):
+        return body
+    rest = b[len(EX):]
+    h2 = rest.find("<h2")
+    head = rest if h2 < 0 else rest[:h2]
+    import re as _re
+    m = _re.search(r'<p(?=[\s>])(?![^>]*class="callout")[^>]*>.*?</p>' , head, _re.S)
+    if not m:
+        return body
+    return rest[:m.end()] + "\n" + EX + rest[m.end():]
+
+
 def guide(slug, title, seo, desc, kind, minutes, body, faqs=None, tools=None, keyfigs=None, howto=None, date=None, updated=None, cat="article",
           sources=None, corrections=None):
     """sources: [(label, url or None), ...] primary sources, shown as a linked list and as Article citation schema.
@@ -82,6 +98,7 @@ def guide(slug, title, seo, desc, kind, minutes, body, faqs=None, tools=None, ke
     if howto:
         schema.append({"@context": "https://schema.org", "@type": "HowTo", "name": title, "description": desc,
                        "step": [{"@type": "HowToStep", "position": i + 1, "name": n, "text": t} for i, (n, t) in enumerate(howto)]})
+    body = _answer_first(body)
     tl = "".join(f'<li><a href="{h}">{n}</a></li>' for h, n in (tools or []))
     kf = "".join(f'<div class="lbl">{a}</div><div class="v">{b}</div>' for a, b in (keyfigs or []))
     body_html = f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>{title}</h1><p class="lede">{desc}</p>
@@ -384,7 +401,7 @@ sell_steps = [
     ("Be careful with mail-in buyers", "Use insured, tracked shipping, photograph and weigh everything first, and choose a buyer who will return your gold free if you decline the offer.")]
 guide("how-to-sell-gold-safely", "How to sell gold safely and get a fair price", "Selling gold",
       "Eight steps to sell gold jewellery, coins or scrap: calculate what it is worth, compare buyers fairly and avoid the common traps.",
-      "sell", 8, EX + "".join(
+      "sell", 8, EX + '<p><strong>To sell gold safely, sort it by karat, weigh each group in grams, work out its melt value at today\'s price and compare at least three quotes as a percentage of that value.</strong> Have it weighed and tested in front of you, and take a written receipt that shows weight, karat, price per gram and any fees. The eight steps below cover each part.</p>' + "".join(
           f"<h2>{i + 1}. {n}</h2><p>{t}</p>" for i, (n, t) in enumerate(sell_steps[:3])) + f'''
 <p>For example, 30 g of 18K gold contains 22.5 g of pure gold. At the example price, its melt value is {money(melt(30, 18))}. Every offer can now be read as a share of that number.</p>''' + "".join(
           f"<h2>{i + 4}. {n}</h2><p>{t}</p>" for i, (n, t) in enumerate(sell_steps[3:])) + f'''
@@ -454,6 +471,7 @@ guide("troy-ounce-vs-ounce", "Troy ounce vs ounce: why gold uses a heavier ounce
 guide("18k-vs-14k-gold", "18K vs 14K gold: price, durability and colour", "18K vs 14K",
       "18K gold has more gold and a richer colour; 14K is harder and cheaper. A clear comparison for rings, chains and everyday jewellery.",
       "karat", 5, EX + f'''
+<p><strong>18K gold is 75% pure gold (hallmark 750) and 14K is 58.5% (hallmark 585), so 18K holds about 28% more gold per gram, has a richer yellow colour and costs more.</strong> 14K has more alloy, which makes it harder and more resistant to scratches and bending. When sold for scrap, each is valued by its gold content.</p>
 {tbl(["", "18K", "14K"], [["Gold content", "75%", "58.5%"], ["Hallmark", "750", "585"], ["Price per gram (example)", money(g(18)), money(g(14))], ["Durability", "Good", "Very good"], ["Colour", "Richer yellow", "Lighter yellow"], ["Skin sensitivity", "Less likely to react", "More alloy, slightly more likely"]], "18K and 14K compared")}
 <h2>Price</h2>
 <p>18K contains 28% more gold than 14K by weight (75% against 58.5%), so its metal value per gram is higher by the same proportion. At the example price, that is {money(g(18))} against {money(g(14))} per gram. Retail prices also reflect design and brand, so the gap in shops can be larger or smaller.</p>
