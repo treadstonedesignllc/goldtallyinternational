@@ -80,6 +80,7 @@
     signed: T("Saved to your account", ["আপনার অ্যাকাউন্টে সংরক্ষিত", "आपके खाते में सहेजा गया", "آپ کے اکاؤنٹ میں محفوظ", "محفوظ في حسابك", "در حساب شما ذخیره شد", "Hesabınıza kaydedildi", "Tersimpan di akun Anda", "Disimpan dalam akaun anda", "已保存到您的账户", "Guardado en tu cuenta", "Enregistré dans votre compte", "Salvo na sua conta", "Сохранено в аккаунте", "Im Konto gespeichert"]),
     signout: T("Sign out", ["সাইন আউট", "साइन आउट", "سائن آؤٹ", "تسجيل الخروج", "خروج", "Çıkış", "Keluar", "Log keluar", "退出", "Cerrar sesión", "Se déconnecter", "Sair", "Выйти", "Abmelden"]),
     src_local: T("Shop prices: {src}, per gram, set {d}. Exchange and sale values use {src} deductions of {x}% and {s}%.", ["দোকানের দাম: {src}, প্রতি গ্রাম, নির্ধারিত {d}। বদল ও বিক্রির মূল্যে {src}-এর {x}% ও {s}% কর্তন ধরা হয়েছে।"]),
+    src_local_ex: T("Shop prices: {src}, per gram, set {d}. Exchange and sale values use example deductions of {x}% and {s}%. These are our assumptions, not figures published by {src}; ask your shop for its own.", []),
     src_intl: T("International price: {src}, {d}.", ["আন্তর্জাতিক দাম: {src}, {d}।", "अंतरराष्ट्रीय भाव: {src}, {d}।", "بین الاقوامی قیمت: {src}، {d}۔", "السعر العالمي: {src}، {d}.", "قیمت جهانی: {src}، {d}.", "Uluslararası fiyat: {src}, {d}.", "Harga internasional: {src}, {d}.", "Harga antarabangsa: {src}, {d}.", "国际价格：{src}，{d}。", "Precio internacional: {src}, {d}.", "Prix international : {src}, {d}.", "Preço internacional: {src}, {d}.", "Мировая цена: {src}, {d}.", "Weltmarktpreis: {src}, {d}."]),
     no_local: T("No local jewellers' rate is connected for your country yet, so values use the international price. Shops usually charge more and pay less.", ["আপনার দেশের স্থানীয় দর এখনও যুক্ত হয়নি, তাই আন্তর্জাতিক দাম ব্যবহার করা হয়েছে।", "आपके देश का स्थानीय भाव अभी जुड़ा नहीं है, इसलिए अंतरराष्ट्रीय भाव इस्तेमाल हुआ है। दुकानें आमतौर पर ज़्यादा लेती हैं और कम देती हैं।", "آپ کے ملک کا مقامی نرخ ابھی منسلک نہیں، اس لیے بین الاقوامی قیمت استعمال ہوئی ہے۔ دکانیں عموماً زیادہ لیتی اور کم دیتی ہیں۔", "لم يُربط سعر محلي لبلدك بعد، لذا نستخدم السعر العالمي. تبيع المحلات عادة بأعلى وتشتري بأقل.", "نرخ محلی کشور شما هنوز متصل نشده و قیمت جهانی استفاده شده است.", "Ülkeniz için yerel kuyumcu fiyatı henüz bağlı değil; değerler uluslararası fiyatla hesaplanır.", "Harga lokal negara Anda belum terhubung, jadi nilai memakai harga internasional.", "Harga tempatan negara anda belum disambung, jadi nilai menggunakan harga antarabangsa.", "尚未接入您所在国家的本地价格，因此使用国际价格。", "Aún no hay precio local para tu país, así que usamos el precio internacional. Las tiendas suelen cobrar más y pagar menos.", "Pas encore de prix local pour votre pays : valeurs au prix international.", "Ainda não há preço local para seu país; usamos o preço internacional.", "Местные цены для вашей страны пока не подключены, используется мировая цена.", "Für Ihr Land ist noch kein Ladenpreis verbunden; Werte nach Weltmarktpreis."]),
     example: T("Example vault. Your own gold is never mixed with it.", ["এটি একটি উদাহরণ। আপনার নিজের Gold-এর সাথে এটি মেশানো হয় না।", "यह एक उदाहरण है। आपका अपना Gold इसमें नहीं मिलाया जाता।", "یہ ایک مثال ہے۔ آپ کا اپنا Gold اس میں شامل نہیں ہوتا۔", "هذه خزنة تجريبية ولا تختلط بـ Gold الخاص بك.", "این یک نمونه است و با Gold شما ترکیب نمی‌شود.", "Örnek kasa. Kendi Gold'unuzla karışmaz.", "Brankas contoh. Tidak tercampur dengan Gold Anda.", "Peti contoh. Tidak bercampur dengan Gold anda.", "示例保险库，不会与您的 Gold 混合。", "Bóveda de ejemplo. No se mezcla con tu Gold.", "Coffre d'exemple, séparé de votre Gold.", "Cofre de exemplo. Não se mistura com seu Gold.", "Пример сейфа. Не смешивается с вашим Gold.", "Beispieltresor. Wird nicht mit Ihrem Gold vermischt."]),
@@ -190,7 +191,7 @@
   function jwtSub() { try { return JSON.parse(atob(session.access_token.split(".")[1].replace(/-/g, "+").replace(/_/g, "/"))).sub; } catch (e) { return null; } }
 
   /* ---------------- prices ---------------- */
-  var SNAP = null, LOCAL = {}, LOCAL_AT = null, LOCAL_SRC = "", HIST = null;
+  var SNAP = null, LOCAL = {}, LOCAL_AT = null, LOCAL_DAY = null, LOCAL_SRC = "", HIST = null;
   function fxFor(cur) {
     if (!SNAP) return 1;
     if (SNAP.rates && SNAP.rates[cur]) return +SNAP.rates[cur];
@@ -199,7 +200,7 @@
   }
   function loadLocalRates() {
     var c = country(), db = {}, dbAt = null, dbSrc = "";
-    LOCAL = {}; LOCAL_AT = null; LOCAL_SRC = "";
+    LOCAL = {}; LOCAL_AT = null; LOCAL_DAY = null; LOCAL_SRC = "";
     var fromDb = sb("/rest/v1/local_rates?select=karat,price_per_gram,currency,source,fetched_at&metal=eq.gold&country=eq." + encodeURIComponent(c), {}, false)
       .then(function (rows) {
         (rows || []).forEach(function (r) { if (r.currency === currency()) { db[r.karat] = +r.price_per_gram; dbAt = new Date(r.fetched_at); dbSrc = r.source; } });
@@ -209,6 +210,8 @@
       var f = r[1] && r[1][c], fAt = f && f.updated ? new Date(f.updated) : null;
       if (f && f.currency === currency() && f.gold && (!dbAt || (fAt && fAt > dbAt))) {
         Object.keys(f.gold).forEach(function (k) { LOCAL[k] = +f.gold[k]; }); LOCAL_AT = fAt; LOCAL_SRC = f.body;
+        var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(f.announced || "");
+        LOCAL_DAY = m ? new Date(+m[1], +m[2] - 1, +m[3]) : null;
         if (f.deductions) DEDUCT[c] = { exch: f.deductions.exchange_pct, cash: f.deductions.cash_pct, src: (DEDUCT[c] && DEDUCT[c].src) || "" };
       } else { LOCAL = db; LOCAL_AT = dbAt; LOCAL_SRC = dbSrc; }
     });
@@ -462,7 +465,12 @@
   function sources() {
     var d = SNAP.updated ? SNAP.updated.toLocaleString(loc(), { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }) : "";
     var s = SNAP.status === "live" ? t("src_intl", { src: "xaus.com", d: d }) : "";
-    if (LOCAL_AT) { var dd = DEDUCT[country()] || { exch: 10, cash: 15 }; s = t("src_local", { src: LOCAL_SRC, d: LOCAL_AT.toLocaleDateString(loc(), { day: "numeric", month: "short", year: "numeric" }), x: num(dd.exch, 0), s: num(dd.cash, 0) }) + " " + s; }
+    if (LOCAL_AT) {
+      /* The date shown is the day the body's rate takes effect ("announced"), never the day our file was updated.
+         Deductions are credited to the body only when it published them (local-rates.json "deductions" or DEDUCT). */
+      var sourced = DEDUCT[country()], dd = sourced || { exch: 10, cash: 15 };
+      s = t(sourced ? "src_local" : "src_local_ex", { src: LOCAL_SRC, d: (LOCAL_DAY || LOCAL_AT).toLocaleDateString(loc(), { day: "numeric", month: "short", year: "numeric" }), x: num(dd.exch, 0), s: num(dd.cash, 0) }) + " " + s;
+    }
     if (LOCAL["22"] && !LOCAL["24"] && items.some(function (i) { return i.karat === "24"; })) s += " " + t("est24");
     $("#v-src").textContent = s;
     $("#v-live").hidden = SNAP.status !== "live";
