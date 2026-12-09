@@ -22,5 +22,42 @@
       "exchange_pct": 9,
       "cash_pct": 15
     }
+  },
+  "IN": {
+    "currency": "INR",
+    "body": "India Bullion and Jewellers Association (IBJA)",
+    "source_url": "https://www.ibjarates.com/",
+    "announced": "2026-12-07",
+    "updated": "2026-12-09T03:25:42Z",
+    "gold": {
+      "24": 12895,
+      "22": 11811,
+      "18": 9671,
+      "14": 7543
+    }
+  },
+  "PK": {
+    "currency": "PKR",
+    "body": "All Pakistan Sarafa Gems and Jewellers Association",
+    "source_url": "https://www.nation.com.pk/09-Dec-2026/gold-prices-rise-rs1-200-per-tola",
+    "announced": "2026-12-08",
+    "updated": "2026-12-09T03:25:42Z",
+    "gold": {
+      "24": 34340,
+      "22": 31479
+    }
+  },
+  "AE": {
+    "currency": "AED",
+    "body": "Dubai Jewellery Group (reported by Khaleej Times)",
+    "source_url": "https://www.khaleejtimes.com/business/gold-prices-in-dubai-recover-some-of-mondays-losses",
+    "announced": "2026-12-08",
+    "updated": "2026-12-09T03:25:42Z",
+    "gold": {
+      "24": 455,
+      "22": 421.25,
+      "21": 404,
+      "18": 346.25
+    }
   }
 }
