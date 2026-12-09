@@ -1,122 +1,140 @@
 {
-  "updated": "2026-12-09T12:21:00Z",
-  "price_note": "Spot gold was at $3,779.51 an ounce at 04:08 GMT on Wednesday 9 December, up 0.6%, Reuters reported, after a 0.6% fall on Tuesday 8 December; US gold futures rose 0.2%.",
+  "updated": "2026-12-09T18:20:00Z",
+  "price_note": "Spot gold was at $3,811.30 an ounce on Wednesday 9 December, up more than 1% on the day, in a Kitco report published at 15:01 GMT, after a 0.64% fall to about $3,755.90 late on Tuesday 8 December.",
   "fundamental": {
-    "score": 0.0,
+    "score": -0.1,
     "confidence": "Low"
   },
-  "headline": "Gold up 0.6% near $3,780 before the Fed decision, with forces for and against evenly weighted",
-  "summary": "Spot gold rose 0.6% to $3,779.51 at 04:08 GMT on Wednesday, Reuters reported, recovering part of Tuesday's 0.6% fall ahead of the Fed decision at 19:00 GMT. Markets have fully priced a 0.25 percentage point rate rise with more expected in 2027, and the dollar is near a 21-month high, which weigh on gold. Continued central bank buying, signs of a weaker US labour market, attacks on shipping in the Strait of Hormuz and a US funding deadline at midnight on Friday 11 December support demand. The bearish and bullish factors carry equal weight, giving a reading of 0.00 with low confidence; no adjustment is made because the score is already at zero. The Fed's projections for 2027, Chair Kevin Warsh's press conference and US consumer prices on Thursday are the next scheduled tests.",
+  "headline": "Gold above $3,800 before the Fed decision, with a quarter point rise about 95% priced",
+  "summary": "Spot gold traded at $3,811.30 on Wednesday, up more than 1% on the day, Kitco reported, recovering Tuesday's 0.64% fall before the Fed decision at 19:00 GMT. Futures price about a 95% chance of a 0.25 percentage point rate rise, the dollar index is near 104.7 and the 10-year Treasury yield is near 5.00%, which weigh on gold, as did $1.6 billion of ETF outflows in November. Central bank buying of a net 40 tonnes in October, a 6,000 fall in US payrolls in November, attacks in the Gulf and a US funding deadline at midnight on Friday 11 December support demand. Bearish weight is 6 and bullish weight is 5, giving -0.18; our analysis desk moves this by 0.08 towards zero to -0.10 because the rate rise is almost fully priced, and confidence is low. The Fed's projections for 2027, Chair Kevin Warsh's press conference and US consumer prices on Thursday are the next scheduled tests.",
   "factors": [
     {
       "name": "US interest rates",
       "direction": "bearish",
       "weight": 3,
-      "detail": "Markets have fully priced a 0.25 percentage point Fed rate rise at the meeting that ends on 9 December, with further rises expected in 2027, Investing.com reported; ANZ analysts said traders expect two more quarter point rises through 2027. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
+      "detail": "Futures markets priced about a 95% chance of a 0.25 percentage point Fed rate rise at the decision on 9 December and about 5% for 0.50 points, Kitco reported, with attention on the Fed's projections for 2027. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
       "source": {
-        "title": "Yahoo Finance (Investing.com): Gold prices steady as traders await Fed decision, assess 2027 rate outlook",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-steady-traders-await-020738467.html"
+        "title": "Kitco: Gold rebounds toward $3,800, silver jumps over 1% before Fed rate announcement",
+        "url": "https://www.kitco.com/news/article/2026-12-09/gold-rebounds-toward-3800-silver-jumps-over-1-fed-rate-announcement-kitco"
       }
     },
     {
       "name": "The US dollar and Treasury yields",
       "direction": "bearish",
       "weight": 2,
-      "detail": "The dollar held near a 21-month high on Wednesday 9 December before the Fed decision, Reuters reported, and the US dollar index was at 104.76 at 01:32 GMT with Treasury yields broadly stable, according to Investing.com. A firm dollar makes gold dearer for buyers using other currencies.",
+      "detail": "The US dollar index held around 104.7 and the 10-year Treasury yield traded near 5.00% early on Wednesday 9 December, Kitco reported. A firm dollar makes gold dearer for buyers using other currencies, and high yields raise the cost of holding gold.",
       "source": {
-        "title": "MarketScreener (Reuters): Dollar at 21-month peak before Fed, kiwi firms after RBNZ hike",
-        "url": "https://www.marketscreener.com/news/dollar-at-21-month-peak-before-fed-kiwi-firms-after-rbnz-hike-ce7850dade8bf720"
+        "title": "Kitco: Gold rebounds toward $3,800, silver jumps over 1% before Fed rate announcement",
+        "url": "https://www.kitco.com/news/article/2026-12-09/gold-rebounds-toward-3800-silver-jumps-over-1-fed-rate-announcement-kitco"
+      }
+    },
+    {
+      "name": "Gold ETF outflows",
+      "direction": "bearish",
+      "weight": 1,
+      "detail": "Global gold-backed exchange traded funds had outflows of $1.6 billion in November, Kitco reported. Outflows reduce investment demand for physical gold.",
+      "source": {
+        "title": "Kitco: Gold rebounds toward $3,800, silver jumps over 1% before Fed rate announcement",
+        "url": "https://www.kitco.com/news/article/2026-12-09/gold-rebounds-toward-3800-silver-jumps-over-1-fed-rate-announcement-kitco"
       }
     },
     {
       "name": "Central bank buying",
       "direction": "bullish",
       "weight": 2,
-      "detail": "Investing.com cited continued purchases by central banks as a support for gold on 9 December. Steady official buying is a source of demand.",
+      "detail": "Central banks bought a net 40 tonnes of gold in October, the seventh month of net buying this year, the World Gold Council reported. China added 26 tonnes and Poland 17 tonnes, while Russia sold 9 tonnes and Kazakhstan 6 tonnes. Steady official buying is a source of demand.",
       "source": {
-        "title": "Yahoo Finance (Investing.com): Gold prices steady as traders await Fed decision, assess 2027 rate outlook",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-steady-traders-await-020738467.html"
+        "title": "World Gold Council: Central bank gold buying marches on in October",
+        "url": "https://www.gold.org/goldhub/gold-focus/2026/12/central-bank-gold-buying-marches-october"
       }
     },
     {
       "name": "US labour market",
       "direction": "bullish",
       "weight": 1,
-      "detail": "Investing.com reported signs of weakness in the US labour market and weaker than expected US economic data. Weaker data tends to ease pressure for further rate rises.",
+      "detail": "US nonfarm payrolls fell by 6,000 in November, Kitco reported. Weaker jobs data tends to ease pressure for further rate rises.",
       "source": {
-        "title": "Yahoo Finance (Investing.com): Gold prices steady as traders await Fed decision, assess 2027 rate outlook",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-steady-traders-await-020738467.html"
+        "title": "Kitco: Gold rebounds toward $3,800, silver jumps over 1% before Fed rate announcement",
+        "url": "https://www.kitco.com/news/article/2026-12-09/gold-rebounds-toward-3800-silver-jumps-over-1-fed-rate-announcement-kitco"
       }
     },
     {
-      "name": "Strait of Hormuz shipping",
+      "name": "Middle East conflict and shipping",
       "direction": "bullish",
       "weight": 1,
-      "detail": "Iran's Revolutionary Guards navy said, according to state media, that oil tankers exploded and caught fire after hitting naval mines in the Strait of Hormuz, and the UK Maritime Trade Operations agency said an LNG tanker was struck by an unknown projectile near Khasab, Oman, Reuters reported. Conflict risk usually adds to demand for safe assets.",
+      "detail": "A Houthi attack early on Wednesday 9 December damaged the Kingdom Tower in Riyadh and injured 13 people, the third strike on a building in central Riyadh in under a week, while shipping risks around the Strait of Hormuz continued, Reuters reported. Brent crude was at $90.84 a barrel at 04:29 GMT. Conflict risk usually adds to demand for safe assets.",
       "source": {
-        "title": "Yahoo Finance (Reuters): Oil extends decline as surplus concern outweighs Hormuz shipping risk",
-        "url": "https://finance.yahoo.com/energy/articles/oil-extends-decline-surplus-concern-015705703.html"
+        "title": "Business Recorder (Reuters): Oil prices inch up amid shipping risks, even as US crude stocks rise",
+        "url": "https://www.brecorder.com/news/40452762/oil-prices-inch-up-amid-shipping-risks-even-as-us-crude-stocks-rise"
       }
     },
     {
       "name": "US government funding",
       "direction": "bullish",
       "weight": 1,
-      "detail": "Federal funding expires after midnight on Friday 11 December. The House is set to vote on Wednesday 9 December on a bill funding the government through 19 March 2027, while the Senate released its own stopgap, and Senate talks hit a hurdle over Democratic demands to limit funding for the Iran war, Reuters reported. Shutdown risk usually adds to demand for safe assets.",
+      "detail": "The House planned a vote on Wednesday 9 December on a bill extending funding at current levels through 19 March 2027, while Senate Majority Leader John Thune wants a wider package, and funding expires at midnight on Friday 11 December, Spectrum News reported. Senate Democrats are pushing to block funds for offensive military operations against Iran. Shutdown risk usually adds to demand for safe assets.",
       "source": {
-        "title": "Yahoo News (Reuters): US House tees up vote to avert shutdown, but Senate pursues a different approach",
-        "url": "https://www.yahoo.com/news/politics/articles/us-house-tees-vote-avert-111048416.html"
+        "title": "Spectrum News: House to vote Wednesday on short-term bill to fund government past Friday",
+        "url": "https://spectrumlocalnews.com/us/snplus/politics/2026/12/09/house-cr-vote"
       }
     }
   ],
   "news": [
     {
       "date": "2026-12-09",
-      "title": "House sets a Wednesday vote on funding through 19 March 2027 as the Senate pursues its own package",
-      "source": "Reuters via Yahoo News",
-      "url": "https://www.yahoo.com/news/politics/articles/us-house-tees-vote-avert-111048416.html",
+      "title": "Gold trades above $3,800 as US existing home sales fall 6.2% in November",
+      "source": "Kitco News",
+      "url": "https://www.kitco.com/news/article/2026-12-09/gold-price-pushes-above-3800-us-existing-home-sales-drops-62-november",
       "impact": "bullish",
-      "why": "Funding expires after midnight on Friday 11 December, and Senate talks hit a hurdle over limits on Iran war funding; shutdown risk usually adds to demand for safe assets."
+      "why": "Sales fell to an annual rate of 3.49 million against a forecast of 3.65 million; weaker data tends to ease pressure for further rate rises."
     },
     {
       "date": "2026-12-09",
-      "title": "Spot gold rises 0.6% to $3,779.51 by 04:08 GMT as the Fed's last decision of the year nears",
+      "title": "House sets a Wednesday vote on funding through 19 March 2027 as the Senate seeks a wider package",
+      "source": "Spectrum News",
+      "url": "https://spectrumlocalnews.com/us/snplus/politics/2026/12/09/house-cr-vote",
+      "impact": "bullish",
+      "why": "Funding expires at midnight on Friday 11 December and the two chambers have not agreed; shutdown risk usually adds to demand for safe assets."
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Futures price about a 95% chance of a quarter point Fed rise, with the 10-year yield near 5.00%",
+      "source": "Kitco News",
+      "url": "https://www.kitco.com/news/article/2026-12-09/gold-rebounds-toward-3800-silver-jumps-over-1-fed-rate-announcement-kitco",
+      "impact": "bearish",
+      "why": "Expected rate rises and high yields raise the cost of holding gold, which pays no interest."
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Spot gold up 0.5% at $3,777.01 by 11:41 GMT as the dollar pauses before the Fed",
       "source": "Reuters via TradingView",
-      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47K03Q:0-gold-ticks-up-with-fed-rate-decision-on-tap/",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47K0BH:0-gold-rises-as-dollar-pauses-ahead-of-fed-rate-decision/",
       "impact": "bullish",
-      "why": "Gold recovered part of Tuesday's fall before the decision."
+      "why": "A pause in the dollar's rise eased one source of pressure on gold."
     },
     {
       "date": "2026-12-09",
-      "title": "Dollar holds near a 21-month high before the Fed; New Zealand's central bank raises rates",
-      "source": "Reuters via MarketScreener",
-      "url": "https://www.marketscreener.com/news/dollar-at-21-month-peak-before-fed-kiwi-firms-after-rbnz-hike-ce7850dade8bf720",
-      "impact": "bearish",
-      "why": "A strong dollar makes gold dearer for buyers using other currencies, and another central bank rate rise adds to the global tightening picture."
-    },
-    {
-      "date": "2026-12-09",
-      "title": "A quarter point Fed rise is fully priced, with ANZ seeing traders expect two more through 2027",
-      "source": "Investing.com via Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-steady-traders-await-020738467.html",
-      "impact": "bearish",
-      "why": "Expected rate rises raise the cost of holding gold, which pays no interest."
-    },
-    {
-      "date": "2026-12-09",
-      "title": "Gold is on course for its worst year since 2013, Investing.com reports",
-      "source": "Investing.com via Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-steady-traders-await-020738467.html",
-      "impact": "bearish",
-      "why": "It places this week's moves within a weak year for gold."
+      "title": "Houthi attack damages Riyadh's Kingdom Tower as Hormuz shipping risks keep Brent near $91",
+      "source": "Reuters via Business Recorder",
+      "url": "https://www.brecorder.com/news/40452762/oil-prices-inch-up-amid-shipping-risks-even-as-us-crude-stocks-rise",
+      "impact": "bullish",
+      "why": "Attacks in the Gulf raise conflict risk, which usually supports safe assets."
     },
     {
       "date": "2026-12-08",
-      "title": "Tankers hit mines in the Strait of Hormuz, Iran's Guards say; an LNG tanker is struck near Oman",
-      "source": "Reuters via Yahoo Finance",
-      "url": "https://finance.yahoo.com/energy/articles/oil-extends-decline-surplus-concern-015705703.html",
+      "title": "Gold falls 0.64% to about $3,755.90 after failing to hold above $3,800",
+      "source": "Kitco News",
+      "url": "https://www.kitco.com/news/article/2026-12-08/gold-silver-retreat-ahead-fed-decision-wall-street-rebounds-kitco-pm-report",
+      "impact": "bearish",
+      "why": "Traders reduced positions before the Fed's expected rate rise."
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Central banks buy a net 40 tonnes of gold in October, led by China and Poland",
+      "source": "World Gold Council",
+      "url": "https://www.gold.org/goldhub/gold-focus/2026/12/central-bank-gold-buying-marches-october",
       "impact": "bullish",
-      "why": "Attacks on shipping raise conflict risk, which usually supports safe assets."
+      "why": "Official buying for a seventh month adds steady demand."
     }
   ],
   "calendar": [
@@ -165,10 +183,10 @@
   ],
   "watch": [
     "Whether the Fed raises by 0.25 percentage points at 19:00 GMT on 9 December as priced, how many further rises its projections show for 2027, and what Chair Kevin Warsh says at 19:30 GMT.",
-    "US consumer prices for November on Thursday 10 December; hotter readings would add to the case for more rate rises, cooler ones would ease it.",
+    "US consumer prices for November on Thursday 10 December at 13:30 GMT; hotter readings would add to the case for more rate rises, cooler ones would ease it.",
     "The House vote on 9 December and whether the Senate agrees on funding before midnight on Friday 11 December.",
-    "The dollar near a 21-month high and the 10-year Treasury yield; when they rise, the cost of holding gold rises.",
-    "Shipping in the Strait of Hormuz after the reported mine strikes and the attack on an LNG tanker."
+    "The dollar index near 104.7 and the 10-year Treasury yield near 5.00%; when they rise, the cost of holding gold rises.",
+    "Attacks in the Gulf and shipping through the Strait of Hormuz."
   ],
   "history": [
     {
@@ -222,6 +240,10 @@
     {
       "updated": "2026-12-09T12:21:00Z",
       "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-09T18:20:00Z",
+      "fundamental": -0.1
     }
   ]
 }
