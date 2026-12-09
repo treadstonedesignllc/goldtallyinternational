@@ -47,6 +47,7 @@ Ordered by worldwide search demand, how well we can answer with our tools and so
   Added (A20 2026-12-09): India is the largest "sell gold" market; tax on the gain stays on how-to-pay-tax-on-selling-gold-in-india (link it). Same pattern as selling-gold-in-bangladesh and selling-gold-in-dubai.
 - [ ] dubai-gold-vat-refund | "VAT refund on gold Dubai" | 5% VAT, tourist refund scheme, what is refunded on gold and making charges | tools: Dubai vs Home, Jewellery Price
 - [ ] selling-gold-in-dubai | "sell gold in Dubai" | buyers, deductions, ID, receipts | tools: Gold Value Calculator
+  Questions (A18 2026-12-09): do Gold Souk shops buy back or exchange gold bought years ago; is a receipt needed to sell; are making charges refunded on sale. See ops/data/questions.md.
 - [ ] gold-rate-in-doha-today | "gold rate in Doha today" | rates, Gold Souq, no VAT status with source | tools: QAR page
   Retargeted (A31 2026-12-08): the country query belongs to /gold-price/qar/; this page targets the city and the Gold Souq.
 - [ ] uk-hallmarks-explained | "UK gold hallmark" | four assay offices, fineness marks, date letters | tools: Karat and Purity
