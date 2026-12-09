@@ -15,6 +15,9 @@ on:
         required: false
         default: ""
 
+permissions:
+  contents: write
+
 concurrency:
   group: reels
   cancel-in-progress: false
@@ -56,3 +59,10 @@ jobs:
           name: reels-${{ github.run_id }}
           path: reels/out/
           retention-days: 14
+      - name: Share test renders on the preview branch
+        if: github.event_name == 'workflow_dispatch' && steps.pick.outputs.list != ''
+        run: |
+          git config user.name "Gold Tally Reels"; git config user.email "reels@goldtallyinternational.com"
+          mkdir -p /tmp/prev && cp reels/out/*.mp4 reels/out/*.json /tmp/prev/ 2>/dev/null || true
+          git checkout --orphan preview-renders && git rm -rq --cached . && rm -rf ./* .github
+          cp /tmp/prev/* . && git add *.mp4 *.json && git commit -qm "Test renders ${{ github.run_id }}" && git push -f origin preview-renders
