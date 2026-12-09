@@ -1,5 +1,5 @@
 """Company, policy and utility pages."""
-from registry import page, DOMAIN, BRAND, COMPANY, COMPANY_URL, EMAIL, AUTHOR, TODAY, tool_grid
+from registry import page, DOMAIN, BRAND, COMPANY, COMPANY_URL, EMAIL, AUTHOR, TODAY, tool_grid, ORG_ID, org_node
 import art, ui
 from datetime import date
 
@@ -36,7 +36,7 @@ simple("/about/", "About Gold Tally International", "Gold Tally International is
 <p>Questions, corrections and partnership enquiries are welcome through our <a href="/contact/">contact page</a> or by email at {EMAIL}.</p>''',
        art.hero_bars(), nav="about", aside=POLICY_ASIDE, priority="0.6",
        schema=[{"@context": "https://schema.org", "@type": "AboutPage", "name": "About Gold Tally International", "url": DOMAIN + "/about/",
-                "publisher": {"@type": "Organization", "name": BRAND, "parentOrganization": {"@type": "Organization", "name": COMPANY, "url": COMPANY_URL}}}])
+                "mainEntity": {"@id": ORG_ID}, "publisher": {"@id": ORG_ID}}, org_node()])
 
 simple("/editorial-policy/", "Editorial policy", "How Gold Tally International researches, writes, checks and corrects its gold guides and tools, and how we stay independent of advertisers.",
        "Editorial policy", "How we research, write, check and correct everything on Gold Tally International.",

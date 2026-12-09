@@ -1,6 +1,8 @@
 /*! Gold Tally International gold price widget. Free to embed.
  * <script src="https://www.goldtallyinternational.com/widget/gold-price.js" data-currency="BDT" data-unit="vori" data-karats="22,21,18" data-theme="dark" async></script>
- * Live spot gold price converted to your currency, by karat. Prices are spot-based, before making charges and tax. */
+ * Live spot gold price converted to your currency, by karat. Prices are spot-based, before making charges and tax.
+ * The credit link stays rel="nofollow" with a brand-only anchor: Google treats followed or keyword-rich links
+ * in distributed widgets as a link scheme. Its value is referral visits and brand exposure, not PageRank. (A35) */
 (function () {
   "use strict";
   var SITE = "https://www.goldtallyinternational.com";
@@ -33,7 +35,7 @@
       "table{width:100%;border-collapse:collapse}td{padding:8px 0;border-top:1px solid " + ln + "}td:last-child{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}td small{color:" + mu + ";font-weight:400}" +
       ".f{display:flex;justify-content:space-between;gap:8px;margin-top:10px;font-size:11.5px;color:" + mu + "}a{color:#C9A24B;text-decoration:none;font-weight:600}a:hover{text-decoration:underline}.e{color:" + mu + ";font-size:13px}</style>" +
       '<div class="w" role="region" aria-label="Gold price today"><p class="h"><b>Gold price today</b><span>' + cur + " per " + UNITS[unitKey][1] + '</span></p><div class="t"><p class="e">Loading live prices…</p></div>' +
-      '<p class="f"><span class="u"></span><a href="' + SITE + "/gold-price/" + cur.toLowerCase() + '/" target="_blank" rel="noopener">Gold price by Gold Tally International</a></p></div>';
+      '<p class="f"><span class="u"></span><a href="' + SITE + "/gold-price/" + cur.toLowerCase() + '/" target="_blank" rel="nofollow noopener">Source: Gold Tally International</a></p></div>';
     var t = root.querySelector(".t"), u = root.querySelector(".u");
     dataP.then(function (r) {
       var spot = +r[0].spot_usd_oz, rate = r[1].rates && r[1].rates[cur];
@@ -43,6 +45,6 @@
       t.innerHTML = "<table>" + karats.map(function (k) { return "<tr><td>" + k + "K <small>" + Math.round(PUR[k] * 1000) + "</small></td><td>" + fmt.format(perG * PUR[k] * m) + "</td></tr>"; }).join("") + "</table>";
       var at = r[0].price_as_of ? new Date(r[0].price_as_of) : new Date();
       u.textContent = "Spot-based, before making charges · " + at.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
-    }).catch(function () { t.innerHTML = '<p class="e">Live prices are unavailable right now. <a href="' + SITE + '/gold-price/" target="_blank" rel="noopener">See today\'s gold price</a></p>'; });
+    }).catch(function () { t.innerHTML = '<p class="e">Live prices are unavailable right now. <a href="' + SITE + '/gold-price/" target="_blank" rel="nofollow noopener">See today\'s gold price</a></p>'; });
   });
 })();

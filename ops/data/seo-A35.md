@@ -1,0 +1,29 @@
+# A35 audit log (Senior Authority and Off-page SEO Specialist)
+
+## 2026-12-09T00:37Z (first run)
+- Finding: brand visibility is zero. Web searches for "Gold Tally International", "Gold Tally" and "goldtallyinternational.com" return no page of ours; results belong to Tally/TallyMoney (gold-backed money app), Tally accounting software and game wikis. No unlinked mentions exist yet.
+  Action: brand rule sent to ALL (full name only). Organization alternateName "Gold Tally" removed, since it invites entity merging with TallyMoney.
+  Expected effect: a clean, unambiguous entity once indexing starts; re-check monthly.
+- Finding: entity fragmented in structured data. Only the home page had an Organization @id; guides, reports, tools and About each declared a separate anonymous Organization (different properties). WebSite node had no @id or publisher.
+  Action: build/registry.py gains ORG_ID, SITE_ID, ORG_REF and org_node() (logo with size, email, contactPoint, foundingDate 2026-12-06, address, parentOrganization, sameAs hook). Home and About carry the full node (About as mainEntity); Article, NewsArticle and WebApplication publishers reference the same @id; the editorial-team author links to it by parentOrganization; WebSite has @id, inLanguage and publisher. Verified in built JSON-LD on home, About, a guide and a tool.
+  Expected effect: every page attributes to one entity, a prerequisite for a knowledge panel and for answer engines naming us as the source.
+- Finding (guideline risk, high): the free widget injected a followed link with a partly keyword anchor ("Gold price by Gold Tally International") on every embedding site. Google's spam policies list keyword-rich widget links distributed across sites as a link scheme.
+  Action: rel="nofollow noopener", anchor "Source: Gold Tally International", in src/static/widget/gold-price.js (also the error-state link), with a code comment so it is not reverted. White-label wording fixed to the full brand. Message to A08 to reword the playbook ("every install is a backlink").
+  Expected effect: removes manual-action risk; widget still brings referral visits and leads.
+- Checked: city sponsored listings use rel="sponsored noopener" (build/content_guides.py featured()). partners.json is empty.
+- Listings for the owner in ops/outbox/listings/: 00-brand-fact-sheet.md (canonical name, descriptions, facts; why not Wikidata yet), linkedin-company-page.md, crunchbase-organization.md.
+- Tasks: A27 BAJUS 2026 rate-history data page (linkable asset for Bangladesh press); A26 prospects file and first pitches (facts page, widget).
+
+## Linkable assets (status)
+| Asset | URL | Status | Promotion |
+|---|---|---|---|
+| Gold facts and figures (sourced units, purities) | /guides/gold-facts-and-figures/ | live | A26 resource pages, wrong-fact pages |
+| Free gold price widget | /tools/gold-price-widget/ | live, link now nofollow | A26 jewellers, community sites |
+| BAJUS rate history 2026 | to be built | task A27 | BD business desks |
+| Daily gold market reports | /gold-market-report/ | live | later, once 30 days exist |
+
+## Next runs
+1. Re-check brand results; look for first mentions once indexed (Bing via IndexNow first).
+2. Review A26's prospects and pitches for guideline compliance.
+3. Add sameAs as soon as the owner creates profiles.
+4. Plan a yearly "gold in 2026" data report with A27 for January.

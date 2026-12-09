@@ -1,4 +1,4 @@
-"""Revenue and partnerships: the free embeddable gold price widget (lead magnet and backlinks)
+"""Revenue and partnerships: the free embeddable gold price widget (lead magnet and referral visits; its credit link is nofollow, see widget/gold-price.js)
 and the Partner with us page (sponsorship packages with an enquiry form)."""
 from registry import page, DOMAIN, BRAND, COMPANY
 import ui
@@ -37,7 +37,7 @@ PACKS = [
     ("Market Signal sponsor", "USD 299", "per month, one sponsor at a time",
      ["Your brand on the Gold Market Signal and the daily market reports", "Labelled sponsorship line with your link", "Mentioned in the weekly email summary", "Never inside the analysis itself"]),
     ("White-label widget", "USD 19", "per month",
-     ["The live gold price widget in your colours and fonts", "No Gold Tally link", "Your own shop rates and making charges shown beside spot", "Any currency and unit, including tola and vori"]),
+     ["The live gold price widget in your colours and fonts", "No Gold Tally International link", "Your own shop rates and making charges shown beside spot", "Any currency and unit, including tola and vori"]),
     ("Gold data API", "From USD 99", "per month",
      ["Spot price by karat in 36 currencies as JSON", "Local units: gram, tola, vori, ounce", "For apps, jewellery POS systems and finance sites", "Fair-use limits agreed per plan"]),
 ]

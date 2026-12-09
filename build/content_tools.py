@@ -1,5 +1,5 @@
 """Tool pages and the tools hub."""
-from registry import page, DOMAIN, TOOLS, tool_grid, BRAND
+from registry import page, DOMAIN, TOOLS, tool_grid, BRAND, ORG_REF
 import art, ui
 from figs import g, money, melt, SPOT
 
@@ -17,7 +17,7 @@ def app_ld(name, path, desc):
     return {"@context": "https://schema.org", "@type": "WebApplication", "name": f"{name} | {BRAND}", "url": DOMAIN + path,
             "description": desc, "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript",
             "isAccessibleForFree": True, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
-            "publisher": {"@type": "Organization", "name": BRAND, "url": DOMAIN + "/"}}
+            "publisher": ORG_REF}
 
 
 def tool_page(path, name, title, desc, h1, lede, artsvg, tool_html, how, faqs, guides, priority="0.9"):

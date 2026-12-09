@@ -10,6 +10,34 @@ COMPANY_URL = "https://treadstonedesignfz-llc.com"
 EMAIL = "hello@goldtallyinternational.com"
 AUTHOR = "Gold Tally International Editorial Team"
 
+# Brand entity (A35). One @id for the organisation on every page, so search engines and answer engines
+# join every page to one entity. Always the full name: "Gold Tally" alone collides with an unrelated
+# gold-backed money app (Tally / TallyMoney) in search results.
+ORG_ID = DOMAIN + "/#org"
+SITE_ID = DOMAIN + "/#website"
+LOGO = DOMAIN + "/assets/img/logo-512.png"
+ORG_DESC = ("Free gold tools and guides: My Gold Vault values your gold piece by piece in local units and 15 languages, "
+            "the Gold Market Signal reads market conditions four times a day, plus live gold prices in 36 currencies.")
+# Official profiles only, added once the owner has created them (LinkedIn, Crunchbase, Wikidata, social accounts).
+# Drafts for the owner are in ops/outbox/listings/. Never list a profile the company does not control.
+SAME_AS = []
+ORG_REF = {"@type": "Organization", "@id": ORG_ID, "name": BRAND, "url": DOMAIN + "/",
+           "logo": {"@type": "ImageObject", "url": LOGO}}
+
+
+def org_node():
+    """Full Organization node, for the home and About pages."""
+    n = {"@context": "https://schema.org", "@type": "Organization", "@id": ORG_ID, "name": BRAND, "url": DOMAIN + "/",
+         "logo": {"@type": "ImageObject", "url": LOGO, "width": 512, "height": 512}, "description": ORG_DESC,
+         "email": EMAIL, "foundingDate": "2026-12-06",
+         "contactPoint": {"@type": "ContactPoint", "contactType": "customer support", "email": EMAIL, "url": DOMAIN + "/contact/"},
+         "address": {"@type": "PostalAddress", "addressLocality": "Dubai", "addressCountry": "AE"},
+         "knowsAbout": ["Gold price", "Gold karat and purity", "Tola", "Vori", "Gold jewellery pricing", "Zakat on gold", "Gold market analysis", "Gold bullion"],
+         "parentOrganization": {"@type": "Organization", "name": COMPANY, "url": COMPANY_URL}}
+    if SAME_AS:
+        n["sameAs"] = SAME_AS
+    return n
+
 PAGES = []  # filled by content modules
 
 

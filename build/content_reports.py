@@ -2,7 +2,7 @@
 plus a hub. Built from src/static/data/briefs/*.json (the market brief desk saves each run)."""
 import glob, json, os, datetime
 from html import escape as e
-from registry import page, DOMAIN, BRAND, AUTHOR
+from registry import page, DOMAIN, BRAND, AUTHOR, ORG_REF
 
 HERE = os.path.dirname(__file__)
 FILES = sorted(glob.glob(os.path.join(HERE, "..", "src", "static", "data", "briefs", "*.json")))
@@ -64,8 +64,8 @@ def report(day, b, prev_day, next_day):
     title = f"Gold market report, {long_date(day)}"
     desc = (b["headline"] + ". Rates, the dollar, central banks and the news that moved gold.")[:158]
     schema = [{"@context": "https://schema.org", "@type": "NewsArticle", "headline": title, "description": b["headline"], "datePublished": b["updated"], "dateModified": b["updated"],
-               "url": f"{DOMAIN}/gold-market-report/{day}/", "author": {"@type": "Organization", "name": AUTHOR, "url": DOMAIN + "/editorial-policy/"},
-               "publisher": {"@type": "Organization", "name": BRAND, "logo": {"@type": "ImageObject", "url": DOMAIN + "/assets/img/logo-512.png"}}}]
+               "url": f"{DOMAIN}/gold-market-report/{day}/", "author": {"@type": "Organization", "name": AUTHOR, "url": DOMAIN + "/editorial-policy/", "parentOrganization": {"@id": ORG_REF["@id"]}},
+               "publisher": ORG_REF}]
     page(f"/gold-market-report/{day}/", title, desc, body, schema=schema,
          crumbs=[("/gold-market-report/", "Daily reports"), (None, long_date(day))], nav="signal", og_type="article", priority="0.7")
     import registry as _r

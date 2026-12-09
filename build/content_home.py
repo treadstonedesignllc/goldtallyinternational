@@ -2,7 +2,7 @@
 Everything else (prices, other tools, guides) supports them further down the page."""
 import json, os, datetime
 from html import escape as e
-from registry import page, DOMAIN, BRAND, COMPANY, COMPANY_URL, TOOLS
+from registry import page, DOMAIN, BRAND, COMPANY, COMPANY_URL, TOOLS, ORG_ID, SITE_ID, org_node
 import ui
 from figs import melt
 from content_guides import card, newest
@@ -179,14 +179,10 @@ body = body.replace("{VAULT_ICON}", VAULT_ICON).replace("{SIGNAL_ICON}", SIGNAL_
 page("/", "Gold price today, My Gold Vault and gold market signal",
      "Value all your gold live in vori, tola or grams with My Gold Vault, and read the market with our free Gold Market Signal. Live prices in 36 currencies.",
      body, schema=[
-         {"@context": "https://schema.org", "@type": "Organization", "@id": DOMAIN + "/#org", "name": BRAND, "alternateName": "Gold Tally", "url": DOMAIN + "/", "logo": DOMAIN + "/assets/img/logo-512.png",
-          "description": "Free gold tools and guides: My Gold Vault values your gold piece by piece in local units and 15 languages, the Gold Market Signal reads market conditions four times a day, plus live gold prices in 36 currencies.",
-          "address": {"@type": "PostalAddress", "addressLocality": "Dubai", "addressCountry": "AE"},
-          "knowsAbout": ["Gold price", "Gold karat and purity", "Tola", "Vori", "Gold jewellery pricing", "Zakat on gold", "Gold market analysis", "Gold bullion"],
-          "parentOrganization": {"@type": "Organization", "name": COMPANY, "url": COMPANY_URL}},
+         org_node(),
          {"@context": "https://schema.org", "@type": "WebApplication", "name": "My Gold Vault", "url": DOMAIN + "/my-gold/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any",
           "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": ["en", "bn", "hi", "ur", "ar", "fa", "tr", "id", "ms", "zh", "es", "fr", "pt", "ru", "de"],
           "description": "Value every piece of gold you own, in vori, tola, grams or ounces, at today's price, in 15 languages.", "publisher": {"@id": DOMAIN + "/#org"}},
-         {"@context": "https://schema.org", "@type": "WebSite", "name": BRAND, "url": DOMAIN + "/", "description": "Value your gold live and read the gold market clearly."},
+         {"@context": "https://schema.org", "@type": "WebSite", "@id": SITE_ID, "name": BRAND, "url": DOMAIN + "/", "inLanguage": "en", "description": "Value your gold live and read the gold market clearly.", "publisher": {"@id": ORG_ID}},
          {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in HOME_FAQ]}],
      nav=None, priority="1.0")

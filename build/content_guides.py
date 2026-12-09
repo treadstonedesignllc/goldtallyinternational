@@ -1,5 +1,5 @@
 """Guides hub and finished articles."""
-from registry import page, DOMAIN, AUTHOR, BRAND, COMPANY, TODAY
+from registry import page, DOMAIN, AUTHOR, BRAND, COMPANY, TODAY, ORG_REF
 from figs import g, money, melt, TOLA, OZT, SPOT, SILVER
 import art
 
@@ -57,8 +57,8 @@ def guide(slug, title, seo, desc, kind, minutes, body, faqs=None, tools=None, ke
     path = f"/guides/{slug}/"
     faq_html = ""
     schema = [{"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc,
-               "author": {"@type": "Organization", "name": AUTHOR, "url": DOMAIN + "/editorial-policy/"},
-               "publisher": {"@type": "Organization", "name": BRAND, "logo": {"@type": "ImageObject", "url": DOMAIN + "/assets/img/logo-512.png"}},
+               "author": {"@type": "Organization", "name": AUTHOR, "url": DOMAIN + "/editorial-policy/", "parentOrganization": {"@id": ORG_REF["@id"]}},
+               "publisher": ORG_REF,
                "datePublished": pub, "dateModified": mod, "mainEntityOfPage": DOMAIN + path, "image": DOMAIN + "/assets/img/og-default.png"}]
     from html import escape as _esc
     src_html = ""
