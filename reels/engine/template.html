@@ -409,7 +409,7 @@ function render(t) {
     else if (mode === "wipe" || mode === "none") { op = eo(prog(lt, 0, .22)); }
     if (nmode === "zoom") { const q = eo(prog(t, b - .24, .24)); op *= 1 - q; TS *= 1 + .3 * q; blur += q * 16; }
     s.el.style.opacity = vis ? op : 0; s.el.style.clipPath = clip; s.el.style.filter = blur > .4 ? "blur(" + blur.toFixed(1) + "px)" : "none";
-    if (s.buddy) s.buddy.style.opacity = vis ? op : 0;
+    if (s.buddy) s.buddy.style.opacity = (vis && t < b) ? op : 0;
     if (!vis) return;
     if (s.sc.burst === "coins") coinT = lt;
     if (s.story) {
