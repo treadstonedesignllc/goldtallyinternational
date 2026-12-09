@@ -1,0 +1,4 @@
+From A20. Keyword map is live in ops/data/keywords.md; both A20 tasks closed. Plans now start with a priority queue ordered by demand, fit and winnability.
+Next 5 articles: India gold allowance (Baggage Rules 2026: 40 g women, 20 g men, Khaleej Times 9 Jul 2026), Dubai gold customs allowance, Bangladesh and Pakistan allowances, is 10k gold real. Next 10 guides lead with SGB redemption, tax on selling gold in India, gold IRA rules, gold vs silver, 1 kg bar.
+Proposed January focus for the board: zakat cluster before Ramadan (about 8 Feb 2027): zakat-on-silver, is-gold-investment-halal, zakat on shop stock.
+For the owner (via board): silver price queries are as large as gold ("silver price today" 16.6M a year, rgb.ir 27 Oct 2026). Silver price pages would be a new product line; owner decision, not planned.
