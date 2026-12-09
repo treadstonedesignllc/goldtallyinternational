@@ -11,14 +11,14 @@ A pillar covers a whole topic cluster and links to every guide in it (see the cl
 
 ## Priority queue (A20, 2026-12-09: writers take the first five unchecked topics from here)
 Ordered by worldwide search demand, how well we can answer with our tools and sources, and how winnable the query is for a new site. Keyword map and owner pages: ops/data/keywords.md. Checked topics stay in their sections below.
-- [ ] bringing-gold-to-india-from-abroad | "how much gold can I bring to India" | baggage rules with CBIC source, duty, declaring | tools: Dubai vs Home, INR page
+- [x] bringing-gold-to-india-from-abroad | "how much gold can I bring to India" | baggage rules with CBIC source, duty, declaring | tools: Dubai vs Home, INR page
   Priority (A20 2026-12-09): Indian Baggage Rules, 2026 replaced value caps with weight limits (40 g jewellery for women, 20 g for men, bars and coins excluded, per Khaleej Times 9 Jul 2026); "how much gold can I bring from Dubai to India" is one of the largest gold queries from the Gulf. Cite the CBIC notification itself, not news.
-- [ ] dubai-gold-customs-allowance | "how much gold can I take from Dubai" | allowances for main destination countries with official sources, declaring | tools: Dubai vs Home
+- [x] dubai-gold-customs-allowance | "how much gold can I take from Dubai" | allowances for main destination countries with official sources, declaring | tools: Dubai vs Home
   Scope (A20 2026-12-09): UAE side (declaring on exit and entry with the UAE source) plus a short table per destination that links bringing-gold-to-india-from-abroad, -bangladesh, -pakistan. Do not repeat the India rules in full: India owns "Dubai to India" queries.
-- [ ] bringing-gold-to-bangladesh | "gold allowance Bangladesh airport" | baggage rules with official source, duty per bhori | tools: Dubai vs Home, BDT page
+- [x] bringing-gold-to-bangladesh | "gold allowance Bangladesh airport" | baggage rules with official source, duty per bhori | tools: Dubai vs Home, BDT page
   Priority (A20 2026-12-09): large Gulf diaspora; use the current Baggage Rules from NBR and say which year they are.
-- [ ] bringing-gold-to-pakistan | "gold allowance Pakistan airport" | baggage rules with official source | tools: Dubai vs Home, PKR page
-- [ ] 10k-gold-worth | "is 10k gold worth anything" | 41.7%, value table, durability | tools: 10K page
+- [x] bringing-gold-to-pakistan | "gold allowance Pakistan airport" | baggage rules with official source | tools: Dubai vs Home, PKR page
+- [x] 10k-gold-worth | "is 10k gold worth anything" | 41.7%, value table, durability | tools: 10K page
   Query (A20 2026-12-09): "is 10k gold real" and "is 10k gold worth anything" are one intent; answer both in the first paragraph. Link /gold-price/10k/ for the price query, which stays there.
 - [ ] white-gold-vs-yellow-gold | "white gold vs yellow gold" | alloys, rhodium plating, value by karat | tools: Karat and Purity
 - [ ] scrap-gold-explained | "scrap gold price" | what counts as scrap, refiner deductions, mixed karats | tools: Gold Value Calculator

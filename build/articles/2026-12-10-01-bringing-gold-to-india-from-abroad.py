@@ -1,0 +1,74 @@
+_in_g = g(24, "INR")
+_in_rows = []
+for _w in (10, 20, 50, 100):
+    _v = _w * _in_g
+    _in_rows.append([f"{_w} g bar or coin, 999", money(_v, "INR", 0), money(_v * 0.10, "INR", 0)])
+
+guide("bringing-gold-to-india-from-abroad", "How much gold can I bring to India? 2026 rules", "Gold allowance India",
+      "How much gold you can bring to India under the Baggage Rules, 2026: 40 g or 20 g of jewellery duty free, bars and coins at 10% duty, and how to declare.",
+      "dubai", 8, EX + f'''
+<p><strong>Under India's Baggage Rules, 2026, a resident or tourist of Indian origin who has lived abroad for more than one year can bring in up to 40 grams of gold jewellery duty free if the passenger is a woman, and up to 20 grams if not. Gold bars and coins are not covered by any free allowance: an eligible passenger can bring up to 1 kg of gold after at least six months abroad by paying customs duty, which has been 10% since 13 May 2026.</strong> Gold beyond your allowance must be declared at the Red Channel.</p>
+<p>The rules were issued as Notification No. 14/2026-Customs (N.T.) on 1 February 2026 and came into force on 2 February 2026, replacing the Baggage Rules, 2016. Customs rules change, so confirm the current position with the Central Board of Indirect Taxes and Customs (CBIC) before you fly.</p>
+
+<h2>The gold allowances at a glance</h2>
+{tbl(["What you carry", "Who it applies to", "Rule in 2026"], [
+    ["Jewellery, duty free", "Woman resident or tourist of Indian origin, abroad more than one year", "Up to 40 g"],
+    ["Jewellery, duty free", "Any other resident or tourist of Indian origin, abroad more than one year", "Up to 20 g"],
+    ["Gold bars and coins", "Every passenger", "Not part of any free allowance; must be declared"],
+    ["Gold bars, coins or ornaments at the passenger rate", "Eligible passenger: Indian passport holder or person of Indian origin, abroad at least six months", "Up to 1 kg, basic customs duty 10%, paid in convertible foreign currency"],
+    ["General free allowance for other goods", "Resident, tourist of Indian origin, or foreigner on a visa other than a tourist visa, arriving by air or sea", "Value up to ₹75,000"],
+    ["General free allowance for other goods", "Tourist of foreign origin", "Value up to ₹25,000"],
+], "Indian customs gold allowances under the Baggage Rules, 2026")}
+<p class="sm">Sources: Baggage Rules, 2026, Rules 5 and 6 and Annexure I; the 2026 passenger FAQ published by Bangalore Customs; Notification 15/2026-Customs.</p>
+
+<h2>What changed in 2026</h2>
+<p>The old rules capped duty free jewellery by value as well as weight. The Press Information Bureau said the new jewellery limits are set "solely on weight basis", with the outdated value caps removed. The general free allowance for other goods rose to ₹75,000 for residents and tourists of Indian origin. Passengers arriving by land receive only used personal effects needed for daily life.</p>
+<p>Rule 2 of the 2026 rules defines jewellery as articles of adornment ordinarily worn by a person. That is why a bar or coin does not count as jewellery, even when it is small. Annexure I goes further and lists "gold or silver, in any form, other than ornaments" among the goods excluded from every free allowance.</p>
+
+<h2>Who counts as an eligible passenger for gold bars?</h2>
+<p>The customs passenger FAQ for the 2026 rules says an eligible passenger of Indian origin, or one holding a valid Indian passport, may bring gold and ornaments under Notification No. 45/2025-Customs of 24 October 2025, provided that:</p>
+<ul>
+<li>the passenger is returning after a stay abroad of not less than six months;</li>
+<li>the duty is paid in convertible foreign currency; and</li>
+<li>the quantity does not exceed one kilogram of gold per eligible passenger.</li>
+</ul>
+<p>Two entries in that notification cover passengers. Serial number 194(i) covers gold bars, other than tola bars, that carry the refiner's engraved serial number and weight in metric units, and gold coins of at least 99.5% purity. Serial number 194(ii) covers gold in any other form, including tola bars and ornaments, but not ornaments studded with stones or pearls. Notification No. 15/2026-Customs raised the rate for both from 5% to 10% with effect from 13 May 2026. Notification No. 02/2026-Customs added a line saying these entries have no effect after 31 March 2027, so check the rate again if you travel after that date.</p>
+
+<h2>How much duty on gold bars? Worked examples</h2>
+<p>The table applies the 10% basic customs duty to bars and coins at our <strong>example</strong> price of {money(_in_g, "INR")} per gram of 24K gold. Customs officers decide the value they assess, so your bill can differ. The table shows basic customs duty only; ask customs whether any other levy applies on the day you land.</p>
+{tbl(["What you bring", "Example value", "Basic customs duty at 10%"], _in_rows, "Example customs duty on gold bars and coins brought to India")}
+<p>For today's rupee figures, see the <a href="/gold-price/inr/">gold rate in India</a> page, and convert grams, tolas and ounces with the <a href="/tools/gold-unit-converter/">gold unit converter</a>. Standard weights and purities are listed in <a href="/guides/gold-facts-and-figures/">gold facts and figures</a>.</p>
+
+<h2>Does the jewellery allowance include gold worn on the body?</h2>
+<p>The rule refers to jewellery "in bona fide baggage", and CBIC's FAQ explains that used personal jewellery a passenger may reasonably require is cleared duty free, while bona fide personal jewellery beyond that is cleared on payment of duty. The rules do not set a separate jewellery limit for children. Allowances cannot be pooled: each passenger's free allowance is their own and cannot be combined with another passenger's.</p>
+
+<h2>How to declare gold at an Indian airport</h2>
+<ol>
+<li><strong>File the declaration.</strong> Passengers carrying dutiable or prohibited goods must declare them electronically in Form CBD-I, through ICEGATE or the Atithi app, up to three days before arrival.</li>
+<li><strong>Use the Red Channel.</strong> CBIC's FAQ lists gold bullion among the items that send you to the Red Channel. The Green Channel is only for passengers with nothing to report.</li>
+<li><strong>Pay the duty.</strong> Eligible passengers pay duty on gold in convertible foreign currency, so carry enough foreign currency or check the payment options before you travel.</li>
+<li><strong>Keep the receipt.</strong> Keep the customs receipt together with the shop invoice showing weight and purity.</li>
+</ol>
+<p>Minors' declarations are filed by a family member or legal guardian. If you carry foreign currency notes above US$5,000, or currency notes and travellers' cheques together above US$10,000, a separate Currency Declaration Form applies.</p>
+
+<h2>Taking your own gold abroad and back</h2>
+<p>If you travel out of India wearing valuable jewellery and plan to bring it home, CBIC's FAQ says you can obtain an Export Certificate in Form CBD-III before departure so it is cleared without question on return. The certificate is valid until your first return to India or for six months, whichever comes first.</p>
+
+<h2>What happens if you do not declare gold?</h2>
+<p>CBIC's FAQ says undeclared or misdeclared goods may be detained and are dealt with under the Customs Act, 1962. Detained dutiable goods can be cleared on payment of duty, interest and storage charges. Goods in commercial quantities are not treated as baggage at all.</p>
+
+<h2>Is it worth buying gold abroad for India?</h2>
+<p>That depends on the price difference, the duty and your allowance, not on the headline rate alone. Our <a href="/tools/dubai-vs-home-gold-price/">Dubai vs home calculator</a> compares the total cost, and <a href="/guides/is-gold-cheaper-in-dubai/">is gold cheaper in Dubai</a> explains the costs that can cancel a saving. For the UAE side of the trip, read <a href="/guides/dubai-gold-customs-allowance/">how much gold you can take from Dubai</a>, and for buying at home see <a href="/guides/how-to-buy-gold-in-india/">how to buy gold in India</a> and <a href="/guides/check-bis-hallmark-huid/">how to check a BIS hallmark</a>. This page explains the rules; it is not advice to buy, and you should confirm the current rates with customs before you travel.</p>''',
+      faqs=[("How much gold jewellery can a woman bring to India duty free?", "Up to 40 grams, if she is a resident or tourist of Indian origin who has lived abroad for more than one year, under Rule 6 of the Baggage Rules, 2026."),
+            ("How much gold can a man bring from Dubai to India?", "Up to 20 grams of jewellery duty free after more than one year abroad. An eligible passenger can also bring up to 1 kg of gold, including bars and coins, on payment of 10% basic customs duty after at least six months abroad."),
+            ("Can I bring gold coins or bars to India duty free?", "No. The Baggage Rules, 2026 exclude gold or silver in any form other than ornaments from every free allowance. Bars and coins must be declared and duty paid."),
+            ("What is the customs duty on gold for passengers in India?", "Basic customs duty for eligible passengers is 10% under Notification 45/2025-Customs as amended by Notification 15/2026-Customs, in force from 13 May 2026. Duty is paid in convertible foreign currency."),
+            ("When did the new Indian baggage rules start?", "The Baggage Rules, 2026 came into force on 2 February 2026 under Notification No. 14/2026-Customs (N.T.) dated 1 February 2026.")],
+      tools=[("/tools/dubai-vs-home-gold-price/", "Dubai vs Home"), ("/gold-price/inr/", "Gold rate in India"), ("/tools/gold-unit-converter/", "Gold Unit Converter")],
+      keyfigs=[("Jewellery, women", "40 g duty free"), ("Jewellery, others", "20 g duty free"), ("Passenger duty on gold", "10%, up to 1 kg")],
+      date="2026-12-10",
+      sources=[("Union Budget 2026: Baggage Rules, 2026, Notification No. 14/2026-Customs (N.T.)", "https://www.indiabudget.gov.in/doc/cen/cus1426.pdf"),
+               ("Press Information Bureau: Baggage Rules, 2026 notified, 2 February 2026", "https://pib.gov.in/PressReleasePage.aspx?PRID=2222384"),
+               ("Bangalore Customs: Passenger FAQ under the Baggage Rules, 2026", "https://bangalorecustoms.gov.in/wp-content/uploads/2026/02/cco_faq_2026.pdf"),
+               ("Union Budget 2026: Notification No. 02/2026-Customs", "https://www.indiabudget.gov.in/doc/cen/cus0226.pdf"),
+               ("TaxGuru: text of Notification No. 15/2026-Customs raising gold duty to 10%", "https://taxguru.in/custom-duty/customs-duty-gold-silver-increased-10-percent.html")])
