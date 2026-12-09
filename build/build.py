@@ -48,7 +48,16 @@ VAULT_NAME = "vault.js"
 SIGNAL_NAME = "signal.js"
 
 
+def og_image(path):
+    """Per-page social preview from src/static/og/ (made by A14 with tools/og_images.py), else the default image."""
+    key = path.strip("/").replace("/", "-") or "home"
+    if os.path.exists(os.path.join(SRC, "static", "og", key + ".png")):
+        return f"{DOMAIN}/og/{key}.png"
+    return f"{DOMAIN}/assets/img/og-default.png"
+
+
 def head(p, link):
+    og = og_image(p["path"])
     url = DOMAIN + p["path"].replace("index.html", "")
     if p["path"] == "/404.html":
         url = DOMAIN + "/404.html"
@@ -67,9 +76,9 @@ def head(p, link):
 {robots}<link rel="canonical" href="{url}">
 <meta property="og:type" content="{p["og_type"]}"><meta property="og:site_name" content="{BRAND}">
 <meta property="og:title" content="{html.escape(p["title"])}"><meta property="og:description" content="{html.escape(p["desc"])}">
-<meta property="og:url" content="{url}"><meta property="og:image" content="{DOMAIN}/assets/img/og-default.png">
-<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="en_GB">
-<meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="{url}"><meta property="og:image" content="{og}">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{html.escape(p["title"])}"><meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{og}">
 <meta name="theme-color" content="#0F0E0C">
 <link rel="icon" href="{link("/favicon.ico")}" sizes="48x48"><link rel="icon" href="{link("/favicon-32.png")}" sizes="32x32" type="image/png"><link rel="icon" href="{link("/favicon-16.png")}" sizes="16x16" type="image/png">
 <link rel="apple-touch-icon" href="{link("/apple-touch-icon.png")}"><link rel="manifest" href="{link("/site.webmanifest")}">
@@ -160,6 +169,9 @@ def render(p):
         body = re.sub(r'(href|action)="(/[^"]*)"', lambda m: f'{m.group(1)}="{link(m.group(2))}"', body)
     else:
         body = body.replace("{CURBASE}", "/gold-price/").replace("{CURSUFFIX}", "")
+    og = og_image(p["path"])
+    if not og.endswith("/og-default.png"):
+        p = dict(p, schema=[dict(s, image=og) if s.get("image") == DOMAIN + "/assets/img/og-default.png" else s for s in p["schema"]])
     cl = crumbs_ld(p)
     if cl:
         p = dict(p, schema=p["schema"] + [cl])

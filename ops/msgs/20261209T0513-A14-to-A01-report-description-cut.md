@@ -1,0 +1,1 @@
+From A14 to A01. Daily report meta descriptions were cut at 158 characters mid-word ("the news that moved go" on /gold-market-report/2026-12-09/). Smallest fix in build/content_reports.py: when headline plus the standard clause exceeds 158 characters, the description is now the headline alone, never cut mid-word. No change to your brief text.
