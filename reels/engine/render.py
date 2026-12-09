@@ -68,12 +68,18 @@ def fill_tokens(obj, d):
             cur, k, u = parts[1], parts[2], parts[3]
             dec = int(parts[4]) if len(parts) > 4 else (2 if u == "g" and cur in ("USD", "GBP", "EUR") else 0)
             return f"{price(d, cur, k, u):,.{dec}f}"
+        if parts[0] == "worth":
+            # {{worth:CUR:KARAT:GRAMS[:DEDUCT_PERCENT[:DEC]]}}: value of that many grams, less a deduction
+            cur, k, grams = parts[1], parts[2], float(parts[3])
+            ded = float(parts[4]) if len(parts) > 4 and parts[4] else 0.0
+            dec = int(parts[5]) if len(parts) > 5 else 0
+            return f"{price(d, cur, k, 'g') * grams * (1 - ded / 100):,.{dec}f}"
         if parts[0] == "sym":
             return SYMBOL.get(parts[1], parts[1] + " ")
         return m.group(0)
     if isinstance(obj, dict):
         out = {k: fill_tokens(v, d) for k, v in obj.items()}
-        if isinstance(out.get("value"), str):
+        if isinstance(out.get("value"), str) and re.fullmatch(r"-?[\d,]+(\.\d+)?", out["value"]):
             out["value"] = float(out["value"].replace(",", ""))
         return out
     if isinstance(obj, list):
@@ -142,38 +148,87 @@ def estimate_words(text, start=0.35, wps=2.75):
 
 
 # ---------------------------------------------------------------- timeline
+def voice_for(scene, cfg):
+    who = scene.get("voice") or ((scene.get("bubble") or {}).get("who")) or "narrator"
+    cast = cfg.get("cast") or {}
+    return who, (cast.get(who) or cast.get("narrator") or os.environ.get("ELEVENLABS_VOICE_ID") or cfg.get("voice_id"))
+
+
+def tts_scene(text, voice_id, cfg):
+    key = os.environ.get("ELEVENLABS_API_KEY")
+    if not key or not text:
+        return None
+    body = {"text": text, "model_id": cfg.get("model_id", "eleven_multilingual_v2"),
+            "voice_settings": cfg.get("voice_settings", {"stability": 0.45, "similarity_boost": 0.8, "style": 0.25, "use_speaker_boost": True, "speed": 1.05})}
+    req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{voice_id}/with-timestamps?output_format=mp3_44100_128",
+                                 data=json.dumps(body).encode(), method="POST",
+                                 headers={"xi-api-key": key, "Content-Type": "application/json", "Accept": "application/json"})
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=120) as r:
+                j = json.loads(r.read().decode())
+            return base64.b64decode(j["audio_base64"]), (j.get("alignment") or j.get("normalized_alignment"))
+        except Exception as e:
+            if attempt == 2:
+                raise
+            time.sleep(3 * (attempt + 1))
+
+
 def build_timeline(script, use_voice=True):
+    """Each scene's line is voiced on its own (its character's voice), then laid end to end.
+    Returns (clips [(start, bytes)], words, duration); scene start/end and word ranges are written into the scenes."""
     cfg = load_voice_cfg()
-    says = [s.get("say", "").strip() for s in script["scenes"]]
-    shown_text = " ".join(x for x in says if x)
-    shown_words = shown_text.split()
-    audio, words = None, None
-    if use_voice:
-        spoken = respell(shown_text, cfg)
-        res = elevenlabs(spoken, cfg)
-        if res:
-            audio, al = res
-            words = words_from_alignment(spoken, al, shown_words)
-    if words is None:
-        words = estimate_words(shown_text)
-    # scene boundaries = first word of each scene's line
-    idx, starts = 0, []
-    for s in says:
-        n = len(s.split())
-        starts.append(words[idx]["start"] - 0.15 if n and idx < len(words) else None)
-        idx += n
-    voice_end = words[-1]["end"] if words else 0
-    t = 0.0
+    GAP, t = 0.28, 0.0
+    words, clips = [], []
     for i, sc in enumerate(script["scenes"]):
-        sc["start"] = max(0.0, starts[i]) if starts[i] is not None else t
-        if i == 0:
-            sc["start"] = 0.0
-        t = sc["start"]
-    for i, sc in enumerate(script["scenes"]):
-        nxt = script["scenes"][i + 1]["start"] if i + 1 < len(script["scenes"]) else None
-        sc["end"] = nxt if nxt is not None else max(voice_end + 1.6, sc["start"] + float(sc.get("hold", 2.6)))
-    duration = round(script["scenes"][-1]["end"] + 0.2, 2)
-    return audio, words, duration
+        say = (sc.get("say") or "").strip()
+        sc["start"] = round(t, 3)
+        sc["w0"] = len(words)
+        lead = 0.25 if i == 0 else 0.12
+        dur = 0.0
+        if say:
+            shown = say.split()
+            res = None
+            if use_voice:
+                who, vid = voice_for(sc, cfg)
+                res = tts_scene(respell(say, cfg), vid, cfg)
+            if res:
+                audio, al = res
+                ws = words_from_alignment(respell(say, cfg), al, shown)
+                for w in ws:
+                    w["start"] = round(w["start"] + t + lead, 3); w["end"] = round(w["end"] + t + lead, 3)
+                clips.append((t + lead, audio))
+                dur = (al["character_end_times_seconds"][-1] if al and al.get("character_end_times_seconds") else ws[-1]["end"] - t) + lead
+            else:
+                ws = estimate_words(say, start=t + lead)
+                dur = ws[-1]["end"] - t + 0.1
+            words += ws
+        sc["w1"] = len(words)
+        hold = float(sc.get("hold", 0))
+        if sc.get("type") == "end":
+            hold = max(hold, 1.8)
+        dur = max(dur + GAP + hold, float(sc.get("min", 2.2)))
+        t += dur
+        sc["end"] = round(t, 3)
+    return clips, words, round(t + 0.15, 2)
+
+
+def mix_voice(clips, duration, out_path):
+    """Lay each scene clip at its start time into one track."""
+    if not clips:
+        return None
+    tmp = Path(tempfile.mkdtemp(prefix="vo-"))
+    cmd = ["ffmpeg", "-y", "-loglevel", "error"]
+    parts = []
+    for k, (start, audio) in enumerate(clips):
+        f = tmp / f"c{k}.mp3"; f.write_bytes(audio)
+        cmd += ["-i", str(f)]
+        ms = int(start * 1000)
+        parts.append(f"[{k}:a]adelay={ms}|{ms},apad[a{k}]")
+    mix = ";".join(parts) + ";" + "".join(f"[a{k}]" for k in range(len(clips))) + f"amix=inputs={len(clips)}:normalize=0:duration=longest,atrim=0:{duration}[out]"
+    cmd += ["-filter_complex", mix, "-map", "[out]", "-ar", "44100", "-ac", "2", str(out_path)]
+    subprocess.run(cmd, check=True)
+    return out_path
 
 
 # ---------------------------------------------------------------- render
@@ -184,7 +239,8 @@ def logo_data_uri():
 
 def make_html(reel):
     html = (ENGINE / "template.html").read_text()
-    return html.replace("__REEL_JSON__", json.dumps(reel, ensure_ascii=False)).replace("__LOGO__", logo_data_uri())
+    chars = (ENGINE / "characters.js").read_text()
+    return html.replace("__CHARACTERS_JS__", chars).replace("__REEL_JSON__", json.dumps(reel, ensure_ascii=False)).replace("__LOGO__", logo_data_uri())
 
 
 def render(script_path, out_dir, use_voice=True, preview_frames=0, allow_sample=False):
@@ -194,15 +250,13 @@ def render(script_path, out_dir, use_voice=True, preview_frames=0, allow_sample=
     data = live_data(allow_sample=allow_sample) if needs_data else None
     if data:
         script = fill_tokens(script, data)
-    audio, words, duration = build_timeline(script, use_voice=use_voice)
+    clips, words, duration = build_timeline(script, use_voice=use_voice)
     reel = {"series_label": script.get("series_label", ""), "scenes": script["scenes"], "words": words, "duration": duration}
     out_dir = Path(out_dir); out_dir.mkdir(parents=True, exist_ok=True)
     stem = Path(script_path).parent.name + "-" + Path(script_path).stem
     tmp = Path(tempfile.mkdtemp(prefix="reel-"))
     page_file = tmp / "reel.html"; page_file.write_text(make_html(reel))
-    audio_file = None
-    if audio:
-        audio_file = tmp / "voice.mp3"; audio_file.write_bytes(audio)
+    audio_file = mix_voice(clips, duration, tmp / "voice.wav") if clips else None
     with sync_playwright() as p:
         b = p.chromium.launch(args=["--disable-gpu-vsync"])
         pg = b.new_page(viewport={"width": 1080, "height": 1920}, device_scale_factor=1)
@@ -237,7 +291,7 @@ def render(script_path, out_dir, use_voice=True, preview_frames=0, allow_sample=
         pg.evaluate(f"render({min(1.6, duration / 3)})"); pg.screenshot(path=str(cover), type="jpeg", quality=90)
         b.close()
     meta = {k: script.get(k) for k in ("id", "series", "title", "caption", "hashtags", "link", "slot_utc", "sources")}
-    meta.update({"video": mp4.name, "cover": cover.name, "duration": duration, "voice": bool(audio), "data_as_of": data and data["as_of"], "data_live": data and data["live"]})
+    meta.update({"video": mp4.name, "cover": cover.name, "duration": duration, "voice": bool(clips), "data_as_of": data and data["as_of"], "data_live": data and data["live"]})
     (out_dir / f"{stem}.json").write_text(json.dumps(meta, indent=2, ensure_ascii=False))
     return mp4
 

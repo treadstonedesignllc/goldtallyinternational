@@ -4,7 +4,9 @@ Usage: python3 reels/engine/check.py reels/scripts/2026-12-10/*.json"""
 import json, re, sys
 from pathlib import Path
 
-TYPES = {"hook", "number", "rows", "list", "statement", "compare", "gauge", "end"}
+TYPES = {"hook", "story", "number", "rows", "list", "statement", "compare", "gauge", "end"}
+CAST = {"tally", "mira", "dev", "karim", "aisha", "sam", "narrator"}
+SETTINGS = {"shop", "home", "market"}
 BANNED = [r"\bbuy now\b", r"\bsell now\b", r"\byou should (buy|sell)\b", r"\btime to (buy|sell)\b", r"\b(will|is going to|set to) (rise|fall|soar|crash|climb|drop)\b",
           r"\bguarantee", r"\bprediction\b", r"\bforecast says\b", r"\bAI\b", r"artificial intelligence", r"\bdon'?t miss\b", r"\bsecret\b", r"\bshocking\b", r"\bto the moon\b", "—", "–"]
 REQ = ["id", "series", "series_label", "title", "scenes", "caption", "hashtags", "link", "sources"]
@@ -26,8 +28,20 @@ def check(path):
     sc = j.get("scenes") or []
     if not 4 <= len(sc) <= 7:
         errs.append("needs 4 to 7 scenes")
-    if sc and sc[0].get("type") != "hook":
-        errs.append("first scene must be the hook")
+    if sc and not (sc[0].get("type") == "hook" or (sc[0].get("type") == "story" and sc[0].get("title"))):
+        errs.append("first scene must be a hook, or a story scene with a title")
+    stories = sum(1 for s in sc if s.get("type") == "story")
+    for i, s in enumerate(sc):
+        if s.get("type") == "story":
+            if s.get("setting") not in SETTINGS:
+                errs.append(f"scene {i + 1}: setting must be one of {sorted(SETTINGS)}")
+            for c in s.get("characters") or []:
+                if c.get("who") not in CAST:
+                    errs.append(f"scene {i + 1}: unknown character {c.get('who')}")
+            if s.get("bubble") and len((s["bubble"].get("text") or s.get("say") or "").split()) > 22:
+                errs.append(f"scene {i + 1}: speech bubble over 22 words")
+        if s.get("with") and s["with"].get("who") not in CAST:
+            errs.append(f"scene {i + 1}: unknown companion character")
     if sc and sc[-1].get("type") != "end":
         errs.append("last scene must be the end card")
     for i, s in enumerate(sc):
@@ -35,8 +49,8 @@ def check(path):
             errs.append(f"scene {i + 1}: unknown type {s.get('type')}")
         if s.get("type") != "end" and not s.get("say"):
             errs.append(f"scene {i + 1}: no voice line (say)")
-    if sc and sc[0].get("type") == "hook":
-        hw = words(sc[0].get("text", ""))
+    if sc and sc[0].get("type") in ("hook", "story"):
+        hw = words(sc[0].get("text") or sc[0].get("title") or "")
         if hw > 12:
             errs.append(f"hook text has {hw} words; keep it to 12 or fewer")
         if words(sc[0].get("say", "")) > 16:

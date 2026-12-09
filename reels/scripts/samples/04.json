@@ -1,0 +1,29 @@
+{
+  "id": "sample-04", "series": "story", "series_label": "Gold stories", "slot_utc": "2026-12-10T14:30Z",
+  "title": "Mira almost sold her gold necklace for far too little",
+  "scenes": [
+    {"type": "story", "setting": "shop", "camera": "punch", "title": "Mira almost sold her gold necklace for far too little", "highlight": ["little"],
+     "characters": [{"who": "mira", "pos": "left", "expr": "worried", "emote": "sweat"}, {"who": "karim", "pos": "right", "expr": "neutral"}],
+     "voice": "narrator", "say": "Mira almost sold her gold necklace for far too little."},
+    {"type": "story", "setting": "shop", "prop": {"type": "necklace", "label": "20 g, 22K"},
+     "characters": [{"who": "mira", "pos": "left", "expr": "worried", "emote": "question"}, {"who": "karim", "pos": "right", "expr": "confident", "pose": "shrug"}],
+     "bubble": {"who": "karim"}, "say": "Twenty grams. Best I can do is {{worth:BDT:22:20:25}} taka."},
+    {"type": "story", "setting": "shop", "shake": true,
+     "characters": [{"who": "mira", "pos": "left", "expr": "surprised"}, {"who": "tally", "pos": "right", "expr": "confident", "pose": "point", "emote": "exclaim"}],
+     "bubble": {"who": "tally"}, "say": "Wait! That necklace is worth a lot more than that today."},
+    {"type": "number", "label": "20 g of 22K gold, metal value today (BDT)", "value": "{{worth:BDT:22:20:0}}", "prefix": "৳", "sub": "At today's international gold price", "burst": "coins",
+     "with": {"who": "tally", "expr": "happy", "pose": "point"}, "voice": "tally",
+     "say": "At today's price, twenty grams of twenty-two karat is worth {{worth:BDT:22:20:0}} taka."},
+    {"type": "compare", "title": "What a fair cash offer looks like", "left": {"label": "Offered", "value": "৳{{worth:BDT:22:20:25}}", "note": "25% below the metal value"}, "right": {"label": "15% deduction", "value": "৳{{worth:BDT:22:20:15}}", "note": "The BAJUS guide for cash sales", "win": true}, "verdict": "Always ask how the price was worked out.",
+     "with": {"who": "tally", "expr": "confident", "pose": "point"}, "voice": "tally",
+     "say": "The jewellers' association guide in Bangladesh is a fifteen percent deduction for cash sales. Always ask how the price was worked out."},
+    {"type": "story", "setting": "home", "prop": {"type": "phone", "label": "20 g · 22K"},
+     "characters": [{"who": "mira", "pos": "center", "expr": "happy", "pose": "hold", "emote": "heart"}],
+     "bubble": {"who": "mira"}, "say": "Now I check My Gold Vault before I sell anything."},
+    {"type": "end", "line": "Know what your gold is worth before you sell", "cta": "Open My Gold Vault", "voice": "narrator", "say": "Check yours free at Gold Tally International."}
+  ],
+  "caption": "Mira was offered 25% below the metal value for her 20 g necklace. Here is how to work out a fair cash offer, using today's gold price. Story is illustrative; figures update live. Value your own gold free in My Gold Vault.",
+  "hashtags": ["#gold", "#goldprice", "#bangladesh", "#22kgold", "#jewellery"],
+  "link": "https://www.goldtallyinternational.com/my-gold/?utm_source=instagram&utm_medium=social&utm_campaign=story-selling",
+  "sources": ["xaus.com spot price", "Bangladesh Jewellers Association (BAJUS) deduction guide, via src/static/data/local-rates.json"]
+}

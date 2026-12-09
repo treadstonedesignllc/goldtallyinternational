@@ -11,6 +11,24 @@ The reels team writes 25 scripts a day; GitHub Actions turns each script into a 
 6. **Design** (A37 Motion Designer, 11:27): improves the scene templates in `reels/engine/template.html` and adds new scene types.
 7. **Publish**: connected when the owner has created the accounts (Instagram, Facebook Page, YouTube, TikTok); see the game plan doc.
 
+## Stories and characters (the default format)
+At least 15 of the 25 daily reels are short stories with the cast: a real situation, a problem, a turn, and what the viewer learns. Stories hold attention far better than facts alone.
+
+**Cast** (original characters, `reels/engine/characters.js`):
+| who | Character | Voice (`reels/voice/voice.json` cast) |
+| --- | --- | --- |
+| tally | Tally, the gold coin mascot and guide; turns up with the answer | playful, bright |
+| mira | Mira, a careful saver with family jewellery | warm |
+| dev | Dev, a young professional buying his first gold | casual |
+| karim | Karim, the experienced jeweller | older, calm |
+| aisha | Aisha, a bride-to-be planning wedding gold | bright |
+| sam | Sam, a first-time investor curious about bars and coins | friendly |
+
+**Story scene** (`"type": "story"`): `setting` (shop, home, market), `characters` (up to 2: `who`, `pos` left/right/center, `expr` happy/worried/surprised/thinking/sad/angry/confident/neutral, `pose` idle/point/wave/shrug/hold/think/cheer, `emote` exclaim/question/sweat/idea/sparkle/heart/shock), optional `title` (the hook, big text), `bubble` (`{"who": "karim"}` puts the spoken line in a speech bubble typed in sync with the voice; who "narrator" = narration card), `prop` (necklace, ring, phone, scale, receipt, coins, magnifier, bar; with an optional `label`; held when a character's pose is hold), `camera` ("punch" zooms in on the first beat), `shake` (true on a surprise), `voice` (who speaks the line; defaults to the bubble's character, else the narrator).
+Fact scenes can carry a character too: `"with": {"who": "tally", "expr": "happy", "pose": "point"}` puts Tally beside a number, table or comparison. `"burst": "coins"` rains gold coins on a big reveal.
+
+**Story shape:** 1. hook (story scene with `title`, a character in a moment of doubt) 2. the problem in their words (bubble) 3. the turn (Tally or Karim with the answer, `shake` or an emote) 4. the proof (number, rows or compare with `with` and live tokens) 5. the payoff (the character happy, using the tool) 6. end card. Stories are illustrative: say so in the caption; every figure in them is real or live.
+
 ## Script format
 ```json
 {
@@ -33,7 +51,7 @@ The reels team writes 25 scripts a day; GitHub Actions turns each script into a 
 }
 ```
 - First scene is always the hook, last is always the end card; 4 to 7 scenes; voice-over 45 to 115 words.
-- Live prices: write tokens, never typed numbers: `{{price:USD:22:g}}` (currency, karat 24/22/21/18/14, unit g/10g/tola/vori/oz/kg, optional decimals), `{{spot}}` (USD per troy ounce), `{{sym:USD}}`, `{{date}}`. A `value` field may hold a token. The render fails if the live feed is down, so a stale price is never published.
+- Live prices: write tokens, never typed numbers: `{{worth:BDT:22:20:15}}` (value of 20 g of 22K in BDT less a 15% deduction; last two parts optional), `{{price:USD:22:g}}` (currency, karat 24/22/21/18/14, unit g/10g/tola/vori/oz/kg, optional decimals), `{{spot}}` (USD per troy ounce), `{{sym:USD}}`, `{{date}}`. A `value` field may hold a token. The render fails if the live feed is down, so a stale price is never published.
 - `say` is written as it should be spoken ("twenty-two karat", "nine one six"); screen text uses figures ("22K", "916").
 
 ## Daily slots (UTC)

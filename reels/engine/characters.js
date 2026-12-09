@@ -1,0 +1,169 @@
+/* Gold Tally reels: original cast, settings, props and emotes, drawn in SVG.
+   Every function returns an SVG string; render(t) redraws the parts that move (eyes, mouths, arms, emotes). */
+const CAST = {
+  tally: { kind: "coin", name: "Tally" },
+  mira:  { kind: "human", name: "Mira",  skin: "#C68A5E", skin2: "#A96F47", hair: "#2B1A12", top: "#1F6F66", top2: "#17544D", style: "bun", jewel: true },
+  dev:   { kind: "human", name: "Dev",   skin: "#9A6440", skin2: "#7E4F31", hair: "#1A1210", top: "#2D3E6B", top2: "#22305A", style: "short", beard: true },
+  karim: { kind: "human", name: "Karim", skin: "#B98058", skin2: "#9A6742", hair: "#BDB6AA", top: "#6E2431", top2: "#541A25", style: "bald", glasses: true, moustache: true, apron: true },
+  aisha: { kind: "human", name: "Aisha", skin: "#E0B08A", skin2: "#C69270", hair: "#4A2C1E", top: "#8A5A9E", top2: "#6E4580", style: "long", jewel: true },
+  sam:   { kind: "human", name: "Sam",   skin: "#F0C8A8", skin2: "#D9AC8A", hair: "#7A4E2A", top: "#C9A24B", top2: "#A8853A", style: "curly" }
+};
+
+/* ---------- faces ---------- */
+function brows(expr, lx, rx, y) {
+  const d = { happy: [-4, -4, 0], worried: [8, 8, 1], surprised: [-16, -16, 0], thinking: [-12, 2, 0], sad: [6, 6, 1], angry: [6, 6, -1], confident: [-6, 0, 0], neutral: [0, 0, 0] }[expr] || [0, 0, 0];
+  const tilt = d[2] * 9;
+  return `<path d="M${lx - 26} ${y + d[0] + tilt} Q${lx} ${y - 8 + d[0]} ${lx + 26} ${y + d[0] - tilt}" stroke="#1B120C" stroke-width="9" fill="none" stroke-linecap="round"/>` +
+         `<path d="M${rx - 26} ${y + d[1] - tilt} Q${rx} ${y - 8 + d[1]} ${rx + 26} ${y + d[1] + tilt}" stroke="#1B120C" stroke-width="9" fill="none" stroke-linecap="round"/>`;
+}
+function eyes(expr, lx, rx, y, blink, look, big) {
+  const r = (expr === "surprised" ? 15 : 12) * (big || 1);
+  const ry = Math.max(1.5, r * (1 - blink));
+  const lxo = look || 0, lyo = expr === "thinking" ? -6 : 0;
+  const one = (x) => blink > .85
+    ? `<path d="M${x - r} ${y} Q${x} ${y + 6} ${x + r} ${y}" stroke="#1B120C" stroke-width="7" fill="none" stroke-linecap="round"/>`
+    : `<ellipse cx="${x}" cy="${y}" rx="${r * 1.25}" ry="${ry * 1.25}" fill="#fff"/><ellipse cx="${x + lxo}" cy="${y + lyo}" rx="${r * .78}" ry="${ry * .78}" fill="#1B120C"/><circle cx="${x + lxo + r * .3}" cy="${y + lyo - r * .3}" r="${r * .25}" fill="#fff"/>`;
+  return one(lx) + one(rx);
+}
+function mouth(expr, cx, cy, open, w) {
+  w = w || 34;
+  if (open > .12) {
+    const h = 6 + open * 30;
+    return `<path d="M${cx - w * .8} ${cy - 4} Q${cx} ${cy - 10} ${cx + w * .8} ${cy - 4} Q${cx + w * .7} ${cy + h} ${cx} ${cy + h + 4} Q${cx - w * .7} ${cy + h} ${cx - w * .8} ${cy - 4}Z" fill="#5A1E1E"/><path d="M${cx - w * .45} ${cy + h * .8} Q${cx} ${cy + h * .45} ${cx + w * .45} ${cy + h * .8}" fill="#E86A6A"/>`;
+  }
+  switch (expr) {
+    case "happy": case "confident": return `<path d="M${cx - w} ${cy - 6} Q${cx} ${cy + 26} ${cx + w} ${cy - 6}" stroke="#1B120C" stroke-width="8" fill="${expr === "happy" ? "#5A1E1E" : "none"}" stroke-linecap="round"/>`;
+    case "surprised": return `<ellipse cx="${cx}" cy="${cy + 6}" rx="14" ry="18" fill="#5A1E1E"/>`;
+    case "worried": return `<path d="M${cx - w * .8} ${cy + 6} Q${cx - w * .4} ${cy - 4} ${cx} ${cy + 4} Q${cx + w * .4} ${cy + 12} ${cx + w * .8} ${cy + 2}" stroke="#1B120C" stroke-width="7" fill="none" stroke-linecap="round"/>`;
+    case "sad": case "angry": return `<path d="M${cx - w * .8} ${cy + 10} Q${cx} ${cy - 10} ${cx + w * .8} ${cy + 10}" stroke="#1B120C" stroke-width="8" fill="none" stroke-linecap="round"/>`;
+    case "thinking": return `<path d="M${cx - w * .6} ${cy + 4} L${cx + w * .6} ${cy}" stroke="#1B120C" stroke-width="8" stroke-linecap="round"/>`;
+    default: return `<path d="M${cx - w * .7} ${cy} Q${cx} ${cy + 12} ${cx + w * .7} ${cy}" stroke="#1B120C" stroke-width="8" fill="none" stroke-linecap="round"/>`;
+  }
+}
+
+/* ---------- arms ---------- */
+function arm(side, pose, c, t, wave) {
+  // side: -1 left, 1 right; shoulder at (200 + side*118, 372)
+  const sx = 200 + side * 118, sy = 372;
+  let ex, ey, hx, hy;
+  switch (pose) {
+    case "point": if (side === 1) { ex = sx + 70; ey = sy - 30; hx = sx + 150; hy = sy - 90; } else return ""; break;
+    case "wave": if (side === 1) { const a = Math.sin(t * 9) * 18; ex = sx + 60; ey = sy - 60; hx = sx + 70 + a; hy = sy - 170; } else return ""; break;
+    case "shrug": ex = sx + side * 70; ey = sy + 30; hx = sx + side * 110; hy = sy - 40; break;
+    case "hold": ex = sx + side * 30; ey = sy + 90; hx = 200 + side * 38; hy = sy + 60; break;
+    case "think": if (side === 1) { ex = sx + 30; ey = sy + 70; hx = 232; hy = 300; } else return ""; break;
+    case "cheer": ex = sx + side * 60; ey = sy - 70; hx = sx + side * 80; hy = sy - 190 + Math.sin(t * 8) * 8; break;
+    default: return "";
+  }
+  return `<path d="M${sx} ${sy} Q${ex} ${ey} ${hx} ${hy}" stroke="${c.top2}" stroke-width="44" fill="none" stroke-linecap="round"/><circle cx="${hx}" cy="${hy}" r="25" fill="${c.skin}"/>` + (pose === "point" ? `<path d="M${hx + 8} ${hy - 8} l34 -20" stroke="${c.skin}" stroke-width="16" stroke-linecap="round"/>` : "");
+}
+
+/* ---------- hair ---------- */
+function hairBack(c) {
+  if (c.style === "long") return `<path d="M108 210 Q100 120 200 96 Q300 120 292 210 L300 360 Q200 390 100 360Z" fill="${c.hair}"/>`;
+  if (c.style === "bun") return `<circle cx="200" cy="92" r="46" fill="${c.hair}"/>`;
+  return "";
+}
+function hairFront(c) {
+  switch (c.style) {
+    case "bun": case "long": return `<path d="M110 200 Q112 118 200 108 Q290 116 292 200 Q262 150 210 150 Q160 150 132 178 Q118 190 110 200Z" fill="${c.hair}"/>`;
+    case "short": return `<path d="M112 196 Q110 108 200 102 Q292 106 290 196 Q280 150 250 140 Q200 128 150 142 Q120 152 112 196Z" fill="${c.hair}"/>`;
+    case "curly": return `<g fill="${c.hair}">${[[130, 150], [160, 122], [200, 112], [240, 122], [270, 150], [118, 186], [284, 186]].map(p => `<circle cx="${p[0]}" cy="${p[1]}" r="34"/>`).join("")}</g>`;
+    case "bald": return `<path d="M112 222 Q108 180 124 168 L128 230Z M288 222 Q292 180 276 168 L272 230Z" fill="${c.hair}"/>`;
+  }
+  return "";
+}
+
+/* ---------- people ---------- */
+function human(id, o) {
+  const c = CAST[id];
+  const { expr = "neutral", blink = 0, open = 0, pose = "idle", t = 0, look = 0 } = o;
+  const body = `<path d="M50 520 C50 420 100 362 200 362 C300 362 350 420 350 520Z" fill="${c.top}"/>` +
+    (c.apron ? `<path d="M140 380 L260 380 L282 520 L118 520Z" fill="#2B2420"/><path d="M150 380 L120 362 M250 380 L280 362" stroke="#2B2420" stroke-width="10"/>` : "") +
+    `<path d="M160 362 L200 412 L240 362" fill="${c.top2}"/>`;
+  const jewel = c.jewel ? `<path d="M150 372 Q200 430 250 372" stroke="#E9C46A" stroke-width="7" fill="none"/><circle cx="200" cy="418" r="11" fill="#F0D48A" stroke="#B8862B" stroke-width="3"/>` : "";
+  const head = `<rect x="174" y="292" width="52" height="80" rx="20" fill="${c.skin2}"/>` +
+    `<ellipse cx="112" cy="222" rx="18" ry="26" fill="${c.skin2}"/><ellipse cx="288" cy="222" rx="18" ry="26" fill="${c.skin2}"/>` +
+    (c.jewel ? `<circle cx="110" cy="252" r="9" fill="#F0D48A"/><circle cx="290" cy="252" r="9" fill="#F0D48A"/>` : "") +
+    `<ellipse cx="200" cy="210" rx="90" ry="104" fill="${c.skin}"/>` +
+    `<ellipse cx="148" cy="248" rx="16" ry="9" fill="#E07B6A" opacity="${expr === "happy" ? .45 : .2}"/><ellipse cx="252" cy="248" rx="16" ry="9" fill="#E07B6A" opacity="${expr === "happy" ? .45 : .2}"/>` +
+    (c.beard ? `<path d="M118 232 Q122 300 200 318 Q278 300 282 232 Q270 280 200 290 Q130 280 118 232Z" fill="${c.hair}" opacity=".9"/>` : "") +
+    eyes(expr, 165, 235, 208, blink, look) + brows(expr, 165, 235, 172) +
+    `<path d="M200 220 Q188 246 196 250" stroke="${c.skin2}" stroke-width="6" fill="none" stroke-linecap="round"/>` +
+    (c.moustache ? `<path d="M164 262 Q200 248 236 262 Q220 272 200 266 Q180 272 164 262Z" fill="${c.hair}"/>` : "") +
+    mouth(expr, 200, 274, open) +
+    (c.glasses ? `<g fill="none" stroke="#1B120C" stroke-width="5"><circle cx="165" cy="208" r="28"/><circle cx="235" cy="208" r="28"/><path d="M193 208 L207 208"/></g>` : "");
+  return `<svg viewBox="0 0 400 520" xmlns="http://www.w3.org/2000/svg">${hairBack(c)}${body}${jewel}${arm(-1, pose, c, t)}${head}${hairFront(c)}${arm(1, pose, c, t)}</svg>`;
+}
+
+/* ---------- Tally, the coin mascot ---------- */
+function coin(o) {
+  const { expr = "happy", blink = 0, open = 0, pose = "idle", t = 0, look = 0 } = o;
+  const c = { top2: "#2A2118", skin: "#F7F1E3" };
+  const legs = `<path d="M160 430 L150 500 M240 430 L250 500" stroke="#2A2118" stroke-width="16" stroke-linecap="round"/><ellipse cx="140" cy="506" rx="30" ry="14" fill="#2A2118"/><ellipse cx="260" cy="506" rx="30" ry="14" fill="#2A2118"/>`;
+  const armsL = { point: "", wave: "", cheer: `<path d="M64 260 Q30 180 44 120" stroke="#2A2118" stroke-width="16" fill="none" stroke-linecap="round"/><circle cx="44" cy="116" r="22" fill="#F7F1E3"/>`, shrug: `<path d="M64 270 Q20 250 30 190" stroke="#2A2118" stroke-width="16" fill="none" stroke-linecap="round"/><circle cx="30" cy="186" r="22" fill="#F7F1E3"/>` }[pose];
+  const armL = armsL !== undefined ? armsL : `<path d="M62 290 Q24 330 40 380" stroke="#2A2118" stroke-width="16" fill="none" stroke-linecap="round"/><circle cx="40" cy="384" r="22" fill="#F7F1E3"/>`;
+  const w = Math.sin(t * 9) * 14;
+  const armsR = { point: `<path d="M338 270 Q390 240 410 190" stroke="#2A2118" stroke-width="16" fill="none" stroke-linecap="round"/><circle cx="412" cy="186" r="22" fill="#F7F1E3"/><path d="M420 176 l26 -22" stroke="#F7F1E3" stroke-width="12" stroke-linecap="round"/>`, wave: `<path d="M338 260 Q380 200 ${370 + w} 130" stroke="#2A2118" stroke-width="16" fill="none" stroke-linecap="round"/><circle cx="${370 + w}" cy="126" r="22" fill="#F7F1E3"/>`, cheer: `<path d="M336 260 Q370 180 356 120" stroke="#2A2118" stroke-width="16" fill="none" stroke-linecap="round"/><circle cx="356" cy="116" r="22" fill="#F7F1E3"/>`, shrug: `<path d="M336 270 Q380 250 370 190" stroke="#2A2118" stroke-width="16" fill="none" stroke-linecap="round"/><circle cx="370" cy="186" r="22" fill="#F7F1E3"/>`, think: `<path d="M330 300 Q300 330 262 300" stroke="#2A2118" stroke-width="16" fill="none" stroke-linecap="round"/><circle cx="258" cy="296" r="22" fill="#F7F1E3"/>` }[pose];
+  const armR = armsR || `<path d="M338 290 Q376 330 360 380" stroke="#2A2118" stroke-width="16" fill="none" stroke-linecap="round"/><circle cx="360" cy="384" r="22" fill="#F7F1E3"/>`;
+  const shine = 0.35 + 0.25 * Math.sin(t * 2.2);
+  return `<svg viewBox="-20 0 460 530" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="cg" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".45" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></radialGradient></defs>` +
+    legs + armL + `<circle cx="200" cy="270" r="150" fill="#8A6118"/><circle cx="200" cy="262" r="146" fill="url(#cg)"/><circle cx="200" cy="262" r="122" fill="none" stroke="#C99A3A" stroke-width="6" stroke-dasharray="3 9"/>` +
+    `<path d="M110 170 Q150 120 220 118" stroke="#FFF7D6" stroke-width="14" fill="none" stroke-linecap="round" opacity="${shine}"/>` +
+    eyes(expr, 160, 240, 236, blink, look, 1.35) + brows(expr, 160, 240, 192) + mouth(expr, 200, 300, open, 40) + armR + `</svg>`;
+}
+
+function drawChar(id, o) { return CAST[id] && CAST[id].kind === "coin" ? coin(o) : (CAST[id] ? human(id, o) : ""); }
+
+/* ---------- settings (full 1080 x 1920 backdrops, three parallax layers) ---------- */
+function setting(name) {
+  const L = (cls, svg) => `<div class="layer ${cls}"><svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">${svg}</svg></div>`;
+  switch (name) {
+    case "shop": return L("far", `<defs><linearGradient id="sw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A2616"/><stop offset="1" stop-color="#1A110A"/></linearGradient><radialGradient id="lamp" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFD98A" stop-opacity=".55"/><stop offset="1" stop-color="#FFD98A" stop-opacity="0"/></radialGradient></defs><rect width="1080" height="1920" fill="url(#sw)"/>` +
+        [180, 540, 900].map(x => `<line x1="${x}" y1="0" x2="${x}" y2="300" stroke="#0E0906" stroke-width="4"/><path d="M${x - 60} 300 L${x + 60} 300 L${x + 36} 250 L${x - 36} 250Z" fill="#C9A24B"/><circle cx="${x}" cy="420" r="300" fill="url(#lamp)"/>`).join("") +
+        [700, 900].map(y => `<rect x="60" y="${y}" width="960" height="16" fill="#5A3A22"/>` + Array.from({ length: 9 }, (_, i) => `<ellipse cx="${120 + i * 106}" cy="${y - 24}" rx="34" ry="22" fill="none" stroke="#E9C46A" stroke-width="6" opacity=".8"/>`).join("")).join("")) +
+      L("near", `<defs><linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".18"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".04"/></linearGradient></defs><rect x="-40" y="1560" width="1160" height="400" fill="#4A2E1A"/><rect x="-40" y="1540" width="1160" height="30" fill="#6B4528"/><rect x="0" y="1440" width="1080" height="110" fill="url(#glass)" stroke="#E9C46A" stroke-opacity=".35" stroke-width="3"/>` +
+        Array.from({ length: 6 }, (_, i) => `<path d="M${90 + i * 170} 1470 Q${140 + i * 170} 1530 ${190 + i * 170} 1470" stroke="#F0D48A" stroke-width="7" fill="none"/>`).join(""));
+    case "home": return L("far", `<defs><linearGradient id="hw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1E2A3E"/><stop offset="1" stop-color="#121822"/></linearGradient><radialGradient id="hl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFC970" stop-opacity=".5"/><stop offset="1" stop-color="#FFC970" stop-opacity="0"/></radialGradient></defs><rect width="1080" height="1920" fill="url(#hw)"/>` +
+        `<rect x="560" y="340" width="400" height="560" rx="16" fill="#0B1020" stroke="#3A4560" stroke-width="14"/><circle cx="860" cy="460" r="46" fill="#F2E6C8"/>` + Array.from({ length: 14 }, (_, i) => `<rect x="${590 + (i * 53) % 340}" y="${660 + (i % 4) * 50}" width="16" height="22" fill="#FFD98A" opacity="${.4 + (i % 3) * .2}"/>`).join("") +
+        `<line x1="760" y1="340" x2="760" y2="900" stroke="#3A4560" stroke-width="10"/><circle cx="220" cy="760" r="340" fill="url(#hl)"/><path d="M170 560 L270 560 L240 470 L200 470Z" fill="#C9A24B"/><line x1="220" y1="560" x2="220" y2="980" stroke="#2A2A2A" stroke-width="8"/>`) +
+      L("near", `<path d="M-40 1500 Q540 1430 1120 1500 L1120 1960 L-40 1960Z" fill="#3B2A4A"/><rect x="-40" y="1600" width="1160" height="400" fill="#2E2139"/>`);
+    case "market": return L("far", `<defs><linearGradient id="mk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1B1430"/><stop offset=".6" stop-color="#3A1F2E"/><stop offset="1" stop-color="#1A0F14"/></linearGradient></defs><rect width="1080" height="1920" fill="url(#mk)"/>` +
+        Array.from({ length: 40 }, (_, i) => `<circle cx="${(i * 97) % 1080}" cy="${160 + (i * 53) % 420}" r="${2 + i % 3}" fill="#FFF" opacity="${.2 + (i % 5) * .1}"/>`).join("") +
+        `<path d="M0 640 Q270 700 540 640 Q810 700 1080 640" stroke="#4A3A2A" stroke-width="4" fill="none"/>` + Array.from({ length: 12 }, (_, i) => `<circle cx="${45 + i * 90}" cy="${662 + Math.sin(i) * 12}" r="12" fill="#FFD98A"/><circle cx="${45 + i * 90}" cy="${662 + Math.sin(i) * 12}" r="34" fill="#FFD98A" opacity=".18"/>`).join("") +
+        [0, 360, 720].map((x, k) => `<path d="M${x} 760 L${x + 360} 760 L${x + 330} 880 L${x + 30} 880Z" fill="${k % 2 ? "#8C2A3A" : "#C9A24B"}"/>` + Array.from({ length: 6 }, (_, i) => `<path d="M${x + 30 + i * 50} 880 q25 40 50 0" fill="${k % 2 ? "#C9A24B" : "#8C2A3A"}"/>`).join("") + `<rect x="${x + 40}" y="880" width="280" height="560" fill="#24161C"/>`).join("")) +
+      L("near", `<rect x="-40" y="1520" width="1160" height="440" fill="#2A1A20"/><rect x="-40" y="1500" width="1160" height="30" fill="#4A2E36"/>`);
+    default: return "";
+  }
+}
+
+/* ---------- props ---------- */
+function prop(type, label) {
+  const lab = label ? `<text x="200" y="380" text-anchor="middle" font-family="Inter" font-weight="800" font-size="40" fill="#F7F1E3">${label}</text>` : "";
+  const P = {
+    necklace: `<path d="M60 60 Q200 330 340 60" stroke="#F0C75A" stroke-width="16" fill="none"/><path d="M60 60 Q200 330 340 60" stroke="#FFF2C4" stroke-width="4" fill="none" stroke-dasharray="2 22"/><path d="M200 230 l40 50 l-40 50 l-40 -50z" fill="#F0C75A" stroke="#A8761C" stroke-width="5"/><circle cx="200" cy="280" r="16" fill="#D94A5A"/>`,
+    phone: `<rect x="110" y="10" width="180" height="340" rx="28" fill="#0B0A08" stroke="#C9A24B" stroke-width="6"/><rect x="126" y="44" width="148" height="270" rx="10" fill="#17140F"/><text x="200" y="96" text-anchor="middle" font-family="Inter" font-weight="800" font-size="20" fill="#C9A24B">MY GOLD VAULT</text><text x="200" y="170" text-anchor="middle" font-family="Inter" font-weight="800" font-size="34" fill="#F0D48A">${label || ""}</text><rect x="146" y="214" width="108" height="16" rx="8" fill="#3A3020"/><rect x="146" y="214" width="80" height="16" rx="8" fill="#C9A24B"/><rect x="146" y="246" width="108" height="16" rx="8" fill="#3A3020"/><rect x="146" y="246" width="56" height="16" rx="8" fill="#C9A24B"/>`,
+    scale: `<path d="M200 40 L200 300 M120 330 L280 330" stroke="#C9A24B" stroke-width="14" stroke-linecap="round"/><path d="M60 110 L340 90" stroke="#C9A24B" stroke-width="10"/><path d="M60 110 L20 220 L100 220Z M340 90 L300 200 L380 200Z" fill="none" stroke="#C9A24B" stroke-width="6"/><ellipse cx="60" cy="222" rx="54" ry="12" fill="#C9A24B"/><ellipse cx="340" cy="202" rx="54" ry="12" fill="#C9A24B"/>`,
+    receipt: `<path d="M90 20 L310 20 L310 340 L285 320 L260 340 L235 320 L210 340 L185 320 L160 340 L135 320 L110 340 L90 320Z" fill="#F7F1E3"/>` + [70, 110, 150, 190, 230].map((y, i) => `<rect x="120" y="${y}" width="${[150, 110, 130, 90, 160][i]}" height="14" rx="7" fill="#B7AD98"/>`).join("") + `<rect x="120" y="270" width="160" height="22" rx="8" fill="#C9A24B"/>`,
+    coins: Array.from({ length: 7 }, (_, i) => `<ellipse cx="200" cy="${300 - i * 30}" rx="110" ry="30" fill="#B07D22"/><ellipse cx="200" cy="${292 - i * 30}" rx="110" ry="30" fill="#F0C75A" stroke="#A8761C" stroke-width="4"/>`).join(""),
+    magnifier: `<circle cx="170" cy="150" r="110" fill="rgba(255,255,255,.08)" stroke="#C9A24B" stroke-width="20"/><path d="M250 230 L340 330" stroke="#C9A24B" stroke-width="34" stroke-linecap="round"/><text x="170" y="170" text-anchor="middle" font-family="Inter" font-weight="800" font-size="60" fill="#F0D48A">916</text>`,
+    ring: `<ellipse cx="200" cy="220" rx="120" ry="110" fill="none" stroke="#F0C75A" stroke-width="30"/><ellipse cx="200" cy="220" rx="120" ry="110" fill="none" stroke="#FFF2C4" stroke-width="6" stroke-dasharray="4 30"/><path d="M200 70 l40 40 l-40 40 l-40 -40z" fill="#E8F4FF" stroke="#9BB8D6" stroke-width="5"/>`,
+    bar: `<path d="M70 250 L120 120 L300 120 L350 250Z" fill="#E3B54A" stroke="#A8761C" stroke-width="6"/><path d="M120 120 L300 120 L280 150 L140 150Z" fill="#FFF0B8" opacity=".6"/><text x="210" y="215" text-anchor="middle" font-family="Inter" font-weight="800" font-size="34" fill="#7A5514">999.9</text>`
+  };
+  return `<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">${P[type] || ""}${type === "phone" ? "" : lab}</svg>`;
+}
+
+/* ---------- emotes ---------- */
+function emote(type, q, t) {
+  const s = 0.4 + 0.6 * q;
+  const e = {
+    exclaim: `<g transform="scale(${s})"><rect x="-14" y="-90" width="28" height="70" rx="14" fill="#F0D48A"/><circle cx="0" cy="0" r="16" fill="#F0D48A"/></g>`,
+    question: `<g transform="scale(${s})"><text x="0" y="0" text-anchor="middle" font-family="Inter" font-weight="900" font-size="130" fill="#F0D48A">?</text></g>`,
+    sweat: `<g transform="translate(0 ${Math.sin(t * 4) * 6}) scale(${s})"><path d="M0 -60 Q34 -10 0 10 Q-34 -10 0 -60Z" fill="#7FC8F0"/></g>`,
+    idea: `<g transform="scale(${s})"><circle cx="0" cy="-30" r="44" fill="#FFE27A"/><rect x="-20" y="10" width="40" height="30" rx="6" fill="#B7AD98"/>${[0, 60, 120, 180, 240, 300].map(a => `<line x1="${Math.cos(a * Math.PI / 180) * 60}" y1="${-30 + Math.sin(a * Math.PI / 180) * 60}" x2="${Math.cos(a * Math.PI / 180) * 84}" y2="${-30 + Math.sin(a * Math.PI / 180) * 84}" stroke="#FFE27A" stroke-width="8" stroke-linecap="round"/>`).join("")}</g>`,
+    sparkle: `<g transform="scale(${s}) rotate(${t * 40})">${[0, 1, 2, 3].map(i => `<path d="M0 -70 L12 -12 L70 0 L12 12 L0 70 L-12 12 L-70 0 L-12 -12Z" fill="#FFF2C4" transform="rotate(${i * 45}) scale(${i % 2 ? .5 : 1})"/>`).join("")}</g>`,
+    heart: `<g transform="scale(${s * (1 + .06 * Math.sin(t * 10))})"><path d="M0 30 C-80 -20 -40 -90 0 -50 C40 -90 80 -20 0 30Z" fill="#E86A7A"/></g>`,
+    shock: `<g transform="scale(${s})">${[-50, 0, 50].map((x, i) => `<path d="M${x} -40 l${i - 1 ? (i ? 14 : -14) : 0} -50" stroke="#F0D48A" stroke-width="12" stroke-linecap="round"/>`).join("")}</g>`
+  }[type] || "";
+  return `<svg viewBox="-120 -140 240 220" xmlns="http://www.w3.org/2000/svg">${e}</svg>`;
+}

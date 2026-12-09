@@ -1,0 +1,23 @@
+{
+  "id": "sample-05", "series": "story", "series_label": "Gold stories", "slot_utc": "2026-12-10T15:30Z",
+  "title": "Why Dev's gold ring cost more than the gold price",
+  "scenes": [
+    {"type": "story", "setting": "market", "camera": "punch", "title": "Gold was AED {{price:AED:22:g}} a gram. Dev's ring cost far more.", "highlight": ["far", "more."],
+     "characters": [{"who": "dev", "pos": "center", "expr": "surprised", "pose": "shrug", "emote": "question"}],
+     "voice": "narrator", "say": "Gold was {{price:AED:22:g}} dirhams a gram. So why did Dev's ring cost so much more?"},
+    {"type": "story", "setting": "shop", "prop": {"type": "ring"},
+     "characters": [{"who": "dev", "pos": "left", "expr": "thinking", "pose": "think"}, {"who": "karim", "pos": "right", "expr": "happy"}],
+     "bubble": {"who": "karim"}, "say": "The gold price is only the start of the bill."},
+    {"type": "rows", "title": "What goes into a ring's price", "rows": [["Gold", "Weight x rate", "today's rate for the karat"], ["Making charge", "Set by the shop", "design and labour"], ["VAT", "5%", "on jewellery in the UAE"]],
+     "with": {"who": "tally", "expr": "confident", "pose": "point"}, "voice": "tally",
+     "say": "First the gold, at today's rate. Then a making charge each shop sets. Then five percent VAT on jewellery in the UAE."},
+    {"type": "story", "setting": "shop",
+     "characters": [{"who": "dev", "pos": "left", "expr": "happy"}, {"who": "tally", "pos": "right", "expr": "happy", "pose": "wave", "emote": "idea"}],
+     "bubble": {"who": "tally"}, "say": "Ask for the making charge per gram, in writing, before you choose."},
+    {"type": "end", "line": "See today's gold rate in Dubai", "cta": "Live prices, free", "voice": "narrator", "say": "See today's gold rate in Dubai at Gold Tally International."}
+  ],
+  "caption": "The gold price is per gram of metal. A ring adds a making charge set by the shop and 5% VAT on jewellery in the UAE. Story is illustrative; the gold rate updates live.",
+  "hashtags": ["#dubaigold", "#goldprice", "#uae", "#goldring", "#gold"],
+  "link": "https://www.goldtallyinternational.com/gold-price/aed/?utm_source=instagram&utm_medium=social&utm_campaign=story-making-charges",
+  "sources": ["xaus.com spot price", "UAE Federal Tax Authority: VAT on gold jewellery"]
+}

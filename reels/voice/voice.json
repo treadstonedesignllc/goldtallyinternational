@@ -1,7 +1,27 @@
 {
-  "_note": "Owned by A38 Voice Director. voice_id is a starting stock voice; A38 picks and tests the brand voice once ElevenLabs is connected. Pronunciations replace a word with a respelling of ONE word so captions stay in sync.",
+  "_note": "Owned by A38 Voice Director. cast maps each character to an ElevenLabs voice ID (starting stock voices; A38 proposes the final cast for the owner's approval). Pronunciations replace one word with a one-word respelling so captions stay in sync.",
   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
   "model_id": "eleven_multilingual_v2",
-  "voice_settings": {"stability": 0.45, "similarity_boost": 0.8, "style": 0.25, "use_speaker_boost": true, "speed": 1.05},
-  "pronunciations": {"BAJUS": "Ba-joos", "IBJA": "Eye-bee-jay-ay", "LBMA": "El-bee-em-ay", "HUID": "Aitch-you-eye-dee"}
+  "voice_settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 1.05
+  },
+  "pronunciations": {
+    "BAJUS": "Ba-joos",
+    "IBJA": "Eye-bee-jay-ay",
+    "LBMA": "El-bee-em-ay",
+    "HUID": "Aitch-you-eye-dee"
+  },
+  "cast": {
+    "narrator": "JBFqnCBsd6RMkjVDRZzb",
+    "tally": "IKne3meq5aSn9XLyUdCD",
+    "mira": "XrExE9yKIg1WjnnlVkGX",
+    "aisha": "pFZP5JQG7iQjIQuC4Bku",
+    "dev": "pNInz6obpgDQGcFmaJgB",
+    "karim": "onwK4e9ZLuTAKqWW03F9",
+    "sam": "N2lVS1w4EtoT3dr4eOWO"
+  }
 }
