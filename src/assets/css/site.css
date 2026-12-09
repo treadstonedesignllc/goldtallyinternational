@@ -931,3 +931,17 @@ main>section:not(:first-of-type),.ftr{content-visibility:auto;contain-intrinsic-
 .sponsored{margin:18px 0;padding:16px 18px;border-radius:14px;border:1px dashed var(--gold-d);background:#FBF5E6}.sponsored h3{margin:0 0 8px;font-size:17px}.sp-l{margin:0;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-d)}
 @media (max-width:1000px){.pk-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.wb-grid{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:560px){.pk-grid{grid-template-columns:minmax(0,1fr)}}
+/* Language versions (A12): header switch and scripts for Bangla, Hindi, Urdu and Arabic. Latin text such as "Gold" stays in Inter and Fraunces. */
+.lang-sw{display:flex;gap:6px}
+.lang-sw a{display:inline-flex;align-items:center;height:40px;padding:0 12px;border:1.5px solid #3A362E;border-radius:10px;color:#EFE8D8;text-decoration:none;font-weight:600;font-size:14.5px;white-space:nowrap}
+.lang-sw a:hover{border-color:var(--gold)}
+html[lang=bn]{--sans:"Inter","Noto Sans Bengali","Inter Fallback",system-ui,sans-serif;--serif:"Fraunces","Noto Sans Bengali",Georgia,serif}
+html[lang=hi]{--sans:"Inter","Noto Sans Devanagari","Inter Fallback",system-ui,sans-serif;--serif:"Fraunces","Noto Sans Devanagari",Georgia,serif}
+html[lang=ur],html[lang=ar]{--sans:"Inter","Noto Naskh Arabic","Inter Fallback",system-ui,sans-serif;--serif:"Fraunces","Noto Naskh Arabic",Georgia,serif}
+html[lang=bn] body,html[lang=hi] body{line-height:1.75}
+html[lang=bn] h1,html[lang=bn] h2,html[lang=bn] h3,html[lang=hi] h1,html[lang=hi] h2,html[lang=hi] h3{line-height:1.3;letter-spacing:0}
+html[dir=rtl] body{line-height:1.9}
+html[dir=rtl] h1,html[dir=rtl] h2,html[dir=rtl] h3{line-height:1.45;letter-spacing:0}
+html[dir=rtl] .prose ul,html[dir=rtl] .prose ol{padding-left:0;padding-right:1.3em}
+.nav .nav-lang{display:none}
+@media (max-width:640px){.hdr-tools .lang-sw{display:none}.nav .nav-lang{display:block}}

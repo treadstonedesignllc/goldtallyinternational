@@ -115,3 +115,13 @@ Local query forms and their one owner page (from the A32 market map, ops/data/se
 | Nigeria, Kenya, Ghana | gold price per gram in naira, shillings, cedis | /gold-price/ngn/, /kes/; how-to-buy-gold-in-ghana planned | thin currency pages: country sections due (A32) |
 | Thailand, Vietnam, Hong Kong | baht gold, SJC gold, chuk kam, tael | /gold-price/thb/, /vnd/ is missing, /gold-price/hkd/; unit pages planned | no VND price page exists: flag to A29 if Vietnam demand is confirmed |
 | UK, US, Canada, Australia | gold price per gram, 9ct and 10k gold, scrap gold price, sell gold | currency and karat pages; 9k, 10k, scrap pages planned | none |
+
+## Local-language queries (A12)
+Owner's rule: "Gold" stays in English on our pages in every language, so our pages say "Gold এর দাম" where searchers often type "সোনার দাম". Searchers' own forms are listed here as data. No volumes yet (no Search Console figures).
+| Query (as people type it) | Intent | Market | Lang | Owner page | Status | Pri |
+|---|---|---|---|---|---|---|
+| আজকের সোনার দাম, আজকের Gold এর দাম, সোনার দাম কত আজকে, বাজুস সোনার দাম | rate | BD | bn | /bn/gold-price/bdt/ | live | P1 |
+| ২২ ক্যারেট সোনার দাম, ভরি সোনার দাম, ১ ভরি সোনার দাম কত, ২১ ক্যারেট সোনার দাম | rate | BD | bn | /bn/gold-price/bdt/ | live | P1 |
+| এক ভরি কত গ্রাম, আনা রতি হিসাব | units | BD | bn | /bn/gold-price/bdt/ (unit table) | live | P2 |
+| সোনার দাম বাংলায়, Gold Tally বাংলা | nav | BD | bn | /bn/ | live | P3 |
+Next in Bangla: /my-gold/ (vault already switches to Bangla in the browser; a /bn/ page with server-rendered text is next), then Dhaka and zakat pages. Hindi (/hi/gold-price/inr/), Urdu (/ur/gold-price/pkr/, rtl) and Arabic (/ar/gold-price/aed/, rtl) follow.

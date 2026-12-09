@@ -5,7 +5,7 @@ python3 build.py preview    -> ../dist/preview  (relative links ending in index.
 import json, os, re, shutil, sys, html
 from datetime import date
 
-import art, ui
+import art, ui, locales
 
 MODE = "preview" if len(sys.argv) > 1 and sys.argv[1] == "preview" else "prod"
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -65,53 +65,75 @@ def head(p, link):
     ld = "".join(f'<script type="application/ld+json">{json.dumps(s, ensure_ascii=False, separators=(",", ":"))}</script>' for s in p["schema"])
     robots = '<meta name="robots" content="noindex">' if p["noindex"] else ""
     thumb = f'<link rel="artifact-thumbnail" href="{link("/assets/img/og-default.png")}">' if MODE == "preview" and p["path"] == "/" else ""
+    lang = p.get("lang", "en")
+    loc = locales.LOCALES[lang]
+    alts = locales.alternates(p["path"])
+    hreflang = "".join(f'<link rel="alternate" hreflang="{l}" href="{DOMAIN}{a}">' for l, a in alts.items())
+    if alts:
+        hreflang += f'<link rel="alternate" hreflang="x-default" href="{DOMAIN}{alts["en"]}">'
+    fonts = FONTS.replace("&display=", f'&family={loc["font"]}&display=') if loc["font"] else FONTS
+    html_attrs = f' lang="{lang}"' + (f' dir="rtl"' if loc["dir"] == "rtl" else "") + (f' data-page-lang="{lang}"' if lang != "en" else "")
     return f'''<!DOCTYPE html>
-<html lang="en" data-mode="{MODE}"{' data-i18n-full' if p["path"] == "/my-gold/" else ''}>
+<html{html_attrs} data-mode="{MODE}"{' data-i18n-full' if p["path"] == "/my-gold/" else ''}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google-site-verification" content="5d_EzUCJcgWZdQmLAqlmr-87qm2j2uDhf4PMc9d_jVo">
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(p["desc"])}">
-{robots}<link rel="canonical" href="{url}">
+{robots}<link rel="canonical" href="{url}">{hreflang}
 <meta property="og:type" content="{p["og_type"]}"><meta property="og:site_name" content="{BRAND}">
 <meta property="og:title" content="{html.escape(p["title"])}"><meta property="og:description" content="{html.escape(p["desc"])}">
 <meta property="og:url" content="{url}"><meta property="og:image" content="{og}">
-<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{html.escape(p["title"])}"><meta property="og:locale" content="en_GB">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{html.escape(p["title"])}"><meta property="og:locale" content="{loc["og"]}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{og}">
 <meta name="theme-color" content="#0F0E0C">
 <link rel="icon" href="{link("/favicon.ico")}" sizes="48x48"><link rel="icon" href="{link("/favicon-32.png")}" sizes="32x32" type="image/png"><link rel="icon" href="{link("/favicon-16.png")}" sizes="16x16" type="image/png">
 <link rel="apple-touch-icon" href="{link("/apple-touch-icon.png")}"><link rel="manifest" href="{link("/site.webmanifest")}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://xaus.com" crossorigin><link rel="preconnect" href="https://open.er-api.com" crossorigin>
-<link rel="preload" as="style" href="{FONTS}"><link rel="stylesheet" href="{FONTS}" media="print" data-font>
-<noscript><link rel="stylesheet" href="{FONTS}"></noscript>
+<link rel="preload" as="style" href="{fonts}"><link rel="stylesheet" href="{fonts}" media="print" data-font>
+<noscript><link rel="stylesheet" href="{fonts}"></noscript>
 <style>{CSS_INLINE}</style>
 {thumb}{ld}
 <script src="{link("/assets/js/config.js")}" defer></script><script src="{link("/assets/js/" + JS_NAME)}" defer></script>
 </head>'''
 
 
+def lang_switch(p, link):
+    """Links to the other language versions of this page (A12). Plain links, so crawlers follow them both ways."""
+    alts = locales.alternates(p["path"])
+    if not alts:
+        return ""
+    here = p.get("lang", "en")
+    items = "".join(f'<a href="{link(a)}" hreflang="{l}" lang="{l}">{locales.LOCALES[l]["name"]}</a>' for l, a in alts.items() if l != here)
+    return f'<nav class="lang-sw" aria-label="{locales.t("language", here, "Language")}">{items}</nav>'
+
+
 def header(p, link):
     cur = lambda k: " aria-current=page" if p["nav"] == k else ""
+    lang = p.get("lang", "en")
+    L = lambda key, en: locales.t(key, lang, en)  # noqa: E731
     tools_panel = "".join(f'<a class="dd-i" href="{link(h)}"><span class="ic">{art.icon(ic)}</span><span><b>{n}</b><small>{d}</small></span></a>' for h, n, d, ic in TOOLS)
     kar = "".join(f'<a class="chip" href="{link(f"/gold-price/{k}k/")}">{k}K</a>' for k in (24, 22, 21, 18, 14, 10, 9))
     curs = "".join(f'<a class="chip" href="{link(f"/gold-price/{c.lower()}/")}">{c}</a>' for c in ("USD", "GBP", "EUR", "AED", "SAR", "QAR", "KWD", "INR", "PKR", "BDT", "CAD", "AUD"))
-    navl = (f'<a class="nav-vault" href="{link("/my-gold/")}"{cur("vault")}><i></i><span data-i18n="nav_vault">My Gold</span></a>'
-            f'<a class="nav-signal" href="{link("/gold-market-signal/")}"{cur("signal")}><i></i><span data-i18n="nav_signal">Signal</span></a>'
-            f'<div class="dd"><a href="{link("/gold-price/")}"{cur("price")} data-i18n="nav_prices">Live prices</a><div class="dd-panel dd-prices">'
+    navl = (f'<a class="nav-vault" href="{link("/my-gold/")}"{cur("vault")}><i></i><span data-i18n="nav_vault">{L("nav_vault", "My Gold")}</span></a>'
+            f'<a class="nav-signal" href="{link("/gold-market-signal/")}"{cur("signal")}><i></i><span data-i18n="nav_signal">{L("nav_signal", "Signal")}</span></a>'
+            f'<div class="dd"><a href="{link("/gold-price/")}"{cur("price")} data-i18n="nav_prices">{L("nav_prices", "Live prices")}</a><div class="dd-panel dd-prices">'
             f'<div><div class="dd-h">By karat</div><div class="chipgrid">{kar}</div></div>'
             f'<div><div class="dd-h">By currency</div><div class="chipgrid">{curs}</div></div>'
             f'<a class="dd-all" href="{link("/gold-price/")}">All 36 currencies, with chart</a></div></div>'
-            f'<div class="dd"><a href="{link("/tools/")}"{cur("tools")} data-i18n="nav_tools">Tools</a><div class="dd-panel dd-tools">{tools_panel}</div></div>'
-            + "".join(f'<a href="{link(h)}"{cur(k)} data-i18n="{ {"guides": "nav_guides", "method": "nav_method", "about": "nav_about"}[k] }">{t}</a>' for h, t, k in NAV[2:]))
+            f'<div class="dd"><a href="{link("/tools/")}"{cur("tools")} data-i18n="nav_tools">{L("nav_tools", "Tools")}</a><div class="dd-panel dd-tools">{tools_panel}</div></div>'
+            + "".join(f'<a href="{link(h)}"{cur(k)} data-i18n="{ {"guides": "nav_guides", "method": "nav_method", "about": "nav_about"}[k] }">{L("nav_" + k, t)}</a>' for h, t, k in NAV[2:]))
+    alts = locales.alternates(p["path"])
+    navl += "".join(f'<a class="nav-lang" href="{link(a)}" hreflang="{l}" lang="{l}">{locales.LOCALES[l]["name"]}</a>' for l, a in alts.items() if l != lang)
     return f'''<body>
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#main">{L("skip", "Skip to content")}</a>
 <header class="hdr"><div class="wrap">
-<a class="brand" href="{link("/")}" aria-label="Gold Tally International home"><picture><source srcset="{link("/assets/img/logo.webp")}" type="image/webp"><img class="logo" src="{link("/assets/img/logo.png")}" width="207" height="44" alt="Gold Tally International" fetchpriority="high"></picture></a>
+<a class="brand" href="{link(locales.ALTS.get("/", {}).get(lang, "/"))}" aria-label="Gold Tally International home"><picture><source srcset="{link("/assets/img/logo.webp")}" type="image/webp"><img class="logo" src="{link("/assets/img/logo.png")}" width="207" height="44" alt="Gold Tally International" fetchpriority="high"></picture></a>
 <nav class="nav" id="site-nav" aria-label="Main">{navl}</nav>
-<div class="hdr-tools"><select class="cur-mini" data-cur-select aria-label="Display currency"><option>USD</option></select>
-<a class="btn" href="{link("/alerts/")}" data-i18n="nav_alerts">Price alerts</a>
+<div class="hdr-tools">{lang_switch(p, link)}<select class="cur-mini" data-cur-select aria-label="Display currency"><option>USD</option></select>
+<a class="btn" href="{link("/alerts/")}" data-i18n="nav_alerts">{L("nav_alerts", "Price alerts")}</a>
 <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menu"><span></span></button></div>
 </div></header>
 <div class="ticker" aria-label="Gold prices by karat"><div class="wrap" data-ticker></div></div>
@@ -121,14 +143,17 @@ def header(p, link):
 def crumbs_html(p, link):
     if not p["crumbs"]:
         return ""
-    items = [f'<a href="{link("/")}">Home</a>'] + [f'<span><a href="{link(h)}">{t}</a></span>' if h else f"<span>{t}</span>" for h, t in p["crumbs"]]
+    lang = p.get("lang", "en")
+    home = locales.ALTS.get("/", {}).get(lang, "/")
+    items = [f'<a href="{link(home)}">{locales.t("home", lang, "Home")}</a>'] + [f'<span><a href="{link(h)}">{t}</a></span>' if h else f"<span>{t}</span>" for h, t in p["crumbs"]]
     return '<nav class="crumbs" aria-label="Breadcrumb">' + "".join(items) + "</nav>"
 
 
 def crumbs_ld(p):
     if not p["crumbs"]:
         return None
-    items = [{"@type": "ListItem", "position": 1, "name": "Home", "item": DOMAIN + "/"}]
+    lang = p.get("lang", "en")
+    items = [{"@type": "ListItem", "position": 1, "name": locales.t("home", lang, "Home"), "item": DOMAIN + locales.ALTS.get("/", {}).get(lang, "/")}]
     for i, (h, t) in enumerate(p["crumbs"]):
         it = {"@type": "ListItem", "position": i + 2, "name": t}
         it["item"] = DOMAIN + (h if h else p["path"])
@@ -136,7 +161,7 @@ def crumbs_ld(p):
     return {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": items}
 
 
-def footer(link):
+def footer(link, lang="en"):
     col = lambda t, items: f'<div><h2>{t}</h2><ul>' + "".join(f'<li><a href="{link(h)}">{n}</a></li>' for h, n in items) + "</ul></div>"
     tools = [(h, n) for h, n, _, _ in TOOLS]
     prices = [("/gold-price/usd/", "Gold price in USD"), ("/gold-price/gbp/", "Gold price in GBP"), ("/gold-price/eur/", "Gold price in EUR"),
@@ -147,12 +172,12 @@ def footer(link):
     return f'''</main>
 <footer class="ftr"><div class="wrap"><div class="ftr-grid">
 <div><a class="brand" href="{link("/")}" aria-label="Gold Tally International home"><picture><source srcset="{link("/assets/img/logo.webp")}" type="image/webp"><img class="logo" src="{link("/assets/img/logo.png")}" width="207" height="44" alt="Gold Tally International" fetchpriority="high"></picture></a>
-<p class="mt1" style="max-width:26em">Every gold calculation, in one place. Prices with their source and time, formulas on every tool, and no predictions.</p>
+<p class="mt1" style="max-width:26em">{locales.t("tagline", lang, "Every gold calculation, in one place. Prices with their source and time, formulas on every tool, and no predictions.")}</p>
 <p class="small" style="color:#9B9281;max-width:28em">Gold Tally International is owned and operated by <a href="{COMPANY_URL}" rel="noopener">{COMPANY}</a>, Dubai, United Arab Emirates. Information only: not financial, tax or religious advice.</p></div>
 {col("Tools", tools)}{col("Gold prices", prices)}{col("Gold Tally International", co)}
 </div>
 <p class="small" style="color:#9B9281;margin:28px 0 0">Gold and silver prices: xaus.com. <a href="https://www.exchangerate-api.com" rel="noopener">Rates By Exchange Rate API</a>. Figures are spot-based, before tax and making charges.</p>
-<div class="ftr-legal"><span>© <span data-year>{date.today().year}</span> {COMPANY}. All rights reserved.</span><span>Figures are for information. Confirm prices with your dealer before you buy or sell.</span></div>
+<div class="ftr-legal"><span>© <span data-year>{date.today().year}</span> {COMPANY}. All rights reserved.</span><span>{locales.t("legal", lang, "Figures are for information. Confirm prices with your dealer before you buy or sell.")}</span></div>
 </div></footer>
 </body></html>'''
 
@@ -175,7 +200,7 @@ def render(p):
     cl = crumbs_ld(p)
     if cl:
         p = dict(p, schema=p["schema"] + [cl])
-    return head(p, link) + header(p, link) + body + footer(link)
+    return head(p, link) + header(p, link) + body + footer(link, p.get("lang", "en"))
 
 
 def more_links(slug):
@@ -246,7 +271,7 @@ def real_lastmod(path, doc, prev_mod, prev_key):
 
 
 def build():
-    import content_home, content_tools, content_prices, content_guides, content_pages, content_vault, content_signal, content_reports, content_partners  # noqa: registers pages
+    import content_home, content_tools, content_prices, content_guides, content_pages, content_vault, content_signal, content_reports, content_partners, content_local  # noqa: registers pages
     prev_mod, prev_key = previous_lastmods()
     if os.path.exists(OUT):
         shutil.rmtree(OUT)
@@ -288,13 +313,16 @@ def build():
         if not p.get("lastmod"):
             p["lastmod"] = real_lastmod(p["path"], html_out, prev_mod, prev_key)
     # sitemap
-    urls = "".join(f'<url><loc>{DOMAIN}{p["path"]}</loc><lastmod>{p.get("lastmod") or TODAY}</lastmod><priority>{p["priority"]}</priority></url>'
+    def sm_alts(path):
+        return "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{DOMAIN}{a}"/>' for l, a in locales.alternates(path).items()) + (
+            f'<xhtml:link rel="alternate" hreflang="x-default" href="{DOMAIN}{locales.alternates(path)["en"]}"/>' if locales.alternates(path) else "")
+    urls = "".join(f'<url><loc>{DOMAIN}{p["path"]}</loc><lastmod>{p.get("lastmod") or TODAY}</lastmod><priority>{p["priority"]}</priority>{sm_alts(p["path"])}</url>'
                    for p in PAGES if not p["noindex"] and p["path"] != "/404.html")
     from content_guides import feed_xml
     open(os.path.join(OUT, "guides", "feed.xml"), "w").write(feed_xml())
     import llms
     llms.build(OUT)
-    open(os.path.join(OUT, "sitemap.xml"), "w").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n')
+    open(os.path.join(OUT, "sitemap.xml"), "w").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">{urls}</urlset>\n')
     if MODE == "preview":
         for f in ("_headers", "_redirects", "netlify.toml", "robots.txt", "package.json"):
             fp = os.path.join(OUT, f)

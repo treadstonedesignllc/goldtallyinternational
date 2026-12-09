@@ -41,9 +41,13 @@ def org_node():
 PAGES = []  # filled by content modules
 
 
-def page(path, title, desc, body, schema=None, crumbs=None, nav=None, og_type="website", noindex=False, priority="0.7"):
+def page(path, title, desc, body, schema=None, crumbs=None, nav=None, og_type="website", noindex=False, priority="0.7", lang="en", alt_of=None):
+    """lang and alt_of (A12): a language version of the English page at alt_of. See build/locales.py."""
     PAGES.append(dict(path=path, title=title, desc=desc, body=body, schema=schema or [], crumbs=crumbs, nav=nav,
-                      og_type=og_type, noindex=noindex, priority=priority))
+                      og_type=og_type, noindex=noindex, priority=priority, lang=lang))
+    if alt_of:
+        import locales
+        locales.register(alt_of, lang, path)
 
 
 

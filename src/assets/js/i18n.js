@@ -156,7 +156,11 @@
     btn.addEventListener("click", function () {
       var t = btn.dataset.target;
       if (!t) { openPicker(); return; }
-      store("gt-lang", t); GT.applyLang(t);
+      store("gt-lang", t);
+      // A language version of this page exists (hreflang alternate): open it instead of translating the menus only
+      var alt = document.querySelector('link[rel="alternate"][hreflang="' + t + '"]');
+      if (alt && t !== (PAGE_LANG || "en")) { location.href = alt.getAttribute("href").replace(/^https?:\/\/[^/]+/, ""); return; }
+      GT.applyLang(t);
     });
     btn.addEventListener("contextmenu", function (e) { e.preventDefault(); openPicker(); });
     var more = document.createElement("button");
@@ -216,11 +220,13 @@
   }
   GT.openLangPicker = openPicker;
 
+  // Pages written in a language (under /bn/, /hi/, /ur/, /ar/) carry data-page-lang and always show that language
+  var PAGE_LANG = document.documentElement.getAttribute("data-page-lang") || "";
   function init() {
     buildToggle();
     var saved = store("gt-lang");
-    GT.applyLang(saved || "en");
-    if (!GT.getCountry()) {
+    GT.applyLang(PAGE_LANG || saved || "en");
+    if (!PAGE_LANG && !GT.getCountry()) {
       var c = GT.detectCountry();
       // Ask on first visit when we would offer a different language, and always on the vault page
       if ((C2L[c] && C2L[c] !== "en") || document.documentElement.hasAttribute("data-i18n-full")) setTimeout(function () { openPicker(true); }, 700);
