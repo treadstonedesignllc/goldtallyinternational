@@ -8,6 +8,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 BEDS = {
+    "hype": "High-energy upbeat electronic pop instrumental for viral short-form videos. Punchy driving drums, big claps on every beat, "
+            "bouncy synth bass, bright plucked lead hooks, euphoric and motivational, 128 bpm, full energy from the very first second, "
+            "no vocals, no quiet intro, no breakdowns, constant momentum all the way through.",
     "drive": "Energetic, motivational modern cinematic pop instrumental for a fast-paced educational short video. Driving four-on-the-floor drums, "
              "punchy bass, bright synth plucks, uplifting piano chords and claps, 124 bpm, confident and inspiring, constant forward momentum, "
              "no vocals, no long quiet intro, no breakdowns, steady energy from the first second to the last.",

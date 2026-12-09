@@ -53,9 +53,10 @@ jobs:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
         run: |
           python reels/engine/music.py
-          if [ -n "$(git status --porcelain reels/music)" ]; then
+          python reels/engine/sfx.py
+          if [ -n "$(git status --porcelain reels/music reels/sfx)" ]; then
             git config user.name "Gold Tally Reels"; git config user.email "reels@goldtallyinternational.com"
-            git add reels/music && git commit -qm "Reels: background music beds" && git pull -q --rebase && git push -q || echo "music push skipped"
+            git add reels/music reels/sfx && git commit -qm "Reels: music beds and sound effects" && git pull -q --rebase && git push -q || echo "music push skipped"
           fi
       - name: Render
         if: steps.pick.outputs.list != ''

@@ -184,6 +184,15 @@ function setting(name) {
         Array.from({ length: 140 }, (_, i) => `<circle cx="${(i * 197) % 1080}" cy="${(i * 331) % 1920}" r="${1 + (i % 4) * .7}" fill="#FFF" opacity="${.25 + (i % 5) * .14}"/>`).join("") +
         `<circle cx="860" cy="420" r="120" fill="#C9A24B" opacity=".9"/><circle cx="860" cy="420" r="120" fill="url(#neb2)"/><path d="M740 430 Q860 380 980 410" stroke="#F0D48A" stroke-width="6" fill="none" opacity=".5"/>`) +
       L("near", `<circle cx="160" cy="2320" r="760" fill="#2A3350"/><circle cx="160" cy="2320" r="760" fill="none" stroke="#8FB4FF" stroke-width="10" opacity=".35"/>` + Array.from({ length: 9 }, (_, i) => `<circle cx="${80 + i * 120}" cy="${1640 + (i % 3) * 40}" r="${16 + (i % 3) * 8}" fill="#1E2540"/>`).join(""));
+    case "vault": return L("far", `<defs><radialGradient id="vl" cx=".5" cy=".3" r=".8"><stop offset="0" stop-color="#3A2A12"/><stop offset="1" stop-color="#0E0904"/></radialGradient><radialGradient id="vd" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#9AA3AE"/><stop offset="1" stop-color="#4A525C"/></radialGradient><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE9A8"/><stop offset="1" stop-color="#C9952F"/></linearGradient></defs><rect width="1080" height="1920" fill="url(#vl)"/>` +
+        `<circle cx="790" cy="760" r="300" fill="#2A2E34"/><circle cx="790" cy="760" r="270" fill="url(#vd)"/><circle cx="790" cy="760" r="200" fill="none" stroke="#3A4048" stroke-width="16"/>` +
+        Array.from({ length: 12 }, (_, i) => { const a = i * Math.PI / 6; return `<circle cx="${790 + Math.cos(a) * 238}" cy="${760 + Math.sin(a) * 238}" r="14" fill="#C9CED6"/>`; }).join("") +
+        `<circle cx="790" cy="760" r="70" fill="#C9A24B"/><path d="M790 680 L790 840 M710 760 L870 760 M733 703 L847 817 M847 703 L733 817" stroke="#8A6A22" stroke-width="16" stroke-linecap="round"/>` +
+        [0, 1, 2, 3].map(r => Array.from({ length: 6 - r }, (_, i) => { const x = 40 + r * 44 + i * 88, y = 1300 - r * 48; return `<path d="M${x} ${y} L${x + 84} ${y} L${x + 74} ${y - 44} L${x + 10} ${y - 44}Z" fill="url(#gb)" stroke="#A8761C" stroke-width="3"/>`; }).join("")).join("") +
+        `<rect x="0" y="1300" width="560" height="22" fill="#4A3418"/>` +
+        [0, 1, 2].map(r => Array.from({ length: 4 - r }, (_, i) => { const x = 40 + r * 44 + i * 88, y = 960 - r * 48; return `<path d="M${x} ${y} L${x + 84} ${y} L${x + 74} ${y - 44} L${x + 10} ${y - 44}Z" fill="url(#gb)" stroke="#A8761C" stroke-width="3"/>`; }).join("")).join("") +
+        `<rect x="0" y="960" width="420" height="22" fill="#4A3418"/>`) +
+      L("near", `<rect x="-40" y="1560" width="1160" height="400" fill="#2A1D0C"/><rect x="-40" y="1548" width="1160" height="16" fill="#C9A24B" opacity=".55"/>`);
     default: return "";
   }
 }

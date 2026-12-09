@@ -1,0 +1,168 @@
+{
+ "id": "sample-08",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "slot_utc": "2026-12-11T12:00Z",
+ "music": "hype",
+ "title": "All the gold ever mined fits in one cube",
+ "lesson": "All gold ever mined, about 224,000 tonnes, would form a cube only about 22.6 m on each side; two thirds of it was mined after 1950, and shared out it is under one ounce per person.",
+ "surprise": "Six thousand years of gold fits in a cube about as long as two city buses.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "vault",
+   "camera": "punch",
+   "title": "All the gold ever mined fits in ONE cube.",
+   "highlight": [
+    "ONE",
+    "cube."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "happy",
+     "pose": "cheer"
+    }
+   ],
+   "say": "Every bit of gold humans have ever mined fits inside one single cube. Guess how big!"
+  },
+  {
+   "type": "story",
+   "setting": "vault",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "Thousands of years of rings, coins and bars. That's a mountain, right?"
+  },
+  {
+   "type": "number",
+   "label": "All the gold ever mined",
+   "value": 224000,
+   "suffix": " tonnes",
+   "sub": "and almost all of it still exists today.",
+   "cue": "224",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "say": "Nope! It's about 224,000 tonnes. Sounds huge. But gold is crazy dense."
+  },
+  {
+   "type": "cube",
+   "title": "Melt it all into one block",
+   "build_cue": "melt",
+   "size_cue": "22",
+   "compare_cue": "buses",
+   "side_m": 22.6,
+   "compare_m": 24,
+   "size_label": "22.6 m",
+   "compare_label": "2 city buses",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "say": "Melt it all into one block, and each side is only about 22 metres. That's about two city buses long!"
+  },
+  {
+   "type": "breakdown",
+   "title": "When was it mined?",
+   "total": "Share of all gold ever mined",
+   "unit": "%",
+   "riser": true,
+   "parts": [
+    {
+     "label": "Before 1950",
+     "note": "thousands of years of mining",
+     "grams": 33,
+     "color": "#8A7A5C",
+     "cue": "thousands"
+    },
+    {
+     "label": "Since 1950",
+     "note": "in a single lifetime",
+     "grams": 67,
+     "color": "#F0C75A",
+     "highlight": true,
+     "cue": "two"
+    }
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "say": "Now the twist. We've mined gold for thousands of years, yet two thirds of it came out of the ground after 1950!"
+  },
+  {
+   "type": "number",
+   "label": "Your share of all that gold",
+   "value": 27,
+   "suffix": " g",
+   "sub": "less than one ounce per person.",
+   "cue": "27",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "say": "Share that cube between eight billion people, and you get about 27 grams each. Less than one ounce!"
+  },
+  {
+   "type": "story",
+   "setting": "vault",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "confident",
+     "pose": "point",
+     "emote": "idea"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "That's why gold is so precious. There's only one cube of it!"
+  },
+  {
+   "type": "end",
+   "line": "All the gold ever mined: one cube",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "All the gold ever mined, about 224,000 tonnes, would form a cube only about 22.6 metres on each side, roughly two city buses long. Two thirds of it was mined after 1950, and shared between everyone on Earth it comes to about 27 grams each, less than one ounce.",
+ "hashtags": [
+  "#gold",
+  "#didyouknow",
+  "#goldfacts",
+  "#learnsomethingnew",
+  "#history",
+  "#mining"
+ ],
+ "link": "https://www.goldtallyinternational.com/?utm_source=instagram&utm_medium=social&utm_campaign=tally-gold-cube",
+ "sources": [
+  "World Gold Council, above-ground stocks: 224,200 t at end-Q3 2026",
+  "World Gold Council, How much gold has been mined: about two thirds mined since 1950; all gold ever mined forms a cube of about 22 m per side",
+  "Gold density 19.32 t per cubic metre: 224,200 t gives a cube of about 22.6 m",
+  "World population about 8.2 billion: about 27 g per person, under one troy ounce (31.1 g)",
+  "City bus length about 12 m"
+ ]
+}

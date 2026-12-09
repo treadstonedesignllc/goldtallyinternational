@@ -217,6 +217,73 @@ def build_timeline(script, use_voice=True):
     return clips, words, round(t + 0.15, 2)
 
 
+SFX_GAIN = {"whoosh": .34, "whoosh2": .34, "impact": .5, "pop": .3, "riser": .32, "ding": .3, "coin": .32}
+
+def _cue(sc, words, cue, fallback):
+    """Local time (from scene start) of the first spoken word in the scene that starts with `cue`."""
+    if cue is None:
+        return fallback
+    if isinstance(cue, (int, float)):
+        return float(cue)
+    c = re.sub(r"[^a-z0-9%]", "", str(cue).lower())
+    for w in words[sc.get("w0", 0):sc.get("w1", 0)]:
+        if re.sub(r"[^a-z0-9%]", "", str(w.get("w", "")).lower()).startswith(c):
+            return w["start"] - sc["start"]
+    return fallback
+
+def sfx_events(script, words):
+    """Sound design: a whoosh on every scene change, impacts on reveals, pops on bubbles and list items, a riser into the twist."""
+    ev = []
+    sc = script["scenes"]
+    for i, s in enumerate(sc):
+        st, t = s["start"], s.get("type")
+        if i > 0:
+            ev.append((max(0, st - 0.12), "whoosh" if i % 2 else "whoosh2"))
+        if s.get("riser"):
+            ev.append((max(0, st - 1.9), "riser"))
+        if i == 0 and s.get("title"):
+            ev.append((st + 0.22, "impact"))
+        if s.get("bubble"):
+            ev.append((st + 0.18, "pop"))
+        if t == "number":
+            ev.append((st + _cue(s, words, s.get("cue"), 0.2), "impact"))
+            ev.append((st + _cue(s, words, s.get("cue"), 0.2) + 1.3, "coin"))
+        if t == "collide":
+            ev.append((st + _cue(s, words, s.get("cue"), 3), "impact"))
+        if t == "cube":
+            ev.append((st + _cue(s, words, s.get("size_cue"), 2), "impact"))
+            if s.get("compare_cue"):
+                ev.append((st + _cue(s, words, s.get("compare_cue"), 3), "pop"))
+        if t == "breakdown":
+            for k, p in enumerate(s.get("parts", [])):
+                at = _cue(s, words, p.get("cue"), 0.45 + k * 0.55)
+                ev.append((st + at, "impact" if p.get("highlight") else "pop"))
+        if t == "chain":
+            for n in s.get("nodes", []):
+                if n.get("cue"):
+                    ev.append((st + _cue(s, words, n["cue"], 0.3), "impact" if n.get("state") == "no" else "pop"))
+        if t == "end":
+            ev.append((st + 0.3, "ding"))
+        for e in s.get("sfx", []):
+            ev.append((st + _cue(s, words, e.get("at"), 0), e["s"]))
+    return sorted((round(a, 3), n) for a, n in ev)
+
+def mix_sfx(events, duration, out_path):
+    kit = ROOT / "reels/sfx"
+    have = [(a, n) for a, n in events if (kit / f"{n}.mp3").exists()]
+    if not have:
+        return None
+    cmd = ["ffmpeg", "-y", "-loglevel", "error"]
+    parts = []
+    for k, (a, n) in enumerate(have):
+        cmd += ["-i", str(kit / f"{n}.mp3")]
+        ms = int(a * 1000)
+        parts.append(f"[{k}:a]aresample=44100,aformat=channel_layouts=stereo,volume={SFX_GAIN.get(n, .3)},adelay={ms}|{ms}[s{k}]")
+    mix = ";".join(parts) + ";" + "".join(f"[s{k}]" for k in range(len(have))) + f"amix=inputs={len(have)}:normalize=0:duration=longest,apad,atrim=0:{duration}[out]"
+    cmd += ["-filter_complex", mix, "-map", "[out]", "-ar", "44100", str(out_path)]
+    subprocess.run(cmd, check=True)
+    return out_path
+
 def mix_voice(clips, duration, out_path):
     """Lay each scene clip at its start time into one track."""
     if not clips:
@@ -255,12 +322,15 @@ def render(script_path, out_dir, use_voice=True, preview_frames=0, allow_sample=
     if data:
         script = fill_tokens(script, data)
     clips, words, duration = build_timeline(script, use_voice=use_voice)
-    reel = {"series_label": script.get("series_label", ""), "scenes": script["scenes"], "words": words, "duration": duration}
+    events = sfx_events(script, words)
+    reel = {"series_label": script.get("series_label", ""), "scenes": script["scenes"], "words": words, "duration": duration,
+            "impacts": [a for a, n in events if n == "impact"]}
     out_dir = Path(out_dir); out_dir.mkdir(parents=True, exist_ok=True)
     stem = Path(script_path).parent.name + "-" + Path(script_path).stem
     tmp = Path(tempfile.mkdtemp(prefix="reel-"))
     page_file = tmp / "reel.html"; page_file.write_text(make_html(reel))
     audio_file = mix_voice(clips, duration, tmp / "voice.wav") if clips else None
+    sfx_file = mix_sfx(events, duration, tmp / "sfx.wav") if not preview_frames else None
     with sync_playwright() as p:
         b = p.chromium.launch(args=["--disable-gpu-vsync"])
         pg = b.new_page(viewport={"width": 1080, "height": 1920}, device_scale_factor=1)
@@ -282,7 +352,14 @@ def render(script_path, out_dir, use_voice=True, preview_frames=0, allow_sample=
             want = script.get("music") or ""
             named = [m for m in music if m.stem == want]
             pick = named[0] if named else music[sum(map(ord, stem)) % len(music)]
-            cmd += ["-stream_loop", "-1", "-i", str(pick), "-filter_complex", "[1:a]loudnorm=I=-15:TP=-1.5:LRA=11,aresample=44100[v];[2:a]loudnorm=I=-15:TP=-1.5:LRA=11,aresample=44100,volume=0.09,afade=t=in:d=0.6,afade=t=out:st=%.2f:d=1.2[m];[v][m]amix=inputs=2:duration=first:dropout_transition=0:normalize=0[a]" % max(0, duration - 1.2), "-map", "0:v", "-map", "[a]"]
+            cmd += ["-stream_loop", "-1", "-i", str(pick)]
+            fx = "[2:a]loudnorm=I=-15:TP=-1.5:LRA=11,aresample=44100,volume=0.09,afade=t=in:d=0.6,afade=t=out:st=%.2f:d=1.2[m];" % max(0, duration - 1.2)
+            if sfx_file:
+                cmd += ["-i", str(sfx_file)]
+                fx += "[1:a]loudnorm=I=-15:TP=-1.5:LRA=11,aresample=44100[v];[3:a]aresample=44100[x];[v][m][x]amix=inputs=3:duration=first:dropout_transition=0:normalize=0,alimiter=limit=0.95[a]"
+            else:
+                fx += "[1:a]loudnorm=I=-15:TP=-1.5:LRA=11,aresample=44100[v];[v][m]amix=inputs=2:duration=first:dropout_transition=0:normalize=0[a]"
+            cmd += ["-filter_complex", fx, "-map", "0:v", "-map", "[a]"]
         else:
             cmd += ["-map", "0:v", "-map", "1:a"]
         mp4 = out_dir / f"{stem}.mp4"
@@ -297,6 +374,7 @@ def render(script_path, out_dir, use_voice=True, preview_frames=0, allow_sample=
         pg.evaluate(f"render({min(1.6, duration / 3)})"); pg.screenshot(path=str(cover), type="jpeg", quality=90)
         b.close()
     meta = {k: script.get(k) for k in ("id", "series", "title", "caption", "hashtags", "link", "slot_utc", "sources")}
+    meta["sfx_events"] = len(events)
     meta.update({"video": mp4.name, "cover": cover.name, "duration": duration, "voice": bool(clips), "data_as_of": data and data["as_of"], "data_live": data and data["live"]})
     (out_dir / f"{stem}.json").write_text(json.dumps(meta, indent=2, ensure_ascii=False))
     return mp4

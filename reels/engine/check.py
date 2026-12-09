@@ -4,9 +4,9 @@ Usage: python3 reels/engine/check.py reels/scripts/2026-12-10/*.json"""
 import json, re, sys
 from pathlib import Path
 
-TYPES = {"hook", "story", "breakdown", "chain", "collide", "earth", "number", "rows", "list", "statement", "compare", "gauge", "end"}
+TYPES = {"hook", "story", "breakdown", "chain", "collide", "earth", "cube", "number", "rows", "list", "statement", "compare", "gauge", "end"}
 CAST = {"tally", "mira", "dev", "karim", "aisha", "sam", "leo", "ada", "omar", "yuki", "narrator"}
-SETTINGS = {"shop", "home", "market", "stadium", "lab", "space"}
+SETTINGS = {"shop", "home", "market", "stadium", "lab", "space", "vault"}
 BANNED = [r"\bbuy now\b", r"\bsell now\b", r"\byou should (buy|sell)\b", r"\btime to (buy|sell)\b", r"\b(will|is going to|set to) (rise|fall|soar|crash|climb|drop)\b",
           r"\bguarantee", r"\bprediction\b", r"\bforecast says\b", r"\bAI\b", r"artificial intelligence", r"\bdon'?t miss\b", r"\bsecret\b", r"\bshocking\b", r"\bto the moon\b", "—", "–"]
 REQ = ["id", "series", "series_label", "title", "lesson", "surprise", "scenes", "caption", "hashtags", "link", "sources"]
