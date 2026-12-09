@@ -3,9 +3,9 @@
   "BD": {
     "currency": "BDT",
     "body": "Bangladesh Jewellers Association (BAJUS)",
-    "source_url": "https://www.bajus.org/gold-price",
-    "announced": "2026-12-06",
-    "updated": "2026-12-06T09:00:00Z",
+    "source_url": "https://thereport.live/business/gold-prices-jump-by-tk-6823-per-bhori-in-bangladesh/43069",
+    "announced": "2026-12-05",
+    "updated": "2026-12-09T13:30:27Z",
     "gold": {
       "22": 17955,
       "21": 17145,
@@ -39,25 +39,25 @@
   "PK": {
     "currency": "PKR",
     "body": "All Pakistan Sarafa Gems and Jewellers Association",
-    "source_url": "https://www.nation.com.pk/09-Dec-2026/gold-prices-rise-rs1-200-per-tola",
-    "announced": "2026-12-08",
-    "updated": "2026-12-09T03:25:42Z",
+    "source_url": "https://www.app.com.pk/business/gold-prices-decline-by-rs2100-per-tola-2/",
+    "announced": "2026-12-09",
+    "updated": "2026-12-09T13:30:27Z",
     "gold": {
-      "24": 34340,
-      "22": 31479
+      "24": 34159,
+      "22": 31314
     }
   },
   "AE": {
     "currency": "AED",
-    "body": "Dubai Jewellery Group (reported by Khaleej Times)",
-    "source_url": "https://www.khaleejtimes.com/business/gold-prices-in-dubai-recover-some-of-mondays-losses",
-    "announced": "2026-12-08",
-    "updated": "2026-12-09T03:25:42Z",
+    "body": "Dubai Gold and Jewellery Group (reported by Gulf News)",
+    "source_url": "https://gulfnews.com/gold-forex",
+    "announced": "2026-12-09",
+    "updated": "2026-12-09T13:30:27Z",
     "gold": {
-      "24": 455,
-      "22": 421.25,
-      "21": 404,
-      "18": 346.25
+      "24": 454,
+      "22": 420.5,
+      "21": 403.25,
+      "18": 345.5
     }
   }
 }
