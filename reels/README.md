@@ -1,4 +1,7 @@
-# Reels: 25 English reels a day
+# Reels
+
+> **Standard from 9 December 2026 (owner):** every reel teaches one surprising, true thing through a story; over 30 seconds (85 to 165 spoken words); international; never promotional (soft sign-off end card only); one reel at a time, checked twice; music bed at 9% under a 100% voice. Reference reel: `scripts/samples/06.json`. New fields: `lesson`, `surprise` (required), `music` (curious, cinematic or upbeat). New cast: leo, ada, omar, yuki (characters may wear `"medal": true`). New settings: stadium, lab. New scene type `breakdown` (title, total, parts with label, note, grams, color, highlight). Old samples are in `scripts/retired/` and must not be copied.
+
 
 The reels team writes 25 scripts a day; GitHub Actions turns each script into a branded 1080 x 1920 video with an ElevenLabs voice-over and word-by-word captions, four times a day, close to each reel's posting slot so prices are fresh.
 
