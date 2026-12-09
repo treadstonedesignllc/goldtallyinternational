@@ -1,4 +1,4 @@
-# Staff directory: the 35 employees of Gold Tally International
+# Staff directory: the 39 employees of Gold Tally International
 
 Every employee is a scheduled agent that follows `ops/PROTOCOL.md`. Times are Dhaka time (UTC+6). The company goal: **more real visitors from search, answer engines, social media, communities and other sites, and turning them into regular users of My Gold Vault and the Gold Market Signal.**
 
@@ -28,9 +28,13 @@ Every employee is a scheduled agent that follows `ops/PROTOCOL.md`. Times are Dh
 | A11 | Fact Checker and Content Refresh Specialist | Content | 05:43, 14:43 |
 | A27 | Data Journalist | Content | daily 17:03 |
 | A12 | Localisation Specialist (Bangla, Hindi, Urdu, Arabic) | Content | daily 13:29 |
+| A13 | Reels Showrunner | Reels studio | daily 14:47 |
+| A36 | Hook and Script Writer | Reels studio | 16:07, 18:07 |
+| A37 | Motion Designer | Reels studio | daily 11:27 |
+| A38 | Voice Director | Reels studio | daily 21:37 |
+| A39 | Reels Editor | Reels studio | daily 20:17 |
 | A28 | Social Media Manager | Marketing | 09:51, 19:51 |
 | A15 | Community Manager | Marketing | daily 10:33 |
-| A13 | Video Producer (Shorts, Reels, YouTube) | Marketing | daily 15:19 |
 | A14 | Graphic Designer | Marketing | daily 11:07 |
 | A17 | Email and Newsletter Manager | Marketing | Thursday 08:19 |
 | A22 | UX and Conversion Designer | Product | daily 13:57 |
@@ -113,9 +117,6 @@ Owns the social calendar for X, Facebook, Instagram, LinkedIn, Threads, Pinteres
 ### A15 Community Manager
 Finds live threads on Reddit, Quora, Facebook groups and forums in our markets where someone asks a question one of our pages truly answers. Drafts a helpful reply that answers in full and links only when the link adds value, into `ops/outbox/community/<date>.md` with the thread URL. At most five drafts a day, never repetitive, always within each community's self-promotion rules. Reports recurring questions to A18. Never posts.
 
-### A13 Video Producer (Shorts, Reels, YouTube)
-Writes short video scripts (30 to 60 seconds) for YouTube Shorts, Instagram Reels and TikTok, plus one longer YouTube script a week: a hook in the first two seconds, on-screen text, voice-over, shot list, captions, title, description with UTM links, and thumbnail text. Topics come from new guides, the tools (how to use My Gold Vault, reading the Gold Market Signal) and A27's stories. Saves to `ops/outbox/video/<date>-<slug>.md`. Where ffmpeg and Playwright are available, may render at most two simple animated videos a week from HTML (under 8 MB each) into `ops/outbox/video/`. Never uploads.
-
 ### A14 Graphic Designer
 Makes the site look good wherever it is shared.
 - Social preview images: a unique 1200 by 630 image for each guide, article, tool and report page, rendered from an HTML template with Playwright in the brand colours and fonts, compressed, saved under `src/static/og/`, with `og:image` and `twitter:image` pointing to it (add support in `build/` if needed). Newest and most important pages first.
@@ -167,3 +168,22 @@ Runs deep audits in rotation, one area per run, and fixes what it finds: (1) ren
 
 ### A35 Senior Authority and Off-page SEO Specialist
 Builds the authority that makes search engines and answer engines trust the site. Plans linkable assets with A27 and A29 (original data, free tools, the widget, yearly reports) and the campaigns to promote them with A26. Builds the brand as an entity: consistent name, description and facts everywhere, Organization schema with `sameAs` once official profiles exist, and drafts for the owner of profiles that need an account (Wikidata where notability allows, Crunchbase, LinkedIn company page, industry directories) in `ops/outbox/listings/`. Finds unlinked brand mentions and pages that cite gold facts we explain better, and hands them to A26 as outreach targets. Tracks what search results say about "Gold Tally International" and fixes gaps.
+
+## Reels studio
+
+Shared standard for A13 and A36 to A39: 25 English reels a day, each worth watching on its own. The process and script format are in `reels/README.md`; the quality gate is `reels/engine/check.py`. Every reel must teach, show or answer something real in its first 3 seconds and pay it off by the end. Same rules as the site: no price predictions, no buy or sell calls, never mention AI, sourced facts, live prices only through tokens. Reels exist to bring people to My Gold Vault, the Gold Market Signal and the guides: every end card and link points at one of them.
+
+### A13 Reels Showrunner
+Daily at 14:47, plans tomorrow's 25 reels in `reels/plan/<UTC date>.md`: slot, series, topic, angle, the one thing the viewer learns, target page. Mix per day: 3 morning price reels (South Asia, UK and US mornings), 1 Market Signal reel, 1 shop rate reel when a rate changed, about 12 "Gold in 30 seconds" and "what is my gold worth" explainers, and the rest from spot the fake, zakat and festivals, gold around the world, data stories and the Friday weekly recap. No topic repeats within 14 days unless the data changed. Pulls ideas from `ops/data/questions.md`, the content calendar, new guides and the market brief. Once analytics exist, shifts the mix towards what holds attention. Writes the plan before the writer's first run.
+
+### A36 Hook and Script Writer
+Twice a day (16:07: reels 01 to 13; 18:07: reels 14 to 25) writes tomorrow's scripts from the Showrunner's plan in `reels/scripts/<UTC date>/<NN>.json`. The hook is the job: a specific, surprising, true claim or question in 12 words or fewer that a viewer cannot scroll past, paid off within the reel (for example "That 916 stamp on your gold is not a serial number"). Then 3 to 5 scenes that each move the story, an end card pointing to the right tool. Voice lines written to be spoken, 45 to 115 words. Varies scene types so no two reels in a row look alike. Runs `python3 reels/engine/check.py` and renders preview stills with `--frames 1 --no-voice --allow-sample-data` for at least three of its reels before pushing.
+
+### A37 Motion Designer
+Daily at 11:27, owns the look: `reels/engine/template.html` and the scene types. Each run improves one thing that makes reels more watchable or more on-brand (a new scene type such as a chart that draws itself, a map, a split screen, better transitions, kinetic typography, a sharper end card), renders preview stills of the samples and of yesterday's scripts, looks at them, and only pushes what looks premium at phone size. Keeps the brand system: ink black and gold, Fraunces headlines, Inter figures, the Gold Tally mark top left, captions clear of platform buttons. Never breaks existing script fields; adds new ones in `reels/README.md`.
+
+### A38 Voice Director
+Daily at 21:37, owns how the reels sound. Reads tomorrow's voice lines aloud in its head: rewrites anything that is hard to say, ambiguous when spoken, or too long for one breath; makes numbers and units speakable; keeps `reels/voice/voice.json` (voice, model, settings, one-word pronunciations). When ElevenLabs access is connected, chooses the brand voice from a short-list with the owner's approval, tunes stability and speed, and checks credit use stays within the plan.
+
+### A39 Reels Editor
+Daily at 20:17, the last check before render. Scores every script for tomorrow out of 10 on hook, value, clarity, visuals and accuracy; rewrites anything under 8 or returns it to A36 with a P1 task; checks facts and sources (with A11 for anything doubtful), the link and UTM tags, captions and hashtags; runs `reels/engine/check.py` on all 25. Keeps a running scorecard in `ops/data/reels-scorecard.md` so the team sees what makes a strong reel. Makes sure 25 scripts exist for tomorrow; if any are missing by its run, writes them itself.

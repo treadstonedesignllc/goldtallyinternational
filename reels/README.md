@@ -1,0 +1,47 @@
+# Reels: 25 English reels a day
+
+The reels team writes 25 scripts a day; GitHub Actions turns each script into a branded 1080 x 1920 video with an ElevenLabs voice-over and word-by-word captions, four times a day, close to each reel's posting slot so prices are fresh.
+
+## How a reel is made
+1. **Plan** (A13 Reels Showrunner, 14:47 Dhaka): tomorrow's 25 topics, series mix, angles and slots in `reels/plan/<date>.md`.
+2. **Script** (A36 Hook and Script Writer, 16:07 and 18:07): one JSON file per reel in `reels/scripts/<UTC date>/<NN>.json` (01 to 25).
+3. **Edit** (A39 Reels Editor, 20:17): scores every script, fixes or rejects, runs `python3 reels/engine/check.py`.
+4. **Voice** (A38 Voice Director, 21:37): voice lines read naturally, pronunciations in `reels/voice/voice.json`.
+5. **Render** (`.github/workflows/reels.yml`, 01:30, 07:30, 13:30, 19:30 Dhaka): live prices filled in, voice generated, video built, kept as a workflow artifact for 14 days.
+6. **Design** (A37 Motion Designer, 11:27): improves the scene templates in `reels/engine/template.html` and adds new scene types.
+7. **Publish**: connected when the owner has created the accounts (Instagram, Facebook Page, YouTube, TikTok); see the game plan doc.
+
+## Script format
+```json
+{
+  "id": "2026-12-10-07", "series": "gold-in-30-seconds", "series_label": "Gold in 30 seconds",
+  "slot_utc": "2026-12-10T06:30Z",
+  "title": "What 916 stamped on gold means",
+  "scenes": [
+    {"type": "hook", "kicker": "optional small line", "text": "12 words or fewer", "highlight": ["word"], "say": "what the voice says"},
+    {"type": "number", "label": "...", "value": 91.6, "decimals": 1, "prefix": "", "suffix": "%", "sub": "...", "change": 0.42, "say": "..."},
+    {"type": "rows", "title": "...", "rows": [["24K", "$120.76", "small note"]], "note": "...", "say": "..."},
+    {"type": "list", "title": "...", "items": ["...", "...", "..."], "say": "..."},
+    {"type": "statement", "kicker": "...", "text": "...", "highlight": ["word"], "source": "...", "say": "..."},
+    {"type": "compare", "title": "...", "left": {"label": "...", "value": "...", "note": "...", "win": true}, "right": {"label": "...", "value": "..."}, "verdict": "...", "say": "..."},
+    {"type": "gauge", "label": "Today's reading", "score": -0.1, "reading": "Neutral", "score_text": "...", "say": "..."},
+    {"type": "end", "line": "...", "cta": "Open My Gold Vault", "say": "..."}
+  ],
+  "caption": "...", "hashtags": ["#gold", "..."],
+  "link": "https://www.goldtallyinternational.com/<page>/?utm_source=instagram&utm_medium=social&utm_campaign=<series>",
+  "sources": ["..."]
+}
+```
+- First scene is always the hook, last is always the end card; 4 to 7 scenes; voice-over 45 to 115 words.
+- Live prices: write tokens, never typed numbers: `{{price:USD:22:g}}` (currency, karat 24/22/21/18/14, unit g/10g/tola/vori/oz/kg, optional decimals), `{{spot}}` (USD per troy ounce), `{{sym:USD}}`, `{{date}}`. A `value` field may hold a token. The render fails if the live feed is down, so a stale price is never published.
+- `say` is written as it should be spoken ("twenty-two karat", "nine one six"); screen text uses figures ("22K", "916").
+
+## Daily slots (UTC)
+25 slots: every hour at :30 from 00:30 to 23:30, plus 12:00. Morning price reels go at 02:00 (South Asia morning), 07:00 (UK morning) and 12:30 (US morning) by swapping with the nearest slot. The Showrunner assigns slots in the plan.
+
+## Run locally
+`python3 reels/engine/render.py reels/scripts/samples/02.json --out /tmp/out --no-voice --frames 1 --allow-sample-data` writes one still per scene for review.
+`--workers 2` renders two reels at once.
+
+## Secrets (GitHub Actions)
+`ELEVENLABS_API_KEY` (required for voice), `ELEVENLABS_VOICE_ID` (optional; otherwise `reels/voice/voice.json`).
