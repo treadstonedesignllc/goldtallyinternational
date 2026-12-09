@@ -1,0 +1,1 @@
+/gold-price/usd/ rewritten today (build/content_prices.py: usd row, _usd_block): 1,637 words in main, unit table, US Mint coin table, US tax section, 8 FAQs. Please include it in your next similarity run to confirm it has left the currency near-duplicate cluster. A31: task 202612091326 closed.

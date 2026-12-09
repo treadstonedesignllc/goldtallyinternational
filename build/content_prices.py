@@ -30,12 +30,17 @@ def city_block(code=None):
     return f'<div class="sec-head"><div><h2>Gold rate by city</h2><p>Local shop rates, markets, units and taxes, with sources.</p></div></div><div class="chipgrid">{chips}</div><div class="mt2"></div>'
 
 CUR_PAGES = [
-    ("usd", "USD", "US dollars", "Gold price today in US dollars (USD)", "Gold price today in USD",
-     "Spot gold per ounce, gram and kilo in US dollars, by karat from 24K to 9K, with a price history chart.",
-     ["The international gold price is set in US dollars per troy ounce, so the USD price is the reference every other currency on Gold Tally International is converted from.",
-      "In the United States, 14K and 10K are the most common jewellery karats. Some buyers quote in pennyweight (1.555 g), which makes a price look larger than the same price per gram, so convert before you compare.",
-      "There is no federal sales tax. State and local sales tax on jewellery varies, and many states exempt investment bullion. Check your state's rules."],
-     [("Is the gold price per ounce a troy ounce?", "Yes. Gold is always priced per troy ounce of 31.1035 g, which is heavier than the everyday ounce of 28.35 g."),
+    ("usd", "USD", "US dollars", "Gold price per ounce today: spot gold in USD", "Gold price per ounce today (USD)",
+     "Spot gold per troy ounce, gram and kilo in US dollars, by karat from 24K to 9K, with a price history chart.",
+     ["<strong>The gold price per ounce is the spot price of one troy ounce (31.1035 g) of pure gold in US dollars.</strong> Gold is priced in dollars worldwide, so this is the reference every other currency on Gold Tally International is converted from. Coins, bars and jewellery sell above it because dealers add a premium, and buyers pay below it when they buy back.",
+      "Spot is the price for gold delivered now, as opposed to a futures price for gold delivered on a later date. No single body sets it. It moves almost around the clock with trading in the London over-the-counter market and on COMEX in New York, and price services publish it as a bid (what dealers pay), an ask (what they charge) and the middle of the two. See <a href='/guides/gold-spot-price-explained/'>gold spot price explained</a> for bid, ask and how quotes are built.",
+      "Two published references sit behind most US prices. The LBMA Gold Price is set twice each London working day, at 10:30 and 15:00 UK time, in US dollars per troy ounce, in an auction run by ICE Benchmark Administration (<a href='https://www.lbma.org.uk/prices-and-data/lbma-gold-price/lbma-gold-price' rel='noopener' target='_blank'>LBMA</a>). COMEX gold futures (symbol GC), run by CME Group, are quoted in US dollars and cents per troy ounce, in contracts of 100 troy ounces of gold of at least 995 fineness, and trade on CME Globex from Sunday evening to Friday afternoon US Central time with a daily one hour break (<a href='https://www.cmegroup.com/content/dam/cmegroup/market-regulation/files/gold-futures-and-options-fact-card.pdf' rel='noopener' target='_blank'>CME Group gold fact card</a>).",
+      "In the United States, 14K and 10K are the most common jewellery karats. Some buyers quote in pennyweight (1.555 g), which makes a price look larger than the same price per gram, so convert before you compare. The table below converts the ounce price into every unit you are likely to see."],
+     [("What is the price of 1 ounce of gold today?", "The board at the top of this page shows the live spot price of one troy ounce of pure gold in US dollars, with its update time. A 1 oz coin or bar costs that price plus the dealer's premium, and a dealer buying it back pays less than spot."),
+      ("Is the gold price per ounce a troy ounce?", "Yes. Gold is always priced per troy ounce of 31.1035 g, which is about 10% heavier than the everyday (avoirdupois) ounce of 28.35 g. See <a href='/guides/troy-ounce-vs-ounce/'>troy ounce vs ounce</a>."),
+      ("What is the difference between the spot price and the futures price of gold?", "Spot is the price for gold delivered now. A COMEX futures price is for 100 troy ounces delivered in a set future month, so it often sits a little above spot, reflecting the cost of financing and storing gold until then."),
+      ("Why do dealers charge more than the spot price?", "Spot is a wholesale price for large bars. Coins and small bars cost more to make, ship and insure, and dealers add their margin. The gap is the premium over spot; our <a href='/guides/gold-premium-over-spot/'>premium guide</a> shows how to calculate it."),
+      ("How is gold taxed when you sell it in the US?", "The IRS treats physical gold as a collectible. According to IRS Topic 409, net capital gains from selling collectibles such as coins are taxed at a maximum 28% rate when held more than one year; gains on gold held one year or less are taxed as ordinary income. Confirm your own case with a tax adviser."),
       ("What is 14K gold worth per gram in USD?", "14K gold is 58.5% pure, so one gram is worth 58.5% of the 24K price per gram. The board above shows the figure.")]),
     ("gbp", "GBP", "British pounds", "Gold price today in British pounds (GBP)", "Gold price today in GBP",
      "Gold per gram, ounce and kilo in pounds sterling, for 24K, 22K, 18K, 14K and 9K, with history.",
@@ -433,7 +438,32 @@ def _try_block():
             f'<p>Example figure only: if pure gold is {ex:,} lira per gram, a çeyrek ziynet\'s {c:.3f} g of pure gold is worth {c:.3f} × {ex:,} = {c * ex:,.0f} lira. A shop asking more is charging a premium; a shop offering less when it buys back is taking a spread. The same method works for a 22 ayar bilezik: weight × 22 ÷ 24 × the pure gold gram rate gives the gold value, and the rest of the price is işçilik. The board at the top of this page shows today\'s spot-based gram price in lira. For buying steps, see <a href="/guides/how-to-buy-gold-in-turkey/">how to buy gold in Turkey</a> and <a href="/guides/22k-vs-24k-gold/">22K vs 24K gold</a>.</p>')
 
 
-EXTRA = {"bdt": _bajus_block, "inr": lambda: _national_block("inr"), "pkr": lambda: _national_block("pkr"), "aed": lambda: _national_block("aed"), "try": _try_block}
+_US_COINS = [("American Eagle (gold)", "22 karat: 91.67% gold, 3% silver, copper", "1 oz, 1/2 oz, 1/4 oz, 1/10 oz", "$50, $25, $10, $5"),
+             ("American Buffalo (gold)", "24 karat: 99.99% gold", "1 oz", "$50")]
+
+
+def _usd_block():
+    """Unit table, US Mint bullion coins and US tax rules for /gold-price/usd/."""
+    import figs
+    ex = figs.SPOT
+    units = [("1 troy ounce", "× 1", ex), ("1 gram", "÷ 31.1035", ex / OZT_G), ("1 pennyweight (1.555 g)", "÷ 20", ex / 20),
+             ("1 kilogram", "× 32.1507", ex * 1000 / OZT_G), ("1 avoirdupois ounce (28.35 g)", "× 0.9115", ex * 28.349523125 / OZT_G),
+             ("1 COMEX contract (100 oz)", "× 100", ex * 100)]
+    urows = "".join(f'<tr><th scope="row">{u}</th><td>{f}</td><td>${v:,.2f}</td></tr>' for u, f, v in units)
+    crows = "".join(f'<tr><th scope="row">{n}</th><td>{a}</td><td>{b}</td><td>{c}</td></tr>' for n, a, b, c in _US_COINS)
+    return (f'<h2>Gold price per ounce in other units</h2>'
+            f'<p>Example figure only: the table uses a spot price of ${ex:,.2f} per troy ounce to show the arithmetic. Apply the same factor to today\'s price on the board above, or use the <a href="/tools/gold-unit-converter/">gold unit converter</a>.</p>'
+            f'<div class="tbl-wrap"><table class="tbl"><caption>Converting the price of a troy ounce of pure gold (example spot ${ex:,.2f})</caption><thead><tr><th scope="col">Unit</th><th scope="col">From the ounce price</th><th scope="col">Example value</th></tr></thead><tbody>{urows}</tbody></table></div>'
+            f'<h2>US Mint gold bullion coins</h2>'
+            f'<p>The United States Mint strikes two gold bullion coins, and their weight, content and purity are guaranteed by the US Government (<a href="https://www.usmint.gov/coins-precious-metal-coins/bullion-coin-programs/" rel="noopener" target="_blank">US Mint bullion coin programs</a>). Each size is named for the fine gold it contains, so a 1 oz American Eagle holds one troy ounce of gold in a heavier 22 karat coin. The face value is legal tender value only and far below the gold value.</p>'
+            f'<div class="tbl-wrap"><table class="tbl"><caption>US Mint gold bullion coins (US Mint)</caption><thead><tr><th scope="col">Coin</th><th scope="col">Composition</th><th scope="col">Sizes (gold content)</th><th scope="col">Face values</th></tr></thead><tbody>{crows}</tbody></table></div>'
+            f'<p>Dealers sell both above spot. See <a href="/guides/how-to-buy-gold-coins/">how to buy gold coins</a> and <a href="/guides/how-to-sell-gold-coins/">how to sell gold coins</a>.</p>'
+            f'<h2>Tax on gold in the United States</h2>'
+            f'<p><strong>Federal tax on gains.</strong> IRS Publication 550 lists metal such as gold, silver and platinum bullion, and coins, as collectibles. According to <a href="https://www.irs.gov/taxtopics/tc409" rel="noopener" target="_blank">IRS Topic 409</a> (reviewed 9 November 2026), net capital gains from selling collectibles are taxed at a maximum rate of 28%, and an asset counts as long-term when held for more than one year. Short-term gains are taxed at ordinary income rates (<a href="https://www.irs.gov/pub/irs-pdf/p550.pdf" rel="noopener" target="_blank">IRS Publication 550, 2025</a>).</p>'
+            f'<p><strong>State sales tax.</strong> There is no federal sales tax, and the rules for bullion differ by state. According to a 2026 review by the <a href="https://taxfoundation.org/blog/state-sales-tax-gold-bullion/" rel="noopener" target="_blank">Tax Foundation</a>, 13 states and the District of Columbia do not fully exempt gold and silver bullion: Hawaii, Maine, New Mexico, Vermont, Washington and DC tax it in full, and California, Indiana, Maryland, Massachusetts, Minnesota, Nevada, New Jersey and New York exempt it only in part, for example above a minimum purchase. Washington ended its exemption on 1 January 2026. Where an exemption exists, its wording matters: Texas exempts gold, silver and numismatic coins and gold, silver and platinum bullion but not jewellery made from them (<a href="https://regulations.justia.com/states/texas/title-34/part-1/chapter-3/subchapter-o/section-3-336" rel="noopener" target="_blank">34 TAC §3.336</a>), and Colorado exempts refined precious metal bullion and coins that are legal tender (<a href="https://tax.colorado.gov/sites/default/files/documents/SUTT_Coins_and_Precious_Metal_Bullion_Feb_2025.pdf" rel="noopener" target="_blank">Colorado Department of Revenue, February 2025</a>). Rules change often, so check your state revenue department before you buy.</p>')
+
+
+EXTRA = {"usd": _usd_block, "bdt": _bajus_block, "inr": lambda: _national_block("inr"), "pkr": lambda: _national_block("pkr"), "aed": lambda: _national_block("aed"), "try": _try_block}
 
 
 UNITS = {"bdt": "gram and vori", "inr": "gram and 10 grams", "pkr": "tola and 10 grams", "npr": "tola and 10 grams",
@@ -442,6 +472,7 @@ UNITS = {"bdt": "gram and vori", "inr": "gram and 10 grams", "pkr": "tola and 10
 
 
 NAT_DESC = {
+    "usd": "Gold price per ounce today: live spot gold in US dollars per troy ounce, gram and kilo, how spot is set (LBMA, COMEX), US Mint coins and US tax rules.",
     "bdt": "Gold price in Bangladesh today: the BAJUS rate per vori and per gram for 22K, 21K, 18K and traditional gold, with VAT rules and the live world price.",
     "inr": "Gold rate in India today: the IBJA rate per gram and per 10 grams for 24K, 22K and 18K, with import duty, GST and the live world price in rupees.",
     "pkr": "Gold rate in Pakistan today: the sarafa rate per tola and per gram for 24K and 22K, with sales tax, karat maths and the live world price in rupees.",
