@@ -33,5 +33,13 @@ Method: built dist/site (149 pages); per page title, description, canonical, rob
 - Minor: /404.html canonical points to /404.html (noindex, harmless). /guides/gold-etfs-explained/ title 61 chars, /partners/ 63 (A19 territory, not changed).
 - Task 202612082324 (live redirects and public config): fetch refused again, marked blocked, retry next run.
 
+## 2026-12-09T17:23Z (run 4): area 3, internal link depth and orphans
+Method: built dist/site (150 pages, 148 in sitemap); BFS from / over all internal links, and again over links inside <main> only (no header, footer, nav); in-link counts; broken links; generic anchor text; internal nofollow; report chain.
+- Clean: every sitemap URL within 2 clicks of the homepage (1 at 0, 48 at 1, 99 at 2); 0 orphans, 0 unreachable, 0 broken internal links, 0 internal nofollow, 0 generic anchors ("here", "read more"). Content links alone reach 144 of 148 within 3 clicks; the other 4 are /about/ (footer on 149 pages) and the 2 bn pages (language link plus hreflang), all fine.
+- Guides: 75, each with 3 or more in-content links from other pages (34 with 10+), and each links to 5 or more other guides in its body. /guides/ lists all 75 (no cap in build.py). Reports form a prev/next chain and the hub lists all 4.
+- Watch: at 15 guides a day /guides/ passes about 500 links by mid-January; before that A31 should split it into cluster hubs so depth stays 2 and the hub stays usable.
+- Currency cluster re-run (A31, A33 request), 5-word shingle Jaccard on 43 /gold-price/ pages: USD 1,717 words, max 0.22 (left the cluster); TRY 1,396 words, 0.30; NPR 971 words, 0.42 (left). Pairs above 0.5: 358 (was 427). Still clustered: 25 currency pages at 0.61 to 0.71 (all under open tasks: A32 CA AU MY SG, THB HKD QAR OMR LKR; A03 the rest) and the 7 karat pages at 0.44 to 0.53 (A03 karat method tables, 15 Dec).
+- Task 202612082324: live fetch refused again (PROVENANCE_REQUIRED, permission not answered), still blocked.
+
 ## Next run
-Area 3: internal link depth and orphans. Retry the live redirect and public config check. Re-check area 1 and the currency cluster once fx-ref.json exists.
+Area 4: structured data validity at scale. Retry live redirect and public config check. Re-run the currency similarity after A32 and A03 batches and once fx-ref.json exists.
