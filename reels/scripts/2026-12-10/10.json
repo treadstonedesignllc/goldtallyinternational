@@ -4,6 +4,8 @@
   "series_label": "Gold stories",
   "slot_utc": "2026-12-10T09:30Z",
   "title": "Dev's friend says gold is cheaper in Dubai. Is it?",
+  "lesson": "Gold has one world price; what differs between Dubai and home is VAT, making charges, duty on arrival and card fees, so compare the full bill in one currency.",
+  "surprise": "A gram of pure gold costs the same in Dubai as anywhere: only the extras on top change.",
   "scenes": [
     {
       "type": "story",
@@ -134,9 +136,9 @@
     {
       "type": "end",
       "line": "Compare Dubai with your home price",
-      "cta": "Open Dubai vs Home",
+      "cta": "Follow for a new gold fact every day",
       "voice": "narrator",
-      "say": "Compare both free at Gold Tally International."
+      "say": "Now you know what to compare. Follow for a new gold fact every day."
     }
   ],
   "caption": "Gold has one international price, so a gram of pure gold is worth the same in Dubai as at home. What differs is what is added on top: the UAE charges 5% VAT on jewellery, souk shops compete on making charges, but customs duty at home, card fees and partial VAT refunds can cancel the saving. Compare the full bill in one currency. Story is illustrative. Dubai vs Home tool at the link in bio.",

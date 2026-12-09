@@ -3,15 +3,17 @@
   "series": "story",
   "series_label": "Gold stories",
   "slot_utc": "2026-12-10T17:30Z",
-  "title": "Dev's mother said one vori. Dev only knew grams.",
+  "title": "Dev's mother said one tola. Dev only knew grams.",
+  "lesson": "A tola is 11.6638 g and splits into 12 masha of about 0.972 g, each of 8 ratti; the ten tola bar weighs 116.638 g.",
+  "surprise": "The tola, still used from India to the Gulf, splits into masha and ratti, and a ten tola bar is one of the most traded gold bars in Dubai.",
   "scenes": [
     {
       "type": "story",
       "setting": "home",
       "camera": "punch",
-      "title": "Dev's mother said one vori. Dev only knew grams.",
+      "title": "Dev's mother said one tola. Dev only knew grams.",
       "highlight": [
-        "vori."
+        "tola."
       ],
       "characters": [
         {
@@ -26,7 +28,7 @@
         "type": "phone"
       },
       "voice": "narrator",
-      "say": "Dev's mother said one vori. Dev only knew grams."
+      "say": "Dev's mother said one tola. Dev only knew grams."
     },
     {
       "type": "story",
@@ -47,14 +49,14 @@
       "bubble": {
         "who": "dev"
       },
-      "say": "Mum wants a one vori chain for my sister. How much gold is a vori?"
+      "say": "Mum wants a one tola chain for my sister. How much gold is a tola?"
     },
     {
       "type": "story",
       "setting": "shop",
       "prop": {
         "type": "scale",
-        "label": "1 vori = 11.664 g"
+        "label": "1 tola = 11.6638 g"
       },
       "characters": [
         {
@@ -74,49 +76,49 @@
         "who": "karim"
       },
       "sticker": {
-        "text": "11.664 g"
+        "text": "11.66 g"
       },
-      "say": "One vori is eleven point six six four grams. Sixteen ana make one vori."
+      "say": "One tola is eleven point six six grams. Jewellers split it into twelve masha."
     },
     {
       "type": "rows",
-      "title": "Bangladesh gold units",
+      "title": "Traditional gold units",
       "rows": [
         [
-          "1 vori",
-          "11.664 g",
-          "16 ana"
+          "1 tola",
+          "11.6638 g",
+          "12 masha"
         ],
         [
-          "1 ana",
-          "0.729 g",
-          "6 rati"
+          "1 masha",
+          "0.972 g",
+          "8 ratti"
         ],
         [
-          "1 rati",
+          "1 ratti",
           "0.1215 g",
           "smallest unit"
         ],
         [
-          "1 tola",
-          "11.6638 g",
-          "India, Pakistan, Gulf"
+          "10 tola bar",
+          "116.638 g",
+          "Dubai, India, Pakistan"
         ]
       ],
-      "note": "A tola and a vori are almost the same",
+      "note": "A masha is just under one gram",
       "with": {
         "who": "tally",
         "expr": "confident",
         "pose": "point"
       },
       "voice": "tally",
-      "say": "One ana is zero point seven two nine grams. And a tola, used in India and Pakistan, is almost exactly a vori."
+      "say": "One masha is just under one gram, and eight ratti make one masha. The popular ten tola bar weighs a hundred and sixteen point six four grams."
     },
     {
       "type": "number",
-      "label": "1 vori of 22K gold, metal value today (BDT)",
-      "value": "{{price:BDT:22:vori}}",
-      "prefix": "৳",
+      "label": "1 tola of 22K gold, metal value today (USD)",
+      "value": "{{price:USD:22:tola}}",
+      "prefix": "$",
       "decimals": 0,
       "sub": "International price, before making charges",
       "burst": "coins",
@@ -126,26 +128,26 @@
         "pose": "point"
       },
       "voice": "tally",
-      "say": "At today's international price, one vori of twenty-two karat is worth {{price:BDT:22:vori}} taka in gold."
+      "say": "At today's international price, one tola of twenty-two karat holds {{sym:USD}}{{price:USD:22:tola}} of gold."
     },
     {
       "type": "end",
-      "line": "Add your gold in vori, tola or grams",
-      "cta": "Open My Gold Vault",
+      "line": "Add your gold in tola or grams",
+      "cta": "Follow for a new gold fact every day",
       "voice": "narrator",
-      "say": "Add yours in vori at Gold Tally International."
+      "say": "Now you know how much gold is in a tola. Follow for a new gold fact every day."
     }
   ],
-  "caption": "1 vori (bhori) = 11.664 g = 16 ana. 1 ana = 0.729 g = 6 rati. A tola is 11.6638 g, almost the same. Story is illustrative; the value is today's international metal price, before making charges. Add your gold in vori, tola or grams in My Gold Vault, free at the link in bio.",
+  "caption": "1 tola = 11.6638 g = 12 masha. 1 masha = 0.972 g = 8 ratti. A ten tola bar weighs 116.638 g. Story is illustrative; the value is today's international metal price, before making charges.",
   "hashtags": [
     "#gold",
-    "#vori",
-    "#bhori",
-    "#bangladesh",
-    "#22kgold",
-    "#tola"
+    "#tola",
+    "#goldunits",
+    "#india",
+    "#pakistan",
+    "#dubaigold"
   ],
-  "link": "https://www.goldtallyinternational.com/my-gold/?utm_source=instagram&utm_medium=social&utm_campaign=story-vori",
+  "link": "https://www.goldtallyinternational.com/my-gold/?utm_source=instagram&utm_medium=social&utm_campaign=story-tola",
   "sources": [
     "Gold Tally International: Gold facts and figures (goldtallyinternational.com/guides/gold-facts-and-figures/)",
     "xaus.com spot price",

@@ -4,6 +4,8 @@
   "series_label": "Morning price",
   "slot_utc": "2026-12-10T12:30Z",
   "title": "What one gram of gold costs as America wakes up",
+  "lesson": "US gold per gram by karat this morning, from the spot price per troy ounce; making charges and sales tax come on top at a jeweller, and sales tax rules differ by state.",
+  "surprise": "The spot price quoted on the news is for a troy ounce, 31.1 grams of pure gold, not for a gram of jewellery.",
   "scenes": [
     {
       "type": "hook",
@@ -27,7 +29,7 @@
         "pose": "point"
       },
       "voice": "tally",
-      "say": "Spot gold is {{sym:USD}}{{spot}} a troy ounce this morning."
+      "say": "Spot gold is {{sym:USD}}{{spot}} a troy ounce this morning. That is the price of thirty-one point one grams of pure gold."
     },
     {
       "type": "rows",
@@ -65,13 +67,13 @@
         "on",
         "top"
       ],
-      "say": "At a jeweller, making charges and sales tax come on top of this metal price."
+      "say": "At a jeweller, making charges and sales tax come on top of this metal price. Sales tax rules differ from state to state."
     },
     {
       "type": "end",
       "line": "Today's price in your currency",
-      "cta": "Live prices, free",
-      "say": "Follow it live at Gold Tally International."
+      "cta": "Follow for a new gold fact every day",
+      "say": "Now you know what a gram of gold is worth as America wakes up. Follow for a new gold fact every day."
     }
   ],
   "caption": "Gold price per gram this morning in US dollars, by karat, with spot per troy ounce. Metal value only: jewellers add making charges and sales tax. Live prices in 36 currencies at the link in bio.",

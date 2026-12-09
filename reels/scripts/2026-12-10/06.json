@@ -4,6 +4,8 @@
   "series_label": "Gold stories",
   "slot_utc": "2026-12-10T05:30Z",
   "title": "Sam's gold bar came sealed in a card. Is that proof?",
+  "lesson": "A sealed assay card is evidence, not proof: match it to the invoice and the bar, check the seal, use the refiner's verification tool, and raise problems before opening it.",
+  "surprise": "Fake assay cards exist, so a sealed card alone does not prove a bar is real.",
   "scenes": [
     {
       "type": "story",
@@ -104,9 +106,9 @@
     {
       "type": "end",
       "line": "Read any assay card in one minute",
-      "cta": "Read the assay card guide",
+      "cta": "Follow for a new gold fact every day",
       "voice": "narrator",
-      "say": "Read the full guide free at Gold Tally International."
+      "say": "Now you know: the card is evidence, not proof. Follow for a new gold fact every day."
     }
   ],
   "caption": "An assay card states the refiner, weight, fineness and usually a serial number. It is evidence, not proof: counterfeit cards exist. Match the card to your invoice and the bar, inspect the seal, and use the refiner's own verification tool where one exists. If anything differs, contact the seller before opening the card. Story is illustrative. Full guide at the link in bio.",

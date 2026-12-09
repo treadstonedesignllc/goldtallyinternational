@@ -4,6 +4,8 @@
   "series_label": "Gold stories",
   "slot_utc": "2026-12-10T04:30Z",
   "title": "Mira inherited her grandmother's gold. What is it worth?",
+  "lesson": "Inherited gold is valued by weight times purity times today's price (melt value), which is the floor; antiques, gem-set pieces and tax valuations need a professional valuer.",
+  "surprise": "Melt value is only the lowest sensible figure for inherited gold, not what an antique piece is worth.",
   "scenes": [
     {
       "type": "story",
@@ -108,14 +110,14 @@
         "pose": "point"
       },
       "voice": "tally",
-      "say": "Her forty-eight grams of bangles alone hold {{sym:USD}}{{worth:USD:22:48:0}} of gold today."
+      "say": "Her forty-eight grams of twenty-two karat bangles hold {{sym:USD}}{{worth:USD:22:48:0}} of gold today."
     },
     {
       "type": "end",
       "line": "Value inherited gold step by step",
-      "cta": "Read the guide",
+      "cta": "Follow for a new gold fact every day",
       "voice": "narrator",
-      "say": "Read the step by step guide free at Gold Tally International."
+      "say": "Now you know where to start. Follow for a new gold fact every day."
     }
   ],
   "caption": "To value inherited gold: list and photograph each piece, weigh it, read the karat, and multiply the pure gold weight by the price on the valuation date. That melt value is the lowest sensible figure. Antique, designer and gem set pieces, and values reported for tax, usually need a professional valuation; tax rules normally use the value on the date of death. Story is illustrative; the value updates live. Step by step guide at the link in bio.",

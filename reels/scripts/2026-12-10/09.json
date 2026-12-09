@@ -4,6 +4,8 @@
   "series_label": "What is my gold worth",
   "slot_utc": "2026-12-10T08:30Z",
   "title": "Work out your gold's value with one line of maths",
+  "lesson": "Gold value = weight x karat/24 x today's pure gold price per gram; a 6 g 18K ring holds 4.5 g of pure gold. That is melt value, before buyer margins, stones and making charges.",
+  "surprise": "One line of maths gives the gold value of any piece: a 6 g 18K ring holds exactly 4.5 g of pure gold.",
   "scenes": [
     {
       "type": "hook",
@@ -70,13 +72,13 @@
       "sticker": {
         "text": "MELT VALUE"
       },
-      "say": "That is the melt value. Buyers pay a share of it, and stones and making charges are not included."
+      "say": "That is the melt value: the gold alone. Buyers pay a share of it, and stones and making charges are not included."
     },
     {
       "type": "end",
       "line": "Any weight, any karat, any currency",
-      "cta": "Open the gold value calculator",
-      "say": "Work out yours free at Gold Tally International."
+      "cta": "Follow for a new gold fact every day",
+      "say": "Now you know the one line of maths. Follow for a new gold fact every day."
     }
   ],
   "caption": "Gold value = weight in grams x (karat ÷ 24) x today's price of a gram of pure gold. A 6 g 18K ring holds 4.5 g of pure gold. That is melt value: buyers pay a share of it, and stones and making charges are not included. The value shown updates live. Gold value calculator at the link in bio.",

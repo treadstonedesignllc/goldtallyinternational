@@ -4,6 +4,8 @@
   "series_label": "Gold stories",
   "slot_utc": "2026-12-10T14:30Z",
   "title": "Two necklaces looked identical. One held 4.8% more gold.",
+  "lesson": "916 is 22K (91.67% gold) and 875 is 21K (87.5%), so a 916 piece holds about 4.8% more gold at the same weight; compare price per gram of the same karat.",
+  "surprise": "Two necklaces of the same weight and design can hold different amounts of gold, and only the stamp tells you.",
   "scenes": [
     {
       "type": "story",
@@ -88,15 +90,15 @@
     },
     {
       "type": "compare",
-      "title": "Per gram today, metal value (BDT)",
+      "title": "Per gram today, metal value (USD)",
       "left": {
         "label": "916 = 22K",
-        "value": "৳{{price:BDT:22:g}}",
+        "value": "{{sym:USD}}{{price:USD:22:g}}",
         "note": "91.67% gold"
       },
       "right": {
         "label": "875 = 21K",
-        "value": "৳{{price:BDT:21:g}}",
+        "value": "{{sym:USD}}{{price:USD:21:g}}",
         "note": "87.5% gold"
       },
       "verdict": "Same weight, less gold, lower price.",
@@ -106,7 +108,7 @@
         "pose": "point"
       },
       "voice": "tally",
-      "say": "Nine one six is twenty-two karat, nearly ninety-two percent gold. Eight seven five is twenty-one karat, eighty-seven and a half. Same weight, less gold."
+      "say": "Nine one six is twenty-two karat: nearly ninety-two percent gold. Eight seven five is twenty-one karat: eighty-seven and a half. Same weight, less gold."
     },
     {
       "type": "story",
@@ -132,9 +134,9 @@
     {
       "type": "end",
       "line": "Turn any stamp into a karat and a value",
-      "cta": "Open the karat converter",
+      "cta": "Follow for a new gold fact every day",
       "voice": "narrator",
-      "say": "Check any stamp free at Gold Tally International."
+      "say": "Now you know why the stamp comes before the price. Follow for a new gold fact every day."
     }
   ],
   "caption": "916 means 22 karat, 91.67% gold. 875 means 21 karat, 87.5% gold. A gram of 22K holds about 4.8% more gold than a gram of 21K, so compare prices for the same karat. Story is illustrative; figures are today's international metal value, before making charges. Read any stamp free at the link in bio.",
@@ -143,8 +145,8 @@
     "#22kgold",
     "#21kgold",
     "#hallmark",
-    "#bangladesh",
-    "#bridaljewellery"
+    "#bridaljewellery",
+    "#goldjewellery"
   ],
   "link": "https://www.goldtallyinternational.com/tools/karat-purity-converter/?utm_source=instagram&utm_medium=social&utm_campaign=story-916-875",
   "sources": [

@@ -4,6 +4,8 @@
   "series_label": "Spot the fake",
   "slot_utc": "2026-12-10T15:30Z",
   "title": "Why tungsten is the fake gold bar problem",
+  "lesson": "Tungsten is 99.6% as dense as gold, so a gold-plated tungsten bar can weigh and measure right; buy from trusted sources, check the maker's specification and test anything doubtful.",
+  "surprise": "Tungsten is so close to gold in density that a plated tungsten bar can pass a weight and size check.",
   "scenes": [
     {
       "type": "hook",
@@ -71,8 +73,8 @@
     {
       "type": "end",
       "line": "Every sign of a fake bar, in one guide",
-      "cta": "Read the fake bar guide",
-      "say": "Read the full guide free at Gold Tally International."
+      "cta": "Follow for a new gold fact every day",
+      "say": "Now you know why tungsten is the problem. Follow for a new gold fact every day."
     }
   ],
   "caption": "Tungsten is 99.6% as dense as gold, so a gold-wrapped tungsten bar can pass weight, size and magnet checks. How to protect yourself, from our guide to spotting fake gold bars. Full guide at the link in bio.",

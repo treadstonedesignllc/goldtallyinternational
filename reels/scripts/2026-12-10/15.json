@@ -4,6 +4,8 @@
   "series_label": "Gold stories",
   "slot_utc": "2026-12-10T13:30Z",
   "title": "Sam's one ounce gold coin weighs more than an ounce",
+  "lesson": "Gold is weighed in troy ounces of 31.10 g, about 9.7% heavier than the everyday ounce of 28.35 g, so weigh gold in grams and convert.",
+  "surprise": "A genuine one ounce gold coin reads about 1.1 ounces on a kitchen scale.",
   "scenes": [
     {
       "type": "story",
@@ -95,7 +97,7 @@
         "pose": "point"
       },
       "voice": "tally",
-      "say": "A troy ounce is thirty-one point one grams. A kitchen ounce is twenty-eight point three five. The troy ounce is nine point seven percent heavier."
+      "say": "A troy ounce is thirty-one point one grams. A kitchen ounce is twenty-eight point three five grams. So the troy ounce is nine point seven percent heavier."
     },
     {
       "type": "number",
@@ -116,9 +118,9 @@
     {
       "type": "end",
       "line": "Convert grams, ounces and tola",
-      "cta": "Open the unit converter",
+      "cta": "Follow for a new gold fact every day",
       "voice": "narrator",
-      "say": "Convert any unit free at Gold Tally International."
+      "say": "Now you know why your coin weighs more than an ounce. Follow for a new gold fact every day."
     }
   ],
   "caption": "A kitchen scale weighs in everyday ounces of 28.35 g. Gold is priced in troy ounces of 31.10 g, 9.7% heavier, so a real 1 oz coin reads about 1.1 oz. Story is illustrative; the price updates live. Convert any gold unit free at the link in bio.",

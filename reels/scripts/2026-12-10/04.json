@@ -4,6 +4,8 @@
   "series_label": "Gold in 30 seconds",
   "slot_utc": "2026-12-10T03:30Z",
   "title": "Pure 24K gold is too soft for everyday bangles",
+  "lesson": "22K is 22 parts gold to 2 parts alloy, which makes it far harder than 24K; it is the jewellery standard in South Asia and the Gulf.",
+  "surprise": "Pure 24K gold is too soft for bangles worn every day; just two parts in 24 of alloy fix that.",
   "scenes": [
     {
       "type": "hook",
@@ -68,8 +70,8 @@
     {
       "type": "end",
       "line": "22K or 24K: which suits what",
-      "cta": "Read the full guide",
-      "say": "Read the full guide free at Gold Tally International."
+      "cta": "Follow for a new gold fact every day",
+      "say": "Now you know why your bangles are twenty-two karat. Follow for a new gold fact every day."
     }
   ],
   "caption": "24K gold (999) is pure and soft, the usual form for bars and coins. 22K (916) is 91.67% gold with copper, silver or zinc, harder and the standard for bangles, chains and bridal sets in South Asia and the Gulf. One gram of 22K is worth 91.67% of a gram of 24K. Full guide at the link in bio.",

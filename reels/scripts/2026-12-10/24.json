@@ -4,6 +4,8 @@
   "series_label": "Gold around the world",
   "slot_utc": "2026-12-10T22:30Z",
   "title": "One tael of gold in Hong Kong is over 37 grams",
+  "lesson": "Gold units differ: a Hong Kong tael is 37.429 g, a Thai bullion baht 15.244 g and a tola 11.6638 g, so convert every quote to grams before comparing.",
+  "surprise": "One tael of gold in Hong Kong is over three times as heavy as a tola.",
   "scenes": [
     {
       "type": "hook",
@@ -32,15 +34,10 @@
           "Tola",
           "11.6638 g",
           "India, Pakistan, the Gulf"
-        ],
-        [
-          "Vori",
-          "11.664 g",
-          "Bangladesh"
         ]
       ],
       "note": "Thai jewellery uses 15.16 g per baht",
-      "say": "A Thai baht of gold bullion is fifteen point two four grams. A tola, from India to the Gulf, is eleven point six six grams, and a Bangladeshi vori is almost the same."
+      "say": "A Thai baht of gold bullion is fifteen point two four grams. A tola, used from India to the Gulf, is eleven point six six grams."
     },
     {
       "type": "number",
@@ -65,16 +62,16 @@
       "highlight": [
         "grams"
       ],
-      "say": "So when you compare gold prices between countries, convert every quote to grams first."
+      "say": "So when you compare gold prices between countries, convert every quote to grams first. Then the numbers finally line up."
     },
     {
       "type": "end",
       "line": "Convert tael, baht, tola and grams",
-      "cta": "Open the unit converter",
-      "say": "Convert any unit free at Gold Tally International."
+      "cta": "Follow for a new gold fact every day",
+      "say": "Now you know why a tael is not a tola. Follow for a new gold fact every day."
     }
   ],
-  "caption": "Gold units around the world: Hong Kong tael 37.429 g, Thai baht 15.244 g (bullion) or 15.16 g (jewellery), tola 11.6638 g, Bangladeshi vori 11.664 g. Convert any of them free at the link in bio.",
+  "caption": "Gold units around the world: Hong Kong tael 37.429 g, Thai baht 15.244 g (bullion) or 15.16 g (jewellery), tola 11.6638 g. Convert any of them free at the link in bio.",
   "hashtags": [
     "#gold",
     "#tael",

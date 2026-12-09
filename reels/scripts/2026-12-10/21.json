@@ -4,6 +4,8 @@
   "series_label": "Gold stories",
   "slot_utc": "2026-12-10T19:30Z",
   "title": "Sam paid more than the gold price for his coin. Normal?",
+  "lesson": "Every coin and bar costs a premium over spot; small items and coins cost more per gram; the gap between the buy and buy back price is the real cost.",
+  "surprise": "Making a one gram bar costs almost as much as making a much bigger one, so small gold costs more per gram.",
   "scenes": [
     {
       "type": "story",
@@ -111,7 +113,7 @@
         "pose": "point"
       },
       "voice": "tally",
-      "say": "Small items cost more per gram, because minting a one gram bar costs almost as much as a big one. Coins usually carry more than bars."
+      "say": "Small items cost more per gram, because making a one gram bar costs almost as much as making a big one. Coins usually carry more than bars."
     },
     {
       "type": "story",
@@ -138,9 +140,9 @@
     {
       "type": "end",
       "line": "What a fair premium looks like",
-      "cta": "Read the premium guide",
+      "cta": "Follow for a new gold fact every day",
       "voice": "narrator",
-      "say": "Read the full guide free at Gold Tally International."
+      "say": "Now you know why gold costs more than the gold price. Follow for a new gold fact every day."
     }
   ],
   "caption": "The premium over spot is how much more than its gold value a coin or bar costs: (price divided by the spot value of its pure gold, minus 1) x 100. Smaller items carry higher premiums per gram. Premiums shown are examples, not live quotes. Story is illustrative. Full guide at the link in bio.",

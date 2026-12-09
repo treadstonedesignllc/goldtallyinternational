@@ -4,6 +4,8 @@
   "series_label": "Gold stories",
   "slot_utc": "2026-12-10T07:30Z",
   "title": "Aisha's wedding bangle has a six-character code. She checked it.",
+  "lesson": "Indian hallmarked gold carries three marks: the BIS logo, the purity (such as 22K916) and a six-character HUID that can be checked in the BIS Care app.",
+  "surprise": "Every hallmarked piece in India has its own six-character code that anyone can check in a minute.",
   "scenes": [
     {
       "type": "story",
@@ -82,7 +84,7 @@
       "sticker": {
         "text": "HUID"
       },
-      "say": "Three marks: the BIS logo, the purity, twenty-two K nine one six, and the HUID, unique to this piece."
+      "say": "Three marks. The BIS logo. The purity: twenty-two K nine one six. And the HUID, unique to this piece."
     },
     {
       "type": "list",
@@ -112,9 +114,9 @@
     {
       "type": "end",
       "line": "Read every mark on Indian gold",
-      "cta": "Read the hallmark guide",
+      "cta": "Follow for a new gold fact every day",
       "voice": "narrator",
-      "say": "Read the full guide free at Gold Tally International."
+      "say": "Now you know how to check a hallmark in a minute. Follow for a new gold fact every day."
     }
   ],
   "caption": "Hallmarked gold jewellery sold in India carries three marks: the BIS logo, a purity grade such as 22K916, and a six character HUID unique to the piece. Check the HUID in the free BIS Care app under Verify HUID; the jeweller, purity and item should match your bill. Hallmarking is compulsory in 373 districts (Ministry of Consumer Affairs, December 2025). Story is illustrative. Full guide at the link in bio.",

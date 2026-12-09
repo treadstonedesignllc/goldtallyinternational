@@ -4,6 +4,8 @@
   "series_label": "What is my gold worth",
   "slot_utc": "2026-12-10T20:30Z",
   "title": "Dev's gold chain is only 58.5% gold. The buyer knew.",
+  "lesson": "14K, stamped 585, is 58.5% gold: 20 g holds 11.7 g of pure gold. Buyers pay different shares of melt value, so ask each one what share they pay.",
+  "surprise": "Two buyers can offer very different shares of the same melt value for the same chain.",
   "scenes": [
     {
       "type": "story",
@@ -115,14 +117,14 @@
         "pose": "point"
       },
       "voice": "tally",
-      "say": "One buyer pays sixty percent of melt value, another eighty-five. Ask every buyer what share they pay."
+      "say": "One buyer pays sixty percent of melt value, another pays eighty-five. Ask every buyer what share of melt value they pay, before you hand anything over."
     },
     {
       "type": "end",
       "line": "Know your gold's melt value before you sell",
-      "cta": "Open the gold value calculator",
+      "cta": "Follow for a new gold fact every day",
       "voice": "narrator",
-      "say": "Work out yours free at Gold Tally International."
+      "say": "Now you know what to ask before you sell. Follow for a new gold fact every day."
     }
   ],
   "caption": "14K gold is 58.5% pure, so a 20 g chain holds 11.7 g of gold. Buyers pay a share of that melt value, and the share varies widely, so ask every buyer what percentage of melt they pay for 14K. Story is illustrative; values update live. Gold value calculator at the link in bio.",

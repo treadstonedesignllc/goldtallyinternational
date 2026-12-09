@@ -4,6 +4,8 @@
   "series_label": "Gold stories",
   "slot_utc": "2026-12-10T12:00Z",
   "title": "Mira hid her gold in the freezer. Burglars check there first.",
+  "lesson": "Gold is safer in a fixed home safe, a bank box or a professional vault than hidden at home; check insurance for each, and keep photos and invoices somewhere else.",
+  "surprise": "The freezer is one of the first places burglars look, and a bank box is often not insured by the bank.",
   "scenes": [
     {
       "type": "story",
@@ -123,9 +125,9 @@
     {
       "type": "end",
       "line": "Home, bank box or vault: what each costs",
-      "cta": "Read the storage guide",
+      "cta": "Follow for a new gold fact every day",
       "voice": "narrator",
-      "say": "Read the full guide free at Gold Tally International."
+      "say": "Now you know where gold is really safe. Follow for a new gold fact every day."
     }
   ],
   "caption": "Bedrooms, freezers and drawers are the first places a burglar checks. The three main ways to store gold: a fixed safe at home (needs specific insurance), a bank safe deposit box (often not insured by the bank) or a professional vault (yearly fee, insurance usually included). Keep photos, invoices and serial numbers away from the gold. Story is illustrative. Full guide at the link in bio.",

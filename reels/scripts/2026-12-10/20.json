@@ -4,10 +4,12 @@
   "series_label": "Market Signal",
   "slot_utc": "2026-12-10T18:30Z",
   "title": "Gold pays no interest. That is why the Fed matters.",
+  "lesson": "Gold pays no interest, so holding it costs the interest you give up; the World Gold Council found gold's real return was much higher when US real rates were low.",
+  "surprise": "When US real rates were zero to 2.5%, gold returned 6.1% a year after inflation; above that, minus 0.6%.",
   "scenes": [
     {
       "type": "hook",
-      "kicker": "Gold Market Signal",
+      "kicker": "Interest rates and gold",
       "text": "Gold pays no interest. That is why the Fed matters.",
       "highlight": [
         "no",
@@ -38,11 +40,11 @@
         "value": "-0.60%"
       },
       "verdict": "World Gold Council analysis, 2021",
-      "say": "The World Gold Council found gold returned six point one percent a year after inflation when US real rates were zero to two and a half percent, and minus zero point six above that."
+      "say": "The World Gold Council found gold returned six point one percent a year after inflation when US real rates were zero to two and a half percent. Above that, minus zero point six."
     },
     {
       "type": "list",
-      "title": "What our Signal weighs",
+      "title": "What else moves gold",
       "items": [
         "US interest rates",
         "Treasury yields and the dollar",
@@ -55,23 +57,22 @@
         "pose": "point"
       },
       "voice": "tally",
-      "say": "Our Gold Market Signal weighs rates, yields and the dollar, central bank buying, fund flows and the news."
+      "say": "Analysts also watch bond yields and the dollar, central bank buying, fund flows and the news."
     },
     {
       "type": "statement",
       "kicker": "Not a forecast",
-      "text": "A reading of today's forces, never a buy or sell call.",
+      "text": "It explains the moves. It does not predict them.",
       "highlight": [
-        "today's",
-        "forces,"
+        "explains"
       ],
-      "say": "It is a reading of today's forces, not a forecast."
+      "say": "None of this says where gold goes next. It explains why rate news moves the price."
     },
     {
       "type": "end",
-      "line": "See today's reading after the Fed decision",
-      "cta": "Open the Market Signal",
-      "say": "See today's reading at Gold Tally International."
+      "line": "Now you know why the Fed matters to gold",
+      "cta": "Follow for a new gold fact every day",
+      "say": "Now you know why the Fed matters. Follow for a new gold fact every day."
     }
   ],
   "caption": "Gold pays no interest, so interest rates change the cost of holding it. World Gold Council analysis (2021) of data since 1970: average real return of 6.10% a year when US real rates were 0% to 2.5%, minus 0.60% above 2.5%. The Gold Market Signal reads today's forces; it is not a forecast or advice. Full reading at the link in bio.",

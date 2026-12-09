@@ -4,6 +4,8 @@
   "series_label": "Gold stories",
   "slot_utc": "2026-12-10T21:30Z",
   "title": "Part of what Aisha paid for her necklace never comes back",
+  "lesson": "When you sell jewellery, only the gold comes back; making charges and tax are gone the day you buy. Making charges are quoted four ways, so turn each into one number.",
+  "surprise": "The making charge and the tax on a necklace never come back when you sell it.",
   "scenes": [
     {
       "type": "story",
@@ -90,7 +92,7 @@
         [
           "Percentage",
           "of the gold value",
-          "India, Bangladesh"
+          "India, Pakistan"
         ],
         [
           "Per gram",
@@ -141,9 +143,9 @@
     {
       "type": "end",
       "line": "See the full bill before you pay",
-      "cta": "Open the jewellery calculator",
+      "cta": "Follow for a new gold fact every day",
       "voice": "narrator",
-      "say": "Work out the real bill free at Gold Tally International."
+      "say": "Now you know which part of the bill comes back. Follow for a new gold fact every day."
     }
   ],
   "caption": "A jewellery bill is gold value plus making charge plus tax. When you sell, buyers pay for the gold only. Making charges are quoted four ways, so convert each to a percentage of gold value or an amount per gram to compare. Story is illustrative. Jewellery price calculator at the link in bio.",

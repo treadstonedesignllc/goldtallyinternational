@@ -3,16 +3,18 @@
   "series": "morning-price",
   "series_label": "Morning price",
   "slot_utc": "2026-12-10T02:00Z",
-  "title": "What 22K gold is worth this morning across South Asia",
+  "title": "22K gold this morning in three currencies",
+  "lesson": "Gold has one world price, quoted per 10 g in India, per tola in Pakistan and per gram in the UAE; shop rates add duty, tax, premium and making charges.",
+  "surprise": "The same gold is quoted in three different units across one region, yet it is one world price.",
   "scenes": [
     {
       "type": "hook",
       "kicker": "{{date}}",
-      "text": "What 22K gold is worth this morning across South Asia",
+      "text": "22K gold this morning, in three currencies",
       "highlight": [
         "22K"
       ],
-      "say": "Here is what twenty-two karat gold is worth this morning across South Asia."
+      "say": "Here is what twenty-two karat gold is worth this morning, in three currencies."
     },
     {
       "type": "number",
@@ -27,17 +29,12 @@
         "pose": "point"
       },
       "voice": "tally",
-      "say": "Spot gold is {{sym:USD}}{{spot}} a troy ounce this morning."
+      "say": "Spot gold is {{sym:USD}}{{spot}} a troy ounce this morning. A troy ounce is about thirty-one grams."
     },
     {
       "type": "rows",
       "title": "22K gold, metal value today",
       "rows": [
-        [
-          "Bangladesh",
-          "{{sym:BDT}}{{price:BDT:22:vori}}",
-          "per vori"
-        ],
         [
           "India",
           "{{sym:INR}}{{price:INR:22:10g}}",
@@ -47,10 +44,15 @@
           "Pakistan",
           "{{sym:PKR}}{{price:PKR:22:tola}}",
           "per tola"
+        ],
+        [
+          "UAE",
+          "{{sym:AED}}{{price:AED:22:g:2}}",
+          "per gram"
         ]
       ],
       "note": "International price, before duty, tax and making charges",
-      "say": "At the international price, that is {{price:BDT:22:vori}} taka a vori in Bangladesh, {{price:INR:22:10g}} rupees for ten grams in India, and {{price:PKR:22:tola}} rupees a tola in Pakistan."
+      "say": "At that price, ten grams of twenty-two karat is worth {{price:INR:22:10g}} rupees in India. One tola is {{price:PKR:22:tola}} rupees in Pakistan. And one gram is {{price:AED:22:g:2}} dirhams in the UAE."
     },
     {
       "type": "statement",
@@ -60,23 +62,23 @@
         "on",
         "top"
       ],
-      "say": "Shop rates differ, because each country adds its own duty, tax and premium. Making charges come on top."
+      "say": "These are metal values only. Shop rates differ, because each country adds its own duty, tax and premium. Making charges come on top."
     },
     {
       "type": "end",
       "line": "22K gold in your currency, live",
-      "cta": "Live prices, free",
-      "say": "Follow it live at Gold Tally International."
+      "cta": "Follow for a new gold fact every day",
+      "say": "Now you know today's gold price in three currencies. Follow for a new gold fact every day."
     }
   ],
-  "caption": "22K gold this morning at the international metal price: per vori in taka, per 10 g in Indian rupees and per tola in Pakistani rupees. Shop rates differ because each country adds duty, tax and a local premium, and jewellers add making charges. Live prices in 36 currencies at the link in bio.",
+  "caption": "22K gold this morning at the international metal price: per 10 g in Indian rupees, per tola in Pakistani rupees and per gram in UAE dirhams. Shop rates differ because each country adds duty, tax and a premium, and making charges come on top.",
   "hashtags": [
     "#goldprice",
     "#22kgold",
     "#goldrate",
-    "#bangladesh",
     "#india",
-    "#pakistan"
+    "#pakistan",
+    "#uae"
   ],
   "link": "https://www.goldtallyinternational.com/gold-price/22k/?utm_source=instagram&utm_medium=social&utm_campaign=morning-price-south-asia",
   "sources": [

@@ -4,6 +4,8 @@
   "series_label": "Gold stories",
   "slot_utc": "2026-12-10T02:30Z",
   "title": "Dev's two rings look the same. One has 28% more gold.",
+  "lesson": "18K is 75% gold (750) and 14K is 58.5% (585), so an 18K ring holds about 28% more gold; the extra alloy makes 14K harder.",
+  "surprise": "Two rings that look identical can differ by more than a quarter in the gold they contain.",
   "scenes": [
     {
       "type": "story",
@@ -98,7 +100,7 @@
         "pose": "point"
       },
       "voice": "tally",
-      "say": "Today a gram of eighteen karat holds {{sym:USD}}{{price:USD:18:g}} of gold, fourteen karat {{sym:USD}}{{price:USD:14:g}}. The extra alloy makes fourteen karat harder for everyday wear."
+      "say": "Today, the gold in one gram of eighteen karat is worth {{sym:USD}}{{price:USD:18:g}}. In fourteen karat, it is worth {{sym:USD}}{{price:USD:14:g}}. The extra alloy makes fourteen karat harder for everyday wear."
     },
     {
       "type": "story",
@@ -124,9 +126,9 @@
     {
       "type": "end",
       "line": "18K or 14K: price, wear and colour",
-      "cta": "Read the comparison",
+      "cta": "Follow for a new gold fact every day",
       "voice": "narrator",
-      "say": "Read the full comparison free at Gold Tally International."
+      "say": "Now you know what the karat really changes. Follow for a new gold fact every day."
     }
   ],
   "caption": "18K gold is 75% gold (750) and 14K is 58.5% (585), so 18K holds about 28% more gold per gram and has a richer colour, while 14K is harder and resists scratches. When sold, each is valued by its gold content. Story is illustrative; values update live. Full comparison at the link in bio.",

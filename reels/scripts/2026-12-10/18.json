@@ -4,6 +4,8 @@
   "series_label": "Gold stories",
   "slot_utc": "2026-12-10T16:30Z",
   "title": "Mira has 90 grams of gold. Only the pure gold counts.",
+  "lesson": "The zakat nisab of 85 g counts pure gold: 90 g of 22K holds about 82.5 g, so about 92.7 g of 22K is needed to reach it; schools differ on worn jewellery and on the nisab.",
+  "surprise": "Ninety grams of 22K gold is below the 85 gram nisab, because only the pure gold counts.",
   "scenes": [
     {
       "type": "story",
@@ -120,9 +122,9 @@
     {
       "type": "end",
       "line": "Work out zakat on your gold, step by step",
-      "cta": "Open the zakat calculator",
+      "cta": "Follow for a new gold fact every day",
       "voice": "narrator",
-      "say": "Work yours out free at Gold Tally International."
+      "say": "Now you know why only the pure gold counts. Follow for a new gold fact every day."
     }
   ],
   "caption": "The gold nisab of 85 g (some bodies use 87.48 g) is pure gold, so 22K jewellery needs about 92.72 g to reach it. Zakat is 2.5% of qualifying gold held for a lunar year. Schools differ on worn jewellery and on the gold or silver nisab: confirm with a scholar you trust. Story is illustrative. Step-by-step calculator at the link in bio.",

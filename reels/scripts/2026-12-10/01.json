@@ -4,6 +4,8 @@
   "series_label": "Gold stories",
   "slot_utc": "2026-12-10T00:30Z",
   "title": "Aisha's gold necklace is fading at the clasp. Why?",
+  "lesson": "GP means gold plated, a thin film over base metal; gold filled (US) is at least 1/20 gold by weight; vermeil is gold over sterling silver; only solid gold, stamped 375 to 999, keeps its gold value.",
+  "surprise": "A GP tag means the necklace was never solid gold: it is a thin film of gold over brass, copper or steel.",
   "scenes": [
     {
       "type": "story",
@@ -107,7 +109,7 @@
         "pose": "point"
       },
       "voice": "tally",
-      "say": "Gold filled has a thick layer, at least one twentieth of the weight in the US. Vermeil is gold over sterling silver. Only solid gold, stamped three seven five to nine nine nine, keeps its full gold value."
+      "say": "In the US, gold filled means a thicker layer: at least one twentieth of the weight. Vermeil is gold over sterling silver. Only solid gold, stamped with a number from three seven five to nine nine nine, keeps its full gold value."
     },
     {
       "type": "story",
@@ -133,9 +135,9 @@
     {
       "type": "end",
       "line": "Plated, filled, vermeil or solid: know the difference",
-      "cta": "Read the full guide",
+      "cta": "Follow for a new gold fact every day",
       "voice": "narrator",
-      "say": "Read the full guide free at Gold Tally International."
+      "say": "Now you know: read the stamp, not the shine. Follow for a new gold fact every day."
     }
   ],
   "caption": "GP, GEP and HGE mean gold plated: a thin film of gold over base metal, with almost no gold value. Gold filled (GF) has a thicker layer, at least 1/20 of the weight under US rules. Vermeil is gold over sterling silver. Only solid gold, stamped 375 to 999 or 9K to 24K, keeps its full metal value. Story is illustrative. Full guide at the link in bio.",
