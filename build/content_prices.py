@@ -100,13 +100,17 @@ CUR_PAGES = [
       ("How do I convert the tola rate to a price per gram?", "Divide the tola rate by 11.6638. For the 10 gram rate, divide the tola rate by 1.16638."),
       ("How is the 22K rate worked out from the 24K tola rate?", "Multiply the 24K rate by 0.9167. For 21K multiply by 0.875, and for 18K by 0.75."),
       ("Why is the local tola rate different from Gold Tally International's figure?", "Gold Tally International converts the international spot price. Local rates add dealer premiums and reflect the exchange rate in the local market.")]),
-    ("bdt", "BDT", "Bangladeshi taka", "Gold price in Bangladesh today (BDT)", "Gold price in Bangladesh today",
-     "Gold price per gram and per bhori in taka for 22K, 21K and 18K, with history.",
-     ["In Bangladesh gold is sold per bhori (also written vori), the same weight as a tola, about 11.664 g. Retail rates are set by the Bangladesh Jewellers Association for 22K, 21K, 18K and traditional gold.",
-      "Retail rates include taxes and dealer margins, so they differ from the converted international price shown here.",
-      "Making charges are added per piece. Ask for the weight in grams and bhori on your receipt."],
-     [("How many grams is 1 bhori?", "About 11.664 grams, the same as one tola."),
-      ("Which karats are sold in Bangladesh?", "22K, 21K and 18K, plus traditional gold of lower purity.")]),
+    ("bdt", "BDT", "Bangladeshi taka", "Gold price in Bangladesh today: BAJUS rate per vori", "Gold price in Bangladesh today",
+     "The BAJUS gold rate per vori and per gram for 22K, 21K, 18K and traditional gold, with the live world price in taka and its history.",
+     ["The gold price in Bangladesh is the retail rate set by the Bangladesh Jewellers Association (BAJUS). One BAJUS rate applies nationwide, so shops in Dhaka, Chattogram and every other city start from the same figure for each grade. BAJUS announces it per vori (also written bhori) for four grades: 22K, 21K, 18K and traditional gold.",
+      "BAJUS reviews its rates against the price of local pure gold, which traders call tejabi gold, and the world market, and it can change them more than once in a week. A new rate usually takes effect from 10 am on the day it is announced, and national newspapers such as <a href='https://en.bonikbarta.com/business/Yuq9q56YITtzECF9' rel='noopener' target='_blank'>Bonik Barta</a> report each change. The official list is on the <a href='https://www.bajus.org/gold-price' rel='noopener' target='_blank'>BAJUS website</a>.",
+      "Since 18 June 2026 BAJUS has announced gold prices with VAT included. VAT on gold is now a fixed Tk 2,500 per vori instead of a percentage, and jewellers may not add VAT on gold separately. Making charges (mojuri) are added on top and depend on the design. Budgets can change the VAT rule, so confirm it with the National Board of Revenue.",
+      "The live board at the top of this page converts the international spot price to taka. It does not include VAT, the local pure gold premium or dealer margins, so it will not match the BAJUS rate. Use the BAJUS rate for shop prices and the board to follow the world price."],
+     [("What is the BAJUS gold price today?", "The table on this page shows the latest BAJUS rate we hold for 22K, 21K, 18K and traditional gold, per vori and per gram, with the date it took effect. BAJUS can change rates at short notice, so confirm the current figure on bajus.org before you buy."),
+      ("How do I convert the BAJUS rate per vori to a price per gram?", "Divide the rate per vori by 11.664. To go from a price per gram to a price per vori, multiply by 11.664. One vori is 16 ana, so one ana is 0.729 g."),
+      ("Is the gold price the same everywhere in Bangladesh?", "Yes. BAJUS rates apply nationwide. Shops differ in making charges and in the deduction they make when they buy gold back."),
+      ("Does the BAJUS rate include VAT?", "Yes. Since 18 June 2026 BAJUS gold rates include VAT, which is a fixed Tk 2,500 per vori. Making charges are extra."),
+      ("How many grams is 1 bhori?", "11.664 grams, the same as one tola.")]),
     ("cad", "CAD", "Canadian dollars", "Gold price today in Canadian dollars (CAD)", "Gold price today in CAD",
      "Gold per ounce, gram and kilo in Canadian dollars, from 24K to 10K, with history.",
      ["Canadian jewellery is most commonly 10K, 14K and 18K. The Royal Canadian Mint's Gold Maple Leaf is 99.99% pure.",
@@ -274,6 +278,37 @@ CUR_PAGES += [
 ]
 
 
+_VORI = 11.664
+_GRADES = [("22", "22K"), ("21", "21K"), ("18", "18K"), ("trad", "Traditional")]
+
+
+def _bajus_block():
+    """BAJUS national rate table for /gold-price/bdt/, read from src/static/data/local-rates.json at build time."""
+    import json, datetime
+    f = os.path.join(os.path.dirname(__file__), "..", "src", "static", "data", "local-rates.json")
+    try:
+        bd = json.load(open(f, encoding="utf-8"))["BD"]
+        d = datetime.date.fromisoformat(bd["announced"])
+    except Exception:
+        return ""
+    when = f"{d.day} {d.strftime('%B %Y')}"
+    rows = "".join(f'<tr><th scope="row">{lab}</th><td>Tk {round(bd["gold"][k] * _VORI):,}</td><td>Tk {bd["gold"][k]:,}</td></tr>' for k, lab in _GRADES if k in bd.get("gold", {}))
+    g22 = bd["gold"]["22"]
+    half = g22 * _VORI / 2
+    mk = half * 0.06
+    src = bd.get("source_url", "https://www.bajus.org/gold-price")
+    return f'''<h2>BAJUS gold rate per vori and per gram</h2>
+<p>Rates in force from {when}, VAT included, before making charges. Per vori figures are the per gram rate multiplied by 11.664. Source: <a href="{src}" rel="noopener" target="_blank">Bangladesh Jewellers Association (BAJUS)</a>.</p>
+<div class="tbl-wrap"><table class="tbl"><caption>BAJUS gold rates in force from {when}</caption><thead><tr><th scope="col">Grade</th><th scope="col">Per vori (bhori)</th><th scope="col">Per gram</th></tr></thead><tbody>{rows}</tbody></table></div>
+<p>This is a dated record, not a live price. BAJUS may have announced a newer rate since {when}.</p>
+<h2>Worked example: a half vori 22K ring</h2>
+<p>A half vori (8 ana) piece weighs 5.832 g. At the 22K rate of Tk {g22:,} per gram, the gold costs 5.832 × {g22:,} = Tk {half:,.0f}, VAT included. With an example making charge of 6%, Tk {mk:,.0f}, the bill comes to Tk {half + mk:,.0f}. Making charges differ by shop and design, so ask for yours as an amount in taka. The <a href="/tools/jewellery-price-calculator/">jewellery price calculator</a> does this sum for any weight.</p>
+<p>For where to buy in the capital, see the <a href="/guides/gold-rate-in-dhaka-today/">gold price in Dhaka</a> and <a href="/guides/gold-rate-in-chattogram-today/">gold price in Chattogram</a> pages, and our guide on <a href="/guides/how-to-buy-gold-in-bangladesh/">how to buy gold in Bangladesh</a>.</p>'''
+
+
+EXTRA = {"bdt": _bajus_block}
+
+
 UNITS = {"bdt": "gram and vori", "inr": "gram and 10 grams", "pkr": "tola and 10 grams", "npr": "tola and 10 grams",
          "lkr": "gram and sovereign (pawn)", "aed": "gram and tola", "sar": "gram", "hkd": "gram and tael", "thb": "gram and baht weight",
          "usd": "ounce and gram", "gbp": "gram and ounce", "try": "gram and ounce"}
@@ -297,7 +332,7 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
     fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     body = f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>{h1}</h1><p class="lede">{desc} Spot-based figures, before tax and making charges.</p></div><div class="art">{art.art_price()}</div></div></section>
 <section class="band" style="padding-top:clamp(28px,4vw,48px)"><div class="wrap" style="display:grid;gap:20px">{ui.board(True, code)}{ui.chart(code)}</div></section>
-<section class="band band-cream2"><div class="wrap two"><div class="prose"><h2>Buying and selling gold in {plural}</h2>{"".join(f"<p>{p}</p>" for p in paras)}
+<section class="band band-cream2"><div class="wrap two"><div class="prose"><h2>Buying and selling gold in {plural}</h2>{"".join(f"<p>{p}</p>" for p in paras)}{EXTRA[slug]() if slug in EXTRA else ""}
 <p>To price a piece of jewellery, use the <a href="/tools/jewellery-price-calculator/">jewellery price calculator</a>. To value gold you want to sell, use the <a href="/tools/gold-value-calculator/">gold value calculator</a>.</p></div>
 <div><h2 style="margin-bottom:12px">Questions</h2>{fq}</div></div></section>
 <section class="band"><div class="wrap">{city_block(code)}{{CGUIDES:{code}}}<div class="sec-head"><div><h2>Gold price in other currencies</h2><p>Or see <a href="/gold-price/">all 36 currencies</a> on one page.</p></div></div>

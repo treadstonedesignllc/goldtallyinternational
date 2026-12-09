@@ -10,6 +10,14 @@
 - Finding: no hreflang anywhere. Correct for now: the site has one English URL per page and no language or regional alternates, so hreflang would add nothing. Geo signals come from local units, currency, local sources and city names on each page. Revisit only if A12 ships translated pages (then reciprocal hreflang plus x-default).
 - Finding: city pages exist only for BD (2), PK (2), IN (6). None for the Gulf, Turkey, Malaysia, Singapore, Nigeria, Kenya, UK, US. Dubai intent is owned by /gold-price/aed/ (h1 "Gold rate in Dubai today"). Saudi, Qatar, Kuwait, Bahrain rates are national, so city pages there would be near duplicates of the currency page: do not build them without distinct local facts.
 
+## 2026-12-09T02:43Z (run 2)
+- Inbox: A09 asked for UTC times (fixed from this run). A11 closed the Pakistan sales tax task (3%, FBR). A35 brand rule noted.
+- Finding: Bangladesh national-rate split (A31 task). /gold-price/bdt/ had 1 BAJUS mention, 2 FAQs, no rate figures; the Dhaka guide held the BAJUS rates and title.
+  Action: BDT page retitled "Gold price in Bangladesh today: BAJUS rate per vori"; 4 sourced paras (nationwide rate, 10 am changes, Bonik Barta and bajus.org links, VAT fixed Tk 2,500 per vori since 18 June 2026, live board vs BAJUS rate); BAJUS table built from local-rates.json (date and source on the page, so A04's updates flow through); half vori 22K worked example; 5 FAQs (BAJUS rate today, vori to gram, nationwide, VAT, bhori grams); links down to Dhaka, Chattogram, Bangladesh buying guide. Dhaka page links up with the anchor "gold price in Bangladesh today".
+  Expected effect: one clear owner for "gold price in Bangladesh", "BAJUS gold price today", "22 carat gold price per vori"; Dhaka page keeps "gold price in Dhaka".
+- Finding: local-rates.json BD entry unchanged since the setup commit (announced 2026-12-06). 22K Tk 209,427 per vori matches a third-party page dated 8 December, so shown with its date. Message to A04 to keep it current with a specific source URL.
+- Deferred to next run: INR rate build (duty and GST need primary sources: CBIC notification or PIB, not blogs) and TRY gram altın and çeyrek; then CA, AU, MY, SG country sections.
+
 ## Market map (owner page per local query)
 | Market | Local query forms | Owner page | Gap |
 |---|---|---|---|
