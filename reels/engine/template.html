@@ -91,11 +91,11 @@ body{font-family:var(--sans);color:var(--cream);-webkit-font-smoothing:antialias
 .stitle .hl{color:var(--gold-l);font-style:italic}
 .sprop{position:absolute;width:340px;height:340px;left:370px;top:1090px;z-index:3;filter:drop-shadow(0 20px 40px rgba(0,0,0,.6)) drop-shadow(0 0 30px rgba(240,212,138,.35))}
 .sprop svg{width:100%;height:100%}
-.buddy{position:absolute;width:320px;height:416px;left:-10px;bottom:330px;z-index:6;transform-origin:50% 100%}
+.buddy{position:absolute;width:280px;height:364px;right:0px;bottom:330px;z-index:6;transform-origin:50% 100%}
 .buddy svg{width:100%;height:100%;overflow:visible}
 #wipe{position:absolute;top:-200px;bottom:-200px;width:900px;left:-1200px;z-index:30;background:linear-gradient(90deg,rgba(201,162,75,0),#C9A24B 30%,#F0D48A 50%,#C9A24B 70%,rgba(201,162,75,0));transform:skewX(-14deg);pointer-events:none}
 .coin{position:absolute;width:90px;height:90px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#FFF0B8,#F0C75A 45%,#B07D22);box-shadow:inset 0 0 0 6px rgba(140,97,24,.6);z-index:20}
-#caps.narrow{right:420px}
+
 /* motion background */
 #rays{position:absolute;left:-460px;top:-260px;width:2000px;height:2000px;border-radius:50%;background:repeating-conic-gradient(from 0deg,rgba(240,212,138,.075) 0deg 7deg,rgba(0,0,0,0) 7deg 22deg);-webkit-mask:radial-gradient(circle,#000 0%,rgba(0,0,0,0) 62%);mask:radial-gradient(circle,#000 0%,rgba(0,0,0,0) 62%)}
 .sh{position:absolute;border:3px solid rgba(240,212,138,.28)}
@@ -113,14 +113,13 @@ body{font-family:var(--sans);color:var(--cream);-webkit-font-smoothing:antialias
 .pulse{position:absolute;left:50%;top:50%;width:420px;height:420px;margin:-210px 0 0 -210px;border-radius:50%;border:8px solid rgba(240,212,138,.8);opacity:0;pointer-events:none}
 .numwrap{position:relative;display:inline-block;align-self:flex-start}
 .burstline{position:absolute;left:50%;top:50%;width:14px;height:90px;margin:-45px 0 0 -7px;border-radius:8px;background:linear-gradient(#FFF2C4,#C9A24B);opacity:0}
-/* captions: big, centred, word by word */
-#caps{position:absolute;left:44px;right:44px;top:1330px;text-align:center;z-index:12}
-#caps.buddy{left:300px;right:30px}
-#caps .chunk{display:inline-block;transform-origin:50% 60%;white-space:nowrap}
-#caps.low{top:1470px}
-#caps .cw{display:inline-block;font:900 1em/1.12 var(--sans);letter-spacing:-.02em;color:#fff;margin:0 .1em;padding:0 .12em;paint-order:stroke fill;-webkit-text-stroke:.17em #0B0A08;text-shadow:0 12px 30px rgba(0,0,0,.55);transform-origin:50% 75%;border-radius:20px}
-#caps .cw.num{color:#FFE29A}
-#caps .cw.on{color:#0B0A08;-webkit-text-stroke:0;background:linear-gradient(135deg,#FFE7A0,#F0C75A);box-shadow:0 14px 34px -6px rgba(240,212,138,.55),inset 0 -6px 0 rgba(140,97,24,.35);text-shadow:none}
+/* captions: steady lines at the lower left, big and bold, spoken word in gold */
+#caps{position:absolute;left:72px;right:110px;bottom:420px;top:auto;text-align:left;z-index:12}
+#caps.side{right:250px}
+#caps.side .cw{font-size:64px}
+#caps .cw{display:inline;font:900 76px/1.16 var(--sans);letter-spacing:-.015em;color:#fff;paint-order:stroke fill;-webkit-text-stroke:.16em #0B0A08;text-shadow:0 8px 26px rgba(0,0,0,.6);opacity:.6}
+#caps .cw.on{opacity:1;color:#FFD45C}
+#caps .cw.done{opacity:1}
 </style>
 </head>
 <body>
@@ -235,7 +234,7 @@ for (let i = 0; i < 26; i++) { const el = document.createElement("div"); el.clas
 /* captions */
 const caps = document.getElementById("caps");
 const W = R.words || [];
-const groups = []; { let g = []; W.forEach((w, i) => { g.push(i); const end = /[.!?,:;]$/.test(w.w) || g.length >= 3; if (end) { groups.push(g); g = []; } }); if (g.length) groups.push(g); }
+const groups = []; { let g = []; W.forEach((w, i) => { g.push(i); const end = /[.!?,:;]$/.test(w.w) || g.length >= 4; if (end) { groups.push(g); g = []; } }); if (g.length) groups.push(g); }
 
 function talking(who, sc, t) {
   const speaker = sc.voice || (sc.bubble && sc.bubble.who) || "narrator";
@@ -336,14 +335,12 @@ function render(t) {
   document.getElementById("wipe").style.left = wx + "px";
   /* coins */
   COINS.forEach(c => { if (coinT < 0) { c.el.style.opacity = 0; return; } const lt = coinT - c.d; const y = -120 + lt * c.v; c.el.style.opacity = lt > 0 && y < 2000 ? 1 : 0; c.el.style.transform = "translate(" + (c.x + Math.sin(lt * 3 + c.r) * 40) + "px," + y + "px) rotateY(" + (lt * 400 + c.r) + "deg) scale(" + c.s + ")"; });
-  /* captions: centred, three words at a time, each word pops */
-  caps.classList.toggle("buddy", capNarrow); caps.classList.toggle("low", capLow);
+  /* captions */
+  caps.classList.toggle("side", capNarrow);
   if (capHide) { caps.innerHTML = ""; return; }
-  let gi = -1; for (let k = 0; k < groups.length; k++) { const g = groups[k]; const s0 = W[g[0]].start, e0 = W[g[g.length - 1]].end; if (t >= s0 - .06 && t <= e0 + .22) { gi = k; break; } }
+  let gi = -1; for (let k = 0; k < groups.length; k++) { const g = groups[k]; const s0 = W[g[0]].start, e0 = W[g[g.length - 1]].end; if (t >= s0 - .05 && t <= e0 + .25) { gi = k; break; } }
   if (gi < 0) { caps.innerHTML = ""; return; }
-  const g = groups[gi], gq = eb(prog(t, W[g[0]].start - .06, .2)), rot = (gi % 2 ? -3 : 3) * (1 - clamp(gq, 0, 1));
-  const chars = g.reduce((n, i) => n + W[i].w.length + 1.6, 0), room = capNarrow ? 700 : 940, fs = Math.min(92, Math.floor(room / (chars * .62)));
-  caps.innerHTML = '<span class="chunk" style="font-size:' + fs + 'px;transform:scale(' + (.55 + .45 * clamp(gq, 0, 1.12)).toFixed(3) + ') rotate(' + rot.toFixed(2) + 'deg)">' + g.map(i => { const w = W[i]; const on = t >= w.start && t <= w.end + .05; const aq = eb(prog(t, w.start, .16)); const sc2 = on ? (1.32 - .22 * clamp(aq, 0, 1.1)) : 1; const num = /[0-9$৳€£%]/.test(w.w) ? " num" : ""; return '<span class="cw' + (on ? " on" : "") + num + '" style="transform:scale(' + sc2.toFixed(3) + ') rotate(' + (on ? (i % 2 ? -2 : 2) : 0) + 'deg)">' + esc(w.w) + '</span>'; }).join("") + '</span>';
+  caps.innerHTML = groups[gi].map(i => { const w = W[i]; const cls = t >= w.end ? "cw done" : (t >= w.start ? "cw on" : "cw"); return '<span class="' + cls + '">' + esc(w.w) + ' </span>'; }).join("");
 }
 
 window.render = render;
