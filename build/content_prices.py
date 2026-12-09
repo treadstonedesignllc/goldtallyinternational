@@ -213,13 +213,18 @@ CUR_PAGES += [
       "9ct and 18ct are the most common jewellery grades.",
       "Because the rand moves against the dollar, local gold prices can change even when the dollar price is flat."],
      [("How much gold is in a Krugerrand?", "One troy ounce of fine gold, in a 22K alloy coin weighing about 33.93 g.")]),
-    ("try", "TRY", "Turkish lira", "Gold price in Türkiye today (TRY)", "Gold price in Türkiye today",
-     "Gram gold (gram altın), 22K and 14K prices in Turkish lira, with history.",
-     ["Gold in Türkiye is widely bought as gram gold (gram altın), 24K bars of one gram, and as traditional coins such as the çeyrek, a quarter coin of about 1.75 g of 22K gold.",
-      "22K (22 ayar) is popular for bracelets and wedding gifts; 14K is common for everyday jewellery.",
-      "The lira's movements against the dollar strongly affect local gold prices."],
-     [("What is gram altın?", "A one gram bar of 24K gold, one of the most popular ways to save in gold in Türkiye."),
-      ("How much does a çeyrek altın weigh?", "About 1.75 grams of 22K gold.")]),
+    ("try", "TRY", "Turkish lira", "Gram altın today: gold price in Türkiye per gram (TRY)", "Gold price in Türkiye today",
+     "Gram gold (gram altın), 22 ayar and çeyrek prices in Turkish lira, with history.",
+     ["In Türkiye gold is priced per gram in lira. People buy it as gram altın, small 24 ayar bars sold by weight, as 22 ayar Cumhuriyet coins such as the çeyrek, and as 22 ayar bracelets (bilezik) and other jewellery priced at the day's 22 ayar gram rate plus a workmanship charge (işçilik). 14 ayar is common for everyday jewellery.",
+      "There is no single official retail rate. The gram price follows the world price per troy ounce in US dollars and the dollar to lira rate: ounce price × USD/TRY ÷ 31.1035 gives the lira price of one gram of pure gold, as price sites such as <a href='https://altin.doviz.com/kapalicarsi/gram-altin/bilgi' rel='noopener' target='_blank'>Döviz.com</a> explain. The wholesale reference is the Precious Metals Market of <a href='https://borsaistanbul.com/piyasalar/kiymetli-madenler-ve-kiymetli-taslar-piyasasi' rel='noopener' target='_blank'>Borsa Istanbul</a>, where authorised members trade gold, silver, platinum and palladium on weekdays. Jewellers in the Kapalıçarşı (Grand Bazaar) and elsewhere then post their own buying and selling prices for gram altın, each coin and 22 ayar gold, and these move through the day.",
+      "Because the lira price is the dollar price multiplied by the exchange rate, gold in lira can rise on a day when the dollar price is flat or falling, if the lira weakens.",
+      "Cumhuriyet coins are struck by Darphane, the state mint under the Ministry of Treasury and Finance. According to Darphane's question and answer guide (<a href='https://ms.hmb.gov.tr/uploads/sites/7/2026/08/Sorularla_Cumhuriyet_Altini-c412193a82fc0317.pdf' rel='noopener' target='_blank'>Sorularla Cumhuriyet Altını, July 2026</a>), all Cumhuriyet and Reşad coins are 22 ayar, and each comes in two versions: the heavier sikke and the thinner ziynet. Darphane does not sell coins to the public; it strikes them for those who deliver 995 fineness standard bars, so buyers get them from jewellers.",
+      "VAT works differently for bars and for jewellery. Article 17/4-g of the VAT Law (Law No. 3065) exempts deliveries of bar gold (külçe altın), under conditions linked to the exchange. For gold jewellery and coins, Article 23(e) sets the VAT base as the sale price minus the value of the bar gold they contain, so VAT falls on the workmanship and margin rather than on the gold (<a href='https://www.lexpera.com.tr/mevzuat/kanunlar/katma-deger-vergisi-kanunu-3065' rel='noopener' target='_blank'>Law No. 3065</a>; <a href='https://www.alomaliye.com/2025/07/02/kuyumculuk-sektorunde-kdv-uygulamasi/' rel='noopener' target='_blank'>Alomaliye, 2 July 2025</a>, which gives 20% as the rate on that amount). Rates and conditions change, so confirm the current rule with the Revenue Administration (GİB) or a tax adviser. Bank gold accounts carry a separate tax, BSMV; see <a href='/guides/how-to-buy-gold-in-turkey/'>how to buy gold in Turkey</a>."],
+     [("What is gram altın?", "A small bar of 24 ayar gold sold by weight, most often 1 gram. Its price is the world price per ounce converted to lira and divided by 31.1035, plus the seller's margin."),
+      ("How much does a çeyrek altın weigh?", "According to Darphane, a çeyrek ziynet weighs 1.754 g and a çeyrek sikke weighs 1.804 g. Both are 22 ayar, so a çeyrek ziynet holds about 1.608 g of pure gold."),
+      ("Why is the çeyrek price not exactly its gold value?", "Jewellers add a premium for minting and handling, and they quote a lower price when they buy a coin back. Compare the quote with the coin's pure gold content multiplied by the day's 24 ayar gram rate to see the premium."),
+      ("Is there VAT on gold in Türkiye?", "Deliveries of bar gold are exempt under Article 17/4-g of the VAT Law. For jewellery and coins, VAT is charged on the price minus the bar gold value, so mainly on workmanship and margin. Confirm the current rate with GİB or a tax adviser."),
+      ("Who sets the gold price in the Grand Bazaar?", "No single body. Each jeweller sets its own buying and selling prices from the world price and the dollar to lira rate, with Borsa Istanbul's Precious Metals Market as the wholesale reference.")]),
     ("egp", "EGP", "Egyptian pounds", "Gold price in Egypt today (EGP)", "Gold price in Egypt today",
      "Gold price per gram in Egyptian pounds for 24K, 21K and 18K, with history.",
      ["21K is the most traded karat in Egypt, followed by 18K and 24K. Prices are quoted per gram for each.",
@@ -412,7 +417,23 @@ def _national_block(slug):
             f'<p>This is a dated record, not a live price. A newer rate may have been announced since {when}.</p>{ex}')
 
 
-EXTRA = {"bdt": _bajus_block, "inr": lambda: _national_block("inr"), "pkr": lambda: _national_block("pkr"), "aed": lambda: _national_block("aed")}
+_TR_COINS = [("Çeyrek (quarter)", 1.804, 1.754), ("Yarım (half)", 3.608, 3.508), ("Birlik (tam, Ata)", 7.216, 7.016),
+             ("İki buçukluk", 18.040, 17.540), ("Beşlik", 36.080, 35.080)]
+
+
+def _try_block():
+    """Cumhuriyet coin weights (Darphane) and the per gram method for /gold-price/try/."""
+    rows = "".join(f'<tr><th scope="row">{n}</th><td>{a:.3f} g</td><td>{b:.3f} g</td><td>{b * 22 / 24:.3f} g</td></tr>' for n, a, b in _TR_COINS)
+    ex = 6000
+    c = 1.754 * 22 / 24
+    return (f'<h2>Cumhuriyet coin weights and gold content</h2>'
+            f'<p>Weights from Darphane; all coins are 22 ayar (22/24 pure). Multiply the pure gold column by the day\'s 24 ayar gram rate to get a coin\'s gold value before the jeweller\'s premium.</p>'
+            f'<div class="tbl-wrap"><table class="tbl"><caption>Cumhuriyet gold coin weights (Darphane, July 2026)</caption><thead><tr><th scope="col">Coin</th><th scope="col">Sikke</th><th scope="col">Ziynet</th><th scope="col">Pure gold in ziynet</th></tr></thead><tbody>{rows}</tbody></table></div>'
+            f'<h2>Worked example: what a çeyrek\'s gold is worth</h2>'
+            f'<p>Example figure only: if pure gold is {ex:,} lira per gram, a çeyrek ziynet\'s {c:.3f} g of pure gold is worth {c:.3f} × {ex:,} = {c * ex:,.0f} lira. A shop asking more is charging a premium; a shop offering less when it buys back is taking a spread. The same method works for a 22 ayar bilezik: weight × 22 ÷ 24 × the pure gold gram rate gives the gold value, and the rest of the price is işçilik. The board at the top of this page shows today\'s spot-based gram price in lira. For buying steps, see <a href="/guides/how-to-buy-gold-in-turkey/">how to buy gold in Turkey</a> and <a href="/guides/22k-vs-24k-gold/">22K vs 24K gold</a>.</p>')
+
+
+EXTRA = {"bdt": _bajus_block, "inr": lambda: _national_block("inr"), "pkr": lambda: _national_block("pkr"), "aed": lambda: _national_block("aed"), "try": _try_block}
 
 
 UNITS = {"bdt": "gram and vori", "inr": "gram and 10 grams", "pkr": "tola and 10 grams", "npr": "tola and 10 grams",
@@ -425,6 +446,7 @@ NAT_DESC = {
     "inr": "Gold rate in India today: the IBJA rate per gram and per 10 grams for 24K, 22K and 18K, with import duty, GST and the live world price in rupees.",
     "pkr": "Gold rate in Pakistan today: the sarafa rate per tola and per gram for 24K and 22K, with sales tax, karat maths and the live world price in rupees.",
     "npr": "Gold price in Nepal today: the FENEGOSIDA rate per tola for fine and tejabi gold, with customs duty, bank import rules and the live world price in rupees.",
+    "try": "Gram altın today: the gold price in Türkiye per gram in lira for 24 and 22 ayar, çeyrek and Cumhuriyet coin weights from Darphane, VAT rules and history.",
     "aed": "Gold rate in Dubai today: Dubai Jewellery Group rates per gram for 24K, 22K, 21K and 18K, with VAT, making charges and the live world price.",
 }
 
