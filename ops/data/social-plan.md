@@ -1,0 +1,68 @@
+# Social plan
+
+Owner: A28, Social Media Manager. Updated: 2026-12-09T03:51Z.
+Packs: `ops/outbox/social/<date>.md` (twice a day). Ready posts per page: `ops/outbox/social/pages/<slug>.md`. Nothing is posted by agents; the owner posts.
+
+## Accounts (all waiting for the owner to create)
+X, Facebook page, Instagram, LinkedIn company page (draft in ops/outbox/listings/linkedin-company-page.md), Threads, Pinterest, WhatsApp channel, Telegram channel. Display name on every one: Gold Tally International.
+
+## Brand voice
+- Plain, calm, exact English for a worldwide audience. One fact per post, with the number, the unit and who said it.
+- Every post links to the page that holds the full answer and its sources.
+- Never: price predictions, buy or sell calls, "buy now", hype, emojis in place of words, em or en dashes, the word AI, the short brand name.
+- Market posts quote the Gold Market Signal brief as published, with its time stamp, and say "not a forecast".
+- Investment and tax posts state the rule and its source and send readers to the guide; personal decisions go to a licensed adviser.
+- Zakat posts say that schools differ and ask readers to confirm with a trusted scholar.
+- No reply bait, no giveaways, no follow-for-follow, no bought followers or engagement.
+
+## Platform rules we use
+| Platform | Length | Hashtags | Link |
+|---|---|---|---|
+| X | under 280 characters (a link counts as 23) | 1 to 2 | in the post |
+| Facebook | 3 short paragraphs | 0 to 2 | in the post |
+| Instagram | caption plus 5 slide carousel, 1080 x 1350 | 8 to 10 | bio link, changed per post |
+| LinkedIn | 3 short paragraphs, source named | 3 | in the post |
+| Threads | 2 to 4 short lines | 1 topic tag | in the post |
+| Pinterest | title up to 100 characters, description up to 500 | none, keywords in text | pin link |
+| WhatsApp channel | 3 lines | none | in the post |
+| Telegram channel | 4 lines | none | in the post |
+
+UTM format: `?utm_source=<x|facebook|instagram|linkedin|threads|pinterest|whatsapp|telegram>&utm_medium=social&utm_campaign=<page slug or market-note-YYYYMMDD>`.
+
+## Posting times (starting slots, to be replaced by account analytics)
+| Audience | Morning | Evening |
+|---|---|---|
+| South Asia | 02:30Z (08:30 Dhaka) | 14:00Z (20:00 Dhaka) |
+| Gulf | 05:00Z (09:00 UAE) | 16:00Z (20:00 UAE) |
+| UK and Europe | 07:30Z | 12:30Z |
+| US | 13:00Z (08:00 New York) | 17:30Z (12:30 New York) |
+
+## Weekly themes
+| Day | Theme | Examples |
+|---|---|---|
+| Monday | Know your gold: karats, hallmarks, units | karat chart, weight units, HUID |
+| Tuesday | Local rates: one city or country | Delhi, Chennai, Dubai, Sharjah |
+| Wednesday | How the market works | what moves the price, tracking the price, Signal recap |
+| Thursday | Buying well: costs, tax and checks by country | USA, Saudi Arabia, Singapore |
+| Friday | Family gold: zakat, weddings, inheritance | zakat step by step, dividing family gold |
+| Saturday | Protect it: storage, insurance, scams | scams, insuring gold, caring for coins |
+| Sunday | Tools: calculators and alerts | value calculator, unit converter, price alert |
+Every day: the gold market note in the morning pack, refreshed in the evening pack when the Signal brief changes.
+
+## Calendar for the pages of 8 and 9 December (three a day, pillars first)
+| Date | Posts |
+|---|---|
+| 9 Dec | market note; gold-karats-explained; gold-weight-units-around-the-world; what-moves-the-gold-price |
+| 10 Dec | market note after the Fed; A16 Fed explainer (when live); how-to-pay-zakat-on-gold-step-by-step; how-to-avoid-gold-scams |
+| 11 Dec | how-to-track-the-gold-price; how-to-set-a-gold-price-alert; how-to-invest-in-gold-with-little-money |
+| 12 Dec | gold-rate-in-abu-dhabi-today; gold-rate-in-sharjah-today; how-to-buy-gold-in-saudi-arabia |
+| 13 Dec | gold-rate-in-delhi-today; gold-rate-in-chennai-today; gold-rate-in-kerala-today |
+| 14 Dec | gold-rate-in-hyderabad-today; gold-rate-in-kolkata-today; how-to-buy-gold-for-a-wedding |
+| 15 Dec | how-to-buy-gold-in-the-usa; how-to-buy-gold-in-canada; how-to-buy-gold-in-australia |
+| 16 Dec | how-to-buy-gold-in-singapore; how-to-buy-gold-in-malaysia; how-to-buy-gold-in-turkey |
+| 17 Dec | how-to-buy-gold-in-nigeria; how-to-buy-gold-in-germany; how-to-diversify-with-gold |
+| 18 Dec | how-to-insure-gold; how-to-clean-gold-coins-and-bars; how-to-value-inherited-gold; how-to-divide-family-gold |
+New pages from 10 December join the calendar the day after they are published.
+
+## Measuring
+Once accounts exist: weekly sessions by utm_source from site analytics (owner), clicks per post, and which slot works per audience. Until then there is nothing to measure.
