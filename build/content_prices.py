@@ -307,7 +307,7 @@ def _bajus_block():
     return f'''<h2>BAJUS gold rate per vori and per gram</h2>
 <p>Rates in force from {when}, VAT included, before making charges. Per vori figures are the per gram rate multiplied by 11.664. Source: <a href="{src}" rel="noopener" target="_blank">Bangladesh Jewellers Association (BAJUS)</a>.</p>
 <div class="tbl-wrap"><table class="tbl"><caption>BAJUS gold rates in force from {when}</caption><thead><tr><th scope="col">Grade</th><th scope="col">Per vori (bhori)</th><th scope="col">Per gram</th></tr></thead><tbody>{rows}</tbody></table></div>
-<p>This is a dated record, not a live price. BAJUS may have announced a newer rate since {when}.</p>
+<p>This is a dated record, not a live price. BAJUS may have announced a newer rate since {when}. Every earlier change, with all four grades and a news report for each, is in our <a href="/guides/bajus-gold-price-history/">BAJUS gold price history</a>.</p>
 <h2>Worked example: a half vori 22K ring</h2>
 <p>A half vori (8 ana) piece weighs 5.832 g. At the 22K rate of Tk {g22:,} per gram, the gold costs 5.832 × {g22:,} = Tk {half:,.0f}, VAT included. With an example making charge of 6%, Tk {mk:,.0f}, the bill comes to Tk {half + mk:,.0f}. Making charges differ by shop and design, so ask for yours as an amount in taka. The <a href="/tools/jewellery-price-calculator/">jewellery price calculator</a> does this sum for any weight.</p>
 <p>For where to buy in the capital, see the <a href="/guides/gold-rate-in-dhaka-today/">gold price in Dhaka</a> and <a href="/guides/gold-rate-in-chattogram-today/">gold price in Chattogram</a> pages, and our guide on <a href="/guides/how-to-buy-gold-in-bangladesh/">how to buy gold in Bangladesh</a>.</p>'''

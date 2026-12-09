@@ -1,0 +1,441 @@
+{
+ "_note": "Every BAJUS gold price change we have verified, per bhori (11.664 g), VAT included, in Bangladeshi taka. One row per change, oldest first. Each row lists the news report(s) the figures were read from. Kept by A27 (Data Journalist); add new changes at the end.",
+ "title": "BAJUS gold price history",
+ "unit": "BDT per bhori (vori), 11.664 g",
+ "vat": "Included (fixed Tk 2,500 per bhori since 18 June 2026)",
+ "coverage_from": "2026-10-31",
+ "checked": "2026-12-09",
+ "rows": [
+  {
+   "effective": "2026-10-31",
+   "time": "10:00",
+   "k22": 217592,
+   "k21": 207794,
+   "k18": 178459,
+   "trad": 145800,
+   "sources": [
+    {
+     "publisher": "Bangladesh Post",
+     "title": "Gold prices drop again, 22-carat gold now Tk217,592",
+     "url": "https://bangladeshpost.net/posts/gold-prices-drop-again-22-carat-gold-now-tk217-592-175041"
+    }
+   ],
+   "note": "Rate in force on 1 November."
+  },
+  {
+   "effective": "2026-11-02",
+   "time": "10:00",
+   "k22": 220858,
+   "k21": 210943,
+   "k18": 181200,
+   "trad": 148016,
+   "sources": [
+    {
+     "publisher": "bdnews24",
+     "title": "Gold prices rebound in Bangladesh after two-day slide",
+     "url": "https://bdnews24.com/bangladesh/6ao69yozec"
+    }
+   ],
+   "note": null
+  },
+  {
+   "effective": "2026-11-04",
+   "time": "13:45",
+   "k22": 224182,
+   "k21": 214093,
+   "k18": 183883,
+   "trad": 150232,
+   "sources": [
+    {
+     "publisher": "bdnews24",
+     "title": "Gold climbs further as 22-carat price reaches Tk 224,182 per Bhori",
+     "url": "https://bdnews24.com/business/i0394xx70z"
+    }
+   ],
+   "note": "Took effect in the afternoon."
+  },
+  {
+   "effective": "2026-11-05",
+   "time": "10:00",
+   "k22": 229664,
+   "k21": 219341,
+   "k18": 188374,
+   "trad": 153848,
+   "sources": [
+    {
+     "publisher": "The Financial Express",
+     "title": "Gold prices in Bangladesh surge Tk 12,072 in four days",
+     "url": "https://thefinancialexpress.com.bd/trade/gold-prices-in-bangladesh-surge-tk-12072-in-four-days"
+    }
+   ],
+   "note": "Highest 22K rate in this record."
+  },
+  {
+   "effective": "2026-11-06",
+   "time": "10:00",
+   "k22": 226923,
+   "k21": 216712,
+   "k18": 186099,
+   "trad": 152040,
+   "sources": [
+    {
+     "publisher": "bdnews24",
+     "title": "Gold price drops by Tk 2,741 per Bhori",
+     "url": "https://bdnews24.com/business/0vpl4c59th"
+    }
+   ],
+   "note": null
+  },
+  {
+   "effective": "2026-11-11",
+   "time": "10:00",
+   "k22": 224182,
+   "k21": 214093,
+   "k18": 183883,
+   "trad": 150232,
+   "sources": [
+    {
+     "publisher": "The Other Bangladesh",
+     "title": "BAJUS cuts gold price again",
+     "url": "https://tob.news/bajus-cuts-gold-price-again/"
+    },
+    {
+     "publisher": "Dhaka Tribune",
+     "title": "Gold prices fall by Tk2,741 per bhori",
+     "url": "https://www.dhakatribune.com/bangladesh/424286/gold-prices-fall-by-tk2-741-per-bhori"
+    }
+   ],
+   "note": "18K: tob.news prints Tk 184,000; Tk 183,883 fits the next day's reported 18K cut of Tk 2,808."
+  },
+  {
+   "effective": "2026-11-12",
+   "time": "10:00",
+   "k22": 221966,
+   "k21": 211993,
+   "k18": 181075,
+   "trad": 148774,
+   "sources": [
+    {
+     "publisher": "bdnews24",
+     "title": "Gold prices drop Tk 7,698 per Bhori in three rounds over six days",
+     "url": "https://bdnews24.com/business/rg7lxx51vv"
+    }
+   ],
+   "note": null
+  },
+  {
+   "effective": "2026-11-13",
+   "time": "10:00",
+   "k22": 219808,
+   "k21": 209894,
+   "k18": 180267,
+   "trad": 147316,
+   "sources": [
+    {
+     "publisher": "bdnews24",
+     "title": "Gold sheds nearly Tk 10,000 per Bhori in a week",
+     "url": "https://bdnews24.com/bangladesh/n3clesol4j"
+    }
+   ],
+   "note": null
+  },
+  {
+   "effective": "2026-11-14",
+   "time": "10:00",
+   "k22": 217592,
+   "k21": 207794,
+   "k18": 178459,
+   "trad": 145800,
+   "sources": [
+    {
+     "publisher": "The Business Standard",
+     "title": "Gold gets cheaper: 22-carat price falls by Tk2,216 per bhori",
+     "url": "https://www.tbsnews.net/bangladesh/gold-gets-cheaper-22-carat-price-falls-tk2216-bhori-1601916"
+    }
+   ],
+   "note": "Back to the 31 October rates for all four grades."
+  },
+  {
+   "effective": "2026-11-18",
+   "time": "10:00",
+   "k22": 215376,
+   "k21": 205695,
+   "k18": 176710,
+   "trad": 144342,
+   "sources": [
+    {
+     "publisher": "bdnews24",
+     "title": "Gold price falls to Tk 215,000 per Bhori",
+     "url": "https://bdnews24.com/business/5m0emzuqnx"
+    }
+   ],
+   "note": null
+  },
+  {
+   "effective": "2026-11-19",
+   "time": "10:00",
+   "k22": 212110,
+   "k21": 202545,
+   "k18": 173969,
+   "trad": 142184,
+   "sources": [
+    {
+     "publisher": "bdnews24",
+     "title": "Bangladesh gold price falls again as BAJUS makes seventh cut in 13 days",
+     "url": "https://bdnews24.com/business/gcjcvd93hb"
+    }
+   ],
+   "note": null
+  },
+  {
+   "effective": "2026-11-20",
+   "time": "10:00",
+   "k22": 201146,
+   "k21": 192106,
+   "k18": 164987,
+   "trad": 134836,
+   "sources": [
+    {
+     "publisher": "bdnews24",
+     "title": "Gold prices plunge, fall by Tk 10,964 per Bhori in a day",
+     "url": "https://bdnews24.com/business/avhsllim7i"
+    }
+   ],
+   "note": "Largest single cut in this record."
+  },
+  {
+   "effective": "2026-11-22",
+   "time": null,
+   "k22": 194964,
+   "k21": 186216,
+   "k18": 159972,
+   "trad": 130345,
+   "sources": [
+    {
+     "publisher": "The Business Standard",
+     "title": "Gold falls below Tk2 lakh per bhori for first time in over a year",
+     "url": "https://www.tbsnews.net/bangladesh/gold-falls-below-tk2-lakh-bhori-first-time-over-year-1610061"
+    }
+   ],
+   "note": "Announced on the night of 21 November, in force from the morning of 22 November. Lowest 22K rate in this record."
+  },
+  {
+   "effective": "2026-11-23",
+   "time": "10:00",
+   "k22": 198113,
+   "k21": 189190,
+   "k18": 162538,
+   "trad": null,
+   "sources": [
+    {
+     "publisher": "Dhaka Tribune",
+     "title": "Gold price rises by Tk3,149 per bhori a day after cut",
+     "url": "https://www.dhakatribune.com/bangladesh/425464/gold-price-rises-by-tk3-149-per-bhori-a-day-after"
+    }
+   ],
+   "note": "Traditional gold rate not reported."
+  },
+  {
+   "effective": "2026-11-24",
+   "time": "10:00",
+   "k22": 199688,
+   "k21": 190706,
+   "k18": 163821,
+   "trad": 133494,
+   "sources": [
+    {
+     "publisher": "bdnews24",
+     "title": "Gold price rises",
+     "url": "https://bdnews24.com/business/f2ww82b0gb"
+    }
+   ],
+   "note": null
+  },
+  {
+   "effective": "2026-11-25",
+   "time": null,
+   "k22": 196830,
+   "k21": 188024,
+   "k18": 161488,
+   "trad": null,
+   "sources": [
+    {
+     "publisher": "Dhaka Tribune",
+     "title": "Gold prices fall Tk2,858 per bhori a day after rise",
+     "url": "https://www.dhakatribune.com/business/425696/gold-prices-fall-tk2-858-per-bhori-a-day-after"
+    }
+   ],
+   "note": "Traditional gold per bhori rate not reported."
+  },
+  {
+   "effective": "2026-11-26",
+   "time": "10:00",
+   "k22": 197880,
+   "k21": 189015,
+   "k18": 162363,
+   "trad": 132328,
+   "sources": [
+    {
+     "publisher": "Bangladesh Post",
+     "title": "Gold prices rise by Tk1,050 per bhori in Bangladesh",
+     "url": "https://bangladeshpost.net/posts/gold-prices-rise-by-tk1-050-per-bhori-in-bangladesh-175968"
+    }
+   ],
+   "note": null
+  },
+  {
+   "effective": "2026-11-27",
+   "time": null,
+   "k22": 198930,
+   "k21": 190007,
+   "k18": 163238,
+   "trad": 133028,
+   "sources": [
+    {
+     "publisher": "The Business Standard",
+     "title": "Gold prices up for 2nd straight day, 22-carat hits Tk198,930 per bhori",
+     "url": "https://www.tbsnews.net/economy/gold-prices-2nd-straight-day-22-carat-hits-tk198930-bhori-1615926"
+    }
+   ],
+   "note": null
+  },
+  {
+   "effective": "2026-11-28",
+   "time": null,
+   "k22": 201554,
+   "k21": 192514,
+   "k18": 165337,
+   "trad": 134778,
+   "sources": [
+    {
+     "publisher": "Dhaka Tribune",
+     "title": "Gold price crosses Tk2 lakh per bhori",
+     "url": "https://www.dhakatribune.com/business/425954/gold-price-crosses-tk2-lakh-per-bhori"
+    },
+    {
+     "publisher": "bdnews24",
+     "title": "Gold price rises",
+     "url": "https://bdnews24.com/business/g7dnnewi5d"
+    }
+   ],
+   "note": "Per bhori rates are the reported per gram rates (22K Tk 17,280, 21K Tk 16,505, 18K Tk 14,175, traditional Tk 11,555) times 11.664; the 22K figure matches bdnews24. Dhaka Tribune's printed per bhori figures are slightly lower."
+  },
+  {
+   "effective": "2026-11-30",
+   "time": null,
+   "k22": 203653,
+   "k21": 194497,
+   "k18": 167087,
+   "trad": 136177,
+   "sources": [
+    {
+     "publisher": "bdnews24",
+     "title": "Gold price rises",
+     "url": "https://bdnews24.com/business/g7dnnewi5d"
+    }
+   ],
+   "note": "Fourth rise in a row."
+  },
+  {
+   "effective": "2026-12-01",
+   "time": null,
+   "k22": 202079,
+   "k21": 192981,
+   "k18": 165804,
+   "trad": 135177,
+   "sources": [
+    {
+     "publisher": "UNB",
+     "title": "Gold prices fall by Tk 4,199 in two rounds after four straight hikes",
+     "url": "https://unb.com.bd/category/Business/gold-prices-fall-by-tk-4199-in-two-rounds-after-four-straight-hikes/201804"
+    }
+   ],
+   "note": "Dhaka Tribune reported 22K at Tk 201,945."
+  },
+  {
+   "effective": "2026-12-02",
+   "time": null,
+   "k22": 199454,
+   "k21": 190473,
+   "k18": 163646,
+   "trad": 133378,
+   "sources": [
+    {
+     "publisher": "UNB",
+     "title": "Gold prices fall by Tk 4,199 in two rounds after four straight hikes",
+     "url": "https://unb.com.bd/category/Business/gold-prices-fall-by-tk-4199-in-two-rounds-after-four-straight-hikes/201804"
+    },
+    {
+     "publisher": "bdnews24",
+     "title": "Gold price falls",
+     "url": "https://bdnews24.com/business/n5ro9iu1k3"
+    }
+   ],
+   "note": "Morning cut, the first of two changes that day. Dhaka Tribune reported 22K at Tk 199,266."
+  },
+  {
+   "effective": "2026-12-02",
+   "time": "17:15",
+   "k22": 202604,
+   "k21": 193506,
+   "k18": 166212,
+   "trad": 135477,
+   "sources": [
+    {
+     "publisher": "bdnews24",
+     "title": "Gold price rises above Tk 200,000 per Bhori after evening hike",
+     "url": "https://bdnews24.com/business/xatybemf25"
+    }
+   ],
+   "note": "Evening rise on the same day, more than reversing the morning cut."
+  },
+  {
+   "effective": "2026-12-04",
+   "time": "10:00",
+   "k22": 204703,
+   "k21": 195489,
+   "k18": 167903,
+   "trad": 136877,
+   "sources": [
+    {
+     "publisher": "bdnews24",
+     "title": "Gold price rises",
+     "url": "https://bdnews24.com/business/4fghwzg8xe"
+    }
+   ],
+   "note": null
+  },
+  {
+   "effective": "2026-12-04",
+   "time": "14:30",
+   "k22": 202604,
+   "k21": 193506,
+   "k18": 166212,
+   "trad": 135477,
+   "sources": [
+    {
+     "publisher": "Barlekha Today",
+     "title": "BAJUS cuts gold price by same amount four and a half hours after raising it in the morning",
+     "url": "https://barlekhatoday.com/en/news/bn-20261204-17869"
+    }
+   ],
+   "note": "Set at an emergency meeting at 2:15 pm; back to the 2 December evening rates."
+  },
+  {
+   "effective": "2026-12-05",
+   "time": null,
+   "k22": 209427,
+   "k21": 199979,
+   "k18": 171811,
+   "trad": 140026,
+   "sources": [
+    {
+     "publisher": "The Business Standard",
+     "title": "Gold price jumps Tk6,823 per bhori, biggest single-day hike in two months",
+     "url": "https://www.tbsnews.net/bangladesh/gold-price-jumps-tk6823-bhori-biggest-single-day-hike-two-months-1623756"
+    }
+   ],
+   "note": "Largest rise in this record."
+  }
+ ]
+}

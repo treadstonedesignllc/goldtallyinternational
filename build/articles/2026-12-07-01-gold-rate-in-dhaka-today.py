@@ -22,7 +22,7 @@ guide("gold-rate-in-dhaka-today", "Gold price in Dhaka today: BAJUS rates per vo
 <h2>How often the Dhaka rate changes</h2>
 <p>BAJUS reviews its rates against the local pure gold price and the world market, and it moves quickly. United News of Bangladesh reported that by 19 September 2026 BAJUS had adjusted gold prices 116 times in the year: 58 rises, 57 cuts and one VAT adjustment. In early December 2026 the 22K rate changed three times in three days.</p>
 {tbl(["Rate in force", "22K per vori", "Direction"], _dk_hist, "BAJUS 22K gold rate changes, 2 to 4 December 2026")}
-<p>For context, bdnews24.com reported that 22K reached a record Tk 286,001 per vori on 29 January 2026 and fell below Tk 200,000 on 22 November 2026. Past rates say nothing about where the price will go next.</p>
+<p>For context, bdnews24.com reported that 22K reached a record Tk 286,001 per vori on 29 January 2026 and fell below Tk 200,000 on 22 November 2026. Past rates say nothing about where the price will go next. Every BAJUS change since November 2026 is listed, with sources, in our <a href="/guides/bajus-gold-price-history/">BAJUS gold price history</a>.</p>
 
 <h2>VAT is inside the rate</h2>
 <p>Since 18 June 2026 BAJUS has announced gold prices with VAT already included. The 2026 budget replaced the old 5% VAT on gold with a fixed VAT of Tk 2,500 per vori, and UNB reported BAJUS's statement that jewellers cannot collect VAT separately from customers. If a Dhaka shop adds a VAT line on top of the gold price, ask why. Budgets can change this, so confirm the current rule with the National Board of Revenue. Our guide on <a href="/guides/how-to-buy-gold-in-bangladesh/">how to buy gold in Bangladesh</a> explains the change in more detail.</p>
