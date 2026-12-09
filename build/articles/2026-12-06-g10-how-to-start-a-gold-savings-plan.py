@@ -47,5 +47,5 @@ guide("how-to-start-a-gold-savings-plan", "How to start a gold savings plan", "G
             ("Do gold savings plans pay interest?", "No. Gold pays no interest, so the result depends on the gold price and costs.")],
       tools=[("/tools/gold-savings-planner/", "Gold Savings Planner"), ("/my-gold/", "My Gold Vault"), ("/gold-price/", "Live gold price today")],
       keyfigs=[("Method", "Fixed amount, regular"), ("Interest paid", "None"), ("Biggest lever", "Costs per gram")],
-      howto=[("Set the amount and goal", "Choose a monthly sum you can spare and a target."), ("Choose how to hold it", "Small bars, a gold fund, an accumulation plan or a scheme."), ("Keep costs down", "Buy physical gold in larger pieces less often and check fees."), ("Automate it", "Set up a standing monthly payment."), ("Track and review", "Record purchases and review twice a year.")],
+      howto=[("Set the amount and the goal", "Choose a monthly sum you can spare and a target."), ("Choose how you will hold it", "Small bars, a gold fund, an accumulation plan or a scheme."), ("Keep the costs down", "Buy physical gold in larger pieces less often and check fees."), ("Automate it", "Set up a standing monthly payment."), ("Track and review", "Record purchases and review twice a year.")],
       date="2026-12-06", cat="howto")
