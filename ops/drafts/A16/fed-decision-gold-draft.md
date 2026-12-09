@@ -1,4 +1,4 @@
-# A16 draft: Fed rate decisions and gold (NOT published)
+# A16 draft: Fed rate decisions and gold (PUBLISHED 2026-12-09 as /guides/fed-rate-decision-and-gold/; kept for reference)
 
 Status: prepared 2026-12-08T20:30Z, before the FOMC decision. Do not move into build/ until the decision is out and every TODO below is filled from a primary source. TODO markers must never reach the site.
 
