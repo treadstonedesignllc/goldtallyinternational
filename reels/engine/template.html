@@ -251,7 +251,7 @@ function charState(who, c, sc, t, lt, ph) {
   const look = c.look != null ? c.look : (speaker !== who && speaker !== "narrator" ? 7 : Math.sin(t * .7 + ph) * 3);
   return { expr: c.expr || "neutral", pose, blink, open, t, look, tilt };
 }
-function modeOf(i) { if (i === 0) return "none"; const a = S[i], p = S[i - 1]; if (a.story && p.story && a.sc.setting === p.sc.setting) return "cut"; return MODES[i % 3]; }
+function modeOf(i) { if (i === 0) return "none"; const a = S[i], p = S[i - 1]; if (a.story && p.story && a.sc.setting === p.sc.setting) return "cut"; const m = MODES[i % 3]; return (m === "iris" && !a.story) ? "zoom" : m; }
 
 function render(t) {
   const T = R.duration;
