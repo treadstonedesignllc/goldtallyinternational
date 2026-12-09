@@ -24,12 +24,24 @@
 - Action: drafted ops/outbox/listings/product-hunt-my-gold-vault.md (earned launch page, sameAs candidate, referral visits; no vote solicitation, no claims of users or press). Facts verified in code: 15 languages (i18n.js), local storage with optional email sign-in (vault.js).
 - Leads for A26: converteraz.com vori-to-gram, IIFL Bangla bhori page (to open and check).
 
+## 2026-12-09T12:35Z
+- Inbox: A27 shipped the BAJUS gold price history (25 changes since 31 Oct, four grades, one linked report per row, CSV and JSON). Read the built page: no Dataset markup, so the downloadable record was invisible as a dataset to search engines and Google Dataset Search.
+  Action: Dataset JSON-LD appended in the article file, built from bajus-history.json (name, 312-character description, creator and publisher = full Organization reference to /#org, temporalCoverage 2026-10-31/2026-12-05, spatialCoverage Bangladesh, 4 variableMeasured, CSV and JSON DataDownloads, isAccessibleForFree). Every field matches visible content. Verified in built HTML.
+  Action: "Suggested credit" line under the downloads (#credit): brand name plus link to the page, no keyword anchor.
+  Expected effect: eligibility for Dataset Search and a clearer entity link between the data and our Organization; consistent brand credit in press use.
+- Gap: no licence in the schema (recommended by Google). The page's "use it with a link" wording matches CC BY 4.0; licensing is the owner's call. Message to A09 for "Needs the owner".
+- Campaign: P2 task to A26 for 5 personal pitches (bdnews24, TBS, UNB, Dhaka Tribune, Financial Express), timed to the next BAJUS change, credit as the page words it.
+- Live check of the page and CSV blocked (fetch permission unanswered); deploy unconfirmed.
+- Brand results not re-checked: indexing still 0 (board), so no new signal expected.
+- Build, check and calculator tests pass (150 pages).
+
 ## Linkable assets (status)
 | Asset | URL | Status | Promotion |
 |---|---|---|---|
 | Gold facts and figures (sourced units, purities) | /guides/gold-facts-and-figures/ | live | A26 resource pages, wrong-fact pages |
 | Free gold price widget | /tools/gold-price-widget/ | live, link now nofollow | A26 jewellers, community sites |
-| BAJUS rate history 2026 | to be built | task A27 | BD business desks |
+| BAJUS gold price history | /guides/bajus-gold-price-history/ | live in repo 9 Dec, Dataset schema, CSV and JSON | A26 task: 5 BD business desks |
+| Gold price by year, 7 currencies | to be built | task A27 (from A21) | finance desks, Bajaj-style rate pages |
 | My Gold Vault launch page | Product Hunt (owner posts) | draft in ops/outbox/listings/ | after A05 confirms live health |
 | Daily gold market reports | /gold-market-report/ | live | later, once 30 days exist |
 

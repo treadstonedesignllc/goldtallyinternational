@@ -134,6 +134,7 @@ guide("bajus-gold-price-history", "BAJUS gold price history: every change since 
 <p>Rates are in Bangladeshi taka per bhori (also written vori), which is 11.664 grams, with VAT included and making charges extra. "In force from" is the date and, where the report gives it, the time the rate took effect. "22K change" is the difference from the row before it. The oldest row is the rate that was in force on 1 November.</p>
 {_bj_table}
 <p>Download the full record with every source link as <a href="/data/bajus-history.json">JSON</a> or <a href="/data/bajus-history.csv">CSV</a>. You are welcome to use it with a link to this page.</p>
+<p class="sm" id="credit">Suggested credit: Source: Gold Tally International, BAJUS gold price history, with a link to this page. Each row also names the news report its figures came from, so you can check any rate against the original.</p>
 
 <h2>What the record shows</h2>
 <ul>
@@ -174,3 +175,29 @@ guide("bajus-gold-price-history", "BAJUS gold price history: every change since 
           ("Dhaka Tribune: Gold prices fall again (2 December 2026)", "https://www.dhakatribune.com/business/426349/gold-prices-fall-again"),
           ("Barlekha Today: BAJUS cuts gold price by same amount four and a half hours after raising it in the morning (4 December 2026)", "https://barlekhatoday.com/en/news/bn-20261204-17869"),
       ])
+
+
+# Dataset node (A35): lets search engines and dataset search list the downloadable record as a dataset
+# published by our Organization. Every field below matches what the page shows; coverage and dates follow the JSON.
+import registry as _bj_r
+_bj_r.PAGES[-1]["schema"].append({
+    "@context": "https://schema.org", "@type": "Dataset",
+    "@id": _bj_r.DOMAIN + "/guides/bajus-gold-price-history/#dataset",
+    "name": "BAJUS gold price history",
+    "description": ("Every retail gold price change announced by the Bangladesh Jewellers Association (BAJUS) since "
+                    + _bj_day(_bj["coverage_from"], True) + ", with the 22K, 21K, 18K and traditional gold rates in Bangladeshi taka per bhori "
+                    "(11.664 g, VAT included), the date and time each rate took effect, and a link to the news report each row was read from."),
+    "url": _bj_r.DOMAIN + "/guides/bajus-gold-price-history/",
+    "creator": _bj_r.ORG_REF, "publisher": _bj_r.ORG_REF,
+    "isAccessibleForFree": True, "inLanguage": "en",
+    "datePublished": "2026-12-09", "dateModified": _bj["checked"],
+    "temporalCoverage": _bj["coverage_from"] + "/" + _bj_rows[-1]["effective"],
+    "spatialCoverage": {"@type": "Country", "name": "Bangladesh"},
+    "keywords": ["BAJUS", "gold price", "Bangladesh", "bhori", "vori", "22 carat"],
+    "variableMeasured": ["22K gold rate, BDT per bhori", "21K gold rate, BDT per bhori", "18K gold rate, BDT per bhori",
+                         "Traditional gold rate, BDT per bhori"],
+    "distribution": [
+        {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": _bj_r.DOMAIN + "/data/bajus-history.csv"},
+        {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": _bj_r.DOMAIN + "/data/bajus-history.json"},
+    ],
+})
