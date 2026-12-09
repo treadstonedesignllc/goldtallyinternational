@@ -1,0 +1,227 @@
+{
+  "updated": "2026-12-09T12:21:00Z",
+  "price_note": "Spot gold was at $3,779.51 an ounce at 04:08 GMT on Wednesday 9 December, up 0.6%, Reuters reported, after a 0.6% fall on Tuesday 8 December; US gold futures rose 0.2%.",
+  "fundamental": {
+    "score": 0.0,
+    "confidence": "Low"
+  },
+  "headline": "Gold up 0.6% near $3,780 before the Fed decision, with forces for and against evenly weighted",
+  "summary": "Spot gold rose 0.6% to $3,779.51 at 04:08 GMT on Wednesday, Reuters reported, recovering part of Tuesday's 0.6% fall ahead of the Fed decision at 19:00 GMT. Markets have fully priced a 0.25 percentage point rate rise with more expected in 2027, and the dollar is near a 21-month high, which weigh on gold. Continued central bank buying, signs of a weaker US labour market, attacks on shipping in the Strait of Hormuz and a US funding deadline at midnight on Friday 11 December support demand. The bearish and bullish factors carry equal weight, giving a reading of 0.00 with low confidence; no adjustment is made because the score is already at zero. The Fed's projections for 2027, Chair Kevin Warsh's press conference and US consumer prices on Thursday are the next scheduled tests.",
+  "factors": [
+    {
+      "name": "US interest rates",
+      "direction": "bearish",
+      "weight": 3,
+      "detail": "Markets have fully priced a 0.25 percentage point Fed rate rise at the meeting that ends on 9 December, with further rises expected in 2027, Investing.com reported; ANZ analysts said traders expect two more quarter point rises through 2027. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
+      "source": {
+        "title": "Yahoo Finance (Investing.com): Gold prices steady as traders await Fed decision, assess 2027 rate outlook",
+        "url": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-steady-traders-await-020738467.html"
+      }
+    },
+    {
+      "name": "The US dollar and Treasury yields",
+      "direction": "bearish",
+      "weight": 2,
+      "detail": "The dollar held near a 21-month high on Wednesday 9 December before the Fed decision, Reuters reported, and the US dollar index was at 104.76 at 01:32 GMT with Treasury yields broadly stable, according to Investing.com. A firm dollar makes gold dearer for buyers using other currencies.",
+      "source": {
+        "title": "MarketScreener (Reuters): Dollar at 21-month peak before Fed, kiwi firms after RBNZ hike",
+        "url": "https://www.marketscreener.com/news/dollar-at-21-month-peak-before-fed-kiwi-firms-after-rbnz-hike-ce7850dade8bf720"
+      }
+    },
+    {
+      "name": "Central bank buying",
+      "direction": "bullish",
+      "weight": 2,
+      "detail": "Investing.com cited continued purchases by central banks as a support for gold on 9 December. Steady official buying is a source of demand.",
+      "source": {
+        "title": "Yahoo Finance (Investing.com): Gold prices steady as traders await Fed decision, assess 2027 rate outlook",
+        "url": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-steady-traders-await-020738467.html"
+      }
+    },
+    {
+      "name": "US labour market",
+      "direction": "bullish",
+      "weight": 1,
+      "detail": "Investing.com reported signs of weakness in the US labour market and weaker than expected US economic data. Weaker data tends to ease pressure for further rate rises.",
+      "source": {
+        "title": "Yahoo Finance (Investing.com): Gold prices steady as traders await Fed decision, assess 2027 rate outlook",
+        "url": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-steady-traders-await-020738467.html"
+      }
+    },
+    {
+      "name": "Strait of Hormuz shipping",
+      "direction": "bullish",
+      "weight": 1,
+      "detail": "Iran's Revolutionary Guards navy said, according to state media, that oil tankers exploded and caught fire after hitting naval mines in the Strait of Hormuz, and the UK Maritime Trade Operations agency said an LNG tanker was struck by an unknown projectile near Khasab, Oman, Reuters reported. Conflict risk usually adds to demand for safe assets.",
+      "source": {
+        "title": "Yahoo Finance (Reuters): Oil extends decline as surplus concern outweighs Hormuz shipping risk",
+        "url": "https://finance.yahoo.com/energy/articles/oil-extends-decline-surplus-concern-015705703.html"
+      }
+    },
+    {
+      "name": "US government funding",
+      "direction": "bullish",
+      "weight": 1,
+      "detail": "Federal funding expires after midnight on Friday 11 December. The House is set to vote on Wednesday 9 December on a bill funding the government through 19 March 2027, while the Senate released its own stopgap, and Senate talks hit a hurdle over Democratic demands to limit funding for the Iran war, Reuters reported. Shutdown risk usually adds to demand for safe assets.",
+      "source": {
+        "title": "Yahoo News (Reuters): US House tees up vote to avert shutdown, but Senate pursues a different approach",
+        "url": "https://www.yahoo.com/news/politics/articles/us-house-tees-vote-avert-111048416.html"
+      }
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-09",
+      "title": "House sets a Wednesday vote on funding through 19 March 2027 as the Senate pursues its own package",
+      "source": "Reuters via Yahoo News",
+      "url": "https://www.yahoo.com/news/politics/articles/us-house-tees-vote-avert-111048416.html",
+      "impact": "bullish",
+      "why": "Funding expires after midnight on Friday 11 December, and Senate talks hit a hurdle over limits on Iran war funding; shutdown risk usually adds to demand for safe assets."
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Spot gold rises 0.6% to $3,779.51 by 04:08 GMT as the Fed's last decision of the year nears",
+      "source": "Reuters via TradingView",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47K03Q:0-gold-ticks-up-with-fed-rate-decision-on-tap/",
+      "impact": "bullish",
+      "why": "Gold recovered part of Tuesday's fall before the decision."
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Dollar holds near a 21-month high before the Fed; New Zealand's central bank raises rates",
+      "source": "Reuters via MarketScreener",
+      "url": "https://www.marketscreener.com/news/dollar-at-21-month-peak-before-fed-kiwi-firms-after-rbnz-hike-ce7850dade8bf720",
+      "impact": "bearish",
+      "why": "A strong dollar makes gold dearer for buyers using other currencies, and another central bank rate rise adds to the global tightening picture."
+    },
+    {
+      "date": "2026-12-09",
+      "title": "A quarter point Fed rise is fully priced, with ANZ seeing traders expect two more through 2027",
+      "source": "Investing.com via Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-steady-traders-await-020738467.html",
+      "impact": "bearish",
+      "why": "Expected rate rises raise the cost of holding gold, which pays no interest."
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Gold is on course for its worst year since 2013, Investing.com reports",
+      "source": "Investing.com via Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-steady-traders-await-020738467.html",
+      "impact": "bearish",
+      "why": "It places this week's moves within a weak year for gold."
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Tankers hit mines in the Strait of Hormuz, Iran's Guards say; an LNG tanker is struck near Oman",
+      "source": "Reuters via Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/oil-extends-decline-surplus-concern-015705703.html",
+      "impact": "bullish",
+      "why": "Attacks on shipping raise conflict risk, which usually supports safe assets."
+    }
+  ],
+  "calendar": [
+    {
+      "when": "2026-12-09T19:00:00Z",
+      "event": "US Federal Reserve rate decision and Summary of Economic Projections (FOMC meeting 8 to 9 December)",
+      "country": "US",
+      "why": "The size of any rise and the projected path for 2027 can move gold sharply.",
+      "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "when": "2026-12-09T19:30:00Z",
+      "event": "FOMC press conference with Chair Kevin Warsh",
+      "country": "US",
+      "why": "Comments on future rate rises often move the dollar and gold.",
+      "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "when": "2026-12-10T13:30:00Z",
+      "event": "US consumer price index (CPI) for November",
+      "country": "US",
+      "why": "Hotter inflation supports more rate rises; cooler inflation eases pressure on gold.",
+      "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    },
+    {
+      "when": "2026-12-15T13:30:00Z",
+      "event": "US producer price index (PPI) for November",
+      "country": "US",
+      "why": "Producer prices feed into the inflation outlook that shapes Fed rate decisions.",
+      "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    },
+    {
+      "when": "2026-12-16T15:00:00Z",
+      "event": "US employer costs for employee compensation for September",
+      "country": "US",
+      "why": "Labour costs feed into the inflation picture the Fed weighs.",
+      "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    },
+    {
+      "when": "2026-12-17T13:30:00Z",
+      "event": "US import and export price indexes for November",
+      "country": "US",
+      "why": "Import prices add to the inflation picture the Fed weighs.",
+      "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    }
+  ],
+  "watch": [
+    "Whether the Fed raises by 0.25 percentage points at 19:00 GMT on 9 December as priced, how many further rises its projections show for 2027, and what Chair Kevin Warsh says at 19:30 GMT.",
+    "US consumer prices for November on Thursday 10 December; hotter readings would add to the case for more rate rises, cooler ones would ease it.",
+    "The House vote on 9 December and whether the Senate agrees on funding before midnight on Friday 11 December.",
+    "The dollar near a 21-month high and the 10-year Treasury yield; when they rise, the cost of holding gold rises.",
+    "Shipping in the Strait of Hormuz after the reported mine strikes and the attack on an LNG tanker."
+  ],
+  "history": [
+    {
+      "updated": "2026-12-06T14:30:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-06T18:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-07T00:20:00Z",
+      "fundamental": 0.17
+    },
+    {
+      "updated": "2026-12-07T06:20:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-07T12:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-07T18:22:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T00:21:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T06:35:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T12:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T18:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-09T00:23:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-09T06:21:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-09T12:21:00Z",
+      "fundamental": 0.0
+    }
+  ]
+}
