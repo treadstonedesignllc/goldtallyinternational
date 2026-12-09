@@ -78,7 +78,7 @@
      "sym": "Au",
      "label": "Gold",
      "state": "no",
-     "cue": "gold"
+     "cue": "no"
     }
    ],
    "note": "Stars stop at iron.",
@@ -88,7 +88,8 @@
     "expr": "thinking",
     "pose": "explain"
    },
-   "say": "Even giant stars can't. They fuse light elements, from hydrogen all the way up to iron. Then they stop. No gold."
+   "say": "Even giant stars can't. They fuse light elements, from hydrogen all the way up to iron. Then they stop. No gold.",
+   "hold": 1.0
   },
   {
    "type": "collide",
