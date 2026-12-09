@@ -17,9 +17,33 @@ FACTS = [
     "Bangladesh: 1 vori (bhori) = 11.664 grams = 16 ana; 1 ana = 0.729 grams = 6 rati; 1 rati = 0.1215 grams.",
     "Karat purity: 24K = 99.9% (hallmark 999), 22K = 91.67% (916), 21K = 87.5% (875), 18K = 75% (750), 14K = 58.5% (585), 10K = 41.7% (417), 9K = 37.5% (375).",
     "Price of gold per gram of a karat = (spot price per troy ounce / 31.1034768) x purity, converted to the local currency.",
-    "Zakat on gold: the common nisab is 85 grams of pure gold; zakat due is 2.5% of the value of qualifying gold held for a lunar year. Schools differ on jewellery in regular use.",
+    "Zakat on gold: two nisab figures are widely used, 85 grams and 87.48 grams (7.5 tola) of pure gold; zakat due is 2.5% of the value of qualifying gold held for a lunar year. Schools differ on jewellery in regular use and on which nisab to follow.",
     "Jewellery prices add making charges and tax to the gold value; making charges are not paid back when jewellery is sold.",
     "The premium over spot on a bar or coin = (price / spot value of its pure gold content - 1) x 100.",
+]
+
+# Primary sources for the key facts (each already opened and listed on the guide that uses it).
+FACT_SOURCES = [
+    ("NIST Handbook 44, Appendix C: General Tables of Units of Measurement (troy ounce, grain)", "https://www.nist.gov/document/2026-nist-handbook-44-appendix-c"),
+    ("UK Hallmarking Act 1973, Schedule 2: standards of fineness", "https://www.legislation.gov.uk/ukpga/1973/43/schedules"),
+    ("National Zakat Foundation: converting bhoris, tolas and voris into grams", "https://nzf.org.uk/knowledge/how-do-you-convert-your-gold-from-bhoris-tolas-and-voris-into-grams/"),
+    ("Islamic Relief Worldwide: Nisab", "https://islamic-relief.org/zakat/nisab/"),
+    ("Zakat Foundation of America: How do you calculate zakat on gold", "https://www.zakat.org/how-do-you-calculate-zakat-on-gold"),
+]
+
+# Common questions, each with a short self-contained answer and the one page that owns the query (ops/data/keywords.md).
+# Every answer repeats a statement already made on that page. A question is left out if its page does not exist.
+QA = [
+    ("How many grams is 1 tola of gold?", "1 tola = 11.6638 grams. Multiply tola by 11.6638 to get grams.", "/guides/tola-to-grams/"),
+    ("How many grams is 1 vori (bhori) of gold in Bangladesh?", "1 vori = 11.664 grams = 16 ana. Multiply a price per gram by 11.664 to get the price per vori.", "/gold-price/bdt/"),
+    ("How many grams are in a troy ounce?", "1 troy ounce = 31.1034768 grams. The ordinary ounce is 28.3495 grams, so the troy ounce is 9.7% heavier.", "/guides/troy-ounce-vs-ounce/"),
+    ("What is 916 gold?", "916 gold is 22 karat gold: 916 parts pure gold in every 1,000, or 91.6%.", "/guides/what-is-916-gold/"),
+    ("What is the difference between 22K and 24K gold?", "24K (999) is pure gold, used for bars and coins; 22K (916) is 91.67% gold, harder, and the usual jewellery standard. A gram of 22K is worth 91.67% of a gram of 24K.", "/guides/22k-vs-24k-gold/"),
+    ("What do 585, 750 and 375 mean on gold?", "They are purity in parts per thousand: 585 is 14K (58.5% gold), 750 is 18K (75%), 375 is 9K (37.5%).", "/guides/gold-karats-explained/"),
+    ("How do I calculate the value of my gold?", "Gold value = weight in grams x purity (karat / 24) x today's price of pure gold per gram. This is the melt value before any buyer's deduction.", "/guides/how-to-calculate-gold-value-at-home/"),
+    ("How is a gold jewellery price calculated?", "Total = (weight x gold rate for the karat) + making charge + stones and other charges + tax.", "/guides/how-jewellery-prices-are-calculated/"),
+    ("What is the nisab for zakat on gold?", "Two figures are widely used: 85 grams and 87.48 grams (7.5 tola) of pure gold. Zakat is 2.5% of the value of qualifying gold held for a lunar year. Confirm which applies with a scholar you trust.", "/guides/zakat-on-gold-explained/"),
+    ("Is gold cheaper in Dubai than in India?", "Often, but not because the gold is cheaper: gold trades at one international price, and Dubai usually adds less import duty, tax, dealer premium and making charge.", "/guides/is-gold-cheaper-in-dubai/"),
 ]
 
 
@@ -33,14 +57,22 @@ def build(out):
     prices = [_line(p["path"], p["title"], p["desc"]) for p in PAGES if p["path"].startswith("/gold-price/")]
     howto = [_line(f"/guides/{x['slug']}/", x["title"], x["desc"]) for x in newest() if x.get("cat") == "howto"]
     arts = [_line(f"/guides/{x['slug']}/", x["title"], x["desc"]) for x in newest() if x.get("cat") != "howto"]
+    reports = [_line(p["path"], p["title"], p["desc"]) for p in sorted(PAGES, key=lambda x: (x["path"] == "/gold-market-report/", x["path"]), reverse=True) if p["path"].startswith("/gold-market-report/") and not p.get("noindex")]
+    langs = [_line(p["path"], p["title"], p["desc"]) + f" (language: {p['lang']})" for p in PAGES if p.get("lang", "en") != "en" and not p.get("noindex")]
+    qa = [f"- {q} {a} Source page: {DOMAIN}{pth}" for q, a, pth in QA if pth in pages]
     trust = [_line(pth, pages[pth]["title"], pages[pth]["desc"]) for pth in ("/methodology/", "/editorial-policy/", "/about/", "/contact/", "/disclosures/") if pth in pages]
     head = f"# {BRAND}\n\n> {SUMMARY}\n\n"
-    body = ("## Flagship tools and calculators\n" + "\n".join(tools) + "\n\n"
+    body = (("## Quick answers\n" + "\n".join(qa) + "\n\n" if qa else "") +
+            "## Flagship tools and calculators\n" + "\n".join(tools) + "\n\n"
             "## Live gold prices\n" + "\n".join(prices) + "\n\n"
             "## How-to guides\n" + "\n".join(howto) + "\n\n"
             "## Articles\n" + "\n".join(arts) + "\n\n"
-            "## Trust and methodology\n" + "\n".join(trust) + "\n\n"
-            "## Key facts\n" + "\n".join("- " + f for f in FACTS) + "\n")
+            + ("## Daily gold market reports\n" + "\n".join(reports) + "\n\n" if reports else "")
+            + ("## Other languages\n" + "\n".join(langs) + "\n\n" if langs else "")
+            + "## Trust and methodology\n" + "\n".join(trust) + "\n\n"
+            "## Key facts\n" + "\n".join("- " + f for f in FACTS) + "\n"
+            "Full table with sources: " + DOMAIN + "/guides/gold-facts-and-figures/\n\n"
+            "## Sources for the key facts\n" + "\n".join(f"- [{l}]({u})" for l, u in FACT_SOURCES) + "\n")
     open(os.path.join(out, "llms.txt"), "w", encoding="utf-8").write(head + body)
     b = json.load(open(os.path.join(HERE, "..", "src", "static", "data", "market-brief.json"), encoding="utf-8"))
     sig = (f"\n## Gold Market Signal: latest market brief ({b['updated']})\n"

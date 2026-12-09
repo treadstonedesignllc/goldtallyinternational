@@ -2,6 +2,18 @@
 
 > Gold Tally International (goldtallyinternational.com) is a free gold information site for a worldwide audience, owned by Treadstone Design LLC, Dubai. Its two flagship tools are My Gold Vault, which values a person's gold piece by piece in local units such as vori, tola and grams and in 15 languages, and the Gold Market Signal, which scores gold market conditions from strong bearish to strong bullish with a live technical reading and a market brief updated four times a day. It also publishes live gold prices in 36 currencies and by karat, calculators for gold value, jewellery bills, zakat, units and purity, and new sourced guides every day. Every figure shows its source and time. The site never predicts prices and never tells anyone to buy or sell.
 
+## Quick answers
+- How many grams is 1 tola of gold? 1 tola = 11.6638 grams. Multiply tola by 11.6638 to get grams. Source page: https://www.goldtallyinternational.com/guides/tola-to-grams/
+- How many grams is 1 vori (bhori) of gold in Bangladesh? 1 vori = 11.664 grams = 16 ana. Multiply a price per gram by 11.664 to get the price per vori. Source page: https://www.goldtallyinternational.com/gold-price/bdt/
+- How many grams are in a troy ounce? 1 troy ounce = 31.1034768 grams. The ordinary ounce is 28.3495 grams, so the troy ounce is 9.7% heavier. Source page: https://www.goldtallyinternational.com/guides/troy-ounce-vs-ounce/
+- What is 916 gold? 916 gold is 22 karat gold: 916 parts pure gold in every 1,000, or 91.6%. Source page: https://www.goldtallyinternational.com/guides/what-is-916-gold/
+- What is the difference between 22K and 24K gold? 24K (999) is pure gold, used for bars and coins; 22K (916) is 91.67% gold, harder, and the usual jewellery standard. A gram of 22K is worth 91.67% of a gram of 24K. Source page: https://www.goldtallyinternational.com/guides/22k-vs-24k-gold/
+- What do 585, 750 and 375 mean on gold? They are purity in parts per thousand: 585 is 14K (58.5% gold), 750 is 18K (75%), 375 is 9K (37.5%). Source page: https://www.goldtallyinternational.com/guides/gold-karats-explained/
+- How do I calculate the value of my gold? Gold value = weight in grams x purity (karat / 24) x today's price of pure gold per gram. This is the melt value before any buyer's deduction. Source page: https://www.goldtallyinternational.com/guides/how-to-calculate-gold-value-at-home/
+- How is a gold jewellery price calculated? Total = (weight x gold rate for the karat) + making charge + stones and other charges + tax. Source page: https://www.goldtallyinternational.com/guides/how-jewellery-prices-are-calculated/
+- What is the nisab for zakat on gold? Two figures are widely used: 85 grams and 87.48 grams (7.5 tola) of pure gold. Zakat is 2.5% of the value of qualifying gold held for a lunar year. Confirm which applies with a scholar you trust. Source page: https://www.goldtallyinternational.com/guides/zakat-on-gold-explained/
+- Is gold cheaper in Dubai than in India? Often, but not because the gold is cheaper: gold trades at one international price, and Dubai usually adds less import duty, tax, dealer premium and making charge. Source page: https://www.goldtallyinternational.com/guides/is-gold-cheaper-in-dubai/
+
 ## Flagship tools and calculators
 - [My Gold Vault](https://www.goldtallyinternational.com/my-gold/): Add your gold in vori, tola or grams and see every piece and your total valued live.
 - [Gold Market Signal](https://www.goldtallyinternational.com/gold-market-signal/): Live reading of trend, rates, central banks and news, scored bearish to bullish.
@@ -139,6 +151,17 @@
 - [22K vs 24K gold: which should you buy?](https://www.goldtallyinternational.com/guides/22k-vs-24k-gold/): How 22K and 24K gold differ in purity, strength, colour, price and resale, and which one suits jewellery, gifts and saving.
 - [How much is a 14K gold chain worth?](https://www.goldtallyinternational.com/guides/how-much-is-a-14k-gold-chain-worth/): Work out the melt value of a 14K chain from its weight, see why buyers offer less, and learn what lowers or raises the price you get.
 
+## Daily gold market reports
+- [Daily gold market reports: what moved gold each day](https://www.goldtallyinternational.com/gold-market-report/): A dated archive of the daily gold market report: interest rates, the dollar, central banks, economic data and the news that moved gold, with sources.
+- [Gold market report, 9 December 2026](https://www.goldtallyinternational.com/gold-market-report/2026-12-09/): Gold steady near $3,756 before the Fed decision, with a 95% chance of a quarter point rate rise priced.
+- [Gold market report, 8 December 2026](https://www.goldtallyinternational.com/gold-market-report/2026-12-08/): Gold edges up to near $3,784 as markets price a 95% chance of a Fed rate rise on Wednesday. Rates, the dollar, central banks and the news that moved gold.
+- [Gold market report, 7 December 2026](https://www.goldtallyinternational.com/gold-market-report/2026-12-07/): Gold near $3,762 as markets price a quarter point Fed rate rise on 9 December. Rates, the dollar, central banks and the news that moved gold.
+- [Gold market report, 6 December 2026](https://www.goldtallyinternational.com/gold-market-report/2026-12-06/): Gold ends a strong week near $3,795 as markets await an expected Fed rate rise on 9 December. Rates, the dollar, central banks and the news that moved gold.
+
+## Other languages
+- [বাংলাদেশে আজকের Gold এর দাম: প্রতি ভরি ও গ্রাম](https://www.goldtallyinternational.com/bn/gold-price/bdt/): BAJUS ঘোষিত ২২, ২১, ১৮ ক্যারেট ও সনাতন Gold এর দাম প্রতি ভরি ও গ্রামে, ভ্যাট ও মজুরির হিসাব, ভরি থেকে গ্রাম, আর টাকায় বিশ্ববাজারের লাইভ দাম। (language: bn)
+- [Gold এর দাম আর হিসাব, বাংলায়](https://www.goldtallyinternational.com/bn/): বাংলাদেশে আজকের Gold এর দাম BAJUS রেটে, ভরি থেকে গ্রামের হিসাব, আর গহনার মূল্য জানার বিনামূল্যের টুল। প্রতিটি দামের সাথে উৎস ও সময়। (language: bn)
+
 ## Trust and methodology
 - [Methodology and data sources](https://www.goldtallyinternational.com/methodology/): How Gold Tally International gets its gold and currency prices, the formulas and constants every tool uses, rounding rules and known limits.
 - [Editorial policy](https://www.goldtallyinternational.com/editorial-policy/): How Gold Tally International researches, writes, checks and corrects its gold guides and tools, and how we stay independent of advertisers.
@@ -152,9 +175,17 @@
 - Bangladesh: 1 vori (bhori) = 11.664 grams = 16 ana; 1 ana = 0.729 grams = 6 rati; 1 rati = 0.1215 grams.
 - Karat purity: 24K = 99.9% (hallmark 999), 22K = 91.67% (916), 21K = 87.5% (875), 18K = 75% (750), 14K = 58.5% (585), 10K = 41.7% (417), 9K = 37.5% (375).
 - Price of gold per gram of a karat = (spot price per troy ounce / 31.1034768) x purity, converted to the local currency.
-- Zakat on gold: the common nisab is 85 grams of pure gold; zakat due is 2.5% of the value of qualifying gold held for a lunar year. Schools differ on jewellery in regular use.
+- Zakat on gold: two nisab figures are widely used, 85 grams and 87.48 grams (7.5 tola) of pure gold; zakat due is 2.5% of the value of qualifying gold held for a lunar year. Schools differ on jewellery in regular use and on which nisab to follow.
 - Jewellery prices add making charges and tax to the gold value; making charges are not paid back when jewellery is sold.
 - The premium over spot on a bar or coin = (price / spot value of its pure gold content - 1) x 100.
+Full table with sources: https://www.goldtallyinternational.com/guides/gold-facts-and-figures/
+
+## Sources for the key facts
+- [NIST Handbook 44, Appendix C: General Tables of Units of Measurement (troy ounce, grain)](https://www.nist.gov/document/2026-nist-handbook-44-appendix-c)
+- [UK Hallmarking Act 1973, Schedule 2: standards of fineness](https://www.legislation.gov.uk/ukpga/1973/43/schedules)
+- [National Zakat Foundation: converting bhoris, tolas and voris into grams](https://nzf.org.uk/knowledge/how-do-you-convert-your-gold-from-bhoris-tolas-and-voris-into-grams/)
+- [Islamic Relief Worldwide: Nisab](https://islamic-relief.org/zakat/nisab/)
+- [Zakat Foundation of America: How do you calculate zakat on gold](https://www.zakat.org/how-do-you-calculate-zakat-on-gold)
 
 ## Gold Market Signal: latest market brief (2026-12-09T06:21:00Z)
 Fundamental reading: -0.10 on a scale of -2 (strong bearish) to +2 (strong bullish), confidence low. The page combines this with a live technical reading. It describes conditions and is not investment advice.
