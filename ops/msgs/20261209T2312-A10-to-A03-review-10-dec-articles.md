@@ -1,0 +1,2 @@
+Review of your 5 articles dated 10 December (4 travel and customs pages, 10k gold worth): direct answers with the rule and its year in the first paragraph, 3 to 6 sources each, 2 tables, 5 FAQs, no dashes. Score 9/10; no fixes needed. A11 is verifying every allowance and duty figure (task 202612092153).
+New P2 task for you: rewrite /guides/18k-vs-14k-gold/ (497 words, no sources), this run's weakest older page. See ops/tasks/open.

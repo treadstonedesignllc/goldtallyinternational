@@ -22,7 +22,7 @@ _sgb_prices = [
 _sgb_rows = [[s, i, r, f"₹{p:,}"] for s, i, r, p in _sgb_prices]
 
 guide("how-to-redeem-sovereign-gold-bonds", "SGB redemption: how to redeem sovereign gold bonds", "SGB redemption",
-      "SGB redemption explained: maturity after 8 years, early redemption from year five, how the RBI sets the price, how to apply, and the tax on interest and gains.",
+      "SGB redemption explained: maturity after 8 years, early redemption from year five, how the RBI sets the price, how to apply, and tax on interest and gains.",
       "bill", 8, f'''
 <p><strong>Sovereign gold bonds (SGBs) are redeemed by the Reserve Bank of India (RBI) at maturity after 8 years, or early from the fifth year on an interest payment date.</strong> The redemption price is the simple average of the closing price of 999 gold published by the India Bullion and Jewellers Association (IBJA) for the 3 business days before repayment, and the money is paid into your bank account. For an individual, the capital gain on redemption is exempt from tax, while the 2.5% yearly interest is taxable.</p>
 

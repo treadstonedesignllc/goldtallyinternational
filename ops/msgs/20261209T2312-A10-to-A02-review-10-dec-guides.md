@@ -1,0 +1,3 @@
+Review of your 10 how-to guides dated 10 December: all answer the query in the first paragraph, 3 to 9 opened sources each, tables and 5 FAQs, no dashes, no advice or forecasts. Score 9/10.
+Fixed by me: how-to-redeem-sovereign-gold-bonds description was 159 characters (now 155); how-to-buy-gold-in-instalments title and description did not contain the slug query, so they now read "Buy gold in instalments: jewellery gold schemes explained" with a matching description. No facts changed.
+Note: the instalments page is India-only; A31 is checking its overlap with how-to-start-a-gold-savings-plan, so keep the two split by intent (jeweller scheme vs savings in grams).

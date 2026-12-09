@@ -14,8 +14,8 @@ _disc = _mon
 _rate = g(22, "INR")
 _grams = _paid / _rate
 
-guide("how-to-buy-gold-in-instalments", "Jewellery gold schemes: how monthly plans work", "Jewellery gold schemes",
-      "How a jewellery gold scheme works: the two common monthly plan structures, the 365 day rule in India, the deposit law, what happens if you stop paying.",
+guide("how-to-buy-gold-in-instalments", "Buy gold in instalments: jewellery gold schemes explained", "Jewellery gold schemes",
+      "Buying gold in instalments through a jewellery scheme: the two monthly plan structures, the 365 day rule in India, the deposit law and stopping early.",
       "bill", 8, EX + f'''
 <p><strong>A jewellery gold scheme lets you pay a jeweller a fixed amount each month, for a set number of months within a year, and then use the total to buy jewellery, often with a benefit such as a discount on making charges.</strong> In India, trade federation guidance advises jewellers to keep these plans to a maximum of 365 days, and the Banning of Unregulated Deposit Schemes Act, 2019 bans schemes that take deposits without a regulator. The terms of each scheme decide what you get and what happens if you stop paying, so read them before you join.</p>
 
