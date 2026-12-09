@@ -40,7 +40,8 @@ guide("how-to-start-a-gold-savings-plan", "How to start a gold savings plan", "G
 <p>Record each purchase with the date, grams, price paid and fees. Review once or twice a year: total grams, total cost and current value. The <a href="/my-gold/">My Gold Vault</a> tool can hold your list and show the value at today's price, and the <a href="/gold-price/">live gold price</a> page shows the current rate in your currency.</p>
 
 <h2>Zakat and tax</h2>
-<p>Gold savings may count towards zakat once they reach the nisab. Our <a href="/tools/zakat-on-gold-calculator/">zakat calculator</a> shows how. Tax on gains from gold differs by country and product, so check your local rules.</p>''',
+<p>Gold savings may count towards zakat once they reach the nisab. Our <a href="/tools/zakat-on-gold-calculator/">zakat calculator</a> shows how. Tax on gains from gold differs by country and product, so check your local rules.</p>
+<p>If you are considering a jeweller's monthly scheme, our guide to <a href="/guides/how-to-buy-gold-in-instalments/">jewellery gold schemes</a> explains how they work, the 365 day guidance in India and what happens if you stop paying.</p>''',
       faqs=[("Can I save in gold monthly?", "Yes. You can buy small bars or coins, invest monthly in a regulated gold fund or ETF, or join an accumulation plan with a bank, mint or jeweller."),
             ("How much gold can I buy with a small monthly amount?", "Divide the amount by the price per gram, then allow for costs. The gold savings planner does this with today's price."),
             ("Is it cheaper to buy gold monthly or all at once?", "Costs depend on the route. With physical gold, fewer larger purchases usually cost less per gram. Regular buying spreads purchases across different prices."),

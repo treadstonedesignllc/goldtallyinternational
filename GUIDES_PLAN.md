@@ -6,19 +6,19 @@ Before writing, check that no existing guide or article (build/content_guides.py
 
 ## Priority queue (A20, 2026-12-09: the guide writer takes the first ten unchecked topics from here)
 Ordered by worldwide search demand, fit and winnability. Keyword map and owner pages: ops/data/keywords.md. Published and skipped topics follow below.
-- [ ] how-to-redeem-sovereign-gold-bonds | "SGB redemption" | maturity, early redemption windows, RBI price, tax on redemption | tools: INR page
+- [x] how-to-redeem-sovereign-gold-bonds | "SGB redemption" | maturity, early redemption windows, RBI price, tax on redemption | tools: INR page
   Priority (A20 2026-12-09): early SGB tranches are maturing and RBI publishes redemption prices each window; high Indian demand and a clear official source (RBI press releases).
-- [ ] how-to-pay-tax-on-selling-gold-in-india | "tax on selling gold India" | short and long term gains, 24 month rule, 12.5%, jewellery and ETFs | tools: INR page, Gold Value
-- [ ] how-to-hold-gold-in-an-ira | "gold IRA rules" | IRS fineness and approved coins, custodians, storage, fees, risks | tools: USD page
+- [x] how-to-pay-tax-on-selling-gold-in-india | "tax on selling gold India" | short and long term gains, 24 month rule, 12.5%, jewellery and ETFs | tools: INR page, Gold Value
+- [x] how-to-hold-gold-in-an-ira | "gold IRA rules" | IRS fineness and approved coins, custodians, storage, fees, risks | tools: USD page
   Priority (A20 2026-12-09): one of the largest US gold queries; neutral rules page (IRC 408(m), IRS fineness) against an affiliate-heavy results page. No provider named.
-- [ ] how-to-buy-silver-vs-gold | "gold or silver investment" | differences in volatility, storage, tax (no advice) | tools: Gold price
+- [x] how-to-buy-silver-vs-gold | "gold or silver investment" | differences in volatility, storage, tax (no advice) | tools: Gold price
   Priority (A20 2026-12-09): silver price queries now rival gold in volume worldwide; compare only, no advice.
-- [ ] how-to-buy-1-kg-gold-bar | "1 kg gold bar" | weight, value, premium, storage | tools: Unit Converter
-- [ ] how-to-pay-tax-on-selling-gold-in-the-us | "tax on selling gold US" | collectibles rate, basis, holding period, reporting | tools: USD page
-- [ ] how-to-buy-gold-from-a-bank | "buy gold from bank" | which banks sell, premiums, buy back limits | tools: 24K page
-- [ ] how-to-think-about-gold-and-inflation | "is gold a hedge against inflation" | what long run data shows, periods when it did not hold (no prediction) | tools: Gold price
-- [ ] how-to-pay-tax-on-selling-gold-in-the-uk | "capital gains tax on gold UK" | CGT free coins, chattels rule, allowances, records | tools: GBP page
-- [ ] how-to-buy-gold-in-instalments | "jewellery gold scheme" | jeweller monthly schemes, rules on deposits, what happens if you stop paying | tools: Savings Planner
+- [x] how-to-buy-1-kg-gold-bar | "1 kg gold bar" | weight, value, premium, storage | tools: Unit Converter
+- [x] how-to-pay-tax-on-selling-gold-in-the-us | "tax on selling gold US" | collectibles rate, basis, holding period, reporting | tools: USD page
+- [x] how-to-buy-gold-from-a-bank | "buy gold from bank" | which banks sell, premiums, buy back limits | tools: 24K page
+- [x] how-to-think-about-gold-and-inflation | "is gold a hedge against inflation" | what long run data shows, periods when it did not hold (no prediction) | tools: Gold price
+- [x] how-to-pay-tax-on-selling-gold-in-the-uk | "capital gains tax on gold UK" | CGT free coins, chattels rule, allowances, records | tools: GBP page
+- [x] how-to-buy-gold-in-instalments | "jewellery gold scheme" | jeweller monthly schemes, rules on deposits, what happens if you stop paying | tools: Savings Planner
 - [ ] is-gold-investment-halal | "is gold investment halal" | hand to hand rule for gold trades, instalment and online gold, ETFs and digital gold, what AAOIFI Shariah Standard 57 says, where scholars differ (confirm with a scholar) | tools: Zakat, Gold Savings Planner
   Added (A20 2026-12-09): the zakat and Islamic cluster has 2 pages; this intent has no page and peaks before Ramadan. No fatwa of our own: report the published standards.
 - [ ] how-to-pay-zakat-on-gold-business-stock | "zakat on jewellery shop stock" | trade goods rule, valuing stock, worked example (confirm with a scholar) | tools: Zakat

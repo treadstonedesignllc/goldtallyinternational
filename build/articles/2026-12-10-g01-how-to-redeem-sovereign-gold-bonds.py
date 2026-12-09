@@ -1,0 +1,84 @@
+_sgb_steps = [
+    ("Find your bond's issue date", "Check your holding statement, demat account or certificate for the series name and issue date. Early redemption opens after the fifth year from that date."),
+    ("Note the next interest date", "Interest is paid every six months. Early redemption is only possible on one of these interest payment dates."),
+    ("Apply in time", "Contact the bank, post office, SHCIL office or agent you bought through about 30 days before the interest date. The RBI says requests are accepted only if made at least one day before that date."),
+    ("Check your bank details", "Redemption money goes to the bank account you gave when you applied, so make sure it is still open and correct."),
+    ("Check the RBI price", "Shortly before each redemption date, the RBI publishes the price per unit in a press release. One unit is one gram of gold."),
+    ("Keep the records", "Save the credit advice, the press release and your interest statements for your tax return."),
+]
+
+_sgb_prices = [
+    ("SGB 2021-22 Series VIII", "7 Dec 2021", "7 Dec 2026", 12613),
+    ("SGB 2019-20 Series VI", "30 Oct 2019", "30 Oct 2026", 14213),
+    ("SGB 2020-21 Series I", "28 Apr 2020", "28 Oct 2026", 14159),
+    ("SGB 2021-22 Series VI", "7 Sep 2021", "7 Sep 2026", 15334),
+    ("SGB 2021-22 Series V", "17 Aug 2021", "17 Aug 2026", 15295),
+    ("SGB 2018-19 Series VI", "12 Feb 2019", "12 Aug 2026", 15102),
+    ("SGB 2018-19 Series IV", "1 Jan 2019", "1 Jul 2026", 14086),
+    ("SGB 2019-20 Series I", "11 Jun 2019", "11 Jun 2026", 15038),
+    ("SGB 2021-22 Series III", "8 Jun 2021", "8 Jun 2026", 15512),
+    ("SGB 2021-22 Series I", "25 May 2021", "25 May 2026", 15840),
+]
+_sgb_rows = [[s, i, r, f"₹{p:,}"] for s, i, r, p in _sgb_prices]
+
+guide("how-to-redeem-sovereign-gold-bonds", "SGB redemption: how to redeem sovereign gold bonds", "SGB redemption",
+      "SGB redemption explained: maturity after 8 years, early redemption from year five, how the RBI sets the price, how to apply, and the tax on interest and gains.",
+      "bill", 8, f'''
+<p><strong>Sovereign gold bonds (SGBs) are redeemed by the Reserve Bank of India (RBI) at maturity after 8 years, or early from the fifth year on an interest payment date.</strong> The redemption price is the simple average of the closing price of 999 gold published by the India Bullion and Jewellers Association (IBJA) for the 3 business days before repayment, and the money is paid into your bank account. For an individual, the capital gain on redemption is exempt from tax, while the 2.5% yearly interest is taxable.</p>
+
+<h2>Step by step: early redemption</h2>
+<ol>{"".join(f"<li><strong>{a}.</strong> {b}</li>" for a, b in _sgb_steps)}</ol>
+<p>The rules on this page come from the RBI's frequently asked questions on the scheme, last updated on 4 February 2019. Each tranche is issued under its own notification, so check the terms for your series with your bank or the RBI.</p>
+
+<h2>When can you redeem an SGB?</h2>
+<p>Each bond has a tenor of 8 years. The RBI allows early encashment or redemption after the fifth year from the date of issue, but only on the dates when interest is paid. Interest is paid every six months, so a bond issued in a given month has two possible redemption windows each year from year five onwards, roughly six months apart.</p>
+<p>At full maturity you do not have to apply. The RBI FAQ says the investor is advised one month before maturity, and the maturity proceeds are credited to the bank account on record. If your account details have changed since you bought the bond, update them with the issuing bank, post office or agent before that date.</p>
+
+<h2>How the RBI sets the redemption price</h2>
+<p>The price is not chosen by your bank. Under the scheme, the RBI uses the simple average of the closing price of gold of 999 purity, as published by IBJA, for the 3 business days before the date of repayment. The RBI announces this price per unit in a press release a few days before the redemption date.</p>
+<p>One unit of an SGB is one gram of gold, so the price per unit is in effect the average price of one gram of 999 gold over those three days. You can compare it with the <a href="/gold-price/inr/">gold price in India today</a> or the <a href="/gold-price/24k/">24K gold price</a> page. For the units and purity behind these figures, see <a href="/guides/gold-facts-and-figures/">gold facts and figures</a>.</p>
+
+<h2>Recent RBI premature redemption prices</h2>
+<p>The table lists premature redemption prices published by the RBI in 2026, newest first. Each price is per unit, that is per gram, and was set from the IBJA average for the three business days before the redemption date.</p>
+{tbl(["Series", "Issue date", "Redemption date", "Price per unit"], _sgb_rows, "RBI premature redemption prices for sovereign gold bonds, 2026")}
+<p>Source: RBI press releases on premature redemption prices, May to December 2026. The price for a given date is the same for every series redeemed on that date, because it depends only on the gold price, not on the issue price you paid.</p>
+<p>To see what your holding would bring at one of these prices, multiply the number of units by the price. For example, 50 units redeemed on 7 December 2026 at ₹12,613 per unit came to ₹630,650. The <a href="/tools/gold-value-calculator/">gold value calculator</a> does the same sum for any weight at today's price.</p>
+
+<h2>Where to apply</h2>
+<p>SGBs were sold through nationalised banks, scheduled private and foreign banks, designated post offices, the Stock Holding Corporation of India (SHCIL) and authorised stock exchanges, either directly or through agents. To redeem early, the RBI tells investors to approach the same bank, SHCIL office, post office or agent about 30 days before the interest date. A request made less than one day before the interest date will not be accepted, so the safe course is to apply well inside the window.</p>
+<p>If you hold your bonds in a demat account through a broker, ask the broker or your depository participant how it handles redemption requests, since the process runs through them.</p>
+
+<h2>Selling on the stock exchange instead</h2>
+<p>Bonds held in demat form can be traded on the stock exchanges. This gives you a way out before year five, or between redemption windows. The price on the exchange is set by buyers and sellers, so it can be above or below the RBI redemption price. Check the bid and ask prices and your broker's charges before you place an order. The tax treatment of an exchange sale also differs from a redemption, as the next section explains.</p>
+
+<h2>How redemption is taxed</h2>
+<p>There are two parts to the money you receive from an SGB, and they are taxed differently.</p>
+{tbl(["What you receive", "Tax position", "Source"], [
+    ["Interest at 2.5% a year", "Taxable under the Income-tax Act. No tax is deducted at source.", "RBI SGB FAQ"],
+    ["Gain on redemption by the RBI, for an individual", "Exempt: redemption is not treated as a transfer (section 47(viic))", "RBI SGB FAQ, Income Tax Department"],
+    ["Gain on sale or transfer, for example on the stock exchange", "Taxable as a capital gain. The RBI FAQ notes indexation benefits on long term gains from transfer.", "RBI SGB FAQ, Income Tax Department"],
+], "Tax on sovereign gold bond income for individuals")}
+<p>The interest is 2.50% a year, fixed, on the amount you first invested, not on the current value of the gold. It is paid every six months into your bank account, and the last instalment is paid with the principal at maturity. As an example, a ₹50,000 investment earns ₹1,250 a year, paid as two instalments of ₹625. You report it as income in your return.</p>
+<p>The exemption covers redemption by the RBI for an individual, whether at maturity or early. A sale to another investor on the exchange is a transfer, so the gain is taxed under the capital gains rules. The Income Tax Department page used here says indexation remains available for sovereign gold bonds. Tax law in India has changed several times in recent years, so confirm the current treatment and rates with the Income Tax Department or a tax adviser before you sell. Our guide to <a href="/guides/how-to-pay-tax-on-selling-gold-in-india/">tax on selling gold in India</a> covers gold in its other forms.</p>
+
+<h2>What to check before you redeem</h2>
+<ul>
+<li><strong>Your series and issue date.</strong> These decide when your redemption windows fall.</li>
+<li><strong>Your bank account.</strong> Money can only go to the account on record.</li>
+<li><strong>The exchange price.</strong> If you want to exit between windows, compare it with the latest RBI price.</li>
+<li><strong>Your holding limits and records.</strong> The scheme allowed from 1 g up to 4 kg per financial year for individuals and Hindu undivided families, and 20 kg for trusts. Keep the allotment advice, as you may need it later.</li>
+</ul>
+<p>Whether to redeem, hold to maturity or sell is a personal decision that depends on your other assets, your tax position and when you need the money. A licensed financial adviser can help you weigh it. For how SGBs compare with other ways to hold gold, read <a href="/guides/how-to-invest-in-gold/">how to invest in gold</a>, <a href="/guides/gold-etfs-explained/">gold ETFs explained</a> and <a href="/guides/how-to-buy-gold-in-india/">how to buy gold in India</a>.</p>''',
+      faqs=[("When can I redeem my sovereign gold bond early?", "After the fifth year from the date of issue, on an interest payment date. Apply to your bank, post office, SHCIL office or agent about 30 days before that date; the RBI accepts requests made at least one day before it."),
+            ("How is the SGB redemption price calculated?", "It is the simple average of the closing price of 999 gold published by the India Bullion and Jewellers Association for the 3 business days before the repayment date. The RBI announces it per unit, and one unit is one gram."),
+            ("Is SGB redemption tax free?", "For an individual, the capital gain on redemption by the RBI is exempt because redemption is not treated as a transfer under section 47(viic). The 2.5% interest is taxable, and a sale on the stock exchange is taxed as a capital gain. Confirm the current rules with the Income Tax Department."),
+            ("Do I need to apply to redeem at maturity?", "The RBI FAQ says investors are advised one month before maturity and the proceeds are credited to the bank account on record. Keep your account details up to date with the bank or agent."),
+            ("Can I sell an SGB before five years?", "Yes, if it is held in demat form you can sell it on a stock exchange. The price is set by the market and can differ from the RBI redemption price, and the gain is taxed as a capital gain.")],
+      tools=[("/gold-price/inr/", "Gold price in India (INR)"), ("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/gold-price/24k/", "24K gold price today")],
+      keyfigs=[("Tenor", "8 years"), ("Early redemption", "From year 5"), ("Interest", "2.50% a year"), ("1 unit", "1 g of 999 gold")],
+      howto=_sgb_steps, date="2026-12-10", cat="howto",
+      sources=[("Reserve Bank of India: Sovereign Gold Bond Scheme FAQs", "https://www.rbi.org.in/scripts/FS_FAQs.aspx?Id=109"),
+               ("Income Tax Department: Income under the head Capital Gains", "https://incometaxindia.gov.in/Documents/Left%20Menu/income-from-capital-gains.htm"),
+               ("Reserve Bank of India: Premature redemption price for SGB 2021-22 Series VIII (4 December 2026)", "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64127"),
+               ("Reserve Bank of India: Premature redemption price for SGB 2019-20 Series VI (29 October 2026)", "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63884"),
+               ("Reserve Bank of India: Premature redemption price for SGB 2021-22 Series VI (4 September 2026)", "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63525")])

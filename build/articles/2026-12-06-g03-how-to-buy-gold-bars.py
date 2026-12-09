@@ -47,7 +47,8 @@ guide("how-to-buy-gold-bars", "How to buy gold bars: sizes, refiners and prices"
 
 <h2>Tax and paperwork</h2>
 <p>Investment gold bars are exempt from VAT in the UK and the EU when they meet the legal definition (for one EU country in detail, see <a href="/guides/how-to-buy-gold-in-germany/">how to buy gold in Germany</a>), and qualifying investment gold is free of GST in Singapore (see <a href="/guides/how-to-buy-gold-in-singapore/">how to buy gold in Singapore</a>). In India, gold bars carry 3% GST. In the UK, bars are subject to capital gains tax, unlike legal tender coins. Keep your invoice: you will need it when you sell. Confirm the current rules in your country.</p>
-<p>For a wider view of the options, read <a href="/guides/how-to-buy-physical-gold/">how to buy physical gold</a>.</p>''',
+<p>For a wider view of the options, read <a href="/guides/how-to-buy-physical-gold/">how to buy physical gold</a>.</p>
+<p>For the largest retail size in detail, including its weight in ounces and tola, published dimensions and resale checks, read our guide to the <a href="/guides/how-to-buy-1-kg-gold-bar/">1 kg gold bar</a>.</p>''',
       faqs=[("What size gold bar should I buy?", "Smaller bars cost more per gram but are easier to sell in part. Larger bars cost less per gram but must be sold whole. Many buyers mix sizes."),
             ("What is a Good Delivery gold bar?", "A bar that meets the London Bullion Market Association's standard for the wholesale market: 350 to 430 fine troy ounces, at least 995 fine, made by a refiner on the Good Delivery list."),
             ("Should I open the sealed card on my gold bar?", "It is better not to. Dealers may pay less for bars with opened or damaged packaging."),
