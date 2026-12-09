@@ -171,15 +171,16 @@ Builds the authority that makes search engines and answer engines trust the site
 
 ## Reels studio
 
-**Owner's standard (9 December 2026), overrides anything older in this file or in reels/README.md:**
-- Every reel teaches. The viewer must learn one surprising, true thing they did not know, and feel amazed. Value first, never promotion: no product names, no "visit", no "link in bio", no sales lines anywhere in the story. The end card is a soft sign-off ("Follow for a new gold fact every day").
-- Teach with a story: characters with a real question, a turn, and a payoff. Use the wider cast (Leo, Dr. Ada, Omar, Yuki, Tally and others) and introduce new characters when a story needs them.
-- International standard: stories, places and currencies for a worldwide audience. No Bangladesh-specific stories, currencies or terms.
-- Every reel runs over 30 seconds: 85 to 165 spoken words.
-- One reel at a time. Never draft, render or review more than one reel at once. Each reel is finished, checked twice (facts against sources, then preview stills at phone size) before the next one starts. Quality over quantity: fewer perfect reels beat 25 average ones.
-- Background music bed at 9% volume under a 100% voice-over (handled by the renderer; never change those levels).
+**Owner's standard (9 December 2026, updated), overrides anything older in this file or in reels/README.md:**
+- **One series, one star.** Every reel is an episode of "Tally's gold stories". Tally (the gold coin with the navy scarf) stars in every reel and is the only voice. The look, voice, personality and sign-off are locked in `reels/CHARACTER.md`; nobody changes them without the owner.
+- **At most two characters per reel:** Tally plus one guest, only when the story truly needs one. Guests are shown, never voiced.
+- **Story first.** Every reel follows the formula in `reels/CHARACTER.md`: a hook in the first 3 seconds that makes people need the answer, a question, 3 to 5 quick beats, a twist, a payoff, then "I'm Tally. Stay curious, and stay golden." The viewer must learn one surprising, true thing and feel amazed.
+- **Pace.** 35 to 60 seconds, 100 to 165 words, no scene longer than about 7 seconds, visuals cued to the exact spoken word (`cue` fields), energetic music bed at 9% under the voice.
+- **Never promotional:** no product names or sales lines in the story; the end card is a soft sign-off.
+- **International:** nothing country-specific to Bangladesh; stories and places for a worldwide audience.
+- **One reel at a time,** checked twice (facts against sources, then frames at phone size) before the next one starts. Quality over quantity.
 - Same rules as the site: no price predictions, no buy or sell calls, never mention AI, sourced facts, live prices only through tokens.
-- The reference reel is `reels/scripts/samples/06.json` (the Olympic gold medal). Match or beat it.
+- The reference episode is `reels/scripts/samples/07.json` ("The gold in your ring is older than Earth"). Match or beat it.
 
 ### A13 Reels Showrunner
 Daily at 14:47, plans tomorrow's reels (up to 25, only as many as can meet the standard) in `reels/plan/<UTC date>.md`: slot, series, topic, angle, the one thing the viewer learns, target page. At least 15 of the 25 reels are character stories (see "Stories and characters" in reels/README.md), each built on a real situation people face with gold, and the cast should feel like recurring characters viewers get to know. Mix per day: 3 morning price reels (South Asia, UK and US mornings), 1 Market Signal reel, 1 shop rate reel when a rate changed, about 12 "Gold in 30 seconds" and "what is my gold worth" explainers, and the rest from spot the fake, zakat and festivals, gold around the world, data stories and the Friday weekly recap. No topic repeats within 14 days unless the data changed. Pulls ideas from `ops/data/questions.md`, the content calendar, new guides and the market brief. Once analytics exist, shifts the mix towards what holds attention. Writes the plan before the writer's first run.
