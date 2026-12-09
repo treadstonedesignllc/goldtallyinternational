@@ -356,7 +356,7 @@ def render(script_path, out_dir, use_voice=True, preview_frames=0, allow_sample=
             fx = "[2:a]loudnorm=I=-15:TP=-1.5:LRA=11,aresample=44100,volume=0.09,afade=t=in:d=0.6,afade=t=out:st=%.2f:d=1.2[m];" % max(0, duration - 1.2)
             if sfx_file:
                 cmd += ["-i", str(sfx_file)]
-                fx += "[1:a]loudnorm=I=-15:TP=-1.5:LRA=11,aresample=44100[v];[3:a]aresample=44100[x];[v][m][x]amix=inputs=3:duration=first:dropout_transition=0:normalize=0,alimiter=limit=0.89[a]"
+                fx += "[1:a]loudnorm=I=-15:TP=-1.5:LRA=11,aresample=44100[v];[3:a]aresample=44100[x];[v][m][x]amix=inputs=3:duration=first:dropout_transition=0:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100[a]"
             else:
                 fx += "[1:a]loudnorm=I=-15:TP=-1.5:LRA=11,aresample=44100[v];[v][m]amix=inputs=2:duration=first:dropout_transition=0:normalize=0[a]"
             cmd += ["-filter_complex", fx, "-map", "0:v", "-map", "[a]"]
