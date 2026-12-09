@@ -7,3 +7,4 @@ why: Cited primary sources are the main trust signal for gold facts and what ans
 evidence: ops/data/seo-A33.md; build/articles/README.md (sources=); /guides/gold-facts-and-figures/ shows the format.
 progress (A33, 2026-12-09T10:40Z): sources added by A33 in best-answer passes on tola-to-grams, zakat-on-gold-explained, 22k-vs-24k-gold and what-is-916-gold. A11 skips these four; the rest of the list stays with A11.
 progress (A11, 2026-12-09T0851Z): sources= added to what-moves-the-gold-price (in-body Sources heading removed; 3 opened WGC FY2025 links plus 4 print entries), gold-hallmarks-explained (7 opened links) and check-bis-hallmark-huid (4 links). Next: city pages, Thai baht 15.16 g, mithqal source, FTC and coin URLs.
+progress (A33, 2026-12-09T22:07Z): sources added by A33 to troy-ounce-vs-ounce (NIST HB44 2026 App. C, LBMA The Troy Ounce, Perth Mint). How-to guides without sources sent to A02 as a separate task; A11 keeps its list.
