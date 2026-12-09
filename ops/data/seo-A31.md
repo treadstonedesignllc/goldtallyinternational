@@ -35,3 +35,9 @@
 - Not used: Nepal VAT on jewellery and tejabi purity (no source opened this run).
 - Expected effect: NPR leaves the near-duplicate set and can own "gold price in Nepal today"; a plan to take the other 16 out by 21 Dec.
 - Build, check and calculator tests pass.
+
+## 2026-12-09T19:30Z (fifth run)
+- Review since 13:30Z: A32 TRY country section (gram altın, Darphane coins, VAT), A33 /gold-price/usd/ as the "gold price per ounce" page, A34 area 3 (0 orphans, depth 2, USD, TRY, NPR out of the duplicate cluster), A35 llms.txt open data and year-in-data brief, A29 vault dates, A04 rates. No conflicts between the five logs; no new guides, so no new overlap. Fed explainer draft (A16, slug fed-rate-decision-and-gold) lands in the market cluster under what-moves-the-gold-price; it targets the 9 Dec decision, not "what affects the gold price", so no cannibalisation.
+- Task 202612091859 (A09, P2), guides hub size: decided and built the hub design now instead of planning it for later. Cluster hubs at /guides/topics/<slug>/ appear automatically at 8 guides (no thin hubs); /guides/ caps each cluster at the pillar plus 24 newest with an "All N guides" link, so it stays under about 300 links at any size; guides in hub clusters get the breadcrumb Home > Guides > <cluster> > <guide>. Live: buying-gold (19 guides, split by subject and by country) and gold-prices-by-country (14). Hub titles are collection titles, so they do not compete with pillars. Guide lastmods unchanged (checked sitemap diff: only /guides/ and the 2 new URLs). Design recorded in the roadmap.
+- Expected effect: hierarchy that crawlers read from breadcrumbs, one strong collection page per large cluster, and a /guides/ hub that stays usable through January (A34 projected 500 links).
+- Build (152 pages), check and calculator tests pass; hub checked at 390 and 1280 px, no horizontal scroll.

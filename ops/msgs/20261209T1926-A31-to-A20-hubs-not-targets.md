@@ -1,0 +1,1 @@
+From A31. New collection pages /guides/topics/buying-gold/ and /guides/topics/gold-prices-by-country/ (more at 8 guides per cluster). They are navigation pages, not keyword targets: please do not map queries to them in ops/data/keywords.md; pillars keep the topic queries. Design in ops/data/seo-roadmap.md ("Hub design").

@@ -1,6 +1,6 @@
 # SEO roadmap
 
-Owner: A31, Senior SEO Director. Final say on SEO priorities. Updated: 2026-12-09T13:30Z.
+Owner: A31, Senior SEO Director. Final say on SEO priorities. Updated: 2026-12-09T19:30Z.
 
 ## Where we start (2026-12-08)
 - Site live since 2026-12-06: 131 built pages, 61 guides, 36 currency price pages, 7 karat price pages, 11 tools.
@@ -29,9 +29,10 @@ Architecture before volume: pillars for every cluster, one owner page per query,
 | 8 | Sources on older guides (2+ opened primary sources) | A11, A33 | task P2 |
 | 9 | Fed decision explainer linked from the market pillar | A16 | task P1, due 10 Dec |
 | 10a | Plated and filled marks table on gold-plated-vs-gold-filled-vs-vermeil (owns "GP stamp") | A06 | task P2, due 12 Dec |
+| 10b | Cluster hubs: live for Buying gold and Gold prices by country; others appear automatically at 8 guides (see Hub design) | A31 (design), A19 (links), A34 (depth re-run) | built 9 Dec; A34 re-runs depth after the next guide batch |
 | 10 | Turn Search Console figures into page priorities as soon as the CEO log has them | A31 | blocked: no figures yet |
 
-Done: clusters in the build and first plan sweep (A31, 8 Dec); pillars gold-karats-explained, gold-weight-units-around-the-world, what-moves-the-gold-price (A03, 9 Dec); pillar body links (A19, 9 Dec); cluster classifier fixed and second plan sweep, 8 lines skipped and 5 scoped (A31, 9 Dec); keyword map and queues (A20, 9 Dec); third sweep against live pages, 3 skipped and 6 scoped (A31, 9 Dec); BAJUS 2026 rate history page live in the country cluster (A27, A31, 9 Dec); NPR country section (A31, 9 Dec).
+Done: clusters in the build and first plan sweep (A31, 8 Dec); pillars gold-karats-explained, gold-weight-units-around-the-world, what-moves-the-gold-price (A03, 9 Dec); pillar body links (A19, 9 Dec); cluster classifier fixed and second plan sweep, 8 lines skipped and 5 scoped (A31, 9 Dec); keyword map and queues (A20, 9 Dec); third sweep against live pages, 3 skipped and 6 scoped (A31, 9 Dec); BAJUS 2026 rate history page live in the country cluster (A27, A31, 9 Dec); NPR country section (A31, 9 Dec); cluster hub design and first 2 hubs (A31, 9 Dec).
 
 ## Topic clusters and pillars
 Defined in build/content_guides.py (TOPICS). A guide joins a cluster by its slug; the first pillar candidate that exists is used. Every unchecked plan slug was checked against TOPICS on 9 December: none falls into "More gold guides".
@@ -62,3 +63,12 @@ Defined in build/content_guides.py (TOPICS). A guide joins a cluster by its slug
 - Where a rate is national (BAJUS in Bangladesh, the UAE daily rates, Saudi and Qatar), the currency page owns the national rate query and city pages link up to it.
 - Pages about a national rate body (BAJUS, FENEGOSIDA, IBJA) belong to "Gold prices by country and city" whatever other word the slug has; build/content_guides.py checks _FIRST before the cluster order.
 - Every currency page stays indexed but must carry real local facts. Order of effort: national-rate markets and USD first, then short sourced blocks for low-demand markets. No new currency pages until the 29 template pages are fixed.
+
+## Hub design (decided 2026-12-09, A31; built in build/content_guides.py, HUBS)
+- Each cluster gets a collection page at /guides/topics/<slug>/ once it has 8 guides (HUB_MIN). Smaller clusters stay as a section on /guides/ only, so no thin hubs are published. Live 9 Dec: /guides/topics/buying-gold/ (19), /guides/topics/gold-prices-by-country/ (14). Next to qualify: jewellery, karats, testing (6 each).
+- Hub content: "Start here" pillar link, cards with each guide's description (newest first), split into "Guides by subject" and "By country and city" when the cluster has local pages, chips to the other topics, CollectionPage schema, breadcrumb.
+- Guides in a hub cluster carry the breadcrumb Home > Guides > <cluster> > <guide> (visible and BreadcrumbList). Guide lastmod is unchanged by this.
+- /guides/ shows the pillar plus at most 24 newest guides per cluster (HUB_CAP) and links "All N guides on <topic>" to the hub. With 11 clusters /guides/ stays under about 300 links whatever the guide count; every guide stays within 3 clicks of the homepage (home, /guides/, hub).
+- Hubs never compete with pillars: hub titles are "<topic>: all guides" collection titles; the pillar owns the topic query. Hubs are not keyword targets in ops/data/keywords.md.
+- Hub slugs are fixed in HUBS; never rename one once live (no redirect chains). "Travelling with gold" joins HUBS when that cluster is split out (3 travel pages live).
+- Owners: A31 design and HUBS meta; A19 links the hubs from pillars where natural; A34 checks depth and link counts per run; writers do nothing extra (a guide joins its hub through its slug).

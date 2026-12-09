@@ -615,18 +615,71 @@ _ALL = newest()
 _AZ = sorted(G, key=lambda x: x["title"].lower())
 
 
+# ---------- cluster hubs (A31, 2026-12-09; design in ops/data/seo-roadmap.md) ----------
+# A cluster gets its own hub page at /guides/topics/<slug>/ once it has HUB_MIN guides, so no thin hubs are
+# published. /guides/ then shows at most HUB_CAP guides per cluster and links to the hub for the rest, which keeps
+# /guides/ under about 300 links at any size, every guide within 3 clicks of the homepage, and gives every guide a
+# breadcrumb Home > Guides > <cluster> > <guide>. Hub titles are "guides" collection titles, so they never compete
+# with the pillar, which stays the page that answers the topic.
+HUB_MIN = 8
+HUB_CAP = 24
+HUBS = {
+    "zakat": ("zakat-and-islamic-rules", "Zakat and Islamic rules", "Zakat and Islamic rules on gold: all guides",
+              "Every guide on zakat on gold and Islamic rules on gold: nisab, the 2.5% rate, worked examples and the points where the schools of thought differ."),
+    "market": ("how-the-gold-price-works", "How the gold price works", "How the gold price works: all guides",
+               "Every guide on how the gold price is set: spot price, LBMA and COMEX benchmarks, interest rates, the dollar and the events that move gold."),
+    "prices": ("gold-prices-by-country", "Gold prices by country", "Gold rate guides by country and city",
+               "Local gold rate guides for cities and countries: who sets the rate, local units such as tola and vori, taxes, markets by name and dated rate records."),
+    "testing": ("hallmarks-and-testing", "Hallmarks and testing", "Hallmarks, gold testing and fakes: all guides",
+                "Every guide on hallmarks and testing gold: reading stamps and assay cards, home and shop tests, XRF, plated marks and common gold scams."),
+    "selling": ("selling-gold", "Selling gold", "Selling gold, exchange and gold loans: all guides",
+                "Every guide on selling gold: what buyers deduct, how to compare offers, scrap and dental gold, exchanging jewellery and how gold loans work."),
+    "storing": ("storing-and-inheriting-gold", "Storing and inheriting gold", "Storing, insuring and inheriting gold: all guides",
+                "Every guide on keeping gold safe: home safes, vaults and bank lockers, insurance, records, cleaning coins and dividing inherited family gold."),
+    "investing": ("investing-in-gold", "Investing in gold", "Investing in gold: all guides",
+                  "Every guide on investing in gold: bars, coins, ETFs, savings plans and digital gold compared on cost, regulation and risk, without recommendations."),
+    "jewellery": ("jewellery-prices", "Jewellery prices", "Gold jewellery prices and value: all guides",
+                  "Every guide on gold jewellery prices: making charges, the full bill, wedding gold and what a chain, ring or bangle is worth at today's price."),
+    "karats": ("karats-and-purity", "Karats and purity", "Gold karats and purity: all guides",
+               "Every guide on gold karats and purity: what 24K, 22K, 21K, 18K, 14K and 9K mean, hallmark numbers such as 916 and 750, and plated gold."),
+    "units": ("gold-units-and-weights", "Gold units and weights", "Gold units and weights: all guides",
+              "Every guide on gold weights: tola, vori, troy ounce, tael, baht, mithqal and grams, with exact conversions and how each unit is used."),
+    "buying": ("buying-gold", "Buying gold", "Buying gold guides: bars, coins and by country",
+               "Every guide on buying gold: bars and coins, premiums over spot, buying online safely, and how to buy gold country by country, with local rules and taxes."),
+}
+
+
+def _cluster_items(key):
+    return [x for x in _AZ if topic_of(x["slug"])[0] == key]
+
+
+def hub_of(key):
+    """(path, short name) of the cluster hub, or None while the cluster has fewer than HUB_MIN guides."""
+    if key not in HUBS or len(_cluster_items(key)) < HUB_MIN:
+        return None
+    return f"/guides/topics/{HUBS[key][0]}/", HUBS[key][1]
+
+
 def _topic_sections():
     out = []
     for t in TOPICS + [_OTHER]:
-        items = [x for x in _AZ if topic_of(x["slug"])[0] == t[0]]
+        items = _cluster_items(t[0])
         pl = pillar_of(t)
         if not items and not pl:
             continue
+        hub = hub_of(t[0])
+        rest = [x for x in items if not pl or pl[0] != f'/guides/{x["slug"]}/']
+        shown = rest
+        if hub and len(rest) > HUB_CAP:
+            keep = set(x["slug"] for x in sorted(rest, key=lambda x: (x["date"], x["seq"]), reverse=True)[:HUB_CAP])
+            shown = [x for x in rest if x["slug"] in keep]
         lis = []
         if pl:
             lis.append(f'<li><a href="{pl[0]}"><b>Start here: {pl[1]}</b></a></li>')
-        lis += [f'<li><a href="/guides/{x["slug"]}/">{x["title"]}</a></li>' for x in items if not pl or pl[0] != f'/guides/{x["slug"]}/']
-        out.append(f'<h3 id="topic-{t[0]}" class="mt2">{t[1]}</h3><p class="muted small">{t[2]}</p><ul class="az">{"".join(lis)}</ul>')
+        lis += [f'<li><a href="/guides/{x["slug"]}/">{x["title"]}</a></li>' for x in shown]
+        more = f'<p class="small"><a href="{hub[0]}">All {len(items)} guides on {t[1][0].lower() + t[1][1:]}</a></p>' if hub else ""
+        head = f'<a href="{hub[0]}">{t[1]}</a>' if hub else t[1]
+        out.append(f'<h3 id="topic-{t[0]}" class="mt2">{head}</h3><p class="muted small">{t[2]}</p><ul class="az">{"".join(lis)}</ul>{more}')
     return "".join(out)
 page("/guides/", "Gold guides: prices, karats, zakat and selling", "Clear, sourced guides on gold prices, karats, hallmarks, tola and vori, jewellery pricing, zakat, buying and selling gold in every country.",
      f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>Gold guides</h1><p class="lede">Plain explanations with the working shown. Each guide links to the calculator that does the maths for you with today's price. New guides are added every day.</p></div>
@@ -638,6 +691,52 @@ page("/guides/", "Gold guides: prices, karats, zakat and selling", "Clear, sourc
      schema=[{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Gold Tally International guides", "url": DOMAIN + "/guides/",
               "hasPart": [{"@type": "Article", "headline": x["title"], "url": f'{DOMAIN}/guides/{x["slug"]}/'} for x in _ALL[:100]]}],
      crumbs=[(None, "Guides")], nav="guides", priority="0.8")
+
+
+
+def _hub_pages():
+    import registry as _r
+    by_path = {}
+    for t in TOPICS:
+        hub = hub_of(t[0])
+        if not hub:
+            continue
+        slug, short, title, desc = HUBS[t[0]]
+        items = _cluster_items(t[0])
+        pl = pillar_of(t)
+        rest = sorted((x for x in items if not pl or pl[0] != f'/guides/{x["slug"]}/'), key=lambda x: (x["date"], x["seq"]), reverse=True)
+        local = [x for x in rest if _re_t.search(r"(?:^|-)in-", x["slug"])]
+        general = [x for x in rest if x not in local]
+        start = ""
+        if pl:
+            start = (f'<div class="callout"><p><strong>Start here:</strong> <a href="{pl[0]}">{pl[1]}</a>. '
+                     f'It covers {t[1][0].lower() + t[1][1:]} from start to finish; the guides below go deeper on one part each.</p></div>')
+        secs = ""
+        if general:
+            secs += f'<div class="sec-head"><div><h2>{"Guides by subject" if local else "All guides"}</h2></div></div>{cards(general)}'
+        if local:
+            secs += f'<div class="sec-head mt2"><div><h2>By country and city</h2><p>Local rules, units, taxes and the bodies that publish rates.</p></div></div>{cards(local)}'
+        others = "".join(f'<a class="chip" href="{(hub_of(o[0]) or ("/guides/#topic-" + o[0], ""))[0]}">{o[1]}</a>'
+                         for o in TOPICS if o[0] != t[0] and (_cluster_items(o[0]) or pillar_of(o)))
+        body = f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>{title}</h1><p class="lede">{desc}</p>
+<p class="muted small">{len(items)} guides, newest first, each with a calculator that does the maths at today's price.</p></div>
+<div class="art">{art.art_karat()}</div></div></section>
+<section class="band"><div class="wrap">{start}{secs}</div></section>
+<section class="band band-cream2"><div class="wrap"><div class="sec-head"><div><h2>Other topics</h2></div></div><div class="chipgrid">{others}</div></div></section>'''
+        page(hub[0], title, desc, body,
+             schema=[{"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "url": DOMAIN + hub[0], "description": desc,
+                      "hasPart": [{"@type": "Article", "headline": x["title"], "url": f'{DOMAIN}/guides/{x["slug"]}/'} for x in rest]}],
+             crumbs=[("/guides/", "Guides"), (None, short)], nav="guides", priority="0.7")
+        for x in items:
+            by_path[f'/guides/{x["slug"]}/'] = hub
+    # Guides in a cluster with a hub get the breadcrumb Home > Guides > <cluster> > <guide>.
+    for pg in _r.PAGES:
+        hub = by_path.get(pg["path"])
+        if hub and pg["crumbs"] and len(pg["crumbs"]) == 2 and pg["crumbs"][0][0] == "/guides/":
+            pg["crumbs"] = [pg["crumbs"][0], hub, pg["crumbs"][1]]
+
+
+_hub_pages()
 
 _STOP = set("a an and the of to in for is are how what why gold vs or on per with your my do does can i it its by at".split())
 
