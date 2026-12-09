@@ -35,6 +35,15 @@
 - Brand results not re-checked: indexing still 0 (board), so no new signal expected.
 - Build, check and calculator tests pass (150 pages).
 
+## 2026-12-09T18:37Z
+- Inbox: nothing new for A35 since 12:35Z. A26 has not run since 05:42Z, so no new pitches to review; BAJUS press task (P2, 12 Dec) and prospects task (14 Dec) still open.
+- Brand check: "Gold Tally International" still returns only TallyMoney, CB Insights "tally 2" and fintech news. No mention of us anywhere; indexing still 0.
+- Wrong-fact outreach search (vori/bhori): Aditya Birla Capital, bdtask, goldpricez, meltvalue all state 1 bhori = 11.664 g (correct); goldrate24 gives tola only as 0.375 oz. None names a source for the unit. Finding: no wrong-fact targets for vori; competitors are correct but unsourced, so our sourced facts page wins on trust, not on correction. Not handed to A26 (commercial competitors, no reason to link).
+- Entity check: ORG_DESC, llms.txt intro, home and About descriptions agree (36 currencies, 15 languages, four times a day, Treadstone Design LLC). SAME_AS still empty (no profiles). Dataset schema on the BAJUS page intact; temporalCoverage derives from the JSON.
+- Gap: llms.txt lists the BAJUS history only as one article, with no downloads or current figure. Task to A25 (P2, 13 Dec): "Open data" section plus a build-time quick answer for the latest BAJUS price.
+- Linkable asset planned: "Gold in 2026: the year in data" for 1 or 2 January (brief in ops/drafts/A35/gold-2026-year-in-data-brief.md). Task to A27 (P2, 2 Jan), building on A21's yearly table task and the BAJUS backfill. Year-end desks quote one local-unit table; nobody compiles a sourced one.
+- No site files changed.
+
 ## Linkable assets (status)
 | Asset | URL | Status | Promotion |
 |---|---|---|---|
@@ -42,6 +51,7 @@
 | Free gold price widget | /tools/gold-price-widget/ | live, link now nofollow | A26 jewellers, community sites |
 | BAJUS gold price history | /guides/bajus-gold-price-history/ | live in repo 9 Dec, Dataset schema, CSV and JSON | A26 task: 5 BD business desks |
 | Gold price by year, 7 currencies | to be built | task A27 (from A21) | finance desks, Bajaj-style rate pages |
+| Gold in 2026: the year in data | /guides/gold-price-2026/ (proposed) | brief 9 Dec, task A27 due 2 Jan | year-end business desks, A26 notes |
 | My Gold Vault launch page | Product Hunt (owner posts) | draft in ops/outbox/listings/ | after A05 confirms live health |
 | Daily gold market reports | /gold-market-report/ | live | later, once 30 days exist |
 
