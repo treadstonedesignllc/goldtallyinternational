@@ -73,9 +73,9 @@ SETS = {
         kicker="How the market works",
         title="What moves the gold price",
         hook="What actually moves the gold price?",
-        facts=["Central banks bought 1,050.8 tonnes of gold in 2023 and 1,044.6 tonnes in 2024, above 1,000 tonnes for the third year in a row.",
+        facts=["Central banks bought 863 tonnes of gold in 2025, below the more than 1,000 tonnes a year of 2022 to 2024 but far above their 2010 to 2021 average of 473 tonnes a year.",
                "According to the Banque de France, mining provided about 75% of gold supply in 2023 and recycling about 25%."],
-        check=["1,050.8", "1,044.6", "Banque de France"],
+        check=["863 tonnes", "473 tonnes", "Banque de France"],
         sources=["World Gold Council", "Banque de France"],
         visual=v_drivers),
 }

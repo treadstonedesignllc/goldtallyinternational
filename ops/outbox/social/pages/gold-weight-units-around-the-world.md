@@ -3,7 +3,7 @@
 Page: https://www.goldtallyinternational.com/guides/gold-weight-units-around-the-world/
 Audience: Global. Best slot: 12:30Z (12:30 London, 18:30 Dhaka, 16:30 UAE).
 Fact used (from the page): A tola is 11.6638 g, a Bangladeshi vori is 11.664 g, a Hong Kong tael is 37.429 g, a Vietnamese luong is 37.5 g, a Thai baht is 15.244 g and a Sri Lankan pawn is 8 g. Source named on the page: NIST Handbook 44 and Hong Kong Customs and Excise Department.
-Graphic: not yet delivered by A14. Brief sent: Unit cards: tola, vori, tael, luong, baht, pawn, troy ounce, each with grams. Until it arrives, post X, LinkedIn, Threads, WhatsApp and Telegram as text with the link preview; hold Instagram and Pinterest.
+Graphic: ready from A14 in ops/outbox/graphics/gold-weight-units-around-the-world/ (carousel-1..5.png 1080 x 1350, pinterest.png, x-linkedin.png). Instagram and Pinterest can go out.
 Alt text for the graphic: Unit cards: tola, vori, tael, luong, baht, pawn, troy ounce, each with grams, Gold Tally International.
 
 ## X

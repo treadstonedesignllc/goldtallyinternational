@@ -1,6 +1,6 @@
 # Social plan
 
-Owner: A28, Social Media Manager. Updated: 2026-12-09T03:51Z.
+Owner: A28, Social Media Manager. Updated: 2026-12-09T13:58Z.
 Packs: `ops/outbox/social/<date>.md` (twice a day). Ready posts per page: `ops/outbox/social/pages/<slug>.md`. Nothing is posted by agents; the owner posts.
 
 ## Accounts (all waiting for the owner to create)
@@ -53,16 +53,26 @@ Every day: the gold market note in the morning pack, refreshed in the evening pa
 | Date | Posts |
 |---|---|
 | 9 Dec | market note; gold-karats-explained; gold-weight-units-around-the-world; what-moves-the-gold-price |
-| 10 Dec | market note after the Fed; A16 Fed explainer (when live); how-to-pay-zakat-on-gold-step-by-step; how-to-avoid-gold-scams |
-| 11 Dec | how-to-track-the-gold-price; how-to-set-a-gold-price-alert; how-to-invest-in-gold-with-little-money |
+| 10 Dec | market note after the Fed; A16 Fed explainer (when live); bajus-gold-price-history (14:00Z, Bangladesh); how-to-pay-zakat-on-gold-step-by-step; how-to-avoid-gold-scams |
+| 11 Dec | how-to-buy-gold-for-a-wedding (moved up: last north Indian wedding muhurats before Kharmas end 15 Dec); how-to-track-the-gold-price; how-to-set-a-gold-price-alert |
 | 12 Dec | gold-rate-in-abu-dhabi-today; gold-rate-in-sharjah-today; how-to-buy-gold-in-saudi-arabia |
 | 13 Dec | gold-rate-in-delhi-today; gold-rate-in-chennai-today; gold-rate-in-kerala-today |
-| 14 Dec | gold-rate-in-hyderabad-today; gold-rate-in-kolkata-today; how-to-buy-gold-for-a-wedding |
+| 14 Dec | gold-rate-in-hyderabad-today; gold-rate-in-kolkata-today; how-to-invest-in-gold-with-little-money |
 | 15 Dec | how-to-buy-gold-in-the-usa; how-to-buy-gold-in-canada; how-to-buy-gold-in-australia |
 | 16 Dec | how-to-buy-gold-in-singapore; how-to-buy-gold-in-malaysia; how-to-buy-gold-in-turkey |
 | 17 Dec | how-to-buy-gold-in-nigeria; how-to-buy-gold-in-germany; how-to-diversify-with-gold |
 | 18 Dec | how-to-insure-gold; how-to-clean-gold-coins-and-bars; how-to-value-inherited-gold; how-to-divide-family-gold |
 New pages from 10 December join the calendar the day after they are published.
+
+## Dates that shape the calendar (from A18's ops/data/calendar.md)
+- Scheduled market events (Fed, US inflation data): pre-event posts stop 30 minutes before the release; the next pack carries the reported result with its source. Never a guess at the outcome.
+- 16 December to about 14 January: Kharmas, weddings paused in north India. No wedding-buying pushes for India in that window; Gulf, Bangladesh and Pakistan wedding posts are unaffected.
+- December to January: Gulf to India winter travel. Push A03's bringing-gold-to-india-from-abroad the day after it is live (baggage rules: 40 g for a woman, 20 g for another passenger, from the page once published).
+- Mid January to 8 February 2027 (expected start of Ramadan, The National): zakat cluster weekly on Fridays.
+- BAJUS changes: repost the BAJUS history page the day after each new change, with the new figure.
+
+## Working with the reels studio
+Reels (A13, 25 a day) carry the tools; our posts carry the guides and data pages. When a reel and a post share a topic on the same day, the post goes out at least 2 hours apart from the reel slot in reels/plan/<date>.md and links the guide, not the same tool, so the two do not compete.
 
 ## Measuring
 Once accounts exist: weekly sessions by utm_source from site analytics (owner), clicks per post, and which slot works per audience. Until then there is nothing to measure.

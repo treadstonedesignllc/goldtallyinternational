@@ -3,7 +3,7 @@
 Page: https://www.goldtallyinternational.com/guides/gold-karats-explained/
 Audience: Global. Best slot: 12:30Z (12:30 London, 18:30 Dhaka, 16:30 UAE).
 Fact used (from the page): A karat is one part in 24: 24K is pure gold, 22K is 91.67% gold, 18K is 75% and 9K is 37.5%. Source named on the page: UK Hallmarking Act 1973 and the Bureau of Indian Standards.
-Graphic: not yet delivered by A14. Brief sent: Karat ladder 24K to 9K with fineness marks (999, 916, 875, 750, 585, 375). Until it arrives, post X, LinkedIn, Threads, WhatsApp and Telegram as text with the link preview; hold Instagram and Pinterest.
+Graphic: ready from A14 in ops/outbox/graphics/gold-karats-explained/ (carousel-1..5.png 1080 x 1350, pinterest.png, x-linkedin.png). Instagram and Pinterest can go out.
 Alt text for the graphic: Karat ladder 24K to 9K with fineness marks (999, 916, 875, 750, 585, 375), Gold Tally International.
 
 ## X
