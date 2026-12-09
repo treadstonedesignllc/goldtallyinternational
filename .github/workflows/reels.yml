@@ -11,7 +11,7 @@ on:
   workflow_dispatch:
     inputs:
       date:
-        description: "Render every script for this date (YYYY-MM-DD), or 'samples'"
+        description: "A date (YYYY-MM-DD), 'samples', or one script path ending in .json"
         required: false
         default: ""
 
@@ -39,19 +39,30 @@ jobs:
       - name: Pick scripts
         id: pick
         run: |
-          if [ "${{ github.event.inputs.date }}" = "samples" ]; then L="$(ls reels/scripts/samples/*.json | tr '\n' ' ')";
+          if [[ "${{ github.event.inputs.date }}" == *.json ]]; then L="${{ github.event.inputs.date }}";
+          elif [ "${{ github.event.inputs.date }}" = "samples" ]; then L="$(ls reels/scripts/samples/*.json | tr '\n' ' ')";
           elif [ -n "${{ github.event.inputs.date }}" ]; then L="$(python reels/engine/batch.py --all ${{ github.event.inputs.date }})";
           else L="$(python reels/engine/batch.py)"; fi
           echo "list=$L" >> "$GITHUB_OUTPUT"; echo "Scripts: $L"
       - name: Quality gate
         if: steps.pick.outputs.list != ''
         run: python reels/engine/check.py ${{ steps.pick.outputs.list }}
+      - name: Background music beds (made once, then reused)
+        if: steps.pick.outputs.list != ''
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: |
+          python reels/engine/music.py
+          if [ -n "$(git status --porcelain reels/music)" ]; then
+            git config user.name "Gold Tally Reels"; git config user.email "reels@goldtallyinternational.com"
+            git add reels/music && git commit -qm "Reels: background music beds" && git pull -q --rebase && git push -q || echo "music push skipped"
+          fi
       - name: Render
         if: steps.pick.outputs.list != ''
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           ELEVENLABS_VOICE_ID: ${{ secrets.ELEVENLABS_VOICE_ID }}
-        run: python reels/engine/render.py ${{ steps.pick.outputs.list }} --out reels/out --workers 2
+        run: python reels/engine/render.py ${{ steps.pick.outputs.list }} --out reels/out --workers 1
       - name: Keep the videos
         if: steps.pick.outputs.list != ''
         uses: actions/upload-artifact@v4

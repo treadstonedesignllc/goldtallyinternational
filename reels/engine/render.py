@@ -275,8 +275,10 @@ def render(script_path, out_dir, use_voice=True, preview_frames=0, allow_sample=
         else:
             cmd += ["-f", "lavfi", "-t", str(duration), "-i", "anullsrc=r=44100:cl=stereo"]
         if music:
-            pick = music[abs(hash(stem)) % len(music)]
-            cmd += ["-stream_loop", "-1", "-i", str(pick), "-filter_complex", "[2:a]volume=0.10,afade=t=out:st=%.2f:d=1.2[m];[1:a][m]amix=inputs=2:duration=first:dropout_transition=0[a]" % max(0, duration - 1.2), "-map", "0:v", "-map", "[a]"]
+            want = script.get("music") or ""
+            named = [m for m in music if m.stem == want]
+            pick = named[0] if named else music[sum(map(ord, stem)) % len(music)]
+            cmd += ["-stream_loop", "-1", "-i", str(pick), "-filter_complex", "[1:a]volume=1.0[v];[2:a]volume=0.09,afade=t=in:d=1.0,afade=t=out:st=%.2f:d=1.2[m];[v][m]amix=inputs=2:duration=first:dropout_transition=0:normalize=0[a]" % max(0, duration - 1.2), "-map", "0:v", "-map", "[a]"]
         else:
             cmd += ["-map", "0:v", "-map", "1:a"]
         mp4 = out_dir / f"{stem}.mp4"

@@ -4,12 +4,12 @@ Usage: python3 reels/engine/check.py reels/scripts/2026-12-10/*.json"""
 import json, re, sys
 from pathlib import Path
 
-TYPES = {"hook", "story", "number", "rows", "list", "statement", "compare", "gauge", "end"}
-CAST = {"tally", "mira", "dev", "karim", "aisha", "sam", "narrator"}
-SETTINGS = {"shop", "home", "market"}
+TYPES = {"hook", "story", "breakdown", "number", "rows", "list", "statement", "compare", "gauge", "end"}
+CAST = {"tally", "mira", "dev", "karim", "aisha", "sam", "leo", "ada", "omar", "yuki", "narrator"}
+SETTINGS = {"shop", "home", "market", "stadium", "lab"}
 BANNED = [r"\bbuy now\b", r"\bsell now\b", r"\byou should (buy|sell)\b", r"\btime to (buy|sell)\b", r"\b(will|is going to|set to) (rise|fall|soar|crash|climb|drop)\b",
           r"\bguarantee", r"\bprediction\b", r"\bforecast says\b", r"\bAI\b", r"artificial intelligence", r"\bdon'?t miss\b", r"\bsecret\b", r"\bshocking\b", r"\bto the moon\b", "—", "–"]
-REQ = ["id", "series", "series_label", "title", "scenes", "caption", "hashtags", "link", "sources"]
+REQ = ["id", "series", "series_label", "title", "lesson", "surprise", "scenes", "caption", "hashtags", "link", "sources"]
 
 
 def words(s):
@@ -26,8 +26,8 @@ def check(path):
         if not j.get(k):
             errs.append(f"missing {k}")
     sc = j.get("scenes") or []
-    if not 4 <= len(sc) <= 7:
-        errs.append("needs 4 to 7 scenes")
+    if not 5 <= len(sc) <= 9:
+        errs.append("needs 5 to 9 scenes")
     if sc and not (sc[0].get("type") == "hook" or (sc[0].get("type") == "story" and sc[0].get("title"))):
         errs.append("first scene must be a hook, or a story scene with a title")
     stories = sum(1 for s in sc if s.get("type") == "story")
@@ -56,8 +56,16 @@ def check(path):
         if words(sc[0].get("say", "")) > 16:
             errs.append("hook voice line is longer than 16 words; the first 2 seconds must land")
     total = sum(words(s.get("say", "")) for s in sc)
-    if not 45 <= total <= 115:
-        errs.append(f"voice-over is {total} words; aim for 45 to 115 (about 18 to 42 seconds)")
+    if not 85 <= total <= 165:
+        errs.append(f"voice-over is {total} words; every reel runs over 30 seconds: aim for 85 to 165 words")
+    # value, not promotion: no product names or sales lines in what viewers hear or read in the story
+    story_text = " ".join((s.get("say") or "") + " " + (s.get("title") or "") + " " + (s.get("text") or "") for s in sc if s.get("type") != "end")
+    for b in [r"my gold vault", r"market signal", r"gold tally", r"\bour (site|app|tool|website)\b", r"\bdownload\b", r"\bsign up\b", r"\bvisit\b", r"link in bio"]:
+        if re.search(b, story_text, flags=re.I):
+            errs.append(f"promotional wording in the story ({b}); reels teach, they do not sell")
+    for b in [r"bangladesh", r"\bbajus\b", r"\btaka\b", r"\bBDT\b", r"\bvori\b", r"\bbhori\b", "\u09f3"]:
+        if re.search(b, json.dumps(j, ensure_ascii=False), flags=re.I):
+            errs.append(f"reels are international: remove {b}")
     blob = json.dumps(j, ensure_ascii=False)
     # every reel is in English: no Bangla, Devanagari, Arabic or Urdu script (currency signs are fine)
     if re.search(r"[\u0980-\u09F2\u09F4-\u09FF\u0900-\u097F\u0600-\u06FF\u0750-\u077F]", re.sub(r"\{\{[^}]+\}\}", "", blob)):

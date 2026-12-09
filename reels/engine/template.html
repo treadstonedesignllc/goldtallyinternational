@@ -113,6 +113,16 @@ body{font-family:var(--sans);color:var(--cream);-webkit-font-smoothing:antialias
 .pulse{position:absolute;left:50%;top:50%;width:420px;height:420px;margin:-210px 0 0 -210px;border-radius:50%;border:8px solid rgba(240,212,138,.8);opacity:0;pointer-events:none}
 .numwrap{position:relative;display:inline-block;align-self:flex-start}
 .burstline{position:absolute;left:50%;top:50%;width:14px;height:90px;margin:-45px 0 0 -7px;border-radius:8px;background:linear-gradient(#FFF2C4,#C9A24B);opacity:0}
+/* breakdown scene */
+.bdtotal{font:700 34px/1.2 var(--sans);color:var(--muted);margin:-26px 0 30px}
+.bdbar{display:flex;height:130px;border-radius:26px;overflow:hidden;background:rgba(247,241,227,.07);margin-bottom:46px;box-shadow:inset 0 0 0 2px rgba(240,212,138,.28)}
+.bdseg{height:100%;width:0;flex:none}
+.bdrow{display:flex;align-items:center;gap:26px;margin-bottom:30px;will-change:transform,opacity}
+.bdsw{width:58px;height:58px;border-radius:16px;flex:none}
+.bdrow div{flex:1}
+.bdrow b{display:block;font:800 48px/1.05 var(--sans)}
+.bdrow em{display:block;font:600 27px/1.25 var(--sans);font-style:normal;color:var(--muted);margin-top:8px}
+.bdrow span{font:800 58px/1 var(--sans);color:var(--gold-l);letter-spacing:-.02em}
 /* captions: steady lines at the lower left, big and bold, spoken word in gold */
 #caps{position:absolute;left:72px;right:110px;bottom:420px;top:auto;text-align:left;z-index:12}
 #caps.side{right:250px}
@@ -173,6 +183,7 @@ function storyEl(sc, i) {
   const set = $('<div class="set"></div>'); set.innerHTML = setting(sc.setting || "shop"); el.appendChild(set);
   const far = set.querySelector(".far"), near = set.querySelector(".near");
   const tws = [];
+  if (sc.setting === "stadium") for (let k = 0; k < 16; k++) { const tw = $('<div class="tw"><svg viewBox="-20 -20 40 40"><circle r="10" fill="#FFFFFF"/><circle r="18" fill="#FFFFFF" opacity=".35"/></svg></div>'); tw.style.left = (30 + ((k * 211) % 1000)) + "px"; tw.style.top = (940 + ((k * 89) % 220)) + "px"; set.appendChild(tw); tws.push(tw); }
   if (sc.setting === "shop" || sc.setting === "market") for (let k = 0; k < 12; k++) { const tw = $('<div class="tw"><svg viewBox="-20 -20 40 40"><path d="M0 -18 L4 -4 L18 0 L4 4 L0 18 L-4 4 L-18 0 L-4 -4Z" fill="#FFF2C4"/></svg></div>'); tw.style.left = (70 + ((k * 173) % 930)) + "px"; tw.style.top = (sc.setting === "shop" ? (600 + (k % 2) * 200) : (600 + (k % 3) * 40)) + "px"; set.appendChild(tw); tws.push(tw); }
   const chars = $('<div class="chars"></div>'); el.appendChild(chars);
   if (near) el.appendChild(near);
@@ -217,14 +228,17 @@ const S = R.scenes.map((sc, i) => {
     case "statement": el = $('<div class="sc">' + (sc.kicker ? '<div class="kicker">' + esc(sc.kicker) + '</div>' : '') + '<div class="statement">' + hlText(sc.text, sc.highlight) + '</div>' + (sc.source ? '<div class="source">' + esc(sc.source) + '</div>' : '') + '</div>'); break;
     case "compare": el = $('<div class="sc"><div class="title">' + esc(sc.title) + '</div><div class="cards">' + [sc.left, sc.right].map(c => '<div class="card' + (c.win ? ' win' : '') + '"><small>' + esc(c.label) + '</small><b>' + esc(c.value) + '</b>' + (c.note ? '<p>' + esc(c.note) + '</p>' : '') + '</div>').join("") + '</div>' + (sc.verdict ? '<div class="verdict">' + esc(sc.verdict) + '</div>' : '') + '</div>'); break;
     case "gauge": el = $('<div class="sc"><div class="kicker">' + esc(sc.label || "Gold Market Signal") + '</div><div class="gwrap"><svg viewBox="0 0 860 520"><defs><linearGradient id="ga" x1="0" x2="1"><stop offset="0" stop-color="#E0705F"/><stop offset=".5" stop-color="#C9A24B"/><stop offset="1" stop-color="#4FBF8B"/></linearGradient></defs><path d="M70 430 A360 360 0 0 1 790 430" fill="none" stroke="rgba(247,241,227,.10)" stroke-width="56" stroke-linecap="round"/><path class="garc" d="M70 430 A360 360 0 0 1 790 430" fill="none" stroke="url(#ga)" stroke-width="56" stroke-linecap="round" stroke-dasharray="1131" stroke-dashoffset="1131"/><g class="needle" style="transform-origin:430px 430px"><path d="M422 430 L430 120 L438 430 Z" fill="#F7F1E3"/><circle cx="430" cy="430" r="30" fill="#F0D48A"/></g><text x="70" y="512" fill="#B7AD98" font-size="28" font-family="Inter" text-anchor="middle">Bearish</text><text x="790" y="512" fill="#B7AD98" font-size="28" font-family="Inter" text-anchor="middle">Bullish</text></svg></div><div class="greading">' + esc(sc.reading) + '</div>' + (sc.score_text ? '<div class="gscore">' + esc(sc.score_text) + '</div>' : '') + '</div>'); break;
-    case "end": el = $('<div class="sc end"><img src="' + LOGO + '" alt=""><div class="line">' + esc(sc.line) + '</div><div class="url">' + esc(sc.url || "goldtallyinternational.com") + '</div><div class="cta">' + esc(sc.cta || "Open My Gold Vault") + '</div></div>'); break;
+    case "breakdown": el = $('<div class="sc"><div class="title">' + esc(sc.title) + '</div>' + (sc.total ? '<div class="bdtotal">' + esc(sc.total) + '</div>' : '') + '<div class="bdbar">' + sc.parts.map(p => '<i class="bdseg" style="background:' + (p.color || "#C9A24B") + '"></i>').join("") + '</div>' + sc.parts.map(p => '<div class="bdrow"><i class="bdsw" style="background:' + (p.color || "#C9A24B") + '"></i><div><b>' + esc(p.label) + '</b>' + (p.note ? '<em>' + esc(p.note) + '</em>' : '') + '</div><span>0</span></div>').join("") + '</div>'); break;
+    case "end": el = $('<div class="sc end"><img src="' + LOGO + '" alt=""><div class="line">' + esc(sc.line) + '</div><div class="url">' + esc(sc.url || "goldtallyinternational.com") + '</div><div class="cta">' + esc(sc.cta || "Follow for a new gold fact every day") + '</div></div>'); break;
     default: el = $('<div class="sc"><div class="statement">' + esc(sc.text || "") + '</div></div>');
   }
   let sticker = null; if (sc.sticker) { sticker = $('<div class="sticker">' + esc(sc.sticker.text || sc.sticker) + '</div>'); sticker.style.top = "-40px"; sticker.style.right = "0px"; el.appendChild(sticker); }
   stage.appendChild(el);
   let buddy = null;
   if (sc.with) { buddy = $('<div class="buddy"></div>'); stage.appendChild(buddy); }
-  return { sc, el, buddy, sticker, pulse: el.querySelector(".pulse"), blines: [...el.querySelectorAll(".burstline")], words: [...el.querySelectorAll(".w")], rows: [...el.querySelectorAll(".row,.item,.card")], num: el.querySelector(".num"), delta: el.querySelector(".delta"), arc: el.querySelector(".garc"), needle: el.querySelector(".needle"), hls: [...el.querySelectorAll(".hl")] };
+  const segs = [...el.querySelectorAll(".bdseg")], bdrows = [...el.querySelectorAll(".bdrow")];
+  if (sc.type === "breakdown") { const tot = sc.parts.reduce((n, p) => n + p.grams, 0), full = 936; let w = sc.parts.map(p => Math.max(22, p.grams / tot * full)); const over = w.reduce((a, b) => a + b, 0) - full; const big = w.indexOf(Math.max(...w)); w[big] -= over; sc._w = w; }
+  return { sc, el, buddy, sticker, segs, bdrows, pulse: el.querySelector(".pulse"), blines: [...el.querySelectorAll(".burstline")], words: [...el.querySelectorAll(".w")], rows: [...el.querySelectorAll(".row,.item,.card")], num: el.querySelector(".num"), delta: el.querySelector(".delta"), arc: el.querySelector(".garc"), needle: el.querySelector(".needle"), hls: [...el.querySelectorAll(".hl")] };
 });
 
 /* falling coins for scenes with burst: "coins" */
@@ -249,7 +263,7 @@ function charState(who, c, sc, t, lt, ph) {
   let pose = c.pose || "idle"; if (open > 0 && pose === "idle") pose = "explain";
   const tilt = open > 0 ? Math.sin(t * 3.3 + ph) * 5 : Math.sin(t * 1.1 + ph) * 2.2;
   const look = c.look != null ? c.look : (speaker !== who && speaker !== "narrator" ? 7 : Math.sin(t * .7 + ph) * 3);
-  return { expr: c.expr || "neutral", pose, blink, open, t, look, tilt };
+  return { expr: c.expr || "neutral", pose, blink, open, t, look, tilt, medal: !!c.medal };
 }
 function modeOf(i) { if (i === 0) return "none"; const a = S[i], p = S[i - 1]; if (a.story && p.story && a.sc.setting === p.sc.setting) return "cut"; const m = MODES[i % 3]; return (m === "iris" && !a.story) ? "zoom" : m; }
 
@@ -320,6 +334,10 @@ function render(t) {
     if (s.num) { const q = eo(prog(lt, .2, 1.3)); s.num.textContent = fmt(s.sc.value * q, s.sc.decimals || 0, s.sc.prefix, s.sc.suffix); const bq = clamp((lt - 1.5) / .3, 0, 1); s.num.style.transform = "scale(" + (1 + .12 * Math.sin(Math.PI * bq)) + ")"; s.num.style.transformOrigin = "0 60%"; }
     if (s.delta) { const q = eb(prog(lt, 1.4, .5)); s.delta.style.opacity = clamp(q, 0, 1); s.delta.style.transform = "scale(" + (.6 + .4 * q) + ")"; }
     if (s.arc) { const f = (clamp(s.sc.score, -2, 2) + 2) / 4; const q = eo(prog(lt, .2, 1.4)); s.arc.style.strokeDashoffset = 1131 * (1 - f * q); const ang = -90 + 180 * f; const nq = eb(prog(lt, .2, 1.6)); s.needle.style.transform = "rotate(" + (-90 + (ang + 90) * nq) + "deg)"; }
+    if (s.segs && s.segs.length) {
+      s.segs.forEach((g, k) => { const q = eo(prog(lt, .35 + k * .55, .6)); g.style.width = (s.sc._w[k] * q).toFixed(1) + "px"; const p = s.sc.parts[k]; g.style.boxShadow = p.highlight && q > .9 ? "0 0 " + (18 + 14 * Math.sin(t * 6)) + "px 6px rgba(255,226,140,.85)" : "none"; g.style.position = "relative"; g.style.zIndex = p.highlight ? 2 : 1; });
+      s.bdrows.forEach((r, k) => { const q = eb(prog(lt, .45 + k * .55, .5)); r.style.opacity = clamp(q * 1.4, 0, 1); r.style.transform = "translateX(" + ((1 - q) * 120) + "px)"; const c = eo(prog(lt, .45 + k * .55, .9)); r.querySelector("span").textContent = Math.round(s.sc.parts[k].grams * c) + " g"; });
+    }
     if (s.sc.type === "end") { const q = eb(prog(lt, .1, .7)); s.el.querySelector("img").style.transform = "scale(" + (.5 + .5 * q) + ")"; const c = s.el.querySelector(".cta"); c.style.transform = "scale(" + (1 + Math.max(0, Math.sin((lt - 1) * 4)) * .04 * (lt > 1)) + ")"; }
     if (s.buddy) {
       capNarrow = true;
