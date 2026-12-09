@@ -191,17 +191,34 @@ def save_tool():
 
 
 def board(full=False, fixed=None):
+    from registry import REF, ref_stamp, ref_karat_g, ref_has, money_ref, OZT_G, TOLA_G, CURRENCIES
     attrs = f' data-board="{"full" if full else "compact"}"' + (f' data-fixed-cur="{fixed}"' if fixed else "")
     head = ("<tr><th scope=col>Karat</th><th scope=col>Per gram</th><th scope=col>Per 10 g</th><th scope=col>Per tola</th><th scope=col>Per troy oz</th><th scope=col>Per kilo</th></tr>"
             if full else "<tr><th scope=col>Karat</th><th scope=col>Per gram</th><th scope=col>Per tola</th></tr>")
-    rows = "".join(f"<tr><th scope=row>{k}K <small>{m}</small></th>" + "<td>…</td>" * (5 if full else 2) + "</tr>" for k, m in KARATS)
+    # The reference price (registry.REF) goes into the HTML for US dollar boards, and for other currencies
+    # only when a dated fx-ref.json exists; otherwise "…" until the live feed converts it.
+    pre = ref_has(fixed)
+    usd = lambda v, dp=2: money_ref(v, fixed, dp)  # noqa: E731
+
+    def cells(k):
+        if not pre:
+            return "<td>…</td>" * (5 if full else 2)
+        g = ref_karat_g(k)
+        v = [usd(g), usd(g * 10), usd(g * TOLA_G), usd(g * OZT_G), usd(g * 1000, 0)] if full else [usd(g), usd(g * TOLA_G)]
+        return "".join(f"<td>{x}</td>" for x in v)
+    rows = "".join(f"<tr><th scope=row>{k}K <small>{m}</small></th>" + cells(k) + "</tr>" for k, m in KARATS)
+    curname, oz, g, tola, kg = next((n for c, n, _ in CURRENCIES if c == fixed), ""), "…", "", "", ""
+    if pre:
+        o = REF["oz"]
+        curname = curname or "US dollar"
+        oz, g, tola, kg = usd(o), usd(o / OZT_G), usd(o / OZT_G * TOLA_G), usd(o / OZT_G * 1000, 0)
     return f'''<section class="board"{attrs} aria-label="Gold price board">
 <div class="board-art">{{BOARD_ART}}</div>
-<div class="board-top"><div class="board-lbl">Gold spot price, <span data-o="curname"></span> per troy ounce</div>
-<div class="board-oz" data-o="oz">…</div><div data-o="change"></div></div>
-<div class="board-units"><div><span>Per gram</span><b data-o="g"></b></div><div><span>Per tola</span><b data-o="tola"></b></div><div><span>Per kilo</span><b data-o="kg"></b></div></div>
+<div class="board-top"><div class="board-lbl">Gold spot price, <span data-o="curname">{curname}</span> per troy ounce</div>
+<div class="board-oz" data-o="oz">{oz}</div><div data-o="change"></div></div>
+<div class="board-units"><div><span>Per gram</span><b data-o="g">{g}</b></div><div><span>Per tola</span><b data-o="tola">{tola}</b></div><div><span>Per kilo</span><b data-o="kg">{kg}</b></div></div>
 <div class="{"tbl-scroll" if full else ""}" style="overflow-x:auto"><table><caption class="sr">Gold price by karat</caption><thead>{head}</thead><tbody data-o="rows">{rows}</tbody></table></div>
-<div class="board-foot dark"><div class="stamp" data-stamp><span class="badge badge-sample">Loading prices</span></div></div>
+<div class="board-foot dark"><div class="stamp" data-stamp>{ref_stamp()}</div></div>
 </section>'''
 
 

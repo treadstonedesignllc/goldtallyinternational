@@ -1,5 +1,5 @@
 """Live price hub and per-currency price pages."""
-from registry import page, DOMAIN, BRAND, tool_grid, placeholder_rows
+from registry import page, DOMAIN, BRAND, tool_grid, placeholder_rows, REF, ref_stamp, ref_karat_g, money_ref, OZT_G, TOLA_G
 import art, ui
 import os, re
 
@@ -350,9 +350,9 @@ slugs = ",".join(s for s, *_ in CUR_PAGES)
 page("/gold-price/", "Live gold price today in 36 currencies", "Live gold price per ounce, gram, kilo and tola in 36 currencies, by karat from 24K to 9K, with a history chart. Source and time on every figure.",
      f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>Gold price today</h1><p class="lede">Spot gold per ounce, gram, kilo and tola, by karat, in the currency you choose. Change currency from the menu at the top of any page.</p></div><div class="art">{art.art_price()}</div></div></section>
 <section class="band" style="padding-top:clamp(28px,4vw,48px)"><div class="wrap" style="display:grid;gap:20px">{ui.board(True)}{ui.chart()}</div></section>
-<section class="band band-cream2"><div class="wrap"><div class="sec-head"><div><h2>Gold price in every currency</h2><p>Spot-based prices before tax, duty and making charges. Select a currency name for its own page.</p></div><div class="stamp" data-stamp></div></div>
+<section class="band band-cream2"><div class="wrap"><div class="sec-head"><div><h2>Gold price in every currency</h2><p>Spot-based prices before tax, duty and making charges. Select a currency name for its own page.</p></div><div class="stamp" data-stamp>{ref_stamp()}</div></div>
 <div class="tbl-wrap"><table class="tbl"><caption class="sr">Gold price in 36 currencies</caption><thead><tr><th scope="col">Currency</th><th scope="col">24K per gram</th><th scope="col">22K per gram</th><th scope="col">24K per tola</th><th scope="col">Per troy ounce</th></tr></thead>
-<tbody data-cur-table data-pages="{slugs}" data-base="{{CURBASE}}" data-suffix="{{CURSUFFIX}}">{placeholder_rows(4, "/gold-price/")}</tbody></table></div></div></section>
+<tbody data-cur-table data-pages="{slugs}" data-base="{{CURBASE}}" data-suffix="{{CURSUFFIX}}">{placeholder_rows(4, "/gold-price/", lambda c: [money_ref(ref_karat_g(24), c), money_ref(ref_karat_g(22), c), money_ref(ref_karat_g(24) * TOLA_G, c), money_ref(REF["oz"], c)])}</tbody></table></div></div></section>
 <section class="band"><div class="wrap">{city_block()}</div></section>
 <section class="band"><div class="wrap two"><div class="prose"><h2>How these prices are worked out</h2>
 <p>The spot price of gold is quoted in US dollars per troy ounce. Gold Tally International converts it to each currency at the current exchange rate, divides by 31.1034768 for the price per gram, and multiplies by purity for each karat.</p>
@@ -419,9 +419,9 @@ def karat_page(k, mark, pct, title, h1, desc, paras, faqs):
     body = f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>{h1}</h1><p class="lede">{desc}</p>
 <div class="kfacts"><span><b>{pct}</b>pure gold</span><span><b>{mark}</b>hallmark</span><span><b>{k}/24</b>parts gold</span></div></div><div class="art">{art.art_karat(mark)}</div></div></section>
 <section class="band band-cream2" style="padding-top:clamp(28px,4vw,48px)"><div class="wrap">
-<div class="sec-head"><div><h2>{k}K gold price in every currency</h2><p>Spot-based prices before tax and making charges.</p></div><div class="stamp" data-stamp></div></div>
+<div class="sec-head"><div><h2>{k}K gold price in every currency</h2><p>Spot-based prices before tax and making charges.</p></div><div class="stamp" data-stamp>{ref_stamp()}</div></div>
 <div class="tbl-wrap"><table class="tbl"><caption class="sr">{k}K gold price in 36 currencies</caption><thead><tr><th scope="col">Currency</th><th scope="col">Per gram</th><th scope="col">Per 10 g</th><th scope="col">Per tola</th><th scope="col">Per troy oz</th></tr></thead>
-<tbody data-karat-table="{k}" data-base="{{CURBASE}}" data-suffix="{{CURSUFFIX}}">{placeholder_rows(4, "/gold-price/")}</tbody></table></div></div></section>
+<tbody data-karat-table="{k}" data-base="{{CURBASE}}" data-suffix="{{CURSUFFIX}}">{placeholder_rows(4, "/gold-price/", lambda c: [money_ref(ref_karat_g(k), c), money_ref(ref_karat_g(k) * 10, c), money_ref(ref_karat_g(k) * TOLA_G, c), money_ref(ref_karat_g(k) * OZT_G, c)])}</tbody></table></div></div></section>
 <section class="band"><div class="wrap"><div class="sec-head"><div><h2>What is your {k}K gold worth?</h2></div></div>{ui.value_tool("kp", heading=False, k=k)}</div></section>
 <section class="band band-cream2"><div class="wrap two"><div class="prose"><h2>About {k}K gold</h2>{"".join(f"<p>{x}</p>" for x in paras)}
 <p><strong>{k}K price per gram = 24K price per gram × {GT_P[k]}</strong></p><p>Other karats: </p><div class="chipgrid">{others}</div></div>

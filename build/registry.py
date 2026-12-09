@@ -79,10 +79,104 @@ def tool_grid(link, exclude=None):
 CURRENCIES = [('USD', 'US dollar', 'United States'), ('EUR', 'Euro', 'Eurozone'), ('GBP', 'British pound', 'United Kingdom'), ('AED', 'UAE dirham', 'United Arab Emirates'), ('SAR', 'Saudi riyal', 'Saudi Arabia'), ('QAR', 'Qatari riyal', 'Qatar'), ('KWD', 'Kuwaiti dinar', 'Kuwait'), ('BHD', 'Bahraini dinar', 'Bahrain'), ('OMR', 'Omani rial', 'Oman'), ('INR', 'Indian rupee', 'India'), ('PKR', 'Pakistani rupee', 'Pakistan'), ('BDT', 'Bangladeshi taka', 'Bangladesh'), ('LKR', 'Sri Lankan rupee', 'Sri Lanka'), ('NPR', 'Nepalese rupee', 'Nepal'), ('CAD', 'Canadian dollar', 'Canada'), ('AUD', 'Australian dollar', 'Australia'), ('NZD', 'New Zealand dollar', 'New Zealand'), ('SGD', 'Singapore dollar', 'Singapore'), ('MYR', 'Malaysian ringgit', 'Malaysia'), ('HKD', 'Hong Kong dollar', 'Hong Kong'), ('CNY', 'Chinese yuan', 'China'), ('JPY', 'Japanese yen', 'Japan'), ('CHF', 'Swiss franc', 'Switzerland'), ('ZAR', 'South African rand', 'South Africa'), ('TRY', 'Turkish lira', 'Türkiye'), ('EGP', 'Egyptian pound', 'Egypt'), ('NGN', 'Nigerian naira', 'Nigeria'), ('KES', 'Kenyan shilling', 'Kenya'), ('PHP', 'Philippine peso', 'Philippines'), ('IDR', 'Indonesian rupiah', 'Indonesia'), ('THB', 'Thai baht', 'Thailand'), ('SEK', 'Swedish krona', 'Sweden'), ('NOK', 'Norwegian krone', 'Norway'), ('DKK', 'Danish krone', 'Denmark'), ('MXN', 'Mexican peso', 'Mexico'), ('BRL', 'Brazilian real', 'Brazil')]
 
 
-def placeholder_rows(cols, link_base=None):
-    """Table rows with names and empty number cells, so the layout does not move when prices arrive."""
+# Reference price for HTML without JavaScript (A34, rendering audit). Crawlers that do not run scripts
+# (Bing often, answer engines almost always) saw only "…" on every price page. The latest sourced spot
+# price from the Gold Market Signal brief is written into the HTML with its own dated sentence; the
+# live feed replaces it as soon as scripts run. No exchange rates exist at build time, so only US
+# dollar figures are prefilled; nothing is converted with example rates. Omitted if the brief is
+# older than REF_MAX_HOURS or its price_note has no "$X an ounce" figure.
+REF_MAX_HOURS = 72
+OZT_G, TOLA_G = 31.1034768, 11.6638
+PURITY = {24: 1.0, 22: 0.9167, 21: 0.875, 18: 0.75, 14: 0.585, 10: 0.417, 9: 0.375}  # same as src/assets/js/calc.js
+
+
+def _ref_price():
+    import json, os, re
+    from datetime import datetime, timezone
+    try:
+        with open(os.path.join(os.path.dirname(__file__), "..", "src", "static", "data", "market-brief.json"), encoding="utf-8") as f:
+            b = json.load(f)
+        note = (b.get("price_note") or "").strip()
+        m = re.search(r"[Ss]pot gold\b[^$.]{0,40}\$([0-9][0-9,]*(?:\.[0-9]+)?) an ounce", note)
+        upd = datetime.fromisoformat(b["updated"].replace("Z", "+00:00"))
+        age = (datetime.now(timezone.utc) - upd).total_seconds() / 3600
+        oz = float(m.group(1).replace(",", "")) if m else 0
+        if not (500 < oz < 50000) or age > REF_MAX_HOURS:
+            return None
+        return {"oz": oz, "note": note, "updated": upd}
+    except Exception:
+        return None
+
+
+REF = _ref_price()
+
+
+def _ref_fx():
+    """Optional dated exchange-rate snapshot, src/static/data/fx-ref.json:
+    {"updated": "<ISO UTC>", "source": "ExchangeRate-API", "source_url": "https://open.er-api.com/v6/latest/USD",
+     "rates": {"EUR": 0.86, ...}} (units of currency per 1 US dollar). Used only if under REF_MAX_HOURS old."""
+    import json, os
+    from datetime import datetime, timezone
+    try:
+        with open(os.path.join(os.path.dirname(__file__), "..", "src", "static", "data", "fx-ref.json"), encoding="utf-8") as f:
+            d = json.load(f)
+        upd = datetime.fromisoformat(d["updated"].replace("Z", "+00:00"))
+        if (datetime.now(timezone.utc) - upd).total_seconds() / 3600 > REF_MAX_HOURS:
+            return None
+        rates = {k: float(v) for k, v in d["rates"].items() if float(v) > 0}
+        rates["USD"] = 1.0
+        return {"rates": rates, "updated": upd}
+    except Exception:
+        return None
+
+
+REF_FX = _ref_fx() if REF else None
+
+
+def ref_has(cur):
+    return bool(REF) and (cur in (None, "USD") or bool(REF_FX and cur in REF_FX["rates"]))
+
+
+def money_ref(v, cur="USD", dp=2):
+    """Reference figure in a currency, as plain text with the ISO code (the live script uses symbols)."""
+    v = v * (REF_FX["rates"][cur] if cur not in (None, "USD") else 1)
+    return f"${v:,.{dp}f}" if cur in (None, "USD") else f"{cur} {v:,.{dp}f}"
+
+
+def usd(v, dp=2):
+    return f"${v:,.{dp}f}"
+
+
+def ref_karat_g(k):
+    return REF["oz"] / OZT_G * PURITY[k]
+
+
+def ref_stamp(dark=False):
+    """Server-rendered stamp: the dated, sourced reference price. app.js replaces it with the live stamp."""
+    if not REF:
+        return '<span class="badge badge-sample">Loading prices</span>'
+    when = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+    return ('<span class="badge badge-sample">Last reported price</span><span>' + html_escape(REF["note"]) +
+            f' Source: <a href="/gold-market-signal/">Gold Market Signal brief</a>, {when}.' +
+            (f' Currency rates: <a href="https://www.exchangerate-api.com" rel="noopener">Rates By Exchange Rate API</a>, {REF_FX["updated"].strftime("%d %b %Y").lstrip("0")}.' if REF_FX else "") +
+            ' Live prices load in your browser.</span>')
+
+
+def html_escape(s):
+    return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+def placeholder_rows(cols, link_base=None, usd_cells=None):
+    """Table rows with names and empty number cells, so the layout does not move when prices arrive.
+    usd_cells: optional list of figures for the USD row, from the reference price."""
     out = []
     for code, name, _ in CURRENCIES:
         nm = f'<a href="{link_base}{code.lower()}/">{name}</a>' if link_base else name
-        out.append(f"<tr><th scope=row><b>{code}</b> {nm}</th>" + "<td>…</td>" * cols + "</tr>")
+        if callable(usd_cells) and ref_has(code):
+            cells = "".join(f"<td>{c}</td>" for c in usd_cells(code))
+        elif usd_cells and not callable(usd_cells) and code == "USD":
+            cells = "".join(f"<td>{c}</td>" for c in usd_cells)
+        else:
+            cells = "<td>…</td>" * cols
+        out.append(f"<tr><th scope=row><b>{code}</b> {nm}</th>" + cells + "</tr>")
     return "".join(out)
