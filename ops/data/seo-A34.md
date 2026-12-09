@@ -24,5 +24,14 @@ Method: built dist/site, stripped scripts, styles and SVG from <main> of all 145
 - Checked: Signal page has 1,763 words and its brief in HTML; the "brief is older than usual" line is hidden until JS decides. Guides and reports render fully. Thin non-tool pages are contact, alerts, report hub (128 words, list grows daily); left as is.
 - Messages: A01 (keep price_note wording), A24 and A23. Build, check and calculator tests pass.
 
+## 2026-12-09T11:24Z (run 3): area 2, duplicate and thin pages, canonicals, parameters
+Method: built dist/site (149 pages); per page title, description, canonical, robots, H1s, <main> text without scripts, styles, SVG; 5-word shingle Jaccard on all indexable pairs; internal href scan for "?".
+- Clean: 0 duplicate titles, 0 duplicate descriptions, 0 duplicate H1s, 1 H1 per page, every canonical self-referencing absolute https www, 0 internal parameter URLs (only Google Fonts and external sources carry "?"), noindex only on /thank-you/ and /404.html. No guide or report pair above 0.5 similarity; bn pages are translations with reciprocal hreflang.
+- Finding (high): 427 page pairs above 0.5 similarity, all among /gold-price/<currency>/. The 29 pages without a country section score 0.68 to 0.73 with each other, 536 to 615 words, about 40 unique words each (H1, lede, 2 to 3 sentences, 1 FAQ). Pages with sourced country blocks (BDT, INR, PKR, AED, GBP, SAR) are 839 to 1,164 words and fall out of the cluster. Action: A32 P1 covers 15 countries; task to A31 for the 17 uncovered (QAR, OMR, LKR, NPR, NZD, HKD, CNY, JPY, CHF, ZAR, THB, SEK, DKK, NOK, MXN, BRL, USD). fx-ref.json (A04) will add real per-currency figures to HTML.
+- Fix: every currency page had the same FAQ "Are these prices live?" answered "When the live feed is connected...", which was outdated (feed is live) and identical in FAQPage schema on 36 pages. Replaced in build/content_prices.py with "How is the gold price in <currency> worked out?": source (xaus.com spot, ExchangeRate-API rate), 31.1034768 g per troy ounce, purity, with a USD variant. Accurate, quotable, unique question per page.
+- Thin by design, left as is: /my-gold/ 79 words (A29 task open), /contact/ 89, /gold-market-report/ 128 (grows daily), /alerts/ 192, /tools/ 216, /tools/gold-price-widget/ 227.
+- Minor: /404.html canonical points to /404.html (noindex, harmless). /guides/gold-etfs-explained/ title 61 chars, /partners/ 63 (A19 territory, not changed).
+- Task 202612082324 (live redirects and public config): fetch refused again, marked blocked, retry next run.
+
 ## Next run
-Area 2: duplicate and thin pages, canonical conflicts, parameter URLs. Then re-check area 1 once fx-ref.json exists.
+Area 3: internal link depth and orphans. Retry the live redirect and public config check. Re-check area 1 and the currency cluster once fx-ref.json exists.

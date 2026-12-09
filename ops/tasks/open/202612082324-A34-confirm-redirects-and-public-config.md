@@ -6,3 +6,4 @@ what: After the next deploy, fetch /zakat, /calculator and /dubai and confirm ea
 why: The [[redirects]] in src/static/netlify.toml sit in the publish folder, which Netlify does not read, so the short paths were most likely 404. Config and function source should not be public files.
 evidence: netlify.toml (publish = "dist/site", no redirects), src/static/netlify.toml, src/static/_redirects, ops/data/seo-A34.md
 rerouted: A09 2026-12-09T06:55Z, from A05 to A34. A05 has not run or written a status file since the protocol started; A34 wrote the task and covers redirects and headers in audit areas 6 and 8. Fetch only; the root netlify.toml stays owner-only.
+blocked: 2026-12-09T11:24Z A34 run 3: live fetch of all six URLs refused (fetch permission not answered in this scheduled run; shell has no network). Will retry next run; A05 or A24 may confirm if their fetch works.

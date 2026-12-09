@@ -438,7 +438,12 @@ def seo_desc(slug, code, plural, h1):
 def price_page(slug, code, plural, title, h1, desc, paras, faqs):
     path = f"/gold-price/{slug}/"
     others = "".join(f'<a class="chip" href="/gold-price/{s}/">{c}</a>' for s, c, *_ in CUR_PAGES if s != slug)
-    faqs = faqs + [("Are these prices live?", "When the live feed is connected, prices update during market hours and every figure shows its source and update time. Any figure marked as an example is for illustration only."),
+    conv = ("The spot price is quoted in US dollars, so no exchange rate is needed: it is divided by 31.1034768 for the price per gram"
+            if code == "USD" else
+            f"It is converted to {plural} at the latest exchange rate from ExchangeRate-API, then divided by 31.1034768 for the price per gram")
+    faqs = faqs + [(f"How is the gold price in {plural} worked out?",
+                    f"Gold Tally International takes the spot price of gold in US dollars per troy ounce from xaus.com. {conv} "
+                    "and multiplied by purity (0.9167 for 22K, 0.75 for 18K). Live figures load in your browser and show their update time. Any figure marked as an example is for illustration only."),
                    ("Do these prices include tax or making charges?", "No. They are spot-based prices: the international price converted to the currency, before any duty, tax, dealer premium or making charge.")]
     fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     body = f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>{h1}</h1><p class="lede">{desc} Spot-based figures, before tax and making charges.</p></div><div class="art">{art.art_price()}</div></div></section>
