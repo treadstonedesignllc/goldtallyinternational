@@ -9,7 +9,7 @@ Agents cannot listen-test; choices are from ElevenLabs default-library descripti
 | tally | Charlie (IKne3meq5aSn9XLyUdCD), Australian, casual | keep | playful guide |
 | mira | Matilda (XrExE9yKIg1WjnnlVkGX), American, warm | keep | warm saver |
 | aisha | Lily (pFZP5JQG7iQjIQuC4Bku), British | keep | bright |
-| dev | Adam (pNInz6obpgDQGcFmaJgB), American, deep | Liam (TX3LPaxmHKxFdv7VOQHJ) is younger, but leo uses it; keep Adam | |
+| dev | Adam (pNInz6obpgDQGcFmaJgB), American, deep | keep | young professional; Liam would fit too but leo uses it |
 | karim | Daniel (onwK4e9ZLuTAKqWW03F9), British, authoritative | keep | older, calm jeweller |
 | sam | Callum (N2lVS1w4EtoT3dr4eOWO) | keep | friendly |
 | leo | Liam (TX3LPaxmHKxFdv7VOQHJ), American, young | keep | athlete |
