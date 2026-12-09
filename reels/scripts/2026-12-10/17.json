@@ -1,0 +1,91 @@
+{
+  "id": "2026-12-10-17",
+  "series": "spot-the-fake",
+  "series_label": "Spot the fake",
+  "slot_utc": "2026-12-10T15:30Z",
+  "title": "Why tungsten is the fake gold bar problem",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "Spot the fake",
+      "text": "Tungsten weighs almost exactly what gold does. That is the problem.",
+      "highlight": [
+        "Tungsten"
+      ],
+      "say": "Tungsten weighs almost exactly what gold does. That is the problem."
+    },
+    {
+      "type": "compare",
+      "title": "Density, grams per cubic centimetre",
+      "left": {
+        "label": "Gold",
+        "value": "19.32",
+        "note": "Pure gold"
+      },
+      "right": {
+        "label": "Tungsten",
+        "value": "19.25",
+        "note": "99.6% of gold's density"
+      },
+      "verdict": "Lead, silver and copper are far lighter.",
+      "say": "Gold is nineteen point three two grams per cubic centimetre. Tungsten is nineteen point two five, ninety-nine point six percent of gold."
+    },
+    {
+      "type": "list",
+      "title": "Why home checks miss it",
+      "items": [
+        "The weight looks right",
+        "The size looks right",
+        "A magnet does not stick"
+      ],
+      "say": "So a tungsten block wrapped in real gold can weigh right and measure right. A magnet will not catch it either, because tungsten is not magnetic."
+    },
+    {
+      "type": "list",
+      "title": "What protects you",
+      "items": [
+        "Buy from a mint, bank or established dealer",
+        "Compare with the maker's specification",
+        "Have doubtful bars tested: verifier or assay"
+      ],
+      "with": {
+        "who": "tally",
+        "expr": "confident",
+        "pose": "point"
+      },
+      "voice": "tally",
+      "say": "The best protection is where you buy. Then compare with the maker's specification, and have anything doubtful tested by a dealer or assay office."
+    },
+    {
+      "type": "statement",
+      "kicker": "Red flag",
+      "text": "Any price below the spot value of the gold.",
+      "highlight": [
+        "below"
+      ],
+      "sticker": {
+        "text": "RED FLAG"
+      },
+      "say": "And any price below the gold's spot value is a red flag on its own."
+    },
+    {
+      "type": "end",
+      "line": "Know the spot value before you buy",
+      "cta": "Live prices, free",
+      "say": "See today's spot price free at Gold Tally International."
+    }
+  ],
+  "caption": "Tungsten is 99.6% as dense as gold, so a gold-wrapped tungsten bar can pass weight, size and magnet checks. How to protect yourself, from our guide to spotting fake gold bars. Full guide at the link in bio.",
+  "hashtags": [
+    "#gold",
+    "#fakegold",
+    "#goldbar",
+    "#bullion",
+    "#scamawareness"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/how-to-spot-fake-gold-bars/?utm_source=instagram&utm_medium=social&utm_campaign=spot-the-fake-tungsten",
+  "sources": [
+    "Gold Tally International: How to spot fake gold bars (goldtallyinternational.com/guides/how-to-spot-fake-gold-bars/)",
+    "Gold Tally International: Gold facts and figures (goldtallyinternational.com/guides/gold-facts-and-figures/)"
+  ]
+}

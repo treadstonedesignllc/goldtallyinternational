@@ -1,0 +1,158 @@
+{
+  "id": "2026-12-10-21",
+  "series": "story",
+  "series_label": "Gold stories",
+  "slot_utc": "2026-12-10T19:30Z",
+  "title": "Sam paid more than the gold price for his coin. Normal?",
+  "scenes": [
+    {
+      "type": "story",
+      "setting": "market",
+      "camera": "punch",
+      "title": "Sam paid more than the gold price for his coin. Normal?",
+      "highlight": [
+        "Normal?"
+      ],
+      "characters": [
+        {
+          "who": "sam",
+          "pos": "center",
+          "expr": "thinking",
+          "pose": "think",
+          "emote": "question"
+        }
+      ],
+      "prop": {
+        "type": "coins"
+      },
+      "voice": "narrator",
+      "say": "Sam paid more than the gold price for his coin. Is that normal?"
+    },
+    {
+      "type": "story",
+      "setting": "shop",
+      "prop": {
+        "type": "receipt",
+        "label": "1 oz coin"
+      },
+      "characters": [
+        {
+          "who": "sam",
+          "pos": "left",
+          "expr": "worried",
+          "pose": "hold",
+          "emote": "sweat"
+        },
+        {
+          "who": "karim",
+          "pos": "right",
+          "expr": "neutral"
+        }
+      ],
+      "bubble": {
+        "who": "sam"
+      },
+      "say": "The coin cost more than the gold inside it. Did I get overcharged?"
+    },
+    {
+      "type": "story",
+      "setting": "shop",
+      "characters": [
+        {
+          "who": "sam",
+          "pos": "left",
+          "expr": "surprised"
+        },
+        {
+          "who": "karim",
+          "pos": "right",
+          "expr": "confident",
+          "pose": "point",
+          "emote": "idea"
+        }
+      ],
+      "bubble": {
+        "who": "karim"
+      },
+      "sticker": {
+        "text": "PREMIUM"
+      },
+      "say": "That gap is the premium over spot. Every coin and bar has one."
+    },
+    {
+      "type": "rows",
+      "title": "Example premiums over spot",
+      "rows": [
+        [
+          "1 g bar",
+          "12%",
+          "most per gram"
+        ],
+        [
+          "10 g bar",
+          "5%",
+          ""
+        ],
+        [
+          "1 oz coin",
+          "5%",
+          "coins cost more than bars"
+        ],
+        [
+          "100 g bar",
+          "2.5%",
+          "least per gram"
+        ]
+      ],
+      "note": "Examples to show the pattern, not dealer quotes",
+      "with": {
+        "who": "tally",
+        "expr": "confident",
+        "pose": "point"
+      },
+      "voice": "tally",
+      "say": "Small items cost more per gram, because minting a one gram bar costs almost as much as a big one. Coins usually carry more than bars."
+    },
+    {
+      "type": "story",
+      "setting": "market",
+      "characters": [
+        {
+          "who": "sam",
+          "pos": "left",
+          "expr": "happy"
+        },
+        {
+          "who": "tally",
+          "pos": "right",
+          "expr": "confident",
+          "pose": "point",
+          "emote": "exclaim"
+        }
+      ],
+      "bubble": {
+        "who": "tally"
+      },
+      "say": "Ask for the buy back price too. The gap between the two is your real cost."
+    },
+    {
+      "type": "end",
+      "line": "Check spot before you compare quotes",
+      "cta": "Live prices, free",
+      "voice": "narrator",
+      "say": "Check today's spot price free at Gold Tally International."
+    }
+  ],
+  "caption": "The premium over spot is how much more than its gold value a coin or bar costs: (price divided by the spot value of its pure gold, minus 1) x 100. Smaller items carry higher premiums per gram. Premiums shown are examples, not live quotes. Story is illustrative. Full guide at the link in bio.",
+  "hashtags": [
+    "#gold",
+    "#goldcoins",
+    "#bullion",
+    "#goldbar",
+    "#goldprice"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/gold-premium-over-spot/?utm_source=instagram&utm_medium=social&utm_campaign=story-premium",
+  "sources": [
+    "Gold Tally International: Gold premium over spot (goldtallyinternational.com/guides/gold-premium-over-spot/)"
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "2026-12-10-14",
+  "series": "morning-price",
+  "series_label": "Morning price",
+  "slot_utc": "2026-12-10T12:30Z",
+  "title": "What one gram of gold costs as America wakes up",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "{{date}}",
+      "text": "What one gram of gold costs as America wakes up",
+      "highlight": [
+        "gram"
+      ],
+      "say": "Here is what one gram of gold costs as America wakes up."
+    },
+    {
+      "type": "number",
+      "label": "Spot gold, per troy ounce (USD)",
+      "value": "{{spot}}",
+      "prefix": "$",
+      "decimals": 0,
+      "sub": "The world wholesale price of pure gold",
+      "with": {
+        "who": "tally",
+        "expr": "happy",
+        "pose": "point"
+      },
+      "voice": "tally",
+      "say": "Spot gold is {{sym:USD}}{{spot}} a troy ounce this morning."
+    },
+    {
+      "type": "rows",
+      "title": "Per gram, by karat (USD)",
+      "rows": [
+        [
+          "24K",
+          "${{price:USD:24:g}}",
+          "pure gold"
+        ],
+        [
+          "22K",
+          "${{price:USD:22:g}}",
+          "91.67% gold"
+        ],
+        [
+          "18K",
+          "${{price:USD:18:g}}",
+          "75% gold"
+        ],
+        [
+          "14K",
+          "${{price:USD:14:g}}",
+          "58.5% gold"
+        ]
+      ],
+      "note": "Metal value only",
+      "say": "That is {{sym:USD}}{{price:USD:24:g}} a gram for pure gold, {{sym:USD}}{{price:USD:18:g}} for eighteen karat, and {{sym:USD}}{{price:USD:14:g}} for fourteen karat."
+    },
+    {
+      "type": "statement",
+      "kicker": "At the jeweller",
+      "text": "Making charges and sales tax come on top of this price.",
+      "highlight": [
+        "on",
+        "top"
+      ],
+      "say": "At a jeweller, making charges and sales tax come on top of this metal price."
+    },
+    {
+      "type": "end",
+      "line": "Today's price in your currency",
+      "cta": "Live prices, free",
+      "say": "Follow it live at Gold Tally International."
+    }
+  ],
+  "caption": "Gold price per gram this morning in US dollars, by karat, with spot per troy ounce. Metal value only: jewellers add making charges and sales tax. Live prices in 36 currencies at the link in bio.",
+  "hashtags": [
+    "#goldprice",
+    "#gold",
+    "#14k",
+    "#24k",
+    "#xauusd"
+  ],
+  "link": "https://www.goldtallyinternational.com/gold-price/usd/?utm_source=instagram&utm_medium=social&utm_campaign=morning-price-us",
+  "sources": [
+    "xaus.com spot price",
+    "ExchangeRate-API"
+  ]
+}

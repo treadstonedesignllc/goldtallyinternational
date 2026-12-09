@@ -1,0 +1,139 @@
+{
+  "id": "2026-12-10-15",
+  "series": "story",
+  "series_label": "Gold stories",
+  "slot_utc": "2026-12-10T13:30Z",
+  "title": "Sam's one ounce gold coin weighs more than an ounce",
+  "scenes": [
+    {
+      "type": "story",
+      "setting": "home",
+      "camera": "punch",
+      "title": "Sam's one ounce gold coin weighs more than an ounce",
+      "highlight": [
+        "more"
+      ],
+      "characters": [
+        {
+          "who": "sam",
+          "pos": "center",
+          "expr": "surprised",
+          "pose": "hold",
+          "emote": "question"
+        }
+      ],
+      "prop": {
+        "type": "coins"
+      },
+      "voice": "narrator",
+      "say": "Sam's one ounce gold coin weighs more than an ounce."
+    },
+    {
+      "type": "story",
+      "setting": "home",
+      "prop": {
+        "type": "scale",
+        "label": "1.1 oz"
+      },
+      "characters": [
+        {
+          "who": "sam",
+          "pos": "left",
+          "expr": "worried",
+          "emote": "sweat"
+        }
+      ],
+      "bubble": {
+        "who": "sam"
+      },
+      "say": "My kitchen scale says one point one ounces. Is my coin fake?"
+    },
+    {
+      "type": "story",
+      "setting": "home",
+      "shake": true,
+      "characters": [
+        {
+          "who": "sam",
+          "pos": "left",
+          "expr": "surprised"
+        },
+        {
+          "who": "tally",
+          "pos": "right",
+          "expr": "confident",
+          "pose": "point",
+          "emote": "exclaim"
+        }
+      ],
+      "bubble": {
+        "who": "tally"
+      },
+      "sticker": {
+        "text": "TROY!"
+      },
+      "say": "It's real! Gold is weighed in troy ounces, and a troy ounce is heavier."
+    },
+    {
+      "type": "compare",
+      "title": "Two different ounces",
+      "left": {
+        "label": "Troy ounce",
+        "value": "31.10 g",
+        "note": "Gold, silver, platinum",
+        "win": true
+      },
+      "right": {
+        "label": "Everyday ounce",
+        "value": "28.35 g",
+        "note": "Food, post, kitchen scales"
+      },
+      "verdict": "The troy ounce is 9.7% heavier.",
+      "with": {
+        "who": "tally",
+        "expr": "confident",
+        "pose": "point"
+      },
+      "voice": "tally",
+      "say": "A troy ounce is thirty-one point one grams. A kitchen ounce is twenty-eight point three five. The troy ounce is nine point seven percent heavier."
+    },
+    {
+      "type": "number",
+      "label": "1 troy ounce of pure gold today (USD)",
+      "value": "{{price:USD:24:oz}}",
+      "prefix": "$",
+      "decimals": 0,
+      "sub": "Weigh in grams, then convert",
+      "burst": "coins",
+      "with": {
+        "who": "tally",
+        "expr": "happy",
+        "pose": "point"
+      },
+      "voice": "tally",
+      "say": "So weigh in grams, then convert. One troy ounce of pure gold is {{sym:USD}}{{price:USD:24:oz}} today."
+    },
+    {
+      "type": "end",
+      "line": "Convert grams, ounces and tola",
+      "cta": "Open the unit converter",
+      "voice": "narrator",
+      "say": "Convert any unit free at Gold Tally International."
+    }
+  ],
+  "caption": "A kitchen scale weighs in everyday ounces of 28.35 g. Gold is priced in troy ounces of 31.10 g, 9.7% heavier, so a real 1 oz coin reads about 1.1 oz. Story is illustrative; the price updates live. Convert any gold unit free at the link in bio.",
+  "hashtags": [
+    "#gold",
+    "#troyounce",
+    "#goldcoins",
+    "#bullion",
+    "#goldprice"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/troy-ounce-vs-ounce/?utm_source=instagram&utm_medium=social&utm_campaign=story-troy-ounce",
+  "sources": [
+    "Gold Tally International: Troy ounce vs ounce (goldtallyinternational.com/guides/troy-ounce-vs-ounce/)",
+    "Gold Tally International: Gold facts and figures (goldtallyinternational.com/guides/gold-facts-and-figures/)",
+    "xaus.com spot price",
+    "ExchangeRate-API"
+  ]
+}

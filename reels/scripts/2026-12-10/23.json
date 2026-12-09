@@ -1,0 +1,162 @@
+{
+  "id": "2026-12-10-23",
+  "series": "story",
+  "series_label": "Gold stories",
+  "slot_utc": "2026-12-10T21:30Z",
+  "title": "Part of what Aisha paid for her necklace never comes back",
+  "scenes": [
+    {
+      "type": "story",
+      "setting": "shop",
+      "camera": "punch",
+      "title": "Part of what Aisha paid for her necklace never comes back",
+      "highlight": [
+        "never"
+      ],
+      "characters": [
+        {
+          "who": "aisha",
+          "pos": "left",
+          "expr": "worried",
+          "emote": "question"
+        },
+        {
+          "who": "karim",
+          "pos": "right",
+          "expr": "neutral"
+        }
+      ],
+      "prop": {
+        "type": "necklace"
+      },
+      "voice": "narrator",
+      "say": "Part of what Aisha paid for her necklace never comes back."
+    },
+    {
+      "type": "story",
+      "setting": "shop",
+      "prop": {
+        "type": "receipt",
+        "label": "Gold + making + tax"
+      },
+      "characters": [
+        {
+          "who": "aisha",
+          "pos": "left",
+          "expr": "thinking",
+          "pose": "hold"
+        },
+        {
+          "who": "karim",
+          "pos": "right",
+          "expr": "happy"
+        }
+      ],
+      "bubble": {
+        "who": "aisha"
+      },
+      "say": "Gold, making charge, tax. If I sell one day, which part do I get back?"
+    },
+    {
+      "type": "story",
+      "setting": "shop",
+      "shake": true,
+      "characters": [
+        {
+          "who": "aisha",
+          "pos": "left",
+          "expr": "surprised"
+        },
+        {
+          "who": "karim",
+          "pos": "right",
+          "expr": "confident",
+          "pose": "point",
+          "emote": "exclaim"
+        }
+      ],
+      "bubble": {
+        "who": "karim"
+      },
+      "sticker": {
+        "text": "ONLY THE GOLD"
+      },
+      "say": "Only the gold. The making charge and the tax are gone the day you buy."
+    },
+    {
+      "type": "rows",
+      "title": "Four ways making charges are quoted",
+      "rows": [
+        [
+          "Percentage",
+          "of the gold value",
+          "India, Bangladesh"
+        ],
+        [
+          "Per gram",
+          "fixed amount",
+          "the Gulf, plain gold"
+        ],
+        [
+          "Per piece",
+          "flat amount",
+          "designer pieces"
+        ],
+        [
+          "Wastage + labour",
+          "extra gold weight",
+          "some South Asian shops"
+        ]
+      ],
+      "note": "Turn every quote into one number",
+      "with": {
+        "who": "tally",
+        "expr": "confident",
+        "pose": "point"
+      },
+      "voice": "tally",
+      "say": "Shops quote it as a percentage, an amount per gram, a flat price per piece, or wastage plus labour. Turn each into one number before you compare."
+    },
+    {
+      "type": "story",
+      "setting": "home",
+      "prop": {
+        "type": "phone",
+        "label": "Making charge: % of gold"
+      },
+      "characters": [
+        {
+          "who": "aisha",
+          "pos": "center",
+          "expr": "happy",
+          "pose": "hold",
+          "emote": "idea"
+        }
+      ],
+      "bubble": {
+        "who": "aisha"
+      },
+      "say": "Now I turn every quote into a percentage before I choose."
+    },
+    {
+      "type": "end",
+      "line": "See the full bill before you pay",
+      "cta": "Open the jewellery calculator",
+      "voice": "narrator",
+      "say": "Work out the real bill free at Gold Tally International."
+    }
+  ],
+  "caption": "A jewellery bill is gold value plus making charge plus tax. When you sell, buyers pay for the gold only. Making charges are quoted four ways, so convert each to a percentage of gold value or an amount per gram to compare. Story is illustrative. Jewellery price calculator at the link in bio.",
+  "hashtags": [
+    "#gold",
+    "#makingcharges",
+    "#goldjewellery",
+    "#bridaljewellery",
+    "#22kgold"
+  ],
+  "link": "https://www.goldtallyinternational.com/tools/jewellery-price-calculator/?utm_source=instagram&utm_medium=social&utm_campaign=story-making-charge",
+  "sources": [
+    "Gold Tally International: Gold making charges explained (goldtallyinternational.com/guides/gold-making-charges-explained/)",
+    "Gold Tally International: Gold facts and figures (goldtallyinternational.com/guides/gold-facts-and-figures/)"
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "id": "2026-12-10-25",
+  "series": "story",
+  "series_label": "Gold stories",
+  "slot_utc": "2026-12-10T23:30Z",
+  "title": "Mira's old necklace was worth more as an exchange than as cash",
+  "scenes": [
+    {
+      "type": "story",
+      "setting": "shop",
+      "camera": "punch",
+      "title": "Mira's old necklace was worth more as an exchange than as cash",
+      "highlight": [
+        "exchange"
+      ],
+      "characters": [
+        {
+          "who": "mira",
+          "pos": "left",
+          "expr": "thinking",
+          "pose": "think",
+          "emote": "question"
+        },
+        {
+          "who": "karim",
+          "pos": "right",
+          "expr": "neutral"
+        }
+      ],
+      "prop": {
+        "type": "necklace"
+      },
+      "voice": "narrator",
+      "say": "Mira's old necklace was worth more as an exchange than as cash."
+    },
+    {
+      "type": "story",
+      "setting": "shop",
+      "prop": {
+        "type": "necklace",
+        "label": "20 g · 22K"
+      },
+      "characters": [
+        {
+          "who": "mira",
+          "pos": "left",
+          "expr": "worried",
+          "pose": "hold"
+        },
+        {
+          "who": "karim",
+          "pos": "right",
+          "expr": "happy"
+        }
+      ],
+      "bubble": {
+        "who": "mira"
+      },
+      "say": "I'd like new earrings. Or maybe I just take cash for this old necklace?"
+    },
+    {
+      "type": "story",
+      "setting": "shop",
+      "characters": [
+        {
+          "who": "mira",
+          "pos": "left",
+          "expr": "surprised"
+        },
+        {
+          "who": "karim",
+          "pos": "right",
+          "expr": "confident",
+          "pose": "point",
+          "emote": "idea"
+        }
+      ],
+      "bubble": {
+        "who": "karim"
+      },
+      "sticker": {
+        "text": "9% vs 15%"
+      },
+      "say": "The jewellers' guide in Bangladesh takes nine percent off for an exchange, fifteen percent for cash."
+    },
+    {
+      "type": "compare",
+      "title": "20 g of 22K, on today's metal value",
+      "left": {
+        "label": "Exchange, 9% off",
+        "value": "৳{{worth:BDT:22:20:9}}",
+        "note": "towards new jewellery"
+      },
+      "right": {
+        "label": "Cash, 15% off",
+        "value": "৳{{worth:BDT:22:20:15}}",
+        "note": "money in hand"
+      },
+      "verdict": "BAJUS applies these to its own shop rate.",
+      "with": {
+        "who": "tally",
+        "expr": "confident",
+        "pose": "point"
+      },
+      "voice": "tally",
+      "say": "On twenty grams, that six point gap is worth about {{worth:BDT:22:1.2:0}} taka at today's metal value."
+    },
+    {
+      "type": "story",
+      "setting": "home",
+      "prop": {
+        "type": "phone",
+        "label": "20 g · 22K"
+      },
+      "characters": [
+        {
+          "who": "mira",
+          "pos": "center",
+          "expr": "happy",
+          "pose": "hold",
+          "emote": "heart"
+        }
+      ],
+      "bubble": {
+        "who": "mira"
+      },
+      "say": "Either way, I know my number before I walk in."
+    },
+    {
+      "type": "end",
+      "line": "See what your gold is worth in taka today",
+      "cta": "Open My Gold Vault",
+      "voice": "narrator",
+      "say": "Check yours free at Gold Tally International."
+    }
+  ],
+  "caption": "The Bangladesh Jewellers Association (BAJUS) guide deducts 9% when you exchange old gold for new and 15% when you sell it for cash, applied to its own shop rate. Figures here use today's international metal value. Story is illustrative. Value your gold free in My Gold Vault at the link in bio.",
+  "hashtags": [
+    "#gold",
+    "#bajus",
+    "#bangladesh",
+    "#22kgold",
+    "#goldexchange"
+  ],
+  "link": "https://www.goldtallyinternational.com/my-gold/?utm_source=instagram&utm_medium=social&utm_campaign=story-exchange-vs-cash",
+  "sources": [
+    "Bangladesh Jewellers Association (BAJUS) deduction guide, bajus.org/gold-price, via src/static/data/local-rates.json",
+    "xaus.com spot price",
+    "ExchangeRate-API"
+  ]
+}

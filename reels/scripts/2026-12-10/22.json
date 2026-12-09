@@ -1,0 +1,142 @@
+{
+  "id": "2026-12-10-22",
+  "series": "what-is-my-gold-worth",
+  "series_label": "What is my gold worth",
+  "slot_utc": "2026-12-10T20:30Z",
+  "title": "Dev's gold chain is only 58.5% gold. The buyer knew.",
+  "scenes": [
+    {
+      "type": "story",
+      "setting": "market",
+      "camera": "punch",
+      "title": "Dev's gold chain is only 58.5% gold. The buyer knew.",
+      "highlight": [
+        "58.5%"
+      ],
+      "characters": [
+        {
+          "who": "dev",
+          "pos": "center",
+          "expr": "worried",
+          "pose": "hold",
+          "emote": "sweat"
+        }
+      ],
+      "prop": {
+        "type": "necklace",
+        "label": "20 g · 14K"
+      },
+      "voice": "narrator",
+      "say": "Dev's gold chain is only fifty-eight and a half percent gold. The buyer knew."
+    },
+    {
+      "type": "story",
+      "setting": "market",
+      "prop": {
+        "type": "receipt",
+        "label": "Offer: ${{worth:USD:14:20:40}}"
+      },
+      "characters": [
+        {
+          "who": "dev",
+          "pos": "left",
+          "expr": "angry",
+          "pose": "shrug",
+          "emote": "question"
+        }
+      ],
+      "bubble": {
+        "who": "dev"
+      },
+      "say": "Twenty grams of gold, and he offers me {{sym:USD}}{{worth:USD:14:20:40}}?"
+    },
+    {
+      "type": "story",
+      "setting": "market",
+      "shake": true,
+      "characters": [
+        {
+          "who": "dev",
+          "pos": "left",
+          "expr": "surprised"
+        },
+        {
+          "who": "tally",
+          "pos": "right",
+          "expr": "confident",
+          "pose": "point",
+          "emote": "exclaim"
+        }
+      ],
+      "bubble": {
+        "who": "tally"
+      },
+      "sticker": {
+        "text": "585"
+      },
+      "say": "Check the clasp. Fourteen K, or five eight five, means fifty-eight and a half percent gold.",
+      "prop": {
+        "type": "necklace",
+        "label": "clasp: 585"
+      }
+    },
+    {
+      "type": "number",
+      "label": "Gold value of 20 g of 14K today (USD)",
+      "value": "{{worth:USD:14:20:0}}",
+      "prefix": "$",
+      "decimals": 0,
+      "sub": "20 g x 0.585 x today's pure gold price",
+      "with": {
+        "who": "tally",
+        "expr": "happy",
+        "pose": "point"
+      },
+      "voice": "tally",
+      "say": "Twenty grams holds eleven point seven grams of pure gold, worth {{sym:USD}}{{worth:USD:14:20:0}} today."
+    },
+    {
+      "type": "compare",
+      "title": "What each offer pays",
+      "left": {
+        "label": "First buyer",
+        "value": "${{worth:USD:14:20:40}}",
+        "note": "60% of gold value"
+      },
+      "right": {
+        "label": "Second buyer",
+        "value": "${{worth:USD:14:20:15}}",
+        "note": "85% of gold value"
+      },
+      "verdict": "Ask what share of melt value they pay.",
+      "with": {
+        "who": "tally",
+        "expr": "confident",
+        "pose": "point"
+      },
+      "voice": "tally",
+      "say": "One buyer pays sixty percent of melt value, another eighty-five. Ask every buyer what share they pay."
+    },
+    {
+      "type": "end",
+      "line": "Know your gold's melt value before you sell",
+      "cta": "Open the gold value calculator",
+      "voice": "narrator",
+      "say": "Work out yours free at Gold Tally International."
+    }
+  ],
+  "caption": "14K gold is 58.5% pure, so a 20 g chain holds 11.7 g of gold. Buyers pay a share of that melt value, and the share varies widely, so ask every buyer what percentage of melt they pay for 14K. Story is illustrative; values update live. Gold value calculator at the link in bio.",
+  "hashtags": [
+    "#gold",
+    "#14kgold",
+    "#goldchain",
+    "#sellinggold",
+    "#goldprice"
+  ],
+  "link": "https://www.goldtallyinternational.com/tools/gold-value-calculator/?utm_source=instagram&utm_medium=social&utm_campaign=worth-14k-chain",
+  "sources": [
+    "Gold Tally International: How much is a 14K gold chain worth? (goldtallyinternational.com/guides/how-much-is-a-14k-gold-chain-worth/)",
+    "xaus.com spot price",
+    "ExchangeRate-API"
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "id": "2026-12-10-19",
+  "series": "story",
+  "series_label": "Gold stories",
+  "slot_utc": "2026-12-10T17:30Z",
+  "title": "Dev's mother said one vori. Dev only knew grams.",
+  "scenes": [
+    {
+      "type": "story",
+      "setting": "home",
+      "camera": "punch",
+      "title": "Dev's mother said one vori. Dev only knew grams.",
+      "highlight": [
+        "vori."
+      ],
+      "characters": [
+        {
+          "who": "dev",
+          "pos": "center",
+          "expr": "thinking",
+          "pose": "shrug",
+          "emote": "question"
+        }
+      ],
+      "prop": {
+        "type": "phone"
+      },
+      "voice": "narrator",
+      "say": "Dev's mother said one vori. Dev only knew grams."
+    },
+    {
+      "type": "story",
+      "setting": "shop",
+      "characters": [
+        {
+          "who": "dev",
+          "pos": "left",
+          "expr": "worried"
+        },
+        {
+          "who": "karim",
+          "pos": "right",
+          "expr": "happy",
+          "pose": "wave"
+        }
+      ],
+      "bubble": {
+        "who": "dev"
+      },
+      "say": "Mum wants a one vori chain for my sister. How much gold is a vori?"
+    },
+    {
+      "type": "story",
+      "setting": "shop",
+      "prop": {
+        "type": "scale",
+        "label": "1 vori = 11.664 g"
+      },
+      "characters": [
+        {
+          "who": "dev",
+          "pos": "left",
+          "expr": "surprised"
+        },
+        {
+          "who": "karim",
+          "pos": "right",
+          "expr": "confident",
+          "pose": "point",
+          "emote": "idea"
+        }
+      ],
+      "bubble": {
+        "who": "karim"
+      },
+      "sticker": {
+        "text": "11.664 g"
+      },
+      "say": "One vori is eleven point six six four grams. Sixteen ana make one vori."
+    },
+    {
+      "type": "rows",
+      "title": "Bangladesh gold units",
+      "rows": [
+        [
+          "1 vori",
+          "11.664 g",
+          "16 ana"
+        ],
+        [
+          "1 ana",
+          "0.729 g",
+          "6 rati"
+        ],
+        [
+          "1 rati",
+          "0.1215 g",
+          "smallest unit"
+        ],
+        [
+          "1 tola",
+          "11.6638 g",
+          "India, Pakistan, Gulf"
+        ]
+      ],
+      "note": "A tola and a vori are almost the same",
+      "with": {
+        "who": "tally",
+        "expr": "confident",
+        "pose": "point"
+      },
+      "voice": "tally",
+      "say": "One ana is zero point seven two nine grams. And a tola, used in India and Pakistan, is almost exactly a vori."
+    },
+    {
+      "type": "number",
+      "label": "1 vori of 22K gold, metal value today (BDT)",
+      "value": "{{price:BDT:22:vori}}",
+      "prefix": "৳",
+      "decimals": 0,
+      "sub": "International price, before making charges",
+      "burst": "coins",
+      "with": {
+        "who": "tally",
+        "expr": "happy",
+        "pose": "point"
+      },
+      "voice": "tally",
+      "say": "At today's international price, one vori of twenty-two karat is worth {{price:BDT:22:vori}} taka in gold."
+    },
+    {
+      "type": "end",
+      "line": "Add your gold in vori, tola or grams",
+      "cta": "Open My Gold Vault",
+      "voice": "narrator",
+      "say": "Add yours in vori at Gold Tally International."
+    }
+  ],
+  "caption": "1 vori (bhori) = 11.664 g = 16 ana. 1 ana = 0.729 g = 6 rati. A tola is 11.6638 g, almost the same. Story is illustrative; the value is today's international metal price, before making charges. Add your gold in vori, tola or grams in My Gold Vault, free at the link in bio.",
+  "hashtags": [
+    "#gold",
+    "#vori",
+    "#bhori",
+    "#bangladesh",
+    "#22kgold",
+    "#tola"
+  ],
+  "link": "https://www.goldtallyinternational.com/my-gold/?utm_source=instagram&utm_medium=social&utm_campaign=story-vori",
+  "sources": [
+    "Gold Tally International: Gold facts and figures (goldtallyinternational.com/guides/gold-facts-and-figures/)",
+    "xaus.com spot price",
+    "ExchangeRate-API"
+  ]
+}

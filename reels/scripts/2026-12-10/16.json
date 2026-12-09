@@ -1,0 +1,156 @@
+{
+  "id": "2026-12-10-16",
+  "series": "story",
+  "series_label": "Gold stories",
+  "slot_utc": "2026-12-10T14:30Z",
+  "title": "Two necklaces looked identical. One held 4.8% more gold.",
+  "scenes": [
+    {
+      "type": "story",
+      "setting": "shop",
+      "camera": "punch",
+      "title": "Two necklaces looked identical. One held 4.8% more gold.",
+      "highlight": [
+        "4.8%"
+      ],
+      "characters": [
+        {
+          "who": "aisha",
+          "pos": "left",
+          "expr": "thinking",
+          "pose": "think",
+          "emote": "question"
+        },
+        {
+          "who": "karim",
+          "pos": "right",
+          "expr": "neutral"
+        }
+      ],
+      "prop": {
+        "type": "necklace"
+      },
+      "voice": "narrator",
+      "say": "Two necklaces looked identical. One held almost five percent more gold."
+    },
+    {
+      "type": "story",
+      "setting": "shop",
+      "prop": {
+        "type": "necklace",
+        "label": "20 g each"
+      },
+      "characters": [
+        {
+          "who": "aisha",
+          "pos": "left",
+          "expr": "worried",
+          "pose": "shrug"
+        },
+        {
+          "who": "karim",
+          "pos": "right",
+          "expr": "happy"
+        }
+      ],
+      "bubble": {
+        "who": "aisha"
+      },
+      "say": "Same weight, same design. So why is this one cheaper?"
+    },
+    {
+      "type": "story",
+      "setting": "shop",
+      "prop": {
+        "type": "magnifier"
+      },
+      "characters": [
+        {
+          "who": "aisha",
+          "pos": "left",
+          "expr": "surprised"
+        },
+        {
+          "who": "karim",
+          "pos": "right",
+          "expr": "confident",
+          "pose": "point",
+          "emote": "idea"
+        }
+      ],
+      "bubble": {
+        "who": "karim"
+      },
+      "sticker": {
+        "text": "916 vs 875"
+      },
+      "say": "Look at the stamp. This one says nine one six. That one says eight seven five."
+    },
+    {
+      "type": "compare",
+      "title": "Per gram today, metal value (BDT)",
+      "left": {
+        "label": "916 = 22K",
+        "value": "৳{{price:BDT:22:g}}",
+        "note": "91.67% gold"
+      },
+      "right": {
+        "label": "875 = 21K",
+        "value": "৳{{price:BDT:21:g}}",
+        "note": "87.5% gold"
+      },
+      "verdict": "Same weight, less gold, lower price.",
+      "with": {
+        "who": "tally",
+        "expr": "confident",
+        "pose": "point"
+      },
+      "voice": "tally",
+      "say": "Nine one six is twenty-two karat, nearly ninety-two percent gold. Eight seven five is twenty-one karat, eighty-seven and a half. Same weight, less gold."
+    },
+    {
+      "type": "story",
+      "setting": "home",
+      "prop": {
+        "type": "phone",
+        "label": "20 g · 22K"
+      },
+      "characters": [
+        {
+          "who": "aisha",
+          "pos": "center",
+          "expr": "happy",
+          "pose": "hold",
+          "emote": "heart"
+        }
+      ],
+      "bubble": {
+        "who": "aisha"
+      },
+      "say": "Now I read the stamp first, then compare the price per gram."
+    },
+    {
+      "type": "end",
+      "line": "Turn any stamp into a karat and a value",
+      "cta": "Open the karat converter",
+      "voice": "narrator",
+      "say": "Check any stamp free at Gold Tally International."
+    }
+  ],
+  "caption": "916 means 22 karat, 91.67% gold. 875 means 21 karat, 87.5% gold. A gram of 22K holds about 4.8% more gold than a gram of 21K, so compare prices for the same karat. Story is illustrative; figures are today's international metal value, before making charges. Read any stamp free at the link in bio.",
+  "hashtags": [
+    "#916gold",
+    "#22kgold",
+    "#21kgold",
+    "#hallmark",
+    "#bangladesh",
+    "#bridaljewellery"
+  ],
+  "link": "https://www.goldtallyinternational.com/tools/karat-purity-converter/?utm_source=instagram&utm_medium=social&utm_campaign=story-916-875",
+  "sources": [
+    "Gold Tally International: 21K gold explained (goldtallyinternational.com/guides/21k-gold-explained/)",
+    "Gold Tally International: Gold facts and figures (goldtallyinternational.com/guides/gold-facts-and-figures/)",
+    "xaus.com spot price",
+    "ExchangeRate-API"
+  ]
+}

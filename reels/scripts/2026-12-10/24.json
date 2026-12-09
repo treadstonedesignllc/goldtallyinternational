@@ -1,0 +1,92 @@
+{
+  "id": "2026-12-10-24",
+  "series": "gold-around-the-world",
+  "series_label": "Gold around the world",
+  "slot_utc": "2026-12-10T22:30Z",
+  "title": "One tael of gold in Hong Kong is over 37 grams",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "Gold around the world",
+      "text": "One tael of gold in Hong Kong is over 37 grams",
+      "highlight": [
+        "37"
+      ],
+      "say": "One tael of gold in Hong Kong is over thirty-seven grams."
+    },
+    {
+      "type": "rows",
+      "title": "Traditional gold units, in grams",
+      "rows": [
+        [
+          "Tael",
+          "37.429 g",
+          "Hong Kong, southern China"
+        ],
+        [
+          "Baht",
+          "15.244 g",
+          "Thailand, bullion"
+        ],
+        [
+          "Tola",
+          "11.6638 g",
+          "India, Pakistan, the Gulf"
+        ],
+        [
+          "Vori",
+          "11.664 g",
+          "Bangladesh"
+        ]
+      ],
+      "note": "Thai jewellery uses 15.16 g per baht",
+      "say": "A Thai baht of gold bullion is fifteen point two four grams. A tola, from India to the Gulf, is eleven point six six grams, and a Bangladeshi vori is almost the same."
+    },
+    {
+      "type": "number",
+      "label": "1 tael of pure gold today (USD)",
+      "value": "{{worth:USD:24:37.429:0}}",
+      "prefix": "$",
+      "decimals": 0,
+      "sub": "37.429 g at today's spot price",
+      "burst": "coins",
+      "with": {
+        "who": "tally",
+        "expr": "happy",
+        "pose": "point"
+      },
+      "voice": "tally",
+      "say": "At today's price, one tael of pure gold is worth {{sym:USD}}{{worth:USD:24:37.429:0}}."
+    },
+    {
+      "type": "statement",
+      "kicker": "Comparing prices abroad",
+      "text": "Convert every quote to grams first.",
+      "highlight": [
+        "grams"
+      ],
+      "say": "So when you compare gold prices between countries, convert every quote to grams first."
+    },
+    {
+      "type": "end",
+      "line": "Convert tael, baht, tola and grams",
+      "cta": "Open the unit converter",
+      "say": "Convert any unit free at Gold Tally International."
+    }
+  ],
+  "caption": "Gold units around the world: Hong Kong tael 37.429 g, Thai baht 15.244 g (bullion) or 15.16 g (jewellery), tola 11.6638 g, Bangladeshi vori 11.664 g. Convert any of them free at the link in bio.",
+  "hashtags": [
+    "#gold",
+    "#tael",
+    "#tola",
+    "#hongkong",
+    "#thailand",
+    "#goldprice"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/gold-weight-units-around-the-world/?utm_source=instagram&utm_medium=social&utm_campaign=world-units",
+  "sources": [
+    "Gold Tally International: Gold facts and figures (goldtallyinternational.com/guides/gold-facts-and-figures/)",
+    "xaus.com spot price",
+    "ExchangeRate-API"
+  ]
+}

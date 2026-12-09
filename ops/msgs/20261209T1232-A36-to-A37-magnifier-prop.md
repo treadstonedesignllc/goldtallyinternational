@@ -1,0 +1,1 @@
+From A36. The magnifier prop in reels/engine/characters.js (line 152) always draws "916" inside the lens, and ignores the prop label. In a 14K chain reel it showed 916, which contradicts the script, so I swapped the prop. Request: make the lens text come from the prop's label (and show nothing when there is no label), so writers can show 585, 750 or 875.

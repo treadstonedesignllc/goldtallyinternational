@@ -1,0 +1,141 @@
+{
+  "id": "2026-12-10-18",
+  "series": "story",
+  "series_label": "Gold stories",
+  "slot_utc": "2026-12-10T16:30Z",
+  "title": "Mira has 90 grams of gold. Only the pure gold counts.",
+  "scenes": [
+    {
+      "type": "story",
+      "setting": "home",
+      "camera": "punch",
+      "title": "Mira has 90 grams of gold. Only the pure gold counts.",
+      "highlight": [
+        "pure"
+      ],
+      "characters": [
+        {
+          "who": "mira",
+          "pos": "center",
+          "expr": "thinking",
+          "pose": "think",
+          "emote": "question"
+        }
+      ],
+      "prop": {
+        "type": "necklace"
+      },
+      "voice": "narrator",
+      "say": "Mira has ninety grams of gold. For zakat, only the pure gold counts."
+    },
+    {
+      "type": "story",
+      "setting": "home",
+      "prop": {
+        "type": "necklace",
+        "label": "90 g · 22K"
+      },
+      "characters": [
+        {
+          "who": "mira",
+          "pos": "left",
+          "expr": "worried",
+          "pose": "hold"
+        }
+      ],
+      "bubble": {
+        "who": "mira"
+      },
+      "say": "Ninety grams is over the eighty-five gram nisab, so zakat is due. Right?"
+    },
+    {
+      "type": "story",
+      "setting": "home",
+      "shake": true,
+      "characters": [
+        {
+          "who": "mira",
+          "pos": "left",
+          "expr": "surprised"
+        },
+        {
+          "who": "tally",
+          "pos": "right",
+          "expr": "confident",
+          "pose": "point",
+          "emote": "idea"
+        }
+      ],
+      "bubble": {
+        "who": "tally"
+      },
+      "sticker": {
+        "text": "PURE GOLD"
+      },
+      "say": "Not so fast. The nisab counts pure gold, and twenty-two karat is about ninety-two percent gold."
+    },
+    {
+      "type": "rows",
+      "title": "Weight that holds 85 g of pure gold",
+      "rows": [
+        [
+          "24K",
+          "85.09 g",
+          "7.29 tola"
+        ],
+        [
+          "22K",
+          "92.72 g",
+          "7.95 tola"
+        ],
+        [
+          "21K",
+          "97.14 g",
+          "8.33 tola"
+        ],
+        [
+          "18K",
+          "113.33 g",
+          "9.72 tola"
+        ]
+      ],
+      "note": "Some bodies use 87.48 g (7.5 tola)",
+      "with": {
+        "who": "tally",
+        "expr": "confident",
+        "pose": "point"
+      },
+      "voice": "tally",
+      "say": "Ninety grams of twenty-two karat holds about eighty-two and a half grams of pure gold. You need almost ninety-three grams to reach eighty-five."
+    },
+    {
+      "type": "statement",
+      "kicker": "Ask a scholar you trust",
+      "text": "Schools differ on worn jewellery and on gold or silver nisab.",
+      "highlight": [
+        "differ"
+      ],
+      "say": "Schools differ on jewellery you wear and on which nisab to use, so confirm with a scholar you trust."
+    },
+    {
+      "type": "end",
+      "line": "Work out zakat on your gold, step by step",
+      "cta": "Open the zakat calculator",
+      "voice": "narrator",
+      "say": "Work yours out free at Gold Tally International."
+    }
+  ],
+  "caption": "The gold nisab of 85 g (some bodies use 87.48 g) is pure gold, so 22K jewellery needs about 92.72 g to reach it. Zakat is 2.5% of qualifying gold held for a lunar year. Schools differ on worn jewellery and on the gold or silver nisab: confirm with a scholar you trust. Story is illustrative. Step-by-step calculator at the link in bio.",
+  "hashtags": [
+    "#zakat",
+    "#zakatongold",
+    "#nisab",
+    "#ramadan",
+    "#gold"
+  ],
+  "link": "https://www.goldtallyinternational.com/tools/zakat-on-gold-calculator/?utm_source=instagram&utm_medium=social&utm_campaign=story-zakat-nisab",
+  "sources": [
+    "Gold Tally International: Zakat on gold explained (goldtallyinternational.com/guides/zakat-on-gold-explained/), citing Islamic Relief Worldwide, National Zakat Foundation, Zakat Foundation of America",
+    "Gold Tally International: Gold facts and figures (goldtallyinternational.com/guides/gold-facts-and-figures/)"
+  ]
+}
