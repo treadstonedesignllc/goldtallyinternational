@@ -55,11 +55,14 @@ Before writing, check that no existing guide or article (build/content_guides.py
 - [ ] how-to-understand-gold-buy-and-sell-prices | "gold bid ask spread" | spread, dealer pricing | tools: Gold price
 - [x] how-to-convert-gold-weight-units | "gold weight conversion" | gram, oz, tola, vori, tael, baht | tools: Unit Converter
   Skipped (A31 2026-12-08, cannibalisation): merged into the units pillar gold-weight-units-around-the-world in CONTENT_PLAN.md.
-- [ ] how-to-calculate-gold-price-per-tola | "gold price per tola calculation" | method and table | tools: Unit Converter, PKR page
+- [x] how-to-calculate-gold-price-per-tola | "gold price per tola calculation" | method and table | tools: Unit Converter, PKR page
+  Skipped (A31 2026-12-09, cannibalisation): covered by how-to-calculate-gold-value-at-home, tola-to-grams and the tola rate method on /gold-price/pkr/.
 - [x] how-to-calculate-gold-price-per-vori | "vori gold price calculation" | method, BAJUS context | tools: My Gold Vault, BDT page
   Skipped (A31 2026-12-08, cannibalisation): same query as gold-price-per-vori-calculation in CONTENT_PLAN.md, which keeps it.
-- [ ] how-to-calculate-jewellery-bill | "jewellery bill calculation" | full worked bills in 4 currencies | tools: Jewellery Price
+- [x] how-to-calculate-jewellery-bill | "jewellery bill calculation" | full worked bills in 4 currencies | tools: Jewellery Price
+  Skipped (A31 2026-12-09, cannibalisation): same query as the jewellery pillar how-jewellery-prices-are-calculated, which already has worked bills.
 - [ ] how-to-buy-gold-during-travel | "buying gold abroad" | receipts, VAT refunds, customs declarations | tools: Dubai vs Home
+  Scope (A31 2026-12-09): a short checklist for buying abroad (receipts, marks, rate on the day) that links dubai-gold-vat-refund, how-to-declare-gold-at-customs and the bringing-gold-to pages; no full VAT or customs rules here.
 - [ ] how-to-declare-gold-at-customs | "declare gold at airport" | general process, where to find official rules | tools: Dubai vs Home
 - [ ] how-to-store-gold-in-a-bank-locker | "bank locker gold" | rules, insurance gaps, records | tools: My Gold Vault
 - [ ] how-to-keep-records-of-your-gold | "gold purchase records" | invoices, photos, valuations | tools: My Gold Vault

@@ -57,20 +57,25 @@ Each city page must be genuinely local: the body that sets or publishes local ra
 - [ ] white-gold-vs-yellow-gold | "white gold vs yellow gold" | alloys, rhodium plating, value by karat | tools: Karat and Purity
 - [ ] rose-gold-explained | "what is rose gold" | copper alloy, karats, value | tools: Karat and Purity
 - [ ] carat-vs-karat | "carat vs karat" | purity vs gemstone weight | tools: Karat and Purity
-- [ ] how-to-calculate-gold-price-per-gram | "gold price per gram calculation" | spot, FX, purity, worked examples in 3 currencies | tools: Live Gold Price
+- [x] how-to-calculate-gold-price-per-gram | "gold price per gram calculation" | spot, FX, purity, worked examples in 3 currencies | tools: Live Gold Price
+  Skipped (A31 2026-12-09, cannibalisation): how-to-calculate-gold-value-at-home (3,900 words) already shows ounce to gram, currency and purity steps with worked examples.
 - [ ] pennyweight-explained | "pennyweight to grams" | 1.555 g, US buyers, conversion table | tools: Unit Converter
 - [ ] sovereign-coin-and-pawn | "sovereign gold weight" | UK sovereign 7.98 g, Sri Lanka pawn 8 g | tools: Unit Converter
+  Scope (A31 2026-12-09): weights and purity only (units page); buying, premiums and tax belong to how-to-buy-gold-sovereigns. Link each other.
 - [ ] selling-gold-in-dubai | "sell gold in Dubai" | buyers, deductions, ID, receipts | tools: Gold Value Calculator
 - [ ] gold-buyback-and-exchange-policies | "gold buyback policy" | deductions, exchange vs cash, questions to ask | tools: Jewellery Price
 - [ ] pawning-gold-explained | "gold loan" | loan to value on gold content, risks, comparing offers (information only) | tools: Gold Value Calculator
-- [ ] how-gold-is-priced-in-india | "gold rate India calculation" | per 10 g, customs duty, GST, city differences | tools: Dubai vs Home, INR page
+- [x] how-gold-is-priced-in-india | "gold rate India calculation" | per 10 g, customs duty, GST, city differences | tools: Dubai vs Home, INR page
+  Skipped (A31 2026-12-09, cannibalisation): /gold-price/inr/ owns how the India rate is built (customs duty, GST, per 10 g); fold missing facts into its country section (A32 task).
 - [ ] chuk-kam-gold | "chuk kam gold" | 999 jewellery in Hong Kong and China, tael | tools: Unit Converter
 - [ ] thai-gold-baht-weight | "Thai gold baht weight" | 96.5%, 15.244 g, Gold Traders Association | tools: Unit Converter
-- [ ] gram-gold-turkey | "gram altın" | gram bars, çeyrek, 22 ayar | tools: TRY page
+- [x] gram-gold-turkey | "gram altın" | gram bars, çeyrek, 22 ayar | tools: TRY page
+  Skipped (A31 2026-12-09, cannibalisation): /gold-price/try/ owns "gram altın" (A32 market map); gram bar and çeyrek facts go into its country section (A32 task).
 - [ ] egyptian-gold-pound | "Egyptian gold pound" | 8 g of 21K, value | tools: EGP page
 - [ ] zakat-on-silver | "zakat on silver" | 595 g nisab, 2.5%, worked example | tools: Zakat on Gold
 - [ ] how-to-clean-gold-jewellery | "clean gold jewellery" | safe methods, what to avoid with stones | tools: none required, link hallmark guide
 - [ ] gold-purity-tests-explained | "gold purity test" | XRF, acid, electronic testers, fire assay | tools: Karat and Purity
+  Scope (A31 2026-12-09): how each method measures karat and how accurate it is; the real or fake home tests stay on the pillar how-to-tell-if-gold-is-real. Link up to it.
   Retargeted (A31 2026-12-08): one page for all test methods including XRF; the how-to XRF guide was merged into it.
 - [x] digital-gold-explained | "digital gold" | how it works, storage, fees, questions to ask (no advice) | tools: Gold Savings Planner
   Skipped: covered by how-to-buy-gold-online-safely and gold-etfs-explained.
@@ -79,13 +84,17 @@ Each city page must be genuinely local: the body that sets or publishes local ra
 - [x] buying-gold-for-a-wedding | "bridal gold budget" | sets by karat, making charges, planning with the savings tool (no advice) | tools: Gold Savings Planner, Jewellery Price
   Skipped (A31 2026-12-08, cannibalisation): same query as how-to-buy-gold-for-a-wedding in GUIDES_PLAN.md, which keeps it.
 - [ ] vori-to-gram | "1 vori gold in gram" | 11.664 g, ana, rati, point, conversion table, how Bangladeshi shops weigh | tools: Unit Converter, My Gold Vault, BDT page
-- [ ] bajus-gold-price-explained | "BAJUS gold price" | who sets it, how often, karat grades, traditional gold, deductions on exchange and sale | tools: My Gold Vault, BDT page
-- [ ] gold-price-per-vori-calculation | "22 carat gold price per vori" | per gram to per vori, making charge, VAT in Bangladesh with source | tools: Jewellery Price, My Gold Vault
+  Scope (A31 2026-12-09): also carries the tola and vori comparison table (tola-vs-vori skipped).
+- [x] bajus-gold-price-explained | "BAJUS gold price" | who sets it, how often, karat grades, traditional gold, deductions on exchange and sale | tools: My Gold Vault, BDT page
+  Skipped (A31 2026-12-09, cannibalisation): the Dhaka page already targets BAJUS rates and /gold-price/bdt/ will own the national BAJUS rate (A32 task); how BAJUS sets prices goes into A27's BAJUS rate history page.
+- [x] gold-price-per-vori-calculation | "22 carat gold price per vori" | per gram to per vori, making charge, VAT in Bangladesh with source | tools: Jewellery Price, My Gold Vault
+  Skipped (A31 2026-12-09, cannibalisation): "22 carat gold price per vori" is a today's-rate query owned by /gold-price/bdt/ and the Dhaka page; the per gram to per vori method goes on /gold-price/bdt/ (A32 task).
 - [ ] selling-gold-in-bangladesh | "sell gold in Bangladesh" | exchange vs cash deductions, receipts, hallmark, what shops check | tools: My Gold Vault
 - [ ] traditional-gold-bangladesh | "sanaton gold" | what traditional gold is, purity, why it is priced lower | tools: Karat and Purity, My Gold Vault
 - [x] gold-price-in-pakistan-explained | "gold rate in Pakistan per tola" | sarafa associations, per tola and 10 g, 24K and 22K | tools: PKR page, Unit Converter
   Skipped (A31 2026-12-08, cannibalisation): the currency price page /gold-price/pkr/ owns this query; country detail goes into that page (task to A32).
-- [ ] tola-vs-vori | "tola and vori difference" | both units, where each is used, table | tools: Unit Converter
+- [x] tola-vs-vori | "tola and vori difference" | both units, where each is used, table | tools: Unit Converter
+  Skipped (A31 2026-12-09, cannibalisation): vori-to-gram must include a short tola and vori comparison table; tola-to-grams owns the tola query.
 - [ ] masha-and-ratti | "masha to gram" | 0.972 g and 0.1215 g, table, where used | tools: Unit Converter
 - [x] gold-price-saudi-arabia-explained | "gold price in Saudi Arabia 21k" | per gram in SAR, 21K and 18K, VAT on gold in KSA with source | tools: SAR page, 21K page
   Skipped (A31 2026-12-08, cannibalisation): the currency price page /gold-price/sar/ owns this query; country detail goes into that page (task to A32).
@@ -141,5 +150,6 @@ Each city page must be genuinely local: the body that sets or publishes local ra
 - [ ] dental-gold-value | "dental gold value" | typical alloys, testing, buyers | tools: Gold Value Calculator
 - [ ] gold-vs-gold-plated-marks | "GP stamp on jewelry" | GP, GEP, HGE, RGP, 1/20 GF | tools: Karat and Purity
 - [ ] magnet-test-for-gold | "does gold stick to a magnet" | what the test shows and does not | tools: Karat and Purity
+  Scope (A31 2026-12-09): one test in depth (which metals react, what it cannot show); link up to how-to-tell-if-gold-is-real, do not repeat its other tests.
 - [ ] gold-price-history-explained | "gold price history" | long-run chart reading, major events, no predictions | tools: Live Gold Price
 - [ ] why-gold-prices-differ-by-country | "why is gold cheaper in some countries" | duty, tax, FX, making, premiums | tools: Dubai vs Home

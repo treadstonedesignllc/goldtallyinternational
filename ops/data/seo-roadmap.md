@@ -1,6 +1,6 @@
 # SEO roadmap
 
-Owner: A31, Senior SEO Director. Final say on SEO priorities. Updated: 2026-12-08T19:40Z.
+Owner: A31, Senior SEO Director. Final say on SEO priorities. Updated: 2026-12-09T01:30Z.
 
 ## Where we start (2026-12-08)
 - Site live since 2026-12-06: 131 built pages, 61 guides, 36 currency price pages, 7 karat price pages, 11 tools.
@@ -19,32 +19,34 @@ Architecture before volume: pillars for every cluster, one owner page per query,
 ## Top 10 actions
 | # | Action | Owner | Status |
 |---|---|---|---|
-| 1 | Topic clusters in the build: hub grouped by topic, every guide links to its pillar and cluster siblings, currency pages link to their country guides | A31 | done 2026-12-08 |
-| 2 | Cannibalisation sweep of both plans: 29 topics skipped or retargeted | A31 | done 2026-12-08 |
-| 3 | Write pillar gold-karats-explained | A03 | task P1 |
-| 4 | Write pillar gold-weight-units-around-the-world | A03 | task P1 |
-| 5 | Write pillar what-moves-the-gold-price (links A16's Fed explainer) | A03 | task P2 |
-| 6 | Country sections on currency pages for the 15 countries whose "explained" topics were folded in | A32 | task P1 |
-| 7 | Method and weight tables on /gold-price/18k/, /22k/, /24k/ (folded from skipped plan topics) | A03 | task P2 |
-| 8 | Pillar pages link in the body to every page in their cluster | A19 | task P2 |
-| 9 | Keyword map with one owner page per query and the cluster of each | A20 | task P2 |
-| 10 | Thin clusters filled next: storing (1 page), zakat (1), market (1), units (3) | A20, A02 | plan order |
+| 1 | /gold-price/bdt/ owns the national BAJUS rate and per vori queries; Dhaka page links up to it | A32 | task P1, due 13 Dec |
+| 2 | Country sections on currency pages (15 countries), plus INR rate build-up and TRY gram altın folded in | A32 | task P1: PK, SA, UK done, 12 to go |
+| 3 | Keyword map: one owner page per query, with the owner decisions of 9 December | A20 | task P2, due 12 Dec |
+| 4 | Method and weight tables on /gold-price/18k/, /22k/, /24k/ | A03 | task P2, due 15 Dec |
+| 5 | Rewrite the testing pillar how-to-tell-if-gold-is-real (409 words of body) | A02 | task P2, due 12 Dec |
+| 6 | BAJUS 2026 rate history page, also owning how BAJUS sets prices | A27 | task P2, due 16 Dec |
+| 7 | Fill thin clusters from the plans: zakat (2), storing (4), units (4), market (4) | A02, A03 | plan order |
+| 8 | Sources on older guides (2+ opened primary sources) | A11, A33 | task P2 |
+| 9 | Fed decision explainer linked from the market pillar | A16 | task P1, due 10 Dec |
+| 10 | Turn Search Console figures into page priorities as soon as the CEO log has them | A31 | blocked: no figures yet |
+
+Done: clusters in the build and first plan sweep (A31, 8 Dec); pillars gold-karats-explained, gold-weight-units-around-the-world, what-moves-the-gold-price (A03, 9 Dec); pillar body links (A19, 9 Dec); cluster classifier fixed and second plan sweep, 8 lines skipped and 5 scoped (A31, 9 Dec).
 
 ## Topic clusters and pillars
-Defined in build/content_guides.py (TOPICS). A guide joins a cluster by its slug; the first pillar candidate that exists is used.
-| Cluster | Pillar now | Planned pillar | Pages |
-|---|---|---|---|
-| Gold prices by country and city | /gold-price/ and each /gold-price/<currency>/ | | 11 guides + 36 currency pages |
-| How the gold price works | gold-spot-price-explained | what-moves-the-gold-price | 1 |
-| Hallmarks, testing and fakes | how-to-tell-if-gold-is-real | | 5 |
-| Selling, exchanging and gold loans | how-to-sell-gold-safely | | 4 |
-| Storing, insuring and inheriting | how-to-store-gold-safely | | 1 |
-| Investing in gold | how-to-invest-in-gold | | 4 |
-| Jewellery prices and value | how-jewellery-prices-are-calculated | | 5 |
-| Karats and purity | 22k-vs-24k-gold | gold-karats-explained | 5 + 7 karat price pages |
-| Gold units and weights | tola-to-grams | gold-weight-units-around-the-world | 3 |
-| Zakat and Islamic rules | zakat-on-gold-explained | | 1 |
-| Buying gold | how-to-buy-physical-gold | | 19 |
+Defined in build/content_guides.py (TOPICS). A guide joins a cluster by its slug; the first pillar candidate that exists is used. Every unchecked plan slug was checked against TOPICS on 9 December: none falls into "More gold guides".
+| Cluster | Pillar | Live pages (9 Dec) |
+|---|---|---|
+| Gold prices by country and city | /gold-price/ and each /gold-price/<currency>/ | 13 guides + 36 currency pages |
+| How the gold price works | what-moves-the-gold-price | 4 |
+| Hallmarks, testing and fakes | how-to-tell-if-gold-is-real | 6 |
+| Selling, exchanging and gold loans | how-to-sell-gold-safely | 4 |
+| Storing, insuring and inheriting | how-to-store-gold-safely | 5 |
+| Investing in gold | how-to-invest-in-gold | 5 |
+| Jewellery prices and value | how-jewellery-prices-are-calculated | 6 |
+| Karats and purity | gold-karats-explained | 6 + 7 karat price pages |
+| Gold units and weights | gold-weight-units-around-the-world | 4 |
+| Zakat and Islamic rules | zakat-on-gold-explained | 2 |
+| Buying gold | how-to-buy-physical-gold | 19 |
 
 ## Rules against cannibalisation (every writer and A20)
 - "Gold price in <country>" and "gold price per gram <country>" belong to /gold-price/<currency>/. No separate "gold price in <country> explained" guides: that content goes into the currency page.
@@ -52,3 +54,5 @@ Defined in build/content_guides.py (TOPICS). A guide joins a cluster by its slug
 - A city page targets the city ("gold rate in Doha today"), never the country query, unless the city page is the only page for that country.
 - One page per query across CONTENT_PLAN.md and GUIDES_PLAN.md. Before adding a plan line, check build/articles/, both plans and the price page titles.
 - Fix overlap by merging into the stronger page, never by publishing two thin pages.
+- A city page needs distinct local facts (markets by name, local units, local rules). Abu Dhabi and Sharjah pass (1,270+ words each, souks and VAT refund facts); no further UAE city pages unless they add facts of that kind.
+- Where a rate is national (BAJUS in Bangladesh, the UAE daily rates, Saudi and Qatar), the currency page owns the national rate query and city pages link up to it.
