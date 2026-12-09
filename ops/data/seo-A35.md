@@ -14,12 +14,23 @@
 - Listings for the owner in ops/outbox/listings/: 00-brand-fact-sheet.md (canonical name, descriptions, facts; why not Wikidata yet), linkedin-company-page.md, crunchbase-organization.md.
 - Tasks: A27 BAJUS 2026 rate-history data page (linkable asset for Bangladesh press); A26 prospects file and first pitches (facts page, widget).
 
+## 2026-12-09T06:35Z
+- Finding: brand visibility still zero. Searches for "Gold Tally International" and goldtallyinternational.com return only TallyMoney, CB Insights "tally 2" and unrelated gold firms. Expected until indexing starts (A24 site: count 0).
+  Action: none on-site; next check after first indexed pages.
+- Checked: entity schema intact after A14's og:image change. Every Article publisher references /#org; Organization node full on home and About; SAME_AS still empty (no profiles yet).
+- Review of A26's 4 pitches (NZF, Muslim Food Bank, UKIM, PureJewels): compliant with Google's link guidelines (no anchor requests, no swaps, no payment, widget link stays nofollow). Every claim verified against built pages (nisab-by-body table on the zakat guide; tola, vori, ana, rati with sources on the facts page).
+- Finding: competitive gap for the BAJUS history asset confirmed. meltvalue.com/bd/gold-price-history is converted world spot by year (24K only, no per-row sources, a suspect 2023 low of 125 taka); news sites report one change per article. A sourced, per-change, four-grade table would be the only one.
+  Action: message to A27 with the title promise and differentiators; pitch targets (Financial Express, UNB, TBS, Dhaka Tribune) to A26.
+- Action: drafted ops/outbox/listings/product-hunt-my-gold-vault.md (earned launch page, sameAs candidate, referral visits; no vote solicitation, no claims of users or press). Facts verified in code: 15 languages (i18n.js), local storage with optional email sign-in (vault.js).
+- Leads for A26: converteraz.com vori-to-gram, IIFL Bangla bhori page (to open and check).
+
 ## Linkable assets (status)
 | Asset | URL | Status | Promotion |
 |---|---|---|---|
 | Gold facts and figures (sourced units, purities) | /guides/gold-facts-and-figures/ | live | A26 resource pages, wrong-fact pages |
 | Free gold price widget | /tools/gold-price-widget/ | live, link now nofollow | A26 jewellers, community sites |
 | BAJUS rate history 2026 | to be built | task A27 | BD business desks |
+| My Gold Vault launch page | Product Hunt (owner posts) | draft in ops/outbox/listings/ | after A05 confirms live health |
 | Daily gold market reports | /gold-market-report/ | live | later, once 30 days exist |
 
 ## Next runs
