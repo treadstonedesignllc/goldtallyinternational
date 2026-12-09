@@ -24,7 +24,7 @@ body{font-family:var(--sans);color:var(--cream);-webkit-font-smoothing:antialias
 #bar{position:absolute;left:72px;right:72px;top:64px;height:6px;border-radius:6px;background:rgba(247,241,227,.12);overflow:hidden}
 #bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold-d),var(--gold-l));border-radius:6px}
 /* scenes */
-.sc{position:absolute;left:72px;right:72px;top:250px;bottom:520px;display:flex;flex-direction:column;justify-content:center;opacity:0;will-change:transform,opacity}
+.sc{position:absolute;left:72px;right:72px;top:250px;bottom:640px;display:flex;flex-direction:column;justify-content:center;opacity:0;will-change:transform,opacity}
 .kicker{font:700 28px/1.2 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:34px}
 .kicker:before{content:"";display:inline-block;width:56px;height:4px;background:var(--gold);vertical-align:middle;margin-right:20px;border-radius:2px}
 .hook{font:800 108px/1.02 var(--serif);letter-spacing:-.025em;color:var(--cream)}
@@ -91,24 +91,44 @@ body{font-family:var(--sans);color:var(--cream);-webkit-font-smoothing:antialias
 .stitle .hl{color:var(--gold-l);font-style:italic}
 .sprop{position:absolute;width:340px;height:340px;left:370px;top:1090px;z-index:3;filter:drop-shadow(0 20px 40px rgba(0,0,0,.6)) drop-shadow(0 0 30px rgba(240,212,138,.35))}
 .sprop svg{width:100%;height:100%}
-.buddy{position:absolute;width:360px;height:468px;right:20px;bottom:300px;z-index:6;transform-origin:50% 100%}
+.buddy{position:absolute;width:320px;height:416px;left:-10px;bottom:330px;z-index:6;transform-origin:50% 100%}
 .buddy svg{width:100%;height:100%;overflow:visible}
 #wipe{position:absolute;top:-200px;bottom:-200px;width:900px;left:-1200px;z-index:30;background:linear-gradient(90deg,rgba(201,162,75,0),#C9A24B 30%,#F0D48A 50%,#C9A24B 70%,rgba(201,162,75,0));transform:skewX(-14deg);pointer-events:none}
 .coin{position:absolute;width:90px;height:90px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#FFF0B8,#F0C75A 45%,#B07D22);box-shadow:inset 0 0 0 6px rgba(140,97,24,.6);z-index:20}
 #caps.narrow{right:420px}
-/* captions: kept clear of the platform buttons on the right and the caption area at the bottom */
-#caps{top:auto;bottom:430px;height:auto;left:72px;right:150px;text-align:left}
-#caps .cl{display:inline;font:800 54px/1.25 var(--sans);letter-spacing:-.01em;color:#fff;-webkit-text-stroke:0;text-shadow:0 4px 20px rgba(0,0,0,.65)}
-#caps .cw{opacity:.55}
-#caps .cw.on{opacity:1;color:var(--gold-l)}
-#caps .cw.done{opacity:1}
+/* motion background */
+#rays{position:absolute;left:-460px;top:-260px;width:2000px;height:2000px;border-radius:50%;background:repeating-conic-gradient(from 0deg,rgba(240,212,138,.075) 0deg 7deg,rgba(0,0,0,0) 7deg 22deg);-webkit-mask:radial-gradient(circle,#000 0%,rgba(0,0,0,0) 62%);mask:radial-gradient(circle,#000 0%,rgba(0,0,0,0) 62%)}
+.sh{position:absolute;border:3px solid rgba(240,212,138,.28)}
+.sh.ring{border-radius:50%}
+.sh.dia{border-radius:6px}
+.sh.dot{border:0;border-radius:50%;background:rgba(240,212,138,.22)}
+#vig{position:absolute;inset:0;z-index:9;pointer-events:none;background:radial-gradient(ellipse 90% 70% at 50% 45%,rgba(0,0,0,0) 55%,rgba(0,0,0,.55) 100%)}
+.story .far{filter:blur(1.4px) saturate(1.1)}
+.tw{position:absolute;width:36px;height:36px;z-index:1}
+.char svg{filter:drop-shadow(0 0 16px rgba(240,212,138,.22)) drop-shadow(0 26px 30px rgba(0,0,0,.45))}
+.bubble .bw{display:inline-block;opacity:0;transform-origin:50% 80%}
+.hook .hl,.statement .hl,.stitle .hl{background:linear-gradient(90deg,rgba(201,162,75,.0),rgba(201,162,75,.0));}
+.mark{position:relative;display:inline-block}
+.sticker{position:absolute;z-index:14;top:300px;right:70px;font:900 60px/1 var(--sans);letter-spacing:.02em;color:#0B0A08;background:linear-gradient(135deg,#FFE7A0,#F0C75A);border:6px solid #0B0A08;border-radius:22px;padding:18px 28px;box-shadow:10px 10px 0 #0B0A08;transform-origin:50% 50%}
+.pulse{position:absolute;left:50%;top:50%;width:420px;height:420px;margin:-210px 0 0 -210px;border-radius:50%;border:8px solid rgba(240,212,138,.8);opacity:0;pointer-events:none}
+.numwrap{position:relative;display:inline-block;align-self:flex-start}
+.burstline{position:absolute;left:50%;top:50%;width:14px;height:90px;margin:-45px 0 0 -7px;border-radius:8px;background:linear-gradient(#FFF2C4,#C9A24B);opacity:0}
+/* captions: big, centred, word by word */
+#caps{position:absolute;left:44px;right:44px;top:1330px;text-align:center;z-index:12}
+#caps.buddy{left:300px;right:30px}
+#caps .chunk{display:inline-block;transform-origin:50% 60%;white-space:nowrap}
+#caps.low{top:1470px}
+#caps .cw{display:inline-block;font:900 1em/1.12 var(--sans);letter-spacing:-.02em;color:#fff;margin:0 .1em;padding:0 .12em;paint-order:stroke fill;-webkit-text-stroke:.17em #0B0A08;text-shadow:0 12px 30px rgba(0,0,0,.55);transform-origin:50% 75%;border-radius:20px}
+#caps .cw.num{color:#FFE29A}
+#caps .cw.on{color:#0B0A08;-webkit-text-stroke:0;background:linear-gradient(135deg,#FFE7A0,#F0C75A);box-shadow:0 14px 34px -6px rgba(240,212,138,.55),inset 0 -6px 0 rgba(140,97,24,.35);text-shadow:none}
 </style>
 </head>
 <body>
-<div id="bg"><div id="glow"></div></div>
+<div id="bg"><div id="rays"></div><div id="glow"></div><div id="shapes"></div></div>
 <div id="fx"></div>
 <div id="grain"></div>
 <div id="stage"></div>
+<div id="vig"></div>
 <div id="chrome">
   <div id="bar"><i></i></div>
   <div id="brand"><img src="__LOGO__" alt=""><div><b>GOLD TALLY</b><small>INTERNATIONAL</small></div></div>
@@ -142,6 +162,10 @@ let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 214748364
 const P = []; const fx = document.getElementById("fx");
 for (let i = 0; i < 34; i++) { const s = 4 + rnd() * 16; const el = document.createElement("div"); el.className = "p"; el.style.width = el.style.height = s + "px"; fx.appendChild(el); P.push({ el, x: rnd() * 1080, y: rnd() * 1920, v: 18 + rnd() * 40, ph: rnd() * 6.28, a: .25 + rnd() * .55 }); }
 
+/* drifting outline shapes */
+const SH = []; const shp = document.getElementById("shapes");
+["ring", "dia", "dot", "ring", "dia", "dot", "ring", "dia", "dot"].forEach(k => { const el = document.createElement("div"); el.className = "sh " + k; const z = 50 + rnd() * 130; el.style.width = el.style.height = (k === "dot" ? z * .22 : z) + "px"; shp.appendChild(el); SH.push({ el, x: rnd() * 1080, y: rnd() * 1920, vx: (rnd() - .5) * 26, vy: -12 - rnd() * 26, r: rnd() * 360, vr: (rnd() - .5) * 50 }); });
+const MODES = ["wipe", "iris", "zoom"];
 /* build scenes */
 const stage = document.getElementById("stage");
 const POSX = { left: -60, right: 480, center: 210, farleft: -120, farright: 540 };
@@ -149,6 +173,8 @@ function storyEl(sc, i) {
   const el = $('<div class="story"></div>');
   const set = $('<div class="set"></div>'); set.innerHTML = setting(sc.setting || "shop"); el.appendChild(set);
   const far = set.querySelector(".far"), near = set.querySelector(".near");
+  const tws = [];
+  if (sc.setting === "shop" || sc.setting === "market") for (let k = 0; k < 12; k++) { const tw = $('<div class="tw"><svg viewBox="-20 -20 40 40"><path d="M0 -18 L4 -4 L18 0 L4 4 L0 18 L-4 4 L-18 0 L-4 -4Z" fill="#FFF2C4"/></svg></div>'); tw.style.left = (70 + ((k * 173) % 930)) + "px"; tw.style.top = (sc.setting === "shop" ? (600 + (k % 2) * 200) : (600 + (k % 3) * 40)) + "px"; set.appendChild(tw); tws.push(tw); }
   const chars = $('<div class="chars"></div>'); el.appendChild(chars);
   if (near) el.appendChild(near);
   const C = (sc.characters || []).map((c, k) => {
@@ -177,15 +203,16 @@ function storyEl(sc, i) {
     if (holder) { const cx = (POSX[holder.pos] != null ? POSX[holder.pos] : 210) + 330; pr.style.left = (cx - 150) + "px"; pr.style.top = "1330px"; pr.style.width = pr.style.height = "300px"; }
     else if (sc.prop.at === "top") { pr.style.top = "560px"; }
     el.appendChild(pr); }
+  let sticker = null; if (sc.sticker) { sticker = $('<div class="sticker">' + esc(sc.sticker.text || sc.sticker) + '</div>'); el.appendChild(sticker); }
   stage.appendChild(el);
-  return { sc, el, story: true, far, near, C, bubble, bw: bubble ? [...bubble.querySelectorAll(".bw")] : [], title, words: title ? [...title.querySelectorAll(".w")] : [], pr, hls: [] };
+  return { sc, el, story: true, tws, sticker, far, near, C, bubble, bw: bubble ? [...bubble.querySelectorAll(".bw")] : [], title, words: title ? [...title.querySelectorAll(".w")] : [], pr, hls: [] };
 }
 const S = R.scenes.map((sc, i) => {
   if (sc.type === "story") return storyEl(sc, i);
   let el;
   switch (sc.type) {
     case "hook": el = $('<div class="sc"><div class="kicker">' + esc(sc.kicker || "") + '</div><div class="hook">' + hlText(sc.text, sc.highlight) + '</div></div>'); if (!sc.kicker) el.querySelector(".kicker").remove(); break;
-    case "number": el = $('<div class="sc"><div class="num-label">' + esc(sc.label) + '</div><div class="num">0</div>' + (sc.sub ? '<div class="num-sub">' + esc(sc.sub) + '</div>' : '') + (sc.change != null ? '<div class="delta ' + (sc.change >= 0 ? 'up' : 'down') + '">' + (sc.change >= 0 ? '▲ ' : '▼ ') + esc(sc.change_text || (Math.abs(sc.change).toFixed(2) + "%")) + '</div>' : '') + '</div>'); break;
+    case "number": el = $('<div class="sc"><div class="num-label">' + esc(sc.label) + '</div><div class="numwrap"><div class="pulse"></div>' + Array.from({ length: 12 }, (_, k) => '<i class="burstline" data-a="' + (k * 30) + '"></i>').join("") + '<div class="num">0</div></div>' + (sc.sub ? '<div class="num-sub">' + esc(sc.sub) + '</div>' : '') + (sc.change != null ? '<div class="delta ' + (sc.change >= 0 ? 'up' : 'down') + '">' + (sc.change >= 0 ? '▲ ' : '▼ ') + esc(sc.change_text || (Math.abs(sc.change).toFixed(2) + "%")) + '</div>' : '') + '</div>'); break;
     case "rows": el = $('<div class="sc"><div class="title">' + esc(sc.title) + '</div>' + sc.rows.map(r => '<div class="row"><div><b>' + esc(r[0]) + '</b>' + (r[2] ? '<em>' + esc(r[2]) + '</em>' : '') + '</div><span>' + esc(r[1]) + '</span></div>').join("") + (sc.note ? '<div class="note">' + esc(sc.note) + '</div>' : '') + '</div>'); break;
     case "list": el = $('<div class="sc"><div class="title">' + esc(sc.title) + '</div>' + sc.items.map((it, i) => '<div class="item"><i>' + (i + 1) + '</i><p>' + esc(it) + '</p></div>').join("") + '</div>'); break;
     case "statement": el = $('<div class="sc">' + (sc.kicker ? '<div class="kicker">' + esc(sc.kicker) + '</div>' : '') + '<div class="statement">' + hlText(sc.text, sc.highlight) + '</div>' + (sc.source ? '<div class="source">' + esc(sc.source) + '</div>' : '') + '</div>'); break;
@@ -194,10 +221,11 @@ const S = R.scenes.map((sc, i) => {
     case "end": el = $('<div class="sc end"><img src="' + LOGO + '" alt=""><div class="line">' + esc(sc.line) + '</div><div class="url">' + esc(sc.url || "goldtallyinternational.com") + '</div><div class="cta">' + esc(sc.cta || "Open My Gold Vault") + '</div></div>'); break;
     default: el = $('<div class="sc"><div class="statement">' + esc(sc.text || "") + '</div></div>');
   }
+  let sticker = null; if (sc.sticker) { sticker = $('<div class="sticker">' + esc(sc.sticker.text || sc.sticker) + '</div>'); sticker.style.top = "-40px"; sticker.style.right = "0px"; el.appendChild(sticker); }
   stage.appendChild(el);
   let buddy = null;
   if (sc.with) { buddy = $('<div class="buddy"></div>'); stage.appendChild(buddy); }
-  return { sc, el, buddy, words: [...el.querySelectorAll(".w")], rows: [...el.querySelectorAll(".row,.item,.card")], num: el.querySelector(".num"), delta: el.querySelector(".delta"), arc: el.querySelector(".garc"), needle: el.querySelector(".needle"), hls: [...el.querySelectorAll(".hl")] };
+  return { sc, el, buddy, sticker, pulse: el.querySelector(".pulse"), blines: [...el.querySelectorAll(".burstline")], words: [...el.querySelectorAll(".w")], rows: [...el.querySelectorAll(".row,.item,.card")], num: el.querySelector(".num"), delta: el.querySelector(".delta"), arc: el.querySelector(".garc"), needle: el.querySelector(".needle"), hls: [...el.querySelectorAll(".hl")] };
 });
 
 /* falling coins for scenes with burst: "coins" */
@@ -207,7 +235,7 @@ for (let i = 0; i < 26; i++) { const el = document.createElement("div"); el.clas
 /* captions */
 const caps = document.getElementById("caps");
 const W = R.words || [];
-const groups = []; { let g = []; W.forEach((w, i) => { g.push(i); const end = /[.!?,:;]$/.test(w.w) || g.length >= 4; if (end) { groups.push(g); g = []; } }); if (g.length) groups.push(g); }
+const groups = []; { let g = []; W.forEach((w, i) => { g.push(i); const end = /[.!?,:;]$/.test(w.w) || g.length >= 3; if (end) { groups.push(g); g = []; } }); if (g.length) groups.push(g); }
 
 function talking(who, sc, t) {
   const speaker = sc.voice || (sc.bubble && sc.bubble.who) || "narrator";
@@ -217,31 +245,44 @@ function talking(who, sc, t) {
 }
 function charState(who, c, sc, t, lt, ph) {
   const bl = ((t + ph) % 3.4); const blink = bl < .12 ? Math.sin(bl / .12 * Math.PI) : 0;
-  return { expr: c.expr || "neutral", pose: c.pose || "idle", blink, open: talking(who, sc, t), t, look: c.look || 0 };
+  const open = talking(who, sc, t);
+  const speaker = sc.voice || (sc.bubble && sc.bubble.who) || "narrator";
+  let pose = c.pose || "idle"; if (open > 0 && pose === "idle") pose = "explain";
+  const tilt = open > 0 ? Math.sin(t * 3.3 + ph) * 5 : Math.sin(t * 1.1 + ph) * 2.2;
+  const look = c.look != null ? c.look : (speaker !== who && speaker !== "narrator" ? 7 : Math.sin(t * .7 + ph) * 3);
+  return { expr: c.expr || "neutral", pose, blink, open, t, look, tilt };
 }
+function modeOf(i) { if (i === 0) return "none"; const a = S[i], p = S[i - 1]; if (a.story && p.story && a.sc.setting === p.sc.setting) return "cut"; return MODES[i % 3]; }
 
 function render(t) {
   const T = R.duration;
   document.querySelector("#bar i").style.width = (clamp(t / T, 0, 1) * 100) + "%";
   document.getElementById("glow").style.transform = "translate(" + (Math.sin(t * .35) * 120) + "px," + (Math.cos(t * .27) * 160) + "px)";
   P.forEach(p => { const y = (p.y - t * p.v + 1920 * 4) % 1920; const x = p.x + Math.sin(t * .8 + p.ph) * 26; p.el.style.transform = "translate(" + x + "px," + y + "px)"; p.el.style.opacity = p.a * (.6 + .4 * Math.sin(t * 1.3 + p.ph)); });
-  let capHide = false, capNarrow = false, coinT = -1;
+  document.getElementById("rays").style.transform = "rotate(" + (t * 7) + "deg)";
+  SH.forEach(h => { const x = ((h.x + t * h.vx) % 1180 + 1180) % 1180 - 50, y = ((h.y + t * h.vy) % 2020 + 2020) % 2020 - 50; h.el.style.transform = "translate(" + x + "px," + y + "px) rotate(" + (h.r + t * h.vr) + "deg)"; });
+  let capHide = false, capNarrow = false, capLow = false, coinT = -1;
   S.forEach((s, i) => {
     const a = s.sc.start, b = s.sc.end, d = b - a, lt = t - a;
     const prev = S[i - 1];
-    const sameSet = s.story && prev && prev.story && prev.sc.setting === s.sc.setting;
-    const fin = sameSet ? 1 : prog(t, a, .35), fout = i === S.length - 1 ? 0 : prog(t, b - .25, .25);
-    const nextSame = S[i + 1] && S[i + 1].story && s.story && S[i + 1].sc.setting === s.sc.setting;
-    const vis = t >= a - .01 && t < b + .01;
-    s.el.style.opacity = vis ? (eo(fin) * (nextSame ? 1 : (1 - fout))) : 0;
-    if (s.buddy) s.buddy.style.opacity = s.el.style.opacity;
+    const mode = modeOf(i), nmode = S[i + 1] ? modeOf(i + 1) : null;
+    const sameSet = mode === "cut";
+    const vis = t >= a - .01 && t < b + (nmode === "iris" ? .55 : .01);
+    let op = 1, TS = 1, blur = 0, clip = "none";
+    if (mode === "zoom") { const q = eo(prog(lt, 0, .42)); op = clamp(q * 1.4, 0, 1); TS *= 1.28 - .28 * q; blur = (1 - q) * 16; }
+    else if (mode === "iris") { const q = eo(prog(lt, 0, .5)); clip = q < 1 ? "circle(" + (q * 120).toFixed(1) + "% at 50% 52%)" : "none"; }
+    else if (mode === "wipe" || mode === "none") { op = eo(prog(lt, 0, .22)); }
+    if (nmode === "zoom") { const q = eo(prog(t, b - .32, .32)); op *= 1 - q; TS *= 1 + .3 * q; blur += q * 16; }
+    s.el.style.opacity = vis ? op : 0; s.el.style.clipPath = clip; s.el.style.filter = blur > .4 ? "blur(" + blur.toFixed(1) + "px)" : "none";
+    if (s.buddy) s.buddy.style.opacity = vis ? op : 0;
     if (!vis) return;
     if (s.sc.burst === "coins") coinT = lt;
     if (s.story) {
-      if (s.bubble) capHide = true;
+      if (s.bubble) capHide = true; capLow = true;
       const zoom = s.sc.camera === "punch" ? 1 + .12 * (1 - eo(prog(lt, 0, .5))) : 1 + lt / Math.max(d, 1) * .045;
       const shake = s.sc.shake && lt < .5 ? Math.sin(lt * 90) * 14 * (1 - lt / .5) : 0;
-      s.el.style.transform = "translateX(" + shake + "px) scale(" + zoom + ")";
+      s.el.style.transform = "translateX(" + shake + "px) scale(" + (zoom * TS) + ")";
+      s.tws.forEach((w, k) => { const q = Math.max(0, Math.sin(t * 2.3 + k * 1.9)); w.style.opacity = q; w.style.transform = "scale(" + (.3 + q * .9) + ") rotate(" + (t * 60 + k * 20) + "deg)"; });
       if (s.far) s.far.style.transform = "translateX(" + (Math.sin(t * .2) * 18 - lt * 6) + "px)";
       if (s.near) s.near.style.transform = "translateX(" + (-lt * 14) + "px)";
       s.C.forEach((x, k) => {
@@ -251,52 +292,58 @@ function render(t) {
         const enterX = (1 - q) * (side || 1) * 520, enterY = side === 0 ? (1 - q) * 400 : 0;
         const bob = Math.sin(t * 2.1 + x.ph) * 7, sway = Math.sin(t * 1.3 + x.ph) * 1.2;
         const st = charState(x.c.who, x.c, s.sc, t, lt, x.ph);
-        const tk = st.open > 0 ? Math.sin(t * 9) * 4 : 0;
+        const tk = st.open > 0 ? Math.sin(t * 9) * 5 : 0;
+        const pin = clamp(prog(lt, .05 + k * .12, .55), 0, 1);
+        const hopIn = wasHere ? 0 : -Math.abs(Math.sin(pin * Math.PI * 2)) * 70 * (1 - pin);
+        const joy = (st.expr === "happy" || st.pose === "cheer") ? -Math.max(0, Math.sin(t * 5.5 + x.ph)) * 18 : 0;
         x.d.innerHTML = drawChar(x.c.who, st);
-        x.d.style.transform = "translate(" + enterX + "px," + (enterY + bob - tk) + "px) rotate(" + sway + "deg)" + (x.d.dataset.flip ? " scaleX(-1)" : "");
+        x.d.style.transform = "translate(" + enterX + "px," + (enterY + bob - tk + hopIn + joy) + "px) rotate(" + sway + "deg)" + (x.d.dataset.flip ? " scaleX(-1)" : "");
         if (x.emo) { const eq = eb(prog(lt, .5 + k * .1, .45)); x.emo.innerHTML = emote(x.c.emote, clamp(eq, 0, 1.2), t); x.emo.style.opacity = clamp(eq * 2, 0, 1); x.emo.style.transform = "translateY(" + (Math.sin(t * 3) * 8) + "px)"; }
       });
       if (s.bubble) {
         const bq = eb(prog(lt, .15, .4)); s.bubble.style.transform = "scale(" + (.6 + .4 * bq) + ")"; s.bubble.style.opacity = clamp(bq * 1.5, 0, 1);
         const n = s.bw.length, w0 = s.sc.w0 || 0, w1 = s.sc.w1 || 0, nW = w1 - w0;
-        let shown = 0;
-        if (nW > 0 && n === nW) { for (let k = 0; k < n; k++) if (W[w0 + k] && t >= W[w0 + k].start - .05) shown = k + 1; }
-        else shown = Math.ceil(n * clamp(lt / Math.max(.5, d - .6), 0, 1));
-        s.bw.forEach((w, k) => w.classList.toggle("on", k < shown));
+        s.bw.forEach((w, k) => { const st0 = (nW > 0 && n === nW && W[w0 + k]) ? W[w0 + k].start : (a + .15 + (k / n) * Math.max(.5, d - .6)); const q = eb(prog(t, st0 - .05, .22)); w.style.opacity = clamp(q * 1.5, 0, 1); w.style.transform = "scale(" + (.4 + .6 * clamp(q, 0, 1.15)) + ") translateY(" + ((1 - clamp(q, 0, 1)) * 20) + "px)"; });
       }
-      if (s.title) s.words.forEach((w, k) => { const q = eb(prog(lt, .1 + k * .06, .45)); w.style.opacity = clamp(q, 0, 1); w.style.transform = "translateY(" + ((1 - q) * 60) + "px) scale(" + (.9 + .1 * q) + ")"; });
+      if (s.title) s.words.forEach((w, k) => { const q = eo(prog(lt, .08 + k * .08, .3)); w.style.opacity = clamp(q * 1.6, 0, 1); w.style.transform = "scale(" + (2.2 - 1.2 * q) + ")"; w.style.filter = q < 1 ? "blur(" + ((1 - q) * 12).toFixed(1) + "px)" : "none"; });
+      if (s.sticker) { const q = eb(prog(lt, .6, .4)); s.sticker.style.opacity = clamp(q * 2, 0, 1); s.sticker.style.transform = "rotate(" + (-8 + Math.sin(t * 6) * 3) + "deg) scale(" + (.3 + .7 * q) + ")"; }
       if (s.pr) { const pq = eb(prog(lt, .35, .55)); s.pr.style.opacity = clamp(pq * 1.4, 0, 1); s.pr.style.transform = "translateY(" + ((1 - pq) * 120 + Math.sin(t * 2.4) * 10) + "px) rotate(" + (Math.sin(t * 1.7) * 4) + "deg) scale(" + (.6 + .4 * pq) + ")"; }
       return;
     }
-    const push = (1 - eo(fin)) * 60 - eo(fout) * 60;
-    s.el.style.transform = "translateY(" + push + "px) scale(" + (1 + lt / Math.max(d, 1) * .035) + ")";
-    s.words.forEach((w, k) => { const q = eb(prog(lt, .05 + k * .07, .5)); w.style.opacity = clamp(q, 0, 1); w.style.transform = "translateY(" + ((1 - q) * 70) + "px)"; });
+    const n0 = s.words.length, land = .05 + Math.max(0, n0 - 1) * .09 + .32;
+    const shk = s.sc.type === "hook" && lt > land && lt < land + .28 ? Math.sin((lt - land) * 80) * 10 * (1 - (lt - land) / .28) : 0;
+    s.el.style.transform = "translate(" + shk + "px,0) scale(" + ((1 + lt / Math.max(d, 1) * .035) * TS) + ")";
+    s.words.forEach((w, k) => { const q = eo(prog(lt, .05 + k * .09, .32)); w.style.opacity = clamp(q * 1.6, 0, 1); w.style.transform = "scale(" + (2.3 - 1.3 * q) + ")"; w.style.filter = q < 1 ? "blur(" + ((1 - q) * 14).toFixed(1) + "px)" : "none"; });
+    if (s.sticker) { const q = eb(prog(lt, .7, .4)); s.sticker.style.opacity = clamp(q * 2, 0, 1); s.sticker.style.transform = "rotate(" + (-8 + Math.sin(t * 6) * 3) + "deg) scale(" + (.3 + .7 * q) + ")"; }
+    if (s.pulse) { const q = prog(lt, 1.5, .7); s.pulse.style.opacity = q > 0 && q < 1 ? (1 - q) * .9 : 0; s.pulse.style.transform = "scale(" + (.3 + 2.4 * eo(q)) + ")"; s.blines.forEach(l => { l.style.opacity = q > 0 && q < 1 ? 1 - q : 0; l.style.transform = "rotate(" + l.dataset.a + "deg) translateY(" + (-(180 + eo(q) * 200)) + "px) scaleY(" + (1 - q * .7) + ")"; }); }
     s.hls.forEach(h => h.style.setProperty("--u", eo(prog(lt, .35 + s.words.length * .07, .6))));
     s.rows.forEach((r, k) => { const q = eb(prog(lt, .25 + k * .16, .55)); r.style.opacity = clamp(q * 1.3, 0, 1); r.style.transform = "translateX(" + ((1 - q) * 140) + "px)"; });
-    if (s.num) { const q = eo(prog(lt, .2, 1.3)); s.num.textContent = fmt(s.sc.value * q, s.sc.decimals || 0, s.sc.prefix, s.sc.suffix); }
+    if (s.num) { const q = eo(prog(lt, .2, 1.3)); s.num.textContent = fmt(s.sc.value * q, s.sc.decimals || 0, s.sc.prefix, s.sc.suffix); const bq = clamp((lt - 1.5) / .3, 0, 1); s.num.style.transform = "scale(" + (1 + .12 * Math.sin(Math.PI * bq)) + ")"; s.num.style.transformOrigin = "0 60%"; }
     if (s.delta) { const q = eb(prog(lt, 1.4, .5)); s.delta.style.opacity = clamp(q, 0, 1); s.delta.style.transform = "scale(" + (.6 + .4 * q) + ")"; }
     if (s.arc) { const f = (clamp(s.sc.score, -2, 2) + 2) / 4; const q = eo(prog(lt, .2, 1.4)); s.arc.style.strokeDashoffset = 1131 * (1 - f * q); const ang = -90 + 180 * f; const nq = eb(prog(lt, .2, 1.6)); s.needle.style.transform = "rotate(" + (-90 + (ang + 90) * nq) + "deg)"; }
     if (s.sc.type === "end") { const q = eb(prog(lt, .1, .7)); s.el.querySelector("img").style.transform = "scale(" + (.5 + .5 * q) + ")"; const c = s.el.querySelector(".cta"); c.style.transform = "scale(" + (1 + Math.max(0, Math.sin((lt - 1) * 4)) * .04 * (lt > 1)) + ")"; }
     if (s.buddy) {
       capNarrow = true;
       const w = s.sc.with, q = eb(prog(lt, .3, .6));
-      const st = charState(w.who, w, s.sc, t, lt, 2.3); st.pose = w.pose || "point";
+      const st = charState(w.who, w, s.sc, t, lt, 2.3); st.pose = st.open > 0 ? "explain" : (w.pose || "point");
       s.buddy.innerHTML = drawChar(w.who, st);
       s.buddy.style.transform = "translate(" + ((1 - q) * 420) + "px," + (Math.sin(t * 2.2) * 8) + "px) rotate(" + (Math.sin(t * 1.4) * 2) + "deg)";
     }
   });
   /* gold wipe at every scene change where the setting changes */
   let wx = -1300;
-  for (let i = 1; i < S.length; i++) { const b = S[i].sc.start; const same = S[i].story && S[i - 1].story && S[i].sc.setting === S[i - 1].sc.setting; if (!same && t > b - .22 && t < b + .22) { wx = -1300 + ((t - (b - .22)) / .44) * 3000; } }
+  for (let i = 1; i < S.length; i++) { const b = S[i].sc.start; if (modeOf(i) === "wipe" && t > b - .22 && t < b + .22) { wx = -1300 + ((t - (b - .22)) / .44) * 3000; } }
   document.getElementById("wipe").style.left = wx + "px";
   /* coins */
   COINS.forEach(c => { if (coinT < 0) { c.el.style.opacity = 0; return; } const lt = coinT - c.d; const y = -120 + lt * c.v; c.el.style.opacity = lt > 0 && y < 2000 ? 1 : 0; c.el.style.transform = "translate(" + (c.x + Math.sin(lt * 3 + c.r) * 40) + "px," + y + "px) rotateY(" + (lt * 400 + c.r) + "deg) scale(" + c.s + ")"; });
-  /* captions */
-  caps.classList.toggle("narrow", capNarrow);
+  /* captions: centred, three words at a time, each word pops */
+  caps.classList.toggle("buddy", capNarrow); caps.classList.toggle("low", capLow);
   if (capHide) { caps.innerHTML = ""; return; }
-  let gi = -1; for (let k = 0; k < groups.length; k++) { const g = groups[k]; const s0 = W[g[0]].start, e0 = W[g[g.length - 1]].end; if (t >= s0 - .05 && t <= e0 + .25) { gi = k; break; } }
+  let gi = -1; for (let k = 0; k < groups.length; k++) { const g = groups[k]; const s0 = W[g[0]].start, e0 = W[g[g.length - 1]].end; if (t >= s0 - .06 && t <= e0 + .22) { gi = k; break; } }
   if (gi < 0) { caps.innerHTML = ""; return; }
-  caps.innerHTML = groups[gi].map(i => { const w = W[i]; const cls = t >= w.end ? "cw done" : (t >= w.start ? "cw on" : "cw"); return '<span class="cl ' + cls + '">' + esc(w.w) + ' </span>'; }).join("");
+  const g = groups[gi], gq = eb(prog(t, W[g[0]].start - .06, .2)), rot = (gi % 2 ? -3 : 3) * (1 - clamp(gq, 0, 1));
+  const chars = g.reduce((n, i) => n + W[i].w.length + 1.6, 0), room = capNarrow ? 700 : 940, fs = Math.min(92, Math.floor(room / (chars * .62)));
+  caps.innerHTML = '<span class="chunk" style="font-size:' + fs + 'px;transform:scale(' + (.55 + .45 * clamp(gq, 0, 1.12)).toFixed(3) + ') rotate(' + rot.toFixed(2) + 'deg)">' + g.map(i => { const w = W[i]; const on = t >= w.start && t <= w.end + .05; const aq = eb(prog(t, w.start, .16)); const sc2 = on ? (1.32 - .22 * clamp(aq, 0, 1.1)) : 1; const num = /[0-9$৳€£%]/.test(w.w) ? " num" : ""; return '<span class="cw' + (on ? " on" : "") + num + '" style="transform:scale(' + sc2.toFixed(3) + ') rotate(' + (on ? (i % 2 ? -2 : 2) : 0) + 'deg)">' + esc(w.w) + '</span>'; }).join("") + '</span>';
 }
 
 window.render = render;

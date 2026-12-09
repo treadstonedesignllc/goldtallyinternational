@@ -25,9 +25,12 @@ At least 15 of the 25 daily reels are short stories with the cast: a real situat
 | sam | Sam, a first-time investor curious about bars and coins | friendly |
 
 **Story scene** (`"type": "story"`): `setting` (shop, home, market), `characters` (up to 2: `who`, `pos` left/right/center, `expr` happy/worried/surprised/thinking/sad/angry/confident/neutral, `pose` idle/point/wave/shrug/hold/think/cheer, `emote` exclaim/question/sweat/idea/sparkle/heart/shock), optional `title` (the hook, big text), `bubble` (`{"who": "karim"}` puts the spoken line in a speech bubble typed in sync with the voice; who "narrator" = narration card), `prop` (necklace, ring, phone, scale, receipt, coins, magnifier, bar; with an optional `label`; held when a character's pose is hold), `camera` ("punch" zooms in on the first beat), `shake` (true on a surprise), `voice` (who speaks the line; defaults to the bubble's character, else the narrator).
-Fact scenes can carry a character too: `"with": {"who": "tally", "expr": "happy", "pose": "point"}` puts Tally beside a number, table or comparison. `"burst": "coins"` rains gold coins on a big reveal.
+Any scene can carry a `sticker` (`{"text": "WAIT!"}`): a playful tilted label that pops on the beat; use one or two per reel on the turn or the reveal. Fact scenes can carry a character too: `"with": {"who": "tally", "expr": "happy", "pose": "point"}` puts Tally beside a number, table or comparison. `"burst": "coins"` rains gold coins on a big reveal.
 
 **Story shape:** 1. hook (story scene with `title`, a character in a moment of doubt) 2. the problem in their words (bubble) 3. the turn (Tally or Karim with the answer, `shake` or an emote) 4. the proof (number, rows or compare with `with` and live tokens) 5. the payoff (the character happy, using the tool) 6. end card. Stories are illustrative: say so in the caption; every figure in them is real or live.
+
+## Motion and captions (automatic)
+Captions appear three words at a time, big and centred, each word popping in with the spoken word highlighted in gold; numbers are tinted gold. Transitions rotate between a gold wipe, an iris reveal and a zoom-blur. Hooks slam in word by word with a small impact shake; numbers count up and land with a ring pulse and burst lines; the background has turning light rays, drifting shapes and gold particles. Characters hop in, breathe, blink, tilt their heads and gesture while they talk, and look at whoever is speaking. Every reel is in English; the quality gate rejects other scripts.
 
 ## Script format
 ```json

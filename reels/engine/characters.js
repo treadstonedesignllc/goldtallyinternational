@@ -53,6 +53,7 @@ function arm(side, pose, c, t, wave) {
     case "hold": ex = sx + side * 30; ey = sy + 90; hx = 200 + side * 38; hy = sy + 60; break;
     case "think": if (side === 1) { ex = sx + 30; ey = sy + 70; hx = 232; hy = 300; } else return ""; break;
     case "cheer": ex = sx + side * 60; ey = sy - 70; hx = sx + side * 80; hy = sy - 190 + Math.sin(t * 8) * 8; break;
+    case "explain": if (side === 1) { ex = sx + 40; ey = sy + 80; hx = sx + 60 + Math.sin(t * 5.2) * 26; hy = sy + 10 + Math.cos(t * 4.1) * 28; } else { ex = sx - 30; ey = sy + 90; hx = sx - 20 + Math.sin(t * 3.7 + 1) * 14; hy = sy + 60 + Math.cos(t * 3.1) * 12; } break;
     default: return "";
   }
   return `<path d="M${sx} ${sy} Q${ex} ${ey} ${hx} ${hy}" stroke="${c.top2}" stroke-width="44" fill="none" stroke-linecap="round"/><circle cx="${hx}" cy="${hy}" r="25" fill="${c.skin}"/>` + (pose === "point" ? `<path d="M${hx + 8} ${hy - 8} l34 -20" stroke="${c.skin}" stroke-width="16" stroke-linecap="round"/>` : "");
@@ -77,13 +78,13 @@ function hairFront(c) {
 /* ---------- people ---------- */
 function human(id, o) {
   const c = CAST[id];
-  const { expr = "neutral", blink = 0, open = 0, pose = "idle", t = 0, look = 0 } = o;
+  const { expr = "neutral", blink = 0, open = 0, pose = "idle", t = 0, look = 0, tilt = 0 } = o;
   const body = `<path d="M50 520 C50 420 100 362 200 362 C300 362 350 420 350 520Z" fill="${c.top}"/>` +
     (c.apron ? `<path d="M140 380 L260 380 L282 520 L118 520Z" fill="#2B2420"/><path d="M150 380 L120 362 M250 380 L280 362" stroke="#2B2420" stroke-width="10"/>` : "") +
     `<path d="M160 362 L200 412 L240 362" fill="${c.top2}"/>`;
   const jewel = c.jewel ? `<path d="M150 372 Q200 430 250 372" stroke="#E9C46A" stroke-width="7" fill="none"/><circle cx="200" cy="418" r="11" fill="#F0D48A" stroke="#B8862B" stroke-width="3"/>` : "";
-  const head = `<rect x="174" y="292" width="52" height="80" rx="20" fill="${c.skin2}"/>` +
-    `<ellipse cx="112" cy="222" rx="18" ry="26" fill="${c.skin2}"/><ellipse cx="288" cy="222" rx="18" ry="26" fill="${c.skin2}"/>` +
+  const neck = `<rect x="174" y="292" width="52" height="80" rx="20" fill="${c.skin2}"/>`;
+  const head = `<ellipse cx="112" cy="222" rx="18" ry="26" fill="${c.skin2}"/><ellipse cx="288" cy="222" rx="18" ry="26" fill="${c.skin2}"/>` +
     (c.jewel ? `<circle cx="110" cy="252" r="9" fill="#F0D48A"/><circle cx="290" cy="252" r="9" fill="#F0D48A"/>` : "") +
     `<ellipse cx="200" cy="210" rx="90" ry="104" fill="${c.skin}"/>` +
     `<ellipse cx="148" cy="248" rx="16" ry="9" fill="#E07B6A" opacity="${expr === "happy" ? .45 : .2}"/><ellipse cx="252" cy="248" rx="16" ry="9" fill="#E07B6A" opacity="${expr === "happy" ? .45 : .2}"/>` +
@@ -93,12 +94,13 @@ function human(id, o) {
     (c.moustache ? `<path d="M164 262 Q200 248 236 262 Q220 272 200 266 Q180 272 164 262Z" fill="${c.hair}"/>` : "") +
     mouth(expr, 200, 274, open) +
     (c.glasses ? `<g fill="none" stroke="#1B120C" stroke-width="5"><circle cx="165" cy="208" r="28"/><circle cx="235" cy="208" r="28"/><path d="M193 208 L207 208"/></g>` : "");
-  return `<svg viewBox="0 0 400 520" xmlns="http://www.w3.org/2000/svg">${hairBack(c)}${body}${jewel}${arm(-1, pose, c, t)}${head}${hairFront(c)}${arm(1, pose, c, t)}</svg>`;
+  const T = `rotate(${tilt} 200 300)`;
+  return `<svg viewBox="0 0 400 520" xmlns="http://www.w3.org/2000/svg"><g transform="${T}">${hairBack(c)}</g>${body}${jewel}${arm(-1, pose, c, t)}${neck}<g transform="${T}">${head}${hairFront(c)}</g>${arm(1, pose, c, t)}</svg>`;
 }
 
 /* ---------- Tally, the coin mascot ---------- */
 function coin(o) {
-  const { expr = "happy", blink = 0, open = 0, pose = "idle", t = 0, look = 0 } = o;
+  const { expr = "happy", blink = 0, open = 0, pose = "idle", t = 0, look = 0, tilt = 0 } = o;
   const c = { top2: "#2A2118", skin: "#F7F1E3" };
   const legs = `<path d="M160 430 L150 500 M240 430 L250 500" stroke="#2A2118" stroke-width="16" stroke-linecap="round"/><ellipse cx="140" cy="506" rx="30" ry="14" fill="#2A2118"/><ellipse cx="260" cy="506" rx="30" ry="14" fill="#2A2118"/>`;
   const armsL = { point: "", wave: "", cheer: `<path d="M64 260 Q30 180 44 120" stroke="#2A2118" stroke-width="16" fill="none" stroke-linecap="round"/><circle cx="44" cy="116" r="22" fill="#F7F1E3"/>`, shrug: `<path d="M64 270 Q20 250 30 190" stroke="#2A2118" stroke-width="16" fill="none" stroke-linecap="round"/><circle cx="30" cy="186" r="22" fill="#F7F1E3"/>` }[pose];
@@ -108,9 +110,10 @@ function coin(o) {
   const armR = armsR || `<path d="M338 290 Q376 330 360 380" stroke="#2A2118" stroke-width="16" fill="none" stroke-linecap="round"/><circle cx="360" cy="384" r="22" fill="#F7F1E3"/>`;
   const shine = 0.35 + 0.25 * Math.sin(t * 2.2);
   return `<svg viewBox="-20 0 460 530" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="cg" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".45" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></radialGradient></defs>` +
-    legs + armL + `<circle cx="200" cy="270" r="150" fill="#8A6118"/><circle cx="200" cy="262" r="146" fill="url(#cg)"/><circle cx="200" cy="262" r="122" fill="none" stroke="#C99A3A" stroke-width="6" stroke-dasharray="3 9"/>` +
+    legs + `<g transform="rotate(${tilt} 200 300)">` + armL + `<circle cx="200" cy="270" r="150" fill="#8A6118"/><circle cx="200" cy="262" r="146" fill="url(#cg)"/><circle cx="200" cy="262" r="122" fill="none" stroke="#C99A3A" stroke-width="6" stroke-dasharray="3 9"/>` +
     `<path d="M110 170 Q150 120 220 118" stroke="#FFF7D6" stroke-width="14" fill="none" stroke-linecap="round" opacity="${shine}"/>` +
-    eyes(expr, 160, 240, 236, blink, look, 1.35) + brows(expr, 160, 240, 192) + mouth(expr, 200, 300, open, 40) + armR + `</svg>`;
+    eyes(expr, 160, 240, 236, blink, look, 1.35) + brows(expr, 160, 240, 192) + mouth(expr, 200, 300, open, 40) + armR + `</g>` +
+    [[40, 90, 0], [370, 60, 1.3], [400, 330, 2.6], [10, 300, 3.9]].map(p => { const k = Math.max(0, Math.sin(t * 2.6 + p[2])); return `<path transform="translate(${p[0]} ${p[1]}) scale(${.3 + .7 * k})" d="M0 -22 L5 -5 L22 0 L5 5 L0 22 L-5 5 L-22 0 L-5 -5Z" fill="#FFF2C4" opacity="${k}"/>`; }).join("") + `</svg>`;
 }
 
 function drawChar(id, o) { return CAST[id] && CAST[id].kind === "coin" ? coin(o) : (CAST[id] ? human(id, o) : ""); }

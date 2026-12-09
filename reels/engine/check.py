@@ -59,6 +59,9 @@ def check(path):
     if not 45 <= total <= 115:
         errs.append(f"voice-over is {total} words; aim for 45 to 115 (about 18 to 42 seconds)")
     blob = json.dumps(j, ensure_ascii=False)
+    # every reel is in English: no Bangla, Devanagari, Arabic or Urdu script (currency signs are fine)
+    if re.search(r"[\u0980-\u09F2\u09F4-\u09FF\u0900-\u097F\u0600-\u06FF\u0750-\u077F]", re.sub(r"\{\{[^}]+\}\}", "", blob)):
+        errs.append("reels are English only: remove non-English script")
     for b in BANNED:
         if re.search(b, blob, flags=re.I if b not in (r"\bAI\b",) else 0):
             errs.append(f"banned wording: {b}")
