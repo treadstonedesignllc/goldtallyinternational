@@ -561,7 +561,7 @@ TOPICS = [
     ("jewellery", "Jewellery prices and value", "Making charges, the full jewellery bill and what a chain, ring or bangle is worth.",
      ["how-jewellery-prices-are-calculated"], r"jewell?ery|making|chain|ring|bangle|necklace|wedding|bridal|clean|value|bill"),
     ("karats", "Karats and purity", "What 24K, 22K, 21K, 18K, 14K and 9K mean, hallmark numbers and plated gold.",
-     ["gold-karats-explained", "22k-vs-24k-gold"], r"[0-9]+k|916|karats?|carat|white-gold|rose-gold|plated|filled|vermeil|chuk|traditional"),
+     ["gold-karats-explained", "22k-vs-24k-gold"], r"[0-9]+k|916|999|750|585|375|karats?|carat|white-gold|rose-gold|plated|filled|vermeil|chuk|traditional"),
     ("units", "Gold units and weights", "Tola, vori, troy ounce, tael, baht, mithqal and grams, with exact conversions.",
      ["gold-weight-units-around-the-world", "tola-to-grams"], r"tola|vori|bhori|ounce|grams?|mithqal|masha|ratti|pennyweight|baht|tael|sovereign|pawn|units|facts|weighing"),
     ("buying", "Buying gold", "Where and how to buy bars, coins and jewellery, premiums, invoices, customs and VAT.",
@@ -570,7 +570,15 @@ TOPICS = [
 _OTHER = ("other", "More gold guides", "Other guides from our editorial team.", [], r"$^")
 
 
+# Checked before TOPICS order: national rate bodies (BAJUS) are local price pages even when the
+# slug also names a market word such as "history" (A31, 2026-12-09).
+_FIRST = [(r"bajus|fenegosida|ibja", "prices")]
+
+
 def topic_of(slug):
+    for rx, key in _FIRST:
+        if _re_t.search(r"(?:^|-)(?:" + rx + r")(?:-|$)", slug):
+            return next(t for t in TOPICS if t[0] == key)
     for t in TOPICS:
         if _re_t.search(r"(?:^|-)(?:" + t[4] + r")(?:-|$)", slug):
             return t

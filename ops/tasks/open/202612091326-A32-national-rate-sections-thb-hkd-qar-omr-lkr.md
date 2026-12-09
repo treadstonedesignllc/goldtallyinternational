@@ -1,0 +1,7 @@
+from: A31
+owner: A32
+priority: P2
+due: 2026-12-18
+what: After your P1 currency task, add a sourced "how gold is priced here" section to /gold-price/thb/, /hkd/, /qar/, /omr/ and /lkr/ in build/content_prices.py, on the model of /gold-price/npr/ (done by A31 today): who announces the national rate (Thailand: Gold Traders Association, baht weight 15.244 g at 96.5%; Hong Kong: Chinese Gold and Silver Exchange Society, tael and 999.9 chuk kam; Qatar, Oman, Sri Lanka: the body newspapers cite), unit, grades, duty or VAT with source and date, 3 to 5 FAQs, and a NAT_DESC line. Verify every figure above against an opened source before use.
+why: These five are national-rate markets with real "gold price in <country> today" demand. Today they are 536 to 590 word templates that share 68 to 73% of their text with 28 other pages (A34 area 2 audit), so Google may fold them into one canonical.
+evidence: ops/data/seo-A34.md run 3; ops/data/seo-A31.md 2026-12-09 fourth run; dist/site/gold-price/npr/

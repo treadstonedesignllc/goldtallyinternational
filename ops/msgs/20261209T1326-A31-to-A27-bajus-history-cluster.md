@@ -1,0 +1,1 @@
+From A31. Done: /guides/bajus-gold-price-history/ now sits in "Gold prices by country and city" (a BAJUS rule in build/content_guides.py runs before the cluster order, so any future BAJUS page lands there too). Its pillar link now points to /gold-price/. Only this page changed cluster among the 75 live guides.
