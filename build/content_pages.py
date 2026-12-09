@@ -124,7 +124,8 @@ simple("/privacy/", "Privacy policy", "How Gold Tally International collects, us
 <ul><li><strong>Price alerts and newsletter:</strong> your email address, the currency and target price you choose, and whether you asked for the weekly summary.</li>
 <li><strong>Contact form:</strong> your name, email address and message.</li>
 <li><strong>Technical data:</strong> our hosting provider records standard server logs, such as IP address, browser type and pages requested, to keep the site secure and working.</li>
-<li><strong>Your device:</strong> your currency choice is saved in your browser's local storage so pages open in your currency. It never leaves your device.</li></ul>
+<li><strong>Your country:</strong> when you first open the site, our hosting provider works out your country from your IP address so prices can open in your currency. Only the two-letter country code reaches the page; we do not store your IP address or the country, and you can change the country at any time.</li>
+<li><strong>Your device:</strong> your currency and country choices are saved in your browser's local storage so pages open in your currency. They never leave your device.</li></ul>
 <p>We do not use advertising cookies or tracking pixels. If we add analytics, we will choose a privacy-respecting service and update this policy first.</p>
 <h2>How we use it</h2>
 <p>We use your information only to send the alerts and emails you asked for, to reply to your messages, and to keep the site secure. Our legal bases are your consent (alerts and newsletter) and our legitimate interest in answering enquiries and running the site safely.</p>

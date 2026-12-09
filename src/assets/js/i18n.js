@@ -79,6 +79,12 @@
     ask_body: { en: "Choose your country to see prices in your currency and local units.", bn: "আপনার দেশ বেছে নিন, তাহলে দাম আপনার মুদ্রা ও স্থানীয় এককে দেখাবে।", hi: "अपना देश चुनें ताकि भाव आपकी मुद्रा और स्थानीय इकाइयों में दिखें।", ur: "اپنا ملک منتخب کریں تاکہ قیمتیں آپ کی کرنسی اور مقامی اکائیوں میں نظر آئیں۔", ar: "اختر بلدك لعرض الأسعار بعملتك ووحداتك المحلية.", fa: "کشور خود را انتخاب کنید تا قیمت‌ها با واحد پول و واحدهای محلی شما نمایش داده شوند.", tr: "Fiyatları kendi para biriminiz ve yerel birimlerinizle görmek için ülkenizi seçin.", id: "Pilih negara Anda untuk melihat harga dalam mata uang dan satuan lokal.", ms: "Pilih negara anda untuk melihat harga dalam mata wang dan unit tempatan.", zh: "选择您的国家，以本地货币和单位查看价格。", es: "Elige tu país para ver los precios en tu moneda y unidades locales.", fr: "Choisissez votre pays pour voir les prix dans votre devise et vos unités locales.", pt: "Escolha seu país para ver os preços na sua moeda e unidades locais.", ru: "Выберите страну, чтобы видеть цены в вашей валюте и местных единицах.", de: "Wählen Sie Ihr Land, um Preise in Ihrer Währung und Ihren Einheiten zu sehen." },
     ask_yes: { en: "Continue", bn: "চালিয়ে যান", hi: "जारी रखें", ur: "جاری رکھیں", ar: "متابعة", fa: "ادامه", tr: "Devam", id: "Lanjutkan", ms: "Teruskan", zh: "继续", es: "Continuar", fr: "Continuer", pt: "Continuar", ru: "Продолжить", de: "Weiter" },
     ask_country: { en: "Country", bn: "দেশ", hi: "देश", ur: "ملک", ar: "البلد", fa: "کشور", tr: "Ülke", id: "Negara", ms: "Negara", zh: "国家", es: "País", fr: "Pays", pt: "País", ru: "Страна", de: "Land" },
+    hint_on: { en: "Prices shown for {c} in {cur}", bn: "{c} এর জন্য {cur} এ দাম দেখানো হচ্ছে", hi: "{c} के लिए {cur} में भाव दिख रहे हैं", ur: "{c} کے لیے {cur} میں قیمتیں", ar: "الأسعار معروضة لـ {c} بعملة {cur}" },
+    hint_on_sub: { en: "Live in another country? Change it and every price, unit and tool switches to your currency.", bn: "অন্য দেশে থাকেন? দেশ বদলালে সব দাম, একক আর টুল আপনার মুদ্রায় চলে আসবে।", hi: "किसी और देश में हैं? देश बदलें, हर भाव, इकाई और टूल आपकी मुद्रा में बदल जाएगा।", ur: "کسی اور ملک میں ہیں؟ ملک بدلیں، ہر قیمت، اکائی اور ٹول آپ کی کرنسی میں آ جائے گا۔", ar: "تعيش في بلد آخر؟ غيّره وستتحول كل الأسعار والوحدات والأدوات إلى عملتك." },
+    hint_off: { en: "See every price in your currency", bn: "সব দাম আপনার মুদ্রায় দেখুন", hi: "हर भाव अपनी मुद्रा में देखें", ur: "ہر قیمت اپنی کرنسی میں دیکھیں", ar: "اعرض كل الأسعار بعملتك" },
+    hint_off_sub: { en: "Choose your country and the whole site switches to your currency and local units.", bn: "দেশ বেছে নিন, পুরো সাইট আপনার মুদ্রা ও স্থানীয় এককে চলে আসবে।", hi: "अपना देश चुनें, पूरी साइट आपकी मुद्रा और स्थानीय इकाइयों में बदल जाएगी।", ur: "اپنا ملک منتخب کریں، پوری سائٹ آپ کی کرنسی اور مقامی اکائیوں میں آ جائے گی۔", ar: "اختر بلدك وسيتحول الموقع كله إلى عملتك ووحداتك المحلية." },
+    hint_change: { en: "Change country", bn: "দেশ বদলান", hi: "देश बदलें", ur: "ملک بدلیں", ar: "غيّر البلد" },
+    hint_choose: { en: "Choose country", bn: "দেশ বেছে নিন", hi: "देश चुनें", ur: "ملک منتخب کریں", ar: "اختر البلد" },
     ask_lang: { en: "Language", bn: "ভাষা", hi: "भाषा", ur: "زبان", ar: "اللغة", fa: "زبان", tr: "Dil", id: "Bahasa", ms: "Bahasa", zh: "语言", es: "Idioma", fr: "Langue", pt: "Idioma", ru: "Язык", de: "Sprache" }
   };
   GT.I18N_GLOBAL = D;
@@ -96,7 +102,7 @@
   GT.countryName = function (code, lang) {
     try { return new Intl.DisplayNames([lang || GT.lang || "en"], { type: "region" }).of(code); } catch (e) { return code; }
   };
-  GT.getCountry = function () { return store("gt-country") || null; };
+  GT.getCountry = function () { return store("gt-country") || store("gt-country-auto") || null; };
   GT.homeLang = function () { var c = GT.getCountry() || GT.detectCountry(); return store("gt-home-lang") || C2L[c] || "en"; };
 
   var DICTS = [D];
@@ -172,7 +178,7 @@
     document.body.appendChild(wrap);
   }
 
-  /* Country and language picker (shown on first visit, and from the dock) */
+  /* Country and language picker (opened from the dock chip or the hint; never shown automatically) */
   var ALL = "AF AL DZ AD AO AG AR AM AU AT AZ BS BH BD BB BY BE BZ BJ BT BO BA BW BR BN BG BF BI KH CM CA CV CF TD CL CN CO KM CG CD CR CI HR CU CY CZ DK DJ DM DO EC EG SV GQ ER EE SZ ET FJ FI FR GA GM GE DE GH GR GD GT GN GW GY HT HN HK HU IS IN ID IR IQ IE IL IT JM JP JO KZ KE KI KW KG LA LV LB LS LR LY LI LT LU MO MG MW MY MV ML MT MH MR MU MX FM MD MC MN ME MA MZ MM NA NR NP NL NZ NI NE NG MK NO OM PK PW PS PA PG PY PE PH PL PT QA RO RU RW KN LC VC WS SM ST SA SN RS SC SL SG SK SI SB SO ZA KR SS ES LK SD SR SE CH SY TW TJ TZ TH TL TG TO TT TN TR TM TV UG UA AE GB US UY UZ VU VE VN YE ZM ZW".split(" ");
   var picker;
   function openPicker(first) {
@@ -204,7 +210,7 @@
     ls.value = first ? lang : (GT.lang || lang);
     cs.addEventListener("change", function () { ls.value = C2L[cs.value] || "en"; });
     picker.querySelector(".lang-go").addEventListener("click", function () {
-      store("gt-country", cs.value);
+      store("gt-country", cs.value); store("gt-geo-hint", "1");
       store("gt-home-lang", ls.value === "en" ? (C2L[cs.value] || "en") : ls.value);
       store("gt-lang", ls.value);
       var cur = C2C[cs.value];
@@ -212,6 +218,7 @@
       picker.remove(); picker = null;
       GT.applyLang(ls.value);
       document.dispatchEvent(new CustomEvent("gt:country", { detail: cs.value }));
+      paintChip();
     });
     picker.addEventListener("keydown", function (e) { if (e.key === "Escape" && !first) { picker.remove(); picker = null; } });
     picker.addEventListener("click", function (e) { if (e.target === picker && !first) { picker.remove(); picker = null; } });
@@ -222,14 +229,99 @@
 
   // Pages written in a language (under /bn/, /hi/, /ur/, /ar/) carry data-page-lang and always show that language
   var PAGE_LANG = document.documentElement.getAttribute("data-page-lang") || "";
+
+  /* Country from the visitor's IP, worked out at the edge by our host (/api/geo returns only a country code).
+     No blocking question: prices open in the visitor's currency, and a small hint appears later. */
+  function detectByIP() {
+    return new Promise(function (resolve) {
+      var done = false, t = setTimeout(function () { if (!done) { done = true; resolve(null); } }, 2500);
+      try {
+        fetch("/api/geo", { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+          if (done) return; done = true; clearTimeout(t);
+          var c = j && typeof j.country === "string" && /^[A-Z]{2}$/.test(j.country) ? j.country : null;
+          resolve(c);
+        }).catch(function () { if (!done) { done = true; clearTimeout(t); resolve(null); } });
+      } catch (e) { done = true; clearTimeout(t); resolve(null); }
+    });
+  }
+  function personalise(c) {
+    store("gt-country-auto", c);
+    var cur = C2C[c];
+    // Respect a currency the visitor picked before; otherwise open in their own currency
+    if (cur && !store("gt-cur")) {
+      var apply = function () { if (GT.setCurrency) GT.setCurrency(cur); };
+      if (GT.setCurrency) apply(); else document.addEventListener("DOMContentLoaded", apply);
+    }
+    paintChip();
+    document.dispatchEvent(new CustomEvent("gt:country", { detail: c }));
+  }
+
+  /* Country and currency chip in the dock: always visible, opens the picker */
+  var chip;
+  function paintChip() {
+    if (!chip) return;
+    var c = GT.getCountry();
+    var cur = store("gt-cur") || (c && C2C[c]) || (GT.config && GT.config.defaultCurrency) || "USD";
+    chip.querySelector("b").textContent = cur;
+    chip.setAttribute("aria-label", "Country and currency: " + (c ? GT.countryName(c, "en") + ", " : "") + cur + ". Change");
+  }
+  function buildChip() {
+    var dock = document.querySelector(".lang-dock");
+    if (!dock) return;
+    chip = document.createElement("button");
+    chip.type = "button"; chip.className = "geo-chip";
+    chip.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="9.5" r="2.5" fill="currentColor"/></svg><b></b>';
+    chip.addEventListener("click", function () { hideHint(true); openPicker(); });
+    dock.insertBefore(chip, dock.firstChild);
+    paintChip();
+    document.addEventListener("gt:cur", paintChip);
+  }
+
+  /* The hint: appears after the visitor has had time to look, never blocks, shown once */
+  var hint;
+  function hideHint(seen) {
+    if (seen) store("gt-geo-hint", "1");
+    if (!hint) return;
+    hint.classList.remove("on");
+    var h = hint; hint = null;
+    setTimeout(function () { if (h.parentNode) h.parentNode.removeChild(h); }, 400);
+    var d = document.querySelector(".lang-dock"); if (d) { d.classList.add("geo-pulse"); setTimeout(function () { d.classList.remove("geo-pulse"); }, 2400); }
+  }
+  function showHint() {
+    if (hint || store("gt-geo-hint") || store("gt-country") || document.querySelector(".lang-modal")) return;
+    var c = GT.getCountry(), cur = store("gt-cur") || (c && C2C[c]) || "USD";
+    var name = c ? GT.countryName(c, GT.lang || "en") : "";
+    hint = document.createElement("div");
+    hint.className = "geo-hint"; hint.setAttribute("role", "status");
+    if (LANGS[GT.lang] && LANGS[GT.lang].rtl) hint.setAttribute("dir", "rtl");
+    hint.innerHTML = '<span class="geo-hint-ic" aria-hidden="true"><i></i></span><div class="geo-hint-tx"><strong></strong><span></span></div>' +
+      '<button type="button" class="geo-hint-go"></button><button type="button" class="geo-hint-x" aria-label="Close">&times;</button>';
+    hint.querySelector("strong").textContent = c ? GT.t("hint_on", { c: name, cur: cur }) : GT.t("hint_off");
+    hint.querySelector(".geo-hint-tx span").textContent = c ? GT.t("hint_on_sub") : GT.t("hint_off_sub");
+    hint.querySelector(".geo-hint-go").textContent = c ? GT.t("hint_change") : GT.t("hint_choose");
+    hint.querySelector(".geo-hint-go").addEventListener("click", function () { hideHint(true); openPicker(); });
+    hint.querySelector(".geo-hint-x").addEventListener("click", function () { hideHint(true); });
+    document.body.appendChild(hint);
+    requestAnimationFrame(function () { requestAnimationFrame(function () { if (hint) hint.classList.add("on"); }); });
+    setTimeout(function () { hideHint(true); }, 14000);
+  }
+  function scheduleHint() {
+    if (store("gt-geo-hint") || store("gt-country")) return;
+    var fired = false;
+    function go() { if (fired) return; fired = true; window.removeEventListener("scroll", onScroll); showHint(); }
+    function onScroll() { if ((window.scrollY || 0) > window.innerHeight * 0.9) go(); }
+    window.addEventListener("scroll", onScroll, { passive: true });
+    setTimeout(go, 9000);
+  }
+
   function init() {
     buildToggle();
+    buildChip();
     var saved = store("gt-lang");
     GT.applyLang(PAGE_LANG || saved || "en");
-    if (!PAGE_LANG && !GT.getCountry()) {
-      var c = GT.detectCountry();
-      // Ask on first visit when we would offer a different language, and always on the vault page
-      if ((C2L[c] && C2L[c] !== "en") || document.documentElement.hasAttribute("data-i18n-full")) setTimeout(function () { openPicker(true); }, 700);
+    if (!store("gt-country")) {
+      if (store("gt-country-auto")) { personalise(store("gt-country-auto")); scheduleHint(); }
+      else detectByIP().then(function (c) { if (c) personalise(c); scheduleHint(); });
     }
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init); else init();

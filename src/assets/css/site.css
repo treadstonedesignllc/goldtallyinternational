@@ -947,3 +947,25 @@ html[dir=rtl] .prose ul,html[dir=rtl] .prose ol{padding-left:0;padding-right:1.3
 @media (max-width:640px){.hdr-tools .lang-sw{display:none}.nav .nav-lang{display:block}}
 /* guide "what next" block (A22) */
 .prose .whatnext ul{margin:.4em 0 0;padding-left:1.1em}.prose .whatnext li{margin:.35em 0}.prose .whatnext p{margin:0}
+/* Country chip in the dock and the first-visit country hint (no blocking dialog) */
+.geo-chip{border:0;background:transparent;color:#EFE8D8;cursor:pointer;min-height:46px;display:flex;align-items:center;gap:6px;padding:0 12px 0 14px;font:700 14px var(--sans);letter-spacing:.02em;border-inline-end:1px solid #3A362E}
+.geo-chip svg{width:17px;height:17px;color:var(--gold)}
+.geo-chip:hover{background:#24211B}
+.lang-dock.geo-pulse{animation:geoPulse 1.2s ease-out 2}
+@keyframes geoPulse{0%{box-shadow:0 0 0 0 rgba(212,160,23,.55),0 14px 30px -10px rgba(0,0,0,.55)}100%{box-shadow:0 0 0 16px rgba(212,160,23,0),0 14px 30px -10px rgba(0,0,0,.55)}}
+.geo-hint{position:fixed;z-index:75;bottom:76px;inset-inline-end:16px;width:min(380px,calc(100vw - 32px));display:grid;grid-template-columns:auto 1fr auto;grid-template-areas:"ic tx x" "ic go go";gap:6px 14px;align-items:start;padding:16px 16px 16px 16px;background:#14120E;color:#EFE8D8;border:1px solid #3A362E;border-top:3px solid var(--gold);border-radius:16px;box-shadow:0 24px 50px -18px rgba(0,0,0,.7);opacity:0;transform:translateY(18px) scale(.98);transition:opacity .35s ease,transform .45s cubic-bezier(.2,.9,.3,1.2);pointer-events:none}
+.geo-hint.on{opacity:1;transform:none;pointer-events:auto}
+.geo-hint-ic{grid-area:ic;width:42px;height:42px;border-radius:12px;background:radial-gradient(circle at 30% 30%,#F3CD5B,#B8860B);display:grid;place-items:center;position:relative}
+.geo-hint-ic i{width:12px;height:12px;border-radius:50% 50% 50% 0;background:#14120E;transform:rotate(-45deg);animation:geoDrop 1.6s cubic-bezier(.3,1.4,.5,1) infinite}
+.geo-hint-ic::after{content:"";position:absolute;inset:0;border-radius:12px;border:2px solid #F3CD5B;animation:geoRing 1.6s ease-out infinite}
+@keyframes geoDrop{0%{transform:translateY(-6px) rotate(-45deg)}40%,100%{transform:translateY(0) rotate(-45deg)}}
+@keyframes geoRing{0%{opacity:.9;transform:scale(1)}100%{opacity:0;transform:scale(1.45)}}
+.geo-hint-tx{grid-area:tx;display:grid;gap:4px;min-width:0}
+.geo-hint-tx strong{font:700 15.5px/1.3 var(--sans);color:#fff}
+.geo-hint-tx span{font:400 13.5px/1.45 var(--sans);color:#B9B09E}
+.geo-hint-go{grid-area:go;justify-self:start;margin-top:6px;border:0;border-radius:999px;background:var(--gold);color:#14120E;font:700 14px var(--sans);padding:10px 16px;min-height:42px;cursor:pointer}
+.geo-hint-go:hover{filter:brightness(1.08)}
+.geo-hint-x{grid-area:x;border:0;background:transparent;color:#B9B09E;font-size:22px;line-height:1;width:32px;height:32px;border-radius:8px;cursor:pointer;margin:-6px -6px 0 0}
+.geo-hint-x:hover{background:#24211B;color:#fff}
+@media (max-width:560px){.geo-hint{bottom:72px;inset-inline-end:12px;width:calc(100vw - 24px)}}
+@media (prefers-reduced-motion:reduce){.geo-hint,.geo-hint-ic i,.geo-hint-ic::after,.lang-dock.geo-pulse{animation:none;transition:none}}
