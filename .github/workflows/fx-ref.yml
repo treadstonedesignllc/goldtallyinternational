@@ -1,0 +1,52 @@
+# Writes src/static/data/fx-ref.json every 6 hours from ExchangeRate-API (the same free source the site uses live),
+# so price pages show real figures in every currency to crawlers that do not run scripts.
+# Commits only when the build, the checks and the calculator tests all pass. Default GITHUB_TOKEN only. (A23)
+name: FX reference rates
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fx-ref
+  cancel-in-progress: false
+
+jobs:
+  fx-ref:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Install esbuild (same version the agents build with, so minified output matches)
+        run: npm install -g --no-audit --no-fund esbuild@0.28.2
+      - name: Fetch rates
+        run: curl -fsS --max-time 30 -o "$RUNNER_TEMP/fx.json" https://open.er-api.com/v6/latest/USD
+      - name: Write, build, check, commit and push
+        run: |
+          git config user.name "Gold Tally FX"; git config user.email "fx@goldtallyinternational.com"
+          # Each try starts from the newest main, so agent commits to dist/ never cause rebase conflicts.
+          for i in 1 2 3; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 tools/fx_ref.py "$RUNNER_TEMP/fx.json"
+            python3 build/build.py
+            python3 tools/check.py
+            node tests/calc.test.js
+            if [ -z "$(git status --porcelain)" ]; then echo "No change"; exit 0; fi
+            git add -A src/static/data/fx-ref.json dist
+            git commit -qm "A23 fx-ref: $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push -q origin HEAD:main && exit 0
+            sleep 15
+          done
+          echo "Push failed after 3 tries"; exit 1

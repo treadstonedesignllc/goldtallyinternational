@@ -71,6 +71,7 @@ def main():
     try:
         with sync_playwright() as p:
             b = p.chromium.launch()
+            measure(b, PAGES[0])  # warm-up: the first cold load in a fresh browser runs slow and skewed the first page
             for path in PAGES:
                 runs = [measure(b, path) for _ in range(3)]
                 med = lambda k: statistics.median(r[k] for r in runs)
