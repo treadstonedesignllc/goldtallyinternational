@@ -9,11 +9,11 @@ guide("21k-gold-explained", "21K gold explained: purity, price and where it is s
 <h2>What 21 karat means</h2>
 <p>Karats count gold in parts of 24. 21 out of 24 is 0.875, which is why 21K gold is stamped 875: 875 parts of pure gold in every 1,000. The other 12.5% is usually copper and silver. Copper gives a slightly warmer colour and makes the metal harder.</p>
 {tbl(["Karat", "Pure gold", "Price per gram (example)", "Gold compared with 21K"], _cmp, "21K compared with other karats")}
-<p>A gram of 22K contains about 4.8% more gold than a gram of 21K, and a gram of 18K about 14% less. That difference carries straight through to the price.</p>
+<p>A gram of 22K contains about 4.8% more gold than a gram of 21K, and a gram of 18K about 14% less. That difference carries straight through to the price. For the full scale from 24K to 9K, see <a href="/guides/gold-karats-explained/">gold karats explained</a>.</p>
 
 <h2>Where 21K is the standard</h2>
 <ul>
-<li><strong>Saudi Arabia:</strong> 21K is the most common karat for everyday and bridal jewellery, and it is the karat most people mean when they ask about the gold price. The <a href="/gold-price/sar/">gold price in Saudi Arabia</a> page shows 21K per gram in riyals.</li>
+<li><strong>Saudi Arabia:</strong> 21K is the most common karat for everyday and bridal jewellery, and it is the karat most people mean when they ask about the gold price. The <a href="/gold-price/sar/">gold price in Saudi Arabia</a> page shows 21K per gram in riyals, and <a href="/guides/how-to-buy-gold-in-saudi-arabia/">how to buy gold in Saudi Arabia</a> covers VAT, marks and invoices.</li>
 <li><strong>Egypt:</strong> 21K is the most widely traded jewellery standard, especially for traditional and bridal pieces, alongside 18K. See the <a href="/gold-price/egp/">gold price in Egypt</a>.</li>
 <li><strong>UAE and the rest of the Gulf:</strong> 21K sits beside 22K and 18K in most shops. The Dubai Jewellery Group publishes a daily 21K rate along with its other karats.</li>
 <li><strong>Elsewhere:</strong> 21K is uncommon in Europe and North America, so pieces bought in the Gulf often surprise buyers abroad. In the Philippines, 21K jewellery brought home from the Gulf is often called "Saudi gold".</li>

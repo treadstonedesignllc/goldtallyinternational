@@ -26,7 +26,7 @@ guide("how-to-buy-gold-coins", "How to buy gold coins: bullion coins compared", 
 <h2>Bullion coins and collector coins</h2>
 <ul>
 <li><strong>Bullion coins</strong> are made in large numbers and priced close to their gold value.</li>
-<li><strong>Proof and limited edition coins</strong> have special finishes, low mintages and presentation boxes, and sell for well above their gold value. Dealers buying them back may pay only the gold value.</li>
+<li><strong>Proof and limited edition coins</strong> have special finishes, low mintages and presentation boxes, and sell for well above their gold value. Dealers buying them back may pay only the gold value; see <a href="/guides/how-to-sell-gold-coins/">how to sell gold coins</a>.</li>
 <li><strong>Older coins</strong> such as historic sovereigns may carry a numismatic premium that depends on date and condition.</li>
 </ul>
 
@@ -41,7 +41,7 @@ guide("how-to-buy-gold-coins", "How to buy gold coins: bullion coins compared", 
 </ul>
 
 <h2>Where to buy</h2>
-<p>Buy from the issuing mint, a bank or an established bullion dealer. Avoid buying bullion coins from auction sites or individuals unless you can test them, because counterfeit coins exist. Our guide on <a href="/guides/how-to-buy-gold-online-safely/">buying gold online safely</a> explains how to check a dealer.</p>
+<p>Buy from the issuing mint, a bank or an established bullion dealer. Avoid buying bullion coins from auction sites or individuals unless you can test them, because counterfeit coins exist. Our guide on <a href="/guides/how-to-buy-gold-online-safely/">buying gold online safely</a> explains how to check a dealer. Our country guides cover local tax and dealer rules for coin buyers in <a href="/guides/how-to-buy-gold-in-the-uk/">the UK</a>, <a href="/guides/how-to-buy-gold-in-the-usa/">the US</a>, <a href="/guides/how-to-buy-gold-in-canada/">Canada</a> and <a href="/guides/how-to-buy-gold-in-australia/">Australia</a>.</p>
 
 <h2>Checking a coin</h2>
 <ol>

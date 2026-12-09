@@ -49,7 +49,7 @@ guide("how-to-spot-fake-gold-bars", "How to spot fake gold bars and coins", "Spo
 <li>Contact the seller and your payment provider. Card payments can sometimes be disputed.</li>
 <li>Report the seller to the platform you used and to consumer protection or police authorities in your country.</li>
 </ol>
-<p>For buying safely in the first place, read <a href="/guides/how-to-buy-gold-bars/">how to buy gold bars</a> and <a href="/guides/how-to-buy-gold-online-safely/">how to buy gold online safely</a>.</p>''',
+<p>Fake bars are often sold as part of a wider scam; <a href="/guides/how-to-avoid-gold-scams/">gold scams</a> describes the common schemes and where to report them. For buying safely in the first place, read <a href="/guides/how-to-buy-gold-bars/">how to buy gold bars</a> and <a href="/guides/how-to-buy-gold-online-safely/">how to buy gold online safely</a>.</p>''',
       faqs=[("Can a magnet detect fake gold?", "A magnet catches fakes made with magnetic metals such as steel, but not tungsten, lead, copper or brass, which are not magnetic."),
             ("Why are fake gold bars made with tungsten?", "Tungsten's density is almost the same as gold's, so a tungsten core wrapped in gold can have the right weight and size."),
             ("Does an XRF test detect tungsten filled bars?", "Not reliably. XRF reads the surface, so a thick gold layer can hide a core. Conductivity verifiers or ultrasound are used to check inside."),

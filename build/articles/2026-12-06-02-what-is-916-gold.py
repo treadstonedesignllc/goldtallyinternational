@@ -6,7 +6,7 @@ guide("what-is-916-gold", "What is 916 gold? The 22K hallmark explained", "916 g
 <p><strong>916 gold is 22 karat gold.</strong> The number means 916 parts of pure gold in every 1,000, or 91.6%. The remaining 8.4% is other metals, usually copper and silver, which make the gold harder and adjust its colour. If a ring, chain or bangle is stamped 916, it is being sold as 22K.</p>
 
 <h2>Where the number 916 comes from</h2>
-<p>Karats measure gold in parts of 24. 22 karat means 22 parts gold out of 24, and 22 divided by 24 is 0.9167. Hallmarks express purity in parts per thousand, so 0.9167 becomes 916 (some markets round it to 917). Both describe the same alloy.</p>
+<p>Karats measure gold in parts of 24. 22 karat means 22 parts gold out of 24, and 22 divided by 24 is 0.9167. Hallmarks express purity in parts per thousand, so 0.9167 becomes 916 (some markets round it to 917). Both describe the same alloy. <a href="/guides/gold-karats-explained/">Gold karats explained</a> sets out the same sum for every karat from 24K to 9K.</p>
 {tbl(["Hallmark", "Karat", "Pure gold"], [["999 or 995", "24K", "99.9% or 99.5%"], ["958", "23K", "95.8%"], ["916", "22K", "91.6%"], ["875", "21K", "87.5%"], ["750", "18K", "75%"], ["585", "14K", "58.5%"], ["375", "9K", "37.5%"]], "Hallmark numbers and karats")}
 <p>For any other purity, the <a href="/tools/karat-purity-converter/">karat and purity converter</a> gives the percentage, the hallmark and the value per gram.</p>
 
@@ -15,7 +15,9 @@ guide("what-is-916-gold", "What is 916 gold? The 22K hallmark explained", "916 g
 <li><strong>India:</strong> hallmarked 22K jewellery carries the BIS logo, the purity grade written as 22K916, and a six digit HUID code that is unique to the piece. Since 1 April 2023, hallmarked gold jewellery sold in India must carry a HUID. Our guide on <a href="/guides/check-bis-hallmark-huid/">checking a BIS hallmark and HUID</a> shows how to verify it.</li>
 <li><strong>UAE and the Gulf:</strong> 22K jewellery is usually stamped 916 or 22K, often with the maker's or shop's mark.</li>
 <li><strong>United Kingdom:</strong> 22 carat is one of the legal standards and carries the 916 fineness mark inside a hallmark struck by an assay office.</li>
-<li><strong>Elsewhere:</strong> many jewellers stamp 916 or 22K without an independent assay. A stamp on its own is the maker's claim, so buy from sellers who give a written invoice stating the karat.</li>
+<li><strong>Malaysia:</strong> under the Trade Descriptions rules, gold articles must be marked with their fineness in numbers, such as 916 or 999. See <a href="/guides/how-to-buy-gold-in-malaysia/">how to buy gold in Malaysia</a>.</li>
+<li><strong>Turkey:</strong> 22 karat gold is sold as 22 ayar, including the bilezik bracelets many families buy. See <a href="/guides/how-to-buy-gold-in-turkey/">how to buy gold in Turkey</a>.</li>
+<li><strong>Elsewhere:</strong> many jewellers stamp 916 or 22K without an independent assay. A stamp on its own is the maker's claim, so buy from sellers who give a written invoice stating the karat. <a href="/guides/how-to-buy-gold-in-nigeria/">How to buy gold in Nigeria</a> shows these checks in a market where the stamp is often the only mark.</li>
 </ul>
 
 <h2>What 916 gold is worth</h2>
@@ -24,7 +26,7 @@ guide("what-is-916-gold", "What is 916 gold? The 22K hallmark explained", "916 g
 <p>For today's figure, use the <a href="/tools/gold-value-calculator/">gold value calculator</a> or the <a href="/gold-price/22k/">22K gold price</a> page, which shows the live price per gram, per 10 grams and per tola in 36 currencies.</p>
 
 <h2>Why 22K is so popular for jewellery</h2>
-<p>22K sits at a balance point. It is close enough to pure gold to hold its value well and keep a deep yellow colour, while the small share of other metals makes it firm enough for bangles, chains and wedding sets. In India, Pakistan, Bangladesh and among South Asian buyers in the Gulf, it is the standard karat for traditional jewellery. Pure 24K gold is too soft for most jewellery that is worn every day.</p>
+<p>22K sits at a balance point. It is close enough to pure gold to hold its value well and keep a deep yellow colour, while the small share of other metals makes it firm enough for bangles, chains and wedding sets. In India, Pakistan, Bangladesh and among South Asian buyers in the Gulf, it is the standard karat for traditional jewellery, including most bridal sets (see <a href="/guides/how-to-buy-gold-for-a-wedding/">how to buy gold for a wedding</a>). Pure 24K gold is too soft for most jewellery that is worn every day.</p>
 <p>The trade off is that 22K scratches and bends more easily than 18K or 14K. It is less suited to settings that hold small stones, which is why diamond jewellery is usually made in 18K. Our comparison of <a href="/guides/22k-vs-24k-gold/">22K and 24K gold</a> goes into the differences.</p>
 
 <h2>916 and KDM</h2>

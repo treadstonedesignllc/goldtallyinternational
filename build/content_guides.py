@@ -140,22 +140,22 @@ guide("how-much-is-a-14k-gold-chain-worth", "How much is a 14K gold chain worth?
 guide("22k-vs-24k-gold", "22K vs 24K gold: which should you buy?", "22K vs 24K",
       "How 22K and 24K gold differ in purity, strength, colour, price and resale, and which one suits jewellery, gifts and saving.",
       "karat", 6, EX + f'''
-<p>24K gold is as pure as gold gets in everyday trade. 22K gold is 22 parts gold to 2 parts other metals. That small difference changes how the gold wears, how it looks and what you pay per gram.</p>
+<p>24K gold is as pure as gold gets in everyday trade. 22K gold is 22 parts gold to 2 parts other metals. That small difference changes how the gold wears, how it looks and what you pay per gram. For every karat from 24K down to 9K side by side, see <a href="/guides/gold-karats-explained/">gold karats explained</a>.</p>
 {tbl(["", "24K", "22K"], [["Gold content", "99.9% and above", "91.67%"], ["Hallmark", "999 (bullion also 999.9)", "916"], ["Hardness", "Soft, scratches and bends easily", "Harder, holds shape and settings"],
                           ["Colour", "Deep, rich yellow", "Warm yellow, a shade lighter"], ["Typical use", "Bars, coins, some plain jewellery", "Everyday and bridal jewellery in South Asia and the Gulf"],
                           ["Price per gram (example)", money(g(24)), money(g(22))]], "22K and 24K compared")}
 <h2>Purity and price</h2>
 <p>22K gold contains 91.67% pure gold, so one gram of 22K is worth 91.67% of a gram of 24K. At the example price that is {money(g(22))} against {money(g(24))}, a difference of {money(g(24) - g(22))} per gram. On a 20 gram bangle the metal difference is {money(20 * (g(24) - g(22)))}. Gold Tally International calculates 24K at full purity, because pure gold bars and coins are sold as 999 or finer and priced from the spot price.</p>
 <h2>Strength and wear</h2>
-<p>Pure gold is soft. A 24K ring can pick up scratches and lose its shape with daily wear, and stones are harder to hold securely. The 8.33% of copper, silver or zinc in 22K gold makes it noticeably harder while keeping a deep colour. That is why 22K is the standard for bangles, necklaces and bridal sets across India, Pakistan, Bangladesh and much of the Gulf, while 21K is also widely sold in Saudi Arabia, Egypt and the wider Middle East.</p>
+<p>Pure gold is soft. A 24K ring can pick up scratches and lose its shape with daily wear, and stones are harder to hold securely. The 8.33% of copper, silver or zinc in 22K gold makes it noticeably harder while keeping a deep colour. That is why 22K is the standard for bangles, necklaces and bridal sets across India, Pakistan, Bangladesh and much of the Gulf, while 21K is also widely sold in Saudi Arabia, Egypt and the wider Middle East (see <a href="/guides/21k-gold-explained/">21K gold explained</a>).</p>
 <h2>Colour</h2>
-<p>24K has the deepest yellow. 22K is close, with a touch more warmth from copper. The difference is easy to see side by side and hard to see on its own. Lower karats such as 18K and 14K look paler, or white or rose when alloyed for that purpose.</p>
+<p>24K has the deepest yellow. 22K is close, with a touch more warmth from copper. The difference is easy to see side by side and hard to see on its own. Lower karats such as 18K and 14K look paler, or white or rose when alloyed for that purpose; <a href="/guides/18k-vs-14k-gold/">18K vs 14K gold</a> compares the two.</p>
 <h2>Which is better for saving?</h2>
 <p>If you are buying gold mainly to hold its value, 24K bars and coins usually make more sense. You pay a small premium over spot instead of the making charges that come with jewellery, and when you sell, buyers price bullion close to spot. Jewellery is valued on its gold content when sold back, and the making charge and tax you paid are not usually recovered. Our <a href="/guides/how-jewellery-prices-are-calculated/">guide to jewellery prices</a> shows how large that difference can be.</p>
 <h2>Which is better for jewellery?</h2>
-<p>For pieces you plan to wear often, 22K balances colour and durability. For delicate designs or pieces with stones, 18K is stronger again. 24K jewellery suits occasional wear and gifts where purity matters most.</p>
+<p>For pieces you plan to wear often, 22K balances colour and durability. For delicate designs or pieces with stones, 18K is stronger again. 24K jewellery suits occasional wear and gifts where purity matters most. Pieces sold as gold plated, gold filled or vermeil contain only a thin layer of gold, so they are not priced by karat at all: see <a href="/guides/gold-plated-vs-gold-filled-vs-vermeil/">gold plated vs gold filled vs vermeil</a>.</p>
 <h2>How to check what you are buying</h2>
-<p>Look for the hallmark. In India, hallmarked 22K jewellery carries 22K916 with a six-digit HUID code. In the Gulf and many other markets you will see 916 or 22K. Bars and coins are stamped 999 or 999.9 along with the refiner's mark and, on most bars, the weight. See <a href="/guides/gold-hallmarks-explained/">what hallmarks mean</a>.</p>''',
+<p>Look for the hallmark. In India, hallmarked 22K jewellery carries 22K916 with a six-digit HUID code. In the Gulf and many other markets you will see 916 or 22K; <a href="/guides/what-is-916-gold/">what is 916 gold</a> explains the mark. Bars and coins are stamped 999 or 999.9 along with the refiner's mark and, on most bars, the weight. See <a href="/guides/gold-hallmarks-explained/">what hallmarks mean</a>.</p>''',
       faqs=[("Is 22K gold real gold?", "Yes. 22K gold is 91.67% pure gold, alloyed with small amounts of other metals for strength. It is solid gold, not plated."),
             ("Why is 24K cheaper to sell back than jewellery?", "It is not cheaper. Both are bought back on gold content, but jewellery buyers do not refund the making charges and taxes you paid, so jewellery loses more of its purchase price on resale."),
             ("What is 916 gold?", "916 is the hallmark for 22K gold: 916 parts gold per 1,000, or 91.6% to 91.67% depending on the standard used.")],
@@ -232,13 +232,13 @@ guide("how-jewellery-prices-are-calculated", "How jewellery prices are calculate
 <p>A gold jewellery bill has a few parts, and only one of them is gold. Knowing each part lets you compare shops properly and avoid paying twice for the same thing.</p>
 <p><strong>Total = (weight × gold rate for the karat) + making charge + stones and other charges + tax.</strong></p>
 <h2>1. The gold value</h2>
-<p>Shops display a daily rate per gram (or per 10 grams, or per tola) for each karat. Multiply it by the net weight of gold in the piece. If the piece has stones, the gold weight should be the gross weight minus the stone weight, and a good bill shows both.</p>
+<p>Shops display a daily rate per gram (or per 10 grams, or per tola) for each karat. Multiply it by the net weight of gold in the piece. If the piece has stones, the gold weight should be the gross weight minus the stone weight, and a good bill shows both. The same sum tells you what a piece you already own contains: see <a href="/guides/how-to-calculate-gold-value-at-home/">how to calculate gold value at home</a>, or the worked example in <a href="/guides/how-much-is-a-14k-gold-chain-worth/">how much a 14K gold chain is worth</a>.</p>
 <h2>2. The making charge</h2>
 <p>The making charge pays for design, labour and the shop's margin. It comes in three common forms:</p>
 <ul><li><strong>Percentage of gold value</strong>, common in India and the Gulf. Machine-made chains sit at the low end; handmade and intricate pieces cost more.</li>
 <li><strong>Fixed amount per gram</strong>, common in Dubai and Pakistan, and easy to compare between shops.</li>
 <li><strong>A flat price</strong> for the whole piece.</li></ul>
-<p>Some shops in India also add <strong>wastage</strong> or <strong>value addition</strong>: a percentage of gold said to be lost in manufacturing. Treat it as part of the making charge and add the two together when comparing shops.</p>
+<p>Some shops in India also add <strong>wastage</strong> or <strong>value addition</strong>: a percentage of gold said to be lost in manufacturing. Treat it as part of the making charge and add the two together when comparing shops. Our guide to <a href="/guides/gold-making-charges-explained/">gold making charges</a> shows how to turn each form into one comparable figure.</p>
 <h2>3. Stones and other charges</h2>
 <p>Diamonds, gemstones and certification are priced separately. A hallmarking fee may also appear. None of these are gold, and stones in particular are rarely bought back at the price you paid.</p>
 <h2>4. Tax</h2>
@@ -249,7 +249,7 @@ guide("how-jewellery-prices-are-calculated", "How jewellery prices are calculate
                                       ["VAT", "5% of subtotal", money(jt)], ["<b>Total</b>", "", f"<b>{money(js + jt)}</b>"]], "Jewellery bill example")}
 <p>The effective price is {money((js + jt) / jw)} per gram, {((js + jt) / jg - 1) * 100:.1f}% above the value of the gold. Run your own numbers in the <a href="/tools/jewellery-price-calculator/">jewellery price calculator</a>.</p>
 <h2>What you get back when you sell</h2>
-<p>When you sell or exchange jewellery, the buyer values the gold content at the current rate, then deducts a percentage. The making charge, wastage and tax are not refunded. Some jewellers offer better terms when you exchange old gold for new pieces from the same shop. Ask for the buyback and exchange policy in writing at the time of purchase.</p>
+<p>When you sell or exchange jewellery, the buyer values the gold content at the current rate, then deducts a percentage. The making charge, wastage and tax are not refunded. Some jewellers offer better terms when you exchange old gold for new pieces from the same shop. Ask for the buyback and exchange policy in writing at the time of purchase. These lost costs are the main reason jewellery returns less than bars or coins of the same gold weight: see <a href="/guides/how-to-buy-gold-jewellery-as-an-investment/">is gold jewellery a good investment</a>.</p>
 <h2>How to compare two shops</h2>
 <ol class="steps-list"><li>Check that both quote the same karat and that pieces are hallmarked.</li>
 <li>Compare the gold rate per gram for that karat.</li><li>Convert both making charges to the same basis: total amount for the piece.</li>
@@ -430,7 +430,7 @@ guide("how-to-tell-if-gold-is-real", "How to tell if gold is real", "Is my gold 
       "mark", 6, f'''
 <p>No home test proves that gold is genuine. Home checks can raise doubts or reassure you; a professional test settles the question. Start with the simplest checks and stop if one gives a clear warning.</p>
 <h2>1. Look for a hallmark</h2>
-<p>Find a fineness number such as 375, 585, 750, 916 or 999, or a karat mark such as 14K or 18ct. Marks such as GP, GF, HGE or RGP mean plated or filled. Our <a href="/guides/gold-hallmarks-explained/">hallmark guide</a> explains each mark. A genuine mark is good evidence but can be faked.</p>
+<p>Find a fineness number such as 375, 585, 750, 916 or 999, or a karat mark such as 14K or 18ct. Marks such as GP, GF, HGE or RGP mean plated or filled. Our <a href="/guides/gold-hallmarks-explained/">hallmark guide</a> explains each mark. A genuine mark is good evidence but can be faked. In India, hallmarked jewellery also carries a six character HUID that you can look up: see <a href="/guides/check-bis-hallmark-huid/">how to check a BIS hallmark and HUID</a>.</p>
 <h2>2. Check for wear</h2>
 <p>Look closely at edges, clasps and the inside of rings. A different colour metal showing through suggests plating.</p>
 <h2>3. The magnet check</h2>
@@ -442,6 +442,8 @@ guide("how-to-tell-if-gold-is-real", "How to tell if gold is real", "Is my gold 
 <li><strong>Electronic testers</strong> measure conductivity and are quick and non-destructive.</li>
 <li><strong>XRF analysers</strong> give an exact composition without damage and are the most reliable option.</li></ul>
 <p>Many jewellers and gold buyers will test an item for free or a small fee. Ask for the result in writing before you buy or sell.</p>
+<h2>Bars and coins</h2>
+<p>Investment bars come with their own checks: the refiner's mark, a serial number and, for small bars, a sealed assay card. <a href="/guides/how-to-read-a-gold-assay-card/">How to read a gold assay card</a> explains what the card should show, and <a href="/guides/how-to-spot-fake-gold-bars/">how to spot fake gold bars</a> covers the signs of a counterfeit.</p>
 <p>Fake gold is often sold through scams. <a href="/guides/how-to-avoid-gold-scams/">Gold scams: warning signs and how to avoid them</a> lists the common schemes and where to report them.</p>''',
       faqs=[("Does real gold stick to a magnet?", "No. If a piece is attracted to a magnet, it is not solid gold, though a non-magnetic piece is not proven gold either."),
             ("What is the most reliable gold test?", "An XRF analyser, used by many refiners, assay offices and larger buyers.")],

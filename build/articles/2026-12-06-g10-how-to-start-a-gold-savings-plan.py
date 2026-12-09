@@ -14,7 +14,7 @@ guide("how-to-start-a-gold-savings-plan", "How to start a gold savings plan", "G
 <p>Enter your own amount, currency and period in the <a href="/tools/gold-savings-planner/">gold savings planner</a>. It uses today's price and shows the total grams and value.</p>
 
 <h2>Step 1: set the amount and the goal</h2>
-<p>Decide what you can set aside each month without touching money for bills and emergencies. A goal helps: a weight of gold for a wedding, a sum for zakat planning, or a share of your savings. Gold pays no interest, so the plan's result depends only on the gold price and your costs.</p>
+<p>Decide what you can set aside each month without touching money for bills and emergencies. A goal helps: a weight of gold for a wedding, a sum for zakat planning, or a share of your savings. Gold pays no interest, so the plan's result depends only on the gold price and your costs. If the goal is a share of your savings, <a href="/guides/how-to-diversify-with-gold/">how much gold in a portfolio</a> summarises what published research says about that share.</p>
 
 <h2>Step 2: choose how you will hold it</h2>
 {tbl(["Route", "Good for", "Watch out for"], [
@@ -27,7 +27,7 @@ guide("how-to-start-a-gold-savings-plan", "How to start a gold savings plan", "G
 
 <h2>Step 3: keep the costs down</h2>
 <ul>
-<li><strong>Buy physical gold less often, in larger pieces.</strong> Saving cash monthly and buying a 10 g bar every few months usually costs less per gram than buying a 1 g bar each month.</li>
+<li><strong>Buy physical gold less often, in larger pieces.</strong> Saving cash monthly and buying a 10 g bar every few months usually costs less per gram than buying a 1 g bar each month. <a href="/guides/how-to-invest-in-gold-with-little-money/">Investing in gold with little money</a> compares the cost per gram of small bars, fractional coins and fund units.</li>
 <li><strong>Check fees on funds and apps.</strong> A yearly fee and a spread on every purchase both reduce what you end up with.</li>
 <li><strong>Read jeweller scheme terms.</strong> Some schemes let you buy jewellery at the end of the plan, but making charges and tax still apply. See <a href="/guides/gold-making-charges-explained/">making charges explained</a>.</li>
 <li><strong>Use regulated products.</strong> In India, for example, SEBI has warned that digital gold sold on apps sits outside its oversight. Read <a href="/guides/how-to-buy-gold-online-safely/">buying gold online safely</a>.</li>

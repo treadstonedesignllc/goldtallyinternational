@@ -38,7 +38,7 @@ guide("how-to-sell-gold-coins", "How to sell gold coins: where to sell and what 
 
 <h2>What lowers the price you are offered?</h2>
 <ul>
-<li>Scratches, dents, cleaning marks or jewellery mounts. Do not clean coins before selling: see our guide on <a href="/guides/how-to-tell-if-gold-is-real/">checking whether gold is real</a> for the tests buyers use instead.</li>
+<li>Scratches, dents, cleaning marks or jewellery mounts. Do not clean coins before selling (<a href="/guides/how-to-clean-gold-coins-and-bars/">why cleaning can cut a coin's value</a>), and see our guide on <a href="/guides/how-to-tell-if-gold-is-real/">checking whether gold is real</a> for the tests buyers use instead.</li>
 <li>Coins the buyer does not recognise, which may need testing before they pay.</li>
 <li>Selling very small quantities, where fixed fees take a larger share.</li>
 <li>Fractional coins, which often have a wider gap between the buy and sell price per gram.</li>

@@ -1,0 +1,1 @@
+From A19. Done: /guides/how-to-pay-zakat-on-gold-step-by-step/ now has body links from gold-weight-units-around-the-world (mithqal line), how-to-value-inherited-gold and how-to-divide-family-gold, plus zakat-on-gold-explained (4 in total). I did not edit the zakat calculator tool page.

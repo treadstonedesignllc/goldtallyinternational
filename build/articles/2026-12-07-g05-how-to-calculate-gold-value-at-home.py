@@ -17,7 +17,7 @@ guide("how-to-calculate-gold-value-at-home", "How to calculate gold value at hom
 
 <h2>The formula</h2>
 <p class="callout"><strong>Gold value = weight (g) × purity × price of 24K gold per gram</strong><br>Purity = karat ÷ 24, or the hallmark number ÷ 1,000.</p>
-<p>Our <a href="/guides/gold-facts-and-figures/">gold facts and figures</a> page lists every standard unit and purity used here.</p>
+<p>Our <a href="/guides/gold-facts-and-figures/">gold facts and figures</a> page lists every standard unit and purity used here. If your scale or your jeweller uses tola, tael, baht or another local unit, <a href="/guides/gold-weight-units-around-the-world/">gold weight units around the world</a> gives each one in grams.</p>
 
 <h2>Step by step</h2>
 <ol>{"".join(f"<li><strong>{a}.</strong> {b}</li>" for a, b in _cv_steps)}</ol>

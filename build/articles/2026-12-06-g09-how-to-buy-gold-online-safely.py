@@ -54,6 +54,7 @@ guide("how-to-buy-gold-online-safely", "How to buy gold online safely: dealers, 
 <li>"Investment" schemes promising fixed returns on gold.</li>
 <li>Unsolicited calls or messages urging you to move savings into gold quickly.</li>
 </ul>
+<p><a href="/guides/how-to-avoid-gold-scams/">Gold scams: warning signs and how to avoid them</a> covers these and other schemes, and where to report them.</p>
 <p>Before buying, see what the gold is worth with the <a href="/tools/gold-value-calculator/">gold value calculator</a>, and read <a href="/guides/how-to-buy-physical-gold/">how to buy physical gold</a> for the full process.</p>''',
       faqs=[("Is it safe to buy gold online?", "It can be, from established dealers, mints and regulated platforms. Check the company, compare prices with spot, pay traceably and use insured delivery or allocated storage."),
             ("Is digital gold safe?", "It depends on the provider and regulation. In India, SEBI has said digital gold sold online is outside its oversight. Check who holds the gold, audits, fees and how you can sell."),

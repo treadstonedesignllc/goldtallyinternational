@@ -25,7 +25,7 @@ guide("gold-facts-and-figures", "Gold facts and figures: units, karats, weights 
 
 <h2>Gold weight units in grams</h2>
 {tbl(["Unit", "In grams", "Where it is used"], _units, "Gold weight units")}
-<p>Convert between any of these with the <a href="/tools/gold-unit-converter/">gold unit converter</a>. Our guides to <a href="/guides/tola-to-grams/">tola to grams</a> and the <a href="/guides/troy-ounce-vs-ounce/">troy ounce</a> explain the history.</p>
+<p>Convert between any of these with the <a href="/tools/gold-unit-converter/">gold unit converter</a>. Our guides to <a href="/guides/tola-to-grams/">tola to grams</a> and the <a href="/guides/troy-ounce-vs-ounce/">troy ounce</a> explain the history, and <a href="/guides/gold-weight-units-around-the-world/">gold weight units around the world</a> shows where each unit is used.</p>
 
 <h2>Karat, hallmark and purity</h2>
 {tbl(["Karat", "Hallmark", "Pure gold", "Gold value (example price)"], _k, "Karat purity and hallmarks")}

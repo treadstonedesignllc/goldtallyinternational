@@ -38,7 +38,7 @@ guide("gold-making-charges-explained", "Gold making charges explained: how to co
 
 <h2>What makes the charge higher or lower</h2>
 <ul>
-<li><strong>Design:</strong> machine made chains cost less to make than handmade, filigree or detailed pieces.</li>
+<li><strong>Design:</strong> machine made chains cost less to make than handmade, filigree or detailed pieces. Bridal sets are often the most detailed work a family buys; <a href="/guides/how-to-buy-gold-for-a-wedding/">how to buy gold for a wedding</a> shows how to price a full set.</li>
 <li><strong>Weight:</strong> per gram charges often fall for heavier plain pieces such as bangles and coins.</li>
 <li><strong>Brand:</strong> branded and designer pieces usually carry higher charges than local shops.</li>
 <li><strong>Karat:</strong> 18K and 14K pieces are often more detailed and may carry a higher charge per gram of gold.</li>
@@ -54,7 +54,7 @@ guide("gold-making-charges-explained", "Gold making charges explained: how to co
 </ul>
 
 <h2>Making charges when you sell</h2>
-<p>When you sell or exchange jewellery, you are paid for the gold, not for the making charge. A buyer values the piece on its gold content and deducts a margin. This is why jewellery with a high making charge loses more value at resale than coins or bars, and why it is worth keeping the making charge low on pieces you think of as savings. Read <a href="/guides/how-to-sell-gold-safely/">how to sell gold safely</a> before you sell.</p>
+<p>When you sell or exchange jewellery, you are paid for the gold, not for the making charge. A buyer values the piece on its gold content and deducts a margin. This is why jewellery with a high making charge loses more value at resale than coins or bars, and why it is worth keeping the making charge low on pieces you think of as savings. <a href="/guides/how-to-buy-gold-jewellery-as-an-investment/">Is gold jewellery a good investment?</a> works through what a piece returns after these costs. Read <a href="/guides/how-to-sell-gold-safely/">how to sell gold safely</a> before you sell.</p>
 
 <h2>Questions to ask before you buy</h2>
 <ul>

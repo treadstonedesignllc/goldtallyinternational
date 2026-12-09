@@ -14,7 +14,7 @@ guide("gold-premium-over-spot", "Gold premium over spot: how to compare dealer p
 <p><strong>The premium over spot is how much more than the value of its gold a bar or coin costs.</strong> To calculate it, divide the price by the spot value of the pure gold the item contains, subtract 1 and multiply by 100. It is the single best way to compare dealers and products, because it removes differences in size and karat. Check the buy back price too: the gap between what you pay and what a dealer pays back is your real cost.</p>
 
 <h2>What spot means</h2>
-<p>The spot price is the current wholesale price for one troy ounce of pure gold, usually quoted in US dollars. Our guide <a href="/guides/gold-spot-price-explained/">What is the spot price of gold?</a> explains where it comes from. The <a href="/gold-price/24k/">24K gold price</a> page shows it per gram, tola and ounce in your currency.</p>
+<p>The spot price is the current wholesale price for one troy ounce of pure gold, usually quoted in US dollars. Our guide <a href="/guides/gold-spot-price-explained/">What is the spot price of gold?</a> explains where it comes from, and <a href="/guides/what-moves-the-gold-price/">what moves the gold price</a> covers the interest rates, currency moves and demand behind its changes. The <a href="/gold-price/24k/">24K gold price</a> page shows it per gram, tola and ounce in your currency.</p>
 
 <h2>The formula</h2>
 <p><strong>Premium % = (price ÷ (pure gold weight × spot price per unit) − 1) × 100</strong></p>

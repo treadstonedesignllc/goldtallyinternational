@@ -36,7 +36,7 @@ guide("gold-etfs-explained", "Gold ETFs explained: how to invest in gold without
     ["Selling", "Instant during market hours", "Through a dealer, needs the item"],
     ["Small amounts", "One share or less with some brokers", "Small bars cost more per gram"],
     ["Main risks", "Fund structure, broker, custodian", "Theft, loss, fakes"]], "Gold ETFs compared with physical gold")}
-<p>See <a href="/guides/how-to-buy-physical-gold/">how to buy physical gold</a> for the other side of the comparison and <a href="/guides/how-to-invest-in-gold/">how to invest in gold</a> for all the main routes.</p>
+<p>See <a href="/guides/how-to-buy-physical-gold/">how to buy physical gold</a> for the other side of the comparison and <a href="/guides/how-to-invest-in-gold/">how to invest in gold</a> for all the main routes. If you plan to put in small sums, <a href="/guides/how-to-invest-in-gold-with-little-money/">investing in gold with little money</a> compares the costs at that scale, and <a href="/guides/how-to-diversify-with-gold/">how much gold in a portfolio</a> summarises what published research says about the share of gold in a portfolio.</p>
 
 <h2>How to buy a gold ETF</h2>
 <ol>

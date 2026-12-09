@@ -41,7 +41,7 @@ guide("gold-weight-units-around-the-world", "Gold weight units: tola, tael, baht
 <h2>Sovereign, pawn and mithqal</h2>
 <ul>
 <li><strong>Sovereign or pawn.</strong> In Sri Lanka a sovereign, commonly called a pawuma, means 8 g of gold, and the gold usually traded and pawned is 22 carat, according to The Sunday Times (Sri Lanka). The name comes from the British sovereign coin, which weighs 7.988 g.</li>
-<li><strong>Mithqal.</strong> The mithqal used for gold in Arab and Islamic usage is 4.25 g. It is the basis of the gold dinar and appears in zakat calculations, where 20 mithqal is commonly converted to 85 g. Read <a href="/guides/zakat-on-gold-explained/">zakat on gold explained</a> for how schools differ.</li>
+<li><strong>Mithqal.</strong> The mithqal used for gold in Arab and Islamic usage is 4.25 g. It is the basis of the gold dinar and appears in zakat calculations, where 20 mithqal is commonly converted to 85 g. Read <a href="/guides/zakat-on-gold-explained/">zakat on gold explained</a> for how schools differ, and <a href="/guides/how-to-pay-zakat-on-gold-step-by-step/">how to pay zakat on gold step by step</a> for the working.</li>
 <li><strong>Iranian mesghal.</strong> Iran's gold market uses a different mithqal, the mesghal of about 4.608 g, and quotes it for 18 karat gold, according to the Tehran price site Alanchand.</li>
 </ul>
 
