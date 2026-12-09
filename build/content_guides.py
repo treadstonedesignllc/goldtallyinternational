@@ -648,7 +648,16 @@ def keep_reading(slug):
     if pl and pl[0] not in (f"/guides/{slug}/", "/gold-price/"):
         lis += f'<li>The full guide to {t[1][0].lower() + t[1][1:]}: <a href="{pl[0]}">{pl[1]}</a></li>'
     lis += "".join(f'<li><a href="/guides/{x["slug"]}/">{x["title"]}</a></li>' for x in _related(slug)[:3])
-    return f'<h2>Keep reading</h2><ul>{lis}<li><a href="/gold-price/">Live gold price today in 36 currencies</a></li></ul>'
+    return f'<h2>Keep reading</h2><ul>{lis}<li><a href="/gold-price/">Live gold price today in 36 currencies</a></li></ul>' + WHAT_NEXT
+
+
+# "What next" block for guide readers (A22): points to the tools people come back to. It is an <aside>, so the
+# sitemap content key ignores it and adding or editing it does not change any guide's lastmod.
+WHAT_NEXT = ('<aside class="callout whatnext" aria-label="What next"><p><strong>What next</strong></p><ul>'
+             '<li><a href="/my-gold/">My Gold Vault</a>: add the gold you own once and see what each piece is worth at today\'s price whenever you come back.</li>'
+             '<li><a href="/alerts/">Price alerts</a>: one free email when 24K gold reaches a price per gram you choose.</li>'
+             '<li><a href="/gold-market-signal/">Gold Market Signal</a>: what is moving the gold market, with a sourced brief updated four times a day.</li>'
+             '</ul></aside>')
 
 
 def feed_xml():
