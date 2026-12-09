@@ -42,9 +42,9 @@ guide("how-to-pay-tax-on-selling-gold-in-the-us", "Tax on selling gold in the US
     ["Single", "$48,350", "$533,400", "$533,400"],
     ["Married filing jointly", "$96,700", "$600,050", "$600,050"],
     ["Head of household", "$64,750", "$566,700", "$566,700"],
-    ["Married filing separately", "Not shown here", "$300,000", "$300,000"],
+    ["Married filing separately", "$48,350", "$300,000", "$300,000"],
 ], "2025 long term capital gains thresholds from IRS Topic 409")}
-<p>These thresholds are taxable income figures for the 2025 tax year. They change each year, so check the current figures on IRS Topic 409 before you file. Collectibles gains sit outside these bands and use the 28% maximum.</p>
+<p>These thresholds are taxable income figures for the 2025 tax year. They change each year, so check the current figures on IRS Topic 409 before you file. For the 2026 tax year, Revenue Procedure 2025-32 sets the 0% rate at taxable income up to $49,450 for single filers and married filing separately, $98,900 for married filing jointly and $66,200 for heads of household, and the 15% rate up to $545,500, $306,850, $613,700 and $579,600 respectively. Collectibles gains sit outside these bands and use the 28% maximum.</p>
 
 <h2>Your cost basis: what you can subtract</h2>
 <p>IRS Publication 551 says the basis of property you buy is usually its cost, plus costs of buying it such as commissions. For gold, that means the full price you paid to the dealer, including the premium over spot and any commission or other cost of buying it. The Schedule D instructions ask you to keep records showing the purchase price including commissions. Our guide to the <a href="/guides/gold-premium-over-spot/">premium over spot</a> explains how that premium is made up.</p>
@@ -72,7 +72,7 @@ guide("how-to-pay-tax-on-selling-gold-in-the-us", "Tax on selling gold in the US
 ], "Net investment income tax thresholds from IRS Publication 550")}
 
 <h2>Does a gold dealer report your sale to the IRS?</h2>
-<p>Some sales are reported on Form 1099-B and many are not. The IRS instructions for Form 1099-B say a broker does not need to report a sale of gold, silver, platinum or palladium in a form that is not approved by the Commodity Futures Trading Commission for trading in regulated futures contracts, or a sale of less than the minimum quantity set for such a contract. Sales to the same customer within 24 hours are added together for this test. The instructions give the example of a single gold coin, which is not reportable when every approved contract for gold coins calls for delivery of at least 25 coins.</p>
+<p>Some sales are reported on Form 1099-B and many are not. The IRS instructions for Form 1099-B say a broker does not need to report a sale of gold, silver, platinum or palladium in a form that is not approved by the Commodity Futures Trading Commission for trading in regulated futures contracts, or a sale of less than the minimum quantity set for such a contract. Sales to the same customer within 24 hours are added together for this test. The instructions give the example of a single gold coin, which is not reportable when every approved contract for gold coins calls for delivery of at least 25 coins. The IRS has published a correction saying this coin example is being removed from the 2025 and 2026 instructions; the general rule is unchanged.</p>
 <p>Whether or not a dealer files a 1099-B does not change what you owe. A gain is taxable either way, and you report it yourself. For the practical side of selling, see <a href="/guides/how-to-sell-gold-coins/">how to sell gold coins</a> and <a href="/guides/how-to-sell-gold-bars/">how to sell a gold bar</a>.</p>
 
 <h2>How to report the sale</h2>
@@ -95,4 +95,6 @@ guide("how-to-pay-tax-on-selling-gold-in-the-us", "Tax on selling gold in the US
                ("IRS: Notice 2023-27, Treatment of certain nonfungible tokens as collectibles", "https://www.irs.gov/pub/irs-drop/n-23-27.pdf"),
                ("IRS: Publication 550 (2025), Investment income and expenses", "https://www.irs.gov/pub/irs-pdf/p550.pdf"),
                ("IRS: Instructions for Form 1099-B", "https://www.irs.gov/instructions/i1099b"),
+               ("IRS: Correction to the 2025 and 2026 Instructions for Form 1099-B, sales of precious metals", "https://www.irs.gov/forms-pubs/correction-to-the-2025-and-2026-instructions-for-form-1099-b-page-5-under-sales-of-precious-metals"),
+               ("IRS: Revenue Procedure 2025-32, 2026 inflation adjustments", "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf"),
                ("IRS: Publication 551, Basis of assets", "https://www.irs.gov/publications/p551")])

@@ -26,7 +26,7 @@ guide("how-to-pay-tax-on-selling-gold-in-india", "Tax on selling gold in India: 
 
 <h2>Is gold jewellery a capital asset?</h2>
 <p>Yes. Personal effects such as clothes and furniture are not capital assets, but the Income Tax Department states that jewellery and ornaments of gold, silver and platinum are capital assets even when they are kept for personal use. Selling them can therefore create a capital gain. Physical gold bars and coins are capital assets in the same way. The department's long term capital gains tutorial uses physical gold in its own worked example.</p>
-<p>A few gold products are excluded from the definition of capital asset: the gold bonds issued in 1977 and 1980, Gold Deposit Bonds, and deposit certificates under the Gold Monetisation Scheme, 2016.</p>
+<p>A few gold products are excluded from the definition of capital asset: the gold bonds issued in 1977 and 1980, Gold Deposit Bonds, and deposit certificates under the Gold Monetisation Scheme, 2015.</p>
 
 <h2>Short term or long term: the 24 month rule</h2>
 <p>The holding period decides which rate applies. According to the Income Tax Department, an asset held for more than 24 months is long term, while listed shares, equity fund units and similar listed securities become long term after 12 months. For transfers made before 23 July 2024, the general period was 36 months.</p>
@@ -62,7 +62,7 @@ guide("how-to-pay-tax-on-selling-gold-in-india", "Tax on selling gold in India: 
 
 <h2>Which gold transactions are not treated as a sale?</h2>
 <ul>
-<li><strong>Sovereign Gold Bond redemption.</strong> Redeeming Sovereign Gold Bonds is not a transfer under section 47(viic), so no capital gain arises on redemption. See <a href="/guides/how-to-redeem-sovereign-gold-bonds/">how to redeem Sovereign Gold Bonds</a>.</li>
+<li><strong>Sovereign Gold Bond redemption.</strong> From 1 April 2026, the gain on redemption is exempt only for an individual who subscribed at the original issue and held the bond until maturity (section 70(1)(x) of the Income-tax Act, 2025, as reported by Business Today and NISM). Premature redemption and bonds bought on the exchange are taxed as capital gains. See <a href="/guides/how-to-redeem-sovereign-gold-bonds/">how to redeem Sovereign Gold Bonds</a>.</li>
 <li><strong>Electronic Gold Receipts.</strong> Converting physical gold into an Electronic Gold Receipt, or converting the receipt back into physical gold, is not a transfer under section 47(viid). The holding period of the original gold carries over.</li>
 </ul>
 
@@ -76,8 +76,8 @@ guide("how-to-pay-tax-on-selling-gold-in-india", "Tax on selling gold in India: 
 <p>Show the gain under the head capital gains in your income tax return for the year of the sale, with the dates of purchase and sale, the sale value and the cost. Keep the purchase bill, the sale bill or bank record of the payment, and any valuation report. For hallmark, HUID and GST checks when you buy, read <a href="/guides/how-to-buy-gold-in-india/">how to buy gold in India</a>, and for getting a fair price when you sell, read <a href="/guides/how-to-get-the-best-price-selling-gold-jewellery/">the best place to sell gold jewellery</a>.</p>''',
       faqs=[("How much tax do I pay on selling gold in India?", "For transfers on or after 23 July 2024, gold held more than 24 months is taxed at 12.5% on the gain, without indexation, plus cess. Gold held for 24 months or less is taxed at your normal slab rates."),
             ("Is there tax on selling inherited gold?", "Tax is due on the gain when you sell it. The cost is the previous owner's cost, and their holding period counts towards yours, so the gain is usually long term."),
-            ("Can I still use indexation on gold?", "Not for gold transferred on or after 23 July 2024. The Income Tax Department keeps indexation for transfers after that date only for land or buildings held by resident individuals and HUFs."),
-            ("Is the gain on Sovereign Gold Bonds taxable on redemption?", "Redemption of Sovereign Gold Bonds is not treated as a transfer under section 47(viic) of the 1961 Act, so no capital gain arises on redemption."),
+            ("Can I still use indexation on gold?", "Not for gold transferred on or after 23 July 2024. The Income Tax Department keeps indexation for transfers after that date only for land or buildings acquired before 23 July 2024 by resident individuals and HUFs, who pay the lower of the tax with and without indexation."),
+            ("Is the gain on Sovereign Gold Bonds taxable on redemption?", "From 1 April 2026, only if you subscribed at the original issue and held the bond until maturity. Premature redemption, even after the fifth year, and bonds bought on the exchange give a taxable capital gain."),
             ("Is gold jewellery I wear taxed when I sell it?", "Yes, a gain can be taxed. The Income Tax Department treats gold, silver and platinum jewellery as capital assets even when kept for personal use.")],
       tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/gold-price/inr/", "Gold price in India today"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator")],
       keyfigs=[("Long term after", "24 months"), ("Long term rate", "12.5%"), ("Rule in force from", "23 July 2024")],
@@ -87,4 +87,7 @@ guide("how-to-pay-tax-on-selling-gold-in-india", "Tax on selling gold in India: 
                ("Income Tax Department: Tax on short-term capital gains", "https://www.incometaxindia.gov.in/w/tax-on-short-term-capital-gains%E2%80%8B"),
                ("Income Tax Department: Income under the head capital gains", "https://incometaxindia.gov.in/Documents/Left%20Menu/income-from-capital-gains.htm"),
                ("Income Tax Department: Capital gains", "https://incometaxindia.gov.in/w/capital-gain"),
-               ("Income Tax Department: Income-tax Act, 2025 comes into force from 1 April 2026 (press release)", "https://www.incometaxindia.gov.in/documents/d/guest/press-release-income-tax-act-2025-comes-into-force-from-01-april-2026-pdf")])
+               ("Income Tax Department: Income-tax Act, 2025 comes into force from 1 April 2026 (press release)", "https://www.incometaxindia.gov.in/documents/d/guest/press-release-income-tax-act-2025-comes-into-force-from-01-april-2026-pdf"),
+               ("Business Today: SGB exemption limited to original subscribers held to maturity, from 1 April 2026", "https://www.businesstoday.in/personal-finance/investment/story/up-to-39-tax-on-sgb-gains-investors-face-up-tough-tax-trap-after-budget-2026-clarifies-exemption-rules-514178-2026-02-02"),
+               ("NISM: How Budget 2026 changes Sovereign Gold Bond taxation", "https://www.nism.ac.in/blog/how-budget-2026-changes-sovereign-gold-bond-sgb-taxation")],
+      corrections=[("2026-12-10", "Updated Sovereign Gold Bond redemption to the rule in force from 1 April 2026, corrected the Gold Monetisation Scheme year to 2015 and narrowed the indexation answer to land or buildings acquired before 23 July 2024.")])

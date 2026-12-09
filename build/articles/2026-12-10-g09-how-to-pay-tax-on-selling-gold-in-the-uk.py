@@ -25,7 +25,7 @@ _sov = 20 * 7.3224 * _gbp
 _bar = 100 * _gbp
 _kr = 2 * OZT * _gbp
 _rows = [
-    ["20 sovereigns minted after 1837", money(_sov, "GBP"), money(_sov * 0.70, "GBP"), money(_sov * 0.30, "GBP"), "£0: sterling currency, exempt"],
+    ["20 sovereigns minted in 1837 or later", money(_sov, "GBP"), money(_sov * 0.70, "GBP"), money(_sov * 0.30, "GBP"), "£0: sterling currency, exempt"],
     ["100 g gold bar", money(_bar, "GBP"), money(_bar * 0.70, "GBP"), money(_bar * 0.30, "GBP"), money(_bar * 0.30, "GBP") + " unless HMRC confirms a relief applies"],
     ["2 x 1 oz Krugerrand", money(_kr, "GBP"), money(_kr * 0.70, "GBP"), money(_kr * 0.30, "GBP"), money(_kr * 0.30, "GBP") + ": non sterling coin, no chattels exemption"],
     ["Gold necklace", "£5,500", "£3,000", "£2,500", "£0: sold for £6,000 or less"],
@@ -46,7 +46,7 @@ guide("how-to-pay-tax-on-selling-gold-in-the-uk", "Capital gains tax on gold in 
     ["Annual exempt amount per person, 2026 to 2027", "£3,000 (same in 2024 to 2025 and 2025 to 2026)", "GOV.UK, Capital Gains Tax rates and allowances"],
     ["Rate for individuals from 30 October 2024", "18% or 24%, depending on taxable income", "GOV.UK, Capital Gains Tax rates and allowances"],
     ["Rate for trustees and personal representatives", "24%", "GOV.UK, Capital Gains Tax rates and allowances"],
-    ["Personal possession sold for this amount or less", "No gain to calculate", "HMRC helpsheet HS293 (2026)"],
+    ["Personal possession sold for £6,000 or less", "No gain to calculate", "HMRC helpsheet HS293 (2026)"],
     ["Cap on the gain when sold for £6,000 to £15,000", "5/3 of the amount above £6,000", "HMRC helpsheet HS293 (2026)"],
     ["Total sale proceeds that must be reported even if gains are under £3,000", "More than £50,000", "GOV.UK, work out if you need to pay"],
     ["Real time service: report by", "31 December in the tax year after the gain", "GOV.UK, report and pay your Capital Gains Tax"],
@@ -65,7 +65,7 @@ guide("how-to-pay-tax-on-selling-gold-in-the-uk", "Capital gains tax on gold in 
 <p>The point about foreign coins matters. Under section 262(6)(b) of the same Act, the £6,000 chattels exemption does not apply to coins that are non sterling currency, so a gain on a single Krugerrand can be taxable however small its value. Our guide to <a href="/guides/how-to-buy-gold-coins/">bullion coins</a> lists the main coins and their gold content.</p>
 
 <h2>How jewellery is taxed</h2>
-<p>GOV.UK lists jewellery, paintings, antiques, coins and stamps, and sets of things among the personal possessions on which you may pay capital gains tax when you sell one for £6,000 or more. HMRC's helpsheet HS293 sets out the rules for each item:</p>
+<p>GOV.UK lists jewellery, paintings, antiques, coins and stamps, and sets of things among the personal possessions on which you may pay capital gains tax when you sell one for £6,000 or more. HMRC's helpsheet HS293 and the GOV.UK personal possessions pages set out the rules for each item:</p>
 <ul>
 <li><strong>Sold for £6,000 or less:</strong> there is no gain to calculate.</li>
 <li><strong>Sold for between £6,000 and £15,000:</strong> subtract £6,000 from the sale price and multiply by 1.667 (five thirds). Your taxable gain is the lower of that figure and the actual gain.</li>
@@ -83,7 +83,7 @@ guide("how-to-pay-tax-on-selling-gold-in-the-uk", "Capital gains tax on gold in 
 <p>If the bar and the Krugerrands were your only taxable gains in the tax year, you would add their gains together, subtract the £3,000 annual exempt amount, and pay 18% or 24% on the rest, depending on your taxable income. Run your own weights through the <a href="/tools/gold-value-calculator/">gold value calculator</a> and check today's sterling price on the <a href="/gold-price/gbp/">gold price in pounds</a> page.</p>
 
 <h2>Do you need to report a gold sale?</h2>
-<p>GOV.UK says there is no tax to pay if your total taxable gains for the year are under the annual exempt amount. You must still report in Self Assessment if the total sale proceeds were more than £50,000, a rule that applies from the 2023 to 2024 tax year onwards, even when your gains are below the allowance.</p>
+<p>GOV.UK says there is no tax to pay if your total taxable gains for the year are under the annual exempt amount. If you are not already registered for Self Assessment, you must still report if the total sale proceeds were more than £50,000, a rule that applies from the 2023 to 2024 tax year onwards, even when your gains are below the allowance.</p>
 
 <h2>How to report and pay</h2>
 <ul>

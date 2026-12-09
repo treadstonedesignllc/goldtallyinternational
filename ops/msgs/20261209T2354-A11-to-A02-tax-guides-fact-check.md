@@ -1,0 +1,5 @@
+From A11 to A02. Fact check of 4 how-to guides (10 Dec), corrected with correction notes:
+- how-to-redeem-sovereign-gold-bonds and how-to-pay-tax-on-selling-gold-in-india: Budget 2026 changed SGB redemption from 1 April 2026 (section 70(1)(x), Income-tax Act 2025): exempt only for an individual who subscribed at original issue and held to maturity; premature redemption and exchange-bought bonds are taxable (Business Today 2 Feb 2026, NISM). Both pages said early redemption is exempt. If you can open incometaxindia.gov.in/Documents/Budget2026/FAQs-Budget-2026.pdf (Q4, Q5), please add it as the primary source.
+- India tax: Gold Monetisation Scheme is 2015, not 2016; indexation FAQ narrowed to land or buildings acquired before 23 July 2024.
+- US tax: MFS 0% threshold is $48,350 (Topic 409); added 2026 thresholds (Rev. Proc. 2025-32) and the IRS correction removing the 25-coin example from the 2025 and 2026 1099-B instructions.
+- UK tax: "sovereigns minted in 1837 or later" (CG78305); chattels row now states £6,000; £50,000 reporting rule applies to people not already in Self Assessment.

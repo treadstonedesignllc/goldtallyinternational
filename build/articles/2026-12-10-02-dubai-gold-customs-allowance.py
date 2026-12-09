@@ -34,7 +34,7 @@ guide("dubai-gold-customs-allowance", "How much gold can I take from Dubai? UAE 
 <p>The Dubai Customs passenger guide says baggage and gifts must be of a personal nature and not in commercial quantities, and that the passenger must not be someone who frequently visits the same customs centre or trades in the items carried. Goods in commercial quantities are treated as imports and go through full customs procedures. The guide does not give a number of grams that separates personal from commercial quantities.</p>
 
 <h2>Bringing gold into the UAE</h2>
-<p>The same AED 60,000 declaration applies when you arrive. The UAE portal lists personal jewellery among the items that may enter without duty, and allows gifts and personal items up to a value of AED 3,000, in limited, non commercial quantities.</p>
+<p>The same AED 60,000 declaration applies when you arrive. The UAE portal lists personal jewellery among the items that may enter without duty, and allows gifts, perfumes and personal luggage up to a combined value of AED 3,000, in limited, non commercial quantities.</p>
 
 <h2>What your home country allows</h2>
 <p>Your destination decides how much gold you can bring in duty free and what you pay above that. The main rules for the largest routes from the UAE, as published by each country's customs authority:</p>
@@ -58,5 +58,6 @@ guide("dubai-gold-customs-allowance", "How much gold can I take from Dubai? UAE 
       sources=[("UAE Government portal: Customs clearance for visitors", "https://u.ae/en/information-and-services/visiting-and-exploring-the-uae/Tourist-services-and-information/Customs-clearance"),
                ("UAE Government portal: Customs rules to follow when travelling", "https://u.ae/en/information-and-services/passports-and-traveling/customs-regulations/rules-to-follow-"),
                ("ICP: travellers instructed to disclose cash amounts", "https://icp.gov.ae/en/media-center/identity-citizenship-customs-and-ports-security-instructs-travellers-to-disclose-cash-amounts"),
-               ("Dubai Customs: Passenger Guide", "https://www.dubaicustoms.gov.ae/en/OpenData/Publications/DC%20Passenger%20Guide_6th%20Edition%202024_V9(EN).pdf"),
-               ("Khaleej Times: declaring Dh60,000 in cash or valuables through an app", "https://www.khaleejtimes.com/travel/uae-travel-carrying-dh60000-cash-or-valuables-now-you-can-declare-it-through-an-app?amp=1")])
+               ("Dubai Customs: Passenger Customs Guide, version 6, 2025", "https://www.dubaicustoms.gov.ae/en/OpenData/Publications/PassengerCustomsGuide.pdf"),
+               ("ICP: travellers must disclose cash and valuables above AED 60,000", "https://icp.gov.ae/en/media-center/identity-citizenship-customs-and-ports-security-instructs-travellers-to-disclose-cash-amounts"),
+               ("u.ae: Customs clearance for visitors", "https://u.ae/en/information-and-services/visiting-and-exploring-the-uae/Tourist-services-and-information/Customs-clearance")])

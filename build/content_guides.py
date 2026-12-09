@@ -317,7 +317,7 @@ zp = 100 * 0.9167; zv = zp * g(); zn = 85 * g(); zs = 595 * SILVER / OZT
 guide("zakat-on-gold-explained", "Zakat on gold explained", "Zakat on gold",
       "How zakat on gold is calculated: the gold and silver nisab, the 2.5% rate, the lunar year, jewellery you wear, and a full worked example.",
       "zakat", 8, f'''
-<p><strong>Zakat on gold is 2.5% of the value of the pure gold you have owned for a full lunar year, if it is at or above the nisab of 85 grams of pure gold (about 7.29 tola).</strong> Work out the pure gold in each piece (weight × karat ÷ 24), add it up, and if the total reaches 85 g, pay 2.5% of its value on your zakat date.</p>
+<p><strong>Zakat on gold is 2.5% of the value of the pure gold you have owned for a full lunar year, if it is at or above the nisab: 85 grams of pure gold (about 7.29 tola) for many zakat bodies, 87.48 grams (7.5 tola) for others.</strong> Work out the pure gold in each piece (weight × karat ÷ 24), add it up, and if the total reaches the nisab your scholar or zakat body uses, pay 2.5% of its value on your zakat date.</p>
 <p class="callout">Gold Tally International explains the common method of calculating zakat on gold. Scholars differ on some points, especially jewellery worn regularly and which nisab to use. Please confirm the ruling that applies to you with a scholar you trust.</p>
 <p>Zakat is an annual obligation on wealth that has stayed at or above a minimum threshold, the <strong>nisab</strong>, for a full lunar year (<strong>hawl</strong>). On gold, the rate is <strong>2.5%</strong>, paid on the full zakatable amount, not only the part above the nisab.</p>
 <h2>The nisab</h2>

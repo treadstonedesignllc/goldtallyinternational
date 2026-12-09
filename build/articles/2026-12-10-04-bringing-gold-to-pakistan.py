@@ -31,10 +31,10 @@ guide("bringing-gold-to-pakistan", "Gold allowance at Pakistan airports: the rea
 <p>The Baggage Rules do not mention gold bars, coins or bullion. They are not personal jewellery, so the duty free allowance does not cover them, and Rule 14 says goods outside the allowances are charged the duty and taxes the federal government notifies. The rules do not state a rate for gold, and we could not find an official figure for a passenger's gold bar. Ask Pakistan Customs before you buy a bar abroad to carry home.</p>
 
 <h2>Declaring gold on arrival and departure</h2>
-<p>The 2006 rules originally required a declaration only for unaccompanied baggage. In 2019 the FBR amended them with a new Rule 7A, reported by PK Revenue, which requires passengers with accompanied baggage to file a customs declaration on arrival and on departure. The declaration asks whether you carry:</p>
+<p>The 2006 rules originally required a declaration only for unaccompanied baggage. In 2019 the FBR amended them with a new Rule 7A, which requires passengers with accompanied baggage to file a customs declaration on arrival and on departure. An FBR notification of 10 October 2022 replaced the declaration form and added currency limits: passengers must declare foreign currency above US$10,000 when arriving and above US$5,000 when leaving. The current form asks whether you carry:</p>
 <ul>
 <li>prohibited or restricted goods;</li>
-<li>gold jewellery and precious or semi precious stones;</li>
+<li>gold and precious metals, jewellery, and precious or semi precious stones;</li>
 <li>foreign currency, with the amount; and</li>
 <li>anything else to declare.</li>
 </ul>
@@ -51,7 +51,7 @@ guide("bringing-gold-to-pakistan", "Gold allowance at Pakistan airports: the rea
       faqs=[("How much gold jewellery can I bring to Pakistan?", "The Baggage Rules, 2006 allow personal jewellery in reasonable quantity duty free on the first visit of the year. They do not set a gram or tola limit; customs officers decide what is reasonable."),
             ("Is the gold limit for Pakistan 10 grams?", "No such figure appears in the published Baggage Rules. Limits quoted online, such as 10 grams or 15 to 20 tola, are not in the FBR text."),
             ("Can I bring a gold bar to Pakistan?", "Gold bars are not named in the Baggage Rules and are not personal jewellery, so the duty free allowance does not cover them. Goods outside the allowances pay the duty and taxes the government notifies. Ask Pakistan Customs before you travel."),
-            ("Do I need to declare gold jewellery at a Pakistani airport?", "Yes. Since the 2019 amendment, arriving and departing passengers file a customs declaration that asks about gold jewellery and precious stones. Answering yes sends you to the Red Channel."),
+            ("Do I need to declare gold jewellery at a Pakistani airport?", "Yes. Since the 2019 amendment, arriving and departing passengers file a customs declaration that asks about gold and precious metals, jewellery and precious stones. Answering yes sends you to the Red Channel."),
             ("Can I take gold jewellery out of Pakistan?", "Rule 11 allows departing passengers to take their personal baggage unless another law prohibits or restricts the export. Declare the jewellery on departure so you can bring it back without question.")],
       tools=[("/tools/dubai-vs-home-gold-price/", "Dubai vs Home"), ("/gold-price/pkr/", "Gold price in Pakistan"), ("/tools/gold-unit-converter/", "Gold Unit Converter")],
       keyfigs=[("Jewellery allowance", "Reasonable quantity"), ("Allowances apply", "First visit in a year"), ("Rules", "SRO 666(I)/2006")],
@@ -59,4 +59,6 @@ guide("bringing-gold-to-pakistan", "Gold allowance at Pakistan airports: the rea
       sources=[("FBR: Baggage Rules, 2006, SRO 666(I)/2006", "https://download1.fbr.gov.pk/SROs/2024129141213475172006sro666.pdf"),
                ("Islamabad International Airport: Customs rules", "https://islamabadairport.com.pk/Procedures/Pro-CustomRules.aspx"),
                ("FBR: press release on the draft baggage rules amendment, December 2024", "https://fbr.gov.pk/pr/press-release-baggage-rules/174181"),
-               ("PK Revenue: Baggage Rules amended, passengers to file customs declaration", "https://pkrevenue.com/baggage-rules-amended-passengers-arriving-departing-required-to-file-customs-declaration/")])
+               ("FBR: amendment to the Baggage Rules, declaration form and currency limits, 10 October 2022", "https://download1.fbr.gov.pk/SROs/2022101116105519224sro1864.pdf"),
+               ("FBR: active SROs, Baggage Rules 2006 issued 28 June 2006", "https://fbr.gov.pk/ActiveSrosImport")],
+      corrections=[("2026-12-10", "Updated the declaration items to the form introduced by the FBR on 10 October 2022 and added the foreign currency limits.")])
