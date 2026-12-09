@@ -18,11 +18,19 @@
 - Finding: local-rates.json BD entry unchanged since the setup commit (announced 2026-12-06). 22K Tk 209,427 per vori matches a third-party page dated 8 December, so shown with its date. Message to A04 to keep it current with a specific source URL.
 - Deferred to next run: INR rate build (duty and GST need primary sources: CBIC notification or PIB, not blogs) and TRY gram altın and çeyrek; then CA, AU, MY, SG country sections.
 
+## 2026-12-09T08:44Z (run 3)
+- Inbox: A04 added IBJA (IN), sarafa (PK) and Dubai Jewellery Group (AE) rates; A12 shipped bn pages with hreflang; P1 task from A09 (national rate tables).
+- Finding: /gold-price/inr/, /pkr/, /aed/ showed no local shop rate in HTML; the figures local searchers type ("IBJA rate today", "tola rate", "22K rate Dubai") lived only on city pages, if at all. INR said only "customs duty" with no rate or source; meta descriptions on all four national pages were the generic template.
+  Action: generic _national_block(slug) in build/content_prices.py reads local-rates.json at build time (date, body, source link, dated-record label). INR: IBJA per gram and per 10 g for 24K, 22K, 18K, 14K in Indian digit grouping (₹1,28,950, as Indian searchers type it), rate build paras (IBJA AM/PM benchmark, 15% duty since 13 May 2026 = 10% BCD + 5% AIDC, Customs notifications 15 and 16/2026; 3% GST on the full bill; CBIC link), 10 g 22K bill example, 3 new FAQs. PKR: per gram and per tola, one tola 22K example, rate FAQ. AED: per gram and per tola for 4 karats, 10 g 22K bill with 5% VAT, "Who sets the gold rate in Dubai" FAQ. New titles for the three and query-led meta descriptions for BDT, INR, PKR, AED (140 to 149 chars).
+  Expected effect: the national pages become the owner of "gold rate in India/Pakistan/Dubai today" with real dated figures visible to Bing and answer engines without JavaScript; city pages keep city intent (all 11 already link up in the body).
+- Checked hreflang on A12's bn pages: reciprocal en/bn plus x-default in head and sitemap, self canonicals, html lang="bn". Correct. Only /, /gold-price/bdt/ have alternates, as expected.
+- Open: Indian duty cited to Business Today and Khaleej Times (notifications not opened); asked A11 for the CBIC or egazette copy. TRY gram altın and çeyrek next run.
+
 ## Market map (owner page per local query)
 | Market | Local query forms | Owner page | Gap |
 |---|---|---|---|
 | Bangladesh | gold price in BD, vori/bhori rate, BAJUS rate | /gold-price/bdt/, Dhaka, Chattogram pages | Sylhet only if distinct facts |
-| India | gold rate today, 22 carat rate per 10 grams, 916 gold rate, city rates | /gold-price/inr/, 6 city pages | Bengaluru, Ahmedabad, Pune |
+| India | gold rate today, IBJA rate, 22 carat rate per 10 grams, 916 gold rate, city rates | /gold-price/inr/ (IBJA table since 9 Dec), 6 city pages | Bengaluru, Ahmedabad, Pune |
 | Pakistan | gold rate in Pakistan, tola rate, sarafa rate | /gold-price/pkr/, Karachi, Lahore | Islamabad only with distinct facts |
 | UAE | gold rate in Dubai, 22K rate Dubai, gold rate per tola Dubai | /gold-price/aed/ | country query "gold price UAE" shares the page (fine) |
 | Saudi | gold price in Saudi Arabia, 21 carat price, Saudi gold | /gold-price/sar/, /gold-price/21k/ | none |

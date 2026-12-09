@@ -54,12 +54,13 @@ CUR_PAGES = [
       "Many European countries recognise the Common Control Mark, which shows the fineness between a pair of scales."],
      [("What does 750 mean on European gold?", "750 parts per 1,000, or 75% gold: 18K."),
       ("Is gold VAT free in the EU?", "Investment gold bars and qualifying coins are VAT exempt across the EU. Jewellery is not.")]),
-    ("aed", "AED", "UAE dirhams", "Gold rate in Dubai today (AED)", "Gold rate in Dubai today",
-     "Gold rate per gram in UAE dirhams for 24K, 22K, 21K and 18K, plus per tola, ounce and kilo, with history.",
-     ["Retail gold rates in Dubai are quoted per gram for 24K, 22K, 21K and 18K, and published daily by the Dubai Gold and Jewellery Group. The dirham is pegged to the US dollar at 3.6725.",
+    ("aed", "AED", "UAE dirhams", "Gold rate in Dubai today: 24K, 22K, 21K per gram", "Gold rate in Dubai today",
+     "The Dubai Jewellery Group gold rate per gram for 24K, 22K, 21K and 18K, VAT and making charges explained, and the live world price in dirhams.",
+     ["Retail gold rates in Dubai are quoted per gram for 24K, 22K, 21K and 18K, and published daily by the Dubai Gold and Jewellery Group, so most shops display the same rates. The dirham is pegged to the US dollar at 3.6725, so the dirham rate moves with the dollar price of gold.",
       "5% VAT applies to gold jewellery in the UAE, while investment gold of 99% purity or higher is zero rated. Visitors may reclaim part of the VAT on eligible purchases through the tourist refund scheme.",
       "Ten tola bars (116.64 g) are widely traded. Making charges are added to the gold value and often quoted per gram, so compare them between shops."],
-     [("What is the 22K gold rate in Dubai today?", "The board above shows the 22K price per gram in dirhams, with its source and update time."),
+     [("What is the 22K gold rate in Dubai today?", "The table on this page shows the latest Dubai Jewellery Group rate we hold for 24K, 22K, 21K and 18K, with its date. The board above shows the live world price per gram in dirhams, which excludes VAT and shop margins."),
+      ("Who sets the gold rate in Dubai?", "The Dubai Gold and Jewellery Group publishes suggested daily retail rates per gram for each karat, and most Dubai jewellers display them. Making charges and 5% VAT are added on top."),
       ("Is gold cheaper in Dubai than in India?", "Often, because of lower tax and no Indian customs duty, but customs allowances at home, exchange rates and making charges can change the result. Use the Dubai vs Home tool.")]),
     ("sar", "SAR", "Saudi riyals", "Gold price in Saudi Arabia today (SAR)", "Gold price in Saudi Arabia today",
      "Gold per gram in Saudi riyals for 24K, 22K, 21K and 18K, with per ounce, tola and kilo prices and history.",
@@ -82,21 +83,27 @@ CUR_PAGES = [
       "21K and 22K are popular for jewellery, and 18K for diamond pieces.",
       "Ask for an invoice that shows weight, karat, gold rate and making charge separately."],
      [("Why are Kuwait gold prices shown to three decimals?", "The dinar is divided into 1,000 fils, so prices are quoted to three decimal places.")]),
-    ("inr", "INR", "Indian rupees", "Gold rate in India today (INR)", "Gold rate in India today",
-     "Gold rate per gram and per 10 grams in rupees for 24K, 22K and 18K, with per tola prices and history.",
-     ["Retail gold rates in India are usually quoted per 10 grams for 24K and 22K. Rates differ slightly between cities and jewellers.",
-      "Local prices sit above the converted international price because of customs duty on imported gold. GST also applies to jewellery purchases.",
-      "Hallmarked jewellery carries the BIS logo, a purity grade such as 22K916 and a six-digit HUID code, which you can verify with the BIS Care app."],
-     [("Why is the Indian gold rate higher than the spot price?", "The spot price converted to rupees excludes customs duty, GST and dealer margins, which are added to local retail rates. The board shows the spot-based figure."),
+    ("inr", "INR", "Indian rupees", "Gold rate in India today: IBJA rate per 10 grams", "Gold rate in India today",
+     "The IBJA gold rate per gram and per 10 grams for 24K, 22K, 18K and 14K, how duty and GST build the Indian price, and the live world price in rupees.",
+     ["Retail gold rates in India are usually quoted per 10 grams for 24K (999) and 22K (916) gold. Most jewellers start from the benchmark published by the <a href='https://www.ibjarates.com/' rel='noopener' target='_blank'>India Bullion and Jewellers Association (IBJA)</a>, which issues AM and PM rates for 999, 995, 916, 750 and 585 gold on each trading day, then add their own margin. That is why rates differ slightly between cities and shops.",
+      "The Indian price is built in layers: the international price converted to rupees, plus import duty, which gives the bullion rate; then making charges; then GST. Since 13 May 2026 the duty on gold has been 15%, made up of 10% basic customs duty and 5% Agriculture Infrastructure and Development Cess, up from 6% (<a href='https://www.businesstoday.in/latest/economy/story/india-hikes-gold-silver-import-duty-to-15-to-curb-imports-but-industry-warns-grey-marketers-may-531170-2026-05-13' rel='noopener' target='_blank'>Business Today</a>, <a href='https://www.khaleejtimes.com/business/markets/indian-gold-silver-futures-jump-import-tariffs-raised' rel='noopener' target='_blank'>Khaleej Times</a>, 13 May 2026). The change was made by Customs notifications 15/2026 and 16/2026 of 12 May 2026.",
+      "GST on gold jewellery is 3% of the full bill, including the making charge. Duty and GST rates change with budgets and notifications, so confirm the current rates with the <a href='https://www.cbic.gov.in/' rel='noopener' target='_blank'>Central Board of Indirect Taxes and Customs</a>.",
+      "Hallmarked jewellery carries the BIS logo, a purity grade such as 22K916 and a six character HUID code, which you can verify with the BIS Care app.",
+      "The live board at the top of this page converts the international spot price to rupees. It excludes duty, GST and dealer margins, so it sits below the IBJA rate. Use the IBJA rate for shop prices and the board to follow the world price."],
+     [("What is the IBJA gold rate today?", "The table on this page shows the latest IBJA rate we hold for 24K, 22K, 18K and 14K gold, per gram and per 10 grams, with its date. IBJA publishes new rates on every trading day, so confirm the current figure on ibjarates.com."),
+      ("What is the import duty on gold in India?", "15% since 13 May 2026: 10% basic customs duty plus 5% Agriculture Infrastructure and Development Cess. It was 6% before. Confirm the current rate with CBIC."),
+      ("Is GST charged on making charges?", "Yes. GST of 3% applies to the full value of gold jewellery, including the making charge."),
+      ("Why is the Indian gold rate higher than the spot price?", "The spot price converted to rupees excludes customs duty, GST and dealer margins, which are added to local retail rates. The board shows the spot-based figure."),
       ("What is 916 gold in India?", "22 karat gold, 91.6% pure, marked 22K916 under the BIS hallmark.")]),
-    ("pkr", "PKR", "Pakistani rupees", "Gold rate in Pakistan today (PKR)", "Gold rate in Pakistan today",
-     "Gold rate per tola and per 10 grams in rupees for 24K, 22K, 21K and 18K, with history.",
+    ("pkr", "PKR", "Pakistani rupees", "Gold rate in Pakistan today: sarafa rate per tola", "Gold rate in Pakistan today",
+     "The sarafa association gold rate per tola and per gram for 24K and 22K, how lower karats and sales tax are worked out, and the live world price in rupees.",
      ["Gold in Pakistan is priced per tola of 11.6638 g and per 10 grams, and the daily rate is quoted for 24K gold. Lower karats are priced from it by purity: 22K at 91.67% of the 24K rate, 21K at 87.5% and 18K at 75%. Smaller weights appear as masha (0.972 g) and ratti (0.1215 g).",
       "Daily rates are announced by sarafa (bullion traders') associations, and newspapers report the rate set by the All Pakistan Sarafa Gems and Jewellers Association. The Competition Commission of Pakistan's first gold market report (<a href='https://cc.gov.pk/home/viewpressreleases/704' rel='noopener' target='_blank'>November 2025</a>) found that daily rates are largely influenced by associations rather than transparent market mechanisms, and that over 90% of gold trading takes place outside formal channels.",
       "The same report puts annual gold consumption at 60 to 90 tonnes and points to inadequate assaying and hallmarking facilities. Ask for an electronic or XRF purity test and have the karat written on your receipt.",
       "Sales tax on locally made gold jewellery is 3%, with no input tax adjustment, under serial 78 of Table 1 of the Eighth Schedule to the Sales Tax Act, 1990, as the Act stood on 30 June 2026 (<a href='https://download1.fbr.gov.pk/Docs/20267171373418951SalesTaxAct1990updatedupto30.06.2026.pdf' rel='noopener' target='_blank'>FBR, Sales Tax Act 1990</a>). Monetary gold is exempt under the Sixth Schedule. The rates can change with each Finance Act, so confirm the current rate with the <a href='https://fbr.gov.pk/' rel='noopener' target='_blank'>Federal Board of Revenue</a> and check that your receipt shows it.",
       "The board shows the spot-based price in rupees. Association and shop rates add their own premiums and reflect the rupee rate in the local market."],
-     [("How many grams is 1 tola in Pakistan?", "11.6638 grams."),
+     [("What is the gold rate per tola in Pakistan today?", "The table on this page shows the latest rate we hold from the All Pakistan Sarafa Gems and Jewellers Association for 24K and 22K gold, per gram and per tola, with its date. Rates change on most trading days, so confirm the current figure with your jeweller or a national newspaper."),
+      ("How many grams is 1 tola in Pakistan?", "11.6638 grams."),
       ("How do I convert the tola rate to a price per gram?", "Divide the tola rate by 11.6638. For the 10 gram rate, divide the tola rate by 1.16638."),
       ("How is the 22K rate worked out from the 24K tola rate?", "Multiply the 24K rate by 0.9167. For 21K multiply by 0.875, and for 18K by 0.75."),
       ("Why is the local tola rate different from Gold Tally International's figure?", "Gold Tally International converts the international spot price. Local rates add dealer premiums and reflect the exchange rate in the local market.")]),
@@ -306,7 +313,101 @@ def _bajus_block():
 <p>For where to buy in the capital, see the <a href="/guides/gold-rate-in-dhaka-today/">gold price in Dhaka</a> and <a href="/guides/gold-rate-in-chattogram-today/">gold price in Chattogram</a> pages, and our guide on <a href="/guides/how-to-buy-gold-in-bangladesh/">how to buy gold in Bangladesh</a>.</p>'''
 
 
-EXTRA = {"bdt": _bajus_block}
+# National shop rate tables (local-rates.json) for currency pages other than BDT.
+_NATIONAL = {
+    "inr": dict(cc="IN", sym="₹", short="IBJA", unit=("Per 10 grams", 10.0),
+                grades=[("24", "24K (999)"), ("22", "22K (916)"), ("18", "18K (750)"), ("14", "14K (585)")],
+                head="IBJA gold rate per gram and per 10 grams",
+                basis="IBJA closing rates, excluding 3% GST and making charges. Per 10 gram figures are the per gram rate multiplied by 10. IBJA does not publish rates on Saturdays, Sundays or exchange holidays."),
+    "pkr": dict(cc="PK", sym="Rs", short="Sarafa association", unit=("Per tola", 11.6638),
+                grades=[("24", "24K"), ("22", "22K")],
+                head="Sarafa gold rate per tola and per gram",
+                basis="Rates announced by the association, before sales tax and making charges. Per gram figures come from the announced per 10 gram rates; per tola figures are the per gram rate multiplied by 11.6638, so they can differ by a few rupees from the announced tola rate."),
+    "aed": dict(cc="AE", sym="AED", short="Dubai Jewellery Group", unit=("Per tola", 11.6638),
+                grades=[("24", "24K"), ("22", "22K"), ("21", "21K"), ("18", "18K")],
+                head="Dubai Jewellery Group gold rate per gram",
+                basis="Market opening retail rates per gram, before 5% VAT and making charges. Per tola figures are the per gram rate multiplied by 11.6638."),
+}
+
+
+def _inr(n):
+    """Indian digit grouping: 128950 -> 1,28,950."""
+    t = str(int(round(n)))
+    if len(t) <= 3:
+        return t
+    head, tail = t[:-3], t[-3:]
+    parts = []
+    while len(head) > 2:
+        parts.insert(0, head[-2:])
+        head = head[:-2]
+    if head:
+        parts.insert(0, head)
+    return ",".join(parts) + "," + tail
+
+
+def _money(sym, v):
+    if sym == "AED":
+        return f"AED {v:,.2f}".replace(".00", "")
+    if sym == "₹":
+        return f"₹{_inr(v)}"
+    return f"{sym} {round(v):,}"
+
+
+def national_rate(slug):
+    """(entry, date text) for a currency page with a national rate in local-rates.json, or (None, None)."""
+    import json, datetime
+    cfg = _NATIONAL.get(slug)
+    if not cfg:
+        return None, None
+    f = os.path.join(os.path.dirname(__file__), "..", "src", "static", "data", "local-rates.json")
+    try:
+        e = json.load(open(f, encoding="utf-8"))[cfg["cc"]]
+        d = datetime.date.fromisoformat(e["announced"])
+    except Exception:
+        return None, None
+    return e, f"{d.day} {d.strftime('%B %Y')}"
+
+
+def _national_block(slug):
+    cfg = _NATIONAL[slug]
+    e, when = national_rate(slug)
+    if not e:
+        return ""
+    sym, (ulab, uf) = cfg["sym"], cfg["unit"]
+    g = e.get("gold", {})
+    rows = "".join(f'<tr><th scope="row">{lab}</th><td>{_money(sym, g[k])}</td><td>{_money(sym, g[k] * uf)}</td></tr>' for k, lab in cfg["grades"] if k in g)
+    if not rows:
+        return ""
+    body = e.get("body", cfg["short"])
+    src = e.get("source_url", "")
+    ex = ""
+    if slug == "inr" and "22" in g:
+        gold = g["22"] * 10
+        mk = gold * 0.10
+        gst = (gold + mk) * 0.03
+        ex = ("<h2>Worked example: 10 grams of 22K jewellery</h2>"
+              f"<p>At the IBJA 916 rate of ₹{_inr(g['22'])} per gram, 10 g of 22K gold is worth ₹{_inr(gold)}. With an example making charge of 10%, ₹{_inr(mk)}, "
+              f"and 3% GST on the gold and the making charge together, ₹{_inr(gst)}, the bill comes to ₹{_inr(gold + mk + gst)}. "
+              "A jeweller's own board rate may sit above IBJA's, so ask which rate the bill uses.</p>")
+    elif slug == "pkr" and "22" in g:
+        t = g["22"] * 11.6638
+        ex = ("<h2>Worked example: one tola of 22K jewellery</h2>"
+              f"<p>One tola is 11.6638 g. At the 22K rate of Rs {g['22']:,} per gram, one tola of 22K gold is worth Rs {t:,.0f} before making charges. "
+              "Making charges and the 3% sales tax on locally made jewellery are added on top, so ask the shop to show each as a separate figure on the receipt.</p>")
+    elif slug == "aed" and "22" in g:
+        gold = g["22"] * 10
+        mk = gold * 0.10
+        vat = (gold + mk) * 0.05
+        ex = ("<h2>Worked example: a 10 gram 22K piece</h2>"
+              f"<p>At the 22K rate of AED {g['22']:,.2f} per gram, 10 g of 22K gold is worth AED {gold:,.2f}. With an example making charge of 10%, AED {mk:,.2f}, "
+              f"and 5% VAT on both, AED {vat:,.2f}, the bill comes to AED {gold + mk + vat:,.2f}. Making charges differ by shop and design, so compare them for the same piece.</p>")
+    return (f'<h2>{cfg["head"]}</h2>'
+            f'<p>Rates for {when}. {cfg["basis"]} Source: <a href="{src}" rel="noopener" target="_blank">{body}</a>.</p>'
+            f'<div class="tbl-wrap"><table class="tbl"><caption>{cfg["short"]} gold rates, {when}</caption><thead><tr><th scope="col">Grade</th><th scope="col">Per gram</th><th scope="col">{ulab}</th></tr></thead><tbody>{rows}</tbody></table></div>'
+            f'<p>This is a dated record, not a live price. A newer rate may have been announced since {when}.</p>{ex}')
+
+
+EXTRA = {"bdt": _bajus_block, "inr": lambda: _national_block("inr"), "pkr": lambda: _national_block("pkr"), "aed": lambda: _national_block("aed")}
 
 
 UNITS = {"bdt": "gram and vori", "inr": "gram and 10 grams", "pkr": "tola and 10 grams", "npr": "tola and 10 grams",
@@ -314,7 +415,17 @@ UNITS = {"bdt": "gram and vori", "inr": "gram and 10 grams", "pkr": "tola and 10
          "usd": "ounce and gram", "gbp": "gram and ounce", "try": "gram and ounce"}
 
 
+NAT_DESC = {
+    "bdt": "Gold price in Bangladesh today: the BAJUS rate per vori and per gram for 22K, 21K, 18K and traditional gold, with VAT rules and the live world price.",
+    "inr": "Gold rate in India today: the IBJA rate per gram and per 10 grams for 24K, 22K and 18K, with import duty, GST and the live world price in rupees.",
+    "pkr": "Gold rate in Pakistan today: the sarafa rate per tola and per gram for 24K and 22K, with sales tax, karat maths and the live world price in rupees.",
+    "aed": "Gold rate in Dubai today: Dubai Jewellery Group rates per gram for 24K, 22K, 21K and 18K, with VAT, making charges and the live world price.",
+}
+
+
 def seo_desc(slug, code, plural, h1):
+    if slug in NAT_DESC:
+        return NAT_DESC[slug]
     u = UNITS.get(slug, "gram and ounce")
     d = f"{h1}: live 24K, 22K, 21K and 18K gold price per {u} in {plural}, with a price history chart and the source of every figure."
     if len(d) > 158:
