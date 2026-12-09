@@ -380,10 +380,10 @@ function drawEarth(o, sc, lt) {
   o.coat.setAttribute("stroke-dashoffset", (1898 * (1 - cq)).toFixed(1)); o.coat.style.opacity = lt >= ct ? 1 : 0;
   const lt0 = sc.coat_cue ? ct + .4 : cueT(sc, sc.cue, .6) + 1.2; o.label.style.opacity = clamp((lt - lt0) / .4, 0, 1);
   o.meteors.forEach((m, k) => {
-    const t0 = cueT(sc, sc.cue, .4) + k * .32, q = prog(lt, t0, .55), ex = cx + Math.cos(m.a) * 292, ey = cy + Math.sin(m.a) * 292, sx = ex + 300, sy = ey - 360;
+    const t0 = cueT(sc, sc.cue, .4) + k * .32, q = prog(lt, t0, .55), ex = cx + Math.cos(m.a) * 292, ey = cy + Math.sin(m.a) * 292, sx = ex + 460, sy = Math.max(ey - 150, 40);
     const x = sx + (ex - sx) * q, y = sy + (ey - sy) * q; const flying = lt >= t0 && q < 1;
     m.g.style.opacity = flying ? 1 : 0; m.hd.setAttribute("cx", x); m.hd.setAttribute("cy", y);
-    m.tr.setAttribute("x1", x + 110); m.tr.setAttribute("y1", y - 132); m.tr.setAttribute("x2", x); m.tr.setAttribute("y2", y);
+    m.tr.setAttribute("x1", x + 150); m.tr.setAttribute("y1", y - 48); m.tr.setAttribute("x2", x); m.tr.setAttribute("y2", y);
     const fq = prog(lt, t0 + .55, .6); m.fl.setAttribute("cx", ex); m.fl.setAttribute("cy", ey); m.fl.setAttribute("r", q >= 1 ? 20 + 110 * eo(fq) : 0); m.fl.style.opacity = q >= 1 ? 1 - fq : 0;
     m.dots.forEach((d, j) => { const aa = m.a + (j - 1) * .05; d.setAttribute("cx", cx + Math.cos(aa) * (282 - j * 8)); d.setAttribute("cy", cy + Math.sin(aa) * (282 - j * 8)); d.style.opacity = q >= 1 ? 1 : 0; });
   });
