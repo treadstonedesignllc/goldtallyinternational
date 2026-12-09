@@ -139,7 +139,9 @@ guide("how-much-is-a-14k-gold-chain-worth", "How much is a 14K gold chain worth?
 # 2 ---------------------------------------------------------------
 guide("22k-vs-24k-gold", "22K vs 24K gold: which should you buy?", "22K vs 24K",
       "How 22K and 24K gold differ in purity, strength, colour, price and resale, and which one suits jewellery, gifts and saving.",
-      "karat", 6, EX + f'''
+      "karat", 6, f'''
+<p><strong>24K gold (999) is purer and is the usual form for bars and coins held as savings; 22K gold (916) is 91.67% gold, harder, and the standard for jewellery worn every day.</strong> One gram of 22K is worth 91.67% of a gram of 24K. Choose by use: 24K to hold gold at close to the market price, 22K for bangles, chains and bridal sets that must keep their shape.</p>
+{EX}
 <p>24K gold is as pure as gold gets in everyday trade. 22K gold is 22 parts gold to 2 parts other metals. That small difference changes how the gold wears, how it looks and what you pay per gram. For every karat from 24K down to 9K side by side, see <a href="/guides/gold-karats-explained/">gold karats explained</a>.</p>
 {tbl(["", "24K", "22K"], [["Gold content", "99.9% and above", "91.67%"], ["Hallmark", "999 (bullion also 999.9)", "916"], ["Hardness", "Soft, scratches and bends easily", "Harder, holds shape and settings"],
                           ["Colour", "Deep, rich yellow", "Warm yellow, a shade lighter"], ["Typical use", "Bars, coins, some plain jewellery", "Everyday and bridal jewellery in South Asia and the Gulf"],
@@ -157,10 +159,14 @@ guide("22k-vs-24k-gold", "22K vs 24K gold: which should you buy?", "22K vs 24K",
 <h2>How to check what you are buying</h2>
 <p>Look for the hallmark. In India, hallmarked 22K jewellery carries 22K916 with a six-digit HUID code. In the Gulf and many other markets you will see 916 or 22K; <a href="/guides/what-is-916-gold/">what is 916 gold</a> explains the mark. Bars and coins are stamped 999 or 999.9 along with the refiner's mark and, on most bars, the weight. See <a href="/guides/gold-hallmarks-explained/">what hallmarks mean</a>.</p>''',
       faqs=[("Is 22K gold real gold?", "Yes. 22K gold is 91.67% pure gold, alloyed with small amounts of other metals for strength. It is solid gold, not plated."),
-            ("Why is 24K cheaper to sell back than jewellery?", "It is not cheaper. Both are bought back on gold content, but jewellery buyers do not refund the making charges and taxes you paid, so jewellery loses more of its purchase price on resale."),
+            ("Does 22K or 24K gold sell back better?", "Both are bought back on their pure gold content. 24K bars and coins usually lose less of their purchase price, because jewellery buyers do not refund the making charges and tax paid on 22K jewellery."),
+            ("Is 22K or 24K better for investment?", "Gold Tally International does not recommend investments. As a fact, 24K bars and coins carry a small premium over spot while 22K jewellery carries making charges that are not recovered on sale. A licensed adviser can help with a personal decision."),
             ("What is 916 gold?", "916 is the hallmark for 22K gold: 916 parts gold per 1,000, or 91.6% to 91.67% depending on the standard used.")],
       tools=[("/tools/karat-purity-converter/", "Karat and Purity"), ("/gold-price/", "Live Gold Price"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator")],
-      keyfigs=[("22K purity", "91.67%"), ("24K purity", "99.9%"), ("22K hallmark", "916")])
+      keyfigs=[("22K purity", "91.67%"), ("24K purity", "99.9%"), ("22K hallmark", "916")],
+      sources=[("UK Hallmarking Act 1973, Schedule 2: standards of fineness (916 for 22 carat, 999 and 990)", "https://www.legislation.gov.uk/ukpga/1973/43/schedules"),
+               ("Bureau of Indian Standards: hallmarking FAQ (IS 1417 grades 22K916 and 24K, HUID)", "https://www.bis.gov.in/hallmarking-overview/hallmarking-faqs/hallmarking-faq")],
+      updated="2026-12-09")
 
 # 3 ---------------------------------------------------------------
 guide("gold-hallmarks-explained", "Gold hallmarks: what 375, 585, 750, 916 and 999 mean", "Gold hallmarks",
@@ -201,12 +207,15 @@ guide("gold-hallmarks-explained", "Gold hallmarks: what 375, 585, 750, 916 and 9
 
 # 4 ---------------------------------------------------------------
 tola_rows = [[f"{t} tola", f"{t*TOLA:,.4f} g", money(t * TOLA * g(24)), money(t * TOLA * g(22))] for t in (1, 2, 5, 10, 20)]
-gram_rows = [[f"{x} g", f"{x/TOLA:.4f} tola"] for x in (1, 5, 8, 10, 50, 100)]
+gram_rows = [[f"{x:,} g", f"{x/TOLA:.4f} tola"] for x in (1, 5, 8, 10, 50, 100, 1000)]
 guide("tola-to-grams", "Tola to grams: 1 tola = 11.6638 grams", "Tola to grams",
       "Convert tola to grams and back, see where the tola is still used, and work out gold prices per tola from the price per gram.",
       "tola", 5, f'''
 <p><strong>One tola equals 11.6638 grams.</strong> To convert tola to grams, multiply by 11.6638. To convert grams to tola, divide by 11.6638.</p>
-<p>The tola was standardised at 180 grains under British rule in the nineteenth century, which works out to exactly three eighths of a troy ounce. It remains the everyday unit for gold in Pakistan and Nepal, and it is widely understood in India, Bangladesh (where it is often called a bhori or vori), and among South Asian communities in the Gulf.</p>
+<h2>Why a tola is 11.6638 grams</h2>
+<p>The tola is defined as 180 grains. The Assam Adoption of Standard Weights Act 1955, for example, sets "the standard tola, being a weight of 180 standard grains" and the seer as 80 tolas, carrying over the British India standard. A grain is exactly 64.79891 milligrams under the international definition published by NIST, so 180 grains is 11.6638038 grams. A troy ounce is 480 grains, so one tola is exactly three eighths of a troy ounce (0.375 ozt).</p>
+<h2>Where the tola is used</h2>
+<p>The tola remains the everyday unit for gold in Pakistan and Nepal, and it is widely understood in India, Bangladesh (where it is often called a bhori or vori), and among South Asian communities in the Gulf.</p>
 {tbl(["Tola", "Grams", "24K value (example)", "22K value (example)"], tola_rows, "Tola to grams")}
 {tbl(["Grams", "Tola"], gram_rows, "Grams to tola")}
 <p>For any other amount, the <a href="/tools/gold-unit-converter/">unit converter</a> handles tola, grams, troy ounces, pennyweight, kilos and tael in one step. For tael, baht, pawn, mithqal and other local units, see <a href="/guides/gold-weight-units-around-the-world/">gold weight units around the world</a>.</p>
@@ -217,12 +226,21 @@ guide("tola-to-grams", "Tola to grams: 1 tola = 11.6638 grams", "Tola to grams",
 <ul><li>1 tola = 12 masha, so 1 masha ≈ 0.972 g</li><li>1 masha = 8 ratti, so 1 ratti ≈ 0.1215 g</li></ul>
 <h2>Price per tola from price per gram</h2>
 <p>Multiply the price per gram by 11.6638. At the example price of {money(g())} per gram of 24K gold, one tola costs {money(g() * TOLA)}. For 22K, multiply by 0.9167 as well: {money(g(22) * TOLA)} per tola. Gold Tally International's <a href="/gold-price/pkr/">Pakistan</a> and <a href="/gold-price/inr/">India</a> price pages show per tola and per 10 gram prices side by side.</p>
-<h2>A note on "10 grams"</h2>
-<p>In India, retail rates are usually quoted per 10 grams rather than per tola. The two are close but not the same: 10 grams is about 0.857 tola. When you compare rates from different countries, check which unit each one uses.</p>''',
+<h2>Is 1 tola 10 grams?</h2>
+<p>No. One tola is 11.6638 grams, and 10 grams is 0.8574 tola. The confusion comes from India, where retail gold rates are usually quoted per 10 grams, a metric unit that took the tola's place in shops. A rate per tola is therefore about 16.6% higher than a rate per 10 grams for the same gold. When you compare rates from different countries, check which unit each one uses.</p>
+<h2>Tola, vori and bhori</h2>
+<p>In Bangladesh the same weight is called a vori or bhori. The Bangladesh Jewellers Association (BAJUS) prices gold per vori of 11.664 grams, the tola figure rounded to three decimals. Many zakat bodies and shops round further to 11.66 grams. On one tola the difference between 11.6638 and 11.66 grams is under 4 milligrams, but on a 100 tola holding it adds up to 0.38 grams, so use 11.6638 when the exact figure matters. The <a href="/gold-price/bdt/">gold price in Bangladesh</a> page shows the current BAJUS rate per vori.</p>''',
       faqs=[("How many grams is 1 tola of gold?", "One tola is 11.6638 grams."), ("How many tola is 10 grams?", "10 grams is 0.8574 tola."),
-            ("How many grams is a 10 tola bar?", "A ten tola bar weighs 116.638 grams.")],
+            ("How many grams is a 10 tola bar?", "A ten tola bar weighs 116.638 grams."),
+            ("Is 1 tola equal to 10 grams?", "No. One tola is 11.6638 grams. Indian shops quote gold per 10 grams, which is 0.8574 tola, so the two rates are not the same."),
+            ("How many tola are in 1 kg of gold?", "One kilogram is 85.7353 tola."),
+            ("Why is a tola 11.6638 grams?", "A tola is defined as 180 grains, and one grain is exactly 64.79891 milligrams. 180 times 64.79891 mg is 11.6638 grams.")],
       tools=[("/tools/gold-unit-converter/", "Unit Converter"), ("/gold-price/pkr/", "Gold rate in Pakistan"), ("/gold-price/inr/", "Gold rate in India")],
-      keyfigs=[("1 tola", "11.6638 g"), ("1 troy ounce", "2.6667 tola"), ("10 tola bar", "116.638 g")])
+      keyfigs=[("1 tola", "11.6638 g"), ("1 troy ounce", "2.6667 tola"), ("10 tola bar", "116.638 g")],
+      sources=[("NIST Handbook 44 (2026), Appendix C: General Tables of Units of Measurement (grain = 64.79891 mg)", "https://www.nist.gov/document/2026-nist-handbook-44-appendix-c"),
+               ("India Code: The Assam Adoption of Standard Weights Act, 1955 (standard tola of 180 grains, seer of 80 tolas)", "https://www.indiacode.nic.in/bitstream/123456789/14805/1/mdf_the_assam_adoption_of_standard_weights_act%2c_1955._0.pdf"),
+               ("National Zakat Foundation: converting bhoris, tolas and voris into grams", "https://nzf.org.uk/knowledge/how-do-you-convert-your-gold-from-bhoris-tolas-and-voris-into-grams/")],
+      updated="2026-12-09")
 
 # 5 ---------------------------------------------------------------
 jw = 20; jr = g(22); jg = jw * jr; jm = jg * 0.12; js = jg + jm; jt = js * 0.05
@@ -266,14 +284,21 @@ zp = 100 * 0.9167; zv = zp * g(); zn = 85 * g(); zs = 595 * SILVER / OZT
 guide("zakat-on-gold-explained", "Zakat on gold explained", "Zakat on gold",
       "How zakat on gold is calculated: the gold and silver nisab, the 2.5% rate, the lunar year, jewellery you wear, and a full worked example.",
       "zakat", 8, f'''
+<p><strong>Zakat on gold is 2.5% of the value of the pure gold you have owned for a full lunar year, if it is at or above the nisab of 85 grams of pure gold (about 7.29 tola).</strong> Work out the pure gold in each piece (weight × karat ÷ 24), add it up, and if the total reaches 85 g, pay 2.5% of its value on your zakat date.</p>
 <p class="callout">Gold Tally International explains the common method of calculating zakat on gold. Scholars differ on some points, especially jewellery worn regularly and which nisab to use. Please confirm the ruling that applies to you with a scholar you trust.</p>
 <p>Zakat is an annual obligation on wealth that has stayed at or above a minimum threshold, the <strong>nisab</strong>, for a full lunar year (<strong>hawl</strong>). On gold, the rate is <strong>2.5%</strong>, paid on the full zakatable amount, not only the part above the nisab.</p>
 <h2>The nisab</h2>
 <ul><li><strong>Gold nisab: 85 grams of pure gold</strong>, based on the classical measure of 20 mithqal.</li>
 <li><strong>Silver nisab: 595 grams of pure silver</strong>, based on 200 dirhams.</li></ul>
+<h2>Is the nisab 85 grams or 87.48 grams?</h2>
+<p>Both figures describe the same classical measure of 20 mithqal. Most zakat organisations today use 85 grams. Some, including the National Zakat Foundation in the UK, convert 20 mithqal as 7.5 tola and use 87.48 grams. The gap is 2.48 grams of pure gold, so it only changes the answer for holdings very close to the threshold. If yours is between the two, ask your scholar which figure to follow. The worked example below and the zakat calculator use 85 grams.</p>
+<h2>How much gold of each karat reaches the nisab</h2>
+<p>Because only pure gold counts, you need more than 85 grams of jewellery to reach the nisab. Divide 85 by the purity of the karat:</p>
+{tbl(["Karat", "Pure gold", "Weight that holds 85 g pure", "In tola"], [[k, f"{pct}%", f"{85 / f:.2f} g", f"{85 / f / TOLA:.2f} tola"] for k, pct, f in (("24K", "99.9", 0.999), ("22K", "91.67", 0.9167), ("21K", "87.5", 0.875), ("18K", "75", 0.75))], "Gold nisab by karat")}
+<h2>Gold or silver nisab?</h2>
 <p>Because silver is far cheaper than gold, the silver nisab is a much lower amount of money. At example prices, the gold nisab is {money(zn)} and the silver nisab is {money(zs)}. Many scholars and zakat organisations advise using the silver nisab when gold is held together with cash and other assets, because it brings more wealth into zakat for the benefit of those who receive it. Others use the gold nisab for gold held on its own. The <a href="/tools/zakat-on-gold-calculator/">zakat calculator</a> lets you choose either.</p>
 <h2>Only the pure gold counts</h2>
-<p>Gold jewellery is an alloy, so zakat is assessed on its pure gold content. 100 g of 22K gold contains 91.67 g of pure gold. 100 g of 18K contains 75 g.</p>
+<p>Gold jewellery is an alloy, so zakat is assessed on its pure gold content: multiply the weight in grams by the karat and divide by 24. 100 g of 22K gold contains 91.67 g of pure gold. 100 g of 18K contains 75 g. 170 g of 21K contains 148.75 g.</p>
 <h2>Gold you wear</h2>
 <p>This is the main point of difference. The Hanafi school holds that zakat is due on all gold, including jewellery worn regularly. The majority view in the Maliki, Shafi'i and Hanbali schools is that jewellery kept for permissible personal use is exempt, within customary limits. Gold held as savings, investment or for trade is zakatable in all schools. If you are unsure which applies to you, ask your scholar, and enter only the gold that is zakatable for you.</p>
 <h2>A worked example</h2>
@@ -292,9 +317,16 @@ guide("zakat-on-gold-explained", "Zakat on gold explained", "Zakat on gold",
       faqs=[("What is the nisab for gold?", "85 grams of pure gold. In money terms it changes with the gold price, so check it on the day your zakat is due."),
             ("Is zakat due on gold jewellery I wear?", "Scholars differ. The Hanafi school says yes; the majority view in the other three Sunni schools is that jewellery for permissible personal use is exempt. Please ask a scholar you trust."),
             ("Do I pay zakat on 22K gold by its full weight?", "No. Zakat is assessed on the pure gold content. Multiply the weight by 91.67% for 22K, 87.5% for 21K or 75% for 18K."),
-            ("Should I use the gold or silver nisab?", "Both are followed. Many scholars recommend the silver nisab when gold is combined with cash and other assets. Gold Tally International lets you choose and shows the working for each.")],
+            ("Should I use the gold or silver nisab?", "Both are followed. Many scholars recommend the silver nisab when gold is combined with cash and other assets. Gold Tally International lets you choose and shows the working for each."),
+            ("Is the gold nisab 85 grams or 87.48 grams?", "Both come from the classical 20 mithqal. Most organisations use 85 grams; some convert 20 mithqal as 7.5 tola, which is 87.48 grams. It only matters for holdings between the two figures."),
+            ("How much 22K gold before zakat is due?", "92.72 grams of 22K gold holds 85 grams of pure gold, the gold nisab. For 21K it is 97.14 grams and for 18K 113.33 grams.")],
       tools=[("/tools/zakat-on-gold-calculator/", "Zakat on Gold calculator"), ("/tools/karat-purity-converter/", "Karat and Purity"), ("/tools/gold-unit-converter/", "Unit Converter")],
-      keyfigs=[("Gold nisab", "85 g"), ("Silver nisab", "595 g"), ("Rate", "2.5%")])
+      keyfigs=[("Gold nisab", "85 g"), ("Silver nisab", "595 g"), ("Rate", "2.5%")],
+      sources=[("Zakat Foundation of America: How do you calculate zakat on gold (85 g gold nisab, 595 g silver nisab, 2.5%, jewellery views)", "https://www.zakat.org/how-do-you-calculate-zakat-on-gold"),
+               ("Islam Question and Answer 214221: How to calculate zakah on gold (85 g of 24K, grams × karat ÷ 24)", "https://islamqa.info/en/answers/214221/how-to-calculate-zakah-on-gold"),
+               ("National Zakat Foundation: converting bhoris, tolas and voris into grams (87.48 g nisab)", "https://nzf.org.uk/knowledge/how-do-you-convert-your-gold-from-bhoris-tolas-and-voris-into-grams/"),
+               ("Al Jazeera, 26 February 2026: How higher gold prices are affecting zakat calculations", "https://aljazeera.com/features/2026/2/26/how-higher-gold-prices-are-affecting-zakat-calculations-this-ramadan")],
+      updated="2026-12-09")
 
 # 7 ---------------------------------------------------------------
 guide("is-gold-cheaper-in-dubai", "Is gold cheaper in Dubai?", "Gold in Dubai",

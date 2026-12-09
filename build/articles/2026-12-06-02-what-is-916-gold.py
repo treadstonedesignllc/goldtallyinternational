@@ -44,4 +44,6 @@ guide("what-is-916-gold", "What is 916 gold? The 22K hallmark explained", "916 g
             ("What does 22K916 mean on Indian jewellery?", "It is the BIS purity grade for 22 karat gold. It appears with the BIS logo and a six digit HUID code on hallmarked jewellery sold in India.")],
       tools=[("/gold-price/22k/", "22K gold price today"), ("/tools/karat-purity-converter/", "Karat and Purity Converter"), ("/tools/gold-value-calculator/", "Gold Value Calculator")],
       keyfigs=[("916 gold", "22 karat"), ("Pure gold", "91.67%"), ("Other metals", "8.33%")],
+      sources=[("UK Hallmarking Act 1973, Schedule 2: standards of fineness (916 for 22 carat)", "https://www.legislation.gov.uk/ukpga/1973/43/schedules"),
+               ("Bureau of Indian Standards: hallmarking FAQ (IS 1417 grade 22K916, HUID)", "https://www.bis.gov.in/hallmarking-overview/hallmarking-faqs/hallmarking-faq")],
       date="2026-12-06")
