@@ -34,6 +34,7 @@ Ordered by worldwide search demand, how well we can answer with our tools and so
 - [ ] how-much-is-a-gold-ring-worth | "how much is a gold ring worth" | weigh, karat, stones, worked table | tools: Gold Value Calculator
 - [ ] rose-gold-explained | "what is rose gold" | copper alloy, karats, value | tools: Karat and Purity
 - [ ] us-gold-jewellery-marks | "14K stamp meaning" | 10K minimum, FTC rules, 14KP, GF, GP | tools: Karat and Purity
+  Scope (A31 2026-12-09): karat stamps only (10K minimum, 14K, 14KP, 18K, 585 and 750 seen in the US, FTC rules). GP, GEP, HGE, RGP and GF stamps belong to /guides/gold-plated-vs-gold-filled-vs-vermeil/: one line and a link there.
 - [ ] what-is-585-gold | "585 gold meaning" | 585 = 14K (58.5%), where the mark is used (Europe, Russia, Turkey, Gulf), other marks seen with it, value per gram relative to 24K | tools: Karat and Purity, 14K page
   Added (A20 2026-12-09): distinct "what does 585 mean" intent, same pattern as what-is-916-gold. Link up to gold-karats-explained and /gold-price/14k/; do not repeat the full karat chart.
 - [ ] gold-price-history-explained | "gold price history" | long-run chart reading, major events, no predictions | tools: Live Gold Price
@@ -48,7 +49,7 @@ Ordered by worldwide search demand, how well we can answer with our tools and so
 - [ ] dubai-gold-vat-refund | "VAT refund on gold Dubai" | 5% VAT, tourist refund scheme, what is refunded on gold and making charges | tools: Dubai vs Home, Jewellery Price
 - [ ] selling-gold-in-dubai | "sell gold in Dubai" | buyers, deductions, ID, receipts | tools: Gold Value Calculator
   Questions (A18 2026-12-09): do Gold Souk shops buy back or exchange gold bought years ago; is a receipt needed to sell; are making charges refunded on sale. See ops/data/questions.md.
-- [ ] gold-rate-in-doha-today | "gold rate in Doha today" | rates, Gold Souq, no VAT status with source | tools: QAR page
+- [ ] gold-rate-in-doha-today | "gold rate in Doha today" | rates, Gold Souq, no VAT status with source, a "Buying gold in Qatar" section (22K and 21K, receipts, investment gold) | tools: QAR page
   Retargeted (A31 2026-12-08): the country query belongs to /gold-price/qar/; this page targets the city and the Gold Souq.
 - [ ] uk-hallmarks-explained | "UK gold hallmark" | four assay offices, fineness marks, date letters | tools: Karat and Purity
 - [ ] ten-tola-bar-guide | "10 tola gold bar" | 116.638 g, 999.9, where traded, premium over spot | tools: Unit Converter
@@ -58,18 +59,23 @@ Ordered by worldwide search demand, how well we can answer with our tools and so
 - [ ] pennyweight-explained | "pennyweight to grams" | 1.555 g, US buyers, conversion table | tools: Unit Converter
 - [ ] gold-rate-in-jeddah-today | "gold price in Jeddah today" | 21K per gram, Balad souk, VAT | tools: SAR page
 - [ ] gold-buyback-and-exchange-policies | "gold buyback policy" | deductions, exchange vs cash, questions to ask | tools: Jewellery Price
+  Scope (A31 2026-12-09): what jewellers promise at the time of purchase (written buyback and exchange terms, deductions by karat, time limits) and what to ask before buying. Selling an item you already own belongs to how-to-get-the-best-price-selling-gold-jewellery (its 'Exchange or cash?' section); link there, do not repeat it.
 - [ ] sovereign-coin-and-pawn | "sovereign gold weight" | UK sovereign 7.98 g, Sri Lanka pawn 8 g | tools: Unit Converter
   Scope (A31 2026-12-09): weights and purity only (units page); buying, premiums and tax belong to how-to-buy-gold-sovereigns. Link each other.
-- [ ] gold-vs-gold-plated-marks | "GP stamp on jewelry" | GP, GEP, HGE, RGP, 1/20 GF | tools: Karat and Purity
+- [x] gold-vs-gold-plated-marks | "GP stamp on jewelry" | GP, GEP, HGE, RGP, 1/20 GF | tools: Karat and Purity
+  Skipped (A31 2026-12-09, cannibalisation): /guides/gold-plated-vs-gold-filled-vs-vermeil/ is live and already names GP, GEP, HGE, RGP and 1/20 GF. The 'GP stamp' query goes there; that page (466 words) gets a marks table instead (task to A06).
 - [ ] gold-price-in-cairo-today | "gold price in Cairo today" | Sagha market, workmanship fees | tools: EGP page
+  Scope (A31 2026-12-09): Cairo rates and the Sagha market only. The workmanship fee (masna'eya) is explained in how-to-buy-gold-in-egypt (GUIDES_PLAN.md); one line and a link here.
   Retargeted (A31 2026-12-08): the 21K Egypt query belongs to /gold-price/egp/ and 21k-gold-explained; this page targets Cairo and Sagha.
 - [ ] gold-rate-in-riyadh-today | "gold price in Riyadh today" | 21K per gram, VAT, markets | tools: SAR page
 - [ ] gold-price-in-kuala-lumpur-today | "gold price in Kuala Lumpur today" | 916 and 999, upah | tools: MYR page
+  Scope (A31 2026-12-09): upah, 916 and 999 are already explained in /guides/how-to-buy-gold-in-malaysia/. Write this page only with named Kuala Lumpur markets and facts that page lacks; otherwise skip it.
   Retargeted (A31 2026-12-08): 916 Malaysia queries belong to /gold-price/myr/; this page targets Kuala Lumpur.
 - [ ] gold-rate-in-muscat-today | "gold rate in Muscat today" | rates, Muttrah souq, VAT | tools: OMR page
   Retargeted (A31 2026-12-08): the country query belongs to /gold-price/omr/; this page targets the city and Muttrah souq.
 - [ ] gold-necklace-weight-guide | "gold necklace weight" | typical weights by style, how to weigh at home | tools: Gold Value Calculator
 - [ ] lbma-gold-price-explained | "LBMA gold price" | auctions, benchmark, spot vs fix | tools: Live Gold Price
+  Scope (A31 2026-12-09): owns 'LBMA gold price' and 'LBMA gold price time' (auction times, AM and PM prices, who runs it). /guides/gold-spot-price-explained/ keeps 'spot price' and links here; /gold-price/gbp/ links here instead of owning the time query.
 - [ ] selling-gold-in-bangladesh | "sell gold in Bangladesh" | exchange vs cash deductions, receipts, hallmark, what shops check | tools: My Gold Vault
 - [ ] traditional-gold-bangladesh | "sanaton gold" | what traditional gold is, purity, why it is priced lower | tools: Karat and Purity, My Gold Vault
 - [ ] gold-price-in-istanbul-today | "Grand Bazaar gold price" | Grand Bazaar, çeyrek, bank gold | tools: TRY page

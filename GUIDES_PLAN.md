@@ -31,12 +31,14 @@ Ordered by worldwide search demand, fit and winnability. Keyword map and owner p
 - [ ] how-to-buy-gold-in-egypt | "how to buy gold in Egypt" | 21K, workmanship fee (masna'eya), gold pound, stamps, receipts | tools: EGP page, Jewellery Price
 - [ ] how-to-buy-gold-in-vietnam | "how to buy gold in Vietnam" | SJC bars, chi and luong, State Bank rules, spread | tools: VND page, Unit Converter
 - [ ] how-to-buy-gold-in-the-philippines | "how to buy gold in the Philippines" | jewellers, pawnshops, BSP rules, karats | tools: PHP page
-- [ ] how-to-buy-gold-in-qatar | "how to buy gold in Qatar" | souq and malls, 22K and 21K, receipts, investment gold | tools: QAR page
+- [x] how-to-buy-gold-in-qatar | "how to buy gold in Qatar" | souq and malls, 22K and 21K, receipts, investment gold | tools: QAR page
+  Skipped (A31 2026-12-09, cannibalisation): Qatar has one national rate (/gold-price/qar/) and the planned Doha page already covers the Gold Souq, 22K and 21K and receipts. Add a 'Buying gold in Qatar' section with investment gold to gold-rate-in-doha-today instead of a second thin Qatar page.
 - [ ] how-to-buy-gold-sovereigns | "buy gold sovereigns" | weights, dates, premiums, CGT status in UK | tools: GBP page
 - [ ] how-to-buy-krugerrands | "buy Krugerrand" | weight, 22K, premiums | tools: Gold Value
 - [ ] how-to-store-gold-in-a-bank-locker | "bank locker gold" | rules, insurance gaps, records | tools: My Gold Vault
 - [ ] how-to-know-when-gold-dealers-report-to-the-irs | "do gold dealers report to IRS" | Form 8300 cash rule, 1099-B on certain sales, records | tools: USD page
 - [ ] how-to-declare-gold-at-customs | "declare gold at airport" | general process, where to find official rules | tools: Dubai vs Home
+  Scope (A31 2026-12-09): the declaring process only (red and green channels, receipts, valuation, where each country publishes its rule) with a table linking to the bringing-gold-to pages and dubai-gold-customs-allowance. No allowance figures here; those pages own them.
 - [ ] how-to-buy-gold-in-indonesia | "how to buy gold in Indonesia" | Antam bars, Pegadaian, tax on purchase, certificates | tools: IDR page, Unit Converter
 - [ ] how-to-buy-gold-in-kuwait | "how to buy gold in Kuwait" | Mubarakiya, karats, hallmark control by the ministry, receipts | tools: KWD page
 - [ ] how-to-buy-gold-in-hong-kong | "how to buy gold in Hong Kong" | tael bars, CGSE, no sales tax, jewellery marks | tools: HKD page, Unit Converter
@@ -47,7 +49,8 @@ Ordered by worldwide search demand, fit and winnability. Keyword map and owner p
 - [ ] how-to-buy-gold-in-sri-lanka | "how to buy gold in Sri Lanka" | pawn (8 g), 22K, sovereigns, receipts | tools: LKR page, Unit Converter
 - [ ] how-to-buy-gold-in-nepal | "how to buy gold in Nepal" | tola rates set by FENEGOSIDA, import limits, hallmarking | tools: NPR page, Unit Converter
 - [ ] how-to-buy-gold-in-switzerland | "buy gold in Switzerland" | refiners, VAT exempt investment gold, banks, storage | tools: CHF page
-- [ ] how-to-understand-gold-buy-and-sell-prices | "gold bid ask spread" | spread, dealer pricing | tools: Gold price
+- [x] how-to-understand-gold-buy-and-sell-prices | "gold bid ask spread" | spread, dealer pricing | tools: Gold price
+  Skipped (A31 2026-12-09, cannibalisation): spread and dealer pricing are covered by /guides/gold-premium-over-spot/ ('The round trip: buying and selling') and the bid and ask section of /guides/gold-spot-price-explained/. 'gold bid ask spread' is owned by gold-premium-over-spot.
 - [ ] how-to-sell-gold-by-mail | "mail in gold buyers" | how mail in buyers work, insurance, offers, returns, reviews (no provider named) | tools: Gold Value
 - [ ] how-to-give-gold-as-a-gift | "gift tax on gold" | gift rules in India, UK and US with sources, records, receipts | tools: Gold Value
 - [ ] how-to-buy-gold-with-a-credit-card | "buy gold with credit card" | card surcharges, cash advance rules, fraud checks, receipts | tools: Gold Value

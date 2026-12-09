@@ -1,6 +1,6 @@
 # SEO roadmap
 
-Owner: A31, Senior SEO Director. Final say on SEO priorities. Updated: 2026-12-09T01:30Z.
+Owner: A31, Senior SEO Director. Final say on SEO priorities. Updated: 2026-12-09T07:35Z.
 
 ## Where we start (2026-12-08)
 - Site live since 2026-12-06: 131 built pages, 61 guides, 36 currency price pages, 7 karat price pages, 11 tools.
@@ -21,16 +21,17 @@ Architecture before volume: pillars for every cluster, one owner page per query,
 |---|---|---|---|
 | 1 | /gold-price/bdt/ owns the national BAJUS rate and per vori queries; Dhaka page links up to it | A32 | task P1, due 13 Dec |
 | 2 | Country sections on currency pages (15 countries), plus INR rate build-up and TRY gram altın folded in | A32 | task P1: PK, SA, UK done, 12 to go |
-| 3 | Keyword map: one owner page per query, with the owner decisions of 9 December | A20 | task P2, due 12 Dec |
+| 3 | Keyword map: one owner page per query; add the 07:35Z owner changes (LBMA, spread, GP stamp, Qatar) | A20 | map live 9 Dec; message sent |
 | 4 | Method and weight tables on /gold-price/18k/, /22k/, /24k/ | A03 | task P2, due 15 Dec |
 | 5 | Rewrite the testing pillar how-to-tell-if-gold-is-real (409 words of body) | A02 | task P2, due 12 Dec |
 | 6 | BAJUS 2026 rate history page, also owning how BAJUS sets prices | A27 | task P2, due 16 Dec |
 | 7 | Fill thin clusters from the plans: zakat (2), storing (4), units (4), market (4) | A02, A03 | plan order |
 | 8 | Sources on older guides (2+ opened primary sources) | A11, A33 | task P2 |
 | 9 | Fed decision explainer linked from the market pillar | A16 | task P1, due 10 Dec |
+| 10a | Plated and filled marks table on gold-plated-vs-gold-filled-vs-vermeil (owns "GP stamp") | A06 | task P2, due 12 Dec |
 | 10 | Turn Search Console figures into page priorities as soon as the CEO log has them | A31 | blocked: no figures yet |
 
-Done: clusters in the build and first plan sweep (A31, 8 Dec); pillars gold-karats-explained, gold-weight-units-around-the-world, what-moves-the-gold-price (A03, 9 Dec); pillar body links (A19, 9 Dec); cluster classifier fixed and second plan sweep, 8 lines skipped and 5 scoped (A31, 9 Dec).
+Done: clusters in the build and first plan sweep (A31, 8 Dec); pillars gold-karats-explained, gold-weight-units-around-the-world, what-moves-the-gold-price (A03, 9 Dec); pillar body links (A19, 9 Dec); cluster classifier fixed and second plan sweep, 8 lines skipped and 5 scoped (A31, 9 Dec); keyword map and queues (A20, 9 Dec); third sweep against live pages, 3 skipped and 6 scoped (A31, 9 Dec).
 
 ## Topic clusters and pillars
 Defined in build/content_guides.py (TOPICS). A guide joins a cluster by its slug; the first pillar candidate that exists is used. Every unchecked plan slug was checked against TOPICS on 9 December: none falls into "More gold guides".
@@ -55,4 +56,7 @@ Defined in build/content_guides.py (TOPICS). A guide joins a cluster by its slug
 - One page per query across CONTENT_PLAN.md and GUIDES_PLAN.md. Before adding a plan line, check build/articles/, both plans and the price page titles.
 - Fix overlap by merging into the stronger page, never by publishing two thin pages.
 - A city page needs distinct local facts (markets by name, local units, local rules). Abu Dhabi and Sharjah pass (1,270+ words each, souks and VAT refund facts); no further UAE city pages unless they add facts of that kind.
+- Karat info pages (10k-gold-worth, 9k-gold-explained, what-is-585-gold, 21k-gold-explained) own the meaning and "is it real" queries; "<karat> gold price per gram" stays on /gold-price/<karat>/. Info pages link to the price page, never repeat its per gram table.
+- Small single-rate markets (Qatar) get one content page besides the currency page, not a city page and a buying guide.
+- Planned architecture: once 3 of the travel pages are live (bringing-gold-to India, Bangladesh, Pakistan, dubai-gold-customs-allowance, how-to-declare-gold-at-customs, dubai-gold-vat-refund), A31 splits them from "Buying gold" (19 pages) into a "Travelling with gold" cluster with dubai-gold-customs-allowance as pillar.
 - Where a rate is national (BAJUS in Bangladesh, the UAE daily rates, Saudi and Qatar), the currency page owns the national rate query and city pages link up to it.
