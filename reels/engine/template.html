@@ -91,7 +91,7 @@ body{font-family:var(--sans);color:var(--cream);-webkit-font-smoothing:antialias
 .stitle .hl{color:var(--gold-l);font-style:italic}
 .sprop{position:absolute;width:340px;height:340px;left:370px;top:1090px;z-index:3;filter:drop-shadow(0 20px 40px rgba(0,0,0,.6)) drop-shadow(0 0 30px rgba(240,212,138,.35))}
 .sprop svg{width:100%;height:100%}
-.buddy{position:absolute;width:280px;height:364px;right:0px;bottom:330px;z-index:6;transform-origin:50% 100%}
+.buddy{position:absolute;width:340px;height:442px;right:-10px;bottom:300px;z-index:6;transform-origin:50% 100%}
 .buddy svg{width:100%;height:100%;overflow:visible}
 #wipe{position:absolute;top:-200px;bottom:-200px;width:900px;left:-1200px;z-index:30;background:linear-gradient(90deg,rgba(201,162,75,0),#C9A24B 30%,#F0D48A 50%,#C9A24B 70%,rgba(201,162,75,0));transform:skewX(-14deg);pointer-events:none}
 .coin{position:absolute;width:90px;height:90px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#FFF0B8,#F0C75A 45%,#B07D22);box-shadow:inset 0 0 0 6px rgba(140,97,24,.6);z-index:20}
@@ -113,6 +113,19 @@ body{font-family:var(--sans);color:var(--cream);-webkit-font-smoothing:antialias
 .pulse{position:absolute;left:50%;top:50%;width:420px;height:420px;margin:-210px 0 0 -210px;border-radius:50%;border:8px solid rgba(240,212,138,.8);opacity:0;pointer-events:none}
 .numwrap{position:relative;display:inline-block;align-self:flex-start}
 .burstline{position:absolute;left:50%;top:50%;width:14px;height:90px;margin:-45px 0 0 -7px;border-radius:8px;background:linear-gradient(#FFF2C4,#C9A24B);opacity:0}
+/* chain, collision and earth scenes */
+.vis{position:relative;width:936px;height:700px;margin-top:10px}
+.vis svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.chain{display:grid;grid-template-columns:repeat(3,1fr);gap:46px 0;justify-items:start;margin-top:56px}
+.node{width:210px;height:210px;flex:none;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(circle at 35% 30%,#4A3F2A,#1A160F);border:4px solid rgba(240,212,138,.45);position:relative;will-change:transform,opacity}
+.node b{font:800 92px/1 var(--sans);color:#F7F1E3}
+.node em{font:700 27px/1 var(--sans);font-style:normal;color:var(--muted);margin-top:8px}
+.node.no{background:radial-gradient(circle at 35% 30%,#FFF0B8,#C9A24B);border-color:#FFE7A0}
+.node.no b{color:#3A280A}.node.no em{color:#5A3F0E}
+.node .x{position:absolute;left:-30px;top:-30px;width:270px;height:270px;opacity:0}
+.link{display:none;flex:1;height:8px;border-radius:4px;background:rgba(240,212,138,.18);position:relative;overflow:hidden;margin:0 2px}
+.link i{position:absolute;left:0;top:0;bottom:0;width:0;background:linear-gradient(90deg,#C9A24B,#F0D48A)}
+.chainnote{font:800 56px/1.15 var(--sans);color:#FFE7A0;margin-top:56px;opacity:0;will-change:transform,opacity}
 /* size comparison art */
 .sart{margin-top:60px;display:flex;align-items:flex-end;gap:80px}
 .sart .m{display:flex;flex-direction:column;align-items:flex-start;will-change:transform,opacity}
@@ -131,7 +144,7 @@ body{font-family:var(--sans);color:var(--cream);-webkit-font-smoothing:antialias
 .bdrow span{font:800 58px/1 var(--sans);color:var(--gold-l);letter-spacing:-.02em}
 /* captions: steady lines at the lower left, big and bold, spoken word in gold */
 #caps{position:absolute;left:72px;right:110px;bottom:420px;top:auto;text-align:left;z-index:12}
-#caps.side{right:250px}
+#caps.side{right:310px}
 #caps.side .cw{font-size:64px}
 #caps .cw{display:inline;font:900 76px/1.16 var(--sans);letter-spacing:-.015em;color:#fff;paint-order:stroke fill;-webkit-text-stroke:.16em #0B0A08;text-shadow:0 8px 26px rgba(0,0,0,.6);opacity:.6}
 #caps .cw.on{opacity:1;color:#FFD45C}
@@ -229,7 +242,7 @@ function storyEl(sc, i) {
     el.appendChild(bubble);
   }
   let title = null; if (sc.title) { title = $('<div class="stitle">' + hlText(sc.title, sc.highlight) + '</div>'); el.appendChild(title); }
-  let pr = null; if (sc.prop) { pr = $('<div class="sprop"></div>'); pr.innerHTML = prop(sc.prop.type, sc.prop.label);
+  let pr = null; if (sc.prop) { pr = $('<div class="sprop"></div>'); pr.innerHTML = prop(sc.prop.type, sc.prop.label); if (sc.prop.pos === "right") { pr.style.left = "700px"; pr.style.top = "820px"; pr.style.width = pr.style.height = "300px"; } else if (sc.prop.pos === "left") { pr.style.left = "80px"; pr.style.top = "820px"; pr.style.width = pr.style.height = "300px"; }
     const holder = (sc.characters || []).find(c => c.pose === "hold");
     if (holder) { const cx = (POSX[holder.pos] != null ? POSX[holder.pos] : 210) + 330; pr.style.left = (cx - 150) + "px"; pr.style.top = "1330px"; pr.style.width = pr.style.height = "300px"; }
     else if (sc.prop.at === "top") { pr.style.top = "560px"; }
@@ -250,6 +263,8 @@ const S = R.scenes.map((sc, i) => {
     case "compare": el = $('<div class="sc"><div class="title">' + esc(sc.title) + '</div><div class="cards">' + [sc.left, sc.right].map(c => '<div class="card' + (c.win ? ' win' : '') + '"><small>' + esc(c.label) + '</small><b>' + esc(c.value) + '</b>' + (c.note ? '<p>' + esc(c.note) + '</p>' : '') + '</div>').join("") + '</div>' + (sc.verdict ? '<div class="verdict">' + esc(sc.verdict) + '</div>' : '') + '</div>'); break;
     case "gauge": el = $('<div class="sc"><div class="kicker">' + esc(sc.label || "Gold Market Signal") + '</div><div class="gwrap"><svg viewBox="0 0 860 520"><defs><linearGradient id="ga" x1="0" x2="1"><stop offset="0" stop-color="#E0705F"/><stop offset=".5" stop-color="#C9A24B"/><stop offset="1" stop-color="#4FBF8B"/></linearGradient></defs><path d="M70 430 A360 360 0 0 1 790 430" fill="none" stroke="rgba(247,241,227,.10)" stroke-width="56" stroke-linecap="round"/><path class="garc" d="M70 430 A360 360 0 0 1 790 430" fill="none" stroke="url(#ga)" stroke-width="56" stroke-linecap="round" stroke-dasharray="1131" stroke-dashoffset="1131"/><g class="needle" style="transform-origin:430px 430px"><path d="M422 430 L430 120 L438 430 Z" fill="#F7F1E3"/><circle cx="430" cy="430" r="30" fill="#F0D48A"/></g><text x="70" y="512" fill="#B7AD98" font-size="28" font-family="Inter" text-anchor="middle">Bearish</text><text x="790" y="512" fill="#B7AD98" font-size="28" font-family="Inter" text-anchor="middle">Bullish</text></svg></div><div class="greading">' + esc(sc.reading) + '</div>' + (sc.score_text ? '<div class="gscore">' + esc(sc.score_text) + '</div>' : '') + '</div>'); break;
     case "breakdown": el = $('<div class="sc"><div class="title">' + esc(sc.title) + '</div>' + (sc.total ? '<div class="bdtotal">' + esc(sc.total) + '</div>' : '') + '<div class="bdbar">' + sc.parts.map(p => '<i class="bdseg" style="background:' + (p.color || "#C9A24B") + '"></i>').join("") + '</div>' + sc.parts.map(p => '<div class="bdrow"><i class="bdsw" style="background:' + (p.color || "#C9A24B") + '"></i><div><b>' + esc(p.label) + '</b>' + (p.note ? '<em>' + esc(p.note) + '</em>' : '') + '</div><span>0</span></div>').join("") + '</div>'); break;
+    case "chain": el = $(chainHtml(sc)); break;
+    case "collide": case "earth": el = $('<div class="sc"><div class="title">' + esc(sc.title) + '</div><div class="vis"></div></div>'); break;
     case "end": el = $('<div class="sc end"><img src="' + LOGO + '" alt=""><div class="line">' + esc(sc.line) + '</div><div class="url">' + esc(sc.url || "goldtallyinternational.com") + '</div><div class="cta">' + esc(sc.cta || "Follow for a new gold fact every day") + '</div></div>'); break;
     default: el = $('<div class="sc"><div class="statement">' + esc(sc.text || "") + '</div></div>');
   }
@@ -257,10 +272,13 @@ const S = R.scenes.map((sc, i) => {
   stage.appendChild(el);
   let buddy = null;
   if (sc.with) { buddy = $('<div class="buddy"></div>'); stage.appendChild(buddy); }
+  if (sc.type === "number") { const L = (String(sc.prefix || "") + String(Math.round(sc.value)) + String(sc.suffix || "")).length; if (L > 6) el.querySelector(".num").style.fontSize = Math.max(110, Math.round(196 * 6.5 / L)) + "px"; }
   const arts = [...el.querySelectorAll(".sart .m")];
+  const vis = sc.type === "collide" ? buildCollide(el) : (sc.type === "earth" ? buildEarth(el, sc) : null);
+  const nodes = [...el.querySelectorAll(".node")], links = [...el.querySelectorAll(".link i")], cnote = el.querySelector(".chainnote");
   const segs = [...el.querySelectorAll(".bdseg")], bdrows = [...el.querySelectorAll(".bdrow")];
   if (sc.type === "breakdown") { const tot = sc.parts.reduce((n, p) => n + p.grams, 0), full = 936; let w = sc.parts.map(p => Math.max(22, p.grams / tot * full)); const over = w.reduce((a, b) => a + b, 0) - full; const big = w.indexOf(Math.max(...w)); w[big] -= over; sc._w = w; }
-  return { sc, el, buddy, sticker, segs, bdrows, arts, pulse: el.querySelector(".pulse"), blines: [...el.querySelectorAll(".burstline")], words: [...el.querySelectorAll(".w")], rows: [...el.querySelectorAll(".row,.item,.card")], num: el.querySelector(".num"), delta: el.querySelector(".delta"), arc: el.querySelector(".garc"), needle: el.querySelector(".needle"), hls: [...el.querySelectorAll(".hl")] };
+  return { sc, el, buddy, sticker, segs, bdrows, arts, vis, nodes, links, cnote, pulse: el.querySelector(".pulse"), blines: [...el.querySelectorAll(".burstline")], words: [...el.querySelectorAll(".w")], rows: [...el.querySelectorAll(".row,.item,.card")], num: el.querySelector(".num"), delta: el.querySelector(".delta"), arc: el.querySelector(".garc"), needle: el.querySelector(".needle"), hls: [...el.querySelectorAll(".hl")] };
 });
 
 /* falling coins for scenes with burst: "coins" */
@@ -289,6 +307,88 @@ function charState(who, c, sc, t, lt, ph) {
 }
 function modeOf(i) { if (i === 0) return "none"; const a = S[i], p = S[i - 1]; if (a.story && p.story && a.sc.setting === p.sc.setting) return "cut"; const m = MODES[i % 3]; return (m === "iris" && !a.story) ? "zoom" : m; }
 
+/* ---------- word cues: a visual beat lands on the exact word that is spoken ---------- */
+function cueT(sc, word, fallback) {
+  if (!word) return fallback;
+  const c = String(word).toLowerCase().replace(/[^a-z0-9%]/g, "");
+  for (let k = sc.w0 || 0; k < (sc.w1 || 0); k++) { const w = W[k]; if (w && String(w.w || "").toLowerCase().replace(/[^a-z0-9%]/g, "").startsWith(c)) return w.start - sc.start; }
+  return fallback;
+}
+
+function svgEl(tag, attrs, parent) { const e = document.createElementNS("http://www.w3.org/2000/svg", tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
+function chainHtml(sc) {
+  return '<div class="sc"><div class="title">' + esc(sc.title) + '</div><div class="chain">' + sc.nodes.map((n, k) => (k ? '<i class="link"><i></i></i>' : '') +
+    '<div class="node' + (n.state === "no" ? ' no' : '') + '"><b>' + esc(n.sym) + '</b><em>' + esc(n.label) + '</em>' + (n.state === "no" ? '<svg class="x" viewBox="-50 -50 100 100"><path d="M-30 -30 L30 30 M30 -30 L-30 30" stroke="#E5534B" stroke-width="12" stroke-linecap="round"/></svg>' : '') + '</div>').join("") + '</div>' +
+    (sc.note ? '<div class="chainnote">' + esc(sc.note) + '</div>' : '') + '</div>';
+}
+function buildCollide(el) {
+  const s = svgEl("svg", { viewBox: "0 0 936 700" }, el.querySelector(".vis"));
+  s.innerHTML = '<defs><radialGradient id="nsg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".35" stop-color="#BFE0FF"/><stop offset="1" stop-color="#5AA0FF" stop-opacity="0"/></radialGradient><radialGradient id="flg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".3" stop-color="#FFF2C4"/><stop offset=".65" stop-color="#F0C75A" stop-opacity=".7"/><stop offset="1" stop-color="#F0C75A" stop-opacity="0"/></radialGradient></defs>' +
+    Array.from({ length: 70 }, (_, i) => '<circle cx="' + ((i * 137) % 936) + '" cy="' + ((i * 251) % 700) + '" r="' + (1 + i % 3 * .8) + '" fill="#FFF" opacity="' + (.2 + (i % 5) * .12) + '"/>').join("");
+  const o = { s, waves: [0, 1, 2].map(() => svgEl("ellipse", { cx: 468, cy: 350, fill: "none", stroke: "#8FC4FF", "stroke-width": 3 }, s)), trails: [0, 1].map(() => svgEl("polyline", { fill: "none", stroke: "#9CCBFF", "stroke-width": 6, "stroke-linecap": "round", opacity: .5 }, s)) };
+  o.stars = [0, 1].map(() => { const g = svgEl("g", {}, s); svgEl("circle", { r: 110, fill: "url(#nsg)" }, g); svgEl("circle", { r: 30, fill: "#FFFFFF" }, g); return g; });
+  o.ring = svgEl("circle", { cx: 468, cy: 350, fill: "none", stroke: "#FFE7A0", "stroke-width": 10 }, s);
+  o.flash = svgEl("circle", { cx: 468, cy: 350, fill: "url(#flg)" }, s);
+  o.parts = Array.from({ length: 56 }, (_, k) => svgEl("circle", { r: 4 + (k % 4) * 2, fill: k % 3 ? "#F0C75A" : "#FFF2C4" }, s));
+  o.au = svgEl("g", { opacity: 0 }, s);
+  o.au.innerHTML = '<rect x="-92" y="-104" width="184" height="208" rx="18" fill="#F0C75A" stroke="#FFF2C4" stroke-width="5"/><text x="-70" y="-62" font-family="Inter" font-weight="800" font-size="30" fill="#5A3F0E">79</text><text y="30" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="800" font-size="104" fill="#3A280A">Au</text><text y="78" text-anchor="middle" font-family="Inter" font-weight="700" font-size="26" fill="#5A3F0E">Gold</text>';
+  return o;
+}
+function drawCollide(o, sc, lt) {
+  const F = cueT(sc, sc.cue, 3), cx = 468, cy = 350;
+  const p = clamp(lt / F, 0, 1);
+  const pos = (u) => { const pp = clamp(u / F, 0, 1); const r = 250 * (1 - Math.pow(pp, 1.7)) + 4, a = 5.5 * pp + 9 * Math.pow(pp, 4) + 0.4; return [r, a]; };
+  [0, 1].forEach(k => {
+    const [r, a] = pos(lt), ang = a + k * Math.PI, x = cx + Math.cos(ang) * r, y = cy + Math.sin(ang) * r * .5;
+    o.stars[k].setAttribute("transform", "translate(" + x.toFixed(1) + " " + y.toFixed(1) + ") scale(" + (1 + .25 * p) + ")");
+    o.stars[k].style.opacity = lt < F ? 1 : 0;
+    const pts = []; for (let j = 0; j < 14; j++) { const u = lt - j * .035; if (u < 0) break; const [rr, aa] = pos(u); pts.push((cx + Math.cos(aa + k * Math.PI) * rr).toFixed(1) + "," + (cy + Math.sin(aa + k * Math.PI) * rr * .5).toFixed(1)); }
+    o.trails[k].setAttribute("points", pts.join(" ")); o.trails[k].style.opacity = lt < F ? .5 : 0;
+  });
+  o.waves.forEach((w, k) => { const q = ((lt * (0.7 + p * 1.6) + k / 3) % 1); w.setAttribute("rx", 40 + q * 440); w.setAttribute("ry", (40 + q * 440) * .5); w.style.opacity = lt < F ? (1 - q) * .45 : 0; });
+  const fq = eo(prog(lt, F, .55)), rq = eo(prog(lt, F, 1.3));
+  o.flash.setAttribute("r", lt >= F ? 30 + 520 * fq : 0); o.flash.style.opacity = lt >= F ? 1 - fq * .85 : 0;
+  o.ring.setAttribute("r", lt >= F ? 40 + 470 * rq : 0); o.ring.style.opacity = lt >= F ? (1 - rq) : 0;
+  const dq = eo(prog(lt, F, 1.8));
+  o.parts.forEach((c, k) => { const a = k * 2.39996, v = 150 + (k * 53) % 260, d = v * dq * 1.25; c.setAttribute("cx", cx + Math.cos(a) * d); c.setAttribute("cy", cy + Math.sin(a) * d * .8); c.style.opacity = lt >= F ? clamp(1.2 - dq * .6, 0, 1) : 0; });
+  const aq = eb(prog(lt, F + .5, .6)); o.au.setAttribute("transform", "translate(" + cx + " " + cy + ") scale(" + (.2 + .8 * aq).toFixed(3) + ")"); o.au.style.opacity = clamp(aq * 1.4, 0, 1);
+  const sh = lt >= F && lt < F + .45 ? Math.sin(lt * 80) * 16 * (1 - (lt - F) / .45) : 0;
+  o.s.style.transform = "translate(" + sh.toFixed(1) + "px," + (sh * .6).toFixed(1) + "px)";
+}
+function buildEarth(el, sc) {
+  const s = svgEl("svg", { viewBox: "0 0 936 700" }, el.querySelector(".vis"));
+  s.innerHTML = '<defs><radialGradient id="mtl" cx=".5" cy=".5" r=".5"><stop offset=".45" stop-color="#E0752F"/><stop offset="1" stop-color="#8A2E1A"/></radialGradient><radialGradient id="cor" cx=".42" cy=".38" r=".6"><stop offset="0" stop-color="#FFF2C4"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></radialGradient><radialGradient id="cgl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#F0C75A" stop-opacity=".9"/><stop offset="1" stop-color="#F0C75A" stop-opacity="0"/></radialGradient></defs>' +
+    '<circle cx="468" cy="340" r="300" fill="#3B8FD0" opacity=".35"/><circle cx="468" cy="340" r="292" fill="#2C6FA8"/><circle cx="468" cy="340" r="284" fill="#6B4A2E"/><circle cx="468" cy="340" r="272" fill="url(#mtl)"/><circle cx="468" cy="340" r="150" fill="#5A2414" opacity=".55"/>' +
+    '<text x="468" y="92" text-anchor="middle" font-family="Inter" font-weight="700" font-size="24" fill="#F7F1E3" opacity=".75">CRUST</text><text x="468" y="150" text-anchor="middle" font-family="Inter" font-weight="700" font-size="24" fill="#FFE1C4" opacity=".7">MANTLE</text>';
+  const o = { s, mode: sc.mode || "sink" };
+  o.glow = svgEl("circle", { cx: 468, cy: 340, r: 230, fill: "url(#cgl)" }, s);
+  o.core = svgEl("circle", { cx: 468, cy: 340, r: 110, fill: "url(#cor)" }, s);
+  o.specks = Array.from({ length: o.mode === "sink" ? 70 : 0 }, (_, k) => { const a = k * 2.39996, r0 = 165 + (k * 37) % 105; return { a, r0, r1: (k * 13) % 95, c: svgEl("circle", { r: 7, fill: "#FFE08A" }, s) }; });
+  o.coat = svgEl("circle", { cx: 468, cy: 340, r: 302, fill: "none", stroke: "#F0C75A", "stroke-width": 16, "stroke-dasharray": 1898, "stroke-dashoffset": 1898, transform: "rotate(-90 468 340)" }, s);
+  o.meteors = Array.from({ length: o.mode === "meteors" ? 8 : 0 }, (_, k) => { const a = -2.7 + k * .32, g = svgEl("g", {}, s); const tr = svgEl("line", { stroke: "#FFE7A0", "stroke-width": 8, "stroke-linecap": "round" }, g); const hd = svgEl("circle", { r: 13, fill: "#FFFFFF" }, g); const fl = svgEl("circle", { r: 0, fill: "url(#cgl)" }, s); const dots = [0, 1, 2].map(j => svgEl("circle", { r: 6, fill: "#FFE08A" }, s)); return { a, g, tr, hd, fl, dots }; });
+  o.label = svgEl("text", { x: 468, y: 690, "text-anchor": "middle", "font-family": "Inter", "font-weight": 800, "font-size": 38, fill: "#FFE7A0", opacity: 0 }, s); o.label.textContent = sc.label || "";
+  return o;
+}
+function drawEarth(o, sc, lt) {
+  const cx = 468, cy = 340;
+  if (o.mode === "sink") {
+    const p = eo(prog(lt, cueT(sc, sc.cue, .6), 2.0));
+    o.specks.forEach(s => { const r = s.r0 + (s.r1 - s.r0) * p; s.c.setAttribute("cx", cx + Math.cos(s.a + p * .6) * r); s.c.setAttribute("cy", cy + Math.sin(s.a + p * .6) * r); s.c.style.opacity = 1 - p * .7; });
+    o.core.style.opacity = .35 + .65 * p; o.glow.style.opacity = p * (.75 + .25 * Math.sin(lt * 5));
+  } else { o.core.style.opacity = 1; o.glow.style.opacity = .6 + .2 * Math.sin(lt * 4); }
+  const ct = cueT(sc, sc.coat_cue, 1e9), cq = eo(prog(lt, ct, 1.0));
+  o.coat.setAttribute("stroke-dashoffset", (1898 * (1 - cq)).toFixed(1)); o.coat.style.opacity = lt >= ct ? 1 : 0;
+  const lt0 = sc.coat_cue ? ct + .4 : cueT(sc, sc.cue, .6) + 1.2; o.label.style.opacity = clamp((lt - lt0) / .4, 0, 1);
+  o.meteors.forEach((m, k) => {
+    const t0 = cueT(sc, sc.cue, .4) + k * .32, q = prog(lt, t0, .55), ex = cx + Math.cos(m.a) * 292, ey = cy + Math.sin(m.a) * 292, sx = ex + 520, sy = ey - 620;
+    const x = sx + (ex - sx) * q, y = sy + (ey - sy) * q; const flying = lt >= t0 && q < 1;
+    m.g.style.opacity = flying ? 1 : 0; m.hd.setAttribute("cx", x); m.hd.setAttribute("cy", y);
+    m.tr.setAttribute("x1", x + 150); m.tr.setAttribute("y1", y - 180); m.tr.setAttribute("x2", x); m.tr.setAttribute("y2", y);
+    const fq = prog(lt, t0 + .55, .6); m.fl.setAttribute("cx", ex); m.fl.setAttribute("cy", ey); m.fl.setAttribute("r", q >= 1 ? 20 + 110 * eo(fq) : 0); m.fl.style.opacity = q >= 1 ? 1 - fq : 0;
+    m.dots.forEach((d, j) => { const aa = m.a + (j - 1) * .05; d.setAttribute("cx", cx + Math.cos(aa) * (282 - j * 8)); d.setAttribute("cy", cy + Math.sin(aa) * (282 - j * 8)); d.style.opacity = q >= 1 ? 1 : 0; });
+  });
+}
+
 function render(t) {
   const T = R.duration;
   document.querySelector("#bar i").style.width = (clamp(t / T, 0, 1) * 100) + "%";
@@ -302,12 +402,12 @@ function render(t) {
     const prev = S[i - 1];
     const mode = modeOf(i), nmode = S[i + 1] ? modeOf(i + 1) : null;
     const sameSet = mode === "cut";
-    const vis = t >= a - .01 && t < b + (nmode === "iris" ? .55 : .01);
+    const vis = t >= a - .01 && t < b + (nmode === "iris" ? .4 : .01);
     let op = 1, TS = 1, blur = 0, clip = "none";
-    if (mode === "zoom") { const q = eo(prog(lt, 0, .42)); op = clamp(q * 1.4, 0, 1); TS *= 1.28 - .28 * q; blur = (1 - q) * 16; }
-    else if (mode === "iris") { const q = eo(prog(lt, 0, .5)); clip = q < 1 ? "circle(" + (q * 120).toFixed(1) + "% at 50% 52%)" : "none"; }
+    if (mode === "zoom") { const q = eo(prog(lt, 0, .3)); op = clamp(q * 1.4, 0, 1); TS *= 1.28 - .28 * q; blur = (1 - q) * 16; }
+    else if (mode === "iris") { const q = eo(prog(lt, 0, .36)); clip = q < 1 ? "circle(" + (q * 120).toFixed(1) + "% at 50% 52%)" : "none"; }
     else if (mode === "wipe" || mode === "none") { op = eo(prog(lt, 0, .22)); }
-    if (nmode === "zoom") { const q = eo(prog(t, b - .32, .32)); op *= 1 - q; TS *= 1 + .3 * q; blur += q * 16; }
+    if (nmode === "zoom") { const q = eo(prog(t, b - .24, .24)); op *= 1 - q; TS *= 1 + .3 * q; blur += q * 16; }
     s.el.style.opacity = vis ? op : 0; s.el.style.clipPath = clip; s.el.style.filter = blur > .4 ? "blur(" + blur.toFixed(1) + "px)" : "none";
     if (s.buddy) s.buddy.style.opacity = vis ? op : 0;
     if (!vis) return;
@@ -353,9 +453,18 @@ function render(t) {
     if (s.pulse) { const q = prog(lt, 1.5, .7); s.pulse.style.opacity = q > 0 && q < 1 ? (1 - q) * .9 : 0; s.pulse.style.transform = "scale(" + (.3 + 2.4 * eo(q)) + ")"; s.blines.forEach(l => { l.style.opacity = q > 0 && q < 1 ? 1 - q : 0; l.style.transform = "rotate(" + l.dataset.a + "deg) translateY(" + (-(180 + eo(q) * 200)) + "px) scaleY(" + (1 - q * .7) + ")"; }); }
     s.hls.forEach(h => h.style.setProperty("--u", eo(prog(lt, .35 + s.words.length * .07, .6))));
     s.rows.forEach((r, k) => { const q = eb(prog(lt, .25 + k * .16, .55)); r.style.opacity = clamp(q * 1.3, 0, 1); r.style.transform = "translateX(" + ((1 - q) * 140) + "px)"; });
-    if (s.num) { const q = eo(prog(lt, .2, 1.3)); s.num.textContent = fmt(s.sc.value * q, s.sc.decimals || 0, s.sc.prefix, s.sc.suffix); const bq = clamp((lt - 1.5) / .3, 0, 1); s.num.style.transform = "scale(" + (1 + .12 * Math.sin(Math.PI * bq)) + ")"; s.num.style.transformOrigin = "0 60%"; }
+    if (s.num) { const nc = cueT(s.sc, s.sc.cue, .2), q = eo(prog(lt, nc, 1.3)); const wq = eb(prog(lt, nc - .12, .4)); s.num.parentNode.style.opacity = clamp(wq * 1.5, 0, 1); s.num.parentNode.style.transform = "scale(" + (.6 + .4 * wq) + ")"; s.num.parentNode.style.transformOrigin = "0 50%"; s.num.textContent = fmt(s.sc.value * q, s.sc.decimals || 0, s.sc.prefix, s.sc.suffix); const bq = clamp((lt - nc - 1.3) / .3, 0, 1); s.num.style.transform = "scale(" + (1 + .12 * Math.sin(Math.PI * bq)) + ")"; s.num.style.transformOrigin = "0 60%"; }
     if (s.delta) { const q = eb(prog(lt, 1.4, .5)); s.delta.style.opacity = clamp(q, 0, 1); s.delta.style.transform = "scale(" + (.6 + .4 * q) + ")"; }
     if (s.arc) { const f = (clamp(s.sc.score, -2, 2) + 2) / 4; const q = eo(prog(lt, .2, 1.4)); s.arc.style.strokeDashoffset = 1131 * (1 - f * q); const ang = -90 + 180 * f; const nq = eb(prog(lt, .2, 1.6)); s.needle.style.transform = "rotate(" + (-90 + (ang + 90) * nq) + "deg)"; }
+    if (s.vis) (s.sc.type === "collide" ? drawCollide : drawEarth)(s.vis, s.sc, lt);
+    if (s.nodes && s.nodes.length) {
+      const N = s.sc.nodes, times = N.map(n => n.cue ? cueT(s.sc, n.cue, null) : null);
+      const first = times[0] != null ? times[0] : .3; let last = first; times.forEach(x => { if (x != null) last = Math.max(last, x); });
+      for (let k = 0; k < N.length; k++) if (times[k] == null) { let a = k - 1, b = k + 1; while (b < N.length && times[b] == null) b++; const ta = times[a] != null ? times[a] : first, tb = b < N.length ? times[b] : last + .6; times[k] = ta + (tb - ta) * (k - a) / (b - a); }
+      s.nodes.forEach((nd, k) => { const q = eb(prog(lt, times[k] - .12, .45)); nd.style.opacity = clamp(q * 1.5, 0, 1); nd.style.transform = "scale(" + (.4 + .6 * q) + ")"; const x = nd.querySelector(".x"); if (x) { const xq = eb(prog(lt, times[k] + .35, .35)); x.style.opacity = xq; x.style.transform = "scale(" + (1.6 - .6 * xq) + ") rotate(" + (-20 + 20 * xq) + "deg)"; } });
+      s.links.forEach((ln, k) => { ln.style.width = (100 * eo(prog(lt, times[k], Math.max(.2, times[k + 1] - times[k])))) + "%"; });
+      if (s.cnote) { const q = eb(prog(lt, cueT(s.sc, s.sc.note_cue, times[N.length - 1] + .6), .45)); s.cnote.style.opacity = clamp(q * 1.4, 0, 1); s.cnote.style.transform = "translateY(" + ((1 - q) * 50) + "px)"; }
+    }
     if (s.arts && s.arts.length) s.arts.forEach((m, k) => { const q = eb(prog(lt, .9 + k * .9, .6)); m.style.opacity = clamp(q * 1.5, 0, 1); m.style.transform = "translateY(" + ((1 - q) * 80) + "px) scale(" + (.6 + .4 * q) + ")"; m.style.transformOrigin = "50% 100%"; });
     if (s.segs && s.segs.length) {
       s.segs.forEach((g, k) => { const q = eo(prog(lt, .35 + k * .55, .6)); g.style.width = (s.sc._w[k] * q).toFixed(1) + "px"; const p = s.sc.parts[k]; g.style.boxShadow = p.highlight && q > .9 ? "0 0 " + (18 + 14 * Math.sin(t * 6)) + "px 6px rgba(255,226,140,.85)" : "none"; g.style.position = "relative"; g.style.zIndex = p.highlight ? 2 : 1; });

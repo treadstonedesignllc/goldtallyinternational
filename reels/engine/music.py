@@ -8,6 +8,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 BEDS = {
+    "drive": "Energetic, motivational modern cinematic pop instrumental for a fast-paced educational short video. Driving four-on-the-floor drums, "
+             "punchy bass, bright synth plucks, uplifting piano chords and claps, 124 bpm, confident and inspiring, constant forward momentum, "
+             "no vocals, no long quiet intro, no breakdowns, steady energy from the first second to the last.",
+    "rise": "Upbeat inspiring corporate-cinematic instrumental, 120 bpm, energetic drums and handclaps, rhythmic staccato strings, bright piano, "
+            "motivational and adventurous, strong momentum from the first second, no vocals, no quiet sections.",
     "curious": "Light, curious documentary underscore. Soft pizzicato strings, warm felt piano, gentle marimba and brushed percussion. "
                "Steady 92 bpm, wonder and discovery, no big drops, no vocals, even dynamics so a narrator can talk over it the whole time.",
     "cinematic": "Warm cinematic underscore for an educational story. Soft piano motif, sustained strings, light pulse of muted guitar, "
@@ -26,7 +31,7 @@ def main():
         f = out / f"{name}.mp3"
         if f.exists() and f.stat().st_size > 100_000:
             continue
-        body = json.dumps({"prompt": prompt, "music_length_ms": 75000, "force_instrumental": True, "model_id": "music_v1"}).encode()
+        body = json.dumps({"prompt": prompt, "music_length_ms": 90000, "force_instrumental": True, "model_id": "music_v1"}).encode()
         for attempt in range(3):
             try:
                 req = urllib.request.Request("https://api.elevenlabs.io/v1/music?output_format=mp3_44100_128", data=body,

@@ -4,9 +4,9 @@ Usage: python3 reels/engine/check.py reels/scripts/2026-12-10/*.json"""
 import json, re, sys
 from pathlib import Path
 
-TYPES = {"hook", "story", "breakdown", "number", "rows", "list", "statement", "compare", "gauge", "end"}
+TYPES = {"hook", "story", "breakdown", "chain", "collide", "earth", "number", "rows", "list", "statement", "compare", "gauge", "end"}
 CAST = {"tally", "mira", "dev", "karim", "aisha", "sam", "leo", "ada", "omar", "yuki", "narrator"}
-SETTINGS = {"shop", "home", "market", "stadium", "lab"}
+SETTINGS = {"shop", "home", "market", "stadium", "lab", "space"}
 BANNED = [r"\bbuy now\b", r"\bsell now\b", r"\byou should (buy|sell)\b", r"\btime to (buy|sell)\b", r"\b(will|is going to|set to) (rise|fall|soar|crash|climb|drop)\b",
           r"\bguarantee", r"\bprediction\b", r"\bforecast says\b", r"\bAI\b", r"artificial intelligence", r"\bdon'?t miss\b", r"\bsecret\b", r"\bshocking\b", r"\bto the moon\b", "—", "–"]
 REQ = ["id", "series", "series_label", "title", "lesson", "surprise", "scenes", "caption", "hashtags", "link", "sources"]
@@ -56,6 +56,27 @@ def check(path):
         if words(sc[0].get("say", "")) > 16:
             errs.append("hook voice line is longer than 16 words; the first 2 seconds must land")
     total = sum(words(s.get("say", "")) for s in sc)
+    # series rules (reels/CHARACTER.md): Tally in every reel, one voice, at most two characters
+    who = set()
+    for s_ in sc:
+        for c in (s_.get("characters") or []):
+            who.add(c.get("who"))
+        if s_.get("with"):
+            who.add(s_["with"].get("who"))
+        if s_.get("voice") not in (None, "tally"):
+            errs.append(f"scene voice {s_.get('voice')!r}: the series has one voice, Tally's")
+        if (s_.get("bubble") or {}).get("who") not in (None, "tally"):
+            errs.append("only Tally speaks: guests are shown, not voiced")
+    who.discard(None)
+    if "tally" not in who:
+        errs.append("Tally, the series character, must star in the reel")
+    if len(who) > 2:
+        errs.append(f"too many characters ({', '.join(sorted(who))}): Tally plus at most one guest")
+    missing = [i + 1 for i, s_ in enumerate(sc) if s_.get("type") != "end" and "tally" not in [c.get("who") for c in (s_.get("characters") or [])] + [(s_.get("with") or {}).get("who")]]
+    if missing:
+        errs.append(f"Tally must be on screen in every scene; missing in scene(s) {missing}")
+    if sc and "stay curious" not in (sc[-1].get("say") or "").lower():
+        errs.append("end with Tally's sign-off: \"I'm Tally. Stay curious, and stay golden.\"")
     if not 85 <= total <= 165:
         errs.append(f"voice-over is {total} words; every reel runs over 30 seconds: aim for 85 to 165 words")
     # value, not promotion: no product names or sales lines in what viewers hear or read in the story

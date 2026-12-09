@@ -1,0 +1,195 @@
+{
+ "id": "sample-07",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "slot_utc": "2026-12-10T12:00Z",
+ "music": "drive",
+ "title": "The gold in your ring is older than Earth",
+ "lesson": "Gold cannot be made on Earth or inside ordinary stars; it is forged when neutron stars collide, and the gold we mine arrived on meteorites after Earth's first gold sank into the core.",
+ "surprise": "Every gram of gold you own is older than the planet and came from space.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "shop",
+   "camera": "punch",
+   "prop": {
+    "type": "ring",
+    "pos": "right"
+   },
+   "title": "The gold in your ring is older than Earth.",
+   "highlight": [
+    "older",
+    "Earth."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "confident",
+     "pose": "point"
+    }
+   ],
+   "say": "The gold in your ring is older than planet Earth. Sounds crazy? Watch this."
+  },
+  {
+   "type": "story",
+   "setting": "space",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "surprised",
+     "pose": "shrug",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "Earth can't make gold. Mines don't make it. They only find it."
+  },
+  {
+   "type": "chain",
+   "title": "What a star can make",
+   "nodes": [
+    {
+     "sym": "H",
+     "label": "Hydrogen",
+     "cue": "hydrogen"
+    },
+    {
+     "sym": "He",
+     "label": "Helium"
+    },
+    {
+     "sym": "C",
+     "label": "Carbon"
+    },
+    {
+     "sym": "O",
+     "label": "Oxygen"
+    },
+    {
+     "sym": "Fe",
+     "label": "Iron",
+     "cue": "iron"
+    },
+    {
+     "sym": "Au",
+     "label": "Gold",
+     "state": "no",
+     "cue": "gold"
+    }
+   ],
+   "note": "Stars stop at iron.",
+   "note_cue": "stop",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "say": "Even giant stars can't. They fuse light elements, from hydrogen all the way up to iron. Then they stop. No gold."
+  },
+  {
+   "type": "collide",
+   "title": "Two dead stars collide",
+   "cue": "smashing",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "say": "Gold needs something far more violent. Two dead stars, called neutron stars, smashing into each other. That blast forges gold."
+  },
+  {
+   "type": "number",
+   "label": "One collision, seen by telescopes in 2017",
+   "value": 130,
+   "suffix": " million",
+   "sub": "light-years away. It made several Earths' worth of gold.",
+   "cue": "130",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "say": "In 2017, telescopes actually watched one happen, 130 million light-years away. That one crash made several Earths' worth of gold."
+  },
+  {
+   "type": "earth",
+   "mode": "sink",
+   "title": "Where Earth's first gold went",
+   "cue": "sank",
+   "coat_cue": "coat",
+   "label": "Enough to coat Earth 4 metres deep",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "say": "But here's the twist. When young Earth was molten, almost all its gold sank into the core. Enough to coat the whole planet four metres deep."
+  },
+  {
+   "type": "earth",
+   "mode": "meteors",
+   "title": "The gold we can reach",
+   "cue": "meteorites",
+   "label": "Delivered by meteorites",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "say": "The gold we mine today arrived later, on meteorites that pounded Earth around four billion years ago."
+  },
+  {
+   "type": "story",
+   "setting": "shop",
+   "prop": {
+    "type": "ring",
+    "pos": "right"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "happy",
+     "pose": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "So the gold you own is stardust that fell from the sky."
+  },
+  {
+   "type": "end",
+   "line": "Your gold is older than Earth",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Earth cannot make gold, and neither can ordinary stars: they stop at iron. Gold is forged when neutron stars collide, and in 2017 telescopes watched one collision 130 million light-years away. Earth's first gold sank into the core; the gold we mine arrived on meteorites about four billion years ago.",
+ "hashtags": [
+  "#gold",
+  "#space",
+  "#science",
+  "#didyouknow",
+  "#goldfacts",
+  "#neutronstar"
+ ],
+ "link": "https://www.goldtallyinternational.com/?utm_source=instagram&utm_medium=social&utm_campaign=tally-stardust",
+ "sources": [
+  "UC Berkeley News, 16 Oct 2017: Astronomers strike cosmic gold (GW170817, NGC 4993, about 130 million light-years)",
+  "Kasen et al., Nature 2017: neutron star mergers as a dominant source of heavy elements",
+  "arXiv 1710.05875 and arXiv 1902.01274: GW170817 gold estimates of 10 to 70 Earth masses",
+  "University of Bristol, 7 Sep 2011 (Willbold et al., Nature): core gold could coat Earth 4 m deep; accessible gold from meteorites",
+  "Physics World 2011: late veneer about 4 to 3.8 billion years ago"
+ ]
+}

@@ -149,8 +149,12 @@ def estimate_words(text, start=0.35, wps=2.75):
 
 # ---------------------------------------------------------------- timeline
 def voice_for(scene, cfg):
-    who = scene.get("voice") or ((scene.get("bubble") or {}).get("who")) or "narrator"
     cast = cfg.get("cast") or {}
+    if cfg.get("series_voice"):
+        # the series has one voice: every line is spoken by the main character
+        who = cfg["series_voice"]
+        return who, cast.get(who) or cfg.get("voice_id")
+    who = scene.get("voice") or ((scene.get("bubble") or {}).get("who")) or "narrator"
     return who, (cast.get(who) or cast.get("narrator") or os.environ.get("ELEVENLABS_VOICE_ID") or cfg.get("voice_id"))
 
 
@@ -178,13 +182,13 @@ def build_timeline(script, use_voice=True):
     """Each scene's line is voiced on its own (its character's voice), then laid end to end.
     Returns (clips [(start, bytes)], words, duration); scene start/end and word ranges are written into the scenes."""
     cfg = load_voice_cfg()
-    GAP, t = 0.28, 0.0
+    GAP, t = 0.08, 0.0
     words, clips = [], []
     for i, sc in enumerate(script["scenes"]):
         say = (sc.get("say") or "").strip()
         sc["start"] = round(t, 3)
         sc["w0"] = len(words)
-        lead = 0.25 if i == 0 else 0.12
+        lead = 0.15 if i == 0 else 0.05
         dur = 0.0
         if say:
             shown = say.split()
@@ -206,8 +210,8 @@ def build_timeline(script, use_voice=True):
         sc["w1"] = len(words)
         hold = float(sc.get("hold", 0))
         if sc.get("type") == "end":
-            hold = max(hold, 1.8)
-        dur = max(dur + GAP + hold, float(sc.get("min", 2.2)))
+            hold = max(hold, 1.5)
+        dur = max(dur + GAP + hold, float(sc.get("min", 1.6)))
         t += dur
         sc["end"] = round(t, 3)
     return clips, words, round(t + 0.15, 2)
@@ -278,7 +282,7 @@ def render(script_path, out_dir, use_voice=True, preview_frames=0, allow_sample=
             want = script.get("music") or ""
             named = [m for m in music if m.stem == want]
             pick = named[0] if named else music[sum(map(ord, stem)) % len(music)]
-            cmd += ["-stream_loop", "-1", "-i", str(pick), "-filter_complex", "[1:a]volume=1.0[v];[2:a]volume=0.09,afade=t=in:d=1.0,afade=t=out:st=%.2f:d=1.2[m];[v][m]amix=inputs=2:duration=first:dropout_transition=0:normalize=0[a]" % max(0, duration - 1.2), "-map", "0:v", "-map", "[a]"]
+            cmd += ["-stream_loop", "-1", "-i", str(pick), "-filter_complex", "[1:a]loudnorm=I=-15:TP=-1.5:LRA=11,aresample=44100[v];[2:a]loudnorm=I=-15:TP=-1.5:LRA=11,aresample=44100,volume=0.09,afade=t=in:d=0.6,afade=t=out:st=%.2f:d=1.2[m];[v][m]amix=inputs=2:duration=first:dropout_transition=0:normalize=0[a]" % max(0, duration - 1.2), "-map", "0:v", "-map", "[a]"]
         else:
             cmd += ["-map", "0:v", "-map", "1:a"]
         mp4 = out_dir / f"{stem}.mp4"

@@ -106,21 +106,48 @@ function human(id, o) {
 }
 
 /* ---------- Tally, the coin mascot ---------- */
+/* ---------- TALLY: the series' main character (locked design, see reels/CHARACTER.md) ---------- */
+const TALLY = { gold: "#F0C75A", goldL: "#FFF0B8", goldD: "#B07D22", edge: "#8A5E12", edgeD: "#5E3F0A", scarf: "#1F3A68", scarfD: "#152A4E", trim: "#F0C75A", glove: "#FFFFFF", line: "#2A2118", shoe: "#1F3A68" };
+function tallyArm(x0, y0, x1, y1, cx, cy) {
+  const T = TALLY;
+  return `<path d="M${x0} ${y0} Q${cx} ${cy} ${x1} ${y1}" stroke="${T.line}" stroke-width="15" fill="none" stroke-linecap="round"/>` +
+    `<circle cx="${x1}" cy="${y1}" r="24" fill="${T.glove}" stroke="${T.line}" stroke-width="5"/><path d="M${x1 - 10} ${y1 - 18} q10 -8 20 0" stroke="${T.line}" stroke-width="4" fill="none" stroke-linecap="round" opacity=".5"/>`;
+}
 function coin(o) {
   const { expr = "happy", blink = 0, open = 0, pose = "idle", t = 0, look = 0, tilt = 0 } = o;
-  const c = { top2: "#2A2118", skin: "#F7F1E3" };
-  const legs = `<path d="M160 430 L150 500 M240 430 L250 500" stroke="#2A2118" stroke-width="16" stroke-linecap="round"/><ellipse cx="140" cy="506" rx="30" ry="14" fill="#2A2118"/><ellipse cx="260" cy="506" rx="30" ry="14" fill="#2A2118"/>`;
-  const armsL = { point: "", wave: "", cheer: `<path d="M64 260 Q30 180 44 120" stroke="#2A2118" stroke-width="16" fill="none" stroke-linecap="round"/><circle cx="44" cy="116" r="22" fill="#F7F1E3"/>`, shrug: `<path d="M64 270 Q20 250 30 190" stroke="#2A2118" stroke-width="16" fill="none" stroke-linecap="round"/><circle cx="30" cy="186" r="22" fill="#F7F1E3"/>` }[pose];
-  const armL = armsL !== undefined ? armsL : `<path d="M62 290 Q24 330 40 380" stroke="#2A2118" stroke-width="16" fill="none" stroke-linecap="round"/><circle cx="40" cy="384" r="22" fill="#F7F1E3"/>`;
-  const w = Math.sin(t * 9) * 14;
-  const armsR = { point: `<path d="M338 270 Q390 240 410 190" stroke="#2A2118" stroke-width="16" fill="none" stroke-linecap="round"/><circle cx="412" cy="186" r="22" fill="#F7F1E3"/><path d="M420 176 l26 -22" stroke="#F7F1E3" stroke-width="12" stroke-linecap="round"/>`, wave: `<path d="M338 260 Q380 200 ${370 + w} 130" stroke="#2A2118" stroke-width="16" fill="none" stroke-linecap="round"/><circle cx="${370 + w}" cy="126" r="22" fill="#F7F1E3"/>`, cheer: `<path d="M336 260 Q370 180 356 120" stroke="#2A2118" stroke-width="16" fill="none" stroke-linecap="round"/><circle cx="356" cy="116" r="22" fill="#F7F1E3"/>`, shrug: `<path d="M336 270 Q380 250 370 190" stroke="#2A2118" stroke-width="16" fill="none" stroke-linecap="round"/><circle cx="370" cy="186" r="22" fill="#F7F1E3"/>`, think: `<path d="M330 300 Q300 330 262 300" stroke="#2A2118" stroke-width="16" fill="none" stroke-linecap="round"/><circle cx="258" cy="296" r="22" fill="#F7F1E3"/>` }[pose];
-  const armR = armsR || `<path d="M338 290 Q376 330 360 380" stroke="#2A2118" stroke-width="16" fill="none" stroke-linecap="round"/><circle cx="360" cy="384" r="22" fill="#F7F1E3"/>`;
+  const T = TALLY, w = Math.sin(t * 9) * 14, sw = Math.sin(t * 3.1) * 10;
+  const L = {
+    idle: tallyArm(64, 290, 36, 386, 26, 336), point: tallyArm(64, 290, 36, 386, 26, 336), hold: tallyArm(64, 290, 36, 386, 26, 336),
+    wave: tallyArm(64, 290, 36, 386, 26, 336), think: tallyArm(64, 290, 36, 386, 26, 336),
+    cheer: tallyArm(66, 250, 40, 112, 26, 180), shrug: tallyArm(66, 262, 26, 182, 14, 246),
+    explain: tallyArm(66, 280, 14, 300 + sw, 30, 320)
+  };
+  const R = {
+    idle: tallyArm(336, 290, 364, 386, 374, 336), point: tallyArm(336, 268, 414, 182, 396, 246) + `<path d="M426 170 l24 -24" stroke="${T.glove}" stroke-width="14" stroke-linecap="round"/><path d="M426 170 l24 -24" stroke="${T.line}" stroke-width="4" stroke-linecap="round" opacity=".35"/>`,
+    wave: tallyArm(336, 258, 370 + w, 128, 384, 196), cheer: tallyArm(334, 250, 360, 112, 374, 180), shrug: tallyArm(334, 262, 374, 182, 386, 246),
+    think: tallyArm(330, 300, 262, 304, 300, 340), hold: tallyArm(336, 290, 392, 330, 384, 312), explain: tallyArm(334, 280, 386, 300 - sw, 370, 320)
+  };
   const shine = 0.35 + 0.25 * Math.sin(t * 2.2);
-  return `<svg viewBox="-20 0 460 530" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="cg" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".45" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></radialGradient></defs>` +
-    legs + `<g transform="rotate(${tilt} 200 300)">` + armL + `<circle cx="200" cy="270" r="150" fill="#8A6118"/><circle cx="200" cy="262" r="146" fill="url(#cg)"/><circle cx="200" cy="262" r="122" fill="none" stroke="#C99A3A" stroke-width="6" stroke-dasharray="3 9"/>` +
-    `<path d="M110 170 Q150 120 220 118" stroke="#FFF7D6" stroke-width="14" fill="none" stroke-linecap="round" opacity="${shine}"/>` +
-    eyes(expr, 160, 240, 236, blink, look, 1.35) + brows(expr, 160, 240, 192) + mouth(expr, 200, 300, open, 40) + armR + `</g>` +
-    [[40, 90, 0], [370, 60, 1.3], [400, 330, 2.6], [10, 300, 3.9]].map(p => { const k = Math.max(0, Math.sin(t * 2.6 + p[2])); return `<path transform="translate(${p[0]} ${p[1]}) scale(${.3 + .7 * k})" d="M0 -22 L5 -5 L22 0 L5 5 L0 22 L-5 5 L-22 0 L-5 -5Z" fill="#FFF2C4" opacity="${k}"/>`; }).join("") + `</svg>`;
+  const tail = `<path d="M290 398 Q340 404 ${372 + sw} ${446 + sw * .5} L${398 + sw} ${428 + sw * .5} Q360 386 306 382Z" fill="${T.scarf}"/><path d="M${372 + sw} ${446 + sw * .5} L${398 + sw} ${428 + sw * .5}" stroke="${T.trim}" stroke-width="7" stroke-linecap="round"/><path d="M296 404 Q330 430 ${340 + sw * .6} 474 L${362 + sw * .6} 470 Q350 420 310 392Z" fill="${T.scarfD}"/><path d="M${340 + sw * .6} 474 L${362 + sw * .6} 470" stroke="${T.trim}" stroke-width="7" stroke-linecap="round"/>`;
+  return `<svg viewBox="-20 0 460 530" xmlns="http://www.w3.org/2000/svg"><defs>` +
+    `<radialGradient id="tg" cx=".36" cy=".3" r=".78"><stop offset="0" stop-color="${T.goldL}"/><stop offset=".48" stop-color="${T.gold}"/><stop offset="1" stop-color="${T.goldD}"/></radialGradient>` +
+    `<linearGradient id="te" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${T.edge}"/><stop offset="1" stop-color="${T.edgeD}"/></linearGradient></defs>` +
+    `<ellipse cx="200" cy="514" rx="120" ry="12" fill="#000" opacity=".28"/>` +
+    `<path d="M168 410 L160 488 M232 410 L240 488" stroke="${T.line}" stroke-width="16" stroke-linecap="round"/>` +
+    `<path d="M118 498 Q120 476 160 478 L176 480 Q182 506 164 510 L124 510Q116 508 118 498Z" fill="${T.shoe}"/><path d="M118 506 L178 506" stroke="${T.trim}" stroke-width="7" stroke-linecap="round"/>` +
+    `<path d="M282 498 Q280 476 240 478 L224 480 Q218 506 236 510 L276 510Q284 508 282 498Z" fill="${T.shoe}"/><path d="M222 506 L282 506" stroke="${T.trim}" stroke-width="7" stroke-linecap="round"/>` +
+    `<g transform="rotate(${tilt} 200 300)">` + (L[pose] || L.idle) +
+    `<circle cx="212" cy="272" r="150" fill="url(#te)"/><circle cx="212" cy="272" r="146" fill="none" stroke="${T.edgeD}" stroke-width="7" stroke-dasharray="3 7"/>` +
+    `<circle cx="200" cy="262" r="146" fill="url(#tg)"/><circle cx="200" cy="262" r="146" fill="none" stroke="#FFE7A0" stroke-width="3" opacity=".6"/>` +
+    `<circle cx="200" cy="262" r="126" fill="none" stroke="#C99A3A" stroke-width="5" opacity=".75"/><circle cx="200" cy="262" r="118" fill="none" stroke="#FFF2C4" stroke-width="2" opacity=".4"/>` +
+    `<path d="M104 176 Q146 120 222 116" stroke="#FFF7D6" stroke-width="14" fill="none" stroke-linecap="round" opacity="${shine}"/>` +
+    `<circle cx="138" cy="290" r="17" fill="#E8875A" opacity=".33"/><circle cx="262" cy="290" r="17" fill="#E8875A" opacity=".33"/>` +
+    eyes(expr, 154, 246, 236, blink, look, 1.9) + brows(expr, 154, 246, 178) + mouth(expr, 200, 312, open, 50) +
+    `<path d="M74 352 Q200 418 326 352 L330 384 Q200 456 70 384Z" fill="${T.scarf}"/><path d="M72 370 Q200 436 328 370" stroke="${T.scarfD}" stroke-width="5" fill="none" opacity=".6"/>` +
+    `<path d="M74 352 Q200 418 326 352" stroke="${T.trim}" stroke-width="6" fill="none"/><path d="M70 384 Q200 456 330 384" stroke="${T.trim}" stroke-width="6" fill="none"/>` +
+    tail + `<circle cx="296" cy="392" r="16" fill="${T.scarfD}" stroke="${T.trim}" stroke-width="4"/>` +
+    (R[pose] || R.idle) + `</g>` +
+    [[30, 90, 0], [380, 56, 1.3], [410, 330, 2.6], [0, 300, 3.9]].map(p => { const k = Math.max(0, Math.sin(t * 2.6 + p[2])); return `<path transform="translate(${p[0]} ${p[1]}) scale(${.3 + .7 * k})" d="M0 -22 L5 -5 L22 0 L5 5 L0 22 L-5 5 L-22 0 L-5 -5Z" fill="#FFF2C4" opacity="${k}"/>`; }).join("") + `</svg>`;
 }
 
 function drawChar(id, o) { return CAST[id] && CAST[id].kind === "coin" ? coin(o) : (CAST[id] ? human(id, o) : ""); }
@@ -153,6 +180,10 @@ function setting(name) {
         `<rect x="580" y="300" width="420" height="300" rx="20" fill="#071318" stroke="#2E6672" stroke-width="8"/><circle cx="790" cy="450" r="260" fill="url(#lg)"/><rect x="690" y="340" width="200" height="220" rx="14" fill="#F0C75A"/><text x="712" y="390" font-family="Inter" font-weight="800" font-size="34" fill="#5A3F0E">79</text><text x="790" y="490" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="800" font-size="110" fill="#3A280A">Au</text><text x="790" y="540" text-anchor="middle" font-family="Inter" font-weight="700" font-size="28" fill="#5A3F0E">Gold</text>` +
         [760, 960].map(y => `<rect x="60" y="${y}" width="960" height="14" fill="#1E3E47"/>` + Array.from({ length: 8 }, (_, i) => { const x = 110 + i * 118, h = 60 + (i % 3) * 24, col = ["#4FD1C5", "#F0C75A", "#E86A7A", "#7FA8F0"][i % 4]; return `<path d="M${x - 16} ${y} L${x - 16} ${y - h + 20} L${x - 30} ${y - h} L${x + 30} ${y - h} L${x + 16} ${y - h + 20} L${x + 16} ${y}Z" fill="rgba(255,255,255,.12)" stroke="#9FD8DE" stroke-width="3"/><rect x="${x - 14}" y="${y - h * .5}" width="28" height="${h * .5 - 2}" fill="${col}" opacity=".75"/>`; }).join("")).join("")) +
       L("near", `<rect x="-40" y="1540" width="1160" height="420" fill="#16323A"/><rect x="-40" y="1520" width="1160" height="30" fill="#2B5560"/>`);
+    case "space": return L("far", `<defs><radialGradient id="neb1" cx=".3" cy=".25" r=".6"><stop offset="0" stop-color="#5B3FA0" stop-opacity=".55"/><stop offset="1" stop-color="#5B3FA0" stop-opacity="0"/></radialGradient><radialGradient id="neb2" cx=".8" cy=".7" r=".6"><stop offset="0" stop-color="#1E6E9A" stop-opacity=".5"/><stop offset="1" stop-color="#1E6E9A" stop-opacity="0"/></radialGradient><radialGradient id="neb3" cx=".6" cy=".45" r=".35"><stop offset="0" stop-color="#F0C75A" stop-opacity=".22"/><stop offset="1" stop-color="#F0C75A" stop-opacity="0"/></radialGradient></defs><rect width="1080" height="1920" fill="#060714"/><rect width="1080" height="1920" fill="url(#neb1)"/><rect width="1080" height="1920" fill="url(#neb2)"/><rect width="1080" height="1920" fill="url(#neb3)"/>` +
+        Array.from({ length: 140 }, (_, i) => `<circle cx="${(i * 197) % 1080}" cy="${(i * 331) % 1920}" r="${1 + (i % 4) * .7}" fill="#FFF" opacity="${.25 + (i % 5) * .14}"/>`).join("") +
+        `<circle cx="860" cy="420" r="120" fill="#C9A24B" opacity=".9"/><circle cx="860" cy="420" r="120" fill="url(#neb2)"/><path d="M740 430 Q860 380 980 410" stroke="#F0D48A" stroke-width="6" fill="none" opacity=".5"/>`) +
+      L("near", `<circle cx="160" cy="2320" r="760" fill="#2A3350"/><circle cx="160" cy="2320" r="760" fill="none" stroke="#8FB4FF" stroke-width="10" opacity=".35"/>` + Array.from({ length: 9 }, (_, i) => `<circle cx="${80 + i * 120}" cy="${1640 + (i % 3) * 40}" r="${16 + (i % 3) * 8}" fill="#1E2540"/>`).join(""));
     default: return "";
   }
 }
