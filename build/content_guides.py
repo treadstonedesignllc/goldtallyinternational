@@ -99,6 +99,14 @@ def guide(slug, title, seo, desc, kind, minutes, body, faqs=None, tools=None, ke
         schema.append({"@context": "https://schema.org", "@type": "HowTo", "name": title, "description": desc,
                        "step": [{"@type": "HowToStep", "position": i + 1, "name": n, "text": t} for i, (n, t) in enumerate(howto)]})
     body = _answer_first(body)
+    if howto:
+        # HowTo schema must describe steps the reader can see. If the body does not already show them, list them.
+        import re as _re
+        from html import unescape as _unesc
+        _plain = _re.sub(r"\s+", " ", _unesc(_re.sub(r"<[^>]+>", " ", body)))
+        if not all(_re.sub(r"\s+", " ", _unesc(_re.sub(r"<[^>]+>", " ", t)))[:50] in _plain for n, t in howto):
+            body += '<h2 id="steps">The steps at a glance</h2><ol class="steps-list">' + "".join(
+                f"<li><strong>{n}.</strong> {t}</li>" for n, t in howto) + "</ol>"
     tl = "".join(f'<li><a href="{h}">{n}</a></li>' for h, n in (tools or []))
     kf = "".join(f'<div class="lbl">{a}</div><div class="v">{b}</div>' for a, b in (keyfigs or []))
     body_html = f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>{title}</h1><p class="lede">{desc}</p>

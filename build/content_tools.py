@@ -14,7 +14,7 @@ def faq_ld(faqs):
 
 
 def app_ld(name, path, desc):
-    return {"@context": "https://schema.org", "@type": "WebApplication", "name": f"{name} | {BRAND}", "url": DOMAIN + path,
+    return {"@context": "https://schema.org", "@type": "WebApplication", "name": name, "url": DOMAIN + path,
             "description": desc, "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript",
             "isAccessibleForFree": True, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
             "publisher": ORG_REF}
@@ -28,7 +28,7 @@ def tool_page(path, name, title, desc, h1, lede, artsvg, tool_html, how, faqs, g
 <div><h2 style="margin-bottom:12px">Questions</h2>{faq_block(faqs)}</div></div></section>
 <section class="band"><div class="wrap"><div class="sec-head"><div><h2>Related guides</h2></div></div><div class="related">{rel_guides}</div>
 <div class="sec-head mt2"><div><h2>More gold tools</h2></div></div>{tool_grid(lambda x: x, exclude=path)}</div></section>'''
-    page(path, title, desc, body, schema=[app_ld(name, path, desc), faq_ld(faqs)], crumbs=[("/tools/", "Tools"), (None, name)], nav="tools", priority=priority)
+    page(path, title, desc, body, schema=[app_ld(title.split(":")[0], path, desc), faq_ld(faqs)], crumbs=[("/tools/", "Tools"), (None, name)], nav="tools", priority=priority)
 
 
 G = lambda slug, t, d: (f"/guides/{slug}/", t, d)

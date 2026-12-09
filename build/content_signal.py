@@ -160,7 +160,7 @@ body = body.replace("[[FAQ]]", '<section class="sx-sec sx-faq"><div class="wrap 
 page("/gold-market-signal/", "Gold market signal today: analysis of trend and news",
      "Free gold market signal: a live technical reading plus analysis of rates, the dollar, central banks and news, scored bearish to bullish with sources shown.",
      body,
-     schema=[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Gold Market Signal", "url": DOMAIN + "/gold-market-signal/",
+     schema=[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Gold Market Signal", "url": DOMAIN + "/gold-market-signal/", "publisher": {"@id": DOMAIN + "/#org"},
               "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
               "description": "Reading of the gold market combining live technical analysis with a regularly updated brief on fundamentals and news.", "dateModified": B["updated"]},
              {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]}],

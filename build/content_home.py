@@ -180,7 +180,7 @@ page("/", "Gold price today, My Gold Vault and gold market signal",
      "Value all your gold live in vori, tola or grams with My Gold Vault, and read the market with our free Gold Market Signal. Live prices in 36 currencies.",
      body, schema=[
          org_node(),
-         {"@context": "https://schema.org", "@type": "WebApplication", "name": "My Gold Vault", "url": DOMAIN + "/my-gold/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any",
+         {"@context": "https://schema.org", "@type": "WebApplication", "@id": DOMAIN + "/my-gold/#app", "name": "My Gold Vault", "url": DOMAIN + "/my-gold/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any",
           "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": ["en", "bn", "hi", "ur", "ar", "fa", "tr", "id", "ms", "zh", "es", "fr", "pt", "ru", "de"],
           "description": "Value every piece of gold you own, in vori, tola, grams or ounces, at today's price, in 15 languages.", "publisher": {"@id": DOMAIN + "/#org"}},
          {"@context": "https://schema.org", "@type": "WebSite", "@id": SITE_ID, "name": BRAND, "url": DOMAIN + "/", "inLanguage": "en", "description": "Value your gold live and read the gold market clearly.", "publisher": {"@id": ORG_ID}},

@@ -578,7 +578,7 @@ page("/gold-price/", "Live gold price today in 36 currencies", "Live gold price 
 <p>A tola is 11.6638 g and a kilo is 1,000 g. Retail prices in shops add duty, tax, dealer premiums and making charges, which differ by country. Read our <a href="/methodology/">methodology and data sources</a>.</p></div>
 <div class="prose"><h2>Purity used for each karat</h2><div class="tbl-wrap"><table class="tbl"><thead><tr><th scope="col">Karat</th><th scope="col">Purity used</th><th scope="col">Hallmark</th></tr></thead><tbody>
 <tr><th scope="row">24K</th><td>100% (sold as 99.9%)</td><td>999</td></tr><tr><th scope="row">22K</th><td>91.67%</td><td>916</td></tr><tr><th scope="row">21K</th><td>87.5%</td><td>875</td></tr><tr><th scope="row">18K</th><td>75%</td><td>750</td></tr><tr><th scope="row">14K</th><td>58.5%</td><td>585</td></tr><tr><th scope="row">10K</th><td>41.7%</td><td>417</td></tr><tr><th scope="row">9K</th><td>37.5%</td><td>375</td></tr></tbody></table></div></div></div></section>''',
-     schema=[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Live Gold Price | Gold Tally International", "url": DOMAIN + "/gold-price/",
+     schema=[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Live Gold Price", "url": DOMAIN + "/gold-price/", "publisher": {"@id": DOMAIN + "/#org"},
               "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "isAccessibleForFree": True,
               "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Gold price per ounce, gram, kilo and tola in 36 currencies by karat."}],
      crumbs=[(None, "Gold price")], nav="price", priority="1.0")

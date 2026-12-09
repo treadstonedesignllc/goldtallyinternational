@@ -197,6 +197,8 @@ def render(p):
     og = og_image(p["path"])
     if not og.endswith("/og-default.png"):
         p = dict(p, schema=[dict(s, image=og) if s.get("image") == DOMAIN + "/assets/img/og-default.png" else s for s in p["schema"]])
+    # Article-type nodes need an image for Google's article features; use the page's preview image when none is set.
+    p = dict(p, schema=[dict(s, image=og) if s.get("@type") in ("Article", "NewsArticle", "BlogPosting") and not s.get("image") else s for s in p["schema"]])
     cl = crumbs_ld(p)
     if cl:
         p = dict(p, schema=p["schema"] + [cl])

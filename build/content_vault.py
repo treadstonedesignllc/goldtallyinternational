@@ -69,7 +69,7 @@ body = f'''<div id="vault" class="vault">
 
 page("/my-gold/", "My Gold Vault: what your gold is worth today",
      "Add your gold jewellery, coins and bars in your own units, like vori, tola or grams, and see live value per piece and in total, in your language.",
-     body, schema=[{"@context": "https://schema.org", "@type": "WebApplication", "name": "My Gold Vault | " + BRAND, "url": DOMAIN + "/my-gold/",
+     body, schema=[{"@context": "https://schema.org", "@type": "WebApplication", "@id": DOMAIN + "/my-gold/#app", "name": "My Gold Vault", "url": DOMAIN + "/my-gold/", "publisher": {"@id": DOMAIN + "/#org"},
                     "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "isAccessibleForFree": True,
                     "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
                     "description": "Personal gold dashboard: value of each piece and total, in local units and currency, with local jewellers' rates where available."}],
