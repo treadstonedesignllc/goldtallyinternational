@@ -180,15 +180,15 @@ guide("gold-hallmarks-explained", "Gold hallmarks: what 375, 585, 750, 916 and 9
 <h2>Karat marks</h2>
 <p>Alongside or instead of the fineness number you may see a karat mark: 14K, 14KT, 18ct or 22K. "K" and "KT" are common in North America, Asia and the Gulf; "ct" is common in the United Kingdom and Australia. Karat marks alone are applied by the maker. Many countries also have an independent testing system that adds its own marks.</p>
 <h2>United Kingdom</h2>
-<p>UK hallmarking is among the oldest systems in the world. Under the Hallmarking Act 1973, gold items over 1 gram must be hallmarked by one of the four assay offices before they can be described as gold. A full UK hallmark has three compulsory parts:</p>
+<p>UK hallmarking is among the oldest systems in the world. Under the Hallmarking Act 1973, gold items over 1 gram must be hallmarked by one of the four assay offices (London, Birmingham, Sheffield and Edinburgh) before they can be described as gold. The approved gold standards are 375, 585, 750, 916.6, 990 and 999. A full UK hallmark has three compulsory parts:</p>
 <ul><li><strong>Sponsor's mark</strong>: the initials of the maker or importer, inside a shield.</li>
 <li><strong>Fineness mark</strong>: the purity number, such as 375, 585 or 750.</li>
 <li><strong>Assay office mark</strong>: a leopard's head for London, an anchor for Birmingham, a rose for Sheffield and a castle for Edinburgh.</li></ul>
-<p>A date letter and traditional symbols are optional extras.</p>
+<p>A date letter, a traditional fineness symbol and a Convention mark are optional extras. Dealers in the UK must display the official Dealer's Notice that explains these marks.</p>
 <h2>India</h2>
-<p>Hallmarked gold jewellery in India is certified under the Bureau of Indian Standards (BIS) scheme. The mark has three parts: the BIS logo, the purity grade (for example 22K916 or 18K750), and a six-digit alphanumeric HUID code unique to the piece. You can check an HUID with the official BIS Care app before you buy.</p>
+<p>Hallmarked gold jewellery in India is certified under the Bureau of Indian Standards (BIS) scheme. The mark has three parts: the BIS logo, the purity grade (for example 22K916 or 18K750), and a six-digit alphanumeric HUID code unique to the piece. Since 1 April 2023, hallmarked gold jewellery may only be sold with a HUID, and hallmarking is compulsory in 373 districts according to the Ministry of Consumer Affairs (December 2025). 9K (375) was added to the hallmarking grades in July 2025. You can check a HUID with "Verify HUID" in the official BIS Care app before you buy; our guide on <a href="/guides/check-bis-hallmark-huid/">how to check a BIS hallmark and HUID</a> shows each step.</p>
 <h2>United States and Canada</h2>
-<p>There is no compulsory independent hallmarking in the United States. Makers stamp a quality mark such as 14K or 585, and federal law requires a karat mark to be accompanied by the registered trademark of the company responsible for it. Canada has a similar framework under its Precious Metals Marking Act.</p>
+<p>There is no compulsory independent hallmarking in the United States. Makers stamp a quality mark such as 14K or 585. The Federal Trade Commission's Jewelry Guides (16 CFR 23.3) say gold may only be described as "gold" with a correct karat designation, such as 14 Karat or 14K, and federal law requires a karat mark to be accompanied by the registered trademark of the company responsible for it. Canada has a similar framework under its Precious Metals Marking Act.</p>
 <h2>The Gulf and the wider Middle East</h2>
 <p>Jewellery in the Gulf is commonly stamped 875 for 21K, 916 for 22K and 750 for 18K, often with the mark of the national testing laboratory or the maker. If a seller cannot tell you the purity, or the piece carries no stamp at all, ask for it to be tested before you pay.</p>
 <h2>International Convention marks</h2>
@@ -203,7 +203,15 @@ guide("gold-hallmarks-explained", "Gold hallmarks: what 375, 585, 750, 916 and 9
             ("Is 916 gold 22 carat?", "Yes. 916 is the fineness mark for 22K gold."),
             ("What does 14K GF mean?", "Gold filled. The item has a layer of 14K gold bonded to a base metal core. It is not solid 14K gold and has little scrap value.")],
       tools=[("/tools/karat-purity-converter/", "Karat and Purity"), ("/tools/gold-value-calculator/", "Gold Value Calculator")],
-      keyfigs=[("375", "9K, 37.5%"), ("750", "18K, 75%"), ("916", "22K, 91.67%")])
+      keyfigs=[("375", "9K, 37.5%"), ("750", "18K, 75%"), ("916", "22K, 91.67%")],
+      sources=[("British Hallmarking Council: Hallmarking guidance notes, November 2022 (standards, exemption weights, assay offices)", "https://assets.publishing.service.gov.uk/media/63a333b9d3bf7f37654767e0/hallmarking-guidance-notes.pdf"),
+               ("The Assay Office London: Dealer's Notice, 2025 (compulsory and optional marks, Common Control Mark)", "https://assayofficelondon.co.uk/media/3205/london-dealers-notice-2025-a4.pdf"),
+               ("GOV.UK: Hallmarking, how businesses can comply with the law", "https://www.gov.uk/guidance/hallmarking-how-businesses-can-comply-with-the-law"),
+               ("Press Information Bureau, 4 March 2023: six-digit HUID compulsory for sale of hallmarked gold jewellery", "https://pib.gov.in/PressReleasePage.aspx?PRID=1904262"),
+               ("Press Information Bureau, 4 December 2025: update on mandatory HUID (373 districts)", "https://pib.gov.in/PressReleasePage.aspx?PRID=2198764"),
+               ("Business Standard, 21 July 2025: 9 carat gold gets BIS hallmarking approval", "https://www.business-standard.com/india-news/9-carat-gold-gets-bis-hallmarking-approval-affordable-jewellery-125072100728_1.html"),
+               ("eCFR: 16 CFR 23.3, misrepresentation as to gold content", "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-23/section-23.3")],
+      updated="2026-12-09")
 
 # 4 ---------------------------------------------------------------
 tola_rows = [[f"{t} tola", f"{t*TOLA:,.4f} g", money(t * TOLA * g(24)), money(t * TOLA * g(22))] for t in (1, 2, 5, 10, 20)]
@@ -291,7 +299,7 @@ guide("zakat-on-gold-explained", "Zakat on gold explained", "Zakat on gold",
 <ul><li><strong>Gold nisab: 85 grams of pure gold</strong>, based on the classical measure of 20 mithqal.</li>
 <li><strong>Silver nisab: 595 grams of pure silver</strong>, based on 200 dirhams.</li></ul>
 <h2>Is the nisab 85 grams or 87.48 grams?</h2>
-<p>Both figures describe the same classical measure of 20 mithqal. Most zakat organisations today use 85 grams. Some, including the National Zakat Foundation in the UK, convert 20 mithqal as 7.5 tola and use 87.48 grams. The gap is 2.48 grams of pure gold, so it only changes the answer for holdings very close to the threshold. If yours is between the two, ask your scholar which figure to follow. The worked example below and the zakat calculator use 85 grams.</p>
+<p>Both figures describe the same classical measure of 20 mithqal, and both are widely used. Islamic Relief Worldwide, Islamic Relief Canada and the National Zakat Foundation in the UK convert 20 mithqal as 7.5 tola and use 87.48 grams. The Zakat Foundation of America uses 85 grams, and Islamic Relief Australia uses 85 grams while naming 87.48 grams as another opinion. The gap is 2.48 grams of pure gold, so it only changes the answer for holdings very close to the threshold. If yours is between the two, ask your scholar which figure to follow. The worked example below and the zakat calculator use 85 grams.</p>
 <h2>How much gold of each karat reaches the nisab</h2>
 <p>Because only pure gold counts, you need more than 85 grams of jewellery to reach the nisab. Divide 85 by the purity of the karat:</p>
 {tbl(["Karat", "Pure gold", "Weight that holds 85 g pure", "In tola"], [[k, f"{pct}%", f"{85 / f:.2f} g", f"{85 / f / TOLA:.2f} tola"] for k, pct, f in (("24K", "99.9", 0.999), ("22K", "91.67", 0.9167), ("21K", "87.5", 0.875), ("18K", "75", 0.75))], "Gold nisab by karat")}
@@ -318,14 +326,18 @@ guide("zakat-on-gold-explained", "Zakat on gold explained", "Zakat on gold",
             ("Is zakat due on gold jewellery I wear?", "Scholars differ. The Hanafi school says yes; the majority view in the other three Sunni schools is that jewellery for permissible personal use is exempt. Please ask a scholar you trust."),
             ("Do I pay zakat on 22K gold by its full weight?", "No. Zakat is assessed on the pure gold content. Multiply the weight by 91.67% for 22K, 87.5% for 21K or 75% for 18K."),
             ("Should I use the gold or silver nisab?", "Both are followed. Many scholars recommend the silver nisab when gold is combined with cash and other assets. Gold Tally International lets you choose and shows the working for each."),
-            ("Is the gold nisab 85 grams or 87.48 grams?", "Both come from the classical 20 mithqal. Most organisations use 85 grams; some convert 20 mithqal as 7.5 tola, which is 87.48 grams. It only matters for holdings between the two figures."),
+            ("Is the gold nisab 85 grams or 87.48 grams?", "Both come from the classical 20 mithqal and both are widely used. Islamic Relief Worldwide and the National Zakat Foundation use 87.48 grams (7.5 tola); the Zakat Foundation of America uses 85 grams. It only matters for holdings between the two figures."),
             ("How much 22K gold before zakat is due?", "92.72 grams of 22K gold holds 85 grams of pure gold, the gold nisab. For 21K it is 97.14 grams and for 18K 113.33 grams.")],
       tools=[("/tools/zakat-on-gold-calculator/", "Zakat on Gold calculator"), ("/tools/karat-purity-converter/", "Karat and Purity"), ("/tools/gold-unit-converter/", "Unit Converter")],
       keyfigs=[("Gold nisab", "85 g"), ("Silver nisab", "595 g"), ("Rate", "2.5%")],
       sources=[("Zakat Foundation of America: How do you calculate zakat on gold (85 g gold nisab, 595 g silver nisab, 2.5%, jewellery views)", "https://www.zakat.org/how-do-you-calculate-zakat-on-gold"),
                ("Islam Question and Answer 214221: How to calculate zakah on gold (85 g of 24K, grams × karat ÷ 24)", "https://islamqa.info/en/answers/214221/how-to-calculate-zakah-on-gold"),
                ("National Zakat Foundation: converting bhoris, tolas and voris into grams (87.48 g nisab)", "https://nzf.org.uk/knowledge/how-do-you-convert-your-gold-from-bhoris-tolas-and-voris-into-grams/"),
+               ("Islamic Relief Worldwide: Nisab (87.48 g gold, 612.36 g silver)", "https://islamic-relief.org/zakat/nisab/"),
+               ("Islamic Relief Canada: Zakat on gold (87.48 g gold nisab, updated October 2026)", "https://www.islamicreliefcanada.org/our-work/zakat/zakat-on-gold"),
+               ("Islamic Relief Australia: Nisab (85 g gold, 87.48 g as another opinion)", "https://islamicrelief.org.au/our-work/islamic-giving/nisab/"),
                ("Al Jazeera, 26 February 2026: How higher gold prices are affecting zakat calculations", "https://aljazeera.com/features/2026/2/26/how-higher-gold-prices-are-affecting-zakat-calculations-this-ramadan")],
+      corrections=[("2026-12-09", "The page said most zakat organisations use 85 grams. That was not supported: Islamic Relief Worldwide, Islamic Relief Canada and the National Zakat Foundation use 87.48 grams, and the Zakat Foundation of America and Islamic Relief Australia use 85 grams. It now says both figures are widely used and names bodies on each side.")],
       updated="2026-12-09")
 
 # 7 ---------------------------------------------------------------
