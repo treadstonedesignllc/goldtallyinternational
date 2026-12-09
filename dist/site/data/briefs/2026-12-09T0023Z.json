@@ -1,0 +1,210 @@
+{
+  "updated": "2026-12-09T00:23:00Z",
+  "price_note": "Spot gold was at $3,783.56 an ounce at 14:33 GMT on Tuesday 8 December, up 0.2% on the day, after reaching $3,822.83 on Monday, its highest level since 18 November; US February gold futures were at $3,808.40.",
+  "fundamental": {
+    "score": -0.1,
+    "confidence": "Low"
+  },
+  "headline": "Gold holds near $3,784 on Fed decision day, with a 93% chance of a quarter point rate rise priced",
+  "summary": "Spot gold stood at $3,783.56 at 14:33 GMT on Tuesday, up 0.2%, as the Fed's final meeting of the year began. CME FedWatch prices a 93% chance of a 0.25 percentage point rate rise on 9 December and a 7% chance of a 0.5 point rise, and the US 10-year Treasury yield closed at 5.02%, both of which weigh on gold. China's 25th straight month of central bank buying, November's fall in US payrolls and a US funding deadline at the start of 12 December support demand. The bearish factors carry slightly more weight, giving a raw reading of -0.22; because the rate rise is close to fully expected, our analysis desk moves it 0.12 towards zero to -0.10, with low confidence. The Fed decision and projections at 19:00 GMT today and US consumer prices on Thursday are the next scheduled tests.",
+  "factors": [
+    {
+      "name": "US interest rates",
+      "direction": "bearish",
+      "weight": 3,
+      "detail": "Traders price a 93% chance of a 0.25 percentage point Fed rate rise at the meeting that ends on 9 December and a 7% chance of a 0.5 point rise, according to the CME FedWatch Tool as reported by Reuters. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
+      "source": {
+        "title": "Business Recorder (Reuters): Gold steady ahead of Fed rate call, US inflation data",
+        "url": "https://www.brecorder.com/news/40452707/gold-steady-ahead-of-fed-rate-call-us-inflation-data"
+      }
+    },
+    {
+      "name": "US Treasury yields",
+      "direction": "bearish",
+      "weight": 2,
+      "detail": "The US 10-year Treasury yield rose 0.02 percentage points to 5.02% on 8 December, about 0.83 points higher than a year earlier, according to Trading Economics. Higher yields raise the cost of holding gold.",
+      "source": {
+        "title": "Trading Economics: US 10 Year Treasury Note Yield",
+        "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+      }
+    },
+    {
+      "name": "Central bank buying",
+      "direction": "bullish",
+      "weight": 2,
+      "detail": "The People's Bank of China has added gold to its reserves for 25 consecutive months, Investing.com reported on 8 December. Steady official buying is a source of demand.",
+      "source": {
+        "title": "Investing.com: Gold prices mixed as investors weigh Fed outlook ahead of policy meeting",
+        "url": "https://ng.investing.com/news/commodities-news/gold-prices-mixed-as-investors-weigh-fed-outlook-ahead-of-policy-meeting-2848128"
+      }
+    },
+    {
+      "name": "US jobs data",
+      "direction": "bullish",
+      "weight": 1,
+      "detail": "Data on 4 December showed the US economy unexpectedly shed jobs in November and gains in the prior two months were revised lower, Reuters reported. Weaker jobs data tends to ease pressure for further rate rises.",
+      "source": {
+        "title": "Business Recorder (Reuters): Gold edges up as traders brace for Fed's final rate decision of the year",
+        "url": "https://www.brecorder.com/news/40452645/gold-edges-up-as-traders-brace-for-feds-final-rate-decision-of-the-year"
+      }
+    },
+    {
+      "name": "US government funding",
+      "direction": "bullish",
+      "weight": 1,
+      "detail": "US government funding expires at midnight Eastern time at the start of 12 December. House Republican leaders unveiled a stopgap through 19 March and plan a vote on 9 December, while the Senate had no deal on its broader bill as of 8 December, ABC News reported. Shutdown risk usually adds to demand for safe assets.",
+      "source": {
+        "title": "ABC News: Republicans remain at odds over how to fund the government as House plows ahead with its own bill",
+        "url": "https://abc7news.com/story/republicans-remain-odds-how-fund-government-house-plows-ahead-own-bill/20133294/"
+      }
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-08",
+      "title": "House Republicans plan a 9 December vote on a stopgap through 19 March as Senate talks continue",
+      "source": "ABC News",
+      "url": "https://abc7news.com/story/republicans-remain-odds-how-fund-government-house-plows-ahead-own-bill/20133294/",
+      "impact": "bullish",
+      "why": "Funding still lapses at the start of 12 December without a deal, and shutdown risk usually adds to demand for safe assets."
+    },
+    {
+      "date": "2026-12-08",
+      "title": "CME FedWatch prices a 93% chance of a quarter point Fed rate rise and 7% for a half point",
+      "source": "Business Recorder (Reuters)",
+      "url": "https://www.brecorder.com/news/40452707/gold-steady-ahead-of-fed-rate-call-us-inflation-data",
+      "impact": "bearish",
+      "why": "Higher rates raise the cost of holding gold, which pays no interest."
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Spot gold edges up 0.2% to $3,783.56 as the Fed's two-day meeting begins",
+      "source": "Business Recorder (Reuters)",
+      "url": "https://www.brecorder.com/news/40452645/gold-edges-up-as-traders-brace-for-feds-final-rate-decision-of-the-year",
+      "impact": "neutral",
+      "why": "Gold held below Monday's high of $3,822.83 as markets waited for the Fed decision."
+    },
+    {
+      "date": "2026-12-08",
+      "title": "US 10-year Treasury yield closes at 5.02%, up 0.02 points",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/united-states/government-bond-yield",
+      "impact": "bearish",
+      "why": "Higher yields raise the cost of holding gold."
+    },
+    {
+      "date": "2026-12-08",
+      "title": "China's central bank extends its gold buying to 25 consecutive months",
+      "source": "Investing.com",
+      "url": "https://ng.investing.com/news/commodities-news/gold-prices-mixed-as-investors-weigh-fed-outlook-ahead-of-policy-meeting-2848128",
+      "impact": "bullish",
+      "why": "Central bank buying is a steady source of demand."
+    },
+    {
+      "date": "2026-12-08",
+      "title": "House unveils a short-term funding bill while the Senate works on a broader package",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/",
+      "impact": "neutral",
+      "why": "A stopgap would remove the near-term shutdown risk, which usually supports safe assets."
+    },
+    {
+      "date": "2026-12-04",
+      "title": "US economy unexpectedly sheds jobs in November, with earlier gains revised lower",
+      "source": "Business Recorder (Reuters)",
+      "url": "https://www.brecorder.com/news/40452645/gold-edges-up-as-traders-brace-for-feds-final-rate-decision-of-the-year",
+      "impact": "bullish",
+      "why": "Weaker jobs data tends to ease pressure for further rate rises."
+    }
+  ],
+  "calendar": [
+    {
+      "when": "2026-12-09T19:00:00Z",
+      "event": "US Federal Reserve rate decision and Summary of Economic Projections (FOMC meeting 8 to 9 December)",
+      "country": "US",
+      "why": "The size of any rise and the projected path for 2027 can move gold sharply.",
+      "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "when": "2026-12-09T19:30:00Z",
+      "event": "FOMC press conference",
+      "country": "US",
+      "why": "Comments on future rate rises often move the dollar and gold.",
+      "source": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    },
+    {
+      "when": "2026-12-10T13:30:00Z",
+      "event": "US consumer price index (CPI) for November",
+      "country": "US",
+      "why": "Hotter inflation supports more rate rises; cooler inflation eases pressure on gold.",
+      "source": "https://www.bls.gov/schedule/news_release/cpi.htm"
+    },
+    {
+      "when": "2026-12-15T13:30:00Z",
+      "event": "US producer price index (PPI) for November",
+      "country": "US",
+      "why": "Producer prices feed into the inflation outlook that shapes Fed rate decisions.",
+      "source": "https://www.bls.gov/schedule/"
+    },
+    {
+      "when": "2026-12-17T13:30:00Z",
+      "event": "US import and export price indexes for November",
+      "country": "US",
+      "why": "Import prices add to the inflation picture the Fed weighs.",
+      "source": "https://www.bls.gov/schedule/"
+    }
+  ],
+  "watch": [
+    "Whether the Fed raises by 0.25 or 0.5 percentage points at 19:00 GMT on 9 December, and how many further rises its projections show for 2027.",
+    "US consumer prices for November on 10 December and producer prices on 15 December; hotter readings would add to the case for more rate rises, cooler ones would ease it.",
+    "The House vote on a stopgap through 19 March and whether the Senate agrees before funding lapses at the start of 12 December.",
+    "The US 10-year Treasury yield near 5%, which raises the cost of holding gold when it rises.",
+    "Further central bank buying after China's 25 straight months of purchases."
+  ],
+  "history": [
+    {
+      "updated": "2026-12-06T14:30:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-06T18:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-07T00:20:00Z",
+      "fundamental": 0.17
+    },
+    {
+      "updated": "2026-12-07T06:20:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-07T12:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-07T18:22:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T00:21:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T06:35:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T12:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T18:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-09T00:23:00Z",
+      "fundamental": -0.1
+    }
+  ]
+}
