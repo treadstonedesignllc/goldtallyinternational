@@ -1,0 +1,87 @@
+{
+  "id": "2026-12-10-02",
+  "series": "morning-price",
+  "series_label": "Morning price",
+  "slot_utc": "2026-12-10T02:00Z",
+  "title": "What 22K gold is worth this morning across South Asia",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "{{date}}",
+      "text": "What 22K gold is worth this morning across South Asia",
+      "highlight": [
+        "22K"
+      ],
+      "say": "Here is what twenty-two karat gold is worth this morning across South Asia."
+    },
+    {
+      "type": "number",
+      "label": "Spot gold, per troy ounce (USD)",
+      "value": "{{spot}}",
+      "prefix": "$",
+      "decimals": 0,
+      "sub": "The world wholesale price of pure gold",
+      "with": {
+        "who": "tally",
+        "expr": "happy",
+        "pose": "point"
+      },
+      "voice": "tally",
+      "say": "Spot gold is {{sym:USD}}{{spot}} a troy ounce this morning."
+    },
+    {
+      "type": "rows",
+      "title": "22K gold, metal value today",
+      "rows": [
+        [
+          "Bangladesh",
+          "{{sym:BDT}}{{price:BDT:22:vori}}",
+          "per vori"
+        ],
+        [
+          "India",
+          "{{sym:INR}}{{price:INR:22:10g}}",
+          "per 10 g"
+        ],
+        [
+          "Pakistan",
+          "{{sym:PKR}}{{price:PKR:22:tola}}",
+          "per tola"
+        ]
+      ],
+      "note": "International price, before duty, tax and making charges",
+      "say": "At the international price, that is {{price:BDT:22:vori}} taka a vori in Bangladesh, {{price:INR:22:10g}} rupees for ten grams in India, and {{price:PKR:22:tola}} rupees a tola in Pakistan."
+    },
+    {
+      "type": "statement",
+      "kicker": "At the shop",
+      "text": "Local rates add duty, tax and a local premium. Making charges come on top.",
+      "highlight": [
+        "on",
+        "top"
+      ],
+      "say": "Shop rates differ, because each country adds its own duty, tax and premium. Making charges come on top."
+    },
+    {
+      "type": "end",
+      "line": "22K gold in your currency, live",
+      "cta": "Live prices, free",
+      "say": "Follow it live at Gold Tally International."
+    }
+  ],
+  "caption": "22K gold this morning at the international metal price: per vori in taka, per 10 g in Indian rupees and per tola in Pakistani rupees. Shop rates differ because each country adds duty, tax and a local premium, and jewellers add making charges. Live prices in 36 currencies at the link in bio.",
+  "hashtags": [
+    "#goldprice",
+    "#22kgold",
+    "#goldrate",
+    "#bangladesh",
+    "#india",
+    "#pakistan"
+  ],
+  "link": "https://www.goldtallyinternational.com/gold-price/22k/?utm_source=instagram&utm_medium=social&utm_campaign=morning-price-south-asia",
+  "sources": [
+    "xaus.com spot price",
+    "ExchangeRate-API",
+    "Gold Tally International: Gold facts and figures (goldtallyinternational.com/guides/gold-facts-and-figures/)"
+  ]
+}

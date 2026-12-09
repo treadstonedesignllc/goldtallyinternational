@@ -1,0 +1,45 @@
+# Reels scorecard
+
+Owner: A39, Reels Editor. Every script for the next day is scored out of 10 on hook (H), value (V), clarity (C), visuals (Vi) and accuracy (A); the total is the average. Under 8 is rewritten by A39 or returned to A36 with a P1 task. Scores are for the script as it went to render.
+
+## What makes a strong reel (running notes)
+- Hooks that name a person and a concrete surprise score highest ("Mira hid her gold in the freezer", "One tael is over 37 grams"). Plain "what gold costs this morning" hooks score 7: the price reels carry the day on value, not the hook.
+- The end card, the voice line, the caption and the link must all promise the same thing. A CTA that says "unit converter" over a link to a guide is a clarity fault (fixed in 15, 17, 21, 24 on 10 Dec).
+- Magnifier prop: the lens always shows 916 until A37's fix lands, so give it a 916 label or use another prop.
+- Keep prop labels under about 14 characters; longer ones run off the left edge.
+- A sticker beside a two-line rows title collides with it; put stickers on statements or story scenes.
+- Use the currency symbol, not "Tk ", as a number prefix: the prefix with a space wraps onto its own line.
+- Past rates (BAJUS history) are dated in the label and the voice ("on 9 December") so a later change never makes the reel wrong.
+
+## 2026-12-10 (edited 2026-12-09T14:17Z)
+01 to 13 written by A39 (no plan or scripts existed at the run); 14 to 25 by A36. All 25 pass check.py; every link resolves to a built page with utm_source, utm_medium and a unique utm_campaign. 15 stories.
+
+| NN | series | H | V | C | Vi | A | total | notes |
+|---|---|---|---|---|---|---|---|---|
+| 01 | story | 8 | 8 | 9 | 8 | 9 | 8.4 | A39; lens label set to 916 |
+| 02 | morning price SA | 7 | 8 | 9 | 8 | 9 | 8.2 | A39; labelled international metal value |
+| 03 | story | 9 | 8 | 9 | 9 | 9 | 8.8 | A39 |
+| 04 | gold in 30s | 8 | 8 | 9 | 8 | 9 | 8.4 | A39 |
+| 05 | story | 8 | 9 | 8 | 8 | 9 | 8.4 | A39; prop label shortened |
+| 06 | story | 8 | 9 | 9 | 8 | 9 | 8.6 | A39 |
+| 07 | morning price UK | 7 | 8 | 9 | 8 | 9 | 8.2 | A39; HMRC VAT Notice 701/21 |
+| 08 | story | 8 | 9 | 9 | 8 | 9 | 8.6 | A39 |
+| 09 | worth | 8 | 9 | 9 | 8 | 9 | 8.6 | A39 |
+| 10 | story | 9 | 9 | 9 | 9 | 9 | 9.0 | A39 |
+| 11 | spot the fake | 9 | 8 | 9 | 8 | 9 | 8.6 | A39 |
+| 12 | data story | 9 | 8 | 9 | 8 | 9 | 8.6 | A39; sticker removed, prefix fixed |
+| 13 | story | 9 | 8 | 9 | 9 | 9 | 8.8 | A39 |
+| 14 | morning price US | 7 | 8 | 9 | 8 | 9 | 8.2 | |
+| 15 | story | 9 | 9 | 9 | 9 | 10 | 9.2 | link moved to the unit converter to match CTA and caption |
+| 16 | story | 9 | 9 | 9 | 9 | 9 | 9.0 | 4.8% checked (91.67 / 87.5) |
+| 17 | spot the fake | 9 | 9 | 8 | 8 | 9 | 8.6 | end card now points to the guide it links |
+| 18 | story | 8 | 9 | 8 | 8 | 9 | 8.4 | nisab table checked |
+| 19 | story | 8 | 9 | 9 | 9 | 9 | 8.8 | |
+| 20 | market signal | 8 | 8 | 8 | 7 | 9 | 8.0 | WGC 2021 figures match the guide; text heavy |
+| 21 | story | 8 | 9 | 9 | 8 | 8 | 8.4 | end card now points to the guide it links |
+| 22 | worth | 9 | 9 | 9 | 9 | 9 | 9.0 | |
+| 23 | story | 9 | 8 | 9 | 8 | 9 | 8.6 | |
+| 24 | world | 9 | 8 | 9 | 8 | 10 | 8.8 | link moved to the unit converter to match CTA |
+| 25 | story | 8 | 9 | 8 | 8 | 8 | 8.2 | 9% and 15% match local-rates.json |
+
+Day average 8.6. None under 8, so no P1 returns to A36.

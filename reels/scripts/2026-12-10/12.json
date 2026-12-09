@@ -1,0 +1,89 @@
+{
+  "id": "2026-12-10-12",
+  "series": "data-story",
+  "series_label": "Data stories",
+  "slot_utc": "2026-12-10T11:30Z",
+  "title": "Bangladesh changed its gold price 25 times since 1 November",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "Data story",
+      "text": "Bangladesh changed its gold price 25 times since 1 November",
+      "highlight": [
+        "25"
+      ],
+      "say": "Bangladesh's jewellers changed the gold price twenty-five times since the first of November."
+    },
+    {
+      "type": "rows",
+      "title": "BAJUS 22K rate, 1 Nov to 9 Dec",
+      "rows": [
+        [
+          "High",
+          "Tk 229,664",
+          "5 November"
+        ],
+        [
+          "Low",
+          "Tk 194,964",
+          "22 November"
+        ],
+        [
+          "Gap",
+          "Tk 34,700",
+          "per bhori"
+        ],
+        [
+          "Changes",
+          "25",
+          "12 rises, 13 cuts"
+        ]
+      ],
+      "note": "Per bhori (11.664 g), from the news report for each change",
+      "say": "Twelve rises and thirteen cuts. From the high on the fifth of November to the low on the twenty-second, twenty-two karat fell by almost thirty-five thousand taka a bhori."
+    },
+    {
+      "type": "number",
+      "label": "22K per bhori on 9 December (BAJUS)",
+      "value": 209427,
+      "prefix": "৳",
+      "decimals": 0,
+      "sub": "The rate set on 5 December",
+      "with": {
+        "who": "tally",
+        "expr": "confident",
+        "pose": "point"
+      },
+      "voice": "tally",
+      "say": "On the ninth of December it stood at two lakh nine thousand, four hundred and twenty-seven taka a bhori."
+    },
+    {
+      "type": "statement",
+      "kicker": "Why it matters",
+      "text": "A rate from last week can be thousands of taka out. Check the date.",
+      "highlight": [
+        "date."
+      ],
+      "say": "So a rate from last week can be thousands of taka out. Always check the date on any quote."
+    },
+    {
+      "type": "end",
+      "line": "Every BAJUS change, sourced row by row",
+      "cta": "See the full history",
+      "say": "See every change free at Gold Tally International."
+    }
+  ],
+  "caption": "BAJUS changed the 22K gold price in Bangladesh 25 times between 1 November and 9 December 2026: 12 rises and 13 cuts. 22K went from a high of Tk 229,664 per bhori on 5 November to a low of Tk 194,964 on 22 November, and stood at Tk 209,427 from 5 December. A record of past rates, not a forecast. Every change, with its news source, at the link in bio.",
+  "hashtags": [
+    "#gold",
+    "#bajus",
+    "#bangladesh",
+    "#goldprice",
+    "#22kgold"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/bajus-gold-price-history/?utm_source=instagram&utm_medium=social&utm_campaign=data-bajus-history",
+  "sources": [
+    "Gold Tally International: BAJUS gold price history, every row sourced to a national news report (goldtallyinternational.com/guides/bajus-gold-price-history/)",
+    "src/static/data/bajus-history.json"
+  ]
+}

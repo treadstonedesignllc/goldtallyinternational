@@ -1,0 +1,155 @@
+{
+  "id": "2026-12-10-10",
+  "series": "story",
+  "series_label": "Gold stories",
+  "slot_utc": "2026-12-10T09:30Z",
+  "title": "Dev's friend says gold is cheaper in Dubai. Is it?",
+  "scenes": [
+    {
+      "type": "story",
+      "setting": "market",
+      "camera": "punch",
+      "title": "Dev's friend says gold is cheaper in Dubai. Is it?",
+      "highlight": [
+        "Dubai."
+      ],
+      "characters": [
+        {
+          "who": "dev",
+          "pos": "center",
+          "expr": "thinking",
+          "pose": "shrug",
+          "emote": "question"
+        }
+      ],
+      "prop": {
+        "type": "phone",
+        "label": "Dubai trip"
+      },
+      "voice": "narrator",
+      "say": "Dev's friend says gold is cheaper in Dubai. Is it?"
+    },
+    {
+      "type": "story",
+      "setting": "market",
+      "characters": [
+        {
+          "who": "dev",
+          "pos": "left",
+          "expr": "worried"
+        },
+        {
+          "who": "karim",
+          "pos": "right",
+          "expr": "happy",
+          "pose": "wave"
+        }
+      ],
+      "bubble": {
+        "who": "dev"
+      },
+      "say": "My friend says gold is cheaper in Dubai. Is the gold itself cheaper there?"
+    },
+    {
+      "type": "story",
+      "setting": "market",
+      "shake": true,
+      "characters": [
+        {
+          "who": "dev",
+          "pos": "left",
+          "expr": "surprised"
+        },
+        {
+          "who": "karim",
+          "pos": "right",
+          "expr": "confident",
+          "pose": "point",
+          "emote": "exclaim"
+        }
+      ],
+      "bubble": {
+        "who": "karim"
+      },
+      "sticker": {
+        "text": "ONE WORLD PRICE"
+      },
+      "say": "No. A gram of pure gold has one world price. What changes is everything added on top."
+    },
+    {
+      "type": "rows",
+      "title": "What really differs",
+      "rows": [
+        [
+          "VAT on jewellery",
+          "5% in the UAE",
+          "UK 20%, Saudi 15%"
+        ],
+        [
+          "Making charges",
+          "per gram",
+          "often negotiable"
+        ],
+        [
+          "Duty at home",
+          "your allowance",
+          "check before you fly"
+        ],
+        [
+          "Card fees",
+          "2% to 4%",
+          "pay in dirhams"
+        ]
+      ],
+      "note": "VAT refunds for visitors are partial",
+      "with": {
+        "who": "tally",
+        "expr": "confident",
+        "pose": "point"
+      },
+      "voice": "tally",
+      "say": "The UAE charges five percent VAT on jewellery, and souk shops compete on making charges. But duty at home and card fees of two to four percent can cancel the saving."
+    },
+    {
+      "type": "story",
+      "setting": "home",
+      "prop": {
+        "type": "phone",
+        "label": "Dubai vs home"
+      },
+      "characters": [
+        {
+          "who": "dev",
+          "pos": "center",
+          "expr": "happy",
+          "pose": "hold",
+          "emote": "idea"
+        }
+      ],
+      "bubble": {
+        "who": "dev"
+      },
+      "say": "So I compare the full bill, Dubai and home, in one currency."
+    },
+    {
+      "type": "end",
+      "line": "Compare Dubai with your home price",
+      "cta": "Open Dubai vs Home",
+      "voice": "narrator",
+      "say": "Compare both free at Gold Tally International."
+    }
+  ],
+  "caption": "Gold has one international price, so a gram of pure gold is worth the same in Dubai as at home. What differs is what is added on top: the UAE charges 5% VAT on jewellery, souk shops compete on making charges, but customs duty at home, card fees and partial VAT refunds can cancel the saving. Compare the full bill in one currency. Story is illustrative. Dubai vs Home tool at the link in bio.",
+  "hashtags": [
+    "#gold",
+    "#dubaigold",
+    "#goldsouk",
+    "#dubai",
+    "#goldprice"
+  ],
+  "link": "https://www.goldtallyinternational.com/tools/dubai-vs-home-gold-price/?utm_source=instagram&utm_medium=social&utm_campaign=story-dubai-vs-home",
+  "sources": [
+    "Gold Tally International: Is gold cheaper in Dubai? (goldtallyinternational.com/guides/is-gold-cheaper-in-dubai/)",
+    "Gold Tally International: How to buy gold in Dubai (goldtallyinternational.com/guides/how-to-buy-gold-in-dubai/)"
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "2026-12-10-04",
+  "series": "gold-in-30-seconds",
+  "series_label": "Gold in 30 seconds",
+  "slot_utc": "2026-12-10T03:30Z",
+  "title": "Pure 24K gold is too soft for everyday bangles",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "Gold in 30 seconds",
+      "text": "Pure 24K gold is too soft for everyday bangles",
+      "highlight": [
+        "soft"
+      ],
+      "say": "Pure twenty-four karat gold is too soft for bangles you wear every day."
+    },
+    {
+      "type": "statement",
+      "kicker": "What 22K means",
+      "text": "22 parts gold, 2 parts copper, silver or zinc.",
+      "highlight": [
+        "22",
+        "2"
+      ],
+      "say": "Twenty-two karat is twenty-two parts gold and two parts copper, silver or zinc. That small share makes it much harder."
+    },
+    {
+      "type": "compare",
+      "title": "24K and 22K",
+      "left": {
+        "label": "24K · 999",
+        "value": "Soft",
+        "note": "bars and coins"
+      },
+      "right": {
+        "label": "22K · 916",
+        "value": "Harder",
+        "note": "holds shape and stones",
+        "win": true
+      },
+      "verdict": "22K is the jewellery standard in South Asia and the Gulf.",
+      "say": "Twenty-four karat scratches and bends with daily wear. Twenty-two karat holds its shape and its stones, so it is the standard for jewellery across South Asia and the Gulf."
+    },
+    {
+      "type": "rows",
+      "title": "Per gram today, metal value (USD)",
+      "rows": [
+        [
+          "24K",
+          "${{price:USD:24:g}}",
+          "pure gold"
+        ],
+        [
+          "22K",
+          "${{price:USD:22:g}}",
+          "91.67% of 24K"
+        ]
+      ],
+      "note": "Before making charges and tax",
+      "with": {
+        "who": "tally",
+        "expr": "confident",
+        "pose": "point"
+      },
+      "voice": "tally",
+      "say": "A gram of twenty-two karat is worth {{sym:USD}}{{price:USD:22:g}} in gold today, against {{sym:USD}}{{price:USD:24:g}} for pure gold."
+    },
+    {
+      "type": "end",
+      "line": "22K or 24K: which suits what",
+      "cta": "Read the full guide",
+      "say": "Read the full guide free at Gold Tally International."
+    }
+  ],
+  "caption": "24K gold (999) is pure and soft, the usual form for bars and coins. 22K (916) is 91.67% gold with copper, silver or zinc, harder and the standard for bangles, chains and bridal sets in South Asia and the Gulf. One gram of 22K is worth 91.67% of a gram of 24K. Full guide at the link in bio.",
+  "hashtags": [
+    "#gold",
+    "#22kgold",
+    "#24kgold",
+    "#916gold",
+    "#goldjewellery"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/22k-vs-24k-gold/?utm_source=instagram&utm_medium=social&utm_campaign=g30-22k-vs-24k",
+  "sources": [
+    "Gold Tally International: 22K vs 24K gold (goldtallyinternational.com/guides/22k-vs-24k-gold/)",
+    "Gold Tally International: Gold facts and figures (goldtallyinternational.com/guides/gold-facts-and-figures/)",
+    "xaus.com spot price",
+    "ExchangeRate-API"
+  ]
+}

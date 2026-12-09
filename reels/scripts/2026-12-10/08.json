@@ -1,0 +1,132 @@
+{
+  "id": "2026-12-10-08",
+  "series": "story",
+  "series_label": "Gold stories",
+  "slot_utc": "2026-12-10T07:30Z",
+  "title": "Aisha's wedding bangle has a six-character code. She checked it.",
+  "scenes": [
+    {
+      "type": "story",
+      "setting": "shop",
+      "camera": "punch",
+      "title": "Aisha's wedding bangle has a six-character code. She checked it.",
+      "highlight": [
+        "code."
+      ],
+      "characters": [
+        {
+          "who": "aisha",
+          "pos": "left",
+          "expr": "thinking",
+          "pose": "think",
+          "emote": "question"
+        },
+        {
+          "who": "karim",
+          "pos": "right",
+          "expr": "neutral"
+        }
+      ],
+      "prop": {
+        "type": "magnifier",
+        "label": "22K916"
+      },
+      "voice": "narrator",
+      "say": "Aisha's wedding bangle carries a six character code. It takes a minute to check."
+    },
+    {
+      "type": "story",
+      "setting": "shop",
+      "prop": {
+        "type": "magnifier",
+        "label": "22K916"
+      },
+      "characters": [
+        {
+          "who": "aisha",
+          "pos": "left",
+          "expr": "worried",
+          "pose": "point"
+        },
+        {
+          "who": "karim",
+          "pos": "right",
+          "expr": "happy"
+        }
+      ],
+      "bubble": {
+        "who": "aisha"
+      },
+      "say": "Karim, what are these tiny marks next to the stamp?"
+    },
+    {
+      "type": "story",
+      "setting": "shop",
+      "characters": [
+        {
+          "who": "aisha",
+          "pos": "left",
+          "expr": "surprised"
+        },
+        {
+          "who": "karim",
+          "pos": "right",
+          "expr": "confident",
+          "pose": "point",
+          "emote": "idea"
+        }
+      ],
+      "bubble": {
+        "who": "karim"
+      },
+      "sticker": {
+        "text": "HUID"
+      },
+      "say": "Three marks: the BIS logo, the purity, twenty-two K nine one six, and the HUID, unique to this piece."
+    },
+    {
+      "type": "list",
+      "title": "Check it in the BIS Care app",
+      "items": [
+        "Open BIS Care, choose Verify HUID",
+        "Type the six characters",
+        "Match jeweller, purity and item to your bill"
+      ],
+      "with": {
+        "who": "tally",
+        "expr": "confident",
+        "pose": "point"
+      },
+      "voice": "tally",
+      "say": "Open the free BIS Care app, choose Verify HUID, and type the six characters. The jeweller, purity and type of item should match your bill."
+    },
+    {
+      "type": "statement",
+      "kicker": "No record, or details differ?",
+      "text": "Ask the jeweller to explain before you pay.",
+      "highlight": [
+        "before"
+      ],
+      "say": "If the app finds no record, or the details differ, ask the jeweller to explain before you pay."
+    },
+    {
+      "type": "end",
+      "line": "Read every mark on Indian gold",
+      "cta": "Read the hallmark guide",
+      "voice": "narrator",
+      "say": "Read the full guide free at Gold Tally International."
+    }
+  ],
+  "caption": "Hallmarked gold jewellery sold in India carries three marks: the BIS logo, a purity grade such as 22K916, and a six character HUID unique to the piece. Check the HUID in the free BIS Care app under Verify HUID; the jeweller, purity and item should match your bill. Hallmarking is compulsory in 373 districts (Ministry of Consumer Affairs, December 2025). Story is illustrative. Full guide at the link in bio.",
+  "hashtags": [
+    "#bishallmark",
+    "#huid",
+    "#22kgold",
+    "#indiangold",
+    "#weddingjewellery"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/check-bis-hallmark-huid/?utm_source=instagram&utm_medium=social&utm_campaign=story-huid",
+  "sources": [
+    "Gold Tally International: How to check a BIS hallmark and HUID, citing the Bureau of Indian Standards and the Ministry of Consumer Affairs (goldtallyinternational.com/guides/check-bis-hallmark-huid/)"
+  ]
+}

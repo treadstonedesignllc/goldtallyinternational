@@ -1,0 +1,147 @@
+{
+  "id": "2026-12-10-03",
+  "series": "story",
+  "series_label": "Gold stories",
+  "slot_utc": "2026-12-10T02:30Z",
+  "title": "Dev's two rings look the same. One has 28% more gold.",
+  "scenes": [
+    {
+      "type": "story",
+      "setting": "shop",
+      "camera": "punch",
+      "title": "Dev's two rings look the same. One has 28% more gold.",
+      "highlight": [
+        "28%"
+      ],
+      "characters": [
+        {
+          "who": "dev",
+          "pos": "center",
+          "expr": "thinking",
+          "pose": "think",
+          "emote": "question"
+        }
+      ],
+      "prop": {
+        "type": "ring"
+      },
+      "voice": "narrator",
+      "say": "Dev's two rings look the same. One holds twenty-eight percent more gold."
+    },
+    {
+      "type": "story",
+      "setting": "shop",
+      "prop": {
+        "type": "ring",
+        "label": "18K or 14K?"
+      },
+      "characters": [
+        {
+          "who": "dev",
+          "pos": "left",
+          "expr": "worried",
+          "pose": "shrug"
+        },
+        {
+          "who": "karim",
+          "pos": "right",
+          "expr": "happy"
+        }
+      ],
+      "bubble": {
+        "who": "dev"
+      },
+      "say": "Same size, same design. Why does the eighteen karat one cost so much more?"
+    },
+    {
+      "type": "story",
+      "setting": "shop",
+      "characters": [
+        {
+          "who": "dev",
+          "pos": "left",
+          "expr": "surprised"
+        },
+        {
+          "who": "karim",
+          "pos": "right",
+          "expr": "confident",
+          "pose": "point",
+          "emote": "idea"
+        }
+      ],
+      "bubble": {
+        "who": "karim"
+      },
+      "sticker": {
+        "text": "750 vs 585"
+      },
+      "say": "Eighteen karat is seventy-five percent gold. Fourteen karat is fifty-eight and a half. That is a big gap."
+    },
+    {
+      "type": "compare",
+      "title": "Per gram today, metal value (USD)",
+      "left": {
+        "label": "18K · 750",
+        "value": "${{price:USD:18:g}}",
+        "note": "more gold, richer yellow"
+      },
+      "right": {
+        "label": "14K · 585",
+        "value": "${{price:USD:14:g}}",
+        "note": "harder, resists scratches"
+      },
+      "verdict": "Each is worth its gold content when sold.",
+      "with": {
+        "who": "tally",
+        "expr": "confident",
+        "pose": "point"
+      },
+      "voice": "tally",
+      "say": "Today a gram of eighteen karat holds {{sym:USD}}{{price:USD:18:g}} of gold, fourteen karat {{sym:USD}}{{price:USD:14:g}}. The extra alloy makes fourteen karat harder for everyday wear."
+    },
+    {
+      "type": "story",
+      "setting": "home",
+      "prop": {
+        "type": "ring",
+        "label": "18K · 750"
+      },
+      "characters": [
+        {
+          "who": "dev",
+          "pos": "center",
+          "expr": "happy",
+          "pose": "hold",
+          "emote": "heart"
+        }
+      ],
+      "bubble": {
+        "who": "dev"
+      },
+      "say": "So it is more gold or more toughness. Now I can choose properly."
+    },
+    {
+      "type": "end",
+      "line": "18K or 14K: price, wear and colour",
+      "cta": "Read the comparison",
+      "voice": "narrator",
+      "say": "Read the full comparison free at Gold Tally International."
+    }
+  ],
+  "caption": "18K gold is 75% gold (750) and 14K is 58.5% (585), so 18K holds about 28% more gold per gram and has a richer colour, while 14K is harder and resists scratches. When sold, each is valued by its gold content. Story is illustrative; values update live. Full comparison at the link in bio.",
+  "hashtags": [
+    "#gold",
+    "#18kgold",
+    "#14kgold",
+    "#engagementring",
+    "#goldring"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/18k-vs-14k-gold/?utm_source=instagram&utm_medium=social&utm_campaign=story-18k-vs-14k",
+  "sources": [
+    "Gold Tally International: 18K vs 14K gold (goldtallyinternational.com/guides/18k-vs-14k-gold/)",
+    "Gold Tally International: Gold facts and figures (goldtallyinternational.com/guides/gold-facts-and-figures/)",
+    "xaus.com spot price",
+    "ExchangeRate-API"
+  ]
+}

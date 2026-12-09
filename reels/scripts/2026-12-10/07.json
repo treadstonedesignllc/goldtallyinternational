@@ -1,0 +1,94 @@
+{
+  "id": "2026-12-10-07",
+  "series": "morning-price",
+  "series_label": "Morning price",
+  "slot_utc": "2026-12-10T07:00Z",
+  "title": "What a gram of gold is worth as Britain wakes up",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "{{date}}",
+      "text": "What a gram of gold is worth as Britain wakes up",
+      "highlight": [
+        "gram"
+      ],
+      "say": "Here is what a gram of gold is worth as Britain wakes up."
+    },
+    {
+      "type": "number",
+      "label": "Pure gold, per gram (GBP)",
+      "value": "{{price:GBP:24:g}}",
+      "prefix": "£",
+      "decimals": 2,
+      "sub": "Spot: ${{spot}} a troy ounce",
+      "with": {
+        "who": "tally",
+        "expr": "happy",
+        "pose": "point"
+      },
+      "voice": "tally",
+      "say": "A gram of pure gold is worth {{sym:GBP}}{{price:GBP:24:g}} this morning, with spot at {{sym:USD}}{{spot}} an ounce."
+    },
+    {
+      "type": "rows",
+      "title": "Per gram by UK hallmark (GBP)",
+      "rows": [
+        [
+          "22ct · 916",
+          "£{{price:GBP:22:g}}",
+          "91.67% gold"
+        ],
+        [
+          "18ct · 750",
+          "£{{price:GBP:18:g}}",
+          "75% gold"
+        ],
+        [
+          "14ct · 585",
+          "£{{price:GBP:14:g}}",
+          "58.5% gold"
+        ]
+      ],
+      "note": "Metal value only",
+      "say": "Twenty-two carat is {{sym:GBP}}{{price:GBP:22:g}} a gram, eighteen carat {{sym:GBP}}{{price:GBP:18:g}}, and fourteen carat {{sym:GBP}}{{price:GBP:14:g}}."
+    },
+    {
+      "type": "compare",
+      "title": "VAT on gold in the UK",
+      "left": {
+        "label": "Investment gold",
+        "value": "0%",
+        "note": "bars and coins that meet HMRC rules",
+        "win": true
+      },
+      "right": {
+        "label": "Jewellery",
+        "value": "20%",
+        "note": "plus making costs"
+      },
+      "verdict": "HMRC VAT Notice 701/21",
+      "say": "Investment gold that meets the HMRC definition is free of VAT. Jewellery carries twenty percent VAT on top."
+    },
+    {
+      "type": "end",
+      "line": "Today's gold price in pounds",
+      "cta": "Live prices, free",
+      "say": "Follow it live at Gold Tally International."
+    }
+  ],
+  "caption": "Gold per gram in pounds this morning, by UK hallmark, with spot per troy ounce. Metal value only. Investment gold that meets HMRC's definition (VAT Notice 701/21) is exempt from VAT; jewellery carries 20% VAT and making costs. Live prices in pounds at the link in bio.",
+  "hashtags": [
+    "#goldprice",
+    "#gold",
+    "#uk",
+    "#hallmark",
+    "#bullion"
+  ],
+  "link": "https://www.goldtallyinternational.com/gold-price/gbp/?utm_source=instagram&utm_medium=social&utm_campaign=morning-price-uk",
+  "sources": [
+    "xaus.com spot price",
+    "ExchangeRate-API",
+    "Gold Tally International: How to buy gold in the UK, citing HMRC VAT Notice 701/21 (goldtallyinternational.com/guides/how-to-buy-gold-in-the-uk/)",
+    "Gold Tally International: Gold facts and figures (goldtallyinternational.com/guides/gold-facts-and-figures/)"
+  ]
+}

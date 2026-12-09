@@ -1,0 +1,144 @@
+{
+  "id": "2026-12-10-13",
+  "series": "story",
+  "series_label": "Gold stories",
+  "slot_utc": "2026-12-10T12:00Z",
+  "title": "Mira hid her gold in the freezer. Burglars check there first.",
+  "scenes": [
+    {
+      "type": "story",
+      "setting": "home",
+      "camera": "punch",
+      "title": "Mira hid her gold in the freezer. Burglars check there first.",
+      "highlight": [
+        "freezer."
+      ],
+      "characters": [
+        {
+          "who": "mira",
+          "pos": "center",
+          "expr": "surprised",
+          "pose": "hold",
+          "emote": "shock"
+        }
+      ],
+      "prop": {
+        "type": "necklace"
+      },
+      "voice": "narrator",
+      "say": "Mira hid her gold in the freezer. It is one of the first places burglars check."
+    },
+    {
+      "type": "story",
+      "setting": "home",
+      "characters": [
+        {
+          "who": "mira",
+          "pos": "left",
+          "expr": "worried",
+          "pose": "shrug",
+          "emote": "sweat"
+        }
+      ],
+      "bubble": {
+        "who": "mira"
+      },
+      "say": "The freezer felt clever. Where else would I keep it?"
+    },
+    {
+      "type": "story",
+      "setting": "home",
+      "characters": [
+        {
+          "who": "mira",
+          "pos": "left",
+          "expr": "surprised"
+        },
+        {
+          "who": "tally",
+          "pos": "right",
+          "expr": "confident",
+          "pose": "point",
+          "emote": "idea"
+        }
+      ],
+      "bubble": {
+        "who": "tally"
+      },
+      "sticker": {
+        "text": "3 OPTIONS"
+      },
+      "say": "There are three real options: a fixed safe at home, a bank box, or a professional vault."
+    },
+    {
+      "type": "rows",
+      "title": "Where to keep gold",
+      "rows": [
+        [
+          "Home safe",
+          "any time",
+          "needs specific insurance"
+        ],
+        [
+          "Bank box",
+          "bank hours",
+          "often not insured by the bank"
+        ],
+        [
+          "Bullion vault",
+          "by arrangement",
+          "yearly fee, insurance usually included"
+        ]
+      ],
+      "note": "Check your insurance covers gold",
+      "with": {
+        "who": "tally",
+        "expr": "confident",
+        "pose": "point"
+      },
+      "voice": "tally",
+      "say": "A home safe gives instant access but needs specific insurance. A bank box is often not insured by the bank. A vault charges a fee, and usually includes insurance."
+    },
+    {
+      "type": "story",
+      "setting": "home",
+      "prop": {
+        "type": "phone",
+        "label": "photos + invoices"
+      },
+      "characters": [
+        {
+          "who": "mira",
+          "pos": "center",
+          "expr": "happy",
+          "pose": "hold",
+          "emote": "sparkle"
+        }
+      ],
+      "bubble": {
+        "who": "mira"
+      },
+      "say": "And I keep photos and invoices somewhere else, in case anything goes missing."
+    },
+    {
+      "type": "end",
+      "line": "Home, bank box or vault: what each costs",
+      "cta": "Read the storage guide",
+      "voice": "narrator",
+      "say": "Read the full guide free at Gold Tally International."
+    }
+  ],
+  "caption": "Bedrooms, freezers and drawers are the first places a burglar checks. The three main ways to store gold: a fixed safe at home (needs specific insurance), a bank safe deposit box (often not insured by the bank) or a professional vault (yearly fee, insurance usually included). Keep photos, invoices and serial numbers away from the gold. Story is illustrative. Full guide at the link in bio.",
+  "hashtags": [
+    "#gold",
+    "#goldstorage",
+    "#homesecurity",
+    "#goldjewellery",
+    "#bullion"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/how-to-store-gold-safely/?utm_source=instagram&utm_medium=social&utm_campaign=story-storage",
+  "sources": [
+    "Gold Tally International: How to store gold safely (goldtallyinternational.com/guides/how-to-store-gold-safely/)",
+    "Gold Tally International: How to insure gold (goldtallyinternational.com/guides/how-to-insure-gold/)"
+  ]
+}

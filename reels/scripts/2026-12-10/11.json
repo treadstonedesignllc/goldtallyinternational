@@ -1,0 +1,83 @@
+{
+  "id": "2026-12-10-11",
+  "series": "spot-the-fake",
+  "series_label": "Spot the fake",
+  "slot_utc": "2026-12-10T10:30Z",
+  "title": "A magnet cannot prove your gold is real",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "Spot the fake",
+      "text": "A magnet cannot prove your gold is real",
+      "highlight": [
+        "cannot"
+      ],
+      "say": "A magnet cannot prove your gold is real. Here is what it can tell you."
+    },
+    {
+      "type": "list",
+      "title": "What home checks tell you",
+      "items": [
+        "Magnet pulls: base metal inside",
+        "No pull: proves nothing",
+        "Other colour at the edges: likely plated",
+        "A hallmark: good evidence, can be faked"
+      ],
+      "sticker": {
+        "text": "NOT PROOF"
+      },
+      "say": "If a magnet pulls, there is base metal inside. But many metals are not magnetic, so no pull proves nothing. A hallmark is good evidence, but it can be faked."
+    },
+    {
+      "type": "compare",
+      "title": "Tests a jeweller can do",
+      "left": {
+        "label": "Electronic tester",
+        "value": "Quick",
+        "note": "no damage"
+      },
+      "right": {
+        "label": "XRF analyser",
+        "value": "Exact",
+        "note": "most reliable, no damage",
+        "win": true
+      },
+      "verdict": "Acid testing scratches the piece.",
+      "with": {
+        "who": "tally",
+        "expr": "confident",
+        "pose": "point"
+      },
+      "voice": "tally",
+      "say": "A jeweller's electronic tester is quick and harmless. An X R F analyser gives the exact metal content without damage, and is the most reliable."
+    },
+    {
+      "type": "statement",
+      "kicker": "Free or a small fee",
+      "text": "Many jewellers test gold. Ask for the result in writing.",
+      "highlight": [
+        "writing."
+      ],
+      "say": "Many jewellers and buyers test for free or for a small fee. Ask for the result in writing."
+    },
+    {
+      "type": "end",
+      "line": "Every check, and what each one proves",
+      "cta": "Read the full guide",
+      "say": "Read the full guide free at Gold Tally International."
+    }
+  ],
+  "caption": "No home test proves gold is genuine. A magnet that pulls means base metal; no pull proves nothing, because many metals are not magnetic. A hallmark is good evidence but can be faked. Electronic testers and XRF analysers check without damage; acid testing scratches the piece. Get the result in writing. Full guide at the link in bio.",
+  "hashtags": [
+    "#gold",
+    "#fakegold",
+    "#realgold",
+    "#goldtest",
+    "#scamawareness"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/how-to-tell-if-gold-is-real/?utm_source=instagram&utm_medium=social&utm_campaign=spot-the-fake-magnet",
+  "sources": [
+    "Gold Tally International: How to tell if gold is real (goldtallyinternational.com/guides/how-to-tell-if-gold-is-real/)",
+    "Gold Tally International: Gold facts and figures (goldtallyinternational.com/guides/gold-facts-and-figures/)"
+  ]
+}

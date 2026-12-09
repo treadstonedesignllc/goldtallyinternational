@@ -1,0 +1,97 @@
+{
+  "id": "2026-12-10-09",
+  "series": "what-is-my-gold-worth",
+  "series_label": "What is my gold worth",
+  "slot_utc": "2026-12-10T08:30Z",
+  "title": "Work out your gold's value with one line of maths",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "What is my gold worth",
+      "text": "Work out your gold's value with one line of maths",
+      "highlight": [
+        "one",
+        "line"
+      ],
+      "say": "You can work out your gold's value with one line of maths."
+    },
+    {
+      "type": "statement",
+      "kicker": "The formula",
+      "text": "Weight x (karat ÷ 24) x today's price of a gram of pure gold",
+      "highlight": [
+        "karat",
+        "÷",
+        "24"
+      ],
+      "say": "Weight, times karat over twenty-four, times today's price for a gram of pure gold."
+    },
+    {
+      "type": "rows",
+      "title": "A 6 g ring in 18K",
+      "rows": [
+        [
+          "Weight",
+          "6 g",
+          ""
+        ],
+        [
+          "Purity",
+          "18 ÷ 24",
+          "75%"
+        ],
+        [
+          "Pure gold",
+          "4.5 g",
+          ""
+        ],
+        [
+          "Value today",
+          "${{worth:USD:18:6:0}}",
+          "metal only"
+        ]
+      ],
+      "note": "Weigh in grams on an accurate scale",
+      "with": {
+        "who": "tally",
+        "expr": "confident",
+        "pose": "point"
+      },
+      "voice": "tally",
+      "say": "Take a six gram ring in eighteen karat. Eighteen over twenty-four is seventy-five percent, so four and a half grams of pure gold, worth {{sym:USD}}{{worth:USD:18:6:0}} today."
+    },
+    {
+      "type": "statement",
+      "kicker": "Remember",
+      "text": "That is melt value. Stones and making charges are not in it.",
+      "highlight": [
+        "melt"
+      ],
+      "sticker": {
+        "text": "MELT VALUE"
+      },
+      "say": "That is the melt value. Buyers pay a share of it, and stones and making charges are not included."
+    },
+    {
+      "type": "end",
+      "line": "Any weight, any karat, any currency",
+      "cta": "Open the gold value calculator",
+      "say": "Work out yours free at Gold Tally International."
+    }
+  ],
+  "caption": "Gold value = weight in grams x (karat ÷ 24) x today's price of a gram of pure gold. A 6 g 18K ring holds 4.5 g of pure gold. That is melt value: buyers pay a share of it, and stones and making charges are not included. The value shown updates live. Gold value calculator at the link in bio.",
+  "hashtags": [
+    "#gold",
+    "#goldvalue",
+    "#18kgold",
+    "#goldprice",
+    "#sellinggold"
+  ],
+  "link": "https://www.goldtallyinternational.com/tools/gold-value-calculator/?utm_source=instagram&utm_medium=social&utm_campaign=worth-formula",
+  "sources": [
+    "Gold Tally International: How to calculate gold value at home (goldtallyinternational.com/guides/how-to-calculate-gold-value-at-home/)",
+    "Gold Tally International: Gold facts and figures (goldtallyinternational.com/guides/gold-facts-and-figures/)",
+    "xaus.com spot price",
+    "ExchangeRate-API"
+  ]
+}
