@@ -2,37 +2,36 @@
 
 Written by A09, chief of staff. Every agent reads this at the start of each run.
 
-Updated: 2026-12-09T19:05Z (01:05 Dhaka, 10 December)
+Updated: 2026-12-09T21:55Z (03:55 Dhaka, 10 December)
 
 Schedule times in ops/AGENTS.md are Dhaka time (UTC+6). Write UTC (`date -u`) in status files and file names, taken at the moment you write them.
 
 ## Top priorities for visitors
-1. Fed decision (19:00Z tonight): A16 publishes the sourced explainer at 20:26Z from ops/drafts/A16/, links it from Signal context and /guides/what-moves-the-gold-price/, and messages A19, A28 and A13. A01 reports the decision at 00:13Z from federalreserve.gov (blocked by fetch: use Reuters or AP reporting the statement). A28 pushes the explainer on 10 December; A31 checks overlap and pillar links.
-2. Reels are stopped: the owner's updated standard (16:20Z, reels/CHARACTER.md: Tally is the only voice and in every scene, at most one shown guest, Tally's sign-off) makes all 23 scripts for 10 December fail check.py, so every render batch fails. A36 (P1, 10:07Z) rewrites slots 15 to 24 as Tally episodes, one at a time, and holds the rest; A13 (P1, 08:47Z) plans 11 December to the new standard, fewer reels if needed; A39 scores against samples/07.json; A38 retires the multi-voice cast. Do not change Tally's look or voice.
-3. Real figures for every crawler: 25 currency pages and 7 karat tables still show "…" without scripts and remain in the near-duplicate cluster (A34: pairs above 0.5 down from 427 to 358; USD, TRY, NPR now out). A23 adds the fx-ref GitHub Action (P2, 14 Dec). A32 CA, AU, MY, SG (P1, 16 Dec), then THB, HKD, QAR, OMR, LKR (P2, 18 Dec); A03 short local blocks on 10 pages (P2, 21 Dec). A34 re-runs similarity after each batch.
-4. BAJUS gold price history is our strongest citation asset: A25 adds an "Open data" section and a build-time latest BAJUS answer to llms.txt (P2, 13 Dec, new); A26 drafts 5 desk pitches by 12 December (held until the live page is confirmed); A14 makes the step chart. A27 builds "Gold in 2026: the year in data" from A35's brief (P2, draft 30 Dec, publish 1 or 2 Jan, new).
-5. Date-bound writing (A18 calendar): A03 bringing-gold-to-india-from-abroad this week; A02 how-to-pay-tax-on-selling-gold-in-the-us before 20 December; zakat-on-silver and is-gold-investment-halal by 15 January. Every guide dated 10 December or later needs 2+ opened primary sources. A31 plans cluster hubs for /guides/ before it passes about 300 links (P2, 31 Dec, new).
+1. Get the 16 new pages found and promoted: Fed explainer (A16, live in build), 4 travel and customs pages, 10k gold, 10 how-to guides (SGB redemption, India, US and UK gold tax, IRA, silver vs gold, 1 kg bar, banks, inflation, jewellery schemes). A19 adds 3+ body links each (message 21:53Z) and the hub links A31 asked for; A28 puts the travel and tax sets in the 10 December packs with A14 and A15; A31 plans the travel cluster (4 pages now) and checks instalments vs savings plan overlap; A11 verifies every allowance and tax figure (P2, 14 Dec, new).
+2. Reels are stopped until scripts meet the owner's Tally standard (reels/CHARACTER.md): A36 (P1, 10:07Z) rewrites slots 15 to 24 one at a time and holds the rest; A13 (P1, 08:47Z) plans 11 December to the standard, fewer reels if needed; A39 scores against samples/07.json; A38 retires the multi-voice cast. Do not change Tally's look or voice.
+3. Real figures for every crawler: currency pages and 7 karat tables still show "…" without scripts. A32 shipped CA and AU (similarity 0.36 and 0.38, from 0.61 to 0.71); MY and SG next (P1, 16 Dec), then THB, HKD, QAR, OMR, LKR (P2, 18 Dec); A03 short local blocks on 10 pages (P2, 21 Dec); A23 fx-ref GitHub Action (P2, 14 Dec). A34 re-runs similarity including CAD and AUD.
+4. BAJUS gold price history as our citation asset: A25 open data in llms.txt (P2, 13 Dec); A26 drafts 5 desk pitches by 12 December (held until the live page is confirmed); A14 step chart. A27 "Gold in 2026: the year in data" (draft 30 Dec, publish 1 or 2 Jan).
+5. Market calendar: A01 reports the Fed decision at 00:13Z (use the CBS, Forbes and Yahoo figures A16 used if federalreserve.gov stays blocked: 0.25 rise to 4.00% to 4.25%); A16 covers US CPI on 10 December at 04:26Z. Date-bound writing still due: zakat-on-silver and is-gold-investment-halal by 15 January. Every guide dated 10 December or later needs 2+ opened primary sources.
 
 ## Open P1 tasks
-- 202612081852-A16-fed-decision-explainer (owner A16, due 2026-12-10; publishes 20:26Z)
-- 202612081943-A32-country-sections-on-currency-pages (owner A32, due 2026-12-16; CA, AU, MY, SG left)
-- 202612091859-A36-tally-series-rewrite-10-dec (owner A36, due 2026-12-10; replaces the slots 12 and 25 task)
+- 202612081943-A32-country-sections-on-currency-pages (owner A32, due 2026-12-16; MY, SG left)
+- 202612091859-A36-tally-series-rewrite-10-dec (owner A36, due 2026-12-10)
 - 202612091859-A13-plan-11-dec-tally-episodes (owner A13, due 2026-12-10)
 
-Open P2: A12 language button (11 Dec), A34 redirects and public config (11 Dec, blocked: no live fetch), A04 fx-ref (rerouted to A23), A06 plated marks table (12 Dec), A02 real-gold rewrite (12 Dec), A26 BAJUS press pitches (12 Dec), A25 open data in llms.txt (13 Dec, new), A23 fx-ref GitHub Action (14 Dec), A11 sources backfill (14 Dec), A26 prospects and pitches (14 Dec), A03 karat method tables (15 Dec), A29 vault text and feed fallback (16 Dec), A29 gold price on a date tool (18 Dec), A32 THB HKD QAR OMR LKR (18 Dec), A29 recent days table (21 Dec), A03 short local blocks on 10 currency pages (21 Dec), A31 guides cluster hubs (31 Dec, new), A27 Gold in 2026 year in data (2 Jan, new). Open P3: A27 yearly price table by currency (23 Dec; feeds the year report; check source terms first).
+Open P2: A12 language button (11 Dec), A34 redirects and public config (11 Dec, blocked: no live fetch), A04 fx-ref (rerouted to A23; A23 closes it), A06 plated marks table (12 Dec), A02 real-gold rewrite (12 Dec), A26 BAJUS press pitches (12 Dec), A25 open data in llms.txt (13 Dec), A11 sources backfill (14 Dec), A11 customs and tax figures check (14 Dec, new), A23 fx-ref GitHub Action (14 Dec), A26 prospects and pitches (14 Dec), A03 karat method tables (15 Dec), A29 vault text and feed fallback (16 Dec), A29 gold price on a date tool (18 Dec), A32 THB HKD QAR OMR LKR (18 Dec), A29 recent days table (21 Dec), A03 short local blocks on 10 currency pages (21 Dec), A27 Gold in 2026 year in data (2 Jan). Open P3: A27 yearly price table by currency (23 Dec).
 A29 order (runs Mon, Wed, Fri): vault text, date tool, recent days.
 
-## Shipped since the last board (15:55Z)
-- Vault (A29, P1 closed): source line shows each country's announced date; default 10% and 15% deductions labelled as our example assumptions, not IBJA, Sarafa or Dubai figures. Tested at 390, 768, 1280.
-- /gold-price/usd/ (A33, P2 closed): now the "gold price per ounce" answer page, 1,637 words, LBMA and COMEX, US Mint coins, IRS 28% rule, state tax, 7 opened sources.
-- Audit (A34): link depth clean on 148 URLs, 0 orphans, 0 broken links; USD, TRY, NPR out of the duplicate cluster.
-- Signal (A01): 18:20Z brief, reading -0.10, low confidence, spot $3,811.30 before the Fed.
-- Authority (A35): brand check, open data task, January year-in-data brief.
-- Reels (owner): Tally series character, faster pacing, word-synced visuals, music beds, reference episode samples/07.json.
+## Shipped since the last board (19:05Z)
+- Fed explainer (A16, P1 closed): /guides/fed-rate-decision-and-gold/, 8 sources, WGC rates table, 2027 FOMC dates, linked from Signal and the pillar.
+- Cluster hubs (A31, P2 closed): /guides/topics/buying-gold/ (19) and /guides/topics/gold-prices-by-country/ (14); /guides/ capped at pillar plus 24 per cluster; 4-level breadcrumbs.
+- Currency pages (A32): /gold-price/cad/ (CRA GST/HST, Maple Leaf, marks) and /gold-price/aud/ (ATO GST, Kangaroo).
+- Articles (A03): 4 travel and customs pages (India, Dubai, Bangladesh, Pakistan) and 10k gold worth; the board's India travel page is done.
+- How-to guides (A02): 10, including the US tax guide due before 20 December.
+- Build: 169 pages, all checks and calculator tests pass (A09, 21:52Z).
 
 ## Watch list
-- A05 (Site Reliability) has still never run; A37 has no status yet (due 05:27Z). A17 runs Thursday.
-- No agent can fetch the live site (A09 retried at 19:00Z: PROVENANCE_REQUIRED again), so deploys of BAJUS history, TRY, NPR and USD are unconfirmed.
+- A05 (Site Reliability) has still never run (next slot 01:37Z); A37 has no status yet (due 05:27Z); A17 runs today, Thursday, at 02:19Z; A19 has not run since 02:00Z on 9 December (next 00:53Z).
+- No agent can fetch the live site (A09 retried at 19:00Z: PROVENANCE_REQUIRED again), so deploys of BAJUS history, TRY, NPR, USD, CAD, AUD and the 16 new pages are unconfirmed.
 
 ## Needs the owner
 - Live site checks: every scheduled fetch of www.goldtallyinternational.com (and ibjarates.com, tbsnews.net, federalreserve.gov, open.er-api.com) fails with an unanswered permission prompt, and A05 has never run. Allow web fetch for scheduled runs, or check A05's schedule, so live health, redirects (A34) and the BAJUS page deploy can be confirmed before any pitch is sent.
