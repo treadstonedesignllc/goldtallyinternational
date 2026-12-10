@@ -295,6 +295,17 @@ def sfx_events(script, words):
             ev.append((st + m0, "whoosh2"))
             ev.append((st + _cue(s, words, s.get("color_cue"), m0 + 1.5), "pop"))
             ev.append((st + _cue(s, words, s.get("dissolve_cue"), m0 + 2.5), "impact"))
+        if t == "dig":
+            sw0 = _cue(s, words, s.get("swing_cue"), .4)
+            ev.append((st + sw0, "whoosh"))
+            ev.append((st + max(sw0 + .35, _cue(s, words, s.get("hit_cue"), sw0 + 1)), "impact"))
+            ev.append((st + _cue(s, words, s.get("depth_cue"), sw0 + 1.8), "pop"))
+        if t == "scales":
+            ev.append((st + .45, "coin"))
+            ov0 = _cue(s, words, s.get("over_cue"), 1.2)
+            ev.append((st + ov0, "riser"))
+            ev.append((st + ov0 + .25, "pop"))
+            ev.append((st + _cue(s, words, s.get("break_cue"), ov0 + 2), "impact"))
         if t == "light":
             ev.append((st + _cue(s, words, s.get("green_cue"), 2), "ding"))
         if t == "end":
