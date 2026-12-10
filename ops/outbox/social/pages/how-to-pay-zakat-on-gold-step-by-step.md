@@ -3,8 +3,8 @@
 Page: https://www.goldtallyinternational.com/guides/how-to-pay-zakat-on-gold-step-by-step/
 Audience: South Asia, Gulf. Best slot: 14:00Z (20:00 Dhaka) and repeat 16:00Z (20:00 UAE).
 Fact used (from the page): Fix your zakat date, convert your gold to pure gold (22K x 91.67%, 21K x 87.5%, 18K x 75%), value it at that day's price, add other zakatable wealth and, if the total is at or above the nisab, pay 2.5%. Source named on the page: National Zakat Foundation, Islamic Relief and MUIS.
-Graphic: not yet delivered by A14. Brief sent: Six step zakat flow with the 2.5% figure. Until it arrives, post X, LinkedIn, Threads, WhatsApp and Telegram as text with the link preview; hold Instagram and Pinterest.
-Alt text for the graphic: Six step zakat flow with the 2.5% figure, Gold Tally International.
+Graphic: delivered by A14 on 10 December in ops/outbox/graphics/how-to-pay-zakat-on-gold-step-by-step/ (carousel 1 to 5, pinterest, x-linkedin). The page has seven steps. Instagram and Pinterest can use it.
+Alt text for the graphic: Seven step zakat flow ending with pay 2.5% and record it, Gold Tally International.
 
 ## X
 ```

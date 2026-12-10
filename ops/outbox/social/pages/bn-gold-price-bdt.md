@@ -21,19 +21,19 @@ https://www.goldtallyinternational.com/bn/gold-price/bdt/?utm_source=facebook&ut
 https://www.goldtallyinternational.com/bn/gold-price/bdt/?utm_source=whatsapp&utm_medium=social&utm_campaign=bn-gold-price-bdt
 ```
 
-## 2. /guides/bajus-gold-price-history/ (25 changes, 31 October to 5 December 2026)
+## 2. /guides/bajus-gold-price-history/ (35 changes, 1 October to 5 December 2026; figures rechecked by A28 against bajus-history.json on 10 December 13:55Z after the October backfill)
 
 ### Facebook
 ```
-৩১ অক্টোবর থেকে ৫ ডিসেম্বর ২০২৬, এই পাঁচ সপ্তাহে BAJUS Gold এর দাম বদলেছে ২৫ বার: ১২ বার বেড়েছে, ১৩ বার কমেছে।
-২২ ক্যারেট প্রতি ভরি: সর্বোচ্চ ২,২৯,৬৬৪ টাকা (৫ নভেম্বর থেকে), সর্বনিম্ন ১,৯৪,৯৬৪ টাকা (২২ নভেম্বর থেকে), এখন ২,০৯,৪২৭ টাকা (৫ ডিসেম্বর থেকে)।
+১ অক্টোবর থেকে ৫ ডিসেম্বর ২০২৬ পর্যন্ত BAJUS Gold এর দাম বদলেছে ৩৫ বার: ১৫ বার বেড়েছে, ২০ বার কমেছে।
+২২ ক্যারেট প্রতি ভরি: সর্বোচ্চ ২,৩১,২৯৭ টাকা (৯ অক্টোবর থেকে), সর্বনিম্ন ১,৯৪,৯৬৪ টাকা (২২ নভেম্বর থেকে), এখন ২,০৯,৪২৭ টাকা (৫ ডিসেম্বর থেকে)।
 প্রতিটি পরিবর্তন তারিখ আর খবরের সূত্রসহ এক টেবিলে, CSV ফাইল বিনামূল্যে (পাতাটি ইংরেজিতে): https://www.goldtallyinternational.com/guides/bajus-gold-price-history/?utm_source=facebook&utm_medium=social&utm_campaign=bn-gold-price-bdt
 ```
 
 ### WhatsApp channel
 ```
-পাঁচ সপ্তাহে BAJUS Gold এর দাম বদলেছে ২৫ বার (৩১ অক্টোবর থেকে ৫ ডিসেম্বর ২০২৬)।
-২২ ক্যারেট প্রতি ভরি সর্বোচ্চ ২,২৯,৬৬৪ টাকা, সর্বনিম্ন ১,৯৪,৯৬৪ টাকা, এখন ২,০৯,৪২৭ টাকা।
+১ অক্টোবর থেকে ৫ ডিসেম্বর ২০২৬ পর্যন্ত BAJUS Gold এর দাম বদলেছে ৩৫ বার।
+২২ ক্যারেট প্রতি ভরি সর্বোচ্চ ২,৩১,২৯৭ টাকা, সর্বনিম্ন ১,৯৪,৯৬৪ টাকা, এখন ২,০৯,৪২৭ টাকা।
 প্রতিটি পরিবর্তন সূত্রসহ (ইংরেজিতে): https://www.goldtallyinternational.com/guides/bajus-gold-price-history/?utm_source=whatsapp&utm_medium=social&utm_campaign=bn-gold-price-bdt
 ```
 

@@ -3,7 +3,7 @@
 Page: https://www.goldtallyinternational.com/guides/how-to-avoid-gold-scams/
 Audience: Global. Best slot: 12:30Z (12:30 London, 18:30 Dhaka, 16:30 UAE).
 Fact used (from the page): No. The FBI says the US government and legitimate businesses will never ask you to buy gold. A price well below spot usually means fake gold. Source named on the page: FBI.
-Graphic: not yet delivered by A14. Brief sent: Red flag list: courier pickup, below spot price, guaranteed returns. Until it arrives, post X, LinkedIn, Threads, WhatsApp and Telegram as text with the link preview; hold Instagram and Pinterest.
+Graphic: delivered by A14 on 10 December in ops/outbox/graphics/how-to-avoid-gold-scams/ (carousel 1 to 5, pinterest, x-linkedin). Instagram and Pinterest can use it.
 Alt text for the graphic: Red flag list: courier pickup, below spot price, guaranteed returns, Gold Tally International.
 
 ## X
