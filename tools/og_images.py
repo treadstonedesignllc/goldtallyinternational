@@ -22,6 +22,8 @@ sys.argv = [sys.argv[0]]  # build.py reads argv for its mode
 
 import build  # noqa: E402  (registers helpers, prod mode)
 import art  # noqa: E402
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import charts  # noqa: E402
 
 OG_DIR = os.path.join(ROOT, "src", "static", "og")
 MANIFEST = os.path.join(ROOT, "ops", "data", "og-manifest.json")
@@ -58,6 +60,10 @@ def describe(p, guides):
     parts = [x for x in path.strip("/").split("/") if x]
     if path == "/":
         return "Free gold tools and live prices", "Prices in 36 currencies", art.board_art(), "ink"
+    if path == "/guides/bajus-gold-price-history/":
+        s = charts.bajus_summary()
+        return ("Data · Bangladesh", f"22K latest Tk {s['last']:,} per bhori · to {human(s['checked'])}",
+                charts.bajus_step_svg(740, 660, font=1.9, labels=False), "cream")
     if parts[0] == "guides" and len(parts) == 2:
         g = guides.get(parts[1])
         if g:

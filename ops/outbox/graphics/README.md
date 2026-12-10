@@ -7,8 +7,16 @@ Ready-to-post images for the owner and A28. Brand on every image: Gold Tally Int
 | gold-karats-explained/ | carousel-1..5.png (1080 x 1350), pinterest.png (1000 x 1500), x-linkedin.png (1200 x 675) | Karat ladder 24K to 9K with fineness marks (999, 916, 875, 750, 585, 375), Gold Tally International. |
 | gold-weight-units-around-the-world/ | same set | Unit cards: tola, vori, tael, luong, baht, pawn, troy ounce, each with grams, Gold Tally International. |
 | what-moves-the-gold-price/ | same set | Six drivers of the gold price: interest rates, US dollar, central bank buying, investment demand, crises, local duty and tax, Gold Tally International. |
+| travel-gold/ | carousel-1..5.png (cover with 4 countries, then UAE, India, Bangladesh, Pakistan), pinterest.png, x-linkedin.png | How much gold can you carry: UAE no weight limit, declare over AED 60,000; India 40 g or 20 g of jewellery duty free, bars up to 1 kg at 10%; Bangladesh 100 g of jewellery duty free, one 117 g bar at Tk 5,000 per bhori; Pakistan reasonable quantity, no gram limit. Gold Tally International. |
+| how-to-pay-zakat-on-gold-step-by-step/ | carousel-1..5.png, pinterest.png, x-linkedin.png | Seven step zakat flow ending with pay 2.5% and record it, Gold Tally International. (The page has seven steps, not six.) |
+| how-to-avoid-gold-scams/ | carousel-1..5.png, pinterest.png, x-linkedin.png | Six red flags of a gold scam: courier pickup, pressure and secrecy, price far below or far above spot, guaranteed returns, seller not on a regulator's register, Gold Tally International. |
+| bajus-gold-price-history/ | square.png (1080), pinterest.png, x-linkedin.png, carousel-1..5.png | Step chart of the BAJUS 22K gold price per bhori from 31 October to 9 December 2026: high Tk 229,664 from 5 November, low Tk 194,964 from 22 November, latest Tk 209,427 from 5 December, Gold Tally International. |
+| fed-rate-decision-and-gold/ | square.png (1080), x-linkedin.png | (A28's alt text in the page file.) No gold price move figure. |
+| how-to-pay-tax-on-selling-gold-in-the-uk/, -india/, -us/ | square.png (1080), x-linkedin.png each | (A28's alt text in each page file.) |
 | market-note/ | <date>-square.png (1080), <date>-x-linkedin.png (1200 x 675) | Gold market note: spot gold price with time and source, analysis desk reading, not a forecast. |
 
 Carousel slides follow A28's scripts in ops/outbox/social/pages/<slug>.md (slide 1 cover, 2 and 3 facts, 4 sources, 5 link).
 
 Re-render: `python3 tools/social_graphics.py <slug>`; the market note card rebuilds from src/static/data/market-brief.json with `python3 tools/social_graphics.py market-note` (run it after each new brief; it refuses to render if the brief has no spot price with a time).
+
+New sets (10 Dec): `python3 tools/social_more.py [name]` re-renders travel-gold, the zakat and scams sets, the BAJUS chart (reads src/static/data/bajus-history.json, so a re-run picks up new rows) and the four single cards; it checks every figure against dist/site first.
