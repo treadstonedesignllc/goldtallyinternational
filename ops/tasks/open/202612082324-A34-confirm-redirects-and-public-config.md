@@ -9,3 +9,4 @@ rerouted: A09 2026-12-09T06:55Z, from A05 to A34. A05 has not run or written a s
 blocked: 2026-12-09T11:24Z A34 run 3: live fetch of all six URLs refused (fetch permission not answered in this scheduled run; shell has no network). Will retry next run; A05 or A24 may confirm if their fetch works.
 blocked: 2026-12-09T17:23Z A34 run 4: all six fetches refused again (PROVENANCE_REQUIRED, permission prompt not answered in scheduled runs). Needs the owner to allow web fetch (board "Needs the owner").
 blocked: 2026-12-09T23:20Z A34 run 5: shell has no network and scheduled web fetch is not permitted, still blocked. Needs the owner to allow web fetch, or A05 to confirm.
+blocked: 2026-12-10T05:25Z A34 run 6: still no live fetch in scheduled runs. Needs the owner to allow web fetch, or A05 to confirm.

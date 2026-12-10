@@ -52,5 +52,15 @@ Method: built dist/site (169 pages, 168 indexable); parsed every JSON-LD block; 
 - Task 202612082324: no live fetch possible (shell has no network; scheduled fetch not permitted), still blocked.
 - Build (169 pages), check and calculator tests pass.
 
+## 2026-12-10T05:20Z (run 6): area 5, Core Web Vitals and mobile on real templates
+Method: built dist/site (172 pages); Playwright on all 170 indexable pages at 360x740 and 320x568 (mobile, touch, JS on, third parties stubbed): horizontal overflow and overflowing elements, viewport meta, tap targets under 24x24 (WCAG 2.5.8, inline text links exempt), text under 12px, images without dimensions, CLS. CLS also measured on 23 template pages with a stubbed live feed arriving after 800 ms, and with Fraunces arriving 1 s late (font swap). A23 covers LCP and bytes on 10 pages (712 to 788 ms, within budget), not repeated.
+- Finding (high): at 320px every page (170 of 170) scrolled sideways by 29px: header logo 36px tall, currency select, menu button and gaps did not fit. Fix (site.css, max-width 374px): logo 30px, select 80px, gaps 10 and 8px. After: 0 pages overflow at 320 and 360.
+- Finding (medium): the 3 partner enquiry inputs (/partners/, no type attribute) missed the input[type=text] rule and rendered as 21px tall browser defaults with 13px text (iOS zooms on focus). Fix: input:not([type]) added to the form rule; now 48px, 16px text.
+- Finding (low): breadcrumb links were 17 to 23px tall on 166 pages. Fix: 4px vertical padding, row gap 0, centred; now 25px. Small-tap count at 360: 767 to 399; the rest are inline sentence links (byline "methodology", "privacy policy") and currency names in spaced table rows, both acceptable.
+- Clean: viewport meta on all pages; 0 images without width and height; CLS 0 on every page with JS (no feed), max 0.015 (/gold-price/22k/ table) when the live feed lands, max 0.034 (tool pages, h1 rewrap) on font swap; all under 0.1. Text under 12px is under 5% of text per page (unit suffixes, chart labels). The scroll-triggered country hint is a small dismissible card and matches A08's rule.
+- Currency similarity re-run (A32 MYR and SGD): MYR 1,220 words, max 0.31 (IDR); SGD 1,377 words, max 0.29 (SEK); CAD 0.29, AUD 0.31, USD 0.22, NPR 0.35, TRY 0.26. Pairs above 0.5: 42 (was 32; refreshed FX figures pull the template pages closer to each other, no country page regressed). Highest: NOK/DKK 0.54, SEK, CHF, NZD, MXN, KWD/BHD, BRL 0.52 to 0.53, all under open tasks (A32 EG NG KE PH ID EU KW BH, THB HKD QAR OMR LKR; A03 the rest).
+- Task 202612082324 (live redirects and public config): still no live fetch in scheduled runs, remains blocked.
+- Build, check and calculator tests pass.
+
 ## Next run
-Area 5: Core Web Vitals and mobile on real templates (coordinate with A23). Retry live redirect and public config check. Similarity after A32 MY and SG.
+Area 6: sitemap, robots, status codes, redirects, IndexNow (new pages since 8 Dec, hub URLs). Retry live redirect check. Similarity after A32's next batch.
