@@ -403,37 +403,68 @@ guide("is-gold-cheaper-in-dubai", "Is gold cheaper in Dubai?", "Gold in Dubai",
 
 # 8 ---------------------------------------------------------------
 sell_steps = [
-    ("Sort your gold by karat", "Group pieces by their stamp: 9K, 10K, 14K, 18K, 22K and so on. Keep unmarked items aside to be tested. Buyers price each karat separately."),
+    ("Sort your gold by karat", "Group pieces by their stamp: 9K, 10K, 14K, 18K, 22K and so on, or the purity number (375, 417, 585, 750, 916). Keep unmarked items aside to be tested, and set aside anything marked as plated or filled. Buyers price each karat separately."),
     ("Weigh each group in grams", "Use a scale that reads to at least 0.1 g. Remove stones, pearls and non-gold parts where you can, or note them separately."),
-    ("Calculate the melt value", "Use the gold value calculator with today's price. This is the most a buyer could pay for the metal alone."),
-    ("Set aside pieces worth more than melt", "Designer, antique, signed or gemstone pieces may sell for more through a resale jeweller, consignment or auction. Get a resale quote first."),
-    ("Get at least three quotes", "Ask each buyer what percentage of melt they pay for each karat, and about any fees. Compare offers as a percentage of your melt value."),
+    ("Calculate the melt value", "Multiply the weight in grams by the karat divided by 24, then by today's price of pure gold per gram, or use the gold value calculator. This is the value of the metal alone, and the figure every offer is measured against."),
+    ("Set aside pieces worth more than melt", "Designer, antique, signed or gemstone pieces, and rare or proof coins, may sell for more through a resale jeweller, coin dealer, consignment or auction. Get a resale quote before you sell them as scrap."),
+    ("Get at least three quotes", "Ask each buyer for a price per gram for each karat and about any fees. Divide each offer by your melt value to turn it into a percentage, so different buyers can be compared fairly."),
     ("Watch the weighing and testing", "Make sure your gold is weighed in grams on a scale you can see, and tested in front of you."),
-    ("Get the offer in writing", "A proper receipt shows weight, karat, price per gram, fees and the total. Keep it, along with your ID details if the buyer records them."),
+    ("Get the offer in writing", "A proper receipt shows weight, karat, price per gram, fees and the total. Keep it with any original purchase bills, along with your ID details if the buyer records them."),
     ("Be careful with mail-in buyers", "Use insured, tracked shipping, photograph and weigh everything first, and choose a buyer who will return your gold free if you decline the offer.")]
+_sm = melt(30, 18)
+_so = [("Buyer A", 0.70), ("Buyer B", 0.82), ("Buyer C", 0.90)]
 guide("how-to-sell-gold-safely", "How to sell gold safely and get a fair price", "Selling gold",
-      "Eight steps to sell gold jewellery, coins or scrap: calculate what it is worth, compare buyers fairly and avoid the common traps.",
-      "sell", 8, EX + '<p><strong>To sell gold safely, sort it by karat, weigh each group in grams, work out its melt value at today\'s price and compare at least three quotes as a percentage of that value.</strong> Have it weighed and tested in front of you, and take a written receipt that shows weight, karat, price per gram and any fees. The eight steps below cover each part.</p>' + "".join(
+      "How to sell gold jewellery, coins or bars: work out the melt value, compare buyers as a percentage of it, spot plated items and avoid the common traps.",
+      "sell", 9, EX + '<p><strong>To sell gold safely, sort it by karat, weigh each group in grams, work out its melt value at today\'s price and compare at least three quotes as a percentage of that value.</strong> Have it weighed and tested in front of you, and take a written receipt that shows weight, karat, price per gram and any fees. Buyers pay less than the full gold value to cover refining and their margin, so the buyer that pays the highest share of melt value in writing is the one paying the most.</p>' + f'''
+<h2>What are you selling?</h2>
+<p>What a buyer pays for depends on the item. Jewellery is priced on its gold content, bullion coins and bars on the gold price plus how easy they are to resell, and rare pieces on what collectors will pay. Start with the row that matches yours:</p>
+{tbl(["Item", "What the offer is based on", "Who usually buys it", "Read next"], [
+    ["Gold jewellery, plain or broken", "Gold content by karat; making charges and tax are not paid back", "Jewellers, gold buyers, pawnbrokers, refiners", '<a href="/guides/how-to-get-the-best-price-selling-gold-jewellery/">Best place to sell gold jewellery</a>'],
+    ["Designer, antique or gem set jewellery", "Resale value of the piece, which can be above melt value", "Resale jewellers, auction houses, consignment", '<a href="/guides/how-to-get-the-best-price-selling-gold-jewellery/">Best place to sell gold jewellery</a>'],
+    ["Bullion coins", "Gold price, minus the dealer's spread", "Bullion dealers, some mints, coin dealers", '<a href="/guides/how-to-sell-gold-coins/">How to sell gold coins</a>'],
+    ["Gold bars", "Gold price, minus the spread; refiner, packaging and certificate matter", "Bullion dealers, refiners, some mints", '<a href="/guides/how-to-sell-gold-bars/">How to sell a gold bar</a>'],
+    ["Inherited gold", "Each piece on its own basis, as above", "Any of the above, after valuation", '<a href="/guides/how-to-value-inherited-gold/">How to value inherited gold</a>'],
+    ["Plated or gold filled items", "Only the thin gold layer, if anything", "Ask a gold buyer or refiner first", '<a href="/guides/gold-plated-vs-gold-filled-vs-vermeil/">Gold plated vs gold filled</a>']], "What a gold buyer pays for, by item")}''' + "".join(
           f"<h2>{i + 1}. {n}</h2><p>{t}</p>" for i, (n, t) in enumerate(sell_steps[:3])) + f'''
-<p>For example, 30 g of 18K gold contains 22.5 g of pure gold. At the example price, its melt value is {money(melt(30, 18))}. Every offer can now be read as a share of that number.</p>''' + "".join(
+<p><strong>Melt value = weight in grams × (karat ÷ 24) × price of pure gold per gram.</strong> For example, 30 g of 18K gold contains 22.5 g of pure gold. At the example price, its melt value is {money(_sm)}. Every offer can now be read as a share of that number.</p>''' + "".join(
           f"<h2>{i + 4}. {n}</h2><p>{t}</p>" for i, (n, t) in enumerate(sell_steps[3:])) + f'''
+<h2>How much will a buyer pay for my gold?</h2>
+<p>No buyer pays the full melt value, because the gold has to be tested, refined and sold on, and the buyer keeps a margin. The US Commodity Futures Trading Commission puts it plainly: a dealer "will always sell metal above the spot price and buy it back below the spot price". How far below depends on the buyer and the item. As one published reference point, the Royal Mint in the UK says it buys back gold bullion coins and bars at 96% of the live gold price, based on the LBMA morning or afternoon price, and vaulted gold at 98% of its bid price. Plain jewellery usually needs refining, so offers for it are compared in the same way but start from its gold content only.</p>
+<p><strong>Offer as a percentage of melt = offer ÷ melt value × 100.</strong> Three example offers for the same 30 g of 18K gold:</p>
+{tbl(["Buyer", "Example offer", "Share of melt value", "Gap to melt value"], [[b, money(_sm * p), f"{p * 100:.0f}%", money(_sm * (1 - p))] for b, p in _so], "Comparing three example offers for 30 g of 18K gold")}
+<p>The offers and percentages are examples to show the method, not typical market rates. Ask every buyer the same question, "what do you pay per gram for 18K, after all fees?", and the comparison takes one line.</p>
+<h2>Is it real gold, plated or gold filled?</h2>
+<p>A karat stamp on its own does not prove a piece is solid gold. Under the US Federal Trade Commission's jewelry guides (16 CFR 23.3):</p>
+<ul><li><strong>Gold filled</strong> means a layer of gold alloy of at least 10K, bonded to a base metal, that makes up at least 1/20 of the weight of the metal in the item. A 20 g bracelet marked "1/20 12K Gold Filled" holds about 1 g of 12K gold, or 0.5 g of pure gold.</li>
+<li><strong>Rolled gold plate</strong> (R.G.P.) uses the same bonding with a layer of at least 1/40 of the weight, so a mark such as "1/40 12K R.G.P." means plated, not 12K solid.</li>
+<li><strong>Gold electroplate</strong> (G.E.P.) needs a layer equal to only 0.175 microns of fine gold, and "heavy gold electroplate" 2.5 microns.</li></ul>
+<p>Items with these marks hold very little gold, so their value is a small fraction of a solid piece of the same weight. If a piece has no mark, or you are not sure, see <a href="/guides/how-to-tell-if-gold-is-real/">how to tell if gold is real</a> before you ask for quotes, and expect the buyer to test it.</p>
 <h2>Traps to watch for</h2>
 <ul><li><strong>Pennyweight pricing.</strong> A price "per pennyweight" sounds higher than a price per gram because one pennyweight is 1.555 g. Convert every quote to grams with the <a href="/tools/gold-unit-converter/">unit converter</a>.</li>
 <li><strong>Weighing everything together.</strong> Mixing 18K and 9K lets a buyer price the lot at 9K. Keep karats apart.</li>
 <li><strong>Pressure to decide now.</strong> A fair buyer will give you a written quote to think about.</li>
 <li><strong>Temporary "we buy gold" events.</strong> Pop-up buyers in hotels and shopping centres may be legitimate, but you have little recourse if something goes wrong. Prefer established businesses with a fixed address and reviews you can check.</li>
 <li><strong>Unclear fees.</strong> Ask about testing, assay, shipping and payment fees before you agree.</li></ul>
+<h2>Do I need ID or the original receipt to sell gold?</h2>
+<p>Expect to show identification. Many countries require gold buyers and dealers in precious metals to check identity under anti money laundering or second-hand dealer rules, especially for large or cash sales, and this protects you too. The original bill is not needed to work out melt value, but it helps: it records the karat and weight you were sold and what you paid, which matters for tax. Some buyers and exchange schemes ask for it, so ask before you go.</p>
 <h2>Personal safety</h2>
-<p>Carry gold discreetly, sell in business hours at the buyer's premises, and avoid showing valuables in public. Many buyers must check identification by law; this protects you too. Bank transfer leaves a clear record.</p>
-<h2>Tax</h2>
-<p>In some countries a profit on gold is subject to capital gains tax, especially for bullion and coins. If you are selling a large amount, check the rules where you live or ask a tax adviser.</p>
-<p>For detail on particular items, read <a href="/guides/how-to-sell-gold-coins/">how to sell gold coins</a>, <a href="/guides/how-to-sell-gold-bars/">how to sell a gold bar</a> and <a href="/guides/how-to-get-the-best-price-selling-gold-jewellery/">the best place to sell gold jewellery</a>. To work out melt value yourself, see <a href="/guides/how-to-calculate-gold-value-at-home/">how to calculate gold value at home</a>.</p>''',
-      faqs=[("Where can I sell gold for the best price?", "Buyers who refine in bulk, such as bullion dealers and refiners, often pay a higher share of melt value than jewellery shops or pawnbrokers, but offers vary. Compare at least three quotes as a percentage of melt."),
+<p>Carry gold discreetly, sell in business hours at the buyer's premises, and avoid showing valuables in public. Bank transfer leaves a clear record of the sale.</p>
+<h2>Do I pay tax when I sell gold?</h2>
+<p>In some countries a profit on gold is taxable, especially on bullion and coins, and the rules differ for jewellery. Keep your purchase bill and the sale receipt, because together they set the gain or loss. For the rules, rates and records in three large markets, read <a href="/guides/how-to-pay-tax-on-selling-gold-in-india/">tax on selling gold in India</a>, <a href="/guides/how-to-pay-tax-on-selling-gold-in-the-us/">tax on selling gold in the US</a> and <a href="/guides/how-to-pay-tax-on-selling-gold-in-the-uk/">capital gains tax on gold in the UK</a>. Elsewhere, check with your tax authority or a tax adviser.</p>
+<p>To work out melt value yourself, see <a href="/guides/how-to-calculate-gold-value-at-home/">how to calculate gold value at home</a>, and for how dealers set their buy and sell prices, see <a href="/guides/gold-premium-over-spot/">gold premium over spot</a>.</p>''',
+      faqs=[("Where can I sell gold for the best price?", "Buyers who refine in bulk, such as bullion dealers and refiners, often pay a higher share of melt value than jewellery shops or pawnbrokers, but offers vary. Compare at least three written quotes as a percentage of melt value."),
+            ("What percentage of the gold price do gold buyers pay?", "There is no single figure. Dealers buy below the gold price to cover refining and margin. As one published example, the Royal Mint buys back gold bullion coins and bars at 96% of the live gold price. Offers for jewellery are compared on its gold content only."),
             ("Should I sell gold by weight or by item?", "Scrap gold is always sold by weight and karat. Designer or antique pieces may be worth more as items, so get a resale quote before selling them as scrap."),
+            ("Is gold filled or gold plated jewellery worth selling?", "Usually for very little. In the US, gold filled items need a gold layer of only 1/20 of the metal's weight, and electroplate as little as 0.175 microns of fine gold, so most of the weight is base metal."),
+            ("Do I need a receipt to sell gold?", "Usually not to get a price, because buyers test and weigh the gold themselves. The original bill still helps: it shows the karat and weight you bought and your cost for tax, and some exchange schemes ask for it."),
             ("Is it safe to sell gold by mail?", "It can be, with an established buyer that offers insured shipping, a clear written offer and free return if you decline. Photograph and weigh everything before you send it.")],
       tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/gold-unit-converter/", "Unit Converter"), ("/tools/karat-purity-converter/", "Karat and Purity")],
-      keyfigs=[("1 pennyweight", "1.555 g"), ("30 g of 18K, example", money(melt(30, 18)))],
-      howto=sell_steps)
+      keyfigs=[("1 pennyweight", "1.555 g"), ("30 g of 18K, example", money(_sm)), ("Gold filled layer, US minimum", "1/20 by weight")],
+      howto=sell_steps,
+      sources=[("US Commodity Futures Trading Commission: 10 things to ask before buying physical gold, silver or other metals (dealer spread, buy-back price)", "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/Metals10Things.html"),
+               ("The Royal Mint: How to sell your gold (buyback at 96% of the live gold price, updated November 2023)", "https://www.royalmint.com/invest/sell-your-precious-metals/how-to-sell-your-gold/"),
+               ("US Code of Federal Regulations: 16 CFR 23.3, misrepresentation as to gold content (gold filled, rolled gold plate, electroplate)", "https://www.law.cornell.edu/cfr/text/16/23.3")],
+      updated="2026-12-10")
 
 
 # 9 ---------------------------------------------------------------
@@ -564,11 +595,11 @@ guide("how-to-tell-if-gold-is-real", "How to tell if gold is real", "Is my gold 
 guide("gold-plated-vs-gold-filled-vs-vermeil", "Gold plated vs gold filled vs vermeil", "Plated, filled, vermeil",
       "What gold plated, gold filled and vermeil jewellery contain, how long each lasts, and what each is worth when sold.",
       "bill", 5, f'''
-{tbl(["Type", "What it is", "Marks", "Scrap value"], [["Solid gold", "Gold alloy all the way through", "9K to 24K, 375 to 999", "Full gold content"], ["Gold filled", "A thick gold layer bonded to a base metal core, at least 1/20 of the weight", "GF, 1/20 14K GF", "Small"], ["Vermeil", "Gold plating over sterling silver", "925 with vermeil", "Mostly the silver"], ["Gold plated", "A very thin gold layer over base metal", "GP, GEP, HGE, RGP", "Negligible"]], "Gold jewellery types")}
+{tbl(["Type", "What it is", "Marks", "Scrap value"], [["Solid gold", "Gold alloy all the way through", "9K to 24K, 375 to 999", "Full gold content"], ["Gold filled", "A thick gold layer bonded to a base metal core, at least 1/20 of the weight", "GF, 1/20 14K GF", "Small"], ["Rolled gold plate", "The same bonded layer, at least 1/40 of the weight", "RGP, 1/40 12K R.G.P.", "Small"], ["Vermeil", "Gold plating over sterling silver", "925 with vermeil", "Mostly the silver"], ["Gold plated", "A very thin gold layer over base metal", "GP, GEP, HGE", "Negligible"]], "Gold jewellery types")}
 <h2>Gold plated</h2>
-<p>Plating deposits a very thin film of gold, often measured in microns, over brass, copper or steel. It looks like gold when new and wears through with use. It has almost no gold value.</p>
+<p>Plating deposits a very thin film of gold, often measured in microns, over brass, copper or steel. In the United States, the FTC's jewelry guides allow "gold electroplate" for a layer of at least 10K gold equal to 0.175 microns of fine gold, and "heavy gold electroplate" for 2.5 microns. It looks like gold when new and wears through with use. It has almost no gold value.</p>
 <h2>Gold filled</h2>
-<p>Gold filled jewellery has a much thicker layer of gold alloy bonded to its core. In the United States, the gold layer must make up at least 1/20 of the total weight. It can last many years, but scrap buyers pay little because most of the weight is base metal.</p>
+<p>Gold filled jewellery has a much thicker layer of gold alloy bonded to its core. In the United States, the FTC's jewelry guides allow "gold filled" only when the layer is at least 10K and makes up at least 1/20 of the weight of the metal in the item. Rolled gold plate is made the same way with a thinner layer, at least 1/40 of the weight, so "R.G.P." marks a plated item, not solid gold. It can last many years, but scrap buyers pay little because most of the weight is base metal.</p>
 <h2>Vermeil</h2>
 <p>Vermeil is sterling silver coated in gold. It is a good middle ground for appearance and price. Its resale value comes mainly from the silver.</p>
 <h2>Which to choose</h2>
@@ -576,7 +607,11 @@ guide("gold-plated-vs-gold-filled-vs-vermeil", "Gold plated vs gold filled vs ve
       faqs=[("Is gold filled worth anything?", "A little. The gold layer is at least 1/20 of the weight, so the gold content is small compared with solid gold."),
             ("Does vermeil tarnish?", "The gold layer can wear over time, exposing the silver beneath, which can tarnish.")],
       tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/karat-purity-converter/", "Karat and Purity")],
-      keyfigs=[("Gold filled minimum", "1/20 by weight")])
+      keyfigs=[("Gold filled minimum", "1/20 by weight")],
+      sources=[("US Code of Federal Regulations: 16 CFR 23.3, misrepresentation as to gold content (gold filled, rolled gold plate, electroplate)", "https://www.law.cornell.edu/cfr/text/16/23.3"),
+               ("US Federal Trade Commission: Buying platinum, gold and silver jewelry (karat marks, gold plating wears away)", "https://consumer.ftc.gov/articles/buying-platinum-gold-and-silver-jewelry")],
+      corrections=[("2026-12-10", "The table listed RGP (rolled gold plate) as a thin electroplated layer. Under 16 CFR 23.3 rolled gold plate is a bonded layer of at least 1/40 of the weight; it now has its own row, and the FTC minimums for gold filled and electroplate are stated in the text.")],
+      updated="2026-12-10")
 
 
 # ---------- one file per article in build/articles/ (newest last) ----------
