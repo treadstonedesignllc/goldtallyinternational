@@ -176,13 +176,13 @@ VAULT_ICON = '<svg viewBox="0 0 40 40"><rect x="5" y="7" width="30" height="26" 
 SIGNAL_ICON = '<svg viewBox="0 0 40 40"><path d="M7 28a13 13 0 0 1 26 0" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M20 28 27 16" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><circle cx="20" cy="28" r="2.6" fill="currentColor"/></svg>'
 body = body.replace("{VAULT_ICON}", VAULT_ICON).replace("{SIGNAL_ICON}", SIGNAL_ICON)
 
-page("/", "Gold price today, My Gold Vault and gold market signal",
+page("/", "Gold Price Today, Live Rates by Karat | Gold Tally International",
      "Value all your gold live in vori, tola or grams with My Gold Vault, and read the market with our free Gold Market Signal. Live prices in 36 currencies.",
      body, schema=[
          org_node(),
          {"@context": "https://schema.org", "@type": "WebApplication", "@id": DOMAIN + "/my-gold/#app", "name": "My Gold Vault", "url": DOMAIN + "/my-gold/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any",
           "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": ["en", "bn", "hi", "ur", "ar", "fa", "tr", "id", "ms", "zh", "es", "fr", "pt", "ru", "de"],
           "description": "Value every piece of gold you own, in vori, tola, grams or ounces, at today's price, in 15 languages.", "publisher": {"@id": DOMAIN + "/#org"}},
-         {"@context": "https://schema.org", "@type": "WebSite", "@id": SITE_ID, "name": BRAND, "url": DOMAIN + "/", "inLanguage": "en", "description": "Value your gold live and read the gold market clearly.", "publisher": {"@id": ORG_ID}},
+         {"@context": "https://schema.org", "@type": "WebSite", "@id": SITE_ID, "name": BRAND, "alternateName": ["Gold Tally", "GoldTally"], "url": DOMAIN + "/", "inLanguage": "en", "description": "Value your gold live and read the gold market clearly.", "publisher": {"@id": ORG_ID}},
          {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in HOME_FAQ]}],
      nav=None, priority="1.0")

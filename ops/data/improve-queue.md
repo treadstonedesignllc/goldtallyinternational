@@ -5,7 +5,7 @@ Ranked by what brings clicks soonest: pages already seen in Google, best positio
 | Priority | Page | Why (from Search Console) | Last improved |
 |---|---|---|---|
 | 1 | /gold-price/php/ | position 7.8, 116 impressions, 0 clicks | |
-| 2 | / (home) | "gold price for today" position 5.2, "gold rate today" 7.8, "today gold rate" 8.4, 0 clicks | |
+| 2 | / (home) | "gold price for today" position 5.2, "gold rate today" 7.8, "today gold rate" 8.4, 0 clicks | 2026-12-10 CEO: title now "Gold Price Today, Live Rates by Karat \| Gold Tally International" |
 | 3 | /gold-price/usd/ | position 14.0, 112 impressions; "gold price today near tucson az" position 8.4 | |
 | 4 | /guides/what-is-916-gold/ | position 27.3, 48 impressions; "916 gold" position 9.1 | |
 | 5 | /guides/21k-gold-explained/ | position 19.1, 35 impressions, 1 click | |
