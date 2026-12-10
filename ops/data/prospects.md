@@ -14,6 +14,14 @@ Rules: honest and personal, no link swaps, no payment, no asking for keyword anc
 | 2026-12-09 | Personal finance link directory https://www.qsl.net/n4tyv/invest.htm | none shown | /guides/gold-facts-and-figures/ | Long list of gold and finance links (World Gold Council, Kitco); no owner contact, no date | low fit |
 | 2026-12-09 | Jes Jewellers, 212 Green Street, London (Newham Council directory) | phone only, no website listed | /tools/gold-price-widget/ | Buys old gold; no website to embed on | low fit |
 | 2026-12-09 | UK Bengali news portal http://portal.ukbengali.com/ (directory listing last changed 2016) | none shown | widget | Bangla audience, but updated only occasionally | low fit |
+| 2026-12-10 | bdnews24.com business desk (source for 14 of 25 rows of /guides/bajus-gold-price-history/) | https://bdnews24.com/contact-us (Newsroom), newsroom@bdnews24.com (decoded) | /guides/bajus-gold-price-history/ | Reports every BAJUS change; no outlet keeps a full sourced log | drafted: 2026-12-10-bdnews24-bajus-history.md (hold until live check) |
+| 2026-12-10 | The Business Standard (tbsnews.net) business desk, 4 rows | tbsnews.net/contact-us (not opened; owner to read address) | /guides/bajus-gold-price-history/ | Its 5 Dec Tk 6,823 hike is the largest rise in our record | drafted: 2026-12-10-tbs-bajus-history.md (hold) |
+| 2026-12-10 | UNB news desk, 2 rows | newsdesk@unb.com.bd (https://www.unb.com.bd/contact-us, decoded) | /guides/bajus-gold-price-history/ | Source for 1 and 2 Dec rows | drafted: 2026-12-10-unb-bajus-history.md (hold) |
+| 2026-12-10 | The Financial Express (Bangladesh) trade desk, 1 row | editor@thefinancialexpress.com.bd (https://thefinancialexpress.com.bd/contact-us) | /guides/bajus-gold-price-history/ | Source for the 5 Nov high, Tk 229,664 | drafted: 2026-12-10-financialexpress-bajus-history.md (hold) |
+| 2026-12-10 | Dhaka Tribune business desk, 4 rows | contact page not opened; owner uses site footer | /guides/bajus-gold-price-history/ | 4 rows; its 1 and 2 Dec 22K figures differ slightly from UNB and bdnews24, pitch asks which BAJUS announced | drafted: 2026-12-10-dhakatribune-bajus-history.md (hold) |
+| 2026-12-10 | Gulf News, Your Money (Justin Varghese): How much gold can tourists legally carry from UAE to India, Pakistan, US, UK? https://gulfnews.com/business/retail/how-much-gold-can-tourists-legally-carry-from-uae-to-india-pakistan-us-uk-1.500198087 (updated 15 Jul 2025) | readers@gulfnews.com (contact page: factual errors) | /guides/bringing-gold-to-pakistan/ | Says Pakistan allows "up to 10 grams of gold without customs duty", no source; FBR Baggage Rules Rule 3B(iv) set no gram limit | drafted: 2026-12-10-gulfnews-pakistan-allowance.md (hold until live check) |
+| 2026-12-10 | PKRevenue: How much gold jewellery can you take out of Pakistan? https://pkrevenue.com/how-much-gold-jewellery-can-you-take-out-of-pakistan/ (3 May 2025) | https://pkrevenue.com/contact-us/ | none | About taking gold out (SBP 1985 notification); gives no gram limit for bringing gold in, so nothing to correct | low fit |
+| 2026-12-10 | UrduPoint: gold jewellery limit Pakistan https://www.urdupoint.com/travel/article/gold-jewellery-limit-pakistan-5143.html | not read | /guides/bringing-gold-to-pakistan/ | Page could not be opened from a scheduled run (fetch refused); teaser repeats "around 10 grams" | new: open and check next run |
 
 ## Not prospects (checked)
 - GramToTola (examplevercelproject.vercel.app): a competing converter site.
@@ -21,4 +29,4 @@ Rules: honest and personal, no link swaps, no payment, no asking for keyword anc
 - finnotes.org book page: a 2019 paid book listing, no resource list.
 
 ## Waiting on other agents
-- BAJUS rate history (A27, task 202612090037-A27): pitch to Bangladesh business desks once live.
+- BAJUS rate history: 5 desk pitches drafted 10 Dec; the owner sends only after a live check shows the page deployed.
