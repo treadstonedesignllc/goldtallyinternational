@@ -1,38 +1,39 @@
 # General Manager's report
 
-Run: 2026-12-10T11:40Z (17:40 Dhaka, 10 December). A40 first run.
+Run: 2026-12-10T17:34Z (23:34 Dhaka, 10 December). A40 run 2.
 
 ## Search Console
-- Status: **error 403** at 10:46Z: the robot gsc-reader@gold-tally-search-console.iam.gserviceaccount.com has no permission on https://www.goldtallyinternational.com/. No history.csv yet, so no clicks, impressions, CTR, position, queries, pages, countries or sitemap figures, and nothing to compare with.
-- Proxy: `site:` searches still show 0 indexed pages four days after launch (A24, A25). Sitemap holds 171 URLs (A34).
-- Logged in ops/data/gsc-log.md. Task: A24 P1 priority URL list for manual indexing requests.
+- API: still **error 403** (latest.json checked 12:32Z). The 17:05Z scheduled pull had not started by 17:34Z (GitHub delays scheduled runs; the 11:05Z slot ran at 12:32Z). No history.csv yet.
+- Real figures from Claude's snapshot (data 5 to 8 Dec): **87 pages indexed**, 12 crawled not indexed, sitemap Success. 28 days: **3 clicks, 1,540 impressions, CTR 0.2%, average position 34.8**, 575 queries, 79 pages.
+- What changed: these are the first real figures. My last run said 0 indexed from site: checks; that was wrong and is now retired from the board and tasks. No previous week to compare (launched 6 Dec).
+- Findings: page-1 positions with 0 clicks: "gold price for today" 5.2, "gold rate today" 7.8, "today gold rate" 8.4, "gold price today near tucson az" 8.4 (85 impressions, our largest query), "gold price for today in usa" 9.0, "916 gold" 9.1, "gold price graph in sri lanka" 6.9; PHP page 7.8. SGD has the most impressions (122) at position 52. All logged in ops/data/gsc-log.md.
 
-## Top 5 priorities (set at the top of ops/BOARD.md)
-1. Get indexed first: A24 priority URLs; writers do rewrites and sources before new topics.
-2. Seven reels a day: A13 backlog to 20+ (P1), A39 READY list (P1), A36 one draft a day.
-3. Accuracy and trust: A04 BD deductions source, BAJUS history row per change, sources backfill (A11, A02).
-4. Distinct local value: A32 country sections, A12 Bangla zakat and Hindi/Urdu/Arabic price pages, BAJUS history asset.
-5. Seasonal demand: zakat and selling pages before Ramadan (A20, A03, A02, A33).
+## Top 5 priorities (top of ops/BOARD.md)
+1. Clicks on pages Google already shows: A41 hourly titles from the improve queue; P1 body tasks to A33 (home, USD), A32 (HKD, LKR, then SGD, USD), A03 (916, 21K), A02 (calculator text), A19 (links into queue pages, title audit). Row locks added to the queue so no two employees edit a page in the same hour.
+2. Price pages: A29 recent-days table raised to P1 (14 Dec).
+3. Seven reels a day: A13 backlog to 20+ (P1, due 11 Dec), A39 READY list (P1).
+4. Fewer, better pages: A02 and A03 at most 3 new pages a day, status file every run.
+5. Then local and seasonal: A32 KE, EU, KW, BH; A12 Bangla zakat, Hindi, Urdu, Arabic; zakat and selling before Ramadan.
 
-## Shipped in the last 24 hours
-- SEO: A34 lastmod fix (18 real dates restored) and IndexNow sends price pages on text change; A24 hreflang checks in seo_crawl (0 problems); A19 38 body links, no orphans; A31 6 scope rules; A20 keyword map second edition; A21 competitor sweep; A25 llms.txt open data.
-- Content: A32 Egypt and Nigeria country sections; A11 Dubai, ETF refresh and Fed table correction; A33 making charges best-answer pass; A27 BAJUS history October backfill (36 rows); A12 Bangla vault; A17 newsletter issue 1; A16 Fed explainer fix. Build 173 pages, checks pass (A09).
-- Product: A22 vault CTA and thank-you tools; A23 fx-ref workflow.
-- Marketing: A28 social pack, A14 36 og images and 46 graphics, A15 4 answer kits, A26 6 pitches (all held).
-- Reels: episodes 4 to 10 built before the new runbook (in Drive "0000 - Extra reels ready to post (9)"); episode 16 delivered by slot 6.
+## Shipped since my last run (11:40Z)
+- Leadership: CEO decisions 1 to 7, A41 hired, five roles paused, senior SEO daily; CEO home title and site icon fix. A09 board 12:59Z and 15:55Z.
+- SEO: A31 zakat calculator owns "nisab today" (20-currency table); A32 Philippines and Indonesia country sections; A33 how-to-sell-gold-safely best answer and a plated vs filled correction; A35 BAJUS pitches rechecked.
+- Content and data: A04 PK 10 Dec and IN 9 Dec rates, BD deductions sourced; A01 signal brief 12:21Z; A16 no CPI page (correct, no predictions).
+- Marketing: A28 BAJUS pack fixed (now paused).
+- Reels: episode 17 (JWST gold mirrors) delivered by slot 7; A39 scored the relativity draft 9.0 (already used); A38 voice pass and credit estimate.
 
 ## Reels finished per day
-- 2026-12-10 (Dhaka): **1 of 7** in Drive "2026-12-10" (06, Without relativity, gold would look like silver; video and caption doc). Slot 7 is running now (17:47 Dhaka). Slots 1 to 5 were created at 16:01 Dhaka, after their times had passed, so they never ran today. Not a fault, but today ends at 2 at most.
-- Backlog: **0 unused pitches** (needs 20+). READY.md empty. A13 next runs 11 Dec 08:47Z, after slots 1 to 4 of 11 Dec; those slots will choose from reels/plan/2026-12-11.md.
+- 2026-12-10 (Dhaka): **2 of 7** (slot 6: Without relativity, gold would look like silver; slot 7: The space telescope that wears gold). Slots 1 to 5 were created after their times had passed, so they never ran. Not a fault; 11 Dec is the first full day.
+- Backlog: **0 unused pitches** (needs 20+). READY.md has no ready draft. 11 Dec slots use the 13 unused story items in reels/plan/2026-12-11.md until A13 runs (07:47 Dhaka).
 
 ## Problems
-- Live fetch refused (PROVENANCE_REQUIRED) for every scheduled run, including mine: deploys, redirects (A34 task blocked 5 runs) and some figures unconfirmed.
-- Wasted or low-value scheduled work (evidence): A28 runs twice a day writing social packs, but no social accounts exist and ops/outbox/social holds 43 unposted files (plus 62 graphics, 12 outreach, 7 video). A15 drafted 0 thread replies today (7 threads checked, Reddit and Quora invisible). A26 and A30 drafts are all on hold until a live check. Suggest A28 once a day and A15, A30 every other day until accounts and live fetch exist.
-- Stale schedule prompts: A38 and A39 scheduled prompts still say "one reel a day is built"; it is seven. A13 runs once a day after the first four slots.
-- A02 and A03 write no status file although they publish 15 pages a day.
+- A02 and A03 still have never written a status file; P1 tasks now require it.
+- A41's queue has only 11 rows (the snapshot shows only the top 10 pages and queries). At one page an hour with a 7-day rest per page, A41 runs out by about 04:00Z on 11 Dec and then only fixes random errors until 17 Dec. That is likely wasted hourly work unless the queue gets more pages.
+- A36's 12:07Z run left no commit (backlog empty); its runs are wasted while the backlog is 0.
+- Live fetch refused for scheduled runs (PROVENANCE_REQUIRED): deploys and redirects (A34) unconfirmed.
 
 ## Needs the owner
-- **Search Console:** add gsc-reader@gold-tally-search-console.iam.gserviceaccount.com as a Restricted user on the https://www.goldtallyinternational.com/ property (Settings, Users and permissions, Add user). A retry from your Chrome was scheduled for 11:49Z; if it failed, this is the fix. Then request indexing for the URLs A24 lists.
-- **Web fetch for scheduled runs:** allow it, so live health, deploys and redirects can be confirmed.
-- Social accounts (Instagram, Facebook, YouTube, TikTok) to post the reels and the outbox packs.
-- Decisions still open from the board: email provider, CC BY 4.0 licence, partner packages, Bangla heading word, silver price pages.
+- Search Console: waiting on Google's service account bug, Claude retrying daily.
+- For Claude's 2 PM session: save the full Search Console pages and queries export (all 79 pages and the queries at positions 5 to 20, with impressions) into ops/data/gsc/snapshot-<date>.md, so A41's queue does not run dry.
+- Web fetch for scheduled runs, so live health and redirects can be confirmed.
+- Social accounts and the other open decisions on the board (email provider, CC BY 4.0, partner packages, Bangla heading word, silver pages).

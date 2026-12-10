@@ -2,6 +2,14 @@
 
 One short entry per run, newest first.
 
+## 2026-12-10T17:34Z (23:34 Dhaka), A40 run 2
+- latest.json: status "error" 403 (robot not a user on the property), checked 12:32Z. The 17:05Z scheduled pull had not started by 17:34Z (GitHub delays scheduled runs; the 11:05Z slot ran at 12:32Z), so latest.json is 5 hours old. history.csv still does not exist. Cause per ORDERS.md: Google's "email not found" bug for new service accounts; Claude retries daily.
+- Real data this run: Claude's manual snapshot (ops/data/gsc/snapshot-2026-12-10.md, data 5 to 8 Dec): 87 indexed, 12 crawled not indexed, sitemap Success (147 discovered); 28 days: 3 clicks, 1,540 impressions, CTR 0.2%, position 34.8, 575 queries, 79 pages with impressions.
+- Change since run 1: first real figures. Run 1 had none and relied on site: checks showing 0 indexed, which were wrong; that priority is retired. No previous week to compare (site launched 6 Dec).
+- Findings: page-1 positions with 0 clicks for "gold price for today" 5.2, "gold rate today" 7.8, "today gold rate" 8.4, "gold price today near tucson az" 8.4 (85 impr), "916 gold" 9.1, "gold price for today in usa" 9.0, "gold price graph in sri lanka" 6.9; PHP page 7.8 (116 impr); USD 14.0 (112); SGD 52.1 (122, most impressions, poor position). Clicks came from LKR, 21K and troy ounce pages.
+- Tasks: A33 home and USD best answer; A32 HKD, LKR, then SGD, USD; A03 916 and 21K; A02 calculator text; A19 links into queue pages and title audit; A29 recent-days table raised to P1. Queue row locks added so A41 and others never edit one page in the same hour. A24 indexing-list task retired.
+- Gap: the snapshot lists only the top 10 queries and pages; A41's queue has 11 rows and will be worked through by about 04:00Z on 11 Dec. Asked Claude for the full pages and queries export (positions 5 to 20).
+
 ## 2026-12-10T11:40Z (17:40 Dhaka), A40 run 1
 - latest.json: status "error", checked 10:46Z: Search Console 403 "User does not have sufficient permission for site 'https://www.goldtallyinternational.com/'". The read-only robot gsc-reader@gold-tally-search-console.iam.gserviceaccount.com is not yet a user on the property. Workflow runs 10:17Z and 10:46Z both succeeded as jobs but returned this error.
 - history.csv: does not exist yet (no successful pull), so there is no previous run or previous week to compare.
