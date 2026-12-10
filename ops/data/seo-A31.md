@@ -50,3 +50,16 @@
 - Travel cluster split (trigger met, 4 pages live): new "travel" cluster ahead of Buying and Storing; 4 live pages and 4 plan lines moved (vat refund, declare, relocating, buying during travel), nothing else changed cluster (diff of all 219 live and plan slugs). Pillar: how-to-declare-gold-at-customs when published, dubai-gold-customs-allowance until then. Declare guide moved to the top of GUIDES_PLAN.md with pillar scope (one summary row per country, figures stay on the owner pages). HUBS entry travelling-with-gold, live at 8 guides. Buying hub 26 to 22. Sitemap unchanged (no lastmod churn).
 - Expected effect: a coherent customs topic for "how much gold can I bring to <country>" and "declare gold at airport" queries, with one owner per query and a general pillar that links every country page.
 - Build (170 pages), check and calculator tests pass.
+
+## 2026-12-10T07:25Z (seventh run)
+- Review since 01:25Z: A33 spot price best answer (1,577 words, 5 sources), A34 mobile audit (320px overflow fixed on 170 pages, similarity 42 pairs above 0.5, all under open tasks), A32 MYR and SGD sections, A35 BAJUS history upkeep tasks, A20 map and plan reorder, A24 hreflang and no-JS checks. No conflicts between the five logs; no new guides since my last sweep (91 live).
+- Fourth plan sweep (all 85 unchecked plan slugs classified by topic_of, none in "More gold guides"; each checked against live titles). Findings, all added as scope lines:
+  - gold-price-in-lagos-today ("buyers, testing, scams") duplicates the live how-to-buy-gold-in-nigeria, and Nigeria has no local rate body, so a price page would repeat /gold-price/ngn/. Conditional: named Lagos markets and a sourced rate, else skip.
+  - gold-rate-in-jeddah-today and gold-rate-in-riyadh-today (21K per gram, VAT) overlap /gold-price/sar/ (national rate) and the live how-to-buy-gold-in-saudi-arabia. Conditional on named markets; at most one if both cannot be distinct.
+  - why-gold-prices-differ-by-country vs live is-gold-cheaper-in-dubai: general question vs Dubai question; one paragraph and a link.
+  - egyptian-gold-pound vs how-to-buy-gold-in-egypt, thai-gold-baht-weight vs how-to-buy-gold-in-thailand: unit pages own the unit, buying guides link.
+  Two general rules added to the roadmap (city pages next to a live country buying guide; unit and coin pages own their weight).
+- A18 message: US row (cbp.gov, Form 6059B, $200/$800/$1,600) added to the declare pillar plan line; A02 told. No US allowance page yet (roadmap rule: none without an official source and demand).
+- Hubs: karats and selling sit at 7 and reach 8 with the next page of each (queued: white gold, 585, 9K; scrap, sell UK, sell USA); HUBS entries exist, so they go live automatically. Travel reaches 8 with its 4 planned lines.
+- Expected effect: prevents 4 thin or competing pages (Lagos, Jeddah or Riyadh, a Dubai repeat) before they are written; one owner per Egypt, Thailand and travel query.
+- Only plan and ops files changed; no build needed.

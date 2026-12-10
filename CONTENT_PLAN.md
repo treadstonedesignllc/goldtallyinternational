@@ -74,11 +74,13 @@ Ordered by worldwide search demand, how well we can answer with our tools and so
 - [ ] lbma-gold-price-explained | "LBMA gold price" | auctions, benchmark, spot vs fix | tools: Live Gold Price
   Scope (A31 2026-12-09): owns 'LBMA gold price' and 'LBMA gold price time' (auction times, AM and PM prices, who runs it). /guides/gold-spot-price-explained/ keeps 'spot price' and links here; /gold-price/gbp/ links here instead of owning the time query.
 - [ ] gold-rate-in-jeddah-today | "gold price in Jeddah today" | 21K per gram, Balad souk, VAT | tools: SAR page
+  Scope (A31 2026-12-10): Saudi rates are national, so /gold-price/sar/ owns "gold price in Saudi Arabia" and 21K per gram, and the live how-to-buy-gold-in-saudi-arabia owns VAT, 21K and marks (one line and a link each here). Write this page only with named Jeddah markets (Al Balad souk) and sourced facts those pages lack; otherwise skip it.
 - [ ] gold-price-in-cairo-today | "gold price in Cairo today" | Sagha market, workmanship fees | tools: EGP page
   Scope (A31 2026-12-09): Cairo rates and the Sagha market only. The workmanship fee (masna'eya) is explained in how-to-buy-gold-in-egypt (GUIDES_PLAN.md); one line and a link here.
   Retargeted (A31 2026-12-08): the 21K Egypt query belongs to /gold-price/egp/ and 21k-gold-explained; this page targets Cairo and Sagha.
   Order (A20 2026-12-10): city pages stay behind the karat, unit and selling topics; write each only with named local markets and sources.
 - [ ] gold-rate-in-riyadh-today | "gold price in Riyadh today" | 21K per gram, VAT, markets | tools: SAR page
+  Scope (A31 2026-12-10): same rule as Jeddah. Named Riyadh markets with sources and facts not on /gold-price/sar/ or how-to-buy-gold-in-saudi-arabia; no repeated VAT or 21K sections. If Jeddah and Riyadh cannot each carry distinct local facts, write one of them only.
 - [ ] gold-price-in-kuala-lumpur-today | "gold price in Kuala Lumpur today" | 916 and 999, upah | tools: MYR page
   Scope (A31 2026-12-09): upah, 916 and 999 are already explained in /guides/how-to-buy-gold-in-malaysia/. Write this page only with named Kuala Lumpur markets and facts that page lacks; otherwise skip it.
   Retargeted (A31 2026-12-08): 916 Malaysia queries belong to /gold-price/myr/; this page targets Kuala Lumpur.
@@ -89,12 +91,16 @@ Ordered by worldwide search demand, how well we can answer with our tools and so
   Retargeted (A31 2026-12-08): gram altın belongs to gram-gold-turkey; this page targets Istanbul and the Grand Bazaar.
 - [ ] masha-and-ratti | "masha to gram" | 0.972 g and 0.1215 g, table, where used | tools: Unit Converter
 - [ ] thai-gold-baht-weight | "Thai gold baht weight" | 96.5%, 15.244 g, Gold Traders Association | tools: Unit Converter
+  Scope (A31 2026-12-10): owns the unit (15.244 g, 96.5%, conversions). how-to-buy-gold-in-thailand (GUIDES_PLAN.md) owns buying, the Gold Traders Association price and shop buyback, and links here for the weight.
 - [ ] egyptian-gold-pound | "Egyptian gold pound" | 8 g of 21K, value | tools: EGP page
+  Scope (A31 2026-12-10): owns "Egyptian gold pound" (weight, 21K, how its price follows the 21K gram rate). how-to-buy-gold-in-egypt (GUIDES_PLAN.md) gives the pound one line and links here.
 - [ ] how-much-is-a-gold-bangle-worth | "gold bangle price" | hollow vs solid, karat, making | tools: Jewellery Price
 - [ ] gold-price-in-lagos-today | "gold price in Lagos" | buyers, testing, scams | tools: NGN page
+  Scope (A31 2026-12-10, cannibalisation risk): buyers, testing and scams are owned by the live /guides/how-to-buy-gold-in-nigeria/, and Nigeria has no body that publishes a local rate, so a Lagos price page would repeat /gold-price/ngn/. Write it only with named Lagos gold markets and a sourced local rate; otherwise skip it and add Lagos facts to the NGN country section (A32).
 - [ ] chuk-kam-gold | "chuk kam gold" | 999 jewellery in Hong Kong and China, tael | tools: Unit Converter
 - [ ] weighing-gold-at-home | "how to weigh gold at home" | scales, accuracy, units | tools: Unit Converter
 - [ ] why-gold-prices-differ-by-country | "why is gold cheaper in some countries" | duty, tax, FX, making, premiums | tools: Dubai vs Home
+  Scope (A31 2026-12-10): owns the general question (duty, VAT, FX, making charges and premiums compared in a country table with sources). The Dubai question stays on the live /guides/is-gold-cheaper-in-dubai/: one paragraph and a link here, no Dubai worked example. Link up to what-moves-the-gold-price.
 
 ## City pages (open city topics are ordered in the priority queue above)
 Each city page must be genuinely local: the body that sets or publishes local rates, the main gold markets or districts by name, local units, taxes and customs points that apply, how shops there price making charges, with sources. Put `live("<CUR>", "<City>")` near the top and `featured("<page-slug>")` right after it. Never publish a page that only swaps the city name.

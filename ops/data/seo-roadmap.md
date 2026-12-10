@@ -1,6 +1,6 @@
 # SEO roadmap
 
-Owner: A31, Senior SEO Director. Final say on SEO priorities. Updated: 2026-12-10T01:25Z.
+Owner: A31, Senior SEO Director. Final say on SEO priorities. Updated: 2026-12-10T07:25Z.
 
 ## Where we start (2026-12-08)
 - Site live since 2026-12-06: 131 built pages, 61 guides, 36 currency price pages, 7 karat price pages, 11 tools.
@@ -27,28 +27,28 @@ Architecture before volume: pillars for every cluster, one owner page per query,
 | 6 | Local facts on the 17 template currency pages: NPR done; THB, HKD, QAR, OMR, LKR (A32); USD (A33); 10 short blocks (A03) | A31, A32, A33, A03 | P2 tasks, due 15 to 21 Dec |
 | 7 | Fill thin clusters from the plans: zakat (2), storing (4), units (4), market (4) | A02, A03 | plan order |
 | 8 | Sources on older guides (2+ opened primary sources) | A11, A33 | task P2 |
-| 9 | Fed decision explainer linked from the market pillar | A16 | task P1, due 10 Dec |
+| 9 | Fed decision explainer linked from the market pillar; WGC table labels checked | A16, A11 | explainer fixed and sourced 10 Dec; A11 label check P2, due 14 Dec |
 | 10a | Plated and filled marks table on gold-plated-vs-gold-filled-vs-vermeil (owns "GP stamp") | A06 | task P2, due 12 Dec |
 | 10b | Cluster hubs: live for Buying gold and Gold prices by country; others appear automatically at 8 guides (see Hub design) | A31 (design), A19 (links), A34 (depth re-run) | built 9 Dec; A34 re-runs depth after the next guide batch |
 | 10 | Turn Search Console figures into page priorities as soon as the CEO log has them | A31 | blocked: no figures yet |
 
-Done: clusters in the build and first plan sweep (A31, 8 Dec); pillars gold-karats-explained, gold-weight-units-around-the-world, what-moves-the-gold-price (A03, 9 Dec); pillar body links (A19, 9 Dec); cluster classifier fixed and second plan sweep, 8 lines skipped and 5 scoped (A31, 9 Dec); keyword map and queues (A20, 9 Dec); third sweep against live pages, 3 skipped and 6 scoped (A31, 9 Dec); BAJUS 2026 rate history page live in the country cluster (A27, A31, 9 Dec); NPR country section (A31, 9 Dec); cluster hub design and first 2 hubs (A31, 9 Dec); travel cluster split, declare guide queued as its pillar, hub "By country" list fixed for in-instalments and in-an-ira slugs (A31, 10 Dec).
+Done: clusters in the build and first plan sweep (A31, 8 Dec); pillars gold-karats-explained, gold-weight-units-around-the-world, what-moves-the-gold-price (A03, 9 Dec); pillar body links (A19, 9 Dec); cluster classifier fixed and second plan sweep, 8 lines skipped and 5 scoped (A31, 9 Dec); keyword map and queues (A20, 9 Dec); third sweep against live pages, 3 skipped and 6 scoped (A31, 9 Dec); BAJUS 2026 rate history page live in the country cluster (A27, A31, 9 Dec); NPR country section (A31, 9 Dec); cluster hub design and first 2 hubs (A31, 9 Dec); travel cluster split, declare guide queued as its pillar, hub "By country" list fixed for in-instalments and in-an-ira slugs (A31, 10 Dec). Fourth plan sweep: 6 owner scopes on unwritten lines (Lagos vs live Nigeria buying guide, Jeddah and Riyadh vs live Saudi buying guide and SAR page, why prices differ vs is-gold-cheaper-in-dubai, Egyptian gold pound, Thai baht weight) and a cbp.gov US row on the declare pillar (A31, 10 Dec 07:25Z).
 
 ## Topic clusters and pillars
 Defined in build/content_guides.py (TOPICS). A guide joins a cluster by its slug; the first pillar candidate that exists is used. Every unchecked plan slug was checked against TOPICS on 9 December: none falls into "More gold guides".
 | Cluster | Pillar | Live pages (10 Dec) |
 |---|---|---|
-| Gold prices by country and city | /gold-price/ and each /gold-price/<currency>/ | 14 guides + 36 currency pages |
+| Gold prices by country and city | /gold-price/ and each /gold-price/<currency>/ | 14 guides + 36 currency pages (hub live) |
 | How the gold price works | what-moves-the-gold-price | 6 |
 | Hallmarks, testing and fakes | how-to-tell-if-gold-is-real | 6 |
-| Selling, exchanging and gold loans | how-to-sell-gold-safely | 7 |
+| Selling, exchanging and gold loans | how-to-sell-gold-safely | 7 (hub at the next selling page: scrap, sell UK, sell USA queued) |
 | Storing, insuring and inheriting | how-to-store-gold-safely | 5 |
 | Investing in gold | how-to-invest-in-gold | 8 (hub live) |
 | Jewellery prices and value | how-jewellery-prices-are-calculated | 6 |
-| Karats and purity | gold-karats-explained | 7 + 7 karat price pages |
+| Karats and purity | gold-karats-explained | 7 + 7 karat price pages (hub at the next karat page: white gold, 585, 9K queued) |
 | Gold units and weights | gold-weight-units-around-the-world | 4 |
 | Zakat and Islamic rules | zakat-on-gold-explained | 2 |
-| Buying gold | how-to-buy-physical-gold | 22 (10 Dec) |
+| Buying gold | how-to-buy-physical-gold | 22 (hub live) |
 | Travelling with gold (split 10 Dec) | how-to-declare-gold-at-customs once live; until then dubai-gold-customs-allowance | 4 live + 4 planned (vat refund, declare, relocating, buying during travel) |
 
 ## Rules against cannibalisation (every writer and A20)
@@ -60,6 +60,8 @@ Defined in build/content_guides.py (TOPICS). A guide joins a cluster by its slug
 - A city page needs distinct local facts (markets by name, local units, local rules). Abu Dhabi and Sharjah pass (1,270+ words each, souks and VAT refund facts); no further UAE city pages unless they add facts of that kind.
 - Karat info pages (10k-gold-worth, 9k-gold-explained, what-is-585-gold, 21k-gold-explained) own the meaning and "is it real" queries; "<karat> gold price per gram" stays on /gold-price/<karat>/. Info pages link to the price page, never repeat its per gram table.
 - Small single-rate markets (Qatar) get one content page besides the currency page, not a city page and a buying guide.
+- A city page in a market that already has a live country buying guide (Nigeria, Saudi Arabia, Malaysia, Dubai) is written only with named local markets and sourced facts the buying guide and currency page lack; buying steps, VAT, karats, tests and scams stay on the buying guide (A31, 10 Dec).
+- A unit or coin page (baht weight, sovereign, Egyptian gold pound, tola bar) owns the weight, purity and conversion; a country buying guide gives it one line and a link.
 - Travelling with gold (split 10 Dec, A31): customs, declaring, allowance, bringing, airport, vat-refund and relocating slugs belong to this cluster, ahead of Buying and Storing. Each country allowance page owns "how much gold can I bring to <country>" and its figures; how-to-declare-gold-at-customs (pillar once live) owns "declare gold at airport" and carries only a one-row-per-country summary that links to them. dubai-gold-vat-refund owns the tourist refund; how-to-buy-gold-in-dubai owns buying in Dubai and links to both. No new "bringing gold to <country>" page without an official customs source for that country.
 - Where a rate is national (BAJUS in Bangladesh, the UAE daily rates, Saudi and Qatar), the currency page owns the national rate query and city pages link up to it.
 - Pages about a national rate body (BAJUS, FENEGOSIDA, IBJA) belong to "Gold prices by country and city" whatever other word the slug has; build/content_guides.py checks _FIRST before the cluster order.

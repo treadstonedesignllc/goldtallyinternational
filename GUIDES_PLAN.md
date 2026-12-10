@@ -26,6 +26,7 @@ Ordered by worldwide search demand, fit and winnability. Keyword map and owner p
 - [ ] how-to-declare-gold-at-customs | "declare gold at airport" | general process, where to find official rules | tools: Dubai vs Home
   Scope (A31 2026-12-09): the declaring process only (red and green channels, receipts, valuation, where each country publishes its rule) with a table linking to the bringing-gold-to pages and dubai-gold-customs-allowance. No allowance figures here; those pages own them.
   Priority and scope (A31 2026-12-10): pillar of the new "Travelling with gold" cluster; it replaces dubai-gold-customs-allowance as pillar the day it is published. Add an overview table with one row per country we cover (headline allowance in one short cell, date, link to the owner page: bringing-gold-to-india-from-abroad, -bangladesh, -pakistan, dubai-gold-customs-allowance). Detailed rules, FAQs and worked duty sums stay on those pages. Primary customs sources only.
+  US row (A31 2026-12-10, from A18 questions.md): add the United States to the overview table, sourced from cbp.gov only: returning residents list everything bought abroad on CBP Form 6059B; personal exemption $200, $800 or $1,600 depending on the countries visited; CBP advice "if in doubt, declare it". The CBP page was last modified in 2018, so open it and state only what its current text says, with the date opened. No separate US allowance page until demand shows; the row links to cbp.gov, not to an owner page.
 - [ ] is-gold-investment-halal | "is gold investment halal" | hand to hand rule for gold trades, instalment and online gold, ETFs and digital gold, what AAOIFI Shariah Standard 57 says, where scholars differ (confirm with a scholar) | tools: Zakat, Gold Savings Planner
   Added (A20 2026-12-09): the zakat and Islamic cluster has 2 pages; this intent has no page and peaks before Ramadan. No fatwa of our own: report the published standards.
 - [ ] how-to-pay-zakat-on-gold-business-stock | "zakat on jewellery shop stock" | trade goods rule, valuing stock, worked example (confirm with a scholar) | tools: Zakat
@@ -38,6 +39,7 @@ Ordered by worldwide search demand, fit and winnability. Keyword map and owner p
   Added (A20 2026-12-10): the US has no country selling page (UK, India, Dubai and Bangladesh do), and US sellers face state dealer rules (ID, hold periods) that how-to-sell-gold-safely does not cover. Mail-in buyers stay on how-to-sell-gold-by-mail, tax on how-to-pay-tax-on-selling-gold-in-the-us, IRS reporting on how-to-know-when-gold-dealers-report-to-the-irs: one line and a link each.
 - [ ] how-to-spot-fake-gold-coins | "fake gold coins" | weight and size specs from mints, ping and magnet limits, pro tests | tools: Unit Converter, Gold Value
 - [ ] how-to-buy-gold-in-egypt | "how to buy gold in Egypt" | 21K, workmanship fee (masna'eya), gold pound, stamps, receipts | tools: EGP page, Jewellery Price
+  Scope (A31 2026-12-10): the gold pound gets one line and a link to egyptian-gold-pound (CONTENT_PLAN.md); 21K per gram stays on /gold-price/egp/.
 - [ ] how-to-buy-gold-in-the-philippines | "how to buy gold in the Philippines" | jewellers, pawnshops, BSP rules, karats | tools: PHP page
 - [ ] how-to-buy-gold-in-vietnam | "how to buy gold in Vietnam" | SJC bars, chi and luong, State Bank rules, spread | tools: VND page, Unit Converter
 - [ ] how-to-buy-gold-in-hong-kong | "how to buy gold in Hong Kong" | tael bars, CGSE, no sales tax, jewellery marks | tools: HKD page, Unit Converter
@@ -50,6 +52,7 @@ Ordered by worldwide search demand, fit and winnability. Keyword map and owner p
 - [ ] how-to-buy-gold-in-indonesia | "how to buy gold in Indonesia" | Antam bars, Pegadaian, tax on purchase, certificates | tools: IDR page, Unit Converter
 - [ ] how-to-buy-gold-in-kuwait | "how to buy gold in Kuwait" | Mubarakiya, karats, hallmark control by the ministry, receipts | tools: KWD page
 - [ ] how-to-buy-gold-in-thailand | "how to buy gold in Thailand" | baht weight, 96.5% gold, Gold Traders Association price, shop buyback | tools: THB page, Unit Converter
+  Scope (A31 2026-12-10): baht weight conversions belong to thai-gold-baht-weight (CONTENT_PLAN.md); one line and a link here.
 - [ ] how-to-buy-gold-in-south-africa | "how to buy gold in South Africa" | Krugerrand, banks and dealers, VAT, exchange control pointers | tools: ZAR page
 - [ ] how-to-move-gold-when-relocating-abroad | "moving abroad with gold" | customs, shipping, insurance, records, local tax | tools: Dubai vs Home, My Gold Vault
   Cluster (A20 2026-12-10): "Travelling with gold"; link up to how-to-declare-gold-at-customs.
