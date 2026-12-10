@@ -1,0 +1,168 @@
+{
+ "id": "sample-09",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "slot_utc": "2026-12-12T12:00Z",
+ "music": "hype",
+ "title": "One ounce of gold can stretch 80 km",
+ "lesson": "Gold is the most stretchable and flattenable metal: one ounce can be drawn into an 80 km wire or hammered into a 9 square metre sheet thin enough for light to shine through, which is why astronaut visors carry a thin gold layer.",
+ "surprise": "A single gold coin can become a wire longer than two marathons, or a sheet that glows green when light shines through.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "vault",
+   "camera": "punch",
+   "title": "One ounce of gold can stretch 80 km.",
+   "highlight": [
+    "80",
+    "km."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "happy",
+     "pose": "cheer"
+    }
+   ],
+   "say": "I'm one ounce of gold. Stretch me into a wire, and I'd reach 80 kilometres!"
+  },
+  {
+   "type": "story",
+   "setting": "vault",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "confident",
+     "pose": "explain",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "Sounds impossible? Gold stretches like no other metal on Earth."
+  },
+  {
+   "type": "wire",
+   "title": "Pulled into a wire",
+   "km": 80,
+   "cue_start": "pull",
+   "cue_end": "80",
+   "flags": [
+    {
+     "km": 42,
+     "label": "1 marathon"
+    },
+    {
+     "km": 80,
+     "label": "almost 2!"
+    }
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "hold": 0.4,
+   "say": "Pull me through tiny holes, thinner and thinner, and the wire runs 80 kilometres. That's almost two marathons!"
+  },
+  {
+   "type": "hammer",
+   "title": "Hammered flat",
+   "m2": 9,
+   "hits": 6,
+   "cue_start": "bang",
+   "cue_end": "nine",
+   "room_cue": "carpet",
+   "room_label": "a small bedroom, 3 m x 3 m",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "hold": 0.4,
+   "say": "Or hammer me flat instead. Bang, bang, bang! I spread into a sheet of nine square metres. Enough to carpet a small bedroom!"
+  },
+  {
+   "type": "number",
+   "label": "Thinner than a human hair by",
+   "value": 700,
+   "suffix": "×",
+   "sub": "about 0.0001 mm thick",
+   "cue": "700",
+   "sub_after": true,
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "say": "And that sheet is about 700 times thinner than a human hair."
+  },
+  {
+   "type": "light",
+   "title": "Hold it up to the light",
+   "cue": "light",
+   "green_cue": "green",
+   "label": "Light shines through: green!",
+   "riser": true,
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "hold": 0.4,
+   "say": "Now the twist. Hold it up to the light, and the light shines straight through it. It glows green!"
+  },
+  {
+   "type": "story",
+   "setting": "space",
+   "prop": {
+    "type": "helmet",
+    "pos": "right"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "confident",
+     "pose": "point",
+     "emote": "idea"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "That's why astronaut visors have a thin layer of gold. It blocks the Sun's heat, and they can still see."
+  },
+  {
+   "type": "end",
+   "line": "One ounce of gold: 80 km of wire",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Gold is the most stretchable metal on Earth. One ounce can be drawn into a wire 80 km long, or hammered into a sheet of about 9 square metres, roughly 700 times thinner than a human hair. Light shines through gold leaf with a green glow, and astronaut visors use a thin gold layer to block the Sun's heat while letting visible light through.",
+ "hashtags": [
+  "#gold",
+  "#science",
+  "#didyouknow",
+  "#goldfacts",
+  "#space",
+  "#learnsomethingnew"
+ ],
+ "link": "https://www.goldtallyinternational.com/?utm_source=instagram&utm_medium=social&utm_campaign=tally-stretch",
+ "sources": [
+  "World Gold Council, Gold facts: one ounce can be stretched to 50 miles (80 km) of wire five microns wide, or hammered into a translucent sheet of 9 square metres",
+  "Gold leaf is about 0.1 micron (100 nm) thick, nearly 700 times thinner than a human hair (ARH Foundation; Wikipedia, Gold leaf)",
+  "Gold leaf held to the light transmits green light (Fourmilab 2021; 1885 note archived in PMC)",
+  "NASA: helmet visors carry a microscopic gold layer that reflects infrared while letting visible light through",
+  "Marathon distance 42.195 km"
+ ]
+}

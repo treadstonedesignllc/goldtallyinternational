@@ -262,6 +262,23 @@ def sfx_events(script, words):
             for n in s.get("nodes", []):
                 if n.get("cue"):
                     ev.append((st + _cue(s, words, n["cue"], 0.3), "impact" if n.get("state") == "no" else "pop"))
+        if t == "hammer":
+            a0 = _cue(s, words, s.get("cue_start"), 0.3)
+            b0 = max(a0 + 1, _cue(s, words, s.get("cue_end"), a0 + 2.4))
+            n = s.get("hits", 6)
+            for k in range(n):
+                ev.append((st + a0 + (b0 - a0) * k / (n - 1), "impact" if k == n - 1 else "coin"))
+            if s.get("room_cue"):
+                ev.append((st + _cue(s, words, s["room_cue"], 3), "pop"))
+        if t == "wire":
+            ev.append((st + _cue(s, words, s.get("cue_start"), 0.3), "riser"))
+            for f in s.get("flags", []):
+                a0 = _cue(s, words, s.get("cue_start"), 0.3); b0 = max(a0 + .8, _cue(s, words, s.get("cue_end"), a0 + 2.4))
+                # flags pop when the eased wire passes them; approximate with the eased inverse
+                frac = f["km"] / s["km"]; u = 1 - (1 - frac) ** (1 / 3)
+                ev.append((st + a0 + (b0 - a0) * u, "pop"))
+        if t == "light":
+            ev.append((st + _cue(s, words, s.get("green_cue"), 2), "ding"))
         if t == "end":
             ev.append((st + 0.3, "ding"))
         for e in s.get("sfx", []):
