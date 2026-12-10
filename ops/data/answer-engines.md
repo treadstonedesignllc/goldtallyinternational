@@ -27,7 +27,19 @@ Patterns seen:
 - Zakat answers draw on charities and fatwa sites; a page that names which bodies use 85 g and which use 87.48 g is rare.
 - Policybazaar UAE serves a Markdown copy of its article (.md URL) that the search index picked up.
 
+## Check, 2026-12-10 (second run)
+Domain status: `site:goldtallyinternational.com` still returns no pages from our domain (only unrelated bullion sites). Not indexed yet.
+
+| Question tested | Owner page | Sources ranking first | Our status | Opening |
+|---|---|---|---|---|
+| BAJUS gold price history per bhori | /guides/bajus-gold-price-history/ | The Financial Express (one article per change), UNB tag pages, Dhaka Tribune, Daily Star tag page | not indexed | High: no result offers a dated table or download; every result is a single change |
+| BAJUS gold price December 2026 | /gold-price/bdt/, BAJUS history | Bonik Barta, Al Amin Jewellers rate page, bajus.info and bajusgold.com (unofficial sites using the BAJUS name), tob.news, RTV | not indexed | Medium: unofficial "BAJUS" sites rank on the name; our page names its source per row |
+| is gold magnetic | none (magnet-test-for-gold in CONTENT_PLAN) | Illinois Physics Van Q&A, UMD, APMEX, SD Bullion, Bullion By Post, US Gold Bureau | no page | Medium: a university page is the primary source; dealers own the rest |
+
+Rate check: Al Amin Jewellers shows 22K Tk 209,427 per bhori on 10 December, the same as our latest row (5 December), so no newer BAJUS change was found.
+
 ## Changes made
+- 2026-12-10: build/llms.py: "Open data" section (BAJUS history page, JSON and CSV downloads, coverage, credit line) and a quick answer "What is the latest BAJUS gold price?", both generated from bajus-history.json at build time (task from A35).
 - 2026-12-09: build/llms.py: "Quick answers" section (10 questions, one self-contained answer each, linked to the owner page), daily market reports section, Bangla pages section, zakat fact corrected to 85 g and 87.48 g (matches A11's fix), primary sources listed for the key facts and a link to the facts page. llms.txt went from 15 unlisted indexable pages to hubs and utility pages only.
 
 ## Open asks

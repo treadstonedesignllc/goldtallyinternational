@@ -13,6 +13,12 @@
 - How is a gold jewellery price calculated? Total = (weight x gold rate for the karat) + making charge + stones and other charges + tax. Source page: https://www.goldtallyinternational.com/guides/how-jewellery-prices-are-calculated/
 - What is the nisab for zakat on gold? Two figures are widely used: 85 grams and 87.48 grams (7.5 tola) of pure gold. Zakat is 2.5% of the value of qualifying gold held for a lunar year. Confirm which applies with a scholar you trust. Source page: https://www.goldtallyinternational.com/guides/zakat-on-gold-explained/
 - Is gold cheaper in Dubai than in India? Often, but not because the gold is cheaper: gold trades at one international price, and Dubai usually adds less import duty, tax, dealer premium and making charge. Source page: https://www.goldtallyinternational.com/guides/is-gold-cheaper-in-dubai/
+- What is the latest BAJUS gold price? The Bangladesh Jewellers Association (BAJUS) set 22K gold at Tk 209,427 per bhori (11.664 g, VAT included), 21K at Tk 199,979, 18K at Tk 171,811 and traditional gold at Tk 140,026, effective 5 December 2026, as reported by The Business Standard. Source page: https://www.goldtallyinternational.com/guides/bajus-gold-price-history/
+
+## Open data
+- [BAJUS gold price history](https://www.goldtallyinternational.com/guides/bajus-gold-price-history/): every BAJUS gold price change since 31 October 2026 (26 changes, last checked 9 December 2026), with 22K, 21K, 18K and traditional gold in taka per bhori (11.664 g), VAT included, and a link to the news report each row was read from.
+- Downloads: [JSON](https://www.goldtallyinternational.com/data/bajus-history.json) and [CSV](https://www.goldtallyinternational.com/data/bajus-history.csv), one row per change, oldest first.
+- Suggested credit: Source: Gold Tally International, BAJUS gold price history, with a link to the page.
 
 ## Flagship tools and calculators
 - [My Gold Vault](https://www.goldtallyinternational.com/my-gold/): Add your gold in vori, tola or grams and see every piece and your total valued live.

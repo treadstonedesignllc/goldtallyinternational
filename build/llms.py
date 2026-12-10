@@ -47,6 +47,36 @@ QA = [
 ]
 
 
+BAJUS_PAGE = "/guides/bajus-gold-price-history/"
+
+
+def _bajus():
+    """Open data section and the latest BAJUS quick answer, read from bajus-history.json at build time so they never go stale."""
+    path = os.path.join(HERE, "..", "src", "static", "data", "bajus-history.json")
+    if not os.path.exists(path):
+        return [], ""
+    d = json.load(open(path, encoding="utf-8"))
+    rows = d.get("rows") or []
+    if not rows:
+        return [], ""
+    r = rows[-1]
+    from datetime import date
+    def day(s):
+        x = date.fromisoformat(s)
+        return f"{x.day} {x.strftime('%B %Y')}"
+    src = r["sources"][0] if r.get("sources") else None
+    qa = (f"- What is the latest BAJUS gold price? The Bangladesh Jewellers Association (BAJUS) set 22K gold at Tk {r['k22']:,} per bhori (11.664 g, VAT included), "
+          f"21K at Tk {r['k21']:,}, 18K at Tk {r['k18']:,} and traditional gold at Tk {r['trad']:,}, effective {day(r['effective'])}"
+          + (f", as reported by {src['publisher']}" if src else "") + f". Source page: {DOMAIN}{BAJUS_PAGE}")
+    sec = ("## Open data\n"
+           f"- [BAJUS gold price history]({DOMAIN}{BAJUS_PAGE}): every BAJUS gold price change since {day(d.get('coverage_from', rows[0]['effective']))} "
+           f"({len(rows)} changes, last checked {day(d.get('checked', r['effective']))}), with 22K, 21K, 18K and traditional gold in taka per bhori (11.664 g), VAT included, "
+           "and a link to the news report each row was read from.\n"
+           f"- Downloads: [JSON]({DOMAIN}/data/bajus-history.json) and [CSV]({DOMAIN}/data/bajus-history.csv), one row per change, oldest first.\n"
+           "- Suggested credit: Source: Gold Tally International, BAJUS gold price history, with a link to the page.\n\n")
+    return [qa], sec
+
+
 def _line(path, title, desc):
     return f"- [{title}]({DOMAIN}{path}): {desc}"
 
@@ -60,9 +90,12 @@ def build(out):
     reports = [_line(p["path"], p["title"], p["desc"]) for p in sorted(PAGES, key=lambda x: (x["path"] == "/gold-market-report/", x["path"]), reverse=True) if p["path"].startswith("/gold-market-report/") and not p.get("noindex")]
     langs = [_line(p["path"], p["title"], p["desc"]) + f" (language: {p['lang']})" for p in PAGES if p.get("lang", "en") != "en" and not p.get("noindex")]
     qa = [f"- {q} {a} Source page: {DOMAIN}{pth}" for q, a, pth in QA if pth in pages]
+    bq, open_data = _bajus() if BAJUS_PAGE in pages or any(x["slug"] == "bajus-gold-price-history" for x in newest()) else ([], "")
+    qa += bq
     trust = [_line(pth, pages[pth]["title"], pages[pth]["desc"]) for pth in ("/methodology/", "/editorial-policy/", "/about/", "/contact/", "/disclosures/") if pth in pages]
     head = f"# {BRAND}\n\n> {SUMMARY}\n\n"
     body = (("## Quick answers\n" + "\n".join(qa) + "\n\n" if qa else "") +
+            open_data +
             "## Flagship tools and calculators\n" + "\n".join(tools) + "\n\n"
             "## Live gold prices\n" + "\n".join(prices) + "\n\n"
             "## How-to guides\n" + "\n".join(howto) + "\n\n"
