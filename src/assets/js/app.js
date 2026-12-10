@@ -142,11 +142,11 @@
       }).join("");
     });
     $$("[data-markets]").forEach(function (m) {
-      var base = m.getAttribute("data-base") || "", suf = m.getAttribute("data-suffix") || "";
+      var base = m.getAttribute("data-base") || "", suf = m.getAttribute("data-suffix") || "", k2 = +m.getAttribute("data-k2") || 22;
       m.innerHTML = m.getAttribute("data-markets").split(",").map(function (code) {
-        var name = curName(code), g24 = GT.karatPerGram(SNAP, code, 24), g22 = GT.karatPerGram(SNAP, code, 22);
+        var name = curName(code), g24 = GT.karatPerGram(SNAP, code, 24), g22 = GT.karatPerGram(SNAP, code, k2);
         var country = (GT.currencies.filter(function (c) { return c[0] === code; })[0] || [])[2] || "";
-        return '<a class="mk" href="' + base + code.toLowerCase() + "/" + suf + '"><span class="mk-h"><b>' + code + "</b><small>" + esc(country) + '</small></span><span class="mk-v">' + money(g24, code, 2) + '<small>24K per gram</small></span><span class="mk-s">22K ' + money(g22, code, 2) + "</span></a>";
+        return '<a class="mk" href="' + base + code.toLowerCase() + "/" + suf + '"><span class="mk-h"><b>' + code + "</b><small>" + esc(country) + '</small></span><span class="mk-v">' + money(g24, code, 2) + '<small>24K per gram</small></span><span class="mk-s">' + k2 + "K " + money(g22, code, 2) + "</span></a>";
       }).join("");
     });
   }
