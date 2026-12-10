@@ -200,6 +200,11 @@ function setting(name) {
         [[60, 600], [300, 640], [210, 480]].map(([x, y]) => `<ellipse cx="${x}" cy="${y}" rx="110" ry="70" fill="#6E8C4A" opacity=".9"/>`).join("") +
         `<path d="M760 1080 L840 1000 L920 1080Z" fill="#9A6A3A"/><rect x="770" y="1080" width="140" height="70" fill="#8A5E34"/>`) +
       L("near", `<rect x="-40" y="1540" width="1160" height="420" fill="#8A5A34"/><path d="M-40 1544 Q540 1520 1120 1544" stroke="#6E8C3A" stroke-width="18" fill="none"/>` + Array.from({ length: 12 }, (_, i) => `<circle cx="${(i * 97) % 1080}" cy="${1600 + (i * 53) % 240}" r="${6 + i % 3 * 4}" fill="#6B4528"/>`).join(""));
+    case "desert": return L("far", `<defs><linearGradient id="dsk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1E2A5A"/><stop offset=".45" stop-color="#7A3E5A"/><stop offset=".8" stop-color="#E0784A"/><stop offset="1" stop-color="#F2A65A"/></linearGradient></defs><rect width="1080" height="1920" fill="url(#dsk)"/><circle cx="260" cy="980" r="130" fill="#FFD08A" opacity=".9"/>` +
+        `<path d="M-40 1120 L80 1120 L80 1060 L110 1040 L140 1060 L140 1120 L230 1120 L230 960 L240 940 L250 960 L250 1120 L330 1120 Q380 1030 430 1120 L560 1120 L560 1040 L610 1010 L660 1040 L660 1120 L760 1120 L760 930 L770 910 L780 930 L780 1120 L850 1120 Q900 1040 950 1120 L1120 1120 L1120 1240 L-40 1240Z" fill="#3A2238" opacity=".85"/>` +
+        `<path d="M-40 1220 Q260 1120 560 1210 Q820 1140 1120 1200 L1120 1400 L-40 1400Z" fill="#C9844A"/><path d="M-40 1320 Q300 1240 640 1310 Q880 1260 1120 1300 L1120 1500 L-40 1500Z" fill="#B0703C"/>` +
+        [[120, 1230], [940, 1210]].map(([x, y]) => `<path d="M${x} ${y} L${x} ${y - 200}" stroke="#5A3A20" stroke-width="14"/><path d="M${x} ${y - 200} q-70 10 -110 50 M${x} ${y - 200} q70 10 110 50 M${x} ${y - 200} q-40 -40 -90 -40 M${x} ${y - 200} q40 -40 90 -40" stroke="#4E7A3A" stroke-width="18" fill="none" stroke-linecap="round"/>`).join("")) +
+      L("near", `<rect x="-40" y="1540" width="1160" height="420" fill="#D89A5A"/><path d="M-40 1544 Q540 1500 1120 1544" stroke="#E8B070" stroke-width="18" fill="none"/>`);
     default: return "";
   }
 }

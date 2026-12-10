@@ -323,6 +323,21 @@ def sfx_events(script, words):
             h0 = _cue(s, words, s.get("hot_cue"), a0 + 1.2)
             ev.append((st + h0, "ding"))
             ev.append((st + _cue(s, words, s.get("x_cue"), h0 + 1), "impact"))
+        if t == "route":
+            a0 = _cue(s, words, s.get("cue"), .3)
+            ev.append((st + a0, "whoosh"))
+            b0 = max(a0 + 1.2, _cue(s, words, s.get("end_cue"), a0 + 2.8))
+            for fr in (.62, 1.0):
+                u = next((k / 200 for k in range(201) if (k / 200) ** 2 * (3 - 2 * k / 200) >= fr - .05), 1.0)
+                ev.append((st + a0 + (b0 - a0) * u, "pop"))
+        if t == "rain":
+            a0 = _cue(s, words, s.get("cue"), .3)
+            for k in range(5):
+                ev.append((st + a0 + k * .45, "coin"))
+        if t == "drop":
+            c1 = _cue(s, words, s.get("cue_from"), .4)
+            ev.append((st + c1, "pop"))
+            ev.append((st + _cue(s, words, s.get("cue_to"), c1 + 1.6), "impact"))
         if t == "light":
             ev.append((st + _cue(s, words, s.get("green_cue"), 2), "ding"))
         if t == "end":
