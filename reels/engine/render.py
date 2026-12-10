@@ -284,6 +284,17 @@ def sfx_events(script, words):
             ev.append((st + _cue(s, words, s.get("left_cue"), .5), "pop"))
             ev.append((max(0, st + _cue(s, words, s.get("right_cue"), 2) + .9 - 1.9), "riser"))
             ev.append((st + _cue(s, words, s.get("right_cue"), 2) + .9, "impact"))
+        if t == "ageing":
+            ev.append((st + _cue(s, words, s.get("iron_cue"), 1), "pop"))
+            ev.append((st + _cue(s, words, s.get("silver_cue"), 2), "pop"))
+            ev.append((st + _cue(s, words, s.get("gold_cue"), 3), "ding"))
+        if t == "shield":
+            ev.append((st + _cue(s, words, s.get("label_cue"), 2), "pop"))
+        if t == "flask":
+            m0 = _cue(s, words, s.get("cue"), .4)
+            ev.append((st + m0, "whoosh2"))
+            ev.append((st + _cue(s, words, s.get("color_cue"), m0 + 1.5), "pop"))
+            ev.append((st + _cue(s, words, s.get("dissolve_cue"), m0 + 2.5), "impact"))
         if t == "light":
             ev.append((st + _cue(s, words, s.get("green_cue"), 2), "ding"))
         if t == "end":

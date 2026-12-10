@@ -265,7 +265,7 @@ const S = R.scenes.map((sc, i) => {
     case "gauge": el = $('<div class="sc"><div class="kicker">' + esc(sc.label || "Gold Market Signal") + '</div><div class="gwrap"><svg viewBox="0 0 860 520"><defs><linearGradient id="ga" x1="0" x2="1"><stop offset="0" stop-color="#E0705F"/><stop offset=".5" stop-color="#C9A24B"/><stop offset="1" stop-color="#4FBF8B"/></linearGradient></defs><path d="M70 430 A360 360 0 0 1 790 430" fill="none" stroke="rgba(247,241,227,.10)" stroke-width="56" stroke-linecap="round"/><path class="garc" d="M70 430 A360 360 0 0 1 790 430" fill="none" stroke="url(#ga)" stroke-width="56" stroke-linecap="round" stroke-dasharray="1131" stroke-dashoffset="1131"/><g class="needle" style="transform-origin:430px 430px"><path d="M422 430 L430 120 L438 430 Z" fill="#F7F1E3"/><circle cx="430" cy="430" r="30" fill="#F0D48A"/></g><text x="70" y="512" fill="#B7AD98" font-size="28" font-family="Inter" text-anchor="middle">Bearish</text><text x="790" y="512" fill="#B7AD98" font-size="28" font-family="Inter" text-anchor="middle">Bullish</text></svg></div><div class="greading">' + esc(sc.reading) + '</div>' + (sc.score_text ? '<div class="gscore">' + esc(sc.score_text) + '</div>' : '') + '</div>'); break;
     case "breakdown": el = $('<div class="sc"><div class="title">' + esc(sc.title) + '</div>' + (sc.total ? '<div class="bdtotal">' + esc(sc.total) + '</div>' : '') + '<div class="bdbar">' + sc.parts.map(p => '<i class="bdseg" style="background:' + (p.color || "#C9A24B") + '"></i>').join("") + '</div>' + sc.parts.map(p => '<div class="bdrow"><i class="bdsw" style="background:' + (p.color || "#C9A24B") + '"></i><div><b>' + esc(p.label) + '</b>' + (p.note ? '<em>' + esc(p.note) + '</em>' : '') + '</div><span>0</span></div>').join("") + '</div>'); break;
     case "chain": el = $(chainHtml(sc)); break;
-    case "collide": case "earth": case "cube": case "wire": case "hammer": case "light": case "xray": case "versus": el = $('<div class="sc"><div class="title">' + esc(sc.title) + '</div><div class="vis"></div></div>'); break;
+    case "collide": case "earth": case "cube": case "wire": case "hammer": case "light": case "xray": case "versus": case "ageing": case "shield": case "flask": el = $('<div class="sc"><div class="title">' + esc(sc.title) + '</div><div class="vis"></div></div>'); break;
     case "end": el = $('<div class="sc end"><img src="' + LOGO + '" alt=""><div class="line">' + esc(sc.line) + '</div><div class="url">' + esc(sc.url || "goldtallyinternational.com") + '</div><div class="cta">' + esc(sc.cta || "Follow for a new gold fact every day") + '</div></div>'); break;
     default: el = $('<div class="sc"><div class="statement">' + esc(sc.text || "") + '</div></div>');
   }
@@ -275,7 +275,7 @@ const S = R.scenes.map((sc, i) => {
   if (sc.with) { buddy = $('<div class="buddy"></div>'); stage.appendChild(buddy); }
   if (sc.type === "number") { const L = (String(sc.prefix || "") + String(Math.round(sc.value)) + String(sc.suffix || "")).length; if (L > 6) el.querySelector(".num").style.fontSize = Math.max(110, Math.round(196 * 6.5 / L)) + "px"; }
   const arts = [...el.querySelectorAll(".sart .m")];
-  const vis = ({ collide: () => buildCollide(el), earth: () => buildEarth(el, sc), cube: () => buildCube(el, sc), wire: () => buildWire(el, sc), hammer: () => buildHammer(el, sc), light: () => buildLight(el, sc), xray: () => buildXray(el, sc), versus: () => buildVersus(el, sc) })[sc.type]?.() || null;
+  const vis = ({ collide: () => buildCollide(el), earth: () => buildEarth(el, sc), cube: () => buildCube(el, sc), wire: () => buildWire(el, sc), hammer: () => buildHammer(el, sc), light: () => buildLight(el, sc), xray: () => buildXray(el, sc), versus: () => buildVersus(el, sc), ageing: () => buildAgeing(el, sc), shield: () => buildShield(el, sc), flask: () => buildFlask(el, sc) })[sc.type]?.() || null;
   const nodes = [...el.querySelectorAll(".node")], links = [...el.querySelectorAll(".link i")], cnote = el.querySelector(".chainnote");
   const segs = [...el.querySelectorAll(".bdseg")], bdrows = [...el.querySelectorAll(".bdrow")];
   if (sc.type === "breakdown") { const tot = sc.parts.reduce((n, p) => n + p.grams, 0), full = 936; let w = sc.parts.map(p => Math.max(22, p.grams / tot * full)); const over = w.reduce((a, b) => a + b, 0) - full; const big = w.indexOf(Math.max(...w)); w[big] -= over; sc._w = w; }
@@ -572,6 +572,95 @@ function drawVersus(o, sc, lt) {
   o.spark.forEach((p, k) => { const q = prog(lt, st + (k % 5) * .05, .7), a = k * 2.4, r = 40 + 180 * eo(q); p.setAttribute("transform", "translate(" + (716 + Math.cos(a) * r) + " " + (G - 150 - 400 + Math.sin(a) * r) + ") scale(" + (1 - q) + ")"); p.style.opacity = q > 0 && q < 1 ? 1 - q : 0; });
 }
 
+function buildAgeing(el, sc) {
+  const s = svgEl("svg", { viewBox: "60 20 816 660" }, el.querySelector(".vis"));
+  s.innerHTML = '<defs><radialGradient id="agc" cx=".36" cy=".3" r=".8"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".55" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></radialGradient><linearGradient id="ags" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E8EBF0"/><stop offset=".5" stop-color="#C4CAD3"/><stop offset="1" stop-color="#9AA2AE"/></linearGradient></defs>' +
+    '<path d="M60 520 L876 520" stroke="rgba(247,241,227,.25)" stroke-width="4"/>';
+  const o = { s };
+  // iron nail
+  o.iron = svgEl("g", {}, s);
+  o.iron.innerHTML = '<rect x="150" y="190" width="40" height="300" rx="6" fill="#7D848E"/><rect x="120" y="170" width="100" height="30" rx="8" fill="#8F969F"/><path d="M150 490 L170 520 L190 490Z" fill="#7D848E"/>';
+  o.rust = Array.from({ length: 14 }, (_, k) => svgEl("circle", { cx: 152 + (k * 17) % 38, cy: 200 + (k * 61) % 290, r: 0, fill: k % 2 ? "#A2471C" : "#C2662A" }, s));
+  o.flakes = Array.from({ length: 8 }, (_, k) => svgEl("rect", { width: 14, height: 10, rx: 3, fill: "#A2471C", opacity: 0 }, s));
+  // silver spoon
+  o.spoon = svgEl("g", {}, s);
+  o.spoonFill = '<ellipse cx="468" cy="250" rx="62" ry="86" fill="url(#ags)"/><rect x="456" y="320" width="24" height="190" rx="12" fill="url(#ags)"/>';
+  o.spoon.innerHTML = o.spoonFill;
+  o.tarnish = svgEl("g", { opacity: 0 }, s);
+  o.tarnish.innerHTML = '<ellipse cx="468" cy="250" rx="62" ry="86" fill="#2A2A30"/><rect x="456" y="320" width="24" height="190" rx="12" fill="#2A2A30"/>';
+  // gold coin
+  o.coin = svgEl("g", {}, s);
+  o.coin.innerHTML = '<circle cx="766" cy="350" r="112" fill="#8A5E12"/><circle cx="758" cy="342" r="110" fill="url(#agc)"/><circle cx="758" cy="342" r="86" fill="none" stroke="#C99A3A" stroke-width="5"/>';
+  o.shine = svgEl("path", { d: "M700 290 Q730 250 780 248", stroke: "#FFF7D6", "stroke-width": 14, fill: "none", "stroke-linecap": "round" }, s);
+  o.spark = Array.from({ length: 6 }, (_, k) => svgEl("path", { d: "M0 -18 L4 -4 L18 0 L4 4 L0 18 L-4 4 L-18 0 L-4 -4Z", fill: "#FFF2C4", opacity: 0 }, s));
+  [["Iron", 170], ["Silver", 468], ["Gold", 766]].forEach(([t, x]) => { const tx = svgEl("text", { x, y: 580, "text-anchor": "middle", "font-family": "Inter", "font-weight": 800, "font-size": 40, fill: "#F7F1E3" }, s); tx.textContent = t; });
+  o.lbl = [170, 468, 766].map(x => { const t = svgEl("text", { x, y: 630, "text-anchor": "middle", "font-family": "Inter", "font-weight": 800, "font-size": 30, opacity: 0 }, s); return t; });
+  o.lbl[0].textContent = "rusted away"; o.lbl[0].setAttribute("fill", "#E08A55");
+  o.lbl[1].textContent = "turned black"; o.lbl[1].setAttribute("fill", "#B8BCC4");
+  o.lbl[2].textContent = "still shining!"; o.lbl[2].setAttribute("fill", "#FFE7A0");
+  o.years = svgEl("text", { x: 468, y: 90, "text-anchor": "middle", "font-family": "Inter", "font-weight": 900, "font-size": 80, fill: "#FFE7A0" }, s);
+  return o;
+}
+function drawAgeing(o, sc, lt) {
+  const a = cueT(sc, sc.cue_start, .3), b = Math.max(a + 1.5, cueT(sc, sc.cue_end, a + 3.5)), x = prog(lt, a, b - a), p = x * x * (3 - 2 * x);
+  o.years.textContent = Math.round((sc.years || 3300) * p).toLocaleString("en-US") + " years";
+  const ir = clamp(prog(lt, cueT(sc, sc.iron_cue, a + .5), 1.2), 0, 1);
+  o.rust.forEach((c, k) => c.setAttribute("r", (6 + (k % 4) * 5) * ir));
+  o.iron.style.opacity = 1 - .55 * clamp((ir - .6) / .4, 0, 1);
+  o.flakes.forEach((f, k) => { const q = clamp((ir - .5) * 2, 0, 1), fall = q * (60 + k * 22); f.setAttribute("x", 140 + (k * 13) % 60); f.setAttribute("y", 300 + (k * 37) % 180 + fall); f.style.opacity = q > 0 ? clamp(1 - (fall - 120) / 120, 0, 1) : 0; });
+  const sv = clamp(prog(lt, cueT(sc, sc.silver_cue, a + 1.2), 1), 0, 1); o.tarnish.style.opacity = sv * .92;
+  const gq = prog(lt, cueT(sc, sc.gold_cue, b), .6);
+  o.shine.style.opacity = .5 + .4 * Math.sin(lt * 4);
+  o.spark.forEach((sp, k) => { const ang = k * 1.05, r = 130 + 40 * eo(gq); sp.setAttribute("transform", "translate(" + (758 + Math.cos(ang) * r) + " " + (342 + Math.sin(ang) * r) + ") scale(" + (gq > 0 ? .6 + .4 * Math.sin(lt * 8 + k) : 0) + ")"); sp.style.opacity = gq > 0 ? 1 : 0; });
+  o.lbl[0].style.opacity = clamp((ir - .7) / .3, 0, 1); o.lbl[1].style.opacity = clamp((sv - .7) / .3, 0, 1); o.lbl[2].style.opacity = eo(gq);
+}
+function buildShield(el, sc) {
+  const s = svgEl("svg", { viewBox: "0 0 936 760" }, el.querySelector(".vis"));
+  s.innerHTML = '<defs><radialGradient id="shc" cx=".36" cy=".3" r=".8"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".55" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></radialGradient></defs><circle cx="468" cy="340" r="132" fill="#8A5E12"/><circle cx="460" cy="332" r="130" fill="url(#shc)"/><circle cx="460" cy="332" r="102" fill="none" stroke="#C99A3A" stroke-width="5"/><text x="460" y="362" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="800" font-size="96" fill="#5A3F0E">Au</text>';
+  const o = { s };
+  o.ring = svgEl("circle", { cx: 464, cy: 336, r: 196, fill: "none", stroke: "#FFE7A0", "stroke-width": 6, opacity: 0 }, s);
+  const kinds = [["O₂", "#E5533B"], ["H₂O", "#3E8FE0"], ["Salt", "#E8E8E8"], ["O₂", "#E5533B"], ["H₂O", "#3E8FE0"], ["Acid", "#3FBF7F"]];
+  o.mol = Array.from({ length: 12 }, (_, k) => { const g = svgEl("g", { opacity: 0 }, s); const [t, c] = kinds[k % 6]; svgEl("circle", { r: 38, fill: c, opacity: .9 }, g); const tx = svgEl("text", { y: 12, "text-anchor": "middle", "font-family": "Inter", "font-weight": 900, "font-size": 28, fill: c === "#E8E8E8" ? "#1B120C" : "#FFFFFF" }, g); tx.textContent = t; return { g, a: k * .5236 + .2, ph: (k * .37) % 1 }; });
+  o.label = svgEl("text", { x: 468, y: 700, "text-anchor": "middle", "font-family": "Inter", "font-weight": 900, "font-size": 50, fill: "#FFE7A0", opacity: 0 }, s); o.label.textContent = sc.label || "Nothing sticks!";
+  return o;
+}
+function drawShield(o, sc, lt) {
+  const a = cueT(sc, sc.cue, .3), on = lt >= a;
+  let hit = 0;
+  o.mol.forEach(m => { const u = ((lt - a) * .8 + m.ph) % 1, tri = u < .5 ? u * 2 : 2 - u * 2, r = 470 - 236 * eo(tri); const x = 464 + Math.cos(m.a) * r, y = 336 + Math.sin(m.a) * r * .85; m.g.setAttribute("transform", "translate(" + x.toFixed(1) + " " + y.toFixed(1) + ")"); m.g.style.opacity = on ? clamp((lt - a) * 3, 0, 1) : 0; if (on && Math.abs(u - .5) < .05) hit = 1; });
+  o.ring.style.opacity = on ? .25 + .55 * hit : 0;
+  o.label.style.opacity = eo(prog(lt, cueT(sc, sc.label_cue, a + 1.5), .5));
+}
+function buildFlask(el, sc) {
+  const s = svgEl("svg", { viewBox: "0 0 936 760" }, el.querySelector(".vis"));
+  s.innerHTML = '<defs><clipPath id="bk"><path d="M338 300 L338 560 Q338 610 388 610 L548 610 Q598 610 598 560 L598 300Z"/></clipPath><radialGradient id="flc" cx=".36" cy=".3" r=".8"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".55" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></radialGradient></defs>';
+  const o = { s };
+  const flask = (x, lab, col) => { const g = svgEl("g", {}, s); g.innerHTML = '<path d="M-26 -150 L-26 -70 L-80 30 Q-90 60 -60 60 L60 60 Q90 60 80 30 L26 -70 L26 -150Z" fill="rgba(200,230,255,.12)" stroke="#CFE6FF" stroke-width="5"/><path d="M-60 0 L60 0 L80 30 Q90 60 60 60 L-60 60 Q-90 60 -80 30Z" fill="' + col + '" opacity=".75"/><text y="110" text-anchor="middle" font-family="Inter" font-weight="900" font-size="34" fill="#F7F1E3">' + lab + '</text>'; return g; };
+  o.f1 = flask(150, esc(sc.left || "Nitric acid"), "#BFE3FF"); o.f2 = flask(786, esc(sc.right || "Hydrochloric acid"), "#D8F5C4");
+  o.s1 = svgEl("path", { stroke: "#BFE3FF", "stroke-width": 10, fill: "none", "stroke-linecap": "round", opacity: 0 }, s);
+  o.s2 = svgEl("path", { stroke: "#D8F5C4", "stroke-width": 10, fill: "none", "stroke-linecap": "round", opacity: 0 }, s);
+  o.liq = svgEl("rect", { x: 330, width: 280, "clip-path": "url(#bk)" }, s);
+  o.coin = svgEl("circle", { cx: 468, cy: 570, fill: "url(#flc)" }, s);
+  o.bub = Array.from({ length: 12 }, (_, k) => svgEl("circle", { r: 5 + k % 3 * 3, fill: "#FFE7A0", opacity: 0 }, s));
+  svgEl("path", { d: "M330 290 L338 300 L338 560 Q338 610 388 610 L548 610 Q598 610 598 560 L598 300 L606 290", fill: "none", stroke: "#CFE6FF", "stroke-width": 7 }, s);
+  o.tag = svgEl("g", { opacity: 0 }, s);
+  o.tag.innerHTML = '<rect x="188" y="650" width="560" height="80" rx="40" fill="#E8862E"/><text x="468" y="702" text-anchor="middle" font-family="Inter" font-weight="900" font-size="36" fill="#1B120C">' + esc(sc.tag || "Aqua regia: royal water") + '</text>';
+  return o;
+}
+function drawFlask(o, sc, lt) {
+  const m = cueT(sc, sc.cue, .4), pq = eo(prog(lt, m, .5)), fill = eo(prog(lt, m + .3, 1.4)), ac = eo(prog(lt, cueT(sc, sc.color_cue, m + 1.5), .6)), dq = prog(lt, cueT(sc, sc.dissolve_cue, m + 2.5), 1.4);
+  o.f1.setAttribute("transform", "translate(" + (150 + 90 * pq) + " " + (330 - 60 * pq) + ") rotate(" + (70 * pq) + ")");
+  o.f2.setAttribute("transform", "translate(" + (786 - 90 * pq) + " " + (330 - 60 * pq) + ") rotate(" + (-70 * pq) + ")");
+  const pouring = lt > m + .3 && fill < 1;
+  o.s1.setAttribute("d", "M381 219 Q 410 250 420 " + (600 - 260 * fill)); o.s2.setAttribute("d", "M555 219 Q 526 250 516 " + (600 - 260 * fill));
+  o.s1.style.opacity = o.s2.style.opacity = pouring ? .9 : 0;
+  const top = 610 - 270 * fill; o.liq.setAttribute("y", top); o.liq.setAttribute("height", 610 - top);
+  const r = Math.round(200 + 32 * ac), g = Math.round(225 - 95 * ac), b = Math.round(235 - 200 * ac); o.liq.setAttribute("fill", "rgb(" + r + "," + g + "," + b + ")"); o.liq.setAttribute("opacity", .55 + .3 * ac);
+  o.coin.setAttribute("r", Math.max(0, 46 * (1 - eo(dq)))); o.coin.style.opacity = dq < 1 ? 1 : 0;
+  o.bub.forEach((bb, k) => { const u = ((lt * 1.3 + k * .19) % 1); bb.setAttribute("cx", 440 + (k * 23) % 60); bb.setAttribute("cy", 560 - u * 200); bb.style.opacity = dq > 0 && dq < 1.2 ? (1 - u) * .9 : 0; });
+  o.tag.style.opacity = ac; o.tag.setAttribute("transform", "translate(0 " + ((1 - ac) * 30) + ")");
+}
+
 function render(t) {
   const T = R.duration;
   document.querySelector("#bar i").style.width = (clamp(t / T, 0, 1) * 100) + "%";
@@ -644,7 +733,7 @@ function render(t) {
       else { s.num.parentNode.style.opacity = s.sc.sub_after ? 1 : clamp(wq * 1.5, 0, 1); s.num.parentNode.style.transform = "scale(" + (s.sc.sub_after ? (1 + .1 * (1 - eo(prog(lt, nc - .12, .35)))) : (.6 + .4 * wq)) + ")"; s.num.textContent = fmt(s.sc.value * q, s.sc.decimals || 0, s.sc.prefix, s.sc.suffix); } if (s.sc.sub_after) { const sb = s.el.querySelector(".num-sub"); if (sb) { const sq = eo(prog(lt, nc + .9, .45)); sb.style.opacity = sq; sb.style.transform = "translateY(" + ((1 - sq) * 30) + "px)"; } } const bq = clamp((lt - nc - 1.3) / .3, 0, 1); s.num.style.transform = "scale(" + (1 + .12 * Math.sin(Math.PI * bq)) + ")"; s.num.style.transformOrigin = "0 60%"; }
     if (s.delta) { const q = eb(prog(lt, 1.4, .5)); s.delta.style.opacity = clamp(q, 0, 1); s.delta.style.transform = "scale(" + (.6 + .4 * q) + ")"; }
     if (s.arc) { const f = (clamp(s.sc.score, -2, 2) + 2) / 4; const q = eo(prog(lt, .2, 1.4)); s.arc.style.strokeDashoffset = 1131 * (1 - f * q); const ang = -90 + 180 * f; const nq = eb(prog(lt, .2, 1.6)); s.needle.style.transform = "rotate(" + (-90 + (ang + 90) * nq) + "deg)"; }
-    if (s.vis) ({ collide: drawCollide, earth: drawEarth, cube: drawCube, wire: drawWire, hammer: drawHammer, light: drawLight, xray: drawXray, versus: drawVersus })[s.sc.type](s.vis, s.sc, lt);
+    if (s.vis) ({ collide: drawCollide, earth: drawEarth, cube: drawCube, wire: drawWire, hammer: drawHammer, light: drawLight, xray: drawXray, versus: drawVersus, ageing: drawAgeing, shield: drawShield, flask: drawFlask })[s.sc.type](s.vis, s.sc, lt);
     if (s.nodes && s.nodes.length) {
       const N = s.sc.nodes, times = N.map(n => n.cue ? cueT(s.sc, n.cue, null) : null);
       const first = times[0] != null ? times[0] : .3; let last = first; times.forEach(x => { if (x != null) last = Math.max(last, x); });
