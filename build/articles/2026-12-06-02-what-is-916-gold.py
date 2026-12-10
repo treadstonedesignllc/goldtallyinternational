@@ -1,9 +1,11 @@
+_m916 = "".join(f'<a class="mk" href="{{CURBASE}}{_c.lower()}/{{CURSUFFIX}}"><span class="mk-h"><b>{_c}</b><small>{_n}</small></span><span class="mk-v">…<small>24K per gram</small></span><span class="mk-s">22K …</span></a>' for _c, _n in (("INR", "India"), ("AED", "United Arab Emirates"), ("MYR", "Malaysia"), ("SGD", "Singapore")))
+_m916 = f'<div class="markets" data-markets="INR,AED,MYR,SGD" data-base="{{CURBASE}}" data-suffix="{{CURSUFFIX}}" style="margin:18px 0">{_m916}</div>'
 _r916 = [[f"{_w} g", f"{_w * 0.9167:.3f} g", money(melt(_w, 22)), money(melt(_w, 22, "INR"), "INR", 0), money(melt(_w, 22, "AED"), "AED")] for _w in (1, 5, 10, 20, 50)]
 
-guide("what-is-916-gold", "What is 916 gold? The 22K hallmark explained", "916 gold",
-      "916 gold is 22 karat gold, 91.6% pure. See where the number comes from, how it is stamped in India and the Gulf, and what 916 gold is worth per gram.",
+guide("what-is-916-gold", "916 Gold Meaning: 22K Purity, Hallmark and Price Today", "916 gold",
+      "916 gold is 22 karat gold, 91.6% pure. See how 916 is stamped in India, the Gulf, the UK and Malaysia, and the value of 916 gold per gram today.",
       "karat", 7, EX + f'''
-<p><strong>916 gold is 22 karat gold.</strong> The number means 916 parts of pure gold in every 1,000, or 91.6%. The remaining 8.4% is other metals, usually copper and silver, which make the gold harder and adjust its colour. If a ring, chain or bangle is stamped 916, it is being sold as 22K.</p>
+<p><strong>916 gold is 22 karat gold.</strong> The number means 916 parts of pure gold in every 1,000, or 91.6%. The remaining 8.4% is other metals, usually copper and silver, which make the gold harder and adjust its colour. If a ring, chain or bangle is stamped 916, it is being sold as 22K, and its gold is worth 91.67% of the price of pure gold, gram for gram.</p>
 
 <h2>Where the number 916 comes from</h2>
 <p>Karats measure gold in parts of 24. 22 karat means 22 parts gold out of 24, and 22 divided by 24 is 0.9167. Hallmarks express purity in parts per thousand, so 0.9167 becomes 916 (some markets round it to 917). Both describe the same alloy. <a href="/guides/gold-karats-explained/">Gold karats explained</a> sets out the same sum for every karat from 24K to 9K.</p>
@@ -20,7 +22,9 @@ guide("what-is-916-gold", "What is 916 gold? The 22K hallmark explained", "916 g
 <li><strong>Elsewhere:</strong> many jewellers stamp 916 or 22K without an independent assay. A stamp on its own is the maker's claim, so buy from sellers who give a written invoice stating the karat. <a href="/guides/how-to-buy-gold-in-nigeria/">How to buy gold in Nigeria</a> shows these checks in a market where the stamp is often the only mark.</li>
 </ul>
 
-<h2>What 916 gold is worth</h2>
+<h2>916 gold price per gram today</h2>
+<p>The 22K line on each card below is the live value of one gram of 916 gold, worked out from the world spot price and today's exchange rate. Shops quote their own 22K rate, which adds making charges and tax when you buy and deducts a margin when you sell. For the local trade rates see <a href="/gold-price/inr/">the gold rate in India</a>, <a href="/gold-price/myr/">the gold price in Malaysia</a> and <a href="/gold-price/sgd/">the gold price in Singapore</a>.</p>
+{_m916}
 <p>The value of 916 gold is its weight multiplied by 0.9167 and by the price of pure gold. The table uses the example price to show the method in three currencies.</p>
 {tbl(["Weight", "Pure gold inside", "Value in USD", "Value in INR", "Value in AED"], _r916, "Example values of 916 gold")}
 <p>For today's figure, use the <a href="/tools/gold-value-calculator/">gold value calculator</a> or the <a href="/gold-price/22k/">22K gold price</a> page, which shows the live price per gram, per 10 grams and per tola in 36 currencies.</p>
@@ -39,6 +43,7 @@ guide("what-is-916-gold", "What is 916 gold? The 22K hallmark explained", "916 g
 <li>Exchanging 916 jewellery for new pieces at the same shop usually gets a better rate than a cash sale, but ask for both figures in writing.</li>
 </ul>''',
       faqs=[("Is 916 gold real gold?", "Yes. 916 gold is 22 karat gold, containing 91.6% pure gold. The rest is other metals that make it harder."),
+            ("What is the price of 916 gold per gram today?", "One gram of 916 gold is worth 0.9167 times the price of one gram of pure gold. The cards on this page show that 22K value live in Indian rupees, UAE dirhams, Malaysian ringgit and Singapore dollars. Jewellers add making charges and tax to it when they sell."),
             ("Is 916 the same as 22K?", "Yes. 916 is the hallmark for 22 karat gold. 22 divided by 24 is 0.9167, written as 916 or sometimes 917."),
             ("Is 916 gold better than 24K?", "Not better or worse, but different. 24K is purer and softer and is mostly used for bars and coins. 916 is harder and is the standard for traditional jewellery."),
             ("What does 22K916 mean on Indian jewellery?", "It is the BIS purity grade for 22 karat gold. It appears with the BIS logo and a six digit HUID code on hallmarked jewellery sold in India.")],
@@ -46,4 +51,4 @@ guide("what-is-916-gold", "What is 916 gold? The 22K hallmark explained", "916 g
       keyfigs=[("916 gold", "22 karat"), ("Pure gold", "91.67%"), ("Other metals", "8.33%")],
       sources=[("UK Hallmarking Act 1973, Schedule 2: standards of fineness (916 for 22 carat)", "https://www.legislation.gov.uk/ukpga/1973/43/schedules"),
                ("Bureau of Indian Standards: hallmarking FAQ (IS 1417 grade 22K916, HUID)", "https://www.bis.gov.in/hallmarking-overview/hallmarking-faqs/hallmarking-faq")],
-      date="2026-12-06")
+      date="2026-12-06", updated="2026-12-10")
