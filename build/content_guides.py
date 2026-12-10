@@ -575,6 +575,8 @@ TOPICS = [
      ["what-moves-the-gold-price", "gold-spot-price-explained"], r"spot-price|lbma|fed|interest|inflation|central-bank|history|moves|drivers|differ-by-country|track|alert|price-chart"),
     ("prices", "Gold prices by country and city", "How gold is priced where you live, with local units, taxes and the bodies that publish rates.",
      ["/gold-price/"], r"gold-rate-in|gold-price-in|price-explained|priced-in|cheaper-in"),
+    ("travel", "Travelling with gold", "Customs allowances, declaring gold at the airport, tourist VAT refunds and moving abroad with gold.",
+     ["how-to-declare-gold-at-customs", "dubai-gold-customs-allowance"], r"customs|declare|declaring|travel|travelling|allowance|bringing|airport|vat-refund|relocating"),
     ("testing", "Hallmarks, testing and fakes", "How to read hallmarks and assay cards, test purity and avoid fake gold and scams.",
      ["how-to-tell-if-gold-is-real", "gold-hallmarks-explained"], r"hallmarks?|huid|real|fake|assay|tests?|xrf|magnet|marks|stamp|scams|purity"),
     ("selling", "Selling, exchanging and gold loans", "What buyers deduct, how to compare offers and how exchange and gold loans work.",
@@ -590,7 +592,7 @@ TOPICS = [
     ("units", "Gold units and weights", "Tola, vori, troy ounce, tael, baht, mithqal and grams, with exact conversions.",
      ["gold-weight-units-around-the-world", "tola-to-grams"], r"tola|vori|bhori|ounce|grams?|mithqal|masha|ratti|pennyweight|baht|tael|sovereign|pawn|units|facts|weighing"),
     ("buying", "Buying gold", "Where and how to buy bars, coins and jewellery, premiums, invoices, customs and VAT.",
-     ["how-to-buy-physical-gold"], r"buy|buying|premium|bars?|coins?|mint|customs|declare|travel|vat|allowance|bringing|gift|gold-pound"),
+     ["how-to-buy-physical-gold"], r"buy|buying|premium|bars?|coins?|mint|vat|gift|gold-pound"),
 ]
 _OTHER = ("other", "More gold guides", "Other guides from our editorial team.", [], r"$^")
 
@@ -655,6 +657,8 @@ HUBS = {
                "Every guide on how the gold price is set: spot price, LBMA and COMEX benchmarks, interest rates, the dollar and the events that move gold."),
     "prices": ("gold-prices-by-country", "Gold prices by country", "Gold rate guides by country and city",
                "Local gold rate guides for cities and countries: who sets the rate, local units such as tola and vori, taxes, markets by name and dated rate records."),
+    "travel": ("travelling-with-gold", "Travelling with gold", "Travelling with gold: all guides",
+               "Every guide on travelling with gold: customs allowances by country, declaring gold at the airport, tourist VAT refunds and moving abroad with your gold."),
     "testing": ("hallmarks-and-testing", "Hallmarks and testing", "Hallmarks, gold testing and fakes: all guides",
                 "Every guide on hallmarks and testing gold: reading stamps and assay cards, home and shop tests, XRF, plated marks and common gold scams."),
     "selling": ("selling-gold", "Selling gold", "Selling gold, exchange and gold loans: all guides",
@@ -730,7 +734,8 @@ def _hub_pages():
         items = _cluster_items(t[0])
         pl = pillar_of(t)
         rest = sorted((x for x in items if not pl or pl[0] != f'/guides/{x["slug"]}/'), key=lambda x: (x["date"], x["seq"]), reverse=True)
-        local = [x for x in rest if _re_t.search(r"(?:^|-)in-", x["slug"])]
+        # "in-<place>" marks a local guide; "in-instalments" and "in-an-ira" are not places (A31, 2026-12-10).
+        local = [x for x in rest if _re_t.search(r"(?:^|-)in-(?!instalments|an?-)", x["slug"])]
         general = [x for x in rest if x not in local]
         start = ""
         if pl:

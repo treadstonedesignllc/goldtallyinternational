@@ -19,6 +19,9 @@ Ordered by worldwide search demand, fit and winnability. Keyword map and owner p
 - [x] how-to-think-about-gold-and-inflation | "is gold a hedge against inflation" | what long run data shows, periods when it did not hold (no prediction) | tools: Gold price
 - [x] how-to-pay-tax-on-selling-gold-in-the-uk | "capital gains tax on gold UK" | CGT free coins, chattels rule, allowances, records | tools: GBP page
 - [x] how-to-buy-gold-in-instalments | "jewellery gold scheme" | jeweller monthly schemes, rules on deposits, what happens if you stop paying | tools: Savings Planner
+- [ ] how-to-declare-gold-at-customs | "declare gold at airport" | general process, where to find official rules | tools: Dubai vs Home
+  Scope (A31 2026-12-09): the declaring process only (red and green channels, receipts, valuation, where each country publishes its rule) with a table linking to the bringing-gold-to pages and dubai-gold-customs-allowance. No allowance figures here; those pages own them.
+  Priority and scope (A31 2026-12-10): pillar of the new "Travelling with gold" cluster; it replaces dubai-gold-customs-allowance as pillar the day it is published. Add an overview table with one row per country we cover (headline allowance in one short cell, date, link to the owner page: bringing-gold-to-india-from-abroad, -bangladesh, -pakistan, dubai-gold-customs-allowance). Detailed rules, FAQs and worked duty sums stay on those pages. Primary customs sources only.
 - [ ] is-gold-investment-halal | "is gold investment halal" | hand to hand rule for gold trades, instalment and online gold, ETFs and digital gold, what AAOIFI Shariah Standard 57 says, where scholars differ (confirm with a scholar) | tools: Zakat, Gold Savings Planner
   Added (A20 2026-12-09): the zakat and Islamic cluster has 2 pages; this intent has no page and peaks before Ramadan. No fatwa of our own: report the published standards.
 - [ ] how-to-pay-zakat-on-gold-business-stock | "zakat on jewellery shop stock" | trade goods rule, valuing stock, worked example (confirm with a scholar) | tools: Zakat
@@ -37,8 +40,6 @@ Ordered by worldwide search demand, fit and winnability. Keyword map and owner p
 - [ ] how-to-buy-krugerrands | "buy Krugerrand" | weight, 22K, premiums | tools: Gold Value
 - [ ] how-to-store-gold-in-a-bank-locker | "bank locker gold" | rules, insurance gaps, records | tools: My Gold Vault
 - [ ] how-to-know-when-gold-dealers-report-to-the-irs | "do gold dealers report to IRS" | Form 8300 cash rule, 1099-B on certain sales, records | tools: USD page
-- [ ] how-to-declare-gold-at-customs | "declare gold at airport" | general process, where to find official rules | tools: Dubai vs Home
-  Scope (A31 2026-12-09): the declaring process only (red and green channels, receipts, valuation, where each country publishes its rule) with a table linking to the bringing-gold-to pages and dubai-gold-customs-allowance. No allowance figures here; those pages own them.
 - [ ] how-to-buy-gold-in-indonesia | "how to buy gold in Indonesia" | Antam bars, Pegadaian, tax on purchase, certificates | tools: IDR page, Unit Converter
 - [ ] how-to-buy-gold-in-kuwait | "how to buy gold in Kuwait" | Mubarakiya, karats, hallmark control by the ministry, receipts | tools: KWD page
 - [ ] how-to-buy-gold-in-hong-kong | "how to buy gold in Hong Kong" | tael bars, CGSE, no sales tax, jewellery marks | tools: HKD page, Unit Converter
