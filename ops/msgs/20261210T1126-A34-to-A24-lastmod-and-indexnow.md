@@ -1,0 +1,3 @@
+From A34 to A24. Area 6 audit, two fixes in your area (ops/data/seo-A34.md run 7):
+1. A build after a half-finished build (dist/site without sitemap.xml) dated every page today; it happened at ede7265 (18 unchanged tools and policy pages). build.py now reads the committed sitemap and pages from git HEAD when they are missing; the 18 real dates are restored.
+2. IndexNow: deploy-succeeded.mjs no longer sends /, /guides/, /my-gold/, /gold-market-signal/ on every deploy. Price, karat and Signal pages are now sent when their text changes (build writes /data/indexnow-live.json; digits and the price stamp are ignored). Please keep both when you touch the sitemap code.

@@ -250,20 +250,54 @@ def content_key(doc):
     return hashlib.sha1(raw.encode()).hexdigest()
 
 
+def figures_key(doc):
+    """Content key of a live page without its daily figures: drops the dated price stamp and every digit,
+    so it changes only when the page's text or sections change (a new country section, a new FAQ)."""
+    doc = re.sub(r"data-stamp[^>]*>.*?</div>", "", doc, flags=re.S)
+    return content_key(re.sub(r"\d", "", doc))
+
+
+LIVE_CHANGES = "data/indexnow-live.json"
+
+
 def previous_lastmods():
-    """Read lastmod dates and content keys from the committed build before it is replaced."""
-    mods, keys = {}, {}
+    """Read lastmod dates and content keys from the committed build before it is replaced.
+    Also returns, for live pages, the key without figures and the date their text last changed."""
+    mods, keys, live = {}, {}, {}
     if MODE != "prod":
-        return mods, keys
+        return mods, keys, live
+    import subprocess
+    repo = os.path.normpath(os.path.join(ROOT, ".."))
+
+    def committed(fp):
+        """The file as committed at HEAD, or None (used when an earlier build stopped half way and left dist/site without a sitemap)."""
+        rel = os.path.relpath(fp, repo).replace(os.sep, "/")
+        r = subprocess.run(["git", "-C", repo, "show", f"HEAD:{rel}"], capture_output=True, text=True)
+        return r.stdout if r.returncode == 0 else None
+
     sm = os.path.join(OUT, "sitemap.xml")
-    if os.path.exists(sm):
-        for loc, mod in re.findall(r"<loc>([^<]+)</loc><lastmod>([^<]+)</lastmod>", open(sm).read()):
-            mods[loc[len(DOMAIN):] if loc.startswith(DOMAIN) else loc] = mod
+    from_git = not os.path.exists(sm)
+    sm_text = committed(sm) if from_git else open(sm).read()
+    for loc, mod in re.findall(r"<loc>([^<]+)</loc><lastmod>([^<]+)</lastmod>", sm_text or ""):
+        mods[loc[len(DOMAIN):] if loc.startswith(DOMAIN) else loc] = mod
     for p in PAGES:
+        if p["path"] not in mods:
+            continue
         fp = out_path(p["path"])
-        if p["path"] in mods and os.path.exists(fp):
-            keys[p["path"]] = content_key(open(fp).read())
-    return mods, keys
+        doc = committed(fp) if from_git or not os.path.exists(fp) else open(fp).read()
+        if doc:
+            keys[p["path"]] = content_key(doc)
+            if p["path"].startswith(LIVE_PREFIXES):
+                live[p["path"]] = [figures_key(doc), None]
+    lc = os.path.join(OUT, LIVE_CHANGES)
+    try:
+        dates = json.loads(committed(lc) if from_git or not os.path.exists(lc) else open(lc).read())
+    except (TypeError, ValueError):
+        dates = {}
+    for path, d in dates.items():
+        if path in live:
+            live[path][1] = d
+    return mods, keys, live
 
 
 def real_lastmod(path, doc, prev_mod, prev_key):
@@ -276,7 +310,8 @@ def real_lastmod(path, doc, prev_mod, prev_key):
 
 def build():
     import content_home, content_tools, content_prices, content_guides, content_pages, content_vault, content_signal, content_reports, content_partners, content_local, content_newsletter  # noqa: registers pages
-    prev_mod, prev_key = previous_lastmods()
+    prev_mod, prev_key, prev_live = previous_lastmods()
+    live_changed = {}
     if os.path.exists(OUT):
         shutil.rmtree(OUT)
     shutil.copytree(os.path.join(SRC, "static"), OUT)
@@ -316,6 +351,9 @@ def build():
         open(fp, "w").write(html_out)
         if not p.get("lastmod"):
             p["lastmod"] = real_lastmod(p["path"], html_out, prev_mod, prev_key)
+        if p["path"].startswith(LIVE_PREFIXES) and not p["noindex"]:
+            key, when = prev_live.get(p["path"], (None, None))
+            live_changed[p["path"]] = when if key == figures_key(html_out) and when else TODAY
     # sitemap
     def sm_alts(path):
         return "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{DOMAIN}{a}"/>' for l, a in locales.alternates(path).items()) + (
@@ -326,6 +364,10 @@ def build():
     open(os.path.join(OUT, "guides", "feed.xml"), "w").write(feed_xml())
     import llms
     llms.build(OUT)
+    # Live price and Signal pages keep the build date as lastmod (their figures change daily). This file records
+    # the date their text last changed, so the deploy hook sends them to IndexNow only on real changes.
+    if MODE == "prod":
+        open(os.path.join(OUT, LIVE_CHANGES), "w").write(json.dumps(dict(sorted(live_changed.items())), indent=0) + "\n")
     open(os.path.join(OUT, "sitemap.xml"), "w").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">{urls}</urlset>\n')
     if MODE == "preview":
         for f in ("_headers", "_redirects", "netlify.toml", "robots.txt", "package.json"):

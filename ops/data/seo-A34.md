@@ -64,3 +64,16 @@ Method: built dist/site (172 pages); Playwright on all 170 indexable pages at 36
 
 ## Next run
 Area 6: sitemap, robots, status codes, redirects, IndexNow (new pages since 8 Dec, hub URLs). Retry live redirect check. Similarity after A32's next batch.
+
+## 2026-12-10T11:50Z (run 7): area 6, sitemap, robots, status codes, redirects, IndexNow
+Method: built dist/site (173 pages, 171 in sitemap); sitemap vs every HTML page (robots meta, canonical); lastmod format and dates; Article dateModified vs lastmod; hreflang in sitemap and in pages (targets exist, reciprocal, x-default); internal links (broken, missing slash, links to redirect sources); lastmod history over the last 41 sitemap commits (content key per page per commit); IndexNow hook.
+- Clean: 171 URLs, 0 duplicates, 0 missing lastmod, 0 future dates; every indexable page in the sitemap and every sitemap URL indexable with a self canonical; 0 Article dateModified different from lastmod; 6 URLs with hreflang (3 en/bn pairs: /, /my-gold/, /gold-price/bdt/), all reciprocal with x-default; 0 broken internal links, 0 links missing the slash, 0 internal links to /zakat, /calculator, /dubai; robots.txt unchanged (allow all, /thank-you/ blocked, sitemap listed); _redirects has the 3 short-path 301s.
+- Finding (high): at commit ede7265 (A25 llms.txt, 10 Dec) 18 pages (all tools, /tools/, /my-gold/, /partners/, /contact/, /alerts/, 5 policy pages) jumped to lastmod 2026-12-10 with no change to their HTML. Reproduced: the same commit built cleanly keeps 2026-12-09, so the build that ran had no dist/site/sitemap.xml (a build that stops after the rmtree, e.g. while editing llms.py, leaves dist/site without one; the next build then dates every page today). The deploy hook also sent these 18 unchanged pages to IndexNow.
+  Fix (build/build.py previous_lastmods): if dist/site/sitemap.xml or a page file is missing, read them from git HEAD. Restored the 18 real dates (last content change found in history): 8 tool pages and /tools/ 7 Dec, /contact/ and /my-gold/ 6 Dec, /alerts/, /partners/ and the 5 policy pages 9 Dec. Lastmod today: 79 (45 live + 34 real changes), was 97.
+- Finding (medium): the IndexNow hook sent /, /guides/, /my-gold/ and /gold-market-signal/ on every deploy (several a day), /my-gold/ unchanged since 6 Dec; and the 36 currency pages, 7 karat pages and hub were never sent, so A32's country sections (EGP, NGN, MYR, SGD, CAD, AUD) never reached Bing by IndexNow.
+  Fix: the build writes /data/indexnow-live.json, the date each live page's text last changed (figures_key: main without the dated price stamp and digits). The hook sends sitemap URLs with lastmod today (non-live, as before) plus live pages whose text changed today, and nothing when nothing changed. Simulated next-day build: 45 live lastmods move (by design), 0 live pages queued for IndexNow, 0 other lastmods move. First deploy sends all 45 once (no previous record).
+- Task 202612082324 (live redirects, public config): web fetch refused again (PROVENANCE_REQUIRED), still blocked.
+- Build, check and calculator tests pass.
+
+## Next run
+Area 7: images (alt text, size, format, dimensions, og images). Retry live redirect check.
