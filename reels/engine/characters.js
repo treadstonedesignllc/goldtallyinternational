@@ -198,6 +198,7 @@ function setting(name) {
 }
 
 /* ---------- props ---------- */
+function propEsc(v) { return String(v).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]); }
 function prop(type, label) {
   const lab = label ? `<text x="200" y="380" text-anchor="middle" font-family="Inter" font-weight="800" font-size="40" fill="#F7F1E3">${label}</text>` : "";
   const P = {
@@ -206,13 +207,22 @@ function prop(type, label) {
     scale: `<path d="M200 40 L200 300 M120 330 L280 330" stroke="#C9A24B" stroke-width="14" stroke-linecap="round"/><path d="M60 110 L340 90" stroke="#C9A24B" stroke-width="10"/><path d="M60 110 L20 220 L100 220Z M340 90 L300 200 L380 200Z" fill="none" stroke="#C9A24B" stroke-width="6"/><ellipse cx="60" cy="222" rx="54" ry="12" fill="#C9A24B"/><ellipse cx="340" cy="202" rx="54" ry="12" fill="#C9A24B"/>`,
     receipt: `<path d="M90 20 L310 20 L310 340 L285 320 L260 340 L235 320 L210 340 L185 320 L160 340 L135 320 L110 340 L90 320Z" fill="#F7F1E3"/>` + [70, 110, 150, 190, 230].map((y, i) => `<rect x="120" y="${y}" width="${[150, 110, 130, 90, 160][i]}" height="14" rx="7" fill="#B7AD98"/>`).join("") + `<rect x="120" y="270" width="160" height="22" rx="8" fill="#C9A24B"/>`,
     coins: Array.from({ length: 7 }, (_, i) => `<ellipse cx="200" cy="${300 - i * 30}" rx="110" ry="30" fill="#B07D22"/><ellipse cx="200" cy="${292 - i * 30}" rx="110" ry="30" fill="#F0C75A" stroke="#A8761C" stroke-width="4"/>`).join(""),
-    magnifier: `<circle cx="170" cy="150" r="110" fill="rgba(255,255,255,.08)" stroke="#C9A24B" stroke-width="20"/><path d="M250 230 L340 330" stroke="#C9A24B" stroke-width="34" stroke-linecap="round"/><text x="170" y="170" text-anchor="middle" font-family="Inter" font-weight="800" font-size="60" fill="#F0D48A">916</text>`,
+    magnifier: (() => {
+      const t = String(label || "").trim(), fit = t && t.length <= 8;
+      const fs = fit ? Math.min(64, Math.round(176 / (0.64 * t.length))) : 0;
+      return `<defs><radialGradient id="lens" cx=".38" cy=".34" r=".7"><stop offset="0" stop-color="#FFF7D6" stop-opacity=".22"/><stop offset=".6" stop-color="#FFFFFF" stop-opacity=".06"/><stop offset="1" stop-color="#F0D48A" stop-opacity=".16"/></radialGradient></defs>` +
+        `<path d="M250 230 L340 330" stroke="#7A5514" stroke-width="40" stroke-linecap="round"/><path d="M250 230 L340 330" stroke="#C9A24B" stroke-width="30" stroke-linecap="round"/>` +
+        `<circle cx="170" cy="150" r="110" fill="url(#lens)" stroke="#C9A24B" stroke-width="20"/><circle cx="170" cy="150" r="100" fill="none" stroke="#FFF2C4" stroke-width="3" opacity=".5"/>` +
+        (fit ? `<text x="170" y="${150 + fs * .36}" text-anchor="middle" font-family="Inter" font-weight="800" font-size="${fs}" fill="#F0D48A" stroke="#3A2A0C" stroke-width="3" paint-order="stroke">${propEsc(t)}</text>` : "") +
+        `<path d="M104 112 Q122 74 166 66" stroke="#FFF7D6" stroke-width="10" fill="none" stroke-linecap="round" opacity=".55"/>`;
+    })(),
     ring: `<ellipse cx="200" cy="220" rx="120" ry="110" fill="none" stroke="#F0C75A" stroke-width="30"/><ellipse cx="200" cy="220" rx="120" ry="110" fill="none" stroke="#FFF2C4" stroke-width="6" stroke-dasharray="4 30"/><path d="M200 70 l40 40 l-40 40 l-40 -40z" fill="#E8F4FF" stroke="#9BB8D6" stroke-width="5"/>`,
     helmet: `<defs><linearGradient id="hv" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".45" stop-color="#F0C75A"/><stop offset="1" stop-color="#8A5E12"/></linearGradient></defs><path d="M60 250 Q60 60 200 60 Q340 60 340 250 L340 300 Q340 340 300 340 L100 340 Q60 340 60 300Z" fill="#F4F4F2" stroke="#C9C9C4" stroke-width="6"/><path d="M95 230 Q95 110 200 110 Q305 110 305 230 Q305 290 200 296 Q95 290 95 230Z" fill="url(#hv)" stroke="#6E4A0C" stroke-width="6"/><path d="M130 160 Q170 128 222 130" stroke="#FFF7D6" stroke-width="16" fill="none" stroke-linecap="round" opacity=".8"/><rect x="80" y="330" width="240" height="40" rx="14" fill="#C9C9C4"/><circle cx="76" cy="230" r="18" fill="#C9C9C4"/><circle cx="324" cy="230" r="18" fill="#C9C9C4"/>`,
     medal: `<path d="M150 0 L200 150 L250 0" stroke="#2B5CB8" stroke-width="40" fill="none"/><path d="M175 0 L200 90 L225 0" stroke="#E5443B" stroke-width="14" fill="none"/><circle cx="200" cy="250" r="118" fill="#9C6E1C"/><circle cx="200" cy="244" r="116" fill="#F0C75A" stroke="#A8761C" stroke-width="8"/><circle cx="200" cy="244" r="86" fill="none" stroke="#FFF2C4" stroke-width="6" opacity=".6"/><path d="M200 190 L214 228 L254 228 L222 252 L234 292 L200 268 L166 292 L178 252 L146 228 L186 228Z" fill="#FFF2C4" opacity=".85"/>`,
     bar: `<path d="M70 250 L120 120 L300 120 L350 250Z" fill="#E3B54A" stroke="#A8761C" stroke-width="6"/><path d="M120 120 L300 120 L280 150 L140 150Z" fill="#FFF0B8" opacity=".6"/><text x="210" y="215" text-anchor="middle" font-family="Inter" font-weight="800" font-size="34" fill="#7A5514">999.9</text>`
   };
-  return `<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">${P[type] || ""}${type === "phone" ? "" : lab}</svg>`;
+  const own = type === "phone" || (type === "magnifier" && String(label || "").trim().length <= 8);
+  return `<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">${P[type] || ""}${own ? "" : lab}</svg>`;
 }
 
 /* ---------- emotes ---------- */
