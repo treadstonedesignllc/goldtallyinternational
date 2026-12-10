@@ -275,7 +275,7 @@ def sfx_events(script, words):
             for f in s.get("flags", []):
                 a0 = _cue(s, words, s.get("cue_start"), 0.3); b0 = max(a0 + .8, _cue(s, words, s.get("cue_end"), a0 + 2.4))
                 # flags pop when the eased wire passes them; approximate with the eased inverse
-                frac = f["km"] / s["km"]; u = 1 - (1 - frac) ** (1 / 3)
+                frac = f["km"] / s["km"]; u = next((k / 200 for k in range(201) if (k / 200) ** 2 * (3 - 2 * k / 200) >= frac - 0.06), 1.0)
                 ev.append((st + a0 + (b0 - a0) * u, "pop"))
         if t == "light":
             ev.append((st + _cue(s, words, s.get("green_cue"), 2), "ding"))

@@ -451,7 +451,7 @@ function buildWire(el, sc) {
   return o;
 }
 function drawWire(o, sc, lt) {
-  const a = cueT(sc, sc.cue_start, .3), b = Math.max(a + .8, cueT(sc, sc.cue_end, a + 2.4)), p = eo(prog(lt, a, b - a));
+  const a = cueT(sc, sc.cue_start, .3), b = Math.max(a + .8, cueT(sc, sc.cue_end, a + 2.4)), x = prog(lt, a, b - a), p = x * x * (3 - 2 * x);
   [o.glow, o.wire].forEach(w => w.setAttribute("stroke-dashoffset", (o.len * (1 - p)).toFixed(1)));
   const pt = o.wire.getPointAtLength(Math.max(.1, o.len * p));
   o.head.setAttribute("cx", pt.x); o.head.setAttribute("cy", pt.y); o.headg.setAttribute("cx", pt.x); o.headg.setAttribute("cy", pt.y);
