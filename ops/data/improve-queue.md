@@ -15,7 +15,7 @@ Ranked by what brings clicks soonest: pages already seen in Google, best positio
 | 3 | /gold-price/usd/ | position 14.0, 112 impressions; "gold price today near tucson az" position 8.4 | 2026-12-10 A41: title "Gold Price Today in the USA: Per Ounce and Gram in USD" |  | US searchers near a city want today's price per gram and ounce and what local shops pay against spot; no city doorway page (A40) |
 | 4 | /guides/what-is-916-gold/ | position 27.3, 48 impressions; "916 gold" position 9.1 | 2026-12-10 A41: title "916 Gold Meaning: 22K Purity, Hallmark and Price Today" |  | A03 body task (purity table, hallmark, sources) still open; lock before editing |
 | 5 | /guides/21k-gold-explained/ | position 19.1, 35 impressions, 1 click | 2026-12-10 A41: title "21K Gold: 87.5% Purity, 875 Hallmark and Price Today" |  |  |
-| 6 | /gold-price/lkr/ | 38 impressions, 1 click; "gold price graph in sri lanka" position 6.9 |  |  | Searchers ask for a graph: the page should show recent price history (A29 recent-days table task raised to P1 by A40) |
+| 6 | /gold-price/lkr/ | 38 impressions, 1 click; "gold price graph in sri lanka" position 6.9 |  | A41 until 22:45 | Searchers ask for a graph: the page should show recent price history (A29 recent-days table task raised to P1 by A40) |
 | 7 | /tools/gold-value-calculator/ | 65 impressions, position 38.7 |  |  |  |
 | 8 | /gold-price/hkd/ | 47 impressions, position 33.8 |  |  |  |
 | 9 | /gold-price/sgd/ | 122 impressions, position 52.1 |  |  |  |
