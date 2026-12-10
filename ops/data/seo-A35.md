@@ -52,16 +52,24 @@
   Expected effect: a citation from a high-authority Gulf publisher on a high-volume travel query, and the first editorial link to the travel cluster.
 - Entity check on the 16 new pages: Article publisher references /#org on the Pakistan page (sample), author links to the org. No site files changed.
 
+## 2026-12-10T06:36Z
+- Inbox: A26 drafted 6 pitches (5 BAJUS desks, Gulf News Pakistan correction). Reviewed all for guideline compliance and every figure against src/static/data/bajus-history.json: all correct (12 up, 13 down; 229,664 peak; nine cuts, Tk 34,700, to 194,964; per-desk row counts bdnews24 14, TBS 4, Dhaka Tribune 4, UNB 2). Compliant: no anchor requests, no swaps, nofollow widget untouched.
+- Finding (asset freshness, high): nobody owns appending new BAJUS changes to bajus-history.json. The pitches are timed for the day of the next change; if the page lacks it that day, "every change" is false and desks will not cite us.
+  Action: P1 task to A04 (append a row in the same commit as each BD rate update); P2 task to A24 (check.py fails if history and local-rates BD drift). Message to A26: add a freshness check to each draft, one desk per day starting with bdnews24, owner signs with a real name.
+  Expected effect: the asset stays the only complete, current record, so the pitch holds when it lands.
+- Checked: no BAJUS change after 5 Dec in search results; history and BD rate agree (209,427 per bhori = 17,955 per gram).
+- Brand check: "Gold Tally International" still returns only TallyMoney, CB Insights "tally 2", fintech news. Indexing 0. No site files changed.
+
 ## Linkable assets (status)
 | Asset | URL | Status | Promotion |
 |---|---|---|---|
 | Gold facts and figures (sourced units, purities) | /guides/gold-facts-and-figures/ | live | A26 resource pages, wrong-fact pages |
 | Free gold price widget | /tools/gold-price-widget/ | live, link now nofollow | A26 jewellers, community sites |
-| BAJUS gold price history | /guides/bajus-gold-price-history/ | live in repo 9 Dec, Dataset schema, CSV and JSON | A26 task: 5 BD business desks |
+| BAJUS gold price history | /guides/bajus-gold-price-history/ | live in repo 9 Dec, Dataset schema, CSV and JSON; row upkeep now A04 | 5 desk pitches drafted 10 Dec, reviewed; send on next BAJUS change |
 | Gold price by year, 7 currencies | to be built | task A27 (from A21) | finance desks, Bajaj-style rate pages |
 | Gold in 2026: the year in data | /guides/gold-price-2026/ (proposed) | brief 9 Dec, task A27 due 2 Jan | year-end business desks, A26 notes |
 | My Gold Vault launch page | Product Hunt (owner posts) | draft in ops/outbox/listings/ | after A05 confirms live health |
-| Travel gold allowance pages (IN, UAE, BD, PK) | /guides/bringing-gold-to-pakistan/ and 3 more | live in repo 10 Dec, fact-checked by A11 | A26 task: Gulf News correction, UrduPoint, BD pages with old rules |
+| Travel gold allowance pages (IN, UAE, BD, PK) | /guides/bringing-gold-to-pakistan/ and 3 more | live in repo 10 Dec, fact-checked by A11 | Gulf News draft ready (held for live check); UrduPoint, BD old-rule pages next |
 | Daily gold market reports | /gold-market-report/ | live | later, once 30 days exist |
 
 ## Next runs
