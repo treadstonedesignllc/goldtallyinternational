@@ -268,7 +268,7 @@ const S = R.scenes.map((sc, i) => {
     case "gauge": el = $('<div class="sc"><div class="kicker">' + esc(sc.label || "Gold Market Signal") + '</div><div class="gwrap"><svg viewBox="0 0 860 520"><defs><linearGradient id="ga" x1="0" x2="1"><stop offset="0" stop-color="#E0705F"/><stop offset=".5" stop-color="#C9A24B"/><stop offset="1" stop-color="#4FBF8B"/></linearGradient></defs><path d="M70 430 A360 360 0 0 1 790 430" fill="none" stroke="rgba(247,241,227,.10)" stroke-width="56" stroke-linecap="round"/><path class="garc" d="M70 430 A360 360 0 0 1 790 430" fill="none" stroke="url(#ga)" stroke-width="56" stroke-linecap="round" stroke-dasharray="1131" stroke-dashoffset="1131"/><g class="needle" style="transform-origin:430px 430px"><path d="M422 430 L430 120 L438 430 Z" fill="#F7F1E3"/><circle cx="430" cy="430" r="30" fill="#F0D48A"/></g><text x="70" y="512" fill="#B7AD98" font-size="28" font-family="Inter" text-anchor="middle">Bearish</text><text x="790" y="512" fill="#B7AD98" font-size="28" font-family="Inter" text-anchor="middle">Bullish</text></svg></div><div class="greading">' + esc(sc.reading) + '</div>' + (sc.score_text ? '<div class="gscore">' + esc(sc.score_text) + '</div>' : '') + '</div>'); break;
     case "breakdown": el = $('<div class="sc"><div class="title">' + esc(sc.title) + '</div>' + (sc.total ? '<div class="bdtotal">' + esc(sc.total) + '</div>' : '') + '<div class="bdbar">' + sc.parts.map(p => '<i class="bdseg" style="background:' + (p.color || "#C9A24B") + '"></i>').join("") + '</div>' + sc.parts.map(p => '<div class="bdrow"><i class="bdsw" style="background:' + (p.color || "#C9A24B") + '"></i><div><b>' + esc(p.label) + '</b>' + (p.note ? '<em>' + esc(p.note) + '</em>' : '') + '</div><span>0</span></div>').join("") + '</div>'); break;
     case "chain": el = $(chainHtml(sc)); break;
-    case "collide": case "earth": case "cube": case "wire": case "hammer": case "light": case "xray": case "versus": case "ageing": case "shield": case "flask": case "dig": case "scales": case "roots": case "leafzoom": case "treemap": case "route": case "rain": case "drop": case "words": case "balance": case "pie": el = $('<div class="sc"><div class="title">' + esc(sc.title) + '</div><div class="vis"></div></div>'); break;
+    case "collide": case "earth": case "cube": case "wire": case "hammer": case "light": case "xray": case "versus": case "ageing": case "shield": case "flask": case "dig": case "scales": case "roots": case "leafzoom": case "treemap": case "route": case "rain": case "drop": case "words": case "balance": case "pie": case "family": case "atom": case "beam": case "thermo": el = $('<div class="sc"><div class="title">' + esc(sc.title) + '</div><div class="vis"></div></div>'); break;
     case "end": el = $('<div class="sc end"><img src="' + LOGO + '" alt=""><div class="line">' + esc(sc.line) + '</div><div class="url">' + esc(sc.url || "goldtallyinternational.com") + '</div><div class="cta">' + esc(sc.cta || "Follow for a new gold fact every day") + '</div></div>'); break;
     default: el = $('<div class="sc"><div class="statement">' + esc(sc.text || "") + '</div></div>');
   }
@@ -278,7 +278,7 @@ const S = R.scenes.map((sc, i) => {
   if (sc.with) { buddy = $('<div class="buddy"></div>'); stage.appendChild(buddy); }
   if (sc.type === "number") { const L = (String(sc.prefix || "") + String(Math.round(sc.value)) + String(sc.suffix || "")).length; if (L > 6) el.querySelector(".num").style.fontSize = Math.max(110, Math.round(196 * 6.5 / L)) + "px"; }
   const arts = [...el.querySelectorAll(".sart .m")];
-  const vis = ({ collide: () => buildCollide(el), earth: () => buildEarth(el, sc), cube: () => buildCube(el, sc), wire: () => buildWire(el, sc), hammer: () => buildHammer(el, sc), light: () => buildLight(el, sc), xray: () => buildXray(el, sc), versus: () => buildVersus(el, sc), ageing: () => buildAgeing(el, sc), shield: () => buildShield(el, sc), flask: () => buildFlask(el, sc), dig: () => buildDig(el, sc), scales: () => buildScales(el, sc), roots: () => buildRoots(el, sc), leafzoom: () => buildLeafZoom(el, sc), treemap: () => buildTreeMap(el, sc), route: () => buildRoute(el, sc), rain: () => buildRain(el, sc), drop: () => buildDrop(el, sc), words: () => buildWords(el, sc), balance: () => buildBalance(el, sc), pie: () => buildPie(el, sc) })[sc.type]?.() || null;
+  const vis = ({ collide: () => buildCollide(el), earth: () => buildEarth(el, sc), cube: () => buildCube(el, sc), wire: () => buildWire(el, sc), hammer: () => buildHammer(el, sc), light: () => buildLight(el, sc), xray: () => buildXray(el, sc), versus: () => buildVersus(el, sc), ageing: () => buildAgeing(el, sc), shield: () => buildShield(el, sc), flask: () => buildFlask(el, sc), dig: () => buildDig(el, sc), scales: () => buildScales(el, sc), roots: () => buildRoots(el, sc), leafzoom: () => buildLeafZoom(el, sc), treemap: () => buildTreeMap(el, sc), route: () => buildRoute(el, sc), rain: () => buildRain(el, sc), drop: () => buildDrop(el, sc), words: () => buildWords(el, sc), balance: () => buildBalance(el, sc), pie: () => buildPie(el, sc), family: () => buildFamily(el, sc), atom: () => buildAtom(el, sc), beam: () => buildBeam(el, sc), thermo: () => buildThermo(el, sc) })[sc.type]?.() || null;
   const nodes = [...el.querySelectorAll(".node")], links = [...el.querySelectorAll(".link i")], cnote = el.querySelector(".chainnote");
   const segs = [...el.querySelectorAll(".bdseg")], bdrows = [...el.querySelectorAll(".bdrow")];
   if (sc.type === "breakdown") { const tot = sc.parts.reduce((n, p) => n + p.grams, 0), full = 936; let w = sc.parts.map(p => Math.max(22, p.grams / tot * full)); const over = w.reduce((a, b) => a + b, 0) - full; const big = w.indexOf(Math.max(...w)); w[big] -= over; sc._w = w; }
@@ -932,6 +932,177 @@ function drawPie(o, sc, lt) {
   else { o.big.textContent = "18K"; o.sub.textContent = "18 of 24 parts"; o.pct.textContent = eq >= 1 ? "75% gold" : ""; }
 }
 
+/* ---------- episode 16: why gold is yellow (family, atom, beam, thermo) ---------- */
+function elemTile(x, y, num, sym, name, col, ink) {
+  return '<rect x="' + x + '" y="' + y + '" width="230" height="230" rx="22" fill="' + col + '" stroke="rgba(255,255,255,.5)" stroke-width="4"/>' +
+    '<text x="' + (x + 22) + '" y="' + (y + 50) + '" font-family="Inter" font-weight="800" font-size="36" fill="' + ink + '">' + num + '</text>' +
+    '<text x="' + (x + 115) + '" y="' + (y + 160) + '" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="800" font-size="110" fill="' + ink + '">' + sym + '</text>' +
+    '<text x="' + (x + 115) + '" y="' + (y + 208) + '" text-anchor="middle" font-family="Inter" font-weight="700" font-size="30" fill="' + ink + '">' + name + '</text>';
+}
+function buildFamily(el, sc) {
+  const s = svgEl("svg", { viewBox: "0 0 936 760" }, el.querySelector(".vis"));
+  s.innerHTML = '<defs><linearGradient id="fsv" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".5" stop-color="#D5DAE2"/><stop offset="1" stop-color="#9AA2AE"/></linearGradient><linearGradient id="fgd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient></defs>';
+  const o = { s };
+  o.ag = svgEl("g", { opacity: 0 }, s); o.ag.innerHTML = elemTile(110, 40, 47, "Ag", "Silver", "#D9DEE6", "#2A2E36");
+  o.au = svgEl("g", { opacity: 0 }, s); o.au.innerHTML = elemTile(110, 320, 79, "Au", "Gold", "#F0C75A", "#3A280A");
+  o.br = svgEl("g", { opacity: 0 }, s); o.br.innerHTML = '<path d="M80 50 L50 50 L50 540 L80 540" stroke="#FFE7A0" stroke-width="8" fill="none" stroke-linecap="round"/><text transform="translate(30 295) rotate(-90)" text-anchor="middle" font-family="Inter" font-weight="900" font-size="30" fill="#FFE7A0">' + esc(sc.family_label || "SAME FAMILY") + '</text>';
+  o.down = svgEl("g", { opacity: 0 }, s); o.down.innerHTML = '<path d="M225 282 L225 312 M211 298 L225 314 L239 298" stroke="#FFE7A0" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>';
+  o.bars = [[120, "url(#fsv)", sc.silver_note || "looks white"], [400, "url(#fgd)", sc.gold_note || "looks yellow"]].map(([y, f, t]) => { const g = svgEl("g", { opacity: 0 }, s); g.innerHTML = '<path d="M420 ' + (y + 40) + ' L700 ' + (y + 40) + ' L740 ' + y + ' L460 ' + y + 'Z" fill="' + f + '" opacity=".85"/><rect x="420" y="' + (y + 40) + '" width="280" height="70" fill="' + f + '"/><path d="M700 ' + (y + 40) + ' L740 ' + y + ' L740 ' + (y + 70) + ' L700 ' + (y + 110) + 'Z" fill="' + f + '" opacity=".7"/><text x="580" y="' + (y + 160) + '" text-anchor="middle" font-family="Inter" font-weight="800" font-size="34" fill="#F7F1E3">' + esc(t) + '</text>'; return g; });
+  o.q = svgEl("text", { x: 830, y: 380, "text-anchor": "middle", "font-family": "Fraunces, Georgia, serif", "font-weight": 800, "font-size": 220, fill: "#FFE7A0", opacity: 0 }, s); o.q.textContent = "?";
+  return o;
+}
+function drawFamily(o, sc, lt) {
+  const g = eb(prog(lt, cueT(sc, sc.gold_cue, .2), .45)), a = eb(prog(lt, cueT(sc, sc.silver_cue, 1), .45)), f = eo(prog(lt, cueT(sc, sc.family_cue, 2), .5)), q = eb(prog(lt, cueT(sc, sc.q_cue, 3), .5));
+  o.au.style.opacity = clamp(g * 1.5, 0, 1); o.au.setAttribute("transform", "translate(225 435) scale(" + (.5 + .5 * g) + ") translate(-225 -435)");
+  o.ag.style.opacity = clamp(a * 1.5, 0, 1); o.ag.setAttribute("transform", "translate(0 " + ((1 - a) * -80) + ")");
+  o.down.style.opacity = a > .9 ? 1 : 0;
+  o.br.style.opacity = f;
+  const b1 = eb(prog(lt, cueT(sc, sc.q_cue, 3) - .5, .45));
+  o.bars[0].style.opacity = clamp(b1 * 1.5, 0, 1); o.bars[0].setAttribute("transform", "translate(" + ((1 - b1) * 120) + " 0)");
+  o.bars[1].style.opacity = clamp(q * 1.5, 0, 1); o.bars[1].setAttribute("transform", "translate(" + ((1 - q) * 120) + " 0)");
+  o.q.style.opacity = clamp(q * 1.5, 0, 1); o.q.setAttribute("transform", "translate(830 300) scale(" + ((.4 + .6 * q) * (1 + .06 * Math.sin(lt * 7))) + ") rotate(" + (Math.sin(lt * 4) * 6) + ") translate(-830 -300)");
+}
+
+function buildAtom(el, sc) {
+  const s = svgEl("svg", { viewBox: "0 0 936 760" }, el.querySelector(".vis"));
+  const cx = 400, cy = 330;
+  s.innerHTML = '<defs><radialGradient id="nuc" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#FFF2C4"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></radialGradient><radialGradient id="eg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".4" stop-color="#9FE4FF"/><stop offset="1" stop-color="#3FA8E8" stop-opacity="0"/></radialGradient></defs>';
+  const o = { s, cx, cy };
+  o.ghost = svgEl("circle", { cx, cy, r: 230, fill: "none", stroke: "rgba(159,228,255,.35)", "stroke-width": 4, "stroke-dasharray": "10 12", opacity: 0 }, s);
+  o.orbit = svgEl("circle", { cx, cy, r: 230, fill: "none", stroke: "rgba(159,228,255,.7)", "stroke-width": 5 }, s);
+  o.nuc = svgEl("g", {}, s);
+  let n = ""; for (let k = 0; k < 19; k++) { const a = k * 2.4, r = 14 + 9 * Math.sqrt(k); n += '<circle cx="' + (cx + Math.cos(a) * r * 1.3) + '" cy="' + (cy + Math.sin(a) * r * 1.3) + '" r="26" fill="' + (k % 2 ? "#E5533B" : "url(#nuc)") + '" stroke="#5A3F0E" stroke-width="3"/>'; }
+  o.nuc.innerHTML = n;
+  o.badge = svgEl("g", { opacity: 0 }, s);
+  o.badge.innerHTML = '<rect x="' + (cx - 95) + '" y="' + (cy - 42) + '" width="190" height="84" rx="42" fill="#0B0A08" stroke="#FFE7A0" stroke-width="5"/>';
+  o.cnt = svgEl("text", { x: cx, y: cy + 20, "text-anchor": "middle", "font-family": "Inter", "font-weight": 900, "font-size": 56, fill: "#FFE7A0" }, o.badge);
+  o.pl = svgEl("text", { x: cx, y: cy + 100, "text-anchor": "middle", "font-family": "Inter", "font-weight": 800, "font-size": 30, fill: "#F7F1E3", opacity: 0 }, s); o.pl.textContent = sc.core_label || "protons";
+  o.el = [0, 1].map(() => ({ trail: Array.from({ length: 6 }, (_, k) => svgEl("circle", { r: 20 - k * 2.5, fill: "#9FE4FF", opacity: 0 }, s)), dot: svgEl("circle", { r: 26, fill: "url(#eg)" }, s), core: svgEl("circle", { r: 13, fill: "#FFFFFF" }, s) }));
+  if (sc.mode === "shrink") {
+    o.tag = svgEl("g", { opacity: 0 }, s);
+    o.tag.innerHTML = '<rect x="640" y="70" width="260" height="96" rx="48" fill="#F0C75A"/><text x="770" y="132" text-anchor="middle" font-family="Inter" font-weight="900" font-size="44" fill="#1B120C">' + esc(sc.heavy_label || "heavier") + '</text>';
+    o.arrows = svgEl("g", { opacity: 0 }, s);
+    o.arrows.innerHTML = [0, 1, 2, 3].map(k => { const a = k * Math.PI / 2 + Math.PI / 4, x1 = cx + Math.cos(a) * 280, y1 = cy + Math.sin(a) * 280, x2 = cx + Math.cos(a) * 200, y2 = cy + Math.sin(a) * 200; return '<path d="M' + x1 + ' ' + y1 + ' L' + x2 + ' ' + y2 + '" stroke="#FFE7A0" stroke-width="10" stroke-linecap="round"/><circle cx="' + x2 + '" cy="' + y2 + '" r="10" fill="#FFE7A0"/>'; }).join("");
+    o.lab = svgEl("text", { x: cx, y: 680, "text-anchor": "middle", "font-family": "Inter", "font-weight": 900, "font-size": 46, fill: "#9FE4FF", opacity: 0 }, s); o.lab.textContent = sc.shrink_label || "Electrons pulled in closer";
+  } else {
+    o.meter = svgEl("g", {}, s);
+    o.meter.innerHTML = '<text x="60" y="640" font-family="Inter" font-weight="800" font-size="28" fill="#B7AD98">0</text><text x="880" y="640" text-anchor="end" font-family="Inter" font-weight="800" font-size="28" fill="#B7AD98">' + esc(sc.max_label || "speed of light") + '</text><rect x="60" y="660" width="820" height="44" rx="22" fill="rgba(247,241,227,.10)" stroke="rgba(159,228,255,.5)" stroke-width="3"/><path d="M470 650 L470 714" stroke="#F7F1E3" stroke-width="5" stroke-dasharray="6 6"/><text x="470" y="752" text-anchor="middle" font-family="Inter" font-weight="800" font-size="26" fill="#F7F1E3">half</text>';
+    o.fill = svgEl("rect", { x: 64, y: 664, height: 36, rx: 18, width: 0, fill: "#9FE4FF" }, s);
+    o.sp = svgEl("text", { x: 470, y: 600, "text-anchor": "middle", "font-family": "Inter", "font-weight": 900, "font-size": 44, fill: "#9FE4FF", opacity: 0 }, s); o.sp.textContent = sc.speed_label || "over half light speed!";
+  }
+  return o;
+}
+function drawAtom(o, sc, lt) {
+  const { cx, cy } = o, shrink = sc.mode === "shrink";
+  const c0 = cueT(sc, sc.core_cue, .2), nq = eb(prog(lt, shrink ? 0 : c0 - .1, .5));
+  o.nuc.setAttribute("transform", "translate(" + cx + " " + cy + ") scale(" + (shrink ? 1 : .3 + .7 * clamp(nq, 0, 1.1)) + ") translate(" + (-cx) + " " + (-cy) + ")");
+  o.nuc.style.opacity = shrink ? 1 : clamp(nq * 1.5, 0, 1);
+  const bq = shrink ? 1 : eo(prog(lt, c0, .9)); o.badge.style.opacity = shrink ? 1 : clamp(nq * 1.5, 0, 1); o.cnt.textContent = Math.round(79 * bq) + "+";
+  o.pl.style.opacity = shrink ? 0 : bq;
+  let w, R = 230, esz = 1;
+  if (shrink) {
+    const h = eb(prog(lt, cueT(sc, sc.heavy_cue, 1.5), .45)), k = eo(prog(lt, cueT(sc, sc.shrink_cue, 3), .9));
+    w = 7; esz = 1 + .45 * clamp(h, 0, 1); R = 230 - 85 * k;
+    o.tag.style.opacity = clamp(h * 1.5, 0, 1); o.tag.setAttribute("transform", "translate(" + ((1 - h) * 60) + " 0)");
+    o.ghost.style.opacity = k > 0 ? .9 : 0; o.arrows.style.opacity = k > 0 && k < 1 ? 1 : (k >= 1 ? .5 + .3 * Math.sin(lt * 6) : 0);
+    o.lab.style.opacity = k;
+  } else {
+    const sq = eo(prog(lt, cueT(sc, sc.speed_cue, 2.5), 1.2));
+    w = 1.4 + 8 * sq;
+    o.fill.setAttribute("width", 812 * .58 * sq);
+    o.sp.style.opacity = clamp((sq - .6) / .4, 0, 1);
+  }
+  o.orbit.setAttribute("r", R);
+  o.el.forEach((e, k) => {
+    const base = k * Math.PI, ang = base + lt * w;
+    const px = cx + Math.cos(ang) * R, py = cy + Math.sin(ang) * R;
+    e.dot.setAttribute("cx", px); e.dot.setAttribute("cy", py); e.dot.setAttribute("r", 26 * esz);
+    e.core.setAttribute("cx", px); e.core.setAttribute("cy", py); e.core.setAttribute("r", 13 * esz);
+    e.trail.forEach((tr, j) => { const a2 = ang - (j + 1) * .09 * Math.min(w, 8) / 4; tr.setAttribute("cx", cx + Math.cos(a2) * R); tr.setAttribute("cy", cy + Math.sin(a2) * R); tr.style.opacity = w > 3 ? (.5 - j * .08) : 0; });
+  });
+}
+
+const SPECTRUM = ["#8B4DFF", "#3E6BFF", "#2EC4E8", "#3FD07A", "#F5E04A", "#F59A3A", "#E8483B"];
+function beamLines(s, n) { return Array.from({ length: n }, () => svgEl("line", { "stroke-width": 9, "stroke-linecap": "round", opacity: 0 }, s)); }
+function setBeam(lines, P, Q, f, cols, skip) {
+  const dx = Q[0] - P[0], dy = Q[1] - P[1], L = Math.hypot(dx, dy) || 1, nx = -dy / L, ny = dx / L;
+  lines.forEach((ln, k) => { const off = (k - (lines.length - 1) / 2) * 9, x0 = P[0] + nx * off, y0 = P[1] + ny * off; ln.setAttribute("x1", x0); ln.setAttribute("y1", y0); ln.setAttribute("x2", x0 + dx * f); ln.setAttribute("y2", y0 + dy * f); ln.setAttribute("stroke", cols[k]); ln.style.opacity = f > 0 && !(skip && skip(k)) ? 1 : 0; });
+}
+function buildBeam(el, sc) {
+  const s = svgEl("svg", { viewBox: "0 0 936 760" }, el.querySelector(".vis"));
+  s.innerHTML = '<defs><linearGradient id="bsv" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".5" stop-color="#D5DAE2"/><stop offset="1" stop-color="#9AA2AE"/></linearGradient><linearGradient id="bgd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><radialGradient id="blamp" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".4" stop-color="#FFFFFF" stop-opacity=".6"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient><radialGradient id="bblue" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#6C8CFF" stop-opacity=".9"/><stop offset="1" stop-color="#3E6BFF" stop-opacity="0"/></radialGradient><radialGradient id="bglow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".85"/><stop offset="1" stop-color="#FFC93A" stop-opacity="0"/></radialGradient></defs>';
+  const o = { s };
+  o.src = [[230, 40], [700, 40]];
+  o.hit = [[230, 420], [700, 420]];
+  o.out = [[40, 150], [900, 150]];
+  o.lamps = o.src.map(([x, y]) => { const g = svgEl("g", { opacity: 0 }, s); g.innerHTML = '<circle cx="' + x + '" cy="' + y + '" r="70" fill="url(#blamp)"/><circle cx="' + x + '" cy="' + y + '" r="22" fill="#FFFFFF"/>'; return g; });
+  const slab = (x, f, t) => { const g = svgEl("g", {}, s); g.innerHTML = '<path d="M' + (x - 150) + ' 440 L' + (x + 110) + ' 440 L' + (x + 150) + ' 400 L' + (x - 110) + ' 400Z" fill="' + f + '"/><rect x="' + (x - 150) + '" y="440" width="260" height="80" fill="' + f + '" opacity=".9"/><path d="M' + (x + 110) + ' 440 L' + (x + 150) + ' 400 L' + (x + 150) + ' 480 L' + (x + 110) + ' 520Z" fill="' + f + '" opacity=".65"/><text x="' + (x - 20) + '" y="580" text-anchor="middle" font-family="Inter" font-weight="900" font-size="40" fill="#F7F1E3">' + t + '</text>'; return g; };
+  slab(230, "url(#bsv)", "Silver"); slab(700, "url(#bgd)", "Gold");
+  o.inS = beamLines(s, 7); o.outS = beamLines(s, 7); o.inG = beamLines(s, 7); o.outG = beamLines(s, 7);
+  o.blue = svgEl("ellipse", { cx: 700, cy: 450, rx: 120, ry: 50, fill: "url(#bblue)", opacity: 0 }, s);
+  o.glow = svgEl("circle", { cx: 860, cy: 190, r: 120, fill: "url(#bglow)", opacity: 0 }, s);
+  o.uv = svgEl("g", { opacity: 0 }, s); o.uv.innerHTML = '<rect x="90" y="620" width="300" height="64" rx="32" fill="#8B4DFF"/><text x="240" y="664" text-anchor="middle" font-family="Inter" font-weight="900" font-size="30" fill="#FFFFFF">' + esc(sc.silver_tag || "eats only UV") + '</text>';
+  o.bt = svgEl("g", { opacity: 0 }, s); o.bt.innerHTML = '<rect x="545" y="620" width="300" height="64" rx="32" fill="#3E6BFF"/><text x="695" y="664" text-anchor="middle" font-family="Inter" font-weight="900" font-size="30" fill="#FFFFFF">' + esc(sc.gold_tag || "eats blue") + '</text>';
+  return o;
+}
+function drawBeam(o, sc, lt) {
+  const W = Array(7).fill("#FFFFFF");
+  const s0 = cueT(sc, sc.silver_cue, .4), u0 = cueT(sc, sc.uv_cue, s0 + 1), g0 = cueT(sc, sc.gold_cue, u0 + 2), b0 = cueT(sc, sc.blue_cue, g0 + .5);
+  const si = eo(prog(lt, s0 - .1, .4)), so = eo(prog(lt, s0 + .3, .5));
+  o.lamps[0].style.opacity = si > 0 ? 1 : 0;
+  setBeam(o.inS, o.src[0], o.hit[0], si, W); setBeam(o.outS, o.hit[0], o.out[0], so, SPECTRUM);
+  const uq = eb(prog(lt, u0, .4)); o.uv.style.opacity = clamp(uq * 1.5, 0, 1); o.uv.setAttribute("transform", "translate(0 " + ((1 - uq) * 30) + ")");
+  const gi = eo(prog(lt, g0 - .1, .4)), go = eo(prog(lt, g0 + .3, .5)), bq = eo(prog(lt, b0, .45));
+  o.lamps[1].style.opacity = gi > 0 ? 1 : 0;
+  setBeam(o.inG, o.src[1], o.hit[1], gi, W);
+  const cols = SPECTRUM.map((c, k) => k < 2 ? c : c);
+  setBeam(o.outG, o.hit[1], o.out[1], go, bq > 0 ? cols.map((c, k) => k < 3 ? mixHex(c, "#F5E04A", bq) : c) : W, k => k < 2 && bq > .5);
+  o.blue.style.opacity = bq > 0 ? (bq < 1 ? bq : .55 + .35 * Math.sin(lt * 7)) : 0;
+  o.glow.style.opacity = bq * (.8 + .2 * Math.sin(lt * 5));
+  const tq = eb(prog(lt, b0 + .1, .4)); o.bt.style.opacity = clamp(tq * 1.5, 0, 1); o.bt.setAttribute("transform", "translate(0 " + ((1 - tq) * 30) + ")");
+}
+
+function buildThermo(el, sc) {
+  const s = svgEl("svg", { viewBox: "0 0 936 760" }, el.querySelector(".vis"));
+  const o = { s, x: 170, yOf: (c) => 610 - (c + 60) * (520 / 160) };
+  const y = o.yOf;
+  s.innerHTML = '<defs><linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".45" stop-color="#C4CAD3"/><stop offset="1" stop-color="#6E7682"/></linearGradient></defs>' +
+    '<rect x="140" y="70" width="60" height="560" rx="30" fill="rgba(247,241,227,.08)" stroke="#CFE6FF" stroke-width="5"/><circle cx="170" cy="650" r="52" fill="url(#hg)" stroke="#CFE6FF" stroke-width="5"/>' +
+    '<rect x="158" y="' + y(20) + '" width="24" height="' + (650 - y(20)) + '" rx="12" fill="url(#hg)"/>' +
+    [100, 50, 0, -50].map(c => '<path d="M200 ' + y(c) + ' L222 ' + y(c) + '" stroke="#CFE6FF" stroke-width="4"/><text x="128" y="' + (y(c) + 10) + '" text-anchor="end" font-family="Inter" font-weight="700" font-size="26" fill="#B7AD98">' + c + '</text>').join("") +
+    '<path d="M200 ' + y(20) + ' L890 ' + y(20) + '" stroke="rgba(247,241,227,.45)" stroke-width="4" stroke-dasharray="12 10"/><text x="236" y="' + (y(20) + 36) + '" font-family="Inter" font-weight="800" font-size="26" fill="#F7F1E3" opacity=".85">' + esc(sc.room_label || "room temperature") + '</text>';
+  o.mk = svgEl("g", { opacity: 0 }, s);
+  o.mk.innerHTML = '<path d="M200 0 L250 -26 L250 26Z" fill="#FFE7A0"/><rect x="250" y="-34" width="330" height="68" rx="34" fill="#FFE7A0"/>';
+  o.mt = svgEl("text", { x: 415, y: 12, "text-anchor": "middle", "font-family": "Inter", "font-weight": 900, "font-size": 34, fill: "#1B120C" }, o.mk);
+  o.ml = svgEl("text", { x: 415, y: -50, "text-anchor": "middle", "font-family": "Inter", "font-weight": 800, "font-size": 24, fill: "#FFE7A0" }, o.mk);
+  o.block = svgEl("g", {}, s);
+  o.block.innerHTML = '<path d="M620 440 L780 440 L820 400 L660 400Z" fill="#E6EAF0"/><rect x="620" y="440" width="160" height="150" fill="url(#hg)"/><path d="M780 440 L820 400 L820 550 L780 590Z" fill="#7D848E"/><path d="M640 460 L700 460" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity=".7"/>';
+  o.pool = svgEl("g", { opacity: 0 }, s);
+  o.pool.innerHTML = '<ellipse cx="720" cy="590" rx="170" ry="40" fill="url(#hg)"/><ellipse cx="680" cy="578" rx="60" ry="10" fill="#FFFFFF" opacity=".8"/>';
+  o.drops = Array.from({ length: 5 }, () => svgEl("ellipse", { rx: 12, ry: 16, fill: "url(#hg)", opacity: 0 }, s));
+  o.hg = svgEl("text", { x: 720, y: 385, "text-anchor": "middle", "font-family": "Inter", "font-weight": 800, "font-size": 34, fill: "#F7F1E3" }, s); o.hg.textContent = sc.metal_label || "Mercury";
+  o.liq = svgEl("g", { opacity: 0 }, s);
+  o.liq.innerHTML = '<rect x="590" y="650" width="260" height="76" rx="38" fill="#9FE4FF"/><text x="720" y="701" text-anchor="middle" font-family="Inter" font-weight="900" font-size="40" fill="#0B1A22">' + esc(sc.liquid_label || "LIQUID!") + '</text>';
+  return o;
+}
+function drawThermo(o, sc, lt) {
+  const h0 = cueT(sc, sc.hot_cue, .6), c0 = cueT(sc, sc.cold_cue, h0 + 2), l0 = cueT(sc, sc.liquid_cue, c0 + 1.2);
+  const hq = eb(prog(lt, h0 - .1, .45)), cq = eo(prog(lt, c0 - .1, .9));
+  const temp = 82 - (82 + 39) * cq;
+  o.mk.style.opacity = clamp(hq * 1.5, 0, 1);
+  o.mk.setAttribute("transform", "translate(" + ((1 - clamp(hq, 0, 1)) * 60) + " " + o.yOf(temp) + ")");
+  o.mt.textContent = "melts at " + Math.round(temp) + " °C";
+  o.ml.textContent = cq < .5 ? (sc.hot_label || "without relativity") : (sc.cold_label || "real mercury");
+  const mq = clamp((cq - .55) / .45, 0, 1), m2 = eo(prog(lt, c0 + .6, 1));
+  const melt = Math.max(mq * .3, m2);
+  o.block.setAttribute("transform", "translate(720 590) scale(" + (1 + .25 * melt) + " " + Math.max(.05, 1 - melt) + ") translate(-720 -590)");
+  o.block.style.opacity = melt < .95 ? 1 : 0;
+  o.pool.style.opacity = clamp(melt * 1.3, 0, 1);
+  o.pool.setAttribute("transform", "translate(720 590) scale(" + (.4 + .6 * melt + .03 * Math.sin(lt * 5) * melt) + " 1) translate(-720 -590)");
+  o.drops.forEach((d, k) => { const u = prog(lt, c0 + .7 + k * .12, .6); d.setAttribute("cx", 650 + k * 34); d.setAttribute("cy", 430 + 150 * u * u); d.style.opacity = u > 0 && u < 1 ? 1 : 0; });
+  const lq = eb(prog(lt, l0, .45)); o.liq.style.opacity = clamp(lq * 1.5, 0, 1); o.liq.setAttribute("transform", "translate(720 688) scale(" + (.4 + .6 * lq) + ") translate(-720 -688)");
+}
+
 function render(t) {
   const T = R.duration;
   document.querySelector("#bar i").style.width = (clamp(t / T, 0, 1) * 100) + "%";
@@ -973,6 +1144,7 @@ function render(t) {
         const enterX = (1 - q) * (side || 1) * 520, enterY = side === 0 ? (1 - q) * 400 : 0;
         const bob = Math.sin(t * 2.1 + x.ph) * 7, sway = Math.sin(t * 1.3 + x.ph) * 1.2;
         const st = charState(x.c.who, x.c, s.sc, t, lt, x.ph);
+        if (x.c.silver_cue) { const c0 = cueT(s.sc, x.c.silver_cue, null); if (c0 != null) { const u = lt - c0 + .05; let v = 0; if (u > 0 && u < 1.7) { v = u < .18 ? u / .18 : (u < 1.25 ? 1 : 1 - (u - 1.25) / .45); if (u < .45) v *= (Math.sin(u * 55) > 0 ? 1 : .3); } st.silver = clamp(v, 0, 1); } }
         const tk = st.open > 0 ? Math.sin(t * 9) * 5 : 0;
         const pin = clamp(prog(lt, .05 + k * .12, .55), 0, 1);
         const hopIn = wasHere ? 0 : -Math.abs(Math.sin(pin * Math.PI * 2)) * 70 * (1 - pin);
@@ -1004,7 +1176,7 @@ function render(t) {
       else { s.num.parentNode.style.opacity = s.sc.sub_after ? 1 : clamp(wq * 1.5, 0, 1); s.num.parentNode.style.transform = "scale(" + (s.sc.sub_after ? (1 + .1 * (1 - eo(prog(lt, nc - .12, .35)))) : (.6 + .4 * wq)) + ")"; s.num.textContent = fmt(s.sc.value * q, s.sc.decimals || 0, s.sc.prefix, s.sc.suffix); } if (s.sc.sub_after) { const sb = s.el.querySelector(".num-sub"); if (sb) { const sq = eo(prog(lt, nc + .9, .45)); sb.style.opacity = sq; sb.style.transform = "translateY(" + ((1 - sq) * 30) + "px)"; } } const bq = clamp((lt - nc - 1.3) / .3, 0, 1); s.num.style.transform = "scale(" + (1 + .12 * Math.sin(Math.PI * bq)) + ")"; s.num.style.transformOrigin = "0 60%"; }
     if (s.delta) { const q = eb(prog(lt, 1.4, .5)); s.delta.style.opacity = clamp(q, 0, 1); s.delta.style.transform = "scale(" + (.6 + .4 * q) + ")"; }
     if (s.arc) { const f = (clamp(s.sc.score, -2, 2) + 2) / 4; const q = eo(prog(lt, .2, 1.4)); s.arc.style.strokeDashoffset = 1131 * (1 - f * q); const ang = -90 + 180 * f; const nq = eb(prog(lt, .2, 1.6)); s.needle.style.transform = "rotate(" + (-90 + (ang + 90) * nq) + "deg)"; }
-    if (s.vis) ({ collide: drawCollide, earth: drawEarth, cube: drawCube, wire: drawWire, hammer: drawHammer, light: drawLight, xray: drawXray, versus: drawVersus, ageing: drawAgeing, shield: drawShield, flask: drawFlask, dig: drawDig, scales: drawScales, roots: drawRoots, leafzoom: drawLeafZoom, treemap: drawTreeMap, route: drawRoute, rain: drawRain, drop: drawDrop, words: drawWords, balance: drawBalance, pie: drawPie })[s.sc.type](s.vis, s.sc, lt);
+    if (s.vis) ({ collide: drawCollide, earth: drawEarth, cube: drawCube, wire: drawWire, hammer: drawHammer, light: drawLight, xray: drawXray, versus: drawVersus, ageing: drawAgeing, shield: drawShield, flask: drawFlask, dig: drawDig, scales: drawScales, roots: drawRoots, leafzoom: drawLeafZoom, treemap: drawTreeMap, route: drawRoute, rain: drawRain, drop: drawDrop, words: drawWords, balance: drawBalance, pie: drawPie, family: drawFamily, atom: drawAtom, beam: drawBeam, thermo: drawThermo })[s.sc.type](s.vis, s.sc, lt);
     if (s.nodes && s.nodes.length) {
       const N = s.sc.nodes, times = N.map(n => n.cue ? cueT(s.sc, n.cue, null) : null);
       const first = times[0] != null ? times[0] : .3; let last = first; times.forEach(x => { if (x != null) last = Math.max(last, x); });

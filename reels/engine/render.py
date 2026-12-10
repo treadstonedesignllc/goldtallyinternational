@@ -355,6 +355,36 @@ def sfx_events(script, words):
             f0 = _cue(s, words, s.get("full_cue"), .3)
             ev.append((st + f0, "pop")); ev.append((st + f0 + .8, "ding"))
             ev.append((st + _cue(s, words, s.get("part_cue"), f0 + 2.5), "impact"))
+        if t == "family":
+            g0 = _cue(s, words, s.get("gold_cue"), .2)
+            ev.append((st + g0, "pop"))
+            ev.append((st + _cue(s, words, s.get("silver_cue"), g0 + 1), "pop"))
+            ev.append((st + _cue(s, words, s.get("family_cue"), 2), "whoosh2"))
+            q0 = _cue(s, words, s.get("q_cue"), 3)
+            ev.append((st + q0 - .5, "pop")); ev.append((st + q0, "ding"))
+        if t == "atom":
+            if s.get("mode") == "shrink":
+                ev.append((st + _cue(s, words, s.get("heavy_cue"), 1.5), "pop"))
+                k0 = _cue(s, words, s.get("shrink_cue"), 3)
+                ev.append((max(0, st + k0 - 1.9), "riser")); ev.append((st + k0, "impact"))
+            else:
+                ev.append((st + _cue(s, words, s.get("core_cue"), .2), "impact"))
+                sp0 = _cue(s, words, s.get("speed_cue"), 2.5)
+                ev.append((st + sp0, "whoosh")); ev.append((st + sp0 + 1.1, "ding"))
+        if t == "beam":
+            s0 = _cue(s, words, s.get("silver_cue"), .4)
+            ev.append((st + s0, "whoosh2"))
+            u0 = _cue(s, words, s.get("uv_cue"), s0 + 1)
+            ev.append((st + u0, "pop"))
+            g0 = _cue(s, words, s.get("gold_cue"), u0 + 2)
+            ev.append((st + g0, "whoosh2"))
+            ev.append((st + _cue(s, words, s.get("blue_cue"), g0 + .5), "impact"))
+        if t == "thermo":
+            h0 = _cue(s, words, s.get("hot_cue"), .6)
+            ev.append((st + h0, "pop"))
+            c0 = _cue(s, words, s.get("cold_cue"), h0 + 2)
+            ev.append((st + c0, "whoosh"))
+            ev.append((st + _cue(s, words, s.get("liquid_cue"), c0 + 1.2), "ding"))
         if t == "statement" and s.get("art"):
             for k in range(3 if s["art"].get("type") == "seeds" else 2):
                 ev.append((st + .9 + k * .9, "pop"))

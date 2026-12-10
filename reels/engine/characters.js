@@ -114,9 +114,14 @@ function tallyArm(x0, y0, x1, y1, cx, cy) {
   return `<path d="M${x0} ${y0} Q${cx} ${cy} ${x1} ${y1}" stroke="${T.line}" stroke-width="15" fill="none" stroke-linecap="round"/>` +
     `<circle cx="${x1}" cy="${y1}" r="24" fill="${T.glove}" stroke="${T.line}" stroke-width="5"/><path d="M${x1 - 10} ${y1 - 18} q10 -8 20 0" stroke="${T.line}" stroke-width="4" fill="none" stroke-linecap="round" opacity=".5"/>`;
 }
+/* silver: 0..1 blends Tally's gold body towards plain silver (used on "without relativity, gold would look like silver") */
+function mixHex(a, b, q) { const p = (h) => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16)); const A = p(a), B = p(b); return "#" + A.map((v, k) => Math.round(v + (B[k] - v) * q).toString(16).padStart(2, "0")).join(""); }
+const SILVER = { gold: "#C9CED6", goldL: "#FFFFFF", goldD: "#7D848E", edge: "#5E646E", edgeD: "#3A3F47", ring: "#8A929E", hi: "#F2F4F7" };
 function coin(o) {
-  const { expr = "happy", blink = 0, open = 0, pose = "idle", t = 0, look = 0, tilt = 0 } = o;
-  const T = TALLY, w = Math.sin(t * 9) * 14, sw = Math.sin(t * 3.1) * 10;
+  const { expr = "happy", blink = 0, open = 0, pose = "idle", t = 0, look = 0, tilt = 0, silver = 0 } = o;
+  const sv = Math.max(0, Math.min(1, silver));
+  const T = sv > 0 ? Object.assign({}, TALLY, { gold: mixHex(TALLY.gold, SILVER.gold, sv), goldL: mixHex(TALLY.goldL, SILVER.goldL, sv), goldD: mixHex(TALLY.goldD, SILVER.goldD, sv), edge: mixHex(TALLY.edge, SILVER.edge, sv), edgeD: mixHex(TALLY.edgeD, SILVER.edgeD, sv) }) : TALLY;
+  const G = sv > 0 ? "s" : "", RING = mixHex("#C99A3A", SILVER.ring, sv), HI = mixHex("#FFE7A0", SILVER.hi, sv), w = Math.sin(t * 9) * 14, sw = Math.sin(t * 3.1) * 10;
   const L = {
     idle: tallyArm(64, 290, 36, 386, 26, 336), point: tallyArm(64, 290, 36, 386, 26, 336), hold: tallyArm(64, 290, 36, 386, 26, 336),
     wave: tallyArm(64, 290, 36, 386, 26, 336), think: tallyArm(64, 290, 36, 386, 26, 336),
@@ -131,16 +136,16 @@ function coin(o) {
   const shine = 0.35 + 0.25 * Math.sin(t * 2.2);
   const tail = `<path d="M290 398 Q340 404 ${372 + sw} ${446 + sw * .5} L${398 + sw} ${428 + sw * .5} Q360 386 306 382Z" fill="${T.scarf}"/><path d="M${372 + sw} ${446 + sw * .5} L${398 + sw} ${428 + sw * .5}" stroke="${T.trim}" stroke-width="7" stroke-linecap="round"/><path d="M296 404 Q330 430 ${340 + sw * .6} 474 L${362 + sw * .6} 470 Q350 420 310 392Z" fill="${T.scarfD}"/><path d="M${340 + sw * .6} 474 L${362 + sw * .6} 470" stroke="${T.trim}" stroke-width="7" stroke-linecap="round"/>`;
   return `<svg viewBox="-20 0 460 530" xmlns="http://www.w3.org/2000/svg"><defs>` +
-    `<radialGradient id="tg" cx=".36" cy=".3" r=".78"><stop offset="0" stop-color="${T.goldL}"/><stop offset=".48" stop-color="${T.gold}"/><stop offset="1" stop-color="${T.goldD}"/></radialGradient>` +
-    `<linearGradient id="te" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${T.edge}"/><stop offset="1" stop-color="${T.edgeD}"/></linearGradient></defs>` +
+    `<radialGradient id="tg${G}" cx=".36" cy=".3" r=".78"><stop offset="0" stop-color="${T.goldL}"/><stop offset=".48" stop-color="${T.gold}"/><stop offset="1" stop-color="${T.goldD}"/></radialGradient>` +
+    `<linearGradient id="te${G}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${T.edge}"/><stop offset="1" stop-color="${T.edgeD}"/></linearGradient></defs>` +
     `<ellipse cx="200" cy="514" rx="120" ry="12" fill="#000" opacity=".28"/>` +
     `<path d="M168 410 L160 488 M232 410 L240 488" stroke="${T.line}" stroke-width="16" stroke-linecap="round"/>` +
     `<path d="M118 498 Q120 476 160 478 L176 480 Q182 506 164 510 L124 510Q116 508 118 498Z" fill="${T.shoe}"/><path d="M118 506 L178 506" stroke="${T.trim}" stroke-width="7" stroke-linecap="round"/>` +
     `<path d="M282 498 Q280 476 240 478 L224 480 Q218 506 236 510 L276 510Q284 508 282 498Z" fill="${T.shoe}"/><path d="M222 506 L282 506" stroke="${T.trim}" stroke-width="7" stroke-linecap="round"/>` +
     `<g transform="rotate(${tilt} 200 300)">` + (L[pose] || L.idle) +
-    `<circle cx="212" cy="272" r="150" fill="url(#te)"/><circle cx="212" cy="272" r="146" fill="none" stroke="${T.edgeD}" stroke-width="7" stroke-dasharray="3 7"/>` +
-    `<circle cx="200" cy="262" r="146" fill="url(#tg)"/><circle cx="200" cy="262" r="146" fill="none" stroke="#FFE7A0" stroke-width="3" opacity=".6"/>` +
-    `<circle cx="200" cy="262" r="126" fill="none" stroke="#C99A3A" stroke-width="5" opacity=".75"/><circle cx="200" cy="262" r="118" fill="none" stroke="#FFF2C4" stroke-width="2" opacity=".4"/>` +
+    `<circle cx="212" cy="272" r="150" fill="url(#te${G})"/><circle cx="212" cy="272" r="146" fill="none" stroke="${T.edgeD}" stroke-width="7" stroke-dasharray="3 7"/>` +
+    `<circle cx="200" cy="262" r="146" fill="url(#tg${G})"/><circle cx="200" cy="262" r="146" fill="none" stroke="${HI}" stroke-width="3" opacity=".6"/>` +
+    `<circle cx="200" cy="262" r="126" fill="none" stroke="${RING}" stroke-width="5" opacity=".75"/><circle cx="200" cy="262" r="118" fill="none" stroke="#FFF2C4" stroke-width="2" opacity=".4"/>` +
     `<path d="M104 176 Q146 120 222 116" stroke="#FFF7D6" stroke-width="14" fill="none" stroke-linecap="round" opacity="${shine}"/>` +
     `<circle cx="138" cy="290" r="17" fill="#E8875A" opacity=".33"/><circle cx="262" cy="290" r="17" fill="#E8875A" opacity=".33"/>` +
     eyes(expr, 154, 246, 236, blink, look, 1.9) + brows(expr, 154, 246, 178) + mouth(expr, 200, 312, open, 50) +
