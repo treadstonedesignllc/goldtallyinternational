@@ -29,6 +29,7 @@ class Page(HTMLParser):
         super().__init__(convert_charrefs=True)
         self.links, self.ids, self.ld, self.meta, self.alts = [], set(), [], {}, []
         self.canonical, self.title, self.hreflang = None, "", []
+        self.lang = None
         self._in_ld = self._in_title = False
         self._skip = 0
         self._buf = []
@@ -36,6 +37,8 @@ class Page(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
+        if tag == "html":
+            self.lang = a.get("lang")
         if a.get("id"):
             self.ids.add(a["id"])
         if tag == "a" and a.get("name"):
@@ -139,9 +142,11 @@ def main():
     # sitemap
     sm = {}
     tree = ET.parse(os.path.join(ROOT, "sitemap.xml"))
-    ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+    ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9", "x": "http://www.w3.org/1999/xhtml"}
+    sm_alt = {}
     for u in tree.getroot().findall("s:url", ns):
         loc = u.find("s:loc", ns).text.strip()
+        sm_alt[loc] = sorted((x.get("hreflang"), x.get("href")) for x in u.findall("x:link", ns))
         lm = u.find("s:lastmod", ns)
         lm = lm.text.strip() if lm is not None else None
         if loc in sm:
@@ -216,7 +221,25 @@ def main():
                 inbound[tgt] += 1
             if frag and f.endswith(".html") and tgt in pages and frag not in pages[tgt].ids and (tgt, frag) not in JS_FRAGMENTS:
                 problems.append(f"broken fragment on {u}: {href}")
-        # hreflang
+        # hreflang: self-reference, x-default, html lang, sitemap agreement
+        if pg.hreflang:
+            langs = [l for l, _ in pg.hreflang]
+            if len(langs) != len(set(langs)):
+                problems.append(f"hreflang duplicate language on {u}")
+            if "x-default" not in langs:
+                problems.append(f"hreflang without x-default on {u}")
+            self_l = [l for l, h in pg.hreflang if urlparse(h).path == u and l != "x-default"]
+            if not self_l:
+                problems.append(f"hreflang without self-reference on {u}")
+            elif pg.lang and pg.lang.split("-")[0].lower() != self_l[0].split("-")[0].lower():
+                problems.append(f"html lang {pg.lang} differs from own hreflang {self_l[0]} on {u}")
+            for l, h in pg.hreflang:
+                if not h.startswith(BASE + "/"):
+                    problems.append(f"hreflang not absolute canonical URL on {u}: {h}")
+            if BASE + u in sm_alt and sm_alt[BASE + u] != sorted(pg.hreflang):
+                problems.append(f"sitemap xhtml:link differs from page hreflang: {u}")
+        elif sm_alt.get(BASE + u):
+            problems.append(f"sitemap has xhtml:link but page has no hreflang: {u}")
         for lang, href in pg.hreflang:
             tp = urlparse(href).path
             if tp not in pages:
@@ -270,6 +293,15 @@ def main():
                         problems.append(f"Article missing {k} on {u}")
                 if len(art.get("headline", "")) > 110:
                     problems.append(f"Article headline over 110 chars on {u}")
+
+    # price figures without JavaScript (A34 request): USD board must carry a "$" figure
+    usd = os.path.join(ROOT, "gold-price", "usd", "index.html")
+    if os.path.exists(usd):
+        h = open(usd, encoding="utf-8").read()
+        if not re.search(r'data-o="g">\$[0-9][0-9,]*\.?[0-9]*<', h):
+            problems.append("no-JS price: /gold-price/usd/ board has no $ figure (shows placeholder)")
+    else:
+        problems.append("missing page: /gold-price/usd/")
 
     for t, us in titles.items():
         if len(us) > 1:
