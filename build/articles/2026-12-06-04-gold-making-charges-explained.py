@@ -8,10 +8,19 @@ _q = [
 ]
 _mrows = [[n, money(v), f"{v / _mgv * 100:.1f}%", money(v / _mw)] for n, v in _q]
 
-guide("gold-making-charges-explained", "Gold making charges explained: how to compare quotes", "Making charges",
-      "What gold making charges are, the four ways jewellers quote them, how wastage works, how tax is added, and how to turn any quote into a number you can compare.",
+_mp = 0.12
+_mf = [
+    ["Percentage of gold value", "Weight × rate × making %", f"20 g × {money(g(22))} × 12% = {money(_mgv * _mp)}"],
+    ["Amount per gram", "Weight × charge per gram", f"20 g × {money(9.0)} = {money(_mw * 9.0)}"],
+    ["Flat amount per piece", "The quoted amount", f"{money(200.0)}"],
+    ["Wastage plus labour", "(Weight × wastage % × rate) + labour", f"(20 g × 8% × {money(g(22))}) + (20 g × {money(4.0)}) = {money(_mgv * 0.08 + _mw * 4.0)}"],
+]
+
+guide("gold-making-charges-explained", "Gold making charges: how to calculate and compare", "Making charges",
+      "How to calculate gold making charges: the four ways jewellers quote them, the formula for each, how wastage and tax are added, and how to compare quotes.",
       "bill", 8, EX + f'''
-<p><strong>The making charge is what a jeweller charges for turning gold into a piece of jewellery.</strong> It covers design, labour, finishing and the jeweller's margin, and it is added on top of the value of the gold. Because shops quote it in different ways, the easiest way to compare is to convert every quote into a percentage of the gold value, or into an amount per gram.</p>
+<p><strong>The making charge is what a jeweller charges for turning gold into a piece of jewellery.</strong> It covers design, labour, finishing and the jeweller's margin, and it is added on top of the value of the gold. To calculate it, multiply the gold value (weight × the day's rate for the karat) by the making percentage, or multiply the weight by the charge per gram. To compare shops, convert every quote into one figure: a percentage of the gold value, or an amount per gram.</p>
+<p><strong>Price of a piece = (weight × gold rate) + making charge + stones + tax.</strong></p>
 
 <h2>What you pay for in a piece of jewellery</h2>
 <p>A jewellery bill has up to four parts:</p>
@@ -23,7 +32,7 @@ guide("gold-making-charges-explained", "Gold making charges explained: how to co
 </ol>
 <p>The gold value is close to the same in every shop on a given day. The making charge is where prices differ most. Our guide on <a href="/guides/how-jewellery-prices-are-calculated/">how jewellery prices are calculated</a> walks through a full bill.</p>
 
-<h2>The four ways making charges are quoted</h2>
+<h2>How do jewellers quote making charges?</h2>
 <ul>
 <li><strong>Percentage of gold value.</strong> Common in India and Bangladesh. The charge rises and falls with the gold price.</li>
 <li><strong>Amount per gram.</strong> Common in the Gulf for plain gold. Easy to compare across weights.</li>
@@ -31,7 +40,12 @@ guide("gold-making-charges-explained", "Gold making charges explained: how to co
 <li><strong>Wastage plus labour.</strong> Some South Asian jewellers add a "wastage" percentage, said to cover gold lost while making the piece, plus a labour charge. Wastage is charged at the gold rate, so it works like extra gold weight on the bill.</li>
 </ul>
 
-<h2>Turning quotes into one number</h2>
+<h2>How to calculate making charges on gold</h2>
+<p>Each way of quoting has its own formula. The examples use a 20 g 22K piece at the example 22K rate of {money(g(22))} per gram.</p>
+{tbl(["Quoted as", "Formula", "Example"], _mf, "Making charge formulas with a 20 g 22K example")}
+<p>Wastage is charged at the gold rate, so 8% wastage on 20 g is the same as paying for 1.6 g of extra gold. Read it as extra weight, then add the labour charge on top.</p>
+
+<h2>How to compare two making charge quotes</h2>
 <p>Take a 20 g 22K necklace. At the example price its gold value is {money(_mgv)}. Here is how four common quotes compare once converted:</p>
 {tbl(["Quote", "Making charge", "As % of gold value", "Per gram"], _mrows, "Comparing making charge quotes on a 20 g 22K piece")}
 <p>The quote that sounds smallest is not always the cheapest. Converting each one takes a minute, and the <a href="/tools/jewellery-price-calculator/">jewellery price calculator</a> does it for you: enter the weight, karat and the making charge in any of these forms.</p>
@@ -45,15 +59,16 @@ guide("gold-making-charges-explained", "Gold making charges explained: how to co
 <li><strong>Coins and bars:</strong> these carry a small premium rather than a making charge, which is why they cost much less over the gold value than jewellery.</li>
 </ul>
 
-<h2>How tax is added</h2>
-<p>Tax rules differ by country, so check the invoice and confirm the current rate locally.</p>
-<ul>
-<li><strong>UAE:</strong> 5% VAT applies to the full price of jewellery, including the making charge. Visitors can claim most of it back at departure. See <a href="/guides/how-to-buy-gold-in-dubai/">how to buy gold in Dubai</a>.</li>
-<li><strong>India:</strong> GST on the retail sale of jewellery is 3%. Guidance from India's GST Council says the 3% applies to the whole transaction value, whether or not the making charge is shown separately. The 5% rate often quoted applies to job work, where you give gold to a jeweller and pay only for making it.</li>
-<li><strong>Elsewhere:</strong> many countries apply their standard VAT or sales tax to jewellery, while investment gold bars and coins may be exempt.</li>
-</ul>
+<h2>Is tax charged on making charges?</h2>
+<p>In most countries, yes: the tax is worked out on the whole price of the piece, making charge included. The rules differ by country and change with budgets, so check the invoice and confirm the current rate locally.</p>
+{tbl(["Country", "Tax on gold jewellery", "Does it cover the making charge?"], [
+    ["India", "GST 3% on a retail sale of jewellery", "Yes. GST is 3% of the total transaction value, whether the making charge is shown separately or not (CBIC FAQ). A registered job worker who only makes a piece from gold you supply charges 5% GST on the job charges."],
+    ["United Arab Emirates", "VAT 5%", "Yes. VAT applies to the full price of jewellery. Visitors can claim most of it back when they leave."],
+    ["Bangladesh", "Fixed VAT of Tk 2,500 per bhori (vori) on gold, from June 2026", "No separate VAT line on gold: since 18 June 2026 BAJUS prices include VAT and jewellers may not collect it separately. Making charges vary by design and are added to the price."]],
+    "How tax is applied to gold jewellery and making charges")}
+<p>India's GST Council kept the 3% rate for gold and jewellery at its September 2025 meeting, Business Standard reported. Bangladesh's flat VAT replaced the earlier 5% VAT on gold, diamonds and silver in the revised Finance Bill of June 2026, The Daily Star reported. For the UAE rules and the tourist refund, see <a href="/guides/how-to-buy-gold-in-dubai/">how to buy gold in Dubai</a>; for Bangladesh, <a href="/guides/how-to-buy-gold-in-bangladesh/">how to buy gold in Bangladesh</a>. Many other countries apply their standard VAT or sales tax to jewellery, while investment gold bars and coins are often taxed differently or exempt.</p>
 
-<h2>Making charges when you sell</h2>
+<h2>Do you get making charges back when you sell gold?</h2>
 <p>When you sell or exchange jewellery, you are paid for the gold, not for the making charge. A buyer values the piece on its gold content and deducts a margin. This is why jewellery with a high making charge loses more value at resale than coins or bars, and why it is worth keeping the making charge low on pieces you think of as savings. <a href="/guides/how-to-buy-gold-jewellery-as-an-investment/">Is gold jewellery a good investment?</a> works through what a piece returns after these costs. Read <a href="/guides/how-to-sell-gold-safely/">how to sell gold safely</a> before you sell.</p>
 
 <h2>Questions to ask before you buy</h2>
@@ -64,10 +79,17 @@ guide("gold-making-charges-explained", "Gold making charges explained: how to co
 <li>Does the weight include stones or beads?</li>
 <li>What will you deduct if I exchange or sell this piece back to you?</li>
 </ul>''',
-      faqs=[("What is a normal making charge for gold jewellery?", "It depends on the design, weight and shop. Plain machine made pieces carry low charges and handmade or branded pieces carry higher ones. Compare quotes as a percentage of the gold value."),
+      faqs=[("How do I calculate making charges on gold?", "For a percentage quote, multiply the gold value (weight × the day's rate for the karat) by the percentage. For a per gram quote, multiply the weight by the charge per gram. Add wastage, if any, as extra weight at the gold rate, then add tax."),
+            ("What is a normal making charge for gold jewellery?", "It depends on the design, weight and shop. Plain machine made pieces carry low charges and handmade or branded pieces carry higher ones. Compare quotes as a percentage of the gold value."),
             ("Is the making charge refunded when I sell gold?", "No. Buyers pay for the gold content only, so the making charge is not recovered when you sell."),
             ("What is wastage in gold jewellery?", "Some jewellers add a wastage percentage, charged at the gold rate, to cover gold said to be lost in making the piece. It works like extra weight on the bill."),
-            ("Is GST on making charges 5% in India?", "For a retail sale of jewellery, GST is 3% of the whole transaction value, including the making charge. The 5% rate applies to job work, where you supply the gold and pay only for making.")],
+            ("Is GST on making charges 5% in India?", "For a retail sale of jewellery, GST is 3% of the whole transaction value, including the making charge. The 5% rate applies to job work, where a registered job worker makes a piece from gold you supply and charges GST on the job charges only."),
+            ("Is VAT charged on making charges in Bangladesh?", "Since 18 June 2026, BAJUS gold prices include a fixed VAT of Tk 2,500 per bhori, and jewellers may not collect VAT separately on gold. Making charges vary by design and are added to the price. Confirm the current rule with the National Board of Revenue."),
+            ("Do gold coins and bars have making charges?", "They carry a premium over the gold value instead, which is usually much smaller than the making charge on jewellery.")],
       tools=[("/tools/jewellery-price-calculator/", "Jewellery Price Calculator"), ("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/gold-price/22k/", "22K gold price today")],
       keyfigs=[("UAE VAT", "5% of full price"), ("India GST", "3% of full price"), ("Making charge", "Not paid back on sale")],
-      date="2026-12-06")
+      date="2026-12-06", updated="2026-12-10",
+      sources=[("Central Board of Excise and Customs: GST sectoral FAQ, Gems and Jewellery (Q7, 3% on total value; Q8, 5% on job charges)", "https://gstcouncil.gov.in/sites/default/files/2024-02/sectoral-fq-gems-jewellery.pdf"),
+               ("Business Standard (PTI), 4 September 2025: GST rate for jewellery unchanged at 3%", "https://www.business-standard.com/industry/news/gst-rate-for-jewellery-unchanged-at-3-pc-but-industry-sees-indirect-gains-125090401225_1.html"),
+               ("The Daily Star, 30 June 2026: Govt fixes flat VAT on gold, diamonds, silver", "https://www.thedailystar.net/business/news/govt-fixes-flat-vat-gold-diamonds-silver-4212521"),
+               ("UNB, 18 June 2026: Gold ornament prices fall as BAJUS adopts new VAT-inclusive pricing system", "https://unb.com.bd/category/Business/gold-ornament-prices-fall-as-bajus-adopts-new-vat-inclusive-pricing-system/188524")])

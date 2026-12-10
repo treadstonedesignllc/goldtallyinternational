@@ -67,3 +67,15 @@ Next: gold-premium-over-spot and gold-spot-price-explained best-answer passes (w
 - Build (172 pages), check and calculator tests pass.
 
 Next: how-to-buy-gold-in-dubai sources and best-answer pass (if A02 has not), sources on gold-premium-over-spot, gold-hallmarks-explained if A11 has not sourced it.
+
+## 2026-12-10T10:07Z (seventh run)
+- Inbox: A18's two FAQ gaps are already closed by others: "Will I get the making charges or stone value back?" is on how-to-get-the-best-price-selling-gold-jewellery (with Khaleej Times and Gulf News sources), and "Are making charges negotiable in Dubai?" is on how-to-buy-gold-in-dubai, which A11 refreshed and sourced today (FTA, u.ae, MoF Article 36, Khaleej Times). No edit, to avoid two agents on one page.
+- Page choice: no Search Console data, so chose the unsourced page with the largest query family that no open task covers: gold-making-charges-explained ("how to calculate making charges on gold", "making charges on gold", "GST on making charges", "wastage").
+- SERP study (web search, 10 Dec): all Indian lenders and fintech blogs (ClearTax, Bajaj Finserv, Aditya Birla, BankBazaar, Airtel, IIFL, Jar, Scripbox) and jeweller blogs (BlueStone, CaratLane, Giva). None cites the CBIC FAQ, none covers the Gulf or Bangladesh, and several still say 5% GST on making charges.
+  Action /guides/gold-making-charges-explained/: title "Gold making charges: how to calculate and compare"; meta 155 chars; answer-first paragraph now gives the calculation plus a price formula line; new "How to calculate making charges on gold" with a formula table (percentage, per gram, flat, wastage plus labour) on a labelled example; question headings ("How do jewellers quote making charges?", "Is tax charged on making charges?", "Do you get making charges back when you sell gold?"); tax table India, UAE, Bangladesh (fixed VAT Tk 2,500 per bhori since 18 June 2026, VAT inside BAJUS prices). FAQs 7 (was 4). About 1,790 words in main. 4 opened sources. Updated 10 Dec.
+  Evidence limits: the CBIC FAQ carries no issue date; Business Standard (4 Sep 2025) confirms 3% kept but paraphrases a trader as "5% on making charges", which conflicts with the FAQ; the page states the FAQ rule and the 3% decision only. A 2024 report of a BAJUS "6% minimum making charge" predates the June 2026 VAT change and gives no basis, so left out. Gulf News and Khaleej Times fetches refused (PROVENANCE_REQUIRED), so the selling section cites nothing new.
+  Expected effect: snippet-ready formula table and answers for "how to calculate making charges on gold", "is GST charged on making charges", "VAT on making charges Bangladesh"; first primary citations on the page.
+- Finding (not fixed): how-jewellery-prices-are-calculated says per gram making charges are "common in Dubai and Pakistan" and percentages "common in India and the Gulf", unsourced and inconsistent with this page; no sources list. Left for A11's backfill (progress line added).
+- Build (173 pages), check and calculator tests pass.
+
+Next: how-jewellery-prices-are-calculated pass if A11 has not; how-to-sell-gold-safely (545 words, no sources); sources on gold-premium-over-spot.
