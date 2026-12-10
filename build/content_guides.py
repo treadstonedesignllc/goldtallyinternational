@@ -374,13 +374,13 @@ guide("is-gold-cheaper-in-dubai", "Is gold cheaper in Dubai?", "Gold in Dubai",
 <p>A gram of pure gold in Dubai and a gram in Mumbai, Karachi or London are worth the same at the international spot price. Converted at the same exchange rate, the spot-based figures match. That is why Gold Tally International's <a href="/tools/dubai-vs-home-gold-price/">Dubai vs Home</a> tool shows spot-based values separately from estimated retail prices: the first part is the same metal at the same price, and the second part is where the real differences live.</p>
 <h2>Where the savings come from</h2>
 <ul><li><strong>Duty and local premiums.</strong> Some countries add customs duty and other levies on imported gold, which lifts every local price. India is the best-known example.</li>
-<li><strong>Tax.</strong> The UAE charges 5% VAT on jewellery. That is lower than the UK's 20% or Saudi Arabia's 15%. Investment gold of 99% purity or higher is zero rated in the UAE.</li>
+<li><strong>Tax.</strong> The UAE charges 5% VAT on jewellery. That is lower than the UK's 20% or Saudi Arabia's 15%. Investment gold of 99% purity or higher, in a form traded in global bullion markets, is zero rated in the UAE under Article 36 of the VAT Executive Regulation.</li>
 <li><strong>Competition on making charges.</strong> Hundreds of retailers in the Gold Souk and malls compete on making charges, which are often quoted per gram and can be negotiated.</li>
-<li><strong>Published daily rates.</strong> Retail rates for 24K, 22K, 21K and 18K are published each day by the Dubai Gold and Jewellery Group, which makes the base gold price easy to check.</li></ul>
+<li><strong>Published daily rates.</strong> Retail rates for 24K, 22K, 21K and 18K, and for 14K since 29 November 2025, are published each day by the Dubai Jewellery Group (often called the Dubai Gold and Jewellery Group), which makes the base gold price easy to check.</li></ul>
 <h2>The costs that can cancel the saving</h2>
 <ul><li><strong>Customs at home.</strong> Your home country may limit how much jewellery you can bring in duty free, and charge duty above that. Allowances depend on your residency and how long you have been abroad. Check before you travel: our guides cover <a href="/guides/dubai-gold-customs-allowance/">the UAE declaration rule</a> and the allowances for <a href="/guides/bringing-gold-to-india-from-abroad/">India</a>, <a href="/guides/bringing-gold-to-bangladesh/">Bangladesh</a> and <a href="/guides/bringing-gold-to-pakistan/">Pakistan</a>.</li>
 <li><strong>Exchange and card fees.</strong> A card foreign transaction fee or a poor exchange rate can take 2% to 4% off any saving. Pay in dirhams, not in your home currency, at the terminal.</li>
-<li><strong>VAT refunds are partial.</strong> Visitors may reclaim VAT through the UAE tourist refund scheme, subject to its conditions and a processing fee. Do not assume the full 5% comes back.</li>
+<li><strong>VAT refunds are partial.</strong> Visitors may reclaim VAT through the UAE tourist refund scheme on purchases of at least AED 250 before VAT, validated within 90 days. The Federal Tax Authority deducts 13% of the VAT plus AED 3.60 per transaction, so on AED 10,000 of jewellery the AED 500 of VAT returns as AED 431.40, about 4.3% of the price. Do not assume the full 5% comes back.</li>
 <li><strong>Making charges on intricate work.</strong> Heavy, handmade pieces can carry high making charges anywhere.</li></ul>
 <h2>Comparing properly</h2>
 <ol class="steps-list"><li>Pick a specific piece: karat and weight.</li>
@@ -392,10 +392,14 @@ guide("is-gold-cheaper-in-dubai", "Is gold cheaper in Dubai?", "Gold in Dubai",
 <h2>Bars and coins</h2>
 <p>For 24K bars and coins, Dubai's advantage is usually smaller and comes down to the premium over spot and any duty at home. Buy from established dealers, keep the invoice, and check the refiner's mark and serial number on bars.</p>''',
       faqs=[("Is Dubai gold real?", "Gold sold by established retailers in Dubai is tested and stamped with its purity. Buy from recognised shops, ask for an itemised invoice and check the hallmark."),
-            ("Is there VAT on gold in Dubai?", "5% VAT applies to gold jewellery in the UAE. Investment gold of 99% purity or higher is zero rated. Visitors may reclaim part of the VAT on eligible purchases through the tourist refund scheme."),
+            ("Is there VAT on gold in Dubai?", "5% VAT applies to gold jewellery in the UAE. Investment gold of 99% purity or higher is zero rated. Visitors may reclaim most of the VAT on purchases of at least AED 250 before VAT through the tourist refund scheme, after a deduction of 13% of the VAT plus AED 3.60 per transaction."),
             ("How much gold can I take home from Dubai?", "That depends on your home country's customs rules, not the UAE's. Check your customs authority's allowance for jewellery and bullion before you buy.")],
       tools=[("/tools/dubai-vs-home-gold-price/", "Dubai vs Home"), ("/gold-price/aed/", "Gold rate in Dubai"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator")],
-      keyfigs=[("UAE VAT on jewellery", "5%"), ("Investment gold, 99%+", "Zero rated")])
+      keyfigs=[("UAE VAT on jewellery", "5%"), ("Investment gold, 99%+", "Zero rated")],
+      updated="2026-12-10",
+      sources=[("Federal Tax Authority: VAT refund for tourists", "https://tax.gov.ae/en/services/tourist.vat.refunds.aspx"),
+               ("Ministry of Finance: Cabinet Decision No. 52 of 2017 on the Executive Regulation of the VAT Decree-Law, with amendments (Article 36)", "https://mof.gov.ae/wp-content/uploads/2026/10/Cabinet-Decision-No.-52-of-2017-of-the-Executive-Regulation-of-Federal-Decree-Law-No-8-of-2017-and-its-amendments_En.pdf"),
+               ("Khaleej Times: 14K gold price revealed for first time in Dubai, Dubai Jewellery Group rates (29 November 2025)", "https://www.khaleejtimes.com/uae-14k-gold-price-revealed-for-first-time-in-dubai")])
 
 # 8 ---------------------------------------------------------------
 sell_steps = [

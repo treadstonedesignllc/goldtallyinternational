@@ -13,7 +13,7 @@ guide("gold-etfs-explained", "Gold ETFs explained: how to invest in gold without
 <li>Each share represents a small, set amount of gold, which falls slowly over time as the yearly fee is paid out of the gold.</li>
 <li>Shares trade on the exchange during market hours, so the price moves with the gold price through the day.</li>
 </ol>
-<p>The World Gold Council groups physically backed ETFs, exchange traded commodities (ETCs) and similar products as exchange traded vehicles that invest in gold bullion.</p>
+<p>The World Gold Council tracks the holdings and flows of more than 100 physically backed gold ETFs and similar products worldwide, such as exchange traded commodities (ETCs), and counts their purchases as a source of gold demand.</p>
 
 <h2>Not every gold fund holds gold</h2>
 <ul>
@@ -48,7 +48,7 @@ guide("gold-etfs-explained", "Gold ETFs explained: how to invest in gold without
 </ol>
 
 <h2>Gold ETFs in India</h2>
-<p>In India, gold ETFs are regulated by SEBI and trade on the stock exchanges, and gold mutual funds let you invest small regular amounts. In November 2025, SEBI separately cautioned that "digital gold" sold on apps is not a security and sits outside its oversight, and pointed investors towards regulated products such as gold ETFs and electronic gold receipts. Read <a href="/guides/how-to-buy-gold-online-safely/">buying gold online safely</a> for more. If you hold Reserve Bank of India sovereign gold bonds, our guide to <a href="/guides/how-to-redeem-sovereign-gold-bonds/">SGB redemption</a> explains maturity, early redemption and tax.</p>
+<p>In India, gold ETFs are regulated by SEBI and trade on the stock exchanges, and gold mutual funds let you invest small regular amounts. On 8 November 2025, SEBI cautioned that "digital gold" products sold on online platforms are neither notified as securities nor regulated as commodity derivatives, so they operate outside its oversight. It named gold ETFs offered by mutual funds, electronic gold receipts traded on stock exchanges and exchange traded commodity derivatives as the gold products it does regulate, the Press Trust of India reported. Read <a href="/guides/how-to-buy-gold-online-safely/">buying gold online safely</a> for more. If you hold Reserve Bank of India sovereign gold bonds, our guide to <a href="/guides/how-to-redeem-sovereign-gold-bonds/">SGB redemption</a> explains maturity, early redemption and tax.</p>
 
 <h2>Tax</h2>
 <p>Gold ETFs are taxed differently from physical gold in many countries, and the rules change. Some countries tax gains on gold funds at higher rates than on shares. Check current rules with your tax authority or adviser. In the United States, gold and some gold funds can also be held inside an individual retirement account under IRS rules; see <a href="/guides/how-to-hold-gold-in-an-ira/">gold IRA rules</a>.</p>
@@ -59,4 +59,7 @@ guide("gold-etfs-explained", "Gold ETFs explained: how to invest in gold without
             ("Is a gold ETF safer than holding gold?", "It removes the risk of theft or fakes at home but adds reliance on the fund, the custodian and your broker. The risks are different, not absent.")],
       tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/gold-savings-planner/", "Gold Savings Planner"), ("/gold-price/", "Live gold price today")],
       keyfigs=[("Main fee", "Expense ratio"), ("Trading", "Market hours"), ("Check first", "Physically backed?")],
-      date="2026-12-06", cat="howto")
+      date="2026-12-06", updated="2026-12-10", cat="howto",
+      sources=[("World Gold Council: Gold ETFs, holdings and flows", "https://www.gold.org/goldhub/data/gold-etfs-holdings-and-flows"),
+               ("All India Radio News: SEBI warns investors against unregulated digital gold schemes (8 November 2025)", "https://www.newsonair.gov.in/sebi-warns-investors-against-unregulated-digital-gold-schemes"),
+               ("Business Standard (PTI): Sebi warns against investing in digital gold (8 November 2025)", "https://www.business-standard.com/markets/news/sebi-warns-against-investing-in-digital-gold-says-it-may-contain-risks-125110801211_1.html")])

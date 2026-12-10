@@ -38,16 +38,16 @@ guide("fed-rate-decision-and-gold", "How Fed rate decisions affect the gold pric
 </ul>
 
 <h2>What the long run data shows</h2>
-<p>The WGC studied gold's returns after inflation from 1970 to March 2021, grouped by the level of the US 10-year real interest rate and by what the Fed was doing at the time. Its figures are in the table.</p>
+<p>The WGC studied gold's returns after inflation from January 1970 to March 2021, grouped by the level of US 10-year interest rates and by whether the US 10-year Treasury yield was falling, on hold or rising. The grouping follows the bond market, not Fed decisions, but the 10-year yield usually moves in the same direction as the Fed's policy rate over a full cycle. Its figures are in the table.</p>
 {tbl(["Conditions, 1970 to March 2021", "Gold's average real return a year"], [
     ["All periods", "3.90%"],
-    ["US real rates negative", "11.40%"],
-    ["US real rates 0% to 2.5%", "6.10%"],
-    ["US real rates above 2.5%", "minus 0.60%"],
-    ["Fed lowering rates", "4.33%"],
-    ["Fed holding rates", "6.84%"],
-    ["Fed raising rates", "minus 1.34%"],
-], "Annualised real gold returns by US rate conditions, World Gold Council Investment Update, April 2021")}
+    ["US 10-year real rates negative", "11.40%"],
+    ["US 10-year real rates 0% to 2.5%", "6.10%"],
+    ["US 10-year real rates above 2.5%", "minus 0.60%"],
+    ["US 10-year yield falling", "4.33%"],
+    ["US 10-year yield on hold", "6.84%"],
+    ["US 10-year yield rising", "minus 1.34%"],
+], "Annualised real gold returns by US 10-year rate conditions, January 1970 to March 2021, World Gold Council Investment Update, 21 April 2021 (Table 1)")}
 <p>The WGC's conclusion was that higher rates are a short term headwind for gold, but that gold can still provide positive real returns while rates rise, partly because rate rises often come at times of high inflation. These are averages over five decades. They describe the past and do not show what will happen after any single decision.</p>
 
 <h2>Why gold sometimes rises after a rate rise</h2>
@@ -61,14 +61,15 @@ guide("fed-rate-decision-and-gold", "How Fed rate decisions affect the gold pric
 <p>The Fed released its tentative 2027 schedule on 12 November 2026. Each meeting runs over two days and the decision is announced on the second day at 2:00 p.m. Eastern time.</p>
 {tbl(["2027 FOMC meeting", "Rate decision announced"], _fed_meetings_2027, "Tentative 2027 FOMC schedule, Federal Reserve press release of 12 November 2026")}
 <p>To follow the price around these dates, see <a href="/guides/how-to-track-the-gold-price/">how to track the gold price</a> or set a free <a href="/guides/how-to-set-a-gold-price-alert/">gold price alert</a>. For decisions about your own money, speak to a licensed financial adviser.</p>''',
-      faqs=[("Does gold go up when the Fed cuts rates?", "It often has, because lower rates reduce the income given up by holding gold. The World Gold Council found gold's average real return was 4.33% a year in periods when the Fed was lowering rates, from 1970 to March 2021, but the link is a tendency and other forces can outweigh it."),
+      faqs=[("Does gold go up when the Fed cuts rates?", "It often has, because lower rates reduce the income given up by holding gold. The World Gold Council found gold's average real return was 4.33% a year in periods when the US 10-year Treasury yield was falling, from 1970 to March 2021. That grouping follows bond yields, not Fed decisions, and the link is a tendency that other forces can outweigh."),
             ("Did gold rise or fall after the Fed raised rates on 9 December 2026?", "Both, at different times of the day. The Fed raised its target range by 0.25 percentage points to 4.00% to 4.25% at 19:00 UTC. Spot gold recovered from an earlier loss of about 1%, The Nation (Thailand) reported, and was trading near $3,832.10 an ounce at 4:57 p.m. US Eastern time (21:57 UTC), up 1.96% on the day, according to Kitco."),
             ("What time is the Fed rate decision announced?", "The FOMC statement is released at 2:00 p.m. US Eastern time on the second day of each meeting, which is 19:00 UTC in winter, and the Fed chair holds a press conference at 2:30 p.m."),
             ("When is the next Fed meeting?", "The next FOMC meeting is on 26 and 27 January 2027, with the decision on 27 January, according to the tentative schedule the Federal Reserve released on 12 November 2026."),
             ("Does a Fed decision change local gold prices?", "Yes. Local gold prices follow the dollar price of gold multiplied by the exchange rate, so a Fed decision can change both the dollar gold price and the value of your currency against the dollar.")],
       tools=[("/gold-market-signal/", "Gold Market Signal"), ("/gold-price/", "Gold price today"), ("/tools/gold-value-calculator/", "Gold Value Calculator")],
-      keyfigs=[("Fed target range from 9 Dec 2026", "4.00% to 4.25%"), ("Size of the rise", "0.25 points"), ("Gold real return when Fed raised rates, 1970 to 2021 (WGC)", "minus 1.34% a year")],
-      date="2026-12-09", cat="article",
+      keyfigs=[("Fed target range from 9 Dec 2026", "4.00% to 4.25%"), ("Size of the rise", "0.25 points"), ("Gold real return when US 10-year yields rose, 1970 to 2021 (WGC)", "minus 1.34% a year")],
+      date="2026-12-09", updated="2026-12-10", cat="article",
+      corrections=[("2026-12-10", "The World Gold Council table was labelled by what the Fed was doing (lowering, holding, raising rates). The WGC's Table 1 groups periods by the US 10-year Treasury yield (falling, on hold, rising), not by Fed policy. The row labels, the FAQ and the key figure now say so; the figures are unchanged.")],
       sources=[("Federal Reserve: Meeting calendars and information (FOMC 2026 schedule)", "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"),
                ("Federal Reserve: December 2026 events calendar (statement, press conference, minutes)", "https://www.federalreserve.gov/newsevents/2026-december.htm"),
                ("Federal Reserve: Tentative 2027 FOMC meeting schedule (press release, 12 November 2026)", "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"),
