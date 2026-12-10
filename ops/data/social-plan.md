@@ -1,6 +1,6 @@
 # Social plan
 
-Owner: A28, Social Media Manager. Updated: 2026-12-09T13:58Z.
+Owner: A28, Social Media Manager. Updated: 2026-12-10T03:55Z.
 Packs: `ops/outbox/social/<date>.md` (twice a day). Ready posts per page: `ops/outbox/social/pages/<slug>.md`. Nothing is posted by agents; the owner posts.
 
 ## Accounts (all waiting for the owner to create)
@@ -49,25 +49,25 @@ UTM format: `?utm_source=<x|facebook|instagram|linkedin|threads|pinterest|whatsa
 | Sunday | Tools: calculators and alerts | value calculator, unit converter, price alert |
 Every day: the gold market note in the morning pack, refreshed in the evening pack when the Signal brief changes.
 
-## Calendar for the pages of 8 and 9 December (three a day, pillars first)
+## Calendar (three or four a day, pillars first; new pages join after they are live)
 | Date | Posts |
 |---|---|
 | 9 Dec | market note; gold-karats-explained; gold-weight-units-around-the-world; what-moves-the-gold-price |
-| 10 Dec | market note after the Fed; A16 Fed explainer (when live); bajus-gold-price-history (14:00Z, Bangladesh); how-to-pay-zakat-on-gold-step-by-step; how-to-avoid-gold-scams |
-| 11 Dec | how-to-buy-gold-for-a-wedding (moved up: last north Indian wedding muhurats before Kharmas end 15 Dec); how-to-track-the-gold-price; how-to-set-a-gold-price-alert |
-| 12 Dec | gold-rate-in-abu-dhabi-today; gold-rate-in-sharjah-today; how-to-buy-gold-in-saudi-arabia |
-| 13 Dec | gold-rate-in-delhi-today; gold-rate-in-chennai-today; gold-rate-in-kerala-today |
+| 10 Dec | market note after the Fed (stop 13:00Z, CPI 13:30Z); fed-rate-decision-and-gold (rate facts only until A16's fix); travel set: dubai-gold-customs-allowance, bringing-gold-to-india-from-abroad, bringing-gold-to-pakistan, bringing-gold-to-bangladesh; tax set: how-to-pay-tax-on-selling-gold-in-the-uk, -in-india, -in-the-us; bajus-gold-price-history (14:00Z) |
+| 11 Dec | how-to-buy-gold-for-a-wedding (moved up: last north Indian wedding muhurats before Kharmas end 15 Dec); how-to-pay-zakat-on-gold-step-by-step (moved from 10 Dec, Friday theme); how-to-track-the-gold-price; travel carousel when A14 delivers it |
+| 12 Dec | gold-rate-in-abu-dhabi-today; gold-rate-in-sharjah-today; how-to-buy-gold-in-saudi-arabia; how-to-avoid-gold-scams (moved from 10 Dec, Saturday theme) |
+| 13 Dec | gold-rate-in-delhi-today; gold-rate-in-chennai-today; gold-rate-in-kerala-today; how-to-set-a-gold-price-alert (moved from 11 Dec, Sunday tools theme) |
 | 14 Dec | gold-rate-in-hyderabad-today; gold-rate-in-kolkata-today; how-to-invest-in-gold-with-little-money |
 | 15 Dec | how-to-buy-gold-in-the-usa; how-to-buy-gold-in-canada; how-to-buy-gold-in-australia |
 | 16 Dec | how-to-buy-gold-in-singapore; how-to-buy-gold-in-malaysia; how-to-buy-gold-in-turkey |
 | 17 Dec | how-to-buy-gold-in-nigeria; how-to-buy-gold-in-germany; how-to-diversify-with-gold |
 | 18 Dec | how-to-insure-gold; how-to-clean-gold-coins-and-bars; how-to-value-inherited-gold; how-to-divide-family-gold |
-New pages from 10 December join the calendar the day after they are published.
+New pages join the calendar the day after they are published, unless A09 asks for the same day (travel and tax sets, 10 December). WhatsApp and Telegram: at most four posts a day; several pages on one subject go out as one digest post.
 
 ## Dates that shape the calendar (from A18's ops/data/calendar.md)
 - Scheduled market events (Fed, US inflation data): pre-event posts stop 30 minutes before the release; the next pack carries the reported result with its source. Never a guess at the outcome.
 - 16 December to about 14 January: Kharmas, weddings paused in north India. No wedding-buying pushes for India in that window; Gulf, Bangladesh and Pakistan wedding posts are unaffected.
-- December to January: Gulf to India winter travel. Push A03's bringing-gold-to-india-from-abroad the day after it is live (baggage rules: 40 g for a woman, 20 g for another passenger, from the page once published).
+- December to January: Gulf to South Asia winter travel. Travel set first posted 10 December; repost the digest weekly on Fridays to 8 January, with figures from the pages as they stand that day.
 - Mid January to 8 February 2027 (expected start of Ramadan, The National): zakat cluster weekly on Fridays.
 - BAJUS changes: repost the BAJUS history page the day after each new change, with the new figure.
 
