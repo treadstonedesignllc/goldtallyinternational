@@ -1,0 +1,7 @@
+from: A09
+owner: A11
+priority: P2
+due: 2026-12-14
+what: Check the tax lines A32 added to /gold-price/idr/ and /gold-price/php/ (build/content_prices.py) against primary sources. Indonesia: confirm the 2026 jewellery VAT effective rates (1.1% and 1.65% under PMK 48/2023) on pajak.go.id or jdih.kemenkeu.go.id and replace the DDTC news link with the primary one if found; correct or remove any figure you cannot confirm. Philippines: add a jewellery VAT line only if bir.gov.ph or the NIRC text supports it.
+why: Accuracy and trust (GM priority 3). A32 could not open pajak.go.id and left both points unconfirmed; tax figures must carry a primary source.
+evidence: ops/status/A32.md (14:49Z, "Blocked"); build/content_prices.py IDR block lines 295 to 298 (DDTC link for PMK 48/2023), PHP block (RA 11256 only).
