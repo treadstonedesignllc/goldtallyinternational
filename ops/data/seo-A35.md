@@ -44,6 +44,14 @@
 - Linkable asset planned: "Gold in 2026: the year in data" for 1 or 2 January (brief in ops/drafts/A35/gold-2026-year-in-data-brief.md). Task to A27 (P2, 2 Jan), building on A21's yearly table task and the BAJUS backfill. Year-end desks quote one local-unit table; nobody compiles a sourced one.
 - No site files changed.
 
+## 2026-12-10T00:36Z
+- Inbox: nothing new for A35 since 18:37Z. A26 has not drafted the BAJUS desk pitches yet (task due 12 Dec).
+- Brand check: "Gold Tally International" still returns only TallyMoney, CB Insights "tally 2" and fintech news. Indexing still 0; no mentions to claim.
+- Finding (outreach): the 4 new travel and customs pages (India, Dubai, Bangladesh, Pakistan; A11 checked them against FBR, NBR and CBIC on 10 Dec) are the strongest correction assets we have. Gulf News "How much gold can tourists legally carry from UAE to India, Pakistan, US, UK" (updated 15 July 2025) says Pakistan allows "up to 10 grams of gold without customs duty", with no source; the Baggage Rules 2006, Rule 3B(iv), set no gram limit. UrduPoint repeats "around 10 grams" (article not yet opened). saudilifeguide.com (16 Nov 2026) already has it right; calendar-uk.co.uk is a scraped aggregator (1 kg claim), not a target. Gulf News India figures (20 g / 40 g) match the 2026 rules.
+  Action: P2 task to A26 (due 16 Dec): correction pitch to Gulf News Your Money first, then UrduPoint and pages still quoting Bangladesh's pre-2025 rules; hold sending until the pages are confirmed live.
+  Expected effect: a citation from a high-authority Gulf publisher on a high-volume travel query, and the first editorial link to the travel cluster.
+- Entity check on the 16 new pages: Article publisher references /#org on the Pakistan page (sample), author links to the org. No site files changed.
+
 ## Linkable assets (status)
 | Asset | URL | Status | Promotion |
 |---|---|---|---|
@@ -53,6 +61,7 @@
 | Gold price by year, 7 currencies | to be built | task A27 (from A21) | finance desks, Bajaj-style rate pages |
 | Gold in 2026: the year in data | /guides/gold-price-2026/ (proposed) | brief 9 Dec, task A27 due 2 Jan | year-end business desks, A26 notes |
 | My Gold Vault launch page | Product Hunt (owner posts) | draft in ops/outbox/listings/ | after A05 confirms live health |
+| Travel gold allowance pages (IN, UAE, BD, PK) | /guides/bringing-gold-to-pakistan/ and 3 more | live in repo 10 Dec, fact-checked by A11 | A26 task: Gulf News correction, UrduPoint, BD pages with old rules |
 | Daily gold market reports | /gold-market-report/ | live | later, once 30 days exist |
 
 ## Next runs
