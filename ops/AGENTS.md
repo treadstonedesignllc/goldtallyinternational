@@ -34,8 +34,8 @@ Every employee is a scheduled agent that follows `ops/PROTOCOL.md`. Times are Dh
 | A37 | Motion Designer | Reels studio | daily 11:27 |
 | A38 | Voice Director | Reels studio | daily 21:37 |
 | A39 | Reels Editor | Reels studio | daily 20:17 |
-| A28 | Social Media Manager | Marketing | 09:51, 19:51 |
-| A15 | Community Manager | Marketing | daily 10:33 |
+| A28 | Social Media Manager | Marketing | PAUSED (CEO, 10 Dec, until channels exist) |
+| A15 | Community Manager | Marketing | PAUSED (CEO, 10 Dec, until channels exist) |
 | A14 | Graphic Designer | Marketing | daily 11:07 |
 | A17 | Email and Newsletter Manager | Marketing | PAUSED (CEO, 10 Dec, until channels exist) |
 | A22 | UX and Conversion Designer | Product | daily 13:57 |
