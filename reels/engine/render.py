@@ -385,6 +385,29 @@ def sfx_events(script, words):
             c0 = _cue(s, words, s.get("cold_cue"), h0 + 2)
             ev.append((st + c0, "whoosh"))
             ev.append((st + _cue(s, words, s.get("liquid_cue"), c0 + 1.2), "ding"))
+        if t == "scope":
+            m = s.get("mode", "build")
+            if m == "build":
+                h0 = _cue(s, words, s.get("hex_cue"), .6); h1 = max(h0 + .6, _cue(s, words, s.get("hex_end_cue"), h0 + 1.2))
+                ev.append((st + h0, "whoosh2")); ev.append((st + h1, "ding"))
+                ev.append((st + _cue(s, words, s.get("size_cue"), h1 + 1), "pop"))
+            elif m == "coat":
+                b0 = _cue(s, words, s.get("metal_cue"), .6)
+                ev.append((st + b0, "pop"))
+                g0 = _cue(s, words, s.get("gold_cue"), b0 + 1.5)
+                ev.append((st + g0, "whoosh")); ev.append((st + g0 + .9, "coin"))
+            elif m == "ir":
+                i0 = _cue(s, words, s.get("ir_cue"), .5)
+                ev.append((st + i0, "whoosh2"))
+                g0 = _cue(s, words, s.get("gold_cue"), i0 + 2)
+                ev.append((st + g0, "ding"))
+                ev.append((st + _cue(s, words, s.get("silver_cue"), g0 + 1.2), "pop"))
+            else:
+                f0 = _cue(s, words, s.get("flow_cue"), .4)
+                ev.append((st + f0, "whoosh"))
+                m0 = _cue(s, words, s.get("mass_cue"), f0 + 2)
+                ev.append((max(0, st + m0 - 1.9), "riser")); ev.append((st + m0, "impact"))
+                ev.append((st + _cue(s, words, s.get("golf_cue"), m0 + 1.5), "pop"))
         if t == "statement" and s.get("art"):
             for k in range(3 if s["art"].get("type") == "seeds" else 2):
                 ev.append((st + .9 + k * .9, "pop"))

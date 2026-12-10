@@ -218,7 +218,7 @@ function artHtml(sc) {
 
 function storyEl(sc, i) {
   const el = $('<div class="story"></div>');
-  const set = $('<div class="set"></div>'); set.innerHTML = setting(sc.setting || "shop"); el.appendChild(set);
+  const set = $('<div class="set"></div>'); set.innerHTML = setting(sc.setting || "shop"); el.appendChild(set); if (sc.planet_shift) set.querySelectorAll(".planet").forEach(g => g.setAttribute("transform", "translate(" + (sc.planet_shift[0] || 0) + " " + (sc.planet_shift[1] || 0) + ")"));
   const far = set.querySelector(".far"), near = set.querySelector(".near");
   const tws = [];
   if (sc.setting === "stadium") for (let k = 0; k < 16; k++) { const tw = $('<div class="tw"><svg viewBox="-20 -20 40 40"><circle r="10" fill="#FFFFFF"/><circle r="18" fill="#FFFFFF" opacity=".35"/></svg></div>'); tw.style.left = (30 + ((k * 211) % 1000)) + "px"; tw.style.top = (940 + ((k * 89) % 220)) + "px"; set.appendChild(tw); tws.push(tw); }
@@ -268,7 +268,7 @@ const S = R.scenes.map((sc, i) => {
     case "gauge": el = $('<div class="sc"><div class="kicker">' + esc(sc.label || "Gold Market Signal") + '</div><div class="gwrap"><svg viewBox="0 0 860 520"><defs><linearGradient id="ga" x1="0" x2="1"><stop offset="0" stop-color="#E0705F"/><stop offset=".5" stop-color="#C9A24B"/><stop offset="1" stop-color="#4FBF8B"/></linearGradient></defs><path d="M70 430 A360 360 0 0 1 790 430" fill="none" stroke="rgba(247,241,227,.10)" stroke-width="56" stroke-linecap="round"/><path class="garc" d="M70 430 A360 360 0 0 1 790 430" fill="none" stroke="url(#ga)" stroke-width="56" stroke-linecap="round" stroke-dasharray="1131" stroke-dashoffset="1131"/><g class="needle" style="transform-origin:430px 430px"><path d="M422 430 L430 120 L438 430 Z" fill="#F7F1E3"/><circle cx="430" cy="430" r="30" fill="#F0D48A"/></g><text x="70" y="512" fill="#B7AD98" font-size="28" font-family="Inter" text-anchor="middle">Bearish</text><text x="790" y="512" fill="#B7AD98" font-size="28" font-family="Inter" text-anchor="middle">Bullish</text></svg></div><div class="greading">' + esc(sc.reading) + '</div>' + (sc.score_text ? '<div class="gscore">' + esc(sc.score_text) + '</div>' : '') + '</div>'); break;
     case "breakdown": el = $('<div class="sc"><div class="title">' + esc(sc.title) + '</div>' + (sc.total ? '<div class="bdtotal">' + esc(sc.total) + '</div>' : '') + '<div class="bdbar">' + sc.parts.map(p => '<i class="bdseg" style="background:' + (p.color || "#C9A24B") + '"></i>').join("") + '</div>' + sc.parts.map(p => '<div class="bdrow"><i class="bdsw" style="background:' + (p.color || "#C9A24B") + '"></i><div><b>' + esc(p.label) + '</b>' + (p.note ? '<em>' + esc(p.note) + '</em>' : '') + '</div><span>0</span></div>').join("") + '</div>'); break;
     case "chain": el = $(chainHtml(sc)); break;
-    case "collide": case "earth": case "cube": case "wire": case "hammer": case "light": case "xray": case "versus": case "ageing": case "shield": case "flask": case "dig": case "scales": case "roots": case "leafzoom": case "treemap": case "route": case "rain": case "drop": case "words": case "balance": case "pie": case "family": case "atom": case "beam": case "thermo": el = $('<div class="sc"><div class="title">' + esc(sc.title) + '</div><div class="vis"></div></div>'); break;
+    case "collide": case "earth": case "cube": case "wire": case "hammer": case "light": case "xray": case "versus": case "ageing": case "shield": case "flask": case "dig": case "scales": case "roots": case "leafzoom": case "treemap": case "route": case "rain": case "drop": case "words": case "balance": case "pie": case "family": case "atom": case "beam": case "thermo": case "scope": el = $('<div class="sc"><div class="title">' + esc(sc.title) + '</div><div class="vis"></div></div>'); break;
     case "end": el = $('<div class="sc end"><img src="' + LOGO + '" alt=""><div class="line">' + esc(sc.line) + '</div><div class="url">' + esc(sc.url || "goldtallyinternational.com") + '</div><div class="cta">' + esc(sc.cta || "Follow for a new gold fact every day") + '</div></div>'); break;
     default: el = $('<div class="sc"><div class="statement">' + esc(sc.text || "") + '</div></div>');
   }
@@ -278,7 +278,7 @@ const S = R.scenes.map((sc, i) => {
   if (sc.with) { buddy = $('<div class="buddy"></div>'); stage.appendChild(buddy); }
   if (sc.type === "number") { const L = (String(sc.prefix || "") + String(Math.round(sc.value)) + String(sc.suffix || "")).length; if (L > 6) el.querySelector(".num").style.fontSize = Math.max(110, Math.round(196 * 6.5 / L)) + "px"; }
   const arts = [...el.querySelectorAll(".sart .m")];
-  const vis = ({ collide: () => buildCollide(el), earth: () => buildEarth(el, sc), cube: () => buildCube(el, sc), wire: () => buildWire(el, sc), hammer: () => buildHammer(el, sc), light: () => buildLight(el, sc), xray: () => buildXray(el, sc), versus: () => buildVersus(el, sc), ageing: () => buildAgeing(el, sc), shield: () => buildShield(el, sc), flask: () => buildFlask(el, sc), dig: () => buildDig(el, sc), scales: () => buildScales(el, sc), roots: () => buildRoots(el, sc), leafzoom: () => buildLeafZoom(el, sc), treemap: () => buildTreeMap(el, sc), route: () => buildRoute(el, sc), rain: () => buildRain(el, sc), drop: () => buildDrop(el, sc), words: () => buildWords(el, sc), balance: () => buildBalance(el, sc), pie: () => buildPie(el, sc), family: () => buildFamily(el, sc), atom: () => buildAtom(el, sc), beam: () => buildBeam(el, sc), thermo: () => buildThermo(el, sc) })[sc.type]?.() || null;
+  const vis = ({ collide: () => buildCollide(el), earth: () => buildEarth(el, sc), cube: () => buildCube(el, sc), wire: () => buildWire(el, sc), hammer: () => buildHammer(el, sc), light: () => buildLight(el, sc), xray: () => buildXray(el, sc), versus: () => buildVersus(el, sc), ageing: () => buildAgeing(el, sc), shield: () => buildShield(el, sc), flask: () => buildFlask(el, sc), dig: () => buildDig(el, sc), scales: () => buildScales(el, sc), roots: () => buildRoots(el, sc), leafzoom: () => buildLeafZoom(el, sc), treemap: () => buildTreeMap(el, sc), route: () => buildRoute(el, sc), rain: () => buildRain(el, sc), drop: () => buildDrop(el, sc), words: () => buildWords(el, sc), balance: () => buildBalance(el, sc), pie: () => buildPie(el, sc), family: () => buildFamily(el, sc), atom: () => buildAtom(el, sc), beam: () => buildBeam(el, sc), thermo: () => buildThermo(el, sc), scope: () => buildScope(el, sc) })[sc.type]?.() || null;
   const nodes = [...el.querySelectorAll(".node")], links = [...el.querySelectorAll(".link i")], cnote = el.querySelector(".chainnote");
   const segs = [...el.querySelectorAll(".bdseg")], bdrows = [...el.querySelectorAll(".bdrow")];
   if (sc.type === "breakdown") { const tot = sc.parts.reduce((n, p) => n + p.grams, 0), full = 936; let w = sc.parts.map(p => Math.max(22, p.grams / tot * full)); const over = w.reduce((a, b) => a + b, 0) - full; const big = w.indexOf(Math.max(...w)); w[big] -= over; sc._w = w; }
@@ -932,6 +932,123 @@ function drawPie(o, sc, lt) {
   else { o.big.textContent = "18K"; o.sub.textContent = "18 of 24 parts"; o.pct.textContent = eq >= 1 ? "75% gold" : ""; }
 }
 
+/* ---------- episode 17: the telescope that wears gold (scope) ---------- */
+function hexCells() { const a = []; for (let q = -2; q <= 2; q++) for (let r = -2; r <= 2; r++) { const d = Math.max(Math.abs(q), Math.abs(r), Math.abs(q + r)); if (d >= 1 && d <= 2) a.push([q, r, d]); } const ang = ([q, r]) => Math.atan2(1.5 * r, Math.sqrt(3) * (q + r / 2)); a.sort((x, y) => x[2] - y[2] || ang(x) - ang(y)); return a; }
+function hexPts(cx, cy, r) { return Array.from({ length: 6 }, (_, k) => { const a = Math.PI / 180 * (60 * k - 90); return (cx + r * Math.cos(a)).toFixed(1) + "," + (cy + r * Math.sin(a)).toFixed(1); }).join(" "); }
+function hexXY(q, r, R) { return [R * Math.sqrt(3) * (q + r / 2), R * 1.5 * r]; }
+function scopeDefs() { return '<defs><linearGradient id="sgd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><linearGradient id="sbe" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C9CFD8"/><stop offset=".5" stop-color="#8E97A4"/><stop offset="1" stop-color="#5D6572"/></linearGradient><linearGradient id="ssv" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".5" stop-color="#D5DAE2"/><stop offset="1" stop-color="#9AA2AE"/></linearGradient><linearGradient id="ssh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient><radialGradient id="sball" cx=".36" cy=".3" r=".8"><stop offset="0" stop-color="#FFF6D2"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#9A6A16"/></radialGradient><radialGradient id="sgolf" cx=".36" cy=".3" r=".8"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".7" stop-color="#E6E9EE"/><stop offset="1" stop-color="#A9B0BA"/></radialGradient><radialGradient id="sglow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".8"/><stop offset="1" stop-color="#FFC93A" stop-opacity="0"/></radialGradient></defs>'; }
+function scopePill(s, x, y, w, fill, ink, text, size) { const g = svgEl("g", { opacity: 0 }, s); g.innerHTML = '<rect x="' + (x - w / 2) + '" y="' + (y - 38) + '" width="' + w + '" height="76" rx="38" fill="' + fill + '"/><text x="' + x + '" y="' + (y + 13) + '" text-anchor="middle" font-family="Inter" font-weight="900" font-size="' + (size || 38) + '" fill="' + ink + '">' + esc(text) + '</text>'; return g; }
+function popIn(g, q, cx, cy) { g.style.opacity = clamp(q * 1.6, 0, 1); g.setAttribute("transform", "translate(" + cx + " " + cy + ") scale(" + (.4 + .6 * q) + ") translate(" + (-cx) + " " + (-cy) + ")"); }
+function irWave(P, Q, f, ph, amp) {
+  const dx = Q[0] - P[0], dy = Q[1] - P[1], L = Math.hypot(dx, dy) || 1, nx = -dy / L, ny = dx / L, n = 40, pts = [];
+  for (let k = 0; k <= n; k++) { const u = k / n * f, o = Math.sin(u * L / 34 - ph) * amp; pts.push((P[0] + dx * u + nx * o).toFixed(1) + "," + (P[1] + dy * u + ny * o).toFixed(1)); }
+  return pts.join(" ");
+}
+function buildScope(el, sc) {
+  const s = svgEl("svg", { viewBox: "0 0 936 760" }, el.querySelector(".vis"));
+  s.innerHTML = scopeDefs();
+  const o = { s, mode: sc.mode || "build" };
+  if (o.mode === "build") {
+    o.cx = 468; o.cy = 300; o.R = 68;
+    o.stars = svgEl("g", {}, s); o.stars.innerHTML = Array.from({ length: 40 }, (_, i) => '<circle cx="' + ((i * 137) % 936) + '" cy="' + ((i * 251) % 700) + '" r="' + (1.5 + i % 3) + '" fill="#FFF" opacity="' + (.15 + (i % 5) * .1) + '"/>').join("");
+    o.shield = svgEl("g", { opacity: 0 }, s);
+    o.shield.innerHTML = [0, 1, 2].map(k => '<path d="M' + (60 + k * 14) + ' ' + (560 + k * 8) + ' L468 ' + (470 + k * 12) + ' L' + (876 - k * 14) + ' ' + (560 + k * 8) + ' L468 ' + (660 - k * 4) + 'Z" fill="' + ["#5B4A86", "#8C7BB8", "#C7B9E6"][k] + '" opacity="' + (.75 + k * .1) + '"/>').join("");
+    o.hex = hexCells().map(([q, r]) => { const [x, y] = hexXY(q, r, o.R); const g = svgEl("g", { opacity: 0 }, s); g.innerHTML = '<polygon points="' + hexPts(o.cx + x, o.cy + y, o.R - 4) + '" fill="url(#sgd)" stroke="#7A5514" stroke-width="3"/><polygon points="' + hexPts(o.cx + x, o.cy + y, o.R - 18) + '" fill="none" stroke="#FFF2C4" stroke-width="3" opacity=".55"/>'; g._c = [o.cx + x, o.cy + y]; return g; });
+    o.struts = svgEl("g", { opacity: 0 }, s);
+    o.struts.innerHTML = [-90, 30, 150].map(a => { const r = a * Math.PI / 180; return '<line x1="' + o.cx + '" y1="' + o.cy + '" x2="' + (o.cx + Math.cos(r) * 300) + '" y2="' + (o.cy + Math.sin(r) * 300) + '" stroke="#D8DCE3" stroke-width="7" stroke-linecap="round"/>'; }).join("") + '<circle cx="' + o.cx + '" cy="' + o.cy + '" r="30" fill="#2A2E36" stroke="#D8DCE3" stroke-width="6"/>';
+    o.shine = svgEl("rect", { x: -200, y: 40, width: 160, height: 540, fill: "url(#ssh)", opacity: 0, transform: "skewX(-18)" }, s);
+    o.badge = svgEl("g", { opacity: 0 }, s);
+    o.badge.innerHTML = '<circle cx="128" cy="96" r="78" fill="#F0C75A" stroke="#FFF2C4" stroke-width="6"/>';
+    o.cnt = svgEl("text", { x: 128, y: 120, "text-anchor": "middle", "font-family": "Inter", "font-weight": 900, "font-size": 70, fill: "#1B120C" }, o.badge);
+    o.bl = svgEl("text", { x: 128, y: 214, "text-anchor": "middle", "font-family": "Inter", "font-weight": 800, "font-size": 30, fill: "#FFE7A0" }, o.badge); o.bl.textContent = sc.count_label || "mirrors";
+    o.size = svgEl("g", { opacity: 0 }, s);
+    const x0 = o.cx - 2.5 * Math.sqrt(3) * o.R, x1 = o.cx + 2.5 * Math.sqrt(3) * o.R, yy = 700;
+    o.size.innerHTML = '<path d="M' + x0 + ' ' + yy + ' L' + x1 + ' ' + yy + ' M' + (x0 + 22) + ' ' + (yy - 16) + ' L' + x0 + ' ' + yy + ' L' + (x0 + 22) + ' ' + (yy + 16) + ' M' + (x1 - 22) + ' ' + (yy - 16) + ' L' + x1 + ' ' + yy + ' L' + (x1 - 22) + ' ' + (yy + 16) + '" stroke="#FFE7A0" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="' + (o.cx - 110) + '" y="' + (yy - 40) + '" width="220" height="80" rx="40" fill="#0B0A08" stroke="#FFE7A0" stroke-width="5"/><text x="' + o.cx + '" y="' + (yy + 16) + '" text-anchor="middle" font-family="Inter" font-weight="900" font-size="46" fill="#FFE7A0">' + esc(sc.size_label || "6.5 m") + '</text>';
+  } else if (o.mode === "coat") {
+    o.cx = 468; o.cy = 320; o.R = 255;
+    o.be = svgEl("g", {}, s);
+    o.be.innerHTML = '<polygon points="' + hexPts(o.cx, o.cy, o.R) + '" fill="url(#sbe)" stroke="#3E4550" stroke-width="6"/><polygon points="' + hexPts(o.cx, o.cy, o.R - 40) + '" fill="none" stroke="#E6EAF0" stroke-width="4" opacity=".4"/>' +
+      Array.from({ length: 6 }, (_, k) => { const a = Math.PI / 180 * (60 * k - 60), r = o.R * .55; return '<circle cx="' + (o.cx + Math.cos(a) * r) + '" cy="' + (o.cy + Math.sin(a) * r) + '" r="16" fill="#4A515C" opacity=".55"/>'; }).join("");
+    o.clip = svgEl("clipPath", { id: "scoat" }, s);
+    o.cr = svgEl("rect", { x: o.cx - o.R, y: o.cy - o.R - 10, width: 0, height: o.R * 2 + 20 }, o.clip);
+    o.au = svgEl("g", { "clip-path": "url(#scoat)" }, s);
+    o.au.innerHTML = '<polygon points="' + hexPts(o.cx, o.cy, o.R) + '" fill="url(#sgd)" stroke="#7A5514" stroke-width="6"/><polygon points="' + hexPts(o.cx, o.cy, o.R - 40) + '" fill="none" stroke="#FFF2C4" stroke-width="4" opacity=".6"/>';
+    o.edge = svgEl("rect", { x: 0, y: o.cy - o.R, width: 18, height: o.R * 2, rx: 9, fill: "#FFFFFF", opacity: 0 }, s);
+    o.sp = Array.from({ length: 10 }, () => svgEl("path", { d: "M0 -16 L4 -4 L16 0 L4 4 L0 16 L-4 4 L-16 0 L-4 -4Z", fill: "#FFF6D2", opacity: 0 }, s));
+    o.tBe = scopePill(s, o.cx, 655, 400, "#8E97A4", "#0B0A08", sc.metal_label || "Beryllium");
+    o.tAu = scopePill(s, o.cx, 655, 400, "#F0C75A", "#1B120C", sc.gold_label || "+ real gold");
+  } else if (o.mode === "ir") {
+    const slab = (x, f, t) => { const g = svgEl("g", {}, s); g.innerHTML = '<path d="M' + (x - 150) + ' 470 L' + (x + 110) + ' 470 L' + (x + 150) + ' 430 L' + (x - 110) + ' 430Z" fill="' + f + '"/><rect x="' + (x - 150) + '" y="470" width="260" height="70" fill="' + f + '" opacity=".9"/><path d="M' + (x + 110) + ' 470 L' + (x + 150) + ' 430 L' + (x + 150) + ' 500 L' + (x + 110) + ' 540Z" fill="' + f + '" opacity=".65"/><text x="' + (x - 20) + '" y="596" text-anchor="middle" font-family="Inter" font-weight="900" font-size="42" fill="#F7F1E3">' + esc(t) + '</text>'; return g; };
+    slab(230, "url(#ssv)", sc.silver_name || "Silver, aluminium"); slab(700, "url(#sgd)", sc.gold_name || "Gold");
+    o.src = [[80, 40], [550, 40]]; o.hit = [[230, 450], [700, 450]]; o.out = [[380, 40], [850, 40]];
+    o.inW = [0, 1].map(() => svgEl("polyline", { fill: "none", stroke: "#FF5A3C", "stroke-width": 10, "stroke-linecap": "round", "stroke-linejoin": "round", opacity: 0 }, s));
+    o.outW = [0, 1].map(() => svgEl("polyline", { fill: "none", stroke: "#FF5A3C", "stroke-width": 10, "stroke-linecap": "round", "stroke-linejoin": "round", opacity: 0 }, s));
+    o.lost = svgEl("g", { opacity: 0 }, s); o.lost.innerHTML = '<ellipse cx="230" cy="490" rx="120" ry="40" fill="#FF5A3C" opacity=".35"/>';
+    o.irTag = scopePill(s, 468, 120, 260, "#FF5A3C", "#FFFFFF", sc.ir_label || "INFRARED", 34);
+    o.glow = svgEl("circle", { cx: 850, cy: 60, r: 110, fill: "url(#sglow)", opacity: 0 }, s);
+    o.gp = scopePill(s, 700, 680, 300, "#F0C75A", "#1B120C", sc.gold_pct || "about 99%", 40);
+    o.sp = scopePill(s, 230, 680, 300, "#C9CFD8", "#1B120C", sc.silver_pct || "85 to 95%", 40);
+  } else {
+    o.mcx = 468; o.mcy = 150; o.mR = 40;
+    o.hex = hexCells().map(([q, r]) => { const [x, y] = hexXY(q, r, o.mR); const p = svgEl("polygon", { points: hexPts(o.mcx + x, o.mcy + y, o.mR - 2), fill: "url(#sgd)", stroke: "#7A5514", "stroke-width": 2 }, s); p._c = [o.mcx + x, o.mcy + y]; return p; });
+    o.bx = 230; o.by = 470;
+    o.parts = Array.from({ length: 36 }, (_, k) => svgEl("circle", { r: 7 + (k % 3) * 2, fill: k % 2 ? "#F0C75A" : "#FFF2C4", opacity: 0 }, s));
+    o.glow = svgEl("circle", { cx: o.bx, cy: o.by, r: 210, fill: "url(#sglow)", opacity: 0 }, s);
+    o.ball = svgEl("g", { opacity: 0 }, s); o.ball.innerHTML = '<circle cx="' + o.bx + '" cy="' + o.by + '" r="92" fill="url(#sball)" stroke="#7A5514" stroke-width="4"/><ellipse cx="' + (o.bx - 20) + '" cy="' + (o.by - 24) + '" rx="26" ry="14" fill="#FFFFFF" opacity=".7"/>';
+    o.gl = svgEl("text", { x: o.bx, y: o.by + 150, "text-anchor": "middle", "font-family": "Inter", "font-weight": 800, "font-size": 40, fill: "#F7F1E3", opacity: 0 }, s); o.gl.textContent = sc.gold_name || "all of Webb's gold";
+    o.cnt = svgEl("text", { x: o.bx, y: o.by + 240, "text-anchor": "middle", "font-family": "Inter", "font-weight": 900, "font-size": 90, fill: "#FFE7A0", opacity: 0 }, s);
+    o.eq = svgEl("text", { x: 468, y: o.by + 26, "text-anchor": "middle", "font-family": "Inter", "font-weight": 900, "font-size": 96, fill: "#FFE7A0", opacity: 0 }, s); o.eq.textContent = "≈";
+    o.gx = 706;
+    o.golf = svgEl("g", { opacity: 0 }, s);
+    o.golf.innerHTML = '<circle cx="' + o.gx + '" cy="' + o.by + '" r="94" fill="url(#sgolf)" stroke="#7D848E" stroke-width="3"/>' + Array.from({ length: 22 }, (_, k) => { const a = k * 2.4, r = 14 + 68 * Math.sqrt((k + .5) / 22); return '<circle cx="' + (o.gx + Math.cos(a) * r) + '" cy="' + (o.by + Math.sin(a) * r) + '" r="7" fill="#B9C0CA" opacity=".8"/>'; }).join("") +
+      '<text x="' + o.gx + '" y="' + (o.by + 150) + '" text-anchor="middle" font-family="Inter" font-weight="800" font-size="40" fill="#F7F1E3">' + esc(sc.golf_name || "a golf ball") + '</text><text x="' + o.gx + '" y="' + (o.by + 240) + '" text-anchor="middle" font-family="Inter" font-weight="900" font-size="90" fill="#F7F1E3">' + esc(sc.golf_mass || "46 g") + '</text>';
+  }
+  return o;
+}
+function drawScope(o, sc, lt) {
+  if (o.mode === "build") {
+    o.stars.style.opacity = .6 + .4 * Math.sin(lt * 3);
+    o.shield.style.opacity = clamp(eo(prog(lt, .1, .6)) * 1.2, 0, 1);
+    const m0 = cueT(sc, sc.hex_cue, .6), m1 = Math.max(m0 + .6, cueT(sc, sc.hex_end_cue, m0 + 1.2));
+    let n = 0;
+    o.hex.forEach((g, k) => { const tk = m0 + (m1 - m0) * k / (o.hex.length - 1), q = eb(prog(lt, tk, .35)); if (lt >= tk) n = k + 1; popIn(g, q, g._c[0], g._c[1]); });
+    o.struts.style.opacity = clamp((lt - m1) / .4, 0, 1);
+    o.badge.style.opacity = lt >= m0 ? 1 : 0; o.cnt.textContent = String(n);
+    const bq = eb(prog(lt, m1, .35)); o.badge.setAttribute("transform", "translate(128 96) scale(" + (1 + .18 * Math.sin(Math.PI * clamp(bq, 0, 1))) + ") translate(-128 -96)");
+    const sh = prog(lt, m1 + .3, 1.1); o.shine.style.opacity = sh > 0 && sh < 1 ? 1 : 0; o.shine.setAttribute("x", -200 + sh * 1300);
+    const zq = eb(prog(lt, cueT(sc, sc.size_cue, m1 + 1), .45)); o.size.style.opacity = clamp(zq * 1.6, 0, 1); o.size.setAttribute("transform", "translate(468 700) scale(" + (.3 + .7 * zq) + " 1) translate(-468 -700)");
+  } else if (o.mode === "coat") {
+    const b0 = cueT(sc, sc.metal_cue, .6), g0 = cueT(sc, sc.gold_cue, b0 + 1.5);
+    const bq = eb(prog(lt, .05, .5)); o.be.setAttribute("transform", "translate(" + o.cx + " " + o.cy + ") scale(" + (.6 + .4 * bq) + ") rotate(" + ((1 - clamp(bq, 0, 1)) * -30) + ") translate(" + (-o.cx) + " " + (-o.cy) + ")"); o.be.style.opacity = clamp(bq * 1.6, 0, 1);
+    const sw = eo(prog(lt, g0, 1.0)), W2 = o.R * 2 * Math.cos(Math.PI / 6);
+    const xL = o.cx - W2 / 2; o.cr.setAttribute("x", xL); o.cr.setAttribute("width", W2 * sw);
+    o.edge.setAttribute("x", xL + W2 * sw - 9); o.edge.style.opacity = sw > 0 && sw < 1 ? .9 : 0;
+    o.sp.forEach((p, k) => { const tk = g0 + .9 + k * .12, q = prog(lt, tk, .7); const a = k * 2.1, r = 80 + (k % 4) * 45; p.setAttribute("transform", "translate(" + (o.cx + Math.cos(a) * r) + " " + (o.cy + Math.sin(a) * r * .9) + ") scale(" + Math.sin(Math.PI * q) * 1.4 + ") rotate(" + (lt * 90) + ")"); p.style.opacity = q > 0 && q < 1 ? 1 : 0; });
+    const tq = eb(prog(lt, b0, .4)), uq = eb(prog(lt, g0 + .4, .4));
+    popIn(o.tBe, uq > 0 ? clamp(1 - uq, 0, 1) : tq, o.cx, 655); popIn(o.tAu, uq, o.cx, 655);
+  } else if (o.mode === "ir") {
+    const i0 = cueT(sc, sc.ir_cue, .5), g0 = cueT(sc, sc.gold_cue, i0 + 2), s0 = cueT(sc, sc.silver_cue, g0 + 1.2);
+    const fi = eo(prog(lt, i0 - .1, .5)), fo = eo(prog(lt, i0 + .35, .6)), ph = lt * 9;
+    popIn(o.irTag, eb(prog(lt, i0 - .1, .4)), 468, 120);
+    o.inW.forEach((w, k) => { w.setAttribute("points", irWave(o.src[k], o.hit[k], fi, ph, 16)); w.style.opacity = fi > 0 ? 1 : 0; });
+    const gq = eo(prog(lt, g0, .5)), sq = eo(prog(lt, s0, .5));
+    o.outW[1].setAttribute("points", irWave(o.hit[1], o.out[1], fo, ph, 16)); o.outW[1].style.opacity = fo > 0 ? 1 : 0; o.outW[1].setAttribute("stroke-width", 10 + 4 * gq);
+    o.outW[0].setAttribute("points", irWave(o.hit[0], o.out[0], fo, ph, 16)); o.outW[0].style.opacity = fo > 0 ? 1 - .55 * sq : 0; o.outW[0].setAttribute("stroke-width", 10 - 4 * sq);
+    o.lost.style.opacity = sq * (.7 + .3 * Math.sin(lt * 6));
+    o.glow.style.opacity = gq * (.75 + .25 * Math.sin(lt * 5));
+    popIn(o.gp, eb(prog(lt, g0, .4)), 700, 680); popIn(o.sp, eb(prog(lt, s0, .4)), 230, 680);
+  } else {
+    const f0 = cueT(sc, sc.flow_cue, .4), m0 = cueT(sc, sc.mass_cue, f0 + 2), k0 = cueT(sc, sc.golf_cue, m0 + 1.5);
+    const fq = prog(lt, f0, Math.max(.8, m0 - f0));
+    o.hex.forEach((p, k) => { const tk = f0 + k * .04; p.setAttribute("fill", lt > tk + .6 ? "url(#sbe)" : "url(#sgd)"); p.style.opacity = lt > tk + .6 ? .7 : 1; });
+    o.parts.forEach((p, k) => { const h = o.hex[k % 18]._c, d = (k * .37) % 1, q = clamp((fq - d * .6) / .4, 0, 1), e = eo(q); const x = h[0] + (o.bx - h[0]) * e + Math.sin(q * 6 + k) * 20 * (1 - q), y = h[1] + (o.by - h[1]) * e; p.setAttribute("cx", x); p.setAttribute("cy", y); p.style.opacity = q > 0 && q < 1 ? 1 : 0; });
+    const bq = eb(prog(lt, f0 + .3, Math.max(.6, m0 - f0 - .3))); o.ball.style.opacity = clamp(bq * 2, 0, 1); o.ball.setAttribute("transform", "translate(" + o.bx + " " + o.by + ") scale(" + (.2 + .8 * clamp(bq, 0, 1.1)) + ") translate(" + (-o.bx) + " " + (-o.by) + ")");
+    const mq = eo(prog(lt, m0 - .1, .8)); o.cnt.style.opacity = lt >= m0 - .1 ? 1 : 0; o.cnt.textContent = Math.round(48 * mq) + " g"; o.gl.style.opacity = mq;
+    o.glow.style.opacity = mq * (.6 + .3 * Math.sin(lt * 5));
+    const kq = eb(prog(lt, k0 - .1, .45)); popIn(o.golf, kq, o.gx, o.by); o.eq.style.opacity = clamp((lt - k0) / .3, 0, 1);
+  }
+}
+
 /* ---------- episode 16: why gold is yellow (family, atom, beam, thermo) ---------- */
 function elemTile(x, y, num, sym, name, col, ink) {
   return '<rect x="' + x + '" y="' + y + '" width="230" height="230" rx="22" fill="' + col + '" stroke="rgba(255,255,255,.5)" stroke-width="4"/>' +
@@ -1176,7 +1293,7 @@ function render(t) {
       else { s.num.parentNode.style.opacity = s.sc.sub_after ? 1 : clamp(wq * 1.5, 0, 1); s.num.parentNode.style.transform = "scale(" + (s.sc.sub_after ? (1 + .1 * (1 - eo(prog(lt, nc - .12, .35)))) : (.6 + .4 * wq)) + ")"; s.num.textContent = fmt(s.sc.value * q, s.sc.decimals || 0, s.sc.prefix, s.sc.suffix); } if (s.sc.sub_after) { const sb = s.el.querySelector(".num-sub"); if (sb) { const sq = eo(prog(lt, nc + .9, .45)); sb.style.opacity = sq; sb.style.transform = "translateY(" + ((1 - sq) * 30) + "px)"; } } const bq = clamp((lt - nc - 1.3) / .3, 0, 1); s.num.style.transform = "scale(" + (1 + .12 * Math.sin(Math.PI * bq)) + ")"; s.num.style.transformOrigin = "0 60%"; }
     if (s.delta) { const q = eb(prog(lt, 1.4, .5)); s.delta.style.opacity = clamp(q, 0, 1); s.delta.style.transform = "scale(" + (.6 + .4 * q) + ")"; }
     if (s.arc) { const f = (clamp(s.sc.score, -2, 2) + 2) / 4; const q = eo(prog(lt, .2, 1.4)); s.arc.style.strokeDashoffset = 1131 * (1 - f * q); const ang = -90 + 180 * f; const nq = eb(prog(lt, .2, 1.6)); s.needle.style.transform = "rotate(" + (-90 + (ang + 90) * nq) + "deg)"; }
-    if (s.vis) ({ collide: drawCollide, earth: drawEarth, cube: drawCube, wire: drawWire, hammer: drawHammer, light: drawLight, xray: drawXray, versus: drawVersus, ageing: drawAgeing, shield: drawShield, flask: drawFlask, dig: drawDig, scales: drawScales, roots: drawRoots, leafzoom: drawLeafZoom, treemap: drawTreeMap, route: drawRoute, rain: drawRain, drop: drawDrop, words: drawWords, balance: drawBalance, pie: drawPie, family: drawFamily, atom: drawAtom, beam: drawBeam, thermo: drawThermo })[s.sc.type](s.vis, s.sc, lt);
+    if (s.vis) ({ collide: drawCollide, earth: drawEarth, cube: drawCube, wire: drawWire, hammer: drawHammer, light: drawLight, xray: drawXray, versus: drawVersus, ageing: drawAgeing, shield: drawShield, flask: drawFlask, dig: drawDig, scales: drawScales, roots: drawRoots, leafzoom: drawLeafZoom, treemap: drawTreeMap, route: drawRoute, rain: drawRain, drop: drawDrop, words: drawWords, balance: drawBalance, pie: drawPie, family: drawFamily, atom: drawAtom, beam: drawBeam, thermo: drawThermo, scope: drawScope })[s.sc.type](s.vis, s.sc, lt);
     if (s.nodes && s.nodes.length) {
       const N = s.sc.nodes, times = N.map(n => n.cue ? cueT(s.sc, n.cue, null) : null);
       const first = times[0] != null ? times[0] : .3; let last = first; times.forEach(x => { if (x != null) last = Math.max(last, x); });

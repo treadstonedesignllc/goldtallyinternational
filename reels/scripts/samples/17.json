@@ -1,1 +1,181 @@
-{}
+{
+ "id": "sample-17",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "music": "rise",
+ "title": "The space telescope that wears gold",
+ "lesson": "The James Webb Space Telescope's 6.5 metre mirror is 18 hexagonal beryllium segments coated with a layer of gold only about 100 nanometres thick, because gold reflects infrared light better than silver or aluminium; all that gold adds up to about 48 grams, roughly the mass of a golf ball.",
+ "surprise": "The giant golden mirror of the biggest telescope in space holds only about 48 grams of gold, about as much as a golf ball weighs.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "space",
+   "camera": "punch",
+   "prop": {
+    "type": "telescope",
+    "pos": "right"
+   },
+   "title": "The biggest telescope in space wears gold.",
+   "highlight": [
+    "gold."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "confident",
+     "pose": "point"
+    }
+   ],
+   "say": "The biggest telescope in space is wearing real gold. But why gold?",
+   "hold": 0.2,
+   "planet_shift": [
+    60,
+    260
+   ]
+  },
+  {
+   "type": "scope",
+   "mode": "build",
+   "title": "Webb's giant mirror",
+   "hex_cue": "mirror",
+   "hex_end_cue": "hexagons",
+   "size_cue": "six",
+   "count_label": "mirrors",
+   "size_label": "6.5 m",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "say": "Meet the James Webb Space Telescope. Its main mirror is 18 hexagons, six and a half metres wide!",
+   "hold": 0.4
+  },
+  {
+   "type": "scope",
+   "mode": "coat",
+   "title": "Metal first, then gold",
+   "metal_cue": "beryllium",
+   "gold_cue": "coat",
+   "metal_label": "Beryllium",
+   "gold_label": "+ real gold",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "say": "Each one is made of a light, strong metal called beryllium. Then it gets a coat of real gold.",
+   "hold": 0.6
+  },
+  {
+   "type": "number",
+   "label": "How thick is that gold?",
+   "value": 100,
+   "suffix": " nm",
+   "sub_after": true,
+   "sub": "A human hair is about 1,000 times thicker.",
+   "cue": "100",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "say": "And that gold layer? Only 100 nanometres thick. A human hair is about a thousand times thicker!"
+  },
+  {
+   "type": "scope",
+   "mode": "ir",
+   "title": "Why gold?",
+   "ir_cue": "infrared",
+   "gold_cue": "99",
+   "silver_cue": "less",
+   "silver_name": "Silver, aluminium",
+   "gold_pct": "about 99%",
+   "silver_pct": "85 to 95%",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "say": "Why gold? Webb sees infrared light, the kind you feel as heat. Gold reflects about 99 percent of it. Silver and aluminium reflect less.",
+   "hold": 0.6
+  },
+  {
+   "type": "scope",
+   "mode": "ball",
+   "title": "The twist",
+   "riser": true,
+   "flow_cue": "add",
+   "mass_cue": "48",
+   "golf_cue": "golf",
+   "gold_name": "all of Webb's gold",
+   "golf_name": "a golf ball",
+   "golf_mass": "46 g",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "say": "Here's the twist. Add up all the gold on that huge mirror, and you get just 48 grams. About the weight of a golf ball!",
+   "hold": 0.6
+  },
+  {
+   "type": "story",
+   "setting": "space",
+   "prop": {
+    "type": "telescope",
+    "pos": "right"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "happy",
+     "pose": "cheer",
+     "emote": "sparkle"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "So a golf ball of gold helps us see the faint glow of the most distant galaxies.",
+   "sfx": [
+    {
+     "at": "glow",
+     "s": "coin"
+    }
+   ],
+   "planet_shift": [
+    60,
+    0
+   ]
+  },
+  {
+   "type": "end",
+   "line": "48 grams of gold on Webb's mirror",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "The James Webb Space Telescope, the biggest telescope in space, has a main mirror about 6.5 metres wide made of 18 hexagonal segments. Each segment is made of beryllium, a light and strong metal, and coated with a layer of gold only about 100 nanometres thick; a human hair is roughly a thousand times thicker. Why gold? Webb studies infrared light, and gold reflects about 99% of it, more than silver or aluminium. Add up all the gold on the mirror and it comes to about 48 grams, roughly the mass of a golf ball (45.9 g). Follow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#space",
+  "#jameswebb",
+  "#science",
+  "#didyouknow",
+  "#goldfacts"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-webb",
+ "sources": [
+  "NASA, Webb fact sheet: 18 primary mirror segments, beryllium coated with gold, about 6.5 m; \"the coating is calculated to use 48.25g of gold, about equal to the mass of a golf ball\"; \"A golf ball has a mass of 45.9 grams\"; gold coating 100 x 10-9 m thick. https://science.nasa.gov/mission/webb/fact-sheet",
+  "NASA, Webb telescope overview: gold layer about 100 nanometres thick; \"Gold is used instead of aluminum or silver because it reflects red to mid-infrared light extremely well\"; the mirror is \"large enough to detect the faint infrared light of galaxies more than 13.5 billion light-years away\"; about 50 grams, about the mass of a golf ball. https://science.nasa.gov/mission/webb/science-overview/science-explainers/telescope-overview",
+  "Phys.org, 30 Jul 2012, Webb telescope's golden mirrors: coating only 100 nanometres thick; \"A human hair is roughly 1000 times thicker\". https://phys.org/news/2012-07-webb-telescope-golden.pdf",
+  "McGill Office for Science and Society, 12 Jul 2022: silver and aluminium mirrors reflect 85 to 95% of infrared light, gold reflects 99%; the gold layer weighs 48.25 g. https://www.mcgill.ca/oss/article/student-contributors-general-science/gold-plating-james-webb-space-telescope-much-thinner-human-hair"
+ ]
+}
