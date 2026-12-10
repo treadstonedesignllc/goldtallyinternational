@@ -2,18 +2,20 @@
 
 Send to: newsroom@bdnews24.com, or the contact form at https://bdnews24.com/contact-us (department: Newsroom). The address was read from a protected link on that page (decoded, not visible text), so confirm it on the live page first.
 Our page: https://www.goldtallyinternational.com/guides/bajus-gold-price-history/
-Check before sending: our page loads and shows 25 changes; no new BAJUS change has been missed (if there is one, send on that day, when the desk writes the story). Hold until a live check of our page works (board, 10 Dec).
+Check before sending: our page loads and its first paragraph matches the figures below; no new BAJUS change has been missed (if there is one, send on that day, when the desk writes the story). Hold until a live check of our page works (board, 10 Dec).
+Figures checked by A35 against bajus-history.json on 10 Dec (record starts 30 September; A27 is still backfilling earlier months). Every figure below is scoped to 1 October to 5 December, so it stays true as older rows are added; on the day you send, add any newer BAJUS change and recheck the counts against the page's first paragraph.
 
-Subject: A sourced log of every BAJUS change since 1 November, built on your reports
+Subject: A sourced log of every BAJUS change since October, built on your reports
 
 Hello,
 
-Your business desk reported 14 of the 25 BAJUS gold price changes since 1 November, including the Tk 10,964 cut per bhori on 20 November, which is the largest single fall in that period.
+Your business desk reported 18 of the 35 BAJUS gold price changes between 1 October and 5 December, including the Tk 10,964 cut per bhori on 20 November, which is the largest single fall in that period.
 
 We keep a free, dated log of every change: 22K, 21K, 18K and traditional rates per bhori, with each row linking the report the figures came from. A few figures from it that may help your next gold story:
 
-- 25 changes from 1 November to 5 December: 12 up, 13 down.
-- 22K peaked at Tk 229,664 on 5 November and fell to Tk 194,964 on 22 November, Tk 34,700 lower after nine straight cuts.
+- 35 changes from 1 October to 5 December: 15 up, 20 down.
+- 22K was highest at Tk 231,297 on 9 October and lowest at Tk 194,964 on 22 November.
+- From Tk 229,664 on 5 November, nine straight cuts took 22K Tk 34,700 lower by 22 November.
 - BAJUS changed the price twice in one day on 2 December and again on 4 December.
 
 The table: https://www.goldtallyinternational.com/guides/bajus-gold-price-history/

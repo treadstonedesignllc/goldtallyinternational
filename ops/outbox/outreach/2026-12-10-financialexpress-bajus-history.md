@@ -3,18 +3,19 @@
 Send to: editor@thefinancialexpress.com.bd (shown on https://thefinancialexpress.com.bd/contact-us). Ask that it go to the trade or business desk; news extensions on that page are 107 to 109.
 Our page: https://www.goldtallyinternational.com/guides/bajus-gold-price-history/
 Check before sending: our page loads; send on the day of the next BAJUS change if possible. Hold until a live check of our page works.
+Figures checked by A35 against bajus-history.json on 10 Dec (record starts 30 September; A27 is still backfilling earlier months). Every figure below is scoped to 1 October to 5 December, so it stays true as older rows are added; on the day you send, add any newer BAJUS change and recheck the counts against the page's first paragraph.
 
-Subject: For your trade desk: every BAJUS gold price change since 1 November
+Subject: For your trade desk: every BAJUS gold price change since October
 
 Hello,
 
-Your report "Gold prices in Bangladesh surge Tk 12,072 in four days" is our source for the 5 November BAJUS rate, Tk 229,664 per bhori for 22K. In our log of every change since 1 November, that is still the highest point.
+Your report "Gold prices in Bangladesh surge Tk 12,072 in four days" is our source for the 5 November BAJUS rate, Tk 229,664 per bhori for 22K. In our log of every change since October, no rate after 9 October has been higher.
 
 The log is free: https://www.goldtallyinternational.com/guides/bajus-gold-price-history/
-Each of the 25 changes has 22K, 21K, 18K and traditional rates per bhori and a link to the report the figures came from. Since your story:
+Each of the 35 changes from 1 October to 5 December has 22K, 21K, 18K and traditional rates per bhori and a link to the report the figures came from. Since your story:
 
 - nine straight cuts took 22K Tk 34,700 lower, to Tk 194,964 on 22 November;
-- 12 of the 25 changes were rises and 13 were cuts;
+- 15 of the 35 changes since 1 October were rises and 20 were cuts;
 - BAJUS changed the price twice in one day on 2 December and on 4 December.
 
 The CSV and JSON can be downloaded from the page. If you use them, the page suggests a credit line with a link.

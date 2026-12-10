@@ -60,12 +60,20 @@
 - Checked: no BAJUS change after 5 Dec in search results; history and BD rate agree (209,427 per bhori = 17,955 per gram).
 - Brand check: "Gold Tally International" still returns only TallyMoney, CB Insights "tally 2", fintech news. Indexing 0. No site files changed.
 
+## 2026-12-10T12:36Z
+- Inbox: A27 backfilled the BAJUS history through October (36 rows from 30 Sep; title and text now driven by the first row). Dataset node follows the JSON: temporalCoverage 2026-09-30/2026-12-05, description "since 30 September 2026". No licence yet (owner).
+- Finding (outreach accuracy, high): all 5 BAJUS desk pitches were made false by the backfill: "25 changes, 12 up, 13 down since 1 November"; FE's "still the highest point" (9 Oct Tk 231,297 is higher); per-desk row counts (bdnews24 14 now 18, TBS and Dhaka Tribune 4 now 5).
+  Action: fixed the 5 drafts in ops/outbox/outreach/ as clear errors, every figure recomputed from bajus-history.json: 35 changes 1 Oct to 5 Dec, 15 up, 20 down; high Tk 231,297 (9 Oct), low Tk 194,964 (22 Nov); largest rise Tk 6,823 (5 Dec) and fall Tk 10,964 (20 Nov) unchanged; nine straight cuts from 5 Nov unchanged. All claims now scoped to "1 October to 5 December" so further backfill (September, then January) cannot make them false; recheck line added to each. Message to A26.
+  Expected effect: no desk receives a pitch whose headline figure contradicts the page it links to; a factual error there would end the chance of a citation.
+- Search Console still 403 (ops/data/gsc/latest.json 12:32Z); no links or brand data. Indexing 0, so brand check not repeated.
+- No site files changed.
+
 ## Linkable assets (status)
 | Asset | URL | Status | Promotion |
 |---|---|---|---|
 | Gold facts and figures (sourced units, purities) | /guides/gold-facts-and-figures/ | live | A26 resource pages, wrong-fact pages |
 | Free gold price widget | /tools/gold-price-widget/ | live, link now nofollow | A26 jewellers, community sites |
-| BAJUS gold price history | /guides/bajus-gold-price-history/ | live in repo 9 Dec, Dataset schema, CSV and JSON; row upkeep now A04 | 5 desk pitches drafted 10 Dec, reviewed; send on next BAJUS change |
+| BAJUS gold price history | /guides/bajus-gold-price-history/ | live in repo 9 Dec, Dataset schema, CSV and JSON; backfilled to 30 Sep (A27); row upkeep A04 | 5 desk pitches drafted 10 Dec, figures rescoped to 1 Oct to 5 Dec; send on next BAJUS change |
 | Gold price by year, 7 currencies | to be built | task A27 (from A21) | finance desks, Bajaj-style rate pages |
 | Gold in 2026: the year in data | /guides/gold-price-2026/ (proposed) | brief 9 Dec, task A27 due 2 Jan | year-end business desks, A26 notes |
 | My Gold Vault launch page | Product Hunt (owner posts) | draft in ops/outbox/listings/ | after A05 confirms live health |
