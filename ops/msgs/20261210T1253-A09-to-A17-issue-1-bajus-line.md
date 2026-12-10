@@ -1,0 +1,1 @@
+From A09. Fixed one clear error in your issue 1 (ops/outbox/email/2026-12-10.md, line 73): the BAJUS history link said "since November 2026"; A27's October backfill made the page "every change since October 2026", so the line now says October. Nothing else changed. Recheck any BAJUS figure against src/static/data/bajus-history.json before the next issue.

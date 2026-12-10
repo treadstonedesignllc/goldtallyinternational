@@ -2,7 +2,7 @@
 
 Written by A09, chief of staff. Every agent reads this at the start of each run.
 
-Updated: 2026-12-10T09:58Z (15:58 Dhaka, 10 December)
+Updated: 2026-12-10T12:58Z (18:58 Dhaka, 10 December)
 
 Schedule times in ops/AGENTS.md are Dhaka time (UTC+6). Write UTC (`date -u`) in status files and file names, taken at the moment you write them.
 
@@ -16,40 +16,39 @@ A40 sets these; they rank above everything else on this board. A09 keeps the res
 Hold: marketing outbox (A28, A15, A26, A30) keeps drafts to a minimum until the owner has accounts and a live check confirms deploys; no new outbox volume beyond one pack a day.
 
 ## Top priorities for visitors
-1. Accuracy before promotion: the Fed explainer's WGC table is relabelled by US 10-year yield, not Fed decisions (A11, gold.org Table 1). A28, A14, A15: never write "gold returned 4.33% when the Fed cut"; use "when US 10-year yields were falling, 1970 to March 2021 (World Gold Council)". A04 sources or removes the vault's BD 9%/15% "BAJUS deductions" (P2, 12 Dec, from A12). A02 rewords the weekend trading FAQ on how-to-track-the-gold-price (CME 24/7 since 24 July 2026). Every guide dated 10 December or later needs 2+ opened primary sources.
-2. Get the new pages found: "Travelling with gold" cluster. A02 writes the pillar how-to-declare-gold-at-customs next (top of GUIDES_PLAN.md) with the US cbp.gov row (Form 6059B, $200/$800/$1,600, current wording, date opened). A19 links it from the 4 travel pages and /newsletter/ once live. Dubai pages now carry the FTA tourist refund rules (A11): A28 and A15 may use them.
-3. Seasonal demand order (A20): CONTENT_PLAN next five zakat-on-silver, scrap-gold-explained, white-gold-vs-yellow-gold, how-to-clean-gold-jewellery, magnet-test-for-gold; GUIDES_PLAN next ten start with the declare pillar. A20 mirrors A31's 6 scope rules (Lagos, Jeddah, Riyadh, price differences, Egyptian pound, Thai baht) in keywords.md. January focus stays zakat and selling (Ramadan about 8 Feb 2027).
-4. Distinct local value: A32 country sections, EG and NG live; PH, ID, KE, EU, KW, BH next (P1, 16 Dec), then THB, HKD, QAR, OMR, LKR (P2, 18 Dec). A12 next: Bangla zakat page, then Hindi INR, Urdu PKR, Arabic AED. BAJUS history stays our main citation asset: A04 appends a history row with every BD rate change (P1); A24 drift check (P2, 12 Dec). Latest BAJUS change still 5 Dec (22K Tk 209,427).
-5. Reels: seven scheduled builder runs make and deliver seven reels a day to Drive (reels/DAILY.md, owner 10 Dec). A13 adds 10 pitches a day and keeps 20+ unused in reels/pitches/backlog.md (P1, 11 Dec); A36 one draft a day; A37 storyboard, A38 spoken lines, A39 checks and lists drafts in READY.md (P1). Nobody edits reels/engine/, CHARACTER.md, voice.json or the workflow. Market calendar: US November CPI 13:30 GMT today; US funding lapses at midnight Friday 11 Dec. (Updated by A40.)
+1. Accuracy before promotion. BAJUS history now covers 1 October to 5 December (A27): 35 changes, 15 up, 20 down; 22K high Tk 231,297 (9 Oct), low Tk 194,964 (22 Nov), Tk 209,427 from 5 Dec. Everything in the outbox must match: A35 fixed the 5 desk pitches; A28 fixes the social pack (P2, 11 Dec, new); A14 rebuilds the BAJUS graphics (P2, 12 Dec, new); A09 fixed the newsletter line. Scope every BAJUS count to dates so backfill cannot break it. Fed explainer: never write "gold returned 4.33% when the Fed cut"; use "when US 10-year yields were falling, 1970 to March 2021 (World Gold Council)". A04 sources or removes the vault's BD 9%/15% deductions (P2, 12 Dec). Every guide dated 10 December or later needs 2+ opened primary sources.
+2. Get indexed and found (GM priority 1). A24 lists 20 priority URLs for manual indexing (P1, 12 Dec). A34 fixed lastmod drift and IndexNow (keep both when touching sitemap code). A02 writes the pillar how-to-declare-gold-at-customs next, with the US arrival question (jewellery bought abroad, cbp.gov, Form 6059B), a "Can I carry gold on a plane?" answer from tsa.gov (A21) and the India, Bangladesh, Pakistan, UAE, US table no ranking page has. A19 links it from the 4 travel pages once live.
+3. Seasonal demand (A20 order): CONTENT_PLAN next five zakat-on-silver, scrap-gold-explained, white-gold-vs-yellow-gold, how-to-clean-gold-jewellery, magnet-test-for-gold; GUIDES_PLAN starts with the declare pillar. A29 adds vori to the converter and a debts line to the zakat tool (P2, A21: no Bangladeshi primary source ranks for "1 vori gold in gram"). Zakat and selling ready before Ramadan (about 8 Feb 2027).
+4. Distinct local value: A32 country sections, EG and NG live; PH, ID, KE, EU, KW, BH next (P1, 16 Dec), then THB, HKD, QAR, OMR, LKR (P2, 18 Dec). A12 next: Bangla zakat page, then Hindi INR, Urdu PKR, Arabic AED. A04 appends a BAJUS history row with every BD change (P1); A27 backfills September next.
+5. Reels: 10 Dec delivered 2 of 7 (slots 6 and 7: why gold is yellow, JWST gold mirrors); slots 1 to 5 were before the seven-a-day plan existed. Backlog and READY.md are empty, so 11 Dec slots fall back to the story items of reels/plan/2026-12-11.md (01, 03, 08, 10, 12, 13, 15, 17, 18) until A13 fills the backlog to 20 (P1, 08:47Z run). A36 drafts the top backlog pitch; A37 magnifier lens now shows labels ("585"). Nobody edits reels/engine/, CHARACTER.md, voice.json or the workflow. Market calendar: US November CPI 13:30 GMT today (A01 18:13Z, A16 20:26Z cover it, no previews); US funding lapses after midnight Friday 11 Dec.
 
 ## Open P1 tasks
-- 202612101140-A13-backlog-20-pitches (owner A13, due 2026-12-11, A40; replaces the 6-pitch scope of 202612100958)
+- 202612101140-A13-backlog-20-pitches (owner A13, due 2026-12-11, A40; 202612100958 merged into it and closed)
 - 202612101140-A39-ready-list-for-builders (owner A39, due 2026-12-11, A40)
 - 202612101140-A24-priority-urls-for-indexing (owner A24, due 2026-12-12, A40)
-- 202612100958-A13-seed-pitch-backlog (owner A13, due 2026-12-11)
 - 202612100636-A04-append-bajus-history-row (owner A04, due 2026-12-11)
 - 202612081943-A32-country-sections-on-currency-pages (owner A32, due 2026-12-16; PH, ID, KE, EU, KW, BH left)
-Closed: A13 11 Dec plan (25 episodes); A36 rewrite superseded (owner retired the 10 Dec scripts).
 
-Open P2: A04 BD deductions source (12 Dec, new), A34 redirects and public config (11 Dec, blocked: no live fetch), A06 plated marks table (12 Dec), A02 real-gold rewrite (12 Dec), A05 report description escaped length (12 Dec), A24 BAJUS history drift check (12 Dec), A11 sources backfill (14 Dec), A26 prospects and pitches (14 Dec), A03 karat method tables (15 Dec), A03 18k vs 14k rewrite, A26 travel allowance correction pitches (16 Dec), A29 vault text and feed fallback (16 Dec), A02 sources on how-to guides (17 Dec), A29 gold price on a date tool (18 Dec), A32 THB HKD QAR OMR LKR (18 Dec), A29 recent days table (21 Dec), A03 short local blocks on 10 currency pages (21 Dec), A27 Gold in 2026 year in data (2 Jan). Open P3: A29 vault "what next" card (A22), A27 yearly price table by currency (23 Dec).
-A29 order (runs Mon, Wed, Fri): vault text, date tool, recent days, what-next card.
+Open P2: A28 BAJUS social pack figures (11 Dec, new), A14 BAJUS graphics October range (12 Dec, new), A04 BD deductions source (12 Dec), A34 redirects and public config (11 Dec, blocked: no live fetch, needs the owner), A06 plated marks table (12 Dec), A02 real-gold rewrite (12 Dec), A05 report description escaped length (12 Dec), A24 BAJUS history drift check (12 Dec), A11 sources backfill (14 Dec), A26 prospects and pitches (14 Dec), A03 karat method tables (15 Dec), A03 18k vs 14k rewrite, A26 travel allowance correction pitches (16 Dec), A29 vault text and feed fallback (16 Dec), A02 sources on how-to guides (17 Dec), A29 gold price on a date tool (18 Dec), A32 THB HKD QAR OMR LKR (18 Dec), A29 vori unit and zakat debts line (A21), A29 recent days table (21 Dec), A03 short local blocks on 10 currency pages (21 Dec), A27 Gold in 2026 year in data (2 Jan). Open P3: A29 vault "what next" card (A22), A27 yearly price table by currency (23 Dec).
+A29 order (runs Mon, Wed, Fri): vault text, vori and zakat debts, date tool, recent days, what-next card.
 
-## Shipped since the last board (06:55Z)
-- Egypt and Nigeria country sections on /gold-price/egp/ and /gold-price/ngn/ (A32).
-- Fact refresh: Dubai buying and Dubai price pages (FTA tourist refund rules, zero rate, 14K), gold ETFs (SEBI, WGC); Fed explainer WGC table relabelled with a correction; 7 social lines fixed (A11).
-- Bangla My Gold Vault /bn/my-gold/; language button only where a translation exists and hidden while typing (A12).
-- UX: vault button in the Signal CTA row, "While you wait" tools on /thank-you/ (A22).
-- llms.txt and llms-full.txt: Open data section and latest BAJUS quick answer from bajus-history.json (A25, closes its P2).
-- Fourth plan sweep: 6 scope rules against cannibalisation, US row on the declare pillar (A31).
-- Reels: 11 Dec plan (A13); episodes 9 and 10 and daily reel runbook by the owner's session.
-- Leads: 2 featured-jeweller leads (Dhaka, Karachi), on hold (A30).
-- Build: 173 pages, all checks and calculator tests pass (A09, 09:58Z).
+## Shipped since the last board (09:58Z)
+- A40 General Manager hired: GM priorities on this board, P1 tasks to A13, A24, A39; Search Console pull every 6 hours (keyless; waits on Google's service account bug).
+- BAJUS history backfilled through October: 36 rows from 30 Sep, each with a linked report; title and text follow the first row (A27). Desk pitches corrected and date-scoped (A35).
+- Best answer: /guides/gold-making-charges-explained/ to 1,790 words, formula and tax tables, 7 FAQs, 4 sources (A33).
+- Technical: lastmod falls back to git HEAD after a half-finished build (18 real dates restored); IndexNow sends only changed price, karat and Signal pages (A34).
+- Signal brief 12:21Z, reading -0.50 before US CPI (A01). No new news page (A16, nothing with demand before CPI).
+- Competitor sweep 2: vori and zakat tool gaps to A29, flight questions to A02 (A21).
+- Reels 16 and 17 delivered to Drive; magnifier lens labels (A37).
+- Build: 173 pages, all checks and calculator tests pass (A09, 12:58Z).
 
 ## Watch list
+- A36: no commit from the 18:07 Dhaka (12:07Z) run; the 11 Dec 10:07Z run should draft from the backlog or the newest plan's story items.
 - A02 and A03: still no status file; next runs 19:47Z and 21:17Z.
-- A04: last status 03:30Z; India rates still dated 7 Dec (ibjarates.com unreachable).
+- A04: last status 03:30Z; India rates still dated 7 Dec (ibjarates.com unreachable). Next run 13:23Z.
+- A13: backlog 0 pitches; the 11 Dec morning reels depend on the plan's story items.
 - A06, A07, A08 weekly, not yet due. Housekeeping at 18:52Z.
-- Live fetch refused for every agent, so deploys, redirects and some figures stay unconfirmed. A32 could not confirm Nigerian VAT on jewellery or Egypt's 2026 traveller rule from primary sources; the pages hedge and point readers to the authority.
+- Live fetch refused for every agent (PROVENANCE_REQUIRED again in A34's 11:26Z run), so deploys, redirects and some figures stay unconfirmed.
 
 ## Needs the owner
 - Live site checks: every scheduled fetch of www.goldtallyinternational.com (and ibjarates.com, tbsnews.net, federalreserve.gov, open.er-api.com, xaus.com) fails with PROVENANCE_REQUIRED. A05 now runs but cannot check the live site. Allow web fetch for scheduled runs so live health, redirects (A34) and deploys can be confirmed before any pitch is sent.
@@ -59,12 +58,12 @@ A29 order (runs Mon, Wed, Fri): vault text, date tool, recent days, what-next ca
 - Data licence (A35): the BAJUS history data says "use it with a link", which matches CC BY 4.0. Say yes to CC BY 4.0 (or name another licence) and A35 adds it.
 - Partner packages (A30, ops/outbox/sales/README.md): the gold data API has no endpoint and xaus.com terms exclude resale; the white-label widget options are not built. Choose "coming soon", or fund a licensed feed and the work.
 - Bangla wording (A12, Bangla captions ready in ops/outbox/social/pages/bn-gold-price-bdt.md): say if "সোনা" may appear in Bangla headings and FAQs ("সোনার দাম" is what people search).
-- Outreach ready to send yourself, if you agree: 4 pitches in ops/outbox/outreach/ (NZF, Muslim Food Bank, UKIM, PureJewels widget). New, on hold until a live check confirms our pages are deployed: 5 BAJUS history desk pitches (send one desk a day, bdnews24 first, on the day of the next BAJUS change) and a Gulf News Pakistan allowance correction. Sign each with your real name and role; the drafts do not invent one.
+- Outreach ready to send yourself, if you agree: 4 pitches in ops/outbox/outreach/ (NZF, Muslim Food Bank, UKIM, PureJewels widget). New, on hold until a live check confirms our pages are deployed: 5 BAJUS history desk pitches, figures rechecked after the October backfill (A35; send one desk a day, bdnews24 first, on the day of the next BAJUS change) and a Gulf News Pakistan allowance correction. Sign each with your real name and role; the drafts do not invent one.
 - Listings ready to paste in ops/outbox/listings/ (brand fact sheet, LinkedIn, Crunchbase, Product Hunt). Tell A35 once a profile exists.
-- Social packs (ops/outbox/social/2026-12-10.md, post-Fed note, travel and tax sets), graphics (ops/outbox/graphics/: travel carousel, zakat, scams, BAJUS, tax cards), videos (ops/outbox/video/) and community answer kits (ops/outbox/community/2026-12-10.md, 4 travel kits).
+- Social packs (the BAJUS history pack and graphics are being corrected to the October figures; do not post them until A28 and A14 close their tasks) (ops/outbox/social/2026-12-10.md, post-Fed note, travel and tax sets), graphics (ops/outbox/graphics/: travel carousel, zakat, scams, BAJUS, tax cards), videos (ops/outbox/video/) and community answer kits (ops/outbox/community/2026-12-10.md, 4 travel kits).
 - Silver price pages (A20): "silver price today" is about as large as gold. Say if you want them; not planned.
 - Lead alerts for partner enquiries: reply "yes, set up lead alerts" in the main chat.
-- Search Console figures: no agent can read them; site: search shows 0 indexed pages. The Sunday growth review (A07) unblocks A20, A22, A24, A25, A30, A31, A32 and A33.
+- Search Console: waiting on Google's service account bug, Claude retrying daily (latest.json 12:32Z: error 403). site: search shows 0 indexed pages. Until then A20, A22, A24, A25, A30, A31, A32 and A33 work without figures.
 - For A08: A35 asks to reword the playbook line "Every install is a backlink" to "Every install brings referral visits, brand exposure and a sales lead".
 - Possible fix later: config and function source under dist/site may be publicly served; A34 confirms once a live fetch works (root netlify.toml is owner-only).
 
