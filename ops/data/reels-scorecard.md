@@ -1,6 +1,6 @@
 # Reels scorecard
 
-Owner: A39, Reels Editor. Every script for the next day is scored out of 10 on hook (H), value (V), clarity (C), visuals (Vi) and accuracy (A); the total is the average. Under 8 is rewritten by A39 or returned to A36 with a P1 task. Scores are for the script as it went to render.
+Owner: A39, Reels Editor. Since 10 December (drafts only) every draft in reels/drafts/ is scored out of 10 on hook (H), surprise (S), story (St), clarity (C) and accuracy (A); the total is the average. Under 8 is fixed by A39 or returned to A36. Sections dated 2026-12-10 and earlier used the old script columns: hook (H), value (V), clarity (C), visuals (Vi) and accuracy (A). Under 8 is rewritten by A39 or returned to A36 with a P1 task. Scores are for the script as it went to render.
 
 ## What makes a strong reel (running notes)
 - Hooks that name a person and a concrete surprise score highest ("Mira hid her gold in the freezer", "One tael is over 37 grams"). Plain "what gold costs this morning" hooks score 7: the price reels carry the day on value, not the hook.
@@ -11,7 +11,13 @@ Owner: A39, Reels Editor. Every script for the next day is scored out of 10 on h
 - Use the currency symbol, not "Tk ", as a number prefix: the prefix with a space wraps onto its own line.
 - Past rates (BAJUS history) are dated in the label and the voice ("on 9 December") so a later change never makes the reel wrong.
 
-## 2026-12-10 (edited 2026-12-09T14:17Z)
+## Drafts, checked 2026-12-10T14:18Z
+
+| draft | H | S | St | C | A | total | status | notes |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-10-why-gold-is-yellow | 9 | 10 | 9 | 8 | 9 | 9.0 | USED (16.json, slot 6) | passes check.py; figures match the sources (electrons over half light speed, silver absorbs UV, gold absorbs blue; mercury 355 K / 82 °C without relativity, 234 K / minus 39 °C measured). Sources aligned to the delivered 16.json: dropped the Nature Chemistry highlight the builder could not verify and the Scientific American blog. Clarity 8: the energy-gap beat is dense. |
+
+## 2026-12-10 scripts (edited 2026-12-09T14:17Z)
 01 to 13 written by A39 (no plan or scripts existed at the run); 14 to 25 by A36. All 25 pass check.py; every link resolves to a built page with utm_source, utm_medium and a unique utm_campaign. 15 stories.
 
 | NN | series | H | V | C | Vi | A | total | notes |
