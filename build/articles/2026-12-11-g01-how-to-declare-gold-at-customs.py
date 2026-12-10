@@ -1,0 +1,81 @@
+_dec_steps = [
+    ("Look up the rule for the country you are entering", "Each country publishes its own allowance and declaration rule for gold. Check the customs authority's page before you fly, because limits and forms change."),
+    ("Gather the paperwork", "Pack the purchase invoice for every new piece, showing weight, karat and price. Keep it in your hand luggage, with the gold."),
+    ("List, weigh and photograph each piece", "A short list with weights and photos lets an officer check what you carry quickly and helps you prove what you brought in when you leave again."),
+    ("Use the online declaration where one exists", "India accepts Form CBD-I through ICEGATE or the Atithi app from three days before arrival. The UK takes online declarations from five days before arrival. The UAE offers online disclosure and the Afseh app."),
+    ("Go to the red channel if anything must be declared", "The green channel is only for passengers with nothing to declare. If you are over an allowance, carrying goods for sale, or unsure, use the red channel or the red point phone."),
+    ("Show the gold, pay any duty and keep the receipt", "Present the pieces and invoices, pay what is assessed, and keep the customs receipt with your purchase records."),
+]
+
+guide("how-to-declare-gold-at-customs", "How to declare gold at customs: a step by step guide", "Declare gold at customs",
+      "How to declare gold at the airport: red and green channels, online forms, receipts to carry, and a country table linking to each official allowance page.",
+      "dubai", 8, f'''
+<p><strong>To declare gold at customs, you tell the officers what you carry before you pass the green channel: online where the country allows it, or in person at the red channel. Take the purchase invoices in your hand luggage, because duty is worked out from the value of the gold.</strong> U.S. Customs and Border Protection sums up the rule many authorities follow: "if in doubt, declare it."</p>
+<p>This guide covers the declaring process. The allowances themselves differ by country and change often, so each row in the table below links to the page that sets out the full rule and its source.</p>
+
+<h2>Step by step</h2>
+<ol>{"".join(f"<li><strong>{a}.</strong> {b}</li>" for a, b in _dec_steps)}</ol>
+
+<h2>Country overview: what to declare and where</h2>
+{tbl(["Country", "Headline rule for gold", "How to declare", "Full rule"], [
+    ["India", "40 g of jewellery duty free for women and 20 g for others, after more than one year abroad. Bars and coins are never duty free.", "Form CBD-I on ICEGATE or the Atithi app, or the Red Channel (Baggage Regulations, 2026)", '<a href="/guides/bringing-gold-to-india-from-abroad/">Bringing gold to India</a>'],
+    ["Bangladesh", "100 g of ornaments duty free once a year; one bar of up to 117 g a year with duty", "Declare on arrival; undeclared gold can be detained", '<a href="/guides/bringing-gold-to-bangladesh/">Bringing gold to Bangladesh</a>'],
+    ["Pakistan", "Personal jewellery in reasonable quantity on the first visit of the year; no gram limit set", "Declaration on arrival and departure; a yes on the gold question sends you to the Red Channel", '<a href="/guides/bringing-gold-to-pakistan/">Bringing gold to Pakistan</a>'],
+    ["United Arab Emirates", "No weight limit for personal gold; declare cash, precious metals and stones worth more than AED 60,000", "Online disclosure or the Afseh app; disclosure is free", '<a href="/guides/dubai-gold-customs-allowance/">Dubai gold customs allowance</a>'],
+    ["United States", "Residents declare everything bought abroad; personal exemption of $200, $800 or $1,600", "CBP Form 6059B or the officer at the booth", "CBP, What to expect when you return (opened 11 December 2026)"],
+    ["United Kingdom", "Goods allowance of £390 for most travellers; gold is not named separately", "Online from five days before arrival, the red channel or the red point phone", "GOV.UK, Travelling to the UK"],
+    ["European Union", "Gold coins of at least 90% gold and bullion of at least 99.5% count as cash; declare €10,000 or more entering or leaving the EU", "The cash declaration of the member state you enter or leave", "Regulation (EU) 2018/1672, Annex I"],
+], "How to declare gold at customs by country, with links to the full rules")}
+<p>The allowances in this table were correct on the date each owner page was published. Confirm the current rule with the customs authority before you travel.</p>
+
+<h2>Red channel or green channel?</h2>
+<p>Most international airports use a two channel system. The green channel is for passengers with nothing to declare, and the red channel is for everyone else. Officers can still stop and search anyone in the green channel. Hong Kong Customs, for example, says passengers with dutiable goods over the exemption, or currency and bearer instruments over HKD 120,000, must use the red channel, and that green channel users remain liable to examination.</p>
+<p>Choosing the green channel when you carry gold above the allowance counts as failing to declare. In the UK, GOV.UK warns that smuggling can lead to prosecution and imprisonment and that goods can be seized. Under India's Customs Baggage Regulations, 2026, a passenger with dutiable or prohibited goods must declare them before entering the green channel.</p>
+
+<h2>Declaring before you land</h2>
+<p>Several countries now let you declare online, which shortens the time at the airport:</p>
+<ul>
+<li><strong>India:</strong> Form CBD-I can be filed electronically on ICEGATE or through the Atithi web or mobile app up to three days before arrival, and updated until you land. Answering yes on the jewellery question means using the Red Channel.</li>
+<li><strong>United Kingdom:</strong> you can declare online from five days (120 hours) before arrival. Keep the reference number and the email receipt.</li>
+<li><strong>United Arab Emirates:</strong> the official government portal says travellers declare amounts over AED 60,000 in cash, financial instruments, precious metals or valuable stones online or through the Afseh app.</li>
+</ul>
+
+<h2>When gold counts as cash</h2>
+<p>Some countries treat gold like money at the border, with a separate cash declaration. Under Annex I of EU Regulation 2018/1672, "cash" includes gold coins with a gold content of at least 90% and bullion such as bars, nuggets or clumps with a gold content of at least 99.5%. Carrying €10,000 or more of these into or out of the EU must be declared. In the UAE, the AED 60,000 disclosure threshold applies per family member aged 18 or over, and amounts held by minors count toward the accompanying adult's limit.</p>
+<p>The UK's cash page lists gold coins, bullion and nuggets as cash only for travel between Northern Ireland and a country outside the UK, at €10,000. For Great Britain, the cash rule covers £10,000 or more and does not list gold. The US cash form, FinCEN 105, covers currency and monetary instruments over $10,000, and the CBP pages we read do not say whether gold bullion coins count. Ask CBP before you travel if this applies to you.</p>
+
+<h2>What to carry with your gold</h2>
+{tbl(["Document", "Why it helps"], [
+    ["Purchase invoice with weight, karat and price", "Customs values dutiable gold from the invoice or the day's rate. CBP advises keeping receipts in your carry on bag."],
+    ["Export or departure certificate", "India's CBD-III certificate records jewellery you take abroad, so you can show it was yours before you left."],
+    ["Photos and a weight list", "Helps match each piece to its invoice and speeds up an inspection."],
+    ["Online declaration reference", "Proof that you declared before arrival, where the country offers it."],
+    ["Customs receipt for any duty paid", "Shows the gold entered legally, which buyers and tax offices may ask about later."],
+], "Documents to carry when declaring gold at customs")}
+<p>To check what your gold is worth before you travel, use the <a href="/tools/gold-value-calculator/">gold value calculator</a>. If you are buying gold abroad, the <a href="/tools/dubai-vs-home-gold-price/">Dubai vs home price tool</a> compares the cost with your home market, and <a href="/guides/is-gold-cheaper-in-dubai/">is gold cheaper in Dubai</a> covers the costs that narrow the gap.</p>
+
+<h2>United States: what returning residents declare</h2>
+<p>CBP Form 6059B asks US residents to declare all articles acquired abroad that they are bringing into the country. Visitors declare the value of all articles that will remain in the United States. The personal exemption is $200, $800 or $1,600 depending on the countries visited: $1,600 when returning from the US Virgin Islands, American Samoa or Guam, $800 from most other places, and $200 if you were abroad for less than 48 hours or used an exemption in the previous 30 days. Gifts bought abroad must be declared too. CBP's page on what to expect when you return was last modified on 23 August 2018, so confirm details with CBP.</p>
+
+<h2>Travelling out with your own gold</h2>
+<p>Declaring on the way out can matter as much as on the way in. Pakistan's baggage rules require a declaration on arrival and departure. The EU cash rule applies when you leave the EU as well as when you enter. If you carry valuable jewellery abroad and plan to bring it home, a departure record or certificate makes the return easier. Our guide to <a href="/guides/how-to-insure-gold/">insuring gold</a> explains travel cover, and <a href="/my-gold/">My Gold Vault</a> keeps a list of your pieces with weights and purity.</p>''',
+      faqs=[("Do I need to declare gold jewellery at the airport?", "It depends on the country and the amount. Most countries let you bring personal jewellery within an allowance, and you must declare anything above it. US Customs and Border Protection tells travellers that if in doubt, they should declare it."),
+            ("What happens if I do not declare gold?", "Rules differ by country, but undeclared goods can be seized and fines or prosecution can follow. GOV.UK says smuggling can lead to prosecution and imprisonment, and the UAE says violators face a customs fine or referral to law enforcement."),
+            ("Can I declare gold online before my flight lands?", "In some countries, yes. India accepts Form CBD-I on ICEGATE or the Atithi app up to three days before arrival, the UK accepts online declarations from five days before arrival, and the UAE offers online disclosure and the Afseh app."),
+            ("Does gold count as cash at customs?", "In the EU, gold coins of at least 90% gold and bullion of at least 99.5% gold count as cash, and €10,000 or more must be declared when entering or leaving. The UAE asks travellers to declare precious metals worth more than AED 60,000."),
+            ("Should I carry receipts for my gold when I travel?", "Yes. Invoices show the weight, karat and price customs uses to value dutiable gold, and they help prove that jewellery you take abroad was already yours.")],
+      tools=[("/tools/dubai-vs-home-gold-price/", "Dubai vs Home price tool"), ("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/my-gold/", "My Gold Vault")],
+      keyfigs=[("UAE disclosure", "Over AED 60,000"), ("EU cash rule", "€10,000"), ("US exemption", "$200 to $1,600")],
+      howto=_dec_steps, date="2026-12-11", cat="howto",
+      sources=[("Government of India: Customs Baggage (Declaration and Processing) Regulations, 2026, Notification 15/2026-Customs (N.T.)", "https://www.indiabudget.gov.in/doc/cen/cus1526.pdf"),
+               ("U.S. Customs and Border Protection: Form 6059B, customs declaration", "https://cbp.gov/sites/default/files/2024-07/cbp_form_6059b_english_0.pdf"),
+               ("U.S. Customs and Border Protection: What to expect when you return", "https://www.cbp.gov/travel/us-citizens/know-before-you-go/what-expect-when-you-return"),
+               ("U.S. Customs and Border Protection: Types of exemptions", "https://www.cbp.gov/travel/international-visitors/kbyg/types-exemptions"),
+               ("U.S. Customs and Border Protection: Money and other monetary instruments", "https://cbp.gov/travel/international-visitors/kbyg/money"),
+               ("GOV.UK: Travelling to the UK", "https://www.gov.uk/government/publications/travelling-to-the-uk/travelling-to-the-uk"),
+               ("GOV.UK: When to declare goods", "https://www.gov.uk/duty-free-goods/when-to-declare-goods"),
+               ("GOV.UK: Bringing cash into the UK", "https://gov.uk/bringing-cash-into-uk"),
+               ("Regulation (EU) 2018/1672 on controls on cash entering or leaving the Union, Annex I", "https://legislation.gov.uk/eur/2018/1672/annexes/2018-10-23?view=plain"),
+               ("UAE Government portal: Customs clearance", "https://u.ae/en/information-and-services/visiting-and-exploring-the-uae/Tourist-services-and-information/Customs-clearance"),
+               ("ICP: travellers instructed to disclose cash amounts", "https://icp.gov.ae/en/media-center/identity-citizenship-customs-and-ports-security-instructs-travellers-to-disclose-cash-amounts"),
+               ("Hong Kong Customs: Red and Green Channel System", "https://www.customs.gov.hk/en/service-enforcement-information/passenger-clearance/red-green-channel-system/index.html")])

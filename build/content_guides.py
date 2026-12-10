@@ -346,7 +346,7 @@ guide("zakat-on-gold-explained", "Zakat on gold explained", "Zakat on gold",
 <p>Use the market value of gold on the day your zakat falls due. Buyers' prices, which sit below melt value, are sometimes used by people who want the value they could actually realise. Both approaches are followed; the spot-based figure is the more common basis and the one Gold Tally International shows.</p>
 <h2>Paying in money or in gold</h2>
 <p>Zakat on gold may be paid in money at the current value or in gold. Most people pay in money. Recalculate each year, since both your holdings and the price will have changed.</p>
-<p>For the method in order, from fixing your zakat date to recording the payment, read <a href="/guides/how-to-pay-zakat-on-gold-step-by-step/">how to pay zakat on gold step by step</a>.</p>''',
+<p>For the method in order, from fixing your zakat date to recording the payment, read <a href="/guides/how-to-pay-zakat-on-gold-step-by-step/">how to pay zakat on gold step by step</a>. For a jeweller's stock held for sale, see <a href="/guides/how-to-pay-zakat-on-gold-business-stock/">zakat on jewellery shop stock</a>.</p>''',
       faqs=[("What is the nisab for gold?", "85 grams of pure gold. In money terms it changes with the gold price, so check it on the day your zakat is due."),
             ("Is zakat due on gold jewellery I wear?", "Scholars differ. The Hanafi school says yes; the majority view in the other three Sunni schools is that jewellery for permissible personal use is exempt. Please ask a scholar you trust."),
             ("Do I pay zakat on 22K gold by its full weight?", "No. Zakat is assessed on the pure gold content. Multiply the weight by 91.67% for 22K, 87.5% for 21K or 75% for 18K."),

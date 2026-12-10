@@ -51,7 +51,7 @@ guide("gold-weight-units-around-the-world", "Gold weight units: tola, tael, baht
 <h2>What one unit of pure gold is worth</h2>
 <p>A price per unit is the price per gram times the grams in the unit. The table uses our <strong>example</strong> price of {money(g())} per gram of pure gold. Where the local unit is normally quoted for a lower purity, such as the Thai baht or the Sri Lankan sovereign, multiply again by that purity.</p>
 {tbl(["Unit of pure gold", "Value (example)"], _wu_val, "Example value of one unit of pure gold")}
-<p>For live prices per gram, tola and ounce in 36 currencies, see the <a href="/gold-price/">live gold price</a>. To compare karats as well as units, use the <a href="/tools/karat-purity-converter/">karat and purity converter</a> or read our <a href="/guides/gold-karats-explained/">gold karat chart</a>.</p>''',
+<p>For live prices per gram, tola and ounce in 36 currencies, see the <a href="/gold-price/">live gold price</a>. To compare karats as well as units, use the <a href="/tools/karat-purity-converter/">karat and purity converter</a> or read our <a href="/guides/gold-karats-explained/">gold karat chart</a>. For buying by the tael and chi in Vietnam, see <a href="/guides/how-to-buy-gold-in-vietnam/">how to buy gold in Vietnam</a>.</p>''',
       faqs=[("How many grams is 1 tola of gold?", "1 tola is 11.6638 grams, which is 180 grains."),
             ("How many grams is 1 tael of gold?", "A Hong Kong gold tael is 37.429 grams. A Vietnamese lượng, also called a tael, is 37.5 grams."),
             ("How many grams is 1 baht of gold in Thailand?", "One baht weight is 15.244 grams of 96.5% gold."),

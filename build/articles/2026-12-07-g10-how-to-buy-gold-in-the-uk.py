@@ -54,7 +54,7 @@ guide("how-to-buy-gold-in-the-uk", "How to buy gold in the UK: VAT, CGT and hall
 
 <h2>Paying and identity checks</h2>
 <p>Expect dealers to ask for identification for large purchases, because businesses dealing in high value goods must follow money laundering rules. Pay by bank transfer or card so there is a record, and keep the invoice with the item's details.</p>
-<p>For how gains are worked out and reported when you sell, see <a href="/guides/how-to-pay-tax-on-selling-gold-in-the-uk/">capital gains tax on gold in the UK</a>.</p>''',
+<p>For how gains are worked out and reported when you sell, see <a href="/guides/how-to-pay-tax-on-selling-gold-in-the-uk/">capital gains tax on gold in the UK</a>. When you come to sell, see <a href="/guides/how-to-sell-gold-in-the-uk/">how to sell gold in the UK</a>.</p>''',
       faqs=[("Is there VAT on gold in the UK?", "Investment gold bars of at least 995 fineness and qualifying gold coins are exempt from VAT. Jewellery and other gold that does not meet HMRC's definition carry VAT."),
             ("Which gold coins are free of capital gains tax in the UK?", "Britannias and sovereigns, because they are UK legal tender. Gains on foreign coins and bars can be taxable for UK residents."),
             ("Does all gold jewellery in the UK have to be hallmarked?", "Gold articles weighing more than 1 g must be hallmarked before being sold as gold. There are four UK assay offices: London, Birmingham, Sheffield and Edinburgh."),

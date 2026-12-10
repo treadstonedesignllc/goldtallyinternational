@@ -1,0 +1,77 @@
+_halal_steps = [
+    ("Check that payment and delivery happen together", "When gold is exchanged for money, AAOIFI Shari'ah Standard No. 57 requires the exchange to be on the spot. Ask whether you pay today and receive the gold, or a title to specific gold, today."),
+    ("Check that you own specific gold", "The standard accepts physical delivery or constructive possession, such as a certificate for allocated bars issued on the trade date. It does not permit selling unallocated gold that has not been possessed."),
+    ("Check any gold for gold exchange", "Gold exchanged for gold must be equal in pure gold weight and handed over in the same session, even when one side is old jewellery and the other is new."),
+    ("Look for forward or futures features", "The standard rules out forwards, futures and contracts where both sides are deferred. A product built on these is not compliant under it."),
+    ("Read the product's own Shariah approval", "Funds, ETFs and accounts that claim compliance usually name their Shariah board and the standard they follow. Read that statement."),
+    ("Confirm with a scholar you trust", "Scholars differ on some points, such as buying jewellery in instalments. Ask a qualified scholar about your own case."),
+]
+
+guide("is-gold-investment-halal", "Is gold investment halal? What the Shariah standard says", "Is gold investment halal",
+      "Is gold investment halal? What AAOIFI Shari'ah Standard 57 allows for bars, coins, accounts, ETFs and instalments, and where scholars differ on the rules.",
+      "mark", 8, f'''
+<p><strong>Investing in gold is widely accepted as halal when the purchase follows the rules for exchanging gold: when you buy gold with money, payment and delivery must happen on the spot, and you must own real, identified gold, either in your hands or through an allocated title.</strong> AAOIFI Shari'ah Standard No. 57, "Gold and its Trading Controls", issued in November 2016 with the World Gold Council, sets these rules out clause by clause. Gold futures, forwards and the sale of unallocated gold that has not been possessed are not permitted under it.</p>
+<p>This page reports what the published standard and recognised fatwa bodies say. It is not a fatwa. Scholars differ on some points, so confirm your own case with a trusted scholar.</p>
+
+<h2>Why gold has special rules</h2>
+<p>Gold is one of the six commodities named in the hadith on exchange. In Sahih Muslim (hadith 1587), Ubada ibn al-Samit reports that gold is exchanged for gold "like for like and equal for equal, payment being made hand to hand." Because of this, the standard treats gold as a ribawi item measured by weight, and the rules of currency exchange (sarf) apply when gold is traded for gold, silver or money.</p>
+{tbl(["Exchange", "What Standard 57 requires", "Clause"], [
+    ["Gold for gold", "Equal weight of pure gold, both sides delivered in the same session", "3/1/1, 3/3/1/2"],
+    ["Gold for money", "Any agreed price, but on the spot", "3/2/1"],
+    ["Gold for silver", "Weights may differ, but on the spot", "3/1/1, 3/2/1"],
+    ["Gold for goods or services", "One side may be deferred", "3/1/4, 3/2/1"],
+    ["Both sides deferred, forwards, futures", "Not permitted", "3/2/2, 3/2/3, 8/1, 8/2"],
+], "Exchange rules for gold in AAOIFI Shari'ah Standard No. 57")}
+
+<h2>How common ways of investing in gold compare</h2>
+<p>The table sets each route against the standard. It describes the rules, not whether a particular product meets them.</p>
+{tbl(["Route", "Position under Standard 57", "What to check"], [
+    ["Bars and coins bought and paid for on the spot", "Permitted", "You pay and receive the gold, or its title, in the same session"],
+    ["Allocated gold account or bar certificate", "Permitted as constructive possession", "Certificate issued on the trade date (T+0), naming specific bars, with the right to take delivery"],
+    ["Unallocated gold account", "Selling unallocated gold without possession is not permitted", "Whether your gold is identified and allocated to you"],
+    ["Gold funds, sukuk and ETFs fully backed by gold", "Follow the gold rulings", "Whether units represent allocated gold and trades settle on the spot"],
+    ["Murabaha (cost plus profit) sale of gold", "Permitted if bought and resold on the spot", "No deferred payment for the gold itself"],
+    ["Futures, forwards, options on gold", "Not permitted", "Any deferred delivery or deferred payment on both sides"],
+    ["Shares in gold mining companies", "Permitted if the relevant Shariah parameters are met", "The company's own Shariah screening"],
+], "How gold investment routes compare under AAOIFI Shari'ah Standard No. 57")}
+<p>The World Gold Council, which worked with AAOIFI on the standard, says it has supported the growth of gold investment accounts, physical gold ETFs, spot contracts and gold savings plans designed for Islamic finance. Our guide to <a href="/guides/gold-etfs-explained/">gold ETFs</a> explains how a fund holds its gold, and <a href="/guides/how-to-invest-in-gold/">how to invest in gold</a> compares the main routes on cost and risk.</p>
+
+<h2>Is buying gold in instalments halal?</h2>
+<p>This is the point where published opinions differ most.</p>
+<ul>
+<li><strong>AAOIFI:</strong> the standard has no separate rule for jewellery. Its general rule is that gold exchanged for money must be on the spot.</li>
+<li><strong>Dar al-Ifta al-Misriyyah (Egypt):</strong> a 2006 fatwa says there is no legal objection to selling gold jewellery in instalments, because crafted jewellery is no longer a medium of exchange. It cites Ibn Taymiyyah and Ibn al-Qayyim and excludes gold made for men.</li>
+<li><strong>Federal Territory Mufti Office (Malaysia):</strong> its 2021 ruling (Al-Kafi 1817) says buying gold by instalment is prohibited as riba al-nasi'ah, citing the same hadith in Sahih Muslim.</li>
+</ul>
+<p>If you are looking at a jeweller's monthly scheme, read <a href="/guides/how-to-buy-gold-in-instalments/">how to buy gold in instalments</a> for how the schemes work, then ask a scholar which view to follow.</p>
+
+<h2>Paying by card or cheque</h2>
+<p>The International Islamic Fiqh Academy, in Resolution 84 of its ninth session (Abu Dhabi, April 1995), held that buying gold with a certified cheque is permissible when the exchange is completed in the same session. The same resolution postponed a ruling on gold mining shares and gold certificates, which the AAOIFI standard later addressed.</p>
+
+<h2>What about digital gold and apps?</h2>
+<p>We found no ruling from AAOIFI or a major fatwa body that addresses gold apps as a category. The same tests apply to each product: is the gold allocated and identified, is it bought on the spot, and can you take delivery? Read the provider's Shariah statement, if it has one, and check who regulates it. Our guide to <a href="/guides/how-to-buy-gold-online-safely/">buying gold online safely</a> covers the practical checks.</p>
+
+<h2>Worked example: exchanging old jewellery for new</h2>
+<p>Under clause 3/3/1/2, alloyed gold exchanged for gold must match in pure gold weight. These figures are <strong>examples</strong>.</p>
+{tbl(["Item", "Weight", "Purity", "Pure gold"], [
+    ["Old 21K bracelet handed in", "20.00 g", "87.5%", "17.50 g"],
+    ["New 22K bangle received", "19.09 g", "91.67%", "17.50 g"],
+], "Example of equal pure gold weight in a gold for gold exchange")}
+<p>If money also changes hands, for example a separate charge for the work, ask a scholar how the standard applies before you agree. The <a href="/tools/karat-purity-converter/">karat and purity converter</a> works out pure gold content for any karat.</p>
+
+<h2>Zakat on gold you invest in</h2>
+<p>Gold held as an investment is generally zakatable once it reaches the nisab and a lunar year has passed. Our guide to <a href="/guides/zakat-on-gold-explained/">zakat on gold</a> explains the nisab of 85 g of pure gold and where schools differ on jewellery, and the <a href="/tools/zakat-on-gold-calculator/">zakat on gold calculator</a> does the sum. To plan regular purchases, the <a href="/tools/gold-savings-planner/">gold savings planner</a> shows how much gold a monthly amount buys at the current price.</p>''',
+      faqs=[("Is buying physical gold halal?", "Buying bars, coins or jewellery is generally accepted as halal when you pay in full and receive the gold, or a title to specific gold, at the same time. AAOIFI Shari'ah Standard No. 57 requires gold exchanged for money to be on the spot."),
+            ("Are gold ETFs halal?", "Standard 57 says funds and ETFs whose assets are entirely gold follow the gold rulings, so the gold must be allocated and trades must settle on the spot. Some ETFs are built to meet this standard and publish a Shariah approval. Read the fund's own statement and ask a scholar."),
+            ("Is it halal to buy gold in instalments?", "Opinions differ. Egypt's Dar al-Ifta has said selling crafted gold jewellery in instalments is permissible, while Malaysia's Federal Territory Mufti Office has said buying gold by instalment is prohibited. AAOIFI's general rule requires spot exchange."),
+            ("Is trading gold futures halal?", "Under AAOIFI Shari'ah Standard No. 57, forwards, futures and contracts where both sides are deferred are not permitted."),
+            ("Is investing in gold mining shares halal?", "Standard 57 allows shares in gold mining companies provided the relevant Shariah parameters are met, which is usually checked through the company's Shariah screening.")],
+      tools=[("/tools/zakat-on-gold-calculator/", "Zakat on Gold Calculator"), ("/tools/gold-savings-planner/", "Gold Savings Planner"), ("/tools/karat-purity-converter/", "Karat and Purity Converter")],
+      keyfigs=[("Standard", "AAOIFI No. 57"), ("Issued", "November 2016"), ("Gold for money", "On the spot")],
+      howto=_halal_steps, date="2026-12-11", cat="howto",
+      sources=[("World Gold Council and AAOIFI: Shari'ah Standard on Gold (Standard No. 57), English text", "https://www.gold.org/download/file/17070/The-Shariah-Standard-on-Gold-English.pdf"),
+               ("World Gold Council: Shariah Gold Standard", "https://www.gold.org/gold-standards/shariah-gold"),
+               ("Sunnah.com: Sahih Muslim 1587c", "https://sunnah.com/muslim:1587c"),
+               ("Dar al-Ifta al-Misriyyah: Selling gold in installments", "https://www.dar-alifta.org/en/fatwa/details/4264/selling-gold-in-installments"),
+               ("Federal Territory Mufti Office, Malaysia: Al-Kafi 1817, the ruling of purchasing gold by instalment", "https://muftiwp.gov.my/en/artikel/al-kafi-li-al-fatawi/4917-al-kafi-1817-the-ruling-of-purchasing-gold-by-instalment"),
+               ("International Islamic Fiqh Academy: Resolution 84 (1/9)", "https://iifa-aifi.org/en/32503.html")])

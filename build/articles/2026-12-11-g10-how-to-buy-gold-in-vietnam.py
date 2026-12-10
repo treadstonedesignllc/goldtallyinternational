@@ -1,0 +1,74 @@
+_vn_steps = [
+    ("Decide between bars, plain rings and jewellery", "Tael bars, plain 24 karat rings and jewellery are priced differently and carry different premiums over the world price."),
+    ("Compare the buy and sell prices", "Shops quote a buying price and a selling price per tael or chi. The gap between them is what you lose if you sell straight back."),
+    ("Compare the local price with the world price", "Convert the world price to dong per tael. The difference shows the premium you are paying in Vietnam."),
+    ("Buy from a licensed seller", "Gold bars are sold by licensed gold trading companies and credit institutions. Ask for an invoice."),
+    ("Pay by bank transfer for larger amounts", "Under Decree 232/2025/ND-CP, gold payments of VND 20 million or more a day must go from your own account to the seller's account."),
+    ("Keep your invoice and ID record", "Gold bar traders must store buyers' identity information, and the invoice proves what you bought."),
+]
+
+_t = 37.5
+_c = 3.75
+_g24 = g(24)
+
+guide("how-to-buy-gold-in-vietnam", "How to buy gold in Vietnam: SJC bars, rings, chi and luong", "Buy gold in Vietnam",
+      "How to buy gold in Vietnam: tael (luong) and chi weights, SJC bars and plain rings, the 2025 rules under Decree 232, bank transfer limits, premiums and tax.",
+      "karat", 8, EX + f'''
+<p><strong>In Vietnam, gold is sold by the tael (luong or cay, 37.5 g) and the chi (3.75 g), mainly as SJC and other licensed gold bars, plain 24 karat rings, and jewellery. Since 10 October 2025, Decree 232/2025/ND-CP has required gold payments of VND 20 million or more a day to be made by bank transfer from the buyer's own account.</strong> Domestic bar prices have often been well above the world price, so compare the local price per tael with the world price and with the shop's buying price before you pay.</p>
+
+<h2>Step by step</h2>
+<ol>{"".join(f"<li><strong>{a}.</strong> {b}</li>" for a, b in _vn_steps)}</ol>
+
+<h2>Vietnamese gold weights</h2>
+<p>One tael (luong, also called cay) is 37.5 g, and one chi is a tenth of a tael, 3.75 g. Prices are quoted per tael for bars and often per chi for rings and jewellery. The table converts these weights and shows their gold value at our <strong>example</strong> world price in US dollars, which is not the Vietnamese shop price.</p>
+{tbl(["Unit", "Grams", "Troy ounces", "Gold value of pure gold (example, USD)"], [
+    ["1 chi", f"{_c} g", f"{_c / OZT:.4f} oz", money(_g24 * _c)],
+    ["5 chi (half tael)", f"{_c * 5} g", f"{_c * 5 / OZT:.4f} oz", money(_g24 * _c * 5)],
+    ["1 tael (luong, cay)", f"{_t} g", f"{_t / OZT:.4f} oz", money(_g24 * _t)],
+    ["10 taels", f"{_t * 10:.0f} g", f"{_t * 10 / OZT:.3f} oz", money(_g24 * _t * 10)],
+], "Vietnamese gold units in grams and troy ounces with example values")}
+<p>Convert other weights with the <a href="/tools/gold-unit-converter/">gold unit converter</a>, and see <a href="/guides/gold-weight-units-around-the-world/">gold weight units around the world</a> for how the tael differs across Asia. The world price in dollars is on the <a href="/gold-price/usd/">gold price in US dollars</a> page.</p>
+
+<h2>The rules since October 2025</h2>
+<p>From 2012, Decree 24/2012/ND-CP made SJC, a state owned company, the only maker of gold bars for investment. Decree 232/2025/ND-CP, signed on 26 August 2025 and in force from 10 October 2025, ended the state monopoly on gold bar production and on importing raw gold for it. The State Bank of Vietnam now licenses gold bar production. A company needs a gold bar trading licence and charter capital of at least VND 1,000 billion, and a commercial bank needs at least VND 50,000 billion.</p>
+{tbl(["Rule", "What it says", "Source"], [
+    ["Payment method", "Gold payments of VND 20 million or more a day by one customer must go from the customer's payment account to the trader's account", "Decree 232/2025/ND-CP, Article 4, clause 10"],
+    ["Buyer records", "Gold bar traders store transaction data, including buyers' identity information, and connect it to the State Bank", "Decree 232/2025/ND-CP, Article 12"],
+    ["Who may produce bars", "Licensed companies with capital of VND 1,000 billion or more, and banks with VND 50,000 billion or more", "Decree 232/2025/ND-CP, Article 11a"],
+    ["VAT", "Gold, silver and gems use the direct method: VAT on the selling price minus the purchase price", "Decree 181/2025/ND-CP, Article 22"],
+    ["Personal income tax", "0.1% on each transfer of gold bars from 1 July 2026, with thresholds for small savers set by decree", "Law No. 109/2025 on Personal Income Tax, as reported by VietNamNet"],
+], "Rules for buying gold in Vietnam under Decrees 232/2025 and 181/2025")}
+<p>When the new rules took effect, VnExpress reported that eight banks and three companies, PNJ, DOJI and SJC, met the requirements. On the first day, SJC limited each buyer to 0.3 tael and sold only to customers who had registered online. Check the current threshold for the 0.1% personal income tax with the tax authority, because the decree setting it may have changed since it was reported.</p>
+
+<h2>The premium over the world price</h2>
+<p>Vietnamese gold bars have often cost much more than the world price converted to dong. The figures below were reported on the dates shown and are not current prices.</p>
+{tbl(["Date", "What was reported", "Source"], [
+    ["About 10 October 2025", "SJC bars at VND 140.8 million (buying) and VND 142.8 million (selling) per tael, a spread of VND 2 million, and more than VND 16 million per tael above the world price", "Viet Nam News"],
+    ["March 2026", "Premium of nearly VND 30 million per tael", "VietNamNet"],
+    ["22 May 2026", "Premium of about VND 16 million per tael", "VietNamNet"],
+    ["5 December 2026", "SJC bars at VND 138 million per tael, plain rings at VND 137.7 million", "VnExpress"],
+], "Reported prices and premiums for gold in Vietnam")}
+<p>The premium can change quickly, so work it out on the day. Multiply the world price per troy ounce by 1.2057 to get the price per tael (37.5 g ÷ 31.1035 g), convert to dong at the day's exchange rate, and compare. The buy and sell spread matters too: if you sell straight back to the shop, you receive its buying price. Our guide to the <a href="/guides/gold-premium-over-spot/">premium over spot</a> explains the idea in more detail.</p>
+
+<h2>Bars, plain rings or jewellery?</h2>
+<p>Plain 24 karat rings, sold by the chi by companies such as DOJI, PNJ and Bao Tin Minh Chau, are a common alternative to bars. The Vietnam Gold Traders Association has said these rings are often bought as an investment and carry low margins for the seller. In its report on Vietnam, the LBMA put premiums for these rings at about $100 to $150 per tael over the world price, against $250 to $650 for tael bars. Jewellery adds a making charge, which you do not get back when you sell. Our guides to <a href="/guides/how-to-buy-physical-gold/">buying physical gold</a> and <a href="/guides/gold-making-charges-explained/">making charges</a> explain the trade offs, and <a href="/my-gold/">My Gold Vault</a> keeps a record of what you hold by weight.</p>''',
+      faqs=[("How many grams is one tael of gold in Vietnam?", "One tael (luong or cay) is 37.5 g, and one chi is 3.75 g, a tenth of a tael."),
+            ("Can I pay cash for gold in Vietnam?", "Under Decree 232/2025/ND-CP, gold payments of VND 20 million or more a day by one customer must be made by transfer from the customer's own payment account to the trader's account."),
+            ("Who can sell gold bars in Vietnam?", "Licensed gold trading companies and credit institutions. Since 10 October 2025, the State Bank of Vietnam can license companies and banks that meet capital and other conditions to produce gold bars, ending SJC's monopoly."),
+            ("Why is gold more expensive in Vietnam than the world price?", "Domestic bar prices have often carried a premium over the world price converted to dong. Reports put it at nearly VND 30 million per tael in March 2026 and about VND 16 million in May 2026."),
+            ("Is there tax on buying gold in Vietnam?", "VAT on gold uses the direct method, on the selling price minus the purchase price, under Decree 181/2025/ND-CP. A 0.1% personal income tax on each transfer of gold bars applies from 1 July 2026, with thresholds set by decree.")],
+      tools=[("/tools/gold-unit-converter/", "Gold Unit Converter"), ("/gold-price/usd/", "Gold price in US dollars"), ("/my-gold/", "My Gold Vault")],
+      keyfigs=[("1 tael (luong)", "37.5 g"), ("1 chi", "3.75 g"), ("Bank transfer from", "VND 20 million a day")],
+      howto=_vn_steps, date="2026-12-11", cat="howto",
+      sources=[("LuatVietnam: Decree 232/2025/ND-CP amending Decree 24/2012/ND-CP on gold trading", "https://english.luatvietnam.vn/decree-no-232-2025-nd-cp-dated-august-26-2025-of-the-government-amending-and-supplementing-a-number-of-articles-of-the-governments-decree-no-24-20-409841-doc1.html"),
+               ("Government of Viet Nam news portal: Viet Nam ends state monopoly on gold bar production", "https://en.baochinhphu.vn/viet-nam-ends-state-monopoly-on-gold-bar-production-111250827103547476.htm"),
+               ("LuatVietnam: Decree 181/2025/ND-CP detailing the Law on Value Added Tax", "https://english.luatvietnam.vn/thue/decree-181-2025-nd-cp-detailing-the-law-on-value-added-tax-404357-d1.html"),
+               ("LBMA: Spotlight on Vietnam, chapter 3, jewellery demand and physical investment", "https://www.lbma.org.uk/publications/spotlight-on-vietnam/chapter-3-jewellery-demand-physical-investment"),
+               ("VnExpress International: Bank transfers mandatory for gold transactions (October 2025)", "https://e.vnexpress.net/news/business/markets/bank-transfers-mandatory-for-gold-transactions-exceeding-760-4949831.html"),
+               ("VnExpress International: First day after the bullion monopoly ends (October 2025)", "https://e.vnexpress.net/news/business/markets/vietnamese-rush-to-buy-gold-but-face-empty-shelves-on-first-day-as-state-lifts-bullion-monopoly-4950092.html"),
+               ("Viet Nam News: Gold market enters a new era of openness and oversight", "https://vietnamnews.vn/economy/1727137/gold-market-enters-a-new-era-of-openness-and-oversight.html"),
+               ("VietNamNet: Domestic gold premium halves (May 2026)", "https://vietnamnet.vn/en/domestic-gold-premium-halves-fomo-cooling-triggers-market-correction-2517167.html"),
+               ("VietNamNet: Ministry of Finance clarifies new gold bar tax (February 2026)", "https://vietnamnet.vn/en/ministry-of-finance-clarifies-new-gold-bar-tax-amid-market-concerns-2490002.html"),
+               ("VnExpress International: Gold prices increase (5 December 2026)", "https://e.vnexpress.net/news/business/markets/gold-prices-increase-5152654.html"),
+               ("VnExpress International: Why pure gold ring prices surge in Vietnam (February 2024)", "https://e.vnexpress.net/news/business/economy/why-pure-gold-ring-prices-surge-in-vietnam-4716263.html"),
+               ("vietnam.vn (VTC News): How many taels in 1 kg of gold", "https://www.vietnam.vn/en/1-kg-vang-bang-bao-nhieu-cay")])
