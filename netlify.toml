@@ -3,9 +3,8 @@
   publish = "dist/site"
   command = ""
   # Skip the deploy when a push changes only agent files or docs (ops/, plans), so 40+ agent runs a day do not use build minutes.
-  # Exit 0 = skip, anything else = deploy. If the comparison itself fails (for example the last deployed commit is not in
-  # Netlify's shallow clone after many agent commits), deploy rather than skip. The old command skipped every deploy from 9 Dec.
-  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- dist/site netlify.toml package.json; rc=$?; if [ $rc -eq 0 ]; then exit 0; else exit 1; fi"
+  # Deploys at most once every 8 hours (each deploy costs 15 credits); see netlify-ignore.sh.
+  ignore = "sh ./netlify-ignore.sh"
   functions = "dist/site/netlify/functions"
   edge_functions = "dist/site/netlify/edge-functions"
 
