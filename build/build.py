@@ -273,7 +273,7 @@ def real_lastmod(path, doc, prev_mod, prev_key):
 
 
 def build():
-    import content_home, content_tools, content_prices, content_guides, content_pages, content_vault, content_signal, content_reports, content_partners, content_local  # noqa: registers pages
+    import content_home, content_tools, content_prices, content_guides, content_pages, content_vault, content_signal, content_reports, content_partners, content_local, content_newsletter  # noqa: registers pages
     prev_mod, prev_key = previous_lastmods()
     if os.path.exists(OUT):
         shutil.rmtree(OUT)
