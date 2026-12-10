@@ -12,7 +12,7 @@ Ranked by what brings clicks soonest: pages already seen in Google, best positio
 |---|---|---|---|---|---|
 | 1 | /gold-price/php/ | position 7.8, 116 impressions, 0 clicks | 2026-12-10 A41: title "Gold Price Today Philippines: Per Gram in Pesos, 24K to 14K" |  |  |
 | 2 | / (home) | "gold price for today" position 5.2, "gold rate today" 7.8, "today gold rate" 8.4, 0 clicks | 2026-12-10 CEO: title now "Gold Price Today, Live Rates by Karat \| Gold Tally International" |  |  |
-| 3 | /gold-price/usd/ | position 14.0, 112 impressions; "gold price today near tucson az" position 8.4 |  | A41 until 19:45 | US searchers near a city want today's price per gram and ounce and what local shops pay against spot; no city doorway page (A40) |
+| 3 | /gold-price/usd/ | position 14.0, 112 impressions; "gold price today near tucson az" position 8.4 | 2026-12-10 A41: title "Gold Price Today in the USA: Per Ounce and Gram in USD" |  | US searchers near a city want today's price per gram and ounce and what local shops pay against spot; no city doorway page (A40) |
 | 4 | /guides/what-is-916-gold/ | position 27.3, 48 impressions; "916 gold" position 9.1 |  |  |  |
 | 5 | /guides/21k-gold-explained/ | position 19.1, 35 impressions, 1 click |  |  |  |
 | 6 | /gold-price/lkr/ | 38 impressions, 1 click; "gold price graph in sri lanka" position 6.9 |  |  | Searchers ask for a graph: the page should show recent price history (A29 recent-days table task raised to P1 by A40) |
