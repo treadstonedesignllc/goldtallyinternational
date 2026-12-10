@@ -547,49 +547,109 @@ guide("troy-ounce-vs-ounce", "Troy ounce vs ounce: why gold uses a heavier ounce
       updated="2026-12-09")
 
 # 11 --------------------------------------------------------------
+_w18 = [2, 5, 10, 20]
 guide("18k-vs-14k-gold", "18K vs 14K gold: price, durability and colour", "18K vs 14K",
       "18K gold has more gold and a richer colour; 14K is harder and cheaper. A clear comparison for rings, chains and everyday jewellery.",
-      "karat", 5, EX + f'''
+      "karat", 7, EX + f'''
 <p><strong>18K gold is 75% pure gold (hallmark 750) and 14K is 58.5% (hallmark 585), so 18K holds about 28% more gold per gram, has a richer yellow colour and costs more.</strong> 14K has more alloy, which makes it harder and more resistant to scratches and bending. When sold for scrap, each is valued by its gold content.</p>
-{tbl(["", "18K", "14K"], [["Gold content", "75%", "58.5%"], ["Hallmark", "750", "585"], ["Price per gram (example)", money(g(18)), money(g(14))], ["Durability", "Good", "Very good"], ["Colour", "Richer yellow", "Lighter yellow"], ["Skin sensitivity", "Less likely to react", "More alloy, slightly more likely"]], "18K and 14K compared")}
-<h2>Price</h2>
-<p>18K contains 28% more gold than 14K by weight (75% against 58.5%), so its metal value per gram is higher by the same proportion. At the example price, that is {money(g(18))} against {money(g(14))} per gram. Retail prices also reflect design and brand, so the gap in shops can be larger or smaller.</p>
-<h2>Durability</h2>
-<p>The extra alloy makes 14K harder and more resistant to scratches and bending. It is a practical choice for rings, chains and bracelets worn every day. 18K is durable enough for fine jewellery and is the standard for watches and diamond settings in Europe and the Middle East.</p>
-<h2>Colour and skin</h2>
-<p>18K yellow gold is a warmer, deeper yellow. 14K is paler. In white gold, both are usually rhodium plated, so they look alike when new. People with sensitive skin sometimes react to nickel in white gold alloys; ask for a nickel-free alloy if that applies to you. See <a href="/guides/white-gold-vs-yellow-gold/">white gold vs yellow gold</a> for the alloys and plating.</p>
-<h2>Resale</h2>
-<p>When sold for scrap, each is valued by gold content. A 10 g 18K piece has a melt value of {money(melt(10, 18))} at the example price; a 10 g 14K piece, {money(melt(10, 14))}.</p>''',
-      faqs=[("Is 18K or 14K better for an engagement ring?", "Both are used. 14K is harder; 18K has more gold and a richer colour. Choose by budget, wear and colour preference."),
-            ("Which holds value better?", "Each holds value in proportion to its gold content. 18K contains more gold per gram.")],
-      tools=[("/tools/karat-purity-converter/", "Karat and Purity"), ("/gold-price/18k/", "18K gold price"), ("/gold-price/14k/", "14K gold price")],
-      keyfigs=[("18K", "75% gold"), ("14K", "58.5% gold")])
+{tbl(["", "18K", "14K"], [["Gold content", "75%", "58.5%"], ["Fineness mark", "750", "585"], ["Other marks", "18K, 18ct, 18KT", "14K, 14ct, 14KT"], ["Alloy metals", "25%", "41.5%"], ["Price per gram (example)", money(g(18)), money(g(14))], ["Scratch and dent resistance", "Good", "Better"], ["Colour of yellow gold", "Deeper, warmer yellow", "Paler yellow"]], "18K and 14K compared")}
+<h2>What do 18K and 14K mean?</h2>
+<p>A karat is one 24th part. 18K gold is 18 parts gold in 24, which is 75%. 14K gold is 14 parts in 24, which is 58.33%, but the hallmark standard used in practice is 585 parts per thousand, or 58.5%. The rest of the alloy is usually silver, copper, zinc, and in some white golds nickel or palladium. The mix of these metals sets the colour and hardness. Our <a href="/guides/gold-karats-explained/">gold karats guide</a> covers every karat from 9K to 24K, and the <a href="/guides/gold-facts-and-figures/">gold facts and figures page</a> lists the standard purities.</p>
+<p>In the United Kingdom, 750 and 585 are two of the six legal fineness standards for gold, alongside 375, 916.6, 990 and 999, according to the UK government's hallmarking guidance notes. A fineness mark means the metal is not less than the stated standard. Gold items over 1 gram sold in the UK must carry a full hallmark from an assay office. See <a href="/guides/gold-hallmarks-explained/">gold hallmarks explained</a> for how marks differ between countries.</p>
+<p>In the United States, the Federal Trade Commission's Guides for the Jewelry, Precious Metals, and Pewter Industries (16 CFR Part 23) say the word "gold" on an alloy should be preceded by a correct karat designation, such as "14 Karat Gold" or "18 Kt. Gold". The guides apply the tolerances set by the National Gold and Silver Stamping Act.</p>
+<h2>How much more gold is in 18K?</h2>
+<p>18K contains 750 parts of gold per thousand and 14K contains 585. Dividing one by the other gives 1.282, so 18K holds 28.2% more gold than 14K of the same weight. This is the main reason 18K costs more. The table shows the pure gold in pieces of common weights and their metal value at the example price.</p>
+{tbl(["Item weight", "Pure gold in 18K", "Pure gold in 14K", "18K metal value (example)", "14K metal value (example)"],
+     [[f"{w} g", f"{w * 0.75:.2f} g", f"{w * 0.585:.2f} g", money(melt(w, 18)), money(melt(w, 14))] for w in _w18], "Gold content and metal value by weight")}
+<p>The metal value is only part of a shop price. Making charges, design, brand, stones and the seller's margin are added on top, so the gap between an 18K and a 14K ring in a shop can be larger or smaller than the gap in gold. <a href="/guides/how-jewellery-prices-are-calculated/">How jewellery prices are calculated</a> breaks down each part, and the <a href="/tools/jewellery-price-calculator/">jewellery price calculator</a> lets you add a making charge to the gold value.</p>
+<h2>Which is more durable?</h2>
+<p>Pure gold is soft. Adding harder metals such as copper makes the alloy stronger, so 14K, with 41.5% alloy, is generally harder and more resistant to scratches and dents than 18K, with 25% alloy. Exact hardness depends on the alloy recipe and how the metal was worked, so two 18K pieces from different makers can differ. For rings, bracelets and chains worn every day, many buyers choose 14K for this reason. 18K is still strong enough for fine jewellery, including rings and settings, if it is made with an adequate thickness.</p>
+<h2>Does 18K weigh more than 14K?</h2>
+<p>Yes, for the same size. Gold is dense: the LBMA gives pure gold a density of 19.32 g per cubic centimetre at room temperature, and an 18K alloy with equal parts silver and copper about 15.4. 14K has more of the lighter metals, so a 14K ring of the same dimensions weighs less than an 18K one. The exact figure depends on the alloy.</p>
+<h2>Colour: yellow, white and rose</h2>
+<p>With more gold, 18K yellow gold is a deeper, warmer yellow. 14K yellow is paler. In rose gold, the pink comes from copper, so the share of copper changes the shade. White gold in both karats is usually plated with rhodium, so 18K and 14K white gold look much alike when new. As the plating wears, the colour of the alloy underneath shows. <a href="/guides/white-gold-vs-yellow-gold/">White gold vs yellow gold</a> explains the alloys and replating.</p>
+<h2>Skin sensitivity and nickel</h2>
+<p>Gold itself rarely causes skin reactions. Nickel, used in some white gold alloys, is a common cause of contact allergy. In the European Union, REACH Annex XVII entry 27 limits nickel release from items in prolonged contact with the skin, such as rings, necklaces and earrings, to 0.5 micrograms per square centimetre per week, and from piercing posts to 0.2. Rules outside the EU differ. If you react to nickel, ask the seller whether the alloy is nickel free, whatever the karat.</p>
+<h2>Which keeps its value better?</h2>
+<p>Both are valued by gold content when sold as scrap. A buyer weighs the piece, applies the purity, and pays a share of the metal value. 18K has more gold per gram, so the same weight returns more money. Design value, brand and stones are rarely paid for by scrap buyers. Our guide to <a href="/guides/how-to-sell-gold-safely/">selling gold safely</a> explains how buyers calculate their offers, and <a href="/guides/how-much-is-a-14k-gold-chain-worth/">how much is a 14K gold chain worth</a> works through 14K values in detail.</p>
+<h2>How to choose</h2>
+<ul><li><strong>Wear:</strong> for pieces that take knocks every day, 14K resists scratches better.</li>
+<li><strong>Colour:</strong> for a deep yellow, 18K is closer to traditional high karat gold.</li>
+<li><strong>Budget:</strong> 14K uses less gold per gram, so it usually costs less.</li>
+<li><strong>Local custom:</strong> some markets favour higher karats such as 21K and 22K. See <a href="/guides/22k-vs-24k-gold/">22K vs 24K gold</a>.</li></ul>
+<p>Check today's prices on the <a href="/gold-price/18k/">18K gold price</a> and <a href="/gold-price/14k/">14K gold price</a> pages before you compare offers.</p>''',
+      faqs=[("Is 18K or 14K better for an engagement ring?", "Both are used. 14K is harder and costs less; 18K has more gold and a deeper colour. Choose by how you wear it, your budget and the colour you prefer."),
+            ("How much more gold is in 18K than 14K?", "18K is 75% gold and 14K is 58.5%, so 18K contains about 28% more gold for the same weight."),
+            ("Which holds value better, 18K or 14K?", "Each holds value in proportion to its gold content. When sold as scrap, 18K returns more per gram because it contains more gold."),
+            ("Is 14K gold real gold?", "Yes. 14K is a gold alloy that is 58.5% pure gold throughout, marked 585 or 14K. It is not plated."),
+            ("Does 14K gold tarnish?", "14K does not rust, but the copper and silver in the alloy can dull slightly over time. Regular cleaning restores the shine. See our guide to cleaning gold jewellery.")],
+      tools=[("/tools/karat-purity-converter/", "Karat and Purity"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator"), ("/gold-price/18k/", "18K gold price"), ("/gold-price/14k/", "14K gold price")],
+      keyfigs=[("18K", "75% gold"), ("14K", "58.5% gold"), ("18K vs 14K", "28% more gold")],
+      sources=[("UK Government: Hallmarking guidance notes (November 2022), legal fineness standards and weight thresholds", "https://assets.publishing.service.gov.uk/media/63a333b9d3bf7f37654767e0/hallmarking-guidance-notes.pdf"),
+               ("eCFR: 16 CFR Part 23, Guides for the Jewelry, Precious Metals, and Pewter Industries", "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-23"),
+               ("LBMA: Density of gold", "https://www.lbma.org.uk/wonders-of-gold/items/density-of-gold"),
+               ("ECHA: Nickel restriction, REACH Annex XVII entry 27, items in prolonged contact with the skin", "https://echa.europa.eu/documents/10162/13641/nickel_restriction_prolonged_contact_skin_en.pdf/b6f35357-da40-4a04-8085-fe42f6f543ab")],
+      updated="2026-12-11")
 
 # 12 --------------------------------------------------------------
 guide("how-to-tell-if-gold-is-real", "How to tell if gold is real", "Is my gold real?",
       "Simple checks you can do at home, what each one can and cannot prove, and when to ask for a professional test.",
-      "mark", 6, f'''
-<p>No home test proves that gold is genuine. Home checks can raise doubts or reassure you; a professional test settles the question. Start with the simplest checks and stop if one gives a clear warning.</p>
+      "mark", 8, f'''
+<p><strong>No home test proves that gold is genuine. A hallmark, a magnet and a careful density check can raise doubts or reassure you, but only a professional test, such as XRF analysis or fire assay, settles the question.</strong> Start with the simplest checks and stop if one gives a clear warning.</p>
+{tbl(["Test", "What it can show", "Damage", "Reliability"],
+     [["Hallmark and stamps", "Claimed purity, maker, plating marks", "None", "Good evidence, but marks can be faked"],
+      ["Visual wear check", "Base metal showing through plating", "None", "Useful warning sign only"],
+      ["Magnet", "Presence of magnetic base metal", "None", "Rules items out, never proves gold"],
+      ["Density (water displacement)", "Whether weight fits the volume", "None", "Good for solid items without stones"],
+      ["Electronic tester", "Approximate karat from conductivity", "None", "Moderate, depends on the device"],
+      ["Acid test", "Approximate karat", "Scratch on the item", "Moderate, tests the surface"],
+      ["XRF analyser", "Composition of the metal", "None", "High for solid metal"],
+      ["Fire assay", "Exact gold content", "Removes a sample", "Reference method"]], "Gold tests compared")}
 <h2>1. Look for a hallmark</h2>
-<p>Find a fineness number such as 375, 585, 750, 916 or 999, or a karat mark such as 14K or 18ct. Marks such as GP, GF, HGE or RGP mean plated or filled. Our <a href="/guides/gold-hallmarks-explained/">hallmark guide</a> explains each mark. A genuine mark is good evidence but can be faked. In India, hallmarked jewellery also carries a six character HUID that you can look up: see <a href="/guides/check-bis-hallmark-huid/">how to check a BIS hallmark and HUID</a>.</p>
-<h2>2. Check for wear</h2>
-<p>Look closely at edges, clasps and the inside of rings. A different colour metal showing through suggests plating.</p>
-<h2>3. The magnet check</h2>
-<p>Gold is not magnetic. If a strong magnet pulls the piece, it contains a magnetic base metal. If it does not, the piece may still not be gold, since many metals are not magnetic. Clasps often contain a steel spring, so test the main body. Our guide <a href="/guides/magnet-test-for-gold/">does gold stick to a magnet</a> explains what the test can and cannot show.</p>
-<h2>4. Weight for size</h2>
-<p>Gold is very dense. A solid gold piece feels heavier than a similar plated piece. With an accurate scale and some care, a density measurement by water displacement can be revealing for solid items without stones: pure gold is about 19.3 g per cubic centimetre, and lower karats are lighter.</p>
+<p>Find a fineness number such as 375, 585, 750, 916 or 999, or a karat mark such as 14K or 18ct. In the United Kingdom, a full hallmark has three compulsory marks: the sponsor's or maker's mark, the fineness mark and the assay office mark, according to the UK government's hallmarking summary. A date letter is optional. Gold items under 1 gram do not have to be hallmarked there. Our <a href="/guides/gold-hallmarks-explained/">hallmark guide</a> explains each mark. In India, hallmarked jewellery also carries a six character HUID that you can look up: see <a href="/guides/check-bis-hallmark-huid/">how to check a BIS hallmark and HUID</a>. A genuine mark is good evidence, but marks can be faked, so treat a mark as a claim to check.</p>
+<h2>2. Read plating marks</h2>
+<p>Some marks say the piece is not solid gold. In the United States, the Federal Trade Commission's jewelry guides set the minimums behind these terms.</p>
+{tbl(["Mark", "Meaning", "US minimum (FTC, 16 CFR Part 23)"],
+     [["GF, Gold Filled", "Gold alloy bonded to a base metal", "Gold layer at least 1/20 of the total metal weight, at least 10K"],
+      ["RGP, Rolled Gold Plate", "Thinner bonded layer", "At least 1/40 of the total metal weight, at least 10K"],
+      ["GP, GEP, Gold Electroplate", "Thin electroplated layer", "At least 0.175 microns of fine gold equivalent, at least 10K"],
+      ["HGE, Heavy Gold Electroplate", "Thicker electroplated layer", "At least 2.5 microns, at least 10K"],
+      ["Vermeil", "Gold over sterling silver", "At least 2.5 microns, at least 10K, over sterling silver"]], "Plating marks")}
+<p>These items contain little gold. <a href="/guides/gold-plated-vs-gold-filled-vs-vermeil/">Gold plated vs gold filled vs vermeil</a> explains what each is worth.</p>
+<h2>3. Check for wear</h2>
+<p>Look closely at edges, clasps and the inside of rings with a magnifier. A different colour metal showing through suggests plating. Solid gold stays the same colour all the way through, however worn.</p>
+<h2>4. The magnet check</h2>
+<p>Gold is not magnetic. If a strong magnet pulls the piece, it contains a magnetic base metal such as iron or nickel. If it does not, the piece may still not be gold, since copper, brass, lead and tungsten are not attracted either. Clasps often contain a steel spring, so test the main body. Our guide <a href="/guides/magnet-test-for-gold/">does gold stick to a magnet</a> explains what the test can and cannot show.</p>
+<h2>5. Check the density</h2>
+<p>Gold is very dense. The Royal Society of Chemistry gives pure gold a density of 19.3 g per cubic centimetre, and the LBMA notes that the way density changes with alloy composition is what lets the Archimedes principle detect fake or under-standard gold. The LBMA gives about 15.4 for one common 18K alloy and around 11 for 9K gold sold in the UK.</p>
+<p>To measure it, weigh the item dry on a scale that reads to 0.01 g. Then hang it on a thin thread in a glass of water standing on the scale, without touching the sides or bottom, and note how much the reading rises. That rise in grams equals the volume in cubic centimetres. Divide the dry weight by the volume.</p>
+{tbl(["Material", "Density (g/cm³)", "Volume of a 10 g piece", "Water reading rise"],
+     [["Pure gold", "19.3", "0.52 cm³", "0.52 g"], ["18K (silver and copper alloy)", "about 15.4", "0.65 cm³", "0.65 g"], ["9K (UK)", "about 11", "0.91 cm³", "0.91 g"]], "Density check for a 10 g item")}
+<p>The differences are small, so the test needs a precise scale and works best on solid items of 10 g or more. Stones, hollow parts and solder make the result unreliable. A density far below the claimed karat is a reason to have the piece tested. A matching density does not rule out a fake with a dense metal core, such as tungsten, which is why large bars are tested professionally.</p>
 <h2>Tests to leave to professionals</h2>
-<ul><li><strong>Acid testing</strong> uses corrosive chemicals and scratches the piece.</li>
-<li><strong>Electronic testers</strong> measure conductivity and are quick and non-destructive.</li>
-<li><strong>XRF analysers</strong> give an exact composition without damage and are the most reliable option.</li></ul>
-<p>Many jewellers and gold buyers will test an item for free or a small fee. Ask for the result in writing before you buy or sell.</p>
+<ul><li><strong>Acid testing</strong> uses corrosive acids on a scratch from the piece. It tests the surface, so thick plating can mislead it.</li>
+<li><strong>Electronic testers</strong> measure conductivity and are quick and non-destructive, but results vary between devices.</li>
+<li><strong>XRF analysers</strong> fire X-rays at the item and read the X-rays given back, which are characteristic of each element. The Sheffield Assay Office describes XRF as non-destructive and able to analyse a spot as small as 0.3 mm.</li>
+<li><strong>Fire assay</strong> melts a small sample to measure the gold exactly. The Sheffield Assay Office lists it among the reference methods for testing jewellery.</li></ul>
+<p>Many jewellers and gold buyers will test an item for free or a small fee. Ask for the result in writing before you buy or sell, and use the <a href="/tools/gold-value-calculator/">gold value calculator</a> to turn the confirmed karat and weight into a metal value. Compare it with today's <a href="/gold-price/">live gold price</a>.</p>
 <h2>Bars and coins</h2>
-<p>Investment bars come with their own checks: the refiner's mark, a serial number and, for small bars, a sealed assay card. <a href="/guides/how-to-read-a-gold-assay-card/">How to read a gold assay card</a> explains what the card should show, and <a href="/guides/how-to-spot-fake-gold-bars/">how to spot fake gold bars</a> covers the signs of a counterfeit.</p>
+<p>Investment bars come with their own checks: the refiner's mark, a serial number and, for small bars, a sealed assay card. <a href="/guides/how-to-read-a-gold-assay-card/">How to read a gold assay card</a> explains what the card should show, <a href="/guides/how-to-spot-fake-gold-bars/">how to spot fake gold bars</a> covers the signs of a counterfeit, and <a href="/guides/how-to-spot-fake-gold-coins/">how to spot fake gold coins</a> lists the weights and sizes to check.</p>
 <p>Fake gold is often sold through scams. <a href="/guides/how-to-avoid-gold-scams/">Gold scams: warning signs and how to avoid them</a> lists the common schemes and where to report them.</p>''',
-      faqs=[("Does real gold stick to a magnet?", "No. If a piece is attracted to a magnet, it is not solid gold, though a non-magnetic piece is not proven gold either."),
-            ("What is the most reliable gold test?", "An XRF analyser, used by many refiners, assay offices and larger buyers.")],
-      tools=[("/tools/karat-purity-converter/", "Karat and Purity"), ("/tools/gold-value-calculator/", "Gold Value Calculator")],
-      keyfigs=[("Density of pure gold", "19.3 g/cm³")])
+      faqs=[("Does real gold stick to a magnet?", "No. If a piece is attracted to a magnet, it is not solid gold, though a piece that does not react is not proven gold either."),
+            ("What is the most reliable gold test?", "Fire assay measures gold content exactly but removes a small sample. XRF analysis is non-destructive and is used by assay offices, refiners and many buyers."),
+            ("Can I test gold at home?", "You can check hallmarks, plating marks, wear, magnetism and density at home. These checks can raise doubts but cannot prove a piece is genuine."),
+            ("Does a hallmark prove gold is real?", "A hallmark from a recognised assay office is strong evidence, but marks can be faked. If the price or seller seems wrong, have the piece tested."),
+            ("What does GF or GP on gold mean?", "GF means gold filled and GP means gold plated. Both are base metal with a gold layer, so the item is not solid gold.")],
+      tools=[("/tools/karat-purity-converter/", "Karat and Purity"), ("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/gold-price/", "Live Gold Price")],
+      keyfigs=[("Density of pure gold", "19.3 g/cm³"), ("18K alloy density", "about 15.4 g/cm³")],
+      sources=[("Royal Society of Chemistry: Periodic table, gold (density 19.3 g/cm³)", "https://periodic-table.rsc.org/element/79/gold"),
+               ("LBMA: Density of gold", "https://www.lbma.org.uk/wonders-of-gold/items/density-of-gold"),
+               ("Sheffield Assay Office: Explaining XRF and how it has revolutionised precious metal analysis", "https://assayoffice.co.uk/news/explaining-xrf-and-how-it-has-revolutionised-precious-metal-analysis"),
+               ("Sheffield Assay Office: Jewellery testing", "https://www.assayoffice.co.uk/analytical-services/jewellery-testing"),
+               ("Legal Information Institute: 16 CFR 23.3, misrepresentation as to gold content", "https://www.law.cornell.edu/cfr/text/16/23.3"),
+               ("Legal Information Institute: 16 CFR 23.4, misuse of the word vermeil", "https://www.law.cornell.edu/cfr/text/16/23.4"),
+               ("UK Government: Hallmarking is the law, guidance summary", "https://www.gov.uk/government/publications/hallmarking-guidance-notes/hallmarking-is-the-law-guidance-summary")],
+      updated="2026-12-11")
 
 # 13 --------------------------------------------------------------
 guide("gold-plated-vs-gold-filled-vs-vermeil", "Gold plated vs gold filled vs vermeil", "Plated, filled, vermeil",
