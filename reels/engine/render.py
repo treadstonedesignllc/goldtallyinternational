@@ -306,6 +306,23 @@ def sfx_events(script, words):
             ev.append((st + ov0, "riser"))
             ev.append((st + ov0 + .25, "pop"))
             ev.append((st + _cue(s, words, s.get("break_cue"), ov0 + 2), "impact"))
+        if t == "roots":
+            g0 = _cue(s, words, s.get("grow_cue"), .3)
+            ev.append((st + g0, "whoosh"))
+            r0 = max(g0 + 1, _cue(s, words, s.get("reach_cue"), g0 + 2))
+            ev.append((st + r0, "impact"))
+            ev.append((st + _cue(s, words, s.get("pump_cue"), r0 + 1), "riser"))
+        if t == "leafzoom":
+            z0 = _cue(s, words, s.get("cue"), .4)
+            ev.append((st + z0, "whoosh2"))
+            ev.append((st + _cue(s, words, s.get("found_cue"), z0 + 1.8), "ding"))
+            ev.append((st + _cue(s, words, s.get("tag_cue"), z0 + 2.6), "pop"))
+        if t == "treemap":
+            a0 = _cue(s, words, s.get("cue"), .4)
+            ev.append((st + a0, "whoosh"))
+            h0 = _cue(s, words, s.get("hot_cue"), a0 + 1.2)
+            ev.append((st + h0, "ding"))
+            ev.append((st + _cue(s, words, s.get("x_cue"), h0 + 1), "impact"))
         if t == "light":
             ev.append((st + _cue(s, words, s.get("green_cue"), 2), "ding"))
         if t == "end":

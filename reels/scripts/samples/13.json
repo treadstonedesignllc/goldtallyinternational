@@ -1,0 +1,161 @@
+{
+ "id": "sample-13",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "slot_utc": "2026-12-16T12:00Z",
+ "music": "hype",
+ "title": "These trees grow gold in their leaves",
+ "lesson": "Eucalyptus trees in Western Australia pull water from tens of metres underground, bringing up tiny gold particles from buried deposits into their leaves; the grains are about 8 microns wide, it would take about 500 trees to make a wedding ring, and scientists sample leaves to find hidden gold.",
+ "surprise": "Gum trees carry real gold in their leaves, pumped up from 30 metres underground.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "goldfield",
+   "camera": "punch",
+   "prop": {
+    "type": "leaf",
+    "pos": "right"
+   },
+   "title": "These trees grow gold in their leaves.",
+   "highlight": [
+    "gold",
+    "leaves."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "happy",
+     "pose": "point"
+    }
+   ],
+   "say": "Some trees in Australia have real gold growing inside their leaves!"
+  },
+  {
+   "type": "story",
+   "setting": "goldfield",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "Gold? In a leaf? How does it get all the way up there?"
+  },
+  {
+   "type": "roots",
+   "title": "A tree-sized straw",
+   "grow_cue": "dig",
+   "reach_cue": "30",
+   "pump_cue": "pump",
+   "depth_label": "30 m deep",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "hold": 0.5,
+   "say": "Eucalyptus roots dig deep for water, as far as 30 metres down, right into buried gold. Then they pump it up like a giant straw!"
+  },
+  {
+   "type": "leafzoom",
+   "title": "Zoom into a leaf",
+   "cue": "scanned",
+   "found_cue": "tiny",
+   "tag_cue": "fifth",
+   "tag": "8 microns: a fifth of a hair",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "hold": 0.4,
+   "say": "Scientists scanned the leaves with X-rays and found tiny gold grains, about a fifth as wide as a hair!"
+  },
+  {
+   "type": "number",
+   "label": "Trees needed for one wedding ring",
+   "value": 500,
+   "suffix": " trees",
+   "sub": "worth of leaf gold for a single ring.",
+   "cue": "500",
+   "sub_after": true,
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "say": "How much gold? You'd need about 500 trees to make one wedding ring!"
+  },
+  {
+   "type": "treemap",
+   "title": "Reading the forest",
+   "cue": "test",
+   "hot_cue": "glowing",
+   "x_cue": "point",
+   "x_label": "Gold below!",
+   "riser": true,
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "hold": 0.5,
+   "say": "Here's the twist. Scientists now test leaves to find gold. Trees with glowing leaves can point to gold hidden far below!"
+  },
+  {
+   "type": "story",
+   "setting": "goldfield",
+   "prop": {
+    "type": "leaf",
+    "pos": "right"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "confident",
+     "pose": "point",
+     "emote": "idea"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "So a simple gum tree might be pointing to buried treasure!"
+  },
+  {
+   "type": "end",
+   "line": "Gold grows on trees",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Eucalyptus trees in Western Australia act like pumps: their roots reach tens of metres down for water and bring up tiny gold particles from buried deposits, which end up in the leaves. The grains are about 8 microns wide, a fifth of a human hair, and you would need the gold from about 500 trees to make one wedding ring. Scientists now sample leaves to help find gold hidden underground.",
+ "hashtags": [
+  "#gold",
+  "#science",
+  "#nature",
+  "#didyouknow",
+  "#goldfacts",
+  "#trees"
+ ],
+ "link": "https://www.goldtallyinternational.com/?utm_source=instagram&utm_medium=social&utm_campaign=tally-gold-trees",
+ "sources": [
+  "CSIRO, Gilding the gum tree (23 Oct 2013): eucalypts near Kalgoorlie draw gold particles into leaves and branches; roots extend tens of metres",
+  "Lintern et al., Nature Communications 4:2614 (2013): Natural gold particles in Eucalyptus leaves",
+  "AFP via Phys.org and TheJournal.ie (Oct 2013): gold drawn from about 30 m below ground; particles a fifth the width of a hair; about 500 trees for a wedding ring",
+  "Australian Geographic (24 Oct 2013): particles about 8 micrometres wide, found with X-ray imaging"
+ ]
+}
