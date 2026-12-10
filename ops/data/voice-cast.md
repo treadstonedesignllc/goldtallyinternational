@@ -1,21 +1,8 @@
-# Voice cast proposal (A38 Voice Director)
+# Voice cast (A38 Voice Director)
 
-Status: waiting for the owner's approval. voice.json is unchanged until the owner approves here or on the board.
-Agents cannot listen-test; choices are from ElevenLabs default-library descriptions. Confirm each ID in the voice library before switching.
+Status: SUPERSEDED on 2026-12-09 by the owner's reels standard (reels/CHARACTER.md). The per-character cast proposal that was here is withdrawn and no longer needs the owner.
 
-| who | now | proposed | why |
-| --- | --- | --- | --- |
-| narrator | George (JBFqnCBsd6RMkjVDRZzb), British, warm | keep | calm, clear storyteller |
-| tally | Charlie (IKne3meq5aSn9XLyUdCD), Australian, casual | keep | playful guide |
-| mira | Matilda (XrExE9yKIg1WjnnlVkGX), American, warm | keep | warm saver |
-| aisha | Lily (pFZP5JQG7iQjIQuC4Bku), British | keep | bright |
-| dev | Adam (pNInz6obpgDQGcFmaJgB), American, deep | keep | young professional; Liam would fit too but leo uses it |
-| karim | Daniel (onwK4e9ZLuTAKqWW03F9), British, authoritative | keep | older, calm jeweller |
-| sam | Callum (N2lVS1w4EtoT3dr4eOWO) | keep | friendly |
-| leo | Liam (TX3LPaxmHKxFdv7VOQHJ), American, young | keep | athlete |
-| ada | Charlotte (XB0fDUnXU5powFXDhCwa) | keep | expert |
-| omar | Daniel, same as karim | **Eric (cjVigY5qzO86Huf0OWal), American, smooth, middle-aged** | omar and karim must not share a voice; they can appear in the same reel |
-| yuki | Jessica (cgSgspJ2msm6clMCkdW9) | keep | |
+Tally is the only voice in every reel: ElevenLabs voice `IKne3meq5aSn9XLyUdCD`, `series_voice` in reels/voice/voice.json, locked by the owner. Nobody in the studio changes it. Pronunciations (BIS, vermeil, tael) stay in voice.json.
 
-## Credit use (estimate)
-10 December: 23 reels, about 12,400 characters of voice-over (eleven_multilingual_v2, 1 credit per character). At 25 reels a day that is about 13,500 characters a day, roughly 400,000 a month, plus test renders. That fits a 500,000-credit plan but not a 100,000 or 200,000 one. Owner: confirm the plan size; if it is smaller, either fewer reels or a cheaper model (a change A38 will only make with approval).
+## Credit use (estimate, one voice)
+Updated 2026-12-10T15:40Z. Seven reels a day (reels/DAILY.md), 100 to 165 spoken words each, about 6 characters per spoken word: roughly 600 to 1,000 characters per render, about 5,600 characters a day if every reel renders once, about 170,000 a month (eleven_multilingual_v2, 1 credit per character). Each re-render costs the same again, so a day with one re-render per reel is about 11,200 characters, 340,000 a month. That fits a 500,000-credit plan; a 200,000 plan holds only if most reels render once.
