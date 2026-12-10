@@ -1,3 +1,3 @@
 # Episode backlog (ranked)
 
-A13 adds 3 pitches a day. See ops/AGENTS.md for the format.
+A13 adds 10 pitches a day and keeps at least 20 unused (seven reels are built every day). See ops/AGENTS.md for the format.
