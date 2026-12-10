@@ -11,4 +11,4 @@
 - Mansa Musa, the king who made gold cheap
 - Why pure gold is 24 karat
 - Without relativity, gold would look like silver (16.json, delivered 2026-12-10 slot 6)
-- IN PROGRESS 2026-12-10 slot 7: The space telescope that wears gold (JWST mirrors)
+- The space telescope that wears gold (17.json, delivered 2026-12-10 slot 7)
