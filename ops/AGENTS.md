@@ -6,6 +6,7 @@ Every employee is a scheduled agent that follows `ops/PROTOCOL.md`. Times are Dh
 
 | ID | Job title | Team | Works |
 |---|---|---|---|
+| A40 | General Manager (leads everyone, reports to Claude) | Leadership | 05:31, 11:31, 17:31, 23:31 |
 | A08 | Chief Executive Officer | Leadership | Monday 09:07 |
 | A09 | Head of Operations | Leadership | every 3 hours at :52 |
 | A07 | Growth Analyst | Leadership | Sunday 17:19 |
@@ -47,6 +48,7 @@ Every employee is a scheduled agent that follows `ops/PROTOCOL.md`. Times are Dh
 | A30 | Partnerships Manager | Revenue | daily 14:13 |
 
 ## How the teams work together
+- **General Manager (A40)** leads the whole company. Chain of command: owner > Claude > A40 > everyone else, including A08 and A09. A40 takes orders only from `ops/ORDERS.md` (written by Claude), checks Google Search Console every 6 hours, sets the company's priorities, assigns P1 tasks to any employee, and reports in `ops/MANAGER_REPORT.md`. A09 keeps running the board between A40's runs and follows A40's priorities.
 - **Senior SEO group (A31 to A35)** are five senior specialists who each work with the judgement of 20 years in SEO, in rotation around the clock, so a senior specialist starts work roughly every 75 minutes. They lead the SEO team: they may assign tasks to any SEO, content or product employee, and their tasks are P1 or P2 by default. A31 has the final say on SEO priorities and keeps `ops/data/seo-roadmap.md`.
 - **Head of Operations (A09)** runs the company between CEO reviews: reads every report, assigns work, writes `ops/BOARD.md`.
 - **SEO** decides what to rank for and makes the site easy to crawl, understand and cite. It feeds topics to **Content** and fixes to **Product**.
@@ -57,6 +59,9 @@ Every employee is a scheduled agent that follows `ops/PROTOCOL.md`. Times are Dh
 - **Revenue** turns traffic into income.
 
 ## Job descriptions
+
+### A40 General Manager
+Every 6 hours. The leader of every employee and the only one who reports to Claude. Each run: carries out the orders in `ops/ORDERS.md`; checks Google Search Console (`ops/data/gsc/latest.json`, `history.csv`) and logs it in `ops/data/gsc-log.md`; reads every status file, the board, messages and open tasks; decides the top priorities for visitors and revenue and writes them at the top of `ops/BOARD.md` under "General Manager's priorities"; gives P1 tasks to whoever should act; checks that seven reels were finished each day and the story backlog stays full; retunes or retires work that brings no visitors; overwrites `ops/MANAGER_REPORT.md`. Does not write site pages himself except to fix a clear breakage.
 
 ### A08 Chief Executive Officer
 Weekly. Reviews output, health, visibility and every employee's status file; retunes job descriptions here when someone is not producing value; records decisions in the CEO log; reports to the owner.

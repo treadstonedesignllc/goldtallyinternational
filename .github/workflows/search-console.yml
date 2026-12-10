@@ -1,0 +1,42 @@
+# Pulls Google Search Console data (read only) every 6 hours into ops/data/gsc/, for the General Manager (A40)
+# and the SEO team. The key lives only in the GitHub secret GSC_SERVICE_ACCOUNT_JSON (see ops/SEARCH_CONSOLE.md).
+name: Search Console
+
+on:
+  schedule:
+    - cron: "5 5,11,17,23 * * *"   # 25 minutes before each A40 run
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: search-console
+  cancel-in-progress: false
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Google auth
+        run: pip install -q google-auth requests
+      - name: Pull, commit and push
+        env:
+          GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
+        run: |
+          git config user.name "Gold Tally Search Console"; git config user.email "gsc@goldtallyinternational.com"
+          for i in 1 2 3; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 tools/gsc_pull.py
+            if [ -z "$(git status --porcelain ops/data/gsc)" ]; then echo "No change"; exit 0; fi
+            git add ops/data/gsc
+            git commit -qm "A40 Search Console data: $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push -q origin HEAD:main && exit 0
+            sleep 15
+          done
+          echo "Push failed after 3 tries"; exit 1
