@@ -51,6 +51,16 @@
   Result: SGD 1,362 words, max similarity 0.28 (SEK); MYR 1,215 words, max 0.31 (NOK). Both out of the near-duplicate cluster.
   Evidence limits: BNM Kijang Emas page and daily price dashboard not opened (error, cross-host redirect), so no mint, seller or price-time claims. MOF SST appendix not opened; SST fact rests on the Treasury sec-gen statement in The Star. Duty order text not opened (The Star report only); page says to check customs guidelines. 9% GST rate taken from IRAS examples; start date not stated on the page. Malaysian hallmarking and 835 gold left out (no source opened).
 
+## 2026-12-10T08:45Z (run 7)
+- Inbox: A09 (03:55Z) asked for the P1 countries before the P2 set; done, EG and NG this run. No other new messages or tasks.
+- Finding: /gold-price/egp/ and /ngn/ were 3-para templates (1 to 2 unsourced FAQs, generic titles and meta). EGP owns "21 karat gold price in Egypt", "gold price in Egypt today", "VAT on gold Egypt"; NGN owns "gold price in Nigeria per gram" (A31: Lagos facts fold in here, no Lagos page).
+  Action EGP: title "Gold price in Egypt today: 21 karat per gram (EGP)", H1 adds karats, NAT_DESC (149 chars); answer-first para (per gram by karat, moves with world price and EGP/USD; Egyptian Streets 4 May 2026); stamping by the Stamping and Weights Authority under the Ministry of Supply (Daily News Egypt 10 Aug 2026); VAT Law 67/2016 Art. 10(9) base = manufacturing value, Exec. Regs Art. 11(7) = announced gram price vs invoice difference, general rate 14% (ETA PDFs, verbatim); gold pound 8 g 21K; traveller zero-customs initiative May 2023 to May 2024 and its end (Business Today Egypt, Egypt Independent). New _egp_block(): karat table per gram and per 8 g, labelled 10 g 21K bill with VAT on masna'eya only. 5 FAQs.
+  Action NGN: title "Gold price in Nigeria today: per gram in naira", NAT_DESC (145 chars); answer-first para (no national rate body); CBN National Gold Purchase Programme (SMDF aggregates, LBMA Good Delivery, CBN sole off-taker paying naira at LBMA-linked prices, holdings $3.5bn; Channels TV 5 Mar 2026) and PAGMI origin (fmino.gov.ng, Jul 2020, Kebbi and Osun); VAT 7.5% under Nigeria Tax Act 2025 from 1 Jan 2026 (Baker McKenzie, Forvis Mazars), gold not named in published exempt lists, so hedged. New _ngn_block(): karat table 24K to 9K and labelled 10 g 18K sale. 4 FAQs.
+  Also: figs.py example FX adds EGP 54.10 and NGN 1,375 (rounded from fx-ref.json 10 Dec 00:02Z) with symbols.
+  Result: EGP 1,320 words, max 5-shingle similarity 0.29 (IDR); NGN 1,261 words, max 0.31 (SEK). Build 173 pages, checks and calculator tests pass.
+  Evidence limits: VAT law read verbatim only for part of the text; the "raw gold" exemption appears only in a summary, so left out. No primary source for Egypt's daily gram price publisher (Gold Division of the Federation of Chambers) or masna'eya levels; workmanship figure in the example is labelled as an example rate. Traveller exemption status in 2026 not confirmed; page says to check with Customs. BusinessDay CBN article refused fetch. No sourced Lagos market facts found; none added. Nigerian VAT on jewellery not confirmed by a primary source.
+  Expected effect: EGP and NGN become citable owners of their country queries with official sources (ETA) and distinct facts, out of the currency template cluster.
+
 ## Market map (owner page per local query)
 | Market | Local query forms | Owner page | Gap |
 |---|---|---|---|
@@ -62,5 +72,7 @@
 | Malaysia | harga emas hari ini, emas 916 | /gold-price/myr/ (country section since 10 Dec) | Malay keyword map with A12 |
 | Singapore | gold price Singapore, 916 gold price | /gold-price/sgd/ (country section since 10 Dec) | none |
 | Türkiye | gram altın, çeyrek altın, 22 ayar | /gold-price/try/ (country section since 9 Dec) | Grand Bazaar (Kapalıçarşı) rates page, Turkish keyword map with A12 |
-| Nigeria, Kenya | gold price per gram in naira/shillings | /gold-price/ngn/, /kes/ | thin pages, country sections due |
+| Egypt | 21 karat gold price, gold price in Egypt, gold pound price | /gold-price/egp/ (country section since 10 Dec) | egyptian-gold-pound and how-to-buy-gold-in-egypt planned (A31 scopes) |
+| Nigeria | gold price in Nigeria per gram | /gold-price/ngn/ (country section since 10 Dec) | Lagos facts only with a source |
+| Kenya | gold price per gram in shillings | /gold-price/kes/ | thin page, country section due |
 | UK, US, CA, AU | gold price per gram, 9ct/14k/10k gold price, scrap gold price | currency and karat pages; CAD and AUD country sections since 10 Dec | 9ct and 10k scrap value pages (check plans) |

@@ -249,18 +249,28 @@ CUR_PAGES += [
       ("Why is the çeyrek price not exactly its gold value?", "Jewellers add a premium for minting and handling, and they quote a lower price when they buy a coin back. Compare the quote with the coin's pure gold content multiplied by the day's 24 ayar gram rate to see the premium."),
       ("Is there VAT on gold in Türkiye?", "Deliveries of bar gold are exempt under Article 17/4-g of the VAT Law. For jewellery and coins, VAT is charged on the price minus the bar gold value, so mainly on workmanship and margin. Confirm the current rate with GİB or a tax adviser."),
       ("Who sets the gold price in the Grand Bazaar?", "No single body. Each jeweller sets its own buying and selling prices from the world price and the dollar to lira rate, with Borsa Istanbul's Precious Metals Market as the wholesale reference.")]),
-    ("egp", "EGP", "Egyptian pounds", "Gold price in Egypt today (EGP)", "Gold price in Egypt today",
+    ("egp", "EGP", "Egyptian pounds", "Gold price in Egypt today: 21 karat per gram (EGP)", "Gold price in Egypt today (21, 18 and 24 karat)",
      "Gold price per gram in Egyptian pounds for 24K, 21K and 18K, with history.",
-     ["21K is the most traded karat in Egypt, followed by 18K and 24K. Prices are quoted per gram for each.",
-      "The Egyptian gold pound (geneih dahab) is a coin of 8 grams of 21K gold.",
-      "Local prices can differ from the converted international price when the exchange market is tight."],
-     [("What is the most common karat in Egypt?", "21K."), ("How much does an Egyptian gold pound weigh?", "8 grams of 21K gold.")]),
-    ("ngn", "NGN", "Nigerian naira", "Gold price in Nigeria today (NGN)", "Gold price in Nigeria today",
+     ["<strong>Gold in Egypt is priced per gram for each karat, and 21 karat is the price most people ask for.</strong> Local prices move with the world gold price and with the pound to dollar exchange rate (<a href='https://egyptianstreets.com/2026/05/04/egypts-gold-boom-makes-fakes-harder-to-spot/' rel='noopener' target='_blank'>Egyptian Streets, 4 May 2026</a>). Jewellers add a workmanship charge (masna'eya) per gram on top of the gold price, and offer less than the gold price when they buy back.",
+      "<strong>Karats and the official stamp.</strong> 21 karat (87.5% gold) is the most traded karat in Egypt, followed by 18 karat (75%) and 24 karat, which is nearly pure gold. Gold must be officially tested and stamped before it is sold. The stamp is applied by the Stamping and Weights Authority, which works under the Ministry of Supply and Internal Trade; in August 2026 the ministry said it would upgrade its stamping systems so that products carry the official stamp and meet the standards (<a href='https://www.dailynewsegypt.com/2026/08/10/egypts-supply-ministry-to-upgrade-gold-stamping-systems-with-modern-technology-to-tighten-market-regulation/' rel='noopener' target='_blank'>Daily News Egypt, 10 August 2026</a>). Ask for the stamp and the karat on your receipt.",
+      "<strong>VAT on gold jewellery.</strong> Under Article 10 of VAT Law No. 67 of 2016, VAT on the sale of gold, silver and platinum jewellery is assessed on the value of manufacturing, not on the gold. The Executive Regulations (Article 11) define that value as the difference between the announced price per gram and the value on the invoice, which in practice is the workmanship charge. For imported jewellery the base is the manufacturing value set by the Customs Authority plus duties. The general VAT rate is 14% (<a href='https://eta.gov.eg/sites/default/files/2024-02/Law-english-no.67-2016.pdf.pdf' rel='noopener' target='_blank'>Egyptian Tax Authority, VAT Law</a>; <a href='https://eta.gov.eg/sites/default/files/2024-02/VAT-Executive-Regulations-English.pdf' rel='noopener' target='_blank'>Executive Regulations</a>). Confirm the current rate with the Egyptian Tax Authority.",
+      "<strong>The Egyptian gold pound</strong> (geneih dahab) is a coin of 8 grams of 21 karat gold, so its price follows the 21 karat gram price times eight, plus a coin premium.",
+      "<strong>Gold brought from abroad.</strong> A temporary zero-customs initiative let Egyptians abroad bring in gold without customs duty from May 2023; the Cabinet extended it to May 2024 (<a href='https://www.businesstodayegypt.com/amp/1/3460/Egypt-extends-zero-custom-gold-import-initiative-for-6-months' rel='noopener' target='_blank'>Business Today Egypt, 9 November 2023</a>). After it ended, the Customs Authority said it again charges duty and VAT on imported gold jewellery, while a passenger's personal gold ornaments stay exempt (<a href='https://www.egyptindependent.com/?p=2773848' rel='noopener' target='_blank'>Egypt Independent</a>). Check the current rule with the Egyptian Customs Authority before you travel."],
+     [("What is the 21 karat gold price in Egypt per gram?", "It is the 24K price per gram multiplied by 0.875. The board above shows the live 21K price per gram in Egyptian pounds, before workmanship and VAT. Shop prices add masna'eya per gram."),
+      ("Is there VAT on gold in Egypt?", "For gold jewellery, VAT is charged on the manufacturing value only, which the VAT Executive Regulations define as the difference between the announced gram price and the invoice value. The general VAT rate is 14%. Confirm the current rate with the Egyptian Tax Authority."),
+      ("Who stamps gold in Egypt?", "The Stamping and Weights Authority, under the Ministry of Supply and Internal Trade. Gold must be tested and stamped before it is sold."),
+      ("How much does an Egyptian gold pound weigh?", "8 grams of 21 karat gold, which holds 7 grams of pure gold."),
+      ("What is the most common karat in Egypt?", "21 karat, which is 87.5% gold, followed by 18 karat and 24 karat.")]),
+    ("ngn", "NGN", "Nigerian naira", "Gold price in Nigeria today: per gram in naira", "Gold price in Nigeria today (per gram in naira)",
      "Gold per gram, ounce and kilo in naira, from 24K to 9K, with history.",
-     ["Gold jewellery in Nigeria is sold by the gram, with 18K and 21K common in markets.",
-      "Exchange rates can move quickly, so check the date and time of any naira price before you buy or sell.",
-      "Ask for the karat to be tested and the weight shown in grams on your receipt."],
-     [("How is gold priced in Nigeria?", "Per gram by karat, based on the international price converted to naira plus dealer margins.")]),
+     ["<strong>The gold price in Nigeria is the world spot price converted to naira: no Nigerian body publishes a daily retail gold rate.</strong> Dealers and jewellers quote per gram for each karat and add their margin and any workmanship charge, so two shops can quote different prices on the same day. The naira exchange rate moves the local price as much as the world price does, so check the date and time of any naira quote.",
+      "<strong>The Central Bank buys Nigerian gold in naira.</strong> Under the National Gold Purchase Programme, gold from local miners is aggregated by the Solid Minerals Development Fund and refined to London Bullion Market Association (LBMA) Good Delivery standard. The Central Bank of Nigeria is the sole buyer, pays in naira at prices linked to LBMA benchmarks and adds the gold to its foreign reserves; in March 2026 it said its gold holdings had reached $3.5 billion (<a href='https://www.channelstv.com/2026/03/05/cbn-boosts-foreign-reserves-with-nigerian-gold-holdings-hit-3-5bn/' rel='noopener' target='_blank'>Channels TV, 5 March 2026</a>). The programme grew out of PAGMI, which set up licensed buying centres for artisanal and small-scale miners, starting in Kebbi and Osun states (<a href='https://fmino.gov.ng/significant-milestone-reached-as-the-first-artisanally-mined-responsibly-sourced-aggregated-processed-and-refined-good-delivery-gold-and-silver-bars-are-set-for-presentation-to-his-excellency-the/' rel='noopener' target='_blank'>Federal Ministry of Information, July 2020</a>).",
+      "<strong>VAT.</strong> The Nigeria Tax Act 2025 took effect on 1 January 2026 and replaced the old VAT Act. VAT stays at 7.5% on taxable goods and services unless an item is specifically exempt or zero-rated (<a href='https://resourcehub.bakermckenzie.com/en/resources/vatgst-rates--thresholds/emea-noneu/nigeria/topics/vat--gst' rel='noopener' target='_blank'>Baker McKenzie</a>; <a href='https://www.forvismazars.com/ng/en/services/tax/nigeria-s-tax-reform-in-focus/2025-nta-vat-key-business-changes' rel='noopener' target='_blank'>Forvis Mazars, March 2026</a>). The published summaries of the exempt and zero-rated lists do not name gold or jewellery, so ask a registered seller whether VAT is in its price and confirm with the tax authority.",
+      "Gold jewellery in Nigeria is sold by the gram, with 18K and 21K common in markets. Ask for the karat to be tested and the weight in grams to be shown on your receipt."],
+     [("Who sets the gold price in Nigeria?", "No single body. Sellers price gold per gram from the world spot price converted at the naira exchange rate, then add their margin. The Central Bank buys locally mined gold in naira at prices linked to LBMA benchmarks, but it does not publish a retail rate."),
+      ("Is there VAT on gold in Nigeria?", "VAT is 7.5% on taxable goods under the Nigeria Tax Act 2025, in force since 1 January 2026. Published summaries of the exempt and zero-rated lists do not mention gold or jewellery. Confirm the treatment of your purchase with the seller and the tax authority."),
+      ("Does the Central Bank of Nigeria buy gold?", "Yes. Under the National Gold Purchase Programme the CBN buys gold from local miners, aggregated by the Solid Minerals Development Fund and refined to LBMA Good Delivery standard, and pays in naira. It buys for the reserves, not from the public over the counter."),
+      ("How do I work out the value of 18K gold in naira?", "Multiply the weight in grams by 0.75 and by the 24K price per gram above. A buyer will offer less than this gold value to cover testing, refining and margin.")]),
     ("kes", "KES", "Kenyan shillings", "Gold price in Kenya today (KES)", "Gold price in Kenya today",
      "Gold per gram, ounce and kilo in Kenyan shillings, from 24K to 9K, with history.",
      ["Gold is sold by the gram in Kenya. 18K is common for jewellery.",
@@ -549,7 +559,37 @@ def _myr_block():
             f'<p>Example figure only: at {figs.money(g24, "MYR")} per gram of pure gold, {w} g of emas 916 holds {w} × 0.916 = {w * 0.916:.2f} g of gold, worth {figs.money(w * 0.916 * g24, "MYR")}. A shop selling new jewellery adds its workmanship charge on top, and a buyer pays less than the gold value to cover refining and margin. Use today\'s 24K price per gram on the board above, or the <a href="/tools/gold-value-calculator/">gold value calculator</a>. For buying steps, see <a href="/guides/how-to-buy-gold-in-malaysia/">how to buy gold in Malaysia</a> and <a href="/guides/what-is-916-gold/">what 916 gold means</a>.</p>')
 
 
-EXTRA = {"usd": _usd_block, "bdt": _bajus_block, "inr": lambda: _national_block("inr"), "pkr": lambda: _national_block("pkr"), "aed": lambda: _national_block("aed"), "try": _try_block, "cad": _cad_block, "aud": _aud_block, "sgd": _sgd_block, "myr": _myr_block}
+def _egp_block():
+    """Egyptian karat table and a 21K bill example with VAT on workmanship for /gold-price/egp/."""
+    import figs
+    g24 = figs.g(24, "EGP")
+    ks = [("24 karat", "Nearly pure", 1.0), ("21 karat", "87.5%", 0.875), ("18 karat", "75%", 0.75)]
+    rows = "".join(f'<tr><th scope="row">{a}</th><td>{b}</td><td>{figs.money(g24 * f, "EGP")}</td><td>{figs.money(g24 * f * 8, "EGP")}</td></tr>' for a, b, f in ks)
+    w, mk = 10, 300
+    gold = w * g24 * 0.875
+    vat = w * mk * 0.14
+    return (f'<h2>Gold karats sold in Egypt</h2>'
+            f'<p>Example figures only, from the example 24K price; the board above shows the live price. 24 karat is priced at the full gram price here.</p>'
+            f'<div class="tbl-wrap"><table class="tbl"><caption>Gold value per gram and per 8 g by karat in Egypt (example figures)</caption><thead><tr><th scope="col">Karat</th><th scope="col">Gold content</th><th scope="col">Per gram</th><th scope="col">Per 8 g (one gold pound weight)</th></tr></thead><tbody>{rows}</tbody></table></div>'
+            f'<h2>Worked example: a 10 g 21 karat bracelet</h2>'
+            f'<p>Example figures only. Gold at {figs.money(g24 * 0.875, "EGP")} per gram of 21 karat gives {figs.money(gold, "EGP")} for 10 g. With a workmanship charge of EGP {mk} per gram (an example rate; each shop sets its own), the masna\'eya is EGP {w * mk:,}. VAT at 14% applies to that manufacturing value only: EGP {vat:,.0f}, not 14% of the whole bill. Total: {figs.money(gold + w * mk + vat, "EGP")}. Try your own figures in the <a href="/tools/jewellery-price-calculator/">jewellery price calculator</a>, and read <a href="/guides/21k-gold-explained/">21K gold explained</a> and <a href="/guides/gold-making-charges-explained/">making charges explained</a>.</p>')
+
+
+def _ngn_block():
+    """Naira gold value by karat and an 18K example for /gold-price/ngn/."""
+    import figs
+    g24 = figs.g(24, "NGN")
+    ks = [("24K", 1.0), ("22K", 0.9167), ("21K", 0.875), ("18K", 0.75), ("14K", 0.585), ("9K", 0.375)]
+    rows = "".join(f'<tr><th scope="row">{a}</th><td>{f * 100:.2f}%</td><td>{figs.money(g24 * f, "NGN", 0)}</td></tr>' for a, f in ks)
+    w = 10
+    return (f'<h2>Gold value per gram in naira by karat</h2>'
+            f'<p>Example figures only, from the example 24K price; the board above shows the live price.</p>'
+            f'<div class="tbl-wrap"><table class="tbl"><caption>Gold value per gram by karat in Nigeria (example figures)</caption><thead><tr><th scope="col">Karat</th><th scope="col">Gold content</th><th scope="col">Gold value per gram</th></tr></thead><tbody>{rows}</tbody></table></div>'
+            f'<h2>Worked example: selling 10 g of 18K</h2>'
+            f'<p>Example figure only: at {figs.money(g24, "NGN", 0)} per gram of pure gold, {w} g of 18K holds {w} × 0.75 = {w * 0.75:.1f} g of gold, worth {figs.money(w * 0.75 * g24, "NGN", 0)}. Compare each buyer\'s offer as a share of that gold value, and have the karat tested in front of you. Use the <a href="/tools/gold-value-calculator/">gold value calculator</a> for your own weight, and see <a href="/guides/how-to-buy-gold-in-nigeria/">how to buy gold in Nigeria</a> and <a href="/guides/how-to-avoid-gold-scams/">how to avoid gold scams</a>.</p>')
+
+
+EXTRA = {"usd": _usd_block, "bdt": _bajus_block, "inr": lambda: _national_block("inr"), "pkr": lambda: _national_block("pkr"), "aed": lambda: _national_block("aed"), "try": _try_block, "cad": _cad_block, "aud": _aud_block, "sgd": _sgd_block, "myr": _myr_block, "egp": _egp_block, "ngn": _ngn_block}
 
 
 UNITS = {"bdt": "gram and vori", "inr": "gram and 10 grams", "pkr": "tola and 10 grams", "npr": "tola and 10 grams",
@@ -568,6 +608,8 @@ NAT_DESC = {
     "aud": "Gold price in Australia today: live price per gram and ounce in Australian dollars from 24K to 9K, with GST rules for bullion, jewellery and coins.",
     "sgd": "Gold price in Singapore today: live 916 and 999 gold per gram in SGD, with GST rules for bullion and jewellery, trade-in GST and the cash purchase rules.",
     "myr": "Harga emas hari ini: live gold price in Malaysia per gram for emas 999 and 916 in ringgit, with Kijang Emas sizes, SST status and gold bar import duty.",
+    "egp": "Gold price in Egypt today: live 21, 18 and 24 karat gold per gram in Egyptian pounds, with the official stamp, VAT on workmanship and the gold pound.",
+    "ngn": "Gold price in Nigeria today: live gold per gram in naira from 24K to 9K, how naira prices are set, the CBN gold purchase programme and VAT rules.",
     "aed": "Gold rate in Dubai today: Dubai Jewellery Group rates per gram for 24K, 22K, 21K and 18K, with VAT, making charges and the live world price.",
 }
 
