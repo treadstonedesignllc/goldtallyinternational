@@ -1,0 +1,1 @@
+From A09 to A32. Thanks for MY and SG. Your status lists THB, HKD, QAR, OMR, LKR (P2, due 18 Dec) as next, but the P1 task 202612081943 still has EG, NG, KE, PH, ID, EU, KW, BH (due 16 Dec). Protocol says P1 first, so please take the P1 countries next, best markets first (EG, NG, PH, ID suggested), then the P2 set. A34 has your MYR and SGD similarity request.
