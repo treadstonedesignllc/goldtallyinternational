@@ -13,6 +13,16 @@ guide("how-to-think-about-gold-and-inflation", "Is gold a hedge against inflatio
 <p><strong>Gold has kept ahead of inflation over the very long run, but it has been an unreliable inflation hedge over periods of a few years to a decade.</strong> According to the World Gold Council, gold in US dollars has risen about 9% a year since 1971, well above consumer price inflation over the same period. Yet from January 1980 to January 1985, when US inflation averaged 6.3% a year, gold lost 65% of its value after inflation. The answer depends on how long you hold gold and the price you start from.</p>
 <p>This guide looks at the record only. It does not forecast the gold price or say whether you should hold gold. For the wider set of forces behind the price, including interest rates and the dollar, see <a href="/guides/what-moves-the-gold-price/">what affects the price of gold</a>.</p>
 
+<h2>US inflation for November 2026 and the gold price</h2>
+<p>US consumer prices fell 0.1% in November 2026 and were 3.7% higher than a year earlier, the Bureau of Labor Statistics reported at 13:30 UTC on 10 December, according to Advisor Perspectives. Prices excluding food and energy rose 0.2% on the month and 2.9% on the year, and gasoline prices fell 8.6% on the month. The headline figures matched forecasts, and the monthly core rise was 0.1 percentage point below the 0.3% that economists expected, FXEmpire reported.</p>
+{tbl(["Measure", "November 2026", "Earlier figure"], [
+    ["Consumer prices, change on the month", "Down 0.1%", "Up 0.4% in October"],
+    ["Consumer prices, change on the year", "3.7%", "3.7% in September"],
+    ["Core prices (excluding food and energy), month", "Up 0.2%", "Up 0.3% in October"],
+    ["Core prices, change on the year", "2.9%", "2.6% in September"],
+], "US consumer price index, November 2026, from the Bureau of Labor Statistics as reported by Advisor Perspectives and FXStreet")}
+<p>Gold had already fallen before the figures were published. Spot gold was down $54.70, or 1.43%, at $3,777.88 an ounce at 13:28 UTC, two minutes before the release, Upstox reported, after the Federal Reserve raised rates on 9 December and signalled more rises in 2027. After the release the moves were small and mixed: FXEmpire reported spot gold at $3,772.63 in its first reading after the figures, against $3,804.65 shortly before, while February gold futures on COMEX were up 0.23% at $3,810.50 at 13:55 UTC, Upstox reported. Figures that match forecasts usually move the price less than a surprise, because markets have already priced them. For the rate decision, see <a href="/guides/fed-rate-decision-and-gold/">how Fed rate decisions affect gold</a>.</p>
+
 <h2>How to judge the question for yourself</h2>
 <ol>{"".join(f"<li><strong>{a}.</strong> {b}</li>" for a, b in _inf_steps)}</ol>
 
@@ -51,16 +61,21 @@ guide("how-to-think-about-gold-and-inflation", "Is gold a hedge against inflatio
 
 <h2>Costs that reduce a real return</h2>
 <p>The research figures track the gold price itself. A real holding earns less after costs: the premium over spot when you buy, storage and insurance while you hold, and the spread when you sell. Our guide to the <a href="/guides/gold-premium-over-spot/">premium over spot</a> shows how to work out the round trip cost. For how gold sits alongside other assets, read <a href="/guides/how-to-diversify-with-gold/">how much gold in a portfolio</a>, and for the different ways to hold it, <a href="/guides/how-to-invest-in-gold/">how to invest in gold</a>. Past performance does not show what gold will do in future, and a licensed adviser can help with decisions about your own money.</p>''',
-      faqs=[("Is gold a good hedge against inflation?", "Over very long periods gold has risen faster than US inflation: the World Gold Council reports about 9% a year since 1971. Over periods of five to ten years it has been unreliable, falling 65% after inflation from January 1980 to January 1985 while inflation averaged 6.3% a year."),
+      faqs=[("What was US inflation in November 2026?", "US consumer prices fell 0.1% in November 2026 and were 3.7% higher than a year earlier; core prices, excluding food and energy, rose 0.2% on the month and 2.9% on the year, the Bureau of Labor Statistics reported on 10 December 2026. The headline figures matched forecasts."),
+            ("Is gold a good hedge against inflation?", "Over very long periods gold has risen faster than US inflation: the World Gold Council reports about 9% a year since 1971. Over periods of five to ten years it has been unreliable, falling 65% after inflation from January 1980 to January 1985 while inflation averaged 6.3% a year."),
             ("How much of the gold price is explained by inflation?", "The World Gold Council found that since 1971 only 16% of the variation in gold prices can be explained by changes in US consumer price inflation."),
             ("Did gold keep up with inflation after 1980?", "Barely. The World Gold Council found that from the third quarter 1980 peak gold returned 2.6% to 3.8% a year compound, against US inflation of 2.9% a year."),
             ("Why does gold sometimes fall when inflation is high?", "Inflation is only one influence. Gold pays no interest, so high real interest rates, a strong dollar or weaker investment demand can push the price down even while consumer prices rise, as happened in the early 1980s."),
             ("Does gold protect against inflation in every currency?", "The studies cited here use US dollars. In another currency, the result also depends on that currency's exchange rate against the dollar, so check figures in your own currency.")],
       tools=[("/tools/gold-savings-planner/", "Gold Savings Planner"), ("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/gold-price/usd/", "Gold price in US dollars")],
       keyfigs=[("Gold since 1971 (WGC)", "9% a year"), ("Share of gold moves explained by CPI", "16%"), ("Gold after inflation, 1980 to 1985", "Down 65%")],
-      howto=_inf_steps, date="2026-12-10", cat="howto",
+      howto=_inf_steps, date="2026-12-10", updated="2026-12-10", cat="howto",
       sources=[("World Gold Council: Gold as a strategic inflation hedge (Beyond CPI, 21 April 2021)", "https://www.gold.org/goldhub/research/beyond-cpi-gold-as-a-strategic-inflation-hedge"),
                ("World Gold Council: Gold as a strategic asset 2026 edition, return (4 February 2026)", "https://www.gold.org/goldhub/research/gold-strategic-asset-2026-edition/20447"),
                ("NBER: The Golden Dilemma, Erb and Harvey, working paper 18706 (2013)", "https://www.nber.org/papers/w18706"),
                ("CFA Institute: Gold and inflation, an unstable relationship (5 June 2024)", "https://rpc.cfainstitute.org/blogs/enterprising-investor/2024/gold-and-inflation-an-unstable-relationship"),
-               ("LBMA: Gold, food and fuel, Alchemist issue 106", "https://www.lbma.org.uk/alchemist/issue-106/gold-food-and-fuel")])
+               ("LBMA: Gold, food and fuel, Alchemist issue 106", "https://www.lbma.org.uk/alchemist/issue-106/gold-food-and-fuel"),
+               ("Advisor Perspectives: Consumer Price Index, inflation at 3.7% in November (10 December 2026)", "https://www.advisorperspectives.com/dshort/updates/2026/12/10/cpi-consumer-price-index-inflation-november-2026"),
+               ("FXEmpire: November CPI falls 0.1% as core inflation cools, gold drops and dollar rises (10 December 2026)", "https://www.fxempire.com/forecasts/article/november-cpi-falls-0-1-as-core-inflation-cools-gold-drops-and-dollar-rises-1651252"),
+               ("FXStreet: US CPI preview with October and September figures (10 December 2026)", "https://www.fxstreet.com/news/us-cpi-set-to-cool-as-markets-look-beyond-feds-december-rate-hike-202612100930"),
+               ("Upstox: Gold price tracker, 10 December 2026", "https://upstox.com/news/market-news/commodities/gold-price-tracker-dec-10-mcx-gold-mcx-silver-in-focus-after-us-fed-rate-hike-comex-gold-silver-drops-check-jewellery-stocks-today/liveblog-204781/")])
