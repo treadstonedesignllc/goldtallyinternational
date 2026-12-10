@@ -203,6 +203,7 @@ page("/alerts/", "Gold price alerts", "Free gold price alerts by email: choose a
 
 page("/thank-you/", "Thank you", "Your form has been received.",
      '''<section class="band err-hero"><div class="wrap"><h1>Thank you</h1><p class="lede mt1">We have received your details. If you set a price alert, check your inbox for a confirmation email.</p>
+<h2 class="mt2">While you wait</h2><ul class="mt1"><li><a href="/my-gold/">My Gold Vault</a>: add the gold you own and see what each piece is worth at today's price.</li><li><a href="/gold-market-signal/">Gold Market Signal</a>: what is moving the gold market, with sources.</li><li><a href="/gold-price/">Live gold price</a> by karat in 36 currencies.</li></ul>
 <p class="mt2"><a class="btn btn-ink" href="/">Back to Gold Tally International</a> <a class="btn btn-line" href="/tools/">Explore the tools</a></p></div></section>''',
      noindex=True)
 
