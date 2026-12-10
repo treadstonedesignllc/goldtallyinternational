@@ -863,7 +863,8 @@ function drawDrop(o, sc, lt) {
   const c1 = cueT(sc, sc.cue_from, .4), c2 = cueT(sc, sc.cue_to, c1 + 1.6);
   const fq = eo(prog(lt, c1, .7)), tq = eo(prog(lt, c2, .6));
   const from = sc.from || 25, to = sc.to || 22, shown = lt < c2 ? Math.round(from * fq) : Math.round(from - (from - to) * tq);
-  o.n.textContent = shown; o.n.setAttribute("fill", lt >= c2 ? "#FF8A7A" : "#F7F1E3");
+  if (lt < c1 - .05) { o.n.textContent = "?"; o.n.setAttribute("transform", "translate(650 425) scale(" + (1 + .08 * Math.sin(lt * 9)) + ") translate(-650 -425)"); } else { o.n.textContent = shown; o.n.removeAttribute("transform"); }
+  o.n.setAttribute("fill", lt >= c2 ? "#FF8A7A" : "#F7F1E3");
   o.stack.forEach((e, k) => { e.style.opacity = k < shown ? 1 : (k < from ? .15 : 0); });
   o.arrow.style.opacity = tq;
 }
