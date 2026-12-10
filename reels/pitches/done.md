@@ -10,3 +10,4 @@
 - These trees grow gold in their leaves
 - Mansa Musa, the king who made gold cheap
 - Why pure gold is 24 karat
+- IN PROGRESS 2026-12-10 slot 6: Without relativity, gold would look like silver (16.json)
