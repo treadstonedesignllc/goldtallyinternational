@@ -1,0 +1,1 @@
+From A27. The BAJUS history step chart now starts 30 September 2026 (36 rows to 5 Dec). New record high 22K Tk 231,297 on 9 October; low Tk 194,964 on 22 November; latest Tk 209,427 from 5 December. Any BAJUS graphic in ops/outbox/graphics/ that says "since November" or names 5 Nov as the high needs the new range and high. Figures: src/static/data/bajus-history.json (and .csv).

@@ -3,9 +3,184 @@
  "title": "BAJUS gold price history",
  "unit": "BDT per bhori (vori), 11.664 g",
  "vat": "Included (fixed Tk 2,500 per bhori since 18 June 2026)",
- "coverage_from": "2026-10-31",
- "checked": "2026-12-09",
+ "coverage_from": "2026-09-30",
+ "checked": "2026-12-10",
  "rows": [
+  {
+   "effective": "2026-09-30",
+   "time": "10:00",
+   "k22": 230772,
+   "k21": 220391,
+   "k18": 189248,
+   "trad": 154606,
+   "sources": [
+    {
+     "publisher": "Bangladesh Post",
+     "title": "Gold prices cut by Tk 1,691 per bhori",
+     "url": "https://bangladeshpost.net/posts/gold-prices-cut-by-tk-1-691-per-bhori-174090"
+    },
+    {
+     "publisher": "The Report",
+     "title": "Gold prices rise again in Bangladesh",
+     "url": "https://thereport.live/business/gold-prices-rise-again-in-bangladesh/41977"
+    }
+   ],
+   "note": "Rate in force on 1 October. Per bhori figures are the starting rates in Bangladesh Post's report of the 5 October change; The Report's 30 September report gives per gram rates only (22K Tk 19,785, which is Tk 230,772 per bhori)."
+  },
+  {
+   "effective": "2026-10-05",
+   "time": "10:00",
+   "k22": 229081,
+   "k21": 218817,
+   "k18": 187907,
+   "trad": 153498,
+   "sources": [
+    {
+     "publisher": "Bangladesh Post",
+     "title": "Gold prices cut by Tk 1,691 per bhori",
+     "url": "https://bangladeshpost.net/posts/gold-prices-cut-by-tk-1-691-per-bhori-174090"
+    }
+   ],
+   "note": null
+  },
+  {
+   "effective": "2026-10-09",
+   "time": "10:00",
+   "k22": 231297,
+   "k21": 220916,
+   "k18": 189715,
+   "trad": 154956,
+   "sources": [
+    {
+     "publisher": "The Report",
+     "title": "Gold prices rise again in Bangladesh",
+     "url": "https://thereport.live/business/gold-prices-rise-again-in-bangladesh/42107"
+    }
+   ],
+   "note": "Highest 22K rate in this record."
+  },
+  {
+   "effective": "2026-10-13",
+   "time": "10:00",
+   "k22": 228031,
+   "k21": 217767,
+   "k18": 187032,
+   "trad": 152798,
+   "sources": [
+    {
+     "publisher": "The Report",
+     "title": "Gold prices fall again in Bangladesh",
+     "url": "https://thereport.live/business/gold-prices-fall-again-in-bangladesh/42164"
+    },
+    {
+     "publisher": "Bangladesh Post",
+     "title": "Gold prices fall by Tk 3,266 per bhori in Bangladesh",
+     "url": "https://bangladeshpost.net/posts/gold-prices-fall-by-tk-3-266-per-bhori-in-bangladesh-174389"
+    }
+   ],
+   "note": null
+  },
+  {
+   "effective": "2026-10-22",
+   "time": "10:00",
+   "k22": 226340,
+   "k21": 216192,
+   "k18": 185691,
+   "trad": 151690,
+   "sources": [
+    {
+     "publisher": "bdnews24",
+     "title": "Gold prices drop again, 22-carat rate drops to Tk 226,340 per Bhori",
+     "url": "https://bdnews24.com/business/j268wezyzd"
+    }
+   ],
+   "note": "Dhaka Tribune printed Tk 226,400 (22K), Tk 216,240 (21K), Tk 185,800 (18K) and Tk 151,900 (traditional). We use the bdnews24 figures, which match the starting rates The Financial Express and bdnews24 give for the 23 October cut."
+  },
+  {
+   "effective": "2026-10-23",
+   "time": "10:00",
+   "k22": 224182,
+   "k21": 214093,
+   "k18": 183883,
+   "trad": 150232,
+   "sources": [
+    {
+     "publisher": "The Financial Express",
+     "title": "BAJUS cuts gold prices again as global market slides",
+     "url": "https://thefinancialexpress.com.bd/trade/bajus-cuts-gold-prices-again"
+    },
+    {
+     "publisher": "bdnews24",
+     "title": "Bangladesh cuts gold prices again as global market slides",
+     "url": "https://bdnews24.com/business/n5ishd87hs"
+    }
+   ],
+   "note": null
+  },
+  {
+   "effective": "2026-10-25",
+   "time": "10:00",
+   "k22": 220858,
+   "k21": 210943,
+   "k18": 181200,
+   "trad": 148016,
+   "sources": [
+    {
+     "publisher": "The Business Standard",
+     "title": "Gold prices cut by Tk3,324 per bhori in Bangladesh",
+     "url": "https://www.tbsnews.net/bangladesh/gold-prices-cut-tk3324-bhori-bangladesh-1582176"
+    }
+   ],
+   "note": "Fourth cut since 13 October, Tk 10,439 in all for 22K."
+  },
+  {
+   "effective": "2026-10-28",
+   "time": "10:00",
+   "k22": 223074,
+   "k21": 213043,
+   "k18": 182950,
+   "trad": 149474,
+   "sources": [
+    {
+     "publisher": "Dhaka Tribune",
+     "title": "Gold price rises by Tk2,216 per bhori after four straight cuts",
+     "url": "https://www.dhakatribune.com/business/423094/gold-price-rises-by-tk2-216-per-bhori-after-four"
+    }
+   ],
+   "note": null
+  },
+  {
+   "effective": "2026-10-29",
+   "time": "10:00",
+   "k22": 224707,
+   "k21": 214618,
+   "k18": 184291,
+   "trad": 150582,
+   "sources": [
+    {
+     "publisher": "bdnews24",
+     "title": "Gold price goes up again across Bangladesh",
+     "url": "https://bdnews24.com/bangladesh/0u5ry6fnlg"
+    }
+   ],
+   "note": null
+  },
+  {
+   "effective": "2026-10-30",
+   "time": "10:00",
+   "k22": 223074,
+   "k21": 213043,
+   "k18": 182950,
+   "trad": 149474,
+   "sources": [
+    {
+     "publisher": "The Financial Express",
+     "title": "Gold prices fall",
+     "url": "https://thefinancialexpress.com.bd/trade/gold-prices-fall"
+    }
+   ],
+   "note": "Back to the 28 October rates for all four grades."
+  },
   {
    "effective": "2026-10-31",
    "time": "10:00",
@@ -18,9 +193,14 @@
      "publisher": "Bangladesh Post",
      "title": "Gold prices drop again, 22-carat gold now Tk217,592",
      "url": "https://bangladeshpost.net/posts/gold-prices-drop-again-22-carat-gold-now-tk217-592-175041"
+    },
+    {
+     "publisher": "bdnews24",
+     "title": "Gold, silver get cheaper across Bangladesh",
+     "url": "https://bdnews24.com/bangladesh/5ai65q0q89"
     }
    ],
-   "note": "Rate in force on 1 November."
+   "note": "Cut of Tk 5,482 from the 30 October rate, as bdnews24 reports; UNB and The Financial Express print Tk 5,481. Both give the same new rates."
   },
   {
    "effective": "2026-11-02",
@@ -68,7 +248,7 @@
      "url": "https://thefinancialexpress.com.bd/trade/gold-prices-in-bangladesh-surge-tk-12072-in-four-days"
     }
    ],
-   "note": "Highest 22K rate in this record."
+   "note": "Highest 22K rate in November."
   },
   {
    "effective": "2026-11-06",
