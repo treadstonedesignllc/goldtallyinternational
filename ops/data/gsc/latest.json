@@ -1,5 +1,5 @@
 {
  "status": "not_connected",
- "checked_at": "2026-12-10T10:16Z",
+ "checked_at": "2026-12-10T10:17Z",
  "note": "Search Console is not connected yet: the GitHub secret GSC_SERVICE_ACCOUNT_JSON is missing. See ops/SEARCH_CONSOLE.md."
 }
