@@ -3,7 +3,7 @@
   publish = "dist/site"
   command = ""
   # Skip the deploy when a push changes only agent files or docs (ops/, plans), so 40+ agent runs a day do not use build minutes.
-  # Deploys at most once every 8 hours (each deploy costs 15 credits); see netlify-ignore.sh.
+  # Deploys at most once every 12 hours (each deploy costs 15 credits); see netlify-ignore.sh.
   ignore = "sh ./netlify-ignore.sh"
   functions = "dist/site/netlify/functions"
   edge_functions = "dist/site/netlify/edge-functions"
