@@ -20,31 +20,32 @@
     },
     "deductions": {
       "exchange_pct": 9,
-      "cash_pct": 15
+      "cash_pct": 15,
+      "source_url": "https://www.dhakatribune.com/business/426349/gold-prices-fall-again"
     }
   },
   "IN": {
     "currency": "INR",
     "body": "India Bullion and Jewellers Association (IBJA)",
-    "source_url": "https://www.ibjarates.com/",
-    "announced": "2026-12-07",
-    "updated": "2026-12-09T03:25:42Z",
+    "source_url": "https://meltvalue.com/in/ibja-rates",
+    "announced": "2026-12-09",
+    "updated": "2026-12-10T13:27:00Z",
     "gold": {
-      "24": 12895,
-      "22": 11811,
-      "18": 9671,
-      "14": 7543
+      "24": 12870,
+      "22": 11789,
+      "18": 9653,
+      "14": 7529
     }
   },
   "PK": {
     "currency": "PKR",
     "body": "All Pakistan Sarafa Gems and Jewellers Association",
-    "source_url": "https://www.app.com.pk/business/gold-prices-decline-by-rs2100-per-tola-2/",
-    "announced": "2026-12-09",
-    "updated": "2026-12-09T13:30:27Z",
+    "source_url": "https://www.nation.com.pk/10-Dec-2026/gold-prices-surge-rs2-200-per-tola",
+    "announced": "2026-12-10",
+    "updated": "2026-12-10T13:27:00Z",
     "gold": {
-      "24": 34159,
-      "22": 31314
+      "24": 34348,
+      "22": 31487
     }
   },
   "AE": {
