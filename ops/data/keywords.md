@@ -1,7 +1,7 @@
 # Keyword map
 
-Owner: A20, Head of SEO (keyword strategy). Updated: 2026-12-09 (first edition).
-Rule: every target query has exactly one owner page. Before adding a plan line or a page, find its query here; if another page owns it, add the facts to that page instead (cannibalisation rules in ops/data/seo-roadmap.md). Clusters are the 11 clusters in the roadmap.
+Owner: A20, Head of SEO (keyword strategy). Updated: 2026-12-10 (second edition: 15 pages of 10 December marked live, travel cluster, plans reordered).
+Rule: every target query has exactly one owner page. Before adding a plan line or a page, find its query here; if another page owns it, add the facts to that page instead (cannibalisation rules in ops/data/seo-roadmap.md). Clusters are the clusters in the roadmap (now including "Travelling with gold", A31 10 Dec). Cluster hubs under /guides/topics/ are navigation pages, never owner pages: no query is mapped to them; pillars keep the topic queries (A31, 9 Dec).
 
 Columns: query | intent | market | language | owner page | cluster | status | priority.
 Status: live, planned (plan slug), gap (no page and no plan line). Priority: P1 high demand and we can answer now, P2 solid, P3 long tail or seasonal.
@@ -12,6 +12,13 @@ No Search Console figures yet (CEO log). Demand is estimated from public sources
 - Google Trends: "how to buy gold" rose from 9 (Dec 2024) to 100 (Dec 2025), a two decade high (African Eye Report, 26 Jan 2026). https://africaneyereport.com/google-searches-for-how-to-buy-gold-hit-two-decade-high/
 - India Baggage Rules, 2026: jewellery allowance now by weight (40 g women, 20 g men); many news pages on "how much gold can I bring from Dubai to India" in Jul to Nov 2026 (Khaleej Times 9 Jul 2026, Gulf News, Business Today 7 Nov 2026). https://www.khaleejtimes.com/uae/how-much-gold-jewellery-can-nris-uae-take-to-india
 - Karat terms (Etsy estimates, indicative only): "24k gold" 40.5k a month, "10k gold" 22.2k, "9k gold" 9.9k. https://www.rankhero.com/keywords/24k-gold
+## Demand evidence added 2026-12-10
+- Ramadan 1448 is expected to begin on Monday 8 February 2027, subject to moon sighting (Ibrahim Al Jarwan, Emirates Astronomical Society, Gulf News, updated 10 Oct 2026). Zakat and nisab searches rise from mid January. https://gulfnews.com/uae/when-will-ramadan-2027-begin-uae-astronomers-share-latest-moon-sighting-forecasts-1.500705567
+- Selling at record prices: "Consumers are going to local merchants to cash in golden jewelry" (AP via Yahoo Finance, 30 Jan 2026). https://finance.yahoo.com/news/more-consumers-buying-selling-gold-185213019.html Ross Norman (Metals Daily) found the Google "buy gold" to "sell gold" ratio, usually 2 to 3 times in favour of buying, had converged to parity at the 2025 highs (USAGOLD, 11 Sep 2025). https://www.usagold.com/eastern-gold-markets-show-demand-fatigue-as-retail-investors-take-profits-at-record-highs/
+- UK: searches for "buy gold" doubled over the past year (Google data analysed by The Gold Bullion Company, London Loves Business, 6 Oct 2026). https://londonlovesbusiness.com/gold-rush-gathers-pace-as-uk-searches-for-precious-metals-surge-amid-market-uncertainty/
+- US: "buy gold" searches outnumber "gold coins" and "gold bars" (OWNx Research on Google Trends, Benzinga via Finviz, 4 Feb 2026). https://finviz.com/news/300372/retail-is-googling-gold-etfs-are-where-the-trade-may-land
+Effect on the queues (10 Dec): selling pages (India, Dubai, Bangladesh, new USA guide) and scrap moved up; zakat-on-silver and mithqal-to-grams placed before Ramadan; gold-price-history-explained before the new year; IRS reporting guide before 31 December; Hong Kong guide before Chinese New Year.
+
 Head terms ("gold rate today", "gold price today") are owned by /gold-price/ and the currency pages; they are very hard for a new site, so the plans lead with long-tail questions we can answer better than anyone.
 
 ## Price and rate queries (live pages)
@@ -39,7 +46,8 @@ Head terms ("gold rate today", "gold price today") are owned by /gold-price/ and
 | gold rate in Karachi, Lahore today | rate | PK | en | /guides/gold-rate-in-karachi-today/, -lahore-today/ | Prices by country and city | live | P2 |
 | gold rate in Mumbai, Delhi, Chennai, Kerala, Hyderabad, Kolkata today | rate | IN | en | /guides/gold-rate-in-<city>-today/ | Prices by country and city | live | P1 |
 | gold rate in Abu Dhabi, Sharjah today | rate | AE | en | /guides/gold-rate-in-abu-dhabi-today/, -sharjah-today/ | Prices by country and city | live | P2 |
-| BAJUS gold price history, how BAJUS sets prices | data | BD | en | A27 history page (slug bajus-gold-price-history) | Prices by country and city | planned (A27 task) | P2 |
+| BAJUS gold price history, how BAJUS sets prices | data | BD | en | /guides/bajus-gold-price-history/ | Prices by country and city | live | P2 |
+| gold price in Nepal today, gold rate per tola Nepal | rate | NP | en | /gold-price/npr/ (owner decision A31, 9 Dec) | Prices by country and city | live | P2 |
 
 ## Owner decisions of 9 December (A31)
 | Query | Owner page | Note |
@@ -60,42 +68,58 @@ Head terms ("gold rate today", "gold price today") are owned by /gold-price/ and
 | is gold cheaper in Dubai than India | /guides/is-gold-cheaper-in-dubai/ (tool /tools/dubai-vs-home-gold-price/) | P1 |
 | gold savings plan calculator | /tools/gold-savings-planner/ | P3 |
 
-## Planned topics in queue order (top of each plan)
+## Published 10 December (live)
+| Query | Intent | Market | Owner page | Cluster | Pri |
+|---|---|---|---|---|---|
+| how much gold can I bring to India, gold limit from Dubai to India | rules | IN, Gulf | /guides/bringing-gold-to-india-from-abroad/ | Travelling with gold | P1 |
+| how much gold can I take from Dubai | rules | AE, world | /guides/dubai-gold-customs-allowance/ (cluster pillar until how-to-declare-gold-at-customs ships) | Travelling with gold | P1 |
+| gold allowance Bangladesh airport | rules | BD, Gulf | /guides/bringing-gold-to-bangladesh/ | Travelling with gold | P1 |
+| gold allowance Pakistan airport | rules | PK, Gulf | /guides/bringing-gold-to-pakistan/ | Travelling with gold | P2 |
+| is 10k gold real, is 10k gold worth anything | info | US, CA | /guides/10k-gold-worth/ (price query stays on /gold-price/10k/) | Karats and purity | P1 |
+| SGB redemption | how-to | IN | /guides/how-to-redeem-sovereign-gold-bonds/ | Investing | P1 |
+| tax on selling gold India | rules | IN | /guides/how-to-pay-tax-on-selling-gold-in-india/ | Selling | P1 |
+| gold IRA rules | rules | US | /guides/how-to-hold-gold-in-an-ira/ | Investing | P1 |
+| gold or silver investment | info | world | /guides/how-to-buy-silver-vs-gold/ | Investing | P1 |
+| 1 kg gold bar | info | world | /guides/how-to-buy-1-kg-gold-bar/ (general bar buying stays on how-to-buy-gold-bars) | Buying gold | P1 |
+| tax on selling gold US | rules | US | /guides/how-to-pay-tax-on-selling-gold-in-the-us/ | Selling | P2 |
+| buy gold from bank | how-to | world | /guides/how-to-buy-gold-from-a-bank/ | Buying gold | P2 |
+| is gold a hedge against inflation | info | world | /guides/how-to-think-about-gold-and-inflation/ | How the price works | P2 |
+| capital gains tax on gold UK | rules | GB | /guides/how-to-pay-tax-on-selling-gold-in-the-uk/ | Selling | P2 |
+| jewellery gold scheme | info | IN | /guides/how-to-buy-gold-in-instalments/ (savings plan query stays on how-to-start-a-gold-savings-plan; checked by A31) | Buying gold | P2 |
+
+## Planned topics in queue order (top of each plan, 10 December)
 | Query | Intent | Market | Owner (plan slug) | Cluster | Pri |
 |---|---|---|---|---|---|
-| how much gold can I bring to India, gold limit from Dubai to India | rules | IN, Gulf | bringing-gold-to-india-from-abroad | Buying gold | P1 |
-| how much gold can I take from Dubai | rules | AE, world | dubai-gold-customs-allowance | Buying gold | P1 |
-| gold allowance Bangladesh airport | rules | BD, Gulf | bringing-gold-to-bangladesh | Buying gold | P1 |
-| gold allowance Pakistan airport | rules | PK, Gulf | bringing-gold-to-pakistan | Buying gold | P2 |
-| is 10k gold real, is 10k gold worth anything | info | US, CA | 10k-gold-worth | Karats and purity | P1 |
-| white gold vs yellow gold | info | world | white-gold-vs-yellow-gold | Karats and purity | P1 |
+| zakat on silver, silver nisab | rules | world | zakat-on-silver | Zakat | P1 (Ramadan) |
 | scrap gold price, what is scrap gold | info | US, UK | scrap-gold-explained | Selling | P1 |
+| white gold vs yellow gold | info | world | white-gold-vs-yellow-gold | Karats and purity | P1 |
 | how to clean gold jewelry | how-to | world | how-to-clean-gold-jewellery | Storing | P1 |
 | is gold magnetic, magnet test for gold | info | world | magnet-test-for-gold | Hallmarks and testing | P1 |
-| zakat on silver, silver nisab | rules | world | zakat-on-silver | Zakat | P1 (seasonal) |
-| 1 vori gold in gram | conversion | BD | vori-to-gram | Units | P1 |
+| sell gold in India | how-to | IN | selling-gold-in-india | Selling | P1 |
+| 1 vori gold in gram, tola and vori difference | conversion | BD | vori-to-gram | Units | P1 |
+| gold price history | data | world | gold-price-history-explained | How the price works | P1 (new year) |
+| VAT refund on gold Dubai | rules | AE | dubai-gold-vat-refund | Travelling with gold | P2 |
 | how much is a gold ring worth | value | world | how-much-is-a-gold-ring-worth | Jewellery | P2 |
+| sell gold in Dubai | how-to | AE | selling-gold-in-dubai | Selling | P2 |
+| mithqal to grams | conversion | Gulf, world | mithqal-to-grams | Units | P2 (Ramadan) |
 | what is rose gold | info | world | rose-gold-explained | Karats and purity | P2 |
 | 14K stamp meaning, 14KP | info | US | us-gold-jewellery-marks | Hallmarks and testing | P2 |
 | 585 gold meaning | info | EU, TR, Gulf | what-is-585-gold | Karats and purity | P2 |
-| gold price history | data | world | gold-price-history-explained | How the price works | P2 |
+| sell gold in Bangladesh | how-to | BD | selling-gold-in-bangladesh | Selling | P2 |
 | 9ct gold | info | UK, AU | 9k-gold-explained | Karats and purity | P2 |
-| dental gold value | value | US | dental-gold-value | Selling | P2 |
 | carat vs karat | info | world | carat-vs-karat | Karats and purity | P2 |
 | how gold loans work, gold loan per gram | info | IN | pawning-gold-explained | Selling | P2 |
-| sell gold in India | how-to | IN | selling-gold-in-india | Selling | P2 |
-| SGB redemption | how-to | IN | how-to-redeem-sovereign-gold-bonds | Investing | P1 |
-| tax on selling gold India | rules | IN | how-to-pay-tax-on-selling-gold-in-india | Selling | P1 |
-| gold IRA rules | rules | US | how-to-hold-gold-in-an-ira | Investing | P1 |
-| gold or silver investment | info | world | how-to-buy-silver-vs-gold | Investing | P1 |
-| 1 kg gold bar | info | world | how-to-buy-1-kg-gold-bar | Buying gold | P1 |
-| tax on selling gold US | rules | US | how-to-pay-tax-on-selling-gold-in-the-us | Selling | P2 |
-| buy gold from bank | how-to | world | how-to-buy-gold-from-a-bank | Buying gold | P2 |
-| is gold a hedge against inflation | info | world | how-to-think-about-gold-and-inflation | How the price works | P2 |
-| capital gains tax on gold UK | rules | GB | how-to-pay-tax-on-selling-gold-in-the-uk | Selling | P2 |
-| jewellery gold scheme | info | IN | how-to-buy-gold-in-instalments | Buying gold | P2 |
-| is gold investment halal | rules | world | is-gold-investment-halal | Zakat | P2 |
+| dental gold value | value | US | dental-gold-value | Selling | P2 |
+| declare gold at airport | how-to | world | how-to-declare-gold-at-customs (cluster pillar) | Travelling with gold | P1 |
+| is gold investment halal | rules | world | is-gold-investment-halal | Zakat | P1 (Ramadan) |
+| zakat on jewellery shop stock | rules | world | how-to-pay-zakat-on-gold-business-stock | Zakat | P2 (Ramadan) |
 | sell gold UK | how-to | GB | how-to-sell-gold-in-the-uk | Selling | P2 |
+| do gold dealers report to IRS | rules | US | how-to-know-when-gold-dealers-report-to-the-irs | Selling | P2 (US tax year end) |
+| sell gold USA | how-to | US | how-to-sell-gold-in-the-usa (new 10 Dec) | Selling | P2 |
+| fake gold coins | how-to | world | how-to-spot-fake-gold-coins | Hallmarks and testing | P2 |
+| how to buy gold in Egypt, Philippines, Vietnam, Hong Kong | how-to | EG, PH, VN, HK | how-to-buy-gold-in-<country> | Buying gold | P2 (HK before Chinese New Year) |
+| moving abroad with gold | how-to | world | how-to-move-gold-when-relocating-abroad | Travelling with gold | P3 |
+| buying gold abroad | how-to | world | how-to-buy-gold-during-travel | Travelling with gold | P3 |
 All other unchecked plan lines keep the query written on their plan line as their owner query.
 
 ## By market

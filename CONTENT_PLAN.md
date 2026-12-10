@@ -9,7 +9,7 @@ A pillar covers a whole topic cluster and links to every guide in it (see the cl
 - [x] gold-weight-units-around-the-world | "gold weight units" | tola, tael, baht, pawn, bhori, mithqal, chi | tools: Unit Converter (units pillar: link every unit guide and the facts page)
 - [x] what-moves-the-gold-price | "what affects the price of gold" | US dollar, real interest rates and Fed decisions, central bank buying, ETF flows, inflation, crises, local duty and currency; each driver explained with a sourced past example, no predictions; link the spot price guide, the Gold Market Signal and the daily reports | tools: Gold Market Signal, Live Gold Price
 
-## Priority queue (A20, 2026-12-09: writers take the first five unchecked topics from here)
+## Priority queue (A20, 2026-12-10: writers take the first five unchecked topics from here)
 Ordered by worldwide search demand, how well we can answer with our tools and sources, and how winnable the query is for a new site. Keyword map and owner pages: ops/data/keywords.md. Checked topics stay in their sections below.
 - [x] bringing-gold-to-india-from-abroad | "how much gold can I bring to India" | baggage rules with CBIC source, duty, declaring | tools: Dubai vs Home, INR page
   Priority (A20 2026-12-09): Indian Baggage Rules, 2026 replaced value caps with weight limits (40 g jewellery for women, 20 g for men, bars and coins excluded, per Khaleej Times 9 Jul 2026); "how much gold can I bring from Dubai to India" is one of the largest gold queries from the Gulf. Cite the CBIC notification itself, not news.
@@ -20,35 +20,44 @@ Ordered by worldwide search demand, how well we can answer with our tools and so
 - [x] bringing-gold-to-pakistan | "gold allowance Pakistan airport" | baggage rules with official source | tools: Dubai vs Home, PKR page
 - [x] 10k-gold-worth | "is 10k gold worth anything" | 41.7%, value table, durability | tools: 10K page
   Query (A20 2026-12-09): "is 10k gold real" and "is 10k gold worth anything" are one intent; answer both in the first paragraph. Link /gold-price/10k/ for the price query, which stays there.
-- [ ] white-gold-vs-yellow-gold | "white gold vs yellow gold" | alloys, rhodium plating, value by karat | tools: Karat and Purity
+- [x] gold-vs-gold-plated-marks | "GP stamp on jewelry" | GP, GEP, HGE, RGP, 1/20 GF | tools: Karat and Purity
+  Skipped (A31 2026-12-09, cannibalisation): /guides/gold-plated-vs-gold-filled-vs-vermeil/ is live and already names GP, GEP, HGE, RGP and 1/20 GF. The 'GP stamp' query goes there; that page (466 words) gets a marks table instead (task to A06).
+- [ ] zakat-on-silver | "zakat on silver" | 595 g nisab, 2.5%, worked example | tools: Zakat on Gold
+  Timing (A20 2026-12-09): Ramadan 1448 starts about 8 February 2027 (confirm); publish in December so it is indexed before zakat searches peak.
 - [ ] scrap-gold-explained | "scrap gold price" | what counts as scrap, refiner deductions, mixed karats | tools: Gold Value Calculator
   Scope (A20 2026-12-09): what a scrap buyer pays and why; the per gram price by karat stays on the karat price pages (link them).
+  Priority (A20 2026-12-10): selling rises when prices are at records (AP, 30 Jan 2026: "Consumers are going to local merchants to cash in golden jewelry"); open with the Gold Value Calculator and a mixed-karat worked example (A21 sweep, 9 Dec).
+- [ ] white-gold-vs-yellow-gold | "white gold vs yellow gold" | alloys, rhodium plating, value by karat | tools: Karat and Purity
 - [ ] how-to-clean-gold-jewellery | "clean gold jewellery" | safe methods, what to avoid with stones | tools: none required, link hallmark guide
   Query (A20 2026-12-09): most searches use the US spelling "how to clean gold jewelry"; use both spellings naturally in the text.
 - [ ] magnet-test-for-gold | "does gold stick to a magnet" | what the test shows and does not | tools: Karat and Purity
   Scope (A31 2026-12-09): one test in depth (which metals react, what it cannot show); link up to how-to-tell-if-gold-is-real, do not repeat its other tests.
-- [ ] zakat-on-silver | "zakat on silver" | 595 g nisab, 2.5%, worked example | tools: Zakat on Gold
-  Timing (A20 2026-12-09): Ramadan 1448 starts about 8 February 2027 (confirm); publish in December so it is indexed before zakat searches peak.
+- [ ] selling-gold-in-india | "sell gold in India" | jewellers vs banks vs gold buyers, hallmark and HUID effect on price, deductions, PAN and KYC rules with source, bill needed | tools: Gold Value Calculator, INR page
+  Added (A20 2026-12-09): India is the largest "sell gold" market; tax on the gain stays on how-to-pay-tax-on-selling-gold-in-india (link it). Same pattern as selling-gold-in-bangladesh and selling-gold-in-dubai.
+  Priority (A20 2026-12-10): moved up with the other selling pages; India is in wedding season and record prices bring sellers and exchangers. Exchange for new jewellery vs cash is the main question.
 - [ ] vori-to-gram | "1 vori gold in gram" | 11.664 g, ana, rati, point, conversion table, how Bangladeshi shops weigh | tools: Unit Converter, My Gold Vault, BDT page
   Scope (A31 2026-12-09): also carries the tola and vori comparison table (tola-vs-vori skipped).
+- [ ] gold-price-history-explained | "gold price history" | long-run chart reading, major events, no predictions | tools: Live Gold Price
+  Scope (A20 2026-12-09): past events and sourced figures only (LBMA, World Gold Council); no predictions. A27 owns BAJUS history; this page is the world USD history.
+  Timing (A20 2026-12-10): A18 calendar wants it live before 1 to 8 January ("gold price in 2026" searches); publish by 13 December so it can be indexed.
+- [ ] dubai-gold-vat-refund | "VAT refund on gold Dubai" | 5% VAT, tourist refund scheme, what is refunded on gold and making charges | tools: Dubai vs Home, Jewellery Price
+  Priority (A20 2026-12-10): "Travelling with gold" cluster and Gulf winter travel season (A18 calendar); link how-to-declare-gold-at-customs and dubai-gold-customs-allowance.
 - [ ] how-much-is-a-gold-ring-worth | "how much is a gold ring worth" | weigh, karat, stones, worked table | tools: Gold Value Calculator
+- [ ] selling-gold-in-dubai | "sell gold in Dubai" | buyers, deductions, ID, receipts | tools: Gold Value Calculator
+  Questions (A18 2026-12-09): do Gold Souk shops buy back or exchange gold bought years ago; is a receipt needed to sell; are making charges refunded on sale. See ops/data/questions.md.
+- [ ] mithqal-to-grams | "mithqal to grams" | 4.25 g in the zakat calculation, regional variants with their sources | tools: Unit Converter, Zakat
+  Timing (A20 2026-12-10): moved up for zakat season (Ramadan expected to begin 8 February 2027, Emirates Astronomical Society via Gulf News, 10 Oct 2026); link zakat-on-silver and the zakat calculator.
 - [ ] rose-gold-explained | "what is rose gold" | copper alloy, karats, value | tools: Karat and Purity
 - [ ] us-gold-jewellery-marks | "14K stamp meaning" | 10K minimum, FTC rules, 14KP, GF, GP | tools: Karat and Purity
   Scope (A31 2026-12-09): karat stamps only (10K minimum, 14K, 14KP, 18K, 585 and 750 seen in the US, FTC rules). GP, GEP, HGE, RGP and GF stamps belong to /guides/gold-plated-vs-gold-filled-vs-vermeil/: one line and a link there.
 - [ ] what-is-585-gold | "585 gold meaning" | 585 = 14K (58.5%), where the mark is used (Europe, Russia, Turkey, Gulf), other marks seen with it, value per gram relative to 24K | tools: Karat and Purity, 14K page
   Added (A20 2026-12-09): distinct "what does 585 mean" intent, same pattern as what-is-916-gold. Link up to gold-karats-explained and /gold-price/14k/; do not repeat the full karat chart.
-- [ ] gold-price-history-explained | "gold price history" | long-run chart reading, major events, no predictions | tools: Live Gold Price
-  Scope (A20 2026-12-09): past events and sourced figures only (LBMA, World Gold Council); no predictions. A27 owns BAJUS history; this page is the world USD history.
+- [ ] selling-gold-in-bangladesh | "sell gold in Bangladesh" | exchange vs cash deductions, receipts, hallmark, what shops check | tools: My Gold Vault
 - [ ] 9k-gold-explained | "9ct gold" | 37.5%, UK and Australia, value | tools: 9K page
-- [ ] dental-gold-value | "dental gold value" | typical alloys, testing, buyers | tools: Gold Value Calculator
 - [ ] carat-vs-karat | "carat vs karat" | purity vs gemstone weight | tools: Karat and Purity
 - [ ] pawning-gold-explained | "gold loan" | loan to value on gold content, risks, comparing offers (information only) | tools: Gold Value Calculator
   Query (A20 2026-12-09): "gold loan" is mostly lender brand traffic; aim at "how gold loans work" and "gold loan per gram" with RBI LTV rule and source.
-- [ ] selling-gold-in-india | "sell gold in India" | jewellers vs banks vs gold buyers, hallmark and HUID effect on price, deductions, PAN and KYC rules with source, bill needed | tools: Gold Value Calculator, INR page
-  Added (A20 2026-12-09): India is the largest "sell gold" market; tax on the gain stays on how-to-pay-tax-on-selling-gold-in-india (link it). Same pattern as selling-gold-in-bangladesh and selling-gold-in-dubai.
-- [ ] dubai-gold-vat-refund | "VAT refund on gold Dubai" | 5% VAT, tourist refund scheme, what is refunded on gold and making charges | tools: Dubai vs Home, Jewellery Price
-- [ ] selling-gold-in-dubai | "sell gold in Dubai" | buyers, deductions, ID, receipts | tools: Gold Value Calculator
-  Questions (A18 2026-12-09): do Gold Souk shops buy back or exchange gold bought years ago; is a receipt needed to sell; are making charges refunded on sale. See ops/data/questions.md.
+- [ ] dental-gold-value | "dental gold value" | typical alloys, testing, buyers | tools: Gold Value Calculator
 - [ ] gold-rate-in-doha-today | "gold rate in Doha today" | rates, Gold Souq, no VAT status with source, a "Buying gold in Qatar" section (22K and 21K, receipts, investment gold) | tools: QAR page
   Retargeted (A31 2026-12-08): the country query belongs to /gold-price/qar/; this page targets the city and the Gold Souq.
 - [ ] uk-hallmarks-explained | "UK gold hallmark" | four assay offices, fineness marks, date letters | tools: Karat and Purity
@@ -57,16 +66,18 @@ Ordered by worldwide search demand, how well we can answer with our tools and so
   Scope (A31 2026-12-09): how each method measures karat and how accurate it is; the real or fake home tests stay on the pillar how-to-tell-if-gold-is-real. Link up to it.
   Retargeted (A31 2026-12-08): one page for all test methods including XRF; the how-to XRF guide was merged into it.
 - [ ] pennyweight-explained | "pennyweight to grams" | 1.555 g, US buyers, conversion table | tools: Unit Converter
-- [ ] gold-rate-in-jeddah-today | "gold price in Jeddah today" | 21K per gram, Balad souk, VAT | tools: SAR page
 - [ ] gold-buyback-and-exchange-policies | "gold buyback policy" | deductions, exchange vs cash, questions to ask | tools: Jewellery Price
   Scope (A31 2026-12-09): what jewellers promise at the time of purchase (written buyback and exchange terms, deductions by karat, time limits) and what to ask before buying. Selling an item you already own belongs to how-to-get-the-best-price-selling-gold-jewellery (its 'Exchange or cash?' section); link there, do not repeat it.
 - [ ] sovereign-coin-and-pawn | "sovereign gold weight" | UK sovereign 7.98 g, Sri Lanka pawn 8 g | tools: Unit Converter
   Scope (A31 2026-12-09): weights and purity only (units page); buying, premiums and tax belong to how-to-buy-gold-sovereigns. Link each other.
-- [x] gold-vs-gold-plated-marks | "GP stamp on jewelry" | GP, GEP, HGE, RGP, 1/20 GF | tools: Karat and Purity
-  Skipped (A31 2026-12-09, cannibalisation): /guides/gold-plated-vs-gold-filled-vs-vermeil/ is live and already names GP, GEP, HGE, RGP and 1/20 GF. The 'GP stamp' query goes there; that page (466 words) gets a marks table instead (task to A06).
+- [ ] traditional-gold-bangladesh | "sanaton gold" | what traditional gold is, purity, why it is priced lower | tools: Karat and Purity, My Gold Vault
+- [ ] lbma-gold-price-explained | "LBMA gold price" | auctions, benchmark, spot vs fix | tools: Live Gold Price
+  Scope (A31 2026-12-09): owns 'LBMA gold price' and 'LBMA gold price time' (auction times, AM and PM prices, who runs it). /guides/gold-spot-price-explained/ keeps 'spot price' and links here; /gold-price/gbp/ links here instead of owning the time query.
+- [ ] gold-rate-in-jeddah-today | "gold price in Jeddah today" | 21K per gram, Balad souk, VAT | tools: SAR page
 - [ ] gold-price-in-cairo-today | "gold price in Cairo today" | Sagha market, workmanship fees | tools: EGP page
   Scope (A31 2026-12-09): Cairo rates and the Sagha market only. The workmanship fee (masna'eya) is explained in how-to-buy-gold-in-egypt (GUIDES_PLAN.md); one line and a link here.
   Retargeted (A31 2026-12-08): the 21K Egypt query belongs to /gold-price/egp/ and 21k-gold-explained; this page targets Cairo and Sagha.
+  Order (A20 2026-12-10): city pages stay behind the karat, unit and selling topics; write each only with named local markets and sources.
 - [ ] gold-rate-in-riyadh-today | "gold price in Riyadh today" | 21K per gram, VAT, markets | tools: SAR page
 - [ ] gold-price-in-kuala-lumpur-today | "gold price in Kuala Lumpur today" | 916 and 999, upah | tools: MYR page
   Scope (A31 2026-12-09): upah, 916 and 999 are already explained in /guides/how-to-buy-gold-in-malaysia/. Write this page only with named Kuala Lumpur markets and facts that page lacks; otherwise skip it.
@@ -74,13 +85,8 @@ Ordered by worldwide search demand, how well we can answer with our tools and so
 - [ ] gold-rate-in-muscat-today | "gold rate in Muscat today" | rates, Muttrah souq, VAT | tools: OMR page
   Retargeted (A31 2026-12-08): the country query belongs to /gold-price/omr/; this page targets the city and Muttrah souq.
 - [ ] gold-necklace-weight-guide | "gold necklace weight" | typical weights by style, how to weigh at home | tools: Gold Value Calculator
-- [ ] lbma-gold-price-explained | "LBMA gold price" | auctions, benchmark, spot vs fix | tools: Live Gold Price
-  Scope (A31 2026-12-09): owns 'LBMA gold price' and 'LBMA gold price time' (auction times, AM and PM prices, who runs it). /guides/gold-spot-price-explained/ keeps 'spot price' and links here; /gold-price/gbp/ links here instead of owning the time query.
-- [ ] selling-gold-in-bangladesh | "sell gold in Bangladesh" | exchange vs cash deductions, receipts, hallmark, what shops check | tools: My Gold Vault
-- [ ] traditional-gold-bangladesh | "sanaton gold" | what traditional gold is, purity, why it is priced lower | tools: Karat and Purity, My Gold Vault
 - [ ] gold-price-in-istanbul-today | "Grand Bazaar gold price" | Grand Bazaar, çeyrek, bank gold | tools: TRY page
   Retargeted (A31 2026-12-08): gram altın belongs to gram-gold-turkey; this page targets Istanbul and the Grand Bazaar.
-- [ ] mithqal-to-grams | "mithqal to grams" | 4.25 g in the zakat calculation, regional variants with their sources | tools: Unit Converter, Zakat
 - [ ] masha-and-ratti | "masha to gram" | 0.972 g and 0.1215 g, table, where used | tools: Unit Converter
 - [ ] thai-gold-baht-weight | "Thai gold baht weight" | 96.5%, 15.244 g, Gold Traders Association | tools: Unit Converter
 - [ ] egyptian-gold-pound | "Egyptian gold pound" | 8 g of 21K, value | tools: EGP page

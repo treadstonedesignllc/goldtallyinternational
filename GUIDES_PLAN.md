@@ -4,7 +4,7 @@ The daily guide writer takes the first TEN unchecked topics, publishes them as h
 How-to guides answer "how do I..." questions about investing in, buying, holding, checking, selling and inheriting gold. They explain options, costs and risks and never recommend a product or tell readers to buy or sell.
 Before writing, check that no existing guide or article (build/content_guides.py, build/articles/) already targets the same search. If one does, skip the topic with a one-line note.
 
-## Priority queue (A20, 2026-12-09: the guide writer takes the first ten unchecked topics from here)
+## Priority queue (A20, 2026-12-10: the guide writer takes the first ten unchecked topics from here)
 Ordered by worldwide search demand, fit and winnability. Keyword map and owner pages: ops/data/keywords.md. Published and skipped topics follow below.
 - [x] how-to-redeem-sovereign-gold-bonds | "SGB redemption" | maturity, early redemption windows, RBI price, tax on redemption | tools: INR page
   Priority (A20 2026-12-09): early SGB tranches are maturing and RBI publishes redemption prices each window; high Indian demand and a clear official source (RBI press releases).
@@ -19,6 +19,10 @@ Ordered by worldwide search demand, fit and winnability. Keyword map and owner p
 - [x] how-to-think-about-gold-and-inflation | "is gold a hedge against inflation" | what long run data shows, periods when it did not hold (no prediction) | tools: Gold price
 - [x] how-to-pay-tax-on-selling-gold-in-the-uk | "capital gains tax on gold UK" | CGT free coins, chattels rule, allowances, records | tools: GBP page
 - [x] how-to-buy-gold-in-instalments | "jewellery gold scheme" | jeweller monthly schemes, rules on deposits, what happens if you stop paying | tools: Savings Planner
+- [x] how-to-buy-gold-in-qatar | "how to buy gold in Qatar" | souq and malls, 22K and 21K, receipts, investment gold | tools: QAR page
+  Skipped (A31 2026-12-09, cannibalisation): Qatar has one national rate (/gold-price/qar/) and the planned Doha page already covers the Gold Souq, 22K and 21K and receipts. Add a 'Buying gold in Qatar' section with investment gold to gold-rate-in-doha-today instead of a second thin Qatar page.
+- [x] how-to-understand-gold-buy-and-sell-prices | "gold bid ask spread" | spread, dealer pricing | tools: Gold price
+  Skipped (A31 2026-12-09, cannibalisation): spread and dealer pricing are covered by /guides/gold-premium-over-spot/ ('The round trip: buying and selling') and the bid and ask section of /guides/gold-spot-price-explained/. 'gold bid ask spread' is owned by gold-premium-over-spot.
 - [ ] how-to-declare-gold-at-customs | "declare gold at airport" | general process, where to find official rules | tools: Dubai vs Home
   Scope (A31 2026-12-09): the declaring process only (red and green channels, receipts, valuation, where each country publishes its rule) with a table linking to the bringing-gold-to pages and dubai-gold-customs-allowance. No allowance figures here; those pages own them.
   Priority and scope (A31 2026-12-10): pillar of the new "Travelling with gold" cluster; it replaces dubai-gold-customs-allowance as pillar the day it is published. Add an overview table with one row per country we cover (headline allowance in one short cell, date, link to the owner page: bringing-gold-to-india-from-abroad, -bangladesh, -pakistan, dubai-gold-customs-allowance). Detailed rules, FAQs and worked duty sums stay on those pages. Primary customs sources only.
@@ -28,30 +32,34 @@ Ordered by worldwide search demand, fit and winnability. Keyword map and owner p
   Timing (A20 2026-12-09): before Ramadan (about 8 February 2027, confirm).
 - [ ] how-to-sell-gold-in-the-uk | "sell gold UK" | dealers, jewellers, scrap buyers, hallmark effect, ID checks under money laundering rules, CGT pointer | tools: Gold Value, GBP page
   Added (A20 2026-12-09): UK is our largest English market without a selling page; tax detail stays on how-to-pay-tax-on-selling-gold-in-the-uk (link it).
+- [ ] how-to-know-when-gold-dealers-report-to-the-irs | "do gold dealers report to IRS" | Form 8300 cash rule, 1099-B on certain sales, records | tools: USD page
+  Timing (A20 2026-12-10): moved up for the US tax year end (31 December) and record-price selling; links how-to-pay-tax-on-selling-gold-in-the-us (live).
+- [ ] how-to-sell-gold-in-the-usa | "sell gold USA" | where people sell (coin dealers, jewellers, pawnshops, refiners), how offers are set from spot and karat, ID and hold periods under state precious metal dealer laws with sources, receipts | tools: Gold Value Calculator, USD page
+  Added (A20 2026-12-10): the US has no country selling page (UK, India, Dubai and Bangladesh do), and US sellers face state dealer rules (ID, hold periods) that how-to-sell-gold-safely does not cover. Mail-in buyers stay on how-to-sell-gold-by-mail, tax on how-to-pay-tax-on-selling-gold-in-the-us, IRS reporting on how-to-know-when-gold-dealers-report-to-the-irs: one line and a link each.
 - [ ] how-to-spot-fake-gold-coins | "fake gold coins" | weight and size specs from mints, ping and magnet limits, pro tests | tools: Unit Converter, Gold Value
-- [ ] how-to-understand-gold-mining-stocks | "gold mining stocks vs gold" | how miners differ from bullion, costs, risks, funds (no advice) | tools: Gold price
-- [ ] how-to-understand-gold-futures | "how gold futures work" | contracts, margin, rolling, risks, who regulates | tools: Gold price
 - [ ] how-to-buy-gold-in-egypt | "how to buy gold in Egypt" | 21K, workmanship fee (masna'eya), gold pound, stamps, receipts | tools: EGP page, Jewellery Price
-- [ ] how-to-buy-gold-in-vietnam | "how to buy gold in Vietnam" | SJC bars, chi and luong, State Bank rules, spread | tools: VND page, Unit Converter
 - [ ] how-to-buy-gold-in-the-philippines | "how to buy gold in the Philippines" | jewellers, pawnshops, BSP rules, karats | tools: PHP page
-- [x] how-to-buy-gold-in-qatar | "how to buy gold in Qatar" | souq and malls, 22K and 21K, receipts, investment gold | tools: QAR page
-  Skipped (A31 2026-12-09, cannibalisation): Qatar has one national rate (/gold-price/qar/) and the planned Doha page already covers the Gold Souq, 22K and 21K and receipts. Add a 'Buying gold in Qatar' section with investment gold to gold-rate-in-doha-today instead of a second thin Qatar page.
+- [ ] how-to-buy-gold-in-vietnam | "how to buy gold in Vietnam" | SJC bars, chi and luong, State Bank rules, spread | tools: VND page, Unit Converter
+- [ ] how-to-buy-gold-in-hong-kong | "how to buy gold in Hong Kong" | tael bars, CGSE, no sales tax, jewellery marks | tools: HKD page, Unit Converter
+  Timing (A20 2026-12-10): Chinese New Year about 6 February 2027 (A18 calendar, confirm); publish in December.
 - [ ] how-to-buy-gold-sovereigns | "buy gold sovereigns" | weights, dates, premiums, CGT status in UK | tools: GBP page
 - [ ] how-to-buy-krugerrands | "buy Krugerrand" | weight, 22K, premiums | tools: Gold Value
+- [ ] how-to-understand-gold-mining-stocks | "gold mining stocks vs gold" | how miners differ from bullion, costs, risks, funds (no advice) | tools: Gold price
+- [ ] how-to-understand-gold-futures | "how gold futures work" | contracts, margin, rolling, risks, who regulates | tools: Gold price
 - [ ] how-to-store-gold-in-a-bank-locker | "bank locker gold" | rules, insurance gaps, records | tools: My Gold Vault
-- [ ] how-to-know-when-gold-dealers-report-to-the-irs | "do gold dealers report to IRS" | Form 8300 cash rule, 1099-B on certain sales, records | tools: USD page
 - [ ] how-to-buy-gold-in-indonesia | "how to buy gold in Indonesia" | Antam bars, Pegadaian, tax on purchase, certificates | tools: IDR page, Unit Converter
 - [ ] how-to-buy-gold-in-kuwait | "how to buy gold in Kuwait" | Mubarakiya, karats, hallmark control by the ministry, receipts | tools: KWD page
-- [ ] how-to-buy-gold-in-hong-kong | "how to buy gold in Hong Kong" | tael bars, CGSE, no sales tax, jewellery marks | tools: HKD page, Unit Converter
 - [ ] how-to-buy-gold-in-thailand | "how to buy gold in Thailand" | baht weight, 96.5% gold, Gold Traders Association price, shop buyback | tools: THB page, Unit Converter
 - [ ] how-to-buy-gold-in-south-africa | "how to buy gold in South Africa" | Krugerrand, banks and dealers, VAT, exchange control pointers | tools: ZAR page
+- [ ] how-to-move-gold-when-relocating-abroad | "moving abroad with gold" | customs, shipping, insurance, records, local tax | tools: Dubai vs Home, My Gold Vault
+  Cluster (A20 2026-12-10): "Travelling with gold"; link up to how-to-declare-gold-at-customs.
+- [ ] how-to-buy-gold-during-travel | "buying gold abroad" | receipts, VAT refunds, customs declarations | tools: Dubai vs Home
+  Scope (A31 2026-12-09): a short checklist for buying abroad (receipts, marks, rate on the day) that links dubai-gold-vat-refund, how-to-declare-gold-at-customs and the bringing-gold-to pages; no full VAT or customs rules here.
 - [ ] how-to-buy-gold-in-kenya | "how to buy gold in Kenya" | licensed dealers, Mining Act rules, scams, testing | tools: KES page
 - [ ] how-to-buy-gold-in-ghana | "how to buy gold in Ghana" | GoldBod licensing, export rules, scams, testing | tools: Gold price
 - [ ] how-to-buy-gold-in-sri-lanka | "how to buy gold in Sri Lanka" | pawn (8 g), 22K, sovereigns, receipts | tools: LKR page, Unit Converter
 - [ ] how-to-buy-gold-in-nepal | "how to buy gold in Nepal" | tola rates set by FENEGOSIDA, import limits, hallmarking | tools: NPR page, Unit Converter
 - [ ] how-to-buy-gold-in-switzerland | "buy gold in Switzerland" | refiners, VAT exempt investment gold, banks, storage | tools: CHF page
-- [x] how-to-understand-gold-buy-and-sell-prices | "gold bid ask spread" | spread, dealer pricing | tools: Gold price
-  Skipped (A31 2026-12-09, cannibalisation): spread and dealer pricing are covered by /guides/gold-premium-over-spot/ ('The round trip: buying and selling') and the bid and ask section of /guides/gold-spot-price-explained/. 'gold bid ask spread' is owned by gold-premium-over-spot.
 - [ ] how-to-sell-gold-by-mail | "mail in gold buyers" | how mail in buyers work, insurance, offers, returns, reviews (no provider named) | tools: Gold Value
 - [ ] how-to-give-gold-as-a-gift | "gift tax on gold" | gift rules in India, UK and US with sources, records, receipts | tools: Gold Value
 - [ ] how-to-buy-gold-with-a-credit-card | "buy gold with credit card" | card surcharges, cash advance rules, fraud checks, receipts | tools: Gold Value
@@ -66,9 +74,6 @@ Ordered by worldwide search demand, fit and winnability. Keyword map and owner p
 - [ ] how-to-ship-gold-safely | "how to ship gold" | insured couriers, postal rules on precious metals, packaging, declarations | tools: My Gold Vault
 - [ ] how-to-keep-records-of-your-gold | "gold purchase records" | invoices, photos, valuations | tools: My Gold Vault
 - [ ] how-to-read-a-gold-price-chart | "gold price chart explained" | axes, time frames, candles, units and currencies (no forecasting) | tools: Gold price
-- [ ] how-to-move-gold-when-relocating-abroad | "moving abroad with gold" | customs, shipping, insurance, records, local tax | tools: Dubai vs Home, My Gold Vault
-- [ ] how-to-buy-gold-during-travel | "buying gold abroad" | receipts, VAT refunds, customs declarations | tools: Dubai vs Home
-  Scope (A31 2026-12-09): a short checklist for buying abroad (receipts, marks, rate on the day) that links dubai-gold-vat-refund, how-to-declare-gold-at-customs and the bringing-gold-to pages; no full VAT or customs rules here.
 - [ ] how-to-buy-gold-on-dhanteras-and-akshaya-tritiya | "Dhanteras gold buying" | festival demand, hallmark and bill checks, coin options, prices | tools: INR page, Jewellery Price
   Timing (A20 2026-12-09): seasonal. A20 moves it up in March 2027 for Akshaya Tritiya (about late April 2027, confirm).
 
