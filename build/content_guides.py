@@ -433,29 +433,48 @@ guide("how-to-sell-gold-safely", "How to sell gold safely and get a fair price",
 
 
 # 9 ---------------------------------------------------------------
-guide("gold-spot-price-explained", "What is the spot price of gold?", "Spot price explained",
-      "What the gold spot price means, where it comes from, why shops charge more and buyers pay less, and how to turn it into a price per gram.",
-      "karat", 6, EX + f'''
-<p>The spot price is the price for gold delivered now, in large quantities, between banks, refiners and dealers. It is quoted in US dollars per troy ounce of pure gold and moves almost continuously through the trading week, from the Asian open on Monday morning to the New York close on Friday.</p>
-<h2>Where the price comes from</h2>
-<ul><li><strong>The London market.</strong> Most physical gold trades over the counter in London between banks and dealers. Twice each business day, an electronic auction sets the LBMA Gold Price, a benchmark used in many contracts.</li>
-<li><strong>Futures markets.</strong> Gold futures trade on exchanges such as COMEX in New York and the Shanghai Futures Exchange. Their prices feed into the spot quote.</li>
-<li><strong>Regional markets.</strong> The Shanghai Gold Exchange, Dubai and Mumbai have their own physical markets, where local premiums or discounts to spot reflect demand and duties.</li></ul>
+guide("gold-spot-price-explained", "What is the spot price of gold? How it is set", "Spot price explained",
+      "Gold spot price: the wholesale price of pure gold for delivery now, in US dollars per troy ounce. How it is set, when it moves and how to convert it.",
+      "karat", 7, EX + f'''
+<p><strong>The spot price of gold is the price of pure gold traded for immediate delivery in the wholesale market, quoted in US dollars per troy ounce (31.1035 g).</strong> It changes continuously while the main markets are open, set by trading between banks, refiners and dealers in London and by gold futures in New York and Shanghai. Shops, mints and buyers price bars, coins and jewellery as spot plus or minus their own margin, so spot is the reference, not the price a person pays.</p>
+{tbl(["Price", "What it is", "How often it changes", "Who sets it"], [["Spot price", "Wholesale price of pure gold for delivery now", "Continuously while markets are open", "Trading in London, New York and Shanghai"], ["LBMA Gold Price", "Benchmark set by an electronic auction", "Twice a day, 10:30 and 15:00 UK time", "ICE Benchmark Administration"], ["Futures price (COMEX GC)", "Price of 100 oz for delivery in a future month", "Continuously, Sunday evening to Friday afternoon (Chicago time)", "CME Group exchange"], ["Retail price", "What a shop or dealer charges you", "Set by each seller", "Spot plus premium, making charges and tax"]], "Spot price, LBMA Gold Price, futures and retail price compared")}
+<h2>How is the spot price of gold determined?</h2>
+<p>No single body sets spot. It comes from three kinds of trading that stay close to each other:</p>
+<ul><li><strong>The London over the counter market.</strong> Most physical gold trades directly between banks and dealers in London. The Perth Mint notes that these quotes are indications, and dealers read them from Reuters or Bloomberg screens or from the LBMA benchmark.</li>
+<li><strong>Futures exchanges.</strong> Gold futures trade on COMEX in New York and the Shanghai Futures Exchange. According to the Perth Mint, the price of the nearest futures contract is often quoted as the spot price, and arbitrage keeps futures and London prices in line.</li>
+<li><strong>Regional physical markets.</strong> The Shanghai Gold Exchange, Dubai and Mumbai have their own markets, where local premiums or discounts to spot reflect demand and duties.</li></ul>
+<p>The Royal Canadian Mint describes spot as a price that "continually changes according to market dynamics based on what buyers and sellers are doing", driven mostly by institutional and large investors.</p>
+<h2>Is the spot price the same as the LBMA Gold Price?</h2>
+<p>No. The LBMA Gold Price is a benchmark set twice a day, at 10:30 and 15:00 UK time, in US dollars per troy ounce, through an electronic auction run by ICE Benchmark Administration (IBA). It replaced the London Gold Fix on 20 March 2015. The LBMA also publishes the benchmark in other currencies, including GBP, EUR, INR, JPY, CNY, SGD, CHF, AUD, CAD and ZAR. Contracts often refer to it because it is one fixed figure for the day; spot is the moving price between and after the auctions. For the US dollar price per ounce and how spot compares with futures, see our <a href="/gold-price/usd/">gold price per ounce today</a> page.</p>
+<h2>When does the gold spot price change?</h2>
+<p>Spot moves almost around the clock on weekdays, as trading passes from Asia to London to New York. The main COMEX gold contract (GC, 100 troy ounces) trades on CME Globex from Sunday 5:00 p.m. to Friday 4:00 p.m. Chicago time, with a one hour break each day. Since 24 July 2026, CME's smaller 1-Ounce Gold futures contract trades 24 hours a day, seven days a week, apart from short maintenance windows, so some screens can show a gold price moving at the weekend while the main 100 oz contract is closed.</p>
 <h2>Bid, ask and spot</h2>
-<p>Dealers quote two prices: a <strong>bid</strong> at which they buy and an <strong>ask</strong> at which they sell. The spot price usually shown is the middle of the two. The gap is small in wholesale markets and wider in shops.</p>
-<h2>From ounces to grams, and to your currency</h2>
-<p><strong>Price per gram = spot per troy ounce × exchange rate ÷ 31.1034768.</strong></p>
-<p>At the example spot price of {money(SPOT)}, one gram of pure gold is {money(g())}. Multiply by purity for each karat: {money(g(22))} for 22K and {money(g(18))} for 18K. The <a href="/gold-price/">live price board</a> does this for 36 currencies.</p>
+<p>Dealers quote two prices: a <strong>bid</strong> at which they buy and an <strong>ask</strong> at which they sell. The spot price usually shown is the middle of the two. The gap is small in wholesale markets and wider in shops. Our guide to the <a href="/guides/gold-premium-over-spot/">premium over spot</a> shows how to work out what the gap costs you on a bar or coin.</p>
+<h2>How to convert the spot price to a price per gram</h2>
+<p><strong>Price per gram = spot per troy ounce × exchange rate ÷ 31.1034768.</strong> For a karat, multiply again by its purity (22K is 91.67%, 18K is 75%).</p>
+{tbl(["Weight", "24K (pure)", "22K", "21K", "18K"], [["1 gram", money(g()), money(g(22)), money(g(21)), money(g(18))], ["10 grams", money(10 * g()), money(10 * g(22)), money(10 * g(21)), money(10 * g(18))], ["1 tola (11.6638 g)", money(TOLA * g()), money(TOLA * g(22)), money(TOLA * g(21)), money(TOLA * g(18))], ["1 troy ounce", money(SPOT), money(OZT * g(22)), money(OZT * g(21)), money(OZT * g(18))], ["1 kilogram", money(1000 * g(), dp=0), money(1000 * g(22), dp=0), money(1000 * g(21), dp=0), money(1000 * g(18), dp=0)]], "Gold value at the example spot price, by weight and karat")}
+<p>The table uses the example spot price of {money(SPOT)} per troy ounce, not a live price. The <a href="/gold-price/">live price board</a> does the same sum for 36 currencies, and the <a href="/tools/gold-unit-converter/">unit converter</a> handles any weight. The exact units and purities are on our <a href="/guides/gold-facts-and-figures/">gold facts and figures</a> page.</p>
+<h2>Why do gold spot prices differ between websites?</h2>
+<p>Two sites can show different spot prices at the same moment for plain reasons: one may quote a futures contract and another the London market, one may show the bid and another the middle price, and each updates on its own schedule. The gaps are usually small. When you compare a dealer's quote, use the spot price that dealer names, at the time of the quote.</p>
 <h2>Why you never pay exactly spot</h2>
-<p>Bars and coins cost spot plus a premium for manufacturing, distribution and the dealer's margin. Jewellery adds making charges and usually tax. When you sell, buyers pay below spot to cover refining and their margin. Spot is the reference that every one of these prices is measured against.</p>
+<p>Bars and coins cost spot plus a premium for manufacturing, distribution and the dealer's margin. The Perth Mint notes that dealers add a margin to cover price moves, the time needed to gather wholesale sized lots, brokerage and settlement costs. Jewellery adds <a href="/guides/gold-making-charges-explained/">making charges</a> and usually tax. When you sell, buyers pay below spot to cover refining and their margin.</p>
 <h2>What moves the spot price</h2>
 <p>Interest rates, the US dollar, central bank buying, investment demand and world events all affect the price. Gold Tally International reports the price and its source; we do not forecast it. Our guide to <a href="/guides/what-moves-the-gold-price/">what affects the price of gold</a> explains each driver with past examples.</p>
 <p>To follow spot, the LBMA benchmark and local rates day to day, read <a href="/guides/how-to-track-the-gold-price/">how to track the gold price</a>, or <a href="/guides/how-to-set-a-gold-price-alert/">set a gold price alert</a> to be emailed at a target.</p>''',
       faqs=[("Is the spot price the price I pay?", "No. Spot is the wholesale price for pure gold. Retail buyers pay a premium, and sellers receive a little less than spot."),
-            ("Why is the spot price quoted per troy ounce?", "The troy ounce of 31.1035 g is the traditional unit for precious metals and is used by every major market."),
-            ("When does the gold price change?", "Almost continuously through the trading week, from the Asian open on Monday to the New York close on Friday.")],
+            ("Is the gold spot price for 24K gold?", "Yes. Spot is quoted for pure gold. For 22K, 21K or 18K, multiply the price per gram by the purity: 91.67%, 87.5% or 75%."),
+            ("Why is the spot price quoted per troy ounce?", "The troy ounce of 31.1035 g is the traditional unit for precious metals and is used by every major market, including the LBMA and COMEX."),
+            ("What is the difference between the spot price and the LBMA Gold Price?", "Spot moves continuously. The LBMA Gold Price is a benchmark set by auction twice a day, at 10:30 and 15:00 UK time, run by ICE Benchmark Administration."),
+            ("Does the gold price change at the weekend?", "The main COMEX contract (GC) does not trade from Friday 4:00 p.m. to Sunday 5:00 p.m. Chicago time. CME's 1-Ounce Gold futures have traded seven days a week since July 2026, so some screens show weekend moves."),
+            ("When does the gold price change?", "Almost continuously on weekdays, from Sunday evening in Chicago (Monday morning in Asia) to Friday afternoon in New York.")],
       tools=[("/gold-price/", "Live Gold Price"), ("/tools/gold-unit-converter/", "Unit Converter"), ("/tools/karat-purity-converter/", "Karat and Purity")],
-      keyfigs=[("1 troy ounce", "31.1035 g"), ("Example spot", money(SPOT))])
+      keyfigs=[("1 troy ounce", "31.1035 g"), ("LBMA auctions", "10:30 and 15:00 UK"), ("Example spot", money(SPOT))],
+      updated="2026-12-10",
+      sources=[("LBMA: LBMA Gold Price", "https://www.lbma.org.uk/prices-and-data/lbma-gold-price/lbma-gold-price"),
+               ("CME Group: Gold futures and options fact card", "https://www.cmegroup.com/content/dam/cmegroup/market-regulation/files/gold-futures-and-options-fact-card.pdf"),
+               ("CME Group: SER 9766, 1-Ounce Gold futures 24/7 trading hours (17 June 2026)", "https://www.cmegroup.com/content/dam/cmegroup/notices/ser/2026/06/ser-9766.pdf"),
+               ("The Perth Mint: How are spot prices determined?", "https://www.perthmint.com/news/investor/investor-knowledge/how-are-spot-prices-determined/"),
+               ("Royal Canadian Mint: How is the price of gold determined?", "https://www.mint.ca/en/lets-talk-bullion/price-discovery")])
 
 # 10 --------------------------------------------------------------
 guide("troy-ounce-vs-ounce", "Troy ounce vs ounce: why gold uses a heavier ounce", "Troy ounce vs ounce",
