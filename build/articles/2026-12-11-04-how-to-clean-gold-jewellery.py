@@ -1,0 +1,71 @@
+_steps = [
+    ("Mix a mild solution", "Add a few drops of mild dish soap to a bowl of warm, not hot, water. GIA recommends mild dish soap rather than detergents."),
+    ("Soak briefly", "Leave the piece in the water for a few minutes to loosen skin oil, lotion and dust."),
+    ("Brush gently", "Use a new, soft, baby size toothbrush kept only for jewellery. Work around settings, links and the back of stones, where dirt collects."),
+    ("Rinse in a bowl, not over the sink", "GIA advises rinsing in a glass or bowl of clean water so that a loose stone cannot be lost down a drain."),
+    ("Dry with a soft cloth", "Pat dry with a soft, lint free cloth, or let the piece air dry. Gold is soft, so do not rub hard."),
+    ("Check the settings", "Look closely at each stone. If one moves or a clasp looks thin, take the piece to a jeweller before wearing it again."),
+]
+
+guide("how-to-clean-gold-jewellery", "How to clean gold jewellery safely at home", "Clean gold jewellery",
+      "How to clean gold jewellery (or jewelry) at home: warm water, mild soap and a soft brush. What to avoid, which gemstones need care and when to see a jeweller.",
+      "chain", 7, f'''
+<p><strong>To clean gold jewellery, soak it for a few minutes in warm water with a few drops of mild dish soap, brush it gently with a soft toothbrush, rinse it in a bowl of clean water and pat it dry with a soft, lint free cloth.</strong> That method, recommended by the Gemological Institute of America (GIA), is safe for solid gold and for most stones. Keep gold away from chlorine bleach and abrasive cleaners such as toothpaste, which GIA warns can damage gold alloys and scratch stones.</p>
+<p>The same steps work whether you call it jewellery or jewelry. What changes is the care needed for gemstones, pearls and plated pieces, covered below. Gold coins and bars are a different case: cleaning can lower their value, as explained in <a href="/guides/how-to-clean-gold-coins-and-bars/">how to clean gold coins and bars</a>.</p>
+
+<h2>Step by step</h2>
+<ol>{"".join(f"<li><strong>{a}.</strong> {b}</li>" for a, b in _steps)}</ol>
+
+<h2>What not to use on gold</h2>
+{tbl(["Product", "Why to avoid it", "Source"], [
+    ["Chlorine bleach, pool and hot tub water", "Chlorine can pit or damage gold alloys; heat makes it worse", "GIA; Jewelers Mutual"],
+    ["Toothpaste and metal polish", "Abrasive: can wear the metal and scratch some gems", "GIA"],
+    ["Household cleaners", "Chemicals can damage or discolour precious metals", "GIA"],
+    ["Hot water, baking soda, vinegar, hydrogen peroxide on plated pieces", "Can damage the thin gold plating", "Jewelers Mutual"],
+    ["Ultrasonic and steam cleaners on many gems", "Vibration and heat can loosen, chip or harm treated and delicate stones", "GIA"],
+    ["Hairspray, perfume and lotion", "Can permanently damage pearls and porous gems such as turquoise", "GIA"],
+], "Products to keep away from gold jewellery")}
+<p>Ammonia is a special case. GIA's 4Cs blog says a mild ammonia solution is safe for most diamond jewellery, and Jewelers Mutual adds a few drops to its method for solid gold. GIA's care guide also warns that ammonia can be too harsh for delicate gems and vintage pieces. If your piece has coloured stones or pearls, leave the ammonia out and use soap and water only.</p>
+
+<h2>Gold with gemstones and pearls</h2>
+<p>The gold itself is rarely the problem. The stones set in it are. GIA lists the stones that should not go in an ultrasonic cleaner, and its advice is a useful guide for home cleaning too:</p>
+{tbl(["Stone or material", "Safe home method", "Avoid"], [
+    ["Diamond (untreated)", "Warm soapy water and a soft brush; a mild ammonia solution is acceptable", "Coated diamonds: no ammonia"],
+    ["Emerald and other fracture filled stones", "Warm soapy water, brief and gentle", "Ultrasonic, steam, solvents, heat"],
+    ["Pearl, coral, amber", "Gentle wipe; dry pearls flat on a towel", "Chemicals, ultrasonic, soaking"],
+    ["Opal, turquoise, tanzanite, moonstone", "Warm soapy water, gently", "Heat, steam, ultrasonic"],
+    ["Coated or wax treated stones", "Soft damp cloth", "Ultrasonic, solvents"],
+], "Cleaning gold jewellery set with gemstones")}
+<p>If you do not know whether a stone has been treated, clean it as if it had been. Ask the seller for the stone's details when you buy, and keep them with the receipt.</p>
+
+<h2>White gold and gold plated jewellery</h2>
+<p>Most white gold is plated with rhodium, and gold plated jewellery has only a thin layer of gold over another metal. The Sheffield Assay Office notes that plating applied after hallmarking in the UK must be no more than 2 micrometres thick, so treat both kinds gently: soapy water, a soft brush, a short soak and immediate drying. Jewelers Mutual warns that long soaking, bleach and harsh cleaning products can break down plating. When white gold starts to look yellow, it needs replating by a jeweller, not harder cleaning. Our guides to <a href="/guides/white-gold-vs-yellow-gold/">white gold vs yellow gold</a> and <a href="/guides/gold-plated-vs-gold-filled-vs-vermeil/">plated, filled and vermeil</a> explain the layers.</p>
+
+<h2>How often should you clean gold jewellery?</h2>
+{tbl(["Task", "How often", "Source"], [
+    ["Wipe with a soft cloth", "After wearing, or weekly for plated pieces", "Jewelers Mutual"],
+    ["Soap and water clean at home", "When it looks dull or dirty", "GIA; Jewelers Mutual"],
+    ["Professional check and clean", "About every six months", "GIA"],
+    ["Plating thickness limit after UK hallmarking", "2 micrometres at most", "Sheffield Assay Office"],
+], "Cleaning and checking schedule for gold jewellery")}
+<p>GIA recommends having jewellery checked and cleaned by a jeweller about every six months, so that a loose stone or weak clasp is found before something is lost.</p>
+
+<h2>Does cleaning change what gold is worth?</h2>
+<p>No. Gold's metal value depends on its weight and karat, and gentle cleaning removes dirt, not gold. If you are cleaning a piece before selling it, a soap and water wash is enough; buyers test and weigh the metal whatever it looks like. To see what a piece is worth by weight and karat, use the <a href="/tools/gold-value-calculator/">gold value calculator</a>, and check its marks with our <a href="/guides/gold-hallmarks-explained/">hallmarks guide</a>. If a piece changes colour after cleaning or leaves a mark on your skin, it may be plated, and <a href="/guides/how-to-tell-if-gold-is-real/">how to tell if gold is real</a> explains the next steps.</p>
+
+<h2>Storing gold jewellery after cleaning</h2>
+<p>GIA advises keeping pieces in a lined box or individual pouches rather than loose in a drawer, where harder stones and metals scratch each other. Put rings and bracelets on after lotion and perfume have dried, and take them off before swimming, cleaning the house or using a hot tub. For valuable collections, see <a href="/guides/how-to-store-gold-safely/">how to store gold safely</a>, and record what you own in <a href="/my-gold/">My Gold Vault</a>.</p>''',
+      faqs=[("What is the best way to clean gold jewellery at home?", "Warm water with a few drops of mild dish soap, a soft toothbrush, a rinse in a bowl of clean water and a soft, lint free cloth to dry. GIA recommends this method for gold and most gems."),
+            ("Can I clean gold with toothpaste?", "No. GIA says abrasives such as toothpaste and some metal polishes can wear the metal and scratch gems."),
+            ("Can I clean gold with baking soda or vinegar?", "It is best avoided. Jewelers Mutual warns that baking soda, vinegar and hydrogen peroxide can damage gold plating, and GIA advises against abrasive cleaners."),
+            ("Is it safe to wear gold in a swimming pool?", "Take it off. GIA and Jewelers Mutual both warn that chlorine can damage or discolour gold alloys, especially in hot water."),
+            ("Can I use an ultrasonic cleaner on gold jewellery?", "Not for pearls, opals, emeralds, treated stones and other delicate gems: GIA warns the vibration can damage them or shake them loose. For plain gold, ask your jeweller first.")],
+      tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/my-gold/", "My Gold Vault")],
+      keyfigs=[("Water", "Warm, not hot"), ("Professional check", "every 6 months"), ("Avoid", "chlorine and abrasives")],
+      howto=_steps,
+      date="2026-12-11",
+      sources=[("GIA: Tips on caring for jewelry", "https://www.gia.edu/gia-news-research-tips-caring-jewelry"),
+               ("GIA 4Cs: How to clean jewelry", "https://4cs.gia.edu/en-us/blog/holiday-buying-guide-clean-jewelry"),
+               ("Jewelers Mutual: How to clean gold jewelry the right way", "https://www.jewelersmutual.com/the-jewelry-box/how-to-clean-gold-jewelry-the-right-way"),
+               ("Jewelers Mutual: How to clean gold plated jewelry", "https://www.jewelersmutual.com/the-jewelry-box/how-to-clean-gold-plated-jewelry"),
+               ("Sheffield Assay Office: Is your plating breaking the rules?", "https://www.assayoffice.co.uk/news/is-your-plating-breaking-the-rules")])

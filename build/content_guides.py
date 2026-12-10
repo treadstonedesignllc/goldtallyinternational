@@ -322,7 +322,7 @@ guide("zakat-on-gold-explained", "Zakat on gold explained", "Zakat on gold",
 <p>Zakat is an annual obligation on wealth that has stayed at or above a minimum threshold, the <strong>nisab</strong>, for a full lunar year (<strong>hawl</strong>). On gold, the rate is <strong>2.5%</strong>, paid on the full zakatable amount, not only the part above the nisab.</p>
 <h2>The nisab</h2>
 <ul><li><strong>Gold nisab: 85 grams of pure gold</strong>, based on the classical measure of 20 mithqal.</li>
-<li><strong>Silver nisab: 595 grams of pure silver</strong>, based on 200 dirhams.</li></ul>
+<li><strong>Silver nisab: 595 grams of pure silver</strong>, based on 200 dirhams. For silver you own, see <a href="/guides/zakat-on-silver/">zakat on silver</a>.</li></ul>
 <h2>Is the nisab 85 grams or 87.48 grams?</h2>
 <p>Both figures describe the same classical measure of 20 mithqal, and both are widely used. Islamic Relief Worldwide, Islamic Relief Canada and the National Zakat Foundation in the UK convert 20 mithqal as 7.5 tola and use 87.48 grams. The Zakat Foundation of America uses 85 grams, and Islamic Relief Australia uses 85 grams while naming 87.48 grams as another opinion. The gap is 2.48 grams of pure gold, so it only changes the answer for holdings very close to the threshold. If yours is between the two, ask your scholar which figure to follow. The worked example below and the zakat calculator use 85 grams.</p>
 <h2>How much gold of each karat reaches the nisab</h2>
@@ -557,7 +557,7 @@ guide("18k-vs-14k-gold", "18K vs 14K gold: price, durability and colour", "18K v
 <h2>Durability</h2>
 <p>The extra alloy makes 14K harder and more resistant to scratches and bending. It is a practical choice for rings, chains and bracelets worn every day. 18K is durable enough for fine jewellery and is the standard for watches and diamond settings in Europe and the Middle East.</p>
 <h2>Colour and skin</h2>
-<p>18K yellow gold is a warmer, deeper yellow. 14K is paler. In white gold, both are usually rhodium plated, so they look alike when new. People with sensitive skin sometimes react to nickel in white gold alloys; ask for a nickel-free alloy if that applies to you.</p>
+<p>18K yellow gold is a warmer, deeper yellow. 14K is paler. In white gold, both are usually rhodium plated, so they look alike when new. People with sensitive skin sometimes react to nickel in white gold alloys; ask for a nickel-free alloy if that applies to you. See <a href="/guides/white-gold-vs-yellow-gold/">white gold vs yellow gold</a> for the alloys and plating.</p>
 <h2>Resale</h2>
 <p>When sold for scrap, each is valued by gold content. A 10 g 18K piece has a melt value of {money(melt(10, 18))} at the example price; a 10 g 14K piece, {money(melt(10, 14))}.</p>''',
       faqs=[("Is 18K or 14K better for an engagement ring?", "Both are used. 14K is harder; 18K has more gold and a richer colour. Choose by budget, wear and colour preference."),
@@ -575,7 +575,7 @@ guide("how-to-tell-if-gold-is-real", "How to tell if gold is real", "Is my gold 
 <h2>2. Check for wear</h2>
 <p>Look closely at edges, clasps and the inside of rings. A different colour metal showing through suggests plating.</p>
 <h2>3. The magnet check</h2>
-<p>Gold is not magnetic. If a strong magnet pulls the piece, it contains a magnetic base metal. If it does not, the piece may still not be gold, since many metals are not magnetic. Clasps often contain a steel spring, so test the main body.</p>
+<p>Gold is not magnetic. If a strong magnet pulls the piece, it contains a magnetic base metal. If it does not, the piece may still not be gold, since many metals are not magnetic. Clasps often contain a steel spring, so test the main body. Our guide <a href="/guides/magnet-test-for-gold/">does gold stick to a magnet</a> explains what the test can and cannot show.</p>
 <h2>4. Weight for size</h2>
 <p>Gold is very dense. A solid gold piece feels heavier than a similar plated piece. With an accurate scale and some care, a density measurement by water displacement can be revealing for solid items without stones: pure gold is about 19.3 g per cubic centimetre, and lower karats are lighter.</p>
 <h2>Tests to leave to professionals</h2>

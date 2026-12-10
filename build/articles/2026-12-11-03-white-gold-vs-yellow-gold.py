@@ -1,0 +1,62 @@
+_PUR = {22: 0.9167, 18: 0.75, 14: 0.585, 10: 0.417, 9: 0.375}
+_MARK = {22: "916", 18: "750", 14: "585", 10: "417", 9: "375"}
+_rows = [[f"{k}K", _MARK[k], f"{_PUR[k] * 100:.1f}%", f"{100 - _PUR[k] * 100:.1f}%", money(g(k)), money(g(k))] for k in (22, 18, 14, 10, 9)]
+
+guide("white-gold-vs-yellow-gold", "White gold vs yellow gold: purity, value and care", "White gold vs yellow gold",
+      "White gold vs yellow gold: same gold content at the same karat, so the same metal value. What differs is the alloy, rhodium plating, nickel rules and upkeep.",
+      "karat", 7, EX + f'''
+<p><strong>At the same karat, white gold and yellow gold contain exactly the same amount of gold: 18K white and 18K yellow are both 75% gold, and 14K of either colour is 58.5% gold. So they have the same metal value per gram.</strong> The difference is the other part of the alloy. White gold uses white metals such as palladium or nickel, and is usually plated with rhodium to look bright white. Yellow gold needs no plating, so it is simpler to look after.</p>
+<p>Choosing between them is a question of look, wear and skin sensitivity, not of how much gold you get. The table below shows why the colour does not change the value.</p>
+
+<h2>Gold content and value by karat</h2>
+<p>Fineness marks are the same for both colours. The Birmingham Assay Office lists the common UK gold standards as 375 (9ct), 585 (14ct), 750 (18ct), 916 (22ct), 990 and 999, and none of these depends on colour. Values are at our <strong>example</strong> price.</p>
+{tbl(["Karat", "Fineness mark", "Gold content", "Other metals", "Example value per gram, white", "Example value per gram, yellow"], _rows, "Gold content and example value of white and yellow gold by karat")}
+<p>Pure 24K gold is always yellow, so white gold cannot be 999. You will normally see white gold sold as 9K, 14K or 18K. Every purity is listed in <a href="/guides/gold-facts-and-figures/">gold facts and figures</a>, and the <a href="/guides/gold-karats-explained/">gold karat chart</a> explains where each karat is sold. For today's figure, see the <a href="/gold-price/18k/">18K gold price</a> or <a href="/gold-price/14k/">14K gold price</a> pages.</p>
+
+<h2>What is white gold made of?</h2>
+<p>White gold is gold alloyed with a white metal. The Museum of Fine Arts, Boston, in its CAMEO materials database, describes it as a gold alloy that is whiter and tougher than pure gold, used as a substitute for platinum in jewellery, and gives these example compositions:</p>
+{tbl(["Example alloy", "Gold", "Other metals", "Character"], [
+    ["18K palladium white gold", "75%", "25% palladium", "Soft white"],
+    ["18K nickel white gold", "75%", "16.3% nickel, 3.7% copper, 5% zinc", "Hard white"],
+    ["10K nickel white gold", "41%", "59% nickel (as given by CAMEO)", "Hard white"],
+], "Example white gold alloy compositions from the CAMEO database")}
+<p>CAMEO describes the palladium alloy as soft and the nickel alloy as hard. Many white alloys still have a faint warm tint, which is where rhodium comes in.</p>
+
+<h2>Why white gold is rhodium plated</h2>
+<p>The Sheffield Assay Office notes that white gold usually looks yellowish, so it is often plated with rhodium to give it a pure white colour. Under the UK hallmarking rules it sets out, gold articles may only be plated with gold, platinum or rhodium, and plating applied after hallmarking must not be more than 2 micrometres thick. A plating that thin wears where the piece rubs, such as the underside of a ring band, and the warmer alloy colour starts to show through. A jeweller can replate it. No official body sets a fixed interval; how often depends on how the piece is worn.</p>
+<p>Yellow gold has no plating to wear away.</p>
+
+<h2>Nickel and skin reactions</h2>
+<p>Nickel is a common cause of skin allergy, which is why the European Union limits how much nickel jewellery may release. Under REACH Annex XVII entry 27, as set out by the European Chemicals Agency:</p>
+{tbl(["Item", "Nickel release limit"], [
+    ["Post assemblies inserted into pierced ears and other piercings", "Less than 0.2 micrograms per square centimetre per week"],
+    ["Other jewellery in direct and prolonged contact with skin", "No more than 0.5 micrograms per square centimetre per week"],
+    ["Items with a nickel free coating, such as rhodium", "The coating must keep release within the limit for at least two years of normal use"],
+], "EU nickel release limits for jewellery under REACH")}
+<p>The ECHA document also summarises a study in which 17% of one hundred nickel allergic people reacted to a white gold alloy releasing 0.4 micrograms per square centimetre per week. If you know you react to nickel, ask the seller whether the white gold is a palladium or nickel alloy and keep the answer with your receipt.</p>
+
+<h2>Which is better for everyday wear?</h2>
+{tbl(["Point", "White gold", "Yellow gold"], [
+    ["Gold content at the same karat", "Same", "Same"],
+    ["Metal value per gram", "Same", "Same"],
+    ["Plating", "Usually rhodium plated", "None needed"],
+    ["Upkeep", "Replating when the white wears through", "Polishing only"],
+    ["Highest common karat", "18K", "22K and 24K"],
+], "White gold and yellow gold compared")}
+<p>Harder wearing jewellery comes from a lower karat or a harder alloy, not from the colour. Our guide to <a href="/guides/18k-vs-14k-gold/">18K vs 14K gold</a> covers that trade off. To look after either colour, see <a href="/guides/how-to-clean-gold-jewellery/">how to clean gold jewellery</a>.</p>
+
+<h2>Does white gold sell for less than yellow gold?</h2>
+<p>A gold buyer pays on the gold content, so at the same weight and karat the metal value is the same. The rhodium layer adds nothing to scrap value. Check the karat stamp, weigh the piece and run it through the <a href="/tools/gold-value-calculator/">gold value calculator</a>. If the stamp is unclear, our <a href="/guides/gold-hallmarks-explained/">hallmarks guide</a> lists marks by country.</p>''',
+      faqs=[("Is white gold real gold?", "Yes. White gold is real gold alloyed with white metals such as palladium or nickel. 18K white gold is 75% gold, the same as 18K yellow gold."),
+            ("Is white gold worth more than yellow gold?", "No. At the same karat both contain the same amount of gold, so the metal value per gram is the same."),
+            ("Why is my white gold ring turning yellow?", "Most white gold is plated with rhodium to make it bright white. As the plating wears, the slightly yellow colour of the alloy underneath shows. A jeweller can replate it."),
+            ("Can white gold be 24K?", "No. Pure gold is yellow, so white gold must be an alloy. It is usually sold as 9K, 14K or 18K."),
+            ("Does white gold contain nickel?", "Some white gold does. Other white gold uses palladium. In the EU, jewellery in prolonged skin contact must not release more than 0.5 micrograms of nickel per square centimetre per week.")],
+      tools=[("/tools/karat-purity-converter/", "Karat and Purity"), ("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/gold-price/18k/", "18K gold price")],
+      keyfigs=[("18K gold content", "75%"), ("Max plating after hallmark (UK)", "2 micrometres"), ("EU nickel limit", "0.5 µg/cm²/week")],
+      date="2026-12-11",
+      sources=[("Sheffield Assay Office: Is your plating breaking the rules?", "https://www.assayoffice.co.uk/news/is-your-plating-breaking-the-rules"),
+               ("Birmingham Assay Office: Gold assay and hallmarking", "https://www.theassayoffice.co.uk/our-services/hallmarking/gold-assay-and-hallmarking/"),
+               ("European Chemicals Agency: Nickel restriction, articles in prolonged contact with the skin", "https://echa.europa.eu/documents/10162/13641/nickel_restriction_prolonged_contact_skin_en.pdf/b6f35357-da40-4a04-8085-fe42f6f543ab"),
+               ("Danish Environmental Protection Agency: Fact sheet, nickel", "https://eng.mst.dk/chemicals/chemicals-in-products/chemical-legislation/fact-sheets-on-legislation/fact-sheet-nickel"),
+               ("Museum of Fine Arts, Boston, CAMEO: White gold", "https://cameo.mfa.org/wiki/White_gold")])

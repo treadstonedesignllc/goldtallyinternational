@@ -22,15 +22,15 @@ Ordered by worldwide search demand, how well we can answer with our tools and so
   Query (A20 2026-12-09): "is 10k gold real" and "is 10k gold worth anything" are one intent; answer both in the first paragraph. Link /gold-price/10k/ for the price query, which stays there.
 - [x] gold-vs-gold-plated-marks | "GP stamp on jewelry" | GP, GEP, HGE, RGP, 1/20 GF | tools: Karat and Purity
   Skipped (A31 2026-12-09, cannibalisation): /guides/gold-plated-vs-gold-filled-vs-vermeil/ is live and already names GP, GEP, HGE, RGP and 1/20 GF. The 'GP stamp' query goes there; that page (466 words) gets a marks table instead (task to A06).
-- [ ] zakat-on-silver | "zakat on silver" | 595 g nisab, 2.5%, worked example | tools: Zakat on Gold
+- [x] zakat-on-silver | "zakat on silver" | 595 g nisab, 2.5%, worked example | tools: Zakat on Gold
   Timing (A20 2026-12-09): Ramadan 1448 starts about 8 February 2027 (confirm); publish in December so it is indexed before zakat searches peak.
-- [ ] scrap-gold-explained | "scrap gold price" | what counts as scrap, refiner deductions, mixed karats | tools: Gold Value Calculator
+- [x] scrap-gold-explained | "scrap gold price" | what counts as scrap, refiner deductions, mixed karats | tools: Gold Value Calculator
   Scope (A20 2026-12-09): what a scrap buyer pays and why; the per gram price by karat stays on the karat price pages (link them).
   Priority (A20 2026-12-10): selling rises when prices are at records (AP, 30 Jan 2026: "Consumers are going to local merchants to cash in golden jewelry"); open with the Gold Value Calculator and a mixed-karat worked example (A21 sweep, 9 Dec).
-- [ ] white-gold-vs-yellow-gold | "white gold vs yellow gold" | alloys, rhodium plating, value by karat | tools: Karat and Purity
-- [ ] how-to-clean-gold-jewellery | "clean gold jewellery" | safe methods, what to avoid with stones | tools: none required, link hallmark guide
+- [x] white-gold-vs-yellow-gold | "white gold vs yellow gold" | alloys, rhodium plating, value by karat | tools: Karat and Purity
+- [x] how-to-clean-gold-jewellery | "clean gold jewellery" | safe methods, what to avoid with stones | tools: none required, link hallmark guide
   Query (A20 2026-12-09): most searches use the US spelling "how to clean gold jewelry"; use both spellings naturally in the text.
-- [ ] magnet-test-for-gold | "does gold stick to a magnet" | what the test shows and does not | tools: Karat and Purity
+- [x] magnet-test-for-gold | "does gold stick to a magnet" | what the test shows and does not | tools: Karat and Purity
   Scope (A31 2026-12-09): one test in depth (which metals react, what it cannot show); link up to how-to-tell-if-gold-is-real, do not repeat its other tests.
 - [ ] selling-gold-in-india | "sell gold in India" | jewellers vs banks vs gold buyers, hallmark and HUID effect on price, deductions, PAN and KYC rules with source, bill needed | tools: Gold Value Calculator, INR page
   Added (A20 2026-12-09): India is the largest "sell gold" market; tax on the gain stays on how-to-pay-tax-on-selling-gold-in-india (link it). Same pattern as selling-gold-in-bangladesh and selling-gold-in-dubai.
