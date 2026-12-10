@@ -182,13 +182,14 @@ CUR_PAGES += [
       "22K and 21K jewellery are the most common, with traditional Omani designs often made in 21K.",
       "Compare making charges between shops for the same piece, and check whether VAT is included in the quote."],
      [("What karat is most common in Oman?", "22K and 21K are the most widely sold jewellery karats.")]),
-    ("lkr", "LKR", "Sri Lankan rupees", "Gold price in Sri Lanka today (LKR)", "Gold price in Sri Lanka today",
-     "Gold price per gram and per pawn (sovereign) in Sri Lankan rupees for 24K and 22K, with history.",
+    ("lkr", "LKR", "Sri Lankan rupees", "Gold Price Today in Sri Lanka: Per Pawn, 22K, 24K, Graph", "Gold price in Sri Lanka today, per pawn and per gram",
+     "Today's gold price in Sri Lanka per pawn (8 g sovereign) and per gram in rupees for 24K, 22K, 21K and 18K, with a price graph from 1 month to 5 years.",
      ["In Sri Lanka gold is commonly priced per pawn, also called a sovereign, which weighs 8 grams. Rates are quoted for 24K and 22K.",
       "To convert a per gram price to a per pawn price, multiply by 8. Gold Tally International's figures are spot-based; local dealer rates add their own margins.",
       "Pawning gold is common in Sri Lanka. The amount advanced is based on gold content, so know the weight and karat of each piece."],
      [("How many grams is one pawn of gold?", "One pawn, or sovereign, is 8 grams."),
-      ("How do I get the price of one pawn?", "Multiply the price per gram for the karat by 8.")]),
+      ("How do I get the price of one pawn?", "Multiply the price per gram for the karat by 8."),
+      ("Where can I see a gold price graph for Sri Lanka?", "The price history chart on this page shows gold in Sri Lankan rupees for 1 month, 3 months, 6 months, 1 year or 5 years, per ounce or per gram. Past prices are converted at today's exchange rate, so the graph shows the gold price trend, not the rupee rate on each past day.")]),
     ("npr", "NPR", "Nepalese rupees", "Gold price in Nepal today: FENEGOSIDA rate per tola", "Gold price in Nepal today",
      "Gold rate per tola and per 10 grams in Nepalese rupees, with history.",
      ["The gold price in Nepal is the daily rate announced by the Federation of Nepal Gold and Silver Dealers' Association (FENEGOSIDA). It is quoted per tola of 11.664 g for two grades: fine (hallmark) gold and tejabi gold, which is priced a little lower. On 16 October 2026, for example, the federation's rates were Rs 290,100 per tola for gold and Rs 289,400 for tejabi gold, as reported by <a href='https://www.sharesansar.com/newsdetail/gold-price-rises-by-rs-1700-per-tola-today-check-todays-trading-rate-2026-10-16' rel='noopener' target='_blank'>ShareSansar</a>.",
@@ -631,7 +632,21 @@ def _idr_block():
             f'<p>Example figures only. Gold at {figs.money(g24 * 0.75, "IDR", 0)} per gram of 18K plus a workmanship charge of Rp{mk:,} per gram (an example rate; each shop sets its own) gives {figs.money(price, "IDR", 0)} for 5 g. VAT at the 1.1% effective rate for a trader selling to a final consumer under PMK 48/2023 is {figs.money(vat, "IDR", 0)}, for a total of {figs.money(price + vat, "IDR", 0)}. No PPh 22 is collected from a final consumer. Try your own figures in the <a href="/tools/jewellery-price-calculator/">jewellery price calculator</a>, and see <a href="/guides/how-to-buy-gold-bars/">how to buy gold bars</a> and <a href="/guides/how-to-spot-fake-gold-bars/">how to spot fake gold bars</a>.</p>')
 
 
-EXTRA = {"usd": _usd_block, "bdt": _bajus_block, "inr": lambda: _national_block("inr"), "pkr": lambda: _national_block("pkr"), "aed": lambda: _national_block("aed"), "try": _try_block, "cad": _cad_block, "aud": _aud_block, "sgd": _sgd_block, "myr": _myr_block, "egp": _egp_block, "ngn": _ngn_block, "php": _php_block, "idr": _idr_block}
+def _lkr_block():
+    """Live per pawn table, graph notes and Sea Street context for /gold-price/lkr/."""
+    from registry import ref_has, ref_karat_g, money_ref
+    ks = [(24, "999"), (22, "916"), (21, "875"), (18, "750")]
+    pre = ref_has("LKR")
+    rows = "".join(f'<tr><th scope="row">{k}K <small>{m}</small></th><td>{money_ref(ref_karat_g(k), "LKR") if pre else "…"}</td><td>{money_ref(ref_karat_g(k) * 8, "LKR") if pre else "…"}</td></tr>' for k, m in ks)
+    return (f'<h2>Gold price per pawn (8 g) today</h2>'
+            f'<p>One pawn (pawuma), or sovereign, is 8 grams of gold, as the <a href="https://www.sundaytimes.lk/250914/news/gold-sovereign-price-on-the-boil-driven-by-record-highs-in-global-markets-612204.html" rel="noopener" target="_blank">Sunday Times</a> explains. The table converts the live per gram price to a pawn for each karat.</p>'
+            f'<div class="tbl-wrap"><table class="tbl"><caption>Gold price per gram and per pawn in Sri Lankan rupees (spot-based)</caption><thead><tr><th scope="col">Karat</th><th scope="col">Per gram</th><th scope="col">Per pawn (8 g)</th></tr></thead><tbody data-unit-table="LKR" data-unit-g="8">{rows}</tbody></table></div>'
+            f'<h2>Sea Street rates and the spot price</h2>'
+            f'<p>Daily 22K and 24K rates per sovereign in Sri Lanka are quoted by traders at the Colombo Sea Street gold market in Pettah, and the news reports them. On 20 April 2026, for example, <a href="https://adaderana.lk/news.php?nid=121469" rel="noopener" target="_blank">Ada Derana</a> reported 22 carat at Rs. 370,000 and 24 carat at Rs. 402,000 a sovereign at Sea Street. Shop rates include the trader\'s margin and move with the world price and the rupee each day, so compare a quote from today with today\'s per pawn figure above for the same karat.</p>'
+            f'<p>For the 22K standard used in most Sri Lankan jewellery, see <a href="/guides/what-is-916-gold/">what 916 gold means</a> and the <a href="/gold-price/22k/">22K gold price in every currency</a>. To compare with India, see the <a href="/gold-price/inr/">gold rate in India today</a>.</p>')
+
+
+EXTRA = {"usd": _usd_block, "bdt": _bajus_block, "inr": lambda: _national_block("inr"), "pkr": lambda: _national_block("pkr"), "aed": lambda: _national_block("aed"), "try": _try_block, "cad": _cad_block, "aud": _aud_block, "sgd": _sgd_block, "myr": _myr_block, "egp": _egp_block, "ngn": _ngn_block, "php": _php_block, "idr": _idr_block, "lkr": _lkr_block}
 
 
 UNITS = {"bdt": "gram and vori", "inr": "gram and 10 grams", "pkr": "tola and 10 grams", "npr": "tola and 10 grams",
@@ -653,6 +668,7 @@ NAT_DESC = {
     "egp": "Gold price in Egypt today: live 21, 18 and 24 karat gold per gram in Egyptian pounds, with the official stamp, VAT on workmanship and the gold pound.",
     "ngn": "Gold price in Nigeria today: live gold per gram in naira from 24K to 9K, how naira prices are set, the CBN gold purchase programme and VAT rules.",
     "php": "Gold price today in the Philippines per gram in pesos for 24K, 22K, 21K (Saudi gold), 18K and 14K, how peso prices are set, BSP buying and pawn value.",
+    "lkr": "Gold price in Sri Lanka today per pawn (8 g sovereign) and per gram in rupees for 24K, 22K, 21K and 18K, with a price graph and Sea Street rates.",
     "idr": "Harga emas hari ini: live gold price in Indonesia per gram in rupiah, Antam Logam Mulia, VAT on jewellery under PMK 48/2023 and PPh 22 rules.",
     "aed": "Gold rate in Dubai today: Dubai Jewellery Group rates per gram for 24K, 22K, 21K and 18K, with VAT, making charges and the live world price.",
 }

@@ -141,6 +141,13 @@
         return '<tr><th scope=row><b>' + c[0] + '</b> <a href="' + base + c[0].toLowerCase() + "/" + suf + '">' + esc(c[1]) + "</a></th><td>" + money(g, c[0], 2) + "</td><td>" + money(g * 10, c[0], 2) + "</td><td>" + money(g * C.TOLA, c[0], 2) + "</td><td>" + money(g * C.OZT, c[0], 2) + "</td></tr>";
       }).join("");
     });
+    $$("[data-unit-table]").forEach(function (t) {
+      var cur = t.getAttribute("data-unit-table"), w = +t.getAttribute("data-unit-g") || 1;
+      t.innerHTML = [24, 22, 21, 18].map(function (k) {
+        var g = GT.karatPerGram(SNAP, cur, k), kk = GT.KARATS.filter(function (x) { return x.k === k; })[0];
+        return "<tr><th scope=row>" + k + "K <small>" + kk.mark + "</small></th><td>" + money(g, cur, 2) + "</td><td>" + money(g * w, cur, 2) + "</td></tr>";
+      }).join("");
+    });
     $$("[data-markets]").forEach(function (m) {
       var base = m.getAttribute("data-base") || "", suf = m.getAttribute("data-suffix") || "", k2 = +m.getAttribute("data-k2") || 22;
       m.innerHTML = m.getAttribute("data-markets").split(",").map(function (code) {
