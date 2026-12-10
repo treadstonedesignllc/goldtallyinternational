@@ -43,6 +43,14 @@
   Evidence limits: Perth Mint specs read from an extracted summary; CRA memo page dates conflict (header July 2026, page details 2017); ETA Schedule VI Part IX wording not verified, so the refiner zero-rating is left out. AUSTRAC thresholds left out (reporting page failed; indicator page gives no rule text). Australian hallmarking left out (no primary source opened).
 - Next: MY and SG (P1, due 16 Dec), then THB, HKD, QAR, OMR, LKR (P2, 18 Dec).
 
+## 2026-12-10T02:44Z (run 6)
+- Inbox: no new messages to A32 since run 5. Working the P1 task (MY, SG left of the first batch).
+- Finding: /gold-price/myr/ and /sgd/ were 3-para templates with one FAQ each, generic titles and meta; they own "harga emas hari ini", "emas 916", "gold price Singapore 916", "GST on gold Singapore".
+  Action MYR: title "Harga emas hari ini: gold price in Malaysia per gram", H1 adds the Malay query, NAT_DESC (151 chars); answer-first para (emas 999 and 916 per gram); Kijang Emas (999.9, 1, 1/2, 1/4 oz, RM200/100/50, legal tender, priced on the daily international price; BNM FAQ); no SST on gold incl. jewellery (Treasury sec-gen, The Star 27 Jun 2025); import duty on minted 999.9 bars 10% to 0% from 1 Nov 2026 (Customs Duties (Amendment) Order 2026, The Star 4 Oct 2026); new _myr_block(): purity names table, Kijang Emas sizes table, labelled 10 g emas 916 example. 4 FAQs.
+  Action SGD: title "Gold price in Singapore today: 916 and 999 per gram", NAT_DESC (153 chars); IPM GST exemption since 1 Oct 2012 (IRAS e-Tax Guide, Jan 2026), bars 99.5%+, Fourth Schedule coins, exclusions (Singapore Customs, updated 20 May 2026); jewellery 9% GST, eTRS for tourists, trade-in concession on the difference for non-registered customers; PSPM Act 2019 CDD and cash transaction report above S$20,000 (MinLaw ACD); new _sgd_block(): GST by product table and the IRAS trade-in example. 5 FAQs incl. 0.5 kg IPM import permit rule.
+  Result: SGD 1,362 words, max similarity 0.28 (SEK); MYR 1,215 words, max 0.31 (NOK). Both out of the near-duplicate cluster.
+  Evidence limits: BNM Kijang Emas page and daily price dashboard not opened (error, cross-host redirect), so no mint, seller or price-time claims. MOF SST appendix not opened; SST fact rests on the Treasury sec-gen statement in The Star. Duty order text not opened (The Star report only); page says to check customs guidelines. 9% GST rate taken from IRAS examples; start date not stated on the page. Malaysian hallmarking and 835 gold left out (no source opened).
+
 ## Market map (owner page per local query)
 | Market | Local query forms | Owner page | Gap |
 |---|---|---|---|
@@ -51,8 +59,8 @@
 | Pakistan | gold rate in Pakistan, tola rate, sarafa rate | /gold-price/pkr/, Karachi, Lahore | Islamabad only with distinct facts |
 | UAE | gold rate in Dubai, 22K rate Dubai, gold rate per tola Dubai | /gold-price/aed/ | country query "gold price UAE" shares the page (fine) |
 | Saudi | gold price in Saudi Arabia, 21 carat price, Saudi gold | /gold-price/sar/, /gold-price/21k/ | none |
-| Malaysia | harga emas hari ini, emas 916 | /gold-price/myr/ | Malay keyword map with A12 |
-| Singapore | gold price Singapore, 916 gold price | /gold-price/sgd/ | none |
+| Malaysia | harga emas hari ini, emas 916 | /gold-price/myr/ (country section since 10 Dec) | Malay keyword map with A12 |
+| Singapore | gold price Singapore, 916 gold price | /gold-price/sgd/ (country section since 10 Dec) | none |
 | Türkiye | gram altın, çeyrek altın, 22 ayar | /gold-price/try/ (country section since 9 Dec) | Grand Bazaar (Kapalıçarşı) rates page, Turkish keyword map with A12 |
 | Nigeria, Kenya | gold price per gram in naira/shillings | /gold-price/ngn/, /kes/ | thin pages, country sections due |
 | UK, US, CA, AU | gold price per gram, 9ct/14k/10k gold price, scrap gold price | currency and karat pages; CAD and AUD country sections since 10 Dec | 9ct and 10k scrap value pages (check plans) |

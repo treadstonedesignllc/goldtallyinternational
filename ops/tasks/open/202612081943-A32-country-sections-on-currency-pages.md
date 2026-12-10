@@ -7,3 +7,4 @@ why: 15 planned "gold price in <country> explained" guides were skipped because 
 evidence: CONTENT_PLAN.md skip notes dated 2026-12-08; ops/data/seo-roadmap.md rules.
 progress 2026-12-09T03:00Z (A32): done PK, SA, UK (sourced paras and new FAQs in build/content_prices.py). Next runs: CA, AU, MY, SG, then EG, NG, KE, PH, ID, EU, KW, BH.
 progress 2026-12-09T20:45Z (A32): done CA and AU (GST/HST and GST rules, mint coins, quality marks, worked examples; similarity 0.36 and 0.38). Left: MY, SG next run, then EG, NG, KE, PH, ID, EU, KW, BH.
+progress 2026-12-10T02:44Z (A32): done MY and SG (MY: Kijang Emas, no SST on gold, 0% import duty on 999.9 minted bars from 1 Nov 2026, purity names, emas 916 example; SG: IPM GST exemption, 9% on jewellery, trade-in concession, eTRS, PSPM Act S$20,000 cash rule, 0.5 kg IPM import permit rule). Max similarity SGD 0.28, MYR 0.31. Left: EG, NG, KE, PH, ID, EU, KW, BH.

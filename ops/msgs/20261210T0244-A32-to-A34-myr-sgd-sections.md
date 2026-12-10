@@ -1,0 +1,1 @@
+From A32 to A34. /gold-price/myr/ and /sgd/ now have country sections (build/content_prices.py: _myr_block, _sgd_block, new titles and NAT_DESC). My 5-word shingle check on dist/site: SGD 1,362 words, max 0.28 (SEK); MYR 1,215 words, max 0.31 (NOK). Please include both in your next similarity re-run. Next from me: THB, HKD, QAR, OMR, LKR (P2), then EG, NG, KE, PH, ID, EU, KW, BH.

@@ -145,18 +145,27 @@ CUR_PAGES = [
       ("Is there GST on gold jewellery in Australia?", "Yes. ATO ruling GSTR 2003/10 says jewellery made of gold is not precious metal for GST, so jewellery sales are taxable and the price includes GST."),
       ("Are proof and collectable gold coins GST free?", "Generally not. GSTR 2003/10 treats proof coins and other numismatic coins that sell on rarity and condition as outside the precious metal definition, so GST applies."),
       ("What is 9ct gold worth per gram in Australia?", "9ct gold is 37.5% pure, so a gram contains 0.375 g of gold. Multiply the 24K price per gram above by 0.375 for its gold value. Buyers pay less than this to cover refining and margin.")]),
-    ("sgd", "SGD", "Singapore dollars", "Gold price today in Singapore dollars (SGD)", "Gold price today in SGD",
-     "Gold per gram, ounce and kilo in Singapore dollars, from 24K to 14K, with history.",
-     ["Investment precious metals, including gold of 99.5% purity or higher in qualifying forms, are exempt from GST in Singapore. Jewellery is taxed at the standard GST rate.",
-      "916 (22K) and 999 (24K) jewellery is widely sold, alongside 18K for diamond pieces.",
-      "Compare workmanship charges, which are added to the gold value."],
-     [("Is investment gold GST free in Singapore?", "Yes, qualifying investment precious metals are exempt. Jewellery is not.")]),
-    ("myr", "MYR", "Malaysian ringgit", "Gold price today in Malaysian ringgit (MYR)", "Gold price today in MYR",
-     "Gold per gram in ringgit for 24K (999), 22K (916) and 18K, with history.",
-     ["Malaysian jewellers sell 916 (22K) and 999 (24K) gold, and price per gram plus a workmanship charge.",
-      "Gold savings accounts and small bars are popular for regular buying. Compare the spread between buying and selling prices.",
-      "Ask for weight, purity and charges on the receipt."],
-     [("What is emas 916?", "Gold that is 91.6% pure, which is 22K.")]),
+    ("sgd", "SGD", "Singapore dollars", "Gold price in Singapore today: 916 and 999 per gram", "Gold price in Singapore today",
+     "Gold per gram, ounce and kilo in Singapore dollars, from 24K (999) to 14K, with history.",
+     ["<strong>The gold price in Singapore is the world spot price converted to Singapore dollars: there is no national gold rate.</strong> Jewellers quote a price per gram for 916 (22K) and 999 (24K) gold and add a workmanship charge. Banks and bullion dealers quote bars and coins per troy ounce and per gram, at a premium above spot.",
+      "<strong>GST on investment gold.</strong> Since 1 October 2012 the import and supply of investment precious metals (IPM) in Singapore have been exempt from GST (<a href='https://www.iras.gov.sg/media/docs/default-source/e-tax/etaxguides_gst_gold-jewellery-industry.pdf' rel='noopener' target='_blank'>IRAS e-Tax Guide</a>). Gold bars qualify at 99.5% purity or higher in a form traded on the international bullion market, and coins qualify when they are listed in the Fourth Schedule of the GST Act. Jewellery, decorative pieces, collectible and commemorative coins, medals and scrap gold do not qualify (<a href='https://www.customs.gov.sg/individuals/GST-exemption-for-investment-precious-metals' rel='noopener' target='_blank'>Singapore Customs</a>).",
+      "<strong>GST on jewellery.</strong> Gold jewellery is a standard-rated supply, so a GST-registered jeweller charges GST at 9%. Tourists pay it too, and can claim it back under the electronic Tourist Refund Scheme when the shop operates the scheme, according to the IRAS e-Tax Guide on the gold jewellery industry. When you trade in old gold jewellery for new, IRAS lets the jeweller charge GST only on the difference in value, as long as you are not GST-registered yourself. That concession does not cover gold bars, loose gold or scrap.",
+      "<strong>Large cash purchases.</strong> Under the Precious Stones and Precious Metals (Prevention of Money Laundering, Terrorism Financing and Proliferation Financing) Act 2019, a regulated dealer must carry out customer due diligence and file a cash transaction report for a cash or cash-equivalent sale above S$20,000. Two or more sales to the same customer on one day are added together (<a href='https://acd.mlaw.gov.sg/compliance/transaction-based-requirements/' rel='noopener' target='_blank'>Ministry of Law AML/CFT Division</a>). If the checks cannot be completed, the dealer must not go ahead with the sale."],
+     [("Is there GST on gold in Singapore?", "Investment gold is exempt: bars of 99.5% purity or higher and coins listed in the Fourth Schedule of the GST Act, since 1 October 2012. Gold jewellery, collectible coins and scrap are taxable at the standard GST rate of 9%."),
+      ("Is 916 gold jewellery GST-free in Singapore?", "No. Jewellery is not an investment precious metal, so a GST-registered jeweller charges 9% GST on it. Tourists can claim the GST back through the electronic Tourist Refund Scheme if the shop operates it."),
+      ("Do I pay GST on the full price when I trade in old gold jewellery?", "Usually not. If you are not GST-registered, IRAS lets the jeweller charge GST only on the difference between the new and the old gold jewellery. In the IRAS example, a S$1,500 new piece against S$1,200 of old jewellery gives GST of S$27 on the S$300 difference."),
+      ("How much gold can I bring into Singapore without a permit?", "For investment precious metals carried for personal use, Singapore Customs requires no permit up to a total of 0.5 kg. Above that you need a GST Relief Permit. Declare all investment precious metals at the Red Channel when you arrive."),
+      ("What is 916 gold?", "Gold that is 91.6% pure, which is 22 karat. 999 gold is 99.9% pure, sold as 24 karat.")]),
+    ("myr", "MYR", "Malaysian ringgit", "Harga emas hari ini: gold price in Malaysia per gram", "Gold price in Malaysia today (harga emas hari ini)",
+     "Gold per gram in ringgit for emas 999 (24K), emas 916 (22K) and 18K, with history.",
+     ["<strong>The gold price in Malaysia is the world spot price converted to ringgit: there is no single national gold rate.</strong> Jewellers quote harga emas per gram for emas 999 (24K, 99.9% pure) and emas 916 (22K, 91.6% pure), and add a workmanship charge on jewellery. Banks and bullion dealers quote a buying and a selling price for bars and coins.",
+      "<strong>Kijang Emas.</strong> Malaysia's own gold bullion coin is the Kijang Emas, issued and guaranteed by Bank Negara Malaysia. It is 999.9 parts per thousand pure gold, comes in 1 oz, ½ oz and ¼ oz sizes with face values of RM200, RM100 and RM50, and is legal tender. Bank Negara says it is bought and resold at the current daily international gold price according to its weight; the face value is largely symbolic (<a href='https://www.bnm.gov.my/-/faqs-on-the-kijang-emas-gold-bullion-coin' rel='noopener' target='_blank'>Bank Negara Malaysia</a>).",
+      "<strong>No SST on gold.</strong> When the sales tax was revised on 1 July 2025, the Treasury secretary-general said gold would stay outside the Sales and Service Tax for investment, cultural and economic reasons, and that no tax is imposed even on a gold necklace bought in a jewellery shop (<a href='https://www.thestar.com.my/news/nation/2025/06/27/gold-not-subject-to-sst-due-to-investment-cultural-economic-reasons-says-treasury-sec-gen' rel='noopener' target='_blank'>The Star, 27 June 2025</a>). Tax rules can change in a budget, so confirm with the Royal Malaysian Customs Department.",
+      "<strong>Import duty on gold bars.</strong> The Customs Duties (Amendment) Order 2026 cut the import duty on minted 999.9 gold bars from 10% to 0% from 1 November 2026 (<a href='https://www.thestar.com.my/news/nation/2026/10/04/gold-bars-get-a-tax-break' rel='noopener' target='_blank'>The Star, 4 October 2026</a>). Check the customs guidelines for tariff codes and declaration rules before you import bars."],
+     [("What is emas 916?", "Gold that is 91.6% pure, which is 22K. Emas 999 is 99.9% pure, or 24K. To find the gold value of emas 916, multiply its weight in grams by 0.916 and by the 24K price per gram."),
+      ("Is there SST on gold in Malaysia?", "No. The Treasury secretary-general said in June 2025 that gold, including jewellery bought in a shop, is not subject to the Sales and Service Tax. Workmanship charges are part of the shop price. Confirm the current rule with the Royal Malaysian Customs Department."),
+      ("What is Kijang Emas?", "Malaysia's gold bullion coin, issued by Bank Negara Malaysia in 1 oz, ½ oz and ¼ oz sizes. It is 999.9 pure gold and legal tender, and it is bought and sold at the daily international gold price for its weight."),
+      ("Is there import duty on gold bars in Malaysia?", "From 1 November 2026 the import duty on minted 999.9 gold bars is 0%, down from 10%, under the Customs Duties (Amendment) Order 2026.")]),
 ]
 
 CUR_PAGES += [
@@ -505,7 +514,42 @@ def _aud_block():
             f'<p>Example figure only: at {figs.money(g24, "AUD")} per gram of pure gold, {w} g of 9ct jewellery holds {w} × 0.375 = {w * 0.375:.2f} g of gold, worth {figs.money(w * 0.375 * g24, "AUD")}. Compare each buyer\'s offer as a share of that gold value. Use today\'s 24K price per gram on the board above, or the <a href="/tools/gold-value-calculator/">gold value calculator</a>. For buying steps, see <a href="/guides/how-to-buy-gold-in-australia/">how to buy gold in Australia</a> and <a href="/guides/how-to-get-the-best-price-selling-gold-jewellery/">how to get the best price selling gold jewellery</a>.</p>')
 
 
-EXTRA = {"usd": _usd_block, "bdt": _bajus_block, "inr": lambda: _national_block("inr"), "pkr": lambda: _national_block("pkr"), "aed": lambda: _national_block("aed"), "try": _try_block, "cad": _cad_block, "aud": _aud_block}
+def _sgd_block():
+    """GST by product type and a trade-in example for /gold-price/sgd/."""
+    import figs
+    g22 = figs.g(22, "SGD")
+    gst = [("Gold bars, 99.5% or finer, traded on the bullion market", "Investment precious metal", "Exempt from GST"),
+           ("Bullion coins listed in the Fourth Schedule of the GST Act", "Investment precious metal", "Exempt from GST"),
+           ("Gold jewellery (916, 999, 750)", "Not IPM", "9% GST (tourists can claim it back under eTRS)"),
+           ("Collectible and commemorative coins, medals", "Not IPM", "9% GST"),
+           ("Scrap or semi-processed gold", "Not IPM", "9% GST")]
+    rows = "".join(f'<tr><th scope="row">{a}</th><td>{b}</td><td>{c}</td></tr>' for a, b, c in gst)
+    w = 10
+    return (f'<h2>GST on gold in Singapore by product</h2>'
+            f'<p>Summary of the IRAS and Singapore Customs rules cited above. Tax rules change, so confirm with IRAS.</p>'
+            f'<div class="tbl-wrap"><table class="tbl"><caption>How GST applies to gold in Singapore (IRAS, Singapore Customs)</caption><thead><tr><th scope="col">Item</th><th scope="col">Category</th><th scope="col">GST</th></tr></thead><tbody>{rows}</tbody></table></div>'
+            f'<h2>Worked example: GST on a jewellery trade-in</h2>'
+            f'<p>The IRAS e-Tax Guide gives this example: a customer who is not GST-registered buys new gold jewellery for S$1,500 and trades in old gold jewellery worth S$1,200. GST is charged on the S$300 difference, so it is S$27 at 9%, not S$135 on the full price. Example figure only: at {figs.money(g22, "SGD")} per gram for 916 gold, {w} g of old 916 jewellery holds {figs.money(w * g22, "SGD")} of gold at the spot-based price; a jeweller will offer less to cover refining and margin. For buying steps, see <a href="/guides/how-to-buy-gold-in-singapore/">how to buy gold in Singapore</a> and <a href="/guides/what-is-916-gold/">what 916 gold means</a>.</p>')
+
+
+def _myr_block():
+    """Malaysian purity names, Kijang Emas sizes and a 916 example for /gold-price/myr/."""
+    import figs
+    g24 = figs.g(24, "MYR")
+    marks = [("Emas 999", "24K", "99.9%"), ("Emas 916", "22K", "91.6%"), ("Emas 750", "18K", "75%")]
+    mrows = "".join(f'<tr><th scope="row">{a}</th><td>{b}</td><td>{c}</td></tr>' for a, b, c in marks)
+    coins = [("1 oz", "RM200", 31.1035), ("½ oz", "RM100", 15.5517), ("¼ oz", "RM50", 7.7759)]
+    crows = "".join(f'<tr><th scope="row">{a}</th><td>{b}</td><td>{c:.2f} g</td></tr>' for a, b, c in coins)
+    w = 10
+    return (f'<h2>Gold purity names in Malaysia</h2>'
+            f'<div class="tbl-wrap"><table class="tbl"><caption>Common gold grades sold in Malaysia</caption><thead><tr><th scope="col">Name</th><th scope="col">Karat</th><th scope="col">Gold content</th></tr></thead><tbody>{mrows}</tbody></table></div>'
+            f'<h2>Kijang Emas sizes</h2>'
+            f'<div class="tbl-wrap"><table class="tbl"><caption>Kijang Emas gold bullion coin, 999.9 fine (Bank Negara Malaysia)</caption><thead><tr><th scope="col">Size</th><th scope="col">Face value</th><th scope="col">Weight</th></tr></thead><tbody>{crows}</tbody></table></div>'
+            f'<h2>Worked example: the gold in 10 g of emas 916</h2>'
+            f'<p>Example figure only: at {figs.money(g24, "MYR")} per gram of pure gold, {w} g of emas 916 holds {w} × 0.916 = {w * 0.916:.2f} g of gold, worth {figs.money(w * 0.916 * g24, "MYR")}. A shop selling new jewellery adds its workmanship charge on top, and a buyer pays less than the gold value to cover refining and margin. Use today\'s 24K price per gram on the board above, or the <a href="/tools/gold-value-calculator/">gold value calculator</a>. For buying steps, see <a href="/guides/how-to-buy-gold-in-malaysia/">how to buy gold in Malaysia</a> and <a href="/guides/what-is-916-gold/">what 916 gold means</a>.</p>')
+
+
+EXTRA = {"usd": _usd_block, "bdt": _bajus_block, "inr": lambda: _national_block("inr"), "pkr": lambda: _national_block("pkr"), "aed": lambda: _national_block("aed"), "try": _try_block, "cad": _cad_block, "aud": _aud_block, "sgd": _sgd_block, "myr": _myr_block}
 
 
 UNITS = {"bdt": "gram and vori", "inr": "gram and 10 grams", "pkr": "tola and 10 grams", "npr": "tola and 10 grams",
@@ -522,6 +566,8 @@ NAT_DESC = {
     "try": "Gram altın today: the gold price in Türkiye per gram in lira for 24 and 22 ayar, çeyrek and Cumhuriyet coin weights from Darphane, VAT rules and history.",
     "cad": "Gold price in Canada today: live price per gram and ounce in Canadian dollars from 24K to 10K, with GST/HST rules, quality marks and the Gold Maple Leaf.",
     "aud": "Gold price in Australia today: live price per gram and ounce in Australian dollars from 24K to 9K, with GST rules for bullion, jewellery and coins.",
+    "sgd": "Gold price in Singapore today: live 916 and 999 gold per gram in SGD, with GST rules for bullion and jewellery, trade-in GST and the cash purchase rules.",
+    "myr": "Harga emas hari ini: live gold price in Malaysia per gram for emas 999 and 916 in ringgit, with Kijang Emas sizes, SST status and gold bar import duty.",
     "aed": "Gold rate in Dubai today: Dubai Jewellery Group rates per gram for 24K, 22K, 21K and 18K, with VAT, making charges and the live world price.",
 }
 
