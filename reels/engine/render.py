@@ -338,6 +338,23 @@ def sfx_events(script, words):
             c1 = _cue(s, words, s.get("cue_from"), .4)
             ev.append((st + c1, "pop"))
             ev.append((st + _cue(s, words, s.get("cue_to"), c1 + 1.6), "impact"))
+        if t == "words":
+            a0 = _cue(s, words, s.get("seed_cue"), .3)
+            ev.append((st + a0 + .6, "pop"))
+            w0 = _cue(s, words, s.get("word_cue"), a0 + 1); w1 = max(w0 + .8, _cue(s, words, s.get("end_cue"), w0 + 2))
+            n = len(s.get("words", []))
+            for k in range(n):
+                ev.append((st + w0 + (w1 - w0) * k / max(1, n - 1), "ding" if k == n - 1 else "whoosh2"))
+        if t == "balance":
+            c0 = _cue(s, words, s.get("coin_cue"), .3)
+            ev.append((st + c0 + .35, "coin"))
+            s0 = _cue(s, words, s.get("seed_cue"), c0 + 1); s1 = max(s0 + .8, _cue(s, words, s.get("count_cue"), s0 + 2))
+            ev.append((max(0, st + s1 - 1.9), "riser"))
+            ev.append((st + s1, "impact"))
+        if t == "pie":
+            f0 = _cue(s, words, s.get("full_cue"), .3)
+            ev.append((st + f0, "pop")); ev.append((st + f0 + .8, "ding"))
+            ev.append((st + _cue(s, words, s.get("part_cue"), f0 + 2.5), "impact"))
         if t == "light":
             ev.append((st + _cue(s, words, s.get("green_cue"), 2), "ding"))
         if t == "end":
