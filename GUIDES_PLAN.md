@@ -61,6 +61,7 @@ Ordered by worldwide search demand, fit and winnability. Keyword map and owner p
 - [ ] how-to-buy-gold-in-nepal | "how to buy gold in Nepal" | tola rates set by FENEGOSIDA, import limits, hallmarking | tools: NPR page, Unit Converter
 - [ ] how-to-buy-gold-in-switzerland | "buy gold in Switzerland" | refiners, VAT exempt investment gold, banks, storage | tools: CHF page
 - [ ] how-to-sell-gold-by-mail | "mail in gold buyers" | how mail in buyers work, insurance, offers, returns, reviews (no provider named) | tools: Gold Value
+  Question (A18 2026-12-10): sellers ask why the buyer weighed their posted gold lighter (eBay UK community thread: 14 g of 9ct posted, 11.8 g reported, 14 g on reweighing elsewhere). Answer it: weigh and photograph before posting, keep the post office weight, check the return terms.
 - [ ] how-to-give-gold-as-a-gift | "gift tax on gold" | gift rules in India, UK and US with sources, records, receipts | tools: Gold Value
 - [ ] how-to-buy-gold-with-a-credit-card | "buy gold with credit card" | card surcharges, cash advance rules, fraud checks, receipts | tools: Gold Value
 - [ ] how-to-choose-a-gold-chain | "how to choose a gold chain" | chain styles, weight, karat, clasp, price per gram (no product named) | tools: Jewellery Price, Gold Value
