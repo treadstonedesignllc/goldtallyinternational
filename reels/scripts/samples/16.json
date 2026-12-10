@@ -9,7 +9,7 @@
  "scenes": [
   {
    "type": "story",
-   "setting": "lab",
+   "setting": "vault",
    "camera": "punch",
    "title": "Without relativity, your gold would look like silver.",
    "highlight": [
@@ -31,7 +31,8 @@
      "s": "whoosh2"
     }
    ],
-   "say": "Without Einstein's relativity, the gold in your ring would look like plain silver."
+   "say": "Without Einstein's relativity, the gold in your ring would look like plain silver. Like this!",
+   "hold": 0.3
   },
   {
    "type": "family",
@@ -85,7 +86,8 @@
     "expr": "happy",
     "pose": "point"
    },
-   "say": "That changes which light it swallows. Silver only absorbs ultraviolet, so it reflects every colour we see. But gold absorbs blue."
+   "say": "That changes which light it swallows. Silver only absorbs ultraviolet, so it reflects every colour we see. But gold absorbs blue.",
+   "hold": 1.4
   },
   {
    "type": "story",
