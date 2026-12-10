@@ -144,29 +144,40 @@
     document.dispatchEvent(new CustomEvent("gt:lang", { detail: lang }));
   };
 
-  /* Floating language button: always visible; one tap switches between English and the visitor's language */
+  /* Floating language button: shown only where this page has a version in another language
+     (hreflang alternate), so it never offers a language the page does not have. One tap opens that version. */
   var btn;
+  function altLangs() {
+    var out = {}, links = document.querySelectorAll('link[rel="alternate"][hreflang]');
+    for (var i = 0; i < links.length; i++) { var h = links[i].getAttribute("hreflang"); if (LANGS[h]) out[h] = links[i].getAttribute("href"); }
+    return out;
+  }
   function paintToggle() {
     if (!btn) return;
-    var home = GT.homeLang();
-    var target = GT.lang === "en" ? (home === "en" ? null : home) : "en";
-    btn.hidden = false;
-    btn.querySelector("b").textContent = target ? LANGS[target].name : "English";
-    btn.setAttribute("aria-label", target ? "Switch language to " + LANGS[target].name : "Choose language");
-    btn.dataset.target = target || "";
+    var alts = altLangs(), here = PAGE_LANG || "en", target = null;
+    if (here !== "en") target = alts.en ? "en" : null;
+    else {
+      var home = GT.homeLang();
+      if (home !== "en" && alts[home]) target = home;
+      else for (var k in alts) { if (k !== "en") { target = k; break; } }
+    }
+    btn.hidden = !target;
+    var dock = btn.parentNode; if (dock) dock.classList.toggle("no-alt", !target);
+    if (!target) { btn.dataset.target = ""; return; }
+    btn.querySelector("b").textContent = LANGS[target].name;
+    btn.setAttribute("aria-label", "Read this page in " + LANGS[target].name);
+    btn.setAttribute("lang", target);
+    btn.dataset.target = target;
   }
   function buildToggle() {
     btn = document.createElement("button");
     btn.type = "button"; btn.className = "lang-fab";
     btn.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2.5 12h19M12 2.5c3 3.2 3 15.8 0 19M12 2.5c-3 3.2-3 15.8 0 19" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><b></b>';
     btn.addEventListener("click", function () {
-      var t = btn.dataset.target;
-      if (!t) { openPicker(); return; }
+      var t = btn.dataset.target, alt = t && altLangs()[t];
+      if (!alt) { openPicker(); return; }
       store("gt-lang", t);
-      // A language version of this page exists (hreflang alternate): open it instead of translating the menus only
-      var alt = document.querySelector('link[rel="alternate"][hreflang="' + t + '"]');
-      if (alt && t !== (PAGE_LANG || "en")) { location.href = alt.getAttribute("href").replace(/^https?:\/\/[^/]+/, ""); return; }
-      GT.applyLang(t);
+      location.href = alt.replace(/^https?:\/\/[^/]+/, "");
     });
     btn.addEventListener("contextmenu", function (e) { e.preventDefault(); openPicker(); });
     var more = document.createElement("button");
@@ -176,6 +187,10 @@
     var wrap = document.createElement("div"); wrap.className = "lang-dock";
     wrap.appendChild(btn); wrap.appendChild(more);
     document.body.appendChild(wrap);
+    // Keep the dock off form fields on phones: it steps aside while a field has focus
+    var isField = function (el) { return el && /^(INPUT|SELECT|TEXTAREA)$/.test(el.tagName) && !wrap.contains(el); };
+    document.addEventListener("focusin", function (e) { if (isField(e.target)) wrap.classList.add("dock-away"); });
+    document.addEventListener("focusout", function (e) { if (isField(e.target)) setTimeout(function () { if (!isField(document.activeElement)) wrap.classList.remove("dock-away"); }, 120); });
   }
 
   /* Country and language picker (opened from the dock chip or the hint; never shown automatically) */
@@ -252,7 +267,7 @@
       var apply = function () { if (GT.setCurrency) GT.setCurrency(cur); };
       if (GT.setCurrency) apply(); else document.addEventListener("DOMContentLoaded", apply);
     }
-    paintChip();
+    paintChip(); paintToggle();
     document.dispatchEvent(new CustomEvent("gt:country", { detail: c }));
   }
 

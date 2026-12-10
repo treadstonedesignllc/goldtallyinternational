@@ -430,6 +430,9 @@ main>section:not(:first-of-type),.ftr{content-visibility:auto;contain-intrinsic-
 .lang-more{width:38px;border-inline-start:1px solid #3A362E;display:grid;place-items:center}
 .lang-more svg{width:16px;height:16px;color:#B9B09E}
 .lang-fab:hover,.lang-more:hover{background:#24211B}
+.lang-dock.no-alt .lang-more{display:none}
+.lang-dock{transition:opacity .2s ease,transform .2s ease}
+.lang-dock.dock-away{opacity:0;transform:translateY(140%);pointer-events:none}
 .lang-modal{position:fixed;inset:0;z-index:90;background:rgba(10,9,7,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:grid;place-items:center;padding:16px;animation:fadein .25s}
 @keyframes fadein{from{opacity:0}}
 .lang-card{width:min(440px,100%);background:#141210;color:#EFE8D8;border:1px solid #3A362E;border-radius:22px;padding:28px 24px 24px;box-shadow:0 40px 80px -30px #000;text-align:start;animation:pop .35s cubic-bezier(.2,.9,.3,1.2)}
@@ -972,3 +975,5 @@ html[dir=rtl] .prose ul,html[dir=rtl] .prose ol{padding-left:0;padding-right:1.3
 /* A34 mobile audit 10 Dec: header fits 320px screens without sideways scroll; breadcrumb links at least 24px tall to tap */
 @media (max-width:374px){.hdr .wrap{gap:10px}.hdr-tools{gap:8px}.brand .logo{height:30px}.hdr .cur-mini{width:80px}}
 .crumbs{row-gap:0;align-items:center}.crumbs a{display:inline-block;padding:4px 0}
+/* A12: compact language dock on phones */
+@media (max-width:560px){.lang-dock{bottom:12px;inset-inline-end:12px}.lang-fab,.lang-more,.geo-chip{min-height:40px;font-size:13.5px}.geo-chip{padding:0 10px 0 11px}.lang-fab{padding:0 8px 0 11px;gap:6px}.lang-fab svg{width:17px;height:17px}.lang-more{width:32px}}

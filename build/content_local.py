@@ -146,7 +146,7 @@ def bdt_page():
 <section class="band band-cream2"><div class="wrap prose">
 <h2>আরও পড়ুন</h2>
 <ul>
-<li><a href="/my-gold/">আমার Gold ভল্ট</a>: ভরি, আনা, রতিতে প্রতিটি গহনা যোগ করুন, BAJUS রেটে মোট মূল্য দেখুন। বাংলায় ব্যবহার করা যায়।</li>
+<li><a href="/bn/my-gold/">আমার Gold ভল্ট</a>: ভরি, আনা, রতিতে প্রতিটি গহনা যোগ করুন, BAJUS রেটে মোট মূল্য দেখুন। বাংলায় ব্যবহার করা যায়।</li>
 <li><a href="/gold-price/bdt/">Gold price in Bangladesh</a>: এই পাতার ইংরেজি সংস্করণ।</li>
 <li><a href="/guides/gold-rate-in-dhaka-today/">Gold rate in Dhaka</a> ও <a href="/guides/gold-rate-in-chattogram-today/">Gold rate in Chattogram</a>: শহরের বাজার ও দোকানের তথ্য (ইংরেজিতে)।</li>
 <li><a href="/guides/how-to-buy-gold-in-bangladesh/">How to buy gold in Bangladesh</a>: কেনার আগে কী দেখবেন (ইংরেজিতে)।</li>
@@ -170,7 +170,7 @@ def home_page():
     snap = (f'<p class="lede">BAJUS এর সর্বশেষ রেট ({when} থেকে): ২২ ক্যারেট প্রতি ভরি {bn_num(g22 * VORI)} টাকা, প্রতি গ্রাম {bn_num(g22)} টাকা, ভ্যাটসহ।</p>' if g22 else "")
     tools = [
         ("/bn/gold-price/bdt/", "আজকের Gold এর দাম", "BAJUS রেট প্রতি ভরি ও গ্রামে, সাথে টাকায় বিশ্ববাজারের লাইভ দাম। বাংলায়।"),
-        ("/my-gold/", "আমার Gold ভল্ট", "প্রতিটি গহনা ভরি, আনা বা গ্রামে যোগ করুন, আজকের দামে মোট মূল্য দেখুন। বাংলায় ব্যবহার করা যায়।"),
+        ("/bn/my-gold/", "আমার Gold ভল্ট", "প্রতিটি গহনা ভরি, আনা বা গ্রামে যোগ করুন, আজকের দামে মোট মূল্য দেখুন। বাংলায় ব্যবহার করা যায়।"),
         ("/gold-market-signal/", "Gold Market Signal", "দিনে চারবার Gold বাজারের অবস্থা: সুদের হার, ডলার, কেন্দ্রীয় ব্যাংক ও খবর। ইংরেজিতে।"),
         ("/tools/jewellery-price-calculator/", "গহনার দাম ক্যালকুলেটর", "Gold এর দাম, মজুরি আর ভ্যাট মিলিয়ে আসল বিল। ইংরেজিতে।"),
         ("/tools/zakat-on-gold-calculator/", "যাকাত ক্যালকুলেটর", "Gold বা রুপার নিসাব ধরে ২.৫% যাকাত, প্রতিটি ধাপ দেখানো। ইংরেজিতে।"),
@@ -201,5 +201,86 @@ def home_page():
     page("/bn/", title, desc, body, schema=[web, faq_ld(faqs, "bn")], priority="0.8", lang="bn", alt_of="/")
 
 
+# ---------------------------------------------------------------- /bn/my-gold/
+def vault_page():
+    """My Gold Vault in Bangla: the same tool (vault.js reads the page language), with its text rendered in Bangla
+    before scripts run, and a short Bangla guide to units, values and zakat below it."""
+    import content_vault
+    body = content_vault.body
+    swaps = [
+        ('<h1 data-v="title">My Gold Vault</h1>', '<h1 data-v="title">আমার Gold ভল্ট</h1>'),
+        ('<p class="lede" data-v="sub">Add each piece of gold you own. See what it is worth today, piece by piece and in total.</p>',
+         '<p class="lede" data-v="sub">আপনার প্রতিটি Gold-এর গহনা যোগ করুন। আজ প্রতিটির দাম আর মোট মূল্য দেখুন।</p>'),
+        ('data-add data-v="add">Add a piece of gold</button>', 'data-add data-v="add">Gold-এর গহনা যোগ করুন</button>'),
+        ('data-example data-v="try_ex">See an example</button>', 'data-example data-v="try_ex">উদাহরণ দেখুন</button>'),
+        ('<span data-i18n="live">Live</span>', '<span data-i18n="live">লাইভ</span>'),
+        ('<h2 data-v="empty_t">Your vault is empty</h2><p data-v="empty_b">Add your first piece. It takes five quick questions.</p>',
+         '<h2 data-v="empty_t">আপনার ভল্ট খালি</h2><p data-v="empty_b">প্রথম গহনাটি যোগ করুন। মাত্র পাঁচটি সহজ প্রশ্ন।</p>'),
+        ('<span data-v="total">Your gold is worth</span>', '<span data-v="total">আপনার Gold-এর মোট মূল্য</span>'),
+        ('<span data-v="pure">Pure gold</span>', '<span data-v="pure">খাঁটি Gold</span>'),
+        ('<span data-v="weight_total">Total weight</span>', '<span data-v="weight_total">মোট ওজন</span>'),
+        ('<h3 data-v="by_item">Value by piece</h3>', '<h3 data-v="by_item">গহনা অনুযায়ী মূল্য</h3>'),
+        ('<h3 data-v="by_karat">Value by karat</h3>', '<h3 data-v="by_karat">ক্যারেট অনুযায়ী মূল্য</h3>'),
+        ('<h3 data-v="zakat">Zakat</h3>', '<h3 data-v="zakat">যাকাত</h3>'),
+        ('<h3 data-v="history">Your gold over time</h3>', '<h3 data-v="history">সময়ের সাথে আপনার Gold</h3>'),
+        ('data-v="back">Back</button>', 'data-v="back">পেছনে</button>'),
+        ('data-v="skip" hidden>Skip</button>', 'data-v="skip" hidden>বাদ দিন</button>'),
+        ('data-v="next">Next</button>', 'data-v="next">পরবর্তী</button>'),
+        ('aria-label="Gold vault"', 'aria-label="Gold ভল্ট"'),
+        ('class="vw-close" aria-label="Close"', 'class="vw-close" aria-label="বন্ধ করুন"'),
+    ]
+    for a, b in swaps:
+        assert a in body, a
+        body = body.replace(a, b)
+    faqs = [
+        ("আমার Gold ভল্ট কী?", "একটি বিনামূল্যের টুল, যেখানে আপনার প্রতিটি Gold-এর গহনা, কয়েন বা বার ওজন আর ক্যারেটসহ যোগ করলে আজকের দামে প্রতিটির মূল্য আর মোট মূল্য দেখা যায়। বাংলাদেশে দোকানের দাম হিসাব হয় BAJUS এর সর্বশেষ রেটে।"),
+        ("ভরি, আনা আর রতিতে ওজন দেওয়া যায়?", "হ্যাঁ। বাংলাদেশ থেকে খুললে ওজনের একক নিজে থেকেই ভরি, আনা, রতি আর পয়েন্ট হয়। চাইলে গ্রাম, তোলা বা ট্রয় আউন্সও বেছে নিতে পারেন। ১ ভরি = ১৬ আনা = ১১.৬৬৪ গ্রাম।"),
+        ("আমার গহনার তথ্য কোথায় থাকে?", "সাইন ইন না করলে তথ্য শুধু আপনার ব্রাউজারেই থাকে, আমাদের কাছে আসে না। ইমেইল দিয়ে সাইন ইন করলে তালিকাটি আপনার অ্যাকাউন্টে সংরক্ষিত হয়, যাতে অন্য ডিভাইসেও দেখতে পারেন। পাসওয়ার্ড লাগে না।"),
+        ("দোকানে বিক্রি করলে কি ঠিক এই দামই পাব?", "না, এটি একটি আনুমানিক হিসাব। দোকান পুরোনো গহনা কেনা বা বদলের সময় কিছু অংশ কেটে রাখে, আর তা দোকানভেদে আলাদা। ভল্টে কর্তনের হার নিচে লেখা থাকে। বিক্রির আগে দোকান থেকে নগদ বিক্রি আর বদল, দুটোর হিসাবই জেনে নিন।"),
+        ("ভল্টের যাকাতের হিসাব কীভাবে হয়?", "আপনার সব গহনায় খাঁটি Gold এর মোট ওজন ৮৫ গ্রাম বা তার বেশি হলে মূল্যের ২.৫% দেখানো হয়। নিসাবের পরিমাণ আর ব্যবহারের গহনায় যাকাত লাগে কি না, তা নিয়ে মাযহাবভেদে মত আলাদা, তাই নির্ভরযোগ্য আলেমের সাথে নিশ্চিত হয়ে নিন।"),
+    ]
+    guide = f'''<section class="band band-cream2"><div class="wrap two"><div class="prose">
+<h2>কীভাবে ব্যবহার করবেন</h2>
+<p>প্রতিটি গহনার জন্য পাঁচটি প্রশ্ন: এটি কী (আংটি, চুড়ি, চেইন, কয়েন বা বার), ওজন কত, কত ক্যারেট, পাথর আছে কি না, আর কবে পেয়েছেন। পাথরের আনুমানিক ওজন দিলে তা বাদ দিয়ে শুধু Gold এর ওজনে হিসাব হয়। কেনার দাম দিলে কেনার পর থেকে মূল্য কতটা বদলেছে, তাও দেখা যায়।</p>
+<p>বাংলাদেশ থেকে খুললে ক্যারেটের তালিকায় BAJUS এর চার ধরন থাকে: ২২, ২১, ১৮ ক্যারেট আর সনাতন পদ্ধতি, সাথে ২৪ ক্যারেট।</p>
+<h2>ভরি, আনা, রতি: ভল্টের একক</h2>
+<div class="tbl-wrap"><table class="tbl"><caption>ভল্টে ব্যবহৃত বাংলাদেশি একক</caption><thead><tr><th scope="col">একক</th><th scope="col">গ্রামে</th><th scope="col">হিসাব</th></tr></thead><tbody>
+<tr><th scope="row">১ ভরি</th><td>১১.৬৬৪ গ্রাম</td><td>১৬ আনা</td></tr>
+<tr><th scope="row">১ আনা</th><td>০.৭২৯ গ্রাম</td><td>৬ রতি</td></tr>
+<tr><th scope="row">১ রতি</th><td>০.১২১৫ গ্রাম</td><td>১০ পয়েন্ট</td></tr>
+<tr><th scope="row">১ পয়েন্ট</th><td>০.০১২১৫ গ্রাম</td><td>রতির ১০ ভাগের ১ ভাগ</td></tr>
+</tbody></table></div>
+<p>যেমন, ১ ভরি ৪ আনা ওজনের চুড়ি মানে ১১.৬৬৪ + (৪ × ০.৭২৯) = ১৪.৫৮ গ্রাম। একক নিয়ে আরও পাবেন <a href="/bn/gold-price/bdt/">আজকের Gold এর দাম</a> পাতায়।</p>
+<h2>চারটি মূল্য কেন দেখানো হয়</h2>
+<ul>
+<li><b>আজকের দোকানের দাম:</b> BAJUS এর সর্বশেষ রেটে, প্রতি গ্রাম হিসাবে, মজুরি ছাড়া।</li>
+<li><b>নতুন গহনার সাথে বদল করলে:</b> দোকানের দাম থেকে বদলের কর্তন বাদ দিয়ে।</li>
+<li><b>দোকানে বিক্রি করলে:</b> দোকানের দাম থেকে নগদ বিক্রির কর্তন বাদ দিয়ে।</li>
+<li><b>আন্তর্জাতিক বাজারমূল্য:</b> বিশ্ববাজারের স্পট দাম টাকায় রূপান্তর করে, খাঁটিত্ব অনুযায়ী।</li>
+</ul>
+<p>কর্তনের হার আর রেটের তারিখ ভল্টের নিচে লেখা থাকে। প্রকৃত কর্তন দোকানভেদে আলাদা, তাই বিক্রি বা বদলের আগে দোকানে জেনে নিন।</p>
+<p class="small muted">Gold Tally International কখনো দামের পূর্বাভাস দেয় না এবং কাউকে কিনতে বা বেচতে বলে না। এখানকার সংখ্যা শুধু তথ্যের জন্য।</p>
+</div><div><h2 style="margin-bottom:12px">সাধারণ প্রশ্ন</h2>{faq_html(faqs)}
+<div class="prose"><h2 style="margin:28px 0 12px">আরও দেখুন</h2>
+<ul>
+<li><a href="/bn/gold-price/bdt/">বাংলাদেশে আজকের Gold এর দাম</a>: BAJUS রেট প্রতি ভরি ও গ্রামে।</li>
+<li><a href="/tools/zakat-on-gold-calculator/">যাকাত ক্যালকুলেটর</a>: Gold বা রুপার নিসাব ধরে বিস্তারিত হিসাব (ইংরেজিতে)।</li>
+<li><a href="/my-gold/">My Gold Vault</a>: এই পাতার ইংরেজি সংস্করণ। একই ব্রাউজারে আপনার তালিকা দুই পাতাতেই একই থাকে।</li>
+</ul>
+{sources_html([SRC_BAJUS, SRC_BB])}</div></div></div></section>
+'''
+    i = body.index('<script src="{VAULT_JS}"')
+    body = body[:i] + guide + body[i:]
+    title = "আমার Gold ভল্ট: আপনার গহনার আজকের মূল্য"
+    desc = "প্রতিটি Gold এর গহনা ভরি, আনা, রতি বা গ্রামে যোগ করুন। BAJUS রেটে দোকানের দাম, বিক্রি ও বদলের আনুমানিক মূল্য আর যাকাত দেখুন। বিনামূল্যে, বাংলায়।"
+    app = {"@context": "https://schema.org", "@type": "WebApplication", "@id": DOMAIN + "/bn/my-gold/#app", "name": "আমার Gold ভল্ট",
+           "url": DOMAIN + "/bn/my-gold/", "inLanguage": "bn", "publisher": ORG_REF, "applicationCategory": "FinanceApplication",
+           "operatingSystem": "Any", "isAccessibleForFree": True, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BDT"},
+           "description": desc}
+    page("/bn/my-gold/", title, desc, body, schema=[app, faq_ld(faqs, "bn")],
+         crumbs=[(None, "আমার Gold ভল্ট")], nav="vault", priority="0.8", lang="bn", alt_of="/my-gold/")
+
+
 bdt_page()
 home_page()
+vault_page()

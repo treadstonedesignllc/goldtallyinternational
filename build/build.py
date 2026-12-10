@@ -114,11 +114,13 @@ def header(p, link):
     cur = lambda k: " aria-current=page" if p["nav"] == k else ""
     lang = p.get("lang", "en")
     L = lambda key, en: locales.t(key, lang, en)  # noqa: E731
+    # On a language version, menu links open that language's version of a page where one exists (A12)
+    LH = lambda h: link(locales.ALTS.get(h, {}).get(lang, h))  # noqa: E731
     tools_panel = "".join(f'<a class="dd-i" href="{link(h)}"><span class="ic">{art.icon(ic)}</span><span><b>{n}</b><small>{d}</small></span></a>' for h, n, d, ic in TOOLS)
     kar = "".join(f'<a class="chip" href="{link(f"/gold-price/{k}k/")}">{k}K</a>' for k in (24, 22, 21, 18, 14, 10, 9))
     curs = "".join(f'<a class="chip" href="{link(f"/gold-price/{c.lower()}/")}">{c}</a>' for c in ("USD", "GBP", "EUR", "AED", "SAR", "QAR", "KWD", "INR", "PKR", "BDT", "CAD", "AUD"))
-    navl = (f'<a class="nav-vault" href="{link("/my-gold/")}"{cur("vault")}><i></i><span data-i18n="nav_vault">{L("nav_vault", "My Gold")}</span></a>'
-            f'<a class="nav-signal" href="{link("/gold-market-signal/")}"{cur("signal")}><i></i><span data-i18n="nav_signal">{L("nav_signal", "Signal")}</span></a>'
+    navl = (f'<a class="nav-vault" href="{LH("/my-gold/")}"{cur("vault")}><i></i><span data-i18n="nav_vault">{L("nav_vault", "My Gold")}</span></a>'
+            f'<a class="nav-signal" href="{LH("/gold-market-signal/")}"{cur("signal")}><i></i><span data-i18n="nav_signal">{L("nav_signal", "Signal")}</span></a>'
             f'<div class="dd"><a href="{link("/gold-price/")}"{cur("price")} data-i18n="nav_prices">{L("nav_prices", "Live prices")}</a><div class="dd-panel dd-prices">'
             f'<div><div class="dd-h">By karat</div><div class="chipgrid">{kar}</div></div>'
             f'<div><div class="dd-h">By currency</div><div class="chipgrid">{curs}</div></div>'

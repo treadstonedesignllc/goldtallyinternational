@@ -148,4 +148,5 @@ Owner's rule: "Gold" stays in English on our pages in every language, so our pag
 | ২২ ক্যারেট সোনার দাম, ভরি সোনার দাম, ১ ভরি সোনার দাম কত, ২১ ক্যারেট সোনার দাম | rate | BD | bn | /bn/gold-price/bdt/ | live | P1 |
 | এক ভরি কত গ্রাম, আনা রতি হিসাব | units | BD | bn | /bn/gold-price/bdt/ (unit table) | live | P2 |
 | সোনার দাম বাংলায়, Gold Tally বাংলা | nav | BD | bn | /bn/ | live | P3 |
-Next in Bangla: /my-gold/ (vault already switches to Bangla in the browser; a /bn/ page with server-rendered text is next), then Dhaka and zakat pages. Hindi (/hi/gold-price/inr/), Urdu (/ur/gold-price/pkr/, rtl) and Arabic (/ar/gold-price/aed/, rtl) follow.
+| আমার সোনার গহনার দাম কত, গহনার দাম হিসাব, পুরাতন সোনা বিক্রি দাম, সোনার যাকাত হিসাব (vault answers per piece) | tool | BD | bn | /bn/my-gold/ | live (10 Dec) | P2 |
+Next in Bangla: Dhaka and zakat pages (a Bangla zakat guide, সোনার যাকাত, is the larger search). Hindi (/hi/gold-price/inr/), Urdu (/ur/gold-price/pkr/, rtl) and Arabic (/ar/gold-price/aed/, rtl) follow.
