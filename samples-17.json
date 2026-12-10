@@ -1,0 +1,29 @@
+{
+  "id": "sample-17",
+  "series": "tally",
+  "title": "The space telescope that wears gold",
+  "caption": "The James Webb Space Telescope, the biggest telescope in space, has a main mirror about 6.5 metres wide made of 18 hexagonal segments. Each segment is made of beryllium, a light and strong metal, and coated with a layer of gold only about 100 nanometres thick; a human hair is roughly a thousand times thicker. Why gold? Webb studies infrared light, and gold reflects about 99% of it, more than silver or aluminium. Add up all the gold on the mirror and it comes to about 48 grams, roughly the mass of a golf ball (45.9 g). Follow for a new gold story every day.",
+  "hashtags": [
+    "#gold",
+    "#space",
+    "#jameswebb",
+    "#science",
+    "#didyouknow",
+    "#goldfacts"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-webb",
+  "slot_utc": null,
+  "sources": [
+    "NASA, Webb fact sheet: 18 primary mirror segments, beryllium coated with gold, about 6.5 m; \"the coating is calculated to use 48.25g of gold, about equal to the mass of a golf ball\"; \"A golf ball has a mass of 45.9 grams\"; gold coating 100 x 10-9 m thick. https://science.nasa.gov/mission/webb/fact-sheet",
+    "NASA, Webb telescope overview: gold layer about 100 nanometres thick; \"Gold is used instead of aluminum or silver because it reflects red to mid-infrared light extremely well\"; the mirror is \"large enough to detect the faint infrared light of galaxies more than 13.5 billion light-years away\"; about 50 grams, about the mass of a golf ball. https://science.nasa.gov/mission/webb/science-overview/science-explainers/telescope-overview",
+    "Phys.org, 30 Jul 2012, Webb telescope's golden mirrors: coating only 100 nanometres thick; \"A human hair is roughly 1000 times thicker\". https://phys.org/news/2012-07-webb-telescope-golden.pdf",
+    "McGill Office for Science and Society, 12 Jul 2022: silver and aluminium mirrors reflect 85 to 95% of infrared light, gold reflects 99%; the gold layer weighs 48.25 g. https://www.mcgill.ca/oss/article/student-contributors-general-science/gold-plating-james-webb-space-telescope-much-thinner-human-hair"
+  ],
+  "sfx_events": 27,
+  "video": "samples-17.mp4",
+  "cover": "samples-17-cover.jpg",
+  "duration": 48.94,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
