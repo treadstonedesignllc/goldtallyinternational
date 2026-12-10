@@ -205,8 +205,11 @@ function medalSvg(d, solid) {
     '<circle r="' + (r - rim) + '" fill="url(#mgold)"/>' +
     '<circle r="' + (r * .74) + '" fill="none" stroke="#FFF2C4" stroke-width="' + Math.max(2, r * .03) + '" opacity=".55"/></svg>';
 }
+function seedSvg(sz) { const w = Math.round(90 * sz), h = Math.round(118 * sz); return '<svg width="' + (w + 8) + '" height="' + (h + 8) + '" viewBox="' + (-w / 2 - 4) + ' ' + (-h / 2 - 4) + ' ' + (w + 8) + ' ' + (h + 8) + '"><ellipse rx="' + (w / 2) + '" ry="' + (h / 2) + '" fill="#5A3820" stroke="#2A1A0E" stroke-width="4"/><ellipse cx="' + (-w * .15) + '" cy="' + (-h * .18) + '" rx="' + (w * .12) + '" ry="' + (h * .14) + '" fill="#8A6236" opacity=".7"/></svg>'; }
 function artHtml(sc) {
-  const A = sc.art; if (!A || A.type !== "medals") return "";
+  const A = sc.art;
+  if (A && A.type === "seeds") return '<div class="sart" style="gap:60px;align-items:center">' + [[.7, 1.25], [1.05, .8], [1.4, .95]].map(p => '<div class="m" style="flex-direction:row;gap:36px;align-items:center">' + seedSvg(p[0]) + seedSvg(p[1]) + '</div>').join("") + '</div>' + (A.note ? '<div class="bdtotal" style="margin-top:40px">' + esc(A.note) + '</div>' : '');
+  if (!A || A.type !== "medals") return "";
   const big = 400, small = Math.round(big * A.small_mm / A.big_mm);
   return '<svg width="0" height="0" style="position:absolute"><defs><radialGradient id="mgold" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#FFE9A8"/><stop offset=".6" stop-color="#E8B84A"/><stop offset="1" stop-color="#A8761C"/></radialGradient></defs></svg>' +
     '<div class="sart"><div class="m">' + medalSvg(small, true) + '<b>' + esc(A.small_label) + '</b><em>' + esc(A.small_note) + '</em></div>' +

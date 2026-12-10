@@ -355,6 +355,9 @@ def sfx_events(script, words):
             f0 = _cue(s, words, s.get("full_cue"), .3)
             ev.append((st + f0, "pop")); ev.append((st + f0 + .8, "ding"))
             ev.append((st + _cue(s, words, s.get("part_cue"), f0 + 2.5), "impact"))
+        if t == "statement" and s.get("art"):
+            for k in range(3 if s["art"].get("type") == "seeds" else 2):
+                ev.append((st + .9 + k * .9, "pop"))
         if t == "light":
             ev.append((st + _cue(s, words, s.get("green_cue"), 2), "ding"))
         if t == "end":

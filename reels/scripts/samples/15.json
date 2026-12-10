@@ -1,37 +1,175 @@
 {
- "id": "sample-15", "series": "tally", "series_label": "Tally's gold stories", "slot_utc": "2026-12-18T12:00Z", "music": "hype",
+ "id": "sample-15",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "slot_utc": "2026-12-18T12:00Z",
+ "music": "hype",
  "title": "Why pure gold is 24 karat",
  "lesson": "Carat comes from the Greek word for carob seed; Constantine's pure gold solidus coin weighed 24 of those units, so gold purity is counted in 24ths: 24 karat is pure, 18 karat is 18/24 or 75% gold, stamped 750.",
  "surprise": "The 24 in 24 karat comes from a Roman coin weighed in seeds, and the seeds were never as even as people thought.",
  "scenes": [
-  {"type": "story", "setting": "vault", "camera": "punch", "title": "Pure gold is 24 karat because of a seed.", "highlight": ["24", "seed."],
-   "characters": [{"who": "tally", "pos": "center", "expr": "happy", "pose": "point"}],
-   "say": "Why is pure gold called 24 karat? Blame a tiny seed!"},
-  {"type": "story", "setting": "vault",
-   "characters": [{"who": "tally", "pos": "center", "expr": "thinking", "pose": "think", "emote": "question"}],
-   "bubble": {"who": "tally"}, "say": "Not 100. Not 10. Why 24? Let's go way back."},
-  {"type": "words", "title": "From seed to carat", "seed_cue": "carob", "word_cue": "Greek", "end_cue": "carat",
-   "words": [{"w": "kerátion", "lang": "Greek"}, {"w": "qīrāṭ", "lang": "Arabic"}, {"w": "carato", "lang": "Italian"}, {"w": "carat", "lang": "English"}],
-   "with": {"who": "tally", "expr": "confident", "pose": "explain"}, "hold": 0.5,
-   "say": "Traders once weighed small things against carob seeds. The Greek word for that seed, kerátion, travelled through Arabic and Italian, and became carat."},
-  {"type": "balance", "title": "A coin worth 24 seeds", "coin_cue": "minted", "seed_cue": "weighed", "count_cue": "24", "coin_label": "SOLIDVS", "unit_label": "carats",
-   "with": {"who": "tally", "expr": "surprised", "pose": "point"}, "hold": 0.5,
-   "say": "Around the year 309, Emperor Constantine minted a pure gold coin, the solidus. It weighed exactly 24 carats!"},
-  {"type": "pie", "title": "Gold, counted in 24ths", "full_cue": "24", "part_cue": "18",
-   "with": {"who": "tally", "expr": "happy", "pose": "cheer"}, "hold": 0.5,
-   "say": "So pure gold became 24 parts out of 24. And 18 karat? Just 18 parts gold. That's 75 percent!"},
-  {"type": "statement", "kicker": "The twist", "text": "Carob seeds aren't even the same weight.", "highlight": ["same", "weight."], "riser": true, "source": "Biology Letters, 2006",
-   "with": {"who": "tally", "expr": "surprised", "pose": "shrug"},
-   "say": "And the twist? A 2006 study found carob seeds vary in weight just like other seeds. The perfect seed was a myth!"},
-  {"type": "story", "setting": "vault",
-   "characters": [{"who": "tally", "pos": "center", "expr": "confident", "pose": "point", "emote": "idea"}],
-   "bubble": {"who": "tally"}, "say": "Today, check the stamp. 750 means 18 karat. 916 means 22 karat. 999 is pure!"},
-  {"type": "end", "line": "Why pure gold is 24 karat", "cta": "Follow Tally for a new gold story every day",
-   "with": {"who": "tally", "expr": "happy", "pose": "wave"},
-   "say": "I'm Tally. Stay curious, and stay golden."}
+  {
+   "type": "story",
+   "setting": "vault",
+   "camera": "punch",
+   "title": "Pure gold is 24 karat because of a seed.",
+   "highlight": [
+    "24",
+    "seed."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "happy",
+     "pose": "point"
+    }
+   ],
+   "say": "Why is pure gold called 24 karat? Blame a tiny seed!"
+  },
+  {
+   "type": "story",
+   "setting": "vault",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "Not 100. Not 10. Why 24? Let's go way back."
+  },
+  {
+   "type": "words",
+   "title": "From seed to carat",
+   "seed_cue": "carob",
+   "word_cue": "Greek",
+   "end_cue": "carat",
+   "words": [
+    {
+     "w": "kerátion",
+     "lang": "Greek"
+    },
+    {
+     "w": "qīrāṭ",
+     "lang": "Arabic"
+    },
+    {
+     "w": "carato",
+     "lang": "Italian"
+    },
+    {
+     "w": "carat",
+     "lang": "English"
+    }
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "hold": 0.5,
+   "say": "Traders once weighed small things against carob seeds. The Greek word for that seed, kerátion, travelled through Arabic and Italian, and became carat."
+  },
+  {
+   "type": "balance",
+   "title": "A coin worth 24 seeds",
+   "coin_cue": "minted",
+   "seed_cue": "weighed",
+   "count_cue": "24",
+   "coin_label": "SOLIDVS",
+   "unit_label": "carats",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "hold": 0.5,
+   "say": "Around the year 309, Emperor Constantine minted a pure gold coin, the solidus. It weighed exactly 24 carats!"
+  },
+  {
+   "type": "pie",
+   "title": "Gold, counted in 24ths",
+   "full_cue": "24",
+   "part_cue": "18",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer"
+   },
+   "hold": 0.5,
+   "say": "So pure gold became 24 parts out of 24. And 18 karat? Just 18 parts gold. That's 75 percent!"
+  },
+  {
+   "type": "statement",
+   "kicker": "The twist",
+   "text": "Carob seeds aren't even the same weight.",
+   "highlight": [
+    "same",
+    "weight."
+   ],
+   "riser": true,
+   "source": "Biology Letters, 2006",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "say": "And the twist? A 2006 study found carob seeds vary in weight just like other seeds. The perfect seed was a myth!",
+   "art": {
+    "type": "seeds",
+    "note": "Same tree, different weights"
+   }
+  },
+  {
+   "type": "story",
+   "setting": "vault",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "confident",
+     "pose": "point",
+     "emote": "idea"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "Today, check the stamp. 750 means 18 karat. 916 means 22 karat. 999 is pure!"
+  },
+  {
+   "type": "end",
+   "line": "Why pure gold is 24 karat",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
  ],
  "caption": "Carat comes from the Greek keration, carob seed, via Arabic qirat and Italian carato. Around the year 309, Emperor Constantine's pure gold solidus weighed 24 carats, so gold purity is still counted in 24ths: 24 karat is pure gold and 18 karat is 18 parts in 24, or 75% (stamped 750). Carob seeds turn out to vary in weight as much as other seeds.",
- "hashtags": ["#gold", "#history", "#didyouknow", "#goldfacts", "#jewellery", "#etymology"],
+ "hashtags": [
+  "#gold",
+  "#history",
+  "#didyouknow",
+  "#goldfacts",
+  "#jewellery",
+  "#etymology"
+ ],
  "link": "https://www.goldtallyinternational.com/?utm_source=instagram&utm_medium=social&utm_campaign=tally-24-karat",
- "sources": ["Wikipedia, Carat (mass): carat from Italian carato, Arabic qirat, Greek keration (carob seed); 1 solidus = 24 siliquae; 1 solidus = 24 carats", "Saturday Evening Post, In a Word (Dec 2022): Constantine's solidus, about 4.5 g, equal to 24 carats; seen as pure gold, so 24 carats became the purity scale", "Today I Found Out: solidus introduced by Constantine in 309 CE", "Wikipedia, Karat / Fineness: 18 karat = 18/24 = 75%; 750, 916 and 999 markings", "Turnbull et al., Biology Letters 2(3) 2006, Seed size variability: from carob to carats"]
+ "sources": [
+  "Wikipedia, Carat (mass): carat from Italian carato, Arabic qirat, Greek keration (carob seed); 1 solidus = 24 siliquae; 1 solidus = 24 carats",
+  "Saturday Evening Post, In a Word (Dec 2022): Constantine's solidus, about 4.5 g, equal to 24 carats; seen as pure gold, so 24 carats became the purity scale",
+  "Today I Found Out: solidus introduced by Constantine in 309 CE",
+  "Wikipedia, Karat / Fineness: 18 karat = 18/24 = 75%; 750, 916 and 999 markings",
+  "Turnbull et al., Biology Letters 2(3) 2006, Seed size variability: from carob to carats"
+ ]
 }
