@@ -46,3 +46,28 @@ Notes:
 - First homepage measurement read 1,076 ms LCP (p.sx-lede); two re-runs gave 748 and 712 ms (h1). It was a cold first load in a fresh browser, so tools/speed.py now does one warm-up load before measuring.
 - Images: assets/img unchanged (logo.webp 20 KB; og-default.png 109 KB not loaded by pages). 145 preview images in /og/ are 38 to 48 KB PNG each (A14), loaded only by social sites. Compressed enough.
 - /my-gold/ also calls the Supabase host (blocked from runs), not counted.
+
+## 2026-12-10 22:10Z (build of 191 pages)
+
+| Page | FCP ms | LCP ms | CLS | Requests | KB raw | KB gzip | Largest image | Render-blocking | LCP element |
+|---|---|---|---|---|---|---|---|---|---|
+| / | 732 | 732 | 0 | 6 | 236 | 80 | logo.webp 20 KB | none | h1 |
+| /my-gold/ | 716 | 716 | 0 | 7 | 282 | 94 | logo.webp 20 KB | none | p.lede |
+| /gold-market-signal/ | 704 | 772 | 0.020 | 6 | 229 | 80 | logo.webp 20 KB | none | p.sx-lede |
+| /gold-price/ | 708 | 708 | 0.008 | 5 | 206 | 71 | logo.webp 20 KB | none | p.lede |
+| /gold-price/bdt/ | 712 | 712 | 0.006 | 5 | 212 | 71 | logo.webp 20 KB | none | p.lede |
+| /gold-price/22k/ | 712 | 740 | 0.019 | 5 | 201 | 70 | logo.webp 20 KB | none | p.lede |
+| /guides/ | 772 | 776 | 0 | 5 | 262 | 77 | logo.webp 20 KB | none | p.lede |
+| /guides/gold-facts-and-figures/ | 708 | 744 | 0 | 5 | 204 | 71 | logo.webp 20 KB | none | p |
+| /tools/ | 688 | 700 | 0 | 5 | 196 | 67 | logo.webp 20 KB | none | p.lede |
+| /gold-market-report/ | 716 | 716 | 0 | 5 | 188 | 67 | logo.webp 20 KB | none | p.lede |
+| /gold-price/lkr/ (A41 per pawn table) | 704 | 704 | 0.005 | 5 | 209 | 71 | logo.webp 20 KB | none | p.lede |
+| /guides/how-to-declare-gold-at-customs/ (new) | 720 | 776 | 0.001 | 5 | 211 | 73 | logo.webp 20 KB | none | p |
+| /guides/how-to-think-about-gold-and-inflation/ (A16 CPI table) | 732 | 760 | 0 | 5 | 213 | 73 | logo.webp 20 KB | none | p |
+| /tools/gold-value-calculator/ (queue row 7) | 704 | 756 | 0 | 5 | 202 | 69 | logo.webp 20 KB | none | p.lede |
+
+Notes:
+- All pages within budget; no regression to fix. Changes since 9 Dec are within 1 to 2 KB gzip and 0 to 30 ms LCP.
+- New in this run: 4 pages edited or added since the last run (LKR, customs pillar, inflation guide, calculator) measured too; the new server-rendered tables cost no extra requests and no layout shift.
+- Images (A14): assets/img unchanged; only og-default.png (109 KB, not loaded by pages) is over 100 KB. 166 preview PNGs in /og/, none over 60 KB.
+- Live site still unreachable from runs; numbers are from dist/site with throttled mobile (150 ms latency, 1.6 Mbps, CPU 4x).
