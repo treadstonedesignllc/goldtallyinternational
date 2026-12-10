@@ -17,7 +17,7 @@ Ranked by what brings clicks soonest: pages already seen in Google, best positio
 | 5 | /guides/21k-gold-explained/ | position 19.1, 35 impressions, 1 click | 2026-12-10 A41: title "21K Gold: 87.5% Purity, 875 Hallmark and Price Today" |  |  |
 | 6 | /gold-price/lkr/ | 38 impressions, 1 click; "gold price graph in sri lanka" position 6.9 | 2026-12-10 A41: title "Gold Price Today in Sri Lanka: Per Pawn, 22K, 24K, Graph" |  | Searchers ask for a graph: the page should show recent price history (A29 recent-days table task raised to P1 by A40) |
 | 7 | /tools/gold-value-calculator/ | 65 impressions, position 38.7 | 2026-12-10 A41: title "Gold Value Calculator: How Much Is My Gold Worth Today?" |  | A02 body task (worked example, shop deductions, 2+ opened sources) still open; lock before editing |
-| 8 | /gold-price/hkd/ | 47 impressions, position 33.8 |  | A41 until 00:45 |  |
+| 8 | /gold-price/hkd/ | 47 impressions, position 33.8 | 2026-12-10 A41: title "Gold Price Today in Hong Kong: Per Tael and Gram in HKD" |  | A32 HKD body task open; lock before editing |
 | 9 | /gold-price/sgd/ | 122 impressions, position 52.1 |  |  |  |
 | 10 | /guides/how-to-store-gold-safely/ | 51 impressions, position 41.3 |  |  |  |
 | 11 | /guides/troy-ounce-vs-ounce/ | 17 impressions, 1 click, position 49.6 |  |  |  |

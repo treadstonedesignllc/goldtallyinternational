@@ -208,13 +208,15 @@ CUR_PAGES += [
       "GST of 15% applies to jewellery. Fine metal, including gold of 99.5% purity or higher, is exempt from GST.",
       "When selling, compare offers as a share of the melt value at today's price."],
      [("Is there GST on gold in New Zealand?", "Jewellery carries 15% GST. Fine metal of 99.5% purity or higher is exempt.")]),
-    ("hkd", "HKD", "Hong Kong dollars", "Gold price in Hong Kong today (HKD)", "Gold price in Hong Kong today",
-     "Gold per gram, per tael and per ounce in Hong Kong dollars, with history.",
-     ["Hong Kong traders quote gold per tael (leung) of 37.429 g. The Chinese Gold and Silver Exchange Society has run a gold market in Hong Kong for more than a century.",
-      "Chuk kam jewellery is 99.9% pure gold and is sold by weight. 18K is used for diamond and designer pieces.",
-      "Hong Kong has no sales tax or VAT on gold. Use the unit converter to switch between taels and grams."],
-     [("How many grams is a tael in Hong Kong?", "37.429 grams. Mainland China's market tael is 50 grams."),
-      ("What is chuk kam gold?", "Pure 24K gold jewellery, typically 99.9% fine, sold by weight.")]),
+    ("hkd", "HKD", "Hong Kong dollars", "Gold Price Today in Hong Kong: Per Tael and Gram in HKD", "Gold price in Hong Kong today, per tael and per gram",
+     "Today's gold price in Hong Kong per tael (37.429 g), per gram and per ounce in Hong Kong dollars for 24K chuk kam, 22K and 18K, with a price graph.",
+     ["Hong Kong jewellers, banks and bullion dealers quote gold in Hong Kong dollars per tael (leung) of 37.429 g. To turn a per gram price into a per tael price, multiply by 37.429; to go back, divide by 37.429.",
+      "The Chinese Gold and Silver Exchange Society, founded in 1910, ran Hong Kong's tael gold market for more than a century; the Hong Kong Gold Exchange succeeded it on 1 January 2025 (<a href='https://bullionstar.com/gold-university/hong-kong-gold-market' rel='noopener' target='_blank'>BullionStar</a>).",
+      "Chuk kam (足金) jewellery must be at least 999 parts per thousand pure under Hong Kong law and is sold by weight. 18K is used for diamond and designer pieces.",
+      "Hong Kong charges no GST, VAT, sales tax or import duty on gold (<a href='https://bullionstar.com/gold-university/hong-kong-gold-market' rel='noopener' target='_blank'>BullionStar</a>). Use the <a href='/tools/gold-unit-converter/'>gold unit converter</a> to switch between taels, grams and ounces."],
+     [("How many grams is a tael in Hong Kong?", "37.429 grams, about 1.2 troy ounces. Mainland China's market tael is 50 grams."),
+      ("How do I work out the gold price per tael?", "Multiply the price per gram for the karat by 37.429. The table on this page does this for 24K, 22K, 21K and 18K at the live price."),
+      ("What is chuk kam gold?", "Pure gold jewellery sold by weight. Under Hong Kong's gold marking order, an article marked 足金 (chuk kam) must be at least 999 parts per thousand fine.")]),
     ("cny", "CNY", "Chinese yuan", "Gold price in China today (CNY)", "Gold price in China today",
      "Gold per gram in Chinese yuan for 24K, 22K and 18K, with history.",
      ["Gold in China is priced per gram. The Shanghai Gold Exchange is the country's main physical gold market and publishes a benchmark price in yuan.",
@@ -646,7 +648,21 @@ def _lkr_block():
             f'<p>For the 22K standard used in most Sri Lankan jewellery, see <a href="/guides/what-is-916-gold/">what 916 gold means</a> and the <a href="/gold-price/22k/">22K gold price in every currency</a>. To compare with India, see the <a href="/gold-price/inr/">gold rate in India today</a>.</p>')
 
 
-EXTRA = {"usd": _usd_block, "bdt": _bajus_block, "inr": lambda: _national_block("inr"), "pkr": lambda: _national_block("pkr"), "aed": lambda: _national_block("aed"), "try": _try_block, "cad": _cad_block, "aud": _aud_block, "sgd": _sgd_block, "myr": _myr_block, "egp": _egp_block, "ngn": _ngn_block, "php": _php_block, "idr": _idr_block, "lkr": _lkr_block}
+def _hkd_block():
+    """Live per tael table and Hong Kong gold marks for /gold-price/hkd/."""
+    from registry import ref_has, ref_karat_g, money_ref
+    ks = [(24, "999"), (22, "916"), (21, "875"), (18, "750")]
+    pre = ref_has("HKD")
+    rows = "".join(f'<tr><th scope="row">{k}K <small>{m}</small></th><td>{money_ref(ref_karat_g(k), "HKD") if pre else "…"}</td><td>{money_ref(ref_karat_g(k) * 37.429, "HKD") if pre else "…"}</td></tr>' for k, m in ks)
+    return (f'<h2>Gold price per tael (37.429 g) today</h2>'
+            f'<p>One Hong Kong tael is 37.429 grams. The table converts the live per gram price to a tael for each karat. Shop and bank prices per tael add a dealer margin, and jewellery adds a workmanship charge, so compare a quote with the figure for the same karat on the same day.</p>'
+            f'<div class="tbl-wrap"><table class="tbl"><caption>Gold price per gram and per tael in Hong Kong dollars (spot-based)</caption><thead><tr><th scope="col">Karat</th><th scope="col">Per gram</th><th scope="col">Per tael (37.429 g)</th></tr></thead><tbody data-unit-table="HKD" data-unit-g="37.429">{rows}</tbody></table></div>'
+            f'<h2>Gold marks in Hong Kong: 足金 and karats</h2>'
+            f'<p>The Trade Descriptions (Marking) (Gold and Gold Alloy) Order (Cap. 362A) sets the minimum fineness behind each mark on gold sold at retail: 足金 (chuk kam) at least 999 parts per thousand, 22 carat at least 916.6, 18 carat at least 750, 14 carat at least 585 and 9 carat at least 375 (<a href="https://www.wipo.int/wipolex/en/text/187038" rel="noopener" target="_blank">Cap. 362A, WIPO Lex</a>). A 2008 amendment raised the 足金 standard from 990 to 999 (<a href="https://www.legco.gov.hk/yr07-08/english/subleg/negative/ln082-08-e.pdf" rel="noopener" target="_blank">L.N. 82 of 2008</a>). Bars from the old exchange carry a purity of at least 99%, and most are stamped 99.90 or 99.99 (<a href="https://www.lbma.org.uk/wonders-of-gold/items/five-tael-biscuit-bars" rel="noopener" target="_blank">LBMA</a>).</p>'
+            f'<p>For other units, see <a href="/guides/gold-weight-units-around-the-world/">gold weight units around the world</a>. For prices in mainland China, where the market tael is 50 g and gold is quoted per gram, see the <a href="/gold-price/cny/">gold price in China today</a>, and for pure gold in every currency, the <a href="/gold-price/24k/">24K gold price</a>.</p>')
+
+
+EXTRA = {"usd": _usd_block, "bdt": _bajus_block, "inr": lambda: _national_block("inr"), "pkr": lambda: _national_block("pkr"), "aed": lambda: _national_block("aed"), "try": _try_block, "cad": _cad_block, "aud": _aud_block, "sgd": _sgd_block, "myr": _myr_block, "egp": _egp_block, "ngn": _ngn_block, "php": _php_block, "idr": _idr_block, "lkr": _lkr_block, "hkd": _hkd_block}
 
 
 UNITS = {"bdt": "gram and vori", "inr": "gram and 10 grams", "pkr": "tola and 10 grams", "npr": "tola and 10 grams",
@@ -669,6 +685,7 @@ NAT_DESC = {
     "ngn": "Gold price in Nigeria today: live gold per gram in naira from 24K to 9K, how naira prices are set, the CBN gold purchase programme and VAT rules.",
     "php": "Gold price today in the Philippines per gram in pesos for 24K, 22K, 21K (Saudi gold), 18K and 14K, how peso prices are set, BSP buying and pawn value.",
     "lkr": "Gold price in Sri Lanka today per pawn (8 g sovereign) and per gram in rupees for 24K, 22K, 21K and 18K, with a price graph and Sea Street rates.",
+    "hkd": "Gold price in Hong Kong today per tael (37.429 g) and per gram in HKD for 24K chuk kam, 22K and 18K, with the gold marks and a price graph.",
     "idr": "Harga emas hari ini: live gold price in Indonesia per gram in rupiah, Antam Logam Mulia, VAT on jewellery under PMK 48/2023 and PPh 22 rules.",
     "aed": "Gold rate in Dubai today: Dubai Jewellery Group rates per gram for 24K, 22K, 21K and 18K, with VAT, making charges and the live world price.",
 }
