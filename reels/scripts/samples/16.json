@@ -46,7 +46,8 @@
     "expr": "thinking",
     "pose": "think"
    },
-   "say": "Gold sits right below silver on the periodic table. Same family. So why is only one of us yellow?"
+   "say": "Gold sits right below silver on the periodic table. Same family. So why is only one of us yellow?",
+   "hold": 1.1
   },
   {
    "type": "atom",
@@ -125,7 +126,8 @@
     "expr": "surprised",
     "pose": "shrug"
    },
-   "say": "And the twist? Mercury, gold's neighbour. Without relativity, it should melt at 82 degrees. It really melts at minus 39. Liquid!"
+   "say": "And the twist? Mercury, gold's neighbour. Without relativity, it should melt at 82 degrees. It really melts at minus 39. Liquid!",
+   "hold": 0.7
   },
   {
    "type": "story",
