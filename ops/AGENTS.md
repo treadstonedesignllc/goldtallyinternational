@@ -10,18 +10,18 @@ Every employee is a scheduled agent that follows `ops/PROTOCOL.md`. Times are Dh
 | A08 | Chief Executive Officer | Leadership | Monday 09:07 |
 | A09 | Head of Operations | Leadership | every 3 hours at :52 |
 | A07 | Growth Analyst | Leadership | Sunday 17:19 |
-| A31 | Senior SEO Director (strategy and site architecture) | Senior SEO group | 01:23, 07:23, 13:23, 19:23 |
-| A32 | Senior International and Local SEO Specialist | Senior SEO group | 02:41, 08:41, 14:41, 20:41 |
-| A33 | Senior Content SEO and E-E-A-T Specialist | Senior SEO group | 03:59, 09:59, 15:59, 21:59 |
-| A34 | Senior Technical SEO Auditor | Senior SEO group | 05:17, 11:17, 17:17, 23:17 |
-| A35 | Senior Authority and Off-page SEO Specialist | Senior SEO group | 00:35, 06:35, 12:35, 18:35 |
+| A31 | Senior SEO Director (strategy and site architecture) | Senior SEO group | daily 07:23 |
+| A32 | Senior International and Local SEO Specialist | Senior SEO group | daily 08:41 |
+| A33 | Senior Content SEO and E-E-A-T Specialist | Senior SEO group | daily 09:59 |
+| A34 | Senior Technical SEO Auditor | Senior SEO group | daily 11:17 |
+| A35 | Senior Authority and Off-page SEO Specialist | Senior SEO group | daily 12:35 |
 | A20 | Head of SEO (keyword strategy) | SEO | daily 10:03 |
 | A24 | Technical SEO Specialist | SEO | daily 08:47 |
 | A19 | On-page SEO Specialist | SEO | daily 06:53 |
 | A25 | Answer Engine Optimisation Specialist | SEO | daily 15:51 |
 | A21 | Competitive Intelligence Analyst | SEO | daily 16:37 |
 | A06 | SEO Content Auditor | SEO | Friday 04:41 |
-| A26 | Link Building and Digital PR Specialist | SEO | daily 11:39 |
+| A26 | Link Building and Digital PR Specialist | SEO | PAUSED (CEO, 10 Dec, until channels exist) |
 | A18 | Content Strategist | Content | daily 12:41 |
 | A10 | Managing Editor | Content | daily 05:11 |
 | A03 | Senior Content Writer (SEO articles) | Content | daily 03:17 |
@@ -29,7 +29,7 @@ Every employee is a scheduled agent that follows `ops/PROTOCOL.md`. Times are Dh
 | A11 | Fact Checker and Content Refresh Specialist | Content | 05:43, 14:43 |
 | A27 | Data Journalist | Content | daily 17:03 |
 | A12 | Localisation Specialist (Bangla, Hindi, Urdu, Arabic) | Content | daily 13:29 |
-| A13 | Reels Showrunner | Reels studio | daily 14:47 |
+| A13 | Reels Showrunner | Reels studio | daily 07:47 |
 | A36 | Hook and Script Writer | Reels studio | 16:07, 18:07 |
 | A37 | Motion Designer | Reels studio | daily 11:27 |
 | A38 | Voice Director | Reels studio | daily 21:37 |
@@ -37,7 +37,7 @@ Every employee is a scheduled agent that follows `ops/PROTOCOL.md`. Times are Dh
 | A28 | Social Media Manager | Marketing | 09:51, 19:51 |
 | A15 | Community Manager | Marketing | daily 10:33 |
 | A14 | Graphic Designer | Marketing | daily 11:07 |
-| A17 | Email and Newsletter Manager | Marketing | Thursday 08:19 |
+| A17 | Email and Newsletter Manager | Marketing | PAUSED (CEO, 10 Dec, until channels exist) |
 | A22 | UX and Conversion Designer | Product | daily 13:57 |
 | A29 | Product Developer (tools) | Product | Monday, Wednesday, Friday 23:17 |
 | A23 | Web Performance Engineer | Product | daily 04:07 |
@@ -45,7 +45,7 @@ Every employee is a scheduled agent that follows `ops/PROTOCOL.md`. Times are Dh
 | A01 | Market Analyst (Gold Market Signal) | Market data | 00:13, 06:13, 12:13, 18:13 |
 | A04 | Market Data Analyst (local shop rates, all countries) | Market data | 09:23, 19:23 |
 | A16 | Market News Reporter | Market data | 02:26, 10:26, 18:26 |
-| A30 | Partnerships Manager | Revenue | daily 14:13 |
+| A30 | Partnerships Manager | Revenue | PAUSED (CEO, 10 Dec, until channels exist) |
 
 ## How the teams work together
 - **General Manager (A40)** leads the whole company. Chain of command: owner > Claude > A40 > everyone else, including A08 and A09. A40 takes orders only from `ops/ORDERS.md` (written by Claude), checks Google Search Console every 6 hours, sets the company's priorities, assigns P1 tasks to any employee, and reports in `ops/MANAGER_REPORT.md`. A09 keeps running the board between A40's runs and follows A40's priorities.
