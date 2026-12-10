@@ -1,0 +1,220 @@
+{
+  "updated": "2026-12-10T12:21:00Z",
+  "price_note": "Spot gold was at about $3,772 an ounce on Thursday 10 December, down 1.95% on the day, FXStreet reported at 11:04 GMT, after touching a three-week high of $3,853 on Wednesday after the Fed decision.",
+  "fundamental": {
+    "score": -0.5,
+    "confidence": "Medium"
+  },
+  "headline": "Gold holds near $3,770 below Wednesday's three-week high as markets wait for US consumer prices",
+  "summary": "Spot gold was at about $3,772 an ounce on Thursday, down 1.95% on the day, FXStreet reported at 11:04 GMT, after touching $3,853 on Wednesday. The Fed's 0.25 point rate rise and officials' higher projected path for 2027 weigh on gold, and global gold ETFs had US$1.6bn of outflows in November, the World Gold Council reported. Support comes from conflict in the Middle East and from a possible US government shutdown, with funding due to expire after midnight on Friday after the Senate failed to advance its package. Bearish weight is 4 and bullish weight 2 out of 8, a reading of -0.50 with medium confidence. US consumer prices for November at 13:30 GMT today are the next scheduled test; FXStreet reports expectations of 3.7% a year for the headline rate and 2.9% for core.",
+  "factors": [
+    {
+      "name": "US interest rates",
+      "direction": "bearish",
+      "weight": 3,
+      "detail": "The Fed raised its policy rate by 0.25 percentage points to a target range of 4.00% to 4.25% on 9 December. Officials' median projection for the end of 2027 rose to 4.6% from 4.1% in September; 9 of 18 officials projected 0.50 points of rises next year and 8 projected 0.75 points, FXStreet reported. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
+      "source": {
+        "title": "FXStreet: US CPI data expected to moderate in November as markets assess Fed rate outlook",
+        "url": "https://www.fxstreet.com/news/us-cpi-set-to-cool-as-markets-look-beyond-feds-december-rate-hike-202612100930"
+      }
+    },
+    {
+      "name": "The US dollar and Treasury yields",
+      "direction": "neutral",
+      "weight": 2,
+      "detail": "The US dollar index reached a post-Fed high of 105.24, fell to 104.58 and was back near 104.77 on Thursday, while Treasury yields fell after the decision, FXStreet reported. A firmer dollar makes gold dearer for buyers using other currencies, while lower yields reduce the cost of holding gold, so the two pull in opposite directions.",
+      "source": {
+        "title": "FXStreet: Gold slides as Fed signals more rate hikes in 2027, US CPI looms",
+        "url": "https://www.fxstreet.com/news/gold-slides-as-fed-signals-more-rate-hikes-in-2027-us-cpi-looms-202612101104"
+      }
+    },
+    {
+      "name": "Gold ETF flows",
+      "direction": "bearish",
+      "weight": 1,
+      "detail": "Global gold ETFs had outflows of US$1.6bn in November, ending a four-month inflow streak. Holdings fell 21 tonnes to 4,254 tonnes, led by North America (US$1.1bn out) and Europe (US$709mn out), while Indian funds added US$1bn, the World Gold Council reported on 8 December. Fund selling reduces investment demand for gold.",
+      "source": {
+        "title": "World Gold Council: November outflows end buying streak",
+        "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12"
+      }
+    },
+    {
+      "name": "Middle East conflict",
+      "direction": "bullish",
+      "weight": 1,
+      "detail": "Tensions in the Middle East provided a floor for oil, with Brent at $89.77 a barrel at 04:15 GMT on 10 December, though Iran's recent attacks largely avoided oil infrastructure, Reuters reported. Investing.com reported that energy prices linked to the US-Iran war have added to inflation pressure. Conflict risk usually adds to demand for safe assets.",
+      "source": {
+        "title": "Business Recorder (Reuters): Oil little changed, growth in supply exerts downward pressure",
+        "url": "https://www.brecorder.com/news/40452961/oil-little-changed-growth-in-supply-exerts-downward-pressure"
+      }
+    },
+    {
+      "name": "US government funding",
+      "direction": "bullish",
+      "weight": 1,
+      "detail": "The House passed a bill funding federal agencies through 19 March by 344 to 74, but the Senate's own package failed a procedural vote 45 to 50, short of the 60 needed, and current funding expires after midnight on Friday 11 December, Reuters reported. Shutdown risk usually adds to demand for safe assets.",
+      "source": {
+        "title": "The Daily Star (Reuters): US House votes to avert shutdown as Senate fails to advance its own package",
+        "url": "https://www.thedailystar.net/news/world/news/us-house-votes-avert-shutdown-senate-fails-advance-its-own-package-4357416"
+      }
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-10",
+      "title": "Gold trades near $3,772, down 1.95%, as the dollar regains ground before US consumer prices",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/news/gold-slides-as-fed-signals-more-rate-hikes-in-2027-us-cpi-looms-202612101104",
+      "impact": "bearish",
+      "why": "The dollar index was back near 104.77 after a post-Fed high of 105.24; a firmer dollar usually weighs on gold."
+    },
+    {
+      "date": "2026-12-10",
+      "title": "November US inflation expected at 3.7% a year, with core rising to 2.9% from 2.6%",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/news/us-cpi-set-to-cool-as-markets-look-beyond-feds-december-rate-hike-202612100930",
+      "impact": "neutral",
+      "why": "Hotter inflation supports further rate rises, which weigh on gold; cooler inflation eases that pressure."
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Brent steady near $89.77 as Middle East tensions offset rising supply",
+      "source": "Reuters via Business Recorder",
+      "url": "https://www.brecorder.com/news/40452961/oil-little-changed-growth-in-supply-exerts-downward-pressure",
+      "impact": "bullish",
+      "why": "Middle East tensions are holding a floor under oil; conflict risk usually adds to demand for safe assets."
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Spot gold down 1.2% at $3,788.27 at 04:37 GMT as Fed officials project more rises in 2027",
+      "source": "Investing.com",
+      "url": "https://uk.investing.com/news/stock-market-news/gold-prices-mixed-as-fed-signals-further-rate-hikes-investors-await-cpi-data-5028680",
+      "impact": "bearish",
+      "why": "The median projection shows another 0.50 points of rises in 2027; retreating Treasury yields gave some support."
+    },
+    {
+      "date": "2026-12-10",
+      "title": "House passes funding through 19 March; Senate package falls short 45 to 50",
+      "source": "Reuters via The Daily Star",
+      "url": "https://www.thedailystar.net/news/world/news/us-house-votes-avert-shutdown-senate-fails-advance-its-own-package-4357416",
+      "impact": "bullish",
+      "why": "Funding expires after midnight on Friday unless both chambers agree; shutdown risk usually adds to demand for safe assets."
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Fed raises rates by 0.25 points to 4.00% to 4.25%; median end-2027 projection rises to 4.6%",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/news/us-cpi-set-to-cool-as-markets-look-beyond-feds-december-rate-hike-202612100930",
+      "impact": "bearish",
+      "why": "A higher expected rate path raises the cost of holding gold, which pays no interest."
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Global gold ETFs post US$1.6bn of November outflows, ending a four-month inflow streak",
+      "source": "World Gold Council",
+      "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12",
+      "impact": "bearish",
+      "why": "Holdings fell 21 tonnes to 4,254 tonnes, led by North America and Europe."
+    }
+  ],
+  "calendar": [
+    {
+      "when": "2026-12-10T13:30:00Z",
+      "event": "US consumer price index (CPI) for November",
+      "country": "US",
+      "why": "Hotter inflation supports more rate rises; cooler inflation eases pressure on gold.",
+      "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    },
+    {
+      "when": "2026-12-15T13:30:00Z",
+      "event": "US producer price index (PPI) for November",
+      "country": "US",
+      "why": "Producer prices feed into the inflation outlook that shapes Fed rate decisions.",
+      "source": "https://www.bls.gov/schedule/news_release/ppi.htm"
+    },
+    {
+      "when": "2026-12-17T13:30:00Z",
+      "event": "US import and export price indexes for November",
+      "country": "US",
+      "why": "Import prices add to the inflation picture the Fed weighs.",
+      "source": "https://www.bls.gov/schedule/news_release/ximpim.htm"
+    }
+  ],
+  "watch": [
+    "US consumer prices for November at 13:30 GMT on Thursday 10 December; FXStreet reports expectations of 3.7% a year for the headline rate and 2.9% for core.",
+    "Whether the Senate and House agree on government funding before it expires after midnight on Friday 11 December.",
+    "The dollar index near 104.8 after its post-Fed high of 105.24.",
+    "US producer prices on 15 December and import prices on 17 December.",
+    "Middle East tensions and their effect on oil and demand for safe assets."
+  ],
+  "history": [
+    {
+      "updated": "2026-12-06T14:30:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-06T18:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-07T00:20:00Z",
+      "fundamental": 0.17
+    },
+    {
+      "updated": "2026-12-07T06:20:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-07T12:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-07T18:22:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T00:21:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T06:35:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T12:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T18:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-09T00:23:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-09T06:21:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-09T12:21:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-09T18:20:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-10T00:25:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-10T06:22:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-10T12:21:00Z",
+      "fundamental": -0.5
+    }
+  ]
+}

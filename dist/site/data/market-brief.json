@@ -1,102 +1,120 @@
 {
-  "updated": "2026-12-10T06:22:00Z",
-  "price_note": "Spot gold was at $3,788.27 an ounce at 04:37 GMT on Thursday 10 December, down 1.2% on the day, Investing.com reported, after Reuters had it down 1.9% at $3,763.08 at 01:55 GMT as it fell back from a three-week high reached on Wednesday.",
+  "updated": "2026-12-10T12:21:00Z",
+  "price_note": "Spot gold was at about $3,772 an ounce on Thursday 10 December, down 1.95% on the day, FXStreet reported at 11:04 GMT, after touching a three-week high of $3,853 on Wednesday after the Fed decision.",
   "fundamental": {
-    "score": -0.1,
-    "confidence": "Low"
+    "score": -0.5,
+    "confidence": "Medium"
   },
-  "headline": "Gold falls back below $3,800 after the Fed rate rise as markets turn to US consumer prices",
-  "summary": "Spot gold fell 1.2% to $3,788.27 by 04:37 GMT on Thursday, Investing.com reported, after reaching a three-week high on Wednesday, Reuters reported. The Fed raised its target range by 0.25 percentage points to 4.00% to 4.25% and its officials' median projection shows another half point of rises in 2027, MUFG Research reported, which weighs on gold, while the dollar index edged up 0.1% to 104.69 and retreating Treasury yields gave some support. Attacks on shipping around the Strait of Hormuz and a failed Senate vote on government funding ahead of a shutdown deadline later this week add to demand for safe assets. Bearish weight is 3 and bullish weight 2 out of 7, a raw reading of -0.29, moved 0.19 towards zero to -0.10 because FXStreet reports the Fed's firmer outlook was already priced in; confidence is low. US consumer prices for November at 13:30 GMT today are the next scheduled test.",
+  "headline": "Gold holds near $3,770 below Wednesday's three-week high as markets wait for US consumer prices",
+  "summary": "Spot gold was at about $3,772 an ounce on Thursday, down 1.95% on the day, FXStreet reported at 11:04 GMT, after touching $3,853 on Wednesday. The Fed's 0.25 point rate rise and officials' higher projected path for 2027 weigh on gold, and global gold ETFs had US$1.6bn of outflows in November, the World Gold Council reported. Support comes from conflict in the Middle East and from a possible US government shutdown, with funding due to expire after midnight on Friday after the Senate failed to advance its package. Bearish weight is 4 and bullish weight 2 out of 8, a reading of -0.50 with medium confidence. US consumer prices for November at 13:30 GMT today are the next scheduled test; FXStreet reports expectations of 3.7% a year for the headline rate and 2.9% for core.",
   "factors": [
     {
       "name": "US interest rates",
       "direction": "bearish",
       "weight": 3,
-      "detail": "The Fed raised rates by 0.25 percentage points to 4.00% to 4.25% on 9 December. Its officials' median projection shows another 0.50 percentage points of rises in 2027, and 8 of the 18 policymakers projected 0.75 points, MUFG Research reported. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
+      "detail": "The Fed raised its policy rate by 0.25 percentage points to a target range of 4.00% to 4.25% on 9 December. Officials' median projection for the end of 2027 rose to 4.6% from 4.1% in September; 9 of 18 officials projected 0.50 points of rises next year and 8 projected 0.75 points, FXStreet reported. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
       "source": {
-        "title": "MUFG Research: Asia FX Talk, 10 December 2026",
-        "url": "https://www.mufgresearch.com/fx/asia-fx-talk-10-december-2026"
+        "title": "FXStreet: US CPI data expected to moderate in November as markets assess Fed rate outlook",
+        "url": "https://www.fxstreet.com/news/us-cpi-set-to-cool-as-markets-look-beyond-feds-december-rate-hike-202612100930"
       }
     },
     {
       "name": "The US dollar and Treasury yields",
       "direction": "neutral",
       "weight": 2,
-      "detail": "The US dollar index rose 0.1% to 104.69 by 04:37 GMT on 10 December, while retreating Treasury yields gave some support to gold, Investing.com reported. A firmer dollar makes gold dearer for buyers using other currencies, while lower yields reduce the cost of holding gold, so the two pull in opposite directions.",
+      "detail": "The US dollar index reached a post-Fed high of 105.24, fell to 104.58 and was back near 104.77 on Thursday, while Treasury yields fell after the decision, FXStreet reported. A firmer dollar makes gold dearer for buyers using other currencies, while lower yields reduce the cost of holding gold, so the two pull in opposite directions.",
       "source": {
-        "title": "Investing.com: Gold prices mixed as Fed signals further rate hikes, investors await CPI data",
-        "url": "https://ca.investing.com/news/stock-market-news/gold-prices-mixed-as-fed-signals-further-rate-hikes-investors-await-cpi-data-5005673"
+        "title": "FXStreet: Gold slides as Fed signals more rate hikes in 2027, US CPI looms",
+        "url": "https://www.fxstreet.com/news/gold-slides-as-fed-signals-more-rate-hikes-in-2027-us-cpi-looms-202612101104"
       }
     },
     {
-      "name": "Middle East conflict and shipping",
+      "name": "Gold ETF flows",
+      "direction": "bearish",
+      "weight": 1,
+      "detail": "Global gold ETFs had outflows of US$1.6bn in November, ending a four-month inflow streak. Holdings fell 21 tonnes to 4,254 tonnes, led by North America (US$1.1bn out) and Europe (US$709mn out), while Indian funds added US$1bn, the World Gold Council reported on 8 December. Fund selling reduces investment demand for gold.",
+      "source": {
+        "title": "World Gold Council: November outflows end buying streak",
+        "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12"
+      }
+    },
+    {
+      "name": "Middle East conflict",
       "direction": "bullish",
       "weight": 1,
-      "detail": "Concerns over attacks on commercial shipping in the Strait of Hormuz supported oil, with Brent at $91.10 a barrel at 14:10 GMT on 9 December. A Houthi drone struck a gas facility in Khamis Mushait on 8 December and 13 people were injured in a Houthi attack that damaged the Kingdom Tower in Riyadh early on 9 December, Reuters reported. Conflict risk usually adds to demand for safe assets.",
+      "detail": "Tensions in the Middle East provided a floor for oil, with Brent at $89.77 a barrel at 04:15 GMT on 10 December, though Iran's recent attacks largely avoided oil infrastructure, Reuters reported. Investing.com reported that energy prices linked to the US-Iran war have added to inflation pressure. Conflict risk usually adds to demand for safe assets.",
       "source": {
-        "title": "Business Recorder (Reuters): Oil climbs on Hormuz shipping risks",
-        "url": "https://www.brecorder.com/news/40452762/oil-prices-ease-on-us-crude-fuel-inventory-rise"
+        "title": "Business Recorder (Reuters): Oil little changed, growth in supply exerts downward pressure",
+        "url": "https://www.brecorder.com/news/40452961/oil-little-changed-growth-in-supply-exerts-downward-pressure"
       }
     },
     {
       "name": "US government funding",
       "direction": "bullish",
       "weight": 1,
-      "detail": "A Senate procedural vote on a year-end package that would fund federal agencies through 19 March failed to reach the 60 votes needed on 9 December, leaving a shutdown deadline later this week unresolved, Reuters reported. Shutdown risk usually adds to demand for safe assets.",
+      "detail": "The House passed a bill funding federal agencies through 19 March by 344 to 74, but the Senate's own package failed a procedural vote 45 to 50, short of the 60 needed, and current funding expires after midnight on Friday 11 December, Reuters reported. Shutdown risk usually adds to demand for safe assets.",
       "source": {
-        "title": "Investing.com (Reuters): US Senate fails to advance its own government funding bill to avert a shutdown",
-        "url": "https://www.investing.com/news/economy-news/us-senate-fails-to-advance-its-own-government-funding-bill-to-avert-a-shutdown-5077871"
+        "title": "The Daily Star (Reuters): US House votes to avert shutdown as Senate fails to advance its own package",
+        "url": "https://www.thedailystar.net/news/world/news/us-house-votes-avert-shutdown-senate-fails-advance-its-own-package-4357416"
       }
     }
   ],
   "news": [
     {
       "date": "2026-12-10",
-      "title": "Spot gold down 1.2% at $3,788.27 at 04:37 GMT as the dollar edges up before US consumer prices",
-      "source": "Investing.com",
-      "url": "https://ca.investing.com/news/stock-market-news/gold-prices-mixed-as-fed-signals-further-rate-hikes-investors-await-cpi-data-5005673",
-      "impact": "bearish",
-      "why": "The dollar index rose 0.1% to 104.69; retreating Treasury yields gave some support."
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Gold falls nearly 2% from a three-week high as markets weigh the Fed decision",
-      "source": "Reuters via MarketScreener",
-      "url": "https://www.marketscreener.com/news/gold-slips-from-3-week-high-as-markets-assess-fed-decision-ce7850dbdc8bf627",
-      "impact": "bearish",
-      "why": "Spot gold was at $3,763.08 at 01:55 GMT; higher rates make gold, which pays no interest, less attractive."
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Gold gives up $3,800 after touching $3,854; dollar index spiked to 105.24 after the Fed",
+      "title": "Gold trades near $3,772, down 1.95%, as the dollar regains ground before US consumer prices",
       "source": "FXStreet",
-      "url": "https://www.fxstreet.com/analysis/gold-price-forecast-can-us-cpi-inflation-data-revive-xau-usd-bulls-202612100341",
-      "impact": "neutral",
-      "why": "FXStreet reports the Fed's firmer outlook was already priced in; November core CPI is expected at 0.2% for the month."
-    },
-    {
-      "date": "2026-12-09",
-      "title": "Fed raises rates to 4.00% to 4.25%; median projection shows another half point of rises in 2027",
-      "source": "MUFG Research",
-      "url": "https://www.mufgresearch.com/fx/asia-fx-talk-10-december-2026",
+      "url": "https://www.fxstreet.com/news/gold-slides-as-fed-signals-more-rate-hikes-in-2027-us-cpi-looms-202612101104",
       "impact": "bearish",
-      "why": "A higher expected rate path raises the cost of holding gold. The 10-year Treasury yield fell 7 basis points to 4.95%."
+      "why": "The dollar index was back near 104.77 after a post-Fed high of 105.24; a firmer dollar usually weighs on gold."
     },
     {
-      "date": "2026-12-09",
-      "title": "Senate procedural vote on a funding package through 19 March falls short of 60 votes",
-      "source": "Reuters via Investing.com",
-      "url": "https://www.investing.com/news/economy-news/us-senate-fails-to-advance-its-own-government-funding-bill-to-avert-a-shutdown-5077871",
-      "impact": "bullish",
-      "why": "A shutdown deadline later this week is unresolved; shutdown risk usually adds to demand for safe assets."
+      "date": "2026-12-10",
+      "title": "November US inflation expected at 3.7% a year, with core rising to 2.9% from 2.6%",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/news/us-cpi-set-to-cool-as-markets-look-beyond-feds-december-rate-hike-202612100930",
+      "impact": "neutral",
+      "why": "Hotter inflation supports further rate rises, which weigh on gold; cooler inflation eases that pressure."
     },
     {
-      "date": "2026-12-09",
-      "title": "Brent at $91.10 as attacks on Hormuz shipping continue; Houthi attack damages Riyadh's Kingdom Tower",
+      "date": "2026-12-10",
+      "title": "Brent steady near $89.77 as Middle East tensions offset rising supply",
       "source": "Reuters via Business Recorder",
-      "url": "https://www.brecorder.com/news/40452762/oil-prices-ease-on-us-crude-fuel-inventory-rise",
+      "url": "https://www.brecorder.com/news/40452961/oil-little-changed-growth-in-supply-exerts-downward-pressure",
       "impact": "bullish",
-      "why": "Conflict in the Gulf usually supports demand for safe assets."
+      "why": "Middle East tensions are holding a floor under oil; conflict risk usually adds to demand for safe assets."
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Spot gold down 1.2% at $3,788.27 at 04:37 GMT as Fed officials project more rises in 2027",
+      "source": "Investing.com",
+      "url": "https://uk.investing.com/news/stock-market-news/gold-prices-mixed-as-fed-signals-further-rate-hikes-investors-await-cpi-data-5028680",
+      "impact": "bearish",
+      "why": "The median projection shows another 0.50 points of rises in 2027; retreating Treasury yields gave some support."
+    },
+    {
+      "date": "2026-12-10",
+      "title": "House passes funding through 19 March; Senate package falls short 45 to 50",
+      "source": "Reuters via The Daily Star",
+      "url": "https://www.thedailystar.net/news/world/news/us-house-votes-avert-shutdown-senate-fails-advance-its-own-package-4357416",
+      "impact": "bullish",
+      "why": "Funding expires after midnight on Friday unless both chambers agree; shutdown risk usually adds to demand for safe assets."
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Fed raises rates by 0.25 points to 4.00% to 4.25%; median end-2027 projection rises to 4.6%",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/news/us-cpi-set-to-cool-as-markets-look-beyond-feds-december-rate-hike-202612100930",
+      "impact": "bearish",
+      "why": "A higher expected rate path raises the cost of holding gold, which pays no interest."
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Global gold ETFs post US$1.6bn of November outflows, ending a four-month inflow streak",
+      "source": "World Gold Council",
+      "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12",
+      "impact": "bearish",
+      "why": "Holdings fell 21 tonnes to 4,254 tonnes, led by North America and Europe."
     }
   ],
   "calendar": [
@@ -112,36 +130,22 @@
       "event": "US producer price index (PPI) for November",
       "country": "US",
       "why": "Producer prices feed into the inflation outlook that shapes Fed rate decisions.",
-      "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
-    },
-    {
-      "when": "2026-12-16T15:00:00Z",
-      "event": "US employer costs for employee compensation for September",
-      "country": "US",
-      "why": "Labour costs feed into the inflation picture the Fed weighs.",
-      "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+      "source": "https://www.bls.gov/schedule/news_release/ppi.htm"
     },
     {
       "when": "2026-12-17T13:30:00Z",
       "event": "US import and export price indexes for November",
       "country": "US",
       "why": "Import prices add to the inflation picture the Fed weighs.",
-      "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
-    },
-    {
-      "when": "2026-12-18T15:00:00Z",
-      "event": "US state employment and unemployment for November",
-      "country": "US",
-      "why": "Labour market strength shapes how far the Fed is expected to raise rates.",
-      "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+      "source": "https://www.bls.gov/schedule/news_release/ximpim.htm"
     }
   ],
   "watch": [
-    "US consumer prices for November at 13:30 GMT on Thursday 10 December; MUFG Research and FXStreet report expectations of 3.7% a year for the headline rate.",
-    "Whether the Senate agrees on government funding before the shutdown deadline later this week.",
-    "The dollar index near 104.7 and the 10-year Treasury yield near 4.95% after the Fed signalled more rises in 2027.",
+    "US consumer prices for November at 13:30 GMT on Thursday 10 December; FXStreet reports expectations of 3.7% a year for the headline rate and 2.9% for core.",
+    "Whether the Senate and House agree on government funding before it expires after midnight on Friday 11 December.",
+    "The dollar index near 104.8 after its post-Fed high of 105.24.",
     "US producer prices on 15 December and import prices on 17 December.",
-    "Attacks on shipping around the Strait of Hormuz and Houthi strikes on Saudi Arabia."
+    "Middle East tensions and their effect on oil and demand for safe assets."
   ],
   "history": [
     {
@@ -207,6 +211,10 @@
     {
       "updated": "2026-12-10T06:22:00Z",
       "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-10T12:21:00Z",
+      "fundamental": -0.5
     }
   ]
 }
