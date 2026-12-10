@@ -705,6 +705,8 @@ function buildScales(el, sc) {
     "M-10 -70 Q40 -88 80 -60 L60 0 L-30 0Z",
     "M-30 0 L60 0 L80 -60 Q130 -30 120 30 Q60 70 -40 60Z"
   ].map(d => { const g = svgEl("g", {}, s); svgEl("path", { d, fill: "url(#ng2)", stroke: "#8A5E12", "stroke-width": 5 }, g); return g; });
+  o.whole = svgEl("path", { d: "M-120 -60 Q-60 -90 -10 -70 Q40 -88 80 -60 Q130 -30 120 30 Q60 70 -40 60 Q-110 60 -130 10Z", fill: "url(#ng2)", stroke: "#8A5E12", "stroke-width": 5 }, s);
+  o.wshine = svgEl("path", { d: "M-90 -40 Q-50 -64 0 -56", stroke: "#FFF7D6", "stroke-width": 12, fill: "none", "stroke-linecap": "round", opacity: .7 }, s);
   o.too = svgEl("g", { opacity: 0 }, s);
   o.too.innerHTML = '<rect x="600" y="70" width="300" height="90" rx="16" fill="#E5533B" transform="rotate(-8 750 115)"/><text x="750" y="132" text-anchor="middle" font-family="Inter" font-weight="900" font-size="46" fill="#FFFFFF" transform="rotate(-8 750 115)">' + esc(sc.too_label || "TOO HEAVY!") + '</text>';
   o.hammer = svgEl("g", { opacity: 0 }, s);
@@ -723,6 +725,8 @@ function drawScales(o, sc, lt) {
   o.hammer.setAttribute("transform", "translate(560 " + (y0 - 80) + ") rotate(" + (-30 + 30 * hq) + ")");
   const sq = eo(prog(lt, br, .6));
   const offs = [[-70, 10, -12], [0, -50, 6], [80, 20, 12]];
+  const intact = lt < br; o.whole.style.opacity = o.wshine.style.opacity = intact ? 1 : 0; o.pieces.forEach(g => g.style.opacity = intact ? 0 : 1);
+  o.whole.setAttribute("transform", "translate(468 " + y0 + ")"); o.wshine.setAttribute("transform", "translate(468 " + y0 + ")");
   o.pieces.forEach((g, k) => { const [dx, dy, r] = offs[k]; g.setAttribute("transform", "translate(" + (468 + dx * sq) + " " + (y0 + dy * sq) + ") rotate(" + (r * sq) + ")"); });
   o.cnt.style.opacity = eo(prog(lt, br + .3, .4));
 }
