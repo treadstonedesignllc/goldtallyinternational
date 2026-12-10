@@ -1,0 +1,184 @@
+{
+ "id": "draft-2026-12-10-why-gold-is-yellow",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "music": "curious",
+ "title": "Without relativity, gold would look like silver",
+ "lesson": "Gold's heavy nucleus pulls its electrons to more than half the speed of light; relativity makes them act heavier, which narrows the energy gap so gold absorbs blue light and reflects yellow, while silver absorbs only ultraviolet and looks white.",
+ "surprise": "The colour of gold is Einstein's relativity you can see with your own eyes, and the same effect is why mercury is a liquid.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "lab",
+   "camera": "punch",
+   "title": "Without relativity, your gold would look like silver.",
+   "highlight": [
+    "relativity,",
+    "silver."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "confident",
+     "pose": "point"
+    }
+   ],
+   "visual_note": "Tally's own coin face flickers from gold to a cool silver grey on the word 'silver', then snaps back to gold.",
+   "say": "Without Einstein's relativity, the gold on your finger would look like plain silver."
+  },
+  {
+   "type": "story",
+   "setting": "lab",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "visual_note": "A periodic table column slides in beside Tally: Cu, Ag, Au stacked, with Au lighting up gold and Ag staying white on 'below silver'.",
+   "say": "Gold sits right below silver on the periodic table. Same family. So why is only one yellow?"
+  },
+  {
+   "type": "number",
+   "label": "Inside every gold atom",
+   "value": 79,
+   "suffix": " protons",
+   "sub": "Inner electrons move at over half the speed of light",
+   "cue": "79",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "visual_note": "Behind the number, a glowing nucleus with tiny electrons whipping around it, speeding up on 'race'.",
+   "say": "Gold's core holds 79 protons. They pull so hard that its inner electrons race at more than half the speed of light."
+  },
+  {
+   "type": "statement",
+   "kicker": "Einstein's rule",
+   "text": "Near light speed, electrons act heavier.",
+   "highlight": [
+    "heavier."
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "visual_note": "New visual: an electron orbit ring around the nucleus tightens inward on 'huddle', showing the orbit shrinking.",
+   "say": "Here's where Einstein comes in. Near light speed, things act heavier. So gold's electrons huddle closer to the core."
+  },
+  {
+   "type": "compare",
+   "title": "Which light gets swallowed?",
+   "left": {
+    "label": "Silver",
+    "value": "Ultraviolet",
+    "note": "Reflects every colour we see"
+   },
+   "right": {
+    "label": "Gold",
+    "value": "Blue",
+    "note": "Reflects yellow",
+    "win": true
+   },
+   "verdict": "Gold absorbs blue light",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "visual_note": "New visual: a white beam hits a silver bar and bounces back white; then hits a gold bar, the blue part of the beam disappears into it on 'blue' and a warm yellow beam bounces out.",
+   "say": "That changes which light gold can absorb. Silver only absorbs ultraviolet, so it reflects every colour we see. Gold absorbs blue."
+  },
+  {
+   "type": "story",
+   "setting": "lab",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "happy",
+     "pose": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "visual_note": "A small rainbow strip above Tally loses its blue band on 'blue', and the rest blends into a yellow glow around Tally on 'yellow'.",
+   "say": "Take blue out of white light, and what's left looks yellow. That's my glow!"
+  },
+  {
+   "type": "statement",
+   "kicker": "The twist",
+   "text": "Relativity also keeps mercury liquid.",
+   "highlight": [
+    "mercury",
+    "liquid."
+   ],
+   "riser": true,
+   "source": "Calvo et al., Angewandte Chemie, 2013",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "visual_note": "New visual: a thermometer drops from 82 °C to minus 39 °C as a solid silver block beside it melts into a liquid puddle on 'liquid'.",
+   "say": "And the twist? Gold's neighbour, mercury. Without relativity, calculations say it would melt at 82 degrees Celsius. Instead, it's a liquid."
+  },
+  {
+   "type": "story",
+   "setting": "lab",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "confident",
+     "pose": "point",
+     "emote": "idea"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "So when gold glows yellow, you're seeing relativity with your own eyes."
+  },
+  {
+   "type": "end",
+   "line": "Gold is yellow because of relativity",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Gold sits right below silver on the periodic table, yet only gold is yellow. Gold's 79 protons pull its inner electrons to more than half the speed of light, and relativity makes them act heavier. That narrows an energy gap, so gold absorbs blue light and reflects yellow, while silver absorbs only ultraviolet and reflects every colour we see. Without relativity, calculations predict gold would look silvery. The same effect explains mercury: a 2013 study calculated it would melt at about 82 °C without relativity, but it melts at minus 39 °C.",
+ "hashtags": [
+  "#gold",
+  "#science",
+  "#physics",
+  "#chemistry",
+  "#didyouknow",
+  "#goldfacts"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-relativity",
+ "sources": [
+  "Physics FAQ (UC Riverside, J. Baez archive), Why is gold yellow?: a calculation of gold without relativistic effects predicts it to be silvery: https://math.ucr.edu/home/baez/physics/Relativity/SR/gold_color.html",
+  "BBC Science Focus, Dr Mark Lorch, 23 Mar 2018, Why is gold yellow?: electrons at over half the speed of light; silver needs an ultraviolet photon; gold absorbs blue, so we see yellow: https://www.sciencefocus.com/science/why-is-gold-yellow",
+  "ZME Science, Feb 2023, gold colour and relativity: gold's inner electrons at about 58% of the speed of light; silver absorbs ultraviolet, gold absorbs blue: https://www.zmescience.com/feature-post/gold-color-relativity",
+  "Nature Chemistry research highlight on Calvo et al., Angew. Chem. Int. Ed. 2013: relativity lowers mercury's calculated melting point from 82 to minus 23 °C; experimental minus 39 °C: https://www.nature.com/articles/nchem.1722",
+  "Scientific American blog, The Curious Wavefunction: calculated melting point of mercury drops from 355 K to 250 K with relativity: https://www.scientificamerican.com/blog/the-curious-wavefunction/what-does-mercury-being-liquid-at-room-temperature-have-to-do-with-einsteins-theory-of-relativity/",
+  "H. Rzepa, Imperial College London blog, 2014: non-relativistic 355 K (82 °C), relativistic 250 K, experimental 234 K: https://www.ch.ic.ac.uk/rzepa/blog/?p=12715"
+ ]
+}
