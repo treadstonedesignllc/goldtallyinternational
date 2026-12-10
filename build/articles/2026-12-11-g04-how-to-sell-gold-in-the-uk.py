@@ -15,7 +15,7 @@ _rows = [[a, f"{f * 100:.1f}%", money(_gbp * f, "GBP"), money(_gbp * f * 10, "GB
 guide("how-to-sell-gold-in-the-uk", "How to sell gold in the UK: prices, buyers and rules", "Sell gold in the UK",
       "How to sell gold in the UK: hallmarks and carats, working out melt value, comparing buyers, cash and ID rules for dealers, receipts and capital gains tax.",
       "sell", 8, EX + f'''
-<p><strong>To sell gold in the UK, identify the hallmark, weigh each piece in grams, and work out its gold value from today's price before you ask for offers. Then compare quotes from several buyers as a percentage of that value.</strong> A Trading Standards test found local shops offering £40 to £60 for a bracelet that a postal buyer valued at £5.31, so the gap between buyers can be large.</p>
+<p><strong>To sell gold in the UK, identify the hallmark, weigh each piece in grams, and work out its gold value from today's price before you ask for offers. Then compare quotes from several buyers as a percentage of that value.</strong> In a Trading Standards test, a postal buyer offered £5.31 for a bracelet that local shops offered £40 to £60 for, so the gap between buyers can be large.</p>
 <p>This guide covers the selling process. For tax on the sale, see <a href="/guides/how-to-pay-tax-on-selling-gold-in-the-uk/">capital gains tax on gold in the UK</a>.</p>
 
 <h2>Step by step</h2>
