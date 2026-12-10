@@ -73,4 +73,8 @@ jobs:
           git config user.name "Gold Tally Reels"; git config user.email "reels@goldtallyinternational.com"
           mkdir -p /tmp/prev && cp reels/out/*.mp4 reels/out/*.json /tmp/prev/ 2>/dev/null || true
           git checkout --orphan preview-renders && git rm -rq --cached . && rm -rf ./* .github
-          cp /tmp/prev/* . && git add *.mp4 *.json && git commit -qm "Test renders ${{ github.run_id }}" && git push -f origin preview-renders
+          cp /tmp/prev/* . && git add *.mp4 *.json && git commit -qm "Test renders ${{ github.run_id }}"
+          # One branch per script, so reels rendered at the same time never overwrite each other
+          b="render-$(basename '${{ github.event.inputs.date }}' .json)"
+          git push -f origin HEAD:refs/heads/$b
+          git push -f origin preview-renders
