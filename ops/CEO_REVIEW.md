@@ -3,6 +3,7 @@
 The owner wants to run the company without opening Claude. Every morning Claude (as CEO) reviews the whole company, steers the General Manager, and leaves a short brief in the owner's Google Drive.
 
 ## Read
+- First read `ops/CEO_LOG.md`: judge every decision whose date has come (keep, change or reverse it, with the numbers), and add today's decisions to it before finishing. Take decisions every day; never end a session without at least one.
 - `ops/MANAGER_REPORT.md` (A40), `ops/BOARD.md`, every `ops/status/*.md`, `ops/ORDERS.md`, messages and tasks from the last 24 hours, `git log --since="24 hours ago"`.
 - Reels: `reels/pitches/done.md`, `reels/pitches/backlog.md` (unused count), `reels/drafts/READY.md`, newest `reels/scripts/samples/`. In Google Drive, the folder "Gold Tally Reels" (id 1kI06c9bUFhNghNeG97NjZ5e99EQ_vTuH): yesterday's dated folder (Asia/Dhaka) should hold `01` to `07`, each an .mp4 plus a caption doc; note any "NOTE" docs.
 - Search Console: `ops/data/gsc/latest.json`, `history.csv`, `ops/data/gsc-log.md`.
