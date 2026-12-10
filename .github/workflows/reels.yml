@@ -1,13 +1,9 @@
-# Renders the day's reels four times a day: each run builds the scripts whose slot falls in the next six and a half hours,
+# Renders reels on request only (the owner's decision, 10 Dec 2026: Claude builds and checks each episode).
+# Formerly rendered the day's reels four times a day: each run builds the scripts whose slot falls in the next six and a half hours,
 # so prices in a reel are never more than a few hours old. Videos are kept as workflow artifacts until publishing is connected.
 name: Reels
 
 on:
-  schedule:
-    - cron: "30 19 * * *"   # 01:30 Dhaka
-    - cron: "30 1 * * *"    # 07:30 Dhaka
-    - cron: "30 7 * * *"    # 13:30 Dhaka
-    - cron: "30 13 * * *"   # 19:30 Dhaka
   workflow_dispatch:
     inputs:
       date:

@@ -1,3 +1,5 @@
+> **How reels are made now (owner, 10 December 2026):** the studio agents only pitch and draft (`reels/pitches/backlog.md`, `reels/drafts/`, `reels/drafts/READY.md`). Claude builds each episode in the owner's chat, checks it, and uploads it with its caption to Google Drive under "Gold Tally Reels/<date>". The scheduled render is off; renders run only when started by hand.
+
 # Reels
 
 > **Series standard (owner, 9 December 2026):** every reel is an episode of "Tally's gold stories". Read `CHARACTER.md` first: Tally stars in every reel and is the only voice (`series_voice` in voice/voice.json), at most one silent guest, story formula hook > question > beats > twist > payoff > sign-off, 35 to 60 seconds, visuals cued to spoken words, music bed at 9%. Reference episode: `scripts/samples/07.json`. Scene types added: `chain` (nodes with sym, label, cue, state "no"; note, note_cue), `collide` (title, cue), `earth` (mode sink or meteors, cue, coat_cue, label); `number` and others accept `cue`; props accept `pos` left or right. Retired scripts in `scripts/retired/` must not be copied.

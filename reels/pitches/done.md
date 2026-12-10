@@ -1,0 +1,12 @@
+# Episodes already made
+
+- Olympic gold medal is about 1% gold (retired, old format)
+- The gold in your ring is older than Earth
+- All the gold ever mined fits in one cube
+- One ounce of gold can stretch 80 km
+- Your old phone is richer than a gold mine
+- Why gold never rusts (Tutankhamun, aqua regia, Nobel medals)
+- The Welcome Stranger nugget, 3 cm underground
+- These trees grow gold in their leaves
+- Mansa Musa, the king who made gold cheap
+- Why pure gold is 24 karat
