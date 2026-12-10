@@ -231,7 +231,7 @@ def out_path(path):
 # ---------- sitemap lastmod ----------
 # Pages whose visible figures change every day keep the build date. Every other page without its own
 # lastmod keeps the date from the last build until its content changes, so lastmod stays an honest signal.
-LIVE_PREFIXES = ("/gold-price/", "/gold-market-signal/")
+LIVE_PREFIXES = ("/gold-price/", "/gold-market-signal/", "/tools/zakat-on-gold-calculator/")
 _ASSET_HASH = re.compile(r"\b(gt|vault|signal)\.[0-9a-f]{10}\.js")
 
 

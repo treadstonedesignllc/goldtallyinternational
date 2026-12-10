@@ -1,5 +1,5 @@
 """Tool pages and the tools hub."""
-from registry import page, DOMAIN, TOOLS, tool_grid, BRAND, ORG_REF
+from registry import page, DOMAIN, TOOLS, tool_grid, BRAND, ORG_REF, REF, REF_FX, ref_has, money_ref, OZT_G, CURRENCIES
 import art, ui
 from figs import g, money, melt, SPOT
 
@@ -20,15 +20,45 @@ def app_ld(name, path, desc):
             "publisher": ORG_REF}
 
 
-def tool_page(path, name, title, desc, h1, lede, artsvg, tool_html, how, faqs, guides, priority="0.9"):
+def tool_page(path, name, title, desc, h1, lede, artsvg, tool_html, how, faqs, guides, priority="0.9", extra=""):
     rel_guides = "".join(f'<a class="card pagecard" href="{h}" style="text-decoration:none"><h3>{t}</h3><p>{d}</p></a>' for h, t, d in guides)
     body = f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>{h1}</h1><p class="lede">{lede}</p></div><div class="art">{artsvg}</div></div></section>
 <section class="band" style="padding-top:clamp(28px,4vw,48px)"><div class="wrap">{tool_html}</div></section>
-<section class="band band-cream2"><div class="wrap two"><div class="prose">{how}</div>
+{extra}<section class="band band-cream2"><div class="wrap two"><div class="prose">{how}</div>
 <div><h2 style="margin-bottom:12px">Questions</h2>{faq_block(faqs)}</div></div></section>
 <section class="band"><div class="wrap"><div class="sec-head"><div><h2>Related guides</h2></div></div><div class="related">{rel_guides}</div>
 <div class="sec-head mt2"><div><h2>More gold tools</h2></div></div>{tool_grid(lambda x: x, exclude=path)}</div></section>'''
     page(path, title, desc, body, schema=[app_ld(title.split(":")[0], path, desc), faq_ld(faqs)], crumbs=[("/tools/", "Tools"), (None, name)], nav="tools", priority=priority)
+
+
+NISAB_CURS = ("USD", "GBP", "EUR", "CAD", "AUD", "AED", "SAR", "QAR", "KWD", "INR", "PKR", "BDT", "MYR", "SGD", "IDR", "TRY", "EGP", "NGN", "ZAR", "KES")
+
+
+def nisab_today():
+    """Server-rendered gold nisab (85 g and 87.48 g of pure gold) in 20 currencies at the dated reference price.
+    The sentence is fixed text with figures only, so the page key without digits changes only when the text does."""
+    names = {c: n for c, n, _ in CURRENCIES}
+    if REF:
+        g = REF["oz"] / OZT_G
+        rows = "".join(f'<tr><th scope="row"><a href="/gold-price/{c.lower()}/">{names[c]}</a></th><td>{money_ref(g * 85, c, 0)}</td><td>{money_ref(g * 87.48, c, 0)}</td></tr>'
+                       for c in NISAB_CURS if ref_has(c))
+        when = REF["updated"].strftime("%d %B %Y, %H:%M UTC").lstrip("0")
+        fx = f' and exchange rates from <a href="https://www.exchangerate-api.com" rel="noopener">ExchangeRate-API</a> ({REF_FX["updated"].strftime("%d %B %Y").lstrip("0")})' if REF_FX else ""
+        lead = (f'<p><strong>The gold nisab today is about {money_ref(g * 85, "USD", 0)}: the value of 85 grams of pure gold at the last reported spot price of '
+                f'{money_ref(REF["oz"], "USD", 0)} an ounce. Zakat bodies that use 87.48 grams (7.5 tola) put it at about {money_ref(g * 87.48, "USD", 0)}.</strong></p>')
+        table = (f'<div class="tbl-wrap"><table class="tbl"><caption class="sr">Gold nisab in 20 currencies</caption><thead><tr><th scope="col">Currency</th>'
+                 f'<th scope="col">85 g of pure gold</th><th scope="col">87.48 g of pure gold</th></tr></thead><tbody>{rows}</tbody></table></div>'
+                 f'<p class="small">Spot price from the <a href="/gold-market-signal/">Gold Market Signal</a> brief of {when}{fx}. Spot value only, before any dealer margin. '
+                 'The calculator above uses the live price in your currency.</p>')
+    else:
+        lead = '<p><strong>The gold nisab is the value of 85 grams of pure gold at today\'s price, or 87.48 grams (7.5 tola) for zakat bodies that use that figure.</strong> The calculator above shows it in your currency at the live price.</p>'
+        table = ""
+    return f'''<section class="band"><div class="wrap"><div class="prose">
+<h2>Nisab today</h2>{lead}{table}
+<h3>Which nisab figure should I use?</h3>
+<p>Both 85 g and 87.48 g describe the classical 20 mithqal of gold; zakat bodies convert it differently. The silver nisab is 595 g of pure silver, a much lower amount of money; choose Silver in the calculator to see its value today. Many scholars advise the silver nisab when gold is held together with cash and other assets. Our guide <a href="/guides/zakat-on-gold-explained/">zakat on gold explained</a> lists which bodies use which figure. Please confirm the nisab you follow with a scholar you trust.</p>
+</div></div></section>
+'''
 
 
 G = lambda slug, t, d: (f"/guides/{slug}/", t, d)
@@ -82,8 +112,8 @@ tool_page("/tools/jewellery-price-calculator/", "Jewellery Price Calculator", "J
           [G("how-jewellery-prices-are-calculated", "How jewellery prices are calculated", "Every line on the bill, explained."), G("is-gold-cheaper-in-dubai", "Is gold cheaper in Dubai?", "Where the saving comes from."),
            G("22k-vs-24k-gold", "22K vs 24K gold", "Which karat suits jewellery.")])
 
-tool_page("/tools/zakat-on-gold-calculator/", "Zakat on Gold", "Zakat on gold calculator: gold and silver nisab, 2.5%",
-          "Calculate zakat on gold by karat, using the 85 g gold nisab or 595 g silver nisab and the 2.5% rate, with every step of the working shown.",
+tool_page("/tools/zakat-on-gold-calculator/", "Zakat on Gold", "Zakat on gold calculator and today's nisab value",
+          "Calculate zakat on gold by karat at 2.5%, and see today's gold nisab (85 g and 87.48 g) in 20 currencies, with every step of the working shown.",
           "Zakat on gold calculator", "Enter your gold by karat. The calculator finds the pure gold, compares it with the nisab you follow and shows the 2.5% due, step by step.",
           art.art_zakat(), ui.zakat_tool(),
           '''<h2>How it works</h2>
@@ -92,12 +122,13 @@ tool_page("/tools/zakat-on-gold-calculator/", "Zakat on Gold", "Zakat on gold ca
 <li>If the total is at or above the nisab, zakat is 2.5% of the whole total.</li></ol>
 <p>Zakat is due on wealth held at or above the nisab for a full lunar year. Scholars differ on jewellery worn regularly and on which nisab to use. Our guide <a href="/guides/zakat-on-gold-explained/">zakat on gold explained</a> sets out the main views.</p>
 <p class="callout">This calculator does the arithmetic. It is not a religious ruling. Please confirm what applies to you with a trusted scholar.</p>''',
-          [("What is the nisab for gold?", "85 grams of pure gold. The calculator shows its value in your currency today."),
+          [("What is the nisab for gold?", "85 grams of pure gold for many zakat bodies, and 87.48 grams (7.5 tola) for others. Both come from the classical measure of 20 mithqal."),
+           ("What is the nisab value today?", "It is the value of 85 grams (or 87.48 grams) of pure gold at today's price. The table on this page gives both figures in 20 currencies, and the calculator shows the live figure in your currency."),
            ("What is the nisab for silver?", "595 grams of pure silver. Because silver costs far less than gold, the silver nisab is a lower amount of money."),
            ("Is zakat paid on the whole amount or only the part above the nisab?", "On the whole zakatable amount, once it reaches the nisab."),
            ("Does Gold Tally International decide whether my jewellery is zakatable?", "No. Schools of thought differ. Enter the gold that is zakatable according to the guidance you follow.")],
           [G("zakat-on-gold-explained", "Zakat on gold explained", "Nisab, hawl, jewellery and a worked example."), G("tola-to-grams", "Tola to grams", "For weights recorded in tola."),
-           G("gold-hallmarks-explained", "Gold hallmarks explained", "Find the karat of each piece.")])
+           G("gold-hallmarks-explained", "Gold hallmarks explained", "Find the karat of each piece.")], extra=nisab_today())
 
 tool_page("/tools/karat-purity-converter/", "Karat and Purity", "Karat to purity converter: percentage and hallmark",
           "Convert gold karat to percentage purity, hallmark number and value per gram, in either direction, for 9K to 24K and any custom grade.",
