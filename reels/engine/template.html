@@ -265,7 +265,7 @@ const S = R.scenes.map((sc, i) => {
     case "gauge": el = $('<div class="sc"><div class="kicker">' + esc(sc.label || "Gold Market Signal") + '</div><div class="gwrap"><svg viewBox="0 0 860 520"><defs><linearGradient id="ga" x1="0" x2="1"><stop offset="0" stop-color="#E0705F"/><stop offset=".5" stop-color="#C9A24B"/><stop offset="1" stop-color="#4FBF8B"/></linearGradient></defs><path d="M70 430 A360 360 0 0 1 790 430" fill="none" stroke="rgba(247,241,227,.10)" stroke-width="56" stroke-linecap="round"/><path class="garc" d="M70 430 A360 360 0 0 1 790 430" fill="none" stroke="url(#ga)" stroke-width="56" stroke-linecap="round" stroke-dasharray="1131" stroke-dashoffset="1131"/><g class="needle" style="transform-origin:430px 430px"><path d="M422 430 L430 120 L438 430 Z" fill="#F7F1E3"/><circle cx="430" cy="430" r="30" fill="#F0D48A"/></g><text x="70" y="512" fill="#B7AD98" font-size="28" font-family="Inter" text-anchor="middle">Bearish</text><text x="790" y="512" fill="#B7AD98" font-size="28" font-family="Inter" text-anchor="middle">Bullish</text></svg></div><div class="greading">' + esc(sc.reading) + '</div>' + (sc.score_text ? '<div class="gscore">' + esc(sc.score_text) + '</div>' : '') + '</div>'); break;
     case "breakdown": el = $('<div class="sc"><div class="title">' + esc(sc.title) + '</div>' + (sc.total ? '<div class="bdtotal">' + esc(sc.total) + '</div>' : '') + '<div class="bdbar">' + sc.parts.map(p => '<i class="bdseg" style="background:' + (p.color || "#C9A24B") + '"></i>').join("") + '</div>' + sc.parts.map(p => '<div class="bdrow"><i class="bdsw" style="background:' + (p.color || "#C9A24B") + '"></i><div><b>' + esc(p.label) + '</b>' + (p.note ? '<em>' + esc(p.note) + '</em>' : '') + '</div><span>0</span></div>').join("") + '</div>'); break;
     case "chain": el = $(chainHtml(sc)); break;
-    case "collide": case "earth": case "cube": case "wire": case "hammer": case "light": el = $('<div class="sc"><div class="title">' + esc(sc.title) + '</div><div class="vis"></div></div>'); break;
+    case "collide": case "earth": case "cube": case "wire": case "hammer": case "light": case "xray": case "versus": el = $('<div class="sc"><div class="title">' + esc(sc.title) + '</div><div class="vis"></div></div>'); break;
     case "end": el = $('<div class="sc end"><img src="' + LOGO + '" alt=""><div class="line">' + esc(sc.line) + '</div><div class="url">' + esc(sc.url || "goldtallyinternational.com") + '</div><div class="cta">' + esc(sc.cta || "Follow for a new gold fact every day") + '</div></div>'); break;
     default: el = $('<div class="sc"><div class="statement">' + esc(sc.text || "") + '</div></div>');
   }
@@ -275,7 +275,7 @@ const S = R.scenes.map((sc, i) => {
   if (sc.with) { buddy = $('<div class="buddy"></div>'); stage.appendChild(buddy); }
   if (sc.type === "number") { const L = (String(sc.prefix || "") + String(Math.round(sc.value)) + String(sc.suffix || "")).length; if (L > 6) el.querySelector(".num").style.fontSize = Math.max(110, Math.round(196 * 6.5 / L)) + "px"; }
   const arts = [...el.querySelectorAll(".sart .m")];
-  const vis = ({ collide: () => buildCollide(el), earth: () => buildEarth(el, sc), cube: () => buildCube(el, sc), wire: () => buildWire(el, sc), hammer: () => buildHammer(el, sc), light: () => buildLight(el, sc) })[sc.type]?.() || null;
+  const vis = ({ collide: () => buildCollide(el), earth: () => buildEarth(el, sc), cube: () => buildCube(el, sc), wire: () => buildWire(el, sc), hammer: () => buildHammer(el, sc), light: () => buildLight(el, sc), xray: () => buildXray(el, sc), versus: () => buildVersus(el, sc) })[sc.type]?.() || null;
   const nodes = [...el.querySelectorAll(".node")], links = [...el.querySelectorAll(".link i")], cnote = el.querySelector(".chainnote");
   const segs = [...el.querySelectorAll(".bdseg")], bdrows = [...el.querySelectorAll(".bdrow")];
   if (sc.type === "breakdown") { const tot = sc.parts.reduce((n, p) => n + p.grams, 0), full = 936; let w = sc.parts.map(p => Math.max(22, p.grams / tot * full)); const over = w.reduce((a, b) => a + b, 0) - full; const big = w.indexOf(Math.max(...w)); w[big] -= over; sc._w = w; }
@@ -512,6 +512,66 @@ function drawLight(o, sc, lt) {
   o.label.style.opacity = gq; o.label.setAttribute("transform", "translate(0 " + ((1 - gq) * 30) + ")");
 }
 
+function buildXray(el, sc) {
+  const s = svgEl("svg", { viewBox: "0 0 936 760" }, el.querySelector(".vis"));
+  const X = 318, Y = 40, W2 = 300, H = 600;
+  s.innerHTML = '<defs><clipPath id="xclip"><rect id="xcr" x="' + (X + 14) + '" y="' + (Y + 14) + '" width="' + (W2 - 28) + '" height="0" rx="26"/></clipPath><radialGradient id="gsp" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFF2C4"/><stop offset=".4" stop-color="#F0C75A"/><stop offset="1" stop-color="#F0C75A" stop-opacity="0"/></radialGradient></defs>' +
+    '<rect x="' + X + '" y="' + Y + '" width="' + W2 + '" height="' + H + '" rx="40" fill="#1B1E24" stroke="#4A505C" stroke-width="8"/><rect x="' + (X + 14) + '" y="' + (Y + 14) + '" width="' + (W2 - 28) + '" height="' + (H - 28) + '" rx="26" fill="#0B0D12"/><rect x="' + (X + W2 / 2 - 40) + '" y="' + (Y + 24) + '" width="80" height="14" rx="7" fill="#2A2E36"/>';
+  const board = svgEl("g", { "clip-path": "url(#xclip)" }, s);
+  let b = '<rect x="' + (X + 14) + '" y="' + (Y + 14) + '" width="' + (W2 - 28) + '" height="' + (H - 28) + '" fill="#0E3B2E"/>';
+  for (let k = 0; k < 16; k++) { const y = Y + 60 + k * 33; b += '<path d="M' + (X + 30) + ' ' + y + ' L' + (X + 120 + (k * 37) % 90) + ' ' + y + ' L' + (X + 150 + (k * 37) % 90) + ' ' + (y + 18) + ' L' + (X + W2 - 30) + ' ' + (y + 18) + '" stroke="#2FA37A" stroke-width="3" fill="none" opacity=".7"/>'; }
+  b += '<rect x="' + (X + 80) + '" y="' + (Y + 170) + '" width="140" height="120" rx="8" fill="#1A1A1A" stroke="#555" stroke-width="3"/><rect x="' + (X + 60) + '" y="' + (Y + 360) + '" width="80" height="80" rx="6" fill="#1A1A1A"/><rect x="' + (X + 170) + '" y="' + (Y + 380) + '" width="70" height="60" rx="6" fill="#1A1A1A"/>';
+  board.innerHTML = b;
+  const o = { s, X, Y, W2, H, spots: [] };
+  const pts = [];
+  for (let k = 0; k < 10; k++) pts.push([X + 86 + k * 13.5, Y + 164], [X + 86 + k * 13.5, Y + 296]);
+  for (let k = 0; k < 6; k++) pts.push([X + 64 + k * 14, Y + 448], [X + 176 + k * 11, Y + 448]);
+  for (let k = 0; k < 8; k++) pts.push([X + W2 / 2 - 56 + k * 16, Y + H - 40]);
+  pts.push([X + 40, Y + 90], [X + W2 - 40, Y + 90], [X + 40, Y + 520], [X + W2 - 40, Y + 520]);
+  pts.forEach(([x, y]) => { const g = svgEl("g", { "clip-path": "url(#xclip)" }, s); svgEl("circle", { cx: x, cy: y, r: 16, fill: "url(#gsp)" }, g); svgEl("rect", { x: x - 4, y: y - 6, width: 8, height: 12, rx: 2, fill: "#F0C75A" }, g); o.spots.push({ g, y }); });
+  o.clip = s.querySelector("#xcr");
+  o.scan = svgEl("rect", { x: X + 4, width: W2 - 8, height: 10, rx: 5, fill: "#7FE0FF", opacity: 0 }, s);
+  o.scang = svgEl("rect", { x: X + 4, width: W2 - 8, height: 60, fill: "#7FE0FF", opacity: 0 }, s);
+  o.tag = svgEl("g", { opacity: 0 }, s);
+  o.tag.innerHTML = '<rect x="' + (X + W2 + 26) + '" y="' + (Y + 240) + '" width="250" height="110" rx="24" fill="#F0C75A"/><text x="' + (X + W2 + 151) + '" y="' + (Y + 296) + '" text-anchor="middle" font-family="Inter" font-weight="900" font-size="46" fill="#1B120C">' + esc(sc.amount || "24 mg") + '</text><text x="' + (X + W2 + 151) + '" y="' + (Y + 332) + '" text-anchor="middle" font-family="Inter" font-weight="800" font-size="24" fill="#3A280A">' + esc(sc.amount_note || "of gold") + '</text><path d="M' + (X + W2 + 26) + ' ' + (Y + 295) + ' L' + (X + W2 - 20) + ' ' + (Y + 320) + '" stroke="#F0C75A" stroke-width="6"/>';
+  return o;
+}
+function drawXray(o, sc, lt) {
+  const a = cueT(sc, sc.cue, .4), p = eo(prog(lt, a, 1.4)), y = o.Y + 14 + (o.H - 28) * p;
+  o.clip.setAttribute("height", (o.H - 28) * p);
+  o.scan.setAttribute("y", y - 5); o.scang.setAttribute("y", y - 60);
+  o.scan.style.opacity = p > 0 && p < 1 ? .95 : 0; o.scang.style.opacity = p > 0 && p < 1 ? .18 : 0;
+  o.spots.forEach((sp, k) => { const on = y > sp.y; sp.g.style.opacity = on ? (.75 + .25 * Math.sin(lt * 7 + k)) : 0; });
+  const tq = eb(prog(lt, cueT(sc, sc.amount_cue, a + 1.5), .45)); o.tag.style.opacity = clamp(tq * 1.4, 0, 1);
+  o.tag.setAttribute("transform", "translate(" + ((1 - tq) * 60) + " 0)");
+}
+function buildVersus(el, sc) {
+  const s = svgEl("svg", { viewBox: "0 0 936 760" }, el.querySelector(".vis"));
+  const G = 600;
+  s.innerHTML = '<path d="M30 ' + G + ' L906 ' + G + '" stroke="rgba(247,241,227,.3)" stroke-width="4"/>' +
+    // rock pile
+    '<path d="M70 ' + G + ' Q110 520 170 540 Q210 480 270 520 Q330 500 370 ' + G + 'Z" fill="#6B5E52"/><path d="M120 560 l20 -10 M220 530 l18 8 M300 560 l14 -12" stroke="#8C7E70" stroke-width="6" stroke-linecap="round"/>' +
+    // phone pile
+    Array.from({ length: 9 }, (_, k) => { const x = 560 + (k % 4) * 78 + (k > 3 ? 36 : 0) + (k > 7 ? 40 : 0), y = G - 70 - Math.floor(k / 4) * 58, r = (k * 23) % 30 - 15; return '<g transform="rotate(' + r + ' ' + (x + 26) + ' ' + (y + 44) + ')"><rect x="' + x + '" y="' + y + '" width="52" height="92" rx="9" fill="#2A2E36" stroke="#5A606C" stroke-width="4"/><rect x="' + (x + 6) + '" y="' + (y + 8) + '" width="40" height="72" rx="4" fill="#0E1626"/></g>'; }).join("") +
+    '<text x="220" y="' + (G + 50) + '" text-anchor="middle" font-family="Inter" font-weight="800" font-size="30" fill="#F7F1E3">' + esc(sc.left_label || "1 tonne of gold ore") + '</text>' +
+    '<text x="716" y="' + (G + 50) + '" text-anchor="middle" font-family="Inter" font-weight="800" font-size="30" fill="#F7F1E3">' + esc(sc.right_label || "1 tonne of old phones") + '</text>';
+  const o = { s, G };
+  const bar = (x, w) => { const g = svgEl("g", {}, s); const r = svgEl("rect", { x: x - w / 2, width: w, rx: 10, fill: "#F0C75A" }, g); const hl = svgEl("rect", { x: x - w / 2 + 8, width: 12, rx: 6, fill: "#FFF2C4", opacity: .6 }, g); const tx = svgEl("text", { x, "text-anchor": "middle", "font-family": "Inter", "font-weight": 900, "font-size": 58, fill: "#FFE7A0" }, g); return { g, r, hl, tx }; };
+  o.L = bar(220, 90); o.R = bar(716, 120);
+  o.spark = Array.from({ length: 14 }, () => svgEl("path", { d: "M0 -14 L3 -3 L14 0 L3 3 L0 14 L-3 3 L-14 0 L-3 -3Z", fill: "#FFF2C4", opacity: 0 }, s));
+  return o;
+}
+function drawVersus(o, sc, lt) {
+  const G = o.G, top = 470, base = G - 110;
+  const lq = eo(prog(lt, cueT(sc, sc.left_cue, .5), .5)), rq = eo(prog(lt, cueT(sc, sc.right_cue, 2), .9));
+  const setBar = (b, h, label, show, baseY) => { b.r.setAttribute("y", baseY - h); b.r.setAttribute("height", h); b.hl.setAttribute("y", baseY - h + 6); b.hl.setAttribute("height", Math.max(0, h - 12)); b.tx.setAttribute("y", baseY - h - 18); b.tx.textContent = label; b.g.style.opacity = show; };
+  setBar(o.L, 6 * lq, "1×", lq > 0 ? 1 : 0, G - 70);
+  const n = Math.round(1 + 99 * rq);
+  setBar(o.R, Math.max(6, 400 * rq), n + "×", rq > 0 ? 1 : 0, G - 150);
+  const st = cueT(sc, sc.right_cue, 2) + .9;
+  o.spark.forEach((p, k) => { const q = prog(lt, st + (k % 5) * .05, .7), a = k * 2.4, r = 40 + 180 * eo(q); p.setAttribute("transform", "translate(" + (716 + Math.cos(a) * r) + " " + (G - 150 - 400 + Math.sin(a) * r) + ") scale(" + (1 - q) + ")"); p.style.opacity = q > 0 && q < 1 ? 1 - q : 0; });
+}
+
 function render(t) {
   const T = R.duration;
   document.querySelector("#bar i").style.width = (clamp(t / T, 0, 1) * 100) + "%";
@@ -584,7 +644,7 @@ function render(t) {
       else { s.num.parentNode.style.opacity = s.sc.sub_after ? 1 : clamp(wq * 1.5, 0, 1); s.num.parentNode.style.transform = "scale(" + (s.sc.sub_after ? (1 + .1 * (1 - eo(prog(lt, nc - .12, .35)))) : (.6 + .4 * wq)) + ")"; s.num.textContent = fmt(s.sc.value * q, s.sc.decimals || 0, s.sc.prefix, s.sc.suffix); } if (s.sc.sub_after) { const sb = s.el.querySelector(".num-sub"); if (sb) { const sq = eo(prog(lt, nc + .9, .45)); sb.style.opacity = sq; sb.style.transform = "translateY(" + ((1 - sq) * 30) + "px)"; } } const bq = clamp((lt - nc - 1.3) / .3, 0, 1); s.num.style.transform = "scale(" + (1 + .12 * Math.sin(Math.PI * bq)) + ")"; s.num.style.transformOrigin = "0 60%"; }
     if (s.delta) { const q = eb(prog(lt, 1.4, .5)); s.delta.style.opacity = clamp(q, 0, 1); s.delta.style.transform = "scale(" + (.6 + .4 * q) + ")"; }
     if (s.arc) { const f = (clamp(s.sc.score, -2, 2) + 2) / 4; const q = eo(prog(lt, .2, 1.4)); s.arc.style.strokeDashoffset = 1131 * (1 - f * q); const ang = -90 + 180 * f; const nq = eb(prog(lt, .2, 1.6)); s.needle.style.transform = "rotate(" + (-90 + (ang + 90) * nq) + "deg)"; }
-    if (s.vis) ({ collide: drawCollide, earth: drawEarth, cube: drawCube, wire: drawWire, hammer: drawHammer, light: drawLight })[s.sc.type](s.vis, s.sc, lt);
+    if (s.vis) ({ collide: drawCollide, earth: drawEarth, cube: drawCube, wire: drawWire, hammer: drawHammer, light: drawLight, xray: drawXray, versus: drawVersus })[s.sc.type](s.vis, s.sc, lt);
     if (s.nodes && s.nodes.length) {
       const N = s.sc.nodes, times = N.map(n => n.cue ? cueT(s.sc, n.cue, null) : null);
       const first = times[0] != null ? times[0] : .3; let last = first; times.forEach(x => { if (x != null) last = Math.max(last, x); });

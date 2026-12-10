@@ -277,6 +277,13 @@ def sfx_events(script, words):
                 # flags pop when the eased wire passes them; approximate with the eased inverse
                 frac = f["km"] / s["km"]; u = next((k / 200 for k in range(201) if (k / 200) ** 2 * (3 - 2 * k / 200) >= frac - 0.06), 1.0)
                 ev.append((st + a0 + (b0 - a0) * u, "pop"))
+        if t == "xray":
+            ev.append((st + _cue(s, words, s.get("cue"), .4), "riser"))
+            ev.append((st + _cue(s, words, s.get("amount_cue"), 2), "impact"))
+        if t == "versus":
+            ev.append((st + _cue(s, words, s.get("left_cue"), .5), "pop"))
+            ev.append((max(0, st + _cue(s, words, s.get("right_cue"), 2) + .9 - 1.9), "riser"))
+            ev.append((st + _cue(s, words, s.get("right_cue"), 2) + .9, "impact"))
         if t == "light":
             ev.append((st + _cue(s, words, s.get("green_cue"), 2), "ding"))
         if t == "end":
