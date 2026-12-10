@@ -1,0 +1,229 @@
+{
+  "updated": "2026-12-10T00:25:00Z",
+  "price_note": "Spot gold was at about $3,825 an ounce in early Asian trading on Thursday 10 December, FXStreet reported at 23:22 GMT on 9 December, after Reuters had it down 0.8% at $3,726.48 at 19:17 GMT on Wednesday 9 December following the Fed's rate rise.",
+  "fundamental": {
+    "score": 0.0,
+    "confidence": "Low"
+  },
+  "headline": "Fed raises rates to 4.00% to 4.25% and signals more in 2027; gold dips, then trades near $3,825",
+  "summary": "The Fed raised its target range by 0.25 percentage points to 4.00% to 4.25% on Wednesday in a unanimous vote and signalled at least another half point of rises in 2027, Reuters reported. Spot gold fell 0.8% to $3,726.48 after the decision, then traded around $3,825 in early Asian trading on Thursday, FXStreet reported. The rate path and November ETF outflows of $1.6 billion weigh on gold, while net central bank buying of 40 tonnes in October, attacks on Gulf shipping and a US funding deadline at midnight on Friday 11 December support it; the dollar rose to 105.12 as the 10-year yield fell to 4.95%. Bullish and bearish weights are both 4 out of 10, giving a reading of 0.00 with low confidence. US consumer prices for November at 13:30 GMT today are the next scheduled test.",
+  "factors": [
+    {
+      "name": "US interest rates",
+      "direction": "bearish",
+      "weight": 3,
+      "detail": "The Fed raised its target range by 0.25 percentage points to 4.00% to 4.25% on 9 December in a unanimous vote and signalled at least another half point of rises in 2027, with 8 of 18 officials seeing a third quarter point rise, Reuters reported. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
+      "source": {
+        "title": "Kitco (Reuters): Fed unanimously raises rates; Treasury yields pull back",
+        "url": "https://www.kitco.com/news/off-the-wire/2026-12-09/fed-unanimously-raises-rates-treasury-yields-pull-back"
+      }
+    },
+    {
+      "name": "The US dollar and Treasury yields",
+      "direction": "neutral",
+      "weight": 2,
+      "detail": "As Chair Kevin Warsh began his press conference, the dollar index was up 0.4% at 105.12 while the 10-year Treasury yield was down 6 basis points at 4.95% and the 2-year yield down 3 basis points at 4.79%, Reuters reported. A firmer dollar makes gold dearer for buyers using other currencies, while lower yields reduce the cost of holding gold, so the two pulled in opposite directions.",
+      "source": {
+        "title": "Kitco (Reuters): Fed unanimously raises rates; Treasury yields pull back",
+        "url": "https://www.kitco.com/news/off-the-wire/2026-12-09/fed-unanimously-raises-rates-treasury-yields-pull-back"
+      }
+    },
+    {
+      "name": "Gold ETF outflows",
+      "direction": "bearish",
+      "weight": 1,
+      "detail": "Global gold-backed exchange traded funds shed $1.6 billion in November, ending a four-month run of inflows, with North America leading the outflows, Reuters reported, citing the World Gold Council. Outflows reduce investment demand for physical gold.",
+      "source": {
+        "title": "Business Recorder (Reuters): Gold subdued as US Fed rate decision looms",
+        "url": "https://www.brecorder.com/news/40452763/gold-subdued-as-us-fed-rate-decision-looms"
+      }
+    },
+    {
+      "name": "Central bank buying",
+      "direction": "bullish",
+      "weight": 2,
+      "detail": "Central banks added a net 40 tonnes of gold to reserves in October after 61 tonnes in September. China added 26 tonnes and Poland 17 tonnes, while Russia sold 9 tonnes and Kazakhstan 6 tonnes. Steady official buying is a source of demand.",
+      "source": {
+        "title": "World Gold Council: Central bank gold buying marches on in October",
+        "url": "https://www.gold.org/goldhub/gold-focus/2026/12/central-bank-gold-buying-marches-october"
+      }
+    },
+    {
+      "name": "Middle East conflict and shipping",
+      "direction": "bullish",
+      "weight": 1,
+      "detail": "A drone launched by Yemen's Houthis struck a gas facility in the Saudi city of Khamis Mushait on Tuesday 8 December, and attacks on commercial shipping around the Strait of Hormuz continued for a second straight month, Reuters reported. Brent crude was at $90.53 a barrel at 01:09 GMT on 9 December. Conflict risk usually adds to demand for safe assets.",
+      "source": {
+        "title": "Business Recorder (Reuters): Oil edges lower as US crude and fuel inventories rise",
+        "url": "https://www.brecorder.com/news/40452762/oil-edges-lower-as-us-crude-and-fuel-inventories-rise"
+      }
+    },
+    {
+      "name": "US government funding",
+      "direction": "bullish",
+      "weight": 1,
+      "detail": "The House passed a stopgap bill 344 to 74 on 9 December that would fund most agencies through 19 March, but progress stalled in the Senate, where Democrats said they would block a Republican funding package and are negotiating limits on offensive operations against Iran, Bloomberg reported. Funding lapses at midnight on Friday 11 December. Shutdown risk usually adds to demand for safe assets.",
+      "source": {
+        "title": "Bloomberg via Yahoo Finance: House Passes Shutdown Stopgap While Iran War Fight Stalls Senate",
+        "url": "https://finance.yahoo.com/economy/policy/articles/house-passes-shutdown-stopgap-while-183850873.html"
+      }
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-09",
+      "title": "Gold trades around $3,825 in early Asian trading on Thursday as markets turn to US consumer prices",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/news/gold-rebounds-above-3-800-despite-fed-rate-hike-us-cpi-inflation-data-in-focus-202612092322",
+      "impact": "neutral",
+      "why": "Gold recovered its post-decision fall; November CPI is expected at 3.7% a year with core at 2.9%, and the reading can shift expectations for further rate rises."
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Fed raises rates by a quarter point to 4.00% to 4.25% in a 12 to 0 vote and signals more rises in 2027",
+      "source": "Reuters via Kitco",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-09/fed-unanimously-raises-rates-treasury-yields-pull-back",
+      "impact": "bearish",
+      "why": "A higher expected rate path raises the cost of holding gold, which pays no interest."
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Spot gold turns lower after the Fed decision, down 0.8% at $3,726.48 at 19:17 GMT",
+      "source": "Reuters via Kitco",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-09/gold-turns-negative-fed-hikes-rates-signals-more-increases-2027",
+      "impact": "bearish",
+      "why": "Gold had been up about 1% earlier in the session before the signal of further rises in 2027."
+    },
+    {
+      "date": "2026-12-09",
+      "title": "House passes a stopgap to 19 March by 344 to 74 while the Senate stalls over Iran war funding",
+      "source": "Bloomberg via Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/house-passes-shutdown-stopgap-while-183850873.html",
+      "impact": "bullish",
+      "why": "Funding lapses at midnight on Friday 11 December without Senate agreement; shutdown risk usually adds to demand for safe assets."
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Houthi drone hits a Saudi gas facility as attacks on Hormuz shipping run into a second month",
+      "source": "Reuters via Business Recorder",
+      "url": "https://www.brecorder.com/news/40452762/oil-edges-lower-as-us-crude-and-fuel-inventories-rise",
+      "impact": "bullish",
+      "why": "Conflict in the Gulf usually supports demand for safe assets."
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Gold ETFs shed $1.6 billion in November, ending four months of inflows",
+      "source": "Reuters via Business Recorder",
+      "url": "https://www.brecorder.com/news/40452763/gold-subdued-as-us-fed-rate-decision-looms",
+      "impact": "bearish",
+      "why": "Lower investment demand through funds removes one source of buying."
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Central banks add a net 40 tonnes of gold in October, led by China and Poland",
+      "source": "World Gold Council",
+      "url": "https://www.gold.org/goldhub/gold-focus/2026/12/central-bank-gold-buying-marches-october",
+      "impact": "bullish",
+      "why": "Continued official buying adds steady demand."
+    }
+  ],
+  "calendar": [
+    {
+      "when": "2026-12-10T13:30:00Z",
+      "event": "US consumer price index (CPI) for November",
+      "country": "US",
+      "why": "Hotter inflation supports more rate rises; cooler inflation eases pressure on gold.",
+      "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    },
+    {
+      "when": "2026-12-15T13:30:00Z",
+      "event": "US producer price index (PPI) for November",
+      "country": "US",
+      "why": "Producer prices feed into the inflation outlook that shapes Fed rate decisions.",
+      "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    },
+    {
+      "when": "2026-12-16T15:00:00Z",
+      "event": "US employer costs for employee compensation for September",
+      "country": "US",
+      "why": "Labour costs feed into the inflation picture the Fed weighs.",
+      "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    },
+    {
+      "when": "2026-12-17T13:30:00Z",
+      "event": "US import and export price indexes for November",
+      "country": "US",
+      "why": "Import prices add to the inflation picture the Fed weighs.",
+      "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    }
+  ],
+  "watch": [
+    "US consumer prices for November at 13:30 GMT on Thursday 10 December; FXStreet reports expectations of 3.7% a year for the headline rate and 2.9% for core.",
+    "Whether the Senate agrees on government funding before it lapses at midnight on Friday 11 December.",
+    "The dollar index near 105 and the 10-year Treasury yield near 4.95% after the Fed signalled more rises in 2027.",
+    "The European Central Bank and Bank of England decisions on Thursday 17 December, and US producer prices on 15 December.",
+    "Houthi strikes on Saudi Arabia and attacks on shipping around the Strait of Hormuz."
+  ],
+  "history": [
+    {
+      "updated": "2026-12-06T14:30:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-06T18:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-07T00:20:00Z",
+      "fundamental": 0.17
+    },
+    {
+      "updated": "2026-12-07T06:20:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-07T12:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-07T18:22:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T00:21:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T06:35:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T12:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T18:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-09T00:23:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-09T06:21:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-09T12:21:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-09T18:20:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-10T00:25:00Z",
+      "fundamental": 0.0
+    }
+  ]
+}
