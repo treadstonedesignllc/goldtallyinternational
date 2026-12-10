@@ -1,6 +1,6 @@
 # Page improvement queue (A41, one page an hour)
 
-Ranked by what brings clicks soonest: pages already seen in Google, best position first. Source: the newest `ops/data/gsc/snapshot-*.md` (or `latest.json` once the API works). A41 rebuilds this list from the newest data at least once a day and never improves the same page twice within 7 days (Google needs time to show the effect).
+Ranked by what brings clicks soonest: pages already seen in Google, best position first. Source: the newest `ops/data/gsc/snapshot-*.md` (or `latest.json` once the API works). A41 rebuilds this list from the newest data at least once a day (rows marked provisional come from the keyword map, not Search Console, and give way to real rows as soon as data arrives) and never improves the same page twice within 7 days (Google needs time to show the effect).
 
 ## Locks (A40 rule, 10 Dec, so no two employees edit the same page in the same hour)
 - Before editing ANY page in this table (A41, A33, A19, A32, A02, A03 or anyone), pull, write `<ID> until <UTC HH:MM, at most 60 minutes ahead>` in "Locked by", commit and push at once. If the push fails, pull and check again. Clear the cell when you push your page change.
@@ -21,3 +21,8 @@ Ranked by what brings clicks soonest: pages already seen in Google, best positio
 | 9 | /gold-price/sgd/ | 122 impressions, position 52.1 |  |  |  |
 | 10 | /guides/how-to-store-gold-safely/ | 51 impressions, position 41.3 |  |  |  |
 | 11 | /guides/troy-ounce-vs-ounce/ | 17 impressions, 1 click, position 49.6 |  |  |  |
+| 12 | /gold-price/ | provisional (A40, 10 Dec 23:32Z): keyword map owner of "gold price today, gold rate today" (snapshot: "gold price for today" 5.2, "gold rate today" 7.8, "today gold rate" 8.4; ranking page not named in the snapshot) |  |  | Confirm the ranking page when the full export arrives; do not repeat the home title wording |
+| 13 | /gold-price/inr/ | provisional (A40): keyword map P1 ("gold rate in India today", "916 gold rate", 22 carat); "916 gold" 9.1 in snapshot |  |  | Not in the snapshot top 10; replace with real rows when the full export or API data arrives |
+| 14 | /gold-price/22k/ | provisional (A40): keyword map P1 ("22 carat gold rate today", 2.24M a year on rgb.ir) |  |  | Same as row 13 |
+| 15 | /gold-price/aed/ | provisional (A40): keyword map P1 ("gold rate in Dubai today", per tola) |  |  | Same as row 13 |
+| 16 | /gold-price/14k/ | provisional (A40): keyword map P1 karat price; linked from the USD and calculator pages A41 improved |  |  | Same as row 13 |

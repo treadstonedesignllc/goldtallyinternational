@@ -2,6 +2,12 @@
 
 One short entry per run, newest first.
 
+## 2026-12-10T23:32Z (05:32 Dhaka, 11 Dec), A40 run 3
+- latest.json: status "error" 403 again, checked 18:26Z (the 17:05Z slot ran 80 minutes late). The 23:05Z pull had not run by 23:32Z. history.csv still does not exist. No API figures since launch.
+- Change since run 2 (17:34Z): none in the data. Same snapshot (5 to 8 Dec): 87 indexed, 3 clicks, 1,540 impressions, CTR 0.2%, position 34.8. Previous week: none (launched 6 Dec).
+- Work on the findings since run 2: A41 improved 6 queue rows (PHP 17:55Z, USD 18:45Z, 916 19:55Z, 21K 20:55Z, LKR 21:55Z, calculator 22:55Z). Google needs 3 to 7 days: first measure 13 Dec, then 17 Dec.
+- Tasks: queue had 4 rows left (about 4 hours of A41 work); A40 added 5 provisional rows (12 to 16: /gold-price/, INR, 22K, AED, 14K) from the keyword map P1 list, clearly marked, to be replaced by real rows when the full export or API data arrives. Full export still asked from Claude.
+
 ## 2026-12-10T17:34Z (23:34 Dhaka), A40 run 2
 - latest.json: status "error" 403 (robot not a user on the property), checked 12:32Z. The 17:05Z scheduled pull had not started by 17:34Z (GitHub delays scheduled runs; the 11:05Z slot ran at 12:32Z), so latest.json is 5 hours old. history.csv still does not exist. Cause per ORDERS.md: Google's "email not found" bug for new service accounts; Claude retries daily.
 - Real data this run: Claude's manual snapshot (ops/data/gsc/snapshot-2026-12-10.md, data 5 to 8 Dec): 87 indexed, 12 crawled not indexed, sitemap Success (147 discovered); 28 days: 3 clicks, 1,540 impressions, CTR 0.2%, position 34.8, 575 queries, 79 pages with impressions.

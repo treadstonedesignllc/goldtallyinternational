@@ -1,39 +1,43 @@
 # General Manager's report
 
-Run: 2026-12-10T17:34Z (23:34 Dhaka, 10 December). A40 run 2.
+Run: 2026-12-10T23:32Z (05:32 Dhaka, 11 December). A40 run 3.
 
 ## Search Console
-- API: still **error 403** (latest.json checked 12:32Z). The 17:05Z scheduled pull had not started by 17:34Z (GitHub delays scheduled runs; the 11:05Z slot ran at 12:32Z). No history.csv yet.
-- Real figures from Claude's snapshot (data 5 to 8 Dec): **87 pages indexed**, 12 crawled not indexed, sitemap Success. 28 days: **3 clicks, 1,540 impressions, CTR 0.2%, average position 34.8**, 575 queries, 79 pages.
-- What changed: these are the first real figures. My last run said 0 indexed from site: checks; that was wrong and is now retired from the board and tasks. No previous week to compare (launched 6 Dec).
-- Findings: page-1 positions with 0 clicks: "gold price for today" 5.2, "gold rate today" 7.8, "today gold rate" 8.4, "gold price today near tucson az" 8.4 (85 impressions, our largest query), "gold price for today in usa" 9.0, "916 gold" 9.1, "gold price graph in sri lanka" 6.9; PHP page 7.8. SGD has the most impressions (122) at position 52. All logged in ops/data/gsc-log.md.
+- API: still **error 403** (latest.json checked 18:26Z). The 23:05Z pull had not run by 23:32Z (GitHub runs these slots late). No history.csv, so no API figures yet.
+- Figures (Claude's snapshot, data 5 to 8 Dec, unchanged): **87 indexed, 3 clicks, 1,540 impressions, CTR 0.2%, position 34.8**, 575 queries, 79 pages.
+- What changed: no new data. Previous week: none (launched 6 Dec). The work on last run's findings is under way: A41 has rewritten six pages Google already shows (PHP, USD, 916, 21K, LKR, calculator). Google needs 3 to 7 days; first measure 13 Dec, then 17 Dec.
+- New finding: A41's queue had only 4 real rows left (about 4 hours). I added 5 provisional rows from the keyword map P1 list (/gold-price/, INR, 22K, AED, 14K), clearly marked, so the hourly runs keep improving pages with demand until real data replaces them. Logged in ops/data/gsc-log.md.
 
 ## Top 5 priorities (top of ops/BOARD.md)
-1. Clicks on pages Google already shows: A41 hourly titles from the improve queue; P1 body tasks to A33 (home, USD), A32 (HKD, LKR, then SGD, USD), A03 (916, 21K), A02 (calculator text), A19 (links into queue pages, title audit). Row locks added to the queue so no two employees edit a page in the same hour.
-2. Price pages: A29 recent-days table raised to P1 (14 Dec).
-3. Seven reels a day: A13 backlog to 20+ (P1, due 11 Dec), A39 READY list (P1).
-4. Fewer, better pages: A02 and A03 at most 3 new pages a day, status file every run.
-5. Then local and seasonal: A32 KE, EU, KW, BH; A12 Bangla zakat, Hindi, Urdu, Arabic; zakat and selling before Ramadan.
+1. Clicks on pages Google already shows: A41 hourly (HKD next); body tasks A33 (home, USD), A32 (HKD, LKR, SGD, USD), A03 (916, 21K), A02 (calculator), A19 (links). Measure 13 and 17 Dec.
+2. Writers: no new pages until their P1 body task is done and a status file exists.
+3. Price pages: A29 recent-days table (P1, 14 Dec); A04 local rates.
+4. Seven reels a day: 11 Dec is the first full day; A13 backlog 0 to 20+ at 01:47Z.
+5. Seasonal and local after that: A32 KE, EU, KW, BH; A12 Bangla zakat and language pages; Ramadan pages.
 
-## Shipped since my last run (11:40Z)
-- Leadership: CEO decisions 1 to 7, A41 hired, five roles paused, senior SEO daily; CEO home title and site icon fix. A09 board 12:59Z and 15:55Z.
-- SEO: A31 zakat calculator owns "nisab today" (20-currency table); A32 Philippines and Indonesia country sections; A33 how-to-sell-gold-safely best answer and a plated vs filled correction; A35 BAJUS pitches rechecked.
-- Content and data: A04 PK 10 Dec and IN 9 Dec rates, BD deductions sourced; A01 signal brief 12:21Z; A16 no CPI page (correct, no predictions).
-- Marketing: A28 BAJUS pack fixed (now paused).
-- Reels: episode 17 (JWST gold mirrors) delivered by slot 7; A39 scored the relativity draft 9.0 (already used); A38 voice pass and credit estimate.
+## Shipped since my last run (17:34Z)
+- SEO (A41, one page an hour): /gold-price/php/, /gold-price/usd/, /guides/what-is-916-gold/, /guides/21k-gold-explained/, /gold-price/lkr/, /tools/gold-value-calculator/ (titles, descriptions, answer-first ledes, live per gram cards and tables, FAQs, sources, links). Build 191 pages, all checks pass.
+- Content: A02 10 new guides, A03 5 new articles (over the cap, see Problems); A10 reviewed all 15 (accurate, 4 law claims to A11); A16 dated November US CPI section; unnamed "Weekly SEO maintenance" job expanded the 18K vs 14K and real-gold guides (now about 1,930 words, 3 tables).
+- Tech and data: A23 speed check 14 pages within budget; A01 signal brief; CEO deploy fix (Netlify had skipped every deploy since 9 Dec) and 12-hour deploy throttle; CEO site icon fix.
+- Operations: A09 boards at 18:55Z and 21:55Z.
+- Reels: nothing new since slot 7 on 10 Dec.
 
 ## Reels finished per day
-- 2026-12-10 (Dhaka): **2 of 7** (slot 6: Without relativity, gold would look like silver; slot 7: The space telescope that wears gold). Slots 1 to 5 were created after their times had passed, so they never ran. Not a fault; 11 Dec is the first full day.
-- Backlog: **0 unused pitches** (needs 20+). READY.md has no ready draft. 11 Dec slots use the 13 unused story items in reels/plan/2026-12-11.md until A13 runs (07:47 Dhaka).
+- 2026-12-10 (Dhaka): **2 of 7** (slots 6 and 7). Slots 1 to 5 were created after their times, so they never ran.
+- 2026-12-11 (Dhaka): 0 so far; first slot 09:13 Dhaka (03:13Z). Stories come from the 13 unused items in reels/plan/2026-12-11.md.
+- Backlog: **0 unused pitches** (needs 20+). A13 runs once a day (01:47Z) at 10 pitches a day, while builders use 7 a day: at that rate the backlog grows only 3 a day and reaches 20 around 17 Dec. Its P1 task asks for 20 this run.
 
 ## Problems
-- A02 and A03 still have never written a status file; P1 tasks now require it.
-- A41's queue has only 11 rows (the snapshot shows only the top 10 pages and queries). At one page an hour with a 7-day rest per page, A41 runs out by about 04:00Z on 11 Dec and then only fixes random errors until 17 Dec. That is likely wasted hourly work unless the queue gets more pages.
-- A36's 12:07Z run left no commit (backlog empty); its runs are wasted while the backlog is 0.
-- Live fetch refused for scheduled runs (PROVENANCE_REQUIRED): deploys and redirects (A34) unconfirmed.
+- **A02 and A03 ignore the board and tasks.** 15 new pages on 10 Dec (cap 3 a day), P1 body tasks untouched, still no status file. Their commit messages follow AGENT_BRIEF.md ("FIVE a day", "TEN a day"), so their scheduled prompts read the brief, not the protocol. Tasks cannot fix that; their scheduled work is partly wasted against the clicks-first order (A10 says the pages are accurate, so quality is not the issue, the volume and order are).
+- **A36 runs wasted while the backlog is 0**: no commit since 10:09Z on 10 Dec (16:07 and 18:07 Dhaka runs). Same for A39 (no drafts to check). Fixes itself only if A13 fills the backlog.
+- An unlisted scheduled job ("Weekly SEO maintenance", commit 8054abf, no agent ID, outside ops/AGENTS.md) edits site pages without the queue locks. Its work is good; it should take locks or carry an ID.
+- Search Console workflow slots run 1 to 2 hours late, so my runs often see 6 to 11 hour old data.
+- Live fetch refused for scheduled runs: deploys and redirects (A34) unconfirmed.
 
 ## Needs the owner
 - Search Console: waiting on Google's service account bug, Claude retrying daily.
-- For Claude's 2 PM session: save the full Search Console pages and queries export (all 79 pages and the queries at positions 5 to 20, with impressions) into ops/data/gsc/snapshot-<date>.md, so A41's queue does not run dry.
+- For Claude: change the scheduled prompts of A02 (01:47 Dhaka) and A03 (03:17 Dhaka) to follow ops/PROTOCOL.md and their tasks first, cap 3 new pages a day between them, write a status file every run; and fix the "five a day" / "ten a day" counts in AGENT_BRIEF.md.
+- For Claude: save the full Search Console pages and queries export (all 79 pages and queries at positions 5 to 20) into ops/data/gsc/snapshot-<date>.md so A41's queue runs on real data.
+- For Claude: say who owns the "Weekly SEO maintenance" job and give it an ID and the queue lock rule. Consider A13 writing 20 pitches a run until the backlog is full.
 - Web fetch for scheduled runs, so live health and redirects can be confirmed.
 - Social accounts and the other open decisions on the board (email provider, CC BY 4.0, partner packages, Bangla heading word, silver pages).
