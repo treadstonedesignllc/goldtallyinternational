@@ -1,5 +1,5 @@
 """Tool pages and the tools hub."""
-from registry import page, DOMAIN, TOOLS, tool_grid, BRAND, ORG_REF, REF, REF_FX, ref_has, money_ref, OZT_G, CURRENCIES
+from registry import page, DOMAIN, TOOLS, tool_grid, BRAND, ORG_REF, REF, REF_FX, ref_has, money_ref, OZT_G, CURRENCIES, PURITY, ref_karat_g
 import art, ui
 from figs import g, money, melt, SPOT
 
@@ -63,22 +63,41 @@ def nisab_today():
 
 G = lambda slug, t, d: (f"/guides/{slug}/", t, d)
 
-tool_page("/tools/gold-value-calculator/", "Gold Value Calculator", "Gold value calculator: what your gold is worth today",
-          "Enter weight and karat to see the melt value of your gold in 36 currencies, with the formula shown and a guide to what buyers pay.",
-          "Gold value calculator", "Enter the weight and karat to see the melt value of your gold, the pure gold inside it, and what a buyer's percentage offer is really worth.",
+def value_today():
+    """Server-rendered melt value per gram and per 10 g by karat at the dated reference price (USD)."""
+    if not REF:
+        return ""
+    ks = (24, 22, 21, 18, 14, 10, 9)
+    rows = "".join(f'<tr><th scope="row">{k}K</th><td>{PURITY[k] * 100:.2f}%</td><td>{money_ref(ref_karat_g(k))}</td><td>{money_ref(ref_karat_g(k) * 10)}</td></tr>' for k in ks)
+    when = REF["updated"].strftime("%d %B %Y, %H:%M UTC").lstrip("0")
+    return f'''<section class="band"><div class="wrap"><div class="prose">
+<h2>What gold is worth per gram today, by karat</h2>
+<p><strong>At the last reported spot price of {money_ref(REF["oz"], "USD", 2)} an ounce, 1 gram of 24K gold is worth {money_ref(ref_karat_g(24))}, 1 gram of 22K {money_ref(ref_karat_g(22))}, 1 gram of 18K {money_ref(ref_karat_g(18))} and 1 gram of 14K {money_ref(ref_karat_g(14))} as metal.</strong></p>
+<div class="tbl-wrap"><table class="tbl"><caption>Melt value of gold by karat in US dollars (spot value, {when})</caption><thead><tr><th scope="col">Karat</th><th scope="col">Pure gold</th><th scope="col">1 gram</th><th scope="col">10 grams</th></tr></thead><tbody>{rows}</tbody></table></div>
+<p class="small">Spot price from the <a href="/gold-market-signal/">Gold Market Signal</a> brief of {when}. Spot value only, before any buyer's deduction. Purity figures are the legal fineness of each karat, listed on our <a href="/guides/gold-facts-and-figures/">gold facts and figures</a> page. The calculator above uses the live price in your currency.</p>
+</div></div></section>
+'''
+
+
+tool_page("/tools/gold-value-calculator/", "Gold Value Calculator", "Gold Value Calculator: How Much Is My Gold Worth Today?",
+          "How much is your gold worth? Enter the weight in grams, tola or ounces and the karat to see its melt value at the live price and what a buyer pays.",
+          "Gold value calculator: how much is your gold worth?", "Enter the weight and karat to see what your gold is worth as metal at the live price, in 36 currencies. The rule is simple: weight in grams × purity × the price of 1 gram of pure gold, so 10 g of 14K gold holds 5.85 g of pure gold.",
           art.art_value(), ui.value_tool("v", heading=False),
           f'''<h2>How the value is calculated</h2>
 <p><strong>Melt value = weight in grams × purity × spot price per gram of pure gold.</strong></p>
 <p>Purity comes from the karat: 24K is calculated as pure gold, 22K as 91.67%, 21K as 87.5%, 18K as 75%, 14K as 58.5%, 10K as 41.7% and 9K as 37.5%. Weights in tola, troy ounces, pennyweight or kilos are converted to grams first.</p>
 <p>Example: 10 g of 14K gold at an example spot price of {money(SPOT)} per ounce: 10 × 0.585 × {money(g())} = {money(melt(10, 14))}.</p>
 <h2>Melt value is not the offer</h2>
-<p>Melt value is the value of the metal at the international price. Buyers deduct refining costs and their margin, so offers are lower. Move the slider to the percentage a buyer quotes and the calculator shows what you would receive.</p>''',
-          [("What is melt value?", "The value of the pure gold in an item at the current spot price, before any buyer's deductions."),
+<p>Melt value is the value of the metal at the international price. Buyers deduct refining costs and their margin, so offers are lower. Move the slider to the percentage a buyer quotes and the calculator shows what you would receive. Our guide <a href="/guides/how-to-sell-gold-safely/">how to sell gold safely</a> explains how to compare offers.</p>
+<h2>Check the weight and karat first</h2>
+<p>The result is only as good as the two figures you enter. Weigh the piece in grams on a scale that reads to 0.01 g, and read the karat from its hallmark: 585 means 14K, 750 means 18K and 916 means 22K. Our guide <a href="/guides/how-to-calculate-gold-value-at-home/">how to calculate gold value at home</a> walks through both steps, and the <a href="/gold-price/14k/">14K gold price page</a> shows today's rate per gram in every currency.</p>''',
+          [("How much is my gold worth?", "Multiply its weight in grams by its purity and by today's price of 1 gram of pure gold. That is its melt value. A buyer pays a percentage of melt value after deducting refining costs and margin, so ask for that percentage before you sell."),
+           ("What is melt value?", "The value of the pure gold in an item at the current spot price, before any buyer's deductions."),
            ("Why does the calculator use grams?", "The spot price is set per troy ounce, and dividing by 31.1034768 gives the price per gram. Grams are the most precise unit for jewellery, and every other unit converts from them."),
            ("How accurate is the result?", "As accurate as the weight and karat you enter and the price feed. Results are calculated before rounding. A buyer's own test may find a slightly different purity."),
            ("Does it include stones?", "No. Weigh gold without stones where you can. Stones are valued separately, if at all.")],
           [G("how-much-is-a-14k-gold-chain-worth", "How much is a 14K chain worth?", "Melt value, deductions and how to get a better offer."),
-           G("how-to-sell-gold-safely", "How to sell gold safely", "Eight steps to a fair price."), G("gold-hallmarks-explained", "Gold hallmarks explained", "Read the stamp before you weigh.")], "1.0")
+           G("how-to-sell-gold-safely", "How to sell gold safely", "Eight steps to a fair price."), G("gold-hallmarks-explained", "Gold hallmarks explained", "Read the stamp before you weigh.")], "1.0", extra=value_today())
 
 tool_page("/tools/gold-unit-converter/", "Unit Converter", "Gold unit converter: grams, ounces, tola, vori, tael",
           "Convert gold weights between grams, troy ounces, tola, pennyweight, kilograms and tael, and see the value at any karat.",
