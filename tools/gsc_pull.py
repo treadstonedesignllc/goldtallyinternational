@@ -1,7 +1,8 @@
 """Pull Google Search Console data for www.goldtallyinternational.com into ops/data/gsc/.
 
-Runs in GitHub Actions every 6 hours (.github/workflows/search-console.yml). The key lives only in the
-GitHub secret GSC_SERVICE_ACCOUNT_JSON; agents never see or handle it. Read-only scope.
+Runs in GitHub Actions every 6 hours (.github/workflows/search-console.yml). Keyless: the workflow signs in
+with Workload Identity Federation and acts as gsc-reader@gold-tally-search-console.iam.gserviceaccount.com
+(a Restricted Search Console user). No key exists anywhere. Read-only scope.
 Writes:
   ops/data/gsc/latest.json   everything from the latest pull (totals by day, top queries, pages, countries, devices, sitemaps)
   ops/data/gsc/history.csv   one row per day: date, clicks, impressions, ctr, position (kept forever)
@@ -17,17 +18,14 @@ now = dt.datetime.now(dt.timezone.utc)
 def write_latest(obj):
     (OUT / "latest.json").write_text(json.dumps(obj, indent=1, ensure_ascii=False) + "\n")
 
-raw = os.environ.get("GSC_SERVICE_ACCOUNT_JSON", "").strip()
-if not raw:
-    write_latest({"status": "not_connected", "checked_at": now.strftime("%Y-%m-%dT%H:%MZ"),
-                  "note": "Search Console is not connected yet: the GitHub secret GSC_SERVICE_ACCOUNT_JSON is missing. See ops/SEARCH_CONSOLE.md."})
-    print("not connected"); sys.exit(0)
-
-from google.oauth2 import service_account
+import google.auth
 from google.auth.transport.requests import AuthorizedSession
-
-creds = service_account.Credentials.from_service_account_info(
-    json.loads(raw), scopes=["https://www.googleapis.com/auth/webmasters.readonly"])
+try:
+    creds, _ = google.auth.default(scopes=["https://www.googleapis.com/auth/webmasters.readonly"])
+except Exception as e:
+    write_latest({"status": "not_connected", "checked_at": now.strftime("%Y-%m-%dT%H:%MZ"),
+                  "note": f"No Google sign-in available in this run ({type(e).__name__}). See ops/SEARCH_CONSOLE.md."})
+    print("not connected"); sys.exit(0)
 s = AuthorizedSession(creds)
 enc = "https%3A%2F%2Fwww.goldtallyinternational.com%2F"
 base = f"https://www.googleapis.com/webmasters/v3/sites/{enc}"
