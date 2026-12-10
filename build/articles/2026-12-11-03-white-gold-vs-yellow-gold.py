@@ -18,7 +18,7 @@ guide("white-gold-vs-yellow-gold", "White gold vs yellow gold: purity, value and
 {tbl(["Example alloy", "Gold", "Other metals", "Character"], [
     ["18K palladium white gold", "75%", "25% palladium", "Soft white"],
     ["18K nickel white gold", "75%", "16.3% nickel, 3.7% copper, 5% zinc", "Hard white"],
-    ["10K nickel white gold", "41%", "59% nickel (as given by CAMEO)", "Hard white"],
+    ["10K nickel white gold", "41% as given by CAMEO (10K is 41.7% gold by standard)", "59% nickel (as given by CAMEO)", "Hard white"],
 ], "Example white gold alloy compositions from the CAMEO database")}
 <p>CAMEO describes the palladium alloy as soft and the nickel alloy as hard. Many white alloys still have a faint warm tint, which is where rhodium comes in.</p>
 
