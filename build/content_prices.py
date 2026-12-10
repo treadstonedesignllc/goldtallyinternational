@@ -277,18 +277,28 @@ CUR_PAGES += [
       "Buy from licensed dealers and ask for a written receipt showing weight, karat and price.",
       "Use the melt value to judge any offer when selling."],
      [("How do I check a gold price in Kenya?", "Multiply the weight in grams by the price per gram for the karat shown above, then compare dealers' quotes with that figure.")]),
-    ("php", "PHP", "Philippine pesos", "Gold price in the Philippines today (PHP)", "Gold price in the Philippines today",
+    ("php", "PHP", "Philippine pesos", "Gold price in the Philippines today: per gram in pesos", "Gold price in the Philippines today (per gram in pesos)",
      "Gold per gram in Philippine pesos for 24K, 21K, 18K and 14K, with history.",
-     ["18K and 14K are common in local jewellery shops. 21K pieces bought in the Gulf, often called Saudi gold, are popular with families of overseas workers.",
-      "Pawnshops are a major part of the gold market and lend against gold content, so know the karat and weight of each piece.",
-      "Compare pawn appraisals with the melt value at today's price."],
-     [("What is Saudi gold?", "A local name for 21K gold jewellery, often bought in Saudi Arabia and the Gulf.")]),
-    ("idr", "IDR", "Indonesian rupiah", "Gold price in Indonesia today (IDR)", "Gold price in Indonesia today",
+     ["<strong>The gold price in the Philippines is the world price converted to pesos: no Philippine body publishes a daily retail gold rate for shops.</strong> Jewellers, pawnshops and gold buyers quote per gram for each karat and set their own margin, so quotes on the same day differ. The peso to dollar rate moves the local price as much as the world price does.",
+      "<strong>The Bangko Sentral ng Pilipinas (BSP) is the main official buyer of locally mined gold.</strong> According to a BSP Senior Assistant Governor writing for the London Bullion Market Association, the BSP sets its daily gold rates from quotes by selected LBMA market makers, pays small-scale miners in pesos at the day's official peso to dollar rate, and refines the gold into London Good Delivery bars at its own LBMA-accredited refinery in Quezon City (<a href='https://www.lbma.org.uk/alchemist/issue-96/the-bangko-sentral-ng-pilipinas-and-gold' rel='noopener' target='_blank'>LBMA Alchemist, issue 96, 2019</a>). Sellers at a BSP buying station receive 99% of the value on the day and the rest after the final assay in Manila (<a href='https://mirror.pia.gov.ph/news/2021/07/08/zero-tax-on-selling-gold-at-bsp' rel='noopener' target='_blank'>Philippine Information Agency, 7 July 2021</a>).",
+      "<strong>Tax on miners' gold sold to the BSP.</strong> Republic Act No. 11256, approved on 29 March 2019, amended Sections 32 and 151 of the National Internal Revenue Code so that gold sold, or eventually sold, to the BSP by registered small-scale miners and accredited traders is exempt from income tax and excise tax (<a href='https://legacy.senate.gov.ph/republic_acts/ra%2011256.pdf' rel='noopener' target='_blank'>RA 11256, Senate of the Philippines</a>). Before the law, sellers had 2% excise tax and 5% withholding tax deducted. The law does not cover jewellery bought in shops; ask for an official receipt that shows the karat, weight and price, and confirm any tax on your purchase with the Bureau of Internal Revenue.",
+      "<strong>Pawnshops are part of the gold market.</strong> They lend against gold jewellery and some also buy gold. In 2024 the pawnshop chain Cebuana Lhuillier was accredited by the BSP as a gold buyer in mining areas; its tellers weigh the gold, test it with an assay gun and pay a per gram price close to the central bank's (<a href='https://www.planetgold.org/could-pawn-shops-be-missing-link-philippine-small-scale-gold-supply-chain' rel='noopener' target='_blank'>planetGOLD, 7 October 2024</a>). A pawn loan is a share of the appraised gold value, so know the karat and weight of each piece and compare the appraisal with the gold value at today's price.",
+      "18K and 14K are common in local jewellery shops. 21K pieces bought in the Gulf, often called Saudi gold, are popular with families of overseas workers."],
+     [("Who sets the gold price in the Philippines?", "No single body sets shop prices. Sellers price gold per gram from the world price converted at the peso to dollar rate, then add their margin. The BSP sets daily rates for the gold it buys from miners, based on quotes from LBMA market makers."),
+      ("Is gold sold to the BSP tax-free?", "Yes, for registered small-scale miners and accredited traders. RA 11256 (2019) exempts their gold sales to the BSP from income tax and excise tax. It does not change the tax on jewellery sold in shops."),
+      ("What is Saudi gold?", "A local name for 21K gold jewellery, 87.5% gold, often bought in Saudi Arabia and the Gulf. Its gold value is the weight in grams times 0.875 times the 24K price per gram."),
+      ("How much will a pawnshop lend on my gold?", "A pawnshop appraises the karat and weight and lends a share of that value. Work out the gold value first: weight in grams times the purity times today's 24K price per gram, then compare each offer with it.")]),
+    ("idr", "IDR", "Indonesian rupiah", "Harga emas hari ini: gold price in Indonesia per gram", "Gold price in Indonesia today (harga emas per gram)",
      "Gold per gram in Indonesian rupiah for 24K, 22K and 18K, with history.",
-     ["Antam's Logam Mulia bars are the best-known 24K gold product in Indonesia and are sold in sizes from half a gram upward.",
-      "Jewellery purity is often described as a percentage, such as 75% for 18K.",
-      "Dealers publish buying and selling prices; the difference between them is the spread."],
-     [("What is Logam Mulia?", "Gold bars produced by Antam, Indonesia's state mining company.")]),
+     ["<strong>Gold in Indonesia is priced per gram in rupiah, and the best-known reference is the daily price of Antam's Logam Mulia bars.</strong> Antam, the state mining company, publishes its own selling and buyback prices for 24K bars, and other sellers set their own. Jewellery is priced from its gold content (kadar) and a workmanship charge, and shops buy back at less than the gold value.",
+      "Jewellery purity is often given as a percentage, such as 75% for 18K, and 24K bars are 99.99% gold. The board above shows the gold value per gram by karat; to value a piece marked as a percentage, multiply its weight by that percentage and by the 24K price per gram.",
+      "<strong>VAT on gold jewellery.</strong> Under Finance Minister Regulation PMK 48/2023, in force from 1 May 2023, gold jewellery carries VAT at a set effective rate rather than the full rate: 1.1% when a trader (pedagang) sells to a final consumer, or 1.65% if the trader holds no tax invoice for the piece, and 1.65% when a manufacturer (pabrikan) sells to a final consumer (<a href='https://news.ddtc.co.id/berita/nasional/1794039/emas-perhiasan-kena-ppn-besaran-tertentu-begini-perincian-tarifnya' rel='noopener' target='_blank'>DDTCNews, 30 April 2023</a>). Confirm the current rate with the Directorate General of Taxes (DJP).",
+      "<strong>Income tax (PPh 22) does not apply to consumers.</strong> PMK 51/2025 and PMK 52/2025, the second amendment to PMK 48/2023, took effect on 1 August 2025 (<a href='https://jdih.kemenkeu.go.id/dok/pmk-52-tahun-2025/overview' rel='noopener' target='_blank'>Ministry of Finance JDIH</a>). Sellers of jewellery and gold bars do not collect PPh 22 when they sell to final consumers; the 0.25% collection applies to business buyers. When a final consumer sells gold bars to a bullion bank (LJK Bank Emas), nothing is collected up to Rp10 million, and 0.25% is collected above that (<a href='https://news.ddtc.co.id/berita/nasional/1812657/djp-jamin-masyarakat-yang-beli-emas-tidak-dipungut-pph-pasal-22' rel='noopener' target='_blank'>DDTCNews, 4 August 2025</a>; <a href='https://pegadaian.co.id/artikel/berita/pajak-emas-tidak-dikenakan-pada-konsumen-akhir' rel='noopener' target='_blank'>Pegadaian</a>)."],
+     [("What is Logam Mulia?", "Gold bars produced by Antam, Indonesia's state mining company. Antam publishes daily selling and buyback prices for them."),
+      ("Is there VAT on gold jewellery in Indonesia?", "Yes, at a set effective rate under PMK 48/2023: 1.1% when a trader sells to a final consumer (1.65% without a tax invoice for the piece) and 1.65% when a manufacturer sells to a final consumer. Confirm the current rate with the DJP."),
+      ("Do I pay 0.25% tax when I buy gold in Indonesia?", "Not as a final consumer. Since 1 August 2025, under PMK 52/2025, PPh 22 is not collected on sales of jewellery or gold bars to final consumers. The 0.25% applies to business buyers."),
+      ("Is there tax when I sell gold bars to a bullion bank?", "For a final consumer, none up to Rp10 million per sale. Above Rp10 million the bullion bank collects PPh 22 of 0.25% of the price, under PMK 51/2025."),
+      ("How do I value 18K (75%) gold in rupiah?", "Multiply the weight in grams by 0.75 and by the 24K price per gram above. A shop buying it back will offer less than this to cover testing and margin.")]),
     ("thb", "THB", "Thai baht", "Gold price in Thailand today (THB)", "Gold price in Thailand today",
      "Gold per gram and per baht weight in Thai baht, with history.",
      ["Thai gold is traditionally 96.5% pure and sold by the baht weight: 15.244 g for bullion and 15.16 g for ornaments.",
@@ -589,11 +599,41 @@ def _ngn_block():
             f'<p>Example figure only: at {figs.money(g24, "NGN", 0)} per gram of pure gold, {w} g of 18K holds {w} × 0.75 = {w * 0.75:.1f} g of gold, worth {figs.money(w * 0.75 * g24, "NGN", 0)}. Compare each buyer\'s offer as a share of that gold value, and have the karat tested in front of you. Use the <a href="/tools/gold-value-calculator/">gold value calculator</a> for your own weight, and see <a href="/guides/how-to-buy-gold-in-nigeria/">how to buy gold in Nigeria</a> and <a href="/guides/how-to-avoid-gold-scams/">how to avoid gold scams</a>.</p>')
 
 
-EXTRA = {"usd": _usd_block, "bdt": _bajus_block, "inr": lambda: _national_block("inr"), "pkr": lambda: _national_block("pkr"), "aed": lambda: _national_block("aed"), "try": _try_block, "cad": _cad_block, "aud": _aud_block, "sgd": _sgd_block, "myr": _myr_block, "egp": _egp_block, "ngn": _ngn_block}
+def _php_block():
+    """Peso gold value by karat and a pawn appraisal example for /gold-price/php/."""
+    import figs
+    g24 = figs.g(24, "PHP")
+    ks = [("24K", 1.0), ("22K", 0.9167), ("21K (Saudi gold)", 0.875), ("18K", 0.75), ("14K", 0.585)]
+    rows = "".join(f'<tr><th scope="row">{a}</th><td>{f * 100:.2f}%</td><td>{figs.money(g24 * f, "PHP")}</td></tr>' for a, f in ks)
+    w = 10
+    return (f'<h2>Gold value per gram in pesos by karat</h2>'
+            f'<p>Example figures only, from the example 24K price; the board above shows the live price.</p>'
+            f'<div class="tbl-wrap"><table class="tbl"><caption>Gold value per gram by karat in the Philippines (example figures)</caption><thead><tr><th scope="col">Karat</th><th scope="col">Gold content</th><th scope="col">Gold value per gram</th></tr></thead><tbody>{rows}</tbody></table></div>'
+            f'<h2>Worked example: 10 g of 18K before a pawn appraisal</h2>'
+            f'<p>Example figure only: at {figs.money(g24, "PHP")} per gram of pure gold, {w} g of 18K holds {w} × 0.75 = {w * 0.75:.1f} g of gold, worth {figs.money(w * 0.75 * g24, "PHP")}. A pawn loan or a buyback offer will be a share of that figure, so compare each offer as a percentage of it. Use the <a href="/tools/gold-value-calculator/">gold value calculator</a> for your own pieces, and read <a href="/guides/18k-vs-14k-gold/">18K vs 14K gold</a> and <a href="/guides/how-to-get-the-best-price-selling-gold-jewellery/">how to get the best price selling gold jewellery</a>.</p>')
+
+
+def _idr_block():
+    """Rupiah gold value by kadar and a jewellery VAT example for /gold-price/idr/."""
+    import figs
+    g24 = figs.g(24, "IDR")
+    ks = [("24K (99.99%)", 1.0), ("22K", 0.9167), ("18K (75%)", 0.75)]
+    rows = "".join(f'<tr><th scope="row">{a}</th><td>{f * 100:.2f}%</td><td>{figs.money(g24 * f, "IDR", 0)}</td></tr>' for a, f in ks)
+    w, mk = 5, 150000
+    price = w * (g24 * 0.75 + mk)
+    vat = price * 0.011
+    return (f'<h2>Gold value per gram in rupiah by kadar</h2>'
+            f'<p>Example figures only, from the example 24K price; the board above shows the live price.</p>'
+            f'<div class="tbl-wrap"><table class="tbl"><caption>Gold value per gram by purity in Indonesia (example figures)</caption><thead><tr><th scope="col">Purity</th><th scope="col">Gold content</th><th scope="col">Gold value per gram</th></tr></thead><tbody>{rows}</tbody></table></div>'
+            f'<h2>Worked example: a 5 g 18K ring from a trader</h2>'
+            f'<p>Example figures only. Gold at {figs.money(g24 * 0.75, "IDR", 0)} per gram of 18K plus a workmanship charge of Rp{mk:,} per gram (an example rate; each shop sets its own) gives {figs.money(price, "IDR", 0)} for 5 g. VAT at the 1.1% effective rate for a trader selling to a final consumer under PMK 48/2023 is {figs.money(vat, "IDR", 0)}, for a total of {figs.money(price + vat, "IDR", 0)}. No PPh 22 is collected from a final consumer. Try your own figures in the <a href="/tools/jewellery-price-calculator/">jewellery price calculator</a>, and see <a href="/guides/how-to-buy-gold-bars/">how to buy gold bars</a> and <a href="/guides/how-to-spot-fake-gold-bars/">how to spot fake gold bars</a>.</p>')
+
+
+EXTRA = {"usd": _usd_block, "bdt": _bajus_block, "inr": lambda: _national_block("inr"), "pkr": lambda: _national_block("pkr"), "aed": lambda: _national_block("aed"), "try": _try_block, "cad": _cad_block, "aud": _aud_block, "sgd": _sgd_block, "myr": _myr_block, "egp": _egp_block, "ngn": _ngn_block, "php": _php_block, "idr": _idr_block}
 
 
 UNITS = {"bdt": "gram and vori", "inr": "gram and 10 grams", "pkr": "tola and 10 grams", "npr": "tola and 10 grams",
-         "lkr": "gram and sovereign (pawn)", "aed": "gram and tola", "sar": "gram", "hkd": "gram and tael", "thb": "gram and baht weight",
+         "lkr": "gram and sovereign (pawn)", "aed": "gram and tola", "sar": "gram", "hkd": "gram and tael", "thb": "gram and baht weight", "php": "gram", "idr": "gram",
          "usd": "ounce and gram", "cad": "gram and ounce", "aud": "gram and ounce", "gbp": "gram and ounce", "try": "gram and ounce"}
 
 
@@ -610,6 +650,8 @@ NAT_DESC = {
     "myr": "Harga emas hari ini: live gold price in Malaysia per gram for emas 999 and 916 in ringgit, with Kijang Emas sizes, SST status and gold bar import duty.",
     "egp": "Gold price in Egypt today: live 21, 18 and 24 karat gold per gram in Egyptian pounds, with the official stamp, VAT on workmanship and the gold pound.",
     "ngn": "Gold price in Nigeria today: live gold per gram in naira from 24K to 9K, how naira prices are set, the CBN gold purchase programme and VAT rules.",
+    "php": "Gold price in the Philippines today: live gold per gram in pesos from 24K to 14K, how peso prices are set, BSP gold buying, pawnshops and Saudi gold.",
+    "idr": "Harga emas hari ini: live gold price in Indonesia per gram in rupiah, Antam Logam Mulia, VAT on jewellery under PMK 48/2023 and PPh 22 rules.",
     "aed": "Gold rate in Dubai today: Dubai Jewellery Group rates per gram for 24K, 22K, 21K and 18K, with VAT, making charges and the live world price.",
 }
 

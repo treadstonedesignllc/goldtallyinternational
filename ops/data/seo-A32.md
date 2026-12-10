@@ -61,6 +61,16 @@
   Evidence limits: VAT law read verbatim only for part of the text; the "raw gold" exemption appears only in a summary, so left out. No primary source for Egypt's daily gram price publisher (Gold Division of the Federation of Chambers) or masna'eya levels; workmanship figure in the example is labelled as an example rate. Traveller exemption status in 2026 not confirmed; page says to check with Customs. BusinessDay CBN article refused fetch. No sourced Lagos market facts found; none added. Nigerian VAT on jewellery not confirmed by a primary source.
   Expected effect: EGP and NGN become citable owners of their country queries with official sources (ETA) and distinct facts, out of the currency template cluster.
 
+## 2026-12-10T14:49Z (run 8)
+- Inbox: nothing new since run 7. Took P1 task 202612081943 next pair: PH and ID.
+- Finding: /gold-price/php/ and /idr/ were 3-para templates with one unsourced FAQ each and generic titles. PHP should own "gold price in the Philippines per gram", "Saudi gold price"; IDR should own "harga emas hari ini" and "gold price in Indonesia per gram".
+  Action PHP: title "Gold price in the Philippines today: per gram in pesos", NAT_DESC 149 chars; answer-first para (no retail rate body); BSP daily rates from LBMA market-maker quotes, peso payment, LBMA-accredited refinery (LBMA Alchemist 96, 2019), 99% paid on the day (PIA, 7 Jul 2021); RA 11256 (29 Mar 2019, NIRC Secs 32 and 151) income and excise tax exemption for small-scale miners' sales to BSP (Senate PDF); Cebuana Lhuillier BSP-accredited gold buyer 2024 (planetGOLD, 7 Oct 2024). New _php_block(): karat table 24K to 14K with Saudi gold row and labelled 10 g 18K pawn example. 4 FAQs.
+  Action IDR: title "Harga emas hari ini: gold price in Indonesia per gram", NAT_DESC 141 chars; PMK 48/2023 jewellery VAT 1.1% trader to consumer (1.65% without invoice), 1.65% manufacturer to consumer, from 1 May 2023 (DDTCNews 30 Apr 2023); PMK 51 and 52/2025 in force 1 Aug 2025 (Kemenkeu JDIH): no PPh 22 on sales to final consumers, 0.25% for business buyers, consumer sales to bullion banks exempt up to Rp10 million (DDTCNews 4 Aug 2025, Pegadaian). New _idr_block(): kadar table and labelled 5 g 18K ring with 1.1% VAT. 5 FAQs.
+  Also: figs.py example FX adds PHP 64.20 and IDR 18,360 (fx-ref.json 10 Dec 00:02Z).
+  Result: PHP 1,323 words, max 5-shingle similarity 0.28 (NOK); IDR 1,230 words, max 0.30 (NOK). Build 173 pages, checks and calculator tests pass.
+  Evidence limits: pajak.go.id pages refused fetch; the 2026 DDTC article on 1.1% vs 1.65% refused, so the jewellery VAT rates are as published in 2023 and the page tells readers to confirm with DJP. No source opened for Philippine VAT on jewellery or for pawnshop counts, so neither is stated. Antam price publishing and the "Saudi gold" name are kept from the old copy without a new source.
+  Expected effect: PHP and IDR leave the template cluster with distinct, citable official facts (RA 11256, PMK 48/2023, PMK 52/2025) for their country queries.
+
 ## Market map (owner page per local query)
 | Market | Local query forms | Owner page | Gap |
 |---|---|---|---|
@@ -74,5 +84,7 @@
 | Türkiye | gram altın, çeyrek altın, 22 ayar | /gold-price/try/ (country section since 9 Dec) | Grand Bazaar (Kapalıçarşı) rates page, Turkish keyword map with A12 |
 | Egypt | 21 karat gold price, gold price in Egypt, gold pound price | /gold-price/egp/ (country section since 10 Dec) | egyptian-gold-pound and how-to-buy-gold-in-egypt planned (A31 scopes) |
 | Nigeria | gold price in Nigeria per gram | /gold-price/ngn/ (country section since 10 Dec) | Lagos facts only with a source |
-| Kenya | gold price per gram in shillings | /gold-price/kes/ | thin page, country section due |
+| Kenya | gold price per gram in shillings | /gold-price/kes/ | thin page, country section due next |
+| Philippines | gold price Philippines per gram, Saudi gold price, pawn gold value | /gold-price/php/ (country section since 10 Dec) | Philippine VAT on jewellery needs a BIR source |
+| Indonesia | harga emas hari ini, harga emas Antam, emas 24 karat | /gold-price/idr/ (country section since 10 Dec) | Indonesian keyword map with A12 |
 | UK, US, CA, AU | gold price per gram, 9ct/14k/10k gold price, scrap gold price | currency and karat pages; CAD and AUD country sections since 10 Dec | 9ct and 10k scrap value pages (check plans) |
