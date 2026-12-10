@@ -1310,7 +1310,7 @@ function render(t) {
     if (s.sc.type === "end") { const q = eb(prog(lt, .1, .7)); s.el.querySelector("img").style.transform = "scale(" + (.5 + .5 * q) + ")"; const c = s.el.querySelector(".cta"); c.style.transform = "scale(" + (1 + Math.max(0, Math.sin((lt - 1) * 4)) * .04 * (lt > 1)) + ")"; }
     if (s.buddy) {
       capNarrow = true;
-      const w = s.sc.with, q = eb(prog(lt, .3, .6));
+      const w = s.sc.with, q = eb(prog(lt, .02, .5));
       const st = charState(w.who, w, s.sc, t, lt, 2.3); st.pose = st.open > 0 ? "explain" : (w.pose || "point");
       s.buddy.innerHTML = drawChar(w.who, st);
       s.buddy.style.transform = "translate(" + ((1 - q) * 420) + "px," + (Math.sin(t * 2.2) * 8) + "px) rotate(" + (Math.sin(t * 1.4) * 2) + "deg)";
