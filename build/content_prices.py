@@ -27,7 +27,8 @@ def city_block(code=None):
     if not items:
         return ""
     chips = "".join(f'<a class="chip" href="/guides/{s}/">Gold rate in {c}</a>' for s, c in items)
-    return f'<div class="sec-head"><div><h2>Gold rate by city</h2><p>Local shop rates, markets, units and taxes, with sources.</p></div></div><div class="chipgrid">{chips}</div><div class="mt2"></div>'
+    more = "" if code else ' City pages, the BAJUS price history and the Dubai price comparison are collected in <a href="/guides/topics/gold-prices-by-country/">all our gold price by country guides</a>.'
+    return f'<div class="sec-head"><div><h2>Gold rate by city</h2><p>Local shop rates, markets, units and taxes, with sources.{more}</p></div></div><div class="chipgrid">{chips}</div><div class="mt2"></div>'
 
 CUR_PAGES = [
     ("usd", "USD", "US dollars", "Gold price per ounce today: spot gold in USD", "Gold price per ounce today (USD)",

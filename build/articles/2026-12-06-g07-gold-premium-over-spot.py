@@ -23,7 +23,7 @@ guide("gold-premium-over-spot", "Gold premium over spot: how to compare dealer p
 <h2>Example premiums by product</h2>
 <p>The premiums in this table are examples to show the method, not current market figures. Real premiums vary by dealer, product, demand and country.</p>
 {tbl(["Product", "Gold value", "Example price", "Premium", "Price per gram"], _prows, "Example premiums by product")}
-<p>The pattern holds in most markets: the smaller the item, the higher the premium per gram, because minting and handling cost almost the same whatever the size.</p>
+<p>The pattern holds in most markets: the smaller the item, the higher the premium per gram, because minting and handling cost almost the same whatever the size. Our guide to the <a href="/guides/how-to-buy-1-kg-gold-bar/">1 kg gold bar</a> looks at the large end of the range, and <a href="/guides/how-to-buy-silver-vs-gold/">gold or silver investment</a> compares premiums on the two metals.</p>
 
 <h2>Why premiums differ</h2>
 <ul>

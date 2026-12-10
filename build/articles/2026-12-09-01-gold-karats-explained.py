@@ -38,7 +38,7 @@ guide("gold-karats-explained", "Gold karat chart: 24K to 9K purity and value", "
 <li><strong>24K and 23K</strong> are the richest yellow and scratch and bend easily, so they suit bars, coins and plain heavy pieces.</li>
 <li><strong>22K and 21K</strong> keep a strong yellow and are hard enough for bangles and chains worn daily, which is why they dominate in South Asia and the Gulf.</li>
 <li><strong>18K</strong> holds stones securely and comes in yellow, white and rose. It is the usual choice for diamond rings.</li>
-<li><strong>14K, 10K and 9K</strong> are paler and the most hard wearing, and cost far less per gram because most of the metal is not gold.</li>
+<li><strong>14K, 10K and 9K</strong> are paler and the most hard wearing, and cost far less per gram because most of the metal is not gold. Our guide to <a href="/guides/10k-gold-worth/">what 10k gold is worth</a> works through the value of a 10K ring or chain.</li>
 </ul>
 <p>Our comparisons of <a href="/guides/22k-vs-24k-gold/">22K vs 24K</a> and <a href="/guides/18k-vs-14k-gold/">18K vs 14K</a> go into price, durability and resale for each pair.</p>
 

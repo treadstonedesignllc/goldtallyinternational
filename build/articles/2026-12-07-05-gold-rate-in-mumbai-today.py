@@ -19,7 +19,7 @@ guide("gold-rate-in-mumbai-today", "Gold rate in Mumbai today: IBJA rates, GST a
 <h2>Recent IBJA rates</h2>
 <p>The table shows IBJA rates per gram as reported by Goodreturns from the IBJA website on 3 and 4 December 2026, with the per 10 g figure for 4 December. They are a dated record, not today's rate.</p>
 {tbl(["Purity", "3 Dec 2026, per gram", "4 Dec 2026, per gram", "4 Dec 2026, per 10 g"], _mb_rows, "IBJA gold rates, 3 and 4 December 2026")}
-<p>The rate moves with the international price, the rupee and import duty. In May 2026 India raised the duty on gold from 6% to 15%, which lifted the Indian price relative to the world price. For a live figure, see the card above or our <a href="/gold-price/inr/">gold price in India</a> page.</p>
+<p>The rate moves with the international price, the rupee and import duty. In May 2026 India raised the duty on gold from 6% to 15%, which lifted the Indian price relative to the world price. For a live figure, see the card above or our <a href="/gold-price/inr/">gold price in India</a> page. Duty also applies to gold that travellers bring in above their allowance; see <a href="/guides/bringing-gold-to-india-from-abroad/">how much gold you can bring to India</a>.</p>
 
 <h2>Zaveri Bazaar</h2>
 <p>Zaveri Bazaar is Mumbai's main jewellery market. It lies in Bhuleshwar in South Mumbai, just north of Crawford Market, and is a tight grid of narrow lanes with hundreds of jewellery shops serving both trade and retail buyers. It is a hub for the trade as well as for shoppers, and IBJA's own head office is in its lanes. When comparing shops there or elsewhere in the city, the gold rate is the easiest part to check; making charges, wastage and buy back terms are where quotes differ most.</p>

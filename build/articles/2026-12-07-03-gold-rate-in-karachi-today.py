@@ -27,7 +27,7 @@ guide("gold-rate-in-karachi-today", "Gold rate in Karachi today: per tola and 10
 <h2>How the rate relates to the world price</h2>
 <p>You can rebuild a tola rate from the world price: divide the price per troy ounce by 31.1035 to get the price per gram, multiply by 11.6638 for a tola, then convert at the dollar to rupee rate. The table uses our example price and exchange rate, not the Karachi rate.</p>
 {tbl(["Karat", "Per gram (example)", "Per tola (example)"], _kr_ex, "Example gold value per gram and tola in rupees")}
-<p>The published Karachi rate will not always match a figure built this way exactly, so treat the method as a check, not a quote. The live figure is on our <a href="/gold-price/pkr/">gold price in Pakistan</a> page.</p>
+<p>The published Karachi rate will not always match a figure built this way exactly, so treat the method as a check, not a quote. The live figure is on our <a href="/gold-price/pkr/">gold price in Pakistan</a> page. If you are weighing a purchase in the Gulf against the Karachi rate, our guide to the <a href="/guides/bringing-gold-to-pakistan/">gold allowance at Pakistan airports</a> explains what you may bring in and how to declare it.</p>
 
 <h2>Where Karachi buys gold</h2>
 <p>A 2014 Dawn report described the Sarafa Bazaar in Kharadar, in Karachi's old city, as the city's biggest gold market, with narrow lanes of jewellers, goldsmiths and polishers working on site. Shopkeepers there told Dawn that their jewellery was made in 21K and their gold biscuits (small bars) were 24K. Wherever you buy in the city, ask which day's association rate the shop is applying.</p>

@@ -144,7 +144,7 @@ guide("how-much-is-a-14k-gold-chain-worth", "How much is a 14K gold chain worth?
 <h2>What lowers the value</h2>
 <ul><li><strong>Hollow links.</strong> Hollow rope and box chains look heavy but weigh less. Value follows weight, not size.</li>
 <li><strong>Steel springs in clasps.</strong> Spring-ring clasps contain a small steel spring. Serious buyers deduct a fraction of a gram.</li>
-<li><strong>Mixed karats.</strong> A 10K clasp on a 14K chain is common in some markets. Buyers may grade the whole piece at the lower karat unless you point it out.</li>
+<li><strong>Mixed karats.</strong> A 10K clasp on a 14K chain is common in some markets. Buyers may grade the whole piece at the lower karat unless you point it out. Our page on <a href="/guides/10k-gold-worth/">whether 10k gold is worth anything</a> shows how much less gold a 10K part holds.</li>
 <li><strong>Solder and repairs.</strong> Low karat solder in old repairs can pull an assay result down slightly.</li></ul>
 <h2>What can raise the value</h2>
 <p>Some chains are worth more than melt. Pieces from well-known designers, antique chains with collectable work, and chains in excellent condition can sell for more through resale jewellers, consignment or auction. If a piece is signed or unusual, get a resale quote before you accept a scrap price.</p>
@@ -201,7 +201,7 @@ guide("gold-hallmarks-explained", "Gold hallmarks: what 375, 585, 750, 916 and 9
 {tbl(["Mark", "Karat", "Pure gold", "Common in"], [["375", "9K", "37.5%", "United Kingdom, Ireland, Australia"], ["417", "10K", "41.7%", "United States, Canada"],
                                                ["585", "14K", "58.5%", "Worldwide"], ["750", "18K", "75%", "Worldwide, fine jewellery"], ["875", "21K", "87.5%", "Gulf states, Egypt"],
                                                ["916", "22K", "91.6% to 91.67%", "India, Pakistan, Bangladesh, Gulf"], ["999", "24K", "99.9%", "Bars, coins, some jewellery"], ["999.9", "24K", "99.99%", "Investment bars and coins"]], "Gold fineness marks")}
-<p>The <a href="/tools/karat-purity-converter/">karat and purity converter</a> turns any of these marks into a value per gram at today's price, and the <a href="/guides/gold-karats-explained/">gold karat chart</a> compares every karat from 24K to 9K.</p>
+<p>The <a href="/tools/karat-purity-converter/">karat and purity converter</a> turns any of these marks into a value per gram at today's price, and the <a href="/guides/gold-karats-explained/">gold karat chart</a> compares every karat from 24K to 9K. If your piece is stamped 417, see <a href="/guides/10k-gold-worth/">what 10k gold is worth</a>.</p>
 <h2>Karat marks</h2>
 <p>Alongside or instead of the fineness number you may see a karat mark: 14K, 14KT, 18ct or 22K. "K" and "KT" are common in North America, Asia and the Gulf; "ct" is common in the United Kingdom and Australia. Karat marks alone are applied by the maker. Many countries also have an independent testing system that adds its own marks.</p>
 <h2>United Kingdom</h2>

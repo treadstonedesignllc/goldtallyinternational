@@ -37,13 +37,13 @@ guide("how-to-sell-gold-bars", "How to sell a gold bar: buyers, checks and paper
 <p>Our guide on <a href="/guides/how-to-spot-fake-gold-bars/">spotting fake gold bars</a> explains why tungsten fakes need more than a weight check.</p>
 
 <h2>Selling large bars</h2>
-<p>A 1 kg bar must be sold whole, and buyers often test large bars more carefully before paying. Ask in advance how long testing takes and when payment is sent. If you want to sell gradually, smaller bars give you more choice, which is worth keeping in mind for future purchases.</p>
+<p>A 1 kg bar must be sold whole, and buyers often test large bars more carefully before paying. Ask in advance how long testing takes and when payment is sent. If you want to sell gradually, smaller bars give you more choice, which is worth keeping in mind for future purchases. Our guide to the <a href="/guides/how-to-buy-1-kg-gold-bar/">1 kg gold bar</a> covers kilobar specifications, fineness and resale checks.</p>
 
 <h2>Identity checks and reporting</h2>
 <p>Dealers in many countries must check the identity of sellers under anti money laundering rules. In the United States, cash payments of more than $10,000 are reported on IRS Form 8300, and dealers have long reported customer sales of gold bars totalling 1 kg or more of at least 995 fineness on Form 1099-B. Dealers apply these thresholds in slightly different ways, so ask your buyer. Bank transfer leaves a clear record for both sides.</p>
 
 <h2>Tax when you sell a gold bar</h2>
-<p>Gold bars are usually treated as an asset for tax purposes. In the United Kingdom, gold bars are subject to capital gains tax, unlike UK legal tender coins, and the Royal Mint gives the rates as 18% for basic rate taxpayers and 24% for higher rate taxpayers on gains above the annual exempt amount. Rules differ by country, so keep both invoices and confirm the current rules with your tax authority.</p>
+<p>Gold bars are usually treated as an asset for tax purposes. In the United Kingdom, gold bars are subject to capital gains tax, unlike UK legal tender coins, and the Royal Mint gives the rates as 18% for basic rate taxpayers and 24% for higher rate taxpayers on gains above the annual exempt amount. Rules differ by country, so keep both invoices and confirm the current rules with your tax authority. Our guides set out the rules for selling gold in <a href="/guides/how-to-pay-tax-on-selling-gold-in-the-uk/">the UK</a>, <a href="/guides/how-to-pay-tax-on-selling-gold-in-the-us/">the US</a> and <a href="/guides/how-to-pay-tax-on-selling-gold-in-india/">India</a>.</p>
 
 <h2>Selling a bar by post</h2>
 <p>If you post a bar to a dealer, lock the price in writing first, use the dealer's insured shipping or your own insured service for the full value, photograph the bar and card, and keep proof of posting. For general selling checks, read <a href="/guides/how-to-sell-gold-safely/">how to sell gold safely</a>.</p>''',

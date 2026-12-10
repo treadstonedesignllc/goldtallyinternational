@@ -48,10 +48,10 @@ guide("gold-etfs-explained", "Gold ETFs explained: how to invest in gold without
 </ol>
 
 <h2>Gold ETFs in India</h2>
-<p>In India, gold ETFs are regulated by SEBI and trade on the stock exchanges, and gold mutual funds let you invest small regular amounts. In November 2025, SEBI separately cautioned that "digital gold" sold on apps is not a security and sits outside its oversight, and pointed investors towards regulated products such as gold ETFs and electronic gold receipts. Read <a href="/guides/how-to-buy-gold-online-safely/">buying gold online safely</a> for more.</p>
+<p>In India, gold ETFs are regulated by SEBI and trade on the stock exchanges, and gold mutual funds let you invest small regular amounts. In November 2025, SEBI separately cautioned that "digital gold" sold on apps is not a security and sits outside its oversight, and pointed investors towards regulated products such as gold ETFs and electronic gold receipts. Read <a href="/guides/how-to-buy-gold-online-safely/">buying gold online safely</a> for more. If you hold Reserve Bank of India sovereign gold bonds, our guide to <a href="/guides/how-to-redeem-sovereign-gold-bonds/">SGB redemption</a> explains maturity, early redemption and tax.</p>
 
 <h2>Tax</h2>
-<p>Gold ETFs are taxed differently from physical gold in many countries, and the rules change. Some countries tax gains on gold funds at higher rates than on shares. Check current rules with your tax authority or adviser.</p>
+<p>Gold ETFs are taxed differently from physical gold in many countries, and the rules change. Some countries tax gains on gold funds at higher rates than on shares. Check current rules with your tax authority or adviser. In the United States, gold and some gold funds can also be held inside an individual retirement account under IRS rules; see <a href="/guides/how-to-hold-gold-in-an-ira/">gold IRA rules</a>.</p>
 <p>To see what a given amount of gold is worth today, use the <a href="/tools/gold-value-calculator/">gold value calculator</a> or the <a href="/gold-price/">live gold price</a>.</p>''',
       faqs=[("Does a gold ETF own real gold?", "A physically backed gold ETF holds gold bars in a vault. Some gold products use futures instead, so check the fund's documents."),
             ("Can I exchange gold ETF shares for physical gold?", "Usually not for ordinary investors. Most funds only deliver gold to large authorised participants. Check the fund's rules."),
