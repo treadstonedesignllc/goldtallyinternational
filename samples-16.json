@@ -1,0 +1,30 @@
+{
+  "id": "sample-16",
+  "series": "tally",
+  "title": "Without relativity, gold would look like silver",
+  "caption": "Gold sits right below silver on the periodic table, yet only gold is yellow. Gold's 79 protons pull its inner electrons to more than half the speed of light, and relativity makes them act heavier, pulling them closer to the nucleus. That shifts which light gold can absorb: silver absorbs only ultraviolet and reflects every colour we see, while gold absorbs blue, so the light it reflects looks yellow. A calculation of gold without relativity predicts it would look silvery. The same effect explains mercury: a 2013 study calculated it would melt at about 82 °C without relativity, but real mercury melts at minus 39 °C, so it is a liquid at room temperature.",
+  "hashtags": [
+    "#gold",
+    "#science",
+    "#physics",
+    "#chemistry",
+    "#didyouknow",
+    "#goldfacts"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-relativity",
+  "slot_utc": null,
+  "sources": [
+    "Physics FAQ (UC Riverside, J. Baez archive), Why is gold yellow?: \"If you were to do a solid state calculation on gold without including relativistic effects you would predict it to be silvery.\" https://math.ucr.edu/home/baez/physics/Relativity/SR/gold_color.html",
+    "BBC Science Focus, Why is gold yellow?: gold's electrons travel at over half the speed of light; silver needs an ultraviolet photon and reflects visible light; gold absorbs blue, and if blue is removed we see yellow. https://www.sciencefocus.com/science/why-is-gold-yellow",
+    "ZME Science, gold colour and relativity: v = Zc/137 gives about 58% of the speed of light for gold. https://www.zmescience.com/feature-post/gold-color-relativity",
+    "H. Rzepa, Imperial College London blog, 12 Jul 2014, on Calvo, Pahl, Wormit and Schwerdtfeger, Angew. Chem. Int. Ed. 52, 7583 (2013): mercury melting point predicted 355 K (82 °C) without relativity, 250 K with it; experimental 234 K (minus 39 °C). https://www.ch.ic.ac.uk/rzepa/blog/?p=12715",
+    "Nature Chemistry research highlight on Calvo et al. 2013, relativity and liquid mercury: https://www.nature.com/articles/nchem.1722"
+  ],
+  "sfx_events": 33,
+  "video": "samples-16.mp4",
+  "cover": "samples-16-cover.jpg",
+  "duration": 60.85,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
