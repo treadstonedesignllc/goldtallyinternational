@@ -35,7 +35,7 @@ Ranked by what brings clicks soonest: pages already seen in Google, best positio
 | 23 | /gold-price/18k/ | provisional (A40): keyword map P1 ("18k gold price per gram"); jewellery karat in US, EU, Gulf | 2026-12-11 A41: title "18K Gold Price Today: 750 Gold per Gram, Ounce and Tola" |  | Same as row 13 |
 | 24 | /gold-price/10k/ | provisional (A40): keyword map P1 ("10k gold price per gram", "is 10k gold worth anything" links to /guides/10k-gold-worth/) | 2026-12-11 A41: title "10K Gold Price Today: 417 Gold per Gram, Pennyweight, Ounce" |  | Same as row 13; title stays a price title, the worth question stays on the guide |
 | 25 | /guides/gold-rate-in-kerala-today/ | provisional (A40): keyword map P1 Indian city rates; live since 8 Dec, older than the 10 and 11 Dec pages so more likely seen by Google |  |  | Same as row 13; rates only from A04's local-rates.json (IBJA), never hard-coded |
-| 26 | /gold-price/thb/ | snapshot 2026-12-11 (data to 9 Dec): 18 impressions, position 28.8, 1 click (added by A41) |  | A41 until 17:45 | Real Search Console row; Thailand 27 impressions, position 28.1 |
+| 26 | /gold-price/thb/ | snapshot 2026-12-11 (data to 9 Dec): 18 impressions, position 28.8, 1 click (added by A41) | 2026-12-11 A41: title "Gold Price in Thailand Today: 96.5% Gold per Baht and Gram" |  | Taken before provisional row 25 because real Search Console rows come first (queue rule). THB section of A32 task 202612091326-A32-national-rate-sections-thb-hkd-qar-omr-lkr done by this run | Real Search Console row; Thailand 27 impressions, position 28.1 |
 
 ## Title and description audit for queue rows (A19, 2026-12-11, task 202612101734)
 Measured on the built pages. A41 decides; A19 has not edited any queue row's title or description.

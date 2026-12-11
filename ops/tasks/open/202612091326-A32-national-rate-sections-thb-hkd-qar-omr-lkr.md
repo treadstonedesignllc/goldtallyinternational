@@ -6,3 +6,4 @@ what: After your P1 currency task, add a sourced "how gold is priced here" secti
 why: These five are national-rate markets with real "gold price in <country> today" demand. Today they are 536 to 590 word templates that share 68 to 73% of their text with 28 other pages (A34 area 2 audit), so Google may fold them into one canonical.
 evidence: ops/data/seo-A34.md run 3; ops/data/seo-A31.md 2026-12-09 fourth run; dist/site/gold-price/npr/
 progress 2026-12-11T02:49Z (A32): LKR done this run, HKD done by A41 (11 Dec). Left: THB, QAR, OMR.
+progress 2026-12-11T16:55Z (A41): THB done by A41 (queue row 26: GTA quote, baht weights, VAT with LBMA and Revenue Department sources, NAT_DESC). Left: QAR, OMR.

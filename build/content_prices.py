@@ -310,13 +310,15 @@ CUR_PAGES += [
       ("Do I pay 0.25% tax when I buy gold in Indonesia?", "Not as a final consumer. Since 1 August 2025, under PMK 52/2025, PPh 22 is not collected on sales of jewellery or gold bars to final consumers. The 0.25% applies to business buyers."),
       ("Is there tax when I sell gold bars to a bullion bank?", "For a final consumer, none up to Rp10 million per sale. Above Rp10 million the bullion bank collects PPh 22 of 0.25% of the price, under PMK 51/2025."),
       ("How do I value 18K (75%) gold in rupiah?", "Multiply the weight in grams by 0.75 and by the 24K price per gram above. A shop buying it back will offer less than this to cover testing and margin.")]),
-    ("thb", "THB", "Thai baht", "Gold price in Thailand today (THB)", "Gold price in Thailand today",
-     "Gold per gram and per baht weight in Thai baht, with history.",
-     ["Thai gold is traditionally 96.5% pure and sold by the baht weight: 15.244 g for bullion and 15.16 g for ornaments.",
-      "The Gold Traders Association publishes official buying and selling prices for 96.5% gold through the day.",
-      "Gold Tally International shows prices for standard karats per gram. For a Thai baht weight, multiply the gram price by the weight and by 0.965 instead of the karat purity."],
-     [("How much does one baht of gold weigh?", "15.244 g for bars and 15.16 g for ornaments."),
-      ("What purity is Thai gold?", "96.5%, between 22K and 24K.")]),
+    ("thb", "THB", "Thai baht", "Gold Price in Thailand Today: 96.5% Gold per Baht and Gram", "Gold price in Thailand today, per baht weight and gram",
+     "Gold price in Thailand today per baht weight (15.244 g bar, 15.16 g ornament) and per gram for 96.5% gold in Thai baht, with a price history chart.",
+     ["<strong>Thai gold is 96.5% pure and priced per baht weight, not per gram.</strong> According to the LBMA's <a href='https://www.lbma.org.uk/publications/spotlight-on-thailand/chapter-3-retail-investment' rel='noopener' target='_blank'>Spotlight on Thailand</a>, \"Thai gold typically adheres to a 96.5% purity standard for both jewellery and small investment bars\", while kilobars are usually 99.99%. Popular bars weigh 1, 2 and 5 baht. One baht weight is 15.244 g for a bar and 15.16 g for an ornament, and one baht divides into 4 salung.",
+      "Shops in Thailand quote the price announced by the Gold Traders Association, not a price per gram. Each announcement gives four figures per baht weight: what shops pay and charge for a 96.5% bar, and what they pay and charge for a 96.5% ornament. Newspapers such as <a href='https://en.thairath.co.th/money/investment/gold/2954785' rel='noopener' target='_blank'>Thairath</a> report each announcement with its time, and the association can announce several times in one day when the world price moves.",
+      "The board above shows the world price converted to baht. It is the gold value only and leaves out the local premium and the shop spread, so it differs from the association's figures. Use it to check how far a quote sits from the gold content of the piece. For other units, see <a href='/guides/gold-weight-units-around-the-world/'>gold weight units around the world</a> or the <a href='/tools/gold-unit-converter/'>gold unit converter</a>."],
+     [("How much does one baht of gold weigh?", "15.244 g for a gold bar and 15.16 g for a gold ornament. Both are 96.5% gold, so a 1 baht bar holds about 14.71 g of pure gold."),
+      ("What purity is Thai gold?", "96.5%, which sits between 22K (91.67%) and 24K (99.9%) and is often called 23K in Thailand. Kilobars for larger investors are usually 99.99%."),
+      ("Is there VAT on gold in Thailand?", "Gold bars of at least 96.5% purity that are not made into jewellery are exempt from VAT for registered traders, according to the Revenue Department. On plain gold jewellery made in Thailand, 7% VAT is charged only on the making charge and the price spread, not on the gold, according to the LBMA. Imported gold jewellery pays 7% VAT on its full value. Confirm the current rules with the Revenue Department."),
+      ("Why is the ornament selling price higher than the bar price?", "The association's ornament selling price covers the shop's cost of turning gold into jewellery, and a making charge is added on top. When you sell an ornament back, the buying price is lower than for a bar of the same baht weight, because an ornament weighs 15.16 g per baht and has to be melted and refined.")]),
     ("sek", "SEK", "Swedish kronor", "Gold price in Sweden today (SEK)", "Gold price in Sweden today",
      "Gold per gram, ounce and kilo in Swedish kronor, from 24K to 9K, with history.",
      ["18K (750) is the standard for jewellery in Sweden.",
@@ -732,6 +734,28 @@ def _sar_block():
             f'To compare a Saudi price with Dubai or your home country, use the <a href="/tools/dubai-vs-home-gold-price/">Dubai vs home calculator</a>.</p>')
 
 
+def _thb_block():
+    """Dated per baht weight figures for 96.5% gold and how a Gold Traders Association quote reads, for /gold-price/thb/ (A41, 11 Dec, queue row 26)."""
+    if not ref_has("THB"):
+        return ""
+    d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+    m = lambda v: money_ref(v, "THB", 0)
+    g965 = REF["oz"] / OZT_G * 0.965
+    rows = "".join(f'<tr><th scope="row">{a}</th><td>{w} g</td><td>{m(g965 * w)}</td></tr>'
+                   for a, w in (("1 baht bar (96.5%)", 15.244), ("1 baht ornament (96.5%)", 15.16), ("1 salung bar (a quarter baht)", 3.811), ("1 gram of 96.5% gold", 1)))
+    return (f'<h2 id="thb-baht-table">Gold value per baht weight today</h2>'
+            f'<p>At the last reported spot price ({d}), the gold in one baht weight of 96.5% gold was worth these amounts in Thai baht. They are the gold value only, before the local premium, the shop spread and any making charge.</p>'
+            f'<div class="tbl-wrap"><table class="tbl"><caption>Spot-based gold value of 96.5% gold in THB at the last reported price</caption><thead><tr><th scope="col">Unit</th><th scope="col">Weight</th><th scope="col">Gold value</th></tr></thead><tbody>{rows}</tbody></table></div>'
+            f'<h2>How to read a Gold Traders Association price</h2>'
+            f'<p>Example figures only, from the announcement of 24 Aug 2026 at 09:02 Bangkok time as reported by <a href="https://en.thairath.co.th/money/investment/gold/2954785" rel="noopener" target="_blank">Thairath</a>, not today\'s price:</p>'
+            f'<div class="tbl-wrap"><table class="tbl"><caption>Gold Traders Association prices per baht weight, 24 Aug 2026 (example, not today)</caption><thead><tr><th scope="col">96.5% gold</th><th scope="col">Shop buys at</th><th scope="col">Shop sells at</th></tr></thead><tbody>'
+            f'<tr><th scope="row">Bar (15.244 g)</th><td>THB 71,300.00</td><td>THB 71,500.00</td></tr>'
+            f'<tr><th scope="row">Ornament (15.16 g)</th><td>THB 69,872.44</td><td>THB 72,300.00</td></tr></tbody></table></div>'
+            f'<p>On that day a bar cost THB 200 more to buy than a shop paid for it, while an ornament cost THB 2,427.56 more, before the making charge, which the published prices do not include. Ask for the association price, the making charge and the buyback price as separate figures, then compare the gold part with the table above. The <a href="/guides/gold-making-charges-explained/">gold making charges guide</a> explains how charges are quoted, and <a href="/guides/how-to-get-the-best-price-selling-gold-jewellery/">how to get the best price selling gold jewellery</a> covers selling back.</p>'
+            f'<h2>Tax on gold in Thailand</h2>'
+            f'<p>Thailand charges no import or export duty and no VAT on gold bullion (<a href="https://www.lbma.org.uk/publications/spotlight-on-thailand/chapter-2-introduction-and-regulations" rel="noopener" target="_blank">LBMA</a>). The Revenue Department exempts registered traders who sell gold of at least 96.5% that is not yet made into accessories (<a href="https://www.rd.go.th/fileadmin/user_upload/kormor/7_Jewel_Business.pdf" rel="noopener" target="_blank">Revenue Department</a>). On plain gold jewellery, 7% VAT applies only to the making charge and the price spread, so it adds about 0.2% to the price in the LBMA\'s worked example; studded jewellery and imported jewellery pay VAT on their full value. Confirm current rates before a large purchase. For pure gold in every currency, see the <a href="/gold-price/24k/">24K gold price</a>, and for the nearest standard karat, the <a href="/gold-price/22k/">22K gold price</a>.</p>')
+
+
 def _bdt_today():
     """(per vori dict, per gram dict, date text, previous 22K per vori or None) for the BDT lede, from local-rates.json and bajus-history.json (A41, 11 Dec, queue row 17)."""
     import json, datetime
@@ -757,7 +781,7 @@ def _bdt_today():
     return vori, g, f"{d.day} {d.strftime('%B %Y')}", prev
 
 
-EXTRA = {"usd": _usd_block, "bdt": _bajus_block, "inr": lambda: _national_block("inr"), "pkr": lambda: _national_block("pkr"), "aed": lambda: _national_block("aed"), "try": _try_block, "cad": _cad_block, "aud": _aud_block, "sgd": _sgd_block, "myr": _myr_block, "egp": _egp_block, "ngn": _ngn_block, "php": _php_block, "idr": _idr_block, "lkr": _lkr_block, "hkd": _hkd_block, "sar": _sar_block}
+EXTRA = {"usd": _usd_block, "bdt": _bajus_block, "inr": lambda: _national_block("inr"), "pkr": lambda: _national_block("pkr"), "aed": lambda: _national_block("aed"), "try": _try_block, "cad": _cad_block, "aud": _aud_block, "sgd": _sgd_block, "myr": _myr_block, "egp": _egp_block, "ngn": _ngn_block, "php": _php_block, "idr": _idr_block, "lkr": _lkr_block, "hkd": _hkd_block, "sar": _sar_block, "thb": _thb_block}
 
 
 UNITS = {"bdt": "gram and vori", "inr": "gram and 10 grams", "pkr": "tola and 10 grams", "npr": "tola and 10 grams",
@@ -783,6 +807,7 @@ NAT_DESC = {
     "hkd": "Gold price in Hong Kong today per tael (37.429 g) and per gram in HKD for 24K chuk kam, 22K and 18K, with the gold marks and a price graph.",
     "idr": "Harga emas hari ini: live gold price in Indonesia per gram in rupiah, Antam Logam Mulia, VAT on jewellery under PMK 48/2023 and PPh 22 rules.",
     "sar": "Gold price in Saudi Arabia today per gram in riyals for 21K, 22K, 24K and 18K, dated, with 15% VAT, making charges and a worked jewellery bill.",
+    "thb": "Gold price in Thailand today per baht weight (15.244 g bar, 15.16 g ornament) and per gram for 96.5% gold in baht, dated, with VAT rules and a price graph.",
     "aed": "Gold rate in Dubai today: the dated Dubai Gold and Jewellery Group rate per gram and tola for 24K, 22K, 21K and 18K, with VAT, making charges and live price.",
 }
 
@@ -889,6 +914,15 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
                  f"At the last reported price ({d}), 21K gold (875) was {m(ref_karat_g(21))} per gram and {m(ref_karat_g(21) * 10)} per 10 grams, the gold value only. "
                  "A jeweller adds a making charge and 15% VAT, so the shop price is higher. The board on this page shows the live figure.")] + faqs
         fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
+    if slug == "thb" and ref_has("THB"):
+        # Answer-first dated lede for "gold price in Thailand today" per baht weight (A41, 11 Dec, queue row 26)
+        d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+        g965 = REF["oz"] / OZT_G * 0.965
+        m = lambda v: money_ref(v, "THB", 0)
+        lede = (f"<strong>Gold price in Thailand today: at the last reported spot price ({d}), the gold in a 1 baht bar of 96.5% gold (15.244 g) was worth about {m(g965 * 15.244)}, "
+                f"and 1 gram of 96.5% gold about {m(g965)}.</strong> "
+                "Thai shops quote the Gold Traders Association price per baht weight instead, which adds the local premium and the shop spread; "
+                "the <a href='#thb-baht-table'>baht weight table</a> shows how to read it. The board below shows the live world price in baht with a price history chart.")
     if code == "USD" and REF:
         # Answer-first dated lede for "gold price today in the USA" and "gold price for today" (A33, 11 Dec, task 202612101734)
         d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
