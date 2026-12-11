@@ -758,6 +758,16 @@ guide("gold-plated-vs-gold-filled-vs-vermeil", "Gold plated vs gold filled vs ve
       "What gold plated, gold filled and vermeil jewellery contain, how long each lasts, and what each is worth when sold.",
       "bill", 5, f'''
 {tbl(["Type", "What it is", "Marks", "Scrap value"], [["Solid gold", "Gold alloy all the way through", "9K to 24K, 375 to 999", "Full gold content"], ["Gold filled", "A thick gold layer bonded to a base metal core, at least 1/20 of the weight", "GF, 1/20 14K GF", "Small"], ["Rolled gold plate", "The same bonded layer, at least 1/40 of the weight", "RGP, 1/40 12K R.G.P.", "Small"], ["Vermeil", "Gold plating over sterling silver", "925 with vermeil", "Mostly the silver"], ["Gold plated", "A very thin gold layer over base metal", "GP, GEP, HGE", "Negligible"]], "Gold jewellery types")}
+<h2>What does GP mean on jewellery?</h2>
+<p>GP stands for gold plated: a thin layer of gold over another metal, usually brass, copper or steel. A piece stamped 14K GP or 18K GP is not 14K or 18K gold; the karat describes only the plating. The same is true of GEP, HGE, RGP and GF, and a stamp such as "1/20 12K GF" means that 1/20 of the metal's weight is 12K gold alloy and the rest is base metal. The table lists each mark, the minimum gold layer the US Federal Trade Commission's jewelry guides set for it where one exists, and what a scrap buyer pays for.</p>
+{tbl(["Mark", "What it means", "Gold layer (US FTC minimum)", "Scrap value"],
+     [["GP, 14K GP, 18K GP", "Gold plated: a thin gold layer over base metal", "A very thin film, measured in microns", "Negligible"],
+      ["GEP, G.E.P.", "Gold electroplate: gold deposited by electric current", "At least 10K gold, equal to at least 0.175 microns of fine gold", "Negligible"],
+      ["HGE, H.G.E.", "Heavy gold electroplate: a thicker electroplated layer", "At least 10K gold, equal to at least 2.5 microns of fine gold", "Negligible"],
+      ["RGP, 1/40 12K R.G.P.", "Rolled gold plate: a gold alloy sheet bonded to base metal", "At least 10K, at least 1/40 of the weight of the metal", "Small"],
+      ["GF, 1/20 14K GF, 1/20 12K GF", "Gold filled: a thicker bonded gold alloy layer", "At least 10K, at least 1/20 of the weight of the metal", "Small, from the gold layer only"],
+      ["Vermeil, 925 with vermeil", "Gold plating over sterling silver", "Gold over sterling silver (925)", "Mostly the silver"]], "Plated and filled gold marks and what they mean")}
+<p>Worked example: a 10 g bracelet stamped 1/20 14K GF contains at least 0.5 g of 14K gold alloy, which holds about 0.29 g of pure gold. At an example spot price of {money(SPOT)} per ounce, that gold is worth about {money(melt(0.5, 14))} before a refiner's charges, against {money(melt(10, 14))} for a solid 14K bracelet of the same weight. This is why a buyer who tests the piece pays little for it. These marks are US terms; other countries set their own rules. To check whether an unmarked piece is solid, see <a href="/guides/how-to-tell-if-gold-is-real/">how to tell if gold is real</a>.</p>
 <h2>Gold plated</h2>
 <p>Plating deposits a very thin film of gold, often measured in microns, over brass, copper or steel. In the United States, the FTC's jewelry guides allow "gold electroplate" for a layer of at least 10K gold equal to 0.175 microns of fine gold, and "heavy gold electroplate" for 2.5 microns. It looks like gold when new and wears through with use. It has almost no gold value.</p>
 <h2>Gold filled</h2>
@@ -766,14 +776,15 @@ guide("gold-plated-vs-gold-filled-vs-vermeil", "Gold plated vs gold filled vs ve
 <p>Vermeil is sterling silver coated in gold. It is a good middle ground for appearance and price. Its resale value comes mainly from the silver.</p>
 <h2>Which to choose</h2>
 <p>For pieces you will wear daily for years or want to hold value, solid gold is the only option that keeps its metal value. For fashion pieces, gold filled and vermeil wear better than plating at a fraction of the price.</p>''',
-      faqs=[("Is gold filled worth anything?", "A little. The gold layer is at least 1/20 of the weight, so the gold content is small compared with solid gold."),
+      faqs=[("What does GP mean on gold jewellery?", "GP means gold plated: a thin layer of gold over base metal. A 14K GP or 18K GP stamp describes the plating only, so the piece is not solid gold and has almost no scrap value."),
+            ("Is gold filled worth anything?", "A little. The gold layer is at least 1/20 of the weight, so the gold content is small compared with solid gold."),
             ("Does vermeil tarnish?", "The gold layer can wear over time, exposing the silver beneath, which can tarnish.")],
       tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/karat-purity-converter/", "Karat and Purity")],
       keyfigs=[("Gold filled minimum", "1/20 by weight")],
       sources=[("US Code of Federal Regulations: 16 CFR 23.3, misrepresentation as to gold content (gold filled, rolled gold plate, electroplate)", "https://www.law.cornell.edu/cfr/text/16/23.3"),
                ("US Federal Trade Commission: Buying platinum, gold and silver jewelry (karat marks, gold plating wears away)", "https://consumer.ftc.gov/articles/buying-platinum-gold-and-silver-jewelry")],
       corrections=[("2026-12-10", "The table listed RGP (rolled gold plate) as a thin electroplated layer. Under 16 CFR 23.3 rolled gold plate is a bonded layer of at least 1/40 of the weight; it now has its own row, and the FTC minimums for gold filled and electroplate are stated in the text.")],
-      updated="2026-12-10")
+      updated="2026-12-12")
 
 
 # ---------- one file per article in build/articles/ (newest last) ----------
