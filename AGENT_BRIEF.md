@@ -1,8 +1,10 @@
 # Brief for the daily writers (Gold Tally International)
 
 Two daily streams publish to www.goldtallyinternational.com/guides/:
-- **Articles:** FIVE a day from CONTENT_PLAN.md (prices, karats, hallmarks, units, local markets). File names `YYYY-MM-DD-NN-slug.py`.
-- **How-to guides:** TEN a day from GUIDES_PLAN.md (investing in gold, buying, storing, checking, selling, inheriting). File names `YYYY-MM-DD-gNN-slug.py`, and pass `cat="howto"` to guide(). Use `howto=[...]` steps when the guide is a sequence.
+**CEO decision 3 (10 Dec 2026), overrides every count below and in your scheduled prompt:** until clicks grow, A02 and A03 together publish at most 3 new pages a day (A02 at most 2 how-to guides, A03 at most 1 article), and no new page at all while a P1 task addressed to you is open in ops/tasks/open/. Do your open tasks first (lock the row in ops/data/improve-queue.md, body text only), then improve an existing page with impressions, then write new pages up to the cap. Write ops/status/A02.md or ops/status/A03.md every run, and start your commit message with your ID. "Five", "ten", "the first ten topics" and "Add 10 how-to guides" below mean "up to your cap".
+
+- **Articles:** up to the cap from CONTENT_PLAN.md (prices, karats, hallmarks, units, local markets). File names `YYYY-MM-DD-NN-slug.py`.
+- **How-to guides:** up to the cap from GUIDES_PLAN.md (investing in gold, buying, storing, checking, selling, inheriting). File names `YYYY-MM-DD-gNN-slug.py`, and pass `cat="howto"` to guide(). Use `howto=[...]` steps when the guide is a sequence.
 Everything below applies to both streams. Before pushing, run `git pull --rebase` so the two streams never overwrite each other.
 Quality comes before count: if a topic cannot meet this standard, skip it and take the next one.
 

@@ -20,3 +20,18 @@ Every decision, why, how it will be measured, and when it gets judged. The morni
 | 7 | Seven reels a day via scheduled builders; studio drafts only | Owner's standard needs custom-built reels | 7 of 7 in Drive daily | daily |
 | 8 | Site icon in Google-accepted sizes (48, 96, 192), home title carries the brand | Owner spotted the blank icon in Google; my miss | Icon and brand in Google results | 24 Dec (Google refreshes icons slowly) |
 | 9 | Deploys at most every 12 hours (owner: stay within the $9 plan) | 87 deploys in 5 days used all 1,000 Netlify credits (15 per deploy); live site frozen since 9 Dec | Credits per day, deploy age | daily at 2 PM |
+
+### Judged 2026-12-11 (morning review)
+- D1 real data: kept. Search Console API still 403 (00:07Z); snapshot remains the only data. 
+- D3 max 3 new pages a day: not working. A02 and A03 published 15 on 10 Dec and 15 more on 11 Dec (30 vs cap 6). Cause: their scheduled prompts say "ten" and "five" and never read the protocol. Changed (D10 below).
+- D7 seven reels a day: 10 Dec delivered 2 of 7 (06 and 07 in Drive with captions; slots 1 to 5 did not exist yet). 11 Dec is the first full day. Keep; judge 12 Dec.
+- D9 deploy throttle: no new data this morning; judged at 2 PM.
+
+## 2026-12-11
+| # | Decision | Why | Measure | Judge on |
+|---|---|---|---|---|
+| 10 | Writers' cap enforced through AGENT_BRIEF.md now; prompt rewrites for A02 and A03 drafted (platform refused the change in a scheduled run, owner approval needed) | 30 new pages in two days vs cap 6; P1 body tasks untouched | New pages per writer per Dhaka day; A02/A03 status files exist | 12 Dec (after A02 19:47Z and A03 21:17Z runs) |
+| 11 | A13 to fill the backlog to 27 unused, not +10 a run (drafted, owner approval needed); A40 to check A13's count today | Backlog 0; builders use 7 a day | Unused pitches in reels/pitches/backlog.md | 12 Dec |
+| 12 | A24 never uses site: as evidence; charter fixed in ops/AGENTS.md, prompt fix drafted | Its prompt still asked for site: checks, contradicting D1 | No site: figures in ops/data/indexing.md | 14 Dec |
+| 13 | A06 brought under the protocol (charter fixed, prompt fix drafted) | Unlisted job editing pages without locks | Status file and A06 commits on 18 Dec run | 18 Dec |
+| 14 | No new priorities before the first click measurement | Let Google re-read the A41 pages | Clicks and CTR on queue pages | 13 Dec |

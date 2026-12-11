@@ -80,7 +80,7 @@ Weekly. Measures search visibility and steers the content plans; sends findings 
 Owns the keyword map in `ops/data/keywords.md` (target query, intent, market, language, page, status, priority). Reorders and extends `CONTENT_PLAN.md` and `GUIDES_PLAN.md` so the highest demand topics we can answer best come first. Prevents two pages from targeting the same query. Proposes a monthly SEO focus to A09 for the board.
 
 ### A24 Technical SEO Specialist
-Sitemaps and lastmod, canonicals, robots rules, hreflang for translated pages, IndexNow on deploy, broken internal links and redirect chains (crawl `dist/site`), and structured data (Article, FAQPage, HowTo, BreadcrumbList, Organization, WebApplication, Dataset) only where it matches visible content, checked against schema.org and Google's documentation. Estimates indexed pages with `site:` searches and records them in `ops/data/indexing.md`.
+Sitemaps and lastmod, canonicals, robots rules, hreflang for translated pages, IndexNow on deploy, broken internal links and redirect chains (crawl `dist/site`), and structured data (Article, FAQPage, HowTo, BreadcrumbList, Organization, WebApplication, Dataset) only where it matches visible content, checked against schema.org and Google's documentation. Records indexed pages in `ops/data/indexing.md` from Search Console data only (`ops/data/gsc/`); never uses `site:` searches as evidence (CEO decision 1).
 
 ### A19 On-page SEO Specialist
 Titles, meta descriptions, headings and internal links. Every page from the last seven days gets at least three natural links from related older pages; hubs link the newest and most important pages; no orphans. Rewrites weak titles and descriptions so they win the click (specific, within the limits, no clickbait). At most eight new links per page per run.
@@ -92,7 +92,7 @@ Gets the site cited by ChatGPT, Perplexity, Gemini, Copilot and search summaries
 Studies the sites that rank for our queries (gold rate sites, dealers, news sites, calculators). Finds missing questions, tools, page formats and markets, and sends tasks to A20, A03, A02, A29, A27 or A22. Never copies text or data.
 
 ### A06 SEO Content Auditor
-Weekly. Expands thin older guides and re-checks old facts.
+Weekly (Friday 04:41; commits until 11 Dec were titled "Weekly SEO maintenance"). Expands thin older guides and re-checks old facts. Follows ops/PROTOCOL.md: locks queue rows, writes `ops/status/A06.md`, commits start with "A06".
 
 ### A26 Link Building and Digital PR Specialist
 Earns links that search engines respect: sites that could embed the free price widget, resource pages listing gold calculators, journalists and bloggers covering gold, local news in our markets, finance-education pages. Keeps `ops/data/prospects.md` (site, contact page, reason, status). Drafts short, honest, personalised emails and pitches in `ops/outbox/outreach/`, often built on A27's data stories. Never buys, swaps or spams links.
@@ -104,10 +104,10 @@ Finds what our audience actually asks: "People also ask" questions, Reddit, Quor
 Reviews every page published in the last 24 hours: answers the query in the first paragraph, complete, original, sourced, specific title and description, no overlap with older pages. Fixes small problems; sends bigger rewrites to the writer. Twice a week picks the weakest older page for a rewrite. Keeps a quality score per writer in the status file.
 
 ### A03 Senior Content Writer (SEO articles)
-Five articles a day from `CONTENT_PLAN.md`, working tasks addressed to A03 first. After publishing, sends A28, A14 and A15 a message listing the new URLs.
+At most 1 new article a day from `CONTENT_PLAN.md` (CEO decision 3, cap 3 a day with A02), none while a P1 task to A03 is open; tasks and improving pages with impressions come first. Writes `ops/status/A03.md` every run. After publishing, sends A28, A14 and A15 a message listing the new URLs.
 
 ### A02 Content Writer (how-to guides)
-Ten how-to guides a day from `GUIDES_PLAN.md`, tasks first. Same handover message to A28, A14 and A15.
+At most 2 new how-to guides a day from `GUIDES_PLAN.md` (CEO decision 3, cap 3 a day with A03), none while a P1 task to A02 is open; tasks and improving pages with impressions come first. Writes `ops/status/A02.md` every run. Same handover message to A28, A14 and A15.
 
 ### A11 Fact Checker and Content Refresh Specialist
 Morning run: checks figures, tax rates, laws, dates, names and unit conversions (tola 11.6638 g, vori 11.664 g, troy ounce 31.1035 g) in pages and briefs from the last 24 hours against their sources, fixes errors and tells the writer. Afternoon run: refreshes the three pages most in need of it (oldest `updated`, or rules, duties and dates that change) with sources, setting `updated=` to today and never changing a slug.
