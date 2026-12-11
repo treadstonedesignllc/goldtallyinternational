@@ -979,12 +979,15 @@ KARAT_PAGES = [
       "The 21K price per gram is the 24K price multiplied by 0.875.",
       "In the Philippines and among Gulf workers' families, 21K pieces are often called Saudi gold."],
      [("What is 875 gold?", "21K gold, 87.5% pure."), ("Where is 21K gold most common?", "Saudi Arabia, Egypt and the wider Middle East.")]),
-    (18, "750", "75%", "18K gold price today per gram", "18K gold price today",
+    (18, "750", "75%", "18K Gold Price Today: 750 Gold per Gram, Ounce and Tola", "18K gold price today: 750 gold per gram, ounce and tola",
      "18K gold price per gram, per 10 grams and per ounce in 36 currencies, with a value calculator.",
      ["18K gold is 75% pure and hallmarked 750. It is the international standard for fine jewellery, watches and diamond settings.",
       "The 18K price per gram is the 24K price multiplied by 0.75.",
       "18K can be yellow, white or rose depending on the metals mixed with the gold."],
-     [("What is 750 gold?", "18K gold: 75% pure."), ("Is 18K white gold real gold?", "Yes. It is 75% gold alloyed with white metals and usually rhodium plated.")]),
+     [("What is 750 gold?", "18K gold: 75% pure."),
+      ("What is the 18K gold price per gram today?", "Multiply the 24K price per gram by 0.75. The table on this page shows the 18K price per gram live in 36 currencies, and the section below it lists the latest 18K shop rates published in India, the UAE and Bangladesh."),
+      ("Is 18K gold worth more than 14K gold?", "Per gram, yes. 18K holds 75% gold and 14K holds 58.5%, so a gram of 18K contains about 28% more gold (0.75 ÷ 0.585 = 1.28). <a href='/guides/18k-vs-14k-gold/'>18K vs 14K gold</a> compares price, colour and wear."),
+      ("Is 18K white gold real gold?", "Yes. It is 75% gold alloyed with white metals and usually rhodium plated. <a href='/guides/white-gold-vs-yellow-gold/'>White gold vs yellow gold</a> explains the difference in price and care.")]),
     (14, "585", "58.5%", "14K Gold Price Today: Per Gram, Pennyweight and Ounce", "14K gold price today per gram, pennyweight and ounce",
      "14K gold price per gram, per pennyweight and per ounce in 36 currencies, with a value calculator.",
      ["14K gold is 58.5% pure and hallmarked 585. It is the most common jewellery karat in the United States and is widely used in Europe.",
@@ -1118,6 +1121,61 @@ def _k14_units():
             f'If you are choosing between karats, <a href="/guides/18k-vs-14k-gold/">18K vs 14K gold</a> compares price and wear, and the <a href="/gold-price/usd/">gold price in the USA</a> page shows every karat in dollars.</p>')
 
 
+_K18_MARKETS = [("inr", "India", "/gold-price/inr/", "excludes 3% GST and making charges"),
+                ("aed", "United Arab Emirates", "/gold-price/aed/", "before 5% VAT and making charges")]
+
+
+def _k18_lede():
+    """Answer-first dated sentence for /gold-price/18k/ (A41, 11 Dec). Empty if the reference is stale."""
+    if not REF:
+        return ""
+    d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+    g = ref_karat_g(18)
+    return (f" At the last reported price ({d}), 18K gold was {money_ref(g)} per gram, {money_ref(g * 10)} per 10 grams, {money_ref(g * TOLA_G)} per tola and {money_ref(g * OZT_G)} per troy ounce,"
+            f" from spot gold at {money_ref(REF['oz'])} per troy ounce. The table below updates live in 36 currencies.")
+
+
+def _k18_local():
+    """Published 18K shop rates (local-rates.json) and dated 18K values in USD, EUR and GBP (A41, 11 Dec)."""
+    import json, datetime
+    rows = []
+    for slug, name, href, basis in _K18_MARKETS:
+        e, when = national_rate(slug)
+        if not e or "18" not in e.get("gold", {}):
+            continue
+        sym = _NATIONAL[slug]["sym"]
+        ulab, uf = _NATIONAL[slug]["unit"]
+        rows.append(f'<tr><th scope="row"><a href="{href}">{name}</a></th><td><a href="{e.get("source_url", "")}" rel="noopener" target="_blank">{e.get("body", _NATIONAL[slug]["short"])}</a>, {when}</td>'
+                    f'<td>{_money(sym, e["gold"]["18"])}</td><td>{_money(sym, e["gold"]["18"] * uf)} {ulab.lower()}</td><td>{basis}</td></tr>')
+    try:
+        bd = json.load(open(os.path.join(os.path.dirname(__file__), "..", "src", "static", "data", "local-rates.json"), encoding="utf-8"))["BD"]
+        d = datetime.date.fromisoformat(bd["announced"])
+        v = bd["gold"]["18"]
+        rows.append(f'<tr><th scope="row"><a href="/gold-price/bdt/">Bangladesh</a></th><td><a href="{bd.get("source_url", "")}" rel="noopener" target="_blank">{bd["body"]}</a>, {d.day} {d.strftime("%B %Y")}</td>'
+                    f'<td>Tk {v:,}</td><td>Tk {round(v * _VORI):,} per vori</td><td>VAT included, before making charges</td></tr>')
+    except Exception:
+        pass
+    out = ""
+    if rows:
+        out += (f'<h2>18K gold rate in India, the UAE and Bangladesh</h2>'
+                f'<p>Jewellers in these markets quote a daily 18 karat rate published by a national jewellers\' body. These are dated records of the latest published rate, not live prices; a newer rate may have been announced since.</p>'
+                f'<div class="tbl-wrap"><table class="tbl"><caption>Latest published 18K (750) shop rates</caption><thead><tr><th scope="col">Market</th><th scope="col">Published by</th><th scope="col">18K per gram</th><th scope="col">Common unit</th><th scope="col">Taxes and charges</th></tr></thead><tbody>{"".join(rows)}</tbody></table></div>')
+    if REF:
+        d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+        g = ref_karat_g(18)
+        curs = [c for c in ("USD", "EUR", "GBP") if ref_has(c)]
+        units = [("1 gram", 1), ("10 grams", 10), ("1 troy ounce (31.1035 g)", OZT_G)]
+        tr = "".join(f'<tr><th scope="row">{lab}</th>' + "".join(f"<td>{money_ref(g * w, c)}</td>" for c in curs) + "</tr>" for lab, w in units)
+        names = {"USD": "US dollars", "EUR": "Euros", "GBP": "Pounds"}
+        out += (f'<h2>18K gold value per gram and ounce in dollars, euros and pounds</h2>'
+                f'<p>These figures use the last reported price ({d}) and are the gold value only, before tax, a dealer\'s margin or a making charge.</p>'
+                f'<div class="tbl-wrap"><table class="tbl"><caption>18K (750) gold value at the last reported price</caption><thead><tr><th scope="col">Weight</th>'
+                + "".join(f'<th scope="col">{names[c]}</th>' for c in curs) + f'</tr></thead><tbody>{tr}</tbody></table></div>'
+                f'<p>Example figure only: a 5 g 18K ring holds 5 × 0.75 = 3.75 g of pure gold, worth {money_ref(g * 5)} at that price. Stones are not gold, so weigh or estimate them out first. '
+                f'A buyer\'s offer is a share of the gold value; work out your own pieces with the <a href="/tools/gold-value-calculator/">gold value calculator</a> and read the 750 stamp with <a href="/guides/gold-hallmarks-explained/">gold hallmarks explained</a>.</p>')
+    return out
+
+
 def karat_page(k, mark, pct, title, h1, desc, paras, faqs):
     path = f"/gold-price/{k}k/"
     lede, meta, local = desc, f"Live {k}K gold price today per gram, 10 grams, tola and troy ounce in 36 currencies. {k}K is {pct} pure ({mark}). Calculator and source shown.", ""
@@ -1137,6 +1195,12 @@ def karat_page(k, mark, pct, title, h1, desc, paras, faqs):
                 " Jewellers and scrap buyers pay less than this gold value.")
         meta = "14K gold price today: live 14 karat (585) price per gram, pennyweight and troy ounce in USD and 36 currencies, with a worked 14K chain example."
         u = _k14_units()
+        local = f'<section class="band"><div class="wrap prose">{u}</div></section>' if u else ""
+    elif k == 18:
+        lede = ("<strong>The 18K gold price today is the 24K price per gram multiplied by 0.75, because 18 karat gold is hallmarked 750 (75% pure).</strong>" + _k18_lede() +
+                " Jewellers add tax and making charges, and buyers pay less than this gold value.")
+        meta = "18K gold price today: live 750 gold price per gram, 10 grams and ounce in 36 currencies, plus the latest India, UAE and Bangladesh 18K shop rates."
+        u = _k18_local()
         local = f'<section class="band"><div class="wrap prose">{u}</div></section>' if u else ""
     fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     others = "".join(f'<a class="chip" href="/gold-price/{x[0]}k/">{x[0]}K</a>' for x in KARAT_PAGES if x[0] != k)
