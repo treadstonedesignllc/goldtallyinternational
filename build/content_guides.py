@@ -512,8 +512,21 @@ guide("gold-spot-price-explained", "What is the spot price of gold? How it is se
                ("Royal Canadian Mint: How is the price of gold determined?", "https://www.mint.ca/en/lets-talk-bullion/price-discovery")])
 
 # 10 --------------------------------------------------------------
-guide("troy-ounce-vs-ounce", "Troy ounce vs ounce: why gold uses a heavier ounce", "Troy ounce vs ounce",
-      "A troy ounce is 31.1035 grams, about 9.7% heavier than an everyday ounce. See the exact figures, a conversion table and why it matters when you sell gold.",
+def _troy_block():
+    """Live 24K to 18K table per gram, per troy ounce and per ordinary ounce in USD (server-rendered from the dated reference)."""
+    from registry import ref_has, ref_karat_g, money_ref
+    pre = ref_has("USD")
+    rows = "".join(f'<tr><th scope="row">{k}K <small>{m}</small></th>' + "".join(f'<td>{money_ref(ref_karat_g(k) * w) if pre else "…"}</td>' for w in (1, 31.1034768, 28.349523125)) + "</tr>"
+                   for k, m in [(24, "999"), (22, "916"), (21, "875"), (18, "750")])
+    return ('<h2>Gold price per troy ounce today, and per ordinary ounce</h2>'
+            '<p>Spot gold is quoted in US dollars per troy ounce. The table converts today\'s price for each karat to one gram, one troy ounce and one ordinary ounce, so you can see the 9.7% gap in money. These are melt values of the gold content, before any dealer or jeweller margin.</p>'
+            '<div class="tbl-wrap"><table class="tbl"><caption>Gold price per gram, per troy ounce and per avoirdupois ounce in US dollars (spot-based)</caption><thead><tr><th scope="col">Karat</th><th scope="col">Per gram</th><th scope="col">Per troy ounce (31.1035 g)</th><th scope="col">Per ounce (28.3495 g)</th></tr></thead>'
+            f'<tbody data-unit-table="USD" data-unit-g="31.1034768" data-unit-g2="28.349523125">{rows}</tbody></table></div>'
+            '<p>For the same figures in your own currency, see the <a href="/gold-price/">live gold price</a> page. How the per ounce figure is set each day is explained in <a href="/guides/gold-spot-price-explained/">the gold spot price explained</a>.</p>')
+
+
+guide("troy-ounce-vs-ounce", "Troy Ounce vs Ounce: How Many Grams in a Troy Ounce?", "Troy ounce vs ounce",
+      "Troy ounce vs ounce: a troy ounce is 31.1035 g, an ordinary ounce 28.35 g, so troy is 9.7% heavier. Conversion table and gold price per troy ounce today.",
       "tola", 6, f'''
 <p><strong>One troy ounce is exactly 31.1034768 grams (480 grains). One ordinary, or avoirdupois, ounce is 28.349523125 grams (437.5 grains). The troy ounce is about 9.7% heavier.</strong> Gold, silver, platinum and palladium are priced and weighed in troy ounces; food, post and everyday goods use the avoirdupois ounce.</p>
 {tbl(["", "Troy ounce (oz t)", "Avoirdupois ounce (oz)"], [["Grams", "31.1034768", "28.349523125"], ["Grains", "480", "437.5"], ["Pennyweights", "20", "18.23"], ["Ounces in a pound", "12 (troy pound, 373.24 g)", "16 (pound, 453.59 g)"], ["Used for", "Gold, silver, platinum, palladium", "Food, post, everyday goods"]], "Troy ounce and avoirdupois ounce compared")}
@@ -524,9 +537,10 @@ guide("troy-ounce-vs-ounce", "Troy ounce vs ounce: why gold uses a heavier ounce
 <h2>Why it matters when you weigh or sell gold</h2>
 <p>A kitchen or postal scale set to ounces measures avoirdupois ounces. If a chain reads 1.00 oz on that scale, it weighs 28.35 g, which is 0.9115 troy ounces. Multiply 1.00 by the price per troy ounce and you overstate its gold by 9.7%.</p>
 <p>Worked example at the example spot price of {money(SPOT)} per troy ounce (an example figure, not a live price): a 24K piece weighing 1.00 avoirdupois ounce holds 0.9115 oz t of gold, worth {money(SPOT * 0.9114583)}, not {money(SPOT)}. For a karat piece, multiply again by its purity: 22K is 91.67% gold, so the same weight in 22K holds gold worth {money(SPOT * 0.9114583 * 22 / 24)}. The safest habit is to weigh in grams, then convert. The <a href="/tools/gold-value-calculator/">gold value calculator</a> does the purity step for you.</p>
+{_troy_block()}
 <h2>Troy ounces to grams and kilograms</h2>
 {tbl(["Troy ounces", "Grams", "Tola"], [["0.1 oz t", "3.110", "0.267"], ["0.25 oz t", "7.776", "0.667"], ["0.5 oz t", "15.552", "1.333"], ["1 oz t", "31.103", "2.667"], ["10 oz t", "311.035", "26.667"], ["32.1507 oz t", "1,000 (1 kg)", "85.735"], ["100 oz t", "3,110.348", "266.667"]], "Troy ounces to grams and tola")}
-<p>One gram is 0.0321507 troy ounces, so 10 g is 0.3215 oz t and 100 g is 3.2151 oz t. One kilogram is 32.1507 troy ounces. Convert any amount in the <a href="/tools/gold-unit-converter/">gold unit converter</a>.</p>
+<p>One gram is 0.0321507 troy ounces, so 10 g is 0.3215 oz t and 100 g is 3.2151 oz t. One kilogram is 32.1507 troy ounces. Convert any amount in the <a href="/tools/gold-unit-converter/">gold unit converter</a>. For tola, tael, baht and other local weights, see <a href="/guides/gold-weight-units-around-the-world/">gold weight units around the world</a>.</p>
 <h2>Why is gold measured in troy ounces?</h2>
 <p>Habit and law kept the troy system for precious metals while everyday trade moved to avoirdupois weights. According to the LBMA, the troy ounce, grain and pennyweight have been used to weigh precious metals in England since the 12th century or earlier, and the name is usually traced to the weights used at the medieval fair of Troyes in France, though the origin is not certain. In 1527 the English standard for coinage moved to the troy pound of 12 troy ounces. London bullion trading kept the unit, and world gold and silver prices are still quoted in US dollars per troy ounce.</p>
 <h2>Is a troy pound heavier than a pound?</h2>
@@ -537,6 +551,7 @@ guide("troy-ounce-vs-ounce", "Troy ounce vs ounce: why gold uses a heavier ounce
             ("Is a troy ounce heavier than an ounce?", "Yes. A troy ounce (31.1035 g) is about 9.7% heavier than an avoirdupois ounce (28.3495 g)."),
             ("Does \"oz\" on a gold coin mean troy ounce?", "Yes. Weights on bullion coins and bars, and gold prices per ounce, use the troy ounce even when they write only \"oz\"."),
             ("How many troy ounces in a kilo?", "32.1507 troy ounces in one kilogram."),
+            ("Is the gold price per ounce for a troy ounce?", "Yes. Spot gold prices per ounce, such as the LBMA Gold Price, are per troy ounce of pure gold. To get the price per ordinary ounce, multiply by 0.9115; to get the price per gram, divide by 31.1035."),
             ("How many troy ounces in a pound?", "A troy pound has 12 troy ounces. An everyday (avoirdupois) pound of 453.59 g equals 14.58 troy ounces."),
             ("Can I weigh gold on a kitchen scale?", "You can, if it shows grams and is accurate to at least 0.1 g. Do not use its ounce setting: it shows avoirdupois ounces, which are 9.7% lighter than troy ounces.")],
       tools=[("/tools/gold-unit-converter/", "Unit Converter"), ("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/gold-price/", "Live Gold Price")],
@@ -544,7 +559,7 @@ guide("troy-ounce-vs-ounce", "Troy ounce vs ounce: why gold uses a heavier ounce
       sources=[("NIST Handbook 44 (2026), Appendix C: General Tables of Units of Measurement (troy and avoirdupois tables, grain = 64.79891 mg)", "https://www.nist.gov/document/2026-nist-handbook-44-appendix-c"),
                ("LBMA: The Troy Ounce (origin, 1527 troy pound standard, 1 troy ounce = 31.1034768 g)", "https://www.lbma.org.uk/wonders-of-gold/items/the-troy-ounce"),
                ("The Perth Mint: Troy ounce vs ounce, what's the difference?", "https://www.perthmint.com/news/investor/investor-knowledge/troy-ounce-vs-ounce-whats-the-difference/")],
-      updated="2026-12-09")
+      updated="2026-12-11")
 
 # 11 --------------------------------------------------------------
 _w18 = [2, 5, 10, 20]

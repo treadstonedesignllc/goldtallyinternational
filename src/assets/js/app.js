@@ -142,10 +142,10 @@
       }).join("");
     });
     $$("[data-unit-table]").forEach(function (t) {
-      var cur = t.getAttribute("data-unit-table"), w = +t.getAttribute("data-unit-g") || 1;
+      var cur = t.getAttribute("data-unit-table"), w = +t.getAttribute("data-unit-g") || 1, w2 = +t.getAttribute("data-unit-g2") || 0;
       t.innerHTML = [24, 22, 21, 18].map(function (k) {
         var g = GT.karatPerGram(SNAP, cur, k), kk = GT.KARATS.filter(function (x) { return x.k === k; })[0];
-        return "<tr><th scope=row>" + k + "K <small>" + kk.mark + "</small></th><td>" + money(g, cur, 2) + "</td><td>" + money(g * w, cur, 2) + "</td></tr>";
+        return "<tr><th scope=row>" + k + "K <small>" + kk.mark + "</small></th><td>" + money(g, cur, 2) + "</td><td>" + money(g * w, cur, 2) + "</td>" + (w2 ? "<td>" + money(g * w2, cur, 2) + "</td>" : "") + "</tr>";
       }).join("");
     });
     $$("[data-markets]").forEach(function (m) {
