@@ -116,7 +116,7 @@ CUR_PAGES = [
       ("How do I convert the tola rate to a price per gram?", "Divide the tola rate by 11.6638. For the 10 gram rate, divide the tola rate by 1.16638."),
       ("How is the 22K rate worked out from the 24K tola rate?", "Multiply the 24K rate by 0.9167. For 21K multiply by 0.875, and for 18K by 0.75."),
       ("Why is the local tola rate different from Gold Tally International's figure?", "Gold Tally International converts the international spot price. Local rates add dealer premiums and reflect the exchange rate in the local market.")]),
-    ("bdt", "BDT", "Bangladeshi taka", "Gold price in Bangladesh today: BAJUS rate per vori", "Gold price in Bangladesh today",
+    ("bdt", "BDT", "Bangladeshi taka", "Gold Price in Bangladesh Today: BAJUS 22K Rate per Vori", "Gold price in Bangladesh today: BAJUS rate per vori and gram",
      "The BAJUS gold rate per vori and per gram for 22K, 21K, 18K and traditional gold, with the live world price in taka and its history.",
      ["The gold price in Bangladesh is the retail rate set by the Bangladesh Jewellers Association (BAJUS). One BAJUS rate applies nationwide, so shops in Dhaka, Chattogram and every other city start from the same figure for each grade. BAJUS announces it per vori (also written bhori) for four grades: 22K, 21K, 18K and traditional gold.",
       "BAJUS reviews its rates against the price of local pure gold, which traders call tejabi gold, and the world market, and it can change them more than once in a week. A new rate usually takes effect from 10 am on the day it is announced, and national newspapers such as <a href='https://en.bonikbarta.com/business/Yuq9q56YITtzECF9' rel='noopener' target='_blank'>Bonik Barta</a> report each change. The official list is on the <a href='https://www.bajus.org/gold-price' rel='noopener' target='_blank'>BAJUS website</a>.",
@@ -369,7 +369,7 @@ def _bajus_block():
     half = g22 * _VORI / 2
     mk = half * 0.06
     src = bd.get("source_url", "https://www.bajus.org/gold-price")
-    return f'''<h2>BAJUS gold rate per vori and per gram</h2>
+    return f'''<h2 id="bajus-rate">BAJUS gold rate per vori and per gram</h2>
 <p>Rates in force from {when}, VAT included, before making charges. Per vori figures are the per gram rate multiplied by 11.664. Source: <a href="{src}" rel="noopener" target="_blank">Bangladesh Jewellers Association (BAJUS)</a>.</p>
 <div class="tbl-wrap"><table class="tbl"><caption>BAJUS gold rates in force from {when}</caption><thead><tr><th scope="col">Grade</th><th scope="col">Per vori (bhori)</th><th scope="col">Per gram</th></tr></thead><tbody>{rows}</tbody></table></div>
 <p>This is a dated record, not a live price. BAJUS may have announced a newer rate since {when}. Every earlier change, with all four grades and a news report for each, is in our <a href="/guides/bajus-gold-price-history/">BAJUS gold price history</a>.</p>
@@ -732,6 +732,31 @@ def _sar_block():
             f'To compare a Saudi price with Dubai or your home country, use the <a href="/tools/dubai-vs-home-gold-price/">Dubai vs home calculator</a>.</p>')
 
 
+def _bdt_today():
+    """(per vori dict, per gram dict, date text, previous 22K per vori or None) for the BDT lede, from local-rates.json and bajus-history.json (A41, 11 Dec, queue row 17)."""
+    import json, datetime
+    d0 = os.path.join(os.path.dirname(__file__), "..", "src", "static", "data")
+    try:
+        bd = json.load(open(os.path.join(d0, "local-rates.json"), encoding="utf-8"))["BD"]
+        d = datetime.date.fromisoformat(bd["announced"])
+        g = bd["gold"]
+        assert all(k in g for k in ("22", "21", "18", "trad"))
+    except Exception:
+        return None
+    vori = {k: round(g[k] * _VORI) for k in g}
+    prev = None
+    try:
+        rows = json.load(open(os.path.join(d0, "bajus-history.json"), encoding="utf-8"))["rows"]
+        if rows[-1]["effective"] == bd["announced"]:
+            r = rows[-1]
+            vori = {"22": r["k22"], "21": r["k21"], "18": r["k18"], "trad": r["trad"]}
+            if len(rows) > 1:
+                prev = rows[-2]["k22"]
+    except Exception:
+        pass
+    return vori, g, f"{d.day} {d.strftime('%B %Y')}", prev
+
+
 EXTRA = {"usd": _usd_block, "bdt": _bajus_block, "inr": lambda: _national_block("inr"), "pkr": lambda: _national_block("pkr"), "aed": lambda: _national_block("aed"), "try": _try_block, "cad": _cad_block, "aud": _aud_block, "sgd": _sgd_block, "myr": _myr_block, "egp": _egp_block, "ngn": _ngn_block, "php": _php_block, "idr": _idr_block, "lkr": _lkr_block, "hkd": _hkd_block, "sar": _sar_block}
 
 
@@ -742,7 +767,7 @@ UNITS = {"bdt": "gram and vori", "inr": "gram and 10 grams", "pkr": "tola and 10
 
 NAT_DESC = {
     "usd": "Gold price today in the USA: live spot gold per troy ounce and per gram in US dollars for 24K, 22K, 18K, 14K and 10K, with US Mint coins and IRS tax rules.",
-    "bdt": "Gold price in Bangladesh today: the BAJUS rate per vori and per gram for 22K, 21K, 18K and traditional gold, with VAT rules and the live world price.",
+    "bdt": "Gold price in Bangladesh today: the dated BAJUS rate per vori (bhori) and gram for 22K, 21K, 18K and traditional gold, VAT included, with the live price.",
     "inr": "Gold rate in India today: the latest IBJA 22K (916) and 24K (999) rate per gram and per 10 grams, dated and sourced, with duty, GST and the live price.",
     "pkr": "Gold rate in Pakistan today: the dated sarafa association rate per tola, 10 grams and gram for 24K and 22K, with sales tax, karat maths and the live price.",
     "npr": "Gold price in Nepal today: the FENEGOSIDA rate per tola for fine and tejabi gold, with customs duty, bank import rules and the live world price in rupees.",
@@ -815,6 +840,26 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
                     ("What is the 24K gold rate per tola in Dubai?",
                      f"At the {when} rate of {m(g['24'])} per gram, one tola (11.6638 g) of 24K gold is about {m(g['24'] * 11.6638)}, and a ten tola bar (116.64 g) about {m(g['24'] * 116.638)}, "
                      "before any dealer premium. Investment bars of 99% purity or more are zero rated for VAT.")] + [f for f in faqs if f[0] != "What is the 22K gold rate in Dubai today?"]
+            fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
+    if slug == "bdt":
+        # Answer-first dated BAJUS lede for "gold price in Bangladesh today", "BAJUS gold price today" and "22 carat gold price per vori" (A41, 11 Dec, queue row 17)
+        t = _bdt_today()
+        if t:
+            v, g, when, prev = t
+            chg = ""
+            if prev and prev != v["22"]:
+                chg = f" The 22K rate {'fell' if v['22'] < prev else 'rose'} by Tk {abs(v['22'] - prev):,} per vori from the previous BAJUS rate of Tk {prev:,}."
+            lede = (f"<strong>Gold price in Bangladesh today: the BAJUS rate in force from {when} is Tk {v['22']:,} per vori (bhori) of 22K gold, "
+                    f"Tk {v['21']:,} of 21K, Tk {v['18']:,} of 18K and Tk {v['trad']:,} of traditional gold, VAT included, before making charges. "
+                    f"Per gram, 22K is Tk {g['22']:,}.</strong>{chg} "
+                    "The <a href='#bajus-rate'>BAJUS table</a> lists every grade per vori and per gram, and the <a href='/guides/bajus-gold-price-history/'>BAJUS gold price history</a> lists every change since August 2026. "
+                    "The board below shows the live world price in taka, which leaves out VAT and the local premium, so it differs from the BAJUS rate.")
+            faqs = [("What is the BAJUS gold price today?",
+                     f"The BAJUS rate in force from {when} is Tk {v['22']:,} per vori of 22K gold (Tk {g['22']:,} per gram), Tk {v['21']:,} of 21K, Tk {v['18']:,} of 18K and Tk {v['trad']:,} of traditional gold, VAT included. "
+                     "BAJUS can change rates at short notice, so confirm the current figure on bajus.org before you buy."),
+                    ("What is the 22 carat gold price per vori in Bangladesh?",
+                     f"Tk {v['22']:,} per vori (11.664 g) under the BAJUS rate in force from {when}, VAT included. Half a vori (8 ana) is about Tk {round(v['22'] / 2):,} and one ana about Tk {round(v['22'] / 16):,}, before making charges. "
+                     "For 22K in other currencies, see the <a href='/gold-price/22k/'>22K gold price</a>.")] + [f for f in faqs if f[0] != "What is the BAJUS gold price today?"]
             fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     if slug == "pkr":
         # Answer-first dated sarafa lede for "gold rate in Pakistan today" and "tola rate" (A41, 11 Dec, queue row 18)
