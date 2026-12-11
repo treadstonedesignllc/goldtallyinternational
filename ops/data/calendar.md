@@ -1,21 +1,24 @@
 # 30-day content calendar
 
-Owner: A18, Content Strategist. Shared with Marketing (A28 social, A13 email, A15 community). Updated: 2026-12-10T07:05Z.
-Window: 10 December 2026 to 9 January 2027, with the next dates after it. Each line: date | event | what people ask | page to push or publish by.
+Owner: A18, Content Strategist. Shared with Marketing (A28 social, A13 email, A15 community). Updated: 2026-12-11T06:55Z.
+Window: 11 December 2026 to 10 January 2027, with the next dates after it. Each line: date | event | what people ask | page to push or publish by.
 
 | Date | Event | What people ask | Page and deadline |
 |---|---|---|---|
-| 10 Dec | US November CPI, 13:30 GMT (board) | why did gold move today | A01 18:13Z brief, A16 20:26Z; social same evening |
-| 11 Dec | US funding lapse at midnight Friday (board) | does a shutdown move gold | Gold Market Signal and /guides/what-moves-the-gold-price/; no predictions |
+| 11 Dec | Senate stopgap vote, US funding lapse at midnight Friday (board) | does a shutdown move gold | Gold Market Signal and /guides/what-moves-the-gold-price/; no predictions |
+| 15 Dec | US PPI (board) | why did gold move today | A01 and A16 briefs, dated; no predictions |
+| 17 and 18 Dec | BoE and ECB (17 Dec), BoJ (18 Dec) (board) | do interest rates move gold | /guides/what-moves-the-gold-price/ |
 | by 15 Dec | last north Indian wedding muhurats before Kharmas (Boldsky, 2 Dec 2026) | wedding gold budget, 22K vs 24K for jewellery | /guides/how-to-buy-gold-for-a-wedding/, /tools/jewellery-price-calculator/ |
 | 16 Dec to about 14 Jan | Kharmas: weddings paused in north India | can I buy gold in Kharmas | no page; social calendar note only |
-| Dec to Jan | Gulf winter travel to India (Baggage Rules 2026) | how much gold can I bring from Dubai to India | /guides/bringing-gold-to-india-from-abroad/ (live 10 Dec), pillar how-to-declare-gold-at-customs next; US returning travellers ask about declaring Dubai jewellery (A15, 10 Dec) |
-| 31 Dec | end of the US tax year for individuals | tax on gold sold this year, do dealers report to the IRS | /guides/how-to-pay-tax-on-selling-gold-in-the-us/ (live 10 Dec); how-to-know-when-gold-dealers-report-to-the-irs before 31 Dec |
+| Dec to Jan | Gulf winter travel to India (Baggage Rules 2026) | how much gold can I bring from Dubai to India | /guides/bringing-gold-to-india-from-abroad/ (live 10 Dec), pillar /guides/how-to-declare-gold-at-customs/ (live 11 Dec, US section) for US returning travellers |
+| 31 Dec | end of the US tax year for individuals | tax on gold sold this year, do dealers report to the IRS | /guides/how-to-pay-tax-on-selling-gold-in-the-us/ (live 10 Dec); /guides/how-to-know-when-gold-dealers-report-to-the-irs/ (live 11 Dec) |
 | 1 to 8 Jan | new year | gold price in 2026 review, gold price history | gold-price-history-explained (CONTENT_PLAN, no predictions) |
 | about 14 Jan | Makar Sankranti and Pongal; wedding season resumes in India | gold rate in Chennai and Kerala, wedding gold | city pages for Chennai and Kerala |
-| mid Jan | zakat searches rise before Ramadan | zakat on gold and silver, nisab today | zakat-on-silver and is-gold-investment-halal published by 15 Jan |
+| mid Jan | zakat searches rise before Ramadan | zakat on gold and silver, nisab today | /guides/zakat-on-silver/ and /guides/is-gold-investment-halal/ (both live 11 Dec); push from mid January |
 
 ## Next, after the window (confirm each date before use)
-- 1 Feb 2027 (expected): India Union Budget is normally presented on 1 February, and was on a Sunday in 2026 (Business Standard); 2027 date not yet announced; people ask about customs duty on gold. Owner page /gold-price/inr/.
+- 1 Feb 2027 (expected): India Union Budget is normally presented on 1 February, and was on a Sunday in 2026 (Business Standard); 2027 date still not announced (searched 11 Dec); people ask about customs duty on gold. Owner page /gold-price/inr/.
 - 6 Feb 2027: Chinese New Year (National Today, nationaltoday.com/chinese-new-year/); gold buying in China, Hong Kong, Singapore, Malaysia. how-to-buy-gold-in-hong-kong (GUIDES_PLAN).
 - About 8 Feb 2027: Ramadan 1448 begins (The National, 6 Oct 2026); Eid al-Fitr about 9 or 10 March. Zakat pages peak.
+- 9 May 2027 (Sunday): Akshaya Tritiya, tithi from 11:42 on 8 May to 09:03 on 9 May, New Delhi (Drik Panchang 2027 page, opened 11 Dec); gold buying peak in India; what people ask: gold rate on Akshaya Tritiya, gold coin or jewellery. Owner pages /gold-price/inr/, /guides/gold-rate-in-kerala-today/; prepare from mid April.
+- 27 Oct 2027 (Wednesday): Dhanteras, Lakshmi Puja (Diwali) 29 Oct (Prokerala Dhanteras page, opened 11 Dec; ignore its stale lower table). Owner pages /gold-price/inr/, /guides/how-to-buy-gold-for-a-wedding/; prepare from late September.
