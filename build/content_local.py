@@ -150,6 +150,7 @@ def bdt_page():
 <li><a href="/gold-price/bdt/">Gold price in Bangladesh</a>: এই পাতার ইংরেজি সংস্করণ।</li>
 <li><a href="/guides/gold-rate-in-dhaka-today/">Gold rate in Dhaka</a> ও <a href="/guides/gold-rate-in-chattogram-today/">Gold rate in Chattogram</a>: শহরের বাজার ও দোকানের তথ্য (ইংরেজিতে)।</li>
 <li><a href="/guides/how-to-buy-gold-in-bangladesh/">How to buy gold in Bangladesh</a>: কেনার আগে কী দেখবেন (ইংরেজিতে)।</li>
+<li><a href="/bn/guides/zakat-on-gold-explained/">Gold এর যাকাত</a>: সাড়ে সাত ভরি নিসাব, ক্যারেট অনুযায়ী হিসাব ও উদাহরণ। বাংলায়।</li>
 <li><a href="/tools/zakat-on-gold-calculator/">যাকাত ক্যালকুলেটর</a>: Gold এর যাকাত হিসাব (ইংরেজিতে)।</li>
 </ul>
 {sources_html([SRC_BAJUS, SRC_BB])}
@@ -173,6 +174,7 @@ def home_page():
         ("/bn/my-gold/", "আমার Gold ভল্ট", "প্রতিটি গহনা ভরি, আনা বা গ্রামে যোগ করুন, আজকের দামে মোট মূল্য দেখুন। বাংলায় ব্যবহার করা যায়।"),
         ("/gold-market-signal/", "Gold Market Signal", "দিনে চারবার Gold বাজারের অবস্থা: সুদের হার, ডলার, কেন্দ্রীয় ব্যাংক ও খবর। ইংরেজিতে।"),
         ("/tools/jewellery-price-calculator/", "গহনার দাম ক্যালকুলেটর", "Gold এর দাম, মজুরি আর ভ্যাট মিলিয়ে আসল বিল। ইংরেজিতে।"),
+        ("/bn/guides/zakat-on-gold-explained/", "Gold এর যাকাত", "কত ভরি Gold থাকলে যাকাত, ২২ ও ২১ ক্যারেটে নিসাব, আর BAJUS রেটে উদাহরণ। বাংলায়।"),
         ("/tools/zakat-on-gold-calculator/", "যাকাত ক্যালকুলেটর", "Gold বা রুপার নিসাব ধরে ২.৫% যাকাত, প্রতিটি ধাপ দেখানো। ইংরেজিতে।"),
         ("/tools/gold-unit-converter/", "একক রূপান্তর", "গ্রাম, তোলা, ট্রয় আউন্স ও আরও একক। ইংরেজিতে।"),
     ]
@@ -264,6 +266,7 @@ def vault_page():
 <div class="prose"><h2 style="margin:28px 0 12px">আরও দেখুন</h2>
 <ul>
 <li><a href="/bn/gold-price/bdt/">বাংলাদেশে আজকের Gold এর দাম</a>: BAJUS রেট প্রতি ভরি ও গ্রামে।</li>
+<li><a href="/bn/guides/zakat-on-gold-explained/">Gold এর যাকাত</a>: নিসাব, ব্যবহারের গহনা নিয়ে মত আর পূর্ণ উদাহরণ।</li>
 <li><a href="/tools/zakat-on-gold-calculator/">যাকাত ক্যালকুলেটর</a>: Gold বা রুপার নিসাব ধরে বিস্তারিত হিসাব (ইংরেজিতে)।</li>
 <li><a href="/my-gold/">My Gold Vault</a>: এই পাতার ইংরেজি সংস্করণ। একই ব্রাউজারে আপনার তালিকা দুই পাতাতেই একই থাকে।</li>
 </ul>
@@ -281,6 +284,102 @@ def vault_page():
          crumbs=[(None, "আমার Gold ভল্ট")], nav="vault", priority="0.8", lang="bn", alt_of="/my-gold/")
 
 
+# ---------------------------------------------------------------- /bn/guides/zakat-on-gold-explained/
+SRC_ZAKAT = [
+    ("যুগান্তর, ২২ ফেব্রুয়ারি ২০২৬: সাড়ে সাত ভরি স্বর্ণ বা সাড়ে বায়ান্ন তোলা রূপার নিসাব", "https://www.jugantor.com/islam-life/1069066"),
+    ("যুগান্তর, ২৫ ফেব্রুয়ারি ২০২৬: ২০২৬ সালের ফিতরা ও ৫২.৫ ভরি রুপা ধরে নিসাব ২,৩০,০০০ টাকা", "https://www.jugantor.com/islam-life/1070385"),
+    ("National Zakat Foundation: ভরি, তোলা থেকে গ্রামে রূপান্তর (৮৭.৪৮ গ্রাম নিসাব)", "https://nzf.org.uk/knowledge/how-do-you-convert-your-gold-from-bhoris-tolas-and-voris-into-grams/"),
+    ("Islamic Relief Worldwide: Nisab (৮৭.৪৮ গ্রাম Gold, ৬১২.৩৬ গ্রাম রুপা)", "https://islamic-relief.org/zakat/nisab/"),
+    ("Zakat Foundation of America: How do you calculate zakat on gold (৮৫ গ্রাম নিসাব, গহনা নিয়ে মত)", "https://www.zakat.org/how-do-you-calculate-zakat-on-gold"),
+    ("Islam Question and Answer 214221: How to calculate zakah on gold (ওজন × ক্যারেট ÷ ২৪)", "https://islamqa.info/en/answers/214221/how-to-calculate-zakah-on-gold"),
+    SRC_BAJUS,
+]
+
+
+def bn_dec(x, dp=2):
+    return bn_digits(f"{x:.{dp}f}")
+
+
+def zakat_page():
+    NIS, NIS2 = 87.48, 85.0
+    pur = [("২২ ক্যারেট", 0.9167), ("২১ ক্যারেট", 0.875), ("১৮ ক্যারেট", 0.75)]
+    krow = "".join(f'<tr><th scope="row">{lab}</th><td>{bn_dec(NIS / p)} গ্রাম ({bn_dec(NIS / p / VORI)} ভরি)</td>'
+                   f'<td>{bn_dec(NIS2 / p)} গ্রাম ({bn_dec(NIS2 / p / VORI)} ভরি)</td></tr>' for lab, p in pur)
+    ex = ""
+    if BD:
+        when = bn_date(BD_DATE)
+        g22 = BD["gold"]["22"]
+        w = 10 * VORI
+        pure = w * 22 / 24
+        val = w * g22
+        z = val * 0.025
+        w5 = 5 * VORI
+        ex = f'''<h2>উদাহরণ: ১০ ভরি ২২ ক্যারেটের গহনা</h2>
+<ol>
+<li><b>ওজন:</b> ১০ ভরি = ১০ × ১১.৬৬৪ = {bn_dec(w)} গ্রাম।</li>
+<li><b>খাঁটি Gold:</b> {bn_dec(w)} × ২২ ÷ ২৪ = {bn_dec(pure)} গ্রাম। এটি সাড়ে সাত ভরির (৮৭.৪৮ গ্রাম) নিসাবের বেশি।</li>
+<li><b>মূল্য:</b> {when} থেকে কার্যকর BAJUS রেটে ২২ ক্যারেট প্রতি গ্রাম {bn_num(g22)} টাকা ধরলে {bn_dec(w)} × {bn_num(g22)} = {bn_num(val)} টাকা।</li>
+<li><b>যাকাত:</b> {bn_num(val)} × ২.৫% = <b>{bn_num(z)} টাকা</b>।</li>
+</ol>
+<p>একই হিসাবে ৫ ভরি ({bn_dec(w5)} গ্রাম) ২২ ক্যারেটের গহনায় খাঁটি Gold {bn_dec(w5 * 22 / 24)} গ্রাম, যা Gold এর নিসাবের কম। শুধু এই Gold থাকলে যাকাত আসে না। তবে সাথে নগদ টাকা বা অন্য যাকাতযোগ্য সম্পদ থাকলে সব যোগ করে রুপার নিসাবের সাথে মিলিয়ে দেখতে হয়, আর তখন যাকাত আসতে পারে।</p>
+<div class="callout"><p class="mb0"><b>উদাহরণের দাম:</b> এই হিসাব {when} থেকে কার্যকর BAJUS রেট দিয়ে করা, শুধু পদ্ধতি বোঝানোর জন্য। BAJUS রেটে ভ্যাট ধরা থাকে, আর দোকান পুরোনো গহনা কেনার সময় এর চেয়ে কম দেয়। কোন দাম ধরবেন, তা আপনার আলেমের কাছে জেনে নিন। আজকের রেট দেখুন <a href="/bn/gold-price/bdt/">আজকের Gold এর দাম</a> পাতায়।</p></div>'''
+    faqs = [
+        ("কত ভরি Gold থাকলে যাকাত দিতে হয়?",
+         "প্রচলিত হিসাবে সাড়ে সাত ভরি, অর্থাৎ ৮৭.৪৮ গ্রাম খাঁটি Gold এক চান্দ্র বছর মালিকানায় থাকলে যাকাত ফরজ হয়। কিছু প্রতিষ্ঠান ৮৫ গ্রাম ধরে। গহনা ২২ বা ২১ ক্যারেটের হলে খাঁটি Gold কম থাকে, তাই নিসাবে পৌঁছাতে ওজন বেশি লাগে।"),
+        ("২২ ক্যারেটের কত ভরি গহনায় নিসাব পূর্ণ হয়?",
+         f"সাড়ে সাত ভরি (৮৭.৪৮ গ্রাম) খাঁটি Gold এর নিসাব ধরলে ২২ ক্যারেটের {bn_dec(NIS / 0.9167)} গ্রাম, অর্থাৎ প্রায় {bn_dec(NIS / 0.9167 / VORI)} ভরি গহনায় নিসাব পূর্ণ হয়। ২১ ক্যারেটে প্রায় {bn_dec(NIS / (21 / 24) / VORI)} ভরি, ১৮ ক্যারেটে ঠিক ১০ ভরি।"),
+        ("ব্যবহারের গহনায় কি যাকাত দিতে হয়?",
+         "এ বিষয়ে মত আলাদা। হানাফি মাযহাব মতে নিয়মিত পরা গহনাসহ সব Gold এ যাকাত ফরজ। মালিকি, শাফেয়ি ও হাম্বলি মাযহাবের অধিকাংশ আলেমের মতে প্রচলিত সীমার মধ্যে ব্যক্তিগত ব্যবহারের গহনায় যাকাত নেই। আপনার জন্য কোনটি প্রযোজ্য, নির্ভরযোগ্য আলেমের কাছে জেনে নিন।"),
+        ("Gold এর যাকাত কোন দামে হিসাব করব?",
+         "যেদিন যাকাত দেওয়ার তারিখ, সেদিনের বাজারদরে। বাংলাদেশে অনেকে BAJUS এর রেট ধরেন। কেউ কেউ দোকানে বিক্রি করলে যা পাওয়া যায় সেই দাম ধরেন, যা BAJUS রেটের চেয়ে কম। কোনটি ধরবেন, আলেমের সাথে পরামর্শ করুন।"),
+        ("শুধু Gold আছে, নগদ টাকা নেই, তাহলে কোন নিসাব?",
+         "শুধু Gold থাকলে অনেকে Gold এর নিসাব (সাড়ে সাত ভরি) ধরেন। Gold এর সাথে নগদ টাকা, ব্যাংকের সঞ্চয় বা ব্যবসার মাল থাকলে অনেক আলেম সব যোগ করে রুপার নিসাবের (সাড়ে বায়ান্ন তোলা রুপার মূল্য) সাথে মেলাতে বলেন, যা টাকার অঙ্কে অনেক কম।"),
+    ]
+    body = f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>Gold এর যাকাত: নিসাব, হিসাব ও উদাহরণ</h1>
+<p class="lede"><b>Gold এর যাকাত হলো খাঁটি Gold এর মূল্যের ২.৫%, যদি এক চান্দ্র বছর ধরে আপনার কাছে নিসাব পরিমাণ খাঁটি Gold থাকে। প্রচলিত নিসাব সাড়ে সাত ভরি, অর্থাৎ ৮৭.৪৮ গ্রাম খাঁটি Gold; কিছু প্রতিষ্ঠান ৮৫ গ্রাম ধরে।</b> প্রতিটি গহনার খাঁটি Gold বের করুন (ওজন × ক্যারেট ÷ ২৪), যোগ করুন, আর নিসাবে পৌঁছালে যাকাতের দিনের দামে মোট মূল্যের ২.৫% দিন।</p></div></div></section>
+<section class="band" style="padding-top:clamp(28px,4vw,48px)"><div class="wrap two"><div class="prose">
+<p class="small muted">Gold Tally International এখানে Gold এর যাকাত হিসাবের প্রচলিত পদ্ধতি তুলে ধরছে। কিছু বিষয়ে, বিশেষ করে ব্যবহারের গহনা আর কোন নিসাব ধরবেন তা নিয়ে, আলেমদের মত আলাদা। আপনার জন্য কোন বিধান প্রযোজ্য, তা একজন নির্ভরযোগ্য আলেমের কাছে নিশ্চিত হয়ে নিন।</p>
+<h2>নিসাব কত: সাড়ে সাত ভরি Gold, সাড়ে বায়ান্ন তোলা রুপা</h2>
+<p>যাকাত ফরজ হয় যখন কারও কাছে এক চান্দ্র বছর (হাওল) ধরে নিসাব পরিমাণ সম্পদ থাকে। বাংলাদেশে প্রচলিত হিসাব হলো সাড়ে সাত ভরি Gold বা সাড়ে বায়ান্ন তোলা রুপা, অথবা এর সমমূল্যের নগদ টাকা বা ব্যবসার সম্পদ (<a href="{SRC_ZAKAT[0][1]}" rel="noopener" target="_blank">যুগান্তর</a>)।</p>
+<div class="tbl-wrap"><table class="tbl"><caption>যাকাতের নিসাব, গ্রাম ও ভরিতে</caption><thead><tr><th scope="col">নিসাব</th><th scope="col">প্রচলিত একক</th><th scope="col">গ্রামে</th></tr></thead><tbody>
+<tr><th scope="row">Gold</th><td>সাড়ে সাত ভরি (৭.৫ তোলা)</td><td>৮৭.৪৮ গ্রাম খাঁটি Gold</td></tr>
+<tr><th scope="row">Gold (অন্য হিসাব)</th><td>২০ মিসকাল</td><td>৮৫ গ্রাম খাঁটি Gold</td></tr>
+<tr><th scope="row">রুপা</th><td>সাড়ে বায়ান্ন তোলা</td><td>৬১২.৩৬ গ্রাম খাঁটি রুপা</td></tr>
+</tbody></table></div>
+<p>৮৭.৪৮ আর ৮৫ গ্রাম, দুটোই ক্লাসিক্যাল ২০ মিসকালের রূপান্তর। <a href="{SRC_ZAKAT[3][1]}" rel="noopener" target="_blank">Islamic Relief Worldwide</a> আর যুক্তরাজ্যের <a href="{SRC_ZAKAT[2][1]}" rel="noopener" target="_blank">National Zakat Foundation</a> ৭.৫ তোলা ধরে ৮৭.৪৮ গ্রাম ব্যবহার করে; <a href="{SRC_ZAKAT[4][1]}" rel="noopener" target="_blank">Zakat Foundation of America</a> ৮৫ গ্রাম ব্যবহার করে। পার্থক্য মাত্র ২.৪৮ গ্রাম খাঁটি Gold, তাই আপনার Gold এই দুইয়ের মাঝামাঝি হলে তবেই প্রশ্নটি গুরুত্বপূর্ণ। এক ভরি ১১.৬৬৪ গ্রাম, তাই ৭.৫ ভরি = ৮৭.৪৮ গ্রাম।</p>
+<h2>শুধু খাঁটি Gold গোনা হয়</h2>
+<p>গহনার Gold এ অন্য ধাতু মেশানো থাকে, তাই যাকাত হিসাব হয় খাঁটি Gold এর ওজনে: <b>খাঁটি Gold = ওজন × ক্যারেট ÷ ২৪</b> (<a href="{SRC_ZAKAT[5][1]}" rel="noopener" target="_blank">IslamQA ২১৪২২১</a>)। ফলে ২২ বা ২১ ক্যারেটের গহনায় নিসাবে পৌঁছাতে সাড়ে সাত ভরির বেশি ওজন লাগে।</p>
+<div class="tbl-wrap"><table class="tbl"><caption>কত ওজনের গহনায় Gold এর নিসাব পূর্ণ হয়</caption><thead><tr><th scope="col">ক্যারেট</th><th scope="col">নিসাব ৮৭.৪৮ গ্রাম ধরলে</th><th scope="col">নিসাব ৮৫ গ্রাম ধরলে</th></tr></thead><tbody>{krow}</tbody></table></div>
+<p>পাথর বসানো গহনায় পাথরের ওজন বাদ দিয়ে শুধু Gold এর ওজন ধরুন। কোন গহনা কত ক্যারেট, তা রসিদ বা হলমার্কে লেখা থাকে (৯১৬ মানে ২২ ক্যারেট, ৮৭৫ মানে ২১ ক্যারেট, ৭৫০ মানে ১৮ ক্যারেট)।</p>
+<h2>Gold এর নিসাব না রুপার নিসাব?</h2>
+<p>রুপার দাম Gold এর চেয়ে অনেক কম, তাই টাকার অঙ্কে রুপার নিসাব অনেক ছোট। যেমন, ২০২৬ সালে ঢাকার জামিয়া রাহমানিয়া আরাবিয়ার দারুল ইফতা ৫২.৫ ভরি রুপার মূল্য ধরে নিসাব ২,৩০,০০০ টাকা ঘোষণা করেছিল (<a href="{SRC_ZAKAT[1][1]}" rel="noopener" target="_blank">যুগান্তর, ২৫ ফেব্রুয়ারি ২০২৬</a>)। শুধু Gold থাকলে অনেকে Gold এর নিসাব ধরেন। Gold এর সাথে নগদ টাকা, সঞ্চয় বা ব্যবসার মাল থাকলে অনেক আলেম সব যোগ করে রুপার নিসাবের সাথে মেলাতে বলেন, কারণ এতে বেশি সম্পদ যাকাতের আওতায় আসে।</p>
+<h2>ব্যবহারের গহনা</h2>
+<p>এটিই মতভেদের প্রধান জায়গা। হানাফি মাযহাব মতে নিয়মিত পরা গহনাসহ সব Gold এ যাকাত ফরজ। মালিকি, শাফেয়ি ও হাম্বলি মাযহাবের অধিকাংশ আলেমের মতে প্রচলিত সীমার মধ্যে ব্যক্তিগত ব্যবহারের গহনায় যাকাত নেই। সঞ্চয়, বিনিয়োগ বা ব্যবসার জন্য রাখা Gold এ সব মাযহাবেই যাকাত আছে। আপনার জন্য কোনটি প্রযোজ্য, আলেমের কাছে জেনে শুধু যাকাতযোগ্য Gold হিসাবে ধরুন।</p>
+{ex}
+<h2>কোন তারিখ, কোন দাম</h2>
+<p>যাকাতের তারিখে (অনেকে রমজানে একটি নির্দিষ্ট দিন ঠিক রাখেন) সেদিনের বাজারদরে মূল্য ধরুন। যাকাত টাকায় বা Gold দিয়ে, দুইভাবেই দেওয়া যায়; বেশিরভাগ মানুষ টাকায় দেন। প্রতি বছর নতুন করে হিসাব করুন, কারণ আপনার Gold আর তার দাম দুটোই বদলায়। ২.৫% দিতে হয় পুরো যাকাতযোগ্য সম্পদের ওপর, শুধু নিসাবের বাড়তি অংশের ওপর নয়।</p>
+<p class="small muted">এই পাতা সাধারণ তথ্য, আর্থিক বা ধর্মীয় ফতোয়া নয়। Gold Tally International কখনো দামের পূর্বাভাস দেয় না এবং কাউকে কিনতে বা বেচতে বলে না।</p>
+</div><div><h2 style="margin-bottom:12px">সাধারণ প্রশ্ন</h2>{faq_html(faqs)}
+<div class="prose"><h2 style="margin:28px 0 12px">আরও দেখুন</h2>
+<ul>
+<li><a href="/bn/my-gold/">আমার Gold ভল্ট</a>: প্রতিটি গহনা ভরি, আনা, রতিতে যোগ করুন; মোট খাঁটি Gold আর যাকাত নিজে থেকেই দেখা যায়। বাংলায়।</li>
+<li><a href="/bn/gold-price/bdt/">বাংলাদেশে আজকের Gold এর দাম</a>: BAJUS রেট প্রতি ভরি ও গ্রামে।</li>
+<li><a href="/tools/zakat-on-gold-calculator/">যাকাত ক্যালকুলেটর</a>: Gold বা রুপার নিসাব বেছে নিয়ে প্রতিটি ধাপসহ হিসাব (ইংরেজিতে)।</li>
+<li><a href="/guides/how-to-pay-zakat-on-gold-step-by-step/">How to pay zakat on gold step by step</a>: তারিখ ঠিক করা থেকে পরিশোধ পর্যন্ত ধাপে ধাপে (ইংরেজিতে)।</li>
+<li><a href="/guides/zakat-on-gold-explained/">Zakat on gold explained</a>: এই পাতার ইংরেজি সংস্করণ।</li>
+</ul>
+{sources_html(SRC_ZAKAT)}</div></div></div></section>'''
+    title = "Gold এর যাকাত: সাড়ে সাত ভরি নিসাব, হিসাব ও উদাহরণ"
+    desc = "কত ভরি Gold থাকলে যাকাত দিতে হয়, ২২ ও ২১ ক্যারেটে নিসাব কত ভরি, ব্যবহারের গহনা নিয়ে মত, আর BAJUS রেটে ২.৫% যাকাতের পূর্ণ উদাহরণ।"
+    art = {"@context": "https://schema.org", "@type": "Article", "headline": title, "url": DOMAIN + "/bn/guides/zakat-on-gold-explained/",
+           "inLanguage": "bn", "description": desc, "datePublished": "2026-12-11", "dateModified": "2026-12-11",
+           "author": ORG_REF, "publisher": ORG_REF, "isPartOf": {"@id": DOMAIN + "/#website"}}
+    page("/bn/guides/zakat-on-gold-explained/", title, desc, body, schema=[art, faq_ld(faqs, "bn")],
+         crumbs=[(None, "Gold এর যাকাত")], nav="guides", og_type="article", priority="0.8", lang="bn",
+         alt_of="/guides/zakat-on-gold-explained/")
+
+
 bdt_page()
 home_page()
 vault_page()
+zakat_page()
