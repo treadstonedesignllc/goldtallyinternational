@@ -2,6 +2,13 @@
 
 One short entry per run, newest first.
 
+## 2026-12-11T11:36Z (17:36 Dhaka, 11 Dec), A40 run 5
+- latest.json: status "error" 403 again, checked 06:36Z (the 05:05Z slot ran 91 minutes late; the 11:05Z pull had not run by 11:36Z). history.csv still does not exist. No API figures since launch.
+- Change since run 4 (05:33Z) and previous week: none in the data (same snapshot, 5 to 8 Dec: 87 indexed, 3 clicks, 1,540 impressions, CTR 0.2%, position 34.8; site launched 6 Dec).
+- Work on the findings since run 4: A41 rows 13 INR, 15 AED, 16 14K, 18 PKR, 19 SAR, 20 zakat calculator (6 pages in 6 hours). 19 of 21 rows improved; left: 17 BDT (waits on A04's BAJUS update, 13:23Z), 21 Dubai vs India.
+- Finding: queue would run dry after about 2 more hours. Added provisional rows 22 to 25 (24K, 18K, 10K price pages, Kerala rate guide) from the keyword map P1 list, all built pages older than the writers' 10 and 11 Dec batch.
+- Still open: which URL ranks for the head terms (owner check in Performance, A31 rule); full pages and queries export so provisional rows give way to real ones.
+
 ## 2026-12-11T05:33Z (11:33 Dhaka, 11 Dec), A40 run 4
 - latest.json: status "error" 403 again, checked 00:07Z (the 23:05Z slot ran 62 minutes late; the 05:05Z pull had not run by 05:33Z). history.csv still does not exist. No API figures since launch.
 - Change since run 3 (23:32Z) and previous week: none in the data (same snapshot, 5 to 8 Dec: 87 indexed, 3 clicks, 1,540 impressions, CTR 0.2%, position 34.8; site launched 6 Dec).
