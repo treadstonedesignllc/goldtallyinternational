@@ -16,3 +16,4 @@
 - The plaster statue that hid 5.5 tonnes of gold (19.json, delivered 2026-12-11 slot 2)
 - The gold egg that nearly became scrap (20.json, delivered 2026-12-11 slot 3)
 - The gold foil that found the heart of the atom (21.json, delivered 2026-12-11 slot 4)
+- IN PROGRESS 2026-12-11 slot 5: The chemist who tried to mine the sea for gold (22.json)
