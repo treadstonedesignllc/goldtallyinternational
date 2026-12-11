@@ -1,5 +1,5 @@
 {
  "status": "error",
- "checked_at": "2026-12-11T06:36Z",
+ "checked_at": "2026-12-11T12:23Z",
  "error": "Search Console error 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"User does not have sufficient permission for site 'https://www.goldtallyinternational.com/'. See also: https://support.google.com/webmasters/answer/2451999.\",\n    \"errors\": [\n      {\n        \"message\": \"User does not have sufficient permission for site"
 }
