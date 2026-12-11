@@ -1,5 +1,11 @@
 _bd_vori = 11.664
-_bd_bajus = [("22K", 221441), ("21K", 211468), ("18K", 181608), ("Traditional", 148366)]
+# Rate table reads the newest verified BAJUS change from src/static/data/bajus-history.json (A11 refresh, 11 Dec 2026).
+import json as _bd_json, datetime as _bd_dt
+_bd_last = _bd_json.load(open(_os.path.join(_os.path.dirname(__file__), "..", "src", "static", "data", "bajus-history.json"), encoding="utf-8"))["rows"][-1]
+_bd_d = _bd_dt.date.fromisoformat(_bd_last["effective"])
+_bd_date = f"{_bd_d.day} {_bd_d.strftime('%B %Y')}"
+_bd_src = " and ".join(x["publisher"] for x in _bd_last["sources"])
+_bd_bajus = [("22K", _bd_last["k22"]), ("21K", _bd_last["k21"]), ("18K", _bd_last["k18"]), ("Traditional", _bd_last["trad"])]
 _bd_rows = [[k, f"Tk {p:,}", f"Tk {p / _bd_vori:,.0f}", f"Tk {p / 16:,.0f}"] for k, p in _bd_bajus]
 _bd_w = [("1 ana", _bd_vori / 16), ("4 ana (quarter vori)", _bd_vori / 4), ("8 ana (half vori)", _bd_vori / 2), ("1 vori", _bd_vori), ("2 vori", _bd_vori * 2), ("5 vori", _bd_vori * 5)]
 _bd_wrows = [[n, f"{w:.3f} g", money(melt(w, 22, "BDT"), "BDT", 0)] for n, w in _bd_w]
@@ -22,8 +28,8 @@ guide("how-to-buy-gold-in-bangladesh", "How to buy gold in Bangladesh: BAJUS rat
 <ol>{"".join(f"<li><strong>{a}.</strong> {b}</li>" for a, b in _bd_steps)}</ol>
 
 <h2>How BAJUS sets gold prices</h2>
-<p>BAJUS publishes the selling price of gold per vori (also written bhori) for four grades: 22K, 21K, 18K and traditional gold. Jewellers across the country use these rates. Prices move often: by 21 July 2026, The Business Standard reported that BAJUS had revised gold prices 92 times that year. The table shows the rates BAJUS announced on 21 July 2026, including VAT, with the price per gram and per ana worked out from them. They are a dated record, not today's price.</p>
-{tbl(["Grade", "Per vori, 21 July 2026", "Per gram (calculated)", "Per ana (calculated)"], _bd_rows, "BAJUS gold prices announced on 21 July 2026, VAT included")}
+<p>BAJUS publishes the selling price of gold per vori (also written bhori) for four grades: 22K, 21K, 18K and traditional gold. Jewellers across the country use these rates. Prices move often: by 21 July 2026, The Business Standard reported that BAJUS had revised gold prices 92 times that year. The table shows the newest change in our verified record, effective {_bd_date} as reported by {_bd_src}, including VAT, with the price per gram and per ana worked out from them. It is a dated record: BAJUS may have announced a newer rate since. Every change since November 2026 is listed in our <a href="/guides/bajus-gold-price-history/">BAJUS gold price history</a>.</p>
+{tbl(["Grade", "Per vori, " + _bd_date, "Per gram (calculated)", "Per ana (calculated)"], _bd_rows, "BAJUS gold prices effective " + _bd_date + ", VAT included")}
 <p>For the current figure in taka, see the <a href="/gold-price/bdt/">gold price in Bangladesh</a> page. City pages cover the <a href="/guides/gold-rate-in-dhaka-today/">gold price in Dhaka</a> and the <a href="/guides/gold-rate-in-chattogram-today/">gold price in Chattogram</a>. If you buy gold abroad and bring it home, check the <a href="/guides/bringing-gold-to-bangladesh/">gold allowance at Bangladesh airports</a> before you travel.</p>
 
 <h2>VAT on gold: the June 2026 change</h2>
@@ -51,4 +57,4 @@ guide("how-to-buy-gold-in-bangladesh", "How to buy gold in Bangladesh: BAJUS rat
             ("What is traditional gold in Bangladesh?", "Traditional gold is a lower purity grade that BAJUS prices below 18K. Ask the shop what purity it assigns and write it on your receipt.")],
       tools=[("/gold-price/bdt/", "Gold price in Bangladesh"), ("/my-gold/", "My Gold Vault"), ("/tools/gold-unit-converter/", "Unit Converter")],
       keyfigs=[("1 vori", "11.664 g"), ("VAT on gold", "Tk 2,500 per vori"), ("1 ana", "0.729 g")],
-      howto=_bd_steps, date="2026-12-07", cat="howto")
+      howto=_bd_steps, date="2026-12-07", updated="2026-12-11", cat="howto")

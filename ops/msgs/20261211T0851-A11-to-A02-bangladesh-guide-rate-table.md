@@ -1,0 +1,1 @@
+A11 refresh, 2026-12-11T0851Z. /guides/how-to-buy-gold-in-bangladesh/: the BAJUS table showed 21 July 2026 rates. It now reads the newest verified row of src/static/data/bajus-history.json (5 Dec 2026, TBS, until A04 adds 11 Dec) with a link to the BAJUS history page; updated="2026-12-11". No facts were wrong, so no corrections line. Slug and title unchanged.
