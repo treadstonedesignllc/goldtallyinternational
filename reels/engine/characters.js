@@ -243,6 +243,38 @@ function statueSvg(cx, base, k, fill, ink) {
     `<path d="M${X(-16)} ${Y(384)} Q${X(0)} ${Y(374)} ${X(16)} ${Y(384)}" stroke="${ink}" stroke-width="${R(3.5)}" fill="none" stroke-linecap="round"/>`;
 }
 
+/* ---------- episode 20: the Third Imperial egg (ribbed gold egg on a tripod stand, lid, watch) ---------- */
+function eggGrad(id) { return `<linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".45" stop-color="#F0C75A"/><stop offset="1" stop-color="#A8761C"/></linearGradient>`; }
+function eggStand(cx, cy, k, fill) {
+  const H = 112 * k, low = cy + .85 * H, foot = low + 70 * k, R = v => (v * k).toFixed(1);
+  return `<ellipse cx="${cx}" cy="${(low - 4 * k).toFixed(1)}" rx="${R(46)}" ry="${R(12)}" fill="${fill}" stroke="#7A5514" stroke-width="${R(4)}"/>` +
+    [-1, 0, 1].map(d => `<path d="M${(cx + d * 22 * k).toFixed(1)} ${low.toFixed(1)} Q${(cx + d * 64 * k).toFixed(1)} ${(low + 30 * k).toFixed(1)} ${(cx + d * 58 * k).toFixed(1)} ${foot.toFixed(1)}" stroke="#7A5514" stroke-width="${R(15)}" fill="none" stroke-linecap="round"/><path d="M${(cx + d * 22 * k).toFixed(1)} ${low.toFixed(1)} Q${(cx + d * 64 * k).toFixed(1)} ${(low + 30 * k).toFixed(1)} ${(cx + d * 58 * k).toFixed(1)} ${foot.toFixed(1)}" stroke="${fill}" stroke-width="${R(9)}" fill="none" stroke-linecap="round"/><ellipse cx="${(cx + d * 58 * k).toFixed(1)}" cy="${(foot + 4 * k).toFixed(1)}" rx="${R(14)}" ry="${R(9)}" fill="${fill}" stroke="#7A5514" stroke-width="${R(3)}"/>`).join("");
+}
+function eggLower(cx, cy, k, fill) {
+  const W = 88 * k, H = 112 * k, h = .85 * H, R = v => (v * k).toFixed(1);
+  let reeds = ""; for (let i = -3; i <= 3; i++) { const x = cx + i / 4 * W; reeds += `<path d="M${x.toFixed(1)} ${cy} Q${(cx + i / 4 * W * .75).toFixed(1)} ${(cy + h * .8).toFixed(1)} ${cx} ${(cy + h).toFixed(1)}" stroke="#B07D22" stroke-width="${R(3)}" fill="none" opacity=".8"/>`; }
+  return `<path d="M${(cx - W).toFixed(1)} ${cy} A${W.toFixed(1)} ${h.toFixed(1)} 0 0 0 ${(cx + W).toFixed(1)} ${cy}Z" fill="${fill}" stroke="#7A5514" stroke-width="${R(5)}"/>` + reeds +
+    `<rect x="${(cx - W).toFixed(1)}" y="${(cy - 1 * k).toFixed(1)}" width="${(2 * W).toFixed(1)}" height="${R(14)}" rx="${R(6)}" fill="#E3B54A" stroke="#7A5514" stroke-width="${R(3)}"/>` +
+    [-.7, -.35, 0, .35, .7].map(f => `<circle cx="${(cx + f * W).toFixed(1)}" cy="${(cy + 6 * k).toFixed(1)}" r="${R(6)}" fill="#FFFFFF" stroke="#9AA6B8" stroke-width="${R(1.5)}"/>`).join("");
+}
+function eggLid(cx, cy, k, fill) {
+  const W = 88 * k, H = 112 * k, R = v => (v * k).toFixed(1);
+  let reeds = ""; for (let i = -3; i <= 3; i++) { const x = cx + i / 4 * W; reeds += `<path d="M${x.toFixed(1)} ${cy} Q${(cx + i / 4 * W * .75).toFixed(1)} ${(cy - H * .8).toFixed(1)} ${cx} ${(cy - H).toFixed(1)}" stroke="#B07D22" stroke-width="${R(3)}" fill="none" opacity=".8"/>`; }
+  return `<path d="M${(cx - W).toFixed(1)} ${cy} A${W.toFixed(1)} ${H.toFixed(1)} 0 0 1 ${(cx + W).toFixed(1)} ${cy}Z" fill="${fill}" stroke="#7A5514" stroke-width="${R(5)}"/>` + reeds +
+    `<path d="M${(cx - W * .5).toFixed(1)} ${(cy - H * .62).toFixed(1)} Q${(cx - W * .3).toFixed(1)} ${(cy - H * .86).toFixed(1)} ${(cx - W * .05).toFixed(1)} ${(cy - H * .9).toFixed(1)}" stroke="#FFF6DC" stroke-width="${R(9)}" fill="none" stroke-linecap="round" opacity=".75"/>` +
+    `<path d="M${cx} ${(cy - H - 16 * k).toFixed(1)} l${R(12)} ${R(16)} l${R(-12)} ${R(16)} l${R(-12)} ${R(-16)}Z" fill="#CFE6FF" stroke="#5D86B8" stroke-width="${R(2.5)}"/>`;
+}
+function eggWatch(cx, cy, k) {
+  const R = v => (v * k).toFixed(1);
+  return `<circle cx="${cx}" cy="${cy}" r="${R(46)}" fill="#E3B54A" stroke="#7A5514" stroke-width="${R(5)}"/>` +
+    Array.from({ length: 16 }, (_, i) => { const a = i * Math.PI / 8; return `<circle cx="${(cx + Math.cos(a) * 42 * k).toFixed(1)}" cy="${(cy + Math.sin(a) * 42 * k).toFixed(1)}" r="${R(3.2)}" fill="#FFFFFF"/>`; }).join("") +
+    `<circle cx="${cx}" cy="${cy}" r="${R(34)}" fill="#FFFDF6" stroke="#B07D22" stroke-width="${R(2)}"/>` +
+    Array.from({ length: 12 }, (_, i) => { const a = i * Math.PI / 6; return `<line x1="${(cx + Math.cos(a) * 26 * k).toFixed(1)}" y1="${(cy + Math.sin(a) * 26 * k).toFixed(1)}" x2="${(cx + Math.cos(a) * 31 * k).toFixed(1)}" y2="${(cy + Math.sin(a) * 31 * k).toFixed(1)}" stroke="#2A2E36" stroke-width="${R(2.5)}"/>`; }).join("") +
+    `<path d="M${cx} ${cy} L${cx} ${(cy - 22 * k).toFixed(1)} M${cx} ${cy} L${(cx + 15 * k).toFixed(1)} ${(cy + 6 * k).toFixed(1)}" stroke="#1B120C" stroke-width="${R(3.5)}" stroke-linecap="round"/><circle cx="${cx}" cy="${cy}" r="${R(4)}" fill="#1B120C"/>` +
+    `<rect x="${(cx - 8 * k).toFixed(1)}" y="${(cy - 60 * k).toFixed(1)}" width="${R(16)}" height="${R(14)}" rx="${R(4)}" fill="#E3B54A" stroke="#7A5514" stroke-width="${R(3)}"/>`;
+}
+function eggSvg(cx, cy, k, id) { const f = "url(#" + id + ")"; return eggStand(cx, cy, k, f) + eggLower(cx, cy, k, f) + eggLid(cx, cy, k, f); }
+
 /* ---------- props ---------- */
 function propEsc(v) { return String(v).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]); }
 function prop(type, label) {
@@ -280,6 +312,7 @@ function prop(type, label) {
         `<circle cx="200" cy="160" r="13" fill="#2A2E36" stroke="#D8DCE3" stroke-width="3"/>`;
     })(),
     statue: `<defs>${statueGrad("pst", false)}<radialGradient id="pstg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".9"/><stop offset="1" stop-color="#FFC93A" stop-opacity="0"/></radialGradient></defs>${statueSvg(200, 390, .62, "url(#pst)", "#6E675B")}<ellipse cx="215" cy="240" rx="60" ry="70" fill="url(#pstg)"/><path d="M188 196 L214 232 L196 258 L230 296" stroke="#FFD24A" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M214 232 L244 226" stroke="#FFD24A" stroke-width="6" fill="none" stroke-linecap="round"/>`,
+    egg: `<defs>${eggGrad("peg")}<radialGradient id="pegg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".6"/><stop offset="1" stop-color="#FFC93A" stop-opacity="0"/></radialGradient></defs><circle cx="200" cy="250" r="150" fill="url(#pegg)"/>${eggSvg(200, 240, .9, "peg")}`,
     gstatue: `<defs>${statueGrad("gst", true)}<radialGradient id="gstg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".55"/><stop offset="1" stop-color="#FFC93A" stop-opacity="0"/></radialGradient></defs><circle cx="200" cy="230" r="190" fill="url(#gstg)"/>${statueSvg(200, 390, .62, "url(#gst)", "#7A5514")}`,
     bar: `<path d="M70 250 L120 120 L300 120 L350 250Z" fill="#E3B54A" stroke="#A8761C" stroke-width="6"/><path d="M120 120 L300 120 L280 150 L140 150Z" fill="#FFF0B8" opacity=".6"/><text x="210" y="215" text-anchor="middle" font-family="Inter" font-weight="800" font-size="34" fill="#7A5514">999.9</text>`
   };

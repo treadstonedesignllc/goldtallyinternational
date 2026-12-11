@@ -453,6 +453,27 @@ def sfx_events(script, words):
                 ev.append((st + c0, "pop"))
                 g0 = max(c0 + .8, _cue(s, words, s.get("gold_cue"), c0 + 1.6))
                 ev.append((st + g0, "ding")); ev.append((st + g0 + .3, "coin"))
+        if t == "egg":
+            m = s.get("mode", "market")
+            if m == "market":
+                f0 = _cue(s, words, s.get("flea_cue"), .3)
+                ev.append((st + f0, "pop"))
+                p0 = _cue(s, words, s.get("price_cue"), f0 + 1.5)
+                ev.append((st + p0, "coin"))
+                ev.append((st + _cue(s, words, s.get("scrap_cue"), p0 + 1.5), "impact"))
+            elif m == "saved":
+                n0 = _cue(s, words, s.get("no_cue"), 1.2)
+                for k in range(3):
+                    ev.append((st + n0 + k * .28, "impact" if k == 0 else "pop"))
+                c0 = max(n0 + 1, _cue(s, words, s.get("cold_cue"), n0 + 2))
+                ev.append((st + c0, "ding"))
+            else:
+                s0 = _cue(s, words, s.get("search_cue"), .3)
+                ev.append((st + s0, "pop"))
+                o0 = _cue(s, words, s.get("open_cue"), s0 + 1.5)
+                ev.append((st + o0, "whoosh2")); ev.append((st + o0 + .4, "ding"))
+                t0 = _cue(s, words, s.get("tag_cue"), o0 + 1.5)
+                ev.append((max(0, st + t0 - 1.9), "riser")); ev.append((st + t0, "impact"))
         if t == "statement" and s.get("art"):
             for k in range(3 if s["art"].get("type") == "seeds" else 2):
                 ev.append((st + .9 + k * .9, "pop"))

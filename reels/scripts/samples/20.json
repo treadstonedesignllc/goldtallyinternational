@@ -1,1 +1,190 @@
-{}
+{
+ "id": "sample-20",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "slot_utc": "2026-12-11T03:30Z",
+ "music": "upbeat",
+ "title": "The gold egg that nearly became scrap",
+ "lesson": "A US scrap metal dealer bought a small gold egg at a Midwest flea market for about $14,000, planning to resell it for its gold content. Buyers thought his price was too high and turned him down, so it was never melted. In 2012 he searched online for the name on the Vacheron Constantin watch inside and found it was the Third Imperial Easter Egg, given by Tsar Alexander III to Empress Maria Feodorovna at Easter 1887 and one of eight missing imperial Fabergé eggs. Wartski of London confirmed it in 2014; it was worth millions.",
+ "surprise": "A lost royal Fabergé egg worth millions survived only because nobody would pay a scrap dealer's price for its gold.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "market",
+   "camera": "punch",
+   "prop": {
+    "type": "egg",
+    "pos": "right"
+   },
+   "title": "This gold egg nearly got melted for scrap.",
+   "highlight": [
+    "melted",
+    "scrap."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "confident",
+     "pose": "point"
+    }
+   ],
+   "say": "This little gold egg was nearly melted down for scrap. It was worth millions!",
+   "hold": 0.2
+  },
+  {
+   "type": "story",
+   "setting": "market",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "shrug",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "So who almost melted it? And what saved it?"
+  },
+  {
+   "type": "egg",
+   "mode": "market",
+   "title": "A flea market find",
+   "flea_cue": "flea",
+   "price_cue": "fourteen",
+   "scrap_cue": "resell",
+   "price_label": "$14,000",
+   "flea_label": "Flea market, USA",
+   "scrap_label": "Plan: sell it for the gold",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "say": "A scrap metal dealer found it at an American flea market and paid about fourteen thousand dollars. His plan? Resell it for the gold.",
+   "hold": 0.2
+  },
+  {
+   "type": "egg",
+   "mode": "saved",
+   "title": "Off to the melting pot?",
+   "riser": true,
+   "no_cue": "too",
+   "cold_cue": "never",
+   "safe_label": "Never melted",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug",
+    "emote": "shock"
+   },
+   "say": "But buyers said his price was too high. Nobody would pay it, so the egg never went near the furnace.",
+   "hold": 0.3
+  },
+  {
+   "type": "egg",
+   "mode": "open",
+   "title": "The clue inside",
+   "search_cue": "searched",
+   "open_cue": "tiny",
+   "tag_cue": "lost",
+   "search_text": "egg Vacheron Constantin",
+   "tag_label": "A lost royal treasure!",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "say": "In 2012, he searched online for the name on the tiny watch inside. Up came a lost royal treasure!",
+   "hold": 0.4
+  },
+  {
+   "type": "number",
+   "label": "The Third Imperial Easter Egg",
+   "value": 1887,
+   "year": true,
+   "suffix": "",
+   "sub": "A gift from Tsar Alexander III to Empress Maria Feodorovna",
+   "cue": "1887",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "say": "It was a Fabergé egg from 1887, an Easter gift from a Russian tsar to his wife, the empress.",
+   "hold": 0.3
+  },
+  {
+   "type": "number",
+   "label": "Imperial Fabergé eggs ever made",
+   "value": 50,
+   "sub": "This was one of the 8 still missing",
+   "cue": "50",
+   "burst": "coins",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer"
+   },
+   "say": "Only 50 imperial eggs were ever made, and this was one of eight still missing.",
+   "hold": 0.3
+  },
+  {
+   "type": "story",
+   "setting": "market",
+   "prop": {
+    "type": "egg",
+    "pos": "right"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "happy",
+     "pose": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "Experts in London confirmed it in 2014. Its gold was the least valuable thing about it!",
+   "sfx": [
+    {
+     "at": "least",
+     "s": "coin"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "line": "Too pricey to melt, worth millions",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "A scrap metal dealer in the American Midwest bought a small gold egg at a flea market for about $14,000, hoping to resell it for its gold. Buyers thought his price was too high and turned him down, so the egg was never melted. In 2012 he searched online for the name on the tiny Vacheron Constantin watch inside, and found a story about a missing royal treasure. It was the Third Imperial Easter Egg, made by Fabergé and given by Tsar Alexander III to Empress Maria Feodorovna at Easter 1887. Only 50 imperial eggs were made, and it was one of eight still missing. In 2014 Wartski of London confirmed the find, and it was worth millions. Follow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#history",
+  "#faberge",
+  "#fleamarketfind",
+  "#didyouknow",
+  "#goldfacts"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-faberge-egg",
+ "sources": [
+  "CBS News (AP), 19 Mar 2014, Scrap dealer finds Faberge egg at Midwest flea market: bought at \"a flea market in the American Midwest\" for \"about $14,000\", \"thinking he could make a small profit by reselling the piece for its gold content\"; \"one of the eight missing Faberge imperial eggs\"; \"given by Alexander III to his wife Empress Maria Feodorovna in Easter 1887\"; \"contains a Vacheron Constantin watch\"; \"worth millions\"; \"Only 50 of the imperial eggs were made\"; identified by Kieran McCarthy of Wartski, London. https://www.cbsnews.com/news/scrap-dealer-finds-faberge-egg-at-midwest-flea-market",
+  "Wikipedia, Third Imperial (Fabergé egg): \"prospective buyers thought he had over-estimated the price and turned him down\"; \"In 2012 a scrap dealer in the United States went online to research the gold egg\", googling \"egg\" and \"Vacheron Constantin\", a name etched on the timepiece inside; presented to Maria Feodorovna on Orthodox Easter of 1887; solid 18K gold reeded case; rediscovery announced in 2014. https://en.wikipedia.org/wiki/Third_Imperial_(Faberg%C3%A9_egg)",
+  "PBS NewsHour, 20 Mar 2014, Flea market find turns out to be original Faberge worth millions: \"Of the 50 originals, eight eggs were still missing\"; Wartski, \"a London firm that specializes in Russian artifacts\". https://www.pbs.org/newshour/arts/flea-market-find-turns-original-faberge-worth-millions",
+  "Christian Science Monitor (AP), 20 Mar 2014, Faberge egg worth up to $20M found by scrap metal dealer. https://csmonitor.com/Business/Latest-News-Wires/2014/0320/Faberge-egg-worth-up-to-20M-found-by-scrap-metal-dealer"
+ ]
+}
