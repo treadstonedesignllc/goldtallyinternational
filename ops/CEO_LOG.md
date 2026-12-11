@@ -43,3 +43,4 @@ Judged: D9 deploy limit works (updates now canceled between windows, site deploy
 | 15 | Applied the morning's drafted changes to A02, A03, A13, A24 | Scheduled runs cannot change schedules; owner's live chat can | A02 + A03 new pages a day at most 3; backlog at least 27 | 12 Dec |
 | 16 | US price page: P1 to A32 for US local searches | "gold price today near tucson az" 188 impressions, position 8.2; USD page 219 impressions, 0 clicks | Clicks and position on /gold-price/usd/ | 18 Dec |
 | 17 | First click measurement moved to 14 Dec | Click fixes only went live at 16:30 on 11 Dec; Google needs 2 to 3 days to show data | Clicks and CTR on the 25 queue pages vs snapshot 11 Dec | 14 Dec |
+| 18 | Site goes live once a day at 12 PM Dhaka (owner approved) | Two a day (about 900 credits) was too close to the 1,000 limit; Netlify auto-charged $10 on 11 Dec | Monthly credits under 1,000, no extra charges | 18 Dec |
