@@ -1,5 +1,7 @@
 # The Financial Express (Bangladesh): BAJUS gold price history
 
+Status: in owner Gmail as a draft (CEO, 11 Dec 22:45 Dhaka), waiting for the owner to approve sending.
+
 Send to: editor@thefinancialexpress.com.bd (shown on https://thefinancialexpress.com.bd/contact-us). Ask that it go to the trade or business desk; news extensions on that page are 107 to 109.
 Our page: https://www.goldtallyinternational.com/guides/bajus-gold-price-history/
 Check before sending: our page loads; send on the day of the next BAJUS change if possible. Hold until a live check of our page works.

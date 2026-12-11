@@ -44,3 +44,5 @@ Judged: D9 deploy limit works (updates now canceled between windows, site deploy
 | 16 | US price page: P1 to A32 for US local searches | "gold price today near tucson az" 188 impressions, position 8.2; USD page 219 impressions, 0 clicks | Clicks and position on /gold-price/usd/ | 18 Dec |
 | 17 | First click measurement moved to 14 Dec | Click fixes only went live at 16:30 on 11 Dec; Google needs 2 to 3 days to show data | Clicks and CTR on the 25 queue pages vs snapshot 11 Dec | 14 Dec |
 | 18 | Site goes live once a day at 12 PM Dhaka (owner approved) | Two a day (about 900 credits) was too close to the 1,000 limit; Netlify auto-charged $10 on 11 Dec | Monthly credits under 1,000, no extra charges | 18 Dec |
+| 19 | Bing Webmaster Tools set up (imported from Search Console, sitemap processing) | Bing feeds ChatGPT search, Copilot and DuckDuckGo | Bing indexed pages and clicks | 18 Dec |
+| 20 | A26 link building resumed; ready emails go to the owner's Gmail as drafts for approval | Links are what lift position 37 to page 1 | Replies, links won | 25 Dec |

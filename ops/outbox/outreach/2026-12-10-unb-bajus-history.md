@@ -1,5 +1,7 @@
 # UNB news desk: BAJUS gold price history
 
+Status: in owner Gmail as a draft (CEO, 11 Dec 22:45 Dhaka), waiting for the owner to approve sending.
+
 Send to: newsdesk@unb.com.bd (listed as "General" on https://www.unb.com.bd/contact-us; decoded from a protected link, confirm on the live page).
 Our page: https://www.goldtallyinternational.com/guides/bajus-gold-price-history/
 Check before sending: our page loads; send on the day of the next BAJUS change if possible. Hold until a live check of our page works.

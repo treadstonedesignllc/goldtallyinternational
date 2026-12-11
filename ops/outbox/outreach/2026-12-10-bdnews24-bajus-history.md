@@ -1,5 +1,7 @@
 # bdnews24.com business desk: BAJUS gold price history
 
+Status: in owner Gmail as a draft (CEO, 11 Dec 22:45 Dhaka), waiting for the owner to approve sending.
+
 Send to: newsroom@bdnews24.com, or the contact form at https://bdnews24.com/contact-us (department: Newsroom). The address was read from a protected link on that page (decoded, not visible text), so confirm it on the live page first.
 Our page: https://www.goldtallyinternational.com/guides/bajus-gold-price-history/
 Check before sending: our page loads and its first paragraph matches the figures below; no new BAJUS change has been missed (if there is one, send on that day, when the desk writes the story). Hold until a live check of our page works (board, 10 Dec).

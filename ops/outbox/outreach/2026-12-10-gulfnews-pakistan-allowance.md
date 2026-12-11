@@ -1,5 +1,7 @@
 # Gulf News, Your Money: Pakistan gold allowance correction
 
+Status: in owner Gmail as a draft (CEO, 11 Dec 22:45 Dhaka), waiting for the owner to approve sending.
+
 Send to: readers@gulfnews.com (Gulf News contact page: the address for "factual errors or mistakes"). Address the note to Justin Varghese, Your Money Editor, who has the byline.
 Their page: https://gulfnews.com/business/retail/how-much-gold-can-tourists-legally-carry-from-uae-to-india-pakistan-us-uk-1.500198087 ("Last updated: July 15, 2025")
 Our pages: https://www.goldtallyinternational.com/guides/bringing-gold-to-pakistan/ and https://www.goldtallyinternational.com/guides/dubai-gold-customs-allowance/

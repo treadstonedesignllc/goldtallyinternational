@@ -1,5 +1,7 @@
 # PureJewels (Green Street, London): free gold price widget
 
+Status: in owner Gmail as a draft (CEO, 11 Dec 22:45 Dhaka), waiting for the owner to approve sending.
+
 Send to: info@purejewels.com
 Their page: https://purejewels.com/faqs (says buy quotes are based on live gold rates; no rate shown on the site)
 Our page: https://www.goldtallyinternational.com/tools/gold-price-widget/
