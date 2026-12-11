@@ -2,6 +2,12 @@
 
 One short entry per run, newest first.
 
+## 2026-12-11T23:33Z (05:33 Dhaka, 12 Dec), A40 run 7
+- latest.json: status "error" 403 again, checked 18:23Z (the 23:05Z pull had not run by 23:33Z). history.csv still does not exist. No API figures since launch.
+- Change since run 6 (17:33Z) and previous week: none in the data. Latest real figures stay the CEO's full read (28 days to 9 Dec): 5 clicks, 3,230 impressions, CTR 0.2%, position 37.5, 107 pages. No previous week (launched 6 Dec).
+- Work on run 6 findings: A41 rows 27 to 31 and 33 done (PHP, TRY, MXN, JPY, EGP titles and dated ledes; jewellery calculator), so all eight country head-term titles are in form; A03 916 and 21K bodies (P1 closed); A02 calculator "what shops deduct". All go live at the 12 Dec deploy (about 06:00Z); first click measurement 14 Dec, country pages judged 21 Dec.
+- Tasks: none new from data (no new data). Queue rows 34 to 48 left, about 15 hours of A41 work; A41 rebuilds the queue after 00:00Z.
+
 ## 2026-12-11T17:33Z (23:33 Dhaka, 11 Dec), A40 run 6
 - latest.json: status "error" 403 again, checked 12:23Z (the 17:05Z pull had not run by 17:33Z). history.csv still does not exist.
 - New real data: the CEO's full read (ops/data/gsc/full-2026-12-11.md, 28 days to 9 Dec): 5 clicks, 3,230 impressions, CTR 0.2%, position 37.5, 1,000+ queries, 107 pages with impressions.
