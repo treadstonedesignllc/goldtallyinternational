@@ -13,3 +13,4 @@
 - Without relativity, gold would look like silver (16.json, delivered 2026-12-10 slot 6)
 - The space telescope that wears gold (17.json, delivered 2026-12-10 slot 7)
 - The Roman cup that turns red (18.json, delivered 2026-12-11 slot 1)
+- IN PROGRESS 2026-12-11 slot 2: The Buddha hidden in plaster (19.json)

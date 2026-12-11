@@ -6,7 +6,7 @@ Builders and A36: take the highest unused pitch, mark it `USED <date> slot <N>` 
 
 ## Unused
 
-### 1. The Buddha hidden in plaster (added 2026-12-11)
+### 1. The Buddha hidden in plaster (added 2026-12-11) USED 2026-12-11 slot 2
 - Hook: A plain plaster Buddha cracked open. Inside: 5.5 tonnes of gold.
 - Learns: The Golden Buddha of Wat Traimit, Bangkok, is about 3 m tall and holds 5.5 tonnes of gold, the largest solid gold sculpture (Guinness). It was most likely covered in plaster to keep it from invading Burmese armies, and sat unnoticed as a plaster statue for more than 200 years.
 - Twist: Nobody knew until 25 May 1955, when workers moving it dropped it and the plaster chipped away.
