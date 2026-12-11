@@ -540,6 +540,35 @@ def sfx_events(script, words):
                 ev.append((st + _cue(s, words, s.get("cue"), .3) + .4, "coin"))
                 ev.append((st + _cue(s, words, s.get("size_cue"), 1.6), "pop"))
                 ev.append((st + _cue(s, words, s.get("museum_cue"), 2.6), "pop"))
+        if t == "crown":
+            m = s.get("mode", "bath")
+            if m == "bath":
+                b0 = _cue(s, words, s.get("bath_cue"), .6)
+                ev.append((st + .15, "pop")); ev.append((st + b0, "whoosh2"))
+                s0 = _cue(s, words, s.get("spill_cue"), b0 + 1)
+                ev.append((st + s0, "pop"))
+                e0 = _cue(s, words, s.get("eureka_cue"), s0 + 2)
+                ev.append((max(0, st + e0 - 1.9), "riser")); ev.append((st + e0, "impact"))
+            elif m == "density":
+                g0 = _cue(s, words, s.get("gold_cue"), .4)
+                ev.append((st + g0, "coin"))
+                s0 = _cue(s, words, s.get("silver_cue"), g0 + 1.2)
+                ev.append((st + s0, "pop"))
+                ev.append((st + _cue(s, words, s.get("space_cue"), s0 + 1.2), "ding"))
+            elif m == "overflow":
+                g0 = _cue(s, words, s.get("gold_cue"), .4)
+                ev.append((st + g0, "whoosh2"))
+                c0 = _cue(s, words, s.get("crown_cue"), g0 + 1.5)
+                ev.append((st + c0, "whoosh2"))
+                m0 = _cue(s, words, s.get("more_cue"), c0 + 1)
+                ev.append((st + m0, "pop"))
+                ev.append((st + _cue(s, words, s.get("cheat_cue"), m0 + 1), "impact"))
+            else:
+                ev.append((st + .2, "pop"))
+                d0 = _cue(s, words, s.get("dip_cue"), .8)
+                ev.append((st + d0, "whoosh"))
+                t0 = max(d0 + .9, _cue(s, words, s.get("tip_cue"), d0 + 1.8))
+                ev.append((st + t0, "impact")); ev.append((st + t0 + .3, "ding"))
         if t == "statement" and s.get("art"):
             for k in range(3 if s["art"].get("type") == "seeds" else 2):
                 ev.append((st + .9 + k * .9, "pop"))
