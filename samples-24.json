@@ -1,0 +1,29 @@
+{
+  "id": "sample-24",
+  "series": "tally",
+  "title": "The bath that caught a fake gold crown",
+  "caption": "A king suspected his new gold crown was a fake, with silver swapped in for some of the gold. The Roman writer Vitruvius tells how Archimedes noticed his bath spill over, ran home shouting Eureka, and compared how much water the crown and pure gold pushed out. The trick works because gold is so dense: silver of the same weight takes up almost twice the space. Centuries later, Galileo called the splash method crude and proposed weighing the metal in water on a balance instead.",
+  "hashtags": [
+    "#gold",
+    "#archimedes",
+    "#eureka",
+    "#history",
+    "#science",
+    "#didyouknow",
+    "#goldfacts"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/how-to-tell-if-gold-is-real/?utm_source=instagram&utm_medium=social&utm_campaign=tally-eureka-crown",
+  "slot_utc": "2026-12-11T23:00Z",
+  "sources": [
+    "Vitruvius, De Architectura, Book IX, Introduction 9 to 12 (Gwilt translation, LacusCurtius): Hiero suspected gold had been replaced with silver; as Archimedes' body was immersed 'the water ran out of the vessel'; he ran home naked crying 'Eureka'; equal weights of gold and silver in a vase filled to the brim; the crown displaced more water, revealing the fraud. https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Vitruvius/9*.html",
+    "Chris Rorres, The Golden Crown (NYU Courant): Archimedes 'could not disturb the wreath in any way'; densities gold 19.3 and silver 10.5 g/cm3; with a 1,000 g crown and a 20 cm vessel the overflow difference is 0.41 mm, 'much too small a difference to accurately observe'. https://math.nyu.edu/Archimedes/Crown/CrownIntro.html",
+    "Galileo, La Bilancetta (1586), English translation via Rorres: calls the vessel method 'a crude thing, far from scientific precision' and describes a balance with the metal weighed in air and in water. https://math.nyu.edu/Archimedes/Crown/bilancetta.html"
+  ],
+  "sfx_events": 29,
+  "video": "samples-24.mp4",
+  "cover": "samples-24-cover.jpg",
+  "duration": 51.87,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
