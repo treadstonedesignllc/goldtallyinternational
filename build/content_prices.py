@@ -63,14 +63,14 @@ CUR_PAGES = [
       "Many European countries recognise the Common Control Mark, which shows the fineness between a pair of scales."],
      [("What does 750 mean on European gold?", "750 parts per 1,000, or 75% gold: 18K."),
       ("Is gold VAT free in the EU?", "Investment gold bars and qualifying coins are VAT exempt across the EU. Jewellery is not.")]),
-    ("aed", "AED", "UAE dirhams", "Gold rate in Dubai today: 24K, 22K, 21K per gram", "Gold rate in Dubai today",
+    ("aed", "AED", "UAE dirhams", "Gold Rate in Dubai Today: 24K, 22K, 21K per Gram and Tola", "Gold rate in Dubai today: 24K, 22K, 21K per gram and tola",
      "The Dubai Jewellery Group gold rate per gram for 24K, 22K, 21K and 18K, VAT and making charges explained, and the live world price in dirhams.",
      ["Retail gold rates in Dubai are quoted per gram for 24K, 22K, 21K and 18K, and published daily by the Dubai Gold and Jewellery Group, so most shops display the same rates. The dirham is pegged to the US dollar at 3.6725, so the dirham rate moves with the dollar price of gold.",
-      "5% VAT applies to gold jewellery in the UAE, while investment gold of 99% purity or higher is zero rated. Visitors may reclaim part of the VAT on eligible purchases through the tourist refund scheme.",
+      "5% VAT applies to gold jewellery in the UAE, while investment gold of 99% purity or higher is zero rated. Visitors may reclaim part of the VAT on eligible purchases through the tourist refund scheme; <a href='/guides/how-to-buy-gold-in-dubai/'>how to buy gold in Dubai</a> covers the receipt and refund steps.",
       "Ten tola bars (116.64 g) are widely traded. Making charges are added to the gold value and often quoted per gram, so compare them between shops."],
      [("What is the 22K gold rate in Dubai today?", "The table on this page shows the latest Dubai Jewellery Group rate we hold for 24K, 22K, 21K and 18K, with its date. The board above shows the live world price per gram in dirhams, which excludes VAT and shop margins."),
       ("Who sets the gold rate in Dubai?", "The Dubai Gold and Jewellery Group publishes suggested daily retail rates per gram for each karat, and most Dubai jewellers display them. Making charges and 5% VAT are added on top."),
-      ("Is gold cheaper in Dubai than in India?", "Often, because of lower tax and no Indian customs duty, but customs allowances at home, exchange rates and making charges can change the result. Use the Dubai vs Home tool.")]),
+      ("Is gold cheaper in Dubai than in India?", "Often, because of lower tax and no Indian customs duty, but customs allowances at home, exchange rates and making charges can change the result. Compare the two with the <a href='/tools/dubai-vs-home-gold-price/'>Dubai vs Home tool</a>, and check the <a href='/guides/dubai-gold-customs-allowance/'>customs allowance for gold bought in Dubai</a> before you fly.")]),
     ("sar", "SAR", "Saudi riyals", "Gold price in Saudi Arabia today (SAR)", "Gold price in Saudi Arabia today",
      "Gold per gram in Saudi riyals for 24K, 22K, 21K and 18K, with per ounce, tola and kilo prices and history.",
      ["21K is the most popular jewellery karat in Saudi Arabia, followed by 18K and 22K, and gold is priced per gram for each karat. The riyal is pegged to the US dollar at 3.75, so the riyal price moves with the dollar spot price.",
@@ -729,7 +729,7 @@ NAT_DESC = {
     "lkr": "Gold price in Sri Lanka today per pawn (8 g sovereign) and per gram in rupees for 24K, 22K, 21K and 18K, with a price graph and Sea Street rates.",
     "hkd": "Gold price in Hong Kong today per tael (37.429 g) and per gram in HKD for 24K chuk kam, 22K and 18K, with the gold marks and a price graph.",
     "idr": "Harga emas hari ini: live gold price in Indonesia per gram in rupiah, Antam Logam Mulia, VAT on jewellery under PMK 48/2023 and PPh 22 rules.",
-    "aed": "Gold rate in Dubai today: Dubai Jewellery Group rates per gram for 24K, 22K, 21K and 18K, with VAT, making charges and the live world price.",
+    "aed": "Gold rate in Dubai today: the dated Dubai Gold and Jewellery Group rate per gram and tola for 24K, 22K, 21K and 18K, with VAT, making charges and live price.",
 }
 
 
@@ -769,6 +769,24 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
                      f"The latest IBJA rate, for {when}, is ₹{_inr(g['22'])} per gram of 22K (916) gold, about ₹{_inr(g['22'] * 10)} per 10 grams, before 3% GST and making charges. "
                      "IBJA publishes new rates on each trading day, and a jeweller's own board rate can sit above it.")] + faqs
             fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
+    if slug == "aed":
+        # Answer-first dated Dubai Gold and Jewellery Group lede for "gold rate in Dubai today" and per tola (A41, 11 Dec, queue row 15)
+        e, when = national_rate("aed")
+        g = (e or {}).get("gold", {})
+        if all(k in g for k in ("24", "22", "21", "18")):
+            m = lambda v: _money("AED", v)
+            lede = (f"<strong>Gold rate in Dubai today: the latest Dubai Gold and Jewellery Group rate, for {when}, is {m(g['24'])} per gram of 24K, "
+                    f"{m(g['22'])} of 22K, {m(g['21'])} of 21K and {m(g['18'])} of 18K, before 5% VAT and making charges. "
+                    f"One tola (11.6638 g) of 22K is about {m(g['22'] * 11.6638)}.</strong> "
+                    "The <a href='#national-rate'>rate table</a> gives every karat per tola. The board below shows the live world price in dirhams, which leaves out the shop margin, so it differs from the posted shop rate. "
+                    "For 21K, widely sold across the Gulf, see the <a href='/gold-price/21k/'>21K gold price</a> in every currency.")
+            faqs = [("What is the 22K gold rate in Dubai today?",
+                     f"The latest Dubai Gold and Jewellery Group rate, for {when}, is {m(g['22'])} per gram of 22K gold, about {m(g['22'] * 11.6638)} per tola and {m(g['22'] * 10)} per 10 grams, "
+                     "before 5% VAT and making charges. The group publishes new rates each day, and most Dubai jewellers display them."),
+                    ("What is the 24K gold rate per tola in Dubai?",
+                     f"At the {when} rate of {m(g['24'])} per gram, one tola (11.6638 g) of 24K gold is about {m(g['24'] * 11.6638)}, and a ten tola bar (116.64 g) about {m(g['24'] * 116.638)}, "
+                     "before any dealer premium. Investment bars of 99% purity or more are zero rated for VAT.")] + [f for f in faqs if f[0] != "What is the 22K gold rate in Dubai today?"]
+            fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     if code == "USD" and REF:
         # Answer-first dated lede for "gold price today in the USA" and "gold price for today" (A33, 11 Dec, task 202612101734)
         d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
@@ -785,7 +803,7 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
 <div class="chipgrid">{others}</div>
 <div class="sec-head mt2"><div><h2>Gold tools</h2></div></div>{tool_grid(lambda x: x, exclude="/gold-price/")}</div></section>'''
     schema = [{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
-        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]}]
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"<[^>]+>", "", a)}} for q, a in faqs]}]
     page(path, title, seo_desc(slug, code, plural, h1), body, schema=schema, crumbs=[("/gold-price/", "Gold price"), (None, code)], nav="price", priority="0.9")
 
 
