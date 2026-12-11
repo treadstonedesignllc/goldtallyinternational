@@ -1,1 +1,167 @@
-{}
+{
+ "id": "sample-18",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "slot_utc": "2026-12-11T00:30Z",
+ "music": "curious",
+ "title": "The Roman cup that turns red",
+ "lesson": "The 1,600-year-old Lycurgus Cup in the British Museum looks jade green when lit from the front and glows red when lit from behind, because its glass holds specks of gold and silver as small as 50 nanometres; gold that tiny absorbs green light and looks red, the same effect that colours the red line on many rapid tests today.",
+ "surprise": "Gold is not always yellow: broken into specks too small to see, it turns glass red, and the same red gold makes the line on many rapid tests.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "vault",
+   "camera": "punch",
+   "prop": {
+    "type": "cup",
+    "pos": "right"
+   },
+   "title": "This 1,600-year-old cup changes colour.",
+   "highlight": [
+    "changes",
+    "colour."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "confident",
+     "pose": "point"
+    }
+   ],
+   "say": "This Roman cup is 1,600 years old, and it changes colour. How?",
+   "hold": 0.2
+  },
+  {
+   "type": "cup",
+   "mode": "flip",
+   "title": "The Lycurgus Cup",
+   "front_cue": "front",
+   "red_cue": "through",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "say": "Meet the Lycurgus Cup, in the British Museum. Light it from the front, and it looks jade green. Shine a light through it, and it glows blood red!",
+   "hold": 0.5
+  },
+  {
+   "type": "story",
+   "setting": "lab",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "shrug",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "For centuries, nobody could explain it. Paint? A trick of the light?"
+  },
+  {
+   "type": "number",
+   "label": "The year the mystery cracked",
+   "value": 1990,
+   "sub": "Broken pieces under a powerful microscope",
+   "cue": "1990",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "say": "Then, in 1990, scientists put broken pieces of the glass under a powerful microscope.",
+   "year": true
+  },
+  {
+   "type": "cup",
+   "mode": "zoom",
+   "title": "What was hiding in the glass",
+   "zoom_cue": "inside",
+   "gold_cue": "gold",
+   "silver_cue": "silver",
+   "size_cue": "50",
+   "salt_cue": "thousand",
+   "size_label": "as small as 50 nm",
+   "salt_label": "1,000 times smaller than a salt grain",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "say": "Inside, they found specks of gold and silver as small as 50 nanometres. A grain of table salt is over a thousand times bigger!",
+   "hold": 0.4
+  },
+  {
+   "type": "cup",
+   "mode": "test",
+   "title": "The twist",
+   "riser": true,
+   "flow_cue": "rapid",
+   "line_cue": "red",
+   "green_cue": "green",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "say": "Here's the twist. This same gold trick is in many rapid tests today. That red line? Tiny specks of gold! They soak up green light, so they look red.",
+   "hold": 0.6
+  },
+  {
+   "type": "story",
+   "setting": "lab",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "happy",
+     "pose": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "So gold isn't always yellow. Make it small enough, and it turns red.",
+   "sfx": [
+    {
+     "at": "red",
+     "s": "coin"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "line": "Tiny gold turns glass red",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "The Lycurgus Cup, a Roman glass cup made about 1,600 years ago and kept at the British Museum, looks jade green when lit from the front and glows red when lit from behind. For centuries nobody knew why. In 1990 scientists examined broken fragments under a powerful microscope and found specks of silver and gold as small as 50 nanometres, less than a thousandth the size of a grain of table salt. Gold specks that small absorb green light, so they look red instead of yellow. The same effect is used today: tiny gold particles make the red line on many rapid tests, such as pregnancy tests. Follow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#history",
+  "#science",
+  "#romanempire",
+  "#didyouknow",
+  "#goldfacts"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-lycurgus",
+ "sources": [
+  "Smithsonian Magazine, Sep 2013, This 1,600-Year-Old Goblet Shows that the Romans Were Nanotechnology Pioneers: fourth-century AD cup at the British Museum; \"appears jade green when lit from the front but blood-red when lit from behind\"; particles of silver and gold \"as small as 50 nanometers in diameter, less than one-thousandth the size of a grain of table salt\"; \"The mystery wasn't solved until 1990\" when fragments were examined under a microscope. https://www.smithsonianmag.com/history/this-1600-year-old-goblet-shows-that-the-romans-were-nanotechnology-pioneers-787224/",
+  "British Museum on Google Arts and Culture, The Lycurgus Cup: housed in the British Museum; red when lit from behind, green when lit from the front; particles as small as 50 nanometres; fragments examined under a powerful microscope in 1990. https://artsandculture.google.com/story/mwWBqnUNwgBpLQ",
+  "Barber and Freestone (1990), An investigation of the colour of the Lycurgus Cup by analytical transmission electron microscopy, Archaeometry 32",
+  "Sigma-Aldrich (nanoComposix), Sensitivity of lateral flow diagnostic assays: gold nanoparticles are one of the most common reporter particles in diagnostic assays; 40 nm gold nanospheres strongly absorb light near 520 nm (green), giving a ruby red test line. https://www.sigmaaldrich.com/US/en/technical-documents/technical-article/clinical-testing-and-diagnostics-manufacturing/ivd-manufacturing/sensitivity-lateral-flow-diagnostic-assays",
+  "nanoComposix, Lateral Flow Assay Development Guide (2018): colloidal 40 nm gold nanoparticles are the industry standard for the red coloured line; the red colour comes from a plasmon resonance that strongly absorbs green and blue light; a pregnancy test uses 40 nm gold nanoparticles as the detection probe. https://cdn.shopify.com/s/files/1/0257/8237/files/BioReady_Lateral_Flow_Handbook.pdf"
+ ]
+}

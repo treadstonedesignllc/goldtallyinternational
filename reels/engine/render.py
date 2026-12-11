@@ -408,6 +408,29 @@ def sfx_events(script, words):
                 m0 = _cue(s, words, s.get("mass_cue"), f0 + 2)
                 ev.append((max(0, st + m0 - 1.9), "riser")); ev.append((st + m0, "impact"))
                 ev.append((st + _cue(s, words, s.get("golf_cue"), m0 + 1.5), "pop"))
+        if t == "cup":
+            m = s.get("mode", "flip")
+            if m == "flip":
+                f0 = _cue(s, words, s.get("front_cue"), .8)
+                ev.append((st + f0, "pop"))
+                r0 = _cue(s, words, s.get("red_cue"), f0 + 2.2)
+                ev.append((st + r0 - .1, "whoosh2")); ev.append((st + r0 + .1, "impact"))
+            elif m == "zoom":
+                z0 = _cue(s, words, s.get("zoom_cue"), .3)
+                ev.append((st + z0, "whoosh"))
+                g0 = _cue(s, words, s.get("gold_cue"), z0 + 1)
+                ev.append((st + g0, "coin"))
+                ev.append((st + _cue(s, words, s.get("silver_cue"), g0 + .6), "pop"))
+                n0 = _cue(s, words, s.get("size_cue"), g0 + 1.8)
+                ev.append((st + n0, "ding"))
+                ev.append((st + _cue(s, words, s.get("salt_cue"), n0 + 1.5) - .3, "pop"))
+            else:
+                f0 = _cue(s, words, s.get("flow_cue"), .4)
+                ev.append((st + f0, "whoosh2"))
+                l0 = _cue(s, words, s.get("line_cue"), f0 + 1.5)
+                ev.append((st + l0, "impact"))
+                g0 = _cue(s, words, s.get("green_cue"), l0 + 1.5)
+                ev.append((st + g0, "pop")); ev.append((st + g0 + .5, "ding"))
         if t == "statement" and s.get("art"):
             for k in range(3 if s["art"].get("type") == "seeds" else 2):
                 ev.append((st + .9 + k * .9, "pop"))
