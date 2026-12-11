@@ -17,3 +17,4 @@
 - The gold egg that nearly became scrap (20.json, delivered 2026-12-11 slot 3)
 - The gold foil that found the heart of the atom (21.json, delivered 2026-12-11 slot 4)
 - The chemist who tried to mine the sea for gold (22.json, delivered 2026-12-11 slot 5)
+- IN PROGRESS 2026-12-11 slot 6: El Dorado was a man, not a city (23.json)
