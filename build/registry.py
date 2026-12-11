@@ -137,6 +137,27 @@ def _ref_fx():
 REF_FX = _ref_fx() if REF else None
 
 
+def _closes():
+    """Optional recent daily closes, src/static/data/gold-closes.json (tools/gold_closes.py, A29):
+    {"updated": "<ISO UTC>", "source": "xaus.com", "points": [{"d": "YYYY-MM-DD", "c": <USD per oz>}, ...]}.
+    Used only if under REF_MAX_HOURS old and holding at least 12 closes; otherwise None (the table then fills in the browser)."""
+    import json, os
+    from datetime import datetime, timezone
+    try:
+        with open(os.path.join(os.path.dirname(__file__), "..", "src", "static", "data", "gold-closes.json"), encoding="utf-8") as f:
+            d = json.load(f)
+        upd = datetime.fromisoformat(d["updated"].replace("Z", "+00:00"))
+        if (datetime.now(timezone.utc) - upd).total_seconds() / 3600 > REF_MAX_HOURS:
+            return None
+        pts = [(datetime.strptime(p["d"], "%Y-%m-%d"), float(p["c"])) for p in d["points"] if float(p["c"]) > 0]
+        return {"points": pts, "updated": upd} if len(pts) >= 12 else None
+    except Exception:
+        return None
+
+
+CLOSES = _closes()
+
+
 def ref_has(cur):
     return bool(REF) and (cur in (None, "USD") or bool(REF_FX and cur in REF_FX["rates"]))
 

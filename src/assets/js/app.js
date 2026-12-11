@@ -166,8 +166,42 @@
       GT.loadHistory().then(function (h) {
         state.pts = h.points; state.status = h.status;
         out(fig.parentNode, "chartnote", h.status === "live" ? "Daily closing prices in US dollars from xaus.com, converted at today's rate." : "Example series for illustration. Not real market history.");
-        draw();
+        draw(); recent();
       });
+      var card = fig.parentNode;
+      $$("button[data-view]", card).forEach(function (b) {
+        b.addEventListener("click", function () {
+          card.setAttribute("data-view", b.getAttribute("data-view"));
+          $$("button[data-view]", card).forEach(function (x) { x.setAttribute("aria-pressed", x === b); });
+          if (b.getAttribute("data-view") === "graph") draw();
+        });
+      });
+      document.addEventListener("gt:cur", function () { recent(); });
+      /* Recent days table (A29): last 10 daily closes and the 30-day high and low, refreshed from the live history.
+         Only live data replaces the rows printed in the HTML; the example series never does. */
+      function recent() {
+        var box = $("[data-recent]", card);
+        if (!box || state.status !== "live" || !state.pts || SNAP.status !== "live") return;
+        var cur = fixed || getCur(), fx = SNAP.fx[cur], mul = fixed ? +box.getAttribute("data-recent-mul") || 1 : 1;
+        if (!(fx > 0)) return;
+        var t = new Date().toISOString().slice(0, 10);
+        var pts = state.pts.filter(function (x) { return x.d.toISOString().slice(0, 10) < t; });
+        if (pts.length < 12) return;
+        var last = pts[pts.length - 1].d.getTime(), win = pts.filter(function (x) { return last - x.d.getTime() < 30 * 86400000; });
+        var hi = win[0], lo = win[0];
+        win.forEach(function (x) { if (x.p > hi.p) hi = x; if (x.p < lo.p) lo = x; });
+        var K = [24, 22, 21, 18], dp = mul > 1 || pts[pts.length - 1].p * fx / C.OZT * mul >= 1000 ? 0 : 2;
+        var M = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"], W = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+        var full = function (d) { return W[d.getUTCDay()] + " " + d.getUTCDate() + " " + M[d.getUTCMonth()] + " " + d.getUTCFullYear(); };
+        var day = function (d) { return '<span class="wd">' + W[d.getUTCDay()] + ' </span>' + d.getUTCDate() + " " + M[d.getUTCMonth()] + '<span class="yr"> ' + d.getUTCFullYear() + "</span>"; };
+        var cells = function (p) { return K.map(function (k) { return "<td>" + new Intl.NumberFormat(LAKH[cur] ? "en-IN" : "en-US", { minimumFractionDigits: dp, maximumFractionDigits: dp }).format(p * fx / C.OZT * GT.purity(k) * mul) + "</td>"; }).join(""); };
+        out(card, "recentrows", pts.slice(-10).reverse().map(function (x) { return "<tr><th scope=row>" + day(x.d) + "</th>" + cells(x.p) + "</tr>"; }).join(""));
+        out(card, "recentfoot", "<tr><th scope=row>30-day high <small>" + day(hi.d) + "</small></th>" + cells(hi.p) + "</tr><tr><th scope=row>30-day low <small>" + day(lo.d) + "</small></th>" + cells(lo.p) + "</tr>");
+        if (!fixed) out(card, "recentunit", "per gram, " + esc(curName(cur)) + " (" + cur + ")");
+        out(card, "recentnote", "Daily closing spot prices in US dollars from xaus.com, to " + full(pts[pts.length - 1].d) +
+          (cur === "USD" ? "" : ", converted at today's exchange rate from ExchangeRate-API, so the table shows how gold moved, not the " + esc(curName(cur))) +
+          ". Spot-based gold value, before tax, dealer premium and making charges.");
+      }
       $$("[data-range]", fig.parentNode).forEach(function (b) {
         b.addEventListener("click", function () {
           state.range = +b.getAttribute("data-range");

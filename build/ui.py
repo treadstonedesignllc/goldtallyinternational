@@ -222,13 +222,69 @@ def board(full=False, fixed=None):
 </section>'''
 
 
+# Recent days table under the history chart (A29, task 202612091039). Unit per currency page: per 10 g in India, per vori in Bangladesh.
+RECENT_UNITS = {"INR": ("per 10 g", 10), "BDT": ("per vori (11.664 g)", 11.664)}
+RECENT_KARATS = (24, 22, 21, 18)
+
+
+def recent_table(fixed=None):
+    """Last 10 daily closes and the 30-day high and low, per gram (or local unit) for 24K, 22K, 21K and 18K.
+    Printed in the HTML from src/static/data/gold-closes.json when it is fresh; app.js refreshes it from the live history."""
+    from registry import CLOSES, _ref_fx, CURRENCIES, OZT_G, PURITY
+    cur = fixed or "USD"
+    uname, umul = RECENT_UNITS.get(cur, ("per gram", 1))
+    curname = next((n for c, n, _ in CURRENCIES if c == cur), cur)
+    fx = _ref_fx() if cur != "USD" else {"rates": {"USD": 1.0}, "updated": None}
+    rate = (fx or {}).get("rates", {}).get(cur) if fx else None
+    head = "<tr><th scope=col>Date</th>" + "".join(f"<th scope=col>{k}K</th>" for k in RECENT_KARATS) + "</tr>"
+    dp = 0 if umul > 1 else 2
+    def fmt(v):  # numbers only; the heading names the currency. Lakh grouping where the live script uses it.
+        t = f"{v:,.{dp}f}"
+        if cur in ("INR", "PKR", "BDT", "NPR"):
+            i, _, f = f"{v:.{dp}f}".partition(".")
+            h, tail = i[:-3], i[-3:]
+            g = []
+            while len(h) > 2:
+                g.insert(0, h[-2:]); h = h[:-2]
+            t = ",".join(([h] if h else []) + g + [tail]) + (f".{f}" if f else "")
+        return t
+    rows, foot, note = "", "", ""
+    if CLOSES and rate:
+        pts = CLOSES["points"]
+        val = lambda c, k: c * rate / OZT_G * PURITY[k] * umul  # noqa: E731
+        if val(pts[-1][1], 24) >= 1000:
+            dp = 0
+        day = lambda d: f'<span class="wd">{d.strftime("%a")} </span>{d.day} {d.strftime("%b")}<span class="yr"> {d.year}</span>'  # noqa: E731
+        full = lambda d: f'{d.strftime("%a")} {d.day} {d.strftime("%b %Y")}'  # noqa: E731
+        for d, c in reversed(pts[-10:]):
+            rows += f"<tr><th scope=row>{day(d)}</th>" + "".join(f"<td>{fmt(val(c, k))}</td>" for k in RECENT_KARATS) + "</tr>"
+        last = pts[-1][0]
+        win = [p for p in pts if (last - p[0]).days < 30]
+        hi, lo = max(win, key=lambda p: p[1]), min(win, key=lambda p: p[1])
+        foot = (f"<tr><th scope=row>30-day high <small>{day(hi[0])}</small></th>" + "".join(f"<td>{fmt(val(hi[1], k))}</td>" for k in RECENT_KARATS) + "</tr>"
+                f"<tr><th scope=row>30-day low <small>{day(lo[0])}</small></th>" + "".join(f"<td>{fmt(val(lo[1], k))}</td>" for k in RECENT_KARATS) + "</tr>")
+        conv = ("" if cur == "USD" else
+                f', converted at the {fx["updated"].strftime("%d %B %Y").lstrip("0")} rate from <a href="https://www.exchangerate-api.com" rel="noopener">ExchangeRate-API</a>, so the table shows how gold moved, not the {curname}')
+        note = (f'Daily closing spot prices in US dollars from <a href="https://xaus.com" rel="noopener">xaus.com</a>, to {full(last)}{conv}. '
+                "Spot-based gold value, before tax, dealer premium and making charges.")
+    else:
+        rows = '<tr><td colspan="5">The table fills in with the daily closes when the price history loads.</td></tr>'
+    return f'''<div class="recent" data-recent data-recent-mul="{umul}">
+<p class="recent-h" aria-hidden="true">Gold price, last 10 daily closes, <span data-o="recentunit">{uname}, {curname} ({cur})</span></p>
+<div class="tbl-wrap"><table class="tbl"><caption class="sr">Gold price, last 10 daily closes, <span data-o="recentunit">{uname}, {curname} ({cur})</span></caption>
+<thead>{head}</thead><tbody data-o="recentrows">{rows}</tbody><tfoot data-o="recentfoot">{foot}</tfoot></table></div>
+<p class="muted small mb0" data-o="recentnote">{note}</p></div>'''
+
+
 def chart(fixed=None):
     attr = f' data-fixed-cur="{fixed}"' if fixed else ""
-    return f'''<div class="card chart-card">
+    return f'''<div class="card chart-card" data-view="graph">
 <div class="chart-bar"><div><h3>Price history</h3><p class="muted small mb0"><span data-o="rangechg"></span>. <span data-o="chartnote"></span></p></div>
-<div style="display:flex;gap:8px;flex-wrap:wrap"><div class="pills" role="group" aria-label="Range"><button type="button" data-range="30" aria-pressed="false">1M</button><button type="button" data-range="90" aria-pressed="true">3M</button><button type="button" data-range="182" aria-pressed="false">6M</button><button type="button" data-range="365" aria-pressed="false">1Y</button><button type="button" data-range="1826" aria-pressed="false">5Y</button></div>
-<div class="pills" role="group" aria-label="Unit"><button type="button" data-unit="oz" aria-pressed="true">oz</button><button type="button" data-unit="g" aria-pressed="false">g</button></div></div></div>
+<div style="display:flex;gap:8px;flex-wrap:wrap"><div class="pills" role="group" aria-label="View"><button type="button" data-view="graph" aria-pressed="true">Graph</button><button type="button" data-view="table" aria-pressed="false">Table</button></div>
+<div class="pills" data-graphctl role="group" aria-label="Range"><button type="button" data-range="30" aria-pressed="false">1M</button><button type="button" data-range="90" aria-pressed="true">3M</button><button type="button" data-range="182" aria-pressed="false">6M</button><button type="button" data-range="365" aria-pressed="false">1Y</button><button type="button" data-range="1826" aria-pressed="false">5Y</button></div>
+<div class="pills" data-graphctl role="group" aria-label="Unit"><button type="button" data-unit="oz" aria-pressed="true">oz</button><button type="button" data-unit="g" aria-pressed="false">g</button></div></div></div>
 <div class="fig" data-chart{attr}><svg role="img" aria-label="Gold price history chart"></svg><div class="chart-tip" hidden></div></div>
+{recent_table(fixed)}
 </div>'''
 
 
