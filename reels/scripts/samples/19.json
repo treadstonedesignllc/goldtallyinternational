@@ -74,7 +74,7 @@
    "value": 200,
    "suffix": " years",
    "sub": "The gold inside was forgotten",
-   "cue": "200",
+   "cue": "for",
    "with": {
     "who": "tally",
     "expr": "thinking",
@@ -123,7 +123,7 @@
    "decimals": 1,
    "suffix": " tonnes",
    "sub": "Guinness World Records",
-   "cue": "five",
+   "cue": "largest",
    "burst": "coins",
    "with": {
     "who": "tally",
