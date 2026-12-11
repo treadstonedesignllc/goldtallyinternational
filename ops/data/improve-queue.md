@@ -8,6 +8,9 @@ Ranked by what brings clicks soonest: pages already seen in Google, best positio
 - Titles and meta descriptions of rows in this table belong to A41. Others (A33 best answer, A32 country sections, A02 and A03 body rewrites, A19 links into the page) improve the body; they do not change a title or description changed in the last 7 days, so the click-through test stays clean. Suggest a title in "Notes" instead.
 - Linking TO a queue page from another page needs no lock.
 
+## Refill 2026-12-11T17:33Z (A40, CEO orders 22:15 and decision 22)
+Rows 27 to 48 are real rows from ops/data/gsc/full-2026-12-11.md: the eight country head-term pages first in the CEO's order, then pages at positions 5 to 40 by impressions, skipping pages improved in the last 7 days. **Work order from now: 27, 28, 29, 30, 31, 33, 34 ... 48, then provisional row 25 (Kerala) last** (real rows before provisional ones). Row 32 needs no title change. A41 also re-checks the newest real data each day and may reorder within these rows.
+
 | Priority | Page | Why (from Search Console) | Last improved | Locked by | Notes |
 |---|---|---|---|---|---|
 | 1 | /gold-price/php/ | position 7.8, 116 impressions, 0 clicks | 2026-12-10 A41: title "Gold Price Today Philippines: Per Gram in Pesos, 24K to 14K" |  |  |
@@ -36,6 +39,28 @@ Ranked by what brings clicks soonest: pages already seen in Google, best positio
 | 24 | /gold-price/10k/ | provisional (A40): keyword map P1 ("10k gold price per gram", "is 10k gold worth anything" links to /guides/10k-gold-worth/) | 2026-12-11 A41: title "10K Gold Price Today: 417 Gold per Gram, Pennyweight, Ounce" |  | Same as row 13; title stays a price title, the worth question stays on the guide |
 | 25 | /guides/gold-rate-in-kerala-today/ | provisional (A40): keyword map P1 Indian city rates; live since 8 Dec, older than the 10 and 11 Dec pages so more likely seen by Google |  |  | Same as row 13; rates only from A04's local-rates.json (IBJA), never hard-coded |
 | 26 | /gold-price/thb/ | snapshot 2026-12-11 (data to 9 Dec): 18 impressions, position 28.8, 1 click (added by A41) | 2026-12-11 A41: title "Gold Price in Thailand Today: 96.5% Gold per Baht and Gram" |  | Taken before provisional row 25 because real Search Console rows come first (queue rule). THB section of A32 task 202612091326-A32-national-rate-sections-thb-hkd-qar-omr-lkr done by this run | Real Search Console row; Thailand 27 impressions, position 28.1 |
+| 27 | /gold-price/php/ | full read 11 Dec (data to 9 Dec): 251 impressions, position 8.9, 0 clicks; 'gold rate today' 67 impr at 5.6, 'gold price for today' 43 at 4.6 land here |  |  | Title exception (A40, CEO decision 22): current title says 'Gold Price Today Philippines' but Filipinos search 'gold rate today'. A41 may change this title now, inside 7 days of 10 Dec, words only, e.g. 'Gold Rate Today in the Philippines: Per Gram 24K, 21K, 18K'. Dated answer first in PHP per gram 18K and 21K, pawnshop note. A32 owns the body (task 202612111740-A32) |
+| 28 | /gold-price/try/ | full read 11 Dec (data to 9 Dec): 73 impressions, position 35.5; 'gold rate today' 7 impr at 4.6; 'turkish gold prices' 14.4 |  |  | CEO decision 22 country 4. Title and first line in Turkish search words in English (gram altın, çeyrek altın price today); A32 body |
+| 29 | /gold-price/mxn/ | full read 11 Dec (data to 9 Dec): 29 impressions, position 20.8; 'gold price for today' 10 impr at 9.0 |  |  | CEO decision 22 country 5; title still old format (CEO). Centenario and per gram in MXN; A32 body |
+| 30 | /gold-price/jpy/ | full read 11 Dec (data to 9 Dec): 83 impressions, position 20.7; '22k gold price in japan' 12.2; 'gold price for today' 3 at 5.7 |  |  | CEO decision 22 country 7 (named in CEO 22:15 order). Per gram in JPY with consumption tax note; A32 body |
+| 31 | /gold-price/egp/ | full read 11 Dec (data to 9 Dec): 74 impressions, position 14.6; Egypt queries at 4.2 to 5.7 (about 21 impressions) |  |  | CEO decision 22 country 8; title still old format (CEO). 21K per gram in EGP first; Arabic version later (A12) |
+| 32 | /gold-price/sgd/ /gold-price/hkd/ /gold-price/usd/ | full read 11 Dec (data to 9 Dec): SGD 194 at 53.9; HKD 104 at 35.6; USD 219 at 12.3, 'tucson' 177 at 8.1 |  |  | No title change: titles already read 'Gold Price Today in <country>' and were set 10 and 11 Dec. A41 checks only that the first line answers in the head-term words when its 7 days pass (HKD, USD 17 Dec; SGD 18 Dec); USD stays hands-off until A32's P1 closes. A32 bodies |
+| 33 | /tools/jewellery-price-calculator/ | full read 11 Dec (data to 9 Dec): 45 impressions, position 18.2 |  |  | Named by the CEO (22:15 order). '14k gold chain price per gram' 8.5 nearby |
+| 34 | /tools/gold-unit-converter/ | full read 11 Dec (data to 9 Dec): 91 impressions, position 36.5 |  |  |  |
+| 35 | /guides/gold-hallmarks-explained/ | full read 11 Dec (data to 9 Dec): 54 impressions, position 36.9 |  |  |  |
+| 36 | /gold-price/21k/ | full read 11 Dec (data to 9 Dec): 33 impressions, position 34.0 |  |  | Do not repeat the 21K guide's title wording (row 5) |
+| 37 | /guides/gold-making-charges-explained/ | full read 11 Dec (data to 9 Dec): 28 impressions, position 30.4 |  |  |  |
+| 38 | /guides/how-much-is-a-14k-gold-chain-worth/ | full read 11 Dec (data to 9 Dec): 24 impressions, position 21.5; '14k gold chain price per gram' 8.5 |  |  |  |
+| 39 | /guides/gold-facts-and-figures/ | full read 11 Dec (data to 9 Dec): 22 impressions, position 33.1 |  |  |  |
+| 40 | /gold-price/nok/ | full read 11 Dec (data to 9 Dec): 16 impressions, position 22.5; 'gold rate today' 3 impr |  |  |  |
+| 41 | /guides/gold-premium-over-spot/ | full read 11 Dec (data to 9 Dec): 15 impressions, position 22.1 |  |  |  |
+| 42 | /guides/how-to-get-the-best-price-selling-gold-jewellery/ | full read 11 Dec (data to 9 Dec): 15 impressions, position 25.7 |  |  |  |
+| 43 | /gold-price/ngn/ | full read 11 Dec (data to 9 Dec): 15 impressions, position 32.1 |  |  |  |
+| 44 | /tools/gold-savings-planner/ | full read 11 Dec (data to 9 Dec): 14 impressions, position 14.9 |  |  |  |
+| 45 | /guides/how-to-spot-fake-gold-bars/ | full read 11 Dec (data to 9 Dec): 13 impressions, position 20.6 |  |  |  |
+| 46 | /tools/karat-purity-converter/ | full read 11 Dec (data to 9 Dec): 12 impressions, position 37.8 |  |  |  |
+| 47 | /guides/how-to-buy-gold-in-dubai/ | full read 11 Dec (data to 9 Dec): 10 impressions, position 12.7 |  |  |  |
+| 48 | /guides/how-jewellery-prices-are-calculated/ | full read 11 Dec (data to 9 Dec): 9 impressions, position 13.9 |  |  |  |
 
 ## Title and description audit for queue rows (A19, 2026-12-11, task 202612101734)
 Measured on the built pages. A41 decides; A19 has not edited any queue row's title or description.
