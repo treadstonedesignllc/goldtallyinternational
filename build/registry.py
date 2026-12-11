@@ -176,13 +176,16 @@ def ref_karat_g(k):
     return REF["oz"] / OZT_G * PURITY[k]
 
 
-def ref_stamp(dark=False):
-    """Server-rendered stamp: the dated, sourced reference price. app.js replaces it with the live stamp."""
+def ref_stamp(dark=False, note=True):
+    """Server-rendered stamp: the dated, sourced reference price. app.js replaces it with the live stamp.
+    note=False (A23, 12 Dec): leaves out the brief's price_note sentence where the figure already shows above the
+    stamp (home price strip). The note runs to 3 or 4 lines on phones and the shorter live stamp replaced it,
+    so the karat table jumped up (CLS 0.13 on the home page). Source, date and rates credit stay."""
     if not REF:
         return '<span class="badge badge-sample">Loading prices</span>'
     when = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
-    return ('<span class="badge badge-sample">Last reported price</span><span>' + html_escape(REF["note"]) +
-            f' Source: <a href="/gold-market-signal/">Gold Market Signal brief</a>, {when}.' +
+    return ('<span class="badge badge-sample">Last reported price</span><span>' + (html_escape(REF["note"]) + ' ' if note else '') +
+            f'Source: <a href="/gold-market-signal/">Gold Market Signal brief</a>, {when}.' +
             (f' Currency rates: <a href="https://www.exchangerate-api.com" rel="noopener">Rates By Exchange Rate API</a>, {REF_FX["updated"].strftime("%d %b %Y").lstrip("0")}.' if REF_FX else "") +
             ' Live prices load in your browser.</span>')
 

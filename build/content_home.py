@@ -98,7 +98,7 @@ def today_strip():
 <div><p class="h2-today-k">Gold price today</p>
 <p class="h2-today-a"><strong>Spot gold <span data-o="oz">{oz}</span> per troy ounce, 24K <span data-o="g">{g}</span> per gram</strong> <span data-o="change"></span></p>
 <p class="h2-today-n">Currency: <span data-o="curname">US dollar</span>. Before tax, dealer premium and making charges. Change currency from the menu at the top. <a href="/gold-price/">Gold price in 36 currencies</a> · <a href="/gold-price/usd/">USA</a> · <a href="/gold-price/inr/">India</a> · <a href="/gold-price/aed/">UAE</a> · <a href="/gold-price/pkr/">Pakistan</a></p>
-<div class="stamp" data-stamp>{ref_stamp()}</div></div>
+<div class="stamp" data-stamp>{ref_stamp(note=False)}</div></div>
 <div class="tbl-wrap"><table class="tbl h2-today-t"><caption class="sr">Gold price today by karat</caption><thead><tr><th scope=col>Karat</th><th scope=col>Per gram</th><th scope=col>Per tola</th></tr></thead><tbody data-o="rows">{rows}</tbody></table></div>
 </div></section>'''
 

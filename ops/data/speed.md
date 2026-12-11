@@ -71,3 +71,31 @@ Notes:
 - New in this run: 4 pages edited or added since the last run (LKR, customs pillar, inflation guide, calculator) measured too; the new server-rendered tables cost no extra requests and no layout shift.
 - Images (A14): assets/img unchanged; only og-default.png (109 KB, not loaded by pages) is over 100 KB. 166 preview PNGs in /og/, none over 60 KB.
 - Live site still unreachable from runs; numbers are from dist/site with throttled mobile (150 ms latency, 1.6 Mbps, CPU 4x).
+
+## 2026-12-11T22:16Z (build of 193 pages)
+
+| Page | FCP ms | LCP ms | CLS | Requests | KB raw | KB gzip | Largest image | Render-blocking | LCP element |
+|---|---|---|---|---|---|---|---|---|---|
+| / (before fix) | 740 | 740 | **0.130** | 6 | 242 | 82 | logo.webp 20 KB | none | span |
+| / (after fix) | 716 | 716 | 0.013 | 6 | 242 | 82 | logo.webp 20 KB | none | p.h2-today-n |
+| /my-gold/ | 740 | 740 | 0 | 7 | 286 | 96 | logo.webp 20 KB | none | p.lede |
+| /gold-market-signal/ | 752 | 772 | 0.020 | 6 | 237 | 81 | logo.webp 20 KB | none | p.sx-lede |
+| /gold-price/ | 720 | 720 | 0 | 5 | 216 | 74 | logo.webp 20 KB | none | p.lede |
+| /gold-price/bdt/ | 712 | 712 | 0 | 5 | 220 | 74 | logo.webp 20 KB | none | p.lede |
+| /gold-price/22k/ | 732 | 732 | 0 | 5 | 209 | 73 | logo.webp 20 KB | none | p.lede |
+| /guides/ | 796 | 804 | 0 | 5 | 266 | 78 | logo.webp 20 KB | none | p.lede |
+| /guides/gold-facts-and-figures/ | 720 | 764 | 0 | 5 | 208 | 72 | logo.webp 20 KB | none | p |
+| /tools/ | 716 | 716 | 0 | 5 | 200 | 68 | logo.webp 20 KB | none | p.lede |
+| /gold-market-report/ | 724 | 736 | 0 | 5 | 193 | 68 | logo.webp 20 KB | none | p.lede |
+| /gold-price/usd/ (recent-days table) | 732 | 732 | 0 | 5 | 229 | 78 | logo.webp 20 KB | none | p.lede |
+| /gold-price/php/ (A41 row 27) | 756 | 756 | 0 | 5 | 221 | 74 | logo.webp 20 KB | none | p.lede |
+| /gold-price/egp/ (A41 row 31) | 728 | 728 | 0 | 5 | 220 | 74 | logo.webp 20 KB | none | p.lede |
+| /guides/what-is-916-gold/ (A03 tables) | 716 | 748 | 0 | 5 | 210 | 73 | logo.webp 20 KB | none | p |
+| /tools/gold-value-calculator/ (A02 section) | 708 | 720 | 0 | 5 | 211 | 72 | logo.webp 20 KB | none | p.lede |
+
+Notes:
+- **Regression fixed: home page CLS 0.130 (budget 0.1).** The answer-first price strip (A33, 11 Dec) carried the server stamp with the brief's full price_note (a 3 to 4 line news sentence on a 390 px phone, 150 px tall). app.js swaps it for the live stamp (91 px), so the karat table and the hero below jumped up 59 px at about 1.5 s. Same 0.131 with live prices stubbed (xaus.com and ExchangeRate-API answers faked), so real visitors were hit, not just the test. Building the 10 Dec code with today's brief gave the same 0.13: the size depends on how long each brief's note is.
+- Fix: ref_stamp(note=False) on the home strip only (build/registry.py, build/content_home.py). The stamp keeps "Last reported price", the Gold Market Signal brief link and time, the Exchange Rate API credit and "Live prices load in your browser"; the figure itself already shows in bold just above. Price pages keep the full note. After: 0.013 without live prices, 0.014 with live prices stubbed.
+- Recent-days table (A29): filled in the built HTML of /gold-price/usd/ (10 closes to 10 Dec) from gold-closes.json; no extra requests, CLS 0. fx-ref runs: last 5 all succeeded (latest 11 Dec 19:45Z).
+- Images: none over 100 KB in dist/site; 185 preview PNGs in /og/, none over 60 KB. src/static/img/guides is empty (Pexels key not added yet).
+- Numbers from dist/site with throttled mobile (150 ms latency, 1.6 Mbps, CPU 4x); live site still unreachable from runs.
