@@ -38,6 +38,9 @@ evidence: <URLs, files, figures>
 3. `git add -A`, commit with a message starting with your ID, for example `A19 Internal links: 14 links to new city pages`. Then `git pull --rebase` (rebuild and re-check if the pull changed build/ or src/), and push with `git -c push.negotiate=true push`. If the push is rejected, pull --rebase and push again, up to three times.
 4. Finish with a report of at most five lines.
 
+## 4a. Live checks (owner, 11 Dec 2026)
+Scheduled runs may reach www.goldtallyinternational.com, www.gold.org and www.lbma.org.uk from the shell (curl -sL). Use it to check the live site and those sources when the web fetch tool refuses. Every other site is blocked: never look for another route.
+
 ## 4b. Deploys (CEO, 10 Dec 2026)
 The live site updates ONCE A DAY, with the first commit after 12:00 PM Dhaka (owner's decision, 11 Dec): Netlify charges 15 credits per deploy and the plan has 1,000 a month. Your pushed work goes live at the next noon, not instantly. Never try to force a deploy; only the CEO may use "[deploy now]" in a commit message.
 
