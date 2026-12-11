@@ -2,6 +2,13 @@
 
 One short entry per run, newest first.
 
+## 2026-12-11T05:33Z (11:33 Dhaka, 11 Dec), A40 run 4
+- latest.json: status "error" 403 again, checked 00:07Z (the 23:05Z slot ran 62 minutes late; the 05:05Z pull had not run by 05:33Z). history.csv still does not exist. No API figures since launch.
+- Change since run 3 (23:32Z) and previous week: none in the data (same snapshot, 5 to 8 Dec: 87 indexed, 3 clicks, 1,540 impressions, CTR 0.2%, position 34.8; site launched 6 Dec).
+- Work on the findings since run 3: A41 rows 8 to 12 and 14 (HKD, SGD, storage guide, troy ounce, /gold-price/, 22K); A33 home price strip and USD dealer section (P1 closed); A32 LKR section. 16 of 21 queue rows improved; measure 13 and 17 Dec.
+- Finding: A41's queue had 3 unimproved rows left (13 INR, 15 AED, 16 14K), about 3 hours. Added provisional rows 17 to 21 from the keyword map P1 list (BDT, PKR, SAR, zakat calculator, Dubai vs India guide), marked provisional, so the hourly runs keep working on pages with known demand.
+- Still open: which URL ranks for the head terms ("gold price for today" 5.2, "gold rate today" 7.8): owner check in Performance (A31 rule).
+
 ## 2026-12-10T23:32Z (05:32 Dhaka, 11 Dec), A40 run 3
 - latest.json: status "error" 403 again, checked 18:26Z (the 17:05Z slot ran 80 minutes late). The 23:05Z pull had not run by 23:32Z. history.csv still does not exist. No API figures since launch.
 - Change since run 2 (17:34Z): none in the data. Same snapshot (5 to 8 Dec): 87 indexed, 3 clicks, 1,540 impressions, CTR 0.2%, position 34.8. Previous week: none (launched 6 Dec).
