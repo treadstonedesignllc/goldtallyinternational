@@ -134,16 +134,28 @@ tool_page("/tools/gold-unit-converter/", "Unit Converter", "Gold unit converter:
           [G("tola-to-grams", "Tola to grams", "The full tola table, plus masha and ratti."), G("how-to-sell-gold-safely", "How to sell gold safely", "Why pennyweight quotes can mislead."),
            G("22k-vs-24k-gold", "22K vs 24K gold", "Purity, price and which to buy.")])
 
-tool_page("/tools/jewellery-price-calculator/", "Jewellery Price Calculator", "Jewellery price calculator: gold, making charge, tax",
-          "Work out the real price of gold jewellery: gold value plus making charge (percentage or per gram), stones and local tax, in any currency.",
-          "Jewellery price calculator", "Gold value, making charge, stones and tax, added up the way a shop does it. Use the spot-based rate or type the rate on your jeweller's board.",
+def jewel_lede():
+    """Answer-first lede for the jewellery price calculator (A41, queue row 33): dated gold value per gram at the reference price."""
+    base = ("A jewellery price is the gold value plus the making charge, any stones and tax, added up the way a shop does it. ")
+    end = " Use the spot-based rate or type the rate on your jeweller's board."
+    if not REF:
+        return base + "Gold value is the weight in grams times today's rate per gram for the karat, such as the <a href=\"/gold-price/18k/\">18K</a> or <a href=\"/gold-price/14k/\">14K gold price today</a>." + end
+    when = REF["updated"].strftime("%d %B %Y").lstrip("0")
+    return (base + f'At the last reported spot price of {money_ref(REF["oz"], "USD", 0)} an ounce ({when}), the gold in 1 gram of '
+            f'<a href="/gold-price/18k/">18K</a> is worth {money_ref(ref_karat_g(18))} and in 1 gram of <a href="/gold-price/14k/">14K</a> {money_ref(ref_karat_g(14))}, '
+            f'so a 10 gram 18K chain starts at {money_ref(ref_karat_g(18) * 10, "USD", 0)} before making charges and tax.' + end)
+
+
+tool_page("/tools/jewellery-price-calculator/", "Jewellery Price Calculator", "Jewellery Price Calculator: Gold Rate, Making Charges, Tax",
+          "Jewellery price calculator: weight and karat at today's gold rate, plus making charges (% or per gram), stones and GST or VAT, for the full bill.",
+          "Jewellery price calculator: gold rate, making charges and tax", jewel_lede(),
           art.art_jewel(), ui.jewel_tool(),
           f'''<h2>The formula</h2>
 <p><strong>Total = gold value + making charge + stones and other charges + tax.</strong></p>
 <ul><li>Gold value = weight × rate per gram for the karat.</li><li>Making charge = a percentage of gold value, or an amount per gram.</li><li>Tax = rate × (gold value + making charge + other charges).</li></ul>
 <p>The spot-based rate is the international price for that karat with nothing added. Shop rates are usually a little higher. For an exact bill, switch to "My jeweller's" and type the rate the shop shows.</p>
 <p>The result also shows the effective price per gram and how far the bill sits above the gold value. That second figure is the part you do not get back when you sell.</p>''',
-          [("What is a making charge?", "The cost of design, labour and the shop's margin, charged as a percentage of the gold value, an amount per gram or a fixed price."),
+          [("What is a making charge?", "The cost of design, labour and the shop's margin, charged as a percentage of the gold value, an amount per gram or a fixed price. Our guide to <a href='/guides/gold-making-charges-explained/'>gold making charges</a> shows how each method changes the bill."),
            ("Which tax rate should I use?", "The rate charged where you buy. The presets cover common rates, and you can type any other. Rates change, so confirm with the shop."),
            ("Is wastage included?", "Add any wastage or value addition charge to the making charge percentage. Both are charges on top of the gold value."),
            ("Why is my shop's rate different from the spot-based rate?", "Shops add a margin and may round rates. Type the shop's rate to match its bill exactly.")],
