@@ -830,13 +830,15 @@ KARAT_PAGES = [
       "Pure gold is soft. It scratches and bends easily, which is why most jewellery uses an alloy."],
      [("Is 24K gold the same as 999 gold?", "Yes. 999 means 999 parts gold per 1,000. Investment bars are often 999.9."),
       ("Why is 24K gold not used for most jewellery?", "It is too soft for everyday wear. Alloys such as 22K and 18K are harder and hold stones more securely.")]),
-    (22, "916", "91.67%", "22K gold price today per gram", "22K gold price today",
+    (22, "916", "91.67%", "22K Gold Price Today: 22 Carat Gold Rate per Gram", "22K gold price today: 22 carat (916) gold rate per gram",
      "22K gold price per gram, per 10 grams, per tola and per ounce in 36 currencies, with a value calculator.",
      ["22K gold is 22 parts gold in 24, or 91.67% pure, and is hallmarked 916. It is the standard for bridal and everyday jewellery in India, Pakistan, Bangladesh and across the Gulf.",
       "The 22K price per gram is the 24K price multiplied by 0.9167. Retail prices add making charges and tax.",
       "22K keeps a deep yellow colour while being noticeably harder than pure gold."],
      [("What is 916 gold?", "22K gold: 916 parts gold per 1,000."),
-      ("How do I work out the 22K price from the 24K price?", "Multiply the 24K price by 0.9167.")]),
+      ("How do I work out the 22K price from the 24K price?", "Multiply the 24K price by 0.9167."),
+      ("What is the 22 carat gold rate per 10 grams today?", "Multiply the 22K price per gram by 10. The table on this page shows the 22K price per 10 grams live in 36 currencies; for the Indian rate set by IBJA, see the <a href='/gold-price/inr/'>gold rate in India today</a>."),
+      ("Why is a jeweller's 22K rate higher than this price?", "This price is the gold value only. A shop adds tax, its margin and a making charge per gram or per piece, and pays less than this price when it buys gold back.")]),
     (21, "875", "87.5%", "21K gold price today per gram", "21K gold price today",
      "21K gold price per gram, per tola and per ounce in 36 currencies, with a value calculator.",
      ["21K gold is 87.5% pure and is hallmarked 875. It is the most popular jewellery karat in Saudi Arabia and Egypt and is widely sold across the Gulf.",
@@ -868,23 +870,78 @@ KARAT_PAGES = [
 ]
 
 
+def _k22_lede():
+    """Answer-first dated sentence for /gold-price/22k/ (A41, 11 Dec). Empty if the reference is stale."""
+    if not REF:
+        return ""
+    d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+    g = ref_karat_g(22)
+    return (f" At the last reported price ({d}), 22K gold was {money_ref(g)} per gram, {money_ref(g * 10)} per 10 grams and {money_ref(g * TOLA_G)} per tola,"
+            f" from spot gold at {money_ref(REF['oz'])} per troy ounce. The table below updates live in 36 currencies.")
+
+
+_K22_MARKETS = [("inr", "India", "/gold-price/inr/", "excludes 3% GST and making charges"),
+                ("pkr", "Pakistan", "/gold-price/pkr/", "before sales tax and making charges"),
+                ("aed", "United Arab Emirates", "/gold-price/aed/", "before 5% VAT and making charges")]
+
+
+def _k22_local():
+    """Published 22 carat shop rates by national jewellers' bodies, read from local-rates.json at build time (A41, 11 Dec)."""
+    import json, datetime
+    rows = []
+    for slug, name, href, basis in _K22_MARKETS:
+        e, when = national_rate(slug)
+        if not e or "22" not in e.get("gold", {}):
+            continue
+        sym = _NATIONAL[slug]["sym"]
+        ulab, uf = _NATIONAL[slug]["unit"]
+        rows.append(f'<tr><th scope="row"><a href="{href}">{name}</a></th><td><a href="{e.get("source_url", "")}" rel="noopener" target="_blank">{e.get("body", _NATIONAL[slug]["short"])}</a>, {when}</td>'
+                    f'<td>{_money(sym, e["gold"]["22"])}</td><td>{_money(sym, e["gold"]["22"] * uf)} {ulab.lower()}</td><td>{basis}</td></tr>')
+    try:
+        bd = json.load(open(os.path.join(os.path.dirname(__file__), "..", "src", "static", "data", "local-rates.json"), encoding="utf-8"))["BD"]
+        d = datetime.date.fromisoformat(bd["announced"])
+        v = bd["gold"]["22"]
+        rows.append(f'<tr><th scope="row"><a href="/gold-price/bdt/">Bangladesh</a></th><td><a href="{bd.get("source_url", "")}" rel="noopener" target="_blank">{bd["body"]}</a>, {d.day} {d.strftime("%B %Y")}</td>'
+                    f'<td>Tk {v:,}</td><td>Tk {round(v * _VORI):,} per vori</td><td>VAT included, before making charges</td></tr>')
+    except Exception:
+        pass
+    if not rows:
+        return ""
+    ratio = ""
+    e, when = national_rate("inr")
+    if e and "24" in e.get("gold", {}) and "22" in e["gold"]:
+        g24, g22 = e["gold"]["24"], e["gold"]["22"]
+        ratio = (f"<p>IBJA's 916 rate works out at 91.6% of its 999 rate, not 22 divided by 24: on {when} IBJA quoted 999 gold at {_money('₹', g24)} per gram and 916 at {_money('₹', g22)}, "
+                 f"and {_money('₹', g24)} × 0.916 = {_money('₹', g24 * 0.916)}. Our table above uses 22 ÷ 24 (91.67%), so its 22K figure in rupees sits slightly higher before taxes.</p>")
+    return (f'<h2>22 carat gold rate in India, Pakistan, the UAE and Bangladesh</h2>'
+            f'<p>Shops in these markets quote a daily 22 carat rate set or published by a national jewellers\' body. These are dated records of the latest published rate, not live prices; a newer rate may have been announced since.</p>'
+            f'<div class="tbl-wrap"><table class="tbl"><caption>Latest published 22K (916) shop rates</caption><thead><tr><th scope="col">Market</th><th scope="col">Published by</th><th scope="col">22K per gram</th><th scope="col">Common unit</th><th scope="col">Taxes and charges</th></tr></thead><tbody>{"".join(rows)}</tbody></table></div>'
+            f'{ratio}<p>A jeweller\'s bill adds a making charge to the gold value; <a href="/guides/gold-making-charges-explained/">gold making charges explained</a> shows how it is worked out. To compare 22K with pure gold, see <a href="/guides/22k-vs-24k-gold/">22K vs 24K gold</a>, and for the 22K916 stamp, <a href="/guides/what-is-916-gold/">what 916 gold means</a>.</p>')
+
+
 def karat_page(k, mark, pct, title, h1, desc, paras, faqs):
     path = f"/gold-price/{k}k/"
+    lede, meta, local = desc, f"Live {k}K gold price today per gram, 10 grams, tola and troy ounce in 36 currencies. {k}K is {pct} pure ({mark}). Calculator and source shown.", ""
+    if k == 22:
+        lede = ("<strong>The 22K gold price today is the 24K price per gram multiplied by 0.9167, because 22 carat (916) gold is 22 parts gold in 24.</strong>" + _k22_lede() +
+                " Shop prices add tax and making charges.")
+        meta = "22K gold price today: live 22 carat (916) rate per gram, 10 grams, tola and ounce in 36 currencies, plus the latest India, UAE and Pakistan shop rates."
+        local = f'<section class="band"><div class="wrap prose">{_k22_local()}</div></section>'
     fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     others = "".join(f'<a class="chip" href="/gold-price/{x[0]}k/">{x[0]}K</a>' for x in KARAT_PAGES if x[0] != k)
-    body = f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>{h1}</h1><p class="lede">{desc}</p>
+    body = f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>{h1}</h1><p class="lede">{lede}</p>
 <div class="kfacts"><span><b>{pct}</b>pure gold</span><span><b>{mark}</b>hallmark</span><span><b>{k}/24</b>parts gold</span></div></div><div class="art">{art.art_karat(mark)}</div></div></section>
 <section class="band band-cream2" style="padding-top:clamp(28px,4vw,48px)"><div class="wrap">
 <div class="sec-head"><div><h2>{k}K gold price in every currency</h2><p>Spot-based prices before tax and making charges.</p></div><div class="stamp" data-stamp>{ref_stamp()}</div></div>
 <div class="tbl-wrap"><table class="tbl"><caption class="sr">{k}K gold price in 36 currencies</caption><thead><tr><th scope="col">Currency</th><th scope="col">Per gram</th><th scope="col">Per 10 g</th><th scope="col">Per tola</th><th scope="col">Per troy oz</th></tr></thead>
 <tbody data-karat-table="{k}" data-base="{{CURBASE}}" data-suffix="{{CURSUFFIX}}">{placeholder_rows(4, "/gold-price/", lambda c: [money_ref(ref_karat_g(k), c), money_ref(ref_karat_g(k) * 10, c), money_ref(ref_karat_g(k) * TOLA_G, c), money_ref(ref_karat_g(k) * OZT_G, c)])}</tbody></table></div></div></section>
-<section class="band"><div class="wrap"><div class="sec-head"><div><h2>What is your {k}K gold worth?</h2></div></div>{ui.value_tool("kp", heading=False, k=k)}</div></section>
+<section class="band"><div class="wrap"><div class="sec-head"><div><h2>What is your {k}K gold worth?</h2></div></div>{ui.value_tool("kp", heading=False, k=k)}</div></section>{local}
 <section class="band band-cream2"><div class="wrap two"><div class="prose"><h2>About {k}K gold</h2>{"".join(f"<p>{x}</p>" for x in paras)}
 <p><strong>{k}K price per gram = 24K price per gram × {GT_P[k]}</strong></p><p>Other karats: </p><div class="chipgrid">{others}</div></div>
 <div><h2 style="margin-bottom:12px">Questions</h2>{fq}</div></div></section>'''
     schema = [{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
-        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]}]
-    page(path, title, f"Live {k}K gold price today per gram, 10 grams, tola and troy ounce in 36 currencies. {k}K is {pct} pure ({mark}). Calculator and source shown.", body, schema=schema, crumbs=[("/gold-price/", "Gold price"), (None, f"{k}K")], nav="price", priority="0.9")
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"<[^>]+>", "", a)}} for q, a in faqs]}]
+    page(path, title, meta, body, schema=schema, crumbs=[("/gold-price/", "Gold price"), (None, f"{k}K")], nav="price", priority="0.9")
 
 
 GT_P = {24: "1.0", 22: "0.9167", 21: "0.875", 18: "0.75", 14: "0.585", 10: "0.417", 9: "0.375"}
