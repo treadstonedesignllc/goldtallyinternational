@@ -474,6 +474,28 @@ def sfx_events(script, words):
                 ev.append((st + o0, "whoosh2")); ev.append((st + o0 + .4, "ding"))
                 t0 = _cue(s, words, s.get("tag_cue"), o0 + 1.5)
                 ev.append((max(0, st + t0 - 1.9), "riser")); ev.append((st + t0, "impact"))
+        if t == "foil":
+            m = s.get("mode", "fire")
+            if m == "shell":
+                s0 = _cue(s, words, s.get("shell_cue"), .4)
+                ev.append((st + s0, "whoosh2"))
+                p0 = max(s0 + .6, _cue(s, words, s.get("paper_cue"), s0 + 1))
+                ev.append((st + p0, "pop"))
+                h0 = max(p0 + .5, _cue(s, words, s.get("hit_cue"), p0 + 1))
+                ev.append((st + h0, "impact")); ev.append((st + h0 + .7, "pop"))
+            elif m == "core":
+                e0 = _cue(s, words, s.get("empty_cue"), 1)
+                ev.append((st + e0, "pop"))
+                ev.append((st + _cue(s, words, s.get("nucleus_cue"), e0 + 1.5), "ding"))
+            elif m == "fire":
+                f0 = _cue(s, words, s.get("fire_cue"), .6)
+                ev.append((st + f0, "whoosh2"))
+                ev.append((st + _cue(s, words, s.get("thin_cue"), f0 + 2), "pop"))
+            elif m == "through":
+                ev.append((st + _cue(s, words, s.get("pass_cue"), .8), "ding"))
+            else:
+                b0 = _cue(s, words, s.get("back_cue"), 1.5)
+                ev.append((st + b0, "impact")); ev.append((st + b0 + .35, "pop"))
         if t == "statement" and s.get("art"):
             for k in range(3 if s["art"].get("type") == "seeds" else 2):
                 ev.append((st + .9 + k * .9, "pop"))

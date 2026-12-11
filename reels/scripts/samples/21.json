@@ -1,1 +1,188 @@
-{}
+{
+ "id": "sample-21",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "slot_utc": "2026-12-11T07:30Z",
+ "music": "hype",
+ "title": "The gold foil that found the heart of the atom",
+ "lesson": "In 1909, Hans Geiger and Ernest Marsden, working with Ernest Rutherford at the University of Manchester, fired alpha particles at a very thin gold foil. Most went straight through, but about one in every few thousand was scattered back by more than 90 degrees. Rutherford compared it to a 15-inch shell bouncing off tissue paper, and in May 1911 he explained it: an atom is mostly empty space with a tiny, heavy centre, which we now call the nucleus.",
+ "surprise": "A sheet of gold so thin that most particles flew straight through it revealed that every atom, including the ones in you, has a tiny heart and is mostly empty space.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "lab",
+   "camera": "punch",
+   "prop": {
+    "type": "foil",
+    "pos": "right"
+   },
+   "title": "A sheet of gold found the heart of every atom.",
+   "highlight": [
+    "heart",
+    "atom."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "confident",
+     "pose": "point"
+    }
+   ],
+   "say": "A thin sheet of gold showed us the heart of every atom. Even yours!",
+   "hold": 0.2,
+   "wall": false
+  },
+  {
+   "type": "story",
+   "setting": "lab",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "shrug",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "But how can gold reveal something far too tiny to see?",
+   "wall": false
+  },
+  {
+   "type": "foil",
+   "mode": "fire",
+   "title": "Manchester, 1909",
+   "fire_cue": "fired",
+   "thin_cue": "thousand",
+   "src_label": "Alpha particles",
+   "thin_label": "About 1,000 atoms thick",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "say": "In 1909, Ernest Rutherford's team fired tiny alpha particles at gold foil so thin, each one crossed only about a thousand atoms.",
+   "hold": 0.3
+  },
+  {
+   "type": "foil",
+   "mode": "through",
+   "title": "Straight through",
+   "pass_cue": "straight",
+   "pass_label": "Straight through!",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "say": "Almost all of them zipped straight through, as if the gold was hardly there.",
+   "hold": 0.2
+  },
+  {
+   "type": "foil",
+   "mode": "bounce",
+   "title": "The twist",
+   "riser": true,
+   "back_cue": "bounced",
+   "back_label": "1 in a few thousand",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug",
+    "emote": "shock"
+   },
+   "say": "But here's the twist. About one in every few thousand bounced right back!",
+   "hold": 0.4
+  },
+  {
+   "type": "foil",
+   "mode": "shell",
+   "title": "Rutherford's words",
+   "shell_cue": "15",
+   "paper_cue": "tissue",
+   "hit_cue": "hit",
+   "shell_label": "15-inch shell",
+   "paper_label": "tissue paper",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "say": "Rutherford said it was as if you fired a 15-inch shell at tissue paper, and it came back and hit you!",
+   "hold": 0.6
+  },
+  {
+   "type": "foil",
+   "mode": "core",
+   "title": "Inside every atom",
+   "empty_cue": "empty",
+   "nucleus_cue": "nucleus",
+   "empty_label": "Mostly empty space",
+   "nucleus_label": "Nucleus",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "say": "In 1911 he solved it. An atom is mostly empty space, with a tiny, heavy heart in the middle. The nucleus.",
+   "hold": 0.4
+  },
+  {
+   "type": "story",
+   "setting": "lab",
+   "prop": {
+    "type": "foil",
+    "pos": "right"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "happy",
+     "pose": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "So every atom in you has a tiny heart, and gold helped us find it!",
+   "sfx": [
+    {
+     "at": "gold",
+     "s": "coin"
+    }
+   ],
+   "wall": false
+  },
+  {
+   "type": "end",
+   "line": "Gold foil found the atom's heart",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "In 1909, Hans Geiger and Ernest Marsden, working with Ernest Rutherford at the University of Manchester, fired alpha particles at a sheet of gold foil so thin that each particle crossed only about a thousand atoms. Almost all of them passed straight through. But about one in every few thousand was scattered back by more than 90 degrees. Rutherford said it was as if you fired a 15-inch shell at a piece of tissue paper and it came back and hit you. In May 1911 he published the explanation: an atom is mostly empty space, with a tiny, heavy centre that we now call the nucleus. Follow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#science",
+  "#physics",
+  "#atom",
+  "#didyouknow",
+  "#goldfacts"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-gold-foil",
+ "sources": [
+  "APS News, May 2006, This Month in Physics History, May 1911: Rutherford and the Discovery of the Atomic Nucleus: \"In 1909, he and his colleague Hans Geiger were looking for a research project for a student, Ernest Marsden\"; \"The experiment involved firing alpha particles from a radioactive source at a thin gold foil\"; \"About one in every few thousand of the alpha particles fired at the gold target had scattered at an angle greater than 90 degrees\"; \"It was as if you fired a 15-inch shell at a piece of tissue paper and it came back and hit you\"; \"Rutherford's explanation, which he published in May 1911\"; \"The atom was mostly empty space\". https://www.aps.org/apsnews/2006/05/rutherford-discovery-atomic-nucleus",
+  "American Institute of Physics, Rutherford exhibit, Alpha Particles and the Atom: Marsden was \"a 19-year-old student\"; Rutherford (1938): \"as if you fired a 15-inch shell at a piece of tissue paper and it came back and hit you\"; \"Rutherford concluded in his May 1911 paper\". https://history.aip.org/exhibits/rutherford/sections/alpha-particles-atom.html",
+  "Live Science, What is the Gold Foil Experiment? The Geiger-Marsden experiments explained: \"Marsden and Geiger conducted the experiments primarily at the Physical Laboratories of the University of Manchester\"; \"an alpha-particle passing through an extremely thin gold foil would still encounter about 1,000 atoms\"; \"The model suggested that most of the atom was empty space\". https://www.livescience.com/gold-foil-experiment-geiger-marsden"
+ ]
+}
