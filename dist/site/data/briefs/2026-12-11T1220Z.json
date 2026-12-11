@@ -1,0 +1,266 @@
+{
+  "updated": "2026-12-11T12:20:00Z",
+  "price_note": "Spot gold was at $3,730 an ounce on Friday 11 December, up from an intraday low of $3,643 after Thursday's fall of about 4%, FXStreet reported at 11:01 GMT.",
+  "fundamental": {
+    "score": -0.6,
+    "confidence": "Medium"
+  },
+  "headline": "Gold rebounds above $3,700 as the dollar eases from a 21-month high",
+  "summary": "Spot gold was near $3,730 an ounce on Friday, up from an intraday low of $3,643 after a fall of about 4% on Thursday, FXStreet reported. The dollar index eased toward 105.00 after reaching a 21-month high of 105.76 on Thursday, while the Fed's rate rise on 9 December and its projection of two more rises in 2027 still weigh on gold. US core inflation rose to 2.9% a year in November from 2.6%, Kitco reported from the BLS release. Support comes from central banks, with China adding about 20 tonnes in November, its 25th month of buying, and from the dispute in Washington over the war with Iran, while the Senate works to pass a funding bill before government funding lapses on Saturday. Bearish weight is 6 and bullish weight 3 out of 10, a reading of -0.60 with medium confidence.",
+  "factors": [
+    {
+      "name": "US interest rates",
+      "direction": "bearish",
+      "weight": 3,
+      "detail": "The Fed raised rates by a quarter point on Wednesday 9 December and its projections point to two more rate rises in 2027, Kitco reported. TD Securities analysts said further rises \"will ultimately constrain the near-term upside\" for gold. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
+      "source": {
+        "title": "Kitco: Gold still looks resilient as some fear the Fed's hyperfocus on inflation is a mistake",
+        "url": "https://www.kitco.com/news/article/2026-12-10/gold-still-looks-resilient-some-fear-feds-hyperfocus-inflation-mistake"
+      }
+    },
+    {
+      "name": "US dollar",
+      "direction": "bearish",
+      "weight": 2,
+      "detail": "The dollar index reached a 21-month high of 105.76 on Thursday 10 December and eased toward 105.00 on Friday, FXStreet reported. A stronger dollar makes gold more expensive for buyers paying in other currencies.",
+      "source": {
+        "title": "FXStreet: Gold bounces back above $3,700 as US Dollar retreats, hawkish Fed outlook caps gains",
+        "url": "https://www.fxstreet.com/news/gold-bounces-back-above-3-700-as-us-dollar-retreats-hawkish-fed-outlook-caps-gains-202612111101"
+      }
+    },
+    {
+      "name": "US inflation",
+      "direction": "bearish",
+      "weight": 1,
+      "detail": "US consumer prices fell 0.1% in November and the annual rate held at 3.7%, while core inflation rose to 2.9% a year from 2.6% in October, Kitco reported from the BLS release on 10 December. Inflation above the Fed's goal supports the case for further rate rises.",
+      "source": {
+        "title": "Kitco: Gold price sees further selling pressure as U.S. inflation remains stubbornly elevated",
+        "url": "https://www.kitco.com/news/article/2026-12-10/gold-price-sees-further-selling-pressure-us-inflation-remains-stubbornly"
+      }
+    },
+    {
+      "name": "Central bank gold buying",
+      "direction": "bullish",
+      "weight": 2,
+      "detail": "China's central bank added roughly 20 tonnes of gold in November, its 25th month of purchases in a row, lifting net additions this year to 149 tonnes and its holdings to 2,455 tonnes, Kitco reported, quoting Krishan Gopaul of the World Gold Council. Steady official buying adds to demand for gold.",
+      "source": {
+        "title": "Kitco: China extends gold-buying streak to 25 months as central bank demand remains strong",
+        "url": "https://kitco.com/news/article/2026-12-07/china-extends-gold-buying-streak-25-months-central-bank-demand-remains"
+      }
+    },
+    {
+      "name": "Tension over Iran",
+      "direction": "bullish",
+      "weight": 1,
+      "detail": "The House voted 213 to 208 to halt US military involvement in the war with Iran unless Congress authorises it, FXStreet reported on 11 December. Geopolitical risk usually adds to demand for gold as a safe asset.",
+      "source": {
+        "title": "FXStreet: Gold bounces back above $3,700 as US Dollar retreats, hawkish Fed outlook caps gains",
+        "url": "https://www.fxstreet.com/news/gold-bounces-back-above-3-700-as-us-dollar-retreats-hawkish-fed-outlook-caps-gains-202612111101"
+      }
+    },
+    {
+      "name": "US government funding",
+      "direction": "neutral",
+      "weight": 1,
+      "detail": "Government funding lapses on Saturday. The House passed a stopgap funding bill by 344 to 74, and Senate leader Thune said he will try to finish it on Friday; without agreement from all senators the final vote may slip to Saturday and the government would briefly shut down, ABC News reported. A shutdown usually adds to demand for safe assets; a deal would remove that support.",
+      "source": {
+        "title": "ABC News: Senate Majority Leader John Thune signals government shutdown is all but averted",
+        "url": "https://abcnews.com/Politics/senate-majority-leader-john-thune-signals-government-shutdown/story?id=138817147"
+      }
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-11",
+      "title": "Gold recovers to about $3,730 from an intraday low of $3,643 as the dollar eases",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/news/gold-bounces-back-above-3-700-as-us-dollar-retreats-hawkish-fed-outlook-caps-gains-202612111101",
+      "impact": "bullish",
+      "why": "A softer dollar after its 21-month high lowered the cost of gold for buyers using other currencies."
+    },
+    {
+      "date": "2026-12-11",
+      "title": "House votes 213 to 208 to halt US military involvement in the Iran war unless Congress authorises it",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/news/gold-bounces-back-above-3-700-as-us-dollar-retreats-hawkish-fed-outlook-caps-gains-202612111101",
+      "impact": "bullish",
+      "why": "Conflict involving Iran keeps geopolitical risk, a usual source of demand for gold, in focus."
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Spot gold falls 3% to $3,710.80 after the Fed points to two more rate rises in 2027",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-10/gold-still-looks-resilient-some-fear-feds-hyperfocus-inflation-mistake",
+      "impact": "bearish",
+      "why": "Expected further rate rises raise the cost of holding gold, which pays no interest."
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Senate leader Thune says he will try to pass the House stopgap funding bill on Friday",
+      "source": "ABC News",
+      "url": "https://abcnews.com/Politics/senate-majority-leader-john-thune-signals-government-shutdown/story?id=138817147",
+      "impact": "neutral",
+      "why": "Funding lapses on Saturday; a brief shutdown is possible if the final vote slips."
+    },
+    {
+      "date": "2026-12-10",
+      "title": "US core inflation rises to 2.9% a year in November from 2.6% while headline holds at 3.7%",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-10/gold-price-sees-further-selling-pressure-us-inflation-remains-stubbornly",
+      "impact": "bearish",
+      "why": "Inflation above the Fed's goal supports more rate rises."
+    },
+    {
+      "date": "2026-12-07",
+      "title": "China adds about 20 tonnes of gold in November, its 25th month of buying in a row",
+      "source": "Kitco",
+      "url": "https://kitco.com/news/article/2026-12-07/china-extends-gold-buying-streak-25-months-central-bank-demand-remains",
+      "impact": "bullish",
+      "why": "Central bank purchases are a steady source of demand for gold."
+    }
+  ],
+  "calendar": [
+    {
+      "when": "2026-12-15T13:30:00Z",
+      "event": "US producer price index (PPI) for November",
+      "country": "US",
+      "why": "Producer prices feed into the inflation outlook that shapes Fed rate decisions.",
+      "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    },
+    {
+      "when": "2026-12-17T12:00:00Z",
+      "event": "Bank of England rate decision, Monetary Policy Summary and minutes",
+      "country": "UK",
+      "why": "A rate rise abroad adds to the global rise in the cost of holding gold.",
+      "source": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+    },
+    {
+      "when": "2026-12-17T13:15:00Z",
+      "event": "European Central Bank monetary policy decision (meeting 16 to 17 December)",
+      "country": "EU",
+      "why": "ECB rates move the euro and the dollar, which affect the dollar price of gold.",
+      "source": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+    },
+    {
+      "when": "2026-12-17T13:30:00Z",
+      "event": "US import and export price indexes for November",
+      "country": "US",
+      "why": "Import prices add to the inflation picture the Fed watches.",
+      "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    },
+    {
+      "when": "2026-12-18T03:00:00Z",
+      "event": "Bank of Japan policy decision (meeting 17 to 18 December; announcement time is not fixed)",
+      "country": "JP",
+      "why": "Japanese rate changes move the yen and global bond yields.",
+      "source": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+    },
+    {
+      "when": "2026-12-23T13:30:00Z",
+      "event": "US personal income and outlays for November, including the PCE price index",
+      "country": "US",
+      "why": "The PCE price index is the inflation measure the Fed targets.",
+      "source": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "when": "2026-12-23T13:30:00Z",
+      "event": "US GDP for the third quarter, third estimate",
+      "country": "US",
+      "why": "Growth figures shape the outlook for Fed rates and the dollar.",
+      "source": "https://www.bea.gov/news/schedule"
+    }
+  ],
+  "watch": [
+    "The Senate vote on the House stopgap bill before government funding lapses on Saturday 12 December.",
+    "Whether the dollar index stays near 105.00 after its 21-month high of 105.76 on Thursday.",
+    "US producer prices for November at 13:30 GMT on Tuesday 15 December.",
+    "Rate decisions from the Bank of England and the ECB on 17 December and the Bank of Japan on 18 December.",
+    "The PCE price index and third quarter GDP at 13:30 GMT on Wednesday 23 December."
+  ],
+  "history": [
+    {
+      "updated": "2026-12-06T14:30:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-06T18:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-07T00:20:00Z",
+      "fundamental": 0.17
+    },
+    {
+      "updated": "2026-12-07T06:20:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-07T12:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-07T18:22:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T00:21:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T06:35:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T12:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T18:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-09T00:23:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-09T06:21:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-09T12:21:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-09T18:20:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-10T00:25:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-10T06:22:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-10T12:21:00Z",
+      "fundamental": -0.5
+    },
+    {
+      "updated": "2026-12-10T18:21:00Z",
+      "fundamental": -0.57
+    },
+    {
+      "updated": "2026-12-11T00:21:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-11T06:21:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-11T12:20:00Z",
+      "fundamental": -0.6
+    }
+  ]
+}

@@ -1,132 +1,122 @@
 {
-  "updated": "2026-12-11T06:21:00Z",
-  "price_note": "Spot gold was at $3,670.90 an ounce in early Asian trading on Friday 11 December, after falling about 4% on Thursday to around $3,683.56, its biggest one-day drop since September, Saxo reported.",
+  "updated": "2026-12-11T12:20:00Z",
+  "price_note": "Spot gold was at $3,730 an ounce on Friday 11 December, up from an intraday low of $3,643 after Thursday's fall of about 4%, FXStreet reported at 11:01 GMT.",
   "fundamental": {
-    "score": -0.73,
+    "score": -0.6,
     "confidence": "Medium"
   },
-  "headline": "Gold steadies near $3,671 in Asia after its biggest one-day drop since September",
-  "summary": "Spot gold was near $3,670.90 an ounce in early Asian trading on Friday after falling about 4% on Thursday, its biggest one-day drop since September, Saxo reported. The pressure comes from the Fed's rate rise on 9 December and its signal of more rises in 2027, a 0.9% jump in the dollar index on Thursday and heavy selling in stock markets. Global gold ETFs also lost US$1.6bn in November, ending a four-month run of inflows, the World Gold Council reported. Support comes from central banks, which bought a net 40 tonnes in October, and from tension over Iran, while the Senate votes on Friday on a bill to keep the US government funded. Bearish weight is 7 and bullish weight 3 out of 11, a reading of -0.73 with medium confidence.",
+  "headline": "Gold rebounds above $3,700 as the dollar eases from a 21-month high",
+  "summary": "Spot gold was near $3,730 an ounce on Friday, up from an intraday low of $3,643 after a fall of about 4% on Thursday, FXStreet reported. The dollar index eased toward 105.00 after reaching a 21-month high of 105.76 on Thursday, while the Fed's rate rise on 9 December and its projection of two more rises in 2027 still weigh on gold. US core inflation rose to 2.9% a year in November from 2.6%, Kitco reported from the BLS release. Support comes from central banks, with China adding about 20 tonnes in November, its 25th month of buying, and from the dispute in Washington over the war with Iran, while the Senate works to pass a funding bill before government funding lapses on Saturday. Bearish weight is 6 and bullish weight 3 out of 10, a reading of -0.60 with medium confidence.",
   "factors": [
     {
       "name": "US interest rates",
       "direction": "bearish",
       "weight": 3,
-      "detail": "The Fed raised its policy rate by a quarter point to a range of 4.00% to 4.25% on 9 December and signalled more rises in 2027, The Nation reported, quoting TD Securities: \"For now, we're certainly pricing in two more hikes.\" The 10-year Treasury yield rose as high as 4.99% on Thursday before easing to about 4.93%, Saxo reported. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
+      "detail": "The Fed raised rates by a quarter point on Wednesday 9 December and its projections point to two more rate rises in 2027, Kitco reported. TD Securities analysts said further rises \"will ultimately constrain the near-term upside\" for gold. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
       "source": {
-        "title": "The Nation (Thailand): Spot gold falls 3.3% on December 10 as US dollar strengthens",
-        "url": "https://www.nationthailand.com/business/trading-investment/40074503"
+        "title": "Kitco: Gold still looks resilient as some fear the Fed's hyperfocus on inflation is a mistake",
+        "url": "https://www.kitco.com/news/article/2026-12-10/gold-still-looks-resilient-some-fear-feds-hyperfocus-inflation-mistake"
       }
     },
     {
       "name": "US dollar",
       "direction": "bearish",
       "weight": 2,
-      "detail": "The dollar spot index rose 0.9% on Thursday 10 December, its biggest gain since March, and the dollar gained against all nine other G10 currencies after the US inflation report, Saxo reported. A stronger dollar makes gold more expensive for buyers paying in other currencies.",
+      "detail": "The dollar index reached a 21-month high of 105.76 on Thursday 10 December and eased toward 105.00 on Friday, FXStreet reported. A stronger dollar makes gold more expensive for buyers paying in other currencies.",
       "source": {
-        "title": "Saxo: Asia Market Quick Take, 11 December 2026",
-        "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--11-december-2026-11122026"
+        "title": "FXStreet: Gold bounces back above $3,700 as US Dollar retreats, hawkish Fed outlook caps gains",
+        "url": "https://www.fxstreet.com/news/gold-bounces-back-above-3-700-as-us-dollar-retreats-hawkish-fed-outlook-caps-gains-202612111101"
       }
     },
     {
-      "name": "Stock market sell-off",
+      "name": "US inflation",
       "direction": "bearish",
       "weight": 1,
-      "detail": "The S&P 500 fell 2.9% to 7,046.57 and the Nasdaq 100 3.2% on Thursday, and South Korea's Kospi fell 4.1%, Saxo reported. In sharp sell-offs some holders sell gold to raise cash, which can weigh on the price.",
+      "detail": "US consumer prices fell 0.1% in November and the annual rate held at 3.7%, while core inflation rose to 2.9% a year from 2.6% in October, Kitco reported from the BLS release on 10 December. Inflation above the Fed's goal supports the case for further rate rises.",
       "source": {
-        "title": "Saxo: Asia Market Quick Take, 11 December 2026",
-        "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--11-december-2026-11122026"
-      }
-    },
-    {
-      "name": "Gold ETF flows",
-      "direction": "bearish",
-      "weight": 1,
-      "detail": "Global physically backed gold ETFs had outflows of US$1.6bn in November, ending a four-month inflow streak, and holdings fell 21 tonnes to 4,254 tonnes, the World Gold Council reported on 8 December. North American funds lost US$1.1bn and European funds US$709mn, while Indian funds added US$1bn. Year-to-date inflows stand at US$40bn.",
-      "source": {
-        "title": "World Gold Council: Gold ETF Flows, November 2026",
-        "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12"
+        "title": "Kitco: Gold price sees further selling pressure as U.S. inflation remains stubbornly elevated",
+        "url": "https://www.kitco.com/news/article/2026-12-10/gold-price-sees-further-selling-pressure-us-inflation-remains-stubbornly"
       }
     },
     {
       "name": "Central bank gold buying",
       "direction": "bullish",
       "weight": 2,
-      "detail": "Central banks bought a net 40 tonnes of gold in October, led by China and Poland, while Russia and Kazakhstan were the largest sellers, Kitco reported on 3 December from World Gold Council data. Steady official buying adds to demand for gold.",
+      "detail": "China's central bank added roughly 20 tonnes of gold in November, its 25th month of purchases in a row, lifting net additions this year to 149 tonnes and its holdings to 2,455 tonnes, Kitco reported, quoting Krishan Gopaul of the World Gold Council. Steady official buying adds to demand for gold.",
       "source": {
-        "title": "Kitco: Central banks buy net 40t of gold in October led by China and Poland",
-        "url": "https://www.kitco.com/news/article/2026-12-03/central-banks-buy-net-40t-gold-october-led-china-and-poland-russia-and"
+        "title": "Kitco: China extends gold-buying streak to 25 months as central bank demand remains strong",
+        "url": "https://kitco.com/news/article/2026-12-07/china-extends-gold-buying-streak-25-months-central-bank-demand-remains"
       }
     },
     {
       "name": "Tension over Iran",
       "direction": "bullish",
       "weight": 1,
-      "detail": "Senate Democrats blocked a stopgap funding bill this week over disputes about limiting US military action against Iran, Saxo reported. Geopolitical risk usually adds to demand for gold as a safe asset.",
+      "detail": "The House voted 213 to 208 to halt US military involvement in the war with Iran unless Congress authorises it, FXStreet reported on 11 December. Geopolitical risk usually adds to demand for gold as a safe asset.",
       "source": {
-        "title": "Saxo: Asia Market Quick Take, 11 December 2026",
-        "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--11-december-2026-11122026"
+        "title": "FXStreet: Gold bounces back above $3,700 as US Dollar retreats, hawkish Fed outlook caps gains",
+        "url": "https://www.fxstreet.com/news/gold-bounces-back-above-3-700-as-us-dollar-retreats-hawkish-fed-outlook-caps-gains-202612111101"
       }
     },
     {
       "name": "US government funding",
       "direction": "neutral",
       "weight": 1,
-      "detail": "Government funding runs out at the end of Friday 11 December. The House passed a stopgap bill funding most of the government until 19 March by 344 to 74, and Senate leader Thune said the Senate will vote on it on Friday, Al Jazeera reported. A shutdown usually adds to demand for safe assets; a deal would remove that support.",
+      "detail": "Government funding lapses on Saturday. The House passed a stopgap funding bill by 344 to 74, and Senate leader Thune said he will try to finish it on Friday; without agreement from all senators the final vote may slip to Saturday and the government would briefly shut down, ABC News reported. A shutdown usually adds to demand for safe assets; a deal would remove that support.",
       "source": {
-        "title": "Al Jazeera: Will the US government shut down? Here's what to know",
-        "url": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know"
+        "title": "ABC News: Senate Majority Leader John Thune signals government shutdown is all but averted",
+        "url": "https://abcnews.com/Politics/senate-majority-leader-john-thune-signals-government-shutdown/story?id=138817147"
       }
     }
   ],
   "news": [
     {
       "date": "2026-12-11",
-      "title": "Gold steadies near $3,670.90 in early Asian trading after its biggest one-day drop since September",
-      "source": "Saxo",
-      "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--11-december-2026-11122026",
-      "impact": "bearish",
-      "why": "Saxo linked Thursday's fall of about 4% to a hawkish Fed and a stronger dollar."
+      "title": "Gold recovers to about $3,730 from an intraday low of $3,643 as the dollar eases",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/news/gold-bounces-back-above-3-700-as-us-dollar-retreats-hawkish-fed-outlook-caps-gains-202612111101",
+      "impact": "bullish",
+      "why": "A softer dollar after its 21-month high lowered the cost of gold for buyers using other currencies."
     },
     {
       "date": "2026-12-11",
-      "title": "Senate to vote on Friday on the House stopgap bill as government funding runs out at the end of the day",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know",
+      "title": "House votes 213 to 208 to halt US military involvement in the Iran war unless Congress authorises it",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/news/gold-bounces-back-above-3-700-as-us-dollar-retreats-hawkish-fed-outlook-caps-gains-202612111101",
+      "impact": "bullish",
+      "why": "Conflict involving Iran keeps geopolitical risk, a usual source of demand for gold, in focus."
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Spot gold falls 3% to $3,710.80 after the Fed points to two more rate rises in 2027",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-10/gold-still-looks-resilient-some-fear-feds-hyperfocus-inflation-mistake",
+      "impact": "bearish",
+      "why": "Expected further rate rises raise the cost of holding gold, which pays no interest."
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Senate leader Thune says he will try to pass the House stopgap funding bill on Friday",
+      "source": "ABC News",
+      "url": "https://abcnews.com/Politics/senate-majority-leader-john-thune-signals-government-shutdown/story?id=138817147",
       "impact": "neutral",
-      "why": "A shutdown would start if no funding bill is signed by the end of Friday."
+      "why": "Funding lapses on Saturday; a brief shutdown is possible if the final vote slips."
     },
     {
       "date": "2026-12-10",
-      "title": "Dollar index rises 0.9%, its biggest daily gain since March, after the US inflation report",
-      "source": "Saxo",
-      "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--11-december-2026-11122026",
+      "title": "US core inflation rises to 2.9% a year in November from 2.6% while headline holds at 3.7%",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-10/gold-price-sees-further-selling-pressure-us-inflation-remains-stubbornly",
       "impact": "bearish",
-      "why": "A stronger dollar raises the price of gold for buyers using other currencies."
+      "why": "Inflation above the Fed's goal supports more rate rises."
     },
     {
-      "date": "2026-12-10",
-      "title": "Spot gold falls 3.3% by mid-afternoon in New York and silver 6.6% as rate rise expectations lift the dollar",
-      "source": "The Nation (Thailand)",
-      "url": "https://www.nationthailand.com/business/trading-investment/40074503",
-      "impact": "bearish",
-      "why": "It was gold's steepest daily loss since 30 October, the paper reported."
-    },
-    {
-      "date": "2026-12-10",
-      "title": "ECB, Bank of Japan and Bank of England expected to raise rates next week",
-      "source": "Reuters via KWSN",
-      "url": "https://kwsn.com/2026/12/10/major-central-banks-keep-hiking-rates-but-next-year-could-see-some-cuts/",
-      "impact": "bearish",
-      "why": "Rising rates in several major economies raise the cost of holding gold."
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Global gold ETFs lose US$1.6bn in November, ending a four-month run of inflows",
-      "source": "World Gold Council",
-      "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12",
-      "impact": "bearish",
-      "why": "Investment outflows reduce one source of demand for gold."
+      "date": "2026-12-07",
+      "title": "China adds about 20 tonnes of gold in November, its 25th month of buying in a row",
+      "source": "Kitco",
+      "url": "https://kitco.com/news/article/2026-12-07/china-extends-gold-buying-streak-25-months-central-bank-demand-remains",
+      "impact": "bullish",
+      "why": "Central bank purchases are a steady source of demand for gold."
     }
   ],
   "calendar": [
@@ -181,8 +171,8 @@
     }
   ],
   "watch": [
-    "The Senate vote on the House stopgap bill before government funding runs out at the end of Friday 11 December.",
-    "Whether the dollar keeps the gain it made on Thursday, its biggest daily rise since March.",
+    "The Senate vote on the House stopgap bill before government funding lapses on Saturday 12 December.",
+    "Whether the dollar index stays near 105.00 after its 21-month high of 105.76 on Thursday.",
     "US producer prices for November at 13:30 GMT on Tuesday 15 December.",
     "Rate decisions from the Bank of England and the ECB on 17 December and the Bank of Japan on 18 December.",
     "The PCE price index and third quarter GDP at 13:30 GMT on Wednesday 23 December."
@@ -267,6 +257,10 @@
     {
       "updated": "2026-12-11T06:21:00Z",
       "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-11T12:20:00Z",
+      "fundamental": -0.6
     }
   ]
 }
