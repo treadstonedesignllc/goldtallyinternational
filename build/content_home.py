@@ -201,6 +201,6 @@ page("/", "Gold Price Today, Live Rates by Karat | Gold Tally International",
          {"@context": "https://schema.org", "@type": "WebApplication", "@id": DOMAIN + "/my-gold/#app", "name": "My Gold Vault", "url": DOMAIN + "/my-gold/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any",
           "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": ["en", "bn", "hi", "ur", "ar", "fa", "tr", "id", "ms", "zh", "es", "fr", "pt", "ru", "de"],
           "description": "Value every piece of gold you own, in vori, tola, grams or ounces, at today's price, in 15 languages.", "publisher": {"@id": DOMAIN + "/#org"}},
-         {"@context": "https://schema.org", "@type": "WebSite", "@id": SITE_ID, "name": BRAND, "alternateName": ["Gold Tally", "GoldTally"], "url": DOMAIN + "/", "inLanguage": "en", "description": "Value your gold live and read the gold market clearly.", "publisher": {"@id": ORG_ID}},
+         {"@context": "https://schema.org", "@type": "WebSite", "@id": SITE_ID, "name": BRAND, "url": DOMAIN + "/", "inLanguage": "en", "description": "Value your gold live and read the gold market clearly.", "publisher": {"@id": ORG_ID}},
          {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in HOME_FAQ]}],
      nav=None, priority="1.0")

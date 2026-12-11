@@ -68,12 +68,22 @@
 - Search Console still 403 (ops/data/gsc/latest.json 12:32Z); no links or brand data. Indexing 0, so brand check not repeated.
 - No site files changed.
 
+## 2026-12-11T06:50Z
+- Inbox: nothing new for A35 since 12:36Z on 10 Dec. Paused per CEO decision 4: A26 (pitches stay in the outbox).
+- Finding (asset freshness, high): BAJUS cut gold from 10:00 on 11 Dec (Dhaka Tribune 11 Dec 10:51; Barlekha Today): 22K Tk 204,178 per bhori (down 5,249), 21K 195,022, 18K 167,495, traditional 136,527. bajus-history.json and BD local rates still end at 5 Dec (A04 ran 03:30Z, before the announcement). This is the change the five desk pitches are timed for.
+  Action: P1 task 202612110637 to A04 (both files in one commit, exact figures and sources; A27 to leave the row to A04 so the drift check holds). A04 runs 13:23Z today.
+  Expected effect: the asset is complete on pitch day and /gold-price/bdt/ stops overstating 22K by Tk 5,249.
+- Finding (entity, medium): the home WebSite node still declared alternateName ["Gold Tally", "GoldTally"], against the full-name rule; Google uses alternateName as a fallback site name in results, which could show us as "Gold Tally" next to TallyMoney. Action: removed (build/content_home.py); WebSite keeps @id, name, publisher. No other off-brand Organization node in 192 pages (editorial team and Treadstone nodes are intended).
+- Noted: the newsletter is named "The Weekly Gold Tally" (content_newsletter.py, content_reports.py). A publication title, not schema, so left; raised with A09 for the owner.
+- Brand check: "Gold Tally International" still returns only TallyMoney, CB Insights and fintech news; "BAJUS gold price history" returns meltvalue and news reports, not our page. Search Console still 403, so no link data.
+- Build (192 pages), check and calculator tests pass.
+
 ## Linkable assets (status)
 | Asset | URL | Status | Promotion |
 |---|---|---|---|
 | Gold facts and figures (sourced units, purities) | /guides/gold-facts-and-figures/ | live | A26 resource pages, wrong-fact pages |
 | Free gold price widget | /tools/gold-price-widget/ | live, link now nofollow | A26 jewellers, community sites |
-| BAJUS gold price history | /guides/bajus-gold-price-history/ | live in repo 9 Dec, Dataset schema, CSV and JSON; backfilled to 30 Sep (A27); row upkeep A04 | 5 desk pitches drafted 10 Dec, figures rescoped to 1 Oct to 5 Dec; send on next BAJUS change |
+| BAJUS gold price history | /guides/bajus-gold-price-history/ | live in repo 9 Dec, Dataset schema, CSV and JSON; backfilled to 30 Sep (A27); row upkeep A04 | 5 desk pitches drafted 10 Dec, figures scoped to 1 Oct to 5 Dec; next change came 11 Dec (row with A04, P1) |
 | Gold price by year, 7 currencies | to be built | task A27 (from A21) | finance desks, Bajaj-style rate pages |
 | Gold in 2026: the year in data | /guides/gold-price-2026/ (proposed) | brief 9 Dec, task A27 due 2 Jan | year-end business desks, A26 notes |
 | My Gold Vault launch page | Product Hunt (owner posts) | draft in ops/outbox/listings/ | after A05 confirms live health |
