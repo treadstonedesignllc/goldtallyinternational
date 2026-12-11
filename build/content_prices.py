@@ -1,5 +1,5 @@
 """Live price hub and per-currency price pages."""
-from registry import page, DOMAIN, BRAND, tool_grid, placeholder_rows, REF, ref_stamp, ref_karat_g, money_ref, OZT_G, TOLA_G
+from registry import page, DOMAIN, BRAND, tool_grid, placeholder_rows, REF, ref_stamp, ref_karat_g, money_ref, OZT_G, TOLA_G, ref_has
 import art, ui
 import os, re
 
@@ -881,12 +881,15 @@ KARAT_PAGES = [
       "The 18K price per gram is the 24K price multiplied by 0.75.",
       "18K can be yellow, white or rose depending on the metals mixed with the gold."],
      [("What is 750 gold?", "18K gold: 75% pure."), ("Is 18K white gold real gold?", "Yes. It is 75% gold alloyed with white metals and usually rhodium plated.")]),
-    (14, "585", "58.5%", "14K gold price today per gram", "14K gold price today",
+    (14, "585", "58.5%", "14K Gold Price Today: Per Gram, Pennyweight and Ounce", "14K gold price today per gram, pennyweight and ounce",
      "14K gold price per gram, per pennyweight and per ounce in 36 currencies, with a value calculator.",
      ["14K gold is 58.5% pure and hallmarked 585. It is the most common jewellery karat in the United States and is widely used in Europe.",
       "The 14K price per gram is the 24K price multiplied by 0.585.",
       "14K is durable, which makes it a good choice for rings and chains worn every day."],
-     [("What is 585 gold?", "14K gold: 58.5% pure."), ("How much is a 14K gold chain worth?", "Multiply its weight in grams by the 14K price per gram. Our 14K chain guide explains what buyers deduct.")]),
+     [("What is 585 gold?", "14K gold: 58.5% pure."),
+      ("How much is 14K gold per pennyweight today?", "Multiply the 14K price per gram by 1.5552, because one pennyweight (dwt) is 1.5552 grams. The section on this page shows the figure at the last reported price; convert other units with the <a href='/tools/gold-unit-converter/'>gold unit converter</a>."),
+      ("Is 14K gold 58.3% or 58.5% gold?", "14 parts in 24 is 58.33%. The 585 hallmark sets the minimum at 58.5%, so this page values 14K at 0.585 of the 24K price."),
+      ("How much is a 14K gold chain worth?", "Multiply its weight in grams by the 14K price per gram. Our guide to <a href='/guides/how-much-is-a-14k-gold-chain-worth/'>how much a 14K gold chain is worth</a> explains what buyers deduct.")]),
     (10, "417", "41.7%", "10K gold price today per gram", "10K gold price today",
      "10K gold price per gram and per ounce in 36 currencies, with a value calculator.",
      ["10K gold is 41.7% pure and hallmarked 417. It is the lowest karat that can be sold as gold in the United States and is common in class rings and budget jewellery.",
@@ -949,6 +952,38 @@ def _k22_local():
             f'{ratio}<p>A jeweller\'s bill adds a making charge to the gold value; <a href="/guides/gold-making-charges-explained/">gold making charges explained</a> shows how it is worked out. To compare 22K with pure gold, see <a href="/guides/22k-vs-24k-gold/">22K vs 24K gold</a>, and for the 22K916 stamp, <a href="/guides/what-is-916-gold/">what 916 gold means</a>.</p>')
 
 
+DWT_G = 1.55517384
+
+
+def _k14_lede():
+    """Answer-first dated sentence for /gold-price/14k/ (A41, 11 Dec). Empty if the reference is stale."""
+    if not REF:
+        return ""
+    d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+    g = ref_karat_g(14)
+    return (f" At the last reported price ({d}), 14K gold was {money_ref(g)} per gram, {money_ref(g * DWT_G)} per pennyweight and {money_ref(g * OZT_G)} per troy ounce,"
+            f" from spot gold at {money_ref(REF['oz'])} per troy ounce. The table below updates live in 36 currencies.")
+
+
+def _k14_units():
+    """Dated 14K figures in the units US and European buyers quote, from the reference price (A41, 11 Dec)."""
+    if not REF:
+        return ""
+    d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+    g = ref_karat_g(14)
+    rows = [("1 gram", 1), ("1 pennyweight (dwt, 1.5552 g)", DWT_G), ("10 grams", 10), ("1 troy ounce (31.1035 g)", OZT_G)]
+    eur = ref_has("EUR")
+    tr = "".join(f'<tr><th scope="row">{lab}</th><td>{money_ref(g * w)}</td>' + (f'<td>{money_ref(g * w, "EUR")}</td>' if eur else "") + "</tr>" for lab, w in rows)
+    ex = 10 * g
+    return (f'<h2>14K gold price per pennyweight, gram and ounce</h2>'
+            f'<p>US scrap buyers often quote 14K per pennyweight and European buyers per gram of 585 gold. These figures use the last reported price ({d}) and are the gold value only, before any buyer\'s margin.</p>'
+            f'<div class="tbl-wrap"><table class="tbl"><caption>14K (585) gold value at the last reported price</caption><thead><tr><th scope="col">Weight</th><th scope="col">US dollars</th>'
+            + ('<th scope="col">Euros</th>' if eur else "") + f'</tr></thead><tbody>{tr}</tbody></table></div>'
+            f'<p>Example figure only: a 10 g 14K chain holds 10 × 0.585 = 5.85 g of pure gold, worth {money_ref(ex)} at that price. A buyer\'s offer is a share of this figure, so divide the offer by it to see the percentage you are being paid. '
+            f'Weigh the piece in grams, read the 585 or 14K stamp, and compare offers with <a href="/guides/how-much-is-a-14k-gold-chain-worth/">how much a 14K gold chain is worth</a>. '
+            f'If you are choosing between karats, <a href="/guides/18k-vs-14k-gold/">18K vs 14K gold</a> compares price and wear, and the <a href="/gold-price/usd/">gold price in the USA</a> page shows every karat in dollars.</p>')
+
+
 def karat_page(k, mark, pct, title, h1, desc, paras, faqs):
     path = f"/gold-price/{k}k/"
     lede, meta, local = desc, f"Live {k}K gold price today per gram, 10 grams, tola and troy ounce in 36 currencies. {k}K is {pct} pure ({mark}). Calculator and source shown.", ""
@@ -957,6 +992,12 @@ def karat_page(k, mark, pct, title, h1, desc, paras, faqs):
                 " Shop prices add tax and making charges.")
         meta = "22K gold price today: live 22 carat (916) rate per gram, 10 grams, tola and ounce in 36 currencies, plus the latest India, UAE and Pakistan shop rates."
         local = f'<section class="band"><div class="wrap prose">{_k22_local()}</div></section>'
+    elif k == 14:
+        lede = ("<strong>The 14K gold price today is the 24K price per gram multiplied by 0.585, because 14 karat gold is hallmarked 585 (58.5% pure).</strong>" + _k14_lede() +
+                " Jewellers and scrap buyers pay less than this gold value.")
+        meta = "14K gold price today: live 14 karat (585) price per gram, pennyweight and troy ounce in USD and 36 currencies, with a worked 14K chain example."
+        u = _k14_units()
+        local = f'<section class="band"><div class="wrap prose">{u}</div></section>' if u else ""
     fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     others = "".join(f'<a class="chip" href="/gold-price/{x[0]}k/">{x[0]}K</a>' for x in KARAT_PAGES if x[0] != k)
     body = f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>{h1}</h1><p class="lede">{lede}</p>
