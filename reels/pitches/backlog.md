@@ -13,7 +13,7 @@ Builders and A36: take the highest unused pitch, mark it `USED <date> slot <N>` 
 - Sources: https://www.guinnessworldrecords.com/world-records/84155-largest-solid-gold-sculpture ; https://atlasobscura.com/places/the-golden-buddha-of-wat-traimit-thailand ; https://en.wikipedia.org/wiki/Wat_Traimit
 - Visuals: grey plaster statue on a rope sling that slips on "dropped"; cracks spread and gold light leaks out on "inside"; a "200+ years" counter spinning past while Tally taps the plaster.
 
-### 2. The egg that nearly became scrap (added 2026-12-11)
+### 2. The egg that nearly became scrap (added 2026-12-11) USED 2026-12-11 slot 3
 - Hook: A scrap dealer almost melted a lost royal treasure.
 - Learns: A US scrap metal dealer bought a gold egg at a Midwest flea market for about $14,000, planning to resell it for its gold content. It was the Third Imperial Fabergé egg, given by Tsar Alexander III to Empress Maria Feodorovna at Easter 1887, and one of the missing imperial eggs.
 - Twist: Nobody would pay him more than he paid, and that is what saved it from the melting pot: it was worth millions (Irish Times reported around $33 million).

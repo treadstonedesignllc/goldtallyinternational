@@ -14,3 +14,4 @@
 - The space telescope that wears gold (17.json, delivered 2026-12-10 slot 7)
 - The Roman cup that turns red (18.json, delivered 2026-12-11 slot 1)
 - The plaster statue that hid 5.5 tonnes of gold (19.json, delivered 2026-12-11 slot 2)
+- IN PROGRESS 2026-12-11 slot 3: The egg that nearly became scrap (20.json)
