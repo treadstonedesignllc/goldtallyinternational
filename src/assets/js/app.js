@@ -466,7 +466,16 @@
   }
   function initYear() { $$("[data-year]").forEach(function (e) { e.textContent = new Date().getFullYear(); }); }
 
-  function paintAll() { paintStamps(); paintTicker(); paintBoards(); paintCurTable(); paintKaratTables(); }
+  // alert form: show today's 24K price per gram next to the target field
+  function paintAlertNow() {
+    $$("[data-alert-now]").forEach(function (el) {
+      var f = el.closest("form"), s = f && f.querySelector('[name="currency"]'), cur = s ? s.value : getCur();
+      var v = GT.spotPerGram(SNAP, cur);
+      if (!isFinite(v) || v <= 0) return;
+      el.textContent = "24K now: " + money(v, cur, 2) + " per gram" + (SNAP.status === "live" ? "" : " (example figures)") + ". We email you once when it reaches your target.";
+    });
+  }
+  function paintAll() { paintStamps(); paintTicker(); paintBoards(); paintCurTable(); paintKaratTables(); paintAlertNow(); }
 
   initNav(); initMotion(); initYear(); fillCurSelects(); initForms();
   GT.loadPrices().then(function (snap) {
