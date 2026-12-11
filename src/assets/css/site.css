@@ -977,3 +977,12 @@ html[dir=rtl] .prose ul,html[dir=rtl] .prose ol{padding-left:0;padding-right:1.3
 .crumbs{row-gap:0;align-items:center}.crumbs a{display:inline-block;padding:4px 0}
 /* A12: compact language dock on phones */
 @media (max-width:560px){.lang-dock{bottom:12px;inset-inline-end:12px}.lang-fab,.lang-more,.geo-chip{min-height:40px;font-size:13.5px}.geo-chip{padding:0 10px 0 11px}.lang-fab{padding:0 8px 0 11px;gap:6px}.lang-fab svg{width:17px;height:17px}.lang-more{width:32px}}
+/* Home: gold price today strip (A33, 11 Dec) */
+.h2-today{background:var(--paper);border-bottom:1px solid var(--line);padding:clamp(16px,2.4vw,26px) 0}
+.h2-today-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(16px,3vw,40px);align-items:center}
+.h2-today-k{margin:0;font:700 13px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--gold-d)}
+.h2-today-a{margin:4px 0 6px;font-size:clamp(19px,2.2vw,25px);line-height:1.3}
+.h2-today-a .chg{font-size:15px;white-space:nowrap}
+.h2-today-n{margin:0 0 8px;font-size:14.5px;color:var(--muted)}
+.h2-today-t{font-size:14.5px}.h2-today-t th,.h2-today-t td{padding:4px 10px}
+@media (max-width:760px){.h2-today-grid{grid-template-columns:1fr}}

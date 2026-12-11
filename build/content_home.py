@@ -2,7 +2,7 @@
 Everything else (prices, other tools, guides) supports them further down the page."""
 import json, os, datetime
 from html import escape as e
-from registry import page, DOMAIN, BRAND, COMPANY, COMPANY_URL, TOOLS, ORG_ID, SITE_ID, org_node
+from registry import page, DOMAIN, BRAND, COMPANY, COMPANY_URL, TOOLS, ORG_ID, SITE_ID, org_node, REF, ref_stamp, ref_karat_g, money_ref, OZT_G, TOLA_G
 import ui
 from figs import melt
 from content_guides import card, newest
@@ -86,7 +86,25 @@ if nxt:
     nxt_html = (f'<div class="hs-next"><p>Next market event</p><b>{e(nxt["event"])}</b><time datetime="{nxt["when"]}" data-lt>{nxt["when"][:16].replace("T", " ")} UTC</time>'
                 f'<div class="sx-cd" data-cd="{nxt["when"]}"><span><b>--</b>d</span><span><b>--</b>h</span><span><b>--</b>m</span><span><b>--</b>s</span></div></div>')
 
+def today_strip():
+    """Answer-first price strip at the top of the home page (A33, 11 Dec, task 202612101734): searchers for
+    "gold price for today" see spot per ounce and per gram, the time and karat rows before anything else.
+    data-board="compact" lets app.js repaint it live in the visitor's currency; the HTML carries the dated reference price."""
+    oz = money_ref(REF["oz"]) if REF else "…"
+    g = money_ref(REF["oz"] / OZT_G) if REF else "…"
+    rows = "".join(f"<tr><th scope=row>{k}K <small>{m}</small></th>" + (f"<td>{money_ref(ref_karat_g(k))}</td><td>{money_ref(ref_karat_g(k) * TOLA_G)}</td>" if REF else "<td>…</td><td>…</td>") + "</tr>"
+                   for k, m in ui.KARATS)
+    return f'''<section class="h2-today" data-board="compact" aria-label="Gold price today"><div class="wrap h2-today-grid">
+<div><p class="h2-today-k">Gold price today</p>
+<p class="h2-today-a"><strong>Spot gold <span data-o="oz">{oz}</span> per troy ounce, 24K <span data-o="g">{g}</span> per gram</strong> <span data-o="change"></span></p>
+<p class="h2-today-n">Currency: <span data-o="curname">US dollar</span>. Before tax, dealer premium and making charges. Change currency from the menu at the top. <a href="/gold-price/">Gold price in 36 currencies</a> · <a href="/gold-price/usd/">USA</a> · <a href="/gold-price/inr/">India</a> · <a href="/gold-price/aed/">UAE</a> · <a href="/gold-price/pkr/">Pakistan</a></p>
+<div class="stamp" data-stamp>{ref_stamp()}</div></div>
+<div class="tbl-wrap"><table class="tbl h2-today-t"><caption class="sr">Gold price today by karat</caption><thead><tr><th scope=col>Karat</th><th scope=col>Per gram</th><th scope=col>Per tola</th></tr></thead><tbody data-o="rows">{rows}</tbody></table></div>
+</div></section>'''
+
+
 body = f'''<div class="home2">
+{today_strip()}
 <section class="h2-hero"><canvas id="sx-flow" aria-hidden="true"></canvas><div class="sx-grid-bg" aria-hidden="true"></div>
 <div class="wrap h2-grid">
 <div class="h2-copy">
