@@ -205,6 +205,11 @@ function setting(name) {
         [[60, 600], [300, 640], [210, 480]].map(([x, y]) => `<ellipse cx="${x}" cy="${y}" rx="110" ry="70" fill="#6E8C4A" opacity=".9"/>`).join("") +
         `<path d="M760 1080 L840 1000 L920 1080Z" fill="#9A6A3A"/><rect x="770" y="1080" width="140" height="70" fill="#8A5E34"/>`) +
       L("near", `<rect x="-40" y="1540" width="1160" height="420" fill="#8A5A34"/><path d="M-40 1544 Q540 1520 1120 1544" stroke="#6E8C3A" stroke-width="18" fill="none"/>` + Array.from({ length: 12 }, (_, i) => `<circle cx="${(i * 97) % 1080}" cy="${1600 + (i * 53) % 240}" r="${6 + i % 3 * 4}" fill="#6B4528"/>`).join(""));
+    case "temple": return L("far", `<defs><linearGradient id="tpw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A1408"/><stop offset=".6" stop-color="#4A230E"/><stop offset="1" stop-color="#1E0E06"/></linearGradient><radialGradient id="tpl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFC970" stop-opacity=".5"/><stop offset="1" stop-color="#FFC970" stop-opacity="0"/></radialGradient></defs><rect width="1080" height="1920" fill="url(#tpw)"/>` +
+        `<path d="M540 260 L1000 560 L80 560Z" fill="#6E2A14"/><path d="M540 300 L940 560 L140 560Z" fill="#8C3A1C"/><path d="M540 260 L540 170" stroke="#E0A63A" stroke-width="10"/><path d="M80 560 Q40 540 30 500 M1000 560 Q1040 540 1050 500" stroke="#E0A63A" stroke-width="14" fill="none" stroke-linecap="round"/><rect x="60" y="560" width="960" height="26" fill="#C9A24B"/>` +
+        [120, 330, 750, 960].map(x => `<rect x="${x - 26}" y="586" width="52" height="760" fill="#7A2E18"/><rect x="${x - 34}" y="586" width="68" height="22" fill="#C9A24B"/><rect x="${x - 34}" y="1326" width="68" height="22" fill="#C9A24B"/>`).join("") +
+        `<circle cx="540" cy="900" r="360" fill="url(#tpl)"/>` + [[230, 1250], [850, 1250]].map(([x, y]) => `<rect x="${x - 10}" y="${y - 70}" width="20" height="70" fill="#F2E6C8"/><path d="M${x} ${y - 100} Q${x + 12} ${y - 82} ${x} ${y - 72} Q${x - 12} ${y - 82} ${x} ${y - 100}Z" fill="#FFC94A"/><circle cx="${x}" cy="${y - 84}" r="60" fill="url(#tpl)"/>`).join("")) +
+      L("near", `<rect x="-40" y="1540" width="1160" height="420" fill="#3A1A0C"/><rect x="-40" y="1524" width="1160" height="22" fill="#C9A24B" opacity=".6"/>` + Array.from({ length: 8 }, (_, i) => `<rect x="${i * 140 - 20}" y="1560" width="130" height="380" fill="none" stroke="#2A1208" stroke-width="6"/>`).join(""));
     case "desert": return L("far", `<defs><linearGradient id="dsk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1E2A5A"/><stop offset=".45" stop-color="#7A3E5A"/><stop offset=".8" stop-color="#E0784A"/><stop offset="1" stop-color="#F2A65A"/></linearGradient></defs><rect width="1080" height="1920" fill="url(#dsk)"/><circle cx="260" cy="980" r="130" fill="#FFD08A" opacity=".9"/>` +
         `<path d="M-40 1120 L80 1120 L80 1060 L110 1040 L140 1060 L140 1120 L230 1120 L230 960 L240 940 L250 960 L250 1120 L330 1120 Q380 1030 430 1120 L560 1120 L560 1040 L610 1010 L660 1040 L660 1120 L760 1120 L760 930 L770 910 L780 930 L780 1120 L850 1120 Q900 1040 950 1120 L1120 1120 L1120 1240 L-40 1240Z" fill="#3A2238" opacity=".85"/>` +
         `<path d="M-40 1220 Q260 1120 560 1210 Q820 1140 1120 1200 L1120 1400 L-40 1400Z" fill="#C9844A"/><path d="M-40 1320 Q300 1240 640 1310 Q880 1260 1120 1300 L1120 1500 L-40 1500Z" fill="#B0703C"/>` +
@@ -212,6 +217,30 @@ function setting(name) {
       L("near", `<rect x="-40" y="1540" width="1160" height="420" fill="#D89A5A"/><path d="M-40 1544 Q540 1500 1120 1544" stroke="#E8B070" stroke-width="18" fill="none"/>`);
     default: return "";
   }
+}
+
+
+/* ---------- seated statue (episode 19, the Golden Buddha): one drawing, plaster or gold ---------- */
+function statueGrad(id, gold) {
+  return gold ? `<linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".45" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient>`
+              : `<linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E6DFD0"/><stop offset=".55" stop-color="#C4BBAA"/><stop offset="1" stop-color="#8E8574"/></linearGradient>`;
+}
+function statueSvg(cx, base, k, fill, ink) {
+  const X = v => (cx + v * k).toFixed(1), Y = v => (base - v * k).toFixed(1), R = v => (v * k).toFixed(1);
+  const sw = R(4);
+  const petals = Array.from({ length: 9 }, (_, i) => { const x = -200 + i * 50; return `<path d="M${X(x - 26)} ${Y(64)} Q${X(x)} ${Y(104)} ${X(x + 26)} ${Y(64)}Z" fill="${fill}" stroke="${ink}" stroke-width="${sw}"/>`; }).join("");
+  return `<rect x="${X(-235)}" y="${Y(66)}" width="${R(470)}" height="${R(66)}" rx="${R(18)}" fill="${fill}" stroke="${ink}" stroke-width="${sw}"/>` + petals +
+    `<ellipse cx="${X(0)}" cy="${Y(118)}" rx="${R(222)}" ry="${R(58)}" fill="${fill}" stroke="${ink}" stroke-width="${sw}"/>` +
+    `<path d="M${X(-150)} ${Y(330)} Q${X(-205)} ${Y(300)} ${X(-200)} ${Y(200)} L${X(-188)} ${Y(122)} L${X(188)} ${Y(122)} L${X(200)} ${Y(200)} Q${X(205)} ${Y(300)} ${X(150)} ${Y(330)} Q${X(0)} ${Y(356)} ${X(-150)} ${Y(330)}Z" fill="${fill}" stroke="${ink}" stroke-width="${sw}"/>` +
+    `<path d="M${X(-140)} ${Y(326)} Q${X(10)} ${Y(250)} ${X(150)} ${Y(135)}" stroke="${ink}" stroke-width="${R(3)}" fill="none" opacity=".55"/>` +
+    `<ellipse cx="${X(0)}" cy="${Y(150)}" rx="${R(72)}" ry="${R(26)}" fill="${fill}" stroke="${ink}" stroke-width="${sw}"/>` +
+    `<rect x="${X(-30)}" y="${Y(362)}" width="${R(60)}" height="${R(40)}" fill="${fill}" stroke="${ink}" stroke-width="${R(3)}"/>` +
+    `<ellipse cx="${X(-74)}" cy="${Y(410)}" rx="${R(15)}" ry="${R(46)}" fill="${fill}" stroke="${ink}" stroke-width="${sw}"/><ellipse cx="${X(74)}" cy="${Y(410)}" rx="${R(15)}" ry="${R(46)}" fill="${fill}" stroke="${ink}" stroke-width="${sw}"/>` +
+    `<path d="M${X(0)} ${Y(592)} Q${X(-16)} ${Y(540)} ${X(-10)} ${Y(512)} L${X(10)} ${Y(512)} Q${X(16)} ${Y(540)} ${X(0)} ${Y(592)}Z" fill="${fill}" stroke="${ink}" stroke-width="${R(3)}"/>` +
+    `<circle cx="${X(0)}" cy="${Y(498)}" r="${R(36)}" fill="${fill}" stroke="${ink}" stroke-width="${sw}"/>` +
+    `<ellipse cx="${X(0)}" cy="${Y(422)}" rx="${R(70)}" ry="${R(80)}" fill="${fill}" stroke="${ink}" stroke-width="${sw}"/>` +
+    `<path d="M${X(-42)} ${Y(430)} Q${X(-26)} ${Y(420)} ${X(-12)} ${Y(430)} M${X(12)} ${Y(430)} Q${X(26)} ${Y(420)} ${X(42)} ${Y(430)}" stroke="${ink}" stroke-width="${R(4)}" fill="none" stroke-linecap="round"/>` +
+    `<path d="M${X(-16)} ${Y(384)} Q${X(0)} ${Y(374)} ${X(16)} ${Y(384)}" stroke="${ink}" stroke-width="${R(3.5)}" fill="none" stroke-linecap="round"/>`;
 }
 
 /* ---------- props ---------- */
@@ -250,6 +279,8 @@ function prop(type, label) {
         [-90, 30, 150].map(a => { const r = a * Math.PI / 180; return `<line x1="200" y1="160" x2="${200 + Math.cos(r) * 120}" y2="${160 + Math.sin(r) * 120}" stroke="#D8DCE3" stroke-width="4"/>`; }).join("") +
         `<circle cx="200" cy="160" r="13" fill="#2A2E36" stroke="#D8DCE3" stroke-width="3"/>`;
     })(),
+    statue: `<defs>${statueGrad("pst", false)}<radialGradient id="pstg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".9"/><stop offset="1" stop-color="#FFC93A" stop-opacity="0"/></radialGradient></defs>${statueSvg(200, 390, .62, "url(#pst)", "#6E675B")}<ellipse cx="215" cy="240" rx="60" ry="70" fill="url(#pstg)"/><path d="M188 196 L214 232 L196 258 L230 296" stroke="#FFD24A" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M214 232 L244 226" stroke="#FFD24A" stroke-width="6" fill="none" stroke-linecap="round"/>`,
+    gstatue: `<defs>${statueGrad("gst", true)}<radialGradient id="gstg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".55"/><stop offset="1" stop-color="#FFC93A" stop-opacity="0"/></radialGradient></defs><circle cx="200" cy="230" r="190" fill="url(#gstg)"/>${statueSvg(200, 390, .62, "url(#gst)", "#7A5514")}`,
     bar: `<path d="M70 250 L120 120 L300 120 L350 250Z" fill="#E3B54A" stroke="#A8761C" stroke-width="6"/><path d="M120 120 L300 120 L280 150 L140 150Z" fill="#FFF0B8" opacity=".6"/><text x="210" y="215" text-anchor="middle" font-family="Inter" font-weight="800" font-size="34" fill="#7A5514">999.9</text>`
   };
   const own = type === "phone" || (type === "magnifier" && String(label || "").trim().length <= 8);

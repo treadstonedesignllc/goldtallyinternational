@@ -1,1 +1,190 @@
-{}
+{
+ "id": "sample-19",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "slot_utc": "2026-12-11T02:00Z",
+ "music": "cinematic",
+ "title": "The plaster statue that hid 5.5 tonnes of gold",
+ "lesson": "The Golden Buddha of Wat Traimit in Bangkok, about 3 metres tall and 5.5 tonnes of gold, was covered in plaster long ago, most likely to hide it from invading armies; its true identity was forgotten for about 200 years until workers dropped it while moving it on 25 May 1955 and the plaster chipped off. Guinness lists it as the largest solid gold sculpture.",
+ "surprise": "For about 200 years, the world's largest solid gold sculpture passed as a plain plaster statue, and only an accident revealed it.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "temple",
+   "camera": "punch",
+   "prop": {
+    "type": "statue",
+    "pos": "right"
+   },
+   "title": "This plaster statue hid 5.5 tonnes of gold.",
+   "highlight": [
+    "5.5",
+    "tonnes",
+    "gold."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "confident",
+     "pose": "point"
+    }
+   ],
+   "say": "This plain plaster statue was hiding five and a half tonnes of gold. How?",
+   "hold": 0.2
+  },
+  {
+   "type": "story",
+   "setting": "temple",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "shrug",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "How do you hide that much gold? And how did nobody notice for centuries?"
+  },
+  {
+   "type": "statue",
+   "mode": "coat",
+   "title": "The Golden Buddha of Bangkok",
+   "gold_cue": "golden",
+   "tall_cue": "three",
+   "coat_cue": "plaster",
+   "hide_cue": "invading",
+   "tall_label": "3 m",
+   "hide_label": "Hidden from invaders",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "say": "Meet the Golden Buddha. Three metres of solid gold. Long ago, someone covered it in plaster, most likely to hide it from invading armies.",
+   "hold": 0.3
+  },
+  {
+   "type": "number",
+   "label": "The disguise fooled everyone for about",
+   "value": 200,
+   "suffix": " years",
+   "sub": "The gold inside was forgotten",
+   "cue": "200",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "say": "And it worked. For about 200 years, everyone forgot there was gold inside."
+  },
+  {
+   "type": "statue",
+   "mode": "drop",
+   "title": "The day it fell",
+   "riser": true,
+   "date_cue": "May",
+   "snap_cue": "snapped",
+   "crash_cue": "crashed",
+   "date_label": "25 May 1955",
+   "snap_label": "SNAP!",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug",
+    "emote": "shock"
+   },
+   "say": "Then came the twist. In May 1955, workers were moving it. The ropes snapped, and it crashed to the ground!",
+   "hold": 0.2
+  },
+  {
+   "type": "statue",
+   "mode": "reveal",
+   "title": "Under the plaster",
+   "chip_cue": "chipped",
+   "gold_cue": "solid",
+   "gold_label": "Solid gold!",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer"
+   },
+   "say": "Some plaster chipped off, and underneath, something shone. Solid gold!",
+   "hold": 0.4
+  },
+  {
+   "type": "number",
+   "label": "Largest solid gold sculpture on Earth",
+   "value": 5.5,
+   "decimals": 1,
+   "suffix": " tonnes",
+   "sub": "Guinness World Records",
+   "cue": "five",
+   "burst": "coins",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "say": "Today, Guinness calls it the largest solid gold sculpture in the world. Five and a half tonnes!",
+   "hold": 0.3
+  },
+  {
+   "type": "story",
+   "setting": "temple",
+   "prop": {
+    "type": "gstatue",
+    "pos": "right"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "happy",
+     "pose": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "So a treasure sat in plain sight, and an accident gave it back. Look closer at ordinary things!",
+   "sfx": [
+    {
+     "at": "accident",
+     "s": "coin"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "line": "Plaster hid 5.5 tonnes of gold",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "For about 200 years, one of the biggest gold treasures on Earth looked like a plain plaster statue. The Golden Buddha of Wat Traimit in Bangkok, Thailand, is about 3 metres tall and holds 5.5 tonnes of gold. Long ago it was covered in plaster, most likely to hide it from invading armies, and over time everyone forgot what was inside. On 25 May 1955, workers moving the statue dropped it, some of the plaster chipped off, and gold shone through. Today Guinness World Records lists it as the largest solid gold sculpture in the world. Follow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#history",
+  "#bangkok",
+  "#thailand",
+  "#didyouknow",
+  "#goldfacts"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-golden-buddha",
+ "sources": [
+  "Guinness World Records, Largest solid gold sculpture: the Golden Buddha (Phra Phuttha Maha Suwan Patimakon) at Wat Traimit, Bangkok, \"3-metre-tall (9.8-ft) statue\" of \"5.5 metric tonnes of solid gold\"; plastered \"most likely to disguise it and prevent it from being stolen by invading Burmese\"; \"It wasn't until 25 May 1955, when the plastered statue was moved and accidentally dropped, that plaster was chipped off.\" https://www.guinnessworldrecords.com/world-records/84155-largest-solid-gold-sculpture",
+  "Wikipedia, Golden Buddha (statue): 3 m tall, weighs 5.5 tonnes; plastered to prevent it from being stolen, believed before the destruction of Ayutthaya by Burmese invaders in 1767; its true identity forgotten for almost 200 years; moved on 25 May 1955, the ropes broke and the statue fell and some plaster chipped off. https://en.wikipedia.org/wiki/Golden_Buddha_(statue)",
+  "Atlas Obscura, The Golden Buddha of Wat Traimit: weighing 5.5 tonnes, hidden inside a stucco decoy for centuries; in 1955 workers moving it accidentally dropped it; now at the centre of Wat Traimit, Bangkok. https://atlasobscura.com/places/the-golden-buddha-of-wat-traimit-thailand"
+ ]
+}

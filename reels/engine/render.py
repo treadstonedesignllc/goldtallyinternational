@@ -431,6 +431,28 @@ def sfx_events(script, words):
                 ev.append((st + l0, "impact"))
                 g0 = _cue(s, words, s.get("green_cue"), l0 + 1.5)
                 ev.append((st + g0, "pop")); ev.append((st + g0 + .5, "ding"))
+        if t == "statue":
+            m = s.get("mode", "coat")
+            if m == "coat":
+                g0 = _cue(s, words, s.get("gold_cue"), .2)
+                ev.append((st + g0, "ding"))
+                t0 = _cue(s, words, s.get("tall_cue"), g0 + 1)
+                ev.append((st + t0, "pop"))
+                c0 = _cue(s, words, s.get("coat_cue"), t0 + 1.2)
+                ev.append((st + c0, "whoosh2"))
+                ev.append((st + _cue(s, words, s.get("hide_cue"), c0 + 1.6), "impact"))
+            elif m == "drop":
+                d0 = _cue(s, words, s.get("date_cue"), .2)
+                ev.append((st + d0, "pop"))
+                s0 = _cue(s, words, s.get("snap_cue"), d0 + 1.5)
+                ev.append((st + s0, "whoosh"))
+                f1 = max(s0 + .4, _cue(s, words, s.get("crash_cue"), s0 + .8))
+                ev.append((st + f1, "impact"))
+            else:
+                c0 = _cue(s, words, s.get("chip_cue"), .4)
+                ev.append((st + c0, "pop"))
+                g0 = max(c0 + .8, _cue(s, words, s.get("gold_cue"), c0 + 1.6))
+                ev.append((st + g0, "ding")); ev.append((st + g0 + .3, "coin"))
         if t == "statement" and s.get("art"):
             for k in range(3 if s["art"].get("type") == "seeds" else 2):
                 ev.append((st + .9 + k * .9, "pop"))
