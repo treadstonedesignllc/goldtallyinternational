@@ -229,7 +229,7 @@ CUR_PAGES += [
       "Pure gold jewellery (zu jin, 99.9% and above) is the most popular category, alongside 18K for gem-set pieces.",
       "Retail prices per gram include the jeweller's margin and tax and are higher than the spot-based figure."],
      [("What is zu jin gold?", "Pure gold jewellery of 99.9% purity or higher, sold widely in mainland China.")]),
-    ("jpy", "JPY", "Japanese yen", "Gold price in Japan today (JPY)", "Gold price in Japan today",
+    ("jpy", "JPY", "Japanese yen", "Gold Price Today in Japan: 24K, 22K, 18K per Gram in Yen", "Gold price today in Japan: 24K, 22K and 18K per gram in yen",
      "Gold per gram in Japanese yen for 24K, 18K and 14K, with history.",
      ["Japanese dealers quote gold per gram, and retail prices usually include the 10% consumption tax.",
       "Jewellery is marked with the karat before the number, such as K18 or K24, and sometimes with a national hallmark.",
@@ -808,6 +808,7 @@ NAT_DESC = {
     "idr": "Harga emas hari ini: live gold price in Indonesia per gram in rupiah, Antam Logam Mulia, VAT on jewellery under PMK 48/2023 and PPh 22 rules.",
     "sar": "Gold price in Saudi Arabia today per gram in riyals for 21K, 22K, 24K and 18K, dated, with 15% VAT, making charges and a worked jewellery bill.",
     "thb": "Gold price in Thailand today per baht weight (15.244 g bar, 15.16 g ornament) and per gram for 96.5% gold in baht, dated, with VAT rules and a price graph.",
+    "jpy": "Gold price today in Japan per gram in yen for 24K (K24), 22K and 18K (K18), dated, with the price including 10% consumption tax and a price graph.",
     "mxn": "Gold price today in Mexico per gram in pesos for 24K, 18K, 14K and 10K, dated, with the gold value of a Centenario (37.5 g fine) and a price graph.",
     "aed": "Gold rate in Dubai today: the dated Dubai Gold and Jewellery Group rate per gram and tola for 24K, 22K, 21K and 18K, with VAT, making charges and live price.",
 }
@@ -969,6 +970,23 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
                 ("What is a Centenario worth in gold today?",
                  f"A Centenario (50 pesos) weighs 41.667 g at 900 fineness and holds 37.5 g of fine gold, about 1.2057 troy ounces. At the last reported price ({d}) that gold was worth about {m(ref_karat_g(24) * 37.5)}. "
                  "Dealers sell the coin above its gold value and buy it back below it, so ask for both prices.")] + [f for f in faqs if f[0] != "How much gold is in a Centenario?"]
+        fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
+    if slug == "jpy" and ref_has("JPY"):
+        # Answer-first dated lede for "gold price for today" and "22k gold price in japan", per gram with the consumption tax (A41, 11 Dec, queue row 30, CEO decision 22)
+        d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+        m = lambda v: money_ref(v, "JPY", 0)
+        lede = (f"<strong>Gold price today in Japan: at the last reported price ({d}), 24K gold was {m(ref_karat_g(24))} per gram, "
+                f"22K {m(ref_karat_g(22))} and 18K (K18) {m(ref_karat_g(18))}, the gold value before the 10% consumption tax.</strong> "
+                f"With the tax added, 24K comes to about {m(ref_karat_g(24) * 1.1)} per gram, which is how Japanese dealers usually show a retail price. "
+                "The board below updates live with the time of each price. Dealers sell above the gold value and buy below it, so compare any quote with the same karat and weight. "
+                "For the same karats in other currencies see the <a href='/gold-price/22k/'>22K gold price</a> and the <a href='/gold-price/18k/'>18K gold price</a>.")
+        faqs = [("What is the 22K gold price in Japan today?",
+                 f"At the last reported price ({d}), the gold value of 22K was {m(ref_karat_g(22))} per gram before tax, or about {m(ref_karat_g(22) * 1.1)} with the 10% consumption tax. "
+                 f"24K was {m(ref_karat_g(24))} and 18K {m(ref_karat_g(18))} per gram before tax. These are spot-based figures; a dealer's selling price is higher and its buying price lower. "
+                 "The board on this page shows the live figure."),
+                ("Does the gold price in Japan include consumption tax?",
+                 f"Retail prices from Japanese dealers usually include the 10% consumption tax. The figures on this page are before tax, so multiply by 1.1 to compare: at the last reported price ({d}), "
+                 f"24K was {m(ref_karat_g(24))} per gram before tax and about {m(ref_karat_g(24) * 1.1)} with it.")] + faqs
         fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     if code == "USD" and REF:
         # Answer-first dated lede for "gold price today in the USA" and "gold price for today" (A33, 11 Dec, task 202612101734)
