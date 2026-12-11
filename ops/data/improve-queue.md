@@ -29,7 +29,7 @@ Ranked by what brings clicks soonest: pages already seen in Google, best positio
 | 17 | /gold-price/bdt/ | provisional (A40, 11 Dec 05:33Z): keyword map P1 ("gold price in Bangladesh", "BAJUS gold price today", "22 carat gold price per vori") |  |  | Same as row 13; BAJUS figures come only from A04's local-rates.json |
 | 18 | /gold-price/pkr/ | provisional (A40): keyword map P1 ("gold rate in Pakistan", "tola rate", "sarafa rate") | 2026-12-11 A41: title "Gold Rate in Pakistan Today: 24K and 22K per Tola and Gram" |  | Same as row 13 |
 | 19 | /gold-price/sar/ | provisional (A40): keyword map P1 ("gold price in Saudi Arabia", "VAT on gold Saudi"); "Saudi gold price Philippines" links from row 1 | 2026-12-11 A41: title "Gold Price in Saudi Arabia Today: 21K, 22K, 24K per Gram" |  | Same as row 13 |
-| 20 | /tools/zakat-on-gold-calculator/ | provisional (A40): keyword map P1 ("zakat on gold calculator", "nisab today"), demand peaks before Ramadan (about 8 Feb 2027) |  | A41 until 11:45 | Same as row 13 |
+| 20 | /tools/zakat-on-gold-calculator/ | provisional (A40): keyword map P1 ("zakat on gold calculator", "nisab today"), demand peaks before Ramadan (about 8 Feb 2027) | 2026-12-11 A41: title "Zakat on Gold Calculator: Nisab Today and the 2.5% Due" |  | Same as row 13 |
 | 21 | /guides/is-gold-cheaper-in-dubai/ | provisional (A40): keyword map P1 ("is gold cheaper in Dubai than India"); A10 names it a weak older page |  |  | Same as row 13; A10 may pick it for its weakest-page rewrite about 13 Dec: lock first |
 
 ## Title and description audit for queue rows (A19, 2026-12-11, task 202612101734)

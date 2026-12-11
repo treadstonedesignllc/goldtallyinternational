@@ -53,8 +53,18 @@ def nisab_today():
     else:
         lead = '<p><strong>The gold nisab is the value of 85 grams of pure gold at today\'s price, or 87.48 grams (7.5 tola) for zakat bodies that use that figure.</strong> The calculator above shows it in your currency at the live price.</p>'
         table = ""
+    ex = ""
+    if REF:
+        pure = 100 * PURITY[22]
+        val = pure * g
+        ex = ('<h3>Worked example: zakat on 100 grams of 22K gold</h3>'
+              f'<p>100 g of 22K gold holds 100 × 91.67% = {pure:.2f} g of pure gold, which is above the 85 g nisab on its own. '
+              f'At the spot price above it is worth about {money_ref(val, "USD", 0)}, so zakat at 2.5% is about {money_ref(val * 0.025, "USD", 0)}, '
+              f'the value of {pure * 0.025:.2f} g of pure gold. This is an example at the spot price; value your own gold at the price on your zakat date, '
+              'and use the <a href="/gold-price/22k/">22K gold price today</a> or your local rate. To find the purity of other marks, use the '
+              '<a href="/tools/karat-purity-converter/">karat and purity converter</a>.</p>')
     return f'''<section class="band"><div class="wrap"><div class="prose">
-<h2>Nisab today</h2>{lead}{table}
+<h2>Nisab today</h2>{lead}{table}{ex}
 <h3>Which nisab figure should I use?</h3>
 <p>Both 85 g and 87.48 g describe the classical 20 mithqal of gold; zakat bodies convert it differently. The silver nisab is 595 g of pure silver, a much lower amount of money; choose Silver in the calculator to see its value today. Many scholars advise the silver nisab when gold is held together with cash and other assets. Our guide <a href="/guides/zakat-on-gold-explained/">zakat on gold explained</a> lists which bodies use which figure. Please confirm the nisab you follow with a scholar you trust.</p>
 </div></div></section>
@@ -131,19 +141,20 @@ tool_page("/tools/jewellery-price-calculator/", "Jewellery Price Calculator", "J
           [G("how-jewellery-prices-are-calculated", "How jewellery prices are calculated", "Every line on the bill, explained."), G("is-gold-cheaper-in-dubai", "Is gold cheaper in Dubai?", "Where the saving comes from."),
            G("22k-vs-24k-gold", "22K vs 24K gold", "Which karat suits jewellery.")])
 
-tool_page("/tools/zakat-on-gold-calculator/", "Zakat on Gold", "Zakat on gold calculator and today's nisab value",
-          "Calculate zakat on gold by karat at 2.5%, and see today's gold nisab (85 g and 87.48 g) in 20 currencies, with every step of the working shown.",
-          "Zakat on gold calculator", "Enter your gold by karat. The calculator finds the pure gold, compares it with the nisab you follow and shows the 2.5% due, step by step.",
+tool_page("/tools/zakat-on-gold-calculator/", "Zakat on Gold", "Zakat on Gold Calculator: Nisab Today and the 2.5% Due",
+          "Zakat on gold calculator: enter grams or tola by karat and get the 2.5% due, with today's gold nisab (85 g and 87.48 g) in 20 currencies.",
+          "Zakat on gold calculator: nisab today and the 2.5% due", "Zakat on gold is 2.5% of the value of your zakatable gold, once it and your other zakatable wealth reach the nisab of 85 g of pure gold (87.48 g for some bodies). Enter your gold by karat in grams or tola: the calculator finds the pure gold, compares it with the nisab and shows the amount due, step by step.",
           art.art_zakat(), ui.zakat_tool(),
           '''<h2>How it works</h2>
 <ol class="steps-list"><li>Each weight is multiplied by its purity to find the pure gold.</li><li>Pure gold is valued at today's price per gram of 24K gold.</li>
 <li>Cash and other assets you enter are added.</li><li>The total is compared with the nisab: 85 g of gold or 595 g of silver at today's price.</li>
 <li>If the total is at or above the nisab, zakat is 2.5% of the whole total.</li></ol>
-<p>Zakat is due on wealth held at or above the nisab for a full lunar year. Scholars differ on jewellery worn regularly and on which nisab to use. Our guide <a href="/guides/zakat-on-gold-explained/">zakat on gold explained</a> sets out the main views. For silver you own, see <a href="/guides/zakat-on-silver/">zakat on silver</a>, and for a jeweller's stock held for sale, <a href="/guides/how-to-pay-zakat-on-gold-business-stock/">zakat on jewellery shop stock</a>.</p>
+<p>Zakat is due on wealth held at or above the nisab for a full lunar year. Scholars differ on jewellery worn regularly and on which nisab to use. Our guide <a href="/guides/zakat-on-gold-explained/">zakat on gold explained</a> sets out the main views, and <a href="/guides/how-to-pay-zakat-on-gold-step-by-step/">how to pay zakat on gold, step by step</a> covers the zakat date and record keeping. For silver you own, see <a href="/guides/zakat-on-silver/">zakat on silver</a>, and for a jeweller's stock held for sale, <a href="/guides/how-to-pay-zakat-on-gold-business-stock/">zakat on jewellery shop stock</a>.</p>
 <p class="callout">This calculator does the arithmetic. It is not a religious ruling. Please confirm what applies to you with a trusted scholar.</p>''',
           [("What is the nisab for gold?", "85 grams of pure gold for many zakat bodies, and 87.48 grams (7.5 tola) for others. Both come from the classical measure of 20 mithqal."),
            ("What is the nisab value today?", "It is the value of 85 grams (or 87.48 grams) of pure gold at today's price. The table on this page gives both figures in 20 currencies, and the calculator shows the live figure in your currency."),
            ("What is the nisab for silver?", "595 grams of pure silver. Because silver costs far less than gold, the silver nisab is a lower amount of money."),
+           ("How much zakat is due on 10 tola of 22K gold?", "10 tola is 116.64 g. At 22K (91.67%) that is 106.92 g of pure gold, above the 85 g nisab, so zakat is 2.5% of it: the value of 2.67 g of pure gold at the price on your zakat date."),
            ("Is zakat paid on the whole amount or only the part above the nisab?", "On the whole zakatable amount, once it reaches the nisab."),
            ("Does Gold Tally International decide whether my jewellery is zakatable?", "No. Schools of thought differ. Enter the gold that is zakatable according to the guidance you follow.")],
           [G("zakat-on-gold-explained", "Zakat on gold explained", "Nisab, hawl, jewellery and a worked example."), G("tola-to-grams", "Tola to grams", "For weights recorded in tola."),
