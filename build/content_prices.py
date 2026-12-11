@@ -104,7 +104,7 @@ CUR_PAGES = [
       ("Is GST charged on making charges?", "Yes. GST of 3% applies to the full value of gold jewellery, including the making charge."),
       ("Why is the Indian gold rate higher than the spot price?", "The spot price converted to rupees excludes customs duty, GST and dealer margins, which are added to local retail rates. The board shows the spot-based figure."),
       ("What is 916 gold in India?", "22 karat gold, 91.6% pure, marked 22K916 under the BIS hallmark.")]),
-    ("pkr", "PKR", "Pakistani rupees", "Gold rate in Pakistan today: sarafa rate per tola", "Gold rate in Pakistan today",
+    ("pkr", "PKR", "Pakistani rupees", "Gold Rate in Pakistan Today: 24K and 22K per Tola and Gram", "Gold rate in Pakistan today: 24K and 22K per tola and gram",
      "The sarafa association gold rate per tola and per gram for 24K and 22K, how lower karats and sales tax are worked out, and the live world price in rupees.",
      ["Gold in Pakistan is priced per tola of 11.6638 g and per 10 grams, and the daily rate is quoted for 24K gold. Lower karats are priced from it by purity: 22K at 91.67% of the 24K rate, 21K at 87.5% and 18K at 75%. Smaller weights appear as masha (0.972 g) and ratti (0.1215 g).",
       "Daily rates are announced by sarafa (bullion traders') associations, and newspapers report the rate set by the All Pakistan Sarafa Gems and Jewellers Association. The Competition Commission of Pakistan's first gold market report (<a href='https://cc.gov.pk/home/viewpressreleases/704' rel='noopener' target='_blank'>November 2025</a>) found that daily rates are largely influenced by associations rather than transparent market mechanisms, and that over 90% of gold trading takes place outside formal channels.",
@@ -112,7 +112,7 @@ CUR_PAGES = [
       "Sales tax on locally made gold jewellery is 3%, with no input tax adjustment, under serial 78 of Table 1 of the Eighth Schedule to the Sales Tax Act, 1990, as the Act stood on 30 June 2026 (<a href='https://download1.fbr.gov.pk/Docs/20267171373418951SalesTaxAct1990updatedupto30.06.2026.pdf' rel='noopener' target='_blank'>FBR, Sales Tax Act 1990</a>). Monetary gold is exempt under the Sixth Schedule. The rates can change with each Finance Act, so confirm the current rate with the <a href='https://fbr.gov.pk/' rel='noopener' target='_blank'>Federal Board of Revenue</a> and check that your receipt shows it.",
       "The board shows the spot-based price in rupees. Association and shop rates add their own premiums and reflect the rupee rate in the local market."],
      [("What is the gold rate per tola in Pakistan today?", "The table on this page shows the latest rate we hold from the All Pakistan Sarafa Gems and Jewellers Association for 24K and 22K gold, per gram and per tola, with its date. Rates change on most trading days, so confirm the current figure with your jeweller or a national newspaper."),
-      ("How many grams is 1 tola in Pakistan?", "11.6638 grams."),
+      ("How many grams is 1 tola in Pakistan?", "11.6638 grams, so 10 grams is about 0.857 tola. Our <a href='/guides/tola-to-grams/'>tola to grams</a> guide converts masha and ratti too."),
       ("How do I convert the tola rate to a price per gram?", "Divide the tola rate by 11.6638. For the 10 gram rate, divide the tola rate by 1.16638."),
       ("How is the 22K rate worked out from the 24K tola rate?", "Multiply the 24K rate by 0.9167. For 21K multiply by 0.875, and for 18K by 0.75."),
       ("Why is the local tola rate different from Gold Tally International's figure?", "Gold Tally International converts the international spot price. Local rates add dealer premiums and reflect the exchange rate in the local market.")]),
@@ -716,7 +716,7 @@ NAT_DESC = {
     "usd": "Gold price today in the USA: live spot gold per troy ounce and per gram in US dollars for 24K, 22K, 18K, 14K and 10K, with US Mint coins and IRS tax rules.",
     "bdt": "Gold price in Bangladesh today: the BAJUS rate per vori and per gram for 22K, 21K, 18K and traditional gold, with VAT rules and the live world price.",
     "inr": "Gold rate in India today: the latest IBJA 22K (916) and 24K (999) rate per gram and per 10 grams, dated and sourced, with duty, GST and the live price.",
-    "pkr": "Gold rate in Pakistan today: the sarafa rate per tola and per gram for 24K and 22K, with sales tax, karat maths and the live world price in rupees.",
+    "pkr": "Gold rate in Pakistan today: the dated sarafa association rate per tola, 10 grams and gram for 24K and 22K, with sales tax, karat maths and the live price.",
     "npr": "Gold price in Nepal today: the FENEGOSIDA rate per tola for fine and tejabi gold, with customs duty, bank import rules and the live world price in rupees.",
     "try": "Gram altın today: the gold price in Türkiye per gram in lira for 24 and 22 ayar, çeyrek and Cumhuriyet coin weights from Darphane, VAT rules and history.",
     "cad": "Gold price in Canada today: live price per gram and ounce in Canadian dollars from 24K to 10K, with GST/HST rules, quality marks and the Gold Maple Leaf.",
@@ -786,6 +786,22 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
                     ("What is the 24K gold rate per tola in Dubai?",
                      f"At the {when} rate of {m(g['24'])} per gram, one tola (11.6638 g) of 24K gold is about {m(g['24'] * 11.6638)}, and a ten tola bar (116.64 g) about {m(g['24'] * 116.638)}, "
                      "before any dealer premium. Investment bars of 99% purity or more are zero rated for VAT.")] + [f for f in faqs if f[0] != "What is the 22K gold rate in Dubai today?"]
+            fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
+    if slug == "pkr":
+        # Answer-first dated sarafa lede for "gold rate in Pakistan today" and "tola rate" (A41, 11 Dec, queue row 18)
+        e, when = national_rate("pkr")
+        g = (e or {}).get("gold", {})
+        if "24" in g and "22" in g:
+            m = lambda v: _money("Rs", v)
+            lede = (f"<strong>Gold rate in Pakistan today: the latest All Pakistan Sarafa Gems and Jewellers Association rate, for {when}, is {m(g['24'])} per gram of 24K gold "
+                    f"and {m(g['22'])} per gram of 22K, about {m(g['24'] * 11.6638)} and {m(g['22'] * 11.6638)} per tola, before making charges and the 3% sales tax on jewellery.</strong> "
+                    "The <a href='#national-rate'>rate table</a> shows both per gram and per tola. 22K is the 916 grade (<a href='/guides/what-is-916-gold/'>what 916 gold means</a>); "
+                    "for 21K, priced at 87.5% of the 24K rate, see the <a href='/gold-price/21k/'>21K gold price</a>. The board below shows the live world price in rupees, which leaves out local premiums, so it differs from the sarafa rate.")
+            faqs = [("What is the gold rate per tola in Pakistan today?",
+                     f"The latest All Pakistan Sarafa Gems and Jewellers Association rate, for {when}, works out to about {m(g['24'] * 11.6638)} per tola of 24K gold and {m(g['22'] * 11.6638)} per tola of 22K, "
+                     f"from {m(g['24'])} and {m(g['22'])} per gram. The association announces new rates on most trading days, so confirm the current figure with your jeweller or a national newspaper."),
+                    ("What is the 10 gram gold rate in Pakistan?",
+                     f"At the {when} sarafa rate, 10 grams of 24K gold is {m(g['24'] * 10)} and 10 grams of 22K is {m(g['22'] * 10)}, before making charges and the 3% sales tax on locally made jewellery.")] + [f for f in faqs if f[0] != "What is the gold rate per tola in Pakistan today?"]
             fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     if code == "USD" and REF:
         # Answer-first dated lede for "gold price today in the USA" and "gold price for today" (A33, 11 Dec, task 202612101734)
