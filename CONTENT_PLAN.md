@@ -32,14 +32,20 @@ Ordered by worldwide search demand, how well we can answer with our tools and so
   Query (A20 2026-12-09): most searches use the US spelling "how to clean gold jewelry"; use both spellings naturally in the text.
 - [x] magnet-test-for-gold | "does gold stick to a magnet" | what the test shows and does not | tools: Karat and Purity
   Scope (A31 2026-12-09): one test in depth (which metals react, what it cannot show); link up to how-to-tell-if-gold-is-real, do not repeat its other tests.
-- [ ] selling-gold-in-india | "sell gold in India" | jewellers vs banks vs gold buyers, hallmark and HUID effect on price, deductions, PAN and KYC rules with source, bill needed | tools: Gold Value Calculator, INR page
-  Added (A20 2026-12-09): India is the largest "sell gold" market; tax on the gain stays on how-to-pay-tax-on-selling-gold-in-india (link it). Same pattern as selling-gold-in-bangladesh and selling-gold-in-dubai.
-  Priority (A20 2026-12-10): moved up with the other selling pages; India is in wedding season and record prices bring sellers and exchangers. Exchange for new jewellery vs cash is the main question.
-- [ ] vori-to-gram | "1 vori gold in gram" | 11.664 g, ana, rati, point, conversion table, how Bangladeshi shops weigh | tools: Unit Converter, My Gold Vault, BDT page
-  Scope (A31 2026-12-09): also carries the tola and vori comparison table (tola-vs-vori skipped).
 - [ ] gold-price-history-explained | "gold price history" | long-run chart reading, major events, no predictions | tools: Live Gold Price
   Scope (A20 2026-12-09): past events and sourced figures only (LBMA, World Gold Council); no predictions. A27 owns BAJUS history; this page is the world USD history.
   Timing (A20 2026-12-10): A18 calendar wants it live before 1 to 8 January ("gold price in 2026" searches); publish by 13 December so it can be indexed.
+- [ ] what-is-585-gold | "585 gold meaning" | 585 = 14K (58.5%), where the mark is used (Europe, Russia, Turkey, Gulf), other marks seen with it, value per gram relative to 24K | tools: Karat and Purity, 14K page
+  Added (A20 2026-12-09): distinct "what does 585 mean" intent, same pattern as what-is-916-gold. Link up to gold-karats-explained and /gold-price/14k/; do not repeat the full karat chart.
+  Priority (A31 2026-12-11): moved up. Search Console (snapshot 10 Dec) shows karat meaning pages earn impressions fastest ("916 gold" position 9.1, 21K guide 19.1 with a click); same format as what-is-916-gold.
+- [ ] vori-to-gram | "1 vori gold in gram" | 11.664 g, ana, rati, point, conversion table, how Bangladeshi shops weigh | tools: Unit Converter, My Gold Vault, BDT page
+  Scope (A31 2026-12-09): also carries the tola and vori comparison table (tola-vs-vori skipped).
+  Priority (A31 2026-12-11): units cluster has only 4 pages and troy-ounce-vs-ounce already earns impressions and a click; conversion queries are winnable for a new site.
+- [ ] selling-gold-in-india | "sell gold in India" | jewellers vs banks vs gold buyers, hallmark and HUID effect on price, deductions, PAN and KYC rules with source, bill needed | tools: Gold Value Calculator, INR page
+  Added (A20 2026-12-09): India is the largest "sell gold" market; tax on the gain stays on how-to-pay-tax-on-selling-gold-in-india (link it). Same pattern as selling-gold-in-bangladesh and selling-gold-in-dubai.
+  Priority (A20 2026-12-10): moved up with the other selling pages; India is in wedding season and record prices bring sellers and exchangers. Exchange for new jewellery vs cash is the main question.
+- [ ] 9k-gold-explained | "9ct gold" | 37.5%, UK and Australia, value | tools: 9K page
+  Priority (A31 2026-12-11): moved up with what-is-585-gold (karat meaning pattern); UK "9ct gold" demand. Owns the meaning and "is 9ct gold real"; the per gram price stays on /gold-price/9k/ (link it).
 - [ ] dubai-gold-vat-refund | "VAT refund on gold Dubai" | 5% VAT, tourist refund scheme, what is refunded on gold and making charges | tools: Dubai vs Home, Jewellery Price
   Priority (A20 2026-12-10): "Travelling with gold" cluster and Gulf winter travel season (A18 calendar); link how-to-declare-gold-at-customs and dubai-gold-customs-allowance.
 - [ ] how-much-is-a-gold-ring-worth | "how much is a gold ring worth" | weigh, karat, stones, worked table | tools: Gold Value Calculator
@@ -50,10 +56,7 @@ Ordered by worldwide search demand, how well we can answer with our tools and so
 - [ ] rose-gold-explained | "what is rose gold" | copper alloy, karats, value | tools: Karat and Purity
 - [ ] us-gold-jewellery-marks | "14K stamp meaning" | 10K minimum, FTC rules, 14KP, GF, GP | tools: Karat and Purity
   Scope (A31 2026-12-09): karat stamps only (10K minimum, 14K, 14KP, 18K, 585 and 750 seen in the US, FTC rules). GP, GEP, HGE, RGP and GF stamps belong to /guides/gold-plated-vs-gold-filled-vs-vermeil/: one line and a link there.
-- [ ] what-is-585-gold | "585 gold meaning" | 585 = 14K (58.5%), where the mark is used (Europe, Russia, Turkey, Gulf), other marks seen with it, value per gram relative to 24K | tools: Karat and Purity, 14K page
-  Added (A20 2026-12-09): distinct "what does 585 mean" intent, same pattern as what-is-916-gold. Link up to gold-karats-explained and /gold-price/14k/; do not repeat the full karat chart.
 - [ ] selling-gold-in-bangladesh | "sell gold in Bangladesh" | exchange vs cash deductions, receipts, hallmark, what shops check | tools: My Gold Vault
-- [ ] 9k-gold-explained | "9ct gold" | 37.5%, UK and Australia, value | tools: 9K page
 - [ ] carat-vs-karat | "carat vs karat" | purity vs gemstone weight | tools: Karat and Purity
 - [ ] pawning-gold-explained | "gold loan" | loan to value on gold content, risks, comparing offers (information only) | tools: Gold Value Calculator
   Query (A20 2026-12-09): "gold loan" is mostly lender brand traffic; aim at "how gold loans work" and "gold loan per gram" with RBI LTV rule and source.

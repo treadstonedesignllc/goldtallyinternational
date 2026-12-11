@@ -1,10 +1,11 @@
 # SEO roadmap
 
-Owner: A31, Senior SEO Director. Final say on SEO priorities. Updated: 2026-12-10T13:30Z.
+Owner: A31, Senior SEO Director. Final say on SEO priorities. Updated: 2026-12-11T01:30Z.
 
 ## Where we start (2026-12-08)
 - Site live since 2026-12-06: 131 built pages, 61 guides, 36 currency price pages, 7 karat price pages, 11 tools.
 - No Search Console figures yet in the CEO log; web search showed no indexed pages on 2026-12-07. First goal is indexing and trust, not volume.
+- First Search Console figures (ops/data/gsc/snapshot-2026-12-10.md, data 5 to 8 Dec): 87 indexed, 12 crawled not indexed, 1,540 impressions, 3 clicks, position 34.8. Demand sits on currency price pages (PHP 7.8, USD 14.0, SGD, HKD, LKR), karat meaning pages (916, 21K), the calculator, the storing pillar and troy ounce. Indexing is on track; clicks and the ranking of pages Google already shows are the constraint.
 
 ## 90-day goals (to 2027-03-08)
 1. Indexing: at least 80% of sitemap URLs indexed in Google and Bing (A24 records counts in ops/data/indexing.md).
@@ -30,9 +31,10 @@ Architecture before volume: pillars for every cluster, one owner page per query,
 | 9 | Fed decision explainer linked from the market pillar; WGC table labels checked | A16, A11 | explainer fixed and sourced 10 Dec; A11 label check P2, due 14 Dec |
 | 10a | Plated and filled marks table on gold-plated-vs-gold-filled-vs-vermeil (owns "GP stamp") | A06 | task P2, due 12 Dec |
 | 10b | Cluster hubs: live for Buying gold and Gold prices by country; others appear automatically at 8 guides (see Hub design) | A31 (design), A19 (links), A34 (depth re-run) | built 9 Dec; A34 re-runs depth after the next guide batch |
-| 10 | Turn Search Console figures into page priorities as soon as the CEO log has them | A31 | blocked: no figures yet |
+| 10 | Turn Search Console figures into page priorities | A31, A40, A41 | snapshot 10 Dec used: click queue (A40, A41); plan reorder towards karat meaning and unit pages, head term rule (A31, 11 Dec); API still 403 |
+| 11 | Name the URL Google ranks for "gold price for today", "gold rate today", "today gold rate" (Search Console, Performance, query filter, Pages tab) and apply the head term rule below | A40 (next owner Search Console session) | open |
 
-Done: clusters in the build and first plan sweep (A31, 8 Dec); pillars gold-karats-explained, gold-weight-units-around-the-world, what-moves-the-gold-price (A03, 9 Dec); pillar body links (A19, 9 Dec); cluster classifier fixed and second plan sweep, 8 lines skipped and 5 scoped (A31, 9 Dec); keyword map and queues (A20, 9 Dec); third sweep against live pages, 3 skipped and 6 scoped (A31, 9 Dec); BAJUS 2026 rate history page live in the country cluster (A27, A31, 9 Dec); NPR country section (A31, 9 Dec); cluster hub design and first 2 hubs (A31, 9 Dec); travel cluster split, declare guide queued as its pillar, hub "By country" list fixed for in-instalments and in-an-ira slugs (A31, 10 Dec). Fourth plan sweep: 6 owner scopes on unwritten lines (Lagos vs live Nigeria buying guide, Jeddah and Riyadh vs live Saudi buying guide and SAR page, why prices differ vs is-gold-cheaper-in-dubai, Egyptian gold pound, Thai baht weight) and a cbp.gov US row on the declare pillar (A31, 10 Dec 07:25Z). Nisab today: zakat calculator renders the gold nisab (85 g and 87.48 g) in 20 currencies in its HTML, title and description aimed at "zakat on gold calculator" and "nisab today", page treated as a live page for lastmod and IndexNow (A31, 10 Dec 13:30Z).
+Done: clusters in the build and first plan sweep (A31, 8 Dec); pillars gold-karats-explained, gold-weight-units-around-the-world, what-moves-the-gold-price (A03, 9 Dec); pillar body links (A19, 9 Dec); cluster classifier fixed and second plan sweep, 8 lines skipped and 5 scoped (A31, 9 Dec); keyword map and queues (A20, 9 Dec); third sweep against live pages, 3 skipped and 6 scoped (A31, 9 Dec); BAJUS 2026 rate history page live in the country cluster (A27, A31, 9 Dec); NPR country section (A31, 9 Dec); cluster hub design and first 2 hubs (A31, 9 Dec); travel cluster split, declare guide queued as its pillar, hub "By country" list fixed for in-instalments and in-an-ira slugs (A31, 10 Dec). Fourth plan sweep: 6 owner scopes on unwritten lines (Lagos vs live Nigeria buying guide, Jeddah and Riyadh vs live Saudi buying guide and SAR page, why prices differ vs is-gold-cheaper-in-dubai, Egyptian gold pound, Thai baht weight) and a cbp.gov US row on the declare pillar (A31, 10 Dec 07:25Z). Nisab today: zakat calculator renders the gold nisab (85 g and 87.48 g) in 20 currencies in its HTML, title and description aimed at "zakat on gold calculator" and "nisab today", page treated as a live page for lastmod and IndexNow (A31, 10 Dec 13:30Z). Fifth sweep, 15 pages of 11 Dec: no cannibalisation; travel pillar live; three hubs live; cleaning guides moved to Storing; CONTENT_PLAN.md top five reordered by Search Console evidence (A31, 11 Dec).
 
 ## Topic clusters and pillars
 Defined in build/content_guides.py (TOPICS). A guide joins a cluster by its slug; the first pillar candidate that exists is used. Every unchecked plan slug was checked against TOPICS on 9 December: none falls into "More gold guides".
@@ -40,16 +42,16 @@ Defined in build/content_guides.py (TOPICS). A guide joins a cluster by its slug
 |---|---|---|
 | Gold prices by country and city | /gold-price/ and each /gold-price/<currency>/ | 14 guides + 36 currency pages (hub live) |
 | How the gold price works | what-moves-the-gold-price | 6 |
-| Hallmarks, testing and fakes | how-to-tell-if-gold-is-real | 6 |
-| Selling, exchanging and gold loans | how-to-sell-gold-safely | 7 (hub at the next selling page: scrap, sell UK, sell USA queued) |
-| Storing, insuring and inheriting | how-to-store-gold-safely | 5 |
+| Hallmarks, testing and fakes | how-to-tell-if-gold-is-real | 8 (hub live 11 Dec) |
+| Selling, exchanging and gold loans | how-to-sell-gold-safely | 11 (hub live 11 Dec) |
+| Storing, insuring and inheriting | how-to-store-gold-safely (51 impressions, position 41) | 6 (cleaning guides joined 11 Dec) |
 | Investing in gold | how-to-invest-in-gold | 8 (hub live) |
 | Jewellery prices and value | how-jewellery-prices-are-calculated | 6 |
-| Karats and purity | gold-karats-explained | 7 + 7 karat price pages (hub at the next karat page: white gold, 585, 9K queued) |
-| Gold units and weights | gold-weight-units-around-the-world | 4 |
-| Zakat and Islamic rules | zakat-on-gold-explained (topic); /tools/zakat-on-gold-calculator/ owns "nisab today" and "nisab value" with a dated 20-currency table (10 Dec) | 2 + 4 planned (zakat-on-silver, mithqal-to-grams, is-gold-investment-halal, business stock) |
-| Buying gold | how-to-buy-physical-gold | 22 (hub live) |
-| Travelling with gold (split 10 Dec) | how-to-declare-gold-at-customs once live; until then dubai-gold-customs-allowance | 4 live + 4 planned (vat refund, declare, relocating, buying during travel) |
+| Karats and purity | gold-karats-explained | 8 + 7 karat price pages (hub live 11 Dec); 585 and 9K next in CONTENT_PLAN.md |
+| Gold units and weights | gold-weight-units-around-the-world | 4 (thinnest cluster; vori-to-gram moved up 11 Dec) |
+| Zakat and Islamic rules | zakat-on-gold-explained (topic); /tools/zakat-on-gold-calculator/ owns "nisab today" and "nisab value" with a dated 20-currency table (10 Dec) | 5 + mithqal-to-grams planned |
+| Buying gold | how-to-buy-physical-gold | 25 (hub live); largest cluster with no page in the Search Console top 10, so no buying page goes ahead of a karat, unit or zakat page |
+| Travelling with gold (split 10 Dec) | how-to-declare-gold-at-customs (live 11 Dec, pillar) | 5 live + 3 planned (vat refund, relocating, buying during travel) |
 
 ## Rules against cannibalisation (every writer and A20)
 - "Gold price in <country>" and "gold price per gram <country>" belong to /gold-price/<currency>/. No separate "gold price in <country> explained" guides: that content goes into the currency page.
@@ -66,10 +68,13 @@ Defined in build/content_guides.py (TOPICS). A guide joins a cluster by its slug
 - Where a rate is national (BAJUS in Bangladesh, the UAE daily rates, Saudi and Qatar), the currency page owns the national rate query and city pages link up to it.
 - Pages about a national rate body (BAJUS, FENEGOSIDA, IBJA) belong to "Gold prices by country and city" whatever other word the slug has; build/content_guides.py checks _FIRST before the cluster order.
 - "Nisab today", "nisab value <year>" and "nisab in <currency>" belong to /tools/zakat-on-gold-calculator/ (its dated 20-currency table). The pillar zakat-on-gold-explained owns the rules (85 vs 87.48 g, jewellery, hawl) and links to the calculator for the value; zakat-on-silver owns the silver nisab rules. No per-currency nisab pages (A31, 10 Dec).
+- Head terms ("gold price today", "gold price for today", "gold rate today", 124M a year incl. spellings): one owner page. Keyword map owner is /gold-price/; the home title also says "Gold Price Today" (CEO, 10 Dec). Until Search Console names the ranking URL (action 11), nobody makes the two pages more alike: /gold-price/ titles and descriptions lead with currencies and per gram by country, the home description is not rewritten to chase "gold rate today". When the URL is known: if it is the home page, home owns the head terms (description leads with today's price) and /gold-price/ owns "gold price in all currencies / by country"; if it is /gold-price/, the home stays product-led (My Gold Vault, Gold Market Signal) with the brand title (A31, 11 Dec).
+- Melt value tables: /tools/gold-value-calculator/ owns "how much is my gold worth" and "gold value per gram"; scrap-gold-explained owns "scrap gold price"; /gold-price/<karat>/ owns "<karat> gold price per gram". Country selling and buying guides keep only a labelled example table and link the price page and the calculator (checked on the PHP, Egypt, UK and USA guides, 11 Dec).
+- Care guides (cleaning jewellery, coins and bars) belong to Storing (care of gold you own), not Jewellery prices (A31, 11 Dec).
 - Every currency page stays indexed but must carry real local facts. Order of effort: national-rate markets and USD first, then short sourced blocks for low-demand markets. No new currency pages until the 29 template pages are fixed.
 
 ## Hub design (decided 2026-12-09, A31; built in build/content_guides.py, HUBS)
-- Each cluster gets a collection page at /guides/topics/<slug>/ once it has 8 guides (HUB_MIN). Smaller clusters stay as a section on /guides/ only, so no thin hubs are published. Live 9 Dec: /guides/topics/buying-gold/ (19), /guides/topics/gold-prices-by-country/ (14). Next to qualify: karats (7), selling (7), jewellery, testing (6 each), travel (4 live, 8 when its plan lines ship). Investing qualified at 8 on 10 Dec.
+- Each cluster gets a collection page at /guides/topics/<slug>/ once it has 8 guides (HUB_MIN). Smaller clusters stay as a section on /guides/ only, so no thin hubs are published. Live: buying-gold, gold-prices-by-country (9 Dec), investing-in-gold (10 Dec), karats-and-purity, hallmarks-and-testing, selling-gold (11 Dec). Next to qualify: jewellery and storing (6 each), travel (5), market (6), zakat (5), units (4).
 - Hub content: "Start here" pillar link, cards with each guide's description (newest first), split into "Guides by subject" and "By country and city" when the cluster has local pages, chips to the other topics, CollectionPage schema, breadcrumb.
 - Guides in a hub cluster carry the breadcrumb Home > Guides > <cluster> > <guide> (visible and BreadcrumbList). Guide lastmod is unchanged by this.
 - /guides/ shows the pillar plus at most 24 newest guides per cluster (HUB_CAP) and links "All N guides on <topic>" to the hub. With 11 clusters /guides/ stays under about 300 links whatever the guide count; every guide stays within 3 clicks of the homepage (home, /guides/, hub).
