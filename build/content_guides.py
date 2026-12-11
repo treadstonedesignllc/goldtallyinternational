@@ -366,10 +366,70 @@ guide("zakat-on-gold-explained", "Zakat on gold explained", "Zakat on gold",
       updated="2026-12-09")
 
 # 7 ---------------------------------------------------------------
-guide("is-gold-cheaper-in-dubai", "Is gold cheaper in Dubai?", "Gold in Dubai",
-      "Why Dubai gold prices can be lower than at home, where the savings come from, and the costs that can cancel them out.",
-      "dubai", 7, f'''
-<p>Often, yes, but not because the gold itself is cheaper. Gold trades at one international price. What differs from country to country is everything added on top: import duty, tax, dealer premiums and making charges. Dubai tends to add less.</p>
+def _dubai_india():
+    """Dated Dubai vs India 22K and 24K comparison from local-rates.json (Dubai Jewellery Group, IBJA) and the
+    dated exchange-rate snapshot (A41, 11 Dec, queue row 21). Returns ("", "", None) when an input is missing or stale."""
+    import json as _j, os as _o, datetime as _dt
+    from registry import REF_FX
+    try:
+        L = _j.load(open(_o.path.join(_o.path.dirname(__file__), "..", "src", "static", "data", "local-rates.json"), encoding="utf-8"))
+        ae, ind = L["AE"], L["IN"]
+        da, di = _dt.date.fromisoformat(ae["announced"]), _dt.date.fromisoformat(ind["announced"])
+        r = REF_FX["rates"]["INR"] / REF_FX["rates"]["AED"]
+        ga, gi = ae["gold"], ind["gold"]
+        assert ga["22"] > 0 and gi["22"] > 0 and (_dt.date.today() - min(da, di)).days <= 4
+    except Exception:
+        return "", "", None
+    def _inr(n):
+        t = str(int(round(n)))
+        h, t3 = t[:-3], t[-3:]
+        parts = []
+        while len(h) > 2:
+            parts.insert(0, h[-2:])
+            h = h[:-2]
+        return ",".join(([h] if h else []) + parts + [t3])
+    dt = lambda d: f"{d.day} {d.strftime('%B %Y')}"
+    when = dt(da) if da == di else f"{dt(da)} (Dubai) and {dt(di)} (India)"
+    fxw = dt(REF_FX["updated"])
+    d22, i22 = ga["22"] * r, gi["22"]
+    pct = (1 - d22 / i22) * 100
+    tpct = (1 - d22 * 1.05 / (i22 * 1.03)) * 100
+    rows = ""
+    for k, lab in (("24", "24K (999)"), ("22", "22K (916)")):
+        if k in ga and k in gi:
+            dk = ga[k] * r
+            rows += (f'<tr><th scope="row">{lab}</th><td>AED {ga[k]:,.2f}</td><td>₹{_inr(dk)}</td><td>₹{_inr(gi[k])}</td>'
+                     f'<td>{(1 - dk / gi[k]) * 100:.1f}% lower</td></tr>')
+    rows += (f'<tr><th scope="row">22K with VAT or GST</th><td>AED {ga["22"] * 1.05:,.2f}</td><td>₹{_inr(d22 * 1.05)}</td><td>₹{_inr(i22 * 1.03)}</td>'
+             f'<td>{tpct:.1f}% lower</td></tr>')
+    w = 20
+    lede = (f'<p><strong>Yes, gold usually costs less per gram in Dubai than in India.</strong> On {when}, the Dubai Jewellery Group\'s 22K rate was AED {ga["22"]:,.2f} per gram, '
+            f'about ₹{_inr(d22)} at the exchange rate of {fxw}, against the IBJA 22K (916) rate of ₹{_inr(i22)} in India: {pct:.1f}% lower before tax, '
+            f'and about {tpct:.1f}% lower after the UAE\'s 5% VAT and India\'s 3% GST. Making charges, the exchange rate you actually get and Indian customs duty '
+            'on anything above your duty free allowance decide whether a particular piece is cheaper, and they can cancel the gap.</p>')
+    block = (f'<h2 id="dubai-vs-india-today">Dubai vs India gold rate per gram</h2>'
+             f'<p>Published rates for {when}, before making charges. Dubai figures are the Dubai Jewellery Group\'s market opening retail rates '
+             f'(<a href="{ae["source_url"]}" rel="noopener" target="_blank">{ae["body"]}</a>); India figures are IBJA rates, which exclude GST '
+             f'(<a href="{ind["source_url"]}" rel="noopener" target="_blank">IBJA</a>). Dirhams are converted at {r:,.2f} rupees per dirham '
+             f'(<a href="https://www.exchangerate-api.com" rel="noopener" target="_blank">Exchange Rate API</a>, {fxw}); a card or exchange counter will give you less.</p>'
+             '<div class="tbl-wrap"><table class="tbl"><caption>Gold rate per gram in Dubai and India on the same day, in rupees</caption><thead><tr>'
+             '<th scope="col">Karat</th><th scope="col">Dubai (AED)</th><th scope="col">Dubai in rupees</th><th scope="col">India (IBJA)</th><th scope="col">Dubai vs India</th>'
+             f'</tr></thead><tbody>{rows}</tbody></table></div>'
+             f'<p>Example: for {w} g of 22K jewellery, the gold with tax comes to about ₹{_inr(w * d22 * 1.05)} in Dubai and ₹{_inr(w * i22 * 1.03)} in India, '
+             f'a difference of about ₹{_inr(w * (i22 * 1.03 - d22 * 1.05))} before making charges. A making charge about {(i22 * 1.03 - d22 * 1.05) / (d22 * 1.05) * 100:.0f} percentage points higher in Dubai than at home would cancel it, '
+             'so compare the full bill for the same piece. Each day\'s rates are on the <a href="/gold-price/aed/">gold rate in Dubai</a> and '
+             '<a href="/gold-price/inr/">gold rate in India</a> pages, and <a href="/guides/gold-making-charges-explained/">gold making charges explained</a> shows how shops quote them.</p>')
+    faq = ("How much cheaper is gold in Dubai than in India?",
+           f"On {when}, Dubai's 22K rate was about {pct:.1f}% below India's IBJA 22K rate per gram before tax, and about {tpct:.1f}% below after 5% UAE VAT and 3% GST. "
+           "Making charges, exchange fees and any Indian customs duty above your allowance come on top, so compare the full bill for the same piece.")
+    return lede, block, faq
+
+
+_DI_LEDE, _DI_BLOCK, _DI_FAQ = _dubai_india()
+guide("is-gold-cheaper-in-dubai", "Is Gold Cheaper in Dubai Than India? 22K Rates Compared", "Gold in Dubai",
+      "Is gold cheaper in Dubai than India? Same day 22K and 24K rates per gram in rupees, with VAT, GST, making charges and the customs allowance.",
+      "dubai", 7, _DI_LEDE + _DI_BLOCK + f'''
+<p>Dubai is often cheaper, but not because the gold itself is different. Gold trades at one international price. What differs from country to country is everything added on top: import duty, tax, dealer premiums and making charges. Dubai tends to add less.</p>
 <h2>The spot price is the same everywhere</h2>
 <p>A gram of pure gold in Dubai and a gram in Mumbai, Karachi or London are worth the same at the international spot price. Converted at the same exchange rate, the spot-based figures match. That is why Gold Tally International's <a href="/tools/dubai-vs-home-gold-price/">Dubai vs Home</a> tool shows spot-based values separately from estimated retail prices: the first part is the same metal at the same price, and the second part is where the real differences live.</p>
 <h2>Where the savings come from</h2>
@@ -391,12 +451,12 @@ guide("is-gold-cheaper-in-dubai", "Is gold cheaper in Dubai?", "Gold in Dubai",
 <p>The <a href="/tools/dubai-vs-home-gold-price/">Dubai vs Home tool</a> does steps 2 to 4 for twelve countries, with starting tax values you can change.</p>
 <h2>Bars and coins</h2>
 <p>For 24K bars and coins, Dubai's advantage is usually smaller and comes down to the premium over spot and any duty at home. Buy from established dealers, keep the invoice, and check the refiner's mark and serial number on bars.</p>''',
-      faqs=[("Is Dubai gold real?", "Gold sold by established retailers in Dubai is tested and stamped with its purity. Buy from recognised shops, ask for an itemised invoice and check the hallmark."),
+      faqs=([_DI_FAQ] if _DI_FAQ else []) + [("Is Dubai gold real?", "Gold sold by established retailers in Dubai is tested and stamped with its purity. Buy from recognised shops, ask for an itemised invoice and check the hallmark."),
             ("Is there VAT on gold in Dubai?", "5% VAT applies to gold jewellery in the UAE. Investment gold of 99% purity or higher is zero rated. Visitors may reclaim most of the VAT on purchases of at least AED 250 before VAT through the tourist refund scheme, after a deduction of 13% of the VAT plus AED 3.60 per transaction."),
             ("How much gold can I take home from Dubai?", "That depends on your home country's customs rules, not the UAE's. Check your customs authority's allowance for jewellery and bullion before you buy.")],
       tools=[("/tools/dubai-vs-home-gold-price/", "Dubai vs Home"), ("/gold-price/aed/", "Gold rate in Dubai"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator")],
       keyfigs=[("UAE VAT on jewellery", "5%"), ("Investment gold, 99%+", "Zero rated")],
-      updated="2026-12-10",
+      updated="2026-12-11",
       sources=[("Federal Tax Authority: VAT refund for tourists", "https://tax.gov.ae/en/services/tourist.vat.refunds.aspx"),
                ("Ministry of Finance: Cabinet Decision No. 52 of 2017 on the Executive Regulation of the VAT Decree-Law, with amendments (Article 36)", "https://mof.gov.ae/wp-content/uploads/2026/10/Cabinet-Decision-No.-52-of-2017-of-the-Executive-Regulation-of-Federal-Decree-Law-No-8-of-2017-and-its-amendments_En.pdf"),
                ("Khaleej Times: 14K gold price revealed for first time in Dubai, Dubai Jewellery Group rates (29 November 2025)", "https://www.khaleejtimes.com/uae-14k-gold-price-revealed-for-first-time-in-dubai")])
