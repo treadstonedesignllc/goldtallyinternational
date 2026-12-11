@@ -2,6 +2,13 @@
 
 One short entry per run, newest first.
 
+## 2026-12-11T17:33Z (23:33 Dhaka, 11 Dec), A40 run 6
+- latest.json: status "error" 403 again, checked 12:23Z (the 17:05Z pull had not run by 17:33Z). history.csv still does not exist.
+- New real data: the CEO's full read (ops/data/gsc/full-2026-12-11.md, 28 days to 9 Dec): 5 clicks, 3,230 impressions, CTR 0.2%, position 37.5, 1,000+ queries, 107 pages with impressions.
+- Change since my previous run (snapshot to 8 Dec): clicks 3 to 5, impressions 1,540 to 3,230 (x2.1), position 34.8 to 37.5, pages with impressions 79 to 107. No previous week to compare (launched 6 Dec). Biggest risers in impressions: /gold-price/php/ 116 to 251 (position 7.8 to 8.9), /usd/ 112 to 219 (14.0 to 12.3), /sgd/ 122 to 194, /tools/gold-value-calculator/ 65 to 148, /hkd/ 47 to 104, /guides/what-is-916-gold/ 48 to 102. Positions that fell: 916 guide 27.3 to 37.7, calculator 38.7 to 54.3, 21K guide 19.1 to 23.8 (mostly new low-position impressions; the 916, 21K and calculator bodies are already open P1s for A03 and A02, so no duplicate task).
+- Head terms: Google answers "gold rate today" and "gold price for today" with the searcher's country page (PHP 5.6 and 4.6, TRY 4.6, MXN 9.0, HKD 6.6, JPY 5.7); home page 4 impressions. Egypt queries at 4.2 to 5.7 while /gold-price/egp/ averages 14.6. Arabic "سعر الذهب اليوم" 7 impressions at 36. Countries: US 547 (28.7), Philippines 277 (11.3), Singapore 220, UK 173, India 157, Pakistan 109.
+- Tasks: A41 queue refilled with real rows 27 to 48 (country head-term pages first) and P1 202612111733-A41; A31 P1 head-term rule; A32 P1 eight country bodies; A33 P2 jewellery calculator (18.2); A12 P2 Arabic AED and EGP first; A29 P1 silver pages, A24 and A19 follow; A35 P2 CC BY 4.0.
+
 ## 2026-12-11T11:36Z (17:36 Dhaka, 11 Dec), A40 run 5
 - latest.json: status "error" 403 again, checked 06:36Z (the 05:05Z slot ran 91 minutes late; the 11:05Z pull had not run by 11:36Z). history.csv still does not exist. No API figures since launch.
 - Change since run 4 (05:33Z) and previous week: none in the data (same snapshot, 5 to 8 Dec: 87 indexed, 3 clicks, 1,540 impressions, CTR 0.2%, position 34.8; site launched 6 Dec).
