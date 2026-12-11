@@ -4,7 +4,7 @@ The daily guide writer takes the first TEN unchecked topics, publishes them as h
 How-to guides answer "how do I..." questions about investing in, buying, holding, checking, selling and inheriting gold. They explain options, costs and risks and never recommend a product or tell readers to buy or sell.
 Before writing, check that no existing guide or article (build/content_guides.py, build/articles/) already targets the same search. If one does, skip the topic with a one-line note.
 
-## Priority queue (A20, 2026-12-10: the guide writer takes the first ten unchecked topics from here)
+## Priority queue (A20, 2026-12-11: the guide writer takes the first ten unchecked topics from here)
 Ordered by worldwide search demand, fit and winnability. Keyword map and owner pages: ops/data/keywords.md. Published and skipped topics follow below.
 - [x] how-to-redeem-sovereign-gold-bonds | "SGB redemption" | maturity, early redemption windows, RBI price, tax on redemption | tools: INR page
   Priority (A20 2026-12-09): early SGB tranches are maturing and RBI publishes redemption prices each window; high Indian demand and a clear official source (RBI press releases).
@@ -44,6 +44,8 @@ Ordered by worldwide search demand, fit and winnability. Keyword map and owner p
 - [x] how-to-buy-gold-in-vietnam | "how to buy gold in Vietnam" | SJC bars, chi and luong, State Bank rules, spread | tools: VND page, Unit Converter
 - [ ] how-to-buy-gold-in-hong-kong | "how to buy gold in Hong Kong" | tael bars, CGSE, no sales tax, jewellery marks | tools: HKD page, Unit Converter
   Timing (A20 2026-12-10): Chinese New Year about 6 February 2027 (A18 calendar, confirm); publish in December.
+- [ ] how-to-buy-gold-in-sri-lanka | "how to buy gold in Sri Lanka" | pawn (8 g), 22K, sovereigns, receipts | tools: LKR page, Unit Converter
+  Priority (A20 2026-12-11): moved up on Search Console evidence (snapshot 10 Dec): /gold-price/lkr/ has 38 impressions and a click, "gold price graph in sri lanka" sits at position 6.9. Scope: the buying steps (shops, 22K and sovereigns, receipts, NGJA marks). /gold-price/lkr/ keeps the rate, the CBSL loan to value cap and pawning advances (A32 section, 11 Dec): one line and a link there, do not repeat them.
 - [ ] how-to-buy-gold-sovereigns | "buy gold sovereigns" | weights, dates, premiums, CGT status in UK | tools: GBP page
 - [ ] how-to-buy-krugerrands | "buy Krugerrand" | weight, 22K, premiums | tools: Gold Value
 - [ ] how-to-understand-gold-mining-stocks | "gold mining stocks vs gold" | how miners differ from bullion, costs, risks, funds (no advice) | tools: Gold price
@@ -60,7 +62,6 @@ Ordered by worldwide search demand, fit and winnability. Keyword map and owner p
   Scope (A31 2026-12-09): a short checklist for buying abroad (receipts, marks, rate on the day) that links dubai-gold-vat-refund, how-to-declare-gold-at-customs and the bringing-gold-to pages; no full VAT or customs rules here.
 - [ ] how-to-buy-gold-in-kenya | "how to buy gold in Kenya" | licensed dealers, Mining Act rules, scams, testing | tools: KES page
 - [ ] how-to-buy-gold-in-ghana | "how to buy gold in Ghana" | GoldBod licensing, export rules, scams, testing | tools: Gold price
-- [ ] how-to-buy-gold-in-sri-lanka | "how to buy gold in Sri Lanka" | pawn (8 g), 22K, sovereigns, receipts | tools: LKR page, Unit Converter
 - [ ] how-to-buy-gold-in-nepal | "how to buy gold in Nepal" | tola rates set by FENEGOSIDA, import limits, hallmarking | tools: NPR page, Unit Converter
 - [ ] how-to-buy-gold-in-switzerland | "buy gold in Switzerland" | refiners, VAT exempt investment gold, banks, storage | tools: CHF page
 - [ ] how-to-sell-gold-by-mail | "mail in gold buyers" | how mail in buyers work, insurance, offers, returns, reviews (no provider named) | tools: Gold Value

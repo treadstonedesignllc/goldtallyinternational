@@ -1,10 +1,21 @@
 # Keyword map
 
-Owner: A20, Head of SEO (keyword strategy). Updated: 2026-12-10 (second edition: 15 pages of 10 December marked live, travel cluster, plans reordered).
+Owner: A20, Head of SEO (keyword strategy). Updated: 2026-12-11 (third edition: Search Console evidence, 15 pages of 11 December marked live, A31 scope decisions of 10 December, plans reordered).
 Rule: every target query has exactly one owner page. Before adding a plan line or a page, find its query here; if another page owns it, add the facts to that page instead (cannibalisation rules in ops/data/seo-roadmap.md). Clusters are the clusters in the roadmap (now including "Travelling with gold", A31 10 Dec). Cluster hubs under /guides/topics/ are navigation pages, never owner pages: no query is mapped to them; pillars keep the topic queries (A31, 9 Dec).
 
 Columns: query | intent | market | language | owner page | cluster | status | priority.
 Status: live, planned (plan slug), gap (no page and no plan line). Priority: P1 high demand and we can answer now, P2 solid, P3 long tail or seasonal.
+
+## Search Console evidence (snapshot 10 Dec, data 5 to 8 Dec; ops/data/gsc/snapshot-2026-12-10.md)
+First real figures; they outrank every public estimate below. 28 days: 3 clicks, 1,540 impressions, position 34.8, 575 queries.
+- Head terms already on page 1: "gold price for today" 41 impressions at 5.2, "gold rate today" 36 at 7.8, "today gold rate" 33 at 8.4, "gold price for today in usa" 11 at 9.0. Which URL ranks is unknown (owner item on the board); A31's head term rule holds until then.
+- "gold price today near tucson az" 85 impressions at 8.4: local "near me" intent we cannot serve with a page (no Tucson facts, a city page would be a doorway). No plan line; the USD page keeps it.
+- Price pages carry the impressions: SGD 122 (position 52.1), PHP 116 (7.8), USD 112 (14.0), HKD 47, LKR 38 with a click ("gold price graph in sri lanka" 6.9). Karat meaning pages next: "916 gold" 9.1, /guides/what-is-916-gold/ 48, 21K guide 35 with a click. Units: troy-ounce-vs-ounce 17 with a click.
+Effect on the queues (11 Dec): karat meaning and unit pages lead CONTENT_PLAN.md (A31 top five, then mithqal-to-grams); how-to-buy-gold-in-sri-lanka moved to second in GUIDES_PLAN.md; country selling pages kept together.
+
+## Demand evidence added 2026-12-11
+- RankHero global monthly estimates (Etsy-focused site, indicative only): "585 gold" 33,100 (updated 1 Aug 2026), "gold 585" 9,900 (24 Nov 2026), "9 karat gold" 9,900 (29 Jul 2026), "9ct rose gold" 260. https://www.rankhero.com/keywords/585-gold https://www.rankhero.com/keywords/gold-585 https://www.rankhero.com/keywords/9-karat-gold
+- Türkiye: Hürriyet Bigpara keeps topic pages for the most searched gold forms: "gram altın kaç TL", "çeyrek altın ne kadar", "ata altın", "ons altın", "Kapalıçarşı", "kuyumcu altın fiyatları". https://bigpara.hurriyet.com.tr/haberleri/ceyrek-altin-ne-kadar https://bigpara.hurriyet.com.tr/haberleri/gram-altin-kac-tl
 
 ## Demand evidence (2026-12-09)
 No Search Console figures yet (CEO log). Demand is estimated from public sources and ranked in tiers, not exact volumes:
@@ -58,6 +69,15 @@ Head terms ("gold rate today", "gold price today") are owned by /gold-price/ and
 | KDM gold, 916 gold meaning, 22K916 | /guides/what-is-916-gold/ | KDM already covered there; no KDM page |
 | gold karat chart, 999 750 585 375 meaning (chart) | /guides/gold-karats-explained/ | single marks may have their own page (916 live, 585 planned) |
 
+## Owner decisions of 10 December (A31 fourth plan sweep)
+| Query | Owner page | Note |
+|---|---|---|
+| gold price in Lagos | /gold-price/ngn/ (country section, A32) | gold-price-in-lagos-today only with named Lagos markets and a sourced local rate; buyers, tests, scams stay on /guides/how-to-buy-gold-in-nigeria/ |
+| gold price in Jeddah, gold price in Riyadh | gold-rate-in-jeddah-today, gold-rate-in-riyadh-today (planned) | city and named markets only; 21K per gram on /gold-price/sar/, VAT and marks on /guides/how-to-buy-gold-in-saudi-arabia/; write one if both cannot be distinct |
+| why is gold cheaper in some countries | why-gold-prices-differ-by-country (planned) | Dubai question stays on /guides/is-gold-cheaper-in-dubai/ |
+| Egyptian gold pound | egyptian-gold-pound (planned) | /guides/how-to-buy-gold-in-egypt/ gives it one line and a link |
+| Thai gold baht weight | thai-gold-baht-weight (planned) | how-to-buy-gold-in-thailand (planned) owns buying and links here |
+
 ## Tools (live)
 | Query | Owner page | Pri |
 |---|---|---|
@@ -72,7 +92,7 @@ Head terms ("gold rate today", "gold price today") are owned by /gold-price/ and
 | Query | Intent | Market | Owner page | Cluster | Pri |
 |---|---|---|---|---|---|
 | how much gold can I bring to India, gold limit from Dubai to India | rules | IN, Gulf | /guides/bringing-gold-to-india-from-abroad/ | Travelling with gold | P1 |
-| how much gold can I take from Dubai | rules | AE, world | /guides/dubai-gold-customs-allowance/ (cluster pillar until how-to-declare-gold-at-customs ships) | Travelling with gold | P1 |
+| how much gold can I take from Dubai | rules | AE, world | /guides/dubai-gold-customs-allowance/ (links up to the pillar how-to-declare-gold-at-customs) | Travelling with gold | P1 |
 | gold allowance Bangladesh airport | rules | BD, Gulf | /guides/bringing-gold-to-bangladesh/ | Travelling with gold | P1 |
 | gold allowance Pakistan airport | rules | PK, Gulf | /guides/bringing-gold-to-pakistan/ | Travelling with gold | P2 |
 | is 10k gold real, is 10k gold worth anything | info | US, CA | /guides/10k-gold-worth/ (price query stays on /gold-price/10k/) | Karats and purity | P1 |
@@ -87,37 +107,45 @@ Head terms ("gold rate today", "gold price today") are owned by /gold-price/ and
 | capital gains tax on gold UK | rules | GB | /guides/how-to-pay-tax-on-selling-gold-in-the-uk/ | Selling | P2 |
 | jewellery gold scheme | info | IN | /guides/how-to-buy-gold-in-instalments/ (savings plan query stays on how-to-start-a-gold-savings-plan; checked by A31) | Buying gold | P2 |
 
-## Planned topics in queue order (top of each plan, 10 December)
+## Published 11 December (live)
+| Query | Intent | Market | Owner page | Cluster | Pri |
+|---|---|---|---|---|---|
+| zakat on silver, silver nisab | rules | world | /guides/zakat-on-silver/ | Zakat | P1 (Ramadan) |
+| scrap gold price, what is scrap gold | info | US, UK | /guides/scrap-gold-explained/ (per gram prices stay on karat pages) | Selling | P1 |
+| white gold vs yellow gold | info | world | /guides/white-gold-vs-yellow-gold/ | Karats and purity | P1 |
+| how to clean gold jewelry | how-to | world | /guides/how-to-clean-gold-jewellery/ | Storing | P1 |
+| is gold magnetic, magnet test for gold | info | world | /guides/magnet-test-for-gold/ | Hallmarks and testing | P1 |
+| declare gold at airport, gold customs declaration | how-to | world | /guides/how-to-declare-gold-at-customs/ (cluster pillar) | Travelling with gold | P1 |
+| is gold investment halal | rules | world | /guides/is-gold-investment-halal/ | Zakat | P1 (Ramadan) |
+| zakat on jewellery shop stock | rules | world | /guides/how-to-pay-zakat-on-gold-business-stock/ | Zakat | P2 (Ramadan) |
+| sell gold UK | how-to | GB | /guides/how-to-sell-gold-in-the-uk/ | Selling | P2 |
+| do gold dealers report to IRS | rules | US | /guides/how-to-know-when-gold-dealers-report-to-the-irs/ | Selling | P2 |
+| sell gold USA | how-to | US | /guides/how-to-sell-gold-in-the-usa/ | Selling | P2 |
+| fake gold coins | how-to | world | /guides/how-to-spot-fake-gold-coins/ | Hallmarks and testing | P2 |
+| how to buy gold in Egypt, Philippines, Vietnam | how-to | EG, PH, VN | /guides/how-to-buy-gold-in-egypt/, -the-philippines/, -vietnam/ | Buying gold | P2 |
+A31 swept all 15 on 11 Dec: no cannibalisation (ops/data/seo-A31.md).
+
+## Planned topics in queue order (top of each plan, 11 December)
 | Query | Intent | Market | Owner (plan slug) | Cluster | Pri |
 |---|---|---|---|---|---|
-| zakat on silver, silver nisab | rules | world | zakat-on-silver | Zakat | P1 (Ramadan) |
-| scrap gold price, what is scrap gold | info | US, UK | scrap-gold-explained | Selling | P1 |
-| white gold vs yellow gold | info | world | white-gold-vs-yellow-gold | Karats and purity | P1 |
-| how to clean gold jewelry | how-to | world | how-to-clean-gold-jewellery | Storing | P1 |
-| is gold magnetic, magnet test for gold | info | world | magnet-test-for-gold | Hallmarks and testing | P1 |
-| sell gold in India | how-to | IN | selling-gold-in-india | Selling | P1 |
-| 1 vori gold in gram, tola and vori difference | conversion | BD | vori-to-gram | Units | P1 |
 | gold price history | data | world | gold-price-history-explained | How the price works | P1 (new year) |
+| 585 gold meaning, is 585 gold real | info | EU, TR, Gulf, world | what-is-585-gold | Karats and purity | P1 (33,100 a month, RankHero) |
+| 1 vori gold in gram, tola and vori difference | conversion | BD | vori-to-gram | Units | P1 |
+| sell gold in India | how-to | IN | selling-gold-in-india | Selling | P1 |
+| 9ct gold, 9 karat gold | info | UK, AU | 9k-gold-explained | Karats and purity | P1 |
+| mithqal to grams | conversion | Gulf, world | mithqal-to-grams | Units | P2 (Ramadan) |
 | VAT refund on gold Dubai | rules | AE | dubai-gold-vat-refund | Travelling with gold | P2 |
 | how much is a gold ring worth | value | world | how-much-is-a-gold-ring-worth | Jewellery | P2 |
 | sell gold in Dubai | how-to | AE | selling-gold-in-dubai | Selling | P2 |
-| mithqal to grams | conversion | Gulf, world | mithqal-to-grams | Units | P2 (Ramadan) |
+| sell gold in Bangladesh | how-to | BD | selling-gold-in-bangladesh | Selling | P2 |
 | what is rose gold | info | world | rose-gold-explained | Karats and purity | P2 |
 | 14K stamp meaning, 14KP | info | US | us-gold-jewellery-marks | Hallmarks and testing | P2 |
-| 585 gold meaning | info | EU, TR, Gulf | what-is-585-gold | Karats and purity | P2 |
-| sell gold in Bangladesh | how-to | BD | selling-gold-in-bangladesh | Selling | P2 |
-| 9ct gold | info | UK, AU | 9k-gold-explained | Karats and purity | P2 |
 | carat vs karat | info | world | carat-vs-karat | Karats and purity | P2 |
 | how gold loans work, gold loan per gram | info | IN | pawning-gold-explained | Selling | P2 |
 | dental gold value | value | US | dental-gold-value | Selling | P2 |
-| declare gold at airport | how-to | world | how-to-declare-gold-at-customs (cluster pillar) | Travelling with gold | P1 |
-| is gold investment halal | rules | world | is-gold-investment-halal | Zakat | P1 (Ramadan) |
-| zakat on jewellery shop stock | rules | world | how-to-pay-zakat-on-gold-business-stock | Zakat | P2 (Ramadan) |
-| sell gold UK | how-to | GB | how-to-sell-gold-in-the-uk | Selling | P2 |
-| do gold dealers report to IRS | rules | US | how-to-know-when-gold-dealers-report-to-the-irs | Selling | P2 (US tax year end) |
-| sell gold USA | how-to | US | how-to-sell-gold-in-the-usa (new 10 Dec) | Selling | P2 |
-| fake gold coins | how-to | world | how-to-spot-fake-gold-coins | Hallmarks and testing | P2 |
-| how to buy gold in Egypt, Philippines, Vietnam, Hong Kong | how-to | EG, PH, VN, HK | how-to-buy-gold-in-<country> | Buying gold | P2 (HK before Chinese New Year) |
+| how to buy gold in Hong Kong | how-to | HK | how-to-buy-gold-in-hong-kong | Buying gold | P2 (Chinese New Year) |
+| how to buy gold in Sri Lanka | how-to | LK | how-to-buy-gold-in-sri-lanka (rate, LTV cap and pawning stay on /gold-price/lkr/) | Buying gold | P2 |
+| buy gold sovereigns | how-to | GB | how-to-buy-gold-sovereigns | Buying gold | P2 |
 | moving abroad with gold | how-to | world | how-to-move-gold-when-relocating-abroad | Travelling with gold | P3 |
 | buying gold abroad | how-to | world | how-to-buy-gold-during-travel | Travelling with gold | P3 |
 All other unchecked plan lines keep the query written on their plan line as their owner query.
@@ -134,7 +162,7 @@ Local query forms and their one owner page (from the A32 market map, ops/data/se
 | Qatar, Kuwait, Oman, Bahrain | gold rate in <country> | currency pages | Doha (Gold Souq) and Muscat (Muttrah) city pages planned as city intent only |
 | Malaysia | harga emas hari ini, emas 916, emas 999, upah | /gold-price/myr/ | Kuala Lumpur page planned; Malay keyword list with A12 |
 | Singapore | gold price Singapore, 916 gold price | /gold-price/sgd/ | none |
-| Türkiye | gram altın, çeyrek altın, 22 ayar, Kapalıçarşı altın | /gold-price/try/; Istanbul Grand Bazaar page planned | Turkish keyword list with A12 |
+| Türkiye | gram altın, gram altın kaç TL, çeyrek altın ne kadar, ata altın, ons altın, 22 ayar, Kapalıçarşı altın | /gold-price/try/; Istanbul Grand Bazaar page planned | Turkish keyword list with A12 |
 | Egypt | 21 karat gold price, gold pound (geneh dahab), masna'eya | /gold-price/egp/; egyptian-gold-pound and Cairo page planned | Arabic keyword list with A12 |
 | Nigeria, Kenya, Ghana | gold price per gram in naira, shillings, cedis | /gold-price/ngn/, /kes/; how-to-buy-gold-in-ghana planned | thin currency pages: country sections due (A32) |
 | Thailand, Vietnam, Hong Kong | baht gold, SJC gold, chuk kam, tael | /gold-price/thb/, /vnd/ is missing, /gold-price/hkd/; unit pages planned | no VND price page exists: flag to A29 if Vietnam demand is confirmed |
