@@ -1,5 +1,5 @@
 """Live price hub and per-currency price pages."""
-from registry import page, DOMAIN, BRAND, tool_grid, placeholder_rows, REF, ref_stamp, ref_karat_g, money_ref, OZT_G, TOLA_G, ref_has
+from registry import page, DOMAIN, BRAND, tool_grid, placeholder_rows, REF, REF_FX, ref_stamp, ref_karat_g, money_ref, OZT_G, TOLA_G, ref_has
 import art, ui
 import os, re
 
@@ -71,7 +71,7 @@ CUR_PAGES = [
      [("What is the 22K gold rate in Dubai today?", "The table on this page shows the latest Dubai Jewellery Group rate we hold for 24K, 22K, 21K and 18K, with its date. The board above shows the live world price per gram in dirhams, which excludes VAT and shop margins."),
       ("Who sets the gold rate in Dubai?", "The Dubai Gold and Jewellery Group publishes suggested daily retail rates per gram for each karat, and most Dubai jewellers display them. Making charges and 5% VAT are added on top."),
       ("Is gold cheaper in Dubai than in India?", "Often, because of lower tax and no Indian customs duty, but customs allowances at home, exchange rates and making charges can change the result. Compare the two with the <a href='/tools/dubai-vs-home-gold-price/'>Dubai vs Home tool</a>, and check the <a href='/guides/dubai-gold-customs-allowance/'>customs allowance for gold bought in Dubai</a> before you fly.")]),
-    ("sar", "SAR", "Saudi riyals", "Gold price in Saudi Arabia today (SAR)", "Gold price in Saudi Arabia today",
+    ("sar", "SAR", "Saudi riyals", "Gold Price in Saudi Arabia Today: 21K, 22K, 24K per Gram", "Gold price in Saudi Arabia today: 21K, 22K and 24K per gram",
      "Gold per gram in Saudi riyals for 24K, 22K, 21K and 18K, with per ounce, tola and kilo prices and history.",
      ["21K is the most popular jewellery karat in Saudi Arabia, followed by 18K and 22K, and gold is priced per gram for each karat. The riyal is pegged to the US dollar at 3.75, so the riyal price moves with the dollar spot price.",
       "A shop's price is the weight multiplied by the day's rate for that karat, plus a making charge, plus VAT. Making charges are often quoted per gram, so ask for them as a separate figure and compare shops.",
@@ -704,7 +704,35 @@ def _hkd_block():
             f'<p>For other units, see <a href="/guides/gold-weight-units-around-the-world/">gold weight units around the world</a>. For prices in mainland China, where the market tael is 50 g and gold is quoted per gram, see the <a href="/gold-price/cny/">gold price in China today</a>, and for pure gold in every currency, the <a href="/gold-price/24k/">24K gold price</a>.</p>')
 
 
-EXTRA = {"usd": _usd_block, "bdt": _bajus_block, "inr": lambda: _national_block("inr"), "pkr": lambda: _national_block("pkr"), "aed": lambda: _national_block("aed"), "try": _try_block, "cad": _cad_block, "aud": _aud_block, "sgd": _sgd_block, "myr": _myr_block, "egp": _egp_block, "ngn": _ngn_block, "php": _php_block, "idr": _idr_block, "lkr": _lkr_block, "hkd": _hkd_block}
+def _sar_block():
+    """Dated riyal figures per gram by karat and a worked Saudi jewellery bill, from the reference price (A41, 11 Dec, queue row 19)."""
+    if not ref_has("SAR"):
+        return ""
+    d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+    m = lambda v: money_ref(v, "SAR")
+    rows = "".join(f'<tr><th scope="row">{k}K ({mk})</th><td>{m(ref_karat_g(k))}</td><td>{m(ref_karat_g(k) * 10)}</td><td>{m(ref_karat_g(k) * OZT_G)}</td></tr>'
+                   for k, mk in ((24, "999"), (22, "916"), (21, "875"), (18, "750")))
+    r = REF_FX["rates"]["SAR"]
+    sar = lambda v: f"SAR {v:,.2f}"
+    g21 = ref_karat_g(21) * r
+    gold, make = 20 * g21, 20 * 20.0
+    vat = (gold + make) * 0.15
+    return (f'<h2 id="sar-karat-table">Gold price per gram in Saudi riyals by karat</h2>'
+            f'<p>These figures use the last reported spot price ({d}), converted at the fixed rate of 3.75 riyals to the dollar. They are the gold value only: a jeweller adds a making charge and 15% VAT, and a buyer of used gold pays less. The board above shows the same figures live.</p>'
+            f'<div class="tbl-wrap"><table class="tbl"><caption>Spot-based gold value in SAR at the last reported price</caption><thead><tr><th scope="col">Karat (mark)</th><th scope="col">Per gram</th><th scope="col">Per 10 grams</th><th scope="col">Per troy ounce</th></tr></thead><tbody>{rows}</tbody></table></div>'
+            f'<h2>How a Saudi jewellery bill is worked out</h2>'
+            f'<p>Example figures only. For a 20 g 21K bracelet at the price above, with a making charge of SAR 20 per gram chosen for illustration:</p>'
+            f'<div class="tbl-wrap"><table class="tbl"><caption>Example 21K bill in SAR (illustration, not a shop quote)</caption><thead><tr><th scope="col">Line</th><th scope="col">Working</th><th scope="col">Amount</th></tr></thead><tbody>'
+            f'<tr><th scope="row">Gold value</th><td>20 g × {sar(g21)}</td><td>{sar(gold)}</td></tr>'
+            f'<tr><th scope="row">Making charge</th><td>20 g × SAR 20.00</td><td>{sar(make)}</td></tr>'
+            f'<tr><th scope="row">VAT at 15%</th><td>15% of gold and making charge</td><td>{sar(vat)}</td></tr>'
+            f'<tr><th scope="row">Total</th><td></td><td>{sar(gold + make + vat)}</td></tr></tbody></table></div>'
+            f'<p>Shops set their own making charges, so ask for the gold rate, the making charge and VAT as separate lines and compare them. The <a href="/guides/gold-making-charges-explained/">gold making charges guide</a> explains how they are quoted, '
+            f'<a href="/guides/21k-gold-explained/">21K gold explained</a> covers the 875 mark, and the <a href="/gold-price/21k/">21K gold price</a> page shows 21K in every currency. '
+            f'To compare a Saudi price with Dubai or your home country, use the <a href="/tools/dubai-vs-home-gold-price/">Dubai vs home calculator</a>.</p>')
+
+
+EXTRA = {"usd": _usd_block, "bdt": _bajus_block, "inr": lambda: _national_block("inr"), "pkr": lambda: _national_block("pkr"), "aed": lambda: _national_block("aed"), "try": _try_block, "cad": _cad_block, "aud": _aud_block, "sgd": _sgd_block, "myr": _myr_block, "egp": _egp_block, "ngn": _ngn_block, "php": _php_block, "idr": _idr_block, "lkr": _lkr_block, "hkd": _hkd_block, "sar": _sar_block}
 
 
 UNITS = {"bdt": "gram and vori", "inr": "gram and 10 grams", "pkr": "tola and 10 grams", "npr": "tola and 10 grams",
@@ -729,6 +757,7 @@ NAT_DESC = {
     "lkr": "Gold price in Sri Lanka today per pawn (8 g sovereign) and per gram in rupees for 24K, 22K, 21K and 18K, with a price graph and Sea Street rates.",
     "hkd": "Gold price in Hong Kong today per tael (37.429 g) and per gram in HKD for 24K chuk kam, 22K and 18K, with the gold marks and a price graph.",
     "idr": "Harga emas hari ini: live gold price in Indonesia per gram in rupiah, Antam Logam Mulia, VAT on jewellery under PMK 48/2023 and PPh 22 rules.",
+    "sar": "Gold price in Saudi Arabia today per gram in riyals for 21K, 22K, 24K and 18K, dated, with 15% VAT, making charges and a worked jewellery bill.",
     "aed": "Gold rate in Dubai today: the dated Dubai Gold and Jewellery Group rate per gram and tola for 24K, 22K, 21K and 18K, with VAT, making charges and live price.",
 }
 
@@ -803,6 +832,18 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
                     ("What is the 10 gram gold rate in Pakistan?",
                      f"At the {when} sarafa rate, 10 grams of 24K gold is {m(g['24'] * 10)} and 10 grams of 22K is {m(g['22'] * 10)}, before making charges and the 3% sales tax on locally made jewellery.")] + [f for f in faqs if f[0] != "What is the gold rate per tola in Pakistan today?"]
             fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
+    if slug == "sar" and ref_has("SAR"):
+        # Answer-first dated lede for "gold price in Saudi Arabia today" and 21K per gram (A41, 11 Dec, queue row 19)
+        d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+        m = lambda v: money_ref(v, "SAR")
+        lede = (f"<strong>Gold price in Saudi Arabia today: at the last reported price ({d}), 21K gold was {m(ref_karat_g(21))} per gram, "
+                f"22K {m(ref_karat_g(22))} and 24K {m(ref_karat_g(24))}, before 15% VAT and making charges.</strong> "
+                "The board below updates live with the time of each price. The riyal is pegged at 3.75 to the US dollar, so these figures follow the dollar spot price; "
+                "the <a href='#sar-karat-table'>karat table</a> gives 10 grams and ounces, and a worked jewellery bill shows what a shop adds.")
+        faqs = [("What is the 21K gold price per gram in Saudi Arabia today?",
+                 f"At the last reported price ({d}), 21K gold (875) was {m(ref_karat_g(21))} per gram and {m(ref_karat_g(21) * 10)} per 10 grams, the gold value only. "
+                 "A jeweller adds a making charge and 15% VAT, so the shop price is higher. The board on this page shows the live figure.")] + faqs
+        fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     if code == "USD" and REF:
         # Answer-first dated lede for "gold price today in the USA" and "gold price for today" (A33, 11 Dec, task 202612101734)
         d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
