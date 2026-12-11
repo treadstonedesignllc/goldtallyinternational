@@ -1,0 +1,14 @@
+{
+ "_note": "Pexels search words per guide. Keys: a guide slug (exact) or a kind (fallback). A14 refines slugs whose picture does not fit; delete the slug's entry in article_images.json to fetch a new one.",
+ "_kinds": {
+  "chain": "gold chain necklace",
+  "karat": "gold jewelry closeup",
+  "mark": "gold ring macro",
+  "tola": "gold bars",
+  "bill": "jewelry store",
+  "zakat": "gold coins",
+  "dubai": "dubai gold souk",
+  "sell": "gold jewelry scale"
+ },
+ "_default": "gold jewelry"
+}

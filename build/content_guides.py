@@ -2,6 +2,10 @@
 from registry import page, DOMAIN, AUTHOR, BRAND, COMPANY, TODAY, ORG_REF
 from figs import g, money, melt, TOLA, OZT, SPOT, SILVER
 import art
+import json as _json, os as _os_img
+_IMG_PATH = _os_img.path.join(_os_img.path.dirname(__file__), "data", "article_images.json")
+_STATIC = _os_img.path.join(_os_img.path.dirname(__file__), "..", "src", "static")
+IMAGES = _json.load(open(_IMG_PATH)) if _os_img.path.exists(_IMG_PATH) else {}
 
 EX = (f'<p class="callout">Worked examples in this guide use an <strong>example</strong> spot price of {money(SPOT)} per troy ounce, '
       f'which is {money(g())} per gram of pure gold. They show the method. For today\'s figures, use the calculator linked in each section.</p>')
@@ -61,6 +65,29 @@ def _answer_first(body):
     return rest[:m.end()] + "\n" + EX + rest[m.end():]
 
 
+def _img(slug):
+    i = IMAGES.get(slug)
+    if i and _os_img.path.exists(_os_img.path.join(_STATIC, i["file"].lstrip("/"))):
+        return i
+    return None
+
+
+def _image_url(slug):
+    i = _img(slug)
+    return DOMAIN + i["file"] if i else DOMAIN + "/assets/img/og-default.png"
+
+
+def _hero_art(slug, kind):
+    from html import escape as _e
+    i = _img(slug)
+    if not i:
+        return '<div class="art">' + art.art_guide(kind).replace('class=""', 'class="" style="border-radius:16px;background:#0F0E0C"') + '</div>'
+    return ('<figure class="art guide-photo" style="margin:0"><img src="' + i["file"] + '" alt="' + _e(i["alt"]) +
+            '" width="1200" height="675" fetchpriority="high" decoding="async" style="width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:16px;display:block">'
+            '<figcaption class="muted small" style="margin-top:6px">Photo: <a href="' + _e(i["photographer_url"]) + '" rel="noopener nofollow">' + _e(i["photographer"]) +
+            '</a> on <a href="' + _e(i["pexels_url"]) + '" rel="noopener nofollow">Pexels</a></figcaption></figure>')
+
+
 def guide(slug, title, seo, desc, kind, minutes, body, faqs=None, tools=None, keyfigs=None, howto=None, date=None, updated=None, cat="article",
           sources=None, corrections=None):
     """sources: [(label, url or None), ...] primary sources, shown as a linked list and as Article citation schema.
@@ -75,7 +102,7 @@ def guide(slug, title, seo, desc, kind, minutes, body, faqs=None, tools=None, ke
     schema = [{"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc,
                "author": {"@type": "Organization", "name": AUTHOR, "url": DOMAIN + "/editorial-policy/", "parentOrganization": {"@id": ORG_REF["@id"]}},
                "publisher": ORG_REF,
-               "datePublished": pub, "dateModified": mod, "mainEntityOfPage": DOMAIN + path, "image": DOMAIN + "/assets/img/og-default.png"}]
+               "datePublished": pub, "dateModified": mod, "mainEntityOfPage": DOMAIN + path, "image": _image_url(slug)}]
     from html import escape as _esc
     src_html = ""
     if sources:
@@ -111,7 +138,7 @@ def guide(slug, title, seo, desc, kind, minutes, body, faqs=None, tools=None, ke
     kf = "".join(f'<div class="lbl">{a}</div><div class="v">{b}</div>' for a, b in (keyfigs or []))
     body_html = f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>{title}</h1><p class="lede">{desc}</p>
 <div class="byline"><span>By <b>{AUTHOR}</b></span>{dates}<span>Reviewed against our <a href="/methodology/">methodology</a></span><span>{minutes} min read</span></div></div>
-<div class="art">{art.art_guide(kind).replace('class=""', 'class="" style="border-radius:16px;background:#0F0E0C"')}</div></div></section>
+{_hero_art(slug, kind)}</div></section>
 <section class="band"><div class="wrap layout"><article class="prose"{" data-daily" if date else ""}>{body}{{KEEP:{slug}}}{faq_html}{src_html}{cor_html}
 <p class="muted small mt2">This guide is general information, not financial, tax or religious advice. Read our <a href="/disclosures/">disclosures</a> and <a href="/editorial-policy/">editorial policy</a>.</p></article>
 <aside class="aside">{('<div class="keyfig">' + kf + '</div>') if kf else ''}<div class="card"><h2>Tools for this guide</h2><ul>{tl}</ul></div>

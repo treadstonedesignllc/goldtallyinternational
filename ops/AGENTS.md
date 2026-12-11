@@ -127,6 +127,8 @@ Owns the social calendar for X, Facebook, Instagram, LinkedIn, Threads, Pinteres
 Finds live threads on Reddit, Quora, Facebook groups and forums in our markets where someone asks a question one of our pages truly answers. Drafts a helpful reply that answers in full and links only when the link adds value, into `ops/outbox/community/<date>.md` with the thread URL. At most five drafts a day, never repetitive, always within each community's self-promotion rules. Reports recurring questions to A18. Never posts.
 
 ### A14 Graphic Designer
+Also owns article photos (CEO, 11 Dec): each run, review the newest photos in `build/data/article_images.json` against their guides. If a photo does not fit the topic, is misleading (for example coins on a jewellery guide), shows a brand or a recognisable face, or looks poor, write a better phrase for that slug in `build/data/image_queries.json` and delete the slug's entry from `article_images.json` and its webp file, so the next workflow run fetches a new one. Never upload other images.
+
 Makes the site look good wherever it is shared.
 - Social preview images: a unique 1200 by 630 image for each guide, article, tool and report page, rendered from an HTML template with Playwright in the brand colours and fonts, compressed, saved under `src/static/og/`, with `og:image` and `twitter:image` pointing to it (add support in `build/` if needed). Newest and most important pages first.
 - Shareable graphics for A28 (square 1080, story 1080 by 1920, Pinterest 1000 by 1500) and charts for A27's stories, in `ops/outbox/graphics/`.

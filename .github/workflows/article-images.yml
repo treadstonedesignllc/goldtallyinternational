@@ -1,0 +1,42 @@
+# Adds a Pexels photo to every guide that has none (CEO, 11 Dec 2026). The key lives only in the GitHub secret
+# PEXELS_API_KEY; agents never see it. Runs daily before the 12 PM Dhaka deploy, and on demand.
+name: Article images
+
+on:
+  schedule:
+    - cron: "17 5 * * *"   # 11:17 Dhaka
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: article-images
+  cancel-in-progress: false
+
+jobs:
+  images:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q pillow
+      - name: Fetch, build, commit and push
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+        run: |
+          git config user.name "Gold Tally Images"; git config user.email "images@goldtallyinternational.com"
+          for i in 1 2 3; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 tools/pexels_images.py
+            if [ -z "$(git status --porcelain build/data src/static/img)" ]; then echo "No new images"; exit 0; fi
+            python3 build/build.py >/dev/null && python3 tools/check.py
+            git add build/data src/static/img dist/site
+            git commit -qm "A14 Article images from Pexels: $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push -q origin HEAD:main && exit 0
+            sleep 15
+          done
+          exit 1

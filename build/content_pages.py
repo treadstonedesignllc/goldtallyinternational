@@ -37,13 +37,17 @@ simple("/about/", "About Gold Tally International", "Gold Tally International is
 <li><strong>Corrections in the open.</strong> When we correct a fact, figure or calculation, the guide carries a dated note saying what changed.</li>
 <li><strong>Example prices labelled.</strong> Worked examples use a fixed example price, marked as an example, so the method can be checked by hand; live prices are on the price pages.</li></ul>
 <p>The full rules are in our <a href="/editorial-policy/">editorial policy</a>, including <a href="/editorial-policy/#sources">how we choose sources</a> and <a href="/editorial-policy/#corrections">how to report an error</a>. Where every price and constant comes from is set out in <a href="/methodology/">methodology and sources</a>, and the standard units and purities we use are collected, with their sources, in <a href="/guides/gold-facts-and-figures/">gold facts and figures</a>.</p>
+<h2>Who runs Gold Tally International</h2>
+<p>Gold Tally International was founded by <strong>Martin</strong>, who runs it as founder and publisher. Martin sets what the site covers and the standards in our editorial policy, and is responsible for the site as a whole. Questions for him can be sent through the <a href="/contact/">contact page</a>.</p>
 <h2>Who owns Gold Tally International</h2>
 <p>Gold Tally International is owned and operated by <a href="{COMPANY_URL}" rel="noopener">{COMPANY}</a>, a digital asset holding company based in Dubai, United Arab Emirates. For more than five years the company has built, operated and held online assets: free tools, trusted guides and the audiences around them. Gold Tally International is its first complete digital ecosystem, and all its domains and accounts are owned by the company.</p>
 <h2>Get in touch</h2>
 <p>Questions, corrections and partnership enquiries are welcome through our <a href="/contact/">contact page</a> or by email at {EMAIL}.</p>''',
        art.hero_bars(), nav="about", aside=POLICY_ASIDE, priority="0.6",
        schema=[{"@context": "https://schema.org", "@type": "AboutPage", "name": "About Gold Tally International", "url": DOMAIN + "/about/",
-                "mainEntity": {"@id": ORG_ID}, "publisher": {"@id": ORG_ID}}, org_node()])
+                "mainEntity": {"@id": ORG_ID}, "publisher": {"@id": ORG_ID}},
+               {"@context": "https://schema.org", "@type": "Person", "@id": DOMAIN + "/about/#martin", "name": "Martin",
+                "jobTitle": "Founder and publisher", "worksFor": {"@id": ORG_ID}, "url": DOMAIN + "/about/"}, org_node()])
 
 simple("/editorial-policy/", "Editorial policy", "How Gold Tally International researches, writes, checks and corrects its gold guides and tools, and how we stay independent of advertisers.",
        "Editorial policy", "How we research, write, check and correct everything on Gold Tally International.",
