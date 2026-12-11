@@ -38,5 +38,16 @@ for f in glob.glob("**/*.html", recursive=True):
             n_src = len(set(re.findall(r'href="(https?://[^"]+)"', src_m.group(1)))) if src_m else 0
             if n_src < 2: fails.append(f"{f}: needs guide(sources=[...]) with 2+ linked primary sources, has {n_src}")
         if re.search(r"\b(delve|game[- ]changer|in today's world|unlock the|navigate the world|buy now)\b", body, re.I): fails.append(f"{f}: banned phrase")
+# BAJUS history drift (A24, task from A35): the history must include the rate the vault shows
+try:
+    _hist = json.load(open("data/bajus-history.json"))["rows"]
+    _bd = json.load(open("data/local-rates.json"))["BD"]
+    _last = max(_hist, key=lambda r: r["effective"])
+    if _last["effective"] < _bd["announced"]:
+        fails.append(f"data/bajus-history.json: latest row {_last['effective']} is older than BD announced {_bd['announced']} in local-rates.json")
+    elif abs(round(_last["k22"] / 11.664) - _bd["gold"]["22"]) > 1:
+        fails.append(f"data/bajus-history.json: last 22K Tk {_last['k22']} per bhori is Tk {round(_last['k22'] / 11.664)} per gram, local-rates.json BD 22K is Tk {_bd['gold']['22']}")
+except Exception as e:
+    fails.append(f"BAJUS history drift check could not run: {e}")
 print("\n".join(fails) if fails else "ALL CHECKS PASS")
 sys.exit(1 if fails else 0)
