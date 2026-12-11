@@ -1,0 +1,272 @@
+{
+  "updated": "2026-12-11T06:21:00Z",
+  "price_note": "Spot gold was at $3,670.90 an ounce in early Asian trading on Friday 11 December, after falling about 4% on Thursday to around $3,683.56, its biggest one-day drop since September, Saxo reported.",
+  "fundamental": {
+    "score": -0.73,
+    "confidence": "Medium"
+  },
+  "headline": "Gold steadies near $3,671 in Asia after its biggest one-day drop since September",
+  "summary": "Spot gold was near $3,670.90 an ounce in early Asian trading on Friday after falling about 4% on Thursday, its biggest one-day drop since September, Saxo reported. The pressure comes from the Fed's rate rise on 9 December and its signal of more rises in 2027, a 0.9% jump in the dollar index on Thursday and heavy selling in stock markets. Global gold ETFs also lost US$1.6bn in November, ending a four-month run of inflows, the World Gold Council reported. Support comes from central banks, which bought a net 40 tonnes in October, and from tension over Iran, while the Senate votes on Friday on a bill to keep the US government funded. Bearish weight is 7 and bullish weight 3 out of 11, a reading of -0.73 with medium confidence.",
+  "factors": [
+    {
+      "name": "US interest rates",
+      "direction": "bearish",
+      "weight": 3,
+      "detail": "The Fed raised its policy rate by a quarter point to a range of 4.00% to 4.25% on 9 December and signalled more rises in 2027, The Nation reported, quoting TD Securities: \"For now, we're certainly pricing in two more hikes.\" The 10-year Treasury yield rose as high as 4.99% on Thursday before easing to about 4.93%, Saxo reported. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
+      "source": {
+        "title": "The Nation (Thailand): Spot gold falls 3.3% on December 10 as US dollar strengthens",
+        "url": "https://www.nationthailand.com/business/trading-investment/40074503"
+      }
+    },
+    {
+      "name": "US dollar",
+      "direction": "bearish",
+      "weight": 2,
+      "detail": "The dollar spot index rose 0.9% on Thursday 10 December, its biggest gain since March, and the dollar gained against all nine other G10 currencies after the US inflation report, Saxo reported. A stronger dollar makes gold more expensive for buyers paying in other currencies.",
+      "source": {
+        "title": "Saxo: Asia Market Quick Take, 11 December 2026",
+        "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--11-december-2026-11122026"
+      }
+    },
+    {
+      "name": "Stock market sell-off",
+      "direction": "bearish",
+      "weight": 1,
+      "detail": "The S&P 500 fell 2.9% to 7,046.57 and the Nasdaq 100 3.2% on Thursday, and South Korea's Kospi fell 4.1%, Saxo reported. In sharp sell-offs some holders sell gold to raise cash, which can weigh on the price.",
+      "source": {
+        "title": "Saxo: Asia Market Quick Take, 11 December 2026",
+        "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--11-december-2026-11122026"
+      }
+    },
+    {
+      "name": "Gold ETF flows",
+      "direction": "bearish",
+      "weight": 1,
+      "detail": "Global physically backed gold ETFs had outflows of US$1.6bn in November, ending a four-month inflow streak, and holdings fell 21 tonnes to 4,254 tonnes, the World Gold Council reported on 8 December. North American funds lost US$1.1bn and European funds US$709mn, while Indian funds added US$1bn. Year-to-date inflows stand at US$40bn.",
+      "source": {
+        "title": "World Gold Council: Gold ETF Flows, November 2026",
+        "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12"
+      }
+    },
+    {
+      "name": "Central bank gold buying",
+      "direction": "bullish",
+      "weight": 2,
+      "detail": "Central banks bought a net 40 tonnes of gold in October, led by China and Poland, while Russia and Kazakhstan were the largest sellers, Kitco reported on 3 December from World Gold Council data. Steady official buying adds to demand for gold.",
+      "source": {
+        "title": "Kitco: Central banks buy net 40t of gold in October led by China and Poland",
+        "url": "https://www.kitco.com/news/article/2026-12-03/central-banks-buy-net-40t-gold-october-led-china-and-poland-russia-and"
+      }
+    },
+    {
+      "name": "Tension over Iran",
+      "direction": "bullish",
+      "weight": 1,
+      "detail": "Senate Democrats blocked a stopgap funding bill this week over disputes about limiting US military action against Iran, Saxo reported. Geopolitical risk usually adds to demand for gold as a safe asset.",
+      "source": {
+        "title": "Saxo: Asia Market Quick Take, 11 December 2026",
+        "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--11-december-2026-11122026"
+      }
+    },
+    {
+      "name": "US government funding",
+      "direction": "neutral",
+      "weight": 1,
+      "detail": "Government funding runs out at the end of Friday 11 December. The House passed a stopgap bill funding most of the government until 19 March by 344 to 74, and Senate leader Thune said the Senate will vote on it on Friday, Al Jazeera reported. A shutdown usually adds to demand for safe assets; a deal would remove that support.",
+      "source": {
+        "title": "Al Jazeera: Will the US government shut down? Here's what to know",
+        "url": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know"
+      }
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-11",
+      "title": "Gold steadies near $3,670.90 in early Asian trading after its biggest one-day drop since September",
+      "source": "Saxo",
+      "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--11-december-2026-11122026",
+      "impact": "bearish",
+      "why": "Saxo linked Thursday's fall of about 4% to a hawkish Fed and a stronger dollar."
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Senate to vote on Friday on the House stopgap bill as government funding runs out at the end of the day",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know",
+      "impact": "neutral",
+      "why": "A shutdown would start if no funding bill is signed by the end of Friday."
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Dollar index rises 0.9%, its biggest daily gain since March, after the US inflation report",
+      "source": "Saxo",
+      "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--11-december-2026-11122026",
+      "impact": "bearish",
+      "why": "A stronger dollar raises the price of gold for buyers using other currencies."
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Spot gold falls 3.3% by mid-afternoon in New York and silver 6.6% as rate rise expectations lift the dollar",
+      "source": "The Nation (Thailand)",
+      "url": "https://www.nationthailand.com/business/trading-investment/40074503",
+      "impact": "bearish",
+      "why": "It was gold's steepest daily loss since 30 October, the paper reported."
+    },
+    {
+      "date": "2026-12-10",
+      "title": "ECB, Bank of Japan and Bank of England expected to raise rates next week",
+      "source": "Reuters via KWSN",
+      "url": "https://kwsn.com/2026/12/10/major-central-banks-keep-hiking-rates-but-next-year-could-see-some-cuts/",
+      "impact": "bearish",
+      "why": "Rising rates in several major economies raise the cost of holding gold."
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Global gold ETFs lose US$1.6bn in November, ending a four-month run of inflows",
+      "source": "World Gold Council",
+      "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12",
+      "impact": "bearish",
+      "why": "Investment outflows reduce one source of demand for gold."
+    }
+  ],
+  "calendar": [
+    {
+      "when": "2026-12-15T13:30:00Z",
+      "event": "US producer price index (PPI) for November",
+      "country": "US",
+      "why": "Producer prices feed into the inflation outlook that shapes Fed rate decisions.",
+      "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    },
+    {
+      "when": "2026-12-17T12:00:00Z",
+      "event": "Bank of England rate decision, Monetary Policy Summary and minutes",
+      "country": "UK",
+      "why": "A rate rise abroad adds to the global rise in the cost of holding gold.",
+      "source": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+    },
+    {
+      "when": "2026-12-17T13:15:00Z",
+      "event": "European Central Bank monetary policy decision (meeting 16 to 17 December)",
+      "country": "EU",
+      "why": "ECB rates move the euro and the dollar, which affect the dollar price of gold.",
+      "source": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+    },
+    {
+      "when": "2026-12-17T13:30:00Z",
+      "event": "US import and export price indexes for November",
+      "country": "US",
+      "why": "Import prices add to the inflation picture the Fed watches.",
+      "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    },
+    {
+      "when": "2026-12-18T03:00:00Z",
+      "event": "Bank of Japan policy decision (meeting 17 to 18 December; announcement time is not fixed)",
+      "country": "JP",
+      "why": "Japanese rate changes move the yen and global bond yields.",
+      "source": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+    },
+    {
+      "when": "2026-12-23T13:30:00Z",
+      "event": "US personal income and outlays for November, including the PCE price index",
+      "country": "US",
+      "why": "The PCE price index is the inflation measure the Fed targets.",
+      "source": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "when": "2026-12-23T13:30:00Z",
+      "event": "US GDP for the third quarter, third estimate",
+      "country": "US",
+      "why": "Growth figures shape the outlook for Fed rates and the dollar.",
+      "source": "https://www.bea.gov/news/schedule"
+    }
+  ],
+  "watch": [
+    "The Senate vote on the House stopgap bill before government funding runs out at the end of Friday 11 December.",
+    "Whether the dollar keeps the gain it made on Thursday, its biggest daily rise since March.",
+    "US producer prices for November at 13:30 GMT on Tuesday 15 December.",
+    "Rate decisions from the Bank of England and the ECB on 17 December and the Bank of Japan on 18 December.",
+    "The PCE price index and third quarter GDP at 13:30 GMT on Wednesday 23 December."
+  ],
+  "history": [
+    {
+      "updated": "2026-12-06T14:30:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-06T18:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-07T00:20:00Z",
+      "fundamental": 0.17
+    },
+    {
+      "updated": "2026-12-07T06:20:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-07T12:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-07T18:22:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T00:21:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T06:35:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T12:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T18:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-09T00:23:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-09T06:21:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-09T12:21:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-09T18:20:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-10T00:25:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-10T06:22:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-10T12:21:00Z",
+      "fundamental": -0.5
+    },
+    {
+      "updated": "2026-12-10T18:21:00Z",
+      "fundamental": -0.57
+    },
+    {
+      "updated": "2026-12-11T00:21:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-11T06:21:00Z",
+      "fundamental": -0.73
+    }
+  ]
+}
