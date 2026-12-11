@@ -187,9 +187,12 @@ CUR_PAGES += [
      "Today's gold price in Sri Lanka per pawn (8 g sovereign) and per gram in rupees for 24K, 22K, 21K and 18K, with a price graph from 1 month to 5 years.",
      ["In Sri Lanka gold is commonly priced per pawn, also called a sovereign, which weighs 8 grams. Rates are quoted for 24K and 22K.",
       "To convert a per gram price to a per pawn price, multiply by 8. Gold Tally International's figures are spot-based; local dealer rates add their own margins.",
-      "Pawning gold is common in Sri Lanka. The amount advanced is based on gold content, so know the weight and karat of each piece."],
+      "Pawning gold is common in Sri Lanka. Pawning advances by banks reached Rs. 1.11 trillion at the end of June 2026, up Rs. 211.9 billion (23.6%) in six months, according to Central Bank of Sri Lanka data reported by <a href='https://www.newswire.lk/2026/10/06/gold-backed-bank-lending-jumps-rs-211-9-bn-in-first-half-of-2026-cbsl/' rel='noopener' target='_blank'>Newswire</a> (6 October 2026). The amount advanced is based on gold content, so know the weight and karat of each piece."],
      [("How many grams is one pawn of gold?", "One pawn, or sovereign, is 8 grams."),
       ("How do I get the price of one pawn?", "Multiply the price per gram for the karat by 8."),
+      ("How much can I borrow against gold in Sri Lanka?", "Since 25 May 2026, licensed banks and licensed finance companies may lend at most 70% of the value of gold given as collateral, and existing loans follow the limit when they are renewed (Central Bank of Sri Lanka, 24 May 2026). Each lender sets its own gold value and interest rate within that limit."),
+      ("Is there VAT on gold jewellery in Sri Lanka?", "From 1 January 2024, the supply of locally made jewellery and the import of gold coins became subject to VAT at 18%, as reported by the Daily FT on 5 January 2024. Confirm the current rate with the Inland Revenue Department before you buy."),
+      ("Is gold hallmarked in Sri Lanka?", "Hallmarking is voluntary. The Sri Lankan Assay Office of the National Gem and Jewellery Authority tests and marks gold at 999, 916, 875, 750, 585, 417, 375 and 333 parts per thousand."),
       ("Where can I see a gold price graph for Sri Lanka?", "The price history chart on this page shows gold in Sri Lankan rupees for 1 month, 3 months, 6 months, 1 year or 5 years, per ounce or per gram. Past prices are converted at today's exchange rate, so the graph shows the gold price trend, not the rupee rate on each past day.")]),
     ("npr", "NPR", "Nepalese rupees", "Gold price in Nepal today: FENEGOSIDA rate per tola", "Gold price in Nepal today",
      "Gold rate per tola and per 10 grams in Nepalese rupees, with history.",
@@ -644,6 +647,7 @@ def _idr_block():
 
 def _lkr_block():
     """Live per pawn table, graph notes and Sea Street context for /gold-price/lkr/."""
+    import figs
     from registry import ref_has, ref_karat_g, money_ref
     ks = [(24, "999"), (22, "916"), (21, "875"), (18, "750")]
     pre = ref_has("LKR")
@@ -653,6 +657,12 @@ def _lkr_block():
             f'<div class="tbl-wrap"><table class="tbl"><caption>Gold price per gram and per pawn in Sri Lankan rupees (spot-based)</caption><thead><tr><th scope="col">Karat</th><th scope="col">Per gram</th><th scope="col">Per pawn (8 g)</th></tr></thead><tbody data-unit-table="LKR" data-unit-g="8">{rows}</tbody></table></div>'
             f'<h2>Sea Street rates and the spot price</h2>'
             f'<p>Daily 22K and 24K rates per sovereign in Sri Lanka are quoted by traders at the Colombo Sea Street gold market in Pettah, and the news reports them. On 20 April 2026, for example, <a href="https://adaderana.lk/news.php?nid=121469" rel="noopener" target="_blank">Ada Derana</a> reported 22 carat at Rs. 370,000 and 24 carat at Rs. 402,000 a sovereign at Sea Street. Shop rates include the trader\'s margin and move with the world price and the rupee each day, so compare a quote from today with today\'s per pawn figure above for the same karat.</p>'
+            f'<h2>Borrowing against gold: the 70% limit</h2>'
+            f'<p>From 25 May 2026, the Central Bank of Sri Lanka caps the loan-to-value ratio of credit secured by gold at 70% for licensed banks and licensed finance companies; existing facilities follow the cap when they are renewed (<a href="https://www.cbsl.gov.lk/sites/default/files/cbslweb_documents/press/pr/press_20260524_msd_cbsl_introduces_a_ltv_ratio_e.pdf" rel="noopener" target="_blank">CBSL press release, 24 May 2026</a>). The lender sets its own value for the gold, so the most you can borrow on a pawn is 70% of the lender\'s value, not of the figure in the table.</p>'
+            f'<p>Example figure only: at {figs.money(figs.g(22, "LKR"), "LKR", 0)} per gram of 22K, one pawn (8 g) is worth {figs.money(figs.melt(8, 22, "LKR"), "LKR", 0)} at spot. If a bank valued it at that full figure, the 70% limit would allow a loan of at most {figs.money(figs.melt(8, 22, "LKR") * 0.7, "LKR", 0)}. A bank that values gold below spot lends less.</p>'
+            f'<h2>VAT, import taxes and hallmarks</h2>'
+            f'<p>From 1 January 2024, locally made jewellery and imported gold coins became subject to VAT at 18%, as a chartered accountant explained in the <a href="https://www.ft.lk/columns/VAT-on-jewellery-Serious-challenges-for-all-stakeholders-and-possible-solutions/4-757067" rel="noopener" target="_blank">Daily FT</a> (5 January 2024). In July 2026 the trade reported that import and other taxes on gold were above 45%, and the chairman of the National Gem and Jewellery Authority said the tax could not be cut under IMF rules (<a href="https://marketeer.lk/2026/07/17/sri-lanka-explores-local-gold-refinery-as-imf-regulations-delay-import-tax-relief-for-jewellers/" rel="noopener" target="_blank">Marketeer, 17 July 2026</a>). Taxes and the trader\'s margin are why a Sea Street rate can differ from a spot-based figure. Confirm current rates with the Inland Revenue Department and Sri Lanka Customs.</p>'
+            f'<p>Hallmarking in Sri Lanka is voluntary. The Sri Lankan Assay Office, part of the National Gem and Jewellery Authority, tests and marks gold at 999, 916, 875, 750, 585, 417, 375 and 333 parts per thousand (<a href="https://hallmarkingconvention.org/en/country-profile/sri-lanka" rel="noopener" target="_blank">Hallmarking Convention country profile</a>). A 916 mark means 22K, the usual karat for Sri Lankan jewellery.</p>'
             f'<p>For the 22K standard used in most Sri Lankan jewellery, see <a href="/guides/what-is-916-gold/">what 916 gold means</a> and the <a href="/gold-price/22k/">22K gold price in every currency</a>. To compare with India, see the <a href="/gold-price/inr/">gold rate in India today</a>.</p>')
 
 

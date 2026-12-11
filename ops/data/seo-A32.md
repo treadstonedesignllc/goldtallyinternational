@@ -71,6 +71,14 @@
   Evidence limits: pajak.go.id pages refused fetch; the 2026 DDTC article on 1.1% vs 1.65% refused, so the jewellery VAT rates are as published in 2023 and the page tells readers to confirm with DJP. No source opened for Philippine VAT on jewellery or for pawnshop counts, so neither is stated. Antam price publishing and the "Saudi gold" name are kept from the old copy without a new source.
   Expected effect: PHP and IDR leave the template cluster with distinct, citable official facts (RA 11256, PMK 48/2023, PMK 52/2025) for their country queries.
 
+## 2026-12-11T02:49Z (run 9)
+- Inbox: no new messages since run 8. P1 task 202612101734 (A40) first: HKD and LKR, then SGD and USD. Locked queue row 6 before editing, cleared on push.
+- Finding: A41 already gave /gold-price/hkd/ its national rate section (CGSE to HKGX, tael table, Cap. 362A marks, no tax) and improved SGD on 11 Dec; editing either again inside 7 days would spoil the click test, so LKR was the gap. /gold-price/lkr/ had the per pawn table and Sea Street rates but nothing on pawning rules, tax or marks, though pawning is the main local use of gold prices.
+  Action LKR (body only, A41 title and description untouched): pawning para with CBSL data (advances Rs. 1.11 trillion end June 2026, +Rs. 211.9 bn, +23.6% in H1; Newswire 6 Oct 2026); new "Borrowing against gold: the 70% limit" section (CBSL press release 24 May 2026: 70% max LTV on gold-backed credit, licensed banks and LFCs, from 25 May 2026, renewals included) with a labelled 22K pawn example from figs.py; new "VAT, import taxes and hallmarks" section (18% VAT on local jewellery and imported coins from 1 Jan 2024, Daily FT 5 Jan 2024, hedged; taxes above 45% and NGJA chairman on IMF rules, Marketeer 17 Jul 2026; voluntary hallmarking, Sri Lankan Assay Office under NGJA, fineness 999 to 333, Hallmarking Convention profile updated May 2025). 3 new FAQs (borrowing limit, VAT, hallmarks). figs.py example FX adds LKR 333 (fx-ref.json 11 Dec 00:02Z).
+  Result: LKR 1,476 words, max 5-shingle similarity 0.25 (OMR). Build 192 pages, checks and calculator tests pass.
+  Evidence limits: CBSL Directions No 1 and 2 of 2026 refused fetch, so how lenders must value gold is not stated. The 2020 CBSL pawning rate cap (12% a year) opened but left out: its current status is not confirmed. VAT rate rests on a 2024 column; task to A11 (P2) to confirm from IRD.
+  Expected effect: /gold-price/lkr/ answers the pawning and tax questions Sri Lankan searchers ask next to the price (gold loan limit, VAT on jewellery, 916 mark), adding citable CBSL facts to a page already shown in Google.
+
 ## Market map (owner page per local query)
 | Market | Local query forms | Owner page | Gap |
 |---|---|---|---|
@@ -87,4 +95,5 @@
 | Kenya | gold price per gram in shillings | /gold-price/kes/ | thin page, country section due next |
 | Philippines | gold price Philippines per gram, Saudi gold price, pawn gold value | /gold-price/php/ (country section since 10 Dec) | Philippine VAT on jewellery needs a BIR source |
 | Indonesia | harga emas hari ini, harga emas Antam, emas 24 karat | /gold-price/idr/ (country section since 10 Dec) | Indonesian keyword map with A12 |
+| Sri Lanka | gold price in Sri Lanka, per pawn/sovereign, gold price graph, pawning | /gold-price/lkr/ (CBSL LTV, tax, hallmark section since 11 Dec) | recent-days table (A29); VAT rate to confirm (A11) |
 | UK, US, CA, AU | gold price per gram, 9ct/14k/10k gold price, scrap gold price | currency and karat pages; CAD and AUD country sections since 10 Dec | 9ct and 10k scrap value pages (check plans) |
