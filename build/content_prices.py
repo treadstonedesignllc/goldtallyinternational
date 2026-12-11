@@ -287,7 +287,7 @@ CUR_PAGES += [
       "Buy from licensed dealers and ask for a written receipt showing weight, karat and price.",
       "Use the melt value to judge any offer when selling."],
      [("How do I check a gold price in Kenya?", "Multiply the weight in grams by the price per gram for the karat shown above, then compare dealers' quotes with that figure.")]),
-    ("php", "PHP", "Philippine pesos", "Gold Price Today Philippines: Per Gram in Pesos, 24K to 14K", "Gold price in the Philippines today (per gram in pesos)",
+    ("php", "PHP", "Philippine pesos", "Gold Rate Today in the Philippines: Per Gram 24K, 21K, 18K", "Gold rate today in the Philippines, per gram in pesos",
      "Today's gold price per gram in Philippine pesos (PHP) for 24K, 22K, 21K, 18K and 14K, with the price per ounce and a history chart.",
      ["<strong>The gold price in the Philippines is the world price converted to pesos: no Philippine body publishes a daily retail gold rate for shops.</strong> Jewellers, pawnshops and gold buyers quote per gram for each karat and set their own margin, so quotes on the same day differ. The peso to dollar rate moves the local price as much as the world price does.",
       "<strong>The Bangko Sentral ng Pilipinas (BSP) is the main official buyer of locally mined gold.</strong> According to a BSP Senior Assistant Governor writing for the London Bullion Market Association, the BSP sets its daily gold rates from quotes by selected LBMA market makers, pays small-scale miners in pesos at the day's official peso to dollar rate, and refines the gold into London Good Delivery bars at its own LBMA-accredited refinery in Quezon City (<a href='https://www.lbma.org.uk/alchemist/issue-96/the-bangko-sentral-ng-pilipinas-and-gold' rel='noopener' target='_blank'>LBMA Alchemist, issue 96, 2019</a>). Sellers at a BSP buying station receive 99% of the value on the day and the rest after the final assay in Manila (<a href='https://mirror.pia.gov.ph/news/2021/07/08/zero-tax-on-selling-gold-at-bsp' rel='noopener' target='_blank'>Philippine Information Agency, 7 July 2021</a>).",
@@ -648,7 +648,7 @@ def _php_block():
     ks = [("24K", 1.0), ("22K", 0.9167), ("21K (Saudi gold)", 0.875), ("18K", 0.75), ("14K", 0.585)]
     rows = "".join(f'<tr><th scope="row">{a}</th><td>{f * 100:.2f}%</td><td>{figs.money(g24 * f, "PHP")}</td></tr>' for a, f in ks)
     w = 10
-    return (f'<h2>Gold value per gram in pesos by karat</h2>'
+    return (f'<h2 id="php-karat-table">Gold value per gram in pesos by karat</h2>'
             f'<p>Example figures only, from the example 24K price; the board above shows the live price.</p>'
             f'<div class="tbl-wrap"><table class="tbl"><caption>Gold value per gram by karat in the Philippines (example figures)</caption><thead><tr><th scope="col">Karat</th><th scope="col">Gold content</th><th scope="col">Gold value per gram</th></tr></thead><tbody>{rows}</tbody></table></div>'
             f'<h2>Worked example: 10 g of 18K before a pawn appraisal</h2>'
@@ -802,7 +802,7 @@ NAT_DESC = {
     "myr": "Harga emas hari ini: live gold price in Malaysia per gram for emas 999 and 916 in ringgit, with Kijang Emas sizes, SST status and gold bar import duty.",
     "egp": "Gold price in Egypt today: live 21, 18 and 24 karat gold per gram in Egyptian pounds, with the official stamp, VAT on workmanship and the gold pound.",
     "ngn": "Gold price in Nigeria today: live gold per gram in naira from 24K to 9K, how naira prices are set, the CBN gold purchase programme and VAT rules.",
-    "php": "Gold price today in the Philippines per gram in pesos for 24K, 22K, 21K (Saudi gold), 18K and 14K, how peso prices are set, BSP buying and pawn value.",
+    "php": "Gold rate today in the Philippines: the gold price per gram in pesos for 24K, 22K, 21K (Saudi gold), 18K and 14K, dated, with pawnshop and BSP buying rules.",
     "lkr": "Gold price in Sri Lanka today per pawn (8 g sovereign) and per gram in rupees for 24K, 22K, 21K and 18K, with a price graph and Sea Street rates.",
     "hkd": "Gold price in Hong Kong today per tael (37.429 g) and per gram in HKD for 24K chuk kam, 22K and 18K, with the gold marks and a price graph.",
     "idr": "Harga emas hari ini: live gold price in Indonesia per gram in rupiah, Antam Logam Mulia, VAT on jewellery under PMK 48/2023 and PPh 22 rules.",
@@ -923,6 +923,20 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
                 f"and 1 gram of 96.5% gold about {m(g965)}.</strong> "
                 "Thai shops quote the Gold Traders Association price per baht weight instead, which adds the local premium and the shop spread; "
                 "the <a href='#thb-baht-table'>baht weight table</a> shows how to read it. The board below shows the live world price in baht with a price history chart.")
+    if slug == "php" and ref_has("PHP"):
+        # Answer-first dated lede for "gold rate today" and "gold price for today" in the Philippines (A41, 11 Dec, queue row 27, CEO decision 22)
+        d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+        m = lambda v: money_ref(v, "PHP")
+        lede = (f"<strong>Gold rate today in the Philippines: at the last reported price ({d}), 24K gold was {m(ref_karat_g(24))} per gram, "
+                f"21K (Saudi gold) {m(ref_karat_g(21))} and 18K {m(ref_karat_g(18))}, the gold value before the shop margin.</strong> "
+                "The board below updates live with the time of each price, for 24K to 14K. Jewellers sell above these figures, and pawnshops lend or buy at a share of them, "
+                "so compare any quote with the gold value of the same karat and weight. "
+                "For Saudi gold in other currencies see the <a href='/gold-price/21k/'>21K gold price</a>, and for local jewellery the <a href='/gold-price/18k/'>18K gold price</a>.")
+        faqs = [("What is the gold rate today in the Philippines per gram?",
+                 f"At the last reported price ({d}), the gold value was {m(ref_karat_g(24))} per gram of 24K, {m(ref_karat_g(22))} of 22K, {m(ref_karat_g(21))} of 21K (Saudi gold), "
+                 f"{m(ref_karat_g(18))} of 18K and {m(ref_karat_g(14))} of 14K. These are spot-based figures. A jeweller's selling price is higher, and a pawnshop appraisal or buyback offer is lower. "
+                 "The board on this page shows the live figure.")] + faqs
+        fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     if code == "USD" and REF:
         # Answer-first dated lede for "gold price today in the USA" and "gold price for today" (A33, 11 Dec, task 202612101734)
         d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
