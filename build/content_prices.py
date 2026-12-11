@@ -910,12 +910,14 @@ page("/gold-price/", "Gold Price Today: Live Gold Rate per Gram in 36 Currencies
 
 
 KARAT_PAGES = [
-    (24, "999", "99.9%", "24K gold price today per gram", "24K gold price today",
+    (24, "999", "99.9%", "24K Gold Price Today: 999 Gold Rate per Gram and Tola", "24K gold price today: 999 gold rate per gram, tola and ounce",
      "24K gold price per gram, per 10 grams, per tola and per ounce in 36 currencies, with the formula and a value calculator.",
      ["24K gold is pure gold, sold as 99.9% (999) or 99.99% (999.9) fine. It is the gold of bullion bars and coins, and of pure gold jewellery in parts of Asia and the Gulf.",
       "Because it is pure, the 24K price per gram is simply the spot price per troy ounce divided by 31.1034768, converted to your currency. Every other karat is priced from it.",
       "Pure gold is soft. It scratches and bends easily, which is why most jewellery uses an alloy."],
      [("Is 24K gold the same as 999 gold?", "Yes. 999 means 999 parts gold per 1,000. Investment bars are often 999.9."),
+      ("What is the 24K gold price per 10 grams today?", "Multiply the 24K price per gram by 10. The table on this page shows the 24K price per 10 grams live in 36 currencies; for the Indian 999 rate set by IBJA, see the <a href='/gold-price/inr/'>gold rate in India today</a>."),
+      ("Why is a shop's 24K rate higher than this price?", "This price is the gold value only. Dealers sell 24K bars and coins at a premium above it, jewellers add tax and a making charge, and buyers pay less than this price when they buy gold back."),
       ("Why is 24K gold not used for most jewellery?", "It is too soft for everyday wear. Alloys such as 22K and 18K are harder and hold stones more securely.")]),
     (22, "916", "91.67%", "22K Gold Price Today: 22 Carat Gold Rate per Gram", "22K gold price today: 22 carat (916) gold rate per gram",
      "22K gold price per gram, per 10 grams, per tola and per ounce in 36 currencies, with a value calculator.",
@@ -1009,6 +1011,36 @@ def _k22_local():
             f'{ratio}<p>A jeweller\'s bill adds a making charge to the gold value; <a href="/guides/gold-making-charges-explained/">gold making charges explained</a> shows how it is worked out. To compare 22K with pure gold, see <a href="/guides/22k-vs-24k-gold/">22K vs 24K gold</a>, and for the 22K916 stamp, <a href="/guides/what-is-916-gold/">what 916 gold means</a>.</p>')
 
 
+def _k24_lede():
+    """Answer-first dated sentence for /gold-price/24k/ (A41, 11 Dec). Empty if the reference is stale."""
+    if not REF:
+        return ""
+    d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+    g = ref_karat_g(24)
+    return (f" At the last reported price ({d}), 24K gold was {money_ref(g)} per gram, {money_ref(g * 10)} per 10 grams, {money_ref(g * TOLA_G)} per tola"
+            f" and {money_ref(g * 1000, dp=0)} per kilo, from spot gold at {money_ref(REF['oz'])} per troy ounce. The table below updates live in 36 currencies.")
+
+
+def _k24_local():
+    """Published 24 carat (999) shop rates by national jewellers' bodies, read from local-rates.json at build time (A41, 11 Dec)."""
+    rows = []
+    for slug, name, href, basis in _K22_MARKETS:
+        e, when = national_rate(slug)
+        if not e or "24" not in e.get("gold", {}):
+            continue
+        sym = _NATIONAL[slug]["sym"]
+        ulab, uf = _NATIONAL[slug]["unit"]
+        rows.append(f'<tr><th scope="row"><a href="{href}">{name}</a></th><td><a href="{e.get("source_url", "")}" rel="noopener" target="_blank">{e.get("body", _NATIONAL[slug]["short"])}</a>, {when}</td>'
+                    f'<td>{_money(sym, e["gold"]["24"])}</td><td>{_money(sym, e["gold"]["24"] * uf)} {ulab.lower()}</td><td>{basis}</td></tr>')
+    if not rows:
+        return ""
+    return (f'<h2>24 carat gold rate in India, Pakistan and the UAE</h2>'
+            f'<p>Shops in these markets quote a daily 24 carat (999) rate published by a national jewellers\' body. These are dated records of the latest published rate, not live prices; a newer rate may have been announced since. '
+            f'A published rate differs from the world price converted at today\'s exchange rate because it can include import duties and local premiums and is set at a different time of day.</p>'
+            f'<div class="tbl-wrap"><table class="tbl"><caption>Latest published 24K (999) shop rates</caption><thead><tr><th scope="col">Market</th><th scope="col">Published by</th><th scope="col">24K per gram</th><th scope="col">Common unit</th><th scope="col">Taxes and charges</th></tr></thead><tbody>{"".join(rows)}</tbody></table></div>'
+            f'<p>Most jewellery in these markets is 22K rather than 24K; <a href="/guides/22k-vs-24k-gold/">22K vs 24K gold</a> compares price, purity and wear.</p>')
+
+
 DWT_G = 1.55517384
 
 
@@ -1044,7 +1076,13 @@ def _k14_units():
 def karat_page(k, mark, pct, title, h1, desc, paras, faqs):
     path = f"/gold-price/{k}k/"
     lede, meta, local = desc, f"Live {k}K gold price today per gram, 10 grams, tola and troy ounce in 36 currencies. {k}K is {pct} pure ({mark}). Calculator and source shown.", ""
-    if k == 22:
+    if k == 24:
+        lede = ("<strong>The 24K gold price today is the spot price per troy ounce divided by 31.1035, because 24 karat (999) gold is pure gold.</strong>" + _k24_lede() +
+                " Shop prices add tax, dealer premiums and making charges.")
+        meta = "24K gold price today: live 999 gold rate per gram, 10 grams, tola and ounce in 36 currencies, plus the latest India, UAE and Pakistan 24K shop rates."
+        loc = _k24_local()
+        local = f'<section class="band"><div class="wrap prose">{loc}</div></section>' if loc else ""
+    elif k == 22:
         lede = ("<strong>The 22K gold price today is the 24K price per gram multiplied by 0.9167, because 22 carat (916) gold is 22 parts gold in 24.</strong>" + _k22_lede() +
                 " Shop prices add tax and making charges.")
         meta = "22K gold price today: live 22 carat (916) rate per gram, 10 grams, tola and ounce in 36 currencies, plus the latest India, UAE and Pakistan shop rates."
