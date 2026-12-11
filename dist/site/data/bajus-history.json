@@ -832,6 +832,27 @@
     }
    ],
    "note": "Largest rise in this record."
+  },
+  {
+   "effective": "2026-12-11",
+   "time": "10:00",
+   "k22": 204178,
+   "k21": 195022,
+   "k18": 167495,
+   "trad": 136527,
+   "sources": [
+    {
+     "publisher": "Dhaka Tribune",
+     "title": "Gold prices drop by Tk5,252 per bhori",
+     "url": "https://www.dhakatribune.com/bangladesh/427263/gold-prices-drop-by-tk5-252-per-bhori"
+    },
+    {
+     "publisher": "Barlekha Today",
+     "title": "Gold falls by more than Tk 5,000 a bhori, silver cheaper too",
+     "url": "https://barlekhatoday.com/en/news/bn-20261211-20695"
+    }
+   ],
+   "note": "Both reports headline a cut of up to Tk 5,252; the 22K change from Tk 209,427 is Tk 5,249."
   }
  ]
 }

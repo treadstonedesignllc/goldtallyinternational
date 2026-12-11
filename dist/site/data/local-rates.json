@@ -3,20 +3,20 @@
   "BD": {
     "currency": "BDT",
     "body": "Bangladesh Jewellers Association (BAJUS)",
-    "source_url": "https://thereport.live/business/gold-prices-jump-by-tk-6823-per-bhori-in-bangladesh/43069",
-    "announced": "2026-12-05",
-    "updated": "2026-12-09T13:30:27Z",
+    "source_url": "https://www.dhakatribune.com/bangladesh/427263/gold-prices-drop-by-tk5-252-per-bhori",
+    "announced": "2026-12-11",
+    "updated": "2026-12-11T13:29:47Z",
     "gold": {
-      "22": 17955,
-      "21": 17145,
-      "18": 14730,
-      "trad": 12005
+      "22": 17505,
+      "21": 16720,
+      "18": 14360,
+      "trad": 11705
     },
     "silver": {
-      "22": 290,
-      "21": 275,
-      "18": 240,
-      "trad": 180
+      "22": 275,
+      "21": 265,
+      "18": 225,
+      "trad": 170
     },
     "deductions": {
       "exchange_pct": 9,
@@ -27,38 +27,38 @@
   "IN": {
     "currency": "INR",
     "body": "India Bullion and Jewellers Association (IBJA)",
-    "source_url": "https://www.ibjarates.com/",
-    "announced": "2026-12-10",
-    "updated": "2026-12-11T03:25:43Z",
+    "source_url": "https://www.theunitedindian.com/news/gold-rate-today-silver-prices-december-11-2026",
+    "announced": "2026-12-11",
+    "updated": "2026-12-11T13:29:47Z",
     "gold": {
-      "24": 12922,
-      "22": 11837,
-      "18": 9692,
-      "14": 7560
+      "24": 12515,
+      "22": 11463,
+      "18": 9386,
+      "14": 7321
     }
   },
   "PK": {
     "currency": "PKR",
     "body": "All Pakistan Sarafa Gems and Jewellers Association",
-    "source_url": "https://www.nation.com.pk/10-Dec-2026/gold-prices-surge-rs2-200-per-tola",
-    "announced": "2026-12-10",
-    "updated": "2026-12-10T13:27:00Z",
+    "source_url": "https://www.dailybusinessnews.pk/gold-prices-decline-by-rs11500-per-tola/",
+    "announced": "2026-12-11",
+    "updated": "2026-12-11T13:29:47Z",
     "gold": {
-      "24": 34348,
-      "22": 31487
+      "24": 33363,
+      "22": 30583
     }
   },
   "AE": {
     "currency": "AED",
-    "body": "Dubai Gold and Jewellery Group (reported by Gulf News)",
-    "source_url": "https://gulfnews.com/gold-forex/historical-gold-rates",
-    "announced": "2026-12-10",
-    "updated": "2026-12-11T03:25:43Z",
+    "body": "Dubai Gold and Jewellery Group (reported by Khaleej Times)",
+    "source_url": "https://www.khaleejtimes.com/business/dubai-gold-prices-fall-sharply-24k-loses-dh1675-per-gram-in-24-hours",
+    "announced": "2026-12-11",
+    "updated": "2026-12-11T13:29:47Z",
     "gold": {
-      "24": 455.75,
-      "22": 422.0,
-      "21": 404.5,
-      "18": 346.75
+      "24": 440.75,
+      "22": 408.0,
+      "21": 391.25,
+      "18": 335.5
     }
   }
 }
