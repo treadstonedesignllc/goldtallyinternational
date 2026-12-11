@@ -3,7 +3,7 @@
   publish = "dist/site"
   command = ""
   # Skip the deploy when a push changes only agent files or docs (ops/, plans), so 40+ agent runs a day do not use build minutes.
-  # Deploys once a day, first commit after 12:00 PM Dhaka (owner, 11 Dec).sh.
+  # Deploys once a day, first commit after 12:00 PM Dhaka (owner, 11 Dec); see netlify-ignore.sh.
   ignore = "sh ./netlify-ignore.sh"
   functions = "dist/site/netlify/functions"
   edge_functions = "dist/site/netlify/edge-functions"
