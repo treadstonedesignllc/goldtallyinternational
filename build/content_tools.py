@@ -118,9 +118,23 @@ tool_page("/tools/gold-value-calculator/", "Gold Value Calculator", "Gold Value 
           [G("how-much-is-a-14k-gold-chain-worth", "How much is a 14K chain worth?", "Melt value, deductions and how to get a better offer."),
            G("how-to-sell-gold-safely", "How to sell gold safely", "Eight steps to a fair price."), G("gold-hallmarks-explained", "Gold hallmarks explained", "Read the stamp before you weigh.")], "1.0", extra=value_today())
 
-tool_page("/tools/gold-unit-converter/", "Unit Converter", "Gold unit converter: grams, ounces, tola, vori, tael",
-          "Convert gold weights between grams, troy ounces, tola, pennyweight, kilograms and tael, and see the value at any karat.",
-          "Gold unit converter", "Grams, troy ounces, tola, pennyweight, kilograms and tael, converted at once, with the value at the karat you choose.",
+def convert_lede():
+    """Answer-first lede for the gold unit converter (A41, queue row 34): the factors people search, then the dated value of 1 gram and 1 tola."""
+    base = ('1 troy ounce is 31.1035 grams, 1 tola is 11.6638 grams, 1 pennyweight is 1.5552 grams and 1 Hong Kong tael is 37.429 grams. '
+            'Enter any amount below and every unit fills in at once, with its value at the karat you choose. ')
+    end = (' For the full tola table see <a href="/guides/tola-to-grams/">tola to grams</a>, and for why a troy ounce is heavier than a kitchen ounce, '
+           '<a href="/guides/troy-ounce-vs-ounce/">troy ounce vs ounce</a>.')
+    if not REF:
+        return base + 'Values use today\'s <a href="/gold-price/24k/">24K gold price</a> in your currency.' + end
+    when = REF["updated"].strftime("%d %B %Y").lstrip("0")
+    g24 = ref_karat_g(24)
+    return (base + f'At the last reported spot price of {money_ref(REF["oz"], "USD", 0)} an ounce ({when}), 1 gram of '
+            f'<a href="/gold-price/24k/">24K gold</a> is worth {money_ref(g24)} and 1 tola {money_ref(g24 * 11.6638, "USD", 0)}.' + end)
+
+
+tool_page("/tools/gold-unit-converter/", "Unit Converter", "Gold Unit Converter: Grams to Troy Ounces, Tola and Tael",
+          "Convert gold weight between grams, troy ounces, tola, pennyweight, kilograms and tael (Hong Kong and China), with its value at today's gold price.",
+          "Gold unit converter: grams, troy ounces, tola and tael", convert_lede(),
           art.art_convert(), ui.convert_tool(),
           '''<h2>The conversion factors</h2>
 <div class="tbl-wrap"><table class="tbl"><thead><tr><th scope="col">Unit</th><th scope="col">Grams</th></tr></thead><tbody>
@@ -130,7 +144,8 @@ tool_page("/tools/gold-unit-converter/", "Unit Converter", "Gold unit converter:
 <p>Gold is priced in troy ounces. A troy ounce is about 10% heavier than the ounce used for food and parcels, so never weigh gold on a scale set to ordinary ounces and compare it with a price per troy ounce.</p>''',
           [("How many grams are in a troy ounce?", "31.1034768 grams."), ("How many grams is 1 tola?", "11.6638 grams."),
            ("What is a pennyweight?", "One twentieth of a troy ounce, 1.555 grams. It is still used by some buyers in the United States."),
-           ("Which tael does Gold Tally International use?", "Both common ones: the Hong Kong tael of 37.429 g, used in Hong Kong gold trading, and the 50 g tael used in mainland China.")],
+           ("Which tael does Gold Tally International use?", "Both common ones: the Hong Kong tael of 37.429 g, used in Hong Kong gold trading, and the 50 g tael used in mainland China."),
+           ("How many troy ounces are in 1 kilogram of gold?", "32.1507 troy ounces. A 1 kg bar is about 32.15 oz t, and 100 g is 3.2151 oz t.")],
           [G("tola-to-grams", "Tola to grams", "The full tola table, plus masha and ratti."), G("how-to-sell-gold-safely", "How to sell gold safely", "Why pennyweight quotes can mislead."),
            G("22k-vs-24k-gold", "22K vs 24K gold", "Purity, price and which to buy.")])
 
