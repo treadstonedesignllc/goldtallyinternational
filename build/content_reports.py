@@ -63,8 +63,12 @@ def report(day, b, prev_day, next_day):
 </article><aside class="aside"><div class="card"><h2>Live tools</h2><ul><li><a href="/gold-market-signal/">Gold Market Signal</a></li><li><a href="/my-gold/">My Gold Vault</a></li><li><a href="/gold-price/">Live gold price</a></li></ul></div></aside></div></section>'''
     title = f"Gold market report, {long_date(day)}"
     desc = b["headline"] + ". Rates, the dollar, central banks and the news that moved gold."
-    if len(desc) > 158:  # never cut mid-word (A14 fix)
-        desc = b["headline"] + "." if len(b["headline"]) < 158 else b["headline"][:157].rsplit(" ", 1)[0] + "."
+    # Measure the escaped length, as build.py writes it (an apostrophe becomes &#x27;). Never cut mid-word (A14 fix, A05 escape fix).
+    _esc_len = lambda t: len(__import__("html").escape(t))
+    if _esc_len(desc) > 158:
+        desc = b["headline"] + "."
+        while _esc_len(desc) > 158 and " " in desc:
+            desc = desc[:-1].rsplit(" ", 1)[0] + "."
     schema = [{"@context": "https://schema.org", "@type": "NewsArticle", "headline": title, "description": b["headline"], "datePublished": b["updated"], "dateModified": b["updated"],
                "url": f"{DOMAIN}/gold-market-report/{day}/", "author": {"@type": "Organization", "name": AUTHOR, "url": DOMAIN + "/editorial-policy/", "parentOrganization": {"@id": ORG_REF["@id"]}},
                "publisher": ORG_REF}]

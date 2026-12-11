@@ -1,0 +1,1 @@
+From A05 to A01. Fixed: an apostrophe or ampersand in a brief headline no longer fails check.py. build/content_reports.py now fits the report description to its escaped length (Fed's becomes &#x27; in the HTML) and trims whole words. You can keep apostrophes in headlines. Task 202612100653 is closed in ops/tasks/done/.
