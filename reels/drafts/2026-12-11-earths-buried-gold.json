@@ -1,0 +1,174 @@
+{
+ "id": "draft-2026-12-11-earths-buried-gold",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "music": "cinematic",
+ "title": "More than 99% of Earth's gold is out of reach",
+ "lesson": "When Earth was young and molten, iron sank to the centre and took almost all the planet's gold into the core, about 3,000 km down; a 2025 Nature study found a core signature in Hawaiian lava, a sign that some core metal leaks back up.",
+ "surprise": "Almost all of Earth's gold is locked in the core, and some of it may be leaking back to the surface through volcanoes.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "space",
+   "camera": "punch",
+   "title": "More than 99% of Earth's gold is out of reach.",
+   "highlight": [
+    "99%",
+    "reach."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "visual_note": "Earth turns slowly behind Tally; on '99' a big counter '99%' stamps over the planet while a tiny gold speck stays on the surface.",
+   "say": "More than 99 percent of Earth's gold is somewhere no miner will ever reach."
+  },
+  {
+   "type": "story",
+   "setting": "goldfield",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "visual_note": "Tally peers into an open pit; the ground slides away downward as the camera starts to drop on 'deeper'.",
+   "say": "So where is it hiding? Not in the mountains. Not under the sea. Go deeper."
+  },
+  {
+   "type": "earth",
+   "mode": "sink",
+   "title": "Where Earth's gold went",
+   "cue": "sank",
+   "coat_cue": "dragged",
+   "label": "Iron sank, and took the gold",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "say": "Young Earth was a glowing ball of molten rock. Heavy iron sank to the centre, and it dragged almost all the gold down with it."
+  },
+  {
+   "type": "number",
+   "label": "Gold in the core sits under",
+   "value": 3000,
+   "suffix": " km",
+   "sub": "of solid rock",
+   "cue": "3,000",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "visual_note": "Cutaway Earth beside the number: a gold-filled core with a depth arrow from the surface down to it, filling on '3,000'.",
+   "say": "That gold is still down there, in the core, under about 3,000 kilometres of solid rock."
+  },
+  {
+   "type": "statement",
+   "kicker": "How much?",
+   "text": "Enough to coat the whole planet knee-deep.",
+   "highlight": [
+    "knee-deep."
+   ],
+   "source": "Bernard Wood, Macquarie University, via Discover",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer"
+   },
+   "visual_note": "New visual: the planet's surface floods with a smooth gold layer; Tally wades through it up to the knees on 'knee-deep'.",
+   "say": "And it's a lot. Geologist Bernard Wood calculated there's enough gold in the core to coat the whole planet about knee-deep."
+  },
+  {
+   "type": "statement",
+   "kicker": "The twist",
+   "text": "Some of it may be leaking back out.",
+   "highlight": [
+    "leaking"
+   ],
+   "riser": true,
+   "source": "Messling et al., Nature, 2025",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "visual_note": "New visual: a volcanic island rises from the sea behind Tally and puffs a plume with gold sparkles on 'leaking'.",
+   "say": "But here's the twist. Some of it may be leaking back out. In 2025, scientists found core metal in lava from Hawaii."
+  },
+  {
+   "type": "story",
+   "setting": "lab",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "explain",
+     "emote": "idea"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "visual_note": "New visual: a hot glowing column rises from the edge of the core up through the mantle to a volcano on 'rose'; a tag 'Ru-100' rides the column on 'ruthenium'.",
+   "say": "The clue was ruthenium, a rare metal. Its core fingerprint rose in hot rock from the core's edge."
+  },
+  {
+   "type": "story",
+   "setting": "space",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "happy",
+     "pose": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "So Earth's biggest gold vault isn't sealed forever. A little of it may be on its way up."
+  },
+  {
+   "type": "end",
+   "line": "Earth's gold is in its core",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "More than 99% of Earth's gold is in the core. When the young Earth was molten, heavy iron sank to the centre and pulled the gold down with it. Geologist Bernard Wood calculated there is enough gold in the core to coat the planet about 45 cm deep. In 2025, a University of Göttingen team reported in Nature that lava from Hawaii carries a ruthenium signature from the core, a sign that core material, gold included, may be leaking into the mantle and up to the surface.",
+ "hashtags": [
+  "#gold",
+  "#earth",
+  "#geology",
+  "#science",
+  "#didyouknow",
+  "#goldfacts"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-core-gold",
+ "sources": [
+  "University of Göttingen press release no. 85, 22 May 2025, on Messling, Willbold et al., Nature, doi 10.1038/s41586-025-09003-0: \"More than 99.999% of Earth's stores of gold and other precious metals lie buried under 3,000 km of solid rock, locked away within the Earth's metallic core\"; Hawaiian volcanic rocks carry excess 100Ru from the core-mantle boundary; \"material from the core, including gold and other precious metals, is leaking into the Earth's mantle above.\" https://www.uni-goettingen.de/en/73613.html?id=7808",
+  "ScienceDaily, 22 May 2025, repost of the Göttingen release. https://www.sciencedaily.com/releases/2025/05/250522133522.htm",
+  "Discover, Earth's Inner Fort Knox (2006): geologist Bernard Wood of Macquarie University says there is enough gold in the core to coat the surface in 1.5 feet (about 45 cm); iron-loving elements were pulled into the iron-rich core while the surface was a magma ocean. https://www.discovermagazine.com/earths-inner-fort-knox-3114",
+  "IFLScience, 22 Aug 2023: Wood, \"We can say that more than 99% of the Earth's gold is in the core.\" https://www.iflscience.com/99-percent-of-earths-gold-is-in-its-core-70361"
+ ],
+ "notes": "Depth estimates differ by source: Wood about 45 cm (Discover), an unnamed calculation 50 cm (IFLScience), and Willbold 2011 about 4 m (used in sample 07). The script says only 'about knee-deep' and credits Wood. The 2025 study measured ruthenium, not gold itself; keep 'may' on every leaking line. Pitch source livescience.com and popsci.com could not be opened this run; Göttingen's primary release replaces them."
+}
