@@ -38,7 +38,18 @@ Domain status: `site:goldtallyinternational.com` still returns no pages from our
 
 Rate check: Al Amin Jewellers shows 22K Tk 209,427 per bhori on 10 December, the same as our latest row (5 December), so no newer BAJUS change was found.
 
+## Check, 2026-12-11 (third run)
+Domain status: a search for the domain name returns TallyMoney and unrelated bullion sites, none of our pages (Search Console snapshot of 10 Dec shows 87 indexed in Google, so this index lags). No site: searches used.
+
+| Question tested | Owner page | Sources ranking first | Our status | Opening |
+|---|---|---|---|---|
+| how much gold can I take from Dubai to India 2026 | /guides/bringing-gold-to-india-from-abroad/, /guides/dubai-gold-customs-allowance/ | Gulf News (3 URLs), Khaleej Times, BankBazaar, Business Today, Zee Biz, ClearTax, NewsX, News24, Bayut, Angel One, Upstox | not seen | Medium: news and fintech pages; none in the top results links the Baggage Rules notification or the ICP AED 60,000 rule; both our pages do |
+| zakat on silver nisab 595 grams | /guides/zakat-on-silver/ | Musaffa Academy, MUIS (ask.gov.sg), IslamWeb 120628, Al Jazeera, SeekersGuidance, IslamQA 193553 | not seen | Medium: results are fatwa pages; our page cites the same primary bodies and adds sterling silver arithmetic, which none show |
+| is white gold worth less than yellow gold | /guides/white-gold-vs-yellow-gold/ | AOL, Specialty Metals, jewellery retailers (Dana Rebecca, Brilliant Earth, James Allen, Diamond Nexus), APMEX, StoneX | not seen | Medium: retailers only; no assay office or nickel rule among results; our page cites Birmingham and Sheffield assay offices and ECHA |
+| is 10k gold real gold worth anything | /guides/10k-gold-worth/ | The Alloy Market, APMEX, GLD, Robinsons Jewelers, Brilliance, BullionStar, 1stDibs, Garfield Refining, plus spam clones | not seen | Medium: no result cites the FTC rule (16 CFR 23); ours does |
+
 ## Changes made
+- 2026-12-11: build/llms.py: 6 new quick answers (Dubai departure rule, India Baggage Rules 2026 allowance, 10k gold, is gold magnetic, white vs yellow gold, zakat on silver), each repeating the sourced lede of its owner page. llms.txt now has 17 quick answers.
 - 2026-12-10: build/llms.py: "Open data" section (BAJUS history page, JSON and CSV downloads, coverage, credit line) and a quick answer "What is the latest BAJUS gold price?", both generated from bajus-history.json at build time (task from A35).
 - 2026-12-09: build/llms.py: "Quick answers" section (10 questions, one self-contained answer each, linked to the owner page), daily market reports section, Bangla pages section, zakat fact corrected to 85 g and 87.48 g (matches A11's fix), primary sources listed for the key facts and a link to the facts page. llms.txt went from 15 unlisted indexable pages to hubs and utility pages only.
 
