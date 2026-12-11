@@ -1,0 +1,30 @@
+{
+  "id": "sample-22",
+  "series": "tally",
+  "title": "The chemist who tried to mine the sea for gold",
+  "caption": "After World War One, Germany owed huge war debts payable in gold. Fritz Haber, winner of the 1918 Nobel Prize in Chemistry, hoped to help by taking gold out of seawater, and from 1920 to 1926 he worked on the idea. In 1925 the research ship Meteor set off across the Atlantic, testing seawater along the way. Haber had expected about 65 milligrams of gold in every tonne of seawater, but the real amount turned out to be about a thousand times smaller, and the project was abandoned. The sea really does hold gold, but it is so dilute that it is measured in parts per trillion. Follow for a new gold story every day.",
+  "hashtags": [
+    "#gold",
+    "#science",
+    "#ocean",
+    "#history",
+    "#didyouknow",
+    "#goldfacts"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-sea-gold",
+  "slot_utc": "2026-12-11T09:30Z",
+  "sources": [
+    "Nobel Prize, Fritz Haber biographical: \"the Nobel Prize in Chemistry for 1918 (awarded in 1919)\"; \"From 1920 until 1926 he experimented on the recovery of gold from sea water\"; \"Greatly depressed by the failure of this project\". https://www.nobelprize.org/prizes/chemistry/1918/haber/biographical/",
+    "EBSCO Research Starters, German Expedition Discovers the Mid-Atlantic Ridge: the Treaty of Versailles \"required that Germany repay its enormous war debt in gold, and Fritz Haber ... proposed that gold extracted from the international seas might solve the problem\"; \"The Meteor ... was selected for the study\"; \"On April 26, 1925, the Meteor left for Buenos Aires\"; \"arriving home on May 29, 1927\"; \"In 1872, E. Sonstadt reported that the oceans contained a gold concentration of 65 milligrams per metric ton of seawater\". https://www.ebsco.com/research-starters/history/german-expedition-discovers-mid-atlantic-ridge",
+    "Gizmodo, Germany's post World War I scheme to extract gold from seawater: \"Haber initially estimated that sixty-five miligrams of gold could extracted from a metric ton of seawater\"; the amount was \"overestimated by a factor of one-thousand\". https://gizmodo.com/germany-s-post-world-war-i-scheme-to-extract-gold-from-499793752",
+    "Atlas Obscura, There Is Gold in Seawater, But We Can't Get at It: Haber \"sought to refill Germany's post-World-War-I coffers by developing a process to take gold from the sea\"; the team found \"a mistake in his initial calculations that had overestimated the potential yield of gold. The project was abandoned.\" https://atlasobscura.com/articles/gold-ocean-sea-hoax-science-water-boom-rush-treasure",
+    "NOAA Ocean Service, Is there gold in the ocean?: \"Gold in the ocean is so dilute that its concentration is on the order of parts per trillion.\" https://oceanservice.noaa.gov/facts/gold.html"
+  ],
+  "sfx_events": 26,
+  "video": "samples-22.mp4",
+  "cover": "samples-22-cover.jpg",
+  "duration": 48.89,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
