@@ -337,7 +337,7 @@ CUR_PAGES += [
       "Investment gold is exempt from VAT under the EU scheme. Jewellery carries 25% VAT.",
       "The krone is pegged closely to the euro, so DKK prices track EUR prices."],
      [("Is investment gold VAT free in Denmark?", "Yes, under the EU investment gold scheme.")]),
-    ("mxn", "MXN", "Mexican pesos", "Gold price in Mexico today (MXN)", "Gold price in Mexico today",
+    ("mxn", "MXN", "Mexican pesos", "Gold Price Today in Mexico: Centenario and Per Gram in MXN", "Gold price today in Mexico: per gram and the Centenario in pesos",
      "Gold per gram, ounce and kilo in Mexican pesos, from 24K to 10K, with history.",
      ["The Centenario is Mexico's best-known gold coin and contains 37.5 g of fine gold.",
       "10K, 14K and 18K are common in jewellery.",
@@ -808,6 +808,7 @@ NAT_DESC = {
     "idr": "Harga emas hari ini: live gold price in Indonesia per gram in rupiah, Antam Logam Mulia, VAT on jewellery under PMK 48/2023 and PPh 22 rules.",
     "sar": "Gold price in Saudi Arabia today per gram in riyals for 21K, 22K, 24K and 18K, dated, with 15% VAT, making charges and a worked jewellery bill.",
     "thb": "Gold price in Thailand today per baht weight (15.244 g bar, 15.16 g ornament) and per gram for 96.5% gold in baht, dated, with VAT rules and a price graph.",
+    "mxn": "Gold price today in Mexico per gram in pesos for 24K, 18K, 14K and 10K, dated, with the gold value of a Centenario (37.5 g fine) and a price graph.",
     "aed": "Gold rate in Dubai today: the dated Dubai Gold and Jewellery Group rate per gram and tola for 24K, 22K, 21K and 18K, with VAT, making charges and live price.",
 }
 
@@ -951,6 +952,23 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
                  f"At the last reported price ({d}), the gold value was {m(ref_karat_g(24))} per gram of 24K, {m(ref_karat_g(22))} of 22K, {m(ref_karat_g(21))} of 21K (Saudi gold), "
                  f"{m(ref_karat_g(18))} of 18K and {m(ref_karat_g(14))} of 14K. These are spot-based figures. A jeweller's selling price is higher, and a pawnshop appraisal or buyback offer is lower. "
                  "The board on this page shows the live figure.")] + faqs
+        fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
+    if slug == "mxn" and ref_has("MXN"):
+        # Answer-first dated lede for "gold price for today" in Mexico, per gram and Centenario (A41, 11 Dec, queue row 29, CEO decision 22)
+        d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+        m = lambda v: money_ref(v, "MXN")
+        lede = (f"<strong>Gold price today in Mexico: at the last reported price ({d}), 24K gold was {m(ref_karat_g(24))} per gram, "
+                f"18K {m(ref_karat_g(18))}, 14K {m(ref_karat_g(14))} and 10K {m(ref_karat_g(10))}, so the 37.5 g of fine gold in a Centenario was worth about {m(ref_karat_g(24) * 37.5)}.</strong> "
+                "These are gold values before any tax, the dealer's premium and making charges. The board below updates live with the time of each price; "
+                "banks and coin dealers post their own buying and selling prices for the Centenario, so compare any quote with these figures. "
+                "For jewellery karats in other currencies see the <a href='/gold-price/14k/'>14K gold price</a> and the <a href='/gold-price/10k/'>10K gold price</a>.")
+        faqs = [("What is the gold price today in Mexico per gram?",
+                 f"At the last reported price ({d}), the gold value was {m(ref_karat_g(24))} per gram of 24K, {m(ref_karat_g(22))} of 22K, {m(ref_karat_g(18))} of 18K, "
+                 f"{m(ref_karat_g(14))} of 14K and {m(ref_karat_g(10))} of 10K. These are spot-based figures. Jewellers sell above them and buyers pay below them. "
+                 "The board on this page shows the live figure."),
+                ("What is a Centenario worth in gold today?",
+                 f"A Centenario (50 pesos) weighs 41.667 g at 900 fineness and holds 37.5 g of fine gold, about 1.2057 troy ounces. At the last reported price ({d}) that gold was worth about {m(ref_karat_g(24) * 37.5)}. "
+                 "Dealers sell the coin above its gold value and buy it back below it, so ask for both prices.")] + [f for f in faqs if f[0] != "How much gold is in a Centenario?"]
         fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     if code == "USD" and REF:
         # Answer-first dated lede for "gold price today in the USA" and "gold price for today" (A33, 11 Dec, task 202612101734)
