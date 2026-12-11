@@ -259,7 +259,7 @@ CUR_PAGES += [
       ("Why is the çeyrek price not exactly its gold value?", "Jewellers add a premium for minting and handling, and they quote a lower price when they buy a coin back. Compare the quote with the coin's pure gold content multiplied by the day's 24 ayar gram rate to see the premium."),
       ("Is there VAT on gold in Türkiye?", "Deliveries of bar gold are exempt under Article 17/4-g of the VAT Law. For jewellery and coins, VAT is charged on the price minus the bar gold value, so mainly on workmanship and margin. Confirm the current rate with GİB or a tax adviser."),
       ("Who sets the gold price in the Grand Bazaar?", "No single body. Each jeweller sets its own buying and selling prices from the world price and the dollar to lira rate, with Borsa Istanbul's Precious Metals Market as the wholesale reference.")]),
-    ("egp", "EGP", "Egyptian pounds", "Gold price in Egypt today: 21 karat per gram (EGP)", "Gold price in Egypt today (21, 18 and 24 karat)",
+    ("egp", "EGP", "Egyptian pounds", "Gold Price Today in Egypt: 21K, 24K, 18K per Gram in EGP", "Gold price today in Egypt: 21, 24 and 18 karat per gram in pounds",
      "Gold price per gram in Egyptian pounds for 24K, 21K and 18K, with history.",
      ["<strong>Gold in Egypt is priced per gram for each karat, and 21 karat is the price most people ask for.</strong> Local prices move with the world gold price and with the pound to dollar exchange rate (<a href='https://egyptianstreets.com/2026/05/04/egypts-gold-boom-makes-fakes-harder-to-spot/' rel='noopener' target='_blank'>Egyptian Streets, 4 May 2026</a>). Jewellers add a workmanship charge (masna'eya) per gram on top of the gold price, and offer less than the gold price when they buy back.",
       "<strong>Karats and the official stamp.</strong> 21 karat (87.5% gold) is the most traded karat in Egypt, followed by 18 karat (75%) and 24 karat, which is nearly pure gold. Gold must be officially tested and stamped before it is sold. The stamp is applied by the Stamping and Weights Authority, which works under the Ministry of Supply and Internal Trade; in August 2026 the ministry said it would upgrade its stamping systems so that products carry the official stamp and meet the standards (<a href='https://www.dailynewsegypt.com/2026/08/10/egypts-supply-ministry-to-upgrade-gold-stamping-systems-with-modern-technology-to-tighten-market-regulation/' rel='noopener' target='_blank'>Daily News Egypt, 10 August 2026</a>). Ask for the stamp and the karat on your receipt.",
@@ -800,7 +800,7 @@ NAT_DESC = {
     "aud": "Gold price in Australia today: live price per gram and ounce in Australian dollars from 24K to 9K, with GST rules for bullion, jewellery and coins.",
     "sgd": "Gold price in Singapore today per gram for 999 and 916 gold in SGD, live, with a price graph, GST on bullion and jewellery and how to check a quote.",
     "myr": "Harga emas hari ini: live gold price in Malaysia per gram for emas 999 and 916 in ringgit, with Kijang Emas sizes, SST status and gold bar import duty.",
-    "egp": "Gold price in Egypt today: live 21, 18 and 24 karat gold per gram in Egyptian pounds, with the official stamp, VAT on workmanship and the gold pound.",
+    "egp": "Gold price today in Egypt per gram in pounds for 21, 24 and 18 karat, dated, with the gold pound (8 g of 21K), VAT on workmanship and a price graph.",
     "ngn": "Gold price in Nigeria today: live gold per gram in naira from 24K to 9K, how naira prices are set, the CBN gold purchase programme and VAT rules.",
     "php": "Gold rate today in the Philippines: the gold price per gram in pesos for 24K, 22K, 21K (Saudi gold), 18K and 14K, dated, with pawnshop and BSP buying rules.",
     "lkr": "Gold price in Sri Lanka today per pawn (8 g sovereign) and per gram in rupees for 24K, 22K, 21K and 18K, with a price graph and Sea Street rates.",
@@ -987,6 +987,22 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
                 ("Does the gold price in Japan include consumption tax?",
                  f"Retail prices from Japanese dealers usually include the 10% consumption tax. The figures on this page are before tax, so multiply by 1.1 to compare: at the last reported price ({d}), "
                  f"24K was {m(ref_karat_g(24))} per gram before tax and about {m(ref_karat_g(24) * 1.1)} with it.")] + faqs
+        fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
+    if slug == "egp" and ref_has("EGP"):
+        # Answer-first dated lede for "gold price today egypt" (positions 4.2 to 5.7), 21 karat first (A41, 11 Dec, queue row 31, CEO decision 22)
+        d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+        m = lambda v: money_ref(v, "EGP", 0)
+        lede = (f"<strong>Gold price today in Egypt: at the last reported price ({d}), 21 karat gold was {m(ref_karat_g(21))} per gram, "
+                f"24 karat {m(ref_karat_g(24))} and 18 karat {m(ref_karat_g(18))}, so the gold in one gold pound (8 g of 21 karat) was worth about {m(ref_karat_g(21) * 8)}.</strong> "
+                "These are gold values before the workmanship charge (masna'eya), VAT on that charge and any coin premium. The board below updates live with the time of each price; "
+                "Egyptian jewellers set their own buying and selling prices from the world price and the pound to dollar rate, so compare any quote with these figures. "
+                "For the same karats in other currencies see the <a href='/gold-price/21k/'>21K gold price</a> and the <a href='/gold-price/18k/'>18K gold price</a>.")
+        faqs = [("What is the 21 karat gold price in Egypt today?",
+                 f"At the last reported price ({d}), the gold value of 21 karat was {m(ref_karat_g(21))} per gram, which is the 24 karat price ({m(ref_karat_g(24))}) multiplied by 0.875. "
+                 "A jeweller's selling price adds masna'eya per gram and VAT on it, and its buying price is lower. The board on this page shows the live figure."),
+                ("What is the price of a gold pound in Egypt today?",
+                 f"An Egyptian gold pound (geneih dahab) weighs 8 grams of 21 karat gold and holds 7 grams of pure gold. At the last reported price ({d}) that gold was worth about {m(ref_karat_g(21) * 8)}. "
+                 "Shops sell the coin above its gold value and buy it back below it, so ask for both prices.")] + [f for f in faqs if f[0] not in ("What is the 21 karat gold price in Egypt per gram?", "How much does an Egyptian gold pound weigh?")]
         fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     if code == "USD" and REF:
         # Answer-first dated lede for "gold price today in the USA" and "gold price for today" (A33, 11 Dec, task 202612101734)
