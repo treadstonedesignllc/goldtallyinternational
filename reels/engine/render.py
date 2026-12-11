@@ -496,6 +496,22 @@ def sfx_events(script, words):
             else:
                 b0 = _cue(s, words, s.get("back_cue"), 1.5)
                 ev.append((st + b0, "impact")); ev.append((st + b0 + .35, "pop"))
+        if t == "sea":
+            m = s.get("mode", "ship")
+            if m == "ship":
+                ev.append((st + _cue(s, words, s.get("ship_cue"), .3), "pop"))
+                r0 = _cue(s, words, s.get("route_cue"), 1.2)
+                ev.append((st + r0, "whoosh2"))
+                s0 = _cue(s, words, s.get("sample_cue"), r0 + 1.5)
+                ev.append((st + s0, "pop")); ev.append((st + s0 + .3, "ding"))
+            elif m == "found":
+                f0 = _cue(s, words, s.get("found_cue"), 1.4)
+                ev.append((st + f0, "impact")); ev.append((st + f0 + .8, "pop"))
+            else:
+                h0 = _cue(s, words, s.get("hope_cue"), .8)
+                for k in range(3):
+                    ev.append((st + h0 + k * .35, "pop"))
+                ev.append((st + h0 + 1.2, "coin"))
         if t == "statement" and s.get("art"):
             for k in range(3 if s["art"].get("type") == "seeds" else 2):
                 ev.append((st + .9 + k * .9, "pop"))
