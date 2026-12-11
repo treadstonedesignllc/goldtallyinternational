@@ -92,12 +92,12 @@ CUR_PAGES = [
       "21K and 22K are popular for jewellery, and 18K for diamond pieces.",
       "Ask for an invoice that shows weight, karat, gold rate and making charge separately."],
      [("Why are Kuwait gold prices shown to three decimals?", "The dinar is divided into 1,000 fils, so prices are quoted to three decimal places.")]),
-    ("inr", "INR", "Indian rupees", "Gold rate in India today: IBJA rate per 10 grams", "Gold rate in India today",
+    ("inr", "INR", "Indian rupees", "Gold Rate in India Today: 22K (916) and 24K per 10 Grams", "Gold rate in India today: 22K (916) and 24K per gram and 10 grams",
      "The IBJA gold rate per gram and per 10 grams for 24K, 22K, 18K and 14K, how duty and GST build the Indian price, and the live world price in rupees.",
      ["Retail gold rates in India are usually quoted per 10 grams for 24K (999) and 22K (916) gold. Most jewellers start from the benchmark published by the <a href='https://www.ibjarates.com/' rel='noopener' target='_blank'>India Bullion and Jewellers Association (IBJA)</a>, which issues AM and PM rates for 999, 995, 916, 750 and 585 gold on each trading day, then add their own margin. That is why rates differ slightly between cities and shops.",
       "The Indian price is built in layers: the international price converted to rupees, plus import duty, which gives the bullion rate; then making charges; then GST. Since 13 May 2026 the duty on gold has been 15%, made up of 10% basic customs duty and 5% Agriculture Infrastructure and Development Cess, up from 6% (<a href='https://www.businesstoday.in/latest/economy/story/india-hikes-gold-silver-import-duty-to-15-to-curb-imports-but-industry-warns-grey-marketers-may-531170-2026-05-13' rel='noopener' target='_blank'>Business Today</a>, <a href='https://www.khaleejtimes.com/business/markets/indian-gold-silver-futures-jump-import-tariffs-raised' rel='noopener' target='_blank'>Khaleej Times</a>, 13 May 2026). The change was made by Customs notifications 15/2026 and 16/2026 of 12 May 2026.",
       "GST on gold jewellery is 3% of the full bill, including the making charge. Duty and GST rates change with budgets and notifications, so confirm the current rates with the <a href='https://www.cbic.gov.in/' rel='noopener' target='_blank'>Central Board of Indirect Taxes and Customs</a>.",
-      "Hallmarked jewellery carries the BIS logo, a purity grade such as 22K916 and a six character HUID code, which you can verify with the BIS Care app.",
+      "Hallmarked jewellery carries the BIS logo, a purity grade such as 22K916 and a six character HUID code, which you can verify with the BIS Care app: <a href='/guides/check-bis-hallmark-huid/'>how to check a BIS hallmark and HUID</a> shows the steps. For what the 916 mark means for purity and value, see <a href='/guides/what-is-916-gold/'>what is 916 gold</a>, and for how a shop adds wastage and making charges to the gold rate, <a href='/guides/gold-making-charges-explained/'>gold making charges explained</a>.",
       "The live board at the top of this page converts the international spot price to rupees. It excludes duty, GST and dealer margins, so it sits below the IBJA rate. Use the IBJA rate for shop prices and the board to follow the world price."],
      [("What is the IBJA gold rate today?", "The table on this page shows the latest IBJA rate we hold for 24K, 22K, 18K and 14K gold, per gram and per 10 grams, with its date. IBJA publishes new rates on every trading day, so confirm the current figure on ibjarates.com."),
       ("What is the import duty on gold in India?", "15% since 13 May 2026: 10% basic customs duty plus 5% Agriculture Infrastructure and Development Cess. It was 6% before. Confirm the current rate with CBIC."),
@@ -466,7 +466,7 @@ def _national_block(slug):
         ex = ("<h2>Worked example: a 10 gram 22K piece</h2>"
               f"<p>At the 22K rate of AED {g['22']:,.2f} per gram, 10 g of 22K gold is worth AED {gold:,.2f}. With an example making charge of 10%, AED {mk:,.2f}, "
               f"and 5% VAT on both, AED {vat:,.2f}, the bill comes to AED {gold + mk + vat:,.2f}. Making charges differ by shop and design, so compare them for the same piece.</p>")
-    return (f'<h2>{cfg["head"]}</h2>'
+    return (f'<h2 id="{"ibja-rate" if slug == "inr" else "national-rate"}">{cfg["head"]}</h2>'
             f'<p>Rates for {when}. {cfg["basis"]} Source: <a href="{src}" rel="noopener" target="_blank">{body}</a>.</p>'
             f'<div class="tbl-wrap"><table class="tbl"><caption>{cfg["short"]} gold rates, {when}</caption><thead><tr><th scope="col">Grade</th><th scope="col">Per gram</th><th scope="col">{ulab}</th></tr></thead><tbody>{rows}</tbody></table></div>'
             f'<p>This is a dated record, not a live price. A newer rate may have been announced since {when}.</p>{ex}')
@@ -715,7 +715,7 @@ UNITS = {"bdt": "gram and vori", "inr": "gram and 10 grams", "pkr": "tola and 10
 NAT_DESC = {
     "usd": "Gold price today in the USA: live spot gold per troy ounce and per gram in US dollars for 24K, 22K, 18K, 14K and 10K, with US Mint coins and IRS tax rules.",
     "bdt": "Gold price in Bangladesh today: the BAJUS rate per vori and per gram for 22K, 21K, 18K and traditional gold, with VAT rules and the live world price.",
-    "inr": "Gold rate in India today: the IBJA rate per gram and per 10 grams for 24K, 22K and 18K, with import duty, GST and the live world price in rupees.",
+    "inr": "Gold rate in India today: the latest IBJA 22K (916) and 24K (999) rate per gram and per 10 grams, dated and sourced, with duty, GST and the live price.",
     "pkr": "Gold rate in Pakistan today: the sarafa rate per tola and per gram for 24K and 22K, with sales tax, karat maths and the live world price in rupees.",
     "npr": "Gold price in Nepal today: the FENEGOSIDA rate per tola for fine and tejabi gold, with customs duty, bank import rules and the live world price in rupees.",
     "try": "Gram altın today: the gold price in Türkiye per gram in lira for 24 and 22 ayar, çeyrek and Cumhuriyet coin weights from Darphane, VAT rules and history.",
@@ -757,6 +757,18 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
                    ("Do these prices include tax or making charges?", "No. They are spot-based prices: the international price converted to the currency, before any duty, tax, dealer premium or making charge.")]
     fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     lede = f"{desc} Spot-based figures, before tax and making charges."
+    if slug == "inr":
+        # Answer-first dated IBJA lede for "gold rate in India today" and "916 gold rate" (A41, 11 Dec, queue row 13)
+        e, when = national_rate("inr")
+        g = (e or {}).get("gold", {})
+        if "24" in g and "22" in g:
+            lede = (f"<strong>Gold rate in India today: the latest IBJA rate, for {when}, is ₹{_inr(g['24'])} per gram of 24K (999) gold "
+                    f"and ₹{_inr(g['22'])} per gram of 22K (916), about ₹{_inr(g['24'] * 10)} and ₹{_inr(g['22'] * 10)} per 10 grams, before 3% GST and making charges.</strong> "
+                    "The <a href='#ibja-rate'>IBJA table</a> lists 18K and 14K too. The board below shows the live world price in rupees, which excludes import duty and so sits lower.")
+            faqs = [(f"What is the 916 gold rate per gram in India today?",
+                     f"The latest IBJA rate, for {when}, is ₹{_inr(g['22'])} per gram of 22K (916) gold, about ₹{_inr(g['22'] * 10)} per 10 grams, before 3% GST and making charges. "
+                     "IBJA publishes new rates on each trading day, and a jeweller's own board rate can sit above it.")] + faqs
+            fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     if code == "USD" and REF:
         # Answer-first dated lede for "gold price today in the USA" and "gold price for today" (A33, 11 Dec, task 202612101734)
         d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
