@@ -1,0 +1,255 @@
+{
+  "updated": "2026-12-11T00:21:00Z",
+  "price_note": "Spot gold was near $3,681.70 an ounce in late afternoon New York trading on Thursday 10 December, down $150.00 or 3.91% on the day, Kitco reported.",
+  "fundamental": {
+    "score": -0.73,
+    "confidence": "Medium"
+  },
+  "headline": "Gold falls about 3.9% to near $3,682 as stocks slide and the Fed points to more rate rises",
+  "summary": "Spot gold was near $3,681.70 an ounce in late New York trading on Thursday, down 3.91% on the day, and silver fell 7.98%, Kitco reported. The fall came as US stocks dropped about 3% and the Fed's projection of further rate rises in 2027 weighed on metals that pay no interest, with other major central banks also expected to raise rates next week. Support comes from central banks, which bought a net 40 tonnes of gold in October, and from tension around Iran and the Strait of Hormuz. The US Senate still has to approve the House funding bill before funding expires at the end of Friday. Bearish weight is 7 and bullish weight 3 out of 11, a reading of -0.73 with medium confidence.",
+  "factors": [
+    {
+      "name": "US interest rates",
+      "direction": "bearish",
+      "weight": 3,
+      "detail": "The Fed unanimously raised its policy rate by 0.25 percentage points to a target range of 4.00% to 4.25% on 9 December, and its projections point to another half percentage point of rises in 2027, Kitco reported. The 10-year Treasury yield traded near 4.95% on 10 December. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
+      "source": {
+        "title": "Kitco: Gold plunges nearly 4%, silver drops 8% amid Fed fears and equity selloff",
+        "url": "https://www.kitco.com/news/article/2026-12-10/gold-plunges-nearly-4-silver-drops-8-amid-fed-fears-and-equity-selloff"
+      }
+    },
+    {
+      "name": "Stock market sell-off",
+      "direction": "bearish",
+      "weight": 2,
+      "detail": "The S&P 500 fell 2.91% to 7,046.57 and the Dow 3.13% to 49,148.59 on 10 December, The Motley Fool reported. Kitco described heavy liquidation across precious metals during the equity sell-off, with silver down 7.98%. In sharp sell-offs some holders sell gold to raise cash, which can weigh on the price.",
+      "source": {
+        "title": "The Motley Fool: Stock Market Today, Dec. 10",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/"
+      }
+    },
+    {
+      "name": "Rate rises abroad",
+      "direction": "bearish",
+      "weight": 1,
+      "detail": "Reuters reported on 10 December that the European Central Bank is expected to raise its rate by 0.25 points to 2.75% and the Bank of Japan by 0.25 points to 1.5% next week, and that markets see a high chance the Bank of England raises rates on 17 December. Higher rates around the world raise the cost of holding gold.",
+      "source": {
+        "title": "Reuters (via KWSN): Major central banks keep hiking rates, but next year could see some cuts",
+        "url": "https://kwsn.com/2026/12/10/major-central-banks-keep-hiking-rates-but-next-year-could-see-some-cuts/"
+      }
+    },
+    {
+      "name": "US inflation",
+      "direction": "bearish",
+      "weight": 1,
+      "detail": "Consumer prices fell 0.1% in November and were 3.7% higher than a year earlier, with gasoline down 8.6% on the month and shelter up 0.4%, Kitco reported from the Bureau of Labor Statistics release. Inflation well above the Fed's goal supports the case for further rate rises, which usually weigh on gold.",
+      "source": {
+        "title": "BLS: Consumer Price Index",
+        "url": "https://www.bls.gov/cpi/"
+      }
+    },
+    {
+      "name": "Central bank gold buying",
+      "direction": "bullish",
+      "weight": 2,
+      "detail": "Central banks bought a net 40 tonnes of gold in October, led by China and Poland, while Russia and Kazakhstan were the largest sellers, Kitco reported on 3 December from World Gold Council data. Steady official buying adds to demand for gold.",
+      "source": {
+        "title": "Kitco: Central banks buy net 40t of gold in October led by China and Poland",
+        "url": "https://www.kitco.com/news/article/2026-12-03/central-banks-buy-net-40t-gold-october-led-china-and-poland-russia-and"
+      }
+    },
+    {
+      "name": "Middle East tension",
+      "direction": "bullish",
+      "weight": 1,
+      "detail": "Kitco cited uncertainty over the Strait of Hormuz and relations between the US and Iran among the forces in the market on 10 December. Geopolitical risk usually adds to demand for gold as a safe asset.",
+      "source": {
+        "title": "Kitco: Gold plunges nearly 4%, silver drops 8% amid Fed fears and equity selloff",
+        "url": "https://www.kitco.com/news/article/2026-12-10/gold-plunges-nearly-4-silver-drops-8-amid-fed-fears-and-equity-selloff"
+      }
+    },
+    {
+      "name": "US government funding",
+      "direction": "neutral",
+      "weight": 1,
+      "detail": "Federal funding expires at the end of Friday 11 December. The House passed a bill funding the government through 19 March 2027 by 344 to 74 on 9 December, and the Senate has not yet approved it; Senate leaders have set up a vote on it, USA TODAY Network reported. A shutdown usually adds to demand for safe assets; a deal would remove that support.",
+      "source": {
+        "title": "USA TODAY Network (via Yahoo): Will government shut down Friday? Latest Senate vote update",
+        "url": "https://www.yahoo.com/news/politics/articles/government-shut-down-friday-latest-145114489.html"
+      }
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-10",
+      "title": "Gold falls 3.91% to near $3,681.70 and silver 7.98% to near $43.14 in late New York trading",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-10/gold-plunges-nearly-4-silver-drops-8-amid-fed-fears-and-equity-selloff",
+      "impact": "bearish",
+      "why": "Kitco linked the fall to expected Fed rate rises in 2027, a broad stock sell-off and a firmer dollar."
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Senate leader Thune drops wider spending package and sets a Friday vote on the House stopgap",
+      "source": "Newsmax via Yahoo",
+      "url": "https://www.yahoo.com/news/politics/articles/thune-scuttles-megabill-senate-votes-210824299.html",
+      "impact": "neutral",
+      "why": "A shutdown would begin at 12:01 a.m. EST on Saturday 12 December if the Senate does not pass the bill."
+    },
+    {
+      "date": "2026-12-10",
+      "title": "S&P 500 falls 2.91% and Nasdaq 3.03% after the inflation report",
+      "source": "The Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/",
+      "impact": "bearish",
+      "why": "Selling across markets added to liquidation in precious metals."
+    },
+    {
+      "date": "2026-12-10",
+      "title": "ECB, Bank of Japan and Bank of England expected to raise rates next week",
+      "source": "Reuters via KWSN",
+      "url": "https://kwsn.com/2026/12/10/major-central-banks-keep-hiking-rates-but-next-year-could-see-some-cuts/",
+      "impact": "bearish",
+      "why": "Rising rates in several major economies raise the cost of holding gold."
+    },
+    {
+      "date": "2026-12-10",
+      "title": "US consumer prices fall 0.1% in November; annual rate 3.7%",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-10/gold-plunges-nearly-4-silver-drops-8-amid-fed-fears-and-equity-selloff",
+      "impact": "neutral",
+      "why": "Lower gasoline prices pulled the monthly figure down, but annual inflation stays well above the Fed's goal."
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Senate fails 45 to 50 to advance a year-end spending package; House passes stopgap 344 to 74",
+      "source": "Anadolu Agency",
+      "url": "https://www.anews.com.tr/americas/2026/12/10/us-senate-fails-to-advance-government-funding-bill-to-avert-dec-11-shutdown",
+      "impact": "neutral",
+      "why": "The failed vote left the House bill as the main route to avoid a shutdown."
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Central banks buy a net 40 tonnes of gold in October, led by China and Poland",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-03/central-banks-buy-net-40t-gold-october-led-china-and-poland-russia-and",
+      "impact": "bullish",
+      "why": "Official buying remains a steady source of demand."
+    }
+  ],
+  "calendar": [
+    {
+      "when": "2026-12-15T13:30:00Z",
+      "event": "US producer price index (PPI) for November",
+      "country": "US",
+      "why": "Producer prices feed into the inflation outlook that shapes Fed rate decisions.",
+      "source": "https://www.bls.gov/schedule/news_release/ppi.htm"
+    },
+    {
+      "when": "2026-12-17T12:00:00Z",
+      "event": "Bank of England rate decision, Monetary Policy Summary and minutes",
+      "country": "UK",
+      "why": "A rate rise abroad adds to the global rise in the cost of holding gold.",
+      "source": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+    },
+    {
+      "when": "2026-12-17T13:15:00Z",
+      "event": "European Central Bank monetary policy decision (meeting 16 to 17 December)",
+      "country": "EU",
+      "why": "ECB rates move the euro and the dollar, which affect the dollar price of gold.",
+      "source": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+    },
+    {
+      "when": "2026-12-18T03:00:00Z",
+      "event": "Bank of Japan policy decision (meeting 17 to 18 December; announcement time is not fixed)",
+      "country": "JP",
+      "why": "Japanese rate changes move the yen and global bond yields.",
+      "source": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+    }
+  ],
+  "watch": [
+    "The Senate vote on the House funding bill before funding expires at the end of Friday 11 December.",
+    "Whether selling in stock markets continues to spill over into gold and silver.",
+    "US producer prices for November at 13:30 GMT on Tuesday 15 December.",
+    "Rate decisions from the Bank of England and the ECB on 17 December and the Bank of Japan on 18 December.",
+    "Comments from Fed officials on the projected rate rises for 2027."
+  ],
+  "history": [
+    {
+      "updated": "2026-12-06T14:30:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-06T18:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-07T00:20:00Z",
+      "fundamental": 0.17
+    },
+    {
+      "updated": "2026-12-07T06:20:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-07T12:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-07T18:22:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T00:21:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T06:35:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T12:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T18:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-09T00:23:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-09T06:21:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-09T12:21:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-09T18:20:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-10T00:25:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-10T06:22:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-10T12:21:00Z",
+      "fundamental": -0.5
+    },
+    {
+      "updated": "2026-12-10T18:21:00Z",
+      "fundamental": -0.57
+    },
+    {
+      "updated": "2026-12-11T00:21:00Z",
+      "fundamental": -0.73
+    }
+  ]
+}
