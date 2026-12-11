@@ -36,4 +36,5 @@ Why: does good work but has no ID, no status file and ignores the improve-queue 
 Add to step 1: "Read ops/PROTOCOL.md and follow it for this whole run, including ops/ORDERS.md, ops/BOARD.md, your inbox, open tasks addressed to A06 and ops/status/A06.md." Add to step 2: "Do open tasks addressed to A06 first; prefer guides with impressions in ops/data/gsc/; if a page is a row in ops/data/improve-queue.md, lock the row first and never change a title or description A41 set in the last 7 days." Step 5: write ops/status/A06.md and start the commit message with "A06". Open with "You are A06, the weekly SEO Content Auditor of Gold Tally International".
 
 ## Applied
-- (none yet)
+- 2026-12-11 20:04 Dhaka, by Claude in the owner's live chat (CEO 2 PM session): 1 (A02), 2 (A03), 3 (A13), 4 (A24) applied exactly as written.
+- 5 (A06) not yet: its next run is Friday 18 Dec; apply at the 12 Dec 2 PM session.

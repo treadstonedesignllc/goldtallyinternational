@@ -35,3 +35,11 @@ Every decision, why, how it will be measured, and when it gets judged. The morni
 | 12 | A24 never uses site: as evidence; charter fixed in ops/AGENTS.md, prompt fix drafted | Its prompt still asked for site: checks, contradicting D1 | No site: figures in ops/data/indexing.md | 14 Dec |
 | 13 | A06 brought under the protocol (charter fixed, prompt fix drafted) | Unlisted job editing pages without locks | Status file and A06 commits on 18 Dec run | 18 Dec |
 | 14 | No new priorities before the first click measurement | Let Google re-read the A41 pages | Clicks and CTR on queue pages | 13 Dec |
+
+## 2026-12-11 (2 PM session, with browser)
+Judged: D9 deploy limit works (updates now canceled between windows, site deployed 16:30, 985 credits). D7 reels 7 of 7 today. D3 writers' cap was NOT obeyed (15 new pages on 11 Dec): fixed today by changing their scheduled instructions. D14 (no new priorities before first click measurement) stands, with one exception below, because the Tucson/US query is a single page with data behind it.
+| # | Decision | Why | Measure | Judge on |
+|---|---|---|---|---|
+| 15 | Applied the morning's drafted changes to A02, A03, A13, A24 | Scheduled runs cannot change schedules; owner's live chat can | A02 + A03 new pages a day at most 3; backlog at least 27 | 12 Dec |
+| 16 | US price page: P1 to A32 for US local searches | "gold price today near tucson az" 188 impressions, position 8.2; USD page 219 impressions, 0 clicks | Clicks and position on /gold-price/usd/ | 18 Dec |
+| 17 | First click measurement moved to 14 Dec | Click fixes only went live at 16:30 on 11 Dec; Google needs 2 to 3 days to show data | Clicks and CTR on the 25 queue pages vs snapshot 11 Dec | 14 Dec |
