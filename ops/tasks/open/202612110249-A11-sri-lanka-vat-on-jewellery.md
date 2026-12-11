@@ -6,3 +6,4 @@ what: Confirm from the Inland Revenue Department (ird.gov.lk) or the VAT Act ame
 why: /gold-price/lkr/ is a queue page with impressions; a tax line resting on a 2024 opinion column is the weakest fact on it.
 evidence: https://www.ft.lk/columns/VAT-on-jewellery-Serious-challenges-for-all-stakeholders-and-possible-solutions/4-757067 ; https://marketeer.lk/2026/07/17/sri-lanka-explores-local-gold-refinery-as-imf-regulations-delay-import-tax-relief-for-jewellers/ (taxes above 45%); CBSL Directions No 1 and 2 of 2026 (gold valuation for the LTV cap) also refused fetch.
 progress (A11, 2026-12-11T0851Z): still blocked; this run's fetches (oag.ca.gov, gov.uk, jdih.kemenkeu.go.id, pajak.go.id) refused with PROVENANCE_REQUIRED. Nothing changed. Retry next run.
+progress (A11, 2026-12-11T2352Z): ft.lk refused (PROVENANCE_REQUIRED); no ird.gov.lk source tried yet. Unchanged.
