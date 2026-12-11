@@ -247,7 +247,7 @@ CUR_PAGES += [
       "9ct and 18ct are the most common jewellery grades.",
       "Because the rand moves against the dollar, local gold prices can change even when the dollar price is flat."],
      [("How much gold is in a Krugerrand?", "One troy ounce of fine gold, in a 22K alloy coin weighing about 33.93 g.")]),
-    ("try", "TRY", "Turkish lira", "Gram altın today: gold price in Türkiye per gram (TRY)", "Gold price in Türkiye today",
+    ("try", "TRY", "Turkish lira", "Gold Rate Today in Turkey: Gram Altın and Çeyrek in Lira", "Gold rate today in Turkey (Türkiye): gram altın and çeyrek in lira",
      "Gram gold (gram altın), 22 ayar and çeyrek prices in Turkish lira, with history.",
      ["In Türkiye gold is priced per gram in lira. People buy it as gram altın, small 24 ayar bars sold by weight, as 22 ayar Cumhuriyet coins such as the çeyrek, and as 22 ayar bracelets (bilezik) and other jewellery priced at the day's 22 ayar gram rate plus a workmanship charge (işçilik). 14 ayar is common for everyday jewellery.",
       "There is no single official retail rate. The gram price follows the world price per troy ounce in US dollars and the dollar to lira rate: ounce price × USD/TRY ÷ 31.1035 gives the lira price of one gram of pure gold, as price sites such as <a href='https://altin.doviz.com/kapalicarsi/gram-altin/bilgi' rel='noopener' target='_blank'>Döviz.com</a> explain. The wholesale reference is the Precious Metals Market of <a href='https://borsaistanbul.com/piyasalar/kiymetli-madenler-ve-kiymetli-taslar-piyasasi' rel='noopener' target='_blank'>Borsa Istanbul</a>, where authorised members trade gold, silver, platinum and palladium on weekdays. Jewellers in the Kapalıçarşı (Grand Bazaar) and elsewhere then post their own buying and selling prices for gram altın, each coin and 22 ayar gold, and these move through the day.",
@@ -483,7 +483,7 @@ def _try_block():
     rows = "".join(f'<tr><th scope="row">{n}</th><td>{a:.3f} g</td><td>{b:.3f} g</td><td>{b * 22 / 24:.3f} g</td></tr>' for n, a, b in _TR_COINS)
     ex = 6000
     c = 1.754 * 22 / 24
-    return (f'<h2>Cumhuriyet coin weights and gold content</h2>'
+    return (f'<h2 id="try-coin-table">Cumhuriyet coin weights and gold content</h2>'
             f'<p>Weights from Darphane; all coins are 22 ayar (22/24 pure). Multiply the pure gold column by the day\'s 24 ayar gram rate to get a coin\'s gold value before the jeweller\'s premium.</p>'
             f'<div class="tbl-wrap"><table class="tbl"><caption>Cumhuriyet gold coin weights (Darphane, July 2026)</caption><thead><tr><th scope="col">Coin</th><th scope="col">Sikke</th><th scope="col">Ziynet</th><th scope="col">Pure gold in ziynet</th></tr></thead><tbody>{rows}</tbody></table></div>'
             f'<h2>Worked example: what a çeyrek\'s gold is worth</h2>'
@@ -795,7 +795,7 @@ NAT_DESC = {
     "inr": "Gold rate in India today: the latest IBJA 22K (916) and 24K (999) rate per gram and per 10 grams, dated and sourced, with duty, GST and the live price.",
     "pkr": "Gold rate in Pakistan today: the dated sarafa association rate per tola, 10 grams and gram for 24K and 22K, with sales tax, karat maths and the live price.",
     "npr": "Gold price in Nepal today: the FENEGOSIDA rate per tola for fine and tejabi gold, with customs duty, bank import rules and the live world price in rupees.",
-    "try": "Gram altın today: the gold price in Türkiye per gram in lira for 24 and 22 ayar, çeyrek and Cumhuriyet coin weights from Darphane, VAT rules and history.",
+    "try": "Gold rate today in Turkey: gram altın (24 ayar) and 22 ayar per gram in lira, dated, with the gold in a çeyrek, Darphane coin weights and VAT rules.",
     "cad": "Gold price in Canada today: live price per gram and ounce in Canadian dollars from 24K to 10K, with GST/HST rules, quality marks and the Gold Maple Leaf.",
     "aud": "Gold price in Australia today: live price per gram and ounce in Australian dollars from 24K to 9K, with GST rules for bullion, jewellery and coins.",
     "sgd": "Gold price in Singapore today per gram for 999 and 916 gold in SGD, live, with a price graph, GST on bullion and jewellery and how to check a quote.",
@@ -913,6 +913,21 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
         faqs = [("What is the 21K gold price per gram in Saudi Arabia today?",
                  f"At the last reported price ({d}), 21K gold (875) was {m(ref_karat_g(21))} per gram and {m(ref_karat_g(21) * 10)} per 10 grams, the gold value only. "
                  "A jeweller adds a making charge and 15% VAT, so the shop price is higher. The board on this page shows the live figure.")] + faqs
+        fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
+    if slug == "try" and ref_has("TRY"):
+        # Answer-first dated lede for "gold rate today" and "turkish gold prices" (A41, 11 Dec, queue row 28, CEO decision 22)
+        d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+        m = lambda v: money_ref(v, "TRY")
+        cq = 1.754 * 22 / 24
+        lede = (f"<strong>Gold rate today in Turkey: at the last reported price ({d}), gram altın (24 ayar) was {m(ref_karat_g(24))} per gram "
+                f"and 22 ayar {m(ref_karat_g(22))} per gram, so the gold in a çeyrek ziynet ({cq:.3f} g pure) was worth about {m(ref_karat_g(24) * cq)}.</strong> "
+                "These are gold values before the jeweller's margin and işçilik. The board below updates live with the time of each price; "
+                "Kapalıçarşı shops post their own buying and selling prices, so compare any quote with these figures. "
+                "The <a href='#try-coin-table'>coin table</a> gives every Cumhuriyet coin, and the <a href='/gold-price/22k/'>22K gold price</a> page shows 22 ayar in other currencies.")
+        faqs = [("What is the gold rate today in Turkey per gram?",
+                 f"At the last reported price ({d}), the gold value was {m(ref_karat_g(24))} per gram of 24 ayar (gram altın), {m(ref_karat_g(22))} of 22 ayar, "
+                 f"{m(ref_karat_g(18))} of 18 ayar and {m(ref_karat_g(14))} of 14 ayar. These are spot-based figures. Jewellers sell above them and buy back below them. "
+                 "The board on this page shows the live figure.")] + faqs
         fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     if slug == "thb" and ref_has("THB"):
         # Answer-first dated lede for "gold price in Thailand today" per baht weight (A41, 11 Dec, queue row 26)
