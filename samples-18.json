@@ -1,0 +1,30 @@
+{
+  "id": "sample-18",
+  "series": "tally",
+  "title": "The Roman cup that turns red",
+  "caption": "The Lycurgus Cup, a Roman glass cup made about 1,600 years ago and kept at the British Museum, looks jade green when lit from the front and glows red when lit from behind. For centuries nobody knew why. In 1990 scientists examined broken fragments under a powerful microscope and found specks of silver and gold as small as 50 nanometres, less than a thousandth the size of a grain of table salt. Gold specks that small absorb green light, so they look red instead of yellow. The same effect is used today: tiny gold particles make the red line on many rapid tests, such as pregnancy tests. Follow for a new gold story every day.",
+  "hashtags": [
+    "#gold",
+    "#history",
+    "#science",
+    "#romanempire",
+    "#didyouknow",
+    "#goldfacts"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-lycurgus",
+  "slot_utc": "2026-12-11T00:30Z",
+  "sources": [
+    "Smithsonian Magazine, Sep 2013, This 1,600-Year-Old Goblet Shows that the Romans Were Nanotechnology Pioneers: fourth-century AD cup at the British Museum; \"appears jade green when lit from the front but blood-red when lit from behind\"; particles of silver and gold \"as small as 50 nanometers in diameter, less than one-thousandth the size of a grain of table salt\"; \"The mystery wasn't solved until 1990\" when fragments were examined under a microscope. https://www.smithsonianmag.com/history/this-1600-year-old-goblet-shows-that-the-romans-were-nanotechnology-pioneers-787224/",
+    "British Museum on Google Arts and Culture, The Lycurgus Cup: housed in the British Museum; red when lit from behind, green when lit from the front; particles as small as 50 nanometres; fragments examined under a powerful microscope in 1990. https://artsandculture.google.com/story/mwWBqnUNwgBpLQ",
+    "Barber and Freestone (1990), An investigation of the colour of the Lycurgus Cup by analytical transmission electron microscopy, Archaeometry 32",
+    "Sigma-Aldrich (nanoComposix), Sensitivity of lateral flow diagnostic assays: gold nanoparticles are one of the most common reporter particles in diagnostic assays; 40 nm gold nanospheres strongly absorb light near 520 nm (green), giving a ruby red test line. https://www.sigmaaldrich.com/US/en/technical-documents/technical-article/clinical-testing-and-diagnostics-manufacturing/ivd-manufacturing/sensitivity-lateral-flow-diagnostic-assays",
+    "nanoComposix, Lateral Flow Assay Development Guide (2018): colloidal 40 nm gold nanoparticles are the industry standard for the red coloured line; the red colour comes from a plasmon resonance that strongly absorbs green and blue light; a pregnancy test uses 40 nm gold nanoparticles as the detection probe. https://cdn.shopify.com/s/files/1/0257/8237/files/BioReady_Lateral_Flow_Handbook.pdf"
+  ],
+  "sfx_events": 27,
+  "video": "samples-18.mp4",
+  "cover": "samples-18-cover.jpg",
+  "duration": 50.56,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
