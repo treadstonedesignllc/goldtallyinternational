@@ -77,9 +77,9 @@
   {
    "type": "statement",
    "kicker": "How much?",
-   "text": "Enough to coat the whole planet knee-deep.",
+   "text": "Enough to coat the whole planet knee-deep, or more.",
    "highlight": [
-    "knee-deep."
+    "knee-deep,"
    ],
    "source": "Bernard Wood, Macquarie University, via Discover",
    "with": {
@@ -88,7 +88,7 @@
     "pose": "cheer"
    },
    "visual_note": "New visual: the planet's surface floods with a smooth gold layer; Tally wades through it up to the knees on 'knee-deep'.",
-   "say": "And it's a lot. Geologist Bernard Wood calculated there's enough gold in the core to coat the whole planet about knee-deep."
+   "say": "And it's a lot. Geologist Bernard Wood calculated there's enough gold in the core to coat the whole planet about knee-deep. Other estimates go metres deeper."
   },
   {
    "type": "statement",
@@ -105,7 +105,7 @@
     "pose": "shrug"
    },
    "visual_note": "New visual: a volcanic island rises from the sea behind Tally and puffs a plume with gold sparkles on 'leaking'.",
-   "say": "But here's the twist. Some of it may be leaking back out. In 2025, scientists found core metal in lava from Hawaii."
+   "say": "But here's the twist. Some of it may be leaking back out. In 2025, scientists found a fingerprint of the core in lava from Hawaii."
   },
   {
    "type": "story",
@@ -154,7 +154,7 @@
    "say": "I'm Tally. Stay curious, and stay golden."
   }
  ],
- "caption": "More than 99% of Earth's gold is in the core. When the young Earth was molten, heavy iron sank to the centre and pulled the gold down with it. Geologist Bernard Wood calculated there is enough gold in the core to coat the planet about 45 cm deep. In 2025, a University of Göttingen team reported in Nature that lava from Hawaii carries a ruthenium signature from the core, a sign that core material, gold included, may be leaking into the mantle and up to the surface.",
+ "caption": "More than 99% of Earth's gold is in the core. When the young Earth was molten, heavy iron sank to the centre and pulled the gold down with it. Geologist Bernard Wood calculated there is enough gold in the core to coat the planet about 45 cm deep; other estimates run to several metres. In 2025, a University of Göttingen team reported in Nature that lava from Hawaii carries a ruthenium signature from the core, a sign that core material, gold included, may be leaking into the mantle and up to the surface.",
  "hashtags": [
   "#gold",
   "#earth",
@@ -170,5 +170,5 @@
   "Discover, Earth's Inner Fort Knox (2006): geologist Bernard Wood of Macquarie University says there is enough gold in the core to coat the surface in 1.5 feet (about 45 cm); iron-loving elements were pulled into the iron-rich core while the surface was a magma ocean. https://www.discovermagazine.com/earths-inner-fort-knox-3114",
   "IFLScience, 22 Aug 2023: Wood, \"We can say that more than 99% of the Earth's gold is in the core.\" https://www.iflscience.com/99-percent-of-earths-gold-is-in-its-core-70361"
  ],
- "notes": "Depth estimates differ by source: Wood about 45 cm (Discover), an unnamed calculation 50 cm (IFLScience), and Willbold 2011 about 4 m (used in sample 07). The script says only 'about knee-deep' and credits Wood. The 2025 study measured ruthenium, not gold itself; keep 'may' on every leaking line. Pitch source livescience.com and popsci.com could not be opened this run; Göttingen's primary release replaces them."
+ "notes": "Depth estimates differ by source: Wood about 45 cm (Discover), an unnamed calculation 50 cm (IFLScience), and Willbold 2011 about 4 m (used in sample 07). The script says only 'about knee-deep' and credits Wood. The 2025 study measured ruthenium, not gold itself; keep 'may' on every leaking line. Pitch source livescience.com and popsci.com could not be opened this run; Göttingen's primary release replaces them. A39 (2026-12-11): scene 5 now adds 'Other estimates go metres deeper' so it agrees with 07.json (Willbold, 4 m); scene 6 says 'a fingerprint of the core' instead of 'core metal', since the study measured a ruthenium isotope signature, not metal."
 }

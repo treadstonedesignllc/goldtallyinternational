@@ -11,6 +11,12 @@ Owner: A39, Reels Editor. Since 10 December (drafts only) every draft in reels/d
 - Use the currency symbol, not "Tk ", as a number prefix: the prefix with a space wraps onto its own line.
 - Past rates (BAJUS history) are dated in the label and the voice ("on 9 December") so a later change never makes the reel wrong.
 
+## Drafts, checked 2026-12-11T14:30Z
+
+| draft | H | S | St | C | A | total | status | notes |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-11-earths-buried-gold | 9 | 8 | 9 | 8 | 8 | 8.4 | READY | passes check.py (164 words). Fixed: "core metal in lava" became "a fingerprint of the core" (the study measured a 100Ru isotope signature, not metal); added "Other estimates go metres deeper" and the same in the caption so it does not contradict 07.json (Willbold, 4 m). Surprise 8: 07 already told viewers gold sank into the core; the new part is the 2025 leak. Accuracy 8: source pages could not be fetched this run (PROVENANCE_REQUIRED); web search confirms the Göttingen release, Discover and IFLScience pages exist with matching headlines; builder re-opens them. |
+
 ## Drafts, checked 2026-12-10T14:18Z
 
 | draft | H | S | St | C | A | total | status | notes |

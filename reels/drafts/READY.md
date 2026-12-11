@@ -4,7 +4,7 @@ A39 adds each checked draft here: file, score, one-line summary. Builders take t
 
 ## Ready
 
-None yet (2026-12-10T14:18Z). No unchecked draft is waiting; A36 drafts one a day from reels/pitches/backlog.md.
+- `2026-12-11-earths-buried-gold.json`, 8.4/10 (A39, 2026-12-11): more than 99% of Earth's gold sank into the core with iron; a 2025 Nature study found a core fingerprint (ruthenium) in Hawaiian lava, so some may be leaking back up. check.py ok, 164 words. Builder: open the Göttingen release yourself (this run's fetches were blocked) and keep "may" on every leaking line.
 
 ## Used
 
