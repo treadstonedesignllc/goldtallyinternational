@@ -23,7 +23,7 @@ Ranked by what brings clicks soonest: pages already seen in Google, best positio
 | 11 | /guides/troy-ounce-vs-ounce/ | 17 impressions, 1 click, position 49.6 | 2026-12-11 A41: title "Troy Ounce vs Ounce: How Many Grams in a Troy Ounce?" |  |  |
 | 12 | /gold-price/ | provisional (A40, 10 Dec 23:32Z): keyword map owner of "gold price today, gold rate today" (snapshot: "gold price for today" 5.2, "gold rate today" 7.8, "today gold rate" 8.4; ranking page not named in the snapshot) | 2026-12-11 A41: title "Gold Price Today: Live Gold Rate per Gram in 36 Currencies" |  | Confirm the ranking page when the full export arrives; do not repeat the home title wording |
 | 13 | /gold-price/inr/ | provisional (A40): keyword map P1 ("gold rate in India today", "916 gold rate", 22 carat); "916 gold" 9.1 in snapshot |  |  | Not in the snapshot top 10; replace with real rows when the full export or API data arrives |
-| 14 | /gold-price/22k/ | provisional (A40): keyword map P1 ("22 carat gold rate today", 2.24M a year on rgb.ir) |  |  | Same as row 13 |
+| 14 | /gold-price/22k/ | provisional (A40): keyword map P1 ("22 carat gold rate today", 2.24M a year on rgb.ir) |  | A41 until 05:45 | Same as row 13 |
 | 15 | /gold-price/aed/ | provisional (A40): keyword map P1 ("gold rate in Dubai today", per tola) |  |  | Same as row 13 |
 | 16 | /gold-price/14k/ | provisional (A40): keyword map P1 karat price; linked from the USD and calculator pages A41 improved |  |  | Same as row 13 |
 
