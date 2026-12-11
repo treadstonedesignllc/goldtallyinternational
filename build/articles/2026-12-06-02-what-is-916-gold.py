@@ -15,12 +15,18 @@ guide("what-is-916-gold", "916 Gold Meaning: 22K Purity, Hallmark and Price Toda
 <h2>How 916 is stamped in different countries</h2>
 <ul>
 <li><strong>India:</strong> hallmarked 22K jewellery carries the BIS logo, the purity grade written as 22K916, and a six digit HUID code that is unique to the piece. Since 1 April 2023, hallmarked gold jewellery sold in India must carry a HUID. Our guide on <a href="/guides/check-bis-hallmark-huid/">checking a BIS hallmark and HUID</a> shows how to verify it.</li>
-<li><strong>UAE and the Gulf:</strong> 22K jewellery is usually stamped 916 or 22K, often with the maker's or shop's mark.</li>
+<li><strong>United Arab Emirates:</strong> Federal Law No. 11 of 2015 lists 22 karat gold at a fineness of 916 as one of the legal standards. The official hallmark shows the type of metal, the fineness, and a shape approved by the Ministry that identifies the hallmarking body.</li>
+<li><strong>Saudi Arabia:</strong> the Implementing Regulation of the Law of Precious Metals and Gemstones (2025) lists 22 karat at 916 among four legal standards for gold jewellery. A piece must carry the Kingdom's hallmark, a registered trademark and its fineness.</li>
 <li><strong>United Kingdom:</strong> 22 carat is one of the legal standards and carries the 916 fineness mark inside a hallmark struck by an assay office.</li>
 <li><strong>Malaysia:</strong> under the Trade Descriptions rules, gold articles must be marked with their fineness in numbers, such as 916 or 999. See <a href="/guides/how-to-buy-gold-in-malaysia/">how to buy gold in Malaysia</a>.</li>
 <li><strong>Turkey:</strong> 22 karat gold is sold as 22 ayar, including the bilezik bracelets many families buy. See <a href="/guides/how-to-buy-gold-in-turkey/">how to buy gold in Turkey</a>.</li>
 <li><strong>Elsewhere:</strong> many jewellers stamp 916 or 22K without an independent assay. A stamp on its own is the maker's claim, so buy from sellers who give a written invoice stating the karat. <a href="/guides/how-to-buy-gold-in-nigeria/">How to buy gold in Nigeria</a> shows these checks in a market where the stamp is often the only mark.</li>
 </ul>
+
+<h2>How to read a 916 hallmark</h2>
+<p>A full hallmark is a set of marks, not one number. The 916 tells you the purity. The other marks tell you who made the piece and who tested it. This table lists what each country's rules require on 22K jewellery.</p>
+{tbl(["Country", "Purity mark for 22K", "Other required marks", "Rule"], [["India", "22K916", "BIS logo, six character HUID code", "BIS hallmarking scheme, IS 1417"], ["United Kingdom", "916", "Sponsor's mark (maker or importer), assay office mark", "Hallmarking Act 1973"], ["United Arab Emirates", "916 or 22", "Mark for the metal type, shape identifying the hallmarking body", "Federal Law No. 11 of 2015, Article 7"], ["Saudi Arabia", "916", "Kingdom's hallmark, registered trademark", "Implementing Regulation, Articles 3 and 4"]], "What a 22K hallmark shows, by country")}
+<p>Read the marks in this order. First find the purity: 916, 22K916 or 22. Then look for the testing mark, such as the BIS logo in India or the assay office mark in the UK. A piece with only "916" and a shop's initials carries the maker's claim but no independent test. If the purity mark is missing, worn or does not match the invoice, ask for an XRF test before you pay or sell. A piece too small for a stamp may come with an identification card instead, which UAE and Saudi rules both allow.</p>
 
 <h2>916 gold price per gram today</h2>
 <p>The 22K line on each card below is the live value of one gram of 916 gold, worked out from the world spot price and today's exchange rate. Shops quote their own 22K rate, which adds making charges and tax when you buy and deducts a margin when you sell. For the local trade rates see <a href="/gold-price/inr/">the gold rate in India</a>, <a href="/gold-price/myr/">the gold price in Malaysia</a> and <a href="/gold-price/sgd/">the gold price in Singapore</a>.</p>
@@ -50,5 +56,7 @@ guide("what-is-916-gold", "916 Gold Meaning: 22K Purity, Hallmark and Price Toda
       tools=[("/gold-price/22k/", "22K gold price today"), ("/tools/karat-purity-converter/", "Karat and Purity Converter"), ("/tools/gold-value-calculator/", "Gold Value Calculator")],
       keyfigs=[("916 gold", "22 karat"), ("Pure gold", "91.67%"), ("Other metals", "8.33%")],
       sources=[("UK Hallmarking Act 1973, Schedule 2: standards of fineness (916 for 22 carat)", "https://www.legislation.gov.uk/ukpga/1973/43/schedules"),
-               ("Bureau of Indian Standards: hallmarking FAQ (IS 1417 grade 22K916, HUID)", "https://www.bis.gov.in/hallmarking-overview/hallmarking-faqs/hallmarking-faq")],
-      date="2026-12-06", updated="2026-12-10")
+               ("Bureau of Indian Standards: hallmarking FAQ (IS 1417 grade 22K916, HUID)", "https://www.bis.gov.in/hallmarking-overview/hallmarking-faqs/hallmarking-faq"),
+               ("UAE Federal Law No. 11 of 2015 on trade in and stamping of precious stones and metals (Article 2: 22 karat at 916; Article 7: hallmark contents)", "https://uaelegislation.gov.ae/en/legislations/1055/download"),
+               ("Saudi Arabia, Implementing Regulation of the Law of Precious Metals and Gemstones, Ministerial Decision 74 of 2025 (Articles 3 and 4)", "https://qanoniah.com/en/File/R3BwpVm2vnpwrAP71AgM0bXra-Implementing-Regulation-of-the-Law-of-Precious-Metals-and-Gemstones")],
+      date="2026-12-06", updated="2026-12-12")

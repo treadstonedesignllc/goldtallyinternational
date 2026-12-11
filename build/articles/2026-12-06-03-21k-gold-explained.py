@@ -33,15 +33,23 @@ guide("21k-gold-explained", "21K Gold: 87.5% Purity, 875 Hallmark and Price Toda
 {tbl(["Weight", "Pure gold inside", "USD", "SAR", "AED"], _r21, "Example values of 21K gold")}
 <p>For today's numbers, use the <a href="/gold-price/21k/">21K gold price</a> page or enter your own weight in the <a href="/tools/gold-value-calculator/">gold value calculator</a>.</p>
 
+<h2>Which countries make 21K a legal standard</h2>
+<p>21K is written into law in the two largest Gulf markets. Both list it at a fineness of 875, so a correctly stamped 21K piece reads 875 or 21.</p>
+{tbl(["Country", "Legal gold standards (karat and fineness)", "21K listed", "Rule"], [["Saudi Arabia", "24K 999.9, 22K 916, 21K 875, 18K 750", "Yes, 875", "Implementing Regulation of the Law of Precious Metals and Gemstones (2025), Article 3"], ["United Arab Emirates", "24K 999, 22K 916, 21K 875, 18K 750, 16K 666, 14K 583, 12K 500", "Yes, 875", "Federal Law No. 11 of 2015, Article 2"]], "Where 21K is a legal gold standard")}
+<p>Saudi Arabia lists only those four standards for gold jewellery, and 14K is not among them. Many countries outside the Gulf have no 21K standard at all, which is one reason 21K pieces can be undervalued when sold there.</p>
+
 <h2>How to recognise 21K gold</h2>
 <ul>
 <li>Look for an 875 or 21K stamp, usually on the clasp, the inside of a ring or a small tag.</li>
-<li>Gulf jewellery may also carry the shop's or maker's mark next to the purity stamp.</li>
+<li>In Saudi Arabia, a gold piece must carry the Kingdom's hallmark, a registered trademark and its fineness (Article 4 of the Implementing Regulation). Foreign hallmarks are accepted when they show a legal fineness.</li>
+<li>In the UAE, the official hallmark shows the type of metal, the fineness, and a shape approved by the Ministry that identifies the hallmarking body (Article 7 of Federal Law No. 11 of 2015).</li>
+<li>Pieces too small to stamp may come with an identification card instead, which both countries allow. Keep it with the invoice.</li>
 <li>If there is no stamp, or the stamp is unclear, have the piece tested. An XRF test at a jeweller or assay office reads the purity without damaging the piece. Our guide on <a href="/guides/how-to-tell-if-gold-is-real/">telling if gold is real</a> covers the common tests.</li>
 </ul>
 
 <h2>Selling 21K outside the Gulf</h2>
-<p>Buyers in countries where 21K is rare sometimes value it as 18K, which pays you for less gold than the piece contains. Before you sell, test or confirm the karat, calculate the melt value at 87.5%, and ask each buyer for a price per gram for 21K specifically. Compare offers as a share of melt value. Our <a href="/guides/how-to-sell-gold-safely/">guide to selling gold safely</a> lists the questions to ask.</p>''',
+<p>Buyers in countries where 21K is rare sometimes value it as 18K, which pays you for less gold than the piece contains. Before you sell, test or confirm the karat, calculate the melt value at 87.5%, and ask each buyer for a price per gram for 21K specifically. Compare offers as a share of melt value. Our <a href="/guides/how-to-sell-gold-safely/">guide to selling gold safely</a> lists the questions to ask.</p>
+<p>Keep the original invoice. In Saudi Arabia the sales invoice must state the weight, the type and description of the gold, the weight of any stones, and the labour price per gram (Article 10 of the Implementing Regulation), which is the record a later buyer will ask to see.</p>''',
       faqs=[("What is the price of 21K gold per gram today?", "One gram of 21K gold is worth 0.875 times the price of one gram of pure gold. The cards on this page show that 21K value live in Saudi riyals, UAE dirhams, Egyptian pounds and Kuwaiti dinars. Jewellers add making charges and VAT when they sell."),
             ("Is 21K gold real gold?", "Yes. 21K gold contains 87.5% pure gold. It is hallmarked 875."),
             ("What is the difference between 21K and 22K gold?", "22K is 91.67% gold and 21K is 87.5%. 22K costs about 4.8% more per gram and is slightly softer."),
@@ -49,5 +57,7 @@ guide("21k-gold-explained", "21K Gold: 87.5% Purity, 875 Hallmark and Price Toda
             ("How do I calculate the price of 21K gold per gram?", "Multiply the price of pure 24K gold per gram by 0.875.")],
       tools=[("/gold-price/21k/", "21K gold price today"), ("/gold-price/sar/", "Gold price in Saudi Arabia"), ("/tools/gold-value-calculator/", "Gold Value Calculator")],
       keyfigs=[("21K purity", "87.5%"), ("Hallmark", "875"), ("vs 22K", "4.8% less gold")],
-      sources=[("Khaleej Times, 18 September 2026: Dubai gold rates per gram for 24K, 22K, 21K, 18K and 14K", "https://www.khaleejtimes.com/business/gold-prices-hold-steady-in-dubai-as-21k-trades-at-dh400-per-gram")],
-      date="2026-12-06", updated="2026-12-10")
+      sources=[("Saudi Arabia, Implementing Regulation of the Law of Precious Metals and Gemstones, Ministerial Decision 74 of 2025 (Article 3: 21 karat at 875; Articles 4 and 10)", "https://qanoniah.com/en/File/R3BwpVm2vnpwrAP71AgM0bXra-Implementing-Regulation-of-the-Law-of-Precious-Metals-and-Gemstones"),
+               ("UAE Federal Law No. 11 of 2015 on trade in and stamping of precious stones and metals (Article 2: 21 karat at 875; Article 7: hallmark contents)", "https://uaelegislation.gov.ae/en/legislations/1055/download"),
+               ("Khaleej Times, 18 September 2026: Dubai gold rates per gram for 24K, 22K, 21K, 18K and 14K", "https://www.khaleejtimes.com/business/gold-prices-hold-steady-in-dubai-as-21k-trades-at-dh400-per-gram")],
+      date="2026-12-06", updated="2026-12-12")
