@@ -1,0 +1,28 @@
+{
+  "id": "sample-21",
+  "series": "tally",
+  "title": "The gold foil that found the heart of the atom",
+  "caption": "In 1909, Hans Geiger and Ernest Marsden, working with Ernest Rutherford at the University of Manchester, fired alpha particles at a sheet of gold foil so thin that each particle crossed only about a thousand atoms. Almost all of them passed straight through. But about one in every few thousand was scattered back by more than 90 degrees. Rutherford said it was as if you fired a 15-inch shell at a piece of tissue paper and it came back and hit you. In May 1911 he published the explanation: an atom is mostly empty space, with a tiny, heavy centre that we now call the nucleus. Follow for a new gold story every day.",
+  "hashtags": [
+    "#gold",
+    "#science",
+    "#physics",
+    "#atom",
+    "#didyouknow",
+    "#goldfacts"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-gold-foil",
+  "slot_utc": "2026-12-11T07:30Z",
+  "sources": [
+    "APS News, May 2006, This Month in Physics History, May 1911: Rutherford and the Discovery of the Atomic Nucleus: \"In 1909, he and his colleague Hans Geiger were looking for a research project for a student, Ernest Marsden\"; \"The experiment involved firing alpha particles from a radioactive source at a thin gold foil\"; \"About one in every few thousand of the alpha particles fired at the gold target had scattered at an angle greater than 90 degrees\"; \"It was as if you fired a 15-inch shell at a piece of tissue paper and it came back and hit you\"; \"Rutherford's explanation, which he published in May 1911\"; \"The atom was mostly empty space\". https://www.aps.org/apsnews/2006/05/rutherford-discovery-atomic-nucleus",
+    "American Institute of Physics, Rutherford exhibit, Alpha Particles and the Atom: Marsden was \"a 19-year-old student\"; Rutherford (1938): \"as if you fired a 15-inch shell at a piece of tissue paper and it came back and hit you\"; \"Rutherford concluded in his May 1911 paper\". https://history.aip.org/exhibits/rutherford/sections/alpha-particles-atom.html",
+    "Live Science, What is the Gold Foil Experiment? The Geiger-Marsden experiments explained: \"Marsden and Geiger conducted the experiments primarily at the Physical Laboratories of the University of Manchester\"; \"an alpha-particle passing through an extremely thin gold foil would still encounter about 1,000 atoms\"; \"The model suggested that most of the atom was empty space\". https://www.livescience.com/gold-foil-experiment-geiger-marsden"
+  ],
+  "sfx_events": 25,
+  "video": "samples-21.mp4",
+  "cover": "samples-21-cover.jpg",
+  "duration": 45.19,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
