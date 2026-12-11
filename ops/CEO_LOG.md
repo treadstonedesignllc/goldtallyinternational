@@ -47,3 +47,13 @@ Judged: D9 deploy limit works (updates now canceled between windows, site deploy
 | 19 | Bing Webmaster Tools set up (imported from Search Console, sitemap processing) | Bing feeds ChatGPT search, Copilot and DuckDuckGo | Bing indexed pages and clicks | 18 Dec |
 | 20 | A26 link building resumed; ready emails go to the owner's Gmail as drafts for approval | Links are what lift position 37 to page 1 | Replies, links won | 25 Dec |
 | 21 | Outreach emails stay as Gmail drafts, not sent (owner, 11 Dec) | Owner prefers to wait | Ask again only on owner request; weekly count of waiting drafts | owner's call |
+
+## 2026-12-11 (late, owner asked: think like a CEO, consult the team, decide)
+Inputs: A31 (blocked on which URL ranks for head terms), A20 (keyword map), A21 (competitor formats), A25 (answer engines), A12 (languages, waiting on Bangla word), A27 (BAJUS data), A35 (licence and profiles waiting on owner). Search Console page filter read by the CEO.
+| # | Decision | Why | Measure | Judge on |
+|---|---|---|---|---|
+| 22 | Country price pages are the head-term pages; top 8 countries upgraded this week | Google shows our PHP page at 4.6 to 5.6 for "gold rate today" and "gold price for today"; USD for the Tucson query | Clicks on the 8 country pages | 21 Dec |
+| 23 | Open silver: hub plus 8 currency pages, no more until they earn impressions | Large search we do not cover; same data and template | Silver impressions and clicks | 28 Dec |
+| 24 | CC BY 4.0 on our data with a suggested credit link | Every reuse becomes a link; owner delegated the decision | Links and mentions | 31 Jan |
+| 25 | Languages follow searches: Bangla wording from queries; Arabic AED and EGP next, then Urdu, Hindi | Arabic query demand already visible | Impressions on language pages | 4 Jan |
+| 26 | "Gold in 2026" year report from our own data, 2 Jan | One strong linkable asset for January outreach | Links won in January | 31 Jan |
