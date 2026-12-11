@@ -749,8 +749,24 @@ for row in CUR_PAGES:
     price_page(*row)
 
 slugs = ",".join(s for s, *_ in CUR_PAGES)
-page("/gold-price/", "Live gold price today in 36 currencies", "Live gold price per ounce, gram, kilo and tola in 36 currencies, by karat from 24K to 9K, with a history chart. Source and time on every figure.",
-     f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>Gold price today</h1><p class="lede">Spot gold per ounce, gram, kilo and tola, by karat, in the currency you choose. Change currency from the menu at the top of any page.</p></div><div class="art">{art.art_price()}</div></div></section>
+def _gp_today():
+    """Answer-first sentence for /gold-price/ with the dated reference price (A41, 11 Dec). Empty if the reference is stale."""
+    if not REF:
+        return ""
+    d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+    return (f' At the last reported price ({d}), spot gold was {money_ref(REF["oz"])} per troy ounce, so 24K gold was {money_ref(ref_karat_g(24))} per gram'
+            f' and 22K was {money_ref(ref_karat_g(22))} per gram. The board below updates live.')
+
+
+GP_FAQ = [
+    ("What is the gold rate today?", "The gold rate today is the spot price of one troy ounce of pure gold, converted to your currency and divided by 31.1034768 for the price per gram. The board at the top of this page shows it live for 24K to 9K, with the time of the last update."),
+    ("What is today's 22K gold rate per gram?", "22K gold is 91.67% pure (916), so its rate per gram is the 24K rate multiplied by 0.9167. The board shows it live in your currency, and the <a href='/gold-price/22k/'>22K gold price</a> page lists it in all 36 currencies."),
+    ("Why is the gold rate in my local shop different?", "Shops start from this spot-based price and add import duty, sales tax or VAT, their margin and, for jewellery, a making charge. When they buy gold back they pay less than spot. See <a href='/guides/gold-making-charges-explained/'>gold making charges explained</a>."),
+]
+
+
+page("/gold-price/", "Gold Price Today: Live Gold Rate per Gram in 36 Currencies", "Gold price today and gold rate today, live per gram, ounce and tola for 24K, 22K, 21K and 18K in 36 currencies, with the source and time of every update.",
+     f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>Gold price today: live gold rate per gram, ounce and tola</h1><p class="lede"><strong>The gold price today is the spot price of one troy ounce (31.1035 g) of pure gold, shown live below per gram, ounce, tola and kilo for every karat from 24K to 9K.</strong>{_gp_today()} Change currency from the menu at the top of any page, or open your country's page in the table below.</p></div><div class="art">{art.art_price()}</div></div></section>
 <section class="band" style="padding-top:clamp(28px,4vw,48px)"><div class="wrap" style="display:grid;gap:20px">{ui.board(True)}{ui.chart()}</div></section>
 <section class="band band-cream2"><div class="wrap"><div class="sec-head"><div><h2>Gold price in every currency</h2><p>Spot-based prices before tax, duty and making charges. Select a currency name for its own page.</p></div><div class="stamp" data-stamp>{ref_stamp()}</div></div>
 <div class="tbl-wrap"><table class="tbl"><caption class="sr">Gold price in 36 currencies</caption><thead><tr><th scope="col">Currency</th><th scope="col">24K per gram</th><th scope="col">22K per gram</th><th scope="col">24K per tola</th><th scope="col">Per troy ounce</th></tr></thead>
@@ -761,8 +777,14 @@ page("/gold-price/", "Live gold price today in 36 currencies", "Live gold price 
 <p><strong>Price per gram (karat) = spot per ounce × exchange rate ÷ 31.1034768 × purity.</strong></p>
 <p>A tola is 11.6638 g and a kilo is 1,000 g. Retail prices in shops add duty, tax, dealer premiums and making charges, which differ by country. Read our <a href="/methodology/">methodology and data sources</a>.</p></div>
 <div class="prose"><h2>Purity used for each karat</h2><div class="tbl-wrap"><table class="tbl"><thead><tr><th scope="col">Karat</th><th scope="col">Purity used</th><th scope="col">Hallmark</th></tr></thead><tbody>
-<tr><th scope="row">24K</th><td>100% (sold as 99.9%)</td><td>999</td></tr><tr><th scope="row">22K</th><td>91.67%</td><td>916</td></tr><tr><th scope="row">21K</th><td>87.5%</td><td>875</td></tr><tr><th scope="row">18K</th><td>75%</td><td>750</td></tr><tr><th scope="row">14K</th><td>58.5%</td><td>585</td></tr><tr><th scope="row">10K</th><td>41.7%</td><td>417</td></tr><tr><th scope="row">9K</th><td>37.5%</td><td>375</td></tr></tbody></table></div></div></div></section>''',
-     schema=[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Live Gold Price", "url": DOMAIN + "/gold-price/", "publisher": {"@id": DOMAIN + "/#org"},
+<tr><th scope="row">24K</th><td>100% (sold as 99.9%)</td><td>999</td></tr><tr><th scope="row">22K</th><td>91.67%</td><td>916</td></tr><tr><th scope="row">21K</th><td>87.5%</td><td>875</td></tr><tr><th scope="row">18K</th><td>75%</td><td>750</td></tr><tr><th scope="row">14K</th><td>58.5%</td><td>585</td></tr><tr><th scope="row">10K</th><td>41.7%</td><td>417</td></tr><tr><th scope="row">9K</th><td>37.5%</td><td>375</td></tr></tbody></table></div></div></div></section>
+<section class="band band-cream2"><div class="wrap two"><div class="prose"><h2>Where the spot price comes from</h2>
+<p>No single body sets the gold price. Spot moves almost around the clock with trading in the London over-the-counter market and on COMEX in New York. The main published benchmark, the LBMA Gold Price, is set twice each London working day, at 10:30 and 15:00 UK time, in US dollars per troy ounce (<a href="https://www.lbma.org.uk/prices-and-data/lbma-gold-price/lbma-gold-price" rel="noopener" target="_blank">LBMA</a>). <a href="/guides/gold-spot-price-explained/">Gold spot price explained</a> covers bid, ask and how quotes are built.</p>
+<p>To see what a piece you own is worth at today's rate, enter its weight and karat in the <a href="/tools/gold-value-calculator/">gold value calculator</a>. For the Indian 22 carat rate per 10 grams, see the <a href="/gold-price/inr/">gold rate in India today</a>.</p></div>
+<div><h2 style="margin-bottom:12px">Questions</h2><div class="faq">{"".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in GP_FAQ)}</div></div></div></section>''',
+     schema=[{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"<[^>]+>", "", a)}} for q, a in GP_FAQ]},
+             {"@context": "https://schema.org", "@type": "WebApplication", "name": "Live Gold Price", "url": DOMAIN + "/gold-price/", "publisher": {"@id": DOMAIN + "/#org"},
               "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "isAccessibleForFree": True,
               "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Gold price per ounce, gram, kilo and tola in 36 currencies by karat."}],
      crumbs=[(None, "Gold price")], nav="price", priority="1.0")
