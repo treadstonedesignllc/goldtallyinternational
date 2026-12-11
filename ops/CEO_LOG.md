@@ -46,3 +46,4 @@ Judged: D9 deploy limit works (updates now canceled between windows, site deploy
 | 18 | Site goes live once a day at 12 PM Dhaka (owner approved) | Two a day (about 900 credits) was too close to the 1,000 limit; Netlify auto-charged $10 on 11 Dec | Monthly credits under 1,000, no extra charges | 18 Dec |
 | 19 | Bing Webmaster Tools set up (imported from Search Console, sitemap processing) | Bing feeds ChatGPT search, Copilot and DuckDuckGo | Bing indexed pages and clicks | 18 Dec |
 | 20 | A26 link building resumed; ready emails go to the owner's Gmail as drafts for approval | Links are what lift position 37 to page 1 | Replies, links won | 25 Dec |
+| 21 | Outreach emails stay as Gmail drafts, not sent (owner, 11 Dec) | Owner prefers to wait | Ask again only on owner request; weekly count of waiting drafts | owner's call |
