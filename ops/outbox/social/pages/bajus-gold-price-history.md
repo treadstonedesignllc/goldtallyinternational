@@ -10,7 +10,7 @@ Facts used (all from src/static/data/bajus-history.json, rechecked 10 December 2
 - Highest 22K rate in that period: Tk 231,297 per bhori from 9 October. Lowest: Tk 194,964 per bhori from 22 November.
 - Latest: Tk 209,427 per bhori for 22K from 5 December (Tk 17,955 per gram), reported by The Business Standard.
 - 1 bhori (vori) = 11.664 grams.
-Graphic: A14's images in ops/outbox/graphics/bajus-gold-price-history/ still show the old 31 October range and Tk 229,664 high; A14 is rebuilding them from October (task due 12 December). Until then, post as text with the link preview; hold Instagram and Pinterest.
+Graphic: A14 rebuilt ops/outbox/graphics/bajus-gold-price-history/ on 11 December from bajus-history.json (chart from 30 September, 35 changes from 1 October to 5 December 2026, high Tk 231,297 from 9 October, low Tk 194,964, latest Tk 209,427). Ready for every platform.
 Alt text for the graphic: Step chart of the BAJUS 22K gold price per bhori from 1 October to 5 December 2026, Gold Tally International.
 
 ## X

@@ -13,6 +13,7 @@ Every figure is checked against the built page in dist/site before rendering; a 
 Only our own brand and art. Never other brands' logos, characters or designs.
 """
 import os, sys
+from datetime import datetime, timedelta
 
 sys.path.insert(0, os.path.dirname(__file__))
 import social_graphics as sg  # noqa: E402
@@ -185,19 +186,22 @@ def bajus(b):
     page = "/guides/bajus-gold-price-history/"
     check("bajus", page, [f"{s['high']:,}", f"{s['low']:,}", f"{s['last']:,}", f"{s['per_gram']:,}"])
     period = f"{charts.day(s['first'])} to {charts.day(s['checked'])} 2026"
+    # counts cover the changes after the baseline row, so they run from the day after it to the last change
+    after = (datetime.strptime(s["first"], "%Y-%m-%d") + timedelta(days=1)).strftime("%Y-%m-%d")
+    counted = f"{s['changes']} changes from {charts.day(after)} to {charts.day(s['last_day'])} 2026"
     src = "Source: news reports of BAJUS announcements, compiled by Gold Tally International"
     head = "BAJUS 22K gold price per bhori"
     chart = lambda w, h, f: f'<div class="chart">{charts.bajus_step_svg(w, h, font=f)}</div>'
     sq = (f'<div class="kick">Bangladesh · {E(period)}</div><h1 style="font-size:58px">{E(head)}</h1>{chart(920, 520, 1.0)}'
           f'<p class="note">{E(src)}. Tk per bhori (11.664 g), VAT included. Full table: {SITE}{page}</p>')
     pin = (f'<div class="kick">Bangladesh · {E(period)}</div><h1 style="font-size:62px">{E(head)}</h1>{chart(860, 620, 1.05)}'
-           f'<p class="sub">{s["changes"]} changes. Now {charts.tk(s["last"])} per bhori from {charts.day(s["last_day"])}, {charts.tk(s["per_gram"])} per gram.</p>'
+           f'<p class="sub">{E(counted)}. Now {charts.tk(s["last"])} per bhori from {charts.day(s["last_day"])}, {charts.tk(s["per_gram"])} per gram.</p>'
            f'<p class="note">{E(src)}. Free CSV and JSON on the page.</p>')
     x = (f'<div class="row" style="gap:36px"><div style="flex:.72"><div class="kick">Bangladesh</div><h1 style="margin-top:18px;font-size:46px">{E(head)}</h1>'
-         f'<p class="sub" style="margin-top:14px;font-size:22px">{E(period)}. {s["changes"]} changes, every one sourced.</p></div>'
+         f'<p class="sub" style="margin-top:14px;font-size:22px">{E(period)}. {E(counted)}, every one sourced.</p></div>'
          f'<div style="flex:1.28">{chart(680, 400, 0.95)}</div></div><p class="note" style="font-size:17px">{E(src)}.</p>')
     slides = [
-        f'<div class="kick">Bangladesh</div><h1>BAJUS gold price history</h1><p class="fact">{s["changes"]} changes since {charts.day(s["first"])} 2026.</p>{chart(936, 520, 1.0)}',
+        f'<div class="kick">Bangladesh</div><h1>BAJUS gold price history</h1><p class="fact">{E(counted)}.</p>{chart(936, 520, 1.0)}',
         f'<div class="kick">22K per bhori</div><p class="fact">High {charts.tk(s["high"])} (from {charts.day(s["high_day"])}). Low {charts.tk(s["low"])} (from {charts.day(s["low_day"])}).</p>{chart(936, 520, 1.0)}',
         f'<div class="kick">Now</div><div class="big">{charts.tk(s["last"])}</div><p class="fact">per bhori from {charts.day(s["last_day"])}. That is {charts.tk(s["per_gram"])} per gram (1 bhori = 11.664 g).</p>',
         f'<div class="kick">Sources</div><p class="fact">Every row names the news report it came from. Free CSV and JSON.</p><p class="sub">{E(src)}.</p>',
@@ -211,7 +215,7 @@ def bajus(b):
 
 # ---------- single cards ----------
 def v_fed(scale=1.0):
-    rows = [("Raising", -1.34), ("Holding", 6.84), ("Lowering", 4.33)]
+    rows = [("Rising", -1.34), ("On hold", 6.84), ("Falling", 4.33)]
     zero, span = 20, 60  # zero line at 22% of the track, 70% of track width = 7 points
     out = []
     for name, v in rows:
@@ -219,17 +223,17 @@ def v_fed(scale=1.0):
         left = zero if v >= 0 else zero - w
         lab = ("minus " if v < 0 else "") + f"{abs(v):.2f}%"
         pos = f"left:{zero + w + 2:.1f}%" if v >= 0 else f"left:{zero + 2:.1f}%"
-        out.append(f'<div class="bar" style="font-size:{26 * scale:.0f}px"><span>{name} rates</span><div class="tr"><i class="{"neg" if v < 0 else ""}" style="left:{left:.1f}%;width:{w:.1f}%"></i><em style="{pos}">{lab}</em></div></div>')
+        out.append(f'<div class="bar" style="font-size:{26 * scale:.0f}px"><span>Yield {name.lower()}</span><div class="tr"><i class="{"neg" if v < 0 else ""}" style="left:{left:.1f}%;width:{w:.1f}%"></i><em style="{pos}">{lab}</em></div></div>')
     return f'<div class="bars">{"".join(out)}</div>'
 
 
 CARDS = {
     "fed-rate-decision-and-gold": dict(
         page="/guides/fed-rate-decision-and-gold/", kicker="Gold and the Fed",
-        title="Gold's average real return a year, by Fed stance",
-        body=lambda: v_fed() + '<p class="note">World Gold Council data, 1970 to March 2021. Past averages, not a forecast.</p>',
+        title="Gold's average real return a year, by US 10-year yield trend",
+        body=lambda: v_fed() + '<p class="note">World Gold Council, periods grouped by the US 10-year Treasury yield, 1970 to March 2021. Past averages, not a forecast.</p>',
         extra="The Fed raised its target range to 4.00% to 4.25% on 9 December 2026. Next decision: 27 January 2027.",
-        check=["4.00% to 4.25%", "minus 1.34%", "6.84%", "4.33%", "World Gold Council", "27 January 2027", "1970"]),
+        check=["4.00% to 4.25%", "10-year Treasury yield", "minus 1.34%", "6.84%", "4.33%", "World Gold Council", "27 January 2027", "1970"]),
     "how-to-pay-tax-on-selling-gold-in-the-uk": dict(
         page="/guides/how-to-pay-tax-on-selling-gold-in-the-uk/", kicker="UK capital gains tax",
         title="Capital gains tax on gold in the UK",
