@@ -512,6 +512,34 @@ def sfx_events(script, words):
                 for k in range(3):
                     ev.append((st + h0 + k * .35, "pop"))
                 ev.append((st + h0 + 1.2, "coin"))
+        if t == "lake":
+            m = s.get("mode", "ceremony")
+            if m == "ceremony":
+                ev.append((st + _cue(s, words, s.get("place_cue"), .2), "pop"))
+                g0 = _cue(s, words, s.get("dust_cue"), .8)
+                ev.append((st + g0, "ding")); ev.append((st + g0 + .4, "coin"))
+                ev.append((st + _cue(s, words, s.get("raft_cue"), 2.2), "whoosh2"))
+            elif m == "offer":
+                t0 = _cue(s, words, s.get("throw_cue"), .6)
+                for k in range(4):
+                    ev.append((st + t0 + k * .44, "coin"))
+                ev.append((st + t0 + 1.2, "pop"))
+            elif m == "drain":
+                c0 = _cue(s, words, s.get("cut_cue"), 1.0)
+                ev.append((st + c0, "impact"))
+                ev.append((st + _cue(s, words, s.get("drop_cue"), c0 + 1.2), "whoosh"))
+            elif m == "found":
+                f0 = _cue(s, words, s.get("gold_cue"), .4)
+                for k in range(3):
+                    ev.append((st + f0 + k * .2, "pop"))
+                e0 = _cue(s, words, s.get("emerald_cue"), f0 + 1.2)
+                ev.append((st + e0, "ding"))
+                ev.append((st + _cue(s, words, s.get("collapse_cue"), e0 + 1.5), "impact"))
+            elif m == "raft":
+                ev.append((st + _cue(s, words, s.get("cue"), .3), "impact"))
+                ev.append((st + _cue(s, words, s.get("cue"), .3) + .4, "coin"))
+                ev.append((st + _cue(s, words, s.get("size_cue"), 1.6), "pop"))
+                ev.append((st + _cue(s, words, s.get("museum_cue"), 2.6), "pop"))
         if t == "statement" and s.get("art"):
             for k in range(3 if s["art"].get("type") == "seeds" else 2):
                 ev.append((st + .9 + k * .9, "pop"))

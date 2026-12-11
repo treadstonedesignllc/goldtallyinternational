@@ -1,1 +1,187 @@
-{}
+{
+ "id": "sample-23",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "slot_utc": "2026-12-11T10:30Z",
+ "music": "drive",
+ "title": "El Dorado was never a city",
+ "lesson": "El Dorado, \"the golden one\", was a name the Spanish gave to a ruler of the Muisca people in the highlands of Colombia, not to a city. In the ceremony behind the legend, a new ruler was coated in a sticky layer and fine gold dust, carried on a reed raft to the centre of Lake Guatavita, and gold and emeralds were thrown into the water as offerings. A Spanish merchant later cut into the crater rim to drain the lake; the level dropped by roughly 18 to 20 metres and some gold and an emerald were found before the cut collapsed. In 1969 a small gold raft with a ruler and his attendants was found in a cave at Pasca; it is now in the Gold Museum in Bogota.",
+ "surprise": "The famous lost city of gold was never a city at all: El Dorado was a man covered in gold dust.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "temple",
+   "camera": "punch",
+   "title": "El Dorado was never a city.",
+   "highlight": [
+    "never",
+    "city."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "confident",
+     "pose": "point"
+    }
+   ],
+   "say": "El Dorado, the lost city of gold? It was never a city! So what was it?",
+   "hold": 0.2
+  },
+  {
+   "type": "statement",
+   "kicker": "El Dorado",
+   "text": "\"The golden one\": a ruler, not a place.",
+   "highlight": [
+    "golden",
+    "ruler,"
+   ],
+   "source": "Muisca people, Colombia",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain",
+    "emote": "idea"
+   },
+   "say": "El Dorado means the golden one. It was a person: a new Muisca ruler, high in the mountains of Colombia.",
+   "hold": 0.2
+  },
+  {
+   "type": "lake",
+   "mode": "ceremony",
+   "title": "The golden ruler",
+   "place_cue": "guatavita",
+   "dust_cue": "gold",
+   "raft_cue": "rafted",
+   "place_label": "Lake Guatavita, Colombia",
+   "label": "Coated in gold dust",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "say": "At Lake Guatavita, he was coated in sticky resin and gold dust, then rafted to the centre of the lake.",
+   "hold": 0.2
+  },
+  {
+   "type": "lake",
+   "mode": "offer",
+   "title": "Gifts for the gods",
+   "throw_cue": "threw",
+   "place_label": "The centre of the lake",
+   "label": "Gold and emeralds, into the lake",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "say": "There, he threw gold and emeralds into the water, gifts for the gods.",
+   "hold": 0.3
+  },
+  {
+   "type": "lake",
+   "mode": "drain",
+   "title": "Draining the lake",
+   "riser": true,
+   "cut_cue": "cut",
+   "drop_cue": "dropped",
+   "top_label": "A cut in the crater rim",
+   "label": "Nearly 20 metres lower",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug",
+    "emote": "shock"
+   },
+   "say": "But here's the twist. A Spanish merchant cut a gap in the crater rim, and the lake dropped nearly 20 metres!",
+   "hold": 0.3
+  },
+  {
+   "type": "lake",
+   "mode": "found",
+   "title": "What came out",
+   "gold_cue": "gold",
+   "emerald_cue": "emerald",
+   "collapse_cue": "collapsed",
+   "top_label": "Gold and a big emerald",
+   "label": "Then the cut collapsed",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "say": "Out came gold, and a big emerald. Then the cut collapsed, and the rest stayed down there.",
+   "hold": 0.3
+  },
+  {
+   "type": "lake",
+   "mode": "raft",
+   "title": "Found in a cave",
+   "cue": "raft",
+   "size_cue": "ruler",
+   "museum_cue": "attendants",
+   "raft_label": "The Muisca Raft, found 1969",
+   "size_label": "About 20 cm long",
+   "museum_label": "Gold Museum, Bogota",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "say": "In 1969, a farmer and her son found a tiny gold raft in a cave, with a ruler and his attendants aboard.",
+   "hold": 0.3
+  },
+  {
+   "type": "story",
+   "setting": "temple",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "happy",
+     "pose": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "So there was no lost city. The real El Dorado was a man, shining with gold!",
+   "sfx": [
+    {
+     "at": "shining",
+     "s": "coin"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "line": "El Dorado was a man, not a city",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "El Dorado, the legendary lost city of gold, was never a city. The name, Spanish for \"the golden one\", described a ruler of the Muisca people in the highlands of Colombia. According to the accounts behind the legend, a new ruler was coated in a sticky layer and fine gold dust at Lake Guatavita, carried on a reed raft to the centre of the lake, and gold and emeralds were thrown into the water as offerings. Later, a Spanish merchant had workers cut into the crater rim to drain the lake. The water dropped by roughly 20 metres and some gold and an emerald were found, but the cut collapsed. In 1969 a farmer and her son found a small gold raft, carrying a ruler and his attendants, in a cave at Pasca. Today it is in the Gold Museum in Bogota. Follow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#history",
+  "#eldorado",
+  "#colombia",
+  "#didyouknow",
+  "#goldfacts"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-el-dorado",
+ "sources": [
+  "Smarthistory, Muisca Raft: \"el dorado\" was \"not a city, but rather a ruler, who adorned himself with gold\"; the term was \"coined later by the Spanish meaning 'the golden one'\"; offerings of emeralds and gold. https://smarthistory.org/?p=45108",
+  "Wikipedia, Muisca raft: \"El Dorado probably referred to the ruler of the Muisca\"; \"a new king covered his entire body in gold dust, floated on a raft to the center of a lake, and threw large quantities of gold votive offerings into the lake\"; discovered 1969 in Pasca; 19.5 cm long; Gold Museum, Bogota; a late sixteenth century notch lowered the lake \"by about sixty feet\". https://en.wikipedia.org/wiki/Muisca_raft",
+  "World History Encyclopedia, Guatavita: the king was \"covered in a sticky layer of resin on which was blown fine gold dust\"; \"the raft arrived in the very centre of the lake\"; gold and emeralds; in the 1580s Antonio de Sepulveda \"cut a slice out of Lake Guatavita's crater edge\"; gold artefacts found around the edges before \"a landslide blocked the cut\". https://www.worldhistory.org/Guatavita/",
+  "Colombia Reports, Colombia's Guatavita Lake: Sepulveda \"was able to lower the water level 20 meters when the canal collapsed\" and \"walked away with an emerald and some pots\". https://colombiareports.com/amp/colombias-guatavita-lake-how-a-suicide-myth-led-to-an-endless-gold-rush",
+  "Banco de la Republica (Gold Museum), The Muisca Raft: found \"in a cave on La Campana, a hill located in Pasca, Cundinamarca ... by Cruz Maria Dimate and her son in 1969\". https://admin.banrepcultural.org/noticias/muisca-raft-offering-care-world",
+  "LBMA Alchemist 72, Beyond El Dorado (British Museum exhibition, 2013): the myth \"actually refers to a ritual at Lake Guatavita\"; the ruler was anointed \"with a sticky earth\". https://www.lbma.org.uk/alchemist/issue-72/beyond-el-dorado-the-golden-one"
+ ]
+}
