@@ -21,7 +21,7 @@ guide("gold-etfs-explained", "Gold ETFs explained: how to invest in gold without
 <li><strong>Synthetic or futures based products</strong> follow the gold price through contracts, not metal.</li>
 <li><strong>Gold mining ETFs</strong> hold shares in mining companies, which can behave very differently from gold.</li>
 </ul>
-<p>The fund's factsheet and prospectus state what it holds. Many physically backed funds publish a daily list of the bars in the vault.</p>
+<p>The fund's factsheet and prospectus state what it holds. Many physically backed funds publish a daily list of the bars in the vault. If you need a fund that follows Islamic rules, our guide <a href="/guides/is-gold-investment-halal/">is gold investment halal</a> explains what AAOIFI Shari'ah Standard 57 requires of gold ETFs.</p>
 
 <h2>What it costs</h2>
 <p>The main cost is the expense ratio, a yearly percentage of what you hold. Brokers may also charge a commission and there is a small difference between the buying and selling price. The table shows how yearly fees add up on a holding of {money(_inv)}, if the value stayed the same.</p>

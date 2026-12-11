@@ -19,7 +19,7 @@ _coins = [["Britannia (UK)", "31.104 g", "999.9", "31.104 g"], ["Sovereign (UK)"
           ["Krugerrand (South Africa)", "33.930 g", "916.7", "31.104 g"], ["American Eagle (US)", "33.931 g", "916.7", "31.104 g"], ["Philharmonic (Austria)", "31.103 g", "999.9", "31.103 g"]]
 
 guide("gold-facts-and-figures", "Gold facts and figures: units, karats, weights and formulas", "Gold facts and figures",
-      "Every key gold number in one place: troy ounce, tola, vori and tael in grams, karat purity and hallmarks, coin weights, bar standards, zakat nisab and the price formulas.",
+      "Key gold numbers in one place: troy ounce, tola, vori and tael in grams, karat purity, hallmarks, coin and bar weights, zakat nisab and price formulas.",
       "karat", 8, EX + f'''
 <p><strong>The numbers behind every gold price, in one reference.</strong> A troy ounce is 31.1034768 grams, a tola is 11.6638 grams, a Bangladeshi vori is 11.664 grams, and 22 karat gold is 91.67% pure. This page collects the units, purities, standards and formulas used to price gold anywhere in the world, with sources, so you can check any figure you are given.</p>
 

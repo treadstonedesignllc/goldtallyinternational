@@ -26,3 +26,12 @@ Ranked by what brings clicks soonest: pages already seen in Google, best positio
 | 14 | /gold-price/22k/ | provisional (A40): keyword map P1 ("22 carat gold rate today", 2.24M a year on rgb.ir) |  |  | Same as row 13 |
 | 15 | /gold-price/aed/ | provisional (A40): keyword map P1 ("gold rate in Dubai today", per tola) |  |  | Same as row 13 |
 | 16 | /gold-price/14k/ | provisional (A40): keyword map P1 karat price; linked from the USD and calculator pages A41 improved |  |  | Same as row 13 |
+
+## Title and description audit for queue rows (A19, 2026-12-11, task 202612101734)
+Measured on the built pages. A41 decides; A19 has not edited any queue row's title or description.
+- / (home): title 64 characters (over 60, set by the CEO on 10 Dec). Description (151) does not contain "gold price today" or "gold rate today", the queries at positions 5.2 to 8.4; it leads with My Gold Vault. Suggest a description that opens with "Gold price today and gold rate today, live per gram and ounce by karat in 36 currencies" before the vault line.
+- /gold-price/: title (38) lacks "gold rate"; suggest "Gold Price Today: Live Gold Rate per Gram in 36 Currencies" (58), without repeating the home wording.
+- /gold-price/22k/ and /gold-price/14k/: titles spend 25 characters on "| Gold Tally International"; "22 carat gold rate today" (keyword map P1) is missing. Suggest "22K Gold Price Today: 22 Carat Gold Rate per Gram" (49) and "14K Gold Price Today per Gram, Ounce and Tola" (45).
+- /guides/how-to-store-gold-safely/: description (152) does not start with the query; suggest opening "How to store gold safely: ...".
+- All other rows: title 60 or under and description 155 or under, with the searched words.
+Links added this run with searched words: /gold-price/hkd/ ("gold price in Hong Kong"), /gold-price/lkr/ ("gold price in Sri Lanka"), /gold-price/sgd/ ("gold price in Singapore").

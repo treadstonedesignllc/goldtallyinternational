@@ -1,7 +1,7 @@
 _srows = [[money(_m), f"{_m / g(24):.3f} g", f"{_m * 12 / g(24):.2f} g", f"{_m * 12 / g(22):.2f} g"] for _m in (25, 50, 100, 250, 500)]
 
 guide("how-to-start-a-gold-savings-plan", "How to start a gold savings plan", "Gold savings plan",
-      "How to save in gold a little at a time: setting an amount, choosing between small bars, gold funds and savings schemes, keeping costs down and tracking progress.",
+      "How to start a gold savings plan: setting an amount, choosing between small bars, gold funds and savings schemes, keeping costs down and tracking progress.",
       "zakat", 8, EX + f'''
 <p><strong>A gold savings plan means putting a fixed amount into gold at regular intervals, for example every month, rather than buying all at once.</strong> You can do it by buying small bars or coins, through a regulated gold fund or ETF, or through an accumulation plan with a bank, mint or jeweller. The key choices are the amount, the product, and the costs, which matter more on small, frequent purchases.</p>
 

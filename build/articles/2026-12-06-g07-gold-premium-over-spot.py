@@ -9,7 +9,7 @@ _buy = OZT * _spot_g * 1.05
 _sell = OZT * _spot_g * 0.98
 
 guide("gold-premium-over-spot", "Gold premium over spot: how to compare dealer prices", "Premium over spot",
-      "What the premium over spot is on gold bars and coins, why small items cost more per gram, how to calculate it from any quote, and the buy back spread to check.",
+      "Gold premium over spot on bars and coins: why small items cost more per gram, how to calculate it from any quote, and the buy back spread to check.",
       "bill", 7, EX + f'''
 <p><strong>The premium over spot is how much more than the value of its gold a bar or coin costs.</strong> To calculate it, divide the price by the spot value of the pure gold the item contains, subtract 1 and multiply by 100. It is the single best way to compare dealers and products, because it removes differences in size and karat. Check the buy back price too: the gap between what you pay and what a dealer pays back is your real cost.</p>
 

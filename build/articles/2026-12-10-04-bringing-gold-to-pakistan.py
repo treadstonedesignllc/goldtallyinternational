@@ -38,7 +38,7 @@ guide("bringing-gold-to-pakistan", "Gold allowance at Pakistan airports: the rea
 <li>foreign currency, with the amount; and</li>
 <li>anything else to declare.</li>
 </ul>
-<p>Passengers who answer yes are directed to customs officers at the Red Channel. Declaring jewellery you are taking abroad also helps on the way back, because Rule 12 lets goods taken out against an export certificate or passport endorsement be brought back duty free.</p>
+<p>Passengers who answer yes are directed to customs officers at the Red Channel. Declaring jewellery you are taking abroad also helps on the way back, because Rule 12 lets goods taken out against an export certificate or passport endorsement be brought back duty free. Our guide on <a href="/guides/how-to-declare-gold-at-customs/">how to declare gold at customs</a> lists the receipts to carry and how the channels work at other airports.</p>
 
 <h2>Taking gold out of Pakistan</h2>
 <p>Rule 11 lets departing passengers take their personal baggage and other goods, unless the export is prohibited or restricted under the Customs Act, 1969, the Imports and Exports (Control) Act, 1950 or another law. The Baggage Rules set no weight limit for jewellery leaving with a passenger, but other laws can apply, so declare your jewellery on departure and ask customs if you carry a large amount.</p>

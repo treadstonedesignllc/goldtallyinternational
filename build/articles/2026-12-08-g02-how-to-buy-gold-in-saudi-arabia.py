@@ -17,7 +17,7 @@ guide("how-to-buy-gold-in-saudi-arabia", "How to buy gold in Saudi Arabia: VAT, 
 <ol>{"".join(f"<li><strong>{a}.</strong> {b}</li>" for a, b in _sa_steps)}</ol>
 
 <h2>21K is the usual jewellery karat</h2>
-<p>Most jewellery in Saudi shops is 21K, which is 87.5% pure gold. 22K and 18K are also sold, and bars and coins are usually 24K. Shops quote a separate rate per gram for each karat, so a 21K price and a 24K price are not directly comparable. Our <a href="/guides/21k-gold-explained/">21K gold guide</a> explains the alloy, and the <a href="/gold-price/21k/">21K gold price</a> page shows the current rate per gram.</p>
+<p>Most jewellery in Saudi shops is 21K, which is 87.5% pure gold. 22K and 18K are also sold, and bars and coins are usually 24K. Shops quote a separate rate per gram for each karat, so a 21K price and a 24K price are not directly comparable. Our <a href="/guides/21k-gold-explained/">21K gold guide</a> explains the alloy, and the <a href="/gold-price/21k/">21K gold price</a> page shows the current rate per gram. 21K is also the most traded karat in Egypt; see <a href="/guides/how-to-buy-gold-in-egypt/">how to buy gold in Egypt</a>.</p>
 {tbl(["Karat", "Pure gold", "Gold per 10 g item", "Value of 1 g at our example price"], [
     ["24K", "99.9%", "about 10 g", money(g(24, "SAR"), "SAR")],
     ["22K", "91.6%", "9.16 g", money(g(22, "SAR"), "SAR")],

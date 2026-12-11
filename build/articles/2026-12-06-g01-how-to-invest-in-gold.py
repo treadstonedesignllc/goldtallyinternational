@@ -1,5 +1,5 @@
 guide("how-to-invest-in-gold", "How to invest in gold: the main ways compared", "How to invest in gold",
-      "The main ways to own gold: bars and coins, vaulted gold, gold ETFs, funds, mining shares and futures. What each one costs, what you actually own and the risks.",
+      "How to invest in gold: bars and coins, vaulted gold, gold ETFs, funds, mining shares and futures. What each costs, what you actually own and the risks.",
       "tola", 10, f'''
 <p><strong>There are six common ways to invest in gold: physical bars and coins, vaulted gold held for you, physically backed gold ETFs, gold funds, shares in mining companies, and futures.</strong> They differ in what you actually own, what they cost to buy, hold and sell, and how closely they follow the gold price. This guide sets out those differences so you can judge which ones exist in your country and suit your circumstances. It explains how each works; it does not recommend any of them.</p>
 
@@ -45,6 +45,7 @@ guide("how-to-invest-in-gold", "How to invest in gold: the main ways compared", 
 <li>Who regulates the product in your country, and who holds the gold?</li>
 <li>How quickly could you sell, and at what price?</li>
 <li>How is it taxed where you live? Rules differ, for example on VAT and capital gains.</li>
+<li>Does it meet your religious requirements? For Islamic rules on bars, accounts and ETFs, see <a href="/guides/is-gold-investment-halal/">is gold investment halal</a>.</li>
 </ol>
 <p>To see what an amount of gold is worth today, use the <a href="/tools/gold-value-calculator/">gold value calculator</a> or the <a href="/gold-price/">live gold price</a>. If you are planning regular purchases, the <a href="/tools/gold-savings-planner/">gold savings planner</a> shows how much gold a monthly amount buys at today's price, <a href="/guides/how-to-start-a-gold-savings-plan/">how to start a gold savings plan</a> explains the kinds of plan on offer, and our guide to <a href="/guides/how-to-invest-in-gold-with-little-money/">investing in gold with little money</a> compares the costs of small bars, fractional coins and fund units. For decisions about your own money, speak to a licensed financial adviser in your country.</p>
 <p>For what published research and central bank holdings show about the share of gold in a portfolio, read <a href="/guides/how-to-diversify-with-gold/">how much gold in a portfolio</a>.</p>

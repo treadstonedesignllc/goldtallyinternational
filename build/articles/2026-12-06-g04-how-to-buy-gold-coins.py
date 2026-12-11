@@ -11,7 +11,7 @@ _coins = [
 _crows = [[n, m, f"{gw:.3f} g", f, f"{fw:.3f} g", money(melt(fw, 24))] for n, m, gw, f, fw in _coins]
 
 guide("how-to-buy-gold-coins", "How to buy gold coins: bullion coins compared", "Buying gold coins",
-      "How to buy gold bullion coins: the major coins compared by weight and gold content, bullion versus collector coins, premiums, tax points and how to check a coin.",
+      "How to buy gold bullion coins: the major coins compared by weight and gold content, bullion versus collector coins, premiums, tax and how to check a coin.",
       "mark", 9, EX + f'''
 <p><strong>For investment, buy bullion coins from major national mints, such as the Britannia, Maple Leaf, Krugerrand, American Eagle, Philharmonic or Kangaroo, and compare prices by the gold they contain, not by the coin's face value.</strong> A 1 ounce bullion coin contains one troy ounce of pure gold whatever its alloy. Avoid paying collector premiums unless you collect coins for their own sake.</p>
 
@@ -41,7 +41,7 @@ guide("how-to-buy-gold-coins", "How to buy gold coins: bullion coins compared", 
 </ul>
 
 <h2>Where to buy</h2>
-<p>Buy from the issuing mint, a bank or an established bullion dealer; our guide to <a href="/guides/how-to-buy-gold-from-a-bank/">buying gold from a bank</a> covers bank fees and buy back terms. Avoid buying bullion coins from auction sites or individuals unless you can test them, because counterfeit coins exist. Our guide on <a href="/guides/how-to-buy-gold-online-safely/">buying gold online safely</a> explains how to check a dealer. Our country guides cover local tax and dealer rules for coin buyers in <a href="/guides/how-to-buy-gold-in-the-uk/">the UK</a>, <a href="/guides/how-to-buy-gold-in-the-usa/">the US</a>, <a href="/guides/how-to-buy-gold-in-canada/">Canada</a> and <a href="/guides/how-to-buy-gold-in-australia/">Australia</a>.</p>
+<p>Buy from the issuing mint, a bank or an established bullion dealer; our guide to <a href="/guides/how-to-buy-gold-from-a-bank/">buying gold from a bank</a> covers bank fees and buy back terms. Avoid buying bullion coins from auction sites or individuals unless you can test them, because counterfeit coins exist; our guide on <a href="/guides/how-to-spot-fake-gold-coins/">how to spot fake gold coins</a> lists the official weights and sizes to check. Our guide on <a href="/guides/how-to-buy-gold-online-safely/">buying gold online safely</a> explains how to check a dealer. Our country guides cover local tax and dealer rules for coin buyers in <a href="/guides/how-to-buy-gold-in-the-uk/">the UK</a>, <a href="/guides/how-to-buy-gold-in-the-usa/">the US</a>, <a href="/guides/how-to-buy-gold-in-canada/">Canada</a> and <a href="/guides/how-to-buy-gold-in-australia/">Australia</a>.</p>
 
 <h2>Checking a coin</h2>
 <ol>

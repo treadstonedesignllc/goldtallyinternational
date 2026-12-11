@@ -57,7 +57,7 @@ def report(day, b, prev_day, next_day):
 {f"<h2>Events ahead</h2><ul>{cal}</ul>" if cal else ""}
 {f"<h2>What to watch</h2><ul>{watch}</ul>" if watch else ""}
 <h2>Today's live reading</h2>
-<p>This report records the market brief published on {long_date(day)} by the {BRAND} analysis desk. For the live technical reading, the current brief and countdowns to the next events, open the <a href="/gold-market-signal/">Gold Market Signal</a>. For prices in your currency, see the <a href="/gold-price/">live gold price</a>, and browse <a href="/gold-market-report/">all daily reports</a>.</p>
+<p>This report records the market brief published on {long_date(day)} by the {BRAND} analysis desk. For the live technical reading, the current brief and countdowns to the next events, open the <a href="/gold-market-signal/">Gold Market Signal</a>. For prices in your currency, see the <a href="/gold-price/">live gold price</a>, and browse <a href="/gold-market-report/">all daily reports</a> or the weekly recap in <a href="/newsletter/">The Weekly Gold Tally</a>.</p>
 <p class="callout">This report describes market conditions on the day it was written. It is not investment advice and does not predict prices or tell anyone to buy or sell.</p>
 <p class="mt2">{nav}</p>
 </article><aside class="aside"><div class="card"><h2>Live tools</h2><ul><li><a href="/gold-market-signal/">Gold Market Signal</a></li><li><a href="/my-gold/">My Gold Vault</a></li><li><a href="/gold-price/">Live gold price</a></li></ul></div></aside></div></section>'''
@@ -81,7 +81,7 @@ rows = "".join(f'<li><a href="/gold-market-report/{d}/"><time datetime="{d}">{lo
                f'<span class="sx-pill sx-{_dir(by_day[d]["fundamental"]["score"])}">{_label(by_day[d]["fundamental"]["score"])}</span></a></li>' for d in DAYS)
 page("/gold-market-report/", "Daily gold market reports: what moved gold each day",
      "A dated archive of the daily gold market report: interest rates, the dollar, central banks, economic data and the news that moved gold, with sources.",
-     f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>Daily gold market reports</h1><p class="lede">One report for every trading day: what moved gold, the news behind it and the events ahead, from the {BRAND} analysis desk. For the live reading, open the <a href="/gold-market-signal/">Gold Market Signal</a>.</p></div></div></section>
+     f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>Daily gold market reports</h1><p class="lede">One report for every trading day: what moved gold, the news behind it and the events ahead, from the {BRAND} analysis desk. For the live reading, open the <a href="/gold-market-signal/">Gold Market Signal</a>. For a weekly recap with sources, read <a href="/newsletter/">The Weekly Gold Tally</a> archive.</p></div></div></section>
 <section class="band"><div class="wrap narrow"><ul class="rep-list">{rows}</ul></div></section>''',
      crumbs=[(None, "Daily reports")], nav="signal", priority="0.8")
 if DAYS:

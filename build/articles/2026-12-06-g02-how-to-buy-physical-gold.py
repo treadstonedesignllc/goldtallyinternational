@@ -9,7 +9,7 @@ _steps = [
 ]
 
 guide("how-to-buy-physical-gold", "How to buy physical gold: a step by step guide", "Buying physical gold",
-      "How to buy gold bars and coins safely: choosing a product and size, finding a reputable seller, comparing premiums, checking the invoice and storing your gold.",
+      "How to buy physical gold safely: choosing bars or coins, finding a reputable seller, comparing premiums, checking the invoice and storing your gold.",
       "tola", 9, EX + f'''
 <p><strong>To buy physical gold, choose bars or coins of 999 or 999.9 fineness, buy from a reputable bank, mint or bullion dealer, compare prices as a premium over the spot value, and keep a full invoice.</strong> Then plan where to store and insure it. The steps below take you through each part, with the checks that protect you from overpaying or buying a fake.</p>
 

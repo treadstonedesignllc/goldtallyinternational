@@ -1,5 +1,5 @@
 guide("how-to-spot-fake-gold-bars", "How to spot fake gold bars and coins", "Spotting fake gold bars",
-      "How fake gold bars and coins are made, the checks you can do at home with a scale and ruler, the professional tests that catch tungsten fakes, and how to avoid them.",
+      "How fake gold bars and coins are made, the checks you can do at home with a scale and ruler, the tests that catch tungsten fakes, and how to avoid them.",
       "mark", 8, f'''
 <p><strong>The best protection against fake gold bars is where you buy: a mint, a bank or an established dealer.</strong> After that, weigh and measure the item and compare it with the maker's specification, check the packaging and marks, and have anything doubtful tested by a dealer with an electronic verifier or an assay. Common home tests such as magnets catch some fakes but miss the most dangerous ones, which use tungsten.</p>
 
@@ -21,7 +21,7 @@ guide("how-to-spot-fake-gold-bars", "How to spot fake gold bars and coins", "Spo
 <li><strong>Measure it</strong> with a digital caliper and compare length, width and thickness with the refiner's or mint's published specification. A fake of the right weight in a cheaper metal must be larger.</li>
 <li><strong>Inspect the marks.</strong> Compare fonts, logos, serial number format and finish with photos on the maker's website.</li>
 <li><strong>Check the packaging.</strong> Look for signs of tampering, wrong fonts, poor printing or a serial number that does not match the bar. Several refiners offer online or app based verification of their cards.</li>
-<li><strong>Use a magnet.</strong> Gold is not magnetic. If the item sticks, it is not solid gold. A magnet will not detect tungsten, which is not magnetic either.</li>
+<li><strong>Use a magnet.</strong> Gold is not magnetic. If the item sticks, it is not solid gold. A magnet will not detect tungsten, which is not magnetic either. Our <a href="/guides/magnet-test-for-gold/">magnet test for gold</a> guide explains what the test proves and what it misses.</li>
 </ol>
 
 <h2>Professional tests</h2>
