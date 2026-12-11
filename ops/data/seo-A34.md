@@ -75,5 +75,20 @@ Method: built dist/site (173 pages, 171 in sitemap); sitemap vs every HTML page 
 - Task 202612082324 (live redirects, public config): web fetch refused again (PROVENANCE_REQUIRED), still blocked.
 - Build, check and calculator tests pass.
 
+## 2026-12-11T05:25Z (run 8): area 7, images (alt text, size, format, dimensions, og images)
+Method: built dist/site (192 pages); parsed every <img>, <svg>, og/twitter meta and JSON-LD image on all 193 HTML files; opened every referenced file (exists, pixel size vs width/height, bytes); orphan og files; robots meta.
+- Clean: 384 <img> (header and footer logo only, as <picture> with WebP 20 KB and PNG fallback), all with alt "Gold Tally International", width and height, aspect matches the file; 0 missing files; 186 distinct og images, every one 1200x630, under 100 KB, with og:image:width/height/alt and twitter summary_large_image; 0 orphan og files; 0 JSON-LD image URLs missing.
+- Finding (high, Discover and image previews): no indexable page had a robots meta, so Google uses its default preview size and Discover cards fall back to small thumbnails (Google requires max-image-preview:large or AMP for large Discover images). Fix (build/build.py head): every indexable page now carries <meta name="robots" content="max-image-preview:large">; noindex pages unchanged. tools/seo_crawl.py keys on "noindex", unaffected. 0 lastmod changes, 0 IndexNow sends from this.
+- Finding (medium): og-default.png was 111 KB (used by 5 indexable pages and as schema image fallback). Lossless re-save, pixel-identical: 83 KB; logo-512.png (Organization logo) 52 to 48 KB.
+- Finding (low): footer logo had fetchpriority="high" (competes with the header for priority). Now loading="lazy" decoding="async"; header keeps fetchpriority high.
+- Finding (low, accessibility): the two home card icons (content_home.py VAULT_ICON, SIGNAL_ICON) were unlabelled SVGs inside links; now aria-hidden and focusable false. Remaining unlabelled SVG on /my-gold/ sits in an aria-hidden parent.
+- Task to A14 (P3): own og images for /bn/, /bn/gold-price/bdt/, /bn/my-gold/, /newsletter/ and each issue (still og-default).
+- Message to A31: no content images exist (all diagrams are inline SVG, not indexed by Google Images); image-led queries (hallmarks, karat charts) would need original <img> diagrams. Strategy call left to A31.
+- Not changed, noted: /assets/img/* is cached immutable for a year with unhashed names (logo.png, og-default.png), so a changed file needs a new name. _headers is owner territory.
+- Currency similarity re-run (5-word shingles with figures, 43 pages): 15 pairs above 0.5 (was 42). LKR 0.25, SGD 0.22, HKD 0.32, USD 0.15, karat pages 0.11 to 0.16; highest NOK/DKK/SEK 0.52 (under open A03 and A32 tasks). Words only (digits stripped): karat pages 0.70 to 0.81, template currency pages 0.56 to 0.64 (in the A31 message).
+- Task 202612082324: web fetch refused again (PROVENANCE_REQUIRED), still parked.
+- Build (192 pages), check and calculator tests pass.
+
 ## Next run
-Area 7: images (alt text, size, format, dimensions, og images). Retry live redirect check.
+Area 8: security headers and HTTPS signals (read-only for _headers and netlify.toml; findings to the owner). Retry live check.
+

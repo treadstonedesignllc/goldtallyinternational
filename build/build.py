@@ -63,7 +63,8 @@ def head(p, link):
         url = DOMAIN + "/404.html"
     title = p["title"] if p["path"] == "/" or len(p["title"]) + len(BRAND) + 3 > 60 else f'{p["title"]} | {BRAND}'
     ld = "".join(f'<script type="application/ld+json">{json.dumps(s, ensure_ascii=False, separators=(",", ":"))}</script>' for s in p["schema"])
-    robots = '<meta name="robots" content="noindex">' if p["noindex"] else ""
+    # Indexable pages allow large image previews (Google Discover, image-rich results; Bing honours it too).
+    robots = '<meta name="robots" content="noindex">' if p["noindex"] else '<meta name="robots" content="max-image-preview:large">'
     thumb = f'<link rel="artifact-thumbnail" href="{link("/assets/img/og-default.png")}">' if MODE == "preview" and p["path"] == "/" else ""
     lang = p.get("lang", "en")
     loc = locales.LOCALES[lang]
@@ -173,7 +174,7 @@ def footer(link, lang="en"):
           ("/disclosures/", "Disclosures"), ("/contact/", "Contact"), ("/privacy/", "Privacy"), ("/terms/", "Terms of use")]
     return f'''</main>
 <footer class="ftr"><div class="wrap"><div class="ftr-grid">
-<div><a class="brand" href="{link("/")}" aria-label="Gold Tally International home"><picture><source srcset="{link("/assets/img/logo.webp")}" type="image/webp"><img class="logo" src="{link("/assets/img/logo.png")}" width="207" height="44" alt="Gold Tally International" fetchpriority="high"></picture></a>
+<div><a class="brand" href="{link("/")}" aria-label="Gold Tally International home"><picture><source srcset="{link("/assets/img/logo.webp")}" type="image/webp"><img class="logo" src="{link("/assets/img/logo.png")}" width="207" height="44" alt="Gold Tally International" loading="lazy" decoding="async"></picture></a>
 <p class="mt1" style="max-width:26em">{locales.t("tagline", lang, "Every gold calculation, in one place. Prices with their source and time, formulas on every tool, and no predictions.")}</p>
 <p class="small" style="color:#9B9281;max-width:28em">Gold Tally International is owned and operated by <a href="{COMPANY_URL}" rel="noopener">{COMPANY}</a>, Dubai, United Arab Emirates. Information only: not financial, tax or religious advice.</p></div>
 {col("Tools", tools)}{col("Gold prices", prices)}{col("Gold Tally International", co)}

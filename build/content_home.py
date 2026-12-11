@@ -190,8 +190,8 @@ body = f'''<div class="home2">
 </div>
 <script src="{{SIGNAL_JS}}" defer></script>'''
 
-VAULT_ICON = '<svg viewBox="0 0 40 40"><rect x="5" y="7" width="30" height="26" rx="5" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="20" cy="20" r="6" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 14v-2M20 28v-2M14 20h-2M28 20h-2" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>'
-SIGNAL_ICON = '<svg viewBox="0 0 40 40"><path d="M7 28a13 13 0 0 1 26 0" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M20 28 27 16" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><circle cx="20" cy="28" r="2.6" fill="currentColor"/></svg>'
+VAULT_ICON = '<svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect x="5" y="7" width="30" height="26" rx="5" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="20" cy="20" r="6" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 14v-2M20 28v-2M14 20h-2M28 20h-2" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>'
+SIGNAL_ICON = '<svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M7 28a13 13 0 0 1 26 0" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M20 28 27 16" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><circle cx="20" cy="28" r="2.6" fill="currentColor"/></svg>'
 body = body.replace("{VAULT_ICON}", VAULT_ICON).replace("{SIGNAL_ICON}", SIGNAL_ICON)
 
 page("/", "Gold Price Today, Live Rates by Karat | Gold Tally International",
