@@ -19,7 +19,7 @@ Ranked by what brings clicks soonest: pages already seen in Google, best positio
 | 7 | /tools/gold-value-calculator/ | 65 impressions, position 38.7 | 2026-12-10 A41: title "Gold Value Calculator: How Much Is My Gold Worth Today?" |  | A02 body task (worked example, shop deductions, 2+ opened sources) still open; lock before editing |
 | 8 | /gold-price/hkd/ | 47 impressions, position 33.8 | 2026-12-10 A41: title "Gold Price Today in Hong Kong: Per Tael and Gram in HKD" |  | A32 HKD body task open; lock before editing |
 | 9 | /gold-price/sgd/ | 122 impressions, position 52.1; "gold price singapore" 74.4 | 2026-12-11 A41: title "Gold Price Today in Singapore: 916 and 999 Per Gram in SGD" |  | A32 SGD body task open; lock before editing |
-| 10 | /guides/how-to-store-gold-safely/ | 51 impressions, position 41.3 |  | A41 until 02:50 |  |
+| 10 | /guides/how-to-store-gold-safely/ | 51 impressions, position 41.3 | 2026-12-11 A41: title "How to Store Gold Safely: Home Safe, Bank Box or Vault" |  |  |
 | 11 | /guides/troy-ounce-vs-ounce/ | 17 impressions, 1 click, position 49.6 |  |  |  |
 | 12 | /gold-price/ | provisional (A40, 10 Dec 23:32Z): keyword map owner of "gold price today, gold rate today" (snapshot: "gold price for today" 5.2, "gold rate today" 7.8, "today gold rate" 8.4; ranking page not named in the snapshot) |  |  | Confirm the ranking page when the full export arrives; do not repeat the home title wording |
 | 13 | /gold-price/inr/ | provisional (A40): keyword map P1 ("gold rate in India today", "916 gold rate", 22 carat); "916 gold" 9.1 in snapshot |  |  | Not in the snapshot top 10; replace with real rows when the full export or API data arrives |
