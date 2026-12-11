@@ -13,6 +13,7 @@ guide("fed-rate-decision-and-gold", "How Fed rate decisions affect the gold pric
       "How US Federal Reserve rate decisions affect gold: the cost of holding a metal that pays no interest, real yields, the dollar, and the 9 December 2026 rise.",
       "mark", 7, f'''
 <p><strong>On 9 December 2026 the US Federal Reserve raised its target range for the federal funds rate by 0.25 percentage points to 4.00% to 4.25%, the highest since October 2025, CBS News reported. Spot gold swung on the day: it recovered from an earlier loss of about 1%, The Nation (Thailand) reported, and was trading near $3,832.10 an ounce at 4:57 p.m. US Eastern time (21:57 UTC), up $73.80 or 1.96%, according to Kitco.</strong> Higher US interest rates raise the cost of holding gold, which pays no interest, so a rate rise tends to weigh on the price. How much it moves, and in which direction on the day, depends on real interest rates, the US dollar and how far markets expected the decision.</p>
+<p>The next day, 10 December 2026, gold gave back that gain and more: spot gold fell 3.3% to $3,709.57 an ounce by 2:17 p.m. in New York, The Nation (Thailand) reported. The <a href="#gold-on-10-december-2026">10 December section</a> below sets out the figures by time.</p>
 <p>This page explains the link using the Federal Reserve's own schedule and long run data from the World Gold Council. It reports what happened and does not forecast the gold price or say whether to buy or sell gold.</p>
 
 <h2>What the Fed decided on 9 December 2026</h2>
@@ -36,6 +37,23 @@ guide("fed-rate-decision-and-gold", "How Fed rate decisions affect the gold pric
 <li><strong>The US dollar.</strong> Gold is priced in US dollars per troy ounce. Higher US rates often lift the dollar, which makes gold dearer for buyers using other currencies and can reduce their demand.</li>
 <li><strong>Expectations.</strong> Markets price a decision before it happens. When a rise is almost certain, as on 9 December, the gold price reacts more to the guidance for future meetings than to the decision itself.</li>
 </ul>
+
+<h2 id="gold-on-10-december-2026">Why gold fell on 10 December 2026</h2>
+<p>On 10 December 2026, the day after the rate rise, gold fell through the whole trading day. Reports tied the fall to the Fed's signal of further rises in 2027, a stronger US dollar and a sharp fall in US share prices. The US consumer price index for November, released at 13:30 UTC, fell 0.1% on the month, but The Nation (Thailand) reported that inflation stayed high enough for investors to expect another rate rise in early 2027. Bart Melek of TD Securities told the paper: "For now, we're certainly pricing in two more hikes."</p>
+{tbl(["Time (UTC)", "Market", "Level and change", "Source"], [
+    ["06:30, 10 Dec", "Spot gold", "$3,775.19 an ounce, down 1.6%", "Trading and Investment News"],
+    ["19:17, 10 Dec (2:17 p.m. New York)", "Spot gold", "$3,709.57 an ounce, down 3.3%", "The Nation (Thailand)"],
+    ["10 Dec", "Spot silver", "$43.91 an ounce, down 6.6%", "The Nation (Thailand)"],
+    ["Settlement, 10 Dec", "US gold futures", "$3,745.80 an ounce, down 1.5%", "The Nation (Thailand)"],
+    ["21:00, 10 Dec (4:00 p.m. New York)", "Gold, day from 6:00 p.m. New York on 9 Dec", "About $3,694, down 3.4%", "Babypips"],
+    ["21:00, 10 Dec", "US dollar index", "105.76, up 1.1%", "Babypips"],
+    ["21:00, 10 Dec", "S&amp;P 500 share index", "About 7,040, down 3.3%", "Babypips"],
+    ["21:00, 10 Dec", "US 10-year Treasury yield", "4.92%, down from 4.96%", "Babypips"],
+    ["03:14, 11 Dec", "COMEX February gold futures", "About $3,665.90 an ounce, down 2.13%", "Upstox"],
+    ["04:01, 11 Dec (09:31 India)", "MCX gold futures, India", "Low of Rs 1,25,200 per 10 grams, down about 2.4%", "Upstox"],
+], "Gold and related markets on 10 and 11 December 2026, from the reports listed in the sources. Figures differ by source and time of day.")}
+<p>Three points stand out. First, the dollar: the US dollar index rose 1.1% as the dollar gained against every major currency, Babypips reported, and a dearer dollar makes gold more expensive for buyers paying in other currencies. Second, shares: the S&amp;P 500 fell 3.3%, Babypips reported, as worries about rising rates hit technology companies. Third, the 10-year Treasury yield fell slightly on the day, so in this case gold did not fall because of rising long term yields; the move followed the Fed's guidance and the dollar more than bond yields. Reports give slightly different figures for the size of the fall because they measure it at different times and against different starting prices.</p>
+<p>In India, MCX gold futures fell about 2.4% in early trading on 11 December, Upstox reported, which shows how a move in the dollar price reaches local prices the next morning. A fall over one day says nothing about where the price goes next, and this page does not forecast it.</p>
 
 <h2>What the long run data shows</h2>
 <p>The WGC studied gold's returns after inflation from January 1970 to March 2021, grouped by the level of US 10-year interest rates and by whether the US 10-year Treasury yield was falling, on hold or rising. The grouping follows the bond market, not Fed decisions, but the 10-year yield usually moves in the same direction as the Fed's policy rate over a full cycle. Its figures are in the table.</p>
@@ -63,12 +81,13 @@ guide("fed-rate-decision-and-gold", "How Fed rate decisions affect the gold pric
 <p>To follow the price around these dates, see <a href="/guides/how-to-track-the-gold-price/">how to track the gold price</a> or set a free <a href="/guides/how-to-set-a-gold-price-alert/">gold price alert</a>. For decisions about your own money, speak to a licensed financial adviser.</p>''',
       faqs=[("Does gold go up when the Fed cuts rates?", "It often has, because lower rates reduce the income given up by holding gold. The World Gold Council found gold's average real return was 4.33% a year in periods when the US 10-year Treasury yield was falling, from 1970 to March 2021. That grouping follows bond yields, not Fed decisions, and the link is a tendency that other forces can outweigh."),
             ("Did gold rise or fall after the Fed raised rates on 9 December 2026?", "Both, at different times of the day. The Fed raised its target range by 0.25 percentage points to 4.00% to 4.25% at 19:00 UTC. Spot gold recovered from an earlier loss of about 1%, The Nation (Thailand) reported, and was trading near $3,832.10 an ounce at 4:57 p.m. US Eastern time (21:57 UTC), up 1.96% on the day, according to Kitco."),
+            ("Why did gold fall on 10 December 2026?", "Reports linked the fall to the Federal Reserve's signal on 9 December of more rate rises in 2027, a 1.1% rise in the US dollar index and a 3.3% fall in the S&P 500 share index, according to Babypips. Spot gold was down 3.3% at $3,709.57 an ounce at 2:17 p.m. in New York, The Nation (Thailand) reported, and silver was down 6.6%."),
             ("What time is the Fed rate decision announced?", "The FOMC statement is released at 2:00 p.m. US Eastern time on the second day of each meeting, which is 19:00 UTC in winter, and the Fed chair holds a press conference at 2:30 p.m."),
             ("When is the next Fed meeting?", "The next FOMC meeting is on 26 and 27 January 2027, with the decision on 27 January, according to the tentative schedule the Federal Reserve released on 12 November 2026."),
             ("Does a Fed decision change local gold prices?", "Yes. Local gold prices follow the dollar price of gold multiplied by the exchange rate, so a Fed decision can change both the dollar gold price and the value of your currency against the dollar.")],
       tools=[("/gold-market-signal/", "Gold Market Signal"), ("/gold-price/", "Gold price today"), ("/tools/gold-value-calculator/", "Gold Value Calculator")],
       keyfigs=[("Fed target range from 9 Dec 2026", "4.00% to 4.25%"), ("Size of the rise", "0.25 points"), ("Gold real return when US 10-year yields rose, 1970 to 2021 (WGC)", "minus 1.34% a year")],
-      date="2026-12-09", updated="2026-12-10", cat="article",
+      date="2026-12-09", updated="2026-12-11", cat="article",
       corrections=[("2026-12-10", "The World Gold Council table was labelled by what the Fed was doing (lowering, holding, raising rates). The WGC's Table 1 groups periods by the US 10-year Treasury yield (falling, on hold, rising), not by Fed policy. The row labels, the FAQ and the key figure now say so; the figures are unchanged.")],
       sources=[("Federal Reserve: Meeting calendars and information (FOMC 2026 schedule)", "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"),
                ("Federal Reserve: December 2026 events calendar (statement, press conference, minutes)", "https://www.federalreserve.gov/newsevents/2026-december.htm"),
@@ -78,4 +97,8 @@ guide("fed-rate-decision-and-gold", "How Fed rate decisions affect the gold pric
                ("CBS News: Federal Reserve raises interest rates by a quarter point (9 December 2026)", "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/"),
                ("Forbes: Gold rally unlikely after Fed signals even more rate hikes (9 December 2026)", "https://www.forbes.com/sites/conormurray/2026/12/09/fed-dashes-hopes-of-gold-rally-after-signaling-more-interest-rate-hikes/"),
                ("Kitco: Gold jumps nearly 2%, silver surges over 4% after Fed rate hike (PM report, 9 December 2026)", "https://www.kitco.com/news/article/2026-12-09/gold-jumps-nearly-2-silver-surges-over-4-after-fed-rate-hike-kitco-pm"),
-               ("The Nation (Thailand): Gold jumps 2.1% to three-week high after Dec 9 Fed rate rise (10 December 2026)", "https://www.nationthailand.com/business/trading-investment/40074466")])
+               ("The Nation (Thailand): Gold jumps 2.1% to three-week high after Dec 9 Fed rate rise (10 December 2026)", "https://www.nationthailand.com/business/trading-investment/40074466"),
+               ("The Nation (Thailand): Spot gold falls 3.3% on December 10 as US dollar strengthens (11 December 2026)", "https://www.nationthailand.com/business/trading-investment/40074503"),
+               ("Babypips: Financial and forex market recap, 10 December 2026", "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-10"),
+               ("Trading and Investment News: Gold price falls 1.6% as the Fed signals more hikes (10 December 2026)", "https://www.tradingandinvestmentnews.co.uk/gold-price-falls-1-6-fed-signals/"),
+               ("Upstox: Gold price tracker, 11 December 2026 (MCX and COMEX)", "https://upstox.com/news/market-news/commodities/gold-price-tracker-dec-11-mcx-gold-mcx-silver-price-in-focus-comex-gold-silver-rates-fall-after-us-inflation-data-check-gold-jewellery-stocks/liveblog-204862/")])
