@@ -18,4 +18,4 @@
 - The gold foil that found the heart of the atom (21.json, delivered 2026-12-11 slot 4)
 - The chemist who tried to mine the sea for gold (22.json, delivered 2026-12-11 slot 5)
 - El Dorado was never a city (23.json, delivered 2026-12-11 slot 6)
-- IN PROGRESS 2026-12-11 slot 7: Archimedes and the king's gold crown (24.json)
+- The bath that caught a fake gold crown (24.json, delivered 2026-12-11 slot 7)
