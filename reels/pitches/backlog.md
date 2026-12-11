@@ -20,7 +20,7 @@ Builders and A36: take the highest unused pitch, mark it `USED <date> slot <N>` 
 - Sources: https://www.cbsnews.com/news/scrap-dealer-finds-faberge-egg-at-midwest-flea-market ; https://www.pbs.org/newshour/arts/flea-market-find-turns-original-faberge-worth-millions ; https://www.irishtimes.com/business/personal-finance/scrap-dealer-finds-24m-faberge-egg-at-bric-a-brac-stall-1.1730679
 - Visuals: flea market table with the egg among junk; a furnace glowing behind it on "melt"; the egg opening to reveal a crown and "1887" on "Easter".
 
-### 3. Gold foil that found the atom's heart (added 2026-12-11)
+### 3. Gold foil that found the atom's heart (added 2026-12-11) USED 2026-12-11 slot 4
 - Hook: A sheet of gold showed us what every atom looks like.
 - Learns: In 1909 Geiger and Marsden, working for Rutherford, fired alpha particles at thin gold foil. Most passed straight through, so atoms are mostly empty space.
 - Twist: About one in every few thousand bounced back. Rutherford said it was like firing a 15-inch shell at tissue paper and having it hit you. That led to the atomic nucleus (1911).
