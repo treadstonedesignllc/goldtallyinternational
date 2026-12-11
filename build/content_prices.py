@@ -997,11 +997,13 @@ KARAT_PAGES = [
       ("How much is 14K gold per pennyweight today?", "Multiply the 14K price per gram by 1.5552, because one pennyweight (dwt) is 1.5552 grams. The section on this page shows the figure at the last reported price; convert other units with the <a href='/tools/gold-unit-converter/'>gold unit converter</a>."),
       ("Is 14K gold 58.3% or 58.5% gold?", "14 parts in 24 is 58.33%. The 585 hallmark sets the minimum at 58.5%, so this page values 14K at 0.585 of the 24K price."),
       ("How much is a 14K gold chain worth?", "Multiply its weight in grams by the 14K price per gram. Our guide to <a href='/guides/how-much-is-a-14k-gold-chain-worth/'>how much a 14K gold chain is worth</a> explains what buyers deduct.")]),
-    (10, "417", "41.7%", "10K gold price today per gram", "10K gold price today",
+    (10, "417", "41.7%", "10K Gold Price Today: 417 Gold per Gram, Pennyweight, Ounce", "10K gold price today: 417 gold per gram, pennyweight and ounce",
      "10K gold price per gram and per ounce in 36 currencies, with a value calculator.",
-     ["10K gold is 41.7% pure and hallmarked 417. It is the lowest karat that can be sold as gold in the United States and is common in class rings and budget jewellery.",
+     ["10K gold is 10 parts gold in 24 (41.67%, rounded to 41.7%) and is hallmarked 417. It is common in class rings, chains and lower priced jewellery in the United States and Canada.",
       "The 10K price per gram is the 24K price multiplied by 0.417."],
-     [("Is 10K gold real gold?", "Yes. It contains 41.7% gold and is solid gold, not plated."), ("What is 417 gold?", "10K gold.")]),
+     [("What is 10K gold worth per gram today?", "Multiply the 24K price per gram by 0.417. The table on this page shows the 10K price per gram live in 36 currencies, and the section below it gives the same value per pennyweight and per troy ounce in US and Canadian dollars."),
+      ("Is 10K gold real gold?", "Yes. It is solid gold alloy containing 41.7% gold, not plated. US rules let it be sold as gold as long as the karat is stated, as in 10K or 10 Karat; <a href='/guides/10k-gold-worth/'>is 10k gold worth anything</a> explains the FTC wording and what buyers pay."),
+      ("What is 417 gold?", "10K gold: 417 parts gold per 1,000.")]),
     (9, "375", "37.5%", "9K gold price today per gram", "9K gold price today",
      "9ct gold price per gram and per ounce in 36 currencies, with a value calculator.",
      ["9ct gold is 37.5% pure and hallmarked 375. It is widely sold in the United Kingdom, Ireland and Australia.",
@@ -1121,6 +1123,34 @@ def _k14_units():
             f'If you are choosing between karats, <a href="/guides/18k-vs-14k-gold/">18K vs 14K gold</a> compares price and wear, and the <a href="/gold-price/usd/">gold price in the USA</a> page shows every karat in dollars.</p>')
 
 
+def _k10_lede():
+    """Answer-first dated sentence for /gold-price/10k/ (A41, 11 Dec). Empty if the reference is stale."""
+    if not REF:
+        return ""
+    d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+    g = ref_karat_g(10)
+    return (f" At the last reported price ({d}), 10K gold was {money_ref(g)} per gram, {money_ref(g * DWT_G)} per pennyweight and {money_ref(g * OZT_G)} per troy ounce,"
+            f" from spot gold at {money_ref(REF['oz'])} per troy ounce. The table below updates live in 36 currencies.")
+
+
+def _k10_units():
+    """Dated 10K values in USD and CAD per gram, pennyweight and ounce, from the reference price (A41, 11 Dec)."""
+    if not REF:
+        return ""
+    d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+    g = ref_karat_g(10)
+    curs = [c for c in ("USD", "CAD") if ref_has(c)]
+    names = {"USD": "US dollars", "CAD": "Canadian dollars"}
+    rows = [("1 gram", 1), ("1 pennyweight (dwt, 1.5552 g)", DWT_G), ("10 grams", 10), ("1 troy ounce (31.1035 g)", OZT_G)]
+    tr = "".join(f'<tr><th scope="row">{lab}</th>' + "".join(f"<td>{money_ref(g * w, c)}</td>" for c in curs) + "</tr>" for lab, w in rows)
+    return (f'<h2>10K gold price per pennyweight, gram and ounce</h2>'
+            f'<p>10K is sold mostly in the United States and Canada, where scrap buyers often quote per pennyweight. These figures use the last reported price ({d}) and are the gold value only, before sales tax or a buyer\'s margin.</p>'
+            f'<div class="tbl-wrap"><table class="tbl"><caption>10K (417) gold value at the last reported price</caption><thead><tr><th scope="col">Weight</th>'
+            + "".join(f'<th scope="col">{names[c]}</th>' for c in curs) + f'</tr></thead><tbody>{tr}</tbody></table></div>'
+            f'<p>Example figure only: an 8 g 10K class ring holds 8 × 0.417 = 3.34 g of pure gold, worth {money_ref(g * 8)} at that price, before any stone is weighed out. A buyer\'s offer is a share of this figure, so divide the offer by it to see the percentage you are being paid. '
+            f'<a href="/guides/10k-gold-worth/">Is 10k gold worth anything?</a> gives values for common rings and chains, and the <a href="/gold-price/usd/">gold price in the USA</a> and <a href="/gold-price/cad/">gold price in Canada</a> pages show every karat in local currency.</p>')
+
+
 _K18_MARKETS = [("inr", "India", "/gold-price/inr/", "excludes 3% GST and making charges"),
                 ("aed", "United Arab Emirates", "/gold-price/aed/", "before 5% VAT and making charges")]
 
@@ -1195,6 +1225,12 @@ def karat_page(k, mark, pct, title, h1, desc, paras, faqs):
                 " Jewellers and scrap buyers pay less than this gold value.")
         meta = "14K gold price today: live 14 karat (585) price per gram, pennyweight and troy ounce in USD and 36 currencies, with a worked 14K chain example."
         u = _k14_units()
+        local = f'<section class="band"><div class="wrap prose">{u}</div></section>' if u else ""
+    elif k == 10:
+        lede = ("<strong>The 10K gold price today is the 24K price per gram multiplied by 0.417, because 10 karat gold is hallmarked 417 (41.7% pure).</strong>" + _k10_lede() +
+                " Jewellers and scrap buyers pay less than this gold value.")
+        meta = "10K gold price today: live 10 karat (417) price per gram, pennyweight and troy ounce in USD, CAD and 36 currencies, with a worked class ring example."
+        u = _k10_units()
         local = f'<section class="band"><div class="wrap prose">{u}</div></section>' if u else ""
     elif k == 18:
         lede = ("<strong>The 18K gold price today is the 24K price per gram multiplied by 0.75, because 18 karat gold is hallmarked 750 (75% pure).</strong>" + _k18_lede() +
