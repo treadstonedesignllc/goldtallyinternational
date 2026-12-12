@@ -1,0 +1,52 @@
+# Schedules each day's Tally reels on YouTube Shorts and Instagram Reels through Postiz (owner, 12 Dec 2026).
+# One reel every 3 hours: slot 1 at 21:00 Dhaka, then 00:00, 03:00, 06:00, 09:00, 12:00, 15:00.
+# Runs at 18:41 and 20:23 Dhaka (the second run catches a late slot 7); ops/data/posted-reels.json prevents doubles.
+# The Postiz key lives only in the GitHub secret POSTIZ_API_KEY.
+name: Post reels
+
+on:
+  schedule:
+    - cron: "41 12 * * *"
+    - cron: "23 14 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "check, schedule (a Dhaka date in arg, or today), or one (reel number in arg)"
+        required: false
+        default: "check"
+      arg:
+        description: "YYYY-MM-DD for schedule, or a reel number for one"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: post-reels
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests
+      - name: Schedule in Postiz
+        env:
+          POSTIZ_API_KEY: ${{ secrets.POSTIZ_API_KEY }}
+        run: |
+          MODE="${{ github.event.inputs.mode }}"; [ -z "$MODE" ] && MODE=schedule
+          python3 tools/post_reels.py "$MODE" ${{ github.event.inputs.arg }}
+      - name: Record what was scheduled
+        run: |
+          [ -f ops/data/posted-reels.json ] || exit 0
+          git config user.name "Gold Tally Reels"; git config user.email "reels@goldtallyinternational.com"
+          git add ops/data/posted-reels.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "Reels posting: scheduled in Postiz $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 10; done
