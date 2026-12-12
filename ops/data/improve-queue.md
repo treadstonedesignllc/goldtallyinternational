@@ -48,7 +48,7 @@ Rows 27 to 48 are real rows from ops/data/gsc/full-2026-12-11.md: the eight coun
 | 33 | /tools/jewellery-price-calculator/ | full read 11 Dec (data to 9 Dec): 45 impressions, position 18.2 | 2026-12-11 A41: title "Jewellery Price Calculator: Gold Rate, Making Charges, Tax" |  | Named by the CEO (22:15 order). '14k gold chain price per gram' 8.5 nearby |
 | 34 | /tools/gold-unit-converter/ | full read 11 Dec (data to 9 Dec): 91 impressions, position 36.5 | 2026-12-11 A41: title "Gold Unit Converter: Grams to Troy Ounces, Tola and Tael" |  | Old title promised vori, which the tool does not convert (fixed) |
 | 35 | /guides/gold-hallmarks-explained/ | full read 11 Dec (data to 9 Dec): 54 impressions, position 36.9 | 2026-12-12 A41: title "Gold Stamps and Hallmarks: What 585, 750, 916 and 999 Mean" |  | 925 on gold-coloured pieces added (silver, not gold) |
-| 36 | /gold-price/21k/ | full read 11 Dec (data to 9 Dec): 33 impressions, position 34.0 |  |  | Do not repeat the 21K guide's title wording (row 5) |
+| 36 | /gold-price/21k/ | full read 11 Dec (data to 9 Dec): 33 impressions, position 34.0 |  | A41 until 02:45 | Do not repeat the 21K guide's title wording (row 5) |
 | 37 | /guides/gold-making-charges-explained/ | full read 11 Dec (data to 9 Dec): 28 impressions, position 30.4 |  |  |  |
 | 38 | /guides/how-much-is-a-14k-gold-chain-worth/ | full read 11 Dec (data to 9 Dec): 24 impressions, position 21.5; '14k gold chain price per gram' 8.5 |  |  |  |
 | 39 | /guides/gold-facts-and-figures/ | full read 11 Dec (data to 9 Dec): 22 impressions, position 33.1 |  |  |  |
