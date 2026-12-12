@@ -53,7 +53,7 @@ Rows 27 to 48 are real rows from ops/data/gsc/full-2026-12-11.md: the eight coun
 | 38 | /guides/how-much-is-a-14k-gold-chain-worth/ | full read 11 Dec (data to 9 Dec): 24 impressions, position 21.5; '14k gold chain price per gram' 8.5 | 2026-12-12 A41: title "14K Gold Chain Price per Gram: How Much Is It Worth?" |  |  |
 | 39 | /guides/gold-facts-and-figures/ | full read 11 Dec (data to 9 Dec): 22 impressions, position 33.1 | 2026-12-12 A41: title "Gold Facts and Figures: Units, Karats, Density, Formulas" |  | Avoirdupois ounce fixed to about 8.9% lighter than a troy ounce (was 9.7%), correction logged |
 | 40 | /gold-price/nok/ | full read 11 Dec (data to 9 Dec): 16 impressions, position 22.5; 'gold rate today' 3 impr | 2026-12-12 A41: title "Gold Price Today in Norway: 14K (585), 18K per Gram in NOK" |  | VAT error fixed: Norway has no investment gold VAT exemption (Skatteetaten: reverse charge between businesses, 25% on jewellery) |
-| 41 | /guides/gold-premium-over-spot/ | full read 11 Dec (data to 9 Dec): 15 impressions, position 22.1 |  | A41 until 07:45 |  |
+| 41 | /guides/gold-premium-over-spot/ | full read 11 Dec (data to 9 Dec): 15 impressions, position 22.1 | 2026-12-12 A41: title "Gold Premium Over Spot: How to Calculate and Compare It" |  | EU Article 344 and HMRC 80% (180%) coin rule added with sources |
 | 42 | /guides/how-to-get-the-best-price-selling-gold-jewellery/ | full read 11 Dec (data to 9 Dec): 15 impressions, position 25.7 |  |  |  |
 | 43 | /gold-price/ngn/ | full read 11 Dec (data to 9 Dec): 15 impressions, position 32.1 |  |  |  |
 | 44 | /tools/gold-savings-planner/ | full read 11 Dec (data to 9 Dec): 14 impressions, position 14.9 |  |  |  |
