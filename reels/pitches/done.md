@@ -19,4 +19,4 @@
 - The chemist who tried to mine the sea for gold (22.json, delivered 2026-12-11 slot 5)
 - El Dorado was never a city (23.json, delivered 2026-12-11 slot 6)
 - The bath that caught a fake gold crown (24.json, delivered 2026-12-11 slot 7)
-- IN PROGRESS 2026-12-12 slot 1: Earth's buried gold (25.json)
+- Almost all of Earth's gold is out of reach (25.json, delivered 2026-12-12 slot 1)
