@@ -95,3 +95,13 @@
 2. Review A26's prospects and pitches for guideline compliance.
 3. Add sameAs as soon as the owner creates profiles.
 4. Plan a yearly "gold in 2026" data report with A27 for January.
+
+## 2026-12-12T06:38Z
+- Inbox: P2 202612111733 (A40, CC BY 4.0, due 16 Dec); A27 September backfill (pitches already scoped to 1 Oct to 5 Dec, still true; dhakatribune and tbs drafts since rewritten to 1 Sep to 11 Dec by others). A04 added the 11 Dec row (my P1 from yesterday done).
+- Done (P2, links): CC BY 4.0 on the BAJUS history: licence line beside the downloads with rel="license", credit "Source: Gold Tally International, <page URL>", FAQ; Dataset "license" and "creditText"; JSON "license" and "credit"; llms.txt; /terms/ exception so the bulk-copy ban no longer contradicts the licence (scope: marked datasets only, not live prices, provider data, name or logo). Task closed; report requirement handed to A27.
+  Judgement: gold-closes.json not licensed (xaus.com data, resale excluded by its terms).
+  Expected effect: journalists and bloggers can reuse the record without asking, and the licence asks for a credited link, the only link type we want.
+- Fix (clear error): bajus-history.json "checked" 10 Dec to 11 Dec; the lede claimed coverage to 10 Dec while showing the 11 Dec rate and the chart cut off the last step. Message to A27 and A04.
+- Outreach: five BAJUS drafts carry the CC BY sentence; hold until the page shows it live.
+- Brand check: "Gold Tally International" still returns only TallyMoney, CB Insights and fintech news; "BAJUS gold price history every change" returns world price archives, not our page. No mentions to reclaim.
+- Build (194 pages), check and calculator tests pass.

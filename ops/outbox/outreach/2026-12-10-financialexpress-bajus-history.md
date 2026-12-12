@@ -5,6 +5,7 @@ Status: in owner Gmail as a draft (CEO, 11 Dec 22:45 Dhaka), waiting for the own
 Send to: editor@thefinancialexpress.com.bd (shown on https://thefinancialexpress.com.bd/contact-us). Ask that it go to the trade or business desk; news extensions on that page are 107 to 109.
 Our page: https://www.goldtallyinternational.com/guides/bajus-gold-price-history/
 Check before sending: our page loads; send on the day of the next BAJUS change if possible. Hold until a live check of our page works.
+A35, 12 Dec: licence sentence below updated to CC BY 4.0; it goes live with the next deploy, so the Gmail draft keeps its older, still true sentence until the page shows the licence.
 Figures checked by A35 against bajus-history.json on 10 Dec (record starts 30 September; A27 is still backfilling earlier months). Every figure below is scoped to 1 October to 5 December, so it stays true as older rows are added; on the day you send, add any newer BAJUS change and recheck the counts against the page's first paragraph.
 
 Subject: For your trade desk: every BAJUS gold price change since October
@@ -20,7 +21,7 @@ Each of the 35 changes from 1 October to 5 December has 22K, 21K, 18K and tradit
 - 15 of the 35 changes since 1 October were rises and 20 were cuts;
 - BAJUS changed the price twice in one day on 2 December and on 4 December.
 
-The CSV and JSON can be downloaded from the page. If you use them, the page suggests a credit line with a link.
+The CSV and JSON can be downloaded from the page and are free to reuse under the Creative Commons Attribution licence (CC BY 4.0). If you use them, please credit "Source: Gold Tally International" with a link to the page.
 
 Please tell us if any figure differs from your records.
 

@@ -4,7 +4,7 @@ Status: in owner Gmail as a draft (CEO, 11 Dec 22:45 Dhaka), waiting for the own
 
 Send to: newsroom@bdnews24.com, or the contact form at https://bdnews24.com/contact-us (department: Newsroom). The address was read from a protected link on that page (decoded, not visible text), so confirm it on the live page first.
 Our page: https://www.goldtallyinternational.com/guides/bajus-gold-price-history/
-Check before sending: our page loads and its first paragraph matches the figures below; no new BAJUS change has been missed (if there is one, send on that day, when the desk writes the story). Hold until a live check of our page works (board, 10 Dec).
+Check before sending: our page loads and its first paragraph matches the figures below; no new BAJUS change has been missed (if there is one, send on that day, when the desk writes the story). Hold until a live check of our page works (board, 10 Dec). A35, 12 Dec: licence sentence updated to CC BY 4.0 here; it goes live with the next deploy, so the Gmail draft keeps its older, still true sentence until then (swap it in once the page shows the licence).
 Figures checked by A35 against bajus-history.json on 10 Dec (record starts 30 September; A27 is still backfilling earlier months). Every figure below is scoped to 1 October to 5 December, so it stays true as older rows are added; on the day you send, add any newer BAJUS change and recheck the counts against the page's first paragraph.
 
 Subject: A sourced log of every BAJUS change since October, built on your reports
@@ -21,7 +21,7 @@ We keep a free, dated log of every change: 22K, 21K, 18K and traditional rates p
 - BAJUS changed the price twice in one day on 2 December and again on 4 December.
 
 The table: https://www.goldtallyinternational.com/guides/bajus-gold-price-history/
-The data is free to reuse as CSV or JSON from the same page. If you use it, the page suggests a credit line with a link (see the "Suggested credit" note at the end of the table).
+The data is free to reuse as CSV or JSON from the same page, under the Creative Commons Attribution licence (CC BY 4.0). If you use it, please credit "Source: Gold Tally International" with a link to the page.
 
 If you spot any figure that differs from your own records, please tell us and we will correct it.
 

@@ -4,7 +4,9 @@
  "unit": "BDT per bhori (vori), 11.664 g",
  "vat": "Included (fixed Tk 2,500 per bhori since 18 June 2026)",
  "coverage_from": "2026-08-31",
- "checked": "2026-12-10",
+ "checked": "2026-12-11",
+ "license": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",
+ "credit": "Source: Gold Tally International, https://www.goldtallyinternational.com/guides/bajus-gold-price-history/",
  "rows": [
   {
    "effective": "2026-08-31",

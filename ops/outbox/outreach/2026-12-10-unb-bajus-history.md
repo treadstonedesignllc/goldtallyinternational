@@ -5,6 +5,7 @@ Status: in owner Gmail as a draft (CEO, 11 Dec 22:45 Dhaka), waiting for the own
 Send to: newsdesk@unb.com.bd (listed as "General" on https://www.unb.com.bd/contact-us; decoded from a protected link, confirm on the live page).
 Our page: https://www.goldtallyinternational.com/guides/bajus-gold-price-history/
 Check before sending: our page loads; send on the day of the next BAJUS change if possible. Hold until a live check of our page works.
+A35, 12 Dec: licence sentence below updated to CC BY 4.0; it goes live with the next deploy, so the Gmail draft keeps its older, still true sentence until the page shows the licence.
 Figures checked by A35 against bajus-history.json on 10 Dec (record starts 30 September; A27 is still backfilling earlier months). Every figure below is scoped to 1 October to 5 December, so it stays true as older rows are added; on the day you send, add any newer BAJUS change and recheck the counts against the page's first paragraph.
 
 Subject: A dated record of every BAJUS gold price change since October
@@ -20,7 +21,7 @@ Each row gives 22K, 21K, 18K and traditional rates per bhori and links the repor
 - On 2 December the morning cut you reported was followed by an evening rise of Tk 3,150, and on 4 December a rise was reversed four and a half hours later.
 
 The table and free CSV and JSON downloads: https://www.goldtallyinternational.com/guides/bajus-gold-price-history/
-If you use the data, the page suggests a credit line with a link.
+The data is free to reuse under the Creative Commons Attribution licence (CC BY 4.0). If you use it, please credit "Source: Gold Tally International" with a link to the page.
 
 If you see any figure that differs from your records, please let us know.
 

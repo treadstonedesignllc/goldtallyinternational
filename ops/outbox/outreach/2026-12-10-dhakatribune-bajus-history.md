@@ -1,6 +1,6 @@
 To: not found (dhakatribune.com shows its footer addresses only as protected links)
 Subject: Your 11 December gold cut, and every BAJUS change since September
-Status: hold: no email address could be read. The four "Connect With Us" addresses in the dhakatribune.com footer are hidden from automated readers and no contact page is linked. Owner: open dhakatribune.com, use the news address in the footer, then this is ready. Our page is built in dist/site and went live with the 11 Dec deploy.
+Status: hold: no email address could be read. The four "Connect With Us" addresses in the dhakatribune.com footer are hidden from automated readers and no contact page is linked. Owner: open dhakatribune.com, use the news address in the footer, then this is ready. Our page is built in dist/site and went live with the 11 Dec deploy. A35, 12 Dec: licence sentence updated to CC BY 4.0; the page shows it after the next deploy, so send only once it does.
 
 Hello,
 
@@ -13,7 +13,7 @@ From 1 September to 11 December:
 - On 11 December, 22K fell to Tk 204,178 per bhori.
 
 The table and free CSV and JSON downloads: https://www.goldtallyinternational.com/guides/bajus-gold-price-history/
-If you use the data, the page suggests a credit line with a link.
+The data is free to reuse under the Creative Commons Attribution licence (CC BY 4.0). If you use it, please credit "Source: Gold Tally International" with a link to the page.
 
 On 2 December your 22K figure (Tk 199,266) differs slightly from the one UNB and bdnews24 reported (Tk 199,454). We note both on the page. If you know which figure BAJUS announced, I would be glad to correct our record.
 

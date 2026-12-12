@@ -79,7 +79,7 @@ def _bajus():
            f"({len(rows)} changes, last checked {day(d.get('checked', r['effective']))}), with 22K, 21K, 18K and traditional gold in taka per bhori (11.664 g), VAT included, "
            "and a link to the news report each row was read from.\n"
            f"- Downloads: [JSON]({DOMAIN}/data/bajus-history.json) and [CSV]({DOMAIN}/data/bajus-history.csv), one row per change, oldest first.\n"
-           "- Suggested credit: Source: Gold Tally International, BAJUS gold price history, with a link to the page.\n\n")
+           "- Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Suggested credit: Source: Gold Tally International, with a link to the page.\n\n")
     return [qa], sec
 
 

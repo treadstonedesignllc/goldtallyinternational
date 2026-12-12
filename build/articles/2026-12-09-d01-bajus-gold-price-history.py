@@ -152,8 +152,8 @@ guide("bajus-gold-price-history", f"BAJUS gold price history: every change since
 <h2>Every BAJUS gold price change since {_bj_day(_bj_first["effective"], True)}</h2>
 <p>Rates are in Bangladeshi taka per bhori (also written vori), which is 11.664 grams, with VAT included and making charges extra. "In force from" is the date and, where the report gives it, the time the rate took effect. "22K change" is the difference from the row before it. The oldest row is the rate that was in force on {_bj_start}.</p>
 {_bj_table}
-<p>Download the full record with every source link as <a href="/data/bajus-history.json">JSON</a> or <a href="/data/bajus-history.csv">CSV</a>. You are welcome to use it with a link to this page.</p>
-<p class="sm" id="credit">Suggested credit: Source: Gold Tally International, BAJUS gold price history, with a link to this page. Each row also names the news report its figures came from, so you can check any rate against the original.</p>
+<p>Download the full record with every source link as <a href="/data/bajus-history.json">JSON</a> or <a href="/data/bajus-history.csv">CSV</a>. The record is free to use under the <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener" target="_blank">Creative Commons Attribution 4.0 licence (CC BY 4.0)</a>: you may copy, share and adapt it, including in commercial work, as long as you credit us with a link.</p>
+<p class="sm" id="credit">Suggested credit: Source: Gold Tally International, https://www.goldtallyinternational.com/guides/bajus-gold-price-history/. Each row also names the news report its figures came from, so you can check any rate against the original.</p>
 
 <h2>What the record shows</h2>
 <ul>
@@ -182,7 +182,7 @@ guide("bajus-gold-price-history", f"BAJUS gold price history: every change since
             ("Who sets the gold price in Bangladesh?", "The Bangladesh Jewellers Association (BAJUS), through its Standing Committee on Pricing and Price Monitoring. One rate applies nationwide for 22K, 21K, 18K and traditional gold."),
             ("Does the BAJUS gold price include VAT?", "Yes. Since 18 June 2026 BAJUS rates include VAT, a fixed Tk 2,500 per bhori. Making charges are extra."),
             (f"What was the highest 22K BAJUS rate since {_bj_since}?", f"Tk {_bj_hi['k22']:,} per bhori, in force from {_bj_day(_bj_hi['effective'], True)}. The lowest was Tk {_bj_lo['k22']:,}, from {_bj_day(_bj_lo['effective'], True)}."),
-            ("Can I use this data?", "Yes. Download it as JSON or CSV from this page and credit Gold Tally International with a link. Each row carries the news report the figures came from.")],
+            ("Can I use this data?", "Yes. The record is published under the Creative Commons Attribution 4.0 licence (CC BY 4.0). Download it as JSON or CSV from this page and credit Gold Tally International with a link to the page. Each row carries the news report the figures came from.")],
       tools=[("/gold-price/bdt/", "Gold price in Bangladesh"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator"), ("/my-gold/", "My Gold Vault")],
       keyfigs=[(f"22K, from {_bj_day(_bj_last['effective'])}", f"Tk {_bj_last['k22']:,} per bhori"), (f"Changes since {_bj_start_d.day} {_bj_start_d.strftime('%b')}", f"{len(_bj_changes)} ({_bj_up} up, {_bj_down} down)"),
                ("High to low", f"Tk {-_bj_fall:,}")],
@@ -211,6 +211,8 @@ _bj_r.PAGES[-1]["schema"].append({
     "url": _bj_r.DOMAIN + "/guides/bajus-gold-price-history/",
     "creator": _bj_r.ORG_REF, "publisher": _bj_r.ORG_REF,
     "isAccessibleForFree": True, "inLanguage": "en",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "creditText": "Source: Gold Tally International, " + _bj_r.DOMAIN + "/guides/bajus-gold-price-history/",
     "datePublished": "2026-12-09", "dateModified": _bj["checked"],
     "temporalCoverage": _bj["coverage_from"] + "/" + _bj_rows[-1]["effective"],
     "spatialCoverage": {"@type": "Country", "name": "Bangladesh"},

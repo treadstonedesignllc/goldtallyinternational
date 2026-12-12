@@ -6,6 +6,7 @@ from datetime import date
 # Real review dates, changed by hand only when the page's content changes. A date that moves on every build would misstate freshness.
 UPDATED = "6 December 2026"
 EDITORIAL_UPDATED = "9 December 2026"
+TERMS_UPDATED = "12 December 2026"  # A35: open data licence exception
 
 
 def simple(path, title, desc, h1, lede, prose, artsvg=None, nav=None, crumbs=None, noindex=False, aside="", priority="0.5", schema=None):
@@ -155,7 +156,7 @@ simple("/privacy/", "Privacy policy", "How Gold Tally International collects, us
 
 simple("/terms/", "Terms of use", "The terms that apply when you use Gold Tally International's gold prices, calculators and guides.",
        "Terms of use", "The rules for using Gold Tally International, written as plainly as we can.",
-       f'''<p class="muted small">Last updated {UPDATED}</p>
+       f'''<p class="muted small">Last updated {TERMS_UPDATED}</p>
 <h2>About these terms</h2>
 <p>These terms apply to your use of goldtallyinternational.com, operated by {COMPANY}, Dubai, United Arab Emirates. By using the site you agree to them. If you do not agree, please do not use the site.</p>
 <h2>Information only</h2>
@@ -163,9 +164,9 @@ simple("/terms/", "Terms of use", "The terms that apply when you use Gold Tally 
 <h2>Prices and calculations</h2>
 <p>We work to keep prices accurate and current and to show their source and time. Market data can be delayed, interrupted or corrected by its provider, and calculations depend on the inputs you enter. Results are estimates. Confirm prices and terms with your dealer, jeweller or adviser before acting on them. Figures labelled as examples are for illustration only.</p>
 <h2>Your use of the site</h2>
-<p>You may use Gold Tally International for personal and internal business purposes. You may not copy the site or its data in bulk, scrape it automatically, interfere with its security or operation, or use it for anything unlawful. Short quotations with a link back to the source page are welcome.</p>
+<p>You may use Gold Tally International for personal and internal business purposes. You may not copy the site or its data in bulk, scrape it automatically, interfere with its security or operation, or use it for anything unlawful. Short quotations with a link back to the source page are welcome. Datasets we offer for download and mark with the Creative Commons Attribution 4.0 licence (CC BY 4.0) may be copied, shared and adapted under that licence, as explained on the page that offers them.</p>
 <h2>Intellectual property</h2>
-<p>The Gold Tally International name, logo, design, text, tools and illustrations belong to {COMPANY} or its licensors. Market data belongs to its providers and is shown under licence.</p>
+<p>The Gold Tally International name, logo, design, text, tools and illustrations belong to {COMPANY} or its licensors. Market data belongs to its providers and is shown under licence. The CC BY 4.0 licence covers only the datasets marked with it on their download pages, not live prices, market data from providers, our name or logo, or the rest of the site.</p>
 <h2>Links to other sites</h2>
 <p>We may link to other websites. We are not responsible for their content or practices. Paid links are labelled as described in our disclosures.</p>
 <h2>Liability</h2>

@@ -22,9 +22,9 @@
 - What is the latest BAJUS gold price? The Bangladesh Jewellers Association (BAJUS) set 22K gold at Tk 204,178 per bhori (11.664 g, VAT included), 21K at Tk 195,022, 18K at Tk 167,495 and traditional gold at Tk 136,527, effective 11 December 2026, as reported by Dhaka Tribune. Source page: https://www.goldtallyinternational.com/guides/bajus-gold-price-history/
 
 ## Open data
-- [BAJUS gold price history](https://www.goldtallyinternational.com/guides/bajus-gold-price-history/): every BAJUS gold price change since 31 August 2026 (48 changes, last checked 10 December 2026), with 22K, 21K, 18K and traditional gold in taka per bhori (11.664 g), VAT included, and a link to the news report each row was read from.
+- [BAJUS gold price history](https://www.goldtallyinternational.com/guides/bajus-gold-price-history/): every BAJUS gold price change since 31 August 2026 (48 changes, last checked 11 December 2026), with 22K, 21K, 18K and traditional gold in taka per bhori (11.664 g), VAT included, and a link to the news report each row was read from.
 - Downloads: [JSON](https://www.goldtallyinternational.com/data/bajus-history.json) and [CSV](https://www.goldtallyinternational.com/data/bajus-history.csv), one row per change, oldest first.
-- Suggested credit: Source: Gold Tally International, BAJUS gold price history, with a link to the page.
+- Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Suggested credit: Source: Gold Tally International, with a link to the page.
 
 ## Flagship tools and calculators
 - [My Gold Vault](https://www.goldtallyinternational.com/my-gold/): Add your gold in vori, tola or grams and see every piece and your total valued live.

@@ -1,6 +1,6 @@
 To: not found (no newsroom address read on tbsnews.net)
 Subject: Every BAJUS gold price change since September, row by row with sources
-Status: hold: no newsroom email could be read. tbsnews.net/about-us shows only protected addresses for opinion pieces and advertising, and tbsnews.net/contact-us could not be opened from a scheduled run. Owner: open https://www.tbsnews.net/contact-us and use the news address shown there, then this is ready. Our page is built in dist/site and went live with the 11 Dec deploy.
+Status: hold: no newsroom email could be read. tbsnews.net/about-us shows only protected addresses for opinion pieces and advertising, and tbsnews.net/contact-us could not be opened from a scheduled run. Owner: open https://www.tbsnews.net/contact-us and use the news address shown there, then this is ready. Our page is built in dist/site and went live with the 11 Dec deploy. A35, 12 Dec: licence sentence updated to CC BY 4.0; the page shows it after the next deploy, so send only once it does.
 
 Hello,
 
@@ -15,7 +15,7 @@ From 1 September to 11 December:
 - Nine straight cuts from 5 to 22 November took it Tk 34,700 lower.
 - The latest change, on 11 December, took 22K to Tk 204,178.
 
-The CSV and JSON can be downloaded from the page. If you use them, the page suggests a credit line with a link.
+The CSV and JSON can be downloaded from the page and are free to reuse under the Creative Commons Attribution licence (CC BY 4.0). If you use them, please credit "Source: Gold Tally International" with a link to the page.
 
 If any figure differs from your records, I would be grateful to hear it.
 
