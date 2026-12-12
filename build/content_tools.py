@@ -285,19 +285,50 @@ tool_page("/tools/dubai-vs-home-gold-price/", "Dubai vs Home", "Dubai vs home go
           [G("is-gold-cheaper-in-dubai", "Is gold cheaper in Dubai?", "Savings, hidden costs and how to compare."), G("how-jewellery-prices-are-calculated", "How jewellery prices are calculated", "Making charges and tax."),
            G("tola-to-grams", "Tola to grams", "For prices quoted per tola.")])
 
-tool_page("/tools/gold-savings-planner/", "Gold Savings Planner", "Gold savings planner: monthly saving to own gold by a date",
-          "Find the monthly amount needed to own a set amount of gold by a chosen date, at today's price, with what-if figures and no forecasts.",
-          "Gold savings planner", "Set a goal in grams, tola or ounces and a date. The planner shows the monthly saving needed at today's price, and how that changes if the price moves.",
+def save_lede():
+    """Answer-first lede for the gold savings planner (A41, queue row 44): the rule, then a dated worked example at the reference price."""
+    base = ('Set a goal in grams, tola or ounces and a date. The planner divides the cost of the gold you still need, at today\'s price, by the months you have. ')
+    if not REF:
+        return base + 'For example, 100 g of 22K gold holds 91.67 g of pure gold; its cost at today\'s <a href="/gold-price/22k/">22K gold price</a>, divided by 12, is the monthly saving for a one year goal.'
+    when = REF["updated"].strftime("%d %B %Y").lstrip("0")
+    c = 100 * ref_karat_g(22)
+    return (base + f'At the last reported spot price of {money_ref(REF["oz"], "USD", 0)} an ounce ({when}), 100 g of '
+            f'<a href="/gold-price/22k/">22K gold</a> costs about {money_ref(c, "USD", 0)} as metal, so owning it in 12 months means saving about '
+            f'{money_ref(c / 12, "USD", 0)} a month, or {money_ref(c / 24, "USD", 0)} a month over 24 months, before any dealer premium.')
+
+
+def save_today():
+    """Server-rendered monthly saving for common gold goals at the dated reference price (USD)."""
+    if not REF:
+        return ""
+    TOLA, OZ = 11.6638, OZT_G
+    goals = (("10 g of 24K", 10, 24), ("1 tola of 22K", TOLA, 22), ("50 g of 22K", 50, 22), ("1 troy ounce of 24K", OZ, 24), ("100 g of 24K", 100, 24))
+    rows = "".join(f'<tr><th scope="row">{n}</th><td>{money_ref(w * ref_karat_g(k), "USD", 0)}</td><td>{money_ref(w * ref_karat_g(k) / 12, "USD", 0)}</td><td>{money_ref(w * ref_karat_g(k) / 24, "USD", 0)}</td></tr>'
+                   for n, w, k in goals)
+    when = REF["updated"].strftime("%d %B %Y, %H:%M UTC").lstrip("0")
+    return f'''<section class="band"><div class="wrap"><div class="prose">
+<h2>How much to save each month for common gold goals</h2>
+<div class="tbl-wrap"><table class="tbl"><caption>Monthly saving for common gold goals in US dollars at the spot price of {when}</caption><thead><tr><th scope="col">Goal</th><th scope="col">Cost today as metal</th><th scope="col">Over 12 months</th><th scope="col">Over 24 months</th></tr></thead><tbody>{rows}</tbody></table></div>
+<p class="small">Spot price from the <a href="/gold-market-signal/">Gold Market Signal</a> brief of {when}. Spot value only: bars, coins and jewellery cost more (see <a href="/guides/gold-premium-over-spot/">gold premium over spot</a>). These are not forecasts; the price when you buy will differ. The planner above uses the live price in your currency.</p>
+</div></div></section>
+'''
+
+
+tool_page("/tools/gold-savings-planner/", "Gold Savings Planner", "Gold Savings Plan Calculator: How Much to Save Each Month",
+          "Set a gold goal in grams, tola or ounces and a date. See the monthly saving at today's price, common goals in a table, and what-if figures. No forecasts.",
+          "Gold savings plan calculator: how much to save each month", save_lede(),
           art.art_save(), ui.save_tool(),
           '''<h2>How the plan is calculated</h2>
 <p><strong>Monthly saving = (target − gold already owned) × purity × today's price per gram ÷ months.</strong></p>
 <p>The plan uses today's price only. Gold prices move every day, up and down, and Gold Tally International does not predict them. The what-if table shows the monthly figure if the price is 10% lower, or 10% or 20% higher, when you buy.</p>
-<p>When you are ready to buy, compare dealer premiums over spot, keep invoices, and store gold securely. Revisit the plan every month or two with the current price.</p>''',
-          [("Does the planner predict gold prices?", "No. It uses today's price and shows what-if figures for higher and lower prices. It never forecasts."),
+<p>When you are ready to buy, compare dealer premiums over spot, keep invoices, and store gold securely. Revisit the plan every month or two with the current price. Our guide <a href="/guides/how-to-start-a-gold-savings-plan/">how to start a gold savings plan</a> compares the ways to save in gold, from buying small bars yourself to jewellers' schemes, with their costs and risks.</p>''',
+          [("How much do I need to save each month to buy gold?", "Divide the cost of the gold you still need, at today's price, by the number of months until your date. The table above shows common goals over 12 and 24 months; the planner works it out for your own goal and currency."),
+           ("Does the planner predict gold prices?", "No. It uses today's price and shows what-if figures for higher and lower prices. It never forecasts."),
            ("Should I buy all at once or monthly?", "That is a personal decision. Buying in regular amounts spreads your purchases across different prices. Gold Tally International does not give financial advice."),
            ("Does it include dealer premiums?", "No. It uses the spot-based price. Bars, coins and jewellery cost more than spot; add a margin to your goal if you plan to buy jewellery.")],
-          [G("22k-vs-24k-gold", "22K vs 24K gold", "Which suits saving."), G("how-jewellery-prices-are-calculated", "How jewellery prices are calculated", "Why jewellery costs more than spot."),
-           G("tola-to-grams", "Tola to grams", "Goals in tola.")])
+          [G("how-to-start-a-gold-savings-plan", "How to start a gold savings plan", "Ways to save in gold, costs and risks."),
+           G("22k-vs-24k-gold", "22K vs 24K gold", "Which suits saving."), G("how-jewellery-prices-are-calculated", "How jewellery prices are calculated", "Why jewellery costs more than spot."),
+           G("tola-to-grams", "Tola to grams", "Goals in tola.")], extra=save_today())
 
 # hub
 page("/tools/", "Gold calculators and tools", "Eight free gold tools: live prices, value calculator, unit converter, jewellery price, zakat, karat converter, Dubai comparison and savings planner.",
