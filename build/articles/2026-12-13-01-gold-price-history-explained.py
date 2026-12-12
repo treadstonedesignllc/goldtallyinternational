@@ -41,12 +41,13 @@ else:
 guide("gold-price-history-explained", "Gold Price History: Key Prices From 1971 to 2025", "Gold price history",
       "Gold price history in US dollars per ounce: the fixed $35 price to 1971, the 1980 high, the 1999 to 2001 lows and the record 2025 average, with sources.",
       "tola", 8, f'''
-<p><strong>Gold was fixed at $35 per troy ounce until 15 August 1971, when the United States stopped exchanging dollars for gold. Since then the price has been set by the market: it rose above $800 on 14 January 1980, averaged about $270 to $280 from 1999 to 2001, and averaged a record $3,431 in 2025.</strong> All figures on this page are US dollars per troy ounce (31.1035 g), the unit the world gold price is quoted in. This page records what happened. It does not forecast what the price will do next.</p>
+<p><strong>Gold was fixed at $35 per troy ounce until 15 August 1971, when the United States stopped exchanging dollars for gold. Since then the price has been set by the market: it reached a record London afternoon fix of $850 on 21 January 1980, averaged about $270 to $280 from 1999 to 2001, and averaged a record $3,431 in 2025.</strong> All figures on this page are US dollars per troy ounce (31.1035 g), the unit the world gold price is quoted in. This page records what happened. It does not forecast what the price will do next.</p>
 
 <h2>Gold price history at a glance</h2>
 {tbl(["Date or period", "Gold price (USD per troy ounce)", "What it was", "Source"], [
     ["Up to 15 August 1971", "$35", "Official price at which the US exchanged dollars for gold", "Federal Reserve History; US State Department"],
-    ["14 January 1980", "Above $800", "Record high of that era", "Royal Mint; History.com"],
+    ["17 January 1980", "$800", "First reached, a record at the time", "Christian Science Monitor, 18 January 1980"],
+    ["21 January 1980", "$850", "London afternoon fix, record high of that era", "Christian Science Monitor, 22 January 1980"],
     ["1999 (average)", "$278.98", "Annual average", "Royal Mint"],
     ["2000 (average)", "$279.11", "Annual average", "Royal Mint"],
     ["2001 (average)", "$271.04", "Annual average", "Royal Mint"],
@@ -61,7 +62,7 @@ guide("gold-price-history-explained", "Gold Price History: Key Prices From 1971 
 <p>The fixed system did not end at once. In the Smithsonian Agreement of December 1971, the leading economies set new fixed exchange rates around a devalued dollar. According to the US State Department's history office, market pressure forced a further devaluation of the dollar in February 1973, and in March 1973 six European Community members floated their currencies jointly against the dollar, which effectively ended the Bretton Woods fixed rate system. From then on, the gold price has moved with supply and demand rather than an official rate.</p>
 
 <h2>The 1980 high and the long fall that followed</h2>
-<p>Once the price was free to move, it rose fast. The Royal Mint and History.com both record that gold topped $800 an ounce in January 1980; History.com dates the record to 14 January 1980. The price then spent much of the next two decades well below that level. The Royal Mint gives annual averages of $278.98 in 1999, $279.11 in 2000 and $271.04 in 2001, about a third of the 1980 high in nominal terms.</p>
+<p>Once the price was free to move, it rose fast. The Royal Mint records that gold topped $800 an ounce in January 1980. Reports in the Christian Science Monitor at the time date the first $800 price to Thursday 17 January 1980, after news of fighting in Afghanistan, and the peak to Monday 21 January 1980, when gold reached $852 on European markets and was fixed in London that afternoon at $850. The price then spent much of the next two decades well below that level. The Royal Mint gives annual averages of $278.98 in 1999, $279.11 in 2000 and $271.04 in 2001, about a third of the 1980 high in nominal terms.</p>
 <p>The Royal Mint then traces the climb that followed: back over $300 in 2002, over $400 in 2004, $600 in 2006, well over $900 in 2009 and above $1,200 in 2010.</p>
 
 <h2>2025: the record year</h2>
@@ -88,15 +89,16 @@ guide("gold-price-history-explained", "Gold Price History: Key Prices From 1971 
 </ul>
 <p>A history chart shows where the price has been. It does not show where it will go, and nothing on Gold Tally International predicts prices. To value gold you own at today's price, use the <a href="/tools/gold-value-calculator/">gold value calculator</a>, and for every standard unit and purity see <a href="/guides/gold-facts-and-figures/">gold facts and figures</a>.</p>''',
       faqs=[("What was the price of gold in 1971?", "$35 per troy ounce, the official price at which the United States exchanged dollars for gold, until President Nixon closed the gold window on 15 August 1971."),
-            ("What was the highest gold price in 1980?", "Gold rose above $800 per troy ounce in January 1980; History.com dates the record to 14 January 1980."),
+            ("What was the highest gold price in 1980?", "$850 per troy ounce, the London afternoon fix on 21 January 1980, after gold traded as high as $852 on European markets that day. It first reached $800 on 17 January 1980."),
             ("What was the average gold price in 2025?", "$3,431.5 per troy ounce, according to the World Gold Council's full year 2025 report using the LBMA PM price. It was the highest annual average on record, up 44% on 2024."),
             ("How many record highs did gold set in 2025?", "53. The World Gold Council reports that the LBMA PM gold price set 53 new all time highs during 2025."),
             ("Does gold price history predict future prices?", "No. Past prices show what happened under past conditions. They do not tell you what the price will do next, and this page makes no forecast.")],
       tools=[("/gold-price/usd/", "Gold Price in USD"), ("/tools/gold-value-calculator/", "Gold Value Calculator")],
-      keyfigs=[("Fixed price to 1971", "$35 per oz"), ("January 1980", "Above $800"), ("2025 average", "$3,431.5")],
+      keyfigs=[("Fixed price to 1971", "$35 per oz"), ("21 January 1980", "$850"), ("2025 average", "$3,431.5")],
       date="2026-12-13",
       sources=[("Federal Reserve History: Nixon Ends Convertibility of U.S. Dollars to Gold", "https://www.federalreservehistory.org/essays/gold_convertibility_ends"),
                ("US Department of State, Office of the Historian: Nixon and the End of the Bretton Woods System, 1971 to 1973", "https://history.state.gov/milestones/1969-1976/nixon-shock"),
                ("World Gold Council: Gold Demand Trends, Full Year 2025 (29 January 2026)", "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-full-year-2025"),
                ("The Royal Mint: Past performance of gold", "https://www.royalmint.com/gold-price/past-performance-of-gold/"),
-               ("History.com: Gold prices soar (14 January 1980)", "https://www.history.com/this-day-in-history/january-14/gold-prices-soar")])
+               ("Christian Science Monitor: Gold hits $800 an ounce on news of Afghan clash (18 January 1980)", "https://csmonitor.com/layout/set/amphtml/1980/0118/011815.html"),
+               ("Christian Science Monitor: Gold hits $852 in Europe, $1,000 in futures sales (22 January 1980)", "https://m.csmonitor.com/1980/0122/012214.html")])
