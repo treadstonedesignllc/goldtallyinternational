@@ -37,3 +37,6 @@ Before writing anything, claim your story and file name so no other run takes th
 
 ## If something blocks delivery
 Never deliver a reel that is not perfect. If a run cannot finish (render fails, Drive refuses), leave a Google Doc named `<slot as 2 digits> - NOTE - no reel in this slot` in the date folder explaining in one or two plain sentences, so the team is not left guessing.
+
+## Posting (owner, 12 Dec 2026)
+Reels now post automatically through Postiz to YouTube Shorts and Instagram Reels: one every 3 hours (slot 1 at 21:00 Dhaka, then 00:00, 03:00, 06:00, 09:00, 12:00, 15:00). The "Post reels" workflow (18:41 and 20:23 Dhaka) uploads the original render from branch render-NN with the caption and hashtags in reels/scripts/samples/NN.json, and records it in ops/data/posted-reels.json. So: keep writing the caption, hashtags and title in the script exactly as they should appear, keep the render branch, and record the slot in reels/pitches/done.md in the usual format "(NN.json, delivered YYYY-MM-DD slot S)". The team no longer posts by hand.
