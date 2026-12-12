@@ -1,31 +1,31 @@
 {
-  "updated": "2026-12-11T18:23:00Z",
-  "price_note": "Spot gold was at $3,728.74 an ounce at 6:00 a.m. ET on Friday 11 December, up 1.74% from the previous close of $3,665.00, USA TODAY reported on Yahoo Finance.",
+  "updated": "2026-12-12T06:20:00Z",
+  "price_note": "Spot gold was at $3,727.10 an ounce at 5:02 p.m. ET on Friday 11 December, up $44.90 or 1.22% on the day, after trading between $3,640.90 and $3,741.10, Kitco reported.",
   "fundamental": {
-    "score": -0.6,
+    "score": -0.73,
     "confidence": "Medium"
   },
-  "headline": "Gold trades near $3,730 after a week shaped by a Fed rate rise and a firm dollar",
-  "summary": "Spot gold was at $3,728.74 an ounce on Friday morning in New York, up 1.74% on the day, after falling 3.7% earlier in the week, Reuters and USA TODAY reported. The Fed's rate rise on 9 December, its projection of more rises in 2027 and a 77% chance of a January rise on CME FedWatch weigh on gold, while the dollar was set for a seventh weekly gain. Support comes from central banks, with China adding 19.9 tonnes in November, and from a $500 million gold purchase by the state of Texas. The Senate advanced a stopgap funding bill to 19 March by 85 to 14 in a test vote on Friday, with a final vote expected before funding expires at 12:01 a.m. ET on Saturday. Bearish weight is 6 and bullish weight 3 out of 10, a reading of -0.60 with medium confidence.",
+  "headline": "Gold ends Friday at $3,727, up 1.22%, as oil falls 6% and the Fed's rate outlook stays tight",
+  "summary": "Spot gold was at $3,727.10 an ounce late on Friday 11 December, up 1.22% on the day, recovering part of Thursday's steep fall, Kitco reported. The Fed's rate rise on 9 December and its projection of more rises in 2027 remain the main weight on gold, with the dollar index still above 105 near a 21-month high. Oil fell more than 6% to its lowest since August after a US House vote on the Iran war and a change of government in Israel, Reuters reported, which eases inflation pressure but also reduces safe asset demand. Central bank buying, led by China's 19.9 tonnes in November, remains a source of support. Bearish weight is 7 and bullish weight 3 out of 11, a reading of -0.73 with medium confidence.",
   "factors": [
     {
       "name": "US interest rates",
       "direction": "bearish",
       "weight": 3,
-      "detail": "The Fed raised its rate by a quarter point to 4% to 4.25% on 9 December, and 17 of 18 officials expect at least two more rises, FXStreet reported. On Friday, CME FedWatch showed a 77% chance of another rise in January, Reuters reported. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
+      "detail": "The Fed raised its rate by a quarter point to 4% to 4.25% on 9 December, and its updated projections point to about half a point more tightening in 2027, with 8 of 18 officials projecting three more quarter-point rises next year, Kitco reported. Kitco called the \"increasingly hawkish monetary policy outlook\" a \"significant headwind for precious metals.\" Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
       "source": {
-        "title": "Business Recorder (Reuters): Gold heads for weekly loss on firm dollar, Fed tightening outlook",
-        "url": "https://www.brecorder.com/news/40453148/gold-heads-for-weekly-loss-on-firm-dollar-fed-tightening-outlook"
+        "title": "Kitco: Gold reclaims $3,700, silver recovers as falling oil prices temper inflation",
+        "url": "https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation"
       }
     },
     {
       "name": "US dollar",
       "direction": "bearish",
       "weight": 2,
-      "detail": "The dollar was near a 21-month peak on Friday and set for a seventh weekly gain in a row, Reuters reported. The dollar index rose 0.83% to 105.46 on Thursday, FXStreet reported. A stronger dollar makes gold more expensive for buyers paying in other currencies.",
+      "detail": "The dollar index eased on Friday from Thursday's 21-month high but stayed above 105, Kitco reported, after Reuters said the dollar was set for a seventh weekly gain in a row. A stronger dollar makes gold more expensive for buyers paying in other currencies.",
       "source": {
-        "title": "Business Recorder (Reuters): Gold heads for weekly loss on firm dollar, Fed tightening outlook",
-        "url": "https://www.brecorder.com/news/40453148/gold-heads-for-weekly-loss-on-firm-dollar-fed-tightening-outlook"
+        "title": "Kitco: Gold reclaims $3,700, silver recovers as falling oil prices temper inflation",
+        "url": "https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation"
       }
     },
     {
@@ -39,6 +39,16 @@
       }
     },
     {
+      "name": "Middle East tensions",
+      "direction": "bearish",
+      "weight": 1,
+      "detail": "The US House narrowly backed a resolution on Thursday seeking to stop the US-Israeli war on Iran unless Congress authorizes hostilities, and former army chief Gadi Eisenkot replaced Benjamin Netanyahu as Israel's prime minister at the head of a minority government, Reuters reported. Kitco noted the House resolution is non-binding. Easing tensions usually reduce demand for gold as a safe asset.",
+      "source": {
+        "title": "Euronext (Reuters): Oil falls after US House vote to curb Iran war, Netanyahu ouster",
+        "url": "https://live.euronext.com/en/financial-news/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster"
+      }
+    },
+    {
       "name": "Central bank gold buying",
       "direction": "bullish",
       "weight": 2,
@@ -49,20 +59,20 @@
       }
     },
     {
-      "name": "State gold buying in the US",
+      "name": "Oil prices and the inflation outlook",
       "direction": "bullish",
       "weight": 1,
-      "detail": "Texas bought $500 million of physical gold, more than 133,000 troy ounces, from its rainy-day fund, Kitco reported on 11 December. One market analyst quoted by Kitco said the purchase is \"unlikely to move prices on its own.\"",
+      "detail": "Brent crude fell 6.29% to $84.51 a barrel and US crude fell 6.14% to $76.88 on Friday, the lowest since August, Reuters reported. Kitco said lower energy-driven inflation eases pressure for further Fed rate rises, which reduces one of the main weights on gold.",
       "source": {
-        "title": "Kitco: Texas buys $500 million in gold bullion",
-        "url": "https://www.kitco.com/news/article/2026-12-11/texas-buys-500-million-gold-bullion-comptroller-says-us-fiat-currency-cant"
+        "title": "Euronext (Reuters): Oil falls after US House vote to curb Iran war, Netanyahu ouster",
+        "url": "https://live.euronext.com/en/financial-news/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster"
       }
     },
     {
       "name": "US government funding",
       "direction": "neutral",
       "weight": 1,
-      "detail": "The Senate advanced the House stopgap bill, which funds the government until 19 March, by 85 to 14 in a test vote on Friday, with funding due to expire at 12:01 a.m. on Saturday, ABC News and Reuters reported. A final vote was expected later on Friday; without agreement from all senators it could slip to Saturday morning and cause a very brief shutdown, ABC News reported. A shutdown usually adds to demand for safe assets; a deal removes that support.",
+      "detail": "The Senate advanced the House stopgap bill, which funds the government until 19 March, by 85 to 14 in a test vote on Friday, with a final vote expected before funding expired at 12:01 a.m. ET on Saturday, ABC News and CBS News reported. Our analysis desk had not confirmed the final vote from a reliable source when this brief was written. A shutdown usually adds to demand for safe assets; a deal removes that support.",
       "source": {
         "title": "ABC News: Senate easily advances government funding in key test vote",
         "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
@@ -72,11 +82,19 @@
   "news": [
     {
       "date": "2026-12-11",
-      "title": "Gold rises 1.74% to $3,728.74 an ounce on Friday morning in New York",
-      "source": "Yahoo Finance (USA TODAY)",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-gold-rises-110906513.html",
+      "title": "Gold ends Friday at $3,727.10 an ounce, up 1.22%, and silver rises 1.52% to $43.67",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation",
       "impact": "bullish",
-      "why": "The rebound followed a sharp fall after the Fed's rate decision earlier in the week."
+      "why": "Gold recovered part of Thursday's steep fall as the dollar eased from a 21-month high and oil prices fell."
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Oil falls more than 6% to its lowest since August after a US House vote on the Iran war and a change of prime minister in Israel",
+      "source": "Euronext (Reuters)",
+      "url": "https://live.euronext.com/en/financial-news/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster",
+      "impact": "neutral",
+      "why": "Lower oil eases inflation pressure on the Fed, while easing tensions reduce safe asset demand for gold."
     },
     {
       "date": "2026-12-11",
@@ -151,9 +169,9 @@
     }
   ],
   "watch": [
-    "The Senate's final vote on the stopgap funding bill to 19 March before funding expires at 12:01 a.m. ET on Saturday 12 December.",
-    "Whether the dollar extends its run of seven weekly gains near its 21-month peak.",
-    "The CME FedWatch chance of a January rate rise, 77% on Friday.",
+    "Whether the stopgap funding bill to 19 March passed the Senate and became law before funding expired at 12:01 a.m. ET on Saturday 12 December.",
+    "Whether the dollar index, above 105 near a 21-month high, extends its run of weekly gains.",
+    "Oil prices after Friday's fall of more than 6%, and their effect on the inflation outlook.",
     "US producer prices for November at 13:30 GMT on Tuesday 15 December.",
     "Rate decisions from the Bank of England and the ECB on Thursday 17 December."
   ],
@@ -245,6 +263,10 @@
     {
       "updated": "2026-12-11T18:23:00Z",
       "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-12T06:20:00Z",
+      "fundamental": -0.73
     }
   ]
 }
