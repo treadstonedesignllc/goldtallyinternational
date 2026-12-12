@@ -1,1 +1,174 @@
-{}
+{
+ "id": "sample-25",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "slot_utc": "2026-12-12T03:13Z",
+ "music": "curious",
+ "title": "Almost all of Earth's gold is out of reach",
+ "lesson": "When the young Earth was molten, iron sank to the centre and took almost all the planet's gold into the core, about 3,000 km down; a 2025 Nature study found a core signature (ruthenium-100) in Hawaiian lava, a sign that some core material, gold included, may be leaking back up.",
+ "surprise": "More than 99% of Earth's gold is locked in the core, and a little of it may be leaking back to the surface through volcanoes like Hawaii's.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "space",
+   "camera": "punch",
+   "title": "More than 99% of Earth's gold is out of reach.",
+   "highlight": [
+    "99%",
+    "reach."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "say": "More than 99 percent of Earth's gold is somewhere no miner will ever reach.",
+   "planet_shift": [
+    20,
+    330
+   ]
+  },
+  {
+   "type": "story",
+   "setting": "goldfield",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "So where is it hiding? Not in the mountains. Not under the sea. Go deeper."
+  },
+  {
+   "type": "earth",
+   "mode": "sink",
+   "title": "Where Earth's gold went",
+   "cue": "sank",
+   "label": "Iron sank, and took the gold",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "say": "Young Earth was a glowing ball of molten rock. Heavy iron sank to the centre and dragged almost all the gold down with it."
+  },
+  {
+   "type": "core",
+   "mode": "depth",
+   "title": "Still down there",
+   "cue": "3,000",
+   "top_label": "You are here",
+   "label": "The gold is in the core",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "say": "That gold is still down there, locked in the core, under about 3,000 kilometres of rock."
+  },
+  {
+   "type": "core",
+   "mode": "coat",
+   "title": "How much gold is down there?",
+   "coat_cue": "coat",
+   "knee_cue": "knee",
+   "deeper_cue": "other",
+   "top_label": "Spread over the whole planet",
+   "knee_label": "About 45 cm",
+   "label": "Other estimates: metres deeper",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer"
+   },
+   "say": "And it's a lot. Geologist Bernard Wood estimated it could coat the whole planet about knee-deep. Other estimates go metres deeper."
+  },
+  {
+   "type": "core",
+   "mode": "island",
+   "title": "The twist",
+   "rise_cue": "twist",
+   "leak_cue": "leaking",
+   "place_cue": "2025",
+   "print_cue": "fingerprint",
+   "top_label": "Hawaii, 2025",
+   "label": "A fingerprint of the core",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "say": "But here's the twist. Some of it may be leaking back out. In 2025, scientists found a fingerprint of the core in lava from Hawaii."
+  },
+  {
+   "type": "core",
+   "mode": "plume",
+   "title": "The clue: ruthenium",
+   "ru_cue": "ruthenium",
+   "rise_cue": "rose",
+   "place_cue": "Hawaii",
+   "top_label": "Hawaii",
+   "label": "Hot rock rises",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "say": "The clue was ruthenium, a precious metal. Super-hot rock rose from the edge of the core and carried it up to Hawaii."
+  },
+  {
+   "type": "story",
+   "setting": "vault",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "happy",
+     "pose": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "So Earth's biggest gold vault isn't sealed forever. A little of it may be on its way up."
+  },
+  {
+   "type": "end",
+   "line": "Earth's biggest gold vault is its core",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "More than 99% of Earth's gold is locked in the core, about 3,000 km beneath your feet. When the young Earth was molten, heavy iron sank to the centre and took almost all the gold and other precious metals with it. Geologist Bernard Wood estimated there is enough gold in the core to coat the planet about 45 cm deep; a 2011 University of Bristol study put the precious metals at a layer four metres thick. Then the twist: in 2025, a University of Göttingen team reported in Nature that volcanic rocks from Hawaii carry a ruthenium signature from the core, a sign that core material, gold included, may be leaking up through the mantle. Follow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#earth",
+  "#geology",
+  "#science",
+  "#didyouknow",
+  "#goldfacts",
+  "#hawaii"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-core-gold",
+ "sources": [
+  "University of Göttingen press release, 22 May 2025, Tapping into the world's largest gold reserves (via EurekAlert and ScienceDaily), on Messling, Willbold, Kallas, Elliott, Fitton, Müller and Geist, Nature 2025, doi 10.1038/s41586-025-09003-0: more than 99.999% of Earth's gold and other precious metals lie buried under 3,000 km of solid rock in the metallic core; traces of ruthenium (100Ru) in Hawaiian volcanic rocks; 'material from the core, including gold and other precious metals, is leaking into the Earth's mantle above'; super-heated mantle material originates at the core-mantle boundary and rises to form ocean islands like Hawaii. https://www.eurekalert.org/news-releases/1084960 and https://www.sciencedaily.com/releases/2025/05/250522133522.htm",
+  "University of Bristol release, 9 Sep 2011 (Willbold, Elliott, Moorbath, Nature 477): molten iron sank to the centre to make the core and took most of the precious metals with it; enough precious metals in the core to cover Earth's surface in a four-metre layer. https://www.sciencedaily.com/releases/2011/09/110907132044.htm",
+  "Xetra-Gold, Figure of the month: 45 centimeters: geologist Dr Bernard Wood of Macquarie University, enough gold inside Earth to coat the surface in a 45 cm layer. https://www.xetra-gold.com/en/detail/figure-of-the-month-45-centimeters/",
+  "New Atlas, 7 Jun 2025: enough gold in the core to coat Earth's surface to a depth of 1.5 ft (0.46 m). https://newatlas.com/science/the-worlds-largest-gold-deposit-is-under-our-feet-and-out-of-reach/"
+ ]
+}
