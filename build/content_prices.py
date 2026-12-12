@@ -58,13 +58,14 @@ CUR_PAGES = [
       ("Is there VAT on gold in the UK?", "Jewellery carries 20% VAT. Investment gold that meets HMRC's definition in VAT Notice 701/21, such as bars of at least 995 fineness and qualifying coins, is VAT exempt."),
       ("When is the LBMA Gold Price set?", "Twice each working day, at 10:30 and 15:00 UK time, in US dollars per troy ounce. ICE Benchmark Administration runs the auction."),
       ("Which gold items need a UK hallmark?", "Gold items weighing 1 g or more must carry a hallmark before they are sold: a sponsor's mark, a fineness mark and a UK assay office mark. Lighter items are exempt.")]),
-    ("eur", "EUR", "euros", "Gold price today in euros (EUR)", "Gold price today in EUR",
+    ("eur", "EUR", "euros", "Gold Price Today in Euros: 24K, 18K, 14K per Gram (EUR)", "Gold price today in euros: 24K, 18K (750) and 14K (585) per gram",
      "Gold per gram, ounce and kilo in euros, from 24K to 9K, with history.",
-     ["Across the European Union, investment gold is exempt from VAT under a common scheme, while jewellery carries each country's standard VAT rate.",
-      "18K (750) is the standard for fine jewellery in Italy, France and Spain. 14K (585) and 8K (333) are common in Germany and Central Europe.",
-      "Many European countries recognise the Common Control Mark, which shows the fineness between a pair of scales."],
-     [("What does 750 mean on European gold?", "750 parts per 1,000, or 75% gold: 18K."),
-      ("Is gold VAT free in the EU?", "Investment gold bars and qualifying coins are VAT exempt across the EU. Jewellery is not.")]),
+     ["<strong>Investment gold is exempt from VAT across the European Union under one special scheme, while gold jewellery carries each country's standard VAT rate.</strong> Article 344 of Council Directive 2006/112/EC defines investment gold as bars or wafers of at least 995 thousandths purity in weights accepted by the bullion markets, and gold coins of at least 900 thousandths purity, minted after 1800, that are or have been legal tender in their country of origin and normally sell for no more than 80% above the open market value of their gold (<a href='https://www.legislation.gov.uk/eudr/2006/112/article/344' rel='noopener' target='_blank'>Article 344, Directive 2006/112/EC</a>). Member States may leave bars or wafers of 1 g or less out of the scheme. The European Commission publishes each year a list of coins that meet the coin test; the current one is <a href='https://eur-lex.europa.eu/eli/C/2025/5923/oj/eng' rel='noopener' target='_blank'>valid for the year 2026</a>.",
+      "18K (750) is the standard for fine jewellery in Italy, France and Spain. 14K (585) and 8K (333) are common in Germany and Central Europe. Each number is the gold content in parts per thousand, so 585 is 58.5% gold; <a href='/guides/gold-hallmarks-explained/'>gold stamps and hallmarks</a> lists every fineness number.",
+      "Many European countries recognise the Common Control Mark, which shows the fineness between a pair of scales.",
+      "The board above shows the gold value only: the world price converted to euros, before VAT, the dealer's premium and making charges. When you sell, a buyer pays below it to cover testing, refining and margin, so compare each offer as a share of the gold value of the same karat and weight; <a href='/guides/how-to-get-the-best-price-selling-gold-jewellery/'>how to get the best price selling gold jewellery</a> shows the steps."],
+     [("What does 750 mean on European gold?", "750 parts per 1,000, or 75% gold: 18K. 585 is 14K and 333 is 8K."),
+      ("Is gold VAT free in the EU?", "Investment gold is exempt across the EU: bars and wafers of at least 995 purity, and coins of at least 900 purity minted after 1800 that are or were legal tender and sell for no more than 80% above their gold value, under Article 344 of Directive 2006/112/EC. Jewellery is not exempt and carries the country's standard VAT rate.")]),
     ("aed", "AED", "UAE dirhams", "Gold Rate in Dubai Today: 24K, 22K, 21K per Gram and Tola", "Gold rate in Dubai today: 24K, 22K, 21K per gram and tola",
      "The Dubai Jewellery Group gold rate per gram for 24K, 22K, 21K and 18K, VAT and making charges explained, and the live world price in dirhams.",
      ["Retail gold rates in Dubai are quoted per gram for 24K, 22K, 21K and 18K, and published daily by the Dubai Gold and Jewellery Group, so most shops display the same rates. The dirham is pegged to the US dollar at 3.6725, so the dirham rate moves with the dollar price of gold.",
@@ -812,7 +813,7 @@ EXTRA = {"usd": _usd_block, "bdt": _bajus_block, "inr": lambda: _national_block(
 
 UNITS = {"bdt": "gram and vori", "inr": "gram and 10 grams", "pkr": "tola and 10 grams", "npr": "tola and 10 grams",
          "lkr": "gram and sovereign (pawn)", "aed": "gram and tola", "sar": "gram", "hkd": "gram and tael", "thb": "gram and baht weight", "php": "gram", "idr": "gram",
-         "usd": "ounce and gram", "cad": "gram and ounce", "aud": "gram and ounce", "gbp": "gram and ounce", "try": "gram and ounce", "nok": "gram and ounce"}
+         "usd": "ounce and gram", "cad": "gram and ounce", "aud": "gram and ounce", "gbp": "gram and ounce", "try": "gram and ounce", "nok": "gram and ounce", "eur": "gram and ounce"}
 
 
 NAT_DESC = {
@@ -837,6 +838,7 @@ NAT_DESC = {
     "jpy": "Gold price today in Japan per gram in yen for 24K (K24), 22K and 18K (K18), dated, with the price including 10% consumption tax and a price graph.",
     "mxn": "Gold price today in Mexico per gram in pesos for 24K, 18K, 14K and 10K, dated, with the gold value of a Centenario (37.5 g fine) and a price graph.",
     "nok": "Gold price today in Norway per gram in kroner for 24K, 18K (750) and 14K (585), dated, with Norwegian gold stamps, 25% VAT rules and a price graph.",
+    "eur": "Gold price today in euros per gram for 24K, 18K (750) and 14K (585), dated, with the EU VAT exemption for investment gold, fineness marks and a price graph.",
     "aed": "Gold rate in Dubai today: the dated Dubai Gold and Jewellery Group rate per gram and tola for 24K, 22K, 21K and 18K, with VAT, making charges and live price.",
 }
 
@@ -1041,6 +1043,19 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
                 "For the same karats in other currencies see the <a href='/gold-price/14k/'>14K gold price</a> and the <a href='/gold-price/18k/'>18K gold price</a>.")
         faqs = [("What is the gold price per gram in Norway today?",
                  f"At the last reported price ({d}), the gold value was {m(ref_karat_g(24))} per gram of 24K, {m(ref_karat_g(18))} of 18K (750), "
+                 f"{m(ref_karat_g(14))} of 14K (585) and {m(ref_karat_g(9))} of 9K (375). These are spot-based figures before VAT. Dealers sell above them and buy back below them. "
+                 "The board on this page shows the live figure.")] + faqs
+        fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
+    if slug == "eur" and ref_has("EUR"):
+        # Answer-first dated lede for "gold price today in euros" and per gram (A41, 12 Dec, random indexed page, queue row 50)
+        d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+        m = lambda v: money_ref(v, "EUR")
+        lede = (f"<strong>Gold price today in euros: at the last reported price ({d}), 24K gold was {m(ref_karat_g(24))} per gram, "
+                f"18K (750) {m(ref_karat_g(18))} and 14K (585) {m(ref_karat_g(14))}, and one troy ounce of pure gold {m(REF['oz'])}, the gold value before VAT and the dealer's margin.</strong> "
+                "The board below updates live with the time of each price, for 24K to 9K and per ounce and kilo. Investment bars and qualifying coins are VAT exempt across the EU; jewellery is not. "
+                "For the same karats in other currencies see the <a href='/gold-price/18k/'>18K gold price</a> and the <a href='/gold-price/14k/'>14K gold price</a>.")
+        faqs = [("What is the gold price per gram in euros today?",
+                 f"At the last reported price ({d}), the gold value was {m(ref_karat_g(24))} per gram of 24K, {m(ref_karat_g(22))} of 22K, {m(ref_karat_g(18))} of 18K (750), "
                  f"{m(ref_karat_g(14))} of 14K (585) and {m(ref_karat_g(9))} of 9K (375). These are spot-based figures before VAT. Dealers sell above them and buy back below them. "
                  "The board on this page shows the live figure.")] + faqs
         fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
