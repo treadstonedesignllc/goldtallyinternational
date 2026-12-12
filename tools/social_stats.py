@@ -51,9 +51,9 @@ items = items if isinstance(items, list) else items.get("integrations", []) if i
 report = {"run_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "channels": {}, "reels": {}}
 for it in items:
     kind = (it.get("identifier") or it.get("providerIdentifier") or "").lower()
-    if kind not in ("youtube", "instagram-standalone", "instagram"):
+    if kind not in ("youtube", "instagram-standalone", "instagram", "pinterest"):
         continue
-    name = "youtube" if kind == "youtube" else "instagram"
+    name = "instagram" if kind.startswith("instagram") else kind
     report["channels"][name] = {"id": it.get("id"), "name": it.get("name"),
                                 "last_7_days": summary(get(f"/analytics/{it.get('id')}", date=7)),
                                 "last_30_days": summary(get(f"/analytics/{it.get('id')}", date=30))}
