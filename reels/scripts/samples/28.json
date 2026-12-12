@@ -13,16 +13,41 @@
    "setting": "goldfield",
    "camera": "punch",
    "title": "The oldest gold treasure was found by accident.",
-   "highlight": ["oldest", "accident."],
-   "characters": [{"who": "tally", "pos": "center", "expr": "confident", "pose": "point"}],
-   "sfx": [{"at": "accident", "s": "whoosh2"}],
+   "highlight": [
+    "oldest",
+    "accident."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "confident",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "accident",
+     "s": "whoosh2"
+    }
+   ],
    "say": "The world's oldest gold treasure was found by accident. By a digger driver."
   },
   {
    "type": "story",
    "setting": "goldfield",
-   "characters": [{"who": "tally", "pos": "center", "expr": "thinking", "pose": "think", "emote": "question"}],
-   "bubble": {"who": "tally"},
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
    "say": "So where was it hiding? And how old could it be?"
   },
   {
@@ -35,9 +60,31 @@
    "gold_cue": "gold",
    "top_label": "October 1972",
    "label": "Varna, Bulgaria",
-   "with": {"who": "tally", "expr": "surprised", "pose": "explain"},
-   "sfx": [{"at": "october", "s": "pop"}, {"at": "varna", "s": "whoosh"}, {"at": "digger", "s": "impact"}, {"at": "gold", "s": "ding"}],
-   "say": "October 1972, in Varna, Bulgaria. Digger driver Raycho Marinov is at work, when his bucket turns up gold."
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "october",
+     "s": "pop"
+    },
+    {
+     "at": "varna",
+     "s": "whoosh"
+    },
+    {
+     "at": "digger",
+     "s": "impact"
+    },
+    {
+     "at": "gold",
+     "s": "ding"
+    }
+   ],
+   "say": "October 1972, in Varna, Bulgaria. Digger driver Raycho Marinov is at work, when his bucket turns up gold.",
+   "hold": 1.2
   },
   {
    "type": "varna",
@@ -47,8 +94,29 @@
    "gold_cue": "3000",
    "kg_cue": "six",
    "label": "About 6 kg of gold",
-   "with": {"who": "tally", "expr": "happy", "pose": "point"},
-   "sfx": [{"at": "cemetery", "s": "whoosh2"}, {"at": "294", "s": "pop"}, {"at": "3000", "s": "coin"}, {"at": "six", "s": "ding"}],
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "cemetery",
+     "s": "whoosh2"
+    },
+    {
+     "at": "294",
+     "s": "pop"
+    },
+    {
+     "at": "3000",
+     "s": "coin"
+    },
+    {
+     "at": "six",
+     "s": "ding"
+    }
+   ],
    "say": "Archaeologists dig deeper and find an ancient cemetery. 294 graves, about 3,000 gold objects, around six kilograms of gold."
   },
   {
@@ -57,14 +125,32 @@
    "title": "How old is it?",
    "cue": "6500",
    "pyr_cue": "great",
-   "gap_cue": "2000",
+   "gap_cue": "pyramid",
    "age": 6500,
    "left_label": "about 4500 BC",
    "mid_label": "about 2560 BC",
    "gap_label": "Almost 2,000 years earlier",
-   "with": {"who": "tally", "expr": "surprised", "pose": "shrug"},
-   "sfx": [{"at": "6500", "s": "whoosh"}, {"at": "2000", "s": "impact"}, {"at": "great", "s": "ding"}],
-   "say": "How old? About 6,500 years. That's almost 2,000 years before the Great Pyramid was built."
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "sfx": [
+    {
+     "at": "6500",
+     "s": "whoosh"
+    },
+    {
+     "at": "great",
+     "s": "ding"
+    },
+    {
+     "at": "pyramid",
+     "s": "impact"
+    }
+   ],
+   "say": "How old? About 6,500 years. That's almost 2,000 years before the Great Pyramid was built.",
+   "hold": 1.0
   },
   {
    "type": "varna",
@@ -76,27 +162,75 @@
    "left_label": "Grave 43",
    "right_label": "Rest of the world",
    "label": "Gold found from that time",
-   "with": {"who": "tally", "expr": "surprised", "pose": "cheer"},
-   "sfx": [{"at": -1.6, "s": "riser"}, {"at": "twist", "s": "impact"}, {"at": "43", "s": "coin"}, {"at": "entire", "s": "whoosh"}, {"at": "time", "s": "ding"}],
-   "say": "Here's the twist. One grave, number 43, held more gold than has been found in the entire rest of the world from that time."
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": -1.6,
+     "s": "riser"
+    },
+    {
+     "at": "twist",
+     "s": "impact"
+    },
+    {
+     "at": "43",
+     "s": "coin"
+    },
+    {
+     "at": "entire",
+     "s": "whoosh"
+    },
+    {
+     "at": "time",
+     "s": "ding"
+    }
+   ],
+   "say": "Here's the twist. One grave, number 43, held more gold than has been found in the entire rest of the world from that time.",
+   "hold": 1.0
   },
   {
    "type": "story",
    "setting": "goldfield",
-   "characters": [{"who": "tally", "pos": "center", "expr": "happy", "pose": "cheer", "emote": "idea"}],
-   "bubble": {"who": "tally"},
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "happy",
+     "pose": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
    "say": "People treasured gold long before the pyramids. And nearly a third of that cemetery is still waiting to be dug."
   },
   {
    "type": "end",
    "line": "Gold was treasured before the pyramids",
    "cta": "Follow Tally for a new gold story every day",
-   "with": {"who": "tally", "expr": "happy", "pose": "wave"},
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
    "say": "I'm Tally. Stay curious, and stay golden."
   }
  ],
  "caption": "In October 1972, a digger driver named Raycho Marinov was at work in Varna, on Bulgaria's Black Sea coast, when his bucket turned up gold. Archaeologists found an ancient cemetery: 294 graves, radiocarbon dated to around 4569 to 4340 BC, holding about 3,000 gold objects weighing around six kilograms. It is often called the oldest gold treasure in the world, made almost 2,000 years before the Great Pyramid of Giza (about 2560 BC). One grave, number 43, held more gold than has been found in the entire rest of the world from that period. About 30 percent of the cemetery has still not been excavated, and the finds can be seen in the Varna Archaeological Museum. Follow for a new gold story every day.",
- "hashtags": ["#gold", "#history", "#archaeology", "#didyouknow", "#goldfacts", "#ancienthistory", "#varna"],
+ "hashtags": [
+  "#gold",
+  "#history",
+  "#archaeology",
+  "#didyouknow",
+  "#goldfacts",
+  "#ancienthistory",
+  "#varna"
+ ],
  "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-varna-gold",
  "sources": [
   "Visit Varna (Varna municipality), Varna Chalcolithic Necropolis: 'discovered in October 1972 by the excavator operator Raycho Marinov'; '294 graves'; 'Three thousand gold artifacts were found, with a weight of approximately six kilograms'; 'Grave 43 contained more gold than has been found in the entire rest of the world for that epoch'; about 30% of the necropolis still unexcavated. https://visit.varna.bg/en/varna_oldest_gold_treasure_in_the_world.html",
