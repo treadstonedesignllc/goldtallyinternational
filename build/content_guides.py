@@ -547,11 +547,11 @@ guide("is-gold-cheaper-in-dubai", "Is Gold Cheaper in Dubai Than India? 22K Rate
 <h2>Bars and coins</h2>
 <p>For 24K bars and coins, Dubai's advantage is usually smaller and comes down to the premium over spot and any duty at home. Buy from established dealers, keep the invoice, and check the refiner's mark and serial number on bars.</p>''',
       faqs=([_DI_FAQ] if _DI_FAQ else []) + [("Is Dubai gold real?", "Gold sold by established retailers in Dubai is tested and stamped with its purity. Buy from recognised shops, ask for an itemised invoice and check the hallmark."),
-            ("Is there VAT on gold in Dubai?", "5% VAT applies to gold jewellery in the UAE. Investment gold of 99% purity or higher is zero rated. Visitors may reclaim most of the VAT on purchases of at least AED 250 before VAT through the tourist refund scheme, after a deduction of 13% of the VAT plus AED 3.60 per transaction."),
+            ("Is there VAT on gold in Dubai?", "5% VAT applies to gold jewellery in the UAE. Investment gold of 99% purity or more, in a form tradeable in global bullion markets such as bars and bullion coins, is zero rated under Article 36 of the VAT Executive Regulation. Jewellery does not qualify. Visitors may reclaim most of the VAT on purchases of at least AED 250 before VAT through the tourist refund scheme, after a deduction of 13% of the VAT plus AED 3.60 per transaction."),
             ("How much gold can I take home from Dubai?", "That depends on your home country's customs rules, not the UAE's. Check your customs authority's allowance for jewellery and bullion before you buy.")],
       tools=[("/tools/dubai-vs-home-gold-price/", "Dubai vs Home"), ("/gold-price/aed/", "Gold rate in Dubai"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator")],
       keyfigs=[("UAE VAT on jewellery", "5%"), ("Investment gold, 99%+", "Zero rated")],
-      updated="2026-12-11",
+      updated="2026-12-12",
       sources=[("Federal Tax Authority: VAT refund for tourists", "https://tax.gov.ae/en/services/tourist.vat.refunds.aspx"),
                ("Ministry of Finance: Cabinet Decision No. 52 of 2017 on the Executive Regulation of the VAT Decree-Law, with amendments (Article 36)", "https://mof.gov.ae/wp-content/uploads/2026/10/Cabinet-Decision-No.-52-of-2017-of-the-Executive-Regulation-of-Federal-Decree-Law-No-8-of-2017-and-its-amendments_En.pdf"),
                ("Khaleej Times: 14K gold price revealed for first time in Dubai, Dubai Jewellery Group rates (29 November 2025)", "https://www.khaleejtimes.com/uae-14k-gold-price-revealed-for-first-time-in-dubai")])
