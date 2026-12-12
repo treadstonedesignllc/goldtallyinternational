@@ -1,1 +1,239 @@
-{}
+{
+ "id": "sample-27",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "slot_utc": "2026-12-12T06:09Z",
+ "music": "drive",
+ "title": "When countries trade gold, it barely moves",
+ "lesson": "In the New York Fed's gold vault, 80 feet below the street on Manhattan bedrock, about 507,000 bars (6,331 tonnes in 2024) are kept for governments, central banks and international bodies; the Fed owns none of it. When gold changes owner, the bars are moved from one of the vault's 122 compartments to another, without leaving the vault.",
+ "surprise": "Gold can pass from one country to another by being carried a few metres across one room.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "vault",
+   "camera": "punch",
+   "title": "When countries trade gold, it barely moves.",
+   "highlight": [
+    "barely",
+    "moves."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "expr": "confident",
+     "pose": "point",
+     "pos": "center"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "few",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "When countries trade gold, it can move just a few metres. Not across the ocean."
+  },
+  {
+   "type": "story",
+   "setting": "vault",
+   "characters": [
+    {
+     "who": "tally",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question",
+     "pos": "center"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "So where is all that gold? And how does it change hands without a ship?"
+  },
+  {
+   "type": "vault",
+   "mode": "depth",
+   "title": "80 feet under New York",
+   "cue": "80",
+   "vault_cue": "vault",
+   "rock_cue": "bedrock",
+   "top_label": "Street level",
+   "label": "Manhattan bedrock",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "under",
+     "s": "pop"
+    },
+    {
+     "at": "80",
+     "s": "whoosh"
+    },
+    {
+     "at": "vault",
+     "s": "impact"
+    },
+    {
+     "at": "bedrock",
+     "s": "ding"
+    }
+   ],
+   "say": "Under the New York Fed, 80 feet below the street, is a giant gold vault. It rests on Manhattan's bedrock, so it can hold all that weight."
+  },
+  {
+   "type": "vault",
+   "mode": "door",
+   "title": "The only way in",
+   "cue": "90",
+   "turn_cue": "turns",
+   "frame_cue": "140",
+   "top_label": "90 ton cylinder",
+   "label": "140 ton frame",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "sfx": [
+    {
+     "at": "90",
+     "s": "impact"
+    },
+    {
+     "at": "turns",
+     "s": "whoosh2"
+    },
+    {
+     "at": "140",
+     "s": "impact"
+    }
+   ],
+   "say": "The only way in? A 90 ton steel cylinder that turns, set in a 140 ton frame."
+  },
+  {
+   "type": "vault",
+   "mode": "stack",
+   "title": "What's inside",
+   "cue": "507",
+   "ton_cue": "6331",
+   "none_cue": "none",
+   "owner_cue": "belongs",
+   "ton_label": "6,331 tonnes (2024)",
+   "stamp": "Owned by the Fed: 0",
+   "label": "Kept for governments and central banks",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "507",
+     "s": "coin"
+    },
+    {
+     "at": "6331",
+     "s": "ding"
+    },
+    {
+     "at": "none",
+     "s": "impact"
+    },
+    {
+     "at": "belongs",
+     "s": "pop"
+    }
+   ],
+   "say": "Inside, about 507,000 bars. 6,331 tonnes of gold, in 2024. And the Fed owns none of it. It belongs to governments and central banks."
+  },
+  {
+   "type": "vault",
+   "mode": "move",
+   "title": "The twist",
+   "count_cue": "122",
+   "move_cue": "moves",
+   "lock_cue": "locked",
+   "label_cue": "another",
+   "top_label": "122 compartments",
+   "from_label": "Owner A",
+   "to_label": "Owner B",
+   "label": "New owner. Same vault.",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": -1.6,
+     "s": "riser"
+    },
+    {
+     "at": "twist",
+     "s": "impact"
+    },
+    {
+     "at": "moves",
+     "s": "whoosh"
+    },
+    {
+     "at": "another",
+     "s": "coin"
+    },
+    {
+     "at": "122",
+     "s": "ding"
+    }
+   ],
+   "say": "Here's the twist. When one owner pays another, the Fed simply moves the bars from one locked compartment to another. There are 122 of them."
+  },
+  {
+   "type": "story",
+   "setting": "vault",
+   "characters": [
+    {
+     "who": "tally",
+     "expr": "happy",
+     "pose": "cheer",
+     "emote": "idea",
+     "pos": "center"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "So gold can change countries just by crossing one room. No ship needed."
+  },
+  {
+   "type": "end",
+   "line": "Gold can change countries in one room",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Deep under the Federal Reserve Bank of New York, 80 feet below street level, sits a vault full of gold. It rests on the bedrock of Manhattan Island, which is how it can carry the weight: about 507,000 bars, or 6,331 tonnes of gold, as of 2024. The only entrance is a 90 ton steel cylinder that turns inside a 140 ton steel and concrete frame. None of the gold belongs to the Fed. It is kept for the US government, foreign governments, other central banks and official international organisations, each in one of 122 locked compartments. When gold changes owner, it is not shipped anywhere: the bars are moved from one compartment to another inside the vault. Follow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#didyouknow",
+  "#goldfacts",
+  "#history",
+  "#newyork",
+  "#vault",
+  "#economics"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-store-gold-safely/?utm_source=instagram&utm_medium=social&utm_campaign=tally-fed-vault",
+ "sources": [
+  "Federal Reserve Bank of New York, Gold Vault: '80 feet below street level and 50 feet below sea level'; 'it rests on the bedrock of Manhattan Island'; 'As of 2024, the vault housed approximately 507,000 gold bars, with a combined weight of 6,331 metric tons'; 'None of the gold stored in the vault belongs to the New York Fed or the Federal Reserve System'; account holders include the U.S. government, foreign governments, other central banks and official international organizations; 'one of the vault's 122 compartments', each secured by a padlock, two combination locks and an auditor's seal; '90-ton steel cylinder set in a 140-ton steel-and-concrete frame protects the only entrance'. https://www.newyorkfed.org/aboutthefed/goldvault",
+  "Federal Reserve Bank of Minneapolis, Guardian and custodian (10 Dec 2014): 'resting on Manhattan bedrock 80 feet below Wall Street'; 'The Fed even transfers bars physically among the vault's 122 compartments when one owner transfers holdings to others.' https://www.minneapolisfed.org/article/2014/guardian-and-custodian",
+  "Federal Reserve Bank of Minneapolis, The world's goldkeeper (1 Dec 1991): gold transfers between nations 'within the confines of the vault merely by moving bars from the compartment of one country to another'; '90-ton steel cylinder that revolves vertically in a 140-ton steel and concrete frame'. https://www.minneapolisfed.org/article/1991/the-worlds-goldkeeper"
+ ]
+}
