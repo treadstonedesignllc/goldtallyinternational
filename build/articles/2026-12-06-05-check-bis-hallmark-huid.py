@@ -1,7 +1,7 @@
-guide("check-bis-hallmark-huid", "How to check a BIS hallmark and HUID on gold jewellery", "BIS hallmark and HUID",
-      "What the three marks on Indian hallmarked gold mean, how to read the purity grade, and how to verify a six digit HUID in the BIS Care app in under a minute.",
+guide("check-bis-hallmark-huid", "HUID Check: How to Verify a BIS Hallmark on Gold Jewellery", "BIS hallmark and HUID",
+      "HUID check in the BIS Care app, step by step: what the BIS logo, a grade such as 22K916 and the six character HUID mean, and what to do if they do not match.",
       "mark", 7, f'''
-<p><strong>Hallmarked gold jewellery sold in India carries three marks: the BIS logo, a purity grade such as 22K916, and a six character HUID code.</strong> The HUID is unique to each piece. You can check it in the free BIS Care app by choosing "Verify HUID" and typing the code. If the app returns no record, or the details do not match the piece, ask the jeweller to explain before you pay.</p>
+<p><strong>To check a HUID, open the free BIS Care app, choose "Verify HUID" and type the six character code stamped on the piece.</strong> Hallmarked gold jewellery sold in India carries three marks: the BIS logo, a purity grade such as 22K916, and the HUID, which is unique to each piece. The app shows the jeweller, the purity and the type of article for that code. If the app returns no record, or the details do not match the piece, ask the jeweller to explain before you pay.</p>
 
 <h2>The three marks</h2>
 {tbl(["Mark", "What it shows", "What to look for"], [
@@ -52,4 +52,4 @@ guide("check-bis-hallmark-huid", "How to check a BIS hallmark and HUID on gold j
                ("Press Information Bureau, 4 December 2025: update on mandatory HUID (373 districts, 56 crore pieces, BIS CARE app)", "https://pib.gov.in/PressReleasePage.aspx?PRID=2198764"),
                ("Bureau of Indian Standards: hallmarking FAQ (IS 1417 grades)", "https://www.bis.gov.in/hallmarking-overview/hallmarking-faqs/hallmarking-faq"),
                ("Business Standard, 21 July 2025: 9 carat gold gets BIS hallmarking approval", "https://www.business-standard.com/india-news/9-carat-gold-gets-bis-hallmarking-approval-affordable-jewellery-125072100728_1.html")],
-      updated="2026-12-09", date="2026-12-06")
+      updated="2026-12-12", date="2026-12-06")
