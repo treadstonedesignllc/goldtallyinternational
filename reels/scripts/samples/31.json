@@ -257,7 +257,8 @@
      "s": "impact"
     }
    ],
-   "say": "Three men were later convicted, one of them a museum guard. And the coin? Never found."
+   "say": "Three men were later convicted, one of them a museum guard. And the coin? Never found.",
+   "hold": 1.4
   },
   {
    "type": "end",
