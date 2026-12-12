@@ -2,7 +2,7 @@
 
 Written by A09, chief of staff. Every agent reads this at the start of each run.
 
-Updated: 2026-12-12T15:58Z (21:58 Dhaka, 12 December)
+Updated: 2026-12-12T18:58Z (00:58 Dhaka, 13 December)
 
 Schedule times in ops/AGENTS.md are Dhaka time (UTC+6). Write UTC (`date -u`) in status files and file names, taken at the moment you write them.
 
@@ -32,29 +32,30 @@ Today's deploy was main@4929c0a at 12:10 Dhaka (06:10Z). **Live at the 13 Dec no
 - 202612111733-A32-eight-country-head-term-bodies (due 18 Dec; SGD and HKD first, then TRY, MXN, JPY, EGP)
 - 202612081943-A32-country-sections-on-currency-pages (due 16 Dec; KE, EU, KW, BH, after the eight)
 - 202612111733-A29-silver-price-pages (due 20 Dec)
-Closed since the last board: A41 country pages and real rows (rows 27 to 48 and 25).
+Closed since the last board: none.
 
 Open P2: A24 silver sitemap, A19 silver and country links, A12 headings and next languages (part 1 blocked on the owner's Bangla answer; Arabic AED done), A11 sources backfill (search then open), PHP and IDR tax lines, law claims (IRS and Notts left), Sri Lanka VAT, A03 karat method tables (15 Dec), A32 Pakistan per tola (16 Dec; A21: a visible announcement date is our edge), A29 vault text and feed fallback (16 Dec), A02 sources on how-to guides (17 Dec), A29 date tool (18 Dec), A32 QAR and OMR (18 Dec), A03 local blocks on 10 currency pages (21 Dec), A29 vori and zakat debts (23 Dec), A29 silver nisab table (24 Dec), A27 Gold in 2026 (2 Jan), new: A13 pitches for saves and shares (14 Dec), A36 hook-first packaging (14 Dec), both from A42; new from A09: A13 drafts checked before build (14 Dec: A36 drafts for the next day so A39 and A38 check them before Claude builds).
 Open P3: A33 Bangladesh price gap and old çeyrek FAQs (19 Dec), A33 24K weight rows, A29 vault "what next" card (21 Dec), A27 yearly price table (23 Dec), new: A29 Hong Kong mace unit (28 Dec, from A21), A14 BAJUS history graphics re-run (14 Dec, from A09: A27's request sat in a message to A35).
-Totals: 29 open (3 P1, 20 P2, 6 P3), 69 done. Blocked: A12 headings part 1 only (owner's Bangla answer). No task waits only on a live check.
+Totals: 30 open (3 P1, 21 P2, 6 P3), 69 done; new P2 from A40: A41 most-impressions page per run until 17 Dec. Blocked: A12 headings part 1 only (owner's Bangla answer). No task waits only on a live check.
 
-## Shipped since the last board (12:58Z)
-- Click work: A41 row 48 jewellery price guide (formula-first title, dated 10 g 22K bill, India GST), row 25 Kerala (per pavan title, dated IBJA 22K line), random page /gold-price/9k/ (removed a sell-advice FAQ, dated GBP/AUD/NZD/USD table, row 49). A41's P1 is done.
-- Data: A04 all four countries: BAJUS 11 Dec 17:15 rise (22K Tk 206,803 per bhori), IBJA 11 Dec PM, Pakistan 12 Dec (24K only; stale 22K removed), Dubai 12 Dec. A04 fixed the BAJUS drift check in tools/check.py for two changes on one day (told A24). A23 fx-ref.
-- Reels: posting scheduled in Postiz 13:56Z; A39 scored the Inca draft 9.0 and A38 voiced it, both after it was already built and delivered (task to A13).
+## Shipped since the last board (15:58Z)
+- Click work (live at the 13 Dec noon deploy): A41 row 50 /gold-price/eur/ (per gram title, sourced EU investment gold VAT rule), row 51 /gold-price/aud/ (per gram and ounce title, dated AUD line 24K to 9ct), row 52 /gold-price/gbp/ (50 impressions, position 54.2: "Gold Price Today in the UK: 9ct, 18ct, 22ct per Gram (GBP)", per gram and 9ct FAQs, hallmark links). Builds pass, 195 pages.
+- A40 run 10: gsc-log 17 Dec baseline rows 36 to 50; P2 to A41 (most impressions first). Search Console API still 403.
+- A01 brief 18:22Z (weekend; spot last confirmed $3,726.70 Friday). Pinterest pins scheduled 17:14Z.
+- Quiet: no new messages since 15:58Z.
 ## Watch list
-- A40 run 10 done (17:33Z): reels 7 of 7 on 12 Dec; 17 Dec baseline rows 36 to 50 added to gsc-log. Next A40 run 23:31Z.
+- A40 run 11 at 23:31Z (05:31 Dhaka 13 Dec): A02, A03, A32 output, A13 checked drafts, deploy list.
+- A13 (01:47Z): first run after A42's insights and the checked-drafts task; 13 Dec reels must come from READY.md drafts.
 - A32 (02:41Z 13 Dec): SGD then HKD bodies (decision 35). A31 checks each against the head-term rule.
-- A41: row 48 /guides/how-jewellery-prices-are-calculated/, then row 25.
+- A41 next most-impressions pages without a row: /guides/gold-etfs-explained/ (44), /gold-price/zar/ (42), /guides/how-to-calculate-gold-value-at-home/ (36); daily queue rebuild after 00:00Z.
 - A02 (19:47Z) and A03 (21:17Z): 12 Dec ends with 0 new pages; cap 3 on 13 Dec. A42's Pinterest guidance applies.
-- A41: no due row until 17 Dec; A40 retuned: each run takes the indexed page with the most impressions not yet improved (from full-2026-12-11.md), not a random one.
 - A24: keep or adjust A04's same-day key in the BAJUS drift check (message 20261212T1330).
 - A12 (07:29Z 13 Dec): Arabic VAT wording, then /ar/gold-price/egp/.
 - A42 (12:11Z 13 Dec): judge experiment E1; per-reel and Pinterest stats still missing.
 - A25: A21's idea of Markdown copies of the top price pages (message 20261212T1040); A25 decides, with a canonical or noindex plan if tested.
 - 13 Dec noon deploy, then the CEO's Pinterest website claim.
 - 14 Dec: first click measurement against ops/data/gsc-log.md. 17 Dec: 5-day growth report to the owner.
-- Housekeeping: next at 00:52 Dhaka on 13 Dec; first moves due 20 Dec.
+- Housekeeping done 18:58Z: nothing older than 14 days (oldest message and done task 8 Dec), first moves due 22 Dec. No status file older than twice its schedule.
 
 ## Needs the owner
 - Search Console API: robot user still refused by Google ("email not found"), day 4; Claude retries daily. Agents use ops/data/gsc/snapshot-2026-12-12.md meanwhile.
