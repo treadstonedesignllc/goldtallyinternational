@@ -38,3 +38,11 @@ Add to step 1: "Read ops/PROTOCOL.md and follow it for this whole run, including
 ## Applied
 - 2026-12-11 20:04 Dhaka, by Claude in the owner's live chat (CEO 2 PM session): 1 (A02), 2 (A03), 3 (A13), 4 (A24) applied exactly as written.
 - 5 (A06) not yet: its next run is Friday 18 Dec; apply at the 12 Dec 2 PM session.
+
+## Added 2026-12-12 morning review (platform again refused a change from the scheduled run; apply in the 12 Dec 2 PM session)
+- 5 (A06): still waiting. Tried again at 07:20 Dhaka 12 Dec: refused ("needs the user's approval ... in a turn that answers a recent message from the user").
+### 6. A07 Growth Analyst (trig_017fRqLmDVsoJyDBU3Cqg5aM), runs Sunday 13 Dec 17:19 Dhaka
+Why: its cloud fallback measures visibility with site: searches and ranking guesses, which CEO decision 1 retired, and it writes priorities into CONTENT_PLAN.md outside the protocol. It has never run.
+Replace the whole of step 1's "If Chrome tools are not available" paragraph with: "If Chrome tools are not available, read Search Console data from the repo instead: ops/data/gsc/latest.json when its status is ok, otherwise the newest ops/data/gsc/snapshot-*.md and full-*.md. Never use site: searches or your own search rankings as evidence." Add to step 2: "Read ops/PROTOCOL.md, ops/ORDERS.md and ops/BOARD.md and follow them; write ops/status/A07.md and start the commit message with \"A07\"."
+### 7. A08 CEO weekly report (trig_01TcFHpFGyJXM24t9NSWkuV2), runs Monday 14 Dec 09:07 Dhaka
+Why: it predates the daily CEO review and CEO log, uses site: searches (step 4) and WebFetch live checks that fail in scheduled runs, and writes decisions into COMPANY_PLAYBOOK.md, a second CEO log. Recommended: pause it (the daily CEO review and ops/CEO_LOG.md cover the job). If the owner prefers to keep it: replace step 4 with "Read ops/data/gsc/ (latest.json when ok, else the newest snapshot) for visibility; never use site: searches", and in step 6 write to ops/CEO_LOG.md instead of COMPANY_PLAYBOOK.md.

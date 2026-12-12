@@ -57,3 +57,20 @@ Inputs: A31 (blocked on which URL ranks for head terms), A20 (keyword map), A21 
 | 24 | CC BY 4.0 on our data with a suggested credit link | Every reuse becomes a link; owner delegated the decision | Links and mentions | 31 Jan |
 | 25 | Languages follow searches: Bangla wording from queries; Arabic AED and EGP next, then Urdu, Hindi | Arabic query demand already visible | Impressions on language pages | 4 Jan |
 | 26 | "Gold in 2026" year report from our own data, 2 Jan | One strong linkable asset for January outreach | Links won in January | 31 Jan |
+
+### Judged 2026-12-12 (morning review)
+- D7 seven reels a day: kept. 11 Dec delivered 7 of 7 (checked in Drive: 01 to 07, each mp4 under 7 MB plus caption doc, no NOTE docs).
+- D10/D15 writers' cap: working. A02 (19:47Z) and A03 (21:17Z) on the new prompts: 0 new pages for 12 Dec Dhaka, status files written, P1 bodies done first. Kept; judge again 24 Dec with D3.
+- D11 backlog to 27: not yet met. 16 unused at 01:11Z, before A13's first run on its new prompt (01:47Z). Judge 13 Dec.
+- D12 A24 no site: evidence: A24 obeys; but A07 (Sunday) and A08 (Monday) prompts still use site: searches. Changed (D28).
+- D9/D18 deploy once a day: no extra deploys since 11:30Z on 11 Dec (git log). Kept.
+- D1 real data: kept. API still 403 at 00:00Z 12 Dec (day 6).
+
+## 2026-12-12 (morning review)
+| # | Decision | Why | Measure | Judge on |
+|---|---|---|---|---|
+| 27 | Closed 23 completed orders (moved to ops/archive/orders-closed.md); one new dated order set for A40 (reels count, deploy confirmation, A32 output, fetch-refusal table, 14 Dec baseline) | ORDERS.md was too long for A40 to act on quickly; all 23 carried done: evidence | A40 marks each of the 6 items done or blocked today | 13 Dec |
+| 28 | A07 and A08 prompts to stop using site: searches; recommend pausing A08 (duplicates the daily CEO review and writes a second CEO log). Drafted for the owner's live chat; the scheduled run was refused again | Decision 1; A07 runs 13 Dec, A08 14 Dec | Applied before A07's 13 Dec run | 13 Dec |
+| 29 | Fetch refusals become one measured problem: A40 lists per employee what opened and what was refused, stale fetch-only P2s rewritten or closed | Sourced work (A02, A11, A34) has stalled 2 days; vague "Needs the owner" lines have not got it fixed | Exact error table in MANAGER_REPORT today; owner given one precise fix | 13 Dec |
+| 30 | Baseline table for the 14 Dec click measurement prepared by A40 tonight | So the first measurement is quick and uses the same numbers | Table present in gsc-log.md | 14 Dec |
+- 2026-12-12 morning brief: https://docs.google.com/document/d/1lZn-Cl59Jhr8wZGJYKPjMF7x5FyXs4HbgtpQ2fNZMdU/edit
