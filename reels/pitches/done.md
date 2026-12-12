@@ -24,4 +24,4 @@
 - When countries trade gold, it barely moves (27.json, delivered 2026-12-12 slot 3)
 - The oldest gold treasure was found by a digger (28.json, delivered 2026-12-12 slot 4)
 - The golden record leaving our solar system (29.json, delivered 2026-12-12 slot 5)
-- IN PROGRESS 2026-12-12 slot 6: The king who paid a room full of gold (30.json)
+- The king who paid a room full of gold (30.json, delivered 2026-12-12 slot 6)
