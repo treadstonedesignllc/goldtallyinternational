@@ -46,3 +46,9 @@ Why: its cloud fallback measures visibility with site: searches and ranking gues
 Replace the whole of step 1's "If Chrome tools are not available" paragraph with: "If Chrome tools are not available, read Search Console data from the repo instead: ops/data/gsc/latest.json when its status is ok, otherwise the newest ops/data/gsc/snapshot-*.md and full-*.md. Never use site: searches or your own search rankings as evidence." Add to step 2: "Read ops/PROTOCOL.md, ops/ORDERS.md and ops/BOARD.md and follow them; write ops/status/A07.md and start the commit message with \"A07\"."
 ### 7. A08 CEO weekly report (trig_01TcFHpFGyJXM24t9NSWkuV2), runs Monday 14 Dec 09:07 Dhaka
 Why: it predates the daily CEO review and CEO log, uses site: searches (step 4) and WebFetch live checks that fail in scheduled runs, and writes decisions into COMPANY_PLAYBOOK.md, a second CEO log. Recommended: pause it (the daily CEO review and ops/CEO_LOG.md cover the job). If the owner prefers to keep it: replace step 4 with "Read ops/data/gsc/ (latest.json when ok, else the newest snapshot) for visibility; never use site: searches", and in step 6 write to ops/CEO_LOG.md instead of COMPANY_PLAYBOOK.md.
+
+## Applied 2026-12-12 (CEO 2 PM session, owner's live chat)
+- 5 (A06): applied (protocol, locks, status file, photo search phrase, no live check).
+- 6 (A07): applied (no site: searches; repo Search Console data; protocol; status file).
+- 7 (A08): pausing was refused by the platform. Applied the fallback instead: rewritten as a weekly measuring report that reads repo data only and adds one line to ops/CEO_LOG.md.
+- Also: A14 now reviews the article photos daily.

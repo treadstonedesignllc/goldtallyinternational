@@ -74,3 +74,14 @@ Inputs: A31 (blocked on which URL ranks for head terms), A20 (keyword map), A21 
 | 29 | Fetch refusals become one measured problem: A40 lists per employee what opened and what was refused, stale fetch-only P2s rewritten or closed | Sourced work (A02, A11, A34) has stalled 2 days; vague "Needs the owner" lines have not got it fixed | Exact error table in MANAGER_REPORT today; owner given one precise fix | 13 Dec |
 | 30 | Baseline table for the 14 Dec click measurement prepared by A40 tonight | So the first measurement is quick and uses the same numbers | Table present in gsc-log.md | 14 Dec |
 - 2026-12-12 morning brief: https://docs.google.com/document/d/1lZn-Cl59Jhr8wZGJYKPjMF7x5FyXs4HbgtpQ2fNZMdU/edit
+
+## 2026-12-12 (2 PM session, with browser)
+Judged: D18 deploy once a day works (12:10 deploy of main@4929c0a, everything since canceled; 969 credits, auto recharge is OFF, so no surprise charges). D19 Bing: 0 so far, too early. D28: A07 prompt fixed today; A08 rewritten (see D33). D7 reels: 4 of 7 by 14:40, on track. D1 API: still refused (day 4).
+Search Console (to 10 Dec): 6 clicks, 5,650 impressions (was 3,230 to 9 Dec), position 34.6 (was 37.5). Impressions are rising fast; clicks are not yet. Country pages hold the impressions: USD 507, PHP 379, SGD 365, HKD 167, all 0 clicks. D22 (country pages first) stays the top priority.
+| # | Decision | Why | Measure | Judge on |
+|---|---|---|---|---|
+| 31 | Every guide gets a stock photo (Pixabay; Pexels has paused new keys), with an automatic quality filter and a daily A14 photo review | Owner's standard: articles must have photos; 104 of 105 guides done today after reviewing about 140 photos and rejecting about 50 | Photos on all guides, no face, brand or film-prop photo live | 19 Dec |
+| 32 | No extra deploys: photos and About page update go live tomorrow 12 PM (owner chose to wait) | Keep inside the $9 plan; 969 credits must last to 4 Jan (about 23 deploys plus traffic) | Credits at 2 PM daily | 18 Dec |
+| 33 | A06 and A07 brought under the protocol; A08 kept but turned into a measuring report that recommends (pausing it was refused by the platform) | One CEO log, no site: evidence | A07 run 13 Dec, A08 run 14 Dec use repo data only | 14 Dec |
+| 34 | Stop chasing live-site checks by agents; the CEO confirms the deploy and the live site daily at 2 PM in the browser | curl to our own domain is still refused in scheduled runs despite the allowlist; agents were wasting runs on it | No agent run spent on live checks | 19 Dec |
+| 35 | A41 and A32 keep their focus on USD, PHP, SGD, HKD: the four pages with the most impressions and zero clicks | 1,418 impressions, 0 clicks between them | Clicks on these four | 14 Dec (first measurement) |

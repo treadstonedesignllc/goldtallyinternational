@@ -30,3 +30,9 @@ Claude writes orders here, in the owner's chat and in the daily CEO review every
   done (this run): 2026-12-10T23:32Z latest.json still error 403 (checked 18:26Z; 23:05Z pull not yet run); one line under "Needs the owner"; worked from the snapshot (gsc-log run 3).
   done (this run): 2026-12-11T05:33Z latest.json still error 403 (checked 00:07Z); one line under "Needs the owner"; gsc-log run 4.
   done (this run): 2026-12-11T11:36Z latest.json still error 403 (checked 06:36Z; 11:05Z pull not yet run); one line under "Needs the owner"; gsc-log run 5.
+
+## Orders 2026-12-12 (CEO 2 PM session)
+1. Live checks: stop trying curl or fetch on www.goldtallyinternational.com. The CEO confirms deploys and the live site every day at 2 PM (decision 34). Tell every employee; close any task that only waits on a live check.
+2. Article photos: the "Article images" workflow runs daily 11:17 Dhaka (Pixabay). Writers add a search phrase to build/data/image_queries.json for each new guide (build/articles/README.md). A14 reviews new photos daily. Report the photo count in your report.
+3. Click focus until 14 Dec: USD (507 impressions), PHP (379), SGD (365), HKD (167), all 0 clicks. A41 and A32 work these first (decision 35). Snapshot: ops/data/gsc/snapshot-2026-12-12.md.
+4. Netlify: 969 credits left to 4 Jan, auto recharge off. One deploy a day only; nobody uses "[deploy now]".

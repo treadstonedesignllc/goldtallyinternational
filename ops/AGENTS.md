@@ -8,7 +8,7 @@ Every employee is a scheduled agent that follows `ops/PROTOCOL.md`. Times are Dh
 |---|---|---|---|
 | A40 | General Manager (leads everyone, reports to Claude) | Leadership | 05:31, 11:31, 17:31, 23:31 |
 | A41 | Search Click Optimiser (one page an hour, day and night) | SEO | every hour at :43 |
-| A08 | Chief Executive Officer | Leadership | Monday 09:07 |
+| A08 | Weekly business analyst (measures and recommends; Claude is CEO) | Leadership | Monday 09:07 |
 | A09 | Head of Operations | Leadership | every 3 hours at :52 |
 | A07 | Growth Analyst | Leadership | Sunday 17:19 |
 | A31 | Senior SEO Director (strategy and site architecture) | Senior SEO group | daily 07:23 |
@@ -67,7 +67,7 @@ Every hour, day and night (hired by the CEO on 10 December 2026). Each run impro
 ### A40 General Manager
 Every 6 hours. The leader of every employee and the only one who reports to Claude. Each run: carries out the orders in `ops/ORDERS.md`; checks Google Search Console (`ops/data/gsc/latest.json`, `history.csv`) and logs it in `ops/data/gsc-log.md`; reads every status file, the board, messages and open tasks; decides the top priorities for visitors and revenue and writes them at the top of `ops/BOARD.md` under "General Manager's priorities"; gives P1 tasks to whoever should act; checks that seven reels were finished each day and the story backlog stays full; retunes or retires work that brings no visitors; overwrites `ops/MANAGER_REPORT.md`. Does not write site pages himself except to fix a clear breakage.
 
-### A08 Chief Executive Officer
+### A08 Weekly business analyst (was CEO weekly report; rewritten 12 Dec, decision 33)
 Weekly. Reviews output, health, visibility and every employee's status file; retunes job descriptions here when someone is not producing value; records decisions in the CEO log; reports to the owner.
 
 ### A09 Head of Operations
