@@ -1,5 +1,5 @@
-guide("how-to-spot-fake-gold-bars", "How to spot fake gold bars and coins", "Spotting fake gold bars",
-      "How fake gold bars and coins are made, the checks you can do at home with a scale and ruler, the tests that catch tungsten fakes, and how to avoid them.",
+guide("how-to-spot-fake-gold-bars", "How to Spot Fake Gold Bars: Weight, Size and Tungsten Tests", "Spotting fake gold bars",
+      "How to spot a fake gold bar: weigh and measure it against the maker's figures, why tungsten fakes pass the magnet and water tests, and what dealers use.",
       "mark", 8, f'''
 <p><strong>The best protection against fake gold bars is where you buy: a mint, a bank or an established dealer.</strong> After that, weigh and measure the item and compare it with the maker's specification, check the packaging and marks, and have anything doubtful tested by a dealer with an electronic verifier or an assay. Common home tests such as magnets catch some fakes but miss the most dangerous ones, which use tungsten.</p>
 
@@ -15,12 +15,21 @@ guide("how-to-spot-fake-gold-bars", "How to spot fake gold bars and coins", "Spo
 {tbl(["Metal", "Density (g/cm³)", "Compared with gold"], [["Gold", "19.32", "100%"], ["Tungsten", "19.25", "99.6%"], ["Lead", "11.34", "59%"], ["Silver", "10.49", "54%"], ["Copper", "8.96", "46%"]], "Densities of gold and common fake metals")}
 <p>A brass or lead fake of the right size is far too light. A tungsten fake can be within a fraction of a percent, which is why weight alone cannot rule it out.</p>
 
+<h2>Same weight, different size</h2>
+<p>A forger who matches the weight has to make the bar bigger, unless the core is tungsten. This is what one troy ounce (31.10 g) of each metal takes up, worked out from the densities above.</p>
+{tbl(["1 troy ounce of", "Volume (cm³)", "Size compared with gold"], [["Gold", "1.61", "Same"], ["Tungsten", "1.62", "0.4% larger"], ["Lead", "2.74", "1.7 times"], ["Silver", "2.97", "1.8 times"], ["Copper", "3.47", "2.2 times"]], "Volume of 1 troy ounce of gold and common fake metals")}
+<p>A copper or lead bar of the right weight is far too thick or too long to match a refiner's published size, so a caliper catches it. A tungsten core changes the size by less than half a percent, well under what a ruler or caliper can show on a small bar.</p>
+
+<h2>The water test and its limit</h2>
+<p>The water (Archimedes) test measures density: weigh the bar in air, then hanging in water, and divide the weight in air by the weight it loses in water. Pure gold gives about 19.3. The LBMA notes that because density depends on what an alloy contains, this method is used for detecting counterfeit or under-karat gold. Lower karat gold and plated brass, copper or lead read clearly lower.</p>
+<p>It cannot separate gold from tungsten. A 1 oz gold bar loses about 1.61 g in water and the same weight of tungsten about 1.62 g, a difference of 0.006 g, below what a 0.01 g scale can read. Treat a pass as "not plated base metal", not as proof of gold.</p>
+
 <h2>Checks you can do yourself</h2>
 <ol>
 <li><strong>Weigh it</strong> on a scale accurate to 0.01 g and compare with the stated weight. Our <a href="/tools/gold-unit-converter/">unit converter</a> turns troy ounces or tola into grams.</li>
 <li><strong>Measure it</strong> with a digital caliper and compare length, width and thickness with the refiner's or mint's published specification. A fake of the right weight in a cheaper metal must be larger.</li>
 <li><strong>Inspect the marks.</strong> Compare fonts, logos, serial number format and finish with photos on the maker's website.</li>
-<li><strong>Check the packaging.</strong> Look for signs of tampering, wrong fonts, poor printing or a serial number that does not match the bar. Several refiners offer online or app based verification of their cards.</li>
+<li><strong>Check the packaging.</strong> Our guide on <a href="/guides/how-to-read-a-gold-assay-card/">how to read a gold assay card</a> shows what a genuine card states. Look for signs of tampering, wrong fonts, poor printing or a serial number that does not match the bar. Several refiners offer online or app based verification of their cards.</li>
 <li><strong>Use a magnet.</strong> Gold is not magnetic. If the item sticks, it is not solid gold. A magnet will not detect tungsten, which is not magnetic either. Our <a href="/guides/magnet-test-for-gold/">magnet test for gold</a> guide explains what the test proves and what it misses.</li>
 </ol>
 
@@ -37,7 +46,7 @@ guide("how-to-spot-fake-gold-bars", "How to spot fake gold bars and coins", "Spo
 <li>A price below the spot value of the gold. No genuine seller can sell gold below its metal value for long.</li>
 <li>Sellers on marketplaces, social media or in person with no business address or history.</li>
 <li>Pressure to pay quickly, in cash, by gift card or in cryptocurrency.</li>
-<li>Bars from refiners you cannot find on the LBMA Good Delivery list or on official websites.</li>
+<li>Bars from refiners you cannot find on official websites or on the <a href="https://www.lbma.org.uk/good-delivery/gold-current-list" rel="noopener">LBMA Good Delivery list</a> of accredited refiners.</li>
 <li>Refusal to let you inspect, weigh or test the item.</li>
 </ul>
 <p>Check today's spot value on the <a href="/gold-price/24k/">24K gold price</a> page. Any quote under it is a red flag.</p>
@@ -53,7 +62,10 @@ guide("how-to-spot-fake-gold-bars", "How to spot fake gold bars and coins", "Spo
       faqs=[("Can a magnet detect fake gold?", "A magnet catches fakes made with magnetic metals such as steel, but not tungsten, lead, copper or brass, which are not magnetic."),
             ("Why are fake gold bars made with tungsten?", "Tungsten's density is almost the same as gold's, so a tungsten core wrapped in gold can have the right weight and size."),
             ("Does an XRF test detect tungsten filled bars?", "Not reliably. XRF reads the surface, so a thick gold layer can hide a core. Conductivity verifiers or ultrasound are used to check inside."),
+            ("Does the water test prove a gold bar is real?", "No. It shows the density, which catches plated brass, copper or lead and lower karat gold, but tungsten is so close to gold that a 1 oz bar differs by only about 0.006 g in water."),
             ("Is a gold bar in a sealed card always genuine?", "Not always. Cards can be copied. Buy from reputable sellers and use the refiner's verification service where one exists.")],
       tools=[("/tools/gold-unit-converter/", "Unit Converter"), ("/gold-price/24k/", "24K gold price today"), ("/tools/karat-purity-converter/", "Karat and Purity Converter")],
       keyfigs=[("Gold density", "19.32 g/cm³"), ("Tungsten density", "19.25 g/cm³"), ("Below spot price", "Red flag")],
-      date="2026-12-06", cat="howto")
+      sources=[("LBMA: Density of gold (19.32 g/cm³ at room temperature; density used for detecting counterfeit or under-title gold)", "https://www.lbma.org.uk/wonders-of-gold/items/density-of-gold"),
+               ("LBMA: Good Delivery current list of accredited gold refiners", "https://www.lbma.org.uk/good-delivery/gold-current-list")],
+      updated="2026-12-12", date="2026-12-06", cat="howto")
