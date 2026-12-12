@@ -8,6 +8,30 @@ _q = [
 ]
 _mrows = [[n, money(v), f"{v / _mgv * 100:.1f}%", money(v / _mw)] for n, v in _q]
 
+
+def _mc_dated():
+    """Dated making charge example (A41, queue row 37) from the reference spot price; plain fallback without it."""
+    from registry import ref_has, ref_karat_g, money_ref, REF
+    if not ref_has("INR"):
+        return ('For today\'s gold value, see the live <a href="/gold-price/22k/">22K gold price</a> per gram in your currency.')
+    when = REF["updated"].strftime("%d %B %Y").lstrip("0")
+    v = 10 * ref_karat_g(22)
+    return (f'At the last reported spot price of {money_ref(REF["oz"], "USD", 0)} an ounce ({when}), the gold in 10 g of 22K is worth about '
+            f'{money_ref(v, "INR", 0)} ({money_ref(v)}) before any shop margin, so a 12% making charge on it adds {money_ref(v * 0.12, "INR", 0)} '
+            f'({money_ref(v * 0.12)}) before tax. Shop rates differ from this melt value; see the live <a href="/gold-price/22k/">22K gold price</a> '
+            'and the <a href="/gold-price/inr/">gold rate in India today</a>.')
+
+
+def _mc_faq_10g():
+    from registry import ref_has, ref_karat_g, money_ref, REF
+    base = ("Multiply the gold value of the 10 g by the making percentage, or multiply 10 by the charge per gram, then add tax. ")
+    if not ref_has("INR"):
+        return base + "At 12% making, the charge is 12% of what the 10 g of gold costs at the shop's rate that day."
+    when = REF["updated"].strftime("%d %B %Y").lstrip("0")
+    v = 10 * ref_karat_g(22)
+    return base + (f"Using the spot price of {when}, 10 g of 22K holds about {money_ref(v, 'INR', 0)} of gold, so 12% making is about "
+                   f"{money_ref(v * 0.12, 'INR', 0)}, and India's 3% GST then applies to the whole bill. The shop's own 22K rate sets the real figure.")
+
 _mp = 0.12
 _mf = [
     ["Percentage of gold value", "Weight × rate × making %", f"20 g × {money(g(22))} × 12% = {money(_mgv * _mp)}"],
@@ -16,10 +40,11 @@ _mf = [
     ["Wastage plus labour", "(Weight × wastage % × rate) + labour", f"(20 g × 8% × {money(g(22))}) + (20 g × {money(4.0)}) = {money(_mgv * 0.08 + _mw * 4.0)}"],
 ]
 
-guide("gold-making-charges-explained", "Gold making charges: how to calculate and compare", "Making charges",
-      "How to calculate gold making charges: the four ways jewellers quote them, the formula for each, how wastage and tax are added, and how to compare quotes.",
+guide("gold-making-charges-explained", "How to Calculate Gold Making Charges: Formula, GST, Wastage", "Making charges",
+      "How to calculate making charges on gold: the formula for percentage, per gram, flat and wastage quotes, a dated 22K example, and how GST or VAT is added.",
       "bill", 8, EX + f'''
 <p><strong>The making charge is what a jeweller charges for turning gold into a piece of jewellery.</strong> It covers design, labour, finishing and the jeweller's margin, and it is added on top of the value of the gold. To calculate it, multiply the gold value (weight × the day's rate for the karat) by the making percentage, or multiply the weight by the charge per gram. To compare shops, convert every quote into one figure: a percentage of the gold value, or an amount per gram.</p>
+<p>{_mc_dated()}</p>
 <p><strong>Price of a piece = (weight × gold rate) + making charge + stones + tax.</strong></p>
 
 <h2>What you pay for in a piece of jewellery</h2>
@@ -80,6 +105,7 @@ guide("gold-making-charges-explained", "Gold making charges: how to calculate an
 <li>What will you deduct if I exchange or sell this piece back to you?</li>
 </ul>''',
       faqs=[("How do I calculate making charges on gold?", "For a percentage quote, multiply the gold value (weight × the day's rate for the karat) by the percentage. For a per gram quote, multiply the weight by the charge per gram. Add wastage, if any, as extra weight at the gold rate, then add tax."),
+            ("How much is the making charge on 10 grams of 22K gold?", _mc_faq_10g()),
             ("What is a normal making charge for gold jewellery?", "It depends on the design, weight and shop. Plain machine made pieces carry low charges and handmade or branded pieces carry higher ones. Compare quotes as a percentage of the gold value."),
             ("Is the making charge refunded when I sell gold?", "No. Buyers pay for the gold content only, so the making charge is not recovered when you sell."),
             ("What is wastage in gold jewellery?", "Some jewellers add a wastage percentage, charged at the gold rate, to cover gold said to be lost in making the piece. It works like extra weight on the bill."),
@@ -88,7 +114,7 @@ guide("gold-making-charges-explained", "Gold making charges: how to calculate an
             ("Do gold coins and bars have making charges?", "They carry a premium over the gold value instead, which is usually much smaller than the making charge on jewellery.")],
       tools=[("/tools/jewellery-price-calculator/", "Jewellery Price Calculator"), ("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/gold-price/22k/", "22K gold price today")],
       keyfigs=[("UAE VAT", "5% of full price"), ("India GST", "3% of full price"), ("Making charge", "Not paid back on sale")],
-      date="2026-12-06", updated="2026-12-10",
+      date="2026-12-06", updated="2026-12-12",
       sources=[("Central Board of Excise and Customs: GST sectoral FAQ, Gems and Jewellery (Q7, 3% on total value; Q8, 5% on job charges)", "https://gstcouncil.gov.in/sites/default/files/2024-02/sectoral-fq-gems-jewellery.pdf"),
                ("Business Standard (PTI), 4 September 2025: GST rate for jewellery unchanged at 3%", "https://www.business-standard.com/industry/news/gst-rate-for-jewellery-unchanged-at-3-pc-but-industry-sees-indirect-gains-125090401225_1.html"),
                ("The Daily Star, 30 June 2026: Govt fixes flat VAT on gold, diamonds, silver", "https://www.thedailystar.net/business/news/govt-fixes-flat-vat-gold-diamonds-silver-4212521"),

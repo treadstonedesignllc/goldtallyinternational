@@ -49,7 +49,7 @@ Rows 27 to 48 are real rows from ops/data/gsc/full-2026-12-11.md: the eight coun
 | 34 | /tools/gold-unit-converter/ | full read 11 Dec (data to 9 Dec): 91 impressions, position 36.5 | 2026-12-11 A41: title "Gold Unit Converter: Grams to Troy Ounces, Tola and Tael" |  | Old title promised vori, which the tool does not convert (fixed) |
 | 35 | /guides/gold-hallmarks-explained/ | full read 11 Dec (data to 9 Dec): 54 impressions, position 36.9 | 2026-12-12 A41: title "Gold Stamps and Hallmarks: What 585, 750, 916 and 999 Mean" |  | 925 on gold-coloured pieces added (silver, not gold) |
 | 36 | /gold-price/21k/ | full read 11 Dec (data to 9 Dec): 33 impressions, position 34.0 | 2026-12-12 A41: title "21K Gold Price Today: Saudi Gold Rate per Gram and Tola" |  | Do not repeat the 21K guide's title wording (row 5) |
-| 37 | /guides/gold-making-charges-explained/ | full read 11 Dec (data to 9 Dec): 28 impressions, position 30.4 |  | A41 until 03:50 |  |
+| 37 | /guides/gold-making-charges-explained/ | full read 11 Dec (data to 9 Dec): 28 impressions, position 30.4 | 2026-12-12 A41: title "How to Calculate Gold Making Charges: Formula, GST, Wastage" |  |  |
 | 38 | /guides/how-much-is-a-14k-gold-chain-worth/ | full read 11 Dec (data to 9 Dec): 24 impressions, position 21.5; '14k gold chain price per gram' 8.5 |  |  |  |
 | 39 | /guides/gold-facts-and-figures/ | full read 11 Dec (data to 9 Dec): 22 impressions, position 33.1 |  |  |  |
 | 40 | /gold-price/nok/ | full read 11 Dec (data to 9 Dec): 16 impressions, position 22.5; 'gold rate today' 3 impr |  |  |  |
