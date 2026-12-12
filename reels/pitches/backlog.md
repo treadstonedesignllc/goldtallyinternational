@@ -41,7 +41,7 @@ Builders and A36: take the highest unused pitch, mark it `USED <date> slot <N>` 
 - Sources: https://www.monash.edu/science/news-events/news/2024/electricity-generated-by-earthquakes-might-be-the-secret-behind-giant-gold-nuggets ; https://www.nationalgeographic.com/science/article/gold-nugget-earthquake-electricity ; https://eos.org/articles/earthquakes-may-lace-quartz-veins-with-gold
 - Visuals: screen shake with a seismograph line on "earthquakes"; quartz crystal sparking; gold specks snapping onto a nugget that grows on "electrode".
 
-### 6. The Inca king's room of gold (added 2026-12-11)
+### 6. The Inca king's room of gold (added 2026-12-11) DRAFTED reels/drafts/2026-12-12-inca-room-of-gold.json
 - Hook: A captive king offered a room full of gold for freedom.
 - Learns: Captured by Pizarro in November 1532, the Inca ruler Atahualpa promised to fill a room with gold as high as a man could reach, and twice over with silver. The treasure was delivered and melted down: well over six tonnes of 22 karat gold by National Geographic's count.
 - Twist: He paid, and the Spanish executed him anyway in 1533. Centuries of Inca craftsmanship became bars.

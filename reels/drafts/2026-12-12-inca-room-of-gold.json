@@ -1,0 +1,177 @@
+{
+ "id": "draft-2026-12-12-inca-room-of-gold",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "music": "drive",
+ "title": "The king who paid a room full of gold",
+ "lesson": "Captured by Francisco Pizarro at Cajamarca in November 1532, the Inca ruler Atahualpa promised to fill a room with gold as high as he could reach, and twice over with silver. His people delivered roughly six tonnes of 22 karat gold, which the Spanish melted into bars; they executed him anyway in 1533, and very little of that Inca goldwork survives.",
+ "surprise": "Atahualpa kept his side of the deal and was executed anyway, and centuries of Inca gold art were melted into plain bars in about a month.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "temple",
+   "camera": "punch",
+   "title": "A captive king offered a room full of gold.",
+   "highlight": [
+    "room",
+    "gold."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "visual_note": "An empty stone room behind Tally; on 'gold' it floods with golden objects in one fast pour.",
+   "say": "A captured king once promised to fill a whole room with gold, just to go free."
+  },
+  {
+   "type": "story",
+   "setting": "temple",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "Did he really pay? And where did all that gold end up? Let's go to Peru."
+  },
+  {
+   "type": "statement",
+   "kicker": "Cajamarca, Peru, November 1532",
+   "text": "Pizarro captures Atahualpa, ruler of the Inca Empire.",
+   "highlight": [
+    "Atahualpa,"
+   ],
+   "source": "National Geographic",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "visual_note": "New visual: a map of South America zooms into the Andes; a pin drops on Cajamarca on '1532'.",
+   "say": "November 1532. In the mountain town of Cajamarca, Spanish conquistador Francisco Pizarro captures Atahualpa, ruler of the Inca Empire."
+  },
+  {
+   "type": "statement",
+   "kicker": "The deal",
+   "text": "Gold up to his reach. Silver, twice over.",
+   "highlight": [
+    "reach.",
+    "twice"
+   ],
+   "source": "PBS Conquistadors; World History Encyclopedia",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "visual_note": "New visual: a stone room about seven metres long; a hand reaches up and a red line is drawn high on the wall on 'reached'; a '2x' silver tag pops on 'twice'.",
+   "say": "Atahualpa reached up high and made a deal: gold to that line, across a room about seven metres long. And twice that in silver."
+  },
+  {
+   "type": "story",
+   "setting": "temple",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "happy",
+     "pose": "explain"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "visual_note": "New visual: carriers stream in from the edges; vases, golden animals and a fountain stack up toward the red line on 'piled'.",
+   "say": "Week after week, gold arrived from across the empire. Vases, golden animals, even a fountain, piled up."
+  },
+  {
+   "type": "number",
+   "label": "Gold handed over, by one count",
+   "value": 6,
+   "suffix": " tonnes",
+   "sub": "of 22 karat gold, plus silver.",
+   "cue": "six",
+   "sub_after": true,
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "say": "By one count, that came to about six tonnes of 22 karat gold. He had paid."
+  },
+  {
+   "type": "statement",
+   "kicker": "The twist",
+   "text": "He paid. They executed him anyway.",
+   "highlight": [
+    "anyway."
+   ],
+   "riser": true,
+   "source": "National Geographic; World History Encyclopedia",
+   "with": {
+    "who": "tally",
+    "expr": "sad",
+    "pose": "shrug"
+   },
+   "visual_note": "Calm and respectful: the room's light dims and the year '1533' fades in on 'executed'. No violence on screen.",
+   "say": "But here's the twist. The Spanish executed him anyway, in 1533."
+  },
+  {
+   "type": "story",
+   "setting": "vault",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "explain",
+     "emote": "idea"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "visual_note": "New visual: golden objects slide into a glowing furnace and come out as identical plain bars on 'melted'; a calendar flips about 30 pages.",
+   "say": "Then they melted the treasure into plain bars. It took about a month. Centuries of Inca art, gone."
+  },
+  {
+   "type": "end",
+   "line": "Most Inca gold became bars",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "visual_note": "Before the sign-off, a short beat on the same card: a small stone building labelled 'Ransom Room, Cajamarca' glows behind Tally.",
+   "say": "That's why so little Inca gold art survives. The room still stands in Cajamarca. I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "In November 1532, Francisco Pizarro captured the Inca ruler Atahualpa at Cajamarca, in the Andes of Peru. To go free, Atahualpa promised to fill a room with gold as high as he could reach, and twice over with silver. Gold came in from across the empire: by one count about six tonnes of 22 karat gold. The Spanish executed him anyway in 1533, and melted the treasure into bars in about a month, so very few of those Inca pieces survive. The Ransom Room still stands in Cajamarca.",
+ "hashtags": [
+  "#gold",
+  "#history",
+  "#inca",
+  "#peru",
+  "#didyouknow",
+  "#goldfacts"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-inca-room",
+ "sources": [
+  "National Geographic, How Spain's lust for gold doomed the Inca Empire: Atahualpa taken prisoner on November 16, 1532 at Cajamarca; promised to fill a room 'to the height of a man with his arms stretched above his head' with gold, and twice that volume in silver; 'Atahualpa's treasure amounted to 221,089 ounces of 22-karat gold, well over six tons' (another estimate: more than 13,000 pounds of 22.5 carat gold); melting ordered June 17, total recorded July 17, 1533; executed July 26, 1533. https://www.nationalgeographic.com/history/history-magazine/article/inca-empire-gold-spain-pizarro-atahualpa-treasure",
+  "World History Encyclopedia, Pizarro and Atahualpa: The Curse of the Lost Inca Gold (Bill Yates, 2014): captured November 1532; room 24 ft by 18 ft, 8 ft high, gold, and twice that amount in silver; executed August 29, 1533. https://www.worldhistory.org/article/704/pizarro-and-atahualpa-the-curse-of-the-lost-inca-g/",
+  "PBS, Conquistadors, The Conquest of the Incas: chroniclers give the room as 22 by 17 ft (Jerez) up to 30 by 35 ft; gold stacked a little more than eight feet high; 'It took a month for Pizarro's men to melt it down', 'remarkably few of these items survive today'. https://www.pbs.org/conquistadors/pizarro/pizarro_h02.html",
+  "Wikipedia, Ransom Room: the room 6.70 m by 5.18 m, reach line 2.75 m; the gold melted into standard ingots; the royal fifth included vases, imitations of plants and animals, and a fountain; El Cuarto del Rescate is a small building in Cajamarca, Peru. https://en.wikipedia.org/wiki/Ransom_Room"
+ ],
+ "notes": "All four sources opened this run (search first, then open). Conflicts: execution date (NatGeo 26 July 1533; WHE and Wikipedia 29 August 1533), so the script says only '1533'. Collection time 40 days (NatGeo) vs two months (WHE, Wikipedia), so 'week after week'. Room size varies by chronicler (about 6.1 to 7.3 m long in Jerez, Wikipedia and WHE; Hernando Pizarro larger), so 'about seven metres long'. Gold weight: NatGeo's 221,089 oz is about 6.9 t and its 13,000 lb about 5.9 t, so 'about six tonnes, by one count'. Silver total not given in tonnes, so no silver figure. Vases, golden animals and a fountain come from Wikipedia's list of the royal fifth. Keep the execution beat calm: no method on screen or in the voice. Pitch source PBS kept; Wikipedia added for the room."
+}
