@@ -20,3 +20,4 @@
 - El Dorado was never a city (23.json, delivered 2026-12-11 slot 6)
 - The bath that caught a fake gold crown (24.json, delivered 2026-12-11 slot 7)
 - Almost all of Earth's gold is out of reach (25.json, delivered 2026-12-12 slot 1)
+- IN PROGRESS 2026-12-12 slot 2: Earthquakes may grow gold nuggets (26.json)

@@ -34,7 +34,7 @@ Builders and A36: take the highest unused pitch, mark it `USED <date> slot <N>` 
 - Sources: https://discovermagazine.com/planet-earth/earths-inner-fort-knox ; https://www.livescience.com/planet-earth/earths-core-is-leaking-gold-study-finds ; https://www.popsci.com/environment/earth-core-leaking-gold/
 - Visuals: cutaway Earth with gold sinking into the core on "sank"; the planet's surface wrapped in a knee-deep gold layer with Tally wading; a volcano puffing gold sparkles on "leaking".
 
-### 5. Earthquakes make gold nuggets (added 2026-12-11)
+### 5. Earthquakes make gold nuggets (added 2026-12-11) USED 2026-12-12 slot 2
 - Hook: Earthquakes may build gold nuggets with electricity.
 - Learns: Quartz makes a voltage when squeezed. Monash University geologists shook quartz in a gold-bearing fluid and gold came out of the solution onto the crystal (Nature Geoscience, 2024).
 - Twist: New gold grew on gold already there, like a battery with gold as the electrode, which may explain why big nuggets sit in quartz veins.
