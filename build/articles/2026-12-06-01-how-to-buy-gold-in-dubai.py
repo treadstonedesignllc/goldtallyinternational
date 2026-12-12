@@ -6,10 +6,29 @@ for _w in (5, 10, 20, 50):
     _vat = (_gv + _mk) * 0.05
     _rows.append([f"{_w} g", money(_gv, "AED"), money(_mk, "AED"), money(_vat, "AED"), money(_gv + _mk + _vat, "AED")])
 
-guide("how-to-buy-gold-in-dubai", "How to buy gold in Dubai: rates, making charges and VAT", "Buying gold in Dubai",
-      "How Dubai gold is priced, what the daily rate board means, how making charges and 5% VAT are added, and how visitors claim the VAT back at departure.",
+
+def _dubai_dated(faq=False):
+    """Dated per gram answer in dirhams (A41, queue row 47) from the reference spot price; plain fallback without it."""
+    from registry import REF, ref_has, ref_karat_g, money_ref
+    if not ref_has("AED"):
+        return ("Today's dirham rate for each karat is on our live <a href=\"/gold-price/aed/\">gold rate in Dubai</a> page." if not faq
+                else "The live gold rate in Dubai page on this site converts the current world price into dirhams per gram for 24K, 22K, 21K and 18K.")
+    when = REF["updated"].strftime("%d %B %Y").lstrip("0")
+    k24, k22, k21, k18 = (money_ref(ref_karat_g(k), "AED", 2) for k in (24, 22, 21, 18))
+    if faq:
+        return (f"At the last reported world price ({when}), the gold in 22K is worth about {k22} per gram and 24K about {k24}. "
+                "Shop boards follow the Dubai Jewellery Group's daily rate, which tracks the same world price, so expect a figure close to this. "
+                "Making charges and 5% VAT are added on top.")
+    return (f'<strong>At the last reported world price ({when}), gold is worth about {k24} per gram for 24K, {k22} for 22K, '
+            f'{k21} for 21K and {k18} for 18K.</strong> The daily board rate in Dubai shops tracks the same world price, so it will be close to '
+            'these figures; the live <a href="/gold-price/aed/">gold rate in Dubai</a> page updates them as the price moves.')
+
+
+guide("how-to-buy-gold-in-dubai", "How to Buy Gold in Dubai: Rate per Gram, Making Charge, VAT", "Buying gold in Dubai",
+      "Buying gold in Dubai: the dated 24K to 18K rate per gram in AED, how the bill adds making charges and 5% VAT, and how tourists get the VAT back.",
       "dubai", 9, EX + f'''
 <p>Gold jewellery in Dubai is sold by weight. The price of a piece is its weight in grams multiplied by the day's rate for its karat, plus a making charge, plus 5% VAT. Visitors who leave the UAE with the goods can usually claim most of that VAT back. Knowing those three parts lets you compare shops in minutes and check any bill before you pay.</p>
+<p>{_dubai_dated()}</p>
 
 <h2>Where the daily rate comes from</h2>
 <p>Most jewellers in Dubai display the same daily rates. They come from the Dubai Jewellery Group (often called the Dubai Gold and Jewellery Group), the industry body for the city's gold trade, which publishes suggested retail rates per gram for 24K, 22K, 21K and 18K gold. It added a 14K rate on 29 November 2025, Khaleej Times reported. The rates follow the international gold price and the dirham, which is pegged to the US dollar, so they move during the day when the world price moves.</p>
@@ -25,7 +44,7 @@ guide("how-to-buy-gold-in-dubai", "How to buy gold in Dubai: rates, making charg
 <p>A lower karat is not lower quality. It contains less gold per gram, so it costs less per gram and is harder wearing. The <a href="/tools/karat-purity-converter/">karat and purity converter</a> shows how much pure gold any karat holds.</p>
 
 <h2>How making charges work</h2>
-<p>The making charge pays for design and labour. In Dubai it is usually quoted per gram for plain gold, and as a fixed amount or a percentage for detailed or gem set pieces. It is the part of the price most open to negotiation, and it varies widely between a simple chain and a handmade necklace. Our guide to <a href="/guides/gold-making-charges-explained/">making charges</a> explains how to turn any quote into a figure you can compare.</p>
+<p>The making charge pays for design and labour. In Dubai it is usually quoted per gram for plain gold, and as a fixed amount or a percentage for detailed or gem set pieces. It is the part of the price most open to negotiation, and it varies widely between a simple chain and a handmade necklace. Our guide to <a href="/guides/how-jewellery-prices-are-calculated/">how jewellery prices are calculated</a> shows the full bill line by line, and our guide to <a href="/guides/gold-making-charges-explained/">making charges</a> explains how to turn any quote into a figure you can compare.</p>
 
 <h2>VAT on gold in the UAE</h2>
 <p>The UAE has charged VAT at 5% since 1 January 2018. For jewellery, VAT applies to the whole price of the piece, including the making charge. Investment precious metals are zero rated: under Article 36 of the VAT Executive Regulation (Cabinet Decision No. 52 of 2017), that means gold, silver or platinum of 99% purity or more in a form traded in global bullion markets, so most bars and many bullion coins carry no VAT. Check the invoice: it should show the weight, karat, rate, making charge, VAT and the shop's tax registration number (TRN).</p>
@@ -63,13 +82,15 @@ guide("how-to-buy-gold-in-dubai", "How to buy gold in Dubai: rates, making charg
 
 <h2>Is it cheaper than at home?</h2>
 <p>Often, but not always. Dubai's rates sit close to the world price, VAT is low and refundable for visitors, and making charges are competitive. Your home country may add import duty when you return, and allowances differ by country. The <a href="/tools/dubai-vs-home-gold-price/">Dubai vs home calculator</a> compares the full cost, and our guide <a href="/guides/is-gold-cheaper-in-dubai/">Is gold cheaper in Dubai?</a> explains the duty side. Check your own customs rules before you buy; our guide to <a href="/guides/dubai-gold-customs-allowance/">how much gold you can take from Dubai</a> covers the UAE declaration rule and the home allowances of common destinations, and <a href="/guides/how-to-declare-gold-at-customs/">how to declare gold at the airport</a> walks through the red and green channels. Rates are the same across the emirates; for local markets see the <a href="/guides/gold-rate-in-abu-dhabi-today/">gold rate in Abu Dhabi</a> and the <a href="/guides/gold-rate-in-sharjah-today/">gold rate in Sharjah</a>. Buying in Egypt instead? See <a href="/guides/how-to-buy-gold-in-egypt/">how to buy gold in Egypt</a>.</p>''',
-      faqs=[("Who sets the gold rate in Dubai?", "Most shops display the suggested daily retail rates published by the Dubai Jewellery Group, which follow the international gold price and the dirham's peg to the US dollar."),
+      faqs=[("How much is 22K gold per gram in Dubai today?", _dubai_dated(faq=True)),
+            ("Who sets the gold rate in Dubai?", "Most shops display the suggested daily retail rates published by the Dubai Jewellery Group, which follow the international gold price and the dirham's peg to the US dollar."),
             ("Is there VAT on gold jewellery in Dubai?", "Yes. Jewellery is charged 5% VAT on its full price, including the making charge. Investment gold of 99% purity or more in a bullion form is zero rated."),
             ("Can tourists get the VAT back on gold?", "Yes, through the Tourist Refund Scheme run by the Federal Tax Authority and Planet, at participating shops, on purchases of at least AED 250 before VAT. You validate the purchase within 90 days when you leave, and the FTA deducts 13% of the VAT plus AED 3.60 per transaction."),
-            ("Are making charges negotiable in Dubai?", "The gold rate is fixed for the day, but making charges vary by shop and design and are often open to negotiation.")],
+            ("Are making charges negotiable in Dubai?", "The gold rate is fixed for the day, but making charges vary by shop and design and are often open to negotiation."),
+            ("How can I tell Dubai gold is real?", "Look for the karat or fineness stamp (999, 916, 875, 750 or 585), watch the piece being weighed, and ask for a tax invoice that shows the weight, karat, rate, making charge, VAT and the shop's TRN. Keep the invoice: you need it for the VAT refund and if you sell the piece later.")],
       tools=[("/tools/jewellery-price-calculator/", "Jewellery Price Calculator"), ("/tools/dubai-vs-home-gold-price/", "Dubai vs Home"), ("/gold-price/aed/", "Gold rate in Dubai today")],
       keyfigs=[("UAE VAT", "5%"), ("Tourist refund minimum", "AED 250 before VAT"), ("22K purity", "91.67%")],
-      date="2026-12-06", updated="2026-12-10",
+      date="2026-12-06", updated="2026-12-12",
       sources=[("Federal Tax Authority: VAT refund for tourists", "https://tax.gov.ae/en/services/tourist.vat.refunds.aspx"),
                ("UAE Government portal: VAT refund for tourists", "https://u.ae/en/information-and-services/finance-and-investment/taxation/vat/tax-refund-for-tourists"),
                ("Ministry of Finance: Cabinet Decision No. 52 of 2017 on the Executive Regulation of the VAT Decree-Law, with amendments (Article 36)", "https://mof.gov.ae/wp-content/uploads/2026/10/Cabinet-Decision-No.-52-of-2017-of-the-Executive-Regulation-of-Federal-Decree-Law-No-8-of-2017-and-its-amendments_En.pdf"),
