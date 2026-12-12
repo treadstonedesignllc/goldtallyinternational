@@ -63,6 +63,7 @@ Rows 27 to 48 are real rows from ops/data/gsc/full-2026-12-11.md: the eight coun
 | 48 | /guides/how-jewellery-prices-are-calculated/ | full read 11 Dec (data to 9 Dec): 9 impressions, position 13.9 | 2026-12-12 A41: title "How Gold Jewellery Price Is Calculated: Formula and Example" |  | Formula as the first line, dated 10 g 22K bill, India 3% GST stated; sources not added (fetch refused this run) |
 | 49 | /gold-price/9k/ | full read 11 Dec (data to 9 Dec): 39 impressions, position 44.8 (no row was due; random indexed page, A41) | 2026-12-12 A41: title "9ct Gold Price per Gram Today: 9K (375) in GBP, AUD, USD" |  | Error fixed: FAQ answered "Is 9ct gold worth selling?" with "Yes" (advice to sell); replaced with a neutral buyer-offer FAQ |
 | 50 | /gold-price/eur/ | random indexed page (no row due): 75 impressions, position 40.1, 0 clicks (full-2026-12-11) | 2026-12-12 A41: title "Gold Price Today in Euros: 24K, 18K, 14K per Gram (EUR)" |  | dated answer-first lede, Article 344 investment gold definition sourced, 2026 EU coin list linked |
+| 51 | /gold-price/aud/ | most impressions without a queue row (task 202612121735): 63 impressions, position 70.0, 0 clicks (full-2026-12-11); Australia 104 impressions, position 52.3 | | A41 until 18:50 | |
 
 ## Title and description audit for queue rows (A19, 2026-12-11, task 202612101734)
 Measured on the built pages. A41 decides; A19 has not edited any queue row's title or description.
