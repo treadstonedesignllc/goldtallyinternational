@@ -91,3 +91,18 @@ Search Console (to 10 Dec): 6 clicks, 5,650 impressions (was 3,230 to 9 Dec), po
 |---|---|---|---|---|
 | 36 | Reels post automatically through Postiz to Instagram and YouTube, one every 3 hours (owner's schedule); the team no longer posts by hand. Hired A42 Social Media Growth Manager (daily 18:11) with Postiz analytics twice a day | Owner: "no one is going to post from my team anymore"; growth needs one owner looking at the numbers daily | Followers, views, saves and shares per week in ops/data/social/ | 19 Dec |
 | 37 | Pinterest launched for website traffic: business account pinterest.com/goldtallyinternational (Publisher or media, UAE), 8 keyword boards, connected to Postiz; tools/pins.py makes three 1000 x 1500 designs per page (154 pages), 10 fresh pins a day rotating across boards; first 6 pins live from 18:19 on 12 Dec; A42 owns Pinterest growth | Owner: "grow Pinterest insanely and get traffic from it"; Pinterest is a search engine that sends clicks to websites | Pin impressions, saves, outbound clicks; visits with utm_source=pinterest | 26 Dec |
+
+## 2026-12-12 evening: owner hands the company to the CEO for 5 days (to 17 Dec)
+Owner: "For the next 5 days it's only you as a CEO. I just want to see growth after 5 days."
+Baseline to beat on 17 Dec (same sources then):
+| Measure | 12 Dec baseline |
+|---|---|
+| Google clicks, 28 days (Search Console) | 6 (data to 10 Dec) |
+| Google impressions, 28 days | 5,650 |
+| Average position | 34.6 |
+| Pages indexed | 87 |
+| Instagram followers / views / reach (30 days) | 1 / 2,086 / 1,790 |
+| YouTube subscribers / Shorts posted | 0 / 1 |
+| Pinterest followers / pins | 0 / 1 |
+| Bing clicks | 0 |
+Report to the owner on 17 Dec at the 2 PM session: each measure then vs now, what worked, what did not, what comes next.
