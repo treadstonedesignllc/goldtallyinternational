@@ -59,7 +59,7 @@ Rows 27 to 48 are real rows from ops/data/gsc/full-2026-12-11.md: the eight coun
 | 44 | /tools/gold-savings-planner/ | full read 11 Dec (data to 9 Dec): 14 impressions, position 14.9 | 2026-12-12 A41: title "Gold Savings Plan Calculator: How Much to Save Each Month" |  | Dated answer-first lede (100 g 22K over 12 and 24 months), common goals table, savings plan guide linked |
 | 45 | /guides/how-to-spot-fake-gold-bars/ | full read 11 Dec (data to 9 Dec): 13 impressions, position 20.6 | 2026-12-12 A41: title "How to Spot Fake Gold Bars: Weight, Size and Tungsten Tests" |  | Same-weight volume table and water test limit (tungsten 0.006 g per oz), 2 LBMA sources |
 | 46 | /tools/karat-purity-converter/ | full read 11 Dec (data to 9 Dec): 12 impressions, position 37.8 | 2026-12-12 A41: title "Gold Karat to Percentage Converter: Purity, Hallmark, Value" |  | Grade table server-rendered at the reference price; 20K and 23K section with BIS and Hallmarking Act sources; karat chart guide linked |
-| 47 | /guides/how-to-buy-gold-in-dubai/ | full read 11 Dec (data to 9 Dec): 10 impressions, position 12.7 |  ||  |  |
+| 47 | /guides/how-to-buy-gold-in-dubai/ | full read 11 Dec (data to 9 Dec): 10 impressions, position 12.7 |  | A41 until 13:50 |  |
 | 48 | /guides/how-jewellery-prices-are-calculated/ | full read 11 Dec (data to 9 Dec): 9 impressions, position 13.9 |  |  |  |
 
 ## Title and description audit for queue rows (A19, 2026-12-11, task 202612101734)
