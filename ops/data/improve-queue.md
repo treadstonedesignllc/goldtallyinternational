@@ -61,6 +61,7 @@ Rows 27 to 48 are real rows from ops/data/gsc/full-2026-12-11.md: the eight coun
 | 46 | /tools/karat-purity-converter/ | full read 11 Dec (data to 9 Dec): 12 impressions, position 37.8 | 2026-12-12 A41: title "Gold Karat to Percentage Converter: Purity, Hallmark, Value" |  | Grade table server-rendered at the reference price; 20K and 23K section with BIS and Hallmarking Act sources; karat chart guide linked |
 | 47 | /guides/how-to-buy-gold-in-dubai/ | full read 11 Dec (data to 9 Dec): 10 impressions, position 12.7 | 2026-12-12 A41: title "How to Buy Gold in Dubai: Rate per Gram, Making Charge, VAT" |  | Dated 24K to 18K per gram in AED lede and FAQ; "is Dubai gold real" FAQ (A15 Tripadvisor question) |
 | 48 | /guides/how-jewellery-prices-are-calculated/ | full read 11 Dec (data to 9 Dec): 9 impressions, position 13.9 | 2026-12-12 A41: title "How Gold Jewellery Price Is Calculated: Formula and Example" |  | Formula as the first line, dated 10 g 22K bill, India 3% GST stated; sources not added (fetch refused this run) |
+| 49 | /gold-price/9k/ | full read 11 Dec (data to 9 Dec): 39 impressions, position 44.8 (no row was due; random indexed page, A41) | 2026-12-12 A41: title "9ct Gold Price per Gram Today: 9K (375) in GBP, AUD, USD" |  | Error fixed: FAQ answered "Is 9ct gold worth selling?" with "Yes" (advice to sell); replaced with a neutral buyer-offer FAQ |
 
 ## Title and description audit for queue rows (A19, 2026-12-11, task 202612101734)
 Measured on the built pages. A41 decides; A19 has not edited any queue row's title or description.

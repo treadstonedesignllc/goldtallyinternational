@@ -1199,11 +1199,15 @@ KARAT_PAGES = [
      [("What is 10K gold worth per gram today?", "Multiply the 24K price per gram by 0.417. The table on this page shows the 10K price per gram live in 36 currencies, and the section below it gives the same value per pennyweight and per troy ounce in US and Canadian dollars."),
       ("Is 10K gold real gold?", "Yes. It is solid gold alloy containing 41.7% gold, not plated. US rules let it be sold as gold as long as the karat is stated, as in 10K or 10 Karat; <a href='/guides/10k-gold-worth/'>is 10k gold worth anything</a> explains the FTC wording and what buyers pay."),
       ("What is 417 gold?", "10K gold: 417 parts gold per 1,000.")]),
-    (9, "375", "37.5%", "9K gold price today per gram", "9K gold price today",
+    (9, "375", "37.5%", "9ct Gold Price per Gram Today: 9K (375) in GBP, AUD, USD", "9ct gold price today: 9K (375) gold per gram, 10 grams and ounce",
      "9ct gold price per gram and per ounce in 36 currencies, with a value calculator.",
-     ["9ct gold is 37.5% pure and hallmarked 375. It is widely sold in the United Kingdom, Ireland and Australia.",
-      "The 9K price per gram is the 24K price multiplied by 0.375. One gram of 9K gold contains the same gold as 0.375 g of pure gold."],
-     [("What is 375 gold?", "9 carat gold, 37.5% pure."), ("Is 9ct gold worth selling?", "Yes, by weight. Calculate its melt value first and compare offers.")]),
+     ["9ct (9K) gold is 9 parts gold in 24, or 37.5% pure, and is hallmarked 375. It is a common jewellery grade in the United Kingdom, Ireland, Australia and New Zealand, where it is usually written 9ct.",
+      "The 9K price per gram is the 24K price multiplied by 0.375. One gram of 9K gold contains the same gold as 0.375 g of pure gold; the rest is silver, copper and other metals, which buyers do not pay for.",
+      "In the UK, gold items of 1 g or more must carry a hallmark before they are sold, and 375 is one of the legal fineness marks (<a href='https://www.gov.uk/government/publications/hallmarking-guidance-notes/hallmarking-is-the-law-guidance-summary' rel='noopener' target='_blank'>GOV.UK hallmarking guidance</a>). <a href='/guides/gold-hallmarks-explained/'>Gold stamps and hallmarks</a> explains every fineness number."],
+     [("What is 9ct gold worth per gram today?", "Multiply the 24K price per gram by 0.375. The table on this page shows the 9K price per gram live in 36 currencies, and the section below it gives the value per gram, 10 grams and troy ounce in pounds, Australian dollars and US dollars."),
+      ("What is 375 gold?", "9 carat gold: 375 parts gold per 1,000, or 37.5% pure. It is solid gold alloy, not plated."),
+      ("How much will a buyer pay for 9ct gold?", "Each buyer sets its own offer below the gold value, to cover testing, refining and its margin. Work out the melt value with the calculator on this page, then ask each buyer what percentage of that value it pays. <a href='/guides/how-to-get-the-best-price-selling-gold-jewellery/'>Selling gold jewellery</a> lists the questions to ask."),
+      ("Is 9ct gold worth less than 14K or 18K?", "Per gram, yes, because it holds less gold: 37.5% against 58.5% for 14K and 75% for 18K. A gram of 18K contains twice the gold of a gram of 9ct.")]),
 ]
 
 
@@ -1346,6 +1350,36 @@ def _k10_units():
             f'<a href="/guides/10k-gold-worth/">Is 10k gold worth anything?</a> gives values for common rings and chains, and the <a href="/gold-price/usd/">gold price in the USA</a> and <a href="/gold-price/cad/">gold price in Canada</a> pages show every karat in local currency.</p>')
 
 
+def _k9_lede():
+    """Answer-first dated sentence for /gold-price/9k/ (A41, 12 Dec). Empty if the reference is stale."""
+    if not REF:
+        return ""
+    d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+    g = ref_karat_g(9)
+    parts = [money_ref(g, c) for c in ("GBP", "AUD") if ref_has(c)]
+    loc = (" (" + " or ".join(parts) + ")") if parts else ""
+    return (f" At the last reported price ({d}), 9ct gold was {money_ref(g)} per gram{loc} and {money_ref(g * OZT_G)} per troy ounce,"
+            f" from spot gold at {money_ref(REF['oz'])} per troy ounce. The table below updates live in 36 currencies.")
+
+
+def _k9_units():
+    """Dated 9ct values in GBP, AUD, NZD and USD per gram, 10 g and ounce, from the reference price (A41, 12 Dec)."""
+    if not REF:
+        return ""
+    d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+    g = ref_karat_g(9)
+    curs = [c for c in ("GBP", "AUD", "NZD", "USD") if ref_has(c)]
+    names = {"GBP": "Pounds", "AUD": "Australian dollars", "NZD": "NZ dollars", "USD": "US dollars"}
+    rows = [("1 gram", 1), ("5 grams", 5), ("10 grams", 10), ("1 troy ounce (31.1035 g)", OZT_G)]
+    tr = "".join(f'<tr><th scope="row">{lab}</th>' + "".join(f"<td>{money_ref(g * w, c)}</td>" for c in curs) + "</tr>" for lab, w in rows)
+    return (f'<h2>9ct gold price per gram in pounds and dollars</h2>'
+            f'<p>These figures use the last reported price ({d}) and are the gold value only, before VAT, GST or a buyer\'s margin.</p>'
+            f'<div class="tbl-wrap"><table class="tbl"><caption>9ct (375) gold value at the last reported price</caption><thead><tr><th scope="col">Weight</th>'
+            + "".join(f'<th scope="col">{names[c]}</th>' for c in curs) + f'</tr></thead><tbody>{tr}</tbody></table></div>'
+            f'<p>Example figure only: a 5 g 9ct chain holds 5 × 0.375 = 1.875 g of pure gold, worth {money_ref(g * 5, "GBP" if ref_has("GBP") else "USD")} at that price. A buyer\'s offer is a share of this figure, so divide the offer by it to see the percentage you are being paid. '
+            f'The <a href="/gold-price/gbp/">gold price in the UK</a> and <a href="/gold-price/aud/">gold price in Australia</a> pages show every karat in local currency, and the <a href="/tools/gold-value-calculator/">gold value calculator</a> works out any weight.</p>')
+
+
 _K18_MARKETS = [("inr", "India", "/gold-price/inr/", "excludes 3% GST and making charges"),
                 ("aed", "United Arab Emirates", "/gold-price/aed/", "before 5% VAT and making charges")]
 
@@ -1481,6 +1515,12 @@ def karat_page(k, mark, pct, title, h1, desc, paras, faqs):
                 " Shop prices add VAT and making charges.")
         meta = "21K gold price today: live 21 karat (875) Saudi gold price per gram, tola and ounce in 36 currencies, plus the latest Dubai and BAJUS 21K shop rates."
         u = _k21_local()
+        local = f'<section class="band"><div class="wrap prose">{u}</div></section>' if u else ""
+    elif k == 9:
+        lede = ("<strong>The 9ct gold price today is the 24K price per gram multiplied by 0.375, because 9 carat gold is hallmarked 375 (37.5% pure).</strong>" + _k9_lede() +
+                " Jewellers add VAT or GST, and buyers pay less than this gold value.")
+        meta = "9ct gold price today: live 9K (375) price per gram, 10 grams and ounce in pounds, Australian dollars and 36 currencies, with a worked 9ct chain example."
+        u = _k9_units()
         local = f'<section class="band"><div class="wrap prose">{u}</div></section>' if u else ""
     elif k == 18:
         lede = ("<strong>The 18K gold price today is the 24K price per gram multiplied by 0.75, because 18 karat gold is hallmarked 750 (75% pure).</strong>" + _k18_lede() +
