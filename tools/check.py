@@ -77,7 +77,7 @@ for f in glob.glob("**/*.html", recursive=True):
 try:
     _hist = json.load(open("data/bajus-history.json"))["rows"]
     _bd = json.load(open("data/local-rates.json"))["BD"]
-    _last = max(_hist, key=lambda r: r["effective"])
+    _last = max(_hist, key=lambda r: (r["effective"], r.get("time") or ""))
     if _last["effective"] < _bd["announced"]:
         fails.append(f"data/bajus-history.json: latest row {_last['effective']} is older than BD announced {_bd['announced']} in local-rates.json")
     elif abs(round(_last["k22"] / 11.664) - _bd["gold"]["22"]) > 1:
