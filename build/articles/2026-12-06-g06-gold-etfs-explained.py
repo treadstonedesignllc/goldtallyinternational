@@ -1,10 +1,11 @@
 _inv = 10000.0
 _erows = [[f"{r:.2f}%", money(_inv * r / 100), money(_inv * r / 100 * 5), money(_inv * r / 100 * 10)] for r in (0.10, 0.25, 0.40, 0.60, 1.00)]
 
-guide("gold-etfs-explained", "Gold ETFs explained: how to invest in gold without storing it", "Gold ETFs",
-      "How physically backed gold ETFs work, what you own, the fees, how to buy and sell them through a broker, and the checks to make before choosing a gold fund.",
+guide("gold-etfs-explained", "Gold ETFs Explained: How They Work, Fees and Risks", "Gold ETFs",
+      "What a gold ETF is, how physically backed funds hold vaulted gold, what yearly fees cost over 10 years, how to buy one and what to check first.",
       "bill", 9, f'''
 <p><strong>A gold ETF is a fund listed on a stock exchange that holds gold, so its share price follows the gold price.</strong> You buy and sell shares through a broker like any other share, and the fund stores the gold in a vault. You avoid storage and insurance, but you pay a yearly fund fee and you never hold the metal. Before choosing one, check that it is physically backed, how much it charges, and who looks after the gold.</p>
+<p>At the end of November 2026, gold ETFs worldwide held 4,254 tonnes of gold with assets of US$502 billion, according to the World Gold Council.</p>
 
 <h2>How a physically backed gold ETF works</h2>
 <ol>
@@ -13,7 +14,7 @@ guide("gold-etfs-explained", "Gold ETFs explained: how to invest in gold without
 <li>Each share represents a small, set amount of gold, which falls slowly over time as the yearly fee is paid out of the gold.</li>
 <li>Shares trade on the exchange during market hours, so the price moves with the gold price through the day.</li>
 </ol>
-<p>The World Gold Council tracks the holdings and flows of more than 100 physically backed gold ETFs and similar products worldwide, such as exchange traded commodities (ETCs), and counts their purchases as a source of gold demand.</p>
+<p>The World Gold Council tracks the holdings and flows of physically backed gold ETFs and similar products worldwide, such as exchange traded commodities (ETCs), and counts their purchases as a source of gold demand. In November 2026 these funds had net outflows of US$1.6 billion and their holdings fell by 21 tonnes, after four months of inflows; from January to November 2026 they took in US$40 billion, a rise of 225 tonnes.</p>
 
 <h2>Not every gold fund holds gold</h2>
 <ul>
@@ -24,7 +25,7 @@ guide("gold-etfs-explained", "Gold ETFs explained: how to invest in gold without
 <p>The fund's factsheet and prospectus state what it holds. Many physically backed funds publish a daily list of the bars in the vault. If you need a fund that follows Islamic rules, our guide <a href="/guides/is-gold-investment-halal/">is gold investment halal</a> explains what AAOIFI Shari'ah Standard 57 requires of gold ETFs.</p>
 
 <h2>What it costs</h2>
-<p>The main cost is the expense ratio, a yearly percentage of what you hold. Brokers may also charge a commission and there is a small difference between the buying and selling price. The table shows how yearly fees add up on a holding of {money(_inv)}, if the value stayed the same.</p>
+<p>The main cost is the expense ratio, a yearly percentage of what you hold. Brokers may also charge a commission and there is a small difference between the buying and selling price. For a real example, State Street lists a gross expense ratio of 0.40% a year for SPDR Gold Shares (GLD), a US-listed fund with about US$123 billion in assets on 11 December 2026, whose gold is held by HSBC Bank plc and JPMorgan Chase Bank. The table shows how yearly fees add up on a holding of {money(_inv)}, if the value stayed the same.</p>
 {tbl(["Expense ratio", "1 year", "5 years", "10 years"], _erows, "How fund fees add up")}
 <p>Compare that with physical gold, where you pay a premium when you buy, a spread when you sell, and storage and insurance in between. Our guide to the <a href="/guides/gold-premium-over-spot/">premium over spot</a> covers the physical side.</p>
 
@@ -56,10 +57,13 @@ guide("gold-etfs-explained", "Gold ETFs explained: how to invest in gold without
       faqs=[("Does a gold ETF own real gold?", "A physically backed gold ETF holds gold bars in a vault. Some gold products use futures instead, so check the fund's documents."),
             ("Can I exchange gold ETF shares for physical gold?", "Usually not for ordinary investors. Most funds only deliver gold to large authorised participants. Check the fund's rules."),
             ("What fees do gold ETFs charge?", "A yearly expense ratio taken from the fund's gold, plus any broker commission and the spread when you trade."),
+            ("How much gold do gold ETFs hold?", "At the end of November 2026, gold ETFs worldwide held 4,254 tonnes of gold, with assets of US$502 billion, according to the World Gold Council."),
             ("Is a gold ETF safer than holding gold?", "It removes the risk of theft or fakes at home but adds reliance on the fund, the custodian and your broker. The risks are different, not absent.")],
       tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/gold-savings-planner/", "Gold Savings Planner"), ("/gold-price/", "Live gold price today")],
       keyfigs=[("Main fee", "Expense ratio"), ("Trading", "Market hours"), ("Check first", "Physically backed?")],
-      date="2026-12-06", updated="2026-12-10", cat="howto",
+      date="2026-12-06", updated="2026-12-12", cat="howto",
       sources=[("World Gold Council: Gold ETFs, holdings and flows", "https://www.gold.org/goldhub/data/gold-etfs-holdings-and-flows"),
+               ("World Gold Council: Gold ETF Flows, November 2026 (8 December 2026)", "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12"),
+               ("State Street Global Advisors: SPDR Gold Shares (GLD) fund page", "https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-gold-shares-gld"),
                ("All India Radio News: SEBI warns investors against unregulated digital gold schemes (8 November 2025)", "https://www.newsonair.gov.in/sebi-warns-investors-against-unregulated-digital-gold-schemes"),
                ("Business Standard (PTI): Sebi warns against investing in digital gold (8 November 2025)", "https://www.business-standard.com/markets/news/sebi-warns-against-investing-in-digital-gold-says-it-may-contain-risks-125110801211_1.html")])
