@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T06:20:00Z",
+  "updated": "2026-12-12T00:20:00Z",
   "price_note": "Spot gold was at $3,727.10 an ounce at 5:02 p.m. ET on Friday 11 December, up $44.90 or 1.22% on the day, after trading between $3,640.90 and $3,741.10, Kitco reported.",
   "fundamental": {
     "score": -0.73,
@@ -265,7 +265,7 @@
       "fundamental": -0.6
     },
     {
-      "updated": "2026-12-12T06:20:00Z",
+      "updated": "2026-12-12T00:20:00Z",
       "fundamental": -0.73
     }
   ]

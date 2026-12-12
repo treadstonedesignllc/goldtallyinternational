@@ -236,7 +236,7 @@ Full table with sources: https://www.goldtallyinternational.com/guides/gold-fact
 - [Islamic Relief Worldwide: Nisab](https://islamic-relief.org/zakat/nisab/)
 - [Zakat Foundation of America: How do you calculate zakat on gold](https://www.zakat.org/how-do-you-calculate-zakat-on-gold)
 
-## Gold Market Signal: latest market brief (2026-12-12T06:20:00Z)
+## Gold Market Signal: latest market brief (2026-12-12T00:20:00Z)
 Fundamental reading: -0.73 on a scale of -2 (strong bearish) to +2 (strong bullish), confidence medium. The page combines this with a live technical reading. It describes conditions and is not investment advice.
 
 Gold ends Friday at $3,727, up 1.22%, as oil falls 6% and the Fed's rate outlook stays tight
