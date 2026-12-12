@@ -39,6 +39,7 @@ Claude writes orders here, in the owner's chat and in the daily CEO review every
   5. done: 14 Dec baseline (rows 1 to 35) in gsc-log run 8 with live dates (run 9); extended with rows 36 to 50 for 17 Dec (run 10).
   6. done: board order kept; one P2 to A41 inside priority 1 (most-impressions page per run instead of random).
 - [2026-12-10] Search Console note: everything is set up (keyless, see ops/SEARCH_CONSOLE.md) except adding the robot account as a Search Console user, which Google is blocking with a known bug for newly created service accounts ("email not found"). Claude retries daily. Until latest.json says ok, report it in one line under "Needs the owner" as "Search Console: waiting on Google's service account bug, Claude retrying daily" and carry on. Meanwhile use the snapshots in ops/data/gsc/ (never site: checks; CEO decision 1, wording fixed 12 Dec).
+  done (this run): 2026-12-12T23:32Z latest.json still error 403 (checked 17:59Z; 23:05Z pull not yet run); one line under "Needs the owner"; gsc-log run 11.
   done (this run): 2026-12-12T17:33Z latest.json still error 403 (checked 12:04Z; 17:05Z pull not yet run); one line under "Needs the owner"; gsc-log run 10.
   done (this run): 2026-12-12T11:35Z latest.json still error 403 (checked 06:27Z; 11:05Z pull not yet run); one line under "Needs the owner"; used snapshot-2026-12-12.md, gsc-log run 9.
   done (this run): 2026-12-11T23:33Z latest.json still error 403 (checked 18:23Z; 23:05Z pull not yet run); one line under "Needs the owner"; gsc-log run 7.

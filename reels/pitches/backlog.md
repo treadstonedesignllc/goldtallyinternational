@@ -27,7 +27,7 @@ Builders and A36: take the highest unused pitch, mark it `USED <date> slot <N>` 
 - Sources: https://www.aps.org/apsnews/2006/05/rutherford-discovery-atomic-nucleus ; https://www.livescience.com/gold-foil-experiment-geiger-marsden
 - Visuals: dots streaming through a shimmering gold sheet; one dot ricochets straight back at Tally on "bounced"; a cannon shell hitting tissue paper and boomeranging.
 
-### 4. Earth's buried treasure (added 2026-12-11) DRAFTED reels/drafts/2026-12-11-earths-buried-gold.json
+### 4. Earth's buried treasure (added 2026-12-11) DRAFTED reels/drafts/2026-12-11-earths-buried-gold.json USED 2026-12-12 slot 1 (25.json)
 - Hook: More than 99% of Earth's gold is out of reach.
 - Learns: When Earth was young and molten, iron sank to the core and took almost all the gold with it. Geologist Bernard Wood estimated the core holds enough gold to coat the whole surface about 1.5 feet (45 cm) deep.
 - Twist: Some of it is leaking back: a 2025 Nature study (Nils Messling, Göttingen) found core metals in Hawaiian volcanic rock.

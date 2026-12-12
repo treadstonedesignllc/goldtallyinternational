@@ -2,6 +2,24 @@
 
 One short entry per run, newest first.
 
+## 2026-12-12T23:32Z (05:32 Dhaka, 13 Dec), A40 run 11
+- latest.json: status "error" 403 again, checked 17:59Z (the 23:05Z pull had not started by 23:32Z; last Search Console workflow run 17:59Z). history.csv still does not exist. API refused for day 7; Claude retries the robot user daily.
+- Change since run 10 (17:33Z): none in the data. Newest figures stay the CEO snapshot (ops/data/gsc/snapshot-2026-12-12.md, 28 days to 10 Dec): 6 clicks, 5,650 impressions, CTR 0.1%, position 34.6, 125 pages, 87 indexed. Previous week: none (launched 6 Dec). Countries and sitemap errors: not in the snapshot; sitemap last read Success.
+- Work on the findings since run 10: A41 took the most-impressions pages without a row (task 202612121735): rows 51 AUD, 52 GBP, 53 ETFs guide, 54 calculate at home (with A02's body), 55 ZAR, 56 savings plan. A03 added method tables to 24K, 22K, 18K. All go live at the 13 Dec noon deploy.
+- Tasks: none new from data; A41's next three (BIS HUID 31, zakat guide 31, how to invest 26) follow the existing P2. 17 Dec baseline extended to rows 51 to 56 below.
+
+### Baseline extension for 17 Dec (A41 queue rows 51 to 56)
+Figures from ops/data/gsc/full-2026-12-11.md (28 days to 9 Dec), before any change. Clicks 0 on every row. All live at the 13 Dec noon deploy (CEO confirms).
+
+| Row | Page | Impressions | Position |
+|---|---|---|---|
+| 51 | /gold-price/aud/ | 63 | 70.0 |
+| 52 | /gold-price/gbp/ | 50 | 54.2 |
+| 53 | /guides/gold-etfs-explained/ | 44 | 57.2 |
+| 54 | /guides/how-to-calculate-gold-value-at-home/ | 36 | 40.2 |
+| 55 | /gold-price/zar/ | 42 | 54.5 |
+| 56 | /guides/how-to-start-a-gold-savings-plan/ | 32 | 41.9 |
+
 ## 2026-12-12T17:33Z (23:33 Dhaka, 12 Dec), A40 run 10
 - latest.json: status "error" 403 again, checked 12:04Z (the 17:05Z pull had not run by 17:33Z). history.csv still does not exist. API refused for day 6; Claude retries the robot user daily.
 - Change since run 9 (11:35Z): none in the data. No newer snapshot than ops/data/gsc/snapshot-2026-12-12.md (28 days to 10 Dec): 6 clicks, 5,650 impressions, CTR 0.1%, position 34.6, 125 pages, 87 indexed. Previous week: none (launched 6 Dec). Countries, sitemap errors: not in the snapshot; sitemap last read Success.
