@@ -207,4 +207,8 @@ Owner's rule: "Gold" stays in English on our pages in every language, so our pag
 | সোনার দাম বাংলায়, Gold Tally বাংলা | nav | BD | bn | /bn/ | live | P3 |
 | আমার সোনার গহনার দাম কত, গহনার দাম হিসাব, পুরাতন সোনা বিক্রি দাম, সোনার যাকাত হিসাব (vault answers per piece) | tool | BD | bn | /bn/my-gold/ | live (10 Dec) | P2 |
 | সোনার যাকাত, স্বর্ণের যাকাত হিসাব, কত ভরি স্বর্ণ থাকলে যাকাত ফরজ, সাড়ে সাত ভরি স্বর্ণের নিসাব, ব্যবহৃত গহনার যাকাত | info | BD | bn | /bn/guides/zakat-on-gold-explained/ | live (11 Dec) | P1 before Ramadan |
-Next in Bangla: Dhaka page, then Bangla selling guide. Hindi (/hi/gold-price/inr/), Urdu (/ur/gold-price/pkr/, rtl) and Arabic (/ar/gold-price/aed/, rtl) follow.
+| سعر الذهب اليوم، سعر الذهب اليوم في دبي، سعر الذهب في الإمارات، سعر جرام الذهب عيار 21 في دبي، سعر الذهب عيار 22 اليوم | rate | AE, Gulf | ar | /ar/gold-price/aed/ | live (12 Dec, deploys 13 Dec) | P1 |
+| سعر تولة الذهب في دبي، سعر سبيكة 10 تولة، ضريبة الذهب في الإمارات | rate, tax | AE | ar | /ar/gold-price/aed/ (unit and VAT sections) | live (12 Dec) | P2 |
+| سعر الذهب اليوم في مصر، سعر جرام الذهب عيار 21 في مصر | rate | EG | ar | /ar/gold-price/egp/ (next) | planned | P1 |
+Arabic note: "سعر الذهب اليوم" showed 7 impressions at position 36 with no Arabic page (ops/data/gsc/full-2026-12-11.md). Our pages write "سعر Gold اليوم" (owner's rule); searchers' forms above are data.
+Next: Arabic /ar/gold-price/egp/, then Urdu (/ur/gold-price/pkr/, rtl) and Hindi (/hi/gold-price/inr/); Bangla Dhaka page and selling guide.

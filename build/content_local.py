@@ -383,3 +383,5 @@ bdt_page()
 home_page()
 vault_page()
 zakat_page()
+
+import content_local_ar  # noqa: E402,F401  Arabic pages (A12)
