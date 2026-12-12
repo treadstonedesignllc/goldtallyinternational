@@ -80,6 +80,7 @@ def head(p, link):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google-site-verification" content="5d_EzUCJcgWZdQmLAqlmr-87qm2j2uDhf4PMc9d_jVo">
+<meta name="p:domain_verify" content="5adad07d47122cab1be334a18dd29281"/>
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(p["desc"])}">
 {robots}<link rel="canonical" href="{url}">{hreflang}
