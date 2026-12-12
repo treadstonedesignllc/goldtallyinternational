@@ -1,48 +1,48 @@
 {
-  "updated": "2026-12-12T12:20:00Z",
-  "price_note": "Markets are closed for the weekend; spot gold last traded at $3,730.43 an ounce late on Friday 11 December, up 1.31% on the day and down nearly 2% on the week, after a weekly high of $3,853.87 on Wednesday and a low of $3,640.90 on Friday, Kitco reported.",
+  "updated": "2026-12-12T18:22:00Z",
+  "price_note": "Gold markets are closed for the weekend and reopen on Sunday evening US time; the latest price confirmed in this run is spot gold at $3,726.70 an ounce at 8:32 a.m. ET on Friday 11 December, up 1.21% on the day after an overnight low of $3,640.90, Kitco reported.",
   "fundamental": {
     "score": -0.73,
     "confidence": "Medium"
   },
-  "headline": "Gold ends a Fed-driven week near $3,730 as the BoE, ECB and Bank of Japan meet next",
-  "summary": "Gold markets are closed for the weekend after spot gold swung from $3,853.87 on Wednesday to $3,640.90 on Friday and last traded at $3,730.43, down nearly 2% on the week, Kitco reported. The Fed's rate rise to 4.00% to 4.25% and its projection of more rises in 2027 remain the main weight on gold, with CME FedWatch showing about a 70% chance of another rise in January and the dollar index near a 21-month high. Global gold ETFs had outflows of $1.6 billion in November, the World Gold Council said, while China's central bank added 19.9 tonnes for a 25th month of buying. Next week brings US producer prices on Tuesday and rate decisions from the Bank of England, the ECB and the Bank of Japan, where Jiji Press reported a rise to 1.5% is widely expected. Bearish weight is 7 and bullish weight 3 out of 11, a reading of -0.73 with medium confidence.",
+  "headline": "Gold rests near $3,727 over the weekend as US data and three central bank decisions come next",
+  "summary": "Gold markets are closed for the weekend after spot gold rebounded 1.21% to $3,726.70 early on Friday from an overnight low of $3,640.90, as the dollar, Treasury yields and oil eased, Kitco reported. The Fed's rise to 4.00% to 4.25% on 9 December and projections of two more quarter-point rises in 2027 remain the main weight on gold, with the dollar index near its highest level since March 2025. Oil fell to its lowest since August on hopes of de-escalation with Iran, but on Saturday Iran International reported a supertanker hit a mine in the Strait of Hormuz and Iran announced a second nationwide shutdown over fuel shortages. Next week brings US producer prices on Tuesday, retail sales on Wednesday and rate decisions from the Bank of England, the ECB and the Bank of Japan. Bearish weight is 7 and bullish weight 3 out of 11, a reading of -0.73 with medium confidence.",
   "factors": [
     {
       "name": "US interest rates",
       "direction": "bearish",
       "weight": 3,
-      "detail": "The Fed raised its policy rate by a quarter point to 4.00% to 4.25% on 9 December, and its median projection for the end of 2027 rose to 4.6% from 4.1%, with 17 of 18 officials projecting further rises next year, FXStreet reported. CME's FedWatch Tool showed about a 70% chance of another rise in January on Friday afternoon. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
+      "detail": "The Fed raised its policy rate by a quarter point to 4.00% to 4.25% on 9 December, and its projections point to two more quarter-point rises in 2027, with eight of 18 officials projecting three, Kitco reported. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
       "source": {
-        "title": "FXStreet: Gold forecast: Will a hawkish Fed keep a lid on gains?",
-        "url": "https://www.fxstreet.com/analysis/gold-weekly-forecast-hawkish-fed-outlook-caps-precious-metals-upside-202612111505"
+        "title": "Kitco: Gold and silver rebound as crude oil, U.S. dollar and Treasury yields retreat",
+        "url": "https://www.kitco.com/news/article/2026-12-11/gold-and-silver-rebound-crude-oil-us-dollar-and-treasury-yields-retreat"
       }
     },
     {
-      "name": "US dollar",
+      "name": "US dollar and Treasury yields",
       "direction": "bearish",
       "weight": 2,
-      "detail": "The dollar index hit a 21-month high of 105.76 on Thursday and eased toward 105.00 on Friday, FXStreet reported, and Kitco said the dollar and Treasury yields retreated during Friday's rebound in gold. Reuters said the dollar was set for a seventh weekly gain in a row. A stronger dollar makes gold more expensive for buyers paying in other currencies.",
+      "detail": "The dollar index traded above 105 on Friday after reaching its highest level since March 2025 on Thursday, and the 10-year Treasury yield was about 4.91%, Kitco reported. Both eased on Friday. A stronger dollar makes gold more expensive for buyers paying in other currencies, and higher yields raise the cost of holding gold.",
       "source": {
-        "title": "FXStreet: Gold bounces back above $3,700 as US Dollar retreats, hawkish Fed outlook caps gains",
-        "url": "https://www.fxstreet.com/news/gold-bounces-back-above-3-700-as-us-dollar-retreats-hawkish-fed-outlook-caps-gains-202612111101"
+        "title": "Kitco: Gold and silver rebound as crude oil, U.S. dollar and Treasury yields retreat",
+        "url": "https://www.kitco.com/news/article/2026-12-11/gold-and-silver-rebound-crude-oil-us-dollar-and-treasury-yields-retreat"
       }
     },
     {
       "name": "US inflation",
       "direction": "bearish",
       "weight": 1,
-      "detail": "US consumer price inflation held at 3.7% a year in November while core inflation rose to 2.9% from 2.6%, FXStreet reported. Inflation above the Fed's goal supports the case for further rate rises.",
+      "detail": "US consumer prices fell 0.1% in November and annual inflation eased to 3.7%, mostly because of gasoline, while food and shelter costs stayed firm, Kitco reported. Inflation well above the Fed's 2% goal supports the case for further rate rises.",
       "source": {
-        "title": "FXStreet: Gold bounces back above $3,700 as US Dollar retreats, hawkish Fed outlook caps gains",
-        "url": "https://www.fxstreet.com/news/gold-bounces-back-above-3-700-as-us-dollar-retreats-hawkish-fed-outlook-caps-gains-202612111101"
+        "title": "Kitco: Gold and silver rebound as crude oil, U.S. dollar and Treasury yields retreat",
+        "url": "https://www.kitco.com/news/article/2026-12-11/gold-and-silver-rebound-crude-oil-us-dollar-and-treasury-yields-retreat"
       }
     },
     {
       "name": "Gold ETF flows",
       "direction": "bearish",
       "weight": 1,
-      "detail": "Global physically backed gold ETFs had outflows of $1.6 billion in November, ending four months of inflows, and holdings fell 21 tonnes to 4,254 tonnes, the World Gold Council said. North America led with $1.1 billion of outflows, while India had $1 billion of inflows.",
+      "detail": "Global physically backed gold ETFs had outflows of $1.6 billion in November, ending four months of inflows, and holdings fell 21 tonnes to 4,254 tonnes, the World Gold Council said. North America had $1.1 billion of outflows and Europe $709 million, while India had $1 billion of inflows.",
       "source": {
         "title": "World Gold Council: November outflows end buying streak",
         "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12"
@@ -52,81 +52,81 @@
       "name": "Central bank gold buying",
       "direction": "bullish",
       "weight": 2,
-      "detail": "China's central bank added 19.9 tonnes (640,000 ounces) of gold in November, its 25th month of buying in a row, lifting holdings to 2,455.3 tonnes, The Nation reported, citing a Reuters comparison that puts China likely ahead of Italy and France. Steady official buying adds to demand for gold.",
+      "detail": "China's central bank added gold for a 25th month in a row in November, lifting holdings to 78.94 million fine troy ounces from 78.3 million a month earlier, Reuters reported. Steady official buying adds to demand for gold.",
       "source": {
-        "title": "The Nation: China likely rose to third in gold reserves in November",
-        "url": "https://www.nationthailand.com/news/world/40074390"
+        "title": "Reuters (via TradingView): China's central bank adds to gold reserves for 25th consecutive month",
+        "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_AZN4TYOOA:0-china-s-central-bank-adds-to-gold-reserves-for-25th-consecutive-month/"
       }
     },
     {
       "name": "Oil prices and the inflation outlook",
       "direction": "bullish",
       "weight": 1,
-      "detail": "January WTI crude futures fell to $75.68 a barrel, the lowest since mid-August, FXStreet reported. Lower energy prices ease inflation pressure, which reduces one of the reasons for further Fed rate rises.",
+      "detail": "Brent crude settled at $84.77 a barrel on Friday, down 6.00% on the day and 7.49% on the week, and WTI at $77.20, both the lowest since August, EnergyNow reported, after the US House vote to restrict military action against Iran and the change of Israeli prime minister raised hopes of de-escalation. Lower energy prices ease inflation pressure, which reduces one of the reasons for further Fed rate rises.",
       "source": {
-        "title": "FXStreet: What December seasonality says about Gold and the Dollar",
-        "url": "https://www.fxstreet.com/analysis/what-december-seasonality-says-about-gold-and-the-dollar-202612111803"
+        "title": "EnergyNow: Oil prices plunge on Iran peace hopes, WTI and Brent lose more than 7% for the week",
+        "url": "https://energynow.ca/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/"
       }
     },
     {
-      "name": "Middle East and Israel's new government",
+      "name": "Iran and the Strait of Hormuz",
       "direction": "neutral",
       "weight": 1,
-      "detail": "President Trump invited Israel's new prime minister Gadi Eisenkot to the White House after parliament narrowly approved his government on Thursday, AP reported; Eisenkot supports the ongoing wars in Lebanon, Iran and Gaza and pledged to help advance the stalled Gaza ceasefire process. The US House voted 213 to 208 to halt US military involvement in the Iran war unless Congress authorizes it, FXStreet reported. Continued conflict supports safe asset demand, while steps toward de-escalation reduce it.",
+      "detail": "On Saturday the IRGC said a supertanker carrying more than two million barrels hit a naval mine in the Strait of Hormuz, Iran announced its second nationwide shutdown in four days over fuel shortages, and Iran's foreign ministry denied receiving a US offer of medicine and gasoline in exchange for a 72-hour halt to attacks on ships, Iran International reported. Continued conflict supports safe asset demand, while the hopes of de-escalation seen on Friday reduce it.",
       "source": {
-        "title": "Arab News (AP): Trump invites Israel's Eisenkot to the White House as both sides seek to mend ties",
-        "url": "https://www.arabnews.pk/middle-east/trump-invites-israels-eisenkot-to-the-white-house-as-both-sides-seek-to-mend-ties-3009756"
+        "title": "Iran International: US says Iran puts missiles before medicine, Tehran denies receiving aid offer",
+        "url": "https://www.iranintl.com/en/liveblog/202612126297"
       }
     }
   ],
   "news": [
     {
       "date": "2026-12-12",
-      "title": "Trump invites Israel's new prime minister Eisenkot to the White House",
-      "source": "Arab News (AP)",
-      "url": "https://www.arabnews.pk/middle-east/trump-invites-israels-eisenkot-to-the-white-house-as-both-sides-seek-to-mend-ties-3009756",
-      "impact": "neutral",
-      "why": "The new Israeli government keeps the wars going but pledges to work on the Gaza ceasefire, so safe asset demand is pulled both ways."
+      "title": "Supertanker hits a mine in the Strait of Hormuz as Iran orders a second nationwide shutdown over fuel shortages",
+      "source": "Iran International",
+      "url": "https://www.iranintl.com/en/liveblog/202612126297",
+      "impact": "bullish",
+      "why": "New shipping incidents in the Strait of Hormuz keep the conflict risk that supports safe asset demand."
     },
     {
       "date": "2026-12-11",
-      "title": "Kitco survey: 6 of 14 Wall Street analysts expect gold to rise next week, 3 expect a fall and 5 expect it to move sideways",
-      "source": "Kitco",
-      "url": "https://www.kitco.com/news/article/2026-12-11/wall-street-still-split-golds-near-term-trajectory-after-hawkish-fed-main",
-      "impact": "neutral",
-      "why": "Professional views are split after the Fed's rate rise, so the survey shows no clear lean."
+      "title": "Brent settles at $84.77 and WTI at $77.20, the lowest since August, after weekly falls of more than 7%",
+      "source": "EnergyNow",
+      "url": "https://energynow.ca/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/",
+      "impact": "bullish",
+      "why": "Cheaper oil eases inflation pressure, which reduces one reason for further Fed rate rises."
     },
     {
       "date": "2026-12-11",
-      "title": "Gold rebounds 1.31% on Friday to $3,730.43 from a low of $3,640.90 as the dollar and Treasury yields retreat",
+      "title": "Gold rebounds 1.21% to $3,726.70 early on Friday as the dollar, Treasury yields and oil retreat",
       "source": "Kitco",
-      "url": "https://www.kitco.com/news/article/2026-12-11/wall-street-still-split-golds-near-term-trajectory-after-hawkish-fed-main",
+      "url": "https://www.kitco.com/news/article/2026-12-11/gold-and-silver-rebound-crude-oil-us-dollar-and-treasury-yields-retreat",
       "impact": "bullish",
       "why": "A softer dollar and lower yields reduce the cost of holding gold for most buyers."
     },
     {
       "date": "2026-12-11",
-      "title": "Senate passes the stopgap funding bill to 19 March by 82 to 14 and sends it to the President",
-      "source": "USA TODAY",
-      "url": "https://www.yahoo.com/news/politics/articles/government-shutdown-averted-senate-sends-020628672.html",
+      "title": "Markets expect rate rises from the ECB and the Bank of Japan next week, with about a 90% chance priced for the Bank of England",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/articles/12112026162654.htm",
+      "impact": "neutral",
+      "why": "Rate rises abroad can weaken the dollar against other currencies, but they also add to the global rise in the cost of holding gold."
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Senate clears the stopgap spending bill, keeping the US government funded",
+      "source": "The Washington Times",
+      "url": "https://www.washingtontimes.com/news/2026/dec/11/government-shutdown-averted-senate-clears-stopgap-spending-bill/",
       "impact": "neutral",
       "why": "Averting a shutdown removes one source of safe asset demand for gold."
     },
     {
-      "date": "2026-12-11",
-      "title": "Fed projections show 17 of 18 officials expecting further rate rises in 2027, and January rise odds stand near 70%",
-      "source": "FXStreet",
-      "url": "https://www.fxstreet.com/analysis/gold-weekly-forecast-hawkish-fed-outlook-caps-precious-metals-upside-202612111505",
+      "date": "2026-12-09",
+      "title": "Fed raises rates to 4.00% to 4.25% and projects two more quarter-point rises in 2027",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-11/gold-and-silver-rebound-crude-oil-us-dollar-and-treasury-yields-retreat",
       "impact": "bearish",
       "why": "Expected rate rises raise the cost of holding gold, which pays no interest."
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Bank of Japan widely expected to raise its policy rate to 1.5% from 1.25% at its 17 to 18 December meeting",
-      "source": "The Nation (Jiji Press)",
-      "url": "https://www.nationthailand.com/news/world/40074498",
-      "impact": "neutral",
-      "why": "A Japanese rate rise can strengthen the yen against the dollar, but it also adds to the global rise in the cost of holding gold."
     },
     {
       "date": "2026-12-08",
@@ -138,9 +138,9 @@
     },
     {
       "date": "2026-12-08",
-      "title": "China adds 19.9 tonnes of gold in November, a 25th month of buying",
-      "source": "The Nation",
-      "url": "https://www.nationthailand.com/news/world/40074390",
+      "title": "China's central bank adds gold for a 25th month, lifting holdings to 78.94 million ounces",
+      "source": "Reuters",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_AZN4TYOOA:0-china-s-central-bank-adds-to-gold-reserves-for-25th-consecutive-month/",
       "impact": "bullish",
       "why": "Central bank purchases are a steady source of demand for gold."
     }
@@ -152,6 +152,13 @@
       "country": "US",
       "why": "Producer prices feed into the inflation outlook that shapes Fed rate decisions.",
       "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    },
+    {
+      "when": "2026-12-16T13:30:00Z",
+      "event": "US advance retail sales for November",
+      "country": "US",
+      "why": "Consumer spending shapes the growth and inflation outlook the Fed weighs.",
+      "source": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
     },
     {
       "when": "2026-12-17T12:00:00Z",
@@ -180,14 +187,21 @@
       "country": "JP",
       "why": "A Japanese rate rise moves the yen and the dollar and adds to the global rise in the cost of holding gold.",
       "source": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+    },
+    {
+      "when": "2026-12-23T13:30:00Z",
+      "event": "US advance durable goods orders for November",
+      "country": "US",
+      "why": "Factory orders show the strength of the economy, which shapes the Fed's rate outlook.",
+      "source": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
     }
   ],
   "watch": [
-    "US producer prices for November at 13:30 GMT on Tuesday 15 December.",
-    "Rate decisions from the Bank of England and the ECB on Thursday 17 December; derivatives imply a 93% chance the ECB raises its deposit rate to 2.75%, Morningstar reported.",
-    "The Bank of Japan decision at the end of its 17 to 18 December meeting, where Jiji Press reported a rise to 1.5% from 1.25% is widely expected.",
-    "Whether CME FedWatch odds of a January Fed rate rise, about 70% on Friday, move after the producer price data.",
-    "Whether the dollar index, which hit a 21-month high of 105.76 on Thursday, extends its run of weekly gains."
+    "US producer prices for November at 13:30 GMT on Tuesday 15 December, after November consumer prices fell 0.1% on the month.",
+    "US retail sales for November at 13:30 GMT on Wednesday 16 December.",
+    "Rate decisions from the Bank of England and the ECB on Thursday 17 December, and from the Bank of Japan at the end of its 17 to 18 December meeting, where markets expect a rise to 1.5%.",
+    "Whether shipping incidents in the Strait of Hormuz reverse Friday's drop in oil prices.",
+    "Whether the dollar index, which reached its highest level since March 2025 on Thursday, holds above 105."
   ],
   "history": [
     {
@@ -288,6 +302,10 @@
     },
     {
       "updated": "2026-12-12T12:20:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-12T18:22:00Z",
       "fundamental": -0.73
     }
   ]
