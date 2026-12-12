@@ -273,7 +273,7 @@ CUR_PAGES += [
       ("Who stamps gold in Egypt?", "The Stamping and Weights Authority, under the Ministry of Supply and Internal Trade. Gold must be tested and stamped before it is sold."),
       ("How much does an Egyptian gold pound weigh?", "8 grams of 21 karat gold, which holds 7 grams of pure gold."),
       ("What is the most common karat in Egypt?", "21 karat, which is 87.5% gold, followed by 18 karat and 24 karat.")]),
-    ("ngn", "NGN", "Nigerian naira", "Gold price in Nigeria today: per gram in naira", "Gold price in Nigeria today (per gram in naira)",
+    ("ngn", "NGN", "Nigerian naira", "Gold Price in Nigeria Today: Per Gram in Naira, 24K to 18K", "Gold price in Nigeria today: 24K, 22K, 21K and 18K per gram in naira",
      "Gold per gram, ounce and kilo in naira, from 24K to 9K, with history.",
      ["<strong>The gold price in Nigeria is the world spot price converted to naira: no Nigerian body publishes a daily retail gold rate.</strong> Dealers and jewellers quote per gram for each karat and add their margin and any workmanship charge, so two shops can quote different prices on the same day. The naira exchange rate moves the local price as much as the world price does, so check the date and time of any naira quote.",
       "<strong>The Central Bank buys Nigerian gold in naira.</strong> Under the National Gold Purchase Programme, gold from local miners is aggregated by the Solid Minerals Development Fund and refined to London Bullion Market Association (LBMA) Good Delivery standard. The Central Bank of Nigeria is the sole buyer, pays in naira at prices linked to LBMA benchmarks and adds the gold to its foreign reserves; in March 2026 it said its gold holdings had reached $3.5 billion (<a href='https://www.channelstv.com/2026/03/05/cbn-boosts-foreign-reserves-with-nigerian-gold-holdings-hit-3-5bn/' rel='noopener' target='_blank'>Channels TV, 5 March 2026</a>). The programme grew out of PAGMI, which set up licensed buying centres for artisanal and small-scale miners, starting in Kebbi and Osun states (<a href='https://fmino.gov.ng/significant-milestone-reached-as-the-first-artisanally-mined-responsibly-sourced-aggregated-processed-and-refined-good-delivery-gold-and-silver-bars-are-set-for-presentation-to-his-excellency-the/' rel='noopener' target='_blank'>Federal Ministry of Information, July 2020</a>).",
@@ -827,7 +827,7 @@ NAT_DESC = {
     "sgd": "Gold price in Singapore today per gram for 999 and 916 gold in SGD, live, with a price graph, GST on bullion and jewellery and how to check a quote.",
     "myr": "Harga emas hari ini: live gold price in Malaysia per gram for emas 999 and 916 in ringgit, with Kijang Emas sizes, SST status and gold bar import duty.",
     "egp": "Gold price today in Egypt per gram in pounds for 21, 24 and 18 karat, dated, with the gold pound (8 g of 21K), VAT on workmanship and a price graph.",
-    "ngn": "Gold price in Nigeria today: live gold per gram in naira from 24K to 9K, how naira prices are set, the CBN gold purchase programme and VAT rules.",
+    "ngn": "Gold price in Nigeria today per gram in naira for 24K, 22K, 21K and 18K, dated, with how naira prices are set, the CBN gold purchase programme and VAT.",
     "php": "Gold rate today in the Philippines: the gold price per gram in pesos for 24K, 22K, 21K (Saudi gold), 18K and 14K, dated, with pawnshop and BSP buying rules.",
     "lkr": "Gold price in Sri Lanka today per pawn (8 g sovereign) and per gram in rupees for 24K, 22K, 21K and 18K, with a price graph and Sea Street rates.",
     "hkd": "Gold price in Hong Kong today per tael (37.429 g) and per gram in HKD for 24K chuk kam, 22K and 18K, with the gold marks and a price graph.",
@@ -1042,6 +1042,20 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
         faqs = [("What is the gold price per gram in Norway today?",
                  f"At the last reported price ({d}), the gold value was {m(ref_karat_g(24))} per gram of 24K, {m(ref_karat_g(18))} of 18K (750), "
                  f"{m(ref_karat_g(14))} of 14K (585) and {m(ref_karat_g(9))} of 9K (375). These are spot-based figures before VAT. Dealers sell above them and buy back below them. "
+                 "The board on this page shows the live figure.")] + faqs
+        fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
+    if slug == "ngn" and ref_has("NGN"):
+        # Answer-first dated lede for "gold price in Nigeria today" and "price of gold per gram in naira" (A41, 12 Dec, queue row 43)
+        d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+        m = lambda v: money_ref(v, "NGN", 0)
+        lede = (f"<strong>Gold price in Nigeria today: at the last reported price ({d}), 24K gold was {m(ref_karat_g(24))} per gram, "
+                f"22K {m(ref_karat_g(22))}, 21K {m(ref_karat_g(21))} and 18K {m(ref_karat_g(18))}, the gold value before the dealer's margin and any workmanship charge.</strong> "
+                f"One troy ounce of pure gold was about {m(ref_karat_g(24) * OZT_G)}. The board below updates live with the time of each price, for 24K to 9K and per ounce and kilo. "
+                "No Nigerian body publishes a daily retail rate, so weigh a piece, find its karat in the table and compare any naira quote with that gold value. "
+                "For the same karats in other currencies see the <a href='/gold-price/21k/'>21K gold price</a> and the <a href='/gold-price/18k/'>18K gold price</a>.")
+        faqs = [("What is the price of 1 gram of gold in Nigeria today?",
+                 f"At the last reported price ({d}), the gold value was {m(ref_karat_g(24))} per gram of 24K, {m(ref_karat_g(22))} of 22K, {m(ref_karat_g(21))} of 21K "
+                 f"and {m(ref_karat_g(18))} of 18K. These are spot-based figures. Jewellers sell above them and buyers pay below them, and the naira exchange rate moves them as much as the world price does. "
                  "The board on this page shows the live figure.")] + faqs
         fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     if slug == "egp" and ref_has("EGP"):
