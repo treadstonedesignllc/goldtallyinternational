@@ -155,3 +155,115 @@ Builders and A36: take the highest unused pitch, mark it `USED <date> slot <N>` 
 - Sources: https://WWW.Britannica.com/one-good-fact/what-bling-can-be-found-on-nasa-space-suits ; https://www.nesdis.noaa.gov/news/good-gold-are-satellites-covered-gold-foil ; https://si.edu/object/gold-visor-apollo-extravehicular:nasm_A20050453000
 - Visuals: a helmet visor sliding down; sun rays bouncing off on "infrared" while a rainbow beam passes through; a ruler zooming to "0.000002 inch".
 - Note: distinct from episode 17 (Webb telescope); keep it about people, not mirrors.
+
+### 21. The world's oldest gold treasure (added 2026-12-12)
+- Hook: A digger driver found the world's oldest gold treasure by accident.
+- Learns: In October 1972 excavator operator Raycho Marinov hit an ancient cemetery in Varna, Bulgaria. Its 294 graves, from about 4600 BC, held about 3,000 gold objects weighing some 6 kg: the oldest worked gold known anywhere.
+- Twist: One grave, number 43, held more gold than had been found in the rest of the world for that whole age. And some of the richest graves had no body in them at all.
+- Sources: https://visit.varna.bg/en/varna_oldest_gold_treasure_in_the_world.html ; https://www.livescience.com/archaeology/varna-gold-humanitys-first-gold-jewelry-was-found-in-a-cemetery-with-a-gold-penis-sheath ; https://www.historyhit.com/locations/varna-necropolis/
+- Visuals: an excavator bucket clanking on "by accident" with gold glinting in the soil; a "6,600 years" counter spinning back while Tally holds a tiny bead; grave 43 glowing brighter than a whole world map on "more gold".
+- Note: sources end the date range at 4300 or 4200 BC; say "about 6,500 years ago" or "from about 4600 BC". Skip the grave 43 sheath detail.
+
+### 22. A golden record for aliens (added 2026-12-12)
+- Hook: A gold record is leaving our solar system with Earth's sounds.
+- Learns: Each Voyager spacecraft (launched 1977) carries a 12-inch gold-plated copper record with greetings in 55 languages, music, nature sounds and 116 pictures. The cover shows how to play it, using maths rather than words.
+- Twist: The cover also carries a tiny patch of uranium-238. Half of it decays every 4.51 billion years, so whoever finds it can tell how long it has been travelling.
+- Sources: https://science.nasa.gov/mission/voyager/voyager-golden-record-overview ; https://science.nasa.gov/mission/voyager/golden-record-cover ; https://www.planetary.org/articles/the-voyager-golden-records
+- Visuals: a record spinning out of a spacecraft into the stars; sound waves (whale song, rain, a hello) bubbling out on "sounds"; a ticking clock made of glowing atoms on "uranium".
+- Note: give no current distance (not in the opened sources). The record is gold-plated copper, never "solid gold".
+
+### 23. A gold olive branch on the Moon (added 2026-12-12)
+- Hook: Apollo 11 left a little gold olive branch on the Moon.
+- Learns: In July 1969 Armstrong and Aldrin left a gold replica of an olive branch, a symbol of peace, in a small packet with an Apollo 1 patch, medals for Soviet cosmonauts Gagarin and Komarov, and a disk of goodwill messages from leaders of 73 countries.
+- Twist: The packet sat in Aldrin's sleeve pocket and was almost forgotten; it was tossed down from the ladder as they climbed back in.
+- Sources: https://www.pbs.org/newshour/science/apollo-11-carried-a-message-of-peace-to-the-moon-but-neil-and-buzz-almost-forgot-to-leave-it-behind ; https://nasa.gov/wp-content/uploads/static/history/alsj/a11/a11memorials.html
+- Visuals: a tiny gold branch glinting in grey moon dust; a pocket zip opening on "almost forgotten"; flags of many countries orbiting the disk on "73 countries".
+- Note: Royal Museums Greenwich says Apollo 12's Alan Bean also left a golden olive branch; keep to Apollo 11 as PBS and NASA state. Say "almost forgotten" for the packet, as PBS reports, not specifically the branch.
+
+### 24. The plaster Oscars (added 2026-12-12)
+- Hook: For three years, Oscar winners took home plaster, not metal.
+- Learns: The Oscar statuette is solid bronze plated in 24 karat gold, 13.5 inches tall and 8.5 pounds. During World War II a metal shortage meant the 1943, 1944 and 1945 Oscars were painted plaster.
+- Twist: After the war the Academy invited winners to swap their plaster figures for real gold-plated ones. Casablanca's winners got plaster.
+- Sources: https://www.oscars.org/oscars/statuette ; https://atlasobscura.com/articles/during-wwii-the-only-men-getting-plastered-for-oscar-night-were-the-statuettes ; https://www.history.com/articles/academy-awards-called-oscars-nickname-origin
+- Visuals: a golden statuette that dulls to chalky white on "plaster"; a "1943 to 1945" stamp; Tally handing a plaster figure through a swap window and getting a shiny one back on "swap".
+- Note: the core metal changed over the years (Britannia metal from 1982, bronze again from 2016); say "today's statuette". Show only a generic gold figure, never the real design or logo.
+
+### 25. The golden spike that was never left in (added 2026-12-12)
+- Hook: America's famous golden railroad spike was pulled out straight away.
+- Learns: On 10 May 1869 the first transcontinental railroad was joined at Promontory Summit, Utah, with a ceremonial spike of 17.6 karat gold, 5 5/8 inches long. It was only tapped gently into a pre-drilled tie so it would not be marked.
+- Twist: Then the gold spike was removed and ordinary iron spikes went in. Leland Stanford swung at the last spike and hit the tie instead; the telegraph sent one word: D-O-N-E. The gold spike is now in a museum at Stanford University.
+- Sources: https://www.nps.gov/gosp/learn/historyculture/four-special-spikes.htm ; https://news.stanford.edu/stories/2019/05/first-transcontinental-railroad-stanford-forever-linked ; https://www.nps.gov/gosp/faqs.htm
+- Visuals: two locomotives nosing together; a hammer missing the spike with a comic "thunk" on "hit the tie"; telegraph letters D-O-N-E tapping across a map on "one word".
+- Note: NPS says "carat" for the gold (17.6); write "karat" on screen. Skip the cost of the gold.
+
+### 26. The bank vault that saved 20,000 gold pieces (added 2026-12-12)
+- Hook: Rumours said Afghanistan's ancient gold was melted. It was hiding.
+- Learns: In 1978 to 1979 archaeologist Viktor Sarianidi dug six graves at Tillya Tepe, "Hill of Gold", in northern Afghanistan and found more than 20,000 gold objects about 2,000 years old. Around 1989 museum staff secretly moved them into the central bank vault in Kabul.
+- Twist: For years people said the treasure had been taken to Moscow, melted down or sold. When the vault was cracked open in 2003 to 2004, the gold was still there, in the plastic bags used 25 years earlier.
+- Sources: https://www.nationalgeographic.com/history/world-history-magazine/article/discoveries-bactrian-gold-afghanistan-silk-road ; https://www.neh.gov/humanities/2008/julyaugust/feature/now-you-see-them ; https://www.smithsonianmag.com/arts-culture/lost-found-7605081/ ; https://archive.archaeology.org/0311/newsbriefs/tilyatepe.html
+- Visuals: a sandy hill with a "Hill of Gold" sign and sparkles; a heavy safe door with question marks swirling (Moscow? melted? sold?) on "rumours"; a circular saw spark shower, then gold spilling out of plastic bags on "still there".
+- Note: sources differ on when the safe opened (August 2003 vs April 2004); say "2003 to 2004" or "after 15 years". Keep it about the keepers and the find; no politics.
+
+### 27. Termites that find gold (added 2026-12-12)
+- Hook: Termites can show geologists where gold is buried.
+- Learns: CSIRO scientists in Western Australia found that termites and ants dig down into soil carrying traces of a hidden gold deposit and bring them up into their mounds. Mounds with high gold levels point to a bigger deposit underneath (2012).
+- Twist: The insects even store metals in their bodies as tiny stones, like kidney stones. Small mounds work as well as the giant ones.
+- Sources: https://csiropedia.csiro.au/ant-and-termite-colonies-unearth-gold ; https://sciencedaily.com/releases/2012/12/121211095007.htm ; https://www.eurekalert.org/news-releases/801796
+- Visuals: a cutaway of a mound with termites carrying glittering grains upward on "bring up"; a geologist's map with a gold "X" under a mound; Tally peering into a tiny ant hill on "small mounds".
+- Note: say "traces of gold", never that termites eat or make gold. Depth (4 to 5 m) is only in CSIRO's video; leave it out.
+
+### 28. The mask that was not Agamemnon (added 2026-12-12)
+- Hook: The famous "Mask of Agamemnon" is centuries older than Agamemnon.
+- Learns: In 1876 Heinrich Schliemann dug up a gold death mask in a royal grave at Mycenae, Greece, and believed he had found the face of King Agamemnon of the Trojan War story.
+- Twist: Modern dating puts the mask at about 1550 to 1500 BC, roughly 300 years before Agamemnon could have lived. The face belongs to someone history has forgotten. It is in the National Archaeological Museum, Athens.
+- Sources: https://www.livescience.com/archaeology/mask-of-agamemnon-a-gold-death-mask-once-thought-to-be-evidence-of-the-trojan-war ; https://www.neh.gov/humanities/2016/fall/curio/one ; https://webhelper.brown.edu/joukowsky/courses/greekpast/4917.html
+- Visuals: a gold mask rising out of a shaft grave; a name tag "Agamemnon" peeling off on "older"; a timeline where the mask sits far to the left of the Trojan War marker.
+- Note: Schliemann's famous line is quoted in different words by different sources; do not quote it, just say he believed it was Agamemnon.
+
+### 29. The Golden Pavilion is younger than you think (added 2026-12-12)
+- Hook: Kyoto's 600-year-old Golden Pavilion was rebuilt in 1955.
+- Learns: Kinkaku-ji was built in 1397 as the retirement villa of shogun Ashikaga Yoshimitsu and later became a Zen temple. Its top two floors are covered in gold leaf.
+- Twist: In 1950 a fire destroyed it completely. The pavilion you see is an exact copy finished in 1955, and in 1986 to 1987 it got new gold leaf five times thicker than before, about 20 kg of it.
+- Sources: https://www.worldhistory.org/Kinkakuji/ ; https://en.wikipedia.org/wiki/Kinkaku-ji ; https://www2.city.kyoto.lg.jp/bunshi/bunkazai/isan-m-e.htm
+- Visuals: a golden pavilion reflected in a pond; flames dissolving it on "1950", then it rebuilding plank by plank; gold leaf sheets stacking up to "x5" on "thicker".
+- Note: say "a fire set on purpose" without naming the person; the 20 kg and five times figures are from Wikipedia only.
+
+### 30. The gold toilet you could actually use (added 2026-12-12)
+- Hook: An artist made a working toilet out of solid gold.
+- Learns: Maurizio Cattelan's artwork "America" is a fully working toilet made of 103 kg of 18 karat gold. At the Guggenheim in New York (from 2016) more than 100,000 people queued to use it, booking slots.
+- Twist: In September 2019 thieves ripped it out of Blenheim Palace in England. Because it was plumbed in, the raid flooded the palace, and the gold was never seen again.
+- Sources: https://en.wikipedia.org/wiki/America_(Cattelan) ; https://www.npr.org/2019/09/14/760822076/british-authorities-are-scrambling-to-find-a-stolen-solid-gold-toilet ; https://www.dezeen.com/2019/09/16/maurizio-cattelan-gold-toilet-blenheim-palace-news/
+- Visuals: a gleaming gold toilet under a museum spotlight; a long queue with a ticket counter on "100,000"; water gushing across a palace floor on "flooded".
+- Note: no money values (sources vary). Keep it light and factual; no instructions about the theft.
+
+### 31. The ship of gold (added 2026-12-12)
+- Hook: One sunken ship helped cause a financial panic.
+- Learns: On 12 September 1857 the SS Central America sank in a hurricane off South Carolina, carrying California gold rush gold, about 15 tons by National Geographic's estimate. 425 people died.
+- Twist: The lost gold shook trust in banks and helped trigger the Panic of 1857. The wreck was found in 1988, and divers brought up coins, bars and nuggets, plus the oldest known jeans.
+- Sources: https://www.nationalgeographic.com/history/article/shipwreck-ss-central-america-panic-1857 ; https://www.livescience.com/47879-ship-of-gold-excavation-treasures.html ; https://postalmuseum.si.edu/sinking-of-the-%E2%80%9Ccentral-america%E2%80%9D-%E2%80%93-and-its-rebirth
+- Visuals: a paddle steamer tossed by waves; gold crates sliding to the sea floor; a bank front with a crowd and falling "PANIC 1857" letters on "panic"; a pair of jeans floating up with the coins on "jeans".
+- Note: deaths: 425 (NatGeo, Live Science) vs more than 450 (Postal Museum); use 425 or "hundreds". Gold weight: say "tons of gold". No dollar values.
+
+### 32. The buckle with a secret (added 2026-12-12)
+- Hook: A king's gold buckle in England had a hidden compartment.
+- Learns: In 1939 Basil Brown, digging for landowner Edith Pretty at Sutton Hoo, England, found the imprint of a 27 m ship burial from the early 600s. Ship timbers and body had dissolved in the acid soil, but the gold survived, including a buckle made with over 400 g of gold.
+- Twist: The buckle's plate is a hollow box that opens at the back with sliding catches; it may once have held something precious. The burial may be King Raedwald's, but nobody can say for sure.
+- Sources: https://www.britishmuseum.org/explore/highlights/articles/k/the_sutton_hoo_ship-burial.aspx ; https://smarthistory.org/sutton-hoo-ship-burial-2 ; https://www.worldhistory.org/image/5100/the-sutton-hoo-great-gold-buckle/
+- Visuals: a ghost outline of a ship made of rivets in the sand on "imprint"; a gold buckle flipping over and its back sliding open on "hidden"; a crown with a question mark on "Raedwald".
+- Note: the hollow box detail is from World History Encyclopedia only; the British Museum gives the 400 g. Distinct from the Staffordshire Hoard (#14).
+
+### 33. A pagoda tipped with a 76-carat diamond (added 2026-12-12)
+- Hook: Myanmar's Shwedagon Pagoda is covered in gold and crowned with diamonds.
+- Learns: The Shwedagon in Yangon rises 99 m, or 112 m to the tip of its crown. Its brick dome is covered in gold plates, and the crown carries thousands of diamonds and rubies (5,448 and 2,317 by most counts).
+- Twist: At the very top sits a single 76-carat diamond, so high nobody on the ground can see it. Legend says the stupa holds eight hairs of the Buddha and is 2,500 years old; archaeologists date the first building to between the 6th and 10th centuries.
+- Sources: https://en.wikipedia.org/wiki/Shwedagon_Pagoda ; https://www.sacred-destinations.com/burma/yangon-shwedagon-pagoda ; https://structurae.net/en/structures/shwedagon-pagoda
+- Visuals: camera tilting up a golden stupa at sunset; sparkles climbing to the crown on "diamonds"; a zoom to one diamond at the tip with a "76 carats" tag on "very top".
+- Note: a sacred site; Tally speaks with respect. The 76-carat figure is in all three sources but flagged as uncited on Wikipedia: say "a diamond of about 76 carats, by most accounts". Skip the 13,153 gold plates (one source only).
+
+### 34. A 3,600-year-old map of the sky (added 2026-12-12)
+- Hook: Looters found the world's oldest picture of the night sky.
+- Learns: The Nebra sky disc from Germany, about 3,600 years old, is a 32 cm bronze plate with 50 g of gold inlaid as a sun or full moon, a crescent moon, stars that may be the Pleiades, and arcs that may mark the solstices on the horizon.
+- Twist: Treasure hunters dug it up illegally with metal detectors in 1999. Police only recovered it in 2002, and ESA calls it the oldest concrete depiction of astronomical phenomena we know.
+- Sources: https://www.livescience.com/archaeology/nebra-sky-disc-the-worlds-oldest-depiction-of-astronomical-phenomena-and-it-may-depict-the-pleiades ; https://www.esa.int/ESA_Multimedia/Images/2022/03/The_Nebra_Sky_Disc
+- Visuals: a dark green disc with gold shapes appearing one by one (sun, moon, stars) on the words; a gold arc sliding along the edge while the sun sets on "solstices"; a police siren flash on "recovered".
+- Note: keep apart from the Berlin Gold Hat (#11): this one is a map, that one a calendar. Do not say where the 2002 sting happened (not in the opened sources). One study disputed the date; say "about 3,600 years old".
