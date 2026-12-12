@@ -1,1 +1,181 @@
-{}
+{
+ "id": "sample-26",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "slot_utc": "2026-12-12T04:41Z",
+ "music": "hype",
+ "title": "Earthquakes may grow gold nuggets",
+ "lesson": "Quartz is piezoelectric: squeezed, it makes a voltage. In a 2024 Nature Geoscience study, Monash University geologists stressed quartz with a motor in a gold-rich fluid and gold deposited on the quartz, preferring grains of gold already there, so earthquakes may help grow big nuggets in quartz veins.",
+ "surprise": "Quartz squeezed by earthquakes may act like a natural battery that plates new gold onto old gold, one quake at a time.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "goldfield",
+   "camera": "punch",
+   "title": "Earthquakes may grow gold nuggets.",
+   "highlight": [
+    "Earthquakes",
+    "grow"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "say": "Earthquakes might be growing gold nuggets. With electricity!"
+  },
+  {
+   "type": "story",
+   "setting": "goldfield",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "Most gold nuggets come from veins of quartz. So how does so much gold end up in one spot?"
+  },
+  {
+   "type": "quake",
+   "mode": "squeeze",
+   "title": "The clue: quartz",
+   "cue": "squeeze",
+   "elec_cue": "electricity",
+   "lighter_cue": "barbecue",
+   "label_cue": "electricity",
+   "top_label": "Quartz",
+   "label": "Squeeze it: electricity",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "say": "Here's the clue. Quartz is piezoelectric. Squeeze it, and it makes electricity. It's the trick behind some barbecue lighters."
+  },
+  {
+   "type": "quake",
+   "mode": "shake",
+   "title": "Deep underground",
+   "cue": "earthquake",
+   "vein_cue": "veins",
+   "again_cue": "again",
+   "top_label": "Earthquake!",
+   "vein_label": "Quartz vein",
+   "label": "Squeezed again and again",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "say": "Now picture an earthquake. Quartz veins deep underground get squeezed, again and again, quake after quake."
+  },
+  {
+   "type": "quake",
+   "mode": "lab",
+   "title": "So scientists tested it",
+   "year_cue": "2024",
+   "shake_cue": "motor",
+   "hour_cue": "hour",
+   "gold_cue": "liquid",
+   "stuck_cue": "stuck",
+   "top_label": "2024",
+   "time_label": "1 hour",
+   "liquid_label": "Gold liquid",
+   "label": "Monash University, Australia",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "say": "In 2024, scientists in Australia tested it. A motor hammered quartz for an hour, in a liquid full of gold. Gold came out and stuck to the quartz."
+  },
+  {
+   "type": "quake",
+   "mode": "grow",
+   "title": "The twist",
+   "riser": true,
+   "stick_cue": "piled",
+   "grow_cue": "grew",
+   "label_cue": "liked",
+   "gold_label": "Old gold",
+   "quartz_label": "Bare quartz",
+   "label": "New gold sticks to old gold",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "say": "But here's the twist. New gold liked old gold best. It piled onto grains of gold already there, so they grew bigger."
+  },
+  {
+   "type": "quake",
+   "mode": "battery",
+   "title": "A battery made of rock",
+   "cue": "battery",
+   "electrode_cue": "electrode",
+   "quake_cue": "quake",
+   "top_label": "A natural battery",
+   "label": "Gold is the electrode",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "say": "The lead scientist says quartz acts like a natural battery, with gold as the electrode. Every quake adds a little more."
+  },
+  {
+   "type": "story",
+   "setting": "goldfield",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "happy",
+     "pose": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "So a giant gold nugget may be thousands of earthquakes in the making. Scientists are still testing the idea."
+  },
+  {
+   "type": "end",
+   "line": "Earthquakes may grow gold nuggets",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Most of the world's gold nuggets come from veins of quartz, and earthquakes may be how they grow. Quartz is piezoelectric: put it under stress and it makes a voltage, the same effect used in some barbecue lighters and watches. In a 2024 study in Nature Geoscience, Monash University geologists led by Dr Chris Voisey stressed quartz crystals with a motor in a gold-rich fluid. The quartz deposited gold onto its surface, and the gold tended to build up on grains of gold that were already there. Lead author Chris Voisey compared the quartz to a natural battery, with gold as the electrode, adding a little more gold with each seismic event. It is a pilot study, so scientists are still testing how much this happens in nature. Follow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#geology",
+  "#earthquake",
+  "#science",
+  "#didyouknow",
+  "#goldfacts",
+  "#quartz"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-quake-gold",
+ "sources": [
+  "Monash University news, 3 Sep 2024, earthquake electricity and giant gold nuggets: quartz generates an electric charge when subjected to stress (piezoelectricity); a motor simulated the shaking of an earthquake on quartz in a gold-rich fluid; the quartz electrochemically deposited gold onto its surface; gold tended to deposit on existing gold grains; Voisey: 'the quartz acts like a natural battery, with gold as the electrode, slowly accumulating more gold with each seismic event'. (monash.edu, Faculty of Science news, 2024)",
+  "Voisey et al., Nature Geoscience 2024, doi 10.1038/s41561-024-01514-1 (via Monash Lens, 4 Sep 2024: piezoelectric materials generate a charge under stress, examples barbecue lighters and wristwatches; gold more likely deposited onto existing grains of gold than on quartz). https://lens.monash.edu/2024/09/04/1386987/how-do-you-make-a-giant-gold-nugget-take-a-vein-of-quartz-add-a-few-thousand-earthquakes",
+  "Eos, 8 Oct 2024, Earthquakes may lace quartz veins with gold: most of the world's gold nuggets come from veins of quartz; Voisey pounded quartz crystals in a gold-bearing solution for an hour; gold prefers metallic gold over quartz; a first demonstration. https://eos.org/articles/earthquakes-may-lace-quartz-veins-with-gold",
+  "Scientific American, 2024, Earthquakes may forge large gold nuggets: Voisey, 'This is very much the pilot study for this technique'. https://www.scientificamerican.com/article/earthquakes-may-forge-large-gold-nuggets/"
+ ]
+}

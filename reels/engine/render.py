@@ -597,6 +597,43 @@ def sfx_events(script, words):
                 ev.append((st + r0, "whoosh"))
                 h0 = max(r0 + 1, _cue(s, words, s.get("place_cue"), r0 + 2.2))
                 ev.append((st + h0, "impact")); ev.append((st + h0 + .3, "coin"))
+        if t == "quake":
+            m = s.get("mode", "squeeze")
+            if m == "squeeze":
+                c0 = _cue(s, words, s.get("cue"), .5)
+                ev.append((st + .15, "pop")); ev.append((st + c0 - .2, "impact"))
+                e0 = _cue(s, words, s.get("elec_cue"), c0 + 1)
+                ev.append((st + e0, "ding"))
+                l0 = _cue(s, words, s.get("lighter_cue"), e0 + 1.5)
+                ev.append((st + l0, "pop")); ev.append((st + l0 + .35, "whoosh2"))
+            elif m == "shake":
+                q0 = _cue(s, words, s.get("cue"), .4)
+                ev.append((max(0, st + q0 - 1.9), "riser")); ev.append((st + q0, "impact")); ev.append((st + q0 + .5, "impact"))
+                ev.append((st + _cue(s, words, s.get("vein_cue"), q0 + .6), "pop"))
+                a0 = _cue(s, words, s.get("again_cue"), q0 + 1.5)
+                ev.append((st + a0, "impact")); ev.append((st + a0 + .45, "ding"))
+            elif m == "lab":
+                y0 = _cue(s, words, s.get("year_cue"), .3)
+                ev.append((st + y0, "pop"))
+                h0 = _cue(s, words, s.get("shake_cue"), y0 + 1.2)
+                for k in range(4):
+                    ev.append((st + h0 + .1 + k * .25 * 2, "impact"))
+                g0 = _cue(s, words, s.get("gold_cue"), h0 + 1)
+                ev.append((st + g0, "pop"))
+                ev.append((st + _cue(s, words, s.get("hour_cue"), h0 + 1.5), "ding"))
+                ev.append((st + _cue(s, words, s.get("stuck_cue"), g0 + 1.5), "coin"))
+            elif m == "grow":
+                ev.append((st + .15, "pop"))
+                k0 = _cue(s, words, s.get("stick_cue"), .8)
+                ev.append((st + k0 - .2, "whoosh")); ev.append((st + k0 + .5, "coin"))
+                g0 = _cue(s, words, s.get("grow_cue"), k0 + 1.6)
+                ev.append((max(0, st + g0 - 1.9), "riser")); ev.append((st + g0, "impact")); ev.append((st + g0 + .3, "ding"))
+            else:
+                b0 = _cue(s, words, s.get("cue"), .3)
+                ev.append((st + b0, "pop"))
+                ev.append((st + _cue(s, words, s.get("electrode_cue"), b0 + 1.2), "ding"))
+                q0 = _cue(s, words, s.get("quake_cue"), b0 + 2.4)
+                ev.append((st + q0, "impact")); ev.append((st + q0 + .55, "coin")); ev.append((st + q0 + 1.1, "coin"))
         if t == "statement" and s.get("art"):
             for k in range(3 if s["art"].get("type") == "seeds" else 2):
                 ev.append((st + .9 + k * .9, "pop"))
