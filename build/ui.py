@@ -119,7 +119,7 @@ def zakat_tool():
 </div></form>'''
 
 
-def karat_tool():
+def karat_tool(rows=""):
     marks = "".join(f'<option value="{m}">{m} ({k}K)</option>' for k, m in KARATS)
     return f'''<form class="tool" data-tool="karat" novalidate aria-label="Karat and purity converter">
 <div class="tool-in"><div class="fgrid">
@@ -128,7 +128,7 @@ def karat_tool():
 <div class="field"><label for="k-m">Hallmark</label><select id="k-m" name="mark"><option value="">Not a standard mark</option>{marks}</select></div>
 <div class="field"><label for="k-c">Currency</label>{cur_select("k-c")}</div>
 </div>
-<div class="tbl-wrap mt2"><table class="tbl"><caption class="sr">Standard gold grades</caption><thead><tr><th scope="col">Karat</th><th scope="col">Hallmark</th><th scope="col">Purity</th><th scope="col">Per gram</th></tr></thead><tbody data-o="table"></tbody></table></div>
+<div class="tbl-wrap mt2"><table class="tbl"><caption class="sr">Standard gold grades</caption><thead><tr><th scope="col">Karat</th><th scope="col">Hallmark</th><th scope="col">Purity</th><th scope="col">Per gram</th></tr></thead><tbody data-o="table">{rows}</tbody></table></div>
 </div>
 <div class="tool-out" aria-live="polite">
 <div><div class="lbl">Purity</div><div class="big" data-o="purity">…</div><p class="mb0 muted" data-o="parts"></p></div>

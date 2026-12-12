@@ -255,18 +255,44 @@ tool_page("/tools/zakat-on-gold-calculator/", "Zakat on Gold", "Zakat on Gold Ca
           [G("zakat-on-gold-explained", "Zakat on gold explained", "Nisab, hawl, jewellery and a worked example."), G("tola-to-grams", "Tola to grams", "For weights recorded in tola."),
            G("gold-hallmarks-explained", "Gold hallmarks explained", "Find the karat of each piece.")], extra=nisab_today())
 
-tool_page("/tools/karat-purity-converter/", "Karat and Purity", "Karat to purity converter: percentage and hallmark",
-          "Convert gold karat to percentage purity, hallmark number and value per gram, in either direction, for 9K to 24K and any custom grade.",
-          "Karat and purity converter", "Type a karat, a percentage or pick a hallmark. The other two fill in, with the value per gram, per tola and per ounce at today's price.",
-          art.art_karat(), ui.karat_tool(),
+KARAT_SHOWN = ((24, "999", "99.9%"), (22, "916", "91.67%"), (21, "875", "87.5%"), (18, "750", "75%"), (14, "585", "58.5%"), (10, "417", "41.7%"), (9, "375", "37.5%"))
+
+
+def karat_rows():
+    """Server-rendered rows of the converter's grade table at the dated reference price (USD), same columns as app.js, which replaces them live (A41, queue row 46)."""
+    if not REF:
+        return ""
+    return "".join(f'<tr{" class=on" if k == 18 else ""}><th scope=row>{k}K</th><td>{m}</td><td>{p}</td><td>{money_ref(ref_karat_g(k), "USD", 2)}</td></tr>' for k, m, p in KARAT_SHOWN)
+
+
+def karat_lede():
+    """Answer-first lede for the karat converter: the rule and the common grades, then a dated value per gram (A41, queue row 46)."""
+    base = ('<strong>Gold purity is karat ÷ 24: 22K is 91.67% gold (hallmark 916), 21K is 87.5% (875), 18K is 75% (750), 14K is 58.5% (585) and 9K is 37.5% (375).</strong> ')
+    tail = ' Type a karat or a percentage, or pick a hallmark, and the other two fill in with the value per gram, tola and ounce.'
+    if not REF:
+        return base + 'A gram of 18K is worth 75% of the <a href="/gold-price/24k/">24K price per gram</a>.' + tail
+    when = REF["updated"].strftime("%d %B %Y").lstrip("0")
+    return (base + f'At the last reported spot price of {money_ref(REF["oz"], "USD", 0)} an ounce ({when}), 1 gram of '
+            f'<a href="/gold-price/18k/">18K gold</a> holds about {money_ref(ref_karat_g(18), "USD", 2)} of gold and 1 gram of '
+            f'<a href="/gold-price/14k/">14K</a> about {money_ref(ref_karat_g(14), "USD", 2)}, before any dealer margin.' + tail)
+
+
+tool_page("/tools/karat-purity-converter/", "Karat and Purity", "Gold Karat to Percentage Converter: Purity, Hallmark, Value",
+          "Convert gold karat to percentage purity and hallmark number either way, 9K to 24K or any grade such as 20K, with today's value per gram, tola and ounce.",
+          "Gold karat to percentage converter: purity, hallmark and value", karat_lede(),
+          art.art_karat(), ui.karat_tool(karat_rows()),
           '''<h2>The formula</h2>
 <p><strong>Purity = karat ÷ 24.</strong> Standard grades use their legal fineness: 14K is 58.5% (585) and 22K is 91.67% (916). 24K is calculated as pure gold.</p>
 <p><strong>Value per gram = spot price per gram × purity.</strong></p>
-<p>Hallmark numbers are parts per 1,000: 750 means 75% gold. A purity of 75% is 18 parts in 24, so 18K.</p>''',
+<p>Hallmark numbers are parts per 1,000: 750 means 75% gold. A purity of 75% is 18 parts in 24, so 18K.</p>
+<h2>Grades the table does not list</h2>
+<p>Type any karat and the converter works it out. Two grades people often ask about are 20K and 23K. 20K is 20 ÷ 24 = 83.33% gold, hallmarked 833, and 23K is 95.83%, hallmarked 958. Both are among the six grades the <a href="https://www.bis.gov.in/hallmarking-overview/hallmarking-faqs/hallmarking-faq" rel="noopener">Bureau of Indian Standards</a> hallmarks in India (14, 18, 20, 22, 23 and 24 carat). The United Kingdom sets six gold standards of fineness instead: 375, 585, 750, 916, 990 and 999 (<a href="https://www.legislation.gov.uk/ukpga/1973/43/schedules" rel="noopener">Hallmarking Act 1973, Schedule 2</a>).</p>
+<p>The full <a href="/guides/gold-karats-explained/">gold karat chart</a> shows where each karat is sold and how colour and strength change. To value a piece by weight, use the <a href="/tools/gold-value-calculator/">gold value calculator</a>.</p>''',
           [("How do I convert karat to percentage?", "Divide the karat by 24 and multiply by 100. 18K is 18 ÷ 24 = 75%."),
            ("Why is 14K 58.5% and not 58.33%?", "14 ÷ 24 is 58.33%, but most 14K gold is made to the 585 standard, which allows a small margin above the minimum. Gold Tally International uses 58.5%."),
+           ("What percentage is 20K gold?", "83.33% (20 ÷ 24), hallmarked 833. It is a BIS grade in India and less common elsewhere."),
            ("What karat is 916?", "22K."), ("What karat is 875?", "21K, widely sold in the Gulf and Egypt.")],
-          [G("gold-hallmarks-explained", "Gold hallmarks explained", "Every common mark and what it means."), G("22k-vs-24k-gold", "22K vs 24K gold", "Strength, colour and price."),
+          [G("gold-karats-explained", "Gold karat chart", "24K to 9K: purity, marks and where each is sold."), G("gold-hallmarks-explained", "Gold hallmarks explained", "Every common mark and what it means."),
            G("how-much-is-a-14k-gold-chain-worth", "How much is a 14K chain worth?", "Purity in practice.")])
 
 tool_page("/tools/dubai-vs-home-gold-price/", "Dubai vs Home", "Dubai vs home gold price: is gold cheaper in Dubai?",
