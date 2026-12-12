@@ -24,6 +24,9 @@ if not SOURCE:
 images = json.loads((DATA / "article_images.json").read_text())
 queries = json.loads((DATA / "image_queries.json").read_text())
 used = {(v.get("source", "Pexels"), v.get("pexels_id") or v.get("photo_id")) for v in images.values()}
+# Photos the reviewer rejected (faces, brands, off topic) are never picked again.
+REJ = DATA / "image_rejects.json"
+used |= {tuple(x) for x in (json.loads(REJ.read_text()) if REJ.exists() else [])}
 
 # Every guide slug and kind, read from the source files.
 guides = []
