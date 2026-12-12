@@ -1,0 +1,42 @@
+# Pinterest: schedules the next day's 10 fresh pins through Postiz (CEO, 12 Dec 2026).
+# Every page gets three designs over time; ops/data/pinned.json prevents repeats. Runs 22:13 Dhaka daily.
+name: Pins
+
+on:
+  schedule:
+    - cron: "13 16 * * *"
+  workflow_dispatch:
+    inputs:
+      count:
+        description: "How many pins to schedule"
+        required: false
+        default: "10"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pins
+  cancel-in-progress: false
+
+jobs:
+  pins:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests pillow
+      - name: Schedule pins in Postiz
+        env:
+          POSTIZ_API_KEY: ${{ secrets.POSTIZ_API_KEY }}
+        run: python3 tools/pins.py schedule ${{ github.event.inputs.count || '10' }}
+      - name: Record
+        run: |
+          [ -f ops/data/pinned.json ] || exit 0
+          git config user.name "Gold Tally Pins"; git config user.email "pins@goldtallyinternational.com"
+          git add ops/data/pinned.json; git diff --cached --quiet && exit 0
+          git commit -qm "Pins scheduled $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 10; done
