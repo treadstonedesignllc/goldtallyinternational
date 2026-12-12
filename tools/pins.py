@@ -252,13 +252,19 @@ def schedule(count):
             used = sum(1 for x in ledger if x.startswith(p["url"] + "|"))
             cands.append((used, {"price": 0, "guide": 1, "tool": 2}[p["kind"]], random.random(), key_, k, p))
     cands.sort(key=lambda c: c[:3])
-    picked, seen = [], set()
+    # Rotate through the boards so every day mixes prices, guides, jewellery, selling, zakat, basics, facts and tools.
+    by_board = {}
     for c in cands:
-        if c[5]["url"] in seen:
-            continue
-        picked.append(c); seen.add(c[5]["url"])
-        if len(picked) >= count:
-            break
+        by_board.setdefault(c[5]["board"], []).append(c)
+    order = sorted(by_board, key=lambda b: ["gold-price-today", "gold-buying-guide", "gold-jewellery-guide", "selling-gold",
+                                            "gold-calculators", "gold-basics", "zakat-on-gold", "gold-facts"].index(b) if b in boards else 99)
+    picked, seen = [], set()
+    while len(picked) < count and any(by_board.values()):
+        for b in order:
+            while by_board[b] and by_board[b][0][5]["url"] in seen:
+                by_board[b].pop(0)
+            if by_board[b] and len(picked) < count:
+                c = by_board[b].pop(0); picked.append(c); seen.add(c[5]["url"])
     day = datetime.now(DHAKA).date() + timedelta(days=1)
     out = Path("/tmp/pins"); out.mkdir(exist_ok=True)
     for i, (_, _, _, key_, k, p) in enumerate(picked):
