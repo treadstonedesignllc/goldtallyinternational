@@ -2,6 +2,55 @@
 
 One short entry per run, newest first.
 
+## 2026-12-12T05:32Z (11:32 Dhaka, 12 Dec), A40 run 8
+- latest.json: status "error" 403 again, checked 00:00Z (the 05:05Z pull had not run by 05:32Z). history.csv still does not exist. No API figures since launch.
+- Change since run 7 (23:33Z) and previous week: none in the data. Latest real figures stay the CEO's full read (28 days to 9 Dec): 5 clicks, 3,230 impressions, CTR 0.2%, position 37.5, 107 pages. No previous week (launched 6 Dec).
+- Work on the findings since run 7: A32 PHP shops and pawnshops body and USD pennyweight body, links between the 8 country pages; A31 head-term rule; A33 jewellery calculator body (row 33); A41 rows 35 to 39. All go live at the 12 Dec deploy (first site commit after 06:00Z).
+- Tasks: none new from data. Baseline for the 14 Dec click measurement below (CEO order 5).
+
+### Baseline for the 14 Dec click measurement (A41 queue rows 1 to 35)
+Figures from ops/data/gsc/full-2026-12-11.md (28 days to 9 Dec), so every figure is from before the change. "Live" is estimated from the deploy rules: one deploy at most every 12 hours from 10 Dec 17:52Z, then once a day after 06:00Z from 11 Dec 14:16Z; Netlify does not report to the repo, so exact times are unknown. Compare 14 Dec figures over the days since "Live", not the 28 days.
+
+| Row | Page | Impressions | Clicks | Position | A41 change (UTC) | Live (estimated) |
+|---|---|---|---|---|---|---|
+| 1 | /gold-price/php/ | 251 | 0 | 8.9 | 2026-12-10T17:55Z (A32 body 2026-12-12T02:44Z) | 11 Dec (or earlier) |
+| 2 | / | 4 | 0 | 24.2 | 2026-12-10 (CEO title); 2026-12-11T22:16Z (A23 CLS) | 11 Dec title; 12 Dec CLS and A33 body |
+| 3 | /gold-price/usd/ | 219 | 0 | 12.3 | 2026-12-10T18:45Z | 11 Dec (or earlier) |
+| 4 | /guides/what-is-916-gold/ | 102 | 0 | 37.7 | 2026-12-10T19:55Z | 11 Dec (or earlier) |
+| 5 | /guides/21k-gold-explained/ | 73 | 1 | 23.8 | 2026-12-10T20:55Z | 11 Dec (or earlier) |
+| 6 | /gold-price/lkr/ | 89 | 2 | 55.3 | 2026-12-10T21:55Z | 11 Dec (or earlier) |
+| 7 | /tools/gold-value-calculator/ | 148 | 0 | 54.3 | 2026-12-10T22:55Z | 11 Dec (or earlier) |
+| 8 | /gold-price/hkd/ | 104 | 0 | 35.6 | 2026-12-10T23:58Z | 11 Dec (or earlier) |
+| 9 | /gold-price/sgd/ | 194 | 0 | 53.9 | 2026-12-11T00:46Z | 11 Dec (or earlier) |
+| 10 | /guides/how-to-store-gold-safely/ | 99 | 0 | 42.3 | 2026-12-11T02:15Z | 11 Dec (or earlier) |
+| 11 | /guides/troy-ounce-vs-ounce/ | 56 | 1 | 45.8 | 2026-12-11T02:55Z | 11 Dec (or earlier) |
+| 12 | /gold-price/ | 8 | 0 | 42.2 | 2026-12-11T04:05Z | 11 Dec (or earlier) |
+| 13 | /gold-price/inr/ | 34 | 0 | 57.0 | 2026-12-11T05:45Z | 11 Dec (or earlier) |
+| 14 | /gold-price/22k/ | 27 | 0 | 62.6 | 2026-12-11T04:51Z | 11 Dec (or earlier) |
+| 15 | /gold-price/aed/ | 48 | 0 | 66.5 | 2026-12-11T06:55Z | 11 or 12 Dec |
+| 16 | /gold-price/14k/ | 59 | 0 | 51.2 | 2026-12-11T07:55Z | 11 or 12 Dec |
+| 17 | /gold-price/bdt/ | 33 | 0 | 47.0 | 2026-12-11T13:55Z | 11 or 12 Dec |
+| 18 | /gold-price/pkr/ | 64 | 0 | 42.0 | 2026-12-11T08:55Z | 11 or 12 Dec |
+| 19 | /gold-price/sar/ | 16 | 0 | 27.9 | 2026-12-11T09:55Z | 11 or 12 Dec |
+| 20 | /tools/zakat-on-gold-calculator/ | 27 | 0 | 82.1 | 2026-12-11T10:55Z | 11 or 12 Dec |
+| 21 | /guides/is-gold-cheaper-in-dubai/ | 10 | 0 | 36.5 | 2026-12-11T11:55Z | 11 or 12 Dec |
+| 22 | /gold-price/24k/ | 29 | 0 | 51.6 | 2026-12-11T12:55Z | 11 or 12 Dec |
+| 23 | /gold-price/18k/ | 73 | 0 | 57.4 | 2026-12-11T14:55Z | 12 Dec deploy |
+| 24 | /gold-price/10k/ | 16 | 0 | 50.8 | 2026-12-11T15:55Z | 12 Dec deploy |
+| 25 | /guides/gold-rate-in-kerala-today/ | under 5 or none | 0 | n/a | not improved yet | n/a |
+| 26 | /gold-price/thb/ | 18 | 1 | 28.8 | 2026-12-11T16:55Z | 12 Dec deploy |
+| 27 | /gold-price/php/ | 251 | 0 | 8.9 | 2026-12-11T17:55Z | 12 Dec deploy |
+| 28 | /gold-price/try/ | 73 | 0 | 35.5 | 2026-12-11T18:50Z | 12 Dec deploy |
+| 29 | /gold-price/mxn/ | 29 | 0 | 20.8 | 2026-12-11T19:55Z | 12 Dec deploy |
+| 30 | /gold-price/jpy/ | 83 | 0 | 20.7 | 2026-12-11T20:55Z | 12 Dec deploy |
+| 31 | /gold-price/egp/ | 74 | 0 | 14.6 | 2026-12-11T21:55Z | 12 Dec deploy |
+| 32 | /gold-price/sgd/ | 194 | 0 | 53.9 | A41 title row 9; A32 body not yet | 11 Dec title |
+| 32 | /gold-price/hkd/ | 104 | 0 | 35.6 | A41 title row 8; A32 body not yet | 11 Dec title |
+| 32 | /gold-price/usd/ | 219 | 0 | 12.3 | A32 body 2026-12-12T02:44Z | 12 Dec deploy |
+| 33 | /tools/jewellery-price-calculator/ | 45 | 0 | 18.2 | 2026-12-11T22:55Z | 12 Dec deploy |
+| 34 | /tools/gold-unit-converter/ | 91 | 0 | 36.5 | 2026-12-11T23:55Z | 12 Dec deploy |
+| 35 | /guides/gold-hallmarks-explained/ | 54 | 0 | 36.9 | 2026-12-12T00:55Z | 12 Dec deploy |
+
 ## 2026-12-11T23:33Z (05:33 Dhaka, 12 Dec), A40 run 7
 - latest.json: status "error" 403 again, checked 18:23Z (the 23:05Z pull had not run by 23:33Z). history.csv still does not exist. No API figures since launch.
 - Change since run 6 (17:33Z) and previous week: none in the data. Latest real figures stay the CEO's full read (28 days to 9 Dec): 5 clicks, 3,230 impressions, CTR 0.2%, position 37.5, 107 pages. No previous week (launched 6 Dec).
