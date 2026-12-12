@@ -151,10 +151,47 @@ def guide(slug, title, seo, desc, kind, minutes, body, faqs=None, tools=None, ke
 
 # 1 ---------------------------------------------------------------
 w14 = [5, 10, 20, 30, 50]
-guide("how-much-is-a-14k-gold-chain-worth", "How much is a 14K gold chain worth?", "14K chain value",
-      "Work out the melt value of a 14K chain from its weight, see why buyers offer less, and learn what lowers or raises the price you get.",
+_DWT_G = 1.55517384  # 24 grains x 64.79891 mg (NIST Handbook 44, Appendix C)
+
+
+def _c14_dated():
+    """Dated 14K chain answer (A41, queue row 38) from the reference spot price; plain fallback without it."""
+    from registry import REF, ref_karat_g, money_ref
+    if not REF:
+        return ('For today\'s figure, see the live <a href="/gold-price/14k/">14K gold price</a> per gram, pennyweight and ounce.')
+    when = REF["updated"].strftime("%d %B %Y").lstrip("0")
+    gk = ref_karat_g(14)
+    return (f'<strong>At the last reported spot price of {money_ref(REF["oz"], "USD", 0)} an ounce ({when}), 14K gold is worth about '
+            f'{money_ref(gk)} per gram and {money_ref(gk * _DWT_G)} per pennyweight in gold content, so a 10 g chain holds about '
+            f'{money_ref(gk * 10, "USD", 0)} and a 20 g chain about {money_ref(gk * 20, "USD", 0)}.</strong> Buyers pay a share of that melt value, '
+            'not all of it. The live <a href="/gold-price/14k/">14K gold price today</a> shows the current figure in your currency.')
+
+
+def _c14_faq_gram():
+    from registry import REF, ref_karat_g, money_ref
+    base = "One gram of 14K gold contains 0.585 g of pure gold, so it is worth 58.5% of the price of one gram of pure gold. "
+    if not REF:
+        return base + "The live 14K gold price page shows the current figure per gram in 36 currencies."
+    when = REF["updated"].strftime("%d %B %Y").lstrip("0")
+    return base + (f"At the spot price of {when}, that is about {money_ref(ref_karat_g(14))} per gram before any buyer's margin. "
+                   "The live 14K gold price page shows the current figure in 36 currencies.")
+
+
+def _c14_faq_dwt():
+    from registry import REF, ref_karat_g, money_ref
+    base = ("A pennyweight (dwt) is 1.555 g, the unit many US buyers quote in. Multiply the price of a gram of 14K by 1.555, "
+            "or convert your scale reading with a unit converter so every quote is in the same unit. ")
+    if not REF:
+        return base
+    when = REF["updated"].strftime("%d %B %Y").lstrip("0")
+    return base + f"At the spot price of {when}, the gold in one pennyweight of 14K is worth about {money_ref(ref_karat_g(14) * _DWT_G)}."
+
+
+guide("how-much-is-a-14k-gold-chain-worth", "14K Gold Chain Price per Gram: How Much Is It Worth?", "14K chain value",
+      "What a 14K gold chain is worth: the price per gram and pennyweight at the dated spot price, melt values for 5 to 50 g, and what buyers really pay.",
       "chain", 7, EX + f'''
 <p>A 14K gold chain is worth the value of the pure gold inside it, less what a buyer deducts to refine and resell it. The pure gold part is easy to calculate yourself in under a minute, and knowing it puts you in a far stronger position when you ask for quotes.</p>
+<p>{_c14_dated()}</p>
 <h2>The formula</h2>
 <p><strong>Melt value = weight in grams × 0.585 × spot price per gram of pure gold.</strong></p>
 <p>14K gold is 14 parts gold out of 24. Most 14K jewellery is made to the international 585 standard, which means 58.5% pure gold, and that is the figure Gold Tally International uses. The other 41.5% is copper, silver, zinc or nickel, which add strength and colour but carry little value.</p>
@@ -162,7 +199,7 @@ guide("how-much-is-a-14k-gold-chain-worth", "How much is a 14K gold chain worth?
 {tbl(["Chain weight", "Pure gold inside", "Melt value (example)"], [[f"{w} g", f"{w*0.585:.3f} g", money(melt(w, 14))] for w in w14], "14K chain melt values")}
 <p>Try your own weight in the <a href="/tools/gold-value-calculator/">gold value calculator</a>. It uses the current price and shows the working.</p>
 <h2>Step 1: confirm it is 14K</h2>
-<p>Look on the clasp, the end rings or a small tag near the clasp. You are looking for <strong>14K</strong>, <strong>14KT</strong>, <strong>14ct</strong> or <strong>585</strong>. A magnifying glass or your phone's camera zoom helps. Marks such as <strong>14K GF</strong>, <strong>14K GP</strong>, <strong>HGE</strong> or <strong>RGP</strong> mean gold filled or gold plated: a thin layer of gold over base metal, worth very little as scrap. Our guide to <a href="/guides/gold-hallmarks-explained/">gold hallmarks</a> covers every common mark.</p>
+<p>Look on the clasp, the end rings or a small tag near the clasp. You are looking for <strong>14K</strong>, <strong>14KT</strong>, <strong>14ct</strong> or <strong>585</strong>. A magnifying glass or your phone's camera zoom helps. Marks such as <strong>14K GF</strong>, <strong>14K GP</strong>, <strong>HGE</strong> or <strong>RGP</strong> mean gold filled or gold plated: a layer of gold over base metal, worth very little as scrap. In the US, gold filled needs a gold layer of only 1/20 of the metal's weight. Our guide to <a href="/guides/gold-hallmarks-explained/">gold hallmarks</a> covers every common mark.</p>
 <h2>Step 2: weigh it in grams</h2>
 <p>A digital kitchen scale that reads to 0.1 g gets you close. A jewellery scale that reads to 0.01 g is better and costs little. Weigh the chain on its own, without a pendant if the pendant is a different karat or carries stones. If your buyer quotes in pennyweight or troy ounces, convert with the <a href="/tools/gold-unit-converter/">unit converter</a> so you compare like with like.</p>
 <h2>Why buyers pay less than melt value</h2>
@@ -180,13 +217,17 @@ guide("how-much-is-a-14k-gold-chain-worth", "How much is a 14K gold chain worth?
 <li>Ask at least three buyers what percentage of melt they pay for 14K.</li>
 <li>Watch your chain being weighed on a scale you can read, in grams.</li>
 <li>Get the offer in writing, with weight, karat and price per gram shown.</li></ol>
-<p>Our step-by-step guide on <a href="/guides/how-to-sell-gold-safely/">how to sell gold safely</a> covers each of these in more detail.</p>''',
-      faqs=[("How much is 1 gram of 14K gold worth?", f"One gram of 14K gold contains 0.585 g of pure gold, so it is worth 58.5% of the price of one gram of pure gold. At the example price of {money(g())} per gram, that is {money(g(14))}. Gold Tally International's live price board shows the current figure in 36 currencies."),
+<p>Our step-by-step guide on <a href="/guides/how-to-sell-gold-safely/">how to sell gold safely</a> covers each of these in more detail, and <a href="/guides/how-to-get-the-best-price-selling-gold-jewellery/">how to get the best price selling gold jewellery</a> shows how to compare offers from different kinds of buyer.</p>''',
+      faqs=[("How much is 1 gram of 14K gold worth?", _c14_faq_gram()),
+            ("How much is 14K gold worth per pennyweight?", _c14_faq_dwt()),
             ("Is a chain stamped 585 the same as 14K?", "Yes. 585 means 585 parts gold per 1,000, or 58.5%. It is the European way of marking 14K gold."),
             ("Will a pawn shop pay the melt value?", "Rarely. A pawn shop or any buyer needs a margin to cover refining and risk, so offers are below melt value. Knowing the melt value lets you see exactly what share you are being offered."),
             ("Does a 14K GF chain have scrap value?", "Very little. GF means gold filled: a thin layer of gold bonded to a base metal core. The gold content is a small fraction of the total weight.")],
       tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/gold-unit-converter/", "Unit Converter"), ("/tools/karat-purity-converter/", "Karat and Purity")],
-      keyfigs=[("14K purity", "58.5%"), ("Hallmark", "585"), ("10 g of 14K, example price", money(melt(10, 14)))])
+      keyfigs=[("14K purity", "58.5%"), ("Hallmark", "585"), ("10 g of 14K, example price", money(melt(10, 14)))],
+      updated="2026-12-12",
+      sources=[("NIST Handbook 44 (2026), Appendix C: General Tables of Units of Measurement (pennyweight = 24 grains, grain = 64.79891 mg)", "https://www.nist.gov/document/2026-nist-handbook-44-appendix-c"),
+               ("eCFR: 16 CFR 23.3, misrepresentation as to gold content (gold filled, rolled gold plate, electroplate)", "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-23/section-23.3")])
 
 # 2 ---------------------------------------------------------------
 guide("22k-vs-24k-gold", "22K vs 24K gold: which should you buy?", "22K vs 24K",
