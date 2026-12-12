@@ -7,3 +7,4 @@ Method from 11 Dec 2026 (CEO decision 1): Search Console only (`ops/data/gsc/`);
 | 2026-12-09 | 0 | 0 | 0 | 145 | Site launched 6 Dec; sitemap submitted 6 Dec (93 found then). Brand query returns TallyMoney and price sites only. |
 | 2026-12-10 | 0 | 0 | 0 | 170 | Search tool returns other gold and Tally sites only. 2 Bangla pages (/bn/, /bn/gold-price/bdt/) now in sitemap with hreflang. |
 | 2026-12-11 | not used | not used | not used | 190 | Search Console snapshot (data to 8 Dec): 87 indexed, 12 crawled not indexed, 147 discovered from sitemap. API still 403 (latest.json 00:07Z). |
+| 2026-12-12 | not used | not used | not used | 192 | Search Console: no newer data (latest.json error 403 at 00:00Z; newest snapshot-2026-12-11, data to 9 Dec): 87 indexed, 12 crawled not indexed, 147 discovered from sitemap (last read 10 Dec). |
