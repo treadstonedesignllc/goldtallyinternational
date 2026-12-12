@@ -1,1 +1,291 @@
-{}
+{
+ "id": "sample-31",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "slot_utc": "2026-12-12T12:00Z",
+ "music": "hype",
+ "title": "The 100 kilo gold coin stolen with a wheelbarrow",
+ "lesson": "The Big Maple Leaf, a 100 kg coin of 99.999% pure gold made by the Royal Canadian Mint in 2007, was stolen from Berlin's Bode Museum on 27 March 2017. The thieves came in from the elevated railway tracks with a ladder and took it out on a wheelbarrow and a rope. Its face value was one million Canadian dollars, but its gold was worth about 4.5 million US dollars, and it has never been found.",
+ "surprise": "A coin stamped with one million dollars held about six times that much in gold, and the thieves moved all 100 kilos with a wheelbarrow.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "museum",
+   "camera": "punch",
+   "title": "Thieves stole a 100 kilo gold coin. With a wheelbarrow.",
+   "highlight": [
+    "100",
+    "wheelbarrow."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "stole",
+     "s": "whoosh2"
+    },
+    {
+     "at": "100",
+     "s": "impact"
+    },
+    {
+     "at": "wheelbarrow",
+     "s": "pop"
+    }
+   ],
+   "say": "Thieves once stole a 100 kilo gold coin from a museum. With a wheelbarrow."
+  },
+  {
+   "type": "story",
+   "setting": "museum",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "move",
+     "s": "pop"
+    },
+    {
+     "at": "Berlin",
+     "s": "whoosh"
+    }
+   ],
+   "say": "How do you even move that? And where did it go? Let's go to Berlin."
+  },
+  {
+   "type": "heist",
+   "mode": "coin",
+   "title": "The Big Maple Leaf",
+   "cue": "Maple",
+   "kg_cue": "100",
+   "pure_cue": "99",
+   "cm_cue": "53",
+   "face_cue": "face",
+   "top_label": "Canada, 2007",
+   "kg_label": "100 kg",
+   "pure_label": "99.999% gold",
+   "cm_label": "53 cm",
+   "label": "Face value: C$1 million",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "Maple",
+     "s": "coin"
+    },
+    {
+     "at": "100",
+     "s": "impact"
+    },
+    {
+     "at": "99",
+     "s": "pop"
+    },
+    {
+     "at": "53",
+     "s": "pop"
+    },
+    {
+     "at": "face",
+     "s": "ding"
+    }
+   ],
+   "say": "Meet the Big Maple Leaf, made in Canada in 2007. 100 kilos of 99.999% pure gold, 53 centimetres wide. Its face value? One million dollars."
+  },
+  {
+   "type": "heist",
+   "mode": "night",
+   "title": "Berlin, in the middle of the night",
+   "cue": "March",
+   "time_cue": "three",
+   "ladder_cue": "ladder",
+   "window_cue": "window",
+   "place_cue": "Bode",
+   "top_label": "27 March 2017",
+   "time_label": "About 3 a.m.",
+   "label": "Bode Museum, Berlin",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "March",
+     "s": "whoosh"
+    },
+    {
+     "at": "three",
+     "s": "pop"
+    },
+    {
+     "at": "ladder",
+     "s": "whoosh2"
+    },
+    {
+     "at": "window",
+     "s": "impact"
+    },
+    {
+     "at": "Bode",
+     "s": "ding"
+    }
+   ],
+   "say": "27 March 2017, about three in the morning. Thieves climb a ladder from the railway tracks to a window of Berlin's Bode Museum."
+  },
+  {
+   "type": "heist",
+   "mode": "escape",
+   "title": "The getaway",
+   "cue": "wheelbarrow",
+   "tracks_cue": "tracks",
+   "river_cue": "river",
+   "rope_cue": "lower",
+   "top_label": "A wheelbarrow",
+   "river_label": "River Spree",
+   "park_label": "A park",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "wheelbarrow",
+     "s": "pop"
+    },
+    {
+     "at": "tracks",
+     "s": "whoosh"
+    },
+    {
+     "at": "river",
+     "s": "whoosh2"
+    },
+    {
+     "at": "lower",
+     "s": "impact"
+    },
+    {
+     "at": "rope",
+     "s": "pop"
+    }
+   ],
+   "say": "They load the coin onto a wheelbarrow, push it along the tracks over the river, and lower it into a park on a rope."
+  },
+  {
+   "type": "heist",
+   "mode": "value",
+   "title": "What the coin was really worth",
+   "cue": "says",
+   "gold_cue": "gold",
+   "usd_cue": "four",
+   "face_label": "Stamped on it",
+   "gold_label": "Its gold, in 2017",
+   "label": "US$4.5 million",
+   "small_label": "US$0.75 million",
+   "riser": true,
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "twist",
+     "s": "whoosh2"
+    },
+    {
+     "at": "says",
+     "s": "pop"
+    },
+    {
+     "at": "gold",
+     "s": "coin"
+    },
+    {
+     "at": "four",
+     "s": "impact"
+    }
+   ],
+   "say": "But here's the twist. The coin says one million Canadian dollars. Its gold was worth about four and a half million US dollars."
+  },
+  {
+   "type": "heist",
+   "mode": "gone",
+   "title": "And the coin?",
+   "cue": "convicted",
+   "guard_cue": "guard",
+   "never_cue": "Never",
+   "conv_label": "3 convicted",
+   "guard_label": "One, a guard",
+   "with": {
+    "who": "tally",
+    "expr": "sad",
+    "pose": "shrug"
+   },
+   "sfx": [
+    {
+     "at": "convicted",
+     "s": "impact"
+    },
+    {
+     "at": "guard",
+     "s": "pop"
+    },
+    {
+     "at": "Never",
+     "s": "impact"
+    }
+   ],
+   "say": "Three men were later convicted, one of them a museum guard. And the coin? Never found."
+  },
+  {
+   "type": "end",
+   "line": "A gold coin is worth its gold",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "A gold coin is worth its gold, not the number on its face. I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "In 2007 the Royal Canadian Mint made a handful of 100 kg gold coins called the Big Maple Leaf: 99.999% pure gold, 53 cm across, with a face value of one million Canadian dollars. One of them, on loan to Berlin's Bode Museum, was stolen at about 3 a.m. on 27 March 2017. The thieves climbed a ladder from the elevated railway tracks to a window, wheeled the coin along the tracks over the River Spree and lowered it into a park on a rope. Its gold was worth about 4.5 million US dollars at the time, far more than its face value. Three men, one a museum guard, were later convicted. The coin has never been found. Follow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#history",
+  "#berlin",
+  "#heist",
+  "#didyouknow",
+  "#goldfacts"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-big-maple-leaf",
+ "sources": [
+  "LBMA, Wonders of Gold, Theft of 100 kg Maple Leaf from the Bode Museum in Berlin: stolen on 27th March 2017 at around 3 a.m.; no trace of it has ever been found; trial of four young men, one a museum security guard, began January 2019 and a year later three of them, including the guard, were convicted and sentenced to three to four years. https://www.lbma.org.uk/wonders-of-gold/items/theft-of-100-kg-maple-leaf-from-the-bode-museum-in-berlin",
+  "LBMA, Wonders of Gold, 100 kg 999.99 Maple Leaf Coins: made by the Royal Canadian Mint in 2007, 999.99 fineness, about 53 cm across, face value C$1 million; bought by a private investor and loaned to the Bode Museum in 2010; never recovered. https://www.lbma.org.uk/wonders-of-gold/items/100-kg-999-99-maple-leaf-coins",
+  "AP via WTOP, 28 March 2017, German police: Thieves stole huge gold coin with wheelbarrow: 100 kg, 3 cm thick, 53 cm across; ladder from the elevated railway tracks to a window; coin loaded onto a wheelbarrow, carried along the tracks across the Spree river, lowered into a park on a rope; worth some $4.5 million for the gold alone. https://wtop.com/news/2017/03/german-police-thieves-stole-huge-gold-coin-with-wheelbarrow",
+  "South China Morning Post, 2017: face value C$1 million (US$750,000), gold value closer to US$4.5 million; tools were a rope, a foldout ladder and a wheelbarrow. https://www.scmp.com/news/world/europe/article/2083092/low-tech-tools-stealing-us45m-gold-coin-weighing-100kg-rope-ladder",
+  "Staatliche Museen zu Berlin, 27 March 2017: theft in the Bode-Museum, between 2 and 4 a.m.; ladder found on the S-Bahn tracks. https://www.smb.museum/en/whats-new/detail/theft-in-the-bode-museum-director-general-eissenhauer-hopes-that-the-precious-coin-can-be-returned"
+ ]
+}
