@@ -39,7 +39,7 @@ guide("how-to-know-when-gold-dealers-report-to-the-irs", "Do gold dealers report
 
 <h2>Form 1099-B: which gold sales are reported</h2>
 <p>When you sell gold to a dealer, the dealer may have to file Form 1099-B. The IRS instructions, as corrected for 2025 and 2026, say a sale of gold, silver, platinum or palladium is not reportable if the Commodity Futures Trading Commission has not approved trading that form of the metal by regulated futures contract. Even when such a contract exists for that form, the sale is not reportable if the quantity, by weight or number of items, is below the contract's minimum.</p>
-<p>Two further rules apply. Sales by the same customer within 24 hours are combined and treated as a single sale. And the exception does not apply if the broker knows or has reason to know that sales are being made to avoid information reporting. The IRS published a correction on 28 June 2026 that rewrote this section and removed a coin example from the 2025 and 2026 instructions. The IRS does not publish a list of reportable items in these instructions, so ask the dealer whether your sale will be reported.</p>
+<p>Two further rules apply. Sales by the same customer within 24 hours are combined and treated as a single sale. And the exception does not apply if the broker knows or has reason to know that sales are being made to avoid information reporting. The IRS published a correction to the 2025 and 2026 instructions that rewrote this section and removed its example. The National Coin and Bullion Association reports that the correction was posted on 30 January 2026 and that the removed example referred to a single gold coin. The IRS does not publish a list of reportable items in these instructions, so ask the dealer whether your sale will be reported.</p>
 
 <h2>Anti money laundering rules for dealers</h2>
 <p>Separate from IRS forms, FinCEN's rule at 31 CFR 1027 requires many dealers in precious metals to run a written anti money laundering programme. A business is a dealer under the rule if, in the prior year, it both bought and sold more than $50,000 of covered goods, which include gold of at least 500 parts per thousand and items that get half or more of their value from precious metals or stones. The programme must include risk based controls, a compliance officer, training and independent testing.</p>
@@ -57,9 +57,11 @@ guide("how-to-know-when-gold-dealers-report-to-the-irs", "Do gold dealers report
             ("Do gold dealers have to file suspicious activity reports?", "FinCEN says its rule for dealers in precious metals does not require them to file suspicious activity reports, but it strongly encourages voluntary filing.")],
       tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/gold-price/usd/", "Gold price in US dollars")],
       keyfigs=[("Form 8300 trigger", "Over $10,000 in cash"), ("Filing deadline", "15 days"), ("Aggregation window", "24 hours")],
-      howto=_irs_steps, date="2026-12-11", cat="howto",
+      howto=_irs_steps, date="2026-12-11", updated="2026-12-13", cat="howto",
+      corrections=[("2026-12-13", "The page dated the IRS correction to the Form 1099-B precious metals section 28 June 2026. The IRS page gives no posting date; the National Coin and Bullion Association reports it was posted on 30 January 2026. The page now says so.")],
       sources=[("IRS: Form 8300 reference guide", "https://irs.gov/businesses/small-businesses-self-employed/irs-form-8300-reference-guide"),
                ("IRS: Correction to the 2025 and 2026 Instructions for Form 1099-B, sales of precious metals", "https://www.irs.gov/forms-pubs/correction-to-the-2025-and-2026-instructions-for-form-1099-b-page-5-under-sales-of-precious-metals"),
+               ("Greysheet: NCBA advocacy leads to IRS update clarifying non-reportable precious metals sales (26 March 2026)", "https://www.greysheet.com/news/story/ncba-advocacy-leads-to-irs-update-clarifying-non-reportable-precious-metals-sales/5029"),
                ("IRS: Instructions for Form 8949", "https://irs.gov/instructions/i8949"),
                ("IRS: Topic 409, capital gains and losses", "https://www.irs.gov/taxtopics/tc409"),
                ("eCFR via Cornell LII: 31 CFR 1027.100, definitions for dealers in precious metals", "https://www.law.cornell.edu/cfr/text/31/1027.100"),
