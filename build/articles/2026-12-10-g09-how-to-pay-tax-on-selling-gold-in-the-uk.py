@@ -83,7 +83,7 @@ guide("how-to-pay-tax-on-selling-gold-in-the-uk", "Capital gains tax on gold in 
 <p>If the bar and the Krugerrands were your only taxable gains in the tax year, you would add their gains together, subtract the £3,000 annual exempt amount, and pay 18% or 24% on the rest, depending on your taxable income. Run your own weights through the <a href="/tools/gold-value-calculator/">gold value calculator</a> and check today's sterling price on the <a href="/gold-price/gbp/">gold price in pounds</a> page.</p>
 
 <h2>Do you need to report a gold sale?</h2>
-<p>GOV.UK says there is no tax to pay if your total taxable gains for the year are under the annual exempt amount. If you are not already registered for Self Assessment, you must still report if the total sale proceeds were more than £50,000, a rule that applies from the 2023 to 2024 tax year onwards, even when your gains are below the allowance.</p>
+<p>GOV.UK says there is no tax to pay if your total taxable gains for the year are under the annual exempt amount. If you are not already registered for Self Assessment, you must still report if the total sale proceeds were more than £50,000, a rule that applies from the 2023 to 2024 tax year onwards, even when your gains are below the allowance. Where to sell, and what UK buyers ask for, is covered in <a href="/guides/how-to-sell-gold-in-the-uk/">how to sell gold in the UK</a>.</p>
 
 <h2>How to report and pay</h2>
 <ul>

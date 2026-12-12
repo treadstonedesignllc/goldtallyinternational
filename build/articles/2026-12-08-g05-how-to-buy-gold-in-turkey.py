@@ -17,7 +17,7 @@ guide("how-to-buy-gold-in-turkey", "How to buy gold in Turkey: gram altın, coin
 <ol>{"".join(f"<li><strong>{a}.</strong> {b}</li>" for a, b in _tr_steps)}</ol>
 
 <h2>Gram altın: small 24 ayar bars</h2>
-<p>Gram altın are small bars of 24 ayar gold, sold in sealed packs by jewellers, bullion firms and banks. Borsa Istanbul's Precious Metals Market treats gold of at least 995/1000 fineness as standard gold and lists mini bars of 1, 2.5, 5, 10, 20, 50, 100, 250 and 500 g, alongside 1 kg bars. Check that the pack shows the weight, the fineness and the refiner's name. Our guide to <a href="/guides/how-to-buy-gold-bars/">buying gold bars</a> covers the general checks.</p>
+<p>Gram altın are small bars of 24 ayar gold, sold in sealed packs by jewellers, bullion firms and banks. Borsa Istanbul's Precious Metals Market treats gold of at least 995/1000 fineness as standard gold and lists mini bars of 1, 2.5, 5, 10, 20, 50, 100, 250 and 500 g, alongside 1 kg bars (see <a href="/guides/how-to-buy-1-kg-gold-bar/">buying a 1 kg gold bar</a>). Check that the pack shows the weight, the fineness and the refiner's name. Our guide to <a href="/guides/how-to-buy-gold-bars/">buying gold bars</a> covers the general checks.</p>
 
 <h2>Cumhuriyet coins: weights and purity</h2>
 <p>Cumhuriyet altını are made by Darphane, the Turkish State Mint, under the Ministry of Treasury and Finance. According to Darphane, all Cumhuriyet and Reşad gold coins are 22 ayar. Each denomination comes in two versions: the sikke, with Atatürk's portrait, is smaller in diameter, thicker and heavier, while the ziynet, which carries the words "Türkiye Cumhuriyeti" in calligraphy, is thinner and lighter.</p>

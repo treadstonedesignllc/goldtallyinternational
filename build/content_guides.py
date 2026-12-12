@@ -521,7 +521,7 @@ guide("how-to-sell-gold-safely", "How to sell gold safely and get a fair price",
 <h2>What are you selling?</h2>
 <p>What a buyer pays for depends on the item. Jewellery is priced on its gold content, bullion coins and bars on the gold price plus how easy they are to resell, and rare pieces on what collectors will pay. Start with the row that matches yours:</p>
 {tbl(["Item", "What the offer is based on", "Who usually buys it", "Read next"], [
-    ["Gold jewellery, plain or broken", "Gold content by karat; making charges and tax are not paid back", "Jewellers, gold buyers, pawnbrokers, refiners", '<a href="/guides/how-to-get-the-best-price-selling-gold-jewellery/">Best place to sell gold jewellery</a>'],
+    ["Gold jewellery, plain or broken", "Gold content by karat; making charges and tax are not paid back", "Jewellers, gold buyers, pawnbrokers, refiners", '<a href="/guides/how-to-get-the-best-price-selling-gold-jewellery/">Best place to sell gold jewellery</a>; <a href="/guides/scrap-gold-explained/">scrap gold explained</a>'],
     ["Designer, antique or gem set jewellery", "Resale value of the piece, which can be above melt value", "Resale jewellers, auction houses, consignment", '<a href="/guides/how-to-get-the-best-price-selling-gold-jewellery/">Best place to sell gold jewellery</a>'],
     ["Bullion coins", "Gold price, minus the dealer's spread", "Bullion dealers, some mints, coin dealers", '<a href="/guides/how-to-sell-gold-coins/">How to sell gold coins</a>'],
     ["Gold bars", "Gold price, minus the spread; refiner, packaging and certificate matter", "Bullion dealers, refiners, some mints", '<a href="/guides/how-to-sell-gold-bars/">How to sell a gold bar</a>'],
