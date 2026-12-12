@@ -1,27 +1,25 @@
-# Dhaka Tribune business desk: BAJUS gold price history
-
-Send to: no contact page was opened this run. Owner: use the contact or "send news" address in the dhakatribune.com footer and ask for the business desk.
-Our page: https://www.goldtallyinternational.com/guides/bajus-gold-price-history/
-Check before sending: our page loads; send on the day of the next BAJUS change if possible. Hold until a live check of our page works.
-Figures checked by A35 against bajus-history.json on 10 Dec (record starts 30 September; A27 is still backfilling earlier months). Every figure below is scoped to 1 October to 5 December, so it stays true as older rows are added; on the day you send, add any newer BAJUS change and recheck the counts against the page's first paragraph.
-
-Subject: A sourced log of every BAJUS gold price change since October
+To: not found (dhakatribune.com shows its footer addresses only as protected links)
+Subject: Your 11 December gold cut, and every BAJUS change since September
+Status: hold: no email address could be read. The four "Connect With Us" addresses in the dhakatribune.com footer are hidden from automated readers and no contact page is linked. Owner: open dhakatribune.com, use the news address in the footer, then this is ready. Our page is built in dist/site and went live with the 11 Dec deploy.
 
 Hello,
 
-Five of the rows in our BAJUS gold price history come from your reports, including "Gold price crosses Tk2 lakh per bhori" on 28 November. The page is a free, dated log of every BAJUS change since October: 22K, 21K, 18K and traditional rates per bhori, each row linked to the report it came from.
+Your 11 December report, "Gold prices drop by Tk5,252 per bhori", is the latest row in our BAJUS gold price history, and eight rows in all come from Dhaka Tribune reports, including "Gold price crosses Tk2 lakh per bhori" on 28 November. The page is a free, dated log of every BAJUS change since September: 22K, 21K, 18K and traditional rates per bhori, each row linked to the report it came from.
 
-Figures from 1 October to 5 December:
-
-- 35 changes: 15 up, 20 down.
-- 22K high of Tk 231,297 on 9 October, low of Tk 194,964 on 22 November.
-- From Tk 229,664 on 5 November, nine straight cuts to Tk 194,964, Tk 34,700 lower.
-- Two changes in one day on 2 December and on 4 December.
+From 1 September to 11 December:
+- 47 changes: 19 up, 28 down.
+- 22K high of Tk 237,362 on 3 September, low of Tk 194,964 on 22 November.
+- Nine straight cuts from 5 to 22 November, Tk 34,700 in all.
+- On 11 December, 22K fell to Tk 204,178 per bhori.
 
 The table and free CSV and JSON downloads: https://www.goldtallyinternational.com/guides/bajus-gold-price-history/
 If you use the data, the page suggests a credit line with a link.
 
-On 1 and 2 December your 22K figures (Tk 201,945 and Tk 199,266) differ slightly from those UNB and bdnews24 reported (Tk 202,079 and Tk 199,454). We note both on the page. If you know which figure BAJUS announced, we would be glad to correct our record.
+On 2 December your 22K figure (Tk 199,266) differs slightly from the one UNB and bdnews24 reported (Tk 199,454). We note both on the page. If you know which figure BAJUS announced, I would be glad to correct our record.
 
-Gold Tally International editorial team
+Martin
+Gold Tally International
 www.goldtallyinternational.com
+
+---
+Notes for the owner (not part of the email): figures checked by A26 on 12 Dec against src/static/data/bajus-history.json. The 11 Dec note in that file says both reports headline up to Tk 5,252 and the 22K change is Tk 5,249. Recheck counts on the send day.
