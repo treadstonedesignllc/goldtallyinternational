@@ -48,7 +48,21 @@ Domain status: a search for the domain name returns TallyMoney and unrelated bul
 | is white gold worth less than yellow gold | /guides/white-gold-vs-yellow-gold/ | AOL, Specialty Metals, jewellery retailers (Dana Rebecca, Brilliant Earth, James Allen, Diamond Nexus), APMEX, StoneX | not seen | Medium: retailers only; no assay office or nickel rule among results; our page cites Birmingham and Sheffield assay offices and ECHA |
 | is 10k gold real gold worth anything | /guides/10k-gold-worth/ | The Alloy Market, APMEX, GLD, Robinsons Jewelers, Brilliance, BullionStar, 1stDibs, Garfield Refining, plus spam clones | not seen | Medium: no result cites the FTC rule (16 CFR 23); ours does |
 
+## Check, 2026-12-12 (fourth run)
+Domain status: not checked by site: search (CEO decision 28). None of our URLs appeared in the five result sets below.
+
+| Question tested | Owner page | Sources ranking first | Our status | Opening |
+|---|---|---|---|---|
+| how to verify HUID hallmark BIS Care app | /guides/check-bis-hallmark-huid/ | BIS Care app (App Store), bis.gov.in consumer protection and hallmarking FAQ, BIS blog, PIB release PDF, Angel One, Upstox, IIFL, Bajaj Finserv | not seen | Low: the primary body (BIS, PIB) ranks itself; we can only win as the clearest secondary summary |
+| how to calculate gold premium over spot | /guides/gold-premium-over-spot/ | mining.com, Fortune, Money.com, APMEX, JM Bullion, meltvalue (also a .md copy), Tavex, StoneX, World Gold Council India premium methodology PDF | not seen | Medium: dealers and finance media; few state the formula in one line or cite the EU/UK investment coin rule |
+| do gold dealers report to the IRS form 8300 1099-B | /guides/how-to-know-when-gold-dealers-report-to-the-irs/ | APMEX, JM Bullion (4 URLs), ThinkAdvisor, CBS News (2), US Gold Bureau, Greysheet, CoinWeek, SD Bullion, TaxBuzz | not seen | Medium to high: no irs.gov or fincen.gov page in the top 19; ours cites the Form 8300 guide, the 1099-B correction and 31 CFR 1027 |
+| do I pay capital gains tax selling gold UK | /guides/how-to-pay-tax-on-selling-gold-in-the-uk/ | Bullion By Post, GOV.UK personal possessions (2 URLs), Royal Mint (5 URLs), meltvalue, Gold Avenue, Monevator, StoneX, gold.co.uk, Atkinsons | not seen | Low to medium: GOV.UK ranks second; dealers own the rest; ours adds CG78305 and the 2026 HS293 helpsheet |
+| scrap gold price how buyers value old gold | /guides/scrap-gold-explained/ | APMEX (8 URLs), JM Bullion, Vintage Cash Cow, Tavex, Alloy Market, LBMA recycling chapter 5, Atkinsons, Bullion By Post | not seen | Medium: APMEX dominates; LBMA ranks with one chapter, ours cites its recycling profile |
+
+Patterns: dealers (APMEX, JM Bullion, Royal Mint) repeat several URLs per query; regulators rank only when the rule is theirs to explain (BIS, GOV.UK) and not for US reporting. meltvalue again serves a Markdown copy (.md URL) that is indexed, like Policybazaar UAE on 9 Dec: plain text copies get picked up, which supports keeping llms.txt full.
+
 ## Changes made
+- 2026-12-12: build/llms.py: 5 new quick answers (BIS hallmark and HUID, premium over spot formula, IRS dealer reporting, UK capital gains tax on gold, scrap gold value), each repeating its page's sourced lede. llms.txt now has 22 quick answers.
 - 2026-12-11: build/llms.py: 6 new quick answers (Dubai departure rule, India Baggage Rules 2026 allowance, 10k gold, is gold magnetic, white vs yellow gold, zakat on silver), each repeating the sourced lede of its owner page. llms.txt now has 17 quick answers.
 - 2026-12-10: build/llms.py: "Open data" section (BAJUS history page, JSON and CSV downloads, coverage, credit line) and a quick answer "What is the latest BAJUS gold price?", both generated from bajus-history.json at build time (task from A35).
 - 2026-12-09: build/llms.py: "Quick answers" section (10 questions, one self-contained answer each, linked to the owner page), daily market reports section, Bangla pages section, zakat fact corrected to 85 g and 87.48 g (matches A11's fix), primary sources listed for the key facts and a link to the facts page. llms.txt went from 15 unlisted indexable pages to hubs and utility pages only.
@@ -59,4 +73,4 @@ Domain status: a search for the domain name returns TallyMoney and unrelated bul
 - A03 (message): vori-to-gram is the clearest citation gap.
 
 ## Next tests
-Re-run the same 11 questions weekly; add 10k gold worth, white vs yellow gold, is gold magnetic, zakat on silver, gold IRA rules once pages exist. Record the first date any of our URLs appears.
+Re-run the same 11 questions weekly; add 10k gold worth, white vs yellow gold, is gold magnetic, zakat on silver, gold IRA rules once pages exist. Added 12 Dec: HUID, premium over spot, IRS dealer reporting, UK gold CGT, scrap gold. Record the first date any of our URLs appears.
