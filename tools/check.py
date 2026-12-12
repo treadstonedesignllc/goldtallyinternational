@@ -2,9 +2,44 @@
 import re, os, json, glob, sys
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "dist", "site"))
 fails = []
+# Content-Security-Policy guard (A34, area 8, 12 Dec 2026): the live CSP in _headers silently blocks inline scripts,
+# inline event handlers and resources from hosts it does not list, so a page that breaks it loses live prices or
+# images in production while every local test passes. Reads the policy, never changes it (_headers is owner-only).
+_csp = {}
+try:
+    _m = re.search(r"Content-Security-Policy:\s*(.+)", open("_headers").read())
+    for _d in (_m.group(1).split(";") if _m else []):
+        _p = _d.split()
+        if _p: _csp[_p[0]] = _p[1:]
+except OSError: pass
+def _csp_ok(directive, url):
+    allowed = _csp.get(directive, _csp.get("default-src", ["*"]))
+    if url.startswith("data:"): return "data:" in allowed
+    host = re.match(r"(?:https?:)?//([^/]+)", url)
+    return "*" in allowed or bool(host and any(a.rstrip("/").split("//")[-1] == host.group(1) for a in allowed))
+def csp_fails(f, s):
+    out = []
+    tags = re.sub(r"<script(?![^>]*\ssrc=)[^>]*>.*?</script>|<style.*?</style>", lambda m: m.group(0)[:m.group(0).find(">") + 1], s, flags=re.S)
+    for m in re.finditer(r"<script(?![^>]*\ssrc=)([^>]*)>(.*?)</script>", s, re.S):
+        if "json" not in m.group(1) and m.group(2).strip() and _csp: out.append(f"{f}: inline <script> is blocked by the live CSP (script-src); move it to a file under /assets/js/")
+    if _csp and re.search(r"<[a-zA-Z][^>]*\son[a-z]+\s*=", tags): out.append(f"{f}: inline event handler (onclick, onload ...) is blocked by the live CSP")
+    if re.search(r'(?:href|src|action)="javascript:', tags, re.I): out.append(f"{f}: javascript: URL")
+    for tag, attr, directive in (("script", "src", "script-src"), ("img", "src", "img-src"), ("source", "srcset", "img-src"), ("img", "srcset", "img-src"), ("iframe", "src", "frame-src"), ("embed", "src", "object-src"), ("object", "data", "object-src"), ("video", "src", "media-src"), ("audio", "src", "media-src")):
+        for m in re.finditer(rf'<{tag}\b[^>]*\s{attr}="([^"]+)"', tags):
+            for u in [x.strip().split(" ")[0] for x in m.group(1).split(",")]:
+                if u.startswith("http://"): out.append(f"{f}: insecure http:// resource {u} (mixed content)")
+                elif re.match(r"(https?:)?//|data:", u) and _csp and not _csp_ok(directive, u): out.append(f"{f}: <{tag}> from {u} is blocked by the live CSP ({directive})")
+    for m in re.finditer(r'<link\b[^>]*rel="stylesheet"[^>]*href="([^"]+)"', tags):
+        u = m.group(1)
+        if u.startswith("http://"): out.append(f"{f}: insecure http:// stylesheet {u}")
+        elif u.startswith(("https:", "//")) and _csp and not _csp_ok("style-src", u): out.append(f"{f}: stylesheet {u} is blocked by the live CSP (style-src)")
+    for m in re.finditer(r'<form\b[^>]*\saction="((?:https?:)?//[^"]+)"', tags):
+        if _csp and not _csp_ok("form-action", m.group(1)): out.append(f"{f}: form posts to {m.group(1)}, blocked by the live CSP (form-action)")
+    return out
 for f in glob.glob("**/*.html", recursive=True):
     if re.match(r"google[0-9a-f]+\.html$", f): continue
     s = open(f).read()
+    fails += csp_fails(f, s)
     for m in re.findall(r'<script type="application/ld\+json">(.*?)</script>', s):
         try: json.loads(m)
         except Exception as e: fails.append(f"{f}: bad JSON-LD {e}")

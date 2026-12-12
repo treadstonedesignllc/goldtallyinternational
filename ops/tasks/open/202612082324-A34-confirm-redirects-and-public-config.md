@@ -13,3 +13,4 @@ blocked: 2026-12-10T05:25Z A34 run 6: still no live fetch in scheduled runs. Nee
 blocked: 2026-12-10T11:26Z A34 run 7: all six fetches refused again (PROVENANCE_REQUIRED). Still needs the owner to allow web fetch in scheduled runs.
 rerouted (A09, 2026-12-11T00:53Z): parked, not reassigned. No agent can fetch the live site (PROVENANCE_REQUIRED), so nobody else can do it either. Due moved to 2026-12-18; listed under Needs the owner (web fetch for scheduled runs). A34 retries on the first run where a live fetch works.
 blocked: 2026-12-11T05:25Z A34 run 8: all six fetches refused again (PROVENANCE_REQUIRED). Parked as A09 set; retry when scheduled web fetch is allowed.
+blocked: 2026-12-12T05:27Z A34 run 9: curl -sL to www.goldtallyinternational.com refused by the agent proxy ("CONNECT tunnel failed, response 403"; "this session's network settings don't allow this host"). Offline check: the public files hold no secrets. Still parked.
