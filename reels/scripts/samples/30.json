@@ -1,1 +1,295 @@
-{}
+{
+ "id": "sample-30",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "slot_utc": "2026-12-12T10:30Z",
+ "music": "upbeat",
+ "title": "The king who paid a room full of gold",
+ "lesson": "Captured by Francisco Pizarro at Cajamarca in November 1532, the Inca ruler Atahualpa promised to fill a room with gold as high as he could reach, and twice over with silver. His people delivered roughly six tonnes of 22 karat gold, which the Spanish melted into bars; they executed him anyway in 1533, and very little of that Inca goldwork survives.",
+ "surprise": "Atahualpa kept his side of the deal and was executed anyway, and the Inca gold art was melted into plain bars in about a month.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "temple",
+   "camera": "punch",
+   "title": "A captive king offered a room full of gold.",
+   "highlight": [
+    "room",
+    "gold."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "room",
+     "s": "whoosh2"
+    },
+    {
+     "at": "gold",
+     "s": "coin"
+    }
+   ],
+   "say": "A captured king once promised to fill a whole room with gold, just to go free."
+  },
+  {
+   "type": "story",
+   "setting": "temple",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "pay",
+     "s": "pop"
+    },
+    {
+     "at": "Peru",
+     "s": "whoosh"
+    }
+   ],
+   "say": "Did he really pay? And where did all that gold end up? Let's go to Peru."
+  },
+  {
+   "type": "ransom",
+   "mode": "map",
+   "title": "Cajamarca, in the Andes",
+   "cue": "November",
+   "place_cue": "Cajamarca",
+   "ship_cue": "Spanish",
+   "king_cue": "Atahualpa",
+   "top_label": "November 1532",
+   "place_label": "Cajamarca",
+   "label": "Atahualpa, Inca ruler",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "November",
+     "s": "pop"
+    },
+    {
+     "at": "Cajamarca",
+     "s": "impact"
+    },
+    {
+     "at": "Spanish",
+     "s": "whoosh"
+    },
+    {
+     "at": "Atahualpa",
+     "s": "ding"
+    }
+   ],
+   "say": "November 1532. In the mountain town of Cajamarca, Spanish conquistador Francisco Pizarro captures Atahualpa, ruler of the Inca Empire."
+  },
+  {
+   "type": "ransom",
+   "mode": "room",
+   "title": "The deal",
+   "cue": "reached",
+   "line_cue": "line",
+   "len_cue": "seven",
+   "silver_cue": "twice",
+   "line_label": "Gold up to here",
+   "len_label": "About 7 m long",
+   "silver_label": "Silver x2",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "reached",
+     "s": "whoosh2"
+    },
+    {
+     "at": "line",
+     "s": "impact"
+    },
+    {
+     "at": "seven",
+     "s": "pop"
+    },
+    {
+     "at": "twice",
+     "s": "ding"
+    }
+   ],
+   "say": "Atahualpa reached up high and made a deal: gold up to that line, across a room about seven metres long. And twice that in silver."
+  },
+  {
+   "type": "ransom",
+   "mode": "pile",
+   "title": "The room fills up",
+   "cue": "gold",
+   "vase_cue": "vases",
+   "animal_cue": "animals",
+   "fountain_cue": "fountain",
+   "top_label": "From across the empire",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "gold",
+     "s": "coin"
+    },
+    {
+     "at": "Vases",
+     "s": "pop"
+    },
+    {
+     "at": "animals",
+     "s": "pop"
+    },
+    {
+     "at": "fountain",
+     "s": "ding"
+    },
+    {
+     "at": "piled",
+     "s": "coin"
+    }
+   ],
+   "say": "Week after week, gold arrived from across the empire. Vases, golden animals, even a fountain, piled up."
+  },
+  {
+   "type": "number",
+   "label": "Gold handed over, by one count",
+   "value": 6,
+   "suffix": " tonnes",
+   "sub": "of 22 karat gold, plus silver.",
+   "cue": "six",
+   "sub_after": true,
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "six",
+     "s": "impact"
+    },
+    {
+     "at": "paid",
+     "s": "ding"
+    }
+   ],
+   "say": "By one count, that came to about six tonnes of 22 karat gold. He had paid."
+  },
+  {
+   "type": "ransom",
+   "mode": "dim",
+   "title": "He paid. They executed him anyway.",
+   "cue": "twist",
+   "dim_cue": "executed",
+   "year_cue": "1533",
+   "paid_label": "He paid",
+   "year_label": "1533",
+   "riser": true,
+   "with": {
+    "who": "tally",
+    "expr": "sad",
+    "pose": "shrug"
+   },
+   "sfx": [
+    {
+     "at": "twist",
+     "s": "whoosh2"
+    },
+    {
+     "at": "executed",
+     "s": "impact"
+    },
+    {
+     "at": "1533",
+     "s": "pop"
+    }
+   ],
+   "say": "But here's the twist. The Spanish executed him anyway, in 1533."
+  },
+  {
+   "type": "ransom",
+   "mode": "melt",
+   "title": "The treasure becomes bars",
+   "cue": "melted",
+   "bars_cue": "bars",
+   "month_cue": "month",
+   "top_label": "Melted into plain bars",
+   "label": "About a month",
+   "with": {
+    "who": "tally",
+    "expr": "sad",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "melted",
+     "s": "whoosh"
+    },
+    {
+     "at": "bars",
+     "s": "coin"
+    },
+    {
+     "at": "month",
+     "s": "pop"
+    },
+    {
+     "at": "gone",
+     "s": "impact"
+    }
+   ],
+   "say": "Then they melted the treasure into plain bars. It took about a month. Masterpieces of Inca art, gone."
+  },
+  {
+   "type": "end",
+   "line": "Most Inca gold became bars",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "That's why so little Inca gold art survives. The room itself still stands in Cajamarca. I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "In November 1532, Francisco Pizarro captured the Inca ruler Atahualpa at Cajamarca, in the Andes of Peru. To go free, Atahualpa promised to fill a room with gold as high as he could reach, and twice over with silver. Gold came in from across the empire, by one count about six tonnes of 22 karat gold. The Spanish executed him anyway in 1533, and melted the treasure into bars in about a month, so very few of those Inca pieces survive. The Ransom Room still stands in Cajamarca. Follow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#history",
+  "#inca",
+  "#peru",
+  "#didyouknow",
+  "#goldfacts"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-inca-room",
+ "sources": [
+  "National Geographic, How Spain's lust for gold doomed the Inca Empire: Atahualpa taken prisoner on November 16, 1532 at Cajamarca; promised to fill a room 'to the height of a man with his arms stretched above his head' with gold, and twice that volume in silver; 'Atahualpa's treasure amounted to 221,089 ounces of 22-karat gold, well over six tons' (another estimate: more than 13,000 pounds of 22.5 carat gold); melting ordered June 17, total recorded July 17, 1533; executed July 26, 1533. https://www.nationalgeographic.com/history/history-magazine/article/inca-empire-gold-spain-pizarro-atahualpa-treasure",
+  "World History Encyclopedia, Pizarro and Atahualpa: The Curse of the Lost Inca Gold (Bill Yates, 2014): captured November 1532; room 24 ft by 18 ft, 8 ft high, gold, and twice that amount in silver; executed August 29, 1533. https://www.worldhistory.org/article/704/pizarro-and-atahualpa-the-curse-of-the-lost-inca-g/",
+  "PBS, Conquistadors, The Conquest of the Incas: chroniclers give the room as 22 by 17 ft (Jerez) up to 30 by 35 ft; gold stacked a little more than eight feet high; 'It took a month for Pizarro's men to melt it down', 'remarkably few of these items survive today'. https://www.pbs.org/conquistadors/pizarro/pizarro_h02.html",
+  "Wikipedia, Ransom Room: the room 6.70 m by 5.18 m, reach line 2.75 m; the gold melted into standard ingots; the royal fifth included vases, imitations of plants and animals, and a fountain; El Cuarto del Rescate is a small building in Cajamarca, Peru. https://en.wikipedia.org/wiki/Ransom_Room"
+ ]
+}
