@@ -1,0 +1,30 @@
+{
+  "id": "sample-25",
+  "series": "tally",
+  "title": "Almost all of Earth's gold is out of reach",
+  "caption": "More than 99% of Earth's gold is locked in the core, about 3,000 km beneath your feet. When the young Earth was molten, heavy iron sank to the centre and took almost all the gold and other precious metals with it. Geologist Bernard Wood estimated there is enough gold in the core to coat the planet about 45 cm deep; a 2011 University of Bristol study put the precious metals at a layer four metres thick. Then the twist: in 2025, a University of Göttingen team reported in Nature that volcanic rocks from Hawaii carry a ruthenium signature from the core, a sign that core material, gold included, may be leaking up through the mantle. Follow for a new gold story every day.",
+  "hashtags": [
+    "#gold",
+    "#earth",
+    "#geology",
+    "#science",
+    "#didyouknow",
+    "#goldfacts",
+    "#hawaii"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-core-gold",
+  "slot_utc": "2026-12-12T03:13Z",
+  "sources": [
+    "University of Göttingen press release, 22 May 2025, Tapping into the world's largest gold reserves (via EurekAlert and ScienceDaily), on Messling, Willbold, Kallas, Elliott, Fitton, Müller and Geist, Nature 2025, doi 10.1038/s41586-025-09003-0: more than 99.999% of Earth's gold and other precious metals lie buried under 3,000 km of solid rock in the metallic core; traces of ruthenium (100Ru) in Hawaiian volcanic rocks; 'material from the core, including gold and other precious metals, is leaking into the Earth's mantle above'; super-heated mantle material originates at the core-mantle boundary and rises to form ocean islands like Hawaii. https://www.eurekalert.org/news-releases/1084960 and https://www.sciencedaily.com/releases/2025/05/250522133522.htm",
+    "University of Bristol release, 9 Sep 2011 (Willbold, Elliott, Moorbath, Nature 477): molten iron sank to the centre to make the core and took most of the precious metals with it; enough precious metals in the core to cover Earth's surface in a four-metre layer. https://www.sciencedaily.com/releases/2011/09/110907132044.htm",
+    "Xetra-Gold, Figure of the month: 45 centimeters: geologist Dr Bernard Wood of Macquarie University, enough gold inside Earth to coat the surface in a 45 cm layer. https://www.xetra-gold.com/en/detail/figure-of-the-month-45-centimeters/",
+    "New Atlas, 7 Jun 2025: enough gold in the core to coat Earth's surface to a depth of 1.5 ft (0.46 m). https://newatlas.com/science/the-worlds-largest-gold-deposit-is-under-our-feet-and-out-of-reach/"
+  ],
+  "sfx_events": 29,
+  "video": "samples-25.mp4",
+  "cover": "samples-25-cover.jpg",
+  "duration": 53.82,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
