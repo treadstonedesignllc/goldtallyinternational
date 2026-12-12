@@ -4,6 +4,7 @@
   "scheduled_dhaka": "2026-12-12 21:00",
   "channels": [
    "instagram",
+   "pinterest",
    "youtube"
   ],
   "postiz": [
@@ -15,6 +16,12 @@
     "postId": "cmxkar7b614e8mx072nw6rej3",
     "integration": "cmxkai45n14acmx07d27gx30a"
    }
+  ],
+  "postiz_pinterest": [
+   {
+    "postId": "cmxke7k0c14vqqr06j5mr5ckg",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
   ]
  },
  "26": {
@@ -22,6 +29,7 @@
   "scheduled_dhaka": "2026-12-13 00:00",
   "channels": [
    "instagram",
+   "pinterest",
    "youtube"
   ],
   "postiz": [
@@ -33,6 +41,12 @@
     "postId": "cmxkar9js14ecmx07g7rro7zg",
     "integration": "cmxkai45n14acmx07d27gx30a"
    }
+  ],
+  "postiz_pinterest": [
+   {
+    "postId": "cmxke7n0916ihmx07c8sq9j3w",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
   ]
  },
  "27": {
@@ -40,6 +54,7 @@
   "scheduled_dhaka": "2026-12-13 03:00",
   "channels": [
    "instagram",
+   "pinterest",
    "youtube"
   ],
   "postiz": [
@@ -51,6 +66,12 @@
     "postId": "cmxkarbnu12pyqr06qxiabqn7",
     "integration": "cmxkai45n14acmx07d27gx30a"
    }
+  ],
+  "postiz_pinterest": [
+   {
+    "postId": "cmxke7pnx16ijmx07nyernl8x",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
   ]
  },
  "28": {
@@ -58,6 +79,7 @@
   "scheduled_dhaka": "2026-12-13 06:00",
   "channels": [
    "instagram",
+   "pinterest",
    "youtube"
   ],
   "postiz": [
@@ -69,6 +91,12 @@
     "postId": "cmxkardki12q0qr06907xm811",
     "integration": "cmxkai45n14acmx07d27gx30a"
    }
+  ],
+  "postiz_pinterest": [
+   {
+    "postId": "cmxke7s8h14vwqr06gp6vx1ue",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
   ]
  },
  "29": {
@@ -76,6 +104,7 @@
   "scheduled_dhaka": "2026-12-13 09:00",
   "channels": [
    "instagram",
+   "pinterest",
    "youtube"
   ],
   "postiz": [
@@ -87,6 +116,12 @@
     "postId": "cmxkarfmb12q2qr064217klol",
     "integration": "cmxkai45n14acmx07d27gx30a"
    }
+  ],
+  "postiz_pinterest": [
+   {
+    "postId": "cmxke7uqh16iomx077rkqqm2c",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
   ]
  },
  "30": {
@@ -94,6 +129,7 @@
   "scheduled_dhaka": "2026-12-13 12:00",
   "channels": [
    "instagram",
+   "pinterest",
    "youtube"
   ],
   "postiz": [
@@ -104,6 +140,12 @@
    {
     "postId": "cmxkarhx612q4qr064zygyt8b",
     "integration": "cmxkai45n14acmx07d27gx30a"
+   }
+  ],
+  "postiz_pinterest": [
+   {
+    "postId": "cmxke7xp116ipmx07kqunfayt",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
    }
   ]
  }
