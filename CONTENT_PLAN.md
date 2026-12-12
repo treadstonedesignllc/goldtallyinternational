@@ -35,7 +35,7 @@ Ordered by worldwide search demand, how well we can answer with our tools and so
   Query (A20 2026-12-09): most searches use the US spelling "how to clean gold jewelry"; use both spellings naturally in the text.
 - [x] magnet-test-for-gold | "does gold stick to a magnet" | what the test shows and does not | tools: Karat and Purity
   Scope (A31 2026-12-09): one test in depth (which metals react, what it cannot show); link up to how-to-tell-if-gold-is-real, do not repeat its other tests.
-- [ ] gold-price-history-explained | "gold price history" | long-run chart reading, major events, no predictions | tools: Live Gold Price
+- [x] gold-price-history-explained | "gold price history" | long-run chart reading, major events, no predictions | tools: Live Gold Price
   Scope (A20 2026-12-09): past events and sourced figures only (LBMA, World Gold Council); no predictions. A27 owns BAJUS history; this page is the world USD history.
   Timing (A20 2026-12-10): A18 calendar wants it live before 1 to 8 January ("gold price in 2026" searches); publish by 13 December so it can be indexed.
 - [ ] what-is-585-gold | "585 gold meaning" | 585 = 14K (58.5%), where the mark is used (Europe, Russia, Turkey, Gulf), other marks seen with it, value per gram relative to 24K | tools: Karat and Purity, 14K page

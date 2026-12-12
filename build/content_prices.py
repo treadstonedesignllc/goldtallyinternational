@@ -1213,7 +1213,8 @@ KARAT_PAGES = [
      [("Is 24K gold the same as 999 gold?", "Yes. 999 means 999 parts gold per 1,000. Investment bars are often 999.9."),
       ("What is the 24K gold price per 10 grams today?", "Multiply the 24K price per gram by 10. The table on this page shows the 24K price per 10 grams live in 36 currencies; for the Indian 999 rate set by IBJA, see the <a href='/gold-price/inr/'>gold rate in India today</a>."),
       ("Why is a shop's 24K rate higher than this price?", "This price is the gold value only. Dealers sell 24K bars and coins at a premium above it, jewellers add tax and a making charge, and buyers pay less than this price when they buy gold back."),
-      ("Why is 24K gold not used for most jewellery?", "It is too soft for everyday wear. Alloys such as 22K and 18K are harder and hold stones more securely.")]),
+      ("Why is 24K gold not used for most jewellery?", "It is too soft for everyday wear. Alloys such as 22K and 18K are harder and hold stones more securely."),
+      ("Why does a dealer pay less for 24K gold than it charges?", "A dealer sells above the spot price and buys back below it, and the gap is its spread. Each dealer sets its own, so ask for both the selling and the buy-back price per gram and compare them with the 24K value on this page.")]),
     (22, "916", "91.67%", "22K Gold Price Today: 22 Carat Gold Rate per Gram", "22K gold price today: 22 carat (916) gold rate per gram",
      "22K gold price per gram, per 10 grams, per tola and per ounce in 36 currencies, with a value calculator.",
      ["22K gold is 22 parts gold in 24, or 91.67% pure, and is hallmarked 916. It is the standard for bridal and everyday jewellery in India, Pakistan, Bangladesh and across the Gulf.",
@@ -1222,7 +1223,8 @@ KARAT_PAGES = [
      [("What is 916 gold?", "22K gold: 916 parts gold per 1,000."),
       ("How do I work out the 22K price from the 24K price?", "Multiply the 24K price by 0.9167."),
       ("What is the 22 carat gold rate per 10 grams today?", "Multiply the 22K price per gram by 10. The table on this page shows the 22K price per 10 grams live in 36 currencies; for the Indian rate set by IBJA, see the <a href='/gold-price/inr/'>gold rate in India today</a>."),
-      ("Why is a jeweller's 22K rate higher than this price?", "This price is the gold value only. A shop adds tax, its margin and a making charge per gram or per piece, and pays less than this price when it buys gold back.")]),
+      ("Why is a jeweller's 22K rate higher than this price?", "This price is the gold value only. A shop adds tax, its margin and a making charge per gram or per piece, and pays less than this price when it buys gold back."),
+      ("How much is 1 tola of 22K gold?", "Multiply the 22K price per gram by 11.6638, the grams in one tola. The weights table on this page shows the value of 1 tola of 22K gold at the last reported price, and the table at the top shows it live in 36 currencies.")]),
     (21, "875", "87.5%", "21K Gold Price Today: Saudi Gold Rate per Gram and Tola", "21K gold price today: 875 Saudi gold per gram, tola and ounce",
      "21K gold price per gram, per tola and per ounce in 36 currencies, with a value calculator.",
      ["21K gold is 87.5% pure and is hallmarked 875. It is the most popular jewellery karat in Saudi Arabia and Egypt and is widely sold across the Gulf.",
@@ -1240,7 +1242,8 @@ KARAT_PAGES = [
      [("What is 750 gold?", "18K gold: 75% pure."),
       ("What is the 18K gold price per gram today?", "Multiply the 24K price per gram by 0.75. The table on this page shows the 18K price per gram live in 36 currencies, and the section below it lists the latest 18K shop rates published in India, the UAE and Bangladesh."),
       ("Is 18K gold worth more than 14K gold?", "Per gram, yes. 18K holds 75% gold and 14K holds 58.5%, so a gram of 18K contains about 28% more gold (0.75 ÷ 0.585 = 1.28). <a href='/guides/18k-vs-14k-gold/'>18K vs 14K gold</a> compares price, colour and wear."),
-      ("Is 18K white gold real gold?", "Yes. It is 75% gold alloyed with white metals and usually rhodium plated. <a href='/guides/white-gold-vs-yellow-gold/'>White gold vs yellow gold</a> explains the difference in price and care.")]),
+      ("Is 18K white gold real gold?", "Yes. It is 75% gold alloyed with white metals and usually rhodium plated. <a href='/guides/white-gold-vs-yellow-gold/'>White gold vs yellow gold</a> explains the difference in price and care."),
+      ("How much pure gold is in 10 grams of 18K gold?", "7.5 grams, because 18K is 75% gold. The rest is silver, copper or other metals, which a buyer does not pay for. The weights table on this page shows the pure gold and the value for common weights.")]),
     (14, "585", "58.5%", "14K Gold Price Today: Per Gram, Pennyweight and Ounce", "14K gold price today per gram, pennyweight and ounce",
      "14K gold price per gram, per pennyweight and per ounce in 36 currencies, with a value calculator.",
      ["14K gold is 58.5% pure and hallmarked 585. It is the most common jewellery karat in the United States and is widely used in Europe.",
@@ -1542,6 +1545,53 @@ def _k21_local():
     return out
 
 
+_HM_ACT = "https://www.legislation.gov.uk/id/ukpga/1973/43/schedule/2/part/I"
+_CFTC_10 = "https://www.cftc.gov/sites/default/files/2024/03/Metals10Things_1.pdf"
+# Per karat: purity factor, legal fineness (UK Hallmarking Act 1973 Sch. 2 Pt. I), common weights, extra currencies (A03, 13 Dec, task 202612081944)
+_KMETHOD = {
+    24: ("1.0", "999", [("1 gram", 1), ("10 grams", 10), ("1 tola (11.6638 g)", TOLA_G), ("1 troy ounce (31.1035 g)", OZT_G), ("50 grams", 50), ("100 grams", 100), ("1 kilogram", 1000)], ("EUR", "INR")),
+    22: ("0.9167", "916.6", [("1 gram", 1), ("5 grams", 5), ("8 grams", 8), ("10 grams", 10), ("1 tola (11.6638 g)", TOLA_G), ("20 grams", 20), ("50 grams", 50)], ("INR", "AED")),
+    18: ("0.75", "750", [("1 gram", 1), ("2 grams", 2), ("5 grams", 5), ("10 grams", 10), ("1 tola (11.6638 g)", TOLA_G), ("20 grams", 20), ("1 troy ounce (31.1035 g)", OZT_G)], ("EUR", "GBP")),
+}
+
+
+def _karat_method(k):
+    """Method, common weights table and buy versus sell spread note for the 24K, 22K and 18K price pages (A03, 13 Dec)."""
+    f, legal, weights, extra = _KMETHOD[k]
+    fv = float(f)
+    step3 = ("24K needs no purity step: this page counts 24K (999) gold as pure gold, the basis of the spot price."
+             if k == 24 else f"Multiply the 24K price per gram by {f}, the share of gold in {k}K ({k} ÷ 24).")
+    out = (f'<h2>How to work out the {k}K gold price per gram</h2>'
+           f'<p>The {k}K price per gram is the spot price of pure gold per gram multiplied by the purity of {k}K gold. Three steps give it from any spot quote:</p>'
+           f'<ol><li>Take the spot price of gold. According to the US Commodity Futures Trading Commission, it is quoted in US dollars per troy ounce (<a href="{_CFTC_10}" rel="noopener" target="_blank">CFTC and FINRA investor bulletin</a>).</li>'
+           f'<li>Divide it by 31.1035, the grams in one troy ounce, to get the 24K price per gram. <a href="/guides/troy-ounce-vs-ounce/">Troy ounce vs ounce</a> explains the unit.</li>'
+           f'<li>{step3}</li></ol>'
+           f'<p>In the UK the legal standards of fineness for gold under Schedule 2 of the Hallmarking Act 1973 are 375, 585, 750, 916.6, 990 and 999 parts per thousand, and the {k}K standard is {legal} (<a href="{_HM_ACT}" rel="noopener" target="_blank">legislation.gov.uk</a>). '
+           f'<a href="/guides/gold-hallmarks-explained/">Gold stamps and hallmarks</a> explains the marks used in other countries, and <a href="/guides/gold-facts-and-figures/">gold facts and figures</a> lists every unit and purity.</p>')
+    if REF:
+        d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+        oz = REF["oz"]
+        g24 = oz / OZT_G
+        g = ref_karat_g(k)
+        if k == 24:
+            ex = f'{money_ref(oz)} ÷ 31.1035 = {money_ref(g24)} per gram of 24K gold.'
+        else:
+            ex = f'{money_ref(oz)} ÷ 31.1035 = {money_ref(g24)} per gram of pure gold, and {money_ref(g24)} × {f} = {money_ref(g)} per gram of {k}K gold.'
+        curs = ["USD"] + [c for c in extra if ref_has(c)]
+        names = {"USD": "US dollars", "EUR": "Euros", "GBP": "Pounds", "INR": "Indian rupees", "AED": "UAE dirhams"}
+        tr = "".join(f'<tr><th scope="row">{lab}</th><td>{w * fv:,.2f} g</td>' + "".join(f"<td>{money_ref(g * w, c, dp=0 if c == 'INR' else 2)}</td>" for c in curs) + "</tr>" for lab, w in weights)
+        out += (f'<p>Example figure only, at the last reported price ({d}): spot gold at {ex}</p>'
+                f'<div class="tbl-wrap"><table class="tbl"><caption>{k}K gold value for common weights at the last reported price ({d})</caption><thead><tr><th scope="col">Weight</th><th scope="col">Pure gold in it</th>'
+                + "".join(f'<th scope="col">{names[c]}</th>' for c in curs) + f'</tr></thead><tbody>{tr}</tbody></table></div>'
+                f'<p>These are gold values only, before tax, a dealer\'s premium or a making charge. The table at the top of this page shows the same figures live in 36 currencies, and the <a href="/tools/gold-value-calculator/">gold value calculator</a> works out any weight.</p>')
+    out += (f'<h3>Buy price, sell price and the spread</h3>'
+            f'<p>A shop or dealer quotes two prices for {k}K gold, not one. The CFTC and FINRA bulletin explains that a dealer always sells metal above the spot price and buys it back below it, and that the difference between the two is the dealer\'s spread. '
+            f'Each dealer sets its own spread, so the same {k}K piece can fetch different offers on the same day. The bulletin also tells buyers to ask, before they buy, what the dealer would pay to buy the metal back the next day, and to get the fees in writing.</p>'
+            f'<p>To compare offers, divide each one by the gold value from the table above: the result is the share of the gold value you are being paid or charged. <a href="/guides/gold-premium-over-spot/">Gold premium over spot</a> shows how to work out a premium, and '
+            f'<a href="/guides/how-to-get-the-best-price-selling-gold-jewellery/">how to get the best price selling gold jewellery</a> lists the questions to ask a buyer. The <a href="/gold-price/usd/">gold price in the USA</a> page shows every karat in dollars.</p>')
+    return out
+
+
 def karat_page(k, mark, pct, title, h1, desc, paras, faqs):
     path = f"/gold-price/{k}k/"
     lede, meta, local = desc, f"Live {k}K gold price today per gram, 10 grams, tola and troy ounce in 36 currencies. {k}K is {pct} pure ({mark}). Calculator and source shown.", ""
@@ -1586,6 +1636,8 @@ def karat_page(k, mark, pct, title, h1, desc, paras, faqs):
         meta = "18K gold price today: live 750 gold price per gram, 10 grams and ounce in 36 currencies, plus the latest India, UAE and Bangladesh 18K shop rates."
         u = _k18_local()
         local = f'<section class="band"><div class="wrap prose">{u}</div></section>' if u else ""
+    if k in _KMETHOD:
+        local += f'<section class="band"><div class="wrap prose">{_karat_method(k)}</div></section>'
     fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     others = "".join(f'<a class="chip" href="/gold-price/{x[0]}k/">{x[0]}K</a>' for x in KARAT_PAGES if x[0] != k)
     body = f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>{h1}</h1><p class="lede">{lede}</p>
