@@ -1,0 +1,30 @@
+{
+  "id": "sample-26",
+  "series": "tally",
+  "title": "Earthquakes may grow gold nuggets",
+  "caption": "Most of the world's gold nuggets come from veins of quartz, and earthquakes may be how they grow. Quartz is piezoelectric: put it under stress and it makes a voltage, the same effect used in some barbecue lighters and watches. In a 2024 study in Nature Geoscience, Monash University geologists led by Dr Chris Voisey stressed quartz crystals with a motor in a gold-rich fluid. The quartz deposited gold onto its surface, and the gold tended to build up on grains of gold that were already there. Lead author Chris Voisey compared the quartz to a natural battery, with gold as the electrode, adding a little more gold with each seismic event. It is a pilot study, so scientists are still testing how much this happens in nature. Follow for a new gold story every day.",
+  "hashtags": [
+    "#gold",
+    "#geology",
+    "#earthquake",
+    "#science",
+    "#didyouknow",
+    "#goldfacts",
+    "#quartz"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-quake-gold",
+  "slot_utc": "2026-12-12T04:41Z",
+  "sources": [
+    "Monash University news, 3 Sep 2024, earthquake electricity and giant gold nuggets: quartz generates an electric charge when subjected to stress (piezoelectricity); a motor simulated the shaking of an earthquake on quartz in a gold-rich fluid; the quartz electrochemically deposited gold onto its surface; gold tended to deposit on existing gold grains; Voisey: 'the quartz acts like a natural battery, with gold as the electrode, slowly accumulating more gold with each seismic event'. (monash.edu, Faculty of Science news, 2024)",
+    "Voisey et al., Nature Geoscience 2024, doi 10.1038/s41561-024-01514-1 (via Monash Lens, 4 Sep 2024: piezoelectric materials generate a charge under stress, examples barbecue lighters and wristwatches; gold more likely deposited onto existing grains of gold than on quartz). https://lens.monash.edu/2024/09/04/1386987/how-do-you-make-a-giant-gold-nugget-take-a-vein-of-quartz-add-a-few-thousand-earthquakes",
+    "Eos, 8 Oct 2024, Earthquakes may lace quartz veins with gold: most of the world's gold nuggets come from veins of quartz; Voisey pounded quartz crystals in a gold-bearing solution for an hour; gold prefers metallic gold over quartz; a first demonstration. https://eos.org/articles/earthquakes-may-lace-quartz-veins-with-gold",
+    "Scientific American, 2024, Earthquakes may forge large gold nuggets: Voisey, 'This is very much the pilot study for this technique'. https://www.scientificamerican.com/article/earthquakes-may-forge-large-gold-nuggets/"
+  ],
+  "sfx_events": 43,
+  "video": "samples-26.mp4",
+  "cover": "samples-26-cover.jpg",
+  "duration": 56.19,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
