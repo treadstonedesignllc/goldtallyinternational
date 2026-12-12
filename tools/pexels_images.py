@@ -41,6 +41,18 @@ def get(url):
     with urllib.request.urlopen(req, timeout=60) as r:
         return r.read()
 
+# Quality filter (CEO, 12 Dec 2026): if the search phrase is about gold, the photo must be tagged gold, and never
+# show people, faces, crypto, currencies, animals, food or film props. City photos (no "gold" in the phrase) skip the gold rule.
+BAD = {"woman", "women", "girl", "man", "men", "person", "people", "model", "face", "portrait", "beauty", "fashion",
+       "bride", "lady", "boy", "child", "makeup", "mannequin", "bitcoin", "crypto", "cryptocurrency", "ethereum",
+       "euro", "snake", "animal", "food", "fruit", "lord of the rings", "the one ring", "cartoon", "vulture", "ear",
+       "body", "skin", "selfie", "smile", "hair"}
+def ok_photo(text, q):
+    tags = {x.strip().lower() for x in re.split(r"[,;]", text) if x.strip()}
+    words = set(re.findall(r"[a-z]+", text.lower()))
+    if tags & BAD or words & BAD: return False
+    return "gold" not in q.lower() or "gold" in text.lower()
+
 done = 0
 for slug, title, kind in guides:
     if done >= MAX: break
@@ -50,18 +62,18 @@ for slug, title, kind in guides:
         if SOURCE == "Pexels":
             res = json.loads(get("https://api.pexels.com/v1/search?" + urllib.parse.urlencode(
                 {"query": q, "per_page": 40, "orientation": "landscape"})))
-            cands = [{"id": p["id"], "page": p["url"], "img": p["src"]["large2x"], "alt": p.get("alt") or "",
+            cands = [{"id": p["id"], "page": p["url"], "img": p["src"]["large2x"], "alt": p.get("alt") or "", "tags": p.get("alt") or "",
                       "by": p["photographer"], "by_url": p["photographer_url"]} for p in res.get("photos", [])]
         else:
             res = json.loads(get("https://pixabay.com/api/?" + urllib.parse.urlencode(
                 {"key": PXB, "q": q, "image_type": "photo", "orientation": "horizontal", "safesearch": "true",
                  "min_width": 1200, "per_page": 40})))
             cands = [{"id": p["id"], "page": p["pageURL"], "img": p.get("largeImageURL") or p["webformatURL"],
-                      "alt": (q[:1].upper() + q[1:]) if q else "", "by": p["user"],
+                      "alt": (q[:1].upper() + q[1:]) if q else "", "tags": p.get("tags", ""), "by": p["user"],
                       "by_url": f"https://pixabay.com/users/{p['user']}-{p['user_id']}/"} for p in res.get("hits", [])]
     except Exception as e:
         print("search failed", slug, e); continue
-    pick = next((p for p in cands if (SOURCE, p["id"]) not in used), None)
+    pick = next((p for p in cands if (SOURCE, p["id"]) not in used and ok_photo(p["tags"], q)), None)
     if not pick:
         print("no photo", slug, q); continue
     try:
