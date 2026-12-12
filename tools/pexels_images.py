@@ -46,12 +46,18 @@ def get(url):
 BAD = {"woman", "women", "girl", "man", "men", "person", "people", "model", "face", "portrait", "beauty", "fashion",
        "bride", "lady", "boy", "child", "makeup", "mannequin", "bitcoin", "crypto", "cryptocurrency", "ethereum",
        "euro", "snake", "animal", "food", "fruit", "lord of the rings", "the one ring", "cartoon", "vulture", "ear",
-       "body", "skin", "selfie", "smile", "hair"}
+       "body", "skin", "selfie", "smile", "hair", "hand", "hands", "fingers", "legs", "harry potter", "hogwarts", "tie",
+       "shopping cart", "cart", "textile", "fabric", "scarf", "clothes", "clothing", "bag", "handbag"}
+# A gold photo must also show a gold object, not just a golden colour.
+OBJECTS = {"jewelry", "jewellery", "ring", "rings", "necklace", "bracelet", "bracelets", "coin", "coins", "bar", "bars",
+           "bullion", "bangle", "bangles", "chain", "earring", "earrings", "nugget", "ingot", "pendant", "wedding rings",
+           "gold bar", "gold coins", "gold ring", "gold jewelry", "jewel", "jewels", "treasure", "goldsmith", "scale"}
 def ok_photo(text, q):
     tags = {x.strip().lower() for x in re.split(r"[,;]", text) if x.strip()}
     words = set(re.findall(r"[a-z]+", text.lower()))
     if tags & BAD or words & BAD: return False
-    return "gold" not in q.lower() or "gold" in text.lower()
+    if "gold" not in q.lower(): return True
+    return "gold" in words and bool(tags & OBJECTS or words & OBJECTS)
 
 done = 0
 for slug, title, kind in guides:

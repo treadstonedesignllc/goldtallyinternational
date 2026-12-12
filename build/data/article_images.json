@@ -1,14 +1,4 @@
 {
- "10k-gold-worth": {
-  "alt": "Gold ring",
-  "file": "/img/guides/10k-gold-worth.webp",
-  "photo_id": 2248305,
-  "photographer": "Myriams-Fotos",
-  "photographer_url": "https://pixabay.com/users/Myriams-Fotos-1627417/",
-  "query": "gold ring",
-  "source": "Pixabay",
-  "source_url": "https://pixabay.com/photos/wedding-rings-rings-gold-rings-2248305/"
- },
  "18k-vs-14k-gold": {
   "alt": "Gold jewelry closeup",
   "file": "/img/guides/18k-vs-14k-gold.webp",
@@ -48,16 +38,6 @@
   "query": "gold necklace",
   "source": "Pixabay",
   "source_url": "https://pixabay.com/photos/productshooting-gold-jeweler-7237774/"
- },
- "bringing-gold-to-india-from-abroad": {
-  "alt": "Gold bangles",
-  "file": "/img/guides/bringing-gold-to-india-from-abroad.webp",
-  "photo_id": 792085,
-  "photographer": "kaboompics",
-  "photographer_url": "https://pixabay.com/users/kaboompics-1013994/",
-  "query": "gold bangles",
-  "source": "Pixabay",
-  "source_url": "https://pixabay.com/photos/jewellery-jewelry-bracelet-792085/"
  },
  "bringing-gold-to-pakistan": {
   "alt": "Gold jewelry",
@@ -429,16 +409,6 @@
   "source": "Pixabay",
   "source_url": "https://pixabay.com/photos/souvenir-spice-souk-souk-market-3313317/"
  },
- "how-to-buy-gold-in-egypt": {
-  "alt": "Jewelry store",
-  "file": "/img/guides/how-to-buy-gold-in-egypt.webp",
-  "photo_id": 1275480,
-  "photographer": "652234",
-  "photographer_url": "https://pixabay.com/users/652234-652234/",
-  "query": "jewelry store",
-  "source": "Pixabay",
-  "source_url": "https://pixabay.com/photos/shopping-carts-grocery-shopping-1275480/"
- },
  "how-to-buy-gold-in-germany": {
   "alt": "Gold ring macro",
   "file": "/img/guides/how-to-buy-gold-in-germany.webp",
@@ -519,16 +489,6 @@
   "source": "Pixabay",
   "source_url": "https://pixabay.com/photos/wedding-rings-rose-rings-gold-rings-2284153/"
  },
- "how-to-buy-gold-in-the-philippines": {
-  "alt": "Gold chain necklace",
-  "file": "/img/guides/how-to-buy-gold-in-the-philippines.webp",
-  "photo_id": 2240526,
-  "photographer": "LaraHughes",
-  "photographer_url": "https://pixabay.com/users/LaraHughes-341057/",
-  "query": "gold chain necklace",
-  "source": "Pixabay",
-  "source_url": "https://pixabay.com/photos/harry-potter-gryffindor-2240526/"
- },
  "how-to-buy-gold-in-the-uk": {
   "alt": "Gold ring macro",
   "file": "/img/guides/how-to-buy-gold-in-the-uk.webp",
@@ -548,16 +508,6 @@
   "query": "jewelry store",
   "source": "Pixabay",
   "source_url": "https://pixabay.com/photos/shopping-woman-jewellery-lifestyle-4401043/"
- },
- "how-to-buy-gold-in-turkey": {
-  "alt": "Gold bracelets",
-  "file": "/img/guides/how-to-buy-gold-in-turkey.webp",
-  "photo_id": 1817291,
-  "photographer": "steven_yu",
-  "photographer_url": "https://pixabay.com/users/steven_yu-2625920/",
-  "query": "gold bracelets",
-  "source": "Pixabay",
-  "source_url": "https://pixabay.com/photos/diamond-jewellery-bracelet-1817291/"
  },
  "how-to-buy-gold-in-vietnam": {
   "alt": "Gold jewelry closeup",
@@ -708,16 +658,6 @@
   "query": "small gold coin",
   "source": "Pixabay",
   "source_url": "https://pixabay.com/photos/coins-money-currency-zlataky-gold-6355957/"
- },
- "how-to-know-when-gold-dealers-report-to-the-irs": {
-  "alt": "Jewelry store",
-  "file": "/img/guides/how-to-know-when-gold-dealers-report-to-the-irs.webp",
-  "photo_id": 1838210,
-  "photographer": "Engin_Akyurt",
-  "photographer_url": "https://pixabay.com/users/Engin_Akyurt-3656355/",
-  "query": "jewelry store",
-  "source": "Pixabay",
-  "source_url": "https://pixabay.com/photos/towel-textile-fabric-cotton-color-1838210/"
  },
  "how-to-pay-tax-on-selling-gold-in-india": {
   "alt": "Gold jewelry",
