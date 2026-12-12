@@ -3,11 +3,248 @@
  "title": "BAJUS gold price history",
  "unit": "BDT per bhori (vori), 11.664 g",
  "vat": "Included (fixed Tk 2,500 per bhori since 18 June 2026)",
- "coverage_from": "2026-08-31",
+ "coverage_from": "2026-07-31",
  "checked": "2026-12-11",
  "license": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",
  "credit": "Source: Gold Tally International, https://www.goldtallyinternational.com/guides/bajus-gold-price-history/",
  "rows": [
+  {
+   "effective": "2026-07-31",
+   "time": "10:00",
+   "k22": 223074,
+   "k21": 213043,
+   "k18": 182950,
+   "trad": 149474,
+   "sources": [
+    {
+     "publisher": "Dhaka Tribune",
+     "title": "Gold prices rise again",
+     "url": "https://www.dhakatribune.com/bangladesh/416396/gold-prices-rise-again"
+    },
+    {
+     "publisher": "Daily Sun",
+     "title": "Gold becomes costlier again as BAJUS revises prices",
+     "url": "https://www.daily-sun.com/business/889738/gold-becomes-costlier-again-as-bajus-revises-prices"
+    }
+   ],
+   "note": "Rate in force on 1 August. The same rate was first set on 27 July and cut on 28 July before BAJUS restored it on 31 July. The Business Standard's report of the 6 August rise gives the same starting rate."
+  },
+  {
+   "effective": "2026-08-06",
+   "time": "10:00",
+   "k22": 232930,
+   "k21": 222491,
+   "k18": 191056,
+   "trad": 156064,
+   "sources": [
+    {
+     "publisher": "The Business Standard",
+     "title": "Gold price jumps by Tk9,856 per bhori",
+     "url": "https://www.tbsnews.net/bangladesh/gold-price-jumps-tk9856-bhori-1507891"
+    },
+    {
+     "publisher": "Bangladesh Post",
+     "title": "Gold hits Tk232,930 per bhori after fresh hike",
+     "url": "https://bangladeshpost.net/posts/gold-hits-tk232-930-per-bhori-after-fresh-hike-172068"
+    }
+   ],
+   "note": null
+  },
+  {
+   "effective": "2026-08-07",
+   "time": "10:00",
+   "k22": 229664,
+   "k21": 219342,
+   "k18": 188374,
+   "trad": 153148,
+   "sources": [
+    {
+     "publisher": "Sylhet Mirror",
+     "title": "Gold prices drop sharply; new rate Tk229,664 per bhori",
+     "url": "https://sylhetmirror.com/2026/08/07/gold-prices-drop-sharply-new-rate-tk229664-per-bhori/"
+    }
+   ],
+   "note": "The Financial Express, Prothom Alo and The Financial Post reports of the 8 August rise give the same 22K starting rate and the 7 August cut of Tk 3,266."
+  },
+  {
+   "effective": "2026-08-08",
+   "time": "10:00",
+   "k22": 234038,
+   "k21": 223541,
+   "k18": 191931,
+   "trad": 156822,
+   "sources": [
+    {
+     "publisher": "Prothom Alo",
+     "title": "Gold price up by Tk 4,374 per bhori again",
+     "url": "https://en.prothomalo.com/business/local/vi0e58sls1"
+    },
+    {
+     "publisher": "The Financial Express",
+     "title": "Gold price rises by Tk 4,374 per bhori",
+     "url": "https://thefinancialexpress.com.bd/trade/gold-price-rises-by-tk-4374-per-bhori"
+    },
+    {
+     "publisher": "Bangladesh Post",
+     "title": "Gold price climbs to Tk234,038 per bhori",
+     "url": "https://bangladeshpost.net/posts/gold-price-climbs-to-tk234-038-per-bhori-172134"
+    }
+   ],
+   "note": "Dhaka Tribune gave 22K as about Tk 234,800 per bhori; its per gram rate of Tk 20,065 equals Tk 234,038 per bhori, the figure every other report printed."
+  },
+  {
+   "effective": "2026-08-11",
+   "time": "10:00",
+   "k22": 235146,
+   "k21": 224590,
+   "k18": 192864,
+   "trad": 157522,
+   "sources": [
+    {
+     "publisher": "The Financial Express",
+     "title": "Gold price rises by Tk 1,108 per bhori",
+     "url": "https://thefinancialexpress.com.bd/trade/gold-prices-rise-again-in-bangladesh"
+    },
+    {
+     "publisher": "Bangladesh Post",
+     "title": "Gold prices rise again in Bangladesh",
+     "url": "https://bangladeshpost.net/posts/gold-prices-rise-again-in-bangladesh-172237"
+    }
+   ],
+   "note": null
+  },
+  {
+   "effective": "2026-08-13",
+   "time": "10:00",
+   "k22": 236779,
+   "k21": 226165,
+   "k18": 194206,
+   "trad": 158630,
+   "sources": [
+    {
+     "publisher": "The Business Standard",
+     "title": "Bajus raises 22-carat gold price by Tk 1,633 per bhori",
+     "url": "https://www.tbsnews.net/economy/bajus-raises-22-carat-gold-price-tk-1633-bhori-1513941"
+    },
+    {
+     "publisher": "The Financial Express",
+     "title": "Bajus raises gold price by Tk 1,633 per bhori",
+     "url": "https://thefinancialexpress.com.bd/home/bajus-raises-gold-price-by-tk-1633-per-bhori"
+    }
+   ],
+   "note": "The Report, recalling this rise on 14 August, gave it as Tk 1,133 and 18K as Tk 194,260; the rates before and after fit Tk 1,633 and both reports above print 18K as Tk 194,206."
+  },
+  {
+   "effective": "2026-08-14",
+   "time": "10:00",
+   "k22": 234621,
+   "k21": 224065,
+   "k18": 192398,
+   "trad": 157172,
+   "sources": [
+    {
+     "publisher": "The Report",
+     "title": "Gold price drops by Tk 2,158 per bhori in Bangladesh",
+     "url": "https://thereport.live/business/gold-price-drops-by-tk-2158-per-bhori-in-bangladesh/41287"
+    },
+    {
+     "publisher": "Dhaka Tribune",
+     "title": "Gold prices cut again a day after hike",
+     "url": "https://www.dhakatribune.com/bangladesh/417429/gold-prices-cut-again-a-day-after-hike"
+    }
+   ],
+   "note": null
+  },
+  {
+   "effective": "2026-08-15",
+   "time": "10:00",
+   "k22": 236779,
+   "k21": 226164,
+   "k18": 194205,
+   "trad": 158630,
+   "sources": [
+    {
+     "publisher": "Bangladesh Post",
+     "title": "Gold prices hiked by Tk 2,158 per bhori in Bangladesh",
+     "url": "https://bangladeshpost.net/posts/gold-prices-hiked-by-tk-2-158-per-bhori-in-bangladesh-172337"
+    }
+   ],
+   "note": "21K and 18K are as Bangladesh Post printed them, Tk 1 below the 13 August rates for the same 22K price."
+  },
+  {
+   "effective": "2026-08-20",
+   "time": "10:00",
+   "k22": 240628,
+   "k21": 229781,
+   "k18": 197355,
+   "trad": 161196,
+   "sources": [
+    {
+     "publisher": "Daily Sun",
+     "title": "Gold prices jump again: What is new price per bhori?",
+     "url": "https://www.daily-sun.com/business/893272/gold-prices-jump-again-what-is-new-price-per-bhori"
+    }
+   ],
+   "note": "The Financial Express and Daily Sun reports of the 22 August rise give this rate and its rise of Tk 3,849 on 20 August."
+  },
+  {
+   "effective": "2026-08-22",
+   "time": "10:00",
+   "k22": 246110,
+   "k21": 235030,
+   "k18": 201846,
+   "trad": 164812,
+   "sources": [
+    {
+     "publisher": "The Financial Express",
+     "title": "Gold price rises by Tk 5,482 per bhori",
+     "url": "https://thefinancialexpress.com.bd/trade/gold-price-rises-by-tk-5482-per-bhori"
+    },
+    {
+     "publisher": "Daily Sun",
+     "title": "Gold prices jump again, 22-carat gold up Tk5,482 per bhori",
+     "url": "https://www.daily-sun.com/business/893628/gold-prices-jump-again-22-carat-gold-up-tk5-482-per-bhori"
+    },
+    {
+     "publisher": "Prothom Alo",
+     "title": "Gold price rises by Tk 5,482 per bhori in one go",
+     "url": "https://en.prothomalo.com/business/local/3vgcxqyhzu"
+    }
+   ],
+   "note": "Prothom Alo printed 18K as Tk 201,845."
+  },
+  {
+   "effective": "2026-08-25",
+   "time": "10:00",
+   "k22": 247743,
+   "k21": 236604,
+   "k18": 203187,
+   "trad": 165920,
+   "sources": [
+    {
+     "publisher": "Daily Waadaa",
+     "title": "Gold price hiked again by 1,633 taka per bhori",
+     "url": "https://www.dailywaadaa.com/economy/2026/08/25/gold-price-hiked-again-by-1633-taka-per-bhori"
+    }
+   ],
+   "note": "The Daily Waadaa report of the 29 August cut gives the same starting rate."
+  },
+  {
+   "effective": "2026-08-29",
+   "time": "10:00",
+   "k22": 240628,
+   "k21": 229781,
+   "k18": 197355,
+   "trad": 161196,
+   "sources": [
+    {
+     "publisher": "Daily Waadaa",
+     "title": "Gold price falls by 7,115 taka per bhori after four hikes",
+     "url": "https://www.dailywaadaa.com/business/2026/08/29/gold-price-falls-by-7115-taka-per-bhori-after-four-hikes"
+    }
+   ],
+   "note": "The Business Standard and Daily Waadaa reports of the 31 August cut give the same starting rate."
+  },
   {
    "effective": "2026-08-31",
    "time": "10:00",
@@ -27,7 +264,7 @@
      "url": "https://www.tbsnews.net/bangladesh/gold-price-sees-fresh-cut-tk4374-bhori-1530996"
     }
    ],
-   "note": "Rate in force on 1 September. The Business Standard's report of the 2 September cut gives the same starting rates."
+   "note": "The Business Standard's report of the 2 September cut gives the same starting rates."
   },
   {
    "effective": "2026-09-02",

@@ -102,7 +102,9 @@ def _bj_t(r):
 
 
 _bj_span = (_bj_d1 - _bj_d0).days + 1
-_bj_ymin, _bj_ymax = 190000, 235000
+# y axis in Tk 10,000 steps around the lowest and highest 22K rates in the record
+_bj_ymin = min(r["k22"] for r in _bj_rows) // 10000 * 10000
+_bj_ymax = -(-max(r["k22"] for r in _bj_rows) // 10000) * 10000
 
 
 def _bj_x(t):
@@ -158,8 +160,8 @@ guide("bajus-gold-price-history", f"BAJUS gold price history: every change since
 <h2>What the record shows</h2>
 <ul>
 <li><strong>The longest run of cuts:</strong> from {_bj_day(_bj_run_a["effective"])} to {_bj_day(_bj_run_b["effective"])}, 22K fell by Tk {-_bj_run[0]:,} per bhori ({_bj_pct(_bj_run_a["k22"], _bj_run_b["k22"])}) over {_bj_run[2] - _bj_run[1]} cuts in a row. From the record high on {_bj_day(_bj_hi["effective"])} to the low, the fall was Tk {-_bj_fall:,} ({_bj_pct(_bj_hi["k22"], _bj_lo["k22"])}).</li>
-<li><strong>The largest single cut was Tk {-_bj_ch[_bj_bigdown]:,}</strong>, on {_bj_day(_bj_rows[_bj_bigdown]["effective"])}. bdnews24 reported that this cut alone took 22K from Tk {_bj_rows[_bj_bigdown - 1]["k22"]:,} to Tk {_bj_rows[_bj_bigdown]["k22"]:,}.</li>
-<li><strong>The largest single rise was Tk {_bj_ch[_bj_bigup]:,}</strong>, on {_bj_day(_bj_rows[_bj_bigup]["effective"])}, which The Business Standard called the biggest one-day rise in two months.</li>
+<li><strong>The largest single cut was Tk {-_bj_ch[_bj_bigdown]:,}</strong>, on {_bj_day(_bj_rows[_bj_bigdown]["effective"])}. {_bj_rows[_bj_bigdown]["sources"][0]["publisher"]} reported that this cut alone took 22K from Tk {_bj_rows[_bj_bigdown - 1]["k22"]:,} to Tk {_bj_rows[_bj_bigdown]["k22"]:,}.</li>
+<li><strong>The largest single rise was Tk {_bj_ch[_bj_bigup]:,}</strong>, on {_bj_day(_bj_rows[_bj_bigup]["effective"])}. {_bj_rows[_bj_bigup]["sources"][0]["publisher"]} reported that it took 22K from Tk {_bj_rows[_bj_bigup - 1]["k22"]:,} to Tk {_bj_rows[_bj_bigup]["k22"]:,}.</li>
 <li><strong>Prices changed twice in one day on {len(_bj_twice)} days</strong> ({" and ".join(_bj_day(d) for d in _bj_twice)}). On 4 December BAJUS raised 22K by Tk 2,099 at 10 am and cut it by the same amount at 2:30 pm.</li>
 <li><strong>Net change over the period:</strong> Tk {_bj_net:+,} per bhori for 22K ({_bj_pct(_bj_first["k22"], _bj_last["k22"])}) from {_bj_start} to {_bj_day(_bj_upd)}. From the low on {_bj_day(_bj_lo["effective"])} to the latest rate, 22K rose by Tk {_bj_last["k22"] - _bj_lo["k22"]:,} ({_bj_pct(_bj_lo["k22"], _bj_last["k22"])}).</li>
 </ul>
