@@ -28,5 +28,55 @@
   "when_dhaka": "2026-12-12 23:19",
   "board": "gold-price-today",
   "title": "Gold price in Sweden today"
+ },
+ "https://www.goldtallyinternational.com/guides/how-to-know-when-gold-dealers-report-to-the-irs/|a": {
+  "when_dhaka": "2026-12-13 07:30",
+  "board": "gold-buying-guide",
+  "title": "Do gold dealers report to the IRS? 8300 and 1099-B rules"
+ },
+ "https://www.goldtallyinternational.com/guides/how-to-tell-if-gold-is-real/|c": {
+  "when_dhaka": "2026-12-13 09:30",
+  "board": "gold-jewellery-guide",
+  "title": "How to tell if gold is real"
+ },
+ "https://www.goldtallyinternational.com/gold-price/brl/|c": {
+  "when_dhaka": "2026-12-13 11:30",
+  "board": "gold-price-today",
+  "title": "Gold price in Brazil today: 24K, 22K and 18K per gram"
+ },
+ "https://www.goldtallyinternational.com/guides/how-to-pay-tax-on-selling-gold-in-india/|c": {
+  "when_dhaka": "2026-12-13 13:30",
+  "board": "selling-gold",
+  "title": "Tax on selling gold in India: rates and how to pay"
+ },
+ "https://www.goldtallyinternational.com/tools/jewellery-price-calculator/|c": {
+  "when_dhaka": "2026-12-13 15:30",
+  "board": "gold-calculators",
+  "title": "Jewellery price calculator: gold rate, making charges and tax"
+ },
+ "https://www.goldtallyinternational.com/guides/how-to-track-the-gold-price/|c": {
+  "when_dhaka": "2026-12-13 17:30",
+  "board": "gold-basics",
+  "title": "How to track the gold price: spot, benchmarks, local rates"
+ },
+ "https://www.goldtallyinternational.com/guides/how-to-pay-zakat-on-gold-business-stock/|c": {
+  "when_dhaka": "2026-12-13 19:30",
+  "board": "zakat-on-gold",
+  "title": "Zakat on jewellery shop stock: how to work it out"
+ },
+ "https://www.goldtallyinternational.com/guides/troy-ounce-vs-ounce/|a": {
+  "when_dhaka": "2026-12-13 21:30",
+  "board": "gold-facts",
+  "title": "Troy Ounce vs Ounce: How Many Grams in a Troy Ounce?"
+ },
+ "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-australia/|a": {
+  "when_dhaka": "2026-12-13 23:30",
+  "board": "gold-buying-guide",
+  "title": "How to buy gold in Australia: GST, CGT and dealers"
+ },
+ "https://www.goldtallyinternational.com/guides/check-bis-hallmark-huid/|a": {
+  "when_dhaka": "2026-12-14 01:30",
+  "board": "gold-jewellery-guide",
+  "title": "How to check a BIS hallmark and HUID on gold jewellery"
  }
 }
