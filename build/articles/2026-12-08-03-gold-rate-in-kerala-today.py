@@ -23,10 +23,37 @@ for _n, _pv in (("Half pavan", 0.5), ("1 pavan", 1), ("2 pavan", 2), ("5 pavan",
     _gst = (_gv + _mk) * 0.03
     _kl_bill.append([_n, f"{8 * _pv:g} g", f"₹{_kl_inr(_gv)}", f"₹{_kl_inr(_mk)}", f"₹{_kl_inr(_gst)}", f"₹{_kl_inr(_gv + _mk + _gst)}"])
 
-guide("gold-rate-in-kerala-today", "Gold rate in Kerala today: per pavan and per gram", "Gold rate in Kerala",
-      "Gold rate in Kerala today: recent 22K rates per pavan (8 g) and per gram, how the AKGSMA sets the daily rate, GST, making charges and hallmark checks.",
+
+def _kl_dated(faq=False):
+    """Dated 22K benchmark per pavan and per gram from local-rates.json "IN" (IBJA, kept by A04) for the Kerala lede
+    (A41, queue row 25). Plain fallback when the file is missing or the rate is more than 4 days old."""
+    import json as _j, os as _o, datetime as _dt
+    try:
+        ind = _j.load(open(_o.path.join(_o.path.dirname(__file__), "..", "src", "static", "data", "local-rates.json"), encoding="utf-8"))["IN"]
+        d = _dt.date.fromisoformat(ind["announced"])
+        g22 = float(ind["gold"]["22"])
+        g24 = ind["gold"].get("24")
+        assert g22 > 0 and (_dt.date.today() - d).days <= 4
+    except Exception:
+        return ("Kerala uses the AKGSMA board rate per pavan of 8 grams; for a live figure see our <a href=\"/gold-price/inr/\">gold price in India</a> page." if not faq
+                else "Kerala uses the daily board rate set by the All Kerala Gold and Silver Merchants Association, quoted per pavan of 8 grams. The gold price in India page on this site shows a live 22K figure per gram.")
+    when = f"{d.day} {d.strftime('%B %Y')}"
+    pv = f"₹{_kl_inr(g22 * 8)}"
+    if faq:
+        return (f"The latest national benchmark, the IBJA rate of {when}, was ₹{_kl_inr(g22)} per gram for 22K gold, which is {pv} per pavan of 8 grams. "
+                "Kerala shops use the AKGSMA board rate, which is built from the same world price and checked against the Mumbai market, so it can differ by a small margin. "
+                "GST at 3% and the making charge are added on top.")
+    t24 = f", with 24K gold at ₹{_kl_inr(g24)} per gram" if g24 else ""
+    return (f"<strong>The latest national benchmark in our data, the IBJA rate of {when}, puts 22K gold at ₹{_kl_inr(g22)} per gram, "
+            f"which is {pv} per pavan{t24}.</strong> Kerala's own board rate, set by the AKGSMA, is checked against this Mumbai benchmark "
+            "and can differ by a small margin, so ask the shop for its rate of the day.")
+
+guide("gold-rate-in-kerala-today", "Gold Rate in Kerala Today: 22K per Pavan (8 g) and Gram", "Gold rate in Kerala",
+      "Gold rate in Kerala today: the dated 22K rate per pavan (8 g) and per gram, recent AKGSMA board rates, and how making charges and 3% GST build the bill.",
       "tola", 8, live("INR", "Kerala") + featured("gold-rate-in-kerala-today") + f'''
-<p><strong>In Kerala, gold is priced per pavan, and one pavan (also called a sovereign) is 8 grams. On 7 December 2026 the Kerala rate for 22K gold was ₹95,960 per pavan, which is ₹11,995 per gram, before GST, making charges and hallmarking fees.</strong> The daily rate is set by the All Kerala Gold and Silver Merchants Association (AKGSMA) and can change more than once a day.</p>
+<p>In Kerala, gold is priced per pavan, and one pavan (also called a sovereign) is 8 grams. The daily rate is set by the All Kerala Gold and Silver Merchants Association (AKGSMA), can change more than once a day, and excludes GST, making charges and hallmarking fees.</p>
+<p>{_kl_dated()}</p>
+<p>The last Kerala board rate recorded on this page, for 7 December 2026, was ₹95,960 per pavan of 22K gold, or ₹11,995 per gram.</p>
 
 <h2>Recent gold rates in Kerala</h2>
 <p>The table shows the closing Kerala rate for each day from 1 to 7 December 2026, as listed by Goodreturns and matched against Kerala9's daily reports. The pavan column is the gram rate multiplied by 8.</p>
@@ -57,7 +84,7 @@ guide("gold-rate-in-kerala-today", "Gold rate in Kerala today: per pavan and per
 <h2>How a Kerala jewellery bill is built</h2>
 <p>Kerala9 notes that the board rate excludes GST, making charges and hallmarking fees. The GST Council's guidance sets GST on gold jewellery at 3% of the total value, including the making charge. A paper presented to the India Gold Policy Centre conference at IIM Ahmedabad in 2024 put making charges in India at 6% to 25% and noted that Kerala designs such as the nagapadam and palakka mala carry higher charges. The table uses the 7 December 2026 rate and an example making charge of 8%.</p>
 {tbl(["Weight", "Grams", "22K gold", "Making at 8% (example)", "GST 3%", "Total"], _kl_bill, "Example 22K jewellery bills in Kerala at the 7 December 2026 rate")}
-<p>Ask each shop for its making charge as a total in rupees so you can compare like with like. The <a href="/tools/jewellery-price-calculator/">jewellery price calculator</a> builds the bill from your figures, and <a href="/guides/gold-making-charges-explained/">making charges explained</a> covers what to ask.</p>
+<p>Ask each shop for its making charge as a total in rupees so you can compare like with like. The <a href="/tools/jewellery-price-calculator/">jewellery price calculator</a> builds the bill from your figures, <a href="/guides/how-jewellery-prices-are-calculated/">how jewellery prices are calculated</a> walks through the formula line by line, and <a href="/guides/gold-making-charges-explained/">making charges explained</a> covers what to ask.</p>
 
 <h2>Thrissur and Kerala's gold trade</h2>
 <p>Thrissur is known as the centre of gold jewellery making in Kerala. Wikipedia's article on the gold business in Thrissur describes the city as a hub for South India, citing earlier estimates of about 3,000 manufacturing units and 40,000 artisans. The Week reported in 2024 that South India is the country's largest gold consuming zone and that the World Gold Council's India chief described Kerala as the heart of the gold business.</p>
@@ -73,11 +100,12 @@ guide("gold-rate-in-kerala-today", "Gold rate in Kerala today: per pavan and per
 <li><strong>Buy back.</strong> Ask what the shop deducts when it buys back its own jewellery, and read our guide to <a href="/guides/how-to-get-the-best-price-selling-gold-jewellery/">getting the best price for gold jewellery</a>.</li>
 </ul>
 <p>Buyers in Tamil Nadu use the same 8 gram unit; see the <a href="/guides/gold-rate-in-chennai-today/">gold rate in Chennai</a>. Our guide on <a href="/guides/how-to-buy-gold-in-india/">how to buy gold in India</a> covers the national rules. Confirm current GST and duty rates with the Central Board of Indirect Taxes and Customs before a large purchase.</p>''',
-      faqs=[("What is the gold rate in Kerala today?", "Kerala uses the daily rate set by the All Kerala Gold and Silver Merchants Association. On 7 December 2026, 22K gold was ₹95,960 per pavan, or ₹11,995 per gram, before GST and making charges."),
+      faqs=[("What is the gold rate in Kerala today?", _kl_dated(faq=True)),
+            ("What is the price of 1 pavan of gold in Kerala?", "Multiply the 22K rate per gram by 8. At the AKGSMA rate of 7 December 2026, ₹11,995 per gram, one pavan was ₹95,960 before 3% GST and the making charge; with an 8% example making charge the bill comes to about ₹1,06,750."),
             ("How many grams is one pavan of gold?", "One pavan, also called a sovereign, is 8 grams of gold. Half a pavan is 4 grams."),
             ("How does the AKGSMA fix the gold rate?", "According to the association's 2022 statement, it converts the LBMA dollar price to rupees at the RBI rate, adds import duty, converts 995 gold to 916, checks the Mumbai market and adds a small margin."),
             ("Why do some Kerala shops show different gold rates?", "Two factions of the AKGSMA have at times published separate rates, and some large jewellers price below the association's rate. Ask which announcement the shop is using."),
             ("What was Kerala's highest gold rate in 2026?", "Kerala Kaumudi reported a record of ₹1,31,160 per sovereign, ₹16,395 per gram, for 22K gold on 29 January 2026.")],
       tools=[("/gold-price/inr/", "Gold price in India"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator"), ("/tools/gold-unit-converter/", "Gold Unit Converter")],
       keyfigs=[("22K, 7 Dec 2026", "₹95,960 per pavan"), ("1 pavan", "8 g"), ("GST on gold", "3%")],
-      date="2026-12-08")
+      date="2026-12-08", updated="2026-12-12")
