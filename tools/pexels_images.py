@@ -1,7 +1,9 @@
-"""Fetch one Pexels photo for every guide that has none, and save it in the site's style.
+"""Fetch one stock photo for every guide that has none, and save it in the site's style.
 
-Runs in GitHub Actions (.github/workflows/article-images.yml). The Pexels key lives only in the GitHub secret
-PEXELS_API_KEY; agents never see it. Pexels photos are free to use; we still credit the photographer under each picture.
+Runs in GitHub Actions (.github/workflows/article-images.yml). Source: Pexels if the GitHub secret PEXELS_API_KEY
+is set, otherwise Pixabay with PIXABAY_API_KEY (12 Dec 2026: Pexels paused new API keys). Agents never see the keys.
+Both libraries are free to use; we still credit the photographer and the library under each picture.
+Pixabay terms: photos are downloaded to our own server (no hotlinking), which this script does.
 Writes src/static/img/guides/<slug>.webp (1200 x 675) and build/data/article_images.json.
 """
 import io, json, os, re, sys, urllib.parse, urllib.request
@@ -14,12 +16,14 @@ OUT = ROOT / "src" / "static" / "img" / "guides"
 OUT.mkdir(parents=True, exist_ok=True)
 MAX = int(os.environ.get("MAX_IMAGES", "40"))
 KEY = os.environ.get("PEXELS_API_KEY", "").strip()
-if not KEY:
-    print("PEXELS_API_KEY is not set; nothing to do."); sys.exit(0)
+PXB = os.environ.get("PIXABAY_API_KEY", "").strip()
+SOURCE = "Pexels" if KEY else "Pixabay" if PXB else None
+if not SOURCE:
+    print("No PEXELS_API_KEY or PIXABAY_API_KEY set; nothing to do."); sys.exit(0)
 
 images = json.loads((DATA / "article_images.json").read_text())
 queries = json.loads((DATA / "image_queries.json").read_text())
-used = {v.get("pexels_id") for v in images.values()}
+used = {(v.get("source", "Pexels"), v.get("pexels_id") or v.get("photo_id")) for v in images.values()}
 
 # Every guide slug and kind, read from the source files.
 guides = []
@@ -28,7 +32,9 @@ for f in sorted((ROOT / "build").glob("content_guides.py")) + sorted((ROOT / "bu
         guides.append((m.group(1), m.group(2), m.group(3)))
 
 def get(url):
-    req = urllib.request.Request(url, headers={"Authorization": KEY, "User-Agent": "GoldTallyInternational/1.0"})
+    h = {"User-Agent": "GoldTallyInternational/1.0"}
+    if SOURCE == "Pexels": h["Authorization"] = KEY
+    req = urllib.request.Request(url, headers=h)
     with urllib.request.urlopen(req, timeout=60) as r:
         return r.read()
 
@@ -38,15 +44,25 @@ for slug, title, kind in guides:
     if slug in images and (OUT / f"{slug}.webp").exists(): continue
     q = queries.get(slug) or queries["_kinds"].get(kind) or queries["_default"]
     try:
-        res = json.loads(get("https://api.pexels.com/v1/search?" + urllib.parse.urlencode(
-            {"query": q, "per_page": 40, "orientation": "landscape"})))
+        if SOURCE == "Pexels":
+            res = json.loads(get("https://api.pexels.com/v1/search?" + urllib.parse.urlencode(
+                {"query": q, "per_page": 40, "orientation": "landscape"})))
+            cands = [{"id": p["id"], "page": p["url"], "img": p["src"]["large2x"], "alt": p.get("alt") or "",
+                      "by": p["photographer"], "by_url": p["photographer_url"]} for p in res.get("photos", [])]
+        else:
+            res = json.loads(get("https://pixabay.com/api/?" + urllib.parse.urlencode(
+                {"key": PXB, "q": q, "image_type": "photo", "orientation": "horizontal", "safesearch": "true",
+                 "min_width": 1200, "per_page": 40})))
+            cands = [{"id": p["id"], "page": p["pageURL"], "img": p.get("largeImageURL") or p["webformatURL"],
+                      "alt": (q[:1].upper() + q[1:]) if q else "", "by": p["user"],
+                      "by_url": f"https://pixabay.com/users/{p['user']}-{p['user_id']}/"} for p in res.get("hits", [])]
     except Exception as e:
         print("search failed", slug, e); continue
-    pick = next((p for p in res.get("photos", []) if p["id"] not in used), None)
+    pick = next((p for p in cands if (SOURCE, p["id"]) not in used), None)
     if not pick:
         print("no photo", slug, q); continue
     try:
-        raw = get(pick["src"]["large2x"])
+        raw = get(pick["img"])
     except Exception as e:
         print("download failed", slug, e); continue
     im = Image.open(io.BytesIO(raw)).convert("RGB")
@@ -54,10 +70,11 @@ for slug, title, kind in guides:
     s = max(tw / w, th / h); im = im.resize((round(w * s), round(h * s)), Image.LANCZOS)
     w, h = im.size; l = (w - tw) // 2; t = (h - th) // 2
     im.crop((l, t, l + tw, t + th)).save(OUT / f"{slug}.webp", "WEBP", quality=78, method=6)
-    alt = (pick.get("alt") or "").strip() or f"Photo for the guide: {title}"
-    images[slug] = {"file": f"/img/guides/{slug}.webp", "alt": alt[:160], "query": q, "pexels_id": pick["id"],
-                    "pexels_url": pick["url"], "photographer": pick["photographer"], "photographer_url": pick["photographer_url"]}
-    used.add(pick["id"]); done += 1
+    alt = pick["alt"].strip() or f"Photo for the guide: {title}"
+    images[slug] = {"file": f"/img/guides/{slug}.webp", "alt": alt[:160], "query": q, "source": SOURCE,
+                    "photo_id": pick["id"], "source_url": pick["page"], "photographer": pick["by"],
+                    "photographer_url": pick["by_url"]}
+    used.add((SOURCE, pick["id"])); done += 1
     print("ok", slug, pick["id"])
 
 (DATA / "article_images.json").write_text(json.dumps(images, indent=1, ensure_ascii=False, sort_keys=True) + "\n")

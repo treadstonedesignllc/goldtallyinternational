@@ -96,7 +96,7 @@ def _hero_art(slug, kind):
     return ('<figure class="art guide-photo" style="margin:0"><img src="' + i["file"] + '" alt="' + _e(i["alt"]) +
             '" width="1200" height="675" fetchpriority="high" decoding="async" style="width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:16px;display:block">'
             '<figcaption class="muted small" style="margin-top:6px">Photo: <a href="' + _e(i["photographer_url"]) + '" rel="noopener nofollow">' + _e(i["photographer"]) +
-            '</a> on <a href="' + _e(i["pexels_url"]) + '" rel="noopener nofollow">Pexels</a></figcaption></figure>')
+            '</a> on <a href="' + _e(i.get("source_url") or i.get("pexels_url", "")) + '" rel="noopener nofollow">' + _e(i.get("source", "Pexels")) + '</a></figcaption></figure>')
 
 
 def guide(slug, title, seo, desc, kind, minutes, body, faqs=None, tools=None, keyfigs=None, howto=None, date=None, updated=None, cat="article",
