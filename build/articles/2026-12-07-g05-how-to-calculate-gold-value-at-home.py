@@ -10,10 +10,10 @@ _cv_steps = [
     ("Deduct what is not gold", "Subtract the estimated weight of stones, steel parts or other metals before you multiply, or ask a jeweller to weigh them."),
 ]
 
-guide("how-to-calculate-gold-value-at-home", "How to calculate gold value at home: formula and examples", "Calculating gold value",
-      "How to calculate the value of gold at home: weigh it, find the karat, apply the formula and check the result, with worked examples and a karat table.",
+guide("how-to-calculate-gold-value-at-home", "How to Calculate Gold Value at Home: Weight × Purity × Price", "Calculating gold value",
+      "Gold value = weight in grams × purity × today's 24K price per gram. Karat table and worked examples for rings, chains, tola, pennyweight and stones.",
       "karat", 7, EX + f'''
-<p><strong>To calculate the value of gold, multiply its weight in grams by its purity and by today's price of pure gold per gram.</strong> For example, 10 g of 18K gold contains 7.5 g of pure gold (10 × 0.75). At the example price of {money(g())} per gram of pure gold, that is worth {money(melt(10, 18))}. This figure is the melt value: what the gold itself is worth before any buyer's deduction or any jeweller's making charge.</p>
+<p><strong>To calculate the value of gold, multiply its weight in grams by its purity and by today's price of pure gold per gram.</strong> For example, 10 g of 18K gold contains 7.5 g of pure gold (10 × 0.75). At the example price of {money(g())} per gram of pure gold, that is worth {money(melt(10, 18))}. This figure is the melt value: what the gold itself is worth before any buyer's deduction or any jeweller's making charge. For today's price of pure gold per gram, see the <a href="/gold-price/24k/">24K gold price today</a>.</p>
 
 <h2>The formula</h2>
 <p class="callout"><strong>Gold value = weight (g) × purity × price of 24K gold per gram</strong><br>Purity = karat ÷ 24, or the hallmark number ÷ 1,000.</p>
@@ -38,7 +38,7 @@ guide("how-to-calculate-gold-value-at-home", "How to calculate gold value at hom
 <ul>
 <li>Use a jewellery scale or a kitchen scale that reads to 0.1 g. Zero it before each reading.</li>
 <li>Weigh in grams. If your scale shows ounces, check whether it means avoirdupois ounces (28.35 g) or troy ounces (31.1035 g): gold is priced in troy ounces. Our <a href="/guides/troy-ounce-vs-ounce/">troy ounce guide</a> explains the difference.</li>
-<li>For tola, divide grams by 11.6638. The <a href="/tools/gold-unit-converter/">unit converter</a> handles tola, vori, tael and pennyweight.</li>
+<li>For tola, divide grams by 11.6638. The <a href="/tools/gold-unit-converter/">unit converter</a> handles tola, tael, pennyweight and kilograms.</li>
 <li>Weigh a coin or bar of known weight first to check your scale.</li>
 </ul>
 
@@ -57,7 +57,7 @@ guide("how-to-calculate-gold-value-at-home", "How to calculate gold value at hom
 <p>A stone counts in the scale reading but not in the gold value. Suppose an 18K ring weighs 6.2 g and a jeweller estimates the stone and its setting at 0.7 g. The gold weighs 5.5 g, and 5.5 × 0.75 = 4.125 g of pure gold. At the example price, the gold is worth {money(melt(5.5, 18))}, against {money(melt(6.2, 18))} if you had used the full 6.2 g. These figures are for illustration only. A buyer will make its own estimate, so ask what weight it deducted.</p>
 
 <h2>Finding the karat if there is no hallmark</h2>
-<p>Look closely with a magnifier for a stamp on the clasp, inside a ring band or on a bar's face. If there is none, a jeweller can test the piece with an electronic tester or an XRF machine, usually in a few minutes. Home tests such as the magnet test can rule out some fakes but cannot tell you the karat. Our guide on <a href="/guides/how-to-tell-if-gold-is-real/">how to tell if gold is real</a> explains what each test shows.</p>
+<p>Look closely with a magnifier for a stamp on the clasp, inside a ring band or on a bar's face. Our guide to <a href="/guides/gold-hallmarks-explained/">gold hallmarks</a> shows what each number means. If there is none, a jeweller can test the piece with an electronic tester or an XRF machine, usually in a few minutes. Home tests such as the magnet test can rule out some fakes but cannot tell you the karat. Our guide on <a href="/guides/how-to-tell-if-gold-is-real/">how to tell if gold is real</a> explains what each test shows.</p>
 
 <h2>Why buyers offer less than your figure</h2>
 <p>The number you calculate is the value of the gold at the market price. A buyer must test, refine and resell the gold, so offers are lower. A jeweller selling new jewellery adds making charges and often tax, so retail prices are higher. Use your figure as the reference point: divide any offer by it to see what share of melt value you are being offered. Our guide to <a href="/guides/how-to-get-the-best-price-selling-gold-jewellery/">getting the best price for gold jewellery</a> shows how to compare buyers, and our guide to the <a href="/guides/scrap-gold-explained/">scrap gold price</a> explains what refiners deduct.</p>
@@ -66,6 +66,7 @@ guide("how-to-calculate-gold-value-at-home", "How to calculate gold value at hom
             ("How much is 1 gram of 18K gold worth?", f"One gram of 18K gold contains 0.75 g of pure gold, so it is worth 75% of the 24K price per gram. At our example price, that is {money(g(18))}."),
             ("How do I convert the price per ounce to price per gram?", "Divide the price per troy ounce by 31.1035. Gold is priced in troy ounces, which are heavier than ordinary ounces."),
             ("Why is my gold worth less than the calculation when I sell?", "Buyers pay below melt value to cover testing, refining and their margin. The calculation gives the ceiling for a scrap offer."),
+            ("How do I calculate the value of 1 tola of 22K gold?", f"One tola is 11.6638 g, and 22K gold is 91.67% pure, so a tola of 22K holds 10.69 g of pure gold. Multiply 10.69 by today's 24K price per gram. At our example price, that is {money(melt(TOLA, 22))}."),
             ("How do I calculate gold value per pennyweight?", "Multiply the weight in pennyweight by 1.55517384 to get grams, then use the normal formula. One pennyweight is a twentieth of a troy ounce, according to NIST.")],
       tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/karat-purity-converter/", "Karat and Purity Converter"), ("/gold-price/18k/", "18K gold price today")],
       keyfigs=[("Formula", "g × purity × price"), ("1 troy ounce", "31.1035 g"), ("1 tola", "11.6638 g")],
