@@ -8,5 +8,6 @@ _(none ready)_
 
 ## Used
 
+- USED `2026-12-12-inca-room-of-gold.json`, 9.0/10 (checked after the build): Atahualpa paid a room of gold, about six tonnes of 22 karat, and was executed anyway; the treasure melted into bars in a month. Built as 30.json, delivered 2026-12-12 slot 6.
 - USED `2026-12-11-earths-buried-gold.json`, 8.4/10: Earth's gold sank into the core; Hawaiian lava carries a core ruthenium signature. Built as 25.json, delivered 2026-12-12 slot 1.
 - USED `2026-12-10-why-gold-is-yellow.json`, 9.0/10: without relativity gold would look like silver; mercury would melt at 82 °C. Built as 16.json, delivered 2026-12-10 slot 6.

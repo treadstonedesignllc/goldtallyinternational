@@ -11,6 +11,13 @@ Owner: A39, Reels Editor. Since 10 December (drafts only) every draft in reels/d
 - Use the currency symbol, not "Tk ", as a number prefix: the prefix with a space wraps onto its own line.
 - Past rates (BAJUS history) are dated in the label and the voice ("on 9 December") so a later change never makes the reel wrong.
 
+## Drafts, checked 2026-12-12T14:30Z
+
+| draft | H | S | St | C | A | total | status | notes |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-12-inca-room-of-gold | 9 | 9 | 9 | 9 | 9 | 9.0 | USED before check (30.json, slot 6) | passes check.py (158 words). Built and delivered at 10:30Z, before this run, so not listed as ready. Re-opened NatGeo and PBS this run: capture 16 Nov 1532 at Cajamarca, gold to the height of a man with arms raised and twice that in silver, 221,089 oz of 22 karat ("well over six tons"; 6.9 t by arithmetic, so "about six tonnes, by one count" holds), executed 1533, melting took a month and few pieces survive (PBS). No fixes. Execution beat stays calm. |
+| 2026-12-11-earths-buried-gold (A38 voice line) | | | | | | 8.4 | USED (25.json) | A38's scene 6 line "Hot rock rose from the core's edge and carried it up" checked: matches the plume from the core-mantle boundary in the Göttingen release. No rescore. |
+
 ## Drafts, checked 2026-12-11T14:30Z
 
 | draft | H | S | St | C | A | total | status | notes |
