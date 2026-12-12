@@ -1,28 +1,28 @@
 {
-  "updated": "2026-12-12T06:22:00Z",
-  "price_note": "Markets are closed for the weekend; spot gold was about $3,690 an ounce late on Friday 11 December, after closing Thursday at $3,683.34, down $149.46, FXStreet reported, and Reuters said it was on course for a weekly loss of about 3.7%.",
+  "updated": "2026-12-12T12:20:00Z",
+  "price_note": "Markets are closed for the weekend; spot gold last traded at $3,730.43 an ounce late on Friday 11 December, up 1.31% on the day and down nearly 2% on the week, after a weekly high of $3,853.87 on Wednesday and a low of $3,640.90 on Friday, Kitco reported.",
   "fundamental": {
     "score": -0.73,
     "confidence": "Medium"
   },
-  "headline": "US Congress averts a shutdown as gold ends a week of Fed-driven losses near $3,690",
-  "summary": "Gold markets are closed for the weekend after a week in which spot gold lost about 3.7%, Reuters reported, and stood near $3,690 an ounce late on Friday, FXStreet reported. The Fed's rate rise this week and its projection of more rises in 2027 remain the main weight on gold, with traders seeing a 77% chance of another rise in January on CME FedWatch and the dollar index near a 21-month high. Global gold ETFs had outflows of $1.6 billion in November, the World Gold Council said, while China's central bank added 19.9 tonnes for a 25th month of buying. The Senate passed the stopgap funding bill to 19 March by 82 to 14 on Friday night, removing the shutdown risk, and oil fell to its lowest since mid-August. Bearish weight is 7 and bullish weight 3 out of 11, a reading of -0.73 with medium confidence.",
+  "headline": "Gold ends a Fed-driven week near $3,730 as the BoE, ECB and Bank of Japan meet next",
+  "summary": "Gold markets are closed for the weekend after spot gold swung from $3,853.87 on Wednesday to $3,640.90 on Friday and last traded at $3,730.43, down nearly 2% on the week, Kitco reported. The Fed's rate rise to 4.00% to 4.25% and its projection of more rises in 2027 remain the main weight on gold, with CME FedWatch showing about a 70% chance of another rise in January and the dollar index near a 21-month high. Global gold ETFs had outflows of $1.6 billion in November, the World Gold Council said, while China's central bank added 19.9 tonnes for a 25th month of buying. Next week brings US producer prices on Tuesday and rate decisions from the Bank of England, the ECB and the Bank of Japan, where Jiji Press reported a rise to 1.5% is widely expected. Bearish weight is 7 and bullish weight 3 out of 11, a reading of -0.73 with medium confidence.",
   "factors": [
     {
       "name": "US interest rates",
       "direction": "bearish",
       "weight": 3,
-      "detail": "The Fed raised rates by a quarter point on Wednesday 9 December and signalled further rises next year, and traders see a 77% chance of another rise in January, according to CME's FedWatch Tool, Reuters reported. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
+      "detail": "The Fed raised its policy rate by a quarter point to 4.00% to 4.25% on 9 December, and its median projection for the end of 2027 rose to 4.6% from 4.1%, with 17 of 18 officials projecting further rises next year, FXStreet reported. CME's FedWatch Tool showed about a 70% chance of another rise in January on Friday afternoon. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
       "source": {
-        "title": "Business Recorder (Reuters): Gold heads for weekly loss on firm dollar, Fed tightening outlook",
-        "url": "https://www.brecorder.com/news/40453148/gold-heads-for-weekly-loss-on-firm-dollar-fed-tightening-outlook"
+        "title": "FXStreet: Gold forecast: Will a hawkish Fed keep a lid on gains?",
+        "url": "https://www.fxstreet.com/analysis/gold-weekly-forecast-hawkish-fed-outlook-caps-precious-metals-upside-202612111505"
       }
     },
     {
       "name": "US dollar",
       "direction": "bearish",
       "weight": 2,
-      "detail": "The dollar index hit a 21-month high of 105.76 on Thursday and eased toward 105.00 on Friday, FXStreet reported, and was about 105.4 late on Friday. Reuters said the dollar was set for a seventh weekly gain in a row. A stronger dollar makes gold more expensive for buyers paying in other currencies.",
+      "detail": "The dollar index hit a 21-month high of 105.76 on Thursday and eased toward 105.00 on Friday, FXStreet reported, and Kitco said the dollar and Treasury yields retreated during Friday's rebound in gold. Reuters said the dollar was set for a seventh weekly gain in a row. A stronger dollar makes gold more expensive for buyers paying in other currencies.",
       "source": {
         "title": "FXStreet: Gold bounces back above $3,700 as US Dollar retreats, hawkish Fed outlook caps gains",
         "url": "https://www.fxstreet.com/news/gold-bounces-back-above-3-700-as-us-dollar-retreats-hawkish-fed-outlook-caps-gains-202612111101"
@@ -90,6 +90,22 @@
     },
     {
       "date": "2026-12-11",
+      "title": "Kitco survey: 6 of 14 Wall Street analysts expect gold to rise next week, 3 expect a fall and 5 expect it to move sideways",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-11/wall-street-still-split-golds-near-term-trajectory-after-hawkish-fed-main",
+      "impact": "neutral",
+      "why": "Professional views are split after the Fed's rate rise, so the survey shows no clear lean."
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Gold rebounds 1.31% on Friday to $3,730.43 from a low of $3,640.90 as the dollar and Treasury yields retreat",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-11/wall-street-still-split-golds-near-term-trajectory-after-hawkish-fed-main",
+      "impact": "bullish",
+      "why": "A softer dollar and lower yields reduce the cost of holding gold for most buyers."
+    },
+    {
+      "date": "2026-12-11",
       "title": "Senate passes the stopgap funding bill to 19 March by 82 to 14 and sends it to the President",
       "source": "USA TODAY",
       "url": "https://www.yahoo.com/news/politics/articles/government-shutdown-averted-senate-sends-020628672.html",
@@ -98,35 +114,19 @@
     },
     {
       "date": "2026-12-11",
-      "title": "Gold trades near $3,690 late Friday after closing Thursday down $149.46, and WTI crude falls to $75.68",
+      "title": "Fed projections show 17 of 18 officials expecting further rate rises in 2027, and January rise odds stand near 70%",
       "source": "FXStreet",
-      "url": "https://www.fxstreet.com/analysis/what-december-seasonality-says-about-gold-and-the-dollar-202612111803",
+      "url": "https://www.fxstreet.com/analysis/gold-weekly-forecast-hawkish-fed-outlook-caps-precious-metals-upside-202612111505",
       "impact": "bearish",
-      "why": "The week's fall followed the Fed's rate rise and a stronger dollar."
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Gold recovers to about $3,730 from a $3,643 low as the dollar index eases from 105.76",
-      "source": "FXStreet",
-      "url": "https://www.fxstreet.com/news/gold-bounces-back-above-3-700-as-us-dollar-retreats-hawkish-fed-outlook-caps-gains-202612111101",
-      "impact": "bullish",
-      "why": "A softer dollar makes gold cheaper for buyers in other currencies."
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Gold heads for a weekly loss of about 3.7% as January rate rise odds reach 77%",
-      "source": "Business Recorder (Reuters)",
-      "url": "https://www.brecorder.com/news/40453148/gold-heads-for-weekly-loss-on-firm-dollar-fed-tightening-outlook",
-      "impact": "bearish",
-      "why": "A firm dollar and expected rate rises raise the cost of holding gold."
+      "why": "Expected rate rises raise the cost of holding gold, which pays no interest."
     },
     {
       "date": "2026-12-10",
-      "title": "US inflation holds at 3.7% in November as core inflation rises to 2.9%",
-      "source": "FXStreet",
-      "url": "https://www.fxstreet.com/news/gold-bounces-back-above-3-700-as-us-dollar-retreats-hawkish-fed-outlook-caps-gains-202612111101",
-      "impact": "bearish",
-      "why": "Core inflation above the Fed's goal supports further rate rises."
+      "title": "Bank of Japan widely expected to raise its policy rate to 1.5% from 1.25% at its 17 to 18 December meeting",
+      "source": "The Nation (Jiji Press)",
+      "url": "https://www.nationthailand.com/news/world/40074498",
+      "impact": "neutral",
+      "why": "A Japanese rate rise can strengthen the yen against the dollar, but it also adds to the global rise in the cost of holding gold."
     },
     {
       "date": "2026-12-08",
@@ -173,14 +173,21 @@
       "country": "US",
       "why": "Import prices add to the inflation picture the Fed watches.",
       "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    },
+    {
+      "when": "2026-12-18T00:00:00Z",
+      "event": "Bank of Japan monetary policy decision (meeting on 17 and 18 December; announcement time not fixed)",
+      "country": "JP",
+      "why": "A Japanese rate rise moves the yen and the dollar and adds to the global rise in the cost of holding gold.",
+      "source": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
     }
   ],
   "watch": [
     "US producer prices for November at 13:30 GMT on Tuesday 15 December.",
     "Rate decisions from the Bank of England and the ECB on Thursday 17 December; derivatives imply a 93% chance the ECB raises its deposit rate to 2.75%, Morningstar reported.",
-    "The Bank of Japan meeting on 17 and 18 December, where Dow Jones reported a rise to 1.50% from 1.25% is likely expected.",
-    "Whether the dollar index, which hit a 21-month high of 105.76 on Thursday, extends its run of weekly gains.",
-    "Whether the President signs the stopgap funding bill the Senate sent him on Friday night."
+    "The Bank of Japan decision at the end of its 17 to 18 December meeting, where Jiji Press reported a rise to 1.5% from 1.25% is widely expected.",
+    "Whether CME FedWatch odds of a January Fed rate rise, about 70% on Friday, move after the producer price data.",
+    "Whether the dollar index, which hit a 21-month high of 105.76 on Thursday, extends its run of weekly gains."
   ],
   "history": [
     {
@@ -277,6 +284,10 @@
     },
     {
       "updated": "2026-12-12T06:22:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-12T12:20:00Z",
       "fundamental": -0.73
     }
   ]
