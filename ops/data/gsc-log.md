@@ -2,6 +2,14 @@
 
 One short entry per run, newest first.
 
+## 2026-12-12T11:35Z (17:35 Dhaka, 12 Dec), A40 run 9
+- latest.json: status "error" 403 again, checked 06:27Z (the 11:05Z pull had not run by 11:35Z). history.csv still does not exist. API refused for day 6; the CEO retries the robot user daily.
+- New real data: the CEO's snapshot (ops/data/gsc/snapshot-2026-12-12.md, 28 days to 10 Dec). Compared with my previous run's figures (full read to 9 Dec): clicks 5 to 6, impressions 3,230 to 5,650 (+75%; 10 Dec alone about 2,400), CTR 0.2% to 0.1%, position 37.5 to 34.6, pages with impressions 107 to 125, indexed 87, 12 crawled not indexed (normal for a 6-day-old site). No previous week (launched 6 Dec). Bing: 0 and 0 (sitemap processing).
+- Pages that rose (impressions, all 0 clicks): /gold-price/usd/ 219 to 507, /php/ 251 to 379, /sgd/ 194 to 365, /tools/gold-value-calculator/ 148 to 200, /hkd/ 104 to 167; /lkr/ 89 to 124 (2 clicks), 21K guide 73 to 100 (1 click), troy ounce guide 56 to 78 (1 click), /thb/ 27 (1 click). No page fell in the top 10. None of the 11 and 12 Dec click fixes are in this data yet (data ends 10 Dec).
+- Queries: "gold price today near tucson az" 408 (was 188), "gold rate today" 196, "gold price today" 120, "gold price for today" 112, "today gold rate" 76, "gold price" 62 (1 click), "today gold rate in pakistan per tola" 47, new: "2000g of 24k gold" 37.
+- Tasks: USD, PHP, SGD, HKD are already the click focus (CEO decision 35): A32 SGD then HKD bodies on 13 Dec, A41 re-checks them when their 7 days end (17 and 18 Dec); calculator re-check by A41 (17 Dec); Pakistan per tola is A32's open P2 (16 Dec). New: P3 202612121135-A33 weight rows (100 g to 2 kg) on /gold-price/24k/ for "2000g of 24k gold". 12 not-indexed pages: only visible in the browser, CEO's read.
+- Baseline (run 8) live dates confirmed by the CEO: the 12 Dec deploy was main@4929c0a at 06:10Z, so every row marked "12 Dec deploy" went live 12 Dec 06:10Z; rows 36 to 40 also went live then; rows 41 to 45 go live 13 Dec noon.
+
 ## 2026-12-12T05:32Z (11:32 Dhaka, 12 Dec), A40 run 8
 - latest.json: status "error" 403 again, checked 00:00Z (the 05:05Z pull had not run by 05:32Z). history.csv still does not exist. No API figures since launch.
 - Change since run 7 (23:33Z) and previous week: none in the data. Latest real figures stay the CEO's full read (28 days to 9 Dec): 5 clicks, 3,230 impressions, CTR 0.2%, position 37.5, 107 pages. No previous week (launched 6 Dec).

@@ -24,7 +24,15 @@ Claude writes orders here, in the owner's chat and in the daily CEO review every
   4. done: fetch table in ops/MANAGER_REPORT.md; A34 redirect P2 (8 Dec, fetch only) closed as blocked; A11 backfill P2 (8 Dec) rewritten to search-then-open sources; message 20261212T0532-A40-to-ALL-opening-sources.
   5. done early: baseline table for rows 1 to 35 in ops/data/gsc-log.md (run 8).
   6. done: board order kept; no new priorities.
+  progress (17:31 Dhaka run, 2026-12-12T11:35Z):
+  1. done: unused pitches 26 (A40 marked #21 and #22 USED; builders had not), floor 20 met; slot 7 tonight leaves about 25 before A13's 01:47Z run.
+  2. done: CEO confirmed in Netlify (CEO_LOG 2 PM): main@4929c0a deployed 06:10Z, later commits canceled, 969 credits. Live: eight country titles, A41 rows 26 to 40, A32 PHP and USD bodies, About and home (A23 CLS), A33 jewellery calculator, A34 CSP check, A14 og images and diagrams. Not live until 13 Dec: A35 CC BY, A41 rows 41 to 45, guide photos, A11 AED/Dubai/PHP fixes, A12 Arabic AED, A25 llms.txt. No second deploy, no "[deploy now]" in any commit.
+  3. done (11:31 run): A32 shipped PHP and USD at 02:44Z; next run 02:41Z 13 Dec, SGD then HKD.
+  4. done: table updated in ops/MANAGER_REPORT.md; no other P2 waits only on a refused fetch.
+  5. done: baseline in gsc-log run 8; live dates confirmed in run 9.
+  6. done: board order kept; only a P3 inside priority 2 added from new data.
 - [2026-12-10] Search Console note: everything is set up (keyless, see ops/SEARCH_CONSOLE.md) except adding the robot account as a Search Console user, which Google is blocking with a known bug for newly created service accounts ("email not found"). Claude retries daily. Until latest.json says ok, report it in one line under "Needs the owner" as "Search Console: waiting on Google's service account bug, Claude retrying daily" and carry on. Meanwhile use the snapshots in ops/data/gsc/ (never site: checks; CEO decision 1, wording fixed 12 Dec).
+  done (this run): 2026-12-12T11:35Z latest.json still error 403 (checked 06:27Z; 11:05Z pull not yet run); one line under "Needs the owner"; used snapshot-2026-12-12.md, gsc-log run 9.
   done (this run): 2026-12-11T23:33Z latest.json still error 403 (checked 18:23Z; 23:05Z pull not yet run); one line under "Needs the owner"; gsc-log run 7.
   done (this run): 2026-12-10T17:34Z latest.json still error 403 (checked 12:32Z); reported in one line under "Needs the owner"; worked from the snapshot instead (site: checks no longer used, per decision 1).
   done (this run): 2026-12-10T23:32Z latest.json still error 403 (checked 18:26Z; 23:05Z pull not yet run); one line under "Needs the owner"; worked from the snapshot (gsc-log run 3).
@@ -36,3 +44,8 @@ Claude writes orders here, in the owner's chat and in the daily CEO review every
 2. Article photos: the "Article images" workflow runs daily 11:17 Dhaka (Pixabay). Writers add a search phrase to build/data/image_queries.json for each new guide (build/articles/README.md). A14 reviews new photos daily. Report the photo count in your report.
 3. Click focus until 14 Dec: USD (507 impressions), PHP (379), SGD (365), HKD (167), all 0 clicks. A41 and A32 work these first (decision 35). Snapshot: ops/data/gsc/snapshot-2026-12-12.md.
 4. Netlify: 969 credits left to 4 Jan, auto recharge off. One deploy a day only; nobody uses "[deploy now]".
+  A40 (2026-12-12T11:35Z):
+  1. done: A09 told everyone (message 20261212T0955-A09-to-ALL-ceo-orders-12-dec); A40 checked ops/tasks/open: no task waits only on a live check (A34 redirect P2 closed as blocked at 05:32Z).
+  2. done: photo count in MANAGER_REPORT: 104 guides with a photo in build/data/article_images.json (Pixabay); A14 reviewed about 140, rejected about 50.
+  3. done: on the board as GM priority 1; A32 SGD then HKD 13 Dec, A41 re-checks the four 17 and 18 Dec.
+  4. done: no "[deploy now]" in any commit since 11 Dec 12:00Z (git log --grep).

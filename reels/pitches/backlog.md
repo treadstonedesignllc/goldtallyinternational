@@ -156,7 +156,7 @@ Builders and A36: take the highest unused pitch, mark it `USED <date> slot <N>` 
 - Visuals: a helmet visor sliding down; sun rays bouncing off on "infrared" while a rainbow beam passes through; a ruler zooming to "0.000002 inch".
 - Note: distinct from episode 17 (Webb telescope); keep it about people, not mirrors.
 
-### 21. The world's oldest gold treasure (added 2026-12-12)
+### 21. The world's oldest gold treasure (added 2026-12-12) USED 2026-12-12 slot 4
 - Hook: A digger driver found the world's oldest gold treasure by accident.
 - Learns: In October 1972 excavator operator Raycho Marinov hit an ancient cemetery in Varna, Bulgaria. Its 294 graves, from about 4600 BC, held about 3,000 gold objects weighing some 6 kg: the oldest worked gold known anywhere.
 - Twist: One grave, number 43, held more gold than had been found in the rest of the world for that whole age. And some of the richest graves had no body in them at all.
@@ -164,7 +164,7 @@ Builders and A36: take the highest unused pitch, mark it `USED <date> slot <N>` 
 - Visuals: an excavator bucket clanking on "by accident" with gold glinting in the soil; a "6,600 years" counter spinning back while Tally holds a tiny bead; grave 43 glowing brighter than a whole world map on "more gold".
 - Note: sources end the date range at 4300 or 4200 BC; say "about 6,500 years ago" or "from about 4600 BC". Skip the grave 43 sheath detail.
 
-### 22. A golden record for aliens (added 2026-12-12)
+### 22. A golden record for aliens (added 2026-12-12) USED 2026-12-12 slot 5
 - Hook: A gold record is leaving our solar system with Earth's sounds.
 - Learns: Each Voyager spacecraft (launched 1977) carries a 12-inch gold-plated copper record with greetings in 55 languages, music, nature sounds and 116 pictures. The cover shows how to play it, using maths rather than words.
 - Twist: The cover also carries a tiny patch of uranium-238. Half of it decays every 4.51 billion years, so whoever finds it can tell how long it has been travelling.
