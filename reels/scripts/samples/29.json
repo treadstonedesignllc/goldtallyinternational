@@ -1,1 +1,268 @@
-{}
+{
+ "id": "sample-29",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "slot_utc": "2026-12-12T09:00Z",
+ "music": "rise",
+ "title": "The golden record leaving our solar system",
+ "lesson": "In 1977 NASA launched Voyager 1 and 2, each carrying a 12-inch gold-plated copper record with greetings in 55 languages, natural sounds and music. Its aluminium cover shows how to play it and carries an ultra-pure spot of uranium-238, a radioactive clock: half of it decays in about 4.5 billion years, so whoever finds the record can work out how long it has been travelling.",
+ "surprise": "Humanity's message to the stars is a gold record that carries its own radioactive clock.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "space",
+   "camera": "punch",
+   "title": "A gold record is flying through interstellar space.",
+   "highlight": [
+    "gold",
+    "record"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "confident",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "interstellar",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "Right now, a gold record is flying through interstellar space."
+  },
+  {
+   "type": "story",
+   "setting": "space",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "Who sent it out there? And who is it meant for?"
+  },
+  {
+   "type": "record",
+   "mode": "fly",
+   "title": "Two spacecraft, two records",
+   "cue": "1977",
+   "two_cue": "two",
+   "gold_cue": "golden",
+   "top_label": "1977",
+   "two_label": "Voyager 1 and 2",
+   "label": "Each carries a golden record",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "1977",
+     "s": "pop"
+    },
+    {
+     "at": "two",
+     "s": "whoosh"
+    },
+    {
+     "at": "golden",
+     "s": "ding"
+    }
+   ],
+   "say": "In 1977, NASA launched two Voyager spacecraft. Each one carries a golden record."
+  },
+  {
+   "type": "record",
+   "mode": "disc",
+   "title": "What is it made of?",
+   "copper_cue": "copper",
+   "gold_cue": "gold",
+   "size_cue": "twelve",
+   "copper_label": "Copper",
+   "gold_label": "Gold plated",
+   "size_label": "12 inches (30 cm)",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "copper",
+     "s": "impact"
+    },
+    {
+     "at": "gold",
+     "s": "coin"
+    },
+    {
+     "at": "twelve",
+     "s": "pop"
+    }
+   ],
+   "say": "It's made of copper, plated with gold, and it's twelve inches wide. A message for anyone out there."
+  },
+  {
+   "type": "record",
+   "mode": "sounds",
+   "title": "What is on it?",
+   "cue": "greetings",
+   "thunder_cue": "thunder",
+   "bird_cue": "birdsong",
+   "music_cue": "music",
+   "label": "Sounds and music of Earth",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "greetings",
+     "s": "pop"
+    },
+    {
+     "at": "55",
+     "s": "ding"
+    },
+    {
+     "at": "thunder",
+     "s": "impact"
+    },
+    {
+     "at": "birdsong",
+     "s": "pop"
+    },
+    {
+     "at": "music",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "On it are greetings in 55 languages, thunder, birdsong, and music from many cultures and eras."
+  },
+  {
+   "type": "record",
+   "mode": "cover",
+   "title": "The twist is on the cover",
+   "play_cue": "play",
+   "u_cue": "uranium",
+   "play_label": "Play from the outside in",
+   "u_label": "Pure uranium",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": -1.6,
+     "s": "riser"
+    },
+    {
+     "at": "twist",
+     "s": "impact"
+    },
+    {
+     "at": "play",
+     "s": "whoosh"
+    },
+    {
+     "at": "uranium",
+     "s": "ding"
+    }
+   ],
+   "say": "Here's the twist. Its cover shows how to play it, and it carries a tiny spot of pure uranium.",
+   "hold": 0.6
+  },
+  {
+   "type": "record",
+   "mode": "clock",
+   "title": "A clock made of atoms",
+   "cue": "clock",
+   "half_cue": "half",
+   "years_cue": "billion",
+   "travel_cue": "travelled",
+   "half_label": "Half gone",
+   "years_label": "About 4.5 billion years",
+   "label": "Tells how long it has travelled",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "clock",
+     "s": "impact"
+    },
+    {
+     "at": "half",
+     "s": "whoosh2"
+    },
+    {
+     "at": "billion",
+     "s": "ding"
+    },
+    {
+     "at": "travelled",
+     "s": "coin"
+    }
+   ],
+   "say": "That spot is a clock. Half of it decays in about 4.5 billion years, so whoever finds it can tell how long it has travelled."
+  },
+  {
+   "type": "story",
+   "setting": "space",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "happy",
+     "pose": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "So our message to the stars is golden, and it keeps its own time."
+  },
+  {
+   "type": "end",
+   "line": "Our message to the stars is golden",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Right now, a gold record is travelling through interstellar space. In 1977 NASA launched two Voyager spacecraft, and each one carries a golden record: a 12-inch (30 cm) copper disc plated with gold, holding spoken greetings in 55 languages, natural sounds like thunder and birds, and music from many cultures and eras. Its cover shows how to play it, from the outside in. It also carries a tiny electroplated spot of ultra-pure uranium-238. Half of that uranium decays in about 4.5 billion years, so it works as a radioactive clock: whoever finds the record could measure how much has decayed and work out how long it has been travelling. Follow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#space",
+  "#voyager",
+  "#goldenrecord",
+  "#didyouknow",
+  "#goldfacts",
+  "#science"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-golden-record",
+ "sources": [
+  "NASA Science, Voyager Golden Record overview: 'Launched in 1977, both Voyager spacecraft carry a unique time capsule along with them into interstellar space'; 'a 12-inch gold-plated copper disk'; 'spoken greetings in 55 languages'; natural sounds such as thunder and birds; 'musical selections from different cultures and eras'. https://science.nasa.gov/mission/voyager/voyager-golden-record-overview/",
+  "NASA Science, Making of the Golden Record: 'The record is constructed of gold-plated copper and is 12 inches (30 cm) in diameter'; 'The record's cover is aluminum and electroplated upon it is an ultra-pure sample of the isotope uranium-238'; uranium-238 half-life 4.468 billion years. https://science.nasa.gov/mission/voyager/making-of-the-golden-record/",
+  "NASA Science, Golden Record Cover: 'The drawing indicates that the record should be played from the outside in'; 'The steady decay of the uranium source into its daughter isotopes makes it a kind of radioactive clock'; 'Half of the uranium-238 will decay in 4.51 billion years'; a recipient can calculate the time elapsed since the uranium was placed aboard. https://science.nasa.gov/mission/voyager/golden-record-cover/"
+ ]
+}
