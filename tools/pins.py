@@ -262,8 +262,11 @@ def schedule(count):
     day = datetime.now(DHAKA).date() + timedelta(days=1)
     out = Path("/tmp/pins"); out.mkdir(exist_ok=True)
     for i, (_, _, _, key_, k, p) in enumerate(picked):
-        hh, mm = map(int, TIMES[i % len(TIMES)].split(":"))
-        when = datetime(day.year, day.month, day.day, hh, mm, tzinfo=DHAKA) + (timedelta(days=1) if hh < 6 else timedelta())
+        if os.environ.get("PIN_START") == "now":   # first launch: start in 15 minutes, one pin an hour
+            when = datetime.now(DHAKA).replace(second=0, microsecond=0) + timedelta(minutes=15 + 60 * i)
+        else:
+            hh, mm = map(int, TIMES[i % len(TIMES)].split(":"))
+            when = datetime(day.year, day.month, day.day, hh, mm, tzinfo=DHAKA) + (timedelta(days=1) if hh < 6 else timedelta())
         f = out / f"pin-{i}.jpg"; DESIGNS[k](p).save(f, quality=90)
         with open(f, "rb") as fh:
             media = requests.post(api + "/upload", headers=h, files={"file": (f.name, fh, "image/jpeg")}, timeout=300).json()
