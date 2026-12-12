@@ -327,12 +327,14 @@ CUR_PAGES += [
       "As an EU member, Sweden exempts investment gold from VAT. Jewellery carries 25% VAT.",
       "When selling, compare offers as a share of the melt value."],
      [("Is there VAT on gold in Sweden?", "Investment gold is exempt; jewellery carries 25% VAT.")]),
-    ("nok", "NOK", "Norwegian kroner", "Gold price in Norway today (NOK)", "Gold price in Norway today",
+    ("nok", "NOK", "Norwegian kroner", "Gold Price Today in Norway: 14K (585), 18K per Gram in NOK", "Gold price today in Norway: 24K, 18K (750) and 14K (585) per gram in kroner",
      "Gold per gram, ounce and kilo in Norwegian kroner, from 24K to 9K, with history.",
-     ["Norwegian jewellery is most often 14K (585) or 18K (750).",
-      "Jewellery carries 25% VAT. Ask your dealer how investment gold is treated before you buy.",
-      "Compare buying and selling prices to understand the dealer's spread."],
-     [("What karat is common in Norway?", "14K and 18K.")]),
+     ["<strong>Norwegian gold jewellery is usually stamped 585 (14K) or 750 (18K), and 375 (9K) has become more common</strong>, according to <a href='https://snl.no/gullstempel_og_s%C3%B8lvstempel' rel='noopener' target='_blank'>Store norske leksikon</a>. The number is the gold content in parts per thousand, so 585 is 58.5% gold. Under the precious metals act (edelmetalloven), in force since 1 January 2011, goods sold as precious metal must carry a fineness stamp, and as far as practically possible a responsibility mark that names the maker or importer, registered with Patentstyret. Justervesenet checks that fineness marks are correct (<a href='https://snl.no/edelmetalloven' rel='noopener' target='_blank'>Store norske leksikon: edelmetalloven</a>). See <a href='/guides/gold-hallmarks-explained/'>gold stamps and hallmarks</a> for every fineness number.",
+      "<strong>Norway is not in the EU and has no VAT exemption for investment gold.</strong> According to <a href='https://www.skatteetaten.no/nn/tabellar-og-satsar/mva-satser-kjop-og-salg-av-gull-tilnaringdrivende-eller-offentlige-virksomheter/' rel='noopener' target='_blank'>Skatteetaten</a>, when gold priced by weight and fineness (down to 325 parts per thousand) is sold to a business or public body, the buyer calculates and pays the VAT instead of the seller (reverse charge). Gold jewellery and other gold objects are ordinary sales at 25% VAT. Ask whether a quote includes VAT before you compare it with the gold value on this page, and confirm current rules with Skatteetaten.",
+      "The board above shows the gold value only: the world price converted to kroner, before VAT, the dealer's premium and making charges. When you sell, a buyer pays below it to cover testing, refining and margin, so compare each offer as a share of the gold value of the same karat and weight; <a href='/guides/how-to-get-the-best-price-selling-gold-jewellery/'>how to get the best price selling gold jewellery</a> shows the steps."],
+     [("What karat is common in Norway?", "14K (585) and 18K (750) are the usual jewellery stamps, and 9K (375) has become more common. Each number is the gold content in parts per thousand."),
+      ("Is investment gold VAT free in Norway?", "No. Unlike EU countries, Norway has no VAT exemption for investment gold. Gold sold by weight and fineness to a business or public body falls under the reverse charge, where the buyer pays the VAT, and gold jewellery is an ordinary sale at 25% VAT, according to Skatteetaten. Confirm current rules with Skatteetaten."),
+      ("Must gold be stamped in Norway?", "Yes. Under the precious metals act (edelmetalloven) of 2010, in force since 2011, goods sold as gold must carry a fineness stamp such as 585 or 750, and where practically possible a responsibility mark registered with Patentstyret. Goods lawfully marked and sold in another EEA country are accepted.")]),
     ("dkk", "DKK", "Danish kroner", "Gold price in Denmark today (DKK)", "Gold price in Denmark today",
      "Gold per gram, ounce and kilo in Danish kroner, from 24K to 9K, with history.",
      ["14K (585) and 18K (750) are the common jewellery grades in Denmark.",
@@ -810,7 +812,7 @@ EXTRA = {"usd": _usd_block, "bdt": _bajus_block, "inr": lambda: _national_block(
 
 UNITS = {"bdt": "gram and vori", "inr": "gram and 10 grams", "pkr": "tola and 10 grams", "npr": "tola and 10 grams",
          "lkr": "gram and sovereign (pawn)", "aed": "gram and tola", "sar": "gram", "hkd": "gram and tael", "thb": "gram and baht weight", "php": "gram", "idr": "gram",
-         "usd": "ounce and gram", "cad": "gram and ounce", "aud": "gram and ounce", "gbp": "gram and ounce", "try": "gram and ounce"}
+         "usd": "ounce and gram", "cad": "gram and ounce", "aud": "gram and ounce", "gbp": "gram and ounce", "try": "gram and ounce", "nok": "gram and ounce"}
 
 
 NAT_DESC = {
@@ -834,6 +836,7 @@ NAT_DESC = {
     "thb": "Gold price in Thailand today per baht weight (15.244 g bar, 15.16 g ornament) and per gram for 96.5% gold in baht, dated, with VAT rules and a price graph.",
     "jpy": "Gold price today in Japan per gram in yen for 24K (K24), 22K and 18K (K18), dated, with the price including 10% consumption tax and a price graph.",
     "mxn": "Gold price today in Mexico per gram in pesos for 24K, 18K, 14K and 10K, dated, with the gold value of a Centenario (37.5 g fine) and a price graph.",
+    "nok": "Gold price today in Norway per gram in kroner for 24K, 18K (750) and 14K (585), dated, with Norwegian gold stamps, 25% VAT rules and a price graph.",
     "aed": "Gold rate in Dubai today: the dated Dubai Gold and Jewellery Group rate per gram and tola for 24K, 22K, 21K and 18K, with VAT, making charges and live price.",
 }
 
@@ -1026,6 +1029,20 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
                 ("Does the gold price in Japan include consumption tax?",
                  f"Retail prices from Japanese dealers usually include the 10% consumption tax. The figures on this page are before tax, so multiply by 1.1 to compare: at the last reported price ({d}), "
                  f"24K was {m(ref_karat_g(24))} per gram before tax and about {m(ref_karat_g(24) * 1.1)} with it.")] + faqs
+        fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
+    if slug == "nok" and ref_has("NOK"):
+        # Answer-first dated lede for "gold price today in Norway" and "gold rate today" (A41, 12 Dec, queue row 40)
+        d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+        m = lambda v: money_ref(v, "NOK")
+        lede = (f"<strong>Gold price today in Norway: at the last reported price ({d}), 24K gold was {m(ref_karat_g(24))} per gram, "
+                f"18K (750) {m(ref_karat_g(18))} and 14K (585) {m(ref_karat_g(14))}, the gold value before 25% VAT and the dealer's margin.</strong> "
+                "The board below updates live with the time of each price, for 24K to 9K and per ounce and kilo. Norwegian jewellery is mostly stamped 585 or 750, "
+                "so weigh a piece and multiply by the matching row to check a quote. "
+                "For the same karats in other currencies see the <a href='/gold-price/14k/'>14K gold price</a> and the <a href='/gold-price/18k/'>18K gold price</a>.")
+        faqs = [("What is the gold price per gram in Norway today?",
+                 f"At the last reported price ({d}), the gold value was {m(ref_karat_g(24))} per gram of 24K, {m(ref_karat_g(18))} of 18K (750), "
+                 f"{m(ref_karat_g(14))} of 14K (585) and {m(ref_karat_g(9))} of 9K (375). These are spot-based figures before VAT. Dealers sell above them and buy back below them. "
+                 "The board on this page shows the live figure.")] + faqs
         fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     if slug == "egp" and ref_has("EGP"):
         # Answer-first dated lede for "gold price today egypt" (positions 4.2 to 5.7), 21 karat first (A41, 11 Dec, queue row 31, CEO decision 22)
