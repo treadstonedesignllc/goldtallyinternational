@@ -3,6 +3,8 @@ from registry import page, DOMAIN, BRAND, tool_grid, placeholder_rows, REF, REF_
 import art, ui
 import os, re
 
+DWT_G = OZT_G / 20  # one pennyweight, 1.55517 g
+
 
 def _city_pages():
     """City rate pages by currency, read from the published articles (live("CUR", "City") calls)."""
@@ -512,7 +514,7 @@ def _usd_block():
             f'<p>Dealers sell both above spot. See <a href="/guides/how-to-buy-gold-coins/">how to buy gold coins</a> and <a href="/guides/how-to-sell-gold-coins/">how to sell gold coins</a>.</p>'
             f'<h2>Tax on gold in the United States</h2>'
             f'<p><strong>Federal tax on gains.</strong> IRS Publication 550 lists metal such as gold, silver and platinum bullion, and coins, as collectibles. According to <a href="https://www.irs.gov/taxtopics/tc409" rel="noopener" target="_blank">IRS Topic 409</a> (reviewed 9 November 2026), net capital gains from selling collectibles are taxed at a maximum rate of 28%, and an asset counts as long-term when held for more than one year. Short-term gains are taxed at ordinary income rates (<a href="https://www.irs.gov/pub/irs-pdf/p550.pdf" rel="noopener" target="_blank">IRS Publication 550, 2025</a>).</p>'
-            f'<p><strong>State sales tax.</strong> There is no federal sales tax, and the rules for bullion differ by state. According to a 2026 review by the <a href="https://taxfoundation.org/blog/state-sales-tax-gold-bullion/" rel="noopener" target="_blank">Tax Foundation</a>, 13 states and the District of Columbia do not fully exempt gold and silver bullion: Hawaii, Maine, New Mexico, Vermont, Washington and DC tax it in full, and California, Indiana, Maryland, Massachusetts, Minnesota, Nevada, New Jersey and New York exempt it only in part, for example above a minimum purchase. Washington ended its exemption on 1 January 2026. Where an exemption exists, its wording matters: Texas exempts gold, silver and numismatic coins and gold, silver and platinum bullion but not jewellery made from them (<a href="https://regulations.justia.com/states/texas/title-34/part-1/chapter-3/subchapter-o/section-3-336" rel="noopener" target="_blank">34 TAC §3.336</a>), and Colorado exempts refined precious metal bullion and coins that are legal tender (<a href="https://tax.colorado.gov/sites/default/files/documents/SUTT_Coins_and_Precious_Metal_Bullion_Feb_2025.pdf" rel="noopener" target="_blank">Colorado Department of Revenue, February 2025</a>). Rules change often, so check your state revenue department before you buy.</p>' + _usd_dealers())
+            f'<h3 id="us-sales-tax">State sales tax on gold bullion and coins</h3><p><strong>State sales tax.</strong> There is no federal sales tax, and the rules for bullion differ by state. According to a 2026 review by the <a href="https://taxfoundation.org/blog/state-sales-tax-gold-bullion/" rel="noopener" target="_blank">Tax Foundation</a>, 13 states and the District of Columbia do not fully exempt gold and silver bullion: Hawaii, Maine, New Mexico, Vermont, Washington and DC tax it in full, and California, Indiana, Maryland, Massachusetts, Minnesota, Nevada, New Jersey and New York exempt it only in part, for example above a minimum purchase. Washington ended its exemption on 1 January 2026. Where an exemption exists, its wording matters: Texas exempts gold, silver and numismatic coins and gold, silver and platinum bullion but not jewellery made from them (<a href="https://regulations.justia.com/states/texas/title-34/part-1/chapter-3/subchapter-o/section-3-336" rel="noopener" target="_blank">34 TAC §3.336</a>), and Colorado exempts refined precious metal bullion and coins that are legal tender (<a href="https://tax.colorado.gov/sites/default/files/documents/SUTT_Coins_and_Precious_Metal_Bullion_Feb_2025.pdf" rel="noopener" target="_blank">Colorado Department of Revenue, February 2025</a>). Rules change often, so check your state revenue department before you buy.</p>' + _usd_dealers())
 
 
 def _usd_dealers():
@@ -652,7 +654,29 @@ def _php_block():
             f'<p>Example figures only, from the example 24K price; the board above shows the live price.</p>'
             f'<div class="tbl-wrap"><table class="tbl"><caption>Gold value per gram by karat in the Philippines (example figures)</caption><thead><tr><th scope="col">Karat</th><th scope="col">Gold content</th><th scope="col">Gold value per gram</th></tr></thead><tbody>{rows}</tbody></table></div>'
             f'<h2>Worked example: 10 g of 18K before a pawn appraisal</h2>'
-            f'<p>Example figure only: at {figs.money(g24, "PHP")} per gram of pure gold, {w} g of 18K holds {w} × 0.75 = {w * 0.75:.1f} g of gold, worth {figs.money(w * 0.75 * g24, "PHP")}. A pawn loan or a buyback offer will be a share of that figure, so compare each offer as a percentage of it. Use the <a href="/tools/gold-value-calculator/">gold value calculator</a> for your own pieces, and read <a href="/guides/18k-vs-14k-gold/">18K vs 14K gold</a> and <a href="/guides/how-to-get-the-best-price-selling-gold-jewellery/">how to get the best price selling gold jewellery</a>.</p>')
+            f'<p>Example figure only: at {figs.money(g24, "PHP")} per gram of pure gold, {w} g of 18K holds {w} × 0.75 = {w * 0.75:.1f} g of gold, worth {figs.money(w * 0.75 * g24, "PHP")}. A pawn loan or a buyback offer will be a share of that figure, so compare each offer as a percentage of it. Use the <a href="/tools/gold-value-calculator/">gold value calculator</a> for your own pieces, and read <a href="/guides/18k-vs-14k-gold/">18K vs 14K gold</a> and <a href="/guides/how-to-get-the-best-price-selling-gold-jewellery/">how to get the best price selling gold jewellery</a>.</p>' + _php_shops(g24))
+
+
+def _php_shops(g24):
+    """How Philippine jewellers and pawnshops price gold, with the BSP pawnshop rules (A32, 12 Dec, task 202612111733)."""
+    import figs
+    w, f = 8, 0.875
+    gold = w * f * g24
+    loan = gold * 0.30
+    return (f'<h2 id="php-shops">How shops and pawnshops in the Philippines price gold</h2>'
+            f'<p><strong>A Philippine jeweller prices a piece per gram for its karat: the gold value per gram from the world price in pesos, plus the shop\'s own margin, which also covers the work. A pawnshop does the reverse: it appraises the karat and weight and lends a share of the appraised value.</strong> No national body publishes a retail rate, so the margin is the part to compare between shops. The standard VAT rate in the Philippines is 12% (<a href="https://taxsummaries.pwc.com/Philippines/Corporate/Other-taxes" rel="noopener" target="_blank">PwC Worldwide Tax Summaries, reviewed 1 August 2026</a>); ask whether a quoted price includes it, and keep the official receipt.</p>'
+            f'<h3>Pawning gold: the rules a pawnshop must follow</h3>'
+            f'<p>Pawnshops are registered with and supervised by the BSP under its Manual of Regulations for Non-Bank Financial Institutions for pawnshops. The rules as reproduced by a BSP-registered pawnshop chain (<a href="https://cebuanalhuillier.com/bsp-circular/" rel="noopener" target="_blank">Cebuana Lhuillier, BSP Circular page, updated October 2025</a>) include:</p>'
+            f'<ul><li><strong>Loan of at least 30% of the appraised value</strong>, unless you ask in writing for less, and the pawnshop may not underappraise the item to get around this.</li>'
+            f'<li><strong>A service charge of at most ₱5</strong>, and never more than 1% of the loan; no other charges, such as insurance for safekeeping, may be collected.</li>'
+            f'<li><strong>Interest is agreed on the pawn ticket</strong>, with no legal ceiling, and may not be collected in advance for more than one year.</li>'
+            f'<li><strong>90 days after maturity to redeem</strong>: if you do not pay or renew on the due date, you can still redeem by paying the principal and interest within 90 days. Before an auction the pawnshop must notify you in writing and publish a notice in two local newspapers at least 6 days before the sale.</li>'
+            f'<li><strong>Keep the pawn ticket.</strong> The item is released only against it; a lost ticket needs an affidavit of loss.</li></ul>'
+            f'<p>Confirm the current rules with the BSP, which can amend the manual by circular, and read the terms printed on your ticket.</p>'
+            f'<h3>Worked example: an {w} g Saudi gold bracelet</h3>'
+            f'<p>Example figures only: an {w} g 21K bracelet holds {w} × 0.875 = {w * f:.1f} g of pure gold. At the example price of {figs.money(g24, "PHP")} per gram of 24K, its gold value is {figs.money(gold, "PHP")}. '
+            f'A loan at the 30% minimum would be {figs.money(loan, "PHP")}; a higher offer is better, so ask each pawnshop for its appraised value and the loan as a percentage of it, then compare both with the gold value. '
+            f'To sell instead of pawn, compare buyback offers the same way, and see <a href="/gold-price/21k/">the 21K gold price</a> in other currencies.</p>')
 
 
 def _idr_block():
@@ -812,6 +836,21 @@ NAT_DESC = {
     "mxn": "Gold price today in Mexico per gram in pesos for 24K, 18K, 14K and 10K, dated, with the gold value of a Centenario (37.5 g fine) and a price graph.",
     "aed": "Gold rate in Dubai today: the dated Dubai Gold and Jewellery Group rate per gram and tola for 24K, 22K, 21K and 18K, with VAT, making charges and live price.",
 }
+
+
+# Links between the eight head-term country pages (A32, 12 Dec, task 202612111733, CEO decision 22).
+# Link text names the country and the unit or karat people there buy, so each link says what the page answers.
+HEAD_PAGES = [("php", "Philippines", "per gram, 21K Saudi gold and 18K"), ("usd", "USA", "per ounce, gram and pennyweight"),
+              ("sgd", "Singapore", "916 and 999 per gram"), ("try", "Turkey", "gram altın and çeyrek"),
+              ("mxn", "Mexico", "per gram and the Centenario"), ("hkd", "Hong Kong", "per tael and chuk kam"),
+              ("jpy", "Japan", "per gram with consumption tax"), ("egp", "Egypt", "21 karat and the gold pound")]
+
+
+def _head_links(slug):
+    if slug not in {s for s, *_ in HEAD_PAGES}:
+        return ""
+    items = "".join(f'<li><a href="/gold-price/{s}/">Gold rate today in {"the " if c in ("Philippines", "USA") else ""}{c}</a>: {u}</li>' for s, c, u in HEAD_PAGES if s != slug)
+    return f'<h2>Gold rate today in other countries</h2><p>Each country page gives the dated gold value in the units and karats sold there, and how local shops price it.</p><ul>{items}</ul>'
 
 
 def seo_desc(slug, code, plural, h1):
@@ -1009,11 +1048,18 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
         d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
         lede = (f"<strong>Gold price today in the USA: at the last reported price ({d}), spot gold was {money_ref(REF['oz'])} per troy ounce, "
                 f"so 24K gold was {money_ref(ref_karat_g(24))} per gram, 22K {money_ref(ref_karat_g(22))}, 14K {money_ref(ref_karat_g(14))} and 10K {money_ref(ref_karat_g(10))}.</strong> "
+                f"Per pennyweight (1.555 g, a troy unit used in the US precious metals trade), 24K was {money_ref(REF['oz'] / 20)}, 14K {money_ref(ref_karat_g(14) * DWT_G)} and 10K {money_ref(ref_karat_g(10) * DWT_G)}. "
                 "The board below updates live with the time of each price. These are spot-based figures, before sales tax, dealer premiums and making charges; "
-                "<a href='#local-dealers'>what local dealers and pawn shops pay</a> is lower.")
+                "<a href='#local-dealers'>what local dealers and pawn shops pay</a> is lower, and <a href='#us-sales-tax'>state sales tax on bullion</a> differs by state.")
+        # Pennyweight answer for US buyers who quote per dwt (A32, 12 Dec, task 202612101734)
+        faqs = [("What is gold worth per pennyweight today?",
+                 f"One pennyweight (dwt) is 1/20 of a troy ounce, 1.55517 g. At the last reported price ({d}), the gold value per pennyweight was {money_ref(REF['oz'] / 20)} for 24K, "
+                 f"{money_ref(ref_karat_g(18) * DWT_G)} for 18K, {money_ref(ref_karat_g(14) * DWT_G)} for 14K and {money_ref(ref_karat_g(10) * DWT_G)} for 10K. "
+                 "A buyer quoting per pennyweight pays a share of these figures, so convert any per gram quote with the same factor before you compare.")] + faqs
+        fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     body = f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>{h1}</h1><p class="lede">{lede}</p></div><div class="art">{art.art_price()}</div></div></section>
 <section class="band" style="padding-top:clamp(28px,4vw,48px)"><div class="wrap" style="display:grid;gap:20px">{ui.board(True, code)}{ui.chart(code)}</div></section>
-<section class="band band-cream2"><div class="wrap two"><div class="prose"><h2>Buying and selling gold in {plural}</h2>{"".join(f"<p>{p}</p>" for p in paras)}{EXTRA[slug]() if slug in EXTRA else ""}
+<section class="band band-cream2"><div class="wrap two"><div class="prose"><h2>Buying and selling gold in {plural}</h2>{"".join(f"<p>{p}</p>" for p in paras)}{EXTRA[slug]() if slug in EXTRA else ""}{_head_links(slug)}
 <p>To price a piece of jewellery, use the <a href="/tools/jewellery-price-calculator/">jewellery price calculator</a>. To value gold you want to sell, use the <a href="/tools/gold-value-calculator/">gold value calculator</a>.</p></div>
 <div><h2 style="margin-bottom:12px">Questions</h2>{fq}</div></div></section>
 <section class="band"><div class="wrap">{city_block(code)}{{CGUIDES:{code}}}<div class="sec-head"><div><h2>Gold price in other currencies</h2><p>Or see <a href="/gold-price/">all 36 currencies</a> on one page.</p></div></div>

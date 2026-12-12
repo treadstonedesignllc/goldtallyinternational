@@ -97,3 +97,11 @@
 | Indonesia | harga emas hari ini, harga emas Antam, emas 24 karat | /gold-price/idr/ (country section since 10 Dec) | Indonesian keyword map with A12 |
 | Sri Lanka | gold price in Sri Lanka, per pawn/sovereign, gold price graph, pawning | /gold-price/lkr/ (CBSL LTV, tax, hallmark section since 11 Dec) | recent-days table (A29); VAT rate to confirm (A11) |
 | UK, US, CA, AU | gold price per gram, 9ct/14k/10k gold price, scrap gold price | currency and karat pages; CAD and AUD country sections since 10 Dec | 9ct and 10k scrap value pages (check plans) |
+
+## 2026-12-12T02:44Z (run 10)
+- Inbox: A31 head-term rule (ops/data/keywords.md), A09 one USD job, A41 THB done. Locked queue rows 3, 27, 32 (02:42Z), cleared on push.
+- PHP (row 27, P1 202612111733): A41's dated lede and FAQ kept. Added "How shops and pawnshops in the Philippines price gold": jeweller per gram pricing, 12% VAT (PwC tax summary, reviewed 1 Aug 2026, hedged "ask whether the price includes it"), BSP pawnshop manual rules as reproduced by Cebuana Lhuillier (30% minimum loan of appraised value, P5 and 1% service charge cap, 90 day redemption, auction notices, ticket), labelled 8 g 21K pawn example. PHP 2,701 words, max 5-shingle similarity 0.22 (MXN).
+- USD (rows 3, 32): pennyweight figures in the dated lede and a dated pennyweight FAQ; H3 anchor on state sales tax. 3,278 words, max 0.17. Closed P1 202612101734.
+- Links: "Gold rate today in other countries" list on all 8 head-term pages, link text = country + unit/karat sold there.
+- Evidence limits: BSP pawnshop rules read from a pawnshop chain's copy, not bsp.gov.ph (not opened); the 30% rule carries no circular number there, so the page says to confirm with the BSP. No source for whether shop prices must include VAT, so not stated.
+- Expected effect: PHP (position 4.6 to 5.6 on "gold rate today") answers the pawn questions next to the rate; USD answers the per dwt quotes US buyers use (Tucson query at 8.1).
