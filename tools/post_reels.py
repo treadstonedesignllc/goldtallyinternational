@@ -1,4 +1,4 @@
-"""Schedule each day's Tally reels on YouTube Shorts and Instagram Reels through Postiz.
+"""Schedule each day's Tally reels on YouTube Shorts, Instagram Reels and Pinterest (video pins) through Postiz.
 
 Runs in GitHub Actions (.github/workflows/post-reels.yml). The Postiz key lives only in the GitHub secret
 POSTIZ_API_KEY; agents never see it.
@@ -14,6 +14,7 @@ Usage:
   python3 tools/post_reels.py check                 list the connected channels, post nothing
   python3 tools/post_reels.py schedule [YYYY-MM-DD] schedule that Dhaka day's delivered reels (default: today)
   python3 tools/post_reels.py one NN [minutes]      schedule a single reel NN, N minutes from now (default 10)
+  python3 tools/post_reels.py catchup               add Pinterest to reels already scheduled but not yet posted
 """
 import json, os, re, subprocess, sys, time
 from datetime import datetime, timedelta, timezone
@@ -57,6 +58,8 @@ def channels():
             found["youtube"] = it
         elif kind.startswith("instagram"):
             found["instagram"] = it
+        elif kind == "pinterest":
+            found["pinterest"] = it
     return found
 
 
@@ -88,17 +91,37 @@ def texts(nn):
     cap = s["caption"].strip()
     yt = f"{cap}\n\nLive gold price in your currency: {SITE}\n\n{' '.join(tags)}"
     ig = f"{cap}\n\nLive gold price in your currency: link in bio.\n\n{' '.join(tags)}"
-    return s["title"].strip()[:100], yt, ig, [t.lstrip("#") for t in tags]
+    link = s.get("link") or SITE
+    link = link.replace("utm_source=instagram", "utm_source=pinterest") if "utm_source=" in link else link + ("&" if "?" in link else "?") + "utm_source=pinterest&utm_medium=social&utm_campaign=tally-reels"
+    pin = f"{cap} {' '.join(tags)}"[:490]
+    return s["title"].strip()[:100], yt, ig, [t.lstrip("#") for t in tags], pin, link
 
 
-def schedule(nn, when, ch, ledger):
-    title, yt, ig, tags = texts(nn)
+def pin_post(ch, m, title, pin, link):
+    boards = json.loads((ROOT / "build" / "data" / "pinterest_boards.json").read_text())
+    return {"integration": {"id": ch["pinterest"]["id"]}, "value": [{"content": pin, "image": [m]}],
+            "settings": {"__type": "pinterest", "board": boards["tally-reels"], "title": title, "link": link, "dominant_color": "#0E1A34"}}
+
+
+def schedule(nn, when, ch, ledger, only=None):
+    title, yt, ig, tags, pin, link = texts(nn)
     path = video(nn)
     print(f"  uploading {path.name} ({path.stat().st_size // 1024} KB)")
     with open(path, "rb") as f:
         media = api("POST", "/upload", files={"file": (f"tally-{nn}.mp4", f, "video/mp4")})
     m = {"id": media["id"], "path": media["path"]}
     posts = []
+    if only == "pinterest":
+        posts.append(pin_post(ch, m, title, pin, link))
+        body = {"type": "schedule", "date": when.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z"),
+                "shortLink": False, "tags": [], "posts": posts}
+        res = api("POST", "/posts", json=body)
+        ledger[nn]["channels"] = sorted(set(ledger[nn]["channels"]) | {"pinterest"})
+        ledger[nn]["postiz_pinterest"] = res
+        LEDGER.write_text(json.dumps(ledger, indent=1, ensure_ascii=False) + "\n")
+        print(f"  added Pinterest for {nn} '{title}' at {ledger[nn]['scheduled_dhaka']} Dhaka"); return
+    if "pinterest" in ch:
+        posts.append(pin_post(ch, m, title, pin, link))
     if "youtube" in ch:
         posts.append({"integration": {"id": ch["youtube"]["id"]}, "value": [{"content": yt, "image": [m]}],
                       "settings": {"__type": "youtube", "title": title, "type": "public", "selfDeclaredMadeForKids": "no",
@@ -126,6 +149,12 @@ def main():
         raise SystemExit("No YouTube or Instagram channel connected in Postiz.")
     ledger = json.loads(LEDGER.read_text()) if LEDGER.exists() else {}
     now = datetime.now(DHAKA)
+    if mode == "catchup":   # add Pinterest to reels already scheduled on Instagram and YouTube but not yet posted
+        for nn, row in ledger.items():
+            when = datetime.strptime(row["scheduled_dhaka"], "%Y-%m-%d %H:%M").replace(tzinfo=DHAKA)
+            if "pinterest" in ch and "pinterest" not in row["channels"] and when > now + timedelta(minutes=5):
+                schedule(nn, when, ch, ledger, only="pinterest")
+        return
     if mode == "one":
         nn = sys.argv[2]
         mins = int(sys.argv[3]) if len(sys.argv) > 3 else 10
