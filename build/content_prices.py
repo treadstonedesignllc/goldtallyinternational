@@ -141,7 +141,7 @@ CUR_PAGES = [
       ("What does 10K mean on Canadian jewellery?", "10K gold is 10 parts gold in 24, or 41.7% pure. Canadian rules also allow it to be marked .417. Multiply the weight by 0.417 to get the pure gold it contains."),
       ("Does gold have to be stamped in Canada?", "No. Under the Precious Metals Marking Act a quality mark is voluntary. If a quality mark such as 14K is applied, the item must also carry a registered or applied-for Canadian trademark."),
       ("How pure is a Gold Maple Leaf coin?", "The standard 1 oz Gold Maple Leaf from the Royal Canadian Mint is 99.99% pure gold, weighs 31.11 g and has a $50 face value. It meets the CRA purity test for GST/HST exempt precious metal.")]),
-    ("aud", "AUD", "Australian dollars", "Gold price in Australia today: per gram and ounce (AUD)", "Gold price in Australia today",
+    ("aud", "AUD", "Australian dollars", "Gold Price Today in Australia: Per Gram and Ounce in AUD", "Gold price in Australia today: per gram (24K, 18ct, 9ct) and ounce in AUD",
      "Gold per ounce, gram and kilo in Australian dollars, from 24K to 9K, with history.",
      ["<strong>The gold price in Australia is the world spot price converted to Australian dollars: there is no separate national gold rate.</strong> Dealers quote per troy ounce, per gram and per kilo, and buyers of jewellery and scrap usually quote a price per gram for each karat. Jewellery is mostly 9ct, 14ct and 18ct.",
       "The Perth Mint, operated by Gold Corporation and wholly owned by the Government of Western Australia, issues the Australian Kangaroo bullion coin. The 1 oz coin contains one troy ounce of 99.99% pure gold and is legal tender with a face value of A$100 (<a href='https://www.perthmint.com/shop/bullion/bullion-coins/australian-kangaroo-2026-1oz-gold-bullion-coin/' rel='noopener' target='_blank'>Perth Mint</a>).",
@@ -824,7 +824,7 @@ NAT_DESC = {
     "npr": "Gold price in Nepal today: the FENEGOSIDA rate per tola for fine and tejabi gold, with customs duty, bank import rules and the live world price in rupees.",
     "try": "Gold rate today in Turkey: gram altın (24 ayar) and 22 ayar per gram in lira, dated, with the gold in a çeyrek, Darphane coin weights and VAT rules.",
     "cad": "Gold price in Canada today: live price per gram and ounce in Canadian dollars from 24K to 10K, with GST/HST rules, quality marks and the Gold Maple Leaf.",
-    "aud": "Gold price in Australia today: live price per gram and ounce in Australian dollars from 24K to 9K, with GST rules for bullion, jewellery and coins.",
+    "aud": "Gold price in Australia today per gram and ounce in AUD for 24K, 18ct and 9ct, dated, with GST rules for bullion, jewellery and coins and a price graph.",
     "sgd": "Gold price in Singapore today per gram for 999 and 916 gold in SGD, live, with a price graph, GST on bullion and jewellery and how to check a quote.",
     "myr": "Harga emas hari ini: live gold price in Malaysia per gram for emas 999 and 916 in ringgit, with Kijang Emas sizes, SST status and gold bar import duty.",
     "egp": "Gold price today in Egypt per gram in pounds for 21, 24 and 18 karat, dated, with the gold pound (8 g of 21K), VAT on workmanship and a price graph.",
@@ -1031,6 +1031,19 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
                 ("Does the gold price in Japan include consumption tax?",
                  f"Retail prices from Japanese dealers usually include the 10% consumption tax. The figures on this page are before tax, so multiply by 1.1 to compare: at the last reported price ({d}), "
                  f"24K was {m(ref_karat_g(24))} per gram before tax and about {m(ref_karat_g(24) * 1.1)} with it.")] + faqs
+        fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
+    if slug == "aud" and ref_has("AUD"):
+        # Answer-first dated lede for "gold price today in Australia" and per gram by karat (A41, 12 Dec, most-impressions page, queue row 51)
+        d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+        m = lambda v: money_ref(v, "AUD")
+        lede = (f"<strong>Gold price today in Australia: at the last reported price ({d}), one troy ounce of pure gold was {m(REF['oz'])}, "
+                f"24K gold {m(ref_karat_g(24))} per gram, 18ct {m(ref_karat_g(18))}, 14ct {m(ref_karat_g(14))} and 9ct {m(ref_karat_g(9))}, the gold value before the dealer's margin.</strong> "
+                "The board below updates live with the time of each price, per gram, ounce and kilo. No GST applies to investment bullion of 99.5% or finer; jewellery prices include 10% GST. "
+                "For the same karats in other currencies see the <a href='/gold-price/9k/'>9ct gold price</a> and the <a href='/gold-price/18k/'>18K gold price</a>.")
+        faqs = [("What is the gold price per gram in Australia today?",
+                 f"At the last reported price ({d}), the gold value was {m(ref_karat_g(24))} per gram of 24K, {m(ref_karat_g(22))} of 22K, {m(ref_karat_g(18))} of 18ct, "
+                 f"{m(ref_karat_g(14))} of 14ct and {m(ref_karat_g(9))} of 9ct, and {m(REF['oz'])} per troy ounce of pure gold. These are spot-based figures. Dealers sell above them and buy back below them. "
+                 "The board on this page shows the live figure.")] + faqs
         fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     if slug == "nok" and ref_has("NOK"):
         # Answer-first dated lede for "gold price today in Norway" and "gold rate today" (A41, 12 Dec, queue row 40)
