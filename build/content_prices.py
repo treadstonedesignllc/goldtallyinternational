@@ -1088,12 +1088,15 @@ KARAT_PAGES = [
       ("How do I work out the 22K price from the 24K price?", "Multiply the 24K price by 0.9167."),
       ("What is the 22 carat gold rate per 10 grams today?", "Multiply the 22K price per gram by 10. The table on this page shows the 22K price per 10 grams live in 36 currencies; for the Indian rate set by IBJA, see the <a href='/gold-price/inr/'>gold rate in India today</a>."),
       ("Why is a jeweller's 22K rate higher than this price?", "This price is the gold value only. A shop adds tax, its margin and a making charge per gram or per piece, and pays less than this price when it buys gold back.")]),
-    (21, "875", "87.5%", "21K gold price today per gram", "21K gold price today",
+    (21, "875", "87.5%", "21K Gold Price Today: Saudi Gold Rate per Gram and Tola", "21K gold price today: 875 Saudi gold per gram, tola and ounce",
      "21K gold price per gram, per tola and per ounce in 36 currencies, with a value calculator.",
      ["21K gold is 87.5% pure and is hallmarked 875. It is the most popular jewellery karat in Saudi Arabia and Egypt and is widely sold across the Gulf.",
       "The 21K price per gram is the 24K price multiplied by 0.875.",
       "In the Philippines and among Gulf workers' families, 21K pieces are often called Saudi gold."],
-     [("What is 875 gold?", "21K gold, 87.5% pure."), ("Where is 21K gold most common?", "Saudi Arabia, Egypt and the wider Middle East.")]),
+     [("What is 875 gold?", "21K gold: 875 parts gold per 1,000, or 87.5% pure. <a href='/guides/21k-gold-explained/'>21K gold explained</a> covers the 875 hallmark rules in Saudi Arabia and the UAE."),
+      ("How much is 1 tola of 21K gold today?", "Multiply the 21K price per gram by 11.6638, the grams in one tola. The table on this page shows the 21K price per tola live in 36 currencies, before VAT and making charges."),
+      ("Why is a Dubai 21K shop rate above 87.5% of the 24K rate?", "The Dubai Gold and Jewellery Group sets each karat's retail rate itself, and its published 21K rate can work out above 0.875 times its 24K rate (the section above shows the latest figures). Our table values 21K at exactly 87.5% of the world price, so it shows the gold content only."),
+      ("Where is 21K gold most common?", "Saudi Arabia, Egypt, the wider Gulf and Bangladesh, where BAJUS publishes a 21K rate per vori. The <a href='/gold-price/sar/'>gold price in Saudi Arabia</a> and <a href='/gold-price/egp/'>gold price in Egypt</a> pages show 21K in local currency.")]),
     (18, "750", "75%", "18K Gold Price Today: 750 Gold per Gram, Ounce and Tola", "18K gold price today: 750 gold per gram, ounce and tola",
      "18K gold price per gram, per 10 grams and per ounce in 36 currencies, with a value calculator.",
      ["18K gold is 75% pure and hallmarked 750. It is the international standard for fine jewellery, watches and diamond settings.",
@@ -1321,6 +1324,55 @@ def _k18_local():
     return out
 
 
+def _k21_lede():
+    """Answer-first dated sentence for /gold-price/21k/ (A41, 12 Dec, queue row 36). Empty if the reference is stale."""
+    if not REF:
+        return ""
+    d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+    g = ref_karat_g(21)
+    loc = [money_ref(g, c) for c in ("SAR", "AED", "EGP") if ref_has(c)]
+    extra = f" ({', '.join(loc)})" if loc else ""
+    return (f" At the last reported price ({d}), 21K gold was {money_ref(g)} per gram{extra}, {money_ref(g * TOLA_G)} per tola and {money_ref(g * OZT_G)} per troy ounce,"
+            f" from spot gold at {money_ref(REF['oz'])} per troy ounce. The table below updates live in 36 currencies.")
+
+
+def _k21_local():
+    """Published 21K shop rates (Dubai, BAJUS) from local-rates.json and a dated Saudi gold example (A41, 12 Dec)."""
+    import json, datetime
+    rows, ratio = [], ""
+    e, when = national_rate("aed")
+    if e and "21" in e.get("gold", {}):
+        v = e["gold"]["21"]
+        rows.append(f'<tr><th scope="row"><a href="/gold-price/aed/">United Arab Emirates</a></th><td><a href="{e.get("source_url", "")}" rel="noopener" target="_blank">{e.get("body", "Dubai Jewellery Group")}</a>, {when}</td>'
+                    f'<td>{_money("AED", v)}</td><td>{_money("AED", v * TOLA_G)} per tola</td><td>before 5% VAT and making charges</td></tr>')
+        if "24" in e["gold"]:
+            g24 = e["gold"]["24"]
+            ratio = (f'<p>The Dubai 21K rate on {when} was {_money("AED", v)} per gram against {_money("AED", g24)} for 24K, which is {v / g24 * 100:.1f}% of the 24K rate rather than 87.5%. '
+                     f'Our table values 21K at exactly 0.875 of the world price, so it shows the value of the gold content only, without a shop\'s own pricing.</p>')
+    try:
+        bd = json.load(open(os.path.join(os.path.dirname(__file__), "..", "src", "static", "data", "local-rates.json"), encoding="utf-8"))["BD"]
+        d = datetime.date.fromisoformat(bd["announced"])
+        v = bd["gold"]["21"]
+        rows.append(f'<tr><th scope="row"><a href="/gold-price/bdt/">Bangladesh</a></th><td><a href="{bd.get("source_url", "")}" rel="noopener" target="_blank">{bd["body"]}</a>, {d.day} {d.strftime("%B %Y")}</td>'
+                    f'<td>Tk {v:,}</td><td>Tk {round(v * _VORI):,} per vori</td><td>VAT included, before making charges</td></tr>')
+    except Exception:
+        pass
+    out = ""
+    if rows:
+        out += (f'<h2>21K gold rate in Dubai and Bangladesh</h2>'
+                f'<p>Shops in these markets quote a 21 karat rate published by a jewellers\' body: daily in Dubai, and whenever BAJUS changes it in Bangladesh. These are dated records of the latest published rate, not live prices; a newer rate may have been announced since.</p>'
+                f'<div class="tbl-wrap"><table class="tbl"><caption>Latest published 21K (875) shop rates</caption><thead><tr><th scope="col">Market</th><th scope="col">Published by</th><th scope="col">21K per gram</th><th scope="col">Common unit</th><th scope="col">Taxes and charges</th></tr></thead><tbody>{"".join(rows)}</tbody></table></div>{ratio}')
+    if REF:
+        g = ref_karat_g(21)
+        php = f", or {money_ref(g * 20, 'PHP', dp=0)}" if ref_has("PHP") else ""
+        out += (f'<h2>What a piece of Saudi gold is worth</h2>'
+                f'<p>Example figure only: a 20 g 21K bracelet holds 20 × 0.875 = 17.5 g of pure gold, worth {money_ref(g * 20)}{php} at the last reported price. '
+                f'That is the gold value; a shop adds VAT and a making charge when it sells, and pays less than this figure when it buys back. '
+                f'In the Philippines, where 21K bought in the Gulf is called Saudi gold, the <a href="/gold-price/php/">gold rate today in the Philippines</a> shows 21K per gram in pesos. '
+                f'For your own pieces use the <a href="/tools/gold-value-calculator/">gold value calculator</a>.</p>')
+    return out
+
+
 def karat_page(k, mark, pct, title, h1, desc, paras, faqs):
     path = f"/gold-price/{k}k/"
     lede, meta, local = desc, f"Live {k}K gold price today per gram, 10 grams, tola and troy ounce in 36 currencies. {k}K is {pct} pure ({mark}). Calculator and source shown.", ""
@@ -1346,6 +1398,12 @@ def karat_page(k, mark, pct, title, h1, desc, paras, faqs):
                 " Jewellers and scrap buyers pay less than this gold value.")
         meta = "10K gold price today: live 10 karat (417) price per gram, pennyweight and troy ounce in USD, CAD and 36 currencies, with a worked class ring example."
         u = _k10_units()
+        local = f'<section class="band"><div class="wrap prose">{u}</div></section>' if u else ""
+    elif k == 21:
+        lede = ("<strong>The 21K gold price today is the 24K price per gram multiplied by 0.875, because 21 karat gold is hallmarked 875 (87.5% pure).</strong>" + _k21_lede() +
+                " Shop prices add VAT and making charges.")
+        meta = "21K gold price today: live 21 karat (875) Saudi gold price per gram, tola and ounce in 36 currencies, plus the latest Dubai and BAJUS 21K shop rates."
+        u = _k21_local()
         local = f'<section class="band"><div class="wrap prose">{u}</div></section>' if u else ""
     elif k == 18:
         lede = ("<strong>The 18K gold price today is the 24K price per gram multiplied by 0.75, because 18 karat gold is hallmarked 750 (75% pure).</strong>" + _k18_lede() +
