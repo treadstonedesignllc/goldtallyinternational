@@ -58,7 +58,7 @@
     "pose": "explain"
    },
    "visual_note": "New visual: a map of South America zooms into the Andes; a pin drops on Cajamarca on '1532'.",
-   "say": "November 1532. In the mountain town of Cajamarca, Spanish conquistador Francisco Pizarro captures Atahualpa, ruler of the Inca Empire."
+   "say": "November 1532, in the mountain town of Cajamarca. The Spanish conquistador Francisco Pizarro captures Atahualpa, ruler of the Inca Empire."
   },
   {
    "type": "statement",
@@ -75,7 +75,7 @@
     "pose": "point"
    },
    "visual_note": "New visual: a stone room about seven metres long; a hand reaches up and a red line is drawn high on the wall on 'reached'; a '2x' silver tag pops on 'twice'.",
-   "say": "Atahualpa reached up high and made a deal: gold to that line, across a room about seven metres long. And twice that in silver."
+   "say": "Atahualpa reached up high and made a deal. Gold up to that line, across a room about seven metres long. And twice that in silver."
   },
   {
    "type": "story",
@@ -92,7 +92,7 @@
     "who": "tally"
    },
    "visual_note": "New visual: carriers stream in from the edges; vases, golden animals and a fountain stack up toward the red line on 'piled'.",
-   "say": "Week after week, gold arrived from across the empire. Vases, golden animals, even a fountain, piled up."
+   "say": "Week after week, gold arrived from across the empire. Vases, golden animals, even a fountain. It all piled up."
   },
   {
    "type": "number",
