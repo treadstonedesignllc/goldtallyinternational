@@ -73,7 +73,7 @@ for slug, title, kind in guides:
         else:
             res = json.loads(get("https://pixabay.com/api/?" + urllib.parse.urlencode(
                 {"key": PXB, "q": q, "image_type": "photo", "orientation": "horizontal", "safesearch": "true",
-                 "min_width": 1200, "per_page": 40})))
+                 "min_width": 1200, "per_page": 200})))
             cands = [{"id": p["id"], "page": p["pageURL"], "img": p.get("largeImageURL") or p["webformatURL"],
                       "alt": (q[:1].upper() + q[1:]) if q else "", "tags": p.get("tags", ""), "by": p["user"],
                       "by_url": f"https://pixabay.com/users/{p['user']}-{p['user_id']}/"} for p in res.get("hits", [])]
@@ -86,7 +86,10 @@ for slug, title, kind in guides:
         raw = get(pick["img"])
     except Exception as e:
         print("download failed", slug, e); continue
-    im = Image.open(io.BytesIO(raw)).convert("RGB")
+    im = Image.open(io.BytesIO(raw))
+    if im.mode in ("RGBA", "LA", "P") or "A" in im.getbands():  # cut-out clip art, not a photo
+        used.add((SOURCE, pick["id"])); print("skip cut-out", slug, pick["id"]); continue
+    im = im.convert("RGB")
     w, h = im.size; tw = 1200; th = 675
     s = max(tw / w, th / h); im = im.resize((round(w * s), round(h * s)), Image.LANCZOS)
     w, h = im.size; l = (w - tw) // 2; t = (h - th) // 2
