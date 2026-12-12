@@ -1446,7 +1446,7 @@ function coreDefs(n) {
     '<linearGradient id="kmv' + n + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A8461E"/><stop offset="1" stop-color="#E0752F"/></linearGradient>' +
     '<linearGradient id="kpl' + n + '" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FFE27A"/><stop offset=".6" stop-color="#FF9A3A"/><stop offset="1" stop-color="#FF6A2A"/></linearGradient>' +
     '<linearGradient id="kgo' + n + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE7A0"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient>' +
-    '<clipPath id="kclip' + n + '"><circle cx="270" cy="370" r="220"/></clipPath><clipPath id="kbox' + n + '"><rect x="0" y="120" width="936" height="560" rx="30"/></clipPath></defs>';
+    '<clipPath id="kclip' + n + '"><circle cx="270" cy="370" r="220"/></clipPath><clipPath id="kbox' + n + '"><rect x="0" y="120" width="936" height="560" rx="30"/></clipPath><clipPath id="kisl' + n + '"><rect x="0" y="40" width="936" height="640" rx="36"/></clipPath></defs>';
 }
 function volcanoSvg(n, w) { return '<path d="M' + (-w) + ' 0 L' + (-w * .22) + ' ' + (-w * .62) + ' Q0 ' + (-w * .56) + ' ' + (w * .22) + ' ' + (-w * .62) + ' L' + w + ' 0Z" fill="#4A3020" stroke="#22140A" stroke-width="5"/><path d="M' + (-w * .22) + ' ' + (-w * .62) + ' Q0 ' + (-w * .56) + ' ' + (w * .22) + ' ' + (-w * .62) + ' L' + (w * .12) + ' ' + (-w * .3) + ' Q0 ' + (-w * .2) + ' ' + (-w * .1) + ' ' + (-w * .34) + 'Z" fill="#FF7A2A" opacity=".9"/><path d="M' + (-w * .55) + ' ' + (-w * .1) + ' L' + (-w * .3) + ' ' + (-w * .4) + '" stroke="#6A4A30" stroke-width="6" stroke-linecap="round"/>'; }
 function buildCore(el, sc) {
@@ -1500,10 +1500,11 @@ function buildCore(el, sc) {
   if (o.mode === "island") {
     svgEl("rect", { x: 0, y: 40, width: 936, height: 640, rx: 36, fill: "#16243A" }, s);
     o.stars = svgEl("g", {}, s); o.stars.innerHTML = Array.from({ length: 18 }, (_, k) => '<circle cx="' + (40 + (k * 157) % 860) + '" cy="' + (70 + (k * 71) % 230) + '" r="' + (2 + k % 3) + '" fill="#FFF2C4" opacity=".6"/>').join("");
-    o.vol = svgEl("g", {}, s); o.vol.innerHTML = '<g transform="translate(0 0)">' + volcanoSvg(n, 300) + '</g>';
-    o.lava = svgEl("circle", { cx: 468, cy: 0, r: 70, fill: "url(#kla" + n + ")" }, s);
-    o.sea = svgEl("path", { fill: "url(#ksea" + n + ")" }, s);
-    o.foam = svgEl("path", { fill: "none", stroke: "#CFEFF2", "stroke-width": 5, opacity: .8 }, s);
+    const ki = svgEl("g", { "clip-path": "url(#kisl" + n + ")" }, s);
+    o.vol = svgEl("g", {}, ki); o.vol.innerHTML = '<g transform="translate(0 0)">' + volcanoSvg(n, 300) + '</g>';
+    o.lava = svgEl("circle", { cx: 468, cy: 0, r: 70, fill: "url(#kla" + n + ")" }, ki);
+    o.sea = svgEl("path", { fill: "url(#ksea" + n + ")" }, ki);
+    o.foam = svgEl("path", { fill: "none", stroke: "#CFEFF2", "stroke-width": 5, opacity: .8 }, ki);
     o.sparks = Array.from({ length: 16 }, (_, k) => svgEl("circle", { r: 7 + k % 3 * 3, fill: k % 3 ? "#FFE08A" : "#FFFFFF", opacity: 0 }, s));
     o.puffs = Array.from({ length: 5 }, () => svgEl("circle", { r: 40, fill: "#8A8A96", opacity: 0 }, s));
     o.print = svgEl("g", { opacity: 0 }, s);
