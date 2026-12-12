@@ -97,9 +97,19 @@ def texts(nn):
     return s["title"].strip()[:100], yt, ig, [t.lstrip("#") for t in tags], pin, link
 
 
-def pin_post(ch, m, title, pin, link):
+def cover(nn, path):
+    """Pinterest video pins need a cover image: a frame from the reel's hook (second 2.5)."""
+    out = Path(f"/tmp/cover-{nn}.jpg")
+    if not out.exists():
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "2.5", "-i", str(path), "-frames:v", "1", "-q:v", "2", str(out)], check=True)
+    with open(out, "rb") as f:
+        c = api("POST", "/upload", files={"file": (out.name, f, "image/jpeg")})
+    return {"id": c["id"], "path": c["path"]}
+
+
+def pin_post(ch, m, title, pin, link, cov):
     boards = json.loads((ROOT / "build" / "data" / "pinterest_boards.json").read_text())
-    return {"integration": {"id": ch["pinterest"]["id"]}, "value": [{"content": pin, "image": [m]}],
+    return {"integration": {"id": ch["pinterest"]["id"]}, "value": [{"content": pin, "image": [m, cov]}],
             "settings": {"__type": "pinterest", "board": boards["tally-reels"], "title": title, "link": link, "dominant_color": "#0E1A34"}}
 
 
@@ -112,7 +122,7 @@ def schedule(nn, when, ch, ledger, only=None):
     m = {"id": media["id"], "path": media["path"]}
     posts = []
     if only == "pinterest":
-        posts.append(pin_post(ch, m, title, pin, link))
+        posts.append(pin_post(ch, m, title, pin, link, cover(nn, path)))
         body = {"type": "schedule", "date": when.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z"),
                 "shortLink": False, "tags": [], "posts": posts}
         res = api("POST", "/posts", json=body)
@@ -121,7 +131,7 @@ def schedule(nn, when, ch, ledger, only=None):
         LEDGER.write_text(json.dumps(ledger, indent=1, ensure_ascii=False) + "\n")
         print(f"  added Pinterest for {nn} '{title}' at {ledger[nn]['scheduled_dhaka']} Dhaka"); return
     if "pinterest" in ch:
-        posts.append(pin_post(ch, m, title, pin, link))
+        posts.append(pin_post(ch, m, title, pin, link, cover(nn, path)))
     if "youtube" in ch:
         posts.append({"integration": {"id": ch["youtube"]["id"]}, "value": [{"content": yt, "image": [m]}],
                       "settings": {"__type": "youtube", "title": title, "type": "public", "selfDeclaredMadeForKids": "no",
