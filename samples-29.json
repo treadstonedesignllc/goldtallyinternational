@@ -1,0 +1,29 @@
+{
+  "id": "sample-29",
+  "series": "tally",
+  "title": "The golden record leaving our solar system",
+  "caption": "Right now, a gold record is travelling through interstellar space. In 1977 NASA launched two Voyager spacecraft, and each one carries a golden record: a 12-inch (30 cm) copper disc plated with gold, holding spoken greetings in 55 languages, natural sounds like thunder and birds, and music from many cultures and eras. Its cover shows how to play it, from the outside in. It also carries a tiny electroplated spot of ultra-pure uranium-238. Half of that uranium decays in about 4.5 billion years, so it works as a radioactive clock: whoever finds the record could measure how much has decayed and work out how long it has been travelling. Follow for a new gold story every day.",
+  "hashtags": [
+    "#gold",
+    "#space",
+    "#voyager",
+    "#goldenrecord",
+    "#didyouknow",
+    "#goldfacts",
+    "#science"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-golden-record",
+  "slot_utc": "2026-12-12T09:00Z",
+  "sources": [
+    "NASA Science, Voyager Golden Record overview: 'Launched in 1977, both Voyager spacecraft carry a unique time capsule along with them into interstellar space'; 'a 12-inch gold-plated copper disk'; 'spoken greetings in 55 languages'; natural sounds such as thunder and birds; 'musical selections from different cultures and eras'. https://science.nasa.gov/mission/voyager/voyager-golden-record-overview/",
+    "NASA Science, Making of the Golden Record: 'The record is constructed of gold-plated copper and is 12 inches (30 cm) in diameter'; 'The record's cover is aluminum and electroplated upon it is an ultra-pure sample of the isotope uranium-238'; uranium-238 half-life 4.468 billion years. https://science.nasa.gov/mission/voyager/making-of-the-golden-record/",
+    "NASA Science, Golden Record Cover: 'The drawing indicates that the record should be played from the outside in'; 'The steady decay of the uranium source into its daughter isotopes makes it a kind of radioactive clock'; 'Half of the uranium-238 will decay in 4.51 billion years'; a recipient can calculate the time elapsed since the uranium was placed aboard. https://science.nasa.gov/mission/voyager/golden-record-cover/"
+  ],
+  "sfx_events": 32,
+  "video": "samples-29.mp4",
+  "cover": "samples-29-cover.jpg",
+  "duration": 44.11,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
