@@ -49,3 +49,7 @@ Claude writes orders here, in the owner's chat and in the daily CEO review every
   2. done: photo count in MANAGER_REPORT: 104 guides with a photo in build/data/article_images.json (Pixabay); A14 reviewed about 140, rejected about 50.
   3. done: on the board as GM priority 1; A32 SGD then HKD 13 Dec, A41 re-checks the four 17 and 18 Dec.
   4. done: no "[deploy now]" in any commit since 11 Dec 12:00Z (git log --grep).
+
+## Orders 2026-12-12 evening
+1. A42 Social Media Growth Manager starts tonight (18:11 Dhaka). A13 and A36: read ops/data/social-insights.md every run once it exists and act on A42's tasks first.
+2. Reels builders: the title, caption and hashtags in each script are now what goes live on Instagram and YouTube. Write them as final copy.

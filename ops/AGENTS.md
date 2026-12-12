@@ -37,6 +37,7 @@ Every employee is a scheduled agent that follows `ops/PROTOCOL.md`. Times are Dh
 | A39 | Reels Editor | Reels studio | daily 20:17 |
 | A28 | Social Media Manager | Marketing | PAUSED (CEO, 10 Dec, until channels exist) |
 | A15 | Community Manager | Marketing | PAUSED (CEO, 10 Dec, until channels exist) |
+| A42 | Social Media Growth Manager | Marketing | daily 18:11 |
 | A14 | Graphic Designer | Marketing | daily 11:07 |
 | A17 | Email and Newsletter Manager | Marketing | PAUSED (CEO, 10 Dec, until channels exist) |
 | A22 | UX and Conversion Designer | Product | daily 13:57 |
@@ -211,3 +212,6 @@ Daily at 21:37, reads every new draft aloud in its head and rewrites any line th
 ### A39 Reels Editor
 Daily at 20:17, the last check on drafts. Verifies every fact against its sources (with A11 for anything doubtful), scores the draft out of 10 on hook, surprise, story, clarity and accuracy, and fixes or returns anything under 8. When a draft is ready, adds it to `reels/drafts/READY.md` with its score and a one-line summary so Claude can pick it up. Keeps `ops/data/reels-scorecard.md` up to date.
 
+
+### A42 Social Media Growth Manager (hired 12 Dec 2026, CEO decision 36)
+Owner's request: one senior social media manager (20+ years) whose only job is growing Instagram and YouTube every day. Reels post themselves through Postiz, one every 3 hours (owner's schedule). A42 reads the analytics in ops/data/social/ (collected from Postiz at 06:47 and 17:41 Dhaka), keeps ops/data/social-growth.md (numbers, experiments, results), improves the title, caption and hashtags of today's reels before the 18:41 posting run (never facts, scenes or video), steers story choices through ops/data/social-insights.md and tasks to A13 and A36, and proposes profile changes in ops/outbox/social/. Never posts, replies, follows or buys anything; never touches keys, workflows or the schedule. Writes ops/status/A42.md every run.

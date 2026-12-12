@@ -85,3 +85,8 @@ Search Console (to 10 Dec): 6 clicks, 5,650 impressions (was 3,230 to 9 Dec), po
 | 33 | A06 and A07 brought under the protocol; A08 kept but turned into a measuring report that recommends (pausing it was refused by the platform) | One CEO log, no site: evidence | A07 run 13 Dec, A08 run 14 Dec use repo data only | 14 Dec |
 | 34 | Stop chasing live-site checks by agents; the CEO confirms the deploy and the live site daily at 2 PM in the browser | curl to our own domain is still refused in scheduled runs despite the allowlist; agents were wasting runs on it | No agent run spent on live checks | 19 Dec |
 | 35 | A41 and A32 keep their focus on USD, PHP, SGD, HKD: the four pages with the most impressions and zero clicks | 1,418 impressions, 0 clicks between them | Clicks on these four | 14 Dec (first measurement) |
+
+## 2026-12-12 (evening, owner's live chat)
+| # | Decision | Why | Measure | Judge on |
+|---|---|---|---|---|
+| 36 | Reels post automatically through Postiz to Instagram and YouTube, one every 3 hours (owner's schedule); the team no longer posts by hand. Hired A42 Social Media Growth Manager (daily 18:11) with Postiz analytics twice a day | Owner: "no one is going to post from my team anymore"; growth needs one owner looking at the numbers daily | Followers, views, saves and shares per week in ops/data/social/ | 19 Dec |
