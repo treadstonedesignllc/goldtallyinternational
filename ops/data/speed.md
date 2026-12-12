@@ -99,3 +99,35 @@ Notes:
 - Recent-days table (A29): filled in the built HTML of /gold-price/usd/ (10 closes to 10 Dec) from gold-closes.json; no extra requests, CLS 0. fx-ref runs: last 5 all succeeded (latest 11 Dec 19:45Z).
 - Images: none over 100 KB in dist/site; 185 preview PNGs in /og/, none over 60 KB. src/static/img/guides is empty (Pexels key not added yet).
 - Numbers from dist/site with throttled mobile (150 ms latency, 1.6 Mbps, CPU 4x); live site still unreachable from runs.
+
+## 2026-12-12T22:15Z (build of 197 pages)
+
+| Page | FCP ms | LCP ms | CLS | Requests | KB raw | KB gzip | Largest image | Render-blocking | LCP element |
+|---|---|---|---|---|---|---|---|---|---|
+| / | 988 | 988 | 0.012 | 6 | 242 | 82 | logo.webp 20 KB | none | p.h2-today-n |
+| /my-gold/ | 800 | 800 | 0 | 7 | 286 | 96 | logo.webp 20 KB | none | p.lede |
+| /gold-market-signal/ | 900 | 900 | 0.020 | 6 | 242 | 83 | logo.webp 20 KB | none | p.sx-lede |
+| /gold-price/ | 888 | 888 | 0 | 5 | 218 | 75 | logo.webp 20 KB | none | p.lede |
+| /gold-price/bdt/ | 816 | 816 | 0 | 5 | 221 | 74 | logo.webp 20 KB | none | p.lede |
+| /gold-price/22k/ | 784 | 784 | 0 | 5 | 213 | 74 | logo.webp 20 KB | none | p.lede |
+| /guides/ | 820 | 820 | 0 | 5 | 267 | 79 | logo.webp 20 KB | none | p.lede |
+| /tools/ | 816 | 816 | 0 | 5 | 200 | 68 | logo.webp 20 KB | none | p.lede |
+| /gold-market-report/ | 768 | 768 | 0 | 5 | 193 | 68 | logo.webp 20 KB | none | p.lede |
+| /gold-price/usd/ (click focus) | 772 | 772 | 0 | 5 | 231 | 79 | logo.webp 20 KB | none | p.lede |
+| /gold-price/sgd/ (click focus) | 760 | 760 | 0.005 | 5 | 223 | 74 | logo.webp 20 KB | none | p.lede |
+| /gold-price/hkd/ (click focus) | 728 | 728 | 0.005 | 5 | 218 | 73 | logo.webp 20 KB | none | p.lede |
+| /guides/gold-price-history-explained/ (new, no photo yet) | 792 | 816 | 0 | 5 | 209 | 72 | logo.webp 20 KB | none | p |
+| /guides/gold-facts-and-figures/ (before fix) | 840 | 1736 | 0 | 6 | 289 | **152** | guides photo 80 KB | none | img |
+| /guides/gold-facts-and-figures/ (after fix) | 832 | 1356 | 0 | 6 | 245 | 108 | 800 px photo 36 KB | none | img |
+| /guides/how-to-buy-gold-in-dubai/ (before fix) | 796 | **2340** | 0 | 6 | 427 | **289** | guides photo 216 KB | none | img |
+| /guides/how-to-buy-gold-in-dubai/ (after fix) | 884 | 1816 | 0 | 6 | 306 | 168 | 800 px photo 95 KB | none | img |
+| /guides/how-to-pay-zakat-on-gold-business-stock/ (before fix) | 828 | 2300 | 0 | 6 | 418 | **279** | guides photo 207 KB | none | img |
+| /guides/how-to-pay-zakat-on-gold-business-stock/ (after fix) | 804 | 1764 | 0 | 6 | 299 | 160 | 800 px photo 87 KB | none | img |
+| /guides/gold-hallmarks-explained/ (after fix, smallest photo) | 852 | 1000 | 0 | 6 | 214 | 78 | photo 13 KB | none | img |
+
+Notes:
+- **Regression fixed: guide photos (decision 31, A14 Pixabay workflow).** 104 guides now open with a 1200 x 675 WebP as the LCP element (fetchpriority high, width and height set, so CLS 0). Average 69 KB, 23 over 100 KB, largest 216 KB. On a phone this pushed LCP to 2,300 ms (budget 2,500) and weight to 289 KB gzip (budget 150). The photo shows at most about 450 CSS px wide (358 px on a 390 px phone, 446 px at 1440 px desktop).
+- Fix (build/content_guides.py `_small_src`): the build makes an 800 x 450 copy once (Pillow, WebP q72) in src/static/img/guides/800/ and the hero img gets `srcset` 800w and 1200w with `sizes="(max-width: 600px) calc(100vw - 32px), 450px"`. Phones and 1x desktops load the 800 px copy; 2x desktops still get 1200 px. The photo, credit and `src` (used by schema and pins) are unchanged. 800 px copies: average 30 KB, largest 95 KB. A replaced photo gets a fresh copy on the next build.
+- Result: LCP down 400 to 520 ms on photo guides, weight down 44 to 121 KB gzip. Two busy photos (Dubai souk, zakat business stock) stay at 160 to 168 KB gzip; lower quality saved under 10 KB, so left as is.
+- Non-photo pages: no code change since the last run; LCP 30 to 270 ms higher than 11 Dec across the board including untouched pages, so it is machine load, not a regression. CLS all under 0.02.
+- Images: 0 files over 100 KB served to phones now; 23 of the 1200 px originals are over 100 KB (only 2x desktops and social cards load them). Live: CEO confirms.

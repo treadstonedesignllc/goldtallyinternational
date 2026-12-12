@@ -88,12 +88,32 @@ def _image_url(slug):
     return DOMAIN + i["file"] if i else DOMAIN + "/assets/img/og-default.png"
 
 
+def _small_src(i):
+    """A23 speed: an 800 px copy of a guide photo for phones and desktop columns (the photo shows at most about
+    450 CSS px wide). Made once with Pillow into src/static/img/guides/800/ and committed; without Pillow and
+    without a committed copy the page keeps the single 1200 px photo. A replaced photo (newer file) is re-made."""
+    rel = i["file"].lstrip("/")
+    small = _os_img.path.join(_STATIC, _os_img.path.dirname(rel), "800", _os_img.path.basename(rel))
+    big = _os_img.path.join(_STATIC, rel)
+    if not _os_img.path.exists(small) or _os_img.path.getmtime(big) > _os_img.path.getmtime(small) + 60:
+        try:
+            from PIL import Image
+            _os_img.makedirs(_os_img.path.dirname(small), exist_ok=True)
+            with Image.open(big) as im:
+                im.convert("RGB").resize((800, 450), Image.LANCZOS).save(small, "WEBP", quality=72, method=6)
+        except Exception:
+            return None
+    return "/" + _os_img.path.dirname(rel) + "/800/" + _os_img.path.basename(rel)
+
+
 def _hero_art(slug, kind):
     from html import escape as _e
     i = _img(slug)
     if not i:
         return '<div class="art">' + art.art_guide(kind).replace('class=""', 'class="" style="border-radius:16px;background:#0F0E0C"') + '</div>'
-    return ('<figure class="art guide-photo" style="margin:0"><img src="' + i["file"] + '" alt="' + _e(i["alt"]) +
+    sm = _small_src(i)
+    srcset = ('" srcset="' + sm + ' 800w, ' + i["file"] + ' 1200w" sizes="(max-width: 600px) calc(100vw - 32px), 450px') if sm else ''
+    return ('<figure class="art guide-photo" style="margin:0"><img src="' + i["file"] + srcset + '" alt="' + _e(i["alt"]) +
             '" width="1200" height="675" fetchpriority="high" decoding="async" style="width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:16px;display:block">'
             '<figcaption class="muted small" style="margin-top:6px">Photo: <a href="' + _e(i["photographer_url"]) + '" rel="noopener nofollow">' + _e(i["photographer"]) +
             '</a> on <a href="' + _e(i.get("source_url") or i.get("pexels_url", "")) + '" rel="noopener nofollow">' + _e(i.get("source", "Pexels")) + '</a></figcaption></figure>')
