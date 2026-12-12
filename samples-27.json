@@ -1,0 +1,29 @@
+{
+  "id": "sample-27",
+  "series": "tally",
+  "title": "When countries trade gold, it barely moves",
+  "caption": "Deep under the Federal Reserve Bank of New York, 80 feet below street level, sits a vault full of gold. It rests on the bedrock of Manhattan Island, which is how it can carry the weight: about 507,000 bars, or 6,331 tonnes of gold, as of 2024. The only entrance is a 90 ton steel cylinder that turns inside a 140 ton steel and concrete frame. None of the gold belongs to the Fed. It is kept for the US government, foreign governments, other central banks and official international organisations, each in one of 122 locked compartments. When gold changes owner, it is not shipped anywhere: the bars are moved from one compartment to another inside the vault. Follow for a new gold story every day.",
+  "hashtags": [
+    "#gold",
+    "#didyouknow",
+    "#goldfacts",
+    "#history",
+    "#newyork",
+    "#vault",
+    "#economics"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/how-to-store-gold-safely/?utm_source=instagram&utm_medium=social&utm_campaign=tally-fed-vault",
+  "slot_utc": "2026-12-12T06:09Z",
+  "sources": [
+    "Federal Reserve Bank of New York, Gold Vault: '80 feet below street level and 50 feet below sea level'; 'it rests on the bedrock of Manhattan Island'; 'As of 2024, the vault housed approximately 507,000 gold bars, with a combined weight of 6,331 metric tons'; 'None of the gold stored in the vault belongs to the New York Fed or the Federal Reserve System'; account holders include the U.S. government, foreign governments, other central banks and official international organizations; 'one of the vault's 122 compartments', each secured by a padlock, two combination locks and an auditor's seal; '90-ton steel cylinder set in a 140-ton steel-and-concrete frame protects the only entrance'. https://www.newyorkfed.org/aboutthefed/goldvault",
+    "Federal Reserve Bank of Minneapolis, Guardian and custodian (10 Dec 2014): 'resting on Manhattan bedrock 80 feet below Wall Street'; 'The Fed even transfers bars physically among the vault's 122 compartments when one owner transfers holdings to others.' https://www.minneapolisfed.org/article/2014/guardian-and-custodian",
+    "Federal Reserve Bank of Minneapolis, The world's goldkeeper (1 Dec 1991): gold transfers between nations 'within the confines of the vault merely by moving bars from the compartment of one country to another'; '90-ton steel cylinder that revolves vertically in a 140-ton steel and concrete frame'. https://www.minneapolisfed.org/article/1991/the-worlds-goldkeeper"
+  ],
+  "sfx_events": 28,
+  "video": "samples-27.mp4",
+  "cover": "samples-27-cover.jpg",
+  "duration": 48.86,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
