@@ -45,7 +45,7 @@ def meta(path):
 
 def board_for(url, title):
     u, t = url.lower(), title.lower()
-    if "/gold-price/" in u:
+    if "/gold-price/" in u or "/guides/gold-rate-in-" in u:   # city rate guides are price pins (A42, 12 Dec)
         return "gold-price-today"
     if "/tools/" in u:
         return "gold-calculators"
@@ -71,6 +71,9 @@ def catalogue():
             m = meta(f)
             pages.append({"url": f"{SITE}/guides/{slug}/", "kind": "guide", "photo": str(STATIC / im["file"].lstrip("/")), **m})
     pool = [p["photo"] for p in pages]
+    # Price and tool pins borrow a photo: use only bullion, bar and coin photos so the image matches the page (A42, 12 Dec).
+    gold = [p["photo"] for p in pages if any(k in p["url"] for k in ("bar", "coin", "bullion", "price", "ounce", "gram", "kilo", "sovereign", "krugerrand"))]
+    pool = gold if len(gold) >= 8 else pool
     for d in sorted((DIST / "gold-price").glob("*/index.html")) + sorted((DIST / "tools").glob("*/index.html")):
         rel = d.parent.relative_to(DIST).as_posix()
         if rel.endswith("widget"):
@@ -163,7 +166,7 @@ def design_a(page):
     d = ImageDraw.Draw(img)
     d.rounded_rectangle([64, 680, 64 + 26 + d.textlength(label(page), font=F("Inter-Bold.otf", 26)) + 26, 740], radius=30, fill=GOLD)
     d.text((90, 690), label(page), font=F("Inter-Bold.otf", 26), fill=NAVY)
-    f, lines = fit_title(d, page["title"], W - 128, 4)
+    f, lines = fit_title(d, pin_title(page), W - 128, 4)
     y = 790
     for ln in lines:
         d.text((64, y), ln, font=f, fill=GOLD2); y += int(f.size * 1.12)
@@ -183,7 +186,7 @@ def design_b(page):
         sd.line([(0, y), (W, y)], fill=int(70 + 160 * (y / H) ** 1.2))
     img = Image.composite(Image.new("RGB", (W, H), NAVY2), img, shade)
     d = ImageDraw.Draw(img)
-    f, lines = fit_title(d, page["title"], W - 140, 5, start=100)
+    f, lines = fit_title(d, pin_title(page), W - 140, 5, start=100)
     lh = int(f.size * 1.12); y = H - 330 - lh * len(lines)
     d.text((70, y - 70), label(page), font=F("Inter-Bold.otf", 30), fill=GOLD)
     for ln in lines:
@@ -199,7 +202,7 @@ def design_c(page):
     img = gradient(W, H, (18, 32, 64), NAVY2); d = ImageDraw.Draw(img)
     d.rectangle([28, 28, W - 28, H - 28], outline=GOLD, width=4)
     d.text((70, 90), label(page), font=F("Inter-Bold.otf", 30), fill=GOLD)
-    f, lines = fit_title(d, page["title"], W - 140, 5, start=104)
+    f, lines = fit_title(d, pin_title(page), W - 140, 5, start=104)
     y = 150
     for ln in lines:
         d.text((70, y), ln, font=f, fill=CREAM); y += int(f.size * 1.12)
@@ -215,13 +218,42 @@ def design_c(page):
 DESIGNS = {"a": design_a, "b": design_b, "c": design_c}
 
 
+# Pinterest is a search engine: the pin title and the first words of the description should be the words people type.
+# Price pages named after a currency code are renamed with the country and currency (A42, 12 Dec 2026).
+CODE_TITLES = {
+    "Gold price today in GBP": "Gold price today in the UK: per gram and ounce in pounds",
+    "Gold price today in EUR": "Gold price today in euros: per gram and ounce",
+    "Gold price today in NZD": "Gold price today in New Zealand: per gram in NZ dollars",
+}
+BOARD_LINES = {
+    "gold-price-today": "Live gold price per gram, tola and ounce in your own currency, updated through the day.",
+    "gold-buying-guide": "Gold buying guide: what to check, what it costs and what to ask, for readers in every country.",
+    "gold-jewellery-guide": "Gold jewellery guide: karats, hallmarks and how to tell real gold.",
+    "selling-gold": "Selling gold: how buyers work out what your gold is worth.",
+    "zakat-on-gold": "Zakat on gold explained: nisab, the 2.5% and how to work it out.",
+    "gold-basics": "Gold basics: how the gold market works, explained simply.",
+    "gold-facts": "Gold facts and figures: units, purity and history, with sources.",
+    "gold-calculators": "Free online gold calculator, no sign-up.",
+}
+
+
+def pin_title(page):
+    t = page["title"].strip()
+    if t in CODE_TITLES:
+        return CODE_TITLES[t]
+    # "Gold price in Sweden today" says less than the page holds; add the karats the description confirms.
+    if page["kind"] == "price" and len(t) < 34 and "24K, 22K and 18K gold price per gram" in page["desc"]:
+        return t + ": 24K, 22K and 18K per gram"
+    return t[:100]
+
+
 def pin_text(page):
-    title = page["title"][:100]
+    title = pin_title(page)[:100]
     desc = page["desc"].strip()
-    extra = {"guide": "Free, clear and sourced, for readers in every country.",
-             "price": "Live gold price, updated through the day, in your own currency and units.",
-             "tool": "Free online calculator, no sign-up."}[page["kind"]]
-    return title, f"{desc} {extra}"[:490]
+    extra = BOARD_LINES.get(page["board"], "")
+    if page["kind"] == "guide":
+        extra += " Free, clear and sourced."
+    return title, f"{desc} {extra}".strip()[:490]
 
 
 # ---------- schedule ----------
@@ -253,10 +285,11 @@ def schedule(count):
             cands.append((used, {"price": 0, "guide": 1, "tool": 2}[p["kind"]], random.random(), key_, k, p))
     cands.sort(key=lambda c: c[:3])
     # Rotate through the boards so every day mixes prices, guides, jewellery, selling, zakat, basics, facts and tools.
+    # Evergreen how-to boards lead (A42, 12 Dec): with 10 pins a day they get the two extra slots, since how-to pins keep earning clicks for months.
     by_board = {}
     for c in cands:
         by_board.setdefault(c[5]["board"], []).append(c)
-    order = sorted(by_board, key=lambda b: ["gold-price-today", "gold-buying-guide", "gold-jewellery-guide", "selling-gold",
+    order = sorted(by_board, key=lambda b: ["gold-buying-guide", "gold-jewellery-guide", "gold-price-today", "selling-gold",
                                             "gold-calculators", "gold-basics", "zakat-on-gold", "gold-facts"].index(b) if b in boards else 99)
     picked, seen = [], set()
     while len(picked) < count and any(by_board.values()):
