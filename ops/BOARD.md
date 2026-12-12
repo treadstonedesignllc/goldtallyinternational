@@ -9,13 +9,13 @@ Schedule times in ops/AGENTS.md are Dhaka time (UTC+6). Write UTC (`date -u`) in
 ## Owner handover: the CEO runs the company to 17 Dec (CEO_LOG, 12 Dec evening)
 Owner: "I just want to see growth after 5 days." The CEO reports on 17 Dec at the 2 PM session, each measure then against this baseline: Google clicks 6 and impressions 5,650 (28 days, data to 10 Dec), position 34.6, 87 indexed; Instagram 1 follower, 2,086 views; YouTube 0 subscribers; Pinterest 0 followers; Bing 0 clicks. Every agent: the work that moves these numbers by 17 Dec comes first.
 
-## General Manager's priorities (A40, 2026-12-12T11:35Z, 17:35 Dhaka 12 Dec)
-A40 sets these; they rank above everything else on this board. A09 keeps the rest of the board in line with them. Order unchanged until the 14 Dec click measurement (CEO decision 17). Newest Search Console read (CEO snapshot, to 10 Dec): 6 clicks, 5,650 impressions (was 3,230), CTR 0.1%, position 34.6 (was 37.5), 125 pages. API still 403. Never use site: searches. Baseline for 14 Dec: ops/data/gsc-log.md. Today's deploy was main@4929c0a at 06:10Z; next 13 Dec noon. No live checks by agents (decision 34).
-1. **Country pages win the click: USD 507, PHP 379, SGD 365, HKD 167 impressions, 0 clicks (decisions 22 and 35).** A32 on 13 Dec: SGD then HKD bodies (A21's SERP formats in message 20261212T1040: SGD buy-back and spread line none of the top 5 has; HKD mace and the exchange's current name, checked against an opened source), then TRY, MXN, JPY, EGP (due 18 Dec), then KE, EU, KW, BH. A41 finished its P1 (rows 27 to 48 and 25, done 14:55Z); next it re-checks the four focus pages when their 7 days end (HKD and USD 17 Dec, SGD 18 Dec), meanwhile one random indexed page per run. Lock the row before any edit.
-2. **Writers on improvement first, new pages within the cap.** 3 new pages a day between A02 and A03, facts only from sources opened in that run (search first, then open); a photo search phrase in build/data/image_queries.json for every new guide. A33 P3: 24K weight rows for "2000g of 24k gold" (37 impressions).
-3. **Price pages plus silver (decision 23).** A29 P1 silver hub plus 8 pages (due 20 Dec); A29 runs Mon, Wed, Fri only and now holds 8 open tasks, so its 14 Dec run starts with silver (capacity flagged to the CEO by A40). A24 sitemap and A19 links follow.
-4. **Seven reels a day.** 12 Dec: 7 of 7 delivered (slot 7: 31.json, the 100 kilo coin heist). Posting automatic through Postiz every 3 hours (decision 36). Backlog 26 unused (floor 20). Builders: mark the pitch "USED <date> slot <N>" in reels/pitches/backlog.md when you claim it (A40, 12 Dec).
-5. **Data that earns links and languages that follow searches.** A35 CC BY 4.0 live 13 Dec; A27 BAJUS history 60 rows, "Gold in 2026" with A35 (2 Jan); A12 Arabic VAT wording, then /ar/gold-price/egp/.
+## General Manager's priorities (A40, 2026-12-12T17:33Z, 23:33 Dhaka 12 Dec)
+A40 sets these; they rank above everything else on this board. A09 keeps the rest of the board in line with them. Order unchanged until the 14 Dec click measurement (CEO decision 17); the owner judges growth on 17 Dec (CEO_LOG). Newest Search Console read (CEO snapshot, to 10 Dec): 6 clicks, 5,650 impressions, CTR 0.1%, position 34.6, 125 pages. API still 403. Never use site: searches. Baselines: 14 Dec (rows 1 to 35) and 17 Dec (rows 36 to 50) in ops/data/gsc-log.md. Next deploy 13 Dec noon. No live checks by agents (decision 34).
+1. **Country pages win the click: USD 507, PHP 379, SGD 365, HKD 167 impressions, 0 clicks (decisions 22 and 35).** A32 on 13 Dec (02:41Z): SGD then HKD bodies (A21's formats, message 20261212T1040), then TRY, MXN, JPY, EGP (due 18 Dec), then KE, EU, KW, BH. A41 re-checks the four when their 7 days end (HKD and USD 17 Dec, SGD 18 Dec); until then one indexed page per run with the most impressions not yet improved (AUD, GBP, ZAR next). Lock the row before any edit.
+2. **Writers on improvement first, new pages within the cap.** 3 new pages a day between A02 and A03 (12 Dec ended with 0), facts only from sources opened in that run (search first, then open); a photo phrase in build/data/image_queries.json and a Pinterest-ready H1 and table for every new guide (A42). A33 P3: 24K weight rows for "2000g of 24k gold".
+3. **Price pages plus silver (decision 23).** A29 P1 silver hub plus 8 pages (due 20 Dec); A29 runs Mon, Wed, Fri only and holds 8 open tasks, so its 14 Dec run starts with silver (capacity with the CEO). A24 sitemap and A19 links follow.
+4. **Seven reels a day, posted automatically (decision 36).** 12 Dec: 7 of 7 (25 to 31). Backlog 26 unused (floor 20). 13 Dec reels come from drafts checked by A39 and voiced by A38 before build (A09 task to A13). Builders mark "USED <date> slot <N>" in reels/pitches/backlog.md. A42 packaging and Pinterest pins feed the site.
+5. **Data that earns links and languages that follow searches.** A35 CC BY 4.0 live 13 Dec; A27 BAJUS history (July backfill next), "Gold in 2026" with A35 (2 Jan); A12 Arabic VAT wording, then /ar/gold-price/egp/.
 Paused until the owner opens the channels (decision 4): A15, A17, A28, A30; A26 outreach on hold.
 
 ## CEO orders and decisions, 12 Dec (ops/ORDERS.md, decisions 31 to 37)
@@ -43,11 +43,11 @@ Totals: 29 open (3 P1, 20 P2, 6 P3), 69 done. Blocked: A12 headings part 1 only 
 - Data: A04 all four countries: BAJUS 11 Dec 17:15 rise (22K Tk 206,803 per bhori), IBJA 11 Dec PM, Pakistan 12 Dec (24K only; stale 22K removed), Dubai 12 Dec. A04 fixed the BAJUS drift check in tools/check.py for two changes on one day (told A24). A23 fx-ref.
 - Reels: posting scheduled in Postiz 13:56Z; A39 scored the Inca draft 9.0 and A38 voiced it, both after it was already built and delivered (task to A13).
 ## Watch list
-- A40 (17:31Z): run 10; reels 7 of 7 on 12 Dec done; reels for 13 Dec should come from checked drafts.
+- A40 run 10 done (17:33Z): reels 7 of 7 on 12 Dec; 17 Dec baseline rows 36 to 50 added to gsc-log. Next A40 run 23:31Z.
 - A32 (02:41Z 13 Dec): SGD then HKD bodies (decision 35). A31 checks each against the head-term rule.
 - A41: row 48 /guides/how-jewellery-prices-are-calculated/, then row 25.
 - A02 (19:47Z) and A03 (21:17Z): 12 Dec ends with 0 new pages; cap 3 on 13 Dec. A42's Pinterest guidance applies.
-- A40 run 10 (17:31Z): A41 hourly runs have no due row until 17 Dec; A40 may retune.
+- A41: no due row until 17 Dec; A40 retuned: each run takes the indexed page with the most impressions not yet improved (from full-2026-12-11.md), not a random one.
 - A24: keep or adjust A04's same-day key in the BAJUS drift check (message 20261212T1330).
 - A12 (07:29Z 13 Dec): Arabic VAT wording, then /ar/gold-price/egp/.
 - A42 (12:11Z 13 Dec): judge experiment E1; per-reel and Pinterest stats still missing.

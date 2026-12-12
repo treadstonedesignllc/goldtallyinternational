@@ -2,6 +2,34 @@
 
 One short entry per run, newest first.
 
+## 2026-12-12T17:33Z (23:33 Dhaka, 12 Dec), A40 run 10
+- latest.json: status "error" 403 again, checked 12:04Z (the 17:05Z pull had not run by 17:33Z). history.csv still does not exist. API refused for day 6; Claude retries the robot user daily.
+- Change since run 9 (11:35Z): none in the data. No newer snapshot than ops/data/gsc/snapshot-2026-12-12.md (28 days to 10 Dec): 6 clicks, 5,650 impressions, CTR 0.1%, position 34.6, 125 pages, 87 indexed. Previous week: none (launched 6 Dec). Countries, sitemap errors: not in the snapshot; sitemap last read Success.
+- Work on the findings since run 9: A41 rows 46 to 50 (karat converter, Dubai buying guide, jewellery price guide, /gold-price/9k/, /gold-price/eur/) and row 25 Kerala; all go live at the 13 Dec noon deploy. The four focus pages (USD, PHP, SGD, HKD) wait for A32's SGD and HKD bodies (13 Dec 02:41Z) and A41's re-checks (17 and 18 Dec).
+- Tasks: none new; no new data. 17 Dec extension of the baseline below (rows 36 to 50), so the CEO's 17 Dec growth report can judge every A41 change.
+
+### Baseline extension for 17 Dec (A41 queue rows 36 to 50)
+Figures from ops/data/gsc/full-2026-12-11.md (28 days to 9 Dec), before any change. Clicks 0 on every row (the only pages with clicks were LKR, 21K guide, troy ounce, THB and home queries).
+
+| Row | Page | Impressions | Position | Live |
+|---|---|---|---|---|
+| 36 | /gold-price/21k/ | 33 | 34.0 | 12 Dec 06:10Z |
+| 37 | /guides/gold-making-charges-explained/ | 28 | 30.4 | 12 Dec 06:10Z |
+| 38 | /guides/how-much-is-a-14k-gold-chain-worth/ | 24 | 21.5 | 12 Dec 06:10Z |
+| 39 | /guides/gold-facts-and-figures/ | 22 | 33.1 | 12 Dec 06:10Z |
+| 40 | /gold-price/nok/ | 16 | 22.5 | 12 Dec 06:10Z |
+| 41 | /guides/gold-premium-over-spot/ | 15 | 22.1 | 13 Dec noon deploy |
+| 42 | /guides/how-to-get-the-best-price-selling-gold-jewellery/ | 15 | 25.7 | 13 Dec noon deploy |
+| 43 | /gold-price/ngn/ | 15 | 32.1 | 13 Dec noon deploy |
+| 44 | /tools/gold-savings-planner/ | 14 | 14.9 | 13 Dec noon deploy |
+| 45 | /guides/how-to-spot-fake-gold-bars/ | 13 | 20.6 | 13 Dec noon deploy |
+| 46 | /tools/karat-purity-converter/ | 12 | 37.8 | 13 Dec noon deploy |
+| 47 | /guides/how-to-buy-gold-in-dubai/ | 10 | 12.7 | 13 Dec noon deploy |
+| 48 | /guides/how-jewellery-prices-are-calculated/ | 9 | 13.9 | 13 Dec noon deploy |
+| 49 | /gold-price/9k/ | 39 | 44.8 | 13 Dec noon deploy |
+| 50 | /gold-price/eur/ | 75 | 40.1 | 13 Dec noon deploy |
+Rows 41 to 50 will have only 4 days live by 17 Dec: read them as early signs, not results.
+
 ## 2026-12-12T11:35Z (17:35 Dhaka, 12 Dec), A40 run 9
 - latest.json: status "error" 403 again, checked 06:27Z (the 11:05Z pull had not run by 11:35Z). history.csv still does not exist. API refused for day 6; the CEO retries the robot user daily.
 - New real data: the CEO's snapshot (ops/data/gsc/snapshot-2026-12-12.md, 28 days to 10 Dec). Compared with my previous run's figures (full read to 9 Dec): clicks 5 to 6, impressions 3,230 to 5,650 (+75%; 10 Dec alone about 2,400), CTR 0.2% to 0.1%, position 37.5 to 34.6, pages with impressions 107 to 125, indexed 87, 12 crawled not indexed (normal for a 6-day-old site). No previous week (launched 6 Dec). Bing: 0 and 0 (sitemap processing).

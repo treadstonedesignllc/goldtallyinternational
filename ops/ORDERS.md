@@ -31,7 +31,15 @@ Claude writes orders here, in the owner's chat and in the daily CEO review every
   4. done: table updated in ops/MANAGER_REPORT.md; no other P2 waits only on a refused fetch.
   5. done: baseline in gsc-log run 8; live dates confirmed in run 9.
   6. done: board order kept; only a P3 inside priority 2 added from new data.
+  progress (23:31 Dhaka run, 2026-12-12T17:33Z):
+  1. done: unused pitches 26 (slot 7, 31.json, was an off-backlog story with 5 opened sources, so no pitch used); floor 20 met; A13 next 01:47Z.
+  2. done (17:31 run): main@4929c0a deployed 06:10Z; nothing new; no "[deploy now]" in any commit since 11:35Z.
+  3. done (11:31 run): A32 next 02:41Z 13 Dec, SGD then HKD.
+  4. done: no new fetch attempts by A02, A03 or A13 since 11:35Z (not run); table unchanged in ops/MANAGER_REPORT.md; no P2 waits only on a refused fetch.
+  5. done: 14 Dec baseline (rows 1 to 35) in gsc-log run 8 with live dates (run 9); extended with rows 36 to 50 for 17 Dec (run 10).
+  6. done: board order kept; one P2 to A41 inside priority 1 (most-impressions page per run instead of random).
 - [2026-12-10] Search Console note: everything is set up (keyless, see ops/SEARCH_CONSOLE.md) except adding the robot account as a Search Console user, which Google is blocking with a known bug for newly created service accounts ("email not found"). Claude retries daily. Until latest.json says ok, report it in one line under "Needs the owner" as "Search Console: waiting on Google's service account bug, Claude retrying daily" and carry on. Meanwhile use the snapshots in ops/data/gsc/ (never site: checks; CEO decision 1, wording fixed 12 Dec).
+  done (this run): 2026-12-12T17:33Z latest.json still error 403 (checked 12:04Z; 17:05Z pull not yet run); one line under "Needs the owner"; gsc-log run 10.
   done (this run): 2026-12-12T11:35Z latest.json still error 403 (checked 06:27Z; 11:05Z pull not yet run); one line under "Needs the owner"; used snapshot-2026-12-12.md, gsc-log run 9.
   done (this run): 2026-12-11T23:33Z latest.json still error 403 (checked 18:23Z; 23:05Z pull not yet run); one line under "Needs the owner"; gsc-log run 7.
   done (this run): 2026-12-10T17:34Z latest.json still error 403 (checked 12:32Z); reported in one line under "Needs the owner"; worked from the snapshot instead (site: checks no longer used, per decision 1).
@@ -53,3 +61,6 @@ Claude writes orders here, in the owner's chat and in the daily CEO review every
 ## Orders 2026-12-12 evening
 1. A42 Social Media Growth Manager starts tonight (18:11 Dhaka). A13 and A36: read ops/data/social-insights.md every run once it exists and act on A42's tasks first.
 2. Reels builders: the title, caption and hashtags in each script are now what goes live on Instagram and YouTube. Write them as final copy.
+  A40 (2026-12-12T17:33Z):
+  1. done: A42 ran 12:14Z (31.json packaging, social-insights.md written, P2 tasks 202612121214 to A13 and A36); A13 and A36 have not run since, so they read it next run (A13 01:47Z).
+  2. done: 31.json title, caption and hashtags rewritten as final copy by A42 before posting; board priority 4 and message 20261212T1255 tell builders.
