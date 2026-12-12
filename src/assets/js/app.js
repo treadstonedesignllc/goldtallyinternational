@@ -124,9 +124,11 @@
       var pages = (t.getAttribute("data-pages") || "").split(",");
       var base = t.getAttribute("data-base") || "";
       var suffix = t.getAttribute("data-suffix") || "";
+      var byCountry = t.hasAttribute("data-by-country");
       t.innerHTML = GT.currencies.map(function (c) {
         var code = c[0], g24 = GT.karatPerGram(SNAP, code, 24), g22 = GT.karatPerGram(SNAP, code, 22);
-        var name = pages.indexOf(code.toLowerCase()) > -1 ? '<a href="' + base + code.toLowerCase() + "/" + suffix + '">' + esc(c[1]) + "</a>" : esc(c[1]);
+        var label = byCountry && c[2] ? c[2] : c[1], after = byCountry && c[2] ? " <small>" + esc(c[1]) + "</small>" : "";
+        var name = (pages.indexOf(code.toLowerCase()) > -1 ? '<a href="' + base + code.toLowerCase() + "/" + suffix + '">' + esc(label) + "</a>" : esc(label)) + after;
         return "<tr><th scope=row><b>" + code + "</b> " + name + "</th><td>" + money(g24, code, 2) + "</td><td>" + money(g22, code, 2) + "</td><td>" + money(g24 * C.TOLA, code, 2) + "</td><td>" + money(g24 * C.OZT, code, 2) + "</td></tr>";
       }).join("");
     });

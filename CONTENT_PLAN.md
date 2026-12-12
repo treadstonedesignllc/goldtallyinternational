@@ -3,6 +3,9 @@
 The daily writer takes the first five unchecked topics, publishes them, and ticks them here in the same commit.
 Order: the priority queue below, kept by A20 by search demand and fit with existing tools. Each guide must link to at least one tool and two other guides.
 
+## Head-term rule (CEO decision 22, A31 2026-12-12)
+Each /gold-price/<currency>/ page owns "gold price today", "gold rate today" and "gold price for today" for its country. Never add a plan line or a guide whose main query is "gold price today in <country>", "gold rate today in <country>" or "gold price per gram <country>": put those facts in the country page (A32 bodies). City lines target the city only. Country buying, selling and tax guides keep a labelled example table and link the country page. Details: ops/data/keywords.md, "Head-term rule".
+
 ## Pillar pages (A31, 2026-12-08: write these before anything else)
 A pillar covers a whole topic cluster and links to every guide in it (see the cluster list in ops/data/seo-roadmap.md). The hub and every guide in the cluster link up to the pillar automatically once it is published (build/content_guides.py TOPICS).
 - [x] gold-karats-explained | "gold karat chart" | 24K to 9K: purity %, fineness marks (999, 916, 875, 750, 585, 417, 375), where each is sold, colour and durability, value per gram of each relative to 24K in one table; link every karat guide and /gold-price/<karat>/ page | tools: Karat and Purity, karat price pages
@@ -83,6 +86,7 @@ Ordered by worldwide search demand, how well we can answer with our tools and so
 - [ ] gold-rate-in-jeddah-today | "gold price in Jeddah today" | 21K per gram, Balad souk, VAT | tools: SAR page
   Scope (A31 2026-12-10): Saudi rates are national, so /gold-price/sar/ owns "gold price in Saudi Arabia" and 21K per gram, and the live how-to-buy-gold-in-saudi-arabia owns VAT, 21K and marks (one line and a link each here). Write this page only with named Jeddah markets (Al Balad souk) and sourced facts those pages lack; otherwise skip it.
 - [ ] gold-price-in-cairo-today | "gold price in Cairo today" | Sagha market, workmanship fees | tools: EGP page
+  Head-term rule (A31 2026-12-12): Egypt's shop rates are national, and /gold-price/egp/ owns "gold price today in Egypt" (Search Console: Egypt queries at 4 to 6). Title and H1 lead with the Sagha market (for example "Cairo gold market (Al Sagha): ..."), not "gold price today"; no karat price table, one line and a link to the EGP page instead.
   Scope (A31 2026-12-09): Cairo rates and the Sagha market only. The workmanship fee (masna'eya) is explained in how-to-buy-gold-in-egypt (GUIDES_PLAN.md); one line and a link here.
   Retargeted (A31 2026-12-08): the 21K Egypt query belongs to /gold-price/egp/ and 21k-gold-explained; this page targets Cairo and Sagha.
   Order (A20 2026-12-10): city pages stay behind the karat, unit and selling topics; write each only with named local markets and sources.
@@ -105,6 +109,7 @@ Ordered by worldwide search demand, how well we can answer with our tools and so
 - [ ] gold-price-in-lagos-today | "gold price in Lagos" | buyers, testing, scams | tools: NGN page
   Scope (A31 2026-12-10, cannibalisation risk): buyers, testing and scams are owned by the live /guides/how-to-buy-gold-in-nigeria/, and Nigeria has no body that publishes a local rate, so a Lagos price page would repeat /gold-price/ngn/. Write it only with named Lagos gold markets and a sourced local rate; otherwise skip it and add Lagos facts to the NGN country section (A32).
 - [ ] chuk-kam-gold | "chuk kam gold" | 999 jewellery in Hong Kong and China, tael | tools: Unit Converter
+  Scope (A31 2026-12-12): owns the meaning ("what is chuk kam", 足金 999 standard). The price ("chuk kam price", per tael today) stays on /gold-price/hkd/; one line and a link.
 - [ ] weighing-gold-at-home | "how to weigh gold at home" | scales, accuracy, units | tools: Unit Converter
 - [ ] why-gold-prices-differ-by-country | "why is gold cheaper in some countries" | duty, tax, FX, making, premiums | tools: Dubai vs Home
   Scope (A31 2026-12-10): owns the general question (duty, VAT, FX, making charges and premiums compared in a country table with sources). The Dubai question stays on the live /guides/is-gold-cheaper-in-dubai/: one paragraph and a link here, no Dubai worked example. Link up to what-moves-the-gold-price.

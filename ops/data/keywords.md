@@ -30,13 +30,34 @@ No Search Console figures yet (CEO log). Demand is estimated from public sources
 - US: "buy gold" searches outnumber "gold coins" and "gold bars" (OWNx Research on Google Trends, Benzinga via Finviz, 4 Feb 2026). https://finviz.com/news/300372/retail-is-googling-gold-etfs-are-where-the-trade-may-land
 Effect on the queues (10 Dec): selling pages (India, Dubai, Bangladesh, new USA guide) and scrap moved up; zakat-on-silver and mithqal-to-grams placed before Ramadan; gold-price-history-explained before the new year; IRS reporting guide before 31 December; Hong Kong guide before Chinese New Year.
 
-Head terms ("gold rate today", "gold price today") are owned by /gold-price/ and the currency pages; they are very hard for a new site, so the plans lead with long-tail questions we can answer better than anyone.
+## Head-term rule (CEO decision 22; written by A31, 12 Dec 2026)
+Search Console page filter (ops/data/gsc/full-2026-12-11.md): Google answers the generic "gold rate today" and "gold price for today" with the country page for the searcher's country (PHP 5.6 and 4.6, TRY 4.6, MXN 9.0, HKD 6.6, JPY 5.7); the home page has 4 impressions and /gold-price/ 8.
+- **Each /gold-price/<currency>/ page owns "gold price today", "gold rate today", "gold price for today" and "today gold rate" for its country**, with and without the country name, per gram and per local unit. Title, H1 and first sentence say "gold price today" or "gold rate today" (the form that country searches) plus the country name; the first sentence gives the dated figure.
+- **/gold-price/** owns the world and comparison forms: "gold price by country", "gold price in all currencies", "live gold price" with no country. Its table names each country as the link text (A31, 12 Dec), so every country page gets a country-name link from the hub.
+- **The home page** is the brand and world page (My Gold Vault, Gold Market Signal, live board). Nobody rewrites it towards a country or "gold rate today" wording.
+- **Guides never target "gold price today in <country>" or "gold rate today in <country>"** in title, H1, H2 or description. Country buying, selling and tax guides keep their own intent, carry only labelled example tables, and link the country page. City pages target the city only.
+- A new country joins this rule only when its page has a dated answer-first lede and local facts (A32 bodies); the queue for titles is ops/data/improve-queue.md (A41).
+
+| Country | Owner page | Head-term wording (title and H1 form) | Other forms people use | Units | Karats |
+|---|---|---|---|---|---|
+| Philippines | /gold-price/php/ | gold rate today in the Philippines | gold price for today, gold rate today, Saudi gold price, gold price per gram Philippines | gram | 24K, 22K, 21K (Saudi gold), 18K, 14K |
+| United States | /gold-price/usd/ | gold price today in the USA | gold price for today in usa, gold price per ounce today, spot gold price, gold price today near <city> | troy ounce, gram | 24K, 22K, 18K, 14K, 10K |
+| Singapore | /gold-price/sgd/ | gold price today in Singapore | 916 gold price Singapore, 999 gold price Singapore, gold rate today | gram | 999 (24K), 916 (22K) |
+| Türkiye | /gold-price/try/ | gold rate today in Turkey | turkish gold prices, gram altın fiyatı, gram altın kaç TL, çeyrek altın ne kadar | gram, çeyrek, yarım and tam coins | 24 ayar, 22 ayar |
+| Mexico | /gold-price/mxn/ | gold price today in Mexico | gold price for today, precio del oro hoy, centenario price | gram, Centenario (37.5 g fine) | 24K, 18K, 14K, 10K |
+| Hong Kong | /gold-price/hkd/ | gold price today in Hong Kong | gold price in hong kong, gold price per tael, chuk kam price | tael (37.429 g), gram | 24K chuk kam (足金), 22K, 18K |
+| Japan | /gold-price/jpy/ | gold price today in Japan | 22k gold price in japan, K18 price, gold price per gram yen | gram (price with 10% consumption tax shown) | K24, K22, K18 |
+| Egypt | /gold-price/egp/ | gold price today in Egypt | gold prices egypt today, egypt gold prices today, 21 karat gold price, سعر الذهب اليوم (Arabic page planned, A12) | gram, gold pound (8 g of 21K) | 21, 24, 18 karat |
+Checked 12 Dec (A31): no guide competes. The live country guides (buy in the Philippines, Singapore, the USA, Turkey, Egypt; sell in the USA; US tax on selling) have no "price today" or "rate today" in title, H1, H2 or description, and each links its country page. Mexico, Hong Kong and Japan have no guides.
+
+Long tail: the plans lead with questions we can answer better than anyone; head terms stay on the pages above.
 
 ## Price and rate queries (live pages)
 | Query | Intent | Market | Lang | Owner page | Cluster | Status | Pri |
 |---|---|---|---|---|---|---|---|
-| gold price today, gold rate today, gold price per gram | rate | world | en | /gold-price/ | Prices by country and city | live | P1 |
-| gold price per ounce, spot gold price | rate | world, US | en | /gold-price/usd/ | Prices by country and city | live | P1 |
+| gold price today, gold rate today, gold price for today (searcher in a country with a page) | rate | each country | en | /gold-price/<currency>/ (head-term rule above) | Prices by country and city | live | P1 |
+| gold price by country, gold price in all currencies, live gold price (no country) | rate | world | en | /gold-price/ | Prices by country and city | live | P1 |
+| gold price per ounce, spot gold price, gold price today in the USA | rate | world, US | en | /gold-price/usd/ | Prices by country and city | live | P1 |
 | gold rate in India today, gold rate per 10 grams, 22 carat gold rate today, 916 gold rate, gold rate India calculation | rate | IN | en | /gold-price/inr/ | Prices by country and city | live | P1 |
 | gold price in Bangladesh, BAJUS gold price today, 22 carat gold price per vori | rate | BD | en | /gold-price/bdt/ | Prices by country and city | live | P1 |
 | gold rate in Pakistan, tola rate, sarafa rate | rate | PK | en | /gold-price/pkr/ | Prices by country and city | live | P1 |
@@ -49,7 +70,7 @@ Head terms ("gold rate today", "gold price today") are owned by /gold-price/ and
 | 21 karat gold price Egypt, gold price in Egypt | rate | EG | en, ar | /gold-price/egp/ | Prices by country and city | live | P2 |
 | gold price in Kuwait, Qatar, Oman, Bahrain | rate | Gulf | en | /gold-price/kwd/, /qar/, /omr/, /bhd/ | Prices by country and city | live | P2 |
 | gold price per gram in naira, gold price in Kenya | rate | NG, KE | en | /gold-price/ngn/, /kes/ | Prices by country and city | live | P2 |
-| Saudi gold price Philippines | rate | PH | en | /gold-price/php/ (and /gold-price/21k/) | Prices by country and city | live | P2 |
+| gold rate today in the Philippines, Saudi gold price Philippines | rate | PH | en | /gold-price/php/ (and /gold-price/21k/ for 21K in other currencies) | Prices by country and city | live | P2 |
 | gold price Canada, Australia, euro, Switzerland, Hong Kong and other currencies | rate | world | en | /gold-price/<currency>/ | Prices by country and city | live | P2 |
 | 24k, 22k, 21k, 18k, 14k, 10k, 9k gold price per gram | rate | world | en | /gold-price/<karat>/ | Karats and purity | live | P1 |
 | gold price in Dhaka today | rate | BD | en | /guides/gold-rate-in-dhaka-today/ | Prices by country and city | live | P2 |

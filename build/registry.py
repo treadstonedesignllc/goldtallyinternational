@@ -194,12 +194,17 @@ def html_escape(s):
     return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
 
 
-def placeholder_rows(cols, link_base=None, usd_cells=None):
+def placeholder_rows(cols, link_base=None, usd_cells=None, by_country=False):
     """Table rows with names and empty number cells, so the layout does not move when prices arrive.
-    usd_cells: optional list of figures for the USD row, from the reference price."""
+    usd_cells: optional list of figures for the USD row, from the reference price.
+    by_country: link text is the country, with the currency name after it (the /gold-price/ hub table,
+    where readers look for their country and the link names the country page it opens; A31, 12 Dec)."""
     out = []
-    for code, name, _ in CURRENCIES:
-        nm = f'<a href="{link_base}{code.lower()}/">{name}</a>' if link_base else name
+    for code, name, country in CURRENCIES:
+        if by_country and link_base:
+            nm = f'<a href="{link_base}{code.lower()}/">{country}</a> <small>{name}</small>'
+        else:
+            nm = f'<a href="{link_base}{code.lower()}/">{name}</a>' if link_base else name
         if callable(usd_cells) and ref_has(code):
             cells = "".join(f"<td>{c}</td>" for c in usd_cells(code))
         elif usd_cells and not callable(usd_cells) and code == "USD":
