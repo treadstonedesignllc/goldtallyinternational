@@ -1,0 +1,38 @@
+# Collects Instagram and YouTube analytics from Postiz for A42, the Social Media Growth Manager (CEO, 12 Dec 2026).
+# Runs at 06:47 and 17:41 Dhaka. The Postiz key lives only in the GitHub secret POSTIZ_API_KEY.
+name: Social stats
+
+on:
+  schedule:
+    - cron: "47 0 * * *"
+    - cron: "41 11 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: social-stats
+  cancel-in-progress: false
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests
+      - name: Read analytics from Postiz
+        env:
+          POSTIZ_API_KEY: ${{ secrets.POSTIZ_API_KEY }}
+        run: python3 tools/social_stats.py
+      - name: Save
+        run: |
+          git config user.name "Gold Tally Social"; git config user.email "social@goldtallyinternational.com"
+          git add ops/data/social
+          git diff --cached --quiet && exit 0
+          git commit -qm "Social stats: $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 10; done
