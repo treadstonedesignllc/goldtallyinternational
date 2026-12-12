@@ -47,7 +47,7 @@ Rows 27 to 48 are real rows from ops/data/gsc/full-2026-12-11.md: the eight coun
 | 32 | /gold-price/sgd/ /gold-price/hkd/ /gold-price/usd/ | full read 11 Dec (data to 9 Dec): SGD 194 at 53.9; HKD 104 at 35.6; USD 219 at 12.3, 'tucson' 177 at 8.1 |  |  | No title change: titles already read 'Gold Price Today in <country>' and were set 10 and 11 Dec. A41 checks only that the first line answers in the head-term words when its 7 days pass (HKD, USD 17 Dec; SGD 18 Dec); USD stays hands-off until A32's P1 closes. A32 bodies |
 | 33 | /tools/jewellery-price-calculator/ | full read 11 Dec (data to 9 Dec): 45 impressions, position 18.2 | 2026-12-11 A41: title "Jewellery Price Calculator: Gold Rate, Making Charges, Tax" |  | Named by the CEO (22:15 order). '14k gold chain price per gram' 8.5 nearby |
 | 34 | /tools/gold-unit-converter/ | full read 11 Dec (data to 9 Dec): 91 impressions, position 36.5 | 2026-12-11 A41: title "Gold Unit Converter: Grams to Troy Ounces, Tola and Tael" |  | Old title promised vori, which the tool does not convert (fixed) |
-| 35 | /guides/gold-hallmarks-explained/ | full read 11 Dec (data to 9 Dec): 54 impressions, position 36.9 |  |  |  |
+| 35 | /guides/gold-hallmarks-explained/ | full read 11 Dec (data to 9 Dec): 54 impressions, position 36.9 |  | A41 until 01:45 |  |
 | 36 | /gold-price/21k/ | full read 11 Dec (data to 9 Dec): 33 impressions, position 34.0 |  |  | Do not repeat the 21K guide's title wording (row 5) |
 | 37 | /guides/gold-making-charges-explained/ | full read 11 Dec (data to 9 Dec): 28 impressions, position 30.4 |  |  |  |
 | 38 | /guides/how-much-is-a-14k-gold-chain-worth/ | full read 11 Dec (data to 9 Dec): 24 impressions, position 21.5; '14k gold chain price per gram' 8.5 |  |  |  |
