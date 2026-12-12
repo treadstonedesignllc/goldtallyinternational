@@ -28,6 +28,7 @@ import charts  # noqa: E402
 OG_DIR = os.path.join(ROOT, "src", "static", "og")
 MANIFEST = os.path.join(ROOT, "ops", "data", "og-manifest.json")
 LORA = "/usr/share/fonts/truetype/google-fonts/Lora-Variable.ttf"
+BENGALI = "/usr/share/fonts/truetype/freefont/FreeSerif.ttf"  # only Bengali-capable font offline; used for U+0980 to U+09FF
 LOGO = os.path.join(ROOT, "brand", "logo-large.png")
 TEMPLATE_VERSION = "1"
 
@@ -58,6 +59,18 @@ def describe(p, guides):
     """Kicker, footer note, art HTML and art ground ('ink' or 'cream') for a page."""
     path = p["path"]
     parts = [x for x in path.strip("/").split("/") if x]
+    if parts and parts[0] == "bn":
+        if path == "/bn/gold-price/bdt/":
+            return "বাংলা · BAJUS", "প্রতি ভরি ও গ্রাম · উৎস ও সময় সহ", art.art_price(), "cream"
+        if path == "/bn/my-gold/":
+            return "বাংলা · My Gold Vault", "বিনামূল্যে, বাংলায়", art.art_save(), "cream"
+        if "zakat" in path:
+            return "বাংলা · যাকাত", "BAJUS রেটে পূর্ণ উদাহরণ", art.art_guide("zakat"), "ink big"
+        return "বাংলা", "প্রতিটি দামের সাথে উৎস ও সময়", art.board_art(), "ink"
+    if parts and parts[0] == "newsletter":
+        if len(parts) == 2:
+            return "The Weekly Gold Tally", "Issue · " + human(parts[1]) + " · no predictions", art.art_price(), "cream"
+        return "Newsletter archive", "Weekly, sourced, no advice", art.art_price(), "cream"
     if path == "/":
         return "Free gold tools and live prices", "Prices in 36 currencies", art.board_art(), "ink"
     if path == "/guides/bajus-gold-price-history/":
@@ -104,20 +117,21 @@ def page_html(p, kicker, note, art_svg, ground, logo_uri):
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face{{font-family:Lora;src:url(file://{LORA});font-weight:400 700}}
 @font-face{{font-family:Fraunces;src:url(file://{LORA});font-weight:400 700}}
+@font-face{{font-family:Bn;src:url(file://{BENGALI});unicode-range:U+0980-09FF,U+200C-200D;size-adjust:112%}}
 *{{box-sizing:border-box}}
 body{{margin:0;width:1200px;height:630px;overflow:hidden;position:relative;background:#0F0E0C;font-family:Inter,sans-serif;color:#fff}}
 .glow{{position:absolute;right:-180px;top:-160px;width:760px;height:760px;border-radius:50%;background:radial-gradient(circle,rgba(201,162,75,.16),rgba(201,162,75,0) 60%)}}
 .logo{{position:absolute;left:72px;top:52px;height:58px;width:auto}}
 .l{{position:absolute;left:72px;top:126px;width:670px;height:400px;display:flex;flex-direction:column;justify-content:center}}
-.kick{{font:600 19px/1 Inter;letter-spacing:.14em;text-transform:uppercase;color:#E4C77F}}
-h1{{font:700 62px/1.08 Lora;letter-spacing:-.5px;margin:18px 0 0;color:#fff}}
-p{{font:400 23px/1.42 Inter;color:#CFC6B3;margin:20px 0 0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}}
+.kick{{font:600 19px/1 Inter,Bn;letter-spacing:.14em;text-transform:uppercase;color:#E4C77F}}
+h1{{font:700 62px/1.08 Lora,Bn;letter-spacing:-.5px;margin:18px 0 0;color:#fff}}
+p{{font:400 23px/1.42 Inter,Bn;color:#CFC6B3;margin:20px 0 0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}}
 .card{{position:absolute;right:64px;top:150px;width:370px;height:330px;border-radius:26px;display:grid;place-items:center;padding:22px}}
 .card.cream{{background:#F6F1E6;box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}}
 .card.ink{{background:#1C1A16;border:2px solid #3A352B}}
 .card svg{{width:100%;height:auto}}
 .card.ink{{overflow:hidden}}.card.ink.big svg{{transform:scale(1.32)}}
-.foot{{position:absolute;left:72px;right:64px;bottom:40px;display:flex;justify-content:space-between;font:500 20px Inter;color:#9B9281}}
+.foot{{position:absolute;left:72px;right:64px;bottom:40px;display:flex;justify-content:space-between;font:500 20px Inter,Bn;color:#9B9281}}
 .foot b{{color:#E4C77F;font-weight:600}}
 .band{{position:absolute;left:0;right:0;bottom:0;height:14px;background:linear-gradient(90deg,#8C6A1E,#C9A24B 35%,#E4C77F 60%,#C9A24B)}}
 </style></head><body><div class="glow"></div>
@@ -149,7 +163,7 @@ def compress(png_bytes):
 
 
 def main():
-    import content_home, content_tools, content_prices, content_guides, content_pages, content_vault, content_signal, content_reports, content_partners  # noqa
+    import content_home, content_tools, content_prices, content_guides, content_pages, content_vault, content_signal, content_reports, content_partners, content_local, content_newsletter  # noqa
     from registry import PAGES
     guides = {g["slug"]: g for g in content_guides.G}
     force = "--force" in ARGS

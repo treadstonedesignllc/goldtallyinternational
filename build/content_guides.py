@@ -34,6 +34,17 @@ def featured(city):
     return f'<aside class="sponsored"><p class="sp-l">Sponsored</p><h3>Featured jewellers</h3><ul>{items}</ul><p class="sm">Paid listings. We do not check or rate these businesses. <a href="/partners/">List your shop</a>.</p></aside>'
 
 
+
+def diagram(name, alt, caption):
+    """Original diagram by A14 (tools/diagrams.py): WebP with PNG fallback from /img/diagrams/, real width and height, visible caption."""
+    import struct as _st
+    from html import escape as _e
+    with open(_os_img.path.join(_STATIC, "img", "diagrams", name + ".png"), "rb") as fh:
+        w, h = _st.unpack(">II", fh.read(24)[16:24])  # PNG IHDR width and height
+    return (f'<figure class="diagram"><picture><source type="image/webp" srcset="/img/diagrams/{name}.webp">'
+            f'<img src="/img/diagrams/{name}.png" width="{w}" height="{h}" alt="{_e(alt)}" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px"></picture>'
+            f'<figcaption class="muted small" style="margin-top:6px">{caption}</figcaption></figure>')
+
 def tbl(head, rows, cap=""):
     h = "".join(f'<th scope="col">{x}</th>' for x in head)
     r = "".join("<tr>" + f'<th scope="row">{row[0]}</th>' + "".join(f"<td>{c}</td>" for c in row[1:]) + "</tr>" for row in rows)
@@ -291,6 +302,7 @@ guide("gold-hallmarks-explained", "Gold Stamps and Hallmarks: What 585, 750, 916
 <li><strong>Fineness mark</strong>: the purity number, such as 375, 585 or 750.</li>
 <li><strong>Assay office mark</strong>: a leopard's head for London, an anchor for Birmingham, a rose for Sheffield and a castle for Edinburgh.</li></ul>
 <p>A date letter, a traditional fineness symbol and a Convention mark are optional extras. Dealers in the UK must display the official Dealer's Notice that explains these marks.</p>
+{diagram("gold-hallmark-parts", "Schematic of a full UK gold hallmark: sponsor's mark ABC in a shield, fineness mark 750, assay office symbol and an optional date letter", "The parts of a full UK gold hallmark: sponsor's mark, fineness mark and assay office mark are compulsory, the date letter is optional. Schematic drawing; the initials and letter are examples.")}
 <h2>India</h2>
 <p>Hallmarked gold jewellery in India is certified under the Bureau of Indian Standards (BIS) scheme. The mark has three parts: the BIS logo, the purity grade (for example 22K916 or 18K750), and a six-digit alphanumeric HUID code unique to the piece. Since 1 April 2023, hallmarked gold jewellery may only be sold with a HUID, and hallmarking is compulsory in 373 districts according to the Ministry of Consumer Affairs (December 2025). 9K (375) was added to the hallmarking grades in July 2025. You can check a HUID with "Verify HUID" in the official BIS Care app before you buy; our guide on <a href="/guides/check-bis-hallmark-huid/">how to check a BIS hallmark and HUID</a> shows each step.</p>
 <h2>United States and Canada</h2>
