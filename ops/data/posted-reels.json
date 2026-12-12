@@ -148,5 +148,28 @@
     "integration": "cmxkd9hku15xwmx075b5s5dow"
    }
   ]
+ },
+ "31": {
+  "title": "Thieves stole a 100 kg gold coin with a wheelbarrow",
+  "scheduled_dhaka": "2026-12-13 15:00",
+  "channels": [
+   "instagram",
+   "pinterest",
+   "youtube"
+  ],
+  "postiz": [
+   {
+    "postId": "cmxkhayy818ewmx07emau07oe",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   },
+   {
+    "postId": "cmxkhayyk18exmx07z15uccn3",
+    "integration": "cmxk91c3z13f1mx07edexhf2x"
+   },
+   {
+    "postId": "cmxkhayyt18eymx076f0vnrc3",
+    "integration": "cmxkai45n14acmx07d27gx30a"
+   }
+  ]
  }
 }
