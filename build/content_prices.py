@@ -244,12 +244,12 @@ CUR_PAGES += [
       "Investment gold is exempt from Swiss VAT. Jewellery carries the standard rate.",
       "18K is the usual standard for Swiss watches and fine jewellery."],
      [("Is investment gold VAT free in Switzerland?", "Yes, qualifying investment gold is exempt. Jewellery is taxed at the standard rate.")]),
-    ("zar", "ZAR", "South African rand", "Gold price in South Africa today (ZAR)", "Gold price in South Africa today",
+    ("zar", "ZAR", "South African rand", "Gold Price Today in South Africa: Per Gram in Rand (ZAR)", "Gold price in South Africa today: per gram (24K, 18ct, 9ct) and ounce in rand",
      "Gold per gram, ounce and kilo in rand, from 24K to 9K, with history.",
-     ["The Krugerrand, first issued in 1967, is made of 22K gold and contains exactly one troy ounce of fine gold.",
-      "9ct and 18ct are the most common jewellery grades.",
-      "Because the rand moves against the dollar, local gold prices can change even when the dollar price is flat."],
-     [("How much gold is in a Krugerrand?", "One troy ounce of fine gold, in a 22K alloy coin weighing about 33.93 g.")]),
+     ["<strong>The gold price in South Africa is the world spot price converted to rand: there is no separate national retail rate.</strong> Because the rand moves against the US dollar, the rand price of gold can change even when the dollar price is flat. The LBMA Gold Price, the twice-daily benchmark, is also published in rand.",
+      "The Krugerrand, first issued in 1967, is a 22K bullion coin that contains exactly one troy ounce of fine gold and weighs about 33.93 g. It trades on its gold content plus a dealer premium; check it against the 22K row or the ounce price on this page, and see <a href='/guides/how-to-spot-fake-gold-coins/'>how to spot fake gold coins</a> before buying one second-hand.",
+      "<strong>VAT.</strong> The standard VAT rate is 15%. Section 11(1)(f) of the VAT Act zero-rates gold only when it is supplied in prescribed forms, such as bars, ingots and blank coins, to the South African Reserve Bank, the South African Mint or a registered bank, and only if it has not been made into anything else. In June 2026 the Constitutional Court confirmed, in Lueven Metals v SARS, that recycled gold such as scrap jewellery does not qualify (<a href='https://www.sars.gov.za/media-release/sars-commissioner-welcomes-constitutional-court-judgement-on-zero-rating-of-gold/' rel='noopener' target='_blank'>SARS, 23 June 2026</a>). The 2026 Budget Review proposed repealing this zero rating (<a href='https://www.mondaq.com/southafrica/tax-authorities/1758230/vat-on-bullion-gold-zero-rating-to-be-repealed' rel='noopener' target='_blank'>ENS via Mondaq, March 2026</a>). Tax rules change, so confirm with SARS or a registered tax practitioner."],
+     [("How much gold is in a Krugerrand?", "One troy ounce (31.1035 g) of fine gold, in a 22K alloy coin weighing about 33.93 g. Its gold value is the ounce price on this page.")]),
     ("try", "TRY", "Turkish lira", "Gold Rate Today in Turkey: Gram Altın and Çeyrek in Lira", "Gold rate today in Turkey (Türkiye): gram altın and çeyrek in lira",
      "Gram gold (gram altın), 22 ayar and çeyrek prices in Turkish lira, with history.",
      ["In Türkiye gold is priced per gram in lira. People buy it as gram altın, small 24 ayar bars sold by weight, as 22 ayar Cumhuriyet coins such as the çeyrek, and as 22 ayar bracelets (bilezik) and other jewellery priced at the day's 22 ayar gram rate plus a workmanship charge (işçilik). 14 ayar is common for everyday jewellery.",
@@ -825,6 +825,7 @@ NAT_DESC = {
     "try": "Gold rate today in Turkey: gram altın (24 ayar) and 22 ayar per gram in lira, dated, with the gold in a çeyrek, Darphane coin weights and VAT rules.",
     "cad": "Gold price in Canada today: live price per gram and ounce in Canadian dollars from 24K to 10K, with GST/HST rules, quality marks and the Gold Maple Leaf.",
     "gbp": "Gold price today in the UK per gram in pounds for 24ct, 22ct, 18ct and 9ct, dated, with the LBMA price, VAT on jewellery and bullion, and UK hallmarks.",
+    "zar": "Gold price in South Africa today per gram and ounce in rand for 24K, 22K, 18ct and 9ct, dated, with the Krugerrand, VAT rules on gold and a price graph.",
     "aud": "Gold price in Australia today per gram and ounce in AUD for 24K, 18ct and 9ct, dated, with GST rules for bullion, jewellery and coins and a price graph.",
     "sgd": "Gold price in Singapore today per gram for 999 and 916 gold in SGD, live, with a price graph, GST on bullion and jewellery and how to check a quote.",
     "myr": "Harga emas hari ini: live gold price in Malaysia per gram for emas 999 and 916 in ringgit, with Kijang Emas sizes, SST status and gold bar import duty.",
@@ -1044,6 +1045,19 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
         faqs = [("What is the gold price per gram in Australia today?",
                  f"At the last reported price ({d}), the gold value was {m(ref_karat_g(24))} per gram of 24K, {m(ref_karat_g(22))} of 22K, {m(ref_karat_g(18))} of 18ct, "
                  f"{m(ref_karat_g(14))} of 14ct and {m(ref_karat_g(9))} of 9ct, and {m(REF['oz'])} per troy ounce of pure gold. These are spot-based figures. Dealers sell above them and buy back below them. "
+                 "The board on this page shows the live figure.")] + faqs
+        fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
+    if slug == "zar" and ref_has("ZAR"):
+        # Answer-first dated lede for "gold price today South Africa" per gram by karat (A41, 12 Dec, most-impressions page, queue row 55)
+        d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+        m = lambda v: money_ref(v, "ZAR")
+        lede = (f"<strong>Gold price today in South Africa: at the last reported price ({d}), one troy ounce of pure gold was {m(REF['oz'])}, "
+                f"24K gold {m(ref_karat_g(24))} per gram, 22K {m(ref_karat_g(22))}, 18ct {m(ref_karat_g(18))} and 9ct {m(ref_karat_g(9))}, the gold value before VAT and the dealer's margin.</strong> "
+                "The board below updates live with the time of each price, per gram, ounce and kilo. 9ct and 18ct are the usual jewellery grades; a Krugerrand holds one troy ounce of pure gold. "
+                "For the same karats in other currencies see the <a href='/gold-price/9k/'>9ct gold price</a> and the <a href='/gold-price/18k/'>18K gold price</a>, or work out a piece with the <a href='/tools/gold-value-calculator/'>gold value calculator</a>.")
+        faqs = [("What is the gold price per gram in South Africa today?",
+                 f"At the last reported price ({d}), the gold value was {m(ref_karat_g(24))} per gram of 24K, {m(ref_karat_g(22))} of 22K, {m(ref_karat_g(18))} of 18ct, "
+                 f"{m(ref_karat_g(14))} of 14ct and {m(ref_karat_g(9))} of 9ct, and {m(REF['oz'])} per troy ounce of pure gold. These are spot-based figures before VAT. Dealers sell above them and buy back below them. "
                  "The board on this page shows the live figure.")] + faqs
         fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     if slug == "nok" and ref_has("NOK"):
