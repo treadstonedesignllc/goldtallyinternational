@@ -22,3 +22,4 @@
 - Almost all of Earth's gold is out of reach (25.json, delivered 2026-12-12 slot 1)
 - Earthquakes may grow gold nuggets (26.json, delivered 2026-12-12 slot 2)
 - When countries trade gold, it barely moves (27.json, delivered 2026-12-12 slot 3)
+- IN PROGRESS 2026-12-12 slot 4: The oldest gold treasure (Varna necropolis)
