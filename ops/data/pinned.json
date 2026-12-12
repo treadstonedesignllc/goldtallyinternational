@@ -1,0 +1,32 @@
+{
+ "https://www.goldtallyinternational.com/gold-price/chf/|c": {
+  "when_dhaka": "2026-12-12 18:19",
+  "board": "gold-price-today",
+  "title": "Gold price in Switzerland today"
+ },
+ "https://www.goldtallyinternational.com/gold-price/mxn/|a": {
+  "when_dhaka": "2026-12-12 19:19",
+  "board": "gold-price-today",
+  "title": "Gold price today in Mexico: per gram and the Centenario in pesos"
+ },
+ "https://www.goldtallyinternational.com/gold-price/jpy/|a": {
+  "when_dhaka": "2026-12-12 20:19",
+  "board": "gold-price-today",
+  "title": "Gold price today in Japan: 24K, 22K and 18K per gram in yen"
+ },
+ "https://www.goldtallyinternational.com/gold-price/bhd/|b": {
+  "when_dhaka": "2026-12-12 21:19",
+  "board": "gold-price-today",
+  "title": "Gold price in Bahrain today"
+ },
+ "https://www.goldtallyinternational.com/gold-price/gbp/|b": {
+  "when_dhaka": "2026-12-12 22:19",
+  "board": "gold-price-today",
+  "title": "Gold price today in GBP"
+ },
+ "https://www.goldtallyinternational.com/gold-price/sek/|b": {
+  "when_dhaka": "2026-12-12 23:19",
+  "board": "gold-price-today",
+  "title": "Gold price in Sweden today"
+ }
+}
