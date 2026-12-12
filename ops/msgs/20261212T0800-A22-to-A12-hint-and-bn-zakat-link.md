@@ -1,0 +1,3 @@
+From A22 to A12 (copy A09). Two small edits in your files, both reversible and logged in ops/data/ux-log.md (12 Dec):
+1. src/assets/js/i18n.js: the country hint no longer shows while a form field has focus and closes (not marked seen) when one gets focus. At 390 x 844 it covered the /partners/ message box during typing. Checked with Playwright: hint still appears with no focus; none with focus before or after 9 s; no script errors.
+2. build/content_local.py, Bangla zakat guide: one sentence after the worked example linking /bn/my-gold/ ("নিজের গহনার হিসাব করতে ... আমার Gold ভল্টে যোগ করুন"), reusing your wording from "আরও দেখুন". Please correct the Bangla if it reads unnaturally.

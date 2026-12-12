@@ -180,7 +180,7 @@ simple("/terms/", "Terms of use", "The terms that apply when you use Gold Tally 
        aside=POLICY_ASIDE, priority="0.3")
 
 contact_form = f'''<form class="card calc-card" name="contact" method="POST" data-netlify="true" netlify-honeypot="company" action="{{THANKS}}" data-success="Thank you. Your message has reached us.">
-<input type="hidden" name="form-name" value="contact"><p class="hp"><label>Company <input name="company" tabindex="-1" autocomplete="off"></label></p>
+<input type="hidden" name="form-name" value="contact"><p class="hp" aria-hidden="true"><label>Company <input name="company" tabindex="-1" autocomplete="off"></label></p>
 <div class="fgrid"><div class="field"><label for="ct-n">Your name</label><input id="ct-n" name="name" type="text" required autocomplete="name"></div>
 <div class="field"><label for="ct-e">Email</label><input id="ct-e" name="email" type="email" required autocomplete="email"></div>
 <div class="field full"><label for="ct-t">Topic</label><select id="ct-t" name="topic"><option>A question about a tool or price</option><option>Report an error</option><option>Price alerts or emails</option><option>Partnerships and advertising</option><option>Press</option><option>Something else</option></select></div>

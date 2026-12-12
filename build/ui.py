@@ -290,7 +290,7 @@ def chart(fixed=None):
 
 def alert_form(cur_id="al-c"):
     return f'''<form class="alert-form" name="price-alerts" method="POST" data-netlify="true" netlify-honeypot="company" action="{{THANKS}}" data-success="You're set. Check your inbox to confirm the alert.">
-<input type="hidden" name="form-name" value="price-alerts"><p class="hp"><label>Company <input name="company" tabindex="-1" autocomplete="off"></label></p>
+<input type="hidden" name="form-name" value="price-alerts"><p class="hp" aria-hidden="true"><label>Company <input name="company" tabindex="-1" autocomplete="off"></label></p>
 <div class="fgrid">
 <div class="field"><label for="{cur_id}-e">Email</label><input id="{cur_id}-e" name="email" type="email" required autocomplete="email" placeholder="you@example.com"></div>
 <div class="field"><label for="{cur_id}">Currency</label>{cur_select(cur_id, "currency")}</div>

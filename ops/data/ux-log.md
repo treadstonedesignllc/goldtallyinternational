@@ -26,3 +26,12 @@ Findings: (1) the alert form could be sent with no target price, which creates a
 ## Changes
 - 2026-12-11: Alert form (build/ui.py alert_form, on / and /alerts/): target price is now required, and a line under it shows "24K now: <price> per gram" in the form's currency (marked "example figures" when the feed is not live), updated when the currency changes (src/assets/js/app.js paintAlertNow). Reason: every alert set can fire, and the visitor picks a target without leaving the form. Revert: drop `required` and the small, remove paintAlertNow.
 - 2026-12-11: Alert form label "Alert me at, per gram 24K" is now "24K target per gram". Reason: fits one line at desktop width so the three inputs line up. Revert: restore the old label.
+
+## Journey review 2026-12-12 (Playwright, 390 x 844 and 1280 x 900, local build)
+Pages: /partners/ (empty and bad-email submit), /bn/guides/zakat-on-gold-explained/, /ar/gold-price/aed/, /tools/gold-price-widget/. No horizontal scroll, no script errors (only the blocked live feeds in this sandbox).
+Findings: (1) on phones the country hint card (bottom right, shown once after 9 s or a scroll) covered the partner form's message box and sat over the submit area while a visitor was typing; (2) the hidden spam-trap fields ("Website", "Company") in the partner, contact and alert forms were clipped visually but still read out by screen readers, so a blind visitor could fill one and lose the enquiry; (3) the Bangla zakat guide linked the vault only at the foot of the FAQ column, far below the worked example where a reader wants to check their own jewellery. Native error states on the partner form read clearly; no change.
+
+## Changes
+- 2026-12-12: Country hint (src/assets/js/i18n.js showHint, scheduleHint): not shown while an input, select or textarea has focus, and closes (without marking it seen) when a field gets focus. Reason: never cover a form being filled in. Revert: remove typing() and the focusin listener.
+- 2026-12-12: Spam-trap fields (build/content_partners.py, build/content_pages.py, build/ui.py): wrapper p.hp now has aria-hidden="true". Reason: screen-reader users no longer meet a field that silently drops their message. Revert: remove the attribute.
+- 2026-12-12: /bn/guides/zakat-on-gold-explained/ (build/content_local.py): one sentence after the worked example linking /bn/my-gold/ to work out zakat on one's own jewellery. Reason: the next step at the moment of highest intent, in Bangla. Revert: delete that paragraph.

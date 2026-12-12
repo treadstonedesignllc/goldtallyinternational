@@ -57,7 +57,7 @@ partners_body = f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}
 <p>See our <a href="/disclosures/">disclosures</a> and <a href="/editorial-policy/">editorial policy</a>. Want something free first? Add the <a href="/tools/gold-price-widget/">free gold price widget</a> to your site.</p></div>
 <div id="enquire"><h2>Enquire</h2>
 <form class="alert-form" name="partners" method="POST" data-netlify="true" netlify-honeypot="company_url" action="{{THANKS}}" data-success="Thank you. We will reply within two working days.">
-<input type="hidden" name="form-name" value="partners"><p class="hp"><label>Website <input name="company_url" tabindex="-1" autocomplete="off"></label></p>
+<input type="hidden" name="form-name" value="partners"><p class="hp" aria-hidden="true"><label>Website <input name="company_url" tabindex="-1" autocomplete="off"></label></p>
 <div class="fgrid">
 <div class="field"><label for="pt-n">Your name</label><input id="pt-n" name="name" required autocomplete="name"></div>
 <div class="field"><label for="pt-b">Business name</label><input id="pt-b" name="business" required autocomplete="organization"></div>

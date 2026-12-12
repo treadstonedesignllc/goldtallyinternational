@@ -302,7 +302,9 @@
     setTimeout(function () { if (h.parentNode) h.parentNode.removeChild(h); }, 400);
     var d = document.querySelector(".lang-dock"); if (d) { d.classList.add("geo-pulse"); setTimeout(function () { d.classList.remove("geo-pulse"); }, 2400); }
   }
+  function typing() { var a = document.activeElement; return !!a && /^(INPUT|SELECT|TEXTAREA)$/.test(a.tagName); }
   function showHint() {
+    if (typing()) return; // never cover a form the visitor is filling in; it can show on a later page
     if (hint || store("gt-geo-hint") || store("gt-country") || document.querySelector(".lang-modal")) return;
     var c = GT.getCountry(), cur = store("gt-cur") || (c && C2C[c]) || "USD";
     var name = c ? GT.countryName(c, GT.lang || "en") : "";
@@ -327,6 +329,7 @@
     function onScroll() { if ((window.scrollY || 0) > window.innerHeight * 0.9) go(); }
     window.addEventListener("scroll", onScroll, { passive: true });
     setTimeout(go, 9000);
+    document.addEventListener("focusin", function (e) { if (hint && !hint.contains(e.target) && typing()) hideHint(false); });
   }
 
   function init() {
