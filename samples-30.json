@@ -1,0 +1,29 @@
+{
+  "id": "sample-30",
+  "series": "tally",
+  "title": "The king who paid a room full of gold",
+  "caption": "In November 1532, Francisco Pizarro captured the Inca ruler Atahualpa at Cajamarca, in the Andes of Peru. To go free, Atahualpa promised to fill a room with gold as high as he could reach, and twice over with silver. Gold came in from across the empire, by one count about six tonnes of 22 karat gold. The Spanish executed him anyway in 1533, and melted the treasure into bars in about a month, so very few of those Inca pieces survive. The Ransom Room still stands in Cajamarca. Follow for a new gold story every day.",
+  "hashtags": [
+    "#gold",
+    "#history",
+    "#inca",
+    "#peru",
+    "#didyouknow",
+    "#goldfacts"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-inca-room",
+  "slot_utc": "2026-12-12T10:30Z",
+  "sources": [
+    "National Geographic, How Spain's lust for gold doomed the Inca Empire: Atahualpa taken prisoner on November 16, 1532 at Cajamarca; promised to fill a room 'to the height of a man with his arms stretched above his head' with gold, and twice that volume in silver; 'Atahualpa's treasure amounted to 221,089 ounces of 22-karat gold, well over six tons' (another estimate: more than 13,000 pounds of 22.5 carat gold); melting ordered June 17, total recorded July 17, 1533; executed July 26, 1533. https://www.nationalgeographic.com/history/history-magazine/article/inca-empire-gold-spain-pizarro-atahualpa-treasure",
+    "World History Encyclopedia, Pizarro and Atahualpa: The Curse of the Lost Inca Gold (Bill Yates, 2014): captured November 1532; room 24 ft by 18 ft, 8 ft high, gold, and twice that amount in silver; executed August 29, 1533. https://www.worldhistory.org/article/704/pizarro-and-atahualpa-the-curse-of-the-lost-inca-g/",
+    "PBS, Conquistadors, The Conquest of the Incas: chroniclers give the room as 22 by 17 ft (Jerez) up to 30 by 35 ft; gold stacked a little more than eight feet high; 'It took a month for Pizarro's men to melt it down', 'remarkably few of these items survive today'. https://www.pbs.org/conquistadors/pizarro/pizarro_h02.html",
+    "Wikipedia, Ransom Room: the room 6.70 m by 5.18 m, reach line 2.75 m; the gold melted into standard ingots; the royal fifth included vases, imitations of plants and animals, and a fountain; El Cuarto del Rescate is a small building in Cajamarca, Peru. https://en.wikipedia.org/wiki/Ransom_Room"
+  ],
+  "sfx_events": 40,
+  "video": "samples-30.mp4",
+  "cover": "samples-30-cover.jpg",
+  "duration": 58.88,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
