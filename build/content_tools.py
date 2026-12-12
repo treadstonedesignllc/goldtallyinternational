@@ -161,6 +161,62 @@ def jewel_lede():
             f'so a 10 gram 18K chain starts at {money_ref(ref_karat_g(18) * 10, "USD", 0)} before making charges and tax.' + end)
 
 
+def _jewel_bill(k, w=10, mk=0.12, tax=0.05):
+    """One example bill: gold value at the dated reference price (or the example spot), making charge, tax."""
+    gv = w * (ref_karat_g(k) if REF else g(k))
+    m = gv * mk
+    t = (gv + m) * tax
+    return gv, m, t, gv + m + t
+
+
+def _jm(v, dp=2):
+    return money_ref(v, "USD", dp) if REF else money(v)
+
+
+def jewel_extra():
+    """Best-answer body for the jewellery price calculator (A33, queue row 33, task 202612111733): a dated worked
+    example for 10 g 18K and 14K chains, and how shops add making charges and tax in India, the Gulf and the US."""
+    when = REF["updated"].strftime("%d %B %Y").lstrip("0") if REF else ""
+    basis = (f'Gold values use the last reported spot price of {money_ref(REF["oz"], "USD", 0)} an ounce ({when}), with no shop margin.'
+             if REF else f'Gold values use an example spot price of {money(SPOT)} an ounce.')
+    b18, b14 = _jewel_bill(18), _jewel_bill(14)
+    g3 = [(b[0] + b[1]) * 1.03 for b in (b18, b14)]
+    rows = [("Gold value (10 g × rate per gram)", b18[0], b14[0]), ("Making charge, example 12% of gold value", b18[1], b14[1]),
+            ("Tax, example 5% on gold plus making (UAE VAT rate)", b18[2], b14[2]), ("<strong>Total</strong>", b18[3], b14[3])]
+    tb = "".join(f'<tr><th scope="row">{n}</th><td>{_jm(a)}</td><td>{_jm(c)}</td></tr>' for n, a, c in rows)
+    tb += (f'<tr><th scope="row">Total with 3% tax instead (India GST rate)</th><td>{_jm(g3[0])}</td><td>{_jm(g3[1])}</td></tr>'
+           f'<tr><th scope="row">Effective price per gram (5% tax)</th><td>{_jm(b18[3] / 10)}</td><td>{_jm(b14[3] / 10)}</td></tr>'
+           f'<tr><th scope="row">Above the gold value</th><td>{(b18[3] / b18[0] - 1) * 100:.1f}%</td><td>{(b14[3] / b14[0] - 1) * 100:.1f}%</td></tr>')
+    lnk = lambda u, t: f'<a href="{u}" rel="noopener" target="_blank">{t}</a>'
+    return f'''<section class="band"><div class="wrap"><div class="prose">
+<h2 id="worked-example">Worked example: what does a 10 gram 18K or 14K chain cost?</h2>
+<p><strong>A 10 gram 18K chain costs its gold value ({_jm(b18[0], 0)}) plus the making charge plus tax; with an example 12% making charge and 5% tax, the bill is {_jm(b18[3], 0)}. The same chain in 14K costs {_jm(b14[3], 0)}, because 14K holds 58.5% gold against 75% in 18K.</strong> {basis}</p>
+<div class="tbl-wrap"><table class="tbl"><caption class="sr">Example bill for a 10 g 18K and a 10 g 14K chain</caption><thead><tr><th scope="col">Line on the bill</th><th scope="col">18K chain, 10 g</th><th scope="col">14K chain, 10 g</th></tr></thead><tbody>{tb}</tbody></table></div>
+<p class="callout"><strong>Example figures only.</strong> The 12% making charge and the tax rates show the method; they are not market rates. Shops set their own gold rate and making charge, so enter the figures from your quote in the calculator above. The gold part of the bill is what a buyer values when you sell; the making charge and tax are not paid back.</p>
+<p>The making charge is taken on the gold value, and the tax on gold plus making, so a higher gold price raises both. To see what a chain you already own is worth to a buyer, read <a href="/guides/how-much-is-a-14k-gold-chain-worth/">how much a 14K gold chain is worth</a>; for the price per gram today see the <a href="/gold-price/18k/">18K</a> and <a href="/gold-price/14k/">14K gold price</a>.</p>
+
+<h2 id="by-country">How do shops add making charges in India, the Gulf and the US?</h2>
+<p>The sum is the same everywhere: gold value, then the making charge, then tax. What changes is how the making charge is quoted and which tax is added.</p>
+<div class="tbl-wrap"><table class="tbl"><caption class="sr">How making charges and tax are added to a jewellery bill in India, the UAE, Saudi Arabia and the US</caption><thead><tr><th scope="col">Market</th><th scope="col">Gold rate and making charge</th><th scope="col">Tax on the bill</th></tr></thead><tbody>
+<tr><th scope="row">India</th><td>Shops show a rate for each karat, often per 10 grams. The making charge may be a percentage of the gold value, an amount per gram, or wastage (extra weight charged at the gold rate) plus labour.</td><td>GST 3% of the total transaction value, making charge included, even when it is shown as a separate line. A registered job worker who makes a piece from gold you supply charges 5% GST on the job charges only.</td></tr>
+<tr><th scope="row">United Arab Emirates</th><td>A daily rate per gram for each karat, from 24K to 14K, published by the Dubai Jewellery Group. The making charge is added on top, per gram for plain gold or as a fixed amount for detailed pieces.</td><td>VAT 5% on the full price, making charge included. Investment gold of 99% purity or more in a bullion form is zero rated. Visitors can claim most of the VAT back when they leave.</td></tr>
+<tr><th scope="row">Saudi Arabia</th><td>Most jewellery is 21K, sold by weight at the day's rate. The sales invoice must state the weight, the type of gold, the weight of any stones and the labour price per gram.</td><td>VAT 15% on jewellery. Investment metal of at least 99% purity, tradable on the international bullion market, can be zero rated.</td></tr>
+<tr><th scope="row">United States</th><td>A store may show one tag price for the whole piece instead of a separate making charge. Ask for the weight in grams and the karat: the gold value from this calculator, taken from the tag price, is what you pay for labour, design and margin.</td><td>No federal sales tax; state and local sales tax applies. Bullion exemptions do not always cover jewelry: Texas exempts gold coins and bullion but not jewelry made from them. Type your state and local rate in the tax field.</td></tr>
+</tbody></table></div>
+<p>For a full walk through each line, read <a href="/guides/gold-making-charges-explained/">how to calculate gold making charges</a> and <a href="/guides/how-jewellery-prices-are-calculated/">how jewellery prices are calculated</a>. Buying abroad? <a href="/guides/how-to-buy-gold-in-dubai/">How to buy gold in Dubai</a> and <a href="/guides/how-to-buy-gold-in-saudi-arabia/">how to buy gold in Saudi Arabia</a> cover the invoice and the VAT refund. Tax rates change with budgets, so confirm the current rate where you buy.</p>
+<p class="small">Sources: {lnk("https://gstcouncil.gov.in/sites/default/files/2024-02/sectoral-fq-gems-jewellery.pdf", "CBIC GST sectoral FAQ, gems and jewellery (Q7, Q8)")}; {lnk("https://mof.gov.ae/wp-content/uploads/2026/10/Cabinet-Decision-No.-52-of-2017-of-the-Executive-Regulation-of-Federal-Decree-Law-No-8-of-2017-and-its-amendments_En.pdf", "UAE Cabinet Decision No. 52 of 2017, Article 36")}; {lnk("https://tax.gov.ae/en/services/tourist.vat.refunds.aspx", "UAE Federal Tax Authority, VAT refund for tourists")}; {lnk("https://www.khaleejtimes.com/uae-14k-gold-price-revealed-for-first-time-in-dubai", "Khaleej Times, 29 November 2025, Dubai 14K rate")}; {lnk("https://qanoniah.com/en/File/R3BwpVm2vnpwrAP71AgM0bXra-Implementing-Regulation-of-the-Law-of-Precious-Metals-and-Gemstones", "Saudi Implementing Regulation of the Law of Precious Metals and Gemstones, Article 10")}; {lnk("https://zatca.gov.sa/en/HelpCenter/guidelines/Documents/Guideline-For-the-Investment-Metals-Sector-under-VAT-Provisions.pdf", "ZATCA guideline, investment metals under VAT")}; {lnk("https://regulations.justia.com/states/texas/title-34/part-1/chapter-3/subchapter-o/section-3-336", "Texas 34 TAC §3.336")}; {lnk("https://taxfoundation.org/blog/state-sales-tax-gold-bullion/", "Tax Foundation, state sales tax on gold bullion")}.</p>
+</div></div></section>
+'''
+
+
+def _jewel_faq_chain():
+    b = _jewel_bill(14)
+    when = f' at the spot price of {REF["updated"].strftime("%d %B %Y").lstrip("0")}' if REF else ' at the example spot price'
+    return (f"The gold in a 10 g 14K chain was worth {_jm(b[0], 0)}{when}. A shop adds its making charge and tax: with an example 12% making charge "
+            f"and 5% tax the price is {_jm(b[3], 0)}. Weight, design and the shop's rate change the figure, so enter your own. "
+            "<a href='/guides/how-much-is-a-14k-gold-chain-worth/'>How much is a 14K gold chain worth</a> covers the resale side.")
+
+
 tool_page("/tools/jewellery-price-calculator/", "Jewellery Price Calculator", "Jewellery Price Calculator: Gold Rate, Making Charges, Tax",
           "Jewellery price calculator: weight and karat at today's gold rate, plus making charges (% or per gram), stones and GST or VAT, for the full bill.",
           "Jewellery price calculator: gold rate, making charges and tax", jewel_lede(),
@@ -173,9 +229,12 @@ tool_page("/tools/jewellery-price-calculator/", "Jewellery Price Calculator", "J
           [("What is a making charge?", "The cost of design, labour and the shop's margin, charged as a percentage of the gold value, an amount per gram or a fixed price. Our guide to <a href='/guides/gold-making-charges-explained/'>gold making charges</a> shows how each method changes the bill."),
            ("Which tax rate should I use?", "The rate charged where you buy. The presets cover common rates, and you can type any other. Rates change, so confirm with the shop."),
            ("Is wastage included?", "Add any wastage or value addition charge to the making charge percentage. Both are charges on top of the gold value."),
-           ("Why is my shop's rate different from the spot-based rate?", "Shops add a margin and may round rates. Type the shop's rate to match its bill exactly.")],
-          [G("how-jewellery-prices-are-calculated", "How jewellery prices are calculated", "Every line on the bill, explained."), G("is-gold-cheaper-in-dubai", "Is gold cheaper in Dubai?", "Where the saving comes from."),
-           G("22k-vs-24k-gold", "22K vs 24K gold", "Which karat suits jewellery.")])
+           ("Why is my shop's rate different from the spot-based rate?", "Shops add a margin and may round rates. Type the shop's rate to match its bill exactly."),
+           ("How much does a 14K gold chain cost?", _jewel_faq_chain()),
+           ("Is GST charged on making charges in India?", "Yes. For a retail sale of gold jewellery, GST is 3% of the whole transaction value, making charge included, according to the CBIC sectoral FAQ. The 5% rate applies only to job work on gold you supply."),
+           ("Is VAT charged on making charges in Dubai?", "Yes. UAE VAT of 5% applies to the full price of jewellery, making charge included. Visitors who take the piece out of the country can usually claim most of it back.")],
+          [G("how-much-is-a-14k-gold-chain-worth", "How much is a 14K gold chain worth?", "Price per gram and what buyers pay."), G("how-jewellery-prices-are-calculated", "How jewellery prices are calculated", "Every line on the bill, explained."),
+           G("gold-making-charges-explained", "How to calculate gold making charges", "Percentage, per gram and wastage quotes."), G("is-gold-cheaper-in-dubai", "Is gold cheaper in Dubai?", "Where the saving comes from.")], extra=jewel_extra())
 
 tool_page("/tools/zakat-on-gold-calculator/", "Zakat on Gold", "Zakat on Gold Calculator: Nisab Today and the 2.5% Due",
           "Zakat on gold calculator: enter grams or tola by karat and get the 2.5% due, with today's gold nisab (85 g and 87.48 g) in 20 currencies.",

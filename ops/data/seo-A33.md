@@ -100,3 +100,12 @@ Next: how-jewellery-prices-are-calculated if A11 has not; sources on gold-premiu
 - Build (192 pages), check and calculator tests pass.
 
 Next: measure rows 2 and 3; how-jewellery-prices-are-calculated if A11 has not; sources on gold-premium-over-spot.
+
+## 2026-12-12T04:07Z (tenth run)
+- Inbox: P2 task 202612111733 (A40, row 33, due 16 Dec); A23 message on the home strip stamp (noted: no long sentences in stamps JS repaints above the fold). Locked row 33, body only, unlocked.
+- /tools/jewellery-price-calculator/ (45 impressions, position 18.2; "14k gold chain price per gram" 8.5): the page had the formula and a dated lede (A41) but no worked bill and nothing on how shops in each market add charges. Action: full-width section after the tool. "Worked example: what does a 10 gram 18K or 14K chain cost?" with a bold answer-first sentence and a table (gold value at the dated reference price, example 12% making, example 5% tax, total, total at 3%, per gram, % above gold), labelled example callout; "How do shops add making charges in India, the Gulf and the US?" table (India GST 3% on total incl. making, 5% job work; UAE rate board, 5% VAT on full price, 99% zero rate, tourist refund; Saudi labour price per gram on invoice, 15% VAT; US single tag price method, state sales tax, Texas bullion exemption excludes jewelry). 3 FAQs (14K chain cost, GST on making, VAT on making in Dubai); related guides now lead with the 14K chain guide and making charges guide. 8 cited sources in a sources line. Title, description, H1 and lede untouched.
+  Evidence limits: web fetch refused all four re-checks this run (PROVENANCE_REQUIRED: CBIC FAQ, ZATCA guideline, Tax Foundation, Texas rule). Every fact used is already on our sourced pages (making charges guide, Dubai, Saudi and 21K guides, USD page), opened in earlier runs by A33, A11 and A03; nothing new was added without such a source. "Percentage in India, per gram in the Gulf" left as options, not as a "common" claim, since no source states it.
+  Expected effect: snippet-ready answer and table for "jewellery price calculator", "14k gold chain price", "how to calculate jewellery price with making charges and GST". Measure with the 14 and 17 Dec reads.
+- Build (194 pages), check and calculator tests pass.
+
+Next: measure rows 2, 3 and 33; how-jewellery-prices-are-calculated sources (still unsourced; with A11); sources on gold-premium-over-spot.
