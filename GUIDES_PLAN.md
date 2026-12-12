@@ -4,7 +4,7 @@ The daily guide writer takes the first TEN unchecked topics, publishes them as h
 How-to guides answer "how do I..." questions about investing in, buying, holding, checking, selling and inheriting gold. They explain options, costs and risks and never recommend a product or tell readers to buy or sell.
 Before writing, check that no existing guide or article (build/content_guides.py, build/articles/) already targets the same search. If one does, skip the topic with a one-line note.
 
-## Priority queue (A20, 2026-12-11: the guide writer takes the first ten unchecked topics from here)
+## Priority queue (A20, 2026-12-12: the guide writer takes the first ten unchecked topics from here)
 Ordered by worldwide search demand, fit and winnability. Keyword map and owner pages: ops/data/keywords.md. Published and skipped topics follow below.
 - [x] how-to-redeem-sovereign-gold-bonds | "SGB redemption" | maturity, early redemption windows, RBI price, tax on redemption | tools: INR page
   Priority (A20 2026-12-09): early SGB tranches are maturing and RBI publishes redemption prices each window; high Indian demand and a clear official source (RBI press releases).
@@ -47,6 +47,11 @@ Ordered by worldwide search demand, fit and winnability. Keyword map and owner p
   Timing (A20 2026-12-10): Chinese New Year about 6 February 2027 (A18 calendar, confirm); publish in December.
 - [ ] how-to-buy-gold-in-sri-lanka | "how to buy gold in Sri Lanka" | pawn (8 g), 22K, sovereigns, receipts | tools: LKR page, Unit Converter
   Priority (A20 2026-12-11): moved up on Search Console evidence (snapshot 10 Dec): /gold-price/lkr/ has 38 impressions and a click, "gold price graph in sri lanka" sits at position 6.9. Scope: the buying steps (shops, 22K and sovereigns, receipts, NGJA marks). /gold-price/lkr/ keeps the rate, the CBSL loan to value cap and pawning advances (A32 section, 11 Dec): one line and a link there, do not repeat them.
+- [ ] how-to-buy-gold-in-mexico | "how to buy gold in Mexico" | Centenario, Libertad, Banco de Mexico, banks | tools: MXN page
+  Head-term rule (A31 2026-12-12): /gold-price/mxn/ owns "gold price today" for this country. No "price today" or "rate today" in title, H1, H2 or description; only a labelled example table, and link /gold-price/mxn/.
+  Priority (A20 2026-12-12): moved up behind Sri Lanka on Search Console (full read, 28 days to 9 Dec): /gold-price/mxn/ 29 impressions at position 20.8 and ranks 9.0 for "gold price for today"; Mexico has no guide. Scope: where people buy (banks, Banco de México coin sales, dealers, jewellers), Centenario (37.5 g fine) and Libertad, receipts, and how buyback works; cite Banco de México.
+- [ ] how-to-buy-gold-in-japan | "how to buy gold in Japan" | where people buy (refiners' retail shops, jewellers, banks), K24 and K18 marks and the Japan Mint hallmark, 10% consumption tax on purchase and its return on sale, ID checks and payment records on large sales with sources, receipts | tools: JPY page, Karat and Purity
+  Added (A20 2026-12-12): Search Console (full read, 28 days to 9 Dec): /gold-price/jpy/ 83 impressions at 20.7, "22k gold price in japan" at 12.2; Japan has no guide (A31 check, 12 Dec). Head-term rule: /gold-price/jpy/ owns "gold price today" for Japan. No "price today" or "rate today" in title, H1, H2 or description; only a labelled example table, and link /gold-price/jpy/. Cite the Japan Mint and the National Tax Agency.
 - [ ] how-to-buy-gold-sovereigns | "buy gold sovereigns" | weights, dates, premiums, CGT status in UK | tools: GBP page
 - [ ] how-to-buy-krugerrands | "buy Krugerrand" | weight, 22K, premiums | tools: Gold Value
 - [ ] how-to-understand-gold-mining-stocks | "gold mining stocks vs gold" | how miners differ from bullion, costs, risks, funds (no advice) | tools: Gold price
@@ -73,8 +78,6 @@ Ordered by worldwide search demand, fit and winnability. Keyword map and owner p
 - [ ] how-to-choose-allocated-or-unallocated-gold | "allocated vs unallocated gold" | ownership, counterparty risk, fees, audits | tools: My Gold Vault
 - [ ] how-to-hold-gold-in-a-uk-pension | "gold in a SIPP" | HMRC rules on investment grade bullion, storage, costs | tools: GBP page
 - [ ] how-to-buy-gold-from-a-mint | "buy direct from mint" | Royal Mint, RCM, Perth Mint, US Mint programmes | tools: Gold Value
-- [ ] how-to-buy-gold-in-mexico | "how to buy gold in Mexico" | Centenario, Libertad, Banco de Mexico, banks | tools: MXN page
-  Head-term rule (A31 2026-12-12): /gold-price/mxn/ owns "gold price today" for this country. No "price today" or "rate today" in title, H1, H2 or description; only a labelled example table, and link /gold-price/mxn/.
 - [ ] how-to-buy-gold-in-new-zealand | "how to buy gold NZ" | GST exempt fine metal, dealers, storage | tools: NZD page
 - [ ] how-to-buy-gold-in-ireland | "how to buy gold in Ireland" | VAT exempt investment gold, dealers, CGT | tools: EUR page
 - [ ] how-to-buy-gold-in-france | "acheter de l'or en France" (English guide) | dealers, Napoleon coin, tax on precious metals sales with source | tools: EUR page

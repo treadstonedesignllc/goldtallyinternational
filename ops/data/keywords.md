@@ -1,6 +1,6 @@
 # Keyword map
 
-Owner: A20, Head of SEO (keyword strategy). Updated: 2026-12-11 (third edition: Search Console evidence, 15 pages of 11 December marked live, A31 scope decisions of 10 December, plans reordered).
+Owner: A20, Head of SEO (keyword strategy). Updated: 2026-12-12 (fourth edition: Search Console full read of 11 Dec, India Year in Search 2026, RankHero figures for rose gold and 14K, A31 head-term rule kept, plans reordered). Third edition: 2026-12-11.
 Rule: every target query has exactly one owner page. Before adding a plan line or a page, find its query here; if another page owns it, add the facts to that page instead (cannibalisation rules in ops/data/seo-roadmap.md). Clusters are the clusters in the roadmap (now including "Travelling with gold", A31 10 Dec). Cluster hubs under /guides/topics/ are navigation pages, never owner pages: no query is mapped to them; pillars keep the topic queries (A31, 9 Dec).
 
 Columns: query | intent | market | language | owner page | cluster | status | priority.
@@ -12,6 +12,12 @@ First real figures; they outrank every public estimate below. 28 days: 3 clicks,
 - "gold price today near tucson az" 85 impressions at 8.4: local "near me" intent we cannot serve with a page (no Tucson facts, a city page would be a doorway). No plan line; the USD page keeps it.
 - Price pages carry the impressions: SGD 122 (position 52.1), PHP 116 (7.8), USD 112 (14.0), HKD 47, LKR 38 with a click ("gold price graph in sri lanka" 6.9). Karat meaning pages next: "916 gold" 9.1, /guides/what-is-916-gold/ 48, 21K guide 35 with a click. Units: troy-ounce-vs-ounce 17 with a click.
 Effect on the queues (11 Dec): karat meaning and unit pages lead CONTENT_PLAN.md (A31 top five, then mithqal-to-grams); how-to-buy-gold-in-sri-lanka moved to second in GUIDES_PLAN.md; country selling pages kept together.
+
+## Demand evidence added 2026-12-12
+- Google Year in Search 2026, India (published 9 Dec 2026): "Gold rate today" is number 1 on the overall trending list and "Silver rate today" number 6; Google gives ranks only, no counts, and the list ranks trending searches, not the most searched terms. "Gold rate today" also tops the news list in Google's global edition (PPC Land). Effect: confirms the head-term rule (country pages) and the silver pages (A29 P1, CEO decision 23). https://ppc.land/gold-price-checks-outrank-the-ipl-in-indias-2026-google-searches/ https://gadgets.beebom.com/news/india-year-in-search-2026 https://www.deccanherald.com/technology/google-year-in-search-2026-gold-rate-ipl-claude-ai-trends-in-india-4248017
+- RankHero global monthly estimates (Etsy-based, indicative only, much of it shopping intent): "rose gold" 301,000 (updated 1 Aug 2026; 246,000 Jul to Sep 2026), "14k gold" 33,100 (updated 1 Sep 2026). https://www.rankhero.com/keywords/rose-gold https://www.rankhero.com/keywords/14k-gold
+- Search Console full read (ops/data/gsc/full-2026-12-11.md, 28 days to 9 Dec): /gold-price/jpy/ 83 impressions at 20.7 and "22k gold price in japan" at 12.2; /gold-price/mxn/ 29 at 20.8 and 9.0 for "gold price for today"; neither country has a guide. "20 carat gold price" 3 impressions at 9.0: no page and no plan line (too small, and 20K is rarely sold; the karat chart pillar may name it). "what is the best way to invest in gold" 6.8: owned by /guides/how-to-invest-in-gold/. "today gold rate in pakistan per tola" 9.8: /gold-price/pkr/ (A32 per tola P2).
+Effect on the queues (12 Dec): rose-gold-explained and us-gold-jewellery-marks moved up behind mithqal-to-grams (CONTENT_PLAN.md, 39 open); how-to-buy-gold-in-mexico moved to third and how-to-buy-gold-in-japan added fourth (GUIDES_PLAN.md, 33 open), both under the head-term rule. A31's top five unchanged.
 
 ## Demand evidence added 2026-12-11
 - RankHero global monthly estimates (Etsy-focused site, indicative only): "585 gold" 33,100 (updated 1 Aug 2026), "gold 585" 9,900 (24 Nov 2026), "9 karat gold" 9,900 (29 Jul 2026), "9ct rose gold" 260. https://www.rankhero.com/keywords/585-gold https://www.rankhero.com/keywords/gold-585 https://www.rankhero.com/keywords/9-karat-gold
@@ -146,7 +152,7 @@ Long tail: the plans lead with questions we can answer better than anyone; head 
 | how to buy gold in Egypt, Philippines, Vietnam | how-to | EG, PH, VN | /guides/how-to-buy-gold-in-egypt/, -the-philippines/, -vietnam/ | Buying gold | P2 |
 A31 swept all 15 on 11 Dec: no cannibalisation (ops/data/seo-A31.md).
 
-## Planned topics in queue order (top of each plan, 11 December)
+## Planned topics in queue order (top of each plan, 12 December)
 | Query | Intent | Market | Owner (plan slug) | Cluster | Pri |
 |---|---|---|---|---|---|
 | gold price history | data | world | gold-price-history-explained | How the price works | P1 (new year) |
@@ -155,16 +161,18 @@ A31 swept all 15 on 11 Dec: no cannibalisation (ops/data/seo-A31.md).
 | sell gold in India | how-to | IN | selling-gold-in-india | Selling | P1 |
 | 9ct gold, 9 karat gold | info | UK, AU | 9k-gold-explained | Karats and purity | P1 |
 | mithqal to grams | conversion | Gulf, world | mithqal-to-grams | Units | P2 (Ramadan) |
+| what is rose gold, is rose gold real gold | info | world | rose-gold-explained | Karats and purity | P1 (301,000 a month, RankHero, shopping-heavy) |
+| 14K stamp meaning, what does 14K mean, is 14k gold real, 14KP | info | US, world | us-gold-jewellery-marks (price per gram stays on /gold-price/14k/) | Hallmarks and testing | P1 ("14k gold" 33,100 a month) |
 | VAT refund on gold Dubai | rules | AE | dubai-gold-vat-refund | Travelling with gold | P2 |
 | how much is a gold ring worth | value | world | how-much-is-a-gold-ring-worth | Jewellery | P2 |
 | sell gold in Dubai | how-to | AE | selling-gold-in-dubai | Selling | P2 |
 | sell gold in Bangladesh | how-to | BD | selling-gold-in-bangladesh | Selling | P2 |
-| what is rose gold | info | world | rose-gold-explained | Karats and purity | P2 |
-| 14K stamp meaning, 14KP | info | US | us-gold-jewellery-marks | Hallmarks and testing | P2 |
 | carat vs karat | info | world | carat-vs-karat | Karats and purity | P2 |
 | how gold loans work, gold loan per gram | info | IN | pawning-gold-explained | Selling | P2 |
 | dental gold value | value | US | dental-gold-value | Selling | P2 |
 | how to buy gold in Hong Kong | how-to | HK | how-to-buy-gold-in-hong-kong | Buying gold | P2 (Chinese New Year) |
+| how to buy gold in Mexico | how-to | MX | how-to-buy-gold-in-mexico (head terms stay on /gold-price/mxn/) | Buying gold | P2 |
+| how to buy gold in Japan | how-to | JP | how-to-buy-gold-in-japan (head terms stay on /gold-price/jpy/) | Buying gold | P2 |
 | how to buy gold in Sri Lanka | how-to | LK | how-to-buy-gold-in-sri-lanka (rate, LTV cap and pawning stay on /gold-price/lkr/) | Buying gold | P2 |
 | buy gold sovereigns | how-to | GB | how-to-buy-gold-sovereigns | Buying gold | P2 |
 | moving abroad with gold | how-to | world | how-to-move-gold-when-relocating-abroad | Travelling with gold | P3 |

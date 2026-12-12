@@ -12,7 +12,7 @@ A pillar covers a whole topic cluster and links to every guide in it (see the cl
 - [x] gold-weight-units-around-the-world | "gold weight units" | tola, tael, baht, pawn, bhori, mithqal, chi | tools: Unit Converter (units pillar: link every unit guide and the facts page)
 - [x] what-moves-the-gold-price | "what affects the price of gold" | US dollar, real interest rates and Fed decisions, central bank buying, ETF flows, inflation, crises, local duty and currency; each driver explained with a sourced past example, no predictions; link the spot price guide, the Gold Market Signal and the daily reports | tools: Gold Market Signal, Live Gold Price
 
-## Priority queue (A20, 2026-12-11: writers take the first five unchecked topics from here)
+## Priority queue (A20, 2026-12-12: writers take the first five unchecked topics from here)
 Ordered by worldwide search demand, how well we can answer with our tools and sources, and how winnable the query is for a new site. Keyword map and owner pages: ops/data/keywords.md. Checked topics stay in their sections below.
 - [x] bringing-gold-to-india-from-abroad | "how much gold can I bring to India" | baggage rules with CBIC source, duty, declaring | tools: Dubai vs Home, INR page
   Priority (A20 2026-12-09): Indian Baggage Rules, 2026 replaced value caps with weight limits (40 g jewellery for women, 20 g for men, bars and coins excluded, per Khaleej Times 9 Jul 2026); "how much gold can I bring from Dubai to India" is one of the largest gold queries from the Gulf. Cite the CBIC notification itself, not news.
@@ -54,6 +54,11 @@ Ordered by worldwide search demand, how well we can answer with our tools and so
 - [ ] mithqal-to-grams | "mithqal to grams" | 4.25 g in the zakat calculation, regional variants with their sources | tools: Unit Converter, Zakat
   Timing (A20 2026-12-10): moved up for zakat season (Ramadan expected to begin 8 February 2027, Emirates Astronomical Society via Gulf News, 10 Oct 2026); link zakat-on-silver and the zakat calculator.
   Priority (A20 2026-12-11): moved up behind the karat meaning pages: units are the fastest winners in Search Console (troy-ounce-vs-ounce has a click), and zakat searches start in mid January (Ramadan about 8 Feb 2027).
+- [ ] rose-gold-explained | "what is rose gold" | copper alloy, karats, value | tools: Karat and Purity
+  Priority (A20 2026-12-12): moved up behind mithqal-to-grams with the karat meaning pages (fastest Search Console winners). "rose gold" about 301,000 global monthly searches (RankHero, Etsy-based, updated 1 Aug 2026; much of it is shopping). Own the meaning intent: "what is rose gold", "is rose gold real gold", the copper share in 9K, 14K and 18K rose alloys with a sourced table, value per gram the same as any gold of that karat. Link white-gold-vs-yellow-gold and gold-karats-explained.
+- [ ] us-gold-jewellery-marks | "14K stamp meaning" | 10K minimum, FTC rules, 14KP, GF, GP | tools: Karat and Purity
+  Scope (A31 2026-12-09): karat stamps only (10K minimum, 14K, 14KP, 18K, 585 and 750 seen in the US, FTC rules). GP, GEP, HGE, RGP and GF stamps belong to /guides/gold-plated-vs-gold-filled-vs-vermeil/: one line and a link there.
+  Priority (A20 2026-12-12): moved up with rose-gold-explained. "14k gold" about 33,100 global monthly searches (RankHero, updated 1 Sep 2026), the same size as "585 gold". Answer "what does 14K mean" and "is 14k gold real" in the first paragraph; the price per gram stays on /gold-price/14k/, 14K against 18K on /guides/18k-vs-14k-gold/, chains on /guides/how-much-is-a-14k-gold-chain-worth/ (one line and a link each). Link what-is-585-gold.
 - [ ] dubai-gold-vat-refund | "VAT refund on gold Dubai" | 5% VAT, tourist refund scheme, what is refunded on gold and making charges | tools: Dubai vs Home, Jewellery Price
   Priority (A20 2026-12-10): "Travelling with gold" cluster and Gulf winter travel season (A18 calendar); link how-to-declare-gold-at-customs and dubai-gold-customs-allowance.
 - [ ] how-much-is-a-gold-ring-worth | "how much is a gold ring worth" | weigh, karat, stones, worked table | tools: Gold Value Calculator
@@ -61,9 +66,6 @@ Ordered by worldwide search demand, how well we can answer with our tools and so
   Questions (A18 2026-12-09): do Gold Souk shops buy back or exchange gold bought years ago; is a receipt needed to sell; are making charges refunded on sale. See ops/data/questions.md.
 - [ ] selling-gold-in-bangladesh | "sell gold in Bangladesh" | exchange vs cash deductions, receipts, hallmark, what shops check | tools: My Gold Vault
   Priority (A20 2026-12-11): moved up next to the other country selling pages; high gold prices bring sellers and exchangers (AP, 30 Jan 2026, in the keyword map). Link /guides/bajus-gold-price-history/ and the vori-to-gram page.
-- [ ] rose-gold-explained | "what is rose gold" | copper alloy, karats, value | tools: Karat and Purity
-- [ ] us-gold-jewellery-marks | "14K stamp meaning" | 10K minimum, FTC rules, 14KP, GF, GP | tools: Karat and Purity
-  Scope (A31 2026-12-09): karat stamps only (10K minimum, 14K, 14KP, 18K, 585 and 750 seen in the US, FTC rules). GP, GEP, HGE, RGP and GF stamps belong to /guides/gold-plated-vs-gold-filled-vs-vermeil/: one line and a link there.
 - [ ] carat-vs-karat | "carat vs karat" | purity vs gemstone weight | tools: Karat and Purity
 - [ ] pawning-gold-explained | "gold loan" | loan to value on gold content, risks, comparing offers (information only) | tools: Gold Value Calculator
   Query (A20 2026-12-09): "gold loan" is mostly lender brand traffic; aim at "how gold loans work" and "gold loan per gram" with RBI LTV rule and source.
