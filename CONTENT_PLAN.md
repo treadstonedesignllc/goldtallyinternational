@@ -65,6 +65,7 @@ Ordered by worldwide search demand, how well we can answer with our tools and so
 - [ ] selling-gold-in-dubai | "sell gold in Dubai" | buyers, deductions, ID, receipts | tools: Gold Value Calculator
   Questions (A18 2026-12-09): do Gold Souk shops buy back or exchange gold bought years ago; is a receipt needed to sell; are making charges refunded on sale. See ops/data/questions.md.
 - [ ] selling-gold-in-bangladesh | "sell gold in Bangladesh" | exchange vs cash deductions, receipts, hallmark, what shops check | tools: My Gold Vault
+  Scope (A18 2026-12-12): people ask how much is deducted. bdnews24 (22 Oct 2026) quotes a BAJUS committee member: price less 18 percent when selling, 12 percent charge when exchanging; state it as that source says and confirm with a second named source. Link /gold-price/bdt/ for why Bangladeshi prices sit above India and Dubai.
   Priority (A20 2026-12-11): moved up next to the other country selling pages; high gold prices bring sellers and exchangers (AP, 30 Jan 2026, in the keyword map). Link /guides/bajus-gold-price-history/ and the vori-to-gram page.
 - [ ] carat-vs-karat | "carat vs karat" | purity vs gemstone weight | tools: Karat and Purity
 - [ ] pawning-gold-explained | "gold loan" | loan to value on gold content, risks, comparing offers (information only) | tools: Gold Value Calculator
