@@ -59,7 +59,7 @@ Rows 27 to 48 are real rows from ops/data/gsc/full-2026-12-11.md: the eight coun
 | 44 | /tools/gold-savings-planner/ | full read 11 Dec (data to 9 Dec): 14 impressions, position 14.9 |  |  |  |
 | 45 | /guides/how-to-spot-fake-gold-bars/ | full read 11 Dec (data to 9 Dec): 13 impressions, position 20.6 |  |  |  |
 | 46 | /tools/karat-purity-converter/ | full read 11 Dec (data to 9 Dec): 12 impressions, position 37.8 |  |  |  |
-| 47 | /guides/how-to-buy-gold-in-dubai/ | full read 11 Dec (data to 9 Dec): 10 impressions, position 12.7 |  |  |  |
+| 47 | /guides/how-to-buy-gold-in-dubai/ | full read 11 Dec (data to 9 Dec): 10 impressions, position 12.7 |  || A19 until 01:55 |  |
 | 48 | /guides/how-jewellery-prices-are-calculated/ | full read 11 Dec (data to 9 Dec): 9 impressions, position 13.9 |  |  |  |
 
 ## Title and description audit for queue rows (A19, 2026-12-11, task 202612101734)
