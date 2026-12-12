@@ -1,0 +1,214 @@
+{
+ "run_utc": "2026-12-12T11:41Z",
+ "channels": {
+  "instagram": {
+   "id": "cmxkai45n14acmx07d27gx30a",
+   "name": "Gold Tally International",
+   "last_7_days": {
+    "Reach": {
+     "sum": 1790.0,
+     "last": 642.0,
+     "change_pct": 5,
+     "days": 6
+    },
+    "Likes": {
+     "sum": 16.0,
+     "last": 16.0,
+     "change_pct": 5,
+     "days": 1
+    },
+    "Views": {
+     "sum": 2086.0,
+     "last": 2086.0,
+     "change_pct": 5,
+     "days": 1
+    },
+    "Comments": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 5,
+     "days": 1
+    },
+    "Shares": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 5,
+     "days": 1
+    },
+    "Saves": {
+     "sum": 1.0,
+     "last": 1.0,
+     "change_pct": 5,
+     "days": 1
+    },
+    "Replies": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 5,
+     "days": 1
+    },
+    "Accounts Engaged": {
+     "sum": 20.0,
+     "last": 20.0,
+     "change_pct": 5,
+     "days": 1
+    },
+    "Reposts": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 5,
+     "days": 1
+    },
+    "Interactions": {
+     "sum": 20.0,
+     "last": 20.0,
+     "change_pct": 5,
+     "days": 1
+    }
+   },
+   "last_30_days": {
+    "Reach": {
+     "sum": 1790.0,
+     "last": 642.0,
+     "change_pct": 5,
+     "days": 29
+    },
+    "Likes": {
+     "sum": 16.0,
+     "last": 16.0,
+     "change_pct": 5,
+     "days": 1
+    },
+    "Views": {
+     "sum": 2086.0,
+     "last": 2086.0,
+     "change_pct": 5,
+     "days": 1
+    },
+    "Comments": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 5,
+     "days": 1
+    },
+    "Shares": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 5,
+     "days": 1
+    },
+    "Saves": {
+     "sum": 1.0,
+     "last": 1.0,
+     "change_pct": 5,
+     "days": 1
+    },
+    "Replies": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 5,
+     "days": 1
+    },
+    "Accounts Engaged": {
+     "sum": 20.0,
+     "last": 20.0,
+     "change_pct": 5,
+     "days": 1
+    },
+    "Reposts": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 5,
+     "days": 1
+    },
+    "Interactions": {
+     "sum": 20.0,
+     "last": 20.0,
+     "change_pct": 5,
+     "days": 1
+    }
+   }
+  },
+  "youtube": {
+   "id": "cmxk91c3z13f1mx07edexhf2x",
+   "name": "Gold Tally International",
+   "last_7_days": {
+    "Estimated Minutes Watched": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": null,
+     "days": 5
+    },
+    "Average View Duration": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": null,
+     "days": 5
+    },
+    "Average View Percentage": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": null,
+     "days": 5
+    },
+    "Subscribers Gained": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": null,
+     "days": 5
+    },
+    "Subscribers Lost": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": null,
+     "days": 5
+    },
+    "Likes": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": null,
+     "days": 5
+    }
+   },
+   "last_30_days": {
+    "Estimated Minutes Watched": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": null,
+     "days": 28
+    },
+    "Average View Duration": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": null,
+     "days": 28
+    },
+    "Average View Percentage": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": null,
+     "days": 28
+    },
+    "Subscribers Gained": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": null,
+     "days": 28
+    },
+    "Subscribers Lost": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": null,
+     "days": 28
+    },
+    "Likes": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": null,
+     "days": 28
+    }
+   }
+  }
+ },
+ "reels": {}
+}
