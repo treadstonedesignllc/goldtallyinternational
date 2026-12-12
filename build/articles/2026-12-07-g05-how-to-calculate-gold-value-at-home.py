@@ -42,6 +42,20 @@ guide("how-to-calculate-gold-value-at-home", "How to calculate gold value at hom
 <li>Weigh a coin or bar of known weight first to check your scale.</li>
 </ul>
 
+<h2>Convert your scale reading to grams</h2>
+<p>The formula needs grams. If your scale or a buyer uses another unit, multiply by the figure in this table. The troy ounce, pennyweight, grain and avoirdupois ounce figures are exact values published by NIST, the US standards body.</p>
+{tbl(["Unit", "Grams", "Example: value of 1 unit of 18K gold"], [
+    ["1 troy ounce (oz t)", "31.1034768 g", money(melt(31.1034768, 18))],
+    ["1 avoirdupois ounce (oz)", "28.349523125 g", money(melt(28.349523125, 18))],
+    ["1 tola", "11.6638 g", money(melt(TOLA, 18))],
+    ["1 pennyweight (dwt)", "1.55517384 g", money(melt(1.55517384, 18))],
+    ["1 grain (gr)", "0.06479891 g", money(melt(0.06479891, 18))],
+], "Gold weight units in grams, with example values for 18K gold")}
+<p>In the United States, some buyers quote prices per pennyweight. A pennyweight is a twentieth of a troy ounce, so a price per pennyweight is the price per gram times 1.55517384. A 14K chain that weighs 7.5 dwt weighs 11.66 g (7.5 × 1.55517384), and holds 6.82 g of pure gold. At the example price, that is {money(melt(7.5 * 1.55517384, 14))}.</p>
+
+<h2>Worked example: a ring with a stone</h2>
+<p>A stone counts in the scale reading but not in the gold value. Suppose an 18K ring weighs 6.2 g and a jeweller estimates the stone and its setting at 0.7 g. The gold weighs 5.5 g, and 5.5 × 0.75 = 4.125 g of pure gold. At the example price, the gold is worth {money(melt(5.5, 18))}, against {money(melt(6.2, 18))} if you had used the full 6.2 g. These figures are for illustration only. A buyer will make its own estimate, so ask what weight it deducted.</p>
+
 <h2>Finding the karat if there is no hallmark</h2>
 <p>Look closely with a magnifier for a stamp on the clasp, inside a ring band or on a bar's face. If there is none, a jeweller can test the piece with an electronic tester or an XRF machine, usually in a few minutes. Home tests such as the magnet test can rule out some fakes but cannot tell you the karat. Our guide on <a href="/guides/how-to-tell-if-gold-is-real/">how to tell if gold is real</a> explains what each test shows.</p>
 
@@ -51,7 +65,11 @@ guide("how-to-calculate-gold-value-at-home", "How to calculate gold value at hom
       faqs=[("How do I calculate the value of my gold?", "Multiply the weight in grams by the purity (karat divided by 24) and by today's price of 24K gold per gram. The result is the melt value of the gold."),
             ("How much is 1 gram of 18K gold worth?", f"One gram of 18K gold contains 0.75 g of pure gold, so it is worth 75% of the 24K price per gram. At our example price, that is {money(g(18))}."),
             ("How do I convert the price per ounce to price per gram?", "Divide the price per troy ounce by 31.1035. Gold is priced in troy ounces, which are heavier than ordinary ounces."),
-            ("Why is my gold worth less than the calculation when I sell?", "Buyers pay below melt value to cover testing, refining and their margin. The calculation gives the ceiling for a scrap offer.")],
+            ("Why is my gold worth less than the calculation when I sell?", "Buyers pay below melt value to cover testing, refining and their margin. The calculation gives the ceiling for a scrap offer."),
+            ("How do I calculate gold value per pennyweight?", "Multiply the weight in pennyweight by 1.55517384 to get grams, then use the normal formula. One pennyweight is a twentieth of a troy ounce, according to NIST.")],
       tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/karat-purity-converter/", "Karat and Purity Converter"), ("/gold-price/18k/", "18K gold price today")],
       keyfigs=[("Formula", "g × purity × price"), ("1 troy ounce", "31.1035 g"), ("1 tola", "11.6638 g")],
-      howto=_cv_steps, date="2026-12-07", cat="howto")
+      howto=_cv_steps, date="2026-12-07", cat="howto",
+      sources=[("NIST Office of Weights and Measures: Conversion Factors for Precious Metal Sales (troy ounce, pennyweight, grain; 24K is 99.9% gold, 18K is 75%)", "https://www.nist.gov/document/precious-metals-conversion-information-march2015pdf"),
+               ("NIST Handbook 44 (2027), Appendix C: General Tables of Units of Measurement (avoirdupois ounce, grain)", "https://www.nist.gov/document/2027-hb-44-appendix-c"),
+               ("UK Hallmarking Act 1973, Schedule 2: standards of fineness (375, 585, 750, 916, 990, 999)", "https://www.legislation.gov.uk/ukpga/1973/43/schedules")])

@@ -42,10 +42,11 @@ Ordered by worldwide search demand, fit and winnability. Keyword map and owner p
   Scope (A31 2026-12-10): the gold pound gets one line and a link to egyptian-gold-pound (CONTENT_PLAN.md); 21K per gram stays on /gold-price/egp/.
 - [x] how-to-buy-gold-in-the-philippines | "how to buy gold in the Philippines" | jewellers, pawnshops, BSP rules, karats | tools: PHP page
 - [x] how-to-buy-gold-in-vietnam | "how to buy gold in Vietnam" | SJC bars, chi and luong, State Bank rules, spread | tools: VND page, Unit Converter
-- [ ] how-to-buy-gold-in-hong-kong | "how to buy gold in Hong Kong" | tael bars, CGSE, no sales tax, jewellery marks | tools: HKD page, Unit Converter
+- [x] how-to-buy-gold-in-hong-kong | "how to buy gold in Hong Kong" | tael bars, CGSE, no sales tax, jewellery marks | tools: HKD page, Unit Converter
   Head-term rule (A31 2026-12-12): /gold-price/hkd/ owns "gold price today" for this country. No "price today" or "rate today" in title, H1, H2 or description; only a labelled example table, and link /gold-price/hkd/.
   Timing (A20 2026-12-10): Chinese New Year about 6 February 2027 (A18 calendar, confirm); publish in December.
 - [ ] how-to-buy-gold-in-sri-lanka | "how to buy gold in Sri Lanka" | pawn (8 g), 22K, sovereigns, receipts | tools: LKR page, Unit Converter
+  Held (A02 2026-12-12): opened sources cover only NGJA voluntary hallmarking and premises registration; no opened primary source yet for the pawn and sovereign units, buying receipts or current import duty. Retry with Central Bank of Sri Lanka and Customs pages.
   Priority (A20 2026-12-11): moved up on Search Console evidence (snapshot 10 Dec): /gold-price/lkr/ has 38 impressions and a click, "gold price graph in sri lanka" sits at position 6.9. Scope: the buying steps (shops, 22K and sovereigns, receipts, NGJA marks). /gold-price/lkr/ keeps the rate, the CBSL loan to value cap and pawning advances (A32 section, 11 Dec): one line and a link there, do not repeat them.
 - [ ] how-to-buy-gold-in-mexico | "how to buy gold in Mexico" | Centenario, Libertad, Banco de Mexico, banks | tools: MXN page
   Head-term rule (A31 2026-12-12): /gold-price/mxn/ owns "gold price today" for this country. No "price today" or "rate today" in title, H1, H2 or description; only a labelled example table, and link /gold-price/mxn/.

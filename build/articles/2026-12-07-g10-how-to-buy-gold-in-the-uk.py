@@ -61,4 +61,8 @@ guide("how-to-buy-gold-in-the-uk", "How to buy gold in the UK: VAT, CGT and hall
             ("Where is the safest place to buy gold in the UK?", "From the Royal Mint, an established bullion dealer with a physical address and published buy back prices, or a jeweller that displays the hallmarking dealer's notice.")],
       tools=[("/gold-price/gbp/", "Gold price in pounds"), ("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/karat-purity-converter/", "Karat and Purity Converter")],
       keyfigs=[("Investment bar fineness", "995 or more"), ("Hallmark exemption", "1 g of gold"), ("CGT free coins", "Britannia, sovereign")],
-      howto=_uk_steps, date="2026-12-07", cat="howto")
+      howto=_uk_steps, date="2026-12-07", cat="howto",
+      sources=[("HMRC: Gold acquisitions, imports, investments and VAT (VAT Notice 701/21), definition of investment gold", "https://www.gov.uk/guidance/gold-acquisitions-imports-investments-and-vat-notice-70121"),
+               ("HMRC: Investment gold coins (VAT Notice 701/21A), updated 3 July 2026", "https://www.gov.uk/guidance/investment-gold-coins-and-vat-notice-70121a"),
+               ("HMRC Capital Gains Manual CG78305: sovereigns minted from 1837 and Britannias are sterling currency and exempt", "https://www.gov.uk/hmrc-internal-manuals/capital-gains-manual/cg78305"),
+               ("UK Hallmarking Act 1973, Schedules (standards of fineness)", "https://www.legislation.gov.uk/ukpga/1973/43/schedules")])

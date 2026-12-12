@@ -27,7 +27,7 @@ guide("how-to-buy-gold-in-vietnam", "How to buy gold in Vietnam: SJC bars, rings
     ["1 tael (luong, cay)", f"{_t} g", f"{_t / OZT:.4f} oz", money(_g24 * _t)],
     ["10 taels", f"{_t * 10:.0f} g", f"{_t * 10 / OZT:.3f} oz", money(_g24 * _t * 10)],
 ], "Vietnamese gold units in grams and troy ounces with example values")}
-<p>Convert other weights with the <a href="/tools/gold-unit-converter/">gold unit converter</a>, and see <a href="/guides/gold-weight-units-around-the-world/">gold weight units around the world</a> for how the tael differs across Asia. The world price in dollars is on the <a href="/gold-price/usd/">gold price in US dollars</a> page.</p>
+<p>Convert other weights with the <a href="/tools/gold-unit-converter/">gold unit converter</a>, and see <a href="/guides/gold-weight-units-around-the-world/">gold weight units around the world</a> for how the tael differs across Asia. Hong Kong uses a heavier troy tael of 37.429 g; see <a href="/guides/how-to-buy-gold-in-hong-kong/">how to buy gold in Hong Kong</a>. The world price in dollars is on the <a href="/gold-price/usd/">gold price in US dollars</a> page.</p>
 
 <h2>The rules since October 2025</h2>
 <p>From 2012, Decree 24/2012/ND-CP made SJC, a state owned company, the only maker of gold bars for investment. Decree 232/2025/ND-CP, signed on 26 August 2025 and in force from 10 October 2025, ended the state monopoly on gold bar production and on importing raw gold for it. The State Bank of Vietnam now licenses gold bar production. A company needs a gold bar trading licence and charter capital of at least VND 1,000 billion, and a commercial bank needs at least VND 50,000 billion.</p>

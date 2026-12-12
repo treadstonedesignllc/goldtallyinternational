@@ -70,4 +70,7 @@ guide("how-to-buy-gold-in-the-usa", "How to buy gold in the US: dealers, tax and
             ("Can I hold gold in an IRA?", "The IRS applies the collectibles restrictions to IRAs, with exceptions for certain gold, silver and platinum coins described in 31 USC 5112 and for certain bullion held by a bank or approved non bank trustee. The CFTC warns that collectible coins cannot be held in a self directed IRA.")],
       tools=[("/gold-price/usd/", "Gold price in US dollars"), ("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/gold-unit-converter/", "Gold Unit Converter")],
       keyfigs=[("American Buffalo fineness", ".9999"), ("Max collectibles tax rate", "28%"), ("Form 8300 cash threshold", "over $10,000")],
-      howto=_us_steps, date="2026-12-08", cat="howto")
+      howto=_us_steps, date="2026-12-08", cat="howto",
+      sources=[("IRS: Topic no. 409, Capital gains and losses (collectibles taxed at a maximum 28%; long term means held more than one year)", "https://www.irs.gov/taxtopics/tc409"),
+               ("IRS: About Form 8300, Report of Cash Payments Over $10,000 Received in a Trade or Business", "https://www.irs.gov/form8300"),
+               ("United States Mint: Bullion coins (sold through authorized purchasers, not directly to the public)", "https://www.usmint.gov/coin-programs/bullion-coins/")])
