@@ -221,10 +221,23 @@ guide("22k-vs-24k-gold", "22K vs 24K gold: which should you buy?", "22K vs 24K",
       updated="2026-12-09")
 
 # 3 ---------------------------------------------------------------
-guide("gold-hallmarks-explained", "Gold hallmarks: what 375, 585, 750, 916 and 999 mean", "Gold hallmarks",
-      "Read the numbers and symbols stamped on gold, from karat marks to national hallmarks, and spot the marks that mean plated, not solid.",
+def _hallmark_value():
+    """Dated value of 1 gram at the common fineness marks (A41, queue row 35), from the reference spot price; plain fallback without it."""
+    from registry import ref_has, ref_karat_g, money_ref, REF
+    if not ref_has("USD"):
+        return ('To turn a mark into money, multiply the weight in grams by the purity and by today\'s price of pure gold per gram: see the live '
+                '<a href="/gold-price/18k/">18K</a> and <a href="/gold-price/14k/">14K gold price</a> per gram.')
+    when = REF["updated"].strftime("%d %B %Y").lstrip("0")
+    return (f'At the last reported spot price of {money_ref(REF["oz"], "USD", 0)} an ounce ({when}), 1 gram of 585 gold holds {money_ref(ref_karat_g(14))} of gold, '
+            f'750 holds {money_ref(ref_karat_g(18))}, 916 holds {money_ref(ref_karat_g(22))} and 999 holds {money_ref(ref_karat_g(24))}. '
+            'These are melt values before any buyer\'s margin; see the live <a href="/gold-price/18k/">18K</a> and <a href="/gold-price/14k/">14K gold price</a> in your currency.')
+
+
+guide("gold-hallmarks-explained", "Gold Stamps and Hallmarks: What 585, 750, 916 and 999 Mean", "Gold hallmarks",
+      "Gold stamps decoded: 375 is 9K, 417 10K, 585 14K, 750 18K, 875 21K, 916 22K, 999 24K. UK, India, US and Gulf hallmarks, and marks that mean plated.",
       "mark", 7, f'''
-<p>A hallmark is a stamp that tells you how much gold an item contains. The most useful part is a three-digit number: the parts of pure gold per 1,000. Once you can read that number, you can work out the value of almost any piece.</p>
+<p><strong>The number stamped on gold is its purity in parts per 1,000: 375 is 9K, 417 is 10K, 585 is 14K, 750 is 18K, 875 is 21K, 916 is 22K and 999 is 24K.</strong> A karat mark such as 14K or 18ct says the same thing in karats. {_hallmark_value()}</p>
+<p>A full hallmark adds marks from an independent assay office or national scheme, which differ by country and are explained below. Marks such as GP, GF or HGE mean the piece is plated or filled, not solid gold.</p>
 {tbl(["Mark", "Karat", "Pure gold", "Common in"], [["375", "9K", "37.5%", "United Kingdom, Ireland, Australia"], ["417", "10K", "41.7%", "United States, Canada"],
                                                ["585", "14K", "58.5%", "Worldwide"], ["750", "18K", "75%", "Worldwide, fine jewellery"], ["875", "21K", "87.5%", "Gulf states, Egypt"],
                                                ["916", "22K", "91.6% to 91.67%", "India, Pakistan, Bangladesh, Gulf"], ["999", "24K", "99.9%", "Bars, coins, some jewellery"], ["999.9", "24K", "99.99%", "Investment bars and coins"]], "Gold fineness marks")}
@@ -242,17 +255,19 @@ guide("gold-hallmarks-explained", "Gold hallmarks: what 375, 585, 750, 916 and 9
 <h2>United States and Canada</h2>
 <p>There is no compulsory independent hallmarking in the United States. Makers stamp a quality mark such as 14K or 585. The Federal Trade Commission's Jewelry Guides (16 CFR 23.3) say gold may only be described as "gold" with a correct karat designation, such as 14 Karat or 14K, and federal law requires a karat mark to be accompanied by the registered trademark of the company responsible for it. Canada has a similar framework under its Precious Metals Marking Act.</p>
 <h2>The Gulf and the wider Middle East</h2>
-<p>Jewellery in the Gulf is commonly stamped 875 for 21K, 916 for 22K and 750 for 18K, often with the mark of the national testing laboratory or the maker. If a seller cannot tell you the purity, or the piece carries no stamp at all, ask for it to be tested before you pay.</p>
+<p>Jewellery in the Gulf is commonly stamped 875 for 21K, 916 for 22K and 750 for 18K, often with the mark of the national testing laboratory or the maker. <a href="/guides/21k-gold-explained/">21K gold explained</a> sets out the 875 standards in Saudi Arabia and the UAE, and <a href="/guides/what-is-916-gold/">what is 916 gold</a> covers the 22K mark. If a seller cannot tell you the purity, or the piece carries no stamp at all, ask for it to be tested before you pay.</p>
 <h2>International Convention marks</h2>
 <p>Countries that have signed the Hallmarking Convention recognise a Common Control Mark: a pair of scales with the fineness number between them. Items carrying it can be sold in member states without retesting.</p>
 <h2>Marks that mean it is not solid gold</h2>
 {tbl(["Mark", "Meaning"], [["GP, GEP", "Gold plated or gold electroplated: a very thin layer of gold over base metal"], ["HGE, HGP", "Heavy gold electroplate: a thicker plate, still not solid"],
                           ["GF, 1/20 14K GF", "Gold filled: a gold layer bonded to a base metal core, 1/20 of the weight in the example shown"], ["RGP", "Rolled gold plate: similar to gold filled with a thinner layer"],
-                          ["Vermeil", "Gold over sterling silver"]], "Non-solid gold marks")}
+                          ["Vermeil", "Gold over sterling silver"], ["925 on a gold-coloured piece", "Sterling silver (92.5% silver), often gold plated: not a gold mark"]], "Non-solid gold marks")}
 <h2>A stamp is evidence, not proof</h2>
-<p>Stamps can be worn away, and counterfeit stamps exist. Reputable buyers test gold with an electronic tester, acid test or X-ray fluorescence (XRF) analyser. If you are buying a valuable piece without an independent hallmark, ask for a test result or buy from a seller who offers one.</p>''',
-      faqs=[("What does 750 mean on gold?", "750 means 750 parts gold per 1,000, or 75% pure gold. It is 18K gold."),
+<p>Stamps can be worn away, and counterfeit stamps exist. Reputable buyers test gold with an electronic tester, acid test or X-ray fluorescence (XRF) analyser. If you are buying a valuable piece without an independent hallmark, ask for a test result or buy from a seller who offers one. Checks you can do yourself are in <a href="/guides/how-to-tell-if-gold-is-real/">how to tell if gold is real</a>.</p>''',
+      faqs=[("What does 585 mean on gold?", "585 means 585 parts gold per 1,000, or 58.5% pure gold. It is 14K gold."),
+            ("What does 750 mean on gold?", "750 means 750 parts gold per 1,000, or 75% pure gold. It is 18K gold."),
             ("Is 916 gold 22 carat?", "Yes. 916 is the fineness mark for 22K gold."),
+            ("Is 925 stamped jewellery gold?", "No. 925 is the mark for sterling silver, 92.5% silver. A gold-coloured piece stamped 925 is silver with gold plating, valued as silver."),
             ("What does 14K GF mean?", "Gold filled. The item has a layer of 14K gold bonded to a base metal core. It is not solid 14K gold and has little scrap value.")],
       tools=[("/tools/karat-purity-converter/", "Karat and Purity"), ("/tools/gold-value-calculator/", "Gold Value Calculator")],
       keyfigs=[("375", "9K, 37.5%"), ("750", "18K, 75%"), ("916", "22K, 91.67%")],
@@ -263,7 +278,7 @@ guide("gold-hallmarks-explained", "Gold hallmarks: what 375, 585, 750, 916 and 9
                ("Press Information Bureau, 4 December 2025: update on mandatory HUID (373 districts)", "https://pib.gov.in/PressReleasePage.aspx?PRID=2198764"),
                ("Business Standard, 21 July 2025: 9 carat gold gets BIS hallmarking approval", "https://www.business-standard.com/india-news/9-carat-gold-gets-bis-hallmarking-approval-affordable-jewellery-125072100728_1.html"),
                ("eCFR: 16 CFR 23.3, misrepresentation as to gold content", "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-23/section-23.3")],
-      updated="2026-12-09")
+      updated="2026-12-12")
 
 # 4 ---------------------------------------------------------------
 tola_rows = [[f"{t} tola", f"{t*TOLA:,.4f} g", money(t * TOLA * g(24)), money(t * TOLA * g(22))] for t in (1, 2, 5, 10, 20)]
