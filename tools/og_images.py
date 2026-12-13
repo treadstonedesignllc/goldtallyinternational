@@ -67,6 +67,9 @@ def describe(p, guides):
         if "zakat" in path:
             return "বাংলা · যাকাত", "BAJUS রেটে পূর্ণ উদাহরণ", art.art_guide("zakat"), "ink big"
         return "বাংলা", "প্রতিটি দামের সাথে উৎস ও সময়", art.board_art(), "ink"
+    if parts and parts[0] == "ar":  # Arabic pages: Arabic kicker and note, right to left (A14, 13 Dec)
+        cur = parts[2].upper() if len(parts) > 2 else ""
+        return ("العربية · " + cur).strip(" ·"), "مباشر لكل غرام · مع المصدر والوقت", art.art_price(), "cream"
     if parts and parts[0] == "newsletter":
         if len(parts) == 2:
             return "The Weekly Gold Tally", "Issue · " + human(parts[1]) + " · no predictions", art.art_price(), "cream"
@@ -79,6 +82,8 @@ def describe(p, guides):
                 charts.bajus_step_svg(740, 660, font=1.9, labels=False), "cream")
     if parts[0] == "guides" and len(parts) == 2:
         g = guides.get(parts[1])
+        if g and "price-history" in parts[1]:
+            return "Guide · Price history", f'{g["minutes"]} min read · {human(g["date"])}', art.art_price(), "cream"
         if g:
             kick = ("How-to guide" if g["cat"] == "howto" else "Guide") + " · " + GUIDE_KIND.get(g["kind"], "Gold")
             return kick, f'{g["minutes"]} min read · {human(g["date"])}', art.art_guide(g["kind"]), "ink big"
@@ -133,9 +138,10 @@ p{{font:400 23px/1.42 Inter,Bn;color:#CFC6B3;margin:20px 0 0;display:-webkit-box
 .card.ink{{overflow:hidden}}.card.ink.big svg{{transform:scale(1.32)}}
 .foot{{position:absolute;left:72px;right:64px;bottom:40px;display:flex;justify-content:space-between;font:500 20px Inter,Bn;color:#9B9281}}
 .foot b{{color:#E4C77F;font-weight:600}}
+[dir=rtl] .kick,[dir=rtl] h1{{letter-spacing:0}}
 .band{{position:absolute;left:0;right:0;bottom:0;height:14px;background:linear-gradient(90deg,#8C6A1E,#C9A24B 35%,#E4C77F 60%,#C9A24B)}}
 </style></head><body><div class="glow"></div>
-<img class="logo" src="{logo_uri}" alt=""><div class="l"><div class="kick">{html.escape(kicker)}</div><h1 id="t">{title}</h1><p id="d">{desc}</p></div>
+<img class="logo" src="{logo_uri}" alt=""><div class="l"{' dir="rtl" style="text-align:right"' if p["path"].startswith("/ar/") else ""}><div class="kick">{html.escape(kicker)}</div><h1 id="t">{title}</h1><p id="d">{desc}</p></div>
 <div class="card {ground}">{art_svg}</div>
 <div class="foot"><span><b>goldtallyinternational.com</b></span><span>{html.escape(note)}</span></div>
 <div class="band"></div>

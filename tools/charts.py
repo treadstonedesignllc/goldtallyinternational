@@ -81,8 +81,9 @@ def bajus_step_svg(w=1000, h=560, ink=False, font=1.0, labels=True):
         out.append(f'<text x="{L - 12}" y="{y + fs * 0.35:.1f}" text-anchor="end" font-size="{fs}" fill="{txt}">{g // 1000}k</text>')
         g += step
     # month ticks
-    for iso in ("2026-11-01", "2026-12-01"):
-        t = datetime.strptime(iso, "%Y-%m-%d")
+    t = datetime(t0.year, t0.month, 1)
+    while t < end:  # every month start in the record (A14, 13 Dec: the record now starts 31 Jul)
+        t = datetime(t.year + (t.month == 12), t.month % 12 + 1, 1)
         if t0 < t < end:
             x = X(t)
             out.append(f'<line x1="{x:.1f}" x2="{x:.1f}" y1="{T}" y2="{T + ph}" stroke="{grid}" stroke-width="1.5" stroke-dasharray="4 6"/>')
@@ -96,9 +97,14 @@ def bajus_step_svg(w=1000, h=560, ink=False, font=1.0, labels=True):
         hi = next(r for r in rows if r[1] == s["high"])
         lo = next(r for r in rows if r[1] == s["low"])
         last = rows[-1]
-        for (t, v, iso), name, dy, anchor in ((hi, "High", -40, "start"), (lo, "Low", 34, "left"), (last, "Latest", -40, "end")):
+        for (t, v, iso), name, dy, anchor in ((hi, "High", -40, "start"), (lo, "Low", 6, "left"), (last, "Latest", 44, "end")):
             x, y = X(t), Y(v)
             out.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{7 * font:.1f}" fill="{strong}" stroke="{line}" stroke-width="3"/>')
+            if name == "Latest":  # sit above every step the label spans, so the line never crosses it
+                lw = fs * 1.1 * 0.62 * len(f"{name} {tk(v)}")
+                top = min([Y(r[1]) for i, r in enumerate(rows)
+                           if X(rows[i + 1][0] if i + 1 < len(rows) else end) >= X(end) - 4 - lw] + [y])
+                dy = (top - y) / font - fs * 1.6 / font
             tx = x + 12 if anchor == "start" else (x - 14 if anchor == "left" else X(end) - 4)
             anchor = "end" if anchor == "left" else anchor
             out.append(f'<text x="{tx:.1f}" y="{y + dy * font:.1f}" text-anchor="{anchor}" font-size="{fs * 1.1:.1f}" font-weight="700" fill="{strong}">{name} {tk(v)}</text>')
