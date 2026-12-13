@@ -106,3 +106,21 @@ Baseline to beat on 17 Dec (same sources then):
 | Pinterest followers / pins | 0 / 1 |
 | Bing clicks | 0 |
 Report to the owner on 17 Dec at the 2 PM session: each measure then vs now, what worked, what did not, what comes next.
+
+### Judged 2026-12-13 (morning review)
+- D11 backlog to 27: met on 12 Dec (16 to 30 after A13's first run on its new prompt); 26 now after 7 builds, before A13's 07:47 run. Kept; judge again 14 Dec.
+- D27 orders cut to one set: worked. A40 marked all six items done with evidence in three runs. Closed; 12 Dec orders archived.
+- D28/D33 A07 and A08 prompts: checked in the scheduled tasks list. A07 (updated 12 Dec) uses Chrome or repo data and forbids site:; A08 (updated 12 Dec) measures from repo data. Closed; first proof is A07's 17:19 run today.
+- D29 fetch refusals: A40's table exists; refusals are now named per site (PROVENANCE_REQUIRED on typed URLs, a few news sites refused). Search-then-open works for most sources. Closed; no owner action can fix it.
+- D7 seven reels a day: kept. 12 Dec 7 of 7 in Drive (01 to 07, each mp4 about 6.4 MB plus caption doc, no NOTE docs).
+- D1 real data: API still 403 at 23:59Z 12 Dec (day 7). No new Search Console figures since the 12 Dec 2 PM snapshot (data to 10 Dec).
+- All 30 enabled Gold Tally scheduled tasks: last run succeeded; none failed or stale.
+
+## 2026-12-13 (morning review)
+| # | Decision | Why | Measure | Judge on |
+|---|---|---|---|---|
+| 38 | YouTube Short descriptions link to each reel's own story page with utm_source=youtube (tools/post_reels.py; was the home page) | A42 asked: per-reel links show which story sends visitors | Visits with utm_source=youtube per utm_campaign | 20 Dec |
+| 39 | Studio order fixed to draft, storyboard, voice, check: A37 to 17:27, A38 to 18:37 Dhaka (drafted, refused in the scheduled run; ops/drafts/ceo-schedule-changes-2026-12-13.md) | A38 voiced drafts after A39 passed them; storyboards came after morning builds | Applied at 2 PM; 14 Dec reels built from drafts that were voiced and checked | 14 Dec |
+| 40 | A29 gets a Sunday run for the silver P1 (drafted, same file) | Silver hub plus 8 pages due 20 Dec, 3 runs left | Silver pages built by 20 Dec | 20 Dec |
+| 41 | A05 stops live-site fetches, checks repo, data freshness and GitHub Actions runs instead (drafted, same file) | Every live URL refused on 12 Dec; decision 34 | A05 status with no live fetch attempts | 15 Dec |
+- 2026-12-13 morning brief: see Drive folder "Gold Tally CEO Briefs".

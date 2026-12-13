@@ -89,7 +89,8 @@ def texts(nn):
     if "#goldtally" not in tags:
         tags.append("#goldtally")
     cap = s["caption"].strip()
-    yt = f"{cap}\n\nLive gold price in your currency: {SITE}\n\n{' '.join(tags)}"
+    ytlink = (s.get("link") or SITE).replace("utm_source=instagram", "utm_source=youtube")
+    yt = f"{cap}\n\nMore on this story and today's gold price: {ytlink}\n\n{' '.join(tags)}"
     ig = f"{cap}\n\nLive gold price in your currency: link in bio.\n\n{' '.join(tags)}"
     link = s.get("link") or SITE
     link = link.replace("utm_source=instagram", "utm_source=pinterest") if "utm_source=" in link else link + ("&" if "?" in link else "?") + "utm_source=pinterest&utm_medium=social&utm_campaign=tally-reels"
