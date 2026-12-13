@@ -26,4 +26,4 @@
 - The golden record leaving our solar system (29.json, delivered 2026-12-12 slot 5)
 - The king who paid a room full of gold (30.json, delivered 2026-12-12 slot 6)
 - The 100 kilo gold coin stolen with a wheelbarrow (31.json, delivered 2026-12-12 slot 7)
-- IN PROGRESS 2026-12-13 slot 1: The word hallmark comes from a real hall
+- The word hallmark comes from a real hall (32.json, delivered 2026-12-13 slot 1)
