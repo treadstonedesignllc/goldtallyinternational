@@ -131,7 +131,7 @@ CUR_PAGES = [
       ("Does the BAJUS rate include VAT?", "Yes. Since 18 June 2026 BAJUS gold rates include VAT, which is a fixed Tk 2,500 per vori. Making charges are extra."),
       ("How many grams is 1 bhori?", "11.664 grams, the same as one tola."),
       ("Why is gold more expensive in Bangladesh than in India or Dubai?", "Mainly because almost no gold is imported commercially. Bangladesh Bank licensed 18 entities, including a bank, to import gold in November 2019, but <a href='https://bdnews24.com/business/z0ac0ea9n4' rel='noopener' target='_blank'>bdnews24 (22 October 2026)</a> reports that legal imports have all but dried up and that most legally arriving gold comes with passengers under the baggage rules, which allow about 10 bhori (117 g) per traveller on payment of a duty per bhori. The price then builds in two steps: the Bangladesh Poddar Samity, the wholesale traders in Tanti Bazar, Old Dhaka, fixes a daily price for pure gold, and BAJUS sets the retail rate from it with a margin for jewellers (<a href='https://en.prothomalo.com/business/xpmgwf0gq0' rel='noopener' target='_blank'>Prothom Alo, 24 October 2025</a>). VAT, now a fixed Tk 2,500 per vori inside the BAJUS rate, and making charges come on top of the world price. Compare the BAJUS rate with the live board on this page to see the gap on any day.")]),
-    ("cad", "CAD", "Canadian dollars", "Gold price in Canada today: per gram and ounce in CAD", "Gold price in Canada today",
+    ("cad", "CAD", "Canadian dollars", "Gold Price Today in Canada: 24K to 10K per Gram in CAD", "Gold price in Canada today: per gram (24K, 14K, 10K) and ounce in CAD",
      "Gold per ounce, gram and kilo in Canadian dollars, from 24K to 10K, with history.",
      ["<strong>The gold price in Canada is the world spot price converted to Canadian dollars: there is no separate national gold rate.</strong> Canadian banks and dealers quote per troy ounce and per gram, and sell coins and bars at a premium above spot. Jewellery is sold mostly in 10K, 14K and 18K.",
       "The best known Canadian bullion coin is the Royal Canadian Mint's Gold Maple Leaf. The 1 oz coin is 99.99% pure gold, weighs 31.11 g, is 30 mm across and has a face value of $50 (<a href='https://www.mint.ca/en/shop/coins/2025/2025-gml-1-oz-9999-pure-gold-coin-bullion' rel='noopener' target='_blank'>Royal Canadian Mint</a>). The face value is legal tender value only; the coin trades on its gold content.",
@@ -838,7 +838,7 @@ NAT_DESC = {
     "pkr": "Gold rate in Pakistan today: the dated sarafa association rate per tola, 10 grams and gram for 24K and 22K, with sales tax, karat maths and the live price.",
     "npr": "Gold price in Nepal today: the FENEGOSIDA rate per tola for fine and tejabi gold, with customs duty, bank import rules and the live world price in rupees.",
     "try": "Gold rate today in Turkey: gram altın (24 ayar) and 22 ayar per gram in lira, dated, with the gold in a çeyrek, Darphane coin weights and VAT rules.",
-    "cad": "Gold price in Canada today: live price per gram and ounce in Canadian dollars from 24K to 10K, with GST/HST rules, quality marks and the Gold Maple Leaf.",
+    "cad": "Gold price in Canada today per gram and ounce in Canadian dollars for 24K, 18K, 14K and 10K, dated, with GST/HST rules, quality marks and the Maple Leaf.",
     "gbp": "Gold price today in the UK per gram in pounds for 24ct, 22ct, 18ct and 9ct, dated, with the LBMA price, VAT on jewellery and bullion, and UK hallmarks.",
     "zar": "Gold price in South Africa today per gram and ounce in rand for 24K, 22K, 18ct and 9ct, dated, with the Krugerrand, VAT rules on gold and a price graph.",
     "aud": "Gold price in Australia today per gram and ounce in AUD for 24K, 18ct and 9ct, dated, with GST rules for bullion, jewellery and coins and a price graph.",
@@ -1091,6 +1091,22 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
                  f"At the last reported price ({d}), the gold value was {m(ref_karat_g(24))} per gram of 24K, {m(ref_karat_g(22))} of 22K, {m(ref_karat_g(18))} of 18ct, "
                  f"{m(ref_karat_g(14))} of 14ct and {m(ref_karat_g(9))} of 9ct, and {m(REF['oz'])} per troy ounce of pure gold. These are spot-based figures. Dealers sell above them and buy back below them. "
                  "The board on this page shows the live figure.")] + faqs
+        fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
+    if slug == "cad" and ref_has("CAD"):
+        # Answer-first dated lede for "gold price today Canada" per gram by karat (A41, 13 Dec, most impressions without a row, queue row 63)
+        d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+        m = lambda v: money_ref(v, "CAD")
+        lede = (f"<strong>Gold price today in Canada: at the last reported price ({d}), one troy ounce of pure gold was {m(REF['oz'])}, "
+                f"24K gold {m(ref_karat_g(24))} per gram, 18K {m(ref_karat_g(18))}, 14K {m(ref_karat_g(14))} and 10K {m(ref_karat_g(10))}, the gold value before sales tax and the dealer's margin.</strong> "
+                "The board below updates live with the time of each price, per gram, ounce and kilo. Bars and government coins of 99.5% or finer are generally exempt from GST/HST; jewellery is taxed at the provincial rate. "
+                "Canadian jewellery is mostly 10K, 14K or 18K: see the <a href='/gold-price/10k/'>10K gold price</a> and the <a href='/gold-price/14k/'>14K gold price</a> in other currencies, or <a href='/guides/how-to-buy-gold-in-canada/'>how to buy gold in Canada</a>.")
+        faqs = [("What is the gold price per gram in Canada today?",
+                 f"At the last reported price ({d}), the gold value was {m(ref_karat_g(24))} per gram of 24K, {m(ref_karat_g(22))} of 22K, {m(ref_karat_g(18))} of 18K, "
+                 f"{m(ref_karat_g(14))} of 14K and {m(ref_karat_g(10))} of 10K, and {m(REF['oz'])} per troy ounce of pure gold. These are spot-based figures before GST/HST. Dealers sell above them and buy back below them. "
+                 "The board on this page shows the live figure."),
+                ("How much gold is in a 1 oz Gold Maple Leaf?",
+                 f"One troy ounce (31.11 g) of 99.99% pure gold, so its gold value is the ounce price: {m(REF['oz'])} at the last reported price ({d}). "
+                 "The $50 face value is its legal tender value only. Dealers sell the coin at a premium above its gold value and buy it back below the selling price. It meets the CRA purity test for GST/HST exempt precious metal.")] + [f for f in faqs if f[0] != "How pure is a Gold Maple Leaf coin?"]
         fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     if slug == "zar" and ref_has("ZAR"):
         # Answer-first dated lede for "gold price today South Africa" per gram by karat (A41, 12 Dec, most-impressions page, queue row 55)
