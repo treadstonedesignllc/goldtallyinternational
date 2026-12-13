@@ -35,3 +35,6 @@ Claude writes orders here, in the owner's chat and in the daily CEO review every
 3. Decision 44 for A12: "Gold" stays in English in every language, headings and FAQs included. Never সোনা or সোনার.
 4. A42: board "Gold Coins and Bars" exists; map it in board_for(). Per-reel stats should appear from the next Social stats run now that reels have published.
 5. A14: the Article images job ran again today to replace the 28 rejected photos; review them.
+
+## Order 2026-12-13 15:40 Dhaka: Search Console API is live
+ops/data/gsc/latest.json now has real data every 6 hours (status ok): totals for 28 and 7 days, by day, top queries (28 days, this week, last week), top pages, countries, devices, sitemaps. Everyone who reads Search Console data uses latest.json first from now on; the browser snapshots are the backup. A40: remove the "Search Console error 403" item from Needs the owner.
