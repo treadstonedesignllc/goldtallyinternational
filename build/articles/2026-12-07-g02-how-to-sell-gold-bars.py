@@ -10,10 +10,42 @@ _sb_steps = [
     ("Complete the sale with a record", "Show identification, take payment by bank transfer, and keep the buyer's invoice with your purchase records."),
 ]
 
-guide("how-to-sell-gold-bars", "How to sell a gold bar: buyers, checks and paperwork", "Selling gold bars",
-      "How to sell a gold bar for a fair price: what buyers check, why the refiner and sealed card matter, how to compare quotes and which papers to keep.",
+
+def _sb_dated():
+    """Dated gold value of common bar sizes (A41, queue row 74) from the reference spot price and the dated exchange-rate
+    snapshot; plain fallback without them. Gold value of 999.9 fine bars only, before any dealer margin."""
+    from registry import REF, REF_FX, ref_has, money_ref, OZT_G
+    if not REF:
+        return ('<p>For today\'s gold value of a bar, multiply its weight in grams by its fineness and by the live <a href="/gold-price/24k/">24K gold price</a> '
+                'per gram, or use the <a href="/tools/gold-value-calculator/">gold value calculator</a>.</p>')
+    when = REF["updated"].strftime("%d %B %Y").lstrip("0")
+    g = REF["oz"] / OZT_G * 0.9999
+    bars = [("1 oz bar", OZT_G), ("100 g bar", 100.0), ("10 tola bar", 116.638), ("1 kg bar", 1000.0)]
+    curs = [c for c in ("USD", "GBP", "EUR", "AUD", "CAD") if ref_has(c)]
+    rows = [[n] + [money_ref(g * w, c, 0) for c in curs] for n, w in bars]
+    fx = f" and exchange rates of {REF_FX['updated'].strftime('%d %B %Y').lstrip('0')}" if REF_FX and len(curs) > 1 else ""
+    return (f'<p>At the last reported spot price of {money_ref(REF["oz"], "USD", 0)} an ounce ({when}), the gold in a 100 g bar of 999.9 fine gold was worth '
+            f'{money_ref(g * 100, "USD", 0)} and the gold in a 1 kg bar {money_ref(g * 1000, "USD", 0)}. Gold value of 999.9 fine bars at that spot price' + fx
+            + ', before any dealer margin:</p>'
+            + tbl(["Bar"] + [f"Gold value ({c})" for c in curs], rows, "Gold value of common bar sizes at the dated spot price")
+            + '<p>Bullion dealers usually offer a little below these figures. For the live figure, see the <a href="/gold-price/24k/">24K gold price today</a>.</p>')
+
+
+def _sb_faq_kg():
+    from registry import REF, money_ref, OZT_G
+    base = ("A 1 kg bar of 999.9 fine gold contains 999.9 g of pure gold (32.15 troy ounces), so its gold value is 999.9 times the price of a gram of pure gold. "
+            "Dealers usually offer a little below that value, and may test a kilobar before paying.")
+    if not REF:
+        return base
+    when = REF["updated"].strftime("%d %B %Y").lstrip("0")
+    return base + f" At the spot price of {when} the gold in a 1 kg bar was worth about {money_ref(REF['oz'] / OZT_G * 999.9, 'USD', 0)}."
+
+
+guide("how-to-sell-gold-bars", "How to Sell Gold Bars: Best Buyers and How Much You Get", "Selling gold bars",
+      "How to sell gold bars: today's gold value of a 1 oz, 100 g and 1 kg bar, which buyers pay closest to spot, what they test and the papers to keep.",
       "tola", 8, EX + f'''
 <p><strong>To sell a gold bar, work out the value of its gold from the weight and fineness, then ask several bullion dealers or the refiner for a written buy price, and keep the bar in its sealed card until you agree a deal.</strong> Bars from well known refiners with matching paperwork are the easiest to sell and usually get offers closest to spot. Unbranded or damaged bars may need testing first, which takes time and can cost money.</p>
+{_sb_dated()}
 
 <h2>Step by step</h2>
 <ol>{"".join(f"<li><strong>{a}.</strong> {b}</li>" for a, b in _sb_steps)}</ol>
@@ -46,11 +78,12 @@ guide("how-to-sell-gold-bars", "How to sell a gold bar: buyers, checks and paper
 <p>Gold bars are usually treated as an asset for tax purposes. In the United Kingdom, gold bars are subject to capital gains tax, unlike UK legal tender coins, and the Royal Mint gives the rates as 18% for basic rate taxpayers and 24% for higher rate taxpayers on gains above the annual exempt amount. Rules differ by country, so keep both invoices and confirm the current rules with your tax authority. Our guides set out the rules for selling gold in <a href="/guides/how-to-pay-tax-on-selling-gold-in-the-uk/">the UK</a>, <a href="/guides/how-to-pay-tax-on-selling-gold-in-the-us/">the US</a> and <a href="/guides/how-to-pay-tax-on-selling-gold-in-india/">India</a>.</p>
 
 <h2>Selling a bar by post</h2>
-<p>If you post a bar to a dealer, lock the price in writing first, use the dealer's insured shipping or your own insured service for the full value, photograph the bar and card, and keep proof of posting. For general selling checks, read <a href="/guides/how-to-sell-gold-safely/">how to sell gold safely</a>.</p>''',
-      faqs=[("Where can I sell a gold bar?", "Bullion dealers, the refiner that made it if it buys back, and some banks. Jewellers and pawnbrokers also buy bars but may offer less. Compare written quotes against the gold value."),
+<p>If you post a bar to a dealer, lock the price in writing first, use the dealer's insured shipping or your own insured service for the full value, photograph the bar and card, and keep proof of posting. For general selling checks, read <a href="/guides/how-to-sell-gold-safely/">how to sell gold safely</a>, and see <a href="/guides/gold-premium-over-spot/">gold premium over spot</a> for why buy and sell prices differ.</p>''',
+      faqs=[("How much is a 1 kg gold bar worth?", _sb_faq_kg()),
+            ("Where can I sell a gold bar?", "Bullion dealers, the refiner that made it if it buys back, and some banks. Jewellers and pawnbrokers also buy bars but may offer less. Compare written quotes against the gold value."),
             ("Will a dealer buy a gold bar without a certificate?", "Many will, but a bar without its card or invoice may need testing first, and the offer can be lower. Bars from well known refiners are easier to sell either way."),
             ("Should I open the sealed card before selling?", "No. A dealer may pay less for a bar whose tamper evident card has been opened, because the seal is part of how it checks the bar."),
             ("How much below spot do dealers pay for gold bars?", "It varies by dealer, bar size and refiner. Ask for written quotes and divide each by the gold value to compare them.")],
       tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/gold-unit-converter/", "Unit Converter"), ("/gold-price/24k/", "24K gold price today")],
       keyfigs=[("100 g bar, 999.9", "99.99 g gold"), ("10 tola bar", "116.638 g"), ("1 kg bar", "32.15 troy oz")],
-      howto=_sb_steps, date="2026-12-07", cat="howto")
+      howto=_sb_steps, date="2026-12-07", updated="2026-12-13", cat="howto")
