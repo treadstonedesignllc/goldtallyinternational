@@ -8,10 +8,53 @@ _sg_steps = [
     ("Keep the invoice and any assay card", "You will need them when you sell and to show what you bought."),
 ]
 
-guide("how-to-buy-gold-in-singapore", "How to buy gold in Singapore: GST, IPM and dealers", "Buying gold in Singapore",
-      "How to buy gold in Singapore: GST free investment gold (IPM), 9% GST on jewellery, dealer rules under the PSPM Act, where to buy and how to compare prices.",
+
+def _sg_when():
+    from registry import REF
+    return REF["updated"].strftime("%d %B %Y").lstrip("0") if REF else ""
+
+
+def _sg_ref_line():
+    """Dated answer-first gold value per gram in SGD (A41, queue row 78); empty without a reference price."""
+    from registry import REF, ref_has, money_ref, OZT_G
+    if not REF or not ref_has("SGD"):
+        return ""
+    pg = REF["oz"] / OZT_G
+    return (f'<p><strong>Gold value in Singapore dollars at the last reported spot price ({_sg_when()}): 999 gold {money_ref(pg * 0.999, "SGD")} per gram, '
+            f'916 gold {money_ref(pg * 0.916, "SGD")} per gram, and the gold in a 1 oz coin {money_ref(pg * OZT_G, "SGD", 0)}.</strong> '
+            'Shops sell above these figures and buy back below them. The <a href="/gold-price/sgd/">gold price in Singapore today</a> page shows the live rate.</p>')
+
+
+def _sg_karat_table():
+    """Dated value per gram of 999, 916, 750 and 585 gold in SGD; empty without a reference price."""
+    from registry import REF, ref_has, money_ref, OZT_G
+    if not REF or not ref_has("SGD"):
+        return ""
+    pg = REF["oz"] / OZT_G
+    rows = [["999 (24K)", "99.9%", money_ref(pg * 0.999, "SGD"), money_ref(pg * 0.999 * 10, "SGD", 0)],
+            ["916 (22K)", "91.6%", money_ref(pg * 0.916, "SGD"), money_ref(pg * 0.916 * 10, "SGD", 0)],
+            ["750 (18K)", "75.0%", money_ref(pg * 0.75, "SGD"), money_ref(pg * 0.75 * 10, "SGD", 0)],
+            ["585 (14K)", "58.5%", money_ref(pg * 0.585, "SGD"), money_ref(pg * 0.585 * 10, "SGD", 0)]]
+    return (f'<h2>Gold value per gram in Singapore by purity</h2>'
+            f'<p>The value of the gold alone, at the last reported spot price of {money_ref(REF["oz"], "USD", 0)} an ounce ({_sg_when()}) converted to Singapore dollars. '
+            'A jeweller\'s selling price adds a workmanship charge and 9% GST; a buy-back price is lower. The <a href="/gold-price/18k/">18K</a> and <a href="/gold-price/14k/">14K gold price</a> pages list the live figures in every currency.</p>'
+            + tbl(["Purity", "Gold content", "Per gram", "Per 10 g"], rows, f"Gold value per gram in SGD by purity on {_sg_when()}"))
+
+
+def _sg_faq_price():
+    from registry import REF, ref_has, money_ref, OZT_G
+    base = "Gold is priced per gram from the world spot price converted to Singapore dollars and multiplied by the purity: 99.9% for 999 gold, 91.6% for 916."
+    if not REF or not ref_has("SGD"):
+        return base + " See the gold price in Singapore dollars page for today's rate."
+    pg = REF["oz"] / OZT_G
+    return base + f" At the spot price of {_sg_when()}, 999 gold was worth about {money_ref(pg * 0.999, 'SGD')} per gram and 916 gold about {money_ref(pg * 0.916, 'SGD')} per gram, before any shop margin, workmanship charge or GST."
+
+
+guide("how-to-buy-gold-in-singapore", "How to Buy Gold in Singapore: Price Today, GST and Dealers", "Buying gold in Singapore",
+      "Buying gold in Singapore: today's value per gram of 999, 916, 18K and 14K gold in SGD, GST free investment gold, 9% GST on jewellery and dealer rules.",
       "mark", 9, live("SGD", "Singapore") + EX + f'''
 <p><strong>In Singapore, gold bars, wafers and qualifying coins of at least 99.5% purity count as investment precious metals (IPM) and have been exempt from GST since 1 October 2012.</strong> Gold jewellery, including 916 pieces, does not qualify and carries GST at 9%. You can buy from banks, dealers registered with the Ministry of Law, and jewellers, or hold a gold fund listed on SGX through a broker.</p>
+{_sg_ref_line()}
 
 <h2>Step by step</h2>
 <ol>{"".join(f"<li><strong>{a}.</strong> {b}</li>" for a, b in _sg_steps)}</ol>
@@ -52,6 +95,8 @@ guide("how-to-buy-gold-in-singapore", "How to buy gold in Singapore: GST, IPM an
 <p>916 gold is 22 karat: 91.6% pure gold. 999 gold is 24 karat, at least 99.9% pure. These standard purity figures are listed on our <a href="/guides/gold-facts-and-figures/">gold facts and figures</a> page, and <a href="/guides/what-is-916-gold/">what is 916 gold</a> explains the alloy. Jewellery is not IPM, so the price normally includes the gold value, a workmanship charge and 9% GST. Ask for a receipt that states the purity, weight and each charge.</p>
 <p>At our example price, 10 g of 916 gold contains gold worth {money(10 * g(22, "SGD"), "SGD")}. If a jeweller adds a workmanship charge of S$150, the price before GST is {money(10 * g(22, "SGD") + 150, "SGD")}, and with 9% GST the total is {money((10 * g(22, "SGD") + 150) * 1.09, "SGD")}. Our <a href="/tools/jewellery-price-calculator/">jewellery price calculator</a> runs the same sum with today's rate.</p>
 
+{_sg_karat_table()}
+
 <h2>Comparing prices</h2>
 <p>A 1 oz bullion coin contains 31.1035 g of pure gold, worth {money(OZT * g(24, "SGD"), "SGD")} at our example price. If a dealer asks {money(OZT * g(24, "SGD") * 1.04, "SGD")}, the premium is 4%. Because qualifying coins and bars are GST exempt, there is no GST to add on top. Compare sellers on the premium and on their buy back price, since the gap between the two is your round trip cost. Our guide to the <a href="/guides/gold-premium-over-spot/">premium over spot</a> shows the method, and the <a href="/gold-price/sgd/">gold price in Singapore dollars</a> page gives today's rate per gram and ounce.</p>
 {tbl(["Item", "Pure gold", "Gold value at our example price"], [
@@ -64,11 +109,12 @@ guide("how-to-buy-gold-in-singapore", "How to buy gold in Singapore: GST, IPM an
 
 <h2>Storage and safety</h2>
 <p>Bars and coins kept at home need a safe and suitable insurance, while bank and dealer storage comes with fees and terms you should read. Our guide to <a href="/guides/how-to-store-gold-safely/">storing gold safely</a> covers the options, and <a href="/guides/how-to-spot-fake-gold-bars/">how to spot fake gold bars</a> lists the checks to make on delivery. For decisions about how much to hold, speak to a licensed financial adviser.</p>''',
-      faqs=[("Is there GST on gold in Singapore?", "Investment precious metals, meaning gold bars, wafers and listed coins of at least 99.5% purity from approved refiners, have been exempt from GST since 1 October 2012. Jewellery and other gold that does not qualify carries GST at 9%."),
+      faqs=[("What is the gold price per gram in Singapore today?", _sg_faq_price()),
+            ("Is there GST on gold in Singapore?", "Investment precious metals, meaning gold bars, wafers and listed coins of at least 99.5% purity from approved refiners, have been exempt from GST since 1 October 2012. Jewellery and other gold that does not qualify carries GST at 9%."),
             ("Is 916 gold jewellery GST free in Singapore?", "No. IRAS lists jewellery as an example of gold that is not an investment precious metal, so GST at 9% applies when it is sold by a GST registered business."),
             ("Do gold dealers in Singapore need a licence?", "Dealers in precious stones and precious metals must register with the Ministry of Law under the PSPM Act unless they are exempt, such as pawnbrokers and firms regulated by the Monetary Authority of Singapore."),
             ("Can I pay cash for gold in Singapore?", "Yes, but a regulated dealer must file a cash transaction report when it receives more than S$20,000 in cash or cash equivalent from a customer, including several same day sales to that customer."),
             ("How much gold can I bring into Singapore?", "According to Singapore Customs, investment precious metals for personal use up to 0.5 kg need no permit. Above 0.5 kg a GST relief permit is needed. Check the current rules before travel.")],
       tools=[("/gold-price/sgd/", "Gold price in Singapore dollars"), ("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator")],
       keyfigs=[("IPM minimum gold purity", "99.5%"), ("GST on jewellery", "9%"), ("Cash report threshold", "Above S$20,000")],
-      howto=_sg_steps, date="2026-12-08", cat="howto")
+      howto=_sg_steps, date="2026-12-08", updated="2026-12-13", cat="howto")
