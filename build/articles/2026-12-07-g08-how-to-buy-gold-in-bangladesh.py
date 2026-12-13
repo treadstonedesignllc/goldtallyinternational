@@ -33,7 +33,15 @@ guide("how-to-buy-gold-in-bangladesh", "How to buy gold in Bangladesh: BAJUS rat
 <p>For the current figure in taka, see the <a href="/gold-price/bdt/">gold price in Bangladesh</a> page. City pages cover the <a href="/guides/gold-rate-in-dhaka-today/">gold price in Dhaka</a> and the <a href="/guides/gold-rate-in-chattogram-today/">gold price in Chattogram</a>. If you buy gold abroad and bring it home, check the <a href="/guides/bringing-gold-to-bangladesh/">gold allowance at Bangladesh airports</a> before you travel.</p>
 
 <h2>VAT on gold: the June 2026 change</h2>
-<p>Until June 2026, buyers paid 5% VAT on top of the BAJUS price. The revised Finance Bill passed in June 2026 replaced this with a fixed VAT of Tk 2,500 per vori on gold. From 18 June 2026, BAJUS began announcing gold prices with VAT already included, and jewellers may not collect VAT separately on gold. Silver kept a percentage VAT. Tax rules can change with each budget, so confirm the current treatment with the National Board of Revenue.</p>
+<p>Until June 2026, buyers paid 5% VAT on top of the BAJUS price. The budget for 2026 to 2027 replaced this with a fixed VAT per vori. From 18 June 2026, BAJUS began announcing gold prices with VAT already included, and UNB reported that jewellers may not collect VAT separately from customers on gold. Making charges still vary by design. The revised Finance Bill, passed by parliament at the end of June 2026, set these fixed amounts:</p>
+{tbl(["Tax", "Rate in the Finance Act, 2026", "What it means for a buyer or seller"], [
+    ["VAT on gold and gold jewellery", "Tk 2,500 per vori (bhori), replacing 5%", "Already inside the BAJUS price; not added again on the bill"],
+    ["VAT on silver and silver jewellery", "Tk 100 per vori, replacing 5%", "Ask whether the silver price you are quoted includes it"],
+    ["VAT on platinum", "Tk 2,500 per vori", "Same fixed amount as gold"],
+    ["Withholding tax on purchases", "0.5% on purchases of gold, silver, their jewellery, precious stones and platinum", "Ask the jeweller whether it applies to your bill"],
+    ["Capital gains tax", "Gold and jewellery not held as business stock are now capital assets; The Daily Star reported a 5% rate in the final bill, down from a proposed 15%", "A gain when you sell may be taxable; keep the purchase receipt as proof of cost"],
+], "Taxes on gold in Bangladesh under the Finance Act, 2026")}
+<p>Sources: The Daily Star (30 June 2026) and PwC Bangladesh's summary of the Finance Act, 2026 for the fixed VAT, withholding and capital asset rules; UNB (18 June 2026) for the first VAT inclusive BAJUS price. Tax rules can change with each budget, so confirm the current treatment with the National Board of Revenue or a tax adviser.</p>
 
 <h2>Vori, ana and grams</h2>
 <p>One vori is 11.664 g and is divided into 16 ana. The table converts common weights and shows the value of 22K gold at our example price. It shows the method only; Bangladeshi retail prices follow the BAJUS rate, not this example.</p>
@@ -54,7 +62,12 @@ guide("how-to-buy-gold-in-bangladesh", "How to buy gold in Bangladesh: BAJUS rat
       faqs=[("Who sets the gold price in Bangladesh?", "The Bangladesh Jewellers Association (BAJUS) announces gold prices per vori for 22K, 21K, 18K and traditional gold, and revises them often."),
             ("Is VAT included in the BAJUS gold price?", "Yes. Since 18 June 2026, BAJUS prices for gold include VAT, which is a fixed Tk 2,500 per vori. Jewellers may not add VAT on gold separately. Making charges are extra."),
             ("How many grams is 1 vori of gold?", "One vori (bhori) is 11.664 g, and it is divided into 16 ana."),
+            ("Do I pay tax when I sell gold in Bangladesh?", "Possibly. The Finance Act, 2026 added gold and jewellery not held as business stock to the definition of a capital asset, and The Daily Star reported that the final bill set capital gains tax on them at 5%. Keep your purchase receipt to show what you paid, and confirm with the National Board of Revenue or a tax adviser."),
             ("What is traditional gold in Bangladesh?", "Traditional gold is a lower purity grade that BAJUS prices below 18K. Ask the shop what purity it assigns and write it on your receipt.")],
       tools=[("/gold-price/bdt/", "Gold price in Bangladesh"), ("/my-gold/", "My Gold Vault"), ("/tools/gold-unit-converter/", "Unit Converter")],
       keyfigs=[("1 vori", "11.664 g"), ("VAT on gold", "Tk 2,500 per vori"), ("1 ana", "0.729 g")],
-      howto=_bd_steps, date="2026-12-07", updated="2026-12-11", cat="howto")
+      howto=_bd_steps, date="2026-12-07", updated="2026-12-14", cat="howto",
+      corrections=[("2026-12-14", "The VAT section said silver kept a percentage VAT. The Finance Act, 2026 set a fixed VAT of Tk 100 per vori on silver; the section now says so and adds the withholding and capital gains rules.")],
+      sources=[("The Daily Star: Govt fixes flat VAT on gold, diamonds, silver (30 June 2026)", "https://www.thedailystar.net/business/news/govt-fixes-flat-vat-gold-diamonds-silver-4212521"),
+               ("PwC Bangladesh: Finance Act, 2026, key amendments (fixed VAT per bhori, 0.5% withholding tax, capital asset definition)", "https://www.pwc.com/bd/en/assets/pdfs/budget/finance-act-2026-key-amendments.pdf"),
+               ("UNB: Gold ornament prices fall as BAJUS adopts new VAT inclusive pricing system (18 June 2026)", "https://unb.com.bd/category/Business/gold-ornament-prices-fall-as-bajus-adopts-new-vat-inclusive-pricing-system/188524")])

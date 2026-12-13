@@ -22,6 +22,7 @@ guide("how-to-declare-gold-at-customs", "How to declare gold at customs: a step 
     ["Bangladesh", "100 g of ornaments duty free once a year; one bar of up to 117 g a year with duty", "Declare on arrival; undeclared gold can be detained", '<a href="/guides/bringing-gold-to-bangladesh/">Bringing gold to Bangladesh</a>'],
     ["Pakistan", "Personal jewellery in reasonable quantity on the first visit of the year; no gram limit set", "Declaration on arrival and departure; a yes on the gold question sends you to the Red Channel", '<a href="/guides/bringing-gold-to-pakistan/">Bringing gold to Pakistan</a>'],
     ["United Arab Emirates", "No weight limit for personal gold; declare cash, precious metals and stones worth more than AED 60,000", "Online disclosure or the Afseh app; disclosure is free", '<a href="/guides/dubai-gold-customs-allowance/">Dubai gold customs allowance</a>'],
+    ["Philippines", "Goods worth PHP 10,000 or less pay no duty or tax; gold and silver goods must be marked with their actual fineness", "Customs Baggage Declaration Form handed to the examiner with your baggage", '<a href="#philippines">Philippines section below</a>'],
     ["United States", "Residents declare everything bought abroad; personal exemption of $200, $800 or $1,600", "CBP Form 6059B or the officer at the booth", "CBP, What to expect when you return (opened 11 December 2026)"],
     ["United Kingdom", "Goods allowance of £390 for most travellers; gold is not named separately", "Online from five days before arrival, the red channel or the red point phone", "GOV.UK, Travelling to the UK"],
     ["European Union", "Gold coins of at least 90% gold and bullion of at least 99.5% count as cash; declare €10,000 or more entering or leaving the EU", "The cash declaration of the member state you enter or leave", "Regulation (EU) 2018/1672, Annex I"],
@@ -57,6 +58,17 @@ guide("how-to-declare-gold-at-customs", "How to declare gold at customs: a step 
 <h2>United States: what returning residents declare</h2>
 <p>CBP Form 6059B asks US residents to declare all articles acquired abroad that they are bringing into the country. Visitors declare the value of all articles that will remain in the United States. The personal exemption is $200, $800 or $1,600 depending on the countries visited: $1,600 when returning from the US Virgin Islands, American Samoa or Guam, $800 from most other places, and $200 if you were abroad for less than 48 hours or used an exemption in the previous 30 days. Gifts bought abroad must be declared too. CBP's page on what to expect when you return was last modified on 23 August 2018, so confirm details with CBP.</p>
 
+<h2 id="philippines">Philippines: travellers and returning OFWs</h2>
+<p>The Bureau of Customs (BOC) says every traveller arriving in the Philippines hands a Customs Baggage Declaration Form to the customs examiner together with the baggage. Goods worth PHP 10,000 or less pay no duties and taxes (Customs Modernization and Tariff Act, Section 423). Anything dutiable that is not declared is charged duties and taxes plus a 30% surcharge on the total landed cost of the goods (Section 1404).</p>
+<p>Returning residents, including overseas Filipino workers (OFWs), can bring in personal and household goods duty and tax free up to a value that depends on how long they were abroad:</p>
+{tbl(["Time abroad", "Duty and tax free limit", "How often"], [
+    ["At least 10 years", "PHP 350,000", "Not used in the 10 years before arrival"],
+    ["5 to 10 years", "PHP 250,000", "Not used in the 5 years before arrival"],
+    ["Less than 5 years", "PHP 150,000", "Not used in the 6 months before arrival"],
+], "Philippine duty and tax free limits for returning residents, from the Bureau of Customs")}
+<p>The BOC lists conditions: the goods are for personal or household use, not in commercial quantities and not for sale, barter or hire, and they arrive within 60 days of the owner's return. The privilege excludes luxury items, vehicles, watercraft, aircraft and animals. Customs Memorandum Order 15-2017 adds that luxury items are excluded unless covered by a Certificate of Identification obtained before departure. The BOC pages do not name gold jewellery or say when a piece counts as a luxury item, so if you are bringing home jewellery bought in Saudi Arabia, the UAE or elsewhere, keep the invoices, declare it, and ask the BOC how it will be treated. A separate rule applies to every traveller: the Act prohibits importing goods made wholly or partly of gold, silver or other precious metals whose mark does not show the actual fineness. Jewellery stamped with its fineness, such as 916 or 875, shows it; an unmarked piece does not.</p>
+<p>To compare what you paid abroad with the price at home, see the <a href="/gold-price/php/">gold price in the Philippines</a> in pesos per gram, and our guide to <a href="/guides/how-to-buy-gold-in-the-philippines/">buying gold in the Philippines</a>.</p>
+
 <h2>Travelling out with your own gold</h2>
 <p>Declaring on the way out can matter as much as on the way in. Pakistan's baggage rules require a declaration on arrival and departure. The EU cash rule applies when you leave the EU as well as when you enter. If you carry valuable jewellery abroad and plan to bring it home, a departure record or certificate makes the return easier. Our guide to <a href="/guides/how-to-insure-gold/">insuring gold</a> explains travel cover, and <a href="/my-gold/">My Gold Vault</a> keeps a list of your pieces with weights and purity.</p>''',
       faqs=[("Do I need to declare gold jewellery at the airport?", "It depends on the country and the amount. Most countries let you bring personal jewellery within an allowance, and you must declare anything above it. US Customs and Border Protection tells travellers that if in doubt, they should declare it."),
@@ -66,7 +78,7 @@ guide("how-to-declare-gold-at-customs", "How to declare gold at customs: a step 
             ("Should I carry receipts for my gold when I travel?", "Yes. Invoices show the weight, karat and price customs uses to value dutiable gold, and they help prove that jewellery you take abroad was already yours.")],
       tools=[("/tools/dubai-vs-home-gold-price/", "Dubai vs Home price tool"), ("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/my-gold/", "My Gold Vault")],
       keyfigs=[("UAE disclosure", "Over AED 60,000"), ("EU cash rule", "€10,000"), ("US exemption", "$200 to $1,600")],
-      howto=_dec_steps, date="2026-12-11", cat="howto",
+      howto=_dec_steps, date="2026-12-11", updated="2026-12-14", cat="howto",
       sources=[("Government of India: Customs Baggage (Declaration and Processing) Regulations, 2026, Notification 15/2026-Customs (N.T.)", "https://www.indiabudget.gov.in/doc/cen/cus1526.pdf"),
                ("U.S. Customs and Border Protection: Form 6059B, customs declaration", "https://cbp.gov/sites/default/files/2024-07/cbp_form_6059b_english_0.pdf"),
                ("U.S. Customs and Border Protection: What to expect when you return", "https://www.cbp.gov/travel/us-citizens/know-before-you-go/what-expect-when-you-return"),
@@ -78,4 +90,7 @@ guide("how-to-declare-gold-at-customs", "How to declare gold at customs: a step 
                ("Regulation (EU) 2018/1672 on controls on cash entering or leaving the Union, Annex I", "https://legislation.gov.uk/eur/2018/1672/annexes/2018-10-23?view=plain"),
                ("UAE Government portal: Customs clearance", "https://u.ae/en/information-and-services/visiting-and-exploring-the-uae/Tourist-services-and-information/Customs-clearance"),
                ("ICP: travellers instructed to disclose cash amounts", "https://icp.gov.ae/en/media-center/identity-citizenship-customs-and-ports-security-instructs-travellers-to-disclose-cash-amounts"),
+               ("Bureau of Customs Philippines: Guidelines on arriving travelers (CMTA Sections 118, 423, 800 and 1404)", "https://customs.gov.ph/?p=40141"),
+               ("Bureau of Customs Philippines: Who are entitled to duty and tax free privileges", "https://customs.gov.ph/?p=10263"),
+               ("Bureau of Customs Philippines: CMO 15-2017, guidelines on CAO 06-2016 for returning residents and OFWs", "https://customs.gov.ph/wp-content/uploads/2023/01/cmo-15-2017-Guidelines-on-the-Implementation-of-CAO-06-2016.pdf"),
                ("Hong Kong Customs: Red and Green Channel System", "https://www.customs.gov.hk/en/service-enforcement-information/passenger-clearance/red-green-channel-system/index.html")])
