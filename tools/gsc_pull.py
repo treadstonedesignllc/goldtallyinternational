@@ -44,11 +44,14 @@ def query(start, end, dims, limit=100):
 today = now.date()
 try:
     by_day = query(today - dt.timedelta(days=35), today, ["date"], 100)
-    q28 = query(today - dt.timedelta(days=28), today, ["query"], 250)
-    q7 = query(today - dt.timedelta(days=7), today, ["query"], 250)
-    q7prev = query(today - dt.timedelta(days=14), today - dt.timedelta(days=8), ["query"], 250)
-    p28 = query(today - dt.timedelta(days=28), today, ["page"], 250)
-    countries = query(today - dt.timedelta(days=28), today, ["country"], 30)
+    # The API orders rows by clicks, then by name, so a 250-row request dropped the
+    # biggest zero-click queries (A07, 13 Dec). Fetch all rows, keep the top 250 by impressions.
+    top = lambda rows: sorted(rows, key=lambda r: (-r["impressions"], -r["clicks"]))[:250]
+    q28 = top(query(today - dt.timedelta(days=28), today, ["query"], 25000))
+    q7 = top(query(today - dt.timedelta(days=7), today, ["query"], 25000))
+    q7prev = top(query(today - dt.timedelta(days=14), today - dt.timedelta(days=8), ["query"], 25000))
+    p28 = top(query(today - dt.timedelta(days=28), today, ["page"], 25000))
+    countries = top(query(today - dt.timedelta(days=28), today, ["country"], 300))
     devices = query(today - dt.timedelta(days=28), today, ["device"], 5)
     sm = s.get(f"{base}/sitemaps", timeout=60)
     sitemaps = sm.json().get("sitemap", []) if sm.status_code == 200 else [{"error": sm.status_code}]

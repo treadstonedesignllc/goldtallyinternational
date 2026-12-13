@@ -45,43 +45,55 @@ Ordered by worldwide search demand, fit and winnability. Keyword map and owner p
 - [x] how-to-buy-gold-in-hong-kong | "how to buy gold in Hong Kong" | tael bars, CGSE, no sales tax, jewellery marks | tools: HKD page, Unit Converter
   Head-term rule (A31 2026-12-12): /gold-price/hkd/ owns "gold price today" for this country. No "price today" or "rate today" in title, H1, H2 or description; only a labelled example table, and link /gold-price/hkd/.
   Timing (A20 2026-12-10): Chinese New Year about 6 February 2027 (A18 calendar, confirm); publish in December.
+- [ ] how-to-buy-gold-in-brazil | "how to buy gold in Brazil" | gold as a financial asset (ativo financeiro) vs merchandise, the 1% IOF on the first sale under Lei 7.766/1989, DTVMs authorised by the Banco Central, B3 gold contract, jewellery receipts (nota fiscal), labelled BRL example table | tools: BRL page, Gold Value Calculator
+  Growth (A07 2026-12-13): Brazil is our largest country by impressions (1,031, 0 clicks); /gold-price/brl/ 755 impressions at 9.7; no Brazil guide. Opens the cluster around the page-one BRL page; head-term queries stay on /gold-price/brl/.
 - [ ] how-to-buy-gold-in-sri-lanka | "how to buy gold in Sri Lanka" | pawn (8 g), 22K, sovereigns, receipts | tools: LKR page, Unit Converter
   Held (A02 2026-12-12): opened sources cover only NGJA voluntary hallmarking and premises registration; no opened primary source yet for the pawn and sovereign units, buying receipts or current import duty. Retry with Central Bank of Sri Lanka and Customs pages.
   Priority (A20 2026-12-11): moved up on Search Console evidence (snapshot 10 Dec): /gold-price/lkr/ has 38 impressions and a click, "gold price graph in sri lanka" sits at position 6.9. Scope: the buying steps (shops, 22K and sovereigns, receipts, NGJA marks). /gold-price/lkr/ keeps the rate, the CBSL loan to value cap and pawning advances (A32 section, 11 Dec): one line and a link there, do not repeat them.
+  Growth (A07 2026-12-13): /gold-price/lkr/ is our top clicked page (2 clicks, 151 impressions); "gold price sri lanka" 1 click; "gold price graph in sri lanka" at 6.9 (11 Dec).
+- [ ] how-to-buy-gold-in-japan | "how to buy gold in Japan" | where people buy (refiners' retail shops, jewellers, banks), K24 and K18 marks and the Japan Mint hallmark, 10% consumption tax on purchase and its return on sale, ID checks and payment records on large sales with sources, receipts | tools: JPY page, Karat and Purity
+  Added (A20 2026-12-12): Search Console (full read, 28 days to 9 Dec): /gold-price/jpy/ 83 impressions at 20.7, "22k gold price in japan" at 12.2; Japan has no guide (A31 check, 12 Dec). Head-term rule: /gold-price/jpy/ owns "gold price today" for Japan. No "price today" or "rate today" in title, H1, H2 or description; only a labelled example table, and link /gold-price/jpy/. Cite the Japan Mint and the National Tax Agency.
+  Growth (A07 2026-12-13): /gold-price/jpy/ 232 impressions at 19.1; "22k gold price in japan" at 12.2; no Japan guide.
 - [ ] how-to-buy-gold-in-mexico | "how to buy gold in Mexico" | Centenario, Libertad, Banco de Mexico, banks | tools: MXN page
   Head-term rule (A31 2026-12-12): /gold-price/mxn/ owns "gold price today" for this country. No "price today" or "rate today" in title, H1, H2 or description; only a labelled example table, and link /gold-price/mxn/.
   Priority (A20 2026-12-12): moved up behind Sri Lanka on Search Console (full read, 28 days to 9 Dec): /gold-price/mxn/ 29 impressions at position 20.8 and ranks 9.0 for "gold price for today"; Mexico has no guide. Scope: where people buy (banks, Banco de México coin sales, dealers, jewellers), Centenario (37.5 g fine) and Libertad, receipts, and how buyback works; cite Banco de México.
-- [ ] how-to-buy-gold-in-japan | "how to buy gold in Japan" | where people buy (refiners' retail shops, jewellers, banks), K24 and K18 marks and the Japan Mint hallmark, 10% consumption tax on purchase and its return on sale, ID checks and payment records on large sales with sources, receipts | tools: JPY page, Karat and Purity
-  Added (A20 2026-12-12): Search Console (full read, 28 days to 9 Dec): /gold-price/jpy/ 83 impressions at 20.7, "22k gold price in japan" at 12.2; Japan has no guide (A31 check, 12 Dec). Head-term rule: /gold-price/jpy/ owns "gold price today" for Japan. No "price today" or "rate today" in title, H1, H2 or description; only a labelled example table, and link /gold-price/jpy/. Cite the Japan Mint and the National Tax Agency.
+  Growth (A07 2026-12-13): /gold-price/mxn/ 63 at 23.7, ranks at 9.0 for "gold price for today"; no Mexico guide.
+- [ ] how-to-store-gold-in-a-bank-locker | "bank locker gold" | rules, insurance gaps, records | tools: My Gold Vault
+  Growth (A07 2026-12-13): "where to store gold" 1 click (8 impressions); /guides/how-to-store-gold-safely/ 204 impressions, 1 click.
+- [ ] how-to-buy-gold-sovereigns | "buy gold sovereigns" | weights, dates, premiums, CGT status in UK | tools: GBP page
+  Growth (A07 2026-12-13): "1 sovereign gold price chennai" 2; UK 581 impressions (second country).
+- [ ] how-to-buy-gold-in-thailand | "how to buy gold in Thailand" | baht weight, 96.5% gold, Gold Traders Association price, shop buyback | tools: THB page, Unit Converter
+  Scope (A31 2026-12-10): baht weight conversions belong to thai-gold-baht-weight (CONTENT_PLAN.md); one line and a link here.
+  Growth (A07 2026-12-13): /gold-price/thb/ 1 click; "1 baht weight" 1.
+- [ ] how-to-choose-a-gold-chain | "how to choose a gold chain" | chain styles, weight, karat, clasp, price per gram (no product named) | tools: Jewellery Price, Gold Value
+  Growth (A07 2026-12-13): "14k gold chain price per gram" 4 at 8.5; 14K is our largest karat cluster.
+- [ ] how-to-buy-gold-in-new-zealand | "how to buy gold NZ" | GST exempt fine metal, dealers, storage | tools: NZD page
+  Growth (A07 2026-12-13): /gold-price/nzd/ 94 at 49.6; "14k gold price nz", "1 kg gold price nz", "1 ounce gold price nz".
+- [ ] how-to-buy-gold-in-nepal | "how to buy gold in Nepal" | tola rates set by FENEGOSIDA, import limits, hallmarking | tools: NPR page, Unit Converter
+  Growth (A07 2026-12-13): "1 gram gold price in nepal today" at 10; /gold-price/npr/ 44 at 52.5.
+- [ ] how-to-buy-gold-in-south-africa | "how to buy gold in South Africa" | Krugerrand, banks and dealers, VAT, exchange control pointers | tools: ZAR page
+  Growth (A07 2026-12-13): /gold-price/zar/ 104 at 47.1.
 - [ ] how-to-buy-gold-in-kuwait | "how to buy gold in Kuwait" | Mubarakiya, karats, hallmark control by the ministry, receipts | tools: KWD page
   Priority (A20 2026-12-13): moved up behind Japan. Google Trends country ranking for gold price searches, 1 Jan to 23 Nov 2026, as reported with Year in Search 2026 (Siasat and Hyderabad Mail, 11 Dec 2026): India, UAE, Qatar, Pakistan, Kuwait, Oman, Saudi Arabia, Singapore, Bangladesh, South Korea. Kuwait is fifth and has no guide. Head-term rule: /gold-price/kwd/ owns "gold price today" and "gold rate today" for Kuwait. No "price today" or "rate today" in title, H1, H2 or description; only a labelled example table, and link /gold-price/kwd/. Cite the Kuwait Ministry of Commerce and Industry for hallmark control.
   Scope (A18 2026-12-13): Filipino and other expats ask whether gold is cheaper in Kuwait than in Dubai (Arab Times 20 Mar 2025, no VAT in Kuwait). Only commercial pages confirm Kuwait has no VAT in force (taxinme.com, verified 31 Jul 2026); state the VAT status only from the Kuwait Ministry of Finance or an official gazette opened that run. No price comparison claims.
-- [ ] how-to-buy-gold-sovereigns | "buy gold sovereigns" | weights, dates, premiums, CGT status in UK | tools: GBP page
 - [ ] how-to-buy-krugerrands | "buy Krugerrand" | weight, 22K, premiums | tools: Gold Value
 - [ ] how-to-understand-gold-mining-stocks | "gold mining stocks vs gold" | how miners differ from bullion, costs, risks, funds (no advice) | tools: Gold price
 - [ ] how-to-understand-gold-futures | "how gold futures work" | contracts, margin, rolling, risks, who regulates | tools: Gold price
-- [ ] how-to-store-gold-in-a-bank-locker | "bank locker gold" | rules, insurance gaps, records | tools: My Gold Vault
 - [ ] how-to-buy-gold-in-indonesia | "how to buy gold in Indonesia" | Antam bars, Pegadaian, tax on purchase, certificates | tools: IDR page, Unit Converter
-- [ ] how-to-buy-gold-in-thailand | "how to buy gold in Thailand" | baht weight, 96.5% gold, Gold Traders Association price, shop buyback | tools: THB page, Unit Converter
-  Scope (A31 2026-12-10): baht weight conversions belong to thai-gold-baht-weight (CONTENT_PLAN.md); one line and a link here.
-- [ ] how-to-buy-gold-in-south-africa | "how to buy gold in South Africa" | Krugerrand, banks and dealers, VAT, exchange control pointers | tools: ZAR page
 - [ ] how-to-move-gold-when-relocating-abroad | "moving abroad with gold" | customs, shipping, insurance, records, local tax | tools: Dubai vs Home, My Gold Vault
   Cluster (A20 2026-12-10): "Travelling with gold"; link up to how-to-declare-gold-at-customs.
 - [ ] how-to-buy-gold-during-travel | "buying gold abroad" | receipts, VAT refunds, customs declarations | tools: Dubai vs Home
   Scope (A31 2026-12-09): a short checklist for buying abroad (receipts, marks, rate on the day) that links dubai-gold-vat-refund, how-to-declare-gold-at-customs and the bringing-gold-to pages; no full VAT or customs rules here.
 - [ ] how-to-buy-gold-in-kenya | "how to buy gold in Kenya" | licensed dealers, Mining Act rules, scams, testing | tools: KES page
 - [ ] how-to-buy-gold-in-ghana | "how to buy gold in Ghana" | GoldBod licensing, export rules, scams, testing | tools: Gold price
-- [ ] how-to-buy-gold-in-nepal | "how to buy gold in Nepal" | tola rates set by FENEGOSIDA, import limits, hallmarking | tools: NPR page, Unit Converter
 - [ ] how-to-buy-gold-in-switzerland | "buy gold in Switzerland" | refiners, VAT exempt investment gold, banks, storage | tools: CHF page
 - [ ] how-to-sell-gold-by-mail | "mail in gold buyers" | how mail in buyers work, insurance, offers, returns, reviews (no provider named) | tools: Gold Value
   Question (A18 2026-12-10): sellers ask why the buyer weighed their posted gold lighter (eBay UK community thread: 14 g of 9ct posted, 11.8 g reported, 14 g on reweighing elsewhere). Answer it: weigh and photograph before posting, keep the post office weight, check the return terms.
 - [ ] how-to-give-gold-as-a-gift | "gift tax on gold" | gift rules in India, UK and US with sources, records, receipts | tools: Gold Value
 - [ ] how-to-buy-gold-with-a-credit-card | "buy gold with credit card" | card surcharges, cash advance rules, fraud checks, receipts | tools: Gold Value
-- [ ] how-to-choose-a-gold-chain | "how to choose a gold chain" | chain styles, weight, karat, clasp, price per gram (no product named) | tools: Jewellery Price, Gold Value
 - [ ] how-to-choose-allocated-or-unallocated-gold | "allocated vs unallocated gold" | ownership, counterparty risk, fees, audits | tools: My Gold Vault
 - [ ] how-to-hold-gold-in-a-uk-pension | "gold in a SIPP" | HMRC rules on investment grade bullion, storage, costs | tools: GBP page
 - [ ] how-to-buy-gold-from-a-mint | "buy direct from mint" | Royal Mint, RCM, Perth Mint, US Mint programmes | tools: Gold Value
-- [ ] how-to-buy-gold-in-new-zealand | "how to buy gold NZ" | GST exempt fine metal, dealers, storage | tools: NZD page
 - [ ] how-to-buy-gold-in-ireland | "how to buy gold in Ireland" | VAT exempt investment gold, dealers, CGT | tools: EUR page
 - [ ] how-to-buy-gold-in-france | "acheter de l'or en France" (English guide) | dealers, Napoleon coin, tax on precious metals sales with source | tools: EUR page
 - [ ] how-to-ship-gold-safely | "how to ship gold" | insured couriers, postal rules on precious metals, packaging, declarations | tools: My Gold Vault

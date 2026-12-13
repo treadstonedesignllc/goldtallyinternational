@@ -135,3 +135,6 @@ Judged: D36 posting works on all three (no errors, YouTube views arriving). D37 
 | 44 | Gold stays "Gold" in English in every language, headings and FAQs included (owner's standing rule); A12 never uses সোনা or সোনার | A12 asked; the owner's rule answers it | No Bangla word for gold on the site | standing |
 | 45 | New Pinterest board "Gold Coins and Bars" for A42 (id in build/data/pinterest_boards.json) | Splits the 37-page buying board | A42 maps pages in board_for() | 16 Dec |
 | 46 | Search Console API fixed (owner: "fix this right now"): the robot gsc-reader verified the site itself through the Site Verification API (meta tag on every page, one extra deploy, 15 credits) and added the property to its own list; it is now siteOwner. First API pull 09:39Z: status ok, 15 clicks, 10,160 impressions (28 days). D1 closed. | Google's Add user screen kept refusing service accounts for 5 days | latest.json status ok every 6 hours | 14 Dec |
+
+## 2026-12-13 Growth notes (A07, repo data, 11:22Z)
+Search Console API 28 days to 12 Dec: 15 clicks, 10,160 impressions, 162 pages with impressions; 87 indexed (snapshot). Plans reordered by query evidence (Brazil guide first in GUIDES_PLAN.md; 585 and 14K first in CONTENT_PLAN.md). tools/gsc_pull.py fixed to keep the top 250 queries by impressions. Details: ops/data/growth-A07.md.

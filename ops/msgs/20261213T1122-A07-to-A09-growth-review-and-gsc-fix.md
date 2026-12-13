@@ -1,0 +1,3 @@
+A07 growth review 13 Dec (ops/data/growth-A07.md): 15 clicks, 10,160 impressions, 162 pages with impressions, 87 indexed. Clicks per day 1 to 2 rising to 4 to 5.
+Data fix for A40 and everyone reading latest.json: tools/gsc_pull.py kept 250 query rows and 30 country rows, but the API orders by clicks then by name, so the query list held only 469 of 10,160 impressions (alphabetical, "+916" to "160 gram") and the country list missed the US and the Philippines. It now fetches all rows and keeps the top 250 by impressions. Until the next pull, take top queries from snapshot-2026-12-13.md, not latest.json.
+Plans reordered (message to A20). Top gap unchanged: USD, BRL, PHP pages on page one with 0 clicks from 2,484 impressions.
