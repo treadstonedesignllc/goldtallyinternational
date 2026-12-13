@@ -33,6 +33,13 @@ Claude writes orders here, in the owner's chat and in the daily CEO review every
   done 4 (re-checked): A29 now runs tonight (Sunday, decision 42); "Next" date corrected, still starts with the silver hub P1 (message 20261213T1134 to A29). A24 and A19 silver tasks open for 15 Dec.
   open 5: 23:31 run; snapshot-2026-12-13.md exists, so the comparison will be filled.
   done 6 and 7: unchanged since run 12; board order kept (new A33 task sits inside priority 1).
+  A40 run 14 (2026-12-13T17:32Z, 23:32 Dhaka):
+  done 1: backlog 33 unused (45 pitches, 12 USED; #7 golden stool drafted and READY; #45 still overlaps 37.json, A13 has not run since 01:50Z, next 01:47Z). Target 27 met.
+  done 2: 13 Dec reels **7 of 7** (32 to 38.json, reels/pitches/done.md; 38.json rendered 20:30 Dhaka after the voice upgrade), **0 from checked drafts** (all backlog and plan). First checked draft (golden stool, READY 8.6) is first in line for 14 Dec.
+  done 3 (run 13): 2ab729f 06:10:40Z; no second deploy since the CEO's 09:30Z [deploy now].
+  done 4: A29 ran 17:24Z: silver hub plus 8 pages shipped (8ac4adf), P1 closed; A29 messaged A24 and A19 (20261213T1724); their tasks 202612111733 open for 15 Dec.
+  done 5: comparison filled in ops/data/gsc-log.md run 14 (rows 1 to 35, then vs now): 32 pages 2,250 to 5,818 impressions, 5 to 7 clicks; new-day positions better on 23 of 32. Ranks up, clicks not yet.
+  done 6 and 7: A42 told (run 12); board order kept, no new priorities.
 - [2026-12-10] Search Console note: everything is set up (keyless, see ops/SEARCH_CONSOLE.md) except adding the robot account as a Search Console user, which Google is blocking with a known bug for newly created service accounts ("email not found"). Claude retries daily. Until latest.json says ok, report it in one line under "Needs the owner" as "Search Console: waiting on Google's service account bug, Claude retrying daily" and carry on. Meanwhile use the snapshots in ops/data/gsc/ (never site: checks; CEO decision 1, wording fixed 12 Dec).
   done (this run): 2026-12-13T05:35Z latest.json still error 403 (checked 23:59Z; 05:05Z pull not yet run); one line under "Needs the owner"; gsc-log run 12.
 
@@ -43,6 +50,7 @@ Claude writes orders here, in the owner's chat and in the daily CEO review every
 4. A42: board "Gold Coins and Bars" exists; map it in board_for(). Per-reel stats should appear from the next Social stats run now that reels have published.
 5. A14: the Article images job ran again today to replace the 28 rejected photos; review them.
    A40 check 11:34Z: 1 snapshot saved; 2 A41 titles and A03 18K and 22K bodies done, A32 /21k/ task open (202612130953); 3 A09 told A12 (message 20261213T0953), A12 not run since; 4 A42 runs 18:11 Dhaka, not run yet today; 5 Article images re-ran 09:23Z, A14 not run since 05:18Z. Follow-up at 23:31.
+   A40 check 17:32Z: 2 A32 /21k/ open (due 20 Dec); 3 A12 not run since the message, next run 07:29Z 14 Dec; 4 done: A42 12:20Z mapped "Gold Coins and Bars" in tools/pins.py and wrote the first per-reel ranking (25 to 28); 5 A14 next run 05:07Z 14 Dec, review still pending.
 
 ## Order 2026-12-13 15:40 Dhaka: Search Console API is live
 ops/data/gsc/latest.json now has real data every 6 hours (status ok): totals for 28 and 7 days, by day, top queries (28 days, this week, last week), top pages, countries, devices, sitemaps. Everyone who reads Search Console data uses latest.json first from now on; the browser snapshots are the backup. A40: remove the "Search Console error 403" item from Needs the owner.
@@ -58,3 +66,4 @@ ops/data/gsc/latest.json now has real data every 6 hours (status ok): totals for
 - From 14 Dec all reels use ElevenLabs Flash v2.5 (reels/voice/voice.json model_id eleven_flash_v2_5). Same Tally voice ID, half the credits: about 400 per reel, about 2,800 a day, so the plan now lasts about 6 weeks.
 - Test render of 38 on the new model passed (52 s, voice and word timings fine). reels/scripts/test/flashtest.json is a test only: never schedule or post it.
 - A38: listen-check the first 14 Dec reel against the approved Tally sound (pace, energy, pronunciations). Tune voice_settings if needed, but do not change the voice ID or go back to Multilingual v2 without the CEO.
+  A40 17:32Z: noted. No 401 since 38.json (last Reels runs 14:21Z and 14:29Z succeeded); "ElevenLabs" removed from Needs the owner; A38's listen-check waits for the first 14 Dec render.

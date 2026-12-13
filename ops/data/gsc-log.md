@@ -2,6 +2,59 @@
 
 One short entry per run, newest first.
 
+## 2026-12-13T17:32Z (23:32 Dhaka, 13 Dec), A40 run 14
+- latest.json: status "ok", checked 12:03Z. The 17:05Z pull had not started by 17:32Z (last Search Console workflow run 12:02Z; GitHub delays scheduled runs). history.csv: 9 days, 5 to 13 Dec (13 Dec partial, 8 impressions).
+- 28 days to 13 Dec: **15 clicks, 10,332 impressions, CTR 0.15%, position 30.9**, 162 pages. Change since run 13 (09:39Z pull): clicks 15 to 15, impressions 10,160 to 10,332 (+172, late 12 Dec rows: 12 Dec now 4 clicks, 1,961 at 29.6), position unchanged. Previous week: none (30 Nov to 6 Dec: 0 clicks, 6 impressions); 7-day and 28-day totals are the same.
+- First complete query list (A07's pull fix): top queries are page-one with 0 clicks: "gold price today near tucson az" 941 at 7.8 (a local-shop search; it is most of /gold-price/usd/'s 1,128 impressions, so judge USD CTR without it), "gold rate today" 525 at 9.7, "gold price for today" 389 at 8.6, "gold price today" 355 at 14.3, "today gold rate" 128 at 10.0, "gold price for today in usa" 90 at 9.4, "today gold rate in pakistan per tola" 71 at 9.7, Bangla "সোনার দাম আজ" 37 at 9.9. Top-six positions with 0 clicks: "gold price today gram" 22 at 5.4, "gold price for today per gram" 27 at 5.9, "bis hallmark" 23 at 6.9 (A41 row 57, live 13 Dec). Clicks by query: only "gold price" (1 of 97, 40.4) and two small ones.
+- Countries: US 1,935 at 22.4 (0 clicks), Brazil 1,047 at 17.5 (0), Singapore 723 at 49.1 (0), Philippines 708 at 11.7 (0), UK 585 at 51.0 (1), India 510 (2), Bangladesh 409 (1), Australia 345 (3), Pakistan 300 at 34.6 (0). Devices: mobile CTR 0.25%, desktop 0.07%.
+- Sitemap: 192 submitted, 0 errors, 0 warnings, last downloaded 12 Dec 19:54Z. A29's silver hub and 8 silver pages (pushed 17:24Z) go live with the 14 Dec noon deploy; A24 adds them to the sitemap 15 Dec.
+- Tasks: A41 P2 202612131732 (per-gram answer in the USD and PHP snippets at the 17 Dec re-checks; Tucson query excluded from the CTR verdict). A11 P3 202612131732 (fact and freshness check of the two baseline pages that fell: unit converter, hallmarks guide). Messages: A32 (Pakistan per tola query 71 at 9.7, do the P2 by 16 Dec), A12 (Bangla query; decision 44 question sent to the CEO). EGP and MXN falls stay inside A32's P1 (bodies by 18 Dec).
+
+### 14 Dec click measurement (CEO order 5): A41 queue rows 1 to 35, then vs now
+"Then": ops/data/gsc/full-2026-12-11.md (28 days to 9 Dec, before the changes). "Now": latest.json 12:03Z (28 days to 13 Dec). The last column is now minus then: impressions and clicks from 10 to 13 Dec only, and the position of those new impressions. CEO snapshot-2026-12-13.md (to 11 Dec: 11 clicks, 8,360 impressions, 31.2) agrees with the trend. Most changes went live 11 or 12 Dec, so 12 and 13 Dec are partial and this is an early read; 17 Dec is the real test.
+
+| Row | Page | Then impr | Now impr | Then clicks | Now clicks | Then pos | Now pos | 10 to 13 Dec only: impr, clicks, pos |
+|---|---|---|---|---|---|---|---|---|
+| 1 | /gold-price/php/ | 251 | 624 | 0 | 0 | 8.9 | 9.6 | 373, 0, 10.1 |
+| 2 | / | 4 | 28 | 0 | 0 | 24.2 | 19.6 | 24, 0, 18.8 |
+| 3 | /gold-price/usd/ | 219 | 1,128 | 0 | 0 | 12.3 | 9.3 | 909, 0, 8.6 |
+| 4 | /guides/what-is-916-gold/ | 102 | 242 | 0 | 0 | 37.7 | 34.7 | 140, 0, 32.5 |
+| 5 | /guides/21k-gold-explained/ | 73 | 142 | 1 | 2 | 23.8 | 24.8 | 69, 1, 25.9 |
+| 6 | /gold-price/lkr/ | 89 | 152 | 2 | 2 | 55.3 | 54.5 | 63, 0, 53.4 |
+| 7 | /tools/gold-value-calculator/ | 148 | 256 | 0 | 0 | 54.3 | 50.5 | 108, 0, 45.3 |
+| 8 | /gold-price/hkd/ | 104 | 252 | 0 | 0 | 35.6 | 30.2 | 148, 0, 26.4 |
+| 9 | /gold-price/sgd/ | 194 | 615 | 0 | 0 | 53.9 | 48.5 | 421, 0, 46.0 |
+| 10 | /guides/how-to-store-gold-safely/ | 99 | 207 | 0 | 1 | 42.3 | 43.3 | 108, 1, 44.2 |
+| 11 | /guides/troy-ounce-vs-ounce/ | 56 | 113 | 1 | 1 | 45.8 | 43.4 | 57, 0, 41.0 |
+| 12 | /gold-price/ | 8 | 14 | 0 | 0 | 42.2 | 37.5 | 6, 0, 31.2 |
+| 13 | /gold-price/inr/ | 34 | 74 | 0 | 0 | 57.0 | 50.5 | 40, 0, 45.0 |
+| 14 | /gold-price/22k/ | 27 | 45 | 0 | 0 | 62.6 | 63.8 | 18, 0, 65.6 |
+| 15 | /gold-price/aed/ | 48 | 58 | 0 | 0 | 66.5 | 62.8 | 10, 0, 45.0 |
+| 16 | /gold-price/14k/ | 59 | 101 | 0 | 0 | 51.2 | 52.0 | 42, 0, 53.1 |
+| 17 | /gold-price/bdt/ | 33 | 56 | 0 | 0 | 47.0 | 43.3 | 23, 0, 38.0 |
+| 18 | /gold-price/pkr/ | 64 | 174 | 0 | 0 | 42.0 | 27.4 | 110, 0, 18.9 |
+| 19 | /gold-price/sar/ | 16 | 33 | 0 | 0 | 27.9 | 23.2 | 17, 0, 18.8 |
+| 20 | /tools/zakat-on-gold-calculator/ | 27 | 53 | 0 | 0 | 82.1 | 81.7 | 26, 0, 81.3 |
+| 21 | /guides/is-gold-cheaper-in-dubai/ | 10 | 20 | 0 | 0 | 36.5 | 25.6 | 10, 0, 14.7 |
+| 22 | /gold-price/24k/ | 29 | 117 | 0 | 0 | 51.6 | 34.3 | 88, 0, 28.6 |
+| 23 | /gold-price/18k/ | 73 | 149 | 0 | 0 | 57.4 | 55.9 | 76, 0, 54.5 |
+| 24 | /gold-price/10k/ | 16 | 44 | 0 | 0 | 50.8 | 46.0 | 28, 0, 43.3 |
+| 25 | /guides/gold-rate-in-kerala-today/ | under 5 or none | none listed | 0 | 0 | n/a | n/a | n/a |
+| 26 | /gold-price/thb/ | 18 | 38 | 1 | 1 | 28.8 | 21.1 | 20, 0, 14.2 |
+| 27 | /gold-price/php/ (same page as above) | 251 | 624 | 0 | 0 | 8.9 | 9.6 | 373, 0, 10.1 |
+| 28 | /gold-price/try/ | 73 | 120 | 0 | 0 | 35.5 | 30.8 | 47, 0, 23.5 |
+| 29 | /gold-price/mxn/ | 29 | 63 | 0 | 0 | 20.8 | 23.7 | 34, 0, 26.2 |
+| 30 | /gold-price/jpy/ | 83 | 236 | 0 | 0 | 20.7 | 18.9 | 153, 0, 17.9 |
+| 31 | /gold-price/egp/ | 74 | 205 | 0 | 0 | 14.6 | 20.3 | 131, 0, 23.5 |
+| 32 | /gold-price/sgd/ (same page as above) | 194 | 615 | 0 | 0 | 53.9 | 48.5 | 421, 0, 46.0 |
+| 32 | /gold-price/hkd/ (same page as above) | 104 | 252 | 0 | 0 | 35.6 | 30.2 | 148, 0, 26.4 |
+| 32 | /gold-price/usd/ (same page as above) | 219 | 1,128 | 0 | 0 | 12.3 | 9.3 | 909, 0, 8.6 |
+| 33 | /tools/jewellery-price-calculator/ | 45 | 86 | 0 | 0 | 18.2 | 15.7 | 41, 0, 13.0 |
+| 34 | /tools/gold-unit-converter/ | 91 | 197 | 0 | 0 | 36.5 | 39.1 | 106, 0, 41.3 |
+| 35 | /guides/gold-hallmarks-explained/ | 54 | 176 | 0 | 0 | 36.9 | 40.9 | 122, 0, 42.7 |
+
+**Read:** the 32 pages went from 2,250 impressions and 5 clicks (to 9 Dec) to 5,818 and 7 (to 13 Dec): 3,568 new impressions in four days brought 2 clicks (21K guide, store-gold guide), CTR 0.06%. Position of the new impressions is better than before on 23 of 32 pages (biggest: PKR 42.0 to 18.9, 24K 51.6 to 28.6, Dubai guide 36.5 to 14.7, THB 28.8 to 14.2, TRY 35.5 to 23.5, HKD 35.6 to 26.4) and worse on 9 (EGP 14.6 to 23.5, MXN 20.8 to 26.2, hallmarks 36.9 to 42.7, unit converter 36.5 to 41.3, PHP 8.9 to 10.1, 21K guide, store guide, 22K, 14K). Verdict for decision 17: the changes are winning rank and impressions; they have not yet won clicks. Biggest open gap: USD, BRL, PHP on page one with 0 clicks (re-checks 17 and 18 Dec).
+
 ## 2026-12-13T11:34Z (17:34 Dhaka, 13 Dec), A40 run 13
 - latest.json: **status "ok"** for the first time (CEO decision 46), checked 09:39Z; the 11:05Z pull had not started by 11:34Z (last Search Console run 09:39Z). history.csv exists (8 days, 5 to 12 Dec). Note (A07): this pull kept the first 250 query rows by clicks then alphabet and the first 30 countries, so queries and countries are incomplete until the next pull (fixed in tools/gsc_pull.py at 11:22Z); totals, days, pages and sitemaps are complete.
 - 28 days to 12 Dec (12 Dec partial): **15 clicks, 10,160 impressions, CTR 0.15%, position 30.9** (impression-weighted from by_day), 162 pages with impressions. Change since my previous run (CEO snapshot to 10 Dec): clicks 6 to 15, impressions 5,650 to 10,160, position 34.6 to 30.9, pages 125 to 162. CEO snapshot to 11 Dec: 11 clicks, 8,360. Previous week: none (5 and 6 Dec: 0 clicks, 6 impressions; the 7-day and 28-day totals are the same).
