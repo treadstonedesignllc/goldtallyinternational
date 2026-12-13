@@ -120,10 +120,11 @@
         while (i > 0 && hist[i].d >= t) i--;
         prev = +hist[i].c || oz;
       }
-      var silver = +spot.silver_usd_oz;
+      var silver = +(spot.silver_usd_oz || (spot.xag && spot.xag.price));
       return {
         status: "live", usdPerOz: oz, prevUsdPerOz: prev,
         silverUsdPerOz: silver > 1 ? silver : GT.sample.silverUsdPerOz,
+        silverLive: silver > 1, // silver pages paint only a real silver price, never the example figure (A29)
         fx: fx, rates: fxr.rates,
         updated: new Date(spot.price_as_of || spot.updated_at || Date.now()),
         fxUpdated: fxr.time_last_update_utc ? new Date(fxr.time_last_update_utc) : null,
@@ -154,6 +155,7 @@
           usdPerOz: +d.usdPerOz,
           prevUsdPerOz: +d.prevUsdPerOz || +d.usdPerOz,
           silverUsdPerOz: +d.silverUsdPerOz || GT.sample.silverUsdPerOz,
+          silverLive: +d.silverUsdPerOz > 1,
           fx: d.fx,
           updated: d.updated ? new Date(d.updated) : new Date(),
           source: d.source || cfg.sourceLabel || "Licensed market feed"

@@ -1,0 +1,289 @@
+"""Silver price hub and 8 currency pages (A29, task 202612111733-A29-silver-price-pages, CEO decision 23).
+
+Same live data as the gold pages: the browser reads silver spot (USD per troy ounce) from xaus.com and converts it with
+ExchangeRate-API (src/assets/js/app.js paintSilver). For crawlers that do not run scripts, the HTML carries a dated
+reference price from src/static/data/silver-ref.json (written every 6 hours by tools/silver_ref.py in the fx-ref Action)
+and the dated exchange rates in fx-ref.json. When either is missing or stale, the cells hold "…" until the live feed loads.
+Every page has its own local figures, units and one sourced local fact. Maximum 9 pages until Search Console shows impressions.
+"""
+import json, os, re
+from datetime import datetime, timezone
+from registry import page, tool_grid, CURRENCIES, OZT_G, TOLA_G, _ref_fx, REF
+
+SILVER_MAX_HOURS = 96  # Friday close to Monday open, plus a missed Action run
+FINENESS = [(999, "Fine silver", 0.999), (958, "Britannia", 0.958), (925, "Sterling", 0.925), (900, "Coin silver", 0.9), (800, "800 silver", 0.8)]
+_HM_ACT = "https://www.legislation.gov.uk/id/ukpga/1973/43/schedule/2/part/I"
+
+
+def _sref():
+    try:
+        with open(os.path.join(os.path.dirname(__file__), "..", "src", "static", "data", "silver-ref.json"), encoding="utf-8") as f:
+            d = json.load(f)
+        upd = datetime.fromisoformat(d["updated"].replace("Z", "+00:00"))
+        oz = float(d["usd_oz"])
+        if not (5 < oz < 500) or (datetime.now(timezone.utc) - upd).total_seconds() / 3600 > SILVER_MAX_HOURS:
+            return None
+        return {"oz": oz, "updated": upd, "source": d.get("source", ""), "source_url": d.get("source_url", ""), "note": d.get("note", "")}
+    except Exception:
+        return None
+
+
+SREF = _sref()
+FX = _ref_fx()
+
+
+def has(cur):
+    return bool(SREF) and (cur == "USD" or bool(FX and cur in FX["rates"]))
+
+
+def per_g(cur, fine=1.0):
+    return SREF["oz"] / OZT_G * fine * (1.0 if cur == "USD" else FX["rates"][cur])
+
+
+def fmt(v, cur, dp=2):
+    return f"${v:,.{dp}f}" if cur == "USD" else f"{cur} {v:,.{dp}f}"
+
+
+def when():
+    return SREF["updated"].strftime("%d %b %Y").lstrip("0") if SREF else ""
+
+
+def stamp():
+    if not SREF:
+        return '<span class="badge badge-sample">Loading prices</span><span>Live silver prices load in your browser.</span>'
+    src = f'<a href="{SREF["source_url"]}" rel="noopener" target="_blank">{SREF["source"]}</a>' if SREF["source_url"] else SREF["source"]
+    fx = f' Currency rates: <a href="https://www.exchangerate-api.com" rel="noopener">Rates By Exchange Rate API</a>, {FX["updated"].strftime("%d %b %Y").lstrip("0")}.' if FX else ""
+    note = (SREF["note"] + " ") if SREF["note"] else ""
+    return (f'<span class="badge badge-sample">Last reported price</span><span>{note}Silver: {src}, '
+            f'{SREF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")}.{fx} Live prices load in your browser.</span>')
+
+
+def board(cur):
+    name = next((n for c, n, _ in CURRENCIES if c == cur), cur)
+    pre = has(cur)
+    oz = g = tola = kg = "…"
+    if pre:
+        p = per_g(cur)
+        oz, g, tola, kg = fmt(p * OZT_G, cur), fmt(p, cur), fmt(p * TOLA_G, cur), fmt(p * 1000, cur, 0)
+    rows = ""
+    for mark, label, fine in FINENESS:
+        if pre:
+            v = per_g(cur, fine)
+            cells = "".join(f"<td>{x}</td>" for x in (fmt(v, cur), fmt(v * 10, cur), fmt(v * TOLA_G, cur), fmt(v * OZT_G, cur), fmt(v * 1000, cur, 0)))
+        else:
+            cells = "<td>…</td>" * 5
+        rows += f"<tr><th scope=row>{mark} <small>{label}</small></th>{cells}</tr>"
+    return f'''<section class="board board-silver" data-silver-board data-fixed-cur="{cur}" aria-label="Silver price board">
+<div class="board-top"><div class="board-lbl">Silver spot price, {name} per troy ounce</div>
+<div class="board-oz" data-s="oz">{oz}</div><div class="small" style="color:#B9B09E" data-s="ratio"></div></div>
+<div class="board-units"><div><span>Per gram</span><b data-s="g">{g}</b></div><div><span>Per tola</span><b data-s="tola">{tola}</b></div><div><span>Per kilo</span><b data-s="kg">{kg}</b></div></div>
+<div class="tbl-scroll" style="overflow-x:auto"><table><caption class="sr">Silver price by fineness</caption><thead><tr><th scope=col>Fineness</th><th scope=col>Per gram</th><th scope=col>Per 10 g</th><th scope=col>Per tola</th><th scope=col>Per troy oz</th><th scope=col>Per kilo</th></tr></thead>
+<tbody data-s="rows">{rows}</tbody></table></div>
+<div class="board-foot dark"><div class="stamp" data-sstamp>{stamp()}</div></div>
+</section>'''
+
+
+def items_table(cur, items):
+    """Value of the silver in common local pieces at the reference price. items: [(name, grams, fineness)]."""
+    if not has(cur):
+        return ""
+    rows = "".join(f"<tr><td>{n}</td><td>{gr:,.2f} g</td><td>{round(f * 1000)}</td><td>{fmt(per_g(cur, f) * gr, cur, 0 if per_g(cur) * gr * f >= 10000 else 2)}</td></tr>" for n, gr, f in items)
+    return (f'<h3 id="silver-items">Silver value of common pieces ({when()})</h3><div class="tbl-scroll" style="overflow-x:auto"><table class="tbl"><thead><tr><th>Piece</th><th>Weight</th><th>Fineness</th><th>Silver value</th></tr></thead>'
+            f"<tbody>{rows}</tbody></table></div><p class='small muted'>Silver value only, at the last reported price ({when()}). Coins and bars sell above it, and buyers pay below it.</p>")
+
+
+A = lambda url, label: f"<a href='{url}' rel='noopener' target='_blank'>{label}</a>"  # noqa: E731
+
+# slug, code, place, title, h1, desc, lede(fn), local fact paragraphs, items, faqs(fn)
+PAGES_ = []
+
+
+def add(slug, code, place, title, h1, desc, lede, paras, items, faqs):
+    PAGES_.append(dict(slug=slug, code=code, place=place, title=title, h1=h1, desc=desc, lede=lede, paras=paras, items=items, faqs=faqs))
+
+
+def _d():
+    return SREF["updated"].strftime("%d %b %Y").lstrip("0")
+
+
+# ---------- USD ----------
+add("usd", "USD", "the USA", "Silver Price Today in the USA: Per Ounce, Gram, Kilo",
+    "Silver price today in the USA (per ounce, gram and kilo, USD)",
+    "Silver price today in US dollars per troy ounce, gram and kilo, for 999, 925 sterling and 900 coin silver, with the date and source of every figure.",
+    lambda: (f"<strong>Silver price today in the USA: at the last reported price ({_d()}), spot silver was {fmt(SREF['oz'], 'USD')} per troy ounce, "
+             f"{fmt(per_g('USD'), 'USD')} per gram and {fmt(per_g('USD') * 1000, 'USD', 0)} per kilo of pure silver.</strong> "
+             f"Sterling silver (925) holds {fmt(per_g('USD', .925), 'USD')} of silver per gram and 90% US coin silver {fmt(per_g('USD', .9), 'USD')}. "
+             "The board below updates live with the time of each price. These are spot figures, before dealer premiums and any state sales tax."),
+    [f"Silver is priced in US dollars per troy ounce (31.1035 g) worldwide, so the US price is the reference every other currency on this site is converted from. Coins and bars sell above spot because dealers add a premium; dealers buy back below the selling price.",
+     f"<strong>Federal tax.</strong> IRS Publication 550 lists metal such as gold, silver and platinum bullion as collectibles, and according to {A('https://www.irs.gov/taxtopics/tc409', 'IRS Topic 409')} net capital gains from selling collectibles held more than one year are taxed at a maximum rate of 28%. State sales tax on bullion differs by state: see <a href='/gold-price/usd/#us-sales-tax'>state sales tax on bullion</a> on our US gold page."],
+    [("1 oz silver coin or round, 999", 31.1035, .999), ("10 oz silver bar, 999", 311.035, .999), ("100 oz silver bar, 999", 3110.35, .999), ("1 kilo silver bar, 999", 1000, .999), ("Sterling teaspoon, 25 g", 25, .925)],
+    lambda: [("What is the price of silver per ounce today?", f"At the last reported price ({_d()}), spot silver was {fmt(SREF['oz'], 'USD')} per troy ounce of pure silver. The board on this page shows the live figure with its time. Coins and bars sell above spot."),
+             ("What is silver worth per gram?", f"{fmt(per_g('USD'), 'USD')} per gram of pure silver at the last reported price ({_d()}), {fmt(per_g('USD', .925), 'USD')} for sterling (925) and {fmt(per_g('USD', .9), 'USD')} for 90% coin silver.")])
+
+# ---------- INR ----------
+add("inr", "INR", "India", "Silver Rate Today in India: Per Gram, 10 g and Kg",
+    "Silver rate today in India (per gram, 10 grams and kg, INR)",
+    "Silver rate today in rupees per gram, 10 grams and kilo, for 999 and 925 silver, with import duty explained and the date and source of every figure.",
+    lambda: (f"<strong>Silver rate today in India: at the last reported price ({_d()}), the world price of silver converted to rupees was {fmt(per_g('INR'), 'INR')} per gram, "
+             f"{fmt(per_g('INR') * 10, 'INR')} per 10 grams and {fmt(per_g('INR') * 1000, 'INR', 0)} per kilo of pure silver.</strong> "
+             "Prices in Indian shops and on MCX sit above this because of the 15% import duty and GST. The board below updates live with the time of each price."),
+    [f"<strong>Import duty on silver is 15%.</strong> On 13 May 2026 India raised the import tariff on gold and silver to 15%, made up of a 10% basic customs duty and a 5% Agriculture Infrastructure and Development Cess, reversing the 2024 duty cuts ({A('https://www.kitco.com/news/article/2026-05-13/indias-15-import-tariffs-gold-and-silver-will-impact-precious-metals-demand', 'Kitco, 13 May 2026')}; {A('https://www.businesstoday.in/latest/economy/story/india-hikes-gold-silver-import-duty-to-15-to-curb-imports-but-industry-warns-grey-marketers-may-531170-2026-05-13', 'Business Today')}). So the Indian silver rate is roughly the world price in rupees plus that duty, plus GST and the dealer's margin.",
+     f"Indian silver is quoted per kilogram on MCX and by bullion dealers, and per 10 grams or per gram in shops. On 11 December 2026, for example, Goodreturns listed silver at ₹175 a gram, or ₹1,75,000 a kilogram, while MCX silver futures traded near ₹1,51,011 a kilogram in the morning ({A('https://easternherald.com/market/silver-price-today-december-11-2026/', 'The Eastern Herald, 11 Dec 2026')}).",
+     "Silver jewellery and articles are commonly 925 (sterling) or 999; the board's rows give the silver value per gram of each grade."],
+    [("10 g silver coin, 999", 10, .999), ("100 g silver bar, 999", 100, .999), ("1 kg silver bar, 999", 1000, .999), ("Silver anklets (payal) pair, 50 g, 925", 50, .925)],
+    lambda: [("What is the silver rate per kg in India today?", f"The world price of silver converted to rupees was {fmt(per_g('INR') * 1000, 'INR', 0)} per kilo at the last reported price ({_d()}). Dealer and MCX prices are higher because they include the 15% import duty; GST is added on a sale."),
+             ("What is the 1 gram silver rate in India?", f"{fmt(per_g('INR'), 'INR')} per gram of pure silver and {fmt(per_g('INR', .925), 'INR')} per gram of 925 silver, world price in rupees, at the last reported price ({_d()}), before duty and GST.")])
+
+# ---------- PKR ----------
+add("pkr", "PKR", "Pakistan", "Silver Rate Today in Pakistan: Per Tola and 10 Gram",
+    "Silver rate today in Pakistan (per tola and 10 grams, PKR)",
+    "Silver rate today in Pakistani rupees per tola, 10 grams and kilo, with the sarafa rate explained and the date and source of every figure.",
+    lambda: (f"<strong>Silver rate today in Pakistan: at the last reported price ({_d()}), the world price of silver converted to rupees was {fmt(per_g('PKR') * TOLA_G, 'PKR')} per tola, "
+             f"{fmt(per_g('PKR') * 10, 'PKR')} per 10 grams and {fmt(per_g('PKR'), 'PKR')} per gram of pure silver.</strong> "
+             "The sarafa (bullion market) rate in Pakistani cities is set from this world price and the rupee rate and can sit above it. The board below updates live."),
+    [f"<strong>Pakistan quotes silver per tola.</strong> Bullion dealers announce silver per tola (11.6638 g) and per 10 grams alongside gold. On 3 December 2026, for example, Sarafa Bazaar figures put one tola of silver at Rs. 5,200 and 10 grams at Rs. 4,458 ({A('https://bolnews.com/business/silver-prices-hold-steady-across-pakistan', 'Bol News, 3 Dec 2026')}). Compare any quote with the tola column on the board.",
+     "Jewellery silver in Pakistan is often below 999; the board's rows show the silver value per tola for 925 and lower grades."],
+    [("1 tola silver, 999", TOLA_G, .999), ("5 tola silver bar, 999", TOLA_G * 5, .999), ("10 tola silver bar, 999", TOLA_G * 10, .999), ("Silver ring, 5 g, 925", 5, .925)],
+    lambda: [("What is the silver rate per tola in Pakistan today?", f"The world price converted to rupees was {fmt(per_g('PKR') * TOLA_G, 'PKR')} per tola of pure silver at the last reported price ({_d()}). The sarafa rate in your city may be higher; the board shows the live world figure."),
+             ("What is the 10 gram silver rate in Pakistan?", f"{fmt(per_g('PKR') * 10, 'PKR')} for 10 grams of pure silver, world price in rupees, at the last reported price ({_d()}).")])
+
+# ---------- PHP ----------
+add("php", "PHP", "the Philippines", "Silver Price Today in the Philippines: Per Gram, PHP",
+    "Silver price today in the Philippines (per gram and ounce, PHP)",
+    "Silver price today in Philippine pesos per gram, ounce and kilo, for 999 and 925 silver, with the date and source of every figure.",
+    lambda: (f"<strong>Silver price today in the Philippines: at the last reported price ({_d()}), silver was {fmt(per_g('PHP'), 'PHP')} per gram of pure silver, "
+             f"{fmt(per_g('PHP', .925), 'PHP')} per gram of 925 silver and {fmt(SREF['oz'] * FX['rates']['PHP'], 'PHP')} per troy ounce.</strong> "
+             "These are world prices in pesos, before VAT and the shop's margin. The board below updates live with the time of each price."),
+    [f"<strong>VAT is 12%.</strong> The Philippines charges value added tax at a uniform rate of 12% on sales by VAT-registered sellers ({A('https://taxsummaries.pwc.com/Philippines/Corporate/Other-taxes', 'PwC Worldwide Tax Summaries, reviewed 1 August 2026')}), so a shop's price for silver jewellery includes VAT on top of the silver and the workmanship.",
+     "Most silver jewellery sold in the Philippines is 925 (sterling). Weigh a piece, multiply by the 925 row and you have its silver value; a buyer pays below it."],
+    [("Silver ring, 5 g, 925", 5, .925), ("Silver necklace, 20 g, 925", 20, .925), ("1 oz silver coin, 999", 31.1035, .999), ("1 kilo silver bar, 999", 1000, .999)],
+    lambda: [("How much is silver per gram in the Philippines today?", f"{fmt(per_g('PHP'), 'PHP')} per gram of pure silver and {fmt(per_g('PHP', .925), 'PHP')} per gram of 925 silver at the last reported price ({_d()}), before VAT and the shop's margin."),
+             ("How much is 925 silver worth per gram?", f"925 silver is 92.5% silver, so one gram holds 0.925 g of pure silver: {fmt(per_g('PHP', .925), 'PHP')} at the last reported price ({_d()}).")])
+
+# ---------- AED ----------
+add("aed", "AED", "the UAE", "Silver Rate Today in UAE: Per Gram and Kilo in AED",
+    "Silver rate today in the UAE (per gram and kilo, AED)",
+    "Silver rate today in UAE dirhams per gram, kilo and tola, for 999 and 925 silver, with VAT rules and the date and source of every figure.",
+    lambda: (f"<strong>Silver rate today in the UAE: at the last reported price ({_d()}), silver was {fmt(per_g('AED'), 'AED')} per gram, "
+             f"{fmt(per_g('AED') * 1000, 'AED', 0)} per kilo and {fmt(per_g('AED') * TOLA_G, 'AED')} per tola of pure silver.</strong> "
+             "The dirham is pegged at 3.6725 to the US dollar, so these figures follow the dollar spot price. The board below updates live."),
+    [f"<strong>VAT on silver.</strong> Investment precious metals (gold, silver and platinum) that are at least 99% pure and tradable in global markets are zero rated for VAT in the UAE, while metal below 99% purity and jewellery carry the standard 5% VAT ({A('https://www.zoho.com/ae/books/vat/faq/supply-vat/investment-metals.html', 'Zoho Books UAE VAT guide, citing the Ministry of Finance and Federal Tax Authority')}). So a 999 silver bar is priced without VAT, and a 925 silver bracelet with it. Confirm the current rule with the Federal Tax Authority.",
+     "Many shops in Dubai also quote per tola (11.6638 g), the unit used for gold across South Asia and the Gulf; the board shows both."],
+    [("1 tola silver bar, 999", TOLA_G, .999), ("1 kilo silver bar, 999", 1000, .999), ("Silver bracelet, 30 g, 925", 30, .925)],
+    lambda: [("What is the silver rate per gram in Dubai today?", f"{fmt(per_g('AED'), 'AED')} per gram of pure silver and {fmt(per_g('AED', .925), 'AED')} per gram of 925 silver at the last reported price ({_d()}), the silver value before VAT and the shop's margin."),
+             ("What is the price of 1 kg silver in the UAE?", f"{fmt(per_g('AED', .999) * 1000, 'AED', 0)} for the silver in a 1 kilo 999 bar at the last reported price ({_d()}). Dealers sell bars above this; 99% pure bars are zero rated for VAT.")])
+
+# ---------- GBP ----------
+add("gbp", "GBP", "the UK", "Silver Price Today in the UK: Per Gram, Ounce, Kilo",
+    "Silver price today in the UK (per gram, ounce and kilo, GBP)",
+    "Silver price today in pounds per gram, troy ounce and kilo, for 999, Britannia and sterling silver, with UK VAT and the date and source of every figure.",
+    lambda: (f"<strong>Silver price today in the UK: at the last reported price ({_d()}), silver was {fmt(SREF['oz'] * FX['rates']['GBP'], 'GBP')} per troy ounce, "
+             f"{fmt(per_g('GBP'), 'GBP')} per gram and {fmt(per_g('GBP') * 1000, 'GBP', 0)} per kilo of pure silver; sterling (925) holds {fmt(per_g('GBP', .925), 'GBP')} of silver per gram.</strong> "
+             "The board below updates live with the time of each price. These are spot figures, before VAT and the dealer's margin."),
+    [f"<strong>No VAT exemption for silver.</strong> The UK VAT exemption for investment gold covers gold only: bars or wafers of at least 995 fineness and gold coins of at least 900 fineness minted after 1800 ({A('https://www.gov.uk/guidance/gold-acquisitions-imports-investments-and-vat-notice-70121', 'HMRC VAT Notice 701/21')}). Silver bars and most silver coins bought in the UK carry VAT, which is why dealers quote them well above spot.",
+     f"<strong>UK silver hallmarks.</strong> The Hallmarking Act 1973 sets four standards of fineness for silver: 999, 958 (Britannia), 925 (sterling) and 800 ({A(_HM_ACT, 'Hallmarking Act 1973, Schedule 2')}). Read the number in the hallmark and use the matching row on the board."],
+    [("Sterling silver spoon, 40 g, 925", 40, .925), ("Britannia 1 oz coin, 999", 31.1035, .999), ("1 kilo silver bar, 999", 1000, .999), ("Sterling silver tray, 500 g, 925", 500, .925)],
+    lambda: [("What is silver worth per gram in the UK today?", f"{fmt(per_g('GBP'), 'GBP')} per gram of pure silver, {fmt(per_g('GBP', .958), 'GBP')} for Britannia (958) and {fmt(per_g('GBP', .925), 'GBP')} for sterling (925), at the last reported price ({_d()})."),
+             ("Is there VAT on silver in the UK?", "Yes for most purchases. The VAT exemption for investment gold does not cover silver, so silver bars and most silver coins carry VAT at the standard rate. Check the dealer's price includes it.")])
+
+# ---------- EUR ----------
+add("eur", "EUR", "euros", "Silver Price Today in Euros: Per Gram, Ounce and Kilo",
+    "Silver price today in euros (per gram, ounce and kilo)",
+    "Silver price today in euros per gram, troy ounce and kilo, for 999, 925 and 800 silver, with EU VAT rules and the date and source of every figure.",
+    lambda: (f"<strong>Silver price today in euros: at the last reported price ({_d()}), silver was {fmt(SREF['oz'] * FX['rates']['EUR'], 'EUR')} per troy ounce, "
+             f"{fmt(per_g('EUR'), 'EUR')} per gram and {fmt(per_g('EUR') * 1000, 'EUR', 0)} per kilo of pure silver.</strong> "
+             "The board below updates live with the time of each price. These are spot figures, before VAT and the dealer's margin."),
+    [f"<strong>EU VAT treats silver differently from gold.</strong> The EU special VAT scheme for investment gold (Article 344 of Council Directive 2006/112/EC) covers gold bars of at least 995 fineness and gold coins of at least 900 fineness only; it does not mention silver ({A('https://www.legislation.gov.uk/eudr/2006/112/article/344/2020-01-01/data.htm', 'Directive 2006/112/EC, Article 344')}). Silver bars and coins therefore carry VAT under each member state's own rules, so euro prices from dealers sit well above spot.",
+     "European silver is stamped with its fineness in thousandths: 999, 925 and 800 are common, and 800 is widely seen on older German and Italian cutlery."],
+    [("1 oz silver coin, 999", 31.1035, .999), ("1 kilo silver bar, 999", 1000, .999), ("800 silver spoon, 50 g", 50, .8), ("925 silver chain, 15 g", 15, .925)],
+    lambda: [("What is the silver price per gram in euros today?", f"{fmt(per_g('EUR'), 'EUR')} per gram of pure silver, {fmt(per_g('EUR', .925), 'EUR')} for 925 and {fmt(per_g('EUR', .8), 'EUR')} for 800 silver, at the last reported price ({_d()})."),
+             ("Is silver VAT free in the EU?", "No. The EU VAT exemption for investment gold covers gold only, so silver bars and coins carry VAT under each country's rules. Some dealers use special margin schemes for coins; ask how VAT is charged.")])
+
+# ---------- SGD ----------
+add("sgd", "SGD", "Singapore", "Silver Price Today in Singapore: Per Ounce and Kilo",
+    "Silver price today in Singapore (per ounce, gram and kilo, SGD)",
+    "Silver price today in Singapore dollars per troy ounce, gram and kilo, for 999 and 925 silver, with GST rules and the date and source of every figure.",
+    lambda: (f"<strong>Silver price today in Singapore: at the last reported price ({_d()}), silver was {fmt(SREF['oz'] * FX['rates']['SGD'], 'SGD')} per troy ounce, "
+             f"{fmt(per_g('SGD'), 'SGD')} per gram and {fmt(per_g('SGD') * 1000, 'SGD', 0)} per kilo of pure silver.</strong> "
+             "The board below updates live with the time of each price. These are spot figures, before any GST and the dealer's margin."),
+    [f"<strong>GST on silver.</strong> Investment precious metals are exempt from GST in Singapore: refined gold, silver or platinum of a specified purity in the form of ingots, bars, wafers or coins meeting approved international standards. Singapore Customs gives silver bars with a purity of 99.9% or higher as an example; collectible and commemorative coins and metal below the required purity are not exempt ({A('https://www.customs.gov.sg/at-customs/arriving-in-singapore/gst-exemption-for-investment-precious-metals/', 'Singapore Customs, updated 20 May 2026')}). Silver jewellery carries GST.",
+     "Dealers in Singapore quote silver per troy ounce and per kilo bar; the board shows both."],
+    [("1 oz silver coin, 999", 31.1035, .999), ("1 kilo silver bar, 999", 1000, .999), ("925 silver bracelet, 25 g", 25, .925)],
+    lambda: [("What is the silver price per ounce in Singapore today?", f"{fmt(SREF['oz'] * FX['rates']['SGD'], 'SGD')} per troy ounce of pure silver at the last reported price ({_d()}). The board shows the live figure."),
+             ("Is silver GST exempt in Singapore?", "Investment-grade silver is: bars, ingots, wafers and approved coins of the required purity (Singapore Customs gives 99.9% bars as an example). Silver jewellery and collectible coins carry GST.")])
+
+GENERIC_FAQ = [("How is the silver price on this page worked out?",
+                "Gold Tally International takes the spot price of silver in US dollars per troy ounce from xaus.com, converts it at the latest exchange rate from ExchangeRate-API, divides by 31.1034768 for one gram and multiplies by fineness (0.925 for sterling). Live figures show their update time."),
+               ("Do these prices include tax or a dealer premium?", "No. They are spot-based values of the silver alone, before any VAT, GST, duty, dealer premium or making charge.")]
+
+
+def _faq_html(faqs):
+    return '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
+
+
+def _schema(faqs):
+    return [{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"<[^>]+>", "", a)}} for q, a in faqs]}]
+
+
+def _chips(skip=None):
+    return '<div class="chipgrid">' + "".join(f'<a class="chip" href="/silver-price/{p["slug"]}/">{p["code"]}</a>' for p in PAGES_ if p["slug"] != skip) + "</div>"
+
+
+def silver_page(p):
+    code, ok = p["code"], has(p["code"])
+    lede = p["lede"]() if ok else f"{p['desc']} Spot-based figures, before tax and dealer premiums."
+    faqs = (p["faqs"]() if ok else []) + GENERIC_FAQ
+    body = f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>{p["h1"]}</h1><p class="lede">{lede}</p></div></div></section>
+<section class="band" style="padding-top:clamp(28px,4vw,48px)"><div class="wrap" style="display:grid;gap:20px">{board(code)}</div></section>
+<section class="band band-cream2"><div class="wrap two"><div class="prose"><h2>Silver prices in {p["place"]}</h2>{"".join(f"<p>{x}</p>" for x in p["paras"])}{items_table(code, p["items"])}
+<p>The fineness rows multiply the price of pure silver by the share of silver in the alloy: 999 fine silver, 958 Britannia, 925 sterling, 900 coin silver and 800. For gold in the same currency see the <a href="/gold-price/{p["slug"]}/">gold price in {code}</a>, and for every currency the <a href="/silver-price/">silver price hub</a>.</p></div>
+<div><h2 style="margin-bottom:12px">Questions</h2>{_faq_html(faqs)}</div></div></section>
+<section class="band"><div class="wrap"><div class="sec-head"><div><h2>Silver price in other currencies</h2><p>Or see <a href="/silver-price/">all 36 currencies</a> on one page.</p></div></div>
+{_chips(p["slug"])}
+<div class="sec-head mt2"><div><h2>Gold tools</h2></div></div>{tool_grid(lambda x: x)}</div></section>'''
+    page(f"/silver-price/{p['slug']}/", p["title"], p["desc"], body, schema=_schema(faqs),
+         crumbs=[("/silver-price/", "Silver price"), (None, code)], nav="price", priority="0.8")
+
+
+def hub():
+    ok = has("USD")
+    ratio = ""
+    if ok and REF:
+        ratio = f" The gold to silver ratio was about {REF['oz'] / SREF['oz']:.0f}: one ounce of gold bought that many ounces of silver."
+    lede = (f"<strong>Silver price today: at the last reported price ({_d()}), spot silver was {fmt(SREF['oz'], 'USD')} per troy ounce, "
+            f"{fmt(per_g('USD'), 'USD')} per gram and {fmt(per_g('USD') * 1000, 'USD', 0)} per kilo of pure silver.</strong>{ratio} "
+            "The table below gives silver per gram and per ounce in 36 currencies and updates live in your browser." if ok else
+            "Live silver price per gram, troy ounce and kilo in 36 currencies, for 999 and 925 silver, with the time and source of every figure.")
+    rows = ""
+    for c, n, country in CURRENCIES:
+        nm = f'<a href="/silver-price/{c.lower()}/">{country}</a>' if any(p["code"] == c for p in PAGES_) else country
+        if has(c):
+            g = per_g(c)
+            cells = f"<td>{fmt(g, c)}</td><td>{fmt(g * .925, c)}</td><td>{fmt(g * OZT_G, c)}</td><td>{fmt(g * 1000, c, 0)}</td>"
+        else:
+            cells = "<td>…</td>" * 4
+        rows += f"<tr><th scope=row><b>{c}</b> {nm} <small>{n}</small></th>{cells}</tr>"
+    table = (f'<div class="card"><h2 style="margin-bottom:8px">Silver price in 36 currencies</h2><p class="muted small">Pure silver per gram, sterling (925) per gram, per troy ounce and per kilo. <span data-sstamp-text></span></p>'
+             f'<div class="tbl-scroll" style="overflow-x:auto"><table class="tbl" data-silver-table><thead><tr><th scope=col>Country</th><th scope=col>999 per gram</th><th scope=col>925 per gram</th><th scope=col>Per troy oz</th><th scope=col>Per kilo</th></tr></thead><tbody>{rows}</tbody></table></div></div>')
+    faqs = ([("What is the silver price per ounce today?", f"At the last reported price ({_d()}), spot silver was {fmt(SREF['oz'], 'USD')} per troy ounce of pure silver, or {fmt(per_g('USD'), 'USD')} per gram. The board on this page shows the live figure with its time.")] if ok else []) + [
+        ("What is the difference between 999 and 925 silver?", "999 (fine silver) is 99.9% silver and is used for bars and bullion coins. 925 (sterling) is 92.5% silver with copper or other metals for strength, and is used for jewellery and cutlery. Per gram, 925 holds 7.4% less silver than 999."),
+        ("Why is the silver price in shops higher than spot?", "Spot is the price of the metal alone. Shops and dealers add a premium for making, distribution and their margin, and many countries add VAT or GST on silver, which unlike investment gold is often not exempt.")] + GENERIC_FAQ
+    body = f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>Silver price today (per gram, ounce and kilo)</h1><p class="lede">{lede}</p></div></div></section>
+<section class="band" style="padding-top:clamp(28px,4vw,48px)"><div class="wrap" style="display:grid;gap:20px">{board("USD")}{table}</div></section>
+<section class="band band-cream2"><div class="wrap two"><div class="prose"><h2>How the silver price works</h2>
+<p>Silver is traded worldwide in US dollars per troy ounce (31.1035 g). The spot price moves almost around the clock with trading in London, New York and Asia; every local price starts from it, converted at the exchange rate of the day.</p>
+<p>Spot is the value of pure silver. An item's silver value is its weight times its fineness times the price per gram: a 100 g sterling (925) piece holds 92.5 g of silver. Hallmarks state fineness in thousandths; the UK Hallmarking Act 1973, for example, sets 999, 958, 925 and 800 as its silver standards ({A(_HM_ACT, 'Hallmarking Act 1973, Schedule 2')}).</p>
+<p>Taxes differ by country and often treat silver differently from gold: the EU and UK VAT exemptions for investment gold do not cover silver, while the UAE zero rates silver of 99% purity and Singapore exempts investment-grade silver from GST. Each country page explains its own rule with the source.</p>
+<p>For gold, see the <a href="/gold-price/">live gold price in 36 currencies</a>. To compare the two metals as an investment, see <a href="/guides/how-to-buy-silver-vs-gold/">buying silver or gold</a>. For zakat on silver you own, see <a href="/guides/zakat-on-silver/">zakat on silver</a> and the <a href="/tools/zakat-on-gold-calculator/">zakat calculator</a>, which uses the 595 g silver nisab.</p></div>
+<div><h2 style="margin-bottom:12px">Questions</h2>{_faq_html(faqs)}</div></div></section>
+<section class="band"><div class="wrap"><div class="sec-head"><div><h2>Silver price by country</h2></div></div>{_chips()}
+<div class="sec-head mt2"><div><h2>Gold tools</h2></div></div>{tool_grid(lambda x: x)}</div></section>'''
+    page("/silver-price/", "Silver Price Today: Per Gram, Ounce and Kilo, Live",
+         "Silver price today per gram, troy ounce and kilo in 36 currencies, for 999 and 925 silver, updated live with the time and source of every figure.",
+         body, schema=_schema(faqs), crumbs=[(None, "Silver price")], nav="price", priority="0.9")
+
+
+hub()
+for _p in PAGES_:
+    silver_page(_p)

@@ -511,7 +511,41 @@
       el.textContent = "24K now: " + money(v, cur, 2) + " per gram" + (SNAP.status === "live" ? "" : " (example figures)") + ". We email you once when it reaches your target.";
     });
   }
-  function paintAll() { paintStamps(); paintTicker(); paintBoards(); paintCurTable(); paintKaratTables(); paintAlertNow(); }
+  /* ---------- silver boards and table (A29, /silver-price/) ----------
+     Painted only from a real live silver price; otherwise the dated reference figures in the HTML stay. */
+  var FINE = [[999, "Fine silver", 0.999], [958, "Britannia", 0.958], [925, "Sterling", 0.925], [900, "Coin silver", 0.9], [800, "800 silver", 0.8]];
+  function silverStamp() {
+    var t = SNAP.updated, when = t ? t.toLocaleString("en-GB", { hour: "2-digit", minute: "2-digit", day: "numeric", month: "short", year: "numeric", timeZone: "UTC" }) + " UTC" : "";
+    return '<span class="badge badge-live"><i></i>' + (SNAP.stale ? "Last price" : "Live") + '</span><span>Silver: ' + esc(SNAP.source) + (when ? ", " + esc(when) : "") + "." +
+      (SNAP.fxSource === "ExchangeRate-API" ? ' Currency rates: <a href="https://www.exchangerate-api.com" rel="noopener">Rates By Exchange Rate API</a>.' : "") + "</span>";
+  }
+  function paintSilver() {
+    if (!SNAP.silverLive) return;
+    $$("[data-silver-board]").forEach(function (b) {
+      var cur = b.getAttribute("data-fixed-cur") || "USD", g = GT.silverPerGram(SNAP, cur);
+      $$("[data-s]", b).forEach(function (el) {
+        var k = el.getAttribute("data-s");
+        if (k === "oz") el.innerHTML = money(g * C.OZT, cur, 2);
+        else if (k === "g") el.innerHTML = money(g, cur, 2);
+        else if (k === "tola") el.innerHTML = money(g * C.TOLA, cur, 2);
+        else if (k === "kg") el.innerHTML = money(g * 1000, cur, 0);
+        else if (k === "ratio") el.textContent = "Gold to silver ratio " + num(SNAP.usdPerOz / SNAP.silverUsdPerOz, 1);
+        else if (k === "rows") el.innerHTML = FINE.map(function (f) {
+          var v = g * f[2];
+          return "<tr><th scope=row>" + f[0] + " <small>" + f[1] + "</small></th><td>" + money(v, cur, 2) + "</td><td>" + money(v * 10, cur, 2) + "</td><td>" + money(v * C.TOLA, cur, 2) + "</td><td>" + money(v * C.OZT, cur, 2) + "</td><td>" + money(v * 1000, cur, 0) + "</td></tr>";
+        }).join("");
+      });
+      $$("[data-sstamp]", b).forEach(function (el) { el.innerHTML = silverStamp(); });
+    });
+    $$("[data-silver-table] tbody tr").forEach(function (tr) {
+      var b = tr.querySelector("th b"), cur = b && b.textContent, td = tr.querySelectorAll("td");
+      if (!cur || !validCur(cur) || td.length < 4) return;
+      var g = GT.silverPerGram(SNAP, cur);
+      td[0].innerHTML = money(g, cur, 2); td[1].innerHTML = money(g * 0.925, cur, 2); td[2].innerHTML = money(g * C.OZT, cur, 2); td[3].innerHTML = money(g * 1000, cur, 0);
+    });
+    $$("[data-sstamp-text]").forEach(function (el) { el.innerHTML = silverStamp(); });
+  }
+  function paintAll() { paintStamps(); paintSilver(); paintTicker(); paintBoards(); paintCurTable(); paintKaratTables(); paintAlertNow(); }
 
   initNav(); initMotion(); initYear(); fillCurSelects(); initForms();
   GT.loadPrices().then(function (snap) {

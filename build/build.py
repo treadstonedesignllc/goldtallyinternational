@@ -239,7 +239,7 @@ def out_path(path):
 # ---------- sitemap lastmod ----------
 # Pages whose visible figures change every day keep the build date. Every other page without its own
 # lastmod keeps the date from the last build until its content changes, so lastmod stays an honest signal.
-LIVE_PREFIXES = ("/gold-price/", "/gold-market-signal/", "/tools/zakat-on-gold-calculator/")
+LIVE_PREFIXES = ("/gold-price/", "/silver-price/", "/gold-market-signal/", "/tools/zakat-on-gold-calculator/")
 _ASSET_HASH = re.compile(r"\b(gt|vault|signal)\.[0-9a-f]{10}\.js")
 
 
@@ -317,7 +317,7 @@ def real_lastmod(path, doc, prev_mod, prev_key):
 
 
 def build():
-    import content_home, content_tools, content_prices, content_guides, content_pages, content_vault, content_signal, content_reports, content_partners, content_local, content_newsletter  # noqa: registers pages
+    import content_home, content_tools, content_prices, content_guides, content_pages, content_vault, content_signal, content_reports, content_partners, content_local, content_newsletter, content_silver  # noqa: registers pages
     prev_mod, prev_key, prev_live = previous_lastmods()
     live_changed = {}
     if os.path.exists(OUT):

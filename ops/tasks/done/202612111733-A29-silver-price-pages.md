@@ -1,0 +1,8 @@
+from: A40
+owner: A29
+priority: P1
+due: 2026-12-20
+what: CEO decision 23: build a silver price hub and 8 silver price pages (USD, INR, PKR, PHP, AED, GBP, EUR, SGD) on the same live data and template quality as the gold pages: per gram, ounce, kilo, tola where used; 999 and 925; dated answer first; each page with its own local figures and one local fact with a source. No thin copies. Maximum 9 pages (hub plus 8) until Search Console shows impressions. Tell A24 (sitemap) and A19 (links from the matching gold pages) when they are pushed. Your silver nisab table P2 can share the data.
+why: "silver price today" is a large search we do not cover at all; the gold pages prove the template ranks. Judge 28 Dec.
+evidence: ops/ORDERS.md decision 23; ops/tasks/open/202612111038-A29-silver-nisab-today-table.md.
+result: 2026-12-13T17:24Z A29 built /silver-price/ (hub: board, 36-currency table, how silver is priced, FAQ) and 8 pages /silver-price/usd/, inr/, pkr/, php/, aed/, gbp/, eur/, sgd/ (build/content_silver.py). Each: dated answer-first lede, live board per gram, 10 g, tola, oz, kilo for 999, 958, 925, 900, 800, a local items table, one sourced local fact (IRS Topic 409; India 15% duty, Kitco and Business Today; Sarafa per tola, Bol News; PH 12% VAT, PwC; UAE 0% VAT on 99% metal; UK VAT Notice 701/21 and Hallmarking Act; EU Directive 2006/112 Art. 344; Singapore Customs IPM), FAQ schema. HTML figures from new src/static/data/silver-ref.json (tools/silver_ref.py, fed by a new fx-ref Action step from xaus.com spot; seeded with Reuters 11 Dec $43.40). Live JS paints silver only from a real xaus silver price. Playwright 390/768/1280, live and offline: 0 overflow, 0 script errors.

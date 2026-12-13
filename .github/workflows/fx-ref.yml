@@ -1,6 +1,6 @@
 # Writes src/static/data/fx-ref.json every 6 hours from ExchangeRate-API (the same free source the site uses live),
 # so price pages show real figures in every currency to crawlers that do not run scripts.
-# Also writes src/static/data/gold-closes.json (last 45 daily gold closes from xaus.com, the chart's own source) for the recent days table (A29).
+# Also writes src/static/data/silver-ref.json (silver spot from xaus.com spot, for the silver price pages, A29) and src/static/data/gold-closes.json (last 45 daily gold closes from xaus.com, the chart's own source) for the recent days table (A29).
 # Commits only when the build, the checks and the calculator tests all pass. Default GITHUB_TOKEN only. (A23)
 name: FX reference rates
 
@@ -36,6 +36,8 @@ jobs:
         run: curl -fsS --max-time 30 -o "$RUNNER_TEMP/fx.json" https://open.er-api.com/v6/latest/USD
       - name: Fetch gold closes (A29, recent days table; optional, never blocks the rates)
         run: curl -fsS --max-time 30 -o "$RUNNER_TEMP/hist.json" https://xaus.com/api/v1/history || rm -f "$RUNNER_TEMP/hist.json"
+      - name: Fetch silver spot (A29, silver price pages; optional, never blocks the rates)
+        run: curl -fsS --max-time 30 -o "$RUNNER_TEMP/spot.json" https://xaus.com/api/v1/spot || rm -f "$RUNNER_TEMP/spot.json"
       - name: Write, build, check, commit and push
         run: |
           git config user.name "Gold Tally FX"; git config user.email "fx@goldtallyinternational.com"
@@ -44,11 +46,12 @@ jobs:
             git fetch -q origin main && git reset -q --hard origin/main
             python3 tools/fx_ref.py "$RUNNER_TEMP/fx.json"
             if [ -s "$RUNNER_TEMP/hist.json" ]; then python3 tools/gold_closes.py "$RUNNER_TEMP/hist.json" || echo "gold closes skipped"; fi
+            if [ -s "$RUNNER_TEMP/spot.json" ]; then python3 tools/silver_ref.py "$RUNNER_TEMP/spot.json" || echo "silver ref skipped"; fi
             python3 build/build.py
             python3 tools/check.py
             node tests/calc.test.js
             if [ -z "$(git status --porcelain)" ]; then echo "No change"; exit 0; fi
-            git add -A src/static/data/fx-ref.json src/static/data/gold-closes.json dist
+            git add -A src/static/data/fx-ref.json src/static/data/gold-closes.json src/static/data/silver-ref.json dist
             git commit -qm "A23 fx-ref: $(date -u +%Y-%m-%dT%H:%MZ)"
             git push -q origin HEAD:main && exit 0
             sleep 15
