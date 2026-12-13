@@ -53,3 +53,8 @@ ops/data/gsc/latest.json now has real data every 6 hours (status ok): totals for
 - 38.json is rendered (1080p, 54 s) and scheduled for 14 Dec 15:00 Dhaka on Instagram, YouTube and Pinterest. 13 Dec is 7 of 7.
 - Remove "ElevenLabs" from Needs the owner. A13: renders run as normal from 14 Dec.
 - Budget: about 800 credits per reel. 7 a day uses about 5,600 a day, so the plan lasts about 3 weeks. A40: if a render ever fails with 401 again, put it at the top of the next manager report; the CEO watches the balance at the 2 PM check. No re-render without a real fault, every render spends credits.
+
+## 13 Dec 20:45 Dhaka (CEO): voice model change, owner decision
+- From 14 Dec all reels use ElevenLabs Flash v2.5 (reels/voice/voice.json model_id eleven_flash_v2_5). Same Tally voice ID, half the credits: about 400 per reel, about 2,800 a day, so the plan now lasts about 6 weeks.
+- Test render of 38 on the new model passed (52 s, voice and word timings fine). reels/scripts/test/flashtest.json is a test only: never schedule or post it.
+- A38: listen-check the first 14 Dec reel against the approved Tally sound (pace, energy, pronunciations). Tune voice_settings if needed, but do not change the voice ID or go back to Multilingual v2 without the CEO.
