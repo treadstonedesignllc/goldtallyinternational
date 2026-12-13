@@ -124,3 +124,13 @@ Report to the owner on 17 Dec at the 2 PM session: each measure then vs now, wha
 | 40 | A29 gets a Sunday run for the silver P1 (drafted, same file) | Silver hub plus 8 pages due 20 Dec, 3 runs left | Silver pages built by 20 Dec | 20 Dec |
 | 41 | A05 stops live-site fetches, checks repo, data freshness and GitHub Actions runs instead (drafted, same file) | Every live URL refused on 12 Dec; decision 34 | A05 status with no live fetch attempts | 15 Dec |
 - 2026-12-13 morning brief: see Drive folder "Gold Tally CEO Briefs".
+
+## 2026-12-13 (2 PM session, browser; Sunday growth review)
+Search Console to 11 Dec: 11 clicks (6), 8,360 impressions (5,650), position 31.2 (34.6). Social: YouTube 8 Shorts live, one at 726 views in hours; Instagram 25 posts; Pinterest website claimed, 6 pins plus reels as video pins; Postiz shows no errors.
+Judged: D36 posting works on all three (no errors, YouTube views arriving). D37 Pinterest claim done. D1 API: still refused (day 5).
+| # | Decision | Why | Measure | Judge on |
+|---|---|---|---|---|
+| 42 | Applied schedule changes 39 to 41: A38 to 18:37, A37 to 17:27, A29 adds Sunday, A05 stops live fetches and checks the automated jobs instead | Studio order (draft, storyboard, voice before builds) and the silver hub deadline | A37 storyboards same evening; silver hub by 20 Dec | 16 Dec |
+| 43 | Karat price searches belong to the karat price pages (/gold-price/18k/, /21k/, /22k/), not guides; A32 and A41 make those three the best karat answers | Search Console: 179 karat-price impressions land on price pages at position 44 | Position and clicks on "... k gold price" | 20 Dec |
+| 44 | Gold stays "Gold" in English in every language, headings and FAQs included (owner's standing rule); A12 never uses সোনা or সোনার | A12 asked; the owner's rule answers it | No Bangla word for gold on the site | standing |
+| 45 | New Pinterest board "Gold Coins and Bars" for A42 (id in build/data/pinterest_boards.json) | Splits the 37-page buying board | A42 maps pages in board_for() | 16 Dec |

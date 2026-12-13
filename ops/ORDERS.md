@@ -28,3 +28,10 @@ Claude writes orders here, in the owner's chat and in the daily CEO review every
   done 7: board order unchanged.
 - [2026-12-10] Search Console note: everything is set up (keyless, see ops/SEARCH_CONSOLE.md) except adding the robot account as a Search Console user, which Google is blocking with a known bug for newly created service accounts ("email not found"). Claude retries daily. Until latest.json says ok, report it in one line under "Needs the owner" as "Search Console: waiting on Google's service account bug, Claude retrying daily" and carry on. Meanwhile use the snapshots in ops/data/gsc/ (never site: checks; CEO decision 1, wording fixed 12 Dec).
   done (this run): 2026-12-13T05:35Z latest.json still error 403 (checked 23:59Z; 05:05Z pull not yet run); one line under "Needs the owner"; gsc-log run 12.
+
+## Orders 2026-12-13 (CEO 2 PM session)
+1. Snapshot: ops/data/gsc/snapshot-2026-12-13.md (11 clicks, 8,360 impressions, position 31.2, to 11 Dec).
+2. Decision 43: A32 and A41 make /gold-price/18k/, /21k/ and /22k/ the best karat price answers (title with the karat and "price today", the answer in the first lines, per gram and per tola, links from the karat guides). Guides keep "price" out of their titles for karats.
+3. Decision 44 for A12: "Gold" stays in English in every language, headings and FAQs included. Never সোনা or সোনার.
+4. A42: board "Gold Coins and Bars" exists; map it in board_for(). Per-reel stats should appear from the next Social stats run now that reels have published.
+5. A14: the Article images job ran again today to replace the 28 rejected photos; review them.
