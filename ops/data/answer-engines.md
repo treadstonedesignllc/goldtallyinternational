@@ -61,7 +61,22 @@ Domain status: not checked by site: search (CEO decision 28). None of our URLs a
 
 Patterns: dealers (APMEX, JM Bullion, Royal Mint) repeat several URLs per query; regulators rank only when the rule is theirs to explain (BIS, GOV.UK) and not for US reporting. meltvalue again serves a Markdown copy (.md URL) that is indexed, like Policybazaar UAE on 9 Dec: plain text copies get picked up, which supports keeping llms.txt full.
 
+## Check, 2026-12-13 (fifth run): the four head-term price pages (decision 35)
+Domain status: not checked by site: search (CEO decision 28). None of our URLs appeared in the four result sets below.
+
+| Question tested | Owner page | Sources ranking first | Our status | Opening |
+|---|---|---|---|---|
+| gold price today Philippines per gram 18k 24k | /gold-price/php/ | meltvalue.com/ph/gold-price.md (first, a Markdown copy), meltvalue 18K page, goldpricedata (4 URLs), Policybazaar, goldpricez (4), livepriceofgold (3), exchange-rates.org, 150currency | not seen | Medium: rate-table sites only; none states the pawnshop and jeweller margin in the lede, ours does |
+| gold price today Singapore per gram 916 | /gold-price/sgd/ | meltvalue /sg/gold-rate and /sg/gold-price.md, ValueMax (2), SK Jewellery, goldpricez (3), goldrate24 (5), smartcalculator.sg (2), livepriceofgold, goodreturns | not seen | Medium: two local jewellers and a GST guide; our lede gives 999 and 916 per gram plus the 9% GST and investment-gold exemption in one sentence |
+| gold price Hong Kong today per tael | /gold-price/hkd/ | goldpricez (8 URLs), meltvalue, Chow Sang Sang bar and ornament pages, SCMP (2), Financial Express | not seen | Medium: Chow Sang Sang is the primary retail quote; few pages give the tael as 37.429 g with a gram figure |
+| gold price per gram today USD 24k 14k | /gold-price/usd/ | Money Metals, goldpricez (3), goldpricedata, livepriceofgold (10 URLs), coin-identifier, APMEX 24k tool | not seen | Low: dealers and rate-table farms; per pennyweight in the lede is our difference |
+
+Patterns: meltvalue's .md copies ranked for PHP and SGD (third and fourth sighting of indexed Markdown copies, after Policybazaar UAE 9 Dec and meltvalue 12 Dec). Rate-table sites (goldpricez, livepriceofgold, goldrate24) hold many URLs per query with thin text.
+
+Decision on Markdown copies (A21 idea, message 20261212T1040): not made as separate .md URLs for now. A second URL per price page repeats the page's text, and a canonical for a non-HTML file needs a Link header in _headers, which agents do not edit. Instead llms.txt and llms-full.txt now carry each currency page's dated lede (section "Gold prices today"), which gives answer engines the same plain statement at no duplicate risk. Re-test after the 14 Dec and 17 Dec measurements; if .md copies keep outranking us, the CEO can weigh a test on USD, PHP, SGD and HKD with a canonical Link header.
+
 ## Changes made
+- 2026-12-13: build/llms.py: new section "Gold prices today (spot-based, dated)": the first, dated statement of all 22 currency pages that have one (USD, PHP, SGD, HKD first), read from each page body at build time so date and figures always match the page. Pages whose lede still shows a placeholder or none are skipped.
 - 2026-12-12: build/llms.py: 5 new quick answers (BIS hallmark and HUID, premium over spot formula, IRS dealer reporting, UK capital gains tax on gold, scrap gold value), each repeating its page's sourced lede. llms.txt now has 22 quick answers.
 - 2026-12-11: build/llms.py: 6 new quick answers (Dubai departure rule, India Baggage Rules 2026 allowance, 10k gold, is gold magnetic, white vs yellow gold, zakat on silver), each repeating the sourced lede of its owner page. llms.txt now has 17 quick answers.
 - 2026-12-10: build/llms.py: "Open data" section (BAJUS history page, JSON and CSV downloads, coverage, credit line) and a quick answer "What is the latest BAJUS gold price?", both generated from bajus-history.json at build time (task from A35).
@@ -73,4 +88,4 @@ Patterns: dealers (APMEX, JM Bullion, Royal Mint) repeat several URLs per query;
 - A03 (message): vori-to-gram is the clearest citation gap.
 
 ## Next tests
-Re-run the same 11 questions weekly; add 10k gold worth, white vs yellow gold, is gold magnetic, zakat on silver, gold IRA rules once pages exist. Added 12 Dec: HUID, premium over spot, IRS dealer reporting, UK gold CGT, scrap gold. Record the first date any of our URLs appears.
+Re-run the same 11 questions weekly; add 10k gold worth, white vs yellow gold, is gold magnetic, zakat on silver, gold IRA rules once pages exist. Added 12 Dec: HUID, premium over spot, IRS dealer reporting, UK gold CGT, scrap gold. Added 13 Dec: PHP, SGD, HKD and USD price queries (re-test 17 Dec). Record the first date any of our URLs appears.

@@ -88,6 +88,33 @@ def _bajus():
     return [qa], sec
 
 
+# Currency pages whose dated, answer-first lede is repeated in llms.txt. Search returns Markdown copies of
+# competitors' price pages (meltvalue .md, A21 message 20261212T1040); this gives answer engines the same plain
+# statement without a second URL per page. Head-term pages with impressions first (BOARD, decision 35).
+PRICE_FIRST = ["usd", "php", "sgd", "hkd"]
+
+
+def _price_ledes(pages):
+    """The bold first sentence(s) of each /gold-price/<cur>/ page, plain text, read from the built page body so
+    the date and figures always match the page."""
+    import html, re
+    out = []
+    curs = [p["path"].split("/")[2] for p in pages.values()
+            if re.fullmatch(r"/gold-price/[a-z]{3}/", p["path"]) and not p.get("noindex")]
+    curs = [c for c in PRICE_FIRST if c in curs] + sorted(c for c in curs if c not in PRICE_FIRST)
+    for c in curs:
+        pth = f"/gold-price/{c}/"
+        m = re.search(r"<strong>((?:Gold|Gold rate|Gold price)[^<]{0,80}?today.*?)</strong>", pages[pth].get("body") or "", re.S)
+        if not m:
+            continue
+        t = html.unescape(re.sub(r"<[^>]+>", "", m.group(1)))
+        t = re.sub(r"\s+", " ", t).strip()
+        if "\u2026" in t or "..." in t or len(t) < 60:
+            continue
+        out.append(f"- {t} Live page: {DOMAIN}{pth}")
+    return out
+
+
 def _line(path, title, desc):
     return f"- [{title}]({DOMAIN}{path}): {desc}"
 
@@ -103,10 +130,15 @@ def build(out):
     qa = [f"- {q} {a} Source page: {DOMAIN}{pth}" for q, a, pth in QA if pth in pages]
     bq, open_data = _bajus() if BAJUS_PAGE in pages or any(x["slug"] == "bajus-gold-price-history" for x in newest()) else ([], "")
     qa += bq
+    ledes = _price_ledes(pages)
     trust = [_line(pth, pages[pth]["title"], pages[pth]["desc"]) for pth in ("/methodology/", "/editorial-policy/", "/about/", "/contact/", "/disclosures/") if pth in pages]
     head = f"# {BRAND}\n\n> {SUMMARY}\n\n"
     body = (("## Quick answers\n" + "\n".join(qa) + "\n\n" if qa else "") +
             open_data +
+            ("## Gold prices today (spot-based, dated)\n"
+             "Each line repeats the first statement of the live price page: the gold value at the last reported spot price, "
+             "before dealer margins, making charges and tax. The pages update live; figures here change with each build.\n"
+             + "\n".join(ledes) + "\n\n" if ledes else "") +
             "## Flagship tools and calculators\n" + "\n".join(tools) + "\n\n"
             "## Live gold prices\n" + "\n".join(prices) + "\n\n"
             "## How-to guides\n" + "\n".join(howto) + "\n\n"
