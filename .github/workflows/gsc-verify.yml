@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       step:
-        description: "token or verify"
+        description: "token, verify or add"
         required: true
         default: "token"
 
