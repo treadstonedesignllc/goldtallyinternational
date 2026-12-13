@@ -9,8 +9,29 @@ _in_steps = [
 
 _pieces = [("22K necklace", 40, 22), ("22K bangles, pair", 30, 22), ("18K ring", 6, 18), ("1 oz gold coin", OZT, 24), ("100 g bar", 100, 24)]
 
-guide("how-to-insure-gold", "How to insure gold jewellery and bullion", "Insuring gold",
-      "How to insure gold jewellery, coins and bars: home policy limits, specifying high value items, valuations, bank lockers and vault storage, with sources.",
+
+def _in_when():
+    from registry import REF
+    return REF["updated"].strftime("%d %B %Y").lstrip("0") if REF else ""
+
+
+def _in_ref_table():
+    """Dated gold value of the example collection in USD, GBP and INR (A41, queue row 79); example table without a reference price."""
+    from registry import REF, ref_has, money_ref, OZT_G, PURITY
+    if not REF or not all(ref_has(c) for c in ("GBP", "INR")):
+        return ""
+    pg = REF["oz"] / OZT_G
+    vals = [(_n, _w, _k, _w * PURITY[_k] * pg) for _n, _w, _k in _pieces]
+    tot = sum(v[3] for v in vals)
+    rows = [[_n, f"{_w:.2f} g" if _w == OZT else f"{_w:g} g", f"{_k}K", money_ref(_v, "USD", 0), money_ref(_v, "GBP", 0), money_ref(_v, "INR", 0)] for _n, _w, _k, _v in vals]
+    rows.append(["Total", f"{sum(x[1] for x in _pieces):.1f} g", "", money_ref(tot, "USD", 0), money_ref(tot, "GBP", 0), money_ref(tot, "INR", 0)])
+    return (f'<p><strong>At the last reported spot price of {money_ref(REF["oz"], "USD", 0)} an ounce ({_in_when()}), the gold alone in this small collection is worth about '
+            f'{money_ref(tot, "USD", 0)}, {money_ref(tot, "GBP", 0)} or {money_ref(tot, "INR", 0)}</strong>, many times a typical $1,500 or £1,500 jewellery limit. The <a href="/gold-price/">gold price today</a> page shows the live rate.</p>'
+            + tbl(["Piece", "Weight", "Karat", "USD", "GBP", "INR"], rows, f"Gold value of a small collection on {_in_when()}"))
+
+
+guide("how-to-insure-gold", "Gold Insurance: How to Insure Gold Jewellery and Bullion", "Insuring gold",
+      "Insuring gold: typical $1,500 and £1,500 jewellery limits, how to schedule pieces, what your gold is worth today, bank locker liability and vault cover.",
       "bill", 8, f'''
 <p><strong>To insure gold, list and value each piece, check the single item and jewellery limits in your home or contents policy, and name any item worth more than those limits on the policy or on a separate jewellery policy.</strong> Standard home policies usually cap jewellery cover at a low amount: the Insurance Information Institute puts the typical US theft limit at about $1,500, and Which? says UK single item limits are often around £1,500. Gold in a bank locker or vault needs separate checks, because the bank or vault may not insure it for you.</p>
 
@@ -29,11 +50,11 @@ guide("how-to-insure-gold", "How to insure gold jewellery and bullion", "Insurin
 <p>Sources: Insurance Information Institute pages on <a href="https://www.iii.org/article/special-coverage-for-jewelry-and-other-valuables" rel="noopener" target="_blank">coverage for jewellery and valuables</a>, <a href="https://www.which.co.uk/money/insurance/home-insurance/guides/home-insurance-explained" rel="noopener" target="_blank">Which? home insurance explained</a> and the <a href="https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12146&amp;Mode=0" rel="noopener" target="_blank">RBI circular of 18 August 2021</a>. Limits differ by insurer and policy, so read your own schedule.</p>
 
 <h2>What is your gold worth for insurance?</h2>
-<p>Start with the gold value: weight times purity times the price per gram. The table shows the method at our <strong>example</strong> price.</p>
-{tbl(["Piece", "Weight", "Karat", "Example gold value"], [
+<p>Start with the gold value: weight times purity times the price per gram.</p>
+{_in_ref_table() or ('<p>The table shows the method at our <strong>example</strong> price.</p>' + tbl(["Piece", "Weight", "Karat", "Example gold value"], [
     [_n, f"{_w:.2f} g" if _w == OZT else f"{_w:g} g", f"{_k}K", money(melt(_w, _k))] for _n, _w, _k in _pieces
-] + [["Total", f"{sum(x[1] for x in _pieces):.1f} g", "", money(sum(melt(x[1], x[2]) for x in _pieces))]], "Example gold value of a small collection")}
-<p>Gold value is a floor, not the insured value. Replacing a necklace means paying making charges and tax again, and a coin or bar costs a premium over spot. Insurers generally ask for replacement value, so a valuer's figure for jewellery is usually well above melt value. In this example, the collection is worth far more than a $1,500 or £1,500 limit on gold content alone. Use the <a href="/tools/gold-value-calculator/">gold value calculator</a> for your own pieces, and <a href="/guides/how-jewellery-prices-are-calculated/">how jewellery prices are calculated</a> for what replacement would cost.</p>
+] + [["Total", f"{sum(x[1] for x in _pieces):.1f} g", "", money(sum(melt(x[1], x[2]) for x in _pieces))]], "Example gold value of a small collection"))}
+<p>Gold value is a floor, not the insured value. Replacing a necklace means paying making charges and tax again, and a coin or bar costs a premium over spot. Insurers generally ask for replacement value, so a valuer's figure for jewellery is usually well above melt value. Use the <a href="/tools/gold-value-calculator/">gold value calculator</a> for your own pieces, and <a href="/guides/how-jewellery-prices-are-calculated/">how jewellery prices are calculated</a> for what replacement would cost.</p>
 
 <h2>Specifying, scheduling and floaters</h2>
 <p>The Insurance Information Institute describes two ways to cover more in the US. You can raise the jewellery limit on the policy, which costs less but keeps per item and total caps. Or you can buy a floater, also called scheduling, which lists each item with its value and covers more kinds of loss, including accidental loss such as a ring lost down a drain. It says items must be professionally appraised before a floater is issued.</p>
@@ -55,4 +76,4 @@ guide("how-to-insure-gold", "How to insure gold jewellery and bullion", "Insurin
             ("How often should I revalue my gold for insurance?", "Whenever the gold price or your collection changes significantly. Reviewing the list at each renewal is a simple routine.")],
       tools=[("/my-gold/", "My Gold Vault"), ("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator")],
       keyfigs=[("US jewellery theft limit", "About $1,500"), ("UK single item limit", "Often about £1,500"), ("RBI locker liability", "100 × annual rent")],
-      howto=_in_steps, date="2026-12-09", cat="howto")
+      howto=_in_steps, date="2026-12-09", updated="2026-12-13", cat="howto")
