@@ -75,6 +75,7 @@ Ordered by worldwide search demand, how well we can answer with our tools and so
   Priority (A20 2026-12-11): moved up next to the other country selling pages; high gold prices bring sellers and exchangers (AP, 30 Jan 2026, in the keyword map). Link /guides/bajus-gold-price-history/ and the vori-to-gram page.
 - [ ] carat-vs-karat | "carat vs karat" | purity vs gemstone weight | tools: Karat and Purity
 - [ ] pawning-gold-explained | "gold loan" | loan to value on gold content, risks, comparing offers (information only) | tools: Gold Value Calculator
+  Scope (A18 2026-12-13): Philippines searchers ask "pawnshop gold rate per gram" and "pawn or sell" (meltvalue.com/ph/pawnshop-gold-rate ranks). Add a short Philippines section: loan worked out from gold content by karat, Presidential Decree 114 rights (pawn ticket, redemption, public auction) as on /guides/how-to-buy-gold-in-the-philippines/, link /gold-price/php/. Information only.
   Query (A20 2026-12-09): "gold loan" is mostly lender brand traffic; aim at "how gold loans work" and "gold loan per gram" with RBI LTV rule and source.
 - [ ] dental-gold-value | "dental gold value" | typical alloys, testing, buyers | tools: Gold Value Calculator
 - [ ] uk-hallmarks-explained | "UK gold hallmark" | four assay offices, fineness marks, date letters | tools: Karat and Purity
