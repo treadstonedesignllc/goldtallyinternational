@@ -177,7 +177,8 @@ def footer(link, lang="en"):
 <footer class="ftr"><div class="wrap"><div class="ftr-grid">
 <div><a class="brand" href="{link("/")}" aria-label="Gold Tally International home"><picture><source srcset="{link("/assets/img/logo.webp")}" type="image/webp"><img class="logo" src="{link("/assets/img/logo.png")}" width="207" height="44" alt="Gold Tally International" loading="lazy" decoding="async"></picture></a>
 <p class="mt1" style="max-width:26em">{locales.t("tagline", lang, "Every gold calculation, in one place. Prices with their source and time, formulas on every tool, and no predictions.")}</p>
-<p class="small" style="color:#9B9281;max-width:28em">Gold Tally International is owned and operated by <a href="{COMPANY_URL}" rel="noopener">{COMPANY}</a>, Dubai, United Arab Emirates. Information only: not financial, tax or religious advice.</p></div>
+<p class="small" style="color:#9B9281;max-width:28em">Gold Tally International is owned and operated by <a href="{COMPANY_URL}" rel="noopener">{COMPANY}</a>, Dubai, United Arab Emirates. Information only: not financial, tax or religious advice.</p>
+<p class="small" style="color:#9B9281">Follow Gold Tally International: {" · ".join(f'<a href="{u}" rel="me noopener">{n}</a>' for n, u in SOCIAL)}</p></div>
 {col("Tools", tools)}{col("Gold prices", prices)}{col("Gold Tally International", co)}
 </div>
 <p class="small" style="color:#9B9281;margin:28px 0 0">Gold and silver prices: xaus.com. <a href="https://www.exchangerate-api.com" rel="noopener">Rates By Exchange Rate API</a>. Figures are spot-based, before tax and making charges.</p>

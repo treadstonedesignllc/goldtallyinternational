@@ -20,7 +20,11 @@ ORG_DESC = ("Free gold tools and guides: My Gold Vault values your gold piece by
             "the Gold Market Signal reads market conditions four times a day, plus live gold prices in 36 currencies.")
 # Official profiles only, added once the owner has created them (LinkedIn, Crunchbase, Wikidata, social accounts).
 # Drafts for the owner are in ops/outbox/listings/. Never list a profile the company does not control.
-SAME_AS = []
+# A35 13 Dec 2026: the three channels the company runs (CEO_LOG decisions 36 and 37; Postiz channels in ops/data/social/latest.json).
+SAME_AS = ["https://www.instagram.com/goldtallyinternational/",
+           "https://www.youtube.com/@goldtallyinternational",
+           "https://www.pinterest.com/goldtallyinternational/"]
+SOCIAL = [("Instagram", SAME_AS[0]), ("YouTube", SAME_AS[1]), ("Pinterest", SAME_AS[2])]
 ORG_REF = {"@type": "Organization", "@id": ORG_ID, "name": BRAND, "url": DOMAIN + "/",
            "logo": {"@type": "ImageObject", "url": LOGO}}
 
