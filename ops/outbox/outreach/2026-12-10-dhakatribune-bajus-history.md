@@ -1,6 +1,6 @@
 To: not found (dhakatribune.com shows its footer addresses only as protected links)
 Subject: Your 11 December gold cut, and every BAJUS change since September
-Status: hold: no email address could be read. The four "Connect With Us" addresses in the dhakatribune.com footer are hidden from automated readers and no contact page is linked. Owner: open dhakatribune.com, use the news address in the footer, then this is ready. Our page is built in dist/site and went live with the 11 Dec deploy. A35, 12 Dec: licence sentence updated to CC BY 4.0; the page shows it after the next deploy, so send only once it does.
+Status: hold: no email address could be read. The four "Connect With Us" addresses in the dhakatribune.com footer are hidden from automated readers and no contact page is linked. Owner: open dhakatribune.com, use the news address in the footer, then this is ready. Our page is built in dist/site and went live with the 11 Dec deploy. A35, 12 Dec: licence sentence updated to CC BY 4.0. A26, 13 Dec: the CC BY 4.0 sentence is in dist/site/guides/bajus-gold-price-history/ and goes live with the 13 Dec noon deploy, so the only thing left is the address.
 
 Hello,
 

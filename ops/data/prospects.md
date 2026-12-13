@@ -27,11 +27,19 @@ Rules: honest and personal, no link swaps, no payment, no asking for keyword anc
 | 2026-12-12 | LaunchGood blog: Gold Nisab value https://www.launchgood.com/v4/blog/gold-nisab-value (17 Nov 2024, Yusuf Jaffar) | no editorial contact on page (support.launchgood.com only) | /guides/how-to-pay-zakat-on-gold-step-by-step/ | 85 g nisab with an unsourced "around $7,500" that its own $60/g example does not match | new: find an editorial contact |
 | 2026-12-12 | The Gold Bullion (UK dealer): What is 916 Gold https://www.thegoldbullion.co.uk/blog/what-is-916-gold/ (8 Jan 2019) | email protected | none | Calls 24 carat "gold 990"; a dealer would not link a price site | low fit |
 | 2026-12-12 | Miami University library guide: Gems and Precious Metals https://libguides.lib.miamioh.edu/geology/gems_metals | phone only | none | Page body "not currently available" | low fit |
+| 2026-12-13 | Capri Loans (India, gold loans): How Many Grams Are in 1 Tola of Gold and Its Value in India? https://www.capriloans.in/blogs/how-many-grams-are-in-1-tola-of-gold-and-its-value-in-india (17 Jan 2025) | media@capriglobal.in (media queries, read on https://www.capriloans.in/contact-details/) | /guides/tola-to-grams/ | Says "1 tola of gold is equivalent to 10 or 11.66 grams", no source; our page cites the Assam Standard Weights Act 1955 and NIST | ready: 2026-12-13-capriloans-tola-grams.md |
+| 2026-12-13 | Pocketful (India): 1 Tola Gold in Grams https://www.pocketful.in/blog/how-many-grams-is-1-tola-of-gold/ (updated 12 Jun 2026) | https://www.pocketful.in/contact (fetch refused 13 Dec) | /guides/tola-to-grams/ | Calls 11.66 g "the official" conversion with no source | hold (contact page not read): 2026-12-13-pocketful-tola-source.md |
+| 2026-12-13 | Royal Dubai Jewellers (Mississauga, Canada): 21k jewelry vs 22k jewelry https://www.royaldubaijewellers.com/blogs/news/21k-jewelry-vs-22k-jewelry-gold-purity (1 Dec 2023) | form https://www.royaldubaijewellers.com/pages/contact-us (no email shown) | /tools/gold-price-widget/ (CAD, 21K and 22K) | Shopify jeweller explaining 21K and 22K, shows no gold rate | ready (form): 2026-12-13-royaldubaijewellers-widget.md |
+| 2026-12-13 | Poonawalla Fincorp: Pavan and Tola to Gram https://poonawallafincorp.com/blogs/gold-loan/how-to-convert-gold-measurements-pavan-to-gram-tola-to-gram-and-more (25 Apr 2026) | phone only on page | /guides/tola-to-grams/ | 11.66 g, notes jewellers may round to 10 g; correct enough, no contact route | low fit |
+| 2026-12-13 | Masymetric (jeweller blog, 2020): gold karats https://masymetric.squarespace.com/blog/2020/7/23/everything-you-need-to-know-about-gold-karats | none shown | /guides/what-is-916-gold/ | 22K "91.6% gold + 8.6% alloy" sums to 100.2%; no contact | low fit |
+| 2026-12-13 | Sheffield Assay Office useful links https://www.assayoffice.co.uk/resources/useful-links | info@assayoffice.co.uk | none | Lists only trade bodies and regulators, no price sites | low fit |
+| 2026-12-13 | Gold Traders UK https://www.gold-traders.co.uk/resources.asp | form /contact/ | none | Dealer with its own price and calculators; URL shows the homepage, no resource list | low fit |
 
 ## Not prospects (checked)
 - GramToTola (examplevercelproject.vercel.app): a competing converter site.
 - Aditya Birla Capital, GeeksforGeeks tola pages: large publishers with no contact route on the page; unit figures rounded (11.66 g, 31.1 g) but not wrong enough to justify a pitch.
 - finnotes.org book page: a 2019 paid book listing, no resource list.
+- goldsilver.ai, monitoring-money.com, Chron "price gold per gram": competing price sites or no contact; figures (87.5%, 91.67%, 31.1035 g) are right or only rounded.
 
 ## Waiting on other agents
-- BAJUS rate history: page live since the 11 Dec deploy. bdnews24, UNB and FE are in Gmail drafts; TBS and Dhaka Tribune wait only for a readable newsroom address.
+- BAJUS rate history: page live since the 11 Dec deploy. bdnews24, UNB and FE are in Gmail drafts; TBS and Dhaka Tribune wait only for a readable newsroom address (CC BY 4.0 sentence in dist/site, live 13 Dec noon).

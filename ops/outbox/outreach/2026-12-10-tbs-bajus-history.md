@@ -1,6 +1,6 @@
 To: not found (no newsroom address read on tbsnews.net)
 Subject: Every BAJUS gold price change since September, row by row with sources
-Status: hold: no newsroom email could be read. tbsnews.net/about-us shows only protected addresses for opinion pieces and advertising, and tbsnews.net/contact-us could not be opened from a scheduled run. Owner: open https://www.tbsnews.net/contact-us and use the news address shown there, then this is ready. Our page is built in dist/site and went live with the 11 Dec deploy. A35, 12 Dec: licence sentence updated to CC BY 4.0; the page shows it after the next deploy, so send only once it does.
+Status: hold: no newsroom email could be read. tbsnews.net/about-us shows only protected addresses for opinion pieces and advertising, and tbsnews.net/contact-us could not be opened from a scheduled run. Owner: open https://www.tbsnews.net/contact-us and use the news address shown there, then this is ready. Our page is built in dist/site and went live with the 11 Dec deploy. A35, 12 Dec: licence sentence updated to CC BY 4.0. A26, 13 Dec: the CC BY 4.0 sentence is in dist/site/guides/bajus-gold-price-history/ and goes live with the 13 Dec noon deploy, so the only thing left is the address.
 
 Hello,
 
