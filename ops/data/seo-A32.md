@@ -105,3 +105,12 @@
 - Links: "Gold rate today in other countries" list on all 8 head-term pages, link text = country + unit/karat sold there.
 - Evidence limits: BSP pawnshop rules read from a pawnshop chain's copy, not bsp.gov.ph (not opened); the 30% rule carries no circular number there, so the page says to confirm with the BSP. No source for whether shop prices must include VAT, so not stated.
 - Expected effect: PHP (position 4.6 to 5.6 on "gold rate today") answers the pawn questions next to the rate; USD answers the per dwt quotes US buyers use (Tucson query at 8.1).
+
+## 2026-12-13T02:44Z (run 11)
+- Inbox: A21 SERP formats (SGD buy-back gap, HKD mace and HKGX name), A31 head-term rule, A09 CEO orders. Locked queue rows 8 and 9 (02:42Z), cleared on push.
+- Finding: SGD and HKD had no dated answer-first lede, against the head-term rule (first sentence gives the dated figure in the local unit); both are decision 35 click-focus pages (SGD 365, HKD 167 impressions, 0 clicks).
+- SGD (row 9): dated lede "Gold price today in Singapore" with 999 and 916 per gram, GST note; per gram FAQ. New H2 "How Singapore jewellers price 916 and 999 gold, and what they pay back": CaseTrust-SJA kit (updated 1 Jan 2024: receipt shows retail gold price with labour charges, nett gold weight, fineness; tag weight is nett; weigh on request; no gold loss charge; written exchange terms) and the CASE, SJA and SPA release of 9 Jul 2026 (buy-back terms in writing; SJA: gold-wrapped silver has no trade-in value). Answers the buy-back question no SERP competitor answers (A21).
+- HKD (row 8): dated lede per tael (24K chuk kam, 18K); mace column in the tael table (live via data-unit-g2); H2 "How Hong Kong gold shops price gold, and how to check the weight": tael, mace, candareen ratios and the ~38 g general tael vs 37.429 g gold tael (Customs and Excise weights page), scale at 0, quote checks; HKGX cited from hkgx.com.hk (succeeded CGSE 1 Jan 2025). FAQs: per tael today, mace in grams.
+- Evidence limits: no source opened for a shop's posted buy and sell boards in Hong Kong or for any typical spread, so none stated. ifec.org.hk page 404. CaseTrust rules bind accredited jewellers only; the page says so.
+- Similarity (5-shingle Jaccard vs all price pages): SGD 0.22 (MXN), HKD 0.26 (JPY).
+- Expected effect: the snippet for "gold price today in Singapore/Hong Kong" now shows today's figure in the local unit; better CTR on the decision 35 pages. Measure 17 and 18 Dec.

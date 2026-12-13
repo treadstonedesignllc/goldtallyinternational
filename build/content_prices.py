@@ -220,7 +220,7 @@ CUR_PAGES += [
     ("hkd", "HKD", "Hong Kong dollars", "Gold Price Today in Hong Kong: Per Tael and Gram in HKD", "Gold price in Hong Kong today, per tael and per gram",
      "Today's gold price in Hong Kong per tael (37.429 g), per gram and per ounce in Hong Kong dollars for 24K chuk kam, 22K and 18K, with a price graph.",
      ["Hong Kong jewellers, banks and bullion dealers quote gold in Hong Kong dollars per tael (leung) of 37.429 g. To turn a per gram price into a per tael price, multiply by 37.429; to go back, divide by 37.429.",
-      "The Chinese Gold and Silver Exchange Society, founded in 1910, ran Hong Kong's tael gold market for more than a century; the Hong Kong Gold Exchange succeeded it on 1 January 2025 (<a href='https://bullionstar.com/gold-university/hong-kong-gold-market' rel='noopener' target='_blank'>BullionStar</a>).",
+      "The Chinese Gold and Silver Exchange Society, founded in 1910, ran Hong Kong's tael gold market for more than a century; the Hong Kong Gold Exchange (HKGX) succeeded it as the city's physical gold and silver trading venue on 1 January 2025 (<a href='https://hkgx.com.hk/en/whatis' rel='noopener' target='_blank'>HKGX, What is HKGX</a>).",
       "Chuk kam (足金) jewellery must be at least 999 parts per thousand pure under Hong Kong law and is sold by weight. 18K is used for diamond and designer pieces.",
       "Hong Kong charges no GST, VAT, sales tax or import duty on gold (<a href='https://bullionstar.com/gold-university/hong-kong-gold-market' rel='noopener' target='_blank'>BullionStar</a>). Use the <a href='/tools/gold-unit-converter/'>gold unit converter</a> to switch between taels, grams and ounces."],
      [("How many grams is a tael in Hong Kong?", "37.429 grams, about 1.2 troy ounces. Mainland China's market tael is 50 grams."),
@@ -592,6 +592,13 @@ def _sgd_block():
             f'<li><strong>Banks</strong> show two prices: the price at which the bank sells to you and the price at which it buys back. UOB publishes both in Singapore dollars and says they are indicative and can change without notice. It buys back only gold bars and coins first bought from UOB or OUB Singapore, with the invoice and the seal intact, and gold bought from 1 March 2025 only from holders of a UOB Singapore current or savings account ({uob}).</li>'
             f'<li><strong>Bullion dealers</strong> price bars and coins at a premium over spot that is larger on small sizes.</li></ul>'
             f'<p>To judge an offer, divide it by the gold weight and compare it with the row for the same karat today. To work out the gold in a piece from its weight and karat, use the <a href="/tools/gold-value-calculator/">gold value calculator</a>. Prices in neighbouring Malaysia are on the <a href="/gold-price/myr/">harga emas page</a>, and the <a href="/gold-price/22k/">22K gold price</a> lists 916 in every currency.</p>'
+            f'<h2>How Singapore jewellers price 916 and 999 gold, and what they pay back</h2>'
+            f'<p>Jewellers accredited under the CaseTrust-SJA scheme of the Consumers Association of Singapore (CASE) and the Singapore Jewellers Association agree to these rules (<a href="https://www.case.org.sg/casetrust/wp-content/uploads/2024/01/Info-Kit-Jewellery-Business-1-Jan-2024.pdf" rel="noopener" target="_blank">CaseTrust-SJA information kit, updated 1 January 2024</a>):</p>'
+            f'<ul><li>The receipt for 916 and 999 gold jewellery shows the retail gold price with labour charges, the nett gold weight and the gold fineness.</li>'
+            f'<li>The weight on the price tag is the nett weight of the piece, without the tag or any gold loss, and the shop weighs the piece on request after the sale, without tag or label.</li>'
+            f'<li>The shop does not charge for gold lost in making.</li>'
+            f'<li>Exchange and refund terms, with time limits and conditions, are written down.</li></ul>'
+            f'<p>A jeweller&apos;s buy-back price per gram is lower than its selling price, and no law sets the gap. On 9 July 2026 CASE, the Singapore Jewellers Association and the Singapore Pawnbrokers&apos; Association asked consumers to get any promised buy-back, exchange or return terms in writing, and warned that &quot;gold wrapped&quot; silver jewellery (金包银) carries only a thin gold layer; the Singapore Jewellers Association states that it has no trade-in value (<a href="https://www.case.org.sg/wp-content/uploads/2026/07/MEDIA-RELEASE-CASE-SJA-and-SPA-alert-consumers-on-ambiguous-use-of-gold-wrapped-for-jewellery-070726-0441.pdf" rel="noopener" target="_blank">CASE, SJA and SPA media release</a>). Before you buy, ask what the shop would pay per gram for the same piece today; the difference from the selling price is the cost of a round trip.</p>'
             f'<h2>GST on gold in Singapore by product</h2>'
             f'<p>Summary of the IRAS and Singapore Customs rules cited above. Tax rules change, so confirm with IRAS.</p>'
             f'<div class="tbl-wrap"><table class="tbl"><caption>How GST applies to gold in Singapore (IRAS, Singapore Customs)</caption><thead><tr><th scope="col">Item</th><th scope="col">Category</th><th scope="col">GST</th></tr></thead><tbody>{rows}</tbody></table></div>'
@@ -724,12 +731,19 @@ def _hkd_block():
     from registry import ref_has, ref_karat_g, money_ref
     ks = [(24, "999"), (22, "916"), (21, "875"), (18, "750")]
     pre = ref_has("HKD")
-    rows = "".join(f'<tr><th scope="row">{k}K <small>{m}</small></th><td>{money_ref(ref_karat_g(k), "HKD") if pre else "…"}</td><td>{money_ref(ref_karat_g(k) * 37.429, "HKD") if pre else "…"}</td></tr>' for k, m in ks)
-    return (f'<h2>Gold price per tael (37.429 g) today</h2>'
-            f'<p>One Hong Kong tael is 37.429 grams. The table converts the live per gram price to a tael for each karat. Shop and bank prices per tael add a dealer margin, and jewellery adds a workmanship charge, so compare a quote with the figure for the same karat on the same day.</p>'
-            f'<div class="tbl-wrap"><table class="tbl"><caption>Gold price per gram and per tael in Hong Kong dollars (spot-based)</caption><thead><tr><th scope="col">Karat</th><th scope="col">Per gram</th><th scope="col">Per tael (37.429 g)</th></tr></thead><tbody data-unit-table="HKD" data-unit-g="37.429">{rows}</tbody></table></div>'
+    rows = "".join(f'<tr><th scope="row">{k}K <small>{m}</small></th><td>{money_ref(ref_karat_g(k), "HKD") if pre else "…"}</td><td>{money_ref(ref_karat_g(k) * 37.429, "HKD") if pre else "…"}</td><td>{money_ref(ref_karat_g(k) * 3.7429, "HKD") if pre else "…"}</td></tr>' for k, m in ks)
+    return (f'<h2 id="hkd-tael-table">Gold price per tael (37.429 g) today</h2>'
+            f'<p>One Hong Kong tael is 37.429 grams, and one mace (tsin) is a tenth of a tael, 3.7429 grams. The table converts the live per gram price to a tael and a mace for each karat. Shop and bank prices per tael add a dealer margin, and jewellery adds a workmanship charge, so compare a quote with the figure for the same karat on the same day.</p>'
+            f'<div class="tbl-wrap"><table class="tbl"><caption>Gold price per gram and per tael in Hong Kong dollars (spot-based)</caption><thead><tr><th scope="col">Karat</th><th scope="col">Per gram</th><th scope="col">Per tael (37.429 g)</th><th scope="col">Per mace (3.7429 g)</th></tr></thead><tbody data-unit-table="HKD" data-unit-g="37.429" data-unit-g2="3.7429">{rows}</tbody></table></div>'
             f'<h2>Gold marks in Hong Kong: 足金 and karats</h2>'
             f'<p>The Trade Descriptions (Marking) (Gold and Gold Alloy) Order (Cap. 362A) sets the minimum fineness behind each mark on gold sold at retail: 足金 (chuk kam) at least 999 parts per thousand, 22 carat at least 916.6, 18 carat at least 750, 14 carat at least 585 and 9 carat at least 375 (<a href="https://www.wipo.int/wipolex/en/text/187038" rel="noopener" target="_blank">Cap. 362A, WIPO Lex</a>). A 2008 amendment raised the 足金 standard from 990 to 999 (<a href="https://www.legco.gov.hk/yr07-08/english/subleg/negative/ln082-08-e.pdf" rel="noopener" target="_blank">L.N. 82 of 2008</a>). Bars from the old exchange carry a purity of at least 99%, and most are stamped 99.90 or 99.99 (<a href="https://www.lbma.org.uk/wonders-of-gold/items/five-tael-biscuit-bars" rel="noopener" target="_blank">LBMA</a>).</p>'
+            f'<h2>How Hong Kong gold shops price gold, and how to check the weight</h2>'
+            f'<p>Hong Kong gold weights are written in taels, mace and candareen (fan): one mace is a tenth of a tael and one candareen a tenth of a mace. Hong Kong&apos;s general Chinese weight table is different: there a tael is one sixteenth of a catty, and a catty is about 0.61 kg, so a tael of food or other goods weighs about 38 g, not the 37.429 g gold tael (<a href="https://www.customs.gov.hk/en/consumer_protection/weights_measures/index.html" rel="noopener" target="_blank">Customs and Excise Department, weights and measures</a>). The same department, which enforces the Weights and Measures Ordinance (Cap. 68), tells shoppers to check that a scale reads 0 before goods go on it.</p>'
+            f'<ul><li><strong>Ask for the weight in grams as well as taels and mace</strong>, so you can check it against the table above.</li>'
+            f'<li><strong>Ask for the gold price and the workmanship charge as separate figures.</strong> Chuk kam is sold by weight. If a piece has only one price, ask for its weight and karat and work out the gold value with the table above.</li>'
+            f'<li><strong>Ask for the buying price on the same day.</strong> The gap between a shop&apos;s selling and buying price per tael is its spread, and it is the cost of a round trip.</li>'
+            f'<li><strong>Check the mark.</strong> 足金 must be at least 999 fine under Cap. 362A, as set out above.</li></ul>'
+            f'<p>For buying steps, receipts and marks, see <a href="/guides/how-to-buy-gold-in-hong-kong/">how to buy gold in Hong Kong</a>.</p>'
             f'<p>For other units, see <a href="/guides/gold-weight-units-around-the-world/">gold weight units around the world</a>. For prices in mainland China, where the market tael is 50 g and gold is quoted per gram, see the <a href="/gold-price/cny/">gold price in China today</a>, and for pure gold in every currency, the <a href="/gold-price/24k/">24K gold price</a>.</p>')
 
 
@@ -1016,6 +1030,36 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
                 ("What is a Centenario worth in gold today?",
                  f"A Centenario (50 pesos) weighs 41.667 g at 900 fineness and holds 37.5 g of fine gold, about 1.2057 troy ounces. At the last reported price ({d}) that gold was worth about {m(ref_karat_g(24) * 37.5)}. "
                  "Dealers sell the coin above its gold value and buy it back below it, so ask for both prices.")] + [f for f in faqs if f[0] != "How much gold is in a Centenario?"]
+        fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
+    if slug == "sgd" and ref_has("SGD"):
+        # Answer-first dated lede for "gold price today in Singapore", 916 and 999 per gram (A32, 13 Dec, queue row 9, CEO decisions 22 and 35)
+        d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+        m = lambda v: money_ref(v, "SGD")
+        lede = (f"<strong>Gold price today in Singapore: at the last reported price ({d}), 999 gold (24K) was {m(ref_karat_g(24))} per gram "
+                f"and 916 gold (22K) {m(ref_karat_g(22))} per gram, the gold value before a jeweller's workmanship charge and 9% GST on jewellery.</strong> "
+                "Investment bars and listed coins are exempt from GST. The board below updates live with the time of each price; "
+                "jewellers sell above these figures and buy back below them, so compare any quote per gram with the same karat. "
+                "For 916 in other currencies see the <a href='/gold-price/22k/'>22K gold price</a>, and for Malaysia the <a href='/gold-price/myr/'>harga emas page</a>.")
+        faqs = [("What is the gold price today in Singapore per gram?",
+                 f"At the last reported price ({d}), the gold value was {m(ref_karat_g(24))} per gram of 999 (24K) gold, {m(ref_karat_g(22))} of 916 (22K), "
+                 f"{m(ref_karat_g(18))} of 750 (18K) and {m(ref_karat_g(14))} of 585 (14K). These are spot-based figures before GST and workmanship. "
+                 "The board on this page shows the live figure.")] + faqs
+        fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
+    if slug == "hkd" and ref_has("HKD"):
+        # Answer-first dated lede for "gold price today in Hong Kong" per tael (A32, 13 Dec, queue row 8, CEO decisions 22 and 35)
+        d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+        m = lambda v: money_ref(v, "HKD")
+        lede = (f"<strong>Gold price today in Hong Kong: at the last reported price ({d}), one tael (37.429 g) of 足金 chuk kam gold held gold worth about {m(ref_karat_g(24) * 37.429)}, "
+                f"or {m(ref_karat_g(24))} per gram, and 18K was {m(ref_karat_g(18) * 37.429)} per tael.</strong> "
+                "These are gold values before the shop's spread and workmanship charge; Hong Kong charges no VAT or sales tax on gold. "
+                "The board below updates live with the time of each price, and the <a href='#hkd-tael-table'>tael table</a> gives 22K, 21K and the mace. "
+                "A shop sells above these figures and buys below them, so compare any quote per tael with the same karat.")
+        faqs = [("What is the gold price per tael in Hong Kong today?",
+                 f"At the last reported price ({d}), the gold value of one tael (37.429 g) was about {m(ref_karat_g(24) * 37.429)} for 24K chuk kam, "
+                 f"{m(ref_karat_g(22) * 37.429)} for 22K and {m(ref_karat_g(18) * 37.429)} for 18K. A shop's selling price is higher and its buying price lower. "
+                 "The board on this page shows the live figure."),
+                ("How many grams is a mace of gold in Hong Kong?",
+                 "3.7429 grams. A mace (tsin) is one tenth of the 37.429 g gold tael, and a candareen (fan) is one tenth of a mace, 0.37429 g.")] + faqs
         fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     if slug == "jpy" and ref_has("JPY"):
         # Answer-first dated lede for "gold price for today" and "22k gold price in japan", per gram with the consumption tax (A41, 11 Dec, queue row 30, CEO decision 22)
