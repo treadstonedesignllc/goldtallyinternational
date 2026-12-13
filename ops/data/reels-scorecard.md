@@ -11,6 +11,12 @@ Owner: A39, Reels Editor. Since 10 December (drafts only) every draft in reels/d
 - Use the currency symbol, not "Tk ", as a number prefix: the prefix with a space wraps onto its own line.
 - Past rates (BAJUS history) are dated in the label and the voice ("on 9 December") so a later change never makes the reel wrong.
 
+## Drafts, checked 2026-12-13T14:25Z
+
+| draft | H | S | St | C | A | total | status | notes |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-14-golden-stool | 9 | 8 | 9 | 8 | 9 | 8.6 | READY | passes check.py (158 words). Opened Wikipedia Golden Stool, BlackPast Golden Stool, PBS Wonders and Smarthistory (War of the Golden Stool article and BlackPast Yaa Asantewaa page refused this run). Confirmed: sky descent onto Osei Tutu's lap (Wikipedia, PBS late 1600s; BlackPast says feet), spirit of living, dead and unborn, never touches the ground, king lowered over it, nobody sits, Hodgson demanded 1900, Yaa Asantewaa led the war, British never captured it, hidden, still used to crown the Asantehene. As submitted accuracy was 6: "took its gold ornaments, the rest was plain wood" overstated Wikipedia's "stripped some of the gold ornaments" and rested on the unopened page. Fixed to "stripped some gold. Under that gold: carved wood" (Smarthistory "a wooden stool covered in gold"). Scene 3 cut to 21 words, scene 5 title cut to the spoken rule. |
+
 ## Drafts, checked 2026-12-12T14:30Z
 
 | draft | H | S | St | C | A | total | status | notes |

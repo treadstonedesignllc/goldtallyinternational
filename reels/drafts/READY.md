@@ -4,7 +4,7 @@ A39 adds each checked draft here: file, score, one-line summary. Builders take t
 
 ## Ready
 
-_(none ready)_
+- `2026-12-14-golden-stool.json`, 8.6/10: the Asante Golden Stool, called down from the sky in the late 1600s, has never been sat on; the British never captured it, and under its gold it is carved wood. Twist fixed by A39 13 Dec (workers stripped some gold, not all); build from A37's storyboard (draw one stool prop, its scene notes for 3 and 8 predate the fix).
 
 ## Used
 
