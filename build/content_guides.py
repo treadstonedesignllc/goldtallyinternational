@@ -886,10 +886,10 @@ guide("18k-vs-14k-gold", "18K vs 14K gold: price, durability and colour", "18K v
       updated="2026-12-11")
 
 # 12 --------------------------------------------------------------
-guide("how-to-tell-if-gold-is-real", "How to tell if gold is real", "Is my gold real?",
-      "Simple checks you can do at home, what each one can and cannot prove, and when to ask for a professional test.",
+guide("how-to-tell-if-gold-is-real", "How to Tell if Gold Is Real: 5 Home Checks and Pro Tests", "Is my gold real?",
+      "How to tell if gold is real: check the hallmark, plating marks, wear, a magnet and density at home, what each proves, and when to get an XRF or fire assay.",
       "mark", 8, f'''
-<p><strong>No home test proves that gold is genuine. A hallmark, a magnet and a careful density check can raise doubts or reassure you, but only a professional test, such as XRF analysis or fire assay, settles the question.</strong> Start with the simplest checks and stop if one gives a clear warning.</p>
+<p><strong>No home test proves that gold is genuine. A hallmark, a magnet and a careful density check can raise doubts or reassure you, but only a professional test, such as XRF analysis or fire assay, settles the question.</strong> At home, check five things in this order: the hallmark, plating marks such as GP or GF, wear at the edges, a magnet and the density. Stop if one gives a clear warning and have the piece tested.</p>
 {tbl(["Test", "What it can show", "Damage", "Reliability"],
      [["Hallmark and stamps", "Claimed purity, maker, plating marks", "None", "Good evidence, but marks can be faked"],
       ["Visual wear check", "Base metal showing through plating", "None", "Useful warning sign only"],
@@ -900,7 +900,7 @@ guide("how-to-tell-if-gold-is-real", "How to tell if gold is real", "Is my gold 
       ["XRF analyser", "Composition of the metal", "None", "High for solid metal"],
       ["Fire assay", "Exact gold content", "Removes a sample", "Reference method"]], "Gold tests compared")}
 <h2>1. Look for a hallmark</h2>
-<p>Find a fineness number such as 375, 585, 750, 916 or 999, or a karat mark such as 14K or 18ct. In the United Kingdom, a full hallmark has three compulsory marks: the sponsor's or maker's mark, the fineness mark and the assay office mark, according to the UK government's hallmarking summary. A date letter is optional. Gold items under 1 gram do not have to be hallmarked there. Our <a href="/guides/gold-hallmarks-explained/">hallmark guide</a> explains each mark. In India, hallmarked jewellery also carries a six character HUID that you can look up: see <a href="/guides/check-bis-hallmark-huid/">how to check a BIS hallmark and HUID</a>. A genuine mark is good evidence, but marks can be faked, so treat a mark as a claim to check.</p>
+<p>Find a fineness number such as 375, 585, 750, 916 or 999, or a karat mark such as 14K or 18ct. Our <a href="/guides/gold-karats-explained/">gold karat chart</a> shows which number matches which karat. In the United Kingdom, a full hallmark has three compulsory marks: the sponsor's or maker's mark, the fineness mark and the assay office mark, according to the UK government's hallmarking summary. A date letter is optional. Gold items under 1 gram do not have to be hallmarked there. Our <a href="/guides/gold-hallmarks-explained/">hallmark guide</a> explains each mark. In India, a BIS hallmark has three parts: the BIS logo, the purity grade such as 22K916, and a six character HUID that you can look up in the BIS CARE app: see <a href="/guides/check-bis-hallmark-huid/">how to check a BIS hallmark and HUID</a>. A genuine mark is good evidence, but marks can be faked, so treat a mark as a claim to check.</p>
 <h2>2. Read plating marks</h2>
 <p>Some marks say the piece is not solid gold. In the United States, the Federal Trade Commission's jewelry guides set the minimums behind these terms.</p>
 {tbl(["Mark", "Meaning", "US minimum (FTC, 16 CFR Part 23)"],
@@ -925,13 +925,14 @@ guide("how-to-tell-if-gold-is-real", "How to tell if gold is real", "Is my gold 
 <li><strong>Electronic testers</strong> measure conductivity and are quick and non-destructive, but results vary between devices.</li>
 <li><strong>XRF analysers</strong> fire X-rays at the item and read the X-rays given back, which are characteristic of each element. The Sheffield Assay Office describes XRF as non-destructive and able to analyse a spot as small as 0.3 mm.</li>
 <li><strong>Fire assay</strong> melts a small sample to measure the gold exactly. The Sheffield Assay Office lists it among the reference methods for testing jewellery.</li></ul>
-<p>Many jewellers and gold buyers will test an item for free or a small fee. Ask for the result in writing before you buy or sell, and use the <a href="/tools/gold-value-calculator/">gold value calculator</a> to turn the confirmed karat and weight into a metal value. Compare it with today's <a href="/gold-price/">live gold price</a>.</p>
+<p>Many jewellers and gold buyers will test an item for free or a small fee. Ask for the result in writing before you buy or <a href="/guides/how-to-sell-gold-safely/">sell</a>, and use the <a href="/tools/gold-value-calculator/">gold value calculator</a> to turn the confirmed karat and weight into a metal value. Compare it with today's <a href="/gold-price/">live gold price</a>.</p>
 <h2>Bars and coins</h2>
 <p>Investment bars come with their own checks: the refiner's mark, a serial number and, for small bars, a sealed assay card. <a href="/guides/how-to-read-a-gold-assay-card/">How to read a gold assay card</a> explains what the card should show, <a href="/guides/how-to-spot-fake-gold-bars/">how to spot fake gold bars</a> covers the signs of a counterfeit, and <a href="/guides/how-to-spot-fake-gold-coins/">how to spot fake gold coins</a> lists the weights and sizes to check.</p>
 <p>Fake gold is often sold through scams. <a href="/guides/how-to-avoid-gold-scams/">Gold scams: warning signs and how to avoid them</a> lists the common schemes and where to report them.</p>''',
       faqs=[("Does real gold stick to a magnet?", "No. If a piece is attracted to a magnet, it is not solid gold, though a piece that does not react is not proven gold either."),
             ("What is the most reliable gold test?", "Fire assay measures gold content exactly but removes a small sample. XRF analysis is non-destructive and is used by assay offices, refiners and many buyers."),
             ("Can I test gold at home?", "You can check hallmarks, plating marks, wear, magnetism and density at home. These checks can raise doubts but cannot prove a piece is genuine."),
+            ("How do I check the hallmark on gold?", "Look with a magnifier for a fineness number such as 585, 750 or 916, or a karat mark such as 18K. A UK hallmark adds a sponsor's mark and an assay office mark; an Indian BIS hallmark shows the BIS logo, a grade such as 22K916 and a six character HUID you can verify in the BIS CARE app."),
             ("Does a hallmark prove gold is real?", "A hallmark from a recognised assay office is strong evidence, but marks can be faked. If the price or seller seems wrong, have the piece tested."),
             ("What does GF or GP on gold mean?", "GF means gold filled and GP means gold plated. Both are base metal with a gold layer, so the item is not solid gold.")],
       tools=[("/tools/karat-purity-converter/", "Karat and Purity"), ("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/gold-price/", "Live Gold Price")],
@@ -942,8 +943,10 @@ guide("how-to-tell-if-gold-is-real", "How to tell if gold is real", "Is my gold 
                ("Sheffield Assay Office: Jewellery testing", "https://www.assayoffice.co.uk/analytical-services/jewellery-testing"),
                ("Legal Information Institute: 16 CFR 23.3, misrepresentation as to gold content", "https://www.law.cornell.edu/cfr/text/16/23.3"),
                ("Legal Information Institute: 16 CFR 23.4, misuse of the word vermeil", "https://www.law.cornell.edu/cfr/text/16/23.4"),
-               ("UK Government: Hallmarking is the law, guidance summary", "https://www.gov.uk/government/publications/hallmarking-guidance-notes/hallmarking-is-the-law-guidance-summary")],
-      updated="2026-12-11")
+               ("UK Government: Hallmarking is the law, guidance summary", "https://www.gov.uk/government/publications/hallmarking-guidance-notes/hallmarking-is-the-law-guidance-summary"),
+               ("Bureau of Indian Standards: hallmarking FAQ (IS 1417 grades such as 22K916, HUID)", "https://www.bis.gov.in/hallmarking-overview/hallmarking-faqs/hallmarking-faq"),
+               ("Press Information Bureau, 4 March 2023: six-digit HUID compulsory for sale of hallmarked gold jewellery (Verify HUID)", "https://pib.gov.in/PressReleasePage.aspx?PRID=1904262")],
+      updated="2026-12-13")
 
 # 13 --------------------------------------------------------------
 guide("gold-plated-vs-gold-filled-vs-vermeil", "Gold plated vs gold filled vs vermeil", "Plated, filled, vermeil",
