@@ -29,4 +29,4 @@
 - The word hallmark comes from a real hall (32.json, delivered 2026-12-13 slot 1)
 - The golden hat that may be a calendar (33.json, delivered 2026-12-13 slot 2)
 - The man who started the gold rush never got rich (34.json, delivered 2026-12-13 slot 3)
-- IN PROGRESS 2026-12-13 slot 4: White gold is not really white
+- White gold is not really white (35.json, delivered 2026-12-13 slot 4)
