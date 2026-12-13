@@ -47,7 +47,13 @@ BAD = {"woman", "women", "girl", "man", "men", "person", "people", "model", "fac
        "bride", "lady", "boy", "child", "makeup", "mannequin", "bitcoin", "crypto", "cryptocurrency", "ethereum",
        "euro", "snake", "animal", "food", "fruit", "lord of the rings", "the one ring", "cartoon", "vulture", "ear",
        "body", "skin", "selfie", "smile", "hair", "hand", "hands", "fingers", "legs", "harry potter", "hogwarts", "tie",
-       "shopping cart", "cart", "textile", "fabric", "scarf", "clothes", "clothing", "bag", "handbag"}
+       "shopping cart", "cart", "textile", "fabric", "scarf", "clothes", "clothing", "bag", "handbag",
+       # A14 review 6 (13 Dec): brand slogans and logos, cash, souvenirs and film or fantasy props
+       "gold is money", "intergold", "degussa", "valcambi", "argor", "heraeus", "pamp", "logo", "brand",
+       "cent", "cents", "banknote", "banknotes", "bill", "bills", "dollar", "pound", "pounds", "sterling", "penny",
+       "souvenir", "souvenirs", "lamp", "aladdin", "genie", "fantasy", "pirate", "candle", "candles", "dragon", "dates"}
+# Photographers whose gold bars all carry one company's logo and slogan.
+BAD_USERS = {"global_intergold", "hamiltonleen"}
 # A gold photo must also show a gold object, not just a golden colour.
 OBJECTS = {"jewelry", "jewellery", "ring", "rings", "necklace", "bracelet", "bracelets", "coin", "coins", "bar", "bars",
            "bullion", "bangle", "bangles", "chain", "earring", "earrings", "nugget", "ingot", "pendant", "wedding rings",
@@ -79,7 +85,8 @@ for slug, title, kind in guides:
                       "by_url": f"https://pixabay.com/users/{p['user']}-{p['user_id']}/"} for p in res.get("hits", [])]
     except Exception as e:
         print("search failed", slug, e); continue
-    pick = next((p for p in cands if (SOURCE, p["id"]) not in used and ok_photo(p["tags"], q)), None)
+    pick = next((p for p in cands if (SOURCE, p["id"]) not in used and p["by"].lower() not in BAD_USERS
+                 and ok_photo(p["tags"] + ", " + p["page"].rstrip("/").rsplit("/", 1)[-1].replace("-", " "), q)), None)
     if not pick:
         print("no photo", slug, q); continue
     try:
@@ -93,7 +100,10 @@ for slug, title, kind in guides:
     w, h = im.size; tw = 1200; th = 675
     s = max(tw / w, th / h); im = im.resize((round(w * s), round(h * s)), Image.LANCZOS)
     w, h = im.size; l = (w - tw) // 2; t = (h - th) // 2
-    im.crop((l, t, l + tw, t + th)).save(OUT / f"{slug}.webp", "WEBP", quality=78, method=6)
+    im = im.crop((l, t, l + tw, t + th))
+    for qv in (78, 70, 62, 55, 48, 42):  # keep originals under 100 KB (A23 budget)
+        im.save(OUT / f"{slug}.webp", "WEBP", quality=qv, method=6)
+        if (OUT / f"{slug}.webp").stat().st_size <= 100_000: break
     alt = pick["alt"].strip() or f"Photo for the guide: {title}"
     images[slug] = {"file": f"/img/guides/{slug}.webp", "alt": alt[:160], "query": q, "source": SOURCE,
                     "photo_id": pick["id"], "source_url": pick["page"], "photographer": pick["by"],

@@ -1,0 +1,40 @@
+# Photo review log (A14)
+
+Reviews 1 to 5 ran on 12 Dec 2026 (commits ace3d25, 9f87d41, 025f341, 9a73556, e97eef0). Rejected photos go to build/data/image_rejects.json and are never picked again; the Article images workflow (11:17 Dhaka) refetches every guide without a photo using build/data/image_queries.json.
+
+## Review 6, 2026-12-13T05:13Z
+New since review 5: 5 photos (workflow d95b4b2). Contact sheet of those plus a full pass over all 104.
+Kept 3 new: how-to-buy-gold-in-egypt (gold bangle), how-to-sell-gold-in-the-uk (rings on a rose), how-to-sell-gold-in-the-usa (gold coins and chains).
+Rejected 28 (2 new, 26 found on the full pass). Global InterGold bars (logo and "gold is money" slogan) from 2 Pixabay users were on 9 guides; those users and brand, cash, souvenir and prop tags are now blocked in tools/pexels_images.py, which also keeps every new photo under 100 KB.
+
+| Guide | Photo | Why | Query old -> new |
+|---|---|---|---|
+| how-to-know-when-gold-dealers-report-to-the-irs | Pixabay 17610 | British pound coins, not gold, wrong country | gold coins stack -> gold bullion bars on table |
+| how-to-spot-fake-gold-coins | Pixabay 21657 | British pound coins, not gold | gold coin closeup -> gold bullion coins on scale |
+| 18k-vs-14k-gold | Pixabay 5574694 | couple's hands and wedding dress | gold jewelry closeup -> gold rings macro |
+| dubai-gold-customs-allowance | Pixabay 1613859 | hand in a bowl of dates, no gold | dubai gold souk -> gold necklace in jewelry box |
+| gold-premium-over-spot | Pixabay 7041601 | euro cent coins, not gold | gold coins stack -> gold bullion coins pile |
+| gold-rate-in-delhi-today | Pixabay 4711383 | Gerstner brand name on ring box | jewelry store -> gold bangles display |
+| gold-rate-in-dhaka-today | Pixabay 8218390 | Argor-Heraeus and Valcambi logos on bars | gold bars -> gold necklace closeup |
+| how-jewellery-prices-are-calculated | Pixabay 1803808 | person's hands and hair | jewelry store -> gold jewelry on scale |
+| how-to-buy-gold-bars | Pixabay 217674 | Degussa logo on bars | gold bars -> gold bars stack 3d |
+| how-to-buy-gold-coins | Pixabay 4073751 | silver diamond rings, no coins | gold ring macro -> gold bullion coins |
+| how-to-buy-gold-in-bangladesh | Pixabay 2430052 | Global InterGold brand bars on euro notes | gold bars -> gold bangles closeup |
+| how-to-buy-gold-in-dubai | Pixabay 3313317 | souvenir pots and camels, person reflected in glass | dubai gold souk -> gold necklaces display |
+| how-to-buy-gold-in-the-usa | Pixabay 4401043 | woman shopping, face and body | jewelry store -> gold coins pile |
+| how-to-clean-gold-coins-and-bars | Pixabay 5475926 | diamond ring, no coins or bars | gold ring macro -> gold coins closeup |
+| how-to-diversify-with-gold | Pixabay 2048287 | Global InterGold logo and banner | gold bars -> gold bars and coins |
+| how-to-redeem-sovereign-gold-bonds | Pixabay 67726 | US double eagle coin on an India bond guide | gold coins -> gold coins on paper document |
+| how-to-sell-gold-coins | Pixabay 7455930 | dragon ring, no coins | gold jewelry scale -> gold coins on scale |
+| how-to-spot-fake-gold-bars | Pixabay 791289 | ring on a veil, no bars | gold ring macro -> gold bar closeup |
+| is-gold-cheaper-in-dubai | Pixabay 3148141 | magic lamp souvenirs, no gold jewellery | dubai gold souk -> gold bangles shop window |
+| scrap-gold-explained | Pixabay 7808799 | fantasy treasure chest scene, no scrap jewellery | old gold jewelry -> broken gold chain jewelry |
+| gold-making-charges-explained | Pixabay 1381501 | craftsman's hand | goldsmith workshop tools -> goldsmith tools workbench |
+| gold-rate-in-chattogram-today | Pixabay 2048295 | Global InterGold brand bars | gold bars -> gold bangles |
+| gold-weight-units-around-the-world | Pixabay 2048293 | Global InterGold brand bars | gold bars -> gold bars on scale |
+| how-to-buy-1-kg-gold-bar | Pixabay 2024083 | Global InterGold brand bars | gold bars -> gold bars stack 3d |
+| how-to-sell-gold-bars | Pixabay 2020767 | Global InterGold brand bars | gold bars -> gold bullion bars |
+| how-to-set-a-gold-price-alert | Pixabay 2496344 | Global InterGold brand bars | gold bars -> gold coins stack |
+| how-to-track-the-gold-price | Pixabay 2467833 | Global InterGold brand bars | gold bars -> gold bars stack 3d |
+| how-to-buy-gold-in-pakistan | Pixabay 2430051 | Global InterGold brand bars | gold bars -> gold bangles closeup |
+Also: 23 originals over 100 KB re-saved under 100 KB (P3 task from A09).
