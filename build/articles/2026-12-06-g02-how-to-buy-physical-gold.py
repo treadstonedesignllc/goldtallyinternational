@@ -8,8 +8,8 @@ _steps = [
     ("Store and insure it", "Decide between a home safe, a bank box or a professional vault, and confirm insurance cover."),
 ]
 
-guide("how-to-buy-physical-gold", "How to buy physical gold: a step by step guide", "Buying physical gold",
-      "How to buy physical gold safely: choosing bars or coins, finding a reputable seller, comparing premiums, checking the invoice and storing your gold.",
+guide("how-to-buy-physical-gold", "How to Buy Physical Gold: 7 Steps, Premiums and Checks", "Buying physical gold",
+      "How to buy physical gold in 7 steps: bars or coins, a reputable seller, how to work out the premium over spot, the invoice, checks and storage.",
       "tola", 9, EX + f'''
 <p><strong>To buy physical gold, choose bars or coins of 999 or 999.9 fineness, buy from a reputable bank, mint or bullion dealer, compare prices as a premium over the spot value, and keep a full invoice.</strong> Then plan where to store and insure it. The steps below take you through each part, with the checks that protect you from overpaying or buying a fake.</p>
 
@@ -38,7 +38,12 @@ guide("how-to-buy-physical-gold", "How to buy physical gold: a step by step guid
 <p>Be wary of sellers who contact you first, push you to decide quickly, refuse to show a buy back price, or offer gold well below the market price. If you order from a website, <a href="/guides/how-to-buy-gold-online-safely/">how to buy gold online safely</a> lists the checks to make before you pay, and <a href="/guides/how-to-avoid-gold-scams/">gold scams</a> describes the common schemes.</p>
 
 <h2>How to judge the price</h2>
-<p>Every quote can be compared the same way: the price divided by the value of the pure gold in the item. At the example price, 1 troy ounce of pure gold is worth {money(SPOT)}. A 1 oz coin offered at {money(SPOT * 1.05)} carries a 5% premium. Our guide to the <a href="/guides/gold-premium-over-spot/">premium over spot</a> explains what is normal and why small items cost more per gram. Check today's spot value with the <a href="/gold-price/24k/">24K gold price</a> page.</p>
+<p>Every quote can be compared the same way: divide the price by the value of the pure gold in the item, subtract 1 and multiply by 100. That gives the premium as a percentage, whatever the size, currency or seller. At the example price, 1 troy ounce of pure gold is worth {money(SPOT)}. A 1 oz coin offered at {money(SPOT * 1.05)} carries a 5% premium. The example quotes below show the method on three common sizes.</p>
+{tbl(["Item (example quote)", "Pure gold value", "Quoted price", "Premium"], [
+    ["1 oz bullion coin, 999.9", money(SPOT), money(SPOT * 1.05), "5%"],
+    ["10 g bar, 999.9", money(g() * 10), money(g() * 10 * 1.04), "4%"],
+    ["1 g bar, 999.9", money(g()), money(g() * 1.12), "12%"]], "Premium over spot worked out on example quotes")}
+<p>The quotes in this table are examples chosen to show the arithmetic, not market rates. For a 22K (916) coin, such as a sovereign, the pure gold value is the coin's weight times 0.9167; see <a href="/guides/22k-vs-24k-gold/">22K vs 24K gold</a> for how the two fineness levels compare. Our guide to the <a href="/guides/gold-premium-over-spot/">premium over spot</a> explains what is normal and why small items cost more per gram. Check today's spot value with the <a href="/gold-price/24k/">24K gold price</a> page.</p>
 
 <h2>Checking what you receive</h2>
 <ul>
@@ -53,11 +58,12 @@ guide("how-to-buy-physical-gold", "How to buy physical gold: a step by step guid
 
 <h2>Tax</h2>
 <p>Tax on physical gold depends on where you live. In the UK and the EU, investment gold that meets the legal definition is exempt from VAT. In India, gold bars and coins carry 3% GST. Capital gains rules also differ. Check the current rules with your tax authority before you buy. Our country guides cover the detail for <a href="/guides/how-to-buy-gold-in-the-uk/">the UK</a>, <a href="/guides/how-to-buy-gold-in-india/">India</a>, <a href="/guides/how-to-buy-gold-in-bangladesh/">Bangladesh</a>, <a href="/guides/how-to-buy-gold-in-pakistan/">Pakistan</a>, <a href="/guides/how-to-buy-gold-in-the-usa/">the US</a>, <a href="/guides/how-to-buy-gold-in-canada/">Canada</a>, <a href="/guides/how-to-buy-gold-in-australia/">Australia</a>, <a href="/guides/how-to-buy-gold-in-germany/">Germany</a>, <a href="/guides/how-to-buy-gold-in-saudi-arabia/">Saudi Arabia</a>, <a href="/guides/how-to-buy-gold-in-turkey/">Turkey</a>, <a href="/guides/how-to-buy-gold-in-singapore/">Singapore</a>, <a href="/guides/how-to-buy-gold-in-malaysia/">Malaysia</a> and <a href="/guides/how-to-buy-gold-in-nigeria/">Nigeria</a>. Buying in the UAE, where many visitors shop for gold, is covered in <a href="/guides/how-to-buy-gold-in-dubai/">how to buy gold in Dubai</a>.</p>
-<p>Some banks also sell coins, bars and gold accounts; see <a href="/guides/how-to-buy-gold-from-a-bank/">how to buy gold from a bank</a> for what they offer and how buy back works. For coins, bars, jewellery, country rules and selling, browse <a href="/guides/topics/buying-gold/">all our buying guides</a>.</p>''',
+<p>Physical gold is one of several ways to own gold. <a href="/guides/how-to-invest-in-gold/">How to invest in gold</a> compares it with vaulted gold, ETFs, funds, mining shares and futures. Some banks also sell coins, bars and gold accounts; see <a href="/guides/how-to-buy-gold-from-a-bank/">how to buy gold from a bank</a> for what they offer and how buy back works. For coins, bars, jewellery, country rules and selling, browse <a href="/guides/topics/buying-gold/">all our buying guides</a>.</p>''',
       faqs=[("Where is the safest place to buy physical gold?", "From a national mint, a bank or an established bullion dealer that publishes buy and sell prices, has a physical address and gives a full invoice."),
             ("Is it better to buy gold bars or coins?", "Bars usually cost less over the gold value, while coins are easier to recognise and to sell one at a time. Many buyers hold some of each."),
             ("How much more than spot will I pay for physical gold?", "It depends on the product and size. Large bars carry small premiums and small bars and coins carry larger ones. Compare quotes as a percentage above the spot value."),
+            ("How do I work out the premium on a gold bar or coin?", "Divide the price by the value of the pure gold it contains, subtract 1 and multiply by 100. The pure gold value is the weight in grams times the fineness times today's price per gram of pure gold."),
             ("Do I need to declare physical gold I buy?", "Rules differ by country, especially for carrying gold across borders. Check customs and tax rules where you live.")],
       tools=[("/gold-price/24k/", "24K gold price today"), ("/tools/gold-unit-converter/", "Unit Converter"), ("/tools/gold-value-calculator/", "Gold Value Calculator")],
       keyfigs=[("Bar fineness", "999.9"), ("1 troy ounce", "31.1035 g"), ("Main check", "Premium over spot")],
-      howto=_steps, date="2026-12-06", cat="howto")
+      howto=_steps, date="2026-12-06", updated="2026-12-13", cat="howto")
