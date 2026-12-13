@@ -1,0 +1,331 @@
+{
+  "updated": "2026-12-13T12:20:00Z",
+  "price_note": "Gold markets are still closed for the weekend and reopen on Sunday evening US time; spot gold was last trading at $3,727.10 an ounce at 5:02 p.m. ET on Friday 11 December, up $44.90 or 1.22% on the day and down nearly 2% on the week, Kitco reported.",
+  "fundamental": {
+    "score": -0.55,
+    "confidence": "Medium"
+  },
+  "headline": "Three more tanker mine strikes in Hormuz add conflict risk before gold reopens at $3,727",
+  "summary": "Spot gold ended Friday at $3,727.10 an ounce, up 1.22% on the day but down nearly 2% on the week, Kitco reported, and markets reopen on Sunday evening US time. On Sunday the IRGC said three tankers had struck naval mines and caught fire in the Strait of Hormuz since Saturday night despite a US military air escort, Reuters reported via Arab News; the claims could not be independently verified. The Fed's rise to 4.00% to 4.25% on 9 December and projections of further rises in 2027 remain the main weight on gold, with a strong dollar and Treasury yields near 4.9% adding to it. Next week brings US producer prices on Tuesday, retail sales on Wednesday and rate decisions from the Bank of England, the ECB and the Bank of Japan. Bearish weight is 7 and bullish weight 4 out of 11, a reading of -0.55 with medium confidence.",
+  "factors": [
+    {
+      "name": "US interest rates",
+      "direction": "bearish",
+      "weight": 3,
+      "detail": "The Fed raised its policy rate by a quarter point to 4.00% to 4.25% on 9 December, and its updated projections point to about half a point of further rises in 2027, with eight of 18 officials projecting three more quarter-point rises, Kitco reported. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
+      "source": {
+        "title": "Kitco: Gold reclaims $3,700, silver recovers as falling oil prices temper inflation concerns",
+        "url": "https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation"
+      }
+    },
+    {
+      "name": "US dollar and Treasury yields",
+      "direction": "bearish",
+      "weight": 2,
+      "detail": "The dollar index traded above 105 on Friday after reaching its highest level since March 2025 on Thursday, and the 10-year Treasury yield was about 4.91%, Kitco reported. Both eased on Friday. A stronger dollar makes gold more expensive for buyers paying in other currencies, and higher yields raise the cost of holding gold.",
+      "source": {
+        "title": "Kitco: Gold and silver rebound as crude oil, U.S. dollar and Treasury yields retreat",
+        "url": "https://www.kitco.com/news/article/2026-12-11/gold-and-silver-rebound-crude-oil-us-dollar-and-treasury-yields-retreat"
+      }
+    },
+    {
+      "name": "US inflation",
+      "direction": "bearish",
+      "weight": 1,
+      "detail": "US consumer prices fell 0.1% in November on a seasonally adjusted basis, mostly because gasoline fell 8.6%, and were 3.7% higher than a year earlier, the Bureau of Labor Statistics said. Prices excluding food and energy rose 0.2% on the month and 2.9% on the year, while food rose 0.5% and shelter 0.4%. Inflation well above the Fed's 2% goal supports the case for further rate rises.",
+      "source": {
+        "title": "Bureau of Labor Statistics: Consumer Price Index, November 2026",
+        "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm"
+      }
+    },
+    {
+      "name": "Gold ETF flows",
+      "direction": "bearish",
+      "weight": 1,
+      "detail": "Global physically backed gold ETFs had outflows of $1.6 billion in November, ending four months of inflows, and holdings fell 21 tonnes to 4,254 tonnes, the World Gold Council said. North America had $1.1 billion of outflows and Europe $709 million, while India had $1 billion of inflows.",
+      "source": {
+        "title": "World Gold Council: November outflows end buying streak",
+        "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12"
+      }
+    },
+    {
+      "name": "Central bank gold buying",
+      "direction": "bullish",
+      "weight": 2,
+      "detail": "China's central bank added gold for a 25th month in a row in November, lifting holdings to 78.94 million fine troy ounces from 78.3 million a month earlier, Reuters reported. Steady official buying adds to demand for gold.",
+      "source": {
+        "title": "Reuters (via TradingView): China's central bank adds to gold reserves for 25th consecutive month",
+        "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_AZN4TYOOA:0-china-s-central-bank-adds-to-gold-reserves-for-25th-consecutive-month/"
+      }
+    },
+    {
+      "name": "Oil prices and the inflation outlook",
+      "direction": "bullish",
+      "weight": 1,
+      "detail": "Brent crude settled at $84.77 a barrel on Friday, down 6.00% on the day and 7.49% on the week, and WTI at $77.20, both the lowest since August, EnergyNow reported, after the US House vote to restrict military action against Iran and the change of Israeli prime minister raised hopes of de-escalation. Lower energy prices ease inflation pressure, which reduces one of the reasons for further Fed rate rises.",
+      "source": {
+        "title": "EnergyNow: Oil prices plunge on Iran peace hopes, WTI and Brent lose more than 7% for the week",
+        "url": "https://energynow.ca/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/"
+      }
+    },
+    {
+      "name": "Iran and the Strait of Hormuz",
+      "direction": "bullish",
+      "weight": 1,
+      "detail": "Iran's Revolutionary Guards said on Sunday that three tankers had struck naval mines and caught fire in the Strait of Hormuz since Saturday night, despite being escorted by US military aircraft, and warned that vessels ignoring its instructions would face action, Reuters reported via Arab News. The claims could not be independently verified. This follows the IRGC's report of a supertanker striking a mine on Friday night. Renewed attacks on shipping support safe asset demand and work against the hopes of de-escalation behind Friday's fall in oil.",
+      "source": {
+        "title": "Arab News (Reuters): Iran says three tankers hit naval mines in Strait of Hormuz",
+        "url": "https://www.arabnews.com/middle-east/iran-says-three-tankers-hit-naval-mines-in-strait-of-hormuz-3016298"
+      }
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-13",
+      "title": "IRGC says three tankers struck mines and caught fire in Hormuz since Saturday night despite a US air escort",
+      "source": "Arab News (Reuters)",
+      "url": "https://www.arabnews.com/middle-east/iran-says-three-tankers-hit-naval-mines-in-strait-of-hormuz-3016298",
+      "impact": "bullish",
+      "why": "More attacks on shipping raise the conflict risk that supports safe asset demand."
+    },
+    {
+      "date": "2026-12-13",
+      "title": "IRGC says a supertanker with more than two million barrels struck a mine and caught fire in the southern Strait of Hormuz",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2050884/supertanker-with-2m-barrel-oil-explodes-in-hormuz",
+      "impact": "bullish",
+      "why": "New shipping incidents in the Strait of Hormuz keep the conflict risk that supports safe asset demand."
+    },
+    {
+      "date": "2026-12-12",
+      "title": "IRGC rejects a US proposal for a 72-hour halt to attacks on ships in Hormuz, Axios reports; Iran denies any talks",
+      "source": "Iran International",
+      "url": "https://www.iranintl.com/en/liveblog/202612126297",
+      "impact": "bullish",
+      "why": "No sign of a ceasefire keeps the conflict risk that supports safe asset demand."
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Spot gold ends Friday at $3,727.10, up 1.22%, as falling oil eases inflation concerns",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation",
+      "impact": "bullish",
+      "why": "A softer dollar and lower yields reduce the cost of holding gold for most buyers."
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Brent settles at $84.77 and WTI at $77.20, the lowest since August, after weekly falls of more than 7%",
+      "source": "EnergyNow",
+      "url": "https://energynow.ca/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/",
+      "impact": "bullish",
+      "why": "Cheaper oil eases inflation pressure, which reduces one reason for further Fed rate rises."
+    },
+    {
+      "date": "2026-12-10",
+      "title": "US consumer prices fall 0.1% in November as gasoline drops 8.6%, leaving annual inflation at 3.7%",
+      "source": "Bureau of Labor Statistics",
+      "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "impact": "neutral",
+      "why": "Lower monthly prices ease pressure on the Fed, but annual inflation stays well above its 2% goal."
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Reuters poll: all 70 economists expect the Bank of Japan to raise its rate to 1.5% at its 17 to 18 December meeting",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/news/boj-to-raise-rates-by-a-quarter-point-in-december-reuters-poll-202612092334",
+      "impact": "bearish",
+      "why": "Rate rises abroad add to the global rise in the cost of holding gold, which pays no interest."
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Fed raises rates to 4.00% to 4.25% and projects about half a point of further rises in 2027",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation",
+      "impact": "bearish",
+      "why": "Expected rate rises raise the cost of holding gold, which pays no interest."
+    }
+  ],
+  "calendar": [
+    {
+      "when": "2026-12-15T13:30:00Z",
+      "event": "US producer price index (PPI) for November",
+      "country": "US",
+      "why": "Producer prices feed into the inflation outlook that shapes Fed rate decisions.",
+      "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    },
+    {
+      "when": "2026-12-16T13:30:00Z",
+      "event": "US advance retail sales for November",
+      "country": "US",
+      "why": "Consumer spending shapes the growth and inflation outlook the Fed weighs.",
+      "source": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+    },
+    {
+      "when": "2026-12-17T12:00:00Z",
+      "event": "Bank of England rate decision and minutes",
+      "country": "UK",
+      "why": "A rate rise abroad adds to the global rise in the cost of holding gold.",
+      "source": "https://www.bankofengland.co.uk/news/2025/september/monetary-policy-committee-dates-for-2026"
+    },
+    {
+      "when": "2026-12-17T13:15:00Z",
+      "event": "European Central Bank monetary policy decision",
+      "country": "EU",
+      "why": "ECB rates move the euro and the dollar, which affect the dollar price of gold.",
+      "source": "https://ecb.europa.eu/press/calendars/mgcgc"
+    },
+    {
+      "when": "2026-12-17T13:30:00Z",
+      "event": "US import and export price indexes for November",
+      "country": "US",
+      "why": "Import prices add to the inflation picture the Fed watches.",
+      "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    },
+    {
+      "when": "2026-12-18T00:00:00Z",
+      "event": "Bank of Japan monetary policy decision (meeting on 17 and 18 December; announcement time not fixed)",
+      "country": "JP",
+      "why": "All 70 economists in a Reuters poll expect a rise to 1.5%, FXStreet reported; a rise moves the yen and the dollar and adds to the global rise in the cost of holding gold.",
+      "source": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+    },
+    {
+      "when": "2026-12-23T13:30:00Z",
+      "event": "US advance durable goods orders for November",
+      "country": "US",
+      "why": "Factory orders show the strength of the economy, which shapes the Fed's rate outlook.",
+      "source": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+    },
+    {
+      "when": "2026-12-23T13:30:00Z",
+      "event": "US personal income and outlays (PCE prices) for November, and third estimate of Q3 GDP",
+      "country": "US",
+      "why": "PCE prices are the Fed's preferred inflation gauge, which shapes its rate decisions.",
+      "source": "https://www.bea.gov/news/schedule"
+    }
+  ],
+  "watch": [
+    "Whether oil reverses Friday's fall when markets reopen on Sunday evening, after the IRGC reported three more tanker mine strikes in the Strait of Hormuz.",
+    "US producer prices for November at 13:30 GMT on Tuesday 15 December, after November consumer prices fell 0.1% on the month.",
+    "US retail sales for November at 13:30 GMT on Wednesday 16 December.",
+    "Rate decisions from the Bank of England and the ECB on Thursday 17 December, and from the Bank of Japan at the end of its 17 to 18 December meeting, where a rise to 1.5% is widely expected.",
+    "Whether the dollar index, which reached a 21-month high on Thursday, holds above 105."
+  ],
+  "history": [
+    {
+      "updated": "2026-12-06T14:30:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-06T18:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-07T00:20:00Z",
+      "fundamental": 0.17
+    },
+    {
+      "updated": "2026-12-07T06:20:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-07T12:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-07T18:22:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T00:21:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T06:35:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T12:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T18:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-09T00:23:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-09T06:21:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-09T12:21:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-09T18:20:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-10T00:25:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-10T06:22:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-10T12:21:00Z",
+      "fundamental": -0.5
+    },
+    {
+      "updated": "2026-12-10T18:21:00Z",
+      "fundamental": -0.57
+    },
+    {
+      "updated": "2026-12-11T00:21:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-11T06:21:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-11T12:20:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-11T18:23:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-12T00:20:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-12T06:22:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-12T12:20:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-12T18:22:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-13T00:16:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-13T06:15:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-13T12:20:00Z",
+      "fundamental": -0.55
+    }
+  ]
+}

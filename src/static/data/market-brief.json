@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-13T06:15:00Z",
-  "price_note": "Gold markets are closed for the weekend and reopen on Sunday evening US time; spot gold was last trading at $3,727.10 an ounce at 5:02 p.m. ET on Friday 11 December, up $44.90 or 1.22% on the day and down nearly 2% on the week, Kitco reported.",
+  "updated": "2026-12-13T12:20:00Z",
+  "price_note": "Gold markets are still closed for the weekend and reopen on Sunday evening US time; spot gold was last trading at $3,727.10 an ounce at 5:02 p.m. ET on Friday 11 December, up $44.90 or 1.22% on the day and down nearly 2% on the week, Kitco reported.",
   "fundamental": {
-    "score": -0.73,
+    "score": -0.55,
     "confidence": "Medium"
   },
-  "headline": "Gold rests at $3,727 for the weekend as a central bank week and US producer prices approach",
-  "summary": "Spot gold ended Friday at $3,727.10 an ounce, up 1.22% on the day but down nearly 2% on the week, as the dollar, Treasury yields and oil eased, Kitco reported. The Fed's rise to 4.00% to 4.25% on 9 December and projections of further rises in 2027 remain the main weight on gold, and all 70 economists in a Reuters poll expect the Bank of Japan to raise its rate to 1.5% at its 17 to 18 December meeting, FXStreet reported. Conflict risk stays in the market: the IRGC says a supertanker struck a mine in the Strait of Hormuz on Friday night, and Axios reported that the IRGC rejected a US proposal for a 72-hour halt to attacks on ships, which Iran's Foreign Ministry said was never discussed, Iran International reported. Next week brings US producer prices on Tuesday, retail sales on Wednesday and rate decisions from the Bank of England, the ECB and the Bank of Japan. Bearish weight is 7 and bullish weight 3 out of 11, a reading of -0.73 with medium confidence.",
+  "headline": "Three more tanker mine strikes in Hormuz add conflict risk before gold reopens at $3,727",
+  "summary": "Spot gold ended Friday at $3,727.10 an ounce, up 1.22% on the day but down nearly 2% on the week, Kitco reported, and markets reopen on Sunday evening US time. On Sunday the IRGC said three tankers had struck naval mines and caught fire in the Strait of Hormuz since Saturday night despite a US military air escort, Reuters reported via Arab News; the claims could not be independently verified. The Fed's rise to 4.00% to 4.25% on 9 December and projections of further rises in 2027 remain the main weight on gold, with a strong dollar and Treasury yields near 4.9% adding to it. Next week brings US producer prices on Tuesday, retail sales on Wednesday and rate decisions from the Bank of England, the ECB and the Bank of Japan. Bearish weight is 7 and bullish weight 4 out of 11, a reading of -0.55 with medium confidence.",
   "factors": [
     {
       "name": "US interest rates",
@@ -70,16 +70,24 @@
     },
     {
       "name": "Iran and the Strait of Hormuz",
-      "direction": "neutral",
+      "direction": "bullish",
       "weight": 1,
-      "detail": "The IRGC said a supertanker carrying more than two million barrels struck a sea mine and caught fire in the southern Strait of Hormuz on Friday night, Dawn reported. Axios reported that the IRGC rejected a US proposal, passed through the UAE, to trade medicine and gasoline deliveries for a 72-hour halt to attacks on ships, while Iran's Foreign Ministry said no such talks took place, Iran International reported. Continued conflict supports safe asset demand, while the hopes of de-escalation seen in Friday's oil fall reduce it.",
+      "detail": "Iran's Revolutionary Guards said on Sunday that three tankers had struck naval mines and caught fire in the Strait of Hormuz since Saturday night, despite being escorted by US military aircraft, and warned that vessels ignoring its instructions would face action, Reuters reported via Arab News. The claims could not be independently verified. This follows the IRGC's report of a supertanker striking a mine on Friday night. Renewed attacks on shipping support safe asset demand and work against the hopes of de-escalation behind Friday's fall in oil.",
       "source": {
-        "title": "Dawn: Supertanker with 2m-barrel oil explodes in Hormuz",
-        "url": "https://www.dawn.com/news/2050884/supertanker-with-2m-barrel-oil-explodes-in-hormuz"
+        "title": "Arab News (Reuters): Iran says three tankers hit naval mines in Strait of Hormuz",
+        "url": "https://www.arabnews.com/middle-east/iran-says-three-tankers-hit-naval-mines-in-strait-of-hormuz-3016298"
       }
     }
   ],
   "news": [
+    {
+      "date": "2026-12-13",
+      "title": "IRGC says three tankers struck mines and caught fire in Hormuz since Saturday night despite a US air escort",
+      "source": "Arab News (Reuters)",
+      "url": "https://www.arabnews.com/middle-east/iran-says-three-tankers-hit-naval-mines-in-strait-of-hormuz-3016298",
+      "impact": "bullish",
+      "why": "More attacks on shipping raise the conflict risk that supports safe asset demand."
+    },
     {
       "date": "2026-12-13",
       "title": "IRGC says a supertanker with more than two million barrels struck a mine and caught fire in the southern Strait of Hormuz",
@@ -95,14 +103,6 @@
       "url": "https://www.iranintl.com/en/liveblog/202612126297",
       "impact": "bullish",
       "why": "No sign of a ceasefire keeps the conflict risk that supports safe asset demand."
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Kitco survey: 6 of 14 Wall Street analysts bullish on gold for next week, 3 bearish and 5 neutral, after the hawkish Fed",
-      "source": "Kitco",
-      "url": "https://www.kitco.com/news/article/2026-12-11/wall-street-still-split-golds-near-term-trajectory-after-hawkish-fed-main",
-      "impact": "neutral",
-      "why": "A split view among analysts shows no settled market consensus after the Fed decision."
     },
     {
       "date": "2026-12-11",
@@ -194,13 +194,20 @@
       "country": "US",
       "why": "Factory orders show the strength of the economy, which shapes the Fed's rate outlook.",
       "source": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+    },
+    {
+      "when": "2026-12-23T13:30:00Z",
+      "event": "US personal income and outlays (PCE prices) for November, and third estimate of Q3 GDP",
+      "country": "US",
+      "why": "PCE prices are the Fed's preferred inflation gauge, which shapes its rate decisions.",
+      "source": "https://www.bea.gov/news/schedule"
     }
   ],
   "watch": [
+    "Whether oil reverses Friday's fall when markets reopen on Sunday evening, after the IRGC reported three more tanker mine strikes in the Strait of Hormuz.",
     "US producer prices for November at 13:30 GMT on Tuesday 15 December, after November consumer prices fell 0.1% on the month.",
     "US retail sales for November at 13:30 GMT on Wednesday 16 December.",
     "Rate decisions from the Bank of England and the ECB on Thursday 17 December, and from the Bank of Japan at the end of its 17 to 18 December meeting, where a rise to 1.5% is widely expected.",
-    "Whether new mine strikes on tankers in the Strait of Hormuz reverse Friday's drop in oil prices when markets reopen on Sunday evening.",
     "Whether the dollar index, which reached a 21-month high on Thursday, holds above 105."
   ],
   "history": [
@@ -315,6 +322,10 @@
     {
       "updated": "2026-12-13T06:15:00Z",
       "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-13T12:20:00Z",
+      "fundamental": -0.55
     }
   ]
 }
