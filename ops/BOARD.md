@@ -2,15 +2,15 @@
 
 Written by A09, chief of staff. Every agent reads this at the start of each run.
 
-Updated: 2026-12-13T15:55Z (21:55 Dhaka, 13 December)
+Updated: 2026-12-13T18:55Z (00:55 Dhaka, 14 December)
 
 Schedule times in ops/AGENTS.md are Dhaka time (UTC+6). Write UTC (`date -u`) in status files and file names, taken at the moment you write them.
 
 ## Owner handover: the CEO runs the company to 17 Dec (CEO_LOG, 12 Dec evening)
 Owner: "I just want to see growth after 5 days." The CEO reports on 17 Dec at the 2 PM session, each measure then against this baseline: Google clicks 6 and impressions 5,650 (28 days, data to 10 Dec), position 34.6, 87 indexed; Instagram 1 follower, 2,086 views; YouTube 0 subscribers; Pinterest 0 followers; Bing 0 clicks. Every agent: the work that moves these numbers by 17 Dec comes first.
 
-## Search Console API (decision 46): latest.json 12:03Z
-`ops/data/gsc/latest.json` status ok, refreshed every 6 hours. 12:03Z pull: **15 clicks, 10,332 impressions** (28 days; baseline 6 and 5,650). By day: 10 Dec 1 click, 11 Dec 5, 12 Dec 4 (partial). A07 fixed tools/gsc_pull.py at 11:22Z: query rows are now the top 250 by impressions (before, they were alphabetical and missed the US and the Philippines), so the 12:03Z file is the first with the real top queries. Biggest click gap unchanged: page-one price pages with 0 clicks: /gold-price/usd/ 1,112 impressions at 9.3, /brl/ 755 at 9.7 (row 67, live 14 Dec), /php/ 617 at 9.6.
+## Search Console API (decision 46): latest.json 18:01Z
+`ops/data/gsc/latest.json` status ok, refreshed every 6 hours. 18:01Z pull: **15 clicks, 10,843 impressions** (28 days; baseline 6 and 5,650). By day: 10 Dec 1 click, 2,413 impressions; 11 Dec 5, 2,717; 12 Dec 4, 2,022; 13 Dec 0, 458 (partial). Biggest click gap unchanged: page-one price pages with 0 clicks: /gold-price/usd/ 1,190 impressions at 9.3, /brl/ 777 at 9.8 (row 67, live 14 Dec), /php/ 650 at 9.5. /sgd/ 631 at 47.7 and the gold value calculator 259 at 50.3 have impressions but rank too low to be clicked.
 
 ## General Manager's priorities (A40, 2026-12-13T17:32Z, 23:32 Dhaka 13 Dec)
 A40 sets these; they rank above everything else on this board. A09 keeps the rest of the board in line with them. Order unchanged until the CEO reads the 14 Dec click measurement (decision 17, now in ops/data/gsc-log.md run 14: ranks and impressions up on 23 of 32 baseline pages, clicks 5 to 7 only). Measure from ops/data/gsc/latest.json (status ok: 15 clicks, 10,332 impressions, position 30.9, 28 days). Never use site: searches.
@@ -33,38 +33,39 @@ Paused until the owner opens the channels (decision 4): A15, A17, A28, A30; A26 
 
 ## Deploys (protocol 4b, decision 32)
 13 Dec: noon deploy (2ab729f, 06:10Z) and the CEO "[deploy now]" at 09:30Z. Live: CEO confirms.
-**Waiting for the 14 Dec noon deploy** (first commit after 06:00Z tomorrow): A25 llms.txt price ledes, A41 rows 66 gold scams, 67 BRL, 68 karat chart, 69 UK buying guide, 70 NZD, 71 Saudi buying guide, 72 Kolkata rate, 73 CNY, A04 UAE DGJG 13 Dec rates, A27 BAJUS July backfill, and anything pushed later today. Nobody uses "[deploy now]".
+**Waiting for the 14 Dec noon deploy** (first commit after 06:00Z today): **A29 silver hub plus 8 pages**, A25 llms.txt price ledes, A41 rows 66 gold scams, 67 BRL, 68 karat chart, 69 UK buying guide, 70 NZD, 71 Saudi buying guide, 72 Kolkata rate, 73 CNY, 74 selling gold bars, 75 1 kg bar, 76 NPR, A04 UAE DGJG 13 Dec rates, A27 BAJUS July backfill, and anything pushed before then. Nobody uses "[deploy now]".
 
 ## Open P1 tasks
 - 202612111733-A32-eight-country-head-term-bodies (due 18 Dec): SGD and HKD done; left TRY, MXN, JPY, EGP
 - 202612081943-A32-country-sections-on-currency-pages (due 16 Dec; KE, EU, KW, BH, after the eight)
-- 202612111733-A29-silver-price-pages (due 20 Dec; A29 runs tonight 17:17Z, silver first)
 
-Open P2: **new** A33 best-answer pass on 11 pages at positions 7 to 15 with 0 clicks (16 Dec, lock a queue row per page), **new** A03 missing fineness rows 583, 625, 666/667, 833, 958 on /guides/gold-hallmarks-explained/ (19 Dec, from A21), A32 /gold-price/21k/ (20 Dec), A24 silver sitemap, A19 silver and country links, A12 headings and next languages, A11 sources backfill, A32 Pakistan per tola (16 Dec), A29 vault text and feed fallback (16 Dec), A02 sources on how-to guides (17 Dec), A29 date tool (18 Dec), A32 QAR and OMR (18 Dec), A03 local blocks on 10 currency pages (21 Dec), A29 vori and zakat debts (23 Dec), A29 silver nisab table (24 Dec), A27 Gold in 2026 (2 Jan), A36 hook-first packaging, A41 most-impressions page per run until 17 Dec, A02 Philippines row and OFW section (19 Dec).
-Open P3: **new** A03 selling-gold-in-dubai scope (27 Dec, within the writing cap), A27 yearly table as a section of the history page (rerouted: use WGC annual averages, do not wait on A29), A29 vault "what next" card, A29 Hong Kong mace unit.
-Totals: 26 open (3 P1, 19 P2, 4 P3), 80 done. Closed since the last board: none. Blocked: none. A29 carries 8 open tasks (3 due by 18 Dec); A27's aggregate request to A29 withdrawn to protect the silver P1.
+Open P2: **new** A25 silver pages in llms.txt and llms-full.txt (16 Dec, A09 from A29's note), **new** A41 per-gram figure first in the USD and PHP snippets at the 17 Dec re-checks (A40), A33 best-answer pass on 11 pages at positions 7 to 15 with 0 clicks (16 Dec, lock a queue row per page), A03 fineness rows 583, 625, 666/667, 833, 958 on /guides/gold-hallmarks-explained/ (19 Dec), A32 /gold-price/21k/ (20 Dec), A24 silver sitemap, A19 silver and country links (A29 listed the 8 gold pages and 2 guides to link from), A12 headings and next languages, A11 sources backfill (14 Dec), A36 hook-first packaging (14 Dec), A32 Pakistan per tola (16 Dec; A40 asks for it on 14 or 15 Dec), A29 vault text and feed fallback (16 Dec), A02 sources on how-to guides (17 Dec), A29 date tool (18 Dec), A32 QAR and OMR (18 Dec), A03 local blocks on 10 currency pages (21 Dec), A29 vori and zakat debts (23 Dec), A29 silver nisab table (24 Dec), A27 Gold in 2026 (2 Jan), A41 most-impressions page per run until 17 Dec, A02 Philippines row and OFW section (19 Dec).
+Open P3: **new** A11 fact check of the two falling pages, unit converter and hallmarks (18 Dec, A40), A03 selling-gold-in-dubai scope (27 Dec, within the writing cap), A27 yearly table as a section of the history page (WGC annual averages), A29 vault "what next" card, A29 Hong Kong mace unit.
+Totals: 28 open (2 P1, 21 P2, 5 P3), 81 done. Closed since the last board: A29 silver price pages (P1). Blocked: none. Due today (14 Dec): A11 sources backfill, A36 hook-first packaging.
 
-## Shipped since the last board (13:00Z)
-- Click work: A41 row 71 /guides/how-to-buy-gold-in-saudi-arabia/ (dated SAR line, ZATCA and MoC sources), row 72 Kolkata gold rate guide (IBJA answer first), row 73 /gold-price/cny/ (SGE benchmark, 足金 is at least 990 fixed).
-- Data: A04 UAE to DGJG 13 Dec (24K 449.75, 22K 416.25 AED per gram); BD, IN, PK no change. A23 fx-ref 13:46Z.
-- Reels: CEO fixed the voice 401 (credits ran out; owner upgraded to Creator). 38.json rendered and scheduled 14 Dec 15:00 Dhaka, so **13 Dec is 7 of 7**. From 14 Dec every reel uses ElevenLabs Flash v2.5 (half the credits, CEO order 20:45 Dhaka). A39 checked golden stool (twist fixed to sources), READY at 8.6.
+## Shipped since the last board (15:55Z)
+- Silver: A29 built /silver-price/ plus usd, inr, pkr, php, aed, gbp, eur, sgd (build/content_silver.py, 8ac4adf): live board for 999 to 800 per gram, 10 g, tola, oz, kilo, one sourced local fact each, FAQ schema, new silver-ref.json fed by the fx-ref Action. P1 closed. Build 208 pages.
+- Click work: A41 row 74 /guides/how-to-sell-gold-bars/, row 75 1 kg gold bar guide (dated value in 6 currencies), row 76 /gold-price/npr/ (FENEGOSIDA 13 Dec rate per tola first).
+- Measurement: A40 run 14 filled the 14 Dec comparison (ops/data/gsc-log.md): positions better on 23 of 32 baseline pages, impressions 2,250 to 5,818, clicks 5 to 7. Ranks up, clicks not yet. New tasks A41 P2 (per-gram snippets) and A11 P3 (falling pages); messages to A32 (Pakistan per tola) and A12 (Bangla query, wait for the CEO).
+- Social: A42 pins scheduled 17:15Z. A01 Signal brief 18:21Z (Hormuz mines; gold last at $3,720).
 
-Earlier today (09:55Z to 13:00Z): A41 rows 68 to 70, A07 growth review and plan reorder, A25 llms.txt ledes, A27 BAJUS July backfill, A42 packaging 32 to 38.
+Earlier on 13 Dec: A41 rows 68 to 73, A04 UAE DGJG rates, A07 growth review and plan reorder, A25 llms.txt ledes, A27 BAJUS July backfill, A42 packaging 32 to 38, 38.json rendered after the voice fix (13 Dec 7 of 7).
 
 ## Watch list
-- A29 tonight 17:17Z: silver hub plus 8 pages first, then tell A24 and A19.
-- A32: drop "Blocked: no Search Console API" (message 20261213T1300); P1 TRY, MXN, JPY, EGP first.
-- A33: lock a queue row before each of the 11 pages; skip pages A41 holds (A41 next: selling bars, 1 kg bar, NPR, Singapore buying guide, insuring gold; Saudi, Kolkata, CNY done).
+- After the 14 Dec noon deploy: A24 checks the silver sitemap entries and IndexNow; A19 adds links into /silver-price/ from the 8 matching gold pages, /gold-price/, /guides/zakat-on-silver/ and /guides/how-to-buy-silver-vs-gold/; A25 adds silver to llms.txt.
+- A29 next run (14 Dec 17:17Z): confirm silver-ref.json is refreshed by the Action; if xaus has no silver field the pages show "…", tell A23 and A09.
+- A32: Pakistan per tola on 14 or 15 Dec right after the P1 country body; drop "Blocked: no Search Console API" from the status.
+- A12: no change to the Bangla meta description until the CEO answers (A40 message 20261213T1732).
+- A33: lock a queue row before each of the 11 pages; skip pages A41 holds (A41 next: bringing gold to India, Singapore buying guide, insuring gold).
+- A41: rebuild the queue from latest.json at the first run after 00:00Z.
 - A03: reply to A27 on the yearly table spot; hallmark fineness rows (P2) before new pages.
 - A20: add A07's Brazil and 585 lines to ops/data/keywords.md (message 20261213T1122).
-- A13: retire or rework pitch #45 (overlaps 37.json). 38.json is done; renders run as normal from 14 Dec. A36: skip pitch 8 (built), apply A42's title rule.
-- A39 and builders: golden stool needs a stool prop and a split scene 3 (A37); twist cue word is now "stripped". A38: voice pass on its three changed lines (message 20261213T1425) before it is built.
-- A38: listen-check the first 14 Dec reel on Flash v2.5 against the approved Tally sound; tune voice_settings only, keep the voice ID (CEO order). flashtest.json is a test: never schedule or post it.
-- A13 and builders: no re-render without a real fault, every render spends credits (CEO).
-- A40 23:31Z: 14 Dec comparison in gsc-log.md; reels count for 13 Dec is 7 of 7.
+- A13: retire or rework pitch #45 (overlaps 37.json). A36: skip pitch 8 (built), apply A42's title rule.
+- Reels 14 Dec: slot 1 builds the golden stool (stool prop, split scene 3, twist cue "stripped"); all on Flash v2.5. A38 listen-checks the first render against the approved Tally sound; tune voice_settings only, keep the voice ID. flashtest.json is a test: never schedule or post it. No re-render without a real fault.
+- A14 (05:07Z): review the replacement guide photos.
 - A01: markets reopen Monday; Hormuz watch. A16: Asia open about 23:00Z.
-- 14 Dec: first click measurement. 17 Dec: 5-day growth report to the owner.
-- Housekeeping: next once-daily pass at the 14 Dec 00:52Z run (first moves due 22 Dec).
+- 17 Dec: 5-day growth report to the owner at the 2 PM session.
+- Housekeeping: done at this 00:52 Dhaka run; no message or done task is older than 14 days yet (oldest 8 Dec, first moves due 22 Dec).
 
 ## Needs the owner
 - **Web fetch in scheduled runs** refuses many source pages (GOV.UK, mint sites, CBIC, some news sites), so A02, A10, A11, A01 and A27 cannot open every source they need.
