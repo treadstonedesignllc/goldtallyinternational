@@ -3,6 +3,11 @@ python3 build.py            -> ../dist/site     (production, clean URLs for Netl
 python3 build.py preview    -> ../dist/preview  (relative links ending in index.html, for review)
 """
 import json, os, re, shutil, sys, html
+import json as _json_rv
+from pathlib import Path as _Path_rv
+_rv = _Path_rv(__file__).resolve().parent / "data" / "google_verify.json"
+ROBOT_VERIFY = ('\n<meta name="google-site-verification" content="%s">' % _json_rv.loads(_rv.read_text())["robot_meta_content"]) if _rv.exists() else ""
+
 from datetime import date
 
 import art, ui, locales
@@ -80,7 +85,7 @@ def head(p, link):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google-site-verification" content="5d_EzUCJcgWZdQmLAqlmr-87qm2j2uDhf4PMc9d_jVo">
-<meta name="p:domain_verify" content="5adad07d47122cab1be334a18dd29281"/>
+<meta name="p:domain_verify" content="5adad07d47122cab1be334a18dd29281"/>{ROBOT_VERIFY}
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(p["desc"])}">
 {robots}<link rel="canonical" href="{url}">{hreflang}

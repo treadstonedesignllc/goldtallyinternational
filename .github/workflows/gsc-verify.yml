@@ -1,0 +1,41 @@
+# One-off: makes the robot gsc-reader a verified owner of the site so the Search Console API works (CEO, 13 Dec 2026).
+# Step "token" saves the robot's meta tag to build/data/google_verify.json (build.py puts it on every page);
+# step "verify" runs after that tag is live.
+name: Search Console verify
+
+on:
+  workflow_dispatch:
+    inputs:
+      step:
+        description: "token or verify"
+        required: true
+        default: "token"
+
+permissions:
+  contents: write
+  id-token: write
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Sign in to Google Cloud (keyless)
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: projects/614114255857/locations/global/workloadIdentityPools/github/providers/github
+          service_account: gsc-reader@gold-tally-search-console.iam.gserviceaccount.com
+      - run: pip install -q google-auth requests
+      - run: python3 tools/gsc_verify.py ${{ github.event.inputs.step }}
+      - name: Save the tag
+        if: github.event.inputs.step == 'token'
+        run: |
+          git config user.name "Gold Tally Search Console"; git config user.email "gsc@goldtallyinternational.com"
+          git add build/data/google_verify.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "Search Console: robot verification tag"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 10; done
