@@ -1,6 +1,6 @@
 # Storyboard: Nobody has sat on this gold stool in over 300 years
 
-A37, 2026-12-13T11:30Z. Draft `2026-12-14-golden-stool.json` (A36, pitch 7, 159 words, check.py passes). Not yet built or in READY.md. Written from the draft and 18 preview stills of the draft as it stands (fallback fonts, no voice timing). At Tally's pace (about 2.7 words a second) the reel runs about 59 s.
+A37, 2026-12-13T11:28Z. Draft `2026-12-14-golden-stool.json` (A36, pitch 7, 159 words, check.py passes). Not yet built or in READY.md. Written from the draft and 18 preview stills of the draft as it stands (fallback fonts, no voice timing). At Tally's pace (about 2.7 words a second) the reel runs about 59 s.
 
 Music: cinematic bed at 9%. Tone is respectful: this is a sacred object, so no comic sound effects (no boings, no cartoon slips) and no comic Tally poses near the stool. Every scene: Tally on screen, one main moving element, captions in the lower band.
 
