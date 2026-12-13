@@ -309,5 +309,28 @@
     "integration": "cmxkai45n14acmx07d27gx30a"
    }
   ]
+ },
+ "38": {
+  "title": "These bacteria make solid gold to stay alive",
+  "scheduled_dhaka": "2026-12-14 15:00",
+  "channels": [
+   "instagram",
+   "pinterest",
+   "youtube"
+  ],
+  "postiz": [
+   {
+    "postId": "cmxlxtev30bgoo807m95917gw",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   },
+   {
+    "postId": "cmxlxtfbz0bgpo8073zqq4zf8",
+    "integration": "cmxk91c3z13f1mx07edexhf2x"
+   },
+   {
+    "postId": "cmxlxtfej0bgqo807fundbjm9",
+    "integration": "cmxkai45n14acmx07d27gx30a"
+   }
+  ]
  }
 }
