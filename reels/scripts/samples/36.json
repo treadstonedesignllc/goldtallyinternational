@@ -1,1 +1,291 @@
-{}
+{
+ "id": "sample-36",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "slot_utc": "2026-12-14T03:00Z",
+ "music": "upbeat",
+ "title": "Fool's gold can hide real gold",
+ "lesson": "Pyrite, the iron sulfide miners call fool's gold, can hold small amounts of real gold. In 2021 Curtin University researchers used an atom probe to find a new kind of invisible gold sitting in nanoscale crystal defects called dislocations, about 100,000 times smaller than the width of a human hair. Because those defects act as fluid pathways, the gold might one day be leached out selectively, a possible greener alternative to energy hungry pressure oxidation.",
+ "surprise": "Fool's gold can carry real gold, hidden in crystal defects far too small for ordinary microscopes to see.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "museum",
+   "camera": "punch",
+   "prop": {
+    "type": "pyrite",
+    "pos": "right"
+   },
+   "title": "Fool's gold can hide real gold.",
+   "highlight": [
+    "real",
+    "gold."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "confident",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Fool's",
+     "s": "pop"
+    },
+    {
+     "at": "real",
+     "s": "impact"
+    },
+    {
+     "at": "microscopes",
+     "s": "whoosh"
+    }
+   ],
+   "say": "Fool's gold can hide real gold. So small, normal microscopes can't even see it."
+  },
+  {
+   "type": "story",
+   "setting": "lab",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "hiding",
+     "s": "pop"
+    },
+    {
+     "at": "inside",
+     "s": "whoosh"
+    }
+   ],
+   "say": "So where is it hiding? Let's look inside."
+  },
+  {
+   "type": "pyrite",
+   "mode": "fool",
+   "title": "Meet fool's gold",
+   "cue": "pyrite",
+   "iron_cue": "iron",
+   "sulfur_cue": "sulfur",
+   "fool_cue": "fool's",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "pyrite",
+     "s": "ding"
+    },
+    {
+     "at": "iron",
+     "s": "pop"
+    },
+    {
+     "at": "sulfur",
+     "s": "pop"
+    },
+    {
+     "at": "fool's",
+     "s": "impact"
+    }
+   ],
+   "say": "This is pyrite. Shiny and golden, but made of iron and sulfur. Miners called it fool's gold."
+  },
+  {
+   "type": "pyrite",
+   "mode": "zoom",
+   "title": "Zooming into the crystal",
+   "cue": "2021",
+   "zoom_cue": "atom",
+   "gold_cue": "real",
+   "defect_cue": "defects",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "2021",
+     "s": "whoosh"
+    },
+    {
+     "at": "atom",
+     "s": "whoosh2"
+    },
+    {
+     "at": "real",
+     "s": "impact"
+    },
+    {
+     "at": "defects",
+     "s": "coin"
+    }
+   ],
+   "say": "In 2021, scientists at Curtin University in Australia looked inside with an atom probe. They found real gold, packed into tiny defects in the crystal."
+  },
+  {
+   "type": "number",
+   "label": "Each of those defects is about",
+   "value": 100000,
+   "suffix": "x",
+   "sub": "smaller than the width of a human hair",
+   "cue": "100,000",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "100,000",
+     "s": "impact"
+    },
+    {
+     "at": "hair",
+     "s": "ding"
+    }
+   ],
+   "say": "Those defects are about 100,000 times smaller than the width of a human hair."
+  },
+  {
+   "type": "pyrite",
+   "mode": "cook",
+   "title": "Getting it out today",
+   "cue": "Getting",
+   "pressure_cue": "pressure",
+   "energy_cue": "energy",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "cooking",
+     "s": "whoosh"
+    },
+    {
+     "at": "pressure",
+     "s": "impact"
+    },
+    {
+     "at": "energy",
+     "s": "pop"
+    }
+   ],
+   "say": "Getting that gold out usually means cooking the rock under pressure. That eats a lot of energy."
+  },
+  {
+   "type": "pyrite",
+   "mode": "leach",
+   "title": "The twist",
+   "riser": true,
+   "cue": "twist",
+   "flow_cue": "liquid",
+   "out_cue": "carry",
+   "top_label": "Defects are tunnels",
+   "label": "Only the gold comes out",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "twist",
+     "s": "impact"
+    },
+    {
+     "at": "tunnels",
+     "s": "whoosh"
+    },
+    {
+     "at": "liquid",
+     "s": "whoosh2"
+    },
+    {
+     "at": "carry",
+     "s": "coin"
+    },
+    {
+     "at": "gold.",
+     "s": "ding"
+    }
+   ],
+   "say": "But here's the twist. Those defects work like tiny tunnels. A liquid could slip in and carry out just the gold."
+  },
+  {
+   "type": "story",
+   "setting": "lab",
+   "prop": {
+    "type": "pyrite",
+    "pos": "right"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "happy",
+     "pose": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "foolish",
+     "s": "ding"
+    },
+    {
+     "at": "greener",
+     "s": "coin"
+    }
+   ],
+   "say": "So fool's gold isn't so foolish after all. It may point to a greener way to get gold."
+  },
+  {
+   "type": "end",
+   "line": "Fool's gold hides real gold",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Fool's gold can hide real gold, in spots far too small for a normal microscope to see.\n\nPyrite is a shiny, brassy mineral made of iron and sulfur, and miners have long called it fool's gold. But pyrite can hold small amounts of real gold. In 2021, scientists at Curtin University in Australia used an atom probe and found a new kind of \"invisible\" gold, packed into tiny crystal defects called dislocations, about 100,000 times smaller than the width of a human hair. Getting gold out of pyrite usually means pressure oxidation, a process a bit like cooking that uses a lot of energy. The defects act like pathways for fluids, so one day a liquid might draw out just the gold and leave the rest of the crystal alone, which could be a greener way to get it.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#foolsgold",
+  "#pyrite",
+  "#science",
+  "#didyouknow",
+  "#goldfacts"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-fools-gold",
+ "sources": [
+  "Curtin University media release, 25 June 2021, Curtin research finds fool's gold not so foolish after all: tiny amounts of gold can be trapped inside pyrite, commonly known as fool's gold; the gold is hosted in nanoscale defects called dislocations, one hundred thousand times smaller than the width of a human hair; this new type of invisible gold is only observable using an atom probe; gold is generally extracted using pressure oxidising techniques (similar to cooking), but this process is energy hungry; the dislocations behave as fluid pathways that enable the gold to be leached without affecting the entire pyrite, which may lead to more environmentally friendly extraction. https://www.curtin.edu.au/news/media-release/curtin-research-finds-fools-gold-not-so-foolish-after-all/",
+  "Fougerouse et al., A new kind of invisible gold in pyrite hosted in deformation-related dislocations, Geology, 2021, doi 10.1130/G49028.1 (EurekAlert release). https://www.eurekalert.org/news-releases/756721",
+  "Live Science, 2021: pyrite sometimes contains minuscule amounts of actual gold, study published June 24 in Geology. https://www.livescience.com/pyrite-real-gold.html",
+  "SciTechDaily, 4 July 2021 (Denis Fougerouse, from The Conversation): pyrite crystals can contain small amounts of real gold, notoriously hard to extract; invisible gold is not observable with standard microscopes; the mineral is usually oxidised in large reactors using considerable energy. https://scitechdaily.com/a-potential-goldmine-fools-gold-contains-a-newly-discovered-type-of-real-gold/"
+ ]
+}
