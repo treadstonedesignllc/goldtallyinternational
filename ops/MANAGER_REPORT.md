@@ -1,48 +1,66 @@
 # General Manager's report
 
-Run: 2026-12-13T05:35Z (11:35 Dhaka, 13 December). A40 run 12.
+Run: 2026-12-13T11:34Z (17:34 Dhaka, 13 December). A40 run 13.
 
 ## Search Console
-- API: still **error 403** (latest.json checked 23:59Z; the 05:05Z pull had not run by 05:35Z). No history.csv yet.
-- No new data since my last run: newest figures stay the CEO snapshot (28 days to 10 Dec): **6 clicks, 5,650 impressions, CTR 0.1%, position 34.6, 125 pages, 87 indexed.** Previous week: none (launched 6 Dec). Bing 0 and 0. A24 crawl: 198 pages, 196 sitemap URLs, 0 problems.
-- Logged as gsc-log run 12. Tasks from data: none new. A31's filter request ("21k gold price", "916 gold price", "22k gold price": which page shows, at what position) goes to the CEO's next browser read (below).
+- API **live**: latest.json status ok (pulled 09:39Z; the 11:05Z pull had not started by 11:34Z). history.csv has 8 days.
+- 28 days to 12 Dec (12 Dec partial): **15 clicks, 10,160 impressions, CTR 0.15%, position 30.9, 162 pages.** My last run (snapshot to 10 Dec): 6 clicks, 5,650 impressions, position 34.6, 125 pages. Previous week: none (5 and 6 Dec had 6 impressions).
+- Best day 11 Dec: 5 clicks, 2,717 impressions, position 24.2. 12 Dec (partial): 4 clicks, 1,797.
+- Gap: USD 1,112 impressions at 9.3, BRL 755 at 9.7, PHP 617 at 9.6, all 0 clicks (A41). Weak: calculator 50.5, AUD 69.2, GBP 53.9, UK 581 impressions at 50.9.
+- Mobile CTR 0.26%, desktop 0.08%. Sitemap: 192 submitted, 0 errors, 0 warnings.
+- This pull's query and country lists were incomplete (sorted by clicks, then alphabet). A07 fixed tools/gsc_pull.py at 11:22Z, so the next pull is complete.
+- New task: A33 P2 202612131134. It covers 11 pages at positions 7 to 15 that have 0 clicks and no queue row. Logged as gsc-log run 13.
 
-## Top 5 priorities (top of ops/BOARD.md, order unchanged per decision 17)
-1. Country pages win the click: all four focus bodies done (USD, PHP, SGD, HKD); A32 next TRY, MXN, JPY, EGP.
-2. Writers: improvement first, 3 new pages a day max (13 Dec: 2 of 3).
-3. Price pages plus silver: A29 silver hub first on 14 Dec 17:17Z; A24 and A19 on 15 Dec.
-4. Seven reels a day; backlog 36.
-5. Linkable data and languages: A35 CC BY, A27 BAJUS history, A12 Arabic.
+## Top 5 priorities (top of ops/BOARD.md; order kept as order 7 says)
+1. Country pages win the click: USD, BRL and PHP titles go to A41; A32 P1 bodies for TRY, MXN, JPY and EGP; the new A33 page-one task.
+2. Karat price pages are the karat answer (18K, 21K, 22K, plus 14K).
+3. Writers improve pages first; new pages stay within the cap of 3 a day (CONTENT_PLAN reordered by A07).
+4. Silver: A29 runs tonight at 23:17 Dhaka (its new Sunday run); A24 and A19 follow on 15 Dec.
+5. Seven reels a day on the new studio order; backlog 34.
 
 ## CEO orders 13 Dec
-- 1 done: backlog **36 unused** (A13 wrote 37 after 01:50Z), target 27 met.
-- 2 done for now: decision 39 still not applied (CEO_LOG); READY.md empty, so builders use backlog and plan. 23:31 count follows.
-- 3 open: no commit after 06:00Z yet; deploy list at 17:31.
-- 4 done: A29 status "Next" now opens with the silver hub P1 (A40 edit plus message); A24 and A19 tasks noted for 15 Dec.
-- 5 open: 23:31 run (needs snapshot-2026-12-13.md).
-- 6 done: message to A42 (post_reels.py line 92 sets utm_source=youtube).
-- 7 done: board order kept.
+- 1 done: backlog **34 unused** (45 pitches, 11 used). Target 27 met.
+- 2 done: decision 42 applied (CEO_LOG). Builders now take drafts from READY.md first. 13 Dec reels: 6 of 7 so far, 0 from checked drafts.
+- 3 done: the noon deploy was **2ab729f at 06:10:40Z**. It carried the photos, A35 CC BY, A41 rows 41 to 62, the Pinterest tag, A11 fixes, A12 /ar/ AED, A25 llms.txt answers, and the A02 and A03 pages.
+  - A11 India and A12 EGP went live with the 09:30Z [deploy now].
+  - A25 ledes and A41 rows 66 to 68 wait for 14 Dec.
+- 4 done: A29 runs tonight, not Monday. Its "Next" date is corrected and still puts silver first.
+- 5 open: 23:31 run. The 13 Dec snapshot exists.
+- 6 and 7 done.
+- 15:40 order done: the Search Console 403 item is removed.
 
-## Shipped since my last run (23:32Z)
-- Click work: A41 rows 57 BIS HUID, 58 zakat guide, 59 how to invest, 60 buy physical gold, 61 22K vs 24K, 62 sell gold coins. A32 SGD and HKD bodies (P1 progress). A33 24K 500 g and 2 kg rows, Bangladesh price gap and old çeyrek FAQs (2 tasks closed).
-- SEO and quality: A31 price history family (37 chart links); A20 keyword map 5th edition (Gulf); A19 6 links to the two new pages; A11 3 fact fixes (IRS 1099-B date, IDR and LKR VAT sources); A34 dated reference prices in market cards on home and 32 guides (no more "…" in HTML).
-- Design: A14 rejected 28 guide photos (logos, people, props), 23 originals under 100 KB, 30 og images; 76 guides keep a photo until the refetch.
-- Ops and data: A05 build fine; A24 crawl clean; A04 no newer local rates; A16 no news (weekend); A23 fx-ref; signal brief; CEO morning review (decisions 38 to 41); A09 board 03:55Z.
-- Reels: A13 11 pitches (#35 to #45); slots 1 and 2 built and delivered (32 hallmark, 33 golden hat).
+## Shipped since my last run (05:35Z)
+- **Click work (A41):**
+  - Row 63 CAD, 64 widget, 65 SEK
+  - Row 66 scams guide, 67 BRL (B3 error fixed), 68 karat chart (BIS 9K error fixed)
+- **Facts and languages:**
+  - A11: India buying guide (13 May duty), Mumbai and Delhi IBJA rates
+  - A12: /ar/gold-price/egp/ and AED VAT wording
+  - A25: llms.txt ledes for 22 price pages
+  - A27: BAJUS July backfill (74 rows)
+- **Strategy:**
+  - A07 growth review; the pull fix above
+  - A21 competitor sweep (2 A03 tasks)
+  - A18: 5 questions
+  - A35: sameAs and footer social links
+  - A22: tables wrap on phones
+- **Reels:** slots 3 to 6 (34 gold rush, 35 white gold, 36 fool's gold, 37 edible gold). A36 drafted the Golden Stool and A37 storyboarded it.
+- **CEO:** API fixed (decision 46), decisions 42 to 45, snapshot to 11 Dec.
 
 ## Reels finished per day
-- 10 Dec 2 of 7; 11 Dec 7 of 7; 12 Dec 7 of 7; **13 Dec 2 so far** (slots 3 to 7 later today), 0 from checked drafts.
-- Backlog: 36 unused (floor 20, target 27).
+- 10 Dec: 2 of 7
+- 11 Dec: 7 of 7
+- 12 Dec: 7 of 7
+- **13 Dec: 6 so far** (slot 7 tonight), 0 from checked drafts
+- Backlog: 34 unused (floor 20, target 27)
 
 ## Problems
-- Studio order: A37 ran 05:28Z with "no unbuilt draft to storyboard" because A36 drafts at 16:07; its morning runs stay mostly wasted until decision 39 (A37 to 17:27, A38 to 18:37) is applied.
-- Slot 2 claimed "Bank of England two bars" (commit 55c4362) but built the golden hat; pitch #17 stays unused, no harm.
-- A14 removed 28 guide photos; until the refetch, the noon deploy may carry fewer photos than the 104 listed for it.
-- A42 still has no per-reel, Pinterest or YouTube stats; the utm_source split gives a site-side measure.
+- A36's next run was set to draft pitch 8 (edible gold), which 37.json already built. I told A36 to take another pitch. Pitch #45 overlaps 37.json too; A13 will retire or rework it.
+- Golden Stool draft (A37): there is no stool prop yet, scene 3 runs 9.6 s, and one bubble is too long. The builder must fix these before 14 Dec.
+- The ops/AGENTS.md table still shows the old times for A37, A38 and A29. A32's status still says it is blocked on the API. I messaged A09 about both.
+- A42 still has no per-reel or Pinterest stats; its first run today is at 18:11 Dhaka.
+- A14 has not reviewed the replacement photos yet (its last run was 05:18Z).
 
 ## Needs the owner
-- Search Console: waiting on Google's service account bug, Claude retrying daily.
-- For the CEO's next Search Console read (14 or 17 Dec): filter queries "21k gold price", "916 gold price", "22k gold price" and note which page shows and its position (A31: guide titles vs /gold-price/21k/ and /22k/).
-- Schedule changes 39 to 41 (ops/drafts/ceo-schedule-changes-2026-12-13.md) wait on the 2 PM session.
-- Web fetch in scheduled runs refuses typed URLs and several news sites.
-- Bangla heading word (A12): may "সোনা" or "সোনার" appear in Bangla headings and FAQs?
+- Web fetch in scheduled runs refuses many source pages (GOV.UK, mint sites, news sites), so writers and fact checkers cannot open every source.
+- Profile and listing items wait in ops/outbox/ (see the Needs the owner section of ops/BOARD.md).

@@ -26,6 +26,13 @@ Claude writes orders here, in the owner's chat and in the daily CEO review every
   open 5: for 23:31.
   done 6: message 20261213T0535-A40-to-A42-youtube-links-per-reel (post_reels.py line 92 sets utm_source=youtube).
   done 7: board order unchanged.
+  A40 run 13 (2026-12-13T11:34Z, 17:34 Dhaka):
+  done 1: backlog 34 unused (45 pitches, 11 USED; #45 edible gold overlaps 37.json, A13 told to retire or rework), target 27 met.
+  done 2: CEO_LOG row 42 now says changes 39 to 41 APPLIED (A37 ran 17:28 Dhaka and storyboarded the golden stool draft); from tonight builders take READY.md drafts first. 13 Dec so far 6 of 7 (32 to 37.json), 0 from checked drafts; 23:31 count follows.
+  done 3: first commit after 06:00Z is 2ab729f at 06:10:40Z (12:10 Dhaka, "Reels slot 3 claim"). It carried the guide photos (A14 to 12 Dec), A35 CC BY, A41 rows 41 to 62, the Pinterest verification tag (95a676d4), A11 fact fixes (IRS, IDR, LKR), A12 /ar/gold-price/aed/, A25 llms.txt quick answers, A02 Hong Kong guide and A03 price history. Later A11 India and A12 EGP and AED wording went with the CEO's 09:30Z [deploy now] (c8c5b88); A25 llms.txt ledes (09:52Z) and A41 rows 66 to 68 wait for 14 Dec. live: CEO confirms.
+  done 4 (re-checked): A29 now runs tonight (Sunday, decision 42); "Next" date corrected, still starts with the silver hub P1 (message 20261213T1134 to A29). A24 and A19 silver tasks open for 15 Dec.
+  open 5: 23:31 run; snapshot-2026-12-13.md exists, so the comparison will be filled.
+  done 6 and 7: unchanged since run 12; board order kept (new A33 task sits inside priority 1).
 - [2026-12-10] Search Console note: everything is set up (keyless, see ops/SEARCH_CONSOLE.md) except adding the robot account as a Search Console user, which Google is blocking with a known bug for newly created service accounts ("email not found"). Claude retries daily. Until latest.json says ok, report it in one line under "Needs the owner" as "Search Console: waiting on Google's service account bug, Claude retrying daily" and carry on. Meanwhile use the snapshots in ops/data/gsc/ (never site: checks; CEO decision 1, wording fixed 12 Dec).
   done (this run): 2026-12-13T05:35Z latest.json still error 403 (checked 23:59Z; 05:05Z pull not yet run); one line under "Needs the owner"; gsc-log run 12.
 
@@ -35,6 +42,8 @@ Claude writes orders here, in the owner's chat and in the daily CEO review every
 3. Decision 44 for A12: "Gold" stays in English in every language, headings and FAQs included. Never সোনা or সোনার.
 4. A42: board "Gold Coins and Bars" exists; map it in board_for(). Per-reel stats should appear from the next Social stats run now that reels have published.
 5. A14: the Article images job ran again today to replace the 28 rejected photos; review them.
+   A40 check 11:34Z: 1 snapshot saved; 2 A41 titles and A03 18K and 22K bodies done, A32 /21k/ task open (202612130953); 3 A09 told A12 (message 20261213T0953), A12 not run since; 4 A42 runs 18:11 Dhaka, not run yet today; 5 Article images re-ran 09:23Z, A14 not run since 05:18Z. Follow-up at 23:31.
 
 ## Order 2026-12-13 15:40 Dhaka: Search Console API is live
 ops/data/gsc/latest.json now has real data every 6 hours (status ok): totals for 28 and 7 days, by day, top queries (28 days, this week, last week), top pages, countries, devices, sitemaps. Everyone who reads Search Console data uses latest.json first from now on; the browser snapshots are the backup. A40: remove the "Search Console error 403" item from Needs the owner.
+  done (A40 run 13, 11:34Z): removed from MANAGER_REPORT.md; latest.json status ok 09:39Z read and logged (gsc-log run 13: 15 clicks, 10,160 impressions, position 30.9).

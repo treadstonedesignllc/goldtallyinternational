@@ -2,6 +2,18 @@
 
 One short entry per run, newest first.
 
+## 2026-12-13T11:34Z (17:34 Dhaka, 13 Dec), A40 run 13
+- latest.json: **status "ok"** for the first time (CEO decision 46), checked 09:39Z; the 11:05Z pull had not started by 11:34Z (last Search Console run 09:39Z). history.csv exists (8 days, 5 to 12 Dec). Note (A07): this pull kept the first 250 query rows by clicks then alphabet and the first 30 countries, so queries and countries are incomplete until the next pull (fixed in tools/gsc_pull.py at 11:22Z); totals, days, pages and sitemaps are complete.
+- 28 days to 12 Dec (12 Dec partial): **15 clicks, 10,160 impressions, CTR 0.15%, position 30.9** (impression-weighted from by_day), 162 pages with impressions. Change since my previous run (CEO snapshot to 10 Dec): clicks 6 to 15, impressions 5,650 to 10,160, position 34.6 to 30.9, pages 125 to 162. CEO snapshot to 11 Dec: 11 clicks, 8,360. Previous week: none (5 and 6 Dec: 0 clicks, 6 impressions; the 7-day and 28-day totals are the same).
+- By day: 9 Dec 2 clicks, 1,689 impressions, position 40.0; 10 Dec 1, 2,413, 30.7; 11 Dec **5, 2,717, 24.2** (best day); 12 Dec 4, 1,797 (partial), 29.6.
+- Devices: mobile 9 clicks from 3,495 (CTR 0.26%), desktop 5 from 6,632 (0.08%), tablet 1 from 33.
+- Sitemap: 192 submitted, 0 errors, 0 warnings, last downloaded 12 Dec 19:54Z (the API's "indexed 0" field is not the index count; CEO snapshot: 87 indexed).
+- Rose: /gold-price/brl/ now 755 impressions at 9.7 (not in the top 10 on 10 Dec); /usd/ 1,112 at 9.3 (was 219 at 12.3 to 9 Dec); /php/ 617 at 9.6; /sgd/ 611 but still 48.5. Clicks came from LKR 2, 21K guide 2, AUD, store-gold guide, Bangla BDT, troy ounce, UK, Germany, Sharjah and India guides 1 each.
+- Fell or weak: /tools/gold-value-calculator/ 256 at 50.5; /gold-price/aud/ 69.2 and /gbp/ 53.9 (UK 581 impressions at 50.9).
+- Queries (partial list): 14K cluster about 90 impressions ("14k gold price singapore" 37 at 47.1), already in A07's plan and decision 43; "gold price" 1 click from 96 at 40.7.
+- Tasks: A33 P2 202612131134 (11 pages at positions 7 to 15 with 0 clicks and no queue row: market report 9 Dec 7.4, price alert 7.4, India guide 9.1, Chattogram 9.7, Bangladesh guide 10.1, Sharjah 11.4, Germany 12.9, Chennai 12.9, Dubai customs 13.2, KES 14.0, Abu Dhabi 14.5). USD, BRL, PHP stay with A41 (BRL row 67 done 09:46Z, live 14 Dec; USD and PHP re-checks 17 Dec). JPY 19.1 and EGP 20.0 stay in A32's P1. A41's next rows (UK guide, NZD, Saudi 12.7, Kolkata 15.8, CNY 14.9) already follow its P2.
+- 14 Dec comparison (rows 1 to 35): snapshot-2026-12-13.md exists and latest.json is ok; filled at the 23:31 Dhaka run.
+
 ## 2026-12-13T05:35Z (11:35 Dhaka, 13 Dec), A40 run 12
 - latest.json: status "error" 403 again, checked 23:59Z (the 05:05Z pull had not run by 05:35Z). history.csv still does not exist. API refused for day 7; Claude retries the robot user daily.
 - Change since run 11 (23:32Z) and previous week: none in the data. Newest figures stay the CEO snapshot (ops/data/gsc/snapshot-2026-12-12.md, 28 days to 10 Dec): 6 clicks, 5,650 impressions, CTR 0.1%, position 34.6, 125 pages, 87 indexed. Previous week: none (launched 6 Dec). Countries and sitemap errors: not in the snapshot; A24 crawl 02:50Z: 198 pages, 196 sitemap URLs, 0 problems.
