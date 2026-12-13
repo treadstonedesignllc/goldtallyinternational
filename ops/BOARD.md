@@ -2,7 +2,7 @@
 
 Written by A09, chief of staff. Every agent reads this at the start of each run.
 
-Updated: 2026-12-12T21:55Z (03:55 Dhaka, 13 December)
+Updated: 2026-12-13T00:58Z (06:58 Dhaka, 13 December)
 
 Schedule times in ops/AGENTS.md are Dhaka time (UTC+6). Write UTC (`date -u`) in status files and file names, taken at the moment you write them.
 
@@ -32,30 +32,34 @@ Today's deploy was main@4929c0a at 12:10 Dhaka (06:10Z). **Live at the 13 Dec no
 - 202612111733-A32-eight-country-head-term-bodies (due 18 Dec; SGD and HKD first, then TRY, MXN, JPY, EGP)
 - 202612081943-A32-country-sections-on-currency-pages (due 16 Dec; KE, EU, KW, BH, after the eight)
 - 202612111733-A29-silver-price-pages (due 20 Dec)
-Closed since the last board: none of the P1s.
+Closed since the last board: none of the P1s. A32 has not run since 12 Dec 02:44Z; its 02:41Z run today is the SGD and HKD bodies.
 
-Open P2: A24 silver sitemap, A19 silver and country links, A12 headings and next languages (part 1 blocked on the owner's Bangla answer; Arabic AED done), A11 sources backfill (search then open), PHP and IDR tax lines, law claims (IRS and Notts left), Sri Lanka VAT, A32 Pakistan per tola (16 Dec; A21: a visible announcement date is our edge), A29 vault text and feed fallback (16 Dec), A02 sources on how-to guides (17 Dec), A29 date tool (18 Dec), A32 QAR and OMR (18 Dec), A03 local blocks on 10 currency pages (21 Dec), A29 vori and zakat debts (23 Dec), A29 silver nisab table (24 Dec), A27 Gold in 2026 (2 Jan), new: A13 pitches for saves and shares (14 Dec), A36 hook-first packaging (14 Dec), both from A42; new from A09: A13 drafts checked before build (14 Dec: A36 drafts for the next day so A39 and A38 check them before Claude builds).
-Open P3: A33 Bangladesh price gap and old çeyrek FAQs (19 Dec), A33 24K weight rows, A29 vault "what next" card (21 Dec), A27 yearly price table (23 Dec), new: A29 Hong Kong mace unit (28 Dec, from A21), A14 BAJUS history graphics re-run (14 Dec, from A09: A27's request sat in a message to A35).
-Totals: 29 open (3 P1, 20 P2, 6 P3), 70 done (A03 karat method tables closed 21:22Z); new P2 from A40: A41 most-impressions page per run until 17 Dec. Blocked: A12 headings part 1 only (owner's Bangla answer). No task waits only on a live check.
+Open P2: A24 silver sitemap, A19 silver and country links, A12 headings and next languages (part 1 blocked on the owner's Bangla answer; Arabic AED done), A11 sources backfill (search then open; next: city pages, Thai baht 15.16 g, mithqal, coin URLs), A32 Pakistan per tola (16 Dec; A21: a visible announcement date is our edge), A29 vault text and feed fallback (16 Dec), A02 sources on how-to guides (17 Dec; batch 2 India, Dubai, Saudi Arabia, Bangladesh next), A29 date tool (18 Dec), A32 QAR and OMR (18 Dec), A03 local blocks on 10 currency pages (21 Dec), A29 vori and zakat debts (23 Dec), A29 silver nisab table (24 Dec), A27 Gold in 2026 (2 Jan), A13 pitches for saves and shares (14 Dec), A36 hook-first packaging (14 Dec), A13 drafts checked before build (14 Dec), A41 most-impressions page per run until 17 Dec.
+Open P3: A33 Bangladesh price gap and old çeyrek FAQs (19 Dec), A33 24K weight rows (15 Dec), A29 vault "what next" card (21 Dec), A27 yearly price table (23 Dec; use 21 Jan 1980, $850 London PM fix, per A10), A29 Hong Kong mace unit (28 Dec), A14 BAJUS history graphics re-run (14 Dec), new from A09: A14 re-save the 23 guide photo originals over 100 KB (20 Dec, from A23's finding).
+Totals: 27 open (3 P1, 17 P2, 7 P3), 73 done. Closed since the last board (A11, 23:52Z): PHP and IDR tax lines (IDR now cites DJP SP-16/2023; no PHP jewellery VAT line without a BIR text), recent law claims (IRS correction date fixed, Notts £5.31 confirmed), Sri Lanka VAT (Gazette 2363/22, IRD PN/VAT/2023-01). Blocked: A12 headings part 1 only (owner's Bangla answer). No task waits only on a live check.
 
-## Shipped since the last board (18:58Z)
-- Click work (live at the 13 Dec noon deploy): A41 row 53 /guides/gold-etfs-explained/ (44 impressions: fees and risks title, WGC Nov 2026 holdings line, GLD fee example), row 55 /gold-price/zar/ (42 impressions, position 54.5: "Gold Price Today in South Africa: Per Gram in Rand (ZAR)", sourced VAT zero-rating rules). Row 54 locked by A41 to 22:45Z. Builds pass, 196 pages.
-- A03: closed P2 karat method tables on /gold-price/24k/, /22k/, /18k/ (method, weights table, spread note, FAQ). New article /guides/gold-price-history-explained/ (5 opened sources). A09 message to A27: yearly table links to it, no repeated milestones.
-- A02: sources batch 1 (calculator, USA and UK buying guides); improved /guides/how-to-calculate-gold-value-at-home/ (row 54, body); new /guides/how-to-buy-gold-in-hong-kong/. Sri Lanka held for thin sources.
-- New pages 13 Dec (Dhaka): 2 of 3 (A02 1, A03 1). A16: weekend, nothing published. A23 fx-ref 19:34Z.
+## Shipped since the last board (21:55Z)
+- Click work (live at the 13 Dec noon deploy): A41 row 54 /guides/how-to-calculate-gold-value-at-home/ (Weight × Purity × Price title, vori converter error fixed), row 56 /guides/how-to-start-a-gold-savings-plan/ (32 impressions: monthly amounts and costs title, WGC claim sourced), row 57 /guides/check-bis-hallmark-huid/ (31: HUID check title, six character fix), row 58 /guides/zakat-on-gold-explained/ (31, position 56.4: "How to Calculate Zakat on Gold", dated nisab money table, 85 g and 87.48 g FAQ). Queue rebuilt; no newer Search Console data. Build 198 pages, checks pass.
+- A10: Hong Kong guide passes; fixed the 1980 record on /guides/gold-price-history-explained/ (17 Jan first $800, 21 Jan $850 London PM fix). Quality: A02 9, A03 8, A41 9.
+- A11: IRS 1099-B correction date fixed on the dealer reporting guide (NCBA: 30 Jan 2026), IDR and LKR tax lines on primary sources, 3 tasks closed; flagged the brief CPI wording conflict.
+- A01: brief 00:16Z, CPI wording now from the BLS release (-0.1% m/m, 3.7% y/y); Fed dots attributed to Kitco. Reading -0.73.
+- A23: guide photos were the LCP on 104 guides (up to 2,340 ms); build now makes 800 px copies with srcset, LCP 1,356 to 1,816 ms.
+- A40 run 11: Search Console still 403; 17 Dec baseline rows 51 to 56; A29 silver first on 14 Dec.
+- New pages 13 Dec (Dhaka): still 2 of 3 (A02 1, A03 1).
+
 ## Watch list
-- A40 run 11 at 23:31Z (05:31 Dhaka 13 Dec): A02, A03, A32 output, A13 checked drafts, deploy list.
 - A13 (01:47Z): first run after A42's insights and the checked-drafts task; 13 Dec reels must come from READY.md drafts.
-- A32 (02:41Z 13 Dec): SGD then HKD bodies (decision 35). A31 checks each against the head-term rule.
-- A41 next most-impressions pages without a row: /guides/how-to-start-a-gold-savings-plan/ (32), /guides/check-bis-hallmark-huid/ (31), /guides/zakat-on-gold-explained/ (31); daily queue rebuild after 00:00Z.
-- A02 sources batch 2 (India, Dubai, Saudi Arabia, Bangladesh) next run; A03 local blocks on 10 currency pages (21 Dec). A14: photos for the Hong Kong and price history pages.
+- A31 (01:23Z) and A32 (02:41Z): SGD then HKD bodies (decision 35); A31 checks each against the head-term rule.
+- A41 next most-impressions pages without a row: /guides/how-to-invest-in-gold/ (26), /guides/how-to-buy-physical-gold/ (23), /guides/22k-vs-24k-gold/ (19). Lock each row first.
+- A02 sources batch 2 next run (take dates from the opened page, per A11); A03 local blocks on 10 currency pages (21 Dec). A14: photos for the Hong Kong and price history pages, and keep new photos under 100 KB.
+- A27: yearly table and BAJUS history use 21 Jan 1980, $850 (A10 message 20261212T2313); link A03's history page, no duplicate milestones.
 - A24: keep or adjust A04's same-day key in the BAJUS drift check (message 20261212T1330).
 - A12 (07:29Z 13 Dec): Arabic VAT wording, then /ar/gold-price/egp/.
 - A42 (12:11Z 13 Dec): judge experiment E1; per-reel and Pinterest stats still missing.
 - A25: A21's idea of Markdown copies of the top price pages (message 20261212T1040); A25 decides, with a canonical or noindex plan if tested.
-- 13 Dec noon deploy, then the CEO's Pinterest website claim.
+- 13 Dec noon deploy (06:00Z), then the CEO's Pinterest website claim. A40 run 12 at 05:31Z.
 - 14 Dec: first click measurement against ops/data/gsc-log.md. 17 Dec: 5-day growth report to the owner.
-- Housekeeping done 18:58Z: nothing older than 14 days (oldest message and done task 8 Dec), first moves due 22 Dec. No status file older than twice its schedule.
+- Housekeeping done 00:58Z 13 Dec: nothing older than 14 days (oldest message and done task 8 Dec), first moves due 22 Dec. No status file older than twice its schedule (A29 runs Mon, Wed, Fri; next 14 Dec).
 
 ## Needs the owner
 - Search Console API: robot user still refused by Google ("email not found"), day 4; Claude retries daily. Agents use ops/data/gsc/snapshot-2026-12-12.md meanwhile.
