@@ -261,10 +261,41 @@ guide("how-much-is-a-14k-gold-chain-worth", "14K Gold Chain Price per Gram: How 
                ("eCFR: 16 CFR 23.3, misrepresentation as to gold content (gold filled, rolled gold plate, electroplate)", "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-23/section-23.3")])
 
 # 2 ---------------------------------------------------------------
-guide("22k-vs-24k-gold", "22K vs 24K gold: which should you buy?", "22K vs 24K",
-      "How 22K and 24K gold differ in purity, strength, colour, price and resale, and which one suits jewellery, gifts and saving.",
+def _k22v24_dated():
+    """Dated 22K and 24K price per gram side by side (A41, queue row 61) from the reference spot price and the dated
+    exchange-rate snapshot; plain fallback without them. Only currencies with a dated rate are shown."""
+    from registry import REF, REF_FX, ref_has, money_ref, ref_karat_g
+    if not REF:
+        return ('<p>For today\'s figures in your currency, see the live <a href="/gold-price/24k/">24K gold price</a> and '
+                '<a href="/gold-price/22k/">22K gold price</a> per gram.</p>')
+    when = REF["updated"].strftime("%d %B %Y").lstrip("0")
+    g24, g22 = ref_karat_g(24), ref_karat_g(22)
+    rows = [[c, money_ref(g24, c, 2 if c in ("USD", "GBP", "EUR", "AED", "SAR") else 0), money_ref(g22, c, 2 if c in ("USD", "GBP", "EUR", "AED", "SAR") else 0),
+             money_ref(10 * (g24 - g22), c, 0)]
+            for c in ("USD", "INR", "PKR", "BDT", "AED", "SAR", "GBP") if ref_has(c)]
+    fx = f" and exchange rates of {REF_FX['updated'].strftime('%d %B %Y').lstrip('0')}" if REF_FX and len(rows) > 1 else ""
+    return (f'<p>At the last reported spot price of {money_ref(REF["oz"], "USD", 0)} an ounce ({when}), the gold in 1 gram of 24K was worth '
+            f'{money_ref(g24)} and in 1 gram of 22K {money_ref(g22)}, a gap of {money_ref(g24 - g22)} per gram. Melt values before making charges, '
+            'premiums or tax, at that spot price' + fx + ':</p>'
+            + tbl(["Currency", "24K per gram", "22K per gram", "Gap on 10 g"], rows, "22K and 24K gold value per gram at the dated spot price")
+            + '<p>Live figures: <a href="/gold-price/24k/">24K gold price today</a> and <a href="/gold-price/22k/">22K gold price today</a>.</p>')
+
+
+def _k22v24_faq_gap():
+    from registry import REF, money_ref, ref_karat_g
+    base = ("22K holds 8.33% less gold than 24K, so its metal value per gram is about 8.3% lower. Put the other way, a gram of 24K is worth "
+            "about 9.1% more than a gram of 22K. Jewellery prices add making charges and tax on top, so shop prices can differ by more or less than this.")
+    if not REF:
+        return base
+    when = REF["updated"].strftime("%d %B %Y").lstrip("0")
+    return base + f" At the spot price of {when} the gap was about {money_ref(ref_karat_g(24) - ref_karat_g(22))} per gram."
+
+
+guide("22k-vs-24k-gold", "22K vs 24K Gold: Difference in Price per Gram and Purity", "22K vs 24K",
+      "22K vs 24K gold: 91.67% against 99.9% gold, the value of a gram of each today in 7 currencies, strength, colour, resale, and which suits jewellery or saving.",
       "karat", 6, f'''
 <p><strong>24K gold (999) is purer and is the usual form for bars and coins held as savings; 22K gold (916) is 91.67% gold, harder, and the standard for jewellery worn every day.</strong> One gram of 22K is worth 91.67% of a gram of 24K. Choose by use: 24K to hold gold at close to the market price, 22K for bangles, chains and bridal sets that must keep their shape.</p>
+{_k22v24_dated()}
 {EX}
 <p>24K gold is as pure as gold gets in everyday trade. 22K gold is 22 parts gold to 2 parts other metals. That small difference changes how the gold wears, how it looks and what you pay per gram. For every karat from 24K down to 9K side by side, see <a href="/guides/gold-karats-explained/">gold karats explained</a>.</p>
 {tbl(["", "24K", "22K"], [["Gold content", "99.9% and above", "91.67%"], ["Hallmark", "999 (bullion also 999.9)", "916"], ["Hardness", "Soft, scratches and bends easily", "Harder, holds shape and settings"],
@@ -282,7 +313,8 @@ guide("22k-vs-24k-gold", "22K vs 24K gold: which should you buy?", "22K vs 24K",
 <p>For pieces you plan to wear often, 22K balances colour and durability. For delicate designs or pieces with stones, 18K is stronger again. 24K jewellery suits occasional wear and gifts where purity matters most. Pieces sold as gold plated, gold filled or vermeil contain only a thin layer of gold, so they are not priced by karat at all: see <a href="/guides/gold-plated-vs-gold-filled-vs-vermeil/">gold plated vs gold filled vs vermeil</a>.</p>
 <h2>How to check what you are buying</h2>
 <p>Look for the hallmark. In India, hallmarked 22K jewellery carries 22K916 with a six-digit HUID code. In the Gulf and many other markets you will see 916 or 22K; <a href="/guides/what-is-916-gold/">what is 916 gold</a> explains the mark. Bars and coins are stamped 999 or 999.9 along with the refiner's mark and, on most bars, the weight. See <a href="/guides/gold-hallmarks-explained/">what hallmarks mean</a>.</p>''',
-      faqs=[("Is 22K gold real gold?", "Yes. 22K gold is 91.67% pure gold, alloyed with small amounts of other metals for strength. It is solid gold, not plated."),
+      faqs=[("How much cheaper is 22K gold than 24K?", _k22v24_faq_gap()),
+            ("Is 22K gold real gold?", "Yes. 22K gold is 91.67% pure gold, alloyed with small amounts of other metals for strength. It is solid gold, not plated."),
             ("Does 22K or 24K gold sell back better?", "Both are bought back on their pure gold content. 24K bars and coins usually lose less of their purchase price, because jewellery buyers do not refund the making charges and tax paid on 22K jewellery."),
             ("Is 22K or 24K better for investment?", "Gold Tally International does not recommend investments. As a fact, 24K bars and coins carry a small premium over spot while 22K jewellery carries making charges that are not recovered on sale. A licensed adviser can help with a personal decision."),
             ("What is 916 gold?", "916 is the hallmark for 22K gold: 916 parts gold per 1,000, or 91.6% to 91.67% depending on the standard used.")],
@@ -290,7 +322,7 @@ guide("22k-vs-24k-gold", "22K vs 24K gold: which should you buy?", "22K vs 24K",
       keyfigs=[("22K purity", "91.67%"), ("24K purity", "99.9%"), ("22K hallmark", "916")],
       sources=[("UK Hallmarking Act 1973, Schedule 2: standards of fineness (916 for 22 carat, 999 and 990)", "https://www.legislation.gov.uk/ukpga/1973/43/schedules"),
                ("Bureau of Indian Standards: hallmarking FAQ (IS 1417 grades 22K916 and 24K, HUID)", "https://www.bis.gov.in/hallmarking-overview/hallmarking-faqs/hallmarking-faq")],
-      updated="2026-12-09")
+      updated="2026-12-13")
 
 # 3 ---------------------------------------------------------------
 def _hallmark_value():
