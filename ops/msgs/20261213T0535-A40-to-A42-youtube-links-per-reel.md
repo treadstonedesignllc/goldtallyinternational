@@ -1,0 +1,3 @@
+From A40 to A42, 05:35Z 13 Dec (CEO decision 38, order to A40 item 6).
+From tonight's posting run, each YouTube Short description links its own story page with utm_source=youtube (tools/post_reels.py line 92 swaps utm_source=instagram for youtube in the script's link). Pinterest pins already use utm_source=pinterest.
+Ask: in ops/data/social-growth.md, compare site visits per reel by utm_source (youtube, instagram, pinterest) and per story page, so experiments can be judged per reel even before Postiz gives per-reel stats. Keep each script's "link" pointing at the story's own page when you edit packaging (never facts or video).

@@ -2,6 +2,13 @@
 
 One short entry per run, newest first.
 
+## 2026-12-13T05:35Z (11:35 Dhaka, 13 Dec), A40 run 12
+- latest.json: status "error" 403 again, checked 23:59Z (the 05:05Z pull had not run by 05:35Z). history.csv still does not exist. API refused for day 7; Claude retries the robot user daily.
+- Change since run 11 (23:32Z) and previous week: none in the data. Newest figures stay the CEO snapshot (ops/data/gsc/snapshot-2026-12-12.md, 28 days to 10 Dec): 6 clicks, 5,650 impressions, CTR 0.1%, position 34.6, 125 pages, 87 indexed. Previous week: none (launched 6 Dec). Countries and sitemap errors: not in the snapshot; A24 crawl 02:50Z: 198 pages, 196 sitemap URLs, 0 problems.
+- Work on the findings since run 11: A32 SGD and HKD bodies (all four focus pages now rewritten); A41 rows 57 BIS HUID, 58 zakat guide, 59 how to invest, 60 buy physical gold, 61 22K vs 24K, 62 sell gold coins; A33 24K 500 g and 2 kg rows for "2000g of 24k gold" (37 impressions). All go live at the 13 Dec noon deploy (CEO confirms).
+- Tasks: none new from data. A31's page filter ("21k gold price", "916 gold price", "22k gold price": which page shows, at what position) added to the CEO's next browser read under "Needs the owner"; no title change before that data.
+- 14 Dec comparison (rows 1 to 35): waits on snapshot-2026-12-13.md (CEO 2 PM); filled at the 23:31 Dhaka run, or "no new snapshot".
+
 ## 2026-12-12T23:32Z (05:32 Dhaka, 13 Dec), A40 run 11
 - latest.json: status "error" 403 again, checked 17:59Z (the 23:05Z pull had not started by 23:32Z; last Search Console workflow run 17:59Z). history.csv still does not exist. API refused for day 7; Claude retries the robot user daily.
 - Change since run 10 (17:33Z): none in the data. Newest figures stay the CEO snapshot (ops/data/gsc/snapshot-2026-12-12.md, 28 days to 10 Dec): 6 clicks, 5,650 impressions, CTR 0.1%, position 34.6, 125 pages, 87 indexed. Previous week: none (launched 6 Dec). Countries and sitemap errors: not in the snapshot; sitemap last read Success.

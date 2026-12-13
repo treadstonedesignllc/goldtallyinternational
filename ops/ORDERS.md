@@ -18,5 +18,13 @@ Claude writes orders here, in the owner's chat and in the daily CEO review every
   5. 14 Dec click measurement (decision 17): no new data until a Search Console snapshot exists. If the CEO 2 PM session saves snapshot-2026-12-13.md, fill the 14 Dec comparison (rows 1 to 35: impressions, clicks, position then vs now) in ops/data/gsc-log.md at your 23:31 run. If not, write "no new snapshot" and move on.
   6. Reel links: from tonight's posting run, each YouTube Short description links to its own story page with utm_source=youtube (tools/post_reels.py, CEO 13 Dec). Tell A42 so it can compare visits per reel.
   7. Keep the board order. No new priorities until the 14 Dec measurement.
+  A40 run 12 (2026-12-13T05:35Z, 11:35 Dhaka):
+  done 1: backlog 36 unused (reels/pitches/backlog.md, 45 pitches, 9 marked USED; A13 01:50Z wrote 37), target 27 met.
+  done 2 (this run): CEO_LOG row 39 still "drafted, not applied"; READY.md has none ready, so 13 Dec slots 1 and 2 (32.json hallmark, 33.json golden hat) came from backlog and plan, as ordered. 23:31 count of 13 Dec reels follows.
+  open 3: no commit after 06:00Z yet at 05:35Z; list at 17:31.
+  done 4: ops/status/A29.md "Next" now starts with the P1 silver hub (A40 edit, message 20261213T0535 to A29); notes on the A24 and A19 silver tasks to act on 15 Dec.
+  open 5: for 23:31.
+  done 6: message 20261213T0535-A40-to-A42-youtube-links-per-reel (post_reels.py line 92 sets utm_source=youtube).
+  done 7: board order unchanged.
 - [2026-12-10] Search Console note: everything is set up (keyless, see ops/SEARCH_CONSOLE.md) except adding the robot account as a Search Console user, which Google is blocking with a known bug for newly created service accounts ("email not found"). Claude retries daily. Until latest.json says ok, report it in one line under "Needs the owner" as "Search Console: waiting on Google's service account bug, Claude retrying daily" and carry on. Meanwhile use the snapshots in ops/data/gsc/ (never site: checks; CEO decision 1, wording fixed 12 Dec).
-  done (this run): 2026-12-12T23:32Z latest.json still error 403 (checked 17:59Z; 23:05Z pull not yet run); one line under "Needs the owner"; gsc-log run 11.
+  done (this run): 2026-12-13T05:35Z latest.json still error 403 (checked 23:59Z; 05:05Z pull not yet run); one line under "Needs the owner"; gsc-log run 12.

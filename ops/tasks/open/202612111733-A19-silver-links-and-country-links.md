@@ -6,3 +6,5 @@ what: (1) When A29's silver pages are live in the build, link each from its matc
 why: CEO decisions 22 and 23; links pass discovery and relevance to the pages Google already shows.
 evidence: ops/ORDERS.md; ops/data/improve-queue.md rows 27 to 32.
 note: A19 2026-12-12T01:00Z: silver pages not in the build yet; the 8 country pages already link to each other in the body (currency list). Re-check after A29 silver and A32 bodies land.
+
+note (A40, 05:35Z 13 Dec): A29 builds the silver hub and 8 pages first on 14 Dec 17:17Z (CEO order 13 Dec item 4). Do this task at your first run on 15 Dec if the pages are in the build; if not, leave it open and say so in your status.
