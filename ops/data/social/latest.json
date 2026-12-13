@@ -1,15 +1,15 @@
 {
- "run_utc": "2026-12-12T11:41Z",
+ "run_utc": "2026-12-13T02:26Z",
  "channels": {
   "instagram": {
    "id": "cmxkai45n14acmx07d27gx30a",
    "name": "Gold Tally International",
    "last_7_days": {
     "Reach": {
-     "sum": 1790.0,
-     "last": 642.0,
+     "sum": 1875.0,
+     "last": 85.0,
      "change_pct": 5,
-     "days": 6
+     "days": 7
     },
     "Likes": {
      "sum": 16.0,
@@ -18,8 +18,8 @@
      "days": 1
     },
     "Views": {
-     "sum": 2086.0,
-     "last": 2086.0,
+     "sum": 2180.0,
+     "last": 2180.0,
      "change_pct": 5,
      "days": 1
     },
@@ -68,10 +68,10 @@
    },
    "last_30_days": {
     "Reach": {
-     "sum": 1790.0,
-     "last": 642.0,
+     "sum": 1875.0,
+     "last": 85.0,
      "change_pct": 5,
-     "days": 29
+     "days": 30
     },
     "Likes": {
      "sum": 16.0,
@@ -80,8 +80,8 @@
      "days": 1
     },
     "Views": {
-     "sum": 2086.0,
-     "last": 2086.0,
+     "sum": 2180.0,
+     "last": 2180.0,
      "change_pct": 5,
      "days": 1
     },
@@ -126,6 +126,74 @@
      "last": 20.0,
      "change_pct": 5,
      "days": 1
+    }
+   }
+  },
+  "pinterest": {
+   "id": "cmxkd9hku15xwmx075b5s5dow",
+   "name": "goldtallyinternational",
+   "last_7_days": {
+    "Pin click rate": {
+     "sum": 0,
+     "last": null,
+     "change_pct": null,
+     "days": 0
+    },
+    "Impressions": {
+     "sum": 0,
+     "last": null,
+     "change_pct": null,
+     "days": 0
+    },
+    "Pin Clicks": {
+     "sum": 0,
+     "last": null,
+     "change_pct": null,
+     "days": 0
+    },
+    "Engagement": {
+     "sum": 0,
+     "last": null,
+     "change_pct": null,
+     "days": 0
+    },
+    "Saves": {
+     "sum": 0,
+     "last": null,
+     "change_pct": null,
+     "days": 0
+    }
+   },
+   "last_30_days": {
+    "Pin click rate": {
+     "sum": 0,
+     "last": null,
+     "change_pct": null,
+     "days": 0
+    },
+    "Impressions": {
+     "sum": 0,
+     "last": null,
+     "change_pct": null,
+     "days": 0
+    },
+    "Pin Clicks": {
+     "sum": 0,
+     "last": null,
+     "change_pct": null,
+     "days": 0
+    },
+    "Engagement": {
+     "sum": 0,
+     "last": null,
+     "change_pct": null,
+     "days": 0
+    },
+    "Saves": {
+     "sum": 0,
+     "last": null,
+     "change_pct": null,
+     "days": 0
     }
    }
   },
@@ -210,5 +278,286 @@
    }
   }
  },
- "reels": {}
+ "reels": {
+  "25": {
+   "title": "Almost all of Earth's gold is out of reach",
+   "posted_dhaka": "2026-12-12 21:00",
+   "stats": {
+    "cmxk91c3z13f1mx07edexhf2x": {
+     "Views": {
+      "sum": 2.0,
+      "last": 2.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Favorites": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxkai45n14acmx07d27gx30a": {
+     "Views": {
+      "sum": 16.0,
+      "last": 16.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Reach": {
+      "sum": 13.0,
+      "last": 13.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Shares": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    }
+   }
+  },
+  "26": {
+   "title": "Earthquakes may grow gold nuggets",
+   "posted_dhaka": "2026-12-13 00:00",
+   "stats": {
+    "cmxk91c3z13f1mx07edexhf2x": {
+     "Views": {
+      "sum": 1.0,
+      "last": 1.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Favorites": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxkai45n14acmx07d27gx30a": {
+     "Views": {
+      "sum": 7.0,
+      "last": 7.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Reach": {
+      "sum": 7.0,
+      "last": 7.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Shares": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    }
+   }
+  },
+  "27": {
+   "title": "When countries trade gold, it barely moves",
+   "posted_dhaka": "2026-12-13 03:00",
+   "stats": {
+    "cmxk91c3z13f1mx07edexhf2x": {
+     "Views": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Favorites": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxkai45n14acmx07d27gx30a": {
+     "Views": {
+      "sum": 14.0,
+      "last": 14.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Reach": {
+      "sum": 14.0,
+      "last": 14.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Shares": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    }
+   }
+  },
+  "28": {
+   "title": "The oldest gold treasure was found by a digger",
+   "posted_dhaka": "2026-12-13 06:00",
+   "stats": {
+    "cmxk91c3z13f1mx07edexhf2x": {
+     "Views": {
+      "sum": 6.0,
+      "last": 6.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 3.0,
+      "last": 3.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Favorites": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxkai45n14acmx07d27gx30a": {
+     "Views": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Reach": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Shares": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    }
+   }
+  }
+ }
 }
