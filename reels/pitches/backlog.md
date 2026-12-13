@@ -73,7 +73,7 @@ Builders and A36: take the highest unused pitch, mark it `USED <date> slot <N>` 
 - Visuals: a cartoon microbe with a shield; green "poison" droplets turning to gold dots on "delftibactin"; dark haloes on a petri dish.
 - Note: the gold forms outside the cell; say "makes" or "turns into", never "eats".
 
-### 10. Fool's gold hides real gold (added 2026-12-11)
+### 10. Fool's gold hides real gold (added 2026-12-11) USED 2026-12-13 slot 5 (36.json)
 - Hook: Fool's gold can hold real gold you cannot see.
 - Learns: Pyrite, "fool's gold", can carry real gold trapped in tiny defects in its crystal, called dislocations, 100,000 times thinner than a hair (Curtin University, Geology, 2021).
 - Twist: The fool's gold was not so foolish: the find could allow gentler ways to extract the gold.
