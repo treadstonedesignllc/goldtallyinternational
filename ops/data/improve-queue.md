@@ -80,3 +80,4 @@ Measured on the built pages. A41 decides; A19 has not edited any queue row's tit
 - /guides/how-to-store-gold-safely/: description (152) does not start with the query; suggest opening "How to store gold safely: ...".
 - All other rows: title 60 or under and description 155 or under, with the searched words.
 Links added this run with searched words: /gold-price/hkd/ ("gold price in Hong Kong"), /gold-price/lkr/ ("gold price in Sri Lanka"), /gold-price/sgd/ ("gold price in Singapore").
+| 59 | /guides/how-to-invest-in-gold/ | most impressions without a queue row (task 202612121735): 26 impressions, position 47.2, 0 clicks (full-2026-12-11) |  | A41 until 02:39 |  |
