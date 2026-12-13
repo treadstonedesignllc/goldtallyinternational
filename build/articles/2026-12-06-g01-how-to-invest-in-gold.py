@@ -1,5 +1,5 @@
-guide("how-to-invest-in-gold", "How to invest in gold: the main ways compared", "How to invest in gold",
-      "How to invest in gold: bars and coins, vaulted gold, gold ETFs, funds, mining shares and futures. What each costs, what you actually own and the risks.",
+guide("how-to-invest-in-gold", "How to Invest in Gold: 6 Ways Compared, Costs and Risks", "How to invest in gold",
+      "How to invest in gold: bars and coins, vaulted gold, ETFs, funds, mining shares and futures, compared by what you own, what each costs and the risks.",
       "tola", 10, f'''
 <p><strong>There are six common ways to invest in gold: physical bars and coins, vaulted gold held for you, physically backed gold ETFs, gold funds, shares in mining companies, and futures.</strong> They differ in what you actually own, what they cost to buy, hold and sell, and how closely they follow the gold price. This guide sets out those differences so you can judge which ones exist in your country and suit your circumstances. It explains how each works; it does not recommend any of them.</p>
 
@@ -13,7 +13,7 @@ guide("how-to-invest-in-gold", "How to invest in gold: the main ways compared", 
     ["Futures", "A contract, usually with leverage", "Margin, rollover, broker charges", "Yes, but gains and losses are magnified"]], "Ways to invest in gold")}
 
 <h2>1. Physical bars and coins</h2>
-<p>The World Gold Council describes buying investment bars and coins from a bank or reputable dealer as one of the simplest ways to own gold. You pay a premium above the spot price for manufacturing and distribution, and you sell back at a price slightly below spot. Small bars and popular coins are easy to resell. You also take on storage and insurance. Our guides on <a href="/guides/how-to-buy-physical-gold/">buying physical gold</a>, <a href="/guides/how-to-buy-gold-bars/">gold bars</a> and <a href="/guides/how-to-buy-gold-coins/">gold coins</a> go step by step.</p>
+<p>The World Gold Council describes buying investment bars and coins from a bank or reputable dealer as one of the simplest ways to own gold. You pay a premium over the spot price, and you take care of delivery, storage and insurance yourself. When you sell, the dealer pays less than it charges: the US Commodity Futures Trading Commission (CFTC) notes that dealers set their own spreads and that these can often be 10 percent or more. Our guide to the <a href="/guides/gold-premium-over-spot/">gold premium over spot</a> shows how to work out and compare what you pay. Our guides on <a href="/guides/how-to-buy-physical-gold/">buying physical gold</a>, <a href="/guides/how-to-buy-gold-bars/">gold bars</a> and <a href="/guides/how-to-buy-gold-coins/">gold coins</a> go step by step.</p>
 <p>Jewellery is also gold you own, but its making charges are not paid back when you sell, so it is a costly way to hold gold purely as an investment. See <a href="/guides/gold-making-charges-explained/">making charges explained</a>.</p>
 
 <h2>2. Vaulted gold</h2>
@@ -29,11 +29,11 @@ guide("how-to-invest-in-gold", "How to invest in gold: the main ways compared", 
 <p>Shares in mining companies tend to move with the gold price but also with each company's costs, debt, management and production. They can rise or fall much more than gold itself, and a company can fail. They are an investment in businesses, not in gold.</p>
 
 <h2>6. Futures and other derivatives</h2>
-<p>Futures let traders control a large amount of gold with a small deposit, called margin. That leverage magnifies gains and losses, and losses can exceed the deposit. Contracts expire and must be rolled over. They are designed for professional and experienced traders.</p>
+<p>Futures let traders control a large amount of gold with a small deposit, called margin. That leverage magnifies gains and losses, and losses can exceed the deposit. Contracts expire and must be rolled over. A futures contract gives the right to buy or sell gold at a later date; as the CFTC points out, it does not give ownership of the gold itself. They are designed for professional and experienced traders.</p>
 
 <h2>Products to treat with care</h2>
 <ul>
-<li><strong>Unregulated "digital gold":</strong> apps that sell fractions of gold are not always regulated as investments. In November 2025 India's market regulator SEBI warned that digital gold products sold online are neither securities nor commodity derivatives and sit outside its oversight. Read our guide on <a href="/guides/how-to-buy-gold-online-safely/">buying gold online safely</a>.</li>
+<li><strong>Unregulated "digital gold":</strong> apps that sell fractions of gold are not always regulated as investments. On 8 November 2025 India's market regulator SEBI issued a caution to the public about dealing in "digital gold" sold on online platforms, which is not a SEBI regulated product. Read our guide on <a href="/guides/how-to-buy-gold-online-safely/">buying gold online safely</a>.</li>
 <li><strong>Promises of guaranteed returns:</strong> gold has no fixed return. Any scheme that guarantees one needs close checking.</li>
 <li><strong>Collector coins sold as investments:</strong> rare and proof coins carry high premiums that may not be recovered when you sell.</li>
 </ul>
@@ -47,7 +47,7 @@ guide("how-to-invest-in-gold", "How to invest in gold: the main ways compared", 
 <li>How is it taxed where you live? Rules differ, for example on VAT and capital gains.</li>
 <li>Does it meet your religious requirements? For Islamic rules on bars, accounts and ETFs, see <a href="/guides/is-gold-investment-halal/">is gold investment halal</a>.</li>
 </ol>
-<p>To see what an amount of gold is worth today, use the <a href="/tools/gold-value-calculator/">gold value calculator</a> or the <a href="/gold-price/">live gold price</a>. If you are planning regular purchases, the <a href="/tools/gold-savings-planner/">gold savings planner</a> shows how much gold a monthly amount buys at today's price, <a href="/guides/how-to-start-a-gold-savings-plan/">how to start a gold savings plan</a> explains the kinds of plan on offer, and our guide to <a href="/guides/how-to-invest-in-gold-with-little-money/">investing in gold with little money</a> compares the costs of small bars, fractional coins and fund units. For decisions about your own money, speak to a licensed financial adviser in your country.</p>
+<p>To see what a gram of pure gold costs today, check the <a href="/gold-price/24k/">24K gold price</a>. To see what an amount of gold is worth, use the <a href="/tools/gold-value-calculator/">gold value calculator</a> or the <a href="/gold-price/">live gold price</a>. If you are planning regular purchases, the <a href="/tools/gold-savings-planner/">gold savings planner</a> shows how much gold a monthly amount buys at today's price, <a href="/guides/how-to-start-a-gold-savings-plan/">how to start a gold savings plan</a> explains the kinds of plan on offer, and our guide to <a href="/guides/how-to-invest-in-gold-with-little-money/">investing in gold with little money</a> compares the costs of small bars, fractional coins and fund units. For decisions about your own money, speak to a licensed financial adviser in your country.</p>
 <p>For what published research and central bank holdings show about the share of gold in a portfolio, read <a href="/guides/how-to-diversify-with-gold/">how much gold in a portfolio</a>.</p>
 <p>Weighing gold against the other main precious metal? Our guide to <a href="/guides/how-to-buy-silver-vs-gold/">gold or silver investment</a> compares demand, price swings, tax and storage. For what the long run record shows about gold and rising prices, read <a href="/guides/how-to-think-about-gold-and-inflation/">is gold a hedge against inflation?</a> Every route above has its own guide in <a href="/guides/topics/investing-in-gold/">all our investing guides</a>.</p>''',
       faqs=[("What is the safest way to invest in gold?", "Each route has different risks. Physical gold avoids reliance on a provider but must be stored and insured. Regulated, physically backed ETFs avoid storage but depend on the fund structure. Compare what you own, costs and regulation."),
@@ -56,4 +56,7 @@ guide("how-to-invest-in-gold", "How to invest in gold: the main ways compared", 
             ("Do gold investments pay interest?", "No. Physical gold and gold ETFs pay no interest or dividends. Any return comes from a change in the gold price.")],
       tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/gold-savings-planner/", "Gold Savings Planner"), ("/gold-price/", "Live gold price today")],
       keyfigs=[("Routes compared", "6"), ("Interest paid by gold", "None"), ("Key check", "Who holds the gold")],
-      date="2026-12-06", cat="howto")
+      date="2026-12-06", updated="2026-12-13", cat="howto",
+      sources=[("World Gold Council: How to invest in gold", "https://www.gold.org/goldhub/how-to-invest"),
+               ("CFTC: Customer Advisory, Understand Risks and Markets before Reacting to Internet Hype", "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CustomerAdvisory_SocialMedia_Metals.html"),
+               ("SEBI: Caution to public regarding dealing in 'Digital Gold' (PR No. 70/2025, 8 November 2025)", "https://www.sebi.gov.in/media-and-notifications/press-releases/nov-2025/caution-to-public-regarding-dealing-in-digital-gold-_97676.html")])
