@@ -4120,7 +4120,7 @@ function drawPyrite(o, sc, lt) {
     o.beam.style.opacity = (.08 * zq).toFixed(3);
     o.latG.setAttribute("transform", "rotate(" + (Math.sin(lt * .8) * 2).toFixed(2) + ")");
     o.atoms.forEach((a, k) => a.setAttribute("transform", "translate(" + (Math.sin(lt * 5 + k) * 1.6).toFixed(1) + " " + (Math.cos(lt * 4.3 + k * 1.7) * 1.6).toFixed(1) + ")"));
-    if (!leach) popIn(o.tMid, eb(prog(lt, z0 - .1, .45)), 170, 560); else o.tMid.style.opacity = 0;
+    if (!leach) popIn(o.tMid, eb(prog(lt, cueT(sc, sc.probe_cue, z0 + .8) - .1, .45)), 170, 560); else o.tMid.style.opacity = 0;
     // gold atoms light up one by one along the slip line, on "gold" (leach: already lit)
     o.line.style.opacity = leach ? .6 : (.7 * eo(prog(lt, d0 - .1, .5))).toFixed(2);
     const f0 = cueT(sc, sc.flow_cue, t0 + 1), x0 = cueT(sc, sc.out_cue, f0 + 1.2);

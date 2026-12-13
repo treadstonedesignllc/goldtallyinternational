@@ -110,7 +110,7 @@
    "mode": "zoom",
    "title": "Zooming into the crystal",
    "cue": "2021",
-   "zoom_cue": "atom",
+   "zoom_cue": "looked",
    "gold_cue": "real",
    "defect_cue": "defects",
    "with": {
@@ -136,7 +136,8 @@
      "s": "coin"
     }
    ],
-   "say": "In 2021, scientists at Curtin University in Australia looked inside with an atom probe. They found real gold, packed into tiny defects in the crystal."
+   "say": "In 2021, scientists at Curtin University in Australia looked inside with an atom probe. They found real gold, packed into tiny defects in the crystal.",
+   "probe_cue": "atom"
   },
   {
    "type": "number",
