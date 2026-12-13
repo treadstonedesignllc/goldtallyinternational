@@ -1,1 +1,262 @@
-{}
+{
+ "id": "sample-35",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "slot_utc": "2026-12-14T00:00Z",
+ "music": "cinematic",
+ "title": "White gold is not really white",
+ "lesson": "Every 18 karat piece is 75% gold whatever its colour; the other 25% sets the colour: copper makes rose gold, silver makes green gold, and white metals such as palladium or nickel make white gold. White gold alloys still look faintly yellow, so white gold is usually plated with rhodium for a bright white finish, and that plating wears over time and is renewed by re-plating.",
+ "surprise": "The bright white of most white gold is a thin rhodium coat over an alloy that is still faintly yellow.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "shop",
+   "camera": "punch",
+   "prop": {
+    "type": "whitering",
+    "pos": "right"
+   },
+   "title": "White gold is not really white.",
+   "highlight": [
+    "not",
+    "white."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "confident",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "White",
+     "s": "pop"
+    },
+    {
+     "at": "really",
+     "s": "impact"
+    }
+   ],
+   "say": "White gold isn't really white. That shine is wearing a coat."
+  },
+  {
+   "type": "story",
+   "setting": "shop",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "underneath",
+     "s": "pop"
+    },
+    {
+     "at": "Let's",
+     "s": "whoosh"
+    }
+   ],
+   "say": "So what color is it underneath? Let's take a ring apart."
+  },
+  {
+   "type": "pie",
+   "title": "Gold, counted in 24ths",
+   "full_cue": "24",
+   "part_cue": "18",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "24",
+     "s": "ding"
+    },
+    {
+     "at": "18",
+     "s": "pop"
+    },
+    {
+     "at": "75",
+     "s": "impact"
+    }
+   ],
+   "hold": 0.3,
+   "say": "Pure gold is 24 karat. An 18 karat ring is 18 parts gold out of 24. That's 75 percent gold, whatever the color."
+  },
+  {
+   "type": "alloy",
+   "mode": "colours",
+   "title": "The other 25%",
+   "cue": "other",
+   "rose_cue": "copper",
+   "green_cue": "silver",
+   "white_cue": "palladium",
+   "end_cue": "pale",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "other",
+     "s": "whoosh"
+    },
+    {
+     "at": "copper",
+     "s": "coin"
+    },
+    {
+     "at": "silver",
+     "s": "coin"
+    },
+    {
+     "at": "palladium",
+     "s": "coin"
+    },
+    {
+     "at": "pale",
+     "s": "ding"
+    }
+   ],
+   "say": "The other 25 percent picks the color. Add copper, you get rose gold. Add silver, a greenish gold. Add palladium or nickel, and it turns pale."
+  },
+  {
+   "type": "alloy",
+   "mode": "plate",
+   "title": "The twist",
+   "riser": true,
+   "cue": "faintly",
+   "bath_cue": "coat",
+   "white_cue": "bright",
+   "top_label": "Still faintly yellow",
+   "mid_label": "Rhodium coat",
+   "label": "Bright white",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "faintly",
+     "s": "impact"
+    },
+    {
+     "at": "coat",
+     "s": "whoosh2"
+    },
+    {
+     "at": "rhodium",
+     "s": "pop"
+    },
+    {
+     "at": "bright",
+     "s": "ding"
+    }
+   ],
+   "say": "But here's the twist. Pale isn't white. It still looks faintly yellow. So jewelers usually coat white gold in rhodium, a metal that shines bright white."
+  },
+  {
+   "type": "alloy",
+   "mode": "wear",
+   "title": "Coats wear thin",
+   "cue": "years",
+   "peek_cue": "peeks",
+   "replate_cue": "plates",
+   "top_label": "Years of wear",
+   "mid_label": "Warm gold peeks through",
+   "label": "Re-plated",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "years",
+     "s": "whoosh"
+    },
+    {
+     "at": "peeks",
+     "s": "pop"
+    },
+    {
+     "at": "plates",
+     "s": "coin"
+    }
+   ],
+   "say": "After years of wear, that coat rubs thin and warm gold peeks through. A jeweler simply plates it again."
+  },
+  {
+   "type": "story",
+   "setting": "shop",
+   "prop": {
+    "type": "whitering",
+    "pos": "right"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "happy",
+     "pose": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "costume",
+     "s": "ding"
+    },
+    {
+     "at": "karat",
+     "s": "coin"
+    }
+   ],
+   "say": "So the color is a costume. The karat tells you how much gold is really inside."
+  },
+  {
+   "type": "end",
+   "line": "White gold wears a coat",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "White gold is not really white. That bright shine is usually a coat.\n\nPure gold is 24 karat, so an 18 karat piece is 18 parts gold out of 24: 75 percent gold, whatever its colour. The other 25 percent picks the colour. Copper gives rose gold, silver gives a greenish gold, and white metals such as palladium or nickel make the gold pale. But pale is not white: white gold alloys still look faintly yellow, so white gold is usually plated with rhodium, a metal with a bright white shine. Over years of wear the plating can rub thin and a warmer tone shows through, and a jeweller can re-plate it. The colour is a costume; the karat mark tells you how much gold is inside.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#whitegold",
+  "#rosegold",
+  "#jewelry",
+  "#didyouknow",
+  "#goldfacts"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-white-gold",
+ "sources": [
+  "World Gold Council, About gold jewellery: white gold is created by alloying pure gold with white metals such as palladium or silver and is usually plated with rhodium to create a harder surface with a brighter shine; the inclusion of copper results in the pink complexion of rose gold; 24 carat is pure gold and 18 carat gold contains 75 per cent gold and 25 per cent other metals. https://www.gold.org/about-gold/gold-jewellery",
+  "GIA 4Cs, White gold vs silver: white gold is made by mixing pure gold with white metals like nickel or palladium; white gold alloys will still appear faintly yellow unless they are plated with rhodium, which gives a bright white color; occasional re-plating is necessary to maintain its brightness. https://4cs.gia.edu/en-us/blog/white-gold-vs-silver/",
+  "Jewelers Mutual, Different colors of gold: rose gold is created by mixing pure gold with copper; green gold is a gold and silver alloy; white gold is alloyed with palladium or nickel and often rhodium plated, and rhodium plating will wear down over time, requiring re-plating by a professional jeweler. https://www.jewelersmutual.com/the-jewelry-box/different-colors-gold",
+  "CAMEO, Museum of Fine Arts Boston, White gold: a gold alloy that is whiter and tougher than pure gold; formulations include palladium and nickel alloys, some coated with rhodium. https://cameo.mfa.org/wiki/White_gold"
+ ]
+}
