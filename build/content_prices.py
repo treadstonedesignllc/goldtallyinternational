@@ -228,12 +228,14 @@ CUR_PAGES += [
      [("How many grams is a tael in Hong Kong?", "37.429 grams, about 1.2 troy ounces. Mainland China's market tael is 50 grams."),
       ("How do I work out the gold price per tael?", "Multiply the price per gram for the karat by 37.429. The table on this page does this for 24K, 22K, 21K and 18K at the live price."),
       ("What is chuk kam gold?", "Pure gold jewellery sold by weight. Under Hong Kong's gold marking order, an article marked 足金 (chuk kam) must be at least 999 parts per thousand fine.")]),
-    ("cny", "CNY", "Chinese yuan", "Gold price in China today (CNY)", "Gold price in China today",
+    ("cny", "CNY", "Chinese yuan", "Gold Price Today in China: 24K, 18K per Gram in CNY (Yuan)", "Gold price today in China: 24K, 22K and 18K per gram in yuan (CNY)",
      "Gold per gram in Chinese yuan for 24K, 22K and 18K, with history.",
-     ["Gold in China is priced per gram. The Shanghai Gold Exchange is the country's main physical gold market and publishes a benchmark price in yuan.",
-      "Pure gold jewellery (zu jin, 99.9% and above) is the most popular category, alongside 18K for gem-set pieces.",
-      "Retail prices per gram include the jeweller's margin and tax and are higher than the spot-based figure."],
-     [("What is zu jin gold?", "Pure gold jewellery of 99.9% purity or higher, sold widely in mainland China.")]),
+     ["<strong>China has its own yuan gold benchmark: the Shanghai Gold Benchmark Price, set by the Shanghai Gold Exchange (SGE) in yuan per gram for 1 kg bars of at least 999.9 fineness.</strong> It was launched on 19 April 2016, when the first price was 256.92 yuan per gram, and is set in auction rounds in a morning and an afternoon session each trading day, with fixings from 10:15 and 15:00 Shanghai time (<a href='https://en.sge.com.cn/eng_news_News/537464' rel='noopener' target='_blank'>SGE launch release</a>; <a href='https://en.sge.com.cn/upload/file/202001/17/RnByn7qMIWiZca3s.pdf' rel='noopener' target='_blank'>SGE benchmark rules</a>, articles 17 to 19 and annex 2). Exchange members take part, not individuals; banks and gold shops set their own prices with the exchange price as a reference.",
+      "<strong>足金 (zu jin) on Chinese jewellery means at least 990 parts per thousand gold, not 999.</strong> GB 11887-2012, the mandatory national standard for the fineness and naming of precious metal jewellery, was amended from 4 May 2016: jewellery above 990 must be named 足金, and the separate 千足金 (999) name was removed. 万足金 is a trade term the standard does not define (<a href='https://news.ifeng.com/c/7fdEn6pUvdr' rel='noopener' target='_blank'>ifeng, April 2016</a>). If you are paying for 999 or 999.9 gold, check the fineness number on the piece and on the receipt. 18K (750) is used for gem-set pieces; <a href='/guides/gold-hallmarks-explained/'>gold stamps and hallmarks</a> explains each number.",
+      "<strong>VAT on exchange gold.</strong> Under Ministry of Finance and State Taxation Administration Announcement 2025 No. 11, in force from 1 November 2025 to 31 December 2027, a sale of standard gold (AU99.5 to AU99.99 bars of 50 g to 12.5 kg) on the exchange is exempt from VAT while the gold stays in the vault. When it is withdrawn, the treatment depends on its use: investment use (bars of at least 99.5% gold, or gold coins issued by the People's Bank of China) or any other use (<a href='https://jiangsu.chinatax.gov.cn/art/2025/10/29/art_23636_11181.html' rel='noopener' target='_blank'>announcement text, State Taxation Administration Jiangsu</a>, articles 1, 4, 5 and 13). A shop's price for jewellery or a small bar includes its VAT and margin. Confirm current rules with the State Taxation Administration.",
+      "The board above shows the gold value only: the world price converted to yuan, before VAT, the shop's margin and the workmanship charge. When you sell, a buyer pays below it, so compare each offer per gram with the row for the same fineness; <a href='/guides/how-to-get-the-best-price-selling-gold-jewellery/'>how to get the best price selling gold jewellery</a> shows the steps."],
+     [("What does 足金 (zu jin) mean on gold?", "At least 990 parts per thousand gold. Under China's national standard GB 11887-2012, as amended from 4 May 2016, jewellery above 990 is named 足金, and the 千足金 (999) name was dropped. Read the fineness number on the piece and the receipt to know whether it is 990, 999 or 999.9."),
+      ("What is the Shanghai Gold Benchmark Price?", "The Shanghai Gold Exchange's yuan benchmark for 1 kg bars of at least 999.9 fineness, quoted in yuan per gram and set in auction rounds in a morning and an afternoon session each trading day since 19 April 2016. Exchange members trade in the auction; banks and shops use the result as a reference for their own prices.")]),
     ("jpy", "JPY", "Japanese yen", "Gold Price Today in Japan: 24K, 22K, 18K per Gram in Yen", "Gold price today in Japan: 24K, 22K and 18K per gram in yen",
      "Gold per gram in Japanese yen for 24K, 18K and 14K, with history.",
      ["Japanese dealers quote gold per gram, and retail prices usually include the 10% consumption tax.",
@@ -846,6 +848,7 @@ NAT_DESC = {
     "cad": "Gold price in Canada today per gram and ounce in Canadian dollars for 24K, 18K, 14K and 10K, dated, with GST/HST rules, quality marks and the Maple Leaf.",
     "gbp": "Gold price today in the UK per gram in pounds for 24ct, 22ct, 18ct and 9ct, dated, with the LBMA price, VAT on jewellery and bullion, and UK hallmarks.",
     "zar": "Gold price in South Africa today per gram and ounce in rand for 24K, 22K, 18ct and 9ct, dated, with the Krugerrand, VAT rules on gold and a price graph.",
+    "cny": "Gold price today in China per gram in yuan for 24K, 22K and 18K, dated, with the Shanghai Gold Benchmark Price, what 足金 means and VAT on exchange gold.",
     "nzd": "Gold price today in New Zealand per gram in NZ dollars for 24K, 18ct, 14ct and 9ct, dated, with the GST rule for fine gold and jewellery and a price graph.",
     "aud": "Gold price in Australia today per gram and ounce in AUD for 24K, 18ct and 9ct, dated, with GST rules for bullion, jewellery and coins and a price graph.",
     "sgd": "Gold price in Singapore today per gram for 999 and 916 gold in SGD, live, with a price graph, GST on bullion and jewellery and how to check a quote.",
@@ -1098,6 +1101,20 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
         faqs = [("What is the gold price per gram in Australia today?",
                  f"At the last reported price ({d}), the gold value was {m(ref_karat_g(24))} per gram of 24K, {m(ref_karat_g(22))} of 22K, {m(ref_karat_g(18))} of 18ct, "
                  f"{m(ref_karat_g(14))} of 14ct and {m(ref_karat_g(9))} of 9ct, and {m(REF['oz'])} per troy ounce of pure gold. These are spot-based figures. Dealers sell above them and buy back below them. "
+                 "The board on this page shows the live figure.")] + faqs
+        fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
+    if slug == "cny" and ref_has("CNY"):
+        # Answer-first dated lede for "gold price in China today" and "current gold price cny/gram" (A41, 13 Dec, most impressions without a row, queue row 73)
+        d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+        m = lambda v: money_ref(v, "CNY")
+        lede = (f"<strong>Gold price today in China: at the last reported price ({d}), 24K gold was {m(ref_karat_g(24))} per gram, "
+                f"22K {m(ref_karat_g(22))} and 18K (750) {m(ref_karat_g(18))}, and one troy ounce of pure gold {m(REF['oz'])}, the gold value before VAT and the shop's margin.</strong> "
+                "The board below updates live with the time of each price. The Shanghai Gold Exchange sets its own yuan benchmark per gram twice each trading day, and shops price 足金 jewellery above the gold value, "
+                "so compare any quote per gram with the matching row. For Hong Kong prices per tael see the <a href='/gold-price/hkd/'>gold price in Hong Kong</a>, "
+                "and for pure gold in every currency the <a href='/gold-price/24k/'>24K gold price</a>.")
+        faqs = [("What is the gold price per gram in China today?",
+                 f"At the last reported price ({d}), the gold value was {m(ref_karat_g(24))} per gram of 24K, {m(ref_karat_g(22))} of 22K and {m(ref_karat_g(18))} of 18K, "
+                 f"and {m(REF['oz'])} per troy ounce of pure gold. These are spot-based figures before VAT. Shops sell above them and buy back below them. "
                  "The board on this page shows the live figure.")] + faqs
         fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     if slug == "nzd" and ref_has("NZD"):
