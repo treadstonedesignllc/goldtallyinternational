@@ -65,7 +65,7 @@ Builders and A36: take the highest unused pitch, mark it `USED <date> slot <N>` 
 - Visuals: a gold flake drifting onto a dessert with a label "E 175" popping up; a ghost outline of a body with the flake sliding straight through; Tally shrugging on "no taste".
 - Note: say EFSA found too little data to set an acceptable daily intake; never imply health benefits.
 
-### 9. Bacteria that make gold (added 2026-12-11)
+### 9. Bacteria that make gold (added 2026-12-11) USED 2026-12-13 slot 7 (38.json)
 - Hook: A tiny bacterium turns poison into solid gold.
 - Learns: Dissolved gold is toxic to microbes. Delftia acidovorans, which lives on gold nuggets, releases a molecule called delftibactin that turns the dissolved gold into solid gold particles outside its cell (McMaster University, Nature Chemical Biology, 2013).
 - Twist: It makes gold to protect itself, not to get rich; another microbe, Cupriavidus metallidurans, stores the gold inside its cells instead.
