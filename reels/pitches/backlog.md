@@ -125,7 +125,7 @@ Builders and A36: take the highest unused pitch, mark it `USED <date> slot <N>` 
 - Sources: https://collection.sciencemuseumgroup.org.uk/objects/co87800/copy-of-an-etruscan-denture-europe-1901-1930-dental-bridge ; https://exhibits.library.utoronto.ca/exhibits/show/history-dentures/dental-prosthesis-during-class/the-etruscans
 - Visuals: a gold band wrapping around a row of teeth; an ox blinking on "oxen"; a map of Italy with "700 BCE" marker.
 
-### 17. The bank that owns two bars (added 2026-12-11)
+### 17. The bank that owns two bars (added 2026-12-11) USED 2026-12-13 slot 2 (33.json)
 - Hook: The Bank of England guards 400,000 gold bars but owns two.
 - Learns: About 400,000 bars sit in nine vaults under London, held for the UK government, other central banks and some firms. It is the second-largest gold store in the world after the New York Fed. Bars rest on pallets of 80, about a tonne each.
 - Twist: The Bank itself owns only two bars, and both are in its museum.
