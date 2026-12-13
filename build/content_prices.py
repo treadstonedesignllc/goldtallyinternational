@@ -212,12 +212,13 @@ CUR_PAGES += [
       ("How many grams is a tola in Nepal?", "One tola is 11.664 grams. Ten grams is about 0.857 tola."),
       ("Why is gold more expensive in Nepal than the world price?", "Banks pay customs duty on imported gold (20% as reported in November 2026), and buyers also bear bank charges and dealer margins. These sit on top of the converted international price."),
       ("What was the highest gold price in Nepal?", "The Kathmandu Post reported a record of Rs 339,300 per tola on 29 January 2026.")]),
-    ("nzd", "NZD", "New Zealand dollars", "Gold price today in New Zealand dollars (NZD)", "Gold price today in NZD",
+    ("nzd", "NZD", "New Zealand dollars", "Gold Price Today in New Zealand: 9ct, 18ct per Gram in NZD", "Gold price today in New Zealand: 24K, 18ct and 9ct per gram in NZ dollars",
      "Gold per ounce, gram and kilo in New Zealand dollars, from 24K to 9K, with history.",
-     ["9ct, 14ct and 18ct are the common jewellery grades in New Zealand.",
-      "GST of 15% applies to jewellery. Fine metal, including gold of 99.5% purity or higher, is exempt from GST.",
-      "When selling, compare offers as a share of the melt value at today's price."],
-     [("Is there GST on gold in New Zealand?", "Jewellery carries 15% GST. Fine metal of 99.5% purity or higher is exempt.")]),
+     ["<strong>New Zealand charges no GST on fine metal: gold of at least 99.5% fineness.</strong> Inland Revenue lists it as an exempt supply when a dealer sells it or anyone imports it; newly refined fine metal sold by a refiner to a dealer as an investment item is zero-rated (<a href='https://www.ird.govt.nz/en/gst/charging-gst/exempt-supplies' rel='noopener' target='_blank'>Inland Revenue, exempt supplies</a>). The Goods and Services Tax Act 1985 defines fine metal as gold \"in any form\" of that fineness, and sets GST at 15% (<a href='https://www.legislation.govt.nz/act/public/1985/141/en/latest/' rel='noopener' target='_blank'>GST Act 1985</a>, sections 2 and 8).",
+      "Jewellery is not fine metal. 9ct (375), 14ct (585) and 18ct (750) gold is 37.5%, 58.5% and 75% pure, so it is taxed like other goods, and a GST registered jeweller's price includes 15% GST (<a href='https://taxpolicy.ird.govt.nz/publications/2015/2015-ip-gst-current-issues/chapter-4' rel='noopener' target='_blank'>Inland Revenue policy paper on alloy gold</a>). Read the carat from the stamp on the piece; <a href='/guides/gold-hallmarks-explained/'>gold stamps and hallmarks</a> explains each number.",
+      "The board above shows the gold value only: the world price converted to New Zealand dollars, before GST, the dealer's premium and making charges. When you sell, a buyer pays below it to cover testing, refining and margin, so compare each offer as a share of the gold value of the same carat and weight; <a href='/guides/how-to-get-the-best-price-selling-gold-jewellery/'>how to get the best price selling gold jewellery</a> shows the steps."],
+     [("Is there GST on gold in New Zealand?", "Fine metal, gold of at least 99.5% fineness in any form, is exempt from GST when a dealer sells it, according to Inland Revenue. Jewellery of 9ct, 14ct or 18ct is below that fineness and carries GST at 15% when sold by a GST registered business. Confirm current rules with Inland Revenue."),
+      ("What does 375 mean on gold?", "It is the fineness in parts per thousand: 375 is 9ct, 37.5% gold. 585 is 14ct and 750 is 18ct.")]),
     ("hkd", "HKD", "Hong Kong dollars", "Gold Price Today in Hong Kong: Per Tael and Gram in HKD", "Gold price in Hong Kong today, per tael and per gram",
      "Today's gold price in Hong Kong per tael (37.429 g), per gram and per ounce in Hong Kong dollars for 24K chuk kam, 22K and 18K, with a price graph.",
      ["Hong Kong jewellers, banks and bullion dealers quote gold in Hong Kong dollars per tael (leung) of 37.429 g. To turn a per gram price into a per tael price, multiply by 37.429; to go back, divide by 37.429.",
@@ -832,7 +833,7 @@ EXTRA = {"usd": _usd_block, "bdt": _bajus_block, "inr": lambda: _national_block(
 
 UNITS = {"bdt": "gram and vori", "inr": "gram and 10 grams", "pkr": "tola and 10 grams", "npr": "tola and 10 grams",
          "lkr": "gram and sovereign (pawn)", "aed": "gram and tola", "sar": "gram", "hkd": "gram and tael", "thb": "gram and baht weight", "php": "gram", "idr": "gram",
-         "usd": "ounce and gram", "cad": "gram and ounce", "aud": "gram and ounce", "gbp": "gram and ounce", "try": "gram and ounce", "nok": "gram and ounce", "sek": "gram and ounce", "eur": "gram and ounce", "brl": "gram and ounce"}
+         "usd": "ounce and gram", "cad": "gram and ounce", "aud": "gram and ounce", "gbp": "gram and ounce", "try": "gram and ounce", "nok": "gram and ounce", "sek": "gram and ounce", "eur": "gram and ounce", "brl": "gram and ounce", "nzd": "gram and ounce"}
 
 
 NAT_DESC = {
@@ -845,6 +846,7 @@ NAT_DESC = {
     "cad": "Gold price in Canada today per gram and ounce in Canadian dollars for 24K, 18K, 14K and 10K, dated, with GST/HST rules, quality marks and the Maple Leaf.",
     "gbp": "Gold price today in the UK per gram in pounds for 24ct, 22ct, 18ct and 9ct, dated, with the LBMA price, VAT on jewellery and bullion, and UK hallmarks.",
     "zar": "Gold price in South Africa today per gram and ounce in rand for 24K, 22K, 18ct and 9ct, dated, with the Krugerrand, VAT rules on gold and a price graph.",
+    "nzd": "Gold price today in New Zealand per gram in NZ dollars for 24K, 18ct, 14ct and 9ct, dated, with the GST rule for fine gold and jewellery and a price graph.",
     "aud": "Gold price in Australia today per gram and ounce in AUD for 24K, 18ct and 9ct, dated, with GST rules for bullion, jewellery and coins and a price graph.",
     "sgd": "Gold price in Singapore today per gram for 999 and 916 gold in SGD, live, with a price graph, GST on bullion and jewellery and how to check a quote.",
     "myr": "Harga emas hari ini: live gold price in Malaysia per gram for emas 999 and 916 in ringgit, with Kijang Emas sizes, SST status and gold bar import duty.",
@@ -1097,6 +1099,23 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
                  f"At the last reported price ({d}), the gold value was {m(ref_karat_g(24))} per gram of 24K, {m(ref_karat_g(22))} of 22K, {m(ref_karat_g(18))} of 18ct, "
                  f"{m(ref_karat_g(14))} of 14ct and {m(ref_karat_g(9))} of 9ct, and {m(REF['oz'])} per troy ounce of pure gold. These are spot-based figures. Dealers sell above them and buy back below them. "
                  "The board on this page shows the live figure.")] + faqs
+        fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
+    if slug == "nzd" and ref_has("NZD"):
+        # Answer-first dated lede for "gold price today New Zealand", "18 carat gold price nz", "9ct gold price nz" (A41, 13 Dec, most impressions without a row, queue row 70)
+        d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+        m = lambda v: money_ref(v, "NZD")
+        lede = (f"<strong>Gold price today in New Zealand: at the last reported price ({d}), 24K gold was {m(ref_karat_g(24))} per gram, "
+                f"18ct (750) {m(ref_karat_g(18))}, 14ct (585) {m(ref_karat_g(14))} and 9ct (375) {m(ref_karat_g(9))}, and one troy ounce of pure gold {m(REF['oz'])}, the gold value before GST and the dealer's margin.</strong> "
+                "The board below updates live with the time of each price, per gram, ounce and kilo. Gold of 99.5% or finer is GST exempt; jewellery from a GST registered seller carries 15% GST. "
+                "Weigh a piece, read its carat stamp and multiply by the matching row, or use the <a href='/tools/gold-value-calculator/'>gold value calculator</a>. "
+                "For the same carats in other currencies see the <a href='/gold-price/9k/'>9ct gold price</a> and the <a href='/gold-price/18k/'>18K gold price</a>.")
+        faqs = [("What is the gold price per gram in New Zealand today?",
+                 f"At the last reported price ({d}), the gold value was {m(ref_karat_g(24))} per gram of 24K, {m(ref_karat_g(22))} of 22K, {m(ref_karat_g(18))} of 18ct, "
+                 f"{m(ref_karat_g(14))} of 14ct and {m(ref_karat_g(9))} of 9ct, and {m(REF['oz'])} per troy ounce of pure gold. These are spot-based figures before GST. Dealers sell above them and buy back below them. "
+                 "The board on this page shows the live figure."),
+                ("What is 9ct gold worth per gram in New Zealand?",
+                 f"9ct gold is 37.5% pure, so a gram holds 0.375 g of pure gold: {m(ref_karat_g(9))} at the last reported price ({d}). "
+                 "A buyer pays less than this gold value; ask what percentage of it they offer.")] + faqs
         fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     if slug == "cad" and ref_has("CAD"):
         # Answer-first dated lede for "gold price today Canada" per gram by karat (A41, 13 Dec, most impressions without a row, queue row 63)
