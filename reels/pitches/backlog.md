@@ -57,7 +57,7 @@ Builders and A36: take the highest unused pitch, mark it `USED <date> slot <N>` 
 - Visuals: a golden stool floating down from clouds onto a cloth; it rests on its own seat cushion, never the floor; Tally steps back with a "no sitting" gesture on "nobody sits".
 - Note: treat with respect; Tally explains, no jokes about sitting.
 
-### 8. Gold your body cannot use (added 2026-12-11)
+### 8. Gold your body cannot use (added 2026-12-11) CLAIMED 2026-12-13 slot 6 (37.json)
 - Hook: Gold leaf on cakes is a legal food additive: E 175.
 - Learns: In Europe edible gold has the additive code E 175. EFSA re-evaluated it in 2016: elemental gold barely dissolves, so very little is expected to enter the body.
 - Twist: You can eat gold, and it adds no taste and no nutrition; it simply passes through.
