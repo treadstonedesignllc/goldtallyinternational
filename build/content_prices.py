@@ -200,9 +200,9 @@ CUR_PAGES += [
       ("Is there VAT on gold jewellery in Sri Lanka?", "Yes. Sri Lanka's VAT rate has been 18% since 1 January 2024 (Gazette No. 2363/22), and jewellery and gold are not on the Inland Revenue Department's list of VAT-exempt goods from that date. Locally made jewellery and imported gold coins have carried VAT at 18% since then, as reported by the Daily FT on 5 January 2024. Confirm the current rate with the Inland Revenue Department before you buy."),
       ("Is gold hallmarked in Sri Lanka?", "Hallmarking is voluntary. The Sri Lankan Assay Office of the National Gem and Jewellery Authority tests and marks gold at 999, 916, 875, 750, 585, 417, 375 and 333 parts per thousand."),
       ("Where can I see a gold price graph for Sri Lanka?", "The price history chart on this page shows gold in Sri Lankan rupees for 1 month, 3 months, 6 months, 1 year or 5 years, per ounce or per gram. Past prices are converted at today's exchange rate, so the graph shows the gold price trend, not the rupee rate on each past day.")]),
-    ("npr", "NPR", "Nepalese rupees", "Gold price in Nepal today: FENEGOSIDA rate per tola", "Gold price in Nepal today",
+    ("npr", "NPR", "Nepalese rupees", "Gold Price Today in Nepal: Rate per Tola and 10 Grams (NPR)", "Gold price today in Nepal: rate per tola, 10 grams and gram in rupees",
      "Gold rate per tola and per 10 grams in Nepalese rupees, with history.",
-     ["The gold price in Nepal is the daily rate announced by the Federation of Nepal Gold and Silver Dealers' Association (FENEGOSIDA). It is quoted per tola of 11.664 g for two grades: fine (hallmark) gold and tejabi gold, which is priced a little lower. On 16 October 2026, for example, the federation's rates were Rs 290,100 per tola for gold and Rs 289,400 for tejabi gold, as reported by <a href='https://www.sharesansar.com/newsdetail/gold-price-rises-by-rs-1700-per-tola-today-check-todays-trading-rate-2026-10-16' rel='noopener' target='_blank'>ShareSansar</a>.",
+     ["The gold price in Nepal is the daily rate announced by the Federation of Nepal Gold and Silver Dealers' Association (FENEGOSIDA). It is quoted per tola of 11.664 g for two grades: fine (hallmark) gold and tejabi gold, which is priced a little lower. On 13 December 2026 the federation set gold at Rs 252,700 per tola, up Rs 4,300 from Rs 248,400 on 11 December, and silver at Rs 3,205 per tola (<a href='https://english.khabarhub.com/2026/13/579135/' rel='noopener' target='_blank'>Khabarhub, 13 December 2026</a>). On 1 December it was Rs 244,000, down Rs 5,100 in one day (<a href='https://english.onlinekhabar.com/gold-price-falls-again.html' rel='noopener' target='_blank'>Onlinekhabar, 1 December 2026</a>). Tejabi gold is quoted a little lower: on 16 October 2026 the rates were Rs 290,100 per tola for fine gold and Rs 289,400 for tejabi, as reported by <a href='https://www.sharesansar.com/newsdetail/gold-price-rises-by-rs-1700-per-tola-today-check-todays-trading-rate-2026-10-16' rel='noopener' target='_blank'>ShareSansar</a>.",
       "Jewellers price their gold from the federation's rate and add making charges, which depend on the design. To get a price per gram, divide the tola rate by 11.664; for 10 grams, divide it by 1.1664.",
       "Gold reaches the Nepali market through commercial banks. According to the <a href='https://kathmandupost.com/money/2026/11/19/gold-cheaper-by-rs78-400-a-tola-in-10-months' rel='noopener' target='_blank'>Kathmandu Post (19 November 2026)</a>, Nepal Rastra Bank, the central bank, authorises banks to import up to 20 kg a day, traders can buy only 1 kg at a time from banks, banks pay 20% customs duty, and buyers also bear about 1% in bank charges and a skills-promotion fee collected by traders.",
       "Duty changes move the local rate at once. When the government cut customs duty from 20% to 10% in November 2024, the federation's hallmark rate fell by Rs 15,900 per tola in one day, to Rs 151,300 (<a href='https://kathmandupost.com/money/2024/11/25/gold-prices-drop-by-rs15-900-per-tola-after-customs-duty-reduced' rel='noopener' target='_blank'>Kathmandu Post, 25 November 2024</a>). The duty has changed several times, so confirm the current rate with the Department of Customs.",
@@ -843,7 +843,7 @@ NAT_DESC = {
     "bdt": "Gold price in Bangladesh today: the dated BAJUS rate per vori (bhori) and gram for 22K, 21K, 18K and traditional gold, VAT included, with the live price.",
     "inr": "Gold rate in India today: the latest IBJA 22K (916) and 24K (999) rate per gram and per 10 grams, dated and sourced, with duty, GST and the live price.",
     "pkr": "Gold rate in Pakistan today: the dated sarafa association rate per tola, 10 grams and gram for 24K and 22K, with sales tax, karat maths and the live price.",
-    "npr": "Gold price in Nepal today: the FENEGOSIDA rate per tola for fine and tejabi gold, with customs duty, bank import rules and the live world price in rupees.",
+    "npr": "Gold price today in Nepal per tola, 10 grams and gram in rupees: the dated FENEGOSIDA rate, the live world price in NPR, tejabi gold and customs duty.",
     "try": "Gold rate today in Turkey: gram altın (24 ayar) and 22 ayar per gram in lira, dated, with the gold in a çeyrek, Darphane coin weights and VAT rules.",
     "cad": "Gold price in Canada today per gram and ounce in Canadian dollars for 24K, 18K, 14K and 10K, dated, with GST/HST rules, quality marks and the Maple Leaf.",
     "gbp": "Gold price today in the UK per gram in pounds for 24ct, 22ct, 18ct and 9ct, dated, with the LBMA price, VAT on jewellery and bullion, and UK hallmarks.",
@@ -1116,6 +1116,21 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
                  f"At the last reported price ({d}), the gold value was {m(ref_karat_g(24))} per gram of 24K, {m(ref_karat_g(22))} of 22K and {m(ref_karat_g(18))} of 18K, "
                  f"and {m(REF['oz'])} per troy ounce of pure gold. These are spot-based figures before VAT. Shops sell above them and buy back below them. "
                  "The board on this page shows the live figure.")] + faqs
+        fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
+    if slug == "npr" and ref_has("NPR"):
+        # Answer-first dated lede for "gold price in Nepal today" per tola (A41, 13 Dec, most impressions without a row, queue row 76)
+        d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+        m = lambda v: money_ref(v, "NPR")
+        t, g10, g1 = m(ref_karat_g(24) * TOLA_G), m(ref_karat_g(24) * 10), m(ref_karat_g(24))
+        lede = ("<strong>Gold price today in Nepal: the Federation of Nepal Gold and Silver Dealers' Association (FENEGOSIDA) set fine gold at Rs 252,700 per tola on 13 December 2026 "
+                "(about Rs 216,650 per 10 grams and Rs 21,665 per gram), as reported by <a href='https://english.khabarhub.com/2026/13/579135/' rel='noopener' target='_blank'>Khabarhub</a>.</strong> "
+                f"The world price converted to rupees at the last reported price ({d}) was {t} per tola of 24K gold, {g10} per 10 grams and {g1} per gram. "
+                "The federation's rate is higher because it includes customs duty, bank charges and the dealers' margin, and it changes each morning, so check the day's rate before you buy or sell. "
+                "One tola is 11.664 grams; the <a href='/tools/gold-unit-converter/'>gold unit converter</a> and <a href='/guides/tola-to-grams/'>tola to grams</a> guide do the sums, and Indian prices are on the <a href='/gold-price/inr/'>gold price in India</a> page.")
+        faqs = [("What is the gold price per tola in Nepal today?",
+                 "The Federation of Nepal Gold and Silver Dealers' Association sets it each morning for fine (hallmark) and tejabi gold, and national newspapers report it. "
+                 f"On 13 December 2026 fine gold was Rs 252,700 per tola (Khabarhub). The world price converted to rupees was {t} per tola at the last reported price ({d}); "
+                 "the federation's rate is higher because it includes customs duty and dealer margins.")] + faqs[1:]
         fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     if slug == "nzd" and ref_has("NZD"):
         # Answer-first dated lede for "gold price today New Zealand", "18 carat gold price nz", "9ct gold price nz" (A41, 13 Dec, most impressions without a row, queue row 70)
