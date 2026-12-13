@@ -343,8 +343,21 @@ guide("gold-hallmarks-explained", "Gold Stamps and Hallmarks: What 585, 750, 916
 <p><strong>The number stamped on gold is its purity in parts per 1,000: 375 is 9K, 417 is 10K, 585 is 14K, 750 is 18K, 875 is 21K, 916 is 22K and 999 is 24K.</strong> A karat mark such as 14K or 18ct says the same thing in karats. {_hallmark_value()}</p>
 <p>A full hallmark adds marks from an independent assay office or national scheme, which differ by country and are explained below. Marks such as GP, GF or HGE mean the piece is plated or filled, not solid gold.</p>
 {tbl(["Mark", "Karat", "Pure gold", "Common in"], [["375", "9K", "37.5%", "United Kingdom, Ireland, Australia"], ["417", "10K", "41.7%", "United States, Canada"],
-                                               ["585", "14K", "58.5%", "Worldwide"], ["750", "18K", "75%", "Worldwide, fine jewellery"], ["875", "21K", "87.5%", "Gulf states, Egypt"],
-                                               ["916", "22K", "91.6% to 91.67%", "India, Pakistan, Bangladesh, Gulf"], ["999", "24K", "99.9%", "Bars, coins, some jewellery"], ["999.9", "24K", "99.99%", "Investment bars and coins"]], "Gold fineness marks")}
+                                               ["500", "12K", "50%", "Old UK pieces (legal standard 1854 to 1932)"],
+                                               ["583", "14K", "58.33%", "Older 14K pieces, including Soviet-era jewellery"],
+                                               ["585", "14K", "58.5%", "Worldwide"], ["625", "15K", "62.5%", "Old UK pieces (legal standard 1854 to 1932)"],
+                                               ["666 or 667", "16K", "66.67%", "Rare; not a UK or Indian hallmark standard"],
+                                               ["750", "18K", "75%", "Worldwide, fine jewellery"], ["833", "20K", "83.33%", "India (hallmark grade since 1 June 2022)"], ["875", "21K", "87.5%", "Gulf states, Egypt"],
+                                               ["916", "22K", "91.6% to 91.67%", "India, Pakistan, Bangladesh, Gulf"], ["958", "23K", "95.83%", "India (hallmark grade since 1 June 2022)"],
+                                               ["999", "24K", "99.9%", "Bars, coins, some jewellery"], ["999.9", "24K", "99.99%", "Investment bars and coins"]], "Gold fineness marks")}
+<h2>How to work out the number for any karat</h2>
+<p>Divide the karat by 24 and multiply by 1,000. 14K is 14 ÷ 24 = 0.5833, so 583; 16K is 16 ÷ 24 = 0.6667, so 666 or 667; 20K is 833 and 23K is 958. The same karat to purity figures are listed on our <a href="/guides/gold-facts-and-figures/">gold facts and figures</a> page.</p>
+<h2>Why 583 and 585 both mean 14K</h2>
+<p>583 is the exact value of 14 ÷ 24, rounded down. 585 is the 14K figure in the UK hallmarking standards and in India's standard IS 1417, and it is rounded up. A fineness mark is a minimum, so a piece stamped 585 holds at least 58.5% gold and is never below 14/24. Both marks describe 14K gold; the difference is 1.7 parts per 1,000, about 0.02 grams on a 10 gram chain. 583 is mostly seen on older pieces: most gold jewellery made in the Soviet Union was 14K at 583 fineness.</p>
+<h2>What is 625 gold, and what number is on 16K gold?</h2>
+<p>625 is 15 carat gold, 62.5% pure. The United Kingdom introduced 15, 12 and 9 carat standards in 1854 and cancelled the 15 and 12 carat standards by an Order in Council in 1932, replacing them with 14 carat, according to the Goldsmiths' Company Assay Office in London. A UK piece hallmarked as 15 or 12 carat gold was therefore made before 1932. 16K works out to 666 or 667 (66.67% gold). It is not one of the UK legal standards (375, 585, 750, 916.6, 990 and 999) or one of India's hallmarking grades, so you will rarely see it; have such a piece tested before you rely on the stamp.</p>
+<h2>833 and 958: India's 20K and 23K grades</h2>
+<p>India added 20, 23 and 24 carat gold to mandatory hallmarking from 1 June 2022 under the Hallmarking of Gold Jewellery and Gold Artefacts (Amendment) Order, 2022, according to the Ministry of Consumer Affairs. 20K is 83.33% gold (833) and 23K is 95.83% gold (958). These sit alongside the 14K, 18K and 22K grades and the 9K grade added in 2025.</p>
 <p>The <a href="/tools/karat-purity-converter/">karat and purity converter</a> turns any of these marks into a value per gram at today's price, and the <a href="/guides/gold-karats-explained/">gold karat chart</a> compares every karat from 24K to 9K. If your piece is stamped 417, see <a href="/guides/10k-gold-worth/">what 10k gold is worth</a>.</p>
 <h2>Karat marks</h2>
 <p>Alongside or instead of the fineness number you may see a karat mark: 14K, 14KT, 18ct or 22K. "K" and "KT" are common in North America, Asia and the Gulf; "ct" is common in the United Kingdom and Australia. Karat marks alone are applied by the maker. Many countries also have an independent testing system that adds its own marks.</p>
@@ -371,7 +384,7 @@ guide("gold-hallmarks-explained", "Gold Stamps and Hallmarks: What 585, 750, 916
 <p>Stamps can be worn away, and counterfeit stamps exist. Reputable buyers test gold with an electronic tester, acid test or X-ray fluorescence (XRF) analyser. If you are buying a valuable piece without an independent hallmark, ask for a test result or buy from a seller who offers one. Checks you can do yourself are in <a href="/guides/how-to-tell-if-gold-is-real/">how to tell if gold is real</a>.</p>''',
       faqs=[("What does 585 mean on gold?", "585 means 585 parts gold per 1,000, or 58.5% pure gold. It is 14K gold."),
             ("What does 750 mean on gold?", "750 means 750 parts gold per 1,000, or 75% pure gold. It is 18K gold."),
-            ("Is 916 gold 22 carat?", "Yes. 916 is the fineness mark for 22K gold."),
+            ("What is the hallmark number for 14 carat gold?", "585, meaning 58.5% gold. Older 14K pieces may be stamped 583, the exact value of 14 divided by 24. Both mean 14K."),
             ("Is 925 stamped jewellery gold?", "No. 925 is the mark for sterling silver, 92.5% silver. A gold-coloured piece stamped 925 is silver with gold plating, valued as silver."),
             ("What does 14K GF mean?", "Gold filled. The item has a layer of 14K gold bonded to a base metal core. It is not solid 14K gold and has little scrap value.")],
       tools=[("/tools/karat-purity-converter/", "Karat and Purity"), ("/tools/gold-value-calculator/", "Gold Value Calculator")],
@@ -382,8 +395,13 @@ guide("gold-hallmarks-explained", "Gold Stamps and Hallmarks: What 585, 750, 916
                ("Press Information Bureau, 4 March 2023: six-digit HUID compulsory for sale of hallmarked gold jewellery", "https://pib.gov.in/PressReleasePage.aspx?PRID=1904262"),
                ("Press Information Bureau, 4 December 2025: update on mandatory HUID (373 districts)", "https://pib.gov.in/PressReleasePage.aspx?PRID=2198764"),
                ("Business Standard, 21 July 2025: 9 carat gold gets BIS hallmarking approval", "https://www.business-standard.com/india-news/9-carat-gold-gets-bis-hallmarking-approval-affordable-jewellery-125072100728_1.html"),
-               ("eCFR: 16 CFR 23.3, misrepresentation as to gold content", "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-23/section-23.3")],
-      updated="2026-12-12")
+               ("eCFR: 16 CFR 23.3, misrepresentation as to gold content", "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-23/section-23.3"),
+               ("The Goldsmiths' Company Assay Office: History of Hallmarking (1854 standards, 1932 Order in Council)", "https://www.assayofficelondon.co.uk/about-us/history-of-hallmarking"),
+               ("Birmingham Assay Office: 1932, 15 and 12 carat gold discontinued and 14 carat introduced", "https://www.theassayoffice.co.uk/timeline-post/1932/"),
+               ("Press Information Bureau, 30 April 2022: second phase of mandatory hallmarking adds 20, 23 and 24 carats from 1 June 2022", "https://pib.gov.in/PressReleasePage.aspx?PRID=1821626"),
+               ("Bureau of Indian Standards: IS 1417:2016, gold and gold alloys, fineness and marking", "https://consumerhelpline.gov.in/public/assets/docs/bis/1417.pdf"),
+               ("Wikipedia: Soviet jewelry (583 fineness of Soviet 14K gold)", "https://en.wikipedia.org/wiki/Soviet_jewelry")],
+      updated="2026-12-14")
 
 # 4 ---------------------------------------------------------------
 tola_rows = [[f"{t} tola", f"{t*TOLA:,.4f} g", money(t * TOLA * g(24)), money(t * TOLA * g(22))] for t in (1, 2, 5, 10, 20)]
