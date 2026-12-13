@@ -8,10 +8,35 @@ _sa_steps = [
     ("Keep the invoice", "You will need it for any purity complaint, for resale and to show what you paid."),
 ]
 
-guide("how-to-buy-gold-in-saudi-arabia", "How to buy gold in Saudi Arabia: VAT, 21K and marks", "Buying gold in Saudi Arabia",
-      "How to buy gold in Saudi Arabia: 15% VAT on jewellery, the zero rate for 99% investment gold, 21K pricing, official marks and the invoice you should get.",
+
+def _sa_dated():
+    """Dated gold value per gram in riyals for the karats Saudi shops quote (A41, queue row 71), from the reference
+    spot price and the dated exchange-rate snapshot; plain fallback without them. Gold value only, before making charge and VAT."""
+    from registry import REF, REF_FX, ref_has, money_ref, ref_karat_g
+    if not REF or not ref_has("SAR"):
+        return '<p>For the current rate per gram by karat, see the <a href="/gold-price/sar/">gold price in Saudi Arabia</a> page.</p>'
+    when = REF["updated"].strftime("%d %B %Y").lstrip("0")
+    fxd = REF_FX["updated"].strftime("%d %B %Y").lstrip("0")
+    return (f'<p>At the last reported spot price of {money_ref(REF["oz"], "USD", 0)} an ounce ({when}) and the exchange rate of {fxd}, '
+            f'the gold value of a gram was {money_ref(ref_karat_g(21), "SAR")} for 21K, {money_ref(ref_karat_g(22), "SAR")} for 22K '
+            f'and {money_ref(ref_karat_g(24), "SAR")} for 24K. Shop prices add a making charge and 15% VAT on jewellery. '
+            'The <a href="/gold-price/sar/">gold price in Saudi Arabia</a> page shows the live rate.</p>')
+
+
+def _sa_faq_price():
+    from registry import REF, ref_has, money_ref, ref_karat_g
+    base = "Saudi shops quote a rate per gram for each karat, set from the international gold price in riyals. 21K jewellery is priced at 87.5% of the 24K rate, before the making charge and 15% VAT."
+    if not REF or not ref_has("SAR"):
+        return base
+    when = REF["updated"].strftime("%d %B %Y").lstrip("0")
+    return base + f" At the spot price of {when}, a gram of 21K gold was worth {money_ref(ref_karat_g(21), 'SAR')} and a gram of 24K gold {money_ref(ref_karat_g(24), 'SAR')}."
+
+
+guide("how-to-buy-gold-in-saudi-arabia", "Buying Gold in Saudi Arabia: 21K Rate, 15% VAT and Marks", "Buying gold in Saudi Arabia",
+      "Buying gold in Saudi Arabia: 21K rate per gram in riyals, 15% VAT on jewellery, VAT free 99% bars and coins, official marks and the ID rules for selling.",
       "karat", 9, live("SAR", "Saudi Arabia") + EX + f'''
 <p><strong>In Saudi Arabia, gold jewellery, most of it 21K, is sold by weight at the day's rate plus a making charge, and VAT at 15% is added. Investment bars and coins of at least 99% purity that are tradable on the international bullion market can be zero rated under ZATCA's rules.</strong> Buy pieces that carry an official purity mark, get the making charge as a separate figure, and keep the electronic tax invoice.</p>
+{_sa_dated()}
 
 <h2>Step by step</h2>
 <ol>{"".join(f"<li><strong>{a}.</strong> {b}</li>" for a, b in _sa_steps)}</ol>
@@ -27,7 +52,7 @@ guide("how-to-buy-gold-in-saudi-arabia", "How to buy gold in Saudi Arabia: VAT, 
 <p>The purity figures are the standard values listed on our <a href="/guides/gold-facts-and-figures/">gold facts and figures</a> page. To convert between karats, use the <a href="/tools/karat-purity-converter/">Karat and Purity Converter</a>.</p>
 
 <h2>VAT on gold in Saudi Arabia</h2>
-<p>ZATCA's Guideline for the Investment Metals Sector under VAT Provisions (Issue 2, May 2026) sets out the rules. In summary:</p>
+<p>ZATCA's <a href="https://zatca.gov.sa/en/HelpCenter/guidelines/Documents/Guideline-For-the-Investment-Metals-Sector-under-VAT-Provisions.pdf" rel="noopener">Guideline for the Investment Metals Sector under VAT Provisions</a> (Issue 2, May 2026) sets out the rules. In summary:</p>
 <ul>
 <li><strong>Investment metal.</strong> Gold, silver and platinum count as investment metal when supplied for investment, at a purity of not less than 99%, and in a form tradable on the international bullion market. Ingots, plates, wafers and minted coins for investment qualify.</li>
 <li><strong>First supply.</strong> The first supply of qualifying metal by the producer or processor is zero rated.</li>
@@ -38,7 +63,7 @@ guide("how-to-buy-gold-in-saudi-arabia", "How to buy gold in Saudi Arabia: VAT, 
 
 <h2>Marks, purity and who regulates gold shops</h2>
 <p>The Law of Precious Metals and Gemstones says gold products may not be sold or displayed unless they carry the Kingdom's official mark, and products must be marked according to their purity standard. According to the Ministry of Commerce, items for sale must carry the Kingdom's mark or a registered trademark, and a foreign fineness stamp is accepted when it shows an actual fineness that matches a Saudi legal standard.</p>
-<p>Amendments made by Cabinet Resolution No. 269 took effect on 11 October 2025. They moved licensing and supervision of manufacturing to the Ministry of Industry and Mineral Resources, left oversight of trade and shops with the Ministry of Commerce, and removed the tolerance of up to four karats that the legal standard had allowed. Advertisements must state the type, weight, fineness and price of each item.</p>
+<p><a href="https://mc.gov.sa/en/mediacenter/News/Pages/16-10-25-02.aspx" rel="noopener">Amendments made by Cabinet Resolution No. 269</a> took effect on 11 October 2025. They moved licensing and supervision of manufacturing to the Ministry of Industry and Mineral Resources, left oversight of trade and shops with the Ministry of Commerce, and removed the tolerance of up to four karats that the legal standard had allowed. Advertisements must state the type, weight, fineness and price of each item.</p>
 <p>When an inspector doubts an item's karat, the Ministry of Commerce says it takes a sample and tests it by fire assay under the standard SASO ISO 11426. Violations can be referred to the public prosecution, with penalties of up to two years in prison, a fine of up to SAR 400,000, or both. Our guide to <a href="/guides/gold-hallmarks-explained/">gold hallmarks</a> explains how fineness numbers work.</p>
 
 <h2>How a jewellery price is built</h2>
@@ -61,12 +86,16 @@ guide("how-to-buy-gold-in-saudi-arabia", "How to buy gold in Saudi Arabia: VAT, 
 <p>Whichever route you use, check that the seller holds a commercial registration for precious metals, which Ministry of Commerce inspectors verify in shop inspections. For checks on websites, see <a href="/guides/how-to-buy-gold-online-safely/">how to buy gold online safely</a>.</p>
 
 <h2>The invoice you should get</h2>
-<p>ZATCA's e-invoicing rules have applied since 4 December 2021: resident taxpayers must generate and store tax invoices through a compliant electronic system, and a second integration phase has been rolled out in waves since 1 January 2023. Check that your invoice names the seller and its VAT number and lists each item with its weight, karat, price, making charge and VAT. When you later sell gold to a shop, the October 2025 amendments require the shop to issue a special invoice showing your name, ID number and nationality, so take your ID with you.</p>
+<p>ZATCA's e-invoicing rules have applied since 4 December 2021: resident taxpayers must generate and store tax invoices through a compliant electronic system, and a second integration phase has been rolled out in waves since 1 January 2023. Check that your invoice names the seller and its VAT number and lists each item with its weight, karat, price, making charge and VAT. When you later sell gold to a shop, the October 2025 amendments require the shop to issue a special invoice showing your name, ID number and nationality, so take your ID with you. Saudi Gazette reported in October 2026 a Ministry of Commerce memo, issued under the Anti-Money Laundering Law, telling gold traders to verify customer identity for cash purchases or sales of SAR 50,000 or more, in one transaction or in related ones, using a national ID, a residency permit or a passport.</p>
 <p>The <a href="/gold-price/sar/">gold price in Saudi riyals</a> page gives today's rate per gram and per ounce, and the <a href="/guides/how-to-buy-gold-in-dubai/">Dubai buying guide</a> covers the market across the border. For personal investment decisions, speak to a licensed adviser.</p>''',
       faqs=[("Is there VAT on gold in Saudi Arabia?", "Yes. Gold jewellery carries VAT at 15%. Under ZATCA's investment metals guideline, gold of at least 99% purity that is tradable on the international bullion market and supplied for investment can be zero rated."),
             ("What karat is gold jewellery in Saudi Arabia?", "Most jewellery sold in Saudi Arabia is 21K, which is 87.5% pure gold. 22K and 18K jewellery is also sold, and investment bars and coins are usually 24K."),
             ("Do gold items in Saudi Arabia need a hallmark?", "Yes. The Law of Precious Metals and Gemstones says gold products may not be sold or displayed without the Kingdom's official mark or an accepted registered mark showing their purity standard."),
+            ("What is the gold rate per gram in Saudi Arabia?", _sa_faq_price()),
             ("Do I need ID to sell gold in Saudi Arabia?", "Yes. Since amendments that took effect on 11 October 2025, a shop buying gold from an individual must issue a special invoice that records the seller's name, ID number and nationality.")],
       tools=[("/gold-price/sar/", "Gold price in Saudi riyals"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator"), ("/tools/karat-purity-converter/", "Karat and Purity Converter")],
       keyfigs=[("VAT on jewellery", "15%"), ("Investment metal purity", "99% or more"), ("Common jewellery karat", "21K, 87.5% gold")],
-      howto=_sa_steps, date="2026-12-08", cat="howto")
+      sources=[("ZATCA, Guideline for the Investment Metals Sector under VAT Provisions, Issue 2, May 2026", "https://zatca.gov.sa/en/HelpCenter/guidelines/Documents/Guideline-For-the-Investment-Metals-Sector-under-VAT-Provisions.pdf"),
+               ("Ministry of Commerce, amendments to the Precious Metals and Gemstones Law effective 11 October 2025", "https://mc.gov.sa/en/mediacenter/News/Pages/16-10-25-02.aspx"),
+               ("Saudi Gazette, identity checks for gold deals of SR50,000 or more, 6 October 2026", "https://saudigazette.com.sa/article/665175/saudi-arabia/commerce-ministry-to-gold-traders-verify-buyer-identity-for-transactions-exceeding-sr50000")],
+      howto=_sa_steps, date="2026-12-08", updated="2026-12-13", cat="howto")
