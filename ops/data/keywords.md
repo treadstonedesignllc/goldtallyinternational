@@ -58,7 +58,7 @@ Search Console page filter (ops/data/gsc/full-2026-12-11.md): Google answers the
 | Mexico | /gold-price/mxn/ | gold price today in Mexico | gold price for today, precio del oro hoy, centenario price | gram, Centenario (37.5 g fine) | 24K, 18K, 14K, 10K |
 | Hong Kong | /gold-price/hkd/ | gold price today in Hong Kong | gold price in hong kong, gold price per tael, chuk kam price | tael (37.429 g), gram | 24K chuk kam (足金), 22K, 18K |
 | Japan | /gold-price/jpy/ | gold price today in Japan | 22k gold price in japan, K18 price, gold price per gram yen | gram (price with 10% consumption tax shown) | K24, K22, K18 |
-| Egypt | /gold-price/egp/ | gold price today in Egypt | gold prices egypt today, egypt gold prices today, 21 karat gold price, سعر الذهب اليوم (Arabic page planned, A12) | gram, gold pound (8 g of 21K) | 21, 24, 18 karat |
+| Egypt | /gold-price/egp/ | gold price today in Egypt | gold prices egypt today, egypt gold prices today, 21 karat gold price, سعر الذهب اليوم (Arabic page /ar/gold-price/egp/, A12) | gram, gold pound (8 g of 21K) | 21, 24, 18 karat |
 Checked 12 Dec (A31): no guide competes. The live country guides (buy in the Philippines, Singapore, the USA, Turkey, Egypt; sell in the USA; US tax on selling) have no "price today" or "rate today" in title, H1, H2 or description, and each links its country page. Mexico, Hong Kong and Japan have no guides.
 
 Long tail: the plans lead with questions we can answer better than anyone; head terms stay on the pages above.
@@ -232,6 +232,7 @@ Owner's rule: "Gold" stays in English on our pages in every language, so our pag
 | সোনার যাকাত, স্বর্ণের যাকাত হিসাব, কত ভরি স্বর্ণ থাকলে যাকাত ফরজ, সাড়ে সাত ভরি স্বর্ণের নিসাব, ব্যবহৃত গহনার যাকাত | info | BD | bn | /bn/guides/zakat-on-gold-explained/ | live (11 Dec) | P1 before Ramadan |
 | سعر الذهب اليوم، سعر الذهب اليوم في دبي، سعر الذهب في الإمارات، سعر جرام الذهب عيار 21 في دبي، سعر الذهب عيار 22 اليوم | rate | AE, Gulf | ar | /ar/gold-price/aed/ | live (12 Dec, deploys 13 Dec) | P1 |
 | سعر تولة الذهب في دبي، سعر سبيكة 10 تولة، ضريبة الذهب في الإمارات | rate, tax | AE | ar | /ar/gold-price/aed/ (unit and VAT sections) | live (12 Dec) | P2 |
-| سعر الذهب اليوم في مصر، سعر جرام الذهب عيار 21 في مصر | rate | EG | ar | /ar/gold-price/egp/ (next) | planned | P1 |
+| سعر الذهب اليوم في مصر، سعر جرام الذهب عيار 21 في مصر، سعر الذهب عيار 18 اليوم | rate | EG | ar | /ar/gold-price/egp/ | built 13 Dec (deploys 14 Dec) | P1 |
+| سعر الجنيه الذهب اليوم، وزن الجنيه الذهب، ضريبة المصنعية على الذهب في مصر، الدمغة | coin, tax | EG | ar | /ar/gold-price/egp/ (pound and VAT sections) | built 13 Dec | P2 |
 Arabic note: "سعر الذهب اليوم" showed 7 impressions at position 36 with no Arabic page (ops/data/gsc/full-2026-12-11.md). Our pages write "سعر Gold اليوم" (owner's rule); searchers' forms above are data.
-Next: Arabic /ar/gold-price/egp/, then Urdu (/ur/gold-price/pkr/, rtl) and Hindi (/hi/gold-price/inr/); Bangla Dhaka page and selling guide.
+Next: Urdu (/ur/gold-price/pkr/, rtl) and Hindi (/hi/gold-price/inr/); Bangla Dhaka page and selling guide.

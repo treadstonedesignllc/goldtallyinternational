@@ -17,6 +17,7 @@ GRADES_AR = [("24", "عيار 24"), ("22", "عيار 22"), ("21", "عيار 21")
 
 SRC_VAT = ("بوابة حكومة الإمارات (u.ae): دليل ضريبة القيمة المضافة حسب القطاع", "https://u.ae/-/media/Information-and-services/Finance-and-Investment/VAt-guidelines/VAT-sectors-En.pdf")
 SRC_MOF = ("وزارة المالية: قرار مجلس الوزراء رقم 127 لسنة 2024 بشأن المعادن والأحجار الثمينة", "https://mof.gov.ae/en/news/the-cabinet-issues-a-decision-on-the-application-of-the-reverse-charge-mechanism-for-precious-metals-and-stones-among-vat-registered-businesses-in-the-uae/")
+SRC_REG = ("وزارة المالية: اللائحة التنفيذية لضريبة القيمة المضافة، قرار مجلس الوزراء رقم 52 لسنة 2017 وتعديلاته، المادة 36", "https://mof.gov.ae/wp-content/uploads/2025/10/Cabinet-Decision-No.-52-of-2017-of-the-Executive-Regulation-of-the-Federal-Decree-Law-No.-8-of-2017-on-Value-Added-Tax-and-its-amendments.pdf")
 SRC_PEG = ("The National: ربط الدرهم بالدولار منذ 1997", "https://www.thenationalnews.com/lifestyle/2024/11/22/uae-dirham-dollar-peg/")
 
 
@@ -53,7 +54,7 @@ def sources_html(items):
     return f'<h2 id="sources">المصادر</h2><ol class="sources">{lis}</ol>'
 
 
-def board_ar(fixed="AED"):
+def board_ar(fixed="AED", curname="UAE dirham"):
     """The live price board (same data hooks as ui.board) with Arabic labels."""
     pre = ref_has(fixed)
     m = lambda v, dp=2: money_ref(v, fixed, dp)  # noqa: E731
@@ -70,7 +71,7 @@ def board_ar(fixed="AED"):
         oz, g, tola, kg = m(o), m(o / OZT_G), m(o / OZT_G * TOLA_G), m(o / OZT_G * 1000, 0)
     return f'''<section class="board" data-board="full" data-fixed-cur="{fixed}" aria-label="سعر Gold المباشر">
 <div class="board-art">{{BOARD_ART}}</div>
-<div class="board-top"><div class="board-lbl">السعر العالمي لـ Gold، للأونصة (<span data-o="curname">UAE dirham</span>)</div>
+<div class="board-top"><div class="board-lbl">السعر العالمي لـ Gold، للأونصة (<span data-o="curname">{curname}</span>)</div>
 <div class="board-oz" data-o="oz">{oz}</div><div data-o="change"></div></div>
 <div class="board-units"><div><span>للغرام</span><b data-o="g">{g}</b></div><div><span>للتولة</span><b data-o="tola">{tola}</b></div><div><span>للكيلو</span><b data-o="kg">{kg}</b></div></div>
 <div class="tbl-scroll" style="overflow-x:auto"><table><caption class="sr">سعر Gold حسب العيار</caption><thead><tr><th scope=col>العيار</th><th scope=col>للغرام</th><th scope=col>لـ 10 غرامات</th><th scope=col>للتولة</th><th scope=col>للأونصة</th><th scope=col>للكيلو</th></tr></thead><tbody data-o="rows">{rows}</tbody></table></div>
@@ -114,7 +115,7 @@ def aed_page():
         ("من يحدد سعر Gold في دبي؟",
          "تنشر Dubai Gold and Jewellery Group أسعارا يومية مقترحة للبيع بالتجزئة لكل غرام من كل عيار، ويعرضها معظم محلات المجوهرات في دبي. تضاف المصنعية وضريبة القيمة المضافة فوق هذا السعر."),
         ("هل على Gold ضريبة في الإمارات؟",
-         "نعم على المجوهرات: ضريبة القيمة المضافة 5%. أما Gold الاستثماري الذي تزيد نقاوته على 99% ويمكن تداوله في الأسواق العالمية، مثل السبائك، فنسبته صفر، بحسب دليل الضريبة المنشور على بوابة حكومة الإمارات."),
+         "نعم على المجوهرات: ضريبة القيمة المضافة 5%. أما Gold الاستثماري بنقاوة 99% أو أكثر وفي شكل قابل للتداول في أسواق السبائك العالمية، مثل السبائك، فنسبته صفر، بحسب المادة 36 من اللائحة التنفيذية لضريبة القيمة المضافة. ولا تدخل المجوهرات في ذلك مهما كانت نقاوتها."),
         ("لماذا يختلف سعر اللوحة المباشرة عن سعر المحل؟",
          "اللوحة المباشرة تحول السعر العالمي لـ Gold بالدولار إلى الدرهم وتقسمه على الغرامات، ولا تشمل هامش السوق المحلي ولا المصنعية ولا الضريبة. سعر المحل يبدأ من سعر Dubai Gold and Jewellery Group. استخدم اللوحة لمتابعة حركة السوق، وسعر المجموعة لحساب فاتورة الشراء."),
     ]
@@ -148,10 +149,10 @@ def aed_page():
 <p>تنشر Dubai Gold and Jewellery Group كل يوم أسعارا للغرام لعيارات 24 و22 و21 و18، ولذلك يعرض معظم المحلات في دبي الأسعار نفسها. الفرق بين محل وآخر يكون غالبا في المصنعية.</p>
 <p>الدرهم مربوط بالدولار الأمريكي بسعر 3.6725 درهم للدولار منذ نوفمبر 1997، بحسب <a href="{SRC_PEG[1]}" rel="noopener" target="_blank">The National</a>. ولأن Gold يسعر عالميا بالدولار، يتحرك سعره بالدرهم مع سعره بالدولار تقريبا دون أثر لسعر الصرف.</p>
 <h2>ضريبة القيمة المضافة على Gold في الإمارات</h2>
-<p>بحسب <a href="{SRC_VAT[1]}" rel="noopener" target="_blank">دليل ضريبة القيمة المضافة على بوابة حكومة الإمارات</a>:</p>
+<p>بحسب <a href="{SRC_VAT[1]}" rel="noopener" target="_blank">دليل ضريبة القيمة المضافة على بوابة حكومة الإمارات</a> والمادة 36 من <a href="{SRC_REG[1]}" rel="noopener" target="_blank">اللائحة التنفيذية لضريبة القيمة المضافة</a>:</p>
 <ul>
 <li>المجوهرات: 5%.</li>
-<li>Gold والفضة والبلاتين الاستثمارية بنقاوة تزيد على 99% وقابلة للتداول في الأسواق العالمية: 0%.</li>
+<li>Gold والفضة والبلاتين الاستثمارية بنقاوة 99% أو أكثر وفي شكل قابل للتداول في أسواق السبائك العالمية: 0%.</li>
 <li>المعادن الاستثمارية بنقاوة أقل من 99%: 5%.</li>
 </ul>
 <p>وفي يناير 2025 أعلنت <a href="{SRC_MOF[1]}" rel="noopener" target="_blank">وزارة المالية</a> قرار مجلس الوزراء رقم 127 لسنة 2024، الذي يطبق آلية الاحتساب العكسي على المعادن والأحجار الثمينة بين الشركات المسجلة في ضريبة القيمة المضافة، فيحتسب المشتري المسجل الضريبة بدلا من المورد. القرار يخص التعامل بين الشركات المسجلة. قواعد الضريبة قد تتغير، فتأكد من القاعدة الحالية لدى الهيئة الاتحادية للضرائب.</p>
@@ -169,7 +170,7 @@ def aed_page():
 <li><a href="/tools/dubai-vs-home-gold-price/">Dubai vs Home</a>: قارن سعر دبي بسعر بلدك (بالإنجليزية).</li>
 <li><a href="/tools/zakat-on-gold-calculator/">حاسبة زكاة Gold</a>: النصاب و2.5% مع كل خطوة (بالإنجليزية).</li>
 </ul>
-{sources_html([("Dubai Gold and Jewellery Group، كما نشرتها Khaleej Times", src_rate), SRC_VAT, SRC_MOF, SRC_PEG])}
+{sources_html([("Dubai Gold and Jewellery Group، كما نشرتها Khaleej Times", src_rate), SRC_VAT, SRC_REG, SRC_MOF, SRC_PEG])}
 <p class="small muted">Gold Tally International لا تتوقع الأسعار ولا تنصح أحدا بالشراء أو البيع. الأرقام هنا للمعلومات فقط.</p>
 </div></section>'''
     title = "سعر Gold اليوم في دبي: عيار 24 و22 و21 للغرام"
@@ -181,3 +182,107 @@ def aed_page():
 
 
 aed_page()
+
+
+# ---------------------------------------------------------------- /ar/gold-price/egp/
+# Second Arabic page (A12, 13 Dec 2026, CEO decision 25). Egypt has no daily published retail rate in
+# local-rates.json, so the dated figures are the reference spot price (Gold Market Signal brief) converted to pounds.
+# Egyptian usage: جرام (not غرام), المصنعية, عيار 21 first. Sources opened on 13 Dec 2026: ETA VAT Law 67 of 2016
+# (Articles 3 and 10), VAT Executive Regulations (Article 11), Daily News Egypt (10 Aug 2026, stamping),
+# Egyptian Streets (4 May 2026), Al Ain (9 Oct 2023, gold pound weight).
+SRC_EG_LAW = ("مصلحة الضرائب المصرية: قانون الضريبة على القيمة المضافة رقم 67 لسنة 2016، المادتان 3 و10", "https://eta.gov.eg/sites/default/files/2024-02/Law-english-no.67-2016.pdf.pdf")
+SRC_EG_REG = ("مصلحة الضرائب المصرية: اللائحة التنفيذية لقانون الضريبة على القيمة المضافة، المادة 11", "https://eta.gov.eg/sites/default/files/2024-02/VAT-Executive-Regulations-English.pdf")
+SRC_EG_STAMP = ("Daily News Egypt: وزارة التموين تطور منظومة دمغ Gold، 10 أغسطس 2026", "https://www.dailynewsegypt.com/2026/08/10/egypts-supply-ministry-to-upgrade-gold-stamping-systems-with-modern-technology-to-tighten-market-regulation/")
+SRC_EG_ST = ("Egyptian Streets: سوق Gold في مصر، 4 مايو 2026", "https://egyptianstreets.com/2026/05/04/egypts-gold-boom-makes-fakes-harder-to-spot/")
+SRC_EG_POUND = ("العين الإخبارية: أنواع الجنيه وأوزانه، 9 أكتوبر 2023", "https://al-ain.com/article/types-of-gold-pounds")
+
+
+def egp_page():
+    from registry import REF_FX
+    if not ref_has("EGP"):
+        return
+    rate = REF_FX["rates"]["EGP"]
+    gram = lambda k: ref_karat_g(k) * rate  # noqa: E731
+    egp = lambda v: f"{v:,.0f} جنيه"  # noqa: E731
+    upd = REF["updated"]
+    when = f"{ar_date(upd)}، الساعة {upd:%H:%M} بتوقيت UTC"
+    g24, g21, g18 = gram(24), gram(21), gram(18)
+    pound = g21 * 8
+    # Worked example: a 10 g 21K bracelet, example masna'eya EGP 300 per gram, 14% VAT on the masna'eya only.
+    w, mk = 10, 300
+    ex_gold = w * g21
+    ex_make = w * mk
+    ex_vat = ex_make * 0.14
+    ex_total = ex_gold + ex_make + ex_vat
+    karat_rows = "".join(
+        f'<tr><th scope="row">{lab}</th><td>{pur}</td><td>{egp(gram(k))}</td><td>{egp(gram(k) * 8)}</td></tr>'
+        for k, lab, pur in ((24, "عيار 24", "99.9%"), (21, "عيار 21", "87.5%"), (18, "عيار 18", "75%")))
+    pound_rows = "".join(
+        f'<tr><th scope="row">{lab}</th><td>{wt:g} جرام</td><td>{egp(g21 * wt)}</td></tr>'
+        for lab, wt in (("جنيه", 8), ("نصف جنيه", 4), ("ربع جنيه", 2)))
+    faqs = [
+        ("كم سعر جرام Gold عيار 21 اليوم في مصر؟",
+         f"حسب آخر سعر مسجل ({when})، قيمة Gold في جرام عيار 21 هي {egp(g21)}، وهي سعر عيار 24 ({egp(g24)}) مضروبا في 0.875. "
+         "سعر البيع في المحل يضيف المصنعية وضريبة القيمة المضافة عليها، وسعر الشراء من الزبون أقل. اللوحة في هذه الصفحة تعرض السعر المباشر."),
+        ("كم سعر جنيه Gold اليوم في مصر؟",
+         f"جنيه Gold وزنه 8 جرامات من عيار 21، أي فيه 7 جرامات من Gold الخالص. بآخر سعر مسجل ({when}) قيمة Gold فيه نحو {egp(pound)}. "
+         "المحل يبيع الجنيه بأعلى من قيمة Gold فيه ويشتريه بأقل منها، فاسأل عن السعرين."),
+        ("هل على Gold ضريبة قيمة مضافة في مصر؟",
+         "على المشغولات الذهبية، تحسب الضريبة على قيمة المصنعية فقط وليس على قيمة Gold، بحسب المادة 10 من قانون الضريبة على القيمة المضافة رقم 67 لسنة 2016. "
+         "وتعرف اللائحة التنفيذية قيمة المصنعية بأنها الفرق بين سعر الجرام المعلن والقيمة الواردة في الفاتورة. السعر العام للضريبة 14%. تأكد من السعر الحالي لدى مصلحة الضرائب المصرية."),
+        ("من يدمغ Gold في مصر؟",
+         "مصلحة الدمغة والموازين، بالتنسيق مع وزارة التموين والتجارة الداخلية. يجب فحص Gold ودمغه رسميا قبل بيعه، والدمغة تبين عيار القطعة."),
+        ("لماذا يختلف سعر اللوحة عن سعر محل Gold؟",
+         "اللوحة تحول السعر العالمي لـ Gold بالدولار إلى الجنيه المصري وتقسمه على الجرامات. لا تشمل المصنعية ولا الضريبة ولا هامش التاجر. "
+         "وكل تاجر في مصر يحدد سعر البيع والشراء بنفسه من السعر العالمي وسعر صرف الجنيه، فقارن أي سعر بهذه الأرقام."),
+    ]
+    body = f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>سعر Gold اليوم في مصر: عيار 21 و24 و18 بالجنيه</h1>
+<p class="lede">حسب آخر سعر مسجل ({when})، قيمة Gold في جرام عيار 21 هي {egp(g21)}، وعيار 24 {egp(g24)}، وعيار 18 {egp(g18)}، وقيمة Gold في الجنيه (8 جرامات عيار 21) نحو {egp(pound)}. هذه قيمة Gold قبل المصنعية والضريبة عليها وهامش التاجر. اللوحة أدناه تعرض السعر المباشر بالجنيه.</p></div></div></section>
+<section class="band" style="padding-top:clamp(28px,4vw,48px)"><div class="wrap two"><div class="prose">
+<h2>سعر جرام Gold حسب العيار</h2>
+<p>قيمة Gold في الجرام وفي 8 جرامات (وزن الجنيه) لكل عيار، بآخر سعر مسجل. هذه أرقام مؤرخة للتوضيح وليست سعرا مباشرا.</p>
+<div class="tbl-wrap"><table class="tbl"><caption>قيمة Gold بالجنيه المصري حسب العيار، {ar_date(upd)}</caption><thead><tr><th scope="col">العيار</th><th scope="col">النقاوة</th><th scope="col">للجرام</th><th scope="col">لـ 8 جرامات</th></tr></thead><tbody>{karat_rows}</tbody></table></div>
+<p>عيار 21 هو الأكثر تداولا في مصر، ولذلك تذكر معظم الأسعار المحلية به، بحسب <a href="{SRC_EG_ST[1]}" rel="noopener" target="_blank">Egyptian Streets</a>. يليه عيار 18 ثم عيار 24 الذي يكاد يكون خالصا.</p>
+</div><div class="prose">
+<h2>جنيه Gold وأجزاؤه</h2>
+<p>وزن الجنيه القياسي 8 جرامات من عيار 21، أي فيه 87.5% من Gold الخالص، ويتداول أيضا نصف الجنيه وربعه، بحسب <a href="{SRC_EG_POUND[1]}" rel="noopener" target="_blank">العين الإخبارية</a>.</p>
+<div class="tbl-wrap"><table class="tbl"><caption>قيمة Gold في الجنيه وأجزائه، {ar_date(upd)}</caption><thead><tr><th scope="col">القطعة</th><th scope="col">الوزن عيار 21</th><th scope="col">قيمة Gold فيها</th></tr></thead><tbody>{pound_rows}</tbody></table></div>
+<p>سعر الجنيه في المحل أعلى من قيمة Gold فيه بسبب مصنعية السك وهامش التاجر، وسعر شرائه من الزبون أقل منها. اسأل عن السعرين وقارن الفرق بينهما.</p>
+</div></div></section>
+<section class="band band-cream2"><div class="wrap" style="display:grid;gap:20px">
+<div class="sec-head"><div><h2>سعر Gold العالمي مباشرة بالجنيه المصري</h2><p>السعر الفوري العالمي محولا إلى الجنيه المصري، قبل المصنعية والضريبة وهامش التاجر. هذا ليس سعر المحل.</p></div></div>
+{board_ar("EGP", "Egyptian pound")}{chart_ar("EGP")}</div></section>
+<section class="band"><div class="wrap two"><div class="prose">
+<h2>كيف يتحدد سعر Gold في مصر</h2>
+<p>لا تنشر جهة رسمية سعرا يوميا موحدا للبيع بالتجزئة. يتحرك السعر المحلي مع السعر العالمي ومع سعر صرف الجنيه أمام الدولار، بحسب <a href="{SRC_EG_ST[1]}" rel="noopener" target="_blank">Egyptian Streets</a>. ولذلك قد يتغير سعر الجرام في يوم واحد بسبب الدولار حتى لو ثبت السعر العالمي.</p>
+<p>يضيف الصائغ المصنعية على كل جرام فوق سعر Gold، ويدفع عند الشراء من الزبون أقل من سعر Gold.</p>
+<h2>الدمغة</h2>
+<p>يجب فحص Gold ودمغه رسميا قبل بيعه في مصر. تتولى ذلك مصلحة الدمغة والموازين بالتنسيق مع وزارة التموين والتجارة الداخلية، التي أعلنت في أغسطس 2026 تطوير منظومة الدمغ بتقنيات حديثة حتى تحمل المنتجات الدمغة الرسمية، بحسب <a href="{SRC_EG_STAMP[1]}" rel="noopener" target="_blank">Daily News Egypt</a>. اطلب أن يكتب العيار والوزن في الفاتورة.</p>
+<h2>ضريبة القيمة المضافة على المشغولات الذهبية</h2>
+<p>تنص المادة 10 من <a href="{SRC_EG_LAW[1]}" rel="noopener" target="_blank">قانون الضريبة على القيمة المضافة رقم 67 لسنة 2016</a> على أن الضريبة على بيع المشغولات الذهبية والفضية والبلاتينية تحسب على قيمة المصنعية. وتعرف المادة 11 من <a href="{SRC_EG_REG[1]}" rel="noopener" target="_blank">اللائحة التنفيذية</a> قيمة المصنعية بأنها الفرق بين سعر الجرام المعلن والقيمة الواردة في الفاتورة. السعر العام للضريبة 14% منذ السنة المالية 2017/2018 (المادة 3). قواعد الضريبة قد تتغير، فتأكد من السعر الحالي لدى مصلحة الضرائب المصرية.</p>
+<h2>مثال: إسورة عيار 21 وزنها 10 جرامات</h2>
+<p>بقيمة {egp(g21)} لجرام عيار 21، تساوي 10 جرامات {egp(ex_gold)}. لو كانت المصنعية على سبيل المثال {mk} جنيه للجرام، أي {egp(ex_make)}، تحسب الضريبة 14% على المصنعية فقط، أي {egp(ex_vat)}، وليس على الفاتورة كلها. المجموع {egp(ex_total)}.</p>
+<div class="callout"><p class="mb0"><b>أسعار المثال:</b> هذه الأرقام مثال بسعر {ar_date(upd)} للتوضيح فقط. المصنعية تختلف حسب المحل والتصميم، فاسأل عنها بالجنيه للجرام وقارنها للقطعة نفسها. لحساب فاتورتك استخدم <a href="/tools/jewellery-price-calculator/">حاسبة سعر المجوهرات</a> (بالإنجليزية).</p></div>
+</div><div><h2 style="margin-bottom:12px">أسئلة شائعة</h2>{faq_html(faqs)}</div></div></section>
+<section class="band band-cream2"><div class="wrap prose">
+<h2>اقرأ أيضا</h2>
+<ul>
+<li><a href="/gold-price/egp/">Gold price in Egypt</a>: النسخة الإنجليزية من هذه الصفحة (بالإنجليزية).</li>
+<li><a href="/guides/how-to-buy-gold-in-egypt/">How to buy gold in Egypt</a>: العيارات والدمغة والمصنعية (بالإنجليزية).</li>
+<li><a href="/guides/21k-gold-explained/">21K gold explained</a>: كل شيء عن عيار 21 (بالإنجليزية).</li>
+<li><a href="/guides/gold-making-charges-explained/">Making charges explained</a>: كيف تحسب المصنعية وتقارنها (بالإنجليزية).</li>
+<li><a href="/ar/gold-price/aed/">سعر Gold اليوم في دبي والإمارات</a>.</li>
+<li><a href="/tools/zakat-on-gold-calculator/">حاسبة زكاة Gold</a>: النصاب و2.5% مع كل خطوة (بالإنجليزية).</li>
+</ul>
+{sources_html([SRC_EG_LAW, SRC_EG_REG, SRC_EG_STAMP, SRC_EG_ST, SRC_EG_POUND])}
+<p class="small muted">Gold Tally International لا تتوقع الأسعار ولا تنصح أحدا بالشراء أو البيع. الأرقام هنا للمعلومات فقط.</p>
+</div></section>'''
+    title = "سعر Gold اليوم في مصر: عيار 21 و24 و18 للجرام"
+    desc = "سعر Gold اليوم في مصر بالجنيه لجرام عيار 21 و24 و18، وقيمة جنيه Gold، مع المصنعية وضريبة القيمة المضافة عليها والدمغة والسعر العالمي المباشر."
+    web = {"@context": "https://schema.org", "@type": "WebPage", "name": title, "url": DOMAIN + "/ar/gold-price/egp/", "inLanguage": "ar",
+           "description": desc, "publisher": ORG_REF, "isPartOf": {"@id": DOMAIN + "/#website"}}
+    page("/ar/gold-price/egp/", title, desc, body, schema=[web, faq_ld(faqs)],
+         crumbs=[(None, "سعر Gold في مصر")], nav="price", priority="0.9", lang="ar", alt_of="/gold-price/egp/")
+
+
+egp_page()
