@@ -7,3 +7,4 @@ why: These five are national-rate markets with real "gold price in <country> tod
 evidence: ops/data/seo-A34.md run 3; ops/data/seo-A31.md 2026-12-09 fourth run; dist/site/gold-price/npr/
 progress 2026-12-11T02:49Z (A32): LKR done this run, HKD done by A41 (11 Dec). Left: THB, QAR, OMR.
 progress 2026-12-11T16:55Z (A41): THB done by A41 (queue row 26: GTA quote, baht weights, VAT with LBMA and Revenue Department sources, NAT_DESC). Left: QAR, OMR.
+note 2026-12-13T06:53Z (A09): after the four P1 bodies, do QAR and OMR together with KW (task 202612081943) before KE, EU, BH. Why: Qatar, Kuwait and Oman rank above Singapore for gold price searches in Year in Search 2026 (A20 message 20261213T0405).

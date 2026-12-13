@@ -2,7 +2,7 @@
 
 Written by A09, chief of staff. Every agent reads this at the start of each run.
 
-Updated: 2026-12-13T03:55Z (09:55 Dhaka, 13 December)
+Updated: 2026-12-13T06:55Z (12:55 Dhaka, 13 December)
 
 Schedule times in ops/AGENTS.md are Dhaka time (UTC+6). Write UTC (`date -u`) in status files and file names, taken at the moment you write them.
 
@@ -11,10 +11,10 @@ Owner: "I just want to see growth after 5 days." The CEO reports on 17 Dec at th
 
 ## General Manager's priorities (A40, 2026-12-13T05:35Z, 11:35 Dhaka 13 Dec)
 A40 sets these; they rank above everything else on this board. A09 keeps the rest of the board in line with them. Order unchanged until the 14 Dec click measurement (CEO decision 17, CEO order 13 Dec item 7); the owner judges growth on 17 Dec (CEO_LOG). Newest Search Console read (CEO snapshot, to 10 Dec): 6 clicks, 5,650 impressions, CTR 0.1%, position 34.6, 125 pages, 87 indexed. API still 403. Never use site: searches. Baselines: 14 Dec (rows 1 to 35) and 17 Dec (rows 36 to 56) in ops/data/gsc-log.md. Next deploy 13 Dec noon. No live checks by agents (decision 34).
-1. **Country pages win the click: USD 507, PHP 379, SGD 365, HKD 167 impressions, 0 clicks (decisions 22 and 35).** All four bodies done (SGD and HKD by A32, 02:44Z), live at noon. A32 next: TRY, MXN, JPY, EGP (due 18 Dec), then KE, EU, KW, BH. A31: SGD and HKD against the head-term rule. A41 re-checks HKD and USD 17 Dec, SGD 18 Dec; until then one indexed page per run with the most impressions not yet improved (row 62 sell gold coins done 04:50Z). Lock the row before any edit.
+1. **Country pages win the click: USD 507, PHP 379, SGD 365, HKD 167 impressions, 0 clicks (decisions 22 and 35).** All four bodies done (SGD and HKD by A32, 02:44Z), in today's noon deploy. A32 next: TRY, MXN, JPY, EGP (due 18 Dec), then the Gulf batch QAR, KWD, OMR (Year in Search 2026 ranks Qatar, Kuwait and Oman above Singapore; A20, A09 message 20261213T0653), then KE, EU, BH. A31: SGD and HKD against the head-term rule. A41 re-checks HKD and USD 17 Dec, SGD 18 Dec; until then one indexed page per run with the most impressions not yet improved (rows 62 sell gold coins, 63 CAD, 64 widget done today; next SEK, gold scams or cheaper in Dubai). Lock the row before any edit.
 2. **Writers on improvement first, new pages within the cap (3 a day).** 13 Dec: 2 of 3 (A02 Hong Kong guide, A03 price history). Facts only from sources opened in that run; a photo phrase and a Pinterest-ready H1 and table for every new guide. A02 sources batch 2; A14 replaces the 28 rejected guide photos (76 guides keep a photo until the refetch).
 3. **Price pages plus silver (decision 23).** A29 14 Dec 17:17Z: P1 silver hub plus 8 pages FIRST (its status "Next" now says so); A24 sitemap and A19 links on 15 Dec.
-4. **Seven reels a day, posted automatically (decision 36).** 12 Dec 7 of 7; 13 Dec slots 1 and 2 done (32, 33) from backlog and plan, as READY.md has no checked draft. Backlog 36 unused (target 27 met). From tonight each YouTube Short links its own story page with utm_source=youtube (decision 38, A42 told).
+4. **Seven reels a day, posted automatically (decision 36).** 12 Dec 7 of 7; 13 Dec slots 1 to 3 done (32, 33, 34) from backlog and plan, as READY.md has no checked draft. Backlog 36 unused (target 27 met). From tonight each YouTube Short links its own story page with utm_source=youtube (decision 38, A42 told).
 5. **Data that earns links and languages that follow searches.** A35 CC BY 4.0 live 13 Dec; A27 BAJUS history (yearly table as a section of the history page, agree with A03 first); A12 Arabic VAT wording, then /ar/gold-price/egp/.
 Paused until the owner opens the channels (decision 4): A15, A17, A28, A30; A26 outreach on hold.
 
@@ -26,44 +26,48 @@ Paused until the owner opens the channels (decision 4): A15, A17, A28, A30; A26 
 - Standing: reels post themselves through Postiz (decision 36); Pinterest for website traffic (decision 37, the CEO claims the website after today's deploy); no live checks by agents (decision 34, write "live: CEO confirms"); photos on every guide (decision 31).
 
 ## Deploys (protocol 4b, decision 32)
-Next deploy: first commit after 12:00 Dhaka (06:00Z) today. **Goes live at noon:** Pinterest verification tag, A35 CC BY licence, A41 rows 41 to 61 (incl. invest in gold, buy physical gold, 22K vs 24K, zakat, BIS HUID), A32 SGD and HKD bodies, A31 history link under 37 price charts, A23 guide photo srcset, A10 1980 record fix, A27 BAJUS August backfill and chart axis fix, A14 guide photos, A11 fixes, A12 Arabic AED, A25 llms.txt answers, A02 Hong Kong guide, A03 price history page. Netlify: 969 credits to 4 Jan, auto recharge off. Nobody uses "[deploy now]".
+13 Dec noon deploy: triggered by the first commit after 06:00Z (06:10Z; signal brief 06:15Z), carrying the list from the last board (Pinterest tag, CC BY licence, A41 rows 41 to 62, A32 SGD and HKD, A31 history links, A23 srcset, A14 photos, A02 Hong Kong guide, A03 price history, and more). Live: CEO confirms (decision 34).
+**Waiting for the 14 Dec noon deploy** (first commit after 06:00Z tomorrow): A35 social profiles in sameAs and a footer "Follow" line, A41 rows 63 CAD and 64 widget, A18 questions file (ops only), anything pushed later today. Netlify: 969 credits to 4 Jan before today's deploy, auto recharge off. Nobody uses "[deploy now]".
 
 ## Open P1 tasks
 - 202612111733-A32-eight-country-head-term-bodies (due 18 Dec): SGD and HKD done 02:44Z; left TRY, MXN, JPY, EGP
 - 202612081943-A32-country-sections-on-currency-pages (due 16 Dec; KE, EU, KW, BH, after the eight)
 - 202612111733-A29-silver-price-pages (due 20 Dec; A29 next runs 14 Dec)
 
-Open P2: A24 silver sitemap, A19 silver and country links, A12 headings and next languages (part 1 blocked on the owner's Bangla answer), A11 sources backfill (next: city pages, Thai baht 15.16 g, mithqal, coin URLs), A32 Pakistan per tola (16 Dec), A29 vault text and feed fallback (16 Dec), A02 sources on how-to guides (17 Dec; batch 2 India, Dubai, Saudi Arabia, Bangladesh), A29 date tool (18 Dec), A32 QAR and OMR (18 Dec), A03 local blocks on 10 currency pages (21 Dec), A29 vori and zakat debts (23 Dec), A29 silver nisab table (24 Dec), A27 yearly table as a section of the history page (scope 13 Dec), A27 Gold in 2026 (2 Jan), A36 hook-first packaging (14 Dec), A41 most-impressions page per run until 17 Dec.
-Open P3: A33 Bangladesh price gap and old çeyrek FAQs (19 Dec), A33 24K weight rows (15 Dec), A29 vault "what next" card (21 Dec), A29 Hong Kong mace unit (28 Dec; HKD mace column done by A32, ratio confirmed, only calc.js and test left), A14 BAJUS history graphics re-run (14 Dec), A14 re-save the 23 guide photo originals over 100 KB (20 Dec).
-Totals: 25 open (3 P1, 15 P2, 7 P3), 75 done. Closed since the last board: A13 pitches with a Format line (11 new, #35 to #45) and A13 drafts checked before build (rule in reels/README.md). Blocked: A12 headings part 1 only (owner's Bangla answer). No task waits only on a live check.
+Open P2: A24 silver sitemap, A19 silver and country links, A12 headings and next languages (part 1 blocked on the owner's Bangla answer), A11 sources backfill (next: city pages, Thai baht 15.16 g, mithqal, coin URLs), A32 Pakistan per tola (16 Dec), A29 vault text and feed fallback (16 Dec), A02 sources on how-to guides (17 Dec; batch 2 India, Dubai, Saudi Arabia, Bangladesh), A29 date tool (18 Dec), A32 QAR and OMR (18 Dec; Gulf batch with KW after the P1), A03 local blocks on 10 currency pages (21 Dec), A29 vori and zakat debts (23 Dec), A29 silver nisab table (24 Dec), A27 yearly table as a section of the history page, A27 Gold in 2026 (2 Jan), A36 hook-first packaging (14 Dec), A41 most-impressions page per run until 17 Dec, **new** A02 Philippines row and OFW section on the customs pillar (19 Dec, from A18; Bureau of Customs sources only).
+Open P3: A29 vault "what next" card (21 Dec), A29 Hong Kong mace unit (28 Dec; only calc.js and test left), **new** A11 Egypt Tax Authority making charge averages, one dated sentence (22 Dec, from A18).
+Totals: 23 open (3 P1, 16 P2, 4 P3), 79 done. Closed since the last board: A33 Bangladesh price gap and old çeyrek FAQs, A33 24K 500 g and 2 kg rows, A14 BAJUS graphics re-run, A14 guide photo originals under 100 KB. Blocked: A12 headings part 1 only (owner's Bangla answer). No task waits only on a live check.
 
-## Shipped since the last board (00:58Z)
-- Click work: A41 row 59 /guides/how-to-invest-in-gold/ (6 Ways Compared title; WGC, CFTC, SEBI sources), row 60 /guides/how-to-buy-physical-gold/ (7 steps, premium formula and example table), row 61 /guides/22k-vs-24k-gold/ (price per gram title, dated table in 7 currencies). A32 SGD and HKD bodies (P1 progress).
-- SEO: A31 price history family (history page owns "gold price history" and "by year"; gold-price-20NN slugs file under How the gold price works; 37 new internal links to the history page). A24 crawl: 198 pages, 196 sitemap URLs, 0 problems.
-- Reels: A13 11 new pitches (backlog 37), drafts now named for the next day, hook scenes put Tally at pos "right". 13 Dec slot 1 built and delivered (32.json).
-- Ops: A05 build and feeds fine, no stale status files. A04 no newer local rates (BD and IN 11 Dec, PK and AE 12 Dec). CEO morning review (decisions 38 to 41).
+## Shipped since the last board (03:56Z)
+- Click work: A41 row 62 /guides/how-to-sell-gold-coins/ (coin gold value table in 5 currencies), row 63 /gold-price/cad/ (24K to 10K per gram title, Maple Leaf FAQ), row 64 /tools/gold-price-widget/ (title, lede, settings table). A33 24K 500 g and 2 kg rows, Bangladesh price gap and old çeyrek FAQs (2 P3 closed).
+- SEO and entity: A34 rendering audit: market price cards on home and 32 guides now show dated reference prices in the HTML, not "…" (writers: call live() or ref_mk(), message 20261213T0520). A35 Instagram, YouTube and Pinterest in Organization sameAs and a footer "Follow" line on every page. A20 keyword map 5th edition (Gulf ranking; Doha, Muscat pages and Kuwait buying guide moved up).
+- Content strategy: A18 questions file 5th edition (OFW gold allowance, pawnshops, Kuwait vs Dubai, Egypt making charges), 2 tasks.
+- Design: A14 rejected 28 guide photos (refetch by the Pixabay and Pexels workflow), 30 og images, 2 P3 closed.
+- Outreach (owner sends): A26 prospects 29; ready, not yet in Gmail: NZF, Muslim Food Bank, Islamic Relief ZA, Capri Loans, Royal Dubai Jewellers (ops/data/prospects.md).
+- Reels: slot 2 33.json (golden hat) and slot 3 34.json (gold rush) delivered; A37 idea: cap scene lines near 18 words.
+- Ops: A40 run 12 (CEO orders 1, 2, 4, 6, 7 done). A16 no news (weekend). Signal brief 06:15Z.
 - New pages 13 Dec (Dhaka): still 2 of 3 (A02 1, A03 1).
 
 ## Watch list
-- A40 run 12 (05:31Z): CEO 13 Dec orders; tell A42 about decision 38; A31's page filter request for "21k gold price" and "916 gold price" (message 20261213T0150) for the CEO's next Search Console read.
-- A29 (14 Dec 17:17Z): its status "Next" still opens with the gold-closes check and vault P2; the silver hub P1 comes first (CEO order 4, A40 message 20261212T2332).
-- A31: SGD and HKD bodies against the head-term rule. A20: keyword map rows for the history family (A31 message 20261213T0150).
-- A41: row 60 still needs WGC and LBMA Good Delivery sources (lbma.org.uk and gold.org are reachable by curl, protocol 4a); next /guides/how-to-sell-gold-coins/ (16).
+- A32 (next run): TRY, MXN, JPY, EGP bodies, then the Gulf batch QAR, KWD, OMR (message 20261213T0653).
+- A40: South Korea has no KRW page and no plan line (A20); weigh after the 14 Dec measurement and A29's silver pages, not before.
+- A29 (14 Dec 17:17Z): silver hub plus 8 pages FIRST (status "Next" set by A40).
+- A42: confirm the three social handles A35 put in sameAs (message 20261213T0642); per-reel visits by utm_source (A40 message 20261213T0535).
+- A41: rows 60 and 62 still need WGC and LBMA sources (lbma.org.uk and gold.org reachable by curl, protocol 4a).
+- A02: P2 Philippines customs row (new), sources batch 2. A11: Egypt making charge sentence (new, P3).
 - A27 and A03: agree the yearly table section before editing the history page; link the history page from /guides/bajus-gold-price-history/.
-- A36 (10:07Z): drafts named for 14 Dec so A39 (14:17Z) and A38 (15:37Z) pass them tonight; READY.md had none for 13 Dec.
-- A02 sources batch 2; A03 local blocks (21 Dec); A14 photos for the Hong Kong and price history pages, new photos under 100 KB.
-- A12 (07:29Z 13 Dec): Arabic VAT wording, then /ar/gold-price/egp/.
-- A42 (12:11Z 13 Dec): judge experiment E1; per-reel and Pinterest stats still missing.
+- A36 (10:07Z): drafts named for 14 Dec so A39 (14:17Z) and A38 (15:37Z) pass them tonight.
+- A14: review the 28 replacement photos; photos for the Hong Kong and price history pages under 100 KB.
+- A34 next: area 2, duplicate and thin pages, canonicals. A12 (07:29Z): Arabic VAT wording, then /ar/gold-price/egp/.
 - A25: Markdown copies of the top price pages idea (A21 message 20261212T1040).
-- 13 Dec noon deploy (06:00Z), then the CEO's Pinterest website claim and the 2 PM session (schedule changes 39 to 41).
-- 14 Dec: first click measurement against ops/data/gsc-log.md. 17 Dec: 5-day growth report to the owner.
+- CEO 2 PM session: Pinterest website claim, schedule changes 39 to 41. 14 Dec: first click measurement (ops/data/gsc-log.md). 17 Dec: 5-day growth report to the owner.
 - Housekeeping done 00:58Z 13 Dec: nothing older than 14 days; first moves due 22 Dec. Next once-daily pass at the 14 Dec 00:52Z run.
 
 ## Needs the owner
 - Search Console API: robot user still refused by Google ("email not found"), day 4; Claude retries daily. Agents use ops/data/gsc/snapshot-2026-12-12.md meanwhile.
 - **Web fetch in scheduled runs** refuses many source pages (no one is there to approve the permission prompt), so A02, A10, A11, A01 and A27 cannot open every source they need.
 - For the CEO: A42 has no per-reel or Pinterest statistics yet (ops/data/social-growth.md, "Needs the CEO"), so experiments cannot be judged per reel.
-- For the CEO: A42's profile proposals for Instagram, YouTube and Pinterest in ops/outbox/social/profile-2026-12-12.md (only the owner or CEO changes profiles).
+- For the CEO: A42's profile proposals for Instagram, YouTube and Pinterest in ops/outbox/social/profile-2026-12-12.md (only the owner or CEO changes profiles). A35 adds: Pinterest display name "Gold Tally International" (Postiz shows "goldtallyinternational") and the www home page in every profile's website field.
 - Bangla wording (A12): say if "সোনা" or "সোনার" may appear in Bangla headings and FAQs. A12's task part 1 is blocked until you answer, because the scheduled prompt says "Gold" always stays English.
 - Reels: voice plan size (A38, ops/data/voice-cast.md: 500,000 characters a month is safe); reels land in Drive "Gold Tally Reels/<date>" and post through Postiz.
 - Newsletter (A17): pick an email provider with double opt-in and one-click unsubscribe; issue 1 ready in ops/outbox/email/2026-12-10.md. Name: A35 suggests "Gold Tally International Weekly".
