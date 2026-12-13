@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-11T21:00:00Z",
- "usd_oz": 43.40,
- "source": "Reuters via Golden State Mint",
- "source_url": "https://www.goldenstatemint.com/blog/on-the-spot-with-gsm-precious-metals-market-report-for-12-11-2026/",
- "note": "Spot silver was about $43.40 an ounce late on Friday 11 December, Reuters reported."
+ "updated": "2026-12-13T19:31:41Z",
+ "usd_oz": 43.846,
+ "source": "xaus.com",
+ "source_url": "https://xaus.com/api/v1/spot",
+ "note": ""
 }
