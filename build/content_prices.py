@@ -242,7 +242,7 @@ CUR_PAGES += [
       "Jewellery is marked with the karat before the number, such as K18 or K24, and sometimes with a national hallmark.",
       "Buying and selling prices are both published by dealers. The gap between them is the dealer's spread."],
      [("What does K18 mean?", "18 karat gold, 75% pure. Japan writes the K before the number.")]),
-    ("chf", "CHF", "Swiss francs", "Gold price in Switzerland today (CHF)", "Gold price in Switzerland today",
+    ("chf", "CHF", "Swiss francs", "Gold Price Today in Switzerland: 24K, 18K per Gram in CHF", "Gold price today in Switzerland: 24K, 18K and 14K per gram in Swiss francs",
      "Gold per gram, ounce and kilo in Swiss francs, from 24K to 9K, with history.",
      ["Switzerland is home to several of the world's largest gold refineries, and Swiss-made bars are traded worldwide.",
       "Investment gold is exempt from Swiss VAT. Jewellery carries the standard rate.",
@@ -835,7 +835,7 @@ EXTRA = {"usd": _usd_block, "bdt": _bajus_block, "inr": lambda: _national_block(
 
 UNITS = {"bdt": "gram and vori", "inr": "gram and 10 grams", "pkr": "tola and 10 grams", "npr": "tola and 10 grams",
          "lkr": "gram and sovereign (pawn)", "aed": "gram and tola", "sar": "gram", "hkd": "gram and tael", "thb": "gram and baht weight", "php": "gram", "idr": "gram",
-         "usd": "ounce and gram", "cad": "gram and ounce", "aud": "gram and ounce", "gbp": "gram and ounce", "try": "gram and ounce", "nok": "gram and ounce", "sek": "gram and ounce", "eur": "gram and ounce", "brl": "gram and ounce", "nzd": "gram and ounce"}
+         "usd": "ounce and gram", "cad": "gram and ounce", "aud": "gram and ounce", "gbp": "gram and ounce", "try": "gram and ounce", "nok": "gram and ounce", "sek": "gram and ounce", "eur": "gram and ounce", "brl": "gram and ounce", "nzd": "gram and ounce", "chf": "gram and ounce"}
 
 
 NAT_DESC = {
@@ -849,6 +849,7 @@ NAT_DESC = {
     "gbp": "Gold price today in the UK per gram in pounds for 24ct, 22ct, 18ct and 9ct, dated, with the LBMA price, VAT on jewellery and bullion, and UK hallmarks.",
     "zar": "Gold price in South Africa today per gram and ounce in rand for 24K, 22K, 18ct and 9ct, dated, with the Krugerrand, VAT rules on gold and a price graph.",
     "cny": "Gold price today in China per gram in yuan for 24K, 22K and 18K, dated, with the Shanghai Gold Benchmark Price, what 足金 means and VAT on exchange gold.",
+    "chf": "Gold price today in Switzerland per gram and ounce in Swiss francs for 24K, 18K and 14K, dated, with 100 g and 1 kg bar values and a price graph.",
     "nzd": "Gold price today in New Zealand per gram in NZ dollars for 24K, 18ct, 14ct and 9ct, dated, with the GST rule for fine gold and jewellery and a price graph.",
     "aud": "Gold price in Australia today per gram and ounce in AUD for 24K, 18ct and 9ct, dated, with GST rules for bullion, jewellery and coins and a price graph.",
     "sgd": "Gold price in Singapore today per gram for 999 and 916 gold in SGD, live, with a price graph, GST on bullion and jewellery and how to check a quote.",
@@ -1131,6 +1132,21 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
                  "The Federation of Nepal Gold and Silver Dealers' Association sets it each morning for fine (hallmark) and tejabi gold, and national newspapers report it. "
                  f"On 13 December 2026 fine gold was Rs 252,700 per tola (Khabarhub). The world price converted to rupees was {t} per tola at the last reported price ({d}); "
                  "the federation's rate is higher because it includes customs duty and dealer margins.")] + faqs[1:]
+        fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
+    if slug == "chf" and ref_has("CHF"):
+        # Answer-first dated lede for "gold price today Switzerland" per gram by karat (A41, 13 Dec, most impressions without a row, queue row 80)
+        d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+        m = lambda v: money_ref(v, "CHF")
+        lede = (f"<strong>Gold price today in Switzerland: at the last reported price ({d}), one troy ounce of pure gold was {m(REF['oz'])}, "
+                f"24K gold {m(ref_karat_g(24))} per gram, 18K (750) {m(ref_karat_g(18))} and 14K (585) {m(ref_karat_g(14))}, the gold value before VAT and the dealer's margin.</strong> "
+                f"At that price a 100 g bar of fine gold held {m(ref_karat_g(24) * 100)} of gold and a 1 kg bar {m(ref_karat_g(24) * 1000)}. "
+                "The board below updates live with the time of each price, per gram, ounce and kilo. Dealers sell bars and coins above this value and buy them back below it. "
+                "For a piece of jewellery or a watch case, weigh it, read the fineness stamp and use the <a href='/tools/gold-value-calculator/'>gold value calculator</a>; "
+                "the same karats in other currencies are on the <a href='/gold-price/18k/'>18K gold price</a> and <a href='/gold-price/eur/'>gold price in euros</a> pages.")
+        faqs = [("What is the gold price per gram in Switzerland today?",
+                 f"At the last reported price ({d}), the gold value was {m(ref_karat_g(24))} per gram of 24K, {m(ref_karat_g(22))} of 22K, {m(ref_karat_g(18))} of 18K "
+                 f"and {m(ref_karat_g(14))} of 14K, and {m(REF['oz'])} per troy ounce of pure gold. These are spot-based figures before VAT and margins. "
+                 "The board on this page shows the live figure.")] + faqs
         fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     if slug == "nzd" and ref_has("NZD"):
         # Answer-first dated lede for "gold price today New Zealand", "18 carat gold price nz", "9ct gold price nz" (A41, 13 Dec, most impressions without a row, queue row 70)
