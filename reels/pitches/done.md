@@ -32,4 +32,4 @@
 - White gold is not really white (35.json, delivered 2026-12-13 slot 4)
 - Fool's gold can hide real gold (36.json, delivered 2026-12-13 slot 5)
 - You can eat gold but it does nothing (37.json, delivered 2026-12-13 slot 6)
-- IN PROGRESS 2026-12-13 slot 7: Bacteria that make gold (38.json)
+- NOT DELIVERED 2026-12-13 slot 7: The bacteria that make gold to survive (38.json written and checked; render blocked by ElevenLabs HTTP 401 twice; render 38.json when the voice account is fixed)
