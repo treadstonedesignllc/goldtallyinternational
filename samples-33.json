@@ -1,0 +1,29 @@
+{
+  "id": "sample-33",
+  "series": "tally",
+  "title": "The golden hat that may be a calendar",
+  "caption": "This golden hat is about 3,000 years old, and it may be a calendar.\n\nThe Berlin Gold Hat was made in Bronze Age Europe, around 1000 to 800 BC. It is about 75 cm tall, hammered from a single piece of gold as thin as paper, and weighs about 490 grams. Its rows of punched rings, discs and crescent moons are read by researchers as a calendar for the sun and the moon: counted the right way, they can track a 19 year cycle of 228 solar months and 235 lunar months. Some researchers say it could even help predict eclipses of the moon. Nobody knows where it was found: it turned up for sale in 1995, and a Berlin museum bought it in 1996.\n\nFollow for a new gold story every day.",
+  "hashtags": [
+    "#gold",
+    "#history",
+    "#archaeology",
+    "#bronzeage",
+    "#didyouknow",
+    "#goldfacts"
+  ],
+  "link": "https://www.goldtallyinternational.com/?utm_source=instagram&utm_medium=social&utm_campaign=tally-gold-hat-calendar",
+  "slot_utc": "2026-12-13T18:00Z",
+  "sources": [
+    "Wikipedia, Berlin Gold Hat: created c. 1000 to 800 BC; overall height 745 mm; 490 g; hammered seamlessly from a single piece, average thickness 0.6 mm; symbols probably represent a lunisolar calendar; put on sale in the international arts trade in 1995, bought by the Berlin Museum fur Vor- und Fruhgeschichte in 1996; find place assumed southern Germany or Switzerland, no further details known. https://en.wikipedia.org/wiki/Berlin_Gold_Hat",
+    "Google Arts and Culture (Staatliche Museen zu Berlin), Golden Ceremonial Hat (Berlin Gold Hat): Late Bronze Age, 1000 to 800 BCE; the ornaments allow a nineteen-year lunisolar cycle of 228 solar months and 235 lunar months to be calculated; could be used to predict lunar eclipses. https://artsandculture.google.com/asset/golden-ceremonial-hat-berlin-gold-hat-artist-unknown/hAGC3knXgLdPZg",
+    "Live Science, Berlin gold hat: made around 3,000 years ago from a single sheet of hammered gold; a 2008 study by archaeologist Wilfried Menghin found it can convert between lunar and solar dates and predict lunar eclipses; acquired by the museum in 1996, find place unclear. https://www.livescience.com/archaeology/berlin-gold-hat-a-3-000-year-old-ceremonial-headdress-that-a-cult-used-to-track-the-sun-moon-and-lunar-eclipses",
+    "The Berliner, Object lesson: Berlin Gold Hat (21 Dec 2023): 74.5 cm tall, weighs 490 grams, forged from a single piece of gold, as thin as paper; can mark Metonic cycles; first offered for sale in 1995. https://www.the-berliner.com/berlin/object-lesson-berlin-gold-hat-bronze-age-calendar-neues-museum/"
+  ],
+  "sfx_events": 39,
+  "video": "samples-33.mp4",
+  "cover": "samples-33-cover.jpg",
+  "duration": 56.74,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
