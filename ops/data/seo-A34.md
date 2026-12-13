@@ -103,5 +103,19 @@ Method: read netlify.toml and src/static/_headers (read-only, owner territory); 
 - Task 202612082324: curl to www.goldtallyinternational.com this run still refused by the agent proxy (HTTP 403, "this session's network settings don't allow this host"); still parked.
 - Build (194 pages), check and calculator tests pass.
 
+## Next run (superseded)
+Rotation restarts at area 1. Done 13 Dec, see run 10.
+
+## 2026-12-13T05:20Z (run 10): area 1, rendering without JavaScript (second pass)
+Method: built dist/site (198 pages); for all 197 indexable pages stripped scripts, styles and SVG from <main>, counted words, "…" placeholders, "Loading" text and money figures; Playwright at 390 px with JavaScript off and on (feeds blocked), card heights and page errors on home, a city guide, the 21K guide, the Signal page and a calculator.
+- Since run 2: every currency, karat and Arabic and Bangla price page now carries dated figures in the HTML (fx-ref.json is live, 36 currencies; JPY board 0 "…"). A23's note=False home stamp keeps source, date and rates credit; fine for crawlers, no change needed.
+- Finding (high): the market price cards (.mk) still printed "…" for 24K and 22K per gram: 8 cards on the home page and one to four on 32 guides (city rate pages, buying guides, what-is-916-gold, 21k-gold-explained, the last two among our most-seen pages). A crawler without scripts read "AED … 24K per gram". Fix: registry.ref_mk() fills each card from the reference price and fx-ref (same purities as calc.js), with the date in the label ("India · 13 Dec"); live() in content_guides.py, the home section and the two hand-written card rows in A03's 916 and 21K articles use it. 0 "…" left in cards; card height identical with JS off and on (131 and 134 px), 0 page errors.
+- Finding (medium): 8 calculator stamps (7 tools and the karat page calculator) said "Loading prices" with JS off, read as a broken tool. Fix: ui.STAMP uses the short dated stamp (ref_stamp(note=False)): "Last reported price, Source: Gold Market Signal brief, <date>, rates credit".
+- Finding (low): the "Spot gold" chip on the home page and the Signal page was "…". Fix: reference spot ($3,727.10) with "reported 13 Dec"; signal.js replaces both.
+- Left as is: calculator outputs ("Melt value …") depend on the visitor's inputs; Signal score and technical chips come from the live engine; /my-gold/ 79 words (A29 task open).
+- Seen, owned elsewhere: when both feeds fail, app.js swaps the dated reference for "Example figures, not live" (A29 feed fallback task, due 16 Dec).
+- Expected effect: Bing, answer engines and link previews read real, dated per-gram prices on the home page and 32 guides instead of placeholders.
+- Live check not run (decision 34: live: CEO confirms). Build (198 pages), check and calculator tests pass.
+
 ## Next run
-Rotation restarts at area 1 (rendering without JavaScript: price figures and text on price, country and tool pages before scripts run; A23's note=False home stamp). Retry live check.
+Area 2: duplicate and thin pages, canonicals, parameters (re-run similarity after the A32 country bodies; new pages since 9 Dec).

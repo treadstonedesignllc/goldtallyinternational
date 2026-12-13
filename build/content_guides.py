@@ -1,5 +1,5 @@
 """Guides hub and finished articles."""
-from registry import page, DOMAIN, AUTHOR, BRAND, COMPANY, TODAY, ORG_REF
+from registry import page, DOMAIN, AUTHOR, BRAND, COMPANY, TODAY, ORG_REF, ref_mk
 from figs import g, money, melt, TOLA, OZT, SPOT, SILVER
 import art
 import json as _json, os as _os_img
@@ -12,10 +12,10 @@ EX = (f'<p class="callout">Worked examples in this guide use an <strong>example<
 
 
 def live(cur, label=None):
-    """Live 24K and 22K price card for one currency, filled in the browser from the live feed."""
+    """Live 24K and 22K price card for one currency: dated reference figures in the HTML, live figures in the browser."""
     cur = cur.upper()
     return (f'<div class="markets markets-one" data-markets="{cur}" data-base="{{CURBASE}}" data-suffix="{{CURSUFFIX}}"><a class="mk" href="/gold-price/{cur.lower()}/">'
-            f'<span class="mk-h"><b>{cur}</b><small>{label or "Live price"}</small></span><span class="mk-v">…<small>24K per gram</small></span><span class="mk-s">22K …</span></a></div>')
+            f'{ref_mk(cur, label or "Live price")}</a></div>')
 
 
 def featured(city):

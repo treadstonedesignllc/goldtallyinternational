@@ -24,7 +24,10 @@ def unit_select(name, units, default, label="Unit"):
     return f'<select name="{name}" aria-label="{label}">{o}</select>'
 
 
-STAMP = '<div class="stamp" data-stamp><span class="badge badge-sample">Loading prices</span></div>'
+# Calculator stamp: the short dated reference line (source and time) instead of "Loading prices", which crawlers
+# without scripts read as a broken tool (A34, 13 Dec). Short form, as on the home strip, so the live stamp does not move the layout.
+from registry import ref_stamp as _ref_stamp
+STAMP = f'<div class="stamp" data-stamp>{_ref_stamp(note=False)}</div>'
 
 
 def formula(title="Formula, with your numbers"):

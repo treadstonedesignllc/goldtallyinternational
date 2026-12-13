@@ -1,4 +1,5 @@
-_m21 = "".join(f'<a class="mk" href="{{CURBASE}}{_c.lower()}/{{CURSUFFIX}}"><span class="mk-h"><b>{_c}</b><small>{_n}</small></span><span class="mk-v">…<small>24K per gram</small></span><span class="mk-s">21K …</span></a>' for _c, _n in (("SAR", "Saudi Arabia"), ("AED", "United Arab Emirates"), ("EGP", "Egypt"), ("KWD", "Kuwait")))
+from registry import ref_mk
+_m21 = "".join(f'<a class="mk" href="{{CURBASE}}{_c.lower()}/{{CURSUFFIX}}">{ref_mk(_c, _n, 21)}</a>' for _c, _n in (("SAR", "Saudi Arabia"), ("AED", "United Arab Emirates"), ("EGP", "Egypt"), ("KWD", "Kuwait")))
 _m21 = f'<div class="markets" data-markets="SAR,AED,EGP,KWD" data-k2="21" data-base="{{CURBASE}}" data-suffix="{{CURSUFFIX}}" style="margin:18px 0">{_m21}</div>'
 _r21 = [[f"{_w} g", f"{_w * 0.875:.3f} g", money(melt(_w, 21)), money(melt(_w, 21, "SAR"), "SAR"), money(melt(_w, 21, "AED"), "AED")] for _w in (1, 5, 10, 20, 50, 100)]
 _cmp = [[f"{_k}K", f"{_p * 100:g}%", money(g(_k)), f"{_p / 0.875 * 100:.1f}%"] for _k, _p in ((24, 1.0), (22, 0.9167), (21, 0.875), (18, 0.75))]

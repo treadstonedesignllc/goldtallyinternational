@@ -190,6 +190,18 @@ def ref_stamp(dark=False, note=True):
             ' Live prices load in your browser.</span>')
 
 
+def ref_mk(cur, label, k2=22):
+    """Inner HTML of one market card (.mk) from the reference price (A34, 13 Dec, rendering audit).
+    Without it the cards held "…" in the HTML, so crawlers that do not run scripts (Bing often, answer engines
+    almost always) read "AED … 24K per gram" on the home page and 30 guides. The label carries the date of the
+    reference price; app.js replaces the whole card with live figures and the country name (same height)."""
+    if ref_has(cur):
+        day = REF["updated"].strftime("%d %b").lstrip("0")
+        return (f'<span class="mk-h"><b>{cur}</b><small>{label} · {day}</small></span><span class="mk-v">{money_ref(ref_karat_g(24), cur)}'
+                f'<small>24K per gram</small></span><span class="mk-s">{k2}K {money_ref(ref_karat_g(k2), cur)}</span>')
+    return f'<span class="mk-h"><b>{cur}</b><small>{label}</small></span><span class="mk-v">…<small>24K per gram</small></span><span class="mk-s">{k2}K …</span>'
+
+
 def html_escape(s):
     return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
 

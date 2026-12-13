@@ -4,7 +4,7 @@ radar, price ladder, countdowns and particle field run live in the browser.
 It reads market conditions and never tells anyone to buy or sell."""
 import json, os, datetime
 from html import escape as e
-from registry import page, DOMAIN, BRAND
+from registry import page, DOMAIN, BRAND, REF
 
 HERE = os.path.dirname(__file__)
 B = json.load(open(os.path.join(HERE, "..", "src", "static", "data", "market-brief.json"), encoding="utf-8"))
@@ -60,6 +60,10 @@ hbars = "".join(f'<i class="{"up" if h["fundamental"] > 0.05 else "dn" if h["fun
 
 ticks = "".join(f'<line x1="150" y1="{6 if k % 5 == 0 else 10}" x2="150" y2="16" transform="rotate({k * 6} 150 150)"/>' for k in range(60))
 
+# Spot chip: the dated reference price in the HTML instead of "…" (A34, 13 Dec); signal.js replaces both with live figures.
+_sg_ref = f"${REF['oz']:,.2f}" if REF else "…"
+_sg_day = ("reported " + REF["updated"].strftime("%d %b").lstrip("0")) if REF else ""
+
 body = f'''<div id="signal" class="sx" data-fund="{f}" data-updated="{B["updated"]}">
 <section class="sx-hero"><canvas id="sx-flow" aria-hidden="true"></canvas><div class="sx-grid-bg" aria-hidden="true"></div>
 <div class="wrap sx-hero-grid">
@@ -68,7 +72,7 @@ body = f'''<div id="signal" class="sx" data-fund="{f}" data-updated="{B["updated
 <h1><span class="sx-shine">Gold Market</span> Signal</h1>
 <p class="sx-lede">Read the gold market the way a professional desk does. Live technical analysis of the price, combined with a market brief from our analysis desk that tracks interest rates, the dollar, central banks, economic data and the news, all turned into one clear reading.</p>
 <div class="sx-chips">
-<div class="sx-chip"><span>Spot gold</span><b id="sg-price" class="sx-num">…</b><em id="sg-chg"></em></div>
+<div class="sx-chip"><span>Spot gold</span><b id="sg-price" class="sx-num">{_sg_ref}</b><em id="sg-chg">{_sg_day}</em></div>
 <div class="sx-chip"><span>Technical</span><b id="sg-tech-l">…</b><em id="sg-tech-s"></em></div>
 <div class="sx-chip"><span>Fundamental</span><b>{band_label(f)}</b><em>{f:+.2f}</em></div>
 </div>

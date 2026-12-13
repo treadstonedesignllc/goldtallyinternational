@@ -1,4 +1,5 @@
-_m916 = "".join(f'<a class="mk" href="{{CURBASE}}{_c.lower()}/{{CURSUFFIX}}"><span class="mk-h"><b>{_c}</b><small>{_n}</small></span><span class="mk-v">…<small>24K per gram</small></span><span class="mk-s">22K …</span></a>' for _c, _n in (("INR", "India"), ("AED", "United Arab Emirates"), ("MYR", "Malaysia"), ("SGD", "Singapore")))
+from registry import ref_mk
+_m916 = "".join(f'<a class="mk" href="{{CURBASE}}{_c.lower()}/{{CURSUFFIX}}">{ref_mk(_c, _n, 22)}</a>' for _c, _n in (("INR", "India"), ("AED", "United Arab Emirates"), ("MYR", "Malaysia"), ("SGD", "Singapore")))
 _m916 = f'<div class="markets" data-markets="INR,AED,MYR,SGD" data-base="{{CURBASE}}" data-suffix="{{CURSUFFIX}}" style="margin:18px 0">{_m916}</div>'
 _r916 = [[f"{_w} g", f"{_w * 0.9167:.3f} g", money(melt(_w, 22)), money(melt(_w, 22, "INR"), "INR", 0), money(melt(_w, 22, "AED"), "AED")] for _w in (1, 5, 10, 20, 50)]
 

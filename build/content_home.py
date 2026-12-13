@@ -2,7 +2,7 @@
 Everything else (prices, other tools, guides) supports them further down the page."""
 import json, os, datetime
 from html import escape as e
-from registry import page, DOMAIN, BRAND, COMPANY, COMPANY_URL, TOOLS, ORG_ID, SITE_ID, org_node, REF, ref_stamp, ref_karat_g, money_ref, OZT_G, TOLA_G
+from registry import page, DOMAIN, BRAND, COMPANY, COMPANY_URL, TOOLS, ORG_ID, SITE_ID, org_node, REF, ref_mk, ref_stamp, ref_karat_g, money_ref, OZT_G, TOLA_G
 import ui
 from figs import melt
 from content_guides import card, newest
@@ -103,6 +103,9 @@ def today_strip():
 </div></section>'''
 
 
+# Spot chip: the dated reference price in the HTML instead of "…" (A34, 13 Dec); signal.js replaces both with live figures.
+_sg_ref = f"${REF['oz']:,.2f}" if REF else "…"
+_sg_day = ("reported " + REF["updated"].strftime("%d %b").lstrip("0")) if REF else ""
 body = f'''<div class="home2">
 {today_strip()}
 <section class="h2-hero"><canvas id="sx-flow" aria-hidden="true"></canvas><div class="sx-grid-bg" aria-hidden="true"></div>
@@ -151,7 +154,7 @@ body = f'''<div class="home2">
 <svg class="sx-needle-svg" viewBox="0 0 300 300" aria-hidden="true"><g id="sg-needle" class="sx-needle"><path d="M146 150 L150 44 L154 150 Z"/><circle cx="150" cy="150" r="8"/></g></svg>
 <div class="sx-center"><span class="sx-cl">Overall</span><b id="sg-score" class="sx-num">0.00</b><strong id="sg-label">{band_label(f)}</strong><span id="sg-conf" class="sx-conf">Calculating</span></div>
 <span class="sx-end sx-end-l">Bearish</span><span class="sx-end sx-end-r">Bullish</span><div class="sx-status" id="sg-status">Connecting to live data</div></div>
-<div class="sx-chips h2-chips"><div class="sx-chip"><span>Spot gold</span><b id="sg-price" class="sx-num">…</b><em id="sg-chg"></em></div><div class="sx-chip"><span>Technical</span><b id="sg-tech-l">…</b><em id="sg-tech-s"></em></div><div class="sx-chip"><span>Fundamental</span><b>{band_label(f)}</b><em>{f:+.2f}</em></div></div>
+<div class="sx-chips h2-chips"><div class="sx-chip"><span>Spot gold</span><b id="sg-price" class="sx-num">{_sg_ref}</b><em id="sg-chg">{_sg_day}</em></div><div class="sx-chip"><span>Technical</span><b id="sg-tech-l">…</b><em id="sg-tech-s"></em></div><div class="sx-chip"><span>Fundamental</span><b>{band_label(f)}</b><em>{f:+.2f}</em></div></div>
 </div>
 <div class="rv" style="--d:120ms"><p class="h2-num">02</p><p class="sx-eye">Gold Market Signal</p>
 <h2>The gold market, read for you. Four times a day.</h2>
@@ -165,7 +168,7 @@ body = f'''<div class="home2">
 
 <section class="h2-sec h2-prices"><div class="wrap">
 <div class="sec-head"><div><p class="sx-eye sx-eye-d">Live prices</p><h2>Gold price in your currency</h2><p>24K and 22K per gram in the markets our readers ask about most.</p></div><a class="btn btn-line" href="/gold-price/">All 36 currencies</a></div>
-<div class="markets" data-markets="{",".join(c for _, c, _ in POP)}" data-base="{{CURBASE}}" data-suffix="{{CURSUFFIX}}">{"".join(f'<a class="mk" href="{h}"><span class="mk-h"><b>{c}</b><small>{n}</small></span><span class="mk-v">…<small>24K per gram</small></span><span class="mk-s">22K …</span></a>' for h, c, n in POP)}</div>
+<div class="markets" data-markets="{",".join(c for _, c, _ in POP)}" data-base="{{CURBASE}}" data-suffix="{{CURSUFFIX}}">{"".join(f'<a class="mk" href="{h}">{ref_mk(c, n)}</a>' for h, c, n in POP)}</div>
 </div></section>
 
 <section class="h2-sec h2-more"><div class="wrap">
