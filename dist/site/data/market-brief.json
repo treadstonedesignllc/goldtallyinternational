@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-13T00:16:00Z",
-  "price_note": "Gold markets are closed for the weekend and reopen on Sunday evening US time; spot gold was last trading at $3,727.10 an ounce at 5:02 p.m. ET on Friday 11 December, up $44.90 or 1.22% on the day, Kitco reported.",
+  "updated": "2026-12-13T06:15:00Z",
+  "price_note": "Gold markets are closed for the weekend and reopen on Sunday evening US time; spot gold was last trading at $3,727.10 an ounce at 5:02 p.m. ET on Friday 11 December, up $44.90 or 1.22% on the day and down nearly 2% on the week, Kitco reported.",
   "fundamental": {
     "score": -0.73,
     "confidence": "Medium"
   },
-  "headline": "Gold ends the week at $3,727 as markets wait for US producer prices and three central bank decisions",
-  "summary": "Spot gold ended Friday at $3,727.10 an ounce, up 1.22% on the day, as the dollar and Treasury yields eased and oil fell to its lowest since August, Kitco reported. The Fed's rise to 4.00% to 4.25% on 9 December and projections of about half a point of further rises in 2027 remain the main weight on gold, with the dollar index still above 105. US consumer prices fell 0.1% in November and were 3.7% higher than a year earlier, the Bureau of Labor Statistics said, while new mine strikes on tankers in the Strait of Hormuz keep conflict risk in the market. Next week brings US producer prices on Tuesday, retail sales on Wednesday and rate decisions from the Bank of England, the ECB and the Bank of Japan. Bearish weight is 7 and bullish weight 3 out of 11, a reading of -0.73 with medium confidence.",
+  "headline": "Gold rests at $3,727 for the weekend as a central bank week and US producer prices approach",
+  "summary": "Spot gold ended Friday at $3,727.10 an ounce, up 1.22% on the day but down nearly 2% on the week, as the dollar, Treasury yields and oil eased, Kitco reported. The Fed's rise to 4.00% to 4.25% on 9 December and projections of further rises in 2027 remain the main weight on gold, and all 70 economists in a Reuters poll expect the Bank of Japan to raise its rate to 1.5% at its 17 to 18 December meeting, FXStreet reported. Conflict risk stays in the market: the IRGC says a supertanker struck a mine in the Strait of Hormuz on Friday night, and Axios reported that the IRGC rejected a US proposal for a 72-hour halt to attacks on ships, which Iran's Foreign Ministry said was never discussed, Iran International reported. Next week brings US producer prices on Tuesday, retail sales on Wednesday and rate decisions from the Bank of England, the ECB and the Bank of Japan. Bearish weight is 7 and bullish weight 3 out of 11, a reading of -0.73 with medium confidence.",
   "factors": [
     {
       "name": "US interest rates",
@@ -72,7 +72,7 @@
       "name": "Iran and the Strait of Hormuz",
       "direction": "neutral",
       "weight": 1,
-      "detail": "The IRGC said a supertanker carrying more than two million barrels struck a sea mine, exploded and caught fire in the southern Strait of Hormuz on Friday night, Dawn reported, and Iran announced its second nationwide shutdown in four days over fuel shortages, Iran International reported. Continued conflict supports safe asset demand, while the hopes of de-escalation seen on Friday reduce it.",
+      "detail": "The IRGC said a supertanker carrying more than two million barrels struck a sea mine and caught fire in the southern Strait of Hormuz on Friday night, Dawn reported. Axios reported that the IRGC rejected a US proposal, passed through the UAE, to trade medicine and gasoline deliveries for a 72-hour halt to attacks on ships, while Iran's Foreign Ministry said no such talks took place, Iran International reported. Continued conflict supports safe asset demand, while the hopes of de-escalation seen in Friday's oil fall reduce it.",
       "source": {
         "title": "Dawn: Supertanker with 2m-barrel oil explodes in Hormuz",
         "url": "https://www.dawn.com/news/2050884/supertanker-with-2m-barrel-oil-explodes-in-hormuz"
@@ -87,6 +87,22 @@
       "url": "https://www.dawn.com/news/2050884/supertanker-with-2m-barrel-oil-explodes-in-hormuz",
       "impact": "bullish",
       "why": "New shipping incidents in the Strait of Hormuz keep the conflict risk that supports safe asset demand."
+    },
+    {
+      "date": "2026-12-12",
+      "title": "IRGC rejects a US proposal for a 72-hour halt to attacks on ships in Hormuz, Axios reports; Iran denies any talks",
+      "source": "Iran International",
+      "url": "https://www.iranintl.com/en/liveblog/202612126297",
+      "impact": "bullish",
+      "why": "No sign of a ceasefire keeps the conflict risk that supports safe asset demand."
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Kitco survey: 6 of 14 Wall Street analysts bullish on gold for next week, 3 bearish and 5 neutral, after the hawkish Fed",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-11/wall-street-still-split-golds-near-term-trajectory-after-hawkish-fed-main",
+      "impact": "neutral",
+      "why": "A split view among analysts shows no settled market consensus after the Fed decision."
     },
     {
       "date": "2026-12-11",
@@ -105,14 +121,6 @@
       "why": "Cheaper oil eases inflation pressure, which reduces one reason for further Fed rate rises."
     },
     {
-      "date": "2026-12-11",
-      "title": "Markets price an 80% chance of a Bank of Japan rise on Friday and a near certain ECB rise, with about 80% odds of a Fed rise in January",
-      "source": "FXStreet",
-      "url": "https://www.fxstreet.com/analysis/week-ahead-boe-ecb-and-boj-take-the-spotlight-after-fed-hike-202612110905",
-      "impact": "bearish",
-      "why": "Expected rate rises at home and abroad add to the cost of holding gold, which pays no interest."
-    },
-    {
       "date": "2026-12-10",
       "title": "US consumer prices fall 0.1% in November as gasoline drops 8.6%, leaving annual inflation at 3.7%",
       "source": "Bureau of Labor Statistics",
@@ -122,27 +130,19 @@
     },
     {
       "date": "2026-12-09",
+      "title": "Reuters poll: all 70 economists expect the Bank of Japan to raise its rate to 1.5% at its 17 to 18 December meeting",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/news/boj-to-raise-rates-by-a-quarter-point-in-december-reuters-poll-202612092334",
+      "impact": "bearish",
+      "why": "Rate rises abroad add to the global rise in the cost of holding gold, which pays no interest."
+    },
+    {
+      "date": "2026-12-09",
       "title": "Fed raises rates to 4.00% to 4.25% and projects about half a point of further rises in 2027",
       "source": "Kitco",
       "url": "https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation",
       "impact": "bearish",
       "why": "Expected rate rises raise the cost of holding gold, which pays no interest."
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Global gold ETFs lose $1.6 billion in November, ending four months of inflows",
-      "source": "World Gold Council",
-      "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12",
-      "impact": "bearish",
-      "why": "ETF selling reduces investment demand for gold."
-    },
-    {
-      "date": "2026-12-08",
-      "title": "China's central bank adds gold for a 25th month, lifting holdings to 78.94 million ounces",
-      "source": "Reuters",
-      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_AZN4TYOOA:0-china-s-central-bank-adds-to-gold-reserves-for-25th-consecutive-month/",
-      "impact": "bullish",
-      "why": "Central bank purchases are a steady source of demand for gold."
     }
   ],
   "calendar": [
@@ -185,7 +185,7 @@
       "when": "2026-12-18T00:00:00Z",
       "event": "Bank of Japan monetary policy decision (meeting on 17 and 18 December; announcement time not fixed)",
       "country": "JP",
-      "why": "Markets priced an 80% chance of a Japanese rate rise, FXStreet reported; a rise moves the yen and the dollar and adds to the global rise in the cost of holding gold.",
+      "why": "All 70 economists in a Reuters poll expect a rise to 1.5%, FXStreet reported; a rise moves the yen and the dollar and adds to the global rise in the cost of holding gold.",
       "source": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
     },
     {
@@ -199,8 +199,8 @@
   "watch": [
     "US producer prices for November at 13:30 GMT on Tuesday 15 December, after November consumer prices fell 0.1% on the month.",
     "US retail sales for November at 13:30 GMT on Wednesday 16 December.",
-    "Rate decisions from the Bank of England and the ECB on Thursday 17 December, and from the Bank of Japan at the end of its 17 to 18 December meeting.",
-    "Whether mine strikes on tankers in the Strait of Hormuz reverse Friday's drop in oil prices when markets reopen.",
+    "Rate decisions from the Bank of England and the ECB on Thursday 17 December, and from the Bank of Japan at the end of its 17 to 18 December meeting, where a rise to 1.5% is widely expected.",
+    "Whether new mine strikes on tankers in the Strait of Hormuz reverse Friday's drop in oil prices when markets reopen on Sunday evening.",
     "Whether the dollar index, which reached a 21-month high on Thursday, holds above 105."
   ],
   "history": [
@@ -310,6 +310,10 @@
     },
     {
       "updated": "2026-12-13T00:16:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-13T06:15:00Z",
       "fundamental": -0.73
     }
   ]
