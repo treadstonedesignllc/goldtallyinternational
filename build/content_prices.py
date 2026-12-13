@@ -351,12 +351,14 @@ CUR_PAGES += [
       "10K, 14K and 18K are common in jewellery.",
       "Compare offers as a share of melt value and ask for a written receipt."],
      [("How much gold is in a Centenario?", "37.5 grams of fine gold, about 1.2057 troy ounces.")]),
-    ("brl", "BRL", "Brazilian reais", "Gold price in Brazil today (BRL)", "Gold price in Brazil today",
-     "Gold per gram in Brazilian reais for 24K and 18K, with history.",
-     ["18K (ouro 18k, 750) is the standard for jewellery in Brazil.",
-      "Investment gold is traded as a financial asset on the B3 exchange as well as sold in bars by dealers.",
-      "When selling, ask buyers for their price per gram for 18K and compare it with the melt value."],
-     [("What is ouro 18k?", "18 karat gold, 75% pure, the standard for Brazilian jewellery.")]),
+    ("brl", "BRL", "Brazilian reais", "Gold Price Today in Brazil: 24K and 18K per Gram in BRL", "Gold price today in Brazil: 24K and 18K (ouro 750) per gram in reais",
+     "Gold per gram, ounce and kilo in Brazilian reais, from 24K to 9K, with history.",
+     ["<strong>In Brazil, gold bought as an investment through the financial system is a financial asset (ouro ativo financeiro)</strong>: Lei 7.766/1989 treats gold of any purity as a financial asset when it is traded for the financial market through institutions of the Sistema Financeiro Nacional, in the form the Banco Central do Brasil authorises. Such gold pays only IOF, which the law sets at 1%, charged once, on the first acquisition by an authorised institution (<a href='https://www.planalto.gov.br/ccivil_03/leis/l7766.htm' rel='noopener' target='_blank'>Lei 7.766/1989</a>, articles 1, 4, 8 and 10). Confirm the current rate with the Receita Federal.",
+      "<strong>B3 no longer trades physical gold.</strong> The last trading day of ouro ativo financeiro on B3 was 28 March 2024; remaining 250 g bars were sold at a special auction on 8 April 2024 (<a href='https://www.b3.com.br/data/files/C4/10/0D/7A/3191E810D3F44BD8DC0D8AA8/OC%20030-2024-PRE%20Descontinuacao%20dos%20Contratos%20de%20Ouro%20Ativo%20Financeiro%20na%20B3%20%E2%80%93%20Prorrogacao%20do%20Periodo%20de%20Negociacao%20(PT).pdf' rel='noopener' target='_blank'>B3 Ofício Circular 030/2024-PRE</a>). B3 now lists a cash-settled gold future (ticker GLD) of one ounce of 995 gold, quoted in US dollars per ounce and settled against the LBMA Gold Price PM (<a href='https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/commodities/ficha-do-produto-8AA8D0CC982C97FE01982D320A3A5A93.htm' rel='noopener' target='_blank'>B3 product sheet</a>). A future gives price exposure, not gold you can collect.",
+      "Ouro 18k is 750 thousandths gold (75%), so a gram of it holds 0.75 g of pure gold. The board above shows the gold value only: the world price converted to reais, before the dealer's margin and making charges. When you sell, a buyer pays below it to cover testing, refining and margin, so compare each offer per gram with the 18K row; <a href='/guides/how-to-get-the-best-price-selling-gold-jewellery/'>how to get the best price selling gold jewellery</a> shows the steps."],
+     [("What is ouro 18k?", "18 karat gold: 750 thousandths, or 75% pure gold. Its gold value per gram is 75% of the 24K price per gram."),
+      ("Can I still buy gold on B3?", "Not physical gold. B3 ended trading of ouro ativo financeiro on 28 March 2024. It lists a cash-settled gold future (GLD) quoted in US dollars per ounce, which pays the price difference in money and delivers no gold."),
+      ("Is there tax on investment gold in Brazil?", "Gold traded as a financial asset under Lei 7.766/1989 pays IOF, which the law sets at 1%, once, on the first acquisition by an authorised institution. Confirm the current rate and any tax on gains with the Receita Federal.")]),
 ]
 
 
@@ -830,7 +832,7 @@ EXTRA = {"usd": _usd_block, "bdt": _bajus_block, "inr": lambda: _national_block(
 
 UNITS = {"bdt": "gram and vori", "inr": "gram and 10 grams", "pkr": "tola and 10 grams", "npr": "tola and 10 grams",
          "lkr": "gram and sovereign (pawn)", "aed": "gram and tola", "sar": "gram", "hkd": "gram and tael", "thb": "gram and baht weight", "php": "gram", "idr": "gram",
-         "usd": "ounce and gram", "cad": "gram and ounce", "aud": "gram and ounce", "gbp": "gram and ounce", "try": "gram and ounce", "nok": "gram and ounce", "sek": "gram and ounce", "eur": "gram and ounce"}
+         "usd": "ounce and gram", "cad": "gram and ounce", "aud": "gram and ounce", "gbp": "gram and ounce", "try": "gram and ounce", "nok": "gram and ounce", "sek": "gram and ounce", "eur": "gram and ounce", "brl": "gram and ounce"}
 
 
 NAT_DESC = {
@@ -857,6 +859,7 @@ NAT_DESC = {
     "jpy": "Gold price today in Japan per gram in yen for 24K (K24), 22K and 18K (K18), dated, with the price including 10% consumption tax and a price graph.",
     "mxn": "Gold price today in Mexico per gram in pesos for 24K, 18K, 14K and 10K, dated, with the gold value of a Centenario (37.5 g fine) and a price graph.",
     "sek": "Gold price today in Sweden per gram in kronor for 24K, 18K (750) and 14K (585), dated, with Swedish fineness stamps, VAT on gold and a price graph.",
+    "brl": "Gold price today in Brazil per gram in reais for 24K and 18K (ouro 750), dated, with gold as a financial asset, IOF and what B3 trades now.",
     "nok": "Gold price today in Norway per gram in kroner for 24K, 18K (750) and 14K (585), dated, with Norwegian gold stamps, 25% VAT rules and a price graph.",
     "eur": "Gold price today in euros per gram for 24K, 18K (750) and 14K (585), dated, with the EU VAT exemption for investment gold, fineness marks and a price graph.",
     "aed": "Gold rate in Dubai today: the dated Dubai Gold and Jewellery Group rate per gram and tola for 24K, 22K, 21K and 18K, with VAT, making charges and live price.",
@@ -1122,6 +1125,19 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
         faqs = [("What is the gold price per gram in South Africa today?",
                  f"At the last reported price ({d}), the gold value was {m(ref_karat_g(24))} per gram of 24K, {m(ref_karat_g(22))} of 22K, {m(ref_karat_g(18))} of 18ct, "
                  f"{m(ref_karat_g(14))} of 14ct and {m(ref_karat_g(9))} of 9ct, and {m(REF['oz'])} per troy ounce of pure gold. These are spot-based figures before VAT. Dealers sell above them and buy back below them. "
+                 "The board on this page shows the live figure.")] + faqs
+        fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
+    if slug == "brl" and ref_has("BRL"):
+        # Answer-first dated lede for "gold price today Brazil" per gram (A41, 13 Dec, 755 impressions at 9.7 with 0 clicks, queue row 67)
+        d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+        m = lambda v: money_ref(v, "BRL")
+        lede = (f"<strong>Gold price today in Brazil: at the last reported price ({d}), 24K gold was {m(ref_karat_g(24))} per gram, "
+                f"18K (ouro 750) {m(ref_karat_g(18))} and one troy ounce of pure gold {m(REF['oz'])}, the gold value in reais before the dealer's margin.</strong> "
+                "The board below updates live with the time of each price, for 24K to 9K and per ounce and kilo. Weigh a piece, find its karat and multiply to check any quote. "
+                "For the same karats in other currencies see the <a href='/gold-price/18k/'>18K gold price</a> and the <a href='/gold-price/24k/'>24K gold price</a>.")
+        faqs = [("What is the gold price per gram in Brazil today?",
+                 f"At the last reported price ({d}), the gold value was {m(ref_karat_g(24))} per gram of 24K, {m(ref_karat_g(22))} of 22K, {m(ref_karat_g(18))} of 18K (750) "
+                 f"and {m(ref_karat_g(14))} of 14K (585). These are spot-based figures. Dealers sell above them and buy back below them. "
                  "The board on this page shows the live figure.")] + faqs
         fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     if slug == "sek" and ref_has("SEK"):
