@@ -24,3 +24,5 @@ Limits that stay: never delete a scheduled task (pause instead); never post on s
 
 ## Change 13 Dec: the robot user retry is finished
 The Search Console API works since 13 Dec (decision 46). Do not try to add gsc-reader in Users and permissions again; it is a verified owner through the Site Verification API. Check that ops/data/gsc/latest.json says status ok; use the browser only for things the API does not give (Pages report details, manual indexing requests).
+
+- ElevenLabs: open elevenlabs.io/app/subscription and note credits left. About 5,600 are used a day. Warn the owner when fewer than 25,000 remain (about 4 days).
