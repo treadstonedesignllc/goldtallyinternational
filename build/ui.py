@@ -285,6 +285,7 @@ def chart(fixed=None):
 <div class="pills" data-graphctl role="group" aria-label="Unit"><button type="button" data-unit="oz" aria-pressed="true">oz</button><button type="button" data-unit="g" aria-pressed="false">g</button></div></div></div>
 <div class="fig" data-chart{attr}><svg role="img" aria-label="Gold price history chart"></svg><div class="chart-tip" hidden></div></div>
 {recent_table(fixed)}
+<p class="muted small mb0">This chart covers up to five years. Key prices since 1971, each with its source, are in our <a href="/guides/gold-price-history-explained/">gold price history</a>.</p>
 </div>'''
 
 

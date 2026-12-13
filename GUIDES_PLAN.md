@@ -85,6 +85,7 @@ Ordered by worldwide search demand, fit and winnability. Keyword map and owner p
 - [ ] how-to-ship-gold-safely | "how to ship gold" | insured couriers, postal rules on precious metals, packaging, declarations | tools: My Gold Vault
 - [ ] how-to-keep-records-of-your-gold | "gold purchase records" | invoices, photos, valuations | tools: My Gold Vault
 - [ ] how-to-read-a-gold-price-chart | "gold price chart explained" | axes, time frames, candles, units and currencies (no forecasting) | tools: Gold price
+  Scope (A31 2026-12-13): owns "how to read a gold price chart" and "gold price chart explained" (axes, time frames, candles, log scale, units, currency effects). The live gold-price-history-explained keeps only its four-point checklist and will link here; this guide links to it for the actual prices and to /gold-price/usd/ for the live chart. No price figures or history tables here.
 - [ ] how-to-buy-gold-on-dhanteras-and-akshaya-tritiya | "Dhanteras gold buying" | festival demand, hallmark and bill checks, coin options, prices | tools: INR page, Jewellery Price
   Timing (A20 2026-12-09): seasonal. A20 moves it up in March 2027 for Akshaya Tritiya (about late April 2027, confirm).
 

@@ -946,7 +946,7 @@ TOPICS = [
     ("zakat", "Zakat and Islamic rules on gold", "Nisab, the 2.5% rate and worked examples, with the points where schools differ.",
      ["zakat-on-gold-explained"], r"zakat|nisab|islamic|halal|riba"),
     ("market", "How the gold price works", "Spot price, benchmarks, interest rates and the events that move the market.",
-     ["what-moves-the-gold-price", "gold-spot-price-explained"], r"spot-price|lbma|fed|interest|inflation|central-bank|history|moves|drivers|differ-by-country|track|alert|price-chart"),
+     ["what-moves-the-gold-price", "gold-spot-price-explained"], r"spot-price|lbma|fed|interest|inflation|central-bank|history|gold-price-20[0-9]{2}|price-by-year|moves|drivers|differ-by-country|track|alert|price-chart"),
     ("prices", "Gold prices by country and city", "How gold is priced where you live, with local units, taxes and the bodies that publish rates.",
      ["/gold-price/"], r"gold-rate-in|gold-price-in|price-explained|priced-in|cheaper-in"),
     ("travel", "Travelling with gold", "Customs allowances, declaring gold at the airport, tourist VAT refunds and moving abroad with gold.",
