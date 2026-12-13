@@ -1,0 +1,28 @@
+{
+  "id": "sample-38",
+  "series": "tally",
+  "title": "These bacteria make solid gold to stay alive",
+  "caption": "Some bacteria make solid gold, and they do it to stay alive.\n\nGold dissolved in water is toxic to many bacteria. On gold nuggets, scientists found thin films of microbes, including one called Delftia acidovorans. It releases a molecule named delftibactin that turns dissolved gold into tiny solid gold particles outside its cell, so the poison never gets in. In 2013, researchers at McMaster University in Canada showed it in the lab: the colonies grew dark haloes of gold nanoparticles. Another nugget microbe, Cupriavidus metallidurans, does the opposite and stores the gold as particles inside its cells. For these microbes, making gold is not about riches. It is self defence.\n\nFollow for a new gold story every day.",
+  "hashtags": [
+    "#gold",
+    "#bacteria",
+    "#microbiology",
+    "#microbes",
+    "#science"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-gold-bacteria",
+  "slot_utc": "2026-12-13T12:00Z",
+  "sources": [
+    "Johnston C. W. et al. (McMaster University), Gold biomineralization by a metallophore from a gold-associated microbe, Nature Chemical Biology 9(4):241-243, 2013 (epub 3 Feb 2013): the gold resident bacterium Delftia acidovorans produces a secondary metabolite that protects from soluble gold through the generation of solid gold forms. https://pubmed.ncbi.nlm.nih.gov/23377039/ and https://www.nature.com/articles/nchembio.1179",
+    "Scientific American (Ewen Callaway, reprinted from Nature), Bacteria Found to Thrive on Gold, 3 Feb 2013: Cupriavidus metallidurans lives in biofilms on gold nuggets and accumulates gold nanoparticles inside its cells; some biofilms also contained Delftia acidovorans, which creates gold particles outside its cell wall; colonies surrounded by dark haloes of gold nanoparticles. https://www.scientificamerican.com/article/bacteria-found-to-thrive-on-gold/",
+    "Physics Today, Bacteria extracts gold from solution, 4 Feb 2013: gold dissolved in solution is toxic to many species of bacteria; the chemical was dubbed delftibactin; the bacterium deposits the gold externally. https://physicstoday.aip.org/news/bacteria-extracts-gold-from-solution",
+    "CBS News (Bailey Johnson), Gold-digging bacteria could be high-tech miners, 4 Feb 2013: researchers named the chemical delftibactin; dark halos of gold nanoparticles surrounded the bacteria. https://www.cbsnews.com/news/gold-digging-bacteria-could-be-high-tech-miners"
+  ],
+  "sfx_events": 45,
+  "video": "samples-38.mp4",
+  "cover": "samples-38-cover.jpg",
+  "duration": 53.59,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
