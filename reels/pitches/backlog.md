@@ -49,7 +49,7 @@ Builders and A36: take the highest unused pitch, mark it `USED <date> slot <N>` 
 - Visuals: a stone room filling with golden objects to a line drawn high on the wall; objects pouring into a furnace and coming out as plain bars on "melted".
 - Note: sources disagree on room size and the execution date (26 July vs 29 August 1533); say "1533" only.
 
-### 7. The stool nobody may sit on (added 2026-12-11)
+### 7. The stool nobody may sit on (added 2026-12-11) DRAFTED reels/drafts/2026-12-14-golden-stool.json
 - Hook: Ghana's most sacred gold seat has never been sat on.
 - Learns: By Asante tradition the Golden Stool descended from the sky to Osei Tutu I, called down by the priest Okomfo Anokye. It holds the spirit of the nation, may not touch the ground, and nobody sits on it.
 - Twist: In 1900 a British governor, Frederick Hodgson, demanded to sit on it. The demand set off the War of the Golden Stool, led by Queen Mother Yaa Asantewaa.

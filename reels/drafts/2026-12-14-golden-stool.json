@@ -1,0 +1,112 @@
+{
+ "id": "draft-2026-12-14-golden-stool",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "music": "cinematic",
+ "title": "Nobody has sat on this gold stool in over 300 years",
+ "lesson": "The Golden Stool (Sika Dwa Kofi) of the Asante people of Ghana is believed to hold the spirit of the nation. By tradition it came down from the sky in the late 1600s, called by the priest Okomfo Anokye, onto the lap of the first king, Osei Tutu. It may never touch the ground and nobody sits on it. In 1900 the British governor Frederick Hodgson demanded to sit on it; the War of the Golden Stool followed, led by Queen Mother Yaa Asantewaa, and the British never captured the stool.",
+ "surprise": "The British won the 1900 war but never captured the stool. When workers found it by chance in 1921 they took its gold ornaments, and the rest was wood: the gold was never what made it sacred.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "temple",
+   "camera": "punch",
+   "title": "A golden stool. Nobody sits on it.",
+   "highlight": ["golden", "Nobody"],
+   "characters": [
+    {"who": "tally", "pos": "right", "expr": "surprised", "pose": "point"}
+   ],
+   "visual_note": "A golden stool with a curved seat glows on a woven cloth, lower left of frame, away from Tally. On 'nobody' a soft halo rings it. No one near it.",
+   "say": "A stool covered in gold. For over 300 years, nobody has sat on it."
+  },
+  {
+   "type": "story",
+   "setting": "temple",
+   "characters": [
+    {"who": "tally", "pos": "center", "expr": "thinking", "pose": "think", "emote": "question"}
+   ],
+   "bubble": {"who": "tally"},
+   "say": "Not even a king. Why not? Let's go to Ghana."
+  },
+  {
+   "type": "statement",
+   "kicker": "Asante Kingdom, late 1600s",
+   "text": "Called down from the sky, onto the first king's lap.",
+   "highlight": ["sky,", "king's"],
+   "source": "PBS Wonders of the African World; BlackPast",
+   "with": {"who": "tally", "expr": "happy", "pose": "explain"},
+   "visual_note": "New visual: white clouds part and the golden stool floats down slowly on 'sky', settling on a cloth on 'lap'. Calm, respectful, no comedy.",
+   "say": "Asante tradition says a priest called it down from the sky in the late 1600s. It landed on the lap of the first king, Osei Tutu."
+  },
+  {
+   "type": "statement",
+   "kicker": "Sika Dwa Kofi, the Golden Stool",
+   "text": "It holds the spirit of the whole nation.",
+   "highlight": ["spirit"],
+   "source": "Wikipedia, Golden Stool; PBS",
+   "with": {"who": "tally", "expr": "confident", "pose": "explain"},
+   "visual_note": "New visual: three soft rows of figure outlines rise behind the stool on 'living', 'dead' and 'born', then fade.",
+   "say": "The Asante believe it holds the spirit of their nation. The living, the dead, and those not yet born."
+  },
+  {
+   "type": "statement",
+   "kicker": "The rules",
+   "text": "It never touches the ground. Nobody sits on it.",
+   "highlight": ["ground.", "Nobody"],
+   "source": "BlackPast; Wikipedia, Golden Stool",
+   "with": {"who": "tally", "expr": "neutral", "pose": "shrug"},
+   "visual_note": "New visual: the stool rests on its own blanket (shown, not spoken), a small gap of light under it on 'ground'; Tally takes one step back, hands open, on 'nobody'. No sitting jokes.",
+   "say": "So it never touches the ground. Even a new king is only lowered over it, never onto it."
+  },
+  {
+   "type": "statement",
+   "kicker": "Kumasi, 1900",
+   "text": "A British governor demanded to sit on it.",
+   "highlight": ["demanded"],
+   "riser": true,
+   "source": "Wikipedia, Golden Stool; BlackPast",
+   "with": {"who": "tally", "expr": "surprised", "pose": "point"},
+   "visual_note": "The year '1900' stamps in on 'demanded'. No person shown sitting; only an empty chair-shaped outline that cracks and fades.",
+   "say": "But in 1900, the British governor Frederick Hodgson demanded to sit on it."
+  },
+  {
+   "type": "statement",
+   "kicker": "The War of the Golden Stool",
+   "text": "Queen Mother Yaa Asantewaa led the fight.",
+   "highlight": ["Yaa", "Asantewaa"],
+   "source": "BlackPast, Yaa Asantewaa; Wikipedia, War of the Golden Stool",
+   "with": {"who": "tally", "expr": "confident", "pose": "point"},
+   "visual_note": "New visual: a dense forest closes around the stool on 'hidden' so it disappears; a 'never captured' stamp lands on 'never'. No violence on screen.",
+   "say": "Queen Mother Yaa Asantewaa led a war to protect it. The British won, but never captured the stool. It stayed hidden."
+  },
+  {
+   "type": "story",
+   "setting": "temple",
+   "characters": [
+    {"who": "tally", "pos": "center", "expr": "thinking", "pose": "explain", "emote": "idea"}
+   ],
+   "bubble": {"who": "tally"},
+   "shake": true,
+   "visual_note": "New visual: in 1921 workers' shovels uncover it; gold ornaments lift away on 'took', leaving plain carved wood on 'wood'.",
+   "say": "Here's the twist. In 1921, workers found it by chance and took its gold ornaments. Underneath was wood."
+  },
+  {
+   "type": "end",
+   "line": "The spirit was the treasure",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {"who": "tally", "expr": "happy", "pose": "wave"},
+   "say": "The gold was never what made it sacred. It still crowns Asante kings. I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "A stool covered in gold. For over 300 years, nobody has sat on it.\n\nThe Golden Stool, Sika Dwa Kofi, is the most sacred object of the Asante people of Ghana. Asante tradition says the priest Okomfo Anokye called it down from the sky in the late 1600s, onto the lap of the first king, Osei Tutu. It is believed to hold the spirit of the nation, the living, the dead and those not yet born, so it never touches the ground and nobody sits on it. In 1900 the British governor Frederick Hodgson demanded to sit on it. The War of the Golden Stool followed, led by Queen Mother Yaa Asantewaa. The British won the war but never captured the stool, which stayed hidden. In 1921 workers found it by chance and took its gold ornaments; the rest was wood. It is still used to crown the Asantehene today.\n\nFollow for a new gold story every day.",
+ "hashtags": ["#gold", "#goldenstool", "#asante", "#ghana", "#africanhistory"],
+ "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-golden-stool",
+ "sources": [
+  "Wikipedia, Golden Stool: Okomfo Anokye 'caused the stool to descend from the sky and land on the lap of the first Asante king, Osei Tutu'; 'believed to house the spirit of the Asante nation, living, dead and yet to be born'; 'must never touch the ground; instead it is placed on a blanket'; a new king is 'raised and lowered over the stool without touching it'; 46 cm high, surface inlaid with gold, hung with bells; 'In 1900, Sir Frederick Hodgson, the Governor of the Gold Coast, demanded to be allowed to sit on the Golden Stool'; 'In 1921, African road workers discovered the stool and stripped some of the gold ornaments'; used in the 1935 crowning of Prempeh II. https://en.wikipedia.org/wiki/Golden_Stool",
+  "BlackPast, The Golden Stool (17th c.): descended from the sky, conjured by Okomfo Anokye; 'houses the soul of the Ashanti nation'; 'never allowed to touch the ground and was considered so sacred that no one was allowed to sit on it'; Hodgson demanded to sit on it; war led by Yaa Asantewaa, Queen Mother, began 28 March 1900, ended after six months; British 'never captured the Golden Stool'; 'continues to be used in rituals crowning the Asantehene'. https://blackpast.org/gah/golden-stool-17th-c",
+  "Wikipedia, War of the Golden Stool: March to September 1900; 'the Golden Stool was never captured by the British'; 'hidden deep in the forests for the duration of the war'; labourers 'took the golden ornaments that adorned the stool and left the rest, which was of wood'. https://en.wikipedia.org/wiki/War_of_the_Golden_Stool",
+  "BlackPast, Yaa Asantewaa: Queen Mother of Ejisu, 'Gatekeeper of the Golden Stool', led the 1900 war; exiled to the Seychelles, died 1921. https://www.blackpast.org/global-african-history/yaa-asantewaa-mid-1800s-1921/",
+  "PBS, Wonders of the African World, Ashanti Golden Stool: 'descended from heaven in a cloud of white dust and landed in the lap of the first Ashanti king, Osei Tutu, in the late 1600s'; holds the sunsum (soul) of the Ashanti people; today housed in the Asante royal palace in Kumasi. https://www.pbs.org/wonders/Episodes/Epi3/3_wond1a.htm"
+ ],
+ "notes": "Pitch 7 (A13). All five sources opened this run (search first, then open). Respect note kept: Tally explains, no jokes about sitting, no violence on screen. Conflicts: material (BlackPast 'made of gold'; both Wikipedia articles: gold-inlaid surface and ornaments, the rest wood), so the script says 'covered in gold' and uses the wood reveal from the War article and the 1921 Golden Stool article; discovery year 1921 (both Wikipedia pages) vs 1920 (BlackPast), so 1921 with two sources; workers called road workers, labourers or railroad builders, so 'workers'; BlackPast's Yaa Asantewaa page says Hodgson sat on it, the other three say he demanded to, so 'demanded'. Hodgson's reported words are flagged 'better source needed' on Wikipedia, so not quoted. 'Over 300 years': late 1600s to 2026; the stool was not sat on by kings, who are lowered over it. Casualty figures disagree and are left out. Exact year of arrival unknown, so 'late 1600s'. Hook scene: Tally at pos right, no bubble (A13 rule 13 Dec)."
+}
