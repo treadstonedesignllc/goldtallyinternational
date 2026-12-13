@@ -1,0 +1,30 @@
+{
+  "id": "sample-34",
+  "series": "tally",
+  "title": "The man who started the gold rush never got rich",
+  "caption": "This man started the California Gold Rush, and he never got rich.\n\nOn 24 January 1848, James Marshall was building a sawmill for John Sutter at Coloma, California, when he spotted flakes of gold in the water below it. Word spread fast: by the mid 1850s more than 300,000 newcomers had arrived. But the rush ran over the men who started it. Sutter's workers left to dig for gold and prospectors overran his land. Marshall kept searching for more gold with little success. California gave him a pension in 1872, cut it in half, and ended it in 1878. He died in 1885. In 1890 the state placed a huge statue of him on the hill above the discovery site, pointing to the place where he found the gold, and he is buried there.\n\nFollow for a new gold story every day.",
+  "hashtags": [
+    "#gold",
+    "#history",
+    "#goldrush",
+    "#california",
+    "#didyouknow",
+    "#goldfacts"
+  ],
+  "link": "https://www.goldtallyinternational.com/?utm_source=instagram&utm_medium=social&utm_campaign=tally-gold-rush-marshall",
+  "slot_utc": "2026-12-13T21:00Z",
+  "sources": [
+    "California State Parks, Marshall Gold Discovery State Historic Park brochure (rev. 2013): on January 24, 1848 James Marshall found gold flakes in the streambed (the tailrace of Sutter's mill) and sparked one of history's largest human migrations; Marshall spent years searching for more gold with little success; in 1872 the Legislature gave him a pension of $200 a month for two years, reduced by half for the next four years, ending in 1878; he died on August 10, 1885; in 1890 a monumental statue, California's first State Historic Monument, was placed on the hill overlooking the gold discovery site to mark his grave. https://www.parks.ca.gov/pages/484/files/MarshallGoldWebBrochure2013.pdf",
+    "California State Parks, Marshall Gold Discovery SHP page: the statue looks down on the river and points to the site of the gold discovery; the monument is the final resting place of James Marshall. https://parks.ca.gov/?page_id=484",
+    "California Office of Historic Preservation, Marshall Monument (No. 143): the figure is pointing to the place of discovery on the South Fork of the American River. https://ohp.parks.ca.gov/ListedResources/Detail/143",
+    "California Office of Historic Preservation, Gold Discovery Site (No. 530): the State erected the Marshall Monument overlooking this spot in 1890. https://ohp.parks.ca.gov/ListedResources/Detail/530",
+    "History.com, 8 things you may not know about the California Gold Rush: gold discovered at Sutter's Mill on January 24, 1848; within months most of Sutter's workers had abandoned him to search for gold while prospectors overran and destroyed much of his land; by the mid 1850s there were more than 300,000 new arrivals. https://www.history.com/articles/8-things-you-may-not-know-about-the-california-gold-rush"
+  ],
+  "sfx_events": 41,
+  "video": "samples-34.mp4",
+  "cover": "samples-34-cover.jpg",
+  "duration": 56.4,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
