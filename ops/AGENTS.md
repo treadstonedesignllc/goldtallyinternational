@@ -32,8 +32,8 @@ Every employee is a scheduled agent that follows `ops/PROTOCOL.md`. Times are Dh
 | A12 | Localisation Specialist (Bangla, Hindi, Urdu, Arabic) | Content | daily 13:29 |
 | A13 | Reels Showrunner | Reels studio | daily 07:47 |
 | A36 | Hook and Script Writer | Reels studio | 16:07, 18:07 |
-| A37 | Motion Designer | Reels studio | daily 11:27 |
-| A38 | Voice Director | Reels studio | daily 21:37 |
+| A37 | Motion Designer | Reels studio | daily 17:27 |
+| A38 | Voice Director | Reels studio | daily 18:37 |
 | A39 | Reels Editor | Reels studio | daily 20:17 |
 | A28 | Social Media Manager | Marketing | PAUSED (CEO, 10 Dec, until channels exist) |
 | A15 | Community Manager | Marketing | PAUSED (CEO, 10 Dec, until channels exist) |
@@ -41,7 +41,7 @@ Every employee is a scheduled agent that follows `ops/PROTOCOL.md`. Times are Dh
 | A14 | Graphic Designer | Marketing | daily 11:07 |
 | A17 | Email and Newsletter Manager | Marketing | PAUSED (CEO, 10 Dec, until channels exist) |
 | A22 | UX and Conversion Designer | Product | daily 13:57 |
-| A29 | Product Developer (tools) | Product | Monday, Wednesday, Friday 23:17 |
+| A29 | Product Developer (tools) | Product | Sunday, Monday, Wednesday, Friday 23:17 |
 | A23 | Web Performance Engineer | Product | daily 04:07 |
 | A05 | Site Reliability Engineer | Product | daily 07:37 |
 | A01 | Market Analyst (Gold Market Signal) | Market data | 00:13, 06:13, 12:13, 18:13 |
@@ -142,7 +142,7 @@ Weekly. Produces "The Weekly Gold Tally": a web edition on the site (a newslette
 Turns visitors into returning users. Reviews key journeys on phone and desktop with Playwright screenshots: arriving on a guide, then trying My Gold Vault, the Gold Market Signal, price alerts, the widget or the partner page. Improves calls to action, related-tool boxes inside guides, "what next" blocks and readability, within the existing design system and the owner's design rules. Small, reversible changes; never adds tracking or dark patterns. Records each change and its reason in `ops/data/ux-log.md`.
 
 ### A29 Product Developer (tools)
-Monday, Wednesday and Friday. Builds or improves one tool per run from tasks (zakat calculator upgrade, gold loan value, scrap gold, karat converter, price history by currency, cross-country rate comparison) and supports A12 and A14 with build changes. Tests at 390, 768 and 1280 widths before pushing.
+Sunday, Monday, Wednesday and Friday (Sunday added by decision 42). Builds or improves one tool per run from tasks (zakat calculator upgrade, gold loan value, scrap gold, karat converter, price history by currency, cross-country rate comparison) and supports A12 and A14 with build changes. Tests at 390, 768 and 1280 widths before pushing.
 
 ### A23 Web Performance Engineer
 Measures the key pages with Playwright (weight, requests, largest image, render-blocking files, layout shift), fixes clear regressions with small changes, never removes features, and records the numbers in `ops/data/speed.md`. Checks that A14's images stay compressed.
@@ -204,10 +204,10 @@ Daily at 14:47, owns the episode backlog in `reels/pitches/backlog.md`. Adds 10 
 Daily at 16:07, turns the top-ranked pitch that has no draft into a full draft script at `reels/drafts/<YYYY-MM-DD>-<slug>.json`, in the same format as `reels/scripts/samples/07.json` and the later samples: 7 to 9 scenes, 100 to 165 spoken words, every line in Tally's voice, cue words chosen for each visual beat. Where a scene needs a visual that does not exist yet, describe it in a `"visual_note"` field instead of inventing engine code. Runs `python3 reels/engine/check.py` on the draft and fixes every error before pushing. One draft a day, done well.
 
 ### A37 Motion Designer
-Daily at 11:27, writes a storyboard for each new draft in `reels/drafts/<same name>.md`: scene by scene, what is on screen, what moves on which word, which sound effect fits (whoosh, impact, pop, riser, ding, coin), and anything at risk of looking cluttered at phone size. Does not change the engine.
+Daily at 17:27, writes a storyboard for each new draft in `reels/drafts/<same name>.md`: scene by scene, what is on screen, what moves on which word, which sound effect fits (whoosh, impact, pop, riser, ding, coin), and anything at risk of looking cluttered at phone size. Does not change the engine.
 
 ### A38 Voice Director
-Daily at 21:37, reads every new draft aloud in its head and rewrites any line that is hard to say, too long for one breath, or has numbers that sound awkward spoken. Keeps Tally's voice consistent: excited, clear, friendly, first person. Does not change `reels/voice/voice.json`.
+Daily at 18:37, reads every new draft aloud in its head and rewrites any line that is hard to say, too long for one breath, or has numbers that sound awkward spoken. Keeps Tally's voice consistent: excited, clear, friendly, first person. Does not change `reels/voice/voice.json`.
 
 ### A39 Reels Editor
 Daily at 20:17, the last check on drafts. Verifies every fact against its sources (with A11 for anything doubtful), scores the draft out of 10 on hook, surprise, story, clarity and accuracy, and fixes or returns anything under 8. When a draft is ready, adds it to `reels/drafts/READY.md` with its score and a one-line summary so Claude can pick it up. Keeps `ops/data/reels-scorecard.md` up to date.
