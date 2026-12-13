@@ -131,3 +131,33 @@ Notes:
 - Result: LCP down 400 to 520 ms on photo guides, weight down 44 to 121 KB gzip. Two busy photos (Dubai souk, zakat business stock) stay at 160 to 168 KB gzip; lower quality saved under 10 KB, so left as is.
 - Non-photo pages: no code change since the last run; LCP 30 to 270 ms higher than 11 Dec across the board including untouched pages, so it is machine load, not a regression. CLS all under 0.02.
 - Images: 0 files over 100 KB served to phones now; 23 of the 1200 px originals are over 100 KB (only 2x desktops and social cards load them). Live: CEO confirms.
+
+## 2026-12-13T22:13Z (build of 209 pages)
+
+| Page | FCP ms | LCP ms | CLS | Requests | KB raw | KB gzip | Largest image | Render-blocking | LCP element |
+|---|---|---|---|---|---|---|---|---|---|
+| / | 732 | 736 | 0.012 | 6 | 244 | 83 | logo.webp 20 KB | none | p.h2-today-n |
+| /my-gold/ | 728 | 744 | 0 | 7 | 288 | 96 | logo.webp 20 KB | none | p.lede |
+| /gold-market-signal/ | 768 | 768 | 0.016 | 6 | 244 | 83 | logo.webp 20 KB | none | p.sx-lede |
+| /gold-price/ | 736 | 736 | 0 | 5 | 220 | 75 | logo.webp 20 KB | none | h1 |
+| /gold-price/bdt/ | 736 | 736 | 0 | 5 | 225 | 75 | logo.webp 20 KB | none | p.lede |
+| /gold-price/22k/ | 732 | 732 | 0 | 5 | 216 | 75 | logo.webp 20 KB | none | p.lede |
+| /guides/ | 780 | 820 | 0.001 | 5 | 269 | 79 | logo.webp 20 KB | none | p.lede |
+| /tools/ | 712 | 712 | 0 | 5 | 202 | 69 | logo.webp 20 KB | none | p.lede |
+| /gold-market-report/ | 732 | 732 | 0 | 5 | 196 | 69 | logo.webp 20 KB | none | p.lede |
+| /gold-price/usd/ (click focus) | 720 | 736 | 0 | 5 | 233 | 79 | logo.webp 20 KB | none | p.lede |
+| /gold-price/brl/ (click focus, row 67) | 728 | 728 | 0 | 5 | 220 | 74 | logo.webp 20 KB | none | p.lede |
+| /gold-price/php/ (click focus) | 736 | 752 | 0 | 5 | 228 | 77 | logo.webp 20 KB | none | p.lede |
+| /silver-price/ (new, A29) | 708 | 768 | 0 | 5 | 212 | 72 | logo.webp 20 KB | none | p.lede |
+| /silver-price/inr/ (new, A29) | 784 | 784 | 0 | 5 | 207 | 71 | logo.webp 20 KB | none | p.lede |
+| /guides/how-to-buy-gold-in-brazil/ (new, no photo yet) | 772 | 780 | 0 | 5 | 217 | 74 | logo.webp 20 KB | none | p |
+| /guides/gold-facts-and-figures/ | 712 | 1324 | 0 | 6 | 247 | 109 | 800 px photo 36 KB | none | img |
+| /guides/how-to-buy-gold-in-dubai/ (replacement photo) | 724 | 1172 | 0 | 6 | 234 | 94 | 800 px photo 20 KB | none | img |
+| /guides/how-to-insure-gold/ (new, row 79) | 724 | 1168 | 0 | 6 | 230 | 92 | 800 px photo under 20 KB | none | img |
+
+Notes:
+- All 18 pages within budget; no regression, no code change this run. Non-photo pages back to 712 to 820 ms LCP (12 Dec's 770 to 990 ms was machine load, as noted).
+- New silver hub and silver INR page (A29) match the gold price templates: 5 requests, 71 to 72 KB gzip, CLS 0. Measured without live prices (xaus.com blocked).
+- Dubai guide: replacement photo cut the phone copy from 95 KB to 20 KB, LCP 1,816 to 1,172 ms, 168 to 94 KB gzip.
+- Images (A14): 106 guide photos, all 106 have an 800 px copy, none of the copies over 100 KB. 4 of the 1200 px originals are over 100 KB (largest 157 KB, clean-gold-coins-and-bars), loaded only by 2x desktops. 3 guides have no photo yet (Brazil has a query in image_queries.json). Largest /og/ preview 50 KB.
+- Live: CEO confirms.
