@@ -187,6 +187,7 @@ input[type=range]{width:100%;accent-color:var(--ink);height:28px}
 .tbl tr:last-child td,.tbl tr:last-child th{border-bottom:0}
 .tbl tr.on{background:#F6EBCF}
 .tbl a{font-weight:600}
+@media (max-width:600px){.tbl th,.tbl td{white-space:normal;padding:10px 10px}}
 .dark .tbl-wrap{background:#1C1A16;border-color:#2F2B24}.dark .tbl thead th{background:#24211B;color:#B9B09E}.dark .tbl th,.dark .tbl td{border-color:#2F2B24}.dark .tbl tr.on{background:#3a3220}
 
 /* chart */
