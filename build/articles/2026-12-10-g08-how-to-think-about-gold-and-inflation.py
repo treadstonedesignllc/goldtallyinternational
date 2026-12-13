@@ -41,7 +41,7 @@ guide("how-to-think-about-gold-and-inflation", "Is gold a hedge against inflatio
     ["Q4 2007 to Q2 2008", "US CPI above 4%", "Good returns", "World Gold Council, 2021"],
     ["August 2011 to August 2016", "Averaged 1.2% a year", "Down about 28% in dollars, about 33% after inflation", "LBMA Alchemist"],
 ], "Gold and inflation over selected periods, from the World Gold Council and LBMA")}
-<p>Two patterns stand out. First, the starting point matters a great deal. A buyer at the 1971 starting line saw gold far outpace inflation, while a buyer at the 1980 peak earned roughly the inflation rate over the following four decades, or a little less on one measure. Second, gold can fall sharply in a period of high inflation, as it did in the early 1980s.</p>
+<p>Two patterns stand out. First, the starting point matters a great deal. A buyer at the 1971 starting line saw gold far outpace inflation, while a buyer at the 1980 peak earned roughly the inflation rate over the following four decades, or a little less on one measure. Second, gold can fall sharply in a period of high inflation, as it did in the early 1980s. The dated prices behind both starting points, $35 an ounce until August 1971 and the $850 London fix of 21 January 1980, are in our <a href="/guides/gold-price-history-explained/">gold price history</a>.</p>
 <p>The WGC itself notes that since the early 1980s the only sustained period of US inflation above 4% in which gold also performed well ran from the fourth quarter of 2007 to the second quarter of 2008. Its 2021 report describes gold as a proven long term inflation hedge, but says its short term performance against inflation is less convincing.</p>
 
 <h2>Why the link with inflation is weak year to year</h2>

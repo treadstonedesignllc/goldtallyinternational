@@ -12,7 +12,7 @@ for _r in (84.0, 88.4, 92.0):
 guide("what-moves-the-gold-price", "What affects the price of gold? The main drivers", "What moves the gold price",
       "What affects the price of gold: interest rates and the Fed, the US dollar, central bank buying, ETF flows, crises, and local duty and currency, with examples.",
       "bill", 9, f'''
-<p><strong>The price of gold is set by supply and demand in the world market, and the forces that move that demand most are interest rates, the US dollar, central bank buying, investment flows and fear during crises.</strong> The price you pay locally then also moves with your currency and your country's duty and taxes. This guide explains each driver with a dated example from primary sources. It does not forecast prices.</p>
+<p><strong>The price of gold is set by supply and demand in the world market, and the forces that move that demand most are interest rates, the US dollar, central bank buying, investment flows and fear during crises.</strong> The price you pay locally then also moves with your currency and your country's duty and taxes. This guide explains each driver with a dated example from primary sources. It does not forecast prices. For the prices these forces produced, from the fixed $35 an ounce to 1971 to the record 2025 average, see our <a href="/guides/gold-price-history-explained/">gold price history</a>.</p>
 
 <h2>The drivers at a glance</h2>
 {tbl(["Driver", "A dated example", "Source"], _dr, "Gold price drivers with sourced examples")}
