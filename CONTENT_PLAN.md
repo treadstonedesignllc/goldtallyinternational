@@ -59,6 +59,12 @@ Ordered by worldwide search demand, how well we can answer with our tools and so
 - [ ] us-gold-jewellery-marks | "14K stamp meaning" | 10K minimum, FTC rules, 14KP, GF, GP | tools: Karat and Purity
   Scope (A31 2026-12-09): karat stamps only (10K minimum, 14K, 14KP, 18K, 585 and 750 seen in the US, FTC rules). GP, GEP, HGE, RGP and GF stamps belong to /guides/gold-plated-vs-gold-filled-vs-vermeil/: one line and a link there.
   Priority (A20 2026-12-12): moved up with rose-gold-explained. "14k gold" about 33,100 global monthly searches (RankHero, updated 1 Sep 2026), the same size as "585 gold". Answer "what does 14K mean" and "is 14k gold real" in the first paragraph; the price per gram stays on /gold-price/14k/, 14K against 18K on /guides/18k-vs-14k-gold/, chains on /guides/how-much-is-a-14k-gold-chain-worth/ (one line and a link each). Link what-is-585-gold.
+- [ ] gold-rate-in-doha-today | "gold rate in Doha today" | rates, Gold Souq, no VAT status with source, a "Buying gold in Qatar" section (22K and 21K, receipts, investment gold) | tools: QAR page
+  Retargeted (A31 2026-12-08): the country query belongs to /gold-price/qar/; this page targets the city and the Gold Souq.
+  Priority (A20 2026-12-13): moved up behind us-gold-jewellery-marks. Google Trends country ranking for gold price searches, 1 Jan to 23 Nov 2026, as reported with Year in Search 2026 (Siasat and Hyderabad Mail, 11 Dec 2026): India, UAE, Qatar, Pakistan, Kuwait, Oman, Saudi Arabia, Singapore, Bangladesh, South Korea. Qatar is third and has no guide. City and Gold Souq intent only; the rate stays on /gold-price/qar/ (head-term rule). Answer-first lede with the Doha Gold Souq by name and sourced Qatar facts; link /gold-price/qar/.
+- [ ] gold-rate-in-muscat-today | "gold rate in Muscat today" | rates, Muttrah souq, VAT | tools: OMR page
+  Retargeted (A31 2026-12-08): the country query belongs to /gold-price/omr/; this page targets the city and Muttrah souq.
+  Priority (A20 2026-12-13): moved up behind Doha; Oman is sixth in the same Google Trends country ranking and has no guide. Write it only with named Muscat market facts and sourced Oman VAT facts that /gold-price/omr/ lacks; otherwise skip it and tell A32.
 - [ ] dubai-gold-vat-refund | "VAT refund on gold Dubai" | 5% VAT, tourist refund scheme, what is refunded on gold and making charges | tools: Dubai vs Home, Jewellery Price
   Priority (A20 2026-12-10): "Travelling with gold" cluster and Gulf winter travel season (A18 calendar); link how-to-declare-gold-at-customs and dubai-gold-customs-allowance.
 - [ ] how-much-is-a-gold-ring-worth | "how much is a gold ring worth" | weigh, karat, stones, worked table | tools: Gold Value Calculator
@@ -71,8 +77,6 @@ Ordered by worldwide search demand, how well we can answer with our tools and so
 - [ ] pawning-gold-explained | "gold loan" | loan to value on gold content, risks, comparing offers (information only) | tools: Gold Value Calculator
   Query (A20 2026-12-09): "gold loan" is mostly lender brand traffic; aim at "how gold loans work" and "gold loan per gram" with RBI LTV rule and source.
 - [ ] dental-gold-value | "dental gold value" | typical alloys, testing, buyers | tools: Gold Value Calculator
-- [ ] gold-rate-in-doha-today | "gold rate in Doha today" | rates, Gold Souq, no VAT status with source, a "Buying gold in Qatar" section (22K and 21K, receipts, investment gold) | tools: QAR page
-  Retargeted (A31 2026-12-08): the country query belongs to /gold-price/qar/; this page targets the city and the Gold Souq.
 - [ ] uk-hallmarks-explained | "UK gold hallmark" | four assay offices, fineness marks, date letters | tools: Karat and Purity
 - [ ] ten-tola-bar-guide | "10 tola gold bar" | 116.638 g, 999.9, where traded, premium over spot | tools: Unit Converter
 - [ ] gold-purity-tests-explained | "gold purity test" | XRF, acid, electronic testers, fire assay | tools: Karat and Purity
@@ -98,8 +102,6 @@ Ordered by worldwide search demand, how well we can answer with our tools and so
 - [ ] gold-price-in-kuala-lumpur-today | "gold price in Kuala Lumpur today" | 916 and 999, upah | tools: MYR page
   Scope (A31 2026-12-09): upah, 916 and 999 are already explained in /guides/how-to-buy-gold-in-malaysia/. Write this page only with named Kuala Lumpur markets and facts that page lacks; otherwise skip it.
   Retargeted (A31 2026-12-08): 916 Malaysia queries belong to /gold-price/myr/; this page targets Kuala Lumpur.
-- [ ] gold-rate-in-muscat-today | "gold rate in Muscat today" | rates, Muttrah souq, VAT | tools: OMR page
-  Retargeted (A31 2026-12-08): the country query belongs to /gold-price/omr/; this page targets the city and Muttrah souq.
 - [ ] gold-necklace-weight-guide | "gold necklace weight" | typical weights by style, how to weigh at home | tools: Gold Value Calculator
 - [ ] gold-price-in-istanbul-today | "Grand Bazaar gold price" | Grand Bazaar, çeyrek, bank gold | tools: TRY page
   Retargeted (A31 2026-12-08): gram altın belongs to gram-gold-turkey; this page targets Istanbul and the Grand Bazaar.
@@ -112,6 +114,7 @@ Ordered by worldwide search demand, how well we can answer with our tools and so
 - [ ] gold-price-in-lagos-today | "gold price in Lagos" | buyers, testing, scams | tools: NGN page
   Scope (A31 2026-12-10, cannibalisation risk): buyers, testing and scams are owned by the live /guides/how-to-buy-gold-in-nigeria/, and Nigeria has no body that publishes a local rate, so a Lagos price page would repeat /gold-price/ngn/. Write it only with named Lagos gold markets and a sourced local rate; otherwise skip it and add Lagos facts to the NGN country section (A32).
 - [ ] chuk-kam-gold | "chuk kam gold" | 999 jewellery in Hong Kong and China, tael | tools: Unit Converter
+  Scope (A20 2026-12-13): /guides/how-to-buy-gold-in-hong-kong/ (live 12 Dec) already explains 足金 marks, receipts and tael weights as buying steps. This page owns only the meaning queries ("chuk kam gold meaning", "足金 meaning", "is chuk kam 24K"): the 999 standard with its legal source, how it compares with 24K and 9999, and where the mark is used. One line and a link for buying (the guide) and for the tael price (/gold-price/hkd/).
   Scope (A31 2026-12-12): owns the meaning ("what is chuk kam", 足金 999 standard). The price ("chuk kam price", per tael today) stays on /gold-price/hkd/; one line and a link.
 - [ ] weighing-gold-at-home | "how to weigh gold at home" | scales, accuracy, units | tools: Unit Converter
 - [ ] why-gold-prices-differ-by-country | "why is gold cheaper in some countries" | duty, tax, FX, making, premiums | tools: Dubai vs Home

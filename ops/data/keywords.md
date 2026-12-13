@@ -1,6 +1,6 @@
 # Keyword map
 
-Owner: A20, Head of SEO (keyword strategy). Updated: 2026-12-12 (fourth edition: Search Console full read of 11 Dec, India Year in Search 2026, RankHero figures for rose gold and 14K, A31 head-term rule kept, plans reordered). Third edition: 2026-12-11.
+Owner: A20, Head of SEO (keyword strategy). Updated: 2026-12-13 (fifth edition: Year in Search 2026 country ranking for gold price searches, price history family rows for A31, overlap check of the 12 and 13 Dec pages, Gulf topics moved up). Fourth edition 2026-12-12 ( Search Console full read of 11 Dec, India Year in Search 2026, RankHero figures for rose gold and 14K, A31 head-term rule kept, plans reordered). Third edition: 2026-12-11.
 Rule: every target query has exactly one owner page. Before adding a plan line or a page, find its query here; if another page owns it, add the facts to that page instead (cannibalisation rules in ops/data/seo-roadmap.md). Clusters are the clusters in the roadmap (now including "Travelling with gold", A31 10 Dec). Cluster hubs under /guides/topics/ are navigation pages, never owner pages: no query is mapped to them; pillars keep the topic queries (A31, 9 Dec).
 
 Columns: query | intent | market | language | owner page | cluster | status | priority.
@@ -12,6 +12,11 @@ First real figures; they outrank every public estimate below. 28 days: 3 clicks,
 - "gold price today near tucson az" 85 impressions at 8.4: local "near me" intent we cannot serve with a page (no Tucson facts, a city page would be a doorway). No plan line; the USD page keeps it.
 - Price pages carry the impressions: SGD 122 (position 52.1), PHP 116 (7.8), USD 112 (14.0), HKD 47, LKR 38 with a click ("gold price graph in sri lanka" 6.9). Karat meaning pages next: "916 gold" 9.1, /guides/what-is-916-gold/ 48, 21K guide 35 with a click. Units: troy-ounce-vs-ounce 17 with a click.
 Effect on the queues (11 Dec): karat meaning and unit pages lead CONTENT_PLAN.md (A31 top five, then mithqal-to-grams); how-to-buy-gold-in-sri-lanka moved to second in GUIDES_PLAN.md; country selling pages kept together.
+
+## Demand evidence added 2026-12-13
+- Google Trends country ranking for gold price searches, 1 Jan to 23 Nov 2026, reported with Google's Year in Search 2026: India, UAE, Qatar, Pakistan, Kuwait, Oman, Saudi Arabia, Singapore, Bangladesh, South Korea. India's gold price searches rose 160% on 2025; top states Andhra Pradesh, Karnataka, Telangana (Siasat and Hyderabad Mail, 11 Dec 2026). Google measures growth in interest, not counts. https://www.siasat.com/gold-rate-searches-hit-record-high-in-2026-ap-telangana-top-list-3598361/ https://hyderabadmail.com/andhra-karnataka-telangana-gold-price-google-searches-2026/
+- Worldwide trending news searches 2026: "Gold rates today" number 1, "Silver price today" number 6 (Dunya News, 9 Dec 2026). Confirms the silver pages (A29 P1). https://dunyanews.tv/en/Technology/987367-gold-rates-today-tops-googles-trending-news-searches-worldwide-in-2
+Effect on the queues (13 Dec): Qatar, Kuwait and Oman rank above Singapore but have thin currency pages and no guide. gold-rate-in-doha-today and gold-rate-in-muscat-today moved up behind us-gold-jewellery-marks (CONTENT_PLAN.md, 38 open); how-to-buy-gold-in-kuwait moved to fourth behind Japan (GUIDES_PLAN.md, 32 open). The QAR, KWD and OMR country sections (A32) are the bigger lever: message to A09 and A32. Andhra Pradesh, Karnataka and Telangana: /gold-price/inr/ and the Hyderabad page own these; Bengaluru and Vijayawada city pages only with local association, market and unit facts (By market rule unchanged). South Korea: no KRW page and no plan line (gap, flagged to A29 in the same message).
 
 ## Demand evidence added 2026-12-12
 - Google Year in Search 2026, India (published 9 Dec 2026): "Gold rate today" is number 1 on the overall trending list and "Silver rate today" number 6; Google gives ranks only, no counts, and the list ranks trending searches, not the most searched terms. "Gold rate today" also tops the news list in Google's global edition (PPC Land). Effect: confirms the head-term rule (country pages) and the silver pages (A29 P1, CEO decision 23). https://ppc.land/gold-price-checks-outrank-the-ipl-in-indias-2026-google-searches/ https://gadgets.beebom.com/news/india-year-in-search-2026 https://www.deccanherald.com/technology/google-year-in-search-2026-gold-rate-ipl-claude-ai-trends-in-india-4248017
@@ -152,10 +157,26 @@ Long tail: the plans lead with questions we can answer better than anyone; head 
 | how to buy gold in Egypt, Philippines, Vietnam | how-to | EG, PH, VN | /guides/how-to-buy-gold-in-egypt/, -the-philippines/, -vietnam/ | Buying gold | P2 |
 A31 swept all 15 on 11 Dec: no cannibalisation (ops/data/seo-A31.md).
 
-## Planned topics in queue order (top of each plan, 12 December)
+## Price history family (A31 roadmap rule "Price history", 13 Dec)
+| Query | Intent | Market | Owner page | Cluster | Pri |
+|---|---|---|---|---|---|
+| gold price history, gold price by year, gold price in 1980, gold price in 1971 | data | world | /guides/gold-price-history-explained/ (live 13 Dec) | How the price works | P1 |
+| gold price 2026, gold in 2026 | data | world | /guides/gold-price-2026/ (A27, due 2 Jan; 2026 only) | How the price works | P1 (new year) |
+| how to read a gold price chart, gold price chart explained | how-to | world | how-to-read-a-gold-price-chart (planned, GUIDES_PLAN.md) | How the price works | P2 |
+| gold rate history in <country>, gold price graph in <country> | data | each country | /gold-price/<code>/ | Price pages | P1 |
+| BAJUS gold price history | data | BD | /guides/bajus-gold-price-history/ (links up to the history page) | How the price works | P2 |
+Slugs gold-price-20NN file under How the price works. No other page targets these queries (A31 message 20261213T0150).
+
+## Published 12 and 13 December (overlap check by A20, 13 Dec)
+| Query | Intent | Market | Owner page | Cluster | Pri |
+|---|---|---|---|---|---|
+| how to buy gold in Hong Kong | how-to | HK | /guides/how-to-buy-gold-in-hong-kong/ (head terms and the tael and mace price stay on /gold-price/hkd/) | Buying gold | P2 (Chinese New Year) |
+| gold price history | data | world | /guides/gold-price-history-explained/ (rows above) | How the price works | P1 |
+Overlap: none with live pages. The Hong Kong guide explains 足金 (Chuk Kam) as a buying step, so the planned chuk-kam-gold page owns only "chuk kam gold meaning" and "足金 meaning" (999 jewellery in Hong Kong and mainland China, tael weights) and links the guide for buying; scope line added in CONTENT_PLAN.md.
+
+## Planned topics in queue order (top of each plan, 13 December)
 | Query | Intent | Market | Owner (plan slug) | Cluster | Pri |
 |---|---|---|---|---|---|
-| gold price history | data | world | gold-price-history-explained | How the price works | P1 (new year) |
 | 585 gold meaning, is 585 gold real | info | EU, TR, Gulf, world | what-is-585-gold | Karats and purity | P1 (33,100 a month, RankHero) |
 | 1 vori gold in gram, tola and vori difference | conversion | BD | vori-to-gram | Units | P1 |
 | sell gold in India | how-to | IN | selling-gold-in-india | Selling | P1 |
@@ -163,6 +184,8 @@ A31 swept all 15 on 11 Dec: no cannibalisation (ops/data/seo-A31.md).
 | mithqal to grams | conversion | Gulf, world | mithqal-to-grams | Units | P2 (Ramadan) |
 | what is rose gold, is rose gold real gold | info | world | rose-gold-explained | Karats and purity | P1 (301,000 a month, RankHero, shopping-heavy) |
 | 14K stamp meaning, what does 14K mean, is 14k gold real, 14KP | info | US, world | us-gold-jewellery-marks (price per gram stays on /gold-price/14k/) | Hallmarks and testing | P1 ("14k gold" 33,100 a month) |
+| gold rate in Doha, Doha Gold Souq | city | QA | gold-rate-in-doha-today (country rate stays on /gold-price/qar/) | Price pages | P1 (Qatar third in 2026 gold price search interest) |
+| gold rate in Muscat, Muttrah souq gold | city | OM | gold-rate-in-muscat-today (country rate stays on /gold-price/omr/) | Price pages | P2 (Oman sixth) |
 | VAT refund on gold Dubai | rules | AE | dubai-gold-vat-refund | Travelling with gold | P2 |
 | how much is a gold ring worth | value | world | how-much-is-a-gold-ring-worth | Jewellery | P2 |
 | sell gold in Dubai | how-to | AE | selling-gold-in-dubai | Selling | P2 |
@@ -170,9 +193,9 @@ A31 swept all 15 on 11 Dec: no cannibalisation (ops/data/seo-A31.md).
 | carat vs karat | info | world | carat-vs-karat | Karats and purity | P2 |
 | how gold loans work, gold loan per gram | info | IN | pawning-gold-explained | Selling | P2 |
 | dental gold value | value | US | dental-gold-value | Selling | P2 |
-| how to buy gold in Hong Kong | how-to | HK | how-to-buy-gold-in-hong-kong | Buying gold | P2 (Chinese New Year) |
 | how to buy gold in Mexico | how-to | MX | how-to-buy-gold-in-mexico (head terms stay on /gold-price/mxn/) | Buying gold | P2 |
 | how to buy gold in Japan | how-to | JP | how-to-buy-gold-in-japan (head terms stay on /gold-price/jpy/) | Buying gold | P2 |
+| how to buy gold in Kuwait | how-to | KW | how-to-buy-gold-in-kuwait (head terms stay on /gold-price/kwd/) | Buying gold | P2 (Kuwait fifth) |
 | how to buy gold in Sri Lanka | how-to | LK | how-to-buy-gold-in-sri-lanka (rate, LTV cap and pawning stay on /gold-price/lkr/) | Buying gold | P2 |
 | buy gold sovereigns | how-to | GB | how-to-buy-gold-sovereigns | Buying gold | P2 |
 | moving abroad with gold | how-to | world | how-to-move-gold-when-relocating-abroad | Travelling with gold | P3 |
@@ -188,7 +211,7 @@ Local query forms and their one owner page (from the A32 market map, ops/data/se
 | Pakistan | gold rate in Pakistan, tola rate, sarafa rate, 10 gram rate | /gold-price/pkr/; Karachi, Lahore | Islamabad only with distinct facts |
 | UAE | gold rate in Dubai, 22K rate Dubai, gold rate per tola Dubai, gold price UAE | /gold-price/aed/; Abu Dhabi, Sharjah | no more UAE city pages |
 | Saudi Arabia | gold price in Saudi Arabia, 21 carat price, Saudi gold | /gold-price/sar/, /gold-price/21k/ | Riyadh and Jeddah lines kept low in the queue; write only with souk and local facts |
-| Qatar, Kuwait, Oman, Bahrain | gold rate in <country> | currency pages | Doha (Gold Souq) and Muscat (Muttrah) city pages planned as city intent only |
+| Qatar, Kuwait, Oman, Bahrain | gold rate in <country> | currency pages | Qatar third, Kuwait fifth, Oman sixth in 2026 gold price search interest (13 Dec evidence): country sections on QAR, KWD, OMR first (A32); Doha and Muscat city pages and the Kuwait buying guide moved up |
 | Malaysia | harga emas hari ini, emas 916, emas 999, upah | /gold-price/myr/ | Kuala Lumpur page planned; Malay keyword list with A12 |
 | Singapore | gold price Singapore, 916 gold price | /gold-price/sgd/ | none |
 | Türkiye | gram altın, gram altın kaç TL, çeyrek altın ne kadar, ata altın, ons altın, 22 ayar, Kapalıçarşı altın | /gold-price/try/; Istanbul Grand Bazaar page planned | Turkish keyword list with A12 |
