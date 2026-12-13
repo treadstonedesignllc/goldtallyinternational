@@ -109,3 +109,12 @@ Next: measure rows 2 and 3; how-jewellery-prices-are-calculated if A11 has not; 
 - Build (194 pages), check and calculator tests pass.
 
 Next: measure rows 2, 3 and 33; how-jewellery-prices-are-calculated sources (still unsourced; with A11); sources on gold-premium-over-spot.
+
+## 2026-12-13T04:02Z (eleventh run)
+- Inbox: P3 task 202612121135 (A40, 24K weight rows, due 15 Dec) and P3 task 202612120645 (A18, Bangladesh and çeyrek FAQs, due 19 Dec). Both closed. Locked rows 22 and 17, body only, unlocked.
+- /gold-price/24k/, query "2000g of 24k gold" 37 impressions, 0 clicks (snapshot 12 Dec): A03's weights table (13 Dec) stopped at 1 kg and no answer named 2 kg. Action: 500 g and 2 kilograms (2,000 g) rows (USD, EUR, INR, same dated REF); FAQ "What is 2,000 g (2 kg) of 24K gold worth?" second in the list and in FAQPage schema: formula (per gram × 2,000, or per ounce × 64.3015), dated USD and EUR value and 1 kg value, gold value only. Arithmetic checked (3,727.10 ÷ 31.1035 × 2,000 = 239,658). Expected effect: exact-match answer and table row for the 2 kg and 1 kg queries; measure from 20 Dec.
+- /gold-price/bdt/: FAQ "Why is gold more expensive in Bangladesh than in India or Dubai?" (bdnews24 22 Oct 2026; Prothom Alo 24 Oct 2025, both opened from search results). Evidence limits: baggage duty per bhori differs between sources (Tk 4,000 May 2025, Tk 5,000 Oct 2025 and Oct 2026, Tk 2,000 quoted by BAJUS president), so no amount stated; Prothom Alo's 5% VAT predates the June 2026 fixed VAT, so the page's Tk 2,500 rule stands; no dated prices.
+- /guides/how-to-buy-gold-in-turkey/: FAQ on old or cut çeyrek from Darphane's Q&A (30 Jul 2026, opened): only the date differs between old and new coins; offers follow weight; Darphane does not buy or sell gold. gzt jeweller claim (1.54 g looped coin) not opened, not used. First sources line on the guide; updated 13 Dec.
+- Build (198 pages), check and calculator tests pass.
+
+Next: measure rows 2, 3, 33 on 14 and 17 Dec; how-jewellery-prices-are-calculated sources with A11; gold-premium-over-spot sources.

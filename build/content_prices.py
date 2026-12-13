@@ -129,7 +129,8 @@ CUR_PAGES = [
       ("How do I convert the BAJUS rate per vori to a price per gram?", "Divide the rate per vori by 11.664. To go from a price per gram to a price per vori, multiply by 11.664. One vori is 16 ana, so one ana is 0.729 g."),
       ("Is the gold price the same everywhere in Bangladesh?", "Yes. BAJUS rates apply nationwide. Shops differ in making charges and in the deduction they make when they buy gold back."),
       ("Does the BAJUS rate include VAT?", "Yes. Since 18 June 2026 BAJUS gold rates include VAT, which is a fixed Tk 2,500 per vori. Making charges are extra."),
-      ("How many grams is 1 bhori?", "11.664 grams, the same as one tola.")]),
+      ("How many grams is 1 bhori?", "11.664 grams, the same as one tola."),
+      ("Why is gold more expensive in Bangladesh than in India or Dubai?", "Mainly because almost no gold is imported commercially. Bangladesh Bank licensed 18 entities, including a bank, to import gold in November 2019, but <a href='https://bdnews24.com/business/z0ac0ea9n4' rel='noopener' target='_blank'>bdnews24 (22 October 2026)</a> reports that legal imports have all but dried up and that most legally arriving gold comes with passengers under the baggage rules, which allow about 10 bhori (117 g) per traveller on payment of a duty per bhori. The price then builds in two steps: the Bangladesh Poddar Samity, the wholesale traders in Tanti Bazar, Old Dhaka, fixes a daily price for pure gold, and BAJUS sets the retail rate from it with a margin for jewellers (<a href='https://en.prothomalo.com/business/xpmgwf0gq0' rel='noopener' target='_blank'>Prothom Alo, 24 October 2025</a>). VAT, now a fixed Tk 2,500 per vori inside the BAJUS rate, and making charges come on top of the world price. Compare the BAJUS rate with the live board on this page to see the gap on any day.")]),
     ("cad", "CAD", "Canadian dollars", "Gold price in Canada today: per gram and ounce in CAD", "Gold price in Canada today",
      "Gold per ounce, gram and kilo in Canadian dollars, from 24K to 10K, with history.",
      ["<strong>The gold price in Canada is the world spot price converted to Canadian dollars: there is no separate national gold rate.</strong> Canadian banks and dealers quote per troy ounce and per gram, and sell coins and bars at a premium above spot. Jewellery is sold mostly in 10K, 14K and 18K.",
@@ -1593,7 +1594,7 @@ _HM_ACT = "https://www.legislation.gov.uk/id/ukpga/1973/43/schedule/2/part/I"
 _CFTC_10 = "https://www.cftc.gov/sites/default/files/2024/03/Metals10Things_1.pdf"
 # Per karat: purity factor, legal fineness (UK Hallmarking Act 1973 Sch. 2 Pt. I), common weights, extra currencies (A03, 13 Dec, task 202612081944)
 _KMETHOD = {
-    24: ("1.0", "999", [("1 gram", 1), ("10 grams", 10), ("1 tola (11.6638 g)", TOLA_G), ("1 troy ounce (31.1035 g)", OZT_G), ("50 grams", 50), ("100 grams", 100), ("1 kilogram", 1000)], ("EUR", "INR")),
+    24: ("1.0", "999", [("1 gram", 1), ("10 grams", 10), ("1 tola (11.6638 g)", TOLA_G), ("1 troy ounce (31.1035 g)", OZT_G), ("50 grams", 50), ("100 grams", 100), ("500 grams", 500), ("1 kilogram", 1000), ("2 kilograms (2,000 g)", 2000)], ("EUR", "INR")),
     22: ("0.9167", "916.6", [("1 gram", 1), ("5 grams", 5), ("8 grams", 8), ("10 grams", 10), ("1 tola (11.6638 g)", TOLA_G), ("20 grams", 20), ("50 grams", 50)], ("INR", "AED")),
     18: ("0.75", "750", [("1 gram", 1), ("2 grams", 2), ("5 grams", 5), ("10 grams", 10), ("1 tola (11.6638 g)", TOLA_G), ("20 grams", 20), ("1 troy ounce (31.1035 g)", OZT_G)], ("EUR", "GBP")),
 }
@@ -1634,6 +1635,20 @@ def _karat_method(k):
             f'<p>To compare offers, divide each one by the gold value from the table above: the result is the share of the gold value you are being paid or charged. <a href="/guides/gold-premium-over-spot/">Gold premium over spot</a> shows how to work out a premium, and '
             f'<a href="/guides/how-to-get-the-best-price-selling-gold-jewellery/">how to get the best price selling gold jewellery</a> lists the questions to ask a buyer. The <a href="/gold-price/usd/">gold price in the USA</a> page shows every karat in dollars.</p>')
     return out
+
+
+def _k24_kilo_faq():
+    """Answer for "2000g of 24k gold" (37 impressions, 0 clicks, snapshot 12 Dec), from the same dated reference as the weights table (A33, 13 Dec, task 202612121135)."""
+    q = "What is 2,000 g (2 kg) of 24K gold worth?"
+    a = ("Multiply the 24K price per gram by 2,000, or the spot price per troy ounce by 64.3015, because 2,000 g is 64.3015 troy ounces (2,000 ÷ 31.1035).")
+    if REF:
+        d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+        g = ref_karat_g(24)
+        eur = f" ({money_ref(g * 2000, 'EUR', dp=0)})" if ref_has("EUR") else ""
+        a += (f" At the last reported price ({d}), spot gold was {money_ref(REF['oz'])} per troy ounce, so 2 kg of 24K gold was worth {money_ref(g * 2000, dp=0)}{eur}"
+              f" and 1 kg {money_ref(g * 1000, dp=0)}.")
+    a += (" That is the gold value only: a dealer sells kilo bars above it and buys them back below it. The weights table on this page gives 100 g, 500 g, 1 kg and 2 kg, and the price table updates live in 36 currencies.")
+    return (q, a)
 
 
 def karat_page(k, mark, pct, title, h1, desc, paras, faqs):
@@ -1682,6 +1697,8 @@ def karat_page(k, mark, pct, title, h1, desc, paras, faqs):
         local = f'<section class="band"><div class="wrap prose">{u}</div></section>' if u else ""
     if k in _KMETHOD:
         local += f'<section class="band"><div class="wrap prose">{_karat_method(k)}</div></section>'
+    if k == 24:
+        faqs = [faqs[0], _k24_kilo_faq()] + list(faqs[1:])
     fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     others = "".join(f'<a class="chip" href="/gold-price/{x[0]}k/">{x[0]}K</a>' for x in KARAT_PAGES if x[0] != k)
     body = f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>{h1}</h1><p class="lede">{lede}</p>
