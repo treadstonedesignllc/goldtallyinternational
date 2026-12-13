@@ -1,0 +1,312 @@
+{
+ "id": "sample-38",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "slot_utc": "2026-12-13T12:00Z",
+ "music": "drive",
+ "title": "These bacteria make solid gold to stay alive",
+ "lesson": "Dissolved gold is toxic to many bacteria. Delftia acidovorans, found in biofilms on gold nuggets, releases a molecule called delftibactin that turns dissolved gold into solid gold particles outside its cell, while Cupriavidus metallidurans stores gold particles inside its cells.",
+ "surprise": "A microbe makes solid gold not to get rich, but as self defence against poisonous dissolved gold.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "goldfield",
+   "camera": "punch",
+   "prop": {
+    "type": "nugget",
+    "pos": "right"
+   },
+   "title": "This bacterium makes solid gold.",
+   "highlight": [
+    "solid",
+    "gold."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "say": "This tiny bacterium turns poison into solid gold, just to stay alive.",
+   "sfx": [
+    {
+     "at": "This",
+     "s": "impact"
+    },
+    {
+     "at": "poison",
+     "s": "whoosh"
+    },
+    {
+     "at": "gold,",
+     "s": "ding"
+    },
+    {
+     "at": "alive.",
+     "s": "pop"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "setting": "lab",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "Why would a microbe make gold? Let's shrink down and take a look.",
+   "sfx": [
+    {
+     "at": "Why",
+     "s": "pop"
+    },
+    {
+     "at": "shrink",
+     "s": "whoosh"
+    }
+   ]
+  },
+  {
+   "type": "microbe",
+   "mode": "nugget",
+   "title": "Life on a gold nugget",
+   "cue": "films",
+   "zoom_cue": "Delftia",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "say": "On real gold nuggets, scientists found thin films of living bacteria. One of them is called Delftia acidovorans.",
+   "sfx": [
+    {
+     "at": "nuggets,",
+     "s": "ding"
+    },
+    {
+     "at": "films",
+     "s": "pop"
+    },
+    {
+     "at": "living",
+     "s": "pop"
+    },
+    {
+     "at": "Delftia",
+     "s": "whoosh2"
+    },
+    {
+     "at": "acidovorans.",
+     "s": "impact"
+    }
+   ]
+  },
+  {
+   "type": "microbe",
+   "mode": "poison",
+   "title": "The danger",
+   "cue": "dissolve",
+   "toxic_cue": "toxic",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "say": "Here's the danger. Gold can dissolve in water, and dissolved gold is toxic to many bacteria. It's poison.",
+   "sfx": [
+    {
+     "at": "danger.",
+     "s": "impact"
+    },
+    {
+     "at": "dissolve",
+     "s": "whoosh"
+    },
+    {
+     "at": "toxic",
+     "s": "impact"
+    },
+    {
+     "at": "poison.",
+     "s": "pop"
+    }
+   ]
+  },
+  {
+   "type": "microbe",
+   "mode": "shield",
+   "title": "Delftia fights back",
+   "cue": "releases",
+   "name_cue": "delftibactin.",
+   "solid_cue": "solid",
+   "outside_cue": "outside",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "say": "So Delftia fights back. It releases a molecule called delftibactin. That turns the gold into solid specks, outside its cell.",
+   "sfx": [
+    {
+     "at": "fights",
+     "s": "whoosh"
+    },
+    {
+     "at": "releases",
+     "s": "pop"
+    },
+    {
+     "at": "delftibactin.",
+     "s": "ding"
+    },
+    {
+     "at": "solid",
+     "s": "impact"
+    },
+    {
+     "at": "specks,",
+     "s": "coin"
+    },
+    {
+     "at": "outside",
+     "s": "pop"
+    }
+   ]
+  },
+  {
+   "type": "microbe",
+   "mode": "halo",
+   "title": "Caught in the lab",
+   "year_cue": "2013,",
+   "cue": "dark",
+   "gold_cue": "gold",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer"
+   },
+   "say": "In 2013, scientists at McMaster University in Canada saw it happen. The colonies grew dark haloes of tiny gold particles.",
+   "sfx": [
+    {
+     "at": "2013,",
+     "s": "impact"
+    },
+    {
+     "at": "Canada",
+     "s": "whoosh"
+    },
+    {
+     "at": "dark",
+     "s": "pop"
+    },
+    {
+     "at": "gold",
+     "s": "ding"
+    }
+   ]
+  },
+  {
+   "type": "microbe",
+   "mode": "versus",
+   "title": "The twist",
+   "riser": true,
+   "cue": "Cupriavidus,",
+   "inside_cue": "inside",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "say": "Here's the twist. Another microbe on the nuggets, Cupriavidus, does the opposite. It locks the gold away inside its own cells.",
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "impact"
+    },
+    {
+     "at": "Cupriavidus,",
+     "s": "whoosh"
+    },
+    {
+     "at": "opposite.",
+     "s": "pop"
+    },
+    {
+     "at": "inside",
+     "s": "coin"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "setting": "goldfield",
+   "prop": {
+    "type": "nugget",
+    "pos": "right"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "happy",
+     "pose": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "So for these microbes, making gold isn't about getting rich. It's self defence.",
+   "sfx": [
+    {
+     "at": "gold",
+     "s": "ding"
+    },
+    {
+     "at": "rich.",
+     "s": "pop"
+    },
+    {
+     "at": "defence.",
+     "s": "coin"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "line": "Some bacteria make gold to survive",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Some bacteria make solid gold, and they do it to stay alive.\n\nGold dissolved in water is toxic to many bacteria. On gold nuggets, scientists found thin films of microbes, including one called Delftia acidovorans. It releases a molecule named delftibactin that turns dissolved gold into tiny solid gold particles outside its cell, so the poison never gets in. In 2013, researchers at McMaster University in Canada showed it in the lab: the colonies grew dark haloes of gold nanoparticles. Another nugget microbe, Cupriavidus metallidurans, does the opposite and stores the gold as particles inside its cells. For these microbes, making gold is not about riches. It is self defence.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#bacteria",
+  "#microbiology",
+  "#microbes",
+  "#science"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-gold-bacteria",
+ "sources": [
+  "Johnston C. W. et al. (McMaster University), Gold biomineralization by a metallophore from a gold-associated microbe, Nature Chemical Biology 9(4):241-243, 2013 (epub 3 Feb 2013): the gold resident bacterium Delftia acidovorans produces a secondary metabolite that protects from soluble gold through the generation of solid gold forms. https://pubmed.ncbi.nlm.nih.gov/23377039/ and https://www.nature.com/articles/nchembio.1179",
+  "Scientific American (Ewen Callaway, reprinted from Nature), Bacteria Found to Thrive on Gold, 3 Feb 2013: Cupriavidus metallidurans lives in biofilms on gold nuggets and accumulates gold nanoparticles inside its cells; some biofilms also contained Delftia acidovorans, which creates gold particles outside its cell wall; colonies surrounded by dark haloes of gold nanoparticles. https://www.scientificamerican.com/article/bacteria-found-to-thrive-on-gold/",
+  "Physics Today, Bacteria extracts gold from solution, 4 Feb 2013: gold dissolved in solution is toxic to many species of bacteria; the chemical was dubbed delftibactin; the bacterium deposits the gold externally. https://physicstoday.aip.org/news/bacteria-extracts-gold-from-solution",
+  "CBS News (Bailey Johnson), Gold-digging bacteria could be high-tech miners, 4 Feb 2013: researchers named the chemical delftibactin; dark halos of gold nanoparticles surrounded the bacteria. https://www.cbsnews.com/news/gold-digging-bacteria-could-be-high-tech-miners"
+ ]
+}
