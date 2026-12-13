@@ -3891,13 +3891,13 @@ function buildAlloy(el, sc) {
     o.white = svgEl("g", { opacity: 0 }, cl); o.white.innerHTML = alloyRing("white", n, 120, 48);
     o.spark = Array.from({ length: 10 }, () => svgEl("path", { d: "M0 -16 L4 -4 L16 0 L4 4 L0 16 L-4 4 L-16 0 L-4 -4Z", fill: "#FFFFFF", opacity: 0 }, s));
     o.tTop = lakePill(s, 468, 66, 400, "#FFFFFF", "#1B120C", sc.top_label || "Still faintly yellow", 38);
-    o.tMid = lakePill(s, 700, 220, 300, "#3A4560", "#FFFFFF", sc.mid_label || "Rhodium coat", 34);
+    o.tMid = lakePill(s, 770, 200, 280, "#3A4560", "#FFFFFF", sc.mid_label || "Rhodium coat", 34);
     o.tBot = lakePill(s, 468, 646, 400, "#F0C75A", "#1B120C", sc.label || "Bright white", 40);
     return o;
   }
   // wear: the bright ring rubs thin over the years, warm gold shows through, then it is re-plated
   o.ring = svgEl("g", {}, cl); o.ring.innerHTML = alloyRing("white", n, 130, 52);
-  o.patches = [[-150, -95], [-40, 45], [65, -55], [150, 80], [230, 120], [-110, 200]].map(([a0, a1]) => {
+  o.patches = [[-150, -100], [-40, 10], [40, 95], [130, 175], [200, 240]].map(([a0, a1]) => {
     const r = 130, p = (a) => [(r * Math.cos(a * Math.PI / 180)).toFixed(1), (r * Math.sin(a * Math.PI / 180)).toFixed(1)];
     const A = p(a0), B = p(a1);
     return svgEl("path", { d: "M" + A[0] + " " + A[1] + " A" + r + " " + r + " 0 0 1 " + B[0] + " " + B[1], fill: "none", stroke: "url(#algold" + n + ")", "stroke-width": 34, "stroke-linecap": "round", opacity: 0 }, o.ring);
@@ -3948,7 +3948,7 @@ function drawAlloy(o, sc, lt) {
     const tr = "translate(468 " + (300 + dy + rest).toFixed(1) + ") rotate(" + (Math.sin(lt * 1.6) * 4).toFixed(1) + ")";
     o.pale.setAttribute("transform", tr); o.white.setAttribute("transform", tr);
     o.white.style.opacity = wq.toFixed(3); o.pale.style.opacity = (1 - wq).toFixed(3);
-    popIn(o.tMid, eb(prog(lt, b0 - .2, .45)), 700, 220);
+    popIn(o.tMid, eb(prog(lt, b0 - .2, .45)), 770, 200);
     alloySpark(o, lt, w0, 468, 300, 200);
     o.glow.style.opacity = (.3 + .5 * wq).toFixed(2);
     popIn(o.tBot, eb(prog(lt, w0, .45)), 468, 646);
@@ -3962,7 +3962,7 @@ function drawAlloy(o, sc, lt) {
   o.year.setAttribute("font-size", 40);
   o.ring.setAttribute("transform", "translate(468 320) rotate(" + (lt * 9).toFixed(1) + ")");
   const fixq = eo(prog(lt, r0 + .1, .6));
-  o.patches.forEach((p, k) => { const q = eo(prog(lt, y0 + .4 + k * ((p0 - y0) / 7), .7)); p.style.opacity = (q * (1 - fixq)).toFixed(3); });
+  o.patches.forEach((p, k) => { const q = eo(prog(lt, y0 + .4 + k * ((p0 - y0) / 6), .7)); p.style.opacity = (q * (1 - fixq)).toFixed(3); });
   popIn(o.tMid, eb(prog(lt, p0 - .1, .45)), 468, 560);
   const brq = prog(lt, r0 - .3, 1.2); o.brush.style.opacity = brq > 0 && brq < 1 ? 1 : 0;
   const ba = brq * Math.PI * 2; o.brush.setAttribute("transform", "translate(" + (468 + Math.cos(ba) * 130).toFixed(1) + " " + (320 + Math.sin(ba) * 130).toFixed(1) + ")");
