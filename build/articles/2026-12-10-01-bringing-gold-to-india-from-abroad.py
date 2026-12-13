@@ -88,6 +88,7 @@ guide("bringing-gold-to-india-from-abroad", "How Much Gold Can I Bring to India?
 <li>the quantity does not exceed one kilogram of gold per eligible passenger.</li>
 </ul>
 <p>Two entries in that notification cover passengers. Serial number 194(i) covers gold bars, other than tola bars, that carry the refiner's engraved serial number and weight in metric units, and gold coins of at least 99.5% purity. Serial number 194(ii) covers gold in any other form, including tola bars and ornaments, but not ornaments studded with stones or pearls. Notification No. 15/2026-Customs raised the rate for both from 5% to 10% with effect from 13 May 2026. Notification No. 02/2026-Customs added a line saying these entries have no effect after 31 March 2027, so check the rate again if you travel after that date.</p>
+<p>News reports of a 15% tariff from 13 May 2026 describe general imports of gold: a 10% basic customs duty plus a 5% Agriculture Infrastructure and Development Cess (AIDC), as <a href="https://english.news.cn/asiapacific/20260513/1a86f0de8f6e48ab831e6bf605695390/c.html">Xinhua reported on 13 May 2026</a>. The passenger entries above set the basic customs duty on your gold at 10%; a cess may be charged on top, so ask customs for the total rate before you pay.</p>
 
 <h2>How much duty on gold bars? Worked examples</h2>
 {_bi_duty_table()}
@@ -125,4 +126,5 @@ guide("bringing-gold-to-india-from-abroad", "How Much Gold Can I Bring to India?
                ("Press Information Bureau: Baggage Rules, 2026 notified, 2 February 2026", "https://pib.gov.in/PressReleasePage.aspx?PRID=2222384"),
                ("Bangalore Customs: Passenger FAQ under the Baggage Rules, 2026", "https://bangalorecustoms.gov.in/wp-content/uploads/2026/02/cco_faq_2026.pdf"),
                ("Union Budget 2026: Notification No. 02/2026-Customs", "https://www.indiabudget.gov.in/doc/cen/cus0226.pdf"),
-               ("TaxGuru: text of Notification No. 15/2026-Customs raising gold duty to 10%", "https://taxguru.in/custom-duty/customs-duty-gold-silver-increased-10-percent.html")])
+               ("TaxGuru: text of Notification No. 15/2026-Customs raising gold duty to 10%", "https://taxguru.in/custom-duty/customs-duty-gold-silver-increased-10-percent.html"),
+               ("Xinhua: India hikes import duty on gold, silver, 13 May 2026", "https://english.news.cn/asiapacific/20260513/1a86f0de8f6e48ab831e6bf605695390/c.html")])

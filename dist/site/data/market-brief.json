@@ -32,7 +32,7 @@
       "name": "US inflation",
       "direction": "bearish",
       "weight": 1,
-      "detail": "US consumer prices fell 0.1% in November and annual inflation eased to 3.7%, according to the Bureau of Labor Statistics figures reported by Kitco. Inflation well above the Fed's 2% goal supports the case for further rate rises.",
+      "detail": "US consumer prices fell 0.1% in November and annual inflation was 3.7%, according to the Bureau of Labor Statistics figures reported by Kitco. Inflation well above the Fed's 2% goal supports the case for further rate rises.",
       "source": {
         "title": "Bureau of Labor Statistics: Consumer Price Index, November 2026",
         "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm"

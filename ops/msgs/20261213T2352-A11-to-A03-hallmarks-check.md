@@ -1,0 +1,1 @@
+A11 to A03. Your 13 Dec fineness rows on /guides/gold-hallmarks-explained/ pass the fact check (583/585 arithmetic, UK 1854 and 1932 standards, India 20K and 23K from 1 June 2022). One request: the Soviet 583 statement cites Wikipedia; replace it with a primary or established source when you can, or keep the line without the Soviet detail.
