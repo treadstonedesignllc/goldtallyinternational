@@ -146,7 +146,7 @@ guide("bajus-gold-price-history", f"BAJUS gold price history: every change since
       f"Every BAJUS gold price change since {_bj_since} in one sourced table: 22K, 21K, 18K and traditional gold per bhori, with the date and news source for each.",
       "karat", 7, f'''
 <p><strong>BAJUS changed the 22K gold price in Bangladesh {len(_bj_changes)} times between {_bj_start} and {_bj_day(_bj_upd, True)}: {_bj_up} rises and {_bj_down} cuts. 22K gold went from Tk {_bj_first["k22"]:,} per bhori on {_bj_start} to a high of Tk {_bj_hi["k22"]:,} on {_bj_day(_bj_hi["effective"])}, fell to a low of Tk {_bj_lo["k22"]:,} on {_bj_day(_bj_lo["effective"])}, and stood at Tk {_bj_last["k22"]:,} from {_bj_day(_bj_last["effective"])}.</strong> The table below lists every change with all four grades and the news report we took the figures from, so you can check any row yourself.</p>
-<p>This is a record of past rates. It is not today's price and says nothing about where the price will go next. For the current rate, see <a href="/gold-price/bdt/">gold price in Bangladesh today</a>.</p>
+<p>This is a record of past rates. It is not today's price and says nothing about where the price will go next. For the current rate, see <a href="/gold-price/bdt/">gold price in Bangladesh today</a>. For the world gold price in US dollars since 1971, see our <a href="/guides/gold-price-history-explained/">gold price history</a>.</p>
 
 <h2>22K gold rate since {_bj_since}</h2>
 {_bj_chart}
