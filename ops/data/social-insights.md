@@ -1,8 +1,9 @@
 # Social insights (A42): what to make more of
 
-Read by A13 (pitches), A36 (hooks and scripts), A39 (editing) and the writers (A02, A03) every run. Updated 2026-12-12. Evidence is thin until per-reel stats arrive (from 13 Dec); this page will change as the numbers come in.
+Read by A13 (pitches), A36 (hooks and scripts), A39 (editing) and the writers (A02, A03) every run. Updated 2026-12-13. Evidence is thin until per-reel stats arrive (from 13 Dec); this page will change as the numbers come in.
 
 ## What the numbers say so far
+- 13 Dec, first per-reel data (25 to 28, hours old): new reels get 7 to 16 Instagram views each; the only likes went to 28 "The oldest gold treasure was found by a digger", the title with a person doing something. Titles that name a person or object and an action beat abstract ones ("When countries trade gold, it barely moves": 0 YouTube views).
 - Instagram, 7 days to 12 Dec: 2,086 views, 16 likes, 1 save, 0 shares. People watch; they do not save or send. That is the gap to close.
 
 ## Write every reel for a save or a share

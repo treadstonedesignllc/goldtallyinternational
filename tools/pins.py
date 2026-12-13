@@ -53,6 +53,9 @@ def board_for(url, title):
         return "zakat-on-gold"
     if any(k in u for k in ("sell", "scrap", "inherited", "value")):
         return "selling-gold"
+    # Bars, coins and owning physical bullion get their own board (CEO decision 45, mapped by A42 13 Dec).
+    if any(k in u for k in ("gold-bar", "gold-coin", "coins-and-bars", "physical-gold", "store-gold", "insure-gold", "silver-vs-gold", "bullion", "krugerrand")):
+        return "gold-coins-and-bars"
     if any(k in u for k in ("karat", "916", "hallmark", "real", "fake", "plated", "white-gold", "18k", "14k", "10k", "21k", "22k", "jewellery", "chain", "magnet", "assay", "clean")):
         return "gold-jewellery-guide"
     if any(k in u for k in ("invest", "etf", "ira", "bond", "savings", "diversify", "inflation", "spot", "premium", "moves", "track", "alert", "fed")):
@@ -228,6 +231,7 @@ CODE_TITLES = {
 BOARD_LINES = {
     "gold-price-today": "Live gold price per gram, tola and ounce in your own currency, updated through the day.",
     "gold-buying-guide": "Gold buying guide: what to check, what it costs and what to ask, for readers in every country.",
+    "gold-coins-and-bars": "Gold coins and bars: how to buy, check, store and insure physical gold.",
     "gold-jewellery-guide": "Gold jewellery guide: karats, hallmarks and how to tell real gold.",
     "selling-gold": "Selling gold: how buyers work out what your gold is worth.",
     "zakat-on-gold": "Zakat on gold explained: nisab, the 2.5% and how to work it out.",
@@ -289,7 +293,7 @@ def schedule(count):
     by_board = {}
     for c in cands:
         by_board.setdefault(c[5]["board"], []).append(c)
-    order = sorted(by_board, key=lambda b: ["gold-buying-guide", "gold-jewellery-guide", "gold-price-today", "selling-gold",
+    order = sorted(by_board, key=lambda b: ["gold-buying-guide", "gold-coins-and-bars", "gold-jewellery-guide", "gold-price-today", "selling-gold",
                                             "gold-calculators", "gold-basics", "zakat-on-gold", "gold-facts"].index(b) if b in boards else 99)
     picked, seen = [], set()
     while len(picked) < count and any(by_board.values()):
@@ -310,7 +314,8 @@ def schedule(count):
         with open(f, "rb") as fh:
             media = requests.post(api + "/upload", headers=h, files={"file": (f.name, fh, "image/jpeg")}, timeout=300).json()
         title, desc = pin_text(p)
-        link = p["url"] + "?utm_source=pinterest&utm_medium=social&utm_campaign=pins"
+        # Campaign = board and content = design, so visits can be compared per board and per design (A42, 13 Dec).
+        link = p["url"] + f"?utm_source=pinterest&utm_medium=social&utm_campaign=pins-{p['board']}&utm_content=design-{k}"
         body = {"type": "schedule", "date": when.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z"),
                 "shortLink": False, "tags": [],
                 "posts": [{"integration": {"id": pin["id"]}, "value": [{"content": desc, "image": [{"id": media["id"], "path": media["path"]}]}],

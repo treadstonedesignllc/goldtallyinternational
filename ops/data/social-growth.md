@@ -10,6 +10,8 @@ Data: ops/data/social/ (Postiz, 06:47 and 17:41 Dhaka), ops/data/posted-reels.js
 | E2 | 2026-12-12 | Pin titles as search phrases: currency-code price pages renamed (GBP to "UK ... pounds", EUR, NZD); bare "Gold price in X today" gets "24K, 22K and 18K per gram"; description ends with a board keyword line instead of one generic line | Pin impressions and outbound clicks per pin | pending: first pins with the change 13 Dec |
 | E3 | 2026-12-12 | Rotation leads with the evergreen buying and jewellery boards (they take the 2 extra daily slots); 12 city rate guides moved to the price board | Outbound clicks per pin, by board | pending |
 | E4 | 2026-12-12 | Price and calculator pins use only bar, coin and bullion photos (were random guide photos, e.g. a rose on the New Zealand price pin) | Pin click-through | pending |
+| E5 | 2026-12-13 | E1 extended to 32 to 38: YouTube titles lead with the person, object or number ("He started the California Gold Rush and never got rich"); topic tags only, #didyouknow and #goldfacts dropped | Same as E1, 32 to 38 vs 25 to 30 | pending: post 13 to 14 Dec |
+| E6 | 2026-12-13 | New board "Gold Coins and Bars" (10 bar, coin, storage and insurance guides) second in the rotation; pin links carry utm_campaign=pins-<board> and utm_content=design-<a/b/c> | Outbound clicks and site visits per board and per design | pending: first pins 14 Dec |
 
 ## 2026-12-12 (first run, 12:10Z)
 **Numbers (Postiz, 11:41Z; one snapshot, so no day-on-day comparison yet)**
@@ -31,10 +33,41 @@ Data: ops/data/social/ (Postiz, 06:47 and 17:41 Dhaka), ops/data/posted-reels.js
 
 **Next**: from 13 Dec, rank 25 to 31 by reach, saves and shares; compare 31 with 25 to 30. Read Pinterest numbers once Postiz returns them.
 
+## 2026-12-13 (12:15Z)
+**Numbers (Postiz snapshot 02:26Z; the 11:41Z collection had not landed when I ran)**
+- Instagram, 7 days: reach 1,875 (yesterday's snapshot 1,790, +85), views 2,180 (2,086, +94), likes 16 (16), saves 1 (1), shares 0, comments 0, accounts engaged 20. Still one day of data behind each "7 day" sum, so no true 7 day trend yet.
+- YouTube channel analytics: all 0 for the 5th day, while per-video stats show views (25: 2, 26: 1, 28: 6 views and 3 likes) and the CEO saw one Short at 726 views. The channel analytics link in Postiz returns nothing; per-video numbers are what I rank on.
+- Pinterest: every metric 0 or null; 16 pins in the ledger (7 price, 2 buying, 2 jewellery, 1 each selling, calculators, basics, zakat, facts). Too new: Pinterest usually needs days to weeks before impressions show.
+- Search Console (to 12 Dec): 15 clicks, 10,332 impressions; no utm rows (GSC never shows referral visits).
+
+**Reels ranked (first per-reel data, 2 to 8 hours after posting; 29 to 31 not measured yet)**
+| Reel | IG views | IG reach | YT views | Likes | Saves | Shares |
+|---|---|---|---|---|---|---|
+| 25 Almost all of Earth's gold is out of reach | 16 | 13 | 2 | 0 | 0 | 0 |
+| 27 When countries trade gold, it barely moves | 14 | 14 | 0 | 0 | 0 | 0 |
+| 26 Earthquakes may grow gold nuggets | 7 | 7 | 1 | 0 | 0 | 0 |
+| 28 The oldest gold treasure was found by a digger | 0 | 0 | 6 | 3 (YT) | 0 | 0 |
+
+**What I read from it**
+- Each new reel gets 7 to 16 Instagram views in its first hours, against about 300 views a day for the account: most of the 2,180 views still come from the older hand-posted reels. A new account posting 7 reels a day spreads a small audience thin, so packaging (hook in the first line and the title) is the lever we control.
+- 28 is the only reel with likes (YouTube), and it is the one with a person and an action in the title ("found by a digger"). One data point, but it matches E1.
+- Nothing is saved or shared yet; the stories need a quotable figure in the first line, as social-insights.md says.
+
+**Done this run**
+- 32 to 38 packaging (E5): titles "The word hallmark comes from a real London hall", "This 3,000 year old gold hat may be a calendar", "He started the California Gold Rush and never got rich", "Why white gold is not really white", "Fool's gold can hide real gold you cannot see", "You can eat real gold, but your body cannot use it", "These bacteria make solid gold to stay alive"; topic hashtags. Captions already opened with the hook (A36 took the task), so they stay. check.py ok on all 7; pushed before the 18:41 posting run.
+- tools/pins.py: "Gold Coins and Bars" board mapped (10 guides: buying bars, coins, 1 kg bar, physical gold, silver vs gold, cleaning, spotting fakes, storing, insuring), keyword line added, second in the rotation; pin links now tagged per board and design (E6). preview 6 checked by eye.
+- A40's ask (visits per reel by utm_source): there is no visit data by utm in the repo (GSC cannot show it). See Needs the CEO.
+
+**Next**: rank 25 to 38 once the 14 Dec snapshots cover 24 to 48 h per reel; judge E1 and E5 at 48 h; first Pinterest numbers.
+
 ## Needs the CEO
 - 2026-12-12: Pinterest is not in ops/data/social/latest.json and the per-reel "reels" block is empty. Please check that tools/social_stats.py collects Pinterest (impressions, saves, outbound clicks per pin) and per-post reel stats from Postiz; without them nothing can be ranked.
 - 2026-12-12: Instagram metrics come back with "days": 1 (one day of data), so the 7-day sums are really one day. Daily rows in history.csv per day (not per run) would let me compare day on day.
 - 2026-12-12: YouTube returns all zeros. Please confirm in Postiz that YouTube analytics is authorised for the channel (or that it is only the 2 to 3 day YouTube delay).
 - 2026-12-12: tools/post_reels.py sends YouTube viewers to the home page and Instagram to "link in bio". Each script already has its own "link" with a utm_campaign per reel. Using that link in the YouTube description would show which story sends visitors. Tool change, so yours to decide.
-- 2026-12-12: new Pinterest board proposal "Gold coins and bars" (how to buy bars, coins, 1 kg bar, physical gold, storing and insuring): splits the 37-page buying board so each board stays on one topic. Add the id to build/data/pinterest_boards.json and I will map it in board_for().
+- 2026-12-12: new Pinterest board proposal "Gold coins and bars" (how to buy bars, coins, 1 kg bar, physical gold, storing and insuring): splits the 37-page buying board so each board stays on one topic. Add the id to build/data/pinterest_boards.json and I will map it in board_for(). Done 13 Dec: created by the CEO, mapped by A42.
 - 2026-12-12: profile proposals in ops/outbox/social/profile-2026-12-12.md.
+- 2026-12-13: site visits by utm_source and utm_campaign (instagram, youtube, pinterest per reel and per pin board) are needed to judge which stories and pins send visitors. Is there a site analytics export (Netlify or Supabase page views with the query string) that could be copied daily into ops/data/social/ as visits-YYYY-MM-DD.json? Tool change, yours to decide.
+- 2026-12-13: the 17:41 Dhaka social stats collection was not in the repo at 18:11; latest.json is from 02:26Z. If the 17:41 run is slower, moving A42 to after it lands (for example 18:25, still before the 18:41 posting run) would give me today's numbers. Schedule change, yours to decide.
+- 2026-12-13: YouTube channel analytics still all 0 on day 5 while per-video views arrive. Please check the YouTube Analytics permission in Postiz.
+
