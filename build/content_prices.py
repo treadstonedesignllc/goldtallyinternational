@@ -323,12 +323,14 @@ CUR_PAGES += [
       ("What purity is Thai gold?", "96.5%, which sits between 22K (91.67%) and 24K (99.9%) and is often called 23K in Thailand. Kilobars for larger investors are usually 99.99%."),
       ("Is there VAT on gold in Thailand?", "Gold bars of at least 96.5% purity that are not made into jewellery are exempt from VAT for registered traders, according to the Revenue Department. On plain gold jewellery made in Thailand, 7% VAT is charged only on the making charge and the price spread, not on the gold, according to the LBMA. Imported gold jewellery pays 7% VAT on its full value. Confirm the current rules with the Revenue Department."),
       ("Why is the ornament selling price higher than the bar price?", "The association's ornament selling price covers the shop's cost of turning gold into jewellery, and a making charge is added on top. When you sell an ornament back, the buying price is lower than for a bar of the same baht weight, because an ornament weighs 15.16 g per baht and has to be melted and refined.")]),
-    ("sek", "SEK", "Swedish kronor", "Gold price in Sweden today (SEK)", "Gold price in Sweden today",
+    ("sek", "SEK", "Swedish kronor", "Gold Price Today in Sweden: 24K, 18K (750) per Gram in SEK", "Gold price today in Sweden: 24K, 18K (750) and 14K (585) per gram in kronor",
      "Gold per gram, ounce and kilo in Swedish kronor, from 24K to 9K, with history.",
-     ["18K (750) is the standard for jewellery in Sweden.",
-      "As an EU member, Sweden exempts investment gold from VAT. Jewellery carries 25% VAT.",
-      "When selling, compare offers as a share of the melt value."],
-     [("Is there VAT on gold in Sweden?", "Investment gold is exempt; jewellery carries 25% VAT.")]),
+     ["<strong>Swedish law sets 375 thousandths (9K) as the lowest gold content an article can be sold as gold</strong>, and a gold article offered for sale must carry a fineness stamp and a name stamp approved and registered by Swedac, unless an accredited body has control stamped it (<a href='https://lagen.nu/1999:779' rel='noopener' target='_blank'>Lag (1999:779) om handel med ädelmetallarbeten</a>, sections 1, 5, 6 and 8). The fineness stamp gives the gold content in thousandths, so 750 is 18K and 585 is 14K. Control stamping is voluntary, and pieces under one gram need no name stamp (<a href='https://lagen.nu/1999:780' rel='noopener' target='_blank'>Förordning (1999:780)</a>, section 2). See <a href='/guides/gold-hallmarks-explained/'>gold stamps and hallmarks</a> for every fineness number.",
+      "<strong>As an EU member, Sweden exempts investment gold from VAT</strong>: bars of at least 995 thousandths in weights accepted by the bullion markets, and gold coins of at least 900 thousandths that meet the coin test (<a href='https://www.legislation.gov.uk/eudr/2006/112/article/344' rel='noopener' target='_blank'>Article 344, Directive 2006/112/EC</a>). Gold jewellery is an ordinary sale at 25% VAT. Between businesses, gold material of at least 325 thousandths falls under the reverse charge, where the buyer reports and pays the VAT (<a href='https://www.skatteverket.se/foretag/moms/sarskildamomsregler/omvandbetalningsskyldighet.4.47eb30f51122b1aaad28000258292.html' rel='noopener' target='_blank'>Skatteverket</a>). Confirm current rules with Skatteverket.",
+      "The board above shows the gold value only: the world price converted to kronor, before VAT, the dealer's premium and making charges. When you sell, a buyer pays below it to cover testing, refining and margin, so compare each offer as a share of the gold value of the same karat and weight; <a href='/guides/how-to-get-the-best-price-selling-gold-jewellery/'>how to get the best price selling gold jewellery</a> shows the steps."],
+     [("Is there VAT on gold in Sweden?", "Investment gold (bars of at least 995 thousandths and qualifying coins) is exempt under the EU scheme. Gold jewellery carries 25% VAT. Confirm current rules with Skatteverket."),
+      ("What is the lowest gold content allowed in Sweden?", "375 thousandths (9K). Under the precious metals act, an article with less gold may still say it contains gold, but it must be clear that it is below the level of a precious metal article."),
+      ("What does 750 mean on Swedish gold?", "It is the fineness stamp: 750 thousandths gold, which is 18K. 585 means 14K and 375 means 9K. Swedish law also requires a name stamp registered with Swedac, unless the piece is control stamped.")]),
     ("nok", "NOK", "Norwegian kroner", "Gold Price Today in Norway: 14K (585), 18K per Gram in NOK", "Gold price today in Norway: 24K, 18K (750) and 14K (585) per gram in kroner",
      "Gold per gram, ounce and kilo in Norwegian kroner, from 24K to 9K, with history.",
      ["<strong>Norwegian gold jewellery is usually stamped 585 (14K) or 750 (18K), and 375 (9K) has become more common</strong>, according to <a href='https://snl.no/gullstempel_og_s%C3%B8lvstempel' rel='noopener' target='_blank'>Store norske leksikon</a>. The number is the gold content in parts per thousand, so 585 is 58.5% gold. Under the precious metals act (edelmetalloven), in force since 1 January 2011, goods sold as precious metal must carry a fineness stamp, and as far as practically possible a responsibility mark that names the maker or importer, registered with Patentstyret. Justervesenet checks that fineness marks are correct (<a href='https://snl.no/edelmetalloven' rel='noopener' target='_blank'>Store norske leksikon: edelmetalloven</a>). See <a href='/guides/gold-hallmarks-explained/'>gold stamps and hallmarks</a> for every fineness number.",
@@ -828,7 +830,7 @@ EXTRA = {"usd": _usd_block, "bdt": _bajus_block, "inr": lambda: _national_block(
 
 UNITS = {"bdt": "gram and vori", "inr": "gram and 10 grams", "pkr": "tola and 10 grams", "npr": "tola and 10 grams",
          "lkr": "gram and sovereign (pawn)", "aed": "gram and tola", "sar": "gram", "hkd": "gram and tael", "thb": "gram and baht weight", "php": "gram", "idr": "gram",
-         "usd": "ounce and gram", "cad": "gram and ounce", "aud": "gram and ounce", "gbp": "gram and ounce", "try": "gram and ounce", "nok": "gram and ounce", "eur": "gram and ounce"}
+         "usd": "ounce and gram", "cad": "gram and ounce", "aud": "gram and ounce", "gbp": "gram and ounce", "try": "gram and ounce", "nok": "gram and ounce", "sek": "gram and ounce", "eur": "gram and ounce"}
 
 
 NAT_DESC = {
@@ -854,6 +856,7 @@ NAT_DESC = {
     "thb": "Gold price in Thailand today per baht weight (15.244 g bar, 15.16 g ornament) and per gram for 96.5% gold in baht, dated, with VAT rules and a price graph.",
     "jpy": "Gold price today in Japan per gram in yen for 24K (K24), 22K and 18K (K18), dated, with the price including 10% consumption tax and a price graph.",
     "mxn": "Gold price today in Mexico per gram in pesos for 24K, 18K, 14K and 10K, dated, with the gold value of a Centenario (37.5 g fine) and a price graph.",
+    "sek": "Gold price today in Sweden per gram in kronor for 24K, 18K (750) and 14K (585), dated, with Swedish fineness stamps, VAT on gold and a price graph.",
     "nok": "Gold price today in Norway per gram in kroner for 24K, 18K (750) and 14K (585), dated, with Norwegian gold stamps, 25% VAT rules and a price graph.",
     "eur": "Gold price today in euros per gram for 24K, 18K (750) and 14K (585), dated, with the EU VAT exemption for investment gold, fineness marks and a price graph.",
     "aed": "Gold rate in Dubai today: the dated Dubai Gold and Jewellery Group rate per gram and tola for 24K, 22K, 21K and 18K, with VAT, making charges and live price.",
@@ -1119,6 +1122,20 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
         faqs = [("What is the gold price per gram in South Africa today?",
                  f"At the last reported price ({d}), the gold value was {m(ref_karat_g(24))} per gram of 24K, {m(ref_karat_g(22))} of 22K, {m(ref_karat_g(18))} of 18ct, "
                  f"{m(ref_karat_g(14))} of 14ct and {m(ref_karat_g(9))} of 9ct, and {m(REF['oz'])} per troy ounce of pure gold. These are spot-based figures before VAT. Dealers sell above them and buy back below them. "
+                 "The board on this page shows the live figure.")] + faqs
+        fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
+    if slug == "sek" and ref_has("SEK"):
+        # Answer-first dated lede for "gold price today Sweden" per gram by karat (A41, 13 Dec, most impressions without a row, queue row 65)
+        d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+        m = lambda v: money_ref(v, "SEK")
+        lede = (f"<strong>Gold price today in Sweden: at the last reported price ({d}), 24K gold was {m(ref_karat_g(24))} per gram, "
+                f"18K (750) {m(ref_karat_g(18))} and 14K (585) {m(ref_karat_g(14))}, and one troy ounce of pure gold {m(REF['oz'])}, the gold value before VAT and the dealer's margin.</strong> "
+                "The board below updates live with the time of each price, for 24K to 9K and per ounce and kilo. Swedish gold carries a fineness stamp such as 750 or 585, "
+                "so weigh a piece and multiply by the matching row to check a quote. "
+                "For the same karats in other currencies see the <a href='/gold-price/18k/'>18K gold price</a> and the <a href='/gold-price/14k/'>14K gold price</a>.")
+        faqs = [("What is the gold price per gram in Sweden today?",
+                 f"At the last reported price ({d}), the gold value was {m(ref_karat_g(24))} per gram of 24K, {m(ref_karat_g(18))} of 18K (750), "
+                 f"{m(ref_karat_g(14))} of 14K (585) and {m(ref_karat_g(9))} of 9K (375). These are spot-based figures before VAT. Dealers sell above them and buy back below them. "
                  "The board on this page shows the live figure.")] + faqs
         fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     if slug == "nok" and ref_has("NOK"):
