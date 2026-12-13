@@ -11,10 +11,42 @@ _sc_steps = [
     ("Keep the paperwork", "Keep the buyer's invoice with your original purchase invoice. You may need both for tax."),
 ]
 
-guide("how-to-sell-gold-coins", "How to sell gold coins: where to sell and what you get", "Selling gold coins",
-      "Where to sell gold coins and how to judge an offer: work out the gold value, compare buyers, understand proof coins, and keep the records tax rules need.",
+
+def _sc_dated():
+    """Dated gold value of common coins (A41, queue row 62) from the reference spot price and the dated exchange-rate
+    snapshot; plain fallback without them. Melt value of the pure gold only, before any dealer margin."""
+    from registry import REF, REF_FX, ref_has, money_ref, OZT_G
+    if not REF:
+        return ('<p>For today\'s gold value of a coin, multiply its pure gold weight by the live <a href="/gold-price/24k/">24K gold price</a> '
+                'per gram, or use the <a href="/tools/gold-value-calculator/">gold value calculator</a>.</p>')
+    when = REF["updated"].strftime("%d %B %Y").lstrip("0")
+    g = REF["oz"] / OZT_G
+    coins = [("1 oz coin (Britannia, Maple Leaf, Krugerrand, Eagle)", 31.1035), ("Sovereign", 7.3224), ("1/10 oz coin", 3.1104)]
+    curs = [c for c in ("USD", "GBP", "EUR", "AUD", "CAD") if ref_has(c)]
+    rows = [[n] + [money_ref(g * w, c, 0) for c in curs] for n, w in coins]
+    fx = f" and exchange rates of {REF_FX['updated'].strftime('%d %B %Y').lstrip('0')}" if REF_FX and len(curs) > 1 else ""
+    return (f'<p>At the last reported spot price of {money_ref(REF["oz"], "USD", 0)} an ounce ({when}), the gold in a 1 oz coin was worth '
+            f'{money_ref(g * 31.1035, "USD", 0)} and the gold in a sovereign {money_ref(g * 7.3224, "USD", 0)}. Gold value at that spot price' + fx
+            + ', before any dealer margin:</p>'
+            + tbl(["Coin"] + [f"Gold value ({c})" for c in curs], rows, "Gold value of common coins at the dated spot price")
+            + '<p>Bullion dealers usually offer a little below these figures. For the live figure, see the <a href="/gold-price/24k/">24K gold price today</a>.</p>')
+
+
+def _sc_faq_sov():
+    from registry import REF, money_ref, OZT_G
+    base = ("A gold sovereign contains 7.3224 g of pure gold (7.988 g of 22K gold), so its gold value is 7.3224 times the price of a gram of pure gold. "
+            "Common dates sell to dealers close to that value; rare dates and proofs can be worth more to a coin dealer.")
+    if not REF:
+        return base
+    when = REF["updated"].strftime("%d %B %Y").lstrip("0")
+    return base + f" At the spot price of {when} the gold in a sovereign was worth about {money_ref(REF['oz'] / OZT_G * 7.3224, 'USD', 0)}."
+
+
+guide("how-to-sell-gold-coins", "How to Sell Gold Coins: Best Places and How Much You Get", "Selling gold coins",
+      "How to sell gold coins: today's gold value of a 1 oz coin and a sovereign, where dealers, mints and auctions pay most, and the tax records to keep.",
       "sell", 8, EX + f'''
 <p><strong>To sell gold coins, work out the value of the gold they contain, then ask at least three buyers, such as bullion dealers, coin dealers and the issuing mint where it buys back, for a written price per coin.</strong> For bullion coins, the best offer is the one closest to the gold value. Collectable and proof coins are different: ask a specialist coin dealer first, because a bullion buyer may pay only for the gold.</p>
+{_sc_dated()}
 
 <h2>Step by step</h2>
 <ol>{"".join(f"<li><strong>{a}.</strong> {b}</li>" for a, b in _sc_steps)}</ol>
@@ -52,10 +84,11 @@ guide("how-to-sell-gold-coins", "How to sell gold coins: where to sell and what 
 
 <h2>Selling coins by post</h2>
 <p>Many dealers buy by post. Before you ship, get the price locked in writing, check that the dealer's insured shipping covers the full value, photograph each coin and keep proof of posting. Ask what happens if the coins arrive and the dealer disputes the condition. For the wider checks that apply to any sale, read <a href="/guides/how-to-sell-gold-safely/">how to sell gold safely</a>, and see <a href="/guides/gold-premium-over-spot/">gold premium over spot</a> for how the gap between buy and sell prices works.</p>''',
-      faqs=[("Where is the best place to sell gold coins?", "For bullion coins, bullion dealers and mints that buy back usually pay closest to the gold value. For rare or proof coins, ask a specialist coin dealer or auction house. Compare at least three written quotes."),
+      faqs=[("How much is a gold sovereign worth?", _sc_faq_sov()),
+            ("Where is the best place to sell gold coins?", "For bullion coins, bullion dealers and mints that buy back usually pay closest to the gold value. For rare or proof coins, ask a specialist coin dealer or auction house. Compare at least three written quotes."),
             ("Do dealers pay spot price for gold coins?", "Dealers usually pay slightly below the spot value of the gold in a coin, because they need a margin to resell it. Compare each offer as a percentage of the gold value."),
             ("Are proof gold coins worth more when selling?", "Sometimes, but often not. Proof coins sell new at a large premium, and many buyers pay little more than the gold value for modern proofs. Rare older proofs can be different."),
             ("Do I pay tax when I sell gold coins?", "It depends on your country. UK residents pay no capital gains tax on Britannias and sovereigns. Gains on other coins may be taxable. Check with your tax authority.")],
       tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/gold-price/24k/", "24K gold price today"), ("/tools/gold-unit-converter/", "Unit Converter")],
       keyfigs=[("1 oz coin gold", "31.104 g"), ("Sovereign gold", "7.322 g"), ("US cash report", "Over $10,000")],
-      howto=_sc_steps, date="2026-12-07", cat="howto")
+      howto=_sc_steps, date="2026-12-07", updated="2026-12-13", cat="howto")
