@@ -1,1 +1,301 @@
-{}
+{
+ "id": "sample-33",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "slot_utc": "2026-12-13T18:00Z",
+ "music": "rise",
+ "title": "The golden hat that may be a calendar",
+ "lesson": "The Berlin Gold Hat, made in Bronze Age Europe around 1000 to 800 BC, is a cone about 75 cm tall hammered from a single piece of gold about as thin as paper and weighing about 490 g. Its rows of stamped symbols are read by researchers as a lunisolar calendar that can count a 19-year cycle of 228 solar months and 235 lunar months, and some say it could help predict lunar eclipses. It appeared for sale in 1995 and nobody knows where it was found.",
+ "surprise": "A 3,000-year-old gold hat may be a calendar that tracks the sun and the moon over 19 years.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "museum",
+   "camera": "punch",
+   "prop": {
+    "type": "goldhat",
+    "pos": "right"
+   },
+   "title": "This golden hat may be a calendar.",
+   "highlight": [
+    "hat",
+    "calendar."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "confident",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "3000",
+     "s": "pop"
+    },
+    {
+     "at": "calendar",
+     "s": "impact"
+    }
+   ],
+   "say": "This golden hat is about 3,000 years old. And it might be a calendar."
+  },
+  {
+   "type": "story",
+   "setting": "museum",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "hat",
+     "s": "pop"
+    },
+    {
+     "at": "closer",
+     "s": "whoosh"
+    }
+   ],
+   "say": "A calendar? On a hat? How would that even work? Let's look closer."
+  },
+  {
+   "type": "goldhat",
+   "mode": "hat",
+   "title": "The Berlin Gold Hat",
+   "cue": "Berlin",
+   "height_cue": "75",
+   "piece_cue": "single",
+   "thin_cue": "Thin",
+   "weight_cue": "490",
+   "top_label": "Bronze Age Europe",
+   "height_label": "About 75 cm",
+   "piece_label": "One piece of gold",
+   "thin_label": "Thin as paper",
+   "label": "About 490 grams",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "Berlin",
+     "s": "ding"
+    },
+    {
+     "at": "75",
+     "s": "pop"
+    },
+    {
+     "at": "hammered",
+     "s": "impact"
+    },
+    {
+     "at": "Thin",
+     "s": "pop"
+    },
+    {
+     "at": "490",
+     "s": "coin"
+    }
+   ],
+   "say": "It's the Berlin Gold Hat, from Bronze Age Europe. About 75 centimetres tall, hammered from one single piece of gold. Thin as paper, it weighs about 490 grams."
+  },
+  {
+   "type": "goldhat",
+   "mode": "rings",
+   "title": "Look at the pattern",
+   "cue": "Row",
+   "rings_cue": "rings",
+   "punch_cue": "punched",
+   "top_label": "Rings, discs and moons",
+   "label": "Punched in, one by one",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "pattern",
+     "s": "whoosh2"
+    },
+    {
+     "at": "Row",
+     "s": "pop"
+    },
+    {
+     "at": "rings",
+     "s": "pop"
+    },
+    {
+     "at": "moons",
+     "s": "pop"
+    },
+    {
+     "at": "punched",
+     "s": "impact"
+    }
+   ],
+   "say": "Now look at the pattern. Row after row of rings, discs and crescent moons, each one punched into the gold."
+  },
+  {
+   "type": "goldhat",
+   "mode": "cycle",
+   "title": "A calendar for sun and moon",
+   "riser": true,
+   "cue": "calendar",
+   "count_cue": "Counted",
+   "years_cue": "19",
+   "sun_cue": "228",
+   "moon_cue": "235",
+   "top_label": "A calendar?",
+   "years_label": "19 years",
+   "sun_label": "sun months",
+   "moon_label": "moon months",
+   "label": "Sun and moon, kept in step",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "twist",
+     "s": "whoosh2"
+    },
+    {
+     "at": "calendar",
+     "s": "impact"
+    },
+    {
+     "at": "Counted",
+     "s": "ding"
+    },
+    {
+     "at": "19",
+     "s": "impact"
+    },
+    {
+     "at": "228",
+     "s": "pop"
+    },
+    {
+     "at": "235",
+     "s": "pop"
+    }
+   ],
+   "say": "Here's the twist. Researchers think those symbols are a calendar. Counted the right way, they track a 19 year cycle: 228 sun months and 235 moon months.",
+   "hold": 0.4
+  },
+  {
+   "type": "goldhat",
+   "mode": "mystery",
+   "title": "Still a mystery",
+   "cue": "predict",
+   "eclipse_cue": "eclipses",
+   "found_cue": "Nobody",
+   "sale_cue": "sale",
+   "top_label": "Eclipses of the moon?",
+   "found_label": "Found where?",
+   "sale_label": "For sale, 1995",
+   "label": "Nobody knows",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "shrug"
+   },
+   "sfx": [
+    {
+     "at": "predict",
+     "s": "whoosh"
+    },
+    {
+     "at": "eclipses",
+     "s": "impact"
+    },
+    {
+     "at": "strangest",
+     "s": "pop"
+    },
+    {
+     "at": "Nobody",
+     "s": "ding"
+    },
+    {
+     "at": "sale",
+     "s": "impact"
+    }
+   ],
+   "say": "Some say it could even help predict eclipses of the moon. And the strangest part? Nobody knows where it was found. It simply turned up for sale in 1995."
+  },
+  {
+   "type": "story",
+   "setting": "museum",
+   "prop": {
+    "type": "goldhat",
+    "pos": "right"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "happy",
+     "pose": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "sky",
+     "s": "ding"
+    },
+    {
+     "at": "head",
+     "s": "coin"
+    }
+   ],
+   "say": "So 3,000 years ago, someone may have worn the sky on their head."
+  },
+  {
+   "type": "end",
+   "line": "A gold hat that counts the sky",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "This golden hat is about 3,000 years old, and it may be a calendar.\n\nThe Berlin Gold Hat was made in Bronze Age Europe, around 1000 to 800 BC. It is about 75 cm tall, hammered from a single piece of gold as thin as paper, and weighs about 490 grams. Its rows of punched rings, discs and crescent moons are read by researchers as a calendar for the sun and the moon: counted the right way, they can track a 19 year cycle of 228 solar months and 235 lunar months. Some researchers say it could even help predict eclipses of the moon. Nobody knows where it was found: it turned up for sale in 1995, and a Berlin museum bought it in 1996.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#history",
+  "#archaeology",
+  "#bronzeage",
+  "#didyouknow",
+  "#goldfacts"
+ ],
+ "link": "https://www.goldtallyinternational.com/?utm_source=instagram&utm_medium=social&utm_campaign=tally-gold-hat-calendar",
+ "sources": [
+  "Wikipedia, Berlin Gold Hat: created c. 1000 to 800 BC; overall height 745 mm; 490 g; hammered seamlessly from a single piece, average thickness 0.6 mm; symbols probably represent a lunisolar calendar; put on sale in the international arts trade in 1995, bought by the Berlin Museum fur Vor- und Fruhgeschichte in 1996; find place assumed southern Germany or Switzerland, no further details known. https://en.wikipedia.org/wiki/Berlin_Gold_Hat",
+  "Google Arts and Culture (Staatliche Museen zu Berlin), Golden Ceremonial Hat (Berlin Gold Hat): Late Bronze Age, 1000 to 800 BCE; the ornaments allow a nineteen-year lunisolar cycle of 228 solar months and 235 lunar months to be calculated; could be used to predict lunar eclipses. https://artsandculture.google.com/asset/golden-ceremonial-hat-berlin-gold-hat-artist-unknown/hAGC3knXgLdPZg",
+  "Live Science, Berlin gold hat: made around 3,000 years ago from a single sheet of hammered gold; a 2008 study by archaeologist Wilfried Menghin found it can convert between lunar and solar dates and predict lunar eclipses; acquired by the museum in 1996, find place unclear. https://www.livescience.com/archaeology/berlin-gold-hat-a-3-000-year-old-ceremonial-headdress-that-a-cult-used-to-track-the-sun-moon-and-lunar-eclipses",
+  "The Berliner, Object lesson: Berlin Gold Hat (21 Dec 2023): 74.5 cm tall, weighs 490 grams, forged from a single piece of gold, as thin as paper; can mark Metonic cycles; first offered for sale in 1995. https://www.the-berliner.com/berlin/object-lesson-berlin-gold-hat-bronze-age-calendar-neues-museum/"
+ ]
+}

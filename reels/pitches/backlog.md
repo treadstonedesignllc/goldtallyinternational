@@ -80,7 +80,7 @@ Builders and A36: take the highest unused pitch, mark it `USED <date> slot <N>` 
 - Sources: https://www.curtin.edu.au/news/media-release/curtin-research-finds-fools-gold-not-so-foolish-after-all/ ; https://www.livescience.com/pyrite-real-gold.html ; https://sciencedaily.com/releases/2021/06/210625100529.htm
 - Visuals: a jester's hat landing on a pyrite cube; zoom into the crystal lattice with gold atoms lined along a crack on "dislocations"; a hair cross-section for scale.
 
-### 11. The hat that was a calendar (added 2026-12-11)
+### 11. The hat that was a calendar (added 2026-12-11) USED 2026-12-13 slot 2 (33.json)
 - Hook: A 3,000-year-old golden hat could predict the moon.
 - Learns: The Berlin Gold Hat (about 1000 to 800 BCE, about 74 cm tall, 490 g of gold beaten thin as paper) is covered in rings and discs. Researchers read them as a lunisolar calendar.
 - Twist: Its symbols let the wearer count a 19-year cycle of 228 solar months and 235 lunar months, which keeps sun and moon calendars in step.
@@ -125,7 +125,7 @@ Builders and A36: take the highest unused pitch, mark it `USED <date> slot <N>` 
 - Sources: https://collection.sciencemuseumgroup.org.uk/objects/co87800/copy-of-an-etruscan-denture-europe-1901-1930-dental-bridge ; https://exhibits.library.utoronto.ca/exhibits/show/history-dentures/dental-prosthesis-during-class/the-etruscans
 - Visuals: a gold band wrapping around a row of teeth; an ox blinking on "oxen"; a map of Italy with "700 BCE" marker.
 
-### 17. The bank that owns two bars (added 2026-12-11) USED 2026-12-13 slot 2 (33.json)
+### 17. The bank that owns two bars (added 2026-12-11)
 - Hook: The Bank of England guards 400,000 gold bars but owns two.
 - Learns: About 400,000 bars sit in nine vaults under London, held for the UK government, other central banks and some firms. It is the second-largest gold store in the world after the New York Fed. Bars rest on pallets of 80, about a tonne each.
 - Twist: The Bank itself owns only two bars, and both are in its museum.

@@ -281,6 +281,41 @@ function eggWatch(cx, cy, k) {
 function eggSvg(cx, cy, k, id) { const f = "url(#" + id + ")"; return eggStand(cx, cy, k, f) + eggLower(cx, cy, k, f) + eggLid(cx, cy, k, f); }
 
 /* ---------- props ---------- */
+
+/* ---------- the Berlin Gold Hat (episode 33): a tall cone of beaten gold covered in rows of stamped symbols ---------- */
+function hatHW(y) { const t = Math.min(1, Math.max(0, -y / 430)); return 110 - 86 * Math.pow(t, .85); }
+function hatParts() {
+  // local coords: base centre at 0,0, tip cap top at about -470
+  let L = "M-110 0", R = "";
+  for (let y = 0; y >= -430; y -= 10) L += " L" + (-hatHW(y)).toFixed(1) + " " + y;
+  for (let y = -430; y <= 0; y += 10) R += " L" + hatHW(y).toFixed(1) + " " + y;
+  const outline = L + " Q-24 -476 0 -476 Q24 -476 24 -430" + R + "Z";
+  const rows = [[-38, 15, "disc"], [-92, 13, "moon"], [-144, 12, "disc"], [-194, 11, "eye"], [-242, 10, "disc"], [-288, 9, "moon"], [-330, 8, "disc"], [-370, 7, "eye"], [-404, 6, "disc"]];
+  const orn = []; let ridges = "";
+  rows.forEach(([y, r, kind], ri) => {
+    const hw = hatHW(y) - r - 6, step = r * 2.7, n = Math.max(1, Math.floor(2 * hw / step) + 1), x0 = -((n - 1) * step) / 2;
+    for (let k = 0; k < n; k++) orn.push({ x: x0 + k * step, y, r, kind, row: ri });
+    const yr = y - r - 8, w = hatHW(yr) - 2;
+    ridges += '<path d="M' + (-w).toFixed(1) + ' ' + yr + ' Q0 ' + (yr + 6) + ' ' + w.toFixed(1) + ' ' + yr + '" stroke="#8A5E12" stroke-width="3" fill="none" opacity=".7"/>';
+  });
+  return { outline, orn, ridges };
+}
+function hatOrn(o, fill) {
+  const r = o.r, st = ' stroke="#7A5514" stroke-width="' + Math.max(1.5, r * .16).toFixed(1) + '"';
+  if (o.kind === "moon") return '<path d="M' + (-r) + ' 0 A' + r + ' ' + r + ' 0 1 0 ' + r + ' 0 A' + (r * 1.1) + ' ' + (r * .75) + ' 0 1 1 ' + (-r) + ' 0Z" fill="' + fill + '"' + st + '/>';
+  if (o.kind === "eye") return '<path d="M' + (-r * 1.2) + ' 0 Q0 ' + (-r * 1.1) + ' ' + (r * 1.2) + ' 0 Q0 ' + (r * 1.1) + ' ' + (-r * 1.2) + ' 0Z" fill="' + fill + '"' + st + '/><circle r="' + (r * .38).toFixed(1) + '" fill="#8A5E12"/>';
+  return '<circle r="' + r + '" fill="' + fill + '"' + st + '/><circle r="' + (r * .55).toFixed(1) + '" fill="none"' + st + '/><circle r="' + (r * .16).toFixed(1) + '" fill="#8A5E12"/>';
+}
+function hatStar(sz) { let d = ""; for (let k = 0; k < 16; k++) { const a = Math.PI / 8 * k - Math.PI / 2, rr = k % 2 ? sz * .42 : sz; d += (k ? " L" : "M") + (Math.cos(a) * rr).toFixed(1) + " " + (Math.sin(a) * rr).toFixed(1); } return '<path d="' + d + 'Z" fill="#FFF0B8" stroke="#8A5E12" stroke-width="2.5"/>'; }
+function hatGrad(id) { return '<linearGradient id="' + id + '" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9A6A16"/><stop offset=".3" stop-color="#F0C75A"/><stop offset=".48" stop-color="#FFF0B8"/><stop offset=".7" stop-color="#E3B54A"/><stop offset="1" stop-color="#8A5E12"/></linearGradient>'; }
+function goldHatSvg(id, orns) {
+  const P = hatParts();
+  return '<ellipse cx="0" cy="4" rx="196" ry="40" fill="#8A5E12"/><ellipse cx="0" cy="0" rx="192" ry="34" fill="url(#' + id + ')" stroke="#7A5514" stroke-width="5"/>' +
+    '<path d="' + P.outline + '" fill="url(#' + id + ')" stroke="#7A5514" stroke-width="5" stroke-linejoin="round"/>' + P.ridges +
+    (orns === false ? "" : P.orn.map(o => '<g transform="translate(' + o.x.toFixed(1) + ' ' + o.y + ')">' + hatOrn(o, "url(#" + id + ")") + '</g>').join("")) +
+    '<g transform="translate(0 -452)">' + hatStar(20) + '</g>' +
+    '<path d="M-60 -20 Q-70 -200 -14 -420" stroke="#FFFFFF" stroke-width="10" fill="none" opacity=".28" stroke-linecap="round"/>';
+}
 function propEsc(v) { return String(v).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]); }
 function prop(type, label) {
   const lab = label ? `<text x="200" y="380" text-anchor="middle" font-family="Inter" font-weight="800" font-size="40" fill="#F7F1E3">${label}</text>` : "";
@@ -321,6 +356,7 @@ function prop(type, label) {
     egg: `<defs>${eggGrad("peg")}<radialGradient id="pegg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".6"/><stop offset="1" stop-color="#FFC93A" stop-opacity="0"/></radialGradient></defs><circle cx="200" cy="250" r="150" fill="url(#pegg)"/>${eggSvg(200, 240, .9, "peg")}`,
     foil: `<defs><linearGradient id="pfl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><radialGradient id="pflg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".55"/><stop offset="1" stop-color="#FFC93A" stop-opacity="0"/></radialGradient></defs><circle cx="200" cy="200" r="180" fill="url(#pflg)"/><path d="M110 90 Q200 70 300 100 L290 320 Q200 300 100 320Z" fill="url(#pfl)" stroke="#7A5514" stroke-width="6"/><path d="M140 120 Q170 112 200 116 L196 190 Q168 188 136 192Z" fill="#FFFFFF" opacity=".35"/><circle cx="200" cy="210" r="9" fill="#FFFFFF"/><circle cx="200" cy="210" r="22" fill="none" stroke="#FFF6DC" stroke-width="4" opacity=".7"/>` + [[40, 200], [70, 160], [60, 250]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="10" fill="#8FE0A8"/>`).join("") + `<path d="M330 200 L380 200 M330 170 L370 150 M330 235 L375 255" stroke="#8FE0A8" stroke-width="7" stroke-linecap="round"/>`,
     gstatue: `<defs>${statueGrad("gst", true)}<radialGradient id="gstg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".55"/><stop offset="1" stop-color="#FFC93A" stop-opacity="0"/></radialGradient></defs><circle cx="200" cy="230" r="190" fill="url(#gstg)"/>${statueSvg(200, 390, .62, "url(#gst)", "#7A5514")}`,
+    goldhat: `<defs>${hatGrad("phg")}<radialGradient id="phgl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".55"/><stop offset="1" stop-color="#FFC93A" stop-opacity="0"/></radialGradient></defs><circle cx="200" cy="210" r="190" fill="url(#phgl)"/><g transform="translate(200 362) scale(.7)">${goldHatSvg("phg")}</g>`,
     bar: `<path d="M70 250 L120 120 L300 120 L350 250Z" fill="#E3B54A" stroke="#A8761C" stroke-width="6"/><path d="M120 120 L300 120 L280 150 L140 150Z" fill="#FFF0B8" opacity=".6"/><text x="210" y="215" text-anchor="middle" font-family="Inter" font-weight="800" font-size="34" fill="#7A5514">999.9</text>`
   };
   const own = type === "phone" || (type === "magnifier" && String(label || "").trim().length <= 8);
