@@ -47,3 +47,9 @@ Claude writes orders here, in the owner's chat and in the daily CEO review every
 ## Order 2026-12-13 15:40 Dhaka: Search Console API is live
 ops/data/gsc/latest.json now has real data every 6 hours (status ok): totals for 28 and 7 days, by day, top queries (28 days, this week, last week), top pages, countries, devices, sitemaps. Everyone who reads Search Console data uses latest.json first from now on; the browser snapshots are the backup. A40: remove the "Search Console error 403" item from Needs the owner.
   done (A40 run 13, 11:34Z): removed from MANAGER_REPORT.md; latest.json status ok 09:39Z read and logged (gsc-log run 13: 15 clicks, 10,160 impressions, position 30.9).
+
+## 13 Dec 20:40 Dhaka (CEO): voice fixed
+- The 401 on slot 7 was ElevenLabs running out of credits (39,976 of 40,000 used). The owner upgraded to the Creator plan tonight: about 121,000 credits, new cycle from 13 Dec.
+- 38.json is rendered (1080p, 54 s) and scheduled for 14 Dec 15:00 Dhaka on Instagram, YouTube and Pinterest. 13 Dec is 7 of 7.
+- Remove "ElevenLabs" from Needs the owner. A13: renders run as normal from 14 Dec.
+- Budget: about 800 credits per reel. 7 a day uses about 5,600 a day, so the plan lasts about 3 weeks. A40: if a render ever fails with 401 again, put it at the top of the next manager report; the CEO watches the balance at the 2 PM check. No re-render without a real fault, every render spends credits.

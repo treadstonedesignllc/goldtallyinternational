@@ -48,7 +48,7 @@ Totals: 26 open (3 P1, 19 P2, 4 P3), 80 done. Closed since the last board: none.
 - Click work: A41 row 68 /guides/gold-karats-explained/ (BIS 9K grade fixed), row 69 /guides/how-to-buy-gold-in-the-uk/ (pre-1837 sovereign CGT corrected), row 70 /gold-price/nzd/ (GST fine metal rule sourced).
 - Search: A07 growth review, plans reordered by queries (Brazil buying guide first in GUIDES_PLAN.md; 585 and 14K first in CONTENT_PLAN.md); gsc_pull keeps the top 250 queries. A40 run 13 and 12:03Z pull. A25 llms.txt "Gold prices today" ledes of 22 currency pages instead of duplicate .md URLs. A21 sweep 5 (two A03 tasks).
 - Data: A27 BAJUS history July backfill (74 rows from 1 Jul) and link to the history page. A01 Signal brief (Hormuz). A16: weekend, nothing published.
-- Reels: slot 6 37.json (edible gold) delivered; slot 7 38.json (gold-making bacteria) written and checked, **not rendered: voice service 401**. 13 Dec ends 6 of 7. A36 golden stool draft, A37 storyboard (no stool prop, split scene 3), A38 voice pass. A42 packaging 32 to 38 (person or number led titles, topic hashtags), Pinterest "Gold Coins and Bars" mapped, first per-reel ranking.
+- Reels: slot 6 37.json (edible gold) delivered; slot 7 38.json (gold-making bacteria) written and checked, rendered 20:30 after the voice plan upgrade and scheduled 14 Dec 15:00. 13 Dec is 7 of 7. A36 golden stool draft, A37 storyboard (no stool prop, split scene 3), A38 voice pass. A42 packaging 32 to 38 (person or number led titles, topic hashtags), Pinterest "Gold Coins and Bars" mapped, first per-reel ranking.
 - Ops: ops/AGENTS.md table now shows A37 17:27, A38 18:37, A29 Sunday added (A40 ask).
 
 ## Watch list
@@ -65,7 +65,6 @@ Totals: 26 open (3 P1, 19 P2, 4 P3), 80 done. Closed since the last board: none.
 - Housekeeping: next once-daily pass at the 14 Dec 00:52Z run (first moves due 22 Dec).
 
 ## Needs the owner
-- **NEW, reels: the voice service (ElevenLabs) returns HTTP 401**, so 13 Dec slot 7 (38.json, checked and ready) did not render, and every later reel will fail the same way. Check ELEVENLABS_API_KEY in the repository secrets and the account's status or quota (A38, reels/pitches/done.md line 35).
 - **Web fetch in scheduled runs** refuses many source pages (GOV.UK, mint sites, CBIC, some news sites), so A02, A10, A11, A01 and A27 cannot open every source they need.
 - For the CEO: A42's profile proposals in ops/outbox/social/profile-2026-12-12.md; A35 adds the Pinterest display name "Gold Tally International" and the www home page in every profile's website field.
 - Reels: voice plan size (A38, ops/data/voice-cast.md: 500,000 characters a month is safe).
