@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-12T18:22:00Z",
-  "price_note": "Gold markets are closed for the weekend and reopen on Sunday evening US time; the latest price confirmed in this run is spot gold at $3,726.70 an ounce at 8:32 a.m. ET on Friday 11 December, up 1.21% on the day after an overnight low of $3,640.90, Kitco reported.",
+  "updated": "2026-12-13T00:16:00Z",
+  "price_note": "Gold markets are closed for the weekend and reopen on Sunday evening US time; spot gold was last trading at $3,727.10 an ounce at 5:02 p.m. ET on Friday 11 December, up $44.90 or 1.22% on the day, Kitco reported.",
   "fundamental": {
     "score": -0.73,
     "confidence": "Medium"
   },
-  "headline": "Gold rests near $3,727 over the weekend as US data and three central bank decisions come next",
-  "summary": "Gold markets are closed for the weekend after spot gold rebounded 1.21% to $3,726.70 early on Friday from an overnight low of $3,640.90, as the dollar, Treasury yields and oil eased, Kitco reported. The Fed's rise to 4.00% to 4.25% on 9 December and projections of two more quarter-point rises in 2027 remain the main weight on gold, with the dollar index near its highest level since March 2025. Oil fell to its lowest since August on hopes of de-escalation with Iran, but on Saturday Iran International reported a supertanker hit a mine in the Strait of Hormuz and Iran announced a second nationwide shutdown over fuel shortages. Next week brings US producer prices on Tuesday, retail sales on Wednesday and rate decisions from the Bank of England, the ECB and the Bank of Japan. Bearish weight is 7 and bullish weight 3 out of 11, a reading of -0.73 with medium confidence.",
+  "headline": "Gold ends the week at $3,727 as markets wait for US producer prices and three central bank decisions",
+  "summary": "Spot gold ended Friday at $3,727.10 an ounce, up 1.22% on the day, as the dollar and Treasury yields eased and oil fell to its lowest since August, Kitco reported. The Fed's rise to 4.00% to 4.25% on 9 December and projections of about half a point of further rises in 2027 remain the main weight on gold, with the dollar index still above 105. US consumer prices fell 0.1% in November and were 3.7% higher than a year earlier, the Bureau of Labor Statistics said, while new mine strikes on tankers in the Strait of Hormuz keep conflict risk in the market. Next week brings US producer prices on Tuesday, retail sales on Wednesday and rate decisions from the Bank of England, the ECB and the Bank of Japan. Bearish weight is 7 and bullish weight 3 out of 11, a reading of -0.73 with medium confidence.",
   "factors": [
     {
       "name": "US interest rates",
       "direction": "bearish",
       "weight": 3,
-      "detail": "The Fed raised its policy rate by a quarter point to 4.00% to 4.25% on 9 December, and its projections point to two more quarter-point rises in 2027, with eight of 18 officials projecting three, Kitco reported. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
+      "detail": "The Fed raised its policy rate by a quarter point to 4.00% to 4.25% on 9 December, and its updated projections point to about half a point of further rises in 2027, with eight of 18 officials projecting three more quarter-point rises, Kitco reported. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
       "source": {
-        "title": "Kitco: Gold and silver rebound as crude oil, U.S. dollar and Treasury yields retreat",
-        "url": "https://www.kitco.com/news/article/2026-12-11/gold-and-silver-rebound-crude-oil-us-dollar-and-treasury-yields-retreat"
+        "title": "Kitco: Gold reclaims $3,700, silver recovers as falling oil prices temper inflation concerns",
+        "url": "https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation"
       }
     },
     {
@@ -32,10 +32,10 @@
       "name": "US inflation",
       "direction": "bearish",
       "weight": 1,
-      "detail": "US consumer prices fell 0.1% in November and annual inflation eased to 3.7%, mostly because of gasoline, while food and shelter costs stayed firm, Kitco reported. Inflation well above the Fed's 2% goal supports the case for further rate rises.",
+      "detail": "US consumer prices fell 0.1% in November on a seasonally adjusted basis, mostly because gasoline fell 8.6%, and were 3.7% higher than a year earlier, the Bureau of Labor Statistics said. Prices excluding food and energy rose 0.2% on the month and 2.9% on the year, while food rose 0.5% and shelter 0.4%. Inflation well above the Fed's 2% goal supports the case for further rate rises.",
       "source": {
-        "title": "Kitco: Gold and silver rebound as crude oil, U.S. dollar and Treasury yields retreat",
-        "url": "https://www.kitco.com/news/article/2026-12-11/gold-and-silver-rebound-crude-oil-us-dollar-and-treasury-yields-retreat"
+        "title": "Bureau of Labor Statistics: Consumer Price Index, November 2026",
+        "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm"
       }
     },
     {
@@ -72,21 +72,29 @@
       "name": "Iran and the Strait of Hormuz",
       "direction": "neutral",
       "weight": 1,
-      "detail": "On Saturday the IRGC said a supertanker carrying more than two million barrels hit a naval mine in the Strait of Hormuz, Iran announced its second nationwide shutdown in four days over fuel shortages, and Iran's foreign ministry denied receiving a US offer of medicine and gasoline in exchange for a 72-hour halt to attacks on ships, Iran International reported. Continued conflict supports safe asset demand, while the hopes of de-escalation seen on Friday reduce it.",
+      "detail": "The IRGC said a supertanker carrying more than two million barrels struck a sea mine, exploded and caught fire in the southern Strait of Hormuz on Friday night, Dawn reported, and Iran announced its second nationwide shutdown in four days over fuel shortages, Iran International reported. Continued conflict supports safe asset demand, while the hopes of de-escalation seen on Friday reduce it.",
       "source": {
-        "title": "Iran International: US says Iran puts missiles before medicine, Tehran denies receiving aid offer",
-        "url": "https://www.iranintl.com/en/liveblog/202612126297"
+        "title": "Dawn: Supertanker with 2m-barrel oil explodes in Hormuz",
+        "url": "https://www.dawn.com/news/2050884/supertanker-with-2m-barrel-oil-explodes-in-hormuz"
       }
     }
   ],
   "news": [
     {
-      "date": "2026-12-12",
-      "title": "Supertanker hits a mine in the Strait of Hormuz as Iran orders a second nationwide shutdown over fuel shortages",
-      "source": "Iran International",
-      "url": "https://www.iranintl.com/en/liveblog/202612126297",
+      "date": "2026-12-13",
+      "title": "IRGC says a supertanker with more than two million barrels struck a mine and caught fire in the southern Strait of Hormuz",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2050884/supertanker-with-2m-barrel-oil-explodes-in-hormuz",
       "impact": "bullish",
       "why": "New shipping incidents in the Strait of Hormuz keep the conflict risk that supports safe asset demand."
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Spot gold ends Friday at $3,727.10, up 1.22%, as falling oil eases inflation concerns",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation",
+      "impact": "bullish",
+      "why": "A softer dollar and lower yields reduce the cost of holding gold for most buyers."
     },
     {
       "date": "2026-12-11",
@@ -98,33 +106,25 @@
     },
     {
       "date": "2026-12-11",
-      "title": "Gold rebounds 1.21% to $3,726.70 early on Friday as the dollar, Treasury yields and oil retreat",
-      "source": "Kitco",
-      "url": "https://www.kitco.com/news/article/2026-12-11/gold-and-silver-rebound-crude-oil-us-dollar-and-treasury-yields-retreat",
-      "impact": "bullish",
-      "why": "A softer dollar and lower yields reduce the cost of holding gold for most buyers."
+      "title": "Markets price an 80% chance of a Bank of Japan rise on Friday and a near certain ECB rise, with about 80% odds of a Fed rise in January",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/analysis/week-ahead-boe-ecb-and-boj-take-the-spotlight-after-fed-hike-202612110905",
+      "impact": "bearish",
+      "why": "Expected rate rises at home and abroad add to the cost of holding gold, which pays no interest."
     },
     {
-      "date": "2026-12-11",
-      "title": "Markets expect rate rises from the ECB and the Bank of Japan next week, with about a 90% chance priced for the Bank of England",
-      "source": "Trading Economics",
-      "url": "https://tradingeconomics.com/articles/12112026162654.htm",
+      "date": "2026-12-10",
+      "title": "US consumer prices fall 0.1% in November as gasoline drops 8.6%, leaving annual inflation at 3.7%",
+      "source": "Bureau of Labor Statistics",
+      "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
       "impact": "neutral",
-      "why": "Rate rises abroad can weaken the dollar against other currencies, but they also add to the global rise in the cost of holding gold."
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Senate clears the stopgap spending bill, keeping the US government funded",
-      "source": "The Washington Times",
-      "url": "https://www.washingtontimes.com/news/2026/dec/11/government-shutdown-averted-senate-clears-stopgap-spending-bill/",
-      "impact": "neutral",
-      "why": "Averting a shutdown removes one source of safe asset demand for gold."
+      "why": "Lower monthly prices ease pressure on the Fed, but annual inflation stays well above its 2% goal."
     },
     {
       "date": "2026-12-09",
-      "title": "Fed raises rates to 4.00% to 4.25% and projects two more quarter-point rises in 2027",
+      "title": "Fed raises rates to 4.00% to 4.25% and projects about half a point of further rises in 2027",
       "source": "Kitco",
-      "url": "https://www.kitco.com/news/article/2026-12-11/gold-and-silver-rebound-crude-oil-us-dollar-and-treasury-yields-retreat",
+      "url": "https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation",
       "impact": "bearish",
       "why": "Expected rate rises raise the cost of holding gold, which pays no interest."
     },
@@ -185,7 +185,7 @@
       "when": "2026-12-18T00:00:00Z",
       "event": "Bank of Japan monetary policy decision (meeting on 17 and 18 December; announcement time not fixed)",
       "country": "JP",
-      "why": "A Japanese rate rise moves the yen and the dollar and adds to the global rise in the cost of holding gold.",
+      "why": "Markets priced an 80% chance of a Japanese rate rise, FXStreet reported; a rise moves the yen and the dollar and adds to the global rise in the cost of holding gold.",
       "source": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
     },
     {
@@ -199,9 +199,9 @@
   "watch": [
     "US producer prices for November at 13:30 GMT on Tuesday 15 December, after November consumer prices fell 0.1% on the month.",
     "US retail sales for November at 13:30 GMT on Wednesday 16 December.",
-    "Rate decisions from the Bank of England and the ECB on Thursday 17 December, and from the Bank of Japan at the end of its 17 to 18 December meeting, where markets expect a rise to 1.5%.",
-    "Whether shipping incidents in the Strait of Hormuz reverse Friday's drop in oil prices.",
-    "Whether the dollar index, which reached its highest level since March 2025 on Thursday, holds above 105."
+    "Rate decisions from the Bank of England and the ECB on Thursday 17 December, and from the Bank of Japan at the end of its 17 to 18 December meeting.",
+    "Whether mine strikes on tankers in the Strait of Hormuz reverse Friday's drop in oil prices when markets reopen.",
+    "Whether the dollar index, which reached a 21-month high on Thursday, holds above 105."
   ],
   "history": [
     {
@@ -306,6 +306,10 @@
     },
     {
       "updated": "2026-12-12T18:22:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-13T00:16:00Z",
       "fundamental": -0.73
     }
   ]
