@@ -30,4 +30,4 @@
 - The golden hat that may be a calendar (33.json, delivered 2026-12-13 slot 2)
 - The man who started the gold rush never got rich (34.json, delivered 2026-12-13 slot 3)
 - White gold is not really white (35.json, delivered 2026-12-13 slot 4)
-- IN PROGRESS 2026-12-13 slot 5: Fool's gold hides real gold (36.json)
+- Fool's gold can hide real gold (36.json, delivered 2026-12-13 slot 5)
