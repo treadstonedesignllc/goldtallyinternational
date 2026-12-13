@@ -3392,7 +3392,7 @@ function buildGoldHat(el, sc) {
   o.q = svgEl("g", { opacity: 0 }, cl);
   o.q.innerHTML = '<circle r="110" fill="#FFFFFF" fill-opacity=".1" stroke="#FFE7A0" stroke-width="6" stroke-dasharray="14 12"/><text x="0" y="62" text-anchor="middle" font-family="Inter" font-weight="900" font-size="190" fill="#FFE7A0">?</text>';
   o.tag = svgEl("g", { opacity: 0 }, cl);
-  o.tag.innerHTML = '<path d="M-40 -100 L-40 -60" stroke="#E8DFC8" stroke-width="4"/><path d="M-150 -60 L110 -60 L150 -10 L110 40 L-150 40Z" fill="#F7F1E3" stroke="#8A7E62" stroke-width="5" stroke-linejoin="round"/><circle cx="118" cy="-10" r="10" fill="#0B1022"/><text x="-20" y="0" text-anchor="middle" font-family="Inter" font-weight="900" font-size="40" fill="#1B120C">' + esc(sc.sale_label || "For sale, 1995") + '</text>';
+  o.tag.innerHTML = '<path d="M-40 -100 L-40 -60" stroke="#E8DFC8" stroke-width="4"/><path d="M-200 -60 L110 -60 L150 -10 L110 40 L-200 40Z" fill="#F7F1E3" stroke="#8A7E62" stroke-width="5" stroke-linejoin="round"/><circle cx="118" cy="-10" r="10" fill="#0B1022"/><text x="-48" y="2" text-anchor="middle" font-family="Inter" font-weight="900" font-size="38" fill="#1B120C">' + esc(sc.sale_label || "For sale, 1995") + '</text>';
   o.sp = spr();
   o.tTop = lakePill(s, 468, 66, 520, "#FFFFFF", "#1B120C", sc.top_label || "Eclipses of the moon?", 36);
   o.tFound = lakePill(s, 468, 66, 400, "#FFFFFF", "#1B120C", sc.found_label || "Found where?", 40);
