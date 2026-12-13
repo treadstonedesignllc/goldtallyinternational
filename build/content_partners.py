@@ -6,29 +6,42 @@ import ui
 UNIT_OPTS = [("g", "Per gram"), ("10g", "Per 10 grams"), ("tola", "Per tola"), ("vori", "Per vori (bhori)"), ("oz", "Per troy ounce"), ("kg", "Per kilogram")]
 KS = [24, 22, 21, 18, 14]
 
-widget_body = f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>Free gold price widget for your website</h1>
-<p class="lede">Show live gold prices by karat on your shop, blog or app, in your currency and the unit your customers use: grams, tola, vori or ounces. One line of code, free forever, no account needed.</p></div></div></section>
+widget_body = f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>Free gold price widget for your website: live gold rate by karat</h1>
+<p class="lede">Copy one line of code below and paste it into your page: it shows the live gold price for 24K, 22K, 21K and 18K (or 14K) in your currency, per gram, 10 grams, tola, vori, troy ounce or kilogram. It is free, needs no account or API key, and works in plain HTML, WordPress, Shopify, Wix and Webflow.</p></div></div></section>
 <section class="band"><div class="wrap wb-grid">
 <form id="wb" class="wb-form">
 <div class="field"><label for="wb-cur">Currency</label>{ui.cur_select("wb-cur", "cur")}</div>
 <div class="field"><label for="wb-unit">Unit</label><select id="wb-unit" name="unit">{"".join(f'<option value="{v}">{t}</option>' for v, t in UNIT_OPTS)}</select></div>
 <fieldset class="field"><legend>Karats</legend><div class="wb-ks">{"".join(f'<label><input type="checkbox" name="k" value="{k}"{" checked" if k in (24, 22, 21, 18) else ""}> {k}K</label>' for k in KS)}</div></fieldset>
 <div class="field"><label for="wb-theme">Style</label><select id="wb-theme" name="theme"><option value="dark">Dark</option><option value="light">Light</option></select></div>
-<div class="field"><label for="wb-code">Your code</label><textarea id="wb-code" rows="4" readonly></textarea><button type="button" class="btn" id="wb-copy">Copy code</button></div>
+<div class="field"><label for="wb-code">Your code</label><textarea id="wb-code" rows="4" readonly>&lt;script src="https://www.goldtallyinternational.com/widget/gold-price.js" data-currency="USD" data-unit="g" data-karats="24,22,21,18" data-theme="dark" async&gt;&lt;/script&gt;</textarea><button type="button" class="btn" id="wb-copy">Copy code</button></div>
 <p class="sm">Paste the code where you want the prices to appear, in any HTML page, WordPress (Custom HTML block), Shopify, Wix or Webflow. Prices update automatically.</p>
 </form>
 <div><p class="wb-label">Live preview</p><div id="wb-preview" class="wb-preview"></div>
 <div class="callout mt2"><b>Want it in your brand colours, without our link, or with your own shop rates?</b> The white-label widget is part of our <a href="/partners/">partner packages</a>.</div></div>
 </div></section>
+<section class="band"><div class="wrap narrow prose"><h2>Settings you can change in the code</h2>
+<p>Every setting is an attribute on the one script tag. Change the value and the widget follows it; leave one out and the default applies.</p>
+<div class="tbl-wrap"><table><thead><tr><th>Attribute</th><th>What it sets</th><th>Values</th><th>Default</th></tr></thead><tbody>
+<tr><td>data-currency</td><td>Currency of the prices</td><td>A three-letter code, for example USD, INR, AED, BDT, PKR, GBP</td><td>USD</td></tr>
+<tr><td>data-unit</td><td>Weight the price is for</td><td>g, 10g, tola (11.6638 g), vori (11.664 g), oz (troy ounce, 31.1035 g), kg</td><td>g</td></tr>
+<tr><td>data-karats</td><td>Which karat rows to show</td><td>Any of 24, 23, 22, 21, 20, 18, 14, 10, 9, separated by commas</td><td>24,22,21,18</td></tr>
+<tr><td>data-theme</td><td>Colours</td><td>dark or light</td><td>dark</td></tr>
+<tr><td>data-width</td><td>Maximum width in pixels</td><td>Any number, for example 300</td><td>360</td></tr>
+</tbody></table></div>
+<p>Each karat price is the spot price of pure gold multiplied by its purity, for example 22K at 91.67% and 18K at 75%. See the <a href="/guides/gold-facts-and-figures/">gold facts and figures</a> for every purity and unit, and our <a href="/methodology/">methodology</a> for how the prices are worked out.</p>
+</div></section>
 <section class="band band-cream2"><div class="wrap narrow prose"><h2>Questions</h2>
 <details class="faq"><summary>Is the gold price widget really free?</summary><p>Yes. The standard widget is free for any website, with a small link to {BRAND} under the prices.</p></details>
 <details class="faq"><summary>Where do the prices come from?</summary><p>The live spot gold price from xaus.com, converted with daily exchange rates and multiplied by the purity of each karat. They are spot-based and do not include making charges or tax, and the widget says so.</p></details>
+<details class="faq"><summary>How often does the widget update the gold price?</summary><p>Each time a visitor opens your page, the widget fetches the spot price, which it reuses for up to 5 minutes in that visitor's browser. Exchange rates are reused for up to 6 hours, then fetched again. The time of the price is shown in the widget. For the full price tables, see <a href="/gold-price/">live gold prices in 36 currencies</a>.</p></details>
+<details class="faq"><summary>Does the widget price include making charges?</summary><p>No. It shows the value of the gold only. A shop adds making charges and tax on top; our <a href="/tools/jewellery-price-calculator/">jewellery price calculator</a> shows how a full price is built.</p></details>
 <details class="faq"><summary>Will it slow my site down?</summary><p>No. The script is small, loads asynchronously and keeps its styles inside its own box so it cannot affect your design.</p></details>
 </div></section>
 <script src="/widget/builder.js" defer></script>'''
 
-page("/tools/gold-price-widget/", "Free gold price widget for your website: live, by karat",
-     "Add live gold prices by karat to any website in one line of code. Any currency, per gram, tola, vori or ounce, dark or light. Free, no account needed.",
+page("/tools/gold-price-widget/", "Free Gold Price Widget for Websites: Live Rate by Karat",
+     "Copy one line of code to show the live gold rate for 24K, 22K, 21K and 18K on your website, in 36 currencies, per gram, tola or ounce. Free, no sign-up.",
      widget_body, crumbs=[("/tools/", "Tools"), (None, "Gold price widget")], nav="tools", priority="0.7")
 
 PACKS = [
