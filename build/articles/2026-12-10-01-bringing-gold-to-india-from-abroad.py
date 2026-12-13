@@ -4,10 +4,65 @@ for _w in (10, 20, 50, 100):
     _v = _w * _in_g
     _in_rows.append([f"{_w} g bar or coin, 999", money(_v, "INR", 0), money(_v * 0.10, "INR", 0)])
 
-guide("bringing-gold-to-india-from-abroad", "How much gold can I bring to India? 2026 rules", "Gold allowance India",
-      "How much gold you can bring to India under the Baggage Rules, 2026: 40 g or 20 g of jewellery duty free, bars and coins at 10% duty, and how to declare.",
+
+def _bi_inr(n):
+    s = str(int(round(n)))
+    if len(s) <= 3:
+        return "₹" + s
+    head, tail = s[:-3], s[-3:]
+    parts = []
+    while len(head) > 2:
+        parts.insert(0, head[-2:])
+        head = head[:-2]
+    if head:
+        parts.insert(0, head)
+    return "₹" + ",".join(parts) + "," + tail
+
+
+def _bi_rates():
+    """(22K, 24K per gram, date text) from the latest IBJA rate in local-rates.json, or (None, None, None)."""
+    from content_prices import national_rate
+    e, when = national_rate("inr")
+    gold = (e or {}).get("gold") or {}
+    if not gold.get("22") or not gold.get("24"):
+        return None, None, None
+    return gold["22"], gold["24"], when
+
+
+def _bi_lede():
+    """Dated rupee value of the duty free jewellery allowance and the duty on 10 g and 100 g bars (A41, 13 Dec)."""
+    g22, g24, when = _bi_rates()
+    if not g22:
+        return ""
+    return (f'<p><strong>In rupees:</strong> at the India Bullion and Jewellers Association (IBJA) rate of {when} ({_bi_inr(g22)} per gram for 22K, {_bi_inr(g24)} for 24K), '
+            f'40 g of 22K jewellery is worth about {_bi_inr(40 * g22)} and 20 g about {_bi_inr(20 * g22)}. '
+            f'The 10% duty on a 10 g bar of 24K gold comes to about {_bi_inr(g24)}, and on a 100 g bar about {_bi_inr(10 * g24)}. '
+            'Customs assesses its own value, so treat these as a guide to the size of the bill.</p>')
+
+
+def _bi_duty_table():
+    """Duty table at the dated IBJA 24K rate; falls back to the example price table."""
+    g22, g24, when = _bi_rates()
+    if not g24:
+        return (f'<p>The table applies the 10% basic customs duty to bars and coins at our <strong>example</strong> price of {money(_in_g, "INR")} per gram of 24K gold. Customs officers decide the value they assess, so your bill can differ. The table shows basic customs duty only; ask customs whether any other levy applies on the day you land.</p>'
+                + tbl(["What you bring", "Example value", "Basic customs duty at 10%"], _in_rows, "Example customs duty on gold bars and coins brought to India"))
+    rows = [[f"{w:,} g bar or coin, 999", _bi_inr(w * g24), _bi_inr(w * g24 * 0.10)] for w in (10, 20, 50, 100, 1000)]
+    return (f'<p>The table applies the 10% basic customs duty to bars and coins at the IBJA 24K rate of {_bi_inr(g24)} per gram on {when}. Customs officers decide the value they assess, so your bill can differ. The table shows basic customs duty only; ask customs whether any other levy applies on the day you land.</p>'
+            + tbl(["What you bring", f"Value at the IBJA rate of {when}", "Basic customs duty at 10%"], rows, f"Customs duty on gold bars and coins brought to India at the IBJA rate of {when}"))
+
+
+def _bi_faq_duty():
+    g22, g24, when = _bi_rates()
+    if not g24:
+        return ""
+    return f" At the IBJA 24K rate of {_bi_inr(g24)} per gram on {when}, that is about {_bi_inr(g24)} on a 10 g bar and {_bi_inr(10 * g24)} on 100 g. Customs may assess a different value."
+
+
+guide("bringing-gold-to-india-from-abroad", "How Much Gold Can I Bring to India? 2026 Duty Free Limit", "Gold allowance India",
+      "Duty free gold limit for India in 2026: 40 g or 20 g of jewellery, up to 1 kg of bars or coins at 10% duty, the duty in rupees today, and how to declare.",
       "dubai", 8, EX + f'''
 <p><strong>Under India's Baggage Rules, 2026, a resident or tourist of Indian origin who has lived abroad for more than one year can bring in up to 40 grams of gold jewellery duty free if the passenger is a woman, and up to 20 grams if not. Gold bars and coins are not covered by any free allowance: an eligible passenger can bring up to 1 kg of gold after at least six months abroad by paying customs duty, which has been 10% since 13 May 2026.</strong> Gold beyond your allowance must be declared at the Red Channel.</p>
+{_bi_lede()}
 <p>The rules were issued as Notification No. 14/2026-Customs (N.T.) on 1 February 2026 and came into force on 2 February 2026, replacing the Baggage Rules, 2016. Customs rules change, so confirm the current position with the Central Board of Indirect Taxes and Customs (CBIC) before you fly.</p>
 
 <h2>The gold allowances at a glance</h2>
@@ -35,9 +90,8 @@ guide("bringing-gold-to-india-from-abroad", "How much gold can I bring to India?
 <p>Two entries in that notification cover passengers. Serial number 194(i) covers gold bars, other than tola bars, that carry the refiner's engraved serial number and weight in metric units, and gold coins of at least 99.5% purity. Serial number 194(ii) covers gold in any other form, including tola bars and ornaments, but not ornaments studded with stones or pearls. Notification No. 15/2026-Customs raised the rate for both from 5% to 10% with effect from 13 May 2026. Notification No. 02/2026-Customs added a line saying these entries have no effect after 31 March 2027, so check the rate again if you travel after that date.</p>
 
 <h2>How much duty on gold bars? Worked examples</h2>
-<p>The table applies the 10% basic customs duty to bars and coins at our <strong>example</strong> price of {money(_in_g, "INR")} per gram of 24K gold. Customs officers decide the value they assess, so your bill can differ. The table shows basic customs duty only; ask customs whether any other levy applies on the day you land.</p>
-{tbl(["What you bring", "Example value", "Basic customs duty at 10%"], _in_rows, "Example customs duty on gold bars and coins brought to India")}
-<p>For today's rupee figures, see the <a href="/gold-price/inr/">gold rate in India</a> page, and convert grams, tolas and ounces with the <a href="/tools/gold-unit-converter/">gold unit converter</a>. Standard weights and purities are listed in <a href="/guides/gold-facts-and-figures/">gold facts and figures</a>.</p>
+{_bi_duty_table()}
+<p>For today's rupee figures, see the <a href="/gold-price/inr/">gold rate in India</a> page; to compare with the shop rate in the UAE, see the <a href="/gold-price/aed/">gold rate in Dubai today</a>. Bringing a full kilo? Our guide to the <a href="/guides/how-to-buy-1-kg-gold-bar/">1 kg gold bar</a> covers its size, fineness and value. Convert grams, tolas and ounces with the <a href="/tools/gold-unit-converter/">gold unit converter</a>. Standard weights and purities are listed in <a href="/guides/gold-facts-and-figures/">gold facts and figures</a>.</p>
 
 <h2>Does the jewellery allowance include gold worn on the body?</h2>
 <p>The rule refers to jewellery "in bona fide baggage", and CBIC's FAQ explains that used personal jewellery a passenger may reasonably require is cleared duty free, while bona fide personal jewellery beyond that is cleared on payment of duty. The rules do not set a separate jewellery limit for children. Allowances cannot be pooled: each passenger's free allowance is their own and cannot be combined with another passenger's.</p>
@@ -62,11 +116,11 @@ guide("bringing-gold-to-india-from-abroad", "How much gold can I bring to India?
       faqs=[("How much gold jewellery can a woman bring to India duty free?", "Up to 40 grams, if she is a resident or tourist of Indian origin who has lived abroad for more than one year, under Rule 6 of the Baggage Rules, 2026."),
             ("How much gold can a man bring from Dubai to India?", "Up to 20 grams of jewellery duty free after more than one year abroad. An eligible passenger can also bring up to 1 kg of gold, including bars and coins, on payment of 10% basic customs duty after at least six months abroad."),
             ("Can I bring gold coins or bars to India duty free?", "No. The Baggage Rules, 2026 exclude gold or silver in any form other than ornaments from every free allowance. Bars and coins must be declared and duty paid."),
-            ("What is the customs duty on gold for passengers in India?", "Basic customs duty for eligible passengers is 10% under Notification 45/2025-Customs as amended by Notification 15/2026-Customs, in force from 13 May 2026. Duty is paid in convertible foreign currency."),
+            ("What is the customs duty on gold for passengers in India?", "Basic customs duty for eligible passengers is 10% under Notification 45/2025-Customs as amended by Notification 15/2026-Customs, in force from 13 May 2026. Duty is paid in convertible foreign currency." + _bi_faq_duty()),
             ("When did the new Indian baggage rules start?", "The Baggage Rules, 2026 came into force on 2 February 2026 under Notification No. 14/2026-Customs (N.T.) dated 1 February 2026.")],
       tools=[("/tools/dubai-vs-home-gold-price/", "Dubai vs Home"), ("/gold-price/inr/", "Gold rate in India"), ("/tools/gold-unit-converter/", "Gold Unit Converter")],
       keyfigs=[("Jewellery, women", "40 g duty free"), ("Jewellery, others", "20 g duty free"), ("Passenger duty on gold", "10%, up to 1 kg")],
-      date="2026-12-10",
+      date="2026-12-10", updated="2026-12-13",
       sources=[("Union Budget 2026: Baggage Rules, 2026, Notification No. 14/2026-Customs (N.T.)", "https://www.indiabudget.gov.in/doc/cen/cus1426.pdf"),
                ("Press Information Bureau: Baggage Rules, 2026 notified, 2 February 2026", "https://pib.gov.in/PressReleasePage.aspx?PRID=2222384"),
                ("Bangalore Customs: Passenger FAQ under the Baggage Rules, 2026", "https://bangalorecustoms.gov.in/wp-content/uploads/2026/02/cco_faq_2026.pdf"),
