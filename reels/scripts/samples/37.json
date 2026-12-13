@@ -1,1 +1,272 @@
-{}
+{
+ "id": "sample-37",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "slot_utc": "2026-12-13T10:30Z",
+ "music": "hype",
+ "title": "You can eat gold, but it does nothing",
+ "lesson": "Edible gold leaf is an approved food colour in Europe, code E 175; it is almost pure gold that barely dissolves, so it has no taste, gives no nutrition and passes through the body.",
+ "surprise": "Gold is a legal food additive, and the same stubbornness that keeps it shiny means your body cannot use it.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "home",
+   "camera": "punch",
+   "prop": {
+    "type": "cake",
+    "pos": "right"
+   },
+   "title": "You can eat real gold.",
+   "highlight": [
+    "eat"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "confident",
+     "pose": "point"
+    }
+   ],
+   "say": "You can eat real gold. In Europe, it even has its own food code.",
+   "sfx": [
+    {
+     "at": "eat",
+     "s": "impact"
+    },
+    {
+     "at": "Europe,",
+     "s": "whoosh"
+    },
+    {
+     "at": "code.",
+     "s": "pop"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "setting": "lab",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "So what does gold actually do inside your body? Let's follow one flake.",
+   "sfx": [
+    {
+     "at": "inside",
+     "s": "pop"
+    },
+    {
+     "at": "follow",
+     "s": "whoosh"
+    }
+   ]
+  },
+  {
+   "type": "edible",
+   "mode": "dessert",
+   "title": "Gold you can eat",
+   "cue": "Chefs",
+   "leaf_cue": "gold",
+   "choc_cue": "chocolates",
+   "drink_cue": "drinks.",
+   "code_cue": "called",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "say": "Chefs press paper thin gold leaf onto cakes, chocolates and even drinks. On European ingredient lists, it's called E 175.",
+   "sfx": [
+    {
+     "at": "Chefs",
+     "s": "pop"
+    },
+    {
+     "at": "gold",
+     "s": "whoosh2"
+    },
+    {
+     "at": "leaf",
+     "s": "ding"
+    },
+    {
+     "at": "chocolates",
+     "s": "pop"
+    },
+    {
+     "at": "drinks.",
+     "s": "pop"
+    },
+    {
+     "at": "called",
+     "s": "impact"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "label": "Edible gold is almost pure",
+   "value": 24,
+   "suffix": " karat",
+   "sub": "or 23 karat. Pure gold is 24.",
+   "cue": "pure",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "say": "And it's almost pure gold, usually 23 or 24 karat.",
+   "sfx": [
+    {
+     "at": "24",
+     "s": "impact"
+    },
+    {
+     "at": "karat.",
+     "s": "coin"
+    }
+   ],
+   "hold": 1.0
+  },
+  {
+   "type": "edible",
+   "mode": "body",
+   "title": "Down it goes",
+   "cue": "Down",
+   "acid_cue": "acid",
+   "taste_cue": "taste,",
+   "food_cue": "zero",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "say": "Down it goes. Even stomach acid barely touches it. So gold has no taste, and gives you zero nutrition.",
+   "sfx": [
+    {
+     "at": "Down",
+     "s": "whoosh"
+    },
+    {
+     "at": "acid",
+     "s": "pop"
+    },
+    {
+     "at": "barely",
+     "s": "impact"
+    },
+    {
+     "at": "taste,",
+     "s": "pop"
+    },
+    {
+     "at": "zero",
+     "s": "impact"
+    }
+   ]
+  },
+  {
+   "type": "edible",
+   "mode": "pass",
+   "title": "The twist",
+   "riser": true,
+   "cue": "twist.",
+   "through_cue": "passes",
+   "year_cue": "2016,",
+   "blood_cue": "blood.",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "say": "Here's the twist. It just passes straight through you. In 2016, Europe's food safety experts said very little is expected to reach your blood.",
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "impact"
+    },
+    {
+     "at": "passes",
+     "s": "whoosh"
+    },
+    {
+     "at": "2016,",
+     "s": "pop"
+    },
+    {
+     "at": "blood.",
+     "s": "ding"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "setting": "home",
+   "prop": {
+    "type": "cake",
+    "pos": "right"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "happy",
+     "pose": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "So gold shines for the same reason it's useless as food. It barely reacts with anything. You're eating pure sparkle.",
+   "sfx": [
+    {
+     "at": "shines",
+     "s": "ding"
+    },
+    {
+     "at": "sparkle.",
+     "s": "coin"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "line": "You can eat gold, but it does nothing",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "You can eat real gold, and in Europe it is an approved food colour with its own code: E 175.\n\nChefs use paper thin gold leaf and flakes on cakes, chocolates, desserts and some drinks. Edible gold is almost pure, typically 23 or 24 karat. Because gold barely dissolves or reacts, it has no taste and gives no nutrition; it passes through the body and leaves essentially unchanged. When the European Food Safety Authority re-evaluated E 175 in 2016, it said very little gold is expected to reach the blood, while noting that the data were too limited to set an acceptable daily intake. The same stubbornness that keeps gold shiny for thousands of years is why your body cannot use it.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#ediblegold",
+  "#goldleaf",
+  "#foodscience",
+  "#didyouknow",
+  "#goldfacts"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-edible-gold",
+ "sources": [
+  "EFSA Panel on Food Additives and Nutrient Sources added to Food (ANS), Scientific Opinion on the re-evaluation of gold (E 175) as a food additive, EFSA Journal 14(1), January 2016: elemental gold has a very low solubility and thus the systemic availability and effects are expected to be low; none of the Committees established an acceptable daily intake; data too limited to perform a risk assessment. https://www.efsa.europa.eu/en/efsajournal/pub/4362 and https://doaj.org/article/0fbb84ba735c4f798197bd82d0cb8562",
+  "Science ABC, How do they make gold and silver safe to eat (updated 3 June 2026): edible gold is typically 23 or 24 karat; no taste; it is eliminated by the body within a day or so in essentially the same form it entered; E 175 approved in Europe for decorative use. https://www.scienceabc.com/eyeopeners/how-do-they-make-gold-and-silver-safe-to-eat.html",
+  "West Virginia University (M. A. Hart), The Use of Gold in Foods and Drinks: metallic gold is inert to body chemistry, has no taste, provides no nutrition and leaves the body unaltered. https://community.wvu.edu/~mahart/food.html",
+  "America's Test Kitchen, What is gold leaf and why can we eat it: gold is biologically inert, does not react during digestion and passes through the system; used on cakes, cookies, truffles and drinks. https://www.americastestkitchen.com/articles/7774-what-is-gold-leaf-and-why-can-we-eat-it",
+  "proE.info, E175 Gold: permitted in the EU as a colour for decorative coating under Regulation (EC) No 1333/2008; used on confectionery, cakes, chocolate and liqueurs; no odour or taste; very low absorption, mostly excreted unchanged. https://proe.info/additives/e175"
+ ]
+}
