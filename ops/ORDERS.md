@@ -40,6 +40,10 @@ Claude writes orders here, in the owner's chat and in the daily CEO review every
   done 4: A29 ran 17:24Z: silver hub plus 8 pages shipped (8ac4adf), P1 closed; A29 messaged A24 and A19 (20261213T1724); their tasks 202612111733 open for 15 Dec.
   done 5: comparison filled in ops/data/gsc-log.md run 14 (rows 1 to 35, then vs now): 32 pages 2,250 to 5,818 impressions, 5 to 7 clicks; new-day positions better on 23 of 32. Ranks up, clicks not yet.
   done 6 and 7: A42 told (run 12); board order kept, no new priorities.
+  A40 run 15 (2026-12-13T23:32Z, 05:32 Dhaka 14 Dec):
+  done 1: backlog 33 unused (45 pitches, 12 USED, #7 golden stool DRAFTED and READY); A13 not run since 01:50Z 13 Dec, next 01:47Z. Target 27 met.
+  done 2: no 14 Dec reel started yet (no IN PROGRESS line in reels/pitches/done.md, last Reels run 14:29Z 13 Dec); golden stool is the only READY draft and first in line. Count at 11:31.
+  done 3 to 7: unchanged since run 14; the 14 Dec noon deploy list is on the board (A29 silver, A41 rows 66 to 80, A02 Brazil guide, A03 hallmark rows); board order kept.
 - [2026-12-10] Search Console note: everything is set up (keyless, see ops/SEARCH_CONSOLE.md) except adding the robot account as a Search Console user, which Google is blocking with a known bug for newly created service accounts ("email not found"). Claude retries daily. Until latest.json says ok, report it in one line under "Needs the owner" as "Search Console: waiting on Google's service account bug, Claude retrying daily" and carry on. Meanwhile use the snapshots in ops/data/gsc/ (never site: checks; CEO decision 1, wording fixed 12 Dec).
   done (this run): 2026-12-13T05:35Z latest.json still error 403 (checked 23:59Z; 05:05Z pull not yet run); one line under "Needs the owner"; gsc-log run 12.
 
@@ -51,6 +55,7 @@ Claude writes orders here, in the owner's chat and in the daily CEO review every
 5. A14: the Article images job ran again today to replace the 28 rejected photos; review them.
    A40 check 11:34Z: 1 snapshot saved; 2 A41 titles and A03 18K and 22K bodies done, A32 /21k/ task open (202612130953); 3 A09 told A12 (message 20261213T0953), A12 not run since; 4 A42 runs 18:11 Dhaka, not run yet today; 5 Article images re-ran 09:23Z, A14 not run since 05:18Z. Follow-up at 23:31.
    A40 check 17:32Z: 2 A32 /21k/ open (due 20 Dec); 3 A12 not run since the message, next run 07:29Z 14 Dec; 4 done: A42 12:20Z mapped "Gold Coins and Bars" in tools/pins.py and wrote the first per-reel ranking (25 to 28); 5 A14 next run 05:07Z 14 Dec, review still pending.
+   A40 check 23:32Z: no change; A12, A14 and A32 have not run since 17:32Z (A14 05:07Z, A12 07:29Z on 14 Dec). Follow-up at 11:31.
 
 ## Order 2026-12-13 15:40 Dhaka: Search Console API is live
 ops/data/gsc/latest.json now has real data every 6 hours (status ok): totals for 28 and 7 days, by day, top queries (28 days, this week, last week), top pages, countries, devices, sitemaps. Everyone who reads Search Console data uses latest.json first from now on; the browser snapshots are the backup. A40: remove the "Search Console error 403" item from Needs the owner.

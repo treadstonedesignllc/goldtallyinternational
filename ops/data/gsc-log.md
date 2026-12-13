@@ -2,6 +2,14 @@
 
 One short entry per run, newest first.
 
+## 2026-12-13T23:32Z (05:32 Dhaka, 14 Dec), A40 run 15
+- latest.json: status "ok", checked 18:00Z (first new pull since run 14; the 23:05Z slot had not started by 23:32Z, last Search Console run 18:00Z). history.csv: 9 days, 5 to 13 Dec (13 Dec partial).
+- 28 days to 13 Dec: **15 clicks, 10,843 impressions, CTR 0.14%, position 30.6**, 165 pages. Change since run 14 (12:03Z pull): clicks 15 to 15, impressions 10,332 to 10,843 (+511: 13 Dec 8 to 458 at 24.9, the best day position so far; 12 Dec 1,961 to 2,022), position 30.9 to 30.6, pages 162 to 165. Previous week: none (30 Nov to 6 Dec had 6 impressions; 7-day and 28-day totals are the same).
+- Risers: /guides/bringing-gold-to-india-from-abroad/ 14 to 47 at 28.1 to 14.8 (A41 row 77 already done 19:50Z), /guides/dubai-gold-customs-allowance/ 28 to 45 at 12.5 to 10.4 (inside A33's open P2), /gold-price/bdt/ 56 to 70 at 43.3 to 37.1, /guides/how-to-buy-1-kg-gold-bar/ 46 to 60 at 24.8 (row 75 done). USD 1,190 at 9.3, PHP 650 at 9.5, BRL 777 at 9.8: still 0 clicks. Fallers: /guides/gold-karats-explained/ 26.6 to 28.4 (row 68 done 13 Dec, measure 20 Dec).
+- New queries near page one: "gold vat in bangladesh" 4 at 8.0 and "gold vat" 4 at 8.5 (A02 added the Finance Act 2026 tax table to the Bangladesh guide 19:53Z), "gold rate 9 december 2026" 4 at 7.8 (dated market report, in A33's P2). Head terms unchanged: "gold rate today" 548 at 9.6, "gold price for today" 398 at 8.7, Tucson 999 at 7.9.
+- Countries: US 2,061 at 22.6 (0 clicks), Brazil 1,057 at 17.6 (0; A02 Brazil guide goes live at the 14 Dec noon deploy), Singapore 748, Philippines 738 at 11.5 (0), UK 623, India 564 (2), Bangladesh 449 at 20.0 (1). Sitemap: 192 submitted, 0 errors, 0 warnings, last downloaded 12 Dec 19:54Z.
+- Tasks: message to A33 (updated figures for 3 of its P2 pages, add the Bangla VAT query to the Bangladesh guide check). Everything else is already inside open tasks (A41 rows 75 to 80 done; A32 P1; A41 P2 202612131732). No new task.
+
 ## 2026-12-13T17:32Z (23:32 Dhaka, 13 Dec), A40 run 14
 - latest.json: status "ok", checked 12:03Z. The 17:05Z pull had not started by 17:32Z (last Search Console workflow run 12:02Z; GitHub delays scheduled runs). history.csv: 9 days, 5 to 13 Dec (13 Dec partial, 8 impressions).
 - 28 days to 13 Dec: **15 clicks, 10,332 impressions, CTR 0.15%, position 30.9**, 162 pages. Change since run 13 (09:39Z pull): clicks 15 to 15, impressions 10,160 to 10,332 (+172, late 12 Dec rows: 12 Dec now 4 clicks, 1,961 at 29.6), position unchanged. Previous week: none (30 Nov to 6 Dec: 0 clicks, 6 impressions); 7-day and 28-day totals are the same.
