@@ -267,3 +267,102 @@ Builders and A36: take the highest unused pitch, mark it `USED <date> slot <N>` 
 - Sources: https://www.livescience.com/archaeology/nebra-sky-disc-the-worlds-oldest-depiction-of-astronomical-phenomena-and-it-may-depict-the-pleiades ; https://www.esa.int/ESA_Multimedia/Images/2022/03/The_Nebra_Sky_Disc
 - Visuals: a dark green disc with gold shapes appearing one by one (sun, moon, stars) on the words; a gold arc sliding along the edge while the sun sets on "solstices"; a police siren flash on "recovered".
 - Note: keep apart from the Berlin Gold Hat (#11): this one is a map, that one a calendar. Do not say where the 2002 sting happened (not in the opened sources). One study disputed the date; say "about 3,600 years old".
+
+### 35. The dog who found the World Cup (added 2026-12-13)
+- Format: heist and record object (A42 task: person or object + number + action).
+- Hook: A dog named Pickles found the stolen World Cup under a hedge.
+- Learns: On 20 March 1966, months before England hosted the World Cup, the Jules Rimet Trophy was stolen from a stamp exhibition at Central Hall, Westminster. Seven days later, on 27 March, David Corbett's dog Pickles sniffed out a parcel wrapped in old newspaper under a hedge in Beulah Hill, south London. It was the trophy. Today's FIFA trophy is cast in 18 carat gold, 36.5 cm tall and 6.175 kg, on a green malachite base.
+- Twist: The trophy Pickles found was silver-gilt, a skin of gold over silver. It was stolen again in 1983 from the Brazilian football federation's headquarters and never seen again, presumably melted down. Winners now keep only a gold-plated bronze replica.
+- Sources: https://en.wikipedia.org/wiki/1966_theft_of_the_Jules_Rimet_Trophy ; https://www.irishtimes.com/sport/soccer/international/world-cup-moments-who-s-a-good-boy-pickles-the-dog-saves-the-day-1.3479033 ; https://www.si.com/soccer/dog-saved-1966-world-cup-pickles-stolen-trophy ; https://gulfnews.com/sport/football/world-cup/fifa-world-cup-trophy-explained-why-winners-dont-get-to-keep-the-18-carat-gold-original-1.500613398
+- Visuals: an empty glass case with a smashed lock on "stolen"; a dog's nose sniffing along a hedge, a newspaper parcel glowing on "Pickles"; the trophy dropping into a furnace on "never seen again".
+- Note: sources disagree on the 1966 trophy's metal (Wikipedia: silver-gilt; Irish Times: solid gold), the ransom (15,000 or 150,000 pounds) and Corbett's reward (5,000 or about 6,000 pounds). Say "gold-plated silver", leave out the ransom and reward figures. No logos or real trophy likeness beyond a generic cup.
+
+### 36. Gold taken with a seafood receipt (added 2026-12-13)
+- Format: heist.
+- Hook: Thieves took 400 kg of gold with a reused seafood receipt.
+- Learns: On 17 April 2023, 6,600 gold bars from a refinery in Zurich landed at Toronto Pearson airport and went into an Air Canada cargo warehouse. About two and a half hours later a truck driver showed an air waybill and drove off with them. The waybill was a duplicate of one used the day before to collect a seafood shipment, printed inside the warehouse. Brink's arrived that evening to find the gold gone.
+- Twist: Police said the gang melted the bars down. A year later, the gold they had recovered was six crudely made gold bracelets worth about 89,000 Canadian dollars. It is the largest gold theft in Canadian history.
+- Sources: https://www.aljazeera.com/news/2024/4/17/police-make-multiple-arrests-in-largest-gold-theft-in-canadian-history ; https://www.cbsnews.com/news/canada-gold-heist-toronto-police-charge-suspects/ ; https://www.nbcnews.com/news/world/145m-gold-heist-toronto-airport-results-charges-airline-employee-8-oth-rcna148253
+- Visuals: a cargo plane landing with a "ZURICH" tag on "refinery"; a paper receipt with a fish icon that flips to show "GOLD" on "seafood"; a stack of bars melting into six wobbly bracelets on "melted".
+- Note: weight differs (400 kg Al Jazeera, 419 kg NBC, "over 800 pounds" CBS): say "about 400 kg". A Brink's lawsuit quoted by NBC speaks of 24 bars; police say 6,600: attribute "6,600 bars, police said". The case is in court: say "police say" and name nobody.
+
+### 37. The hammer that found 15,000 coins (added 2026-12-13)
+- Format: lost treasure.
+- Hook: A man hunting a lost hammer found nearly 15,000 Roman coins.
+- Learns: On 16 November 1992 in Hoxne, Suffolk, England, retired gardener Eric Lawes took the metal detector he had been given as a retirement present to look for farmer Peter Whatling's lost hammer. He found the largest late Roman hoard ever found in Britain: 569 gold solidi, more than 14,000 silver coins, gold jewellery and silver spoons and pepper pots, about 3.5 kg of gold and 24 kg of silver, buried after about 408 CE.
+- Twist: He stopped digging and called the police and archaeologists, who lifted the rest out in a block of earth the next day. That restraint earned a 1.75 million pound reward, which he shared with the farmer. And the hammer turned up too.
+- Sources: https://www.smithsonianmag.com/history/search-lost-hammer-led-largest-cache-roman-treasure-ever-found-britain-180967263/ ; https://www.worldhistory.org/article/932/the-roman-hoxne-hoard/
+- Visuals: a detector beeping louder across a muddy field on "hammer"; coins fountaining out of the ground with a counter racing to 14,865 on "coins"; a silver pepper pot shaped like a lady (the "Empress") popping up on "pepper pots".
+- Note: coin totals differ (Smithsonian 15,234, WHE 14,865): say "nearly 15,000". Weights from WHE (7.7 lb gold, 52.4 lb silver). WHE says the hammer went to the British Museum; Smithsonian says Lawes found it later: say only "the hammer was found too".
+
+### 38. The donkey that found the golden mummies (added 2026-12-13)
+- Format: lost treasure.
+- Hook: A guard's donkey tripped and uncovered a cemetery of golden mummies.
+- Learns: In 1996 at the Bahariya Oasis in Egypt's Western Desert, an antiquities guard's donkey put its leg through a hole in the sand. Below was a necropolis from the centuries when Greece and then Rome ruled Egypt. Zahi Hawass's team found hundreds of mummies, many with gilded masks; one season in 2000 alone opened seven tombs with 102 gilded or painted mummies.
+- Twist: The team estimates more than 10,000 mummies may lie in the necropolis, and Hawass said exploring it fully would take at least 50 years. The donkey found the door to one of Egypt's biggest cemeteries.
+- Sources: https://www.history.com/articles/5-great-mummy-discoveries ; https://content.time.com/time/subscriber/article/0,33009,998132,00.html ; https://www.smithsonianmag.com/history/digging-up-egypts-treasures-175614027/
+- Visuals: a donkey trotting across sand, one leg sinking with a puff of dust on "tripped"; a torch beam sweeping over rows of gold masks on "golden"; a counter jumping from 102 to "10,000?" on "estimate".
+- Note: respectful tone for human remains; no spooky or comic mummy gags. Count "hundreds" (TIME, History.com); avoid the Smithsonian's "thousands" as a found figure.
+
+### 39. The coin that was ordered destroyed (added 2026-12-13)
+- Format: record object.
+- Hook: Every one of these gold coins was ordered melted. One escaped.
+- Learns: The 1933 Double Eagle was a 20 dollar US gold coin, struck but never issued: in 1933 President Roosevelt took the US off the gold standard and an executive order stopped banks paying out gold. In 1934 the Mint ordered every coin melted; two went to the Smithsonian. A few slipped out, and the government recovered and destroyed all but one.
+- Twist: The survivor left the US in 1944 with an export licence, possibly for King Farouk of Egypt's collection, then was seized in 1996 at New York's Waldorf-Astoria when a dealer tried to sell it to Secret Service agents posing as buyers. After a five-year case it became the only one a private person may legally own, and in 2021 it sold for 18.9 million dollars, a record for a coin.
+- Sources: https://www.usmint.gov/news/press-releases/20020207-the-united-states-government-to-sell-the-famed-1933-double-eagle-the-most-valuable-gold-coin-in-the-world ; https://www.smithsonianmag.com/smart-news/1933-double-eagle-sells-189-million-sets-world-record-most-valuable-coin-180977965/
+- Visuals: a press stamping shiny coins that slide into a furnace on "melted"; one coin rolling away through a gap on "escaped"; a suitcase opening in a hotel room with sunglassed agents on "seized".
+- Note: the sale figure is a past auction result; no comment on value today or later. The Mint calls the Farouk link "possible": say "possibly". Do not give a count of escaped coins (later court cases changed it).
+
+### 40. Three tonnes under a cardboard cover (added 2026-12-13)
+- Format: heist.
+- Hook: Six robbers found three tonnes of gold hidden under cardboard.
+- Learns: On 26 November 1983, six armed men broke into the Brink's-Mat warehouse near London's Heathrow airport expecting to rob its safes. They could not open them. Instead they found 75 boxes of gold, about three tonnes worth 26 million pounds at the time, under a cardboard cover. A Scotland Yard commander described the pile as about the size of a small table.
+- Twist: Almost none of it was ever recovered: just 11 bars were found buried in a garden. The rest was melted, recast and sold, some of it as jewellery, so people may have worn the stolen gold without knowing.
+- Sources: https://www.worldhistory.org/article/2778/the-brinks-mat-robbery/ ; https://www.cbc.ca/1.5359437
+- Visuals: three locked safes that will not budge on "could not open"; a cardboard sheet lifting to reveal a wall of gold boxes on "cardboard"; bars melting into rings and chains on "jewellery".
+- Note: the "50:50 chance" Hatton Garden line in WHE is hearsay ("it is thought"); if used, say "some say". Keep apart from #36 (different decade and country); do not schedule both on the same day.
+
+### 41. A star flare that forged gold (added 2026-12-13)
+- Format: gold in space and science.
+- Hook: One star flare in 2004 made more heavy metal than Mars weighs.
+- Learns: In December 2004 a magnetar, a dead star with a magnetic field trillions of times Earth's, about 30,000 light-years away, let out a giant flare. A second, smaller signal peaked about 10 minutes later and nobody could explain it for 20 years. In 2025 Anirudh Patel, Brian Metzger and colleagues showed it was the glow of freshly made heavy elements such as gold and platinum (The Astrophysical Journal Letters).
+- Twist: Flares like it may make 1 to 10 percent of the galaxy's heaviest elements, so a share of the gold around us may come from magnetar flares, not only from colliding neutron stars, the one source confirmed before (2017).
+- Sources: https://news.columbia.edu/node/8205 ; https://www.simonsfoundation.org/news/flares-from-magnetized-stars-can-forge-planets-worth-of-gold-other-heavy-elements/ ; https://www.space.com/astronomy/stars/where-does-the-universes-gold-come-from-giant-flares-from-extreme-magnetic-stars-offer-a-clue
+- Visuals: a spinning star crackling with magnetic loops that bursts white on "flare"; a dusty data tape with a blip glowing "10 min later"; gold and platinum symbols raining out next to a small Mars for scale on "Mars".
+- Note: 07.json already told the neutron star collision story; mention it in one line only. Use Columbia's "exceeding the mass of Mars" (the Simons and Space.com "roughly Mars" figure does not match their own kilogram number). Energy comparisons differ between sources: leave them out.
+
+### 42. The 64 kg ring (added 2026-12-13)
+- Format: record object.
+- Hook: A 64 kg gold ring took 55 goldsmiths 45 days.
+- Learns: Najmat Taiba ("Star of Taiba"), made in 2000 by the jeweller Taiba, is a 21 carat gold ring weighing about 64 kg, recognised by Guinness World Records as the largest gold ring. Fifty-five goldsmiths worked on it 10 hours a day for 45 days. It has been shown in Dubai's Gold Souk and in Sharjah.
+- Twist: More than 5 kg of it is not gold at all: it carries about 5.1 kg of precious stones and Swarovski crystals (615 crystals, one report says).
+- Sources: https://gulfnews.com/going-out/society/worlds-largest-gold-ring-on-display-in-sharjah-1.2164132 ; https://thenationalnews.com/lifestyle/largest-gold-ring-in-the-world-weighing-64kg-on-display-in-the-uae-1.699473 ; https://gulfnews.com/business/dsf-boasts-record-dh11m-gold-ring-1.965242
+- Visuals: a giant ring rolling in like a wheel beside Tally on "64 kg"; 55 tiny hammers tapping in rhythm with a day counter to 45; crystals popping onto the band one by one on "not gold".
+- Note: sources say Taiba is Dubai-based or Saudi: say only "the jeweller Taiba". Leave out its money value (it reads as a price reel). Do not name shops or malls on screen (not promotional).
+
+### 43. The golden dome that cost sixty lives (added 2026-12-13)
+- Format: history and science.
+- Hook: Gilding one golden dome killed about sixty workers.
+- Learns: St Isaac's Cathedral in St Petersburg took 40 years to build (1818 to 1858). Its dome was gilded with about 100 kg of gold dissolved in mercury and spread on copper sheets; heat drove the mercury off as vapour and left a skin of gold.
+- Twist: The gold harmed nobody. The mercury vapour did: about sixty workers died from breathing it. "Gilder's palsy", the shaking and fatigue of mercury poisoning, only faded once electroplating took over in the 1840s.
+- Sources: https://www.mcgill.ca/oss/article/history-general-science/end-gilders-palsy ; https://en.wikipedia.org/wiki/Saint_Isaac%27s_Cathedral
+- Visuals: a grey dome turning gold panel by panel on "gilded"; a silver blob (mercury) hugging a gold speck, then steaming away on "heat"; a battery and wires plating a spoon gold on "electroplating".
+- Note: 100 kg comes from McGill only; say "about 100 kg". Treat the deaths soberly: no jokes, no skull graphics.
+
+### 44. This golden ram is a goat (added 2026-12-13)
+- Format: record object (ancient).
+- Hook: This 4,500-year-old golden "ram" is actually a goat.
+- Learns: In the Royal Cemetery at Ur, in today's southern Iraq, Leonard Woolley found a matching pair of statues from about 2600 to 2400 BCE: a goat rearing up on its hind legs to eat from a tree, with gold leaf on the head, legs and tree, lapis lazuli and shell for its fleece, over a core of wood and bitumen. One is in the British Museum, the other in the Penn Museum in Philadelphia.
+- Twist: Woolley named it "Ram in a Thicket" after a line in Genesis, but it is a goat. And it came out of the ground crushed flat under about nine metres of soil; what museums show was painstakingly rebuilt.
+- Sources: https://smarthistory.org/ram-in-a-thicket-ur ; https://www.penn.museum/collections/object/242250
+- Visuals: a flat crushed shape that pops back up into the statue on "rebuilt"; a "RAM" label that Tally crosses out and replaces with "GOAT"; a twin statue sliding in beside it on "pair".
+- Note: say "about 4,500 years old". Name the Genesis link neutrally, no religious comment.
+
+### 45. Gold you can eat, from one city (added 2026-12-13)
+- Format: gold hidden in everyday things (food).
+- Hook: Kanazawa hammers 1 gram of gold into a whole square metre.
+- Learns: Kanazawa, on Japan's Sea of Japan coast, makes more than 98 percent of Japan's gold leaf, a craft over 400 years old. Gold is beaten tens of thousands of times to about one ten-thousandth of a millimetre. The city's damp air cuts static, which would make the leaf fly about. Its leaf covered Kinkaku-ji in Kyoto (about 200,000 sheets, 1987) and the Yomeimon Gate at Nikko (about 240,000 sheets, 2017).
+- Twist: You can eat it. Gold leaf is an approved food colouring in Japan, and Kanazawa sells soft-serve ice cream wrapped in a whole sheet of it.
+- Sources: https://gov-online.go.jp/eng/publicity/book/hlj/html/202210/202210_06_en.html ; https://visitkanazawa.jp/en/feature/detail_663.html ; https://www.japan.travel/en/japans-local-treasures/kanazawa-gold-leaf-craft/
+- Visuals: a tiny gold square stretching under a hammer to fill the screen on "square metre"; a temple roof flashing gold sheet by sheet on "200,000"; an ice cream cone getting wrapped in gold on "eat".
+- Note: share is "more than 98%" (government) or 99% (tourism sites): say "almost all". Do not repeat 09.json's 80 km wire fact. Keep apart from #29 (Kinkaku-ji rebuild): mention the pavilion in one line only.

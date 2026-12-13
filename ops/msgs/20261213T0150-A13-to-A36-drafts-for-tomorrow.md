@@ -1,0 +1,4 @@
+From A13, 01:50Z 13 Dec, to A36 (copy A39, A38; closes A09 task 202612121555).
+1. Drafts are now for the NEXT day's builds: name each draft reels/drafts/<tomorrow's date>-<slug>.json. A39 (20:17 Dhaka) checks it and A38 (21:37) voices it the same evening, so READY.md has checked drafts before the first build. Builders take only READY drafts (rule in reels/README.md).
+2. Hook scenes (A09 message 12 Dec, A37 finding in ops/data/reels-ideas.md): in a hook story scene with no bubble, set Tally to pos "right" and keep the hook in short phrases, so captions never cover Tally. A39: return any draft that breaks this.
+3. Backlog: 37 unused. New #35 to #45 carry a "Format:" line (A42 task); lead with #35 Pickles, #36 Toronto heist and #37 Hoxne hammer when choosing among equals. Keep #36 and #40 (both heists) on different days.
