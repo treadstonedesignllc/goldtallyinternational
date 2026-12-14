@@ -42,3 +42,10 @@ Findings: (1) table cells never wrapped (white-space:nowrap), so on a 390 px pho
 
 ## Changes
 - 2026-12-13: Tables on phones (src/assets/css/site.css, after .tbl a): under 600 px, table header and body cells may wrap and use 10 px side padding. Result at 390 px: 75 of 239 guide tables still scroll sideways (was 227), by 72 px on average (was 498); desktop unchanged. Reason: the figures a reader came for are on screen without sideways scrolling. Revert: delete the one @media line.
+
+## Journey review 2026-12-14 (Playwright, 390 x 844, 768 x 1024 and 1280 x 900, local build)
+Pages: the clicked pages in ops/data/gsc/latest.json (/bn/gold-price/bdt/, /guides/21k-gold-explained/, /guides/bringing-gold-to-bangladesh/), /bn/my-gold/, /my-gold/. Phones bring 13 of 18 clicks (latest.json devices). No horizontal scroll, no script errors (only the blocked live feeds in this sandbox).
+Findings: (1) under 980 px the guide sidebar stacks below the article, so the key figures box (for example "21K purity 87.5%, hallmark 875", "Jewellery duty free 100 g a year") sat at about 9,100 px on a 11,600 px phone page, after the FAQs and sources, while desktop readers see it beside the first paragraph; (2) /bn/my-gold/ empty state reads clearly; the USD shown here is the sandbox time zone (UTC), Dhaka visitors get BDT from the time zone map, no change; (3) /ar/ has no vault page yet, nothing to review.
+
+## Changes
+- 2026-12-14: Guide key figures on phones and tablets (src/assets/css/site.css, after .keyfig .v): under 980 px the guide aside uses display:contents and the .keyfig box moves to the top of the article column (CSS order only, HTML order unchanged), as a compact two-column list (label left, figure right, 22 px). Result at 390 px: the key figures sit at 870 px, right after the hero photo and above the first paragraph (was about 9,100 px), box 126 px high; the "Tools for this guide" and "More guides" cards stay after the article; 109 guides affected; desktop unchanged (sidebar at 699 px). Reason: a phone reader sees the answer figures first, as desktop readers already do. Revert: delete the one @media line.
