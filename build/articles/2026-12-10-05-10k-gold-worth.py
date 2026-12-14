@@ -7,10 +7,10 @@ _cmp = []
 for _k, _mark in ((24, "999"), (22, "916"), (18, "750"), (14, "585"), (10, "417"), (9, "375")):
     _cmp.append([f"{_k}K", _mark, f"{_PUR[_k] * 100:.1f}%", money(g(_k)), f"{_PUR[_k] / _PUR[10]:.2f}x" if _k != 10 else "1.00x"])
 
-guide("10k-gold-worth", "Is 10k gold worth anything? Value per gram", "10k gold worth",
-      "Is 10k gold worth anything? Yes: 10k is 41.7% pure gold. See its value per gram, a table for rings and chains, the 417 mark, and what buyers pay for it.",
+guide("10k-gold-worth", "Is 10K Gold Real and Worth Anything? Ring and Chain Value", "10k gold worth",
+      "Yes. 10K gold is real and 41.7% pure. See what a 10K ring or chain is worth in metal, what the 417 stamp means, and what share gold buyers pay.",
       "karat", 7, EX + f'''
-<p><strong>Yes, 10k gold is worth something: it is 41.7% pure gold by weight, so every 10 grams of 10k contains about 4.17 grams of pure gold. At our example price of {money(g())} per gram of pure gold, 10k gold is worth about {money(_k10)} per gram in metal value.</strong> What a buyer actually pays you is a share of that metal value, and depends on the weight, the purity once tested, and the buyer's margin.</p>
+<p><strong>Yes, 10k gold is worth something: it is 41.7% pure gold by weight, so every 10 grams of 10k contains about 4.17 grams of pure gold. At our example price of {money(g())} per gram of pure gold, 10k gold is worth about {money(_k10)} per gram in metal value.</strong> What a buyer actually pays you is a share of that metal value, and depends on the weight, the purity once tested, and the buyer's margin. Today's live figure is on the <a href="/gold-price/10k/">10K gold price per gram</a> page.</p>
 <p>Karat measures purity in 24ths: 10 parts gold out of 24 gives 41.67%, which jewellers round to 41.7% and stamp as 417 or 10K. The rest of the alloy is other metals such as silver, copper or zinc, which have little or no resale value at a gold buyer.</p>
 
 <h2>10k gold value per gram compared with other karats</h2>
@@ -32,11 +32,12 @@ guide("10k-gold-worth", "Is 10k gold worth anything? Value per gram", "10k gold 
 <ul>
 <li><strong>Look for the mark.</strong> 10K, 10KT or 417 is usually stamped inside a ring band or near a clasp. Our <a href="/guides/gold-hallmarks-explained/">hallmarks guide</a> lists marks by country.</li>
 <li><strong>Watch for plating marks.</strong> GP, GEP, HGE or GF after the karat means the gold is a surface layer over another metal, not solid gold. See <a href="/guides/gold-plated-vs-gold-filled-vs-vermeil/">gold plated vs gold filled vs vermeil</a>.</li>
+<li><strong>Try a magnet.</strong> Gold is not magnetic, so a strong pull means a steel or iron core. A piece that passes can still be fake, as our <a href="/guides/magnet-test-for-gold/">magnet test guide</a> explains.</li>
 <li><strong>Have it tested.</strong> A stamp is a claim, not proof. A jeweller can check it with an acid test or an XRF analyser, and our guide on <a href="/guides/how-to-tell-if-gold-is-real/">how to tell if gold is real</a> explains each method.</li>
 </ul>
 
 <h2>What will a buyer pay for 10k gold?</h2>
-<p>A gold buyer or refiner pays a percentage of the metal value, not the full amount, to cover testing, refining and its margin. Lower karats carry more alloy that must be refined out, so ask each buyer what percentage of the melt value they pay for 10K specifically, and compare offers in writing. Weigh the piece yourself first so you can check the buyer's scale. Our guide to the <a href="/guides/scrap-gold-explained/">scrap gold price</a> works through a mixed karat example.</p>
+<p>A gold buyer or refiner pays a percentage of the metal value, not the full amount, to cover testing, refining and its margin. Lower karats carry more alloy that must be refined out, so ask each buyer what percentage of the melt value they pay for 10K specifically, and compare offers in writing. Weigh the piece yourself first so you can check the buyer's scale. Our guide to the <a href="/guides/scrap-gold-explained/">scrap gold price</a> works through a mixed karat example, and <a href="/guides/how-to-sell-gold-in-the-usa/">where to sell gold in the USA</a> compares buyer types and state ID rules.</p>
 <p>Our guides on <a href="/guides/how-to-sell-gold-safely/">how to sell gold safely</a> and <a href="/guides/how-to-get-the-best-price-selling-gold-jewellery/">getting the best price for gold jewellery</a> cover how offers are built. For a direct comparison with the next karat up, read <a href="/guides/18k-vs-14k-gold/">18K vs 14K gold</a> or <a href="/guides/how-much-is-a-14k-gold-chain-worth/">how much a 14K chain is worth</a>.</p>''',
       faqs=[("How much is 10k gold worth per gram?", f"10k gold is 41.7% pure, so its metal value is 0.417 times the price of a gram of pure gold. At our example price that is about {money(_k10)} per gram. Check the 10K price page for today's figure."),
             ("Is 10k gold real gold?", "Yes. It is a solid alloy containing 41.7% gold by weight. In the United States the FTC Guides require it to be marked with its karat, such as 10K or 10 Karat Gold."),
@@ -45,7 +46,7 @@ guide("10k-gold-worth", "Is 10k gold worth anything? Value per gram", "10k gold 
             ("Do pawn shops buy 10k gold?", "Gold buyers and pawn shops generally buy 10k gold and pay a percentage of its metal value. Ask for the percentage and compare written offers.")],
       tools=[("/gold-price/10k/", "10K gold price"), ("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/karat-purity-converter/", "Karat and Purity")],
       keyfigs=[("Gold content", "41.7%"), ("Fineness mark", "417"), ("Gold in 10 g of 10K", "4.17 g")],
-      date="2026-12-10",
+      date="2026-12-10", updated="2026-12-14",
       sources=[("eCFR: 16 CFR 23.3, misuse of the word gold", "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-23/section-23.3"),
                ("Federal Register: Guides for the Jewelry, Precious Metals, and Pewter Industries, 16 August 2018", "https://www.govinfo.gov/content/pkg/FR-2018-08-16/html/2018-17454.htm"),
                ("MJSA: Karat Concerns", "https://mjsa.org/publications/online-library/Karat-Concerns")])
