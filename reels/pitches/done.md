@@ -39,4 +39,4 @@
 - A metal detector found 5 kilos of war gold (42.json, delivered 2026-12-14 slot 4)
 - Gold teeth from ancient Italy (43.json, delivered 2026-12-14 slot 5)
 - The golden spike was pulled straight back out (44.json, delivered 2026-12-14 slot 6)
-- IN PROGRESS 2026-12-14 slot 7: The volcano that breathes out gold
+- The volcano that breathes out gold (45.json, delivered 2026-12-14 slot 7)
