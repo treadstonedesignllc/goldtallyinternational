@@ -316,6 +316,28 @@ function goldHatSvg(id, orns) {
     '<g transform="translate(0 -452)">' + hatStar(20) + '</g>' +
     '<path d="M-60 -20 Q-70 -200 -14 -420" stroke="#FFFFFF" stroke-width="10" fill="none" opacity=".28" stroke-linecap="round"/>';
 }
+/* the Asante Golden Stool (39.json): curved seat on a waisted column, base platform, bells; base centre at 0,0, about 400 x 270 */
+function stoolCloth(w) {
+  const cols = ["#E0A82E", "#1E7A46", "#C23B2E", "#14181F", "#E0A82E", "#1E7A46", "#C23B2E"];
+  let s = '<path d="M' + (-w) + ' 4 L' + w + ' 4 L' + (w - 30) + ' 40 L' + (-w + 30) + ' 40Z" fill="#2A1A10"/>';
+  const n = 14; for (let k = 0; k < n; k++) { const x0 = -w + k * 2 * w / n, x1 = x0 + 2 * w / n; s += '<path d="M' + x0.toFixed(1) + ' 0 L' + x1.toFixed(1) + ' 0 L' + (x1 * (w - 30) / w).toFixed(1) + ' 36 L' + (x0 * (w - 30) / w).toFixed(1) + ' 36Z" fill="' + cols[k % cols.length] + '"/>'; }
+  return s + '<path d="M' + (-w) + ' 12 L' + w + ' 12 M' + (-w + 14) + ' 26 L' + (w - 14) + ' 26" stroke="#F7E08A" stroke-width="3" opacity=".7"/>';
+}
+function goldenStoolSvg(id, bells) {
+  const st = ' stroke="#6E4A0C" stroke-width="5" stroke-linejoin="round"';
+  let s = '<path d="M-160 -34 L160 -34 L170 -4 L-170 -4Z" fill="url(#' + id + ')"' + st + '/>' +
+    '<path d="M-150 -34 L150 -34" stroke="#FFF0B8" stroke-width="4" opacity=".6"/>';
+  // four corner posts and the waisted central column
+  [-120, 120].forEach(x => { s += '<path d="M' + (x - 14) + ' -34 Q' + x + ' -100 ' + (x - 14) + ' -168 L' + (x + 14) + ' -168 Q' + x + ' -100 ' + (x + 14) + ' -34Z" fill="url(#' + id + ')"' + st + '/>'; });
+  s += '<path d="M-60 -34 C-20 -80 -20 -120 -60 -168 L60 -168 C20 -120 20 -80 60 -34Z" fill="url(#' + id + ')"' + st + '/>';
+  for (let k = 0; k < 4; k++) { const y = -60 - k * 28; s += '<path d="M-14 ' + y + ' L0 ' + (y - 12) + ' L14 ' + y + ' L0 ' + (y + 12) + 'Z" fill="#8A5E12" opacity=".75"/>'; }
+  // crescent seat
+  s += '<path d="M-205 -238 Q-170 -176 0 -172 Q170 -176 205 -238 Q214 -226 206 -208 Q170 -150 0 -146 Q-170 -150 -206 -208 Q-214 -226 -205 -238Z" fill="url(#' + id + ')"' + st + '/>' +
+    '<path d="M-180 -214 Q-120 -168 0 -164" stroke="#FFF6CF" stroke-width="7" fill="none" stroke-linecap="round" opacity=".65"/>';
+  for (let k = -3; k <= 3; k++) s += '<circle cx="' + (k * 46) + '" cy="-158" r="5" fill="#8A5E12" opacity=".7"/>';
+  if (bells !== false) [-196, 196].forEach(x => { s += '<path d="M' + x + ' -214 L' + x + ' -168" stroke="#6E4A0C" stroke-width="4"/><path d="M' + (x - 16) + ' -140 Q' + (x - 16) + ' -172 ' + x + ' -172 Q' + (x + 16) + ' -172 ' + (x + 16) + ' -140Z" fill="url(#' + id + ')"' + st + '/><circle cx="' + x + '" cy="-136" r="6" fill="#6E4A0C"/>'; });
+  return s;
+}
 function propEsc(v) { return String(v).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]); }
 function prop(type, label) {
   const lab = label ? `<text x="200" y="380" text-anchor="middle" font-family="Inter" font-weight="800" font-size="40" fill="#F7F1E3">${label}</text>` : "";
@@ -360,6 +382,7 @@ function prop(type, label) {
     foil: `<defs><linearGradient id="pfl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><radialGradient id="pflg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".55"/><stop offset="1" stop-color="#FFC93A" stop-opacity="0"/></radialGradient></defs><circle cx="200" cy="200" r="180" fill="url(#pflg)"/><path d="M110 90 Q200 70 300 100 L290 320 Q200 300 100 320Z" fill="url(#pfl)" stroke="#7A5514" stroke-width="6"/><path d="M140 120 Q170 112 200 116 L196 190 Q168 188 136 192Z" fill="#FFFFFF" opacity=".35"/><circle cx="200" cy="210" r="9" fill="#FFFFFF"/><circle cx="200" cy="210" r="22" fill="none" stroke="#FFF6DC" stroke-width="4" opacity=".7"/>` + [[40, 200], [70, 160], [60, 250]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="10" fill="#8FE0A8"/>`).join("") + `<path d="M330 200 L380 200 M330 170 L370 150 M330 235 L375 255" stroke="#8FE0A8" stroke-width="7" stroke-linecap="round"/>`,
     gstatue: `<defs>${statueGrad("gst", true)}<radialGradient id="gstg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".55"/><stop offset="1" stop-color="#FFC93A" stop-opacity="0"/></radialGradient></defs><circle cx="200" cy="230" r="190" fill="url(#gstg)"/>${statueSvg(200, 390, .62, "url(#gst)", "#7A5514")}`,
     goldhat: `<defs>${hatGrad("phg")}<radialGradient id="phgl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".55"/><stop offset="1" stop-color="#FFC93A" stop-opacity="0"/></radialGradient></defs><circle cx="200" cy="210" r="190" fill="url(#phgl)"/><g transform="translate(200 362) scale(.7)">${goldHatSvg("phg")}</g>`,
+    stool: `<defs>${hatGrad("pstl")}<radialGradient id="pstlg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".55"/><stop offset="1" stop-color="#FFC93A" stop-opacity="0"/></radialGradient></defs><circle cx="200" cy="230" r="190" fill="url(#pstlg)"/><g transform="translate(200 330) scale(.82)">${stoolCloth(230)}${goldenStoolSvg("pstl")}</g>`,
     bar: `<path d="M70 250 L120 120 L300 120 L350 250Z" fill="#E3B54A" stroke="#A8761C" stroke-width="6"/><path d="M120 120 L300 120 L280 150 L140 150Z" fill="#FFF0B8" opacity=".6"/><text x="210" y="215" text-anchor="middle" font-family="Inter" font-weight="800" font-size="34" fill="#7A5514">999.9</text>`
   };
   const own = type === "phone" || (type === "magnifier" && String(label || "").trim().length <= 8);
