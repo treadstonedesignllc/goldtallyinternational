@@ -747,10 +747,37 @@ guide("how-to-sell-gold-safely", "How to sell gold safely and get a fair price",
 
 
 # 9 ---------------------------------------------------------------
-guide("gold-spot-price-explained", "What is the spot price of gold? How it is set", "Spot price explained",
-      "Gold spot price: the wholesale price of pure gold for delivery now, in US dollars per troy ounce. How it is set, when it moves and how to convert it.",
+def _spot_dated(kind="p"):
+    """Dated spot price per ounce and per gram, in USD, AUD and GBP, at the reference price (A41, queue row 88).
+    Empty paragraph (or a plain answer for the FAQ) without a reference price."""
+    from registry import REF, ref_has, money_ref, OZT_G
+    if kind == "faq":
+        base = ("Spot is quoted in US dollars per troy ounce. In any other currency it is the dollar price times the exchange rate, "
+                "so the local spot price moves with the currency as well as with gold. The LBMA also publishes its benchmark in "
+                "currencies including AUD, GBP, EUR, INR and JPY.")
+        if not REF or not ref_has("AUD"):
+            return base
+        when = REF["updated"].strftime("%d %B %Y").lstrip("0")
+        return base + f" On {when} a spot price of {money_ref(REF['oz'], 'USD')} was about {money_ref(REF['oz'], 'AUD', 0)} an ounce."
+    if not REF:
+        return ""
+    when = REF["updated"].strftime("%d %B %Y").lstrip("0")
+    loc = []
+    if ref_has("AUD"):
+        loc.append(f'{money_ref(REF["oz"], "AUD", 0)} (<a href="/gold-price/aud/">gold price in Australian dollars</a>)')
+    if ref_has("GBP"):
+        loc.append(f'{money_ref(REF["oz"], "GBP", 0)} (<a href="/gold-price/gbp/">gold price in pounds</a>)')
+    tail = (" In other currencies that ounce was about " + " and ".join(loc) + ".") if loc else ""
+    return (f'<p>The last reported spot price was {money_ref(REF["oz"], "USD")} an ounce on {when}, which is '
+            f'{money_ref(REF["oz"] / OZT_G, "USD")} for one gram of pure gold.{tail} Spot moves through the day: the '
+            '<a href="/gold-price/usd/">gold price in US dollars</a> page shows the live figure.</p>')
+
+
+guide("gold-spot-price-explained", "Gold Spot Price Explained: How It Is Set and When It Moves", "Spot price explained",
+      "What the gold spot price is: the wholesale price of pure gold per troy ounce in US dollars, who sets it, when it changes and how to convert it to grams.",
       "karat", 7, EX + f'''
 <p><strong>The spot price of gold is the price of pure gold traded for immediate delivery in the wholesale market, quoted in US dollars per troy ounce (31.1035 g).</strong> It changes continuously while the main markets are open, set by trading between banks, refiners and dealers in London and by gold futures in New York and Shanghai. Shops, mints and buyers price bars, coins and jewellery as spot plus or minus their own margin, so spot is the reference, not the price a person pays.</p>
+{_spot_dated()}
 {tbl(["Price", "What it is", "How often it changes", "Who sets it"], [["Spot price", "Wholesale price of pure gold for delivery now", "Continuously while markets are open", "Trading in London, New York and Shanghai"], ["LBMA Gold Price", "Benchmark set by an electronic auction", "Twice a day, 10:30 and 15:00 UK time", "ICE Benchmark Administration"], ["Futures price (COMEX GC)", "Price of 100 oz for delivery in a future month", "Continuously, Sunday evening to Friday afternoon (Chicago time)", "CME Group exchange"], ["Retail price", "What a shop or dealer charges you", "Set by each seller", "Spot plus premium, making charges and tax"]], "Spot price, LBMA Gold Price, futures and retail price compared")}
 <h2>How is the spot price of gold determined?</h2>
 <p>No single body sets spot. It comes from three kinds of trading that stay close to each other:</p>
@@ -779,11 +806,12 @@ guide("gold-spot-price-explained", "What is the spot price of gold? How it is se
             ("Is the gold spot price for 24K gold?", "Yes. Spot is quoted for pure gold. For 22K, 21K or 18K, multiply the price per gram by the purity: 91.67%, 87.5% or 75%."),
             ("Why is the spot price quoted per troy ounce?", "The troy ounce of 31.1035 g is the traditional unit for precious metals and is used by every major market, including the LBMA and COMEX."),
             ("What is the difference between the spot price and the LBMA Gold Price?", "Spot moves continuously. The LBMA Gold Price is a benchmark set by auction twice a day, at 10:30 and 15:00 UK time, run by ICE Benchmark Administration."),
+            ("Is the gold spot price the same in every country?", _spot_dated("faq")),
             ("Does the gold price change at the weekend?", "The main COMEX contract (GC) does not trade from Friday 4:00 p.m. to Sunday 5:00 p.m. Chicago time. CME's 1-Ounce Gold futures have traded seven days a week since July 2026, so some screens show weekend moves."),
             ("When does the gold price change?", "Almost continuously on weekdays, from Sunday evening in Chicago (Monday morning in Asia) to Friday afternoon in New York.")],
       tools=[("/gold-price/", "Live Gold Price"), ("/tools/gold-unit-converter/", "Unit Converter"), ("/tools/karat-purity-converter/", "Karat and Purity")],
       keyfigs=[("1 troy ounce", "31.1035 g"), ("LBMA auctions", "10:30 and 15:00 UK"), ("Example spot", money(SPOT))],
-      updated="2026-12-10",
+      updated="2026-12-14",
       sources=[("LBMA: LBMA Gold Price", "https://www.lbma.org.uk/prices-and-data/lbma-gold-price/lbma-gold-price"),
                ("CME Group: Gold futures and options fact card", "https://www.cmegroup.com/content/dam/cmegroup/market-regulation/files/gold-futures-and-options-fact-card.pdf"),
                ("CME Group: SER 9766, 1-Ounce Gold futures 24/7 trading hours (17 June 2026)", "https://www.cmegroup.com/content/dam/cmegroup/notices/ser/2026/06/ser-9766.pdf"),
