@@ -1,8 +1,9 @@
 /* Gold Tally International data layer.
  * GT.loadPrices() always resolves to one snapshot object:
- * { status: "live" | "sample", usdPerOz, prevUsdPerOz, silverUsdPerOz, fx: {CODE: units per USD},
+ * { status: "live" | "reported" | "sample", usdPerOz, prevUsdPerOz, silverUsdPerOz, fx: {CODE: units per USD},
  *   updated: Date, source: string }
- * With the feed disabled (or unreachable) it returns the example set below, marked "sample".
+ * With the feed unreachable it returns the last reported price (status "reported", see reportedSnapshot);
+ * with the feed disabled, or no reported price under 72 hours old, the example set below, marked "sample".
  */
 (function () {
   var GT = window.GT = window.GT || {};
@@ -134,6 +135,34 @@
     });
   }
 
+  /* Fallback when the live feed fails (A29, task 202612090525): the last reported spot price from our own
+     Gold Market Signal brief (market-brief.json price_note, the same sentence and 72 hour limit the server uses
+     for the HTML reference price) with the dated exchange rates in fx-ref.json. Marked status "reported" and
+     labelled "Last reported price" with its date. Silver stays out (silverLive false). If either file is
+     missing, older than 72 hours or lacks a currency, the example set is used as before. */
+  function fresh(iso, hours) { var t = Date.parse(iso || ""); return t > 0 && Date.now() - t < hours * 3600000; }
+  function reportedSnapshot() {
+    return Promise.all([
+      getJSON("/data/market-brief.json", "gt-brief", 1800),
+      getJSON("/data/fx-ref.json", "gt-fxref", 21600)
+    ]).then(function (r) {
+      var b = r[0] || {}, f = r[1] || {};
+      var m = /[Ss]pot gold\b[^$]{0,40}\$([0-9][0-9,]*(?:\.[0-9]+)?) an ounce/.exec(b.price_note || "");
+      var oz = m ? +m[1].replace(/,/g, "") : 0;
+      if (!(oz > 500 && oz < 50000) || !fresh(b.updated, 72) || !f.rates || !fresh(f.updated, 72)) throw new Error("no reported price");
+      var fx = { USD: 1 };
+      GT.currencies.forEach(function (c) { var v = +f.rates[c[0]]; if (!(v > 0)) throw new Error("no rate " + c[0]); fx[c[0]] = v; });
+      return {
+        status: "reported", usdPerOz: oz, prevUsdPerOz: oz,
+        silverUsdPerOz: GT.sample.silverUsdPerOz, silverLive: false,
+        fx: fx, rates: f.rates,
+        updated: new Date(b.updated), fxUpdated: new Date(f.updated),
+        source: "Gold Market Signal brief", fxSource: "ExchangeRate-API"
+      };
+    });
+  }
+  function fallback() { return reportedSnapshot().catch(function () { return sampleSnapshot(); }); }
+
   var cache = null;
   GT.loadPrices = function () {
     if (cache) return cache;
@@ -143,7 +172,7 @@
       return cache;
     }
     if (cfg.mode === "direct") {
-      cache = directSnapshot().catch(function () { return sampleSnapshot(); });
+      cache = directSnapshot().catch(fallback);
       return cache;
     }
     cache = fetch(cfg.endpoint, { headers: { Accept: "application/json" } })
@@ -161,7 +190,7 @@
           source: d.source || cfg.sourceLabel || "Licensed market feed"
         };
       })
-      .catch(function () { return sampleSnapshot(); });
+      .catch(fallback);
     return cache;
   };
 

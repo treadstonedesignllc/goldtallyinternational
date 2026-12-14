@@ -55,6 +55,12 @@
       var fxs = snap.fxSource === "ExchangeRate-API" ? ' Currency rates: <a href="https://www.exchangerate-api.com" rel="noopener">Rates By Exchange Rate API</a>' + esc(fxw) + "." : "";
       return '<span class="badge badge-live"><i></i>' + (snap.stale ? "Last price" : "Live") + '</span><span>Gold and silver: ' + esc(snap.source) + ", " + esc(when) + "." + fxs + "</span>";
     }
+    if (snap.status === "reported") {
+      var rw = snap.updated.toLocaleString("en-GB", { hour: "2-digit", minute: "2-digit", day: "numeric", month: "short", year: "numeric", timeZone: "UTC" }) + " UTC";
+      var rf = snap.fxUpdated ? " (" + snap.fxUpdated.toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" }) + ")" : "";
+      return '<span class="badge badge-sample">Last reported price</span><span>Spot gold ' + money(snap.usdPerOz, "USD", 2) + ' an ounce. Source: <a href="/gold-market-signal/">Gold Market Signal brief</a>, ' + esc(rw) +
+        '. Currency rates: <a href="https://www.exchangerate-api.com" rel="noopener">Rates By Exchange Rate API</a>' + esc(rf) + ". The live feed is not answering; figures update when it returns.</span>";
+    }
     return '<span class="badge badge-sample">Example figures, not live</span><span>Source: Gold Tally International example set. Live market prices will replace these figures; every formula works the same way.</span>';
   }
   function paintStamps() { $$("[data-stamp]").forEach(function (el) { el.innerHTML = stampHTML(SNAP); }); }
@@ -84,10 +90,12 @@
         ["14K", GT.karatPerGram(SNAP, cur, 14), "/g"], ["Gold", GT.spotPerGram(SNAP, cur) * C.OZT, "/oz"],
         ["Silver", SNAP.silverUsdPerOz * (SNAP.fx[cur] || 1), "/oz"]
       ];
+      var rep = SNAP.status === "reported";
+      if (rep) items.pop(); // no silver figure without a live silver price
       var ch = SNAP.usdPerOz - SNAP.prevUsdPerOz, dir = ch < 0 ? "down" : "up";
-      el.innerHTML = '<span class="tk-flag">' + (SNAP.status === "live" ? "Live" : "Example figures") + "</span>" + items.map(function (i) {
+      el.innerHTML = '<span class="tk-flag">' + (SNAP.status === "live" ? "Live" : rep ? "Last reported" : "Example figures") + "</span>" + items.map(function (i) {
         return '<span class="tk"><b>' + i[0] + "</b> " + money(i[1], cur) + "<small>" + i[2] + "</small></span>";
-      }).join("") + '<span class="tk tk-' + dir + '">' + (ch < 0 ? "▼ " : "▲ ") + num(Math.abs(SNAP.usdPerOz / SNAP.prevUsdPerOz - 1) * 100, 2) + "% today</span>";
+      }).join("") + (rep ? "" : '<span class="tk tk-' + dir + '">' + (ch < 0 ? "▼ " : "▲ ") + num(Math.abs(SNAP.usdPerOz / SNAP.prevUsdPerOz - 1) * 100, 2) + "% today</span>");
     });
   }
 
@@ -508,7 +516,7 @@
       var f = el.closest("form"), s = f && f.querySelector('[name="currency"]'), cur = s ? s.value : getCur();
       var v = GT.spotPerGram(SNAP, cur);
       if (!isFinite(v) || v <= 0) return;
-      el.textContent = "24K now: " + money(v, cur, 2) + " per gram" + (SNAP.status === "live" ? "" : " (example figures)") + ". We email you once when it reaches your target.";
+      el.textContent = "24K now: " + money(v, cur, 2) + " per gram" + (SNAP.status === "live" ? "" : SNAP.status === "reported" ? " (last reported price)" : " (example figures)") + ". We email you once when it reaches your target.";
     });
   }
   /* ---------- silver boards and table (A29, /silver-price/) ----------

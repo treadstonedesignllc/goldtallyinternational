@@ -105,7 +105,9 @@ def _ref_price():
         with open(os.path.join(os.path.dirname(__file__), "..", "src", "static", "data", "market-brief.json"), encoding="utf-8") as f:
             b = json.load(f)
         note = (b.get("price_note") or "").strip()
-        m = re.search(r"[Ss]pot gold\b[^$.]{0,40}\$([0-9][0-9,]*(?:\.[0-9]+)?) an ounce", note)
+        # [^$] not [^$.] (A29, 14 Dec): "Spot gold fell 1.2% to $3,686.99 an ounce" has a dot before the $, and the old
+        # pattern dropped the reference price on every page for that brief.
+        m = re.search(r"[Ss]pot gold\b[^$]{0,40}\$([0-9][0-9,]*(?:\.[0-9]+)?) an ounce", note)
         upd = datetime.fromisoformat(b["updated"].replace("Z", "+00:00"))
         age = (datetime.now(timezone.utc) - upd).total_seconds() / 3600
         oz = float(m.group(1).replace(",", "")) if m else 0
