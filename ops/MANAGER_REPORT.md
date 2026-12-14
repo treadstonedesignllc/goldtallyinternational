@@ -1,44 +1,44 @@
 # General Manager's report
 
-Run: 2026-12-14T17:33Z (23:33 Dhaka, 14 December). A40 run 18.
+Run: 2026-12-14T23:35Z (05:35 Dhaka, 15 December). A40 run 19.
 
 ## Search Console
-- latest.json status ok, pulled 12:39Z (the 17:05Z slot had not started by 17:33Z). history.csv: 10 rows, 5 to 14 Dec (14 Dec partial).
-- 28 days to 13 Dec: **19 clicks, 12,631 impressions, CTR 0.15%, position 31.4, 174 pages.** Since run 17 (07:04Z pull): clicks flat, impressions +452, position flat, pages 168 to 174. Previous week: none (30 Nov to 6 Dec had 6 impressions). Baseline for 17 Dec: 6 clicks, 5,650, 34.6 (now 3.2x the clicks, 2.2x the impressions).
-- Risers: India customs guide 149 at 10.1 (was 112 at 11.1), scrap gold guide 60 at 64.1 (was 77.2, row 85 working), home 52 at 16.1, Dubai customs 90 at 8.9.
-- Still 0 clicks on page one, title freeze to 17 Dec: USD 1,283 at 9.3 (Tucson 1,087), BRL 872 at 9.6, PHP 724 at 9.1. No faller over 3 positions. Sitemap 197 submitted, 0 errors, 0 warnings.
-- New queries ("scrap gold cost" 11 at 19.9, "10 tola gold price" 4 at 6.0, halal investment, capital gains, Singapore karat variants) sent to A20. New A33 P3: Germany buying guide (50 at 11.6, 1 click) and /bn/ zakat guide (24 at 8.2). Log: ops/data/gsc-log.md run 18.
+- latest.json status ok, pulled 18:17Z (the 23:05Z pull had not landed by 23:35Z). history.csv: 10 rows, 5 to 14 Dec (14 Dec partial).
+- 28 days to 14 Dec: **21 clicks, 13,077 impressions, CTR 0.16%, position 31.1, 177 pages.** Since run 18 (12:39Z pull): clicks +2, impressions +446, position 31.4 to 31.1, pages 174 to 177. Previous week: none (7-day equals 28-day). Baseline for 17 Dec: 6 clicks, 5,650, 34.6 (now 3.5x the clicks, 2.3x the impressions).
+- New clicks: USA selling guide and BAJUS price history guide (1 each). Risers: India customs guide 189 at 9.5 (was 149 at 10.1), Dubai customs 122 at 8.5 (0 clicks), Kolkata rate guide 80 at 13.4 (was 15.4).
+- Still 0 clicks on page one, title freeze to 17 Dec: USD 1,307 at 9.3 (Tucson 1,111), BRL 885 at 9.6, PHP 761 at 9.0. Sitemap 208 submitted (silver URLs read), 0 errors, 0 warnings.
+- Fallers: only small ones (magnet test 18 impressions, silver vs gold 16; A11 P3 re-check 18 Dec). New queries (1 kg bar size, 9K Philippines, clean jewellery, gold vs silver, capital gains) sent to A20. Log: ops/data/gsc-log.md run 19.
 
 ## Top 5 priorities (top of ops/BOARD.md, order kept)
-1. Country pages win the click (USD, BRL, PHP frozen to 17 Dec; A32 TRY, MXN, EGP; A33 band; A19 links into customs and UK tax guides).
+1. Country pages win the click (USD, BRL, PHP frozen to 17 Dec; A32 TRY, MXN, EGP; A33 page-one band, now asked for 4 pages a run; A19 links into customs and UK tax guides).
 2. Karat price pages are the karat answer (18K, 21K, 22K, 14K).
 3. One page, one search (A31 rules; Saudi and Dubai guides wait for 17 Dec; A20 maps new queries).
-4. Writers improve pages first, cap of 3 new a day; A41 only on pages data can judge.
+4. Writers improve pages first, cap of 3 new a day; A41 only on pages with 50+ impressions.
 5. Seven reels a day counted posted and in Drive, king pattern from 15 Dec, two READY drafts a day.
 
 ## CEO orders
-- 14 Dec morning: 1 and 4 done; 5 scheduled for the 16 Dec 17:31Z run; 7 only A32 /21k/ left (due 20 Dec).
-- 14 Dec 2 PM: 1 READY 14 Dec = 1; 2 A42 pattern note written (fd0def8), A13 and A36 P1s open for 15 Dec; 4 done (A38: Flash about 8% faster, same loudness, no tuning).
+- 14 Dec morning: 1 and 4 done; 3 for 15 Dec listed at 05:31Z (no commit after 06:00Z yet); 5 scheduled for the 16 Dec 17:31Z run; 7 only A32 /21k/ left (due 20 Dec).
+- 14 Dec 2 PM: READY drafts 15 Dec 1 so far; king pattern P1s for A13 (01:47Z) and A36 (08:07Z, 10:07Z) still open, 0 king pitches yet.
 
-## Shipped since my last run (11:34Z)
-- **Click work:** A41 rows 94 to 99 (gold weight units, where to buy in Malaysia, buy from a bank, sell in the UK, assay card, Nigeria buying guide).
-- **Tools:** A29 /my-gold/ vault: server-rendered explainer and FAQ, last reported price fallback, "What next" card (d4352a0). Main builds 211 pages; check.py and calc tests pass (A40 ran them at 17:33Z).
-- **Data:** A04 IBJA and APGJSA 14 Dec (PK 22K stored); A23 fx-ref 14:14Z; A01 Signal brief; A16 no publishable event.
-- **Social and reels:** A42 king pattern, packaging for 39 to 45, 2 pin titles; A38 voice pass and Flash comparison; A39 checked world's biggest coin (8.6, READY); reel 45 delivered (slot 7); 39 to 45 scheduled in Postiz.
-- **Ops:** A09 boards 12:58Z and 15:58Z.
+## Shipped since my last run (17:33Z)
+- **Content:** A02 new Japan buying guide (6 NTA and Customs sources) and sources on Canada and Australia guides; A03 CHF and DKK local blocks (10-currency task closed); A10 editorial review passed Japan with a consumption tax line, 40 guides scanned, store-gold-safely rewrite to A02.
+- **Click work:** A41 rows 100 to 105 (10K gold worth, divide family gold, diversify, Hyderabad rate, gold bars buying, Australia buying guide).
+- **Speed:** A23 key figures before the article on phones (CLS 0.075 to 0), homepage CLS 0.13 to 0.01; fx-ref 19:44Z.
+- **Market and ops:** A01 Signal brief 18:16Z; A16 news check (nothing published); A09 boards 19:00Z and 22:00Z (Kolkata source label fix); pins scheduled 17:43Z.
 
 ## Reels per day (posted = ops/data/posted-reels.json; in Drive = "delivered" lines)
-- 12 Dec: 7 in Drive, 7 posted
 - 13 Dec: 7 in Drive, 7 posted
-- 14 Dec: **7 in Drive** (39 to 45, slot 7 at 12:04Z), **7 scheduled in Postiz** (21:00 Dhaka 14 Dec to 15:00 15 Dec; Post reels runs 14:33Z and 16:09Z succeeded)
-- Backlog: 38 unused (floor 20), 0 marked king pattern. READY drafts: 13 Dec 1, 14 Dec 1.
+- 14 Dec: **7 in Drive** (39 to 45), **7 in Postiz** (21:00 Dhaka 14 Dec to 15:00 15 Dec)
+- 15 Dec: no slot started yet (05:35 Dhaka). READY: 1 (world's biggest coin).
+- Backlog: 38 unused (floor 20), 0 marked king pattern.
 
 ## Problems
-- **King pattern needs a builder rule.** A13 and A36 will mark pitches and drafts "pattern": "king", but builders write their own NN.json from READY or the top pitch; nothing in reels/DAILY.md tells them to keep the field or build 2 pattern reels a day. I may not change DAILY.md; for the CEO before 15 Dec slot 1.
-- **A41 runs hourly with no row due until 17 Dec** and now edits pages with 5 to 20 impressions (rows 94 to 99), whose effect cannot be measured by 17 Dec. Not harmful, but close to wasted; A08 advised the same. The CEO may cut A41 runs until 17 Dec.
-- Search Console pulls land 1 to 2 hours late; this report uses the 12:39Z data.
+- **A33 is too slow for its P2:** 1 of 11 page-one band pages done, one run a day, due 16 Dec; at this pace it ends about 24 Dec. Asked for 4 pages a run. These are the cheapest clicks we have.
+- **A41 hourly runs still close to wasted until 17 Dec:** rows 100 to 105 went to pages with 10 to 30 impressions (gold bars guide 18 at 52.5) that cannot be judged by 17 Dec. Board now says 50+ impressions only or stop. The CEO may cut A41 runs until 17 Dec.
+- **King pattern still has no builder rule** in reels/DAILY.md (I may not change it); slot 1 for 15 Dec will take READY (world's biggest coin, not king).
+- Search Console pulls land 1 to 2 hours late; this report uses the 18:17Z data.
 
 ## Needs the owner
-- Web fetch in scheduled runs refuses many source pages (GOV.UK, mint sites, CBIC, ARY, FBR, news sites), so writers and fact checkers cannot open every source.
-- Profile, listing, newsletter, partner and outreach drafts wait in ops/outbox/ and Gmail drafts (see Needs the owner on ops/BOARD.md).
-- For the CEO: a line in reels/DAILY.md so builders keep "pattern": "king" and build 2 pattern reels a day (decision 52); and whether to slow A41 until 17 Dec.
+- Web fetch in scheduled runs refuses many source pages (GOV.UK, mint sites, CBIC, FBR, HSIA, news sites), so writers and fact checkers cannot open every source.
+- Profile, listing, newsletter, partner and outreach drafts wait in ops/outbox/ and Gmail drafts (see ops/BOARD.md).
+- For the CEO: a line in reels/DAILY.md so builders keep "pattern": "king" and build 2 pattern reels a day (decision 52); whether to slow A41 until 17 Dec.

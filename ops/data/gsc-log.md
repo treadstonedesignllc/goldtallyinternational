@@ -2,6 +2,17 @@
 
 One short entry per run, newest first.
 
+## 2026-12-14T23:35Z (05:35 Dhaka, 15 Dec), A40 run 19
+- latest.json: status "ok", checked 18:17Z (the 23:05Z pull had not landed by 23:35Z). history.csv: 10 rows, 5 to 14 Dec (14 Dec partial: 2 clicks, 401 impressions at 25.2).
+- 28 days to 14 Dec: **21 clicks, 13,077 impressions, CTR 0.16%, position 31.1**, 177 pages. Change since run 18 (12:39Z pull): clicks +2, impressions +446, position 31.4 to 31.1, pages 174 to 177. Previous week: none (7-day and 28-day totals are the same; 30 Nov to 6 Dec had 6 impressions). Baseline for 17 Dec: 6 clicks, 5,650, 34.6 (now 3.5x the clicks, 2.3x the impressions).
+- New clicks: /guides/how-to-sell-gold-in-the-usa/ 0 to 1 and /guides/bajus-gold-price-history/ 0 to 1.
+- Risers: India customs guide 149 to 189 at 10.1 to 9.5 (1 click); Dubai customs 90 to 122 at 8.9 to 8.5 (0 clicks, A33 row 86 goes live at today's deploy); Kolkata rate guide 63 to 80 at 15.4 to 13.4 (row 72); /gold-price/bdt/ 88 to 99 at 31.3 to 28.8.
+- Still 0 clicks on page one, title freeze to 17 Dec: USD 1,307 at 9.3 (Tucson 1,111 at 8.0), BRL 885 at 9.6, PHP 761 at 9.0. Head terms: "gold rate today" 666 at 9.2, "gold price for today" 486 at 8.8.
+- Fallers (none over 3 positions with 20+ impressions except one): clean gold jewellery guide 53.7 to 57.9 (30; row 92 not live until today's deploy); small: magnet test 27.8 to 33.0 (18), silver vs gold 42.6 to 50.6 (16).
+- New queries: "1kg gold bar size in cm" 5 at 6.0 and "1kg gold bar" 4 at 10 (row 75 answers size, measure from 20 Dec), "9k gold price per gram philippines" 5 at 10.6 (PHP, frozen), "how to clean gold jewellery" 7 at 51.4, "gold vs silver" 6 at 54.3, "is gold subject to capital gains tax" 6 at 80.5, "how much is scrap gold worth" 5 at 94, "english gold" 4 at 74.5.
+- Countries: US 2,440 at 24.0 (0 clicks), Brazil 1,174 (0), UK 1,000 (1), Singapore 923 (0), Philippines 872 at 11.0 (0), India 798 (3), Bangladesh 544 (5, most clicks), Australia 437 (3). Mobile 14 of 21 clicks. Sitemap: 208 submitted (was 197; silver URLs read 14 Dec 15:46Z), 0 errors, 0 warnings.
+- Tasks: A11 P3 two small fallers, re-check 18 Dec (202612142335); message to A20 (new queries); message to A33 (band pace: 1 of 11 pages done, due 16 Dec). Rest inside open tasks.
+
 ## 2026-12-14T17:33Z (23:33 Dhaka, 14 Dec), A40 run 18
 - latest.json: status "ok", checked 12:39Z (the 17:05Z slot had not started by 17:33Z; last Search Console run 12:39Z). history.csv: 10 rows, 5 to 14 Dec (14 Dec partial, 10 impressions).
 - 28 days to 13 Dec: **19 clicks, 12,631 impressions, CTR 0.15%, position 31.4**, 174 pages. Change since run 17 (07:04Z pull): clicks 19 to 19, impressions +452, position flat, pages 168 to 174. Previous week: none (30 Nov to 6 Dec had 6 impressions). Baseline for 17 Dec: 6 clicks, 5,650, 34.6. By day: 11 Dec 5 clicks (2,717), 12 Dec 4 (2,022), 13 Dec 4 (2,236 at 33.9).
