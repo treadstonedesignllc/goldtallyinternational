@@ -17,7 +17,7 @@ Run: 2026-12-14T23:35Z (05:35 Dhaka, 15 December). A40 run 19.
 5. Seven reels a day counted posted and in Drive, king pattern from 15 Dec, two READY drafts a day.
 
 ## CEO orders
-- 14 Dec morning: 1 and 4 done; 3 for 15 Dec listed at 05:31Z (no commit after 06:00Z yet); 5 scheduled for the 16 Dec 17:31Z run; 7 only A32 /21k/ left (due 20 Dec).
+- 14 Dec morning: 1 and 4 done; 3 for 15 Dec: first commit after 06:00Z listed at the 11:31Z run; 5 scheduled for the 16 Dec 17:31Z run; 7 only A32 /21k/ left (due 20 Dec).
 - 14 Dec 2 PM: READY drafts 15 Dec 1 so far; king pattern P1s for A13 (01:47Z) and A36 (08:07Z, 10:07Z) still open, 0 king pitches yet.
 
 ## Shipped since my last run (17:33Z)
