@@ -8,8 +8,8 @@ _au_steps = [
     ("Keep your invoice", "You will need the purchase price and date to work out any capital gain when you sell."),
 ]
 
-guide("how-to-buy-gold-in-australia", "How to buy gold in Australia: GST, CGT and dealers", "Buying gold in Australia",
-      "How to buy gold in Australia: when GST applies to bullion and jewellery, CGT on gains, the Perth Mint, ASX gold products, AUSTRAC cash rules and scams.",
+guide("how-to-buy-gold-in-australia", "How to Buy Gold in Australia: Where to Buy, GST and CGT", "Buying gold in Australia",
+      "Where to buy gold in Australia (Perth Mint, bullion dealers, jewellers, ASX), when GST applies, CGT on gains, AUSTRAC ID and cash rules, and scams.",
       "mark", 9, live("AUD", "Australia") + EX + f'''
 <p><strong>In Australia, gold bars and bullion coins of at least 99.5% fineness count as precious metal for GST, so you pay no GST when you buy them, while gold jewellery carries the standard 10% GST.</strong> You can buy from the Perth Mint, which is owned by the Government of Western Australia, from bullion dealers and jewellers, or through a broker for gold products listed on the ASX. Gains when you sell can be subject to capital gains tax, so keep every invoice.</p>
 
@@ -42,7 +42,7 @@ guide("how-to-buy-gold-in-australia", "How to buy gold in Australia: GST, CGT an
     ["Face value", "A$100"],
     ["Legal tender", "Australia"],
 ], "Perth Mint 1 oz gold Kangaroo specifications")}
-<p>The face value is far below the value of the gold, so the coin trades on its gold content. Our <a href="/guides/how-to-buy-gold-coins/">bullion coins guide</a> compares the Kangaroo with other coins, and <a href="/guides/how-to-buy-gold-bars/">how to buy gold bars</a> covers bar sizes and brands.</p>
+<p>The face value is far below the value of the gold, so the coin trades on its gold content. Check any coin you buy from a third party against these figures with our guide on <a href="/guides/how-to-spot-fake-gold-coins/">how to spot fake gold coins</a>. Our <a href="/guides/how-to-buy-gold-coins/">bullion coins guide</a> compares the Kangaroo with other coins, and <a href="/guides/how-to-buy-gold-bars/">how to buy gold bars</a> covers bar sizes and brands.</p>
 
 <h2>Gold on the ASX</h2>
 <p>Several exchange traded products that track the gold price are listed on the ASX. ASIC's Moneysmart site explains that most investors buy and sell ETF units through a stockbroker or investment platform, that brokerage and management fees reduce returns, and that trades settle two business days later. Physically backed products hold the asset; synthetic products use derivatives and carry the extra risk that the counterparty fails. Read each product disclosure statement to see whether the gold is held in a vault, where, and in whose name. <a href="/guides/gold-etfs-explained/">Gold ETFs explained</a> covers the costs in more detail.</p>
@@ -62,7 +62,7 @@ guide("how-to-buy-gold-in-australia", "How to buy gold in Australia: GST, CGT an
 <h2>Where to buy gold in Australia</h2>
 <ul>
 <li><strong>The Perth Mint.</strong> Sells its own bullion coins and bars.</li>
-<li><strong>Bullion dealers.</strong> Publish buy and sell prices for coins and bars. Check the ABN, the physical address, how long the business has traded, and its delivery and storage terms.</li>
+<li><strong>Bullion dealers.</strong> Publish buy and sell prices for coins and bars. Check the ABN, the physical address, how long the business has traded, and its delivery and storage terms. Our guide on <a href="/guides/how-to-store-gold-safely/">how to store gold safely</a> compares a home safe, a bank box and a vault.</li>
 <li><strong>Jewellers.</strong> Sell jewellery priced on gold content plus making costs and 10% GST. See <a href="/guides/how-jewellery-prices-are-calculated/">how jewellery prices are calculated</a>.</li>
 <li><strong>Brokers.</strong> Give access to ASX listed gold products.</li>
 </ul>
@@ -72,7 +72,8 @@ guide("how-to-buy-gold-in-australia", "How to buy gold in Australia: GST, CGT an
 
 <h2>Scams to watch for</h2>
 <p>In September 2024 ASIC warned consumers about unlicensed entities promoting digital gold vaults that offer passive income or payments for recruiting new investors. ASIC said many of these entities are based overseas, so recourse may be limited, and that some returns may be paid from new investors' money. Treat any gold offer that promises a fixed return or pays for referrals with caution, report suspicious offers to ASIC, and read <a href="/guides/how-to-buy-gold-online-safely/">how to buy gold online safely</a> before paying an online seller. For personal investment decisions, speak to a licensed financial adviser.</p>''',
-      faqs=[("Is there GST on gold bullion in Australia?", "No GST is charged on gold bars and bullion coins of at least 99.5% fineness in an investment form, because the ATO treats later sales of precious metal as input taxed. Jewellery, proof coins and collector coins carry 10% GST."),
+      faqs=[("Where can I buy gold in Australia?", "You can buy bullion coins and bars from the Perth Mint or from bullion dealers, jewellery from jewellers, and ASX listed gold products through a stockbroker or investment platform. Compare the premium over spot and the buy back price, and check the dealer's ABN and address before you pay."),
+            ("Is there GST on gold bullion in Australia?", "No GST is charged on gold bars and bullion coins of at least 99.5% fineness in an investment form, because the ATO treats later sales of precious metal as input taxed. Jewellery, proof coins and collector coins carry 10% GST."),
             ("Do I pay capital gains tax on gold in Australia?", "A gain on selling gold can be subject to capital gains tax. Individuals who hold a CGT asset for at least 12 months can usually apply the 50% discount, and special rules apply to collectables such as jewellery and coins kept for personal enjoyment."),
             ("Who owns the Perth Mint?", "The Perth Mint is owned by the Government of Western Australia and run by Gold Corporation, whose liabilities are guaranteed by the state under the Gold Corporation Act 1987."),
             ("Do I need ID to buy gold in Australia?", "Bullion dealers must identify customers above set thresholds, and must report cash transactions of A$10,000 or more to AUSTRAC. AUSTRAC guidance for the bullion sector also refers to a A$5,000 customer identification threshold.")],
@@ -80,4 +81,4 @@ guide("how-to-buy-gold-in-australia", "How to buy gold in Australia: GST, CGT an
       keyfigs=[("GST free bullion fineness", "99.5% or more"), ("GST on jewellery", "10%"), ("AUSTRAC cash report", "A$10,000 or more")],
       sources=[("Australian Taxation Office: GSTR 2003/10, What is 'precious metal' for the purposes of GST?", "https://www.ato.gov.au/law/view/pdf/pbr/gstr2003-010.pdf"),
                ("AUSTRAC: Reporting transactions of $10,000 and over, threshold transaction reports (TTRs)", "https://www.austrac.gov.au/business/core-guidance/reporting/reporting-transactions-10000-and-over-threshold-transaction-reports-ttrs")],
-      howto=_au_steps, date="2026-12-08", cat="howto")
+      howto=_au_steps, date="2026-12-08", updated="2026-12-14", cat="howto")
