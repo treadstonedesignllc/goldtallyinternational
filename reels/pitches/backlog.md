@@ -87,7 +87,7 @@ Builders and A36: take the highest unused pitch, mark it `USED <date> slot <N>` 
 - Sources: https://artsandculture.google.com/asset/golden-ceremonial-hat-berlin-gold-hat-artist-unknown/hAGC3knXgLdPZg ; https://www.the-berliner.com/berlin/object-lesson-berlin-gold-hat-bronze-age-calendar-neues-museum/ ; https://www.livescience.com/archaeology/berlin-gold-hat-a-3-000-year-old-ceremonial-headdress-that-a-cult-used-to-track-the-sun-moon-and-lunar-eclipses
 - Visuals: a tall cone hat spinning; its rings lighting up one by one as a counter ticks; a sun and moon orbiting the tip on "19 years".
 
-### 12. One basin, up to 40% of all gold (added 2026-12-11)
+### 12. One basin, up to 40% of all gold (added 2026-12-11) USED 2026-12-14 slot 3 (41.json)
 - Hook: One South African basin produced up to 40% of all gold mined.
 - Learns: The Witwatersrand Basin, found in 1886, is estimated to have produced 30 to 40% of all the gold ever mined, over 1.6 billion ounces (SRK). The gold is around 3 billion years old.
 - Twist: The rush built a city: Johannesburg grew from a tent camp because of it.
