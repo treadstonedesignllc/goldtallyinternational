@@ -38,4 +38,4 @@
 - One basin gave the world a third of its gold (41.json, delivered 2026-12-14 slot 3)
 - A metal detector found 5 kilos of war gold (42.json, delivered 2026-12-14 slot 4)
 - Gold teeth from ancient Italy (43.json, delivered 2026-12-14 slot 5)
-- IN PROGRESS 2026-12-14 slot 6: The golden spike that was pulled straight out (44.json)
+- The golden spike was pulled straight back out (44.json, delivered 2026-12-14 slot 6)
