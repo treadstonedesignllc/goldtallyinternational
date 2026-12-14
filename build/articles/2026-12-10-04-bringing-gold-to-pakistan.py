@@ -3,10 +3,10 @@ _pk_rows = []
 for _n in (1, 5, 10, 20):
     _pk_rows.append([f"{_n} tola ({_n * TOLA:,.1f} g)", money(_n * _pk_t, "PKR", 0)])
 
-guide("bringing-gold-to-pakistan", "Gold allowance at Pakistan airports: the real rules", "Gold allowance Pakistan",
-      "Gold allowance at Pakistan airports: what the Baggage Rules 2006 say about jewellery, why there is no gram limit, gold bars, declaring and departures.",
+guide("bringing-gold-to-pakistan", "How Much Gold Can I Bring to Pakistan? Airport Rules 2026", "Gold allowance Pakistan",
+      "Pakistan airport gold allowance: duty free personal jewellery in reasonable quantity, why there is no gram or tola limit, gold bars, and how to declare.",
       "dubai", 7, EX + live("PKR", "Pakistan") + f'''
-<p><strong>Pakistan's Baggage Rules, 2006 allow a returning Pakistani to bring "personal jewellery in reasonable quantity" duty free on the first visit of the year. The rules set no weight or gram limit for jewellery, and they do not name gold bars at all, so bars fall outside the duty free allowances.</strong> Since 2019, arriving and departing passengers must answer a customs declaration question on gold jewellery.</p>
+<p><strong>There is no fixed gram or tola limit. Pakistan's Baggage Rules, 2006 allow a returning Pakistani to bring "personal jewellery in reasonable quantity" duty free on the first visit of the year, and leave "reasonable" to the customs officer. They do not name gold bars at all, so bars fall outside the duty free allowances.</strong> Since 2019, arriving and departing passengers must answer a customs declaration question on gold jewellery.</p>
 <p>Many websites quote a fixed limit, such as 10 grams or 15 to 20 tola. Those figures do not appear in the text of the Baggage Rules published by the Federal Board of Revenue (FBR). This page sets out what the rules say, what they leave to customs officers, and how to declare. Check the current position with Pakistan Customs before you travel.</p>
 
 <h2>What the Baggage Rules say about gold</h2>
@@ -49,13 +49,13 @@ guide("bringing-gold-to-pakistan", "Gold allowance at Pakistan airports: the rea
 <h2>Is it cheaper to bring gold from the Gulf?</h2>
 <p>That depends on the price gap, making charges and any duty. The <a href="/tools/dubai-vs-home-gold-price/">Dubai vs home calculator</a> compares the total cost. For the UAE side, read <a href="/guides/dubai-gold-customs-allowance/">how much gold you can take from Dubai</a>. At home, <a href="/guides/how-to-buy-gold-in-pakistan/">how to buy gold in Pakistan</a> covers local pricing, and the <a href="/guides/gold-rate-in-karachi-today/">gold rate in Karachi</a> shows the market rate. This page explains the rules; it is not advice to buy, and rules can change, so check with Pakistan Customs before you travel.</p>''',
       faqs=[("How much gold jewellery can I bring to Pakistan?", "The Baggage Rules, 2006 allow personal jewellery in reasonable quantity duty free on the first visit of the year. They do not set a gram or tola limit; customs officers decide what is reasonable."),
-            ("Is the gold limit for Pakistan 10 grams?", "No such figure appears in the published Baggage Rules. Limits quoted online, such as 10 grams or 15 to 20 tola, are not in the FBR text."),
+            ("Is the gold limit for Pakistan 10 grams or 20 tola?", "No such figure appears in the published Baggage Rules. Limits quoted online, such as 10 grams or 15 to 20 tola, are not in the FBR text."),
             ("Can I bring a gold bar to Pakistan?", "Gold bars are not named in the Baggage Rules and are not personal jewellery, so the duty free allowance does not cover them. Goods outside the allowances pay the duty and taxes the government notifies. Ask Pakistan Customs before you travel."),
             ("Do I need to declare gold jewellery at a Pakistani airport?", "Yes. Since the 2019 amendment, arriving and departing passengers file a customs declaration that asks about gold and precious metals, jewellery and precious stones. Answering yes sends you to the Red Channel."),
             ("Can I take gold jewellery out of Pakistan?", "Rule 11 allows departing passengers to take their personal baggage unless another law prohibits or restricts the export. Declare the jewellery on departure so you can bring it back without question.")],
       tools=[("/tools/dubai-vs-home-gold-price/", "Dubai vs Home"), ("/gold-price/pkr/", "Gold price in Pakistan"), ("/tools/gold-unit-converter/", "Gold Unit Converter")],
       keyfigs=[("Jewellery allowance", "Reasonable quantity"), ("Allowances apply", "First visit in a year"), ("Rules", "SRO 666(I)/2006")],
-      date="2026-12-10",
+      date="2026-12-10", updated="2026-12-14",
       sources=[("FBR: Baggage Rules, 2006, SRO 666(I)/2006", "https://download1.fbr.gov.pk/SROs/2024129141213475172006sro666.pdf"),
                ("Islamabad International Airport: Customs rules", "https://islamabadairport.com.pk/Procedures/Pro-CustomRules.aspx"),
                ("FBR: press release on the draft baggage rules amendment, December 2024", "https://fbr.gov.pk/pr/press-release-baggage-rules/174181"),
