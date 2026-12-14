@@ -356,7 +356,7 @@ CUR_PAGES += [
      [("How much gold is in a Centenario?", "37.5 grams of fine gold, about 1.2057 troy ounces.")]),
     ("brl", "BRL", "Brazilian reais", "Gold Price Today in Brazil: 24K and 18K per Gram in BRL", "Gold price today in Brazil: 24K and 18K (ouro 750) per gram in reais",
      "Gold per gram, ounce and kilo in Brazilian reais, from 24K to 9K, with history.",
-     ["<strong>In Brazil, gold bought as an investment through the financial system is a financial asset (ouro ativo financeiro)</strong>: Lei 7.766/1989 treats gold of any purity as a financial asset when it is traded for the financial market through institutions of the Sistema Financeiro Nacional, in the form the Banco Central do Brasil authorises. Such gold pays only IOF, which the law sets at 1%, charged once, on the first acquisition by an authorised institution (<a href='https://www.planalto.gov.br/ccivil_03/leis/l7766.htm' rel='noopener' target='_blank'>Lei 7.766/1989</a>, articles 1, 4, 8 and 10). Confirm the current rate with the Receita Federal.",
+     ["<strong>In Brazil, gold bought as an investment through the financial system is a financial asset (ouro ativo financeiro)</strong>: Lei 7.766/1989 treats gold of any purity as a financial asset when it is traded for the financial market through institutions of the Sistema Financeiro Nacional, in the form the Banco Central do Brasil authorises. Such gold pays only IOF, which the law sets at 1%, charged once, on the first acquisition by an authorised institution (<a href='https://www.planalto.gov.br/ccivil_03/leis/l7766.htm' rel='noopener' target='_blank'>Lei 7.766/1989</a>, articles 1, 4, 8 and 10). Confirm the current rate with the Receita Federal. <a href='/guides/how-to-buy-gold-in-brazil/'>How to buy gold in Brazil</a> sets out the steps: an authorised institution, the IOF line and the NF-e Ouro invoice for investment gold, and what to ask for on a jewellery receipt.",
       "<strong>B3 no longer trades physical gold.</strong> The last trading day of ouro ativo financeiro on B3 was 28 March 2024; remaining 250 g bars were sold at a special auction on 8 April 2024 (<a href='https://www.b3.com.br/data/files/C4/10/0D/7A/3191E810D3F44BD8DC0D8AA8/OC%20030-2024-PRE%20Descontinuacao%20dos%20Contratos%20de%20Ouro%20Ativo%20Financeiro%20na%20B3%20%E2%80%93%20Prorrogacao%20do%20Periodo%20de%20Negociacao%20(PT).pdf' rel='noopener' target='_blank'>B3 Ofício Circular 030/2024-PRE</a>). B3 now lists a cash-settled gold future (ticker GLD) of one ounce of 995 gold, quoted in US dollars per ounce and settled against the LBMA Gold Price PM (<a href='https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/commodities/ficha-do-produto-8AA8D0CC982C97FE01982D320A3A5A93.htm' rel='noopener' target='_blank'>B3 product sheet</a>). A future gives price exposure, not gold you can collect.",
       "Ouro 18k is 750 thousandths gold (75%), so a gram of it holds 0.75 g of pure gold. The board above shows the gold value only: the world price converted to reais, before the dealer's margin and making charges. When you sell, a buyer pays below it to cover testing, refining and margin, so compare each offer per gram with the 18K row; <a href='/guides/how-to-get-the-best-price-selling-gold-jewellery/'>how to get the best price selling gold jewellery</a> shows the steps."],
      [("What is ouro 18k?", "18 karat gold: 750 thousandths, or 75% pure gold. Its gold value per gram is 75% of the 24K price per gram."),
@@ -887,6 +887,22 @@ def _head_links(slug):
     return f'<h2>Gold rate today in other countries</h2><p>Each country page gives the dated gold value in the units and karats sold there, and how local shops price it.</p><ul>{items}</ul>'
 
 
+# Links from each gold currency page to its silver page (A19, 14 Dec, task 202612111733 and A29 message 20261213T1724).
+SILVER_LINKS = {"usd": ("the USA", "per ounce, gram and kilo"), "inr": ("India", "per gram, 10 grams and kilo"),
+                "pkr": ("Pakistan", "per tola and 10 grams"), "php": ("the Philippines", "per gram"),
+                "aed": ("the UAE", "per gram and kilo"), "gbp": ("the UK", "per gram, ounce and kilo"),
+                "eur": ("euros", "per gram, ounce and kilo"), "sgd": ("Singapore", "per ounce and kilo")}
+
+
+def _silver_link(slug, plural):
+    if slug not in SILVER_LINKS:
+        return ""
+    place, units = SILVER_LINKS[slug]
+    word = "rate" if slug in ("inr", "pkr", "aed") else "price"
+    return (f'<p>Silver is priced the same way, from the world price per troy ounce. The <a href="/silver-price/{slug}/">silver {word} today in {place}</a> '
+            f'gives the value of pure and sterling silver {units}{"" if slug == "eur" else " in " + plural}, with the date of every figure.</p>')
+
+
 def seo_desc(slug, code, plural, h1):
     if slug in NAT_DESC:
         return NAT_DESC[slug]
@@ -1309,7 +1325,7 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
         fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     body = f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>{h1}</h1><p class="lede">{lede}</p></div><div class="art">{art.art_price()}</div></div></section>
 <section class="band" style="padding-top:clamp(28px,4vw,48px)"><div class="wrap" style="display:grid;gap:20px">{ui.board(True, code)}{ui.chart(code)}</div></section>
-<section class="band band-cream2"><div class="wrap two"><div class="prose"><h2>Buying and selling gold in {plural}</h2>{"".join(f"<p>{p}</p>" for p in paras)}{EXTRA[slug]() if slug in EXTRA else ""}{_head_links(slug)}
+<section class="band band-cream2"><div class="wrap two"><div class="prose"><h2>Buying and selling gold in {plural}</h2>{"".join(f"<p>{p}</p>" for p in paras)}{EXTRA[slug]() if slug in EXTRA else ""}{_head_links(slug)}{_silver_link(slug, plural)}
 <p>To price a piece of jewellery, use the <a href="/tools/jewellery-price-calculator/">jewellery price calculator</a>. To value gold you want to sell, use the <a href="/tools/gold-value-calculator/">gold value calculator</a>.</p></div>
 <div><h2 style="margin-bottom:12px">Questions</h2>{fq}</div></div></section>
 <section class="band"><div class="wrap">{city_block(code)}{{CGUIDES:{code}}}<div class="sec-head"><div><h2>Gold price in other currencies</h2><p>Or see <a href="/gold-price/">all 36 currencies</a> on one page.</p></div></div>
@@ -1355,7 +1371,7 @@ page("/gold-price/", "Gold Price Today: Live Gold Rate per Gram in 36 Currencies
 <tr><th scope="row">24K</th><td>100% (sold as 99.9%)</td><td>999</td></tr><tr><th scope="row">22K</th><td>91.67%</td><td>916</td></tr><tr><th scope="row">21K</th><td>87.5%</td><td>875</td></tr><tr><th scope="row">18K</th><td>75%</td><td>750</td></tr><tr><th scope="row">14K</th><td>58.5%</td><td>585</td></tr><tr><th scope="row">10K</th><td>41.7%</td><td>417</td></tr><tr><th scope="row">9K</th><td>37.5%</td><td>375</td></tr></tbody></table></div></div></div></section>
 <section class="band band-cream2"><div class="wrap two"><div class="prose"><h2>Where the spot price comes from</h2>
 <p>No single body sets the gold price. Spot moves almost around the clock with trading in the London over-the-counter market and on COMEX in New York. The main published benchmark, the LBMA Gold Price, is set twice each London working day, at 10:30 and 15:00 UK time, in US dollars per troy ounce (<a href="https://www.lbma.org.uk/prices-and-data/lbma-gold-price/lbma-gold-price" rel="noopener" target="_blank">LBMA</a>). <a href="/guides/gold-spot-price-explained/">Gold spot price explained</a> covers bid, ask and how quotes are built.</p>
-<p>To see what a piece you own is worth at today's rate, enter its weight and karat in the <a href="/tools/gold-value-calculator/">gold value calculator</a>. For the Indian 22 carat rate per 10 grams, see the <a href="/gold-price/inr/">gold rate in India today</a>.</p></div>
+<p>To see what a piece you own is worth at today's rate, enter its weight and karat in the <a href="/tools/gold-value-calculator/">gold value calculator</a>. For the Indian 22 carat rate per 10 grams, see the <a href="/gold-price/inr/">gold rate in India today</a>. For silver per gram, ounce and kilo in eight currencies, see the <a href="/silver-price/">silver price today</a>.</p></div>
 <div><h2 style="margin-bottom:12px">Questions</h2><div class="faq">{"".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in GP_FAQ)}</div></div></div></section>''',
      schema=[{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
          {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"<[^>]+>", "", a)}} for q, a in GP_FAQ]},
