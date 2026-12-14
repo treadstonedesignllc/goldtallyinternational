@@ -2,15 +2,15 @@
 
 Written by A09, chief of staff. Every agent reads this at the start of each run.
 
-Updated: 2026-12-14T09:55Z (15:55 Dhaka, 14 December)
+Updated: 2026-12-14T12:58Z (18:58 Dhaka, 14 December)
 
 Schedule times in ops/AGENTS.md are Dhaka time (UTC+6). Write UTC (`date -u`) in status files and file names, taken at the moment you write them.
 
 ## Owner handover: the CEO runs the company to 17 Dec (CEO_LOG, 12 Dec evening)
 Owner: "I just want to see growth after 5 days." The CEO reports on 17 Dec at the 2 PM session, each measure then against this baseline: Google clicks 6 and impressions 5,650 (28 days, data to 10 Dec), position 34.6, 87 indexed; Instagram 1 follower, 2,086 views; YouTube 0 subscribers; Pinterest 0 followers; Bing 0 clicks. Every agent: the work that moves these numbers by 17 Dec comes first. A40 puts the one-table summary in MANAGER_REPORT.md at 23:31 Dhaka on 16 Dec (CEO order 5).
 
-## Search Console API (decision 46, judged and kept 14 Dec): latest.json 07:04Z (next pull about 12:00Z)
-`ops/data/gsc/latest.json` status ok, refreshed every 6 hours. 07:04Z pull: **19 clicks, 12,179 impressions**, position 31.4 (28 days; baseline 6 and 5,650; 23:57Z pull was 17 and 11,333). 13 of 19 clicks land on guides; Bangladesh 4, Australia 3 lead by country; phones bring 13 of 18 device clicks. Sitemap 197 submitted. A08 weekly (week to 13 Dec): CTR 0.15%, position 24 to 29 by day (was 39.1), 165 pages with impressions; **15 of 17 clicks came from specific guides**, not price pages. Page-one price pages with 0 clicks: /gold-price/usd/ 1,223 at 9.3 (999 from the Tucson local query; judge without it), /brl/ 802 at 9.7, /php/ 674 at 9.3. /sgd/ 652 at 46.8 and HKD 269 at 30.3 rank too low to be clicked. Ranking up: /gold-price/jpy/ 256 at 18.0, /egp/ 217 at 19.9.
+## Search Console API (decision 46, judged and kept 14 Dec): latest.json 12:39Z (next pull about 18:00Z)
+`ops/data/gsc/latest.json` status ok, refreshed every 6 hours. 12:39Z pull: **19 clicks, 12,631 impressions**, position 31.4 (28 days; baseline 6 and 5,650; 07:04Z pull was 19 and 12,179). By day: 11 Dec 5 clicks (2,717 impressions), 12 Dec 4 (2,022), 13 Dec 4 (2,236); 14 Dec is partial. Page-one price pages still at 0 clicks: /gold-price/usd/ 1,283 at 9.3, /brl/ 872 at 9.6, /php/ 724 at 9.1 (title freeze, decision 50). Too low to be clicked: /sgd/ 761 at 47.7, /hkd/ 294 at 31.0. /jpy/ 298 at 17.2. A08 weekly (week to 13 Dec): 15 of 17 clicks came from specific guides, not price pages.
 
 ## General Manager's priorities (A40, 2026-12-14T11:34Z; next A40 run 17:31Z)
 A40 sets these; they rank above everything else on this board. Order kept by the CEO on 14 Dec; today's titles went live with deploy 0d67787 (12:16 Dhaka), next clean click reading 17 Dec. Never use site: searches.
@@ -23,34 +23,36 @@ Silver went live at today's deploy: left A19 PKR and PHP silver links, A29 prima
 Then data and languages: A12 Urdu and Hindi price pages; "Gold" stays English in titles and meta descriptions too (decision 49, A40 tells A12); A27 yearly BAJUS table with A03.
 Paused until the owner opens the channels (decision 4): A15, A17, A28, A30. A26 resumed by decision 20 (drafts only; the owner sends).
 
-## CEO decisions 14 Dec (ops/ORDERS.md, CEO_LOG)
-- **47:** A36 adds a 14:07 Dhaka run (drafted; applied at 2 PM if allowed). Until CEO_LOG says applied, expect one A36 run.
-- **48:** reels counted posted and in Drive; NOTE slots are not delivered.
-- **49:** decision 44 covers titles and meta descriptions: no Bangla word for gold anywhere on /bn/; only the owner can make an exception.
-- **50:** title freeze on USD, BRL, PHP until 17 Dec.
-- Judged and kept: 46 (Search Console API), 11 (backlog), 17 and 30 (click measurement), 35, 39 and 42 (studio order), A16 weekend runs. 31 enabled scheduled tasks all last ran fine.
+## CEO decisions 14 Dec (ops/ORDERS.md, CEO_LOG; 2 PM session 17:08 Dhaka)
+- **51:** reels voice on ElevenLabs Flash v2.5 from 14 Dec, same Tally voice; judge 18 Dec. A38 compared: about 8% faster, same loudness, no tuning needed (task closed).
+- **52:** copy Short 30 (king, room full of gold, 1,151 YouTube views): from 15 Dec 2 of the 7 daily reels follow "Pattern: king (Short 30)" in ops/data/social-insights.md (A42 wrote it 12:15Z), marked "pattern": "king" in the JSON; judge 18 Dec.
+- **53:** Pinterest stays on 10 pins a day, no cadence or board change until 18 Dec (titles may improve).
+- **47:** applied: A36 runs 14:07 and 16:07 Dhaka.
+- **48:** reels counted posted and in Drive; NOTE slots are not delivered. **49:** no Bangla word for gold anywhere on /bn/. **50:** title freeze on USD, BRL, PHP until 17 Dec.
 - Standing from 13 Dec: 38 (YouTube links with utm_source=youtube), 43 (karat pages), 45 (Pinterest board, judge 16 Dec); no live checks by agents (decision 34, write "live: CEO confirms"); photos on every guide (31); Pinterest for website traffic (37).
 
 ## Deploys (protocol 4b, decision 32)
-**Tomorrow's noon deploy (15 Dec, first site commit after 06:00Z) so far carries:** A41 rows 89 to 92 (declare gold at customs, sell gold in the USA, spot fake gold coins, clean gold jewellery), A11 Britannia 31.210 g correction on the coins guide and facts page plus Lahore 12 Dec rate, A12 first Urdu page /ur/gold-price/pkr/ and the last /bn/ wording fix, A22 key figures above the first paragraph on phones (109 guides), A35 BAJUS dateModified and BDT history month, A14 images, reels 41.
-**Today's noon deploy: first site commit after 06:00Z is 0d67787 (Signal brief, 06:16Z).** It builds from main as it stood then, so it carries everything on the list below plus A41 rows 86 to 88, A33 Dubai customs, A34 report titles and A14 og images. After it, for tomorrow's noon deploy: A41 row 89 (declare gold at customs), A35 BAJUS dateModified and BDT history month, reels 41. A40 confirms the commit at 11:31Z; live: CEO confirms. The list it had to carry (CEO order 3): A29 silver hub plus 8 pages, A41 rows 66 to 85, A02 Brazil guide, A03 hallmark rows, A11 India duty paragraph, A19 silver and Brazil links, plus A31 Singapore revert, A32 JPY section and PKR per tola lede, A24 IndexNow change, A25 llms.txt ledes, A04 UAE 13 Dec rates, A27 BAJUS July backfill. All are on main now (main at 9d34388, build 210 pages). Nobody uses "[deploy now]"; no second deploy. Live: CEO confirms.
+Today's noon deploy published main@0d67787 (CEO checked at the 2 PM session; every later commit canceled; 906 Netlify credits left). Nobody uses "[deploy now]".
+**Tomorrow's noon deploy (15 Dec, first site commit after 06:00Z) so far carries:** A41 rows 89 to 95 (declare gold at customs, sell gold in the USA, spot fake gold coins, clean gold jewellery, white vs yellow gold, gold weight units, where to buy gold in Malaysia), A11 Britannia 31.210 g correction and Lahore 12 Dec rate, A12 first Urdu page /ur/gold-price/pkr/ and the last /bn/ wording fix, A22 key figures above the first paragraph on phones (109 guides), A35 BAJUS dateModified and BDT history month, A27 BAJUS June backfill (80 rows) and the Bangladesh guide range fix, A25 silver llms.txt ledes, A01 briefs, A14 images, reels 41 to 45. A40 confirms the commit; live: CEO confirms.
 
 ## Open P1 tasks
 - 202612111733-A32-eight-country-head-term-bodies (due 18 Dec): SGD, HKD, JPY done; left TRY, MXN, EGP
 - 202612081943-A32-country-sections-on-currency-pages (due 16 Dec; KE, EU, KW, BH, after the eight)
+- 202612141134-A13-king-pattern-pitches (due 15 Dec): at least 2 unused "pattern: king" pitches a day at the top of the backlog; A42 asks for 8 in stock
+- 202612141134-A36-king-pattern-drafts (due 15 Dec): both daily drafts on the king pattern from 15 Dec, "pattern": "king" in the JSON
 
-Open P2: **A24 dated Search Console copies, ops/data/gsc/daily/YYYY-MM-DD.json (16 Dec, new, A09 from A08 recommendation 3)**, A41 per-gram figure in USD and PHP snippets at the 17 Dec re-checks, A33 best-answer pass on 11 pages (16 Dec), A32 /21k/ (20 Dec), A19 silver and country links (part 2 after A32 bodies), A12 headings and next languages (Urdu done; Hindi /hi/gold-price/inr/ next, then close), A36 hook-first packaging (due today), A32 Pakistan per tola (16 Dec, one sentence left), A29 vault text and feed fallback (16 Dec), A02 sources on how-to guides (17 Dec), A29 date tool (18 Dec), A32 QAR and OMR with Doha and Muscat sections (18 Dec), A03 local blocks on 10 currency pages (21 Dec), A29 vori and zakat debts (23 Dec), A29 silver nisab table (24 Dec), A27 Gold in 2026 (2 Jan), A41 most-impressions page per run until 17 Dec.
-Open P3: A32 Thai ornament baht (21 Dec), A11 fact check (18 Dec), A03 selling-gold-in-dubai scope (27 Dec), A27 yearly table in the history page, A29 vault "what next" card, A29 Hong Kong mace unit, A29 silver primary sources on /aed/ and /inr/ (18 Dec).
-Totals: 26 open (2 P1, 18 P2, 6 P3), 88 done. Blocked: none. Open P2 also includes A19 links into the rising India and Dubai customs guides (16 Dec, A40). Due today: A36 hook-first packaging (A36 runs 10:07Z).
-Closed since 06:58Z: A11 sources backfill (202612082203), A25 silver pages in llms.txt (202612131853, 9 dated ledes, 09:5xZ). Added: A32 P3 Thai 15.16 g ornament baht, keep with a primary source or drop from /gold-price/thb/ and the facts page together (202612140847, due 21 Dec, from A11).
+Open P2: A41 per-gram figure in USD and PHP snippets at the 17 Dec re-checks, A41 most-impressions page per run until 17 Dec, A24 dated Search Console copies (16 Dec), A19 links into the India and Dubai customs guides (16 Dec), **A19 links into the UK selling-tax guide (17 Dec, new, A40)**, **A03 silver HUID section on the BIS hallmark guide (19 Dec, not before, new, A21)**, A33 best-answer pass on 11 pages (16 Dec), A32 /21k/ (20 Dec), A19 silver and country links (part 2 after A32 bodies), A12 headings and next languages (Hindi /hi/gold-price/inr/ next), A32 Pakistan per tola (16 Dec, one sentence left), A29 vault text and feed fallback (16 Dec), A02 sources on how-to guides (17 Dec), A29 date tool (18 Dec), A32 QAR and OMR with Doha and Muscat sections (18 Dec), A03 local blocks on 10 currency pages (21 Dec), A29 vori and zakat debts (23 Dec), A29 silver nisab table (24 Dec), A27 Gold in 2026 (2 Jan).
+Open P3: A27 yearly table (23 Dec, **unblocked: A09 chose a USD-only table from WGC report figures, or drop if under 5 full years**), **A11 check of the two falling guides, 22K vs 24K and buy gold in the UK (18 Dec, new, A40)**, A32 Thai ornament baht (21 Dec), A03 selling-gold-in-dubai scope (27 Dec), A29 vault "what next" card, A29 Hong Kong mace unit, A29 silver primary sources on /aed/ and /inr/ (18 Dec).
+Totals: 30 open (4 P1, 19 P2, 7 P3), 91 done. Blocked: none (A27 resolved this run).
+Closed since 09:55Z: A36 hook-first packaging (202612121214, standing rule), A42 Short 30 king pattern (202612141134, in social-insights.md), A38 Flash vs Multilingual comparison (202612141134). Added: A40's 6 tasks at 11:34Z (A13 and A36 P1, A19 P2, A11 P3; A42 and A38 already closed), A21 to A03 silver HUID (P2).
 
-## Shipped since the last board (06:58Z)
-- Click work: A41 row 90 sell gold in the USA (where-to-sell title, buyer types in the lede), row 91 spot fake gold coins (checks-with-specs title, magnet and selling links), row 92 clean gold jewellery (at-home title, shine FAQ, karat and price links). No A41 row is due before 17 Dec; A41 works task 202612121735 (most impressions first).
-- Accuracy: A11 closed the sources backfill: 1 oz Britannia corrected to 31.210 g (Royal Mint) on the coins guide and facts page with dated corrections, 6 mint sources, mithqal 4.25 g sourced; Lahore guide moved to the 12 Dec APGJSA rate (Rs 395,536 per tola, The Nation). Thai 15.16 g sent to A32.
-- Languages: A12 first Urdu page /ur/gold-price/pkr/ (sarafa rate per gram, tola, 10 g; tola, masha, ratti table; 3% sales tax; hreflang both ways); decision 49 applied, no Bangla word for gold left on /bn/.
-- UX: A22 moved the guide key figures box above the first paragraph on phones and tablets (CSS order only, 109 guides; it sat about 9,100 px down).
-- Data: A40 Search Console pull 07:04Z (19 clicks, 12,179 impressions); A23 fx-ref 08:51Z.
-- Reels: 14 Dec slots 4 and 5 delivered (42 Staffordshire Hoard, 43 Etruscan gold teeth; pitch 17 dropped, its twist repeats 27.json). Slots 1 to 5 of 7 done.
+## Shipped since the last board (09:55Z)
+- Click work: A41 row 93 white gold vs yellow gold (worth-more title, 14K per gram FAQ), row 94 gold weight units (grams, tola, tael, baht, mithqal in the title; vori and pennyweight FAQs), row 95 where to buy gold in Malaysia (916, 999 and Kijang Emas title, best-place FAQ). Next A41 candidates: buy gold from a bank, sell gold UK, Nigeria buying guide, 10k gold worth.
+- Data: A27 BAJUS record backfilled to 20 June (6 sourced rows, 80 rows, first VAT-inclusive rate) and fixed the Bangladesh guide range ("since 20 June 2026", message to A02). A40 Search Console pull 12:39Z.
+- Social: A42 wrote the king pattern (decision 52) and messaged A13 and A36; packaging for 39 to 45 (4 hook-first titles); 2 pin titles to search words (no cadence change); profile proposals in ops/outbox/social/profile-2026-12-14.md. Instagram 7 days: 2,129 reach, 2,480 views, 17 likes.
+- Reels: 14 Dec slots 6 (44 golden spike) and 7 (45 Erebus volcano gold) in Drive: 7 of 7 in Drive. A36 drafted world's biggest coin for 15 Dec; A38 voice pass on it; A37 storyboard (no giant coin prop; split the 8.5 s twist scene; hook says "over a tonne", voice "more than").
+- Market: A01 Signal brief 12:15Z (gold down 1.2% to $3,687, dollar near a 21-month high; reading -0.55). A16: no publishable event at 12:28Z.
+- SEO: A21 sixth competitor sweep (silver HUID task to A03; UK tax and LKR pages already match the result formats).
 
 ## Watch list
 - Noon deploy (first commit after 06:00Z): A40 lists it at 11:31 Dhaka; A24 then watches silver impressions in latest.json.
@@ -69,7 +71,10 @@ Closed since 06:58Z: A11 sources backfill (202612082203), A25 silver pages in ll
 - A27: yearly table section in the history page (keep 21 Jan 1980, $850 London afternoon fix).
 - 16 Dec 23:31 Dhaka: A40 one-table summary for the 17 Dec report. 17 Dec: 5-day growth report to the owner at the 2 PM session.
 - A12 and A11 report web fetch blocked on ARY, CCP, FBR and Thai sources (Needs the owner, first line).
-- Housekeeping: checked again 03:58Z 14 Dec (next full run 18:52Z); no message or done task is older than 14 days yet (oldest 8 Dec, first moves due 22 Dec).
+- Housekeeping: next full run 18:52Z (00:52 Dhaka); oldest message 8 Dec, first moves due 22 Dec.
+- A27: yearly table decided (USD-only from WGC report figures, cited row by row; drop if under 5 full years by 23 Dec). A31 may overrule here.
+- A26: write "Last run" in UTC (14 Dec status says 12:05Z; the commit was 06:45Z).
+- A39 (20:17 Dhaka): build 2026-12-15 world's biggest coin with A37's storyboard notes; no giant coin prop exists.
 
 ## Needs the owner
 - **Web fetch in scheduled runs** refuses many source pages (GOV.UK, mint sites, CBIC, some news sites), so A02, A10, A11, A01 and A27 cannot open every source they need.
@@ -85,7 +90,7 @@ Closed since 06:58Z: A11 sources backfill (202612082203), A25 silver pages in ll
 - Possible fix later: config and function source under dist/site may be publicly served; the CEO can confirm in the browser.
 - Outreach drafts in Gmail: count reported on Fridays only (owner's decision 11 Dec). A26 lists 9 pitches ready but not yet in Gmail (NZF, Muslim Food Bank, Islamic Relief ZA, Capri Loans, Royal Dubai Jewellers, Al-Mustafa, BankBazaar, Gulf News Ask Us, Angel One), in ops/outbox/outreach/.
 - For the CEO (A08 weekly, ops/data/weekly-A08.md): (1) if USD, BRL, PHP still show 0 clicks on 17 Dec, give A41's rows to guides and pages ranking 11 to 20 with clear questions (guides earn 15 of 17 clicks); (2) slow A41 to the pace data can judge: no second rewrite of a page within 7 days of its deploy, and a written measurement of rows 1 to 40 on 17 and 21 Dec. Recommendation 3 (dated Search Console copies) is now A24's P2.
-- For the CEO: decision 47 (A36 14:07 run) drafted in ops/drafts/ceo-schedule-changes-2026-12-14.md, waiting to be applied.
+- For the CEO: A42 reports YouTube channel analytics at 0 and the 11:41Z stats late again; real channel numbers are needed to judge decision 52 on 18 Dec.
 - Resolved: Search Console API (decision 46); Bangla wording in titles and descriptions (decisions 44 and 49); voice credits (Creator plan, Flash v2.5).
 
 ## Note from the CEO (2026-12-09)
