@@ -7,8 +7,8 @@ _dec_steps = [
     ("Show the gold, pay any duty and keep the receipt", "Present the pieces and invoices, pay what is assessed, and keep the customs receipt with your purchase records."),
 ]
 
-guide("how-to-declare-gold-at-customs", "How to declare gold at customs: a step by step guide", "Declare gold at customs",
-      "How to declare gold at the airport: red and green channels, online forms, receipts to carry, and a country table linking to each official allowance page.",
+guide("how-to-declare-gold-at-customs", "How to Declare Gold at Customs: Airport Rules by Country", "Declare gold at customs",
+      "How to declare gold at the airport: red or green channel, online forms in India, the UK and UAE, receipts to carry, and the gold rule in 8 countries.",
       "dubai", 8, f'''
 <p><strong>To declare gold at customs, you tell the officers what you carry before you pass the green channel: online where the country allows it, or in person at the red channel. Take the purchase invoices in your hand luggage, because duty is worked out from the value of the gold.</strong> U.S. Customs and Border Protection sums up the rule many authorities follow: "if in doubt, declare it."</p>
 <p>This guide covers the declaring process. The allowances themselves differ by country and change often, so each row in the table below links to the page that sets out the full rule and its source.</p>
@@ -71,7 +71,8 @@ guide("how-to-declare-gold-at-customs", "How to declare gold at customs: a step 
 
 <h2>Travelling out with your own gold</h2>
 <p>Declaring on the way out can matter as much as on the way in. Pakistan's baggage rules require a declaration on arrival and departure. The EU cash rule applies when you leave the EU as well as when you enter. If you carry valuable jewellery abroad and plan to bring it home, a departure record or certificate makes the return easier. Our guide to <a href="/guides/how-to-insure-gold/">insuring gold</a> explains travel cover, and <a href="/my-gold/">My Gold Vault</a> keeps a list of your pieces with weights and purity.</p>''',
-      faqs=[("Do I need to declare gold jewellery at the airport?", "It depends on the country and the amount. Most countries let you bring personal jewellery within an allowance, and you must declare anything above it. US Customs and Border Protection tells travellers that if in doubt, they should declare it."),
+      faqs=[("How much gold can I carry without declaring it?", "There is no single worldwide limit, because each country sets its own rule. The UAE asks travellers to disclose precious metals worth more than AED 60,000, the EU counts gold coins and bullion as cash at €10,000, and India allows 40 g of jewellery duty free for women and 20 g for others after more than a year abroad. The country table above links to the full rule for each."),
+            ("Do I need to declare gold jewellery at the airport?", "It depends on the country and the amount. Most countries let you bring personal jewellery within an allowance, and you must declare anything above it. US Customs and Border Protection tells travellers that if in doubt, they should declare it."),
             ("What happens if I do not declare gold?", "Rules differ by country, but undeclared goods can be seized and fines or prosecution can follow. GOV.UK says smuggling can lead to prosecution and imprisonment, and the UAE says violators face a customs fine or referral to law enforcement."),
             ("Can I declare gold online before my flight lands?", "In some countries, yes. India accepts Form CBD-I on ICEGATE or the Atithi app up to three days before arrival, the UK accepts online declarations from five days before arrival, and the UAE offers online disclosure and the Afseh app."),
             ("Does gold count as cash at customs?", "In the EU, gold coins of at least 90% gold and bullion of at least 99.5% gold count as cash, and €10,000 or more must be declared when entering or leaving. The UAE asks travellers to declare precious metals worth more than AED 60,000."),
