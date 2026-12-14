@@ -1,1 +1,302 @@
-{}
+{
+ "id": "sample-41",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "slot_utc": "2026-12-14T21:00Z",
+ "music": "hype",
+ "title": "One basin gave the world a third of its gold",
+ "lesson": "The Witwatersrand Basin in South Africa, where gold was found in 1886, is estimated to have produced 30 to 40 percent of all the gold ever mined, more than 1.6 billion ounces. The gold sits in thin layers of pebbly rock called reefs, formed nearly three billion years ago. The rush turned a tent camp of about 3,000 people into Johannesburg, a city of over 100,000 within ten years, still nicknamed eGoli, the place of gold.",
+ "surprise": "About a third of all the gold humans have ever mined came out of one basin, and a city of 100,000 people grew on top of it in just ten years.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "goldfield",
+   "camera": "punch",
+   "prop": {
+    "type": "nugget",
+    "pos": "left"
+   },
+   "title": "A third of all gold came from one place.",
+   "highlight": [
+    "third",
+    "one"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "say": "A third of all the gold ever mined came from one place. Just one.",
+   "sfx": [
+    {
+     "at": "third",
+     "s": "impact"
+    },
+    {
+     "at": "gold",
+     "s": "ding"
+    },
+    {
+     "at": "one.",
+     "s": "whoosh"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "setting": "goldfield",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "So where is it? And what grew on top of it?",
+   "sfx": [
+    {
+     "at": "where",
+     "s": "pop"
+    },
+    {
+     "at": "grew",
+     "s": "whoosh2"
+    }
+   ]
+  },
+  {
+   "type": "reef",
+   "mode": "map",
+   "title": "One basin, so much gold",
+   "name_cue": "Witwatersrand",
+   "place_cue": "South",
+   "cue": "30",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "say": "It's the Witwatersrand Basin, in South Africa. Experts estimate 30 to 40 percent of all gold ever mined came from here.",
+   "sfx": [
+    {
+     "at": "Witwatersrand",
+     "s": "whoosh"
+    },
+    {
+     "at": "South",
+     "s": "pop"
+    },
+    {
+     "at": "30",
+     "s": "riser"
+    },
+    {
+     "at": "40",
+     "s": "impact"
+    },
+    {
+     "at": "here.",
+     "s": "coin"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "label": "Gold from one basin since 1886",
+   "value": 1.6,
+   "decimals": 1,
+   "prefix": "",
+   "suffix": " billion",
+   "sub": "ounces, by SRK's estimate",
+   "cue": "1.6",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "say": "That's more than 1.6 billion ounces of gold.",
+   "sfx": [
+    {
+     "at": "1.6",
+     "s": "riser"
+    },
+    {
+     "at": "ounces",
+     "s": "impact"
+    },
+    {
+     "at": "gold.",
+     "s": "coin"
+    }
+   ]
+  },
+  {
+   "type": "reef",
+   "mode": "rocks",
+   "title": "Where the gold hides",
+   "cue": "reefs,",
+   "age_cue": "three",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "say": "The gold hides in thin layers of pebbly rock called reefs, formed nearly three billion years ago.",
+   "sfx": [
+    {
+     "at": "thin",
+     "s": "whoosh2"
+    },
+    {
+     "at": "reefs,",
+     "s": "ding"
+    },
+    {
+     "at": "three",
+     "s": "impact"
+    }
+   ]
+  },
+  {
+   "type": "reef",
+   "mode": "camp",
+   "title": "1886: a reef in a field",
+   "year_cue": "1886,",
+   "cue": "reef",
+   "camp_cue": "August,",
+   "count_cue": "3,000",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "say": "In 1886, a prospector spotted a reef poking out on a farm. By August, 3,000 people were living in a tent camp.",
+   "sfx": [
+    {
+     "at": "1886,",
+     "s": "whoosh"
+    },
+    {
+     "at": "reef",
+     "s": "ding"
+    },
+    {
+     "at": "3,000",
+     "s": "pop"
+    },
+    {
+     "at": "camp.",
+     "s": "pop"
+    }
+   ]
+  },
+  {
+   "type": "reef",
+   "mode": "city",
+   "title": "From tents to towers",
+   "year_cue": "Ten",
+   "count_cue": "100,000",
+   "count": 100000,
+   "cue": "Johannesburg.",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "say": "And here's the twist. Ten years later, that camp was a city of over 100,000 people. Johannesburg.",
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "riser"
+    },
+    {
+     "at": "Ten",
+     "s": "whoosh"
+    },
+    {
+     "at": "100,000",
+     "s": "impact"
+    },
+    {
+     "at": "Johannesburg.",
+     "s": "ding"
+    }
+   ]
+  },
+  {
+   "type": "reef",
+   "mode": "egoli",
+   "title": "The city of gold",
+   "cue": "eGoli,",
+   "mean_cue": "place",
+   "city_cue": "whole",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer"
+   },
+   "say": "That's why it's nicknamed eGoli, the place of gold. A whole city, built on a layer of golden rock.",
+   "sfx": [
+    {
+     "at": "eGoli,",
+     "s": "ding"
+    },
+    {
+     "at": "place",
+     "s": "pop"
+    },
+    {
+     "at": "whole",
+     "s": "whoosh2"
+    },
+    {
+     "at": "rock.",
+     "s": "coin"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "line": "One basin, a third of all gold",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden.",
+   "sfx": [
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ]
+  }
+ ],
+ "caption": "A third of all the gold ever mined came from one place.\n\nIt's the Witwatersrand Basin in South Africa. Mining consultancy SRK estimates that 30 to 40 percent of all the world's gold ever mined, more than 1.6 billion ounces, has come from this one basin since it was discovered in 1886.\n\nThe gold sits in thin, flat layers of pebbly rock called reefs, formed nearly three billion years ago.\n\nIn 1886 a prospector spotted a reef poking out on a farm. By August that year, about 3,000 people lived in a tent camp. The twist: ten years later, the 1896 census counted more than 100,000 people. That camp had become Johannesburg, still nicknamed eGoli, the place of gold.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#johannesburg",
+  "#southafrica",
+  "#geology",
+  "#history",
+  "#didyouknow"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-witwatersrand",
+ "sources": [
+  "SRK Consulting, '140 years of mining in the Witwatersrand Basin' (Mark Wanless, March 2025): 'It is estimated that 30-40% of all the world's gold ever mined, over 1.6 billion ounces, has come from this basin'; 'Discovered in 1886'; Johannesburg transformed 'from a tented camp into a bustling city'. https://www.srk.com/en/publications/140-years-mining-witwatersrand-basin",
+  "University of the Witwatersrand, 'Witwatersrand gold: where it originated' (Dr Linda Iaccheri): gold 'hosted in flat lying layers of conglomerates, called Reefs'; mineralization 'circa 2900 Million years ago'; about 53,000 t produced since 1886; 'EGOLI, the city of gold'. https://www.wits.ac.za/media/wits-university/study/schools-liason/documents/witwatersrand-gold-where-it-originated.pdf",
+  "Wikipedia, History of Johannesburg: George Harrison credited with finding an outcrop of the Main Reef on the farm Langlaagte in 1886; censuses counted 26,303 inhabitants in January 1890 and 102,078 in January 1896. https://en.wikipedia.org/wiki/History_of_Johannesburg",
+  "TheCollector, 'Place of Gold: The Complex Story of Johannesburg' (Greg Beyer): mining camp of 3,000 inhabitants by August 1886; 100,000 residents within ten years; eGoli, a Zulu word meaning 'Place of Gold'. https://www.thecollector.com/place-gold-story-johannesburg/",
+  "University of Johannesburg, '140 Years of Johannesburg': the city 'rapidly transformed from a harsh tent camp'. https://www.uj.ac.za/library/information-resources/special-collections/online-exhibitions/140-years-of-johannesburg/"
+ ],
+ "notes": "Built 14 Dec slot 3 from backlog pitch 12 (no READY drafts). Sources opened this run: SRK, Wits PDF, Wikipedia History of Johannesburg, TheCollector, UJ. Share stated as SRK's 30 to 40 percent (hook says 'a third', the midpoint the pitch allows). Age: Wits gives mineralization about 2.9 billion years, so 'nearly three billion'. The prospector is unnamed because sources credit Harrison (SRK, Wikipedia, TheCollector) or Walker (Wits). New scene type 'reef' (map, rocks, camp, city, egoli); pronunciations added for Witwatersrand and eGoli."
+}
