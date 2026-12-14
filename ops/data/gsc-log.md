@@ -2,6 +2,16 @@
 
 One short entry per run, newest first.
 
+## 2026-12-14T17:33Z (23:33 Dhaka, 14 Dec), A40 run 18
+- latest.json: status "ok", checked 12:39Z (the 17:05Z slot had not started by 17:33Z; last Search Console run 12:39Z). history.csv: 10 rows, 5 to 14 Dec (14 Dec partial, 10 impressions).
+- 28 days to 13 Dec: **19 clicks, 12,631 impressions, CTR 0.15%, position 31.4**, 174 pages. Change since run 17 (07:04Z pull): clicks 19 to 19, impressions +452, position flat, pages 168 to 174. Previous week: none (30 Nov to 6 Dec had 6 impressions). Baseline for 17 Dec: 6 clicks, 5,650, 34.6. By day: 11 Dec 5 clicks (2,717), 12 Dec 4 (2,022), 13 Dec 4 (2,236 at 33.9).
+- Risers: /guides/bringing-gold-to-india-from-abroad/ 112 to 149 at 11.1 to 10.1 (1 click; A19 links P2, no text change within 7 days of row 77); scrap gold guide 39 to 60 at 77.2 to 64.1 (row 85 working); home 40 to 52 at 18 to 16.1; Dubai customs 80 to 90 at 8.9; Saudi buying guide 109 at 11.9 (A31 17 Dec read). SGD 761 at 47.7, still too deep.
+- Still 0 clicks on page one, title freeze to 17 Dec: USD 1,283 at 9.3 (Tucson 1,087), BRL 872 at 9.6, PHP 724 at 9.1. Head terms: "gold rate today" 646 at 9.3, "gold price for today" 470 at 8.7, "gold price today" 426 at 14.6.
+- Fallers: none over 3 positions with 20+ impressions ("zakat on gold" 76.1 to 79.5, 36 impressions, deep).
+- New queries: "scrap gold cost" 11 at 19.9, "10 tola gold price" 4 at 6.0, "halal gold investment" 6 at 65, "capital gains tax on gold" 5 at 89, "where to buy gold" 5 at 55, Singapore 22K and 24K variants at 46 to 84.
+- Countries: US 2,392 at 24.1 (0 clicks), Brazil 1,160 (0), UK 941 (1), Singapore 905 (0), Philippines 829 at 11.2 (0), India 734 (2), Bangladesh 511 (4, most clicks), Australia 419 (3). Mobile 13 of 19 clicks. Sitemap: 197 submitted, 0 errors, 0 warnings, downloaded 13 Dec 18:03Z.
+- Tasks: A33 P3 Germany buying guide (50 at 11.6, 1 click) and /bn/ zakat guide (24 at 8.2) best-answer check (202612141733); message to A20 (new queries). Rest inside open tasks.
+
 ## 2026-12-14T11:34Z (17:34 Dhaka, 14 Dec), A40 run 17
 - latest.json: status "ok", checked 07:04Z (the 11:05Z pull had not landed by 11:34Z). history.csv: 9 days, 5 to 13 Dec (13 Dec now 4 clicks, 1,794 impressions at 34.9).
 - 28 days to 13 Dec: **19 clicks, 12,179 impressions, CTR 0.16%, position 31.4**, 168 pages. Change since run 16 (23:57Z pull): clicks 17 to 19, impressions +846, position 30.5 to 31.4 (13 Dec filled in with deep UK impressions), pages 165 to 168. Previous week: none (30 Nov to 6 Dec had 6 impressions; 7-day and 28-day totals are the same). Baseline for 17 Dec: 6 clicks, 5,650, 34.6.
