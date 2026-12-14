@@ -103,7 +103,7 @@ Builders and A36: take the highest unused pitch, mark it `USED <date> slot <N>` 
 - Visuals: Tally (a coin) next to the giant coin for scale, tiny by comparison; a scale tipping to "1,012 kg"; a giant coin rolling toward a shop till on "legal tender".
 - Note: no gold price or value figures beyond the face value Guinness states.
 
-### 14. The Anglo-Saxon hoard in a farm field (added 2026-12-11)
+### 14. The Anglo-Saxon hoard in a farm field (added 2026-12-11) USED 2026-12-14 slot 4 (42.json)
 - Hook: A metal detectorist found 5 kg of Anglo-Saxon war gold.
 - Learns: In July 2009 Terry Herbert found the Staffordshire Hoard in an English field: thousands of pieces from about AD 650 to 675, with more than 5 kg of gold, almost all of it ripped from weapons and war gear.
 - Twist: It is not jewellery. It is hundreds of sword fittings stripped from defeated armies, and the find rewrote what historians knew about Anglo-Saxon craft.

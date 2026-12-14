@@ -36,3 +36,4 @@
 - Nobody has sat on this gold stool in 300 years (39.json, delivered 2026-12-14 slot 1)
 - The Golden Fleece may have been a real gold trap (40.json, delivered 2026-12-14 slot 2)
 - One basin gave the world a third of its gold (41.json, delivered 2026-12-14 slot 3)
+- IN PROGRESS 2026-12-14 slot 4: The Staffordshire Hoard (pitch 14)
