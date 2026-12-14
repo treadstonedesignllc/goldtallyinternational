@@ -6,11 +6,12 @@ for _n in (1, 2, 5, 10):
     _bd_rows.append([f"{_n} bhori ({_w:,.2f} g)", f"Tk {_n * 5000:,}", money(_w * _bd_g, "BDT", 0)])
 _bd_rows.append(["117 g, the maximum", f"Tk {117 / _bh * 5000:,.0f}", money(117 * _bd_g, "BDT", 0)])
 
-guide("bringing-gold-to-bangladesh", "Gold allowance at Bangladesh airports: 2025 rules", "Gold allowance Bangladesh",
-      "Gold allowance at Bangladesh airports: 100 g of jewellery duty free once a year, one 117 g bar at Tk 5,000 duty per bhori, silver limits and how to declare.",
+guide("bringing-gold-to-bangladesh", "Gold Allowance in Bangladesh: 100 g Duty Free, 117 g Bar", "Gold allowance Bangladesh",
+      "How much gold you can bring to Bangladesh: 100 g of jewellery duty free once a year, one 117 g bar at Tk 5,000 per bhori, what is seized and how to declare.",
       "dubai", 7, EX + live("BDT", "Bangladesh") + f'''
 <p><strong>A passenger arriving in Bangladesh can bring up to 100 grams of gold jewellery duty free once a year, with no more than 12 pieces of any one type. One gold bar of up to 117 grams (10 bhori) is also allowed once a year on payment of duty of Tk 5,000 per 11.664 grams, which comes to about Tk 50,154 for the full 117 grams.</strong> These limits come from the Baggage Rules for Non Tourist Passengers, 2025.</p>
 <p>The National Board of Revenue (NBR) issued the rules on 2 June 2025, replacing the earlier baggage rules, and amended them by SRO No. 312-Law/2025/102/Customs dated 2 July 2025, according to The Financial Express and BSS. Rules can change, so confirm the current figures with NBR or airport customs before you travel.</p>
+<p>The limits were still in force in late 2026: on 27 November 2026 The Daily Star reported that passengers can bring one bar a year and 100 g of jewellery a year, with duty at Tk 5,000 per bhori. It also reported that gold declared at Customs House Dhaka fell from about 43,000 kg in FY2022-23 to under 200 kg in FY2025-26 once repeat trips were stopped.</p>
 
 <h2>Gold and silver allowances in Bangladesh</h2>
 {tbl(["Item", "Allowance", "How often", "Duty"], [
@@ -53,10 +54,11 @@ guide("bringing-gold-to-bangladesh", "Gold allowance at Bangladesh airports: 202
             ("What happens if I bring more than 117 grams of gold to Bangladesh?", "The airport customs page says gold above 117 grams is confiscated, and undeclared gold can lead to detention and a criminal case.")],
       tools=[("/tools/dubai-vs-home-gold-price/", "Dubai vs Home"), ("/gold-price/bdt/", "Gold price in Bangladesh"), ("/tools/gold-unit-converter/", "Gold Unit Converter")],
       keyfigs=[("Jewellery, duty free", "100 g a year"), ("Gold bar", "117 g a year"), ("Bar duty", "Tk 5,000 per bhori")],
-      date="2026-12-10",
+      date="2026-12-10", updated="2026-12-14",
       sources=[("Hazrat Shahjalal International Airport: Customs, baggage rules", "https://www.hsia.gov.bd/content-details/10/Customs,-HSIA"),
                ("National Board of Revenue: Baggage rules", "https://nbr.gov.bd/information-library/baggage-rules/eng"),
                ("The Daily Star: Baggage rules for gold tightened, June 2025", "https://www.thedailystar.net/business/news/baggage-rules-gold-tightened-3911786"),
+               ("The Daily Star: Gold imports through Dhaka customs plunge over 99% in 3 years, 27 November 2026", "https://www.thedailystar.net/business/economy/news/gold-imports-thru-dhaka-customs-plunge-over-99-3-years-4334166"),
                ("bdnews24.com: gold bar allowance limited to once a year", "https://bdnews24.com/business/28bb0c31cd05"),
                ("bdnews24.com: new baggage rules take effect", "https://bdnews24.com/business/9bcb9cb3ffb1"),
                ("Prothom Alo: duty on gold bars rises to Tk 5,000 per bhori", "https://en.prothomalo.com/business/5sad4wqjdi"),
