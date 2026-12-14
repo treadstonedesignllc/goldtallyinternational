@@ -95,7 +95,7 @@ Builders and A36: take the highest unused pitch, mark it `USED <date> slot <N>` 
 - Visuals: a world map where one small region lights up and a pie chart fills a third; tents morphing into a skyline on "Johannesburg".
 - Note: use "30 to 40%" (SRK); sources range from 22% to 50% depending on the base.
 
-### 13. The world's biggest coin weighs a tonne (added 2026-12-11)
+### 13. The world's biggest coin weighs a tonne (added 2026-12-11) DRAFTED reels/drafts/2026-12-15-worlds-biggest-coin.json
 - Hook: The world's biggest coin weighs more than a tonne.
 - Learns: The Perth Mint's Australian Kangaroo coin, cast in 2011, weighs 1,012 kg of 99.99% gold, measures 80 cm across and 13 cm thick (Guinness).
 - Twist: It is real legal tender, with a face value of AUD 1 million printed on a coin nobody could ever lift into a till.
