@@ -1,1 +1,220 @@
-{}
+{
+ "id": "sample-45",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "slot_utc": "2026-12-15T09:00Z",
+ "music": "cinematic",
+ "title": "The volcano that breathes out gold",
+ "lesson": "Mount Erebus on Ross Island, Antarctica, is the southernmost active volcano, 3,794 m tall, with a lava lake in its crater since 1972. In 1991 Meeker, Chuan, Kyle and Palais reported in Geophysical Research Letters that crystalline particles of elemental gold are emitted from Erebus: found in the plume near the crater, in ambient air up to 1,000 km from the volcano, and in near-surface samples. Gold may travel in the hot gas as a chloride. The gold flux from Erebus is low compared with other volcanoes.",
+ "surprise": "An Antarctic volcano breathes out tiny crystals of real gold, found in the air up to 1,000 km away, and it is not even a big gold emitter compared with other volcanoes.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "antarctica",
+   "camera": "punch",
+   "prop": {
+    "type": "crystal",
+    "pos": "right"
+   },
+   "title": "This volcano breathes out real gold.",
+   "highlight": [
+    "breathes",
+    "gold."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "left",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "say": "There's a volcano that breathes out tiny crystals of real gold.",
+   "sfx": [
+    {"at": "There's", "s": "whoosh"},
+    {"at": "volcano", "s": "impact"},
+    {"at": "crystals", "s": "coin"},
+    {"at": "gold.", "s": "ding"}
+   ]
+  },
+  {
+   "type": "story",
+   "setting": "antarctica",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "Gold, floating in the air? Where is this volcano, and how does it work?",
+   "sfx": [
+    {"at": "floating", "s": "pop"},
+    {"at": "Where", "s": "whoosh2"}
+   ]
+  },
+  {
+   "type": "erebus",
+   "mode": "volcano",
+   "title": "Meet Mount Erebus",
+   "cue": "Erebus",
+   "south_cue": "southernmost",
+   "crater_cue": "crater,",
+   "lake_cue": "lava",
+   "year_cue": "1972.",
+   "label": "Mount Erebus, Antarctica",
+   "height_label": "3,794 m",
+   "south_label": "Southernmost active volcano",
+   "lake_label": "Lava lake since 1972",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "say": "It's Mount Erebus in Antarctica, the southernmost active volcano on Earth. In its crater, a lava lake has bubbled since 1972.",
+   "sfx": [
+    {"at": "Erebus", "s": "whoosh"},
+    {"at": "southernmost", "s": "impact"},
+    {"at": "crater,", "s": "whoosh2"},
+    {"at": "lava", "s": "riser"},
+    {"at": "1972.", "s": "ding"}
+   ]
+  },
+  {
+   "type": "erebus",
+   "mode": "plume",
+   "title": "How gold gets out",
+   "cue": "gas.",
+   "ride_cue": "rides",
+   "cool_cue": "cools",
+   "crystal_cue": "crystals",
+   "gas_label": "Hot volcanic gas",
+   "ride_label": "Gold rides inside",
+   "crystal_label": "Cools into gold crystals",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "say": "That hot lava gives off gas. Scientists think gold rides out inside that gas, then cools into tiny crystals of metallic gold.",
+   "sfx": [
+    {"at": "gas.", "s": "whoosh"},
+    {"at": "rides", "s": "pop"},
+    {"at": "cools", "s": "whoosh2"},
+    {"at": "crystals", "s": "coin"},
+    {"at": "metallic", "s": "ding"}
+   ]
+  },
+  {
+   "type": "erebus",
+   "mode": "map",
+   "title": "Gold in the wind",
+   "cue": "1991,",
+   "plume_cue": "plume,",
+   "air_cue": "air",
+   "km_cue": "1,000",
+   "year_label": "Reported in 1991",
+   "plume_label": "In the plume",
+   "air_label": "In the air up to 1,000 km away",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "say": "In 1991, scientists reported those gold crystals in the plume, and in the air up to 1,000 kilometres away!",
+   "sfx": [
+    {"at": "1991,", "s": "impact"},
+    {"at": "plume,", "s": "pop"},
+    {"at": "air", "s": "whoosh"},
+    {"at": "1,000", "s": "impact"},
+    {"at": "away!", "s": "coin"}
+   ]
+  },
+  {
+   "type": "erebus",
+   "mode": "flux",
+   "title": "The twist",
+   "twist_cue": "twist.",
+   "cue": "other",
+   "low_cue": "only",
+   "top_label": "Gold given off",
+   "other_label": "Other volcanoes",
+   "erebus_label": "Erebus",
+   "low_label": "Erebus: only a little gold",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "say": "Here's the twist. Compared with other volcanoes, Erebus actually gives off only a little gold.",
+   "sfx": [
+    {"at": "twist.", "s": "riser"},
+    {"at": "other", "s": "whoosh"},
+    {"at": "Erebus", "s": "pop"},
+    {"at": "little", "s": "impact"}
+   ],
+   "hold": 0.5
+  },
+  {
+   "type": "story",
+   "setting": "antarctica",
+   "prop": {
+    "type": "crystal",
+    "pos": "right"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "left",
+     "expr": "happy",
+     "pose": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "So gold doesn't only hide in rocks. Volcanoes breathe some of it out into the sky.",
+   "sfx": [
+    {"at": "rocks.", "s": "impact"},
+    {"at": "breathe", "s": "whoosh"},
+    {"at": "sky.", "s": "ding"}
+   ]
+  },
+  {
+   "type": "end",
+   "line": "This volcano breathes out gold",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden.",
+   "sfx": [
+    {"at": "golden.", "s": "coin"}
+   ]
+  }
+ ],
+ "caption": "There's a volcano that breathes out tiny crystals of real gold.\n\nMount Erebus, on Ross Island in Antarctica, is the southernmost active volcano on Earth. It stands 3,794 metres tall, and a lava lake has bubbled in its crater since 1972.\n\nThe hot lava gives off gas, and scientists think gold travels inside that gas, then cools into tiny crystals of metallic gold. In 1991, researchers reported these gold crystals in the plume near the crater and in the air up to 1,000 kilometres from the volcano.\n\nThe twist: compared with other volcanoes, Erebus actually gives off only a little gold. Gold doesn't only hide in rocks. Volcanoes breathe some of it out into the sky.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#volcano",
+  "#antarctica",
+  "#science",
+  "#didyouknow",
+  "#goldfacts"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-erebus-gold",
+ "sources": [
+  "Meeker, K.A., Chuan, R.L., Kyle, P.R. and Palais, J.M. (1991), 'Emission of elemental gold particles from Mount Erebus, Ross Island, Antarctica', Geophysical Research Letters 18, 1405-1408, doi:10.1029/91GL01928. Abstract: 'Here we report on the emission of gold (Au) from Mount Erebus, Antarctica'; 'Although the flux of emitted Au is low compared to other volcanoes'; 'crystalline particulate Au has been found in the plume near the crater, in ambient air up to 1000 km from the volcano and in near surface samples'; 'Vapor phase transport of Au may occur as a chloride species'. Abstract read at https://earthref.org/ERR/12102/",
+  "NASA Earth Observatory, 'Mount Erebus, Antarctica' (Image of the Day, 5 Feb 2016): 'Mount Erebus is thought to be the southernmost active volcano in the world'; 'At least one lava lake has churned within its caldera since 1972'; 'rises 3794 meters (12,447 feet) above sea level'. https://science.nasa.gov/earth/earth-observatory/mount-erebus-antarctica-87444/",
+  "ZME Science, 'This volcano in Antarctica is spewing out gold dust' (2026), summary of the 1991 study: crystalline gold particles in the plume and in Antarctic air samples as far as 1,000 km away. https://www.zmescience.com/science/news-science/this-volcano-in-antarctica-is-spewing-out-6000-worth-of-gold-dust-per-day-but-good-luck-getting-it"
+ ],
+ "notes": "Built 14 Dec slot 7 (no READY drafts; pitch 13 coin draft is A36's for 15 Dec). The widely repeated '80 grams a day' and dollar values were left out: no opened page gives a primary source for them. Crystal size (20 to 60 micrometres in ZME) also left out: not in the abstract. New scene type 'erebus' (volcano, plume, map, flux), setting 'antarctica', prop 'crystal'."
+}
