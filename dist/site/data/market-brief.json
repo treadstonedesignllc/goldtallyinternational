@@ -1,31 +1,31 @@
 {
-  "updated": "2026-12-14T06:15:00Z",
-  "price_note": "Spot gold was little changed at $3,725.79 an ounce at 01:19 GMT on Monday 14 December, after touching its lowest level since 4 December on Friday, Reuters reported.",
+  "updated": "2026-12-14T12:15:00Z",
+  "price_note": "Spot gold fell 1.2% to $3,686.99 an ounce at 11:18 GMT on Monday 14 December, with silver down 1.2% at $43.34, Investing.com reported.",
   "fundamental": {
     "score": -0.55,
     "confidence": "Medium"
   },
-  "headline": "Gold steady near $3,726 as Trump says the US may go on the offensive against Iran",
-  "summary": "Spot gold was little changed at $3,725.79 an ounce early on Monday, after its lowest level since 4 December on Friday, with US producer prices due on Tuesday, Reuters reported. President Trump said on Sunday the US may \"go offensive\" against Iran and that he would likely veto a defense bill restricting offensive operations, Iran International reported, while US Central Command called Iran's claim that five tankers hit mines in the Strait of Hormuz false. The 10-year Treasury yield ended last week at 4.881%, its lowest since 25 November, as the fall in oil eased inflation worries, but CME FedWatch showed an 80.4% chance of another Fed rate rise in January, Reuters reported. Fed rate rises and a strong dollar remain the main weight on gold, while central bank buying and the risk of renewed fighting with Iran work the other way. Bearish weight is 7 and bullish weight 4 out of 11, a reading of -0.55 with medium confidence.",
+  "headline": "Gold falls 1.2% to $3,687 as the dollar holds near a 21-month high before US producer prices",
+  "summary": "Spot gold fell 1.2% to $3,686.99 an ounce at 11:18 GMT on Monday, after a 1.6% fall last week, as the dollar index stayed near a 21-month high after seven weekly gains, Investing.com reported. CME FedWatch showed an 82.7% chance of another Fed rate rise in January, FXStreet reported, and US producer prices for November are due on Tuesday. In the Gulf, Iran said four tankers caught fire after striking mines in the Strait of Hormuz on Monday and that the strait remains mined and closed to ships it says break its rules, Reuters reported, and Brent crude rose 1.22% to $85.88 a barrel in early trade, The National reported. Fed rate rises and the strong dollar remain the main weight on gold, while central bank buying and the conflict with Iran work the other way. Bearish weight is 7 and bullish weight 4 out of 11, a reading of -0.55 with medium confidence.",
   "factors": [
     {
       "name": "US interest rates",
       "direction": "bearish",
       "weight": 3,
-      "detail": "The Fed raised rates by a quarter point on 9 December and signalled more rises next year, and Chair Kevin Warsh said inflation remains too high. CME FedWatch showed an 80.4% chance of a rise of at least a quarter point at the January meeting, up from 75.8%, and the 10-year Treasury yield ended last week at 4.881%, Reuters reported. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
+      "detail": "The Fed raised rates by a quarter point to 4.00% to 4.25% on 9 December and signalled more rises next year. CME FedWatch showed an 82.7% chance of a further rise at the January meeting early on Monday, FXStreet reported, up from 80.4% at the end of last week. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
       "source": {
-        "title": "Business Recorder (Reuters): US Treasury yields fall as oil drop eases inflation worries",
-        "url": "https://www.brecorder.com/news/40453463/us-treasury-yields-fall-as-oil-drop-eases-inflation-worries"
+        "title": "FXStreet: Gold declines to near $3,700 as hawkish Fed outlook weighs",
+        "url": "https://fxstreet.com/news/gold-declines-to-near-3-700-as-hawkish-fed-outlook-weighs-202612140207"
       }
     },
     {
       "name": "US dollar and Treasury yields",
       "direction": "bearish",
       "weight": 2,
-      "detail": "The dollar index was trading above 105 on Friday after reaching its highest level since March 2025 on Thursday, and the 10-year Treasury yield was around 4.91%, Kitco reported. Kitco called the strong dollar the biggest obstacle to a gold recovery. A stronger dollar makes gold more expensive for buyers paying in other currencies, and higher yields raise the cost of holding gold.",
+      "detail": "The US dollar index hovered near a 21-month high on Monday after rising for seven weeks in a row, Investing.com reported, and the 10-year Treasury yield ended last week at 4.881%, Reuters reported. A stronger dollar makes gold more expensive for buyers paying in other currencies, and higher yields raise the cost of holding gold.",
       "source": {
-        "title": "Kitco: Gold price holding $3,700 support, but strong U.S. dollar remains biggest obstacle to recovery",
-        "url": "https://www.kitco.com/news/article/2026-12-11/gold-price-holding-3700-support-strong-us-dollar-remains-biggest-obstacle"
+        "title": "Investing.com: Gold slips as stronger dollar, hawkish Fed outlook weigh",
+        "url": "https://www.investing.com/news/commodities-news/gold-slips-as-stronger-dollar-hawkish-fed-outlook-weigh-5084267"
       }
     },
     {
@@ -62,21 +62,45 @@
       "name": "Iran and the Strait of Hormuz",
       "direction": "bullish",
       "weight": 2,
-      "detail": "President Trump said on Sunday he would likely veto a defense bill that restricts offensive operations against Iran because \"we may go offensive and just finish it all up\", Iran International reported. Iran's Revolutionary Guards said five tankers struck naval mines in the Strait of Hormuz on Sunday, and US Central Command called the claim false. The risk of renewed fighting in the Gulf usually supports safe asset demand, though last week's sharp fall in oil shows markets also weighing the chance of de-escalation.",
+      "detail": "Iran's navy said four tankers caught fire after striking mines in the eastern Strait of Hormuz on Monday and that the strait remains mined and closed to ships it says break its restrictions, despite a US Central Command statement to the contrary, Reuters reported. On Sunday President Trump said the US \"may go offensive\" against Iran, Iran International reported. Brent crude rose 1.22% to $85.88 a barrel early on Monday after a 6% fall on Friday, The National reported. The risk of wider fighting in the Gulf usually supports safe asset demand, though gold fell on Monday as the dollar and rate outlook dominated.",
       "source": {
-        "title": "Iran International: Trump says US may launch new strikes to finish Iran war",
-        "url": "https://www.iranintl.com/en/liveblog/202612126297"
+        "title": "ThePrint (Reuters): Four tankers ablaze in Strait of Hormuz, Iran says, blaming mines",
+        "url": "https://theprint.in/world/four-tankers-ablaze-in-strait-of-hormuz-iran-says-blaming-mines/3126140/"
       }
     }
   ],
   "news": [
     {
       "date": "2026-12-14",
-      "title": "Gold little changed near $3,726 in early Monday trade, with US producer prices due on Tuesday",
-      "source": "Business Recorder (Reuters)",
-      "url": "https://www.brecorder.com/news/40453509/gold-holds-steady-with-inflation-data-in-focus",
+      "title": "Gold falls 1.2% to $3,686.99 as the dollar stays near a 21-month high, with US producer prices due on Tuesday",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/commodities-news/gold-slips-as-stronger-dollar-hawkish-fed-outlook-weigh-5084267",
+      "impact": "bearish",
+      "why": "A strong dollar and the outlook for more Fed rate rises raise the cost of holding gold."
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Iran says four tankers caught fire after hitting mines in Hormuz and that the strait remains mined and closed",
+      "source": "ThePrint (Reuters)",
+      "url": "https://theprint.in/world/four-tankers-ablaze-in-strait-of-hormuz-iran-says-blaming-mines/3126140/",
+      "impact": "bullish",
+      "why": "More attacks on shipping raise the conflict risk that supports safe asset demand."
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Brent crude rises 1.22% to $85.88 in early trade after Friday's 6% fall, as Hormuz attacks revive supply worries",
+      "source": "The National",
+      "url": "https://www.thenationalnews.com/business/energy/2026/12/14/oil-prices-today-hormuz-attacks/",
       "impact": "neutral",
-      "why": "Gold steadied after Friday's low as markets wait for inflation data that shapes Fed rate expectations."
+      "why": "Higher oil can lift inflation worries and rate expectations, which weigh on gold, while also signalling conflict risk."
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Markets price an 82.7% chance of a Fed rate rise in January, CME FedWatch shows",
+      "source": "FXStreet",
+      "url": "https://fxstreet.com/news/gold-declines-to-near-3-700-as-hawkish-fed-outlook-weighs-202612140207",
+      "impact": "bearish",
+      "why": "Higher expected US rates make gold, which pays no interest, less attractive to hold."
     },
     {
       "date": "2026-12-14",
@@ -93,30 +117,6 @@
       "url": "https://www.brecorder.com/news/40453463/us-treasury-yields-fall-as-oil-drop-eases-inflation-worries",
       "impact": "neutral",
       "why": "Lower yields reduce the cost of holding gold, but markets still price a strong chance of a Fed rise in January."
-    },
-    {
-      "date": "2026-12-13",
-      "title": "US Central Command says no ships have hit mines in Hormuz traffic lanes, disputing Iran's five-tanker claim",
-      "source": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-centcom-refutes-irgc-claims-five-tankers-hit-naval-mines-hormuz-today",
-      "impact": "neutral",
-      "why": "The conflicting accounts leave the size of the shipping risk unclear."
-    },
-    {
-      "date": "2026-12-13",
-      "title": "IRGC says five tankers struck mines and caught fire in Hormuz since early Sunday despite US air escorts",
-      "source": "Business Recorder (Reuters)",
-      "url": "https://www.brecorder.com/news/40453419/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz",
-      "impact": "bullish",
-      "why": "More attacks on shipping raise the conflict risk that supports safe asset demand."
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Gold holds $3,700 support late Friday as a dollar near its 21-month high weighs",
-      "source": "Kitco",
-      "url": "https://www.kitco.com/news/article/2026-12-11/gold-price-holding-3700-support-strong-us-dollar-remains-biggest-obstacle",
-      "impact": "bearish",
-      "why": "A strong dollar makes gold more expensive for buyers paying in other currencies."
     },
     {
       "date": "2026-12-11",
@@ -195,10 +195,10 @@
   ],
   "watch": [
     "US producer prices for November at 13:30 GMT on Tuesday 15 December, and retail sales at 13:30 GMT on Wednesday 16 December.",
-    "Any US decision on new strikes on Iran, and whether Congress passes limits on offensive operations that the President has said he would likely veto.",
-    "Shipping reports from the Strait of Hormuz, where Iran's tanker claims and US denials conflict.",
+    "Shipping reports from the Strait of Hormuz, where Iran says the strait remains mined and closed and US Central Command says otherwise.",
+    "Any US decision on new strikes on Iran, after the President said on Sunday the US may go on the offensive.",
     "Rate decisions from the Bank of England and the ECB on Thursday 17 December, and from the Bank of Japan at the end of its 17 to 18 December meeting.",
-    "Market odds of a Fed rate rise in January, which CME FedWatch put at 80.4% at the end of last week."
+    "The dollar index near its 21-month high, and market odds of a Fed rate rise in January, which CME FedWatch put at 82.7% on Monday."
   ],
   "history": [
     {
@@ -327,6 +327,10 @@
     },
     {
       "updated": "2026-12-14T06:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T12:15:00Z",
       "fundamental": -0.55
     }
   ]
