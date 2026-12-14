@@ -11,8 +11,8 @@ _tot = 200.0
 _val = _tot * g()
 _isl = [("Wife", 1 / 8), ("Son", 7 / 8 * 2 / 3), ("Daughter", 7 / 8 * 1 / 3)]
 
-guide("how-to-divide-family-gold", "How to divide family gold fairly among heirs", "Dividing family gold",
-      "How to divide inherited family gold: confirm the shares, list and weigh each piece, convert to pure gold, agree a price and record the split. Worked examples.",
+guide("how-to-divide-family-gold", "How to Divide Inherited Family Gold Fairly Among Heirs", "Dividing family gold",
+      "Divide inherited gold jewellery fairly: confirm each share, convert every piece to pure gold grams, agree one price and date. Equal and Islamic examples.",
       "karat", 9, EX + f'''
 <p><strong>To divide family gold fairly, first confirm each heir's share under the will or the inheritance law that applies, then list every piece, convert each one to its pure gold weight, agree one price and date for valuing it, and record who receives what.</strong> Working in pure gold grams, not item counts, is what makes a split fair, because a 22K bangle and an 18K bangle of the same weight hold different amounts of gold. Pieces with stones, antiques or sentimental value are best agreed by value, with professional valuations.</p>
 
@@ -39,7 +39,7 @@ guide("how-to-divide-family-gold", "How to divide family gold fairly among heirs
 <p>A family can mix these: sentimental pieces by agreement, plain gold by weight, and coins or bars sold or shared. Selling turns gold into money at a buyer's price, which is usually below melt value, so get several offers. Our guide on <a href="/guides/how-to-sell-gold-safely/">selling gold safely</a> explains how to compare them.</p>
 
 <h2>Worked example: equal shares</h2>
-<p>An estate holds {_tot:.0f} g of pure gold, worth {money(_val)} at our example price. Three heirs share equally, so each is entitled to {_tot / 3:.2f} g of pure gold, worth {money(_val / 3)}. If one heir chooses pieces holding 70 g of pure gold, they pay the others the value of the extra {70 - _tot / 3:.2f} g, or {money((70 - _tot / 3) * g())}, split between the heirs who received less.</p>
+<p>An estate holds {_tot:.0f} g of pure gold, worth {money(_val)} at our example price. For your own pieces, take today's figure from the <a href="/gold-price/">live gold price per gram</a> page on the agreed date, or enter each weight and karat in the <a href="/tools/gold-value-calculator/">gold value calculator</a>. Three heirs share equally, so each is entitled to {_tot / 3:.2f} g of pure gold, worth {money(_val / 3)}. If one heir chooses pieces holding 70 g of pure gold, they pay the others the value of the extra {70 - _tot / 3:.2f} g, or {money((70 - _tot / 3) * g())}, split between the heirs who received less.</p>
 
 <h2>Worked example: Islamic shares</h2>
 <p>Islamic inheritance follows fixed shares in the Quran (Surah An-Nisa, 4:11 and 4:12), paid after debts and bequests. A wife receives one eighth when her husband leaves children, and a son receives twice the share of a daughter. For an estate of {_tot:.0f} g of pure gold left to a wife, one son and one daughter, a common calculation gives:</p>
@@ -51,7 +51,7 @@ guide("how-to-divide-family-gold", "How to divide family gold fairly among heirs
 <h2>What the law says in some countries</h2>
 <ul>
 <li><strong>England and Wales.</strong> Where there is no will and there are children, the spouse or civil partner receives all personal possessions and the first £322,000 for deaths from 26 July 2023, and the rest is split half to the spouse and half to the children. HMRC guidance says personal chattels exclude assets held only as an investment, so bullion bought as an investment may be treated differently from jewellery. See <a href="https://www.gov.uk/hmrc-internal-manuals/trusts-settlements-and-estates-manual/tsem7826" rel="noopener" target="_blank">HMRC TSEM7826</a>.</li>
-<li><strong>India.</strong> Under the Hindu Succession Act 1956, the widow, sons, daughters and mother of a Hindu man who dies without a will each take one share as Class I heirs. Since the 2005 amendment, daughters have the same coparcenary rights as sons, and the Supreme Court confirmed in 2020 that this applies to daughters born before 2005. Gold that is a woman's own property, such as stridhan, belongs to her.</li>
+<li><strong>India.</strong> Under the Hindu Succession Act 1956, the widow, sons, daughters and mother of a Hindu man who dies without a will each take one share as Class I heirs. Since the 2005 amendment, daughters have the same coparcenary rights as sons, and the Supreme Court confirmed in 2020 that this applies to daughters born before 2005. Gold that is a woman's own property, such as stridhan, belongs to her. If an heir later sells their share, our guide on <a href="/guides/how-to-pay-tax-on-selling-gold-in-india/">tax on selling gold in India</a> explains how the gain is worked out.</li>
 <li><strong>United States.</strong> State law decides who inherits without a will. A court appointed personal representative collects the property, pays debts and distributes the rest. Alaska's court guidance, for example, lets heirs change their shares if everyone affected agrees in writing, and each recipient signs a receipt.</li>
 </ul>
 
@@ -65,4 +65,4 @@ guide("how-to-divide-family-gold", "How to divide family gold fairly among heirs
             ("Should we sell inherited gold and split the money?", "That is a family decision. Selling avoids arguments over pieces, but buyers usually pay below melt value, so compare several offers first.")],
       tools=[("/my-gold/", "My Gold Vault"), ("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/karat-purity-converter/", "Karat and Purity")],
       keyfigs=[("22K purity", "91.67%"), ("21K purity", "87.5%"), ("18K purity", "75%")],
-      howto=_dfg_steps, date="2026-12-09", cat="howto")
+      howto=_dfg_steps, date="2026-12-09", updated="2026-12-14", cat="howto")
