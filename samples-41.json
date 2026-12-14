@@ -1,0 +1,30 @@
+{
+  "id": "sample-41",
+  "series": "tally",
+  "title": "One basin gave the world a third of its gold",
+  "caption": "A third of all the gold ever mined came from one place.\n\nIt's the Witwatersrand Basin in South Africa. Mining consultancy SRK estimates that 30 to 40 percent of all the world's gold ever mined, more than 1.6 billion ounces, has come from this one basin since it was discovered in 1886.\n\nThe gold sits in thin, flat layers of pebbly rock called reefs, formed nearly three billion years ago.\n\nIn 1886 a prospector spotted a reef poking out on a farm. By August that year, about 3,000 people lived in a tent camp. The twist: ten years later, the 1896 census counted more than 100,000 people. That camp had become Johannesburg, still nicknamed eGoli, the place of gold.\n\nFollow for a new gold story every day.",
+  "hashtags": [
+    "#gold",
+    "#johannesburg",
+    "#southafrica",
+    "#geology",
+    "#history",
+    "#didyouknow"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-witwatersrand",
+  "slot_utc": "2026-12-14T21:00Z",
+  "sources": [
+    "SRK Consulting, '140 years of mining in the Witwatersrand Basin' (Mark Wanless, March 2025): 'It is estimated that 30-40% of all the world's gold ever mined, over 1.6 billion ounces, has come from this basin'; 'Discovered in 1886'; Johannesburg transformed 'from a tented camp into a bustling city'. https://www.srk.com/en/publications/140-years-mining-witwatersrand-basin",
+    "University of the Witwatersrand, 'Witwatersrand gold: where it originated' (Dr Linda Iaccheri): gold 'hosted in flat lying layers of conglomerates, called Reefs'; mineralization 'circa 2900 Million years ago'; about 53,000 t produced since 1886; 'EGOLI, the city of gold'. https://www.wits.ac.za/media/wits-university/study/schools-liason/documents/witwatersrand-gold-where-it-originated.pdf",
+    "Wikipedia, History of Johannesburg: George Harrison credited with finding an outcrop of the Main Reef on the farm Langlaagte in 1886; censuses counted 26,303 inhabitants in January 1890 and 102,078 in January 1896. https://en.wikipedia.org/wiki/History_of_Johannesburg",
+    "TheCollector, 'Place of Gold: The Complex Story of Johannesburg' (Greg Beyer): mining camp of 3,000 inhabitants by August 1886; 100,000 residents within ten years; eGoli, a Zulu word meaning 'Place of Gold'. https://www.thecollector.com/place-gold-story-johannesburg/",
+    "University of Johannesburg, '140 Years of Johannesburg': the city 'rapidly transformed from a harsh tent camp'. https://www.uj.ac.za/library/information-resources/special-collections/online-exhibitions/140-years-of-johannesburg/"
+  ],
+  "sfx_events": 42,
+  "video": "samples-41.mp4",
+  "cover": "samples-41-cover.jpg",
+  "duration": 44.76,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
