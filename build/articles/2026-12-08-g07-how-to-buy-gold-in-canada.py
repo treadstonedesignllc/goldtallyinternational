@@ -38,7 +38,7 @@ guide("how-to-buy-gold-in-canada", "How to buy gold in Canada: GST/HST, tax and 
 <p>Figures are from the Mint's 2026 product sheet. A troy ounce is 31.1035 g; see <a href="/guides/gold-facts-and-figures/">gold facts and figures</a>. To compare the Maple Leaf with other coins, read our <a href="/guides/how-to-buy-gold-coins/">bullion coins guide</a>.</p>
 
 <h2>GST/HST: when gold is exempt</h2>
-<p>The CRA's GST/HST Memorandum 17.1 explains that a precious metal is a financial instrument under the Excise Tax Act. It defines a precious metal as a bar, ingot, coin or wafer of gold, silver or platinum refined to a purity of at least 99.5% for gold and platinum, and 99.9% for silver. Bars, ingots and wafers should generally be of a kind recognised for trading on Canadian financial markets, and coins qualify only if a government issued them and they can be used as currency.</p>
+<p>The CRA's GST/HST Memorandum 17.1 explains that a precious metal is a financial instrument under the Excise Tax Act. It defines a precious metal as a bar, ingot, coin or wafer of gold, silver or platinum refined to a purity of at least 99.5% for gold and platinum, and 99.9% for silver. Bars, ingots and wafers should generally be of a kind recognised for trading on Canadian financial markets, and coins qualify only if a government authority issued them and they may be used as currency.</p>
 {tbl(["What you buy", "GST/HST position", "Source"], [
     ["Gold bars, ingots and wafers of 99.5% purity or more", "Generally exempt", "CRA GST/HST Memorandum 17.1"],
     ["Government issued gold coins of 99.5% purity or more, such as the Maple Leaf", "Generally exempt", "CRA GST/HST Memorandum 17.1"],
@@ -65,4 +65,6 @@ guide("how-to-buy-gold-in-canada", "How to buy gold in Canada: GST/HST, tax and 
             ("Do gold dealers in Canada report cash purchases?", "Yes. Dealers in precious metals must report to FINTRAC when they receive $10,000 or more in cash from one person, including smaller amounts that total $10,000 or more within 24 hours.")],
       tools=[("/gold-price/cad/", "Gold price in Canadian dollars"), ("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/karat-purity-converter/", "Karat and Purity Converter")],
       keyfigs=[("Maple Leaf purity", "99.99%"), ("GST/HST exempt gold", "99.5% or more"), ("FINTRAC cash report", "$10,000 or more")],
+      sources=[("Canada Revenue Agency: GST/HST Memorandum 17-1, Definition of Financial Instrument (precious metals, paragraphs 29 to 34)", "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/17-1/definition-financial-instrument.html"),
+               ("FINTRAC: Operational brief, risks and indicators for dealers in precious metals and stones ($10,000 transaction and cash thresholds)", "https://fintrac-canafe.canada.ca/intel/operation/dpms-eng")],
       howto=_ca_steps, date="2026-12-08", cat="howto")

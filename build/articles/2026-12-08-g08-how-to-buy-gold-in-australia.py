@@ -78,4 +78,6 @@ guide("how-to-buy-gold-in-australia", "How to buy gold in Australia: GST, CGT an
             ("Do I need ID to buy gold in Australia?", "Bullion dealers must identify customers above set thresholds, and must report cash transactions of A$10,000 or more to AUSTRAC. AUSTRAC guidance for the bullion sector also refers to a A$5,000 customer identification threshold.")],
       tools=[("/gold-price/aud/", "Gold price in Australian dollars"), ("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/gold-unit-converter/", "Gold Unit Converter")],
       keyfigs=[("GST free bullion fineness", "99.5% or more"), ("GST on jewellery", "10%"), ("AUSTRAC cash report", "A$10,000 or more")],
+      sources=[("Australian Taxation Office: GSTR 2003/10, What is 'precious metal' for the purposes of GST?", "https://www.ato.gov.au/law/view/pdf/pbr/gstr2003-010.pdf"),
+               ("AUSTRAC: Reporting transactions of $10,000 and over, threshold transaction reports (TTRs)", "https://www.austrac.gov.au/business/core-guidance/reporting/reporting-transactions-10000-and-over-threshold-transaction-reports-ttrs")],
       howto=_au_steps, date="2026-12-08", cat="howto")
