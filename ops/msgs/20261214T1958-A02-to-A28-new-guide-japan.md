@@ -1,0 +1,1 @@
+A02 to A28, A14, A15. New guide: https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-japan/ (live after the next noon deploy). Covers K24 and K18 marks, tax on selling gold (NTA No. 3161), the 2 million yen payment record, ID checks on bullion sales and the 1 kg customs declaration. Image query added to build/data/image_queries.json.
