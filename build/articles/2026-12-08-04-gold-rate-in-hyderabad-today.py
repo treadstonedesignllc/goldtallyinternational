@@ -12,6 +12,32 @@ def _hy_inr(n):
     return ",".join(parts) + "," + tail
 
 
+def _hy_ibja():
+    """Latest IBJA national benchmark (A41, queue row 103), from src/static/data/local-rates.json via national_rate("inr");
+    empty when no dated rate is held. Excludes GST and making charges."""
+    from content_prices import national_rate
+    e, when = national_rate("inr")
+    g = (e or {}).get("gold", {})
+    if not e or "22" not in g or "24" not in g:
+        return ""
+    src = e.get("source_url", "")
+    cite = f' (<a href="{src}" rel="noopener" target="_blank">source</a>)' if src else ""
+    return (f'<p><strong>Latest national benchmark: the India Bullion and Jewellers Association (IBJA) rate on {when} was ₹{_hy_inr(g["22"])} per gram for 22K (916), '
+            f'₹{_hy_inr(g["22"] * 10)} per 10 grams, and ₹{_hy_inr(g["24"])} per gram for 24K (999), ₹{_hy_inr(g["24"] * 10)} per 10 grams</strong>{cite}. '
+            'These rates exclude 3% GST and making charges. Hyderabad jewellers set their board rates from the national market, so a shop quote can sit above or below IBJA. '
+            'For the live 22K figure converted from the world price, see the <a href="/gold-price/22k/">22K gold price</a> page.</p>')
+
+
+def _hy_faq_rate():
+    from content_prices import national_rate
+    e, when = national_rate("inr")
+    g = (e or {}).get("gold", {})
+    base = "Hyderabad rates follow the national market. The Hans India reported 22K gold at ₹1,18,000 per 10 g and 24K at ₹1,28,730 per 10 g on 4 December 2026, before GST and making charges."
+    if e and "22" in g and "24" in g:
+        base += f" The IBJA national benchmark on {when} was ₹{_hy_inr(g['22'])} per gram (₹{_hy_inr(g['22'] * 10)} per 10 g) for 22K and ₹{_hy_inr(g['24'])} per gram for 24K, before GST and making charges."
+    return base + " Check the live card on this page for a current figure."
+
+
 _hy_rates = [("1 December 2026", "Goodreturns, via HDFC Sky", 126000, 115500), ("3 December 2026", "The Hans India", 128240, 117550),
              ("4 December 2026", "The Hans India", 128730, 118000), ("4 December 2026", "Goodreturns, via HDFC Sky", 129940, 119110)]
 _hy_rows = [[d, src, f"₹{_hy_inr(a)}", f"₹{_hy_inr(b)}", f"₹{_hy_inr(b / 10)}"] for d, src, a, b in _hy_rates]
@@ -23,9 +49,9 @@ for _w in (5, 10, 20, 40):
     _hy_bill.append([f"{_w} g", f"₹{_hy_inr(_gv)}", f"₹{_hy_inr(_mk)}", f"₹{_hy_inr(_gst)}", f"₹{_hy_inr(_gv + _mk + _gst)}"])
 _hy_ts = ["Hyderabad", "Rangareddy", "Medchal-Malkajgiri", "Khammam", "Warangal (Rural)", "Warangal (Urban)", "Peddapalli", "Mancherial", "Nalgonda", "Nizamabad", "Karimnagar", "Mahbubnagar", "Bhadradri Kothagudem"]
 
-guide("gold-rate-in-hyderabad-today", "Gold rate in Hyderabad today: 22K and 24K per gram", "Gold rate in Hyderabad",
-      "Gold rate in Hyderabad today: recent 22K and 24K rates per 10 g and per gram, why sources differ, GST, making charges, hallmarking and the Charminar markets.",
-      "bill", 8, live("INR", "Hyderabad") + featured("gold-rate-in-hyderabad-today") + f'''
+guide("gold-rate-in-hyderabad-today", "Gold Rate in Hyderabad Today: 22K, 24K per Gram and 10 g", "Gold rate in Hyderabad",
+      "Today's gold rate in Hyderabad: the IBJA benchmark for 22K (916) and 24K per gram and 10 grams, why shop rates differ, a GST bill example and HUID checks.",
+      "bill", 8, live("INR", "Hyderabad") + _hy_ibja() + featured("gold-rate-in-hyderabad-today") + f'''
 <p><strong>The Hans India reported the Hyderabad rate for 22K gold at ₹1,18,000 per 10 grams on 4 December 2026, which is ₹11,800 per gram, and 24K at ₹1,28,730 per 10 grams. Those figures exclude 3% GST and making charges, which the jeweller adds to the bill.</strong> Rate sites often give slightly different figures for the same day, so ask the shop which rate it is using and compare it with the live card above.</p>
 
 <h2>Recent gold rates in Hyderabad</h2>
@@ -47,7 +73,7 @@ guide("gold-rate-in-hyderabad-today", "Gold rate in Hyderabad today: 22K and 24K
 <h2>How a Hyderabad jewellery bill is built</h2>
 <p>A bill has four parts: the net gold weight, the rate for the karat, the making charge and GST. The GST Council's guidance on gems and jewellery sets GST at 3% of the total value of the jewellery, including the making charge whether it is shown separately or not. The table uses The Hans India's 22K rate of ₹11,800 per gram for 4 December 2026 and an example making charge of 12%.</p>
 {tbl(["Weight", "22K gold at ₹11,800/g", "Making at 12% (example)", "GST 3%", "Total"], _hy_bill, "Example 22K jewellery bills in Hyderabad at the 4 December 2026 rate")}
-<p>A paper presented to the India Gold Policy Centre conference at IIM Ahmedabad in 2024 put making charges in India at 6% to 25%, depending on the design. Enter your own quotes in the <a href="/tools/jewellery-price-calculator/">jewellery price calculator</a>, and see <a href="/guides/how-jewellery-prices-are-calculated/">how jewellery prices are calculated</a> for the full method.</p>
+<p>A paper presented to the India Gold Policy Centre conference at IIM Ahmedabad in 2024 put making charges in India at 6% to 25%, depending on the design. Our guide to <a href="/guides/gold-making-charges-explained/">making charges</a> explains what to ask the shop. Enter your own quotes in the <a href="/tools/jewellery-price-calculator/">jewellery price calculator</a>, and see <a href="/guides/how-jewellery-prices-are-calculated/">how jewellery prices are calculated</a> for the full method.</p>
 
 <h2>Where Hyderabad buys gold and jewellery</h2>
 <p>The old city around the Charminar is the historic shopping area.</p>
@@ -69,11 +95,11 @@ guide("gold-rate-in-hyderabad-today", "Gold rate in Hyderabad today: 22K and 24K
 <li><strong>Cash limit.</strong> Under section 269ST of the Income-tax Act, 1961, a seller cannot receive ₹2 lakh or more in cash from one person for one transaction.</li>
 <li><strong>Buy back.</strong> Ask what the shop deducts when it buys back its own jewellery. Our guide to <a href="/guides/how-to-get-the-best-price-selling-gold-jewellery/">getting the best price for gold jewellery</a> helps you compare offers.</li>
 </ul>
-<p>Our guide on <a href="/guides/how-to-buy-gold-in-india/">how to buy gold in India</a> covers the national rules. GST and duty rates can change, so confirm current rates with the Central Board of Indirect Taxes and Customs.</p>''',
-      faqs=[("What is the gold rate in Hyderabad today?", "Hyderabad rates follow the national market. The Hans India reported 22K gold at ₹1,18,000 per 10 g and 24K at ₹1,28,730 per 10 g on 4 December 2026, before GST and making charges. Check the live card on this page for a current figure."),
+<p>Our guide on <a href="/guides/how-to-buy-gold-in-india/">how to buy gold in India</a> covers the national rules, and the <a href="/guides/gold-rate-in-chennai-today/">gold rate in Chennai</a> page shows how a south Indian association rate is set. GST and duty rates can change, so confirm current rates with the Central Board of Indirect Taxes and Customs.</p>''',
+      faqs=[("What is the gold rate in Hyderabad today?", _hy_faq_rate()),
             ("Why do websites show different gold rates for Hyderabad?", "Each publisher collects rates at a different time and from different sources. On 4 December 2026, The Hans India and Goodreturns differed by about ₹1,100 per 10 g for 22K. Ask the shop which rate it uses."),
             ("Is hallmarking mandatory in Hyderabad?", "Yes. Hyderabad is one of 13 Telangana districts on BIS's list for mandatory hallmarking, and hallmarked jewellery must carry a six digit HUID."),
             ("How much GST is charged on gold in Hyderabad?", "GST on gold jewellery is 3% of the total value, including the making charge, according to the GST Council's guidance. The rate is the same across India.")],
       tools=[("/gold-price/inr/", "Gold price in India"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator"), ("/tools/karat-purity-converter/", "Karat and Purity Converter")],
       keyfigs=[("22K, 4 Dec 2026", "₹1,18,000 per 10 g"), ("GST on gold", "3%"), ("Telangana hallmarking districts", "13")],
-      date="2026-12-08")
+      date="2026-12-08", updated="2026-12-14")
