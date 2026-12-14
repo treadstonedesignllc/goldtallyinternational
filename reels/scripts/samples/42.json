@@ -1,1 +1,321 @@
-{}
+{
+ "id": "sample-42",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "slot_utc": "2026-12-15T00:00Z",
+ "music": "drive",
+ "title": "A metal detector found 5 kilos of war gold",
+ "lesson": "In July 2009 metal detectorist Terry Herbert found the Staffordshire Hoard in a ploughed field near Hammerwich, Staffordshire, England: thousands of pieces with about 5 kg of gold and 2.5 kg of silver, buried around AD 650 to 675. It is the largest collection of Anglo-Saxon gold and silver ever found. Almost 80 percent of the identified objects are fittings from weapons, including hundreds of sword-hilt fittings set with garnets, yet there are no women's jewellery and no blades.",
+ "surprise": "The biggest Anglo-Saxon gold find ever is not jewellery at all: it is war gear, hundreds of gold sword fittings without a single blade.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "goldfield",
+   "camera": "punch",
+   "prop": {
+    "type": "detector",
+    "pos": "left"
+   },
+   "title": "5 kilos of gold, inches under a field.",
+   "highlight": [
+    "5",
+    "gold,"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "say": "A man with a metal detector found about five kilos of gold, inches under a field.",
+   "sfx": [
+    {
+     "at": "detector",
+     "s": "whoosh"
+    },
+    {
+     "at": "five",
+     "s": "impact"
+    },
+    {
+     "at": "gold,",
+     "s": "ding"
+    },
+    {
+     "at": "field.",
+     "s": "pop"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "setting": "goldfield",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "Who buried it there? And why was all of it in pieces?",
+   "sfx": [
+    {
+     "at": "Who",
+     "s": "pop"
+    },
+    {
+     "at": "pieces?",
+     "s": "whoosh2"
+    }
+   ]
+  },
+  {
+   "type": "hoard",
+   "mode": "field",
+   "title": "An ordinary farm field",
+   "cue": "July",
+   "place_cue": "Staffordshire,",
+   "beep_cue": "beeping,",
+   "gold_cue": "gold.",
+   "top_label": "July 2009",
+   "label": "Staffordshire, England",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "say": "July 2009, Staffordshire, England. Terry Herbert's detector starts beeping, and out come pieces of gold.",
+   "sfx": [
+    {
+     "at": "July",
+     "s": "whoosh"
+    },
+    {
+     "at": "Staffordshire,",
+     "s": "pop"
+    },
+    {
+     "at": "beeping,",
+     "s": "ding"
+    },
+    {
+     "at": "gold.",
+     "s": "coin"
+    }
+   ],
+   "hold": 1.0
+  },
+  {
+   "type": "hoard",
+   "mode": "pile",
+   "title": "The dig",
+   "cue": "thousands",
+   "stamp_cue": "biggest",
+   "count_text": "3,500+ pieces",
+   "stamp": "BIGGEST ANGLO-SAXON GOLD FIND",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "say": "Archaeologists dig for weeks and find thousands of gold and silver pieces. The biggest Anglo-Saxon gold hoard ever found.",
+   "sfx": [
+    {
+     "at": "dig",
+     "s": "whoosh2"
+    },
+    {
+     "at": "thousands",
+     "s": "riser"
+    },
+    {
+     "at": "silver",
+     "s": "coin"
+    },
+    {
+     "at": "biggest",
+     "s": "impact"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "label": "Buried around AD 650 to 675",
+   "value": 1300,
+   "prefix": "",
+   "suffix": "+",
+   "sub": "years under the soil",
+   "cue": "buried",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "say": "And it had been buried for more than 1,300 years.",
+   "sfx": [
+    {
+     "at": "buried",
+     "s": "whoosh"
+    },
+    {
+     "at": "1,300",
+     "s": "impact"
+    },
+    {
+     "at": "years.",
+     "s": "ding"
+    }
+   ],
+   "hold": 0.8
+  },
+  {
+   "type": "hoard",
+   "mode": "sort",
+   "title": "The twist",
+   "twist_cue": "twist.",
+   "jewel_cue": "jewellery.",
+   "cue": "80",
+   "weapon_cue": "weapons.",
+   "top_label": "What was in it?",
+   "left_label": "Weapon fittings",
+   "right_label": "Women's jewellery",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "say": "But here's the twist. There's no women's jewellery. Almost 80 percent are fittings from weapons.",
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "riser"
+    },
+    {
+     "at": "jewellery.",
+     "s": "impact"
+    },
+    {
+     "at": "80",
+     "s": "whoosh2"
+    },
+    {
+     "at": "weapons.",
+     "s": "ding"
+    }
+   ]
+  },
+  {
+   "type": "hoard",
+   "mode": "sword",
+   "title": "Gold for swords",
+   "cue": "Hundreds",
+   "gar_cue": "garnets.",
+   "blade_cue": "single",
+   "top_label": "300+ hilt fittings",
+   "gar_label": "Red garnets",
+   "stamp": "NO BLADES",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "say": "Hundreds of gold sword fittings, set with red garnets. But not a single blade.",
+   "sfx": [
+    {
+     "at": "Hundreds",
+     "s": "whoosh"
+    },
+    {
+     "at": "sword",
+     "s": "coin"
+    },
+    {
+     "at": "garnets.",
+     "s": "ding"
+    },
+    {
+     "at": "single",
+     "s": "impact"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "setting": "museum",
+   "prop": {
+    "type": "pommel",
+    "pos": "right"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "happy",
+     "pose": "explain",
+     "emote": "idea"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "So this was war gold, maybe taken from defeated armies, then hidden in a field.",
+   "sfx": [
+    {
+     "at": "war",
+     "s": "impact"
+    },
+    {
+     "at": "defeated",
+     "s": "whoosh2"
+    },
+    {
+     "at": "field.",
+     "s": "coin"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "line": "Gold stripped from swords, hidden in a field",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden.",
+   "sfx": [
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ]
+  }
+ ],
+ "caption": "A man with a metal detector found about five kilos of gold, inches under a field.\n\nIn July 2009, metal detectorist Terry Herbert was searching a freshly ploughed field near Hammerwich in Staffordshire, England, with the landowner's permission. Archaeologists then dug for weeks and recovered thousands of gold and silver pieces: about 5 kg of gold and 2.5 kg of silver. It is the Staffordshire Hoard, the largest collection of Anglo-Saxon gold and silver ever found, buried around AD 650 to 675.\n\nThe twist: there is no women's jewellery in it. Almost 80 percent of the identified objects are fittings from weapons, including hundreds of gold sword-hilt fittings, many set with red garnets. Not a single blade was found. Some scholars think it may have been war booty, perhaps captured by Mercian armies.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#history",
+  "#archaeology",
+  "#anglosaxon",
+  "#metaldetecting",
+  "#didyouknow"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-staffordshire-hoard",
+ "sources": [
+  "Birmingham Museums, 'Discovering the Staffordshire Hoard': first pieces discovered in 2009 by local metal-detectorist Terry Herbert in a field near Hammerwich, near Lichfield, Staffordshire; 'just under 4,000 objects and broken fragments, most of which are war-gear'; buried in the 7th century (AD 650-675); 'the largest collection of Anglo-Saxon gold and silver metalwork ever found'; objects lay within a few inches of the surface; dig lasted four weeks. https://www.birminghammuseums.org.uk/resources/discovering-the-staffordshire-hoard",
+  "National Geographic, 'Staffordshire gold hoard' (Caroline Alexander, Nov 2011): Herbert came to the farmhouse door on 5 July 2009; some 3,500 pieces; more than 11 pounds of gold; 'more than 300 sword-hilt fittings, 92 sword-pommel caps'; 'There were no coins or women's jewelry'. https://www.nationalgeographic.com/magazine/article/staffordshire-gold-hoard-treasure-discovery",
+  "University of Birmingham, 24 Sep 2009: 'the largest ever discovery of Anglo Saxon Gold', about 5 kg of gold and 2.5 kg of silver, found by Terry Herbert detecting on private farmland. https://www.birmingham.ac.uk/news-archive/2009/birmingham-archaeology-uncovers-the-largest-hoard-of-anglo-saxon-gold-ever-found",
+  "NPR (AP), 24 Sep 2009: found in early July in a freshly plowed field; 84 pommel caps and 71 hilt collars; 'No sword or dagger blades were found'; many pieces decorated with garnets. https://www.npr.org/2009/09/24/113161603/amateur-finds-treasure-trove-in-english-field",
+  "Archaeology magazine, 4 Nov 2019: 'almost 80 percent of the identified objects are fittings from weapons'; items may have been captured by the armies of Mercia's King Penda. https://archaeology.org/news/2019/11/04/191105-england-staffordshire-hoard/",
+  "Historic England, 'Understanding the Staffordshire Hoard' and 26 May 2015 release: buried AD 650-675; no objects that definitely represent women or domestic life; over seventy pommels. https://historicengland.org.uk/whats-new/research/understanding-the-staffordshire-hoard"
+ ],
+ "notes": "Built 14 Dec slot 4 from backlog pitch 14 (no READY drafts; pitch 13, the one-tonne coin, skipped as too close to 31.json). Sources opened this run: Birmingham Museums, National Geographic, Historic England (research page and 2015 release), NPR, University of Birmingham, Archaeology magazine. Piece counts differ (3,500 to just under 4,000; NPR's early 1,345 count was before the dig finished), so the voice says 'thousands' and the screen '3,500+'. Gold weight: 5 kg (Birmingham) and more than 11 pounds (NatGeo), voiced as 'about five kilos'. '1,300+ years' = 2009 minus AD 675 is 1,334. 'Maybe taken from defeated armies' follows the Penda theory, voiced as a possibility. New scene type 'hoard' (field, pile, sort, sword) and props 'detector' and 'pommel'."
+}
