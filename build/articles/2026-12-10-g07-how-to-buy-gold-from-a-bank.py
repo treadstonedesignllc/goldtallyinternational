@@ -7,10 +7,10 @@ _bk_steps = [
     ("Keep every record", "Keep the invoice, certificate or statement for each purchase. You will need it to sell and, in many countries, for tax."),
 ]
 
-guide("how-to-buy-gold-from-a-bank", "How to buy gold from a bank: products, fees and buy back", "Buying gold from a bank",
-      "How to buy gold from a bank: coins and bars over the counter, gold accounts in grams or ounces, fees, buy back terms and what banks in five countries publish.",
+guide("how-to-buy-gold-from-a-bank", "How to Buy Gold From a Bank: Accounts, Fees and Buy Back", "Buying gold from a bank",
+      "Buying gold from a bank: coins and bars over the counter or a gold account in grams, the fees, buy back rules and what banks in 5 countries publish.",
       "tola", 8, f'''
-<p><strong>To buy gold from a bank, check whether your bank sells physical coins and bars or offers a gold account held in grams or ounces, read its published terms, and compare its selling price with the price at which it will buy the gold back.</strong> Banks set both prices themselves, and buy back rules differ widely: some buy back only their own products with the original invoice, and some accounts pay out only in cash. Ask for the buy back terms in writing before you pay.</p>
+<p><strong>To buy gold from a bank, check whether your bank sells physical coins and bars or offers a gold account held in grams or ounces, read its published terms, and compare its selling price with the price at which it will buy the gold back.</strong> Banks set both prices themselves, and buy back rules differ widely: some buy back only their own products with the original invoice, and some accounts pay out only in cash. Ask for the buy back terms in writing before you pay. If you only want to keep gold you already own at a bank, that is a safe deposit box, not a purchase: see <a href="/guides/how-to-store-gold-safely/">how to store gold safely</a>.</p>
 
 <h2>Step by step</h2>
 <ol>{"".join(f"<li><strong>{a}.</strong> {b}</li>" for a, b in _bk_steps)}</ol>
@@ -57,7 +57,7 @@ guide("how-to-buy-gold-from-a-bank", "How to buy gold from a bank: products, fee
 <ul>
 <li><strong>Price risk.</strong> Every bank above warns that the value of gold can fall. Gold accounts pay no interest in the terms we read.</li>
 <li><strong>Protection.</strong> Some gold accounts are outside deposit insurance, as Maybank states for its account. Where cover exists, as on İş Bankası's page, it has a limit.</li>
-<li><strong>Exit terms.</strong> A bank may buy back only its own products, only with the invoice and sealed packaging, only from account holders, or only in cash.</li>
+<li><strong>Exit terms.</strong> A bank may buy back only its own products, only with the invoice and sealed packaging, only from account holders, or only in cash. If it will not buy back, <a href="/guides/how-to-sell-gold-bars/">how to sell gold bars</a> and <a href="/guides/how-to-sell-gold-coins/">how to sell gold coins</a> cover other buyers.</li>
 <li><strong>Fees over time.</strong> Yearly service, storage and late collection charges reduce what you hold.</li>
 </ul>
 <p>This guide explains how bank gold products work. It does not recommend any bank, product or amount. For a personal decision, speak to a licensed adviser.</p>''',
@@ -65,10 +65,11 @@ guide("how-to-buy-gold-from-a-bank", "How to buy gold from a bank: products, fee
             ("Will a bank buy back the gold it sold me?", "It depends on the bank. UOB in Singapore buys back with proof of purchase and unbroken packaging, from account holders only, and may refuse. Maybank's gold account pays out in cash. Ask for the buy back terms in writing before you buy."),
             ("Is a bank gold account covered by deposit insurance?", "Not always. Maybank states that its Gold Investment Account is not protected by PIDM. İş Bankası's page states that a limited amount of a current gold account is covered. Check the terms for the account you are considering."),
             ("Do Indian banks sell gold coins?", "Yes. Under an RBI notification of 21 January 2016, designated banks may sell India Gold Coins minted by MMTC, on terms set by each bank's contract with MMTC. The restriction on banks selling imported gold coins continues."),
+            ("Can I keep my gold in a bank?", "Yes, in two ways. You can rent a safe deposit box and keep your own coins, bars or jewellery in it, but the bank usually does not know what is inside and often does not insure the contents. Or you can hold a gold account, where the bank records your gold in grams or ounces and you never handle the metal."),
             ("Does a bank gold account pay interest?", "The gold accounts from Maybank and Emirates NBD described in this guide pay no interest. Your return depends on the price and the fees you pay.")],
       tools=[("/gold-price/24k/", "24K gold price today"), ("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/my-gold/", "My Gold Vault")],
       keyfigs=[("UOB Gold Savings Account", "From 5 g"), ("Maybank gold account", "From 1 g"), ("Emirates NBD gold account", "From 0.05 oz")],
-      howto=_bk_steps, date="2026-12-10", cat="howto",
+      howto=_bk_steps, date="2026-12-10", updated="2026-12-14", cat="howto",
       sources=[("RBI: Sale of India Gold Coin (IGC), 21 January 2016", "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=10238"),
                ("RBI: Master Direction, Gold Monetization Scheme 2015 (updated 1 October 2026)", "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=10084"),
                ("UOB: Physical gold bullion terms and conditions", "https://www.uobgroup.com/web-resources/personal/pdf/personal/invest/goldsilver/overview/physical-gold-tnc.pdf"),
