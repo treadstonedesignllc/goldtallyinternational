@@ -2,8 +2,8 @@ _PUR = {22: 0.9167, 18: 0.75, 14: 0.585, 10: 0.417, 9: 0.375}
 _MARK = {22: "916", 18: "750", 14: "585", 10: "417", 9: "375"}
 _rows = [[f"{k}K", _MARK[k], f"{_PUR[k] * 100:.1f}%", f"{100 - _PUR[k] * 100:.1f}%", money(g(k)), money(g(k))] for k in (22, 18, 14, 10, 9)]
 
-guide("white-gold-vs-yellow-gold", "White gold vs yellow gold: purity, value and care", "White gold vs yellow gold",
-      "White gold vs yellow gold: same gold content at the same karat, so the same metal value. What differs is the alloy, rhodium plating, nickel rules and upkeep.",
+guide("white-gold-vs-yellow-gold", "White Gold vs Yellow Gold: Which Is Worth More?", "White gold vs yellow gold",
+      "White gold vs yellow gold: at the same karat both hold the same gold, so 14K or 18K is worth the same per gram. What differs: alloy, rhodium, nickel, care.",
       "karat", 7, EX + f'''
 <p><strong>At the same karat, white gold and yellow gold contain exactly the same amount of gold: 18K white and 18K yellow are both 75% gold, and 14K of either colour is 58.5% gold. So they have the same metal value per gram.</strong> The difference is the other part of the alloy. White gold uses white metals such as palladium or nickel, and is usually plated with rhodium to look bright white. Yellow gold needs no plating, so it is simpler to look after.</p>
 <p>Choosing between them is a question of look, wear and skin sensitivity, not of how much gold you get. The table below shows why the colour does not change the value.</p>
@@ -49,12 +49,12 @@ guide("white-gold-vs-yellow-gold", "White gold vs yellow gold: purity, value and
 <p>A gold buyer pays on the gold content, so at the same weight and karat the metal value is the same. The rhodium layer adds nothing to scrap value. Check the karat stamp, weigh the piece and run it through the <a href="/tools/gold-value-calculator/">gold value calculator</a>. If the stamp is unclear, our <a href="/guides/gold-hallmarks-explained/">hallmarks guide</a> lists marks by country.</p>''',
       faqs=[("Is white gold real gold?", "Yes. White gold is real gold alloyed with white metals such as palladium or nickel. 18K white gold is 75% gold, the same as 18K yellow gold."),
             ("Is white gold worth more than yellow gold?", "No. At the same karat both contain the same amount of gold, so the metal value per gram is the same."),
+            ("Is 14K white gold the same price per gram as 14K yellow gold?", "The gold in it is worth the same: both are 58.5% gold, so the metal value per gram follows the 14K gold price whatever the colour. A shop price for a finished piece also includes making charges and, for white gold, rhodium plating."),
             ("Why is my white gold ring turning yellow?", "Most white gold is plated with rhodium to make it bright white. As the plating wears, the slightly yellow colour of the alloy underneath shows. A jeweller can replate it."),
-            ("Can white gold be 24K?", "No. Pure gold is yellow, so white gold must be an alloy. It is usually sold as 9K, 14K or 18K."),
             ("Does white gold contain nickel?", "Some white gold does. Other white gold uses palladium. In the EU, jewellery in prolonged skin contact must not release more than 0.5 micrograms of nickel per square centimetre per week.")],
       tools=[("/tools/karat-purity-converter/", "Karat and Purity"), ("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/gold-price/18k/", "18K gold price")],
       keyfigs=[("18K gold content", "75%"), ("Max plating after hallmark (UK)", "2 micrometres"), ("EU nickel limit", "0.5 µg/cm²/week")],
-      date="2026-12-11",
+      date="2026-12-11", updated="2026-12-14",
       sources=[("Sheffield Assay Office: Is your plating breaking the rules?", "https://www.assayoffice.co.uk/news/is-your-plating-breaking-the-rules"),
                ("Birmingham Assay Office: Gold assay and hallmarking", "https://www.theassayoffice.co.uk/our-services/hallmarking/gold-assay-and-hallmarking/"),
                ("European Chemicals Agency: Nickel restriction, articles in prolonged contact with the skin", "https://echa.europa.eu/documents/10162/13641/nickel_restriction_prolonged_contact_skin_en.pdf/b6f35357-da40-4a04-8085-fe42f6f543ab"),
