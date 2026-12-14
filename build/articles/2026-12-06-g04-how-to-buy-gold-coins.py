@@ -1,5 +1,5 @@
 _coins = [
-    ("Britannia (UK)", "Royal Mint", 31.104, "999.9", 31.104),
+    ("Britannia (UK)", "Royal Mint", 31.210, "999.9", 31.207),
     ("Sovereign (UK)", "Royal Mint", 7.988, "916.7", 7.322),
     ("Maple Leaf (Canada)", "Royal Canadian Mint", 31.110, "999.9", 31.104),
     ("Krugerrand (South Africa)", "Rand Refinery", 33.930, "916.7", 31.104),
@@ -13,7 +13,7 @@ _crows = [[n, m, f"{gw:.3f} g", f, f"{fw:.3f} g", money(melt(fw, 24))] for n, m,
 guide("how-to-buy-gold-coins", "How to buy gold coins: bullion coins compared", "Buying gold coins",
       "How to buy gold bullion coins: the major coins compared by weight and gold content, bullion versus collector coins, premiums, tax and how to check a coin.",
       "mark", 9, EX + f'''
-<p><strong>For investment, buy bullion coins from major national mints, such as the Britannia, Maple Leaf, Krugerrand, American Eagle, Philharmonic or Kangaroo, and compare prices by the gold they contain, not by the coin's face value.</strong> A 1 ounce bullion coin contains one troy ounce of pure gold whatever its alloy. Avoid paying collector premiums unless you collect coins for their own sake.</p>
+<p><strong>For investment, buy bullion coins from major national mints, such as the Britannia, Maple Leaf, Krugerrand, American Eagle, Philharmonic or Kangaroo, and compare prices by the gold they contain, not by the coin's face value.</strong> A 1 ounce bullion coin contains at least one troy ounce of pure gold whatever its alloy. Avoid paying collector premiums unless you collect coins for their own sake.</p>
 
 <h2>The major bullion coins compared</h2>
 <p>Some coins are 24K (999.9). Others are 22K (916.7) and weigh more so that they still contain a full ounce of gold. Values use the example price.</p>
@@ -60,4 +60,6 @@ guide("how-to-buy-gold-coins", "How to buy gold coins: bullion coins compared", 
             ("Are UK gold coins free of capital gains tax?", "For UK residents, Britannias and sovereigns from 1837 onwards are treated as currency and are exempt from capital gains tax. Check current HMRC guidance.")],
       tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/gold-price/usd/", "Gold price in US dollars"), ("/tools/gold-unit-converter/", "Unit Converter")],
       keyfigs=[("1 oz coin gold", "31.104 g"), ("Sovereign gold", "7.32 g"), ("Krugerrand weight", "33.93 g")],
-      date="2026-12-06", cat="howto")
+      sources=[('The Royal Mint: Britannia 2018 one ounce gold bullion coin (31.210 g, 999.9)', 'https://www.royalmint.com/collect/archive/britannia-2018-one-ounce-gold-bullion-coin/'), ('The Royal Mint: South African 2018 Gold Krugerrand 1 oz (33.930 g, .9167)', 'https://www.royalmint.com/collect/archive/south-african-2018-gold-krugerrand-one-ounce-gold-coin-7fa39e9e/'), ('Royal Canadian Mint: 2025 Gold Maple Leaf 1 oz (31.11 g, 99.99%)', 'https://www.mint.ca/en/shop/coins/2025/2025-gml-1-oz-9999-pure-gold-coin-bullion'), ('United States Mint: American Eagle gold coins (1 oz weighs 33.931 g, 91.67% gold)', 'https://www.usmint.gov/learn/coins-and-medals/collectible-coins/american-eagle/gold-proof')],
+      corrections=[("2026-12-14", "The coins table gave the 1 oz Britannia a total weight of 31.104 g. The Royal Mint states 31.210 g at 999.9 fineness, so it now reads 31.210 g with 31.207 g of pure gold.")],
+      updated="2026-12-14", date="2026-12-06", cat="howto")
