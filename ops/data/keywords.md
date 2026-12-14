@@ -184,8 +184,8 @@ Overlap: none with live pages. The Hong Kong guide explains 足金 (Chuk Kam) as
 | mithqal to grams | conversion | Gulf, world | mithqal-to-grams | Units | P2 (Ramadan) |
 | what is rose gold, is rose gold real gold | info | world | rose-gold-explained | Karats and purity | P1 (301,000 a month, RankHero, shopping-heavy) |
 | 14K stamp meaning, what does 14K mean, is 14k gold real, 14KP | info | US, world | us-gold-jewellery-marks (price per gram stays on /gold-price/14k/) | Hallmarks and testing | P1 ("14k gold" 33,100 a month) |
-| gold rate in Doha, Doha Gold Souq | city | QA | gold-rate-in-doha-today (country rate stays on /gold-price/qar/) | Price pages | P1 (Qatar third in 2026 gold price search interest) |
-| gold rate in Muscat, Muttrah souq gold | city | OM | gold-rate-in-muscat-today (country rate stays on /gold-price/omr/) | Price pages | P2 (Oman sixth) |
+| gold rate in Doha, Doha Gold Souq | city | QA | /gold-price/qar/ (Doha section; Doha page skipped, A31 14 Dec: single national rate) | Price pages | P1 (Qatar third in 2026 gold price search interest) |
+| gold rate in Muscat, Muttrah souq gold | city | OM | /gold-price/omr/ (Muscat section; Muscat page skipped, A31 14 Dec: single national rate) | Price pages | P2 (Oman sixth) |
 | VAT refund on gold Dubai | rules | AE | dubai-gold-vat-refund | Travelling with gold | P2 |
 | how much is a gold ring worth | value | world | how-much-is-a-gold-ring-worth | Jewellery | P2 |
 | sell gold in Dubai | how-to | AE | selling-gold-in-dubai | Selling | P2 |
