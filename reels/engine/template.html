@@ -5248,6 +5248,8 @@ function buildSpike(el, sc) {
     o.rays = svgEl("g", { opacity: 0 }, cl);
     o.rays.innerHTML = Array.from({ length: 12 }, (_, k) => '<path d="M0 0 L' + (Math.cos(k * .5236 - .13) * 700).toFixed(0) + ' ' + (Math.sin(k * .5236 - .13) * 700).toFixed(0) + ' L' + (Math.cos(k * .5236 + .13) * 700).toFixed(0) + ' ' + (Math.sin(k * .5236 + .13) * 700).toFixed(0) + 'Z" fill="#F0C75A" opacity=".12"/>').join("");
     o.glow = svgEl("ellipse", { cx: 468, cy: 360, rx: 300, ry: 280, fill: "url(#spglow" + n + ")", opacity: 0 }, cl);
+    // a dashed outline of the spike waits on "celebrate", so the panel is never empty before the gold arrives
+    o.ghost = svgEl("g", { opacity: 0 }, cl); o.ghost.innerHTML = '<path d="M-30 -128 L30 -128 L28 104 L0 168 L-28 104Z M-62 -166 L44 -166 Q60 -166 60 -150 L60 -136 Q60 -122 44 -122 L-62 -122 Q-74 -122 -74 -136 L-74 -152 Q-74 -166 -62 -166Z" fill="rgba(240,199,90,.08)" stroke="#F0C75A" stroke-width="5" stroke-dasharray="14 10"/><text x="0" y="40" text-anchor="middle" font-family="Inter" font-weight="900" font-size="90" fill="#F0C75A">?</text>';
     o.spk = svgEl("g", { opacity: 0 }, cl); o.spk.innerHTML = goldSpikeSvg("spg" + n);
     o.shine = svgEl("rect", { x: -80, y: -170, width: 30, height: 340, fill: "#FFFFFF", opacity: 0, transform: "rotate(18)" }, cl);
     o.dim = svgEl("g", { opacity: 0 }, cl);
@@ -5339,19 +5341,22 @@ function drawSpike(o, sc, lt) {
     return;
   }
   if (o.mode === "spike") {
-    const h0 = cueT(sc, sc.cue, .4), s0 = cueT(sc, sc.spike_cue || "spike", h0 + .8), k0 = cueT(sc, sc.karat_cue, s0 + .8);
+    const c0 = cueT(sc, sc.celebrate_cue || "celebrate", .1), h0 = cueT(sc, sc.cue, .4), s0 = cueT(sc, sc.spike_cue || "spike", h0 + .8), k0 = cueT(sc, sc.karat_cue, s0 + .8);
     popIn(o.tTop, eb(prog(lt, h0 - .1, .45)), 468, 66);
+    const gq = eb(prog(lt, c0 - .1, .45)) * (1 - prog(lt, s0 + .2, .3));
+    o.ghost.style.opacity = clamp(gq, 0, 1).toFixed(2); o.ghost.setAttribute("transform", "translate(468 360) rotate(18) scale(" + (1.1 + .04 * Math.sin(lt * 5)).toFixed(3) + ")");
+    if (lt < s0 - .2) spSpark(o, lt, c0, 468, 360, 90);
     const q = prog(lt, s0 - .2, .6), y = 360 - 520 * Math.pow(1 - eo(q), 2);
     o.spk.style.opacity = q > 0 ? 1 : 0;
     o.spk.setAttribute("transform", "translate(468 " + y.toFixed(1) + ") rotate(" + (18 - 8 * Math.sin(lt * 1.6) * eo(q)).toFixed(1) + ") scale(1.2)");
-    o.glow.style.opacity = (eo(q) * (.75 + .2 * Math.sin(lt * 4))).toFixed(2);
+    o.glow.style.opacity = (Math.max(eo(q), .35 * eo(prog(lt, c0, .5))) * (.75 + .2 * Math.sin(lt * 4))).toFixed(2);
     o.rays.style.opacity = eo(prog(lt, s0, .5)).toFixed(2);
     o.rays.setAttribute("transform", "translate(468 360) rotate(" + (lt * 12).toFixed(1) + ")");
     const sh = prog(lt, k0 - .05, .7); o.shine.style.opacity = sh > 0 && sh < 1 ? .45 : 0;
     o.shine.setAttribute("transform", "translate(" + (468 - 60 + 120 * sh).toFixed(1) + " 360) rotate(18)");
     popIn(o.tKar, eb(prog(lt, k0 - .05, .45)), 468, 650);
     o.dim.style.opacity = eo(prog(lt, k0 + .5, .4)).toFixed(2);
-    if (lt > s0) spSpark(o, lt, lt < k0 ? s0 + .2 : k0, 468, 360, 70);
+    if (lt >= s0 - .2) spSpark(o, lt, lt < k0 ? s0 + .2 : k0, 468, 360, 70);
     return;
   }
   if (o.mode === "tap") {
