@@ -8,10 +8,11 @@ _ng_steps = [
     ("Keep the receipt", "Ask for a receipt that shows the weight, karat, price and the seller's name and address. You will need it to resell or to make a complaint."),
 ]
 
-guide("how-to-buy-gold-in-nigeria", "How to buy gold in Nigeria: sellers, tests and scams", "Buying gold in Nigeria",
-      "How to buy gold in Nigeria: where it is sold, purity stamps, testing, SEC warnings on investment schemes, cash payment limits and the receipts to keep.",
+guide("how-to-buy-gold-in-nigeria", "How to Buy Gold in Nigeria: Where to Buy, Tests, Scams", "Buying gold in Nigeria",
+      "Where to buy gold in Nigeria, how to read the karat stamp and test a piece, which gold schemes the SEC warns about, the N5 million cash limit and receipts.",
       "mark", 9, live("NGN", "Nigeria") + f'''
 <p><strong>To buy gold in Nigeria, buy from a jeweller or established market trader, check the karat stamp, weigh and test the piece in front of you, pay by a traceable method, and keep a receipt that shows weight, karat and price.</strong> If you are offered gold through an app, scheme or trading platform, check that it is registered with the Securities and Exchange Commission (SEC) Nigeria first. The Central Bank of Nigeria's gold purchase programme buys locally mined gold for the country's reserves and is not a way for individuals to buy gold.</p>
+<p>What gold costs in Nigeria depends on the world price, the naira exchange rate, the karat and the seller's making or design charge. The price card above shows the 24K and 22K rate per gram in naira, and the <a href="/gold-price/ngn/">gold price in naira</a> page has the full table by karat.</p>
 
 <h2>Step by step</h2>
 <ol>{"".join(f"<li><strong>{a}.</strong> {b}</li>" for a, b in _ng_steps)}</ol>
@@ -31,7 +32,7 @@ guide("how-to-buy-gold-in-nigeria", "How to buy gold in Nigeria: sellers, tests 
 <p>These are the standard international purity figures listed in our <a href="/guides/gold-facts-and-figures/">gold facts and figures</a>. The <a href="/tools/karat-purity-converter/">karat and purity converter</a> turns any stamp into a percentage, and <a href="/guides/gold-hallmarks-explained/">gold hallmarks explained</a> covers the marks used in other countries.</p>
 
 <h2>Testing gold before you pay</h2>
-<p>A stamp can be faked, so weigh the piece and test it before a large purchase. A magnet test, a check for discolouring at worn edges, and a look at the stamp are quick first checks. An electronic tester, an acid test or an X ray fluorescence (XRF) test gives a firmer answer, and XRF does not damage the piece. Our guide on <a href="/guides/how-to-tell-if-gold-is-real/">how to tell if gold is real</a> explains each test and what it can miss. Once you know the karat and weight, the <a href="/tools/gold-value-calculator/">gold value calculator</a> shows the value of the gold content at today's price, and the <a href="/gold-price/ngn/">gold price in naira</a> page gives the current rate per gram.</p>
+<p>A stamp can be faked, so weigh the piece and test it before a large purchase. A <a href="/guides/magnet-test-for-gold/">magnet test</a>, a check for discolouring at worn edges, and a look at the stamp are quick first checks. An electronic tester, an acid test or an X ray fluorescence (XRF) test gives a firmer answer, and XRF does not damage the piece. Our guide on <a href="/guides/how-to-tell-if-gold-is-real/">how to tell if gold is real</a> explains each test and what it can miss. Once you know the karat and weight, the <a href="/tools/gold-value-calculator/">gold value calculator</a> shows the value of the gold content at today's price, and the <a href="/gold-price/ngn/">gold price in naira</a> page gives the current rate per gram.</p>
 
 <h2>Gold investment scams and the SEC</h2>
 <p>In a public notice dated 8 May 2026, the SEC warned about unregistered online investment schemes promoted on WhatsApp, Instagram, Telegram, Facebook, TikTok and other platforms, many showing the features of Ponzi or other prohibited schemes. It told the public to avoid platforms that promise unrealistic or guaranteed returns and to verify registration on its list of registered capital market operators and registered fintech operators before investing.</p>
@@ -41,7 +42,7 @@ guide("how-to-buy-gold-in-nigeria", "How to buy gold in Nigeria: sellers, tests 
 <li>The Act's definition of securities includes virtual and digital assets, and commodities, futures and other derivatives, so platforms offering these to the public fall under SEC regulation.</li>
 <li>Under section 224, no one may run or present themselves as running a commodity exchange unless it is registered by the SEC.</li>
 </ul>
-<p>Warning signs include fixed monthly returns on "gold trading", pressure to recruit friends, payment into personal accounts, and a company that shows only a business name registration. Registration as a company is not a licence to take investments.</p>
+<p>Warning signs include fixed monthly returns on "gold trading", pressure to recruit friends, payment into personal accounts, and a company that shows only a business name registration. Registration as a company is not a licence to take investments. Our guide on <a href="/guides/how-to-avoid-gold-scams/">how to avoid gold scams</a> covers fake bars and coins, courier scams and overpriced coins.</p>
 
 <h2>The CBN gold purchase programme and artisanal gold</h2>
 <p>The Presidential Artisanal Gold Mining Development Initiative (PAGMI), approved in 2019, set up a National Gold Purchase Programme. According to the Federal Ministry of Information's 2020 announcement, PAGMI buys gold from artisanal and small scale miners through licensed buying centres and aggregators, has it refined to London Bullion Market Association Good Delivery standard, and supplies it to the Central Bank of Nigeria, which pays in naira and holds it as a reserve asset. The programme is a route for miners and the central bank, not a retail scheme, so any offer to sell you "CBN gold" deserves extra checks.</p>
@@ -64,4 +65,4 @@ guide("how-to-buy-gold-in-nigeria", "How to buy gold in Nigeria: sellers, tests 
             ("Is there a limit on paying cash for gold in Nigeria?", "Yes. The Money Laundering (Prevention and Prohibition) Act 2022 bars cash payments above N5 million for an individual and N10 million for a company, except through a financial institution.")],
       tools=[("/gold-price/ngn/", "Gold price in naira"), ("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/karat-purity-converter/", "Karat and Purity Converter")],
       keyfigs=[("Investment regulator", "SEC Nigeria"), ("Cash payment limit", "N5 million (individual)"), ("Ponzi penalty", "N20 million+ or 10 years")],
-      howto=_ng_steps, date="2026-12-08", cat="howto")
+      howto=_ng_steps, date="2026-12-08", updated="2026-12-14", cat="howto")
