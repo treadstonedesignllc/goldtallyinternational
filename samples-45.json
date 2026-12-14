@@ -1,0 +1,28 @@
+{
+  "id": "sample-45",
+  "series": "tally",
+  "title": "The volcano that breathes out gold",
+  "caption": "There's a volcano that breathes out tiny crystals of real gold.\n\nMount Erebus, on Ross Island in Antarctica, is the southernmost active volcano on Earth. It stands 3,794 metres tall, and a lava lake has bubbled in its crater since 1972.\n\nThe hot lava gives off gas, and scientists think gold travels inside that gas, then cools into tiny crystals of metallic gold. In 1991, researchers reported these gold crystals in the plume near the crater and in the air up to 1,000 kilometres from the volcano.\n\nThe twist: compared with other volcanoes, Erebus actually gives off only a little gold. Gold doesn't only hide in rocks. Volcanoes breathe some of it out into the sky.\n\nFollow for a new gold story every day.",
+  "hashtags": [
+    "#gold",
+    "#volcano",
+    "#antarctica",
+    "#science",
+    "#didyouknow",
+    "#goldfacts"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-erebus-gold",
+  "slot_utc": "2026-12-15T09:00Z",
+  "sources": [
+    "Meeker, K.A., Chuan, R.L., Kyle, P.R. and Palais, J.M. (1991), 'Emission of elemental gold particles from Mount Erebus, Ross Island, Antarctica', Geophysical Research Letters 18, 1405-1408, doi:10.1029/91GL01928. Abstract: 'Here we report on the emission of gold (Au) from Mount Erebus, Antarctica'; 'Although the flux of emitted Au is low compared to other volcanoes'; 'crystalline particulate Au has been found in the plume near the crater, in ambient air up to 1000 km from the volcano and in near surface samples'; 'Vapor phase transport of Au may occur as a chloride species'. Abstract read at https://earthref.org/ERR/12102/",
+    "NASA Earth Observatory, 'Mount Erebus, Antarctica' (Image of the Day, 5 Feb 2016): 'Mount Erebus is thought to be the southernmost active volcano in the world'; 'At least one lava lake has churned within its caldera since 1972'; 'rises 3794 meters (12,447 feet) above sea level'. https://science.nasa.gov/earth/earth-observatory/mount-erebus-antarctica-87444/",
+    "ZME Science, 'This volcano in Antarctica is spewing out gold dust' (2026), summary of the 1991 study: crystalline gold particles in the plume and in Antarctic air samples as far as 1,000 km away. https://www.zmescience.com/science/news-science/this-volcano-in-antarctica-is-spewing-out-6000-worth-of-gold-dust-per-day-but-good-luck-getting-it"
+  ],
+  "sfx_events": 40,
+  "video": "samples-45.mp4",
+  "cover": "samples-45-cover.jpg",
+  "duration": 44.39,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
