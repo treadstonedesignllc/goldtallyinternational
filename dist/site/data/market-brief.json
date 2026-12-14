@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-14T00:15:00Z",
-  "price_note": "Spot gold was last reported at $3,720.40 an ounce late on Friday 11 December, heading for a weekly loss of about 2%, Kitco reported; markets reopened on Sunday evening US time and no reopening price had been reported in our sources at the time of this brief.",
+  "updated": "2026-12-14T06:15:00Z",
+  "price_note": "Spot gold was little changed at $3,725.79 an ounce at 01:19 GMT on Monday 14 December, after touching its lowest level since 4 December on Friday, Reuters reported.",
   "fundamental": {
     "score": -0.55,
     "confidence": "Medium"
   },
-  "headline": "US Central Command disputes Iran's Hormuz mine claim; gold last traded at $3,720 on Friday",
-  "summary": "Spot gold was last reported at $3,720.40 an ounce late on Friday, heading for a weekly loss of about 2%, Kitco reported, and markets reopened on Sunday evening US time. Iran's Revolutionary Guards said five tankers struck naval mines in the Strait of Hormuz on Sunday, but US Central Command said no ships had hit mines in the recognised traffic lanes, which it said remain clear. President Trump is due to meet Israel's new prime minister, Gadi Eisenkot, next week and is expected to decide how to proceed on Iran after the talks, SBS reported, citing Axios. The Fed's rise to 4.00% to 4.25%, its projections of further rises in 2027 and a dollar index above 105 remain the main weight on gold, while central bank buying and the conflict risk in the Gulf work the other way. Bearish weight is 7 and bullish weight 4 out of 11, a reading of -0.55 with medium confidence.",
+  "headline": "Gold steady near $3,726 as Trump says the US may go on the offensive against Iran",
+  "summary": "Spot gold was little changed at $3,725.79 an ounce early on Monday, after its lowest level since 4 December on Friday, with US producer prices due on Tuesday, Reuters reported. President Trump said on Sunday the US may \"go offensive\" against Iran and that he would likely veto a defense bill restricting offensive operations, Iran International reported, while US Central Command called Iran's claim that five tankers hit mines in the Strait of Hormuz false. The 10-year Treasury yield ended last week at 4.881%, its lowest since 25 November, as the fall in oil eased inflation worries, but CME FedWatch showed an 80.4% chance of another Fed rate rise in January, Reuters reported. Fed rate rises and a strong dollar remain the main weight on gold, while central bank buying and the risk of renewed fighting with Iran work the other way. Bearish weight is 7 and bullish weight 4 out of 11, a reading of -0.55 with medium confidence.",
   "factors": [
     {
       "name": "US interest rates",
       "direction": "bearish",
       "weight": 3,
-      "detail": "The Fed's quarter-point rise on 9 December brought its policy rate to a range of 4.00% to 4.25%, and its projections pointed to two more quarter-point rises in 2027, with eight of 18 officials projecting three, Kitco reported. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
+      "detail": "The Fed raised rates by a quarter point on 9 December and signalled more rises next year, and Chair Kevin Warsh said inflation remains too high. CME FedWatch showed an 80.4% chance of a rise of at least a quarter point at the January meeting, up from 75.8%, and the 10-year Treasury yield ended last week at 4.881%, Reuters reported. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
       "source": {
-        "title": "Kitco: Gold and silver rebound as crude oil, U.S. dollar and Treasury yields retreat",
-        "url": "https://www.kitco.com/news/article/2026-12-11/gold-and-silver-rebound-crude-oil-us-dollar-and-treasury-yields-retreat"
+        "title": "Business Recorder (Reuters): US Treasury yields fall as oil drop eases inflation worries",
+        "url": "https://www.brecorder.com/news/40453463/us-treasury-yields-fall-as-oil-drop-eases-inflation-worries"
       }
     },
     {
@@ -62,14 +62,38 @@
       "name": "Iran and the Strait of Hormuz",
       "direction": "bullish",
       "weight": 2,
-      "detail": "Iran's Revolutionary Guards said five tankers struck naval mines in the Strait of Hormuz on Sunday, and US Central Command replied that no ships have ever hit sea mines in the recognised traffic lanes, which it said US forces cleared earlier this year, Middle East Eye reported. President Trump is due to meet Israel's new prime minister next week and is expected to decide on the next steps on Iran after that meeting, SBS reported, citing Axios. Conflict risk in the Gulf usually supports safe asset demand, though the disputed claims and Friday's 6% fall in oil show markets weighing the chance of de-escalation.",
+      "detail": "President Trump said on Sunday he would likely veto a defense bill that restricts offensive operations against Iran because \"we may go offensive and just finish it all up\", Iran International reported. Iran's Revolutionary Guards said five tankers struck naval mines in the Strait of Hormuz on Sunday, and US Central Command called the claim false. The risk of renewed fighting in the Gulf usually supports safe asset demand, though last week's sharp fall in oil shows markets also weighing the chance of de-escalation.",
       "source": {
-        "title": "Middle East Eye: US Centcom refutes IRGC claims that five tankers hit naval mines in Hormuz",
-        "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-centcom-refutes-irgc-claims-five-tankers-hit-naval-mines-hormuz-today"
+        "title": "Iran International: Trump says US may launch new strikes to finish Iran war",
+        "url": "https://www.iranintl.com/en/liveblog/202612126297"
       }
     }
   ],
   "news": [
+    {
+      "date": "2026-12-14",
+      "title": "Gold little changed near $3,726 in early Monday trade, with US producer prices due on Tuesday",
+      "source": "Business Recorder (Reuters)",
+      "url": "https://www.brecorder.com/news/40453509/gold-holds-steady-with-inflation-data-in-focus",
+      "impact": "neutral",
+      "why": "Gold steadied after Friday's low as markets wait for inflation data that shapes Fed rate expectations."
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Trump says the US may go on the offensive against Iran and would likely veto limits on offensive operations",
+      "source": "Iran International",
+      "url": "https://www.iranintl.com/en/liveblog/202612126297",
+      "impact": "bullish",
+      "why": "A higher chance of renewed strikes raises the conflict risk that supports safe asset demand."
+    },
+    {
+      "date": "2026-12-14",
+      "title": "10-year Treasury yield ends the week at 4.881%, its lowest since 25 November, as the oil drop eases inflation worries",
+      "source": "Business Recorder (Reuters)",
+      "url": "https://www.brecorder.com/news/40453463/us-treasury-yields-fall-as-oil-drop-eases-inflation-worries",
+      "impact": "neutral",
+      "why": "Lower yields reduce the cost of holding gold, but markets still price a strong chance of a Fed rise in January."
+    },
     {
       "date": "2026-12-13",
       "title": "US Central Command says no ships have hit mines in Hormuz traffic lanes, disputing Iran's five-tanker claim",
@@ -80,27 +104,11 @@
     },
     {
       "date": "2026-12-13",
-      "title": "Trump to hold first meeting with Israel's new prime minister Eisenkot next week, with a decision on Iran expected after it",
-      "source": "SBS (citing Axios)",
-      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008890957",
-      "impact": "neutral",
-      "why": "A decision on whether strikes on Iran resume would change the conflict risk that supports safe asset demand."
-    },
-    {
-      "date": "2026-12-13",
       "title": "IRGC says five tankers struck mines and caught fire in Hormuz since early Sunday despite US air escorts",
       "source": "Business Recorder (Reuters)",
       "url": "https://www.brecorder.com/news/40453419/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz",
       "impact": "bullish",
       "why": "More attacks on shipping raise the conflict risk that supports safe asset demand."
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Oil falls 6% on Friday to its lowest settlement since August as hopes of easing Iran tensions grow",
-      "source": "Business Standard (Reuters)",
-      "url": "https://www.business-standard.com/markets/commodities/oil-prices-slump-6-to-lowest-since-august-on-easing-iran-war-concerns-126121300144_1.html",
-      "impact": "neutral",
-      "why": "Lower oil eases inflation pressure behind rate rise expectations, but also signals less conflict risk."
     },
     {
       "date": "2026-12-11",
@@ -125,14 +133,6 @@
       "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
       "impact": "neutral",
       "why": "Lower monthly prices ease pressure on the Fed, but annual inflation stays well above its 2% goal."
-    },
-    {
-      "date": "2026-12-09",
-      "title": "Fed raises rates to 4.00% to 4.25% and points to two more quarter-point rises in 2027",
-      "source": "Kitco",
-      "url": "https://www.kitco.com/news/article/2026-12-11/gold-and-silver-rebound-crude-oil-us-dollar-and-treasury-yields-retreat",
-      "impact": "bearish",
-      "why": "Expected rate rises raise the cost of holding gold, which pays no interest."
     }
   ],
   "calendar": [
@@ -194,11 +194,11 @@
     }
   ],
   "watch": [
-    "The first reported gold and oil prices of the week, after the US disputed Iran's claim that five tankers hit mines in the Strait of Hormuz.",
-    "The Trump and Eisenkot meeting next week and any US decision on renewed strikes on Iran.",
     "US producer prices for November at 13:30 GMT on Tuesday 15 December, and retail sales at 13:30 GMT on Wednesday 16 December.",
+    "Any US decision on new strikes on Iran, and whether Congress passes limits on offensive operations that the President has said he would likely veto.",
+    "Shipping reports from the Strait of Hormuz, where Iran's tanker claims and US denials conflict.",
     "Rate decisions from the Bank of England and the ECB on Thursday 17 December, and from the Bank of Japan at the end of its 17 to 18 December meeting.",
-    "Whether the dollar index, which reached its highest level since March 2025 on Thursday, holds above 105."
+    "Market odds of a Fed rate rise in January, which CME FedWatch put at 80.4% at the end of last week."
   ],
   "history": [
     {
@@ -323,6 +323,10 @@
     },
     {
       "updated": "2026-12-14T00:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T06:15:00Z",
       "fundamental": -0.55
     }
   ]
