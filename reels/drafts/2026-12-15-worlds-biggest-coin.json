@@ -34,9 +34,9 @@
    "value": 1012,
    "suffix": " kg",
    "sub": "of 99.99% pure gold",
-   "cue": "1,012",
+   "cue": "thousand",
    "with": {"who": "tally", "expr": "happy", "pose": "point"},
-   "say": "Meet the Australian Kangaroo, made by the Perth Mint. 1,012 kilos of 99.99 percent pure gold."
+   "say": "Meet the Australian Kangaroo coin, made by the Perth Mint. A thousand and twelve kilos of almost perfectly pure gold."
   },
   {
    "type": "statement",
@@ -66,7 +66,7 @@
    "source": "CoinWeek; Guinness World Records",
    "with": {"who": "tally", "expr": "happy", "pose": "point"},
    "visual_note": "New visual: a balance scale, a small 100 kg coin on one pan, the giant coin on the other; the scale slams down on 'ten'. No wheelbarrow joke needed, but a tiny wheelbarrow can roll in and stop, defeated.",
-   "say": "Remember the 100 kilo coin thieves stole in Berlin? This one is ten times heavier."
+   "say": "Remember the 100 kilo coin stolen in Berlin? This one is ten times heavier."
   },
   {
    "type": "statement",
@@ -87,7 +87,7 @@
    "source": "Guinness World Records; Australian Geographic",
    "with": {"who": "tally", "expr": "thinking", "pose": "shrug"},
    "visual_note": "The coin rolls toward a shop till on 'spent' and stops, far too big to fit in the drawer.",
-   "say": "It's real legal tender, worth one million Australian dollars on its face. But Guinness says it will likely never be spent."
+   "say": "It's real money, with a face value of one million Australian dollars. But Guinness says it will likely never be spent."
   },
   {
    "type": "end",
