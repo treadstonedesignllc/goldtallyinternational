@@ -27,24 +27,25 @@
   "IN": {
     "currency": "INR",
     "body": "India Bullion and Jewellers Association (IBJA)",
-    "source_url": "https://www.goodreturns.in/gold/gold-rate-today-recovers-after-sharp-fall-check-malabar-joyalukkas-and-ibja-gold-prices-on-12-dece-1553277.html",
-    "announced": "2026-12-11",
-    "updated": "2026-12-12T13:27:33Z",
+    "source_url": "https://www.timesbull.com/gold-price-crash-gold-falls-by-rs-1063-check-24k-23k-22k-18k-14k-live-rates/",
+    "announced": "2026-12-14",
+    "updated": "2026-12-14T13:26:33Z",
     "gold": {
-      "24": 12724,
-      "22": 11655,
-      "18": 9543,
-      "14": 7444
+      "24": 12618,
+      "22": 11558,
+      "18": 9463,
+      "14": 7381
     }
   },
   "PK": {
     "currency": "PKR",
     "body": "All Pakistan Sarafa Gems and Jewellers Association",
-    "source_url": "https://arynews.tv/gold-prices-rise-in-pakistan-as-dollar-weakens",
-    "announced": "2026-12-12",
-    "updated": "2026-12-12T13:27:33Z",
+    "source_url": "https://www.nation.com.pk/14-Dec-2026/gold-prices-decline-rs4-600-per-tola",
+    "announced": "2026-12-14",
+    "updated": "2026-12-14T13:26:33Z",
     "gold": {
-      "24": 33911
+      "24": 33517,
+      "22": 30724
     }
   },
   "AE": {
