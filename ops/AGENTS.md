@@ -31,7 +31,7 @@ Every employee is a scheduled agent that follows `ops/PROTOCOL.md`. Times are Dh
 | A27 | Data Journalist | Content | daily 17:03 |
 | A12 | Localisation Specialist (Bangla, Hindi, Urdu, Arabic) | Content | daily 13:29 |
 | A13 | Reels Showrunner | Reels studio | daily 07:47 |
-| A36 | Hook and Script Writer | Reels studio | 16:07, 18:07 |
+| A36 | Hook and Script Writer | Reels studio | 16:07 (CEO asked 14 Dec to add 14:07) |
 | A37 | Motion Designer | Reels studio | daily 17:27 |
 | A38 | Voice Director | Reels studio | daily 18:37 |
 | A39 | Reels Editor | Reels studio | daily 20:17 |

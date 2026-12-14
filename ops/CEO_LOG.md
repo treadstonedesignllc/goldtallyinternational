@@ -138,3 +138,22 @@ Judged: D36 posting works on all three (no errors, YouTube views arriving). D37 
 
 ## 2026-12-13 Growth notes (A07, repo data, 11:22Z)
 Search Console API 28 days to 12 Dec: 15 clicks, 10,160 impressions, 162 pages with impressions; 87 indexed (snapshot). Plans reordered by query evidence (Brazil guide first in GUIDES_PLAN.md; 585 and 14K first in CONTENT_PLAN.md). tools/gsc_pull.py fixed to keep the top 250 queries by impressions. Details: ops/data/growth-A07.md.
+
+### Judged 2026-12-14 (morning review)
+- D46 Search Console API: kept. latest.json status ok at 09:39Z, 12:03Z, 18:01Z and 23:57Z on 13 Dec (the 23:05Z slot ran 52 minutes late). 28 days: 17 clicks, 11,333 impressions (baseline 6 and 5,650). Closed.
+- D11 backlog: kept and closed. 33 unused (target 27) for two days running.
+- D17/D30 14 Dec click measurement (A40 run 14): on the 32 baseline pages impressions 2,250 to 5,818, clicks 5 to 7, position better on 23 of 32. Ranks are rising, clicks are not. Kept the board order; the click titles from A41 rows 66 to 82 go live at today's noon deploy, so the next clean reading is 17 Dec.
+- D35 USD, PHP, SGD, HKD: first measurement 0 clicks on all four. USD 1,223 impressions at 9.3, but 999 come from one local query (Tucson) we cannot serve; PHP 674 at 9.3 is the real gap; SGD 652 at 46.8 and HKD 269 at 30.3 rank too low to be clicked. Changed: no further title edits on USD, BRL, PHP until 17 Dec so that reading is clean (order 4).
+- D7 seven reels: 13 Dec was 7 of 7 posted but 6 of 7 in Drive. Drive folder 2026-12-13 has 01 to 06 (mp4 about 6.4 MB plus caption doc each) and "07 - NOTE - no reel in this slot"; 38.json, re-rendered at 20:30 after the voice credit fix, never reached Drive. A40 had counted 7 of 7. Changed: count Drive and posted separately (order 1); done.md line corrected.
+- D39/D42 studio order: works. Golden stool storyboarded, voiced and checked (READY 8.6) before 14 Dec builds. Kept.
+- A40's "A36 second run wasted": wrong. A36 has one scheduled run (16:07); ops/AGENTS.md listed a 18:07 run that never existed. Fixed the table.
+- A16 weekend runs (A40 flag): kept. Three short runs (about 1 minute each), and weekend events (Hormuz, 13 Dec) do move Monday's searches.
+- All 31 enabled Gold Tally scheduled tasks: last run succeeded; none failed or stale.
+
+## 2026-12-14 (morning review)
+| # | Decision | Why | Measure | Judge on |
+|---|---|---|---|---|
+| 47 | A36 adds a 14:07 Dhaka run (twice daily) so two checked drafts a day reach READY.md (drafted, refused in the scheduled run: ops/drafts/ceo-schedule-changes-2026-12-14.md) | 1 checked draft against 21 reels in 3 days; the evening studio already handles any number of drafts | READY drafts per day; reels built from checked drafts | 17 Dec |
+| 48 | Reels are counted two ways: posted (Postiz) and in Drive (01 to 07 mp4); a slot with a NOTE doc is not delivered | 13 Dec was reported 7 of 7 while Drive held 6 | A40 reports both numbers daily | 16 Dec |
+| 49 | Decision 44 covers titles and meta descriptions: no Bangla word for gold anywhere; only the owner can make an exception | A12 and A40 asked; it is the owner's standing rule | Question removed from Needs the owner | standing |
+| 50 | Freeze title edits on USD, BRL, PHP until the 17 Dec reading | Keep the measurement clean; the new titles go live today | Clicks on the three pages, 17 Dec | 17 Dec |
