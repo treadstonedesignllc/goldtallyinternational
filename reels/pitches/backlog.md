@@ -189,7 +189,7 @@ Builders and A36: take the highest unused pitch, mark it `USED <date> slot <N>` 
 - Visuals: a golden statuette that dulls to chalky white on "plaster"; a "1943 to 1945" stamp; Tally handing a plaster figure through a swap window and getting a shiny one back on "swap".
 - Note: the core metal changed over the years (Britannia metal from 1982, bronze again from 2016); say "today's statuette". Show only a generic gold figure, never the real design or logo.
 
-### 25. The golden spike that was never left in (added 2026-12-12)
+### 25. The golden spike that was never left in (added 2026-12-12) USED 2026-12-14 slot 6 (44.json)
 - Hook: America's famous golden railroad spike was pulled out straight away.
 - Learns: On 10 May 1869 the first transcontinental railroad was joined at Promontory Summit, Utah, with a ceremonial spike of 17.6 karat gold, 5 5/8 inches long. It was only tapped gently into a pre-drilled tie so it would not be marked.
 - Twist: Then the gold spike was removed and ordinary iron spikes went in. Leland Stanford swung at the last spike and hit the tie instead; the telegraph sent one word: D-O-N-E. The gold spike is now in a museum at Stanford University.
