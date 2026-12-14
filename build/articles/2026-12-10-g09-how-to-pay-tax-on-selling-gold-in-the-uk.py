@@ -11,6 +11,21 @@ _uk_steps = [
 _gbp = g(24, "GBP")
 
 
+def _uk_tax_dated():
+    """Dated gold value in pounds of a sovereign and a 100 g bar, to show which sale can carry a taxable gain
+    (A41, queue row 82). Gold value only, from the reference spot price; empty without it."""
+    from registry import REF, REF_FX, ref_has, money_ref, OZT_G
+    if not REF or not ref_has("GBP"):
+        return ""
+    when = REF["updated"].strftime("%d %B %Y").lstrip("0")
+    gr = REF["oz"] / OZT_G
+    return (f'<p>At the spot price of {when}, the gold in one sovereign was worth {money_ref(gr * 7.3224, "GBP", 0)} and the gold in a 100 g bar '
+            f'{money_ref(gr * 100, "GBP", 0)}. Any gain on the sovereign is tax free; a gain on the bar counts towards your capital gains for the year. '
+            f'Live figures: <a href="/gold-price/gbp/">gold price in pounds</a> and, for 22 carat sovereigns, the <a href="/gold-price/22k/">22K gold price</a>.</p>')
+
+
+
+
 def _chat_gain(sale, cost):
     """Personal possession: no gain at £6,000 or less; from £6,000 to £15,000, the lower of the gain and 5/3 of the excess."""
     gain = sale - cost
@@ -32,10 +47,11 @@ _rows = [
     ["Gold bracelet", "£7,000", "£4,000", "£3,000", money(_chat_gain(7000, 4000), "GBP") + ": capped at 5/3 of £1,000"],
 ]
 
-guide("how-to-pay-tax-on-selling-gold-in-the-uk", "Capital gains tax on gold in the UK: what you pay", "Capital gains tax on gold UK",
-      "Capital gains tax on gold in the UK: why sovereigns and Britannias are exempt, how bars, Krugerrands and jewellery are taxed, 18% and 24% rates, reporting.",
+guide("how-to-pay-tax-on-selling-gold-in-the-uk", "Is Gold Tax Free in the UK? Capital Gains Tax on Gold", "Tax on gold UK",
+      "Is gold tax free in the UK? Sovereigns and Britannias are free of CGT, bars, Krugerrands and jewellery can be taxed at 18% or 24%, with worked examples.",
       "sell", 8, EX + f'''
-<p><strong>In the UK, gains on gold sovereigns minted in 1837 or later and on Britannia gold coins are free of capital gains tax, because HMRC treats them as sterling currency. Gains on gold bars, foreign coins such as the Krugerrand, and jewellery can be taxed at 18% or 24% once your total gains for the year pass the £3,000 annual exempt amount.</strong> Jewellery sold for £6,000 or less is covered by the personal possessions rules, but foreign gold coins are not.</p>
+<p><strong>Gold is only partly tax free in the UK. Gains on gold sovereigns minted in 1837 or later and on Britannia gold coins are free of capital gains tax, because HMRC treats them as sterling currency. Gains on gold bars, foreign coins such as the Krugerrand, and jewellery can be taxed at 18% or 24% once your total gains for the year pass the £3,000 annual exempt amount.</strong> Jewellery sold for £6,000 or less is covered by the personal possessions rules, but foreign gold coins are not. When you buy, investment gold (bars of 995 fineness or more and qualifying coins) is exempt from VAT under HMRC VAT Notice 701/21, while jewellery carries VAT.</p>
+{_uk_tax_dated()}
 <p>This page covers tax when you sell. For VAT and buying, see <a href="/guides/how-to-buy-gold-in-the-uk/">how to buy gold in the UK</a>. The figures are those published on GOV.UK for the 2026 to 2027 tax year. Confirm the current rates on GOV.UK before you report.</p>
 
 <h2>Step by step</h2>
@@ -95,14 +111,15 @@ guide("how-to-pay-tax-on-selling-gold-in-the-uk", "Capital gains tax on gold in 
 <h2>Records to keep</h2>
 <p>GOV.UK asks you to keep records of the price you paid and the price you sold for, the dates, your calculations, and any costs and reliefs you claim. For gold, that usually means the purchase invoice, the dealer's buy back statement and any fee receipts. <a href="/my-gold/">My Gold Vault</a> lets you list each piece with its weight and purity.</p>
 <p>If you inherited the gold, read <a href="/guides/how-to-value-inherited-gold/">how to value inherited gold</a> and ask HMRC or a tax adviser which value to use as your starting point. For the sale itself, see <a href="/guides/how-to-sell-gold-bars/">how to sell a gold bar</a>, <a href="/guides/how-to-sell-gold-coins/">how to sell gold coins</a> and <a href="/guides/how-to-sell-gold-safely/">how to sell gold safely</a>. Tax rules change, so confirm the current figures on GOV.UK and ask a qualified adviser about your own case.</p>''',
-      faqs=[("Do you pay capital gains tax on gold sovereigns?", "Not on sovereigns minted in 1837 or later. HMRC treats them as sterling currency, which is exempt under section 21(1)(b) of the Taxation of Chargeable Gains Act 1992. Sovereigns minted before 1837 are not legal tender and are treated as chattels."),
+      faqs=[("Is gold tax free in the UK?", "Partly. Gains on sovereigns minted in 1837 or later and on Britannia gold coins are free of capital gains tax because HMRC treats them as sterling currency. Gains on gold bars, foreign coins such as Krugerrands and jewellery sold for more than £6,000 can be taxed at 18% or 24% once your total gains for the year pass the £3,000 annual exempt amount. Investment gold is also exempt from VAT when you buy it."),
+            ("Do you pay capital gains tax on gold sovereigns?", "Not on sovereigns minted in 1837 or later. HMRC treats them as sterling currency, which is exempt under section 21(1)(b) of the Taxation of Chargeable Gains Act 1992. Sovereigns minted before 1837 are not legal tender and are treated as chattels."),
             ("Are Krugerrands free of capital gains tax in the UK?", "No. HMRC says non sterling coins such as Krugerrands are chargeable assets, and the £6,000 chattels exemption does not apply to coins that are non sterling currency."),
             ("Is gold jewellery exempt from capital gains tax?", "A piece sold for £6,000 or less has no gain to calculate. Between £6,000 and £15,000, the taxable gain is the lower of the actual gain and five thirds of the amount above £6,000. Items in a set sold to the same person share one £6,000 limit."),
             ("What rate of capital gains tax applies to gold?", "From 30 October 2024, individuals pay 18% or 24% depending on their taxable income, after the £3,000 annual exempt amount. Trustees and personal representatives pay 24%."),
             ("Do I have to report a gold sale if no tax is due?", "GOV.UK says you must report in Self Assessment if your total sale proceeds for the year were more than £50,000, even if your gains are under the £3,000 allowance.")],
       tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/gold-price/gbp/", "Gold price in pounds"), ("/my-gold/", "My Gold Vault")],
       keyfigs=[("Annual exempt amount", "£3,000"), ("CGT rates", "18% and 24%"), ("Chattels limit", "£6,000")],
-      howto=_uk_steps, date="2026-12-10", cat="howto",
+      howto=_uk_steps, date="2026-12-10", updated="2026-12-14", cat="howto",
       sources=[("GOV.UK: Capital Gains Tax rates and allowances", "https://www.gov.uk/guidance/capital-gains-tax-rates-and-allowances"),
                ("HMRC Capital Gains Manual: CG78305, foreign currency", "https://www.gov.uk/hmrc-internal-manuals/capital-gains-manual/cg78305"),
                ("GOV.UK: Capital Gains Tax on personal possessions", "https://www.gov.uk/capital-gains-tax-personal-possessions"),
