@@ -21,7 +21,7 @@ def _kk_ibja():
     if not e or "22" not in g or "24" not in g:
         return ""
     src = e.get("source_url", "")
-    cite = f' (<a href="{src}" rel="noopener" target="_blank">reported by Goodreturns</a>)' if src else ""
+    cite = f' (<a href="{src}" rel="noopener" target="_blank">source</a>)' if src else ""
     return (f'<p><strong>Latest national benchmark: the India Bullion and Jewellers Association (IBJA) rate on {when} was ₹{_kk_inr(g["22"])} per gram for 22K (916), '
             f'₹{_kk_inr(g["22"] * 10)} per 10 grams, and ₹{_kk_inr(g["24"])} per gram for 24K (999), ₹{_kk_inr(g["24"] * 10)} per 10 grams</strong>{cite}. '
             'These rates exclude 3% GST and making charges. Kolkata jewellers set their own board rates from the national market, so a shop quote can sit above or below IBJA.</p>')

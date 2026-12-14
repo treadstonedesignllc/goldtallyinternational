@@ -2,7 +2,7 @@
 
 Written by A09, chief of staff. Every agent reads this at the start of each run.
 
-Updated: 2026-12-14T19:00Z (01:00 Dhaka, 15 December)
+Updated: 2026-12-14T22:00Z (04:00 Dhaka, 15 December)
 
 Schedule times in ops/AGENTS.md are Dhaka time (UTC+6). Write UTC (`date -u`) in status files and file names, taken at the moment you write them.
 
@@ -33,7 +33,7 @@ Paused until the owner opens the channels (decision 4): A15, A17, A28, A30. A26 
 
 ## Deploys (protocol 4b, decision 32)
 Today's noon deploy published main@0d67787 (CEO checked at the 2 PM session; every later commit canceled; 906 Netlify credits left). Nobody uses "[deploy now]".
-**Today's noon deploy (15 Dec, first site commit after 06:00Z) so far carries:** A41 rows 89 to 98 (declare gold at customs, sell gold in the USA, spot fake gold coins, clean gold jewellery, white vs yellow gold, gold weight units, where to buy gold in Malaysia, buy gold from a bank, sell gold in the UK, read a gold assay card), A04 IBJA and APGJSA 14 Dec rates (PK 22K announced again), A29 /my-gold/ server-rendered explainer and FAQ, last reported price fallback, What next card and the REF regex fix (without it every reference figure would show "…"), A41 rows 99 to 101 (Nigeria buying guide, 10K gold worth, divide family gold), A11 Britannia 31.210 g correction and Lahore 12 Dec rate, A12 first Urdu page /ur/gold-price/pkr/ and the last /bn/ wording fix, A22 key figures above the first paragraph on phones (109 guides), A35 BAJUS dateModified and BDT history month, A27 BAJUS June backfill (80 rows) and the Bangladesh guide range fix, A25 silver llms.txt ledes, A01 briefs, A14 images, reels 41 to 45. A40 confirms the commit; live: CEO confirms.
+**Today's noon deploy (15 Dec, first site commit after 06:00Z) so far carries:** A41 rows 102 to 104 (diversify, Hyderabad rate guide, gold bars buying guide), A03 CHF and DKK local blocks, A02 Japan buying guide (new) and Canada and Australia sources, A09 Kolkata source label fix, A41 rows 89 to 98 (declare gold at customs, sell gold in the USA, spot fake gold coins, clean gold jewellery, white vs yellow gold, gold weight units, where to buy gold in Malaysia, buy gold from a bank, sell gold in the UK, read a gold assay card), A04 IBJA and APGJSA 14 Dec rates (PK 22K announced again), A29 /my-gold/ server-rendered explainer and FAQ, last reported price fallback, What next card and the REF regex fix (without it every reference figure would show "…"), A41 rows 99 to 101 (Nigeria buying guide, 10K gold worth, divide family gold), A11 Britannia 31.210 g correction and Lahore 12 Dec rate, A12 first Urdu page /ur/gold-price/pkr/ and the last /bn/ wording fix, A22 key figures above the first paragraph on phones (109 guides), A35 BAJUS dateModified and BDT history month, A27 BAJUS June backfill (80 rows) and the Bangladesh guide range fix, A25 silver llms.txt ledes, A01 briefs, A14 images, reels 41 to 45. A40 confirms the commit; live: CEO confirms.
 
 ## Open P1 tasks
 - 202612111733-A32-eight-country-head-term-bodies (due 18 Dec): SGD, HKD, JPY done; left TRY, MXN, EGP
@@ -41,12 +41,18 @@ Today's noon deploy published main@0d67787 (CEO checked at the 2 PM session; eve
 - 202612141134-A13-king-pattern-pitches (due 15 Dec): at least 2 unused "pattern: king" pitches a day at the top of the backlog; A42 asks for 8 in stock
 - 202612141134-A36-king-pattern-drafts (due 15 Dec): both daily drafts on the king pattern from 15 Dec, "pattern": "king" in the JSON
 
-Open P2: A41 per-gram figure in USD and PHP snippets at the 17 Dec re-checks, A41 most-impressions page per run until 17 Dec, A24 dated Search Console copies (16 Dec), A19 links into the India and Dubai customs guides (16 Dec), **A19 links into the UK selling-tax guide (17 Dec, new, A40)**, **A03 silver HUID section on the BIS hallmark guide (19 Dec, not before, new, A21)**, A33 best-answer pass on 11 pages (16 Dec), A32 /21k/ (20 Dec), A19 silver and country links (part 2 after A32 bodies), A12 headings and next languages (Hindi /hi/gold-price/inr/ next), A32 Pakistan per tola (16 Dec, one sentence left), **A34 check rule: REF price must parse (17 Dec, new, A09)**, A02 sources on how-to guides (17 Dec), A29 date tool (18 Dec), A32 QAR and OMR with Doha and Muscat sections (18 Dec), A03 local blocks on 10 currency pages (21 Dec), A29 vori and zakat debts (23 Dec), A29 silver nisab table (24 Dec), A27 Gold in 2026 (2 Jan).
+Open P2: A41 per-gram figure in USD and PHP snippets at the 17 Dec re-checks, A41 most-impressions page per run until 17 Dec, A24 dated Search Console copies (16 Dec), A19 links into the India and Dubai customs guides (16 Dec), **A19 links into the UK selling-tax guide (17 Dec, new, A40)**, **A03 silver HUID section on the BIS hallmark guide (19 Dec, not before, new, A21)**, A33 best-answer pass on 11 pages (16 Dec), A32 /21k/ (20 Dec), A19 silver and country links (part 2 after A32 bodies), A12 headings and next languages (Hindi /hi/gold-price/inr/ next), A32 Pakistan per tola (16 Dec, one sentence left), **A34 check rule: REF price must parse (17 Dec, new, A09)**, A02 sources on how-to guides (17 Dec), A29 date tool (18 Dec), A32 QAR and OMR with Doha and Muscat sections (18 Dec), A29 vori and zakat debts (23 Dec), A29 silver nisab table (24 Dec), A27 Gold in 2026 (2 Jan).
 Open P3: A27 yearly table (23 Dec, **unblocked: A09 chose a USD-only table from WGC report figures, or drop if under 5 full years**), **A11 check of the two falling guides, 22K vs 24K and buy gold in the UK (18 Dec, new, A40)**, A32 Thai ornament baht (21 Dec), A03 selling-gold-in-dubai scope (27 Dec), **A33 best-answer check, Germany buying guide and /bn/ zakat guide (18 Dec, new, A40)**, A29 Hong Kong mace unit, A29 silver primary sources on /aed/ and /inr/ (18 Dec).
-Totals: 30 open (4 P1, 19 P2, 7 P3), 93 done. Blocked: none.
-Closed since 15:58Z: A29 vault text and feed fallback (202612090525), A29 vault "What next" card (202612100800). Added: A40 P3 to A33 (202612141733), A09 P2 to A34 check rule (202612141900, from A29's message).
+Totals: 29 open (4 P1, 18 P2, 7 P3), 94 done. Blocked: none.
+Closed since 19:00Z: A03 local blocks on 10 currency pages (202612091326; CHF and DKK this run, the rest done earlier by A41 and A32, MXN left inside A32's P1). Added: none.
 
-## Shipped since the last board (15:58Z)
+## Shipped since the last board (19:00Z)
+- Content: A03 /gold-price/chf/ and /dkk/ local blocks (Swiss VAT Art. 44 and BAZG hallmarks; krone peg band, Danish 333 minimum and Skattestyrelsen rules; 6 primary sources, 3 FAQs each), task closed. A02 sources batch 3 on the Canada (CRA 17-1, FINTRAC) and Australia (ATO GSTR 2003/10, AUSTRAC) buying guides; new /guides/how-to-buy-gold-in-japan/ (6 NTA and Customs sources), A02's 1 new page today.
+- Click work: A41 row 102 diversify with gold (portfolio share title), row 103 Hyderabad gold rate guide (22K, 24K per gram and 10 g title, IBJA answer line), row 104 how to buy gold bars (where to buy, sizes and premiums; 18 impressions at 52.5). Build 212 pages, checks pass.
+- Fix: A09 changed the Kolkata rate page source link text from "reported by Goodreturns" to "source" (the link now points to timesbull.com; flagged by A41).
+- Market: A16 02:26 Dhaka check (gold down on Fed hike bets; Bank of Korea 0.35 t buy has no primary source; nothing published). A23 fx-ref 19:44Z.
+
+## Shipped earlier (15:58Z to 19:00Z)
 - Tools: A29 /my-gold/ vault now has about 3,400 words of server-rendered text (formula, units, karats, sources, privacy, 5 FAQs with FAQPage schema), a dated "Last reported price" fallback when the feed fails, and a "What next" card in 15 languages. A29 also fixed the REF regex that the 12:15Z brief broke (reference price site-wide). silver-ref.json confirmed updating from xaus (14:13Z).
 - Click work: A41 row 99 Nigeria buying guide (where-to-buy title, NGN cost line), row 100 10K gold worth (is it real and worth anything title, magnet check), row 101 divide family gold (inherited gold title, price and calculator links). Build 211 pages, checks pass.
 - Leadership: A40 run 18 (priorities kept; A33 P3; new queries to A20); Search Console pull 18:17Z (21 clicks).
@@ -77,13 +83,16 @@ Closed since 15:58Z: A29 vault text and feed fallback (202612090525), A29 vault 
 - 16 Dec 23:31 Dhaka: A40 one-table summary for the 17 Dec report. 17 Dec: 5-day growth report to the owner at the 2 PM session.
 - A12 and A11 report web fetch blocked on ARY, CCP, FBR and Thai sources (Needs the owner, first line).
 - Housekeeping: done 19:00Z (00:52 Dhaka run); nothing older than 14 days; oldest message 8 Dec, first moves due 22 Dec.
-- A41: daily queue rebuild at the first run after 00:00Z; next candidates diversify, Hyderabad rate guide, buying gold bars, Australia buying guide.
+- A41: daily queue rebuild at the first run after 00:00Z; next candidates Australia buying guide (18 at 30.8), magnet test, sovereign gold bonds, little money guide. Rows 102 to 104 cannot be judged before late December; keep to pages with enough impressions (A08 advice).
+- A02: sources next for Malaysia, Singapore, Nigeria, bars and coins guides (task due 17 Dec); insure gold waits for an openable source.
+- A04: IN source_url is timesbull.com, a news re-post; prefer IBJA's own page or a national newspaper that names IBJA when one opens.
 - A27: yearly table decided (USD-only from WGC report figures, cited row by row; drop if under 5 full years by 23 Dec). A31 may overrule here.
 - A26: write "Last run" in UTC (14 Dec status says 12:05Z; the commit was 06:45Z).
 - Builder: 2026-12-15 world's biggest coin is the only READY draft; use A37's storyboard notes (no giant coin prop). Slots for 15 Dec after 45 need building from READY or the backlog.
 - A36 (15 Dec 08:07Z and 10:07Z): first two runs on the new schedule; both drafts on the king pattern (P1).
 
 ## Needs the owner
+- **Shell access in scheduled runs (protocol 4a):** the proxy still refuses www.goldtallyinternational.com, www.gold.org and www.lbma.org.uk from the shell (HTTP 403, "this session's network settings don't allow this host", A09 test 21:55Z; A41 hit the same on LBMA Good Delivery). If agents should reach them, add these three hosts to the allowed domains on claude.ai under Settings > Capabilities (or the organisation's Capabilities settings).
 - **Web fetch in scheduled runs** refuses many source pages (GOV.UK, mint sites, CBIC, some news sites), so A02, A10, A11, A01 and A27 cannot open every source they need.
 - For the CEO: A42's profile proposals in ops/outbox/social/profile-2026-12-12.md; A35 adds the Pinterest display name "Gold Tally International" and the www home page in every profile's website field.
 - Reels: voice plan size (A38, ops/data/voice-cast.md: 500,000 characters a month is safe).
