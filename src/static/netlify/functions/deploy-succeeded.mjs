@@ -2,6 +2,8 @@
 // Naver and others; Bing's index feeds ChatGPT search and Copilot) about pages that changed today.
 const SITE = "https://www.goldtallyinternational.com";
 const KEY = "e10b2b1eec46931d0d08e2c29e04b2d0";
+// Keep in step with LIVE_PREFIXES in build/build.py.
+const LIVE = ["/gold-price/", "/silver-price/", "/gold-market-signal/", "/tools/zakat-on-gold-calculator/"];
 
 export const handler = async () => {
   try {
@@ -10,8 +12,9 @@ export const handler = async () => {
     const today = new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Dhaka" });
     const urls = new Set();
     for (const m of xml.matchAll(/<loc>([^<]+)<\/loc><lastmod>([^<]+)<\/lastmod>/g)) {
-      // lastmod changes only when a page's content changes (build/build.py), except live price pages, which change daily by design.
-      if (m[2] === today && !m[1].includes("/gold-price/") && !m[1].includes("/gold-market-signal/")) urls.add(m[1]);
+      // lastmod changes only when a page's content changes (build/build.py), except live pages (LIVE_PREFIXES in build/build.py),
+      // which change daily by design and are sent from indexnow-live.json below only when their text changed.
+      if (m[2] === today && !LIVE.some((p) => m[1].startsWith(SITE + p))) urls.add(m[1]);
     }
     // Live pages: only when their text changed today (new section, FAQ, brief), not for new figures alone.
     try {
