@@ -358,11 +358,119 @@ Builders and A36: take the highest unused pitch, mark it `USED <date> slot <N>` 
 - Visuals: a flat crushed shape that pops back up into the statue on "rebuilt"; a "RAM" label that Tally crosses out and replaces with "GOAT"; a twin statue sliding in beside it on "pair".
 - Note: say "about 4,500 years old". Name the Genesis link neutrally, no religious comment.
 
-### 45. Gold you can eat, from one city (added 2026-12-13)
-- Format: gold hidden in everyday things (food).
+### 45. One gram of gold, one square metre (added 2026-12-13, reworked 2026-12-14: the edible angle is 37.json, so this is now the craft story)
+- Format: gold in everyday craft (culture).
 - Hook: Kanazawa hammers 1 gram of gold into a whole square metre.
-- Learns: Kanazawa, on Japan's Sea of Japan coast, makes more than 98 percent of Japan's gold leaf, a craft over 400 years old. Gold is beaten tens of thousands of times to about one ten-thousandth of a millimetre. The city's damp air cuts static, which would make the leaf fly about. Its leaf covered Kinkaku-ji in Kyoto (about 200,000 sheets, 1987) and the Yomeimon Gate at Nikko (about 240,000 sheets, 2017).
-- Twist: You can eat it. Gold leaf is an approved food colouring in Japan, and Kanazawa sells soft-serve ice cream wrapped in a whole sheet of it.
-- Sources: https://gov-online.go.jp/eng/publicity/book/hlj/html/202210/202210_06_en.html ; https://visitkanazawa.jp/en/feature/detail_663.html ; https://www.japan.travel/en/japans-local-treasures/kanazawa-gold-leaf-craft/
-- Visuals: a tiny gold square stretching under a hammer to fill the screen on "square metre"; a temple roof flashing gold sheet by sheet on "200,000"; an ice cream cone getting wrapped in gold on "eat".
-- Note: share is "more than 98%" (government) or 99% (tourism sites): say "almost all". Do not repeat 09.json's 80 km wire fact. Keep apart from #29 (Kinkaku-ji rebuild): mention the pavilion in one line only.
+- Learns: Kanazawa, on Japan's Sea of Japan coast, makes almost all of Japan's gold leaf, a craft over 400 years old. Gold with a little silver and copper is rolled to about a hundredth of a millimetre, then beaten between sheets of paper, by machine at about 700 strokes a minute, in rounds of beating and rest, until it is one or two ten-thousandths of a millimetre thin. The city's damp air cuts static, which would make the leaf fly about. Its leaf covered Kinkaku-ji in Kyoto (about 200,000 sheets, 1987) and the Yomeimon Gate at Nikko (about 240,000 sheets, 2017).
+- Twist: The secret is the paper, not the hammer. Beating paper is soaked in straw-ash lye, persimmon juice and egg so it can take the blows. One Kanazawa maker says the worn-out paper from gold beating was prized by Kyoto's maiko for blotting their faces, and it now sells as oil-blotting paper.
+- Sources: https://gov-online.go.jp/eng/publicity/book/hlj/html/202210/202210_06_en.html ; https://web-japan.org/nipponia/nipponia45/en/feature/feature06.html ; https://kougeihin.jp/en/craft/1502/ ; https://enkanazawa.hakuichi.co.jp/about/history.php
+- Visuals: a tiny gold square stretching under a hammer to fill the screen on "square metre"; a paper sheet dipped in orange persimmon juice and a cracked egg on "paper"; a temple roof flashing gold sheet by sheet on "200,000".
+- Note: share is "more than 98%" (government) or "more than 99%" (Nipponia): say "almost all". The blotting-paper line comes from one maker only: say "one maker says", name no company or product on screen. The 1 gram to 1 square metre hook is from the government page (opened 13 Dec). Do not mention eating gold (37.json). Do not repeat 09.json's 80 km wire fact. Keep apart from #29 (Kinkaku-ji rebuild): mention the pavilion in one line only.
+
+### 46. The gold that hid for 25 years (added 2026-12-14)
+- Format: lost treasure (Asia).
+- Hook: Over 20,000 ancient treasures vanished in a war, then reappeared intact.
+- Learns: In 1978 a Soviet-Afghan team led by Viktor Sarianidi dug into Tillya Tepe in northern Afghanistan and found six nomad graves, a man and five women, holding more than 20,000 objects, many of gold, including hundreds of tiny gold spangles. Then war came, and the "Bactrian Hoard" disappeared.
+- Twist: A small group of museum staff had secretly locked it in safes in an underground bank vault in Kabul and sworn never to tell. In 2003 the government said it was safe; when the safes were opened in 2004 nobody had the keys, so a locksmith cut in with a circular saw. Nothing was damaged.
+- Sources: https://www.metmuseum.org/en/press-releases/afghanistans-dazzling-national-treasureshidden-for-25-yearspresented-at-metropolitan-museum-2009-exhibitions ; https://www.nationalgeographic.com/history/history-magazine/article/discoveries-bactrian-gold-afghanistan-silk-road ; https://www.smithsonianmag.com/arts-culture/lost-found-7605081/
+- Visuals: a counter racing past 20,000 as spangles rain down on "20,000"; a vault door slamming and a calendar flipping 1988 to 2003 on "vanished"; sparks from a saw cutting a safe open to gold light on "locksmith".
+- Note: the Met says a vault "within the presidential palace", NatGeo and Smithsonian say the central bank's vault: say "an underground bank vault in Kabul". NatGeo dates the move to 1988 (President Najibullah's decision), Smithsonian to after 1989: say "during the war". No politics beyond that.
+
+### 47. The red line on a test is gold (added 2026-12-14)
+- Format: gold hidden in everyday things (science).
+- Hook: The red line on a pregnancy test is made of gold.
+- Learns: Rapid "lateral flow" tests, like home pregnancy and Covid tests, carry gold nanoparticles attached to antibodies. If the target molecule is in the sample, the gold-tagged antibodies grab it and get trapped at the test line, and enough of them pile up to make a coloured line you can see. A control line catches the gold either way, to show the test worked.
+- Twist: The line is red, not gold. Gold particles about 40 nanometres across absorb green light near 520 nm, so a crowd of them looks ruby red. Bigger gold "nanoshells" look blue-grey instead.
+- Sources: https://www.sigmaaldrich.com/US/en/technical-documents/technical-article/clinical-testing-and-diagnostics-manufacturing/ivd-manufacturing/sensitivity-lateral-flow-diagnostic-assays ; https://interactive.guim.co.uk/uploader/embed/2025/03/lateral-flow-test/giv-4559EdYc0k60Yo83/
+- Visuals: a test strip with liquid creeping along it on "flows"; tiny gold balls with Y-shaped antibody arms locking onto a target and stacking up into a red stripe on "line"; a green light beam swallowed by the gold dots on "absorb".
+- Note: 18.json (Lycurgus Cup) also explains gold nanoparticles turning red: one line of callback at most, keep this about the test. No medical advice and no brand names; show a generic unbranded strip. The Sigma page is written by a nanoshell maker: use it only for the 40 nm and 520 nm figures.
+
+### 48. A gold mine four kilometres deep (added 2026-12-14)
+- Format: record (science and nature).
+- Hook: The world's deepest mine is a gold mine, four kilometres down.
+- Learns: Mponeng gold mine near Johannesburg, South Africa, is the deepest mine on Earth (Guinness: 4 km, record set 2012). Down there the rock is about 60 C and the air over 95% humid, so the mine is cooled by pumping thousands of tonnes of salty ice slurry underground every day, with giant fans spreading the cold. Miners chase a gold seam only about 75 cm (30 inches) wide.
+- Twist: Something already lived there. In the hot water deep in the mine, scientists found Desulforudis audaxviator, a bacterium that lives alone, with no sunlight, powered by energy from natural radioactivity in the rock.
+- Sources: https://www.guinnessworldrecords.com/world-records/66169-deepest-mine ; https://gizmodo.com/terrifying-facts-about-the-worlds-deepest-gold-mine-1484301368 ; https://mining.com/web/infographic-the-worlds-deepest-gold-mine/
+- Visuals: a lift cage plunging past a depth gauge to "4 km" on "deepest"; Tally sweating as a thermometer hits 60 C, then an ice slurry pipe blasts cold on "ice"; a glowing rod-shaped microbe waving from a dark puddle on "lived".
+- Note: ice figures differ (Guinness and mining.com more than 6,000 tonnes pumped; Gizmodo 6,000 tons made a day; IIR 2006: about 5,000 t a day): say "thousands of tonnes of ice a day". Guinness says 3.9 km operating depth by 2012 and 4 km for the record: say "about 4 km". Keep apart from 38.json (gold-making bacteria): this microbe does not make gold.
+
+### 49. The treasure map written on copper (added 2026-12-14)
+- Format: lost treasure (mystery).
+- Hook: An ancient copper scroll lists 64 hiding places of gold and silver.
+- Learns: In 1952, in Cave 3 at Qumran by the Dead Sea, archaeologists found the Copper Scroll, among the Dead Sea Scrolls. It is a list of 64 places where gold and silver, coins and vessels were hidden, like "a silver chest and its vessels, 17 talents" buried by stairs in a valley. It was so corroded that it could not be unrolled.
+- Twist: So in 1955 and 1956, at Manchester's College of Technology, Professor H. Wright Baker sawed it into 23 strips to read it. And nobody has ever shown that they found any of the treasure. The scroll is now in the Jordan Museum in Amman.
+- Sources: https://dornsife.usc.edu/wsrp/copper-scroll/ ; https://www.historyhit.com/the-copper-scroll-decoding-historys-most-elusive-treasure-map/ ; https://en.wikipedia.org/wiki/Copper_Scroll
+- Visuals: two green rolled-up copper tubes in a cave lit by a torch on "scroll"; a tiny saw slicing a roll into curved strips that fan out on "23 strips"; a map with 64 pins popping in and each one turning to a question mark on "never found".
+- Note: totals differ (History Hit "120 tonnes" of gold and silver is a modern reading): leave out total weight and any money value. Do not say who hid it or why (scholars disagree). A 1962 search that found nothing is only in the summarised part of Wikipedia: leave it out. Respectful tone: no tomb-raider jokes.
+
+### 50. The looters who led to a lord (added 2026-12-14)
+- Format: lost treasure (Americas).
+- Hook: Looters dug into a royal tomb. That is how archaeologists found it.
+- Learns: In February 1987 near Sipán in northern Peru, local looters tunnelling into an adobe pyramid called Huaca Rajada broke into a Moche tomb and carried off gold in rice sacks. A quarrel over the loot sent one of them to the police, who called archaeologist Walter Alva. Under police guard his team found more tombs the looters had missed, including the Lord of Sipán, about 1,700 years old, buried with 451 objects of gold, silver, copper, textile and feather.
+- Twist: Among the treasures were two necklaces of peanuts: ten in gold and ten in silver, each peanut about three times life size.
+- Sources: https://smarthistory.org/?p=45337 ; https://www.world-archaeology.com/features/tombs-of-the-lords-of-sipan/ ; https://time.com/archive/6725539/golden-wonder
+- Visuals: shovels digging at night with rice sacks bulging with gold on "looters"; a police siren light sweeping over a pyramid on "police"; giant gold peanuts stringing onto a necklace one by one on "peanuts".
+- Note: dates differ (6 February break-in per Trafficking Culture, 25 February police call per World Archaeology): say "1987". A looter was shot in a later raid: leave it out. "About 1,700 years old" (TIME) fits World Archaeology's c. AD 250.
+
+### 51. A cape beaten from one lump of gold (added 2026-12-14)
+- Format: record object (ancient Europe).
+- Hook: This golden cape was hammered from a lump the size of a ping-pong ball.
+- Learns: In 1833 workmen taking stone from a burial mound called Bryn yr Ellyllon, "Goblins' Hill", near Mold in Wales found a crushed gold cape, about 3,900 years old (about 1900 to 1600 BC). It was beaten out of a single ingot of gold into one sheet and decorated with rows of ribs and bumps, one of the finest pieces of prehistoric goldwork ever found. It weighs about 560 grams.
+- Twist: It is small enough that it may have been worn by a woman or a child. And the finders shared the pieces out among various people; the British Museum gathered most of them by 1836 and rebuilt it. Of a few hundred amber beads found on it, only one survives.
+- Sources: https://www.britishmuseum.org/collection/object/H_1883-1207-1 ; https://www.livescience.com/archaeology/mold-gold-cape-a-3-900-year-old-accessory-thats-one-of-the-finest-examples-of-prehistoric-goldwork-ever-found ; https://en.wikipedia.org/wiki/Mold_gold_cape
+- Visuals: a gold ball the size of a ping-pong ball flattening under hammer taps into a wide sheet on "single ingot"; rows of ribs and dots pressing in on "decorated"; scattered pieces flying back together like a puzzle on "rebuild".
+- Note: Amber counts differ (Wikipedia 200 to 300, Live Science "several hundred"): say "hundreds". Keep apart from 33.json (Berlin gold hat).
+
+### 52. The first gold coin was a refining trick (added 2026-12-14)
+- Format: history (money).
+- Hook: The first gold coins came from a king we still call rich.
+- Learns: In Lydia, in today's Turkey, the earliest coins were electrum, a natural mix of gold and silver found naturally in Lydia's rivers. In the middle of the 6th century BCE, King Croesus's metalworkers learned to separate electrum into pure gold and pure silver, so for the first time coins could have a fixed, known value. His gold coins carried a lion facing a bull. Archaeologists found a gold refinery by the Pactolus stream near Sardis.
+- Twist: That is where "as rich as Croesus" comes from. And it did not last: Lydia fell to Cyrus the Great of Persia in 546 BCE.
+- Sources: https://www.lbma.org.uk/wonders-of-gold/items/croesus-stater ; https://www.open.edu/openlearn/history-the-arts/history/classical-studies/rich-croesus
+- Visuals: a river sparkling with pale gold-silver grains on "electrum"; one lump splitting into a gold and a silver coin on "separate"; a lion head and a bull head stamping onto a coin face to face on "lion".
+- Note: LBMA says "first minted gold coin", OpenLearn says Croesus is "credited with" the first gold and silver coins: say "credited with". Coin weight 10.72 g (LBMA) if needed. Keep apart from 15.json (carat and Constantine's solidus) and 14.json.
+
+### 53. Spacecraft "gold foil" is mostly not gold (added 2026-12-14)
+- Format: myth buster (space).
+- Hook: That shiny gold foil on spacecraft usually is not gold.
+- Learns: Many spacecraft, from the Apollo lunar module to the Cassini probe to Saturn, are wrapped in what looks like gold foil. NASA says Cassini's blankets were up to 24 layers of materials such as aluminized Kapton, Mylar and Dacron, and the Smithsonian describes the lunar module's skin as a "gold-colored, aluminized plastic film". The blankets keep the craft from cooking in sunlight or freezing in shadow, and stop tiny meteoroids.
+- Twist: The gold colour comes from a clear amber-coloured layer lying over shiny aluminium, like tinted glass over a mirror. Real gold goes where it truly matters, such as the Webb telescope's mirrors and astronauts' visors.
+- Sources: https://science.nasa.gov/mission/cassini/thermal-blankets/ ; https://www.smithsonianmag.com/smithsonian-institution/apollo-lunar-module-gets-a-facelift-9766003/
+- Visuals: a lander covered in crinkly gold with Tally tapping it, "GOLD?" on "foil"; the foil peeling into layers, an amber sheet sliding off a silver mirror on "amber"; a sun on one side and frost on the other on "cooking".
+- Note: the Cassini page is the source for amber over aluminium; do not say what the Apollo outer layer was made of beyond the Smithsonian wording. 17.json covers Webb's gold and #20 covers visors: one line each only. Schedule #20 and #53 on different days.
+
+### 54. The golden temple whose stone a Sufi laid (added 2026-12-14)
+- Format: culture and history (South Asia).
+- Hook: The Golden Temple was not golden for its first 200 years.
+- Learns: Harmandir Sahib in Amritsar, India, was designed by Guru Arjan Dev and built in a pool, lower than the city around it as a sign of humility, with doors on all four sides open to everyone. The building was completed around 1601. Its gold came two centuries later, when Maharaja Ranjit Singh had the upper floors covered with gold in the early 1800s.
+- Twist: The foundation stone, in December 1588, was laid by a Muslim saint, the Sufi Mian Mir, invited by the Guru. Today over 100,000 people visit every day, and anyone may eat at its free community kitchen, the langar.
+- Sources: https://punjabtourism.punjab.gov.in/golden-1temple.php ; https://www.sikhiwiki.org/index.php/Harmandir_Sahib ; https://www.historyhit.com/locations/golden-temple/
+- Visuals: a plain white temple in a pool, then gold climbing up its walls on "Ranjit Singh"; four doors swinging open on "all four sides"; a foundation stone settling into place on "Mian Mir".
+- Note: dates differ (completion "three years later" per Punjab Tourism, 1601 per SikhiWiki; gilding begun 1802 per SikhiWiki, 1809 per History Hit): say "around 1600" and "the early 1800s". Leave out gold weights (750 kg is SikhiWiki only). Deep respect: no jokes, no 1984 events, Tally speaks warmly and plainly.
+
+### 55. A holy book written in gold on blue (added 2026-12-14)
+- Format: famous object (culture and art).
+- Hook: A Quran over 1,000 years old was written in gold on blue.
+- Learns: The "Blue Quran", probably made in Kairouan, Tunisia, in the 9th or 10th century, was written in gold Kufic letters on parchment dyed with indigo, with silver marks between verses. It once filled seven volumes of about 90 pages each; its pages are now scattered among museums, including the Met in New York, the Aga Khan Museum in Toronto and Louvre Abu Dhabi.
+- Twist: The letters are not gold ink. The scribe wrote each letter in a clear glue such as egg white or gum arabic, laid gold leaf over it, brushed away the extra and polished it, then outlined every letter in ink. The parchment alone took at least 300 sheep.
+- Sources: https://collections.agakhanmuseum.org/collection/artifact/two-folios-from-a-manuscript-known-as-the-blue-qur-an- ; https://www.metmuseum.org/toah/works-of-art/2004.88 ; https://louvreabudhabi.ae/en/explore/highlights-of-the-collection/page-of-the-blue-quran
+- Visuals: a deep blue page with gold letters glinting on "gold on blue"; a brush painting clear glue, a gold leaf settling and the excess brushed away on "gold leaf"; flock of sheep counting up to 300 on "300 sheep".
+- Note: origin is debated (Aga Khan Museum lists Iran, Iraq, Tunisia, Sicily, Spain; all three favour Kairouan): say "probably Tunisia". Show no readable verses; abstract gold strokes only. Respectful, no humour about the text.
+
+### 56. The biggest gold bar sat in a small town (added 2026-12-14)
+- Format: record object.
+- Hook: For 19 years, the world's biggest gold bar sat in a Japanese town.
+- Learns: In 2005 Mitsubishi Materials made a 250 kg bar of 99.99% pure gold, certified by Guinness World Records as the largest manufactured pure gold bar. It went on show at the Toi Gold Museum in the town of Toi, on Japan's Izu Peninsula, in Shizuoka Prefecture.
+- Twist: In December 2024 Guinness verified a bigger one: a 300.12 kg bar made by Emirates Minting Factory in Dubai, 50 kg heavier and about 20 times the weight of an ordinary large gold bar.
+- Sources: https://en.wikipedia.org/wiki/Toi_Gold_Museum ; https://www.guinnessworldrecords.com/news/commercial/2024/12/city-of-gold-verifies-largest-ever-bar-of-gold-thats-20-times-heavier-than-a-normal-one
+- Visuals: a huge bar sliding onto a scale that reads 250 kg on "biggest"; a calendar flipping from 2005 to 2024 on "19 years"; a second bar thumping down beside it, scale jumping to 300.12 on "bigger".
+- Note: leave out every money value (reads as a price reel). Name no shop or brand beyond the record holders Guinness names, and do not show logos. The Guinness article says "20 times the weight of an average gold bar": say "about 20 times". Keep apart from #13 (one-tonne coin).
+
+### 57. So much gold leaf the altar cracked (added 2026-12-14)
+- Format: culture (Southeast Asia).
+- Hook: Pilgrims added so much gold leaf to one Buddha, its altar cracked.
+- Learns: The Mahamuni Buddha in Mandalay, Myanmar, is a seated statue about 3.8 m tall, brought to Mandalay in 1784 by King Bodawpaya. For centuries devotees have pressed small squares of gold leaf onto it as an offering, layer on layer, until its body is coated inches deep. Its face is polished in a ceremony every morning at 4.30.
+- Twist: By 2020, reports said the statue carried about 653 kg of gold leaf, the altar had begun to crack, and experts asked whether new offerings should stop, while the face was protected with a gold mask and the body with a metal cover.
+- Sources: https://12go.asia/en/post/8787/gold-leaves-may-ruin-famous-mahamuni-buddha-in-mandalay ; https://www.lonelyplanet.com/pois/1368759 ; https://www.sacredsites.com/asia/burma/mandalay.html
+- Visuals: tiny gold squares fluttering onto a statue, layer after layer stacking up on "layer on layer"; a crack zigzagging across a stone base on "cracked"; a sunrise and a gentle cloth polishing the face on "every morning".
+- Note: thickness differs (Lonely Planet 6 inches, Sacred Sites 2 inches): say "inches deep". 653 kg is from a 2020 report citing the Myanmar Times: say "reports said". Weakest sources in this batch, so ranked last. Deep respect: no jokes. Keep apart from #1 Wat Traimit and #33 (pagoda).
