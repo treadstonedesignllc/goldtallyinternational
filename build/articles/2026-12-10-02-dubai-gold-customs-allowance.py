@@ -3,10 +3,36 @@ for _k in (24, 22, 21, 18):
     _pg = g(_k, "AED")
     _ae_rows.append([f"{_k}K", money(_pg, "AED"), f"{60000 / _pg:,.0f} g"])
 
+def _aed60k_dated(faq=False):
+    """Dated grams of gold worth AED 60,000 (A33, 14 Dec, page-one band task) from the reference spot price; plain fallback without it."""
+    from registry import REF, ref_has, ref_karat_g, money_ref
+    if not ref_has("AED"):
+        return ("The grams that add up to AED 60,000 depend on the day's price; the table below shows them at an example price, and the "
+                '<a href="/gold-price/aed/">gold rate in the UAE</a> page has today\'s rate.') if not faq else (
+                "It depends on the day's price. Divide AED 60,000 by the dirham rate per gram for your karat, shown on the live gold rate in the UAE page on this site.")
+    when = REF["updated"].strftime("%d %B %Y").lstrip("0")
+    k24, k22, k21, k18 = (60000 / (ref_karat_g(k) * _aed_rate()) for k in (24, 22, 21, 18))
+    p24 = money_ref(ref_karat_g(24), "AED", 2)
+    if faq:
+        return (f"At the last reported world price ({when}), 24K gold was worth about {p24} per gram, so AED 60,000 equals the gold in about "
+                f"{k24:,.0f} g of 24K, {k22:,.0f} g of 22K or {k18:,.0f} g of 18K. The threshold counts the value of everything you carry together, "
+                "including cash, and a shop receipt with making charges and VAT shows a higher value than the gold alone, so the weight you can carry "
+                "without declaring is usually lower.")
+    return (f"<p><strong>At the last reported world price ({when}), AED 60,000 is the gold value of about {k24:,.0f} g of 24K, {k22:,.0f} g of 22K, "
+            f"{k21:,.0f} g of 21K or {k18:,.0f} g of 18K.</strong> Cash and other valuables you carry count towards the same total, and a shop "
+            "receipt includes making charges and VAT, so the weight you can carry without declaring is usually lower.</p>")
+
+
+def _aed_rate():
+    from registry import REF_FX
+    return REF_FX["rates"]["AED"]
+
+
 guide("dubai-gold-customs-allowance", "How much gold can I take from Dubai? UAE rules", "Gold from Dubai customs",
       "How much gold you can take from Dubai: the UAE has no gold limit for travellers, but you declare gold worth over AED 60,000, then meet your home allowance.",
       "dubai", 7, EX + f'''
 <p><strong>The UAE does not set a weight limit on gold that travellers take out of the country. What it does require is a declaration: anyone leaving or entering the UAE with cash, precious metals or valuable stones worth more than AED 60,000 in total must declare them to the Federal Authority for Identity, Citizenship, Customs and Port Security (ICP).</strong> The real limit on how much gold you can take from Dubai is set by the customs rules of the country you are flying to.</p>
+{_aed60k_dated()}
 <p>This page covers the UAE side of the journey and summarises the main destination rules, with links to our detailed guides. Confirm the current rules with both customs authorities before you travel.</p>
 
 <h2>The UAE rule: declare above AED 60,000</h2>
@@ -51,13 +77,14 @@ guide("dubai-gold-customs-allowance", "How much gold can I take from Dubai? UAE 
             ("Do I need to declare gold jewellery at Dubai airport?", "The UAE rule covers precious metals and valuable stones worth more than AED 60,000. The official text does not say whether jewellery you wear counts, so declaring gold above that value through the Afseh app or the customs website removes the doubt. ICP charges no fee for declaring."),
             ("How do I declare gold in the UAE?", "Through the official customs declaration website or the Afseh app, before or during your journey, according to the UAE government portal and ICP."),
             ("Does my child have a separate AED 60,000 limit?", "No. For passengers under 18, the amount they carry is added to the limit of their parent, guardian or accompanying adult."),
-            ("How much gold can I take from Dubai to India?", "India allows 40 g of jewellery duty free for women and 20 g for other passengers who have lived abroad for more than one year. Eligible passengers can bring up to 1 kg of gold on payment of 10% basic customs duty.")],
+            ("How many grams of gold can I carry from Dubai without declaring?", _aed60k_dated(faq=True)),
+            ("How much gold can I take from Dubai to India?", "India allows 40 g of jewellery duty free for women and 20 g for other passengers who have lived abroad for more than one year. Eligible passengers can bring up to 1 kg of gold on payment of 10% basic customs duty."),
+            ("How much gold can I take from Dubai to Pakistan?", "Pakistan's Baggage Rules, 2006 allow personal jewellery in reasonable quantity duty free on the first visit of the year and set no gram or tola limit; the customs officer decides what is reasonable. Gold bars are not named in the rules, so they fall outside the duty free allowance. Declare gold on the customs declaration when you arrive."),
+            ("How much gold can I take from Dubai to Bangladesh?", "Bangladesh allows 100 g of gold jewellery duty free once a year, with no more than 12 pieces of one type, and one gold bar of up to 117 g once a year on payment of duty of Tk 5,000 per 11.664 g.")],
       tools=[("/tools/dubai-vs-home-gold-price/", "Dubai vs Home"), ("/gold-price/aed/", "Gold rate in the UAE"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator")],
       keyfigs=[("Declaration threshold", "AED 60,000"), ("UAE weight limit", "None set"), ("Gift allowance on entry", "AED 3,000")],
-      date="2026-12-10",
+      date="2026-12-10", updated="2026-12-14",
       sources=[("UAE Government portal: Customs clearance for visitors", "https://u.ae/en/information-and-services/visiting-and-exploring-the-uae/Tourist-services-and-information/Customs-clearance"),
                ("UAE Government portal: Customs rules to follow when travelling", "https://u.ae/en/information-and-services/passports-and-traveling/customs-regulations/rules-to-follow-"),
                ("ICP: travellers instructed to disclose cash amounts", "https://icp.gov.ae/en/media-center/identity-citizenship-customs-and-ports-security-instructs-travellers-to-disclose-cash-amounts"),
-               ("Dubai Customs: Passenger Customs Guide, version 6, 2025", "https://www.dubaicustoms.gov.ae/en/OpenData/Publications/PassengerCustomsGuide.pdf"),
-               ("ICP: travellers must disclose cash and valuables above AED 60,000", "https://icp.gov.ae/en/media-center/identity-citizenship-customs-and-ports-security-instructs-travellers-to-disclose-cash-amounts"),
-               ("u.ae: Customs clearance for visitors", "https://u.ae/en/information-and-services/visiting-and-exploring-the-uae/Tourist-services-and-information/Customs-clearance")])
+               ("Dubai Customs: Passenger Customs Guide, version 6, 2025", "https://www.dubaicustoms.gov.ae/en/OpenData/Publications/PassengerCustomsGuide.pdf")])

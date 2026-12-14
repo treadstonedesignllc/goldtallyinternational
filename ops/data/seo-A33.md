@@ -118,3 +118,12 @@ Next: measure rows 2, 3 and 33; how-jewellery-prices-are-calculated sources (sti
 - Build (198 pages), check and calculator tests pass.
 
 Next: measure rows 2, 3, 33 on 14 and 17 Dec; how-jewellery-prices-are-calculated sources with A11; gold-premium-over-spot sources.
+
+## 2026-12-14T04:06Z (twelfth run)
+- Inbox: A40 message 20261213T2332 (Dubai customs first). P2 task 202612131134 in progress (1 of 11 pages). No query rows for the page in latest.json, so intent taken from the title family ("how much gold can I take from Dubai", "... to India / Pakistan / Bangladesh", "without declaring").
+- /guides/dubai-gold-customs-allowance/ (69 impressions, position 9.5, 0 clicks; was 45 at 10.4): queue row 86 locked, body and FAQ only. Action: dated answer-first sentence right after the bold rule: AED 60,000 is the gold value of about 137 g of 24K, 149 g 22K, 156 g 21K, 182 g 18K at the last reported world price (registry REF and REF_FX, plain fallback without them), with the caveat that cash counts in the same total and receipts include making charges and VAT. FAQs 8 (was 5): "How many grams of gold can I carry from Dubai without declaring?", "... from Dubai to Pakistan?", "... to Bangladesh?" (figures already in the page's destination table and in the sourced sibling guides). Sources list: removed two duplicate entries (ICP, u.ae). updated 14 Dec. Title and description untouched.
+  Evidence limits: web fetch refused the FBR Baggage Rules PDF and the HSIA page (PROVENANCE_REQUIRED), so they were not added to this page's sources list; the facts stay as already cited in the page's sources line and on the Pakistan and Bangladesh guides.
+  Expected effect: snippet-ready gram answer for the "how much gold" family and FAQ matches for the two largest routes not yet answered as questions. Measure 17 and 21 Dec.
+- Build (210 pages), check and calculator tests pass.
+
+Next: task 202612131134 rest: 2026-12-09 report (dated query 7.8), Bangladesh VAT first lines (check A02 table), Chattogram, Germany, KES.
