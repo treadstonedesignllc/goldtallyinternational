@@ -227,6 +227,9 @@ CODE_TITLES = {
     "Gold price today in GBP": "Gold price today in the UK: per gram and ounce in pounds",
     "Gold price today in EUR": "Gold price today in euros: per gram and ounce",
     "Gold price today in NZD": "Gold price today in New Zealand: per gram in NZ dollars",
+    # Titles that name the page, not what people search for (A42, 14 Dec 2026); each claim is in the page's own description.
+    "Gold Facts and Figures: Units, Karats, Density, Formulas": "Gold facts: troy ounce and tola in grams, karats, density, melting point",
+    "Dubai vs home gold price": "Dubai gold price vs India, Pakistan, UK and US in your currency",
 }
 BOARD_LINES = {
     "gold-price-today": "Live gold price per gram, tola and ounce in your own currency, updated through the day.",

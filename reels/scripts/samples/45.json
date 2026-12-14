@@ -4,7 +4,7 @@
  "series_label": "Tally's gold stories",
  "slot_utc": "2026-12-15T09:00Z",
  "music": "cinematic",
- "title": "The volcano that breathes out gold",
+ "title": "The Antarctic volcano that breathes out gold",
  "lesson": "Mount Erebus on Ross Island, Antarctica, is the southernmost active volcano, 3,794 m tall, with a lava lake in its crater since 1972. In 1991 Meeker, Chuan, Kyle and Palais reported in Geophysical Research Letters that crystalline particles of elemental gold are emitted from Erebus: found in the plume near the crater, in ambient air up to 1,000 km from the volcano, and in near-surface samples. Gold may travel in the hot gas as a chloride. The gold flux from Erebus is low compared with other volcanoes.",
  "surprise": "An Antarctic volcano breathes out tiny crystals of real gold, found in the air up to 1,000 km away, and it is not even a big gold emitter compared with other volcanoes.",
  "scenes": [
@@ -206,9 +206,9 @@
   "#gold",
   "#volcano",
   "#antarctica",
-  "#science",
-  "#didyouknow",
-  "#goldfacts"
+  "#mounterebus",
+  "#geology",
+  "#science"
  ],
  "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-erebus-gold",
  "sources": [
