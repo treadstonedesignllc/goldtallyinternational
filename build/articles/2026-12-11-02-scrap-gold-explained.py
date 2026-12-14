@@ -11,10 +11,35 @@ for _n, _k, _w in _lot:
 _melt = _pure_tot * g(24)
 _lot_rows.append(["Total", "Mixed", f"{sum(w for _, _, w in _lot):g} g", f"{_pure_tot:.2f} g", money(_melt)])
 
-guide("scrap-gold-explained", "Scrap gold price: how buyers value old gold", "Scrap gold price",
-      "Scrap gold price explained: how buyers value old and broken gold by weight and karat, what refiners deduct, a mixed karat example and how to compare offers.",
+
+def _scrap_dated(kind="p"):
+    """Dated metal value per gram of scrap gold by karat at the reference spot price (A41, queue row 85).
+    Gold value only, before any buyer's deduction; empty (or a plain answer for the FAQ) without a reference price."""
+    from registry import REF, ref_has, money_ref, OZT_G
+    if not REF:
+        return "" if kind == "p" else ("Multiply the weight by the karat's purity and by today's price of one gram of pure gold. "
+                                       "A buyer then pays a share of that metal value. See the karat price pages for today's figures.")
+    when = REF["updated"].strftime("%d %B %Y").lstrip("0")
+    gr = REF["oz"] / OZT_G
+    at = f"At the last reported spot price of {money_ref(REF['oz'], 'USD')} an ounce ({when})"
+    usd = ", ".join(f"{k}K {money_ref(gr * _PUR[k], 'USD')}" for k in (9, 14, 18, 22))
+    if kind == "faq":
+        return (f"{at}, the gold in 1 gram of scrap was worth about {usd}. "
+                "That is the full metal value; a buyer pays a share of it, so ask each buyer for its percentage.")
+    gbp = ""
+    if ref_has("GBP"):
+        gbp = (f" In pounds, 9ct was {money_ref(gr * _PUR[9], 'GBP')} and 18ct {money_ref(gr * _PUR[18], 'GBP')} a gram "
+               '(<a href="/gold-price/gbp/">gold price in pounds</a>).')
+    return (f'<p>{at}, the gold in 1 gram of scrap was worth {usd}, before any buyer\'s deduction.{gbp} '
+            f'The mixed lot in the example below would hold {money_ref(_pure_tot * gr, "USD")} of gold at that price. '
+            'Prices move every day: the <a href="/gold-price/usd/">gold price in US dollars</a> page shows the live figure.</p>')
+
+
+guide("scrap-gold-explained", "Scrap Gold Price Today: How Much Is Old Gold Worth?", "Scrap gold price",
+      "Scrap gold price today: what old and broken gold is worth per gram from 9K to 22K, what buyers and refiners deduct, and how to compare offers.",
       "sell", 8, EX + f'''
 <p><strong>The scrap gold price is the value of the pure gold in your old or broken items, less what the buyer and the refiner keep. To find the metal value, multiply the weight in grams by the karat's purity and by the price of one gram of pure gold; a buyer then offers a share of that figure.</strong> How large that share is depends on the buyer, the amount you bring and how much testing and refining the lot needs, so the same 10 grams can fetch quite different offers on the same day.</p>
+{_scrap_dated()}
 <p>Run your own pieces through the <a href="/tools/gold-value-calculator/">gold value calculator</a> before you visit a buyer. It gives the full metal value at today's price, which is the number every offer should be compared with.</p>
 
 <h2>What counts as scrap gold?</h2>
@@ -60,14 +85,15 @@ guide("scrap-gold-explained", "Scrap gold price: how buyers value old gold", "Sc
 <li>Watch the item being weighed and tested, and take back anything you decide not to sell.</li>
 </ol>
 <p>For the full selling process, read <a href="/guides/how-to-sell-gold-safely/">how to sell gold safely</a> and <a href="/guides/how-to-get-the-best-price-selling-gold-jewellery/">how to get the best price for gold jewellery</a>.</p>''',
-      faqs=[("How is the scrap gold price calculated?", "Multiply the weight in grams by the karat's purity and by the price of one gram of pure gold. That is the metal value. A buyer pays a share of it to cover testing, refining and margin."),
+      faqs=[("How much is 1 gram of scrap gold worth today?", _scrap_dated("faq")),
+            ("How is the scrap gold price calculated?", "Multiply the weight in grams by the karat's purity and by the price of one gram of pure gold. That is the metal value. A buyer pays a share of it to cover testing, refining and margin."),
             ("What percentage of spot do scrap gold buyers pay?", "It varies by buyer and lot size. JCK reported in September 2026 that one adviser told jewellers to pay the public 50% to 70% of gold content. Ask each buyer for their percentage in writing."),
             ("Is broken gold worth less than whole gold?", "As scrap, no. Buyers pay on weight and purity, so a broken 18K chain is worth the same per gram of gold as an unbroken one."),
             ("Can I mix different karats when selling scrap gold?", "You can bring them together, but ask for each karat to be weighed and priced separately so higher karats are not paid at a lower rate."),
             ("Do scrap buyers take gold plated items?", "Plated items hold only a thin layer of gold over base metal, so their scrap value is small. Ask the buyer before you travel.")],
       tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/karat-purity-converter/", "Karat and Purity"), ("/gold-price/22k/", "22K gold price")],
       keyfigs=[("Jewellery share of old scrap", "over 90%"), ("Recycling Q3 2026", "314.5 t"), ("Change on a year earlier", "minus 8%")],
-      date="2026-12-11",
+      date="2026-12-11", updated="2026-12-14",
       sources=[("LBMA: Spotlight on Gold Recycling, chapter 2, profile of recycling", "https://www.lbma.org.uk/publications/spotlight-on-gold-recycling/chapter-2-profile-of-recycling"),
                ("LBMA: Spotlight on North American Gold and Silver Refining, chapter 3, recycling", "https://www.lbma.org.uk/publications/spotlight-on-north-american-gold-silver-refining/chapter-3-recycling"),
                ("World Gold Council: Gold Demand Trends Q3 2026, supply", "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026/supply"),
