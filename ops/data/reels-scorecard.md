@@ -11,6 +11,12 @@ Owner: A39, Reels Editor. Since 10 December (drafts only) every draft in reels/d
 - Use the currency symbol, not "Tk ", as a number prefix: the prefix with a space wraps onto its own line.
 - Past rates (BAJUS history) are dated in the label and the voice ("on 9 December") so a later change never makes the reel wrong.
 
+## Drafts, checked 2026-12-14T14:30Z
+
+| draft | H | S | St | C | A | total | status | notes |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-15-worlds-biggest-coin | 9 | 8 | 8 | 9 | 9 | 8.6 | READY | passes check.py (146 words, 9 scenes). Opened Guinness, Australian Geographic, CoinWeek, Perth Mint attraction page and PR Newswire 2011 after a search. Confirmed 1,012 kg, 99.99%, 80 cm, 13 cm (Guinness, CoinWeek; 12 cm elsewhere), AUD 1 million face value, Guinness 2012, bounding red kangaroo, cast and handcrafted, poured into a mould, "will likely never actually circulate". Fixed: payoff "never stamped at all" cut (CoinWeek: dies were made before the pour), now "began as a tonne of liquid gold"; twist cut to 17 words (was about 8.5 s); hook title matched to voice; scene 6 title and scene 8 trimmed; caption "on display at the Perth Mint" cut (coin tours). |
+
 ## Drafts, checked 2026-12-13T14:25Z
 
 | draft | H | S | St | C | A | total | status | notes |

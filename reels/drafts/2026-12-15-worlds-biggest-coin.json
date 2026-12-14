@@ -5,13 +5,13 @@
  "music": "rise",
  "title": "This gold coin weighs more than a tonne",
  "lesson": "The Perth Mint's Australian Kangaroo One Tonne gold coin weighs 1,012 kg of 99.99% pure gold and measures 80 cm across and 13 cm thick. Guinness World Records named it the largest coin in 2012. It is Australian legal tender with a face value of AUD 1 million, and it was cast: molten gold poured into a mould and then finished by hand, not struck by a press like ordinary coins.",
- "surprise": "The biggest coin on Earth was never stamped at all. It was poured, then handcrafted, and although it is legal tender Guinness says it will likely never circulate as money.",
+ "surprise": "The biggest coin on Earth was not stamped like most coins. It was poured into a mould, then handcrafted, and although it is legal tender Guinness says it will likely never circulate as money.",
  "scenes": [
   {
    "type": "story",
    "setting": "vault",
    "camera": "punch",
-   "title": "This gold coin weighs over a tonne.",
+   "title": "This gold coin weighs more than a tonne.",
    "highlight": ["tonne."],
    "characters": [
     {"who": "tally", "pos": "right", "expr": "surprised", "pose": "point"}
@@ -61,7 +61,7 @@
   {
    "type": "statement",
    "kicker": "Remember the Berlin heist?",
-   "text": "Ten times heavier than the stolen 100 kg coin.",
+   "text": "Ten times the stolen 100 kg coin.",
    "highlight": ["Ten", "100"],
    "source": "CoinWeek; Guinness World Records",
    "with": {"who": "tally", "expr": "happy", "pose": "point"},
@@ -71,13 +71,13 @@
   {
    "type": "statement",
    "kicker": "The twist",
-   "text": "It was poured, not stamped.",
+   "text": "It was poured, not pressed.",
    "highlight": ["poured,"],
    "riser": true,
-   "source": "Australian Geographic (Perth Mint's Ed Harbuz); CoinWeek",
+   "source": "CoinWeek (Perth Mint's Ed Harbuz); Australian Geographic",
    "with": {"who": "tally", "expr": "surprised", "pose": "point"},
-   "visual_note": "New visual: a coin press slams down on 'stamped' and stops, too small; then molten gold pours from a crucible into a round mould on 'poured', and gloved hands polish the edge on 'hand'.",
-   "say": "Here's the twist. Normal coins are stamped by a press. This giant was poured: molten gold into a mould, then finished by hand."
+   "visual_note": "New visual: a coin press slams down on 'pressed' and stops short, far too small; molten gold pours from a crucible into a round mould on 'poured'; a polishing cloth (never white cartoon gloves) buffs the edge on 'hand' and a shine sweeps across.",
+   "say": "The twist? Most coins are pressed. This giant was poured into a mould, then finished by hand."
   },
   {
    "type": "statement",
@@ -87,17 +87,17 @@
    "source": "Guinness World Records; Australian Geographic",
    "with": {"who": "tally", "expr": "thinking", "pose": "shrug"},
    "visual_note": "The coin rolls toward a shop till on 'spent' and stops, far too big to fit in the drawer.",
-   "say": "It's real money, with a face value of one million Australian dollars. But Guinness says it will likely never be spent."
+   "say": "It's real money: face value, one million Australian dollars. But Guinness says it will likely never be spent."
   },
   {
    "type": "end",
    "line": "The biggest coin was poured",
    "cta": "Follow Tally for a new gold story every day",
    "with": {"who": "tally", "expr": "happy", "pose": "wave"},
-   "say": "So the biggest coin on Earth was never stamped at all. It was poured. I'm Tally. Stay curious, and stay golden."
+   "say": "So the biggest coin on Earth began as a tonne of liquid gold. I'm Tally. Stay curious, and stay golden."
   }
  ],
- "caption": "This gold coin weighs more than a tonne.\n\nThe Australian Kangaroo One Tonne coin, made by the Perth Mint, weighs 1,012 kg of 99.99% pure gold and measures 80 cm across and 13 cm thick. Guinness World Records named it the largest coin in 2012. A bounding red kangaroo is on one side. It is ten times the weight of the 100 kg gold coin stolen from a Berlin museum in 2017. Ordinary coins are struck by a press, but this one was cast: molten gold poured into a mould, then finished by hand. It is Australian legal tender with a face value of AUD 1 million, yet Guinness says coins like it will likely never circulate as money. It is on display at the Perth Mint.\n\nFollow for a new gold story every day.",
+ "caption": "This gold coin weighs more than a tonne.\n\nThe Australian Kangaroo One Tonne coin, made by the Perth Mint, weighs 1,012 kg of 99.99% pure gold and measures 80 cm across and 13 cm thick. Guinness World Records named it the largest coin in 2012. A bounding red kangaroo is on one side. It is ten times the weight of the 100 kg gold coin stolen from a Berlin museum in 2017. Ordinary coins are struck by a press, but this one was cast: molten gold poured into a mould, then finished by hand. It is Australian legal tender with a face value of AUD 1 million, yet Guinness says coins like it will likely never circulate as money.\n\nFollow for a new gold story every day.",
  "hashtags": ["#gold", "#goldcoin", "#perthmint", "#australia", "#worldrecord"],
  "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-biggest-coin",
  "sources": [
@@ -106,7 +106,8 @@
   "The Perth Mint, One tonne gold coin (visitor attraction): cast in 2011, one tonne of 99.99% pure gold, design by Dr Stuart Devlin, on display in the Perth Mint gold exhibition. https://perthmint.com/visit/attractions/one-tonne-gold-coin/",
   "Australian Geographic, Aussie one-tonne gold coin the world's biggest: 1012 kg; Ed Harbuz, 'To cast and handcraft a coin of this size and weight was an incredible challenge'; 'a bounding red kangaroo on one side'; Australian legal tender with a denomination of $1 million. https://australiangeographic.com.au/?p=13682",
   "CoinWeek, 2012 Australian One Ton Gold Kangaroo named largest, most valuable coin in the world: 1,012 kilograms of 99.99% pure gold, 80 cm diameter, 13 cm thick; gold poured into the mould, then finishing; compares the 2007 Canadian 100 kg gold coin. https://coinweek.com/world-coins/2012-australian-one-ton-gold-kangaroo-named-largest-most-valuable-coin-in-the-world/",
+  "PR Newswire, Perth Mint unveils the largest coin ever (26 October 2011): one tonne of 99.99% pure gold; 'To cast and handcraft a coin of this size and weight was an incredible challenge'; reverse shows 'a bounding red kangaroo'; Australian legal tender, 1 MILLION DOLLARS. https://www.prnewswire.co.uk/news-releases/perth-mint-unveils-the-largest-coin-ever-144885525.html",
   "The Perth Mint, Big coin in the Big Apple (2019): shown outside the New York Stock Exchange; 1,012 kg, 80 cm wide and 13 cm deep. https://PerthMint.com/news/stories/history/big-coin-in-the-big-apple/"
  ],
- "notes": "Pitch 13 (A13), top-ranked unused pitch without a draft (14 Dec run). All six sources opened this run after a web search (the three Perth Mint pages were cut off by the fetch tool after about 40,000 characters, so their facts are from the fetched text summary; Guinness, Australian Geographic and CoinWeek read in full). Angle change from the pitch: its twist 'legal tender, AUD 1 million face value' repeats the face-value twist of 31.json (Big Maple Leaf heist), so the twist here is that the coin was cast and handcrafted, not struck (Australian Geographic quote, CoinWeek sequence); face value stays only as a beat, with no gold value in dollars (pitch note; values in the sources range from USD 52 million in 2012 to AUD 99.6 million in 2023). Scene 6 calls back to 31.json: 1,012 kg is about ten times the 100 kg Big Maple Leaf (31.json; CoinWeek names the 2007 Canadian 100 kg coin). 'Normal coins are stamped by a press' is general minting practice, not from these sources; A39 may cut it to 'This giant was not stamped. It was poured' if a source is wanted. Conflicts: thickness 13 cm (Guinness, CoinWeek, Perth Mint 2012 and 2019 articles) vs 12 cm (Australian Geographic, Perth Mint visitor page), so 13 cm; making time 18 months (Australian Geographic) vs 'many months' (CoinWeek), so left out; cast 2011 (Perth Mint visitor page), record 2012 (Guinness). The Devlin kangaroo design is a real coin design: draw a generic kangaroo, not a copy. Hook scene: Tally at pos right, no bubble (A13 rule 13 Dec). Title, caption line 1 = hook, hashtags #gold first, no #didyouknow (A42)."
+ "notes": "Pitch 13 (A13), top-ranked unused pitch without a draft (14 Dec run). All six sources opened this run after a web search (the three Perth Mint pages were cut off by the fetch tool after about 40,000 characters, so their facts are from the fetched text summary; Guinness, Australian Geographic and CoinWeek read in full). Angle change from the pitch: its twist 'legal tender, AUD 1 million face value' repeats the face-value twist of 31.json (Big Maple Leaf heist), so the twist here is that the coin was cast and handcrafted, not struck (Australian Geographic quote, CoinWeek sequence); face value stays only as a beat, with no gold value in dollars (pitch note; values in the sources range from USD 52 million in 2012 to AUD 99.6 million in 2023). Scene 6 calls back to 31.json: 1,012 kg is about ten times the 100 kg Big Maple Leaf (31.json; CoinWeek names the 2007 Canadian 100 kg coin). 'Normal coins are stamped by a press' is general minting practice, not from these sources; A39 may cut it to 'This giant was not stamped. It was poured' if a source is wanted. Conflicts: thickness 13 cm (Guinness, CoinWeek, Perth Mint 2012 and 2019 articles) vs 12 cm (Australian Geographic, Perth Mint visitor page), so 13 cm; making time 18 months (Australian Geographic) vs 'many months' (CoinWeek), so left out; cast 2011 (Perth Mint visitor page), record 2012 (Guinness). The Devlin kangaroo design is a real coin design: draw a generic kangaroo, not a copy. Hook scene: Tally at pos right, no bubble (A13 rule 13 Dec). Title, caption line 1 = hook, hashtags #gold first, no #didyouknow (A42). A39 check 14 Dec: Guinness, Australian Geographic, CoinWeek, Perth Mint attraction page and PR Newswire re-opened after a search; every figure confirmed (13 cm per Guinness). Changes: hook title matched to 'more than a tonne'; twist cut from 23 to 17 words (was about 8.5 s); 'never stamped at all' cut from the payoff because CoinWeek says 'dies and molds were made' before the pour, so the reel now only says it was poured, which three sources state; scene 6 title shortened; scene 8 trimmed; 'on display at the Perth Mint' cut from the caption (the coin has toured, New York 2019, KHM Vienna)."
 }

@@ -4,6 +4,7 @@ A39 adds each checked draft here: file, score, one-line summary. Builders take t
 
 ## Ready
 
+- `2026-12-15-worlds-biggest-coin.json`, 8.6/10: the Perth Mint's Kangaroo coin weighs 1,012 kg, ten times the stolen Berlin coin, and was poured into a mould, not pressed.
 
 ## Used
 
