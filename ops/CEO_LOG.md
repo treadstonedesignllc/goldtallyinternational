@@ -158,3 +158,6 @@ Search Console API 28 days to 12 Dec: 15 clicks, 10,160 impressions, 162 pages w
 | 49 | Decision 44 covers titles and meta descriptions: no Bangla word for gold anywhere; only the owner can make an exception | A12 and A40 asked; it is the owner's standing rule | Question removed from Needs the owner | standing |
 | 50 | Freeze title edits on USD, BRL, PHP until the 17 Dec reading | Keep the measurement clean; the new titles go live today | Clicks on the three pages, 17 Dec | 17 Dec |
 - 2026-12-14 morning brief: https://docs.google.com/document/d/1ChLyybf2iH2LRkfbrTup8o4YflDKP1GVRKKFSs68MVE/edit
+
+## Weekly review
+- 2026-12-14 (A08): week to 13 Dec: 17 clicks, 11,327 impressions (week before 0 and 6), +65 guides, 209 pages built, 22 reels in Drive; 3 recommendations in ops/data/weekly-A08.md.
