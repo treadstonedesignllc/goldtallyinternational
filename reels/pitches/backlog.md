@@ -118,14 +118,15 @@ Builders and A36: take the highest unused pitch, mark it `USED <date> slot <N>` 
 - Sources: https://www.bipm.org/documents/20126/41773843/Guide_ITS-90_2_5_RTFixedPoints_2018.pdf ; https://www.nist.gov/publications/four-zone-furnace-realization-silver-and-gold-freezing-points
 - Visuals: a thermometer rising with gold, silver and copper markers; molten gold freezing into a ring of crystals on "freezing point"; two thermometers on opposite sides of a globe flashing the same number.
 
-### 16. Ancient Etruscan gold teeth (added 2026-12-11)
+### 16. Ancient Etruscan gold teeth (added 2026-12-11) USED 2026-12-14 slot 5 (43.json)
 - Hook: People wore gold false teeth 2,700 years ago.
 - Learns: From about 700 BCE the Etruscans of Italy made dental bridges: replacement teeth, from people or animals such as oxen, held in place with bands of gold.
 - Twist: Some of those replacement teeth came from oxen, and only the wealthy could afford them.
 - Sources: https://collection.sciencemuseumgroup.org.uk/objects/co87800/copy-of-an-etruscan-denture-europe-1901-1930-dental-bridge ; https://exhibits.library.utoronto.ca/exhibits/show/history-dentures/dental-prosthesis-during-class/the-etruscans
 - Visuals: a gold band wrapping around a row of teeth; an ox blinking on "oxen"; a map of Italy with "700 BCE" marker.
 
-### 17. The bank that owns two bars (added 2026-12-11) USED 2026-12-14 slot 5 (43.json)
+### 17. The bank that owns two bars (added 2026-12-11)
+- Note (2026-12-14 slot 5): claimed then dropped; its twist "the Bank owns only two bars" repeats 27.json "the Fed owns none of it". Sources check out (BoE gold page and explainer, LBMA) if a later run finds a fresh angle.
 - Hook: The Bank of England guards 400,000 gold bars but owns two.
 - Learns: About 400,000 bars sit in nine vaults under London, held for the UK government, other central banks and some firms. It is the second-largest gold store in the world after the New York Fed. Bars rest on pallets of 80, about a tonne each.
 - Twist: The Bank itself owns only two bars, and both are in its museum.
