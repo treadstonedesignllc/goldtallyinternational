@@ -469,7 +469,16 @@ def _national_block(slug):
               f"<p>At the IBJA 916 rate of ₹{_inr(g['22'])} per gram, 10 g of 22K gold is worth ₹{_inr(gold)}. With an example making charge of 10%, ₹{_inr(mk)}, "
               f"and 3% GST on the gold and the making charge together, ₹{_inr(gst)}, the bill comes to ₹{_inr(gold + mk + gst)}. "
               "A jeweller's own board rate may sit above IBJA's, so ask which rate the bill uses.</p>")
-    elif slug == "pkr" and "22" in g:
+    calc = ""
+    if slug == "pkr" and "24" in g:
+        # Karats the association does not always announce, worked from its 24K rate and labelled (A32, 14 Dec, task 202612111600)
+        ks = [(k, f) for k, f in (("22", 22 / 24), ("21", 0.875), ("18", 0.75)) if k not in g]
+        if ks:
+            crow = "".join(f'<tr><th scope="row">{k}K</th><td>{_money(sym, g["24"] * f)}</td><td>{_money(sym, g["24"] * f * 11.6638)}</td><td>{_money(sym, g["24"] * f * 10)}</td></tr>' for k, f in ks)
+            calc = (f"<h3>Other karats per tola, calculated from the {when} 24K rate</h3>"
+                   f"<p>These figures are not announced rates: each is the association's 24K rate multiplied by the karat's gold share (22K 22/24, 21K 0.875, 18K 0.75). Jewellers may quote a little differently, so ask for the shop's own rate for the karat you buy.</p>"
+                   f'<div class="tbl-wrap"><table class="tbl"><caption>Calculated sarafa rates by karat, {when}</caption><thead><tr><th scope="col">Karat</th><th scope="col">Per gram</th><th scope="col">Per tola</th><th scope="col">Per 10 grams</th></tr></thead><tbody>{crow}</tbody></table></div>')
+    if slug == "pkr" and "22" in g:
         t = g["22"] * 11.6638
         ex = ("<h2>Worked example: one tola of 22K jewellery</h2>"
               f"<p>One tola is 11.6638 g. At the 22K rate of Rs {g['22']:,} per gram, one tola of 22K gold is worth Rs {t:,.0f} before making charges. "
@@ -484,7 +493,7 @@ def _national_block(slug):
     return (f'<h2 id="{"ibja-rate" if slug == "inr" else "national-rate"}">{cfg["head"]}</h2>'
             f'<p>Rates for {when}. {cfg["basis"]} Source: <a href="{src}" rel="noopener" target="_blank">{body}</a>.</p>'
             f'<div class="tbl-wrap"><table class="tbl"><caption>{cfg["short"]} gold rates, {when}</caption><thead><tr><th scope="col">Grade</th><th scope="col">Per gram</th><th scope="col">{ulab}</th></tr></thead><tbody>{rows}</tbody></table></div>'
-            f'<p>This is a dated record, not a live price. A newer rate may have been announced since {when}.</p>{ex}')
+            f'<p>This is a dated record, not a live price. A newer rate may have been announced since {when}.</p>{calc}{ex}')
 
 
 _TR_COINS = [("Çeyrek (quarter)", 1.804, 1.754), ("Yarım (half)", 3.608, 3.508), ("Birlik (tam, Ata)", 7.216, 7.016),
@@ -755,6 +764,25 @@ def _hkd_block():
             f'<p>For other units, see <a href="/guides/gold-weight-units-around-the-world/">gold weight units around the world</a>. For prices in mainland China, where the market tael is 50 g and gold is quoted per gram, see the <a href="/gold-price/cny/">gold price in China today</a>, and for pure gold in every currency, the <a href="/gold-price/24k/">24K gold price</a>.</p>')
 
 
+def _jpy_block():
+    """How Japanese dealers and buyers price gold: tax-inclusive per gram boards, buy and sell gap, the 2 million yen payment record (A32, 14 Dec, task 202612111733)."""
+    from registry import ref_has, ref_karat_g, money_ref
+    ks = [(24, "K24, 999.9"), (22, "K22"), (18, "K18, 750"), (14, "K14, 585")]
+    pre = ref_has("JPY")
+    rows = "".join(f'<tr><th scope="row">{k}K <small>{m}</small></th><td>{money_ref(ref_karat_g(k), "JPY", 0) if pre else "…"}</td><td>{money_ref(ref_karat_g(k) * 1.1, "JPY", 0) if pre else "…"}</td></tr>' for k, m in ks)
+    ex_sell, ex_buy = 23482, 23126
+    return (f'<h2 id="jpy-shop-pricing">How Japanese dealers and gold buyers price gold</h2>'
+            f'<p>Japanese bullion dealers post two prices per gram each business day: a retail price (小売価格, what you pay) and a buying price (買取価格, what they pay you), both including the 10% consumption tax. Most shops and gold buyers take these posted prices as their base; one large chain told Business Insider Japan that it uses the Tanaka Kikinzoku price, which is updated basically once a day at 9:30 in the morning (<a href="https://www.businessinsider.jp/article/2603-5-key-points-to-remember-when-buying-and-selling-physical-gold" rel="noopener" target="_blank">Business Insider Japan, 10 March 2026</a>). Jewellery is bought back on its gold content: the weight times the posted price for its karat (K18, K14 and so on), less the buyer&apos;s margin.</p>'
+            f'<p>The table below turns the spot price into the same form as a Japanese price board: the gold value per gram before tax, and with the 10% consumption tax added.</p>'
+            f'<div class="tbl-wrap"><table class="tbl"><caption>Gold value per gram in yen, before and with 10% consumption tax (spot-based)</caption><thead><tr><th scope="col">Karat</th><th scope="col">Per gram before tax</th><th scope="col">Per gram with 10% tax</th></tr></thead><tbody>{rows}</tbody></table></div>'
+            f'<p><strong>The gap between buying and selling.</strong> On 2 October 2026 at 9:30, Tanaka Kikinzoku&apos;s retail price for gold was ¥{ex_sell:,} per gram and its buying price ¥{ex_buy:,}, both tax included: a gap of ¥{ex_sell - ex_buy:,}, about {(ex_sell - ex_buy) / ex_sell * 100:.1f}% of the retail price. The same report gave a gap of about 9.2% on a 1 oz Maple Leaf coin, and said the posted prices leave out trading and other fees, which depend on the bar size and product (<a href="https://limo.media/articles/-/140876" rel="noopener" target="_blank">LIMO, 7 October 2026</a>). These are past figures, shown only to explain the gap; ask your dealer for both of today&apos;s prices.</p>'
+            f'<p><strong>Sales over 2 million yen are reported.</strong> Since 1 January 2012, a business that buys gold or platinum bullion or coins (金地金等) in Japan and pays more than ¥2,000,000 for them must file a payment record (支払調書) with the tax office (<a href="https://www.nta.go.jp/information/release/kokuzeicho/2015/shotoku_shohi/sanko04_05.htm" rel="noopener" target="_blank">National Tax Agency</a>), so the shop asks for your name, address and identity documents. The same page says gains on selling bullion and coins are, in principle, taxed as capital gains (譲渡所得) together with other income. LIMO adds that these gains get a special deduction of up to ¥500,000 a year and that only half the gain is taxed after more than five years of ownership. Rules depend on your situation, so confirm with the National Tax Agency or a tax accountant.</p>'
+            f'<ul><li><strong>Ask whether the quote includes the 10% consumption tax</strong>, then compare it with the matching column above.</li>'
+            f'<li><strong>Ask for the bar or coin fee separately.</strong> Small bars and coins carry fees or premiums on top of the gram price.</li>'
+            f'<li><strong>Read the mark.</strong> K18 is 75% gold and K24 nearly pure; see <a href="/guides/gold-hallmarks-explained/">gold hallmarks explained</a>.</li>'
+            f'<li><strong>Ask for the buying price on the same day</strong> before you sell, and compare more than one buyer; <a href="/guides/how-to-get-the-best-price-selling-gold-jewellery/">how to get the best price selling gold jewellery</a> shows the steps.</li></ul>')
+
+
 def _sar_block():
     """Dated riyal figures per gram by karat and a worked Saudi jewellery bill, from the reference price (A41, 11 Dec, queue row 19)."""
     if not ref_has("SAR"):
@@ -830,7 +858,7 @@ def _bdt_today():
     return vori, g, f"{d.day} {d.strftime('%B %Y')}", prev
 
 
-EXTRA = {"usd": _usd_block, "bdt": _bajus_block, "inr": lambda: _national_block("inr"), "pkr": lambda: _national_block("pkr"), "aed": lambda: _national_block("aed"), "try": _try_block, "cad": _cad_block, "aud": _aud_block, "sgd": _sgd_block, "myr": _myr_block, "egp": _egp_block, "ngn": _ngn_block, "php": _php_block, "idr": _idr_block, "lkr": _lkr_block, "hkd": _hkd_block, "sar": _sar_block, "thb": _thb_block}
+EXTRA = {"usd": _usd_block, "bdt": _bajus_block, "inr": lambda: _national_block("inr"), "pkr": lambda: _national_block("pkr"), "aed": lambda: _national_block("aed"), "try": _try_block, "cad": _cad_block, "aud": _aud_block, "sgd": _sgd_block, "myr": _myr_block, "egp": _egp_block, "ngn": _ngn_block, "php": _php_block, "idr": _idr_block, "lkr": _lkr_block, "hkd": _hkd_block, "sar": _sar_block, "thb": _thb_block, "jpy": _jpy_block}
 
 
 UNITS = {"bdt": "gram and vori", "inr": "gram and 10 grams", "pkr": "tola and 10 grams", "npr": "tola and 10 grams",
@@ -978,20 +1006,26 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
                      "For 22K in other currencies, see the <a href='/gold-price/22k/'>22K gold price</a>.")] + [f for f in faqs if f[0] != "What is the BAJUS gold price today?"]
             fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     if slug == "pkr":
-        # Answer-first dated sarafa lede for "gold rate in Pakistan today" and "tola rate" (A41, 11 Dec, queue row 18)
+        # Answer-first dated sarafa lede for "gold rate in Pakistan today" and "tola rate" (A41, 11 Dec, queue row 18).
+        # A32, 14 Dec (task 202612111600): works when only the 24K rate is stored; 22K is then calculated at 22/24 and labelled so.
         e, when = national_rate("pkr")
         g = (e or {}).get("gold", {})
-        if "24" in g and "22" in g:
+        if "24" in g:
             m = lambda v: _money("Rs", v)
-            lede = (f"<strong>Gold rate in Pakistan today: the latest All Pakistan Sarafa Gems and Jewellers Association rate, for {when}, is {m(g['24'])} per gram of 24K gold "
-                    f"and {m(g['22'])} per gram of 22K, about {m(g['24'] * 11.6638)} and {m(g['22'] * 11.6638)} per tola, before making charges and the 3% sales tax on jewellery.</strong> "
-                    "The <a href='#national-rate'>rate table</a> shows both per gram and per tola. 22K is the 916 grade (<a href='/guides/what-is-916-gold/'>what 916 gold means</a>); "
-                    "for 21K, priced at 87.5% of the 24K rate, see the <a href='/gold-price/21k/'>21K gold price</a>. The board below shows the live world price in rupees, which leaves out local premiums, so it differs from the sarafa rate.")
+            T = 11.6638
+            g22 = g.get("22") or g["24"] * 22 / 24
+            c22 = "" if "22" in g else " (calculated from the 24K rate)"
+            lede = (f"<strong>Gold rate in Pakistan today: the latest All Pakistan Sarafa Gems and Jewellers Association rate, for {when}, is about {m(g['24'] * T)} per tola of 24K gold ({m(g['24'])} per gram), "
+                    f"and 22K works out to about {m(g22 * T)} per tola{c22}, before making charges and the 3% sales tax on jewellery.</strong> "
+                    f"At the same rate, 21K is about {m(g['24'] * 0.875 * T)} and 18K about {m(g['24'] * 0.75 * T)} per tola, calculated from the 24K rate. "
+                    "The <a href='#national-rate'>rate table</a> shows every karat per gram, per tola and per 10 grams. 22K is the 916 grade (<a href='/guides/what-is-916-gold/'>what 916 gold means</a>). "
+                    "The board below shows the live world price in rupees, which leaves out local premiums, so it differs from the sarafa rate.")
             faqs = [("What is the gold rate per tola in Pakistan today?",
-                     f"The latest All Pakistan Sarafa Gems and Jewellers Association rate, for {when}, works out to about {m(g['24'] * 11.6638)} per tola of 24K gold and {m(g['22'] * 11.6638)} per tola of 22K, "
-                     f"from {m(g['24'])} and {m(g['22'])} per gram. The association announces new rates on most trading days, so confirm the current figure with your jeweller or a national newspaper."),
+                     f"The latest All Pakistan Sarafa Gems and Jewellers Association rate, for {when}, works out to about {m(g['24'] * T)} per tola of 24K gold ({m(g['24'])} per gram) and {m(g22 * T)} per tola of 22K{c22}. "
+                     f"21K is about {m(g['24'] * 0.875 * T)} and 18K about {m(g['24'] * 0.75 * T)} per tola, calculated at 87.5% and 75% of the 24K rate. "
+                     "The association announces new rates on most trading days, so confirm the current figure with your jeweller or a national newspaper."),
                     ("What is the 10 gram gold rate in Pakistan?",
-                     f"At the {when} sarafa rate, 10 grams of 24K gold is {m(g['24'] * 10)} and 10 grams of 22K is {m(g['22'] * 10)}, before making charges and the 3% sales tax on locally made jewellery.")] + [f for f in faqs if f[0] != "What is the gold rate per tola in Pakistan today?"]
+                     f"At the {when} sarafa rate, 10 grams of 24K gold is {m(g['24'] * 10)} and 10 grams of 22K is about {m(g22 * 10)}{c22}, before making charges and the 3% sales tax on locally made jewellery.")] + [f for f in faqs if f[0] != "What is the gold rate per tola in Pakistan today?"]
             fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     if slug == "sar" and ref_has("SAR"):
         # Answer-first dated lede for "gold price in Saudi Arabia today" and 21K per gram (A41, 11 Dec, queue row 19)
@@ -1105,7 +1139,11 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
                  "The board on this page shows the live figure."),
                 ("Does the gold price in Japan include consumption tax?",
                  f"Retail prices from Japanese dealers usually include the 10% consumption tax. The figures on this page are before tax, so multiply by 1.1 to compare: at the last reported price ({d}), "
-                 f"24K was {m(ref_karat_g(24))} per gram before tax and about {m(ref_karat_g(24) * 1.1)} with it.")] + faqs
+                 f"24K was {m(ref_karat_g(24))} per gram before tax and about {m(ref_karat_g(24) * 1.1)} with it."),
+                ("How big is the gap between buying and selling gold in Japan?",
+                 "Dealers post a retail and a buying price per gram each day. On 2 October 2026 Tanaka Kikinzoku's were ¥23,482 and ¥23,126 per gram, tax included, a gap of about 1.5%; coins and small bars cost more in fees and premiums (LIMO, 7 October 2026). Ask for both prices on the day you deal."),
+                ("Do I need ID to sell gold in Japan?",
+                 "Expect to show it. A business that pays more than ¥2,000,000 for gold bullion or coins must file a payment record with the tax office (National Tax Agency), so it records your name, address and identity for such sales.")] + faqs
         fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     if slug == "aud" and ref_has("AUD"):
         # Answer-first dated lede for "gold price today in Australia" and per gram by karat (A41, 12 Dec, most-impressions page, queue row 51)
