@@ -12,11 +12,11 @@ _gbp = g(24, "GBP")
 _fin = [("375 (9 carat)", 0.375), ("585 (14 carat)", 0.585), ("750 (18 carat)", 0.750), ("916 (22 carat)", 0.916), ("990", 0.990), ("999 (24 carat)", 0.999)]
 _rows = [[a, f"{f * 100:.1f}%", money(_gbp * f, "GBP"), money(_gbp * f * 10, "GBP")] for a, f in _fin]
 
-guide("how-to-sell-gold-in-the-uk", "How to sell gold in the UK: prices, buyers and rules", "Sell gold in the UK",
-      "How to sell gold in the UK: hallmarks and carats, working out melt value, comparing buyers, cash and ID rules for dealers, receipts and capital gains tax.",
+guide("how-to-sell-gold-in-the-uk", "How to Sell Gold in the UK: Where to Sell, Cash, ID, Tax", "Sell gold in the UK",
+      "Where to sell gold in the UK for a fair price: read the hallmark, work out the melt value, compare buyers, and know the cash, ID and tax rules.",
       "sell", 8, EX + f'''
 <p><strong>To sell gold in the UK, identify the hallmark, weigh each piece in grams, and work out its gold value from today's price before you ask for offers. Then compare quotes from several buyers as a percentage of that value.</strong> In a Trading Standards test, a postal buyer offered £5.31 for a bracelet that local shops offered £40 to £60 for, so the gap between buyers can be large.</p>
-<p>This guide covers the selling process. For tax on the sale, see <a href="/guides/how-to-pay-tax-on-selling-gold-in-the-uk/">capital gains tax on gold in the UK</a>.</p>
+<p>This guide covers the selling process. For tax on the sale, see <a href="/guides/how-to-pay-tax-on-selling-gold-in-the-uk/">capital gains tax on gold in the UK</a>. If you are buying instead, see <a href="/guides/how-to-buy-gold-in-the-uk/">how to buy gold in the UK</a>.</p>
 
 <h2>Step by step</h2>
 <ol>{"".join(f"<li><strong>{a}.</strong> {b}</li>" for a, b in _uks_steps)}</ol>
@@ -37,7 +37,7 @@ guide("how-to-sell-gold-in-the-uk", "How to sell gold in the UK: prices, buyers 
     ["Postal buyers", "You post the gold and receive an offer after it is weighed and tested", "Fees, postage cost, insurance and how to get your gold back if you refuse"],
     ["Auction houses and second hand dealers", "A sale price for the piece as jewellery, less commission", "Commission and the time to sale"],
 ], "Ways to sell gold in the UK and what to check")}
-<p>East Midlands Trading Standards, in its leaflet on buying and selling gold, advises getting several quotes or checking the gold price first, weighing your gold yourself before selling, photographing items before posting them, and checking for fees. It notes that some buyers do not state a price per gram, and that second hand outlets or auctions may pay more for some pieces. For coins and bars, see <a href="/guides/how-to-sell-gold-coins/">how to sell gold coins</a> and <a href="/guides/how-to-sell-gold-bars/">how to sell a gold bar</a>.</p>
+<p>East Midlands Trading Standards, in its leaflet on buying and selling gold, advises getting several quotes or checking the gold price first, weighing your gold yourself before selling, photographing items before posting them, and checking for fees. It notes that some buyers do not state a price per gram, and that second hand outlets or auctions may pay more for some pieces. Broken or unwanted jewellery sold for its metal is priced on gold content alone, as <a href="/guides/scrap-gold-explained/">scrap gold explained</a> sets out. For coins and bars, see <a href="/guides/how-to-sell-gold-coins/">how to sell gold coins</a> and <a href="/guides/how-to-sell-gold-bars/">how to sell a gold bar</a>.</p>
 
 <h2>Can you be paid in cash?</h2>
 <p>The cash ban for scrap metal does not cover gold. Section 21 of the Scrap Metal Dealers Act 2013 says gold, silver and any alloy with 2% or more by weight of gold or silver are not scrap metal, so the Act's rules do not apply to selling gold jewellery.</p>
@@ -49,13 +49,14 @@ guide("how-to-sell-gold-in-the-uk", "How to sell gold in the UK: prices, buyers 
 <h2>Get a proper receipt</h2>
 <p>A receipt should list each item, its weight, its carat, the price per gram and the total paid. It is your proof of the sale if a postal buyer's weight differs from yours, and it is part of the records HMRC asks you to keep if capital gains tax applies. HMRC treats sovereigns minted in 1837 or later and Britannia gold coins as sterling currency, so gains on them are exempt. Gains on bars, foreign coins and some jewellery can be taxable. The tax guide linked above sets out the rules, and <a href="/my-gold/">My Gold Vault</a> keeps a list of your pieces with weights and carats. If you are being pressured to sell quickly, read <a href="/guides/how-to-sell-gold-safely/">how to sell gold safely</a> first.</p>''',
       faqs=[("Where can I sell gold in the UK?", "Jewellers, pawnbrokers, bullion dealers, postal buyers and auction houses all buy gold. Offers vary widely, so get several quotes and compare each as a share of the gold value worked out from weight, carat and today's price."),
+            ("Are postal gold buyers safe to use?", "Offers from postal buyers vary widely. In a Trading Standards test, a postal buyer offered £5.31 for a bracelet that local shops offered £40 to £60 for. Weigh and photograph your items before posting, and check the fees, insurance and how you get your gold back if you refuse the offer."),
             ("How much is 9 carat gold worth per gram?", "9 carat gold is 37.5% pure, so its gold value per gram is 0.375 times the price of a gram of pure gold. Buyers usually pay less than this gold value."),
             ("Can I sell gold for cash in the UK?", "Yes. The Scrap Metal Dealers Act cash ban does not cover gold. A business making or receiving cash payments of £10,000 or more must be registered with HMRC as a high value dealer and must check your identity."),
             ("Do I need ID to sell gold in the UK?", "Dealers must verify identity on transactions of £10,000 or more and whenever money laundering is suspected. Ask the buyer in advance which documents it accepts."),
             ("Do I pay tax when I sell gold in the UK?", "Gains on sovereigns minted in 1837 or later and Britannia gold coins are exempt as sterling currency. Gains on bars, foreign coins and some jewellery can be subject to capital gains tax.")],
       tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/gold-price/gbp/", "Gold price in pounds"), ("/tools/karat-purity-converter/", "Karat and Purity Converter")],
       keyfigs=[("9 carat", "37.5% gold"), ("Hallmark needed above", "1 g of gold"), ("Cash dealer threshold", "£10,000")],
-      howto=_uks_steps, date="2026-12-11", cat="howto",
+      howto=_uks_steps, date="2026-12-11", updated="2026-12-14", cat="howto",
       sources=[("legislation.gov.uk: Scrap Metal Dealers Act 2013, section 21", "https://www.legislation.gov.uk/ukpga/2013/10/section/21"),
                ("legislation.gov.uk: Money Laundering Regulations 2017, regulation 14", "https://www.legislation.gov.uk/uksi/2017/692/regulation/14"),
                ("HMRC Economic Crime Supervision Handbook: ECSH51650", "https://www.gov.uk/hmrc-internal-manuals/economic-crime-supervision-handbook/ecsh51650"),
