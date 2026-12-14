@@ -833,6 +833,17 @@ def _thb_block():
             f'<p>Thailand charges no import or export duty and no VAT on gold bullion (<a href="https://www.lbma.org.uk/publications/spotlight-on-thailand/chapter-2-introduction-and-regulations" rel="noopener" target="_blank">LBMA</a>). The Revenue Department exempts registered traders who sell gold of at least 96.5% that is not yet made into accessories (<a href="https://www.rd.go.th/fileadmin/user_upload/kormor/7_Jewel_Business.pdf" rel="noopener" target="_blank">Revenue Department</a>). On plain gold jewellery, 7% VAT applies only to the making charge and the price spread, so it adds about 0.2% to the price in the LBMA\'s worked example; studded jewellery and imported jewellery pay VAT on their full value. Confirm current rates before a large purchase. For pure gold in every currency, see the <a href="/gold-price/24k/">24K gold price</a>, and for the nearest standard karat, the <a href="/gold-price/22k/">22K gold price</a>.</p>')
 
 
+def _bajus_since():
+    """Month and year the BAJUS history starts (the day after its first row took effect), e.g. "July 2026"; A35 14 Dec, so the BDT lede follows the record."""
+    import json, datetime
+    try:
+        r0 = json.load(open(os.path.join(os.path.dirname(__file__), "..", "src", "static", "data", "bajus-history.json"), encoding="utf-8"))["rows"][0]
+        d = datetime.date.fromisoformat(r0["effective"]) + datetime.timedelta(days=1)
+        return d.strftime("%B %Y")
+    except Exception:
+        return None
+
+
 def _bdt_today():
     """(per vori dict, per gram dict, date text, previous 22K per vori or None) for the BDT lede, from local-rates.json and bajus-history.json (A41, 11 Dec, queue row 17)."""
     import json, datetime
@@ -996,7 +1007,7 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
             lede = (f"<strong>Gold price in Bangladesh today: the BAJUS rate in force from {when} is Tk {v['22']:,} per vori (bhori) of 22K gold, "
                     f"Tk {v['21']:,} of 21K, Tk {v['18']:,} of 18K and Tk {v['trad']:,} of traditional gold, VAT included, before making charges. "
                     f"Per gram, 22K is Tk {g['22']:,}.</strong>{chg} "
-                    "The <a href='#bajus-rate'>BAJUS table</a> lists every grade per vori and per gram, and the <a href='/guides/bajus-gold-price-history/'>BAJUS gold price history</a> lists every change since August 2026. "
+                    "The <a href='#bajus-rate'>BAJUS table</a> lists every grade per vori and per gram, and the <a href='/guides/bajus-gold-price-history/'>BAJUS gold price history</a> lists every change" + (f" since {_bajus_since()}" if _bajus_since() else "") + ". "
                     "The board below shows the live world price in taka, which leaves out VAT and the local premium, so it differs from the BAJUS rate.")
             faqs = [("What is the BAJUS gold price today?",
                      f"The BAJUS rate in force from {when} is Tk {v['22']:,} per vori of 22K gold (Tk {g['22']:,} per gram), Tk {v['21']:,} of 21K, Tk {v['18']:,} of 18K and Tk {v['trad']:,} of traditional gold, VAT included. "

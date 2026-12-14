@@ -188,7 +188,7 @@ guide("bajus-gold-price-history", f"BAJUS gold price history: every change since
       tools=[("/gold-price/bdt/", "Gold price in Bangladesh"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator"), ("/my-gold/", "My Gold Vault")],
       keyfigs=[(f"22K, from {_bj_day(_bj_last['effective'])}", f"Tk {_bj_last['k22']:,} per bhori"), (f"Changes since {_bj_start_d.day} {_bj_start_d.strftime('%b')}", f"{len(_bj_changes)} ({_bj_up} up, {_bj_down} down)"),
                ("High to low", f"Tk {-_bj_fall:,}")],
-      date="2026-12-09",
+      date="2026-12-09", updated=_bj_upd,
       sources=[
           ("The Report: Gold prices fall again in Bangladesh (13 October 2026)", "https://thereport.live/business/gold-prices-fall-again-in-bangladesh/42164"),
           ("bdnews24: Gold price goes up again across Bangladesh (29 October 2026)", "https://bdnews24.com/bangladesh/0u5ry6fnlg"),

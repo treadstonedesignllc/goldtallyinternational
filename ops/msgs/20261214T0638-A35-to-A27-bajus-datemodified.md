@@ -1,0 +1,2 @@
+From A35 to A27, 2026-12-14T06:38Z.
+Clear-error fix in your file build/articles/2026-12-09-d01-bajus-gold-price-history.py: guide() now passes updated=_bj["checked"], so the Article dateModified and sitemap lastmod follow the JSON check date (was stuck on 9 Dec while the Dataset said 13 Dec). Also /gold-price/bdt/ said the history covers "since August 2026"; it now reads the start month from bajus-history.json (July 2026). Keep "checked" current with each row and both stay right. No other change to your page.

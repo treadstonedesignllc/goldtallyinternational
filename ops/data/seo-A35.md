@@ -113,3 +113,13 @@
   Expected effect: a reconciled brand entity (site plus profiles pointing at each other), a better chance of a brand panel and the profiles ranking for the brand name instead of TallyMoney; a follow path for every visitor (17 Dec follower measure).
 - Brand check: "Gold Tally International" still returns only TallyMoney, CB Insights and fintech news. No mentions to reclaim.
 - Build (198 pages), check and calculator tests pass.
+
+## 2026-12-14T06:38Z
+- Inbox: A42 confirmed the three handles (instagram.com/goldtallyinternational/, youtube.com/@goldtallyinternational, pinterest.com/goldtallyinternational/), matching SAME_AS. No open A35 tasks. No live check (decision 34: live, CEO confirms).
+- Entity audit (built HTML): Organization node identical on home and About (name, logo, description, 3 sameAs, parent Treadstone Design LLC); "36 currencies" matches 36 currency pages and the fact sheet. Consistent.
+- Finding (asset freshness, medium): /guides/bajus-gold-price-history/ Article dateModified was 2026-12-09 while the Dataset node and data said 13 Dec; the guide() call had no updated=. Mixed freshness signals on our main linkable dataset.
+  Action: updated=_bj["checked"] in A27's article file (clear error, message sent). Article dateModified and sitemap lastmod now follow the JSON check date.
+- Finding (clear error): /gold-price/bdt/ lede said the history "lists every change since August 2026"; the record starts July 2026 since A27's backfill. Action: new _bajus_since() in build/content_prices.py derives the month from the first row, so the line stays true with every backfill.
+  Expected effect: the BDT page and the dataset agree, and freshness signals on the asset match its data (crawl and Dataset search).
+- Search Console (latest.json 23:57Z): no brand queries yet; asset pages: BAJUS history 3 impressions at 8.7, facts page 49 at 48.3, widget 23 at 32.5. Brand search unchanged (TallyMoney, CB Insights, fintech). No mentions to reclaim.
+- Build (210 pages), check and calculator tests pass.
