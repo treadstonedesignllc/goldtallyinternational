@@ -1,0 +1,31 @@
+{
+  "id": "sample-42",
+  "series": "tally",
+  "title": "A metal detector found 5 kilos of war gold",
+  "caption": "A man with a metal detector found about five kilos of gold, inches under a field.\n\nIn July 2009, metal detectorist Terry Herbert was searching a freshly ploughed field near Hammerwich in Staffordshire, England, with the landowner's permission. Archaeologists then dug for weeks and recovered thousands of gold and silver pieces: about 5 kg of gold and 2.5 kg of silver. It is the Staffordshire Hoard, the largest collection of Anglo-Saxon gold and silver ever found, buried around AD 650 to 675.\n\nThe twist: there is no women's jewellery in it. Almost 80 percent of the identified objects are fittings from weapons, including hundreds of gold sword-hilt fittings, many set with red garnets. Not a single blade was found. Some scholars think it may have been war booty, perhaps captured by Mercian armies.\n\nFollow for a new gold story every day.",
+  "hashtags": [
+    "#gold",
+    "#history",
+    "#archaeology",
+    "#anglosaxon",
+    "#metaldetecting",
+    "#didyouknow"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-staffordshire-hoard",
+  "slot_utc": "2026-12-15T00:00Z",
+  "sources": [
+    "Birmingham Museums, 'Discovering the Staffordshire Hoard': first pieces discovered in 2009 by local metal-detectorist Terry Herbert in a field near Hammerwich, near Lichfield, Staffordshire; 'just under 4,000 objects and broken fragments, most of which are war-gear'; buried in the 7th century (AD 650-675); 'the largest collection of Anglo-Saxon gold and silver metalwork ever found'; objects lay within a few inches of the surface; dig lasted four weeks. https://www.birminghammuseums.org.uk/resources/discovering-the-staffordshire-hoard",
+    "National Geographic, 'Staffordshire gold hoard' (Caroline Alexander, Nov 2011): Herbert came to the farmhouse door on 5 July 2009; some 3,500 pieces; more than 11 pounds of gold; 'more than 300 sword-hilt fittings, 92 sword-pommel caps'; 'There were no coins or women's jewelry'. https://www.nationalgeographic.com/magazine/article/staffordshire-gold-hoard-treasure-discovery",
+    "University of Birmingham, 24 Sep 2009: 'the largest ever discovery of Anglo Saxon Gold', about 5 kg of gold and 2.5 kg of silver, found by Terry Herbert detecting on private farmland. https://www.birmingham.ac.uk/news-archive/2009/birmingham-archaeology-uncovers-the-largest-hoard-of-anglo-saxon-gold-ever-found",
+    "NPR (AP), 24 Sep 2009: found in early July in a freshly plowed field; 84 pommel caps and 71 hilt collars; 'No sword or dagger blades were found'; many pieces decorated with garnets. https://www.npr.org/2009/09/24/113161603/amateur-finds-treasure-trove-in-english-field",
+    "Archaeology magazine, 4 Nov 2019: 'almost 80 percent of the identified objects are fittings from weapons'; items may have been captured by the armies of Mercia's King Penda. https://archaeology.org/news/2019/11/04/191105-england-staffordshire-hoard/",
+    "Historic England, 'Understanding the Staffordshire Hoard' and 26 May 2015 release: buried AD 650-675; no objects that definitely represent women or domestic life; over seventy pommels. https://historicengland.org.uk/whats-new/research/understanding-the-staffordshire-hoard"
+  ],
+  "sfx_events": 43,
+  "video": "samples-42.mp4",
+  "cover": "samples-42-cover.jpg",
+  "duration": 42.85,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
