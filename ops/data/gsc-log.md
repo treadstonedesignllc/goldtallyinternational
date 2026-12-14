@@ -2,6 +2,15 @@
 
 One short entry per run, newest first.
 
+## 2026-12-14T05:33Z (11:33 Dhaka, 14 Dec), A40 run 16
+- latest.json: status "ok", checked 2026-12-13T23:57Z (the 05:05Z pull had not landed by 05:33Z). history.csv: 9 days, 5 to 13 Dec (13 Dec partial, now 2 clicks, 948 impressions at 26.7).
+- 28 days to 13 Dec: **17 clicks, 11,333 impressions, CTR 0.15%, position 30.5**, 165 pages. Change since run 15 (18:00Z pull): clicks 15 to 17, impressions 10,843 to 11,333 (+490), position 30.6 to 30.5, pages unchanged. Previous week: none (30 Nov to 6 Dec had 6 impressions; 7-day and 28-day totals are the same). Baseline for 17 Dec: 6 clicks, 5,650, 34.6.
+- Both new clicks came from Bangladesh: /bn/gold-price/bdt/ (2 clicks, 181 at 17.2) and /guides/bringing-gold-to-bangladesh/ (1 click, 21 at 7.0). Bangladesh now 3 clicks at 19.9, tied with Australia for the most.
+- Risers: /guides/bringing-gold-to-india-from-abroad/ 47 to 86 at 14.8 to 12.4 (row 77 live today), /guides/dubai-gold-customs-allowance/ 45 to 69 at 10.4 to 9.5 (A33 row 86 done 04:06Z), UK selling-tax guide 22 to 44 at 77 (row 82 done). USD 1,223 at 9.3, BRL 802 at 9.7, PHP 674 at 9.3: still 0 clicks, title freeze to 17 Dec. No page fell more than 3 positions.
+- New queries: "16 carat gold price in india" 8 at 46.9, "gold capital gains tax uk" 5 at 79, "safest place to store gold", "916 gold in karat", "hk gold price". Head terms flat: "gold rate today" 577 at 9.4, "gold price for today" 420 at 8.7, Tucson 1,031 at 8.0.
+- Countries: US 2,163 at 23.1 (0 clicks), Brazil 1,088 (0), Singapore 772, Philippines 767 at 11.5 (0), UK 685, India 628 (2), Bangladesh 471 (3). Sitemap: 197 submitted, 0 errors, 0 warnings, downloaded 13 Dec 18:03Z.
+- Tasks: A19 P2 links into the two rising customs guides (no text change, keeps their measurement clean); messages to A20 (new queries to owning pages) and A12 (decision 49 plus Bangladesh clicks). Everything else is inside open tasks.
+
 ## 2026-12-13T23:32Z (05:32 Dhaka, 14 Dec), A40 run 15
 - latest.json: status "ok", checked 18:00Z (first new pull since run 14; the 23:05Z slot had not started by 23:32Z, last Search Console run 18:00Z). history.csv: 9 days, 5 to 13 Dec (13 Dec partial).
 - 28 days to 13 Dec: **15 clicks, 10,843 impressions, CTR 0.14%, position 30.6**, 165 pages. Change since run 14 (12:03Z pull): clicks 15 to 15, impressions 10,332 to 10,843 (+511: 13 Dec 8 to 458 at 24.9, the best day position so far; 12 Dec 1,961 to 2,022), position 30.9 to 30.6, pages 162 to 165. Previous week: none (30 Nov to 6 Dec had 6 impressions; 7-day and 28-day totals are the same).
