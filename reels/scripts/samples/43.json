@@ -1,1 +1,285 @@
-{}
+{
+ "id": "sample-43",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "slot_utc": "2026-12-15T03:00Z",
+ "music": "upbeat",
+ "title": "Gold teeth from 2,600 years ago",
+ "lesson": "The Etruscans of ancient central Italy, famous goldsmiths, were making gold dental bridges by about 630 BC: a thin band of gold fitted around the healthy teeth held a replacement tooth pinned into the gap. The replacement tooth could come from another person or from an animal such as an ox. Only the wealthy could afford them, and one researcher found the known examples were worn by women. The earliest known example, from Satricum, is pure gold.",
+ "surprise": "More than 2,600 years ago, people were already wearing gold dental bridges, and the false tooth could come from an ox.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "museum",
+   "camera": "punch",
+   "prop": {
+    "type": "denture",
+    "pos": "right"
+   },
+   "title": "Gold teeth, 2,600 years ago.",
+   "highlight": [
+    "Gold",
+    "2,600"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "left",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "say": "People wore gold in their teeth over 2,600 years ago. Real gold, in real smiles.",
+   "sfx": [
+    {
+     "at": "People",
+     "s": "whoosh"
+    },
+    {
+     "at": "gold",
+     "s": "coin"
+    },
+    {
+     "at": "2,600",
+     "s": "impact"
+    },
+    {
+     "at": "smiles.",
+     "s": "ding"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "setting": "museum",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "Who made them? And where did the teeth come from?",
+   "sfx": [
+    {
+     "at": "Who",
+     "s": "pop"
+    },
+    {
+     "at": "teeth",
+     "s": "whoosh2"
+    }
+   ]
+  },
+  {
+   "type": "teeth",
+   "mode": "tomb",
+   "title": "Master goldsmiths of ancient Italy",
+   "cue": "Etruscans",
+   "smith_cue": "goldsmiths.",
+   "year_cue": "630",
+   "tomb_cue": "tombs.",
+   "top_label": "About 630 BC",
+   "label": "The Etruscans, ancient Italy",
+   "tomb_label": "Found in tombs",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "say": "Meet the Etruscans of ancient Italy, master goldsmiths. By about 630 BC, they were making dental bridges, later found in tombs.",
+   "sfx": [
+    {
+     "at": "Etruscans",
+     "s": "whoosh"
+    },
+    {
+     "at": "goldsmiths.",
+     "s": "coin"
+    },
+    {
+     "at": "630",
+     "s": "impact"
+    },
+    {
+     "at": "tombs.",
+     "s": "ding"
+    }
+   ],
+   "hold": 0.6
+  },
+  {
+   "type": "teeth",
+   "mode": "bridge",
+   "title": "How a gold bridge works",
+   "cue": "band",
+   "wrap_cue": "wraps",
+   "tooth_cue": "replacement",
+   "pin_cue": "pinned",
+   "band_label": "Gold band",
+   "tooth_label": "Replacement tooth",
+   "pin_label": "Gold pin",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "say": "Here's how. A thin band of gold wraps around the healthy teeth. A replacement tooth is pinned into the gap.",
+   "sfx": [
+    {
+     "at": "band",
+     "s": "whoosh2"
+    },
+    {
+     "at": "wraps",
+     "s": "ding"
+    },
+    {
+     "at": "replacement",
+     "s": "pop"
+    },
+    {
+     "at": "pinned",
+     "s": "impact"
+    }
+   ]
+  },
+  {
+   "type": "teeth",
+   "mode": "ox",
+   "title": "The twist",
+   "twist_cue": "twist.",
+   "person_cue": "person,",
+   "ox_cue": "ox.",
+   "top_label": "Where did the tooth come from?",
+   "left_label": "Another person",
+   "right_label": "An ox!",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "say": "But here's the twist. That tooth could come from another person, or from an animal, like an ox.",
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "riser"
+    },
+    {
+     "at": "person,",
+     "s": "pop"
+    },
+    {
+     "at": "ox.",
+     "s": "impact"
+    }
+   ],
+   "hold": 1.2
+  },
+  {
+   "type": "teeth",
+   "mode": "who",
+   "title": "Who wore them?",
+   "cue": "costly,",
+   "wealth_cue": "wealthy",
+   "women_cue": "women.",
+   "top_label": "Who wore them?",
+   "left_label": "Only the wealthy",
+   "right_label": "Worn by women",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "say": "They were costly, so only the wealthy wore them. And one expert found the known bridges were worn by women.",
+   "sfx": [
+    {
+     "at": "costly,",
+     "s": "whoosh"
+    },
+    {
+     "at": "wealthy",
+     "s": "coin"
+    },
+    {
+     "at": "expert",
+     "s": "whoosh2"
+    },
+    {
+     "at": "women.",
+     "s": "ding"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "setting": "museum",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "happy",
+     "pose": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "So the oldest known dental bridges were made of gold. A golden smile is ancient!",
+   "sfx": [
+    {
+     "at": "oldest",
+     "s": "whoosh"
+    },
+    {
+     "at": "gold.",
+     "s": "coin"
+    },
+    {
+     "at": "ancient!",
+     "s": "ding"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "line": "Gold smiles are over 2,600 years old",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden.",
+   "sfx": [
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ]
+  }
+ ],
+ "caption": "People wore gold in their teeth over 2,600 years ago.\n\nThe Etruscans of ancient central Italy were master goldsmiths, and by about 630 BC they were making dental bridges. A thin band of gold was fitted around the healthy teeth, and a replacement tooth was fixed into the gap with a pin. Originals have been found in tombs in Etruria.\n\nThe twist: the replacement tooth could come from another person, or from an animal such as an ox. Only wealthy people could afford this treatment, and one researcher who studied the known examples found they were worn by women. The earliest known example, from Satricum in central Italy, is made of pure gold.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#history",
+  "#ancienthistory",
+  "#etruscans",
+  "#dentistry",
+  "#didyouknow"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-etruscan-gold-teeth",
+ "sources": [
+  "Science Museum Group, 'Copy of an Etruscan denture, Europe, 1901-1930' (object A622194): Etruscans, people living in Etruria (Umbria and Tuscany, Italy), were the first to make dentures and false teeth, from 700 BCE onwards; teeth from another person or an animal, such as an ox, were inserted into a band of gold with a metal pin and fitted on to the remaining teeth; only wealthy people could afford this treatment; the original was found in a tomb in Etruria. https://collection.sciencemuseumgroup.org.uk/objects/co87800/copy-of-an-etruscan-denture-europe-1901-1930-dental-bridge",
+  "Science Museum Group, 'Copy of Etruscan denture' (object A646732, one tooth), same description of gold band, ox teeth and wealthy wearers. https://collection.sciencemuseumgroup.org.uk/objects/co88865/copy-of-etruscan-denture-europe-1901-1930-dental-bridge",
+  "Becker, M.J. (1994), 'Etruscan Gold Appliances: Origins and Functions as Indicated by an Example from Orvieto, Italy', Dental Anthropology 8(3): the earliest known example, made from pure gold, from Satricum in central Italy, dated to about 630 BC; all of the earliest examples come from Etruscan contexts; among the 19 known prostheses, these bridges were worn only by females. https://doaj.org/article/4c325badce82427f92fcf2e532e161b1",
+  "Becker, M.J. (2003), 'Etruscan Gold Dental Appliances', in Molecular and Structural Archaeology (NATO ASI Series, Springer): by 630 BCE Etruscan metallurgists in central Italy were producing dental bridges; a gold tooth on a thin band of gold, later natural human teeth riveted in with gold pins. https://link.springer.com/chapter/10.1007/978-94-010-0193-9_2"
+ ],
+ "notes": "Built 14 Dec slot 5 from backlog pitch 16 (no READY drafts). Slot 5 first claimed pitch 17 (Bank of England owns two bars) and dropped it: its twist repeats 27.json ('the Fed owns none of it'); pitch 13 skipped as too close to 31.json; pitch 15 kept for a later slot. Sources opened this run: Science Museum Group objects co87800 and co88865, Becker 1994 (DOAJ abstract), Becker 2003 (Springer abstract). Dates differ (Science Museum 700 BCE onwards, Becker about 630 BC for the earliest dated example); the voice uses 'by about 630 BC' and 'more than 2,600 years ago', true under both. 'Worn by women' is Becker's finding for the known examples, voiced as one expert's finding. New scene type 'teeth' (tomb, bridge, ox, who) and prop 'denture'."
+}

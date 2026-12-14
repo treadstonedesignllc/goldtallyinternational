@@ -268,7 +268,7 @@ const S = R.scenes.map((sc, i) => {
     case "gauge": el = $('<div class="sc"><div class="kicker">' + esc(sc.label || "Gold Market Signal") + '</div><div class="gwrap"><svg viewBox="0 0 860 520"><defs><linearGradient id="ga" x1="0" x2="1"><stop offset="0" stop-color="#E0705F"/><stop offset=".5" stop-color="#C9A24B"/><stop offset="1" stop-color="#4FBF8B"/></linearGradient></defs><path d="M70 430 A360 360 0 0 1 790 430" fill="none" stroke="rgba(247,241,227,.10)" stroke-width="56" stroke-linecap="round"/><path class="garc" d="M70 430 A360 360 0 0 1 790 430" fill="none" stroke="url(#ga)" stroke-width="56" stroke-linecap="round" stroke-dasharray="1131" stroke-dashoffset="1131"/><g class="needle" style="transform-origin:430px 430px"><path d="M422 430 L430 120 L438 430 Z" fill="#F7F1E3"/><circle cx="430" cy="430" r="30" fill="#F0D48A"/></g><text x="70" y="512" fill="#B7AD98" font-size="28" font-family="Inter" text-anchor="middle">Bearish</text><text x="790" y="512" fill="#B7AD98" font-size="28" font-family="Inter" text-anchor="middle">Bullish</text></svg></div><div class="greading">' + esc(sc.reading) + '</div>' + (sc.score_text ? '<div class="gscore">' + esc(sc.score_text) + '</div>' : '') + '</div>'); break;
     case "breakdown": el = $('<div class="sc"><div class="title">' + esc(sc.title) + '</div>' + (sc.total ? '<div class="bdtotal">' + esc(sc.total) + '</div>' : '') + '<div class="bdbar">' + sc.parts.map(p => '<i class="bdseg" style="background:' + (p.color || "#C9A24B") + '"></i>').join("") + '</div>' + sc.parts.map(p => '<div class="bdrow"><i class="bdsw" style="background:' + (p.color || "#C9A24B") + '"></i><div><b>' + esc(p.label) + '</b>' + (p.note ? '<em>' + esc(p.note) + '</em>' : '') + '</div><span>0</span></div>').join("") + '</div>'); break;
     case "chain": el = $(chainHtml(sc)); break;
-    case "collide": case "earth": case "cube": case "wire": case "hammer": case "light": case "xray": case "versus": case "ageing": case "shield": case "flask": case "dig": case "scales": case "roots": case "leafzoom": case "treemap": case "route": case "rain": case "drop": case "words": case "balance": case "pie": case "family": case "atom": case "beam": case "thermo": case "scope": case "cup": case "statue": case "egg": case "foil": case "sea": case "lake": case "crown": case "core": case "quake": case "vault": case "varna": case "record": case "ransom": case "heist": case "hallmark": case "goldhat": case "rush": case "alloy": case "pyrite": case "edible": case "microbe": case "stool": case "fleece": case "reef": case "hoard": el = $('<div class="sc"><div class="title">' + esc(sc.title) + '</div><div class="vis"></div></div>'); break;
+    case "collide": case "earth": case "cube": case "wire": case "hammer": case "light": case "xray": case "versus": case "ageing": case "shield": case "flask": case "dig": case "scales": case "roots": case "leafzoom": case "treemap": case "route": case "rain": case "drop": case "words": case "balance": case "pie": case "family": case "atom": case "beam": case "thermo": case "scope": case "cup": case "statue": case "egg": case "foil": case "sea": case "lake": case "crown": case "core": case "quake": case "vault": case "varna": case "record": case "ransom": case "heist": case "hallmark": case "goldhat": case "rush": case "alloy": case "pyrite": case "edible": case "microbe": case "stool": case "fleece": case "reef": case "hoard": case "teeth": el = $('<div class="sc"><div class="title">' + esc(sc.title) + '</div><div class="vis"></div></div>'); break;
     case "end": el = $('<div class="sc end"><img src="' + LOGO + '" alt=""><div class="line">' + esc(sc.line) + '</div><div class="url">' + esc(sc.url || "goldtallyinternational.com") + '</div><div class="cta">' + esc(sc.cta || "Follow for a new gold fact every day") + '</div></div>'); break;
     default: el = $('<div class="sc"><div class="statement">' + esc(sc.text || "") + '</div></div>');
   }
@@ -278,7 +278,7 @@ const S = R.scenes.map((sc, i) => {
   if (sc.with) { buddy = $('<div class="buddy"></div>'); stage.appendChild(buddy); }
   if (sc.type === "number") { const L = (String(sc.prefix || "") + String(Math.round(sc.value)) + String(sc.suffix || "")).length; if (L > 6) el.querySelector(".num").style.fontSize = Math.max(110, Math.round(196 * 6.5 / L)) + "px"; }
   const arts = [...el.querySelectorAll(".sart .m")];
-  const vis = ({ collide: () => buildCollide(el), earth: () => buildEarth(el, sc), cube: () => buildCube(el, sc), wire: () => buildWire(el, sc), hammer: () => buildHammer(el, sc), light: () => buildLight(el, sc), xray: () => buildXray(el, sc), versus: () => buildVersus(el, sc), ageing: () => buildAgeing(el, sc), shield: () => buildShield(el, sc), flask: () => buildFlask(el, sc), dig: () => buildDig(el, sc), scales: () => buildScales(el, sc), roots: () => buildRoots(el, sc), leafzoom: () => buildLeafZoom(el, sc), treemap: () => buildTreeMap(el, sc), route: () => buildRoute(el, sc), rain: () => buildRain(el, sc), drop: () => buildDrop(el, sc), words: () => buildWords(el, sc), balance: () => buildBalance(el, sc), pie: () => buildPie(el, sc), family: () => buildFamily(el, sc), atom: () => buildAtom(el, sc), beam: () => buildBeam(el, sc), thermo: () => buildThermo(el, sc), scope: () => buildScope(el, sc), cup: () => buildCup(el, sc), statue: () => buildStatue(el, sc), egg: () => buildEgg(el, sc), foil: () => buildFoil(el, sc), sea: () => buildSea(el, sc), lake: () => buildLake(el, sc), crown: () => buildCrown(el, sc), core: () => buildCore(el, sc), quake: () => buildQuake(el, sc), vault: () => buildVault(el, sc), varna: () => buildVarna(el, sc), record: () => buildRecord(el, sc), ransom: () => buildRansom(el, sc), heist: () => buildHeist(el, sc), hallmark: () => buildHallmark(el, sc), goldhat: () => buildGoldHat(el, sc), rush: () => buildRush(el, sc), alloy: () => buildAlloy(el, sc), pyrite: () => buildPyrite(el, sc), edible: () => buildEdible(el, sc), microbe: () => buildMicrobe(el, sc), stool: () => buildStool(el, sc), fleece: () => buildFleece(el, sc), reef: () => buildReef(el, sc), hoard: () => buildHoard(el, sc) })[sc.type]?.() || null;
+  const vis = ({ collide: () => buildCollide(el), earth: () => buildEarth(el, sc), cube: () => buildCube(el, sc), wire: () => buildWire(el, sc), hammer: () => buildHammer(el, sc), light: () => buildLight(el, sc), xray: () => buildXray(el, sc), versus: () => buildVersus(el, sc), ageing: () => buildAgeing(el, sc), shield: () => buildShield(el, sc), flask: () => buildFlask(el, sc), dig: () => buildDig(el, sc), scales: () => buildScales(el, sc), roots: () => buildRoots(el, sc), leafzoom: () => buildLeafZoom(el, sc), treemap: () => buildTreeMap(el, sc), route: () => buildRoute(el, sc), rain: () => buildRain(el, sc), drop: () => buildDrop(el, sc), words: () => buildWords(el, sc), balance: () => buildBalance(el, sc), pie: () => buildPie(el, sc), family: () => buildFamily(el, sc), atom: () => buildAtom(el, sc), beam: () => buildBeam(el, sc), thermo: () => buildThermo(el, sc), scope: () => buildScope(el, sc), cup: () => buildCup(el, sc), statue: () => buildStatue(el, sc), egg: () => buildEgg(el, sc), foil: () => buildFoil(el, sc), sea: () => buildSea(el, sc), lake: () => buildLake(el, sc), crown: () => buildCrown(el, sc), core: () => buildCore(el, sc), quake: () => buildQuake(el, sc), vault: () => buildVault(el, sc), varna: () => buildVarna(el, sc), record: () => buildRecord(el, sc), ransom: () => buildRansom(el, sc), heist: () => buildHeist(el, sc), hallmark: () => buildHallmark(el, sc), goldhat: () => buildGoldHat(el, sc), rush: () => buildRush(el, sc), alloy: () => buildAlloy(el, sc), pyrite: () => buildPyrite(el, sc), edible: () => buildEdible(el, sc), microbe: () => buildMicrobe(el, sc), stool: () => buildStool(el, sc), fleece: () => buildFleece(el, sc), reef: () => buildReef(el, sc), hoard: () => buildHoard(el, sc), teeth: () => buildTeeth(el, sc) })[sc.type]?.() || null;
   const nodes = [...el.querySelectorAll(".node")], links = [...el.querySelectorAll(".link i")], cnote = el.querySelector(".chainnote");
   const segs = [...el.querySelectorAll(".bdseg")], bdrows = [...el.querySelectorAll(".bdrow")];
   if (sc.type === "breakdown") { const tot = sc.parts.reduce((n, p) => n + p.grams, 0), full = 936; let w = sc.parts.map(p => Math.max(22, p.grams / tot * full)); const over = w.reduce((a, b) => a + b, 0) - full; const big = w.indexOf(Math.max(...w)); w[big] -= over; sc._w = w; }
@@ -5007,6 +5007,178 @@ function drawHoard(o, sc, lt) {
   stStampAt(o.stamp, lt, b0 + .05, -8);
   hdSpark(o, lt, h0 + .7, 330, 140, 50);
 }
+/* ---------- teeth: Etruscan gold dental bridges (43.json: tomb, bridge, ox, who) ---------- */
+function thDefs(n) {
+  return '<defs>' +
+    '<linearGradient id="thgo' + n + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".45" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient>' +
+    '<linearGradient id="thtooth' + n + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".7" stop-color="#F4EEDD"/><stop offset="1" stop-color="#DCD2B8"/></linearGradient>' +
+    '<linearGradient id="thold' + n + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF6DC"/><stop offset="1" stop-color="#E2CF9C"/></linearGradient>' +
+    '<linearGradient id="thgum' + n + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C2475E"/><stop offset="1" stop-color="#F08AA0"/></linearGradient>' +
+    '<linearGradient id="thdark' + n + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1E2436"/><stop offset="1" stop-color="#10131E"/></linearGradient>' +
+    '<linearGradient id="thstone' + n + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5A4A3A"/><stop offset="1" stop-color="#2A2018"/></linearGradient>' +
+    '<radialGradient id="thglow' + n + '" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".9"/><stop offset="1" stop-color="#FFE27A" stop-opacity="0"/></radialGradient>' +
+    '<clipPath id="thbox' + n + '"><rect x="0" y="0" width="936" height="700" rx="36"/></clipPath></defs>';
+}
+// an upper front tooth centred on 0,0: about 96 wide, 160 tall, gum edge at the top
+function thTooth(n, fill) { return '<path d="M-46 -80 L46 -80 L44 30 Q40 76 0 80 Q-40 76 -44 30Z" fill="url(#' + (fill || "thtooth") + n + ')" stroke="#8C7A5A" stroke-width="5"/><path d="M-26 -60 Q-30 0 -20 40" stroke="#FFFFFF" stroke-width="9" fill="none" stroke-linecap="round" opacity=".75"/>'; }
+// the small denture: two teeth on a gold band (used in the tomb and the ox scenes)
+function thDenture(n) {
+  return '<g transform="translate(-48 0) scale(.5)">' + thTooth(n, "thold") + '</g><g transform="translate(48 0) scale(.5)">' + thTooth(n, "thold") + '</g>' +
+    '<rect x="-104" y="-30" width="208" height="30" rx="12" fill="url(#thgo' + n + ')" stroke="#8A5E12" stroke-width="5"/><circle cx="-48" cy="-15" r="7" fill="#FFF0B8" stroke="#8A5E12" stroke-width="3"/><circle cx="48" cy="-15" r="7" fill="#FFF0B8" stroke="#8A5E12" stroke-width="3"/>';
+}
+function thSparks(s) { return Array.from({ length: 12 }, () => svgEl("path", { d: "M0 -14 L3 -3 L14 0 L3 3 L0 14 L-3 3 L-14 0 L-3 -3Z", fill: "#FFF2C4", opacity: 0 }, s)); }
+function thSpark(o, lt, t0, cx, cy, R) {
+  o.sp.forEach((p, k) => { const q = prog(lt, t0 + (k % 4) * .05, .9), a = k * .52, r = R + 130 * eo(q); p.setAttribute("transform", "translate(" + (cx + Math.cos(a) * r).toFixed(1) + " " + (cy + Math.sin(a) * r * .7).toFixed(1) + ") scale(" + (1 - q).toFixed(2) + ")"); p.style.opacity = q > 0 && q < 1 ? 1 - q : 0; });
+}
+function buildTeeth(el, sc) {
+  const s = svgEl("svg", { viewBox: "0 0 936 700" }, el.querySelector(".vis"));
+  const n = (window.KTH = (window.KTH || 0) + 1);
+  const o = { s, n, mode: sc.mode || "tomb" };
+  s.innerHTML = thDefs(n);
+  const cl = svgEl("g", { "clip-path": "url(#thbox" + n + ")" }, s);
+  if (o.mode === "tomb") {
+    // an ancient stone tomb; a goldsmith's hammer strikes gold, then the doorway lights up on the find
+    svgEl("rect", { x: 0, y: 0, width: 936, height: 700, fill: "url(#thstone" + n + ")" }, cl);
+    let bl = ""; for (let r = 0; r < 8; r++) for (let c = 0; c < 6; c++) bl += '<rect x="' + (c * 180 - (r % 2) * 90) + '" y="' + (r * 90) + '" width="176" height="86" rx="6" fill="#FFFFFF" opacity="' + (.03 + ((r * 7 + c * 3) % 5) * .012).toFixed(3) + '"/>';
+    cl.insertAdjacentHTML("beforeend", bl);
+    o.door = svgEl("path", { d: "M330 600 L330 300 Q468 150 606 300 L606 600Z", fill: "#0C0A08", stroke: "#8A7356", "stroke-width": 14 }, cl);
+    o.glow = svgEl("ellipse", { cx: 468, cy: 420, rx: 260, ry: 220, fill: "url(#thglow" + n + ")", opacity: 0 }, cl);
+    o.slab = svgEl("rect", { x: 250, y: 560, width: 436, height: 60, rx: 10, fill: "#7A6650", stroke: "#3A2E22", "stroke-width": 6 }, cl);
+    o.den = svgEl("g", { opacity: 0 }, cl); o.den.innerHTML = thDenture(n);
+    // goldsmith's corner: a gold ingot on a small anvil and a hammer
+    o.smith = svgEl("g", { opacity: 0 }, cl);
+    o.smith.innerHTML = '<path d="M60 600 L80 540 L220 540 L240 600Z" fill="#3A3A40" stroke="#151518" stroke-width="6"/><rect x="96" y="506" width="108" height="36" rx="8" fill="url(#thgo' + n + ')" stroke="#8A5E12" stroke-width="5"/>';
+    o.ham = svgEl("g", {}, o.smith);
+    o.ham.innerHTML = '<rect x="-8" y="-150" width="16" height="150" rx="6" fill="#7A5434" stroke="#3E2716" stroke-width="4"/><rect x="-46" y="-176" width="92" height="44" rx="8" fill="#5A606C" stroke="#22252C" stroke-width="5"/>';
+    o.sp = thSparks(s);
+    o.tTop = lakePill(s, 468, 66, 340, "#FFFFFF", "#1B120C", sc.top_label || "About 630 BC", 46);
+    o.tBot = lakePill(s, 468, 660, 560, "#1F3A68", "#FFE7A0", sc.label || "The Etruscans, ancient Italy", 38);
+    o.tTomb = lakePill(s, 720, 200, 300, "#F0C75A", "#1B120C", sc.tomb_label || "Found in tombs", 34);
+    return o;
+  }
+  if (o.mode === "bridge") {
+    // a big smile: gum along the top, five front teeth with a gap in the middle
+    svgEl("rect", { x: 0, y: 0, width: 936, height: 700, fill: "url(#thdark" + n + ")" }, cl);
+    svgEl("path", { d: "M90 120 Q468 60 846 120 L846 210 Q468 170 90 210Z", fill: "url(#thgum" + n + ")", stroke: "#8A2E40", "stroke-width": 6 }, cl);
+    o.xs = [188, 328, 468, 608, 748];
+    o.teeth = o.xs.map((x, k) => { if (k === 2) return null; const g = svgEl("g", { transform: "translate(" + x + " " + (270 + Math.abs(k - 2) * -4) + ") scale(1.2 1.15)" }, cl); g.innerHTML = thTooth(n); return g; });
+    o.gap = svgEl("path", { d: "M418 190 L518 190 L516 330 Q468 360 420 330Z", fill: "#06070C", opacity: .9 }, cl);
+    o.gapRing = svgEl("path", { d: "M418 190 L518 190 L516 330 Q468 360 420 330Z", fill: "none", stroke: "#FF8A80", "stroke-width": 6, "stroke-dasharray": "14 10", opacity: 0 }, cl);
+    o.newT = svgEl("g", { opacity: 0 }, cl); o.newT.innerHTML = '<g transform="scale(1.12 1.1)">' + thTooth(n, "thold") + '</g>';
+    // the gold band runs across the front of three teeth, with loops round the two healthy neighbours
+    o.band = svgEl("g", { opacity: 0 }, cl);
+    o.band.innerHTML = '<rect x="248" y="282" width="440" height="40" rx="16" fill="url(#thgo' + n + ')" stroke="#8A5E12" stroke-width="6"/><path d="M262 300 L674 300" stroke="#FFF7D6" stroke-width="6" stroke-linecap="round" opacity=".7"/>' +
+      '<ellipse cx="328" cy="302" rx="70" ry="30" fill="none" stroke="#F0C75A" stroke-width="10"/><ellipse cx="608" cy="302" rx="70" ry="30" fill="none" stroke="#F0C75A" stroke-width="10"/>';
+    o.shine = svgEl("rect", { x: 248, y: 282, width: 60, height: 40, fill: "#FFFFFF", opacity: 0 }, cl);
+    o.pin = svgEl("g", { opacity: 0 }, cl); o.pin.innerHTML = '<circle r="15" fill="#FFF0B8" stroke="#8A5E12" stroke-width="5"/><circle r="5" fill="#8A5E12"/>';
+    o.sp = thSparks(s);
+    o.lBand = lakePill(s, 250, 560, 300, "#F0C75A", "#1B120C", sc.band_label || "Gold band", 38);
+    o.lTooth = lakePill(s, 690, 560, 360, "#FFFFFF", "#1B120C", sc.tooth_label || "Replacement tooth", 34);
+    o.lPin = lakePill(s, 468, 650, 280, "#1F3A68", "#FFE7A0", sc.pin_label || "Gold pin", 38);
+    return o;
+  }
+  if (o.mode === "ox") {
+    svgEl("rect", { x: 0, y: 0, width: 936, height: 700, fill: "url(#thdark" + n + ")" }, cl);
+    o.glow = svgEl("ellipse", { cx: 468, cy: 150, rx: 260, ry: 120, fill: "url(#thglow" + n + ")", opacity: 0 }, cl);
+    // the bridge waiting for its tooth, top centre
+    o.slot = svgEl("g", { transform: "translate(468 150)" }, cl);
+    o.slot.innerHTML = '<g transform="translate(-96 0) scale(.6)">' + thTooth(n) + '</g><g transform="translate(96 0) scale(.6)">' + thTooth(n) + '</g><path class="thgap" d="M-30 -48 L30 -48 L28 30 Q0 50 -28 30Z" fill="none" stroke="#FF8A80" stroke-width="5" stroke-dasharray="10 8"/><rect x="-150" y="-12" width="300" height="28" rx="12" fill="url(#thgo' + n + ')" stroke="#8A5E12" stroke-width="5"/>';
+    // left: another person
+    o.per = svgEl("g", { opacity: 0 }, cl);
+    o.per.innerHTML = '<circle cx="0" cy="-60" r="62" fill="#E8B48A" stroke="#6E4A2E" stroke-width="6"/><path d="M-40 -94 Q0 -130 40 -94 Q20 -110 -40 -94Z" fill="#3E2716"/><circle cx="-22" cy="-66" r="8" fill="#1B120C"/><circle cx="22" cy="-66" r="8" fill="#1B120C"/><path d="M-22 -30 Q0 -14 22 -30" stroke="#6E2E2E" stroke-width="6" fill="#FFFFFF"/><path d="M-110 120 Q-100 20 0 14 Q100 20 110 120Z" fill="#B8572E" stroke="#5E2A14" stroke-width="6"/>';
+    // right: an ox
+    o.ox = svgEl("g", { opacity: 0 }, cl);
+    o.ox.innerHTML = '<path d="M-70 -90 Q-150 -110 -160 -170 Q-120 -120 -60 -116Z M70 -90 Q150 -110 160 -170 Q120 -120 60 -116Z" fill="#F4EEDD" stroke="#6E5A3A" stroke-width="6"/>' +
+      '<path d="M-130 -70 Q-170 -60 -150 -30 Q-120 -40 -100 -60Z M130 -70 Q170 -60 150 -30 Q120 -40 100 -60Z" fill="#7A4A26" stroke="#3E2414" stroke-width="5"/>' +
+      '<path d="M-100 -110 Q0 -150 100 -110 L90 40 Q0 70 -90 40Z" fill="#8B5A2E" stroke="#3E2414" stroke-width="7"/>' +
+      '<ellipse cx="0" cy="50" rx="84" ry="56" fill="#E8C8A8" stroke="#3E2414" stroke-width="7"/><ellipse cx="-30" cy="46" rx="12" ry="16" fill="#3E2414"/><ellipse cx="30" cy="46" rx="12" ry="16" fill="#3E2414"/>' +
+      '<path d="M-44 -80 Q0 -100 44 -80" stroke="#5E3A1C" stroke-width="10" fill="none" stroke-linecap="round"/>';
+    o.oxEyes = svgEl("g", {}, o.ox);
+    o.flyT = svgEl("g", { opacity: 0 }, cl); o.flyT.innerHTML = '<g transform="scale(.6)">' + thTooth(n, "thold") + '</g>';
+    o.sp = thSparks(s);
+    o.tTop = lakePill(s, 468, 300, 440, "#FFFFFF", "#1B120C", sc.top_label || "Where did the tooth come from?", 32);
+    o.lPer = lakePill(s, 230, 650, 360, "#1F3A68", "#FFE7A0", sc.left_label || "Another person", 36);
+    o.lOx = lakePill(s, 706, 650, 300, "#F0C75A", "#1B120C", sc.right_label || "An ox!", 44);
+    o.or = svgEl("text", { x: 468, y: 520, "text-anchor": "middle", "font-family": "Inter", "font-weight": 900, "font-size": 60, fill: "#F0C75A", opacity: 0 }, cl); o.or.textContent = "or";
+    return o;
+  }
+  // who: two cards, the wealthy and women
+  svgEl("rect", { x: 0, y: 0, width: 936, height: 700, fill: "url(#thdark" + n + ")" }, cl);
+  const card = (x) => { const g = svgEl("g", { opacity: 0 }, cl); svgEl("rect", { x: x - 200, y: 150, width: 400, height: 420, rx: 34, fill: "rgba(247,241,227,.07)", stroke: "rgba(240,199,90,.6)", "stroke-width": 6 }, g); return g; };
+  o.cA = card(250); o.cB = card(686);
+  // coin purse with coins spilling
+  o.cA.insertAdjacentHTML("beforeend", '<g transform="translate(250 340)"><path d="M-90 -30 Q-110 90 0 100 Q110 90 90 -30Z" fill="#7A4A26" stroke="#3E2414" stroke-width="7"/><path d="M-70 -40 Q0 -10 70 -40 L60 -70 Q0 -50 -60 -70Z" fill="#5E3A1C" stroke="#3E2414" stroke-width="6"/><path d="M-20 -66 Q0 -110 20 -66" stroke="#F0C75A" stroke-width="8" fill="none"/>' +
+    [[-60, 70], [0, 84], [60, 70], [-30, 120], [30, 120]].map(([x, y]) => '<ellipse cx="' + x + '" cy="' + (y + 30) + '" rx="34" ry="12" fill="#B07D22"/><ellipse cx="' + x + '" cy="' + (y + 24) + '" rx="34" ry="12" fill="url(#thgo' + n + ')" stroke="#8A5E12" stroke-width="3"/>').join("") + '</g>');
+  // a woman with a gold smile
+  o.cB.insertAdjacentHTML("beforeend", '<g transform="translate(686 330)"><path d="M-80 -20 Q-90 -130 0 -136 Q90 -130 80 -20 Q84 60 60 80 L-60 80 Q-84 60 -80 -20Z" fill="#3E2716"/><circle cx="0" cy="-50" r="64" fill="#E8B48A" stroke="#6E4A2E" stroke-width="6"/><circle cx="-24" cy="-60" r="8" fill="#1B120C"/><circle cx="24" cy="-60" r="8" fill="#1B120C"/><path d="M-28 -24 Q0 4 28 -24Z" fill="#FFFFFF" stroke="#6E2E2E" stroke-width="5"/><rect x="-24" y="-22" width="48" height="8" rx="3" fill="#F0C75A"/><path d="M-120 200 Q-110 60 0 50 Q110 60 120 200Z" fill="#1F3A68" stroke="#0E1E3A" stroke-width="6"/></g>');
+  o.sp = thSparks(s);
+  o.tTop = lakePill(s, 468, 76, 380, "#1F3A68", "#FFE7A0", sc.top_label || "Who wore them?", 40);
+  o.lA = lakePill(s, 250, 640, 360, "#F0C75A", "#1B120C", sc.left_label || "Only the wealthy", 34);
+  o.lB = lakePill(s, 686, 640, 360, "#FFFFFF", "#1B120C", sc.right_label || "Worn by women", 34);
+  return o;
+}
+function drawTeeth(o, sc, lt) {
+  if (o.mode === "tomb") {
+    const p0 = cueT(sc, sc.cue, .2), h0 = cueT(sc, sc.smith_cue, p0 + 1.2), y0 = cueT(sc, sc.year_cue, h0 + 1.4), t0 = cueT(sc, sc.tomb_cue, y0 + 2);
+    popIn(o.tBot, eb(prog(lt, p0 - .1, .45)), 468, 660);
+    o.smith.style.opacity = clamp(prog(lt, h0 - .5, .3), 0, 1) * (1 - prog(lt, t0 - .4, .3));
+    // hammer swings down on the gold three times from the word "goldsmiths"
+    const hs = lt > h0 - .15 ? Math.abs(Math.sin((lt - h0 + .15) * 7.5)) : 1, ang = -50 * hs;
+    o.ham.setAttribute("transform", "translate(240 520) rotate(" + (lt < h0 + 1.2 ? ang : -50).toFixed(1) + ")");
+    if (lt < t0 - .2) thSpark(o, lt, h0, 150, 510, 20);
+    popIn(o.tTop, eb(prog(lt, y0 - .1, .45)), 468, 66);
+    const g = eo(prog(lt, t0 - .1, .6));
+    o.glow.style.opacity = (g * (.75 + .2 * Math.sin(lt * 5))).toFixed(2);
+    o.door.setAttribute("fill", g > 0 ? "rgb(" + Math.round(12 + 70 * g) + "," + Math.round(10 + 50 * g) + "," + Math.round(8 + 14 * g) + ")" : "#0C0A08");
+    const dq = eb(prog(lt, t0, .5)); o.den.style.opacity = clamp(dq * 1.6, 0, 1);
+    o.den.setAttribute("transform", "translate(468 " + (560 - 120 * eo(prog(lt, t0, .6)) + Math.sin(lt * 2.4) * 6 * g).toFixed(1) + ") scale(" + (.4 + .9 * dq).toFixed(3) + ")");
+    popIn(o.tTomb, eb(prog(lt, t0 + .15, .45)), 720, 200);
+    if (lt >= t0 - .2) thSpark(o, lt, t0 + .1, 468, 440, 60);
+    return;
+  }
+  if (o.mode === "bridge") {
+    const b0 = cueT(sc, sc.cue, .3), w0 = cueT(sc, sc.wrap_cue, b0 + .8), r0 = cueT(sc, sc.tooth_cue, w0 + 1.4), p0 = cueT(sc, sc.pin_cue, r0 + 1);
+    const gq = 1 - prog(lt, r0 + .2, .3); o.gapRing.style.opacity = lt < r0 ? (.5 + .5 * Math.sin(lt * 8)) * gq : 0;
+    const bq = eo(prog(lt, b0 - .1, .6));
+    o.band.style.opacity = bq > 0 ? 1 : 0;
+    o.band.setAttribute("transform", "translate(" + (-700 * (1 - bq)).toFixed(1) + " 0)");
+    const sh = prog(lt, w0 - .1, .7); o.shine.style.opacity = sh > 0 && sh < 1 ? .5 : 0; o.shine.setAttribute("x", (248 + 380 * sh).toFixed(1));
+    const tq = prog(lt, r0 - .1, .45), ty = 270 - 420 * Math.pow(1 - eo(tq), 2);
+    o.newT.style.opacity = tq > 0 ? 1 : 0; o.newT.setAttribute("transform", "translate(468 " + ty.toFixed(1) + ")");
+    const pq = eb(prog(lt, p0 - .05, .35)); o.pin.style.opacity = clamp(pq * 2, 0, 1); o.pin.setAttribute("transform", "translate(468 302) scale(" + (2.2 - 1.2 * pq).toFixed(3) + ")");
+    popIn(o.lBand, eb(prog(lt, b0, .45)), 250, 560);
+    popIn(o.lTooth, eb(prog(lt, r0 + .1, .45)), 690, 560);
+    popIn(o.lPin, eb(prog(lt, p0, .45)), 468, 650);
+    thSpark(o, lt, lt < p0 - .1 ? w0 : p0, 468, 302, 40);
+    return;
+  }
+  if (o.mode === "ox") {
+    const tw = cueT(sc, sc.twist_cue, .2), pe = cueT(sc, sc.person_cue, tw + 1.4), ox = cueT(sc, sc.ox_cue, pe + 1.4);
+    popIn(o.tTop, eb(prog(lt, tw - .1, .45)), 468, 300);
+    const pq = eb(prog(lt, pe - .1, .45)); o.per.style.opacity = clamp(pq * 1.6, 0, 1); o.per.setAttribute("transform", "translate(230 " + (500 + 40 * (1 - pq)).toFixed(1) + ") scale(" + (.5 + .5 * pq).toFixed(3) + ")");
+    popIn(o.lPer, eb(prog(lt, pe, .45)), 230, 650);
+    o.or.style.opacity = clamp(prog(lt, pe + .4, .3), 0, 1);
+    const oq = eb(prog(lt, ox - .15, .5)), bob = lt > ox ? Math.sin((lt - ox) * 6) * 6 * (1 - prog(lt, ox + 1.5, 1)) : 0;
+    o.slot.querySelector(".thgap").style.opacity = lt > ox + 1.1 ? 0 : 1;
+    o.ox.style.opacity = clamp(oq * 1.6, 0, 1); o.ox.setAttribute("transform", "translate(706 " + (520 + bob).toFixed(1) + ") scale(" + (.34 + .5 * oq).toFixed(3) + ") rotate(" + (bob * .8).toFixed(1) + ")");
+    const blink = ((lt - ox) % 2.2) > 0 && ((lt - ox) % 2.2) < .14 && lt > ox + .5;
+    o.oxEyes.innerHTML = blink ? '<path d="M-56 -40 L-24 -40 M24 -40 L56 -40" stroke="#1B120C" stroke-width="8" stroke-linecap="round"/>' : '<circle cx="-40" cy="-40" r="18" fill="#FFFFFF" stroke="#1B120C" stroke-width="5"/><circle cx="40" cy="-40" r="18" fill="#FFFFFF" stroke="#1B120C" stroke-width="5"/><circle cx="-36" cy="-36" r="8" fill="#1B120C"/><circle cx="44" cy="-36" r="8" fill="#1B120C"/>';
+    popIn(o.lOx, eb(prog(lt, ox, .45)), 706, 650);
+    // a tooth hops from the ox up into the bridge's gap
+    const fq = prog(lt, ox + .5, .7), fx = 706 + (468 - 706) * eo(fq), fy = 500 + (150 - 500) * fq - 160 * Math.sin(Math.PI * fq);
+    o.flyT.style.opacity = fq > 0 ? 1 : 0; o.flyT.setAttribute("transform", "translate(" + fx.toFixed(1) + " " + fy.toFixed(1) + ") rotate(" + (360 * (1 - eo(fq))).toFixed(0) + ")");
+    o.glow.style.opacity = (eo(prog(lt, ox + 1.1, .4)) * (.6 + .2 * Math.sin(lt * 5))).toFixed(2);
+    thSpark(o, lt, ox + 1.15, 468, 150, 40);
+    return;
+  }
+  const t0 = cueT(sc, sc.cue, .2), a0 = cueT(sc, sc.wealth_cue, t0 + .6), w0 = cueT(sc, sc.women_cue, a0 + 2);
+  popIn(o.tTop, eb(prog(lt, t0 - .2, .45)), 468, 76);
+  const aq = eb(prog(lt, a0 - .2, .45)); o.cA.style.opacity = clamp(aq * 1.6, 0, 1); o.cA.setAttribute("transform", "translate(250 360) scale(" + (.5 + .5 * aq).toFixed(3) + ") translate(-250 -360)");
+  popIn(o.lA, eb(prog(lt, a0, .45)), 250, 640);
+  const bq = eb(prog(lt, w0 - .2, .45)); o.cB.style.opacity = clamp(bq * 1.6, 0, 1); o.cB.setAttribute("transform", "translate(686 360) scale(" + (.5 + .5 * bq).toFixed(3) + ") translate(-686 -360)");
+  popIn(o.lB, eb(prog(lt, w0, .45)), 686, 640);
+  thSpark(o, lt, lt < w0 - .1 ? a0 : w0, lt < w0 - .1 ? 250 : 686, 330, 60);
+}
 /* ---------- microbe: bacteria that turn dissolved gold into solid gold (38.json) ---------- */
 function mbDefs(n) {
   return '<defs><linearGradient id="mbwall' + n + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12283C"/><stop offset="1" stop-color="#0A1626"/></linearGradient>' +
@@ -5256,7 +5428,7 @@ function render(t) {
       else { s.num.parentNode.style.opacity = s.sc.sub_after ? 1 : clamp(wq * 1.5, 0, 1); s.num.parentNode.style.transform = "scale(" + (s.sc.sub_after ? (1 + .1 * (1 - eo(prog(lt, nc - .12, .35)))) : (.6 + .4 * wq)) + ")"; s.num.textContent = s.sc.year ? (s.sc.prefix || "") + String(Math.round(s.sc.value - 12 * (1 - eo(prog(lt, nc - .5, .5))))) + (s.sc.suffix || "") : fmt(s.sc.value * q, s.sc.decimals || 0, s.sc.prefix, s.sc.suffix); } if (s.sc.sub_after) { const sb = s.el.querySelector(".num-sub"); if (sb) { const sq = eo(prog(lt, nc + .9, .45)); sb.style.opacity = sq; sb.style.transform = "translateY(" + ((1 - sq) * 30) + "px)"; } } const bq = clamp((lt - nc - 1.3) / .3, 0, 1); s.num.style.transform = "scale(" + (1 + .12 * Math.sin(Math.PI * bq)) + ")"; s.num.style.transformOrigin = "0 60%"; }
     if (s.delta) { const q = eb(prog(lt, 1.4, .5)); s.delta.style.opacity = clamp(q, 0, 1); s.delta.style.transform = "scale(" + (.6 + .4 * q) + ")"; }
     if (s.arc) { const f = (clamp(s.sc.score, -2, 2) + 2) / 4; const q = eo(prog(lt, .2, 1.4)); s.arc.style.strokeDashoffset = 1131 * (1 - f * q); const ang = -90 + 180 * f; const nq = eb(prog(lt, .2, 1.6)); s.needle.style.transform = "rotate(" + (-90 + (ang + 90) * nq) + "deg)"; }
-    if (s.vis) ({ collide: drawCollide, earth: drawEarth, cube: drawCube, wire: drawWire, hammer: drawHammer, light: drawLight, xray: drawXray, versus: drawVersus, ageing: drawAgeing, shield: drawShield, flask: drawFlask, dig: drawDig, scales: drawScales, roots: drawRoots, leafzoom: drawLeafZoom, treemap: drawTreeMap, route: drawRoute, rain: drawRain, drop: drawDrop, words: drawWords, balance: drawBalance, pie: drawPie, family: drawFamily, atom: drawAtom, beam: drawBeam, thermo: drawThermo, scope: drawScope , cup: drawCup, statue: drawStatue, egg: drawEgg, foil: drawFoil, sea: drawSea, lake: drawLake, crown: drawCrown, core: drawCore, quake: drawQuake, vault: drawVault, varna: drawVarna, record: drawRecord, ransom: drawRansom, heist: drawHeist, hallmark: drawHallmark, goldhat: drawGoldHat, rush: drawRush, alloy: drawAlloy, pyrite: drawPyrite, edible: drawEdible, microbe: drawMicrobe, stool: drawStool, fleece: drawFleece, reef: drawReef, hoard: drawHoard })[s.sc.type](s.vis, s.sc, lt);
+    if (s.vis) ({ collide: drawCollide, earth: drawEarth, cube: drawCube, wire: drawWire, hammer: drawHammer, light: drawLight, xray: drawXray, versus: drawVersus, ageing: drawAgeing, shield: drawShield, flask: drawFlask, dig: drawDig, scales: drawScales, roots: drawRoots, leafzoom: drawLeafZoom, treemap: drawTreeMap, route: drawRoute, rain: drawRain, drop: drawDrop, words: drawWords, balance: drawBalance, pie: drawPie, family: drawFamily, atom: drawAtom, beam: drawBeam, thermo: drawThermo, scope: drawScope , cup: drawCup, statue: drawStatue, egg: drawEgg, foil: drawFoil, sea: drawSea, lake: drawLake, crown: drawCrown, core: drawCore, quake: drawQuake, vault: drawVault, varna: drawVarna, record: drawRecord, ransom: drawRansom, heist: drawHeist, hallmark: drawHallmark, goldhat: drawGoldHat, rush: drawRush, alloy: drawAlloy, pyrite: drawPyrite, edible: drawEdible, microbe: drawMicrobe, stool: drawStool, fleece: drawFleece, reef: drawReef, hoard: drawHoard, teeth: drawTeeth })[s.sc.type](s.vis, s.sc, lt);
     if (s.nodes && s.nodes.length) {
       const N = s.sc.nodes, times = N.map(n => n.cue ? cueT(s.sc, n.cue, null) : null);
       const first = times[0] != null ? times[0] : .3; let last = first; times.forEach(x => { if (x != null) last = Math.max(last, x); });
