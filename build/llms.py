@@ -8,7 +8,7 @@ HERE = os.path.dirname(__file__)
 SUMMARY = (f"{BRAND} (goldtallyinternational.com) is a free gold information site for a worldwide audience, owned by Treadstone Design LLC, Dubai. "
            "Its two flagship tools are My Gold Vault, which values a person's gold piece by piece in local units such as vori, tola and grams and in 15 languages, "
            "and the Gold Market Signal, which scores gold market conditions from strong bearish to strong bullish with a live technical reading and a market brief updated four times a day. "
-           "It also publishes live gold prices in 36 currencies and by karat, calculators for gold value, jewellery bills, zakat, units and purity, and new sourced guides every day. "
+           "It also publishes live gold prices in 36 currencies and by karat, live silver prices in 36 currencies, calculators for gold value, jewellery bills, zakat, units and purity, and new sourced guides every day. "
            "Every figure shows its source and time. The site never predicts prices and never tells anyone to buy or sell.")
 
 FACTS = [
@@ -94,17 +94,20 @@ def _bajus():
 PRICE_FIRST = ["usd", "php", "sgd", "hkd"]
 
 
-def _price_ledes(pages):
-    """The bold first sentence(s) of each /gold-price/<cur>/ page, plain text, read from the built page body so
-    the date and figures always match the page."""
+def _price_ledes(pages, metal="gold"):
+    """The bold first sentence(s) of each /<metal>-price/<cur>/ page, plain text, read from the built page body so
+    the date and figures always match the page. Silver (A09 task 202612131853) also takes the /silver-price/ hub lede first."""
     import html, re
     out = []
+    word = metal.capitalize()
     curs = [p["path"].split("/")[2] for p in pages.values()
-            if re.fullmatch(r"/gold-price/[a-z]{3}/", p["path"]) and not p.get("noindex")]
+            if re.fullmatch(rf"/{metal}-price/[a-z]{{3}}/", p["path"]) and not p.get("noindex")]
     curs = [c for c in PRICE_FIRST if c in curs] + sorted(c for c in curs if c not in PRICE_FIRST)
-    for c in curs:
-        pth = f"/gold-price/{c}/"
-        m = re.search(r"<strong>((?:Gold|Gold rate|Gold price)[^<]{0,80}?today.*?)</strong>", pages[pth].get("body") or "", re.S)
+    paths = [f"/{metal}-price/{c}/" for c in curs]
+    if metal == "silver" and "/silver-price/" in pages:
+        paths.insert(0, "/silver-price/")
+    for pth in paths:
+        m = re.search(rf"<strong>((?:{word}|{word} rate|{word} price)[^<]{{0,80}}?today.*?)</strong>", pages[pth].get("body") or "", re.S)
         if not m:
             continue
         t = html.unescape(re.sub(r"<[^>]+>", "", m.group(1)))
@@ -123,6 +126,8 @@ def build(out):
     pages = {p["path"]: p for p in PAGES}
     tools = [_line(h, n, d) for h, n, d, _ in TOOLS]
     prices = [_line(p["path"], p["title"], p["desc"]) for p in PAGES if p["path"].startswith("/gold-price/")]
+    silver = [_line(p["path"], p["title"], p["desc"]) for p in PAGES if p["path"].startswith("/silver-price/") and not p.get("noindex")]
+    sledes = _price_ledes(pages, "silver")
     howto = [_line(f"/guides/{x['slug']}/", x["title"], x["desc"]) for x in newest() if x.get("cat") == "howto"]
     arts = [_line(f"/guides/{x['slug']}/", x["title"], x["desc"]) for x in newest() if x.get("cat") != "howto"]
     reports = [_line(p["path"], p["title"], p["desc"]) for p in sorted(PAGES, key=lambda x: (x["path"] == "/gold-market-report/", x["path"]), reverse=True) if p["path"].startswith("/gold-market-report/") and not p.get("noindex")]
@@ -139,8 +144,13 @@ def build(out):
              "Each line repeats the first statement of the live price page: the gold value at the last reported spot price, "
              "before dealer margins, making charges and tax. The pages update live; figures here change with each build.\n"
              + "\n".join(ledes) + "\n\n" if ledes else "") +
+            ("## Silver prices today (spot-based, dated)\n"
+             "Each line repeats the first statement of the live silver page: the value of pure silver at the last reported spot price, "
+             "before dealer premiums and tax. Figures here change with each build.\n"
+             + "\n".join(sledes) + "\n\n" if sledes else "") +
             "## Flagship tools and calculators\n" + "\n".join(tools) + "\n\n"
             "## Live gold prices\n" + "\n".join(prices) + "\n\n"
+            + ("## Live silver prices\n" + "\n".join(silver) + "\n\n" if silver else "") +
             "## How-to guides\n" + "\n".join(howto) + "\n\n"
             "## Articles\n" + "\n".join(arts) + "\n\n"
             + ("## Daily gold market reports\n" + "\n".join(reports) + "\n\n" if reports else "")

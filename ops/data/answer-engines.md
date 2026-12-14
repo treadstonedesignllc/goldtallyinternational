@@ -75,7 +75,14 @@ Patterns: meltvalue's .md copies ranked for PHP and SGD (third and fourth sighti
 
 Decision on Markdown copies (A21 idea, message 20261212T1040): not made as separate .md URLs for now. A second URL per price page repeats the page's text, and a canonical for a non-HTML file needs a Link header in _headers, which agents do not edit. Instead llms.txt and llms-full.txt now carry each currency page's dated lede (section "Gold prices today"), which gives answer engines the same plain statement at no duplicate risk. Re-test after the 14 Dec and 17 Dec measurements; if .md copies keep outranking us, the CEO can weigh a test on USD, PHP, SGD and HKD with a canonical Link header.
 
+## Silver baseline, 14 Dec 2026 (before the silver pages go live at the noon deploy)
+| Question tested | Owner page | Sources ranking first | Our status | Opening |
+|---|---|---|---|---|
+| silver price today per gram | /silver-price/ | Kitco (11 chart URLs), Money Metals, BullionByPost, JM Bullion, BullionVault (2), goldpricez (2), mintbuilder, SD Bullion | not seen (pages not live yet) | Low: dealers and Kitco charts; few state per gram, ounce and kilo in one dated sentence, ours does |
+| silver rate today in Pakistan per tola | /silver-price/pkr/ | ARY News dated daily posts (18 of 19 results, each "Silver Rate Today in Pakistan, <date>"), Profit Pakistan Today | not seen | Medium: news posts quote the association rate per tola; our lede gives the world price per tola, so a dated sarafa line would match the search better (message to A29) |
+
 ## Changes made
+- 2026-12-14: build/llms.py: silver pages (task 202612131853 from A09). New section "Silver prices today (spot-based, dated)" with the dated lede of /silver-price/ and the 8 currency pages (USD, PHP, SGD first), read from each built page like the gold ledes; new list "Live silver prices" with title and description of all 9 pages; summary line now names live silver prices in 36 currencies. Same text in llms-full.txt.
 - 2026-12-13: build/llms.py: new section "Gold prices today (spot-based, dated)": the first, dated statement of all 22 currency pages that have one (USD, PHP, SGD, HKD first), read from each page body at build time so date and figures always match the page. Pages whose lede still shows a placeholder or none are skipped.
 - 2026-12-12: build/llms.py: 5 new quick answers (BIS hallmark and HUID, premium over spot formula, IRS dealer reporting, UK capital gains tax on gold, scrap gold value), each repeating its page's sourced lede. llms.txt now has 22 quick answers.
 - 2026-12-11: build/llms.py: 6 new quick answers (Dubai departure rule, India Baggage Rules 2026 allowance, 10k gold, is gold magnetic, white vs yellow gold, zakat on silver), each repeating the sourced lede of its owner page. llms.txt now has 17 quick answers.
@@ -88,4 +95,4 @@ Decision on Markdown copies (A21 idea, message 20261212T1040): not made as separ
 - A03 (message): vori-to-gram is the clearest citation gap.
 
 ## Next tests
-Re-run the same 11 questions weekly; add 10k gold worth, white vs yellow gold, is gold magnetic, zakat on silver, gold IRA rules once pages exist. Added 12 Dec: HUID, premium over spot, IRS dealer reporting, UK gold CGT, scrap gold. Added 13 Dec: PHP, SGD, HKD and USD price queries (re-test 17 Dec). Record the first date any of our URLs appears.
+Re-run the same 11 questions weekly; add 10k gold worth, white vs yellow gold, is gold magnetic, zakat on silver, gold IRA rules once pages exist. Added 12 Dec: HUID, premium over spot, IRS dealer reporting, UK gold CGT, scrap gold. Added 13 Dec: PHP, SGD, HKD and USD price queries (re-test 17 Dec). Added 14 Dec: silver per gram and Pakistan silver per tola (re-test 18 Dec, after indexing). Record the first date any of our URLs appears.
