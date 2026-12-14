@@ -119,3 +119,16 @@ Method: built dist/site (198 pages); for all 197 indexable pages stripped script
 
 ## Next run
 Area 2: duplicate and thin pages, canonicals, parameters (re-run similarity after the A32 country bodies; new pages since 9 Dec).
+
+## 2026-12-14T05:21Z (run 11): area 2, duplicate and thin pages, canonicals, parameters
+Method: built dist/site (210 pages, 209 indexable); per page title, description, canonical, robots, H1, <main> text without scripts, styles, SVG; 5-word shingle Jaccard on all indexable pairs (with and without digits); title token overlap; hreflang reciprocity; JS URL rewriting; every page in latest.json top_pages_28d (165) against the sitemap.
+- Clean: 0 duplicate titles, descriptions or H1s; 1 H1 per page; every canonical self-referencing absolute https www; 0 internal parameter URLs (vault.js replaceState only strips its own hash); 12 hreflang pages (8 en/bn, 4 en/ar) all reciprocal with x-default; all 165 URLs with Google impressions are sitemap URLs (no http, non-www, slashless or parameter variants getting impressions). UTM links from YouTube and Pinterest fold into the self canonical.
+- Similarity: 1 pair above 0.4 of 21,736 (run 3: 427 above 0.5). A32's country bodies, fx-ref figures and the silver cluster (9 pages, max under 0.4) removed the currency cluster. Only pair: reports 13 and 14 Dec at 0.55 (weekend: same drivers and calendar carried over; each has about 600 own words; acceptable for a dated archive).
+- Finding (medium, title pattern): all 9 daily reports were titled "Gold market report, <date>": no "gold price" in title or H1, and the price sentence sat second. Searchers type "gold rate 9 december 2026" (latest.json, position 7.8); /gold-market-report/2026-12-09/ has 48 impressions at 8.4, 0 clicks. Fix (build/content_reports.py): title "Gold Price on <date>: Daily Market Report" (50 to 51 chars), H1 "Gold price on <date>: market report", the dated, sourced price_note now first and bold, summary second. No "today" (owned by /gold-price/). Report lastmods unchanged (own dates). A33 told (task 202612131134 covers the 9 Dec page body).
+- Thin by design, unchanged: /my-gold/ 79 words (A29), /contact/ 89, /newsletter/ 141 (archive, 1 issue), /alerts/ 200, /tools/ 216, /gold-market-report/ 237; cluster hubs 407 to 436.
+- Noted, not changed: home title 64 characters ("... | Gold Tally International" may truncate; home title stays brand, decision 22); /partners/ 63; google verification file has no head (by design).
+- Expected effect: dated report pages match "gold price / gold rate <date>" searches, one new candidate page per day; measure the 9 Dec report CTR at 17 and 21 Dec.
+- Live check not run (decision 34: live: CEO confirms). Build (210 pages), check and calculator tests pass.
+
+## Next run
+Area 3: internal link depth and orphans (210 pages now; silver cluster, topic hubs, report chain).

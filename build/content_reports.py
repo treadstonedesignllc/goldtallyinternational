@@ -46,12 +46,12 @@ def report(day, b, prev_day, next_day):
         nav += f'<a class="btn btn-line" href="/gold-market-report/{prev_day}/">Previous: {long_date(prev_day)}</a> '
     if next_day:
         nav += f'<a class="btn btn-line" href="/gold-market-report/{next_day}/">Next: {long_date(next_day)}</a>'
-    body = f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>Gold market report: {long_date(day)}</h1>
+    body = f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>Gold price on {long_date(day)}: market report</h1>
 <p class="lede">{e(b["headline"])}</p>
 <p class="mt1"><span class="sx-pill sx-{_dir(f)}">Fundamental reading: {_label(f)} ({f:+.2f})</span></p></div></div></section>
 <section class="band"><div class="wrap layout"><article class="prose">
-<p><strong>{e(b["summary"])}</strong></p>
-<p>{e(b["price_note"])}</p>
+<p><strong>{e(b["price_note"])}</strong></p>
+<p>{e(b["summary"])}</p>
 <h2>What moved gold</h2><ul>{factors}</ul>
 <h2>The news behind it</h2><ul>{news}</ul>
 {f"<h2>Events ahead</h2><ul>{cal}</ul>" if cal else ""}
@@ -61,7 +61,10 @@ def report(day, b, prev_day, next_day):
 <p class="callout">This report describes market conditions on the day it was written. It is not investment advice and does not predict prices or tell anyone to buy or sell.</p>
 <p class="mt2">{nav}</p>
 </article><aside class="aside"><div class="card"><h2>Live tools</h2><ul><li><a href="/gold-market-signal/">Gold Market Signal</a></li><li><a href="/my-gold/">My Gold Vault</a></li><li><a href="/gold-price/">Live gold price</a></li></ul></div></aside></div></section>'''
-    title = f"Gold market report, {long_date(day)}"
+    # A34 (14 Dec): every report was titled "Gold market report, <date>"; searchers type "gold price / gold rate <date>"
+    # (latest.json: "gold rate 9 december 2026" at 7.8). Title, H1 and the first paragraph now answer that query with the
+    # dated, sourced price sentence; the date keeps each title unique. Reports never take "today" (owned by /gold-price/).
+    title = f"Gold Price on {long_date(day)}: Daily Market Report"
     desc = b["headline"] + ". Rates, the dollar, central banks and the news that moved gold."
     # Measure the escaped length, as build.py writes it (an apostrophe becomes &#x27;). Never cut mid-word (A14 fix, A05 escape fix).
     _esc_len = lambda t: len(__import__("html").escape(t))
