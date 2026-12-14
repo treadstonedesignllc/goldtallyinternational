@@ -286,7 +286,7 @@ def vault_page():
 
 # ---------------------------------------------------------------- /bn/guides/zakat-on-gold-explained/
 SRC_ZAKAT = [
-    ("যুগান্তর, ২২ ফেব্রুয়ারি ২০২৬: সাড়ে সাত ভরি স্বর্ণ বা সাড়ে বায়ান্ন তোলা রূপার নিসাব", "https://www.jugantor.com/islam-life/1069066"),
+    ("যুগান্তর, ২২ ফেব্রুয়ারি ২০২৬: সাড়ে সাত ভরি Gold বা সাড়ে বায়ান্ন তোলা রূপার নিসাব", "https://www.jugantor.com/islam-life/1069066"),
     ("যুগান্তর, ২৫ ফেব্রুয়ারি ২০২৬: ২০২৬ সালের ফিতরা ও ৫২.৫ ভরি রুপা ধরে নিসাব ২,৩০,০০০ টাকা", "https://www.jugantor.com/islam-life/1070385"),
     ("National Zakat Foundation: ভরি, তোলা থেকে গ্রামে রূপান্তর (৮৭.৪৮ গ্রাম নিসাব)", "https://nzf.org.uk/knowledge/how-do-you-convert-your-gold-from-bhoris-tolas-and-voris-into-grams/"),
     ("Islamic Relief Worldwide: Nisab (৮৭.৪৮ গ্রাম Gold, ৬১২.৩৬ গ্রাম রুপা)", "https://islamic-relief.org/zakat/nisab/"),
@@ -386,3 +386,4 @@ vault_page()
 zakat_page()
 
 import content_local_ar  # noqa: E402,F401  Arabic pages (A12)
+import content_local_ur  # noqa: E402,F401  Urdu pages (A12)

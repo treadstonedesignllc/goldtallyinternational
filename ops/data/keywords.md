@@ -254,4 +254,7 @@ Owner's rule: "Gold" stays in English on our pages in every language, so our pag
 | سعر الذهب اليوم في مصر، سعر جرام الذهب عيار 21 في مصر، سعر الذهب عيار 18 اليوم | rate | EG | ar | /ar/gold-price/egp/ | built 13 Dec (deploys 14 Dec) | P1 |
 | سعر الجنيه الذهب اليوم، وزن الجنيه الذهب، ضريبة المصنعية على الذهب في مصر، الدمغة | coin, tax | EG | ar | /ar/gold-price/egp/ (pound and VAT sections) | built 13 Dec | P2 |
 Arabic note: "سعر الذهب اليوم" showed 7 impressions at position 36 with no Arabic page (ops/data/gsc/full-2026-12-11.md). Our pages write "سعر Gold اليوم" (owner's rule); searchers' forms above are data.
-Next: Urdu (/ur/gold-price/pkr/, rtl) and Hindi (/hi/gold-price/inr/); Bangla Dhaka page and selling guide.
+| آج سونے کا ریٹ، سونے کی قیمت آج پاکستان، فی تولہ سونے کا ریٹ، 22 قیراط سونے کا ریٹ (searchers' forms; page writes "Gold" in English, decision 49) | rate | PK | ur | /ur/gold-price/pkr/ | Prices by country and city | built 14 Dec (deploys 15 Dec) | P1 |
+| 10 گرام سونے کا ریٹ، تولہ کتنے گرام کا ہوتا ہے، ماشہ رتی، سونے کے زیورات پر سیلز ٹیکس | rate, units, tax | PK | ur | /ur/gold-price/pkr/ (units and tax sections) | Prices by country and city | built 14 Dec | P2 |
+
+Next: Hindi (/hi/gold-price/inr/); Bangla Dhaka page and selling guide.

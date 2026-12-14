@@ -252,6 +252,7 @@ Each line repeats the first statement of the live price page: the gold value at 
 - [Gold এর যাকাত: সাড়ে সাত ভরি নিসাব, হিসাব ও উদাহরণ](https://www.goldtallyinternational.com/bn/guides/zakat-on-gold-explained/): কত ভরি Gold থাকলে যাকাত দিতে হয়, ২২ ও ২১ ক্যারেটে নিসাব কত ভরি, ব্যবহারের গহনা নিয়ে মত, আর BAJUS রেটে ২.৫% যাকাতের পূর্ণ উদাহরণ। (language: bn)
 - [سعر Gold اليوم في دبي: عيار 24 و22 و21 للغرام](https://www.goldtallyinternational.com/ar/gold-price/aed/): سعر Gold اليوم في دبي من Dubai Gold and Jewellery Group لعيار 24 و22 و21 و18 للغرام والتولة، مع ضريبة القيمة المضافة والمصنعية والسعر العالمي بالدرهم. (language: ar)
 - [سعر Gold اليوم في مصر: عيار 21 و24 و18 للجرام](https://www.goldtallyinternational.com/ar/gold-price/egp/): سعر Gold اليوم في مصر بالجنيه لجرام عيار 21 و24 و18، وقيمة جنيه Gold، مع المصنعية وضريبة القيمة المضافة عليها والدمغة والسعر العالمي المباشر. (language: ar)
+- [آج Gold کا ریٹ پاکستان میں: 24 اور 22 قیراط فی تولہ](https://www.goldtallyinternational.com/ur/gold-price/pkr/): آج پاکستان میں Gold کا ریٹ فی تولہ، فی گرام اور 10 گرام: 24، 22، 21 اور 18 قیراط کا صرافہ ریٹ، 3% سیلز ٹیکس، بنوائی کی مثال اور روپے میں لائیو عالمی ریٹ۔ (language: ur)
 
 ## Trust and methodology
 - [Methodology and data sources](https://www.goldtallyinternational.com/methodology/): How Gold Tally International gets its gold and currency prices, the formulas and constants every tool uses, rounding rules and known limits.
