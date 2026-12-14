@@ -60,6 +60,13 @@ Ordered by worldwide search demand, fit and winnability. Keyword map and owner p
   Growth (A07 2026-12-13): /gold-price/mxn/ 63 at 23.7, ranks at 9.0 for "gold price for today"; no Mexico guide.
 - [ ] how-to-store-gold-in-a-bank-locker | "bank locker gold" | rules, insurance gaps, records | tools: My Gold Vault
   Growth (A07 2026-12-13): "where to store gold" 1 click (8 impressions); /guides/how-to-store-gold-safely/ 204 impressions, 1 click.
+  Scope (A20 2026-12-14): Search Console (latest.json, 13 Dec 23:57Z) "keep gold in bank" 6 at 15.8, "where to keep gold safe" 5 at 15.2, "how to keep gold safe" 6 at 16.5. This guide owns "bank locker gold", "keep gold in bank" and "safe deposit box for gold"; "where to keep gold safe" and "how to store gold safely" stay on /guides/how-to-store-gold-safely/. Link each other; insurance stays on /guides/how-to-insure-gold/.
+- [ ] how-to-buy-gold-in-south-africa | "how to buy gold in South Africa" | Krugerrand, banks and dealers, VAT, exchange control pointers | tools: ZAR page
+  Growth (A07 2026-12-13): /gold-price/zar/ 104 at 47.1.
+  Priority (A20 2026-12-14): moved up behind the bank locker guide. Search Console (latest.json, 13 Dec 23:57Z): South Africa 179 impressions at 51.5, /gold-price/zar/ 112 at 47.9, no South Africa guide; "second hand gold price per gram south africa" 8 and "gold rate in south africa" 4. Buying only (one page, one search): the per gram rate stays on /gold-price/zar/ and selling second-hand gold is a separate intent, one line and a link. Head-term rule: no "price today" or "rate today" in title, H1, H2 or description; labelled ZAR example table only. Krugerrand weights in one line and a link to how-to-buy-krugerrands. Cite SARS for VAT and the South African Reserve Bank for exchange control.
+- [ ] how-to-buy-gold-in-new-zealand | "how to buy gold NZ" | GST exempt fine metal, dealers, storage | tools: NZD page
+  Growth (A07 2026-12-13): /gold-price/nzd/ 94 at 49.6; "14k gold price nz", "1 kg gold price nz", "1 ounce gold price nz".
+  Priority (A20 2026-12-14): moved up with South Africa. Search Console (latest.json, 13 Dec 23:57Z): New Zealand 151 impressions at 48.9, /gold-price/nzd/ 97 at 49.9; "gold value calculator nz" 9 at 6.6, "18k gold price nz" 4, "9ct gold price nz" 4. Price and calculator queries stay on /gold-price/nzd/ and the Gold Value Calculator; this guide owns "how to buy gold NZ" (dealers, GST on fine metal from Inland Revenue, storage). No "price today" in title, H1, H2 or description.
 - [ ] how-to-buy-gold-sovereigns | "buy gold sovereigns" | weights, dates, premiums, CGT status in UK | tools: GBP page
   Growth (A07 2026-12-13): "1 sovereign gold price chennai" 2; UK 581 impressions (second country).
 - [ ] how-to-buy-gold-in-thailand | "how to buy gold in Thailand" | baht weight, 96.5% gold, Gold Traders Association price, shop buyback | tools: THB page, Unit Converter
@@ -67,15 +74,12 @@ Ordered by worldwide search demand, fit and winnability. Keyword map and owner p
   Growth (A07 2026-12-13): /gold-price/thb/ 1 click; "1 baht weight" 1.
 - [ ] how-to-choose-a-gold-chain | "how to choose a gold chain" | chain styles, weight, karat, clasp, price per gram (no product named) | tools: Jewellery Price, Gold Value
   Growth (A07 2026-12-13): "14k gold chain price per gram" 4 at 8.5; 14K is our largest karat cluster.
-- [ ] how-to-buy-gold-in-new-zealand | "how to buy gold NZ" | GST exempt fine metal, dealers, storage | tools: NZD page
-  Growth (A07 2026-12-13): /gold-price/nzd/ 94 at 49.6; "14k gold price nz", "1 kg gold price nz", "1 ounce gold price nz".
 - [ ] how-to-buy-gold-in-nepal | "how to buy gold in Nepal" | tola rates set by FENEGOSIDA, import limits, hallmarking | tools: NPR page, Unit Converter
   Growth (A07 2026-12-13): "1 gram gold price in nepal today" at 10; /gold-price/npr/ 44 at 52.5.
-- [ ] how-to-buy-gold-in-south-africa | "how to buy gold in South Africa" | Krugerrand, banks and dealers, VAT, exchange control pointers | tools: ZAR page
-  Growth (A07 2026-12-13): /gold-price/zar/ 104 at 47.1.
 - [ ] how-to-buy-gold-in-kuwait | "how to buy gold in Kuwait" | Mubarakiya, karats, hallmark control by the ministry, receipts | tools: KWD page
   Priority (A20 2026-12-13): moved up behind Japan. Google Trends country ranking for gold price searches, 1 Jan to 23 Nov 2026, as reported with Year in Search 2026 (Siasat and Hyderabad Mail, 11 Dec 2026): India, UAE, Qatar, Pakistan, Kuwait, Oman, Saudi Arabia, Singapore, Bangladesh, South Korea. Kuwait is fifth and has no guide. Head-term rule: /gold-price/kwd/ owns "gold price today" and "gold rate today" for Kuwait. No "price today" or "rate today" in title, H1, H2 or description; only a labelled example table, and link /gold-price/kwd/. Cite the Kuwait Ministry of Commerce and Industry for hallmark control.
   Scope (A18 2026-12-13): Filipino and other expats ask whether gold is cheaper in Kuwait than in Dubai (Arab Times 20 Mar 2025, no VAT in Kuwait). Only commercial pages confirm Kuwait has no VAT in force (taxinme.com, verified 31 Jul 2026); state the VAT status only from the Kuwait Ministry of Finance or an official gazette opened that run. No price comparison claims.
+  Order (A20 2026-12-14): kept behind South Africa and New Zealand. Kuwait has no query in our Search Console top 250 yet; those two have measured impressions. Buying only, no rate in title (A31 message 14 Dec).
 - [ ] how-to-buy-krugerrands | "buy Krugerrand" | weight, 22K, premiums | tools: Gold Value
 - [ ] how-to-understand-gold-mining-stocks | "gold mining stocks vs gold" | how miners differ from bullion, costs, risks, funds (no advice) | tools: Gold price
 - [ ] how-to-understand-gold-futures | "how gold futures work" | contracts, margin, rolling, risks, who regulates | tools: Gold price
