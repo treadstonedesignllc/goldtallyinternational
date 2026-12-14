@@ -1,1 +1,285 @@
-{}
+{
+ "id": "sample-40",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "slot_utc": "2026-12-14T18:00Z",
+ "music": "cinematic",
+ "title": "The Golden Fleece may have been a real gold trap",
+ "lesson": "In Greek legend, Jason and the Argonauts sailed to Colchis, in today's Georgia, for the fleece of a golden ram. The streams of the Caucasus there carry flakes of gold washed out of the rocks. About 2,000 years ago the Greek geographer Strabo wrote that people caught this gold with troughs and fleeces laid in the torrents, and that this was the origin of the Golden Fleece story. In 2014 geologists reported that people in Svaneti, Georgia, still lay sheepskins in streams to catch gold.",
+ "surprise": "The most famous treasure in Greek myth may have started as a sheepskin left in a stream to trap gold, and the trick is still used in Georgia's mountains.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "goldfield",
+   "camera": "punch",
+   "prop": {
+    "type": "fleece",
+    "pos": "left"
+   },
+   "title": "The Golden Fleece may have been a real gold trap.",
+   "highlight": [
+    "real",
+    "trap."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "say": "The Golden Fleece from the Greek legend? It may have been a real gold trap.",
+   "sfx": [
+    {
+     "at": "Fleece",
+     "s": "ding"
+    },
+    {
+     "at": "real",
+     "s": "impact"
+    },
+    {
+     "at": "trap.",
+     "s": "whoosh"
+    }
+   ]
+  },
+  {
+   "type": "fleece",
+   "mode": "myth",
+   "title": "The legend",
+   "name_cue": "Jason",
+   "place_cue": "Colchis,",
+   "cue": "golden",
+   "q_cue": "why",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "say": "In the legend, Jason and the Argonauts sailed to Colchis, in today's Georgia, to take a golden ram's fleece. But why a fleece?",
+   "sfx": [
+    {
+     "at": "Jason",
+     "s": "whoosh"
+    },
+    {
+     "at": "Colchis,",
+     "s": "pop"
+    },
+    {
+     "at": "golden",
+     "s": "ding"
+    },
+    {
+     "at": "why",
+     "s": "impact"
+    }
+   ]
+  },
+  {
+   "type": "fleece",
+   "mode": "river",
+   "title": "Gold in the mountain streams",
+   "cue": "flakes",
+   "rock_cue": "rocks.",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "say": "Colchis had real gold. Its mountain streams wash tiny flakes of it out of the rocks.",
+   "sfx": [
+    {
+     "at": "gold.",
+     "s": "coin"
+    },
+    {
+     "at": "streams",
+     "s": "whoosh2"
+    },
+    {
+     "at": "flakes",
+     "s": "pop"
+    },
+    {
+     "at": "rocks.",
+     "s": "ding"
+    }
+   ]
+  },
+  {
+   "type": "fleece",
+   "mode": "trap",
+   "title": "The trick",
+   "name_cue": "Strabo",
+   "cue": "sheepskins",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "say": "About 2,000 years ago, the Greek writer Strabo described how people caught it. They laid sheepskins in the streams.",
+   "sfx": [
+    {
+     "at": "2,000",
+     "s": "riser"
+    },
+    {
+     "at": "Strabo",
+     "s": "ding"
+    },
+    {
+     "at": "sheepskins",
+     "s": "whoosh"
+    },
+    {
+     "at": "streams.",
+     "s": "impact"
+    }
+   ]
+  },
+  {
+   "type": "fleece",
+   "mode": "golden",
+   "title": "Heavy gold gets stuck",
+   "stick_cue": "heavy",
+   "lift_cue": "Lift",
+   "cue": "Strabo",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "say": "Water rushes through, but heavy gold gets stuck in the wool. Lift it out, and it glitters. Strabo said that's where the legend came from.",
+   "sfx": [
+    {
+     "at": "rushes",
+     "s": "whoosh2"
+    },
+    {
+     "at": "stuck",
+     "s": "pop"
+    },
+    {
+     "at": "Lift",
+     "s": "riser"
+    },
+    {
+     "at": "glitters.",
+     "s": "coin"
+    },
+    {
+     "at": "legend",
+     "s": "ding"
+    }
+   ]
+  },
+  {
+   "type": "fleece",
+   "mode": "today",
+   "title": "Still done today",
+   "year_cue": "2014,",
+   "name_cue": "Svaneti,",
+   "cue": "still",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "say": "And here's the twist. In 2014, geologists reported that in Svaneti, Georgia, people still lay sheepskins in streams to catch gold.",
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "riser"
+    },
+    {
+     "at": "2014,",
+     "s": "impact"
+    },
+    {
+     "at": "Svaneti,",
+     "s": "pop"
+    },
+    {
+     "at": "still",
+     "s": "impact"
+    },
+    {
+     "at": "gold.",
+     "s": "coin"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "setting": "goldfield",
+   "prop": {
+    "type": "fleece",
+    "pos": "left"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "happy",
+     "pose": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "So the most famous treasure in Greek myth may have started as a clever way to catch gold.",
+   "sfx": [
+    {
+     "at": "treasure",
+     "s": "ding"
+    },
+    {
+     "at": "clever",
+     "s": "pop"
+    },
+    {
+     "at": "gold.",
+     "s": "coin"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "line": "A legend with real gold",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden.",
+   "sfx": [
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ]
+  }
+ ],
+ "caption": "The Golden Fleece from the Greek legend may have been a real gold trap.\n\nIn the myth, Jason and the Argonauts sailed to Colchis, in today's Georgia, to take the fleece of a golden ram. Colchis really had gold: streams running down from the Caucasus wash tiny flakes of it out of the rocks.\n\nAbout 2,000 years ago, the Greek geographer Strabo wrote that people there caught this gold with troughs and fleeces laid in the torrents, and that this was the origin of the Golden Fleece story. The water flows through the wool, but the heavy gold gets caught in it.\n\nThe twist: in 2014, geologists reported that people in Svaneti, in the mountains of Georgia, still lay sheepskins in streams to catch gold. Historians still debate how much of the legend this explains, but the trick is real.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#goldenfleece",
+  "#greekmythology",
+  "#georgia",
+  "#history",
+  "#didyouknow"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-golden-fleece",
+ "sources": [
+  "Strabo, Geography 11.2.19 (written between about 20 BCE and 24 CE), Hamilton and Falconer translation, as quoted by Jason Colavito: 'In their country the winter torrents are said to bring down even gold', which the people collect in troughs pierced with holes and lined with fleeces, the source of 'the fable of the golden fleece'. https://www.jasoncolavito.com/blog/media-fleeced-by-claim-argonauts-mined-gold-in-georgia",
+  "Science News, 2014, 'Golden Fleece myth was based on real events, geologists contend' (Okrostsvaridze et al., Quaternary International, published online 20 Nov 2014, doi 10.1016/j.quaint.2014.07.064): Svaneti streams carry gold eroded from the bordering rock; 'Present-day miners place entire sheepskins in streambeds within 100 to 500 meters of gold deposits'. https://www.sciencenews.org/article/golden-fleece-myth-was-based-real-events-geologists-contend",
+  "ScienceAlert, 'New evidence suggests Jason and the Golden Fleece was based on true events': locals in Svaneti have used sheepskins to extract river gold; authors: 'The end result of this technique of gold recovery river gravels was a gold imprinted sheepskin'. https://www.sciencealert.com/new-evidence-suggests-jason-and-the-golden-fleece-was-based-on-true-events",
+  "Jason Colavito, 2 Dec 2014 (sceptical view, same page as above): the myth's fleece was 'the skin of the divine ram that carried Phrixus from Greece to Colchis'; Strabo's explanation is one of several ancient rationalizations, so the reel says 'may have been'."
+ ],
+ "notes": "Built 14 Dec slot 2 from the open topic list (no READY drafts). Sources opened this run: Science News, ScienceAlert, Colavito (quotes Strabo 11.2.19). Wikipedia (Chrysomallus) could not be opened; Strabo's Book 11 text was not reached on archive.org, so the Strabo wording rests on Colavito's quoted translation, consistent with Science News ('historical descriptions ... go back about 2,000 years'). Hedged as 'may have been' because Colavito disputes the study's wider claims. New scene type 'fleece' (myth, river, trap, golden, today) and prop 'fleece'; pronunciations added for Colchis and Svaneti."
+}
