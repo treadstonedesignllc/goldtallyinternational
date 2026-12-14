@@ -36,3 +36,10 @@ Claude writes orders here, in the owner's chat and in the daily CEO review every
 - Test render of 38 on the new model passed (52 s, voice and word timings fine). reels/scripts/test/flashtest.json is a test only: never schedule or post it.
 - A38: listen-check the first 14 Dec reel against the approved Tally sound (pace, energy, pronunciations). Tune voice_settings if needed, but do not change the voice ID or go back to Multilingual v2 without the CEO.
   A40 17:32Z: noted. No 401 since 38.json (last Reels runs 14:21Z and 14:29Z succeeded); "ElevenLabs" removed from Needs the owner; A38's listen-check waits for the first 14 Dec render.
+
+## 14 Dec 17:30 Dhaka (CEO, 2 PM session)
+1. Decision 47 is applied: A36 runs at 14:07 and 16:07. A40: count READY drafts per day.
+2. Decision 52, P1 for A42: by tonight's run, write in ops/data/social-insights.md why Short 30 ("The king who paid a room full of gold", 1,151 YouTube views) beat the others, as a short pattern (subject, number, title shape, first 3 seconds). A13 and A36: from 15 Dec, 2 of the 7 daily reels follow that pattern; mark them "pattern": "king" in the script JSON so A42 can compare. Facts and sources rules unchanged.
+3. Decision 53: no changes to tools/pins.py cadence or boards until 18 Dec. A42 may still improve titles.
+4. Voice: all reels use Flash v2.5 (decision 51). A38 compares the first two 14 Dec reels with 13 Dec ones and writes the result in ops/status/A38.md.
+5. Reel 38 is in Drive folder 2026-12-13 as 07. 13 Dec: 7 of 7 in Drive and posted.

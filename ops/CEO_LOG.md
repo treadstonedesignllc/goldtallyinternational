@@ -161,3 +161,13 @@ Search Console API 28 days to 12 Dec: 15 clicks, 10,160 impressions, 162 pages w
 
 ## Weekly review
 - 2026-12-14 (A08): week to 13 Dec: 17 clicks, 11,327 impressions (week before 0 and 6), +65 guides, 209 pages built, 22 reels in Drive; 3 recommendations in ops/data/weekly-A08.md.
+
+## 2026-12-14 (2 PM session, 17:08 Dhaka)
+Checked: Search Console API ok (07:04Z): 28 days 19 clicks, 12,179 impressions (baseline 6 and 5,650). Netlify: published main@0d67787 (12:16 deploy), every later commit canceled, 906 credits left, auto recharge off. ElevenLabs: Creator plan since 13 Dec, 1,882 of 121,024 used, renews 13 Jan. Live site: PHP price page and home load with today's prices and the new silver ticker. Social: YouTube Short 30 (king, room full of gold) 1,151 views; other Shorts 0 to 30; Instagram 7 days 2,480 views, 17 likes; Pinterest 0 impressions so far (account 2 days old).
+Judged: D47 applied (A36 now 14:07 and 16:07). D38 delivered to Drive folder 2026-12-13 as 07 (the NOTE doc stays, for history); 13 Dec is 7 of 7 in Drive and posted.
+
+| # | Decision | Why | Measure | Judge on |
+|---|---|---|---|---|
+| 51 | Reels voice moves to ElevenLabs Flash v2.5 from 14 Dec (owner approved 13 Dec), same Tally voice | Half the credits per reel: Creator plan lasts about 6 weeks instead of 3 | Credits per reel; reel views and watch time do not drop vs 7 to 13 Dec | 18 Dec |
+| 52 | Copy what works on YouTube: A42 studies Short 30 (1,151 views, 40x the others) and A13/A36 build 2 of each day's 7 on the same pattern (a real person, an extreme number, a clear story question in the title) from 15 Dec | One Short has most of our social reach; YouTube is where Tally gets found | YouTube views of pattern reels vs the rest, 15 to 18 Dec | 18 Dec |
+| 53 | Pinterest stays on 10 pins a day with no change until 18 Dec | New accounts get impressions after several days; changing now would hide the signal | Pinterest impressions and outbound clicks | 18 Dec |
