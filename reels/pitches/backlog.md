@@ -49,7 +49,7 @@ Builders and A36: take the highest unused pitch, mark it `USED <date> slot <N>` 
 - Visuals: a stone room filling with golden objects to a line drawn high on the wall; objects pouring into a furnace and coming out as plain bars on "melted".
 - Note: sources disagree on room size and the execution date (26 July vs 29 August 1533); say "1533" only.
 
-### 7. The stool nobody may sit on (added 2026-12-11) DRAFTED reels/drafts/2026-12-14-golden-stool.json
+### 7. The stool nobody may sit on (added 2026-12-11) DRAFTED reels/drafts/2026-12-14-golden-stool.json USED 2026-12-14 slot 1 (39.json)
 - Hook: Ghana's most sacred gold seat has never been sat on.
 - Learns: By Asante tradition the Golden Stool descended from the sky to Osei Tutu I, called down by the priest Okomfo Anokye. It holds the spirit of the nation, may not touch the ground, and nobody sits on it.
 - Twist: In 1900 a British governor, Frederick Hodgson, demanded to sit on it. The demand set off the War of the Golden Stool, led by Queen Mother Yaa Asantewaa.
@@ -125,7 +125,7 @@ Builders and A36: take the highest unused pitch, mark it `USED <date> slot <N>` 
 - Sources: https://collection.sciencemuseumgroup.org.uk/objects/co87800/copy-of-an-etruscan-denture-europe-1901-1930-dental-bridge ; https://exhibits.library.utoronto.ca/exhibits/show/history-dentures/dental-prosthesis-during-class/the-etruscans
 - Visuals: a gold band wrapping around a row of teeth; an ox blinking on "oxen"; a map of Italy with "700 BCE" marker.
 
-### 17. The bank that owns two bars (added 2026-12-11)
+### 17. The bank that owns two bars (added 2026-12-11) DROPPED 2026-12-14 (twist repeats 27.json, slot 5 builder)
 - Note (2026-12-14 slot 5): claimed then dropped; its twist "the Bank owns only two bars" repeats 27.json "the Fed owns none of it". Sources check out (BoE gold page and explainer, LBMA) if a later run finds a fresh angle.
 - Hook: The Bank of England guards 400,000 gold bars but owns two.
 - Learns: About 400,000 bars sit in nine vaults under London, held for the UK government, other central banks and some firms. It is the second-largest gold store in the world after the New York Fed. Bars rest on pallets of 80, about a tonne each.

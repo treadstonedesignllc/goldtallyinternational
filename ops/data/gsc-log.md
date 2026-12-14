@@ -2,6 +2,16 @@
 
 One short entry per run, newest first.
 
+## 2026-12-14T11:34Z (17:34 Dhaka, 14 Dec), A40 run 17
+- latest.json: status "ok", checked 07:04Z (the 11:05Z pull had not landed by 11:34Z). history.csv: 9 days, 5 to 13 Dec (13 Dec now 4 clicks, 1,794 impressions at 34.9).
+- 28 days to 13 Dec: **19 clicks, 12,179 impressions, CTR 0.16%, position 31.4**, 168 pages. Change since run 16 (23:57Z pull): clicks 17 to 19, impressions +846, position 30.5 to 31.4 (13 Dec filled in with deep UK impressions), pages 165 to 168. Previous week: none (30 Nov to 6 Dec had 6 impressions; 7-day and 28-day totals are the same). Baseline for 17 Dec: 6 clicks, 5,650, 34.6.
+- New clicks: /bn/gold-price/bdt/ 2 to 3 (183 at 17.1) and /guides/bringing-gold-to-india-from-abroad/ 0 to 1 (112 at 11.1, rising 12.4 to 11.1). By country: Bangladesh 4, Saudi Arabia 2. Mobile 13 of 19 clicks (CTR 0.31% vs desktop 0.06%).
+- Risers: UK selling-tax guide 44 to 169 impressions but at 83.4 (was 77.3); UK country 685 to 921 at 59.2. Saudi buying guide 100 at 12.2 with 0 clicks (waits on A31's 17 Dec read, no task). Dubai customs allowance 80 at 9.2. USD 1,269 at 9.4, BRL 853 at 9.6, PHP 706 at 9.2: still 0 clicks, title freeze to 17 Dec.
+- Fallers: /guides/22k-vs-24k-gold/ 41.2 to 48.8 (47), /guides/how-to-buy-gold-in-the-uk/ 60.9 to 66.7 (176), scrap gold guide 71.6 to 77.2 (row 85 live today).
+- New queries: "how to value scrap gold" 8 at 85, "what is scrap gold" 7 at 97, "tax on selling gold uk" 6 at 87, "gold tax rules uk" 5 at 88, "gold sign number" 5 at 10.0, "30 karat gold" 4 at 7.5, "how to redeem sovereign gold bond" 4 at 68.5. Head terms: "gold rate today" 623 at 9.2, "gold price for today" 453 at 8.8, Tucson 1,074 at 8.0.
+- Sitemap: 197 submitted, 0 errors, 0 warnings, last downloaded 13 Dec 18:03Z (silver URLs go in at Google's next read; build has 208).
+- Tasks: A19 P2 links into the UK tax guide (202612141134); A11 P3 check of the two falling guides; message to A20 (new queries). Deploy 0d67787 went live 12:16 Dhaka: first pull with today's titles live is 15 Dec.
+
 ## 2026-12-14T05:33Z (11:33 Dhaka, 14 Dec), A40 run 16
 - latest.json: status "ok", checked 2026-12-13T23:57Z (the 05:05Z pull had not landed by 05:33Z). history.csv: 9 days, 5 to 13 Dec (13 Dec partial, now 2 clicks, 948 impressions at 26.7).
 - 28 days to 13 Dec: **17 clicks, 11,333 impressions, CTR 0.15%, position 30.5**, 165 pages. Change since run 15 (18:00Z pull): clicks 15 to 17, impressions 10,843 to 11,333 (+490), position 30.6 to 30.5, pages unchanged. Previous week: none (30 Nov to 6 Dec had 6 impressions; 7-day and 28-day totals are the same). Baseline for 17 Dec: 6 clicks, 5,650, 34.6.

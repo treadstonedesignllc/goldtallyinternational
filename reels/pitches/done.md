@@ -32,7 +32,7 @@
 - White gold is not really white (35.json, delivered 2026-12-13 slot 4)
 - Fool's gold can hide real gold (36.json, delivered 2026-12-13 slot 5)
 - You can eat gold but it does nothing (37.json, delivered 2026-12-13 slot 6)
-- The bacteria that make gold to survive (38.json, 2026-12-13 slot 7: rendered 20:30 after the voice plan was upgraded and posted through Postiz; NOT in Drive, slot 07 folder holds only the NOTE doc)
+- The bacteria that make gold to survive (38.json, 2026-12-13 slot 7: rendered 20:30 after the voice plan was upgraded and posted through Postiz; uploaded to Drive folder 2026-12-13 as 07 at the CEO 2 PM session on 14 Dec, NOTE doc kept for history)
 - Nobody has sat on this gold stool in 300 years (39.json, delivered 2026-12-14 slot 1)
 - The Golden Fleece may have been a real gold trap (40.json, delivered 2026-12-14 slot 2)
 - One basin gave the world a third of its gold (41.json, delivered 2026-12-14 slot 3)
