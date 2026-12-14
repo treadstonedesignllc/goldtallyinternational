@@ -37,4 +37,4 @@
 - The Golden Fleece may have been a real gold trap (40.json, delivered 2026-12-14 slot 2)
 - One basin gave the world a third of its gold (41.json, delivered 2026-12-14 slot 3)
 - A metal detector found 5 kilos of war gold (42.json, delivered 2026-12-14 slot 4)
-- IN PROGRESS 2026-12-14 slot 5: Gold teeth from 2,600 years ago (43.json)
+- Gold teeth from ancient Italy (43.json, delivered 2026-12-14 slot 5)
