@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-12-14T02:40Z",
+ "run_utc": "2026-12-14T13:22Z",
  "channels": {
   "youtube": {
    "id": "cmxk91c3z13f1mx07edexhf2x",
@@ -86,10 +86,10 @@
    "name": "Gold Tally International",
    "last_7_days": {
     "Reach": {
-     "sum": 2129.0,
-     "last": 232.0,
+     "sum": 2264.0,
+     "last": 367.0,
      "change_pct": 5,
-     "days": 7
+     "days": 6
     },
     "Likes": {
      "sum": 17.0,
@@ -98,8 +98,8 @@
      "days": 1
     },
     "Views": {
-     "sum": 2480.0,
-     "last": 2480.0,
+     "sum": 2615.0,
+     "last": 2615.0,
      "change_pct": 5,
      "days": 1
     },
@@ -148,10 +148,10 @@
    },
    "last_30_days": {
     "Reach": {
-     "sum": 2129.0,
-     "last": 232.0,
+     "sum": 2264.0,
+     "last": 367.0,
      "change_pct": 5,
-     "days": 30
+     "days": 29
     },
     "Likes": {
      "sum": 17.0,
@@ -160,8 +160,8 @@
      "days": 1
     },
     "Views": {
-     "sum": 2480.0,
-     "last": 2480.0,
+     "sum": 2615.0,
+     "last": 2615.0,
      "change_pct": 5,
      "days": 1
     },
@@ -495,8 +495,8 @@
    "stats": {
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 30.0,
-      "last": 30.0,
+      "sum": 31.0,
+      "last": 31.0,
       "change_pct": 0,
       "days": 1
      },
@@ -521,14 +521,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 5.0,
-      "last": 5.0,
+      "sum": 6.0,
+      "last": 6.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 4.0,
-      "last": 4.0,
+      "sum": 5.0,
+      "last": 5.0,
       "change_pct": 0,
       "days": 1
      },
@@ -565,8 +565,8 @@
    "stats": {
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 17.0,
-      "last": 17.0,
+      "sum": 18.0,
+      "last": 18.0,
       "change_pct": 0,
       "days": 1
      },
@@ -661,14 +661,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 17.0,
-      "last": 17.0,
+      "sum": 18.0,
+      "last": 18.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 17.0,
-      "last": 17.0,
+      "sum": 18.0,
+      "last": 18.0,
       "change_pct": 0,
       "days": 1
      },
@@ -757,14 +757,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 26.0,
-      "last": 26.0,
+      "sum": 64.0,
+      "last": 64.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 24.0,
-      "last": 24.0,
+      "sum": 65.0,
+      "last": 65.0,
       "change_pct": 0,
       "days": 1
      },
@@ -853,14 +853,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 2.0,
-      "last": 2.0,
+      "sum": 127.0,
+      "last": 127.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 2.0,
-      "last": 2.0,
+      "sum": 116.0,
+      "last": 116.0,
       "change_pct": 0,
       "days": 1
      },
@@ -871,8 +871,8 @@
       "days": 1
      },
      "Likes": {
-      "sum": 0.0,
-      "last": 0.0,
+      "sum": 1.0,
+      "last": 1.0,
       "change_pct": 0,
       "days": 1
      },
@@ -949,14 +949,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 78.0,
-      "last": 78.0,
+      "sum": 111.0,
+      "last": 111.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 68.0,
-      "last": 68.0,
+      "sum": 98.0,
+      "last": 98.0,
       "change_pct": 0,
       "days": 1
      },
@@ -1045,14 +1045,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 1.0,
-      "last": 1.0,
+      "sum": 131.0,
+      "last": 131.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 1.0,
-      "last": 1.0,
+      "sum": 127.0,
+      "last": 127.0,
       "change_pct": 0,
       "days": 1
      },
@@ -1115,8 +1115,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 6.0,
-      "last": 6.0,
+      "sum": 23.0,
+      "last": 23.0,
       "change_pct": 0,
       "days": 1
      },
@@ -1141,14 +1141,265 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 137.0,
-      "last": 137.0,
+      "sum": 524.0,
+      "last": 524.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 114.0,
-      "last": 114.0,
+      "sum": 459.0,
+      "last": 459.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 1.0,
+      "last": 1.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 1.0,
+      "last": 1.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Shares": {
+      "sum": 1.0,
+      "last": 1.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    }
+   }
+  },
+  "36": {
+   "title": "Fool's gold can hide real gold you cannot see",
+   "posted_dhaka": "2026-12-14 09:00",
+   "stats": {
+    "cmxkd9hku15xwmx075b5s5dow": {
+     "Impressions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Pin Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Outbound Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxk91c3z13f1mx07edexhf2x": {
+     "Views": {
+      "sum": 9.0,
+      "last": 9.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Favorites": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxkai45n14acmx07d27gx30a": {
+     "Views": {
+      "sum": 179.0,
+      "last": 179.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Reach": {
+      "sum": 156.0,
+      "last": 156.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Shares": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    }
+   }
+  },
+  "37": {
+   "title": "You can eat real gold, but your body cannot use it",
+   "posted_dhaka": "2026-12-14 12:00",
+   "stats": {
+    "cmxkd9hku15xwmx075b5s5dow": {
+     "Impressions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Pin Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Outbound Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxk91c3z13f1mx07edexhf2x": {
+     "Views": {
+      "sum": 13.0,
+      "last": 13.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Favorites": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxkai45n14acmx07d27gx30a": {}
+   }
+  },
+  "38": {
+   "title": "These bacteria make solid gold to stay alive",
+   "posted_dhaka": "2026-12-14 15:00",
+   "stats": {
+    "cmxkd9hku15xwmx075b5s5dow": {
+     "Impressions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Pin Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Outbound Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxk91c3z13f1mx07edexhf2x": {
+     "Views": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Favorites": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxkai45n14acmx07d27gx30a": {
+     "Views": {
+      "sum": 11.0,
+      "last": 11.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Reach": {
+      "sum": 9.0,
+      "last": 9.0,
       "change_pct": 0,
       "days": 1
      },
