@@ -1,1 +1,238 @@
-{}
+{
+ "id": "sample-44",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "slot_utc": "2026-12-15T06:00Z",
+ "music": "curious",
+ "title": "The golden spike was pulled straight back out",
+ "lesson": "On 10 May 1869 the first transcontinental railroad in the United States was joined at Promontory Summit, Utah. San Francisco businessman David Hewes gave a ceremonial spike of 17.6 carat gold, 5 5/8 inches long. It was never driven: it was dropped into a pre-drilled hole in a laurel wood tie and tapped gently with a silver maul. After the ceremony the precious metal spikes and the laurel tie were removed and replaced with a pine tie and ordinary iron spikes. Leland Stanford swung at the last iron spike and struck the tie instead, and the telegraph sent one word: done. The gold spike is now at the Cantor Arts Center at Stanford University.",
+ "surprise": "America's famous golden spike was never hammered in. It was tapped into a pre-drilled hole, pulled out right after the ceremony, and the real last spike was plain iron.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "railroad",
+   "camera": "punch",
+   "prop": {
+    "type": "spike",
+    "pos": "right"
+   },
+   "title": "The golden spike was pulled straight back out.",
+   "highlight": [
+    "golden",
+    "out."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "left",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "say": "America's most famous golden spike was pulled right back out of the track.",
+   "sfx": [
+    {"at": "America's", "s": "whoosh"},
+    {"at": "golden", "s": "coin"},
+    {"at": "pulled", "s": "impact"},
+    {"at": "track.", "s": "ding"}
+   ]
+  },
+  {
+   "type": "story",
+   "setting": "railroad",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "A gold spike in a railroad? And why take it out?",
+   "sfx": [
+    {"at": "gold", "s": "pop"},
+    {"at": "why", "s": "whoosh2"}
+   ]
+  },
+  {
+   "type": "spike",
+   "mode": "join",
+   "title": "Two railroads meet",
+   "cue": "Utah,",
+   "year_cue": "1869.",
+   "meet_cue": "meet,",
+   "coast_cue": "coast",
+   "top_label": "10 May 1869",
+   "label": "Promontory Summit, Utah",
+   "coast_label": "Coast to coast",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "say": "Picture Utah, May 10, 1869. Two railroads building toward each other finally meet, joining America coast to coast.",
+   "sfx": [
+    {"at": "Utah,", "s": "whoosh"},
+    {"at": "1869.", "s": "impact"},
+    {"at": "meet,", "s": "coin"},
+    {"at": "coast", "s": "ding"}
+   ],
+   "hold": 0.4
+  },
+  {
+   "type": "spike",
+   "mode": "spike",
+   "title": "A spike made of gold",
+   "cue": "Hewes,",
+   "karat_cue": "17.6",
+   "label": "Gift of David Hewes",
+   "karat_label": "17.6 karat gold",
+   "size_label": "5 5/8 inches long",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "say": "To celebrate, a businessman named David Hewes gave a ceremonial spike made of 17.6 karat gold.",
+   "sfx": [
+    {"at": "celebrate,", "s": "whoosh"},
+    {"at": "Hewes", "s": "pop"},
+    {"at": "spike", "s": "riser"},
+    {"at": "17.6", "s": "impact"},
+    {"at": "gold.", "s": "coin"}
+   ]
+  },
+  {
+   "type": "spike",
+   "mode": "tap",
+   "title": "Never hammered in",
+   "cue": "never",
+   "hole_cue": "pre-drilled",
+   "drop_cue": "slid",
+   "tap_cue": "tapped",
+   "never_label": "Never hammered in",
+   "hole_label": "Pre-drilled hole",
+   "tie_label": "Laurel wood tie",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "say": "But it was never really hammered in. It slid into a pre-drilled hole in a laurel wood tie, and was tapped gently.",
+   "sfx": [
+    {"at": "never", "s": "whoosh2"},
+    {"at": "slid", "s": "whoosh"},
+    {"at": "pre-drilled", "s": "pop"},
+    {"at": "tapped", "s": "ding"}
+   ]
+  },
+  {
+   "type": "spike",
+   "mode": "swap",
+   "title": "The twist",
+   "twist_cue": "twist.",
+   "out_cue": "pulled",
+   "iron_cue": "iron",
+   "out_label": "Gold spike out",
+   "in_label": "Iron spikes in",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "say": "Here's the twist. Right after the ceremony, the gold spike and its tie were pulled out, and swapped for plain iron spikes and pine.",
+   "sfx": [
+    {"at": "twist.", "s": "riser"},
+    {"at": "pulled", "s": "whoosh"},
+    {"at": "swapped", "s": "whoosh2"},
+    {"at": "iron", "s": "impact"},
+    {"at": "pine.", "s": "pop"}
+   ],
+   "hold": 0.4
+  },
+  {
+   "type": "spike",
+   "mode": "miss",
+   "title": "The last swing",
+   "cue": "swung",
+   "miss_cue": "tie",
+   "done_cue": "done.",
+   "label": "Leland Stanford's swing",
+   "miss_label": "Missed!",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer"
+   },
+   "say": "Then Leland Stanford swung at the last iron spike, and hit the tie instead! Still, the telegraph sent one word: done.",
+   "sfx": [
+    {"at": "swung", "s": "whoosh"},
+    {"at": "tie", "s": "impact"},
+    {"at": "telegraph", "s": "pop"},
+    {"at": "done.", "s": "ding"}
+   ],
+   "hold": 0.6
+  },
+  {
+   "type": "story",
+   "setting": "museum",
+   "prop": {
+    "type": "spike",
+    "pos": "right"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "left",
+     "expr": "happy",
+     "pose": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "say": "So the real last spike was plain iron. The gold one sits in a museum at Stanford University.",
+   "sfx": [
+    {"at": "real", "s": "whoosh"},
+    {"at": "iron.", "s": "impact"},
+    {"at": "gold", "s": "coin"},
+    {"at": "Stanford", "s": "ding"}
+   ]
+  },
+  {
+   "type": "end",
+   "line": "The golden spike was only tapped in",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden.",
+   "sfx": [
+    {"at": "golden.", "s": "coin"}
+   ]
+  }
+ ],
+ "caption": "America's most famous golden spike was pulled right back out of the track.\n\nOn 10 May 1869, the first transcontinental railroad in the United States was joined at Promontory Summit, Utah. To mark the moment, San Francisco businessman David Hewes gave a ceremonial spike made of 17.6 karat gold, 5 5/8 inches long.\n\nIt was never really driven. It was dropped into a pre-drilled hole in a laurel wood tie and tapped gently with a silver maul.\n\nThe twist: right after the ceremony, the gold spike and the laurel tie were removed and replaced with a pine tie and ordinary iron spikes. Leland Stanford swung at the last iron spike and struck the tie instead, and the telegraph still sent one word: done. The golden spike is now kept at the Cantor Arts Center at Stanford University.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#history",
+  "#railroad",
+  "#goldenspike",
+  "#didyouknow",
+  "#goldfacts"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-golden-spike",
+ "sources": [
+  "National Park Service, Golden Spike National Historical Park, 'Four Special Spikes': 'The time was 12:47 p.m., Monday, May 10, 1869'; 'The spike was 5 5/8 inches long, weighed 14.03 ounces and was made of 17.6 carat gold'; 'Four holes were drilled into the tie in order to accommodate the ceremonial spikes'; a silver maul was 'used to gently tap the precious metal spikes'; 'the precious metal spikes and laurel wood tie were removed and replaced with a pine tie' and ordinary iron spikes; 'Stanford took a mighty swing at the spike, and struck the tie instead'; the telegraph 'sent the long awaited message, D-O-N-E'; photo credit 'Cantor Arts Center at Stanford University; Gift of David Hewes'. https://www.nps.gov/gosp/learn/historyculture/four-special-spikes.htm",
+  "Utah Department of Cultural and Community Engagement, History to Go, 'Golden Spike National Historic Site': 'On 10 May 1869 from Promontory Summit northwest of Ogden, Utah, a single telegraphed word, done, signaled' the completion; 'These spikes were dropped into a pre-bored laurelwood tie during the ceremony'; 'the actual last spike, an ordinary iron spike, was driven into a regular tie'; 'The famed Golden Spike was presented by David Hewes, a San Francisco construction magnate.' https://historytogo.utah.gov/golden-spike/",
+  "Union Pacific, 'The Golden Spike': 'Commissioned by San Francisco businessman David Hewes'; 'made of 17.6-carat gold alloyed with copper'; 'Though never truly driven'; 'it was later donated to Stanford University, where it remains on display' at the Cantor Center for Visual Arts. https://www.up.com/about-us/history/golden-spike"
+ ],
+ "notes": "Built 14 Dec slot 6 from backlog pitch 25 (no READY drafts; pitch 13 is A36's draft for 15 Dec). Sources opened this run: NPS Four Special Spikes, Utah History to Go, Union Pacific. NPS writes 'carat' for the gold fineness; on screen and in the voice it is 'karat' (gold fineness). Sources differ on the swing (NPS: Stanford struck the tie; Utah: Stanford and Durant both missed); the voice uses NPS's 'hit the tie instead' and names only Stanford. No cost or value of the gold is given. New scene type 'spike' (join, spike, tap, swap, miss) and prop 'spike'."
+}
