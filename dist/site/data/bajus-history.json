@@ -3,11 +3,127 @@
  "title": "BAJUS gold price history",
  "unit": "BDT per bhori (vori), 11.664 g",
  "vat": "Included (fixed Tk 2,500 per bhori since 18 June 2026)",
- "coverage_from": "2026-06-30",
- "checked": "2026-12-13",
+ "coverage_from": "2026-06-20",
+ "checked": "2026-12-14",
  "license": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",
  "credit": "Source: Gold Tally International, https://www.goldtallyinternational.com/guides/bajus-gold-price-history/",
  "rows": [
+  {
+   "effective": "2026-06-20",
+   "time": "10:00",
+   "k22": 226340,
+   "k21": 216192,
+   "k18": 185691,
+   "trad": 151690,
+   "sources": [
+    {
+     "publisher": "Dhaka Tribune",
+     "title": "Gold prices fall for second straight time, down Tk2,216 per bhori",
+     "url": "https://www.dhakatribune.com/business/413119/gold-prices-fall-for-second-straight-time-down"
+    },
+    {
+     "publisher": "The Business Standard",
+     "title": "Gold price drops by Tk6,590 per bhori in two phases",
+     "url": "https://www.tbsnews.net/bangladesh/gold-price-drops-tk6590-bhori-two-phases-1467836"
+    }
+   ],
+   "note": "Down Tk 2,216 from Tk 228,556, the rate after a Tk 4,374 cut on 19 June. Both reports say VAT is included in the price and may not be charged separately; a Dhaka Tribune report of 10 June said VAT was added on top, so this record starts here and leaves out earlier rates."
+  },
+  {
+   "effective": "2026-06-22",
+   "time": "10:00",
+   "k22": 230772,
+   "k21": 220391,
+   "k18": 189248,
+   "trad": 154606,
+   "sources": [
+    {
+     "publisher": "Dhaka Tribune",
+     "title": "Gold prices rise again after consecutive declines",
+     "url": "https://www.dhakatribune.com/business/413290/gold-prices-rise-again-after-consecutive-declines"
+    }
+   ],
+   "note": "Up Tk 4,432 from the 20 June rate of Tk 226,340, as the report states."
+  },
+  {
+   "effective": "2026-06-24",
+   "time": "10:00",
+   "k22": 225290,
+   "k21": 215142,
+   "k18": 184758,
+   "trad": 150932,
+   "sources": [
+    {
+     "publisher": "Dhaka Tribune",
+     "title": "Gold prices see sharp drop, down Tk5,482 per bhori",
+     "url": "https://www.dhakatribune.com/bangladesh/413478/gold-prices-see-sharp-drop-down-tk5-482-per-bhori"
+    },
+    {
+     "publisher": "The Report",
+     "title": "Gold prices see sharp drop in Bangladesh",
+     "url": "https://thereport.live/business/gold-prices-see-sharp-drop-in-bangladesh/40633"
+    }
+   ],
+   "note": "Down Tk 5,482. Daily Sun gives the same rates but says Tk 5,670 and 10 pm; its own figures imply Tk 5,482, and the other reports say 10 am."
+  },
+  {
+   "effective": "2026-06-25",
+   "time": "10:00",
+   "k22": 223074,
+   "k21": 213042,
+   "k18": 182950,
+   "trad": 149474,
+   "sources": [
+    {
+     "publisher": "The Report",
+     "title": "Gold prices fall again within 24 hours in Bangladesh",
+     "url": "https://thereport.live/business/gold-prices-fall-again-within-24-hours-in-bangladesh/40651"
+    },
+    {
+     "publisher": "Daily Sun",
+     "title": "Gold prices jump again; BAJUS sets new rate at Tk228,556 per bhori",
+     "url": "https://www.daily-sun.com/business/882608/gold-prices-jump-again-bajus-sets-new-rate-at-tk228-556-per-bhori"
+    }
+   ],
+   "note": "Down Tk 2,216. The Report prints 22K as Tk 223,216, but Tk 225,290 less Tk 2,216 is Tk 223,074, the figure Daily Sun and Dhaka Tribune give as the rate before the 27 June rise. The 21K, 18K and traditional rates are from The Report and match the 27 June rise in every grade."
+  },
+  {
+   "effective": "2026-06-27",
+   "time": "10:00",
+   "k22": 228556,
+   "k21": 218291,
+   "k18": 187440,
+   "trad": 153148,
+   "sources": [
+    {
+     "publisher": "Daily Sun",
+     "title": "Gold prices jump again; BAJUS sets new rate at Tk228,556 per bhori",
+     "url": "https://www.daily-sun.com/business/882608/gold-prices-jump-again-bajus-sets-new-rate-at-tk228-556-per-bhori"
+    },
+    {
+     "publisher": "Dhaka Tribune",
+     "title": "Gold price rises by Tk5,482 per bhori, new price set at Tk228,556",
+     "url": "https://www.dhakatribune.com/business/413709/gold-price-rises-by-tk5-482-per-bhori-new-price"
+    }
+   ],
+   "note": "Up Tk 5,482."
+  },
+  {
+   "effective": "2026-06-29",
+   "time": "10:00",
+   "k22": 225290,
+   "k21": 215142,
+   "k18": 184758,
+   "trad": 150932,
+   "sources": [
+    {
+     "publisher": "The Business Standard",
+     "title": "Gold price drops by Tk3,266 per bhori",
+     "url": "https://www.tbsnews.net/bangladesh/gold-price-drops-tk3266-bhori-1474891"
+    }
+   ],
+   "note": "Down Tk 3,266 from the 27 June rate."
+  },
   {
    "effective": "2026-06-30",
    "time": null,

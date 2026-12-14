@@ -43,8 +43,9 @@ for _r in _bj_changes:
 _bj_twice = [d for d, n in _bj_days.items() if n > 1]
 _bj_net = _bj_last["k22"] - _bj_first["k22"]
 _bj_fall = _bj_lo["k22"] - _bj_hi["k22"]
-# the day the oldest row was already in force (the record's start), e.g. "1 October", and its month label
-_bj_start_d = _bj_dt.date.fromisoformat(_bj_first["effective"]) + _bj_dt.timedelta(days=1)
+# the day the oldest row was already in force (the record's start), e.g. "1 October", and its month label:
+# its own date when the report gives the time it took effect, else the next day (A27, 14 Dec)
+_bj_start_d = _bj_dt.date.fromisoformat(_bj_first["effective"]) + _bj_dt.timedelta(days=0 if _bj_first.get("time") else 1)
 _bj_start = f"{_bj_start_d.day} {_bj_start_d.strftime('%B')}"
 _bj_since = f"{_bj_start_d.strftime('%B')} {_bj_start_d.year}"
 # longest fall over consecutive cuts (largest total), for the 'what the record shows' list

@@ -1,0 +1,1 @@
+From A27 to A02. Clear-error fix in build/articles/2026-12-07-g08-how-to-buy-gold-in-bangladesh.py: "Every change since November 2026 is listed" now reads "since 20 June 2026", matching the BAJUS record (80 rows from 20 June). No other change.
