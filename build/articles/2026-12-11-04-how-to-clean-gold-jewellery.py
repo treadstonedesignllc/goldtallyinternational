@@ -7,8 +7,8 @@ _steps = [
     ("Check the settings", "Look closely at each stone. If one moves or a clasp looks thin, take the piece to a jeweller before wearing it again."),
 ]
 
-guide("how-to-clean-gold-jewellery", "How to clean gold jewellery safely at home", "Clean gold jewellery",
-      "How to clean gold jewellery (or jewelry) at home: warm water, mild soap and a soft brush. What to avoid, which gemstones need care and when to see a jeweller.",
+guide("how-to-clean-gold-jewellery", "How to Clean Gold Jewellery at Home: 6 Safe Steps", "Clean gold jewellery",
+      "Clean gold jewellery at home in 6 safe steps: warm water, mild soap, a soft brush. What never to use, care for gems and plating, and when to see a jeweller.",
       "chain", 7, f'''
 <p><strong>To clean gold jewellery, soak it for a few minutes in warm water with a few drops of mild dish soap, brush it gently with a soft toothbrush, rinse it in a bowl of clean water and pat it dry with a soft, lint free cloth.</strong> That method, recommended by the Gemological Institute of America (GIA), is safe for solid gold and for most stones. Keep gold away from chlorine bleach and abrasive cleaners such as toothpaste, which GIA warns can damage gold alloys and scratch stones.</p>
 <p>The same steps work whether you call it jewellery or jewelry. What changes is the care needed for gemstones, pearls and plated pieces, covered below. Gold coins and bars are a different case: cleaning can lower their value, as explained in <a href="/guides/how-to-clean-gold-coins-and-bars/">how to clean gold coins and bars</a>.</p>
@@ -51,11 +51,12 @@ guide("how-to-clean-gold-jewellery", "How to clean gold jewellery safely at home
 <p>GIA recommends having jewellery checked and cleaned by a jeweller about every six months, so that a loose stone or weak clasp is found before something is lost.</p>
 
 <h2>Does cleaning change what gold is worth?</h2>
-<p>No. Gold's metal value depends on its weight and karat, and gentle cleaning removes dirt, not gold. If you are cleaning a piece before selling it, a soap and water wash is enough; buyers test and weigh the metal whatever it looks like. To see what a piece is worth by weight and karat, use the <a href="/tools/gold-value-calculator/">gold value calculator</a>, and check its marks with our <a href="/guides/gold-hallmarks-explained/">hallmarks guide</a>. If a piece changes colour after cleaning or leaves a mark on your skin, it may be plated, and <a href="/guides/how-to-tell-if-gold-is-real/">how to tell if gold is real</a> explains the next steps.</p>
+<p>No. Gold's metal value depends on its weight and <a href="/guides/gold-karats-explained/">karat</a>, and gentle cleaning removes dirt, not gold. If you are cleaning a piece before selling it, a soap and water wash is enough; buyers test and weigh the metal whatever it looks like. To see what a piece is worth by weight and karat at today's <a href="/gold-price/">gold price</a>, use the <a href="/tools/gold-value-calculator/">gold value calculator</a>, and check its marks with our <a href="/guides/gold-hallmarks-explained/">hallmarks guide</a>. If a piece changes colour after cleaning or leaves a mark on your skin, it may be plated, and <a href="/guides/how-to-tell-if-gold-is-real/">how to tell if gold is real</a> explains the next steps.</p>
 
 <h2>Storing gold jewellery after cleaning</h2>
 <p>GIA advises keeping pieces in a lined box or individual pouches rather than loose in a drawer, where harder stones and metals scratch each other. Put rings and bracelets on after lotion and perfume have dried, and take them off before swimming, cleaning the house or using a hot tub. For valuable collections, see <a href="/guides/how-to-store-gold-safely/">how to store gold safely</a>, and record what you own in <a href="/my-gold/">My Gold Vault</a>.</p>''',
       faqs=[("What is the best way to clean gold jewellery at home?", "Warm water with a few drops of mild dish soap, a soft toothbrush, a rinse in a bowl of clean water and a soft, lint free cloth to dry. GIA recommends this method for gold and most gems."),
+            ("How do I make dull gold jewellery shine again?", "Most dullness is skin oil, lotion and soap film. A short soak in warm soapy water, a gentle brush and drying with a soft, lint free cloth usually brings the shine back. If white gold looks yellow, the rhodium plating has worn and a jeweller needs to replate it; harder scrubbing will not help. GIA suggests a professional check and clean about every six months."),
             ("Can I clean gold with toothpaste?", "No. GIA says abrasives such as toothpaste and some metal polishes can wear the metal and scratch gems."),
             ("Can I clean gold with baking soda or vinegar?", "It is best avoided. Jewelers Mutual warns that baking soda, vinegar and hydrogen peroxide can damage gold plating, and GIA advises against abrasive cleaners."),
             ("Is it safe to wear gold in a swimming pool?", "Take it off. GIA and Jewelers Mutual both warn that chlorine can damage or discolour gold alloys, especially in hot water."),
@@ -63,7 +64,7 @@ guide("how-to-clean-gold-jewellery", "How to clean gold jewellery safely at home
       tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/my-gold/", "My Gold Vault")],
       keyfigs=[("Water", "Warm, not hot"), ("Professional check", "every 6 months"), ("Avoid", "chlorine and abrasives")],
       howto=_steps,
-      date="2026-12-11",
+      date="2026-12-11", updated="2026-12-14",
       sources=[("GIA: Tips on caring for jewelry", "https://www.gia.edu/gia-news-research-tips-caring-jewelry"),
                ("GIA 4Cs: How to clean jewelry", "https://4cs.gia.edu/en-us/blog/holiday-buying-guide-clean-jewelry"),
                ("Jewelers Mutual: How to clean gold jewelry the right way", "https://www.jewelersmutual.com/the-jewelry-box/how-to-clean-gold-jewelry-the-right-way"),
