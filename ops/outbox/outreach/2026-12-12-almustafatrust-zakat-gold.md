@@ -1,6 +1,6 @@
-To: not found (almustafatrust.org hides its address from automated readers)
+To: form https://www.almustafatrust.org/contact-us/
 Subject: Gold price on your "Calculate Zakat on Gold" page is from 2024
-Status: hold: the email on the page is hidden from automated readers and the contact page https://www.almustafatrust.org/contact-us/ was not opened in this run. Owner: open the contact page, use the address or form shown there, then this is ready.
+Status: ready
 
 Hello,
 
@@ -19,3 +19,4 @@ www.goldtallyinternational.com
 Notes for the owner (not part of the email):
 Their page: https://www.almustafatrust.org/news/calculate-zakat-on-gold/ (published 5 Feb 2024, modified 14 Mar 2026, author Lydia Wohlgemuth; read 12 Dec 2026). Phone shown: 0208 569 6444.
 Check before sending: the £47.32 line is still there.
+A26, 14 Dec: the contact page https://www.almustafatrust.org/contact-us/ has an enquiry form (choose subject "Other"); its email address is still hidden from automated readers, so use the form.
