@@ -284,7 +284,11 @@ input[type=range]{width:100%;accent-color:var(--ink);height:28px}
 .keyfig{background:var(--ink);color:#EFE8D8;border-radius:var(--r);padding:20px}
 .keyfig .lbl{font-size:13.5px;color:#B9B09E}
 .keyfig .v{font-family:var(--serif);font-size:30px;color:var(--gold-l);line-height:1.1;margin:4px 0 10px;font-variant-numeric:tabular-nums}
-@media (max-width:980px){.layout>.aside:has(>.keyfig){display:contents}.layout>.aside>.keyfig{order:-1;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;gap:8px 16px;padding:16px 18px}.layout>.aside>.keyfig .v{font-size:22px;margin:0;text-align:right}}
+/* A23: on phones the key figures show from a copy placed before the article in the HTML (keyfig-top), so the box is
+   there at first paint. Moving the aside copy up with order:-1 shifted the article down when the end of the page
+   arrived (CLS 0.05 to 0.08 on a slow phone). The copies never show together. */
+.keyfig-top{display:none}
+@media (max-width:980px){.layout>.keyfig-top{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;gap:8px 16px;padding:16px 18px}.layout>.keyfig-top .v{font-size:22px;margin:0;text-align:right}.layout>.aside>.keyfig{display:none}}
 .faq details{border-bottom:1px solid var(--line);padding:4px 0}
 .faq summary{cursor:pointer;list-style:none;font-weight:650;font-size:17.5px;padding:14px 34px 14px 0;position:relative}
 .faq summary::-webkit-details-marker{display:none}

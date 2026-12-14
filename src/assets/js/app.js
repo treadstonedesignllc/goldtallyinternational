@@ -110,7 +110,9 @@
       out(b, "cur", esc(cur));
       out(b, "curname", esc(curName(cur)));
       out(b, "oz", money(oz, cur, 2));
-      out(b, "change", '<span class="chg chg-' + dir + '">' + (ch < 0 ? "▼ " : "▲ ") + money(Math.abs(ch), cur, 2) + " (" + num(Math.abs(pct), 2) + "%)</span>");
+      /* A23: the reported fallback has no previous close (prev equals oz), so a "▲ 0.00 (0.00%)" badge would be
+         meaningless and pushed the karat table down (homepage CLS 0.13 on a feed failure). Leave it empty. */
+      out(b, "change", SNAP.status === "reported" ? "" : '<span class="chg chg-' + dir + '">' + (ch < 0 ? "▼ " : "▲ ") + money(Math.abs(ch), cur, 2) + " (" + num(Math.abs(pct), 2) + "%)</span>");
       out(b, "g", money(oz / C.OZT, cur, 2));
       out(b, "tola", money(oz / C.OZT * C.TOLA, cur, 2));
       out(b, "kg", money(oz / C.OZT * 1000, cur, 0));

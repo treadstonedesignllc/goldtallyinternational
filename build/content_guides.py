@@ -170,7 +170,7 @@ def guide(slug, title, seo, desc, kind, minutes, body, faqs=None, tools=None, ke
     body_html = f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>{title}</h1><p class="lede">{desc}</p>
 <div class="byline"><span>By <b>{AUTHOR}</b></span>{dates}<span>Reviewed against our <a href="/methodology/">methodology</a></span><span>{minutes} min read</span></div></div>
 {_hero_art(slug, kind)}</div></section>
-<section class="band"><div class="wrap layout"><article class="prose"{" data-daily" if date else ""}>{body}{{KEEP:{slug}}}{faq_html}{src_html}{cor_html}
+<section class="band"><div class="wrap layout">{('<div class="keyfig keyfig-top">' + kf + '</div>') if kf else ''}<article class="prose"{" data-daily" if date else ""}>{body}{{KEEP:{slug}}}{faq_html}{src_html}{cor_html}
 <p class="muted small mt2">This guide is general information, not financial, tax or religious advice. Read our <a href="/disclosures/">disclosures</a> and <a href="/editorial-policy/">editorial policy</a>.</p></article>
 <aside class="aside">{('<div class="keyfig">' + kf + '</div>') if kf else ''}<div class="card"><h2>Tools for this guide</h2><ul>{tl}</ul></div>
 <div class="card"><h2>More guides</h2><ul>{{MORE:{slug}}}</ul></div></aside></div></section>'''

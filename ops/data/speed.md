@@ -161,3 +161,37 @@ Notes:
 - Dubai guide: replacement photo cut the phone copy from 95 KB to 20 KB, LCP 1,816 to 1,172 ms, 168 to 94 KB gzip.
 - Images (A14): 106 guide photos, all 106 have an 800 px copy, none of the copies over 100 KB. 4 of the 1200 px originals are over 100 KB (largest 157 KB, clean-gold-coins-and-bars), loaded only by 2x desktops. 3 guides have no photo yet (Brazil has a query in image_queries.json). Largest /og/ preview 50 KB.
 - Live: CEO confirms.
+
+## 2026-12-14T22:19Z (build of 212 pages)
+
+| Page | FCP ms | LCP ms | CLS | Requests | KB raw | KB gzip | Largest image | Render-blocking | LCP element |
+|---|---|---|---|---|---|---|---|---|---|
+| / (before fix) | 732 | 732 | **0.130** | 8 | 261 | 88 | logo.webp 20 KB | none | p.h2-today-n |
+| / (after fix) | 744 | 752 | 0.011 | 8 | 261 | 88 | logo.webp 20 KB | none | p.h2-today-n |
+| /my-gold/ | 708 | 728 | 0 | 9 | 318 | 105 | logo.webp 20 KB | none | p.lede |
+| /gold-market-signal/ | 708 | 748 | 0.016 | 8 | 261 | 88 | logo.webp 20 KB | none | p.sx-lede |
+| /gold-price/ | 712 | 740 | 0.001 | 7 | 237 | 80 | logo.webp 20 KB | none | p.lede |
+| /gold-price/bdt/ | 716 | 732 | 0 | 7 | 242 | 80 | logo.webp 20 KB | none | p.lede |
+| /gold-price/22k/ | 724 | 724 | 0 | 7 | 233 | 79 | logo.webp 20 KB | none | p.lede |
+| /guides/ | 788 | 788 | 0 | 7 | 286 | 85 | logo.webp 20 KB | none | p.lede |
+| /guides/gold-facts-and-figures/ | 724 | 1328 | 0 | 8 | 267 | 114 | 800 px photo 36 KB | none | img |
+| /tools/ | 708 | 708 | 0 | 7 | 219 | 74 | logo.webp 20 KB | none | p.lede |
+| /gold-market-report/ | 724 | 724 | 0 | 7 | 213 | 74 | logo.webp 20 KB | none | p.lede |
+| /gold-price/usd/ (click focus) | 716 | 756 | 0.001 | 7 | 250 | 84 | logo.webp 20 KB | none | p.lede |
+| /gold-price/brl/ (click focus) | 720 | 724 | 0 | 7 | 237 | 79 | logo.webp 20 KB | none | p.lede |
+| /gold-price/php/ (click focus) | 708 | 736 | 0 | 7 | 245 | 82 | logo.webp 20 KB | none | p.lede |
+| /gold-price/chf/ (new local block) | 712 | 716 | 0 | 7 | 239 | 79 | logo.webp 20 KB | none | p.lede |
+| /ur/gold-price/pkr/ (new, A12) | 780 | 780 | 0 | 7 | 235 | 79 | logo.webp 20 KB | none | p.lede |
+| /guides/how-to-buy-gold-in-japan/ (new; before fix) | 748 | 780 | **0.075** | 7 | 232 | 78 | logo.webp 20 KB | none | p |
+| /guides/how-to-buy-gold-in-japan/ (after fix) | 720 | 748 | 0.001 | 7 | 232 | 78 | logo.webp 20 KB | none | p.lede |
+| /guides/how-to-buy-gold-bars/ (before fix) | 712 | 748 | 0.047 | 7 | 225 | 77 | logo.webp 20 KB | none | p |
+| /guides/how-to-buy-gold-bars/ (after fix) | 712 | 740 | 0 | 7 | 225 | 77 | logo.webp 20 KB | none | p.lede |
+| /silver-price/ | 720 | 732 | 0 | 7 | 229 | 77 | logo.webp 20 KB | none | p.lede |
+
+Notes:
+- **Fix 1, guide key figures on phones (A22, 109 guides).** The phone layout moved the aside's key figures box above the article with CSS order:-1. The aside sits near the end of the HTML, so on a slow phone the article painted first and was pushed down about 240 px when the end of the page arrived (CLS 0.047 to 0.075 on guides without a photo). Now build/content_guides.py also writes the box just before the article as .keyfig-top, shown only at 980 px and below, and the aside copy is hidden there; desktop is unchanged. Same look, checked on screenshots at 390 px and 1280 px. CLS now 0 to 0.001.
+- **Fix 2, homepage on a feed failure (A29 fallback).** With xaus.com unreachable the new "Last reported price" snapshot set prev equal to the price, so the board printed "▲ $0.00 (0.00%)" on a new line and pushed the karat table down (CLS 0.130, over the 0.1 budget). src/assets/js/app.js now leaves the change empty in reported mode. CLS 0.011. With a mocked working feed the homepage was 0.012 before and after.
+- Requests up by 2 on every page versus 13 Dec: market-brief.json and fx-ref.json, fetched only by the fallback because this test blocks xaus.com. Live visitors with a working feed do not load them.
+- /my-gold/ grew to 105 KB gzip with A29's server-rendered explainer (was 96); within budget, LCP unchanged.
+- Images (A14): 105 guide photos, 108 800 px copies (3 kept for replaced photos), none missing, none over 100 KB. 3 originals over 100 KB (largest how-to-buy-gold-in-the-usa 148 KB), loaded only by 2x desktops.
+- Live: CEO confirms.
