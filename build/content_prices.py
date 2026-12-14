@@ -244,10 +244,12 @@ CUR_PAGES += [
      [("What does K18 mean?", "18 karat gold, 75% pure. Japan writes the K before the number.")]),
     ("chf", "CHF", "Swiss francs", "Gold Price Today in Switzerland: 24K, 18K per Gram in CHF", "Gold price today in Switzerland: 24K, 18K and 14K per gram in Swiss francs",
      "Gold per gram, ounce and kilo in Swiss francs, from 24K to 9K, with history.",
-     ["Switzerland is home to several of the world's largest gold refineries, and Swiss-made bars are traded worldwide.",
-      "Investment gold is exempt from Swiss VAT. Jewellery carries the standard rate.",
-      "18K is the usual standard for Swiss watches and fine jewellery."],
-     [("Is investment gold VAT free in Switzerland?", "Yes, qualifying investment gold is exempt. Jewellery is taxed at the standard rate.")]),
+     ["<strong>In Switzerland, investment gold of at least 995 fineness and state-minted gold coins are exempt from VAT, while gold jewellery and gold watches carry the standard rate of 8.1%.</strong> Article 44 of the VAT Ordinance (MWSTV, SR 641.201) lists the exempt gold: state-minted gold coins; gold for investment of at least 995 parts per thousand as cast bars, or stamped bars, that show their fineness and the stamp of a recognised assayer-melter (a stamped bar may carry a responsibility mark registered in Switzerland instead); gold granules of at least 995, packed and sealed by a recognised assayer-melter; and raw gold, semi-finished gold, scrap and clippings sold for refining (<a href='https://www.estv.admin.ch/dam/de/sd-web/HuVIXVE869tR/stp-themen-mwstv-mit-aenderungen-ab-2025-de.pdf' rel='noopener' target='_blank'>ESTV, VAT Ordinance as at 1 January 2025</a>, Article 44). The standard rate has been 8.1% since 1 January 2024 (<a href='https://www.estv.admin.ch/de/mwst-steuersaetze-schweiz' rel='noopener' target='_blank'>ESTV, VAT rates</a>). Confirm current rules with the Federal Tax Administration (ESTV).",
+      "<strong>Swiss gold watch cases must carry the official hallmark; jewellery need not.</strong> According to the Federal Office for Customs and Border Security (BAZG), every gold, silver, platinum or palladium watch case sold in Switzerland, made there or imported, is checked and stamped with the official hallmark, the head of a St Bernard dog. For jewellery and every other precious metal article, official control is optional (<a href='https://bazg.admin.ch/bazg/en/home/topics/precious-metal-control/official-controlling-and-hallmarking.html' rel='noopener' target='_blank'>BAZG, official controlling and hallmarking</a>). Every precious metal article sold in Switzerland must still carry a responsibility mark registered with the Central Office for Precious Metals Control, which identifies who answers for the piece (<a href='https://www.bazg.admin.ch/en/responsibility-mark-precious-metal-control' rel='noopener' target='_blank'>BAZG, responsibility mark</a>). Read the fineness number next to it to know the karat; <a href='/guides/gold-hallmarks-explained/'>gold stamps and hallmarks</a> explains each number.",
+      "The board above shows the gold value only: the world price converted to francs, before VAT, the dealer's premium and making charges. When you sell, a buyer pays below it to cover testing, refining and margin, so compare each offer as a share of the gold value of the same karat and weight; <a href='/guides/how-to-get-the-best-price-selling-gold-jewellery/'>how to get the best price selling gold jewellery</a> shows the steps."],
+     [("Is investment gold VAT free in Switzerland?", "Yes. Under Article 44 of the Swiss VAT Ordinance, sales of state-minted gold coins, of investment bars and granules of at least 995 fineness that carry the stamp of a recognised assayer-melter, and of gold sold for refining are exempt from VAT. Confirm current rules with the Federal Tax Administration (ESTV)."),
+      ("What is the VAT on gold jewellery in Switzerland?", "Gold jewellery and watches are not in the exempt list, so they carry the standard VAT rate, 8.1% since 1 January 2024 according to the ESTV. A shop's price normally includes it."),
+      ("What is the St Bernard hallmark on Swiss gold?", "It is the official Swiss hallmark, a St Bernard dog's head, used for all precious metals and all fineness standards. It is compulsory on precious metal watch cases sold in Switzerland and optional on jewellery, according to the BAZG.")]),
     ("zar", "ZAR", "South African rand", "Gold Price Today in South Africa: Per Gram in Rand (ZAR)", "Gold price in South Africa today: per gram (24K, 18ct, 9ct) and ounce in rand",
      "Gold per gram, ounce and kilo in rand, from 24K to 9K, with history.",
      ["<strong>The gold price in South Africa is the world spot price converted to rand: there is no separate national retail rate.</strong> Because the rand moves against the US dollar, the rand price of gold can change even when the dollar price is flat. The LBMA Gold Price, the twice-daily benchmark, is also published in rand.",
@@ -344,10 +346,13 @@ CUR_PAGES += [
       ("Must gold be stamped in Norway?", "Yes. Under the precious metals act (edelmetalloven) of 2010, in force since 2011, goods sold as gold must carry a fineness stamp such as 585 or 750, and where practically possible a responsibility mark registered with Patentstyret. Goods lawfully marked and sold in another EEA country are accepted.")]),
     ("dkk", "DKK", "Danish kroner", "Gold price in Denmark today (DKK)", "Gold price in Denmark today",
      "Gold per gram, ounce and kilo in Danish kroner, from 24K to 9K, with history.",
-     ["14K (585) and 18K (750) are the common jewellery grades in Denmark.",
-      "Investment gold is exempt from VAT under the EU scheme. Jewellery carries 25% VAT.",
-      "The krone is pegged closely to the euro, so DKK prices track EUR prices."],
-     [("Is investment gold VAT free in Denmark?", "Yes, under the EU investment gold scheme.")]),
+     ["<strong>The gold price in Denmark is the world price converted to kroner, and because the krone is fixed to the euro, it moves almost exactly with the euro price of gold.</strong> Danmarks Nationalbank keeps the krone in ERM II at a central rate of 746.038 kroner per 100 euro, within a band of plus or minus 2.25%, and the central rate has not changed since January 1987 (<a href='https://www.nationalbanken.dk/en/frequently-asked-questions/questions-regarding-fixed-exchange-rate-policy' rel='noopener' target='_blank'>Danmarks Nationalbank</a>). There is no separate Danish retail rate: dealers start from this value and add their premium. Compare with the <a href='/gold-price/eur/'>gold price in euros</a>.",
+      "<strong>Gold sold as gold in Denmark must be at least 333 parts per thousand (8K)</strong> and, with some exceptions, carry a fineness stamp in parts per thousand and the maker's registered name stamp, under the act on precious metals and conflict minerals (lov nr. 798 af 9. juni 2020, sections 3 to 6, in force since 1 July 2020). Items under 1 g of gold need no stamp. Name stamps are registered with Sikkerhedsstyrelsen, the Danish Safety Technology Authority, which also checks traders and goods (<a href='https://www.lovguiden.dk/loven/lov-om-%C3%A6dle-metaller-og-konfliktmineraler/kapitel-2' rel='noopener' target='_blank'>the act, chapter 2</a>; <a href='https://www.retsinformation.dk/eli/lta/2020/934/pdf' rel='noopener' target='_blank'>executive order no. 934 of 23 June 2020</a>). 585 (14K) and 750 (18K) are common stamps; <a href='/guides/gold-hallmarks-explained/'>gold stamps and hallmarks</a> explains each number.",
+      "<strong>Investment gold is exempt from Danish VAT; jewellery is not.</strong> Under the VAT act (momsloven), investment gold means bars and plates of at least 995 parts per thousand, other than those of 1 g or less, and gold coins of at least 900 parts per thousand, minted after 1800, that are or were legal tender in their country of origin and normally sell for no more than 80% above the value of their gold; coins on the EU list for the year qualify. A business that sells investment gold may opt to charge VAT on it, and then the VAT registered business that buys it pays the VAT under the reverse charge (<a href='https://info.skat.dk/data.aspx?oid=2062884' rel='noopener' target='_blank'>Skattestyrelsen, legal guidance D.A.13.2.2.4</a>). Gold jewellery is an ordinary sale; Danish VAT is generally 25% of the price (<a href='https://skat.dk/de-de/unternehmen/umsatzsteuer/umsatzsteuer-in-daenemark' rel='noopener' target='_blank'>Skattestyrelsen</a>). Confirm current rules with Skattestyrelsen.",
+      "The board above shows the gold value only: the world price converted to kroner, before VAT, the dealer's premium and making charges. When you sell, a buyer pays below it to cover testing, refining and margin, so compare each offer as a share of the gold value of the same karat and weight with the <a href='/tools/gold-value-calculator/'>gold value calculator</a>; <a href='/guides/how-to-get-the-best-price-selling-gold-jewellery/'>how to get the best price selling gold jewellery</a> shows the steps."],
+     [("Is investment gold VAT free in Denmark?", "Yes. Bars and plates of at least 995 fineness (above 1 g) and qualifying gold coins of at least 900 fineness are exempt under the Danish VAT act, as in the rest of the EU. Gold jewellery carries VAT, generally 25%. Confirm current rules with Skattestyrelsen."),
+      ("Why does the gold price in kroner follow the euro price?", "Denmark keeps the krone at a central rate of 746.038 kroner per 100 euro with a band of plus or minus 2.25%, according to Danmarks Nationalbank. So the kroner price of gold is close to the euro price times 7.46."),
+      ("What is the lowest gold content allowed in Denmark?", "333 parts per thousand (8K). Under the 2020 precious metals act, goods sold as gold need at least that much gold in every precious metal part, unless they may lawfully be sold as precious metal in another EU or EEA country or a Hallmarking Convention country.")]),
     ("mxn", "MXN", "Mexican pesos", "Gold Price Today in Mexico: Centenario and Per Gram in MXN", "Gold price today in Mexico: per gram and the Centenario in pesos",
      "Gold per gram, ounce and kilo in Mexican pesos, from 24K to 10K, with history.",
      ["The Centenario is Mexico's best-known gold coin and contains 37.5 g of fine gold.",
@@ -764,6 +769,44 @@ def _hkd_block():
             f'<p>For other units, see <a href="/guides/gold-weight-units-around-the-world/">gold weight units around the world</a>. For prices in mainland China, where the market tael is 50 g and gold is quoted per gram, see the <a href="/gold-price/cny/">gold price in China today</a>, and for pure gold in every currency, the <a href="/gold-price/24k/">24K gold price</a>.</p>')
 
 
+def _dkk_block():
+    """Krone peg figures and Danish marking and VAT table for /gold-price/dkk/ (A03, 15 Dec, task 202612091326)."""
+    from registry import ref_has, ref_karat_g, money_ref
+    lo, mid, hi = 7.29252, 7.46038, 7.62824
+    peg = "".join(f'<tr><th scope="row">{n}</th><td>{r * 100:,.3f}</td><td>{r:.5f}</td></tr>' for n, r in (("Lower limit of the band", lo), ("Central rate", mid), ("Upper limit of the band", hi)))
+    ex = ""
+    if ref_has("EUR"):
+        e = ref_karat_g(24) * REF_FX["rates"]["EUR"]
+        ex = (f'<p>Example only: at the last reported price, one gram of 24K gold was {money_ref(ref_karat_g(24), "EUR")}. At the central rate that is DKK {e * mid:,.2f}; '
+              f'anywhere in the band it would lie between DKK {e * lo:,.2f} and DKK {e * hi:,.2f}. The board above shows the live kroner figure.</p>')
+    rules = [("Bars and plates, 995 or finer, over 1 g", "Investment gold", "Exempt from VAT (seller may opt to tax; then reverse charge to a VAT registered buyer)"),
+             ("Gold coins, 900 or finer, minted after 1800, legal tender, sold at no more than 80% above gold value", "Investment gold", "Exempt from VAT"),
+             ("Gold jewellery, 333 to 750 and above", "Not investment gold", "Ordinary sale, VAT generally 25% included in the shop price")]
+    rows = "".join(f'<tr><th scope="row">{a}</th><td>{b}</td><td>{c}</td></tr>' for a, b, c in rules)
+    return (f'<h2 id="dkk-peg">How the krone peg sets the kroner price of gold</h2>'
+            f'<div class="tbl-wrap"><table class="tbl"><caption>Krone against the euro in ERM II (Danmarks Nationalbank)</caption><thead><tr><th scope="col">Rate</th><th scope="col">Kroner per 100 euro</th><th scope="col">Kroner per euro</th></tr></thead><tbody>{peg}</tbody></table></div>{ex}'
+            f'<h2 id="dkk-vat">VAT on gold in Denmark by product</h2>'
+            f'<div class="tbl-wrap"><table class="tbl"><caption>Danish VAT treatment of gold (Skattestyrelsen legal guidance)</caption><thead><tr><th scope="col">Product</th><th scope="col">Class</th><th scope="col">VAT</th></tr></thead><tbody>{rows}</tbody></table></div>')
+
+
+def _chf_block():
+    """Swiss VAT on gold by product and an 18K watch case example for /gold-price/chf/ (A03, 15 Dec, task 202612091326)."""
+    from registry import ref_has, ref_karat_g, money_ref
+    rules = [("State-minted gold coins", "Exempt (Article 44, letter a)"),
+             ("Cast or stamped bars of 995 or finer with fineness and assayer-melter stamp", "Exempt (letter b)"),
+             ("Granules of 995 or finer, packed and sealed by a recognised assayer-melter", "Exempt (letter c)"),
+             ("Raw or semi-finished gold for refining, scrap and clippings", "Exempt (letters d and e)"),
+             ("Gold jewellery and watches", "Standard rate, 8.1% since 1 January 2024")]
+    rows = "".join(f'<tr><th scope="row">{a}</th><td>{b}</td></tr>' for a, b in rules)
+    ex = ""
+    if ref_has("CHF"):
+        w = 30
+        ex = (f'<p>Example only: an 18K (750) watch case weighing {w} g holds {w} × 0.75 = {w * 0.75:.1f} g of pure gold. At the last reported price that gold was worth '
+              f'{money_ref(ref_karat_g(18) * w, "CHF")}. A buyer pays less than this, and the price of a watch depends on far more than its gold.</p>')
+    return (f'<h2 id="chf-vat">VAT on gold in Switzerland by product</h2>'
+            f'<div class="tbl-wrap"><table class="tbl"><caption>Swiss VAT on gold under Article 44 of the VAT Ordinance (ESTV)</caption><thead><tr><th scope="col">Product</th><th scope="col">VAT</th></tr></thead><tbody>{rows}</tbody></table></div>{ex}')
+
+
 def _jpy_block():
     """How Japanese dealers and buyers price gold: tax-inclusive per gram boards, buy and sell gap, the 2 million yen payment record (A32, 14 Dec, task 202612111733)."""
     from registry import ref_has, ref_karat_g, money_ref
@@ -869,7 +912,7 @@ def _bdt_today():
     return vori, g, f"{d.day} {d.strftime('%B %Y')}", prev
 
 
-EXTRA = {"usd": _usd_block, "bdt": _bajus_block, "inr": lambda: _national_block("inr"), "pkr": lambda: _national_block("pkr"), "aed": lambda: _national_block("aed"), "try": _try_block, "cad": _cad_block, "aud": _aud_block, "sgd": _sgd_block, "myr": _myr_block, "egp": _egp_block, "ngn": _ngn_block, "php": _php_block, "idr": _idr_block, "lkr": _lkr_block, "hkd": _hkd_block, "sar": _sar_block, "thb": _thb_block, "jpy": _jpy_block}
+EXTRA = {"usd": _usd_block, "bdt": _bajus_block, "inr": lambda: _national_block("inr"), "pkr": lambda: _national_block("pkr"), "aed": lambda: _national_block("aed"), "try": _try_block, "cad": _cad_block, "aud": _aud_block, "sgd": _sgd_block, "myr": _myr_block, "egp": _egp_block, "ngn": _ngn_block, "php": _php_block, "idr": _idr_block, "lkr": _lkr_block, "hkd": _hkd_block, "sar": _sar_block, "thb": _thb_block, "jpy": _jpy_block, "chf": _chf_block, "dkk": _dkk_block}
 
 
 UNITS = {"bdt": "gram and vori", "inr": "gram and 10 grams", "pkr": "tola and 10 grams", "npr": "tola and 10 grams",
