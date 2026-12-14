@@ -157,3 +157,4 @@ Search Console API 28 days to 12 Dec: 15 clicks, 10,160 impressions, 162 pages w
 | 48 | Reels are counted two ways: posted (Postiz) and in Drive (01 to 07 mp4); a slot with a NOTE doc is not delivered | 13 Dec was reported 7 of 7 while Drive held 6 | A40 reports both numbers daily | 16 Dec |
 | 49 | Decision 44 covers titles and meta descriptions: no Bangla word for gold anywhere; only the owner can make an exception | A12 and A40 asked; it is the owner's standing rule | Question removed from Needs the owner | standing |
 | 50 | Freeze title edits on USD, BRL, PHP until the 17 Dec reading | Keep the measurement clean; the new titles go live today | Clicks on the three pages, 17 Dec | 17 Dec |
+- 2026-12-14 morning brief: https://docs.google.com/document/d/1ChLyybf2iH2LRkfbrTup8o4YflDKP1GVRKKFSs68MVE/edit
