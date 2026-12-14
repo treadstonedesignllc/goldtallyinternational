@@ -38,3 +38,22 @@ Rejected 28 (2 new, 26 found on the full pass). Global InterGold bars (logo and 
 | how-to-track-the-gold-price | Pixabay 2467833 | Global InterGold brand bars | gold bars -> gold bars stack 3d |
 | how-to-buy-gold-in-pakistan | Pixabay 2430051 | Global InterGold brand bars | gold bars -> gold bangles closeup |
 Also: 23 originals over 100 KB re-saved under 100 KB (P3 task from A09).
+
+## Review 7, 2026-12-14T05:25Z
+New since review 6: 30 photos (workflow 8ca6ba0, 13 Dec 07:18Z, the replacements for the 28 rejects plus 2). Contact sheets of all 30 viewed.
+Kept 20: 18k-vs-14k-gold, dubai-gold-customs-allowance, gold-making-charges-explained, gold-premium-over-spot, gold-price-history-explained, gold-rate-in-chattogram-today, gold-rate-in-delhi-today, gold-weight-units-around-the-world, how-to-buy-gold-in-bangladesh, how-to-buy-gold-in-dubai, how-to-buy-gold-in-hong-kong, how-to-buy-gold-in-pakistan, how-to-buy-gold-in-the-usa, how-to-declare-gold-at-customs, how-to-diversify-with-gold, how-to-know-when-gold-dealers-report-to-the-irs, how-to-sell-gold-bars, how-to-set-a-gold-price-alert, is-gold-cheaper-in-dubai, scrap-gold-explained.
+Rejected 10. Phrases "3d" removed (they brought cash renders). tools/pexels_images.py now also blocks chart, arrow, growth, ruble, new year, christmas, happy, cross, barrel, indians, chief, head, and user motionstock.
+
+| Guide | Photo | Why | Query old -> new |
+|---|---|---|---|
+| gold-rate-in-dhaka-today | Pixabay 1330677 | gold cross pendant, a religious symbol that does not fit a Dhaka rate page | gold necklace closeup -> gold jewellery set necklace earrings |
+| how-to-buy-1-kg-gold-bar | Pixabay 7148798 | 3D cartoon coins with currency signs, no bar | gold bars stack 3d -> large gold bullion bar |
+| how-to-buy-gold-bars | Pixabay 4399769 | 3D growth chart with arrow (reads as a price forecast), no bars | gold bars stack 3d -> gold bars pyramid |
+| how-to-buy-gold-coins | Pixabay 295938 | small stamped bars with maker text, not coins | gold bullion coins -> gold coins stack closeup |
+| how-to-clean-gold-coins-and-bars | Pixabay 3088150 | Russian ruble coins, not gold, wrong country | gold coins closeup -> gold coin and gold bar |
+| how-to-redeem-sovereign-gold-bonds | Pixabay 7148800 | 3D dollar notes and coins, US cash on an India guide | gold coins on paper document -> gold bars on documents |
+| how-to-sell-gold-coins | Pixabay 1477064 | barrel of silver coloured coins, treasure prop look | gold coins on scale -> gold coins on digital scale |
+| how-to-spot-fake-gold-bars | Pixabay 4721364 | novelty "Happy New Year 2020" bar | gold bar closeup -> gold bar on scale |
+| how-to-spot-fake-gold-coins | Pixabay 60532 | full frame face on a coin | gold bullion coins on scale -> gold coin magnifying glass |
+| how-to-track-the-gold-price | Pixabay 7148794 | 3D dollar sign coins, cash, not gold | gold bars stack 3d -> gold bars and coins |
+Brazil guide (A02, 13 Dec) has no photo yet; today's 11:17 Dhaka run adds it, review next run.

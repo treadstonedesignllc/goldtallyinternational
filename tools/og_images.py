@@ -98,6 +98,10 @@ def describe(p, guides):
         if len(parts) == 3:
             return f"Gold rate · {s.upper()}", "Spot based, with source and time", art.art_price(), "cream"
         return f"Gold price in {s.upper()}", "Live, per gram, tola and ounce", art.art_price(), "cream"
+    if parts[0] == "silver-price":
+        if len(parts) == 1:
+            return "Live silver price", "36 currencies, 999 to 800 fine", art.art_price(), "cream"
+        return f"Silver price in {parts[1].upper()}", "Live, per gram, ounce and kilo", art.art_price(), "cream"
     if parts[0] == "tools":
         a = TOOL_ART.get(parts[1] if len(parts) > 1 else "", art.art_value)
         return "Free gold tool", "Formula shown, no sign-up", a(), "cream"
@@ -170,6 +174,7 @@ def compress(png_bytes):
 
 def main():
     import content_home, content_tools, content_prices, content_guides, content_pages, content_vault, content_signal, content_reports, content_partners, content_local, content_newsletter  # noqa
+    import content_silver  # noqa  (silver hub and currency pages, A14 14 Dec)
     from registry import PAGES
     guides = {g["slug"]: g for g in content_guides.G}
     force = "--force" in ARGS

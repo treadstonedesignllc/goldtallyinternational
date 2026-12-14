@@ -51,9 +51,12 @@ BAD = {"woman", "women", "girl", "man", "men", "person", "people", "model", "fac
        # A14 review 6 (13 Dec): brand slogans and logos, cash, souvenirs and film or fantasy props
        "gold is money", "intergold", "degussa", "valcambi", "argor", "heraeus", "pamp", "logo", "brand",
        "cent", "cents", "banknote", "banknotes", "bill", "bills", "dollar", "pound", "pounds", "sterling", "penny",
-       "souvenir", "souvenirs", "lamp", "aladdin", "genie", "fantasy", "pirate", "candle", "candles", "dragon", "dates"}
+       "souvenir", "souvenirs", "lamp", "aladdin", "genie", "fantasy", "pirate", "candle", "candles", "dragon", "dates",
+       # A14 review 7 (14 Dec): charts that read as forecasts, other currencies, novelty bars, religious symbols, faces on coins
+       "chart", "graph", "arrow", "growth", "ruble", "rubles", "russia", "rouble", "new year", "christmas", "happy",
+       "cross", "crucifix", "barrel", "indians", "chief", "head"}
 # Photographers whose gold bars all carry one company's logo and slogan.
-BAD_USERS = {"global_intergold", "hamiltonleen"}
+BAD_USERS = {"global_intergold", "hamiltonleen", "motionstock"}  # motionstock: 3D cash renders with currency signs
 # A gold photo must also show a gold object, not just a golden colour.
 OBJECTS = {"jewelry", "jewellery", "ring", "rings", "necklace", "bracelet", "bracelets", "coin", "coins", "bar", "bars",
            "bullion", "bangle", "bangles", "chain", "earring", "earrings", "nugget", "ingot", "pendant", "wedding rings",
