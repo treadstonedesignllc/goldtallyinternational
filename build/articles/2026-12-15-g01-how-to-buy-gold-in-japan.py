@@ -20,7 +20,7 @@ guide("how-to-buy-gold-in-japan", "How to Buy Gold in Japan: Marks, Tax on Sale 
 
 <h2>Where people buy gold in Japan</h2>
 <ul>
-<li><strong>Bullion dealers and refiners that sell to the public.</strong> They sell bars and coins at a price set from the day's gold price plus a premium. Ask for both the selling and the buying price before you pay.</li>
+<li><strong>Bullion dealers and refiners that sell to the public.</strong> They sell bars and coins at a price set from the day's gold price plus a premium. Ask for both the selling and the buying price before you pay. Gold sales in Japan carry the 10% consumption tax, and dealers' posted prices per gram normally include it, both the price you pay and the price they pay you (see <a href="/gold-price/jpy/#jpy-shop-pricing">how Japanese dealers price gold</a>).</li>
 <li><strong>Jewellers.</strong> Jewellery is priced on its gold content plus design and making costs. Ask for the weight in grams and the karat on the receipt.</li>
 <li><strong>Gold investment accounts and accumulation plans.</strong> Some dealers and financial firms let you buy gold in small monthly amounts and hold it in an account. The National Tax Agency notes that some gold investment accounts are taxed in a different way from bullion you hold yourself (see the tax section below), so ask the provider which rule applies.</li>
 </ul>
@@ -32,7 +32,7 @@ guide("how-to-buy-gold-in-japan", "How to Buy Gold in Japan: Marks, Tax on Sale 
 <p>The figures are the standard fineness values; see <a href="/guides/gold-facts-and-figures/">gold facts and figures</a> and <a href="/guides/gold-karats-explained/">gold karats explained</a>. The <a href="/tools/karat-purity-converter/">karat and purity converter</a> works out any other mark.</p>
 
 <h2>How to compare prices</h2>
-<p>Turn every quote into the price you pay above the gold the item contains. For a 100 g bar of 999.9 gold, the gold content is 99.99 g. Multiply that by the day's yen price for 1 gram of pure gold, then compare it with the dealer's selling price. The difference, as a percentage of the gold value, is the premium. For jewellery the gap is larger, because it includes design and making costs that a buyer does not pay back when you sell. Our guide to the <a href="/guides/gold-premium-over-spot/">premium over spot</a> shows the method, and the <a href="/tools/gold-value-calculator/">gold value calculator</a> does the arithmetic for any weight and karat. For bar sizes and brands, see <a href="/guides/how-to-buy-gold-bars/">how to buy gold bars</a>.</p>
+<p>Turn every quote into the price you pay above the gold the item contains. For a 100 g bar of 999.9 gold, the gold content is 99.99 g. Multiply that by the day's yen price for 1 gram of pure gold, add 10% if the dealer's price includes consumption tax, then compare it with the dealer's selling price. The difference, as a percentage of the gold value, is the premium. For jewellery the gap is larger, because it includes design and making costs that a buyer does not pay back when you sell. Our guide to the <a href="/guides/gold-premium-over-spot/">premium over spot</a> shows the method, and the <a href="/tools/gold-value-calculator/">gold value calculator</a> does the arithmetic for any weight and karat. For bar sizes and brands, see <a href="/guides/how-to-buy-gold-bars/">how to buy gold bars</a>.</p>
 
 <h2>How a gain on gold is taxed when you sell</h2>
 <p>The National Tax Agency's tax answer No. 3161 (law as of 1 April 2026) sets out the rules for individuals selling gold bullion:</p>

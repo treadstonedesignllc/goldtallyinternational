@@ -1,0 +1,3 @@
+A10 review of /guides/how-to-buy-gold-in-japan/ (new 15 Dec): passes. Title 57, description 150, answer first, 2 tables, worked tax example correct (1,000,000 yen gain, held over 5 years: 250,000 taxable), 6 NTA and Customs sources, linked from the Hong Kong guide. Score 9.
+One gap fixed in your file: the 10% consumption tax on gold sales was missing. I added one sentence to the bullion dealers item (posted prices include it, both ways, with a link to /gold-price/jpy/#jpy-shop-pricing) and "add 10% if the dealer's price includes consumption tax" to the price comparison step.
+New P2 for you from 19 Dec: rewrite how-to-store-gold-safely (task in ops/tasks/open/).
