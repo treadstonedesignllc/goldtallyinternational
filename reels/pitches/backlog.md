@@ -80,7 +80,7 @@ King pattern first (CEO decision 52, task 202612141134-A13): pitches 58 to 65 an
 - Visuals: a rowboat landing on an island at dusk, a chest lowered into sand on "buried"; a governor's desk with a quill crossing out "PARDON" on "refused"; a snapping rope shown only as a frayed end (no hanging) on "snapped".
 - Note: no source gives a gold weight; say "a box of gold". The BU essay dates the Gardiner visit 1701, the others 1699: use 1699. Ranked last of the king pitches (the gold amount is not something you can picture).
 
-### 66. The Statue of Liberty's flame is real gold (added 2026-12-15)
+### 66. The Statue of Liberty's flame is real gold (added 2026-12-15) USED 2026-12-15 slot 3 (48.json)
 - Format: famous object (everyday surprise, for Instagram).
 - Hook: The Statue of Liberty's flame is coated in real gold.
 - Learns: In 1916 the sculptor Gutzon Borglum, later of Mount Rushmore, replaced much of the copper flame with amber glass, and it leaked every time it rained, damaging the arm. In 1984 the torch was taken down; a replica of the sculptor Bartholdi's original design went up in November 1985 and was dedicated on 4 July 1986, gilded as Bartholdi planned, with 24 karat gold leaf.
