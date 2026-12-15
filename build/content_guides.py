@@ -393,7 +393,7 @@ guide("gold-hallmarks-explained", "Gold Stamps and Hallmarks: What 585, 750, 916
 <h2>Karat marks</h2>
 <p>Alongside or instead of the fineness number you may see a karat mark: 14K, 14KT, 18ct or 22K. "K" and "KT" are common in North America, Asia and the Gulf; "ct" is common in the United Kingdom and Australia. Karat marks alone are applied by the maker. Many countries also have an independent testing system that adds its own marks.</p>
 <h2>United Kingdom</h2>
-<p>UK hallmarking is among the oldest systems in the world. Under the Hallmarking Act 1973, gold items over 1 gram must be hallmarked by one of the four assay offices (London, Birmingham, Sheffield and Edinburgh) before they can be described as gold. The approved gold standards are 375, 585, 750, 916.6, 990 and 999. A full UK hallmark has three compulsory parts:</p>
+<p>UK hallmarking is among the oldest systems in the world. Under the Hallmarking Act 1973, gold items weighing 1 gram or more must be hallmarked by one of the four assay offices (London, Birmingham, Sheffield and Edinburgh) before they can be described as gold; items under 1 gram are exempt. The approved gold standards are 375, 585, 750, 916.6, 990 and 999. A full UK hallmark has three compulsory parts:</p>
 <ul><li><strong>Sponsor's mark</strong>: the initials of the maker or importer, inside a shield.</li>
 <li><strong>Fineness mark</strong>: the purity number, such as 375, 585 or 750.</li>
 <li><strong>Assay office mark</strong>: a leopard's head for London, an anchor for Birmingham, a rose for Sheffield and a castle for Edinburgh.</li></ul>
@@ -432,7 +432,7 @@ guide("gold-hallmarks-explained", "Gold Stamps and Hallmarks: What 585, 750, 916
                ("Press Information Bureau, 30 April 2022: second phase of mandatory hallmarking adds 20, 23 and 24 carats from 1 June 2022", "https://pib.gov.in/PressReleasePage.aspx?PRID=1821626"),
                ("Bureau of Indian Standards: IS 1417:2016, gold and gold alloys, fineness and marking", "https://consumerhelpline.gov.in/public/assets/docs/bis/1417.pdf"),
                ("Wikipedia: Soviet jewelry (583 fineness of Soviet 14K gold)", "https://en.wikipedia.org/wiki/Soviet_jewelry")],
-      updated="2026-12-14")
+      updated="2026-12-15")
 
 # 4 ---------------------------------------------------------------
 tola_rows = [[f"{t} tola", f"{t*TOLA:,.4f} g", money(t * TOLA * g(24)), money(t * TOLA * g(22))] for t in (1, 2, 5, 10, 20)]
