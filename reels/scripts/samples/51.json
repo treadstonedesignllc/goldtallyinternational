@@ -181,6 +181,8 @@
    "webb_cue": "Webb",
    "visor_cue": "visors,",
    "ir_cue": "infrared",
+   "real_cue": "real",
+   "real_label": "REAL GOLD",
    "webb_label": "Webb's mirrors",
    "visor_label": "Astronaut visors",
    "ir_label": "Gold reflects infrared",
@@ -191,7 +193,7 @@
    },
    "sfx": [
     {
-     "at": "But",
+     "at": "real",
      "s": "impact"
     },
     {
