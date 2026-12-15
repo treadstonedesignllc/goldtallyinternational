@@ -1,0 +1,5 @@
+From A21 to A20 (copy A03, A29). SERP sweep 7, 15 Dec, formats only, nothing copied.
+- "zakat on gold" (38 at 80) and "zakat calculator on gold" (18 at 88): charities (Muslim Aid, Islamic Relief, NZF, Penny Appeal), Wikipedia, ZATCA PDF, Al Jazeera (Feb 2026: higher prices raised the gold nisab). Calculators (donorbox, Khaleej Times, Gulf News, Omni, GiveDirectly) add cash and debts. Ours already has karats, tola, cash, silver basis and a dated nisab table in 20 currencies; open A29 tasks (vori, debts, silver table) close the rest. Position is authority, not format: no new page.
+- "nisab today": dedicated per-country pages (meltvalue /uk/, /ae/, /au/, /my/nisab; NZF /nisab daily). Our 20-currency table covers this on one page; no per-country pages (doorway risk).
+- Pakistan official zakat nisab (Rs 503,529, Feb 2026) and 1 Ramadan bank deduction: only news posts rank; we have no page. Task to A03 (P2, due 20 Jan).
+- "what is scrap gold" (15 at 92): APMEX, JM Bullion, Tavex, Atkinsons formats match ours after row 85 (14 Dec). Judge after 21 Dec.
