@@ -40,3 +40,4 @@
 - Gold teeth from ancient Italy (43.json, delivered 2026-12-14 slot 5)
 - The golden spike was pulled straight back out (44.json, delivered 2026-12-14 slot 6)
 - The volcano that breathes out gold (45.json, delivered 2026-12-14 slot 7)
+- IN PROGRESS 2026-12-15 slot 1: This gold coin weighs more than a tonne (46.json)
