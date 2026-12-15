@@ -21,7 +21,7 @@ guide("gold-rate-in-karachi-today", "Gold Rate in Karachi Today: 24K, 22K per To
 <h2>Recent Karachi rates</h2>
 <p>The table shows 24K rates reported for December 2026 by Pakistan Observer, ARY News and Business Recorder, with the international price the association cited. They are a dated record, not today's rate. The 5 December rate was the highest in this record: ARY News reported Rs 401,936 per tola, and Rs 315,890 per 10 g for 22K.</p>
 {tbl(["Date", "24K per tola", "24K per 10 g", "International, per ounce"], _kr_hist, "Karachi sarafa gold rates, 1 to 12 December 2026")}
-<p>On 3 December silver was Rs 5,049 per tola. For scale, Dawn reported 24K at Rs 551,662 per tola on 29 January 2026, near the year's high. Past rates do not indicate future prices.</p>
+<p>On 3 December silver was Rs 5,049 per tola; the <a href="/silver-price/pkr/">silver price today in Pakistan</a> gives the current spot-based figure per tola and 10 grams. For scale, Dawn reported 24K at Rs 551,662 per tola on 29 January 2026, near the year's high. Past rates do not indicate future prices.</p>
 
 <h2>Rates by karat</h2>
 <p>The association quotes 24K. Lower karats are priced from it by purity, and the reported 22K rate per 10 g matches the 24K rate multiplied by 0.9167. The table applies the same method to the 12 December 2026 rate. Only the 24K per tola and per 10 g figures were published; the rest are calculated.</p>
