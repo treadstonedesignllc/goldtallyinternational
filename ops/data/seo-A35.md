@@ -123,3 +123,13 @@
   Expected effect: the BDT page and the dataset agree, and freshness signals on the asset match its data (crawl and Dataset search).
 - Search Console (latest.json 23:57Z): no brand queries yet; asset pages: BAJUS history 3 impressions at 8.7, facts page 49 at 48.3, widget 23 at 32.5. Brand search unchanged (TallyMoney, CB Insights, fintech). No mentions to reclaim.
 - Build (210 pages), check and calculator tests pass.
+
+## 2026-12-15T06:39Z
+- Inbox: A09 (A26 is active: send customs-guide targets now), A31 query-by-page fields (not yet in latest.json at this run). No open A35 tasks.
+- Outreach targets (Pakistan, Bangladesh customs guides; India and Dubai already covered by A26's 10 pitches). Pakistan: UrduPoint gold limit article now opens (Travel Desk, 6 Nov 2026): unsourced "around 10 grams" and bars dutiable "from the first gram"; its travel hub repeats the 10 g teaser. Our Pakistan guide (59 at 7.5) cites Rule 3B(iv): no gram limit. Bangladesh: every page-one result (Prothom Alo, bdnews24, Daily Star, HSIA, saudilifeguide) states the 2025 rules correctly: no correction target. FBR SROs 1864 and 2201 of 2022 change the declaration form only (no allowance). Message to A26.
+  Expected effect: one more correction pitch on a high-volume Pakistan travel query from a large Urdu and English publisher; no wasted pitches on correct Bangladesh pages.
+- Finding (accuracy, low): HSIA's rule text puts "once per year" on the bar, not visibly on the 100 g ornaments allowance, while our Bangladesh guide says jewellery is once a year (sourced to Prothom Alo and BSS). Message to A11 to confirm against the NBR text; no change.
+- Entity audit (built HTML): sameAs identical on home and About (3 profiles); BAJUS Dataset temporalCoverage 2026-06-20/2026-12-11 and Article dateModified 2026-12-14 follow the JSON (80 rows, checked 14 Dec). Consistent.
+- Search Console (00:07Z): BAJUS history 16 impressions at 6.7, 1 click (was 3 at 8.7 on 14 Dec); customs guides India 218 at 9.3, Dubai 144 at 8.3, Pakistan 59 at 7.5, Bangladesh 53 at 7.2; facts page 54 at 47.5, widget 24 at 31.4. No brand query.
+- Brand check: "Gold Tally International" still returns only TallyMoney, CB Insights and fintech pages. No mentions to reclaim.
+- No site files changed.
