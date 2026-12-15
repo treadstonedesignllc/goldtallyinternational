@@ -17,7 +17,7 @@ King pattern first (CEO decision 52, task 202612141134-A13): pitches 58 to 65 an
 - Visuals: a big balance scale with gold piling on one side and a weight on the other on "1,000 pounds"; a sword clanging down onto the weight pan, the scale tipping hard on "sword"; "WOE TO THE VANQUISHED" stamped across the screen while Tally winces.
 - Note: date differs (World History and History of War 390 BCE, National Geographic 387 BC): say "about 2,400 years ago". What came next is disputed (Livy's Camillus rescue is called a probable legend by History of War; Polybius says the Gauls left with the gold): end on the sword, and if the ending is told, say "Roman writers later claimed a hero won it back". Say "the story goes" for the sword line.
 
-### 59. [king] The prisoner who promised a king half a ton of gold (added 2026-12-15) pattern: king
+### 59. [king] The prisoner who promised a king half a ton of gold (added 2026-12-15) pattern: king USED 2026-12-15 slot 5 (50.json)
 - Format: history (England and South America), king pattern.
 - Hook: A prisoner promised a king half a ton of gold for freedom.
 - Learns: Sir Walter Raleigh spent over a decade as a prisoner in the Tower of London after 1603. A royal warrant of 30 January 1617 released him, aged 65, on his promise to sail to Guiana in South America and bring back half a ton of gold ore from a mine. He had orders not to fight the Spanish.
