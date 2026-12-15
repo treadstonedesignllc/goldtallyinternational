@@ -32,7 +32,7 @@ Before writing anything, claim your story and file name so no other run takes th
 - Root folder "Gold Tally Reels": id `1kI06c9bUFhNghNeG97NjZ5e99EQ_vTuH`.
 - Search the root for a folder named with today's date in Asia/Dhaka time, `YYYY-MM-DD`; reuse it if it exists (another slot may have made it), otherwise create it. Never make a second folder with the same date.
 - The Drive connector accepts files up to about 7 MB. Re-encode to about 6.3 MB with two-pass x264 (`-preset slow -tune animation`, video bitrate = 6.3 MB x 8 / duration minus 96 kbps, AAC 96k, `-movflags +faststart`), then compare stills to the original before uploading.
-- Upload the MP4 named `<slot as 2 digits> - <title>.mp4`, for example `03 - Why gold never rusts.mp4` (contentMimeType video/mp4, disableConversionToGoogleType true, base64Content as a `sha256:<hex>:<absolute path>` file reference).
+- Upload the MP4 named `<slot as 2 digits> - <title>.mp4`, for example `03 - Why gold never rusts.mp4` (contentMimeType video/mp4, disableConversionToGoogleType true, base64Content as a `sha256:<hex>:<absolute path>` file reference). The reference can fail for a path with spaces or outside the session scratchpad: copy the file into the scratchpad under a plain name (e.g. `reel06.mp4`) and reference that; the Drive title still carries the real name.
 - Create a Google Doc `<slot as 2 digits> - Caption - <title>` in the same folder, so the team matches each caption to its video by number: title, caption ending "Follow for a new gold story every day.", hashtags, then "Sources (for our records, do not post)" with the sources.
 - Add the episode to `reels/pitches/done.md`, commit and push.
 
