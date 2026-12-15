@@ -45,7 +45,7 @@ guide("how-to-buy-gold-for-a-wedding", "How to buy gold for a wedding: budget, k
 
 <h2>Rules to check where you buy</h2>
 <ul>
-<li><strong>India.</strong> Since 1 July 2021 a BIS hallmark has three marks: the BIS logo, the purity grade and a six digit HUID. From 31 March 2023, gold jewellery may not be sold without a HUID in districts covered by mandatory hallmarking. You can check a HUID with Verify HUID in the BIS CARE app. Under Rule 114B, buyers must give their PAN for a purchase above Rs 2,00,000, in any payment mode, and Section 269ST bars a seller from receiving Rs 2,00,000 or more in cash from one person in a day or for one event. See <a href="/guides/check-bis-hallmark-huid/">how to check a BIS hallmark and HUID</a>.</li>
+<li><strong>India.</strong> Since 1 July 2021 a BIS hallmark has three marks: the BIS logo, the purity grade and a six digit HUID. Since 1 April 2023, hallmarked gold jewellery may not be sold without a HUID in districts covered by mandatory hallmarking (<a href="https://pib.gov.in/PressReleasePage.aspx?PRID=1904262" rel="noopener" target="_blank">Ministry of Consumer Affairs, March 2023</a>). You can check a HUID with Verify HUID in the BIS CARE app. Under Rule 114B, buyers must give their PAN for a purchase above Rs 2,00,000, in any payment mode, and Section 269ST bars a seller from receiving Rs 2,00,000 or more in cash from one person in a day or for one event. See <a href="/guides/check-bis-hallmark-huid/">how to check a BIS hallmark and HUID</a>.</li>
 <li><strong>Bangladesh.</strong> Since June 2026, BAJUS prices include a fixed VAT of Tk 2,500 per bhori (11.664 g) of gold, and jewellers may not add VAT separately. Making charges vary by design. See <a href="/guides/how-to-buy-gold-in-bangladesh/">how to buy gold in Bangladesh</a>.</li>
 <li><strong>United Arab Emirates.</strong> According to the UAE government's VAT guide, jewellery carries 5% VAT, while investment gold of 99% purity or more is zero rated. See <a href="/guides/how-to-buy-gold-in-dubai/">how to buy gold in Dubai</a>.</li>
 </ul>
@@ -70,4 +70,4 @@ guide("how-to-buy-gold-for-a-wedding", "How to buy gold for a wedding: budget, k
             ("How can I plan the cost of wedding gold in advance?", "Set a target weight for each piece, price it at today's rate plus making charges and tax, and use a savings planner to see the monthly amount needed.")],
       tools=[("/tools/jewellery-price-calculator/", "Jewellery Price Calculator"), ("/tools/gold-savings-planner/", "Gold Savings Planner"), ("/gold-price/inr/", "Gold price in Indian rupees")],
       keyfigs=[("India GST on jewellery", "3%"), ("Bangladesh VAT", "Tk 2,500 per bhori"), ("UAE VAT on jewellery", "5%")],
-      howto=_wd_steps, date="2026-12-09", cat="howto")
+      howto=_wd_steps, date="2026-12-09", updated="2026-12-15", cat="howto")
