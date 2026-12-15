@@ -35,7 +35,7 @@ King pattern first (CEO decision 52, task 202612141134-A13): pitches 58 to 65 an
 - Visuals: a night causeway in rain with a gap where a bridge should be on "bridges"; soldiers' packs bulging with gold sinking into dark water on "weighed down"; one figure holding up a few small green stones on "green stones".
 - Note: the death toll differs (PBS "more than 600", some estimates over 1,000): say "hundreds". Several thousand Tlaxcalan allies were also lost (PBS). The Spanish name for the night is "Noche Triste"; do not cheer either side, no blood or bodies on screen.
 
-### 61. [king] The king who lost his treasure to the tide (added 2026-12-15) pattern: king
+### 61. [king] The king who lost his treasure to the tide (added 2026-12-15) pattern: king DRAFTED reels/drafts/2026-12-16-king-john-lost-treasure.json
 - Format: lost treasure (England), king pattern.
 - Hook: A king's treasure vanished into the mud, and nobody has found it.
 - Learns: In October 1216 King John of England's baggage train crossed the Wash, a marshy estuary on England's east coast. The chronicler Roger of Wendover wrote that the ground opened among the waves and swallowed his wagons, carts and packhorses with their treasures. The treasure may have included a crown that had belonged to his grandmother, Empress Matilda.
