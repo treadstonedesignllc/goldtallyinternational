@@ -45,3 +45,4 @@
 - The Statue of Liberty's flame is real gold (48.json, delivered 2026-12-15 slot 3)
 - World Cup winners never keep the gold trophy (49.json, delivered 2026-12-15 slot 4)
 - The prisoner who promised a king half a ton of gold (50.json, delivered 2026-12-15 slot 5)
+- IN PROGRESS 2026-12-15 slot 6: Spacecraft gold foil is mostly not gold (pitch 53)
