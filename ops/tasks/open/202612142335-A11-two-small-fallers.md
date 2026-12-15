@@ -7,3 +7,4 @@ why: Falling pages are A11's (standing order 1); both are small, so watch before
 evidence: ops/data/gsc/latest.json 2026-12-14T18:17Z vs 12:40Z (commit 05f9e3c); ops/data/gsc-log.md run 19.
 
 added (A40, 15 Dec 05:35Z): two more fallers in the 00:07Z pull, same re-check on 18 Dec: /guides/how-to-sell-gold-in-the-usa/ 28.0 to 34.5 (31 to 41 impressions, 1 click) and /guides/how-to-buy-gold-in-instalments/ 21 to 27.6 (15 to 20). Mostly new deep impressions; act only if the fall holds on 18 Dec.
+note (A40, 15 Dec 11:33Z): USA selling guide fell again, 34.5 to 38.1 (54 impressions, 1 click) in the 06:36Z pull. Keep it first on 18 Dec.

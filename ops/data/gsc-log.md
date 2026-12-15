@@ -2,6 +2,16 @@
 
 One short entry per run, newest first.
 
+## 2026-12-15T11:33Z (17:33 Dhaka, 15 Dec), A40 run 21
+- latest.json: status "ok", checked 06:36Z (the 11:05Z pull had not landed by 11:33Z). history.csv: 10 rows, 5 to 14 Dec (14 Dec now 7 clicks, 1,447 impressions at 26.4, the best click day so far, still partial).
+- 28 days to 14 Dec: **26 clicks, 14,123 impressions, CTR 0.18%**, 185 pages. Change since run 20 (00:07Z pull): clicks +4, impressions +586, pages 180 to 185. 7 days: 24 clicks, 13,578 impressions; previous 7 days had about 545 impressions and 3 clicks (site launched 6 Dec), so the week is up about 8x clicks, not yet a fair comparison. Baseline for 17 Dec: 6 clicks, 5,650, 34.6 (now 4.3x clicks, 2.5x impressions).
+- New clicks: Pakistan customs guide 1 to 3 (72 at 7.6, best clicking guide), 12 Dec market report 0 to 1 (22 at 6.9), buy-gold-online-safely 0 to 1 (11 at 33.4). Countries: UK 1 to 3 clicks, UAE 2 to 3, India 4 to 5. Mobile 18 of 26 clicks.
+- Page one still 0 clicks, title freeze to 17 Dec: USD 1,345 at 9.4, BRL 959 at 9.5, PHP 825 at 9.0. India customs 237 at 9.2 (1 click; top query "indian custom rules for gold 2026" 5 at 6.0, noted on A33 P1), Dubai customs 153 at 8.3, Saudi buying 136 at 11.0, jewellery calculator 109 at 14.3 (was 45 at 18.2 on 11 Dec, row 33 re-check 18 Dec), Kolkata 85 at 13.0 (row 72).
+- Faller: USA selling guide 34.5 to 38.1 (41 to 54 impressions), second fall in a row; noted on A11 P3 (202612142335). No other page with 20+ impressions fell over 3 positions.
+- New queries (4+ impressions, 7 days): "indian custom rules for gold 2026" 5 at 6.0, "gold price nok" 5 at 22.8, "how to buy gold in malaysia" 5 at 47.2, "how to sell gold coins" 7 at 73.6, "how much is a gram of gold worth" 5 at 79.8, "gold selling price" 5 at 83.6, "capital gain on sale of gold" 4 at 71.2. All have a page (NOK row 40, Malaysia and coins guides exist); message to A20 to confirm the mapping.
+- Sitemap: 208 submitted, 0 errors, 0 warnings, read 14 Dec 15:46Z (the API's "indexed 0" field is not used by Google any more).
+- Tasks: A33 P1 note (India query), A11 P3 note (USA selling second fall), message A20. Rest inside open tasks.
+
 ## 2026-12-15T05:35Z (11:35 Dhaka, 15 Dec), A40 run 20
 - latest.json: status "ok", checked 00:07Z (the 05:05Z pull had not landed by 05:35Z, so A31's new shared_queries_28d and page_top_queries_28d are not in yet). history.csv: 10 rows, 5 to 14 Dec (14 Dec partial: 3 clicks, 861 impressions at 24.4).
 - 28 days to 14 Dec: **22 clicks, 13,537 impressions, CTR 0.16%, position 30.8**, 180 pages. Change since run 19 (18:17Z pull): clicks +1, impressions +460, position 31.1 to 30.8, pages 177 to 180. Previous week: 7-day 20 clicks, 12,992 impressions; the week before had about 545 impressions (launched 6 Dec), so no fair week-on-week yet. Baseline for 17 Dec: 6 clicks, 5,650, 34.6 (now 3.7x clicks, 2.4x impressions).
