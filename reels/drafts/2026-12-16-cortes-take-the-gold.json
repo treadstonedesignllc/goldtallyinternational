@@ -63,10 +63,10 @@
    "sfx": [
     {"at": "night,", "s": "whoosh"},
     {"at": "rain,", "s": "pop"},
-    {"at": "raised,", "s": "impact"}
+    {"at": "gone,", "s": "impact"}
    ],
-   "visual_note": "New visual: one long causeway at night with rain streaks; on 'raised' a gap opens in the road where a bridge lifts away, dark water below. A small wooden bridge carried by tiny figures appears on 'own'.",
-   "say": "The plan: run at night, in the rain, across the water. But the bridges were raised, so they carried their own."
+   "visual_note": "New visual: one long causeway at night with rain streaks; on 'gone' a gap opens in the road where a bridge lifts away, dark water below. A small wooden bridge carried by tiny figures appears on 'own'.",
+   "say": "The plan: run at night, in the rain, across the water. But the bridges were gone, so they carried their own."
   },
   {
    "type": "number",
@@ -113,7 +113,7 @@
     {"at": "600", "s": "impact"}
    ],
    "visual_note": "New visual: a pack heavy with gold slips off the broken causeway and sinks slowly through dark water, gold glinting as it goes down; on '600' the number fades in over the water. No people, blood or bodies on screen; nobody is cheered.",
-   "say": "Here's the twist. That gold dragged them down into the canals. More than 600 Spanish soldiers died that night, and thousands of allies."
+   "say": "Here's the twist. Their gold dragged many down into the canals. More than 600 Spanish soldiers died that night, and thousands of their allies."
   },
   {
    "type": "statement",

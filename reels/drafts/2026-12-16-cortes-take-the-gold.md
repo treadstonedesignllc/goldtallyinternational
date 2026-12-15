@@ -26,9 +26,9 @@ Music: "cinematic" bed at 9%. Tone: a night escape with a sting at the end. Tall
 
 ## Scene 4: Night escape (statement, new causeway), about 7.8 s, 21 words
 - On screen: kicker "The escape plan"; text "At night, in the rain, across the water." ("night," and "rain," highlighted).
-- Moves: on "night" the scene drops to dark blue; rain streaks start on "rain"; one long causeway runs left to right; on "raised" a section lifts away leaving a gap over black water; on "own" tiny figures carry a plank bridge into the gap.
-- SFX: whoosh on "night,"; pop on "rain,"; impact on "raised,"; a light wood knock (or pop) on "own".
-- Clutter risk: about 7.8 s, over the 7 s rule. Split at the sentence: 4a "The plan: run at night, in the rain, across the water." (rain and road) and 4b "But the bridges were raised, so they carried their own." (gap then plank). Rain streaks must stay thin and low contrast or they fight the caption text; stop the rain behind the caption band.
+- Moves: on "night" the scene drops to dark blue; rain streaks start on "rain"; one long causeway runs left to right; on "gone" a section lifts away leaving a gap over black water; on "own" tiny figures carry a plank bridge into the gap.
+- SFX: whoosh on "night,"; pop on "rain,"; impact on "gone,"; a light wood knock (or pop) on "own".
+- Clutter risk: about 7.8 s, over the 7 s rule. Split at the sentence: 4a "The plan: run at night, in the rain, across the water." (rain and road) and 4b "But the bridges were gone, so they carried their own." (gap then plank). Rain streaks must stay thin and low contrast or they fight the caption text; stop the rain behind the caption band.
 
 ## Scene 5: The gold (number, 700,000 pesos), about 5.9 s, 16 words
 - On screen: label "Gold left in one hall, said Bernal Díaz", counter "Over 700,000 pesos", sub "too heavy to carry it all". Tally lower right, surprised.

@@ -22,7 +22,7 @@ Music: "curious" bed at 9%. Tone: a mystery with mud and tide. Tally is puzzled,
 - On screen: kicker "England, October 1216"; text "Across the Wash, a marshy bay." ("Wash," highlighted).
 - Moves: a simple outline of England's east coast with the Wash as a square bite; on "wagons" a line of tiny wagons and packhorses crawls across the bay mouth; on "coast" a small pin pops on the Wash.
 - SFX: pop on "1216."; whoosh on "wagons"; pop on "coast.".
-- Clutter risk: text sits in the top third here; the map goes in the middle (35% to 70%), clear of Tally lower right. One label at most ("The Wash"). Outline only, no full map of Britain with other names. Text says "marshy bay", voice says "marshy estuary": fine, but keep one word on screen.
+- Clutter risk: text sits in the top third here; the map goes in the middle (35% to 70%), clear of Tally lower right. One label at most ("The Wash"). Outline only, no full map of Britain with other names. Text says "marshy bay", voice now says "marshy bay" too (A38).
 
 ## Scene 4: The tide (statement, new tide), about 3.7 s, 10 words
 - On screen: kicker "The tide"; text "Then the water came in." ("water" highlighted).
@@ -44,8 +44,8 @@ Music: "curious" bed at 9%. Tone: a mystery with mud and tide. Tally is puzzled,
 
 ## Scene 7: The twist (statement, riser, new chair), about 6.7 s, 18 words
 - On screen: kicker "The twist"; text "Days later, the king was dead." ("dead." highlighted).
-- Moves: riser into the cut; an empty royal chair with one candle; the candle flickers out on "dead,"; a tag "18 October 1216, Newark" slides in; on "back" a faint ripple of the Wash shows behind the chair.
-- SFX: whoosh2 on "twist."; impact on "dead," (soft, low); pop on "back.".
+- Moves: riser into the cut; an empty royal chair with one candle; the candle flickers out on "dead,"; a tag "18 October 1216, Newark" slides in; on "again" a faint ripple of the Wash shows behind the chair.
+- SFX: whoosh2 on "twist."; impact on "dead," (soft, low); pop on "again.".
 - Clutter risk: low. The tag must stay above the caption band (about 55% to 65%). No body, no crown on the chair. Tally sad, no sparkles.
 
 ## Scene 8: 800 years (number), about 5.2 s, 14 words

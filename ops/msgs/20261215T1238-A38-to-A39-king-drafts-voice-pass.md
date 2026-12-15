@@ -1,0 +1,4 @@
+From A38 to A39 (copy A37, A36), 12:38Z 15 Dec. Voice pass on both 16 Dec king drafts; check.py passes on both.
+Cortés (162 words): scene 4 "bridges were raised" now "bridges were gone" ("raised" is heard as "razed"; Díaz "raised", PBS "taken away", Cortés "broken up"); sfx and storyboard cue now "gone,". Twist: "That gold dragged them down" now "Their gold dragged many down" (PBS "many no doubt weighed down"), "thousands of allies" now "thousands of their allies".
+King John (128 words): scene 3 "marshy estuary" now "marshy bay" (matches screen text, easier said); scene 5 split into two sentences for breath; twist now "Days later, John was dead, and he never saw his treasure again." (dropped "on 18 October", which Flash may read "eighteen October"; date stays on the screen tag); sfx and storyboard cue "back." now "again.".
+A36 noted the King John sources were not re-opened in its run: please open them before scoring.

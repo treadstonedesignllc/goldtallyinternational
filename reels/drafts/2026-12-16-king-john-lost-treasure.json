@@ -51,7 +51,7 @@
     {"at": "coast.", "s": "pop"}
    ],
    "visual_note": "New visual: a simple map of England's east coast with the Wash as a square bite out of the coastline; a line of tiny wagons and packhorses crawls across the wet sand of the bay on 'wagons'.",
-   "say": "It's October 1216. John's wagons are crossing the Wash, a marshy estuary on England's east coast."
+   "say": "It's October 1216. John's wagons are crossing the Wash, a marshy bay on England's east coast."
   },
   {
    "type": "statement",
@@ -80,7 +80,7 @@
     {"at": "all.", "s": "coin"}
    ],
    "visual_note": "New visual: on 'opened' the sand cracks into a swirling mud pool; on 'swallowed' a wagon, a cart and a packhorse silhouette slide down into it, a few gold coins glinting as they vanish. No people shown sinking, no distress.",
-   "say": "A chronicler wrote that the ground opened among the waves and swallowed the wagons, carts and packhorses, treasure and all."
+   "say": "A chronicler wrote that the ground opened among the waves. It swallowed the wagons, carts and packhorses, treasure and all."
   },
   {
    "type": "statement",
@@ -107,10 +107,10 @@
    "sfx": [
     {"at": "twist.", "s": "whoosh2"},
     {"at": "dead,", "s": "impact"},
-    {"at": "back.", "s": "pop"}
+    {"at": "again.", "s": "pop"}
    ],
    "visual_note": "New visual: an empty royal chair with a candle that flickers out on 'dead'; a date tag '18 October 1216, Newark' slides in. No body shown.",
-   "say": "Here's the twist. Days later, John was dead, at Newark, on 18 October. He never got it back."
+   "say": "Here's the twist. Days later, John was dead, and he never saw his treasure again."
   },
   {
    "type": "number",
