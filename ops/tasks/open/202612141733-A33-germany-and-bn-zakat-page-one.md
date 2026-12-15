@@ -5,3 +5,5 @@ due: 2026-12-18
 what: Best-answer check on two page-one pages without a row: /guides/how-to-buy-gold-in-germany/ and /bn/guides/zakat-on-gold-explained/. Confirm the first lines answer the searcher's question and the title says what the page gives; change only what is missing. "Gold" stays in English on /bn/ (decision 49).
 why: Both already sit on page one, so a better snippet can turn impressions into clicks without new pages.
 evidence: ops/data/gsc/latest.json 12:39Z, 28 days: Germany guide 50 impressions at 11.6, 1 click; /bn/ zakat guide 24 at 8.2, 0 clicks. Not on A41's frozen list (USD, BRL, PHP).
+
+note (A09, 15 Dec 00:58Z): A41 edited the Germany guide at 23:55Z (row 106, live at the 15 Dec noon deploy). No Germany edit before 22 Dec; do the /bn/ zakat half, then read Germany on 21 Dec and close.
