@@ -46,4 +46,4 @@
 - World Cup winners never keep the gold trophy (49.json, delivered 2026-12-15 slot 4)
 - The prisoner who promised a king half a ton of gold (50.json, delivered 2026-12-15 slot 5)
 - Spacecraft gold foil is usually not gold (51.json, delivered 2026-12-15 slot 6)
-- IN PROGRESS 2026-12-15 slot 7: The gold that hid for 25 years (52.json)
+- The gold that hid for 25 years (52.json, delivered 2026-12-15 slot 7)
