@@ -40,26 +40,26 @@
   "PK": {
     "currency": "PKR",
     "body": "All Pakistan Sarafa Gems and Jewellers Association",
-    "source_url": "https://www.nation.com.pk/14-Dec-2026/gold-prices-decline-rs4-600-per-tola",
-    "announced": "2026-12-14",
-    "updated": "2026-12-14T13:26:33Z",
+    "source_url": "https://www.app.com.pk/business/gold-prices-rise-by-rs1800-per-tola/",
+    "announced": "2026-12-15",
+    "updated": "2026-12-15T13:28:06Z",
     "gold": {
-      "24": 33517,
-      "22": 30724
+      "24": 33671,
+      "22": 30866
     }
   },
   "AE": {
     "currency": "AED",
     "body": "Dubai Gold and Jewellery Group (reported by Gulf News)",
     "source_url": "https://gulfnews.com/gold-forex",
-    "announced": "2026-12-14",
-    "updated": "2026-12-15T03:30:44Z",
+    "announced": "2026-12-15",
+    "updated": "2026-12-15T13:28:06Z",
     "gold": {
-      "24": 449.75,
-      "22": 416.25,
-      "21": 399.25,
-      "18": 342.25,
-      "14": 267.0
+      "24": 443.0,
+      "22": 410.0,
+      "21": 393.25,
+      "18": 337.0,
+      "14": 263.0
     }
   }
 }
