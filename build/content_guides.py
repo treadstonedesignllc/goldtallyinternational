@@ -158,7 +158,7 @@ def guide(slug, title, seo, desc, kind, minutes, body, faqs=None, tools=None, ke
         raise ValueError('duplicate guide slug: ' + slug)
     pub = date or "2026-12-06"  # launch date for guides registered before dated article files
     mod = updated or pub
-    G.append(dict(slug=slug, title=title, desc=desc, kind=kind, minutes=minutes, date=pub, seq=len(G), cat=cat))
+    G.append(dict(slug=slug, title=title, desc=desc, kind=kind, minutes=minutes, date=pub, seq=len(G), cat=cat, tools=list(tools or [])))
     path = f"/guides/{slug}/"
     faq_html = ""
     schema = [{"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc,
@@ -203,7 +203,7 @@ def guide(slug, title, seo, desc, kind, minutes, body, faqs=None, tools=None, ke
 {_hero_art(slug, kind)}</div></section>
 <section class="band"><div class="wrap layout">{('<div class="keyfig keyfig-top">' + kf + '</div>') if kf else ''}<article class="prose"{" data-daily" if date else ""}>{body}{{KEEP:{slug}}}{faq_html}{src_html}{cor_html}
 <p class="muted small mt2">This guide is general information, not financial, tax or religious advice. Read our <a href="/disclosures/">disclosures</a> and <a href="/editorial-policy/">editorial policy</a>.</p></article>
-<aside class="aside">{('<div class="keyfig">' + kf + '</div>') if kf else ''}<div class="card"><h2>Tools for this guide</h2><ul>{tl}</ul></div>
+<aside class="aside">{('<div class="keyfig">' + kf + '</div>') if kf else ''}<div class="card tools4g"><h2>Tools for this guide</h2><ul>{tl}</ul></div>
 {_local_card(slug)}<div class="card"><h2>More guides</h2><ul>{{MORE:{slug}}}</ul></div></aside></div></section>'''
     page(path, title, desc if len(desc) < 160 else desc[:157] + "...", body_html, schema=schema, crumbs=[("/guides/", "Guides"), (None, seo)],
          nav="guides", og_type="article", priority="0.8")
@@ -1301,7 +1301,17 @@ def keep_reading(slug):
     if pl and pl[0] not in (f"/guides/{slug}/", "/gold-price/"):
         lis += f'<li>The full guide to {t[1][0].lower() + t[1][1:]}: <a href="{pl[0]}">{pl[1]}</a></li>'
     lis += "".join(f'<li><a href="/guides/{x["slug"]}/">{x["title"]}</a></li>' for x in _related(slug)[:3])
-    return f'<h2>Keep reading</h2><ul>{lis}<li><a href="/gold-price/">Live gold price today in 36 currencies</a></li></ul>' + WHAT_NEXT
+    return f'<h2>Keep reading</h2><ul>{lis}<li><a href="/gold-price/">Live gold price today in 36 currencies</a></li></ul>' + what_next(me.get("tools"))
+
+
+def what_next(tools):
+    # A22, 15 Dec: the guide's own tools lead the block, because under 980 px the sidebar card that lists them
+    # sits after the FAQs and sources. Tools already named below (vault, alerts, Signal) are not repeated.
+    own = [(h, n) for h, n in (tools or []) if h not in ("/my-gold/", "/alerts/", "/gold-market-signal/")]
+    if not own:
+        return WHAT_NEXT
+    li = '<li class="wn-own">For this guide: ' + ", ".join(f'<a href="{h}">{n}</a>' for h, n in own) + '.</li>'
+    return WHAT_NEXT.replace('</strong></p><ul>', '</strong></p><ul>' + li, 1)
 
 
 # "What next" block for guide readers (A22): points to the tools people come back to. It is an <aside>, so the
