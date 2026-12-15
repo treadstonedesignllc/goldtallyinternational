@@ -57,3 +57,17 @@ Rejected 10. Phrases "3d" removed (they brought cash renders). tools/pexels_imag
 | how-to-spot-fake-gold-coins | Pixabay 60532 | full frame face on a coin | gold bullion coins on scale -> gold coin magnifying glass |
 | how-to-track-the-gold-price | Pixabay 7148794 | 3D dollar sign coins, cash, not gold | gold bars stack 3d -> gold bars and coins |
 Brazil guide (A02, 13 Dec) has no photo yet; today's 11:17 Dhaka run adds it, review next run.
+
+## Review 8, 2026-12-15T05:20Z
+New since review 7: 9 photos (workflow 43c7bb8e, 14 Dec 07:18Z). Contact sheet of all 9 viewed. Workflow log: 3 bar guides got no photo (long phrases, too few Pixabay hits after the filter).
+Kept 3: how-to-buy-gold-coins (bullion coin stack), how-to-buy-gold-in-brazil (gold earrings, neutral), how-to-spot-fake-gold-coins (ducat, eagle side).
+Rejected 6. tools/pexels_images.py now also blocks bitcoins, btc, blockchain, cyber, cash, emperor, empress, kaiser, sisi, tweezers. Short phrases (Pixabay matches every word) also given to the 5 guides with no photo: how-to-buy-gold-bars "gold bar", how-to-spot-fake-gold-bars "gold ingots", how-to-redeem-sovereign-gold-bonds "gold bullion", reserve-bank-of-australia-gold-sale "gold bars vault", how-to-buy-gold-in-japan "gold bar coins".
+
+| Guide | Photo | Why | Query old -> new |
+|---|---|---|---|
+| gold-rate-in-dhaka-today | Pixabay 2937108 | pendant with a sculpted woman's face, pearls | gold jewellery set necklace earrings -> gold bangles |
+| how-jewellery-prices-are-calculated | Pixabay 7738667 | loose diamond in tweezers, fingers, no gold | gold jewelry on scale -> gold chain jewelry |
+| how-to-buy-1-kg-gold-bar | Pixabay 626088 | gold flakes in vials and a nugget, no bar | large gold bullion bar -> gold ingot |
+| how-to-clean-gold-coins-and-bars | Pixabay 2269848 | full frame emperor's face on a coin | gold coin and gold bar -> gold bullion |
+| how-to-sell-gold-coins | Pixabay 3781778 | bitcoin coins on a circuit board | gold coins on digital scale -> gold coin stack |
+| how-to-track-the-gold-price | Pixabay 1932498 | portrait coin on a pile of euro cent coins | gold bars and coins -> gold bullion bars |

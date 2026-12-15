@@ -54,7 +54,9 @@ BAD = {"woman", "women", "girl", "man", "men", "person", "people", "model", "fac
        "souvenir", "souvenirs", "lamp", "aladdin", "genie", "fantasy", "pirate", "candle", "candles", "dragon", "dates",
        # A14 review 7 (14 Dec): charts that read as forecasts, other currencies, novelty bars, religious symbols, faces on coins
        "chart", "graph", "arrow", "growth", "ruble", "rubles", "russia", "rouble", "new year", "christmas", "happy",
-       "cross", "crucifix", "barrel", "indians", "chief", "head"}
+       "cross", "crucifix", "barrel", "indians", "chief", "head",
+       # A14 review 8 (15 Dec): crypto coins, cash piles and portrait coins of rulers
+       "bitcoins", "btc", "blockchain", "cyber", "cash", "emperor", "empress", "kaiser", "sisi", "tweezers"}
 # Photographers whose gold bars all carry one company's logo and slogan.
 BAD_USERS = {"global_intergold", "hamiltonleen", "motionstock"}  # motionstock: 3D cash renders with currency signs
 # A gold photo must also show a gold object, not just a golden colour.

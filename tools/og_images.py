@@ -36,6 +36,7 @@ FINENESS = {"24k": "999", "22k": "916", "21k": "875", "18k": "750", "14k": "585"
 TOOL_ART = {"gold-value-calculator": art.art_value, "gold-unit-converter": art.art_convert, "jewellery-price-calculator": art.art_jewel,
             "zakat-on-gold-calculator": art.art_zakat, "karat-purity-converter": lambda: art.art_karat("750"),
             "dubai-vs-home-gold-price": art.art_compare, "gold-savings-planner": art.art_save, "gold-price-widget": art.art_price}
+NEWS = {"reserve-bank-of-australia-gold-sale": "News · Central banks"}
 GUIDE_KIND = {"tola": "Units and weights", "mark": "Hallmarks and testing", "bill": "Prices and costs", "karat": "Karats and purity",
               "sell": "Selling gold", "dubai": "Dubai gold", "zakat": "Zakat", "chain": "Jewellery"}
 MONTHS = "January February March April May June July August September October November December".split()
@@ -70,6 +71,9 @@ def describe(p, guides):
     if parts and parts[0] == "ar":  # Arabic pages: Arabic kicker and note, right to left (A14, 13 Dec)
         cur = parts[2].upper() if len(parts) > 2 else ""
         return ("العربية · " + cur).strip(" ·"), "مباشر لكل غرام · مع المصدر والوقت", art.art_price(), "cream"
+    if parts and parts[0] == "ur":  # Urdu pages: Urdu kicker and note, right to left (A14, 15 Dec)
+        cur = parts[2].upper() if len(parts) > 2 else ""
+        return ("اردو · " + cur).strip(" ·"), "فی تولہ اور گرام · ماخذ اور وقت کے ساتھ", art.art_price(), "cream"
     if parts and parts[0] == "newsletter":
         if len(parts) == 2:
             return "The Weekly Gold Tally", "Issue · " + human(parts[1]) + " · no predictions", art.art_price(), "cream"
@@ -82,6 +86,8 @@ def describe(p, guides):
                 charts.bajus_step_svg(740, 660, font=1.9, labels=False), "cream")
     if parts[0] == "guides" and len(parts) == 2:
         g = guides.get(parts[1])
+        if g and parts[1] in NEWS:  # news pages whose guide kind is only a fallback (A14, 15 Dec)
+            return NEWS[parts[1]], f'{g["minutes"]} min read · {human(g["date"])}', art.art_price(), "cream"
         if g and "price-history" in parts[1]:
             return "Guide · Price history", f'{g["minutes"]} min read · {human(g["date"])}', art.art_price(), "cream"
         if g:
@@ -145,7 +151,7 @@ p{{font:400 23px/1.42 Inter,Bn;color:#CFC6B3;margin:20px 0 0;display:-webkit-box
 [dir=rtl] .kick,[dir=rtl] h1{{letter-spacing:0}}
 .band{{position:absolute;left:0;right:0;bottom:0;height:14px;background:linear-gradient(90deg,#8C6A1E,#C9A24B 35%,#E4C77F 60%,#C9A24B)}}
 </style></head><body><div class="glow"></div>
-<img class="logo" src="{logo_uri}" alt=""><div class="l"{' dir="rtl" style="text-align:right"' if p["path"].startswith("/ar/") else ""}><div class="kick">{html.escape(kicker)}</div><h1 id="t">{title}</h1><p id="d">{desc}</p></div>
+<img class="logo" src="{logo_uri}" alt=""><div class="l"{' dir="rtl" style="text-align:right"' if p["path"].startswith(("/ar/", "/ur/")) else ""}><div class="kick">{html.escape(kicker)}</div><h1 id="t">{title}</h1><p id="d">{desc}</p></div>
 <div class="card {ground}">{art_svg}</div>
 <div class="foot"><span><b>goldtallyinternational.com</b></span><span>{html.escape(note)}</span></div>
 <div class="band"></div>
