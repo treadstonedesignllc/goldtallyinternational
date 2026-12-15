@@ -1,1 +1,314 @@
-{}
+{
+ "id": "sample-47",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "king",
+ "music": "hype",
+ "title": "The chief who threw his sword on the gold",
+ "lesson": "Around 390 BCE a Gallic army led by Brennus captured Rome. The Romans holding out on the Capitol ran short of food and agreed to pay 1,000 Roman pounds of gold (about 330 kg) for the Gauls to leave. When they complained that the Gauls' weights were rigged, Brennus, the story goes, threw his sword onto the scale and said 'Vae victis', 'Woe to the vanquished', so even more gold was needed. Roman writers later claimed the hero Camillus won it back; modern historians call that a probable legend.",
+ "surprise": "When Rome complained about rigged weights, the winner simply added his own sword to the scale, so the losers had to pay even more gold.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "temple",
+   "camera": "punch",
+   "prop": {
+    "type": "scale",
+    "pos": "right"
+   },
+   "title": "Rome agreed to pay 1,000 pounds of gold to an army.",
+   "highlight": [
+    "1,000",
+    "gold"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Rome",
+     "s": "whoosh"
+    },
+    {
+     "at": "thousand",
+     "s": "impact"
+    },
+    {
+     "at": "gold,",
+     "s": "coin"
+    }
+   ],
+   "say": "Rome agreed to pay an army a thousand pounds of gold, just to make it leave."
+  },
+  {
+   "type": "story",
+   "setting": "temple",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "pay?",
+     "s": "pop"
+    },
+    {
+     "at": "heavier?",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "Who could make Rome pay? And why did the scale get heavier?"
+  },
+  {
+   "type": "brennus",
+   "mode": "march",
+   "title": "Rome, about 390 BCE",
+   "cue": "About",
+   "army_cue": "Gallic",
+   "chief_cue": "Brennus",
+   "fall_cue": "captured",
+   "top_label": "About 2,400 years ago",
+   "chief_label": "Brennus, Gallic chief",
+   "fall_label": "ROME FALLS",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "About",
+     "s": "pop"
+    },
+    {
+     "at": "Gallic",
+     "s": "whoosh"
+    },
+    {
+     "at": "Brennus",
+     "s": "ding"
+    },
+    {
+     "at": "captured",
+     "s": "impact"
+    }
+   ],
+   "say": "About 2,400 years ago, Gallic warriors led by a chief named Brennus captured Rome."
+  },
+  {
+   "type": "brennus",
+   "mode": "siege",
+   "title": "Trapped on the Capitol",
+   "cue": "held",
+   "month_cue": "months",
+   "food_cue": "food",
+   "deal_cue": "deal",
+   "months": 7,
+   "top_label": "The Capitol hill holds out",
+   "food_label": "Food runs out",
+   "deal_line1": "1,000 pounds of gold",
+   "deal_line2": "= the Gauls leave",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "held",
+     "s": "whoosh"
+    },
+    {
+     "at": "months,",
+     "s": "pop"
+    },
+    {
+     "at": "food",
+     "s": "impact"
+    },
+    {
+     "at": "deal.",
+     "s": "ding"
+    }
+   ],
+   "say": "The last Romans held out on the Capitol hill for months, until their food ran out. So they made a deal."
+  },
+  {
+   "type": "number",
+   "label": "The deal: 1,000 Roman pounds of gold",
+   "value": 330,
+   "suffix": " kg",
+   "sub": "and the Gauls would leave.",
+   "cue": "330",
+   "sub_after": true,
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "330",
+     "s": "impact"
+    },
+    {
+     "at": "leave.",
+     "s": "coin"
+    }
+   ],
+   "say": "A thousand Roman pounds of gold, about 330 kilos, and the Gauls would leave."
+  },
+  {
+   "type": "brennus",
+   "mode": "scale",
+   "title": "The weighing",
+   "cue": "weighed",
+   "complain_cue": "complained",
+   "rig_cue": "rigged",
+   "heavy_cue": "heavier",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "shrug"
+   },
+   "sfx": [
+    {
+     "at": "weighed,",
+     "s": "coin"
+    },
+    {
+     "at": "complained.",
+     "s": "pop"
+    },
+    {
+     "at": "rigged,",
+     "s": "impact"
+    },
+    {
+     "at": "heavier",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "But as the gold was weighed, the Romans complained. The Gauls' weights were rigged, heavier than they should be."
+  },
+  {
+   "type": "brennus",
+   "mode": "sword",
+   "title": "Then came the sword",
+   "cue": "sword",
+   "vae_cue": "Vae",
+   "woe_cue": "Woe",
+   "riser": true,
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "whoosh2"
+    },
+    {
+     "at": "sword",
+     "s": "impact"
+    },
+    {
+     "at": "Vae",
+     "s": "ding"
+    },
+    {
+     "at": "Woe",
+     "s": "pop"
+    }
+   ],
+   "say": "Here's the twist. Brennus, the story goes, threw his sword onto the scale and said: Vae victis! Woe to the vanquished!"
+  },
+  {
+   "type": "brennus",
+   "mode": "more",
+   "title": "Rome pays even more",
+   "cue": "more",
+   "balance_cue": "balance",
+   "writers_cue": "writers",
+   "legend_cue": "legend",
+   "more_label": "Even more gold",
+   "legend_label": "PROBABLY A LEGEND",
+   "with": {
+    "who": "tally",
+    "expr": "sad",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "more",
+     "s": "coin"
+    },
+    {
+     "at": "balance",
+     "s": "ding"
+    },
+    {
+     "at": "writers",
+     "s": "whoosh"
+    },
+    {
+     "at": "legend.",
+     "s": "impact"
+    }
+   ],
+   "say": "So Rome had to add even more gold, to balance the sword too. Later, Roman writers said a hero won it back. Probably a legend."
+  },
+  {
+   "type": "end",
+   "line": "The winner set the weights",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "weights.",
+     "s": "ding"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "So the winner didn't just take the gold. He changed the weights. I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Rome once agreed to pay an army 1,000 pounds of gold.\n\nAbout 2,400 years ago (around 390 BCE), a Gallic army led by the chief Brennus captured Rome. The last Romans held out on the Capitol hill for months until their food ran out, then agreed to a ransom: 1,000 Roman pounds of gold, about 330 kg, for the Gauls to leave.\n\nWhile the gold was weighed, the Romans complained that the Gauls' weights were rigged. The story goes that Brennus threw his own sword onto the scale and said \"Vae victis\", \"Woe to the vanquished\", so even more gold was needed to balance it.\n\nRoman writers later claimed the hero Camillus won the gold back, but historians call that part a probable legend.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#history",
+  "#ancientrome",
+  "#rome",
+  "#didyouknow",
+  "#goldfacts"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-brennus-sword",
+ "sources": [
+  "World History Encyclopedia, The Sack of Rome by the Gauls, 390 BCE (L. H. Dyck, 2018): 'In late July 390 BCE, the undefended city fell'; 'the Senones tribe and their chief Brennus'; 'After seven months of blockade'; '1000 pounds of gold'; 'the Gauls produced heavier, false counter-weights. The Romans complained'; 'Chief Brennus replied woe to the vanquished and threw his own sword on the scales'; modern historians mostly consider the Gauls' defeat revisionism. https://www.worldhistory.org/article/910/the-sack-of-rome-by-the-gauls-390-bce",
+  "History of War, Sack of Rome, 390 B.C. (J. Rickard, 2009): defenders 'ran out of food, and were forced to come to terms'; 'A ransom of 1000lbs of gold was agreed'; 'Brennus is said to have thrown his sword onto the scales with the words Woe to the vanquished (vae victis)'; the Camillus rescue is 'another probable legend'. https://www.historyofwar.org/articles/sack_rome_390bc.html",
+  "Wikipedia, Vae victis: 1,000 Roman pounds 'approximately 725 modern avoirdupois pounds (330 kg)' of gold; the Romans 'claimed that the provided weights were rigged'; 'The Romans thus needed to bring even more gold, as they now had to counterbalance the sword as well.' https://en.wikipedia.org/wiki/Vae_victis",
+  "Plutarch, Camillus 28 to 29 (Perrin translation): 'a thousand pounds of gold'; the Gauls 'should straightway depart out of the city'; 'the Gauls tampered with the scales'; Brennus 'stripped off his sword, and added it, belt and all, to the weights'; 'woe to the vanquished'. https://cts.perseids.org/read/greekLit/tlg0007/tlg011/perseus-eng2/28.4-29.3"
+ ],
+ "notes": "Built 2026-12-15 slot 2 (king pattern) from backlog pitch 58. Builder opened World History Encyclopedia, History of War, Wikipedia (Vae victis) and Plutarch; every figure confirmed. Date said as 'about 2,400 years ago' (sources give 390 or 387 BCE). 'Agreed to pay' in the hook because Livy and Plutarch say Camillus stopped the payment while Polybius and Diodorus say the Gauls left with it. The extra gold for the sword is stated by Wikipedia only and is framed by 'the story goes'. New engine scene type 'brennus' (march, siege, scale, sword, more)."
+}
