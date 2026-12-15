@@ -14,7 +14,7 @@ guide("how-to-buy-gold-jewellery-as-an-investment", "Is gold jewellery a good in
 <ul>
 <li><strong>The gold.</strong> Weight times purity times the day's price. A 22K piece is 91.67% gold; an 18K piece is 75%.</li>
 <li><strong>Making charges.</strong> The jeweller's charge for design and labour, quoted as a percentage of the gold value, a fixed amount per gram or a total per piece. See <a href="/guides/gold-making-charges-explained/">making charges explained</a>.</li>
-<li><strong>Tax.</strong> In India, GST of 3% applies to the full transaction value of jewellery, including the making charge, according to the Central Board of Indirect Taxes and Customs. Other countries charge VAT or sales tax at their own rates.</li>
+<li><strong>Tax.</strong> In India, GST of 3% applies to the full transaction value of jewellery, including the making charge, according to the GST sectoral FAQ on gems and jewellery published on the GST Council website. Other countries charge VAT or sales tax at their own rates.</li>
 <li><strong>Stones and settings.</strong> These are priced separately and are rarely bought back at the price you paid.</li>
 </ul>
 
@@ -30,7 +30,7 @@ guide("how-to-buy-gold-jewellery-as-an-investment", "Is gold jewellery a good in
 <ol>
 <li><strong>Compare making charges in the same unit.</strong> Convert every quote to a total for the piece, then to a percentage of the gold value.</li>
 <li><strong>Prefer simple, heavier designs.</strong> Machine made chains and plain bangles usually carry lower making charges than intricate handmade work.</li>
-<li><strong>Choose a hallmarked karat.</strong> A recognised hallmark such as 916 or 750 tells any future buyer the purity, which makes the piece easier to sell. In India, hallmarking with a six digit HUID is mandatory for jewellery sold by registered jewellers. See our guide to <a href="/guides/check-bis-hallmark-huid/">checking a BIS hallmark</a>.</li>
+<li><strong>Choose a hallmarked karat.</strong> A recognised hallmark such as 916 or 750 tells any future buyer the purity, which makes the piece easier to sell. In India, hallmarking of gold jewellery is mandatory in the districts the government has notified: 380 districts after the sixth phase, which took effect on 2 March 2026, according to News On AIR and the Bureau of Indian Standards. The Press Information Bureau says each hallmarked gold article is assigned a unique six digit HUID. See our guide to <a href="/guides/check-bis-hallmark-huid/">checking a BIS hallmark</a>.</li>
 <li><strong>Keep the bill.</strong> It should show the weight, karat, gold rate, making charge and tax for each item. Many jewellers use it when you sell or exchange.</li>
 <li><strong>Ask about the buy back policy before you buy.</strong> Some jewellers publish the deduction they apply when they take back their own pieces.</li>
 </ol>
@@ -52,4 +52,8 @@ guide("how-to-buy-gold-jewellery-as-an-investment", "Is gold jewellery a good in
             ("Is 22K or 18K jewellery better for resale?", "22K contains more gold per gram, so the same weight is worth more as gold. 18K is harder wearing. Resale value follows the gold content.")],
       tools=[("/tools/jewellery-price-calculator/", "Jewellery Price Calculator"), ("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/gold-price/22k/", "22K gold price today")],
       keyfigs=[("22K gold content", "91.67%"), ("India GST on jewellery", "3%"), ("20 g 22K, example", money(_ji_g))],
-      date="2026-12-07", cat="howto")
+      date="2026-12-07", updated="2026-12-15", cat="howto",
+      sources=[("Press Information Bureau, 4 December 2025: update on mandatory HUID (gold hallmarking in 373 districts, six-digit HUID)", "https://pib.gov.in/PressReleasePage.aspx?PRID=2198764"),
+               ("News On AIR, 12 March 2026: seven more districts in the sixth phase of mandatory gold hallmarking (380 districts)", "https://www.newsonair.gov.in/govt-adds-7-more-districts-in-6th-phase-of-mandatory-gold-hallmarking"),
+               ("Bureau of Indian Standards: additional 7 districts under mandatory hallmarking, Amendment Order of 2 March 2026", "https://www.bis.gov.in/wp-content/uploads/2026/03/Hallmarking.pdf")],
+      corrections=[("2026-12-15", "The page said hallmarking with HUID is mandatory for jewellery sold by registered jewellers in India. It is mandatory in the notified districts (380 after 2 March 2026); the HUID and the GST source are now named.")])
