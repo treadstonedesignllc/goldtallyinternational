@@ -4,10 +4,9 @@ A39 adds each checked draft here: file, score, one-line summary. Builders take t
 
 ## Ready
 
-- `2026-12-15-worlds-biggest-coin.json`, 8.6/10: the Perth Mint's Kangaroo coin weighs 1,012 kg, ten times the stolen Berlin coin, and was poured into a mould, not pressed.
-
 ## Used
 
+- USED `2026-12-15-worlds-biggest-coin.json`, 8.6/10: built as 46.json, 2026-12-15 slot 1. Builder re-opened Guinness, Australian Geographic, CoinWeek and PR Newswire; scene 8 reworded to 'Legally, it's money ... will likely never be spent' (Guinness: 'will likely never actually circulate as money').
 - USED `2026-12-14-golden-stool.json`, 8.6/10: built as 39.json, delivered 2026-12-14 slot 1. Builder dropped the 1921 carved-wood twist (no opened source says wood; BlackPast says made of gold; 1920 vs 1921); twist is now "the British won the war but never captured the stool".
 - USED `2026-12-12-inca-room-of-gold.json`, 9.0/10 (checked after the build): Atahualpa paid a room of gold, about six tonnes of 22 karat, and was executed anyway; the treasure melted into bars in a month. Built as 30.json, delivered 2026-12-12 slot 6.
 - USED `2026-12-11-earths-buried-gold.json`, 8.4/10: Earth's gold sank into the core; Hawaiian lava carries a core ruthenium signature. Built as 25.json, delivered 2026-12-12 slot 1.
