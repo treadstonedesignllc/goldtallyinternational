@@ -1,1 +1,269 @@
-{}
+{
+ "id": "sample-51",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "music": "curious",
+ "title": "Spacecraft gold foil is usually not gold",
+ "lesson": "The shiny gold wrapping on many spacecraft is multi-layer insulation, not gold. NASA's Cassini probe to Saturn wore blankets of as many as 24 layers of fabrics such as aluminized Kapton, Mylar and Dacron. The gold colour comes from a transparent amber-coloured film over a reflective silvery aluminium layer. The blankets protect the craft from the extreme hot and cold of space and from micrometeoroids. Real gold is used where its infrared reflection matters, such as the Webb telescope's mirrors and astronaut visors.",
+ "surprise": "Spacecraft 'gold foil' is usually amber plastic over silver aluminium: amber over silver looks like gold.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "museum",
+   "camera": "punch",
+   "prop": {
+    "type": "probe",
+    "pos": "right"
+   },
+   "title": "Spacecraft gold foil is usually not gold.",
+   "highlight": [
+    "not",
+    "gold."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "shiny",
+     "s": "whoosh"
+    },
+    {
+     "at": "usually",
+     "s": "impact"
+    },
+    {
+     "at": "all.",
+     "s": "pop"
+    }
+   ],
+   "say": "That shiny gold foil on spacecraft? It's usually not gold at all."
+  },
+  {
+   "type": "story",
+   "setting": "space",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "So",
+     "s": "pop"
+    },
+    {
+     "at": "golden?",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "So what is it? And why does it look so golden?"
+  },
+  {
+   "type": "blanket",
+   "mode": "layers",
+   "title": "Cassini's space blanket",
+   "cue": "Cassini,",
+   "saturn_cue": "Saturn.",
+   "count_cue": "24",
+   "names_cue": "Kapton,",
+   "name_label": "Cassini",
+   "saturn_label": "Saturn",
+   "count_label": "Up to {n} layers",
+   "names_label": "Kapton, Mylar, Dacron",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "Cassini,",
+     "s": "whoosh"
+    },
+    {
+     "at": "Saturn.",
+     "s": "ding"
+    },
+    {
+     "at": "24",
+     "s": "riser"
+    },
+    {
+     "at": "Kapton,",
+     "s": "pop"
+    }
+   ],
+   "say": "Take Cassini, the probe NASA sent to Saturn. Its blankets had as many as 24 thin layers, like Kapton, Mylar and Dacron."
+  },
+  {
+   "type": "blanket",
+   "mode": "peel",
+   "title": "The gold trick",
+   "amber_cue": "amber-coloured",
+   "silver_cue": "silver",
+   "gold_cue": "gold!",
+   "amber_label": "Clear amber film",
+   "silver_label": "Silver aluminium",
+   "gold_label": "Amber + silver = gold look",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "trick.",
+     "s": "pop"
+    },
+    {
+     "at": "amber-coloured",
+     "s": "whoosh"
+    },
+    {
+     "at": "silver",
+     "s": "ding"
+    },
+    {
+     "at": "gold!",
+     "s": "coin"
+    }
+   ],
+   "say": "Here's the trick. On top is a clear, amber-coloured film. Underneath sits shiny silver aluminium. Amber over silver looks like gold!"
+  },
+  {
+   "type": "blanket",
+   "mode": "protect",
+   "title": "Why wrap a spacecraft?",
+   "sun_cue": "Sun's",
+   "cold_cue": "cold",
+   "dust_cue": "tiny",
+   "sun_label": "Sun's heat",
+   "cold_label": "Deep cold",
+   "dust_label": "Space dust",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "Sun's",
+     "s": "whoosh"
+    },
+    {
+     "at": "cold",
+     "s": "whoosh2"
+    },
+    {
+     "at": "tiny",
+     "s": "impact"
+    }
+   ],
+   "say": "And it's not for looks. It shields against the Sun's heat, the deep cold of space, and even tiny grains of space dust."
+  },
+  {
+   "type": "blanket",
+   "mode": "real",
+   "title": "Where real gold flies",
+   "webb_cue": "Webb",
+   "visor_cue": "visors,",
+   "ir_cue": "infrared",
+   "webb_label": "Webb's mirrors",
+   "visor_label": "Astronaut visors",
+   "ir_label": "Gold reflects infrared",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "But",
+     "s": "impact"
+    },
+    {
+     "at": "Webb",
+     "s": "coin"
+    },
+    {
+     "at": "visors,",
+     "s": "ding"
+    },
+    {
+     "at": "infrared",
+     "s": "whoosh"
+    }
+   ],
+   "say": "But real gold does fly. The Webb telescope's mirrors have a gold coat, and so do astronaut visors, because gold reflects infrared light so well."
+  },
+  {
+   "type": "story",
+   "setting": "space",
+   "prop": {
+    "type": "probe",
+    "pos": "right"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "happy",
+     "pose": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "next",
+     "s": "pop"
+    },
+    {
+     "at": "silver!",
+     "s": "ding"
+    }
+   ],
+   "say": "So next time you see a golden spacecraft, remember: it's amber over silver!"
+  },
+  {
+   "type": "end",
+   "line": "Spacecraft gold is amber over silver",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "That shiny gold wrapping on spacecraft is usually not gold. NASA's Cassini probe to Saturn wore thermal blankets of as many as 24 layers, with materials like Kapton, Mylar and Dacron. The gold colour comes from a clear amber-coloured film over shiny silver aluminium. The blankets protect against the Sun's heat, the extreme cold of space and tiny grains of space dust. Real gold flies where it matters most: the Webb telescope's mirrors and astronaut visors, because gold reflects infrared light so well. Follow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#space",
+  "#nasa",
+  "#science",
+  "#didyouknow",
+  "#goldfacts"
+ ],
+ "link": "https://www.goldtallyinternational.com/?utm_source=instagram&utm_medium=social&utm_campaign=tally-spacecraft-foil",
+ "sources": [
+  "NASA JPL news, 3 Jan 1997, Solar system's best-outfitted spacecraft dons its thermal cloak: Cassini blankets \"consist of as many as 24 layers of different fabrics, including aluminized Kapton, mylar, Dacron\"; \"the shiny gold coloring of Cassini's blankets is due to the combination of a transparent layer of amber-colored material on top of a reflective aluminized fabric\"; they protect Cassini \"from the extreme hot and cold of deep space\" and \"against micrometeoroids -- the dust grains of rocky debris that litter space\". https://www.jpl.nasa.gov/news/solar-systems-best-outfitted-spacecraft-dons-its-thermal-cloak/",
+  "NASA Science, Basics of Space Flight, Chapter 11 Onboard Systems: thermal blankets' \"gold color results from a reflective silvery aluminum coating behind sheets of amber colored Kapton material\"; they reflect infrared to protect from solar heating and \"provide some protection against micro-meteoroid impacts\". https://science.nasa.gov/learn/basics-of-space-flight/chapter11-4/",
+  "NASA, Webb telescope overview: the mirrors carry a thin gold layer because \"Gold is used instead of aluminum or silver because it reflects red to mid-infrared light extremely well\". https://science.nasa.gov/mission/webb/science-overview/science-explainers/telescope-overview",
+  "NOAA NESDIS, 29 Aug 2016, Is that gold foil on satellites?: \"it's usually not gold at all... or even foil! It is actually a material called multi-layer insulation, or MLI\"; layers are \"polyimide or polyester films (types of plastics) coated with very thin layers of aluminum\"; \"The yellowish-gold color of the polyimide on the outside gives the satellite the appearance of being wrapped in gold\"; gold reflects infrared while letting in visible light, so \"astronauts' visors have a thin layer of gold on them\". https://www.nesdis.noaa.gov/news/good-gold-are-satellites-covered-gold-foil",
+  "Smithsonian National Air and Space Museum, Gold Visor, Apollo, Extravehicular: one visor \"with a gold optical coating\". https://si.edu/object/gold-visor-apollo-extravehicular:nasm_A20050453000"
+ ]
+}
