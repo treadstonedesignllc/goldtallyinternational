@@ -6,6 +6,98 @@ Builders and A36: take the highest unused pitch, mark it `USED <date> slot <N>` 
 
 ## Unused
 
+King pattern first (CEO decision 52, task 202612141134-A13): pitches 58 to 65 and 39 are marked `[king]` and `pattern: king` on the title line. Builders for slots 2 and 5 take the highest unused [king] pitch; other slots take the highest unused pitch of any kind. Added 2026-12-15 by A13; every source opened that day.
+
+### 58. [king] The chief who threw his sword on the gold (added 2026-12-15) pattern: king
+- Format: history (ancient Rome), king pattern.
+- Hook: Rome paid 1,000 pounds of gold. Then the scale got heavier.
+- Learns: Around 390 BCE a Gallic army led by Brennus captured Rome. To make them leave, the Romans agreed to pay a ransom of 1,000 pounds of gold. While it was being weighed, the Romans complained that the Gauls were using false, heavier weights.
+- Twist: Brennus threw his own sword onto the scale and said "Vae victis", "Woe to the vanquished": now the Romans had to add even more gold to balance the sword.
+- Sources: https://www.worldhistory.org/article/910/the-sack-of-rome-by-the-gauls-390-bce ; https://www.nationalgeographic.com/premium/article/first-sack-of-rome-gaul ; https://www.historyofwar.org/articles/sack_rome_390bc.html
+- Visuals: a big balance scale with gold piling on one side and a weight on the other on "1,000 pounds"; a sword clanging down onto the weight pan, the scale tipping hard on "sword"; "WOE TO THE VANQUISHED" stamped across the screen while Tally winces.
+- Note: date differs (World History and History of War 390 BCE, National Geographic 387 BC): say "about 2,400 years ago". What came next is disputed (Livy's Camillus rescue is called a probable legend by History of War; Polybius says the Gauls left with the gold): end on the sword, and if the ending is told, say "Roman writers later claimed a hero won it back". Say "the story goes" for the sword line.
+
+### 59. [king] The prisoner who promised a king half a ton of gold (added 2026-12-15) pattern: king
+- Format: history (England and South America), king pattern.
+- Hook: A prisoner promised a king half a ton of gold for freedom.
+- Learns: Sir Walter Raleigh spent over a decade as a prisoner in the Tower of London after 1603. A royal warrant of 30 January 1617 released him, aged 65, on his promise to sail to Guiana in South America and bring back half a ton of gold ore from a mine. He had orders not to fight the Spanish.
+- Twist: His men attacked a Spanish settlement, his son Walter was killed, and no gold came back. King James I had him beheaded on 29 October 1618. His reported last words to the executioner: "Strike, man, strike!"
+- Sources: https://www.folger.edu/explore/collection-highlights/sir-walter-raleighs-release/ ; https://rmg.co.uk/stories/topics/sir-walter-raleigh ; https://www.historyhit.com/sir-walter-raleigh-executed/ ; https://www.livescience.com/walter-raleighs-quest-for-el-dorado.html
+- Visuals: a stone cell with a scroll unrolling, "½ TON OF GOLD" in the promise on "promise"; ships crossing to a jungle river, an empty mine cart rolling back on "no gold"; a calendar page "29 OCT 1618" falling on "beheaded" (no axe shown).
+- Note: release year differs (1616 RMG and Live Science, 1617 Folger warrant and History Hit): use the Folger warrant date or say "in 1617". Tower term differs (12, 13 or 14 years): say "more than a decade". Keep away from 23.json's El Dorado payoff: this is the deal and its price, not the city legend.
+
+### 60. [king] The conquistador who told his men to take the gold (added 2026-12-15) pattern: king
+- Format: history (Mexico), king pattern.
+- Hook: Cortés told his men to grab the gold. It sank them.
+- Learns: On the night of 30 June 1520, Hernán Cortés and the Spanish fled the Aztec capital Tenochtitlan in the rain, across causeways whose bridges had been raised. Bernal Díaz, who was there, wrote that Cortés said over 700,000 pesos in gold could not be carried to safety and offered it to any soldier who wanted it, and many loaded themselves with it.
+- Twist: More than 600 Spanish soldiers died that night, many weighed down by the gold they carried, and hundreds fell into the canals. Díaz says he took only a few green stones, and he lived to write the story.
+- Sources: https://www.historians.org/resource/la-noche-triste-the-night-of-sorrows/ ; https://www.pbs.org/conquistadors/cortes/cortes_g00.html ; https://www.history.com/this-day-in-history/june-30/spanish-retreat-from-aztec-capital
+- Visuals: a night causeway in rain with a gap where a bridge should be on "bridges"; soldiers' packs bulging with gold sinking into dark water on "weighed down"; one figure holding up a few small green stones on "green stones".
+- Note: the death toll differs (PBS "more than 600", some estimates over 1,000): say "hundreds". Several thousand Tlaxcalan allies were also lost (PBS). The Spanish name for the night is "Noche Triste"; do not cheer either side, no blood or bodies on screen.
+
+### 61. [king] The king who lost his treasure to the tide (added 2026-12-15) pattern: king
+- Format: lost treasure (England), king pattern.
+- Hook: A king's treasure vanished into the mud, and nobody has found it.
+- Learns: In October 1216 King John of England's baggage train crossed the Wash, a marshy estuary on England's east coast. The chronicler Roger of Wendover wrote that the ground opened among the waves and swallowed his wagons, carts and packhorses with their treasures. The treasure may have included a crown that had belonged to his grandmother, Empress Matilda.
+- Twist: John died days later, at Newark on 18 October. Over 800 years of searching, including digs in 2016 and 2024, have found no gold or jewels, and historians still do not know what was really lost.
+- Sources: https://www.historytoday.com/archive/missing-pieces/king-johns-lost-treasure ; https://www.historyhit.com/?p=972 ; https://news.artnet.com/art-world/the-hunt-king-john-lost-crown-jewels-2456022
+- Visuals: a line of wagons crossing wet sand as the tide creeps in on "tide"; a crown tumbling into swirling mud on "swallowed"; metal detectors beeping over empty marsh with a "?" on "nobody has found it".
+- Note: say "crown jewels" only as "what some called his crown jewels"; History Today and Artnet say the contents are unclear. Date: History Hit says 12 October; History Today "October 1216": say "October 1216".
+
+### 62. [king] The richest Roman who was given gold to drink (added 2026-12-15) pattern: king
+- Format: history (Rome and Parthia), king pattern.
+- Hook: One story says enemies made Rome's richest man swallow molten gold.
+- Learns: Marcus Licinius Crassus was perhaps the richest man in Roman history (Plutarch put his fortune at 7,100 talents) and one of the three most powerful men in the Republic. In 53 BCE he crossed the Euphrates to attack the Parthian Empire, was defeated near Carrhae, and was killed during a meeting to negotiate.
+- Twist: The historian Cassius Dio wrote that, "as some say", the Parthians poured molten gold into his mouth to mock his greed. Historians think it is most likely a Roman anecdote: a story told because it fit the man.
+- Sources: https://www.worldhistory.org/Marcus_Licinius_Crassus/ ; https://penelope.uchicago.edu/~grout/encyclopaedia_Romana/miscellanea/trivia/crassus.html ; https://historyhit.com/marcus-crassus
+- Visuals: a Roman counting house with towers of coins growing on "richest"; an army crossing a river on "Euphrates"; a ladle of glowing gold tipping toward a marble bust (never a person) on "molten gold", then a "LEGEND?" stamp.
+- Note: the payoff is the lesson about the legend, so Tally says "one story says" and "most likely". No gore: show a statue or bust, never a face in pain.
+
+### 63. [king] The two kings who built a field of gold (added 2026-12-15) pattern: king
+- Format: history (England and France), king pattern.
+- Hook: Two rival kings built a town of gold tents to make peace.
+- Learns: From 7 to 24 June 1520, near Guînes by Calais, Henry VIII of England and Francis I of France met at what became the Field of the Cloth of Gold. About 12,000 people attended. Henry's temporary palace was built in England and shipped over in sections, painted canvas made to look like stone, with windows of real glass and a fountain of wine. The French giant tent stood 120 feet tall and was covered in gold.
+- Twist: The friendship did not last. By 1522 Henry had allied with Charles V against Francis, and a three-year war followed.
+- Sources: https://blog.nationalarchives.gov.uk/the-field-of-the-cloth-of-gold-1520/ ; https://www.rct.uk/collection/405794 ; https://royalmint.com/stories/commemorate/the-field-of-cloth-of-gold
+- Visuals: a green valley filling with golden tents on "town of gold"; a fake stone palace with a painter's brush revealing canvas on "painted"; two crowns clinking, then cracking apart on "did not last".
+- Note: the wrestling story is hedged (National Archives: only a French commentator noted it): leave it out or say "a French writer claimed". HRP page not used (text not verifiable).
+
+### 64. [king] The generals who went 2,100 feet down for a nation's gold (added 2026-12-15) pattern: king
+- Format: history (Germany, 1945), king pattern.
+- Hook: Two women on a road led soldiers to 8,198 gold bars.
+- Learns: In April 1945, two US military policemen near Merkers, Germany, stopped two French displaced women, and what they said led US Third Army officers to a salt mine. At the bottom of a shaft 2,100 feet deep they found 8,198 bars of gold, 711 bags of American 20 dollar gold coins and hundreds more bags of gold coins: the Reichsbank cashier said it was the entire reserve of the Reichsbank in Berlin. The mine also held about 400 tons of art.
+- Twist: On 12 April 1945, Generals Eisenhower, Bradley and Patton went down the mine themselves to see it.
+- Sources: https://www.archives.gov/publications/prologue/1999/spring/nazi-gold-merkers-mine-treasure.html ; https://text-message.blogs.archives.gov/2014/01/27/the-monuments-men-and-the-recovery-of-the-art-in-the-merkers-salt-mine-april-1945 ; https://www.docsteach.org/documents/document/capture-of-germanys-gold
+- Visuals: a jeep stopping two walkers on a country road on "two women"; a lift dropping down a shaft with a depth counter racing to 2,100 ft on "bottom"; rows of gold bars stretching into the dark with "8,198" counting up on "gold bars".
+- Note: use only figures from the verbatim Prologue text (8,198 bars, 711 bags, 2,100 feet); leave out dollar values and Patton's joke (only in an unverified part). Serious tone: much of this was looted; no swastikas on screen.
+
+### 65. [king] The pirate who buried treasure to bargain for his life (added 2026-12-15) pattern: king
+- Format: history (pirates, New York and London), king pattern.
+- Hook: A pirate buried treasure on an island to buy his life.
+- Learns: In 1699 Captain William Kidd, accused of piracy, left a box of gold and bundles of goods with John Gardiner on Gardiners Island, New York, before giving himself up to Lord Bellomont, the governor who had backed his voyage. The hidden treasure was meant as a bargaining chip for a pardon. Bellomont's inventory of 25 July 1699 listed over 200 bars of silver, a diamond ring and 67 rubies.
+- Twist: Bellomont refused the deal, seized the treasure, and it was dug up as evidence against him. Kidd was hanged at Wapping, London, on 23 May 1701, and the rope snapped on the first try.
+- Sources: https://www.amdigital.co.uk/about/blog/item/captain-kidds-lost-treasure ; https://www.history.com/articles/captain-kidd-treasure ; https://www.bu.edu/sequitur/2024/01/11/a-piece-of-the-gold-blanket-gardiners-island-captain-william-kidd-and-the-gifting-of-family-history/ ; https://www.atlasobscura.com/articles/2657
+- Visuals: a rowboat landing on an island at dusk, a chest lowered into sand on "buried"; a governor's desk with a quill crossing out "PARDON" on "refused"; a snapping rope shown only as a frayed end (no hanging) on "snapped".
+- Note: no source gives a gold weight; say "a box of gold". The BU essay dates the Gardiner visit 1701, the others 1699: use 1699. Ranked last of the king pitches (the gold amount is not something you can picture).
+
+### 66. The Statue of Liberty's flame is real gold (added 2026-12-15)
+- Format: famous object (everyday surprise, for Instagram).
+- Hook: The Statue of Liberty's flame is coated in real gold.
+- Learns: In 1916 the sculptor Gutzon Borglum, later of Mount Rushmore, replaced much of the copper flame with amber glass, and it leaked every time it rained, damaging the arm. In 1984 the torch was taken down; a replica of the sculptor Bartholdi's original design went up in November 1985 and was dedicated on 4 July 1986, gilded as Bartholdi planned, with 24 karat gold leaf.
+- Twist: The original 3,600 pound torch still exists: it now stands inside the Statue of Liberty Museum on Liberty Island, moved there in 2018.
+- Sources: https://www.nps.gov/stli/learn/news/statue-of-liberty-s-original-torch-completes-move-to-new-home.htm ; https://home.nps.gov/stli/learn/historyculture/places_restoring.htm ; https://www.smithsonianmag.com/smart-news/statue-libertys-original-torch-gets-new-home-180970856/
+- Visuals: a green statue's arm with the flame glinting gold on "real gold"; rain dripping through amber glass panes on "leaked"; a crane lowering the old torch into a museum hall on "still exists".
+- Note: "24 karat" is from Smithsonian; NPS says "gilded according to Bartholdi's original plans". Draw a generic torch close up, no logos.
+
+### 67. World Cup winners never keep the gold trophy (added 2026-12-15)
+- Format: famous object (sport, for Instagram).
+- Hook: World Cup winners hand back the gold trophy they just won.
+- Learns: The FIFA World Cup Trophy, designed by the Italian sculptor Silvio Gazzaniga (53 entries from seven countries), has been used since the 1974 tournament. It is 18 carat gold, weighs 6.175 kg, stands about 37 cm tall and sits on two bands of green malachite.
+- Twist: The winners keep only a gold-plated bronze replica. Only heads of state and World Cup winners are allowed to touch the original.
+- Sources: https://online91.thedailystar.net/sports/football/news/the-story-behind-gazzanigas-iconic-world-cup-trophy-4138901 ; https://gulfnews.com/sport/football/world-cup/fifa-world-cup-trophy-explained-why-winners-dont-get-to-keep-the-18-carat-gold-original-1.500613398 ; https://www.si.com/soccer/2018/07/14/world-cup-trophy-weight-height-size-history-details
+- Visuals: a gold trophy lifted under confetti, then gently taken back on "hand back"; a scale reading 6.175 kg on "weighs"; a "DO NOT TOUCH" rope around it as Tally's glove hovers on "allowed to touch".
+- Note: height differs (36.5 cm Gulf News, 36.8 cm Daily Star and SI): say "about 37 cm". Draw a generic golden cup with figures, not the real trophy design or FIFA marks. Schedule apart from #35 (Jules Rimet and the dog Pickles).
+
 ### 1. The Buddha hidden in plaster (added 2026-12-11) USED 2026-12-11 slot 2
 - Hook: A plain plaster Buddha cracked open. Inside: 5.5 tonnes of gold.
 - Learns: The Golden Buddha of Wat Traimit, Bangkok, is about 3 m tall and holds 5.5 tonnes of gold, the largest solid gold sculpture (Guinness). It was most likely covered in plaster to keep it from invading Burmese armies, and sat unnoticed as a plaster statue for more than 200 years.
@@ -305,7 +397,7 @@ Builders and A36: take the highest unused pitch, mark it `USED <date> slot <N>` 
 - Visuals: a donkey trotting across sand, one leg sinking with a puff of dust on "tripped"; a torch beam sweeping over rows of gold masks on "golden"; a counter jumping from 102 to "10,000?" on "estimate".
 - Note: respectful tone for human remains; no spooky or comic mummy gags. Count "hundreds" (TIME, History.com); avoid the Smithsonian's "thousands" as a found figure.
 
-### 39. The coin that was ordered destroyed (added 2026-12-13)
+### 39. [king] The coin that was ordered destroyed (added 2026-12-13) pattern: king
 - Format: record object.
 - Hook: Every one of these gold coins was ordered melted. One escaped.
 - Learns: The 1933 Double Eagle was a 20 dollar US gold coin, struck but never issued: in 1933 President Roosevelt took the US off the gold standard and an executive order stopped banks paying out gold. In 1934 the Mint ordered every coin melted; two went to the Smithsonian. A few slipped out, and the government recovered and destroyed all but one.
