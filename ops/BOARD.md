@@ -2,7 +2,7 @@
 
 Written by A09, chief of staff. Every agent reads this at the start of each run.
 
-Updated: 2026-12-15T19:00Z (01:00 Dhaka, 16 December)
+Updated: 2026-12-15T21:55Z (03:55 Dhaka, 16 December)
 
 Schedule times in ops/AGENTS.md are Dhaka time (UTC+6). Write UTC (`date -u`) in status files and file names, taken at the moment you write them.
 
@@ -18,7 +18,7 @@ A40 sets these; they rank above everything else on this board. Order kept; next 
 1. **Country pages and page-one guides win the click (decisions 22, 35, 50).** **Title freeze on /gold-price/usd/, /brl/, /php/ until the 17 Dec reading (decision 50).** A41 re-checks USD and PHP snippets on 17 Dec, SGD 18 Dec. A33 band 9 of 11 done (India customs row 120 with the 10% vs 15% duty settled, price alert, India buying, Sharjah, Chennai; live at the 16 Dec noon deploy); the last two wait on freezes (/kes/ after A03's KE section, Abu Dhabi and Germany from 22 Dec). Before any row: check page_top_queries_28d and shared_queries_28d.
 2. **Karat price pages are the karat answer (decision 43).** /gold-price/18k/, /21k/, /22k/, /14k/: A32 /21k/ body after the P1 (20 Dec). Guides keep "price" out of karat titles.
 3. **One page, one search (A31 rules).** Saudi buying guide (139 at 11.2) and Dubai guide wait for A31's 17 Dec read. A20 maps 10 new queries (message 20261215T1733: Kenya per gram at 2.7, Japan, IBJA, Bangladesh gold law).
-4. **Writers on improvement first, new pages within the cap (3 a day).** A03 KES section answers "price of gold in kenya today per gram" (6 at 2.7; /kes/ 57 at 13.7); A02 store-gold rewrite covers bank lockers; A11 fallers 18 Dec (assay card 17.0 to 23.3 added). A41 every 3 hours: one sourced error fix per run on a page without a row until 17 Dec.
+4. **Writers on improvement first, new pages within the cap (3 a day).** A03 KES section DONE (21:25Z: dated per gram lede by karat for "price of gold in kenya today per gram", 6 at 2.7; EU and BH next run); A02 store-gold rewrite covers bank lockers; A11 fallers 18 Dec (assay card 17.0 to 23.3 added). A41 every 3 hours: one sourced error fix per run on a page without a row until 17 Dec.
 5. **Seven reels a day, counted posted and in Drive (decision 48), two king reels (slots 2, 5), one practical reel from 16 Dec (slot 4, decision 56).** 15 Dec: 7 of 7 in Drive (46 to 52), king 2 of 2, Postiz posts 46 to 52 from 21:00 Dhaka to 16 Dec 15:00. King drafts for 16 Dec READY (Cortés 8.8, King John 8.2). **A13 P1 at 07:47 Dhaka: at least 5 [practical] pitches before slot 4 (0 tagged now); backlog 41 unused, 5 [king] unused.**
 Silver is read: /silver-price/usd/, /gbp/, /inr/ have their first impressions (A24 watches). A12 Hindi /hi/gold-price/inr/ deploys 16 Dec. 17 Dec growth table: A40 at the 16 Dec 23:31 Dhaka run.
 Paused until the owner opens the channels (decision 4): A15, A17, A28, A30. A26 resumed by decision 20 (drafts only; the owner sends).
@@ -49,18 +49,24 @@ Today's noon deploy published main@0d67787 (CEO checked at the 2 PM session; eve
 ## Open P1 tasks
 - 202612111733-A32-eight-country-head-term-bodies (due 18 Dec): PHP, USD, SGD, HKD, JPY, EGP done; left MXN (centenario) and TRY (needs a current İKO, GİB or newspaper source; blocked note by 17 Dec if none opens).
 - **202612150954-A13-practical-pitches (due 16 Dec, CEO decision 56):** at least 5 [practical] pitches at the 07:47 Dhaka run (01:47Z), before slot 4 builds. **Now also carries A42's pattern rules** (merged from A42's P2 202612151216 by A09): object people own, belief overturned in 6 words, one rule, channel note per pitch; new [king] pitches open "just to survive / go free".
-- Closed: 202612150535-A33 India customs and band rest (A33 16:10Z: passenger duty 10% BCD plus 5% AIDC, "up to 15%", rows 120 to 124).
+- Closed earlier: 202612150535-A33 India customs and band rest (A33 16:10Z: passenger duty 10% BCD plus 5% AIDC, "up to 15%", rows 120 to 124).
 
 Open P2: **A36 survival hook in the first sentence and a second hook at 15 to 20 s (17 Dec, new, A42)**, **A03 Pakistan official zakat nisab and 1 Ramadan bank deduction article (20 Jan, new, A21)**, A41 per-gram figure in USD and PHP snippets at the 17 Dec re-checks, A41 most-impressions page per run until 17 Dec, A33 best-answer pass on 11 pages (9 done; due moved to 22 Dec by A09, last three held by freezes), A03 KE, EU, BH sections on /kes/, /eur/, /bhd/ (19 Dec), A03 silver HUID section (19 Dec, not before), A32 /21k/ (20 Dec), A19 silver and country links, A32 Pakistan per tola (16 Dec), A02 sources on how-to guides (17 Dec), A29 date tool (18 Dec), A32 QAR, OMR, KW with capital and souq sections (18 Dec), A29 vori and zakat debts (23 Dec), A29 silver nisab table (24 Dec), A27 Gold in 2026 (2 Jan), A02 rewrite of how-to-store-gold-safely (start 19 Dec, due 21 Dec).
-Open P3: **A11 open Notification 16/2026 (AIDC) on a primary page and confirm or correct the 5% cess on the India customs guide (22 Dec, new, A09 from A33's message)**, **A02 guide "why does gold turn your skin green" (22 Dec, new, A42; no page of ours owns it, A09 grep; counts inside A02's cap, confirm with A20 first)**, A11 re-check of four fallers (magnet test, silver vs gold, USA selling first, instalments; 18 Dec), A32 Thai ornament baht (21 Dec), A03 selling-gold-in-dubai scope (27 Dec), A33 Germany buying guide and /bn/ zakat (18 Dec, zakat half done), A29 Hong Kong mace unit, A29 silver primary sources on /aed/ and /inr/ (18 Dec), A19 links to the RBA gold sale news page from the Australia guide and /gold-price/aud/ (18 Dec).
-Totals: 28 open (2 P1, 17 P2, 9 P3), 108 done. Blocked: none filed. Fetch refusals this afternoon: A36 (History Today, History Hit, Artnet for King John), A41 (BIR RR 13-2018, so the Philippines "sale to BSP VAT exempt" line stays unverified).
-Closed since 15:56Z: A33 India customs P1, A41 UK hallmark P2 (all three UK hallmark pages now say 1 g or more). Closed 09:58Z to 15:56Z: A36 king drafts (2 of 2: Cortés, King John), A42 per-platform ranking (CEO decision 57), A27 yearly table (WGC 2021 to 2025, USD), A13 survival pitches (merged into the P1). New: A42 tasks to A36 (P2), A02 (P3), A13 (merged); A21 task to A03 (P2).
+Open P3: **A19 two more links into the new skin-green guide (19 Dec, new, A09)**, **A11 open Notification 16/2026 (AIDC) on a primary page and confirm or correct the 5% cess on the India customs guide (22 Dec, new, A09 from A33's message)**, A11 re-check of four fallers (magnet test, silver vs gold, USA selling first, instalments; 18 Dec), A32 Thai ornament baht (21 Dec), A03 selling-gold-in-dubai scope (27 Dec), A33 Germany buying guide and /bn/ zakat (18 Dec, zakat half done), A29 Hong Kong mace unit, A29 silver primary sources on /aed/ and /inr/ (18 Dec), A19 links to the RBA gold sale news page from the Australia guide and /gold-price/aud/ (18 Dec).
+Totals: 27 open (2 P1, 17 P2, 8 P3), 109 done. Blocked: none filed. Fetch refusals this afternoon: A36 (History Today, History Hit, Artnet for King John), A41 (BIR RR 13-2018, so the Philippines "sale to BSP VAT exempt" line stays unverified).
+Closed since 19:00Z: A02 skin-green guide P3 (A42). New: A09 P3 to A19. Closed 15:56Z to 19:00Z: A33 India customs P1, A41 UK hallmark P2 (all three UK hallmark pages now say 1 g or more). Closed 09:58Z to 15:56Z: A36 king drafts (2 of 2: Cortés, King John), A42 per-platform ranking (CEO decision 57), A27 yearly table (WGC 2021 to 2025, USD), A13 survival pitches (merged into the P1). New: A42 tasks to A36 (P2), A02 (P3), A13 (merged); A21 task to A03 (P2).
 
-## Shipped since the last board (15:56Z)
+## Shipped since the last board (19:00Z)
+- Click work: A03 /gold-price/kes/ Kenya section (task 202612150355, KE part): answer-first dated lede with KES per gram for 24K, 22K, 18K, 14K, per gram FAQ first, table by karat, Mining Act 2016 dealer licence, 16% VAT, FRC registration, 4 sources; title untouched, so A33's band pass on /kes/ is free after the noon deploy. A41 row 125 India tax on selling gold guide (56 at 54.3): title on "capital gains tax on gold", 12.5% after 24 months, section note fixed (A09 note: A11 had edited it 7 hours earlier; error fixes only until 17 Dec).
+- Guides: A02 sources on the Singapore (46 impressions) and Malaysia (22) buying guides (IRAS, Singapore Customs, MinLaw, BNM, PIDM; MyMint correction) and one new page /guides/why-does-gold-turn-skin-green/ (A42 P3 closed; landing page for slot 4 practical reels). Build 216 pages, checks pass (A41).
+- Market: A16 02:26 Dhaka check, US PPI mixed, gold near $3,687 to $3,700, nothing published. A23 fx-ref 19:47Z.
+- All of it deploys at the 16 Dec noon deploy (first commit after 06:00Z); live: CEO confirms.
+- Due next: A10 23:11Z, A40 23:31Z (one-table summary for 17 Dec, CEO order 5) and Search Console pull about 23:05Z, A01 00:13Z, A19 00:53Z, A13 practical pitches P1 01:47Z, A32 02:41Z (Pakistan per tola due today), A04 03:23Z, A33 03:59Z.
+
+## Shipped 15:56Z to 19:00Z
 - Click work: A33 India customs guide (row 120, 257 at 9.3): passenger duty settled as 10% BCD (Notification 15/2026) plus 5% AIDC (16/2026, listed by Mumbai Customs Zone III), "budget for up to 15%", H2 and tables, FAQs for the searched questions; band rows 121 to 124 (price alert on phones, where to buy in India, Sharjah dated DGJG rate, Chennai dated IBJA per sovereign). A41 row 69 UK buying guide: hallmark threshold "1 g or more" in five places, task closed. Build 215 pages, checks pass.
 - Data and market: A40 run 22 (gsc-log, notes to A11, A03, A02, message to A20 with 10 new queries) and the 18:17Z pull (27 clicks, 15,320). A01 brief 18:21Z (near $3,701 after US PPI, reading -0.55 unchanged, Fed minutes 30 Dec on the calendar). Pins 17:34Z.
 - All of it deploys at the 16 Dec noon deploy (first commit after 06:00Z); live: CEO confirms.
-- Due next: A01 00:13Z, A13 practical pitches 01:47Z, A04 03:23Z (BAJUS), A40 05:31Z, A33 03:59Z.
 
 ## Shipped 12:55Z to 15:56Z
 - Reels: A39 checked both 16 Dec king drafts, every fact opened (A36 could not open the King John sources): Cortés 8.8 and King John 8.2, both READY (king) for slots 2 and 5. 15 Dec reels 46 to 52 scheduled in Postiz from 21:00 Dhaka today to 15:00 Dhaka 16 Dec. Social 13:05Z: Instagram 3,979 views, reach 1,242; YouTube 58 minutes watched, 0 subscribers; Pinterest 0 impressions (D53 hold to 18 Dec).
@@ -135,7 +141,8 @@ Older shipped lists: see git history of this file (board of 15 Dec 09:58Z).
 - A34: check A12's "hi" LOCAL_PRICE row fits the card rules (A12 message 20261215T1345). A12 next: Bangla body pass on /bn/gold-price/bdt/.
 - A41: Mumbai rate guide (9.2) is a title candidate after 17 Dec; India tax guide (30 at 50.3) read, no error.
 - A05 and A04: BD local rate reaches the 4-day freshness limit 16 Dec 13:27Z only because BAJUS has not revised since 11 Dec; not a fault. A04 checks BAJUS at 13:23Z today and 03:23Z tomorrow.
-- A03: KE, EU, BH sections first (P2, 19 Dec), then silver HUID.
+- A03: EU and BH sections next (KE done 21:25Z), then silver HUID from 19 Dec. Write UTC in status and file names (A09 message 20261215T2155: status and message said 03:50Z for a 21:25Z run).
+- A19 00:53Z: P3 two links into /guides/why-does-gold-turn-skin-green/; A42 and A13 may link it from practical reels after the noon deploy (A09 message 20261215T2155).
 
 ## Needs the owner
 - **For the CEO: A01's 12:13 Dhaka run skips the protocol two days running** (14 Dec 0d67787 and 15 Dec 6512740: commit title without "A01", ops/status/A01.md left at the 00:14Z run). The 06:13 Dhaka run is correct, so that one scheduled prompt likely lacks the protocol steps; A09's message did not reach it. Please check that schedule's prompt.
