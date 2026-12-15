@@ -294,10 +294,14 @@ CUR_PAGES += [
       ("How do I work out the value of 18K gold in naira?", "Multiply the weight in grams by 0.75 and by the 24K price per gram above. A buyer will offer less than this gold value to cover testing, refining and margin.")]),
     ("kes", "KES", "Kenyan shillings", "Gold price in Kenya today (KES)", "Gold price in Kenya today",
      "Gold per gram, ounce and kilo in Kenyan shillings, from 24K to 9K, with history.",
-     ["Gold is sold by the gram in Kenya. 18K is common for jewellery.",
-      "Buy from licensed dealers and ask for a written receipt showing weight, karat and price.",
-      "Use the melt value to judge any offer when selling."],
-     [("How do I check a gold price in Kenya?", "Multiply the weight in grams by the price per gram for the karat shown above, then compare dealers' quotes with that figure.")]),
+     ["<strong>Buying and selling gold as a trade in Kenya needs a mineral dealer's licence or permit.</strong> Section 159 of the Mining Act 2016 says no person may engage in mineral dealings, as principal or agent, without a mineral dealer's licence or a mineral dealer's permit. The Act defines mineral dealings to include buying, selling, bartering, pledging and refining minerals, and its First Schedule lists gold in the precious metal group (<a href='https://new.kenyalaw.org/akn/ke/act/2016/12/eng@2025-06-20/source' rel='noopener' target='_blank'>Mining Act 2016, Kenya Law</a>). Applications go to the Cabinet Secretary responsible for mining, and licences and permits expire on 31 December of the year they are issued. A permit holder may buy and sell in Kenya but may not export (sections 160, 161 and 164). Dealing without a licence or permit can bring up to two years in prison, a fine of up to KES 10 million, or both (section 202).",
+      "<strong>Every licensed dealer must keep a written register of each purchase and sale.</strong> Under section 163 of the Mining Act it records the nature and weight of the minerals, the price, the date, and the name and address of the seller or buyer, and copies go to the Cabinet Secretary every three months. When you sell gold, a dealer that weighs the piece in front of you and writes the weight, karat and price on a receipt is following the same record.",
+      "<strong>Kenya's VAT Act lists no exemption or zero rate for gold or jewellery sold in Kenya, so a VAT registered seller charges the general rate of 16%.</strong> Section 5(2) of the VAT Act 2013 sets the general rate at 16% and a zero rate for the supplies in the Second Schedule, which include the export of goods. Neither the First Schedule (exempt supplies) nor the Second Schedule names gold, bullion or jewellery in the revised text as at 1 July 2026 published by the Kenya Revenue Authority (<a href='https://www.kra.go.ke/images/publications/Value-Added-Tax-Act-2026.pdf' rel='noopener' target='_blank'>VAT Act, revised 1 July 2026</a>; <a href='https://www.kra.go.ke/en/individual/filing-paying/types-of-taxes/value-added-tax' rel='noopener' target='_blank'>KRA, value added tax</a>). Confirm the treatment of your purchase with KRA or a tax adviser.",
+      "<strong>Gold dealers are reporting institutions under Kenya's anti-money laundering law.</strong> In March 2025 the Financial Reporting Centre directed licensed dealers in precious metals and stones, from buyers at mines and refiners to jewellery makers, retail jewellers and scrap gold buyers, to register with it by 11 April 2025 under section 47A of the Proceeds of Crime and Anti-Money Laundering Act (<a href='https://www.kenyans.co.ke/news/110184-dealers-precious-metals-and-stones-directed-register-financial-reporting-centre' rel='noopener' target='_blank'>Kenyans.co.ke, 21 March 2025</a>).",
+      "The board above shows the gold value only: the world price converted to shillings, before VAT, the dealer's margin and any making charge. Because the shilling moves against the US dollar, the shilling price of gold can change on a day the dollar price does not. When you sell, a buyer pays below the gold value to cover testing, refining and margin, so compare each offer as a share of the gold value of the same karat and weight with the <a href='/tools/gold-value-calculator/'>gold value calculator</a>; <a href='/guides/how-to-get-the-best-price-selling-gold-jewellery/'>how to get the best price selling gold jewellery</a> shows the steps, and <a href='/guides/gold-hallmarks-explained/'>gold stamps and hallmarks</a> explains the numbers such as 750 and 585."],
+     [("Is there VAT on gold in Kenya?", "Yes, when the seller is VAT registered. The VAT Act 2013 sets a general rate of 16%, and its exempt and zero-rated schedules, as revised to 1 July 2026, do not name gold, bullion or jewellery. Exports of goods are zero rated. Confirm current treatment with the Kenya Revenue Authority."),
+      ("Do you need a licence to buy and sell gold in Kenya?", "A business that buys, sells, barters or refines gold needs a mineral dealer's licence or permit under section 159 of the Mining Act 2016, issued through the Cabinet Secretary for mining. Dealing without one can bring up to two years in prison, a fine of up to KES 10 million, or both."),
+      ("How do I check a gold price in Kenya?", "Weigh the piece in grams, read its karat stamp, and multiply the weight by the price per gram for that karat on this page. That is the gold value. Compare each dealer's quote with it, and remember that a VAT registered seller adds 16% VAT to its selling price.")]),
     ("php", "PHP", "Philippine pesos", "Gold Rate Today in the Philippines: Per Gram 24K, 21K, 18K", "Gold rate today in the Philippines, per gram in pesos",
      "Today's gold price per gram in Philippine pesos (PHP) for 24K, 22K, 21K, 18K and 14K, with the price per ounce and a history chart.",
      ["<strong>The gold price in the Philippines is the world price converted to pesos: no Philippine body publishes a daily retail gold rate for shops.</strong> Jewellers, pawnshops and gold buyers quote per gram for each karat and set their own margin, so quotes on the same day differ. The peso to dollar rate moves the local price as much as the world price does.",
@@ -784,6 +788,32 @@ def _hkd_block():
             f'<p>For other units, see <a href="/guides/gold-weight-units-around-the-world/">gold weight units around the world</a>. For prices in mainland China, where the market tael is 50 g and gold is quoted per gram, see the <a href="/gold-price/cny/">gold price in China today</a>, and for pure gold in every currency, the <a href="/gold-price/24k/">24K gold price</a>.</p>')
 
 
+def _kes_block():
+    """Shilling gold value by karat, a VAT example and Kenya's dealer rules for /gold-price/kes/ (A03, 16 Dec, task 202612150355)."""
+    from registry import ref_has, ref_karat_g, money_ref
+    if not ref_has("KES"):
+        return ""
+    d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+    m = lambda v: money_ref(v, "KES", 0)
+    ks = [(24, "999"), (22, "916"), (21, "875"), (18, "750"), (14, "585"), (9, "375")]
+    rows = "".join(f'<tr><th scope="row">{k}K</th><td>{st}</td><td>{m(ref_karat_g(k))}</td><td>{m(ref_karat_g(k) * 10)}</td></tr>' for k, st in ks)
+    w = 10
+    gv = ref_karat_g(18) * w
+    rules = [("Licence to deal in gold", "Mineral dealer's licence or permit", "Mining Act 2016, s. 159"),
+             ("Dealer's register", "Weight, price, date, name and address of each buyer or seller", "Mining Act 2016, s. 163"),
+             ("Dealing without a licence", "Up to 2 years in prison, a fine up to KES 10 million, or both", "Mining Act 2016, s. 202"),
+             ("VAT on a sale in Kenya", "16% general rate; gold and jewellery not in the exempt or zero-rated schedules", "VAT Act 2013, s. 5(2)"),
+             ("Registration with the FRC", "Dealers in precious metals and stones, deadline 11 April 2025", "POCAMLA, s. 47A")]
+    rr = "".join(f'<tr><th scope="row">{a}</th><td>{b}</td><td>{c}</td></tr>' for a, b, c in rules)
+    return (f'<h2 id="kes-karat">Gold value per gram in Kenyan shillings by karat</h2>'
+            f'<div class="tbl-wrap"><table class="tbl"><caption>Gold value in Kenya by karat at the last reported price ({d}), before VAT and margin</caption><thead><tr><th scope="col">Karat</th><th scope="col">Fineness stamp</th><th scope="col">Per gram</th><th scope="col">Per 10 g</th></tr></thead><tbody>{rows}</tbody></table></div>'
+            f'<p>Example only: a {w} g 18K (750) chain holds {w} × 0.75 = {w * 0.75:.1f} g of pure gold, worth {m(gv)} at that price. If a VAT registered shop sold it at its gold value alone, 16% VAT would add {m(gv * 0.16)}, for {m(gv * 1.16)}; '
+            f'a real price also carries the making charge and the shop&apos;s margin, and VAT applies to them too. A buyer of the same chain pays below {m(gv)}.</p>'
+            f'<h2 id="kes-rules">Kenya&apos;s gold dealer and tax rules at a glance</h2>'
+            f'<div class="tbl-wrap"><table class="tbl"><caption>Rules for gold dealing and sales in Kenya (Mining Act 2016, VAT Act 2013, POCAMLA)</caption><thead><tr><th scope="col">Rule</th><th scope="col">What it says</th><th scope="col">Law</th></tr></thead><tbody>{rr}</tbody></table></div>'
+            f'<p>For buying and selling elsewhere in Africa, compare the <a href="/gold-price/ngn/">gold price in Nigeria</a> and the <a href="/gold-price/zar/">gold price in South Africa</a>, and read <a href="/guides/how-to-avoid-gold-scams/">how to avoid gold scams</a> before you buy gold offered outside a licensed shop.</p>')
+
+
 def _dkk_block():
     """Krone peg figures and Danish marking and VAT table for /gold-price/dkk/ (A03, 15 Dec, task 202612091326)."""
     from registry import ref_has, ref_karat_g, money_ref
@@ -927,7 +957,7 @@ def _bdt_today():
     return vori, g, f"{d.day} {d.strftime('%B %Y')}", prev
 
 
-EXTRA = {"usd": _usd_block, "bdt": _bajus_block, "inr": lambda: _national_block("inr"), "pkr": lambda: _national_block("pkr"), "aed": lambda: _national_block("aed"), "try": _try_block, "cad": _cad_block, "aud": _aud_block, "sgd": _sgd_block, "myr": _myr_block, "egp": _egp_block, "ngn": _ngn_block, "php": _php_block, "idr": _idr_block, "lkr": _lkr_block, "hkd": _hkd_block, "sar": _sar_block, "thb": _thb_block, "jpy": _jpy_block, "chf": _chf_block, "dkk": _dkk_block}
+EXTRA = {"usd": _usd_block, "bdt": _bajus_block, "inr": lambda: _national_block("inr"), "pkr": lambda: _national_block("pkr"), "aed": lambda: _national_block("aed"), "try": _try_block, "cad": _cad_block, "aud": _aud_block, "sgd": _sgd_block, "myr": _myr_block, "egp": _egp_block, "ngn": _ngn_block, "php": _php_block, "idr": _idr_block, "lkr": _lkr_block, "hkd": _hkd_block, "sar": _sar_block, "thb": _thb_block, "jpy": _jpy_block, "chf": _chf_block, "dkk": _dkk_block, "kes": _kes_block}
 
 
 UNITS = {"bdt": "gram and vori", "inr": "gram and 10 grams", "pkr": "tola and 10 grams", "npr": "tola and 10 grams",
@@ -1398,6 +1428,19 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
         faqs = [("What is the price of 1 gram of gold in Nigeria today?",
                  f"At the last reported price ({d}), the gold value was {m(ref_karat_g(24))} per gram of 24K, {m(ref_karat_g(22))} of 22K, {m(ref_karat_g(21))} of 21K "
                  f"and {m(ref_karat_g(18))} of 18K. These are spot-based figures. Jewellers sell above them and buyers pay below them, and the naira exchange rate moves them as much as the world price does. "
+                 "The board on this page shows the live figure.")] + faqs
+        fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
+    if slug == "kes" and ref_has("KES"):
+        # Answer-first dated lede for "price of gold in kenya today per gram" (A03, 16 Dec, task 202612150355; board note A40 15 Dec)
+        d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+        m = lambda v: money_ref(v, "KES", 0)
+        lede = (f"<strong>Gold price in Kenya today: at the last reported price ({d}), 24K gold was {m(ref_karat_g(24))} per gram, "
+                f"22K {m(ref_karat_g(22))}, 18K (750) {m(ref_karat_g(18))} and 14K (585) {m(ref_karat_g(14))}, and one troy ounce of pure gold {m(REF['oz'])}, the gold value before VAT and the dealer's margin.</strong> "
+                "The board below updates live with the time of each price, for 24K to 9K and per ounce and kilo. A VAT registered seller adds 16% VAT, and a licensed dealer buys back below the gold value. "
+                "Weigh a piece, find its karat in the table and compare any shilling quote with that figure; the same karats in other currencies are on the <a href='/gold-price/18k/'>18K gold price</a> and <a href='/gold-price/24k/'>24K gold price</a> pages.")
+        faqs = [("What is the price of gold per gram in Kenya today?",
+                 f"At the last reported price ({d}), the gold value was {m(ref_karat_g(24))} per gram of 24K, {m(ref_karat_g(22))} of 22K, {m(ref_karat_g(18))} of 18K "
+                 f"and {m(ref_karat_g(14))} of 14K, and {m(REF['oz'])} per troy ounce of pure gold. These are spot-based figures before 16% VAT and margins. "
                  "The board on this page shows the live figure.")] + faqs
         fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     if slug == "egp" and ref_has("EGP"):
