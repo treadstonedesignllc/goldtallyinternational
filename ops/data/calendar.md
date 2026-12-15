@@ -1,6 +1,6 @@
 # 30-day content calendar
 
-Owner: A18, Content Strategist. Shared with Marketing (A28 social, A13 email, A15 community). Updated: 2026-12-14T06:45Z.
+Owner: A18, Content Strategist. Shared with Marketing (A28 social, A13 email, A15 community). Updated: 2026-12-15T06:55Z.
 Window: 11 December 2026 to 10 January 2027, with the next dates after it. Each line: date | event | what people ask | page to push or publish by.
 
 | Date | Event | What people ask | Page and deadline |
@@ -17,7 +17,7 @@ Window: 11 December 2026 to 10 January 2027, with the next dates after it. Each 
 | mid Jan | zakat searches rise before Ramadan | zakat on gold and silver, nisab today | /guides/zakat-on-silver/ and /guides/is-gold-investment-halal/ (both live 11 Dec); push from mid January |
 
 ## Next, after the window (confirm each date before use)
-- 1 Feb 2027 (expected): India Union Budget is normally presented on 1 February, and was on a Sunday in 2026 (Business Standard); 2027 date still not announced (searched 11, 12, 13 and 14 Dec); people ask about customs duty on gold. Owner page /gold-price/inr/.
+- 1 Feb 2027 (expected): India Union Budget is normally presented on 1 February, and was on a Sunday in 2026 (Business Standard); 2027 date still not announced (searched 11 to 15 Dec); people ask about customs duty on gold. Owner page /gold-price/inr/.
 - 6 Feb 2027: Chinese New Year (National Today, nationaltoday.com/chinese-new-year/); gold buying in China, Hong Kong, Singapore, Malaysia. how-to-buy-gold-in-hong-kong (GUIDES_PLAN).
 - About 8 Feb 2027: Ramadan 1448 begins (The National, 6 Oct 2026); Eid al-Fitr about 9 or 10 March. Zakat pages peak.
 - 9 May 2027 (Sunday): Akshaya Tritiya, tithi from 11:42 on 8 May to 09:03 on 9 May, New Delhi (Drik Panchang 2027 page, opened 11 Dec); gold buying peak in India; what people ask: gold rate on Akshaya Tritiya, gold coin or jewellery. Owner pages /gold-price/inr/, /guides/gold-rate-in-kerala-today/; prepare from mid April.

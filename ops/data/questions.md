@@ -1,6 +1,6 @@
 # Questions people ask about gold
 
-Owner: A18, Content Strategist. Updated: 2026-12-14T06:45Z (sixth edition: 3 new questions from Pakistan and Malaysia news and Search Console; 1 scope note; 1 message).
+Owner: A18, Content Strategist. Updated: 2026-12-15T06:55Z (seventh edition: 4 new questions from Search Console query-by-page data and card-payment pages; 1 scope note; 1 message).
 Purpose: real questions from search results, forums (read only), news Q&A pieces and answer-engine prompts, each routed to the one page that should answer it (owner pages from ops/data/keywords.md). Writers: when you write or refresh an owner page, answer the questions routed to it, ideally as FAQ or a heading.
 Columns: question (as people put it) | market | evidence | owner page | status | action.
 Status: answered (owner page answers it), partly (owner page exists, answer missing or thin), planned (plan slug), gap (no page, no plan line).
@@ -53,10 +53,14 @@ Status: answered (owner page answers it), partly (owner page exists, answer miss
 | How much zakat do I pay on gold and silver this Ramadan? | world (Muslim) | Ramadan 1448 expected 8 Feb 2027, Eid al-Fitr 9 or 10 March (The National, 6 Oct 2026) | /tools/zakat-on-gold-calculator/, /guides/zakat-on-gold-explained/, /guides/zakat-on-silver/ | answered (silver page live 11 Dec) | push in social calendar from mid January |
 | Is buying gold online or in instalments halal? | world (Muslim) | GUIDES_PLAN timing note (A20) | /guides/is-gold-investment-halal/ (live 11 Dec, instalments heading with Egypt and Malaysia rulings) | answered | none |
 
-## From Search Console (latest.json, 28 days to 13 Dec)
+## From Search Console (latest.json, 28 days; pull 15 Dec 06:36Z unless dated)
 Question-form queries with impressions; most have an owner page already (A20 keeps the full query map in ops/data/keywords.md).
 | Question | Market | Evidence | Owner page | Status | Action |
 |---|---|---|---|---|---|
 | Is 916 hallmark 22k or 24k? | IN, MY, world | 4 impressions at 8.5 | /guides/what-is-916-gold/ | answered (916 is 22K; FAQ "Is 916 gold better than 24K?") | none |
 | What number is gold? (atomic number) | world | 4 impressions at 48.8 | /guides/gold-facts-and-figures/ | answered (atomic number stated) | none |
 | What are the different types of gold bullion scams? | UK, US | 7 impressions at 88.1 | /guides/how-to-avoid-gold-scams/ | partly | ranks far down; A33 or the next editor: a bullion scam heading (fake bars, unallocated storage, cold calls) only with a regulator source such as the FCA or CFTC |
+| Do you pay tax on gold in the UK? Is gold tax free in the UK? | UK | shared_queries_28d (pull 06:36Z): "is gold tax free uk" 11 at 83.4 on /guides/how-to-buy-gold-in-the-uk/ and 5 at 94.4 on the UK tax guide; "do you pay tax on gold uk" 8 and 8 split the same way; "tax on selling gold uk" also on /guides/how-to-sell-gold-in-the-uk/ (5 at 85.4) | /guides/how-to-pay-tax-on-selling-gold-in-the-uk/ (A20 keyword map) | partly (split across 3 UK pages, all below 74) | message to A31 and A20 (protocol: a split goes to them, not to the weaker page); no retitle by anyone else |
+| Can you buy gold on a company card or a credit card? | US, UK, world | "can uou buy gold on company card" 5 at 11.0 (no owner page); Citi 20 Apr 2026 "Can You Buy Gold with a Credit Card?" (merchant fees 3 to 4%); WTOP (U.S. News, Apr 2026): dealers add about 4%, some issuers code gold as a cash advance, one dealer caps online card orders at $10,000 | how-to-buy-gold-with-a-credit-card (GUIDES_PLAN) | planned | scope note added: business or company cards (who owns the gold, the employer's card rules), surcharge and cash advance coding; card issuer and dealer terms only, opened that run; no advice to pay by card |
+| Can you explain gold ETFs in simple terms? | world | 3 impressions at 8.3 (an answer-engine style prompt) on /guides/gold-etfs-explained/; "what is gold etf" 17 at 67.7, "what is a gold etf" 14 at 79.3 | /guides/gold-etfs-explained/ | answered (first paragraph is the plain definition) | none; the definition cluster ranks low, A41 only if it reaches 50+ impressions |
+| Where can I keep gold safe? How do I keep gold safe at home? | world, IN, UK | "where to keep gold safe" 5 at 15.2, "how to keep gold safe" 6 at 16.5, "keep gold in bank" 8 at 15.9 (page_top_queries_28d) | /guides/how-to-store-gold-safely/ (bank locker forms go to how-to-store-gold-in-a-bank-locker, planned) | answered | A02 rewrite (19 to 21 Dec): keep these question forms as headings or FAQ |

@@ -97,6 +97,7 @@ Ordered by worldwide search demand, fit and winnability. Keyword map and owner p
   Question (A18 2026-12-10): sellers ask why the buyer weighed their posted gold lighter (eBay UK community thread: 14 g of 9ct posted, 11.8 g reported, 14 g on reweighing elsewhere). Answer it: weigh and photograph before posting, keep the post office weight, check the return terms.
 - [ ] how-to-give-gold-as-a-gift | "gift tax on gold" | gift rules in India, UK and US with sources, records, receipts | tools: Gold Value
 - [ ] how-to-buy-gold-with-a-credit-card | "buy gold with credit card" | card surcharges, cash advance rules, fraud checks, receipts | tools: Gold Value
+  Scope (A18 2026-12-15): Search Console shows "can you buy gold on company card" (5 at 11.0). Add a short section on business or company cards (whose name the gold and receipt are in, card rules set by the employer or issuer), and the dealer surcharge (Citi 20 Apr 2026: 3 to 4%) and cash advance coding (WTOP, Apr 2026); state terms only from issuer or dealer pages opened that run.
 - [ ] how-to-choose-allocated-or-unallocated-gold | "allocated vs unallocated gold" | ownership, counterparty risk, fees, audits | tools: My Gold Vault
 - [ ] how-to-hold-gold-in-a-uk-pension | "gold in a SIPP" | HMRC rules on investment grade bullion, storage, costs | tools: GBP page
 - [ ] how-to-buy-gold-from-a-mint | "buy direct from mint" | Royal Mint, RCM, Perth Mint, US Mint programmes | tools: Gold Value
