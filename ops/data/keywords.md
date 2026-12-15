@@ -293,5 +293,7 @@ Owner's rule: "Gold" stays in English on our pages in every language, so our pag
 Arabic note: "سعر الذهب اليوم" showed 7 impressions at position 36 with no Arabic page (ops/data/gsc/full-2026-12-11.md). Our pages write "سعر Gold اليوم" (owner's rule); searchers' forms above are data.
 | آج سونے کا ریٹ، سونے کی قیمت آج پاکستان، فی تولہ سونے کا ریٹ، 22 قیراط سونے کا ریٹ (searchers' forms; page writes "Gold" in English, decision 49) | rate | PK | ur | /ur/gold-price/pkr/ | Prices by country and city | built 14 Dec (deploys 15 Dec) | P1 |
 | 10 گرام سونے کا ریٹ، تولہ کتنے گرام کا ہوتا ہے، ماشہ رتی، سونے کے زیورات پر سیلز ٹیکس | rate, units, tax | PK | ur | /ur/gold-price/pkr/ (units and tax sections) | Prices by country and city | built 14 Dec | P2 |
+| आज सोने का भाव, सोने का रेट आज, 10 ग्राम सोने का भाव, 22 कैरेट सोने का रेट, gold rate today in hindi (searchers' forms; page writes "Gold" in English, decision 49) | rate | IN | hi | /hi/gold-price/inr/ | Prices by country and city | built 15 Dec (deploys 16 Dec) | P1 |
+| सोने पर GST कितना है, मेकिंग चार्ज पर GST, सोने पर आयात शुल्क, HUID क्या है, 916 सोना क्या है | tax, hallmark | IN | hi | /hi/gold-price/inr/ (GST, duty, HUID sections and FAQ) | Prices by country and city | built 15 Dec | P2 |
 
-Next: Hindi (/hi/gold-price/inr/); Bangla Dhaka page and selling guide.
+Next: Bangla Dhaka page and selling guide; Bangla homepage body pass.

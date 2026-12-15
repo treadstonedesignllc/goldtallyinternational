@@ -279,6 +279,7 @@ Each line repeats the first statement of the live silver page: the value of pure
 - [سعر Gold اليوم في دبي: عيار 24 و22 و21 للغرام](https://www.goldtallyinternational.com/ar/gold-price/aed/): سعر Gold اليوم في دبي من Dubai Gold and Jewellery Group لعيار 24 و22 و21 و18 للغرام والتولة، مع ضريبة القيمة المضافة والمصنعية والسعر العالمي بالدرهم. (language: ar)
 - [سعر Gold اليوم في مصر: عيار 21 و24 و18 للجرام](https://www.goldtallyinternational.com/ar/gold-price/egp/): سعر Gold اليوم في مصر بالجنيه لجرام عيار 21 و24 و18، وقيمة جنيه Gold، مع المصنعية وضريبة القيمة المضافة عليها والدمغة والسعر العالمي المباشر. (language: ar)
 - [آج Gold کا ریٹ پاکستان میں: 24 اور 22 قیراط فی تولہ](https://www.goldtallyinternational.com/ur/gold-price/pkr/): آج پاکستان میں Gold کا ریٹ فی تولہ، فی گرام اور 10 گرام: 24، 22، 21 اور 18 قیراط کا صرافہ ریٹ، 3% سیلز ٹیکس، بنوائی کی مثال اور روپے میں لائیو عالمی ریٹ۔ (language: ur)
+- [आज Gold का भाव भारत में: 24 और 22 कैरेट, 10 ग्राम](https://www.goldtallyinternational.com/hi/gold-price/inr/): आज भारत में Gold का भाव प्रति ग्राम और 10 ग्राम: 24, 22, 18 और 14 कैरेट का IBJA रेट, 3% GST, HUID हॉलमार्क और रुपये में लाइव भाव। (language: hi)
 
 ## Trust and methodology
 - [Methodology and data sources](https://www.goldtallyinternational.com/methodology/): How Gold Tally International gets its gold and currency prices, the formulas and constants every tool uses, rounding rules and known limits.

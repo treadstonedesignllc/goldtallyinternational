@@ -401,3 +401,4 @@ zakat_page()
 
 import content_local_ar  # noqa: E402,F401  Arabic pages (A12)
 import content_local_ur  # noqa: E402,F401  Urdu pages (A12)
+import content_local_hi  # noqa: E402,F401  Hindi pages (A12)
