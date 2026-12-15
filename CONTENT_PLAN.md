@@ -54,10 +54,12 @@ Ordered by worldwide search demand, how well we can answer with our tools and so
   Demand (A20 2026-12-14): "gold paum price in sri lanka" 6 at 42.8 (searchers misspell pawn). Answer "1 pawn in grams" in the first lines; the pawn price stays on /gold-price/lkr/.
 - [ ] ten-tola-bar-guide | "10 tola gold bar" | 116.638 g, 999.9, where traded, premium over spot | tools: Unit Converter
   Growth (A07 2026-12-13): "10 tola gold price" 2 at 6.5, "1 tt bar gold how many grams" 2 at 83, "1 tola gold price in lahore today" 2 at 9. Answer "TT bar" in the first lines.
+  Demand (A20 2026-12-15): "10 tola gold price" now 4 at 6.0 (latest.json 00:07Z); the price stays on /gold-price/pkr/, this page answers weight, purity and where the bar trades.
 - [ ] vori-to-gram | "1 vori gold in gram" | 11.664 g, ana, rati, point, conversion table, how Bangladeshi shops weigh | tools: Unit Converter, My Gold Vault, BDT page
   Scope (A31 2026-12-09): also carries the tola and vori comparison table (tola-vs-vori skipped).
   Priority (A31 2026-12-11): units cluster has only 4 pages and troy-ounce-vs-ounce already earns impressions and a click; conversion queries are winnable for a new site.
   Growth (A07 2026-12-13): "1 vori gold price in bangladesh" 2, "1 ounce to vori gold" at 11, "1 ounce soman koto vori" at 9; /bn/gold-price/bdt/ 165 impressions at 16.6, 1 click.
+  Demand (A20 2026-12-15): Bangladesh has our best click rate (5 clicks, 608 impressions, 28 days to 14 Dec); "সোনার দাম আজ" 37 at 9.9 and romanised Bangla "koto vori gold thakle jakat dite hoy" 5 at 7.8: searchers count in vori. Give the vori, ana and rati table in the first screen.
 - [ ] carat-vs-karat | "carat vs karat" | purity vs gemstone weight | tools: Karat and Purity
   Growth (A07 2026-12-13): "1 carat gold price" at 7 and "1 karat of gold" at 10: searchers mix the two words.
 - [ ] egyptian-gold-pound | "Egyptian gold pound" | 8 g of 21K, value | tools: EGP page

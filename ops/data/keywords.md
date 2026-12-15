@@ -1,10 +1,47 @@
 # Keyword map
 
-Owner: A20, Head of SEO (keyword strategy). Updated: 2026-12-14 (sixth edition: Search Console API read of 13 Dec 23:57Z mapped query by query, A07 growth lines added, Brazil and 585 checked, South Africa and New Zealand guides moved up). Fifth edition 2026-12-13 ( Year in Search 2026 country ranking for gold price searches, price history family rows for A31, overlap check of the 12 and 13 Dec pages, Gulf topics moved up). Fourth edition 2026-12-12 ( Search Console full read of 11 Dec, India Year in Search 2026, RankHero figures for rose gold and 14K, A31 head-term rule kept, plans reordered). Third edition: 2026-12-11.
+Owner: A20, Head of SEO (keyword strategy). Updated: 2026-12-15 (seventh edition: A40's query lists of 14 Dec and the 15 Dec 00:07Z pull mapped to one owner page each, zakat and UK tax clusters flagged). Sixth edition 2026-12-14 ( Search Console API read of 13 Dec 23:57Z mapped query by query, A07 growth lines added, Brazil and 585 checked, South Africa and New Zealand guides moved up). Fifth edition 2026-12-13 ( Year in Search 2026 country ranking for gold price searches, price history family rows for A31, overlap check of the 12 and 13 Dec pages, Gulf topics moved up). Fourth edition 2026-12-12 ( Search Console full read of 11 Dec, India Year in Search 2026, RankHero figures for rose gold and 14K, A31 head-term rule kept, plans reordered). Third edition: 2026-12-11.
 Rule: every target query has exactly one owner page. Before adding a plan line or a page, find its query here; if another page owns it, add the facts to that page instead (cannibalisation rules in ops/data/seo-roadmap.md). Clusters are the clusters in the roadmap (now including "Travelling with gold", A31 10 Dec). Cluster hubs under /guides/topics/ are navigation pages, never owner pages: no query is mapped to them; pillars keep the topic queries (A31, 9 Dec).
 
 Columns: query | intent | market | language | owner page | cluster | status | priority.
 Status: live, planned (plan slug), gap (no page and no plan line). Priority: P1 high demand and we can answer now, P2 solid, P3 long tail or seasonal.
+
+## Search Console queries mapped 15 Dec (latest.json 00:07Z, 28 days: 22 clicks, 13,537 impressions)
+One owner page per query (A31 rule). Answers A40's messages 20261214T0533, T1134, T1733, T2335. No new page is needed for any of them. "page_top_queries_28d" and "shared_queries_28d" were not yet in this pull: rows marked "confirm" are checked against them at the next A20 run.
+| Query (impressions at position) | Owner page | Note |
+|---|---|---|
+| 1kg gold bar size in cm 5 at 6.0, 1kg gold bar 4 at 10, 1 kilo gold bar 6 at 76.5 | /guides/how-to-buy-1-kg-gold-bar/ | row 75, measure from 20 Dec |
+| 9k gold price per gram philippines 5 at 10.6 | /gold-price/php/ | title freeze to 17 Dec (decision 50) |
+| 10 tola gold price 4 at 6.0 | /gold-price/pkr/ | TT bar facts go to ten-tola-bar-guide (plan) |
+| 16 carat gold price in india 8 at 46.9 | /gold-price/inr/ now; 20k-16k-12k-gold (plan) for the meaning | no 16K price page |
+| 916 gold in karat, 916 gold carat 20 at 55.4 | /guides/what-is-916-gold/ | |
+| gold carat 22 at 64.2, how many gold carat 6 at 70.8, 28 karat gold, 30 karat gold 4 at 7.5 | /guides/gold-karats-explained/ | one FAQ line: 24K is the maximum (A41 or A33) |
+| gold sign number 5 at 10.0 | /guides/gold-facts-and-figures/ | symbol Au, atomic number 79 already in its table |
+| gold vs silver 6 at 54.3 | /guides/how-to-buy-silver-vs-gold/ | |
+| english gold 4 at 74.5 | none | meaning unclear (sovereign or 9ct UK); no page; confirm |
+| how to clean gold jewellery 7 at 51.4, ... at home 7 at 80.1 | /guides/how-to-clean-gold-jewellery/ | row 92 |
+| scrap gold cost 11 at 19.9, how much is scrap gold worth 5 at 94, how to value scrap gold, what is scrap gold | /guides/scrap-gold-explained/ | row 85 |
+| safest place to store gold 4 at 62.5, secure gold storage 17 at 88.9 | /guides/how-to-store-gold-safely/ | A02 rewrite 19 to 21 Dec; bank locker queries stay with the planned locker guide |
+| how to sell gold 5 at 75.2, selling gold 5 at 75.2 | /guides/how-to-sell-gold-safely/ | |
+| how to sell gold coins 4 at 71 | /guides/how-to-sell-gold-coins/ | |
+| how to redeem sovereign gold bond 4 at 68.5, sovereign gold bond redeem 6 at 46 | /guides/how-to-redeem-sovereign-gold-bonds/ | |
+| buy gold 26 at 62.1, how to buy actual gold 21 at 59.7, where to buy gold 5 at 55 | /guides/how-to-buy-physical-gold/ | confirm |
+| where to buy gold in malaysia 5 at 65.4 | /guides/how-to-buy-gold-in-malaysia/ | row 95 |
+| buy gold on installments 4 at 57.5 | /guides/how-to-buy-gold-in-instalments/ | |
+| halal gold investment 6 at 65 | /guides/is-gold-investment-halal/ | |
+| gold capital gains tax uk, tax on selling gold uk, gold tax rules uk, is gold tax free uk 16 at 86.8, do you pay tax on gold 15 at 82.7 | /guides/how-to-pay-tax-on-selling-gold-in-the-uk/ | UK is our third country (1,043 at 59.6) |
+| capital gains tax on gold 5 at 89, is gold subject to capital gains tax 6 at 80.5, tax on selling gold 5 at 78, capital gains tax gold 4 at 71 | the country tax guide for the searcher's country (UK, US, India) | no world page; confirm in shared_queries whether the three guides split these |
+| buy gold tax free 4 at 84 | none | ambiguous (UK sovereigns, Dubai VAT refund); no page |
+| gold selling price singapore, 24k gold price in singapore, 22 karat gold price singapore, 14k gold price singapore 41 at 45.5, 999 gold price singapore 25 at 73.2 | /gold-price/sgd/ | single-rate market rule |
+| hk gold price today 7 at 19.9, gold price in hong kong 20 at 14.0 | /gold-price/hkd/ | |
+| vat in saudi arabia on gold 5 at 7.8, can i buy gold in saudi arabia 4 at 7.8 | /guides/how-to-buy-gold-in-saudi-arabia/ | waits for A31's 17 Dec read |
+| gold vat in bangladesh 5 at 8.6 | /guides/how-to-buy-gold-in-bangladesh/ | confirm (may be /gold-price/bdt/) |
+| zakat on gold 37 at 81.6 (1 a week before), how much zakat on gold 15 at 66.4, zakat on gold per tola 5 at 51.8 | /guides/zakat-on-gold-explained/ | cluster rising 8 weeks before Ramadan |
+| work out zakat on gold 7 at 84.1 | /tools/zakat-on-gold-calculator/ | confirm against the step-by-step guide |
+| koto vori gold thakle jakat dite hoy 5 at 7.8 (romanised Bangla) | /bn/guides/zakat-on-gold-explained/ | |
+| সোনার দাম আজ 37 at 9.9 | /bn/gold-price/bdt/ | |
+Research 15 Dec: Google's Malaysia Year in Search 2026 (11 Dec 2026) names no gold or zakat entry in its text (top news: Rahmah cash aid); Malay forms stay as listed in By market. https://blog.google/intl/en-my/products/explore-get-answers/year-in-search-2026-what-malaysians-searched-celebrated-and-asked-ai-this-year/
+Effect on the queues (15 Dec): order kept in both plans (A31 accepted the December focus 15 Dec); demand notes on ten-tola-bar-guide and vori-to-gram.
 
 ## Search Console evidence 14 Dec (latest.json, pulled 13 Dec 23:57Z, 28 days)
 17 clicks, 11,333 impressions. Strongest evidence we have; it outranks every public estimate below. Every query in the top 250 was checked against an owner page:
