@@ -26,7 +26,7 @@ King pattern first (CEO decision 52, task 202612141134-A13): pitches 58 to 65 an
 - Visuals: a stone cell with a scroll unrolling, "½ TON OF GOLD" in the promise on "promise"; ships crossing to a jungle river, an empty mine cart rolling back on "no gold"; a calendar page "29 OCT 1618" falling on "beheaded" (no axe shown).
 - Note: release year differs (1616 RMG and Live Science, 1617 Folger warrant and History Hit): use the Folger warrant date or say "in 1617". Tower term differs (12, 13 or 14 years): say "more than a decade". Keep away from 23.json's El Dorado payoff: this is the deal and its price, not the city legend.
 
-### 60. [king] The conquistador who told his men to take the gold (added 2026-12-15) pattern: king
+### 60. [king] The conquistador who told his men to take the gold (added 2026-12-15) pattern: king DRAFTED reels/drafts/2026-12-16-cortes-take-the-gold.json
 - Format: history (Mexico), king pattern.
 - Hook: Cortés told his men to grab the gold. It sank them.
 - Learns: On the night of 30 June 1520, Hernán Cortés and the Spanish fled the Aztec capital Tenochtitlan in the rain, across causeways whose bridges had been raised. Bernal Díaz, who was there, wrote that Cortés said over 700,000 pesos in gold could not be carried to safety and offered it to any soldier who wanted it, and many loaded themselves with it.
