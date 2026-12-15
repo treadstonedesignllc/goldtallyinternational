@@ -37,7 +37,7 @@ guide("what-moves-the-gold-price", "What affects the price of gold? The main dri
 
 <h2>Local duty, tax and currency</h2>
 <p>Two prices can move in different directions: the world price in dollars, and your local price. Your local price also changes when your currency moves against the dollar, and when your government changes import duty or tax.</p>
-<p>India gives a clear example. The 2024 to 2025 Union Budget cut customs duty on gold from 15% to 6%, effective 24 July 2024, which the World Gold Council called the sharpest cut on record. The Indian price fell 7% after the budget while the world price did not. In May 2026 the duty was raised back to 15%, which lifted the Indian price against the world price. See <a href="/guides/gold-rate-in-mumbai-today/">the gold rate in Mumbai</a> for how this shows in local rates, and <a href="/guides/is-gold-cheaper-in-dubai/">is gold cheaper in Dubai?</a> for how duty changes compare across countries.</p>
+<p>India gives a clear example. The 2024 to 2025 Union Budget cut customs duty on gold from 15% to 6%, effective 24 July 2024, which the World Gold Council called the sharpest cut on record. The Indian price fell 7% after the budget while the world price did not. From 13 May 2026 the duty was raised back to 15%, made up of a 10% basic customs duty and a 5% Agriculture Infrastructure and Development Cess, which lifted the Indian price against the world price. See <a href="/guides/gold-rate-in-mumbai-today/">the gold rate in Mumbai</a> for how this shows in local rates, and <a href="/guides/is-gold-cheaper-in-dubai/">is gold cheaper in Dubai?</a> for how duty changes compare across countries.</p>
 <p>The currency effect alone is simple arithmetic. The table holds our <strong>example</strong> dollar price of {money(g())} per gram fixed and changes only the rupee rate.</p>
 {tbl(["USD to INR", "24K per gram in USD (example)", "24K per gram in INR", "Per 10 g in INR"], _fx_rows, "Example: the same dollar price at three rupee rates")}
 <p>A 4% fall in the rupee raises the local price by about 4% even when the world price does not move. The same applies to the pound, the naira, the lira or any currency not pegged to the dollar. Gulf currencies such as the dirham and the riyal are pegged to the dollar, so their gold prices track the dollar price closely.</p>
@@ -47,7 +47,7 @@ guide("what-moves-the-gold-price", "What affects the price of gold? The main dri
       faqs=[("What is the biggest factor in the price of gold?", "No single factor always dominates. Interest rates and the US dollar have long been the main influences, but central bank buying of more than 1,000 tonnes a year from 2022 to 2024, and 863 tonnes in 2025, made it a major source of demand, according to the World Gold Council."),
             ("Why does gold go up when interest rates fall?", "Gold pays no interest, so lower real interest rates reduce the return given up by holding it. The link is a tendency, and the Banque de France found it broke down after the start of the war in Ukraine."),
             ("Why is gold priced in US dollars?", "The world market trades gold in US dollars per troy ounce, so a weaker dollar makes gold cheaper in other currencies and a stronger dollar makes it dearer."),
-            ("Why did my local gold price rise when the world price did not?", "Your currency may have weakened against the dollar, or your government may have raised duty or tax. India's duty rise to 15% in May 2026 lifted local prices against the world price."),
+            ("Why did my local gold price rise when the world price did not?", "Your currency may have weakened against the dollar, or your government may have raised duty or tax. India's duty rise to 15% on 13 May 2026 lifted local prices against the world price."),
             ("Can anyone predict the gold price?", "No one can reliably predict it. Gold Tally International explains what has moved the price in the past and does not publish forecasts.")],
       tools=[("/gold-market-signal/", "Gold Market Signal"), ("/gold-price/", "Live gold price"), ("/gold-market-report/", "Daily gold market report")],
       keyfigs=[("Central bank buying 2025", "863 t"), ("LBMA average 2025", "US$3,431/oz"), ("Record highs in 2025", "53")],
@@ -57,5 +57,7 @@ guide("what-moves-the-gold-price", "What affects the price of gold? The main dri
                ("World Gold Council: Investment Update, April 2021 (gold returns by real rate level, 2020 performance)", None),
                ("World Gold Council: Investment Update, April 2018 (correlation between gold and the US dollar)", None),
                ("World Gold Council: Gold Focus, 26 July 2024 (Indian gold import duty cut and price reaction)", None),
-               ("Banque de France: How can we account for the increase in the price of gold?, Eco Notepad No. 365, 13 September 2024", None)],
-      updated="2026-12-09", date="2026-12-09")
+               ("Banque de France: How can we account for the increase in the price of gold?, Eco Notepad No. 365, 13 September 2024", None),
+               ("Business Today: India hikes gold, silver import duty to 15% (13 May 2026)", "https://www.businesstoday.in/latest/economy/story/india-hikes-gold-silver-import-duty-to-15-to-curb-imports-but-industry-warns-grey-marketers-may-531170-2026-05-13"),
+               ("Xinhua: India hikes import duty on gold, silver, 13 May 2026", "https://english.news.cn/asiapacific/20260513/1a86f0de8f6e48ab831e6bf605695390/c.html")],
+      updated="2026-12-15", date="2026-12-09")
