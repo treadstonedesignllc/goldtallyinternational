@@ -43,4 +43,4 @@
 - This gold coin weighs more than a tonne (46.json, delivered 2026-12-15 slot 1)
 - The chief who threw his sword on the gold (47.json, delivered 2026-12-15 slot 2)
 - The Statue of Liberty's flame is real gold (48.json, delivered 2026-12-15 slot 3)
-- IN PROGRESS 2026-12-15 slot 4: World Cup winners never keep the gold trophy (49.json)
+- World Cup winners never keep the gold trophy (49.json, delivered 2026-12-15 slot 4)
