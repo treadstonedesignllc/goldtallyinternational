@@ -289,7 +289,7 @@ King pattern first (CEO decision 52, task 202612141134-A13): pitches 58 to 65 an
 - Visuals: two locomotives nosing together; a hammer missing the spike with a comic "thunk" on "hit the tie"; telegraph letters D-O-N-E tapping across a map on "one word".
 - Note: NPS says "carat" for the gold (17.6); write "karat" on screen. Skip the cost of the gold.
 
-### 26. The bank vault that saved 20,000 gold pieces (added 2026-12-12)
+### 26. The bank vault that saved 20,000 gold pieces (added 2026-12-12) MERGED into #46, USED 2026-12-15 slot 7 (52.json)
 - Hook: Rumours said Afghanistan's ancient gold was melted. It was hiding.
 - Learns: In 1978 to 1979 archaeologist Viktor Sarianidi dug six graves at Tillya Tepe, "Hill of Gold", in northern Afghanistan and found more than 20,000 gold objects about 2,000 years old. Around 1989 museum staff secretly moved them into the central bank vault in Kabul.
 - Twist: For years people said the treasure had been taken to Moscow, melted down or sold. When the vault was cracked open in 2003 to 2004, the gold was still there, in the plastic bags used 25 years earlier.
@@ -460,7 +460,7 @@ King pattern first (CEO decision 52, task 202612141134-A13): pitches 58 to 65 an
 - Visuals: a tiny gold square stretching under a hammer to fill the screen on "square metre"; a paper sheet dipped in orange persimmon juice and a cracked egg on "paper"; a temple roof flashing gold sheet by sheet on "200,000".
 - Note: share is "more than 98%" (government) or "more than 99%" (Nipponia): say "almost all". The blotting-paper line comes from one maker only: say "one maker says", name no company or product on screen. The 1 gram to 1 square metre hook is from the government page (opened 13 Dec). Do not mention eating gold (37.json). Do not repeat 09.json's 80 km wire fact. Keep apart from #29 (Kinkaku-ji rebuild): mention the pavilion in one line only.
 
-### 46. The gold that hid for 25 years (added 2026-12-14)
+### 46. The gold that hid for 25 years (added 2026-12-14) USED 2026-12-15 slot 7 (52.json)
 - Format: lost treasure (Asia).
 - Hook: Over 20,000 ancient treasures vanished in a war, then reappeared intact.
 - Learns: In 1978 a Soviet-Afghan team led by Viktor Sarianidi dug into Tillya Tepe in northern Afghanistan and found six nomad graves, a man and five women, holding more than 20,000 objects, many of gold, including hundreds of tiny gold spangles. Then war came, and the "Bactrian Hoard" disappeared.
