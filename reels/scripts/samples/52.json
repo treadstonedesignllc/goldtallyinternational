@@ -1,1 +1,328 @@
-{}
+{
+ "id": "sample-52",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "music": "cinematic",
+ "title": "The gold that hid for 25 years",
+ "lesson": "In 1978 archaeologists excavated six graves at Tillya Tepe, the 'Hill of Gold', in northern Afghanistan and found more than 20,000 objects about 2,000 years old, many of solid gold, including a gold crown that folds for travel. During the war, museum staff hid the treasure in an underground bank vault in Kabul and swore never to reveal where it was. Rumours said it had gone to Moscow, been melted down or been sold. When the safes were opened in 2004, the keys could not be found, so a locksmith cut in with a circular saw: the gold was still in the plastic bags used 25 years earlier, and none of it was damaged.",
+ "surprise": "A treasure everyone thought was lost had been in a Kabul bank vault all along, still in its original plastic bags, kept safe by people who swore never to tell.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "museum",
+   "camera": "punch",
+   "prop": {
+    "type": "foldcrown",
+    "pos": "right"
+   },
+   "title": "20,000 ancient treasures vanished in a war.",
+   "highlight": [
+    "vanished"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Twenty",
+     "s": "whoosh"
+    },
+    {
+     "at": "vanished",
+     "s": "impact"
+    },
+    {
+     "at": "go?",
+     "s": "pop"
+    }
+   ],
+   "say": "Twenty thousand ancient treasures, many of them gold, vanished in a war. Where did they go?"
+  },
+  {
+   "type": "bactria",
+   "mode": "hill",
+   "title": "The Hill of Gold",
+   "year_cue": "1978,",
+   "dig_cue": "dug",
+   "hill_cue": "Hill",
+   "graves_cue": "six",
+   "count_cue": "20,000",
+   "year_label": "1978",
+   "hill_label": "Tillya Tepe: \"Hill of Gold\"",
+   "graves_label": "6 graves",
+   "count_label": "{n}+ objects",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "1978,",
+     "s": "whoosh"
+    },
+    {
+     "at": "dug",
+     "s": "impact"
+    },
+    {
+     "at": "Hill",
+     "s": "ding"
+    },
+    {
+     "at": "six",
+     "s": "pop"
+    },
+    {
+     "at": "20,000",
+     "s": "coin"
+    }
+   ],
+   "say": "In 1978, archaeologists dug into a hill in northern Afghanistan called the Hill of Gold. Inside were six graves, holding more than 20,000 objects."
+  },
+  {
+   "type": "bactria",
+   "mode": "crown",
+   "title": "A crown made to travel",
+   "age_cue": "2,000",
+   "fold_cue": "folds",
+   "travel_cue": "travel.",
+   "age_label": "About 2,000 years old",
+   "fold_label": "It folds up",
+   "travel_label": "Made for travel",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "Many",
+     "s": "whoosh2"
+    },
+    {
+     "at": "2,000",
+     "s": "ding"
+    },
+    {
+     "at": "folds",
+     "s": "whoosh"
+    },
+    {
+     "at": "travel.",
+     "s": "pop"
+    }
+   ],
+   "say": "Many were solid gold, like this crown, about 2,000 years old. It even folds up for travel."
+  },
+  {
+   "type": "bactria",
+   "mode": "hide",
+   "title": "Hidden underground",
+   "war_cue": "war",
+   "vault_cue": "vault",
+   "swore_cue": "swore",
+   "war_label": "War",
+   "vault_label": "Underground bank vault, Kabul",
+   "swore_label": "Sworn never to tell",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "war",
+     "s": "impact"
+    },
+    {
+     "at": "vault",
+     "s": "whoosh"
+    },
+    {
+     "at": "swore",
+     "s": "ding"
+    }
+   ],
+   "say": "Then war came. Museum staff hid the treasure in an underground bank vault in Kabul, and swore never to tell."
+  },
+  {
+   "type": "bactria",
+   "mode": "rumour",
+   "title": "Where did the gold go?",
+   "moscow_cue": "Moscow.",
+   "melted_cue": "melted",
+   "sold_cue": "sold.",
+   "moscow_label": "Moscow?",
+   "melted_label": "Melted?",
+   "sold_label": "Sold?",
+   "years_label": "Years go by",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "shrug"
+   },
+   "sfx": [
+    {
+     "at": "years,",
+     "s": "whoosh2"
+    },
+    {
+     "at": "Moscow.",
+     "s": "pop"
+    },
+    {
+     "at": "melted",
+     "s": "pop"
+    },
+    {
+     "at": "sold.",
+     "s": "pop"
+    }
+   ],
+   "say": "For years, people said it was taken to Moscow. Or melted down. Or sold."
+  },
+  {
+   "type": "bactria",
+   "mode": "saw",
+   "title": "Opening the safes",
+   "riser": true,
+   "year_cue": "2004,",
+   "keys_cue": "keys,",
+   "cut_cue": "cut",
+   "saw_cue": "saw.",
+   "year_label": "2004",
+   "keys_label": "No keys",
+   "saw_label": "A locksmith's circular saw",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "2004,",
+     "s": "whoosh"
+    },
+    {
+     "at": "keys,",
+     "s": "impact"
+    },
+    {
+     "at": "cut",
+     "s": "riser"
+    },
+    {
+     "at": "saw.",
+     "s": "impact"
+    }
+   ],
+   "say": "In 2004, the safes were opened. Nobody could find the keys, so a locksmith cut in with a circular saw."
+  },
+  {
+   "type": "bactria",
+   "mode": "inside",
+   "title": "Still there",
+   "bags_cue": "plastic",
+   "years_cue": "25",
+   "ok_cue": "damaged.",
+   "bags_label": "Same plastic bags",
+   "years_label": "25 years later",
+   "ok_label": "NOT ONE DAMAGED",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "Inside,",
+     "s": "whoosh2"
+    },
+    {
+     "at": "plastic",
+     "s": "pop"
+    },
+    {
+     "at": "25",
+     "s": "ding"
+    },
+    {
+     "at": "damaged.",
+     "s": "coin"
+    }
+   ],
+   "say": "Inside, the gold was still in the plastic bags used 25 years before. Not one piece was damaged."
+  },
+  {
+   "type": "story",
+   "setting": "museum",
+   "prop": {
+    "type": "foldcrown",
+    "pos": "right"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "happy",
+     "pose": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "survived",
+     "s": "pop"
+    },
+    {
+     "at": "promise.",
+     "s": "ding"
+    }
+   ],
+   "say": "The gold survived because a few brave people kept their promise."
+  },
+  {
+   "type": "end",
+   "line": "The gold that hid for 25 years",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "In 1978, archaeologists dug into Tillya Tepe, the \"Hill of Gold\", in northern Afghanistan. Six graves held more than 20,000 objects about 2,000 years old, many of solid gold, including a gold crown that folds up for travel. When war came, museum staff hid the treasure in an underground bank vault in Kabul and swore never to tell. For years, people said it had been taken to Moscow, melted down or sold. In 2004 the safes were opened: nobody could find the keys, so a locksmith cut in with a circular saw. Inside, the gold was still in the plastic bags used 25 years before, and not one piece was damaged. Follow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#history",
+  "#archaeology",
+  "#treasure",
+  "#didyouknow",
+  "#goldfacts"
+ ],
+ "link": "https://www.goldtallyinternational.com/?utm_source=instagram&utm_medium=social&utm_campaign=tally-hill-of-gold",
+ "sources": [
+  "Smithsonian Magazine, Lost & Found (Sept 2008): Tillya Tepe (\"Hill of Gold\"); a Soviet-Afghan team led by Viktor Sarianidi dug in 1978-79 and inventoried \"more than 20,000 individual items\"; in 1989 the treasure was \"secretly removed from the museum and stashed in the bank's underground vault\" at the Central Bank; rumours of Moscow, melting down and the black market; in late April 2004 \"keys to the safe could not be found, a locksmith had been summoned\" and cut in \"with a circular saw\"; none of the objects were damaged; the crown \"conveniently folds for travel\". https://www.smithsonianmag.com/arts-culture/lost-found-7605081/",
+  "National Geographic History, Discoveries: Bactrian gold (2016): Tillya Tepe means \"golden hill\"; Sarianidi began digging in 1978; \"more than 20,000 objects\", \"2,000-year-old\"; in 1988 a select team moved the treasure, \"swearing never to reveal its whereabouts until peace was restored\"; golden folding crown, first century A.D. https://www.nationalgeographic.com/history/world-history-magazine/article/discoveries-bactrian-gold-afghanistan-silk-road",
+  "NEH Humanities, Now You See Them (July/Aug 2008): six tombs, \"20,578 objects interred with a warrior and five women\"; Tillya Tepe means \"Hill of Gold\"; the gold was found intact \"in the plastic bags Sarianidi had used twenty-five years earlier\"; cracking the safes required circular saws. https://www.neh.gov/humanities/2008/julyaugust/feature/now-you-see-them",
+  "The Metropolitan Museum of Art press release (2009), Afghanistan's dazzling national treasures, hidden for 25 years: excavated in 1978, \"a nomadic chieftain and five women\", most objects \"made of solid gold\"; hidden in a bank vault in Kabul by the \"key holders\". https://www.metmuseum.org/press-releases/afghanistans-dazzling-national-treasureshidden-for-25-yearspresented-at-metropolitan-museum-2009-exhibitions",
+  "NPR, 17 Nov 2004, Priceless Afghan treasures recovered: \"The keys had been lost\"; a safe forced open in April 2004. https://www.npr.org/2004/11/17/4174032/interviews-priceless-afghan-treasures-recovered"
+ ]
+}

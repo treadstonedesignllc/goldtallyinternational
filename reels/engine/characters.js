@@ -389,6 +389,25 @@ function probeSvg(id) {
     '<path d="M-130 -150 Q0 -108 130 -150" stroke="#9AA3AE" stroke-width="3" fill="none"/>' +
     '<path d="M0 -150 L0 -214" stroke="#4A5260" stroke-width="6"/><circle cx="0" cy="-218" r="10" fill="#D8DDE3" stroke="#4A5260" stroke-width="4"/>';
 }
+/* ---------- folding gold crown (52.json, Tillya Tepe): a band and five tree-shaped peaks that fold down for travel ---------- */
+function bactPeakSvg(id, tall) {
+  const h = tall ? 150 : 120, s = 'fill="url(#' + id + ')" stroke="#7A5514" stroke-width="4"';
+  let p = '<path d="M-7 0 L-4 ' + (-h) + ' L4 ' + (-h) + ' L7 0Z" ' + s + '/>';
+  const br = [[-.28, -1], [-.5, 1], [-.72, -1], [-.86, 1]];
+  br.forEach(([f, d]) => { const y = h * f; p += '<path d="M0 ' + y.toFixed(0) + ' Q' + (d * 26) + ' ' + (y - 14).toFixed(0) + ' ' + (d * 46) + ' ' + (y - 40).toFixed(0) + '" stroke="#7A5514" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M0 ' + y.toFixed(0) + ' Q' + (d * 26) + ' ' + (y - 14).toFixed(0) + ' ' + (d * 46) + ' ' + (y - 40).toFixed(0) + '" stroke="url(#' + id + ')" stroke-width="5" fill="none" stroke-linecap="round"/>'; });
+  br.forEach(([f, d]) => { const x = d * 46, y = h * f - 40; p += '<path d="M' + x + ' ' + (y - 16) + ' Q' + (x + 12) + ' ' + y + ' ' + x + ' ' + (y + 12) + ' Q' + (x - 12) + ' ' + y + ' ' + x + ' ' + (y - 16) + 'Z" ' + s + '/>'; p += '<line x1="' + (x - d * 10) + '" y1="' + (y + 12) + '" x2="' + (x - d * 10) + '" y2="' + (y + 26) + '" stroke="#7A5514" stroke-width="2"/><circle cx="' + (x - d * 10) + '" cy="' + (y + 31) + '" r="6" ' + s + '/>'; });
+  p += '<circle cx="0" cy="' + (-h - 14) + '" r="18" ' + s + '/><circle cx="0" cy="' + (-h - 14) + '" r="7" fill="#FFF6D2" opacity=".8"/>';
+  return p;
+}
+function bactBandSvg(id) {
+  let b = '<rect x="-236" y="-24" width="472" height="48" rx="12" fill="url(#' + id + ')" stroke="#7A5514" stroke-width="5"/><path d="M-226 -10 L226 -10" stroke="#FFF6D2" stroke-width="4" opacity=".55"/>';
+  for (let k = 0; k < 9; k++) { const x = -200 + k * 50; b += '<circle cx="' + x + '" cy="2" r="13" fill="#E3B54A" stroke="#7A5514" stroke-width="4"/><circle cx="' + x + '" cy="2" r="5" fill="' + (k % 2 ? "#3FA88A" : "#C0392B") + '"/>'; }
+  return b;
+}
+const BACT_PEAKS = [[-184, 0], [-92, 0], [0, 1], [92, 0], [184, 0]];
+function bactCrownSvg(id) {
+  return BACT_PEAKS.map(([x, t]) => '<g transform="translate(' + x + ' -18)">' + bactPeakSvg(id, t) + '</g>').join("") + bactBandSvg(id);
+}
 function propEsc(v) { return String(v).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]); }
 function prop(type, label) {
   const lab = label ? `<text x="200" y="380" text-anchor="middle" font-family="Inter" font-weight="800" font-size="40" fill="#F7F1E3">${label}</text>` : "";
@@ -440,6 +459,7 @@ function prop(type, label) {
     spike: `<defs><radialGradient id="pspkg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".6"/><stop offset="1" stop-color="#FFC93A" stop-opacity="0"/></radialGradient></defs><circle cx="200" cy="200" r="190" fill="url(#pspkg)"/><g transform="translate(200 196) rotate(18) scale(.98)">${goldSpikeSvg("pspk")}</g>`,
     denture: `<defs><linearGradient id="pdg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".45" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><linearGradient id="pdt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFBEE"/><stop offset="1" stop-color="#E2CF9C"/></linearGradient></defs><path d="M80 130 L180 130 L176 270 Q170 320 130 324 Q90 320 84 270Z" fill="url(#pdt)" stroke="#8C7A5A" stroke-width="8"/><path d="M220 130 L320 130 L316 270 Q310 320 270 324 Q230 320 224 270Z" fill="url(#pdt)" stroke="#8C7A5A" stroke-width="8"/><path d="M104 150 Q98 220 110 280 M244 150 Q238 220 250 280" stroke="#FFFFFF" stroke-width="12" fill="none" stroke-linecap="round" opacity=".8"/><rect x="40" y="150" width="320" height="56" rx="22" fill="url(#pdg)" stroke="#8A5E12" stroke-width="9"/><path d="M64 170 L336 170" stroke="#FFF7D6" stroke-width="8" stroke-linecap="round" opacity=".7"/><circle cx="130" cy="178" r="12" fill="#FFF0B8" stroke="#8A5E12" stroke-width="5"/><circle cx="270" cy="178" r="12" fill="#FFF0B8" stroke="#8A5E12" stroke-width="5"/>`,
     pommel: `<defs><linearGradient id="ppm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".45" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><linearGradient id="ppg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF6A6A"/><stop offset=".5" stop-color="#C21E2E"/><stop offset="1" stop-color="#6E0E18"/></linearGradient></defs><path d="M60 290 Q70 110 200 80 Q330 110 340 290Z" fill="url(#ppm)" stroke="#8A5E12" stroke-width="9"/><path d="M110 270 L150 150 L200 270Z M200 270 L250 150 L290 270Z" fill="url(#ppg)" stroke="#8A5E12" stroke-width="5"/><circle cx="200" cy="130" r="20" fill="url(#ppg)" stroke="#8A5E12" stroke-width="4"/><rect x="50" y="288" width="300" height="34" rx="14" fill="url(#ppm)" stroke="#8A5E12" stroke-width="7"/><path d="M120 110 Q160 90 190 92" stroke="#FFF7D6" stroke-width="10" fill="none" stroke-linecap="round" opacity=".7"/>`,
+    foldcrown: `<defs>${hatGrad("pbc")}<radialGradient id="pbcg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".55"/><stop offset="1" stop-color="#FFC93A" stop-opacity="0"/></radialGradient></defs><circle cx="200" cy="220" r="190" fill="url(#pbcg)"/><g transform="translate(200 280) scale(.66)">${bactCrownSvg("pbc")}</g>`,
     probe: `<g transform="translate(200 205) scale(.78)">${probeSvg("ppb")}</g>`,
     torch: `<defs><linearGradient id="ptg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><linearGradient id="ptgr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2F7A68"/><stop offset=".45" stop-color="#6CC2A6"/><stop offset="1" stop-color="#245E50"/></linearGradient><radialGradient id="ptgl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".7"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs><circle cx="200" cy="120" r="150" fill="url(#ptgl)"/>` +
       `<path d="M182 250 L218 250 L212 380 L188 380Z" fill="url(#ptgr)" stroke="#1C4A3E" stroke-width="4"/><path d="M120 214 Q200 244 280 214 L262 262 Q200 280 138 262Z" fill="url(#ptgr)" stroke="#1C4A3E" stroke-width="4"/><rect x="112" y="190" width="176" height="18" rx="7" fill="url(#ptgr)" stroke="#1C4A3E" stroke-width="4"/>` +
