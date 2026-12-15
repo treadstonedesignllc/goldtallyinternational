@@ -8,7 +8,7 @@ Builders and A36: take the highest unused pitch, mark it `USED <date> slot <N>` 
 
 King pattern first (CEO decision 52, task 202612141134-A13): pitches 58 to 65 and 39 are marked `[king]` and `pattern: king` on the title line. Builders for slots 2 and 5 take the highest unused [king] pitch; other slots take the highest unused pitch of any kind. Added 2026-12-15 by A13; every source opened that day.
 
-### 58. [king] The chief who threw his sword on the gold (added 2026-12-15) pattern: king
+### 58. [king] The chief who threw his sword on the gold (added 2026-12-15) pattern: king USED 2026-12-15 slot 2 (47.json)
 - Format: history (ancient Rome), king pattern.
 - Hook: Rome paid 1,000 pounds of gold. Then the scale got heavier.
 - Learns: Around 390 BCE a Gallic army led by Brennus captured Rome. To make them leave, the Romans agreed to pay a ransom of 1,000 pounds of gold. While it was being weighed, the Romans complained that the Gauls were using false, heavier weights.

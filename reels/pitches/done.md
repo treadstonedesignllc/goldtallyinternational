@@ -41,3 +41,4 @@
 - The golden spike was pulled straight back out (44.json, delivered 2026-12-14 slot 6)
 - The volcano that breathes out gold (45.json, delivered 2026-12-14 slot 7)
 - This gold coin weighs more than a tonne (46.json, delivered 2026-12-15 slot 1)
+- IN PROGRESS 2026-12-15 slot 2: The chief who threw his sword on the gold
