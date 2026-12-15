@@ -14,6 +14,7 @@ Read `reels/CHARACTER.md` and the approved template `reels/scripts/samples/07.js
 1. `reels/drafts/READY.md` (checked drafts from the studio). Take the best one.
 2. Otherwise the newest `reels/plan/*.md`: pick a "Gold in 30 seconds" style topic that is a surprising story (not a price, rate, token or market reel) and not in `reels/pitches/done.md`.
 3. Open the sources yourself and confirm every figure. If a fact cannot be confirmed, choose another story.
+4. King pattern (CEO decision 52, 15 to 18 Dec): slots 2 and 5 build a story that fits "Pattern: king" in `ops/data/social-insights.md` (one named, real person with power in a high-stakes deal involving gold, an amount you can picture, a title like "The [person] who ...", a true twist at the end). Prefer a READY draft or a `reels/pitches/backlog.md` pitch that fits; rule 3 still applies. Add `"pattern": "king"` at the top level of that script JSON. Other slots leave "pattern" out. If no fitting story can be verified, build a normal reel and say so in your report.
 
 ## Claim before you build (seven runs share the repo)
 Before writing anything, claim your story and file name so no other run takes them: add a line `- IN PROGRESS <date> slot <N>: <story title>` to `reels/pitches/done.md`, create an empty-ish placeholder `reels/scripts/samples/NN.json` (`{}`) with the next free number, commit and push at once (`git pull --rebase` first; if the push fails, pull, pick again, retry). Never take a story or number already claimed. When the reel is delivered, change the line to the finished title.

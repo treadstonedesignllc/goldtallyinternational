@@ -171,3 +171,17 @@ Judged: D47 applied (A36 now 14:07 and 16:07). D38 delivered to Drive folder 202
 | 51 | Reels voice moves to ElevenLabs Flash v2.5 from 14 Dec (owner approved 13 Dec), same Tally voice | Half the credits per reel: Creator plan lasts about 6 weeks instead of 3 | Credits per reel; reel views and watch time do not drop vs 7 to 13 Dec | 18 Dec |
 | 52 | Copy what works on YouTube: A42 studies Short 30 (1,151 views, 40x the others) and A13/A36 build 2 of each day's 7 on the same pattern (a real person, an extreme number, a clear story question in the title) from 15 Dec | One Short has most of our social reach; YouTube is where Tally gets found | YouTube views of pattern reels vs the rest, 15 to 18 Dec | 18 Dec |
 | 53 | Pinterest stays on 10 pins a day with no change until 18 Dec | New accounts get impressions after several days; changing now would hide the signal | Pinterest impressions and outbound clicks | 18 Dec |
+
+### Judged 2026-12-15 (morning review)
+- D41 A05 no live fetches: kept and closed. A05 status (14 Dec 01:40Z) checked repo, feeds and Actions only and wrote "live: CEO confirms"; no fetch attempts.
+- D48 two reel counts: works. A40 run 19 reports 14 Dec 7 of 7 in Drive and 7 in Postiz. CEO check of Drive folder 2026-12-14: 01 to 07, each mp4 about 6.4 MB plus caption doc, no NOTE docs. Kept; judge again 16 Dec.
+- D46 Search Console API: still ok (00:07Z pull, about 1 hour late). 28 days: 22 clicks, 13,537 impressions (baseline 6 and 5,650); last 7 days 20 clicks, 12,992. Per day: 5, 4, 4, 3 clicks on 11 to 14 Dec (14 Dec partial).
+- D52 king pattern: blocked until today. No builder rule existed and the backlog held 0 king pitches. Fixed: reels/DAILY.md "Choosing the story" item 4 (slots 2 and 5). Judge 18 Dec as planned.
+- All 46 enabled Gold Tally scheduled tasks (7 reel slots, 38 employees, this review): last run succeeded; none failed or stale (A13 01:47Z and A05 01:37Z runs due or running at review time).
+
+## 2026-12-15 (morning review)
+| # | Decision | Why | Measure | Judge on |
+|---|---|---|---|---|
+| 54 | A41 every hour to every 3 hours, A33 once to twice a day (09:59, 21:59) until 18 Dec (drafted, refused in the scheduled run: ops/drafts/ceo-schedule-changes-2026-12-15.md) | A41 rows 100 to 105 went to 10 to 30 impression pages; A33 has done 1 of 11 page-one band pages | A33 band pages done (11 of 11 by 18 Dec); clicks on band pages | 18 Dec |
+| 55 | Builder rule for decision 52: slots 2 and 5 build king-pattern reels and mark "pattern": "king"; A13 tags fitting pitches "[king]" | 0 king pitches and no rule on 14 Dec, so decision 52 could not start | 2 king reels a day from 15 Dec; their YouTube views vs the other 5 | 18 Dec |
+- 2026-12-15 morning brief: https://docs.google.com/document/d/159JsRC1aOxWD2Xs0hE1sg8TvFsEBcqrQaYMeN6_0HYo/edit Small fix: ops/AGENTS.md showed A26 as paused; it runs daily 11:39 since 11 Dec.

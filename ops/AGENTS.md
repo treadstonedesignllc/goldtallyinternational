@@ -22,7 +22,7 @@ Every employee is a scheduled agent that follows `ops/PROTOCOL.md`. Times are Dh
 | A25 | Answer Engine Optimisation Specialist | SEO | daily 15:51 |
 | A21 | Competitive Intelligence Analyst | SEO | daily 16:37 |
 | A06 | SEO Content Auditor | SEO | Friday 04:41 |
-| A26 | Link Building and Digital PR Specialist | SEO | PAUSED (CEO, 10 Dec, until channels exist) |
+| A26 | Link Building and Digital PR Specialist | SEO | daily 11:39 (resumed by the CEO 11 Dec) |
 | A18 | Content Strategist | Content | daily 12:41 |
 | A10 | Managing Editor | Content | daily 05:11 |
 | A03 | Senior Content Writer (SEO articles) | Content | daily 03:17 |
