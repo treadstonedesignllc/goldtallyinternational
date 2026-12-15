@@ -27,7 +27,7 @@ guide("how-to-buy-gold-in-vietnam", "How to buy gold in Vietnam: SJC bars, rings
     ["1 tael (luong, cay)", f"{_t} g", f"{_t / OZT:.4f} oz", money(_g24 * _t)],
     ["10 taels", f"{_t * 10:.0f} g", f"{_t * 10 / OZT:.3f} oz", money(_g24 * _t * 10)],
 ], "Vietnamese gold units in grams and troy ounces with example values")}
-<p>Convert other weights with the <a href="/tools/gold-unit-converter/">gold unit converter</a>, and see <a href="/guides/gold-weight-units-around-the-world/">gold weight units around the world</a> for how the tael differs across Asia. Hong Kong uses a heavier troy tael of 37.429 g; see <a href="/guides/how-to-buy-gold-in-hong-kong/">how to buy gold in Hong Kong</a>. The world price in dollars is on the <a href="/gold-price/usd/">gold price in US dollars</a> page.</p>
+<p>Convert other weights with the <a href="/tools/gold-unit-converter/">gold unit converter</a>, and see <a href="/guides/gold-weight-units-around-the-world/">gold weight units around the world</a> for how the tael differs across Asia. Hong Kong's gold tael is slightly lighter, 37.429 g, or 71 mg less than a Vietnamese tael; see <a href="/guides/how-to-buy-gold-in-hong-kong/">how to buy gold in Hong Kong</a>. The world price in dollars is on the <a href="/gold-price/usd/">gold price in US dollars</a> page.</p>
 
 <h2>The rules since October 2025</h2>
 <p>From 2012, Decree 24/2012/ND-CP made SJC, a state owned company, the only maker of gold bars for investment. Decree 232/2025/ND-CP, signed on 26 August 2025 and in force from 10 October 2025, ended the state monopoly on gold bar production and on importing raw gold for it. The State Bank of Vietnam now licenses gold bar production. A company needs a gold bar trading licence and charter capital of at least VND 1,000 billion, and a commercial bank needs at least VND 50,000 billion.</p>
@@ -59,7 +59,7 @@ guide("how-to-buy-gold-in-vietnam", "How to buy gold in Vietnam: SJC bars, rings
             ("Is there tax on buying gold in Vietnam?", "VAT on gold uses the direct method, on the selling price minus the purchase price, under Decree 181/2025/ND-CP. A 0.1% personal income tax on each transfer of gold bars applies from 1 July 2026, with thresholds set by decree.")],
       tools=[("/tools/gold-unit-converter/", "Gold Unit Converter"), ("/gold-price/usd/", "Gold price in US dollars"), ("/my-gold/", "My Gold Vault")],
       keyfigs=[("1 tael (luong)", "37.5 g"), ("1 chi", "3.75 g"), ("Bank transfer from", "VND 20 million a day")],
-      howto=_vn_steps, date="2026-12-11", cat="howto",
+      howto=_vn_steps, date="2026-12-11", updated="2026-12-15", cat="howto",
       sources=[("LuatVietnam: Decree 232/2025/ND-CP amending Decree 24/2012/ND-CP on gold trading", "https://english.luatvietnam.vn/decree-no-232-2025-nd-cp-dated-august-26-2025-of-the-government-amending-and-supplementing-a-number-of-articles-of-the-governments-decree-no-24-20-409841-doc1.html"),
                ("Government of Viet Nam news portal: Viet Nam ends state monopoly on gold bar production", "https://en.baochinhphu.vn/viet-nam-ends-state-monopoly-on-gold-bar-production-111250827103547476.htm"),
                ("LuatVietnam: Decree 181/2025/ND-CP detailing the Law on Value Added Tax", "https://english.luatvietnam.vn/thue/decree-181-2025-nd-cp-detailing-the-law-on-value-added-tax-404357-d1.html"),
