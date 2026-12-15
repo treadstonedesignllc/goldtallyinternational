@@ -11,6 +11,13 @@ Owner: A39, Reels Editor. Since 10 December (drafts only) every draft in reels/d
 - Use the currency symbol, not "Tk ", as a number prefix: the prefix with a space wraps onto its own line.
 - Past rates (BAJUS history) are dated in the label and the voice ("on 9 December") so a later change never makes the reel wrong.
 
+## Drafts, checked 2026-12-15T14:30Z
+
+| draft | H | S | St | C | A | total | status | notes |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-16-cortes-take-the-gold | 9 | 9 | 9 | 8 | 9 | 8.8 | READY (king) | passes check.py. Opened historians.org (Díaz ch. 128), PBS Conquistadors and HISTORY after a search. Confirmed: 30 June 1520 at night, rain, bridges raised, portable bridge, over 700,000 pesos in the hall, Cortés gave it to any soldier, many loaded themselves, four chalchihuites that paid for food and healing, more than 600 Spanish killed, "many no doubt weighed down", several thousand Tlaxcalans "probably" lost. Fixed: number label "as Díaz recorded" (the figure is Cortés's, in Díaz), "probably thousands of their allies", payoff "sank many" (was "sank them"), Tally thinking not happy after the deaths. Clarity 8: scenes 4, 7, 8 about 8 s, builder splits per A37. |
+| 2026-12-16-king-john-lost-treasure | 8 | 7 | 8 | 9 | 9 | 8.2 | READY (king) | passes check.py. A36 could not open the sources; A39 opened History Today, History Hit, Artnet and Wikipedia after a search. Confirmed: October 1216, Wendover "the ground was opened in the midst of the waves", wagons, carts and pack horses with treasures, Matilda crown hedged ("maybe" kept), Newark 18 October, no gold or jewels found. Fixed: "For over 800 years, people have searched ... Nothing" (searches are modern; 2016 dig found minor artefacts) now "It's been over 800 years. Searchers have tried again and again. No gold. No jewels. No crown."; label "Years since it vanished"; sources rewritten with quotes. Surprise 7: the twist (king dead days later) is weaker than the hook. |
+
 ## Drafts, checked 2026-12-14T14:30Z
 
 | draft | H | S | St | C | A | total | status | notes |

@@ -13,14 +13,31 @@
    "setting": "temple",
    "camera": "punch",
    "title": "Cortés told his soldiers: take all the gold you want.",
-   "highlight": ["take", "gold"],
+   "highlight": [
+    "take",
+    "gold"
+   ],
    "characters": [
-    {"who": "tally", "pos": "right", "expr": "surprised", "pose": "point"}
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
    ],
    "sfx": [
-    {"at": "Hernán", "s": "whoosh"},
-    {"at": "take", "s": "impact"},
-    {"at": "gold", "s": "coin"}
+    {
+     "at": "Hernán",
+     "s": "whoosh"
+    },
+    {
+     "at": "take",
+     "s": "impact"
+    },
+    {
+     "at": "gold",
+     "s": "coin"
+    }
    ],
    "visual_note": "Hook: a torch-lit stone hall at night, piles of gold bars and gold objects glowing on the left; Tally at pos right, pointing at the pile. On 'take' the camera punches in and a few bars slide off the pile toward the viewer. Hook kept in short phrases so the captions never cover Tally.",
    "say": "Hernán Cortés once told his soldiers: take all the gold you want."
@@ -29,12 +46,26 @@
    "type": "story",
    "setting": "temple",
    "characters": [
-    {"who": "tally", "pos": "center", "expr": "thinking", "pose": "think", "emote": "question"}
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
    ],
-   "bubble": {"who": "tally"},
+   "bubble": {
+    "who": "tally"
+   },
    "sfx": [
-    {"at": "Free", "s": "pop"},
-    {"at": "home?", "s": "whoosh2"}
+    {
+     "at": "Free",
+     "s": "pop"
+    },
+    {
+     "at": "home?",
+     "s": "whoosh2"
+    }
    ],
    "say": "Free gold? So why did so many never make it home?"
   },
@@ -42,13 +73,28 @@
    "type": "statement",
    "kicker": "Tenochtitlan, June 1520",
    "text": "The Aztec capital, ringed by water.",
-   "highlight": ["water."],
+   "highlight": [
+    "water."
+   ],
    "source": "PBS, Conquistadors; HISTORY, This Day in History, 30 June",
-   "with": {"who": "tally", "expr": "worried", "pose": "explain"},
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "explain"
+   },
    "sfx": [
-    {"at": "1520.", "s": "pop"},
-    {"at": "trapped", "s": "impact"},
-    {"at": "lake.", "s": "whoosh"}
+    {
+     "at": "1520.",
+     "s": "pop"
+    },
+    {
+     "at": "trapped",
+     "s": "impact"
+    },
+    {
+     "at": "lake.",
+     "s": "whoosh"
+    }
    ],
    "visual_note": "New visual: a top-down map of an island city in a lake, linked to the shore by thin causeways. On 'trapped' a small cluster of Spanish banners in the centre is circled; on 'lake' the water ripples outward.",
    "say": "It's June 1520. Cortés and his army are trapped in the Aztec capital, a city in a lake."
@@ -57,30 +103,56 @@
    "type": "statement",
    "kicker": "The escape plan",
    "text": "At night, in the rain, across the water.",
-   "highlight": ["night,", "rain,"],
+   "highlight": [
+    "night,",
+    "rain,"
+   ],
    "source": "Bernal Díaz, True History, ch. 128; Cortés, Second Letter",
-   "with": {"who": "tally", "expr": "worried", "pose": "explain"},
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "explain"
+   },
    "sfx": [
-    {"at": "night,", "s": "whoosh"},
-    {"at": "rain,", "s": "pop"},
-    {"at": "gone,", "s": "impact"}
+    {
+     "at": "night,",
+     "s": "whoosh"
+    },
+    {
+     "at": "rain,",
+     "s": "pop"
+    },
+    {
+     "at": "gone,",
+     "s": "impact"
+    }
    ],
    "visual_note": "New visual: one long causeway at night with rain streaks; on 'gone' a gap opens in the road where a bridge lifts away, dark water below. A small wooden bridge carried by tiny figures appears on 'own'.",
    "say": "The plan: run at night, in the rain, across the water. But the bridges were gone, so they carried their own."
   },
   {
    "type": "number",
-   "label": "Gold left in one hall, said Bernal Díaz",
+   "label": "Gold in one hall, as Díaz recorded",
    "value": 700000,
    "prefix": "Over ",
    "suffix": " pesos",
    "sub": "too heavy to carry it all",
    "cue": "seven",
    "sub_after": true,
-   "with": {"who": "tally", "expr": "surprised", "pose": "point"},
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
    "sfx": [
-    {"at": "seven", "s": "impact"},
-    {"at": "heavy", "s": "coin"}
+    {
+     "at": "seven",
+     "s": "impact"
+    },
+    {
+     "at": "heavy",
+     "s": "coin"
+    }
    ],
    "say": "And one hall held over seven hundred thousand pesos in gold. Far too heavy to carry."
   },
@@ -88,13 +160,28 @@
    "type": "statement",
    "kicker": "Cortés's offer",
    "text": "Take it, or lose it.",
-   "highlight": ["Take"],
+   "highlight": [
+    "Take"
+   ],
    "source": "Bernal Díaz, True History, ch. 128",
-   "with": {"who": "tally", "expr": "thinking", "pose": "shrug"},
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "shrug"
+   },
    "sfx": [
-    {"at": "anyone", "s": "pop"},
-    {"at": "stuffed", "s": "coin"},
-    {"at": "ran.", "s": "whoosh"}
+    {
+     "at": "anyone",
+     "s": "pop"
+    },
+    {
+     "at": "stuffed",
+     "s": "coin"
+    },
+    {
+     "at": "ran.",
+     "s": "whoosh"
+    }
    ],
    "visual_note": "New visual: soldiers' packs and belts swell as gold bars drop into them one by one on 'stuffed', each with a coin clink; on 'ran' the packed figures turn and run off right, visibly sagging.",
    "say": "So Cortés gave it to anyone who wanted it. Many stuffed their packs with gold. Then they ran."
@@ -103,29 +190,60 @@
    "type": "statement",
    "kicker": "The twist",
    "text": "The gold dragged them down.",
-   "highlight": ["down."],
+   "highlight": [
+    "down."
+   ],
    "riser": true,
    "source": "PBS, Conquistadors: The Fall of the Aztecs",
-   "with": {"who": "tally", "expr": "sad", "pose": "explain"},
+   "with": {
+    "who": "tally",
+    "expr": "sad",
+    "pose": "explain"
+   },
    "sfx": [
-    {"at": "twist.", "s": "whoosh2"},
-    {"at": "canals.", "s": "impact"},
-    {"at": "600", "s": "impact"}
+    {
+     "at": "twist.",
+     "s": "whoosh2"
+    },
+    {
+     "at": "canals.",
+     "s": "impact"
+    },
+    {
+     "at": "600",
+     "s": "impact"
+    }
    ],
    "visual_note": "New visual: a pack heavy with gold slips off the broken causeway and sinks slowly through dark water, gold glinting as it goes down; on '600' the number fades in over the water. No people, blood or bodies on screen; nobody is cheered.",
-   "say": "Here's the twist. Their gold dragged many down into the canals. More than 600 Spanish soldiers died that night, and thousands of their allies."
+   "say": "Here's the twist. Their gold dragged many down into the canals. More than 600 Spanish soldiers died that night, and probably thousands of their allies."
   },
   {
    "type": "statement",
    "kicker": "Bernal Díaz",
    "text": "He took four small green stones.",
-   "highlight": ["four", "green"],
+   "highlight": [
+    "four",
+    "green"
+   ],
    "source": "Bernal Díaz, True History, ch. 128",
-   "with": {"who": "tally", "expr": "happy", "pose": "point"},
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "point"
+   },
    "sfx": [
-    {"at": "four", "s": "ding"},
-    {"at": "survived,", "s": "pop"},
-    {"at": "food", "s": "coin"}
+    {
+     "at": "four",
+     "s": "ding"
+    },
+    {
+     "at": "survived,",
+     "s": "pop"
+    },
+    {
+     "at": "food",
+     "s": "coin"
+    }
    ],
    "visual_note": "New visual: an open hand holding four small green stones, light and easy; on 'survived' a quill writes on a page that fills with lines of text.",
    "say": "One soldier, Bernal Díaz, took just four small green stones. He survived, traded them for food and care, and wrote it all down."
@@ -134,16 +252,32 @@
    "type": "end",
    "line": "Free gold can cost everything",
    "cta": "Follow Tally for a new gold story every day",
-   "with": {"who": "tally", "expr": "happy", "pose": "wave"},
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
    "sfx": [
-    {"at": "saved", "s": "ding"},
-    {"at": "golden.", "s": "coin"}
+    {
+     "at": "saved",
+     "s": "ding"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
    ],
-   "say": "The gold they grabbed sank them. The stones he chose saved him. I'm Tally. Stay curious, and stay golden."
+   "say": "The gold they grabbed sank many. The stones he chose saved him. I'm Tally. Stay curious, and stay golden."
   }
  ],
  "caption": "Hernán Cortés once told his soldiers to take all the gold they wanted.\n\nOn the night of 30 June 1520, Cortés and his army fled Tenochtitlan, the Aztec capital built in a lake, in the rain, along causeways whose bridges had been raised. Bernal Díaz, who was there, wrote that more than 700,000 pesos in gold could not be carried away, so Cortés gave it to any soldier who wanted it. Many loaded themselves with it.\n\nMore than 600 Spanish soldiers were killed that night, many weighed down by the gold they carried, and several thousand of their Tlaxcalan allies were probably lost too.\n\nDíaz took only four small green stones. He survived, and they paid for his food and the healing of his wounds.\n\nFollow for a new gold story every day.",
- "hashtags": ["#gold", "#history", "#aztec", "#mexico", "#conquistadors"],
+ "hashtags": [
+  "#gold",
+  "#history",
+  "#aztec",
+  "#mexico",
+  "#conquistadors"
+ ],
  "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-cortes-take-the-gold",
  "sources": [
   "Bernal Díaz del Castillo, True History of the Conquest of New Spain, ch. 128, via American Historical Association: 'over seven hundred thousand pesos in gold'; Cortés: 'it cannot be weighed nor placed in safety. I now give it up to any of the soldiers who care to take it'; 'many of the soldiers ... loaded themselves with it'; 'somewhat dark and cloudy and rainy'; 'the bridges had been raised'; a portable bridge of 'very strong beams and planks'; Díaz took 'four chalchihuites' (green stones); 'the price of them served me well in healing my wounds and getting me food'. https://www.historians.org/resource/la-noche-triste-the-night-of-sorrows/",
@@ -152,5 +286,5 @@
   "Hernán Cortés, Second Letter to Charles V, via American Historical Association: 'I determined to quit the city that night'; the bridges 'now broken up'; 'the bridge I carried'. https://www.historians.org/resource/cortes-on-la-noche-triste-or-the-night-of-sorrows/",
   "Smithsonian Magazine, 14 Jan 2020: a 4.4 pound gold bar found 16 feet under a Mexico City street in 1981 was 'probably dropped in a canal by Spanish invaders as they retreated' on 30 June 1520 (background only, not used in the script). https://www.smithsonianmag.com/smart-news/gold-bar-once-belonged-aztec-emperor-moctezuma-180973959/"
  ],
- "notes": "Draft by A36, 2026-12-15, from backlog pitch 60 (king pattern). Pitch 59 (Raleigh) left for today's slot 5 king build. All five sources opened 2026-12-15. The 700,000 pesos figure and the offer to soldiers come from Díaz only (Cortés's own letter omits them): the number card is labelled 'said Bernal Díaz'. Death toll: PBS 'more than 600' (some estimates over 1,000; Cortés's own estimate was far lower), so the line says 'more than 600'. 'Weighed down by gold' is PBS's 'many no doubt': the voice says 'that gold dragged them down', not that all died of it; A39 may soften to 'many were dragged down by their gold'. Díaz took four stones (pitch said 'a few'). No blood, bodies or cheering on screen. Hook title 10 words, hook voice 12 words, Tally at pos right."
+ "notes": "Draft by A36, 2026-12-15, from backlog pitch 60 (king pattern). Pitch 59 (Raleigh) left for today's slot 5 king build. All five sources opened 2026-12-15. The 700,000 pesos figure and the offer to soldiers come from Díaz only (Cortés's own letter omits them): the number card is labelled 'said Bernal Díaz'. Death toll: PBS 'more than 600' (some estimates over 1,000; Cortés's own estimate was far lower), so the line says 'more than 600'. 'Weighed down by gold' is PBS's 'many no doubt': the voice says 'that gold dragged them down', not that all died of it; A39 may soften to 'many were dragged down by their gold'. Díaz took four stones (pitch said 'a few'). No blood, bodies or cheering on screen. Hook title 10 words, hook voice 12 words, Tally at pos right. A39 2026-12-15 14:30Z: opened historians.org (Díaz ch. 128), PBS and HISTORY (30 June 1520, at night). The 700,000 pesos is Cortés's figure as Díaz recorded it, so the number label now says 'as Díaz recorded'. Twist now 'probably thousands of their allies' (PBS 'probably lost'). Payoff 'sank them' now 'sank many' (PBS 'many no doubt'). Díaz scene Tally 'thinking', not 'happy', after the death toll. Builder: split scenes 4, 7 and 8 (about 8 s each) at the sentence, per A37."
 }

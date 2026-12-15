@@ -13,14 +13,31 @@
    "setting": "vault",
    "camera": "punch",
    "title": "A king lost his treasure to the tide.",
-   "highlight": ["treasure", "tide."],
+   "highlight": [
+    "treasure",
+    "tide."
+   ],
    "characters": [
-    {"who": "tally", "pos": "right", "expr": "surprised", "pose": "point"}
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
    ],
    "sfx": [
-    {"at": "King", "s": "whoosh"},
-    {"at": "mud,", "s": "impact"},
-    {"at": "nobody", "s": "pop"}
+    {
+     "at": "King",
+     "s": "whoosh"
+    },
+    {
+     "at": "mud,",
+     "s": "impact"
+    },
+    {
+     "at": "nobody",
+     "s": "pop"
+    }
    ],
    "visual_note": "Hook: a royal treasure chest of gold coins, cups and a crown glowing on the left; on 'mud' the chest sinks into brown mud with a wet glug and the camera punches in. Tally at pos right, pointing. Hook kept in short phrases so the captions never cover Tally.",
    "say": "King John of England lost his treasure in the mud, and nobody has found it."
@@ -29,12 +46,26 @@
    "type": "story",
    "setting": "vault",
    "characters": [
-    {"who": "tally", "pos": "center", "expr": "thinking", "pose": "think", "emote": "question"}
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
    ],
-   "bubble": {"who": "tally"},
+   "bubble": {
+    "who": "tally"
+   },
    "sfx": [
-    {"at": "lose", "s": "pop"},
-    {"at": "treasure?", "s": "whoosh2"}
+    {
+     "at": "lose",
+     "s": "pop"
+    },
+    {
+     "at": "treasure?",
+     "s": "whoosh2"
+    }
    ],
    "say": "So how does a king lose a whole treasure?"
   },
@@ -42,13 +73,28 @@
    "type": "statement",
    "kicker": "England, October 1216",
    "text": "Across the Wash, a marshy bay.",
-   "highlight": ["Wash,"],
+   "highlight": [
+    "Wash,"
+   ],
    "source": "History Today, King John's Lost Treasure",
-   "with": {"who": "tally", "expr": "worried", "pose": "explain"},
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "explain"
+   },
    "sfx": [
-    {"at": "1216.", "s": "pop"},
-    {"at": "wagons", "s": "whoosh"},
-    {"at": "coast.", "s": "pop"}
+    {
+     "at": "1216.",
+     "s": "pop"
+    },
+    {
+     "at": "wagons",
+     "s": "whoosh"
+    },
+    {
+     "at": "coast.",
+     "s": "pop"
+    }
    ],
    "visual_note": "New visual: a simple map of England's east coast with the Wash as a square bite out of the coastline; a line of tiny wagons and packhorses crawls across the wet sand of the bay on 'wagons'.",
    "say": "It's October 1216. John's wagons are crossing the Wash, a marshy bay on England's east coast."
@@ -57,12 +103,24 @@
    "type": "statement",
    "kicker": "The tide",
    "text": "Then the water came in.",
-   "highlight": ["water"],
+   "highlight": [
+    "water"
+   ],
    "source": "History Hit, How Did King John Lose the Crown Jewels?",
-   "with": {"who": "tally", "expr": "worried", "pose": "explain"},
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "explain"
+   },
    "sfx": [
-    {"at": "sand,", "s": "whoosh"},
-    {"at": "waves", "s": "whoosh2"}
+    {
+     "at": "sand,",
+     "s": "whoosh"
+    },
+    {
+     "at": "waves",
+     "s": "whoosh2"
+    }
    ],
    "visual_note": "New visual: low wet sand with shallow channels; on 'waves' the tide creeps in from the right edge and surrounds the wagon line.",
    "say": "Out on the soft sand, the waves start coming in."
@@ -71,13 +129,28 @@
    "type": "statement",
    "kicker": "Roger of Wendover, chronicler",
    "text": "The ground opened and swallowed it.",
-   "highlight": ["swallowed"],
+   "highlight": [
+    "swallowed"
+   ],
    "source": "Roger of Wendover, via History Today",
-   "with": {"who": "tally", "expr": "surprised", "pose": "point"},
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
    "sfx": [
-    {"at": "opened", "s": "impact"},
-    {"at": "swallowed", "s": "whoosh"},
-    {"at": "all.", "s": "coin"}
+    {
+     "at": "opened",
+     "s": "impact"
+    },
+    {
+     "at": "swallowed",
+     "s": "whoosh"
+    },
+    {
+     "at": "all.",
+     "s": "coin"
+    }
    ],
    "visual_note": "New visual: on 'opened' the sand cracks into a swirling mud pool; on 'swallowed' a wagon, a cart and a packhorse silhouette slide down into it, a few gold coins glinting as they vanish. No people shown sinking, no distress.",
    "say": "A chronicler wrote that the ground opened among the waves. It swallowed the wagons, carts and packhorses, treasure and all."
@@ -86,12 +159,24 @@
    "type": "statement",
    "kicker": "What was inside?",
    "text": "Maybe his grandmother's crown.",
-   "highlight": ["crown."],
+   "highlight": [
+    "crown."
+   ],
    "source": "History Today; Artnet News, The Hunt",
-   "with": {"who": "tally", "expr": "thinking", "pose": "shrug"},
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "shrug"
+   },
    "sfx": [
-    {"at": "crown", "s": "ding"},
-    {"at": "Matilda.", "s": "pop"}
+    {
+     "at": "crown",
+     "s": "ding"
+    },
+    {
+     "at": "Matilda.",
+     "s": "pop"
+    }
    ],
    "visual_note": "New visual: a gold crown with a '?' over it tumbles slowly through brown swirling water on 'crown'; a small label 'Empress Matilda' fades in on 'Matilda'.",
    "say": "What was in it? Maybe a crown that had belonged to his grandmother, Empress Matilda."
@@ -100,54 +185,96 @@
    "type": "statement",
    "kicker": "The twist",
    "text": "Days later, the king was dead.",
-   "highlight": ["dead."],
+   "highlight": [
+    "dead."
+   ],
    "riser": true,
    "source": "History Today; History Hit",
-   "with": {"who": "tally", "expr": "sad", "pose": "explain"},
+   "with": {
+    "who": "tally",
+    "expr": "sad",
+    "pose": "explain"
+   },
    "sfx": [
-    {"at": "twist.", "s": "whoosh2"},
-    {"at": "dead,", "s": "impact"},
-    {"at": "again.", "s": "pop"}
+    {
+     "at": "twist.",
+     "s": "whoosh2"
+    },
+    {
+     "at": "dead,",
+     "s": "impact"
+    },
+    {
+     "at": "again.",
+     "s": "pop"
+    }
    ],
    "visual_note": "New visual: an empty royal chair with a candle that flickers out on 'dead'; a date tag '18 October 1216, Newark' slides in. No body shown.",
    "say": "Here's the twist. Days later, John was dead, and he never saw his treasure again."
   },
   {
    "type": "number",
-   "label": "Years of searching",
+   "label": "Years since it vanished",
    "value": 800,
    "prefix": "Over ",
    "suffix": " years",
    "sub": "no gold, no jewels found",
    "cue": "800",
    "sub_after": true,
-   "with": {"who": "tally", "expr": "surprised", "pose": "point"},
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
    "sfx": [
-    {"at": "800", "s": "impact"},
-    {"at": "Nothing.", "s": "pop"}
+    {
+     "at": "800",
+     "s": "impact"
+    },
+    {
+     "at": "crown.",
+     "s": "pop"
+    }
    ],
-   "visual_note": "Behind the number: an empty marsh at low tide with a metal detector sweeping and a '?' rising on 'Nothing'.",
-   "say": "For over 800 years, people have searched that marsh. No gold. No jewels. Nothing."
+   "visual_note": "Behind the number: an empty marsh at low tide with a metal detector sweeping and a '?' rising on 'crown'.",
+   "say": "It's been over 800 years. Searchers have tried again and again. No gold. No jewels. No crown."
   },
   {
    "type": "end",
    "line": "The tide kept a king's treasure",
    "cta": "Follow Tally for a new gold story every day",
-   "with": {"who": "tally", "expr": "happy", "pose": "wave"},
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
    "sfx": [
-    {"at": "lost.", "s": "ding"},
-    {"at": "golden.", "s": "coin"}
+    {
+     "at": "lost.",
+     "s": "ding"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
    ],
    "say": "Nobody even knows what was really lost. I'm Tally. Stay curious, and stay golden."
   }
  ],
- "caption": "King John of England lost his treasure in the mud, and nobody has found it.\n\nIn October 1216 his baggage train crossed the Wash, a marshy estuary on England's east coast. The chronicler Roger of Wendover wrote that the ground opened among the waves and swallowed the wagons, carts and packhorses with their treasures. It may have included a crown that had belonged to his grandmother, Empress Matilda.\n\nJohn died days later, at Newark on 18 October 1216. More than 800 years of searching have found no gold or jewels, and historians still do not know what was really lost.\n\nFollow for a new gold story every day.",
- "hashtags": ["#gold", "#history", "#kingjohn", "#england", "#losttreasure"],
+ "caption": "King John of England lost his treasure in the mud, and nobody has found it.\n\nIn October 1216 his baggage train crossed the Wash, a marshy estuary on England's east coast. The chronicler Roger of Wendover wrote that the ground opened among the waves and swallowed the wagons, carts and packhorses with their treasures. It may have included a crown that had belonged to his grandmother, Empress Matilda.\n\nJohn died days later, at Newark on 18 October 1216. In more than 800 years, searches have found no gold or jewels, and historians still do not know what was really lost.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#history",
+  "#kingjohn",
+  "#england",
+  "#losttreasure"
+ ],
  "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-king-john-lost-treasure",
  "sources": [
-  "History Today, Missing Pieces: King John's Lost Treasure (per A13 pitch 61, opened 2026-12-15): October 1216 crossing of the Wash; Roger of Wendover: the ground opened among the waves and swallowed wagons, carts and packhorses with their treasures; contents unclear, may have included Empress Matilda's crown. https://www.historytoday.com/archive/missing-pieces/king-johns-lost-treasure",
-  "History Hit, How Did King John Lose the Crown Jewels? (per A13 pitch 61, opened 2026-12-15): crossing dated 12 October; John died at Newark on 18 October 1216. https://www.historyhit.com/?p=972",
-  "Artnet News, The Hunt: An English King's Jewels, Washed Away by a Rogue Tide (per A13 pitch 61, opened 2026-12-15): searches over the centuries, including digs in 2016 and 2024, found no gold or jewels; contents unclear. https://news.artnet.com/art-world/the-hunt-king-john-lost-crown-jewels-2456022"
+  "History Today, Missing Pieces: King John's Lost Treasure (opened by A39 2026-12-15): 'In October 1216 King John met with disaster in the Wash'; Roger of Wendover: 'the ground was opened in the midst of the waves', lost 'all his wagons, carts, and pack horses with the treasures'; Matilda's crown 'vanishes from the documentary record' at around this time (hedged); 'On the night of 18 October, he died' at Newark; 'no gold or jewels have been found'. https://www.historytoday.com/archive/missing-pieces/king-johns-lost-treasure",
+  "History Hit, How Did King John Lose the Crown Jewels? (opened by A39 2026-12-15): crossing 12 October 1216, 'an estuary in the East of England'; John 'misjudged the tide'; died 'at Newark castle on 18 October'; 'No trace of what was lost in the Wash was ever found.' https://www.historyhit.com/?p=972",
+  "Artnet News, The Hunt (11 Jul 2024, opened by A39 2026-12-15): 'a treacherous, marshy estuary'; a crown of 'the King's grandmother Empress Maud' (Matilda) likely in the convoy (circumstantial); 'exactly what it contains is unclear'; 'the trove of treasures remains lost'. https://news.artnet.com/art-world/the-hunt-king-john-lost-crown-jewels-2456022",
+  "Wikipedia, Lost jewels of John, King of England (background): Matilda's crown 'could have been the crown cited as having gone missing'; 'The actual contents of the purportedly lost treasure are highly disputed'; 'never been recovered after numerous failed archeological searches'. https://en.wikipedia.org/wiki/Lost_jewels_of_John,_King_of_England"
  ],
- "notes": "Draft by A36, 2026-12-15 (16:07 Dhaka run), from backlog pitch 61 (king pattern). SOURCES NOT RE-OPENED BY A36: the web fetch tool refused all three URLs this run (permission prompt unanswered in an unattended run); web search confirmed the three pages exist with these titles but shows no text. Every fact is limited to what A13's pitch says the sources state (A13 opened them 2026-12-15). A39 and the builder must open the sources and confirm: October 1216 (History Hit 12 Oct, History Today only 'October 1216', so the voice says October 1216), Wendover's 'ground opened among the waves' wording, Empress Matilda's crown as 'maybe', death at Newark on 18 October, and 'over 800 years' with nothing found. 'Crown jewels' avoided in the voice (contents unclear). Digs in 2016 and 2024 kept out of the voice. No people shown sinking. Hook title 8 words, hook voice 15 words, Tally at pos right."
+ "notes": "Draft by A36, 2026-12-15 (16:07 Dhaka run), from backlog pitch 61 (king pattern). SOURCES NOT RE-OPENED BY A36: the web fetch tool refused all three URLs this run (permission prompt unanswered in an unattended run); web search confirmed the three pages exist with these titles but shows no text. Every fact is limited to what A13's pitch says the sources state (A13 opened them 2026-12-15). A39 and the builder must open the sources and confirm: October 1216 (History Hit 12 Oct, History Today only 'October 1216', so the voice says October 1216), Wendover's 'ground opened among the waves' wording, Empress Matilda's crown as 'maybe', death at Newark on 18 October, and 'over 800 years' with nothing found. 'Crown jewels' avoided in the voice (contents unclear). Digs in 2016 and 2024 kept out of the voice. No people shown sinking. Hook title 8 words, hook voice 15 words, Tally at pos right. A39 2026-12-15 14:30Z: all three sources opened and every fact confirmed (October 1216; Wendover 'ground was opened in the midst of the waves'; Matilda crown hedged, 'maybe' kept; Newark 18 October in HT and HH; no gold or jewels found). Scene 8 reworded: 'For over 800 years, people have searched' implied eight centuries of searching (digs are modern) and 'Nothing' overstated (2016 dig found minor artefacts); now 'It's been over 800 years. Searchers have tried again and again. No gold. No jewels. No crown.' Label 'Years since it vanished'."
 }

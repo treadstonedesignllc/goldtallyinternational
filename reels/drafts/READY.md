@@ -4,6 +4,9 @@ A39 adds each checked draft here: file, score, one-line summary. Builders take t
 
 ## Ready
 
+- `2026-12-16-cortes-take-the-gold.json`, 8.8/10, king: Cortés gave his fleeing soldiers over 700,000 pesos of gold; it dragged many down on the Noche Triste, while Bernal Díaz took four green stones and lived. Split scenes 4, 7, 8 per the storyboard.
+- `2026-12-16-king-john-lost-treasure.json`, 8.2/10, king: in October 1216 the Wash swallowed King John's baggage and treasure, maybe his grandmother's crown; he died days later and nothing has been found in over 800 years.
+
 ## Used
 
 - USED `2026-12-15-worlds-biggest-coin.json`, 8.6/10: built as 46.json, 2026-12-15 slot 1. Builder re-opened Guinness, Australian Geographic, CoinWeek and PR Newswire; scene 8 reworded to 'Legally, it's money ... will likely never be spent' (Guinness: 'will likely never actually circulate as money').
