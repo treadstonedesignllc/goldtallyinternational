@@ -65,6 +65,17 @@ guide("gold-price-history-explained", "Gold Price History: Key Prices From 1971 
 <p>Once the price was free to move, it rose fast. The Royal Mint records that gold topped $800 an ounce in January 1980. Reports in the Christian Science Monitor at the time date the first $800 price to Thursday 17 January 1980, after news of fighting in Afghanistan, and the peak to Monday 21 January 1980, when gold reached $852 on European markets and was fixed in London that afternoon at $850. The price then spent much of the next two decades well below that level. The Royal Mint gives annual averages of $278.98 in 1999, $279.11 in 2000 and $271.04 in 2001, about a third of the 1980 high in nominal terms.</p>
 <p>The Royal Mint then traces the climb that followed: back over $300 in 2002, over $400 in 2004, $600 in 2006, well over $900 in 2009 and above $1,200 in 2010.</p>
 
+<h2>What was the average gold price each year from 2021 to 2025?</h2>
+<p>The yearly average gold price rose from $1,799 per troy ounce in 2021 to $3,431.5 in 2025, according to the World Gold Council's full year Gold Demand Trends reports. Each figure below is the annual average of the LBMA Gold Price PM in US dollars per troy ounce, as published by the World Gold Council, read on the report named in the row. The per gram column divides that figure by 31.1035 grams; it is the price of pure 24 karat gold, before any dealer premium, making charge or tax.</p>
+{tbl(["Year", "Average (USD per troy ounce)", "Average (USD per gram, 24K)", "Change on the year before", "Source and date"], [
+    ["2021", "$1,799", "$57.84", "About 2% higher than 2020, as stated", "WGC Gold Demand Trends Full Year 2021, 28 January 2022"],
+    ["2022", "$1,800.09", "$57.87", "+0.1%, our calculation from the two figures", "WGC Gold Demand Trends Full Year 2023, 31 January 2024 (the Full Year 2022 report, 31 January 2023, gives $1,800)"],
+    ["2023", "$1,940.54", "$62.39", "8% higher than 2022, as stated", "WGC Gold Demand Trends Full Year 2023, 31 January 2024"],
+    ["2024", "$2,386.2", "$76.72", "+23%, as stated", "WGC Gold Demand Trends Full Year 2024, 5 February 2025"],
+    ["2025", "$3,431.5", "$110.33", "+44%, as stated", "WGC Gold Demand Trends Full Year 2025, 29 January 2026"],
+], "Yearly average gold price 2021 to 2025, LBMA Gold Price PM, World Gold Council")}
+<p>Each of 2022, 2023, 2024 and 2025 set a new record annual average at the time it was reported. 2021 and 2022 were almost level: the 2022 average was only about one dollar above 2021, even though the price moved widely inside both years. From 2023 the averages climbed faster, and the 2025 average was nearly twice the 2021 one. Earlier full year reports for 2019 and 2020 state quarterly averages and year end prices but no annual average, so those years are not in this table. For the price per gram in your own currency and karat today, see the <a href="/gold-price/usd/">gold price in US dollars</a> page and the other currency pages it links.</p>
+
 <h2>2025: the record year</h2>
 <p>The World Gold Council's Gold Demand Trends report for full year 2025, published on 29 January 2026, gives the clearest recent figures:</p>
 {tbl(["Measure (2025)", "Figure", "Change or comparison"], [
@@ -91,14 +102,19 @@ guide("gold-price-history-explained", "Gold Price History: Key Prices From 1971 
       faqs=[("What was the price of gold in 1971?", "$35 per troy ounce, the official price at which the United States exchanged dollars for gold, until President Nixon closed the gold window on 15 August 1971."),
             ("What was the highest gold price in 1980?", "$850 per troy ounce, the London afternoon fix on 21 January 1980, after gold traded as high as $852 on European markets that day. It first reached $800 on 17 January 1980."),
             ("What was the average gold price in 2025?", "$3,431.5 per troy ounce, according to the World Gold Council's full year 2025 report using the LBMA PM price. It was the highest annual average on record, up 44% on 2024."),
+            ("What was the average gold price in 2023?", "$1,940.54 per troy ounce, about $62.39 per gram, according to the World Gold Council's full year 2023 report using the LBMA PM price. It was a record annual average at the time, 8% higher than 2022."),
             ("How many record highs did gold set in 2025?", "53. The World Gold Council reports that the LBMA PM gold price set 53 new all time highs during 2025."),
             ("Does gold price history predict future prices?", "No. Past prices show what happened under past conditions. They do not tell you what the price will do next, and this page makes no forecast.")],
       tools=[("/gold-price/usd/", "Gold Price in USD"), ("/tools/gold-value-calculator/", "Gold Value Calculator")],
       keyfigs=[("Fixed price to 1971", "$35 per oz"), ("21 January 1980", "$850"), ("2025 average", "$3,431.5")],
-      date="2026-12-13",
+      date="2026-12-13", updated="2026-12-15",
       sources=[("Federal Reserve History: Nixon Ends Convertibility of U.S. Dollars to Gold", "https://www.federalreservehistory.org/essays/gold_convertibility_ends"),
                ("US Department of State, Office of the Historian: Nixon and the End of the Bretton Woods System, 1971 to 1973", "https://history.state.gov/milestones/1969-1976/nixon-shock"),
                ("World Gold Council: Gold Demand Trends, Full Year 2025 (29 January 2026)", "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-full-year-2025"),
+               ("World Gold Council: Gold Demand Trends, Full Year 2024 (5 February 2025)", "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-full-year-2024"),
+               ("World Gold Council: Gold Demand Trends, Full Year 2023 (31 January 2024)", "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-full-year-2023"),
+               ("World Gold Council: Gold Demand Trends, Full Year 2022 (31 January 2023)", "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-full-year-2022"),
+               ("World Gold Council: Gold Demand Trends, Full Year 2021 (28 January 2022)", "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-full-year-2021"),
                ("The Royal Mint: Past performance of gold", "https://www.royalmint.com/gold-price/past-performance-of-gold/"),
                ("Christian Science Monitor: Gold hits $800 an ounce on news of Afghan clash (18 January 1980)", "https://csmonitor.com/layout/set/amphtml/1980/0118/011815.html"),
                ("Christian Science Monitor: Gold hits $852 in Europe, $1,000 in futures sales (22 January 1980)", "https://m.csmonitor.com/1980/0122/012214.html")])
