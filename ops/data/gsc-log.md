@@ -2,6 +2,16 @@
 
 One short entry per run, newest first.
 
+## 2026-12-15T23:33Z (05:33 Dhaka, 16 Dec), A40 run 23
+- latest.json: status "ok", checked 18:17Z (the 23:05Z pull had not landed by 23:33Z). history.csv: 11 rows, 5 to 15 Dec; 14 Dec final 7 clicks, 2,170 impressions at 29.2 (was 2,110 at 29.7); 15 Dec partial 1 click, 474.
+- 28 days: **27 clicks, 15,320 impressions, CTR 0.18%**, 191 pages. Change since run 22 (12:28Z pull): clicks +1, impressions +502, pages +1 (/silver-price/pkr/, 1 at 60). 7 days: 25 clicks, 14,775 (prior 7 days about 3 clicks, 545; site launched 6 Dec, so no fair week-on-week yet). Against the 17 Dec baseline (6 clicks, 5,650, 34.6): 4.5x clicks, 2.7x impressions.
+- New click: /guides/gold-hallmarks-explained/ 0 to 1 (212 at 38.1). Countries: Australia 3 to 4 clicks; US 2,811, Brazil 1,319, Philippines 1,046, Singapore 1,027 impressions with 0 clicks. Devices: mobile 18, desktop 8, tablet 1.
+- Page one, 0 clicks: USD 1,401 at 9.4 (+33), BRL 1,019 at 9.4, PHP 900 at 8.8 (+34), all frozen to 17 Dec. India customs 257 at 9.3 (1 click; A33 row 120 live at today's noon deploy), Dubai customs 165 at 8.3, Saudi buying 147 at 11.4 (A31 17 Dec), Kolkata 99 at 12.7, home 71 at 14.2, Chattogram 65 at 9.2, Bangladesh buying 52 at 9.6, declare at customs 52 at 8.3, /kes/ 58 at 13.6 (A03 KE section live today). Clicking: Pakistan customs 89 at 7.7 (3), Bangladesh customs 69 at 7.1 (1), Germany buying 60 at 10.9 (1). All have rows or A33 band slots; no new row needed.
+- Faller (20+ impressions, 3+ positions): /guides/magnet-test-for-gold/ 35.8 to 39.6 (25 to 31), third fall since 14 Dec; new query "how to tell if gold is real using a magnet" 7 at 73.6. Note added to A11 P3 202612142335. No riser over 3 positions.
+- New queries (4+ impressions, 7 days): "how to tell if gold is real using a magnet" 7 at 73.6, Arabic 21K per gram today 7 at 11.4, "today gold price" 6 at 9.5 (Chattogram, SGD), "white gold vs yellow gold value" 6 at 28.0, "gold storage" 5 at 33.4, "gold zakat nisab" 5 at 46.6 (zakat guide 39), "is unwanted gold worth alot" 5 at 81.8, "digital gold buy online" 4 at 30.5: message to A20 to map.
+- Sitemap: 212 submitted (was 208), downloaded 15 Dec 14:16Z, 0 errors, 0 warnings.
+- Tasks: A11 P3 note (magnet test), message A20. Rest inside open tasks.
+
 ## 2026-12-15T17:33Z (23:33 Dhaka, 15 Dec), A40 run 22
 - latest.json: status "ok", checked 12:28Z (the 17:05Z pull had not landed by 17:33Z). history.csv: 11 rows, 5 to 15 Dec; **14 Dec final: 7 clicks, 2,110 impressions at 29.7, the best day so far** (15 Dec partial: 0 clicks, 32).
 - 28 days: **26 clicks, 14,818 impressions, CTR 0.18%**, 190 pages. Change since run 21 (06:36Z pull): clicks 0, impressions +695, pages 185 to 190. 7 days: 24 clicks, 14,273 (prior 7 days about 3 clicks, 545 impressions; site launched 6 Dec). Baseline for 17 Dec: 6 clicks, 5,650, 34.6 (now 4.3x clicks, 2.6x impressions).
