@@ -195,3 +195,34 @@ Notes:
 - /my-gold/ grew to 105 KB gzip with A29's server-rendered explainer (was 96); within budget, LCP unchanged.
 - Images (A14): 105 guide photos, 108 800 px copies (3 kept for replaced photos), none missing, none over 100 KB. 3 originals over 100 KB (largest how-to-buy-gold-in-the-usa 148 KB), loaded only by 2x desktops.
 - Live: CEO confirms.
+
+## 2026-12-16T04:20Z (build of 216 pages)
+
+| Page | FCP ms | LCP ms | CLS | Requests | KB raw | KB gzip | Largest image | Render-blocking | LCP element |
+|---|---|---|---|---|---|---|---|---|---|
+| / | 728 | 768 | 0.011 | 8 | 263 | 88 | logo.webp 20 KB | none | p.h2-today-n |
+| /my-gold/ | 748 | 752 | 0 | 9 | 319 | 105 | logo.webp 20 KB | none | p.lede |
+| /gold-market-signal/ | 756 | 756 | 0.016 | 8 | 265 | 89 | logo.webp 20 KB | none | p.sx-lede |
+| /gold-price/ | 724 | 724 | 0 | 7 | 239 | 81 | logo.webp 20 KB | none | p.lede |
+| /gold-price/bdt/ | 780 | 780 | 0 | 7 | 244 | 80 | logo.webp 20 KB | none | p.lede |
+| /gold-price/22k/ | 768 | 768 | 0 | 7 | 235 | 80 | logo.webp 20 KB | none | p.lede |
+| /guides/ | 796 | 796 | 0 | 7 | 289 | 85 | logo.webp 20 KB | none | p.lede |
+| /guides/gold-facts-and-figures/ | 740 | 1336 | 0 | 8 | 269 | 114 | 800 px photo 36 KB | none | img |
+| /tools/ | 724 | 724 | 0 | 7 | 221 | 74 | logo.webp 20 KB | none | p.lede |
+| /gold-market-report/ | 740 | 740 | 0 | 7 | 215 | 74 | logo.webp 20 KB | none | p.lede |
+| /gold-price/usd/ (click focus) | 744 | 744 | 0 | 7 | 252 | 84 | logo.webp 20 KB | none | p.lede |
+| /gold-price/brl/ (click focus) | 732 | 732 | 0 | 7 | 239 | 79 | logo.webp 20 KB | none | p.lede |
+| /gold-price/php/ (click focus) | 728 | 740 | 0 | 7 | 247 | 83 | logo.webp 20 KB | none | p.lede |
+| /gold-price/kes/ (new Kenya section, A03) | 720 | 720 | 0 | 7 | 243 | 80 | logo.webp 20 KB | none | h1 |
+| /hi/gold-price/inr/ (new Hindi page, A12) | 884 | 884 | 0 | 7 | 245 | 80 | logo.webp 20 KB | none | p.lede |
+| /guides/why-does-gold-turn-skin-green/ (new, no photo yet) | 736 | 740 | 0 | 7 | 233 | 79 | logo.webp 20 KB | none | h1 |
+| /guides/how-to-pay-tax-on-selling-gold-in-india/ (row 125) | 744 | 1060 | 0.005 | 8 | 246 | 89 | 800 px photo under 20 KB | none | img |
+| /guides/how-to-buy-gold-in-singapore/ (A02 sources) | 748 | 1204 | 0 | 8 | 258 | 103 | 800 px photo 23 KB | none | img |
+| /silver-price/ | 752 | 752 | 0 | 7 | 231 | 78 | logo.webp 20 KB | none | p.lede |
+
+Notes:
+- All 19 pages within budget; no regression, no code change this run. Both 14 Dec layout fixes hold (homepage fallback CLS 0.011, guides 0 to 0.005).
+- Hindi page first paint 884 ms, about 100 ms above the English price pages (Devanagari text painted with the system fallback font); same weight and requests, well inside budget.
+- Kenya section (A03) added about 4 KB raw to /kes/, CLS 0.
+- Images (A14): 110 800 px copies, none over 100 KB. 3 of the 1200 px originals over 100 KB (largest how-to-buy-gold-in-the-usa 149 KB), loaded only by 2x desktops. 2 guides have no photo (skin green, BAJUS history). Largest /og/ preview 49 KB.
+- Live: CEO confirms.
