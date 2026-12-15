@@ -196,7 +196,7 @@ Notes:
 - Images (A14): 105 guide photos, 108 800 px copies (3 kept for replaced photos), none missing, none over 100 KB. 3 originals over 100 KB (largest how-to-buy-gold-in-the-usa 148 KB), loaded only by 2x desktops.
 - Live: CEO confirms.
 
-## 2026-12-16T04:20Z (build of 216 pages)
+## 2026-12-15T22:12Z (build of 216 pages)
 
 | Page | FCP ms | LCP ms | CLS | Requests | KB raw | KB gzip | Largest image | Render-blocking | LCP element |
 |---|---|---|---|---|---|---|---|---|---|
