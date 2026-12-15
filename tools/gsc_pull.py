@@ -4,7 +4,8 @@ Runs in GitHub Actions every 6 hours (.github/workflows/search-console.yml). Key
 with Workload Identity Federation and acts as gsc-reader@gold-tally-search-console.iam.gserviceaccount.com
 (a Restricted Search Console user). No key exists anywhere. Read-only scope.
 Writes:
-  ops/data/gsc/latest.json   everything from the latest pull (totals by day, top queries, pages, countries, devices, sitemaps)
+  ops/data/gsc/latest.json   everything from the latest pull (totals by day, top queries, pages, countries, devices, sitemaps,
+                             queries shown with 2+ of our URLs, top 8 queries for each of the top 40 pages)
   ops/data/gsc/history.csv   one row per day: date, clicks, impressions, ctr, position (kept forever)
 """
 import csv, datetime as dt, json, os, sys
@@ -55,6 +56,21 @@ try:
     devices = query(today - dt.timedelta(days=28), today, ["device"], 5)
     sm = s.get(f"{base}/sitemaps", timeout=60)
     sitemaps = sm.json().get("sitemap", []) if sm.status_code == 200 else [{"error": sm.status_code}]
+    # Query by page (A31, 15 Dec): which of our URLs Google shows for each query, so cannibalisation
+    # and owner-page decisions rest on data. Optional: a failure here never spoils the main pull.
+    shared, page_q = [], {}
+    try:
+        qp = query(today - dt.timedelta(days=28), today, ["query", "page"], 25000)
+        pages_per_q = {}
+        for r in qp:
+            pages_per_q.setdefault(r["query"], []).append(r)
+        multi = [rs for rs in pages_per_q.values() if len(rs) > 1]
+        multi.sort(key=lambda rs: -sum(r["impressions"] for r in rs))
+        shared = [r for rs in multi for r in sorted(rs, key=lambda r: -r["impressions"])][:400]
+        for pg in [p["page"] for p in p28[:40]]:
+            page_q[pg] = sorted([r for r in qp if r["page"] == pg], key=lambda r: -r["impressions"])[:8]
+    except SystemExit as e:
+        shared = [{"error": str(e)[:200]}]
 except SystemExit as e:
     write_latest({"status": "error", "checked_at": now.strftime("%Y-%m-%dT%H:%MZ"), "error": str(e)})
     print(e); sys.exit(0)
@@ -69,7 +85,8 @@ write_latest({
     "totals_last_28_days": total([d for d in by_day if d["date"] >= (today - dt.timedelta(days=28)).isoformat()]),
     "totals_last_7_days": total([d for d in by_day if d["date"] >= (today - dt.timedelta(days=7)).isoformat()]),
     "by_day": by_day, "top_queries_28d": q28, "queries_7d": q7, "queries_prev_7d": q7prev,
-    "top_pages_28d": p28, "countries_28d": countries, "devices_28d": devices, "sitemaps": sitemaps,
+    "top_pages_28d": p28,
+    "shared_queries_28d": shared, "page_top_queries_28d": page_q, "countries_28d": countries, "devices_28d": devices, "sitemaps": sitemaps,
 })
 
 hist = OUT / "history.csv"
