@@ -12,6 +12,31 @@ def _ch_inr(n):
     return ",".join(parts) + "," + tail
 
 
+def _ch_ibja():
+    """Latest IBJA national benchmark per gram and per sovereign (A33, 15 Dec), from local-rates.json via national_rate("inr"); empty without a dated rate."""
+    from content_prices import national_rate
+    e, when = national_rate("inr")
+    g = (e or {}).get("gold", {})
+    if not e or "22" not in g or "24" not in g:
+        return ""
+    src = e.get("source_url", "")
+    cite = f' (<a href="{src}" rel="noopener" target="_blank">source</a>)' if src else ""
+    return (f'<p><strong>Latest national benchmark: the India Bullion and Jewellers Association (IBJA) rate on {when} was ₹{_ch_inr(g["22"])} per gram for 22K, '
+            f'₹{_ch_inr(g["22"] * 8)} per sovereign of 8 g, and ₹{_ch_inr(g["24"])} per gram for 24K</strong>{cite}. '
+            'IBJA rates exclude 3% GST and making charges. Chennai shops quote the Madras association rate, which follows the national market but can sit above or below IBJA on the day.</p>')
+
+
+def _ch_faq_rate():
+    from content_prices import national_rate
+    e, when = national_rate("inr")
+    g = (e or {}).get("gold", {})
+    extra = ""
+    if e and "22" in g:
+        extra = f" The IBJA national benchmark on {when} was ₹{_ch_inr(g['22'])} per gram for 22K, or ₹{_ch_inr(g['22'] * 8)} per sovereign, before GST and making charges."
+    return ("Chennai uses the rate announced twice a day by The Jewellers and Diamond Traders' Association, Madras. On 7 December 2026, 22K gold was ₹11,995 per gram, or ₹95,960 per sovereign, before making charges and GST."
+            + extra + " Check the live card on this page for a current figure.")
+
+
 _ch_days = [("1 December 2026", 11670, 12731, 170), ("2 December 2026", 11615, 12671, 170), ("3 December 2026", 11900, 12982, 180),
             ("4 December 2026", 11655, 12715, 175), ("5 December 2026", 12100, 13200, 175), ("6 December 2026", 12100, 13200, 175),
             ("7 December 2026", 11995, 13085, 175)]
@@ -28,6 +53,7 @@ guide("gold-rate-in-chennai-today", "Gold rate in Chennai today: per sovereign a
       "Gold rate in Chennai today: recent 22K rates per gram and per 8 g sovereign, how the twice daily rate is set, GST, making charges and T. Nagar shopping.",
       "tola", 8, live("INR", "Chennai") + featured("gold-rate-in-chennai-today") + f'''
 <p><strong>In Chennai, 22K gold is quoted per gram and per sovereign, and one sovereign is 8 grams. On 7 December 2026 the Chennai rate for 22K gold was ₹11,995 per gram, or ₹95,960 per sovereign, before making charges and 3% GST.</strong> The rate is announced twice a day, so a quote from the morning can differ from the one you are given in the afternoon.</p>
+{_ch_ibja()}
 
 <h2>Recent gold rates in Chennai</h2>
 <p>The table shows the closing Chennai rate for each day from 1 to 7 December 2026, as listed by LiveChennai and matched against DT Next's daily reports. The sovereign column is the gram rate multiplied by 8. Silver is per gram.</p>
@@ -66,11 +92,12 @@ guide("gold-rate-in-chennai-today", "Gold rate in Chennai today: per sovereign a
 <li><strong>Buy back.</strong> Ask what the shop deducts when it buys back or exchanges its own jewellery. Our guide to <a href="/guides/how-to-get-the-best-price-selling-gold-jewellery/">getting the best price for gold jewellery</a> helps you compare offers.</li>
 </ul>
 <p>For the national picture, including import duty, read <a href="/guides/how-to-buy-gold-in-india/">how to buy gold in India</a>. Buyers in Kerala use the same 8 gram unit, called a pavan; see our page on the <a href="/guides/gold-rate-in-kerala-today/">gold rate in Kerala</a>. Tax rates change, so confirm current GST and duty with the Central Board of Indirect Taxes and Customs.</p>''',
-      faqs=[("What is the gold rate in Chennai today?", "Chennai uses the rate announced twice a day by The Jewellers and Diamond Traders' Association, Madras. On 7 December 2026, 22K gold was ₹11,995 per gram, or ₹95,960 per sovereign, before making charges and GST."),
+      faqs=[("What is the gold rate in Chennai today?", _ch_faq_rate()),
+            ("What is the 1 sovereign gold rate in Chennai?", "One sovereign is 8 g, so the sovereign rate is the 22K rate per gram multiplied by 8. At ₹11,995 per gram on 7 December 2026, one sovereign of 22K was ₹95,960 before making charges and 3% GST. A half sovereign (4 g) was ₹47,980."),
             ("How many grams is one sovereign of gold?", "One sovereign is 8 grams of gold in Tamil Nadu. The British sovereign coin weighs 7.98 grams of 22 carat gold."),
             ("What time is the Chennai gold rate announced?", "The association says it announces rates twice a day, at 9:30 am and 3:30 pm Indian time. The afternoon rate can be higher or lower than the morning rate."),
             ("Is GST charged on making charges in Chennai?", "Yes. GST of 3% is charged on the full value of gold jewellery, including the making charge, according to the GST Council's guidance."),
             ("What was the highest gold rate in Chennai in 2026?", "DT Next reported ₹1,34,400 per sovereign for 22K gold on 29 January 2026, after a record of ₹1,22,640 the day before.")],
       tools=[("/gold-price/inr/", "Gold price in India"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator"), ("/tools/gold-unit-converter/", "Gold Unit Converter")],
       keyfigs=[("22K, 7 Dec 2026", "₹95,960 per sovereign"), ("1 sovereign", "8 g"), ("GST on gold", "3%")],
-      date="2026-12-08")
+      date="2026-12-08", updated="2026-12-15")

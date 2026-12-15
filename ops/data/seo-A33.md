@@ -139,3 +139,12 @@ Next: task 202612131134 rest: 2026-12-09 report (dated query 7.8), Bangladesh VA
 - Build (213 pages), check and calculator tests pass.
 
 Next: band rest: price alert guide (20 at 7.4), India buying guide, Sharjah, Chennai; Germany read 21 Dec; KES lede after A03's KE section.
+
+## 2026-12-15T16:10Z (fourteenth run)
+- Inbox: A40 P1 202612150535 (India customs first, then band), A09 messages on the 10% vs 15% duty question (0653, 0958). Checked page_top_queries_28d (12:28Z pull): only the customs guide has query rows; none of the five pages appears in shared_queries_28d.
+- /guides/bringing-gold-to-india-from-abroad/ (242 at 9.4, 1 click), row 120: the page said passenger duty is 10% while news and three of our pages say 15%. Evidence: Notification 15/2026-Customs text (TaxGuru copy, opened) replaces 5% with 10% at serial 194 (eligible passenger gold, bars, coins and ornaments); Mumbai Customs Zone III import guidelines (opened, updated 14 Dec 2026) say passengers bring gold under 45/2025 "read with" 15/2026 and 16/2026; 16/2026 is the AIDC notification (5% per Mundhra Consulting and Gulf News; its CBIC PDF was refused, robots blocked thetaxcorp). Action: new H2 "Is the duty on passenger gold 10% or 15%?" with a charge table, lede "10% plus a 5% cess where charged, budget for up to 15%", 15% column on the IBJA duty table, FAQs for the four searched questions (2026 rules, ornaments limit, tourist limit, Singapore). Title and description untouched.
+- Band: price alert (row 121, phone alert H2 and FAQ), India buying guide (row 122, "Where can I buy gold in India?" table and first FAQ; "men" corrected to "other passengers"), Sharjah (row 123, dated DGJG rate block and today FAQ instead of 9 Dec figures only), Chennai (row 124, dated IBJA per gram and per sovereign, sovereign FAQ).
+- Expected effect: the customs guide now answers the rate question every top result disagrees on, with both notifications named; the two "today" city pages show a dated current rate in the first screen. Measure 22 Dec.
+- Build (215 pages), check and calculator tests pass.
+
+Next: band rest is frozen (KES after A03 19 Dec, Abu Dhabi and Germany 22 Dec); measure rows 2, 3, 33 on 17 Dec, 86 and 111 to 124 from 21 Dec; open Notification 16/2026 text when reachable.

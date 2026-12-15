@@ -36,6 +36,9 @@ guide("how-to-set-a-gold-price-alert", "How to set a gold price alert, step by s
 ], "How our gold price alerts work")}
 <p>You can also tick a box to receive a short weekly summary of prices, a chart and new guides. We never send predictions, tips or messages telling you to buy or sell, and every email has a one click unsubscribe link.</p>
 
+<h2>Can I get a gold price alert on my phone?</h2>
+<p>Yes. Our alerts arrive by email, so with email notifications turned on, the alert appears on your phone like any other message. There is no app to install and nothing to keep open. Brokers and trading apps also send push notifications, but those watch the instrument they trade, such as gold futures or an ETF, not the price of physical gold per gram in your currency. Our alerts are sent by email only, not by text message or chat apps.</p>
+
 <h2>Converting your target to 24K per gram</h2>
 <p>Many buyers think in tola, bhori, 10 grams, ounces or 22K. Convert the figure before you type it in: divide by the number of grams, then divide by the purity. For 22K, the purity is 91.67%. The table uses our <strong>example</strong> price of {money(g())} per gram of 24K and a target 3% below it, to show the method.</p>
 {tbl(["Your target is for", "Example target", "Divide by", "Target to enter, 24K per gram"], _rows, "Example: converting a gold price target to 24K per gram")}
@@ -56,7 +59,8 @@ guide("how-to-set-a-gold-price-alert", "How to set a gold price alert, step by s
             ("How often will I get an alert email?", "Once. When 24K gold crosses your target, we send one email and the alert ends. You can set a new one at any time."),
             ("Can I set an alert for 22K gold or a tola?", "Our alerts watch the 24K price per gram. Convert your target first: divide a tola price by 11.6638, then divide a 22K figure by 0.9167."),
             ("Why is the alert price lower than my jeweller's price?", "The alert uses the spot price before tax, premium and making charges. Shop prices add these costs, so they are higher."),
+            ("Can I get a gold price alert on my phone?", "Yes. The alert is an email, so it shows on your phone when email notifications are on. No app is needed. Alerts are sent by email only, not by text message or chat apps."),
             ("How do I stop gold price emails?", "Every email has a one click unsubscribe link. The price alert also ends on its own once it has been sent.")],
       tools=[("/alerts/", "Gold price alerts"), ("/gold-price/", "Live gold price"), ("/tools/gold-unit-converter/", "Unit Converter")],
       keyfigs=[("Price watched", "24K per gram"), ("Checked", "About every 30 min"), ("Emails per alert", "One")],
-      howto=_al_steps, date="2026-12-09", cat="howto")
+      howto=_al_steps, date="2026-12-09", updated="2026-12-15", cat="howto")

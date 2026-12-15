@@ -4,10 +4,37 @@ _sh_rows = [[d + (" 2026"), f"AED {a:,.2f}", f"AED {b:,.2f}", f"AED {b * 11.6638
 _hi = max(x[1] for x in _sh_hist)
 _lo = min(x[1] for x in _sh_hist)
 
+def _sh_latest():
+    """Latest Dubai Jewellery Group rates per gram (A33, 15 Dec), from local-rates.json via national_rate("aed"); empty without a dated rate."""
+    from content_prices import national_rate
+    e, when = national_rate("aed")
+    g = (e or {}).get("gold", {})
+    if not e or "24" not in g or "22" not in g:
+        return ""
+    src = e.get("source_url", "")
+    cite = f' (<a href="{src}" rel="noopener" target="_blank">source</a>)' if src else ""
+    rows = [[f"{k}K", f"AED {g[k]:,.2f}", f"AED {g[k] * 11.6638:,.0f}"] for k in ("24", "22", "21", "18") if k in g]
+    return (f'<p><strong>Latest UAE rate: on {when} the Dubai Jewellery Group rate used by shops across the UAE, Sharjah included, was AED {g["24"]:,.2f} per gram for 24K and AED {g["22"]:,.2f} for 22K</strong>{cite}, before making charges and 5% VAT.</p>'
+            + tbl(["Karat", "Per gram", "Per tola (11.6638 g)"], rows, f"Gold rate in Sharjah and the UAE on {when}, before VAT and making charges")
+            + '<p class="sm">Per tola figures are our calculation. Rates change during the day; the live card above follows the world price.</p>')
+
+
+def _sh_faq_today():
+    from content_prices import national_rate
+    e, when = national_rate("aed")
+    g = (e or {}).get("gold", {})
+    if not e or "22" not in g or "24" not in g:
+        return "Sharjah shops use the UAE daily rates. On 9 December 2026 Goodreturns listed AED 454.00 per gram for 24K and AED 420.50 for 22K, before making charges and VAT. Check the live card on this page for a current figure."
+    return (f"Sharjah shops use the same daily rates as the rest of the UAE. On {when} the Dubai Jewellery Group rate was AED {g['24']:,.2f} per gram for 24K and AED {g['22']:,.2f} for 22K"
+            + (f", AED {g['21']:,.2f} for 21K and AED {g['18']:,.2f} for 18K" if '21' in g and '18' in g else "")
+            + ", before making charges and 5% VAT. Check the live card on this page for a current figure.")
+
+
 guide("gold-rate-in-sharjah-today", "Gold rate in Sharjah today: Central Souk and VAT", "Gold rate in Sharjah",
       "Gold rate in Sharjah today: ten days of 24K and 22K rates per gram, the Central Souk and other gold markets, and how making charges and 5% VAT are added.",
       "dubai", 8, live("AED", "Sharjah") + featured("gold-rate-in-sharjah-today") + f'''
 <p><strong>Gold in Sharjah is sold at the same daily per gram rates used across the UAE, which follow the world gold price and the dirham's peg to the US dollar. On 9 December 2026, Goodreturns listed AED 454.00 per gram for 24K, AED 420.50 for 22K and AED 345.50 for 18K in Sharjah, the same figures it listed for Abu Dhabi.</strong> Shops add a making charge, and 5% VAT applies to the full price of jewellery.</p>
+{_sh_latest()}
 
 <h2>Gold rates in Sharjah over ten days</h2>
 <p>The table is a dated record of rates per gram before making charges and VAT, with the 22K rate also shown per tola of 11.6638 g. It is not today's rate.</p>
@@ -37,11 +64,12 @@ guide("gold-rate-in-sharjah-today", "Gold rate in Sharjah today: Central Souk an
 <li>Ask about buy back and exchange deductions. Our guide on <a href="/guides/how-to-sell-gold-safely/">selling gold safely</a> explains what to expect.</li>
 </ul>
 <p>Visitors can claim back VAT on eligible purchases through the UAE Tourist Refund Scheme at participating shops, validating the purchase when they leave the country. A processing fee is deducted, and the rules are set by the Federal Tax Authority, so check them before you travel. If you are taking gold home, check your country's customs allowance with the <a href="/tools/dubai-vs-home-gold-price/">Dubai vs home calculator</a>. For the neighbouring emirates, see the <a href="/guides/gold-rate-in-abu-dhabi-today/">gold rate in Abu Dhabi</a> and <a href="/guides/how-to-buy-gold-in-dubai/">how to buy gold in Dubai</a>.</p>''',
-      faqs=[("Is gold cheaper in Sharjah than in Dubai?", "The gold rate per gram is the same across the UAE, because shops use the same daily rates. Any difference in price comes from making charges and offers, which vary by shop."),
+      faqs=[("What is the gold rate in Sharjah today?", _sh_faq_today()),
+            ("Is gold cheaper in Sharjah than in Dubai?", "The gold rate per gram is the same across the UAE, because shops use the same daily rates. Any difference in price comes from making charges and offers, which vary by shop."),
             ("What was the 22K gold rate in Sharjah on 9 December 2026?", "AED 420.50 per gram, before making charges and 5% VAT, according to Goodreturns."),
             ("Where is the gold market in Sharjah?", "The main one is the Central Souq, or Blue Souk, beside Khalid Lagoon, which opened in 1978 and has around 600 shops. Gold is also sold in Rolla and the Al Yarmouk area."),
             ("Is VAT charged on gold jewellery in Sharjah?", "Yes. 5% VAT applies to the full price of jewellery, including the making charge. Visitors can reclaim it at participating shops through the Tourist Refund Scheme."),
             ("When is the Sharjah jewellery show?", "The Watch and Jewellery Middle East Show is held at Expo Centre Sharjah. In 2026 the 57th edition was in June and the 58th ran from 30 September to 4 October.")],
       tools=[("/gold-price/aed/", "Gold rate in the UAE"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator"), ("/tools/gold-unit-converter/", "Unit Converter")],
       keyfigs=[("22K, 9 Dec 2026", "AED 420.50 per gram"), ("UAE VAT", "5%"), ("Central Souq shops", "About 600")],
-      date="2026-12-09")
+      date="2026-12-09", updated="2026-12-15")

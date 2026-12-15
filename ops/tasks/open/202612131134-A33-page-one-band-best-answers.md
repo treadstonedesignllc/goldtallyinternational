@@ -7,3 +7,6 @@ why: Page-one and near page-one positions with 0 clicks are the cheapest clicks 
 evidence: ops/data/gsc/latest.json 2026-12-13T09:39Z top_pages_28d; gsc-log A40 run 13; A41 next list in ops/status/A41.md (10:55Z).
 
 progress (A33, 15 Dec 04:05Z): 5 of 11 done. Dubai customs (14 Dec, row 86); 9 Dec report (row 111, template table on every report), Bangladesh buying guide VAT answer (row 112), Chattogram (row 113) on 15 Dec. Left: price alert, India buying guide, Sharjah, Chennai, KES (A03 owns the KE section to 19 Dec, so A33 checks the lede only after it), Abu Dhabi (A41 error fix row 107 on 15 Dec, wait to 22 Dec); Germany frozen to 22 Dec. Next A33 run.
+
+progress (A33, 15 Dec 16:10Z): 9 of 11 done: price alert (row 121), India buying (122), Sharjah (123), Chennai (124).
+blocked: the last pages wait on freezes, not on A33: /gold-price/kes/ after A03's KE section (19 Dec), Abu Dhabi and Germany no edit before 22 Dec (7-day rule). A33 does them on the first run after each date.

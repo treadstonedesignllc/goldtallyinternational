@@ -13,6 +13,15 @@ guide("how-to-buy-gold-in-india", "How to buy gold in India: hallmark, GST and b
       "mark", 9, live("INR", "India") + f'''
 <p><strong>To buy gold jewellery in India, check the day's rate, buy only pieces with a BIS hallmark that includes a six character HUID, compare making charges in writing, and make sure the bill shows weight, karat, making charge and 3% GST.</strong> Coins and bars are sold by jewellers, banks and refiners, and gold ETFs regulated by SEBI give exposure to the gold price without storage. The steps below cover each check.</p>
 
+<h2>Where can I buy gold in India?</h2>
+{tbl(["Where", "What you can buy", "What to check"], [
+    ["Jewellers registered with BIS", "Hallmarked jewellery; many also sell coins and bars", "BIS logo, purity grade and HUID on every piece; making charge in writing"],
+    ["Refiners, bullion dealers and some banks", "Coins and bars, usually 995 or 999 fineness", "Price per gram against the 24K rate, refiner's mark, sealed packing, buy back terms"],
+    ["Stock exchanges, through a broker", "Gold ETFs regulated by SEBI", "Expense ratio, demat and trading account charges"],
+    ["Apps and platforms", "Digital gold", "Who holds and audits the gold and which regulator, if any, oversees the product"],
+], "Where to buy gold in India and what to check")}
+<p>Whichever you choose, the price follows the same national rate, so the differences are in making charges, premiums, fees and how easily you can sell back.</p>
+
 <h2>Step by step</h2>
 <ol>{"".join(f"<li><strong>{a}.</strong> {b}</li>" for a, b in _in_steps)}</ol>
 
@@ -30,7 +39,7 @@ guide("how-to-buy-gold-in-india", "How to buy gold in India: hallmark, GST and b
 <p>Duty rates change with budgets and notifications. Confirm the current rate with the Central Board of Indirect Taxes and Customs before relying on it. Our <a href="/tools/dubai-vs-home-gold-price/">Dubai vs home price tool</a> shows how duty affects the gap between markets.</p>
 
 <h2>Bringing gold jewellery from abroad</h2>
-<p>Under the Customs Baggage Rules, 2026, eligible passengers who have lived abroad for more than a year may bring gold jewellery duty free up to 40 g for women and 20 g for men. The 2026 rules removed the earlier value caps, so only the weight limit now applies. Read the official rules before travel and declare anything above the allowance. Our guide to <a href="/guides/bringing-gold-to-india-from-abroad/">how much gold you can bring to India</a> sets out the allowances, the duty on bars and coins, and how to declare at the airport. Buying in Dubai first? <a href="/guides/dubai-gold-customs-allowance/">How much gold you can take from Dubai</a> covers the UAE side.</p>
+<p>Under the Customs Baggage Rules, 2026, eligible passengers who have lived abroad for more than a year may bring gold jewellery duty free up to 40 g for women and 20 g for other passengers. The 2026 rules removed the earlier value caps, so only the weight limit now applies. Read the official rules before travel and declare anything above the allowance. Our guide to <a href="/guides/bringing-gold-to-india-from-abroad/">how much gold you can bring to India</a> sets out the allowances, the duty on bars and coins, and how to declare at the airport. Buying in Dubai first? <a href="/guides/dubai-gold-customs-allowance/">How much gold you can take from Dubai</a> covers the UAE side.</p>
 
 <h2>Making charges and how to compare them</h2>
 <p>Jewellers quote making charges per gram, as a percentage of gold value or per piece. Convert each to a total for the piece and then to a percentage of the gold value to compare shops. Ask whether there is a wastage charge as well. Our guides to <a href="/guides/gold-making-charges-explained/">making charges</a> and <a href="/guides/how-jewellery-prices-are-calculated/">how jewellery prices are calculated</a> show worked bills, and the <a href="/tools/jewellery-price-calculator/">jewellery price calculator</a> builds a full price.</p>
@@ -46,14 +55,15 @@ guide("how-to-buy-gold-in-india", "How to buy gold in India: hallmark, GST and b
 <p>Under section 269ST of the Income-tax Act, 1961, a person cannot receive Rs 2 lakh or more in cash from one person in a day, for one transaction or for one event, and the Income Tax Department lists the penalty as 100% of the amount received (section 271DA). Expect jewellers to ask for a non cash payment for large purchases, and keep the payment record with the bill. The Income-tax Act, 2025 renumbers many sections of the 1961 Act, so check the current provision with the Income Tax Department.</p>
 <p>For live rates, see the <a href="/gold-price/inr/">gold price in India</a> page. For how the benchmark is set in Mumbai, see the <a href="/guides/gold-rate-in-mumbai-today/">gold rate in Mumbai</a>. Our city pages for <a href="/guides/gold-rate-in-delhi-today/">Delhi</a>, <a href="/guides/gold-rate-in-chennai-today/">Chennai</a>, <a href="/guides/gold-rate-in-kerala-today/">Kerala</a>, <a href="/guides/gold-rate-in-hyderabad-today/">Hyderabad</a> and <a href="/guides/gold-rate-in-kolkata-today/">Kolkata</a> show the recent local figures and where they come from.</p>
 <p>If you hold sovereign gold bonds, our guide to <a href="/guides/how-to-redeem-sovereign-gold-bonds/">SGB redemption</a> explains maturity, early redemption windows and the RBI price. When you later sell gold, <a href="/guides/how-to-pay-tax-on-selling-gold-in-india/">tax on selling gold in India</a> explains the 24 month rule and the 12.5% long term rate.</p>''',
-      faqs=[("Is hallmarking compulsory for gold jewellery in India?", "Yes, in notified districts. Since 1 April 2023, hallmarked gold jewellery must carry a six character HUID along with the BIS logo and purity grade."),
+      faqs=[("Where can I buy gold in India?", "Hallmarked jewellery from BIS registered jewellers; coins and bars from jewellers, refiners, bullion dealers and some banks; gold ETFs through a broker on the stock exchanges; and digital gold from apps. Check the HUID on jewellery and the price per gram against the day's 24K rate for coins and bars."),
+            ("Is hallmarking compulsory for gold jewellery in India?", "Yes, in notified districts. Since 1 April 2023, hallmarked gold jewellery must carry a six character HUID along with the BIS logo and purity grade."),
             ("How do I check if a hallmark is genuine?", "Enter the HUID in the verify HUID feature of the BIS CARE app. It shows the jeweller, purity, type of article and hallmarking centre."),
             ("Is GST charged on making charges for gold jewellery?", "Yes. GST of 3% applies to the full transaction value of the jewellery, including the making charge."),
             ("What is the import duty on gold in India?", "From 13 May 2026, duty on gold rose from 6% to 15% (10% basic customs duty and 5% AIDC). With 3% IGST the effective rate is about 18.4%. Confirm the current rate before relying on it."),
-            ("How much gold jewellery can I bring into India?", "Under the Customs Baggage Rules, 2026, eligible passengers who have lived abroad for over a year may bring 40 g (women) or 20 g (men) duty free. Check the official rules before travel.")],
+            ("How much gold jewellery can I bring into India?", "Under the Customs Baggage Rules, 2026, eligible passengers who have lived abroad for over a year may bring 40 g (women) or 20 g (other passengers) duty free. Check the official rules before travel.")],
       tools=[("/gold-price/inr/", "Gold price in India"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator"), ("/tools/dubai-vs-home-gold-price/", "Dubai vs Home")],
       keyfigs=[("GST on gold", "3%"), ("Import duty from 13 May 2026", "15%"), ("HUID", "6 characters")],
-      howto=_in_steps, date="2026-12-07", updated="2026-12-13", cat="howto",
+      howto=_in_steps, date="2026-12-07", updated="2026-12-15", cat="howto",
       sources=[("Khaleej Times: India hikes gold import duty to 15% (13 May 2026)", "https://www.khaleejtimes.com/business/markets/indian-gold-silver-futures-jump-import-tariffs-raised"),
                ("Business Today: India hikes gold, silver import duty to 15% (13 May 2026)", "https://www.businesstoday.in/latest/economy/story/india-hikes-gold-silver-import-duty-to-15-to-curb-imports-but-industry-warns-grey-marketers-may-531170-2026-05-13"),
                ("A2Z Taxcorp: Budget 2026-27 keeps customs duty unchanged for gold (5% BCD plus 1% AIDC, 2 February 2026)", "https://a2ztaxcorp.net/budget-2026-27-keeps-customs-duty-unchanged-for-gold-and-silver-bullions/"),
