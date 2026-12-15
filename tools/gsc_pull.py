@@ -6,6 +6,8 @@ with Workload Identity Federation and acts as gsc-reader@gold-tally-search-conso
 Writes:
   ops/data/gsc/latest.json   everything from the latest pull (totals by day, top queries, pages, countries, devices, sitemaps,
                              queries shown with 2+ of our URLs, top 8 queries for each of the top 40 pages)
+  ops/data/gsc/daily/YYYY-MM-DD.json   a copy of latest.json from each successful pull, one file per UTC day
+                             (a later pull on the same day overwrites it, so each file holds that day's last pull)
   ops/data/gsc/history.csv   one row per day: date, clicks, impressions, ctr, position (kept forever)
 """
 import csv, datetime as dt, json, os, sys
@@ -79,7 +81,7 @@ def total(rows):
     c = sum(r["clicks"] for r in rows); i = sum(r["impressions"] for r in rows)
     return {"clicks": c, "impressions": i, "ctr": round(c / i, 4) if i else 0}
 
-write_latest({
+ok = {
     "status": "ok", "site": SITE, "checked_at": now.strftime("%Y-%m-%dT%H:%MZ"),
     "note": "Search Console data lags 1 to 3 days; the newest days are partial (dataState all).",
     "totals_last_28_days": total([d for d in by_day if d["date"] >= (today - dt.timedelta(days=28)).isoformat()]),
@@ -87,7 +89,11 @@ write_latest({
     "by_day": by_day, "top_queries_28d": q28, "queries_7d": q7, "queries_prev_7d": q7prev,
     "top_pages_28d": p28,
     "shared_queries_28d": shared, "page_top_queries_28d": page_q, "countries_28d": countries, "devices_28d": devices, "sitemaps": sitemaps,
-})
+}
+write_latest(ok)
+# Dated copy of each successful pull (error and not_connected pulls never overwrite it).
+(OUT / "daily").mkdir(exist_ok=True)
+(OUT / "daily" / f"{now.date().isoformat()}.json").write_text(json.dumps(ok, indent=1, ensure_ascii=False) + "\n")
 
 hist = OUT / "history.csv"
 rows = {}
