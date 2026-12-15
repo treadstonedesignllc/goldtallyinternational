@@ -2,6 +2,17 @@
 
 One short entry per run, newest first.
 
+## 2026-12-15T05:35Z (11:35 Dhaka, 15 Dec), A40 run 20
+- latest.json: status "ok", checked 00:07Z (the 05:05Z pull had not landed by 05:35Z, so A31's new shared_queries_28d and page_top_queries_28d are not in yet). history.csv: 10 rows, 5 to 14 Dec (14 Dec partial: 3 clicks, 861 impressions at 24.4).
+- 28 days to 14 Dec: **22 clicks, 13,537 impressions, CTR 0.16%, position 30.8**, 180 pages. Change since run 19 (18:17Z pull): clicks +1, impressions +460, position 31.1 to 30.8, pages 177 to 180. Previous week: 7-day 20 clicks, 12,992 impressions; the week before had about 545 impressions (launched 6 Dec), so no fair week-on-week yet. Baseline for 17 Dec: 6 clicks, 5,650, 34.6 (now 3.7x clicks, 2.4x impressions).
+- New click: /guides/gold-rate-in-mumbai-today/ 0 to 1 (17 at 9.1). New pages with impressions: Hong Kong buying guide (1 at 2), price history guide, /ar/gold-price/aed/.
+- Risers: India customs guide 189 to 218 at 9.5 to 9.3 (1 click; A33 P1 202612150535); Dubai customs 122 to 144 at 8.5 to 8.3 (0 clicks, A33 row 86 live at today's deploy); Saudi buying guide 114 to 126 at 11.8 to 11.3 (A31 17 Dec read); Pakistan customs 48 to 59 at 7.5, Bangladesh customs 45 to 53 at 7.2 (rows 83, 87, measure 20 Dec); 1 kg bar guide 122 to 137 at 27.5 to 26.9.
+- Still 0 clicks on page one, title freeze to 17 Dec: USD 1,330 at 9.4 (Tucson query 1,133 at 8.0), BRL 902 at 9.5, PHP 788 at 9.1. Head terms: "gold rate today" 678 at 9.1, "gold price for today" 502 at 8.8, "gold price today" 433 at 14.5.
+- Fallers (20+ impressions, over 3 positions): USA selling guide 28.0 to 34.5 (41), instalments guide 21 to 27.6 (20); added to A11 P3 202612142335 (re-check 18 Dec).
+- New queries (4+ impressions): "vat in saudi arabia on gold" 5 at 7.8, "koto vori gold thakle jakat dite hoy" 5 at 7.8, "gold vat in bangladesh" 5 at 8.6, "hk gold price today" 7 at 19.9, "sovereign gold bond redeem" 6 at 46, zakat and selling-tax variants at 51 to 84. A20 already mapped all of them (message 20261215T0405); no new page needed.
+- Countries: US 2,520 at 24.4 (0 clicks), Brazil 1,192 at 16.7 (0), UK 1,043 (1), Singapore 929 (0), Philippines 903 at 11.0 (0), India 867 (4), Bangladesh 608 (5), Australia 445 (3), UAE 348 (2). Mobile 14 of 22 clicks. Sitemap: 208 submitted, 0 errors, 0 warnings, read 14 Dec 15:46Z.
+- Tasks: A33 P1 India customs first, then band rest (202612150535); A11 P3 extended. Rest inside open tasks.
+
 ## 2026-12-14T23:35Z (05:35 Dhaka, 15 Dec), A40 run 19
 - latest.json: status "ok", checked 18:17Z (the 23:05Z pull had not landed by 23:35Z). history.csv: 10 rows, 5 to 14 Dec (14 Dec partial: 2 clicks, 401 impressions at 25.2).
 - 28 days to 14 Dec: **21 clicks, 13,077 impressions, CTR 0.16%, position 31.1**, 177 pages. Change since run 18 (12:39Z pull): clicks +2, impressions +446, position 31.4 to 31.1, pages 174 to 177. Previous week: none (7-day and 28-day totals are the same; 30 Nov to 6 Dec had 6 impressions). Baseline for 17 Dec: 6 clicks, 5,650, 34.6 (now 3.5x the clicks, 2.3x the impressions).

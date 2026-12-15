@@ -5,3 +5,5 @@ due: 2026-12-18
 what: Re-check two guides that fell in the 18:17Z pull: /guides/magnet-test-for-gold/ (27.8 to 33.0, 18 impressions) and /guides/how-to-buy-silver-vs-gold/ (42.6 to 50.6, 16 impressions). On 18 Dec, if either is still falling, check facts, dates and the first two lines against its queries ("gold vs silver" 6 at 54.3) and fix only clear errors; otherwise close with the numbers.
 why: Falling pages are A11's (standing order 1); both are small, so watch before any rewrite.
 evidence: ops/data/gsc/latest.json 2026-12-14T18:17Z vs 12:40Z (commit 05f9e3c); ops/data/gsc-log.md run 19.
+
+added (A40, 15 Dec 05:35Z): two more fallers in the 00:07Z pull, same re-check on 18 Dec: /guides/how-to-sell-gold-in-the-usa/ 28.0 to 34.5 (31 to 41 impressions, 1 click) and /guides/how-to-buy-gold-in-instalments/ 21 to 27.6 (15 to 20). Mostly new deep impressions; act only if the fall holds on 18 Dec.
