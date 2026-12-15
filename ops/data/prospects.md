@@ -42,12 +42,17 @@ Rules: honest and personal, no link swaps, no payment, no asking for keyword anc
 | 2026-12-14 | ClearTax: How Much Gold is allowed from Dubai to India? https://cleartax.in/s/how-much-gold-is-allowed-from-dubai-to-india (29 Jul 2024) | none on page | /guides/bringing-gold-to-india-from-abroad/ | 2016 caps; no contact route found | new: find an editorial contact |
 | 2026-12-14 | Paytm blog: How Much Gold is Allowed from Dubai to India? https://paytm.com/blog/investment/gold-is-allowed-from-dubai-to-india (updated 17 Apr 2026) | help tickets only | none | 2016 caps, but the page is noindex, nofollow, so a link would carry nothing | low fit |
 | 2026-12-14 | Bayut MyBayut: gold carrying limit Dubai to India https://bayut.com/mybayut/gold-carrying-limit-dubai-india | none shown | /guides/bringing-gold-to-india-from-abroad/ | 2016 caps, no date or contact in the readable text | new: find contact |
+| 2026-12-15 | NewsX (Swastika Sruti): Cheaper Gold In Dubai Than In India; How Much Gold Can You Bring Without Paying Customs Duty? https://www.newsx.com/finance/cheaper-gold-in-dubai-than-in-india-how-much-gold-can-you-bring-without-paying-customs-duty-119545 (3 Dec 2025) | swastika.sruti@itvnetwork.com (author mailto on page); corporate@itvnetwork.com (contact page) | /guides/bringing-gold-to-india-from-abroad/ | 2016 caps (Rs 50,000 and Rs 1 lakh) and 3/6/10% slabs | ready: 2026-12-15-newsx-dubai-gold-allowance.md |
+| 2026-12-15 | Gulf News (Justin Varghese, Your Money Editor): How much gold can tourists legally carry from UAE to India, Pakistan, US, UK? https://gulfnews.com/business/retail/how-much-gold-can-tourists-legally-carry-from-uae-to-india-pakistan-us-uk-1.500198087 (updated 15 Jul 2025) | readers@gulfnews.com (contact page, errors) | /guides/dubai-gold-customs-allowance/ (8.3), /guides/bringing-gold-to-india-from-abroad/ | Dh60,000 right; India 2016 caps | hold (third pitch to readers@): 2026-12-15-gulfnews-varghese-uae-gold-carry.md |
+| 2026-12-15 | Al Romaizan (jeweller, Dubai/Riyadh/Doha): How Much Gold Can We Bring from Dubai? https://alromaizan.com/blog/how-much-gold-can-we-bring-from-dubai (8 Sep 2023, mod. 14 Mar 2024) | media@alromaizan.ae (Dubai office, contact page) | /guides/dubai-gold-customs-allowance/ | Unsourced "10 kg" UAE limit, "declare all your gold", India 2016 caps | ready: 2026-12-15-alromaizan-dubai-gold-limit.md |
 
 ## Not prospects (checked)
 - GramToTola (examplevercelproject.vercel.app): a competing converter site.
 - Aditya Birla Capital, GeeksforGeeks tola pages: large publishers with no contact route on the page; unit figures rounded (11.66 g, 31.1 g) but not wrong enough to justify a pitch.
 - finnotes.org book page: a 2019 paid book listing, no resource list.
 - goldsilver.ai, monitoring-money.com, Chron "price gold per gram": competing price sites or no contact; figures (87.5%, 91.67%, 31.1035 g) are right or only rounded.
+
+- Dubai customs (15 Dec): Meydan FZ blog, Property Finder cash declaration blog and Onmanorama (18 Mar 2026) state the AED 60,000 threshold or the 2026 India grams correctly; no pitch. Business Today (7 Nov 2026) uses the 2026 rules (no value caps) but says 15% duty; sent to A11. calendar-uk.co.uk FAQ is a scraper of snippets: low fit.
 
 ## Waiting on other agents
 - India gold allowance (14 Dec): many pages still give the 2016 value caps; our guide ranks 12.4 for the India allowance query. Agoda guide page returned no text.
