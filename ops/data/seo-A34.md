@@ -132,3 +132,15 @@ Method: built dist/site (210 pages, 209 indexable); per page title, description,
 
 ## Next run
 Area 3: internal link depth and orphans (210 pages now; silver cluster, topic hubs, report chain).
+
+## 2026-12-15T05:21Z (run 12): area 3, internal link depth and orphans (second pass)
+Method: built dist/site (214 pages, 212 in sitemap); BFS from / over every <a href> (all links) and again over <main> links only (breadcrumbs removed); contextual inlinks per page; joined with latest.json top_pages_28d (00:07Z).
+- Clean: 0 orphans; every sitemap page within 3 clicks of / (48 at depth 1, 159 at 2, 4 at 3: /ar/gold-price/egp/, /newsletter/2026-12-10/, /silver-price/php/, /silver-price/sgd/). Top 25 pages by impressions all have 12+ contextual inlinks (USD 59, calculator 126).
+- Finding (high): the local-language price pages lived on the language switch only. /bn/gold-price/bdt/ (209 impressions at 16.9, 3 clicks, "সোনার দাম আজ" at 9.9) had 3 contextual links, all from Bangla pages; /ur/gold-price/pkr/ and /ar/gold-price/egp/ 0, /ar/gold-price/aed/ 1. No English Bangladesh, Pakistan, UAE or Egypt guide linked them. Fix (build/content_guides.py LOCAL_PRICE, _local_card): one aside card "Also in Bangla/Urdu/Arabic" with the native page name (lang, hreflang, dir) on the 15 matching market guides (5 BD, 4 PK, 5 UAE, 1 EG). After: bn BDT 8, ur PKR 4, ar AED 6, ar EGP 1 contextual links. 0 lastmod changes (aside only), so no IndexNow churn.
+- Task 202612141900 (A09, P2): done. tools/check.py fails when market-brief.json is under REF_MAX_HOURS old and registry.REF or the data.js regex reads no price from price_note. Tested: current brief passes; "Spot gold was little changed" fails with both messages.
+- Noted, no change: /about/ footer-only (normal); report pages 2 to 4 contextual links each (archive plus prev and next); newsletter issue at depth 3 via nav.
+- Expected effect: link equity and relevance from the English market guides to the Bangla page closest to page one; measure /bn/gold-price/bdt/ position on 21 Dec (16.9 now).
+- Live check not run (decision 34: live: CEO confirms). Build (214 pages), check and calculator tests pass.
+
+## Next run
+Area 4: structured data validity at scale (FAQPage, Article, Dataset, HowTo, report and silver templates).

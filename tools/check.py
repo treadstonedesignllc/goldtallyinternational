@@ -84,5 +84,24 @@ try:
         fails.append(f"data/bajus-history.json: last 22K Tk {_last['k22']} per bhori is Tk {round(_last['k22'] / 11.664)} per gram, local-rates.json BD 22K is Tk {_bd['gold']['22']}")
 except Exception as e:
     fails.append(f"BAJUS history drift check could not run: {e}")
+# Reference price must parse (A34, task from A09, 15 Dec 2026): on 14 Dec a brief wording ("fell 1.2% to $3,686.99")
+# broke the REF regex and every reference card, nisab table and price stamp would have shown "…". When the brief is
+# under REF_MAX_HOURS old, build/registry.py REF and the same pattern in src/assets/js/data.js must both read a price.
+try:
+    from datetime import datetime as _dt, timezone as _tz
+    _root = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
+    sys.path.insert(0, os.path.join(_root, "build"))
+    import registry as _reg
+    _b = json.load(open(os.path.join(_root, "src", "static", "data", "market-brief.json"), encoding="utf-8"))
+    _age = (_dt.now(_tz.utc) - _dt.fromisoformat(_b["updated"].replace("Z", "+00:00"))).total_seconds() / 3600
+    if _age < _reg.REF_MAX_HOURS:
+        _note = _b.get("price_note") or ""
+        if not _reg.REF:
+            fails.append(f"market-brief.json is {_age:.0f} h old but build/registry.py REF reads no price from price_note {_note!r}: every reference figure would show '…'. Fix the note (\"Spot gold ... $X an ounce\") or the regex in registry.py and data.js")
+        _js = re.search(r"/(\[Ss\]pot gold.*?an ounce)/\.exec", open(os.path.join(_root, "src", "assets", "js", "data.js"), encoding="utf-8").read())
+        if not _js: fails.append("src/assets/js/data.js: reference price regex not found (check rule needs updating)")
+        elif not re.search(_js.group(1), _note): fails.append(f"src/assets/js/data.js: reference price regex reads no price from price_note {_note!r}")
+except Exception as e:
+    fails.append(f"Reference price check could not run: {e}")
 print("\n".join(fails) if fails else "ALL CHECKS PASS")
 sys.exit(1 if fails else 0)

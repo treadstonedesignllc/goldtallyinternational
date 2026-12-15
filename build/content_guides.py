@@ -119,6 +119,33 @@ def _hero_art(slug, kind):
             '</a> on <a href="' + _e(i.get("source_url") or i.get("pexels_url", "")) + '" rel="noopener nofollow">' + _e(i.get("source", "Pexels")) + '</a></figcaption></figure>')
 
 
+# Local-language price pages for market guides (A34, area 3, 15 Dec 2026). The Bangla, Urdu and Arabic price pages were
+# linked only from their English twin's language switch and each other (/bn/gold-price/bdt/: 209 impressions at 16.9 and
+# 3 contextual links; /ur/gold-price/pkr/ and /ar/gold-price/egp/: none). Readers of the matching country guides are the
+# people most likely to want them, so those guides show one aside card linking the page in the local language.
+LOCAL_PRICE = {
+    "bn": ("Bangla", "/bn/gold-price/bdt/", "আজকের Gold এর দাম", "BAJUS rate per vori and gram, in Bangla",
+           ["bajus-gold-price-history", "bringing-gold-to-bangladesh", "gold-rate-in-chattogram-today", "gold-rate-in-dhaka-today",
+            "how-to-buy-gold-in-bangladesh"]),
+    "ur": ("Urdu", "/ur/gold-price/pkr/", "پاکستان میں Gold کا ریٹ", "gold rate per tola and gram in Pakistan, in Urdu",
+           ["bringing-gold-to-pakistan", "gold-rate-in-karachi-today", "gold-rate-in-lahore-today", "how-to-buy-gold-in-pakistan"]),
+    "ar": ("Arabic", "/ar/gold-price/aed/", "سعر Gold في دبي", "gold price per gram in the UAE, in Arabic",
+           ["dubai-gold-customs-allowance", "gold-rate-in-abu-dhabi-today", "gold-rate-in-sharjah-today", "how-to-buy-gold-in-dubai",
+            "is-gold-cheaper-in-dubai"]),
+    "ar-eg": ("Arabic", "/ar/gold-price/egp/", "سعر Gold في مصر", "gold price per gram in Egypt, in Arabic", ["how-to-buy-gold-in-egypt"]),
+}
+
+
+def _local_card(slug):
+    for key, (lname, href, native, gloss, slugs) in LOCAL_PRICE.items():
+        if slug in slugs:
+            lang = key.split("-")[0]
+            rtl = ' dir="rtl"' if lang in ("ur", "ar") else ""
+            return (f'<div class="card"><h2>Also in {lname}</h2><ul><li><a href="{href}" hreflang="{lang}" lang="{lang}"{rtl}>{native}</a>'
+                    f'<br><span class="small muted">{gloss}</span></li></ul></div>')
+    return ""
+
+
 def guide(slug, title, seo, desc, kind, minutes, body, faqs=None, tools=None, keyfigs=None, howto=None, date=None, updated=None, cat="article",
           sources=None, corrections=None):
     """sources: [(label, url or None), ...] primary sources, shown as a linked list and as Article citation schema.
@@ -173,7 +200,7 @@ def guide(slug, title, seo, desc, kind, minutes, body, faqs=None, tools=None, ke
 <section class="band"><div class="wrap layout">{('<div class="keyfig keyfig-top">' + kf + '</div>') if kf else ''}<article class="prose"{" data-daily" if date else ""}>{body}{{KEEP:{slug}}}{faq_html}{src_html}{cor_html}
 <p class="muted small mt2">This guide is general information, not financial, tax or religious advice. Read our <a href="/disclosures/">disclosures</a> and <a href="/editorial-policy/">editorial policy</a>.</p></article>
 <aside class="aside">{('<div class="keyfig">' + kf + '</div>') if kf else ''}<div class="card"><h2>Tools for this guide</h2><ul>{tl}</ul></div>
-<div class="card"><h2>More guides</h2><ul>{{MORE:{slug}}}</ul></div></aside></div></section>'''
+{_local_card(slug)}<div class="card"><h2>More guides</h2><ul>{{MORE:{slug}}}</ul></div></aside></div></section>'''
     page(path, title, desc if len(desc) < 160 else desc[:157] + "...", body_html, schema=schema, crumbs=[("/guides/", "Guides"), (None, seo)],
          nav="guides", og_type="article", priority="0.8")
     import registry as _r
