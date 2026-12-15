@@ -1,0 +1,29 @@
+{
+  "id": "sample-46",
+  "series": "tally",
+  "title": "This gold coin weighs more than a tonne",
+  "caption": "This gold coin weighs more than a tonne.\n\nThe Australian Kangaroo One Tonne coin, made by the Perth Mint, weighs 1,012 kg of 99.99% pure gold and measures 80 cm across and 13 cm thick. In 2012, Guinness World Records confirmed it as the largest coin in the world, and a bounding red kangaroo leaps across one side.\n\nIt is ten times the weight of the 100 kg gold coin stolen from a Berlin museum in 2017. Most coins are pressed, but this giant was cast: molten gold poured into a mould, then finished by hand.\n\nIt is Australian legal tender with a face value of AUD 1 million, yet Guinness says coins like it will likely never circulate as money.\n\nFollow for a new gold story every day.",
+  "hashtags": [
+    "#gold",
+    "#goldcoin",
+    "#perthmint",
+    "#australia",
+    "#worldrecord"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-biggest-coin",
+  "slot_utc": null,
+  "sources": [
+    "Guinness World Records, Largest coin: 1,012 kg; purity of 99.99 per cent; 80 cm in diameter, 13 cm in thickness; face value of AUS$1 million; the largest coin with legal tender status; such coins 'will likely never actually circulate as money'. https://www.guinnessworldrecords.com/world-records/largest-coin",
+    "Australian Geographic, Aussie one-tonne gold coin the world's biggest: 1012 kg, more than 99.99 per cent pure gold, 80 cm wide; 'To cast and handcraft a coin of this size and weight'; 'a bounding red kangaroo on one side'; Australian legal tender, denomination of $1 million. https://australiangeographic.com.au/?p=13682",
+    "CoinWeek (28 June 2012), 2012 Australian One Ton Gold Kangaroo named largest, most valuable coin in the world: Guinness 'has confirmed that the largest coin in the world' is this coin; 1,012 kg of 99.99% pure gold; 80 cm diameter, 13 cm thick; the gold 'was poured into the mold' with finishing afterwards; legal tender in Australia. https://coinweek.com/world-coins/2012-australian-one-ton-gold-kangaroo-named-largest-most-valuable-coin-in-the-world/",
+    "PR Newswire (26 October 2011), Perth Mint unveils the largest coin ever: one tonne of 99.99% pure gold; 'To cast and handcraft a coin of this size and weight'; a bounding red kangaroo; Australian legal tender, 1 MILLION DOLLARS. https://www.prnewswire.co.uk/news-releases/perth-mint-unveils-the-largest-coin-ever-144885525.html",
+    "Berlin heist (episode 31.json): the 100 kg Big Maple Leaf gold coin stolen from the Bode Museum, Berlin, on 27 March 2017."
+  ],
+  "sfx_events": 42,
+  "video": "samples-46.mp4",
+  "cover": "samples-46-cover.jpg",
+  "duration": 50.23,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
