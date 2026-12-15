@@ -1,1 +1,186 @@
-{}
+{
+ "id": "sample-50",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "king",
+ "music": "hype",
+ "title": "The prisoner who promised a king half a ton of gold",
+ "lesson": "Sir Walter Raleigh was a prisoner in the Tower of London from 1603 to 1617. A warrant of 30 January 1617 released him, aged sixty-five, on his promise to bring back half a ton of gold ore from a mine in Guiana (now Venezuela). Storms scattered the fleet, many crew died, his men attacked a Spanish outpost without orders and his son Walter was killed. The mine was never won, Spanish anger brought back his old death sentence, and he was beheaded on 29 October 1618.",
+ "surprise": "He bought his freedom with gold that did not exist for him: he came back with none, and the promise cost him his son and his life.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "temple",
+   "camera": "punch",
+   "title": "A prisoner promised a king half a ton of gold.",
+   "highlight": ["prisoner", "half", "gold."],
+   "characters": [
+    {"who": "tally", "pos": "center", "expr": "surprised", "pose": "point"}
+   ],
+   "sfx": [
+    {"at": "prisoner", "s": "whoosh"},
+    {"at": "half", "s": "impact"},
+    {"at": "gold,", "s": "coin"}
+   ],
+   "say": "A prisoner once promised a king half a ton of gold, just to walk free."
+  },
+  {
+   "type": "story",
+   "setting": "temple",
+   "characters": [
+    {"who": "tally", "pos": "center", "expr": "thinking", "pose": "think", "emote": "question"}
+   ],
+   "bubble": {"who": "tally"},
+   "sfx": [
+    {"at": "he?", "s": "pop"},
+    {"at": "gold?", "s": "whoosh2"}
+   ],
+   "say": "Who was he? And did the king ever get his gold?"
+  },
+  {
+   "type": "raleigh",
+   "mode": "tower",
+   "title": "The Tower of London",
+   "cue": "Meet",
+   "name_cue": "Raleigh",
+   "year_cue": "1603",
+   "decade_cue": "decade",
+   "name_label": "Sir Walter Raleigh",
+   "year_label": "Prisoner from 1603",
+   "decade_label": "More than 10 years",
+   "with": {"who": "tally", "expr": "confident", "pose": "explain"},
+   "sfx": [
+    {"at": "Meet", "s": "pop"},
+    {"at": "Raleigh,", "s": "ding"},
+    {"at": "1603,", "s": "impact"},
+    {"at": "decade", "s": "whoosh"}
+   ],
+   "say": "Meet Sir Walter Raleigh, English explorer. From 1603, he spent more than a decade locked in the Tower of London."
+  },
+  {
+   "type": "raleigh",
+   "mode": "deal",
+   "title": "The deal",
+   "cue": "1617,",
+   "king_cue": "King",
+   "age_cue": "sixty",
+   "gold_cue": "half",
+   "head_label": "30 January 1617",
+   "body1": "Sir Walter Raleigh",
+   "body2": "is released",
+   "king_label": "King James I",
+   "age_label": "AGE 65",
+   "gold_label": "Half a ton of gold ore",
+   "with": {"who": "tally", "expr": "surprised", "pose": "point"},
+   "sfx": [
+    {"at": "1617,", "s": "whoosh2"},
+    {"at": "King", "s": "ding"},
+    {"at": "sixty-five,", "s": "pop"},
+    {"at": "half", "s": "impact"},
+    {"at": "ore.", "s": "coin"}
+   ],
+   "say": "Then in 1617, King James the First set him free, at sixty-five, on one promise: half a ton of gold ore."
+  },
+  {
+   "type": "raleigh",
+   "mode": "voyage",
+   "title": "Off to South America",
+   "cue": "sailed",
+   "place_cue": "Guiana,",
+   "storm_cue": "Storms",
+   "crew_cue": "crew",
+   "place_label": "Guiana",
+   "storm_label": "Storms scatter the fleet",
+   "crew_label": "Many of the crew die",
+   "with": {"who": "tally", "expr": "worried", "pose": "explain"},
+   "sfx": [
+    {"at": "sailed", "s": "whoosh"},
+    {"at": "Guiana,", "s": "ding"},
+    {"at": "Storms", "s": "impact"},
+    {"at": "crew", "s": "pop"}
+   ],
+   "say": "He sailed for a gold mine in Guiana, South America. Storms scattered his ships, and many of his crew died."
+  },
+  {
+   "type": "raleigh",
+   "mode": "attack",
+   "title": "A fight nobody ordered",
+   "cue": "without",
+   "fort_cue": "Spanish",
+   "son_cue": "son,",
+   "orders_label": "WITHOUT ORDERS",
+   "fort_label": "Spanish outpost",
+   "son_label": "His son Walter is killed",
+   "with": {"who": "tally", "expr": "sad", "pose": "shrug"},
+   "sfx": [
+    {"at": "without", "s": "whoosh2"},
+    {"at": "Spanish", "s": "impact"},
+    {"at": "son,", "s": "pop"}
+   ],
+   "say": "Then, without orders, his men attacked a Spanish outpost. His own son, Walter, was killed."
+  },
+  {
+   "type": "raleigh",
+   "mode": "nogold",
+   "title": "And the gold?",
+   "cue": "gold?",
+   "none_cue": "None.",
+   "mine_cue": "mine",
+   "none_label": "NO GOLD",
+   "mine_label": "The mine was never won",
+   "with": {"who": "tally", "expr": "thinking", "pose": "shrug"},
+   "sfx": [
+    {"at": "gold?", "s": "whoosh"},
+    {"at": "None.", "s": "impact"},
+    {"at": "never", "s": "pop"}
+   ],
+   "say": "And the gold? None. The mine was never won."
+  },
+  {
+   "type": "raleigh",
+   "mode": "fate",
+   "title": "The price of the promise",
+   "cue": "twist.",
+   "spain_cue": "Spain",
+   "sentence_cue": "sentence",
+   "date_cue": "29th",
+   "riser": true,
+   "spain_label": "Spain is furious",
+   "sentence_label": "Old death sentence returns",
+   "date_day": "29",
+   "date_month": "OCTOBER",
+   "date_year": "1618",
+   "fate_label": "Beheaded",
+   "with": {"who": "tally", "expr": "sad", "pose": "explain"},
+   "sfx": [
+    {"at": "twist.", "s": "whoosh2"},
+    {"at": "Spain", "s": "impact"},
+    {"at": "sentence", "s": "pop"},
+    {"at": "29th", "s": "impact"},
+    {"at": "beheaded.", "s": "whoosh"}
+   ],
+   "say": "Here's the twist. Spain was furious, and his old death sentence came back. On the 29th of October, 1618, he was beheaded."
+  },
+  {
+   "type": "end",
+   "line": "He paid for a promise of gold",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {"who": "tally", "expr": "happy", "pose": "wave"},
+   "sfx": [
+    {"at": "Strike,", "s": "impact"},
+    {"at": "found.", "s": "ding"},
+    {"at": "golden.", "s": "coin"}
+   ],
+   "say": "At the end, he told the executioner: Strike, man, strike! He bought his freedom with gold he never found. I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "In 1603 Sir Walter Raleigh, the English explorer, was locked in the Tower of London, and he stayed a prisoner for more than a decade. In January 1617 King James I let him out, aged 65, on one promise: half a ton of gold ore from a mine in Guiana, in South America. Storms scattered his fleet and many of his crew died. Without orders, his men attacked a Spanish outpost, and his son Walter was killed in the fighting. The mine was never won and no gold came home. Spanish anger brought back his old death sentence, and he was beheaded on 29 October 1618. His last words to the executioner were reported as \"Strike, man, strike!\" Follow for a new gold story every day.",
+ "hashtags": ["#gold", "#history", "#walterraleigh", "#toweroflondon", "#didyouknow", "#goldfacts"],
+ "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-raleigh-gold",
+ "sources": [
+  "Folger Shakespeare Library, Sir Walter Raleigh's release: 'There he remained a prisoner from 1603 to 1617'; the warrant 'authorizes the release of Sir Walter Raleigh from the Tower of London on January 30, 1617'; 'Raleigh, now sixty-five years old'; to 'bring back half a ton of gold ore in exchange for his liberty' from a mine in Guiana (now Venezuela); 'Storms scattered the fleet, sinking and disabling many ships'; 'many of Raleigh's crew members died'; 'The attempt to win the mine ended in disaster, including the death of Raleigh's own son'; 'Spanish anger over this last adventure then led to a reinstatement of the order of execution'; 'He was beheaded on October 29, 1618.' https://www.folger.edu/explore/collection-highlights/sir-walter-raleighs-release/",
+  "History Hit, How Sir Walter Raleigh Fell From Grace: 'a detachment of Raleigh's men attacked a Spanish outpost without having been given orders to do so, and in the confused fighting Raleigh's son Walter was killed'; the expedition was 'just as fruitless as the first'; beheaded on the orders of King James I on 29 October 1618, 'urging the executioner to \"strike man, strike!\"' https://www.historyhit.com/sir-walter-raleigh-executed/",
+  "HISTORY.com, Sir Walter Raleigh executed (October 29, 1618): beheaded in London under a sentence brought 15 years earlier; 'the expedition was a failure'. https://www.history.com/this-day-in-history/october-29/sir-walter-raleigh-executed",
+  "Tudor Society, 29 October: 'Strike, man, strike' - The end of Sir Walter Ralegh: executed in the Old Palace Yard at Westminster on 29 October 1618. https://tudorsociety.com/29-october-strike-man-strike-the-end-of-sir-walter-ralegh"
+ ]
+}
