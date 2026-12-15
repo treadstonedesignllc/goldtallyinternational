@@ -12,23 +12,64 @@
    "setting": "museum",
    "camera": "punch",
    "title": "This gold coin weighs more than a tonne.",
-   "highlight": ["tonne."],
-   "giant": {"cue": "start", "tag_cue": "tonne.", "tag": "1 TONNE"},
+   "highlight": [
+    "tonne."
+   ],
+   "giant": {
+    "cue": "start",
+    "tag_cue": "tonne.",
+    "tag": "1 TONNE"
+   },
    "characters": [
-    {"who": "tally", "pos": "right", "expr": "surprised", "pose": "point"}
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
    ],
    "say": "This gold coin weighs more than a tonne. And I'm a coin too!",
-   "sfx": [{"at": "This", "s": "whoosh"}, {"at": "tonne.", "s": "impact"}, {"at": "too!", "s": "coin"}]
+   "sfx": [
+    {
+     "at": "This",
+     "s": "whoosh"
+    },
+    {
+     "at": "tonne.",
+     "s": "impact"
+    },
+    {
+     "at": "too!",
+     "s": "coin"
+    }
+   ]
   },
   {
    "type": "story",
    "setting": "museum",
    "characters": [
-    {"who": "tally", "pos": "center", "expr": "thinking", "pose": "think", "emote": "question"}
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
    ],
-   "bubble": {"who": "tally"},
+   "bubble": {
+    "who": "tally"
+   },
    "say": "How do you even make a coin that big? Let's go to Perth, Australia.",
-   "sfx": [{"at": "big?", "s": "pop"}, {"at": "Perth,", "s": "whoosh2"}]
+   "sfx": [
+    {
+     "at": "big?",
+     "s": "pop"
+    },
+    {
+     "at": "Perth,",
+     "s": "whoosh2"
+    }
+   ]
   },
   {
    "type": "bigcoin",
@@ -39,9 +80,30 @@
    "pure_cue": "pure",
    "top_label": "The Perth Mint, Australia",
    "pure_label": "99.99% pure gold",
-   "with": {"who": "tally", "expr": "happy", "pose": "point"},
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
    "say": "Meet the Kangaroo coin from the Perth Mint. One thousand and twelve kilos of almost perfectly pure gold.",
-   "sfx": [{"at": "Meet", "s": "coin"}, {"at": "Perth", "s": "whoosh2"}, {"at": "thousand", "s": "impact"}, {"at": "pure", "s": "ding"}]
+   "sfx": [
+    {
+     "at": "Meet",
+     "s": "coin"
+    },
+    {
+     "at": "Perth",
+     "s": "whoosh2"
+    },
+    {
+     "at": "thousand",
+     "s": "impact"
+    },
+    {
+     "at": "pure",
+     "s": "ding"
+    }
+   ]
   },
   {
    "type": "bigcoin",
@@ -53,9 +115,31 @@
    "across_label": "80 cm across",
    "thick_label": "13 cm thick",
    "me_label": "Me",
-   "with": {"who": "tally", "expr": "surprised", "pose": "shrug"},
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
    "say": "It's 80 centimetres across and 13 centimetres thick. Next to it, I'm a crumb!",
-   "sfx": [{"at": "80", "s": "whoosh2"}, {"at": "13", "s": "pop"}, {"at": "crumb", "s": "pop"}, {"at": "crumb", "s": "coin"}]
+   "sfx": [
+    {
+     "at": "80",
+     "s": "whoosh2"
+    },
+    {
+     "at": "13",
+     "s": "pop"
+    },
+    {
+     "at": "crumb",
+     "s": "pop"
+    },
+    {
+     "at": "crumb",
+     "s": "coin"
+    }
+   ],
+   "hold": 1.3
   },
   {
    "type": "bigcoin",
@@ -67,9 +151,31 @@
    "cert_label": "Largest coin",
    "cert_year": "2012",
    "roo_label": "A bounding red kangaroo",
-   "with": {"who": "tally", "expr": "confident", "pose": "explain"},
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
    "say": "In 2012, Guinness named it the largest coin in the world. And a red kangaroo bounds across its face.",
-   "sfx": [{"at": "Guinness", "s": "impact"}, {"at": "largest", "s": "ding"}, {"at": "kangaroo", "s": "pop"}, {"at": "bounds", "s": "pop"}]
+   "sfx": [
+    {
+     "at": "Guinness",
+     "s": "impact"
+    },
+    {
+     "at": "largest",
+     "s": "ding"
+    },
+    {
+     "at": "kangaroo",
+     "s": "pop"
+    },
+    {
+     "at": "bounds",
+     "s": "pop"
+    }
+   ],
+   "hold": 0.7
   },
   {
    "type": "bigcoin",
@@ -80,9 +186,30 @@
    "small_label": "Berlin coin: 100 kg",
    "big_label": "1,012 kg",
    "ten_label": "10 times heavier",
-   "with": {"who": "tally", "expr": "happy", "pose": "point"},
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
    "say": "Remember the 100 kilo coin stolen in Berlin? This one is ten times heavier.",
-   "sfx": [{"at": "100", "s": "pop"}, {"at": "Berlin?", "s": "whoosh"}, {"at": "ten", "s": "impact"}, {"at": "heavier.", "s": "coin"}]
+   "sfx": [
+    {
+     "at": "100",
+     "s": "pop"
+    },
+    {
+     "at": "Berlin?",
+     "s": "whoosh"
+    },
+    {
+     "at": "ten",
+     "s": "impact"
+    },
+    {
+     "at": "heavier.",
+     "s": "coin"
+    }
+   ]
   },
   {
    "type": "bigcoin",
@@ -95,9 +222,26 @@
    "press_label": "Most coins: pressed",
    "pour_label": "Poured into a mould",
    "hand_label": "Finished by hand",
-   "with": {"who": "tally", "expr": "surprised", "pose": "point"},
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
    "say": "The twist? Most coins are pressed. This giant was poured into a mould, then finished by hand.",
-   "sfx": [{"at": "pressed.", "s": "impact"}, {"at": "poured", "s": "whoosh"}, {"at": "hand.", "s": "ding"}]
+   "sfx": [
+    {
+     "at": "pressed.",
+     "s": "impact"
+    },
+    {
+     "at": "poured",
+     "s": "whoosh"
+    },
+    {
+     "at": "hand.",
+     "s": "ding"
+    }
+   ]
   },
   {
    "type": "bigcoin",
@@ -110,22 +254,62 @@
    "real_label": "Legal tender",
    "face_label": "Face value: AUD 1 million",
    "never_label": "LIKELY NEVER SPENT",
-   "with": {"who": "tally", "expr": "thinking", "pose": "shrug"},
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "shrug"
+   },
    "say": "Legally, it's money: face value, one million Australian dollars. But it will likely never be spent.",
-   "sfx": [{"at": "Legally,", "s": "pop"}, {"at": "million", "s": "coin"}, {"at": "But", "s": "whoosh2"}, {"at": "never", "s": "impact"}],
+   "sfx": [
+    {
+     "at": "Legally,",
+     "s": "pop"
+    },
+    {
+     "at": "million",
+     "s": "coin"
+    },
+    {
+     "at": "But",
+     "s": "whoosh2"
+    },
+    {
+     "at": "never",
+     "s": "impact"
+    }
+   ],
    "hold": 0.4
   },
   {
    "type": "end",
    "line": "The biggest coin was poured",
    "cta": "Follow Tally for a new gold story every day",
-   "with": {"who": "tally", "expr": "happy", "pose": "wave"},
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
    "say": "So the biggest coin on Earth began as a tonne of liquid gold. I'm Tally. Stay curious, and stay golden.",
-   "sfx": [{"at": "liquid", "s": "ding"}, {"at": "golden.", "s": "coin"}]
+   "sfx": [
+    {
+     "at": "liquid",
+     "s": "ding"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ]
   }
  ],
  "caption": "This gold coin weighs more than a tonne.\n\nThe Australian Kangaroo One Tonne coin, made by the Perth Mint, weighs 1,012 kg of 99.99% pure gold and measures 80 cm across and 13 cm thick. In 2012, Guinness World Records confirmed it as the largest coin in the world, and a bounding red kangaroo leaps across one side.\n\nIt is ten times the weight of the 100 kg gold coin stolen from a Berlin museum in 2017. Most coins are pressed, but this giant was cast: molten gold poured into a mould, then finished by hand.\n\nIt is Australian legal tender with a face value of AUD 1 million, yet Guinness says coins like it will likely never circulate as money.\n\nFollow for a new gold story every day.",
- "hashtags": ["#gold", "#goldcoin", "#perthmint", "#australia", "#worldrecord"],
+ "hashtags": [
+  "#gold",
+  "#goldcoin",
+  "#perthmint",
+  "#australia",
+  "#worldrecord"
+ ],
  "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-biggest-coin",
  "sources": [
   "Guinness World Records, Largest coin: 1,012 kg; purity of 99.99 per cent; 80 cm in diameter, 13 cm in thickness; face value of AUS$1 million; the largest coin with legal tender status; such coins 'will likely never actually circulate as money'. https://www.guinnessworldrecords.com/world-records/largest-coin",
