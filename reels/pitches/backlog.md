@@ -89,7 +89,7 @@ King pattern first (CEO decision 52, task 202612141134-A13): pitches 58 to 65 an
 - Visuals: a green statue's arm with the flame glinting gold on "real gold"; rain dripping through amber glass panes on "leaked"; a crane lowering the old torch into a museum hall on "still exists".
 - Note: "24 karat" is from Smithsonian; NPS says "gilded according to Bartholdi's original plans". Draw a generic torch close up, no logos.
 
-### 67. World Cup winners never keep the gold trophy (added 2026-12-15)
+### 67. World Cup winners never keep the gold trophy (added 2026-12-15) USED 2026-12-15 slot 4 (49.json)
 - Format: famous object (sport, for Instagram).
 - Hook: World Cup winners hand back the gold trophy they just won.
 - Learns: The FIFA World Cup Trophy, designed by the Italian sculptor Silvio Gazzaniga (53 entries from seven countries), has been used since the 1974 tournament. It is 18 carat gold, weighs 6.175 kg, stands about 37 cm tall and sits on two bands of green malachite.
