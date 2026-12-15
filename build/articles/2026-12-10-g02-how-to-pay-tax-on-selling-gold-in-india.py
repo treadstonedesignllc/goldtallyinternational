@@ -15,8 +15,8 @@ _cost = _w * _cost_pg
 _gain = _sale - _cost
 _lt = _gain * 0.125 * 1.04
 
-guide("how-to-pay-tax-on-selling-gold-in-india", "Tax on selling gold in India: rates and how to pay", "Tax on selling gold in India",
-      "Tax on selling gold in India: the 24 month rule, the 12.5% long term rate, slab rates for short term gains, inherited gold, exemptions and the 2025 Act.",
+guide("how-to-pay-tax-on-selling-gold-in-india", "Capital Gains Tax on Gold in India: 12.5% After 24 Months", "Tax on selling gold in India",
+      "Tax on selling gold in India: held over 24 months, the gain pays 12.5% without indexation; held less, your slab rate. Inherited gold, SGBs and an example.",
       "bill", 8, EX + f'''
 <p><strong>In India, gold held for more than 24 months is a long term capital asset, and the gain on selling it is taxed at 12.5%, without indexation, for transfers on or after 23 July 2024.</strong> Gold held for 24 months or less gives a short term gain, which is added to your total income and taxed at your normal slab rates. Gold jewellery counts as a capital asset even if you wear it, so the same rules apply to jewellery, coins and bars.</p>
 <p class="callout">Tax rules change. This page reflects the Income Tax Department's published guidance as checked in December 2026. Confirm the current rates and your own position with a chartered accountant or the Income Tax Department before you file.</p>
@@ -70,7 +70,7 @@ guide("how-to-pay-tax-on-selling-gold-in-india", "Tax on selling gold in India: 
 <p>Section 54F can exempt a long term gain on an asset other than a house, such as gold, when the sale proceeds are reinvested in a residential house, subject to conditions. The exemption is not available if you own more than one house on the date of the sale. Gains you have not yet invested can be deposited in the Capital Gains Accounts Scheme before the due date of your return. The conditions are detailed, so confirm your case with a tax adviser.</p>
 
 <h2>What changed with the Income-tax Act, 2025?</h2>
-<p>The Income-tax Act, 2025 came into force on 1 April 2026 and replaced the Income-tax Act, 1961. Parliament passed it on 12 August 2025, it received assent on 21 August 2025, and the Income-tax Rules, 2026 were notified on 20 March 2026. The department says the new Act simplifies the law without altering the underlying tax policy. The section numbers on this page are from the 1961 Act, and the numbering changed under the 2025 Act, so confirm the current provisions before you file.</p>
+<p>The Income-tax Act, 2025 came into force on 1 April 2026 and replaced the Income-tax Act, 1961. Parliament passed it on 12 August 2025, it received assent on 21 August 2025, and the Income-tax Rules, 2026 were notified on 20 March 2026. The department says the new Act simplifies the law without altering the underlying tax policy. Apart from the Sovereign Gold Bond rule, the section numbers on this page (47(viid), 54F, 112) are from the 1961 Act, and the numbering changed under the 2025 Act, so confirm the current provisions before you file.</p>
 
 <h2>How do you report the sale?</h2>
 <p>Show the gain under the head capital gains in your income tax return for the year of the sale, with the dates of purchase and sale, the sale value and the cost. Keep the purchase bill, the sale bill or bank record of the payment, and any valuation report. For hallmark, HUID and GST checks when you buy, read <a href="/guides/how-to-buy-gold-in-india/">how to buy gold in India</a>, and for getting a fair price when you sell, read <a href="/guides/how-to-get-the-best-price-selling-gold-jewellery/">the best place to sell gold jewellery</a> and <a href="/guides/how-to-sell-gold-safely/">how to sell gold safely</a>.</p>''',
@@ -81,7 +81,7 @@ guide("how-to-pay-tax-on-selling-gold-in-india", "Tax on selling gold in India: 
             ("Is gold jewellery I wear taxed when I sell it?", "Yes, a gain can be taxed. The Income Tax Department treats gold, silver and platinum jewellery as capital assets even when kept for personal use.")],
       tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/gold-price/inr/", "Gold price in India today"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator")],
       keyfigs=[("Long term after", "24 months"), ("Long term rate", "12.5%"), ("Rule in force from", "23 July 2024")],
-      howto=_in_steps, date="2026-12-10", cat="howto",
+      howto=_in_steps, date="2026-12-10", updated="2026-12-15", cat="howto",
       sources=[("Income Tax Department: Tax on long-term capital gains (tutorial, as amended by Finance Act 2025)", "https://incometaxindia.gov.in/Tutorials/15-%20LTCG.pdf"),
                ("Income Tax Department: Section 112, tax on long-term capital gains", "https://www.incometaxindia.gov.in/w/section-112-63"),
                ("Income Tax Department: Tax on short-term capital gains", "https://www.incometaxindia.gov.in/w/tax-on-short-term-capital-gains%E2%80%8B"),
