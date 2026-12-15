@@ -44,4 +44,4 @@
 - The chief who threw his sword on the gold (47.json, delivered 2026-12-15 slot 2)
 - The Statue of Liberty's flame is real gold (48.json, delivered 2026-12-15 slot 3)
 - World Cup winners never keep the gold trophy (49.json, delivered 2026-12-15 slot 4)
-- IN PROGRESS 2026-12-15 slot 5: The prisoner who promised a king half a ton of gold
+- The prisoner who promised a king half a ton of gold (50.json, delivered 2026-12-15 slot 5)
