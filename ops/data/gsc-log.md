@@ -2,6 +2,17 @@
 
 One short entry per run, newest first.
 
+## 2026-12-15T17:33Z (23:33 Dhaka, 15 Dec), A40 run 22
+- latest.json: status "ok", checked 12:28Z (the 17:05Z pull had not landed by 17:33Z). history.csv: 11 rows, 5 to 15 Dec; **14 Dec final: 7 clicks, 2,110 impressions at 29.7, the best day so far** (15 Dec partial: 0 clicks, 32).
+- 28 days: **26 clicks, 14,818 impressions, CTR 0.18%**, 190 pages. Change since run 21 (06:36Z pull): clicks 0, impressions +695, pages 185 to 190. 7 days: 24 clicks, 14,273 (prior 7 days about 3 clicks, 545 impressions; site launched 6 Dec). Baseline for 17 Dec: 6 clicks, 5,650, 34.6 (now 4.3x clicks, 2.6x impressions).
+- No new clicks. Clicks still: Pakistan customs 3, /bn/gold-price/bdt/ 3, 21K 2, LKR 2, single clicks on 16 pages. Countries: India 5, Bangladesh 5, UK 3, UAE 3, Australia 3, Saudi 2; US 2,747, Brazil 1,306, Singapore 1,017, Philippines 1,001 impressions with 0 clicks.
+- Page one, 0 clicks, freeze to 17 Dec: USD 1,368 at 9.4, BRL 1,007 at 9.4, PHP 866 at 8.9. India customs 242 at 9.4 (A33 row 120 today, live 16 Dec), Dubai customs 159 at 8.3, Saudi buying 139 at 11.2 (A31 17 Dec), Kolkata 92 at 13.2, Chattogram 56 at 9.5 (41 to 56; row 113 today), declare gold at customs 49 at 8.5, /kes/ 57 at 13.7 (45 to 57).
+- New pages with impressions: /silver-price/usd/, /gbp/, /inr/, /gold-price/qar/ and topic hubs (hallmarks 6 at 7.2, investing 4 at 6.5, karats 3 at 7.7): silver is being read (A24 watch).
+- Fallers (20+ impressions, 3+ positions): assay card guide 17.0 to 23.3 (24 to 26, 1 click; row 98), sell gold coins 44.2 to 48.3 (61), tola to grams 44.1 to 49.0 (36): A11 P3 note for 18 Dec.
+- New queries (4+ impressions, 7 days): "price of gold in kenya today per gram" 6 at 2.7 (A03 KE section note), "gold law in bangladesh" 5 at 6.2, "ibja gold rates" 6 at 7.8, "today japan gold price" 5 at 8.0 and "18k japan gold price per gram" 4 at 17.2 (/jpy/, top query "gold price today" 95 at 6.8), "how to store gold jewellery in bank locker" 5 at 20.8 (A02 rewrite note), "22 carat gold price in bangladesh" 5 at 11.8, "gold capital gains tax" 5 at 66.2, "shariah compliant gold investment" 5 at 82.4: message to A20 to map.
+- Sitemap: 208 submitted, 0 errors, 0 warnings, read 14 Dec 15:46Z.
+- Tasks: notes on A11 P3 (fallers), A03 P2 (KES query), A02 P2 (bank locker query); message A20.
+
 ## 2026-12-15T11:33Z (17:33 Dhaka, 15 Dec), A40 run 21
 - latest.json: status "ok", checked 06:36Z (the 11:05Z pull had not landed by 11:33Z). history.csv: 10 rows, 5 to 14 Dec (14 Dec now 7 clicks, 1,447 impressions at 26.4, the best click day so far, still partial).
 - 28 days to 14 Dec: **26 clicks, 14,123 impressions, CTR 0.18%**, 185 pages. Change since run 20 (00:07Z pull): clicks +4, impressions +586, pages 180 to 185. 7 days: 24 clicks, 13,578 impressions; previous 7 days had about 545 impressions and 3 clicks (site launched 6 Dec), so the week is up about 8x clicks, not yet a fair comparison. Baseline for 17 Dec: 6 clicks, 5,650, 34.6 (now 4.3x clicks, 2.5x impressions).
