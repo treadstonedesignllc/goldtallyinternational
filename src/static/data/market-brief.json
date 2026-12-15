@@ -1,31 +1,31 @@
 {
-  "updated": "2026-12-15T00:14:00Z",
-  "price_note": "Spot gold fell to around $3,660 an ounce in early Asian trading on Tuesday 15 December, after losing 1.69% last week to $3,731, FXStreet reported.",
+  "updated": "2026-12-15T12:13:00Z",
+  "price_note": "Spot gold climbed back towards $3,700 an ounce in Asian trading on Tuesday 15 December, FXStreet reported, after falling below $3,700 on Monday 14 December, Kitco reported.",
   "fundamental": {
     "score": -0.55,
     "confidence": "Medium"
   },
-  "headline": "Gold near $3,660 in Asian trade as the dollar holds near a 21-month high before US producer prices",
-  "summary": "Spot gold fell to around $3,660 an ounce in early Asian trading on Tuesday, FXStreet reported, as the dollar held near a 21-month high. CME FedWatch showed an 82.7% chance of a Fed rate rise on 27 January, and St. Louis Fed President Alberto Musalem said on Monday that rates need to rise through the spring, Reuters reported. Iran's navy said more tankers caught fire after striking mines near the Strait of Hormuz, which US Central Command called false, and Brent crude traded near $85 to $86 a barrel on Monday. Fed rate rises and the strong dollar remain the main weight on gold, while central bank buying and the conflict with Iran work the other way. Bearish weight is 7 and bullish weight 4 out of 11, a reading of -0.55 with medium confidence.",
+  "headline": "Gold back near $3,700 in Asian trade as yields slip, with US producer prices due at 13:30 GMT",
+  "summary": "Spot gold climbed back towards $3,700 an ounce in Asian trading on Tuesday as Treasury yields slid, FXStreet reported, after falling below $3,700 on Monday as the dollar rallied, Kitco reported. Markets priced an 85% chance of another Fed rate rise at the January meeting, and the dollar index was near a 21-month high of 105.97 on Tuesday. Iran's navy said five tankers caught fire after hitting mines in the Strait of Hormuz on Monday, but Brent crude slipped to $84.09 a barrel early on Tuesday, near its lowest since early August, Reuters reported. Fed rate rises and the strong dollar remain the main weight on gold, while central bank buying and the conflict with Iran work the other way. Bearish weight is 7 and bullish weight 4 out of 11, a reading of -0.55 with medium confidence.",
   "factors": [
     {
       "name": "US interest rates",
       "direction": "bearish",
       "weight": 3,
-      "detail": "The Fed raised rates by a quarter point to 4.00% to 4.25% on 9 December, and its projections show at least another half point of rises in 2027, FXStreet reported. On Monday St. Louis Fed President Alberto Musalem said \"I see a few more rate increases\" through the spring, Reuters reported, and CME FedWatch showed an 82.7% chance of a rise at the 27 January meeting. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
+      "detail": "The Fed raised rates by a quarter point to 4.00% to 4.25% on 9 December, and its projections point to at least another half point of rises in 2027, FXStreet reported. Markets priced an 85% chance of another quarter point rise at the January meeting late on Monday, Kitco reported. St. Louis Fed President Alberto Musalem said on Monday he sees \"a few more rate increases\", and Chicago Fed President Austan Goolsbee and Richmond Fed President Thomas Barkin, who become voting members in January, have voiced concern about inflation. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
       "source": {
-        "title": "Business Recorder (Reuters): Fed's Musalem tells CNBC that interest rates need to rise",
-        "url": "https://www.brecorder.com/news/40453568/feds-musalem-tells-cnbc-that-interest-rates-need-to-rise"
+        "title": "Kitco: Gold and silver prices slide as U.S. dollar rallies ahead of PPI",
+        "url": "https://www.kitco.com/news/article/2026-12-14/gold-and-silver-prices-slide-us-dollar-rallies-ahead-ppi-kitco-pm-report"
       }
     },
     {
       "name": "US dollar and Treasury yields",
       "direction": "bearish",
       "weight": 2,
-      "detail": "The dollar was near a 21-month high in early Asian trading on Tuesday, FXStreet reported. The 10-year Treasury yield was 4.84% on Monday, down from 4.88% late Friday, AP reported. A stronger dollar makes gold more expensive for buyers paying in other currencies, and higher yields raise the cost of holding gold.",
+      "detail": "The dollar index was near a 21-month high of 105.97 in Asian trading on Tuesday, FXStreet reported. The 10-year Treasury yield fell below 4.85% on Monday, Kitco reported, and yields slid further on Tuesday, which helped gold recover towards $3,700. A stronger dollar makes gold more expensive for buyers paying in other currencies, and higher yields raise the cost of holding gold.",
       "source": {
-        "title": "FXStreet: Gold slumps to near $3,650 on hawkish Fed stance, US PPI data looms",
-        "url": "https://www.fxstreet.com/news/gold-slumps-to-near-3-650-on-hawkish-fed-stance-us-ppi-data-looms-202612142326"
+        "title": "FXStreet: Euro edges lower against strengthening US Dollar ahead of looming ECB rate decision",
+        "url": "https://www.fxstreet.com/news/euro-edges-lower-against-strengthening-us-dollar-ahead-of-looming-ecb-rate-decision-202612150112"
       }
     },
     {
@@ -62,29 +62,45 @@
       "name": "Iran and the Strait of Hormuz",
       "direction": "bullish",
       "weight": 2,
-      "detail": "Iran's navy said that tankers caught fire after striking sea mines in the Strait of Hormuz, claims that could not be independently verified and that US Central Command called false, The National reported. The Houthis said they attacked the Jeddah port and an East-West pipeline pumping station in Saudi Arabia on Saturday, and Kuwait said its air defences were countering drones on Monday. Brent crude was at $85.88 a barrel early on Monday, up 1.22%. The risk of wider fighting in the Gulf usually supports safe asset demand, though gold fell on Monday as the dollar and rate outlook dominated.",
+      "detail": "Iran's navy said five tankers caught fire in the Strait of Hormuz on Monday and blamed naval mines, according to state media, as attacks on tankers there continued for a second month, Reuters reported. Iranian state media also reported an attack on Ali Al Salem air base in Kuwait, and a Saudi-led coalition said it intercepted a Houthi missile aimed at Riyadh, FXStreet reported. Brent crude fell 0.81% to $84.09 a barrel early on Tuesday, near its lowest since early August. The risk of wider fighting in the Gulf usually supports safe asset demand, though lower oil prices ease inflation pressure.",
       "source": {
-        "title": "The National: Oil prices rise from four-month low over supply concerns amid escalating Hormuz attacks",
-        "url": "https://www.thenationalnews.com/business/energy/2026/12/14/oil-prices-today-hormuz-attacks/"
+        "title": "Business Recorder (Reuters): Oil slips on surplus concerns, even as Saudi Arabia cuts output",
+        "url": "https://www.brecorder.com/news/40453688/oil-slips-on-surplus-concerns-even-as-saudi-arabia-cuts-output"
       }
     }
   ],
   "news": [
     {
       "date": "2026-12-15",
-      "title": "Gold falls to around $3,660 in early Asian trade as the dollar holds near a 21-month high",
+      "title": "Gold climbs back towards $3,700 in Asian trade as Treasury yields slide",
       "source": "FXStreet",
-      "url": "https://www.fxstreet.com/news/gold-slumps-to-near-3-650-on-hawkish-fed-stance-us-ppi-data-looms-202612142326",
+      "url": "https://www.fxstreet.com/news/gold-advances-to-3-700-as-sliding-bond-yields-counter-fed-hike-bets-and-bullish-usd-202612150426",
+      "impact": "bullish",
+      "why": "Lower yields reduce the cost of holding gold, which pays no interest."
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Dollar index holds near a 21-month high of 105.97 before Thursday's ECB decision",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/news/euro-edges-lower-against-strengthening-us-dollar-ahead-of-looming-ecb-rate-decision-202612150112",
       "impact": "bearish",
-      "why": "A strong dollar and expectations of more Fed rate rises raise the cost of holding gold, which pays no interest."
+      "why": "A strong dollar makes gold more expensive for buyers paying in other currencies."
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Brent crude slips to $84.09 despite Iran saying five tankers caught fire near Hormuz",
+      "source": "Business Recorder (Reuters)",
+      "url": "https://www.brecorder.com/news/40453688/oil-slips-on-surplus-concerns-even-as-saudi-arabia-cuts-output",
+      "impact": "neutral",
+      "why": "Lower oil eases inflation pressure on the Fed, while continued attacks keep conflict risk high."
     },
     {
       "date": "2026-12-14",
-      "title": "CME FedWatch shows an 82.7% chance of a Fed rate rise on 27 January",
-      "source": "FXStreet",
-      "url": "https://www.fxstreet.com/news/gold-slumps-to-near-3-650-on-hawkish-fed-stance-us-ppi-data-looms-202612142326",
+      "title": "Gold falls below $3,700 as the dollar rallies and markets price an 85% chance of a January Fed rise",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-14/gold-and-silver-prices-slide-us-dollar-rallies-ahead-ppi-kitco-pm-report",
       "impact": "bearish",
-      "why": "Higher expected US rates make gold, which pays no interest, less attractive to hold."
+      "why": "Expected rate rises and a strong dollar raise the cost of holding gold."
     },
     {
       "date": "2026-12-14",
@@ -96,27 +112,11 @@
     },
     {
       "date": "2026-12-14",
-      "title": "10-year Treasury yield eases to 4.84% as AP says the Fed is likely to raise rates at least twice more in 2027",
-      "source": "AP",
-      "url": "https://www.bnnbloomberg.ca/markets/2026/12/14/us-stocks-remain-relatively-steady-following-last-weeks-sell-off/",
-      "impact": "neutral",
-      "why": "A small fall in yields eases the cost of holding gold, but the rate outlook behind them still weighs on it."
-    },
-    {
-      "date": "2026-12-14",
       "title": "Iran says more tankers caught fire after hitting mines near Hormuz; US Central Command calls the claims false",
       "source": "The National",
       "url": "https://www.thenationalnews.com/business/energy/2026/12/14/oil-prices-today-hormuz-attacks/",
       "impact": "bullish",
       "why": "More reported attacks on shipping raise the conflict risk that supports safe asset demand."
-    },
-    {
-      "date": "2026-12-12",
-      "title": "Houthis say they attacked Saudi Arabia's Jeddah port and an East-West pipeline pumping station",
-      "source": "The National",
-      "url": "https://www.thenationalnews.com/business/energy/2026/12/14/oil-prices-today-hormuz-attacks/",
-      "impact": "bullish",
-      "why": "Attacks spreading to Saudi energy sites widen the conflict risk that supports safe asset demand."
     },
     {
       "date": "2026-12-10",
@@ -195,10 +195,10 @@
   ],
   "watch": [
     "US producer prices for November at 13:30 GMT on Tuesday 15 December, and retail sales at 13:30 GMT on Wednesday 16 December.",
-    "Market odds of a Fed rate rise in January, which CME FedWatch put at 82.7%, and further comments from Fed officials.",
-    "The dollar, which was near a 21-month high on Tuesday, and Treasury yields.",
-    "Reports from the Strait of Hormuz and Saudi Arabia, where Iran and the Houthis claim attacks that US Central Command or others have not confirmed.",
-    "Rate decisions from the Bank of England and the ECB on Thursday 17 December, and from the Bank of Japan at the end of its 17 to 18 December meeting."
+    "Market odds of a Fed rate rise in January, priced at 85% on Monday, and comments from Fed officials such as Goolsbee and Barkin, who vote from January.",
+    "The dollar index, near a 21-month high of 105.97 on Tuesday, and Treasury yields, which slid in Asian trading.",
+    "Reports of attacks on tankers in the Strait of Hormuz and on Gulf states, and the price of oil, which is near its lowest since early August.",
+    "Rate decisions from the Bank of England and the ECB on Thursday 17 December, and from the Bank of Japan on Friday 18 December."
   ],
   "history": [
     {
@@ -339,6 +339,10 @@
     },
     {
       "updated": "2026-12-15T00:14:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T12:13:00Z",
       "fundamental": -0.55
     }
   ]
