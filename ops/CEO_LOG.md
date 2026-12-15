@@ -185,3 +185,13 @@ Judged: D47 applied (A36 now 14:07 and 16:07). D38 delivered to Drive folder 202
 | 54 | A41 every hour to every 3 hours, A33 once to twice a day (09:59, 21:59) until 18 Dec (drafted, refused in the scheduled run: ops/drafts/ceo-schedule-changes-2026-12-15.md) | A41 rows 100 to 105 went to 10 to 30 impression pages; A33 has done 1 of 11 page-one band pages | A33 band pages done (11 of 11 by 18 Dec); clicks on band pages | 18 Dec |
 | 55 | Builder rule for decision 52: slots 2 and 5 build king-pattern reels and mark "pattern": "king"; A13 tags fitting pitches "[king]" | 0 king pitches and no rule on 14 Dec, so decision 52 could not start | 2 king reels a day from 15 Dec; their YouTube views vs the other 5 | 18 Dec |
 - 2026-12-15 morning brief: https://docs.google.com/document/d/159JsRC1aOxWD2Xs0hE1sg8TvFsEBcqrQaYMeN6_0HYo/edit Small fix: ops/AGENTS.md showed A26 as paused; it runs daily 11:39 since 11 Dec.
+
+## 2026-12-15 (2 PM session, 14:11 Dhaka)
+Checked: Search Console API ok (06:36Z): 28 days 26 clicks, 14,123 impressions (baseline 6 and 5,650); 14 Dec had 7 clicks, the best day so far. Netlify: 73 deploys (today's noon deploy done), 888 credits, auto recharge off. ElevenLabs: 2,905 of 121,024 used; about 1,000 used since yesterday's check for a full day of reels on Flash v2.5 (about 150 per reel, far under the 400 estimate). Live: USD price page loads with today's prices.
+Judged: D54 applied (A41 every 3 hours at :43, A33 09:59 and 21:59 Dhaka). D51 Flash voice: cost judged early, kept (about 1,000 credits a day, the plan lasts months); views judged 18 Dec. D53 Pinterest: 0 impressions after 3 days, 26 pins; hold to 18 Dec as decided.
+Social reading (per reel, YouTube and Instagram views): two breakouts, different platforms. YouTube: 30 king 1,152 and 38 bacteria 989 (the rest 0 to 42). Instagram: 35 "Why white gold is not really white" 986 (the rest 0 to 180). YouTube rewards a big surprising claim; Instagram rewarded a practical question about gold people own.
+
+| # | Decision | Why | Measure | Judge on |
+|---|---|---|---|---|
+| 56 | Add a second pattern beside king: "practical", an everyday question about gold people own or buy (white gold, 916, why rings turn skin green). Slot 4 builds it from 16 Dec and marks "pattern": "practical"; A13 tags fitting pitches "[practical]" | Reel 35 got 986 Instagram views, 5x the next best | Instagram views of practical reels vs the rest | 19 Dec |
+| 57 | A42 ranks every reel by platform (YouTube and Instagram separately) in social-growth.md and keeps a top 5 per platform | The two platforms reward different stories; one blended ranking hides that | Ranking present each A42 run | 17 Dec |

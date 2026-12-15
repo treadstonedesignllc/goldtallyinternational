@@ -7,13 +7,13 @@ Every employee is a scheduled agent that follows `ops/PROTOCOL.md`. Times are Dh
 | ID | Job title | Team | Works |
 |---|---|---|---|
 | A40 | General Manager (leads everyone, reports to Claude) | Leadership | 05:31, 11:31, 17:31, 23:31 |
-| A41 | Search Click Optimiser (one page an hour, day and night) | SEO | every hour at :43 |
+| A41 | Search Click Optimiser (one page an hour, day and night) | SEO | every 3 hours at :43 UTC (to 18 Dec) |
 | A08 | Weekly business analyst (measures and recommends; Claude is CEO) | Leadership | Monday 09:07 |
 | A09 | Head of Operations | Leadership | every 3 hours at :52 |
 | A07 | Growth Analyst | Leadership | Sunday 17:19 |
 | A31 | Senior SEO Director (strategy and site architecture) | Senior SEO group | daily 07:23 |
 | A32 | Senior International and Local SEO Specialist | Senior SEO group | daily 08:41 |
-| A33 | Senior Content SEO and E-E-A-T Specialist | Senior SEO group | daily 09:59 |
+| A33 | Senior Content SEO and E-E-A-T Specialist | Senior SEO group | 09:59, 21:59 |
 | A34 | Senior Technical SEO Auditor | Senior SEO group | daily 11:17 |
 | A35 | Senior Authority and Off-page SEO Specialist | Senior SEO group | daily 12:35 |
 | A20 | Head of SEO (keyword strategy) | SEO | daily 10:03 |
