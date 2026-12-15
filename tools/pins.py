@@ -230,6 +230,9 @@ CODE_TITLES = {
     # Titles that name the page, not what people search for (A42, 14 Dec 2026); each claim is in the page's own description.
     "Gold Facts and Figures: Units, Karats, Density, Formulas": "Gold facts: troy ounce and tola in grams, karats, density, melting point",
     "Dubai vs home gold price": "Dubai gold price vs India, Pakistan, UK and US in your currency",
+    # Jewellery questions people search (A42, 15 Dec 2026): the white gold reel was our best Instagram reel; each claim is in the page's own description.
+    "White Gold vs Yellow Gold: Which Is Worth More?": "White gold vs yellow gold: which is worth more, rhodium plating and care",
+    "Gold plated vs gold filled vs vermeil": "Gold plated vs gold filled vs vermeil: how long each lasts and what it is worth",
 }
 BOARD_LINES = {
     "gold-price-today": "Live gold price per gram, tola and ounce in your own currency, updated through the day.",
