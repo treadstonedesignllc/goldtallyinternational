@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-15T12:13:00Z",
-  "price_note": "Spot gold climbed back towards $3,700 an ounce in Asian trading on Tuesday 15 December, FXStreet reported, after falling below $3,700 on Monday 14 December, Kitco reported.",
+  "updated": "2026-12-15T12:21:00Z",
+  "price_note": "Spot gold was trading around $3,704 an ounce on Tuesday 15 December at 10:54 GMT, FXStreet reported, up from a Monday low of $3,653.89 after a fall of nearly 2% that day, Reuters reported.",
   "fundamental": {
     "score": -0.55,
     "confidence": "Medium"
   },
-  "headline": "Gold back near $3,700 in Asian trade as yields slip, with US producer prices due at 13:30 GMT",
-  "summary": "Spot gold climbed back towards $3,700 an ounce in Asian trading on Tuesday as Treasury yields slid, FXStreet reported, after falling below $3,700 on Monday as the dollar rallied, Kitco reported. Markets priced an 85% chance of another Fed rate rise at the January meeting, and the dollar index was near a 21-month high of 105.97 on Tuesday. Iran's navy said five tankers caught fire after hitting mines in the Strait of Hormuz on Monday, but Brent crude slipped to $84.09 a barrel early on Tuesday, near its lowest since early August, Reuters reported. Fed rate rises and the strong dollar remain the main weight on gold, while central bank buying and the conflict with Iran work the other way. Bearish weight is 7 and bullish weight 4 out of 11, a reading of -0.55 with medium confidence.",
+  "headline": "Gold recovers to about $3,704 before US producer prices, as the dollar touches a fresh 21-month high",
+  "summary": "Spot gold rose to around $3,704 an ounce on Tuesday morning, FXStreet reported, after falling nearly 2% on Monday on expectations of further US rate rises, Reuters reported. The dollar index briefly rose above 106.00 to a fresh 21-month high before easing to about 105.93, while a recent slide in Treasury yields gave gold some support. US producer prices for November are due at 13:30 GMT, and economists expect a 0.2% monthly fall and an annual rate of 5.9%, down from 6.5%, FXStreet reported. Fed rate rises and the strong dollar remain the main weight on gold, while central bank buying and the conflict with Iran work the other way. Bearish weight is 7 and bullish weight 4 out of 11, a reading of -0.55 with medium confidence.",
   "factors": [
     {
       "name": "US interest rates",
@@ -22,17 +22,17 @@
       "name": "US dollar and Treasury yields",
       "direction": "bearish",
       "weight": 2,
-      "detail": "The dollar index was near a 21-month high of 105.97 in Asian trading on Tuesday, FXStreet reported. The 10-year Treasury yield fell below 4.85% on Monday, Kitco reported, and yields slid further on Tuesday, which helped gold recover towards $3,700. A stronger dollar makes gold more expensive for buyers paying in other currencies, and higher yields raise the cost of holding gold.",
+      "detail": "The dollar index briefly rose above 106.00 to a fresh 21-month high on Tuesday and was around 105.93 at 10:54 GMT, FXStreet reported. The 10-year Treasury yield fell below 4.85% on Monday, Kitco reported, and FXStreet said the recent slide in US bond yields was supporting gold. A stronger dollar makes gold more expensive for buyers paying in other currencies, and higher yields raise the cost of holding gold.",
       "source": {
-        "title": "FXStreet: Euro edges lower against strengthening US Dollar ahead of looming ECB rate decision",
-        "url": "https://www.fxstreet.com/news/euro-edges-lower-against-strengthening-us-dollar-ahead-of-looming-ecb-rate-decision-202612150112"
+        "title": "FXStreet: Gold rebounds toward $3,700 ahead of US PPI data",
+        "url": "https://www.fxstreet.com/news/gold-rebounds-toward-3-700-ahead-of-us-ppi-data-202612151054"
       }
     },
     {
       "name": "US inflation",
       "direction": "bearish",
       "weight": 1,
-      "detail": "US consumer prices fell 0.1% in November and annual inflation was 3.7%, with core inflation at 2.9%, according to the Bureau of Labor Statistics. Musalem said inflation is \"persistent and broad-based\", Reuters reported. Inflation well above the Fed's 2% goal supports the case for further rate rises.",
+      "detail": "US consumer prices fell 0.1% in November and annual inflation was 3.7%, with core inflation at 2.9%, according to the Bureau of Labor Statistics. Producer prices rose 0.3% in October and 6.5% over 12 months, the BLS said; November producer prices are due at 13:30 GMT on 15 December, with economists expecting a 0.2% monthly fall and an annual rate of 5.9%, FXStreet reported. Inflation well above the Fed's 2% goal supports the case for further rate rises.",
       "source": {
         "title": "Bureau of Labor Statistics: Consumer Price Index, November 2026",
         "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm"
@@ -72,19 +72,19 @@
   "news": [
     {
       "date": "2026-12-15",
-      "title": "Gold climbs back towards $3,700 in Asian trade as Treasury yields slide",
+      "title": "Gold rebounds to around $3,704 as the dollar index briefly tops 106.00 before US producer prices",
       "source": "FXStreet",
-      "url": "https://www.fxstreet.com/news/gold-advances-to-3-700-as-sliding-bond-yields-counter-fed-hike-bets-and-bullish-usd-202612150426",
-      "impact": "bullish",
-      "why": "Lower yields reduce the cost of holding gold, which pays no interest."
+      "url": "https://www.fxstreet.com/news/gold-rebounds-toward-3-700-ahead-of-us-ppi-data-202612151054",
+      "impact": "neutral",
+      "why": "Gold recovered on lower bond yields, while a dollar at a 21-month high limited the move."
     },
     {
       "date": "2026-12-15",
-      "title": "Dollar index holds near a 21-month high of 105.97 before Thursday's ECB decision",
-      "source": "FXStreet",
-      "url": "https://www.fxstreet.com/news/euro-edges-lower-against-strengthening-us-dollar-ahead-of-looming-ecb-rate-decision-202612150112",
-      "impact": "bearish",
-      "why": "A strong dollar makes gold more expensive for buyers paying in other currencies."
+      "title": "Spot gold up 0.8% at $3,695.36 in Asian trade after nearly 2% fall on Monday",
+      "source": "Business Recorder (Reuters)",
+      "url": "https://www.brecorder.com/news/40453726/gold-prices-climb-with-us-inflation-data-in-focus",
+      "impact": "bullish",
+      "why": "Buying after Monday's fall shows demand at lower prices, with producer price data still to come."
     },
     {
       "date": "2026-12-15",
@@ -101,6 +101,14 @@
       "url": "https://www.kitco.com/news/article/2026-12-14/gold-and-silver-prices-slide-us-dollar-rallies-ahead-ppi-kitco-pm-report",
       "impact": "bearish",
       "why": "Expected rate rises and a strong dollar raise the cost of holding gold."
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Fund manager Axel Merk says the Fed may be near peak hawkishness, a key question for gold in 2027",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-14/golds-2027-outlook-hinges-fed-may-be-near-peak-hawkishness-axel-merk",
+      "impact": "neutral",
+      "why": "The path of Fed rates is the main force on the cost of holding gold."
     },
     {
       "date": "2026-12-14",
@@ -125,14 +133,6 @@
       "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
       "impact": "neutral",
       "why": "Lower monthly prices ease pressure on the Fed, but annual inflation stays well above its 2% goal."
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Global gold ETFs lose $1.6 billion in November, ending four months of inflows",
-      "source": "World Gold Council",
-      "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12",
-      "impact": "bearish",
-      "why": "Fund selling reduces investment demand for gold."
     }
   ],
   "calendar": [
@@ -140,7 +140,7 @@
       "when": "2026-12-15T13:30:00Z",
       "event": "US producer price index (PPI) for November",
       "country": "US",
-      "why": "Producer prices feed into the inflation outlook that shapes Fed rate decisions.",
+      "why": "Economists expect a 0.2% monthly fall, FXStreet reported; producer prices feed into the inflation outlook that shapes Fed rate decisions.",
       "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
     },
     {
@@ -194,9 +194,9 @@
     }
   ],
   "watch": [
-    "US producer prices for November at 13:30 GMT on Tuesday 15 December, and retail sales at 13:30 GMT on Wednesday 16 December.",
-    "Market odds of a Fed rate rise in January, priced at 85% on Monday, and comments from Fed officials such as Goolsbee and Barkin, who vote from January.",
-    "The dollar index, near a 21-month high of 105.97 on Tuesday, and Treasury yields, which slid in Asian trading.",
+    "US producer prices for November at 13:30 GMT on Tuesday 15 December, against an expected 0.2% monthly fall, and retail sales at 13:30 GMT on Wednesday 16 December.",
+    "Market odds of a Fed rate rise in January, priced at 85% on Monday, and comments from Fed officials.",
+    "The dollar index, which briefly rose above 106.00 to a 21-month high on Tuesday, and Treasury yields, which have slid in recent sessions.",
     "Reports of attacks on tankers in the Strait of Hormuz and on Gulf states, and the price of oil, which is near its lowest since early August.",
     "Rate decisions from the Bank of England and the ECB on Thursday 17 December, and from the Bank of Japan on Friday 18 December."
   ],
@@ -343,6 +343,10 @@
     },
     {
       "updated": "2026-12-15T12:13:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T12:21:00Z",
       "fundamental": -0.55
     }
   ]
