@@ -1,0 +1,18 @@
+{
+ "source": "xaus.com",
+ "source_url": "https://xaus.com/api/v1/history",
+ "unit": "USD per troy ounce, daily close",
+ "note": "Daily closes since 1 Dec 2026, kept for the daily market reports; filled from gold-closes.json by build/content_reports.py",
+ "closes": {
+  "2026-12-01": 3604.69,
+  "2026-12-02": 3661.57,
+  "2026-12-03": 3733.81,
+  "2026-12-04": 3792.49,
+  "2026-12-07": 3778.35,
+  "2026-12-08": 3758.92,
+  "2026-12-09": 3835.32,
+  "2026-12-10": 3682.91,
+  "2026-12-11": 3730.96,
+  "2026-12-14": 3664.63
+ }
+}

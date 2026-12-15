@@ -29,6 +29,55 @@ for fp in FILES:
         by_day[day] = b
 DAYS = sorted(by_day, reverse=True)
 
+# A33 (15 Dec): searchers of a dated report want that day's price by karat ("gold rate 9 december 2026" at 7.8).
+# Each report prints the xaus.com daily close for its own day as a per gram table. gold-closes.json keeps only
+# 45 closes, so closes since 1 Dec 2026 are kept in report-closes.json and never dropped (the table stays).
+_DATA = os.path.join(HERE, "..", "src", "static", "data")
+_ARCH = os.path.join(_DATA, "report-closes.json")
+OZT_G, TOLA_G = 31.1034768, 11.6638
+try:
+    CLOSES = json.load(open(_ARCH, encoding="utf-8")).get("closes", {})
+except Exception:
+    CLOSES = {}
+try:
+    _gc = json.load(open(os.path.join(_DATA, "gold-closes.json"), encoding="utf-8"))
+    _new = {p["d"]: float(p["c"]) for p in _gc.get("points", []) if p.get("d", "") >= "2026-12-01" and 500 < float(p.get("c", 0)) < 50000}
+except Exception:
+    _new = {}
+if any(CLOSES.get(k) != v for k, v in _new.items()):
+    CLOSES.update(_new)
+    with open(_ARCH, "w", encoding="utf-8") as _f:
+        json.dump({"source": "xaus.com", "source_url": "https://xaus.com/api/v1/history", "unit": "USD per troy ounce, daily close",
+                   "note": "Daily closes since 1 Dec 2026, kept for the daily market reports; filled from gold-closes.json by build/content_reports.py",
+                   "closes": dict(sorted(CLOSES.items()))}, _f, indent=1)
+        _f.write("\n")
+
+
+def karat_table(day):
+    """Per gram, per 10 g and per tola USD value by karat from the day's close; empty when no close is known."""
+    c = CLOSES.get(day)
+    if not c:
+        return ""
+    prev = [d for d in sorted(CLOSES) if d < day]
+    move = ""
+    if prev:
+        pc = CLOSES[prev[-1]]
+        ch = (c - pc) / pc * 100
+        move = f" That was {'up' if ch >= 0 else 'down'} {abs(ch):.1f}% from the {long_date(prev[-1])} close of ${pc:,.2f}."
+    rows = ""
+    for k, pur, mark in ((24, 1.0, "999"), (22, 0.9167, "916"), (21, 0.875, "875"), (18, 0.75, "750"), (14, 0.585, "585")):
+        g = c / OZT_G * pur
+        rows += f'<tr><th scope="row">{k}K ({mark})</th><td>${g:,.2f}</td><td>${g * 10:,.2f}</td><td>${g * TOLA_G:,.2f}</td></tr>'
+    g24, g22 = c / OZT_G, c / OZT_G * 0.9167
+    return (f'<h2>Gold price per gram on {long_date(day)}, by karat</h2>'
+            f'<p><strong>Gold closed at ${c:,.2f} per troy ounce on {long_date(day)}, which is ${g24:,.2f} per gram of 24K gold and ${g22:,.2f} per gram of 22K gold.</strong>{move} '
+            f'The close is the xaus.com daily close in US dollars, so it can differ from the intraday price quoted above.</p>'
+            f'<div class="tbl-wrap"><table class="tbl"><caption class="sr">Gold value by karat on {long_date(day)} in US dollars</caption>'
+            f'<thead><tr><th scope="col">Karat</th><th scope="col">Per gram</th><th scope="col">Per 10 g</th><th scope="col">Per tola (11.6638 g)</th></tr></thead><tbody>{rows}</tbody></table></div>'
+            f'<p>Figures are the gold content only, calculated from the close (1 troy ounce = 31.1035 g; 22K = 91.67% gold). Shop prices in India, the Gulf, Bangladesh and elsewhere add import duty, taxes, making charges and a dealer margin, and follow local rate announcements, so local shop rates for this day differ from these figures. '
+            f'For today\'s rate in your currency, see the <a href="/gold-price/">live gold price</a>, for example in <a href="/gold-price/inr/">Indian rupees</a>, <a href="/gold-price/aed/">UAE dirhams</a> or <a href="/gold-price/pkr/">Pakistani rupees</a>. '
+            f'Source: <a href="https://xaus.com/api/v1/history" rel="noopener nofollow" target="_blank">xaus.com daily history</a>.</p>')
+
 
 def long_date(day):
     d = datetime.date.fromisoformat(day)
@@ -51,6 +100,7 @@ def report(day, b, prev_day, next_day):
 <p class="mt1"><span class="sx-pill sx-{_dir(f)}">Fundamental reading: {_label(f)} ({f:+.2f})</span></p></div></div></section>
 <section class="band"><div class="wrap layout"><article class="prose">
 <p><strong>{e(b["price_note"])}</strong></p>
+{karat_table(day)}
 <p>{e(b["summary"])}</p>
 <h2>What moved gold</h2><ul>{factors}</ul>
 <h2>The news behind it</h2><ul>{news}</ul>

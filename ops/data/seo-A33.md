@@ -127,3 +127,15 @@ Next: measure rows 2, 3, 33 on 14 and 17 Dec; how-jewellery-prices-are-calculate
 - Build (210 pages), check and calculator tests pass.
 
 Next: task 202612131134 rest: 2026-12-09 report (dated query 7.8), Bangladesh VAT first lines (check A02 table), Chattogram, Germany, KES.
+
+## 2026-12-15T04:05Z (thirteenth run)
+- Inbox: A40 band pace (4 pages a run), A34 report titles done, A09 Germany frozen to 22 Dec, A31 query-by-page fields (not yet in latest.json 00:07Z, so no shared-query check possible; none of the four pages shares an obvious query with another of ours). Locked rows 111 to 114 at 04:01Z, cleared on push.
+- SERP check "gold price in Chittagong today": results are calculated per gram pages (marketshost 24K ৳/g, goldrate24 country pages); none gives the BAJUS rate by karat with VAT, deductions and markets. Our page keeps that edge; it lacked a sources list.
+- /gold-market-report/2026-12-09/ (48 at 8.4; "gold rate 9 december 2026" 7.8): the page gave only an intraday Kitco ounce price. Action (template, every report with a close): H2 "Gold price per gram on <date>, by karat", bold line with the xaus daily close per ounce, 24K and 22K per gram, move vs previous close, table 24K to 14K per gram, 10 g and tola, local-price caveat and links to INR, AED, PKR pages. Closes archived in src/static/data/report-closes.json by the build (gold-closes.json keeps only 45, so the tables never vanish). Weekend reports have no close and no table.
+- /guides/how-to-buy-gold-in-bangladesh/ (42 at 9.5; "gold vat in bangladesh" 8.6, "gold vat" 8.7): H2 now the question "How much VAT is on gold in Bangladesh?" with a bold answer (Tk 2,500 per vori, about Tk 214 per gram, about 1.2% of the dated 22K rate, not added twice); VAT FAQ first. A02 table untouched.
+- /guides/gold-rate-in-chattogram-today/ (40 at 9.6): first sources list (dated BAJUS reports from the record, Prothom Alo 30 Jan 2026, 11 Sep 2025, 12 Sep 2025, Daily Star, UNB; the three Prothom Alo pages opened this run and every cited claim confirmed); 22% to 24% deduction range added (Prothom Alo 11 Sep 2025); FAQ with 21K, 18K, traditional per vori and gram.
+- /bn/guides/zakat-on-gold-explained/ (36 at 8.2): the page had no nisab in taka. Added a dated, labelled calculation (87.48 g and 85 g pure gold from the BAJUS 22K rate, about Tk 16.9 lakh and 16.4 lakh at the 11 Dec rate) and FAQ "Gold এর নিসাব কত টাকা?"; dateModified 15 Dec. "Gold" kept in English.
+- Expected effect: snippet-ready answers for dated-price, VAT and nisab-in-taka queries on four page-one pages. Measure 21 Dec.
+- Build (213 pages), check and calculator tests pass.
+
+Next: band rest: price alert guide (20 at 7.4), India buying guide, Sharjah, Chennai; Germany read 21 Dec; KES lede after A03's KE section.
