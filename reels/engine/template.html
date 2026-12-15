@@ -6958,13 +6958,14 @@ function drawBactria(o, sc, lt) {
     const kq = eb(prog(lt, k0 - .1, .4));
     o.key.style.opacity = clamp(kq * 1.6, 0, 1) * (1 - prog(lt, sw0 - .2, .3)); o.key.setAttribute("transform", "translate(700 200) scale(" + (.5 + .5 * kq).toFixed(3) + ") rotate(" + (Math.sin(lt * 6) * 4).toFixed(1) + ")");
     popIn(o.tKeys, kq, 700, 66);
-    const aq = eo(prog(lt, sw0 - .3, .5)), cutting = prog(lt, sw0 + .1, 1.6);
+    const cutD = Math.max(.5, w0 - sw0 - .05), opT = sw0 + .1 + cutD;
+    const aq = eo(prog(lt, sw0 - .3, .5)), cutting = prog(lt, sw0 + .1, cutD);
     const sx = 760 - 160 * aq, sy = 380 - 150 + 300 * cutting;
-    o.saw.style.opacity = clamp(aq * 2, 0, 1) * (1 - prog(lt, sw0 + 1.8, .3));
+    o.saw.style.opacity = clamp(aq * 2, 0, 1) * (1 - prog(lt, opT, .25));
     o.saw.setAttribute("transform", "translate(" + sx.toFixed(1) + " " + sy.toFixed(1) + ") scale(.8)");
     o.blade.setAttribute("transform", "rotate(" + ((lt * 1400) % 360).toFixed(1) + ")");
     const cut = cutting > 0 && cutting < 1;
-    o.cut.setAttribute("opacity", cutting > 0 ? (cut ? 1 : .7 * (1 - prog(lt, sw0 + 1.8, .4))).toFixed(2) : 0);
+    o.cut.setAttribute("opacity", cutting > 0 ? (cut ? 1 : .7 * (1 - prog(lt, opT, .3))).toFixed(2) : 0);
     o.cut.setAttribute("d", "M124 -144 L124 " + (-144 + 288 * cutting).toFixed(1));
     o.sparks.forEach((p, k) => {
       if (!cut) { p.setAttribute("opacity", 0); return; }
@@ -6973,7 +6974,7 @@ function drawBactria(o, sc, lt) {
       p.setAttribute("cx", x.toFixed(1)); p.setAttribute("cy", y.toFixed(1)); p.setAttribute("opacity", (1 - u).toFixed(2));
     });
     popIn(o.tSaw, eb(prog(lt, w0 - .1, .45)), 468, 650);
-    const op = eo(prog(lt, sw0 + 1.8, .6));
+    const op = eo(prog(lt, opT, .4));
     o.door.setAttribute("transform", "translate(-150 0) scale(" + (1 - .88 * op).toFixed(3) + " 1) translate(150 0)");
     o.inside.style.opacity = op > 0 ? 1 : 0;
     o.glow.setAttribute("opacity", (op * (.8 + .2 * Math.sin(lt * 5))).toFixed(2));
