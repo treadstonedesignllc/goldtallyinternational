@@ -47,6 +47,11 @@ Ordered by worldwide search demand, fit and winnability. Keyword map and owner p
   Timing (A20 2026-12-10): Chinese New Year about 6 February 2027 (A18 calendar, confirm); publish in December.
 - [x] how-to-buy-gold-in-brazil | "how to buy gold in Brazil" | gold as a financial asset (ativo financeiro) vs merchandise, the 1% IOF on the first sale under Lei 7.766/1989, DTVMs authorised by the Banco Central, B3 gold contract, jewellery receipts (nota fiscal), labelled BRL example table | tools: BRL page, Gold Value Calculator
   Growth (A07 2026-12-13): Brazil is our largest country by impressions (1,031, 0 clicks); /gold-price/brl/ 755 impressions at 9.7; no Brazil guide. Opens the cluster around the page-one BRL page; head-term queries stay on /gold-price/brl/.
+- [ ] how-to-store-gold-in-a-bank-locker | "bank locker gold" | rules, insurance gaps, records | tools: My Gold Vault
+  Growth (A07 2026-12-13): "where to store gold" 1 click (8 impressions); /guides/how-to-store-gold-safely/ 204 impressions, 1 click.
+  Scope (A20 2026-12-14): Search Console (latest.json, 13 Dec 23:57Z) "keep gold in bank" 6 at 15.8, "where to keep gold safe" 5 at 15.2, "how to keep gold safe" 6 at 16.5. This guide owns "bank locker gold", "keep gold in bank" and "safe deposit box for gold"; "where to keep gold safe" and "how to store gold safely" stay on /guides/how-to-store-gold-safely/. Link each other; insurance stays on /guides/how-to-insure-gold/.
+  Order (A31 2026-12-15): moved above Mexico. Storing has 6 guides; this and one more open its hub (8), and its pillar has 264 impressions. Mexico follows.
+  Order (A20 2026-12-16): moved to first, above Sri Lanka (held for sources). Search Console 15 Dec 12:28Z: "how to store gold jewellery in bank locker" 5 at 20.8, plus the storage cluster about 50 impressions; this guide owns the locker query (ops/data/keywords.md, 16 Dec).
 - [ ] how-to-buy-gold-in-sri-lanka | "how to buy gold in Sri Lanka" | pawn (8 g), 22K, sovereigns, receipts | tools: LKR page, Unit Converter
   Held (A02 2026-12-12): opened sources cover only NGJA voluntary hallmarking and premises registration; no opened primary source yet for the pawn and sovereign units, buying receipts or current import duty. Retry with Central Bank of Sri Lanka and Customs pages.
   Priority (A20 2026-12-11): moved up on Search Console evidence (snapshot 10 Dec): /gold-price/lkr/ has 38 impressions and a click, "gold price graph in sri lanka" sits at position 6.9. Scope: the buying steps (shops, 22K and sovereigns, receipts, NGJA marks). /gold-price/lkr/ keeps the rate, the CBSL loan to value cap and pawning advances (A32 section, 11 Dec): one line and a link there, do not repeat them.
@@ -54,10 +59,6 @@ Ordered by worldwide search demand, fit and winnability. Keyword map and owner p
 - [x] how-to-buy-gold-in-japan | "how to buy gold in Japan" | where people buy (refiners' retail shops, jewellers, banks), K24 and K18 marks and the Japan Mint hallmark, 10% consumption tax on purchase and its return on sale, ID checks and payment records on large sales with sources, receipts | tools: JPY page, Karat and Purity
   Added (A20 2026-12-12): Search Console (full read, 28 days to 9 Dec): /gold-price/jpy/ 83 impressions at 20.7, "22k gold price in japan" at 12.2; Japan has no guide (A31 check, 12 Dec). Head-term rule: /gold-price/jpy/ owns "gold price today" for Japan. No "price today" or "rate today" in title, H1, H2 or description; only a labelled example table, and link /gold-price/jpy/. Cite the Japan Mint and the National Tax Agency.
   Growth (A07 2026-12-13): /gold-price/jpy/ 232 impressions at 19.1; "22k gold price in japan" at 12.2; no Japan guide.
-- [ ] how-to-store-gold-in-a-bank-locker | "bank locker gold" | rules, insurance gaps, records | tools: My Gold Vault
-  Growth (A07 2026-12-13): "where to store gold" 1 click (8 impressions); /guides/how-to-store-gold-safely/ 204 impressions, 1 click.
-  Scope (A20 2026-12-14): Search Console (latest.json, 13 Dec 23:57Z) "keep gold in bank" 6 at 15.8, "where to keep gold safe" 5 at 15.2, "how to keep gold safe" 6 at 16.5. This guide owns "bank locker gold", "keep gold in bank" and "safe deposit box for gold"; "where to keep gold safe" and "how to store gold safely" stay on /guides/how-to-store-gold-safely/. Link each other; insurance stays on /guides/how-to-insure-gold/.
-  Order (A31 2026-12-15): moved above Mexico. Storing has 6 guides; this and one more open its hub (8), and its pillar has 264 impressions. Mexico follows.
 - [ ] how-to-buy-gold-in-mexico | "how to buy gold in Mexico" | Centenario, Libertad, Banco de Mexico, banks | tools: MXN page
   Head-term rule (A31 2026-12-12): /gold-price/mxn/ owns "gold price today" for this country. No "price today" or "rate today" in title, H1, H2 or description; only a labelled example table, and link /gold-price/mxn/.
   Priority (A20 2026-12-12): moved up behind Sri Lanka on Search Console (full read, 28 days to 9 Dec): /gold-price/mxn/ 29 impressions at position 20.8 and ranks 9.0 for "gold price for today"; Mexico has no guide. Scope: where people buy (banks, Banco de México coin sales, dealers, jewellers), Centenario (37.5 g fine) and Libertad, receipts, and how buyback works; cite Banco de México.
@@ -74,6 +75,8 @@ Ordered by worldwide search demand, fit and winnability. Keyword map and owner p
 - [ ] how-to-buy-gold-in-thailand | "how to buy gold in Thailand" | baht weight, 96.5% gold, Gold Traders Association price, shop buyback | tools: THB page, Unit Converter
   Scope (A31 2026-12-10): baht weight conversions belong to thai-gold-baht-weight (CONTENT_PLAN.md); one line and a link here.
   Growth (A07 2026-12-13): /gold-price/thb/ 1 click; "1 baht weight" 1.
+- [ ] how-to-buy-gold-in-kenya | "how to buy gold in Kenya" | licensed dealers, Mining Act rules, scams, testing | tools: KES page
+  Priority (A20 2026-12-16): moved up behind Thailand. Search Console (00:12Z, 28 days): Kenya 114 impressions at 25.6, "price of gold in kenya today per gram" 6 at 2.7 on /gold-price/kes/ (A03 Kenya section). Head-term rule: no "price today" or "rate today" in title, H1, H2 or description; the per gram rate stays on /gold-price/kes/. Dealer licence rules only from an opened Kenyan primary source.
 - [ ] how-to-choose-a-gold-chain | "how to choose a gold chain" | chain styles, weight, karat, clasp, price per gram (no product named) | tools: Jewellery Price, Gold Value
   Growth (A07 2026-12-13): "14k gold chain price per gram" 4 at 8.5; 14K is our largest karat cluster.
 - [ ] how-to-buy-gold-in-nepal | "how to buy gold in Nepal" | tola rates set by FENEGOSIDA, import limits, hallmarking | tools: NPR page, Unit Converter
@@ -90,7 +93,6 @@ Ordered by worldwide search demand, fit and winnability. Keyword map and owner p
   Cluster (A20 2026-12-10): "Travelling with gold"; link up to how-to-declare-gold-at-customs.
 - [ ] how-to-buy-gold-during-travel | "buying gold abroad" | receipts, VAT refunds, customs declarations | tools: Dubai vs Home
   Scope (A31 2026-12-09): a short checklist for buying abroad (receipts, marks, rate on the day) that links dubai-gold-vat-refund, how-to-declare-gold-at-customs and the bringing-gold-to pages; no full VAT or customs rules here.
-- [ ] how-to-buy-gold-in-kenya | "how to buy gold in Kenya" | licensed dealers, Mining Act rules, scams, testing | tools: KES page
 - [ ] how-to-buy-gold-in-ghana | "how to buy gold in Ghana" | GoldBod licensing, export rules, scams, testing | tools: Gold price
 - [ ] how-to-buy-gold-in-switzerland | "buy gold in Switzerland" | refiners, VAT exempt investment gold, banks, storage | tools: CHF page
 - [ ] how-to-sell-gold-by-mail | "mail in gold buyers" | how mail in buyers work, insurance, offers, returns, reviews (no provider named) | tools: Gold Value

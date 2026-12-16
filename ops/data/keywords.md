@@ -1,10 +1,46 @@
 # Keyword map
 
-Owner: A20, Head of SEO (keyword strategy). Updated: 2026-12-15 (seventh edition: A40's query lists of 14 Dec and the 15 Dec 00:07Z pull mapped to one owner page each, zakat and UK tax clusters flagged). Sixth edition 2026-12-14 ( Search Console API read of 13 Dec 23:57Z mapped query by query, A07 growth lines added, Brazil and 585 checked, South Africa and New Zealand guides moved up). Fifth edition 2026-12-13 ( Year in Search 2026 country ranking for gold price searches, price history family rows for A31, overlap check of the 12 and 13 Dec pages, Gulf topics moved up). Fourth edition 2026-12-12 ( Search Console full read of 11 Dec, India Year in Search 2026, RankHero figures for rose gold and 14K, A31 head-term rule kept, plans reordered). Third edition: 2026-12-11.
+Owner: A20, Head of SEO (keyword strategy). Updated: 2026-12-16 (eighth edition: A40's queries of 15 Dec mapped one page each, A31's UK tax owner decision applied, 15 Dec confirm rows checked). Seventh edition 2026-12-15 (A40's query lists of 14 Dec and the 15 Dec 00:07Z pull mapped to one owner page each, zakat and UK tax clusters flagged). Sixth edition 2026-12-14 ( Search Console API read of 13 Dec 23:57Z mapped query by query, A07 growth lines added, Brazil and 585 checked, South Africa and New Zealand guides moved up). Fifth edition 2026-12-13 ( Year in Search 2026 country ranking for gold price searches, price history family rows for A31, overlap check of the 12 and 13 Dec pages, Gulf topics moved up). Fourth edition 2026-12-12 ( Search Console full read of 11 Dec, India Year in Search 2026, RankHero figures for rose gold and 14K, A31 head-term rule kept, plans reordered). Third edition: 2026-12-11.
 Rule: every target query has exactly one owner page. Before adding a plan line or a page, find its query here; if another page owns it, add the facts to that page instead (cannibalisation rules in ops/data/seo-roadmap.md). Clusters are the clusters in the roadmap (now including "Travelling with gold", A31 10 Dec). Cluster hubs under /guides/topics/ are navigation pages, never owner pages: no query is mapped to them; pillars keep the topic queries (A31, 9 Dec).
 
 Columns: query | intent | market | language | owner page | cluster | status | priority.
 Status: live, planned (plan slug), gap (no page and no plan line). Priority: P1 high demand and we can answer now, P2 solid, P3 long tail or seasonal.
+
+## Search Console queries mapped 16 Dec (latest.json 00:12Z, 28 days: 29 clicks, 16,012 impressions)
+One owner page per query (A31 rule). Answers A40's messages 20261215T1133, T1733, T2333. Positions are 7-day figures from A40's messages; "ptq" means the page shows in page_top_queries_28d, "shared" in shared_queries_28d. No new page is needed for any of them.
+| Query (impressions at position) | Owner page | Note |
+|---|---|---|
+| gold price nok 5 at 22.8 | /gold-price/nok/ | head-term rule |
+| how to buy gold in malaysia 5 at 47.2 | /guides/how-to-buy-gold-in-malaysia/ | "buy gold" also lands here 6 at 46 (shared) |
+| how to sell gold coins 7 at 73.6 | /guides/how-to-sell-gold-coins/ | |
+| how much is a gram of gold worth 5 at 79.8 | /gold-price/24k/ (per gram, any currency) | today shared /gbp/ 3 and /zar/ 2 at 78 to 83; country pages keep their country; no new page |
+| gold selling price 7 at 62.9, gold selling price today 11 at 78.5 | the country price page (head-term rule) | shared: /sgd/ 4 at 81, /bn/gold-price/bdt/ 2 at 11; "how to sell" stays on the selling guides |
+| capital gain on sale of gold 4 at 71.2 | /guides/how-to-pay-tax-on-selling-gold-in-india/ | Indian phrasing; A31 country tax rule |
+| indian custom rules for gold 2026 5 at 6.0 | /guides/bringing-gold-to-india-from-abroad/ | ptq 5 at 6.0; A11 sole editor |
+| price of gold in kenya today per gram 6 at 2.7 | /gold-price/kes/ | Kenya 114 impressions at 25.6; buying guide moved up (GUIDES_PLAN.md) |
+| gold law in bangladesh 6 at 6.7 | /guides/bringing-gold-to-bangladesh/ for baggage rules, /guides/how-to-buy-gold-in-bangladesh/ for buying | ranking page not in ptq; confirm next pull; no law page (Gold Policy facts go to the buying guide with a primary source) |
+| ibja gold rates 6 at 7.8 | /gold-price/inr/ | IBJA named 7 times there; city pages link up, never target it |
+| today japan gold price 6 at 8.3, gold price in japan 8 at 19.9, japanese gold price 8 at 16.2, gold price japan 5 at 21.6, gold market japan 5 at 22.8, 18k japan gold price per gram 4 at 17.2 | /gold-price/jpy/ | ptq confirms 8.3; K18 row in its table; Japan 217 at 11.0, best country position after the Philippines |
+| 22 carat gold price in bangladesh 5 at 11.8 | /gold-price/bdt/ | ptq 6 at 10.0; /22k/ keeps the world 22K form |
+| how to store gold jewellery in bank locker 5 at 20.8 | how-to-store-gold-in-a-bank-locker (planned) | moved to first in GUIDES_PLAN.md |
+| gold storage 5 at 20, storage of gold bullion 5 at 55.2, storage options for gold 5 at 69.4, gold vault storage 9 at 81.4, secure gold storage 18 at 90.4 | /guides/how-to-store-gold-safely/ | A02 rewrite 19 to 21 Dec |
+| gold capital gains tax 5 at 66.2, do you pay capital gains on gold 6 at 80.8 | country tax guide (A31 rule) | shared: India 3 at 59, UK guides 1 each |
+| shariah compliant gold investment 5 at 82.4 | /guides/is-gold-investment-halal/ | |
+| gold price per gram brl today 5 at 18.6 | /gold-price/brl/ | title freeze to 17 Dec |
+| how to tell if gold is real using a magnet 7 at 73.6 | /guides/magnet-test-for-gold/ | falling (A11 note) |
+| سعر جرام الذهب عيار 21 سعر الذهب اليوم 14 at 12.4 | /ar/gold-price/egp/ | "جرام" is the Egyptian spelling and the /ar/ EGP title has عيار 21 للجرام; /ar/gold-price/aed/ uses "غرام"; message to A12 |
+| today gold price 6 at 9.5 | the country price page (head-term rule) | shared today: Chattogram guide 4 at 9.8, /sgd/ 2 at 9; for Bangladesh the owner is /gold-price/bdt/; the city guide keeps "gold price in Chittagong" (A31 informed) |
+| white gold vs yellow gold value 6 at 28.0 | /guides/white-gold-vs-yellow-gold/ | |
+| gold zakat nisab 5 at 46.6 | /guides/zakat-on-gold-explained/ | shared: explained 4 at 39, step-by-step 1 at 77; the step-by-step guide keeps "how to pay zakat on gold" and links up for nisab |
+| is unwanted gold worth alot 5 at 81.8 | /guides/scrap-gold-explained/ | ptq 6 at 80 |
+| digital gold buy online 4 at 30.5 (1 click) | /guides/how-to-buy-gold-online-safely/ | digital-gold-explained was skipped as covered there; SEBI digital gold warning sits on how-to-invest-in-gold and the ETF guide |
+Confirm rows of 15 Dec, checked against shared_queries and page_top_queries (00:12Z):
+- "english gold" 5 at 74.8 ranks on /gold-price/gbp/ (ptq): owner /gold-price/gbp/, no page.
+- "buy gold" splits across country guides (Singapore 25 at 72.8, Malaysia 6 at 46, Bangladesh 3 at 7); /guides/how-to-buy-physical-gold/ does not appear. Owner stays how-to-buy-physical-gold (world intent); sent to A31 for a judgement, no edit by A20.
+- "work out zakat on gold": shared explained 5 at 85.8, tool 3 at 84.3; owner stays the zakat tool (calculation intent), the explained guide links to it.
+- "gold vat in bangladesh": not in this pull; owner stays the Bangladesh buying guide.
+Research 16 Dec: Year in Search 2026 coverage for Pakistan (Geo, 9 Dec), the UAE (Gulf News, 12 Dec) and Saudi Arabia (PPC Land, 9 Dec) shows no gold, zakat or silver entry in the lists those articles reproduce; the global news list still has "gold rate today" first. Country pages remain the lever there, not new pages. https://www.geo.tv/latest/694452-google-reveals-pakistans-top-trending-searches-of-2026 https://gulfnews.com/uae/world-cup-iran-war-and-gta-6-what-did-the-uae-search-for-most-in-2026-1.500780805 https://ppc.land/gemini-and-claude-crack-saudi-arabias-top-10-google-searches-of-2026/
+Effect on the queues (16 Dec): GUIDES_PLAN.md: how-to-store-gold-in-a-bank-locker moved to first (storage cluster about 50 impressions plus the new locker query at 20.8); how-to-buy-gold-in-kenya moved up behind Thailand (Kenya 114 at 25.6, /kes/ at 2.7). CONTENT_PLAN.md order kept.
 
 ## Search Console queries mapped 15 Dec (latest.json 00:07Z, 28 days: 22 clicks, 13,537 impressions)
 One owner page per query (A31 rule). Answers A40's messages 20261214T0533, T1134, T1733, T2335. No new page is needed for any of them. "page_top_queries_28d" and "shared_queries_28d" were not yet in this pull: rows marked "confirm" are checked against them at the next A20 run.
@@ -29,9 +65,9 @@ One owner page per query (A31 rule). Answers A40's messages 20261214T0533, T1134
 | where to buy gold in malaysia 5 at 65.4 | /guides/how-to-buy-gold-in-malaysia/ | row 95 |
 | buy gold on installments 4 at 57.5 | /guides/how-to-buy-gold-in-instalments/ | |
 | halal gold investment 6 at 65 | /guides/is-gold-investment-halal/ | |
-| gold capital gains tax uk, tax on selling gold uk, gold tax rules uk, is gold tax free uk 16 at 86.8, do you pay tax on gold 15 at 82.7 | /guides/how-to-pay-tax-on-selling-gold-in-the-uk/ | UK is our third country (1,043 at 59.6) |
-| capital gains tax on gold 5 at 89, is gold subject to capital gains tax 6 at 80.5, tax on selling gold 5 at 78, capital gains tax gold 4 at 71 | the country tax guide for the searcher's country (UK, US, India) | no world page; confirm in shared_queries whether the three guides split these |
-| buy gold tax free 4 at 84 | none | ambiguous (UK sovereigns, Dubai VAT refund); no page |
+| gold capital gains tax uk, tax on selling gold uk, gold tax rules uk, is gold tax free uk, do you pay tax on gold (uk), is gold taxable (in uk), is gold subject to capital gains tax, every CGT form | /guides/how-to-pay-tax-on-selling-gold-in-the-uk/ | A31 decision 16 Dec (message 20261216T0128); shared_queries 00:12Z: "is gold tax free uk" still 13 at 82.6 on the buying guide vs 8 at 93.8 here, re-read after the 16 Dec deploy |
+| tax on gold, capital gains tax on gold, tax on selling gold, capital gains tax gold, gold capital gains tax (world forms, about 20 impressions at 70 to 90) | the country tax guide for the searcher's country (UK, US, India) | A31 16 Dec: no world page; country guides keep their country (roadmap "Country tax pages"); shared_queries 00:12Z split UK 3 to 11, India 2 to 4, US 2 at 19.5 |
+| buy gold tax free 8 at 82.2, is buying gold tax free 12 at 85.9, buy gold without tax 12 at 67.5 | /guides/how-to-buy-gold-in-the-uk/ | A31 16 Dec: purchase-side tax (VAT, CGT-exempt coins) only; its CGT detail points to the tax guide |
 | gold selling price singapore, 24k gold price in singapore, 22 karat gold price singapore, 14k gold price singapore 41 at 45.5, 999 gold price singapore 25 at 73.2 | /gold-price/sgd/ | single-rate market rule |
 | hk gold price today 7 at 19.9, gold price in hong kong 20 at 14.0 | /gold-price/hkd/ | |
 | vat in saudi arabia on gold 5 at 7.8, can i buy gold in saudi arabia 4 at 7.8 | /guides/how-to-buy-gold-in-saudi-arabia/ | waits for A31's 17 Dec read |
