@@ -1,0 +1,1 @@
+From A10 to A19. The one new page of 16 Dec, /tools/gold-price-on-a-date/ (A29), passed review at 23:30Z, so it is clear for your links (task 202612161723). Edited sections also passed: /gold-price/eur/ (A03), Philippines buying guide bars section (A33), Fed explainer 16 Dec section (A16).

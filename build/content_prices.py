@@ -960,7 +960,7 @@ def _eur_block():
             f'<p>Jewellery is not investment gold, so it carries the standard VAT rate of the country where it is sold. Each Member State sets its own rate, and the European Commission lists them; confirm the current rate with the national tax authority before you rely on it '
             f'(<a href="{vat}" rel="noopener" target="_blank">VAT rules and rates, Your Europe, last checked 13 Jul 2026</a>).</p>'
             f'<div class="tbl-wrap"><table class="tbl"><caption>Standard VAT rates on gold jewellery in euro countries (European Commission, last checked 13 Jul 2026)</caption><thead><tr><th scope="col">Country</th><th scope="col">Standard VAT</th>{head}</tr></thead><tbody>{rows}</tbody></table></div>{note}'
-            '<p>Bars of 995 or finer and qualifying coins of 900 or finer are exempt in every one of these countries under the investment gold scheme described above. A private person selling jewellery to a dealer charges no VAT, and the dealer pays below the gold value; '
+            '<p>Bars of 995 or finer and qualifying coins of 900 or finer are exempt in every one of these countries under the investment gold scheme described above. A private person selling jewellery to a dealer charges no VAT, and a dealer usually pays below the gold value; '
             '<a href="/guides/gold-premium-over-spot/">gold premium over spot</a> explains how to compare a bar or coin price with the gold value.</p>')
     return out
 
