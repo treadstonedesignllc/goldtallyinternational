@@ -1,1 +1,284 @@
-{}
+{
+ "id": "sample-58",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "music": "rise",
+ "title": "The gold throne that vanished",
+ "lesson": "Shah Jahan, the Mughal emperor who built the Taj Mahal, ordered the Peacock Throne; it took seven years to make and accounts say it held over a tonne of gold with rubies, emeralds, pearls and diamonds, perhaps even the Koh-i-Noor. It was said to cost twice the Taj Mahal. In 1739 Nader Shah of Persia captured Delhi and carried it off; after he was killed by his own men the throne disappeared, most likely broken up, and no part of it has been proven to survive.",
+ "surprise": "A throne said to cost twice as much as the Taj Mahal, with over a tonne of gold, simply disappeared, and no part of it is proven to survive.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "temple",
+   "camera": "punch",
+   "prop": {
+    "type": "throne",
+    "pos": "left",
+    "size": 400
+   },
+   "title": "A gold throne simply vanished.",
+   "highlight": [
+    "gold",
+    "vanished."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "throne",
+     "s": "whoosh"
+    },
+    {
+     "at": "vanished,",
+     "s": "impact"
+    },
+    {
+     "at": "nobody",
+     "s": "pop"
+    }
+   ],
+   "say": "An emperor's throne of gold and jewels vanished, and nobody knows where it went."
+  },
+  {
+   "type": "story",
+   "setting": "temple",
+   "prop": {
+    "type": "throne",
+    "pos": "left",
+    "size": 400
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "throne,",
+     "s": "pop"
+    },
+    {
+     "at": "go?",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "So what was this throne, and where did all that gold go?"
+  },
+  {
+   "type": "peacock",
+   "mode": "build",
+   "title": "Seven years to make",
+   "name_cue": "Peacock",
+   "taj_cue": "Taj",
+   "seven_cue": "seven",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "Peacock",
+     "s": "whoosh"
+    },
+    {
+     "at": "Taj",
+     "s": "pop"
+    },
+    {
+     "at": "seven",
+     "s": "ding"
+    }
+   ],
+   "say": "It's the Peacock Throne. Shah Jahan, the emperor behind the Taj Mahal, ordered it, and craftsmen spent seven years making it."
+  },
+  {
+   "type": "peacock",
+   "mode": "gems",
+   "title": "Gold, gems and a famous diamond",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "tonne",
+     "s": "impact"
+    },
+    {
+     "at": "rubies,",
+     "s": "pop"
+    },
+    {
+     "at": "emeralds,",
+     "s": "pop"
+    },
+    {
+     "at": "pearls",
+     "s": "pop"
+    },
+    {
+     "at": "diamonds.",
+     "s": "pop"
+    },
+    {
+     "at": "Koh-i-Noor",
+     "s": "ding"
+    }
+   ],
+   "say": "Accounts say it held over a tonne of gold, with rubies, emeralds, pearls and diamonds. Even the Koh-i-Noor was said to sit in it."
+  },
+  {
+   "type": "peacock",
+   "mode": "cost",
+   "title": "Pricier than the Taj Mahal",
+   "sticker": {
+    "text": "WOW!"
+   },
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "twice",
+     "s": "riser"
+    },
+    {
+     "at": "Taj",
+     "s": "coin"
+    }
+   ],
+   "say": "It was said to cost twice as much as the Taj Mahal itself."
+  },
+  {
+   "type": "peacock",
+   "mode": "raid",
+   "title": "Then the throne left India",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "1739,",
+     "s": "impact"
+    },
+    {
+     "at": "carried",
+     "s": "whoosh"
+    },
+    {
+     "at": "Persia.",
+     "s": "pop"
+    }
+   ],
+   "say": "Then in 1739, Nader Shah of Persia captured Delhi and carried the throne all the way back to Persia."
+  },
+  {
+   "type": "peacock",
+   "mode": "break",
+   "title": "The twist",
+   "riser": true,
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "whoosh2"
+    },
+    {
+     "at": "disappeared,",
+     "s": "impact"
+    },
+    {
+     "at": "broken",
+     "s": "whoosh"
+    },
+    {
+     "at": "jewels.",
+     "s": "coin"
+    }
+   ],
+   "say": "Here's the twist. Nader Shah was later killed by his own men, and the throne disappeared, most likely broken up for its gold and jewels."
+  },
+  {
+   "type": "peacock",
+   "mode": "gone",
+   "title": "Still missing",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "shrug"
+   },
+   "sfx": [
+    {
+     "at": "No",
+     "s": "pop"
+    },
+    {
+     "at": "survive.",
+     "s": "ding"
+    }
+   ],
+   "say": "No part of it has ever been proven to survive."
+  },
+  {
+   "type": "end",
+   "line": "A throne of gold, gone",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "rust,",
+     "s": "pop"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "But gold doesn't rot or rust, so that gold may still be out there. I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "An emperor's throne of gold and jewels vanished, and nobody knows where it went.\n\nThe Peacock Throne was ordered by Shah Jahan, the Mughal emperor behind the Taj Mahal, and took seven years to make. Accounts say it held over a tonne of gold, with rubies, emeralds, pearls and diamonds, and the Koh-i-Noor diamond was said to be set in it. It was said to have cost twice as much as the Taj Mahal.\n\nIn 1739 Nader Shah of Persia captured Delhi and carried the throne back to Persia. After he was killed by his own men, the throne disappeared, most likely broken up for its gold and jewels. No part of it has ever been proven to survive.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#history",
+  "#peacockthrone",
+  "#mughal",
+  "#losttreasure",
+  "#kohinoor"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-peacock-throne",
+ "sources": [
+  "Wikipedia, Peacock Throne (opened by the builder 2026-12-16): commissioned by Shah Jahan; 'It took seven years to complete'; 'costing twice as much as the construction of the Taj Mahal'; Lahori's account lists the Koh-i-Noor among its stones, 'said to form one of the eyes of a peacock'; 'Persian troops left Delhi at the beginning of May 1739, taking with them the throne as a war trophy'; 'When Nader Shah was assassinated by his officers ... the throne disappeared, most probably being dismantled or destroyed for its valuables'; 'No structural parts proven to be of the Mughal Peacock Throne survived.' https://en.wikipedia.org/wiki/Peacock_Throne",
+  "DailyArt Magazine, The Peacock Throne of Shah Jahan (opened 2026-12-16): 'took 7 years to complete'; 'More than 2500 lbs. of gold and 500 lbs. of precious gemstones'; emeralds, rubies, diamonds, sapphires and pearls; 'believed to have cost twice as much as the Taj Mahal'; Nadir Shah 'assassinated by his own bodyguards'; looters 'dismantled the Peacock Throne'. https://www.dailyartmagazine.com/the-peacock-throne-of-shah-jahan/",
+  "Sahapedia, Thrones of India (opened 2026-12-16): 'believed to have been wrought out of 1150 kg of gold and 230 kg of precious stones'; 'said to have cost him twice as much as the Taj Mahal'; the Koh-i-Noor 'was one of the many historical stones to adorn it'; 'In 1739, Nadir Shah ... capturing Delhi and took the peacock throne ... to Persia.' https://www.sahapedia.org/thrones-india-shah-jahans-peacock-throne-tipu-sultans-tiger-throne",
+  "OUPblog, This Day in World History, Nadir Shah takes Delhi (opened 2026-12-16): 'On March 21, 1739, Nādir Shāh ... completed his conquest of the Mughal Empire by capturing Delhi'; among the loot 'carried away was the fabled Peacock Throne'; killed 'by members of his own army'. https://blog.oup.com/2012/03/nadir-shah-delhi-peacock-throne"
+ ],
+ "notes": "Built from backlog pitch 78 (slot 6, 2026-12-16). Gold weight kept as 'accounts say' (DailyArt and Sahapedia only). Death year left out (1747 vs 1749 in sources); who broke it up left out (officers or bodyguards vs Kurds): 'most likely broken up' follows Wikipedia. New prop throne, new scene type peacock (build, gems, cost, raid, break, gone)."
+}

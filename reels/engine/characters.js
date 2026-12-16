@@ -491,6 +491,56 @@ function goldRockPagodaSvg(id) {
 }
 function goldRockSvg(id) { return goldRockBodySvg(id) + goldRockPagodaSvg(id); }
 function propEsc(v) { return String(v).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]); }
+/* ---------- Peacock Throne (58.json): Shah Jahan's jewelled gold throne with a peacock on the canopy and a fanned tail behind the back.
+   Base centre 0,0, about 380 wide and 440 tall. ptThroneDefs(id) once per svg; ptThroneParts(id) returns the parts so scenes can build or break it piece by piece. ---------- */
+function ptThroneDefs(id) {
+  const lg = (k, a, b, c) => '<linearGradient id="' + id + k + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="' + a + '"/>' + (c ? '<stop offset=".55" stop-color="' + b + '"/><stop offset="1" stop-color="' + c + '"/>' : '<stop offset="1" stop-color="' + b + '"/>') + '</linearGradient>';
+  return lg("g", "#FFF0B8", "#F0C75A", "#B07D22") + lg("d", "#E8B848", "#B07D22", "#7A5210") + lg("r", "#D8424E", "#9A1E2A") + lg("f", "#2FA59A", "#1E6E7A", "#16485E") + lg("b", "#3E7FD0", "#1E4A9A");
+}
+function ptGem(x, y, r, kind) {
+  if (kind === "ruby") return '<path d="M' + x + ' ' + (y - r) + ' L' + (x + r) + ' ' + y + ' L' + x + ' ' + (y + r) + ' L' + (x - r) + ' ' + y + 'Z" fill="#E0384A" stroke="#6A0E18" stroke-width="3"/><path d="M' + (x - r * .4) + ' ' + (y - r * .2) + ' L' + x + ' ' + (y - r * .7) + '" stroke="#FFC4CA" stroke-width="3" stroke-linecap="round"/>';
+  if (kind === "emerald") return '<rect x="' + (x - r * .75) + '" y="' + (y - r) + '" width="' + (r * 1.5) + '" height="' + (r * 2) + '" rx="' + (r * .3) + '" fill="#2FBF7A" stroke="#0E5A34" stroke-width="3"/><rect x="' + (x - r * .35) + '" y="' + (y - r * .6) + '" width="' + (r * .7) + '" height="' + (r * 1.2) + '" fill="#8FF0C0" opacity=".55"/>';
+  if (kind === "pearl") return '<circle cx="' + x + '" cy="' + y + '" r="' + r + '" fill="#FFFDF4" stroke="#B8AE98" stroke-width="2"/><circle cx="' + (x - r * .35) + '" cy="' + (y - r * .35) + '" r="' + (r * .3) + '" fill="#FFFFFF"/>';
+  // diamond
+  return '<path d="M' + (x - r) + ' ' + (y - r * .3) + ' L' + (x - r * .5) + ' ' + (y - r) + ' L' + (x + r * .5) + ' ' + (y - r) + ' L' + (x + r) + ' ' + (y - r * .3) + ' L' + x + ' ' + (y + r) + 'Z" fill="#E6F6FF" stroke="#5A7A9A" stroke-width="3"/><path d="M' + (x - r) + ' ' + (y - r * .3) + ' L' + (x + r) + ' ' + (y - r * .3) + ' M' + (x - r * .5) + ' ' + (y - r) + ' L' + x + ' ' + (y + r) + ' L' + (x + r * .5) + ' ' + (y - r) + '" stroke="#8AB4D4" stroke-width="2" fill="none"/>';
+}
+function ptThroneParts(id) {
+  const G = 'url(#' + id + 'g)', D = 'url(#' + id + 'd)', E = '#7A5210';
+  const P = {};
+  // the fanned peacock tail behind the back: 13 feathers on a half circle around 0,-230
+  P.fan = Array.from({ length: 13 }, (_, k) => { const a = (-90 + (k - 6) * 14) * Math.PI / 180, L = 190, x = Math.cos(a) * L, y = -230 + Math.sin(a) * L;
+    return '<path d="M0 -230 L' + x.toFixed(1) + ' ' + y.toFixed(1) + '" stroke="#C9A24B" stroke-width="5"/><ellipse cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" rx="30" ry="42" transform="rotate(' + ((k - 6) * 14) + ' ' + x.toFixed(1) + ' ' + y.toFixed(1) + ')" fill="url(#' + id + 'f)" stroke="#0E3A3A" stroke-width="3"/>' +
+      '<circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="16" fill="' + G + '" stroke="' + E + '" stroke-width="2"/><circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="9" fill="url(#' + id + 'b)"/>'; }).join("");
+  // two slim pillars holding the canopy
+  P.pillars = [-160, 160].map(x => '<rect x="' + (x - 14) + '" y="-372" width="28" height="302" rx="8" fill="' + G + '" stroke="' + E + '" stroke-width="4"/>' + [-330, -270, -210, -150].map(y => '<rect x="' + (x - 18) + '" y="' + y + '" width="36" height="10" rx="4" fill="' + D + '"/>').join("")).join("");
+  // the throne back: a cusped Mughal arch panel
+  P.back = '<path d="M-104 -150 L-104 -290 Q-104 -330 -60 -340 Q-30 -346 0 -372 Q30 -346 60 -340 Q104 -330 104 -290 L104 -150Z" fill="' + G + '" stroke="' + E + '" stroke-width="6"/>' +
+    '<path d="M-74 -160 L-74 -280 Q-74 -306 -44 -312 Q-20 -318 0 -340 Q20 -318 44 -312 Q74 -306 74 -280 L74 -160Z" fill="' + D + '" opacity=".55"/>';
+  // stepped base
+  P.base = '<rect x="-190" y="-34" width="380" height="34" rx="6" fill="' + D + '" stroke="' + E + '" stroke-width="5"/><rect x="-166" y="-66" width="332" height="34" rx="6" fill="' + G + '" stroke="' + E + '" stroke-width="5"/>' +
+    [-120, -40, 40, 120].map(x => '<rect x="' + (x - 18) + '" y="-26" width="36" height="16" rx="4" fill="#FFF0B8" opacity=".5"/>').join("");
+  // seat box with legs and the red cushion
+  P.seat = [-120, 120].map(x => '<path d="M' + (x - 18) + ' -66 L' + (x - 12) + ' -100 L' + (x + 12) + ' -100 L' + (x + 18) + ' -66Z" fill="' + D + '" stroke="' + E + '" stroke-width="4"/>').join("") +
+    '<rect x="-136" y="-160" width="272" height="64" rx="10" fill="' + G + '" stroke="' + E + '" stroke-width="6"/><rect x="-120" y="-188" width="240" height="34" rx="16" fill="url(#' + id + 'r)" stroke="#5A0E16" stroke-width="5"/>' +
+    '<path d="M-150 -150 Q-170 -190 -146 -214 L-130 -206 Q-146 -184 -132 -160Z M150 -150 Q170 -190 146 -214 L130 -206 Q146 -184 132 -160Z" fill="' + G + '" stroke="' + E + '" stroke-width="4"/>';
+  // the canopy: a cusped roof on the pillars
+  P.canopy = '<path d="M-196 -366 L196 -366 L180 -392 Q120 -404 60 -420 Q30 -436 0 -440 Q-30 -436 -60 -420 Q-120 -404 -180 -392Z" fill="' + G + '" stroke="' + E + '" stroke-width="6" stroke-linejoin="round"/>' +
+    '<rect x="-200" y="-376" width="400" height="18" rx="6" fill="' + D + '" stroke="' + E + '" stroke-width="4"/>' + Array.from({ length: 9 }, (_, k) => '<path d="M' + (-180 + k * 45) + ' -358 q22 26 45 0" fill="none" stroke="' + E + '" stroke-width="4"/>').join("");
+  // the peacock on top of the canopy, facing right, tail sweeping left
+  P.bird = '<g transform="translate(0 -436) scale(.72)"><path d="M-10 -20 Q-90 -6 -130 26 Q-80 20 -20 6Z" fill="url(#' + id + 'f)" stroke="#0E3A3A" stroke-width="3"/>' + [-110, -80, -50].map((x, k) => '<circle cx="' + x + '" cy="' + (18 - k * 5) + '" r="7" fill="' + G + '"/>').join("") +
+    '<ellipse cx="0" cy="-26" rx="34" ry="24" fill="url(#' + id + 'b)" stroke="#0E2A5A" stroke-width="4"/><path d="M18 -40 Q30 -70 26 -88" stroke="#1E4A9A" stroke-width="14" fill="none" stroke-linecap="round"/><circle cx="28" cy="-92" r="13" fill="url(#' + id + 'b)" stroke="#0E2A5A" stroke-width="3"/>' +
+    '<path d="M40 -92 L54 -88 L40 -84Z" fill="#E8B848"/><circle cx="31" cy="-95" r="3" fill="#111"/>' + [[-6, -120], [0, -122], [6, -120]].map(([dx, dy]) => '<path d="M28 -104 L' + (28 + dx) + ' ' + (dy + 4) + '" stroke="#1E4A9A" stroke-width="2"/><circle cx="' + (28 + dx) + '" cy="' + dy + '" r="4" fill="' + G + '"/>').join("") +
+    '<path d="M-8 -4 L-8 6 M8 -4 L8 6" stroke="' + E + '" stroke-width="4"/></g>';
+  // jewels, each group its own part
+  P.rubies = [[-90, -128], [-30, -128], [30, -128], [90, -128], [-160, -110], [160, -110]].map(([x, y]) => ptGem(x, y, 14, "ruby")).join("");
+  P.emeralds = [[-160, -300], [-160, -240], [-160, -180], [160, -300], [160, -240], [160, -180], [-60, -48], [60, -48]].map(([x, y]) => ptGem(x, y, 12, "emerald")).join("");
+  P.pearls = Array.from({ length: 15 }, (_, k) => ptGem(-182 + k * 26, -352, 7, "pearl")).join("") + Array.from({ length: 9 }, (_, k) => ptGem(-88 + k * 22, -170, 6, "pearl")).join("");
+  P.diamonds = [[-60, -290], [60, -290], [-60, -210], [60, -210], [0, -180]].map(([x, y]) => ptGem(x, y, 13, "diamond")).join("");
+  P.koh = ptGem(0, -262, 30, "diamond") + '<circle cx="0" cy="-262" r="46" fill="none" stroke="#FFF6D2" stroke-width="4" opacity=".6"/>';
+  return P;
+}
+const PT_ORDER = ["fan", "pillars", "back", "base", "seat", "canopy", "bird", "rubies", "emeralds", "pearls", "diamonds", "koh"];
+function ptThroneSvg(id) { const P = ptThroneParts(id); return '<defs>' + ptThroneDefs(id) + '</defs>' + PT_ORDER.map(k => P[k]).join(""); }
 function prop(type, label) {
   const lab = label ? `<text x="200" y="380" text-anchor="middle" font-family="Inter" font-weight="800" font-size="40" fill="#F7F1E3">${label}</text>` : "";
   const P = {
@@ -561,6 +611,7 @@ function prop(type, label) {
     goldpile: `<defs><linearGradient id="pgp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".55" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><radialGradient id="pgpg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".6"/><stop offset="1" stop-color="#FFC93A" stop-opacity="0"/></radialGradient></defs><ellipse cx="200" cy="250" rx="210" ry="160" fill="url(#pgpg)"/>` +
       [4, 3, 2, 1].map((cnt, row) => Array.from({ length: cnt }, (_, c) => { const x = 200 + (c - (cnt - 1) / 2) * 92, y = 340 - row * 48; return `<path d="M${x - 40} ${y - 20} L${x + 40} ${y - 20} L${x + 48} ${y + 20} L${x - 48} ${y + 20}Z" fill="url(#pgp)" stroke="#7A5210" stroke-width="5" stroke-linejoin="round"/><path d="M${x - 32} ${y - 12} L${x + 32} ${y - 12}" stroke="#FFF6D2" stroke-width="4" opacity=".8"/>`; }).join("")).join("") +
       `<ellipse cx="66" cy="352" rx="44" ry="16" fill="url(#pgp)" stroke="#7A5210" stroke-width="4"/><ellipse cx="338" cy="356" rx="40" ry="14" fill="url(#pgp)" stroke="#7A5210" stroke-width="4"/><path d="M200 110 l8 -26 l8 26 l26 8 l-26 8 l-8 26 l-8 -26 l-26 -8Z" fill="#FFF6D2" opacity=".9"/>`,
+    throne: '<g transform="translate(200 392) scale(.72)">' + ptThroneSvg("pthr") + '</g>',
     bar: `<path d="M70 250 L120 120 L300 120 L350 250Z" fill="#E3B54A" stroke="#A8761C" stroke-width="6"/><path d="M120 120 L300 120 L280 150 L140 150Z" fill="#FFF0B8" opacity=".6"/><text x="210" y="215" text-anchor="middle" font-family="Inter" font-weight="800" font-size="34" fill="#7A5514">999.9</text>`
   };
   const own = type === "phone" || (type === "magnifier" && String(label || "").trim().length <= 8);

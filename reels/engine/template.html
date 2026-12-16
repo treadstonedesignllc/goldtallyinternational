@@ -274,7 +274,7 @@ const S = R.scenes.map((sc, i) => {
     case "gauge": el = $('<div class="sc"><div class="kicker">' + esc(sc.label || "Gold Market Signal") + '</div><div class="gwrap"><svg viewBox="0 0 860 520"><defs><linearGradient id="ga" x1="0" x2="1"><stop offset="0" stop-color="#E0705F"/><stop offset=".5" stop-color="#C9A24B"/><stop offset="1" stop-color="#4FBF8B"/></linearGradient></defs><path d="M70 430 A360 360 0 0 1 790 430" fill="none" stroke="rgba(247,241,227,.10)" stroke-width="56" stroke-linecap="round"/><path class="garc" d="M70 430 A360 360 0 0 1 790 430" fill="none" stroke="url(#ga)" stroke-width="56" stroke-linecap="round" stroke-dasharray="1131" stroke-dashoffset="1131"/><g class="needle" style="transform-origin:430px 430px"><path d="M422 430 L430 120 L438 430 Z" fill="#F7F1E3"/><circle cx="430" cy="430" r="30" fill="#F0D48A"/></g><text x="70" y="512" fill="#B7AD98" font-size="28" font-family="Inter" text-anchor="middle">Bearish</text><text x="790" y="512" fill="#B7AD98" font-size="28" font-family="Inter" text-anchor="middle">Bullish</text></svg></div><div class="greading">' + esc(sc.reading) + '</div>' + (sc.score_text ? '<div class="gscore">' + esc(sc.score_text) + '</div>' : '') + '</div>'); break;
     case "breakdown": el = $('<div class="sc"><div class="title">' + esc(sc.title) + '</div>' + (sc.total ? '<div class="bdtotal">' + esc(sc.total) + '</div>' : '') + '<div class="bdbar">' + sc.parts.map(p => '<i class="bdseg" style="background:' + (p.color || "#C9A24B") + '"></i>').join("") + '</div>' + sc.parts.map(p => '<div class="bdrow"><i class="bdsw" style="background:' + (p.color || "#C9A24B") + '"></i><div><b>' + esc(p.label) + '</b>' + (p.note ? '<em>' + esc(p.note) + '</em>' : '') + '</div><span>0</span></div>').join("") + '</div>'); break;
     case "chain": el = $(chainHtml(sc)); break;
-    case "collide": case "earth": case "cube": case "wire": case "hammer": case "light": case "xray": case "versus": case "ageing": case "shield": case "flask": case "dig": case "scales": case "roots": case "leafzoom": case "treemap": case "route": case "rain": case "drop": case "words": case "balance": case "pie": case "family": case "atom": case "beam": case "thermo": case "scope": case "cup": case "statue": case "egg": case "foil": case "sea": case "lake": case "crown": case "core": case "quake": case "vault": case "varna": case "record": case "ransom": case "heist": case "hallmark": case "goldhat": case "rush": case "alloy": case "pyrite": case "edible": case "microbe": case "stool": case "fleece": case "reef": case "hoard": case "teeth": case "spike": case "erebus": case "bigcoin": case "brennus": case "liberty": case "trophy": case "raleigh": case "blanket": case "bactria": case "andes": case "noche": case "goldrock": case "filled": case "wash": el = $('<div class="sc"><div class="title">' + esc(sc.title) + '</div><div class="vis"></div></div>'); break;
+    case "collide": case "earth": case "cube": case "wire": case "hammer": case "light": case "xray": case "versus": case "ageing": case "shield": case "flask": case "dig": case "scales": case "roots": case "leafzoom": case "treemap": case "route": case "rain": case "drop": case "words": case "balance": case "pie": case "family": case "atom": case "beam": case "thermo": case "scope": case "cup": case "statue": case "egg": case "foil": case "sea": case "lake": case "crown": case "core": case "quake": case "vault": case "varna": case "record": case "ransom": case "heist": case "hallmark": case "goldhat": case "rush": case "alloy": case "pyrite": case "edible": case "microbe": case "stool": case "fleece": case "reef": case "hoard": case "teeth": case "spike": case "erebus": case "bigcoin": case "brennus": case "liberty": case "trophy": case "raleigh": case "blanket": case "bactria": case "andes": case "noche": case "goldrock": case "filled": case "wash": case "peacock": el = $('<div class="sc"><div class="title">' + esc(sc.title) + '</div><div class="vis"></div></div>'); break;
     case "end": el = $('<div class="sc end"><img src="' + LOGO + '" alt=""><div class="line">' + esc(sc.line) + '</div><div class="url">' + esc(sc.url || "goldtallyinternational.com") + '</div><div class="cta">' + esc(sc.cta || "Follow for a new gold fact every day") + '</div></div>'); break;
     default: el = $('<div class="sc"><div class="statement">' + esc(sc.text || "") + '</div></div>');
   }
@@ -284,7 +284,7 @@ const S = R.scenes.map((sc, i) => {
   if (sc.with) { buddy = $('<div class="buddy"></div>'); stage.appendChild(buddy); }
   if (sc.type === "number") { const L = (String(sc.prefix || "") + String(Math.round(sc.value)) + String(sc.suffix || "")).length; if (L > 6) el.querySelector(".num").style.fontSize = Math.max(110, Math.round(196 * 6.5 / L)) + "px"; }
   const arts = [...el.querySelectorAll(".sart .m")];
-  const vis = ({ collide: () => buildCollide(el), earth: () => buildEarth(el, sc), cube: () => buildCube(el, sc), wire: () => buildWire(el, sc), hammer: () => buildHammer(el, sc), light: () => buildLight(el, sc), xray: () => buildXray(el, sc), versus: () => buildVersus(el, sc), ageing: () => buildAgeing(el, sc), shield: () => buildShield(el, sc), flask: () => buildFlask(el, sc), dig: () => buildDig(el, sc), scales: () => buildScales(el, sc), roots: () => buildRoots(el, sc), leafzoom: () => buildLeafZoom(el, sc), treemap: () => buildTreeMap(el, sc), route: () => buildRoute(el, sc), rain: () => buildRain(el, sc), drop: () => buildDrop(el, sc), words: () => buildWords(el, sc), balance: () => buildBalance(el, sc), pie: () => buildPie(el, sc), family: () => buildFamily(el, sc), atom: () => buildAtom(el, sc), beam: () => buildBeam(el, sc), thermo: () => buildThermo(el, sc), scope: () => buildScope(el, sc), cup: () => buildCup(el, sc), statue: () => buildStatue(el, sc), egg: () => buildEgg(el, sc), foil: () => buildFoil(el, sc), sea: () => buildSea(el, sc), lake: () => buildLake(el, sc), crown: () => buildCrown(el, sc), core: () => buildCore(el, sc), quake: () => buildQuake(el, sc), vault: () => buildVault(el, sc), varna: () => buildVarna(el, sc), record: () => buildRecord(el, sc), ransom: () => buildRansom(el, sc), heist: () => buildHeist(el, sc), hallmark: () => buildHallmark(el, sc), goldhat: () => buildGoldHat(el, sc), rush: () => buildRush(el, sc), alloy: () => buildAlloy(el, sc), pyrite: () => buildPyrite(el, sc), edible: () => buildEdible(el, sc), microbe: () => buildMicrobe(el, sc), stool: () => buildStool(el, sc), fleece: () => buildFleece(el, sc), reef: () => buildReef(el, sc), hoard: () => buildHoard(el, sc), teeth: () => buildTeeth(el, sc), spike: () => buildSpike(el, sc), erebus: () => buildErebus(el, sc), bigcoin: () => buildBigcoin(el, sc), brennus: () => buildBrennus(el, sc), liberty: () => buildLiberty(el, sc), trophy: () => buildTrophy(el, sc), raleigh: () => buildRaleigh(el, sc), blanket: () => buildBlanket(el, sc), bactria: () => buildBactria(el, sc), andes: () => buildAndes(el, sc), noche: () => buildNoche(el, sc), goldrock: () => buildGoldrock(el, sc), filled: () => buildFilled(el, sc), wash: () => buildWash(el, sc) })[sc.type]?.() || null;
+  const vis = ({ collide: () => buildCollide(el), earth: () => buildEarth(el, sc), cube: () => buildCube(el, sc), wire: () => buildWire(el, sc), hammer: () => buildHammer(el, sc), light: () => buildLight(el, sc), xray: () => buildXray(el, sc), versus: () => buildVersus(el, sc), ageing: () => buildAgeing(el, sc), shield: () => buildShield(el, sc), flask: () => buildFlask(el, sc), dig: () => buildDig(el, sc), scales: () => buildScales(el, sc), roots: () => buildRoots(el, sc), leafzoom: () => buildLeafZoom(el, sc), treemap: () => buildTreeMap(el, sc), route: () => buildRoute(el, sc), rain: () => buildRain(el, sc), drop: () => buildDrop(el, sc), words: () => buildWords(el, sc), balance: () => buildBalance(el, sc), pie: () => buildPie(el, sc), family: () => buildFamily(el, sc), atom: () => buildAtom(el, sc), beam: () => buildBeam(el, sc), thermo: () => buildThermo(el, sc), scope: () => buildScope(el, sc), cup: () => buildCup(el, sc), statue: () => buildStatue(el, sc), egg: () => buildEgg(el, sc), foil: () => buildFoil(el, sc), sea: () => buildSea(el, sc), lake: () => buildLake(el, sc), crown: () => buildCrown(el, sc), core: () => buildCore(el, sc), quake: () => buildQuake(el, sc), vault: () => buildVault(el, sc), varna: () => buildVarna(el, sc), record: () => buildRecord(el, sc), ransom: () => buildRansom(el, sc), heist: () => buildHeist(el, sc), hallmark: () => buildHallmark(el, sc), goldhat: () => buildGoldHat(el, sc), rush: () => buildRush(el, sc), alloy: () => buildAlloy(el, sc), pyrite: () => buildPyrite(el, sc), edible: () => buildEdible(el, sc), microbe: () => buildMicrobe(el, sc), stool: () => buildStool(el, sc), fleece: () => buildFleece(el, sc), reef: () => buildReef(el, sc), hoard: () => buildHoard(el, sc), teeth: () => buildTeeth(el, sc), spike: () => buildSpike(el, sc), erebus: () => buildErebus(el, sc), bigcoin: () => buildBigcoin(el, sc), brennus: () => buildBrennus(el, sc), liberty: () => buildLiberty(el, sc), trophy: () => buildTrophy(el, sc), raleigh: () => buildRaleigh(el, sc), blanket: () => buildBlanket(el, sc), bactria: () => buildBactria(el, sc), andes: () => buildAndes(el, sc), noche: () => buildNoche(el, sc), goldrock: () => buildGoldrock(el, sc), filled: () => buildFilled(el, sc), wash: () => buildWash(el, sc), peacock: () => buildPeacock(el, sc) })[sc.type]?.() || null;
   const nodes = [...el.querySelectorAll(".node")], links = [...el.querySelectorAll(".link i")], cnote = el.querySelector(".chainnote");
   const segs = [...el.querySelectorAll(".bdseg")], bdrows = [...el.querySelectorAll(".bdrow")];
   if (sc.type === "breakdown") { const tot = sc.parts.reduce((n, p) => n + p.grams, 0), full = 936; let w = sc.parts.map(p => Math.max(22, p.grams / tot * full)); const over = w.reduce((a, b) => a + b, 0) - full; const big = w.indexOf(Math.max(...w)); w[big] -= over; sc._w = w; }
@@ -7797,6 +7797,208 @@ function drawWash(o, sc, lt) {
   o.nos.forEach((p, k) => { const t0 = cueT(sc, cues[k], y8 + 2 + k * .7); popIn(p, eb(prog(lt, t0 - .1, .4)), 168 + k * 300, 650); const xq = eb(prog(lt, t0 - .1, .35)); o.xs[k].setAttribute("opacity", clamp(xq * 1.5, 0, 1).toFixed(2)); o.xs[k].setAttribute("transform", "translate(" + o.xs[k]._x + " 440) scale(" + (.4 + .6 * xq).toFixed(3) + ")"); });
 }
 
+/* ---------- peacock: Shah Jahan's Peacock Throne (58.json: build, gems, cost, raid, break, gone). No battle or killing shown: the story is the throne ---------- */
+function pkDefs(n) {
+  const lg = (id, a, b, c) => '<linearGradient id="' + id + n + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="' + a + '"/>' + (c ? '<stop offset=".55" stop-color="' + b + '"/><stop offset="1" stop-color="' + c + '"/>' : '<stop offset="1" stop-color="' + b + '"/>') + '</linearGradient>';
+  return '<defs>' + ptThroneDefs("pkt" + n) + lg("pkhall", "#3A0E14", "#5A1A1E", "#2A0A0E") + lg("pkfloor", "#4A2A14", "#24140A") + lg("pkmap", "#F2E2B8", "#D8C08A") + lg("pkdark", "#0A0610", "#1A1020") +
+    lg("pkbar", "#FFF0B8", "#F0C75A", "#B07D22") + lg("pkwhite", "#FFFFFF", "#D8DCE4") +
+    '<radialGradient id="pkgl' + n + '" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".8"/><stop offset="1" stop-color="#FFC93A" stop-opacity="0"/></radialGradient>' +
+    '<radialGradient id="pkspot' + n + '" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFF6D2" stop-opacity=".45"/><stop offset="1" stop-color="#FFF6D2" stop-opacity="0"/></radialGradient>' +
+    '<clipPath id="pkbox' + n + '"><rect x="0" y="0" width="936" height="700" rx="36"/></clipPath></defs>';
+}
+// a palace hall: cusped arches, hanging lamps, a patterned floor
+function pkHall(cl, n, dim) {
+  svgEl("rect", { x: 0, y: 0, width: 936, height: 700, fill: "url(#pkhall" + n + ")" }, cl);
+  cl.insertAdjacentHTML("beforeend", [70, 300, 636, 866].map(x => '<path d="M' + (x - 80) + ' 560 L' + (x - 80) + ' 230 Q' + (x - 80) + ' 170 ' + (x - 40) + ' 150 Q' + (x - 16) + ' 140 ' + x + ' 110 Q' + (x + 16) + ' 140 ' + (x + 40) + ' 150 Q' + (x + 80) + ' 170 ' + (x + 80) + ' 230 L' + (x + 80) + ' 560Z" fill="#1E060A" stroke="#C9A24B" stroke-width="5" opacity=".85"/>').join("") +
+    [190, 750].map(x => '<path d="M' + x + ' 0 L' + x + ' 90" stroke="#C9A24B" stroke-width="3"/><path d="M' + (x - 18) + ' 90 L' + (x + 18) + ' 90 L' + (x + 10) + ' 124 L' + (x - 10) + ' 124Z" fill="#F0C75A" stroke="#7A5210" stroke-width="3"/><circle cx="' + x + '" cy="132" r="26" fill="url(#pkgl' + n + ')"/>').join("") +
+    '<rect x="0" y="560" width="936" height="140" fill="url(#pkfloor' + n + ')"/>' + Array.from({ length: 12 }, (_, k) => '<path d="M' + (k * 90 - 20) + ' 560 L' + (k * 90 - 80) + ' 700" stroke="#6A4A24" stroke-width="3"/>').join("") +
+    (dim ? '<rect x="0" y="0" width="936" height="700" fill="#000" opacity="' + dim + '"/>' : ''));
+}
+// throne built from parts so each part can move on its own
+function pkThrone(parent, n) {
+  const g = svgEl("g", {}, parent), P = ptThroneParts("pkt" + n), parts = {};
+  PT_ORDER.forEach(k => { const e = svgEl("g", {}, g); e.innerHTML = P[k]; parts[k] = e; });
+  return { g, parts };
+}
+function pkPill(s, x, y, txt, fill, ink, sz) { return lakePill(s, x, y, 200, fill || "#FFFFFF", ink || "#1B120C", txt, sz || 36); }
+function pkSpark(s, size, fill) { return svgEl("path", { d: "M0 -" + size + " L" + size * .25 + " -" + size * .25 + " L" + size + " 0 L" + size * .25 + " " + size * .25 + " L0 " + size + " L-" + size * .25 + " " + size * .25 + " L-" + size + " 0 L-" + size * .25 + " -" + size * .25 + "Z", fill: fill || "#FFF2C4", opacity: 0 }, s); }
+function pkTaj(fill, stroke) {
+  // a simple Taj Mahal silhouette, base centre 0,0, about 260 wide and 230 tall
+  return '<g fill="' + fill + '" stroke="' + stroke + '" stroke-width="4" stroke-linejoin="round"><rect x="-130" y="-20" width="260" height="20"/><rect x="-80" y="-110" width="160" height="90"/>' +
+    '<path d="M-56 -110 Q-60 -190 0 -206 Q60 -190 56 -110Z"/><path d="M0 -206 L0 -228" stroke-width="5"/><circle cx="0" cy="-230" r="5"/>' +
+    [-64, 64].map(x => '<path d="M' + (x - 16) + ' -110 Q' + (x - 16) + ' -140 ' + x + ' -146 Q' + (x + 16) + ' -140 ' + (x + 16) + ' -110Z"/>').join("") +
+    [-118, 118].map(x => '<rect x="' + (x - 7) + '" y="-160" width="14" height="140"/><path d="M' + (x - 10) + ' -160 Q' + x + ' -180 ' + (x + 10) + ' -160Z"/>').join("") +
+    '<path d="M-20 -20 L-20 -70 Q0 -96 20 -70 L20 -20Z" fill="' + stroke + '" opacity=".35"/></g>';
+}
+function pkCamel(n) {
+  // a camel facing left with a lashed crate, base centre 0,0
+  return '<path d="M-84 -96 Q-100 -120 -96 -134 L-80 -138 Q-74 -118 -60 -100 Q-40 -150 -10 -150 Q10 -120 26 -150 Q60 -156 74 -110 Q84 -90 80 -70 L76 0 L64 0 L60 -56 L40 -60 L36 0 L24 0 L20 -60 L-26 -60 L-30 0 L-42 0 L-46 -60 L-54 -64 L-58 0 L-70 0 L-66 -76 Q-74 -84 -84 -96Z" fill="#C49A5E" stroke="#6E4A22" stroke-width="4" stroke-linejoin="round"/>' +
+    '<circle cx="-92" cy="-132" r="3" fill="#2A1A0C"/><rect x="-28" y="-196" width="80" height="54" rx="6" fill="url(#pkbar' + n + ')" stroke="#7A5210" stroke-width="4"/><path d="M-28 -170 L52 -170 M12 -196 L12 -142" stroke="#7A5210" stroke-width="4"/>';
+}
+
+function buildPeacock(el, sc) {
+  const s = svgEl("svg", { viewBox: "0 0 936 700" }, el.querySelector(".vis"));
+  const n = "pk" + (window.KPK = (window.KPK || 0) + 1);
+  const o = { s, n, mode: sc.mode || "build" };
+  s.innerHTML = pkDefs(n);
+  const cl = svgEl("g", { "clip-path": "url(#pkbox" + n + ")" }, s);
+  if (o.mode === "build" || o.mode === "gems") {
+    pkHall(cl, n, o.mode === "gems" ? .25 : 0);
+    o.glow = svgEl("ellipse", { cx: 468, cy: 360, rx: 360, ry: 300, fill: "url(#pkgl" + n + ")", opacity: 0 }, cl);
+    const t = pkThrone(cl, n); o.throne = t.g; o.parts = t.parts;
+    o.sparks = Array.from({ length: 8 }, () => pkSpark(cl, 16, "#FFF2C4"));
+    if (o.mode === "build") {
+      o.taj = svgEl("g", { opacity: 0 }, cl); o.taj.innerHTML = pkTaj("url(#pkwhite" + n + ")", "#7A8296");
+      o.tTop = pkPill(s, 468, 66, sc.top_label || "Shah Jahan's Peacock Throne", "#FFFFFF", "#1B120C", 36);
+      o.tajTag = pkPill(s, 150, 270, sc.taj_label || "Taj Mahal", "#1F3A68", "#FFE7A0", 30);
+      o.tCount = pkPill(s, 468, 650, "Year 7 of 7: done", "#F0C75A", "#1B120C", 36); o.countText = o.tCount.querySelector("text");
+    } else {
+      o.tTop = pkPill(s, 468, 66, sc.top_label || "Over a tonne of gold, accounts say", "#FFFFFF", "#1B120C", 34);
+      o.gemPills = (sc.gem_labels || ["Rubies", "Emeralds", "Pearls", "Diamonds", "The Koh-i-Noor, it's said"]).map((t, k) => pkPill(s, 468, 650, t, k === 4 ? "#1F3A68" : "#F0C75A", k === 4 ? "#FFE7A0" : "#1B120C", 36));
+      o.ring = svgEl("circle", { cx: 0, cy: 0, r: 40, fill: "none", stroke: "#FFF6D2", "stroke-width": 8, opacity: 0 }, cl);
+    }
+    return o;
+  }
+  if (o.mode === "cost") {
+    pkHall(cl, n, .35);
+    svgEl("rect", { x: 0, y: 0, width: 936, height: 700, fill: "#0A0408", opacity: .25 }, cl);
+    o.barL = svgEl("rect", { x: 170, y: 560, width: 220, height: 0, rx: 14, fill: "url(#pkbar" + n + ")", stroke: "#7A5210", "stroke-width": 5 }, cl);
+    o.barR = svgEl("rect", { x: 546, y: 560, width: 220, height: 0, rx: 14, fill: "url(#pkbar" + n + ")", stroke: "#7A5210", "stroke-width": 5 }, cl);
+    o.taj = svgEl("g", {}, cl); o.taj.innerHTML = '<g transform="scale(.72)">' + pkTaj("url(#pkwhite" + n + ")", "#7A8296") + '</g>';
+    o.thr = svgEl("g", {}, cl); o.thr.innerHTML = '<g transform="scale(.3)">' + ptThroneSvg("pkc" + n) + '</g>';
+    o.x1 = svgEl("text", { x: 280, y: 0, "text-anchor": "middle", "font-family": "Inter", "font-weight": 900, "font-size": 64, fill: "#1B120C", opacity: 0 }, cl); o.x1.textContent = "x1";
+    o.x2 = svgEl("text", { x: 656, y: 0, "text-anchor": "middle", "font-family": "Inter", "font-weight": 900, "font-size": 64, fill: "#1B120C", opacity: 0 }, cl); o.x2.textContent = "x2";
+    o.lL = pkPill(s, 280, 650, sc.left_label || "Taj Mahal", "#FFFFFF", "#1B120C", 32);
+    o.lR = pkPill(s, 656, 650, sc.right_label || "Peacock Throne", "#F0C75A", "#1B120C", 32);
+    o.tTop = pkPill(s, 468, 66, sc.top_label || "Said to cost twice as much", "#FFFFFF", "#1B120C", 36);
+    o.sparks = Array.from({ length: 6 }, () => pkSpark(cl, 16, "#FFF2C4"));
+    return o;
+  }
+  if (o.mode === "raid") {
+    svgEl("rect", { x: 0, y: 0, width: 936, height: 700, fill: "url(#pkmap" + n + ")" }, cl);
+    cl.insertAdjacentHTML("beforeend", Array.from({ length: 9 }, (_, k) => '<path d="M' + ((k * 167) % 900) + ' ' + (140 + (k * 113) % 420) + ' l22 -30 l22 30" fill="none" stroke="#B8A070" stroke-width="5" opacity=".6"/>').join("") +
+      '<path d="M0 470 Q200 430 420 470 Q640 510 936 460" stroke="#C8AE7A" stroke-width="80" fill="none" opacity=".45"/>' +
+      '<g transform="translate(800 330)"><rect x="-60" y="-10" width="120" height="70" fill="#C8664A" stroke="#6A2A1A" stroke-width="4"/><path d="M-40 -10 Q-40 -70 0 -80 Q40 -70 40 -10Z" fill="#F2EEE4" stroke="#6A2A1A" stroke-width="4"/>' + [-54, 54].map(x => '<rect x="' + (x - 6) + '" y="-50" width="12" height="60" fill="#C8664A" stroke="#6A2A1A" stroke-width="3"/>').join("") + '</g>' +
+      '<g transform="translate(140 330)"><rect x="-60" y="-10" width="120" height="70" fill="#D8C8E0" stroke="#5A4A6A" stroke-width="4"/><path d="M-36 -10 Q-36 -60 0 -76 Q36 -60 36 -10Z" fill="#4E7AB8" stroke="#2A3A6A" stroke-width="4"/></g>');
+    o.path = svgEl("path", { d: "M760 470 Q600 500 460 470 Q340 440 250 476", stroke: "#7A5A2A", "stroke-width": 6, "stroke-dasharray": "16 14", fill: "none", opacity: 0 }, cl);
+    o.camels = [0, 1, 2].map(() => { const g = svgEl("g", { opacity: 0 }, cl); g.innerHTML = pkCamel(n); return g; });
+    o.dust = Array.from({ length: 8 }, () => svgEl("circle", { r: 14, fill: "#C8AE7A", opacity: 0 }, cl));
+    o.tDelhi = pkPill(s, 760, 180, sc.from_label || "Delhi, 1739", "#C0392B", "#FFFFFF", 34);
+    o.tPersia = pkPill(s, 180, 180, sc.to_label || "Persia", "#1F3A68", "#FFE7A0", 34);
+    o.tTop = pkPill(s, 468, 66, sc.top_label || "Nader Shah of Persia takes Delhi", "#FFFFFF", "#1B120C", 34);
+    o.tBot = pkPill(s, 468, 650, sc.bot_label || "The throne goes too", "#F0C75A", "#1B120C", 36);
+    return o;
+  }
+  if (o.mode === "break") {
+    svgEl("rect", { x: 0, y: 0, width: 936, height: 700, fill: "url(#pkdark" + n + ")" }, cl);
+    o.glow = svgEl("ellipse", { cx: 468, cy: 380, rx: 340, ry: 280, fill: "url(#pkgl" + n + ")", opacity: .6 }, cl);
+    const t = pkThrone(cl, n); o.throne = t.g; o.parts = t.parts;
+    o.gems = Array.from({ length: 22 }, (_, k) => { const g = svgEl("g", { opacity: 0 }, cl); g.innerHTML = ptGem(0, 0, 12 + (k % 3) * 4, ["ruby", "emerald", "pearl", "diamond"][k % 4]); g._a = (k * 137.5) % 360 * Math.PI / 180; g._v = 260 + (k * 53) % 240; return g; });
+    o.tTop = pkPill(s, 468, 66, sc.top_label || "Nader Shah, killed by his own men", "#FFFFFF", "#1B120C", 34);
+    o.tBot = pkPill(s, 468, 650, sc.bot_label || "Most likely broken up", "#C0392B", "#FFFFFF", 36);
+    return o;
+  }
+  // gone: an empty plinth in a spotlight, the throne only a dashed outline, a question mark
+  svgEl("rect", { x: 0, y: 0, width: 936, height: 700, fill: "url(#pkdark" + n + ")" }, cl);
+  o.spot = svgEl("path", { d: "M400 0 L536 0 L760 620 L176 620Z", fill: "url(#pkspot" + n + ")", opacity: 0 }, cl);
+  cl.insertAdjacentHTML("beforeend", '<ellipse cx="468" cy="600" rx="260" ry="40" fill="#2A2030"/><rect x="268" y="560" width="400" height="40" rx="8" fill="#3A3040" stroke="#5A4E66" stroke-width="4"/>');
+  o.ghost = svgEl("g", { opacity: 0 }, cl); o.ghost.innerHTML = '<g transform="translate(468 560) scale(.9)"><g fill="none" stroke="#FFE7A0" stroke-width="5" stroke-dasharray="14 12">' +
+    '<path d="M-196 -366 L196 -366 L180 -392 Q120 -404 60 -420 Q30 -436 0 -440 Q-30 -436 -60 -420 Q-120 -404 -180 -392Z"/><rect x="-174" y="-366" width="28" height="300"/><rect x="146" y="-366" width="28" height="300"/>' +
+    '<path d="M-104 -150 L-104 -290 Q-104 -330 -60 -340 Q-30 -346 0 -372 Q30 -346 60 -340 Q104 -330 104 -290 L104 -150Z"/><rect x="-136" y="-160" width="272" height="64" rx="10"/><rect x="-190" y="-66" width="380" height="66" rx="6"/></g></g>';
+  o.q = svgEl("text", { x: 0, y: 0, "text-anchor": "middle", "font-family": "Inter", "font-weight": 900, "font-size": 180, fill: "#FFE7A0", stroke: "#1B120C", "stroke-width": 8, "paint-order": "stroke", opacity: 0 }, cl); o.q.textContent = "?";
+  o.motes = Array.from({ length: 16 }, (_, k) => { const c = svgEl("circle", { r: 2 + k % 3, fill: "#FFF2C4", opacity: .4 }, cl); c._x = 300 + (k * 83) % 340; c._p = (k * .23) % 1; return c; });
+  o.tTop = pkPill(s, 468, 66, sc.top_label || "No part proven to survive", "#FFFFFF", "#1B120C", 36);
+  o.tBot = pkPill(s, 468, 650, sc.bot_label || "Where did the gold go?", "#F0C75A", "#1B120C", 36);
+  return o;
+}
+
+function drawPeacock(o, sc, lt) {
+  const twinkle = (list, on, pts) => list.forEach((p, k) => { const tw = Math.max(0, Math.sin(lt * 4 + k * 1.7)); p.setAttribute("opacity", (on * tw).toFixed(2)); p.setAttribute("transform", "translate(" + pts[k % pts.length][0] + " " + pts[k % pts.length][1] + ") scale(" + (.6 + .4 * tw).toFixed(2) + ")"); });
+  if (o.mode === "build") {
+    // parts land one by one between the start and the "seven" cue; the year counter runs 1 to 7
+    const p0 = cueT(sc, sc.name_cue || "Peacock", .3), tj = cueT(sc, sc.taj_cue || "Taj", p0 + 2), s7 = cueT(sc, sc.seven_cue || "seven", tj + 2.5);
+    popIn(o.tTop, eb(prog(lt, p0 - .1, .45)), 468, 66);
+    const tq = eb(prog(lt, tj - .1, .45)) * (1 - prog(lt, s7 - .4, .4)); o.taj.style.opacity = clamp(tq * 1.6, 0, 1); o.taj.setAttribute("transform", "translate(150 440) scale(" + (.3 + .3 * tq).toFixed(3) + ")"); popIn(o.tajTag, tq, 150, 270);
+    const order = ["base", "seat", "back", "fan", "pillars", "canopy", "bird", "rubies", "emeralds", "pearls", "diamonds", "koh"];
+    const a = 0.15, b = s7 + .2, step = (b - a) / order.length;
+    order.forEach((k, i) => { const q = eb(prog(lt, a + i * step, .45)); const e = o.parts[k]; e.style.opacity = clamp(q * 1.6, 0, 1); e.setAttribute("transform", "translate(0 " + (-(1 - q) * 80).toFixed(1) + ")"); });
+    o.throne.setAttribute("transform", "translate(468 612) scale(.9)");
+    const doneQ = prog(lt, s7 - .1, .3);
+    const yr = Math.min(7, 1 + Math.floor(clamp((lt - a) / (b - a), 0, .999) * 7));
+    o.countText.textContent = doneQ > 0 ? (sc.done_label || "7 years to make") : "Year " + yr;
+    popIn(o.tCount, eb(prog(lt, .1, .45)) * (1 + .12 * Math.sin(prog(lt, s7 - .1, .5) * Math.PI)), 468, 650);
+    o.glow.setAttribute("opacity", (.6 * eo(doneQ) + .1).toFixed(2));
+    twinkle(o.sparks, eo(doneQ), [[300, 300], [640, 260], [400, 160], [560, 420], [330, 480], [620, 520], [468, 120], [700, 380]]);
+    return;
+  }
+  if (o.mode === "gems") {
+    const t0 = cueT(sc, sc.tonne_cue || "tonne", .6), cues = sc.gem_cues || ["rubies", "emeralds", "pearls", "diamonds", "Koh"];
+    const ts = cues.map((c, k) => cueT(sc, c, t0 + 1.2 + k * .7));
+    const zoom = .9 + .05 * eo(prog(lt, 0, 6)) + .2 * eo(prog(lt, ts[4] - .2, .8));
+    const fy = 612 + 40 * eo(prog(lt, ts[4] - .2, .8));
+    o.throne.setAttribute("transform", "translate(468 " + fy.toFixed(1) + ") scale(" + zoom.toFixed(3) + ")");
+    PT_ORDER.slice(0, 7).forEach(k => { o.parts[k].style.opacity = 1; });
+    ["rubies", "emeralds", "pearls", "diamonds", "koh"].forEach((k, i) => { const q = eb(prog(lt, ts[i] - .1, .4)); o.parts[k].style.opacity = clamp(q * 1.6, 0, 1); });
+    const gq = eo(prog(lt, t0 - .1, .5)); o.glow.setAttribute("opacity", (gq * (.55 + .15 * Math.sin(lt * 3))).toFixed(2));
+    popIn(o.tTop, eb(prog(lt, t0 - .15, .45)), 468, 66);
+    o.gemPills.forEach((p, k) => { const on = lt >= ts[k] - .1 && (k === 4 || lt < ts[k + 1] - .1); popIn(p, on ? eb(prog(lt, ts[k] - .1, .35)) : 0, 468, 650); });
+    const rq = prog(lt, ts[4], .8); const ky = fy - 262 * zoom; o.ring.setAttribute("cx", 468); o.ring.setAttribute("cy", ky.toFixed(1)); o.ring.setAttribute("r", (40 + 140 * rq).toFixed(1)); o.ring.setAttribute("opacity", rq > 0 && rq < 1 ? (1 - rq).toFixed(2) : 0);
+    twinkle(o.sparks, eo(prog(lt, ts[3] - .2, .4)), [[380, 260], [560, 250], [468, ky + 10], [330, 420], [610, 430], [468, 180], [420, 340], [520, 340]]);
+    return;
+  }
+  if (o.mode === "cost") {
+    const tw = cueT(sc, sc.twice_cue || "twice", 1.2), tj = cueT(sc, sc.taj_cue || "Taj", tw + .8);
+    popIn(o.tTop, eb(prog(lt, tw - .15, .45)), 468, 66);
+    const lq = eo(prog(lt, .1, .8)), rq = eo(prog(lt, tw - .1, 1.1)); const hL = 140 * lq, hR = 280 * rq;
+    o.barL.setAttribute("y", (560 - hL).toFixed(1)); o.barL.setAttribute("height", hL.toFixed(1));
+    o.barR.setAttribute("y", (560 - hR).toFixed(1)); o.barR.setAttribute("height", hR.toFixed(1));
+    o.taj.setAttribute("transform", "translate(280 " + (556 - hL).toFixed(1) + ")"); o.taj.style.opacity = clamp(lq * 1.6, 0, 1);
+    o.thr.setAttribute("transform", "translate(656 " + (556 - hR).toFixed(1) + ")"); o.thr.style.opacity = clamp(rq * 1.6, 0, 1);
+    o.x1.setAttribute("y", (560 - hL / 2 + 22).toFixed(1)); o.x1.setAttribute("opacity", (lq > .5 ? 1 : 0));
+    o.x2.setAttribute("y", (560 - hR / 2 + 22).toFixed(1)); o.x2.setAttribute("opacity", (rq > .4 ? 1 : 0));
+    popIn(o.lL, eb(prog(lt, .1, .45)), 280, 650); popIn(o.lR, eb(prog(lt, tw - .1, .45)), 656, 650);
+    const pulse = Math.sin(prog(lt, tj - .1, .5) * Math.PI); o.taj.setAttribute("transform", o.taj.getAttribute("transform") + " scale(" + (1 + .1 * pulse).toFixed(3) + ")");
+    twinkle(o.sparks, eo(prog(lt, tw + .6, .4)), [[600, 200], [720, 240], [656, 150], [590, 330], [730, 360], [656, 260]]);
+    return;
+  }
+  if (o.mode === "raid") {
+    const y0 = cueT(sc, sc.year_cue || "1739", .4), d0 = cueT(sc, sc.delhi_cue || "Delhi", y0 + 1.6), c0 = cueT(sc, sc.carry_cue || "carried", d0 + .8), p0 = cueT(sc, sc.persia_cue || "Persia", c0 + 1.5);
+    popIn(o.tTop, eb(prog(lt, y0 - .15, .45)), 468, 66);
+    popIn(o.tDelhi, eb(prog(lt, Math.min(d0, y0 + .4) - .1, .45)), 760, 180);
+    const pq = eo(prog(lt, c0 - .3, .5)); o.path.setAttribute("opacity", (pq * .9).toFixed(2));
+    const L = o.path.getTotalLength ? o.path.getTotalLength() : 600;
+    const run = prog(lt, c0 - .2, Math.max(2.4, p0 - c0 + 1.6));
+    o.camels.forEach((g, k) => { const u = clamp(eo(run) - k * .14, 0, 1); const pt = o.path.getPointAtLength ? o.path.getPointAtLength(L * u) : { x: 760 - 580 * u, y: 470 }; const bob = Math.abs(Math.sin(lt * 7 + k)) * 6 * (run > 0 && run < 1);
+      g.style.opacity = clamp(pq * 1.6, 0, 1); g.setAttribute("transform", "translate(" + pt.x.toFixed(1) + " " + (pt.y - bob).toFixed(1) + ") scale(.8)"); });
+    o.dust.forEach((c, k) => { const u = ((lt * .9) + k / 8) % 1; const lead = o.camels[2].getAttribute("transform") || ""; const m = /translate\(([-\d.]+) ([-\d.]+)\)/.exec(lead); const x = m ? +m[1] : 760, y = m ? +m[2] : 470; c.setAttribute("cx", (x + 60 + u * 70).toFixed(1)); c.setAttribute("cy", (y - 6 - u * 30).toFixed(1)); c.setAttribute("r", (8 + 20 * u).toFixed(1)); c.setAttribute("opacity", run > 0 && run < 1 ? ((1 - u) * .45).toFixed(2) : 0); });
+    popIn(o.tPersia, eb(prog(lt, p0 - .1, .45)), 180, 180);
+    popIn(o.tBot, eb(prog(lt, c0 - .1, .45)), 468, 650);
+    return;
+  }
+  if (o.mode === "break") {
+    const k0 = cueT(sc, sc.killed_cue || "killed", 1.6), d0 = cueT(sc, sc.gone_cue || "disappeared", k0 + 1.4), b0 = cueT(sc, sc.broken_cue || "broken", d0 + 1.2);
+    popIn(o.tTop, eb(prog(lt, k0 - .15, .45)), 468, 66);
+    const shake = prog(lt, d0 - .2, .6) * (1 - prog(lt, b0 - .1, .1));
+    o.throne.setAttribute("transform", "translate(" + (468 + Math.sin(lt * 50) * 8 * shake).toFixed(1) + " 612) scale(.9)");
+    const bq = eo(prog(lt, b0 - .1, 1.4));
+    const fly = { canopy: [0, -260, -20], bird: [180, -320, 40], pillars: [0, 0, 0], fan: [0, -120, 0], back: [-60, 80, -30], seat: [120, 160, 25], base: [0, 260, 0], rubies: [-200, 140, -40], emeralds: [220, 40, 30], pearls: [-240, -60, 50], diamonds: [160, -140, -50], koh: [-60, -260, 90] };
+    PT_ORDER.forEach(k => { const [dx, dy, r] = fly[k]; const e = o.parts[k]; e.setAttribute("transform", "translate(" + (dx * bq).toFixed(1) + " " + (dy * bq).toFixed(1) + ") rotate(" + (r * bq).toFixed(1) + " 0 -200)"); e.style.opacity = (1 - prog(lt, b0 + .5, 1.2)).toFixed(2); });
+    o.gems.forEach((g, k) => { const u = prog(lt, b0 - .05 + (k % 5) * .05, 2.2); const x = 468 + Math.cos(g._a) * g._v * eo(u), y = 380 + Math.sin(g._a) * g._v * .8 * eo(u) + 120 * u * u; g.setAttribute("opacity", u > 0 && u < 1 ? (1 - u * u).toFixed(2) : 0); g.setAttribute("transform", "translate(" + x.toFixed(1) + " " + y.toFixed(1) + ") rotate(" + (u * 400 + k * 30).toFixed(1) + ")"); });
+    o.glow.setAttribute("opacity", (.6 * (1 - bq * .8)).toFixed(2));
+    popIn(o.tBot, eb(prog(lt, b0 - .1, .45)), 468, 650);
+    return;
+  }
+  // gone
+  const s0 = cueT(sc, sc.survive_cue || "survive", 1.6);
+  popIn(o.tTop, eb(prog(lt, .05, .45)), 468, 66);
+  o.spot.setAttribute("opacity", (eo(prog(lt, 0, .6)) * (.85 + .15 * Math.sin(lt * 5))).toFixed(2));
+  const gq = eo(prog(lt, .2, .8)); o.ghost.setAttribute("opacity", (gq * (.55 + .25 * Math.sin(lt * 3))).toFixed(2));
+  [...o.ghost.querySelectorAll("path, rect")].forEach((e, k) => e.setAttribute("stroke-dashoffset", (lt * 30 * (k % 2 ? 1 : -1)).toFixed(1)));
+  const qq = eb(prog(lt, s0 - .1, .5)); o.q.setAttribute("opacity", clamp(qq * 1.6, 0, 1).toFixed(2)); o.q.setAttribute("transform", "translate(468 " + (380 + Math.sin(lt * 3) * 10).toFixed(1) + ") scale(" + (.4 + .6 * qq).toFixed(3) + ")");
+  o.motes.forEach(c => { const u = (lt * .1 + c._p) % 1; c.setAttribute("cx", (c._x + Math.sin(lt + c._p * 9) * 16).toFixed(1)); c.setAttribute("cy", (600 - 560 * u).toFixed(1)); });
+  popIn(o.tBot, eb(prog(lt, s0 + .3, .45)), 468, 650);
+}
+
 /* ---------- noche: the Noche Triste, 30 June 1520 (54.json: island, causeway, hall, packs, sink, stones). No people harmed on screen: the gold sinks, not the soldiers ---------- */
 function ncDefs(n) {
   const lg = (id, a, b, c) => '<linearGradient id="' + id + n + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="' + a + '"/>' + (c ? '<stop offset=".55" stop-color="' + b + '"/><stop offset="1" stop-color="' + c + '"/>' : '<stop offset="1" stop-color="' + b + '"/>') + '</linearGradient>';
@@ -8496,7 +8698,7 @@ function render(t) {
       else { s.num.parentNode.style.opacity = s.sc.sub_after ? 1 : clamp(wq * 1.5, 0, 1); s.num.parentNode.style.transform = "scale(" + (s.sc.sub_after ? (1 + .1 * (1 - eo(prog(lt, nc - .12, .35)))) : (.6 + .4 * wq)) + ")"; s.num.textContent = s.sc.year ? (s.sc.prefix || "") + String(Math.round(s.sc.value - 12 * (1 - eo(prog(lt, nc - .5, .5))))) + (s.sc.suffix || "") : fmt(s.sc.value * q, s.sc.decimals || 0, s.sc.prefix, s.sc.suffix); } if (s.sc.sub_after) { const sb = s.el.querySelector(".num-sub"); if (sb) { const sq = eo(prog(lt, nc + .9, .45)); sb.style.opacity = sq; sb.style.transform = "translateY(" + ((1 - sq) * 30) + "px)"; } } const bq = clamp((lt - nc - 1.3) / .3, 0, 1); s.num.style.transform = "scale(" + (1 + .12 * Math.sin(Math.PI * bq)) + ")"; s.num.style.transformOrigin = "0 60%"; }
     if (s.delta) { const q = eb(prog(lt, 1.4, .5)); s.delta.style.opacity = clamp(q, 0, 1); s.delta.style.transform = "scale(" + (.6 + .4 * q) + ")"; }
     if (s.arc) { const f = (clamp(s.sc.score, -2, 2) + 2) / 4; const q = eo(prog(lt, .2, 1.4)); s.arc.style.strokeDashoffset = 1131 * (1 - f * q); const ang = -90 + 180 * f; const nq = eb(prog(lt, .2, 1.6)); s.needle.style.transform = "rotate(" + (-90 + (ang + 90) * nq) + "deg)"; }
-    if (s.vis) ({ collide: drawCollide, earth: drawEarth, cube: drawCube, wire: drawWire, hammer: drawHammer, light: drawLight, xray: drawXray, versus: drawVersus, ageing: drawAgeing, shield: drawShield, flask: drawFlask, dig: drawDig, scales: drawScales, roots: drawRoots, leafzoom: drawLeafZoom, treemap: drawTreeMap, route: drawRoute, rain: drawRain, drop: drawDrop, words: drawWords, balance: drawBalance, pie: drawPie, family: drawFamily, atom: drawAtom, beam: drawBeam, thermo: drawThermo, scope: drawScope , cup: drawCup, statue: drawStatue, egg: drawEgg, foil: drawFoil, sea: drawSea, lake: drawLake, crown: drawCrown, core: drawCore, quake: drawQuake, vault: drawVault, varna: drawVarna, record: drawRecord, ransom: drawRansom, heist: drawHeist, hallmark: drawHallmark, goldhat: drawGoldHat, rush: drawRush, alloy: drawAlloy, pyrite: drawPyrite, edible: drawEdible, microbe: drawMicrobe, stool: drawStool, fleece: drawFleece, reef: drawReef, hoard: drawHoard, teeth: drawTeeth, spike: drawSpike, erebus: drawErebus, bigcoin: drawBigcoin, brennus: drawBrennus, liberty: drawLiberty, trophy: drawTrophy, raleigh: drawRaleigh, blanket: drawBlanket, bactria: drawBactria, andes: drawAndes, noche: drawNoche, goldrock: drawGoldrock, filled: drawFilled, wash: drawWash })[s.sc.type](s.vis, s.sc, lt);
+    if (s.vis) ({ collide: drawCollide, earth: drawEarth, cube: drawCube, wire: drawWire, hammer: drawHammer, light: drawLight, xray: drawXray, versus: drawVersus, ageing: drawAgeing, shield: drawShield, flask: drawFlask, dig: drawDig, scales: drawScales, roots: drawRoots, leafzoom: drawLeafZoom, treemap: drawTreeMap, route: drawRoute, rain: drawRain, drop: drawDrop, words: drawWords, balance: drawBalance, pie: drawPie, family: drawFamily, atom: drawAtom, beam: drawBeam, thermo: drawThermo, scope: drawScope , cup: drawCup, statue: drawStatue, egg: drawEgg, foil: drawFoil, sea: drawSea, lake: drawLake, crown: drawCrown, core: drawCore, quake: drawQuake, vault: drawVault, varna: drawVarna, record: drawRecord, ransom: drawRansom, heist: drawHeist, hallmark: drawHallmark, goldhat: drawGoldHat, rush: drawRush, alloy: drawAlloy, pyrite: drawPyrite, edible: drawEdible, microbe: drawMicrobe, stool: drawStool, fleece: drawFleece, reef: drawReef, hoard: drawHoard, teeth: drawTeeth, spike: drawSpike, erebus: drawErebus, bigcoin: drawBigcoin, brennus: drawBrennus, liberty: drawLiberty, trophy: drawTrophy, raleigh: drawRaleigh, blanket: drawBlanket, bactria: drawBactria, andes: drawAndes, noche: drawNoche, goldrock: drawGoldrock, filled: drawFilled, wash: drawWash, peacock: drawPeacock })[s.sc.type](s.vis, s.sc, lt);
     if (s.nodes && s.nodes.length) {
       const N = s.sc.nodes, times = N.map(n => n.cue ? cueT(s.sc, n.cue, null) : null);
       const first = times[0] != null ? times[0] : .3; let last = first; times.forEach(x => { if (x != null) last = Math.max(last, x); });
