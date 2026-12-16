@@ -1,0 +1,355 @@
+{
+  "updated": "2026-12-16T18:21:00Z",
+  "price_note": "Spot gold was $3,617.75 an ounce late on Wednesday 16 December, down 2.38% on the day, as the dollar index rose 0.7% to 106.57, its highest since March 2025, Reuters reported.",
+  "fundamental": {
+    "score": -0.73,
+    "confidence": "Medium"
+  },
+  "headline": "Gold falls more than 2% to about $3,618 as the dollar index climbs to its highest since March 2025",
+  "summary": "Spot gold fell 2.38% to $3,617.75 an ounce on Wednesday as the dollar index rose to 106.57, its highest since March 2025, and the 10-year Treasury yield rose to 4.871%, Reuters reported. Fed Vice Chair for Supervision Michelle Bowman said inflation is more persistent than she expected, core producer prices rose twice as much as forecast in November, and traders price an 82.7% chance of a Fed rate rise in January, according to CME FedWatch. Iran's threats against US vessels in the Strait of Hormuz and the Bank of Korea's first gold purchase in 13 years work against higher rates at home and abroad and a strong dollar. Bearish weight is 7 and bullish weight 3 out of 11, a reading of -0.73 with medium confidence, down from -0.33; Tuesday's stock market selling no longer counts as a factor after US stocks steadied on Wednesday. Rate decisions from the Bank of England and the European Central Bank come on Thursday 17 December.",
+  "factors": [
+    {
+      "name": "US interest rates",
+      "direction": "bearish",
+      "weight": 3,
+      "detail": "The Fed raised its target range to 4.00% to 4.25% last week. On 16 December Fed Vice Chair for Supervision Michelle Bowman said inflation \"remains elevated and more persistent than I expected\" and that she is \"more focused on upside risks to inflation\", with core PCE inflation at 3.4% and headline at 3.7% in November. Traders priced an 82.7% chance of another quarter-point rise in January, according to CME FedWatch, Reuters reported. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
+      "source": {
+        "title": "Federal Reserve: Speech by Vice Chair for Supervision Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+        "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
+      }
+    },
+    {
+      "name": "US dollar and Treasury yields",
+      "direction": "bearish",
+      "weight": 2,
+      "detail": "The dollar index rose 0.7% to 106.57 on 16 December, its highest level since March 2025, and the 10-year Treasury yield rose 3.2 basis points to 4.871%, Reuters reported. A strong dollar makes gold more expensive for buyers paying in other currencies, and higher yields raise the cost of holding gold.",
+      "source": {
+        "title": "GV Wire (Reuters): US Stocks Inch Higher With Tech, Longer-Dated US Treasury Yields Up",
+        "url": "https://gvwire.com/2026/12/16/us-stocks-inch-higher-with-tech-longer-dated-us-treasury-yields-up/"
+      }
+    },
+    {
+      "name": "US inflation data",
+      "direction": "bearish",
+      "weight": 1,
+      "detail": "US producer prices fell 0.1% in November, but core producer prices rose 0.4%, double economists' expectations, and annual producer inflation was 5.7%, Kitco reported. Retail sales were unchanged at $748.7 billion as lower gasoline prices offset gains elsewhere; sales excluding autos and gasoline rose 0.7%. Firm inflation and spending support the case for further Fed rate rises.",
+      "source": {
+        "title": "Kitco: Gold and silver prices slide as markets digest mixed U.S. retail sales",
+        "url": "https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-slide-markets-digest-mixed-us-retail-sales-kitco-am"
+      }
+    },
+    {
+      "name": "Rate rises abroad",
+      "direction": "bearish",
+      "weight": 1,
+      "detail": "All 73 economists in a Reuters poll expect the European Central Bank to raise its deposit rate by a quarter point to 2.75% on 17 December. Markets see about a 75% chance that the Bank of England raises its rate to 4.25% the same day, Investing.com reported, and the Bank of Japan decides on 18 December. Higher rates in other major economies add to the global rise in the cost of holding gold.",
+      "source": {
+        "title": "FXStreet: Economists unanimously expect ECB rate hike next week, Reuters poll",
+        "url": "https://www.fxstreet.com/news/economists-unanimously-expect-ecb-rate-hike-next-week-reuters-poll-202612091403"
+      }
+    },
+    {
+      "name": "Iran and the Strait of Hormuz",
+      "direction": "bullish",
+      "weight": 2,
+      "detail": "The head of the Iranian army's strategic studies centre threatened \"preemptive operations against US vessels\" in the Strait of Hormuz, Al Jazeera reported on 16 December. The UK maritime security agency reported two tankers hit in the strait and a drone strike damaged a tanker near Iraq's Basra port, Gulf News reported. The risk of wider fighting in the Gulf usually supports demand for safe assets.",
+      "source": {
+        "title": "Al Jazeera: Iran war live, 'Preemptive operations against US vessels' threatened",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out"
+      }
+    },
+    {
+      "name": "Central bank gold buying",
+      "direction": "bullish",
+      "weight": 1,
+      "detail": "The Bank of Korea bought physical gold for the first time in 13 years, taking its holdings to 104.75 tonnes, Kitco reported on 16 December. Official purchases add to demand for gold.",
+      "source": {
+        "title": "Kitco: Gold and silver prices slide as markets digest mixed U.S. retail sales",
+        "url": "https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-slide-markets-digest-mixed-us-retail-sales-kitco-am"
+      }
+    },
+    {
+      "name": "Oil prices",
+      "direction": "neutral",
+      "weight": 1,
+      "detail": "Brent crude rose 3.03% to $85.69 a barrel and US crude 2.56% to $78.03 on 16 December after an unexpected drop in US crude stockpiles and new attacks on tankers in the Gulf, Reuters reported. Higher oil can revive inflation concerns and the case for rate rises, while the supply risk supports demand for safe assets.",
+      "source": {
+        "title": "GV Wire (Reuters): US Stocks Inch Higher With Tech, Longer-Dated US Treasury Yields Up",
+        "url": "https://gvwire.com/2026/12/16/us-stocks-inch-higher-with-tech-longer-dated-us-treasury-yields-up/"
+      }
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-16",
+      "title": "Gold falls 2.38% to $3,617.75 as the dollar index rises to 106.57, its highest since March 2025",
+      "source": "GV Wire (Reuters)",
+      "url": "https://gvwire.com/2026/12/16/us-stocks-inch-higher-with-tech-longer-dated-us-treasury-yields-up/",
+      "impact": "bearish",
+      "why": "A stronger dollar makes gold more expensive for buyers paying in other currencies."
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Fed's Bowman says inflation is more persistent than she expected and policy is not on a preset course",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+      "impact": "bearish",
+      "why": "Concern about inflation from Fed leaders supports market odds of further rate rises, which raise the cost of holding gold."
+    },
+    {
+      "date": "2026-12-16",
+      "title": "US retail sales unchanged at $748.7 billion in November; sales excluding autos and gasoline up 0.7%",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-slide-markets-digest-mixed-us-retail-sales-kitco-am",
+      "impact": "bearish",
+      "why": "Firm underlying spending supports the case for further Fed rate rises."
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Iranian military official threatens preemptive operations against US vessels in the Strait of Hormuz",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out",
+      "impact": "bullish",
+      "why": "Signs of wider conflict usually raise demand for safe assets."
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Brent rises 3.03% to $85.69 after a drop in US stockpiles and new attacks on tankers in the Gulf",
+      "source": "GV Wire (Reuters)",
+      "url": "https://gvwire.com/2026/12/16/us-stocks-inch-higher-with-tech-longer-dated-us-treasury-yields-up/",
+      "impact": "neutral",
+      "why": "Higher oil can revive inflation concerns, while the supply risk supports safe asset demand."
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Bank of Korea buys gold for the first time in 13 years, taking holdings to 104.75 tonnes",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-slide-markets-digest-mixed-us-retail-sales-kitco-am",
+      "impact": "bullish",
+      "why": "Central bank purchases add to official demand for gold."
+    },
+    {
+      "date": "2026-12-15",
+      "title": "US core producer prices rise 0.4% in November, double expectations, as headline prices fall 0.1%",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-slide-markets-digest-mixed-us-retail-sales-kitco-am",
+      "impact": "bearish",
+      "why": "Persistent inflation pressure supports the case for further Fed rate rises."
+    },
+    {
+      "date": "2026-12-13",
+      "title": "ECB expected to raise rates for a third time this year, to 2.75%, with euro zone inflation at 3.7%",
+      "source": "Khaleej Times (AFP)",
+      "url": "https://www.khaleejtimes.com/business/ecb-set-to-close-tumultuous-year-with-third-rate-hike-2",
+      "impact": "bearish",
+      "why": "Higher rates abroad add to the global rise in the cost of holding gold."
+    }
+  ],
+  "calendar": [
+    {
+      "when": "2026-12-17T12:00:00Z",
+      "event": "Bank of England rate decision and minutes",
+      "country": "UK",
+      "why": "Markets see about a 75% chance of a rise to 4.25%, Investing.com reported; a rise abroad adds to the global rise in the cost of holding gold.",
+      "source": "https://www.bankofengland.co.uk/news/2025/september/monetary-policy-committee-dates-for-2026"
+    },
+    {
+      "when": "2026-12-17T13:15:00Z",
+      "event": "European Central Bank monetary policy decision",
+      "country": "EU",
+      "why": "All 73 economists in a Reuters poll expect a rise in the deposit rate to 2.75%; ECB rates move the euro and the dollar, which affect the dollar price of gold.",
+      "source": "https://ecb.europa.eu/press/calendars/mgcgc"
+    },
+    {
+      "when": "2026-12-18T03:00:00Z",
+      "event": "Bank of Japan monetary policy decision (meeting on 17 and 18 December; announcement time not fixed, usually around 03:00 GMT)",
+      "country": "JP",
+      "why": "A rise moves the yen and the dollar and adds to the global rise in the cost of holding gold.",
+      "source": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+    },
+    {
+      "when": "2026-12-30T19:00:00Z",
+      "event": "Minutes of the Fed meeting of 8 and 9 December",
+      "country": "US",
+      "why": "The minutes show how many officials favour further rate rises, which affect the cost of holding gold.",
+      "source": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    }
+  ],
+  "watch": [
+    "Rate decisions from the Bank of England at 12:00 GMT and the European Central Bank at 13:15 GMT on Thursday 17 December, and the Bank of Japan on Friday 18 December.",
+    "The dollar index near 106.57, its highest since March 2025, and the 10-year Treasury yield near 4.87%.",
+    "Market odds of a Fed rate rise in January, near 83%, and the Fed minutes on 30 December.",
+    "Iran's threats against US vessels and reports of attacks on tankers in the Strait of Hormuz and near Iraq.",
+    "Oil prices, with Brent near $85.69 after a 3% rise on Wednesday."
+  ],
+  "history": [
+    {
+      "updated": "2026-12-06T14:30:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-06T18:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-07T00:20:00Z",
+      "fundamental": 0.17
+    },
+    {
+      "updated": "2026-12-07T06:20:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-07T12:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-07T18:22:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T00:21:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T06:35:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T12:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T18:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-09T00:23:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-09T06:21:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-09T12:21:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-09T18:20:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-10T00:25:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-10T06:22:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-10T12:21:00Z",
+      "fundamental": -0.5
+    },
+    {
+      "updated": "2026-12-10T18:21:00Z",
+      "fundamental": -0.57
+    },
+    {
+      "updated": "2026-12-11T00:21:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-11T06:21:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-11T12:20:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-11T18:23:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-12T00:20:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-12T06:22:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-12T12:20:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-12T18:22:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-13T00:16:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-13T06:15:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-13T12:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-13T18:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T00:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T06:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T12:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T18:16:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T00:14:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T12:13:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T12:21:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T18:21:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-16T00:22:00Z",
+      "fundamental": -0.33
+    },
+    {
+      "updated": "2026-12-16T06:20:00Z",
+      "fundamental": -0.33
+    },
+    {
+      "updated": "2026-12-16T12:20:00Z",
+      "fundamental": -0.33
+    },
+    {
+      "updated": "2026-12-16T18:21:00Z",
+      "fundamental": -0.73
+    }
+  ]
+}
