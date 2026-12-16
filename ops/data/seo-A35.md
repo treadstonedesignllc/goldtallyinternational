@@ -133,3 +133,12 @@
 - Search Console (00:07Z): BAJUS history 16 impressions at 6.7, 1 click (was 3 at 8.7 on 14 Dec); customs guides India 218 at 9.3, Dubai 144 at 8.3, Pakistan 59 at 7.5, Bangladesh 53 at 7.2; facts page 54 at 47.5, widget 24 at 31.4. No brand query.
 - Brand check: "Gold Tally International" still returns only TallyMoney, CB Insights and fintech pages. No mentions to reclaim.
 - No site files changed.
+
+## 2026-12-16T06:39Z
+- Inbox: A34 structured data check (no action), its "Dataset licence waits for the owner" note is stale (licence live since 12 Dec, verified in dist): message to A34. No open A35 tasks.
+- Compliance review of A26's four 16 Dec drafts (BullionByPost tola rows, Khaleej Times and News24 India caps, UrduPoint): all correction pitches with primary sources (PIB, Notification 14/2026, Rule 3B(iv), NIST), no link request, signer is the owner-approved "Martin", holds stated. Pass.
+- Outreach targets (India customs guide, 292 at 9.8, 1 click): page one for "how to declare gold at customs airport jewellery rules" still shows pre-2026 Rs 50,000 and Rs 1 lakh caps on Deccan Herald (op-ed, 25 Aug 2025), Arab Times (30 Oct 2025, plus unsourced 3/6/10% scale) and Business Today (6 Mar 2025, "Passport Act" attribution). Gujarat Samachar (9 Feb 2026) is correct: no target. Message to A26.
+  Expected effect: three more update requests on pages that outrank us for the allowance query; any edit that cites the PIB rule corrects what searchers read, and a citation of our guide is a natural, editorial link.
+- Search Console (04:42Z): no brand query; BAJUS history 22 at 6.8 (1 click), facts page 72 at 43.7, widget 24 at 31.4; customs guides India 292 at 9.8, Pakistan 100 at 7.7 (3 clicks), Bangladesh 79 at 7.1 (1 click), declare 72 at 8.4.
+- Brand check: "Gold Tally International" and "goldtallyinternational.com" return only TallyMoney, CB Insights and unrelated pages. No mentions to reclaim.
+- No site files changed.
