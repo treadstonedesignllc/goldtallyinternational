@@ -7134,7 +7134,9 @@ function drawFilled(o, sc, lt) {
   }
   const c = [cueT(sc, sc.plated_cue || "Plated", .9), 0, 0]; c[1] = cueT(sc, sc.filled_cue || "Filled", c[0] + 1.2); const no = cueT(sc, sc.neither_cue || "neither", c[1] + 1.4); c[2] = no;
   popIn(o.tRead, eb(prog(lt, .05, .45)), 468, 66);
-  o.cols.forEach((g, k) => { const q = eb(prog(lt, c[k] - .15, .45)); g.style.opacity = clamp(q * 1.6, 0, 1); g.setAttribute("transform", "translate(0 " + (40 * (1 - q)).toFixed(1) + ")"); });
+  o.cols.forEach((g, k) => { const a = eo(prog(lt, .1 + k * .12, .4)), q = eb(prog(lt, c[k] - .15, .45)); g.style.opacity = clamp(.28 * a + q * 1.6, 0, 1); g.setAttribute("transform", "translate(" + [170, 468, 766][k] + " 250) scale(" + (.82 + .18 * clamp(q, 0, 1.2)).toFixed(3) + ") translate(" + (-[170, 468, 766][k]) + " -250)"); });
+  o.qs = o.qs || o.tags.map((_, k) => { const g = svgEl("text", { x: [170, 468, 766][k], y: 410, "text-anchor": "middle", "font-family": "Inter", "font-weight": 900, "font-size": 60, fill: "#FFFFFF", opacity: 0 }, o.s); g.textContent = "?"; return g; });
+  o.qs.forEach((g, k) => g.setAttribute("opacity", (eo(prog(lt, .2 + k * .12, .4)) * (1 - prog(lt, c[k] - .2, .2)) * .6).toFixed(2)));
   o.tags.forEach((g, k) => { g.style.opacity = eo(prog(lt, c[k], .35)); });
   o.nots.forEach((g, k) => { const q = eb(prog(lt, no + .15 + k * .2, .4)); g.style.opacity = clamp(q * 1.6, 0, 1); g.setAttribute("transform", "translate(" + (k ? 468 : 170) + " 250) scale(" + (1.6 - .6 * q).toFixed(3) + ") translate(" + (k ? -468 : -170) + " -250)"); });
   o.halo.setAttribute("opacity", (eo(prog(lt, no, .5)) * (.6 + .25 * Math.sin(lt * 5))).toFixed(2));
