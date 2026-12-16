@@ -36,10 +36,50 @@ def csp_fails(f, s):
     for m in re.finditer(r'<form\b[^>]*\saction="((?:https?:)?//[^"]+)"', tags):
         if _csp and not _csp_ok("form-action", m.group(1)): out.append(f"{f}: form posts to {m.group(1)}, blocked by the live CSP (form-action)")
     return out
+# Structured data guard (A34, area 4, 16 Dec 2026): markup must describe what the reader sees (Google's structured data
+# policies). FAQ questions and answers and HowTo steps must be visible on the page; one FAQPage and one BreadcrumbList per
+# page; breadcrumb positions 1..n ending at the canonical URL; Article nodes complete, modified on or after published.
+import html as _html
+def _sd_norm(t):
+    t = _html.unescape(re.sub(r"<[^>]+>", " ", t)).lower()
+    return re.sub(r"\(\s+", "(", re.sub(r"\s+([.,;:!?)])", r"\1", re.sub(r"\s+", " ", t))).strip()
+def sd_fails(f, s):
+    out, nodes = [], []
+    for m in re.findall(r'<script type="application/ld\+json">(.*?)</script>', s, re.S):
+        try: d = json.loads(m)
+        except Exception: continue
+        nodes += d["@graph"] if isinstance(d, dict) and "@graph" in d else (d if isinstance(d, list) else [d])
+    if not nodes: return out
+    vis = _sd_norm(re.sub(r"<script.*?</script>|<style.*?</style>", " ", s, flags=re.S))
+    canon = re.search(r'<link rel="canonical" href="([^"]+)"', s)
+    types = [n.get("@type") for n in nodes if isinstance(n, dict)]
+    for t in ("FAQPage", "BreadcrumbList", "HowTo"):
+        if types.count(t) > 1: out.append(f"{f}: {types.count(t)} {t} blocks, keep one")
+    for n in nodes:
+        t = n.get("@type")
+        if t == "FAQPage":
+            for q in n.get("mainEntity", []):
+                if _sd_norm(q.get("name", "")) not in vis: out.append(f"{f}: FAQ schema question not visible on the page: {q.get('name', '')[:60]!r}")
+                elif _sd_norm(q.get("acceptedAnswer", {}).get("text", "")) not in vis: out.append(f"{f}: FAQ schema answer differs from the visible answer: {q.get('name', '')[:60]!r}")
+        elif t == "HowTo":
+            for st in n.get("step", []):
+                if _sd_norm(st.get("text") or st.get("name", ""))[:80] not in vis: out.append(f"{f}: HowTo step not visible on the page: {(st.get('text') or st.get('name', ''))[:60]!r}")
+        elif t == "BreadcrumbList":
+            items = n.get("itemListElement", [])
+            if [i.get("position") for i in items] != list(range(1, len(items) + 1)): out.append(f"{f}: breadcrumb positions are not 1..n")
+            last = items[-1].get("item") if items else None
+            if canon and last and last != canon.group(1): out.append(f"{f}: last breadcrumb item {last} is not the canonical URL")
+        elif t in ("Article", "NewsArticle", "BlogPosting"):
+            miss = [k for k in ("headline", "image", "datePublished", "dateModified", "author", "publisher") if not n.get(k)]
+            if miss: out.append(f"{f}: {t} schema missing {', '.join(miss)}")
+            if n.get("datePublished") and n.get("dateModified") and n["dateModified"][:10] < n["datePublished"][:10]: out.append(f"{f}: {t} dateModified is before datePublished")
+            if len(n.get("headline", "")) > 110: out.append(f"{f}: {t} headline over 110 characters")
+    return out
 for f in glob.glob("**/*.html", recursive=True):
     if re.match(r"google[0-9a-f]+\.html$", f): continue
     s = open(f).read()
     fails += csp_fails(f, s)
+    fails += sd_fails(f, s)
     for m in re.findall(r'<script type="application/ld\+json">(.*?)</script>', s):
         try: json.loads(m)
         except Exception as e: fails.append(f"{f}: bad JSON-LD {e}")

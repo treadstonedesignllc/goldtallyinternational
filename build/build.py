@@ -192,6 +192,30 @@ def footer(link, lang="en"):
 </body></html>'''
 
 
+_PAGE_NODES = ("WebPage", "Article", "NewsArticle", "BlogPosting", "WebApplication", "CollectionPage", "AboutPage", "ContactPage")
+
+
+def price_webpage_ld(p, body):
+    """WebPage node for the English gold and silver price pages (A34, structured data audit 16 Dec 2026).
+    These 50+ pages carry most of our impressions but had only FAQPage and BreadcrumbList: no page node, no publisher
+    link to /#org and no date, while the Bangla, Arabic, Urdu and Hindi price pages already had a WebPage node.
+    dateModified is the exact time of the reference price printed on the page (the "Last reported price" stamp), and
+    is added only when that time is visible in the body, so structured and visible dates always agree."""
+    m = re.match(r"^/(gold|silver)-price/(?:[a-z0-9]+/)?$", p["path"])
+    if not m or p.get("noindex") or any(s.get("@type") in _PAGE_NODES for s in p["schema"]):
+        return p["schema"]
+    ref = registry.REF
+    if m.group(1) == "silver":
+        import content_silver
+        ref = content_silver.SREF
+    node = {"@context": "https://schema.org", "@type": "WebPage", "@id": DOMAIN + p["path"] + "#webpage", "url": DOMAIN + p["path"],
+            "name": p["title"], "description": p["desc"], "inLanguage": p.get("lang", "en"),
+            "isPartOf": {"@id": SITE_ID}, "publisher": ORG_REF}
+    if ref and ref["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0") in body:
+        node["dateModified"] = ref["updated"].strftime("%Y-%m-%dT%H:%M:%S+00:00")
+    return [node] + p["schema"]
+
+
 def render(p):
     link = make_link(p["path"])
     body = p["body"](link) if callable(p["body"]) else p["body"]
@@ -209,6 +233,7 @@ def render(p):
         p = dict(p, schema=[dict(s, image=og) if s.get("image") == DOMAIN + "/assets/img/og-default.png" else s for s in p["schema"]])
     # Article-type nodes need an image for Google's article features; use the page's preview image when none is set.
     p = dict(p, schema=[dict(s, image=og) if s.get("@type") in ("Article", "NewsArticle", "BlogPosting") and not s.get("image") else s for s in p["schema"]])
+    p = dict(p, schema=price_webpage_ld(p, body))
     cl = crumbs_ld(p)
     if cl:
         p = dict(p, schema=p["schema"] + [cl])
