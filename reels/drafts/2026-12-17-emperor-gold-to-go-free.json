@@ -1,0 +1,286 @@
+{
+ "id": "draft-2026-12-17-emperor-gold-to-go-free",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "king",
+ "music": "cinematic",
+ "title": "The emperor who promised 1.5 million gold coins to go free",
+ "lesson": "In August 1071 the Byzantine emperor Romanos IV Diogenes was defeated and captured by the Seljuk sultan Alp Arslan at Manzikert, in today's Turkey. The sultan treated him well and set terms: about 1.5 million gold coins at once, then 360,000 gold coins a year, plus land and a marriage alliance. Romanos was released with his men. Back home a rival family had already declared him deposed; he was blinded and died of his wounds on 4 August 1072.",
+ "surprise": "The enemy who captured him let him go for gold; his own side deposed him, blinded him, and he was dead within a year.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "desert",
+   "camera": "punch",
+   "title": "A captured emperor promised 1.5 million gold coins.",
+   "highlight": [
+    "1.5",
+    "million"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "captured",
+     "s": "whoosh"
+    },
+    {
+     "at": "million",
+     "s": "impact"
+    },
+    {
+     "at": "free.",
+     "s": "coin"
+    }
+   ],
+   "visual_note": "Hook: a dusty plain at dusk with a fallen gold crown in the dirt at lower left and a sultan's banner on a tent behind it; on 'million' a river of gold coins pours in from the left edge and the camera punches in. Tally at pos right, pointing. No soldiers fighting.",
+   "say": "A captured emperor promised 1.5 million gold coins, just to go free."
+  },
+  {
+   "type": "story",
+   "setting": "desert",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "who",
+     "s": "pop"
+    },
+    {
+     "at": "him?",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "So who was he, and did the gold save him?"
+  },
+  {
+   "type": "statement",
+   "kicker": "Manzikert, August 1071",
+   "text": "An emperor lost, and was taken.",
+   "highlight": [
+    "taken."
+   ],
+   "source": "World History Encyclopedia, Battle of Manzikert",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "1071,",
+     "s": "pop"
+    },
+    {
+     "at": "Turkey.",
+     "s": "whoosh"
+    },
+    {
+     "at": "captured.",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "New visual: a simple outline of today's Turkey with a pin popping at Manzikert in the east on 'Turkey'; on 'captured' a small gold crown drops off a helmet icon and rolls into the dust. No combat, no blood. Starting point: the ransom 'map' mode (30.json).",
+   "say": "It's August 1071, at Manzikert, in today's Turkey. The Byzantine emperor Romanos the Fourth loses a battle, and he's captured."
+  },
+  {
+   "type": "statement",
+   "kicker": "The captor",
+   "text": "Sultan Alp Arslan treated him well.",
+   "highlight": [
+    "well."
+   ],
+   "source": "World History Encyclopedia, Romanos IV Diogenes",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "sultan",
+     "s": "pop"
+    },
+    {
+     "at": "well.",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "New visual: inside a tent, a sultan figure (shown, never voiced) offers a cup to a seated emperor on 'well'. Calm and respectful, no chains on screen.",
+   "say": "His captor is the Seljuk sultan Alp Arslan. And the sultan treats him well."
+  },
+  {
+   "type": "number",
+   "label": "Gold coins, paid up front",
+   "value": 1.5,
+   "suffix": " million",
+   "sub": "then 360,000 more every year",
+   "cue": "1.5",
+   "sub_after": true,
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "1.5",
+     "s": "impact"
+    },
+    {
+     "at": "360,000",
+     "s": "coin"
+    },
+    {
+     "at": "year.",
+     "s": "pop"
+    }
+   ],
+   "visual_note": "Behind the counter: a heap of gold coins growing on '1.5'; on '360,000' a thinner stream keeps flowing from a calendar icon that flips its pages. If the engine counts decimals badly, show '1,500,000' instead.",
+   "say": "Then the terms: about 1.5 million gold coins up front, and 360,000 more every year."
+  },
+  {
+   "type": "statement",
+   "kicker": "The deal",
+   "text": "Land, a marriage, and freedom.",
+   "highlight": [
+    "freedom."
+   ],
+   "source": "World History Encyclopedia, Battle of Manzikert",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "land,",
+     "s": "pop"
+    },
+    {
+     "at": "marriage",
+     "s": "ding"
+    },
+    {
+     "at": "free",
+     "s": "whoosh"
+    }
+   ],
+   "visual_note": "New visual: three icons pop in a row on their words: a patch of map on 'land', two rings linking on 'marriage', and a tent flap opening onto a road on 'free', with a small line of horsemen riding out.",
+   "say": "Plus land, and a marriage alliance. Romanos agrees, and he walks free with his men."
+  },
+  {
+   "type": "statement",
+   "kicker": "The twist",
+   "text": "Home had already replaced him.",
+   "highlight": [
+    "replaced"
+   ],
+   "riser": true,
+   "source": "World History Encyclopedia, Romanos IV Diogenes",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "whoosh2"
+    },
+    {
+     "at": "deposed.",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "New visual: tall palace doors in Constantinople close on 'home'; a red 'DEPOSED' stamp thuds onto them on 'deposed'.",
+   "say": "Here's the twist. Back home, a rival family had already declared him deposed."
+  },
+  {
+   "type": "statement",
+   "kicker": "Died 4 August 1072",
+   "text": "His own side did not.",
+   "highlight": [
+    "own"
+   ],
+   "source": "World History Encyclopedia, Romanos IV Diogenes; The Latin Library, Manzikert notes",
+   "with": {
+    "who": "tally",
+    "expr": "sad",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "enemy",
+     "s": "pop"
+    },
+    {
+     "at": "blinded,",
+     "s": "impact"
+    },
+    {
+     "at": "dead.",
+     "s": "pop"
+    }
+   ],
+   "visual_note": "New visual: an empty throne with one candle that goes out on 'dead'; the date tag slides in. The blinding is said, never shown: no eyes, no wounds, no figures.",
+   "say": "The enemy let him go. His own side did not. He was blinded, and within a year, he was dead."
+  },
+  {
+   "type": "end",
+   "line": "His enemy wanted gold. His own side took everything.",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "gold.",
+     "s": "coin"
+    },
+    {
+     "at": "everything.",
+     "s": "impact"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "His enemy asked for gold. His own side took everything. I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "A captured emperor promised 1.5 million gold coins, just to go free.\n\nIn August 1071 the Byzantine emperor Romanos IV Diogenes lost the Battle of Manzikert, in today's Turkey, and was captured by the Seljuk sultan Alp Arslan. The sultan treated him well. The terms were about 1.5 million gold coins at once, 360,000 gold coins a year, land and a marriage alliance, and Romanos went free with his men.\n\nBut back home a rival family had already declared him deposed. He was blinded and died on 4 August 1072.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#history",
+  "#byzantine",
+  "#manzikert",
+  "#ransom"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=youtube&utm_medium=social&utm_campaign=tally-emperor-gold-to-go-free",
+ "sources": [
+  "World History Encyclopedia, Battle of Manzikert (opened by A13 2026-12-16): Romanos IV captured by Alp Arslan in August 1071; terms of a one-off 1.5 million gold coins, 360,000 gold coins a year, land and a marriage alliance; Romanos released with his men. https://www.worldhistory.org/article/1189/battle-of-manzikert/",
+  "World History Encyclopedia, Romanos IV Diogenes (opened by A13 2026-12-16): deposed by a rival family while away, blinded, died of his wounds on 4 August 1072. https://www.worldhistory.org/Romanos_IV_Diogenes",
+  "The Latin Library, Manzikert notes (opened by A13 2026-12-16): battle and capture background. https://www.thelatinlibrary.com/imperialism/notes/manzikert.html"
+ ],
+ "notes": "Draft by A36, 2026-12-16 (16:07 Dhaka run), from backlog pitch 73 ([king], 'just to go free' opener). SOURCES NOT RE-OPENED BY A36: the web fetch tool refused all three URLs this run (permission prompt unanswered in an unattended run); web search only confirms the pages exist. Every fact is limited to what A13's pitch says the sources state. A39 and the builder must open them and confirm: August 1071 (battle 25 or 26 August, so no day said), 'treats him well', 'about 1.5 million' and 360,000 a year (gold figures only in the WHE battle article: 'about' and 'the terms' kept), land and marriage alliance, released with his men, rival family (the Doukas) declared him deposed, blinded, died 4 August 1072 ('within a year' of release). The voice never says he paid the ransom: the pitch does not say how much was paid. No violence or blinding shown. Hook title 7 words, hook voice 12 words, Tally pos right. One guest at most (the sultan, shown in scene 4, never voiced). Closest engine scene: ransom (30.json, modes map, room, pile, dim) and brennus."
+}
