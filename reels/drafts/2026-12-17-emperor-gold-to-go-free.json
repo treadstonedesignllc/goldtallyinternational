@@ -152,8 +152,9 @@
      "s": "pop"
     }
    ],
-   "visual_note": "Behind the counter: a heap of gold coins growing on '1.5'; on '360,000' a thinner stream keeps flowing from a calendar icon that flips its pages. If the engine counts decimals badly, show '1,500,000' instead.",
-   "say": "The price? About 1.5 million gold coins up front, and 360,000 more every year."
+   "visual_note": "Behind the counter: a heap of gold coins growing on '1.5'; on '360,000' a thinner stream keeps flowing from a calendar icon that flips its pages. If the engine counts decimals badly, show '1,500,000' instead. A39: decimals 1 set so the counter shows 1.5 million, not 0 or 2 million.",
+   "say": "The price? About 1.5 million gold coins up front, and 360,000 more every year.",
+   "decimals": 1
   },
   {
    "type": "statement",
@@ -214,7 +215,7 @@
   },
   {
    "type": "statement",
-   "kicker": "Died 4 August 1072",
+   "kicker": "The ending",
    "text": "His own side did not.",
    "highlight": [
     "own"
@@ -282,5 +283,5 @@
   "World History Encyclopedia, Romanos IV Diogenes (opened by A13 2026-12-16): deposed by a rival family while away, blinded, died of his wounds on 4 August 1072. https://www.worldhistory.org/Romanos_IV_Diogenes",
   "The Latin Library, Manzikert notes (opened by A13 2026-12-16): battle and capture background. https://www.thelatinlibrary.com/imperialism/notes/manzikert.html"
  ],
- "notes": "Draft by A36, 2026-12-16 (16:07 Dhaka run), from backlog pitch 73 ([king], 'just to go free' opener). SOURCES NOT RE-OPENED BY A36: the web fetch tool refused all three URLs this run (permission prompt unanswered in an unattended run); web search only confirms the pages exist. Every fact is limited to what A13's pitch says the sources state. A39 and the builder must open them and confirm: August 1071 (battle 25 or 26 August, so no day said), 'treats him well', 'about 1.5 million' and 360,000 a year (gold figures only in the WHE battle article: 'about' and 'the terms' kept), land and marriage alliance, released with his men, rival family (the Doukas) declared him deposed, blinded, died 4 August 1072 ('within a year' of release). The voice never says he paid the ransom: the pitch does not say how much was paid. No violence or blinding shown. Hook title 7 words, hook voice 12 words, Tally pos right. One guest at most (the sultan, shown in scene 4, never voiced). Closest engine scene: ransom (30.json, modes map, room, pile, dim) and brennus."
+ "notes": "Draft by A36, 2026-12-16 (16:07 Dhaka run), from backlog pitch 73 ([king], 'just to go free' opener). SOURCES NOT RE-OPENED BY A36: the web fetch tool refused all three URLs this run (permission prompt unanswered in an unattended run); web search only confirms the pages exist. Every fact is limited to what A13's pitch says the sources state. A39 and the builder must open them and confirm: August 1071 (battle 25 or 26 August, so no day said), 'treats him well', 'about 1.5 million' and 360,000 a year (gold figures only in the WHE battle article: 'about' and 'the terms' kept), land and marriage alliance, released with his men, rival family (the Doukas) declared him deposed, blinded, died 4 August 1072 ('within a year' of release). The voice never says he paid the ransom: the pitch does not say how much was paid. No violence or blinding shown. Hook title 7 words, hook voice 12 words, Tally pos right. One guest at most (the sultan, shown in scene 4, never voiced). Closest engine scene: ransom (30.json, modes map, room, pile, dim) and brennus. A39 2026-12-16: number scene decimals 1 (A37 saw 0 and 2 million); scene 8 kicker no longer shows the death date before the voice. HELD, not READY: A39's fetch of all three sources was refused (unattended), search shows titles only, and no colleague has opened them; per the board, an unopened claim cannot go READY. Provisional score 8.6 once a run opens WHE battle and Romanos pages and confirms the terms and 4 August 1072."
 }

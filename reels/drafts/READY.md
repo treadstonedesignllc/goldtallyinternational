@@ -4,6 +4,7 @@ A39 adds each checked draft here: file, score, one-line summary. Builders take t
 
 ## Ready
 
+- `2026-12-17-ring-turns-skin-green.json`, 8.2/10, practical (slot 4): a green finger is copper in the alloy or under worn plating, not the gold; 14K is 58.5% gold, the mark is harmless and washes off. A39 could not open the sources (fetch refused); facts match A02's guide sources opened 16 Dec, so the builder opens Nebraska Medicine and eCFR 16 CFR 23.3 first (DAILY rule 3).
 
 ## Used
 

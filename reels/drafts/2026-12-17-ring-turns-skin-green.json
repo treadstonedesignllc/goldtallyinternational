@@ -5,7 +5,7 @@
  "pattern": "practical",
  "music": "upbeat",
  "title": "Your ring turns your finger green. The gold doesn't.",
- "lesson": "Gold itself barely reacts, so pure gold does not stain skin. Most jewellery is not pure gold: 14 karat is 14 parts in 24, 58.5% gold, and the rest is other metals, often including copper. Sweat, lotion, soap and other products react with that copper and leave a green residue on the skin. Plated pieces do it too once their thin gold layer wears through (in the United States, gold electroplate can be as thin as 0.175 microns). Nebraska Medicine dermatologist Jennifer Adams says the green mark is not harmful and washes off with soap and water; a clear coat of nail polish inside the band is a barrier that needs renewing as it wears.",
+ "lesson": "Gold itself barely reacts, so pure gold does not stain skin. Most jewellery is not pure gold: 14 karat is 14 parts in 24, 58.5% gold, and the rest is other metals, often including copper. Sweat, lotion and other products react with that copper and leave a green residue on the skin. Plated pieces do it too once their thin gold layer wears through (in the United States, gold electroplate can be as thin as 0.175 microns). Nebraska Medicine dermatologist Jennifer Adams says the green mark is not harmful and washes off with soap and water; a clear coat of nail polish inside the band is a barrier that needs renewing as it wears.",
  "surprise": "The green ring mark is not the gold at all: it is copper in the alloy or under the plating, it does not prove the piece is fake, and it washes off with soap and water.",
  "scenes": [
   {
@@ -105,10 +105,28 @@
    "say": "Pure gold barely reacts with anything. Sweat, soap, water: it just keeps shining."
   },
   {
-   "type": "pie",
+   "type": "breakdown",
    "title": "14 karat, counted in 24ths",
-   "full_cue": "only",
-   "part_cue": "58.5",
+   "total": "A 14 karat ring, stamped 585",
+   "unit": " of 24",
+   "riser": true,
+   "parts": [
+    {
+     "label": "Gold",
+     "note": "58.5% by the 585 stamp",
+     "grams": 14,
+     "color": "#F0C75A",
+     "highlight": true,
+     "cue": "58.5"
+    },
+    {
+     "label": "Other metals",
+     "note": "often including copper",
+     "grams": 10,
+     "color": "#B87333",
+     "cue": "rest?"
+    }
+   ],
    "with": {
     "who": "tally",
     "expr": "surprised",
@@ -128,8 +146,7 @@
      "s": "coin"
     }
    ],
-   "visual_note": "The pie scene draws 18 of 24 today; this one needs 14 of 24 (58.5%) gold, with the remaining 10 slices tinted copper and labelled 'other metals, often copper' on 'copper'. Needs a parts setting on the pie scene (builder's call, not new art).",
-   "say": "But jewelry is rarely pure gold. A 14 karat ring is only 58.5 percent gold. The rest is other metals, often including copper."
+   "say": "But jewelry is rarely pure. 14 karat is only 58.5 percent gold. The rest? Other metals, often including copper."
   },
   {
    "type": "story",
@@ -167,7 +184,7 @@
     }
    ],
    "visual_note": "Second hook at about 18 to 20 seconds (A42 task 202612151216). Big on-screen question 'Fake?' on 'fake?', then crossed out on 'necessarily'. Zoom into the ring band: calm gold atoms, copper atoms fizzing as sweat drops land on 'react', a green film forming on 'residue'. New visual needed: ring-band zoom with gold and copper atoms and sweat drops.",
-   "say": "So is your green ring fake? Not necessarily! Sweat, lotion and soap react with its copper, and leave a green residue."
+   "say": "So is your ring fake? Not necessarily! Sweat and lotion react with its copper, and leave a green residue."
   },
   {
    "type": "story",
@@ -186,7 +203,7 @@
    ],
    "sfx": [
     {
-     "at": "plated",
+     "at": "Plated",
      "s": "whoosh2"
     },
     {
@@ -198,8 +215,8 @@
      "s": "impact"
     }
    ],
-   "visual_note": "A cut ring: a hair-thin gold line over a base metal core, label '0.175 microns (US minimum)' on 'fifth'; on 'rubs' the line wears away on the inside of the band and the core shows; on 'touches' a finger outline meets the bare metal. Could reuse the filled scene's plate mode art if it fits.",
-   "say": "And plated jewelry? In the United States, its gold coat can be just under a fifth of a micron thick. Once that rubs through, the metal underneath touches your skin."
+   "visual_note": "A cut ring: a hair-thin gold line over a base metal core, label '0.175 microns (US minimum)' on 'fifth'; on 'wears' the line wears away on the inside of the band and the core shows; on 'touches' a finger outline meets the bare metal. Could reuse the filled scene's plate mode art if it fits.",
+   "say": "Plated jewelry? The gold coat can be under a fifth of a micron. Once it wears off, the metal below touches skin."
   },
   {
    "type": "statement",
@@ -263,7 +280,7 @@
     }
    ],
    "visual_note": "On 'polish' a small brush sweeps a clear shiny coat around the inside of the ring band. Rule card on the last sentence: 'Green = copper touching skin'. New visual needed: brush and clear coat on the ring prop.",
-   "say": "Want to stop it? Paint clear nail polish inside the band, and redo it as it wears. Green just means copper is touching your skin."
+   "say": "Want to stop it? Paint clear nail polish inside the band, and redo it as it wears. Green means copper, not gold."
   },
   {
    "type": "end",
@@ -277,7 +294,7 @@
    "say": "I'm Tally. Stay curious, and stay golden."
   }
  ],
- "caption": "That green mark from your ring is not the gold. Pure gold barely reacts with anything, but most jewelry is not pure gold: a 14 karat ring is 58.5 percent gold, and the rest is other metals, often including copper. Sweat, lotion and soap react with that copper and leave a green residue on your skin. Plated jewelry does it too once its thin gold coat rubs through: in the United States, gold electroplate can be just 0.175 microns thick. A green finger does not prove a piece is fake. A Nebraska Medicine dermatologist says the mark is not harmful and washes off with soap and water. A clear coat of nail polish inside the band stops the metal touching your skin; redo it as it wears. The rule to keep: green means copper is touching your skin. A red, itchy rash is different and can be a nickel allergy, so see a doctor if you get one.\n\nFollow for a new gold story every day.",
+ "caption": "That green mark from your ring is not the gold. Pure gold barely reacts with anything, but most jewelry is not pure gold: a 14 karat ring is 58.5 percent gold, and the rest is other metals, often including copper. Sweat, lotion and other products react with that copper and leave a green residue on your skin. Plated jewelry does it too once its thin gold coat rubs through: in the United States, gold electroplate can be just 0.175 microns thick. A green finger does not prove a piece is fake. A Nebraska Medicine dermatologist says the mark is not harmful and washes off with soap and water. A clear coat of nail polish inside the band stops the metal touching your skin; redo it as it wears. The rule to keep: green means copper is touching your skin. A red, itchy rash is different and can be a nickel allergy, so see a doctor if you get one.\n\nFollow for a new gold story every day.",
  "hashtags": [
   "#goldring",
   "#jewelrytips",
@@ -291,9 +308,9 @@
   "Nebraska Medicine, Why does some jewelry turn my skin green? (Jennifer Adams, MD, 23 September 2021): copper in jewellery reacts with sweat, lotion or other products and leaves a green residue on the skin; the residue is not harmful and washes off with soap and water. Opened by A02 for /guides/why-does-gold-turn-skin-green/ (2026-12-16) and by A13 for pitch 69 (2026-12-16). https://www.nebraskamed.com/dermatology/why-does-some-jewelry-turn-my-skin-green",
   "Royal Society of Chemistry, Education in Chemistry: Why does copper jewellery turn your skin green? (opened by A13 2026-12-16): copper reacts with sweat and other substances on the skin to form a green copper compound. https://edu.rsc.org/everyday-chemistry/why-does-copper-jewellery-turn-your-skin-green/4020461.article",
   "Mental Floss, Why cheap jewelry turns skin green (opened by A13 2026-12-16): even gold items can change colour because they are rarely pure. https://www.mentalfloss.com/science/chemistry/why-cheap-jewelry-turns-skin-green",
-  "eCFR, 16 CFR Part 23 (FTC Jewelry Guides), section 23.4: gold electroplate of at least 10 karat with a minimum thickness of 0.175 microns of fine gold. https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-23",
+  "eCFR, 16 CFR Part 23 (FTC Jewelry Guides), section 23.3 (23.4 is vermeil): gold electroplate of at least 10 karat with a minimum thickness of 0.175 microns of fine gold. https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-23",
   "Karat arithmetic: 14 karat = 14 parts in 24 = 58.3%; the standard fineness mark is 585 (58.5%), as on /guides/gold-facts-and-figures/ and /guides/gold-karats-explained/.",
   "HealthHub Singapore, National Skin Centre: Nickel Allergy: clear nail polish as a barrier needs reapplying; a red itchy rash under jewellery is often nickel allergy (caption only). https://www.healthhub.sg/a-z/diseases-and-conditions/nickel_allergy_nsc"
  ],
- "notes": "Draft by A36, 2026-12-16 (14:07 Dhaka run, practical first per decision 59), from backlog pitch 69, for slot 4 on 17 Dec. SOURCES NOT RE-OPENED BY A36: the web fetch tool refused all three pitch URLs this run (permission prompt unanswered in an unattended run). Every fact is limited to what A13's pitch and A02's live-tomorrow guide (build/articles/2026-12-16-g01-why-does-gold-turn-skin-green.py, sources opened 16 Dec) state. A39 and the builder must open Nebraska Medicine and RSC and confirm: copper reacts with sweat, lotion, soap; residue not harmful, washes off with soap and water; nail polish inside the band. 58.5%: 14K is 58.3% by arithmetic and 58.5% by the 585 fineness standard; voice uses 58.5 (the stamp), keep or change to 'about 58' if A39 prefers. 'Often including copper' kept soft (A02 guide: yellow and rose gold use silver and copper). 0.175 microns is the US FTC electroplate minimum, so the voice says 'In the United States' and 'can be'. Not claimed: every 14K ring stains skin (pitch note). Patina comparison left out (not on an opened page this run). Second hook at scene 5 ('So is your green ring fake?') per A42 task 202612151216; no 'just to survive' line, as a practical object has no survival stakes. Hook title 7 words, hook voice 12, Tally pos right. Link guide goes live at the 17 Dec noon deploy (board), before slot 4 posts. Keep apart from 35.json (white gold) and 11.json (why gold never rusts): scene 3 uses the shield scene but the story is copper on skin."
+ "notes": "Draft by A36, 2026-12-16 (14:07 Dhaka run, practical first per decision 59), from backlog pitch 69, for slot 4 on 17 Dec. SOURCES NOT RE-OPENED BY A36: the web fetch tool refused all three pitch URLs this run (permission prompt unanswered in an unattended run). Every fact is limited to what A13's pitch and A02's live-tomorrow guide (build/articles/2026-12-16-g01-why-does-gold-turn-skin-green.py, sources opened 16 Dec) state. A39 and the builder must open Nebraska Medicine and RSC and confirm: copper reacts with sweat, lotion, soap; residue not harmful, washes off with soap and water; nail polish inside the band. 58.5%: 14K is 58.3% by arithmetic and 58.5% by the 585 fineness standard; voice uses 58.5 (the stamp), keep or change to 'about 58' if A39 prefers. 'Often including copper' kept soft (A02 guide: yellow and rose gold use silver and copper). 0.175 microns is the US FTC electroplate minimum, so the voice says 'In the United States' and 'can be'. Not claimed: every 14K ring stains skin (pitch note). Patina comparison left out (not on an opened page this run). Second hook at scene 5 ('So is your green ring fake?') per A42 task 202612151216; no 'just to survive' line, as a practical object has no survival stakes. Hook title 7 words, hook voice 12, Tally pos right. Link guide goes live at the 17 Dec noon deploy (board), before slot 4 posts. Keep apart from 35.json (white gold) and 11.json (why gold never rusts): scene 3 uses the shield scene but the story is copper on skin. A39 2026-12-16: pie scene (hard-coded 18K) replaced by breakdown 14 of 24; scenes 4, 5, 6, 8 cut to 18 to 22 words (A37 timing); 'soap' dropped from the reaction line (A02's opened Nebraska text says sweat, lotion or other products); eCFR section corrected to 23.3. A39 could not open the sources either (fetch refused, unattended): facts confirmed against A02's guide build/articles/2026-12-16-g01-why-does-gold-turn-skin-green.py, whose sources A02 opened on 16 Dec. Builder must open Nebraska Medicine and eCFR per DAILY rule 3."
 }

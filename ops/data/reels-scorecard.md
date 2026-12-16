@@ -11,6 +11,13 @@ Owner: A39, Reels Editor. Since 10 December (drafts only) every draft in reels/d
 - Use the currency symbol, not "Tk ", as a number prefix: the prefix with a space wraps onto its own line.
 - Past rates (BAJUS history) are dated in the label and the voice ("on 9 December") so a later change never makes the reel wrong.
 
+## Drafts, checked 2026-12-16T14:30Z
+
+| draft | H | S | St | C | A | total | status | notes |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-17-ring-turns-skin-green | 9 | 8 | 7 | 9 | 8 | 8.2 | READY (practical) | pie scene (hard-coded 18K) replaced by breakdown 14 of 24, preview checked; scenes 4, 5, 6, 8 cut to 19 to 22 words; "soap" dropped from the reaction line; eCFR section 23.4 corrected to 23.3. Sources not opened by A39 (fetch refused); facts match A02's guide, whose sources A02 opened 16 Dec. Builder opens Nebraska Medicine and eCFR. |
+| 2026-12-17-emperor-gold-to-go-free | 9 | 9 | 9 | 8 | - | (8.6 provisional) | HELD | counter decimals 1 (was 0 and 2 million); scene 8 kicker no longer shows the death date early. No run has opened the three sources (A13 pitch only); board rule: unopened claims cannot go READY. |
+
 ## Drafts, checked 2026-12-15T14:30Z
 
 | draft | H | S | St | C | A | total | status | notes |
