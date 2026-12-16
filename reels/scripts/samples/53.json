@@ -1,1 +1,323 @@
-{}
+{
+ "id": "sample-53",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "music": "drive",
+ "title": "The emerald crown that was made for a statue",
+ "lesson": "The Crown of the Andes, now at the Metropolitan Museum of Art, is a gold crown set with over 400 emeralds, made to adorn a sculpture of the Virgin of the Immaculate Conception in Popayán, in today's Colombia. Its diadem dates to about 1660 and its arches to about 1770, and it is believed to have been assembled in the 1800s from parts of at least three earlier objects. Pope Pius X sanctioned its sale in 1914; it was later shown at General Motors in Detroit and Macy's in Manhattan, and the Met acquired it in 2015.",
+ "surprise": "A famous crown of over 400 emeralds was made for a statue, is really pieced together from at least three older objects, and once went on show at Macy's.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "museum",
+   "camera": "punch",
+   "prop": {
+    "type": "andescrown",
+    "pos": "right"
+   },
+   "title": "This gold crown holds over 400 emeralds.",
+   "highlight": [
+    "400",
+    "emeralds."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "crown",
+     "s": "whoosh"
+    },
+    {
+     "at": "400",
+     "s": "impact"
+    },
+    {
+     "at": "king.",
+     "s": "pop"
+    }
+   ],
+   "say": "This gold crown holds over 400 emeralds. And it was never made for a king."
+  },
+  {
+   "type": "andes",
+   "mode": "statue",
+   "title": "Made for a statue",
+   "statue_cue": "statue",
+   "city_cue": "Popayán,",
+   "streets_cue": "streets",
+   "city_label": "Popayán, today's Colombia",
+   "statue_label": "The Virgin Mary",
+   "streets_label": "Carried on feast days",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "who",
+     "s": "whoosh"
+    },
+    {
+     "at": "statue",
+     "s": "ding"
+    },
+    {
+     "at": "Popayán,",
+     "s": "pop"
+    },
+    {
+     "at": "streets",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "So who wore it? A statue of the Virgin Mary, in Popayán, in today's Colombia, carried through the streets on feast days."
+  },
+  {
+   "type": "andes",
+   "mode": "gems",
+   "title": "Over 400 emeralds",
+   "hammer_cue": "hammered",
+   "count_cue": "400",
+   "big_cue": "24",
+   "name_cue": "Atahualpa",
+   "hammer_label": "Hammered by hand",
+   "count_label": "{n}+ emeralds",
+   "big_label": "24 carats",
+   "name_label": "The \"Atahualpa emerald\"",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "hammered",
+     "s": "impact"
+    },
+    {
+     "at": "400",
+     "s": "coin"
+    },
+    {
+     "at": "24",
+     "s": "whoosh"
+    },
+    {
+     "at": "Atahualpa",
+     "s": "ding"
+    }
+   ],
+   "say": "Its gold was hammered by hand, then set with over 400 emeralds. The biggest, 24 carats, is called the Atahualpa emerald."
+  },
+  {
+   "type": "andes",
+   "mode": "split",
+   "title": "The twist",
+   "riser": true,
+   "twist_cue": "twist.",
+   "one_cue": "one",
+   "band_cue": "1660.",
+   "arch_cue": "arches",
+   "one_label": "NOT ONE CROWN",
+   "band_label": "Band: about 1660",
+   "arch_label": "Arches: about 1770",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "impact"
+    },
+    {
+     "at": "one",
+     "s": "pop"
+    },
+    {
+     "at": "1660.",
+     "s": "whoosh"
+    },
+    {
+     "at": "arches",
+     "s": "ding"
+    }
+   ],
+   "say": "But here's the twist. It isn't really one crown. The band is from around 1660. The arches came about a hundred years later."
+  },
+  {
+   "type": "andes",
+   "mode": "three",
+   "title": "Pieced together",
+   "year_cue": "1800s,",
+   "three_cue": "three",
+   "year_label": "Put together in the 1800s",
+   "three_label": "From at least 3 older objects",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "Experts",
+     "s": "whoosh2"
+    },
+    {
+     "at": "1800s,",
+     "s": "pop"
+    },
+    {
+     "at": "three",
+     "s": "riser"
+    },
+    {
+     "at": "objects.",
+     "s": "impact"
+    }
+   ],
+   "say": "Experts believe it was put together in the 1800s, from parts of at least three older objects."
+  },
+  {
+   "type": "andes",
+   "mode": "travel",
+   "title": "A crown on tour",
+   "sale_cue": "1914,",
+   "ship_cue": "America,",
+   "detroit_cue": "Detroit",
+   "macys_cue": "Macy's",
+   "sale_label": "1914: Pope Pius X allows a sale",
+   "detroit_label": "General Motors, Detroit",
+   "macys_label": "Macy's, Manhattan",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "sfx": [
+    {
+     "at": "1914,",
+     "s": "whoosh"
+    },
+    {
+     "at": "sold.",
+     "s": "impact"
+    },
+    {
+     "at": "America,",
+     "s": "whoosh2"
+    },
+    {
+     "at": "Detroit",
+     "s": "pop"
+    },
+    {
+     "at": "Macy's",
+     "s": "ding"
+    }
+   ],
+   "say": "In 1914, the Pope allowed it to be sold. It went on show in America, at General Motors in Detroit, and at Macy's in Manhattan."
+  },
+  {
+   "type": "andes",
+   "mode": "met",
+   "title": "Its home today",
+   "year_cue": "2015,",
+   "met_cue": "Metropolitan",
+   "year_label": "Since 2015",
+   "met_label": "The Met, New York",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "2015,",
+     "s": "whoosh"
+    },
+    {
+     "at": "Metropolitan",
+     "s": "ding"
+    },
+    {
+     "at": "York.",
+     "s": "coin"
+    }
+   ],
+   "say": "Since 2015, it has belonged to the Metropolitan Museum of Art in New York."
+  },
+  {
+   "type": "story",
+   "setting": "museum",
+   "prop": {
+    "type": "andescrown",
+    "pos": "right"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "happy",
+     "pose": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "closer.",
+     "s": "pop"
+    },
+    {
+     "at": "three",
+     "s": "ding"
+    }
+   ],
+   "say": "So when you see an old crown in a museum, look closer. It might be three treasures in one."
+  },
+  {
+   "type": "end",
+   "line": "The crown made for a statue",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "This gold crown holds over 400 emeralds, and it was never made for a king.\n\nThe Crown of the Andes was made to adorn a statue of the Virgin Mary in Popayán, in today's Colombia, and was carried through the streets in processions. Its gold was hammered into shape by hand and set with over 400 emeralds; the biggest, 24 carats, is called the \"Atahualpa emerald\". The twist: it isn't really one crown. The band dates to around 1660 and the arches to around 1770, and experts believe it was put together in the 1800s from parts of at least three older objects. In 1914 Pope Pius X allowed it to be sold, and in America it went on show at General Motors in Detroit and at Macy's in Manhattan. Since 2015 it has belonged to the Metropolitan Museum of Art in New York.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#emeralds",
+  "#crown",
+  "#history",
+  "#museum",
+  "#colombia"
+ ],
+ "link": "https://www.goldtallyinternational.com/?utm_source=instagram&utm_medium=social&utm_campaign=tally-crown-of-the-andes",
+ "sources": [
+  "The Metropolitan Museum of Art, essay \"Protecting the Crown of the Andes\": \"made to adorn a sculpture of the Virgin of the Immaculate Conception in the city of Popayán, in what is now southwestern Colombia\"; \"carried in procession through the streets of the city\"; \"over 400 untreated colonial South American emeralds, the largest of which, at twenty-four carats, is known as the 'Atahualpa emerald'\"; \"believed to have been assembled in the nineteenth century from elements taken from at least three earlier objects\"; \"sanctioned for sale by Pope Pius X in 1914\"; shown at \"General Motors in Detroit and Macy's in Manhattan\". https://www.metmuseum.org/en/essays/protecting-the-crown-of-the-andes",
+  "The Metropolitan Museum of Art, collection object 2015.437, Crown of the Virgin of the Immaculate Conception, known as the Crown of the Andes: \"Ca. 1660 (diadem) and ca. 1770 (arches)\"; \"Gold, repoussé and chased; emeralds\". https://metmuseum.org/art/collection/search/21698",
+  "The Metropolitan Museum of Art press release, 2 Dec 2015: the crown \"has been acquired by the Museum\"; \"443 emeralds\"; largest \"a 24-carat gemstone known as the 'Atahualpa emerald'\". https://www.metmuseum.org/press/news/2015/crown-of-the-andes",
+  "Smarthistory, Crown of the Andes: Pope Pius X granted permission to sell the crown; \"displayed in the window of Macy's Department Store in New York City and also at General Motors in Detroit\". https://smarthistory.org/?p=65324"
+ ]
+}

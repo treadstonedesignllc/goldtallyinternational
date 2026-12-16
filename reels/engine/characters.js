@@ -408,6 +408,42 @@ const BACT_PEAKS = [[-184, 0], [-92, 0], [0, 1], [92, 0], [184, 0]];
 function bactCrownSvg(id) {
   return BACT_PEAKS.map(([x, t]) => '<g transform="translate(' + x + ' -18)">' + bactPeakSvg(id, t) + '</g>').join("") + bactBandSvg(id);
 }
+/* Crown of the Andes (53.json): gold diadem band, four arches, orb and cross, set with emeralds.
+   Centred on the band's top edge at 0,0; about 460 wide, from y -370 (cross) to y 110 (band bottom). */
+function andesGrads(id) {
+  return hatGrad(id) + '<linearGradient id="' + id + 'e" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9BF2C4"/><stop offset=".45" stop-color="#1FA866"/><stop offset="1" stop-color="#0A4A2C"/></linearGradient>';
+}
+function andesEm(id, x, y, r, rot) {
+  const p = [[0, -r], [r * .7, -r * .55], [r * .7, r * .55], [0, r], [-r * .7, r * .55], [-r * .7, -r * .55]].map(([a, b]) => (x + a).toFixed(1) + "," + (y + b).toFixed(1)).join(" ");
+  return '<g transform="rotate(' + (rot || 0) + ' ' + x + ' ' + y + ')"><polygon points="' + p + '" fill="url(#' + id + 'e)" stroke="#06331E" stroke-width="' + Math.max(2, r * .16).toFixed(1) + '"/><path d="M' + (x - r * .3).toFixed(1) + ' ' + (y - r * .45).toFixed(1) + ' L' + (x + r * .1).toFixed(1) + ' ' + (y - r * .6).toFixed(1) + '" stroke="#E6FFF2" stroke-width="' + Math.max(2, r * .18).toFixed(1) + '" stroke-linecap="round" opacity=".8"/></g>';
+}
+// emerald positions, in drawing order, so scenes can light them one by one
+function andesGemSpots() {
+  const g = [];
+  for (let k = 0; k < 9; k++) { const x = -190 + k * 47.5, y = 52 + 14 * (1 - Math.pow(x / 220, 2)); g.push([x, y, k === 4 ? 26 : 16, "band"]); }
+  const arch = (x0, ctl) => { for (let k = 1; k <= 5; k++) { const u = k / 6, x = (1 - u) * (1 - u) * x0 + 2 * (1 - u) * u * ctl + 0, y = (1 - u) * (1 - u) * 0 + 2 * (1 - u) * u * -300 + u * u * -250; g.push([x, y, 11, "arch"]); } };
+  arch(-205, -230); arch(205, 230); arch(-85, -95); arch(85, 95);
+  g.push([0, -292, 12, "top"], [0, -338, 9, "top"]);
+  return g;
+}
+function andesBandSvg(id) {
+  let b = '<path d="M-222 0 Q0 30 222 0 L212 96 Q0 128 -212 96Z" fill="url(#' + id + ')" stroke="#7A5514" stroke-width="6"/>' +
+    '<path d="M-214 14 Q0 42 214 14" stroke="#FFF6D2" stroke-width="5" fill="none" opacity=".55"/><path d="M-210 84 Q0 114 210 84" stroke="#8A5E12" stroke-width="5" fill="none" opacity=".6"/>';
+  for (let k = 0; k < 8; k++) { const x = -166 + k * 47.5; b += '<path d="M' + x.toFixed(1) + ' ' + (36 + 8 * (1 - Math.pow(x / 220, 2))).toFixed(1) + ' q8 10 0 22 q-8 -10 0 -22Z" fill="#B07D22" opacity=".8"/>'; }
+  return b;
+}
+function andesArchesSvg(id) {
+  const a = (x0, ctl) => '<path d="M' + x0 + ' 4 Q' + ctl + ' -300 0 -250" stroke="#7A5514" stroke-width="30" fill="none" stroke-linecap="round"/><path d="M' + x0 + ' 4 Q' + ctl + ' -300 0 -250" stroke="url(#' + id + ')" stroke-width="22" fill="none" stroke-linecap="round"/><path d="M' + x0 + ' 4 Q' + ctl + ' -300 0 -250" stroke="#FFF6D2" stroke-width="4" fill="none" opacity=".5" stroke-dasharray="3 16"/>';
+  return a(-85, -95) + a(85, 95) + a(-205, -230) + a(205, 230);
+}
+function andesTopSvg(id) {
+  return '<circle cx="0" cy="-286" r="36" fill="url(#' + id + ')" stroke="#7A5514" stroke-width="6"/><path d="M-36 -286 L36 -286" stroke="#7A5514" stroke-width="5"/>' +
+    '<rect x="-10" y="-372" width="20" height="58" rx="5" fill="url(#' + id + ')" stroke="#7A5514" stroke-width="4"/><rect x="-28" y="-352" width="56" height="18" rx="5" fill="url(#' + id + ')" stroke="#7A5514" stroke-width="4"/>';
+}
+function andesGemsSvg(id, filter) { return andesGemSpots().filter(g => !filter || g[3] === filter).map(([x, y, r], k) => andesEm(id, x, y, r, (k * 23) % 30 - 15)).join(""); }
+function andesCrownSvg(id) {
+  return andesArchesSvg(id) + andesGemsSvg(id, "arch") + andesTopSvg(id) + andesGemsSvg(id, "top") + andesBandSvg(id) + andesGemsSvg(id, "band");
+}
 function propEsc(v) { return String(v).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]); }
 function prop(type, label) {
   const lab = label ? `<text x="200" y="380" text-anchor="middle" font-family="Inter" font-weight="800" font-size="40" fill="#F7F1E3">${label}</text>` : "";
@@ -460,6 +496,7 @@ function prop(type, label) {
     denture: `<defs><linearGradient id="pdg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".45" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><linearGradient id="pdt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFBEE"/><stop offset="1" stop-color="#E2CF9C"/></linearGradient></defs><path d="M80 130 L180 130 L176 270 Q170 320 130 324 Q90 320 84 270Z" fill="url(#pdt)" stroke="#8C7A5A" stroke-width="8"/><path d="M220 130 L320 130 L316 270 Q310 320 270 324 Q230 320 224 270Z" fill="url(#pdt)" stroke="#8C7A5A" stroke-width="8"/><path d="M104 150 Q98 220 110 280 M244 150 Q238 220 250 280" stroke="#FFFFFF" stroke-width="12" fill="none" stroke-linecap="round" opacity=".8"/><rect x="40" y="150" width="320" height="56" rx="22" fill="url(#pdg)" stroke="#8A5E12" stroke-width="9"/><path d="M64 170 L336 170" stroke="#FFF7D6" stroke-width="8" stroke-linecap="round" opacity=".7"/><circle cx="130" cy="178" r="12" fill="#FFF0B8" stroke="#8A5E12" stroke-width="5"/><circle cx="270" cy="178" r="12" fill="#FFF0B8" stroke="#8A5E12" stroke-width="5"/>`,
     pommel: `<defs><linearGradient id="ppm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".45" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><linearGradient id="ppg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF6A6A"/><stop offset=".5" stop-color="#C21E2E"/><stop offset="1" stop-color="#6E0E18"/></linearGradient></defs><path d="M60 290 Q70 110 200 80 Q330 110 340 290Z" fill="url(#ppm)" stroke="#8A5E12" stroke-width="9"/><path d="M110 270 L150 150 L200 270Z M200 270 L250 150 L290 270Z" fill="url(#ppg)" stroke="#8A5E12" stroke-width="5"/><circle cx="200" cy="130" r="20" fill="url(#ppg)" stroke="#8A5E12" stroke-width="4"/><rect x="50" y="288" width="300" height="34" rx="14" fill="url(#ppm)" stroke="#8A5E12" stroke-width="7"/><path d="M120 110 Q160 90 190 92" stroke="#FFF7D6" stroke-width="10" fill="none" stroke-linecap="round" opacity=".7"/>`,
     foldcrown: `<defs>${hatGrad("pbc")}<radialGradient id="pbcg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".55"/><stop offset="1" stop-color="#FFC93A" stop-opacity="0"/></radialGradient></defs><circle cx="200" cy="220" r="190" fill="url(#pbcg)"/><g transform="translate(200 280) scale(.66)">${bactCrownSvg("pbc")}</g>`,
+    andescrown: `<defs>${andesGrads("pac")}<radialGradient id="pacg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#7FF0B0" stop-opacity=".45"/><stop offset=".6" stop-color="#FFE27A" stop-opacity=".25"/><stop offset="1" stop-color="#FFC93A" stop-opacity="0"/></radialGradient></defs><circle cx="200" cy="210" r="190" fill="url(#pacg)"/><g transform="translate(200 262) scale(.66)">${andesCrownSvg("pac")}</g>`,
     probe: `<g transform="translate(200 205) scale(.78)">${probeSvg("ppb")}</g>`,
     torch: `<defs><linearGradient id="ptg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><linearGradient id="ptgr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2F7A68"/><stop offset=".45" stop-color="#6CC2A6"/><stop offset="1" stop-color="#245E50"/></linearGradient><radialGradient id="ptgl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".7"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs><circle cx="200" cy="120" r="150" fill="url(#ptgl)"/>` +
       `<path d="M182 250 L218 250 L212 380 L188 380Z" fill="url(#ptgr)" stroke="#1C4A3E" stroke-width="4"/><path d="M120 214 Q200 244 280 214 L262 262 Q200 280 138 262Z" fill="url(#ptgr)" stroke="#1C4A3E" stroke-width="4"/><rect x="112" y="190" width="176" height="18" rx="7" fill="url(#ptgr)" stroke="#1C4A3E" stroke-width="4"/>` +
