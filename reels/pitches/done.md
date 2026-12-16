@@ -51,4 +51,4 @@
 - The conquistador who told his men to take the gold (54.json, delivered 2026-12-16 slot 2)
 - The gold boulder that seems about to fall (55.json, delivered 2026-12-16 slot 3)
 - Gold filled isn't filled with gold (56.json, delivered 2026-12-16 slot 4)
-- IN PROGRESS 2026-12-16 slot 5: The king who lost his treasure to the tide (57.json)
+- The king who lost his treasure to the tide (57.json, delivered 2026-12-16 slot 5)
