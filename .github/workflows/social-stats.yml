@@ -1,11 +1,11 @@
 # Collects Instagram and YouTube analytics from Postiz for A42, the Social Media Growth Manager (CEO, 12 Dec 2026).
-# Runs at 06:47 and 17:41 Dhaka. The Postiz key lives only in the GitHub secret POSTIZ_API_KEY.
+# Runs at 06:47 and 16:11 Dhaka (GitHub starts about an hour late, so the second pull lands before A42 at 18:11; CEO decision 58). The Postiz key lives only in the GitHub secret POSTIZ_API_KEY.
 name: Social stats
 
 on:
   schedule:
     - cron: "47 0 * * *"
-    - cron: "41 11 * * *"
+    - cron: "11 10 * * *"
   workflow_dispatch:
 
 permissions:

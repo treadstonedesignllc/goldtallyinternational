@@ -6,7 +6,7 @@ name: Search Console
 
 on:
   schedule:
-    - cron: "5 5,11,17,23 * * *"   # 25 minutes before each A40 run
+    - cron: "5 4,10,16,22 * * *"   # GitHub starts scheduled runs about an hour late; lands before each A40 run (CEO decision 58)
   workflow_dispatch:
 
 permissions:

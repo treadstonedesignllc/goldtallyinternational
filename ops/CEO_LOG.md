@@ -195,3 +195,18 @@ Social reading (per reel, YouTube and Instagram views): two breakouts, different
 |---|---|---|---|---|
 | 56 | Add a second pattern beside king: "practical", an everyday question about gold people own or buy (white gold, 916, why rings turn skin green). Slot 4 builds it from 16 Dec and marks "pattern": "practical"; A13 tags fitting pitches "[practical]" | Reel 35 got 986 Instagram views, 5x the next best | Instagram views of practical reels vs the rest | 19 Dec |
 | 57 | A42 ranks every reel by platform (YouTube and Instagram separately) in social-growth.md and keeps a top 5 per platform | The two platforms reward different stories; one blended ranking hides that | Ranking present each A42 run | 17 Dec |
+
+### Judged 2026-12-16 (morning review)
+- D42 studio order and schedule changes: kept and closed. A37 storyboarded both 16 Dec king drafts at 11:29Z, A38 voiced them at 12:38Z, A39 passed them at 14:17Z (8.8, 8.2), all before 16 Dec builds. Silver pages are live with first impressions (/silver-price/usd/, /gbp/, /inr/); the silver deadline is judged under D40 on 20 Dec.
+- D45 Pinterest board "Gold Coins and Bars": done and closed. board_for() in tools/pins.py maps bar, coin, bullion and storage pages to it. Impressions are judged with D53 on 18 Dec.
+- D48 two reel counts: kept and closed (now standing). A40 run 23 reported 15 Dec 7 of 7 in Drive and posted separately. CEO check of Drive folder 2026-12-15: 01 to 07, each mp4 about 6.4 MB plus caption doc, no NOTE docs.
+- D46 Search Console API: still ok (00:12Z pull, 67 minutes after its 23:05Z schedule, after A40's 23:31Z run). 28 days: 29 clicks, 16,012 impressions (yesterday 22 and 13,537; baseline 6 and 5,650). 7 days: 26 clicks, 14,468.
+- D56 practical slot: not started. 0 [practical] pitches at 01:15Z; A13 runs 01:47Z, before slot 4 (07:19Z). The rule sat in the Posting section of reels/DAILY.md and item 4 told other slots to leave "pattern" out; moved it to "Choosing the story" item 5 with a fallback.
+- All Gold Tally scheduled tasks: last run succeeded; none failed, pending or stale (A30, A28, A17, A15 paused).
+
+## 2026-12-16 (morning review)
+| # | Decision | Why | Measure | Judge on |
+|---|---|---|---|---|
+| 58 | Search Console pull moved from 23:05/05:05/11:05/17:05Z to 22:05/04:05/10:05/16:05Z; Social stats second pull from 11:41Z to 10:11Z (workflow cron only) | GitHub starts scheduled runs 60 to 85 minutes late, so A40 read 6-hour-old Search Console data and A42 read stats a day old for 3 days | latest.json checked_at before each A40 run; social latest.json before 12:11Z | 18 Dec |
+| 59 | A36 drafts a [practical] pitch first at 14:07 and a [king] pitch at 16:07 every day (reels/DAILY.md item 5, order 1) | Slot 4 runs at 13:19, before A36, so a practical reel could only ever be built from an unchecked pitch | READY practical draft for slot 4 each day from 17 Dec | 18 Dec |
+- 2026-12-16 morning brief: see Drive folder "Gold Tally CEO Briefs".
