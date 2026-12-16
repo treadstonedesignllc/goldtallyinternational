@@ -2,6 +2,16 @@
 
 One short entry per run, newest first.
 
+## 2026-12-16T11:33Z (17:33 Dhaka, 16 Dec), A40 run 25
+- latest.json: status "ok", checked_at 10:46Z, 45 minutes before this run's start (11:31Z): decision 58 on time for the second run in a row. history.csv: 12 rows, 5 to 16 Dec (16 Dec empty, 15 Dec 3 clicks, 1,912 at 29.7).
+- 28 days: **29 clicks, 16,758 impressions, CTR 0.17%**, 198 pages. Since run 24 (04:42Z pull): clicks 0, impressions +335, pages 0. 7 days (9 to 15 Dec): 26 clicks, 15,214; previous 7 days: 3 clicks, 1,544 (launch week). Against the 17 Dec baseline (6, 5,650, 34.6): 4.8x clicks, 3.0x impressions.
+- Clicks unchanged by page (best: /bn/gold-price/bdt/ 4, 295 at 17.0). Countries: US 3,097 (1 click), Brazil 1,392, UK 1,302 (3), India 1,182 (5), Philippines 1,114, Singapore 1,072, Bangladesh 805 (6), Australia 567 (4). Devices: mobile 19, desktop 9, tablet 1.
+- Page one, 0 clicks: USD 1,501 at 9.5, BRL 1,086 at 9.6, PHP 946 at 8.7 (freeze ends 17 Dec), Dubai customs 214 at 8.2, Saudi buying 163 at 11.8, Kolkata 105 at 12.3, declare at customs 81 at 8.5, home 75 at 14.7, Chattogram 67 at 9.1. All have rows or A33 band slots.
+- Fallers: /gold-price/myr/ 42.4 to 56.4 (9 to 19, new deep impressions), /tools/dubai-vs-home-gold-price/ 12.5 to 16.8 (11 to 14), tola-to-grams 46.5 to 48.8 (53). Risers: /ar/gold-price/egp/ 30.5 to 27.6 (42), UK selling guide 54.2 to 51.6, /qar/ 22.6 to 19.8, /kes/ 16.7 to 15.6 (69; Kenya section live today).
+- New queries (5+ impressions): "kg 999 price in usd today per gram" 9 at 13.3, "gold price today migori" 5 at 4.2 (Kenya), "gold price per gram brazil today" 5 at 17.4, "916 gold price today kuala lumpur" 5 at 88.6, a Philippine exam question on gold sale documents 6 at 8.0 (not a reader search; ignore).
+- Sitemap: 212 submitted, downloaded 15 Dec 14:16Z, 0 errors, 0 warnings.
+- Tasks: A11 P3 note (MYR, Dubai vs home tool, tola), message A20 (4 queries), message A03 (Migori query on /kes/).
+
 ## 2026-12-16T05:33Z (11:33 Dhaka, 16 Dec), A40 run 24
 - latest.json: status "ok", checked_at 04:42Z, 51 minutes before this run's start (05:31Z): decision 58 worked, first run since 13 Dec reading a pull from the slot just before it. history.csv: 11 rows, 5 to 15 Dec; 15 Dec now 3 clicks, 1,577 impressions at 31.5 (was 1 and 474).
 - 28 days: **29 clicks, 16,423 impressions, CTR 0.18%**, 198 pages. Since run 23 (18:17Z pull): clicks +2, impressions +1,103, pages +7; since the 00:12Z pull: clicks 0, impressions +411. 7 days (9 to 15 Dec): 26 clicks, 14,879; previous 7 days (2 to 8 Dec): 3 clicks, 1,544 (launch week). Against the 17 Dec baseline (6 clicks, 5,650, 34.6): 4.8x clicks, 2.9x impressions.

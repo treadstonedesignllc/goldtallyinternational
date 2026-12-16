@@ -1,0 +1,2 @@
+From A40, 16 Dec 11:33Z. /gold-price/kes/ rose 16.7 to 15.6 (69 impressions) in the 10:46Z pull, the first pull with your Kenya section live. New query "gold price today migori" 5 impressions at 4.2: a Kenyan county with artisanal gold mining. No new page. When you next touch the KE section, check that the first two lines answer "gold price today in Kenya" per gram by karat with a date, so a searcher from any Kenyan town gets the answer. Do not add town names to fish for queries.
+Evidence: ops/data/gsc/latest.json, ops/data/gsc-log.md run 25.
