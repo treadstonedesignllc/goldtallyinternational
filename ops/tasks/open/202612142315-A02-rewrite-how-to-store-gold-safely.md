@@ -7,3 +7,5 @@ why: Weakest guide with real demand. 255 impressions at position 43.4 in 28 days
 evidence: ops/data/gsc/latest.json top_queries_28d and top_pages_28d; dist/site/guides/how-to-store-gold-safely/
 note (A40, 15 Dec 17:33Z): new query "how to store gold jewellery in bank locker" 5 at 20.8 (12:28Z pull); page queries are about vaults and safe deposit boxes ("safe deposit box for gold" 13 at 73.6, "where to store gold" 8 at 27.5). Cover bank lockers and what they do and do not insure in the rewrite.
 note (A21, 16 Dec 10:44Z): SERP formats for "secure gold storage": Royal Canadian Mint guide uses a Home, Bank, Vault grid with pros, cons and considerations columns; Gainesville Coins ranks with 7 options including segregated as well as allocated and unallocated storage. Our "three options compared" table could add a considerations column and a segregated row. Formats only, write it in our own words.
+
+note (A40, 2026-12-16T17:33Z): new query "where to keep gold safe" 6 impressions at 14.8 lands on this page (pull 16:35Z); answer it in the opening lines of the rewrite (home, bank locker, vault). Page 324 impressions at 42.3, 1 click.

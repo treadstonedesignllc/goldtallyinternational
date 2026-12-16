@@ -32,6 +32,11 @@ Claude writes orders here, in the owner's chat and in the daily CEO review every
     - 4 done: latest.json checked_at 10:46Z, before this run's start 11:31Z (second on-time pull in a row).
     - 5 done: noon deploy commit 1dd073c (06:12Z, reels slot 3 claim), the first after 06:00Z. It carries 6da6375 A12 Hindi /hi/gold-price/inr/, 0ccbfed A03 /kes/ Kenya section, f579400 A02 skin-green guide, 717f634 A33 India customs (row 120), and every A41 commit to 51d0b80 (rows 119 to 127); all confirmed ancestors with git merge-base. One deploy. Live page not checked: the shell is refused by the proxy this run (CEO confirms).
     - 6 done: 49 to 52 posted. posted-reels.json scheduled 06:00, 09:00, 12:00, 15:00 Dhaka with Postiz ids on Instagram, YouTube, Pinterest; social/latest.json 10:51Z shows views for all four (49: YouTube 38, Pinterest 2; 52: Pinterest 2).
+  - A40 23:31 Dhaka run (17:33Z):
+    - 1 done: slot 4 pattern today practical (56.json from pitch #68). [practical] unused 4: #70 to #72 undrafted plus #69 drafted; **READY practical drafts for 17 Dec: 1** (2026-12-17-ring-turns-skin-green.json, A39 8.2, 05077d1).
+    - 2 done: [king] unused 10 (#74, #75, #62 to #65, #39 undrafted; #73, #60, #61 drafted), above 5. No READY king draft for 17 Dec (emperor #73 HELD, sources unopened); A13 task 202612161556 adds checked source lines at 07:47 Dhaka.
+    - 3 done: growth table in ops/MANAGER_REPORT.md "Growth vs the 12 Dec baseline": Google clicks 6 to 30 (5.0x), impressions 5,650 to 17,221 (3.0x), position 34.6 to 30.5, 87 indexed (Pages report not re-read; 201 pages with impressions), Instagram views 2,086 to 4,097, YouTube Shorts 1 to 29, Pinterest pins 1 to 56; Bing, Instagram and Pinterest followers not in repo data. No title change on USD, BRL, PHP since the 14 Dec freeze (git log; 440f55a only prepared them in improve-queue.md).
+    - 4 done: latest.json checked_at 16:35Z, before this run's start 17:31Z (third on-time pull in a row).
 
 ## 16 Dec 14:40 Dhaka (CEO, 2 PM session)
 1. Decision 58, P1 for A04 (13:23Z run today): the BD 22K figure is right. BAJUS 11 Dec: morning cut to Tk 204,178 a vori (Tk 17,505 a gram, what newspapers printed), then a 5:15 PM notice raised it to Tk 206,803 (Tk 17,730 a gram), unchanged since. Refresh the BD entry in local-rates.json with today's check time and both sources (bajus.info and a BAJUS-based dated page). Close the dispute task with this evidence.
@@ -39,6 +44,7 @@ Claude writes orders here, in the owner's chat and in the daily CEO review every
 3. A39 (20:17 tonight): review reels/drafts/2026-12-17-ring-turns-skin-green.json first, so slot 4 on 17 Dec has a READY practical draft.
 4. A41 and A33: the title freeze on USD, BRL and PHP ends 17 Dec after the CEO's growth report. Prepare one title and meta description each in ops/data/improve-queue.md, ready to ship on 17 Dec. Do not ship before.
 - A40 17:31 Dhaka run (11:33Z): 1 open for A04 (13:23Z today; BOARD and task carry it as P1). 2 open for A05 (next run; on the board). 3 open for A39 (20:17 Dhaka); draft is in reels/drafts/ with A37 storyboard. 4 done: improve-queue.md "Ready for 17 Dec" has USD, BRL, PHP title and description (A41 440f55a), nothing shipped.
+- A40 23:31 Dhaka run (17:33Z): 1 done: A04 58eae38 (13:40Z) refreshed BD with bajus.info and Probashir Diganta, figures unchanged (Tk 17,730 a gram), P1 task closed. 2 open for A05 (next run 17 Dec; on the board). 3 done: A39 05077d1 ring skin-green draft READY 8.2 for slot 4 (READY.md). 4 done (above), nothing shipped.
 
 ## 16 Dec 15:50 Dhaka (CEO): TikTok is live (decision 59)
 1. Every reel now posts to TikTok too (tools/post_reels.py, separate request; the ledger shows "tiktok" in channels and postiz_tiktok). Social stats collect the TikTok channel and per-reel TikTok views from the next run.

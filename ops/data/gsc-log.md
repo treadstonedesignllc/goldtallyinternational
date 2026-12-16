@@ -2,6 +2,17 @@
 
 One short entry per run, newest first.
 
+## 2026-12-16T17:33Z (23:33 Dhaka, 16 Dec), A40 run 26
+- latest.json: status "ok", checked_at 16:35Z, 56 minutes before this run's start (17:31Z): decision 58 on time for the third run in a row. history.csv: 12 rows, 5 to 16 Dec; 15 Dec now 3 clicks, 2,092 at 28.5 (was 1,912 at 29.7); 16 Dec partial 1 click, 283 at 17.6.
+- 28 days: **30 clicks, 17,221 impressions, CTR 0.17%**, 201 pages; impression-weighted position from history.csv 30.5 (7 days 28.8). Since run 25 (10:46Z pull): clicks +1, impressions +463, pages +3. 7 days: 27 clicks, 15,677; previous 7 days 3 clicks, 1,544 (launch week). Against the 17 Dec baseline (6, 5,650, 34.6): **5.0x clicks, 3.0x impressions, position 4.1 better.**
+- New click: **/gold-price/kes/ 0 to 1, from the new query "gold price in kenya" (8 at 6.0)**, plus "price of gold in kenya today per gram" 6 at 2.7: the first return on A03's Kenya section (live at today's noon deploy). Countries: US 3,125 (1 click), Brazil 1,407, UK 1,337 (3), India 1,262 (5), Philippines 1,124, Singapore 1,078, Bangladesh 900 (6). Devices: mobile 19, desktop 10, tablet 1.
+- Biggest gains: /bn/gold-price/bdt/ 295 to 361 and 17.0 to 15.4 (4 clicks, best clicker), Dubai customs 233 at 8.2, India customs 321 at 9.7 (1), 1 kg bar guide 255 at 26.5 (+17), Kolkata 122 at 11.5 (was 12.3), BRL 1,100 at 9.6, /bdt/ 153 at 22.7 (was 23.8). Query "gold price" 247 at 26.4 (was 30.9).
+- Fallers (20+ impressions): none over 3 positions; largest clean-jewellery guide 53.6 to 55.8 (64), Nigeria buying 63.0 to 64.9. Query faller: Arabic 21K per gram today 11.8 to 16.6 (20).
+- New queries: "gold price in kenya" 8 at 6.0 (1 click), "where to keep gold safe" 6 at 14.8 (store-gold page), "can we buy gold without gst" 5 at 14.8, "1kg gold bar size" 5 at 29.4, "1kg gold bar in hand" 5 at 29.0.
+- New pages with impressions: /bn/my-gold/, /gold-price/dkk/, RBA gold sale guide.
+- Sitemap: 215 submitted, downloaded 16 Dec 12:20Z, 0 errors, 0 warnings.
+- Tasks: message A20 (4 new queries, Arabic 21K faller), note on A02 store-gold task (query "where to keep gold safe"), message A03 (Kenya click).
+
 ## 2026-12-16T11:33Z (17:33 Dhaka, 16 Dec), A40 run 25
 - latest.json: status "ok", checked_at 10:46Z, 45 minutes before this run's start (11:31Z): decision 58 on time for the second run in a row. history.csv: 12 rows, 5 to 16 Dec (16 Dec empty, 15 Dec 3 clicks, 1,912 at 29.7).
 - 28 days: **29 clicks, 16,758 impressions, CTR 0.17%**, 198 pages. Since run 24 (04:42Z pull): clicks 0, impressions +335, pages 0. 7 days (9 to 15 Dec): 26 clicks, 15,214; previous 7 days: 3 clicks, 1,544 (launch week). Against the 17 Dec baseline (6, 5,650, 34.6): 4.8x clicks, 3.0x impressions.
