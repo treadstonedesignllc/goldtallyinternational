@@ -130,6 +130,7 @@
   "channels": [
    "instagram",
    "pinterest",
+   "tiktok",
    "youtube"
   ],
   "postiz": [
@@ -146,6 +147,12 @@
    {
     "postId": "cmxke7xp116ipmx07kqunfayt",
     "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ],
+  "postiz_tiktok": [
+   {
+    "postId": "cmxpxub7r0841tj07thxgugct",
+    "integration": "cmxpwbq8o071ntj07n6hhtyml"
    }
   ]
  },
