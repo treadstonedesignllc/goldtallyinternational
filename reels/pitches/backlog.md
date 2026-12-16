@@ -21,7 +21,7 @@ Practical pattern (CEO decision 56, task 202612150954-A13): pitches 68 to 72 are
 - Hashtags idea: #goldfilled #goldplated #vermeil #jewelry #jewelrytips
 - Note: these are US rules (16 CFR Part 23, §23.3 and §23.4); say "in the United States". Jewelers Mutual is an insurer blog: use it only for the "5% of weight" restatement. No brand names.
 
-### 69. [practical] Your gold ring turns skin green, the gold doesn't (added 2026-12-16) pattern: practical
+### 69. [practical] Your gold ring turns skin green, the gold doesn't (added 2026-12-16) pattern: practical DRAFTED reels/drafts/2026-12-17-ring-turns-skin-green.json
 - Format: practical (jewellery chemistry), channel IG. Links to /guides/why-does-gold-turn-skin-green/.
 - Hook: That green ring mark is not the gold. It's copper.
 - Learns: Gold itself barely reacts, but jewellery is rarely pure gold, and many pieces contain copper or are copper under a gold layer. Sweat, soap and lotion react with the copper and form a green copper compound, the same family as the green patina on old copper roofs, which rubs off on the skin.
