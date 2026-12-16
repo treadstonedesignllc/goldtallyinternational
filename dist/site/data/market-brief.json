@@ -1,31 +1,31 @@
 {
-  "updated": "2026-12-16T06:20:00Z",
-  "price_note": "Spot gold was $3,684.66 an ounce at 03:45 GMT on Wednesday 16 December, below $3,700 after Tuesday's 1.03% rise to $3,702.80, FXStreet and Kitco reported.",
+  "updated": "2026-12-16T12:20:00Z",
+  "price_note": "Spot gold was around $3,652 an ounce on Wednesday 16 December, down 1.36% on the day as the dollar index reached a 21-month high near 106.29, FXStreet reported at 11:00 GMT.",
   "fundamental": {
     "score": -0.33,
     "confidence": "Medium"
   },
-  "headline": "Gold slips below $3,700 as the dollar holds near a 21-month high before US retail sales",
-  "summary": "Spot gold was $3,684.66 an ounce in Asian trade on Wednesday, giving back part of Tuesday's 1% rise as the dollar returned to 21-month highs, FXStreet reported. Traders price an 81% chance of another Fed rate rise in January, and New York Fed President John Williams said higher borrowing costs would likely be needed next year, Reuters reported, while the Bank of England, the ECB and the Bank of Japan are widely expected to raise rates this week. Central bank buying, Iran's order to neutralize the US blockade of its ports and stock market selling in the US and Asia work against higher rates, a strong dollar and November gold ETF outflows. Bearish weight is 7 and bullish weight 5 out of 12, a reading of -0.33 with medium confidence, unchanged from the last brief.",
+  "headline": "Gold falls more than 1% to about $3,652 as the dollar reaches a fresh 21-month high",
+  "summary": "Spot gold fell 1.36% to around $3,652 an ounce in European trade on Wednesday as the dollar index rose to about 106.29, its highest level in 21 months, FXStreet reported. Traders price about an 80% chance of another Fed rate rise in January, according to CME FedWatch, and New York Fed President John Williams said further tightening would likely be appropriate in 2027. Central bank buying, new attacks on tankers in the Strait of Hormuz and Tuesday's stock market selling work against higher rates, a strong dollar, expected rate rises abroad and November gold ETF outflows. Bearish weight is 7 and bullish weight 5 out of 12, a reading of -0.33 with medium confidence, unchanged from the last brief. US retail sales at 13:30 GMT and a speech by Fed Vice Chair for Supervision Michelle Bowman at 14:00 GMT come later today.",
   "factors": [
     {
       "name": "US interest rates",
       "direction": "bearish",
       "weight": 3,
-      "detail": "The Fed raised rates last week and projected at least two more rises in 2027, and traders price an 81% chance of another rise in January, according to CME FedWatch, Reuters reported on 16 December. New York Fed President John Williams said higher borrowing costs would likely be needed next year. Core US producer prices rose 0.4% in November against the 0.2% expected, Kitco reported. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
+      "detail": "The Fed raised rates to a 4.00% to 4.25% range last week and its projections point to two more quarter-point rises in 2027. Traders price about an 80% chance of another rise in January, according to CME FedWatch, FXStreet reported on 16 December. New York Fed President John Williams said further tightening would likely be appropriate in 2027 and that inflation may not reach 2% until 2029. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
       "source": {
-        "title": "AOL (Reuters): Asian stocks struggle as US rate rise worries weigh",
-        "url": "https://www.aol.com/articles/asian-stocks-fall-sharply-worries-020653000.html"
+        "title": "FXStreet: Gold slips over 1% as US Dollar hits fresh 21-month high",
+        "url": "https://www.fxstreet.com/news/gold-slips-over-1-as-us-dollar-hits-fresh-21-month-high-202612161100"
       }
     },
     {
       "name": "US dollar and Treasury yields",
       "direction": "bearish",
       "weight": 2,
-      "detail": "The dollar index was steady at 105.80 in Asian trade on 16 December, near its highest level since early March 2025, Reuters reported, and the 10-year Treasury yield was around 4.83%, Bloomberg reported. A strong dollar makes gold more expensive for buyers paying in other currencies.",
+      "detail": "The dollar index rose to around 106.29 on 16 December, its highest level in 21 months, FXStreet reported. The 10-year Treasury yield was about 4.84% at Tuesday's close. A strong dollar makes gold more expensive for buyers paying in other currencies.",
       "source": {
-        "title": "AOL (Reuters): Asian stocks struggle as US rate rise worries weigh",
-        "url": "https://www.aol.com/articles/asian-stocks-fall-sharply-worries-020653000.html"
+        "title": "FXStreet: Gold slips over 1% as US Dollar hits fresh 21-month high",
+        "url": "https://www.fxstreet.com/news/gold-slips-over-1-as-us-dollar-hits-fresh-21-month-high-202612161100"
       }
     },
     {
@@ -52,7 +52,7 @@
       "name": "Central bank gold buying",
       "direction": "bullish",
       "weight": 2,
-      "detail": "Central banks bought a net 40 tonnes of gold in October, led by China and Poland, while Russia and Kazakhstan were the largest sellers, according to World Gold Council data reported by Kitco. Net official buying adds to demand for gold.",
+      "detail": "Central banks bought a net 40 tonnes of gold in October, led by China and Poland, while Russia and Kazakhstan were the largest sellers, according to World Gold Council data reported by Kitco. The Bank of Korea bought 0.35 tonnes, taking its holdings to 104.75 tonnes, FXEmpire reported on 16 December. Net official buying adds to demand for gold.",
       "source": {
         "title": "Kitco: Central banks buy net 40t of gold in October led by China and Poland, Russia and Kazakhstan top sellers",
         "url": "https://www.kitco.com/news/article/2026-12-03/central-banks-buy-net-40t-gold-october-led-china-and-poland-russia-and"
@@ -62,55 +62,63 @@
       "name": "Iran and the Strait of Hormuz",
       "direction": "bullish",
       "weight": 2,
-      "detail": "Mohsen Rezaei, secretary of Iran's Supreme National Security Council, said on X on Tuesday that forces were ordered to neutralize the US blockade of Iranian ports, FXStreet reported. The UK Maritime Trade Operations centre confirmed four attacks on ships in the Strait on 14 December, ABC News reported, although Bloomberg reported that crude flows through the Strait have stayed resilient. The risk of wider fighting in the Gulf usually supports demand for safe assets.",
+      "detail": "The UK maritime security agency reported two tankers hit in the Strait of Hormuz, one of them a Qatar-linked gas carrier, Gulf News reported on 16 December. Mohsen Rezaei, secretary of Iran's Supreme National Security Council, said steps to break the US naval blockade are under way and that the armed forces have received orders. The risk of wider fighting in the Gulf usually supports demand for safe assets.",
       "source": {
-        "title": "FXStreet: $3,650: Has Gold found a temporary floor?",
-        "url": "https://www.fxstreet.com/analysis/3-650-has-gold-found-a-temporary-floor-202612160345"
+        "title": "Gulf News: Iran moves to challenge US blockade as tankers hit in Hormuz",
+        "url": "https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421"
       }
     },
     {
       "name": "Stock market sell-off",
       "direction": "bullish",
       "weight": 1,
-      "detail": "The S&P 500 fell 1.3% on 15 December to its lowest close since April, AP and Reuters reported, and MSCI's Asia-Pacific index fell as much as 2% on 16 December to its lowest since April before recovering most of the loss, Reuters reported. Stock market selling can raise demand for safe assets.",
+      "detail": "The Dow fell 1.62% and the S&P 500 fell 1.30% on 15 December, the S&P 500's lowest close since April, Reuters and AP reported. US stock futures were higher before the open on 16 December. Stock market selling can raise demand for safe assets.",
       "source": {
-        "title": "AOL (Reuters): Asian stocks struggle as US rate rise worries weigh",
-        "url": "https://www.aol.com/articles/asian-stocks-fall-sharply-worries-020653000.html"
+        "title": "WKZO (Reuters): Trading Day: S&P 500 posts lowest close since April",
+        "url": "https://wkzo.com/2026/12/15/trading-day-sp-500-posts-lowest-close-since-april/"
       }
     }
   ],
   "news": [
     {
       "date": "2026-12-16",
-      "title": "Gold slips back below $3,700 in Asian trade as the dollar returns to 21-month highs",
+      "title": "Gold falls more than 1% to around $3,652 as the dollar index reaches a 21-month high near 106.29",
       "source": "FXStreet",
-      "url": "https://www.fxstreet.com/analysis/3-650-has-gold-found-a-temporary-floor-202612160345",
+      "url": "https://www.fxstreet.com/news/gold-slips-over-1-as-us-dollar-hits-fresh-21-month-high-202612161100",
       "impact": "bearish",
-      "why": "FXStreet reported spot gold at $3,684.66, giving back part of Tuesday's rebound as the dollar strengthened."
+      "why": "A stronger dollar makes gold more expensive for buyers paying in other currencies."
     },
     {
       "date": "2026-12-16",
-      "title": "Traders price an 81% chance of a January Fed rise; New York Fed's Williams says higher borrowing costs likely needed next year",
-      "source": "AOL (Reuters)",
-      "url": "https://www.aol.com/articles/asian-stocks-fall-sharply-worries-020653000.html",
+      "title": "Two tankers hit in the Strait of Hormuz as Iran says steps to break the US blockade are under way",
+      "source": "Gulf News",
+      "url": "https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421",
+      "impact": "bullish",
+      "why": "Signs of wider conflict usually raise demand for safe assets."
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Brent rises 1% to $84.01 after an unexpected drop in US stockpiles; US says Iranian oil exports are down to zero",
+      "source": "Gulf News",
+      "url": "https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421",
+      "impact": "neutral",
+      "why": "Higher oil can revive inflation concerns and the case for Fed rate rises, while the supply risk supports safe asset demand."
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Gold slips in Asia as traders see an 82% chance of a January Fed rate rise",
+      "source": "Business Recorder (Reuters)",
+      "url": "https://www.brecorder.com/news/40453872/gold-slips-on-fed-rate-hike-bets",
       "impact": "bearish",
       "why": "Expected rate rises raise the cost of holding gold, which pays no interest."
     },
     {
       "date": "2026-12-16",
-      "title": "Asian stocks mixed after Wall Street technology losses; Brent edges up to $82.19 from four-month lows",
-      "source": "ClickOrlando (AP)",
-      "url": "https://www.clickorlando.com/business/2026/12/16/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/",
-      "impact": "neutral",
-      "why": "Stock selling can support safe asset demand, while a rebound in oil can revive inflation concerns."
-    },
-    {
-      "date": "2026-12-15",
-      "title": "Iran's Rezaei says forces were ordered to neutralize the US blockade of Iranian ports",
-      "source": "FXStreet",
-      "url": "https://www.fxstreet.com/analysis/3-650-has-gold-found-a-temporary-floor-202612160345",
+      "title": "Bank of Korea adds 0.35 tonnes of gold, taking holdings to 104.75 tonnes",
+      "source": "FXEmpire",
+      "url": "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-gold-holds-3658-48-pivot-as-williams-backs-hikes-1652769",
       "impact": "bullish",
-      "why": "Signs of wider conflict usually raise demand for safe assets."
+      "why": "Central bank purchases add to official demand for gold."
     },
     {
       "date": "2026-12-15",
@@ -190,10 +198,10 @@
   ],
   "watch": [
     "US retail sales for November at 13:30 GMT, a speech by Fed Vice Chair for Supervision Michelle Bowman at 14:00 GMT and industrial production at 14:15 GMT on Wednesday 16 December.",
-    "Market odds of a Fed rate rise in January, near 81%, and the Fed minutes on 30 December.",
-    "The dollar index near 105.80 and the 10-year Treasury yield near 4.83%.",
+    "Market odds of a Fed rate rise in January, near 80%, and the Fed minutes on 30 December.",
+    "The dollar index near its 21-month high of about 106.29 and the 10-year Treasury yield near 4.84%.",
     "Rate decisions from the Bank of England and the ECB on Thursday 17 December and the Bank of Japan on Friday 18 December.",
-    "Statements from Iran on the US blockade of its ports, and reports of attacks on ships in the Strait of Hormuz."
+    "Reports of attacks on ships in the Strait of Hormuz and Iran's steps against the US blockade of its ports."
   ],
   "history": [
     {
@@ -354,6 +362,10 @@
     },
     {
       "updated": "2026-12-16T06:20:00Z",
+      "fundamental": -0.33
+    },
+    {
+      "updated": "2026-12-16T12:20:00Z",
       "fundamental": -0.33
     }
   ]
