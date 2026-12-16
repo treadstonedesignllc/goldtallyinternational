@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-12-16T08:45Z",
+ "run_utc": "2026-12-16T10:51Z",
  "channels": {
   "youtube": {
    "id": "cmxk91c3z13f1mx07edexhf2x",
@@ -276,6 +276,110 @@
      "days": 1
     }
    }
+  },
+  "tiktok": {
+   "id": "cmxpwbq8o071ntj07n6hhtyml",
+   "name": "Gold Tally International",
+   "last_7_days": {
+    "Followers": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Following": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Total Likes": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Videos": {
+     "sum": 1.0,
+     "last": 1.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Views": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Recent Likes": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Recent Comments": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Recent Shares": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    }
+   },
+   "last_30_days": {
+    "Followers": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Following": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Total Likes": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Videos": {
+     "sum": 1.0,
+     "last": 1.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Views": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Recent Likes": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Recent Comments": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Recent Shares": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    }
+   }
   }
  },
  "reels": {
@@ -341,6 +445,32 @@
       "days": 1
      },
      "Shares": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxkd9hku15xwmx075b5s5dow": {
+     "Impressions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Pin Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Outbound Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
       "sum": 0.0,
       "last": 0.0,
       "change_pct": 0,
@@ -416,6 +546,32 @@
       "change_pct": 0,
       "days": 1
      }
+    },
+    "cmxkd9hku15xwmx075b5s5dow": {
+     "Impressions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Pin Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Outbound Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
     }
    }
   },
@@ -481,6 +637,32 @@
       "days": 1
      },
      "Shares": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxkd9hku15xwmx075b5s5dow": {
+     "Impressions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Pin Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Outbound Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
       "sum": 0.0,
       "last": 0.0,
       "change_pct": 0,
@@ -556,6 +738,32 @@
       "change_pct": 0,
       "days": 1
      }
+    },
+    "cmxkd9hku15xwmx075b5s5dow": {
+     "Impressions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Pin Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Outbound Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
     }
    }
   },
@@ -626,6 +834,32 @@
       "change_pct": 0,
       "days": 1
      }
+    },
+    "cmxkd9hku15xwmx075b5s5dow": {
+     "Impressions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Pin Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Outbound Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
     }
    }
   },
@@ -673,6 +907,58 @@
       "days": 1
      },
      "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Shares": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxkd9hku15xwmx075b5s5dow": {
+     "Impressions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Pin Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Outbound Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxpwbq8o071ntj07n6hhtyml": {
+     "Views": {
       "sum": 0.0,
       "last": 0.0,
       "change_pct": 0,
@@ -1488,14 +1774,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 121.0,
-      "last": 121.0,
+      "sum": 122.0,
+      "last": 122.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 107.0,
-      "last": 107.0,
+      "sum": 108.0,
+      "last": 108.0,
       "change_pct": 0,
       "days": 1
      },
@@ -1654,8 +1940,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 16.0,
-      "last": 16.0,
+      "sum": 18.0,
+      "last": 18.0,
       "change_pct": 0,
       "days": 1
      },
@@ -2064,14 +2350,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 7.0,
-      "last": 7.0,
+      "sum": 8.0,
+      "last": 8.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 7.0,
-      "last": 7.0,
+      "sum": 8.0,
+      "last": 8.0,
       "change_pct": 0,
       "days": 1
      },
@@ -2134,8 +2420,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 19.0,
-      "last": 19.0,
+      "sum": 23.0,
+      "last": 23.0,
       "change_pct": 0,
       "days": 1
      },
@@ -2352,14 +2638,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 0.0,
-      "last": 0.0,
+      "sum": 1.0,
+      "last": 1.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 0.0,
-      "last": 0.0,
+      "sum": 1.0,
+      "last": 1.0,
       "change_pct": 0,
       "days": 1
      },
@@ -2448,14 +2734,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 0.0,
-      "last": 0.0,
+      "sum": 2.0,
+      "last": 2.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 0.0,
-      "last": 0.0,
+      "sum": 1.0,
+      "last": 1.0,
       "change_pct": 0,
       "days": 1
      },
@@ -2648,6 +2934,102 @@
      "Reach": {
       "sum": 4.0,
       "last": 4.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Shares": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    }
+   }
+  },
+  "52": {
+   "title": "Museum staff hid over 20,000 ancient treasures for 25 years",
+   "posted_dhaka": "2026-12-16 15:00",
+   "stats": {
+    "cmxkd9hku15xwmx075b5s5dow": {
+     "Impressions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Pin Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Outbound Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxk91c3z13f1mx07edexhf2x": {
+     "Views": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Favorites": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxkai45n14acmx07d27gx30a": {
+     "Views": {
+      "sum": 2.0,
+      "last": 2.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Reach": {
+      "sum": 1.0,
+      "last": 1.0,
       "change_pct": 0,
       "days": 1
      },
