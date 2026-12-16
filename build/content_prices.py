@@ -480,7 +480,15 @@ def _national_block(slug):
               f"<p>At the IBJA 916 rate of ₹{_inr(g['22'])} per gram, 10 g of 22K gold is worth ₹{_inr(gold)}. With an example making charge of 10%, ₹{_inr(mk)}, "
               f"and 3% GST on the gold and the making charge together, ₹{_inr(gst)}, the bill comes to ₹{_inr(gold + mk + gst)}. "
               "A jeweller's own board rate may sit above IBJA's, so ask which rate the bill uses.</p>")
-    calc = ""
+    calc = lag = ""
+    if slug == "pkr":
+        # How the sarafa rate relates to the world price (A32, 16 Dec, task 202612111600; A18 evidence)
+        lag = ("<p><strong>Sarafa rate and world price.</strong> The association announces its rate on trading days; it is not a live conversion of the world price, so the two can move apart for a day. "
+               "On 15 July 2026 the tola rate fell Rs5,600 while spot gold rose 1.6% "
+               "(<a href='https://tribune.com.pk/story/2618279/gold-falls-despite-global-surge' rel='noopener' target='_blank'>Express Tribune</a>), and on 5 August 2026 the paper put a fall against a rising world price down to "
+               "<q>the usual lag with which global movements filter into Pakistan's bullion trade</q> "
+               "(<a href='https://tribune.com.pk/story/2622129/gold-falls-despite-global-gains' rel='noopener' target='_blank'>Express Tribune</a>). "
+               "The live board on this page converts the world price to rupees, so it leaves out the local premium and this lag.</p>")
     if slug == "pkr" and "24" in g:
         # Karats the association does not always announce, worked from its 24K rate and labelled (A32, 14 Dec, task 202612111600)
         ks = [(k, f) for k, f in (("22", 22 / 24), ("21", 0.875), ("18", 0.75)) if k not in g]
@@ -504,7 +512,7 @@ def _national_block(slug):
     return (f'<h2 id="{"ibja-rate" if slug == "inr" else "national-rate"}">{cfg["head"]}</h2>'
             f'<p>Rates for {when}. {cfg["basis"]} Source: <a href="{src}" rel="noopener" target="_blank">{body}</a>.</p>'
             f'<div class="tbl-wrap"><table class="tbl"><caption>{cfg["short"]} gold rates, {when}</caption><thead><tr><th scope="col">Grade</th><th scope="col">Per gram</th><th scope="col">{ulab}</th></tr></thead><tbody>{rows}</tbody></table></div>'
-            f'<p>This is a dated record, not a live price. A newer rate may have been announced since {when}.</p>{calc}{ex}')
+            f'<p>This is a dated record, not a live price. A newer rate may have been announced since {when}.</p>{lag}{calc}{ex}')
 
 
 _TR_COINS = [("Çeyrek (quarter)", 1.804, 1.754), ("Yarım (half)", 3.608, 3.508), ("Birlik (tam, Ata)", 7.216, 7.016),
@@ -521,6 +529,28 @@ def _try_block():
             f'<div class="tbl-wrap"><table class="tbl"><caption>Cumhuriyet gold coin weights (Darphane, July 2026)</caption><thead><tr><th scope="col">Coin</th><th scope="col">Sikke</th><th scope="col">Ziynet</th><th scope="col">Pure gold in ziynet</th></tr></thead><tbody>{rows}</tbody></table></div>'
             f'<h2>Worked example: what a çeyrek\'s gold is worth</h2>'
             f'<p>Example figure only: if pure gold is {ex:,} lira per gram, a çeyrek ziynet\'s {c:.3f} g of pure gold is worth {c:.3f} × {ex:,} = {c * ex:,.0f} lira. A shop asking more is charging a premium; a shop offering less when it buys back is taking a spread. The same method works for a 22 ayar bilezik: weight × 22 ÷ 24 × the pure gold gram rate gives the gold value, and the rest of the price is işçilik. The board at the top of this page shows today\'s spot-based gram price in lira. For buying steps, see <a href="/guides/how-to-buy-gold-in-turkey/">how to buy gold in Turkey</a> and <a href="/guides/22k-vs-24k-gold/">22K vs 24K gold</a>.</p>')
+
+
+def _try_shops():
+    """How Turkish jewellers set buying and selling prices, regional boards, the 30,000 lira cash limit and İKO's checks (A32, 16 Dec, task 202612111733)."""
+    ml = "https://www.milliyet.com.tr/ekonomi/altina-hucum-altin-hareketli-tuketici-kaygili-iste-merak-edilenlerin-yanitlari-7561829"
+    ntv = "https://www.ntv.com.tr/galeri/ntvpara/altin-alacaklara-kolaylik-yeni-donem-basladi-konuma-gore-altin-fiyatlari-cebinizde-1717940"
+    kr = "https://www.karar.com/guncel-haberler/sahte-altin-nasil-ayirt-edilir-altin-alirken-nelere-dikkat-edilmeli-2038715"
+    up = "https://uzmanpara.milliyet.com.tr/uzmanpara/yari-fiyatina-altin-reklamlarina-kuyumcular-odasindan-uyari-hicbir-karsiligi-yok-7577571"
+    return ('<h2 id="try-shop-pricing">How Turkish jewellers set their buying and selling prices</h2>'
+            f'<p>Jewellers interviewed by Milliyet in March 2026 said they buy gold mainly on the Borsa Istanbul precious metals market and from refineries and wholesalers, and set their selling price from the international ounce price, the dollar to lira rate, işçilik and their own margin. '
+            f'The gap between a shop\'s buying and selling price widens when the market is volatile, when trading is thin and when the jeweller wants to cover its own risk, and shops differ because their purchase costs, stock, işçilik rates and margins differ. '
+            f'The same report noted that the Borsa Istanbul gram price can sit above the ounce price converted to lira (<a href="{ml}" rel="noopener" target="_blank">Milliyet, 28 Mar 2026</a>).</p>'
+            '<p><strong>Prices differ by city.</strong> Mustafa Atayık, chair of the Istanbul Jewellers Chamber (İKO), said in March 2026 that the chamber authorises a representative in each region who sets prices for that area, so prices change from city to city and even district to district. '
+            f'He also said news channels show the price of pure gold without işçilik, and that the per gram gap between the screen price and the bazaar price can reach 300 to 400 lira (<a href="{ntv}" rel="noopener" target="_blank">NTV and Anadolu Agency, 29 Mar 2026</a>). '
+            'The board on this page is also a pure gold value, so a jeweller\'s price for a bilezik or a çeyrek will be higher.</p>'
+            f'<p><strong>Paying for gold.</strong> Karar reported in March 2026 that under the jewellery trade registration and tracking system (KMTS) of the Ministry of Treasury and Finance, gold deals above 30,000 lira can no longer be paid in cash from 1 April 2026: payment goes by bank card, credit card or bank transfer (IBAN) (<a href="{kr}" rel="noopener" target="_blank">Karar, 29 Mar 2026</a>). Ask the jeweller how you can pay before you go.</p>'
+            f'<p><strong>"Half price gold" offers.</strong> In April 2026 Atayık warned that online advertisements offering gold at half the shop price mislead buyers, that real discounts are limited, and that many sales made through social media come without an invoice (<a href="{up}" rel="noopener" target="_blank">Anadolu Agency via Milliyet Uzmanpara, 26 Apr 2026</a>). '
+            'Karar reported him saying that about 95% of the complaints İKO receives through CİMER concern internet sales.</p>'
+            '<ul><li><strong>Ask for the gram weight, the ayar and any stones</strong> in writing, and an invoice (fatura).</li>'
+            '<li><strong>Compare the gold part of a quote</strong> with the board: weight × the gram price for the ayar, using the coin table for Cumhuriyet coins.</li>'
+            '<li><strong>Ask the buying and selling price on the same day</strong> at more than one shop, since each sets its own spread.</li>'
+            '<li><strong>Check that the seller is a registered jeweller</strong>; for testing at home see <a href="/guides/how-to-spot-fake-gold-coins/">how to spot fake gold coins</a>.</li></ul>')
 
 
 _US_COINS = [("American Eagle (gold)", "22 karat: 91.67% gold, 3% silver, copper", "1 oz, 1/2 oz, 1/4 oz, 1/10 oz", "$50, $25, $10, $5"),
@@ -678,6 +708,43 @@ def _egp_shops():
             '<li><strong>Ask for the masna\'eya per gram and the VAT as separate lines</strong>, so you can compare shops on the same design.</li>'
             '<li><strong>Ask the shop\'s buying price on the same day</strong> before you sell, and try more than one shop; the gap between selling and buying prices is set by each trader.</li>'
             '<li><strong>Check the stamp and the karat</strong> on the piece and the receipt; see <a href="/guides/how-to-get-the-best-price-selling-gold-jewellery/">how to get the best price selling gold jewellery</a> and <a href="/guides/gold-hallmarks-explained/">gold hallmarks explained</a>.</li></ul>')
+
+
+_MX_COINS = [("50 pesos (Centenario)", "37.0", 1.20565), ("20 pesos (Azteca)", "27.5", 0.48227), ("10 pesos (Hidalgo)", "22.5", 0.24113),
+             ("5 pesos (1/2 Hidalgo)", "19.0", 0.12057), ("2.5 pesos (1/4 Hidalgo)", "15.5", 0.06028), ("2 pesos (1/5 Hidalgo)", "13.0", 0.04823)]
+
+
+def _mxn_block():
+    """Centenario family gold content and how Mexican banks price the coins: authorised distributors, buy and sell gap, ID and limits, IVA (A32, 16 Dec, task 202612111733)."""
+    live = ref_has("MXN")
+    if live:
+        d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+        g24 = ref_karat_g(24)
+    rows = "".join(f'<tr><th scope="row">{n}</th><td>{dia} mm</td><td>{oz:.5f}</td><td>{oz * OZT_G:.3f} g</td>'
+                   + (f'<td>{money_ref(oz * OZT_G * g24, "MXN")}</td>' if live else "") + '</tr>' for n, dia, oz in _MX_COINS)
+    vh = f'<th scope="col">Gold value at {d}</th>' if live else ""
+    bx = "https://www.banxico.org.mx/billetes-y-monedas/familia-del-centenario-oro-ba.html"
+    ib = "https://www.infobae.com/mexico/2026/06/01/como-comprar-y-vender-centenarios-de-oro-y-onzas-de-plata-el-1-de-junio/"
+    ceo = "https://elceo.com/tu-cartera/banorte-bbva-y-banco-azteca-asi-varian-los-precios-del-centenario-y-la-onza-libertad/"
+    iva = "https://mley.mx/LIVA/articulo/9o/"
+    ex = [("Citibanamex", 83500, 96500), ("Banorte", 83738, 105838)]
+    erows = "".join(f'<tr><th scope="row">{b}</th><td>MXN {a:,}</td><td>MXN {c:,}</td><td>MXN {c - a:,} ({(c - a) / c * 100:.1f}% of the selling price)</td></tr>' for b, a, c in ex)
+    return ('<h2 id="mxn-centenario">The Centenario family: gold content of each coin</h2>'
+            '<p>All six coins of the Centenario family are 900 fine (ley .900). Banco de México gives the pure gold content of each in ounces; the grams column multiplies that figure by 31.1035, '
+            + ("and the last column is that gold at the last reported 24K price, before any premium. " if live else "")
+            + f'Source: <a href="{bx}" rel="noopener" target="_blank">Banco de México, Familia del Centenario</a>.</p>'
+            f'<div class="tbl-wrap"><table class="tbl"><caption>Centenario family, pure gold content (Banco de México)</caption><thead><tr><th scope="col">Coin</th><th scope="col">Diameter</th><th scope="col">Pure gold, oz</th><th scope="col">Pure gold, grams</th>{vh}</tr></thead><tbody>{rows}</tbody></table></div>'
+            '<h2 id="mxn-shop-pricing">How Mexican banks price the Centenario, and what they pay back</h2>'
+            f'<p>Banco de México sells the Centenario family and authorises the banks and dealers that distribute it. In January 2026 El CEO counted eight national distributors, among them Banorte, BBVA México, Banregio, Banco Azteca, Casa de Moneda de México and MIDE (<a href="{ceo}" rel="noopener" target="_blank">El CEO, 4 Jan 2026</a>). '
+            'Banco de México does not publish a buying or selling price: each distributor posts its own. BBVA, for one, says its price reflects the international gold quote and the peso to dollar rate (<a href="https://www.bloomberglinea.com/latinoamerica/mexico/cuanto-cuesta-un-centenario-de-oro-en-mexico/" rel="noopener" target="_blank">Bloomberg Línea</a>). '
+            'A bank sells a coin above its gold value and buys it back below, so the two prices can be far apart.</p>'
+            f'<div class="tbl-wrap"><table class="tbl"><caption>Past example, not today\'s price: Centenario prices posted by two banks on 1 June 2026 (Infobae)</caption><thead><tr><th scope="col">Bank</th><th scope="col">Bank buys from you</th><th scope="col">Bank sells to you</th><th scope="col">Gap</th></tr></thead><tbody>{erows}</tbody></table></div>'
+            f'<p>On the same day, according to <a href="{ib}" rel="noopener" target="_blank">Infobae (1 June 2026)</a>, Banregio posted only a selling price, and other distributors gave prices only at the branch. '
+            'Infobae also reported what banks asked of customers: an official photo ID, a visit to a branch (above all to sell), coins in good condition, not dented, scratched or mutilated, and limits for people without an account, such as USD 480 a day at Banorte and USD 500 at Banco Azteca; Banregio dealt only with account holders. Ask your bank for its current rules before you go.</p>'
+            f'<p><strong>VAT (IVA).</strong> Article 9 of the Ley del Impuesto al Valor Agregado exempts the sale of coins, including gold or silver pieces that have been currency and troy ounce pieces (fraction VI), and of gold bars at least 99% pure sold retail to the public (fraction VIII). Gold jewellery is not on that list (<a href="{iva}" rel="noopener" target="_blank">Ley del IVA, article 9</a>, text checked against the Cámara de Diputados version on 15 Sep 2026). Confirm your own case with the SAT or a tax adviser.</p>'
+            '<ul><li><strong>Work out the gold value first:</strong> 37.5 g × the 24K gram price on the board above gives a Centenario\'s gold value.</li>'
+            '<li><strong>Ask for both prices on the same day</strong>, buying and selling, at more than one distributor, and compare each with that gold value.</li>'
+            '<li>For jewellery, weigh the piece and price it by karat with the <a href="/tools/gold-value-calculator/">gold value calculator</a>; see also <a href="/guides/how-to-get-the-best-price-selling-gold-jewellery/">how to get the best price selling gold jewellery</a>.</li></ul>')
 
 
 def _ngn_block():
@@ -957,7 +1024,7 @@ def _bdt_today():
     return vori, g, f"{d.day} {d.strftime('%B %Y')}", prev
 
 
-EXTRA = {"usd": _usd_block, "bdt": _bajus_block, "inr": lambda: _national_block("inr"), "pkr": lambda: _national_block("pkr"), "aed": lambda: _national_block("aed"), "try": _try_block, "cad": _cad_block, "aud": _aud_block, "sgd": _sgd_block, "myr": _myr_block, "egp": _egp_block, "ngn": _ngn_block, "php": _php_block, "idr": _idr_block, "lkr": _lkr_block, "hkd": _hkd_block, "sar": _sar_block, "thb": _thb_block, "jpy": _jpy_block, "chf": _chf_block, "dkk": _dkk_block, "kes": _kes_block}
+EXTRA = {"usd": _usd_block, "bdt": _bajus_block, "inr": lambda: _national_block("inr"), "pkr": lambda: _national_block("pkr"), "aed": lambda: _national_block("aed"), "try": lambda: _try_block() + _try_shops(), "cad": _cad_block, "aud": _aud_block, "sgd": _sgd_block, "myr": _myr_block, "egp": _egp_block, "ngn": _ngn_block, "php": _php_block, "idr": _idr_block, "lkr": _lkr_block, "hkd": _hkd_block, "sar": _sar_block, "thb": _thb_block, "jpy": _jpy_block, "chf": _chf_block, "dkk": _dkk_block, "kes": _kes_block, "mxn": _mxn_block}
 
 
 UNITS = {"bdt": "gram and vori", "inr": "gram and 10 grams", "pkr": "tola and 10 grams", "npr": "tola and 10 grams",
@@ -1124,7 +1191,12 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
                      f"21K is about {m(g['24'] * 0.875 * T)} and 18K about {m(g['24'] * 0.75 * T)} per tola, calculated at 87.5% and 75% of the 24K rate. "
                      "The association announces new rates on most trading days, so confirm the current figure with your jeweller or a national newspaper."),
                     ("What is the 10 gram gold rate in Pakistan?",
-                     f"At the {when} sarafa rate, 10 grams of 24K gold is {m(g['24'] * 10)} and 10 grams of 22K is about {m(g22 * 10)}{c22}, before making charges and the 3% sales tax on locally made jewellery.")] + [f for f in faqs if f[0] != "What is the gold rate per tola in Pakistan today?"]
+                     f"At the {when} sarafa rate, 10 grams of 24K gold is {m(g['24'] * 10)} and 10 grams of 22K is about {m(g22 * 10)}{c22}, before making charges and the 3% sales tax on locally made jewellery."),
+                    ("Why does the gold rate in Pakistan sometimes fall when the world price rises?",
+                     "The sarafa rate is announced by the All Pakistan Sarafa Gems and Jewellers Association, not calculated live from the world price, so the two can move apart on a given day. "
+                     "The Express Tribune reported the tola rate falling on days when spot gold rose, for example on 15 July and 5 August 2026, and put the August fall down to "
+                     "<q>the usual lag with which global movements filter into Pakistan's bullion trade</q>: dealers adjust once a global move is clear. "
+                     "Compare the sarafa rate over several days with the live board on this page, not one day at a time.")] + [f for f in faqs if f[0] != "What is the gold rate per tola in Pakistan today?"]
             fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     if slug == "sar" and ref_has("SAR"):
         # Answer-first dated lede for "gold price in Saudi Arabia today" and 21K per gram (A41, 11 Dec, queue row 19)
@@ -1151,7 +1223,12 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
         faqs = [("What is the gold rate today in Turkey per gram?",
                  f"At the last reported price ({d}), the gold value was {m(ref_karat_g(24))} per gram of 24 ayar (gram altın), {m(ref_karat_g(22))} of 22 ayar, "
                  f"{m(ref_karat_g(18))} of 18 ayar and {m(ref_karat_g(14))} of 14 ayar. These are spot-based figures. Jewellers sell above them and buy back below them. "
-                 "The board on this page shows the live figure.")] + faqs
+                 "The board on this page shows the live figure."),
+                ("Why is the gold price on TV lower than at the jeweller in Turkey?",
+                 "News channels show the price of pure gold without işçilik, while a jeweller's price includes workmanship and its margin, and each region sets its own board. "
+                 "In March 2026 the chair of the Istanbul Jewellers Chamber said the per gram gap between the screen price and the bazaar price can reach 300 to 400 lira."),
+                ("Can I pay cash for gold in Turkey?",
+                 "Only for smaller amounts. As reported by Karar in March 2026, from 1 April 2026 gold deals above 30,000 lira must be paid by bank card, credit card or bank transfer instead of cash, under the jewellery trade tracking system (KMTS) of the Ministry of Treasury and Finance.")] + faqs
         fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     if slug == "thb" and ref_has("THB"):
         # Answer-first dated lede for "gold price in Thailand today" per baht weight (A41, 11 Dec, queue row 26)
@@ -1191,7 +1268,11 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
                  "The board on this page shows the live figure."),
                 ("What is a Centenario worth in gold today?",
                  f"A Centenario (50 pesos) weighs 41.667 g at 900 fineness and holds 37.5 g of fine gold, about 1.2057 troy ounces. At the last reported price ({d}) that gold was worth about {m(ref_karat_g(24) * 37.5)}. "
-                 "Dealers sell the coin above its gold value and buy it back below it, so ask for both prices.")] + [f for f in faqs if f[0] != "How much gold is in a Centenario?"]
+                 "Dealers sell the coin above its gold value and buy it back below it, so ask for both prices."),
+                ("Where can I sell a Centenario in Mexico?",
+                 "At a bank or dealer authorised by Banco de México to distribute the Centenario family, such as Banorte, BBVA México, Banregio, Banco Azteca or Casa de Moneda de México. "
+                 "Each posts its own buying price, which sits below its selling price (on 1 June 2026 Citibanamex posted MXN 83,500 to buy and MXN 96,500 to sell, as reported by Infobae). "
+                 "Take an official photo ID, expect to visit a branch, and ask more than one distributor on the same day.")] + [f for f in faqs if f[0] != "How much gold is in a Centenario?"]
         fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     if slug == "sgd" and ref_has("SGD"):
         # Answer-first dated lede for "gold price today in Singapore", 916 and 999 per gram (A32, 13 Dec, queue row 9, CEO decisions 22 and 35)
