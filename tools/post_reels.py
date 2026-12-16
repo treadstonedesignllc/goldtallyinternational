@@ -60,6 +60,8 @@ def channels():
             found["instagram"] = it
         elif kind == "pinterest":
             found["pinterest"] = it
+        elif kind.startswith("tiktok"):
+            found["tiktok"] = it
     return found
 
 
@@ -95,7 +97,8 @@ def texts(nn):
     link = s.get("link") or SITE
     link = link.replace("utm_source=instagram", "utm_source=pinterest") if "utm_source=" in link else link + ("&" if "?" in link else "?") + "utm_source=pinterest&utm_medium=social&utm_campaign=tally-reels"
     pin = f"{cap} {' '.join(tags)}"[:490]
-    return s["title"].strip()[:100], yt, ig, [t.lstrip("#") for t in tags], pin, link
+    tt = f"{cap}\n\nLive gold price in your currency: link in bio.\n\n{' '.join(tags)}"[:2200]
+    return s["title"].strip()[:100], yt, ig, [t.lstrip("#") for t in tags], pin, link, tt
 
 
 def cover(nn, path):
@@ -114,23 +117,32 @@ def pin_post(ch, m, title, pin, link, cov):
             "settings": {"__type": "pinterest", "board": boards["tally-reels"], "title": title, "link": link, "dominant_color": "#0E1A34"}}
 
 
+def tiktok_post(ch, m, title, tt):
+    # TikTok via Postiz: public direct post, comments, duets and stitches on, not branded content.
+    return {"integration": {"id": ch["tiktok"]["id"]}, "value": [{"content": tt, "image": [m]}],
+            "settings": {"__type": "tiktok", "title": title[:90], "privacy_level": "PUBLIC_TO_EVERYONE",
+                         "duet": True, "stitch": True, "comment": True, "autoAddMusic": "no",
+                         "brand_content_toggle": False, "brand_organic_toggle": False,
+                         "video_made_with_ai": False, "content_posting_method": "DIRECT_POST"}}
+
+
 def schedule(nn, when, ch, ledger, only=None):
-    title, yt, ig, tags, pin, link = texts(nn)
+    title, yt, ig, tags, pin, link, tt = texts(nn)
     path = video(nn)
     print(f"  uploading {path.name} ({path.stat().st_size // 1024} KB)")
     with open(path, "rb") as f:
         media = api("POST", "/upload", files={"file": (f"tally-{nn}.mp4", f, "video/mp4")})
     m = {"id": media["id"], "path": media["path"]}
     posts = []
-    if only == "pinterest":
-        posts.append(pin_post(ch, m, title, pin, link, cover(nn, path)))
+    if only:   # add one platform to a reel already scheduled on the others
+        posts.append(pin_post(ch, m, title, pin, link, cover(nn, path)) if only == "pinterest" else tiktok_post(ch, m, title, tt))
         body = {"type": "schedule", "date": when.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z"),
                 "shortLink": False, "tags": [], "posts": posts}
         res = api("POST", "/posts", json=body)
-        ledger[nn]["channels"] = sorted(set(ledger[nn]["channels"]) | {"pinterest"})
-        ledger[nn]["postiz_pinterest"] = res
+        ledger[nn]["channels"] = sorted(set(ledger[nn]["channels"]) | {only})
+        ledger[nn]["postiz_" + only] = res
         LEDGER.write_text(json.dumps(ledger, indent=1, ensure_ascii=False) + "\n")
-        print(f"  added Pinterest for {nn} '{title}' at {ledger[nn]['scheduled_dhaka']} Dhaka"); return
+        print(f"  added {only} for {nn} '{title}' at {ledger[nn]['scheduled_dhaka']} Dhaka"); return
     if "pinterest" in ch:
         posts.append(pin_post(ch, m, title, pin, link, cover(nn, path)))
     if "youtube" in ch:
@@ -145,26 +157,35 @@ def schedule(nn, when, ch, ledger, only=None):
             "shortLink": False, "tags": [], "posts": posts}
     res = api("POST", "/posts", json=body)
     ledger[nn] = {"title": title, "scheduled_dhaka": when.astimezone(DHAKA).strftime("%Y-%m-%d %H:%M"),
-                  "channels": sorted(ch), "postiz": res}
+                  "channels": sorted(c for c in ch if c != "tiktok"), "postiz": res}
     LEDGER.write_text(json.dumps(ledger, indent=1, ensure_ascii=False) + "\n")
+    if "tiktok" in ch:   # separate request: a TikTok problem must never block the other platforms
+        try:
+            tb = {"type": "schedule", "date": body["date"], "shortLink": False, "tags": [], "posts": [tiktok_post(ch, m, title, tt)]}
+            ledger[nn]["postiz_tiktok"] = api("POST", "/posts", json=tb)
+            ledger[nn]["channels"] = sorted(set(ledger[nn]["channels"]) | {"tiktok"})
+            LEDGER.write_text(json.dumps(ledger, indent=1, ensure_ascii=False) + "\n")
+        except (Exception, SystemExit) as e:
+            print(f"  TikTok not scheduled for {nn}: {e}")
     print(f"  scheduled {nn} '{title}' for {ledger[nn]['scheduled_dhaka']} Dhaka on {', '.join(sorted(ch))}")
 
 
 def main():
     mode = sys.argv[1] if len(sys.argv) > 1 else "schedule"
     ch = channels()
-    print("Connected:", {k: v.get("name") for k, v in ch.items()})
+    print("Connected:", {k: (v.get("name"), v.get("identifier") or v.get("providerIdentifier"), v.get("id")) for k, v in ch.items()})
     if mode == "check":
         return
     if not ch:
         raise SystemExit("No YouTube or Instagram channel connected in Postiz.")
     ledger = json.loads(LEDGER.read_text()) if LEDGER.exists() else {}
     now = datetime.now(DHAKA)
-    if mode == "catchup":   # add Pinterest to reels already scheduled on Instagram and YouTube but not yet posted
-        for nn, row in ledger.items():
+    if mode == "catchup":   # add Pinterest or TikTok to reels already scheduled on the others but not yet posted
+        for nn, row in list(ledger.items()):
             when = datetime.strptime(row["scheduled_dhaka"], "%Y-%m-%d %H:%M").replace(tzinfo=DHAKA)
-            if "pinterest" in ch and "pinterest" not in row["channels"] and when > now + timedelta(minutes=5):
-                schedule(nn, when, ch, ledger, only="pinterest")
+            for plat in ("pinterest", "tiktok"):
+                if plat in ch and plat not in ledger[nn]["channels"] and when > now + timedelta(minutes=5):
+                    schedule(nn, when, ch, ledger, only=plat)
         return
     if mode == "one":
         nn = sys.argv[2]
