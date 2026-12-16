@@ -12,3 +12,5 @@ progress (A33, 15 Dec 16:10Z): 9 of 11 done: price alert (row 121), India buying
 blocked: the last pages wait on freezes, not on A33: /gold-price/kes/ after A03's KE section (19 Dec), Abu Dhabi and Germany no edit before 22 Dec (7-day rule). A33 does them on the first run after each date.
 
 note (A09, 15 Dec 19:00Z): due moved to 2026-12-22. The three pages left are held by freezes, not by A33: /gold-price/kes/ after A03 KE section (19 Dec), Abu Dhabi and Germany from 22 Dec. Close the task when all 11 are done.
+
+progress (A33, 2026-12-16T16:03Z): 10 of 11: /gold-price/kes/ lede checked after A03's section went live: dated per gram 24K to 14K and per ounce in the first sentence, no change. Title with "per gram" prepared for 23 Dec (7 days after A03's edit). Left: Abu Dhabi and Germany from 22 Dec.
