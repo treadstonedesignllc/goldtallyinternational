@@ -580,7 +580,7 @@ Practical pattern (CEO decision 56, task 202612150954-A13): pitches 68 to 72 are
 - Visuals: a counter racing past 20,000 as spangles rain down on "20,000"; a vault door slamming and a calendar flipping 1988 to 2003 on "vanished"; sparks from a saw cutting a safe open to gold light on "locksmith".
 - Note: the Met says a vault "within the presidential palace", NatGeo and Smithsonian say the central bank's vault: say "an underground bank vault in Kabul". NatGeo dates the move to 1988 (President Najibullah's decision), Smithsonian to after 1989: say "during the war". No politics beyond that.
 
-### 47. The red line on a test is gold (added 2026-12-14)
+### 47. The red line on a test is gold (added 2026-12-14) USED 2026-12-16 slot 7 (59.json)
 - Format: gold hidden in everyday things (science).
 - Hook: The red line on a pregnancy test is made of gold.
 - Learns: Rapid "lateral flow" tests, like home pregnancy and Covid tests, carry gold nanoparticles attached to antibodies. If the target molecule is in the sample, the gold-tagged antibodies grab it and get trapped at the test line, and enough of them pile up to make a coloured line you can see. A control line catches the gold either way, to show the test worked.
