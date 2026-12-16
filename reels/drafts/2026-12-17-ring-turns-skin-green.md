@@ -39,8 +39,8 @@ Music: "upbeat" bed at 9%. Tone: a friendly myth-buster at home. Tally is surpri
 - Clutter risk: the busiest scene: the "Fake?" word, atoms, drops, film, Tally and the caption. Do it in two beats: "Fake?" with its cross alone first, then clear it before the atom zoom. In the stills Tally left with the big "?" and the caption "ring fake?" sit on top of Tally's face and body: the caption covers Tally whenever Tally is pos left in a story scene (also scenes 6 and 8). Move Tally to pos right or raise Tally above the caption band.
 
 ## Scene 6: Plated (story, shop), about 9.6 s, 26 words
-- On screen: a cut ring: hair-thin gold line over a base metal core, label "0.175 microns (US minimum)" on "0.175"; the line wears away on "rubs"; a finger outline meets the bare metal on "touches".
-- SFX: whoosh2 on "plated"; riser on "0.175"; impact on "touches".
+- On screen: a cut ring: hair-thin gold line over a base metal core, label "0.175 microns (US minimum)" on "fifth"; the line wears away on "rubs"; a finger outline meets the bare metal on "touches".
+- SFX: whoosh2 on "plated"; riser on "fifth"; impact on "touches".
 - Clutter risk: the shop setting puts two shelves of rings and a counter of chains behind everything: with a cut-ring diagram on top it is far too busy. Use the plain dark card or the `filled` scene's plate mode (56.json) instead of the shop. In the still the caption "the metal underneath touches" runs across Tally's face. 9.6 s: split at "Once that rubs through".
 
 ## Scene 7: The twist (statement, riser), about 7.4 s, 20 words

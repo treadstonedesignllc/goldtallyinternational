@@ -190,7 +190,7 @@
      "s": "whoosh2"
     },
     {
-     "at": "0.175",
+     "at": "fifth",
      "s": "riser"
     },
     {
@@ -198,8 +198,8 @@
      "s": "impact"
     }
    ],
-   "visual_note": "A cut ring: a hair-thin gold line over a base metal core, label '0.175 microns (US minimum)' on '0.175'; on 'rubs' the line wears away on the inside of the band and the core shows; on 'touches' a finger outline meets the bare metal. Could reuse the filled scene's plate mode art if it fits.",
-   "say": "And plated jewelry? In the United States, its gold coat can be just 0.175 microns thick. Once that rubs through, the metal underneath touches your skin."
+   "visual_note": "A cut ring: a hair-thin gold line over a base metal core, label '0.175 microns (US minimum)' on 'fifth'; on 'rubs' the line wears away on the inside of the band and the core shows; on 'touches' a finger outline meets the bare metal. Could reuse the filled scene's plate mode art if it fits.",
+   "say": "And plated jewelry? In the United States, its gold coat can be just under a fifth of a micron thick. Once that rubs through, the metal underneath touches your skin."
   },
   {
    "type": "statement",
@@ -230,7 +230,7 @@
      "s": "whoosh"
     }
    ],
-   "say": "Here's the good news. A Nebraska Medicine dermatologist says the green mark isn't harmful. Soap and water wash it off."
+   "say": "Here's the good news. A dermatologist at Nebraska Medicine says the mark isn't harmful. Soap and water wash it off."
   },
   {
    "type": "story",
