@@ -1,3 +1,30 @@
+def _lh_latest(kind="p"):
+    """Latest sarafa association rate (A41, row 127), from src/static/data/local-rates.json via national_rate("pkr"), kept current by A04.
+    kind "p": answer paragraph; "faq": FAQ answer; "key": key figure. Falls back to the dated 12 December record."""
+    from content_prices import national_rate
+    e, when = national_rate("pkr")
+    gr = (e or {}).get("gold", {})
+    if not e or "24" not in gr or "22" not in gr:
+        if kind == "faq":
+            return "Lahore shops quote from the daily 24K rate announced by the All Pakistan Sarafa Gems and Jewellers Association. On 12 December 2026 it was Rs 395,536 per tola. Check the day's rate before you buy."
+        if kind == "key":
+            return ("24K, 12 Dec 2026", "Rs 395,536 per tola")
+        return ""
+    t24, t22 = gr["24"] * TOLA, gr["22"] * TOLA
+    if kind == "faq":
+        return (f"Lahore shops quote from the daily rate announced by the All Pakistan Sarafa Gems and Jewellers Association. The latest rate, of {when}, "
+                f"was Rs {gr['24']:,} per gram for 24K (about Rs {t24:,.0f} per tola) and Rs {gr['22']:,} per gram for 22K (about Rs {t22:,.0f} per tola), "
+                "before sales tax and making charges. Check the day's rate before you buy.")
+    if kind == "key":
+        return (f"24K, {when}", f"Rs {t24:,.0f} per tola")
+    src = e.get("source_url", "")
+    cite = f' (<a href="{src}" rel="noopener" target="_blank">source</a>)' if src else ""
+    return (f'<p><strong>Latest association rate: on {when} it was Rs {gr["24"]:,} per gram for 24K, about Rs {t24:,.0f} per tola, '
+            f'and Rs {gr["22"]:,} per gram for 22K, about Rs {t22:,.0f} per tola</strong>{cite}, before sales tax and making charges. '
+            'Per tola figures are the per gram rate multiplied by 11.6638, so they can differ by a few rupees from the announced tola rate. '
+            'The 12 December figures below are a dated record of how the rate is quoted.</p>')
+
+
 _lh_t24 = 395536
 _lh_k = [(24, 1.0), (22, 0.9167), (21, 0.875), (18, 0.75)]
 _lh_rows = [[f"{k}K", f"{p * 100:.2f}%", f"Rs {_lh_t24 * p:,.0f}", f"Rs {_lh_t24 * p / 2:,.0f}"] for k, p in _lh_k]
@@ -11,6 +38,7 @@ guide("gold-rate-in-lahore-today", "Gold rate in Lahore today: tola rates and ma
       "Gold rate in Lahore today: the daily sarafa rate per tola by karat, Sooha Bazar and the Walled City markets, making charges and the rules for selling gold.",
       "tola", 8, live("PKR", "Lahore") + featured("gold-rate-in-lahore-today") + EX + f'''
 <p><strong>The gold rate in Lahore starts from the daily sarafa rate for 24K gold announced by the All Pakistan Sarafa Gems and Jewellers Association, quoted per tola and per 10 grams. On 12 December 2026 that rate was Rs 395,536 per tola for 24K, which works out to about Rs 362,600 per tola for 22K and Rs 346,100 for 21K.</strong> Lahore jewellers add a making charge on top, and the karat of the piece decides how much of the 24K rate you pay for.</p>
+{_lh_latest()}
 
 <h2>How the Lahore rate is set</h2>
 <p>Pakistan's daily gold rate is announced in Karachi and reported nationally by newspapers including Dawn and ARY News. Lahore shops quote from that rate. The city's trade body is the Lahore Division Sarafa and Jewelers Association, which asked the police for the procedures described further down this page. For the live figure converted from the world price, use the card above or our <a href="/gold-price/pkr/">gold price in Pakistan</a> page. Our <a href="/guides/gold-rate-in-karachi-today/">gold rate in Karachi</a> page shows the recent run of published rates.</p>
@@ -46,11 +74,12 @@ guide("gold-rate-in-lahore-today", "Gold rate in Lahore today: tola rates and ma
 
 <h2>Checking purity before you buy</h2>
 <p>Hallmarking is not consistently applied in Pakistan: the Competition Commission of Pakistan points to weak compliance with hallmarking and quality standards in the gold trade. Ask for an electronic or XRF test reading before you pay, and have the karat written on the receipt. For a large purchase, get a second test elsewhere. Our guide on <a href="/guides/how-to-tell-if-gold-is-real/">how to tell if gold is real</a> explains what each test shows, and <a href="/guides/how-to-buy-gold-in-pakistan/">how to buy gold in Pakistan</a> covers the receipt to keep.</p>''',
-      faqs=[("What is the gold rate in Lahore today?", "Lahore shops quote from the daily 24K rate announced by the All Pakistan Sarafa Gems and Jewellers Association. On 12 December 2026 it was Rs 395,536 per tola. Check the day's rate before you buy."),
+      faqs=[("What is the gold rate in Lahore today?", _lh_latest("faq")),
             ("Where is the gold market in Lahore?", "Sarafa Bazaar, also called Sooha Bazar, is at Rang Mahal Chowk in the Walled City and has more than 500 shops, according to the Walled City of Lahore Authority. Ichhra also has a jewellery market."),
             ("Do I need my CNIC to sell gold in Lahore?", "Yes, expect to show it. Under procedures issued in January 2026, association jewellers record a copy of the seller's CNIC, a photograph and an entry in a purchase register."),
             ("How do I work out the 22K rate per tola?", "Multiply the 24K rate per tola by 0.9167. At the 12 December 2026 rate of Rs 395,536, that gives about Rs 362,600 per tola.")],
       tools=[("/gold-price/pkr/", "Gold price in Pakistan"), ("/tools/karat-purity-converter/", "Karat and Purity Converter"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator")],
-      keyfigs=[("24K, 12 Dec 2026", "Rs 395,536 per tola"), ("Sooha Bazar", "500+ shops"), ("1 tola", "11.6638 g")],
+      keyfigs=[_lh_latest("key"), ("Sooha Bazar", "500+ shops"), ("1 tola", "11.6638 g")],
       sources=[("The Nation, 13 December 2026: Gold price surges by Rs6,400 per tola (APGJSA rate, 24K Rs395,536 per tola, Rs339,108 per 10 g)", "https://www.nation.com.pk/13-Dec-2026/gold-price-surges-rs6-400-per-tola")],
-      updated="2026-12-14", date="2026-12-07")
+      corrections=[("2026-12-16", "The opening answer, the first FAQ and the key figure gave only the 12 December rate on a page about today's rate. They now show the latest rate announced by the association, updated with each new announcement; the 12 December figures stay as a dated record.")],
+      updated="2026-12-16", date="2026-12-07")
