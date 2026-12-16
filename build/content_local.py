@@ -82,6 +82,33 @@ def bajus_table():
     return f'''<div class="tbl-wrap"><table class="tbl"><caption>BAJUS ঘোষিত Gold এর দাম, কার্যকর {when} থেকে</caption><thead><tr><th scope="col">ধরন</th><th scope="col">প্রতি ভরি</th><th scope="col">প্রতি গ্রাম</th></tr></thead><tbody>{rows}</tbody></table></div>'''
 
 
+def _bajus_prev():
+    """(previous 22K per bhori, current 22K per bhori, report label, report url) from bajus-history.json, when its last row is the rate in force."""
+    try:
+        rows = json.load(open(os.path.join(HERE, "..", "src", "static", "data", "bajus-history.json"), encoding="utf-8"))["rows"]
+        r, q = rows[-1], rows[-2]
+        if r["effective"] != BD["announced"]:
+            return None
+        s = r["sources"][0]
+        return q["k22"], r["k22"], s["publisher"], s["url"]
+    except Exception:
+        return None
+
+
+WEIGHTS_BN = [(0.1215, "১ রতি"), (0.729, "১ আনা"), (1.458, "২ আনা"), (2.916, "৪ আনা"), (5.832, "আধা ভরি (৮ আনা)"),
+              (8.748, "১২ আনা"), (11.664, "১ ভরি"), (23.328, "২ ভরি"), (58.32, "৫ ভরি"), (116.64, "১০ ভরি")]
+
+
+def weight_table():
+    """22K and 21K Gold value for common Bangladeshi weights at the BAJUS rate in force (A12, 16 Dec)."""
+    if not BD:
+        return ""
+    g = BD["gold"]
+    dec = lambda w: bn_digits(f"{w:g}")  # noqa: E731
+    rows = "".join(f'<tr><th scope="row">{lab}</th><td>{dec(w)}</td><td>{bn_num(w * g["22"])} টাকা</td><td>{bn_num(w * g["21"])} টাকা</td></tr>' for w, lab in WEIGHTS_BN)
+    return f'''<div class="tbl-wrap"><table class="tbl"><caption>ওজন অনুযায়ী Gold এর দাম, কার্যকর {bn_date(BD_DATE)} থেকে BAJUS রেটে, ভ্যাটসহ, মজুরি ছাড়া</caption><thead><tr><th scope="col">ওজন</th><th scope="col">গ্রাম</th><th scope="col">২২ ক্যারেট</th><th scope="col">২১ ক্যারেট</th></tr></thead><tbody>{rows}</tbody></table></div>'''
+
+
 SRC_BAJUS = ("বাংলাদেশ জুয়েলার্স সমিতি (BAJUS): Gold এর দাম", "https://www.bajus.org/gold-price")
 SRC_BB = ("বণিক বার্তা: BAJUS এর দাম পরিবর্তনের খবর", "https://en.bonikbarta.com/business/Yuq9q56YITtzECF9")
 
@@ -100,9 +127,20 @@ def bdt_page():
     half = g22 * VORI / 2
     mk = half * 0.06
     ana_ring = 2 * 0.729 * g21
+    pv = _bajus_prev()
+    prev_html = ""
+    if pv:
+        a, b, pub, url = pv
+        diff = b - a
+        word = "বেড়েছে" if diff > 0 else "কমেছে"
+        prev_html = (f'<p>আগের রেটের তুলনায় ২২ ক্যারেটের দাম প্রতি ভরিতে {bn_num(abs(diff))} টাকা {word}: {bn_num(a)} টাকা থেকে {bn_num(b)} টাকা '
+                     f'(<a href="{url}" rel="noopener" target="_blank">{pub}</a>)। আগের সব পরিবর্তন তারিখসহ পাবেন '
+                     f'<a href="/guides/bajus-gold-price-history/">BAJUS gold price history</a> পাতায় (ইংরেজিতে)।</p>') if diff else ""
     faqs = [
         ("আজ বাংলাদেশে ২২ ক্যারেট Gold এর দাম কত?",
          f"আমাদের কাছে থাকা সর্বশেষ BAJUS রেট অনুযায়ী, {when} থেকে ২২ ক্যারেট Gold এর দাম প্রতি গ্রাম {bn_num(g22)} টাকা, অর্থাৎ প্রতি ভরি প্রায় {bn_num(g22 * VORI)} টাকা, ভ্যাটসহ। BAJUS যেকোনো দিন নতুন দাম ঘোষণা করতে পারে, তাই কেনার আগে bajus.org দেখে নিন।"),
+        ("১ আনা Gold এর দাম কত?",
+         f"১ আনা মানে ০.৭২৯ গ্রাম। {when} থেকে কার্যকর BAJUS রেটে ১ আনা ২২ ক্যারেট Gold এর দাম {bn_num(0.729 * g22)} টাকা আর ২১ ক্যারেটের {bn_num(0.729 * g21)} টাকা, ভ্যাটসহ, মজুরি ছাড়া। অন্য ওজনের দাম এই পাতার ওজনের টেবিলে আছে।"),
         ("এক ভরিতে কত গ্রাম?",
          "এক ভরি (ভরিকে অনেকে ভোরিও বলেন) ১১.৬৬৪ গ্রাম। এক ভরি ১৬ আনা, এক আনা ৬ রতি। তাই এক আনা ০.৭২৯ গ্রাম আর এক রতি ০.১২১৫ গ্রাম।"),
         ("ঢাকা আর চট্টগ্রামে কি Gold এর দাম আলাদা?",
@@ -118,7 +156,7 @@ def bdt_page():
 <h2>BAJUS ঘোষিত দাম: প্রতি ভরি ও প্রতি গ্রাম</h2>
 <p>নিচের দাম {when} থেকে কার্যকর, ভ্যাটসহ, মজুরি ছাড়া। প্রতি ভরির দাম হলো প্রতি গ্রামের দাম গুণ ১১.৬৬৪। উৎস: <a href="{BD.get("source_url", SRC_BAJUS[1])}" rel="noopener" target="_blank">বাংলাদেশ জুয়েলার্স সমিতি (BAJUS)</a>।</p>
 {bajus_table()}
-<p>এটি একটি তারিখসহ রেকর্ড, লাইভ দাম নয়। {when} এর পর BAJUS নতুন দাম ঘোষণা করে থাকতে পারে।</p>
+<p>এটি একটি তারিখসহ রেকর্ড, লাইভ দাম নয়। {when} এর পর BAJUS নতুন দাম ঘোষণা করে থাকতে পারে।</p>{prev_html}
 </div><div class="prose">
 <h2>ভরি, আনা, রতি: গ্রামে কত</h2>
 <div class="tbl-wrap"><table class="tbl"><caption>বাংলাদেশে Gold মাপার একক</caption><thead><tr><th scope="col">একক</th><th scope="col">গ্রামে</th><th scope="col">হিসাব</th></tr></thead><tbody>
@@ -129,6 +167,12 @@ def bdt_page():
 </tbody></table></div>
 <p>প্রতি ভরির দাম থেকে প্রতি গ্রামের দাম পেতে ১১.৬৬৪ দিয়ে ভাগ করুন। প্রতি গ্রাম থেকে প্রতি ভরি পেতে ১১.৬৬৪ দিয়ে গুণ করুন।</p>
 </div></div></section>
+<section class="band"><div class="wrap prose">
+<h2 id="weights">১ আনা, আধা ভরি, ১ ভরি: ওজন অনুযায়ী Gold এর দাম</h2>
+<p>নিচের টেবিলে রতি, আনা আর ভরির হিসাবে ২২ ও ২১ ক্যারেট Gold এর দাম দেওয়া হলো। প্রতিটি সংখ্যা BAJUS এর প্রতি গ্রামের রেট গুণ গ্রামে ওজন, তাই এতে ভ্যাট ধরা আছে কিন্তু মজুরি নেই। দোকানের বিলে মজুরি এর ওপর যোগ হবে।</p>
+{weight_table()}
+<p>যেমন, ১ ভরি ২২ ক্যারেট Gold এর দাম {bn_num(g22 * VORI)} টাকা, আর ৪ আনার একটি ২১ ক্যারেট আংটির Gold এর দাম {bn_num(2.916 * g21)} টাকা। অন্য ওজন বা ১৮ ক্যারেটের হিসাবের জন্য <a href="/bn/my-gold/">আমার Gold ভল্টে</a> গহনাটি যোগ করুন।</p>
+</div></section>
 <section class="band band-cream2"><div class="wrap" style="display:grid;gap:20px">
 <div class="sec-head"><div><h2>টাকায় বিশ্ববাজারের লাইভ দাম</h2><p>আন্তর্জাতিক স্পট দাম টাকায় রূপান্তর করা, ভ্যাট ও মজুরির আগে। এটি দোকানের দাম নয়।</p></div></div>
 {board_bn()}{chart_bn()}</div></section>
