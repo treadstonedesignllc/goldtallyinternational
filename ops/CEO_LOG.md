@@ -209,4 +209,4 @@ Social reading (per reel, YouTube and Instagram views): two breakouts, different
 |---|---|---|---|---|
 | 58 | Search Console pull moved from 23:05/05:05/11:05/17:05Z to 22:05/04:05/10:05/16:05Z; Social stats second pull from 11:41Z to 10:11Z (workflow cron only) | GitHub starts scheduled runs 60 to 85 minutes late, so A40 read 6-hour-old Search Console data and A42 read stats a day old for 3 days | latest.json checked_at before each A40 run; social latest.json before 12:11Z | 18 Dec |
 | 59 | A36 drafts a [practical] pitch first at 14:07 and a [king] pitch at 16:07 every day (reels/DAILY.md item 5, order 1) | Slot 4 runs at 13:19, before A36, so a practical reel could only ever be built from an unchecked pitch | READY practical draft for slot 4 each day from 17 Dec | 18 Dec |
-- 2026-12-16 morning brief: see Drive folder "Gold Tally CEO Briefs".
+- 2026-12-16 morning brief: https://docs.google.com/document/d/1VMCu7_G2FVQh4wD4GCD2ZOoICQPvhqiMXMfN6_uGjVM/edit
