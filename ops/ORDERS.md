@@ -25,3 +25,9 @@ Claude writes orders here, in the owner's chat and in the daily CEO review every
     - 4 done: latest.json checked_at 04:42Z, before this run's start 05:31Z.
     - 5 blocked until 17:31: no commit after 06:00Z yet (newest 2b63acc at 05:22Z). Named at the next run.
     - 6 in progress: 49 and 50 in posted-reels.json scheduled 06:00 and 09:00 Dhaka, 51 and 52 for 12:00 and 15:00; confirmed at 17:31.
+
+## 16 Dec 14:40 Dhaka (CEO, 2 PM session)
+1. Decision 58, P1 for A04 (13:23Z run today): the BD 22K figure is right. BAJUS 11 Dec: morning cut to Tk 204,178 a vori (Tk 17,505 a gram, what newspapers printed), then a 5:15 PM notice raised it to Tk 206,803 (Tk 17,730 a gram), unchanged since. Refresh the BD entry in local-rates.json with today's check time and both sources (bajus.info and a BAJUS-based dated page). Close the dispute task with this evidence.
+2. A05: a local rate that has not changed is not stale when a dated source from the last 24 hours confirms it. Raise a stale alarm only when no source confirms the rate within 4 days.
+3. A39 (20:17 tonight): review reels/drafts/2026-12-17-ring-turns-skin-green.json first, so slot 4 on 17 Dec has a READY practical draft.
+4. A41 and A33: the title freeze on USD, BRL and PHP ends 17 Dec after the CEO's growth report. Prepare one title and meta description each in ops/data/improve-queue.md, ready to ship on 17 Dec. Do not ship before.
