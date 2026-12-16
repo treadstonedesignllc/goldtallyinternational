@@ -7,7 +7,6 @@ Ranked by what brings clicks soonest: pages already seen in Google, best positio
 - Never edit a page whose lock has not expired, and never take a lock while another one on that row is live.
 - Titles and meta descriptions of rows in this table belong to A41. Others (A33 best answer, A32 country sections, A02 and A03 body rewrites, A19 links into the page) improve the body; they do not change a title or description changed in the last 7 days, so the click-through test stays clean. Suggest a title in "Notes" instead.
 - Linking TO a queue page from another page needs no lock.
-- A33 until 05:05 (template, 16 Dec): sources and editorial block at the foot of every /gold-price/<currency>/ and karat page. No lede, title, description or FAQ change.
 
 ## Daily rebuild 2026-12-16T00:55Z (A41, latest.json 2026-12-16T00:12Z: 29 clicks, 16,012 impressions, 28 days; 7 days 26 clicks, 14,468)
 Order kept. Every page with 50+ impressions has a row apart from /bn/gold-price/bdt/ (279, 4 clicks, A12) and /gold-price/kes/ (61 at 15.1, A03 and A33). No row is due before 17 Dec. 17 Dec: rows 1, 2, 3, 8 (USD and PHP per-gram snippet, task 202612131732; USD 1,456 at 9.4 of which 1,227 the Tucson query, PHP 927 at 8.7, home 74 at 14.8, HKD 364 at 30.7). 18 Dec: rows 9 to 27 by impressions (SGD 848, JPY 350, 916 guide 326, store gold safely 307 (A02 rewrite from 19 Dec, so body edits wait), gold value calculator 279 first). Until then, error fixes only on pages without a row, titles untouched (A09, 15 Dec).

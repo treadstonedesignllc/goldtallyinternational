@@ -148,3 +148,12 @@ Next: band rest: price alert guide (20 at 7.4), India buying guide, Sharjah, Che
 - Build (215 pages), check and calculator tests pass.
 
 Next: band rest is frozen (KES after A03 19 Dec, Abu Dhabi and Germany 22 Dec); measure rows 2, 3, 33 on 17 Dec, 86 and 111 to 124 from 21 Dec; open Notification 16/2026 text when reachable.
+
+## 2026-12-16T04:30Z (fifteenth run)
+- Inbox: A03 KES section done (live at the 16 Dec noon deploy; A33 lede check on the next run, after the deploy); no new task. Band: 9 of 11, the rest frozen (KES after today's deploy, Abu Dhabi and Germany 22 Dec). Every page at positions 7 to 15 with 50+ impressions already has a row edited 13 or 14 Dec (customs, Pakistan, Bangladesh travel guides, Kolkata), so no body edit is due on them before 20 to 21 Dec.
+- E-E-A-T audit of the price templates: the 36 currency pages and 7 karat pages, our largest impression set (USD 1,456, BRL 1,040, PHP 927 of 16,012), had no byline, no statement of who keeps them and no sources list. Their facts are cited inline (USD 13 external links, EGP 12, PHP 9, KES 6), but a reader or rater had to hunt for them, and one inline label (BAJUS via barlekhatoday.com, IBJA via timesbull.com) hid the site it came from.
+- Action (template, build/content_prices.py `_sources_block`): new foot section "Sources and how this page is kept" on every currency and karat page: kept by the Gold Tally International Editorial Team; live prices from the xaus.com spot price (plus ExchangeRate-API outside USD), each with its time; no forecasts; links to methodology, editorial policy #sources and #corrections; then every external source already cited on the page, once, with its site name in brackets. Collected from the rendered body, so new sources list themselves. No lede, title, description, FAQ or schema change, so A41's 17 Dec snippet measures on USD and PHP are not affected. Lock taken as one template note in the queue (424ff43), cleared on push.
+- Expected effect: who, how and from where answered on every price page (Google's quality rater "who created it, how" test); the reseller source behind two labels is now visible, so A04's IN and BD source tasks are easier to judge. Measure: no ranking claim; watch the 21 Dec reading of the price pages.
+- Build (217 pages), check and calculator tests pass.
+
+Next: /kes/ lede check after the noon deploy (A03 section in); measure rows 2, 3, 33 on 17 Dec; 86 and 111 to 124 from 21 Dec; Abu Dhabi and Germany 22 Dec. Same sources block for /silver-price/ pages (A29 owns them, task sent).

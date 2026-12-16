@@ -1,9 +1,33 @@
 """Live price hub and per-currency price pages."""
-from registry import page, DOMAIN, BRAND, tool_grid, placeholder_rows, REF, REF_FX, ref_stamp, ref_karat_g, money_ref, OZT_G, TOLA_G, ref_has
+from registry import page, DOMAIN, BRAND, AUTHOR, tool_grid, placeholder_rows, REF, REF_FX, ref_stamp, ref_karat_g, money_ref, OZT_G, TOLA_G, ref_has
 import art, ui
 import os, re
 
 DWT_G = OZT_G / 20  # one pennyweight, 1.55517 g
+
+
+def _sources_block(body, code=None):
+    """Sources and editorial block for price and karat pages (A33, 16 Dec, E-E-A-T): every external source the page
+    already cites, listed once with its site, plus who keeps the page, where the prices come from, and the method,
+    sources and corrections policies. Collected from the rendered body, so a source added to a page is listed by itself."""
+    from urllib.parse import urlparse
+    seen, items = set(), []
+    for url, text in re.findall(r"""<a\s[^>]*href=["'](https?://[^"']+)["'][^>]*>(.*?)</a>""", body, re.S):
+        host = urlparse(url.replace("&amp;", "&")).netloc.lower()
+        host = host[4:] if host.startswith("www.") else host
+        if not host or "goldtallyinternational" in host or host in ("xaus.com", "exchangerate-api.com", "open.er-api.com") or url in seen:
+            continue
+        seen.add(url)
+        label = re.sub(r"<[^>]+>", "", text).strip() or host
+        items.append(f'<li><a href="{url}" rel="noopener">{label}</a> <span class="muted">({host})</span></li>')
+    fx = "" if code == "USD" else ", converted at the latest exchange rates from ExchangeRate-API"
+    lst = ('<p>Local rates, rules and figures on this page come from these sources, each linked where it is used above:</p><ol class="sources sm">'
+           + "".join(items) + "</ol>") if items else ""
+    return (f'<section class="band"><div class="wrap prose"><h2 id="sources">Sources and how this page is kept</h2>'
+            f'<p>This page is written and kept up to date by the {AUTHOR}. Live prices come from the spot gold price on xaus.com{fx}, and each figure shows the time of its price. '
+            'We report prices and their sources; we do not forecast them. How every figure is worked out is on our <a href="/methodology/">methodology</a> page, '
+            'how we choose and cite sources is in our <a href="/editorial-policy/#sources">editorial policy</a>, and any error we fix is dated under '
+            '<a href="/editorial-policy/#corrections">corrections</a>.</p>' + lst + "</div></section>")
 
 
 def _city_pages():
@@ -1559,9 +1583,10 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
 <section class="band band-cream2"><div class="wrap two"><div class="prose"><h2>Buying and selling gold in {plural}</h2>{"".join(f"<p>{p}</p>" for p in paras)}{EXTRA[slug]() if slug in EXTRA else ""}{_head_links(slug)}{_silver_link(slug, plural)}
 <p>To price a piece of jewellery, use the <a href="/tools/jewellery-price-calculator/">jewellery price calculator</a>. To value gold you want to sell, use the <a href="/tools/gold-value-calculator/">gold value calculator</a>.</p></div>
 <div><h2 style="margin-bottom:12px">Questions</h2>{fq}</div></div></section>
-<section class="band"><div class="wrap">{city_block(code)}{{CGUIDES:{code}}}<div class="sec-head"><div><h2>Gold price in other currencies</h2><p>Or see <a href="/gold-price/">all 36 currencies</a> on one page.</p></div></div>
+{{SRCBLOCK}}<section class="band"><div class="wrap">{city_block(code)}{{CGUIDES:{code}}}<div class="sec-head"><div><h2>Gold price in other currencies</h2><p>Or see <a href="/gold-price/">all 36 currencies</a> on one page.</p></div></div>
 <div class="chipgrid">{others}</div>
 <div class="sec-head mt2"><div><h2>Gold tools</h2></div></div>{tool_grid(lambda x: x, exclude="/gold-price/")}</div></section>'''
+    body = body.replace("{SRCBLOCK}", _sources_block(body, code), 1)
     schema = [{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"<[^>]+>", "", a)}} for q, a in faqs]}]
     page(path, title, seo_desc(slug, code, plural, h1), body, schema=schema, crumbs=[("/gold-price/", "Gold price"), (None, code)], nav="price", priority="0.9")
@@ -2074,6 +2099,7 @@ def karat_page(k, mark, pct, title, h1, desc, paras, faqs):
 <section class="band band-cream2"><div class="wrap two"><div class="prose"><h2>About {k}K gold</h2>{"".join(f"<p>{x}</p>" for x in paras)}
 <p><strong>{k}K price per gram = 24K price per gram × {GT_P[k]}</strong></p><p>Other karats: </p><div class="chipgrid">{others}</div></div>
 <div><h2 style="margin-bottom:12px">Questions</h2>{fq}</div></div></section>'''
+    body += _sources_block(body)
     schema = [{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"<[^>]+>", "", a)}} for q, a in faqs]}]
     page(path, title, meta, body, schema=schema, crumbs=[("/gold-price/", "Gold price"), (None, f"{k}K")], nav="price", priority="0.9")
