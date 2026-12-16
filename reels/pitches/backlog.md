@@ -10,7 +10,7 @@ King pattern first (CEO decision 52, task 202612141134-A13): pitches 58 to 65 an
 
 Practical pattern (CEO decision 56, task 202612150954-A13): pitches 68 to 72 are marked `[practical]` and `pattern: practical` on the title line, written to A42's rules in ops/data/social-insights.md (an object people own or buy, a belief overturned in the first 6 words, one reusable rule, jewellery or buying hashtags). Slot 4 takes the highest unused [practical] pitch. New [king] pitches 73 to 75 open with a "just to go free" line. Added 2026-12-16 by A13; every source opened that day. Channel note on each: YT = YouTube Shorts first, IG = Instagram first.
 
-### 68. [practical] "Gold filled" has more gold than "gold plated" (added 2026-12-16) pattern: practical
+### 68. [practical] "Gold filled" has more gold than "gold plated" (added 2026-12-16) pattern: practical USED 2026-12-16 slot 4 (56.json)
 - Format: practical (jewellery labels), channel IG.
 - Hook: "Gold plated" and "gold filled" are not the same thing.
 - Learns: In the United States the FTC's jewellery guides set the words. "Gold electroplate" needs a layer of at least 10 karat gold only 0.175 microns thick, about 7 millionths of an inch. "Gold filled" needs at least 10 karat gold bonded on mechanically, weighing at least 1/20 of all the metal in the piece. "Heavy gold electroplate" and "vermeil" (gold over sterling silver) need 2.5 microns.

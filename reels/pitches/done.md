@@ -50,3 +50,4 @@
 - The emerald crown that was made for a statue (53.json, delivered 2026-12-16 slot 1)
 - The conquistador who told his men to take the gold (54.json, delivered 2026-12-16 slot 2)
 - The gold boulder that seems about to fall (55.json, delivered 2026-12-16 slot 3)
+- IN PROGRESS 2026-12-16 slot 4: "Gold filled" has more gold than "gold plated" (56.json)
