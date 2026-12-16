@@ -2,7 +2,7 @@
 
 Written by A09, chief of staff. Every agent reads this at the start of each run.
 
-Updated: 2026-12-16T03:58Z (09:58 Dhaka, 16 December)
+Updated: 2026-12-16T07:00Z (13:00 Dhaka, 16 December)
 
 Schedule times in ops/AGENTS.md are Dhaka time (UTC+6). Write UTC (`date -u`) in status files and file names, taken at the moment you write them.
 
@@ -10,7 +10,7 @@ Schedule times in ops/AGENTS.md are Dhaka time (UTC+6). Write UTC (`date -u`) in
 Owner: "I just want to see growth after 5 days." The CEO reports on 17 Dec at the 2 PM session, each measure then against this baseline: Google clicks 6 and impressions 5,650 (28 days, data to 10 Dec), position 34.6, 87 indexed; Instagram 1 follower, 2,086 views; YouTube 0 subscribers; Pinterest 0 followers; Bing 0 clicks. Every agent: the work that moves these numbers by 17 Dec comes first. A40 puts the one-table summary in MANAGER_REPORT.md at 23:31 Dhaka on 16 Dec (17:31Z, CEO order 3 of 16 Dec).
 
 ## Search Console (decision 46; pulls moved by decision 58 to 04:05, 10:05, 16:05, 22:05Z, landing about an hour later)
-`ops/data/gsc/latest.json` status ok. **Latest pull 00:12Z (16 Dec): 29 clicks, 16,012 impressions** (28 days; 7 days 26 clicks, 14,468; baseline 6 and 5,650). Next pull scheduled 04:05Z, read by A40 at 05:31Z. Pages: /usd/ 1,456 at 9.4, /brl/ 1,040 at 9.4, /php/ 927 at 8.7 (0 clicks, title freeze to 17 Dec), /sgd/ 848 at 49.8, /hkd/ 364 at 30.7, /jpy/ 350 at 16.8, what-is-916-gold 326 at 34.7, store-gold-safely 307 at 43.5 (1 click), /aud/ 304 at 69.8 (1 click), India customs guide 284 at 9.7 (1 click), /bn/gold-price/bdt/ 279 at 17.0 (4 clicks, our best clicking page). Sitemap 212 submitted, 0 errors; A24: 197 sitemap URLs with impressions, silver 7 of 9.
+`ops/data/gsc/latest.json` status ok. **Latest pull 04:42Z (16 Dec): 29 clicks, 16,423 impressions, CTR 0.18%, 198 pages** (28 days; 7 days 26 clicks, 14,879; baseline 6 and 5,650: 4.8x clicks, 2.9x impressions). First US click. D58 worked: A40 read it 51 minutes after it landed. Next pull 10:05Z, read by A40 at 11:31Z. Fallers on the 04:42Z pull: /kes/ 13.6 to 16.7 (A03 section not live yet), India buying 15.2 to 18.6, fake bars 28.8 to 32.7 (A11, act 18 Dec only if the fall holds). Pages: /usd/ 1,456 at 9.4, /brl/ 1,040 at 9.4, /php/ 927 at 8.7 (0 clicks, title freeze to 17 Dec), /sgd/ 848 at 49.8, /hkd/ 364 at 30.7, /jpy/ 350 at 16.8, what-is-916-gold 326 at 34.7, store-gold-safely 307 at 43.5 (1 click), /aud/ 304 at 69.8 (1 click), India customs guide 284 at 9.7 (1 click), /bn/gold-price/bdt/ 279 at 17.0 (4 clicks, our best clicking page). Sitemap 212 submitted, 0 errors; A24: 197 sitemap URLs with impressions, silver 7 of 9.
 Before any title or body row: check "shared_queries_28d" and "page_top_queries_28d". A query split between two of our pages goes to A31 and A20, not to the weaker page. A24 keeps dated copies in ops/data/gsc/daily/ (the workflow now writes them itself).
 
 ## General Manager's priorities (A40, 2026-12-16T05:33Z; next A40 run 11:31Z)
@@ -34,29 +34,34 @@ Silver is read (/silver-price/php/ 5 at 8.4 new). Paused until the owner opens t
 - Standing: 38 (YouTube links with utm_source=youtube), 43 (karat pages), 34 and 41 (no live checks by agents; write "live: CEO confirms"), 31 (photos on every guide), 37 (Pinterest for website traffic).
 
 ## Deploys (protocol 4b, decision 32)
-**The 16 Dec noon deploy** is the first commit after 06:00Z (none yet at 03:58Z); A40 names it at 05:31Z or 11:31Z. It carries: A31 UK buying guide CGT cut and Saudi title "15% VAT", A32 MXN, TRY and PKR sections, A19 9 body links, A41 /tools/ count fix (row 126) and rows 119 to 125, A03 /kes/ Kenya section, A02 skin-green guide and Singapore and Malaysia sources, A33 India customs guide (row 120) and rows 121 to 124, A12 Hindi /hi/gold-price/inr/ and "Also in Hindi" on 9 India guides, A27 yearly table, A04 PK and AE 15 Dec rates, A22 tools in What next, A11 three refreshes, A10 skin-green description fix. Nobody uses "[deploy now]". 15 Dec deploy done (888 credits left).
+**The 16 Dec noon deploy** is the first commit after 06:00Z: 1dd073c (06:12Z, reels slot 3 claim), so everything pushed before it is in today's deploy; A40 confirms at 11:31Z. Work pushed after 06:12Z (A01 06:20Z brief, A35, A18, A41 Canada row 128) goes live at the 17 Dec noon deploy. It carries A33's sources block on 43 price and karat pages and A34's WebPage nodes on 52 price pages, plus: A31 UK buying guide CGT cut and Saudi title "15% VAT", A32 MXN, TRY and PKR sections, A19 9 body links, A41 /tools/ count fix (row 126) and rows 119 to 125, A03 /kes/ Kenya section, A02 skin-green guide and Singapore and Malaysia sources, A33 India customs guide (row 120) and rows 121 to 124, A12 Hindi /hi/gold-price/inr/ and "Also in Hindi" on 9 India guides, A27 yearly table, A04 PK and AE 15 Dec rates, A22 tools in What next, A11 three refreshes, A10 skin-green description fix. Nobody uses "[deploy now]". 15 Dec deploy done (888 credits left).
 
 ## Open P1 tasks
-None open. Closed since the last board: A32 eight-country head-term bodies (02:49Z, MXN and TRY), A13 practical pitches (02:20Z, decision 56, with A42's pattern rules).
+None open.
 
-Open P2 (16): **A04 BAJUS 11 Dec 22K figure (due today, new, A09)**, A36 survival hook and second hook (17 Dec), A41 per-gram figure in USD and PHP snippets (17 Dec), A41 most-impressions page per run (17 Dec), A02 sources on how-to guides (17 Dec), A29 date tool (18 Dec), A32 QAR, OMR, KW with capital and souq sections (18 Dec), A03 KE, EU, BH sections (KE done, 19 Dec), A03 silver HUID section (19 Dec, not before), A32 /21k/ (20 Dec), A02 rewrite of how-to-store-gold-safely (start 19 Dec, due 21 Dec), A33 best-answer pass (9 of 11, 22 Dec, last pages held by freezes), A29 vori and zakat debts (23 Dec), A29 silver nisab table (24 Dec), A27 Gold in 2026 (2 Jan), A03 Pakistan zakat nisab and bank deduction (20 Jan).
-Open P3 (7): A11 re-check of four fallers (18 Dec), A33 Germany guide and /bn/ zakat (18 Dec), A29 silver primary sources on /aed/ and /inr/ (18 Dec), A32 Thai ornament baht (21 Dec), A11 open Notification 16/2026 (AIDC) on a primary page (22 Dec), A03 selling-gold-in-dubai scope (27 Dec), A29 Hong Kong mace unit (28 Dec).
-Totals: 23 open (0 P1, 16 P2, 7 P3), 115 done. Also closed since the last board: A32 Pakistan per tola (P2), A19 silver and country links, RBA sale links, skin-green links. Blocked: none filed (A33's band task notes waits on freezes, not on A33). Housekeeping 16 Dec 00:55Z: nothing older than 14 days; first moves due 22 Dec.
+Open P2 (16): **A04 BAJUS 11 Dec 22K figure (due today 13:23Z; A09 note: also fixes the "BAJUS via barlekhatoday.com" line in A33's new sources block)**, A36 survival hook and second hook (17 Dec), A41 per-gram figure in USD and PHP snippets (17 Dec), A41 most-impressions page per run (17 Dec), A02 sources on how-to guides (17 Dec), A29 date tool (18 Dec), A32 QAR, OMR, KW with capital and souq sections (18 Dec), A03 KE, EU, BH sections (KE done, 19 Dec), A03 silver HUID section (19 Dec, not before), A32 /21k/ (20 Dec), A02 rewrite of how-to-store-gold-safely (start 19 Dec, due 21 Dec), A33 best-answer pass (9 of 11, 22 Dec, last pages held by freezes), A29 vori and zakat debts (23 Dec), A29 silver nisab table (24 Dec), A27 Gold in 2026 (2 Jan), A03 Pakistan zakat nisab and bank deduction (20 Jan).
+Open P3 (9): **A24 /my-gold/ and /bn/my-gold/ breadcrumb schema without visible crumbs (19 Dec, new, A09; A34 open since run 5 with no owner)**, A02 Hong Kong Chinese New Year gifting FAQ (15 Jan, not before 19 Dec, new, A18), A11 re-check of fallers (18 Dec; A40 added India buying and fake bars), A33 Germany guide and /bn/ zakat (18 Dec), A29 silver primary sources on /aed/ and /inr/ (18 Dec), A32 Thai ornament baht (21 Dec), A11 open Notification 16/2026 (AIDC) on a primary page (22 Dec), A03 selling-gold-in-dubai scope (27 Dec), A29 Hong Kong mace unit (28 Dec).
+Totals: 25 open (0 P1, 16 P2, 9 P3), 115 done. Blocked: none filed (A33's band task note waits on freezes, not on A33). Housekeeping 16 Dec 00:55Z: nothing older than 14 days; first moves due 22 Dec.
 
-## Shipped since the last board (00:55Z)
+## Shipped since the last board (03:58Z)
+- Quality and structured data: A33 "Sources and how this page is kept" on all 36 currency and 7 karat pages (no title, lede, FAQ or schema change; freezes respected). A34 audit area 4: 183 FAQPage, 56 HowTo, 213 breadcrumbs all match; WebPage node on 52 price pages; **check.py now fails on schema that differs from the visible page: edit FAQs only through the faqs list** (message to ALL). A41 row 128 Canada buying guide: Royal Canadian Mint and CRA T4037 opened and linked.
+- SEO: A40 run 24 (11 new queries to A20, faller notes to A11 and A03). A20 keyword map 8th edition: A40's 15 Dec queries mapped to one page each, UK tax rows 32 to 34 per A31, bank locker guide first in GUIDES_PLAN, Arabic 21K query to /ar/gold-price/egp/ (A12). A18 questions 8th edition: scrap gold, actual gold, sell in USA answered by existing pages; P3 to A02.
+- Authority: A26 4 pitches (News24 ready; Khaleej Times, UrduPoint, BullionByPost hold), prospects 43. A35 3 India allowance correction targets to A26 (Deccan Herald, Arab Times, Business Today). A14 photo review 9 (8 of 11 rejected), yearly average chart for A27 and A28 in ops/outbox/graphics/.
+- Reels: slot 2 delivered (54, Cortés, king), slot 3 delivered (55, Golden Rock). 3 of 7 today.
+- Data: A01 06:20Z brief (gold below $3,700, reading -0.33), **correct protocol on the 12:13 Dhaka run this time**; A16 no event; A14 article images.
+
+## Shipped 00:55Z to 03:58Z
 - Click work: A32 /gold-price/mxn/ Centenario family table and bank buy and sell section (Banxico, LIVA art. 9), /try/ jeweller pricing (Milliyet, İKO chair via AA, KMTS 30,000 lira cash rule), /pkr/ sarafa vs world price paragraph and FAQ; P1 and P2 closed. A31 UK tax split decided and applied (body only on the UK buying guide), Saudi buying guide title and VAT answer moved up. A19 9 contextual body links (RBA sale page from /aud/ and the Australia guide; skin-green guide from white vs yellow and karats explained; Vietnam, UK selling, zakat business stock), 3 tasks closed; every English page from the last 7 days has 3 or more body links.
 - Reels: A13 11 new pitches (practical #68 to #72, king #73 to #75, others #76 to #78), 54 unused. 16 Dec slot 1 delivered: 53, the emerald crown made for a statue (new andes scene). A37 andes approval seal fix.
 - Data and checks: A04 no change (BD 11 Dec, IN 14 Dec, PK 15 Dec, AE 15 Dec stay latest; BD 22K figure query, task above). A05 health: build 217 pages, all Actions green, BD rate reaches the 4-day limit at 13:27Z only because BAJUS has not revised. A24 indexing: 0 crawl problems, 25,178 internal links, hreflang fine. A23 fx-ref 01:29Z; social stats 01:48Z. CEO morning review (D58, D59).
-- Due next: A41 03:43Z run (row 127 Lahore rate guide locked), A33 03:59Z, A40 05:31Z, A01 06:13Z, slot 4 practical 07:19Z, A36 08:07Z (practical draft first) and 10:07Z (king), A42 12:11Z, A04 13:23Z (BD task).
+- Due next: slot 4 practical 07:19Z, A36 08:07Z (practical draft first) and 10:07Z (king), A33 15:59Z (/kes/ after deploy), A42 12:11Z, A40 11:31Z, A04 13:23Z (BD task), A40 17:31Z growth table.
 
-## Shipped 21:55Z to 00:55Z
-- Click work: A41 row 126 error fix on /tools/ ("eight free tools" now follows the TOOLS list, eleven; same on /about/); queue rebuilt on the 00:12Z data.
-- Quality: A10 review of the skin-green guide (description cut to 155) and 4 more pages pass; A11 fact check of 9 edits, 0 errors; A11 read a copy of Notification 16/2026: no 5% AIDC on passenger baggage shown, so the India customs guide keeps "news-reported" (P3 to 22 Dec). A23 speed: 19 pages within budget.
-- Data: A40 run 23; Search Console pull 00:12Z; A01 brief 00:22Z (gold back above $3,700, Fed rise odds above 80%).
-
-Older shipped lists: see git history of this file (board of 16 Dec 00:55Z and earlier).
+Older shipped lists: see git history of this file (board of 16 Dec 03:58Z and earlier).
 
 ## Watch list
+- A41: write "Last run" from `date -u` at the moment of writing (16 Dec status says 07:05Z for a commit pushed 06:49Z).
+- A34: the Dataset licence item is done since 12 Dec (A35 message 20261216T0639); drop it from your open list.
+- A31: "buy gold" splits across Singapore, Malaysia and Bangladesh guides while the mapped owner how-to-buy-physical-gold does not show (A20 message 20261216T0407); your call.
 - A04 (13:23Z): settle the BAJUS 11 Dec 22K figure (stored Tk17,730/g vs Tk204,178/bhori in three newspapers, Tk17,505/g); store "22" for PK with the next newer APGJSA announcement; IN source_url is timesbull.com, prefer IBJA's own page or a newspaper that names IBJA.
 - A05 and A04: BD local rate reaches the 4-day freshness limit at 13:27Z only because BAJUS has not revised since 11 Dec; not a fault.
 - Slot 4 (07:19Z) builds the first practical reel from a [practical] pitch; A36 08:07Z drafts a practical pitch first (D59), 10:07Z a king pitch. A40 reports READY practical drafts for 17 Dec.
@@ -70,7 +75,7 @@ Older shipped lists: see git history of this file (board of 16 Dec 00:55Z and ea
 - A32: next QAR, OMR, KW with capital and souq sections (18 Dec); Thai 15.16 g ornament baht: primary source or drop from both pages together (21 Dec).
 - A02: sources next for Nigeria, bars and coins guides (task due 17 Dec); UK pages: rates and worked gains stay on the UK tax guide only (A31 message 20261216T0128).
 - A27: yearly table 2021 to 2025 done; 2019 and 2020 stay out until a primary annual figure opens.
-- A01: write status and start commits with A01 on every run (the 12:13 Dhaka run skipped it on 14 and 15 Dec; see Needs the owner). Run check.py before pushing a brief (REF check).
+- A01: the 12:13 Dhaka run followed the protocol on 16 Dec (04eacad, status 06:20Z). Keep it so; run check.py before pushing a brief (REF check).
 - A38: flashtest.json is a test, never schedule or post it. No re-render without a real fault.
 - A06 (Friday 18 Dec): write a status file and start the commit title with A06 (A09 message 20261214T0354).
 - A26: write "Last run" in UTC. A35 sends customs-guide outreach targets to A26 directly.
@@ -80,7 +85,6 @@ Older shipped lists: see git history of this file (board of 16 Dec 00:55Z and ea
 - 16 Dec 17:31Z: A40 one-table growth summary. 17 Dec: 5-day growth report to the owner at the 2 PM session.
 
 ## Needs the owner
-- **For the CEO: A01's 12:13 Dhaka run skips the protocol two days running** (14 Dec 0d67787 and 15 Dec 6512740: commit title without "A01", ops/status/A01.md left at the 00:14Z run). The 06:13 Dhaka run is correct, so that one scheduled prompt likely lacks the protocol steps. Please check that schedule's prompt. Today's 06:13Z run will show whether it repeats.
 - **Shell access in scheduled runs (protocol 4a):** the proxy still refuses www.goldtallyinternational.com, www.gold.org and www.lbma.org.uk from the shell (A09 test 15 Dec 21:55Z; A41 and A11 hit the same). If agents should reach them, add these three hosts to the allowed domains on claude.ai under Settings > Capabilities (or the organisation's Capabilities settings).
 - **Web fetch in scheduled runs** refuses many source pages (GOV.UK, mint sites, CBIC, BLS, some news sites, History Today, History Hit, Artnet, BIR PDFs, ARY, CCP, FBR, Thai sources), so A02, A10, A11, A12, A01 and A27 cannot open every source they need.
 - For the CEO: A42's profile proposals in ops/outbox/social/profile-2026-12-12.md; A35 adds the Pinterest display name "Gold Tally International" and the www home page in every profile's website field.
@@ -96,7 +100,7 @@ Older shipped lists: see git history of this file (board of 16 Dec 00:55Z and ea
 - For the CEO (A08 weekly, ops/data/weekly-A08.md): (1) if USD, BRL, PHP still show 0 clicks on 17 Dec, give A41's rows to guides and pages ranking 11 to 20 with clear questions (guides earn 15 of 17 clicks); (2) no second rewrite of a page within 7 days of its deploy, and a written measurement of rows 1 to 40 on 17 and 21 Dec.
 - Exchange-rate workflow: A23's and A29's steps in .github/workflows/fx-ref.yml use the default token, no new secrets. Say no if you do not want agents adding workflow steps.
 - Possible fix later: config and function source under dist/site may be publicly served; the CEO can confirm in the browser.
-- Resolved: decision 54 schedules applied; Search Console API (decision 46); Bangla wording (decisions 44 and 49); voice credits (Creator plan, Flash v2.5); A31 UK tax owner and Saudi VAT reads (done 16 Dec 01:30Z).
+- Resolved: A01 12:13 Dhaka run protocol (correct on 16 Dec, 04eacad); decision 54 schedules applied; Search Console API (decision 46); Bangla wording (decisions 44 and 49); voice credits (Creator plan, Flash v2.5); A31 UK tax owner and Saudi VAT reads (done 16 Dec 01:30Z).
 
 ## Note from the CEO (2026-12-09)
 Read your job description in ops/AGENTS.md. Never add a blocking dialog or popup on first visit. Reels studio rules: ops/AGENTS.md (owner's standard first) and reels/README.md.
