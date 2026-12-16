@@ -56,11 +56,11 @@ def board_for(url, title):
     # Bars, coins and owning physical bullion get their own board (CEO decision 45, mapped by A42 13 Dec).
     if any(k in u for k in ("gold-bar", "gold-coin", "coins-and-bars", "physical-gold", "store-gold", "insure-gold", "silver-vs-gold", "bullion", "krugerrand")):
         return "gold-coins-and-bars"
-    if any(k in u for k in ("karat", "916", "hallmark", "real", "fake", "plated", "white-gold", "18k", "14k", "10k", "21k", "22k", "jewellery", "chain", "magnet", "assay", "clean")):
+    if any(k in u for k in ("karat", "916", "hallmark", "real", "fake", "plated", "white-gold", "18k", "14k", "10k", "21k", "22k", "jewellery", "chain", "magnet", "assay", "clean", "skin")):   # "skin": skin-green guide (A42, 16 Dec)
         return "gold-jewellery-guide"
     if any(k in u for k in ("invest", "etf", "ira", "bond", "savings", "diversify", "inflation", "spot", "premium", "moves", "track", "alert", "fed")):
         return "gold-basics"
-    if any(k in u for k in ("facts", "history", "units", "tola", "troy", "ounce")):
+    if any(k in u for k in ("facts", "history", "units", "tola", "troy", "ounce", "reserve-bank")):   # central bank stories (A42, 16 Dec)
         return "gold-facts"
     return "gold-buying-guide"
 

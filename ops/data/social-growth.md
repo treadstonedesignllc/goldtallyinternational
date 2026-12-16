@@ -12,12 +12,14 @@ Data: ops/data/social/ (Postiz, 06:47 and 17:41 Dhaka), ops/data/posted-reels.js
 | E4 | 2026-12-12 | Price and calculator pins use only bar, coin and bullion photos (were random guide photos, e.g. a rose on the New Zealand price pin) | Pin click-through | pending |
 | E5 | 2026-12-13 | E1 extended to 32 to 38: YouTube titles lead with the person, object or number ("He started the California Gold Rush and never got rich"); topic tags only, #didyouknow and #goldfacts dropped | Same as E1, 32 to 38 vs 25 to 30 | judged 15 Dec (02:23Z, 17 to 59 h old): median IG views 130 for 32 to 38 vs 15 for 25 to 30 (8x); median YT 19 vs 10. Kept as the default. Caveat: account reach also grew about 3x over the same days, so part of the lift is timing, not packaging |
 | E6 | 2026-12-13 | New board "Gold Coins and Bars" (10 bar, coin, storage and insurance guides) second in the rotation; pin links carry utm_campaign=pins-<board> and utm_content=design-<a/b/c> | Outbound clicks and site visits per board and per design | pending: first pins 14 Dec |
-| E7 | 2026-12-14 | 39 to 45: titles lead with the number or place ("A third of all gold ever mined came from one place", "2,600 years ago, people already had gold dental bridges"); #didyouknow and #goldfacts dropped from every reel | YT and IG views at 24 h vs 32 to 38 | interim 15 Dec: 39 to 42 at 2 to 11 h: 0 to 11 views per channel, weak start; 43 to 45 not measured. Judge 16 Dec |
+| E7 | 2026-12-14 | 39 to 45: titles lead with the number or place ("A third of all gold ever mined came from one place", "2,600 years ago, people already had gold dental bridges"); #didyouknow and #goldfacts dropped from every reel | YT and IG views at 24 h vs 32 to 38 | judged 16 Dec (10:51Z, 26 to 44 h old): lost. Median YT 12 views (32 to 38 at a similar age: 19), median IG 8 (32 to 38: 130). Number or place first did not beat the person first. Caveat: Instagram cut reach for every new reel from 40 on, so the IG half is confounded. Dropped as a title rule; person or object + action stays the default |
 | E8 | 2026-12-14 | Pin titles for 2 pages renamed to search words (gold facts page: "troy ounce and tola in grams, karats, density, melting point"; Dubai vs home tool: "Dubai gold price vs India, Pakistan, UK and US") | Impressions per pin | pending: next pins of these pages |
 | E9 | 2026-12-15 | King pattern (CEO decision 52): 2 of 7 reels a day marked "pattern": "king" | YT views at 24 h, king vs the other 5, 15 to 18 Dec | moved: the first king reels (47 Brennus, 50 Raleigh) post 16 Dec 00:00 and 09:00 Dhaka, so compare 16 to 19 Dec |
 
-| E10 | 2026-12-15 | 46 to 52: survival or claim-first YouTube titles ("He threw his sword on the scale, so Rome owed more gold", "Museum staff hid over 20,000 ancient treasures for 25 years"), hook as caption line 1 on 50 to 52, topic tags only | YT and IG views at 24 h vs 39 to 45 | pending: post 15 Dec 21:00 to 16 Dec 15:00 |
+| E10 | 2026-12-15 | 46 to 52: survival or claim-first YouTube titles ("He threw his sword on the scale, so Rome owed more gold", "Museum staff hid over 20,000 ancient treasures for 25 years"), hook as caption line 1 on 50 to 52, topic tags only | YT and IG views at 24 h vs 39 to 45 | interim 16 Dec (0 to 21 h): YT 46 23, 47 5, 48 6, 49 38, 50 4, 51 2, 52 0; IG 1 to 18 each. 49 "World Cup winners never keep the gold trophy" is the best new Short of the week so far. Judge 17 Dec |
 | E11 | 2026-12-15 | Pin titles for the white gold vs yellow gold and plated vs filled vs vermeil guides rewritten as the questions people search (reel 35 shows jewellery questions travel) | Impressions and outbound clicks per pin, vs other jewellery pins | pending: next pins of these pages |
+| E12 | 2026-12-16 | pins.py board_for(): "skin" pages to the jewellery board (skin-green guide went to the buying board), "reserve-bank" to gold facts | Impressions and outbound clicks per pin on the jewellery board | pending: Pinterest still reports 0 impressions |
+| E13 | 2026-12-16 | 53 to 59: claim-first YouTube titles on 6 of 7 ("This gold crown holds 400 emeralds and was made for a statue", "Cortés told his men to take the gold. Hundreds never made it out", "The red line on a pregnancy test is often real gold"), hook as caption line 1 on 55, #gold first on 56 | YT and IG views at 24 h vs 46 to 52 | pending: post 16 Dec 21:00 to 17 Dec 15:00 |
 
 ## 2026-12-12 (first run, 12:10Z)
 **Numbers (Postiz, 11:41Z; one snapshot, so no day-on-day comparison yet)**
@@ -147,6 +149,48 @@ Bottom on both: 25, 26, 27 (abstract science and trade), 40 and 42 (too young). 
 
 **Next**: 16 Dec: rank 39 to 52, judge E7, first king reels (E9) at 24 h, watch 35 and 38 for saves and subscribers.
 
+## 2026-12-16 (12:11Z)
+**Numbers (Postiz 16 Dec 10:51Z, landed before this run for the first time: decision 58 works. Compared with 15 Dec 13:05Z and the 12 Dec start)**
+| | 12 Dec 11:41Z | 15 Dec 13:05Z | 16 Dec 10:51Z | vs yesterday |
+|---|---|---|---|---|
+| IG views, 7 days | 2,086 | 3,979 | 4,097 | +118 (+3%) |
+| IG reach, 7 days | 1,790 | 3,506 | 3,609 | +103 |
+| IG reach, last day | 642 | 1,242 | 103 | down 92% |
+| IG likes / saves / shares | 16 / 1 / 0 | 21 / 1 / 1 | 22 / 1 / 1 | +1 like |
+| YT views, all Shorts (per reel sum) | 0 | 2,378 | 2,542 | +164 |
+| YT minutes watched, 7 days | 0 | 58 | 120 | +62 |
+| YT average view %, last day | 0 | 37.6% | 27.5% | down 10 points |
+| YT subscribers | 0 | 0 | 0 | none yet |
+| Pinterest | 0 | 0 | 0 impressions, 0 clicks, 46 pins | 4th day at 0 |
+| TikTok | none | none | 1 video (reel 30), 0 views, 0 followers | first day |
+- 7 days: Instagram views almost doubled from 12 Dec (2,086 to 4,097), all of it from reels 32 to 36 on 13 and 14 Dec. Since 15 Dec the account is flat.
+
+**Ranking per platform, reels 25 to 52 (decision 57; 28 reels, 0 to 93 h old)**
+| # | YouTube | Views | | Instagram | Views | Likes / saves / shares | | TikTok |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 30 King who paid a room full of gold | 1,152 | | 35 White gold is not really white | 986 | 3 / 1 / 1 | | 30: 0 views (first TikTok, 15:48 Dhaka) |
+| 2 | 38 Bacteria make solid gold to stay alive | 1,023 | | 36 Fool's gold can hide real gold | 180 | 0 | | |
+| 3 | 35 White gold is not really white | 60 | | 34 California Gold Rush, never got rich | 174 | 0 | | |
+| 4 | 49 World Cup winners never keep the gold trophy | 38 (in 11 h) | | 32 Hallmark word from a London hall | 131 | 1 / 0 / 0 | | |
+| 5 | 28 Oldest treasure / 42 Metal detectorist 5 kg | 33 each | | 39 Nobody has sat on this gold stool | 122 | 1 / 0 / 0 | | |
+- Saves and shares: still only reel 35 (1 and 1). No reel since 14 Dec has a save, share or comment on any channel.
+- YouTube average view percentage per reel is not in the data, so it cannot be ranked; channel level is 27.5% on the last day.
+- Pins and boards: every pin and every reel pin shows 0 impressions, 0 saves, 0 outbound clicks, so there is nothing to rank (46 pins since 12 Dec).
+
+**What worked, what did not, why I think so**
+- Instagram stopped showing our new reels. Reels 32 to 39 (13 and 14 Dec) got 112 to 986 views each; every reel from 40 (15 Dec 00:00) on has 1 to 18, even 40 to 45 at 26 to 41 hours. Account reach a day fell from 1,187 to about 100. Nothing in packaging changed at 40 (32 to 38 already had topic tags), and post_reels.py had no Instagram change before 16 Dec. My read, from how Instagram tests reels: a 1-follower account posting 7 reels a day gets a small test audience per reel; those tests earn almost no likes, saves or follows, so Instagram stops pushing the account. The one reel people saved (35) lifted reach for a day, then it fell back. This is a judgement, not proof. Proposal to the CEO below.
+- YouTube: no third breakout since 38. 49 "World Cup winners never keep the gold trophy" (a famous object + a surprising rule) reached 38 views in 11 hours, the best new start this week. Viewers leave earlier: 27.5% average view on the last day vs 37.6%.
+- E7 judged: number or place first titles lost (median YT 12, IG 8). E10 and the first king reels (47 Brennus 5 / 18, 50 Raleigh 4 / 1) are still too young; judge 17 Dec.
+- Pinterest: 0 impressions on day 4 is normal for a new account with no followers, but it also means we cannot test titles yet. Holding cadence (decision 53, to 18 Dec).
+
+**Done this run**
+- 53 to 59 packaging, pushed 12:13Z before the 18:41 posting run (E13): new titles on 53, 54, 55, 56, 58, 59; 57 kept (king shape, E9); hook line added as caption line 1 on 55; #gold moved first on 56; #didyouknow and #goldfacts replaced with topic tags on 55 and 59. Facts, scenes and sources untouched; check.py ok on all six.
+- tools/pins.py (E12): the new skin-green guide now maps to the jewellery board (it would have gone to the buying board), the Reserve Bank of Australia story to gold facts. Preview 6 and the skin-green pin in all 3 designs checked by eye.
+- social-insights.md: 16 Dec numbers, the Instagram reach drop, E7 result, "famous object + surprising rule" note from 49.
+- Task to A13 (5 more [practical] pitches tied to live jewellery guides), message to A36 (watch time fell to 27.5%). TikTok profile proposal in ops/outbox/social/profile-2026-12-16.md.
+
+**Next**: 17 Dec: judge E10 and the king reels at 24 h; first TikTok views; check whether Instagram reach recovers; rank 53 to 59.
+
 ## Needs the CEO
 - 2026-12-12: Pinterest is not in ops/data/social/latest.json and the per-reel "reels" block is empty. Please check that tools/social_stats.py collects Pinterest (impressions, saves, outbound clicks per pin) and per-post reel stats from Postiz; without them nothing can be ranked.
 - 2026-12-12: Instagram metrics come back with "days": 1 (one day of data), so the 7-day sums are really one day. Daily rows in history.csv per day (not per run) would let me compare day on day.
@@ -164,3 +208,6 @@ Bottom on both: 25, 26, 27 (abstract science and trade), 40 and 42 (too young). 
 - 2026-12-15: first YouTube channel analytics arrived (58 min, 37.6% average view); thank you, closed. Per-video average view percentage would let me tell which reels hold viewers; if Postiz offers it per post, please add it to tools/social_stats.py.
 - 2026-12-15: owner action, same as 14 Dec and now stronger: pin reel 35 (white gold, 986 views, our only save and share) as the first pinned post on Instagram, and feature Short 38 beside Short 30 on YouTube (ops/outbox/social/profile-2026-12-15.md).
 - 2026-12-15: after 18 Dec (decision 53), I propose pinning the jewellery question guides first (white gold vs yellow gold, plated vs filled vs vermeil, magnet test, how to tell if gold is real), since reel 35 shows these questions travel. Order change in pins.py, yours to approve.
+- 2026-12-16: Instagram reach for every new reel collapsed from 15 Dec (reels 40 to 52: 1 to 18 views each, vs 112 to 986 for 32 to 39; account reach a day about 100, was 1,187). I think 7 reels a day on a 1-follower account spreads Instagram's test audience too thin. Proposed test (schedule change, owner's decision, so yours to put to the owner): for 5 days, post only 2 or 3 reels a day to Instagram (the practical slot 4 and the 2 reels A42 marks as Instagram-first), keep 7 a day on YouTube, TikTok and Pinterest, then compare IG views per reel and account reach with 15 and 16 Dec.
+- 2026-12-16: YouTube per-video average view percentage and Pinterest per-pin outbound clicks would let me rank what holds viewers and what sends visitors; Postiz returns neither yet (pin stats are all 0). If Postiz offers them, please add them to tools/social_stats.py.
+- 2026-12-16: owner action, still open: pin reel 35 first on Instagram and feature 30 and 38 on YouTube (profile-2026-12-15.md); on TikTok pin 30, 38 and 35 once all three are posted there (profile-2026-12-16.md).
