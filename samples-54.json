@@ -1,0 +1,27 @@
+{
+  "id": "sample-54",
+  "series": "tally",
+  "title": "The conquistador who told his men to take the gold",
+  "caption": "Hernán Cortés once told his soldiers to take all the gold they wanted.\n\nOn the night of 30 June 1520, Cortés and his army fled Tenochtitlan, the Aztec capital built in a lake, in the rain, along causeways whose bridges had been raised. They carried a bridge of their own. Bernal Díaz, who was there, wrote that more than 700,000 pesos in gold could not be carried away, so Cortés gave it to any soldier who wanted it. Many loaded themselves with it.\n\nMore than 600 Spanish soldiers were killed that night, many weighed down by the gold they carried, and several thousand of their Tlaxcalan allies were probably lost too.\n\nDíaz took only four small green stones. He survived, and their price paid for his food and the healing of his wounds.\n\nFollow for a new gold story every day.",
+  "hashtags": [
+    "#gold",
+    "#history",
+    "#aztec",
+    "#mexico",
+    "#conquistadors"
+  ],
+  "link": "https://www.goldtallyinternational.com/?utm_source=instagram&utm_medium=social&utm_campaign=tally-cortes-take-the-gold",
+  "slot_utc": null,
+  "sources": [
+    "Bernal Díaz del Castillo, True History of the Conquest of New Spain, ch. 128, via American Historical Association (opened 2026-12-16): 'over seven hundred thousand pesos in gold'; Cortés: 'I now give it up to any of the soldiers who care to take it'; 'many of the soldiers of Narváez and some of our people loaded themselves with it'; 'somewhat dark and cloudy and rainy'; 'the bridges had been raised'; a portable bridge 'so that we could carry it with us'; Díaz took four 'chalchihuites' (green stones): 'the price of them served me well in healing my wounds and getting me food'. https://www.historians.org/resource/la-noche-triste-the-night-of-sorrows/",
+    "PBS, Conquistadors: The Fall of the Aztecs (opened 2026-12-16): 'More than 600 Spanish conquistadors were killed (some estimates ran to over 1,000), many no doubt weighed down by the gold they were carrying'; 'several thousand Tlaxcalans were probably lost, too.' https://www.pbs.org/conquistadors/cortes/cortes_g00.html",
+    "HISTORY, This Day in History, 30 June 1520 (opened 2026-12-16): 'On June 30, under pressure and lacking food, Cortés and his men fled the capital at night.' https://www.history.com/this-day-in-history/spanish-retreat-from-aztec-capital"
+  ],
+  "sfx_events": 41,
+  "video": "samples-54.mp4",
+  "cover": "samples-54-cover.jpg",
+  "duration": 46.81,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
