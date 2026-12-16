@@ -32,11 +32,11 @@ def _sa_faq_price():
     return base + f" At the spot price of {when}, a gram of 21K gold was worth {money_ref(ref_karat_g(21), 'SAR')} and a gram of 24K gold {money_ref(ref_karat_g(24), 'SAR')}."
 
 
-guide("how-to-buy-gold-in-saudi-arabia", "Buying Gold in Saudi Arabia: 21K Rate, 15% VAT and Marks", "Buying gold in Saudi Arabia",
-      "Buying gold in Saudi Arabia: 21K rate per gram in riyals, 15% VAT on jewellery, VAT free 99% bars and coins, official marks and the ID rules for selling.",
-      "karat", 9, live("SAR", "Saudi Arabia") + EX + f'''
+guide("how-to-buy-gold-in-saudi-arabia", "Buying Gold in Saudi Arabia: 15% VAT, 21K Jewellery, Marks", "Buying gold in Saudi Arabia",
+      "Buying gold in Saudi Arabia: 15% VAT on jewellery, zero rated 99% bars and coins under ZATCA rules, how 21K is priced, official marks and the invoice.",
+      "karat", 9, live("SAR", "Saudi Arabia") + f'''
 <p><strong>In Saudi Arabia, gold jewellery, most of it 21K, is sold by weight at the day's rate plus a making charge, and VAT at 15% is added. Investment bars and coins of at least 99% purity that are tradable on the international bullion market can be zero rated under ZATCA's rules.</strong> Buy pieces that carry an official purity mark, get the making charge as a separate figure, and keep the electronic tax invoice.</p>
-{_sa_dated()}
+''' + EX + f'''{_sa_dated()}
 
 <h2>Step by step</h2>
 <ol>{"".join(f"<li><strong>{a}.</strong> {b}</li>" for a, b in _sa_steps)}</ol>

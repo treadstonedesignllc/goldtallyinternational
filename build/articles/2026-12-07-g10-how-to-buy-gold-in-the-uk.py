@@ -57,7 +57,7 @@ guide("how-to-buy-gold-in-the-uk", "How to Buy Gold in the UK: VAT Free Bars, CG
 </ul>
 <p>Gold that does not meet the definition, including jewellery and most collectable items, is subject to VAT. Check the current notices on GOV.UK before relying on them.</p>
 
-<h2>Capital gains tax: coins and bars</h2>
+<h2>Which coins and bars are free of VAT and capital gains tax</h2>
 {tbl(["Item", "VAT on purchase", "CGT on gains for UK residents"], [
     ["Britannia (gold)", "Exempt as investment gold", "Exempt: UK legal tender"],
     ["Sovereign and half sovereign minted from 1837", "Exempt as investment gold", "Exempt: UK legal tender"],
@@ -66,7 +66,7 @@ guide("how-to-buy-gold-in-the-uk", "How to Buy Gold in the UK: VAT Free Bars, CG
     ["Gold bars of 995 fineness or more", "Exempt as investment gold", "Taxable above the annual exempt amount"],
     ["Gold jewellery", "VAT charged", "Depends on the item and value; check HMRC guidance"],
 ], "UK tax treatment of common gold purchases")}
-<p>The Royal Mint gives the capital gains tax rates as 18% for basic rate taxpayers and 24% for higher rate taxpayers, following the October 2024 Budget, on gains above the annual exempt amount of £3,000. HMRC's Capital Gains Manual treats sovereigns minted in 1837 and later and Britannias as sterling currency, which is why gains on them are exempt; foreign legal tender coins such as Krugerrands are chargeable assets. Rates and allowances change, so confirm them with HMRC or a tax adviser. Our guide to <a href="/guides/how-to-pay-tax-on-selling-gold-in-the-uk/">tax on selling gold in the UK</a> shows how to work out the gain and report it. Our <a href="/guides/how-to-buy-gold-coins/">bullion coins guide</a> compares the gold content of each coin.</p>
+<p>HMRC's Capital Gains Manual treats sovereigns minted in 1837 and later and Britannias as sterling currency, which is why gains on them are exempt; foreign legal tender coins such as Krugerrands, and gold bars, are chargeable assets. The rates, the annual exempt amount, the personal possessions rules for jewellery and worked examples are in our guide <a href="/guides/how-to-pay-tax-on-selling-gold-in-the-uk/">Is gold tax free in the UK? Capital gains tax on gold</a>. Our <a href="/guides/how-to-buy-gold-coins/">bullion coins guide</a> compares the gold content of each coin.</p>
 
 <h2>Hallmarks on UK gold jewellery</h2>
 <p>Under the Hallmarking Act 1973, gold articles weighing 1 g or more must be hallmarked before they are sold as gold; articles under 1 g are exempt. A UK hallmark has three compulsory marks: the sponsor's mark, the metal and fineness mark, and the assay office mark. The date letter is now optional. There are four assay offices: London, Birmingham, Sheffield and Edinburgh.</p>

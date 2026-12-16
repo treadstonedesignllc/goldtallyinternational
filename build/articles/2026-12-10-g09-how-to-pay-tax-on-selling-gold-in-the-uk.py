@@ -121,6 +121,7 @@ guide("how-to-pay-tax-on-selling-gold-in-the-uk", "Is Gold Tax Free in the UK? C
       keyfigs=[("Annual exempt amount", "£3,000"), ("CGT rates", "18% and 24%"), ("Chattels limit", "£6,000")],
       howto=_uk_steps, date="2026-12-10", updated="2026-12-14", cat="howto",
       sources=[("GOV.UK: Capital Gains Tax rates and allowances", "https://www.gov.uk/guidance/capital-gains-tax-rates-and-allowances"),
+               ("HMRC: Gold acquisitions, imports, investments and VAT (VAT Notice 701/21), definition of investment gold", "https://www.gov.uk/guidance/gold-acquisitions-imports-investments-and-vat-notice-70121"),
                ("HMRC Capital Gains Manual: CG78305, foreign currency", "https://www.gov.uk/hmrc-internal-manuals/capital-gains-manual/cg78305"),
                ("GOV.UK: Capital Gains Tax on personal possessions", "https://www.gov.uk/capital-gains-tax-personal-possessions"),
                ("GOV.UK: Personal possessions, work out your gain", "https://www.gov.uk/capital-gains-tax-personal-possessions/work-out-your-gain"),
