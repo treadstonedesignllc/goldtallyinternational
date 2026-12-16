@@ -1,41 +1,41 @@
 {
-  "updated": "2026-12-16T00:22:00Z",
-  "price_note": "Spot gold was $3,702.80 an ounce at 22:53 GMT on Tuesday 15 December, up $37.90 or 1.03% on the day, Kitco reported, and was around $3,700 in early Asian trade on Wednesday 16 December, FXStreet reported.",
+  "updated": "2026-12-16T06:20:00Z",
+  "price_note": "Spot gold was $3,684.66 an ounce at 03:45 GMT on Wednesday 16 December, below $3,700 after Tuesday's 1.03% rise to $3,702.80, FXStreet and Kitco reported.",
   "fundamental": {
     "score": -0.33,
     "confidence": "Medium"
   },
-  "headline": "Gold back above $3,700 as US stocks and oil fall, while odds of a January Fed rise stay above 80%",
-  "summary": "Spot gold rose 1.03% to $3,702.80 an ounce on Tuesday as oil fell to four-month lows and US stocks dropped, with the S&P 500 at its lowest close since April, Kitco and Reuters reported. Markets still see a greater than 80% chance of another Fed rate rise in January after core US producer prices rose 0.4% in November, double forecasts, and St. Louis Fed President Alberto Musalem said rates need to keep rising through the spring. The dollar index eased to around 105.75 and the 10-year Treasury yield to around 4.839%, but the dollar remains near a 21-month high. Central bank buying, attacks on ships in the Strait of Hormuz and demand for safe assets during the stock sell-off work against the weight of higher rates, a strong dollar and November gold ETF outflows. Bearish weight is 7 and bullish weight 5 out of 12, a reading of -0.33 with medium confidence.",
+  "headline": "Gold slips below $3,700 as the dollar holds near a 21-month high before US retail sales",
+  "summary": "Spot gold was $3,684.66 an ounce in Asian trade on Wednesday, giving back part of Tuesday's 1% rise as the dollar returned to 21-month highs, FXStreet reported. Traders price an 81% chance of another Fed rate rise in January, and New York Fed President John Williams said higher borrowing costs would likely be needed next year, Reuters reported, while the Bank of England, the ECB and the Bank of Japan are widely expected to raise rates this week. Central bank buying, Iran's order to neutralize the US blockade of its ports and stock market selling in the US and Asia work against higher rates, a strong dollar and November gold ETF outflows. Bearish weight is 7 and bullish weight 5 out of 12, a reading of -0.33 with medium confidence, unchanged from the last brief.",
   "factors": [
     {
       "name": "US interest rates",
       "direction": "bearish",
       "weight": 3,
-      "detail": "The Fed raised its rate range to 4.00% to 4.25% last week, and markets see a greater than 80% chance of another quarter-point rise at the January meeting, Kitco reported on 15 December. St. Louis Fed President Alberto Musalem said on Monday that rates need to keep rising through the spring, FXStreet reported. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
+      "detail": "The Fed raised rates last week and projected at least two more rises in 2027, and traders price an 81% chance of another rise in January, according to CME FedWatch, Reuters reported on 16 December. New York Fed President John Williams said higher borrowing costs would likely be needed next year. Core US producer prices rose 0.4% in November against the 0.2% expected, Kitco reported. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
       "source": {
-        "title": "Kitco: Gold reclaims $3,700, silver gains nearly 2% as falling oil prices offset persistent inflation concerns",
-        "url": "https://www.kitco.com/news/article/2026-12-15/gold-reclaims-3700-silver-gains-nearly-2-falling-oil-prices-offset"
+        "title": "AOL (Reuters): Asian stocks struggle as US rate rise worries weigh",
+        "url": "https://www.aol.com/articles/asian-stocks-fall-sharply-worries-020653000.html"
       }
     },
     {
       "name": "US dollar and Treasury yields",
       "direction": "bearish",
       "weight": 2,
-      "detail": "The dollar index eased to around 105.75 and the 10-year Treasury yield fell to around 4.839% on 15 December, Kitco reported, as the stock sell-off drew money into Treasuries, Reuters reported. The dollar index is still up nearly 1.5% over five days, Yahoo Finance reported, and near a 21-month high. A strong dollar makes gold more expensive for buyers paying in other currencies.",
+      "detail": "The dollar index was steady at 105.80 in Asian trade on 16 December, near its highest level since early March 2025, Reuters reported, and the 10-year Treasury yield was around 4.83%, Bloomberg reported. A strong dollar makes gold more expensive for buyers paying in other currencies.",
       "source": {
-        "title": "Kitco: Gold reclaims $3,700, silver gains nearly 2% as falling oil prices offset persistent inflation concerns",
-        "url": "https://www.kitco.com/news/article/2026-12-15/gold-reclaims-3700-silver-gains-nearly-2-falling-oil-prices-offset"
+        "title": "AOL (Reuters): Asian stocks struggle as US rate rise worries weigh",
+        "url": "https://www.aol.com/articles/asian-stocks-fall-sharply-worries-020653000.html"
       }
     },
     {
-      "name": "US inflation",
+      "name": "Rate rises abroad",
       "direction": "bearish",
       "weight": 1,
-      "detail": "Core US producer prices rose 0.4% in November, against the 0.2% economists expected, Kitco reported. Firm core inflation supports the case for further Fed rate rises, while oil at four-month lows eases some of the pressure.",
+      "detail": "The Bank of England, the European Central Bank and the Bank of Japan are widely expected to raise interest rates this week, Reuters and Bloomberg reported. Higher rates in other major economies add to the global rise in the cost of holding gold.",
       "source": {
-        "title": "Kitco: Gold reclaims $3,700, silver gains nearly 2% as falling oil prices offset persistent inflation concerns",
-        "url": "https://www.kitco.com/news/article/2026-12-15/gold-reclaims-3700-silver-gains-nearly-2-falling-oil-prices-offset"
+        "title": "swissinfo.ch (Bloomberg): Asian Stocks to Fall on Rate Worries, Bitcoin Dips: Markets Wrap",
+        "url": "https://www.swissinfo.ch/eng/asian-stocks-to-fall-on-rate-worries,-bitcoin-dips:-markets-wrap/92549032"
       }
     },
     {
@@ -62,24 +62,56 @@
       "name": "Iran and the Strait of Hormuz",
       "direction": "bullish",
       "weight": 2,
-      "detail": "The UK Maritime Trade Operations centre confirmed four attacks on ships in the Strait of Hormuz on Monday 14 December and two on Sunday, including a strike that caused an engine room fire on an LNG tanker off Oman, ABC News reported; Qatar's Nakilat said its LNG carrier Al Kharsaah was hit by an unidentified object. The risk of wider fighting in the Gulf usually supports demand for safe assets.",
+      "detail": "Mohsen Rezaei, secretary of Iran's Supreme National Security Council, said on X on Tuesday that forces were ordered to neutralize the US blockade of Iranian ports, FXStreet reported. The UK Maritime Trade Operations centre confirmed four attacks on ships in the Strait on 14 December, ABC News reported, although Bloomberg reported that crude flows through the Strait have stayed resilient. The risk of wider fighting in the Gulf usually supports demand for safe assets.",
       "source": {
-        "title": "ABC News: Iran live updates: Several tankers attacked in Strait of Hormuz, UKMTO says",
-        "url": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700"
+        "title": "FXStreet: $3,650: Has Gold found a temporary floor?",
+        "url": "https://www.fxstreet.com/analysis/3-650-has-gold-found-a-temporary-floor-202612160345"
       }
     },
     {
-      "name": "US stock market sell-off",
+      "name": "Stock market sell-off",
       "direction": "bullish",
       "weight": 1,
-      "detail": "The S&P 500 fell 1.30% to 6,893.46 on 15 December, its lowest close since April, and the Dow fell 1.62%, Kitco reported. Reuters reported that the sell-off spurred safe haven demand for Treasuries, and Kitco said equity selling and falling crude helped support precious metals.",
+      "detail": "The S&P 500 fell 1.3% on 15 December to its lowest close since April, AP and Reuters reported, and MSCI's Asia-Pacific index fell as much as 2% on 16 December to its lowest since April before recovering most of the loss, Reuters reported. Stock market selling can raise demand for safe assets.",
       "source": {
-        "title": "WKZO (Reuters): Trading Day: S&P 500 posts lowest close since April",
-        "url": "https://wkzo.com/2026/12/15/trading-day-sp-500-posts-lowest-close-since-april/"
+        "title": "AOL (Reuters): Asian stocks struggle as US rate rise worries weigh",
+        "url": "https://www.aol.com/articles/asian-stocks-fall-sharply-worries-020653000.html"
       }
     }
   ],
   "news": [
+    {
+      "date": "2026-12-16",
+      "title": "Gold slips back below $3,700 in Asian trade as the dollar returns to 21-month highs",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/analysis/3-650-has-gold-found-a-temporary-floor-202612160345",
+      "impact": "bearish",
+      "why": "FXStreet reported spot gold at $3,684.66, giving back part of Tuesday's rebound as the dollar strengthened."
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Traders price an 81% chance of a January Fed rise; New York Fed's Williams says higher borrowing costs likely needed next year",
+      "source": "AOL (Reuters)",
+      "url": "https://www.aol.com/articles/asian-stocks-fall-sharply-worries-020653000.html",
+      "impact": "bearish",
+      "why": "Expected rate rises raise the cost of holding gold, which pays no interest."
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Asian stocks mixed after Wall Street technology losses; Brent edges up to $82.19 from four-month lows",
+      "source": "ClickOrlando (AP)",
+      "url": "https://www.clickorlando.com/business/2026/12/16/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/",
+      "impact": "neutral",
+      "why": "Stock selling can support safe asset demand, while a rebound in oil can revive inflation concerns."
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Iran's Rezaei says forces were ordered to neutralize the US blockade of Iranian ports",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/analysis/3-650-has-gold-found-a-temporary-floor-202612160345",
+      "impact": "bullish",
+      "why": "Signs of wider conflict usually raise demand for safe assets."
+    },
     {
       "date": "2026-12-15",
       "title": "Gold rises 1% to $3,702.80 as oil drops to four-month lows and US stocks fall",
@@ -95,30 +127,6 @@
       "url": "https://wkzo.com/2026/12/15/trading-day-sp-500-posts-lowest-close-since-april/",
       "impact": "bullish",
       "why": "Stock market selling raises demand for safe assets, and lower oil may ease pressure on the Fed to raise rates."
-    },
-    {
-      "date": "2026-12-15",
-      "title": "UKMTO confirms four attacks on ships in the Strait of Hormuz on Monday, including an LNG tanker",
-      "source": "ABC News",
-      "url": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700",
-      "impact": "bullish",
-      "why": "Continued attacks on shipping keep the conflict risk high, which usually supports safe asset demand."
-    },
-    {
-      "date": "2026-12-15",
-      "title": "Traders see a nearly 83% chance of another Fed rate rise in January",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-tuesday-december-15-2026-gold-slides-back-to-early-december-prices-124337928.html",
-      "impact": "bearish",
-      "why": "Expected rate rises raise the cost of holding gold, which pays no interest."
-    },
-    {
-      "date": "2026-12-14",
-      "title": "St. Louis Fed's Musalem says rates need to keep rising through the spring",
-      "source": "FXStreet",
-      "url": "https://www.fxstreet.com/news/gold-rebounds-above-3-700-despite-fed-hike-bets-202612152328",
-      "impact": "bearish",
-      "why": "More rate rises from the Fed usually weigh on gold."
     },
     {
       "date": "2026-12-14",
@@ -155,7 +163,7 @@
       "when": "2026-12-17T12:00:00Z",
       "event": "Bank of England rate decision and minutes",
       "country": "UK",
-      "why": "Markets price close to a 90% chance of a rise to 4.25%, Babypips reported; a rise abroad adds to the global rise in the cost of holding gold.",
+      "why": "The Bank of England is widely expected to raise rates, Reuters reported; a rise abroad adds to the global rise in the cost of holding gold.",
       "source": "https://www.bankofengland.co.uk/news/2025/september/monetary-policy-committee-dates-for-2026"
     },
     {
@@ -182,10 +190,10 @@
   ],
   "watch": [
     "US retail sales for November at 13:30 GMT, a speech by Fed Vice Chair for Supervision Michelle Bowman at 14:00 GMT and industrial production at 14:15 GMT on Wednesday 16 December.",
-    "Market odds of a Fed rate rise in January, above 80%, and the Fed minutes on 30 December.",
-    "The dollar index near 105.75, close to a 21-month high, and the 10-year Treasury yield near 4.84%.",
-    "US stocks after the S&P 500's lowest close since April, and oil prices at four-month lows.",
-    "Rate decisions from the Bank of England and the ECB on Thursday 17 December and the Bank of Japan on Friday 18 December, and reports of attacks on ships in the Strait of Hormuz."
+    "Market odds of a Fed rate rise in January, near 81%, and the Fed minutes on 30 December.",
+    "The dollar index near 105.80 and the 10-year Treasury yield near 4.83%.",
+    "Rate decisions from the Bank of England and the ECB on Thursday 17 December and the Bank of Japan on Friday 18 December.",
+    "Statements from Iran on the US blockade of its ports, and reports of attacks on ships in the Strait of Hormuz."
   ],
   "history": [
     {
@@ -342,6 +350,10 @@
     },
     {
       "updated": "2026-12-16T00:22:00Z",
+      "fundamental": -0.33
+    },
+    {
+      "updated": "2026-12-16T06:20:00Z",
       "fundamental": -0.33
     }
   ]

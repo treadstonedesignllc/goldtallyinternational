@@ -1,0 +1,360 @@
+{
+  "updated": "2026-12-16T06:20:00Z",
+  "price_note": "Spot gold was $3,684.66 an ounce at 03:45 GMT on Wednesday 16 December, below $3,700 after Tuesday's 1.03% rise to $3,702.80, FXStreet and Kitco reported.",
+  "fundamental": {
+    "score": -0.33,
+    "confidence": "Medium"
+  },
+  "headline": "Gold slips below $3,700 as the dollar holds near a 21-month high before US retail sales",
+  "summary": "Spot gold was $3,684.66 an ounce in Asian trade on Wednesday, giving back part of Tuesday's 1% rise as the dollar returned to 21-month highs, FXStreet reported. Traders price an 81% chance of another Fed rate rise in January, and New York Fed President John Williams said higher borrowing costs would likely be needed next year, Reuters reported, while the Bank of England, the ECB and the Bank of Japan are widely expected to raise rates this week. Central bank buying, Iran's order to neutralize the US blockade of its ports and stock market selling in the US and Asia work against higher rates, a strong dollar and November gold ETF outflows. Bearish weight is 7 and bullish weight 5 out of 12, a reading of -0.33 with medium confidence, unchanged from the last brief.",
+  "factors": [
+    {
+      "name": "US interest rates",
+      "direction": "bearish",
+      "weight": 3,
+      "detail": "The Fed raised rates last week and projected at least two more rises in 2027, and traders price an 81% chance of another rise in January, according to CME FedWatch, Reuters reported on 16 December. New York Fed President John Williams said higher borrowing costs would likely be needed next year. Core US producer prices rose 0.4% in November against the 0.2% expected, Kitco reported. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
+      "source": {
+        "title": "AOL (Reuters): Asian stocks struggle as US rate rise worries weigh",
+        "url": "https://www.aol.com/articles/asian-stocks-fall-sharply-worries-020653000.html"
+      }
+    },
+    {
+      "name": "US dollar and Treasury yields",
+      "direction": "bearish",
+      "weight": 2,
+      "detail": "The dollar index was steady at 105.80 in Asian trade on 16 December, near its highest level since early March 2025, Reuters reported, and the 10-year Treasury yield was around 4.83%, Bloomberg reported. A strong dollar makes gold more expensive for buyers paying in other currencies.",
+      "source": {
+        "title": "AOL (Reuters): Asian stocks struggle as US rate rise worries weigh",
+        "url": "https://www.aol.com/articles/asian-stocks-fall-sharply-worries-020653000.html"
+      }
+    },
+    {
+      "name": "Rate rises abroad",
+      "direction": "bearish",
+      "weight": 1,
+      "detail": "The Bank of England, the European Central Bank and the Bank of Japan are widely expected to raise interest rates this week, Reuters and Bloomberg reported. Higher rates in other major economies add to the global rise in the cost of holding gold.",
+      "source": {
+        "title": "swissinfo.ch (Bloomberg): Asian Stocks to Fall on Rate Worries, Bitcoin Dips: Markets Wrap",
+        "url": "https://www.swissinfo.ch/eng/asian-stocks-to-fall-on-rate-worries,-bitcoin-dips:-markets-wrap/92549032"
+      }
+    },
+    {
+      "name": "Gold ETF flows",
+      "direction": "bearish",
+      "weight": 1,
+      "detail": "Global physically backed gold ETFs had outflows of $1.6 billion in November, ending a four-month run of inflows, and total holdings fell 21 tonnes to 4,254 tonnes, according to the World Gold Council. North American funds had outflows of $1.1 billion. Outflows mean investors in these funds sold more gold than they bought.",
+      "source": {
+        "title": "World Gold Council: Gold ETF Flows, November 2026",
+        "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12"
+      }
+    },
+    {
+      "name": "Central bank gold buying",
+      "direction": "bullish",
+      "weight": 2,
+      "detail": "Central banks bought a net 40 tonnes of gold in October, led by China and Poland, while Russia and Kazakhstan were the largest sellers, according to World Gold Council data reported by Kitco. Net official buying adds to demand for gold.",
+      "source": {
+        "title": "Kitco: Central banks buy net 40t of gold in October led by China and Poland, Russia and Kazakhstan top sellers",
+        "url": "https://www.kitco.com/news/article/2026-12-03/central-banks-buy-net-40t-gold-october-led-china-and-poland-russia-and"
+      }
+    },
+    {
+      "name": "Iran and the Strait of Hormuz",
+      "direction": "bullish",
+      "weight": 2,
+      "detail": "Mohsen Rezaei, secretary of Iran's Supreme National Security Council, said on X on Tuesday that forces were ordered to neutralize the US blockade of Iranian ports, FXStreet reported. The UK Maritime Trade Operations centre confirmed four attacks on ships in the Strait on 14 December, ABC News reported, although Bloomberg reported that crude flows through the Strait have stayed resilient. The risk of wider fighting in the Gulf usually supports demand for safe assets.",
+      "source": {
+        "title": "FXStreet: $3,650: Has Gold found a temporary floor?",
+        "url": "https://www.fxstreet.com/analysis/3-650-has-gold-found-a-temporary-floor-202612160345"
+      }
+    },
+    {
+      "name": "Stock market sell-off",
+      "direction": "bullish",
+      "weight": 1,
+      "detail": "The S&P 500 fell 1.3% on 15 December to its lowest close since April, AP and Reuters reported, and MSCI's Asia-Pacific index fell as much as 2% on 16 December to its lowest since April before recovering most of the loss, Reuters reported. Stock market selling can raise demand for safe assets.",
+      "source": {
+        "title": "AOL (Reuters): Asian stocks struggle as US rate rise worries weigh",
+        "url": "https://www.aol.com/articles/asian-stocks-fall-sharply-worries-020653000.html"
+      }
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-16",
+      "title": "Gold slips back below $3,700 in Asian trade as the dollar returns to 21-month highs",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/analysis/3-650-has-gold-found-a-temporary-floor-202612160345",
+      "impact": "bearish",
+      "why": "FXStreet reported spot gold at $3,684.66, giving back part of Tuesday's rebound as the dollar strengthened."
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Traders price an 81% chance of a January Fed rise; New York Fed's Williams says higher borrowing costs likely needed next year",
+      "source": "AOL (Reuters)",
+      "url": "https://www.aol.com/articles/asian-stocks-fall-sharply-worries-020653000.html",
+      "impact": "bearish",
+      "why": "Expected rate rises raise the cost of holding gold, which pays no interest."
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Asian stocks mixed after Wall Street technology losses; Brent edges up to $82.19 from four-month lows",
+      "source": "ClickOrlando (AP)",
+      "url": "https://www.clickorlando.com/business/2026/12/16/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/",
+      "impact": "neutral",
+      "why": "Stock selling can support safe asset demand, while a rebound in oil can revive inflation concerns."
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Iran's Rezaei says forces were ordered to neutralize the US blockade of Iranian ports",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/analysis/3-650-has-gold-found-a-temporary-floor-202612160345",
+      "impact": "bullish",
+      "why": "Signs of wider conflict usually raise demand for safe assets."
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Gold rises 1% to $3,702.80 as oil drops to four-month lows and US stocks fall",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-15/gold-reclaims-3700-silver-gains-nearly-2-falling-oil-prices-offset",
+      "impact": "bullish",
+      "why": "Lower oil eases inflation pressure and equity selling supported precious metals, Kitco reported."
+    },
+    {
+      "date": "2026-12-15",
+      "title": "S&P 500 posts its lowest close since April as Brent and WTI oil post their lowest closes since early August",
+      "source": "WKZO (Reuters)",
+      "url": "https://wkzo.com/2026/12/15/trading-day-sp-500-posts-lowest-close-since-april/",
+      "impact": "bullish",
+      "why": "Stock market selling raises demand for safe assets, and lower oil may ease pressure on the Fed to raise rates."
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Dollar reaches a 21-month high on Fed rate expectations",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/opinion/2026-12-14/gold-shows-strength-dollar-hits-21-month-high",
+      "impact": "bearish",
+      "why": "A stronger dollar makes gold more expensive for buyers paying in other currencies."
+    }
+  ],
+  "calendar": [
+    {
+      "when": "2026-12-16T13:30:00Z",
+      "event": "US advance retail sales for November",
+      "country": "US",
+      "why": "Consumer spending shapes the growth and inflation outlook the Fed weighs.",
+      "source": "https://census.gov/retail/release_schedule.html"
+    },
+    {
+      "when": "2026-12-16T14:00:00Z",
+      "event": "Speech by Fed Vice Chair for Supervision Michelle Bowman on monetary policy and supervision, at the Yale CEO Summit",
+      "country": "US",
+      "why": "Comments from Fed leaders shape market odds of further rate rises.",
+      "source": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    },
+    {
+      "when": "2026-12-16T14:15:00Z",
+      "event": "US industrial production and capacity utilization for November",
+      "country": "US",
+      "why": "Factory output shows the strength of the economy, which shapes the Fed rate outlook.",
+      "source": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    },
+    {
+      "when": "2026-12-17T12:00:00Z",
+      "event": "Bank of England rate decision and minutes",
+      "country": "UK",
+      "why": "The Bank of England is widely expected to raise rates, Reuters reported; a rise abroad adds to the global rise in the cost of holding gold.",
+      "source": "https://www.bankofengland.co.uk/news/2025/september/monetary-policy-committee-dates-for-2026"
+    },
+    {
+      "when": "2026-12-17T13:15:00Z",
+      "event": "European Central Bank monetary policy decision",
+      "country": "EU",
+      "why": "ECB rates move the euro and the dollar, which affect the dollar price of gold.",
+      "source": "https://ecb.europa.eu/press/calendars/mgcgc"
+    },
+    {
+      "when": "2026-12-18T03:00:00Z",
+      "event": "Bank of Japan monetary policy decision (meeting on 17 and 18 December; announcement time not fixed, usually around 03:00 GMT)",
+      "country": "JP",
+      "why": "A rise moves the yen and the dollar and adds to the global rise in the cost of holding gold.",
+      "source": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+    },
+    {
+      "when": "2026-12-30T19:00:00Z",
+      "event": "Minutes of the Fed meeting of 8 and 9 December",
+      "country": "US",
+      "why": "The minutes show how many officials favour further rate rises, which affect the cost of holding gold.",
+      "source": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    }
+  ],
+  "watch": [
+    "US retail sales for November at 13:30 GMT, a speech by Fed Vice Chair for Supervision Michelle Bowman at 14:00 GMT and industrial production at 14:15 GMT on Wednesday 16 December.",
+    "Market odds of a Fed rate rise in January, near 81%, and the Fed minutes on 30 December.",
+    "The dollar index near 105.80 and the 10-year Treasury yield near 4.83%.",
+    "Rate decisions from the Bank of England and the ECB on Thursday 17 December and the Bank of Japan on Friday 18 December.",
+    "Statements from Iran on the US blockade of its ports, and reports of attacks on ships in the Strait of Hormuz."
+  ],
+  "history": [
+    {
+      "updated": "2026-12-06T14:30:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-06T18:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-07T00:20:00Z",
+      "fundamental": 0.17
+    },
+    {
+      "updated": "2026-12-07T06:20:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-07T12:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-07T18:22:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T00:21:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T06:35:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T12:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T18:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-09T00:23:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-09T06:21:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-09T12:21:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-09T18:20:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-10T00:25:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-10T06:22:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-10T12:21:00Z",
+      "fundamental": -0.5
+    },
+    {
+      "updated": "2026-12-10T18:21:00Z",
+      "fundamental": -0.57
+    },
+    {
+      "updated": "2026-12-11T00:21:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-11T06:21:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-11T12:20:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-11T18:23:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-12T00:20:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-12T06:22:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-12T12:20:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-12T18:22:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-13T00:16:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-13T06:15:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-13T12:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-13T18:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T00:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T06:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T12:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T18:16:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T00:14:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T12:13:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T12:21:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T18:21:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-16T00:22:00Z",
+      "fundamental": -0.33
+    },
+    {
+      "updated": "2026-12-16T06:20:00Z",
+      "fundamental": -0.33
+    }
+  ]
+}
