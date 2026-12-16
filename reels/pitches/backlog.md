@@ -8,6 +8,117 @@ Builders and A36: take the highest unused pitch, mark it `USED <date> slot <N>` 
 
 King pattern first (CEO decision 52, task 202612141134-A13): pitches 58 to 65 and 39 are marked `[king]` and `pattern: king` on the title line. Builders for slots 2 and 5 take the highest unused [king] pitch; other slots take the highest unused pitch of any kind. Added 2026-12-15 by A13; every source opened that day.
 
+Practical pattern (CEO decision 56, task 202612150954-A13): pitches 68 to 72 are marked `[practical]` and `pattern: practical` on the title line, written to A42's rules in ops/data/social-insights.md (an object people own or buy, a belief overturned in the first 6 words, one reusable rule, jewellery or buying hashtags). Slot 4 takes the highest unused [practical] pitch. New [king] pitches 73 to 75 open with a "just to go free" line. Added 2026-12-16 by A13; every source opened that day. Channel note on each: YT = YouTube Shorts first, IG = Instagram first.
+
+### 68. [practical] "Gold filled" has more gold than "gold plated" (added 2026-12-16) pattern: practical
+- Format: practical (jewellery labels), channel IG.
+- Hook: "Gold plated" and "gold filled" are not the same thing.
+- Learns: In the United States the FTC's jewellery guides set the words. "Gold electroplate" needs a layer of at least 10 karat gold only 0.175 microns thick, about 7 millionths of an inch. "Gold filled" needs at least 10 karat gold bonded on mechanically, weighing at least 1/20 of all the metal in the piece. "Heavy gold electroplate" and "vermeil" (gold over sterling silver) need 2.5 microns.
+- Twist: A "gold filled" piece is not filled with gold at all: it is a base metal core with a thick gold skin. And the FTC says plating "eventually" wears away, depending on wear and thickness.
+- Rule to reuse: read the word on the label; filled beats vermeil beats plated for how much gold is there.
+- Sources: https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-23 ; https://consumer.ftc.gov/articles/buying-platinum-gold-and-silver-jewelry ; https://www.jewelersmutual.com/resources/individuals/gold/vermeil-vs-gold-filled-vs-gold-plated
+- Visuals: three rings cut in half side by side, a hair-thin gold line, a thick gold band, a gold coat over silver, each labelled on its word; a ruler zooming to "0.175 µm" vs "2.5 µm"; Tally pointing at a tag reading "1/20 14K GF".
+- Hashtags idea: #goldfilled #goldplated #vermeil #jewelry #jewelrytips
+- Note: these are US rules (16 CFR Part 23, §23.3 and §23.4); say "in the United States". Jewelers Mutual is an insurer blog: use it only for the "5% of weight" restatement. No brand names.
+
+### 69. [practical] Your gold ring turns skin green, the gold doesn't (added 2026-12-16) pattern: practical
+- Format: practical (jewellery chemistry), channel IG. Links to /guides/why-does-gold-turn-skin-green/.
+- Hook: That green ring mark is not the gold. It's copper.
+- Learns: Gold itself barely reacts, but jewellery is rarely pure gold, and many pieces contain copper or are copper under a gold layer. Sweat, soap and lotion react with the copper and form a green copper compound, the same family as the green patina on old copper roofs, which rubs off on the skin.
+- Twist: A Nebraska Medicine dermatologist says the green mark is not harmful and washes off with soap and water. A clear coat of nail polish inside the band, renewed now and then, can stop it.
+- Rule to reuse: green means copper is touching your skin, from a worn plating or a copper-rich alloy.
+- Sources: https://edu.rsc.org/everyday-chemistry/why-does-copper-jewellery-turn-your-skin-green/4020461.article ; https://www.nebraskamed.com/node/22586 ; https://www.mentalfloss.com/science/chemistry/why-cheap-jewelry-turns-skin-green
+- Visuals: a hand with a green ring-shaped band appearing on "green"; zoom into the ring showing gold atoms calm and copper atoms fizzing with sweat drops on "copper"; a brush of clear polish sweeping the inside of the band on "nail polish".
+- Hashtags idea: #goldring #jewelrytips #greenfinger #jewelry #gold
+- Note: Mental Floss says even gold items can change colour because they are rarely pure; do not say every 14K ring turns skin green. Keep apart from 35.json (white gold) and 11.json (why gold never rusts).
+
+### 70. [practical] A magnet can't prove your gold is real (added 2026-12-16) pattern: practical
+- Format: practical (testing gold at home), channel IG.
+- Hook: Your gold passed the magnet test? That proves almost nothing.
+- Learns: Pure gold is weakly diamagnetic: a magnet very slightly pushes it away, so weakly it may only show in a laboratory. If a magnet grabs a "gold" piece, it is not pure gold. But silver and copper are not attracted either.
+- Twist: Some fake gold bars are made of tungsten, which is almost as heavy as gold and also ignores magnets. So a magnet can catch some fakes, but passing the test does not prove anything.
+- Rule to reuse: a magnet can say "fake", never "real"; for proof use a hallmark, an assay office or a proper test.
+- Sources: https://van.physics.illinois.edu/ask/listing/17267 ; https://www.gold-traders.co.uk/gold-information/is-gold-magnetic/ ; https://www.bullionbypost.co.uk/index/gold/is-gold-magnetic/
+- Visuals: a horseshoe magnet sliding toward a gold chain that does not move on "pushes it away"; the magnet snapping onto a painted iron bar on "not pure gold"; a gold bar cracking open to show grey tungsten inside on "tungsten".
+- Hashtags idea: #realgold #fakegold #goldtest #jewelry #goldbar
+- Note: two sources are dealers (commercial interest); the Illinois physics answer is the anchor for "diamagnetic". Name no dealer on screen. Hallmarks link back to 32.json, do not repeat its story.
+
+### 71. [practical] The tiny number inside your ring is a percentage (added 2026-12-16) pattern: practical
+- Format: practical (hallmarks), channel IG.
+- Hook: That "750" inside your ring is not a code. It's a percentage.
+- Learns: Under UK hallmarking the fineness mark records gold in parts per thousand: 375 is 9 carat (37.5% gold), 585 is 14 carat (58.5%), 750 is 18 carat (75%), 916 is 22 carat (91.6%), 990 is 99% and 999 is 99.9%. In the UK, gold items of 1 gram and over must be hallmarked.
+- Twist: The number is a minimum, not an average: gov.uk says 375 means the alloy "must have at least" 375 parts gold per 1,000.
+- Rule to reuse: move the decimal point one place left and you have the gold percentage (750 = 75.0%).
+- Sources: https://www.gov.uk/government/publications/hallmarking-guidance-notes/hallmarking-is-the-law-guidance-summary ; https://www.theassayoffice.co.uk/our-services/hallmarking/gold-assay-and-hallmarking/
+- Visuals: a magnifier sliding inside a ring band until "750" fills the screen on "750"; the number turning into a pie chart 75% gold on "percentage"; a row of stamps 375, 585, 750, 916, 999 lighting up one by one.
+- Hashtags idea: #hallmark #18k #916gold #jewelry #goldring
+- Note: keep apart from 35.json (karat math via white gold), 15.json (why 24 karat) and 32.json (where "hallmark" comes from): this one is reading the stamp. The Birmingham page wrongly mentions palladium in one step; use only its gold table.
+
+### 72. [practical] Every hallmarked gold piece in India has its own ID (added 2026-12-16) pattern: practical
+- Format: practical (buying jewellery in India), channel IG.
+- Hook: In India, every hallmarked gold piece carries its own six-character ID.
+- Learns: India's Bureau of Indian Standards (BIS) made gold hallmarking mandatory in phases from 23 June 2021, now in 373 districts (PIB, December 2025). Each hallmarked article gets a unique six-character alphanumeric HUID, laser-marked on it. Over 56 crore pieces of jewellery have been hallmarked, 7.81 crore in 2025-26 alone.
+- Twist: Shoppers can check it themselves: the free BIS CARE app has a "Verify HUID" option that shows the article's purity, type, the jeweller and the hallmarking centre.
+- Rule to reuse: before you pay, type the HUID into BIS CARE and see if the details match the piece.
+- Sources: https://pib.gov.in/PressReleasePage.aspx?PRID=2198764 ; https://www.bis.gov.in/hallmarking-overview/consumer-protection/
+- Visuals: a laser beam etching "AB12CD"-style characters on a bangle on "six-character ID"; a phone screen with a verify box and a green tick on "app"; a map of India with dots lighting up on "districts".
+- Hashtags idea: #hallmark #huid #goldjewellery #india #jewelry
+- Note: the PIB list of what the app shows is written for silver HUID; say "the app shows details such as purity and the jeweller". Use a made-up code on screen (never a real one). Do not state a date for HUID becoming the only valid mark (not confirmed). India only, not Bangladesh.
+
+### 73. [king] The emperor who promised 1.5 million gold coins to go free (added 2026-12-16) pattern: king
+- Format: history (Byzantium and the Seljuks), king pattern, channel YT.
+- Hook: A captured emperor promised 1.5 million gold coins, just to go free.
+- Learns: In August 1071 the Byzantine emperor Romanos IV Diogenes was defeated and captured by the Seljuk sultan Alp Arslan at Manzikert, in today's Turkey. The sultan treated him well and set terms: a one-off 1.5 million gold coins, then 360,000 gold coins a year, plus land and a marriage alliance. Romanos was released with his men.
+- Twist: He paid with more than gold. Back home a rival family had already declared him deposed; he was blinded and died of his wounds on 4 August 1072. The enemy let him go; his own side did not.
+- Sources: https://www.worldhistory.org/article/1189/battle-of-manzikert/ ; https://www.worldhistory.org/Romanos_IV_Diogenes ; https://www.thelatinlibrary.com/imperialism/notes/manzikert.html
+- Visuals: a fallen crown in the dust and a tent with a sultan's banner on "captured"; a counter racing to "1,500,000" over a river of gold coins on "1.5 million"; palace doors closing in his face with a "DEPOSED" stamp on "rival family" (no blinding shown).
+- Note: the gold figures are only in the WHE battle article (citing the sources it names); say "about" or "the terms were". Battle date 25 or 26 August: say "August 1071". No violence on screen.
+
+### 74. [king] The king who paid his captors back the gold they forgot (added 2026-12-16) pattern: king
+- Format: history (France and Egypt), king pattern, channel YT.
+- Hook: A king's ransom came up short. He made his men pay more.
+- Learns: In 1250, during the Seventh Crusade, King Louis IX of France was captured in Egypt after Mansurah. Just to go free he agreed to hand back the city of Damietta and pay a ransom for his army: 400,000 livres (WHE). The money was weighed out on scales, 10,000 livres at a time.
+- Twist: His knight Joinville, who was there, wrote that his men had cheated the Egyptians by one weighing, 10,000 livres. When Louis heard, he was angry and ordered the full sum paid, because it was in his agreement.
+- Sources: https://sourcebooks.web.fordham.edu/basis/joinville.asp ; https://medievalist.globalfolio.net/eng/j/joinville-memoirs-of-sent-lois/index0114.php ; https://www.worldhistory.org/Seventh_Crusade/
+- Visuals: a big balance scale on a riverbank with coin sacks thudding on "weighed"; one sack quietly slipped away behind a back on "cheated"; Louis pointing back at the scale as the sack returns on "pay it over".
+- Note: ransom figures differ (WHE 400,000 livres; History of War 800,000; Joinville's first offer a million besants worth 500,000 pounds): say "hundreds of thousands of livres". The opened sources do not say what metal the ransom was paid in: say "ransom" and "weighed out", never "gold bars"; the gold link is weak, so rank it after 73. In the Medievalist translation the shortfall is from the 200,000 livres paid before release.
+
+### 75. [king] The king who gave gold bricks for one prophecy (added 2026-12-16) pattern: king
+- Format: history (Lydia and Greece), king pattern, channel YT.
+- Hook: A king sent 117 gold bricks for one answer.
+- Learns: King Croesus of Lydia, so rich that "as rich as Croesus" is still said, sent Delphi 117 half-bricks of gold (four of refined gold of two and a half talents each, the rest pale gold of two talents) and a lion of refined gold weighing ten talents (Herodotus 1.50). He asked whether to attack Persia. The oracle answered that if he did, he would destroy a great empire.
+- Twist: He attacked, and the great empire destroyed was his own: Cyrus of Persia took Lydia, about 2,500 years ago.
+- Sources: https://cts.perseids.org/read/greekLit/tlg0016/tlg001/perseus-eng2/1.49.1-1.51.4 ; https://cts.perseids.org/read/greekLit/tlg0016/tlg001/perseus-eng2/1.91.2-1.92.2 ; https://www.worldhistory.org/Croesus/ ; https://livius.org/articles/person/croesus
+- Visuals: carts of gold bricks stacking into a pyramid at a temple, "117" counting up on "bricks"; a gold lion lowered on top on "lion"; the words "A GREAT EMPIRE WILL FALL" cracking, then Lydia's map crumbling on "his own".
+- Note: the brick counts and weights are Herodotus's account; say "the historian Herodotus says". Date: WHE late 547 BCE, Livius uncertain, #52 says 546: say "about 2,500 years ago". Keep apart from #52 (Croesus's coins): this is the oracle deal. Weaker "go free" stakes than 73 and 74: rank after them.
+
+### 76. The crown with over 400 emeralds made for a statue (added 2026-12-16)
+- Format: famous object (Colombia), channel IG.
+- Hook: This gold crown with 400 emeralds was made for a statue.
+- Learns: The Crown of the Andes, now at the Metropolitan Museum of Art in New York, was made in Popayán, Colombia, to adorn a sculpture of the Virgin of the Immaculate Conception. Its gold diadem dates to about 1660 and its arches to about 1770. It holds over 400 colonial South American emeralds; the largest, 24 carats, is called the "Atahualpa emerald".
+- Twist: It is not one object: the Met's conservators say it was assembled in the 19th century from parts of at least three earlier pieces. Pope Pius X approved its sale in 1914, and by 1936 it was on show in a Detroit car showroom and Macy's in Manhattan.
+- Sources: https://metmuseum.org/art/collection/search/21698 ; https://www.metmuseum.org/essays/protecting-the-crown-of-the-andes
+- Visuals: a gold crown rotating with green sparks popping on "400 emeralds"; the crown splitting into three glowing pieces then snapping together on "three earlier pieces"; the crown under a shop-window sign on "Macy's".
+- Note: do not tell the legend that the big emerald was Atahualpa's: the Met only gives the name. Met acquired it in 2015. No price figures.
+
+### 77. A golden boulder that seems about to fall (added 2026-12-16)
+- Format: culture and places (Myanmar), channel IG.
+- Hook: Pilgrims cover a cliff-edge boulder in gold, one leaf at a time.
+- Learns: Kyaiktiyo, the Golden Rock in Myanmar's Mon State, is a granite boulder about 25 feet tall, perched on the edge of a cliff and topped by a small pagoda about 24 feet high. Pilgrims bring thin squares of gold leaf and press them onto the rock.
+- Twist: Legend says it stays balanced because of a single strand of the Buddha's hair kept in the pagoda. Only men may cross the bridge to the boulder to add gold leaf.
+- Sources: https://atlasobscura.com/places/kyaiktiyo ; https://tricycle.org/magazine/sacred-sites-golden-rock-pagoda/ ; https://www.lonelyplanet.com/myanmar-burma/mon-state/attractions/mt-kyaiktiyo/a/poi-sig/1044760/1335613
+- Visuals: a camera rising over mountain mist to a gold boulder tipping over a drop on "edge"; gold squares fluttering onto the rock and spreading a shine on "gold leaf"; a single glowing hair line under the rock on "strand".
+- Note: the hair is legend: Tally says "legend says". The men-only rule is from Lonely Planet only; say "traditionally". Respectful tone; no jokes about it falling.
+
+### 78. The throne made of gold that vanished (added 2026-12-16)
+- Format: famous object (Mughal India and Persia), channel YT.
+- Hook: A throne said to hold over a tonne of gold disappeared.
+- Learns: Shah Jahan, the Mughal emperor who built the Taj Mahal, commissioned the Peacock Throne in 1628; artisans took 7 years to make it, and accounts say it used more than 2,500 lbs of gold, with emeralds, rubies, diamonds and pearls. In March 1739 Nader Shah of Persia took Delhi and carried it off with vast wealth.
+- Twist: After Nader Shah was killed by his own men, the throne was broken up and its gems scattered: no one knows where its gold went.
+- Sources: https://www.dailyartmagazine.com/the-peacock-throne-of-shah-jahan/ ; https://blog.oup.com/2012/03/nadir-shah-delhi-peacock-throne ; https://www.dawn.com/news/440760
+- Visuals: a jewelled throne building piece by piece over a "7 YEARS" counter on "artisans"; a caravan of camels hauling chests out of a city gate on "carried it off"; the throne exploding into gems that scatter into darkness on "broken up".
+- Note: the gold weight is one unsourced estimate (DailyArt): say "accounts say", or leave it out. Death year differs (1747 Dawn and DailyArt, 1749 OUP): do not give it. Who broke it up differs (Kurds vs looters): say "broken up". No massacre content.
+
 ### 58. [king] The chief who threw his sword on the gold (added 2026-12-15) pattern: king USED 2026-12-15 slot 2 (47.json)
 - Format: history (ancient Rome), king pattern.
 - Hook: Rome paid 1,000 pounds of gold. Then the scale got heavier.
