@@ -1,15 +1,95 @@
 {
- "run_utc": "2026-12-15T13:05Z",
+ "run_utc": "2026-12-16T01:48Z",
  "channels": {
+  "youtube": {
+   "id": "cmxk91c3z13f1mx07edexhf2x",
+   "name": "Gold Tally International",
+   "last_7_days": {
+    "Estimated Minutes Watched": {
+     "sum": 120.0,
+     "last": 62.0,
+     "change_pct": null,
+     "days": 5
+    },
+    "Average View Duration": {
+     "sum": 36.0,
+     "last": 15.0,
+     "change_pct": null,
+     "days": 5
+    },
+    "Average View Percentage": {
+     "sum": 65.1,
+     "last": 27.52,
+     "change_pct": null,
+     "days": 5
+    },
+    "Subscribers Gained": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": null,
+     "days": 5
+    },
+    "Subscribers Lost": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": null,
+     "days": 5
+    },
+    "Likes": {
+     "sum": 10.0,
+     "last": -1.0,
+     "change_pct": null,
+     "days": 5
+    }
+   },
+   "last_30_days": {
+    "Estimated Minutes Watched": {
+     "sum": 120.0,
+     "last": 62.0,
+     "change_pct": null,
+     "days": 28
+    },
+    "Average View Duration": {
+     "sum": 36.0,
+     "last": 15.0,
+     "change_pct": null,
+     "days": 28
+    },
+    "Average View Percentage": {
+     "sum": 65.1,
+     "last": 27.52,
+     "change_pct": null,
+     "days": 28
+    },
+    "Subscribers Gained": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": null,
+     "days": 28
+    },
+    "Subscribers Lost": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": null,
+     "days": 28
+    },
+    "Likes": {
+     "sum": 10.0,
+     "last": -1.0,
+     "change_pct": null,
+     "days": 28
+    }
+   }
+  },
   "instagram": {
    "id": "cmxkai45n14acmx07d27gx30a",
    "name": "Gold Tally International",
    "last_7_days": {
     "Reach": {
-     "sum": 3506.0,
-     "last": 1242.0,
+     "sum": 3598.0,
+     "last": 92.0,
      "change_pct": 5,
-     "days": 6
+     "days": 7
     },
     "Likes": {
      "sum": 22.0,
@@ -18,8 +98,8 @@
      "days": 1
     },
     "Views": {
-     "sum": 3979.0,
-     "last": 3979.0,
+     "sum": 4086.0,
+     "last": 4086.0,
      "change_pct": 5,
      "days": 1
     },
@@ -68,10 +148,10 @@
    },
    "last_30_days": {
     "Reach": {
-     "sum": 3506.0,
-     "last": 1242.0,
+     "sum": 3598.0,
+     "last": 92.0,
      "change_pct": 5,
-     "days": 29
+     "days": 30
     },
     "Likes": {
      "sum": 22.0,
@@ -80,8 +160,8 @@
      "days": 1
     },
     "Views": {
-     "sum": 3979.0,
-     "last": 3979.0,
+     "sum": 4086.0,
+     "last": 4086.0,
      "change_pct": 5,
      "days": 1
     },
@@ -194,86 +274,6 @@
      "last": 0.0,
      "change_pct": null,
      "days": 1
-    }
-   }
-  },
-  "youtube": {
-   "id": "cmxk91c3z13f1mx07edexhf2x",
-   "name": "Gold Tally International",
-   "last_7_days": {
-    "Estimated Minutes Watched": {
-     "sum": 58.0,
-     "last": 58.0,
-     "change_pct": null,
-     "days": 5
-    },
-    "Average View Duration": {
-     "sum": 21.0,
-     "last": 21.0,
-     "change_pct": null,
-     "days": 5
-    },
-    "Average View Percentage": {
-     "sum": 37.58,
-     "last": 37.58,
-     "change_pct": null,
-     "days": 5
-    },
-    "Subscribers Gained": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": null,
-     "days": 5
-    },
-    "Subscribers Lost": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": null,
-     "days": 5
-    },
-    "Likes": {
-     "sum": 11.0,
-     "last": 11.0,
-     "change_pct": null,
-     "days": 5
-    }
-   },
-   "last_30_days": {
-    "Estimated Minutes Watched": {
-     "sum": 58.0,
-     "last": 58.0,
-     "change_pct": null,
-     "days": 28
-    },
-    "Average View Duration": {
-     "sum": 21.0,
-     "last": 21.0,
-     "change_pct": null,
-     "days": 28
-    },
-    "Average View Percentage": {
-     "sum": 37.58,
-     "last": 37.58,
-     "change_pct": null,
-     "days": 28
-    },
-    "Subscribers Gained": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": null,
-     "days": 28
-    },
-    "Subscribers Lost": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": null,
-     "days": 28
-    },
-    "Likes": {
-     "sum": 11.0,
-     "last": 11.0,
-     "change_pct": null,
-     "days": 28
     }
    }
   }
@@ -635,8 +635,8 @@
    "stats": {
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 1152.0,
-      "last": 1152.0,
+      "sum": 1153.0,
+      "last": 1153.0,
       "change_pct": 0,
       "days": 1
      },
@@ -1115,8 +1115,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 48.0,
-      "last": 48.0,
+      "sum": 60.0,
+      "last": 60.0,
       "change_pct": 0,
       "days": 1
      },
@@ -1211,8 +1211,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 23.0,
-      "last": 23.0,
+      "sum": 24.0,
+      "last": 24.0,
       "change_pct": 0,
       "days": 1
      },
@@ -1307,8 +1307,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 25.0,
-      "last": 25.0,
+      "sum": 27.0,
+      "last": 27.0,
       "change_pct": 0,
       "days": 1
      },
@@ -1366,8 +1366,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 993.0,
-      "last": 993.0,
+      "sum": 989.0,
+      "last": 989.0,
       "change_pct": 0,
       "days": 1
      },
@@ -1584,14 +1584,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 10.0,
-      "last": 10.0,
+      "sum": 12.0,
+      "last": 12.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 10.0,
-      "last": 10.0,
+      "sum": 11.0,
+      "last": 11.0,
       "change_pct": 0,
       "days": 1
      },
@@ -1654,8 +1654,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 12.0,
-      "last": 12.0,
+      "sum": 16.0,
+      "last": 16.0,
       "change_pct": 0,
       "days": 1
      },
@@ -1750,14 +1750,14 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 15.0,
-      "last": 15.0,
+      "sum": 33.0,
+      "last": 33.0,
       "change_pct": 0,
       "days": 1
      },
      "Likes": {
-      "sum": 0.0,
-      "last": 0.0,
+      "sum": 1.0,
+      "last": 1.0,
       "change_pct": 0,
       "days": 1
      },
@@ -1776,14 +1776,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 0.0,
-      "last": 0.0,
+      "sum": 1.0,
+      "last": 1.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 0.0,
-      "last": 0.0,
+      "sum": 1.0,
+      "last": 1.0,
       "change_pct": 0,
       "days": 1
      },
@@ -1846,14 +1846,14 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 6.0,
-      "last": 6.0,
+      "sum": 12.0,
+      "last": 12.0,
       "change_pct": 0,
       "days": 1
      },
      "Likes": {
-      "sum": 0.0,
-      "last": 0.0,
+      "sum": 1.0,
+      "last": 1.0,
       "change_pct": 0,
       "days": 1
      },
@@ -1872,14 +1872,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 4.0,
-      "last": 4.0,
+      "sum": 12.0,
+      "last": 12.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 4.0,
-      "last": 4.0,
+      "sum": 8.0,
+      "last": 8.0,
       "change_pct": 0,
       "days": 1
      },
@@ -1942,8 +1942,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 5.0,
-      "last": 5.0,
+      "sum": 11.0,
+      "last": 11.0,
       "change_pct": 0,
       "days": 1
      },
@@ -1968,14 +1968,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 4.0,
-      "last": 4.0,
+      "sum": 5.0,
+      "last": 5.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 3.0,
-      "last": 3.0,
+      "sum": 4.0,
+      "last": 4.0,
       "change_pct": 0,
       "days": 1
      },
@@ -2038,8 +2038,392 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
+      "sum": 1.0,
+      "last": 1.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
       "sum": 0.0,
       "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Favorites": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxkai45n14acmx07d27gx30a": {
+     "Views": {
+      "sum": 6.0,
+      "last": 6.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Reach": {
+      "sum": 6.0,
+      "last": 6.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Shares": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    }
+   }
+  },
+  "46": {
+   "title": "This gold coin weighs more than a tonne",
+   "posted_dhaka": "2026-12-15 21:00",
+   "stats": {
+    "cmxkd9hku15xwmx075b5s5dow": {
+     "Impressions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Pin Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Outbound Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxk91c3z13f1mx07edexhf2x": {
+     "Views": {
+      "sum": 13.0,
+      "last": 13.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Favorites": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxkai45n14acmx07d27gx30a": {
+     "Views": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Reach": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Shares": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    }
+   }
+  },
+  "47": {
+   "title": "He threw his sword on the scale, so Rome owed more gold",
+   "posted_dhaka": "2026-12-16 00:00",
+   "stats": {
+    "cmxkd9hku15xwmx075b5s5dow": {
+     "Impressions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Pin Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Outbound Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxk91c3z13f1mx07edexhf2x": {
+     "Views": {
+      "sum": 4.0,
+      "last": 4.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Favorites": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxkai45n14acmx07d27gx30a": {
+     "Views": {
+      "sum": 13.0,
+      "last": 13.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Reach": {
+      "sum": 10.0,
+      "last": 10.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Shares": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    }
+   }
+  },
+  "48": {
+   "title": "The Statue of Liberty's flame is covered in 24 karat gold",
+   "posted_dhaka": "2026-12-16 03:00",
+   "stats": {
+    "cmxkd9hku15xwmx075b5s5dow": {
+     "Impressions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Pin Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Outbound Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxk91c3z13f1mx07edexhf2x": {
+     "Views": {
+      "sum": 5.0,
+      "last": 5.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Favorites": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxkai45n14acmx07d27gx30a": {
+     "Views": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Reach": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Shares": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    }
+   }
+  },
+  "49": {
+   "title": "World Cup winners never keep the gold trophy",
+   "posted_dhaka": "2026-12-16 06:00",
+   "stats": {
+    "cmxkd9hku15xwmx075b5s5dow": {
+     "Impressions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Pin Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Outbound Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxk91c3z13f1mx07edexhf2x": {
+     "Views": {
+      "sum": 4.0,
+      "last": 4.0,
       "change_pct": 0,
       "days": 1
      },

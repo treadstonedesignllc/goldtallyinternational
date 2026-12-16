@@ -141,3 +141,24 @@ run_utc,channel,metric,last_day,sum_7_days
 2026-12-15T13:05Z,youtube,Subscribers Gained,0.0,0.0
 2026-12-15T13:05Z,youtube,Subscribers Lost,0.0,0.0
 2026-12-15T13:05Z,youtube,Likes,11.0,11.0
+2026-12-16T01:48Z,youtube,Estimated Minutes Watched,62.0,120.0
+2026-12-16T01:48Z,youtube,Average View Duration,15.0,36.0
+2026-12-16T01:48Z,youtube,Average View Percentage,27.52,65.1
+2026-12-16T01:48Z,youtube,Subscribers Gained,0.0,0.0
+2026-12-16T01:48Z,youtube,Subscribers Lost,0.0,0.0
+2026-12-16T01:48Z,youtube,Likes,-1.0,10.0
+2026-12-16T01:48Z,instagram,Reach,92.0,3598.0
+2026-12-16T01:48Z,instagram,Likes,22.0,22.0
+2026-12-16T01:48Z,instagram,Views,4086.0,4086.0
+2026-12-16T01:48Z,instagram,Comments,0.0,0.0
+2026-12-16T01:48Z,instagram,Shares,1.0,1.0
+2026-12-16T01:48Z,instagram,Saves,1.0,1.0
+2026-12-16T01:48Z,instagram,Replies,0.0,0.0
+2026-12-16T01:48Z,instagram,Accounts Engaged,30.0,30.0
+2026-12-16T01:48Z,instagram,Reposts,0.0,0.0
+2026-12-16T01:48Z,instagram,Interactions,30.0,30.0
+2026-12-16T01:48Z,pinterest,Pin click rate,0.0,0.0
+2026-12-16T01:48Z,pinterest,Impressions,0.0,0.0
+2026-12-16T01:48Z,pinterest,Pin Clicks,0.0,0.0
+2026-12-16T01:48Z,pinterest,Engagement,0.0,0.0
+2026-12-16T01:48Z,pinterest,Saves,0.0,0.0
