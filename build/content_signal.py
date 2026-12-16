@@ -107,7 +107,7 @@ body = f'''<div id="signal" class="sx" data-fund="{f}" data-updated="{B["updated
 <div class="sx-brief rv"><div class="sx-ai"><div class="sx-orb"><i></i><i></i><i></i></div><div><b>Market brief</b><span>{fmt_when(B["updated"])}</span></div><div class="sx-wave" aria-hidden="true">{"<i></i>" * 14}</div></div>
 <h2 id="sx-type">{e(B["headline"])}</h2>
 <p class="sx-sum">{e(B["summary"])}</p><p class="sx-pn">{e(B["price_note"])}</p></div>
-<div class="sx-watch rv" style="--d:100ms"><h3>What to watch next</h3><ol>{watch}</ol></div>
+<div class="sx-watch rv" style="--d:100ms"><h3>What to watch next</h3><ol>{watch}</ol><p class="sx-wnext">Want to know when gold reaches a level? <a href="/alerts/">Set a free price alert</a> or <a href="/my-gold/">see what your gold is worth today</a>.</p></div>
 </div></section>
 
 <section class="sx-sec sx-lab"><div class="wrap">

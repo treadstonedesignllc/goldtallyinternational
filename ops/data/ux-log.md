@@ -56,3 +56,10 @@ Findings: (1) under 980 px the "Tools for this guide" card (for example Dubai vs
 
 ## Changes
 - 2026-12-15: What next block on guides (build/content_guides.py what_next, keep_reading; src/assets/css/site.css after .prose .whatnext): the first line is now "For this guide:" with the guide's own tools (vault, alerts and Signal left out, they follow); under 980 px the sidebar "Tools for this guide" card (.aside .tools4g) is hidden, desktop keeps it. Result at 390 px on the India customs guide: guide tools at 9,946 px (was 11,557), page 156 px shorter; 111 guides; the block is an aside, so no lastmod changes. Reason: a phone reader meets the tool for this exact question right after the article, before FAQs and sources. Revert: return WHAT_NEXT in keep_reading and delete the one @media line.
+
+## Journey review 2026-12-16 (Playwright, 390 x 844 and 1280 x 900, local build)
+Pages: /gold-market-signal/ (flagship, not reviewed as a journey before) and /guides/dubai-gold-customs-allowance/ (205 impressions at 8.2, 0 clicks, board priority 1). No horizontal scroll, no script errors (only the blocked live feeds in this sandbox).
+Findings: (1) on a 390 px phone the Signal's only links to price alerts and My Gold Vault sat at 15,068 px of 16,719, after the technical lab, events, news, method and disclaimer, so a reader who finished the market brief and "What to watch next" (about 6,600 px) met no next step; desktop had the same gap (8,472 of 9,998); (2) the Dubai customs guide already shows its tools in What next at 7,516 px on phones and its key figures at the top, no change.
+
+## Changes
+- 2026-12-16: Gold Market Signal "What to watch next" card (build/content_signal.py; src/assets/css/site.css .sx-wnext): one line under the list, "Want to know when gold reaches a level? Set a free price alert or see what your gold is worth today." Result: alert and vault links at 6,641 px on phones (was 15,068) and 3,600 px on desktop (was 8,472); page 100 px longer on phones; the closing buttons stay. Reason: the moment a reader learns which events and levels matter is when an alert is most useful. Revert: delete the p.sx-wnext and its CSS line.
