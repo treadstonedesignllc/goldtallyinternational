@@ -89,7 +89,9 @@ CUR_PAGES = [
       "Many European countries recognise the Common Control Mark, which shows the fineness between a pair of scales.",
       "The board above shows the gold value only: the world price converted to euros, before VAT, the dealer's premium and making charges. When you sell, a buyer pays below it to cover testing, refining and margin, so compare each offer as a share of the gold value of the same karat and weight; <a href='/guides/how-to-get-the-best-price-selling-gold-jewellery/'>how to get the best price selling gold jewellery</a> shows the steps."],
      [("What does 750 mean on European gold?", "750 parts per 1,000, or 75% gold: 18K. 585 is 14K and 333 is 8K."),
-      ("Is gold VAT free in the EU?", "Investment gold is exempt across the EU: bars and wafers of at least 995 purity, and coins of at least 900 purity minted after 1800 that are or were legal tender and sell for no more than 80% above their gold value, under Article 344 of Directive 2006/112/EC. Jewellery is not exempt and carries the country's standard VAT rate.")]),
+      ("Is gold VAT free in the EU?", "Investment gold is exempt across the EU: bars and wafers of at least 995 purity, and coins of at least 900 purity minted after 1800 that are or were legal tender and sell for no more than 80% above their gold value, under Article 344 of Directive 2006/112/EC. Jewellery is not exempt and carries the country's standard VAT rate."),
+      ("Who sets the gold price in euros?", "No single body sets a euro retail price. The LBMA Gold Price is set by auction at 10:30 and 15:00 London time in US dollars and also published in euros, and dealers convert the dollar spot price at the current euro to dollar rate. A weaker euro raises the euro price of gold even when the dollar price stays the same."),
+      ("How much VAT is charged on gold jewellery in Germany, France and Italy?", "Gold jewellery carries the standard VAT rate: 19% in Germany, 20% in France and 22% in Italy, according to the European Commission's list of rates checked on 13 July 2026. Investment bars and qualifying coins are VAT exempt in all three.")]),
     ("aed", "AED", "UAE dirhams", "Gold Rate in Dubai Today: 24K, 22K, 21K per Gram and Tola", "Gold rate in Dubai today: 24K, 22K, 21K per gram and tola",
      "The Dubai Jewellery Group gold rate per gram for 24K, 22K, 21K and 18K, VAT and making charges explained, and the live world price in dirhams.",
      ["Retail gold rates in Dubai are quoted per gram for 24K, 22K, 21K and 18K, and published daily by the Dubai Gold and Jewellery Group, so most shops display the same rates. The dirham is pegged to the US dollar at 3.6725, so the dirham rate moves with the dollar price of gold.",
@@ -926,6 +928,43 @@ def _dkk_block():
             f'<div class="tbl-wrap"><table class="tbl"><caption>Danish VAT treatment of gold (Skattestyrelsen legal guidance)</caption><thead><tr><th scope="col">Product</th><th scope="col">Class</th><th scope="col">VAT</th></tr></thead><tbody>{rows}</tbody></table></div>')
 
 
+def _eur_block():
+    """How the euro gold price is set and VAT on jewellery by euro country for /gold-price/eur/ (A03, 17 Dec, task 202612150355)."""
+    from registry import ref_has, ref_karat_g, money_ref
+    lbma = "https://www.lbma.org.uk/prices-and-data/lbma-gold-price/lbma-gold-price"
+    ecb = "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    vat = "https://europa.eu/youreurope/business/finance-and-tax/vat/vat-rules-rates/index_en.htm"
+    out = (f'<h2 id="eur-set">How the gold price in euros is set</h2>'
+           f'<p>The world reference for gold is the LBMA Gold Price, set by auction twice each working day, at 10:30 and 15:00 London time, in US dollars per troy ounce. '
+           f'ICE Benchmark Administration runs the auction, and the benchmark is also published in euros (<a href="{lbma}" rel="noopener" target="_blank">LBMA Gold Price, LBMA</a>). '
+           f'Between auctions, dealers quote from the spot price in dollars and convert it at the current exchange rate, so the euro price of gold moves with both the dollar gold price and the euro to dollar rate. '
+           f'The European Central Bank publishes euro reference rates at around 16:00 CET each working day, for information only and not for trading (<a href="{ecb}" rel="noopener" target="_blank">euro foreign exchange reference rates, ECB</a>).</p>')
+    if ref_has("EUR"):
+        r = REF_FX["rates"]["EUR"]
+        d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+        out += (f'<p>Example only, at the last reported price ({d}): spot gold was {money_ref(REF["oz"])} per troy ounce and one US dollar bought {r:.6f} euros, '
+                f'so one ounce of pure gold was {money_ref(REF["oz"])} × {r:.6f} = {money_ref(REF["oz"], "EUR")}, and one gram {money_ref(REF["oz"], "EUR")} ÷ 31.1035 = {money_ref(ref_karat_g(24), "EUR")}. '
+                f'For 18K (750) multiply the gram figure by 0.75: {money_ref(ref_karat_g(18), "EUR")}.</p>')
+    rates = [("Germany", 19), ("France", 20), ("Austria", 20), ("Spain", 21), ("Netherlands", 21), ("Belgium", 21), ("Italy", 22), ("Ireland", 23), ("Portugal", 23), ("Greece", 24), ("Finland", 25.5)]
+    w = 10
+    if ref_has("EUR"):
+        gv = ref_karat_g(18) * w
+        head = f'<th scope="col">VAT on {w} g of 18K at gold value (example)</th><th scope="col">Gold value plus VAT (example)</th>'
+        rows = "".join(f'<tr><th scope="row">{c}</th><td>{v:g}%</td><td>{money_ref(gv * v / 100, "EUR")}</td><td>{money_ref(gv * (1 + v / 100), "EUR")}</td></tr>' for c, v in rates)
+        note = (f'<p>Example only: a {w} g 18K (750) chain holds {w * 0.75:.1f} g of pure gold, worth {money_ref(gv, "EUR")} at the last reported price. '
+                'The table adds each country&apos;s standard VAT to that gold value alone. A shop price also includes the making charge and the shop&apos;s margin, and VAT is charged on the whole price, so a real receipt is higher.</p>')
+    else:
+        head, note = "", ""
+        rows = "".join(f'<tr><th scope="row">{c}</th><td>{v:g}%</td></tr>' for c, v in rates)
+    out += (f'<h2 id="eur-vat">VAT on gold jewellery in euro countries</h2>'
+            f'<p>Jewellery is not investment gold, so it carries the standard VAT rate of the country where it is sold. Each Member State sets its own rate, and the European Commission lists them; confirm the current rate with the national tax authority before you rely on it '
+            f'(<a href="{vat}" rel="noopener" target="_blank">VAT rules and rates, Your Europe, last checked 13 Jul 2026</a>).</p>'
+            f'<div class="tbl-wrap"><table class="tbl"><caption>Standard VAT rates on gold jewellery in euro countries (European Commission, last checked 13 Jul 2026)</caption><thead><tr><th scope="col">Country</th><th scope="col">Standard VAT</th>{head}</tr></thead><tbody>{rows}</tbody></table></div>{note}'
+            '<p>Bars of 995 or finer and qualifying coins of 900 or finer are exempt in every one of these countries under the investment gold scheme described above. A private person selling jewellery to a dealer charges no VAT, and the dealer pays below the gold value; '
+            '<a href="/guides/gold-premium-over-spot/">gold premium over spot</a> explains how to compare a bar or coin price with the gold value.</p>')
+    return out
+
+
 def _chf_block():
     """Swiss VAT on gold by product and an 18K watch case example for /gold-price/chf/ (A03, 15 Dec, task 202612091326)."""
     from registry import ref_has, ref_karat_g, money_ref
@@ -1049,7 +1088,7 @@ def _bdt_today():
     return vori, g, f"{d.day} {d.strftime('%B %Y')}", prev
 
 
-EXTRA = {"usd": _usd_block, "bdt": _bajus_block, "inr": lambda: _national_block("inr"), "pkr": lambda: _national_block("pkr"), "aed": lambda: _national_block("aed"), "try": lambda: _try_block() + _try_shops(), "cad": _cad_block, "aud": _aud_block, "sgd": _sgd_block, "myr": _myr_block, "egp": _egp_block, "ngn": _ngn_block, "php": _php_block, "idr": _idr_block, "lkr": _lkr_block, "hkd": _hkd_block, "sar": _sar_block, "thb": _thb_block, "jpy": _jpy_block, "chf": _chf_block, "dkk": _dkk_block, "kes": _kes_block, "mxn": _mxn_block}
+EXTRA = {"usd": _usd_block, "bdt": _bajus_block, "inr": lambda: _national_block("inr"), "pkr": lambda: _national_block("pkr"), "aed": lambda: _national_block("aed"), "try": lambda: _try_block() + _try_shops(), "cad": _cad_block, "aud": _aud_block, "sgd": _sgd_block, "myr": _myr_block, "egp": _egp_block, "ngn": _ngn_block, "php": _php_block, "idr": _idr_block, "lkr": _lkr_block, "hkd": _hkd_block, "sar": _sar_block, "thb": _thb_block, "jpy": _jpy_block, "chf": _chf_block, "eur": _eur_block, "dkk": _dkk_block, "kes": _kes_block, "mxn": _mxn_block}
 
 
 UNITS = {"bdt": "gram and vori", "inr": "gram and 10 grams", "pkr": "tola and 10 grams", "npr": "tola and 10 grams",
