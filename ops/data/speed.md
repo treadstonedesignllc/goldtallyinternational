@@ -226,3 +226,37 @@ Notes:
 - Kenya section (A03) added about 4 KB raw to /kes/, CLS 0.
 - Images (A14): 110 800 px copies, none over 100 KB. 3 of the 1200 px originals over 100 KB (largest how-to-buy-gold-in-the-usa 149 KB), loaded only by 2x desktops. 2 guides have no photo (skin green, BAJUS history). Largest /og/ preview 49 KB.
 - Live: CEO confirms.
+
+## 2026-12-17T04:25Z (build of 218 pages)
+
+Request counts now include 5 entries the older test browser did not list (3 blocked feed calls to xaus.com and open.er-api.com, 2 favicons). Comparable count = Requests minus 5. The 15 Dec build, rebuilt and measured today, gives the same 13 on the homepage, so the jump is the test browser, not the site.
+
+| Page | FCP ms | LCP ms | CLS | Requests (comparable) | KB transferred | Largest image | Render-blocking | LCP element |
+|---|---|---|---|---|---|---|---|---|
+| / | 748 | 1180 (1207, 1565 on reruns) | 0.011 | 13 (8) | 272 | logo.webp 20 KB | none | p.h2-today-n |
+| /my-gold/ | 721 | 728 | 0 | 15 (10) | 329 | logo.webp 20 KB | none | p.lede |
+| /gold-market-signal/ | 755 | 755 | 0.016 | 13 (8) | 272 | logo.webp 20 KB | none | p.sx-lede |
+| /gold-price/ | 731 | 736 | 0 | 12 (7) | 248 | logo.webp 20 KB | none | p.lede |
+| /gold-price/bdt/ | 732 | 741 | 0 | 12 (7) | 256 | logo.webp 20 KB | none | p.lede |
+| /gold-price/22k/ | 729 | 729 | 0 | 12 (7) | 247 | logo.webp 20 KB | none | p.lede |
+| /guides/ | 788 | 788 | 0 | 12 (7) | 298 | logo.webp 20 KB | none | p.lede |
+| /guides/gold-facts-and-figures/ | 733 | 1329 | 0.005 | 13 (8) | 278 | 800 px photo 36 KB | none | img |
+| /tools/ | 728 | 736 | 0 | 12 (7) | 231 | logo.webp 20 KB | none | p.lede |
+| /gold-market-report/ | 737 | 737 | 0 | 12 (7) | 224 | logo.webp 20 KB | none | p.lede |
+| /gold-price/usd/ | 737 | 743 | 0 | 12 (7) | 265 | logo.webp 20 KB | none | p.lede |
+| /gold-price/brl/ | 721 | 745 | 0 | 12 (7) | 251 | logo.webp 20 KB | none | p.lede |
+| /gold-price/php/ | 729 | 736 | 0 | 12 (7) | 259 | logo.webp 20 KB | none | p.lede |
+| /gold-price/kes/ | 731 | 731 | 0 | 12 (7) | 255 | logo.webp 20 KB | none | p.lede |
+| /hi/gold-price/inr/ | 757 | 800 | 0 | 13 (8) | 254 | logo.webp 20 KB | none | p.lede |
+| /gold-price/eur/ (new section, A03) | 735 | 735 | 0 | 12 (7) | 256 | logo.webp 20 KB | none | p.lede |
+| /tools/gold-price-on-a-date/ (new tool, A29) | 719 | 719 | 0 | 12 (7) | 241 | logo.webp 20 KB | none | p.lede |
+| /guides/fed-rate-decision-and-gold/ (A16) | 745 | 1159 | 0 | 13 (8) | 270 | 800 px photo | none | img |
+| /guides/how-to-buy-gold-in-the-philippines/ (A33) | 732 | 1135 | 0.001 | 13 (8) | 260 | 800 px photo | none | img |
+| /silver-price/ | 741 | 760 | 0 | 12 (7) | 241 | logo.webp 20 KB | none | p.lede |
+
+Notes:
+- All 20 pages within budget (LCP under 2.5 s, CLS under 0.1); no regression, no code change this run.
+- Homepage LCP 1,180 to 1,565 ms versus 768 on 15 Dec: the LCP element is the "today" figure painted by the price fallback after market-brief.json, so it moves with when the blocked feed call fails in this test. The 15 Dec build measured today gives 1,623 ms with byte-identical files, so this is test timing, not a site change. Watch next run.
+- New pages: /eur/ section added about 9 KB raw HTML (147 KB, 33 KB gzip), CLS 0; the date tool is 133 KB HTML, 30 KB gzip, CLS 0.
+- Images (A14): 109 photos and 109 800 px copies, none of the copies over 100 KB (largest 99 KB, how-to-buy-gold-in-the-usa). 4 of the 1200 px originals over 100 KB (largest 152 KB), loaded only by 2x desktops. 3 guides have no photo: bajus-gold-price-history, how-to-buy-gold-bars and how-to-redeem-sovereign-gold-bonds (the last two after A14's photo review 9 rejections; replacements are A14's). Skin-green guide now has its photo. Largest /og/ preview 49 KB.
+- Live: CEO confirms.
