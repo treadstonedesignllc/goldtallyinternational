@@ -187,6 +187,12 @@ def main():
                 if plat in ch and plat not in ledger[nn]["channels"] and when > now + timedelta(minutes=5):
                     schedule(nn, when, ch, ledger, only=plat)
         return
+    if mode == "only":   # only PLATFORM NN [MIN]: post an existing reel to one platform
+        plat, nn = sys.argv[2].split()[:2] if len(sys.argv) == 3 else sys.argv[2:4]
+        rest = (sys.argv[2].split()[2:] if len(sys.argv) == 3 else sys.argv[4:])
+        mins = int(rest[0]) if rest else 10
+        ledger.setdefault(nn, {"title": texts(nn)[0], "scheduled_dhaka": (now + timedelta(minutes=mins)).strftime("%Y-%m-%d %H:%M"), "channels": []})
+        schedule(nn, now + timedelta(minutes=mins), ch, ledger, only=plat); return
     if mode == "one":
         nn = sys.argv[2]
         mins = int(sys.argv[3]) if len(sys.argv) > 3 else 10
