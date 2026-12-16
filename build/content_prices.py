@@ -825,7 +825,7 @@ def _idr_block():
     """Rupiah gold value by kadar and a jewellery VAT example for /gold-price/idr/."""
     import figs
     g24 = figs.g(24, "IDR")
-    ks = [("24K (99.99%)", 1.0), ("22K", 0.9167), ("18K (75%)", 0.75)]
+    ks = [("24K", 1.0), ("22K", 0.9167), ("18K (75%)", 0.75)]
     rows = "".join(f'<tr><th scope="row">{a}</th><td>{f * 100:.2f}%</td><td>{figs.money(g24 * f, "IDR", 0)}</td></tr>' for a, f in ks)
     w, mk = 5, 150000
     price = w * (g24 * 0.75 + mk)
@@ -833,6 +833,7 @@ def _idr_block():
     return (f'<h2>Gold value per gram in rupiah by kadar</h2>'
             f'<p>Example figures only, from the example 24K price; the board above shows the live price.</p>'
             f'<div class="tbl-wrap"><table class="tbl"><caption>Gold value per gram by purity in Indonesia (example figures)</caption><thead><tr><th scope="col">Purity</th><th scope="col">Gold content</th><th scope="col">Gold value per gram</th></tr></thead><tbody>{rows}</tbody></table></div>'
+            f'<p>The 24K row counts 24K as pure gold (100%), as the price board does. An Antam Logam Mulia bar is 99.99% fine, so its gold content is 0.01% below that row. Correction, 16 Dec 2026: this row was labelled 99.99% while its figures used 100%.</p>'
             f'<h2>Worked example: a 5 g 18K ring from a trader</h2>'
             f'<p>Example figures only. Gold at {figs.money(g24 * 0.75, "IDR", 0)} per gram of 18K plus a workmanship charge of Rp{mk:,} per gram (an example rate; each shop sets its own) gives {figs.money(price, "IDR", 0)} for 5 g. VAT at the 1.1% effective rate for a trader selling to a final consumer under PMK 48/2023 is {figs.money(vat, "IDR", 0)}, for a total of {figs.money(price + vat, "IDR", 0)}. No PPh 22 is collected from a final consumer. Try your own figures in the <a href="/tools/jewellery-price-calculator/">jewellery price calculator</a>, and see <a href="/guides/how-to-buy-gold-bars/">how to buy gold bars</a> and <a href="/guides/how-to-spot-fake-gold-bars/">how to spot fake gold bars</a>.</p>')
 
