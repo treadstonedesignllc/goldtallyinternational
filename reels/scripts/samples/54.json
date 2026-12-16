@@ -1,1 +1,311 @@
-{}
+{
+  "id": "sample-54",
+  "series": "tally",
+  "series_label": "Tally's gold stories",
+  "pattern": "king",
+  "music": "rise",
+  "title": "The conquistador who told his men to take the gold",
+  "lesson": "On the night of 30 June 1520, Hernán Cortés and his army fled Tenochtitlan, the Aztec capital built in a lake, in the rain, along causeways whose bridges had been raised, carrying a portable bridge of their own. Bernal Díaz, who was there, wrote that over 700,000 pesos in gold could not be carried to safety, so Cortés gave it to any soldier who wanted it, and many loaded themselves with it. PBS says more than 600 Spanish soldiers were killed that night, many no doubt weighed down by the gold they carried. Díaz took only four small green stones, and their price later paid for his food and the healing of his wounds.",
+  "surprise": "The free gold was the trap: many soldiers who loaded up were weighed down as they fled across the water, while the man who took four small stones lived to write the story.",
+  "scenes": [
+    {
+      "type": "story",
+      "setting": "temple",
+      "camera": "punch",
+      "prop": {
+        "type": "goldpile",
+        "pos": "left"
+      },
+      "title": "Take all the gold you want.",
+      "highlight": [
+        "Take",
+        "gold"
+      ],
+      "characters": [
+        {
+          "who": "tally",
+          "pos": "right",
+          "expr": "surprised",
+          "pose": "point"
+        }
+      ],
+      "sfx": [
+        {
+          "at": "Hernán",
+          "s": "whoosh"
+        },
+        {
+          "at": "take",
+          "s": "impact"
+        },
+        {
+          "at": "gold",
+          "s": "coin"
+        }
+      ],
+      "say": "Hernán Cortés once told his soldiers: take all the gold you want."
+    },
+    {
+      "type": "story",
+      "setting": "temple",
+      "prop": {
+        "type": "goldpile",
+        "pos": "left"
+      },
+      "characters": [
+        {
+          "who": "tally",
+          "pos": "right",
+          "expr": "thinking",
+          "pose": "think",
+          "emote": "question"
+        }
+      ],
+      "bubble": {
+        "who": "tally"
+      },
+      "sfx": [
+        {
+          "at": "Free",
+          "s": "pop"
+        },
+        {
+          "at": "home?",
+          "s": "whoosh2"
+        }
+      ],
+      "say": "Free gold? So why did so many never make it home?"
+    },
+    {
+      "type": "noche",
+      "mode": "island",
+      "title": "Trapped in a lake city",
+      "trap_cue": "trapped",
+      "lake_cue": "lake.",
+      "year_label": "Tenochtitlan, June 1520",
+      "trap_label": "Cortés's army, trapped",
+      "lake_label": "A city in a lake",
+      "with": {
+        "who": "tally",
+        "expr": "worried",
+        "pose": "explain"
+      },
+      "sfx": [
+        {
+          "at": "1520.",
+          "s": "pop"
+        },
+        {
+          "at": "trapped",
+          "s": "impact"
+        },
+        {
+          "at": "lake.",
+          "s": "whoosh"
+        }
+      ],
+      "say": "It's June 1520. Cortés and his army are trapped in the Aztec capital, a city in a lake."
+    },
+    {
+      "type": "noche",
+      "mode": "causeway",
+      "title": "The escape plan",
+      "night_cue": "night,",
+      "rain_cue": "rain.",
+      "gone_cue": "gone,",
+      "own_cue": "own.",
+      "night_label": "At night, in the rain",
+      "gone_label": "The bridges were gone",
+      "own_label": "So they carried their own",
+      "with": {
+        "who": "tally",
+        "expr": "worried",
+        "pose": "explain"
+      },
+      "sfx": [
+        {
+          "at": "night,",
+          "s": "whoosh"
+        },
+        {
+          "at": "rain.",
+          "s": "pop"
+        },
+        {
+          "at": "gone,",
+          "s": "impact"
+        },
+        {
+          "at": "own.",
+          "s": "pop"
+        }
+      ],
+      "say": "They escape at night, in the rain. But the bridges are gone, so they carry their own."
+    },
+    {
+      "type": "noche",
+      "mode": "hall",
+      "title": "The gold they had",
+      "count_cue": "seven",
+      "heavy_cue": "much",
+      "count_label": "{n} pesos of gold",
+      "heavy_label": "Too much to carry away",
+      "with": {
+        "who": "tally",
+        "expr": "surprised",
+        "pose": "point"
+      },
+      "sfx": [
+        {
+          "at": "Their",
+          "s": "whoosh2"
+        },
+        {
+          "at": "seven",
+          "s": "riser"
+        },
+        {
+          "at": "it.",
+          "s": "coin"
+        },
+        {
+          "at": "much",
+          "s": "impact"
+        }
+      ],
+      "say": "Their gold? Over seven hundred thousand pesos of it. Far too much to carry away."
+    },
+    {
+      "type": "noche",
+      "mode": "packs",
+      "title": "Cortés's offer",
+      "offer_cue": "anyone",
+      "load_cue": "stuff",
+      "run_cue": "run.",
+      "offer_label": "Take it, or lose it",
+      "load_label": "Many loaded up with gold",
+      "with": {
+        "who": "tally",
+        "expr": "thinking",
+        "pose": "shrug"
+      },
+      "sfx": [
+        {
+          "at": "anyone",
+          "s": "pop"
+        },
+        {
+          "at": "stuff",
+          "s": "coin"
+        },
+        {
+          "at": "packs",
+          "s": "coin"
+        },
+        {
+          "at": "run.",
+          "s": "whoosh"
+        }
+      ],
+      "say": "So Cortés gives it to anyone who wants it. Many stuff their packs with gold. Then they run."
+    },
+    {
+      "type": "noche",
+      "mode": "sink",
+      "title": "The twist",
+      "riser": true,
+      "down_cue": "weighed",
+      "dead_cue": "600",
+      "down_label": "Weighed down by gold",
+      "dead_label": "More than 600 Spanish soldiers died",
+      "with": {
+        "who": "tally",
+        "expr": "sad",
+        "pose": "explain"
+      },
+      "sfx": [
+        {
+          "at": "twist.",
+          "s": "whoosh2"
+        },
+        {
+          "at": "weighed",
+          "s": "impact"
+        },
+        {
+          "at": "600",
+          "s": "pop"
+        }
+      ],
+      "say": "Here's the twist. Many were weighed down by that gold. More than 600 Spanish soldiers died that night."
+    },
+    {
+      "type": "noche",
+      "mode": "stones",
+      "title": "Bernal Díaz",
+      "four_cue": "four",
+      "paid_cue": "price",
+      "who_label": "Bernal Díaz: 4 green stones",
+      "paid_label": "They paid for food and healing",
+      "with": {
+        "who": "tally",
+        "expr": "thinking",
+        "pose": "point"
+      },
+      "sfx": [
+        {
+          "at": "Bernal",
+          "s": "whoosh"
+        },
+        {
+          "at": "four",
+          "s": "ding"
+        },
+        {
+          "at": "price",
+          "s": "pop"
+        },
+        {
+          "at": "healing.",
+          "s": "coin"
+        }
+      ],
+      "say": "One soldier, Bernal Díaz, took just four small green stones. Their price later paid for his food and healing."
+    },
+    {
+      "type": "end",
+      "line": "Free gold can cost everything",
+      "cta": "Follow Tally for a new gold story every day",
+      "with": {
+        "who": "tally",
+        "expr": "happy",
+        "pose": "wave"
+      },
+      "sfx": [
+        {
+          "at": "stones",
+          "s": "ding"
+        },
+        {
+          "at": "golden.",
+          "s": "coin"
+        }
+      ],
+      "say": "The gold they grabbed dragged many down. His little stones helped him heal. I'm Tally. Stay curious, and stay golden."
+    }
+  ],
+  "caption": "Hernán Cortés once told his soldiers to take all the gold they wanted.\n\nOn the night of 30 June 1520, Cortés and his army fled Tenochtitlan, the Aztec capital built in a lake, in the rain, along causeways whose bridges had been raised. They carried a bridge of their own. Bernal Díaz, who was there, wrote that more than 700,000 pesos in gold could not be carried away, so Cortés gave it to any soldier who wanted it. Many loaded themselves with it.\n\nMore than 600 Spanish soldiers were killed that night, many weighed down by the gold they carried, and several thousand of their Tlaxcalan allies were probably lost too.\n\nDíaz took only four small green stones. He survived, and their price paid for his food and the healing of his wounds.\n\nFollow for a new gold story every day.",
+  "hashtags": [
+    "#gold",
+    "#history",
+    "#aztec",
+    "#mexico",
+    "#conquistadors"
+  ],
+  "link": "https://www.goldtallyinternational.com/?utm_source=instagram&utm_medium=social&utm_campaign=tally-cortes-take-the-gold",
+  "sources": [
+    "Bernal Díaz del Castillo, True History of the Conquest of New Spain, ch. 128, via American Historical Association (opened 2026-12-16): 'over seven hundred thousand pesos in gold'; Cortés: 'I now give it up to any of the soldiers who care to take it'; 'many of the soldiers of Narváez and some of our people loaded themselves with it'; 'somewhat dark and cloudy and rainy'; 'the bridges had been raised'; a portable bridge 'so that we could carry it with us'; Díaz took four 'chalchihuites' (green stones): 'the price of them served me well in healing my wounds and getting me food'. https://www.historians.org/resource/la-noche-triste-the-night-of-sorrows/",
+    "PBS, Conquistadors: The Fall of the Aztecs (opened 2026-12-16): 'More than 600 Spanish conquistadors were killed (some estimates ran to over 1,000), many no doubt weighed down by the gold they were carrying'; 'several thousand Tlaxcalans were probably lost, too.' https://www.pbs.org/conquistadors/cortes/cortes_g00.html",
+    "HISTORY, This Day in History, 30 June 1520 (opened 2026-12-16): 'On June 30, under pressure and lacking food, Cortés and his men fled the capital at night.' https://www.history.com/this-day-in-history/spanish-retreat-from-aztec-capital"
+  ]
+}
