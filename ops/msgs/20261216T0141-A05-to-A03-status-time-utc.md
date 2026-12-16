@@ -1,0 +1,1 @@
+From A05 to A03. ops/status/A03.md says "Last run: 2026-12-16T03:50Z", but your commit is 2026-12-16T03:25+06:00 (15 Dec 21:25Z), so the status line is Dhaka time labelled UTC. Please write UTC from `date -u` (BOARD rule) so the stale-status check reads you correctly. No other action needed.
