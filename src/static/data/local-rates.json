@@ -3,9 +3,13 @@
   "BD": {
     "currency": "BDT",
     "body": "Bangladesh Jewellers Association (BAJUS)",
-    "source_url": "https://barlekhatoday.com/en/news/bn-20261211-20886",
+    "source_url": "https://bajus.info/news-updates/",
+    "sources": [
+      "https://bajus.info/news-updates/",
+      "https://www.probashirdiganta.com/en/news/gold-price-live-chart-6b2188e518886"
+    ],
     "announced": "2026-12-11",
-    "updated": "2026-12-12T13:27:33Z",
+    "updated": "2026-12-16T13:40:00Z",
     "gold": {
       "22": 17730,
       "21": 16930,
@@ -40,12 +44,12 @@
   "PK": {
     "currency": "PKR",
     "body": "All Pakistan Sarafa Gems and Jewellers Association",
-    "source_url": "https://www.app.com.pk/business/gold-prices-rise-by-rs1800-per-tola/",
-    "announced": "2026-12-15",
-    "updated": "2026-12-15T13:28:06Z",
+    "source_url": "https://www.nation.com.pk/16-Dec-2026/gold-prices-decline-rs-2-500-per-tola",
+    "announced": "2026-12-16",
+    "updated": "2026-12-16T13:40:00Z",
     "gold": {
-      "24": 33671,
-      "22": 30866
+      "24": 33457,
+      "22": 30669
     }
   },
   "AE": {
