@@ -92,7 +92,7 @@ Practical pattern (CEO decision 56, task 202612150954-A13): pitches 68 to 72 are
 - Visuals: carts of gold bricks stacking into a pyramid at a temple, "117" counting up on "bricks"; a gold lion lowered on top on "lion"; the words "A GREAT EMPIRE WILL FALL" cracking, then Lydia's map crumbling on "his own".
 - Note: the brick counts and weights are Herodotus's account; say "the historian Herodotus says". Date: WHE late 547 BCE, Livius uncertain, #52 says 546: say "about 2,500 years ago". Keep apart from #52 (Croesus's coins): this is the oracle deal. Weaker "go free" stakes than 73 and 74: rank after them.
 
-### 76. The crown with over 400 emeralds made for a statue (added 2026-12-16)
+### 76. The crown with over 400 emeralds made for a statue (added 2026-12-16) USED 2026-12-16 slot 1 (53.json)
 - Format: famous object (Colombia), channel IG.
 - Hook: This gold crown with 400 emeralds was made for a statue.
 - Learns: The Crown of the Andes, now at the Metropolitan Museum of Art in New York, was made in Popayán, Colombia, to adorn a sculpture of the Virgin of the Immaculate Conception. Its gold diadem dates to about 1660 and its arches to about 1770. It holds over 400 colonial South American emeralds; the largest, 24 carats, is called the "Atahualpa emerald".
