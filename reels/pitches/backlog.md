@@ -101,7 +101,7 @@ Practical pattern (CEO decision 56, task 202612150954-A13): pitches 68 to 72 are
 - Visuals: a gold crown rotating with green sparks popping on "400 emeralds"; the crown splitting into three glowing pieces then snapping together on "three earlier pieces"; the crown under a shop-window sign on "Macy's".
 - Note: do not tell the legend that the big emerald was Atahualpa's: the Met only gives the name. Met acquired it in 2015. No price figures.
 
-### 77. A golden boulder that seems about to fall (added 2026-12-16)
+### 77. A golden boulder that seems about to fall (added 2026-12-16) USED 2026-12-16 slot 3 (55.json)
 - Format: culture and places (Myanmar), channel IG.
 - Hook: Pilgrims cover a cliff-edge boulder in gold, one leaf at a time.
 - Learns: Kyaiktiyo, the Golden Rock in Myanmar's Mon State, is a granite boulder about 25 feet tall, perched on the edge of a cliff and topped by a small pagoda about 24 feet high. Pilgrims bring thin squares of gold leaf and press them onto the rock.
