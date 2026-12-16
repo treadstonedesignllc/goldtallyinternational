@@ -43,7 +43,7 @@ guide("how-to-buy-gold-in-the-usa", "How to buy gold in the US: dealers, tax and
 <p>There is no federal sales tax, and each state sets its own rule on coins and bullion. Two examples:</p>
 <ul>
 <li><strong>Texas:</strong> under Texas Comptroller rule 34 TAC 3.336, sales of gold, silver and numismatic coins and of gold, silver and platinum bullion have been exempt from sales and use tax since 1 October 2013. The exemption does not cover jewellery.</li>
-<li><strong>California:</strong> under CDTFA Regulation 1599, sales of bullion and numismatic coins are exempt only when they are sales in bulk, which from 1 July 2023 means a total market value of $2,000 or more in one transaction, as defined in the regulation. Smaller sales can be taxable.</li>
+<li><strong>California:</strong> under CDTFA Regulation 1599, sales of bullion and numismatic coins are exempt only when they are sales in bulk, which from 1 July 2023 means a total market value of $2,000 or more in one transaction, as defined in the regulation. The threshold was $1,500 for sales from 1 January 2009 until 1 July 2023. Smaller sales can be taxable.</li>
 </ul>
 <p>Other states have their own rules and thresholds. Before you buy, check your state tax agency's website and ask the dealer which tax it will charge.</p>
 
@@ -70,7 +70,9 @@ guide("how-to-buy-gold-in-the-usa", "How to buy gold in the US: dealers, tax and
             ("Can I hold gold in an IRA?", "The IRS applies the collectibles restrictions to IRAs, with exceptions for certain gold, silver and platinum coins described in 31 USC 5112 and for certain bullion held by a bank or approved non bank trustee. The CFTC warns that collectible coins cannot be held in a self directed IRA.")],
       tools=[("/gold-price/usd/", "Gold price in US dollars"), ("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/gold-unit-converter/", "Gold Unit Converter")],
       keyfigs=[("American Buffalo fineness", ".9999"), ("Max collectibles tax rate", "28%"), ("Form 8300 cash threshold", "over $10,000")],
-      howto=_us_steps, date="2026-12-08", cat="howto",
+      howto=_us_steps, date="2026-12-08", updated="2026-12-16", cat="howto",
       sources=[("IRS: Topic no. 409, Capital gains and losses (collectibles taxed at a maximum 28%; long term means held more than one year)", "https://www.irs.gov/taxtopics/tc409"),
                ("IRS: About Form 8300, Report of Cash Payments Over $10,000 Received in a Trade or Business", "https://www.irs.gov/form8300"),
-               ("United States Mint: Bullion coins (sold through authorized purchasers, not directly to the public)", "https://www.usmint.gov/coin-programs/bullion-coins/")])
+               ("United States Mint: Bullion coins (sold through authorized purchasers, not directly to the public)", "https://www.usmint.gov/coin-programs/bullion-coins/"),
+               ("Texas Administrative Code: 34 TAC 3.336, Currency, certain coins, and gold, silver, and platinum bullion (exempt from 1 October 2013; jewellery not exempt)", "https://www.law.cornell.edu/regulations/texas/34-Tex-Admin-Code-SS-3-336"),
+               ("CDTFA: Regulation 1599, Coins, medals, medallions, bullion and stamps (sales in bulk of $2,000 or more from 1 July 2023)", "https://cdtfa.ca.gov/lawguides/vol1/sutr/1599.html")])

@@ -14,7 +14,7 @@ for _m in (0.0, 0.30, 1.00, 3.00):
     _spread_rows.append([f"{_m * 100:.0f}% above gold value", money(7500, dp=0), money(_val, dp=0), f"{_val / _pg:,.1f} g", money(7500 - _val, dp=0)])
 
 guide("how-to-hold-gold-in-an-ira", "Gold IRA rules: what the IRS allows and how it works", "Gold IRA rules",
-      "Gold IRA rules explained: which gold coins and bullion the IRS allows, why a trustee must hold it, 2026 limits, the home storage case, fees and scam warnings.",
+      "Gold IRA rules explained: which gold coins and bullion the IRS allows, why a trustee must hold it, 2026 and 2027 limits, the home storage case, fees and scam warnings.",
       "sell", 9, EX + f'''
 <p><strong>Under US tax law, an IRA may not invest in collectibles, but it may hold certain gold coins and gold bullion of a set fineness, as long as a bank or an IRS approved non bank trustee keeps physical possession of the metal.</strong> If the IRA buys a collectible, or the owner keeps the gold at home, the IRS treats its cost as a distribution, which is generally taxed as ordinary income and may carry a 10% additional tax. A "gold IRA" is not a separate kind of account: it is a dealer's name for a self directed IRA that holds metal.</p>
 
@@ -42,12 +42,12 @@ guide("how-to-hold-gold-in-an-ira", "Gold IRA rules: what the IRS allows and how
 ], "McNulty v. Commissioner: amounts reported by the Journal of Accountancy")}
 <p>Offers of a "home storage gold IRA" run against this ruling and against the IRS requirement that a trustee hold the metal.</p>
 
-<h2>How much can go into an IRA in 2026?</h2>
-<p>The annual contribution limit applies whatever the IRA holds, metal included. The IRS announced the 2026 figures on 13 November 2025.</p>
-{tbl(["Limit", "2025", "2026"], [
-    ["IRA contribution limit", "$7,000", "$7,500"],
-    ["Extra catch up contribution, age 50 and over", "$1,000", "$1,100"],
-], "IRA contribution limits for 2025 and 2026 (IRS, IR-2025-111)")}
+<h2>How much can go into an IRA in 2026 and 2027?</h2>
+<p>The annual contribution limit applies whatever the IRA holds, metal included. The IRS announced the 2026 figures on 13 November 2025 and the 2027 figures on 12 November 2026: the IRA limit stays at $7,500 for 2027 and the catch up contribution for people aged 50 and over stays at $1,100.</p>
+{tbl(["Limit", "2025", "2026", "2027"], [
+    ["IRA contribution limit", "$7,000", "$7,500", "$7,500"],
+    ["Extra catch up contribution, age 50 and over", "$1,000", "$1,100", "$1,100"],
+], "IRA contribution limits for 2025 to 2027 (IRS, IR-2025-111 and IR-2026-136)")}
 <p>Larger sums usually reach a self directed IRA by moving existing retirement money. If you receive a distribution and roll it into another IRA yourself, the IRS says the rollover must be completed by the 60th day after you receive it. The CFTC, FINRA and the North American Securities Administrators Association warned in March 2024 that fraudulent dealers often push people to roll retirement plans into metals. Confirm the current limits and rollover rules with the IRS or a tax adviser before acting.</p>
 
 <h2>What does a gold IRA cost?</h2>
@@ -72,14 +72,15 @@ guide("how-to-hold-gold-in-an-ira", "Gold IRA rules: what the IRS allows and how
       faqs=[("Can I keep my IRA gold at home?", "No. The IRS says IRA bullion must be in the physical possession of a bank or an approved non bank trustee. In McNulty v. Commissioner (2021) the US Tax Court held that coins kept in the owner's home safe were taxable distributions."),
             ("What gold is allowed in an IRA?", "Certain gold coins described in 31 USC 5112, coins issued under the laws of a US state, and gold bullion of the fineness the IRS requires, held by a trustee. Ask the trustee which products it accepts."),
             ("What happens if my IRA buys a collectible coin?", "The IRS treats the cost as a distribution in the year of purchase. It is generally taxed as ordinary income and a 10% additional tax may apply."),
-            ("How much can I put into an IRA in 2026?", "The IRS limit for 2026 is $7,500, plus a $1,100 catch up contribution for people aged 50 and over."),
+            ("How much can I put into an IRA in 2026?", "The IRS limit for 2026 is $7,500, plus a $1,100 catch up contribution for people aged 50 and over. The IRS announced on 12 November 2026 that both figures stay the same for 2027."),
             ("Is a gold IRA a special type of account?", "No. FINRA says gold IRA is a label dealers use for a self directed IRA that holds metal. The CFTC says there are no special tax breaks for self directed IRAs.")],
       tools=[("/gold-price/usd/", "Gold price in US dollars"), ("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/guides/gold-facts-and-figures/", "Gold facts and figures")],
-      keyfigs=[("IRA limit 2026", "$7,500"), ("Catch up, 50 and over", "$1,100"), ("Rollover deadline", "60 days")],
-      howto=_ira_steps, date="2026-12-10", cat="howto",
+      keyfigs=[("IRA limit 2026 and 2027", "$7,500"), ("Catch up, 50 and over", "$1,100"), ("Rollover deadline", "60 days")],
+      howto=_ira_steps, date="2026-12-10", updated="2026-12-16", cat="howto",
       sources=[("IRS: Retirement plans FAQs regarding IRAs", "https://www.irs.gov/retirement-plans/retirement-plans-faqs-regarding-iras"),
                ("IRS: Investments in collectibles in individually directed qualified plan accounts", "https://www.irs.gov/retirement-plans/investments-in-collectibles-in-individually-directed-qualified-plan-accounts"),
                ("IRS: 401(k) limit increases to $24,500 for 2026, IRA limit increases to $7,500 (IR-2025-111, 13 November 2025)", "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500"),
+               ("IRS: 401(k) limit increases to $25,500 for 2027, IRA limit remains $7,500 (IR-2026-136, 12 November 2026)", "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500"),
                ("Journal of Accountancy: Don't try this at home, on McNulty v. Commissioner (March 2022)", "https://www.journalofaccountancy.com/issues/2022/mar/gold-coins-taxpayer-home-taxable-ira-distributions.html"),
                ("CFTC: Lies versus facts, the truth behind gold and silver IRA scams (March 2024)", "https://www.cftc.gov/sites/default/files/2024/03/MetalsIRALies_0.pdf"),
                ("CFTC: Joint effort launches to warn retirees about precious metals fraud (release 8881-24, 20 March 2024)", "https://www.cftc.gov/PressRoom/PressReleases/8881-24"),

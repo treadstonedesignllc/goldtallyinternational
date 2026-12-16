@@ -1,3 +1,20 @@
+def _pk_latest():
+    """Latest APGJSA rate from src/static/data/local-rates.json (kept by A04), added by A11 on 16 Dec 2026.
+    Falls back to the dated Dawn record of 29 January 2026."""
+    from content_prices import national_rate
+    e, when = national_rate("pkr")
+    gr = (e or {}).get("gold", {})
+    if not e or "24" not in gr:
+        return ("Dawn, for example, reported on 29 January 2026 that the All Pakistan Sarafa Gems and Jewellers Association "
+                "had set 24K gold at Rs 551,662 per tola and Rs 472,961 per 10 grams.")
+    src = e.get("source_url", "")
+    cite = f' (<a href="{src}" rel="noopener" target="_blank">source</a>)' if src else ""
+    k22 = f" and Rs {gr['22']:,} per gram for 22K" if "22" in gr else ""
+    return (f"The latest rate we hold from the All Pakistan Sarafa Gems and Jewellers Association, of {when}, was Rs {gr['24']:,} per gram for 24K, "
+            f"about Rs {gr['24'] * TOLA:,.0f} per tola,{k22}{cite}. Per tola figures here are the per gram rate multiplied by 11.6638, "
+            "so they can differ by a few rupees from the announced tola rate.")
+
+
 _pk_k = [24, 22, 21, 18]
 _pk_rows = [[f"{k}K", money(g(k, "PKR"), "PKR", 0), money(g(k, "PKR") * TOLA, "PKR", 0), money(g(k, "PKR") * 10, "PKR", 0)] for k in _pk_k]
 
@@ -20,7 +37,7 @@ guide("how-to-buy-gold-in-pakistan", "How to buy gold in Pakistan: tola rates an
 <ol>{"".join(f"<li><strong>{a}.</strong> {b}</li>" for a, b in _pk_steps)}</ol>
 
 <h2>How the daily gold rate is set</h2>
-<p>The daily gold rate in Pakistan is announced by sarafa (bullion trader) associations, and newspapers report it each day. Dawn, for example, reported on 29 January 2026 that the All Pakistan Sarafa Gems and Jewellers Association had set 24K gold at Rs 551,662 per tola and Rs 472,961 per 10 grams. The Competition Commission of Pakistan, in its gold market assessment, describes the Karachi Sarafa Association as playing a pivotal role in the daily rate announcements. The rate moves with the international price per ounce and the rupee exchange rate. Our city pages cover the <a href="/guides/gold-rate-in-karachi-today/">gold rate in Karachi</a> and the <a href="/guides/gold-rate-in-lahore-today/">gold rate in Lahore</a>.</p>
+<p>The daily gold rate in Pakistan is announced by sarafa (bullion trader) associations, and newspapers report it each day. {_pk_latest()} The Competition Commission of Pakistan, in its competition assessment study of the gold market (November 2025), describes the Karachi Sarafa Association as playing a pivotal role in the daily rate announcements. The rate moves with the international price per ounce and the rupee exchange rate. Our city pages cover the <a href="/guides/gold-rate-in-karachi-today/">gold rate in Karachi</a> and the <a href="/guides/gold-rate-in-lahore-today/">gold rate in Lahore</a>.</p>
 
 <h2>Tola, grams and the rate</h2>
 <p>One tola is 11.6638 g. The rate is quoted for 24K gold; lower karats are priced from it by purity. The table shows the method using our example price, not today's Pakistani rate.</p>
@@ -53,5 +70,7 @@ guide("how-to-buy-gold-in-pakistan", "How to buy gold in Pakistan: tola rates an
             ("What should a gold receipt in Pakistan show?", "The karat, weight, rate per tola or gram, making charge, total price, date and the shop's name and address.")],
       tools=[("/gold-price/pkr/", "Gold price in Pakistan"), ("/tools/gold-unit-converter/", "Unit Converter"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator")],
       keyfigs=[("1 tola", "11.6638 g"), ("10 g", "0.857 tola"), ("Rate quoted for", "24K gold")],
-      howto=_pk_steps, date="2026-12-07", updated="2026-12-09", cat="howto",
-      sources=[("Federal Board of Revenue: Sales Tax Act, 1990, updated up to 30 June 2026", "https://download1.fbr.gov.pk/Docs/20267171373418951SalesTaxAct1990updatedupto30.06.2026.pdf")])
+      howto=_pk_steps, date="2026-12-07", updated="2026-12-16", cat="howto",
+      sources=[("Federal Board of Revenue: Sales Tax Act, 1990, updated up to 30 June 2026", "https://download1.fbr.gov.pk/Docs/20267171373418951SalesTaxAct1990updatedupto30.06.2026.pdf"),
+               ("Competition Commission of Pakistan: CCP issues first-ever comprehensive report on Pakistan's gold market (26 November 2025)", "https://cc.gov.pk/home/viewpressreleases/704"),
+               ("Competition Commission of Pakistan: Competition Assessment Study of Pakistan's Gold Market (over 90% of trading outside formal channels; Karachi Sarafa Association and daily rates)", "https://cc.gov.pk/assets/images/Downloads/assessment_studies/Gold%20Report.pdf")])
