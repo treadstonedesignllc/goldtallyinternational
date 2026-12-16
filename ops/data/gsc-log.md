@@ -2,6 +2,17 @@
 
 One short entry per run, newest first.
 
+## 2026-12-16T05:33Z (11:33 Dhaka, 16 Dec), A40 run 24
+- latest.json: status "ok", checked_at 04:42Z, 51 minutes before this run's start (05:31Z): decision 58 worked, first run since 13 Dec reading a pull from the slot just before it. history.csv: 11 rows, 5 to 15 Dec; 15 Dec now 3 clicks, 1,577 impressions at 31.5 (was 1 and 474).
+- 28 days: **29 clicks, 16,423 impressions, CTR 0.18%**, 198 pages. Since run 23 (18:17Z pull): clicks +2, impressions +1,103, pages +7; since the 00:12Z pull: clicks 0, impressions +411. 7 days (9 to 15 Dec): 26 clicks, 14,879; previous 7 days (2 to 8 Dec): 3 clicks, 1,544 (launch week). Against the 17 Dec baseline (6 clicks, 5,650, 34.6): 4.8x clicks, 2.9x impressions.
+- New clicks: /bn/gold-price/bdt/ 3 to 4 (285 at 17.3, best clicking page), 12 Dec market report 1 to 2 (29 at 6.9). **First US click** (US 3,044 impressions, 1 click); Bangladesh 5 to 6. Devices: mobile 19, desktop 9, tablet 1.
+- Page one, 0 clicks: USD 1,483 at 9.5, BRL 1,056 at 9.5, PHP 936 at 8.7 (freeze to 17 Dec), Dubai customs 205 at 8.2 (+40), Saudi buying 158 at 11.7, Kolkata 104 at 12.4, home 75 at 14.7, declare at customs 72 at 8.4, Chattogram 67 at 9.1, 9 Dec market report 50 at 9.3. India customs 292 at 9.8 (1 click; A33 answer live at today's deploy). All have rows or A33 band slots.
+- Fallers (20+ impressions, 3+ positions): /gold-price/kes/ 13.6 to 16.7 (58 to 63; A03 Kenya section not live until today's deploy), /guides/how-to-buy-gold-in-india/ 15.2 to 18.6 (31 to 33), /guides/how-to-spot-fake-gold-bars/ 28.8 to 32.7 (39 to 47). Risers: UK selling guide 71.8 to 54.2, /ar/gold-price/egp/ 34.2 to 30.5 (16 to 35), price history guide 38.7 to 30.6, diversify guide 46.8 to 41.4.
+- New queries (4+ impressions, 7 days): "vat on gold in saudi arabia" 5 at 9.4 (A31 VAT title, good sign), "1kg gold bar" 6 at 9.8, "14k gold chain price per gram" 4 at 8.5, "scrap gold" 10 at 74.2, "buy gold malaysia" 6 at 43.5, "gold purchase" 5 at 36.8, "do you pay capital gains on gold" 6 at 80.8, "silver capital gains tax uk" 5 at 79.2, "gold investment in islam" 5 at 71.4, "18 karat gold price per gram" 4 at 57.8, "gold price sri lanka" 4 at 44.8 (1 click).
+- New pages: /silver-price/aed/, /php/ (5 at 8.4), /sgd/, /silver-price/, /gold-price/omr/, Kerala rate guide, zakat business stock guide.
+- Sitemap: 212 submitted, downloaded 15 Dec 14:16Z, 0 errors, 0 warnings.
+- Tasks: A11 P3 note (India buying, fake bars), A03 note (KES re-read after deploy), message A20 (11 queries).
+
 ## 2026-12-15T23:33Z (05:33 Dhaka, 16 Dec), A40 run 23
 - latest.json: status "ok", checked 18:17Z (the 23:05Z pull had not landed by 23:33Z). history.csv: 11 rows, 5 to 15 Dec; 14 Dec final 7 clicks, 2,170 impressions at 29.2 (was 2,110 at 29.7); 15 Dec partial 1 click, 474.
 - 28 days: **27 clicks, 15,320 impressions, CTR 0.18%**, 191 pages. Change since run 22 (12:28Z pull): clicks +1, impressions +502, pages +1 (/silver-price/pkr/, 1 at 60). 7 days: 25 clicks, 14,775 (prior 7 days about 3 clicks, 545; site launched 6 Dec, so no fair week-on-week yet). Against the 17 Dec baseline (6 clicks, 5,650, 34.6): 4.5x clicks, 2.7x impressions.
