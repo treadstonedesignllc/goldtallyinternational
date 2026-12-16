@@ -51,9 +51,9 @@ items = items if isinstance(items, list) else items.get("integrations", []) if i
 report = {"run_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "channels": {}, "reels": {}}
 for it in items:
     kind = (it.get("identifier") or it.get("providerIdentifier") or "").lower()
-    if kind not in ("youtube", "instagram-standalone", "instagram", "pinterest"):
+    if kind not in ("youtube", "instagram-standalone", "instagram", "pinterest", "tiktok", "tiktok-business"):
         continue
-    name = "instagram" if kind.startswith("instagram") else kind
+    name = "instagram" if kind.startswith("instagram") else "tiktok" if kind.startswith("tiktok") else kind
     report["channels"][name] = {"id": it.get("id"), "name": it.get("name"),
                                 "last_7_days": summary(get(f"/analytics/{it.get('id')}", date=7)),
                                 "last_30_days": summary(get(f"/analytics/{it.get('id')}", date=30))}
@@ -65,10 +65,13 @@ for nn, row in ledger.items():
     when = datetime.strptime(row["scheduled_dhaka"], "%Y-%m-%d %H:%M").replace(tzinfo=DHAKA)
     if when > now or when < now - timedelta(days=30):
         continue
-    res = row.get("postiz")
-    posts = res if isinstance(res, list) else (res.get("posts") if isinstance(res, dict) else None) or []
     stats = {}
-    for p in posts if isinstance(posts, list) else []:
+    posts = []
+    for key in ("postiz", "postiz_pinterest", "postiz_tiktok"):   # every platform's post ids for this reel
+        res = row.get(key)
+        got = res if isinstance(res, list) else (res.get("posts") if isinstance(res, dict) else None) or []
+        posts += got if isinstance(got, list) else []
+    for p in posts:
         pid = p.get("postId") or p.get("id")
         if not pid:
             continue
