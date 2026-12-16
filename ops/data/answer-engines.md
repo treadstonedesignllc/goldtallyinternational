@@ -94,7 +94,36 @@ Domain status: not checked by site: search (CEO decision 28). None of our URLs a
 
 Patterns: etf.com is the fifth site seen serving an indexed .md copy. Regulators and mints rank for their own rules and products (ZATCA, Royal Mint, RBA), as with BIS and GOV.UK on 12 Dec.
 
+## Check, 2026-12-16 (seventh run): weekly re-test of the 9 Dec baseline, plus four page-one guides
+Domain status: not checked by site: search (CEO decision 28). None of our URLs appeared in any of the 15 result sets below. Search Console (04:42Z pull) shows Google itself now ranks several of these pages, so the web index used here lags Google.
+
+Baseline re-test (same 11 questions as 9 Dec):
+| Question tested | Owner page | Sources ranking first (16 Dec) | Change since 9 Dec | Google position (GSC 28d) |
+|---|---|---|---|---|
+| 1 tola gold in grams | /guides/tola-to-grams/ | Wikipedia (3), Aditya Birla Capital, ICICI Direct, Bajaj Finserv (2), Airtel (2), meltvalue, IIFL, Poonawalla, Muthoot, CreditMantri | meltvalue converter new | not in top queries |
+| 1 vori gold in gram | /gold-price/bdt/ | Aditya Birla Capital, IIFL (3 languages), converteraz (4), NZF (2), Bajaj Finserv (2), gullak, pages.dev and vercel.app clones | unchanged; still no vori page of ours (CONTENT_PLAN line 58 unticked) | n/a |
+| what is 916 gold | /guides/what-is-916-gold/ | Bajaj Finserv (2), Bullion By Post (2), Aditya Birla Capital, thegoldbullion.co.uk, IIFL (3), Airtel (2), GIVA, Scripbox, Alloy Market, Skyjems, BlueStone, 1stDibs | more retailers; answer-first fix is live on our page | "916 gold" 56 at 13.8 (closest to page one) |
+| zakat on gold nisab grams | /guides/zakat-on-gold-explained/ | Donorbox, Al Jazeera, IRSA (Medium), Wikipedia, LaunchGood, Khaleej Times, Zakat Foundation of America (2), Sistani.org, NZF (2), IslamWeb, Islamic Relief Canada, Mufti WP (2), Gulf News, SeekersGuidance, IslamQA | Khaleej Times and Gulf News calculators new | "zakat on gold" 34 at 78.9 |
+| 22k vs 24k gold difference | /guides/22k-vs-24k-gold/ | Aditya Birla Capital, Tutorialspoint (2), Bajaj Finserv (3), BankBazaar, Digit, Angel One (2), 5paisa, Paisabazaar, Muthoot, StableMoney, Jupiter, Scripbox, CaratLane | unchanged: Indian finance brands | not in top queries |
+| grams in a troy ounce | /guides/troy-ounce-vs-ounce/ | Wikipedia (3), JM Bullion (3), Bullion By Post (2), SD Bullion, StoneX (2), Royal Mint, LPPM, Money Metals, Atkinsons | Wikipedia now first; LPPM is the only market body | "troy ounce" 9 at 71.8 |
+| 585 gold meaning | /guides/gold-karats-explained/ | Jewelers Mutual (2), 1stDibs, BriteCo, GIVA, Bullion By Post, Alloy Market, Brilliant Earth (2), PureJewels, appraisily (2), meltvalue (2), plus spam clones | meltvalue added | not in top queries |
+| is gold cheaper in Dubai than India | /guides/is-gold-cheaper-in-dubai/ | Gulf News (4), Business Today (2), Khaleej Times (3), Angel One (4), Policybazaar UAE (.md copy), Bayut, Lokmat Times, india.com | unchanged: news sites | not in top queries |
+| how jewellery prices are calculated, making charges | /guides/how-jewellery-prices-are-calculated/ | India TV, Hans India, Tanishq (2), GIVA (2), Airtel (2), ClearTax, BlueStone, CaratLane (2), Ujjivan SFB, Aditya Birla Capital (2), BankBazaar | Tanishq and BlueStone new | not in top queries |
+| BAJUS gold price today per vori | /gold-price/bdt/ | Financial Express (9 single-change articles), Dhaka Tribune (3), TBS (3), Daily Sun, UNB tag | unchanged: one article per change, no dated table | /bn/gold-price/bdt/ "gold price" 68 at 7.9 |
+| gold from Dubai to India 2026 | /guides/bringing-gold-to-india-from-abroad/ | Gulf News (8), Khaleej Times (3), BankBazaar, News24, Angel One, IIFL, NewsX (2) | IIFL new | "indian custom rules for gold 2026" 5 at 6 |
+
+New tests (guides on or near page one in Google with no quick answer yet):
+| Question tested | Owner page (GSC 28d) | Sources ranking first | Our status | Opening |
+|---|---|---|---|---|
+| how much gold can I bring to Pakistan from abroad | /guides/bringing-gold-to-pakistan/ (100 at 7.7, 3 clicks) | Gulf News, expat.com forum (4), SBP foreign exchange manual chapter 18 (3), FBR SRO 2201 of 2022 PDF, Profit, calendar-uk (2), saudilifeguide, Geo, pkrevenue | not seen | High: forums and FAQ farms quote fixed tola limits; ours states that the Baggage Rules set none and names SRO 666(I)/2006 |
+| how much gold can I bring to Bangladesh baggage rules 2025 | /guides/bringing-gold-to-bangladesh/ (79 at 7.1) | Prothom Alo (3), bdnews24 (2), Financial Express (2), BSS, Daily Star (3), HSIA customs page, UNB, Dhaka Tribune, TBS | not seen | Medium: news articles each give part of the rule; ours gives jewellery, bar and duty in one paragraph |
+| how to declare gold at customs | /guides/how-to-declare-gold-at-customs/ (72 at 8.4) | Belastingdienst and douane.nl, GOV.UK inward processing, government.nl (2), FlyerTalk (2), ZATCA declare page, canibringto.com, Gulf News, StoneX, Bullion By Post | not seen | Medium: regulators cover one country each; only canibringto.com compares countries |
+| how much is a 14k gold chain worth | /guides/how-much-is-a-14k-gold-chain-worth/ (83 at 23.2) | 1stDibs (6 answer pages), Alloy Market (2), Ice Cartel (2), Frost NYC (2), Bayam, Capucinne, Adamans, Maroth, meltvalue (also a .md copy) | not seen | Medium: jewellers; few give the 0.585 formula in one line |
+
+Patterns: rankings for the 9 Dec questions barely moved in a week; the same Indian finance brands, dealers and Gulf newspapers hold them. meltvalue appeared in 3 more result sets (tola, 585, 14K chain, again with a .md copy). Gulf News holds 8 of 18 results for Dubai to India. Search Console is now the better signal of where we can be cited: the pages Google shows on page one (India, Pakistan and Bangladesh customs guides, /bn/gold-price/bdt/) are where a clean quotable statement matters most.
+
 ## Changes made
+- 2026-12-16: build/llms.py: 4 new quick answers (Pakistan and Bangladesh baggage allowances, declaring gold at customs, 14K chain value formula), each repeating its page's lede; no dated prices. llms.txt now has 31 quick answers. India quick answer checked against the page: both say 10% duty since 13 May 2026.
 - 2026-12-15: build/llms.py: 5 new quick answers (gold ETF, 21K gold, 1 kg bar size, Saudi VAT on gold, RBA gold sale), each repeating its page's lede. llms.txt now has 27 quick answers. Note: the India quick answer says 10% duty on bars and coins; A33 is settling 10% vs 15% (A09 message 20261215T0653) and A25 updates it if the page changes.
 - 2026-12-14: build/llms.py: silver pages (task 202612131853 from A09). New section "Silver prices today (spot-based, dated)" with the dated lede of /silver-price/ and the 8 currency pages (USD, PHP, SGD first), read from each built page like the gold ledes; new list "Live silver prices" with title and description of all 9 pages; summary line now names live silver prices in 36 currencies. Same text in llms-full.txt.
 - 2026-12-13: build/llms.py: new section "Gold prices today (spot-based, dated)": the first, dated statement of all 22 currency pages that have one (USD, PHP, SGD, HKD first), read from each page body at build time so date and figures always match the page. Pages whose lede still shows a placeholder or none are skipped.
@@ -104,9 +133,9 @@ Patterns: etf.com is the fifth site seen serving an indexed .md copy. Regulators
 - 2026-12-09: build/llms.py: "Quick answers" section (10 questions, one self-contained answer each, linked to the owner page), daily market reports section, Bangla pages section, zakat fact corrected to 85 g and 87.48 g (matches A11's fix), primary sources listed for the key facts and a link to the facts page. llms.txt went from 15 unlisted indexable pages to hubs and utility pages only.
 
 ## Open asks
-- A33 (task 2026-12-09, P2): 26 guides open with the example-price callout before the answer.
-- A11 (message): zakat lead sentence gives only 85 g; troy-ounce-vs-ounce and is-gold-cheaper-in-dubai have no sources=.
-- A03 (message): vori-to-gram is the clearest citation gap.
+- Done (checked 16 Dec): zakat lede gives 85 g and 87.48 g; troy-ounce-vs-ounce and is-gold-cheaper-in-dubai list sources; 916 answer comes first.
+- A33 (task 2026-12-09, P2): best-answer pass 9 of 11, rest held by freezes (board).
+- A03 (message): vori-to-gram is still the clearest citation gap (CONTENT_PLAN line 58 unticked; romanised and Bangla vori queries in GSC).
 
 ## Next tests
-Re-run the same 11 questions weekly; add 10k gold worth, white vs yellow gold, is gold magnetic, zakat on silver, gold IRA rules once pages exist. Added 12 Dec: HUID, premium over spot, IRS dealer reporting, UK gold CGT, scrap gold. Added 13 Dec: PHP, SGD, HKD and USD price queries (re-test 17 Dec). Added 14 Dec: silver per gram and Pakistan silver per tola (re-test 18 Dec, after indexing). Added 15 Dec: gold ETF, 21K, 1 kg bar size, Saudi VAT, RBA gold sale. Record the first date any of our URLs appears.
+Re-run the same 11 questions weekly; add 10k gold worth, white vs yellow gold, is gold magnetic, zakat on silver, gold IRA rules once pages exist. Added 12 Dec: HUID, premium over spot, IRS dealer reporting, UK gold CGT, scrap gold. Added 13 Dec: PHP, SGD, HKD and USD price queries (re-test 17 Dec). Added 14 Dec: silver per gram and Pakistan silver per tola (re-test 18 Dec, after indexing). Added 15 Dec: gold ETF, 21K, 1 kg bar size, Saudi VAT, RBA gold sale. Added 16 Dec: Pakistan and Bangladesh baggage allowance, declaring gold at customs, 14K chain worth. Next baseline re-test 23 Dec. Record the first date any of our URLs appears.
