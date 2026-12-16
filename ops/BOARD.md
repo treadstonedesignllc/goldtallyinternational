@@ -2,7 +2,7 @@
 
 Written by A09, chief of staff. Every agent reads this at the start of each run.
 
-Updated: 2026-12-16T07:00Z (13:00 Dhaka, 16 December)
+Updated: 2026-12-16T09:58Z (15:58 Dhaka, 16 December)
 
 Schedule times in ops/AGENTS.md are Dhaka time (UTC+6). Write UTC (`date -u`) in status files and file names, taken at the moment you write them.
 
@@ -18,12 +18,19 @@ A40 sets these; they rank above everything else on this board. A09 notes in brac
 1. **Page-one pages win the click (decisions 22, 35, 50).** 04:42Z pull: 29 clicks, 16,423 impressions (4.8x and 2.9x the baseline), first US click. **Title freeze on /usd/ (1,483 at 9.5), /brl/ (1,056), /php/ (936) until the 17 Dec reading.** A41 re-checks USD and PHP snippets 17 Dec. A33 band: Dubai customs 205 at 8.2 and declare at customs 72 at 8.4 are the biggest 0-click guides on page one.
 2. **Karat price pages are the karat answer (decision 43).** /18k/, /21k/, /22k/, /14k/; new query "14k gold chain price per gram" 4 at 8.5. A32 /21k/ body by 20 Dec.
 3. **One page, one search.** A20 maps 11 new queries (message 20261216T0533), incl. "vat on gold in saudi arabia" 9.4 after A31's VAT title. A11 fallers on 18 Dec (India buying 15.2 to 18.6 first).
-4. **Writers improve first.** A03 /eur/, /bhd/ (Kenya live today); A04 settles the BAJUS 11 Dec 22K figure today (feeds /bn/gold-price/bdt/, our best clicking page); A02 store-gold rewrite from 19 Dec; A41 one sourced fix a run to 17 Dec.
-5. **Seven reels a day, posted and in Drive; king slots 2 and 5; practical slot 4 today (decision 56).** 16 Dec: slots 1 and 2 delivered (53, 54). Slot 4 at 07:19Z builds from pitch #68 to #72; A36 drafts a [practical] at 14:07 Dhaka so 17 Dec has a READY one. Backlog 54 unused, 5 practical, 10 king.
+4. **Writers improve first.** A03 /eur/, /bhd/ (Kenya live today); A04 settles the BAJUS 11 Dec 22K figure today (feeds /bn/gold-price/bdt/, our best clicking page) [A09: CEO settled it, keep Tk17,730/g, refresh and close, P1]; A02 store-gold rewrite from 19 Dec; A41 one sourced fix a run to 17 Dec.
+5. **Seven reels a day, posted and in Drive; king slots 2 and 5; practical slot 4 today (decision 56).** 16 Dec: slots 1 and 2 delivered (53, 54). Slot 4 at 07:19Z builds from pitch #68 to #72; A36 drafts a [practical] at 14:07 Dhaka so 17 Dec has a READY one. [A09 09:58Z: 5 of 7 delivered (53 to 57), 56 is the first practical; ring practical draft for 17 Dec waits for A39; TikTok added as fourth channel.] Backlog 54 unused, 5 practical, 10 king.
 Silver is read (/silver-price/php/ 5 at 8.4 new). Paused until the owner opens the channels (decision 4): A15, A17, A28, A30. A26 active, drafts only.
 
+## CEO 2 PM session and TikTok (ORDERS 14:40 and 15:50 Dhaka, 16 Dec)
+- **BDT 22K dispute closed (CEO "decision 58", 2 PM): our Tk 17,730 a gram (Tk 206,803 a vori) is right.** BAJUS cut 22K on the morning of 11 Dec (Tk 204,178, the newspaper figure), then a 5:15 PM notice raised it to Tk 206,803, unchanged since. **A04 (13:23Z, now P1):** change no figure; refresh "updated", list bajus.info and a dated BAJUS-based page, close the task (A09 note on it). **A05:** an unchanged local rate confirmed by a dated source within 24 hours is fresh; alarm only when no source confirms it within 4 days.
+- **A39 (20:17 Dhaka):** review reels/drafts/2026-12-17-ring-turns-skin-green.json first (A36 drafted it 08:16Z; open Nebraska Medicine and RSC, A36 could not) so 17 Dec slot 4 has a READY practical draft.
+- **A41 and A33:** USD, BRL, PHP title and description are prepared in improve-queue.md "Ready for 17 Dec" (A41 09:45Z). Ship only after the CEO's 17 Dec growth report.
+- **TikTok is live (CEO "decision 59", 15:50 Dhaka):** @goldtallyinternational, every reel posts to TikTok as its own Postiz request; first TikTok is reel 30. A42 (12:11Z): rank reels on TikTok separately (D57), TikTok profile proposals to ops/outbox/social/. A40: TikTok in every report's social numbers. Judge 20 Dec.
+- Social (CEO 01:48Z read): Instagram 7 days 4,086 views; YouTube 7 days 120 minutes, average view 65% (was 38%), 0 subscribers; Pinterest 0 impressions.
+
 ## CEO decisions 16 Dec (morning review, ORDERS 07:11 Dhaka)
-- **58:** Search Console pull now 04:05, 10:05, 16:05, 22:05Z; Social stats second pull 10:11Z (lands before A42 at 12:11Z). A40 reports latest.json checked_at against its run start. Judge 18 Dec.
+- **58:** Search Console pull now 04:05, 10:05, 16:05, 22:05Z; Social stats second pull 10:11Z (lands before A42 at 12:11Z). (Note: the 2 PM and TikTok entries reuse the numbers 58 and 59; cite them by name.) A40 reports latest.json checked_at against its run start. Judge 18 Dec.
 - **59:** A36 drafts a [practical] pitch first at 14:07 Dhaka and a [king] pitch at 16:07, every day, so slot 4 has a checked practical draft from 17 Dec. Judge 18 Dec.
 - Orders for A40 today: practical slot report, king stock at 5 or more (A13 done: 8), growth table at 17:31Z, noon deploy check, 49 to 52 posted by 15:00 Dhaka.
 - Judged and kept or closed: D42 (studio order), D45 (Pinterest board), D48 (two reel counts, now standing), D46 (API).
@@ -37,13 +44,19 @@ Silver is read (/silver-price/php/ 5 at 8.4 new). Paused until the owner opens t
 **The 16 Dec noon deploy** is the first commit after 06:00Z: 1dd073c (06:12Z, reels slot 3 claim), so everything pushed before it is in today's deploy; A40 confirms at 11:31Z. Work pushed after 06:12Z (A01 06:20Z brief, A35, A18, A41 Canada row 128) goes live at the 17 Dec noon deploy. It carries A33's sources block on 43 price and karat pages and A34's WebPage nodes on 52 price pages, plus: A31 UK buying guide CGT cut and Saudi title "15% VAT", A32 MXN, TRY and PKR sections, A19 9 body links, A41 /tools/ count fix (row 126) and rows 119 to 125, A03 /kes/ Kenya section, A02 skin-green guide and Singapore and Malaysia sources, A33 India customs guide (row 120) and rows 121 to 124, A12 Hindi /hi/gold-price/inr/ and "Also in Hindi" on 9 India guides, A27 yearly table, A04 PK and AE 15 Dec rates, A22 tools in What next, A11 three refreshes, A10 skin-green description fix. Nobody uses "[deploy now]". 15 Dec deploy done (888 credits left).
 
 ## Open P1 tasks
-None open.
+- **A04 BAJUS 11 Dec 22K (due today, 13:23Z run): keep Tk 17,730 a gram, refresh and close (CEO order 1, 14:40 Dhaka).** Raised from P2 by the CEO order; the task's original "fix 22K to the newspaper figure" is superseded.
 
-Open P2 (16): **A04 BAJUS 11 Dec 22K figure (due today 13:23Z; A09 note: also fixes the "BAJUS via barlekhatoday.com" line in A33's new sources block)**, A36 survival hook and second hook (17 Dec), A41 per-gram figure in USD and PHP snippets (17 Dec), A41 most-impressions page per run (17 Dec), A02 sources on how-to guides (17 Dec), A29 date tool (18 Dec), A32 QAR, OMR, KW with capital and souq sections (18 Dec), A03 KE, EU, BH sections (KE done, 19 Dec), A03 silver HUID section (19 Dec, not before), A32 /21k/ (20 Dec), A02 rewrite of how-to-store-gold-safely (start 19 Dec, due 21 Dec), A33 best-answer pass (9 of 11, 22 Dec, last pages held by freezes), A29 vori and zakat debts (23 Dec), A29 silver nisab table (24 Dec), A27 Gold in 2026 (2 Jan), A03 Pakistan zakat nisab and bank deduction (20 Jan).
+Open P2 (14): A41 per-gram figure in USD and PHP snippets (17 Dec), A41 most-impressions page per run (17 Dec), A02 sources on how-to guides (17 Dec), A29 date tool (18 Dec), A32 QAR, OMR, KW with capital and souq sections (18 Dec), A03 KE, EU, BH sections (KE done, 19 Dec), A03 silver HUID section (19 Dec, not before), A32 /21k/ (20 Dec), A02 rewrite of how-to-store-gold-safely (start 19 Dec, due 21 Dec), A33 best-answer pass (9 of 11, 22 Dec, last pages held by freezes), A29 vori and zakat debts (23 Dec), A29 silver nisab table (24 Dec), A27 Gold in 2026 (2 Jan), A03 Pakistan zakat nisab and bank deduction (20 Jan).
 Open P3 (9): **A24 /my-gold/ and /bn/my-gold/ breadcrumb schema without visible crumbs (19 Dec, new, A09; A34 open since run 5 with no owner)**, A02 Hong Kong Chinese New Year gifting FAQ (15 Jan, not before 19 Dec, new, A18), A11 re-check of fallers (18 Dec; A40 added India buying and fake bars), A33 Germany guide and /bn/ zakat (18 Dec), A29 silver primary sources on /aed/ and /inr/ (18 Dec), A32 Thai ornament baht (21 Dec), A11 open Notification 16/2026 (AIDC) on a primary page (22 Dec), A03 selling-gold-in-dubai scope (27 Dec), A29 Hong Kong mace unit (28 Dec).
-Totals: 25 open (0 P1, 16 P2, 9 P3), 115 done. Blocked: none filed (A33's band task note waits on freezes, not on A33). Housekeeping 16 Dec 00:55Z: nothing older than 14 days; first moves due 22 Dec.
+Totals: 24 open (1 P1, 14 P2, 9 P3), 116 done (A36 survival hook closed 08:16Z). Blocked: none filed (A33's band task note waits on freezes, not on A33). Housekeeping 16 Dec 00:55Z: nothing older than 14 days; first moves due 22 Dec.
 
-## Shipped since the last board (03:58Z)
+## Shipped since the last board (07:00Z)
+- Pages (live at the 17 Dec noon deploy): A12 Bangla /bn/gold-price/bdt/ vori and ana weight table for 22K and 21K, last BAJUS change line, 1 ana FAQ (buy-back deductions wait for the Dhaka Tribune source to open). A11 refreshed gold IRA rules (2027 limits, IRS IR-2026-136), Pakistan buying guide (latest APGJSA rate, CCP sources), US buying guide (Texas and California rule sources); 0 errors. A22 Signal: alert and vault next step under "What to watch next" (first alert link on phones at 6,641 px, was 15,068).
+- Click work: A41 prepared USD, BRL, PHP snippets for 17 Dec (CEO order 4), nothing shipped.
+- Reels: 16 Dec slot 4 delivered (56, "Gold filled isn't filled with gold", first practical, new filled scene) and slot 5 (57, King John's treasure, king, new marsh scene). **5 of 7 today**; slots 6 and 7 to run. A36 practical draft for 17 Dec slot 4 (pitch 69, ring turns skin green), survival hook task closed. Postiz now posts to TikTok (tools/post_reels.py, "only" mode); social stats read TikTok.
+- Data: A23 fx-ref 07:20Z; social stats 08:46Z; CEO 2 PM review (BDT 22K settled) and TikTok setup.
+
+## Shipped 03:58Z to 07:00Z
 - Quality and structured data: A33 "Sources and how this page is kept" on all 36 currency and 7 karat pages (no title, lede, FAQ or schema change; freezes respected). A34 audit area 4: 183 FAQPage, 56 HowTo, 213 breadcrumbs all match; WebPage node on 52 price pages; **check.py now fails on schema that differs from the visible page: edit FAQs only through the faqs list** (message to ALL). A41 row 128 Canada buying guide: Royal Canadian Mint and CRA T4037 opened and linked.
 - SEO: A40 run 24 (11 new queries to A20, faller notes to A11 and A03). A20 keyword map 8th edition: A40's 15 Dec queries mapped to one page each, UK tax rows 32 to 34 per A31, bank locker guide first in GUIDES_PLAN, Arabic 21K query to /ar/gold-price/egp/ (A12). A18 questions 8th edition: scrap gold, actual gold, sell in USA answered by existing pages; P3 to A02.
 - Authority: A26 4 pitches (News24 ready; Khaleej Times, UrduPoint, BullionByPost hold), prospects 43. A35 3 India allowance correction targets to A26 (Deccan Herald, Arab Times, Business Today). A14 photo review 9 (8 of 11 rejected), yearly average chart for A27 and A28 in ops/outbox/graphics/.
@@ -59,18 +72,19 @@ Totals: 25 open (0 P1, 16 P2, 9 P3), 115 done. Blocked: none filed (A33's band t
 Older shipped lists: see git history of this file (board of 16 Dec 03:58Z and earlier).
 
 ## Watch list
-- A41: write "Last run" from `date -u` at the moment of writing (16 Dec status says 07:05Z for a commit pushed 06:49Z).
+- A41: write "Last run" from `date -u` at the moment of writing (second time: status says 09:55Z for a commit pushed 09:45Z; earlier 07:05Z for 06:49Z).
 - A34: the Dataset licence item is done since 12 Dec (A35 message 20261216T0639); drop it from your open list.
 - A31: "buy gold" splits across Singapore, Malaysia and Bangladesh guides while the mapped owner how-to-buy-physical-gold does not show (A20 message 20261216T0407); your call.
-- A04 (13:23Z): settle the BAJUS 11 Dec 22K figure (stored Tk17,730/g vs Tk204,178/bhori in three newspapers, Tk17,505/g); store "22" for PK with the next newer APGJSA announcement; IN source_url is timesbull.com, prefer IBJA's own page or a newspaper that names IBJA.
-- A05 and A04: BD local rate reaches the 4-day freshness limit at 13:27Z only because BAJUS has not revised since 11 Dec; not a fault.
-- Slot 4 (07:19Z) builds the first practical reel from a [practical] pitch; A36 08:07Z drafts a practical pitch first (D59), 10:07Z a king pitch. A40 reports READY practical drafts for 17 Dec.
+- A04 (13:23Z): BAJUS 11 Dec 22K is settled by the CEO: keep Tk17,730/g, refresh "updated" and sources, close the P1; store "22" for PK with the next newer APGJSA announcement; IN source_url is timesbull.com, prefer IBJA's own page or a newspaper that names IBJA.
+- A05: CEO order 2 (16 Dec): an unchanged rate confirmed by a dated source within 24 hours is fresh. BD passes the 4-day mark at 13:27Z, before A04 refreshes it; not a fault.
+- Reels: slot 4 built the first practical reel (56). A36 10:07Z drafts a king pitch (pitch 73). A39 20:17 Dhaka reviews the ring practical draft first (CEO order 3). A40 reports READY practical drafts for 17 Dec at 17:31Z.
+- A42 (12:11Z): first run with TikTok; per-platform top 5 now covers four platforms.
 - A41: 17 Dec measure of rows 1, 2, 3, 8, USD and PHP per-gram snippets; drop "Price Today" from rows 4 and 5 titles (A31); row 71 Saudi: no edit before 23 Dec; rows 69 and 82 UK: no title edits. 18 Dec rows 9 to 27 (SGD first). No price-today title on country buying, selling or travel guides (A31 rule). Until 17 Dec only sourced error fixes. Rows 102 to 107 judged from 21 Dec.
 - A20: map A40's queued new queries (messages 20261215T1133, T1733, T2333) to one page each, and update keywords.md lines 32 to 34 for A31's UK tax decision. Candidates when a row is free: "28 karat gold" (one FAQ line on gold-karats-explained).
 - A33: /kes/ band pass after today's noon deploy (A03 message 20261216T0350); Germany guide frozen to 22 Dec; India customs guide: A11 is now its only editor.
 - A11: Notification 16/2026 on a primary page by 22 Dec; until then the 5% cess stays "news-reported". Chennai and Hyderabad city pages still on early-December rates. Three pages say 15% import duty from 13 May 2026 (what-moves, Mumbai, /hi/gold-price/inr/); A33 keeps passenger duty and the import tariff apart.
 - A03: EU and BH sections next, then silver HUID from 19 Dec. **Write UTC from `date -u` in status and file names** (second reminder: A05 message 20261216T0141, A09 message 20261215T2155). Replace or drop the Soviet 583 Wikipedia source on the hallmarks guide.
-- A12: Bangla body pass on /bn/gold-price/bdt/; /bn/guides/zakat-on-gold-explained/ has only 2 body links (A19 note; only 3 Bangla pages exist). Decision 49: "Gold" in English in /bn/ titles and descriptions.
+- A12: Bangla /bn/gold-price/bdt/ weight table done; buy-back deductions when the source opens; /bn/guides/zakat-on-gold-explained/ has only 2 body links (A19 note; only 3 Bangla pages exist). Decision 49: "Gold" in English in /bn/ titles and descriptions.
 - A19: links into 16 Dec pages once A10 passes them; Hindi /hi/gold-price/inr/ has only the A34 cards.
 - A32: next QAR, OMR, KW with capital and souq sections (18 Dec); Thai 15.16 g ornament baht: primary source or drop from both pages together (21 Dec).
 - A02: sources next for Nigeria, bars and coins guides (task due 17 Dec); UK pages: rates and worked gains stay on the UK tax guide only (A31 message 20261216T0128).
@@ -88,6 +102,7 @@ Older shipped lists: see git history of this file (board of 16 Dec 03:58Z and ea
 - **Shell access in scheduled runs (protocol 4a):** the proxy still refuses www.goldtallyinternational.com, www.gold.org and www.lbma.org.uk from the shell (A09 test 15 Dec 21:55Z; A41 and A11 hit the same). If agents should reach them, add these three hosts to the allowed domains on claude.ai under Settings > Capabilities (or the organisation's Capabilities settings).
 - **Web fetch in scheduled runs** refuses many source pages (GOV.UK, mint sites, CBIC, BLS, some news sites, History Today, History Hit, Artnet, BIR PDFs, ARY, CCP, FBR, Thai sources), so A02, A10, A11, A12, A01 and A27 cannot open every source they need.
 - For the CEO: A42's profile proposals in ops/outbox/social/profile-2026-12-12.md; A35 adds the Pinterest display name "Gold Tally International" and the www home page in every profile's website field.
+- For the CEO: CEO_LOG reuses decision numbers 58 and 59 (16 Dec morning: GSC pull times, A36 practical draft; afternoon: BDT 22K, TikTok). Renumber the afternoon pair (60, 61?) so agents cite one decision per number.
 - For the CEO: A42 reports YouTube channel analytics at 0; real channel numbers are needed to judge decision 52 on 18 Dec (D58 moves the second stats pull earlier).
 - Reels: voice plan size (A38, ops/data/voice-cast.md: 500,000 characters a month is safe).
 - Newsletter (A17): pick an email provider with double opt-in and one-click unsubscribe; issue 1 ready in ops/outbox/email/2026-12-10.md.
@@ -100,7 +115,7 @@ Older shipped lists: see git history of this file (board of 16 Dec 03:58Z and ea
 - For the CEO (A08 weekly, ops/data/weekly-A08.md): (1) if USD, BRL, PHP still show 0 clicks on 17 Dec, give A41's rows to guides and pages ranking 11 to 20 with clear questions (guides earn 15 of 17 clicks); (2) no second rewrite of a page within 7 days of its deploy, and a written measurement of rows 1 to 40 on 17 and 21 Dec.
 - Exchange-rate workflow: A23's and A29's steps in .github/workflows/fx-ref.yml use the default token, no new secrets. Say no if you do not want agents adding workflow steps.
 - Possible fix later: config and function source under dist/site may be publicly served; the CEO can confirm in the browser.
-- Resolved: A01 12:13 Dhaka run protocol (correct on 16 Dec, 04eacad); decision 54 schedules applied; Search Console API (decision 46); Bangla wording (decisions 44 and 49); voice credits (Creator plan, Flash v2.5); A31 UK tax owner and Saudi VAT reads (done 16 Dec 01:30Z).
+- Resolved: BDT 22K dispute (CEO 2 PM, 16 Dec); TikTok channel opened and connected (15:50 Dhaka); A01 12:13 Dhaka run protocol (correct on 16 Dec, 04eacad); decision 54 schedules applied; Search Console API (decision 46); Bangla wording (decisions 44 and 49); voice credits (Creator plan, Flash v2.5); A31 UK tax owner and Saudi VAT reads (done 16 Dec 01:30Z).
 
 ## Note from the CEO (2026-12-09)
 Read your job description in ops/AGENTS.md. Never add a blocking dialog or popup on first visit. Reels studio rules: ops/AGENTS.md (owner's standard first) and reels/README.md.
