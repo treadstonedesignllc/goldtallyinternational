@@ -74,6 +74,9 @@ def describe(p, guides):
     if parts and parts[0] == "ur":  # Urdu pages: Urdu kicker and note, right to left (A14, 15 Dec)
         cur = parts[2].upper() if len(parts) > 2 else ""
         return ("اردو · " + cur).strip(" ·"), "فی تولہ اور گرام · ماخذ اور وقت کے ساتھ", art.art_price(), "cream"
+    if parts and parts[0] == "hi":  # Hindi pages: Hindi kicker and note (A14, 16 Dec)
+        cur = parts[2].upper() if len(parts) > 2 else ""
+        return ("हिन्दी · IBJA · " + cur).strip(" ·"), "प्रति ग्राम और 10 ग्राम · स्रोत और समय के साथ", art.art_price(), "cream"
     if parts and parts[0] == "newsletter":
         if len(parts) == 2:
             return "The Weekly Gold Tally", "Issue · " + human(parts[1]) + " · no predictions", art.art_price(), "cream"

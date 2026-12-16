@@ -7,7 +7,7 @@ Sets (ops/outbox/graphics/<name>/):
     travel-gold                        5 slide carousel (1080 x 1350), pinterest.png, x-linkedin.png: UAE, India, Bangladesh, Pakistan
     how-to-pay-zakat-on-gold-step-by-step, how-to-avoid-gold-scams   carousel, pinterest, x-linkedin
     bajus-gold-price-history           step chart: square.png (1080), pinterest.png, x-linkedin.png, plus 5 slide carousel
-    fed-rate-decision-and-gold, how-to-pay-tax-on-selling-gold-in-the-uk, -india, -us   single cards: square.png, x-linkedin.png
+    gold-yearly-average-2021-2025 (A27 chart), fed-rate-decision-and-gold, how-to-pay-tax-on-selling-gold-in-the-uk, -india, -us   single cards: square.png, x-linkedin.png
 
 Every figure is checked against the built page in dist/site before rendering; a missing figure stops the run.
 Only our own brand and art. Never other brands' logos, characters or designs.
@@ -227,7 +227,26 @@ def v_fed(scale=1.0):
     return f'<div class="bars">{"".join(out)}</div>'
 
 
+def v_years(scale=1.0, h=50, gap=12):
+    """Yearly average gold price 2021 to 2025, World Gold Council (A27, 15 Dec). Bars start at zero."""
+    rows = [("2021", 1799, "$1,799"), ("2022", 1800.09, "$1,800.09"), ("2023", 1940.54, "$1,940.54"),
+            ("2024", 2386.2, "$2,386.2"), ("2025", 3431.5, "$3,431.5")]
+    out = []
+    for name, v, lab in rows:
+        w = v / 3431.5 * 70
+        out.append(f'<div class="bar" style="font-size:{26 * scale:.0f}px;grid-template-columns:3.2em 1fr"><span>{name}</span><div class="tr" style="height:{h}px">'
+                   f'<i style="top:{h // 8}px;bottom:{h // 8}px;left:1%;width:{w:.1f}%"></i><em style="left:{w + 3:.1f}%">{lab}</em></div></div>')
+    return f'<div class="bars" style="gap:{gap}px">{"".join(out)}</div>'
+
+
 CARDS = {
+    "gold-yearly-average-2021-2025": dict(
+        page="/guides/gold-price-history-explained/", kicker="Gold price history",
+        title="Yearly average gold price, 2021 to 2025",
+        xbody=lambda: v_years(0.9, 38, 6) + '<p class="note">USD per troy ounce, LBMA Gold Price PM annual average. Source: World Gold Council. Not a forecast.</p>',
+        body=lambda: v_years() + '<p class="note">US dollars per troy ounce, annual average of the LBMA Gold Price PM. Source: World Gold Council, Gold Demand Trends full year reports. Past averages, not a forecast.</p>',
+        extra="The 2025 average was nearly twice the 2021 one. Per gram of 24K: $57.84 in 2021, $110.33 in 2025.",
+        check=["$1,799", "$1,800.09", "$1,940.54", "$2,386.2", "$3,431.5", "$57.84", "$110.33", "World Gold Council", "LBMA Gold Price PM", "nearly twice"]),
     "fed-rate-decision-and-gold": dict(
         page="/guides/fed-rate-decision-and-gold/", kicker="Gold and the Fed",
         title="Gold's average real return a year, by US 10-year yield trend",
@@ -264,7 +283,7 @@ def card(b, slug, c):
     sq = (f'<div class="kick">{E(c["kicker"])}</div><h1 style="font-size:56px">{E(c["title"])}</h1>{c["body"]()}'
           f'<p class="sub" style="font-size:25px">{E(c["extra"])}</p><p class="url" style="font-size:26px">{E(url)}</p>')
     x = (f'<div class="kick">{E(c["kicker"])}</div><h1 style="font-size:42px">{E(c["title"])}</h1>'
-         f'<div style="font-size:.8em;zoom:.78">{c["body"]()}</div><p class="note" style="font-size:19px">{E(c["extra"])} {E(url)}</p>')
+         f'<div style="font-size:.8em;zoom:.78">{c.get("xbody", c["body"])()}</div><p class="note" style="font-size:19px">{E(c["extra"])} {E(url)}</p>')
     files = [("square.png", 1080, 1080, sq, "Gold Tally International", dict(pad=64, logo=54)),
              ("x-linkedin.png", 1200, 675, x, "Gold Tally International", dict(pad=52, logo=44))]
     return write(b, slug, files)

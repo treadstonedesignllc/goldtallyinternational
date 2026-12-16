@@ -71,3 +71,19 @@ Rejected 6. tools/pexels_images.py now also blocks bitcoins, btc, blockchain, cy
 | how-to-clean-gold-coins-and-bars | Pixabay 2269848 | full frame emperor's face on a coin | gold coin and gold bar -> gold bullion |
 | how-to-sell-gold-coins | Pixabay 3781778 | bitcoin coins on a circuit board | gold coins on digital scale -> gold coin stack |
 | how-to-track-the-gold-price | Pixabay 1932498 | portrait coin on a pile of euro cent coins | gold bars and coins -> gold bullion bars |
+
+## Review 9, 2026-12-16T05:20Z
+New since review 8: 11 photos (workflow f9d855cb, 15 Dec 06:56Z). Contact sheets of all 11 viewed.
+Kept 3: how-to-spot-fake-gold-bars (two plain 200 g fine gold bars, no maker mark), how-to-track-the-gold-price (bar pile in an open vault door, render), reserve-bank-of-australia-gold-sale (shelves of bars in a vault, render, no country mark).
+Rejected 8. tools/pexels_images.py now also blocks cup, shaker, drink, cocktail, glass, bottle, chest, philharmonic, vienna, ancient, chinese, yuanbao, sycee, leather. Also changed the new skin-green guide's phrase before its first fetch ("gold ring on hand closeup" would bring a hand).
+
+| Guide | Photo | Why | Query old -> new |
+|---|---|---|---|
+| gold-rate-in-dhaka-today | Pixabay 144647 | leather and gold-tone fashion cuff, not Bangladeshi gold jewellery | gold bangles -> gold necklace jewelry |
+| how-jewellery-prices-are-calculated | Pixabay 2900732 | brass costume pendant with red glass stone, misleading on a gold price guide | gold chain jewelry -> gold rings |
+| how-to-buy-1-kg-gold-bar | Pixabay 10076170 | small Chinese sycee ingot with characters, not a bar | gold ingot -> gold bars stack |
+| how-to-buy-gold-bars | Pixabay 2661402 | cocktail bar counter with Red Bull fridge, a brand and no gold | gold bar -> gold bars pile |
+| how-to-buy-gold-in-japan | Pixabay 866794 | Austrian ducat with Habsburg eagle, wrong country | gold bar coins -> gold bars closeup |
+| how-to-clean-gold-coins-and-bars | Pixabay 3146939 | toy treasure chest of novelty coins, a prop | gold bullion -> gold coins closeup |
+| how-to-redeem-sovereign-gold-bonds | Pixabay 5418093 | Austrian Mint Philharmonic coin design, wrong country for an India bond guide | gold bullion -> gold bars small |
+| how-to-sell-gold-coins | Pixabay 5696427 | hand holding copper coins on a string, a body and no gold | gold coin stack -> gold coins pile |
