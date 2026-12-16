@@ -32,7 +32,7 @@ guide("gold-premium-over-spot", "Gold Premium Over Spot: How to Calculate and Co
 
 <h2>The formula</h2>
 <p><strong>Premium % = (price ÷ (pure gold weight × spot price per unit) − 1) × 100</strong></p>
-<p>Worked example: a 1 oz coin offered at {money(OZT * _spot_g * 1.05)} when spot is {money(SPOT)} per ounce. {money(OZT * _spot_g * 1.05)} ÷ {money(SPOT)} = 1.05, so the premium is 5%.</p>
+<p>Worked example: a 1 oz coin offered at {money(OZT * _spot_g * 1.05)} when spot is {money(SPOT)} per ounce. {money(OZT * _spot_g * 1.05)} ÷ {money(SPOT)} = 1.05. Subtract 1 and multiply by 100: the premium is 5%.</p>
 
 <h2>Example premiums by product</h2>
 <p>The premiums in this table are examples to show the method, not current market figures. Real premiums vary by dealer, product, demand and country.</p>
@@ -72,9 +72,10 @@ guide("gold-premium-over-spot", "Gold Premium Over Spot: How to Calculate and Co
             ("Why do gold coins cost more than bars?", "Coins cost more to mint and are widely recognised, so dealers charge more over the gold value than for bars of the same weight."),
             ("Do I get the premium back when I sell?", "Usually not in full. Dealers pay close to or slightly below spot, so the premium is part of your cost."),
             ("What premium stops a gold coin being VAT free in the UK and EU?", "A coin type normally sold at more than 80% above the value of its gold (more than 180% of the gold value, in HMRC's wording) is not investment gold, so the VAT exemption does not apply to it. The coin must also be at least 900 thousandths pure, minted after 1800 and legal tender now or in the past."),
-            ("How do I calculate the premium on a 22K coin?", "Use the pure gold content, for example 31.104 g for a 1 oz Krugerrand, not its total weight, then divide the price by the spot value of that gold.")],
+            ("How do I calculate the premium on a 22K coin?", "Use the pure gold content, for example 31.104 g for a 1 oz Krugerrand, not its total weight. Divide the price by the spot value of that gold, subtract 1 and multiply by 100. A price of 1.04 times the gold value is a 4% premium.")],
       tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/gold-price/24k/", "24K gold price today"), ("/tools/gold-unit-converter/", "Unit Converter")],
-      keyfigs=[("Formula", "Price ÷ gold value"), ("Smaller items", "Higher premium"), ("Also check", "Buy back price")],
+      keyfigs=[("Formula", "(Price ÷ gold value − 1) × 100"), ("Smaller items", "Higher premium"), ("Also check", "Buy back price")],
       sources=[("Council Directive 2006/112/EC, Article 344: definition of investment gold (legislation.gov.uk)", "https://www.legislation.gov.uk/eudr/2006/112/article/344"),
                ("HMRC: Investment gold coins (VAT Notice 701/21A)", "https://www.gov.uk/guidance/investment-gold-coins-and-vat-notice-70121a")],
-      updated="2026-12-12", date="2026-12-06", cat="howto")
+      corrections=[("2026-12-16", "The 22K coin answer and the formula summary said only to divide the price by the gold value, which gives a ratio, not a premium; both now subtract 1 and multiply by 100, as the formula section does.")],
+      updated="2026-12-16", date="2026-12-06", cat="howto")
