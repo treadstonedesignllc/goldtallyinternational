@@ -19,7 +19,7 @@ guide("how-to-buy-gold-online-safely", "How to buy gold online safely: dealers, 
 </ol>
 
 <h2>Is the price fair?</h2>
-<p>Work out the premium: divide the price by the spot value of the gold the item contains. Our guide to the <a href="/guides/gold-premium-over-spot/">premium over spot</a> shows how. A price below the spot value is a strong sign of a scam, because no genuine dealer sells gold for less than its metal is worth.</p>
+<p>Work out the premium: divide the price by the spot value of the pure gold the item contains, subtract 1 and multiply by 100. A 1 oz coin priced at 1.05 times its gold value carries a 5% premium. Our guide to the <a href="/guides/gold-premium-over-spot/">premium over spot</a> shows how. A price below the spot value is a strong sign of a scam, because no genuine dealer sells gold for less than its metal is worth.</p>
 
 <h2>Digital gold apps</h2>
 <p>Digital gold apps let you buy gold in very small amounts and see a balance in grams. The product behind the app matters. In India, the Securities and Exchange Board of India (SEBI) cautioned the public on 8 November 2025 (press release 70/2025) that digital gold and e-gold products offered by online platforms are not recognised as securities or regulated commodity derivatives and operate outside its regulatory purview. As a result, the investor protection mechanisms of the securities market do not cover them, according to the public broadcaster News On AIR's report of the caution. Before using any app, check:</p>
@@ -62,7 +62,8 @@ guide("how-to-buy-gold-online-safely", "How to buy gold online safely: dealers, 
             ("Why does a gold dealer ask for ID?", "Anti money laundering rules in many countries require dealers to check identity for larger purchases. It is a normal step.")],
       tools=[("/gold-price/", "Live gold price today"), ("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/gold-savings-planner/", "Gold Savings Planner")],
       keyfigs=[("Price below spot", "Warning sign"), ("Delivery", "Insured, signed"), ("Storage", "Allocated in your name")],
-      date="2026-12-06", updated="2026-12-15", cat="howto",
+      date="2026-12-06", updated="2026-12-16", cat="howto",
       sources=[("SEBI press release 70/2025, 8 November 2025: Caution to public regarding dealing in Digital Gold", "https://www.sebi.gov.in/media-and-notifications/press-releases/nov-2025/caution-to-public-regarding-dealing-in-digital-gold-_97676.html"),
                ("News On AIR, 8 November 2025: SEBI warns investors against unregulated digital gold schemes", "https://www.newsonair.gov.in/sebi-warns-investors-against-unregulated-digital-gold-schemes")],
-      corrections=[("2026-12-15", "The SEBI caution is now dated (8 November 2025, press release 70/2025) and worded as SEBI stated it: not recognised as securities or regulated commodity derivatives. Removed a line on alternatives SEBI named, which we could not confirm from the release.")])
+      corrections=[("2026-12-16", "The premium method said only to divide the price by the gold value, which gives a ratio, not a premium; it now subtracts 1 and multiplies by 100, as in our premium over spot guide."),
+                   ("2026-12-15", "The SEBI caution is now dated (8 November 2025, press release 70/2025) and worded as SEBI stated it: not recognised as securities or regulated commodity derivatives. Removed a line on alternatives SEBI named, which we could not confirm from the release.")])
