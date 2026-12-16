@@ -110,7 +110,7 @@ Practical pattern (CEO decision 56, task 202612150954-A13): pitches 68 to 72 are
 - Visuals: a camera rising over mountain mist to a gold boulder tipping over a drop on "edge"; gold squares fluttering onto the rock and spreading a shine on "gold leaf"; a single glowing hair line under the rock on "strand".
 - Note: the hair is legend: Tally says "legend says". The men-only rule is from Lonely Planet only; say "traditionally". Respectful tone; no jokes about it falling.
 
-### 78. The throne made of gold that vanished (added 2026-12-16)
+### 78. The throne made of gold that vanished (added 2026-12-16) USED 2026-12-16 slot 6 (58.json)
 - Format: famous object (Mughal India and Persia), channel YT.
 - Hook: A throne said to hold over a tonne of gold disappeared.
 - Learns: Shah Jahan, the Mughal emperor who built the Taj Mahal, commissioned the Peacock Throne in 1628; artisans took 7 years to make it, and accounts say it used more than 2,500 lbs of gold, with emeralds, rubies, diamonds and pearls. In March 1739 Nader Shah of Persia took Delhi and carried it off with vast wealth.
