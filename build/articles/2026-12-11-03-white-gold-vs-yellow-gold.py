@@ -33,7 +33,7 @@ guide("white-gold-vs-yellow-gold", "White Gold vs Yellow Gold: Which Is Worth Mo
     ["Other jewellery in direct and prolonged contact with skin", "No more than 0.5 micrograms per square centimetre per week"],
     ["Items with a nickel free coating, such as rhodium", "The coating must keep release within the limit for at least two years of normal use"],
 ], "EU nickel release limits for jewellery under REACH")}
-<p>The ECHA document also summarises a study in which 17% of one hundred nickel allergic people reacted to a white gold alloy releasing 0.4 micrograms per square centimetre per week. If you know you react to nickel, ask the seller whether the white gold is a palladium or nickel alloy and keep the answer with your receipt.</p>
+<p>The ECHA document also summarises a study in which 17% of one hundred nickel allergic people reacted to a white gold alloy releasing 0.4 micrograms per square centimetre per week. If you know you react to nickel, ask the seller whether the white gold is a palladium or nickel alloy and keep the answer with your receipt. A green mark on the skin is a different thing from an allergy: it comes from copper in the alloy or under plating, as explained in <a href="/guides/why-does-gold-turn-skin-green/">why gold can turn your skin green</a>.</p>
 
 <h2>Which is better for everyday wear?</h2>
 {tbl(["Point", "White gold", "Yellow gold"], [

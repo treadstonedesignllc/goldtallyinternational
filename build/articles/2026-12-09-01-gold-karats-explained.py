@@ -35,7 +35,7 @@ guide("gold-karats-explained", "Gold Karat Chart: 24K to 9K Purity, Hallmarks an
 </ul>
 
 <h2>Colour and strength by karat</h2>
-<p>Pure gold is deep yellow and soft. The metals added to make a lower karat, usually silver, copper and zinc, make the alloy harder and change its colour. Copper warms it towards red, which is how rose gold is made, and nickel or palladium with rhodium plating gives white gold. As a rule of thumb:</p>
+<p>Pure gold is deep yellow and soft. The metals added to make a lower karat, usually silver, copper and zinc, make the alloy harder and change its colour. Copper warms it towards red, which is how rose gold is made (it is also the copper in lower karats that can leave a <a href="/guides/why-does-gold-turn-skin-green/">green mark on the skin</a>), and nickel or palladium with rhodium plating gives white gold. As a rule of thumb:</p>
 <ul>
 <li><strong>24K and 23K</strong> are the richest yellow and scratch and bend easily, so they suit bars, coins and plain heavy pieces.</li>
 <li><strong>22K and 21K</strong> keep a strong yellow and are hard enough for bangles and chains worn daily, which is why they dominate in South Asia and the Gulf.</li>
