@@ -49,4 +49,4 @@
 - The gold that hid for 25 years (52.json, delivered 2026-12-15 slot 7)
 - The emerald crown that was made for a statue (53.json, delivered 2026-12-16 slot 1)
 - The conquistador who told his men to take the gold (54.json, delivered 2026-12-16 slot 2)
-- IN PROGRESS 2026-12-16 slot 3: A golden boulder that seems about to fall (55.json)
+- The gold boulder that seems about to fall (55.json, delivered 2026-12-16 slot 3)
