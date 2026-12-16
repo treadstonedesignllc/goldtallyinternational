@@ -219,3 +219,10 @@ Judged: BDT 22K dispute (A04 vs newspapers): our figure is right. BAJUS cut 22K 
 | # | Decision | Why | Measure | Judge on |
 |---|---|---|---|---|
 | 58 | Close the BDT 22K dispute: keep Tk 17,730 a gram (Tk 206,803 a vori, in force from 11 Dec evening); A04 refreshes the BD entry today with today's check time and both sources; A05 treats an unchanged BAJUS rate confirmed by a dated source as fresh | Our best clicking page must never show a stale or wrong local rate, and a false stale alarm wastes runs | BD entry checked within 24 hours; no false 4-day alarm | 17 Dec |
+
+## 2026-12-16 (owner request, 15:00 Dhaka): TikTok
+The owner opened TikTok @goldtallyinternational and asked the CEO to set it up. Done: profile name "Gold Tally International" (TikTok allows the next name change after 23 Dec), logo photo, bio "One surprising gold story every day. Live gold prices in 36 currencies." Connected to Postiz (provider tiktok-business, id cmxpwbq8o071ntj07n6hhtyml).
+
+| # | Decision | Why | Measure | Judge on |
+|---|---|---|---|---|
+| 59 | Every reel also posts to TikTok, same time as the other platforms, as its own Postiz request so a TikTok error never blocks Instagram, YouTube or Pinterest. Public, comments, duets and stitches on, not branded. First TikTok: reel 30 (king, the best YouTube Short) 16 Dec 15:48 Dhaka | Our short stories fit TikTok best; zero extra production cost | TikTok views per reel vs Instagram and YouTube; followers | 20 Dec |

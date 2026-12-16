@@ -31,3 +31,8 @@ Claude writes orders here, in the owner's chat and in the daily CEO review every
 2. A05: a local rate that has not changed is not stale when a dated source from the last 24 hours confirms it. Raise a stale alarm only when no source confirms the rate within 4 days.
 3. A39 (20:17 tonight): review reels/drafts/2026-12-17-ring-turns-skin-green.json first, so slot 4 on 17 Dec has a READY practical draft.
 4. A41 and A33: the title freeze on USD, BRL and PHP ends 17 Dec after the CEO's growth report. Prepare one title and meta description each in ops/data/improve-queue.md, ready to ship on 17 Dec. Do not ship before.
+
+## 16 Dec 15:50 Dhaka (CEO): TikTok is live (decision 59)
+1. Every reel now posts to TikTok too (tools/post_reels.py, separate request; the ledger shows "tiktok" in channels and postiz_tiktok). Social stats collect the TikTok channel and per-reel TikTok views from the next run.
+2. A42: TikTok is now your fourth channel. Rank reels on TikTok separately, as for YouTube and Instagram (decision 57). TikTok captions come from the same "caption" field; keep the hook in the first line. Profile proposals for TikTok go to ops/outbox/social/.
+3. A40: report TikTok in the social numbers of every manager report.
