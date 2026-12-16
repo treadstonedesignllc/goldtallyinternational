@@ -232,6 +232,15 @@ function setting(name) {
         `<ellipse cx="600" cy="790" rx="70" ry="14" fill="#FF7A2A"/><ellipse cx="600" cy="788" rx="44" ry="8" fill="#FFD27A"/>` +
         `<path d="M-40 1200 Q300 1150 560 1220 Q820 1170 1120 1210 L1120 1540 L-40 1540Z" fill="url(#anice)"/><path d="M-40 1330 Q360 1290 700 1340 Q900 1310 1120 1330" stroke="#FFFFFF" stroke-width="10" fill="none" opacity=".7"/>`) +
       L("near", `<rect x="-40" y="1540" width="1160" height="420" fill="#DCEAF4"/><path d="M-40 1544 Q540 1508 1120 1544" stroke="#FFFFFF" stroke-width="18" fill="none"/>` + Array.from({ length: 9 }, (_, i) => `<ellipse cx="${(i * 131) % 1080}" cy="${1620 + (i * 53) % 220}" rx="${30 + i % 3 * 14}" ry="8" fill="#B8D2E4"/>`).join(""));
+    case "mountain": return L("far", `<defs><linearGradient id="mtsk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1B2550"/><stop offset=".45" stop-color="#6A4A8A"/><stop offset=".75" stop-color="#E98A6A"/><stop offset="1" stop-color="#F7C27A"/></linearGradient><linearGradient id="mtmist" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".35"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient><radialGradient id="mtsun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE7B0" stop-opacity=".95"/><stop offset="1" stop-color="#FFC07A" stop-opacity="0"/></radialGradient></defs><rect width="1080" height="1920" fill="url(#mtsk)"/>` +
+        Array.from({ length: 30 }, (_, i) => `<circle cx="${(i * 197) % 1080}" cy="${60 + (i * 131) % 520}" r="${i % 3 ? 2 : 3.2}" fill="#FFFFFF" opacity=".55"/>`).join("") +
+        `<circle cx="300" cy="1020" r="260" fill="url(#mtsun)"/>` +
+        `<path d="M-40 1160 L120 980 L240 1060 L420 880 L560 1010 L700 900 L860 1040 L1120 920 L1120 1400 L-40 1400Z" fill="#7A5A8A" opacity=".75"/>` +
+        `<path d="M-60 1080 Q540 1040 1140 1100" stroke="url(#mtmist)" stroke-width="70" fill="none"/>` +
+        `<path d="M-40 1300 L160 1120 L300 1200 L480 1060 L640 1180 L820 1080 L1120 1220 L1120 1600 L-40 1600Z" fill="#4A3A68"/>` +
+        `<path d="M-60 1250 Q540 1200 1140 1270" stroke="url(#mtmist)" stroke-width="90" fill="none"/>` +
+        `<path d="M-40 1440 L200 1320 L420 1400 L640 1300 L880 1390 L1120 1330 L1120 1700 L-40 1700Z" fill="#2E2648"/>`) +
+      L("near", `<path d="M-40 1560 L200 1530 L520 1550 L840 1520 L1120 1545 L1120 1960 L-40 1960Z" fill="#3A3346"/><path d="M-40 1560 L200 1530 L520 1550 L840 1520 L1120 1545" stroke="#5A5068" stroke-width="12" fill="none"/>`);
     case "desert": return L("far", `<defs><linearGradient id="dsk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1E2A5A"/><stop offset=".45" stop-color="#7A3E5A"/><stop offset=".8" stop-color="#E0784A"/><stop offset="1" stop-color="#F2A65A"/></linearGradient></defs><rect width="1080" height="1920" fill="url(#dsk)"/><circle cx="260" cy="980" r="130" fill="#FFD08A" opacity=".9"/>` +
         `<path d="M-40 1120 L80 1120 L80 1060 L110 1040 L140 1060 L140 1120 L230 1120 L230 960 L240 940 L250 960 L250 1120 L330 1120 Q380 1030 430 1120 L560 1120 L560 1040 L610 1010 L660 1040 L660 1120 L760 1120 L760 930 L770 910 L780 930 L780 1120 L850 1120 Q900 1040 950 1120 L1120 1120 L1120 1240 L-40 1240Z" fill="#3A2238" opacity=".85"/>` +
         `<path d="M-40 1220 Q260 1120 560 1210 Q820 1140 1120 1200 L1120 1400 L-40 1400Z" fill="#C9844A"/><path d="M-40 1320 Q300 1240 640 1310 Q880 1260 1120 1300 L1120 1500 L-40 1500Z" fill="#B0703C"/>` +
@@ -444,6 +453,37 @@ function andesGemsSvg(id, filter) { return andesGemSpots().filter(g => !filter |
 function andesCrownSvg(id) {
   return andesArchesSvg(id) + andesGemsSvg(id, "arch") + andesTopSvg(id) + andesGemsSvg(id, "top") + andesBandSvg(id) + andesGemsSvg(id, "band");
 }
+
+/* Golden Rock, Kyaiktiyo (55.json): a gilded granite boulder on a tiny contact point, a small pagoda on top.
+   Contact point at 0,0; the boulder rises to about y -280 (about 340 wide), the pagoda to about y -525. */
+function goldRockGrads(id) {
+  return '<linearGradient id="' + id + 'r" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".4" stop-color="#F0C75A"/><stop offset="1" stop-color="#A8701A"/></linearGradient>' +
+    '<linearGradient id="' + id + 'p" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#B07D22"/><stop offset=".45" stop-color="#FFE9A0"/><stop offset="1" stop-color="#B07D22"/></linearGradient>' +
+    '<radialGradient id="' + id + 'g" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".75"/><stop offset="1" stop-color="#FFC93A" stop-opacity="0"/></radialGradient>';
+}
+const GOLDROCK_PATH = "M-6 0 C-96 -6 -168 -60 -170 -140 C-172 -226 -100 -284 4 -284 C110 -284 172 -222 170 -138 C168 -58 98 -8 -6 0Z";
+// leaf squares on the face, in the order pilgrims press them on
+function goldRockLeafSpots() {
+  const out = [];
+  for (let k = 0; k < 34; k++) { const a = k * 2.39996, r = 18 + 128 * Math.sqrt((k + .5) / 34); const x = Math.cos(a) * r * 1.05, y = -142 + Math.sin(a) * r * .86; out.push([x, y, (k * 37) % 40 - 20]); }
+  return out;
+}
+function goldRockBodySvg(id) {
+  return '<path d="' + GOLDROCK_PATH + '" fill="url(#' + id + 'r)" stroke="#6E4A10" stroke-width="7" stroke-linejoin="round"/>' +
+    goldRockLeafSpots().map(([x, y, r], k) => '<rect x="' + (x - 13).toFixed(1) + '" y="' + (y - 13).toFixed(1) + '" width="26" height="26" rx="3" transform="rotate(' + r + ' ' + x.toFixed(1) + ' ' + y.toFixed(1) + ')" fill="' + (k % 3 ? "#FFE9A0" : "#D9A63A") + '" opacity=".38"/>').join("") +
+    '<path d="M-120 -200 Q-60 -262 30 -262" stroke="#FFF7D6" stroke-width="16" fill="none" stroke-linecap="round" opacity=".6"/>' +
+    '<path d="M120 -60 Q60 -20 -10 -14" stroke="#7A5010" stroke-width="8" fill="none" stroke-linecap="round" opacity=".45"/>';
+}
+function goldRockPagodaSvg(id) {
+  return '<g transform="translate(-6 -280)"><rect x="-70" y="-16" width="140" height="18" rx="4" fill="url(#' + id + 'p)" stroke="#6E4A10" stroke-width="4"/>' +
+    '<rect x="-54" y="-34" width="108" height="20" rx="4" fill="url(#' + id + 'p)" stroke="#6E4A10" stroke-width="4"/>' +
+    '<rect x="-40" y="-50" width="80" height="18" rx="4" fill="url(#' + id + 'p)" stroke="#6E4A10" stroke-width="4"/>' +
+    '<path d="M-38 -50 Q-44 -120 0 -150 Q44 -120 38 -50Z" fill="url(#' + id + 'p)" stroke="#6E4A10" stroke-width="5"/>' +
+    [0, 1, 2, 3].map(k => '<rect x="' + (-16 + k * 3) + '" y="' + (-162 - k * 14) + '" width="' + (32 - k * 6) + '" height="12" rx="4" fill="url(#' + id + 'p)" stroke="#6E4A10" stroke-width="3"/>').join("") +
+    '<path d="M-8 -206 Q0 -236 0 -246 Q0 -236 8 -206Z" fill="url(#' + id + 'p)" stroke="#6E4A10" stroke-width="3"/>' +
+    '<path d="M-14 -238 L0 -252 L14 -238Z" fill="#FFE9A0" stroke="#6E4A10" stroke-width="3"/><circle cx="0" cy="-256" r="5" fill="#FFFFFF"/></g>';
+}
+function goldRockSvg(id) { return goldRockBodySvg(id) + goldRockPagodaSvg(id); }
 function propEsc(v) { return String(v).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]); }
 function prop(type, label) {
   const lab = label ? `<text x="200" y="380" text-anchor="middle" font-family="Inter" font-weight="800" font-size="40" fill="#F7F1E3">${label}</text>` : "";
@@ -504,6 +544,7 @@ function prop(type, label) {
     trophy: `<defs><linearGradient id="ptp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><linearGradient id="ptpm" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0E5A3A"/><stop offset=".4" stop-color="#2FA36A"/><stop offset="1" stop-color="#0C4A30"/></linearGradient><radialGradient id="ptpg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".7"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs><circle cx="200" cy="170" r="170" fill="url(#ptpg)"/>` +
       `<path d="M130 380 L270 380 L262 356 L138 356Z" fill="url(#ptp)" stroke="#8A5E12" stroke-width="4"/><rect x="140" y="336" width="120" height="20" rx="4" fill="url(#ptpm)" stroke="#0A3A26" stroke-width="3"/><path d="M142 336 L258 336 L250 322 L150 322Z" fill="url(#ptp)" stroke="#8A5E12" stroke-width="3"/><rect x="150" y="304" width="100" height="18" rx="4" fill="url(#ptpm)" stroke="#0A3A26" stroke-width="3"/><path d="M152 304 L248 304 L234 290 L166 290Z" fill="url(#ptp)" stroke="#8A5E12" stroke-width="4"/>` +
       `<path d="M168 290 C148 248 226 232 214 196 C206 172 156 172 146 142 L168 140 C174 160 214 166 228 192 C244 226 180 250 194 290Z" fill="url(#ptp)" stroke="#8A5E12" stroke-width="4"/><path d="M232 290 C252 248 174 232 186 196 C194 172 244 172 254 142 L232 140 C226 160 186 166 172 192 C156 226 220 250 206 290Z" fill="url(#ptp)" stroke="#8A5E12" stroke-width="4"/><circle cx="200" cy="96" r="54" fill="url(#ptp)" stroke="#8A5E12" stroke-width="4"/><path d="M164 76 Q186 82 180 98 Q172 114 192 122 M214 58 Q232 72 226 90 Q222 104 240 110" stroke="#8A5E12" stroke-width="4" fill="none" opacity=".55"/><ellipse cx="182" cy="72" rx="14" ry="8" fill="#FFFFFF" opacity=".6" transform="rotate(-30 182 72)"/>`,
+    goldrock: `<defs>${goldRockGrads("pgr")}</defs><ellipse cx="200" cy="230" rx="200" ry="200" fill="url(#pgrg)"/><path d="M60 400 L110 352 L178 344 L230 352 L320 400Z" fill="#4A4258" stroke="#2A2436" stroke-width="5"/><g transform="translate(196 350) scale(.62)">${goldRockSvg("pgr")}</g>`,
     goldpile: `<defs><linearGradient id="pgp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".55" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><radialGradient id="pgpg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".6"/><stop offset="1" stop-color="#FFC93A" stop-opacity="0"/></radialGradient></defs><ellipse cx="200" cy="250" rx="210" ry="160" fill="url(#pgpg)"/>` +
       [4, 3, 2, 1].map((cnt, row) => Array.from({ length: cnt }, (_, c) => { const x = 200 + (c - (cnt - 1) / 2) * 92, y = 340 - row * 48; return `<path d="M${x - 40} ${y - 20} L${x + 40} ${y - 20} L${x + 48} ${y + 20} L${x - 48} ${y + 20}Z" fill="url(#pgp)" stroke="#7A5210" stroke-width="5" stroke-linejoin="round"/><path d="M${x - 32} ${y - 12} L${x + 32} ${y - 12}" stroke="#FFF6D2" stroke-width="4" opacity=".8"/>`; }).join("")).join("") +
       `<ellipse cx="66" cy="352" rx="44" ry="16" fill="url(#pgp)" stroke="#7A5210" stroke-width="4"/><ellipse cx="338" cy="356" rx="40" ry="14" fill="url(#pgp)" stroke="#7A5210" stroke-width="4"/><path d="M200 110 l8 -26 l8 26 l26 8 l-26 8 l-8 26 l-8 -26 l-26 -8Z" fill="#FFF6D2" opacity=".9"/>`,
