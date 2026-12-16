@@ -227,7 +227,7 @@ Notes:
 - Images (A14): 110 800 px copies, none over 100 KB. 3 of the 1200 px originals over 100 KB (largest how-to-buy-gold-in-the-usa 149 KB), loaded only by 2x desktops. 2 guides have no photo (skin green, BAJUS history). Largest /og/ preview 49 KB.
 - Live: CEO confirms.
 
-## 2026-12-17T04:25Z (build of 218 pages)
+## 2026-12-16T22:13Z (build of 218 pages)
 
 Request counts now include 5 entries the older test browser did not list (3 blocked feed calls to xaus.com and open.er-api.com, 2 favicons). Comparable count = Requests minus 5. The 15 Dec build, rebuilt and measured today, gives the same 13 on the homepage, so the jump is the test browser, not the site.
 
