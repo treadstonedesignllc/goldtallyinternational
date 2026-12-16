@@ -1,5 +1,5 @@
 """Company, policy and utility pages."""
-from registry import page, DOMAIN, BRAND, COMPANY, COMPANY_URL, EMAIL, AUTHOR, TODAY, tool_grid, ORG_ID, org_node
+from registry import page, DOMAIN, BRAND, COMPANY, COMPANY_URL, EMAIL, AUTHOR, TODAY, tool_grid, ORG_ID, org_node, TOOLS
 import art, ui
 from datetime import date
 
@@ -7,6 +7,8 @@ from datetime import date
 UPDATED = "6 December 2026"
 EDITORIAL_UPDATED = "9 December 2026"
 TERMS_UPDATED = "12 December 2026"  # A35: open data licence exception
+# The tool count follows the TOOLS list (A41, 16 Dec: the page said eight while the grid shows more).
+_N_TOOLS = {8: "eight", 9: "nine", 10: "ten", 11: "eleven", 12: "twelve", 13: "thirteen", 14: "fourteen"}.get(len(TOOLS), str(len(TOOLS)))
 
 
 def simple(path, title, desc, h1, lede, prose, artsvg=None, nav=None, crumbs=None, noindex=False, aside="", priority="0.5", schema=None):
@@ -25,7 +27,7 @@ simple("/about/", "About Gold Tally International", "Gold Tally International is
        "About Gold Tally International", "Every gold calculation, in one place, made for people who want the number and the working behind it.",
        f'''<h2>What Gold Tally International is for</h2>
 <p>People ask the same gold questions all over the world. What is my chain worth? What is the 22K rate today? Why is the bill so much higher than the gold? How much zakat do I owe? Is it cheaper to buy in Dubai? The answers involve a handful of formulas and a reliable price, but they are often buried under advertising, guesswork and predictions.</p>
-<p>Gold Tally International puts those answers in one place. Eight free tools cover the calculations people make most, from the price of a gram in 36 currencies to the zakat due on a mix of 22K and 18K jewellery. Our guides explain the reasoning in plain language, with worked examples you can check by hand.</p>
+<p>Gold Tally International puts those answers in one place. {_N_TOOLS.capitalize()} free tools cover the calculations people make most, from the price of a gram in 36 currencies to the zakat due on a mix of 22K and 18K jewellery. Our guides explain the reasoning in plain language, with worked examples you can check by hand.</p>
 <h2>How we work</h2>
 <ul><li><strong>Numbers first, sources always.</strong> Every price shows where it came from and when it was updated.</li>
 <li><strong>Formulas on every tool.</strong> Each result shows the calculation filled in with your numbers.</li>

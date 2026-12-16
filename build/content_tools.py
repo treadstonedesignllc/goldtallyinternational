@@ -363,9 +363,10 @@ tool_page("/tools/gold-savings-planner/", "Gold Savings Planner", "Gold Savings 
            G("22k-vs-24k-gold", "22K vs 24K gold", "Which suits saving."), G("how-jewellery-prices-are-calculated", "How jewellery prices are calculated", "Why jewellery costs more than spot."),
            G("tola-to-grams", "Tola to grams", "Goals in tola.")], extra=save_today())
 
-# hub
-page("/tools/", "Gold calculators and tools", "Eight free gold tools: live prices, value calculator, unit converter, jewellery price, zakat, karat converter, Dubai comparison and savings planner.",
-     f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>Gold calculators</h1><p class="lede">Eight free tools that cover every common gold calculation. Each one shows its formula with your numbers, and the source and time of every price.</p></div>
+# hub (the count follows TOOLS, so it stays right when a tool is added)
+_N_TOOLS = {8: "eight", 9: "nine", 10: "ten", 11: "eleven", 12: "twelve", 13: "thirteen", 14: "fourteen"}.get(len(TOOLS), str(len(TOOLS)))
+page("/tools/", "Gold calculators and tools", f"{_N_TOOLS.capitalize()} free gold tools: live prices in 36 currencies, value, unit, jewellery and zakat calculators, karat converter, savings planner and more.",
+     f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>Gold calculators</h1><p class="lede">{_N_TOOLS.capitalize()} free tools that cover every common gold calculation. Each one shows its formula with your numbers, and the source and time of every price.</p></div>
 <div class="art">{art.art_price()}</div></div></section>
 <section class="band"><div class="wrap">{tool_grid(lambda x: x)}</div></section>''',
      schema=[{"@context": "https://schema.org", "@type": "ItemList", "itemListElement": [
