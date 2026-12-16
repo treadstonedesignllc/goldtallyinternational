@@ -93,6 +93,7 @@ Each line repeats the first statement of the live silver page: the value of pure
 - [Zakat on Gold](https://www.goldtallyinternational.com/tools/zakat-on-gold-calculator/): Gold or silver nisab, 2.5% due, every step of the working shown.
 - [Karat and Purity](https://www.goldtallyinternational.com/tools/karat-purity-converter/): Karat to percentage to hallmark to value, in both directions.
 - [Dubai vs Home](https://www.goldtallyinternational.com/tools/dubai-vs-home-gold-price/): Dubai against your country, spot figures kept apart from retail.
+- [Gold Price on a Date](https://www.goldtallyinternational.com/tools/gold-price-on-a-date/): The daily closing price on any past day, per gram, ounce and tola, by karat.
 - [Gold Savings Planner](https://www.goldtallyinternational.com/tools/gold-savings-planner/): The monthly saving to own a set amount of gold by a date.
 - [Free Gold Price Widget](https://www.goldtallyinternational.com/tools/gold-price-widget/): Live gold prices by karat for your own website, in any currency and unit.
 

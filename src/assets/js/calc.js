@@ -139,4 +139,18 @@
       dTotalAED: dTotalAED, dTotalHome: dTotalHome, hTotal: hTotal, hParts: hParts,
       diff: hTotal - dTotalHome, diffPct: dTotalHome ? (hTotal / dTotalHome - 1) * 100 : 0 };
   };
+  /* Gold price on a date (A29, task 202612091039). points: [{d: Date (noon UTC), p: USD per oz}] sorted by date.
+     Returns the close on iso (YYYY-MM-DD) or, when the market was shut that day, the last close before it:
+     { i, d, p, exact }. Returns null when iso is before the first close or after the last one. */
+  GT.closeOnDate = function (points, iso) {
+    if (!points || !points.length || !/^\d{4}-\d{2}-\d{2}$/.test(iso || "")) return null;
+    var key = function (x) { return x.d.toISOString().slice(0, 10); };
+    if (iso < key(points[0]) || iso > key(points[points.length - 1])) return null;
+    var lo = 0, hi = points.length - 1;
+    while (lo < hi) { var mid = (lo + hi + 1) >> 1; if (key(points[mid]) <= iso) lo = mid; else hi = mid - 1; }
+    return { i: lo, d: points[lo].d, p: points[lo].p, exact: key(points[lo]) === iso };
+  };
+  /* Currencies with a fixed official US dollar peg: units per US dollar. Past prices convert at these rates;
+     every other currency needs the user's own dated rate, never today's. */
+  GT.PEGS = { AED: 3.6725, SAR: 3.75, QAR: 3.64, BHD: 0.376, OMR: 0.3845 };
 })();

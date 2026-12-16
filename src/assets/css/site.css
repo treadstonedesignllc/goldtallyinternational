@@ -137,7 +137,7 @@ p{margin:0 0 1em}
 .fgrid .full{grid-column:1/-1}
 .field label,.field .lbl{display:block;font-size:14px;font-weight:600;margin-bottom:6px;color:#2b2720}
 .field small{display:block;color:var(--muted);font-size:13px;margin-top:5px;line-height:1.4}
-input[type=number],input[type=text],input:not([type]),input[type=email],input[type=month],select,textarea{width:100%;height:48px;border:1.5px solid #CDBE9C;background:#fff;border-radius:10px;padding:0 13px;font:500 16px var(--sans);color:var(--ink);font-variant-numeric:tabular-nums;appearance:none;-webkit-appearance:none}
+input[type=number],input[type=text],input:not([type]),input[type=email],input[type=month],input[type=date],select,textarea{width:100%;height:48px;border:1.5px solid #CDBE9C;background:#fff;border-radius:10px;padding:0 13px;font:500 16px var(--sans);color:var(--ink);font-variant-numeric:tabular-nums;appearance:none;-webkit-appearance:none}
 textarea{height:auto;min-height:140px;padding:12px 13px;resize:vertical}
 select{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%230F0E0C' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 13px center;padding-right:34px}
 input:focus,select:focus,textarea:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 3px rgba(201,162,75,.45)}
@@ -189,6 +189,8 @@ input[type=range]{width:100%;accent-color:var(--ink);height:28px}
 .tbl a{font-weight:600}
 @media (max-width:600px){.tbl th,.tbl td{white-space:normal;padding:10px 10px}}
 .dark .tbl-wrap{background:#1C1A16;border-color:#2F2B24}.dark .tbl thead th{background:#24211B;color:#B9B09E}.dark .tbl th,.dark .tbl td{border-color:#2F2B24}.dark .tbl tr.on{background:#3a3220}
+/* tables inside the dark calculator output panel (savings planner what-if, gold price on a date): same dark table as .dark (A29) */
+.tool-out .tbl-wrap{background:#1C1A16;border-color:#2F2B24}.tool-out .tbl thead th{background:#24211B;color:#B9B09E}.tool-out .tbl th,.tool-out .tbl td{border-color:#2F2B24}.tool-out .tbl tr.on{background:#3a3220}
 
 /* chart */
 .chart-card{padding:clamp(16px,2.4vw,24px)}

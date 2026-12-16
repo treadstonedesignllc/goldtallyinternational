@@ -1,5 +1,5 @@
 """Tool pages and the tools hub."""
-from registry import page, DOMAIN, TOOLS, tool_grid, BRAND, ORG_REF, REF, REF_FX, ref_has, money_ref, OZT_G, CURRENCIES, PURITY, ref_karat_g
+from registry import CLOSES, page, DOMAIN, TOOLS, tool_grid, BRAND, ORG_REF, REF, REF_FX, ref_has, money_ref, OZT_G, CURRENCIES, PURITY, ref_karat_g
 import art, ui
 from figs import g, money, melt, SPOT
 
@@ -362,6 +362,61 @@ tool_page("/tools/gold-savings-planner/", "Gold Savings Planner", "Gold Savings 
           [G("how-to-start-a-gold-savings-plan", "How to start a gold savings plan", "Ways to save in gold, costs and risks."),
            G("22k-vs-24k-gold", "22K vs 24K gold", "Which suits saving."), G("how-jewellery-prices-are-calculated", "How jewellery prices are calculated", "Why jewellery costs more than spot."),
            G("tola-to-grams", "Tola to grams", "Goals in tola.")], extra=save_today())
+
+def _dday(d):
+    return f'{d.strftime("%a")} {d.day} {d.strftime("%b %Y")}'
+
+
+def ondate_lede():
+    """Answer-first lede for /tools/gold-price-on-a-date/ (A29, task 202612091039): the method, then the latest close as a dated example."""
+    base = ("Pick a day and see the gold spot price on that date per gram, per troy ounce, per 10 grams and per tola, for 24K down to 14K, "
+            "with the change from then to the latest close. Prices are daily closes in US dollars from xaus.com. ")
+    if not CLOSES:
+        return base + "Dirham, riyal and other pegged currencies convert at the fixed peg; for any other currency, enter that day's dollar rate."
+    d, c = CLOSES["points"][-1]
+    return base + (f"For example, on {_dday(d)} gold closed at ${c:,.2f} an ounce, which is ${c / OZT_G:,.2f} a gram of 24K "
+                   f"and ${c / OZT_G * PURITY[22]:,.2f} a gram of 22K.")
+
+
+def ondate_recent():
+    """Server-rendered table of the last 10 daily closes (gold-closes.json, when fresh) so the page carries real dated figures without the script."""
+    if not CLOSES:
+        return ""
+    pts = CLOSES["points"][-10:]
+    rows = "".join(f'<tr><th scope="row">{_dday(d)}</th><td>${c:,.2f}</td><td>${c / OZT_G:,.2f}</td><td>${c / OZT_G * PURITY[22]:,.2f}</td>'
+                   f'<td>${c / OZT_G * PURITY[21]:,.2f}</td><td>${c / OZT_G * PURITY[18]:,.2f}</td></tr>' for d, c in reversed(pts))
+    return ('<section class="band"><div class="wrap"><div class="prose">\n<h2>Gold price on recent dates</h2>\n'
+            f'<div class="tbl-wrap"><table class="tbl"><caption>Daily closing gold price in US dollars, last 10 trading days to {_dday(pts[-1][0])}</caption>'
+            '<thead><tr><th scope="col">Date</th><th scope="col">Per troy ounce</th><th scope="col">24K per gram</th><th scope="col">22K per gram</th>'
+            f'<th scope="col">21K per gram</th><th scope="col">18K per gram</th></tr></thead><tbody>{rows}</tbody></table></div>\n'
+            '<p class="small">Daily closing spot prices from <a href="https://xaus.com" rel="noopener">xaus.com</a>. Per gram = price per ounce ÷ 31.1035 × purity '
+            '(22K 91.67%, 21K 87.5%, 18K 75%). Spot value only, before dealer premium, making charges and tax. Use the tool above for older dates and other currencies.</p>\n'
+            '</div></div></section>\n')
+
+
+ONDATE_HOW = '''<h2>How the price on a date is worked out</h2>
+<p><strong>Price per gram on a date = that day's closing price per troy ounce ÷ 31.1035 × purity × the dollar rate for your currency.</strong> One troy ounce is 31.1035 grams and one tola is 11.6638 grams (see <a href="/guides/gold-facts-and-figures/">gold facts and figures</a>). Purity is 91.67% for 22K, 87.5% for 21K, 75% for 18K and 58.5% for 14K; 24K is counted as pure.</p>
+<h3>Weekends and holidays</h3>
+<p>Gold has no daily close on days the market is shut. If you pick a Saturday, a Sunday or a holiday, the tool shows the last close before it and says so.</p>
+<h3>Why other currencies need your rate</h3>
+<p>The closes are in US dollars. The UAE dirham, Saudi riyal, Qatari riyal, Bahraini dinar and Omani rial are pegged to the dollar, so the tool converts them at the peg. Every other currency moves against the dollar each day, and converting an old price at today's rate would give a figure nobody paid. Enter the rate your central bank or tax authority published for that day, and the tool converts with it.</p>
+<h3>What the figure is for</h3>
+<p>It is the spot price of the metal on that day: useful for records, for checking an old receipt, or as a starting point for an inheritance or a tax question. It is not a valuation. Tax authorities and courts often name the price or the valuer they accept, so check their rules first. Our guide <a href="/guides/how-to-value-inherited-gold/">how to value inherited gold</a> explains the date of death value, and the <a href="/tools/gold-value-calculator/">gold value calculator</a> values gold at today's price.</p>'''
+
+
+tool_page("/tools/gold-price-on-a-date/", "Gold Price on a Date", "Gold Price on a Date: Daily Close per Gram, Ounce and Tola",
+          "Find the gold price on any past date: the daily close per gram, ounce, 10 g and tola, for 24K to 14K, in dollars or your currency, with the change since.",
+          "Gold price on a date", ondate_lede(), art.art_date(), ui.ondate_tool(), ONDATE_HOW,
+          [("How do I find the gold price on a specific date?", "Pick the date in the tool above. It shows the daily closing spot price for that day per gram, per troy ounce, per 10 grams and per tola, for the karat you choose, from daily closes in US dollars."),
+           ("Why does the tool show a different date from the one I picked?", "Gold has no closing price on weekends and market holidays. The tool then shows the last close before the date you picked and tells you so."),
+           ("Can I see the old price in my own currency?", "Yes. Dirhams, Saudi and Qatari riyals, Bahraini dinars and Omani rials convert at their fixed dollar peg. For any other currency, enter the dollar exchange rate for that day, for example from your central bank, and the tool converts at that rate. It never uses today's rate for a past price."),
+           ("Can I use this price for tax or an inheritance?", "Use it as a reference for your records. It is the spot price of the metal, not a valuation. Tax authorities often say which price or valuer they accept, so confirm with them or a tax professional."),
+           ("How far back does the history go?", "The date box accepts every day in our daily history, from the first close the feed returns to the latest one. The range shows under the tool when the history loads.")],
+          [G("how-to-value-inherited-gold", "How to value inherited gold", "Date of death value, melt value and tax rules."),
+           G("gold-price-history-explained", "Gold price history explained", "Key prices from 1971 to 2025."),
+           G("how-to-pay-tax-on-selling-gold-in-the-uk", "Tax on gold in the UK", "Capital gains tax and exempt coins."),
+           G("how-to-pay-tax-on-selling-gold-in-the-us", "Tax on selling gold in the US", "Collectibles rate and cost basis.")],
+          priority="0.8", extra=ondate_recent())
 
 # hub (the count follows TOOLS, so it stays right when a tool is added)
 _N_TOOLS = {8: "eight", 9: "nine", 10: "ten", 11: "eleven", 12: "twelve", 13: "thirteen", 14: "fourteen"}.get(len(TOOLS), str(len(TOOLS)))

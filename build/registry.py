@@ -68,6 +68,7 @@ TOOLS = [
     ("/tools/zakat-on-gold-calculator/", "Zakat on Gold", "Gold or silver nisab, 2.5% due, every step of the working shown.", "zakat"),
     ("/tools/karat-purity-converter/", "Karat and Purity", "Karat to percentage to hallmark to value, in both directions.", "karat"),
     ("/tools/dubai-vs-home-gold-price/", "Dubai vs Home", "Dubai against your country, spot figures kept apart from retail.", "compare"),
+    ("/tools/gold-price-on-a-date/", "Gold Price on a Date", "The daily closing price on any past day, per gram, ounce and tola, by karat.", "date"),
     ("/tools/gold-savings-planner/", "Gold Savings Planner", "The monthly saving to own a set amount of gold by a date.", "save"),
     ("/tools/gold-price-widget/", "Free Gold Price Widget", "Live gold prices by karat for your own website, in any currency and unit.", "price"),
 ]

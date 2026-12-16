@@ -27,4 +27,9 @@ const s=GT.savingsPlan({target:100,unit:'g',karat:24,owned:0,months:20,spotPerGr
 eq('savings monthly 100g/20m',s.monthly,573.17);
 const c=GT.compare({grams:10,karat:22,aedSpotG:GT.spotPerGram(snap,'AED'),homeSpotG:GT.spotPerGram(snap,'INR'),aedToHome:snap.fx.INR/snap.fx.AED,dMaking:0,dVatOn:false,homeMode:'est'});
 eq('compare spot parity (diff)',c.diff,0);
+const hp=[['2026-12-01',3604.69],['2026-12-02',3661.57],['2026-12-04',3792.49]].map(x=>({d:new Date(x[0]+'T12:00:00Z'),p:x[1]}));
+eq('close on exact date',GT.closeOnDate(hp,'2026-12-02').p,3661.57);
+const hw=GT.closeOnDate(hp,'2026-12-03');eq('close on closed day uses day before',hw.p,3661.57);console.log((hw.exact?'FAIL':'PASS')+' closed day marked not exact');if(hw.exact)fail++;
+console.log((GT.closeOnDate(hp,'2026-11-30')===null&&GT.closeOnDate(hp,'2026-12-05')===null?'PASS':'FAIL')+' dates outside history return null');if(!(GT.closeOnDate(hp,'2026-11-30')===null&&GT.closeOnDate(hp,'2026-12-05')===null))fail++;
+eq('22K per gram on a date in AED (peg)',hp[0].p/GT.CONST.OZT*GT.purity(22)*GT.PEGS.AED,390.16);
 console.log(fail?fail+' FAILED':'ALL PASS');process.exit(fail?1:0);

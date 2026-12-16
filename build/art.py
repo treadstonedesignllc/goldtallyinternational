@@ -164,6 +164,19 @@ def art_save():
     return svg(p, shadow(220, 262, 160, 12) + stack + jar + drop + cal, label="Coins growing in a savings jar")
 
 
+def art_date():
+    """Calendar page with a marked day beside a price line (A29, gold price on a date tool)."""
+    p = "ad"
+    cal = ('<rect x="40" y="70" width="170" height="170" rx="18" fill="#FFFCF6" stroke="#0F0E0C" stroke-width="4"/>'
+           '<rect x="40" y="70" width="170" height="42" rx="18" fill="#0F0E0C"/><rect x="40" y="96" width="170" height="16" fill="#0F0E0C"/>'
+           '<rect x="76" y="54" width="10" height="32" rx="5" fill="#C9A24B"/><rect x="164" y="54" width="10" height="32" rx="5" fill="#C9A24B"/>'
+           + "".join(f'<rect x="{56+(i%5)*30}" y="{126+(i//5)*28}" width="20" height="16" rx="4" fill="{"#C9A24B" if i == 8 else "#E4C77F"}" opacity="{1 if i == 8 else .45}"/>' for i in range(20)))
+    ring = '<circle cx="156" cy="160" r="20" fill="none" stroke="#0F0E0C" stroke-width="4"/>'
+    line = ('<polyline class="a-draw" style="--len:300" points="236,200 262,178 288,188 314,140 340,152 366,110" fill="none" stroke="#0F0E0C" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>'
+            '<circle class="a-pulse" cx="314" cy="140" r="8" fill="#C9A24B" stroke="#0F0E0C" stroke-width="3"/>')
+    return svg(p, shadow(200, 262, 180, 10) + cal + ring + line + '<rect x="230" y="250" width="150" height="4" fill="#0F0E0C"/>', label="Calendar with one day marked beside a gold price line")
+
+
 def art_price():
     p = "ap"
     bars_ = "".join(f'<rect x="{40+i*30}" y="{250-h}" width="18" height="{h}" rx="4" fill="{"#C9A24B" if i%3 else "#0F0E0C"}" opacity=".9"/>'
@@ -199,6 +212,7 @@ ICONS = {
     "zakat": '<path d="M15 4v22M6 9h18M9 9l-4 9h8zM21 9l-4 9h8z" fill="none" stroke="#E4C77F" stroke-width="2.2" stroke-linejoin="round"/><rect x="10" y="25" width="10" height="2.6" rx="1.3" fill="#C9A24B"/>',
     "karat": '<rect x="4" y="7" width="22" height="16" rx="4" fill="none" stroke="#E4C77F" stroke-width="2.4"/><text x="15" y="19.5" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="700" font-size="9.5" fill="#C9A24B">750</text>',
     "compare": '<path d="M5 26V14h4v-4h3v16M14 26V4l2-2 2 2v22" fill="#C9A24B"/><circle cx="24" cy="16" r="5" fill="none" stroke="#E4C77F" stroke-width="2.2"/>',
+    "date": '<rect x="4" y="6" width="22" height="20" rx="4" fill="none" stroke="#E4C77F" stroke-width="2.4"/><rect x="4" y="6" width="22" height="6" rx="3" fill="#E4C77F"/><rect x="9" y="3" width="2.6" height="6" rx="1.3" fill="#C9A24B"/><rect x="18.4" y="3" width="2.6" height="6" rx="1.3" fill="#C9A24B"/><rect x="15" y="16" width="6" height="6" rx="1.5" fill="#C9A24B"/>',
     "save": '<rect x="7" y="9" width="16" height="17" rx="4" fill="none" stroke="#E4C77F" stroke-width="2.4"/><rect x="9" y="5" width="12" height="4" rx="1.5" fill="#E4C77F"/><rect x="10" y="17" width="10" height="6" rx="2" fill="#C9A24B"/>',
 }
 

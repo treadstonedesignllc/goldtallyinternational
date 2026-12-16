@@ -447,6 +447,67 @@
     out(root, "formula", "Gold still needed = (target − owned) × purity = " + trim(r.gapPure, 3) + " g pure<br>Cost at today's price = " + trim(r.gapPure, 3) + " g × " + money(GT.spotPerGram(SNAP, cur), cur, 2) + " = " + money(r.cost, cur, 2) + "<br>Monthly = " + money(r.cost, cur, 2) + " ÷ " + r.months + " = <b>" + money(r.monthly, cur, 2) + "</b>");
   };
 
+  /* Gold price on a date (A29, task 202612091039). Reads the live daily history only; with the example series it shows
+     nothing. Past prices convert only at a fixed dollar peg or at the rate the reader enters, never at today's rate. */
+  TOOLS.ondate = function (root) {
+    var isoD = function (d) { return d.toISOString().slice(0, 10); };
+    var dayTxt = function (d) { return d.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", year: "numeric", timeZone: "UTC" }); };
+    if (!root._hp) {
+      root._hp = GT.loadHistory().then(function (h) {
+        var t = isoD(new Date());
+        root._h = { status: h.status, pts: h.status === "live" ? h.points.filter(function (x) { return isoD(x.d) < t; }) : [] };
+        var pts = root._h.pts, inp = root.querySelector('[name="date"]');
+        if (pts.length) {
+          var first = isoD(pts[0].d), last = isoD(pts[pts.length - 1].d), q = new URLSearchParams(location.search);
+          inp.min = first; inp.max = last;
+          var qd = q.get("date"), qc = (q.get("cur") || "").toUpperCase(), qk = q.get("k");
+          if (qd && qd >= first && qd <= last) inp.value = qd;
+          else if (!inp.value) { var y = new Date(pts[pts.length - 1].d); y.setUTCFullYear(y.getUTCFullYear() - 1); inp.value = isoD(y) < first ? first : isoD(y); }
+          if (validCur(qc)) root.querySelector("[data-cur-select]").value = qc;
+          var kr = qk && root.querySelector('[name="karat"][value="' + (+qk) + '"]'); if (kr) kr.checked = true;
+        }
+        TOOLS.ondate(root);
+      });
+      return;
+    }
+    var h = root._h; if (!h) return;
+    var clear = function (msg) { ["oz", "g10", "tola", "chg", "around", "formula"].forEach(function (k) { out(root, k, ""); }); out(root, "pergram", "…"); out(root, "note", msg); };
+    if (!h.pts.length) { clear("The daily price history is not loading right now, so this tool shows no figures rather than example ones. Please try again later."); return; }
+    var pick = val(root, "date"), pts = h.pts, r = GT.closeOnDate(pts, pick);
+    var firstD = pts[0].d, lastP = pts[pts.length - 1];
+    out(root, "src", 'Daily closing spot prices from <a href="https://xaus.com" rel="noopener">xaus.com</a>, in US dollars per troy ounce. History available: ' + esc(dayTxt(firstD)) + " to " + esc(dayTxt(lastP.d)) + ".");
+    if (!r) { clear("Pick a date from " + dayTxt(firstD) + " to " + dayTxt(lastP.d) + ", the range of our daily history."); return; }
+    var cur = rootCur(root), k = +val(root, "karat") || 24, pur = GT.purity(k), rate = 1, show = cur, how = "";
+    var user = n(root, "rate"), fxBox = root.querySelector('[data-o="fxfield"]');
+    if (cur === "USD") { if (fxBox) fxBox.hidden = true; }
+    else if (GT.PEGS[cur]) { rate = GT.PEGS[cur]; how = "converted at the fixed peg of " + rate + " " + cur + " to 1 US dollar"; if (fxBox) fxBox.hidden = true; }
+    else {
+      if (fxBox) fxBox.hidden = false;
+      if (user > 0) { rate = user; how = "converted at the rate you entered, " + trim(user, 6) + " " + cur + " to 1 US dollar"; }
+      else { show = "USD"; how = "shown in US dollars: enter the dollar rate in " + esc(curName(cur)) + " for that date to convert"; }
+    }
+    var g = r.p / C.OZT * pur * rate;
+    out(root, "when", "Gold price on " + esc(dayTxt(r.d)) + ", " + k + "K");
+    out(root, "pergram", money(g, show, 2));
+    out(root, "pergramlbl", "per gram of " + k + "K, " + esc(curName(show)) + (how ? ", " + how : ""));
+    out(root, "oz", money(g * C.OZT, show, 2));
+    out(root, "g10", money(g * 10, show, 2));
+    out(root, "tola", money(g * C.TOLA, show, 2));
+    var pct = (lastP.p / r.p - 1) * 100;
+    out(root, "chg", r.i === pts.length - 1 ? "This is the latest close" :
+      (pct >= 0 ? "+" : "") + num(pct, 1) + "% in US dollars, to " + money(lastP.p, "USD", 2) + " an ounce on " + esc(dayTxt(lastP.d)) + (GT.PEGS[cur] ? " (the same in " + esc(curName(cur)) + "s at the peg)" : ""));
+    out(root, "note", (r.exact ? "" : "No close on " + esc(dayTxt(new Date(pick + "T12:00:00Z"))) + ": markets were shut. This is the last close before it. ") +
+      "Spot price for the metal, before dealer premium, making charges and tax. Keep it as a reference for your records; it is not a valuation. For tax or probate, use the price your tax office or valuer names.");
+    var rows = "";
+    for (var i = Math.max(0, r.i - 3); i <= Math.min(pts.length - 1, r.i + 3); i++) {
+      rows += "<tr" + (i === r.i ? ' class="on"' : "") + "><th scope=row>" + esc(dayTxt(pts[i].d)) + "</th><td>" + money(pts[i].p, "USD", 2) + "</td><td>" + money(pts[i].p / C.OZT, "USD", 2) + "</td></tr>";
+    }
+    out(root, "around", rows);
+    out(root, "formula", "Per gram = close per ounce ÷ 31.1035 × purity" + (rate !== 1 ? " × dollar rate" : "") + "<br>= " + money(r.p, "USD", 2) + " ÷ 31.1035 × " + num(pur * 100, 2) + "%" +
+      (rate !== 1 ? " × " + trim(rate, 6) : "") + " = <b>" + money(g, show, 2) + "</b>");
+    try { var q = new URLSearchParams(location.search); q.set("date", pick); q.set("cur", cur); q.set("k", k); history.replaceState(null, "", location.pathname + "?" + q.toString()); } catch (e) {}
+  };
+
   function initTools() {
     $$("[data-tool]").forEach(function (root) {
       var type = root.getAttribute("data-tool"), fn = TOOLS[type];

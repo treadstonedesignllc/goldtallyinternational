@@ -302,3 +302,25 @@ def alert_form(cur_id="al-c"):
 <div class="field full"><label class="check"><input type="checkbox" name="weekly" value="yes"> Also send the weekly gold summary: prices, charts and new guides. No predictions, no spam.</label></div>
 <div class="field full"><button class="btn" type="submit">Set my alert</button><small>Unsubscribe in one click. We never share your email. See our <a href="/privacy/">privacy policy</a>.</small><p class="form-msg" role="status" hidden></p></div>
 </div></form>'''
+
+
+def ondate_tool():
+    """Gold price on a date (A29, task 202612091039). Filled by TOOLS.ondate in app.js from the live daily history only;
+    the example series never fills it."""
+    return f'''<form class="tool" data-tool="ondate" novalidate aria-label="Gold price on a date">
+<div class="tool-in"><div class="fgrid">
+<div class="field"><label for="d-d">Date</label><input id="d-d" name="date" type="date"></div>
+<div class="field"><label for="d-c">Currency</label>{cur_select("d-c")}</div>
+<div class="field full"><span class="lbl">Karat</span>{karat_seg(24, (24, 22, 21, 18, 14))}</div>
+<div class="field full" data-o="fxfield"><label for="d-r">US dollar rate on that date (optional)</label><input id="d-r" name="rate" type="number" inputmode="decimal" min="0" step="any" placeholder="Units of your currency for 1 US dollar"><p class="small muted mb0" data-o="fxhelp">Your central bank publishes a rate for each day. We never convert a past price at today's rate.</p></div>
+</div></div>
+<div class="tool-out" aria-live="polite">
+<div><div class="lbl" data-o="when">Gold price on the date</div><div class="big gold" data-o="pergram">…</div><div class="lbl" data-o="pergramlbl">per gram</div></div>
+<dl class="kv"><dt>Per troy ounce</dt><dd data-o="oz"></dd><dt>Per 10 g</dt><dd data-o="g10"></dd><dt>Per tola (11.6638 g)</dt><dd data-o="tola"></dd></dl>
+<div><div class="lbl">Change to the latest close</div><div data-o="chg" style="font-weight:600;color:#fff"></div></div>
+<div class="note" data-o="note">The daily price history is loading.</div>
+<div><div class="formula-h">Closes around that date, 24K, US dollars</div>
+<div class="tbl-wrap"><table class="tbl"><caption class="sr">Daily closes around the chosen date</caption><thead><tr><th scope="col">Date</th><th scope="col">Per troy ounce</th><th scope="col">Per gram</th></tr></thead><tbody data-o="around"></tbody></table></div></div>
+{formula()}
+<p class="lbl mb0" data-o="src">Daily closing spot prices from <a href="https://xaus.com" rel="noopener">xaus.com</a>, in US dollars per troy ounce.</p>
+</div></form>'''
