@@ -1,1 +1,299 @@
-{}
+{
+ "id": "sample-57",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "king",
+ "music": "drive",
+ "title": "The king who lost his treasure to the tide",
+ "lesson": "In October 1216, King John of England's baggage train crossed the Wash, a marshy estuary on England's east coast. The chronicler Roger of Wendover wrote that the ground opened among the waves and swallowed the wagons, carts and packhorses with their treasures. The treasure may have included a crown that had belonged to John's grandmother, Empress Matilda. John died days later, at Newark on 18 October 1216. In more than 800 years no gold or jewels from it have been found, and historians still do not know what was really lost.",
+ "surprise": "A king's treasure, maybe including his grandmother's crown, vanished into the mud of the Wash, the king died days later, and 800 years of searching have found nothing at all.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "marsh",
+   "camera": "punch",
+   "prop": {
+    "type": "chest",
+    "pos": "left"
+   },
+   "title": "A king lost his treasure to the tide.",
+   "highlight": [
+    "treasure",
+    "tide."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "King",
+     "s": "whoosh"
+    },
+    {
+     "at": "mud,",
+     "s": "impact"
+    },
+    {
+     "at": "nobody",
+     "s": "pop"
+    }
+   ],
+   "say": "King John of England lost his treasure in the mud, and nobody has found it."
+  },
+  {
+   "type": "story",
+   "setting": "marsh",
+   "prop": {
+    "type": "chest",
+    "pos": "left"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "lose",
+     "s": "pop"
+    },
+    {
+     "at": "treasure?",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "So how does a king lose a whole treasure?"
+  },
+  {
+   "type": "wash",
+   "mode": "map",
+   "title": "Across the Wash",
+   "year_cue": "1216",
+   "wagons_cue": "wagons",
+   "coast_cue": "marshy",
+   "year_label": "England, October 1216",
+   "bay_label": "A marshy bay on the east coast",
+   "wash_label": "The Wash",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "1216.",
+     "s": "pop"
+    },
+    {
+     "at": "wagons",
+     "s": "whoosh"
+    },
+    {
+     "at": "coast.",
+     "s": "pop"
+    }
+   ],
+   "say": "It's October 1216. John's wagons are crossing the Wash, a marshy bay on England's east coast."
+  },
+  {
+   "type": "wash",
+   "mode": "tide",
+   "title": "Then the tide came in",
+   "sand_cue": "sand",
+   "waves_cue": "waves",
+   "top_label": "Soft sand, a rising tide",
+   "bot_label": "The waves came in",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "sand,",
+     "s": "whoosh"
+    },
+    {
+     "at": "waves",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "Out on the soft sand, the waves start coming in."
+  },
+  {
+   "type": "wash",
+   "mode": "swallow",
+   "title": "The ground opened",
+   "open_cue": "opened",
+   "swallow_cue": "swallowed",
+   "all_cue": "all.",
+   "top_label": "Roger of Wendover, chronicler",
+   "bot_label": "Wagons, carts, packhorses: gone",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "opened",
+     "s": "impact"
+    },
+    {
+     "at": "swallowed",
+     "s": "whoosh"
+    },
+    {
+     "at": "all.",
+     "s": "coin"
+    }
+   ],
+   "say": "A chronicler wrote that the ground opened among the waves, and whirlpools swallowed wagons, carts and packhorses, treasure and all."
+  },
+  {
+   "type": "wash",
+   "mode": "crown",
+   "title": "Maybe his grandmother's crown",
+   "crown_cue": "crown",
+   "name_cue": "Matilda",
+   "top_label": "What was inside?",
+   "name_label": "Empress Matilda's crown?",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "shrug"
+   },
+   "sfx": [
+    {
+     "at": "crown",
+     "s": "ding"
+    },
+    {
+     "at": "Matilda.",
+     "s": "pop"
+    }
+   ],
+   "say": "What was in it? Maybe a crown that had belonged to his grandmother, Empress Matilda."
+  },
+  {
+   "type": "wash",
+   "mode": "chair",
+   "title": "Days later, the king was dead",
+   "riser": true,
+   "dead_cue": "dead",
+   "top_label": "The twist",
+   "date_label": "18 October 1216, Newark",
+   "with": {
+    "who": "tally",
+    "expr": "sad",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "whoosh2"
+    },
+    {
+     "at": "dead,",
+     "s": "impact"
+    },
+    {
+     "at": "again.",
+     "s": "pop"
+    }
+   ],
+   "say": "Here's the twist. Days later, John was dead, and he never saw his treasure again."
+  },
+  {
+   "type": "wash",
+   "mode": "search",
+   "title": "Still missing",
+   "count_cue": "800",
+   "count_label": "Over {n} years",
+   "no_labels": [
+    "No gold",
+    "No jewels",
+    "No crown"
+   ],
+   "no_cues": [
+    "gold",
+    "jewels",
+    "crown"
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "800",
+     "s": "impact"
+    },
+    {
+     "at": "gold.",
+     "s": "pop"
+    },
+    {
+     "at": "jewels.",
+     "s": "pop"
+    },
+    {
+     "at": "crown.",
+     "s": "pop"
+    }
+   ],
+   "say": "It's been over 800 years. Searchers have tried again and again. No gold. No jewels. No crown."
+  },
+  {
+   "type": "end",
+   "line": "The tide kept a king's treasure",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "lost.",
+     "s": "ding"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "Nobody even knows what was really lost. I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "King John of England lost his treasure in the mud, and nobody has found it.\n\nIn October 1216 his baggage train crossed the Wash, a marshy estuary on England's east coast. The chronicler Roger of Wendover wrote that the ground opened in the midst of the waves, and whirlpools swallowed the wagons, carts and packhorses with their treasures. It may have included a crown that had belonged to his grandmother, Empress Matilda.\n\nJohn died days later, at Newark on 18 October 1216. In more than 800 years, searches have found no gold or jewels, and historians still do not know what was really lost.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#history",
+  "#kingjohn",
+  "#england",
+  "#losttreasure"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-king-john-lost-treasure",
+ "sources": [
+  "History Today, Missing Pieces: King John's Lost Treasure (re-opened by the builder 2026-12-16): 'In October 1216 King John met with disaster in the Wash'; 'It must have been a marshy and treacherous place'; Roger of Wendover: 'the ground was opened in the midst of the waves', 'bottomless whirlpools, which swallowed them all up', lost 'all his wagons, carts, and pack horses with the treasures'; 'Matilda's crown vanishes from the documentary record' (hedged); 'On the night of 18 October, he died' at Newark Castle; 'So far, however, no gold or jewels have been found.' https://www.historytoday.com/archive/missing-pieces/king-johns-lost-treasure",
+  "History Hit, How Did King John Lose the Crown Jewels? (re-opened 2026-12-16): John 'misjudged the tides'; the baggage train 'claimed by the advancing waters'; 'a tidal estuary which contained quicksands and tidal whirlpools'; 'finally dying at Newark castle on 18 October'; 'No trace of what was lost in the Wash was ever found.' https://www.historyhit.com/?p=972",
+  "Westminster Abbey, King John (re-opened 2026-12-16): 'misjudged the tides and lost his crown and valuables'; 'died on 18th October 1216'. https://westminster-abbey.org/abbey-commemorations/royals/john",
+  "Historical Ragbag, King John, his treasure and the Wash (re-opened 2026-12-16): regalia of 'Empress Maud (John's Grandmother)' including 'A great crown which came from Germany'; whether it was in the train 'we can never be sure'; 'Nothing substantial has ever been found'. https://historicalragbag.com/2020/06/22/king-john-his-treasure-and-the-wash/",
+  "Artnet News, The Hunt (11 Jul 2024, opened by A39 2026-12-15): 'exactly what it contains is unclear'; 'the trove of treasures remains lost'. https://news.artnet.com/art-world/the-hunt-king-john-lost-crown-jewels-2456022"
+ ],
+ "notes": "Built from READY draft 2026-12-16-king-john-lost-treasure.json (slot 5, 2026-12-16, king pattern). Builder re-opened History Today, History Hit, Westminster Abbey, Historical Ragbag and Bite Sized Britain on 2026-12-16. Scene 5 now says 'the ground opened among the waves, and whirlpools swallowed' (Wendover's translation: whirlpools swallowed them, not the ground). New setting marsh, prop chest, scene type wash (map, tide, swallow, crown, chair, search)."
+}
