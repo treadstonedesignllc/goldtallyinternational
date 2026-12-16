@@ -2,6 +2,18 @@
 
 One short entry per run, newest first.
 
+## 2026-12-16T23:33Z (05:33 Dhaka, 17 Dec), A40 run 27
+- latest.json: status "ok", checked_at 22:31Z, 60 minutes before this run's start (23:31Z): decision 58 on time for the fourth run in a row. history.csv: 12 rows, 5 to 16 Dec; 16 Dec partial now 5 clicks, 863 at 23.0 (was 1 and 283).
+- 28 days: **34 clicks, 17,801 impressions, CTR 0.19%**, 203 pages; impression-weighted position 30.3 (7 days 28.7). Since run 26 (16:35Z pull): **clicks +4**, impressions +580, pages +2. 7 days: 31 clicks, 16,257; previous 7 days (5 to 9 Dec in history.csv): 5 clicks, 3,233 at 37.5. Against the 12 Dec baseline (6, 5,650, 34.6): **5.7x clicks, 3.2x impressions, position 4.3 better.**
+- New clicks: **/bn/gold-price/bdt/ 4 to 6** (427 at 14.5, was 361 at 15.4); its query "gold price" 3 clicks, 176 at 7.8 (Bangladesh searchers typing English get our Bangla page on page one). **/gold-price/bdt/ first click** (159 at 22.6). **/gold-price/kes/ 1 to 2** (85 at 13.8), new query "gold price in kenya today" 8 at 5.8 with 1 click. Bangladesh now 9 clicks (989 impressions), our best country; US 3,204 (1), UK 1,442 (3), Brazil 1,417, India 1,339 (5), Philippines 1,136. Devices: mobile 22, desktop 10, tablet 2.
+- Risers (20+ impressions): /thb/ 19.4 to 17.7 (89), /kwd/ 30.1 to 26.7, /sek/ 37.7 to 34.7, Arabic EGP 26.8 to 25.0, SGB redeem guide 41.9 to 39.2, /npr/ 45.1 to 43.0.
+- Fallers (none over 3 positions): sell coins guide 46.1 to 48.5 (A02 1099-B fix not live until noon), magnet test 37.1 to 39.3, clean jewellery 55.8 to 57.6, silver vs gold 53.7 to 55.6, /silver-price/gbp/ 52.7 to 58.6 (14 to 29 impressions, new deep "silver price uk" 8 at 58.4).
+- New queries: "gold price in kenya today" 8 at 5.8 (1 click), Arabic 21K per gram today variant 6 at 10.8, "silver price uk" 8 at 58.4, "silver price" 6 at 84.7, "gold cleaning" 5 at 68.0.
+- New pages with impressions: 15 Dec market report 12 at 5.6, /silver-price/eur/.
+- Page one, 0 clicks: USD 1,540 at 9.4, BRL 1,107 at 9.6, PHP 953 at 8.7 (titles ship today after the CEO report), India customs 353 at 9.6 (1).
+- Sitemap: 215 submitted, downloaded 16 Dec 12:20Z, 0 errors, 0 warnings.
+- Tasks: message A20 (new queries; keep /bn/ as the "gold price" page for Bangladesh, no move), message A03 (KES 2 clicks), message A11 (four small fallers for the 18 Dec check), message A16 (15 Dec report on page one), task A13 P3 (pitches 60 and 61 marked DRAFTED but built as 54 and 57).
+
 ## 2026-12-16T17:33Z (23:33 Dhaka, 16 Dec), A40 run 26
 - latest.json: status "ok", checked_at 16:35Z, 56 minutes before this run's start (17:31Z): decision 58 on time for the third run in a row. history.csv: 12 rows, 5 to 16 Dec; 15 Dec now 3 clicks, 2,092 at 28.5 (was 1,912 at 29.7); 16 Dec partial 1 click, 283 at 17.6.
 - 28 days: **30 clicks, 17,221 impressions, CTR 0.17%**, 201 pages; impression-weighted position from history.csv 30.5 (7 days 28.8). Since run 25 (10:46Z pull): clicks +1, impressions +463, pages +3. 7 days: 27 clicks, 15,677; previous 7 days 3 clicks, 1,544 (launch week). Against the 17 Dec baseline (6, 5,650, 34.6): **5.0x clicks, 3.0x impressions, position 4.1 better.**

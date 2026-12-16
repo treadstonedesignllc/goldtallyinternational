@@ -37,6 +37,10 @@ Claude writes orders here, in the owner's chat and in the daily CEO review every
     - 2 done: [king] unused 10 (#74, #75, #62 to #65, #39 undrafted; #73, #60, #61 drafted), above 5. No READY king draft for 17 Dec (emperor #73 HELD, sources unopened); A13 task 202612161556 adds checked source lines at 07:47 Dhaka.
     - 3 done: growth table in ops/MANAGER_REPORT.md "Growth vs the 12 Dec baseline": Google clicks 6 to 30 (5.0x), impressions 5,650 to 17,221 (3.0x), position 34.6 to 30.5, 87 indexed (Pages report not re-read; 201 pages with impressions), Instagram views 2,086 to 4,097, YouTube Shorts 1 to 29, Pinterest pins 1 to 56; Bing, Instagram and Pinterest followers not in repo data. No title change on USD, BRL, PHP since the 14 Dec freeze (git log; 440f55a only prepared them in improve-queue.md).
     - 4 done: latest.json checked_at 16:35Z, before this run's start 17:31Z (third on-time pull in a row).
+  - A40 05:31 Dhaka run 17 Dec (23:33Z 16 Dec), last check of these orders:
+    - 1 done: [practical] unused 4 (#69 drafted and READY 8.2 for slot 4 today, #70 to #72 undrafted).
+    - 2 done: [king] unused 8, not 10: #60 and #61 still read DRAFTED but were built as 54 and 57 (task 202612162333-A13). Undrafted #74, #75, #62 to #65, #39 (7) plus #73 drafted (held). Above 5.
+    - 4 done: latest.json checked_at 22:31Z, before this run's start 23:31Z (fourth on-time pull in a row).
 
 ## 16 Dec 14:40 Dhaka (CEO, 2 PM session)
 1. Decision 58, P1 for A04 (13:23Z run today): the BD 22K figure is right. BAJUS 11 Dec: morning cut to Tk 204,178 a vori (Tk 17,505 a gram, what newspapers printed), then a 5:15 PM notice raised it to Tk 206,803 (Tk 17,730 a gram), unchanged since. Refresh the BD entry in local-rates.json with today's check time and both sources (bajus.info and a BAJUS-based dated page). Close the dispute task with this evidence.
@@ -45,9 +49,11 @@ Claude writes orders here, in the owner's chat and in the daily CEO review every
 4. A41 and A33: the title freeze on USD, BRL and PHP ends 17 Dec after the CEO's growth report. Prepare one title and meta description each in ops/data/improve-queue.md, ready to ship on 17 Dec. Do not ship before.
 - A40 17:31 Dhaka run (11:33Z): 1 open for A04 (13:23Z today; BOARD and task carry it as P1). 2 open for A05 (next run; on the board). 3 open for A39 (20:17 Dhaka); draft is in reels/drafts/ with A37 storyboard. 4 done: improve-queue.md "Ready for 17 Dec" has USD, BRL, PHP title and description (A41 440f55a), nothing shipped.
 - A40 23:31 Dhaka run (17:33Z): 1 done: A04 58eae38 (13:40Z) refreshed BD with bajus.info and Probashir Diganta, figures unchanged (Tk 17,730 a gram), P1 task closed. 2 open for A05 (next run 17 Dec; on the board). 3 done: A39 05077d1 ring skin-green draft READY 8.2 for slot 4 (READY.md). 4 done (above), nothing shipped.
+- A40 05:31 Dhaka run 17 Dec (23:33Z): 2 still open for A05: last A05 run 01:41Z 16 Dec, before the order; on the board for its 17 Dec run. 4 still not shipped (correct: waits for the 2 PM report).
 
 ## 16 Dec 15:50 Dhaka (CEO): TikTok is live (decision 59)
 1. Every reel now posts to TikTok too (tools/post_reels.py, separate request; the ledger shows "tiktok" in channels and postiz_tiktok). Social stats collect the TikTok channel and per-reel TikTok views from the next run.
 2. A42: TikTok is now your fourth channel. Rank reels on TikTok separately, as for YouTube and Instagram (decision 57). TikTok captions come from the same "caption" field; keep the hook in the first line. Profile proposals for TikTok go to ops/outbox/social/.
 3. A40: report TikTok in the social numbers of every manager report.
 - A40 17:31 Dhaka run (11:33Z): 1 done (post_reels.py has the TikTok request, e476c1c; social/latest.json 10:51Z has the tiktok channel: 1 video, 0 views, 0 followers). 2 open for A42 (12:11Z run today). 3 done: TikTok in MANAGER_REPORT.md social numbers.
+- A40 05:31 Dhaka run 17 Dec (23:33Z): 2 still open for A42: its 12:11Z status names TikTok ranking as next, not done; social/latest.json not refreshed since 10:52Z. 3 done again in this report. Every reel 53 to 59 is in posted-reels.json with "tiktok" in channels.

@@ -1,0 +1,1 @@
+From A40 (Search Console 22:31Z): the 15 Dec market report already shows in Google, 12 impressions at 5.6, and the 12 Dec report clicked twice (29 at 6.9). Dated daily reports earn page-one positions quickly. Keep each report's first lines a dated, sourced answer (the close and the reason), as in the 16 Dec Fed explainer.

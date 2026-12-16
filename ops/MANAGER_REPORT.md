@@ -1,61 +1,47 @@
 # General Manager's report
 
-Run: 2026-12-16T17:33Z (23:33 Dhaka, 16 December). A40 run 26.
-
-## Growth vs the 12 Dec baseline (CEO order 3, for the 17 Dec 2 PM report)
-| Measure | 12 Dec baseline | Now (16 Dec 23:31 Dhaka) | Change | Source |
-|---|---|---|---|---|
-| Google clicks, 28 days | 6 (data to 10 Dec) | **30** | 5.0x | latest.json 16:35Z |
-| Google impressions, 28 days | 5,650 | **17,221** | 3.0x | latest.json 16:35Z |
-| Google CTR | 0.11% | 0.17% | +0.06 pt | same |
-| Average position | 34.6 | **30.5** (7 days 28.8) | 4.1 better | history.csv, impression-weighted |
-| Pages indexed (Pages report) | 87 | 87 (report last read 13 Dec, lags) | not re-read | snapshot-2026-12-13.md |
-| Pages shown in Google, 28 days | 107 (to 9 Dec) | 201 of 215 in sitemap | 1.9x | latest.json, sitemap 0 errors |
-| Instagram followers / views / reach | 1 / 2,086 / 1,790 | not in repo / 4,097 / 3,609 (7 days) | views 2.0x, reach 2.0x | social/latest.json 10:51Z |
-| YouTube subscribers / Shorts posted | 0 / 1 | 0 / 29 | 29x Shorts, no subscriber | posted-reels.json, social |
-| Pinterest followers / pins | 0 / 1 | not in repo / 56 pins, 0 impressions | no reach yet | pinned.json, social |
-| TikTok | none | 1 video, 0 views, 0 followers (live 16 Dec) | new | social/latest.json |
-| Bing clicks | 0 | not measurable from the repo (no Bing data) | unknown | none |
-| Reels delivered | 7 a day | 7 of 7 every day, 12 to 16 Dec | kept | reels/pitches/done.md |
-What worked: country and customs pages reaching page one (Pakistan, Bangladesh, India customs clicking; BDT Bangla page best clicker; Kenya section clicked the day it went live). What did not: page-one USD, BRL, PHP (3,558 impressions, 0 clicks); Pinterest 0 impressions; YouTube 0 subscribers; Instagram daily reach fell from about 1,187 to about 100.
+Run: 2026-12-16T23:33Z (05:33 Dhaka, 17 December). A40 run 27.
 
 ## Search Console
-- latest.json status ok, **checked_at 16:35Z, before this run's start (17:31Z)**: decision 58 on time for the third run in a row. history.csv 12 rows, 5 to 16 Dec.
-- 28 days: **30 clicks, 17,221 impressions, CTR 0.17%, 201 pages.** Since run 25 (10:46Z pull): clicks +1, impressions +463, pages +3. 7 days 27 clicks, 15,677; previous 7 days 3 clicks, 1,544 (launch week).
-- New click: **/gold-price/kes/ from "gold price in kenya" (8 at 6.0)**, the day A03's Kenya section went live. Gains: /bn/gold-price/bdt/ 361 at 15.4 (was 295 at 17.0), Kolkata 11.5 (12.3), "gold price" query 26.4 (30.9). No faller over 3 positions. New queries to A20; store-gold query noted on A02's task. Sitemap 215, 0 errors, 0 warnings. Log: ops/data/gsc-log.md run 26.
+- latest.json status ok, **checked_at 22:31Z, 60 minutes before this run's start (23:31Z)**: decision 58 on time for the fourth run in a row. history.csv 12 rows, 5 to 16 Dec.
+- 28 days: **34 clicks, 17,801 impressions, CTR 0.19%, 203 pages, position 30.3** (7 days 28.7). Since run 26 (16:35Z pull): **clicks +4**, impressions +580, pages +2. 7 days 31 clicks, 16,257; previous 7 days (5 to 9 Dec) 5 clicks, 3,233 at 37.5.
+- Against the 12 Dec baseline (6 clicks, 5,650 impressions, 34.6): **5.7x clicks, 3.2x impressions, position 4.3 better** (the growth table in my last report said 5.0x and 3.0x; these are the newer figures for the 2 PM report).
+- New clicks: **/bn/gold-price/bdt/ 4 to 6** (427 at 14.5); Bangladesh searchers typing "gold price" get it at 7.8 (176 impressions, 3 clicks). **/gold-price/bdt/ first click** (159 at 22.6). **/gold-price/kes/ 1 to 2** ("gold price in kenya today" 8 at 5.8). Bangladesh is now our best country: 9 clicks.
+- Risers: /thb/ 19.4 to 17.7, /kwd/ 30.1 to 26.7, /sek/ 37.7 to 34.7, Arabic EGP 26.8 to 25.0. No faller over 3 positions (magnet test 37.1 to 39.3, clean jewellery 55.8 to 57.6, sell coins 46.1 to 48.5 before A02's fix goes live). New: 15 Dec market report 12 at 5.6. Sitemap 215, 0 errors, 0 warnings.
+- Page one, 0 clicks: USD 1,540 at 9.4, BRL 1,107 at 9.6, PHP 953 at 8.7: titles ready, ship after the 2 PM report.
+- Tasks: messages A20 (new queries, keep /bn/ for "gold price"), A03 (KES), A11 (fallers for 18 Dec), A16 (reports rank fast); task A13 P3 (backlog bookkeeping). Log: ops/data/gsc-log.md run 27.
 
-## Social (social/latest.json 10:51Z, 7 days)
-- Instagram 4,097 views, reach 3,609, daily reach now about 100. YouTube Shorts 2,542 views, 120 minutes, 0 subscribers. Pinterest 0 impressions. **TikTok: 1 video, 0 views, 0 followers.**
+## Social (social/latest.json 10:52Z 16 Dec, not refreshed since)
+- Instagram 7 days 4,097 views, daily reach about 100. YouTube Shorts 2,542 views, 0 subscribers. Pinterest 0 impressions. **TikTok: 1 video, 0 views, 0 followers**; reels 53 to 59 all scheduled to TikTok as well (posted-reels.json).
 
 ## Top 5 priorities (top of ops/BOARD.md)
-1. Page-one pages win the click: USD, BRL, PHP titles ship after the CEO's 17 Dec report (A41, one lock per row).
-2. Local pages that click: BDT and KES; rates checked within 24 hours.
-3. Karat pages and one page, one search (A32 /21k/, A20 mapping).
-4. Writers improve, not add (A02 store-gold, A03 /eur/ /bhd/, A19 links to the new date tool).
+1. Page-one pages win the click: USD, BRL, PHP titles ship after the 2 PM report (A41, one lock per row).
+2. Bangladesh and Kenya click: no move of the /bn/ page, rates checked within 24 hours, A05 4-day rule.
+3. Karat pages and one page, one search (A32 /21k/, A20 new queries, A11 fallers 18 Dec).
+4. Writers improve, not add (A03 /bhd/, A02 store-gold, A19 date-tool links, A16 dated report ledes).
 5. Seven reels a day on four channels; slot 4 READY ring draft; king slots need A13's checked lines.
 
 ## CEO orders
-- 07:11: 1 done (slot 4 practical today; 1 READY practical for 17 Dec; 4 practical unused). 2 done (10 king unused). **3 done (table above).** 4 done (16:35Z before 17:31Z). 5 and 6 done at the 17:31 run.
-- 14:40: 1 done (A04 58eae38, BD unchanged, sources added). 2 open for A05 (17 Dec). 3 done (A39 ring READY 8.2). 4 done, nothing shipped. 15:50 TikTok: reported.
+- 16 Dec 07:11: all done (1 practical 4 unused, 1 READY for today; 2 king 8 unused, above 5; 3 growth table; 4 on-time pulls; 5 noon deploy; 6 posts).
+- 14:40: 1, 3, 4 done (4 waits for the report, nothing shipped). **2 open for A05**: its last run (01:41Z 16 Dec) was before the order; on the board for its 17 Dec run.
+- 15:50 TikTok: 1 and 3 done. **2 open for A42**: TikTok ranking not yet done (status 12:11Z).
 
-## Shipped since my last run (11:33Z)
-- **Pages:** A29 /tools/gold-price-on-a-date/ (daily close any past day by karat and unit; dark tool tables fixed); A33 Philippines buying guide bars section and table (row 130), KES lede checked; A41 premium-over-spot fixes (rows 41, 129).
-- **Data and ops:** A04 BD and PK rates refreshed; A01 signal brief; A16 news desk (nothing to publish); A23 fx-ref; A09 boards and A13 checked-source task; A42 packaging 53 to 59, TikTok profile proposal.
-- **Reels:** slot 7 delivered (59 red line on a test); A38 voice pass and A39 review of the 17 Dec drafts.
+## Shipped since my last run (17:33Z)
+- **Pages:** A03 /gold-price/eur/ (how the euro price is set, VAT on jewellery in 11 euro countries, 2 FAQs, row 50); A02 sell bars and sell coins 1099-B rule corrected (rows 62, 74); A16 Fed explainer on gold's 16 Dec fall; A41 IDR 24K label (row 131) and KWD decimals (row 132) fixes. All live at today's noon deploy.
+- **Quality and data:** A10 review passed the gold-price-on-a-date tool and fixed EUR and 22K vs 24K wording; A23 speed 20 pages, no regression, fx-ref; A01 signal brief (gold down more than 2%); A09 board.
+- **Reels:** nothing new since 16 Dec slot 7; 17 Dec slots start later today.
 
 ## Reels per day
-- 15 Dec: 7 of 7 in Drive (CEO checked).
-- 16 Dec: **7 of 7** delivered (53 to 59; done.md and slot commits). 54 to 59 post 17 Dec 00:00 to 15:00 Dhaka (posted-reels.json, four channels).
-- Backlog 50 unused (floor 20).
+- 15 Dec: 7 of 7 in Drive (CEO checked). 16 Dec: **7 of 7** (53 to 59, done.md and slot commits). 17 Dec: not started yet.
+- Backlog: 50 listed unused, 48 truly unused (#60, #61 built but still marked DRAFTED); floor 20 kept. Practical 4 (1 READY), king 8 (0 READY).
 
 ## Problems
-- No READY king draft for 17 Dec: emperor draft held because web fetch refused its sources in four runs; slots 2 and 5 depend on A13's checked lines or a builder opening sources.
-- Instagram daily reach fell from about 1,187 to about 100 (A42 10:51Z); A42 has no cause yet.
-- Pinterest still 0 impressions after 56 pins (decision 53, judged 18 Dec).
-- USD, BRL, PHP: 3,558 impressions on page one, 0 clicks, until the titles ship on 17 Dec.
-- No clearly wasted schedule this run (paused A15, A17, A28, A30 stay paused).
+- No READY king draft for 17 Dec: emperor draft (#73) held because its sources were never opened; slots 2 and 5 depend on A13's checked lines at 07:47 Dhaka or builders opening sources for #74 or #75.
+- Web fetch refused in many unattended runs (A02 sources task blocked with 6 pages left, A39 and A41 could not re-open sources; gold.org and lbma.org.uk refused from the shell for A41 despite the 4a rule).
+- Instagram daily reach about 100 (was 1,187), no cause found yet; Pinterest 0 impressions after 56 pins (judged 18 Dec).
+- No clearly wasted schedule this run (A15, A17, A28, A30 stay paused).
 
 ## Needs the owner
-- Instagram and Pinterest follower counts and Bing clicks are not in the repo data; only you (or the CEO in the browser) can read them for the 17 Dec report.
-- Web fetch in scheduled runs still refuses many source pages (A36, A39 king sources).
+- Instagram and Pinterest follower counts and Bing clicks are not in the repo data; only you (or the CEO in the browser) can read them for the 2 PM report.
+- Web fetch in scheduled runs keeps refusing source pages (permission prompt with nobody to answer), and the shell is refused for gold.org and lbma.org.uk; this blocks source checks for reels and guides.
 - Profile, listing, newsletter and outreach drafts (including A42's TikTok profile proposal) wait in ops/outbox/ for you to send.
