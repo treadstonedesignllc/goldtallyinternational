@@ -27,6 +27,7 @@ DHAKA = timezone(timedelta(hours=6))
 W, H = 1000, 1500
 NAVY, NAVY2, GOLD, GOLD2, CREAM = (14, 26, 52), (8, 15, 33), (232, 186, 74), (255, 226, 150), (247, 242, 230)
 # Pin times in Dhaka: spread so pins reach Asia, the Gulf, Europe and the Americas.
+MIN_GAP_DAYS = 14   # days before the same page may be pinned again, in a new design
 TIMES = ["07:30", "09:30", "11:30", "13:30", "15:30", "17:30", "19:30", "21:30", "23:30", "01:30"]
 
 
@@ -260,9 +261,7 @@ def pin_title(page):
 def pin_text(page):
     title = pin_title(page)[:100]
     desc = page["desc"].strip()
-    extra = BOARD_LINES.get(page["board"], "")
-    if page["kind"] == "guide":
-        extra += " Free, clear and sourced."
+    extra = BOARD_LINES.get(page["board"], "")   # "Free, clear and sourced." dropped (A42, 17 Dec): same words on every guide pin, no search value
     return title, f"{desc} {extra}".strip()[:490]
 
 
@@ -283,9 +282,23 @@ def schedule(count):
     ledger = json.loads(LEDGER.read_text()) if LEDGER.exists() else {}
     pages = catalogue()
     # Never-pinned pages first, then the design used least; guides and price pages before tools.
+    # No page is pinned again within MIN_GAP_DAYS of its last pin (A42, 17 Dec 2026): small boards (zakat 4 pages,
+    # facts 6, calculators 8) were repinning the same link every few days, a repetitive-link pattern Pinterest treats as spam.
+    # A board with nothing due is skipped and its slot goes to the next board.
+    day = datetime.now(DHAKA).date() + timedelta(days=1)
+    last_pin = {}
+    for key_, v in ledger.items():
+        u = key_.split("|")[0]
+        try:
+            d_ = datetime.strptime(v.get("when_dhaka", "")[:10], "%Y-%m-%d").date()
+        except ValueError:
+            continue
+        last_pin[u] = max(last_pin.get(u, d_), d_)
     cands = []
     for p in pages:
         if p["board"] not in boards:
+            continue
+        if p["url"] in last_pin and (day - last_pin[p["url"]]).days < MIN_GAP_DAYS:
             continue
         for k in DESIGNS:
             key_ = f"{p['url']}|{k}"
@@ -308,7 +321,6 @@ def schedule(count):
                 by_board[b].pop(0)
             if by_board[b] and len(picked) < count:
                 c = by_board[b].pop(0); picked.append(c); seen.add(c[5]["url"])
-    day = datetime.now(DHAKA).date() + timedelta(days=1)
     out = Path("/tmp/pins"); out.mkdir(exist_ok=True)
     for i, (_, _, _, key_, k, p) in enumerate(picked):
         if os.environ.get("PIN_START") == "now":   # first launch: start in 15 minutes, one pin an hour

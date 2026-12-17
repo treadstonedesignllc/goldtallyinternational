@@ -1,15 +1,16 @@
 # Social insights (A42): what to make more of
 
-Read by A13 (pitches), A36 (hooks and scripts), A39 (editing) and the writers (A02, A03) every run. Updated 2026-12-16. Evidence is still thin (28 measured reels); this page will change as the numbers come in.
+Read by A13 (pitches), A36 (hooks and scripts), A39 (editing) and the writers (A02, A03) every run. Updated 2026-12-17. Evidence is still thin (28 measured reels); this page will change as the numbers come in.
 
-## Top 5 per platform (decision 57, Postiz 15 Dec 02:23Z)
+## Top 5 per platform (decision 57, Postiz 17 Dec 10:45Z)
 | # | YouTube Shorts (views) | Instagram Reels (views) |
 |---|---|---|
-| 1 | 30 The king who paid a room full of gold: 1,152 | 35 Why white gold is not really white: 986 (3 likes, 1 save, 1 share) |
-| 2 | 38 These bacteria make solid gold to stay alive: 989 (7 likes) | 36 Fool's gold can hide real gold you cannot see: 180 |
-| 3 | 35 Why white gold is not really white: 42 | 34 He started the California Gold Rush and never got rich: 174 |
-| 4 | 28 The oldest gold treasure was found by a digger: 33 | 32 The word hallmark comes from a real London hall: 130 |
-| 5 | 37 You can eat real gold, but your body cannot use it: 24 | 33 This 3,000 year old gold hat may be a calendar: 112 |
+| 1 | 30 The king who paid a room full of gold: 1,152 | 35 Why white gold is not really white: 986 (1 save, 1 share) |
+| 2 | 38 These bacteria make solid gold to stay alive: 1,093 | 36 Fool's gold can hide real gold you cannot see: 180 |
+| 3 | 35 Why white gold is not really white: 60 | 34 He started the California Gold Rush and never got rich: 174 |
+| 4 | 49 World Cup winners never keep the gold trophy: 38 | 56 Gold filled jewelry is not filled with gold: 168 in 5 hours (2 saves) |
+| 5 | 42 A metal detectorist found about 5 kg of gold: 34 | 32 The word hallmark comes from a real London hall: 131 |
+TikTok: 8 videos, 0 views on all (being checked; not a content signal). Pinterest: 0 impressions (no signal yet).
 No reel is in both top 2s. The two channels want different reels, so every pitch should know which channel it is for.
 
 ## Pattern: survival claim (YouTube; Shorts 30 and 38)
@@ -30,6 +31,8 @@ The Instagram second tier says the same: 36 fool's gold (180), 32 hallmark (130)
 For [practical] pitches (slot 4 from 16 Dec): an object people own or buy (ring, chain, coin, hallmark, 916, gold plating), a belief it overturns in the first 6 words, one reusable rule, and jewellery or buying hashtags.
 
 ## What the numbers say so far
+- 17 Dec (10:45Z): the practical pattern repeated. 56 "Gold filled jewelry is not filled with gold" got 168 Instagram views and 2 saves in 5 hours, more than reels 40 to 55 together; the only saves we have ever had are 56 and 35, both jewellery myths about something people wear. On YouTube, new Shorts get 2 to 38 views; claim-first titles alone (E10) did not help, and the king reels after 30 have 0 to 5 views each. What still travels on YouTube is a famous object with a rule nobody knows (49) or a living thing using gold to survive (38). Watch time recovered to 37.5% with second hooks in the drafts: keep them.
+- For Instagram during the volume test (to 21 Dec only slots 4, 6, 7 post there): slots 6 and 7 should also be Instagram-friendly: an object people own, see or buy, overturned in the first line, a rule worth saving.
 - 16 Dec (10:51Z): Instagram stopped pushing new reels. 32 to 39 got 112 to 986 views each; every reel from 40 on has 1 to 18. Account reach a day fell from 1,187 to about 100. Only a save, share or follow tells Instagram a reel is worth more viewers, and since 14 Dec we have had none. So for Instagram, a reel that makes someone save it (a rule they can reuse on their own jewellery) matters more than a reel that is merely interesting. YouTube viewers now leave sooner (27.5% average view on the last day, was 37.6%).
 - 16 Dec: number or place first titles (E7, 39 to 45) lost to person or object first titles (median YouTube 12 vs 19). Best new Short: 49 "World Cup winners never keep the gold trophy", 38 views in 11 hours: a famous object everyone knows plus a rule nobody knows. Worth more pitches of that shape (famous trophies, medals, crowns, statues people have seen on TV).
 - 15 Dec (02:23Z): Instagram 7 day views 3,922 (2,480 a day earlier), reach 3,451 (2,129), almost all of the jump from reel 35. YouTube channel analytics arrived for the first time: viewers watch 21 seconds on average, 37.6% of a Short. Most viewers leave before the halfway point, so the first 3 seconds and a second hook around 15 to 20 seconds matter most.
