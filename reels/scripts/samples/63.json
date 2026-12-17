@@ -182,7 +182,8 @@
      "s": "ding"
     }
    ],
-   "say": "So is your ring fake? Not necessarily! Sweat and lotion react with its copper, and leave a green residue."
+   "say": "So is your ring fake? Not necessarily! Sweat and lotion react with its copper, and leave a green residue.",
+   "hold": 1.0
   },
   {
    "type": "greenring",
@@ -214,7 +215,8 @@
      "s": "impact"
     }
    ],
-   "say": "Plated jewelry? The gold coat can be under a fifth of a micron. Once it wears through, the metal below touches your skin."
+   "say": "Plated jewelry? The gold coat can be under a fifth of a micron. Once it wears through, the metal below touches your skin.",
+   "hold": 0.6
   },
   {
    "type": "statement",
