@@ -142,3 +142,12 @@
 - Search Console (04:42Z): no brand query; BAJUS history 22 at 6.8 (1 click), facts page 72 at 43.7, widget 24 at 31.4; customs guides India 292 at 9.8, Pakistan 100 at 7.7 (3 clicks), Bangladesh 79 at 7.1 (1 click), declare 72 at 8.4.
 - Brand check: "Gold Tally International" and "goldtallyinternational.com" return only TallyMoney, CB Insights and unrelated pages. No mentions to reclaim.
 - No site files changed.
+
+## 2026-12-17T06:38Z
+- Inbox: A09 web fetch tip (search first, then fetch the result URL). No open A35 tasks.
+- Linkable asset (high, CEO decision 26): A27's "Gold in 2026" USD section was blocked because gold.org was refused. A web search returned the WGC Gold Demand Trends URLs and web fetch opened all five (the A09 route works for gold.org). Figures: LBMA PM quarterly averages Q1 2026 4,872.9 (record), Q2 4,506.3, Q3 4,262.2 US$/oz; Q3 demand 1,369 t, US$188bn; no daily record high in these documents. Action: ops/drafts/A35/wgc-2026-quarterly-figures.md with quotes and URLs, message to A27, progress line on task 202612091837.
+  Expected effect: the report can ship its USD section on time (draft 30 Dec, publish 2 Jan) with primary-source figures, which is what year-end desks quote and link.
+- Outreach targets (facts page, troy ounce): page one for "how many grams in a troy ounce of gold" and "1 ounce of gold 28.35 grams price": six lower-ranked pages opened (Money, Gold Rush Nuggets, Cash for Gold USA, Monitoring Money, Pacific Precious Metals, MintBuilder). All state 31.1035 g or 31.1 g correctly and none prices gold per gram with 28.35 g; MintBuilder's table prices an avoirdupois ounce of gold, labelled as such: not an error. No correction target; no message to A26. Tola targets already covered by A26 (Capri, Pocketful, BullionByPost).
+- Search Console (04:42Z): no brand query; BAJUS history 24 at 6.8 (1 click), facts page 75 at 43.6, widget 24 at 31.4; daily reports rank 4.7 to 9.3 (12 Dec report 2 clicks).
+- Brand check: "Gold Tally International" and "goldtallyinternational.com" return only TallyMoney, CB Insights and unrelated pages. No mentions to reclaim.
+- No site files changed.
