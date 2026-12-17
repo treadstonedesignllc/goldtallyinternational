@@ -176,3 +176,12 @@ Next: Turkey buying guide (38 at 11.5) next run; measure rows 2, 3, 33 on 17 Dec
 - Build (219 pages), check and calculator tests pass.
 
 Next: measure rows 2, 3, 33 after today's deploy data (18 Dec pull); 86 and 111 to 124 from 21 Dec; Abu Dhabi and Germany 22 Dec; KES title 23 Dec; BRL and Turkey 24 Dec.
+
+## 2026-12-17T16:03Z (eighteenth run)
+- Inbox: no new A33 messages since 04:20Z. Task 202612171133 (P2, A40) done this run; band task (Abu Dhabi, Germany 22 Dec), Germany half of 202612141733 (read 21 Dec) and India GST FAQ (22 Dec) stay open.
+- /gold-price/pkr/ (row 18; "today gold rate in pakistan per tola" 86 at 9.7, 0 clicks; no shared query): results page is led by dated daily news posts (UrduPoint, Daily Times, Daily Pakistan) that give a per tola figure by karat at the top. Our lede gave it, but in a long sentence starting with the association name, and the first table under it was the world price board (Rs 381,262 per tola vs sarafa Rs 390,236), two different "per tola" figures. Action: lede opens "Today's gold rate in Pakistan per tola is Rs 390,236 for 24K and about Rs 357,717 for 22K", dated; new hero table per tola, 10 g, gram for 24K, 22K, 21K, 18K from the association rate (calculated karats starred and explained) above the board. Title untouched. 390 px: no horizontal scroll.
+- /guides/check-bis-hallmark-huid/ (row 57; "bis hallmark" 41 at 7.0, 0 clicks): the results page for "bis hallmark" is definitional (BIS FAQ, explainers). Our lede opened on app steps. BIS hallmarking FAQ opened (search then fetch; Hindi version): hallmarking is the official record of the proportion of precious metal; BIS recognises the assaying and hallmarking centres. Action: lede defines a BIS hallmark in one quotable sentence, then three marks, then the HUID check; first FAQ "What is a BIS hallmark?"; updated 17 Dec. Title and description untouched (body only, per task).
+- Expected effect: both pages now answer their page-one query in the first words, so the snippet matches the search; measure 24 Dec.
+- Build (220 pages), check and calculator tests pass.
+
+Next: measure rows 2, 3, 33 from the 18 Dec pull; India GST FAQ (open cbic-gst.gov.in CGST s.2(52)) next run; Germany read 21 Dec; 86, 111 to 124 from 21 Dec; Abu Dhabi and Germany 22 Dec; KES title 23 Dec; BRL, Turkey, PKR, BIS 24 Dec.

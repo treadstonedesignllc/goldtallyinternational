@@ -1294,6 +1294,7 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
                    ("Do these prices include tax or making charges?", "No. They are spot-based prices: the international price converted to the currency, before any duty, tax, dealer premium or making charge.")]
     fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     lede = f"{desc} Spot-based figures, before tax and making charges."
+    hero_extra = ""
     if slug == "inr":
         # Answer-first dated IBJA lede for "gold rate in India today" and "916 gold rate" (A41, 11 Dec, queue row 13)
         e, when = national_rate("inr")
@@ -1354,11 +1355,19 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
             T = 11.6638
             g22 = g.get("22") or g["24"] * 22 / 24
             c22 = "" if "22" in g else " (calculated from the 24K rate)"
-            lede = (f"<strong>Gold rate in Pakistan today: the latest All Pakistan Sarafa Gems and Jewellers Association rate, for {when}, is about {m(g['24'] * T)} per tola of 24K gold ({m(g['24'])} per gram), "
-                    f"and 22K works out to about {m(g22 * T)} per tola{c22}, before making charges and the 3% sales tax on jewellery.</strong> "
-                    f"At the same rate, 21K is about {m(g['24'] * 0.875 * T)} and 18K about {m(g['24'] * 0.75 * T)} per tola, calculated from the 24K rate. "
-                    "The <a href='#national-rate'>rate table</a> shows every karat per gram, per tola and per 10 grams. 22K is the 916 grade (<a href='/guides/what-is-916-gold/'>what 916 gold means</a>). "
+            # A33, 17 Dec (task 202612171133): "today gold rate in pakistan per tola" 86 at 9.7, 0 clicks: per tola figure in the first words, and a per tola table by karat in the hero, above the world price board.
+            lede = (f"<strong>Today's gold rate in Pakistan per tola is {m(g['24'] * T)} for 24K and about {m(g22 * T)} for 22K{c22}, "
+                    f"from the All Pakistan Sarafa Gems and Jewellers Association rate for {when}, before making charges and the 3% sales tax on jewellery.</strong> "
+                    f"That is {m(g['24'])} per gram of 24K. 21K is about {m(g['24'] * 0.875 * T)} and 18K about {m(g['24'] * 0.75 * T)} per tola, calculated from the 24K rate. "
+                    "22K is the 916 grade (<a href='/guides/what-is-916-gold/'>what 916 gold means</a>). "
                     "The board below shows the live world price in rupees, which leaves out local premiums, so it differs from the sarafa rate.")
+            _rows = [("24K", g["24"], "")] + [(f"{k}K", g.get(k) or g["24"] * f, "" if k in g else " *") for k, f in (("22", 22 / 24), ("21", 0.875), ("18", 0.75))]
+            hero_extra = ('<div class="tbl-wrap" style="margin-top:16px"><table class="tbl"><caption>Gold rate per tola in Pakistan, ' + when + '</caption>'
+                          '<thead><tr><th scope="col">Karat</th><th scope="col">Per tola (11.66 g)</th><th scope="col">Per 10 grams</th><th scope="col">Per gram</th></tr></thead><tbody>'
+                          + "".join(f'<tr><th scope="row">{k}{star}</th><td>{m(v * T)}</td><td>{m(v * 10)}</td><td>{m(v)}</td></tr>' for k, v, star in _rows)
+                          + '</tbody></table></div>'
+                          + ('<p style="margin:8px 0 0;font-size:.9em">* Calculated from the association\'s 24K rate by purity; not an announced rate. Before making charges and sales tax. '
+                             'Details in the <a href="#national-rate">sarafa rate table</a>.</p>'))
             faqs = [("What is the gold rate per tola in Pakistan today?",
                      f"The latest All Pakistan Sarafa Gems and Jewellers Association rate, for {when}, works out to about {m(g['24'] * T)} per tola of 24K gold ({m(g['24'])} per gram) and {m(g22 * T)} per tola of 22K{c22}. "
                      f"21K is about {m(g['24'] * 0.875 * T)} and 18K about {m(g['24'] * 0.75 * T)} per tola, calculated at 87.5% and 75% of the 24K rate. "
@@ -1741,7 +1750,7 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
                  f"{money_ref(ref_karat_g(18) * DWT_G)} for 18K, {money_ref(ref_karat_g(14) * DWT_G)} for 14K and {money_ref(ref_karat_g(10) * DWT_G)} for 10K. "
                  "A buyer quoting per pennyweight pays a share of these figures, so convert any per gram quote with the same factor before you compare.")] + faqs
         fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
-    body = f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>{h1}</h1><p class="lede">{lede}</p></div><div class="art">{art.art_price()}</div></div></section>
+    body = f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>{h1}</h1><p class="lede">{lede}</p>{hero_extra}</div><div class="art">{art.art_price()}</div></div></section>
 <section class="band" style="padding-top:clamp(28px,4vw,48px)"><div class="wrap" style="display:grid;gap:20px">{ui.board(True, code)}{ui.chart(code)}</div></section>
 <section class="band band-cream2"><div class="wrap two"><div class="prose"><h2>Buying and selling gold in {plural}</h2>{"".join(f"<p>{p}</p>" for p in paras)}{EXTRA[slug]() if slug in EXTRA else ""}{_head_links(slug)}{_silver_link(slug, plural)}
 <p>To price a piece of jewellery, use the <a href="/tools/jewellery-price-calculator/">jewellery price calculator</a>. To value gold you want to sell, use the <a href="/tools/gold-value-calculator/">gold value calculator</a>.</p></div>

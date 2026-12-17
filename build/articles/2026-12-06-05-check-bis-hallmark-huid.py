@@ -1,7 +1,7 @@
 guide("check-bis-hallmark-huid", "HUID Check: How to Verify a BIS Hallmark on Gold Jewellery", "BIS hallmark and HUID",
       "HUID check in the BIS Care app, step by step: what the BIS logo, a grade such as 22K916 and the six character HUID mean, and what to do if they do not match.",
       "mark", 7, f'''
-<p><strong>To check a HUID, open the free BIS Care app, choose "Verify HUID" and type the six character code stamped on the piece.</strong> Hallmarked gold jewellery sold in India carries three marks: the BIS logo, a purity grade such as 22K916, and the HUID, which is unique to each piece. The app shows the jeweller, the purity and the type of article for that code. If the app returns no record, or the details do not match the piece, ask the jeweller to explain before you pay.</p>
+<p><strong>A BIS hallmark is the official purity mark on gold jewellery sold in India: the Bureau of Indian Standards (BIS) records how much gold the piece contains, after a BIS-recognised assaying and hallmarking centre has tested it.</strong> It has three marks: the BIS logo, a purity grade such as 22K916, and a six character HUID that is unique to the piece. To check a HUID, open the free BIS Care app, choose "Verify HUID" and type the code: the app shows the jeweller, the purity and the type of article. If the app returns no record, or the details do not match the piece, ask the jeweller to explain before you pay.</p>
 
 <h2>The three marks</h2>
 {tbl(["Mark", "What it shows", "What to look for"], [
@@ -42,7 +42,8 @@ guide("check-bis-hallmark-huid", "HUID Check: How to Verify a BIS Hallmark on Go
 
 <h2>Hallmarks outside India</h2>
 <p>Other countries use their own systems. The United Kingdom uses assay office hallmarks, the Gulf states use fineness stamps such as 916 and 875, and many countries have no compulsory hallmarking at all. Our guide to <a href="/guides/gold-hallmarks-explained/">gold hallmarks</a> explains the numbers you will see around the world.</p>''',
-      faqs=[("What is HUID on gold?", "HUID stands for Hallmark Unique Identification. It is a six character code of letters and numbers stamped on each piece of hallmarked gold jewellery in India, unique to that piece."),
+      faqs=[("What is a BIS hallmark?", "A BIS hallmark is the official mark, under the Bureau of Indian Standards hallmarking scheme, that certifies the purity of a gold article after testing at a BIS-recognised assaying and hallmarking centre. On gold jewellery it has three parts: the BIS logo, the purity grade such as 22K916, and a six character HUID."),
+            ("What is HUID on gold?", "HUID stands for Hallmark Unique Identification. It is a six character code of letters and numbers stamped on each piece of hallmarked gold jewellery in India, unique to that piece."),
             ("How do I check a HUID number?", "Open the BIS Care app, choose Verify HUID, and type the six character code. Compare the details shown with the piece and your bill."),
             ("Is jewellery without a HUID fake?", "Not necessarily. Older jewellery bought before HUID, or never hallmarked, can be genuine. Have its purity tested before you sell it."),
             ("Since when is HUID mandatory in India?", "Six character HUID marking started on 1 July 2021. From 1 April 2023, only hallmarked gold jewellery with a HUID may be sold.")],
@@ -52,4 +53,4 @@ guide("check-bis-hallmark-huid", "HUID Check: How to Verify a BIS Hallmark on Go
                ("Press Information Bureau, 4 December 2025: update on mandatory HUID (373 districts, 56 crore pieces, BIS CARE app)", "https://pib.gov.in/PressReleasePage.aspx?PRID=2198764"),
                ("Bureau of Indian Standards: hallmarking FAQ (IS 1417 grades)", "https://www.bis.gov.in/hallmarking-overview/hallmarking-faqs/hallmarking-faq"),
                ("Business Standard, 21 July 2025: 9 carat gold gets BIS hallmarking approval", "https://www.business-standard.com/india-news/9-carat-gold-gets-bis-hallmarking-approval-affordable-jewellery-125072100728_1.html")],
-      updated="2026-12-12", date="2026-12-06")
+      updated="2026-12-17", date="2026-12-06")
