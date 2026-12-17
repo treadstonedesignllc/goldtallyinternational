@@ -57,7 +57,7 @@ def city_block(code=None):
     return f'<div class="sec-head"><div><h2>Gold rate by city</h2><p>Local shop rates, markets, units and taxes, with sources.{more}</p></div></div><div class="chipgrid">{chips}</div><div class="mt2"></div>'
 
 CUR_PAGES = [
-    ("usd", "USD", "US dollars", "Gold Price Today in the USA: Per Ounce and Gram in USD", "Gold price today in the USA (per ounce and gram, USD)",
+    ("usd", "USD", "US dollars", "Gold Price Today in the USA: 24K to 10K Per Gram and Ounce", "Gold price today in the USA (per ounce and gram, USD)",
      "Today's gold price in US dollars per troy ounce, per gram and per kilo, for 24K, 22K, 18K, 14K and 10K, with the time of the last update and a price history chart.",
      ["<strong>The gold price today in the USA is the spot price of one troy ounce (31.1035 g) of pure gold in US dollars, shown live on the board above; divide it by 31.1035 for the price of one gram.</strong> Gold is priced in dollars worldwide, so this is the reference every other currency on Gold Tally International is converted from. Coins, bars and jewellery sell above it because dealers add a premium, and buyers pay below it when they buy back.",
       "Spot is the price for gold delivered now, as opposed to a futures price for gold delivered on a later date. No single body sets it. It moves almost around the clock with trading in the London over-the-counter market and on COMEX in New York, and price services publish it as a bid (what dealers pay), an ask (what they charge) and the middle of the two. See <a href='/guides/gold-spot-price-explained/'>gold spot price explained</a> for bid, ask and how quotes are built.",
@@ -1253,6 +1253,12 @@ def seo_desc(slug, code, plural, h1):
         day = f'{REF["updated"].day} {REF["updated"].strftime("%b")}'
         return (f"{day}: 24K gold {m(24)} a gram, 21K {m(21)}, 18K {m(18)}. "
                 "Live gold rate today in pesos, with pawnshop and BSP rules.")
+    if slug == "usd" and ref_has("USD"):
+        # Dated per gram figures first in the snippet (A40, 17 Dec, CEO decision 60, prepared by A41 16 Dec, task 202612131732); refreshed at every build
+        m = lambda k: money_ref(ref_karat_g(k), "USD")
+        day = f'{REF["updated"].day} {REF["updated"].strftime("%b")}'
+        return (f"{day}: 24K gold {m(24)} a gram, 14K {m(14)}, 10K {m(10)}. "
+                "Live spot per gram and ounce in US dollars, and what local dealers pay.")
     if slug == "brl" and ref_has("BRL"):
         # Dated per gram figures first in the snippet (A33, 17 Dec, CEO decision 60, prepared by A41 16 Dec); refreshed at every build
         m = lambda k: money_ref(ref_karat_g(k), "BRL")

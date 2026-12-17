@@ -101,7 +101,7 @@ Each line repeats the first statement of the live silver page: the value of pure
 - [Free Gold Price Widget](https://www.goldtallyinternational.com/tools/gold-price-widget/): Live gold prices by karat for your own website, in any currency and unit.
 
 ## Live gold prices
-- [Gold Price Today in the USA: Per Ounce and Gram in USD](https://www.goldtallyinternational.com/gold-price/usd/): Gold price today in the USA: live spot gold per troy ounce and per gram in US dollars for 24K, 22K, 18K, 14K and 10K, with US Mint coins and IRS tax rules.
+- [Gold Price Today in the USA: 24K to 10K Per Gram and Ounce](https://www.goldtallyinternational.com/gold-price/usd/): 17 Dec: 24K gold $117.64 a gram, 14K $68.82, 10K $49.06. Live spot per gram and ounce in US dollars, and what local dealers pay.
 - [Gold Price Today in the UK: 9ct, 18ct, 22ct per Gram (GBP)](https://www.goldtallyinternational.com/gold-price/gbp/): Gold price today in the UK per gram in pounds for 24ct, 22ct, 18ct and 9ct, dated, with the LBMA price, VAT on jewellery and bullion, and UK hallmarks.
 - [Gold Price Today in Euros: 24K, 18K, 14K per Gram (EUR)](https://www.goldtallyinternational.com/gold-price/eur/): Gold price today in euros per gram for 24K, 18K (750) and 14K (585), dated, with the EU VAT exemption for investment gold, fineness marks and a price graph.
 - [Gold Rate in Dubai Today: 24K, 22K, 21K per Gram and Tola](https://www.goldtallyinternational.com/gold-price/aed/): Gold rate in Dubai today: the dated Dubai Gold and Jewellery Group rate per gram and tola for 24K, 22K, 21K and 18K, with VAT, making charges and live price.
