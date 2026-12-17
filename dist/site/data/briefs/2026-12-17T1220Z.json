@@ -1,0 +1,374 @@
+{
+  "updated": "2026-12-17T12:20:00Z",
+  "price_note": "Spot gold rose 0.6% to $3,679.89 an ounce by 09:03 GMT on Thursday 17 December, recovering from Wednesday's lowest level since 2 December, Reuters reported.",
+  "fundamental": {
+    "score": -0.55,
+    "confidence": "Medium"
+  },
+  "headline": "Gold recovers to $3,680 as the dollar eases and the Bank of England holds rates at 4%",
+  "summary": "Spot gold rose 0.6% to $3,679.89 an ounce by 09:03 GMT on Thursday 17 December, recovering from a two-week low as the dollar eased from a 21-month high, Reuters reported. Markets still price an 83% chance of a Fed rate rise in January and the US 10-year yield rose about 4 basis points, which keeps pressure on gold. The Bank of England held rates at 4% in a 5 to 4 vote when markets had expected a rise, while the European Central Bank is expected to raise rates later on Thursday. Iran said two more tankers hit mines east of the Strait of Hormuz, which supports demand for safe assets. Bearish weight is 5 and bullish weight 2 out of 11, a reading of -0.55 with medium confidence, up from -0.73, because the Bank of England hold makes rate decisions abroad a neutral factor.",
+  "factors": [
+    {
+      "name": "US interest rates",
+      "direction": "bearish",
+      "weight": 3,
+      "detail": "CME FedWatch showed an 83% chance of a Fed rate rise in January, Reuters reported on Thursday 17 December. Fed Vice Chair for Supervision Michelle Bowman said incoming data would guide policy and that returning inflation to the 2% target is the top priority. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
+      "source": {
+        "title": "Reuters via MarketScreener: Gold gains as dollar softens; Fed rate concerns linger",
+        "url": "https://www.marketscreener.com/news/gold-gains-as-dollar-softens-fed-rate-concerns-linger-ce7850dcd181fe2c"
+      }
+    },
+    {
+      "name": "US dollar and Treasury yields",
+      "direction": "bearish",
+      "weight": 2,
+      "detail": "The dollar index eased 0.1% on Thursday 17 December after reaching a 21-month high, while the US 10-year Treasury yield rose about 4 basis points, Reuters reported. A strong dollar makes gold more expensive for buyers paying in other currencies, and higher yields raise the cost of holding gold.",
+      "source": {
+        "title": "Reuters via MarketScreener: Gold gains as dollar softens; Fed rate concerns linger",
+        "url": "https://www.marketscreener.com/news/gold-gains-as-dollar-softens-fed-rate-concerns-linger-ce7850dcd181fe2c"
+      }
+    },
+    {
+      "name": "Rate decisions abroad",
+      "direction": "neutral",
+      "weight": 1,
+      "detail": "The Bank of England held Bank Rate at 4% on 17 December in a 5 to 4 vote, with four members voting for a rise to 4.25%, after markets had priced a 73% chance of a rise, MoneyWeek reported. The committee lowered its estimate for the peak in UK inflation to around 4% by the middle of next year from 5%. The European Central Bank is widely expected to raise rates later on Thursday, Reuters reported. A hold eases the global rise in the cost of holding gold, while a rise in the euro area adds to it.",
+      "source": {
+        "title": "MoneyWeek: Bank of England holds interest rates at 4%",
+        "url": "https://moneyweek.com/economy/news/live/bank-of-england-interest-rates"
+      }
+    },
+    {
+      "name": "US economic data",
+      "direction": "neutral",
+      "weight": 1,
+      "detail": "US retail sales in the control group rose 0.7% in November against 0.4% expected, Trading Economics reported, which supports the case for further rate rises. The next US inflation reading, the November PCE price index, is due from the Bureau of Economic Analysis on 23 December; the October index was 3.8% higher than a year earlier.",
+      "source": {
+        "title": "Trading Economics: Gold news, 16 and 17 December 2026",
+        "url": "https://tradingeconomics.com/commodity/gold/news/540346"
+      }
+    },
+    {
+      "name": "Iran, the Strait of Hormuz and Gulf shipping",
+      "direction": "bullish",
+      "weight": 2,
+      "detail": "Iran's Revolutionary Guards navy said on Thursday 17 December that two tankers exploded and caught fire east of the Strait of Hormuz after striking naval mines, as part of \"a new phase of maritime traffic management and control\", and Iran's regular navy said another tanker hit a mine, Reuters reported; Reuters could not verify either report. Tehran says it will not reopen the waterway unless its demands are met, including an end to a US naval blockade. The risk of wider fighting in the Gulf usually supports demand for safe assets.",
+      "source": {
+        "title": "Reuters via Yahoo News: Iran says two tankers hit mines during oil transfers as part of new Hormuz management phase",
+        "url": "https://uk.news.yahoo.com/iran-says-two-tankers-hit-113359011.html"
+      }
+    },
+    {
+      "name": "Central bank gold flows",
+      "direction": "neutral",
+      "weight": 1,
+      "detail": "The Reserve Bank of Australia said on 15 December it sold 36 tonnes of gold, about half its reserves, for A$7.2 billion, to cap gold at 10% of its unhedged reserves. Assistant Governor Christopher Kent said \"Our gold sales did not reflect a view on the prevailing gold price nor its future direction.\" Central banks bought 675 tonnes in the first nine months of 2026, up 6%, Al Jazeera reported. Official buying adds to demand, while the Australian sale adds to supply.",
+      "source": {
+        "title": "Al Jazeera: Why has Australia sold half of its gold reserves?",
+        "url": "https://www.aljazeera.com/news/2026/12/16/why-has-australia-sold-half-of-its-gold-reserves"
+      }
+    },
+    {
+      "name": "Oil prices",
+      "direction": "neutral",
+      "weight": 1,
+      "detail": "Brent rose 2.1% to $88.02 a barrel and US crude 2% to $79.90 early on 17 December, about 5.5% higher over two sessions, after US crude stocks fell by 2.1 million barrels, The National reported. Higher oil can revive inflation concerns and the case for rate rises, while the supply risk supports demand for safe assets.",
+      "source": {
+        "title": "The National: Oil prices climb for a second day as tanker attacks spread across the Gulf",
+        "url": "https://www.thenationalnews.com/business/energy/2026/12/17/oil-prices-climb-for-a-second-day-as-tanker-attacks-spread-across-the-gulf"
+      }
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-17",
+      "title": "Bank of England holds rates at 4% in a 5 to 4 vote after markets priced a 73% chance of a rise",
+      "source": "MoneyWeek",
+      "url": "https://moneyweek.com/economy/news/live/bank-of-england-interest-rates",
+      "impact": "bullish",
+      "why": "A hold where a rise was expected eases the global rise in the cost of holding gold."
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Iran says two tankers exploded after hitting mines east of the Strait of Hormuz",
+      "source": "Reuters",
+      "url": "https://uk.news.yahoo.com/iran-says-two-tankers-hit-113359011.html",
+      "impact": "bullish",
+      "why": "Attacks on shipping in the Gulf usually raise demand for safe assets."
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Gold rises 0.6% to $3,679.89 from a two-week low as the dollar eases from a 21-month high",
+      "source": "Reuters",
+      "url": "https://www.marketscreener.com/news/gold-gains-as-dollar-softens-fed-rate-concerns-linger-ce7850dcd181fe2c",
+      "impact": "bullish",
+      "why": "A softer dollar makes gold cheaper for buyers paying in other currencies."
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Brent rises 2.1% to $88.02 as attacks on tankers spread across the Gulf",
+      "source": "The National",
+      "url": "https://www.thenationalnews.com/business/energy/2026/12/17/oil-prices-climb-for-a-second-day-as-tanker-attacks-spread-across-the-gulf",
+      "impact": "neutral",
+      "why": "Higher oil can revive inflation concerns, while the supply risk supports safe asset demand."
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Iran's IRGC navy says four tankers exploded and caught fire in the Strait of Hormuz",
+      "source": "Xinhua",
+      "url": "https://english.news.cn/20261217/841dfc824d074ec18683323c7d2be3cb/c.html",
+      "impact": "bullish",
+      "why": "Attacks on shipping in the Gulf usually raise demand for safe assets."
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Gold falls to $3,640, its lowest since 2 December, as CME FedWatch shows 83% odds of a January Fed rise",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/commodity/gold/news/540346",
+      "impact": "bearish",
+      "why": "Expected rate rises raise the cost of holding gold, which pays no interest."
+    },
+    {
+      "date": "2026-12-16",
+      "title": "US retail sales control group rises 0.7% in November against 0.4% expected",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/commodity/gold/news/540346",
+      "impact": "bearish",
+      "why": "Firm spending supports the case for further Fed rate rises."
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Reserve Bank of Australia says it sold 36 tonnes of gold, about half its reserves, for A$7.2 billion",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/16/why-has-australia-sold-half-of-its-gold-reserves",
+      "impact": "bearish",
+      "why": "Official sales add to supply, though the bank said the sales did not reflect a view on the price."
+    }
+  ],
+  "calendar": [
+    {
+      "when": "2026-12-17T13:15:00Z",
+      "event": "European Central Bank monetary policy decision",
+      "country": "EU",
+      "why": "A rate rise is expected; ECB rates move the euro and the dollar, which affect the dollar price of gold.",
+      "source": "https://ecb.europa.eu/press/calendars/mgcgc"
+    },
+    {
+      "when": "2026-12-18T03:00:00Z",
+      "event": "Bank of Japan monetary policy decision (meeting on 17 and 18 December; announcement time not fixed, usually around 03:00 GMT)",
+      "country": "JP",
+      "why": "A rise moves the yen and the dollar and adds to the global rise in the cost of holding gold.",
+      "source": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+    },
+    {
+      "when": "2026-12-23T13:30:00Z",
+      "event": "US Personal Income and Outlays for November, including the PCE price index",
+      "country": "US",
+      "why": "The PCE index is the Fed's preferred inflation measure and shapes the odds of further rate rises.",
+      "source": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "when": "2026-12-23T13:30:00Z",
+      "event": "US GDP third estimate for the third quarter of 2026",
+      "country": "US",
+      "why": "Growth figures affect expectations for Fed policy and the dollar.",
+      "source": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "when": "2026-12-30T19:00:00Z",
+      "event": "Minutes of the Fed meeting of 8 and 9 December",
+      "country": "US",
+      "why": "The minutes show how many officials favour further rate rises, which affect the cost of holding gold.",
+      "source": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    }
+  ],
+  "watch": [
+    "The European Central Bank decision at 13:15 GMT on Thursday 17 December and the Bank of Japan decision on Friday 18 December.",
+    "The dollar index after its 21-month high and the US 10-year Treasury yield.",
+    "Market odds of a Fed rate rise in January, near 83%, the November PCE price index on 23 December and the Fed minutes on 30 December.",
+    "Mine strikes and attacks on tankers in the Strait of Hormuz and across the Gulf, and Brent near $88 a barrel.",
+    "Central bank gold flows after the Reserve Bank of Australia's sale of about half its holdings."
+  ],
+  "history": [
+    {
+      "updated": "2026-12-06T14:30:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-06T18:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-07T00:20:00Z",
+      "fundamental": 0.17
+    },
+    {
+      "updated": "2026-12-07T06:20:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-07T12:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-07T18:22:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T00:21:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T06:35:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T12:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T18:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-09T00:23:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-09T06:21:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-09T12:21:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-09T18:20:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-10T00:25:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-10T06:22:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-10T12:21:00Z",
+      "fundamental": -0.5
+    },
+    {
+      "updated": "2026-12-10T18:21:00Z",
+      "fundamental": -0.57
+    },
+    {
+      "updated": "2026-12-11T00:21:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-11T06:21:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-11T12:20:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-11T18:23:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-12T00:20:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-12T06:22:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-12T12:20:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-12T18:22:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-13T00:16:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-13T06:15:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-13T12:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-13T18:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T00:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T06:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T12:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T18:16:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T00:14:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T12:13:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T12:21:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T18:21:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-16T00:22:00Z",
+      "fundamental": -0.33
+    },
+    {
+      "updated": "2026-12-16T06:20:00Z",
+      "fundamental": -0.33
+    },
+    {
+      "updated": "2026-12-16T12:20:00Z",
+      "fundamental": -0.33
+    },
+    {
+      "updated": "2026-12-16T18:21:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-17T00:21:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-17T06:24:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-17T12:20:00Z",
+      "fundamental": -0.55
+    }
+  ]
+}

@@ -1,41 +1,41 @@
 {
-  "updated": "2026-12-17T06:24:00Z",
-  "price_note": "Spot gold held just above $3,650 an ounce on Thursday 17 December, near two-week lows after a fall to $3,640 on Wednesday, Trading Economics reported.",
+  "updated": "2026-12-17T12:20:00Z",
+  "price_note": "Spot gold rose 0.6% to $3,679.89 an ounce by 09:03 GMT on Thursday 17 December, recovering from Wednesday's lowest level since 2 December, Reuters reported.",
   "fundamental": {
-    "score": -0.73,
+    "score": -0.55,
     "confidence": "Medium"
   },
-  "headline": "Gold holds near $3,650 and two-week lows as the dollar reaches a 21-month high before ECB and BoE decisions",
-  "summary": "Spot gold held just above $3,650 an ounce on Thursday 17 December, near two-week lows, as the dollar index reached fresh 21-month highs, Trading Economics reported. Markets price a chance of about 80% of a Fed rate rise in January, and the European Central Bank and the Bank of England are both expected to raise rates later on Thursday, with the Bank of Japan deciding on Friday. Reports from Iran of four tankers exploding in the Strait of Hormuz and further attacks on tankers across the Gulf work against the pressure from rates and the dollar. Bearish weight is 6 and bullish weight 2 out of 11, a reading of -0.73 with medium confidence, down from -0.55, because the Reserve Bank of Australia's sale of about half its gold now offsets the support from official buying.",
+  "headline": "Gold recovers to $3,680 as the dollar eases and the Bank of England holds rates at 4%",
+  "summary": "Spot gold rose 0.6% to $3,679.89 an ounce by 09:03 GMT on Thursday 17 December, recovering from a two-week low as the dollar eased from a 21-month high, Reuters reported. Markets still price an 83% chance of a Fed rate rise in January and the US 10-year yield rose about 4 basis points, which keeps pressure on gold. The Bank of England held rates at 4% in a 5 to 4 vote when markets had expected a rise, while the European Central Bank is expected to raise rates later on Thursday. Iran said two more tankers hit mines east of the Strait of Hormuz, which supports demand for safe assets. Bearish weight is 5 and bullish weight 2 out of 11, a reading of -0.55 with medium confidence, up from -0.73, because the Bank of England hold makes rate decisions abroad a neutral factor.",
   "factors": [
     {
       "name": "US interest rates",
       "direction": "bearish",
       "weight": 3,
-      "detail": "Markets price a chance of about 80% of a quarter-point Fed rate rise in January and about 50% for March, Trading Economics reported on 17 December; CME FedWatch showed 83% for January on 16 December. New York Fed President John Williams said more rate rises may be needed next year and moved his forecast for inflation returning to 2% to 2029 from 2028. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
+      "detail": "CME FedWatch showed an 83% chance of a Fed rate rise in January, Reuters reported on Thursday 17 December. Fed Vice Chair for Supervision Michelle Bowman said incoming data would guide policy and that returning inflation to the 2% target is the top priority. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
       "source": {
-        "title": "Trading Economics: Gold news, 16 and 17 December 2026",
-        "url": "https://tradingeconomics.com/commodity/gold/news/540346"
+        "title": "Reuters via MarketScreener: Gold gains as dollar softens; Fed rate concerns linger",
+        "url": "https://www.marketscreener.com/news/gold-gains-as-dollar-softens-fed-rate-concerns-linger-ce7850dcd181fe2c"
       }
     },
     {
       "name": "US dollar and Treasury yields",
       "direction": "bearish",
       "weight": 2,
-      "detail": "The dollar index reached fresh 21-month highs on Thursday 17 December, and the US 10-year Treasury yield rose for a second session, Trading Economics reported. A strong dollar makes gold more expensive for buyers paying in other currencies, and higher yields raise the cost of holding gold.",
+      "detail": "The dollar index eased 0.1% on Thursday 17 December after reaching a 21-month high, while the US 10-year Treasury yield rose about 4 basis points, Reuters reported. A strong dollar makes gold more expensive for buyers paying in other currencies, and higher yields raise the cost of holding gold.",
       "source": {
-        "title": "Trading Economics: Gold news, 16 and 17 December 2026",
-        "url": "https://tradingeconomics.com/commodity/gold/news/540346"
+        "title": "Reuters via MarketScreener: Gold gains as dollar softens; Fed rate concerns linger",
+        "url": "https://www.marketscreener.com/news/gold-gains-as-dollar-softens-fed-rate-concerns-linger-ce7850dcd181fe2c"
       }
     },
     {
-      "name": "Rate rises abroad",
-      "direction": "bearish",
+      "name": "Rate decisions abroad",
+      "direction": "neutral",
       "weight": 1,
-      "detail": "The European Central Bank and the Bank of England are widely expected to raise interest rates on Thursday 17 December, and the Bank of Japan may follow on Friday 18 December, Trading Economics reported. Higher rates in other major economies add to the global rise in the cost of holding gold.",
+      "detail": "The Bank of England held Bank Rate at 4% on 17 December in a 5 to 4 vote, with four members voting for a rise to 4.25%, after markets had priced a 73% chance of a rise, MoneyWeek reported. The committee lowered its estimate for the peak in UK inflation to around 4% by the middle of next year from 5%. The European Central Bank is widely expected to raise rates later on Thursday, Reuters reported. A hold eases the global rise in the cost of holding gold, while a rise in the euro area adds to it.",
       "source": {
-        "title": "Trading Economics: Gold news, 16 and 17 December 2026",
-        "url": "https://tradingeconomics.com/commodity/gold/news/540346"
+        "title": "MoneyWeek: Bank of England holds interest rates at 4%",
+        "url": "https://moneyweek.com/economy/news/live/bank-of-england-interest-rates"
       }
     },
     {
@@ -52,10 +52,10 @@
       "name": "Iran, the Strait of Hormuz and Gulf shipping",
       "direction": "bullish",
       "weight": 2,
-      "detail": "Iran's IRGC navy said four tankers exploded and caught fire in the Strait of Hormuz on Wednesday evening, two after hitting naval mines west of the strait, Xinhua reported. Drones also struck tankers near Basra, a tanker was hit east of Ras Al Khafji and a tanker sank near Djibouti, The National reported. The risk of wider fighting in the Gulf usually supports demand for safe assets.",
+      "detail": "Iran's Revolutionary Guards navy said on Thursday 17 December that two tankers exploded and caught fire east of the Strait of Hormuz after striking naval mines, as part of \"a new phase of maritime traffic management and control\", and Iran's regular navy said another tanker hit a mine, Reuters reported; Reuters could not verify either report. Tehran says it will not reopen the waterway unless its demands are met, including an end to a US naval blockade. The risk of wider fighting in the Gulf usually supports demand for safe assets.",
       "source": {
-        "title": "Xinhua: 4 \"violating\" oil tankers explode in Hormuz Strait, says Iran's IRGC",
-        "url": "https://english.news.cn/20261217/841dfc824d074ec18683323c7d2be3cb/c.html"
+        "title": "Reuters via Yahoo News: Iran says two tankers hit mines during oil transfers as part of new Hormuz management phase",
+        "url": "https://uk.news.yahoo.com/iran-says-two-tankers-hit-113359011.html"
       }
     },
     {
@@ -82,11 +82,27 @@
   "news": [
     {
       "date": "2026-12-17",
-      "title": "Gold steadies above $3,650 near two-week lows as the dollar index reaches a fresh 21-month high",
-      "source": "Trading Economics",
-      "url": "https://tradingeconomics.com/commodity/gold/news/540346",
-      "impact": "bearish",
-      "why": "A stronger dollar makes gold more expensive for buyers paying in other currencies."
+      "title": "Bank of England holds rates at 4% in a 5 to 4 vote after markets priced a 73% chance of a rise",
+      "source": "MoneyWeek",
+      "url": "https://moneyweek.com/economy/news/live/bank-of-england-interest-rates",
+      "impact": "bullish",
+      "why": "A hold where a rise was expected eases the global rise in the cost of holding gold."
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Iran says two tankers exploded after hitting mines east of the Strait of Hormuz",
+      "source": "Reuters",
+      "url": "https://uk.news.yahoo.com/iran-says-two-tankers-hit-113359011.html",
+      "impact": "bullish",
+      "why": "Attacks on shipping in the Gulf usually raise demand for safe assets."
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Gold rises 0.6% to $3,679.89 from a two-week low as the dollar eases from a 21-month high",
+      "source": "Reuters",
+      "url": "https://www.marketscreener.com/news/gold-gains-as-dollar-softens-fed-rate-concerns-linger-ce7850dcd181fe2c",
+      "impact": "bullish",
+      "why": "A softer dollar makes gold cheaper for buyers paying in other currencies."
     },
     {
       "date": "2026-12-17",
@@ -131,13 +147,6 @@
   ],
   "calendar": [
     {
-      "when": "2026-12-17T12:00:00Z",
-      "event": "Bank of England Monetary Policy Summary and minutes",
-      "country": "UK",
-      "why": "A quarter-point rise to 4.25% is expected in a close vote; a rise abroad adds to the global rise in the cost of holding gold.",
-      "source": "https://www.bankofengland.co.uk/events/upcoming-events"
-    },
-    {
       "when": "2026-12-17T13:15:00Z",
       "event": "European Central Bank monetary policy decision",
       "country": "EU",
@@ -174,10 +183,10 @@
     }
   ],
   "watch": [
-    "Rate decisions from the Bank of England at 12:00 GMT and the European Central Bank at 13:15 GMT on Thursday 17 December, and the Bank of Japan on Friday 18 December.",
-    "The dollar index at 21-month highs and the US 10-year Treasury yield after two sessions of gains.",
-    "Market odds of a Fed rate rise in January, near 80%, the November PCE price index on 23 December and the Fed minutes on 30 December.",
-    "Attacks on tankers in the Strait of Hormuz and across the Gulf, and Brent near $88 a barrel.",
+    "The European Central Bank decision at 13:15 GMT on Thursday 17 December and the Bank of Japan decision on Friday 18 December.",
+    "The dollar index after its 21-month high and the US 10-year Treasury yield.",
+    "Market odds of a Fed rate rise in January, near 83%, the November PCE price index on 23 December and the Fed minutes on 30 December.",
+    "Mine strikes and attacks on tankers in the Strait of Hormuz and across the Gulf, and Brent near $88 a barrel.",
     "Central bank gold flows after the Reserve Bank of Australia's sale of about half its holdings."
   ],
   "history": [
@@ -356,6 +365,10 @@
     {
       "updated": "2026-12-17T06:24:00Z",
       "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-17T12:20:00Z",
+      "fundamental": -0.55
     }
   ]
 }
