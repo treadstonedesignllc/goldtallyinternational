@@ -89,9 +89,43 @@ def value_today():
 '''
 
 
-tool_page("/tools/gold-value-calculator/", "Gold Value Calculator", "Gold Value Calculator: How Much Is My Gold Worth Today?",
-          "How much is your gold worth? Enter the weight in grams, tola or ounces and the karat to see its melt value at the live price and what a buyer pays.",
-          "Gold value calculator: how much is your gold worth?", "Enter the weight and karat to see what your gold is worth as metal at the live price, in 36 currencies. The rule is simple: weight in grams × purity × the price of 1 gram of pure gold, so 10 g of 14K gold holds 5.85 g of pure gold.",
+def value_desc():
+    """Dated per gram value by karat first in the snippet (A41, 17 Dec, queue row 7): the calculator is seen for
+    "37 grams of 22k gold worth", "14.5 grams of 10k gold worth" and "21 grams 18k gold worth today"; refreshed at every build."""
+    if not REF:
+        return "How much is your gold worth? Enter the weight in grams, tola or ounces and the karat to see its melt value at the live price and what a buyer pays."
+    day = f'{REF["updated"].day} {REF["updated"].strftime("%b")}'
+    return (f"{day}: 1 gram of 22K gold is worth {money_ref(ref_karat_g(22))}, 18K {money_ref(ref_karat_g(18))}, 14K {money_ref(ref_karat_g(14))} as metal. "
+            "Enter any weight and karat for its value in 36 currencies.")
+
+
+def value_lede():
+    """Answer-first lede for the gold value calculator (A41, queue row 7): the rule, then the dated value of 1 gram by karat."""
+    rule = "Your gold is worth its weight in grams × its purity × the price of 1 gram of pure gold. "
+    end = " Enter the weight and karat below for the live value in 36 currencies, and what a buyer pays after its deduction."
+    if not REF:
+        return rule + "So 10 g of 14K gold holds 5.85 g of pure gold." + end
+    when = REF["updated"].strftime("%d %B %Y").lstrip("0")
+    return (rule + f'At the last reported spot price of {money_ref(REF["oz"], "USD", 0)} an ounce ({when}), 1 gram of '
+            f'<a href="/gold-price/22k/">22K gold</a> is worth {money_ref(ref_karat_g(22))}, 1 gram of <a href="/gold-price/18k/">18K</a> '
+            f'{money_ref(ref_karat_g(18))} and 1 gram of <a href="/gold-price/14k/">14K</a> {money_ref(ref_karat_g(14))} as metal, '
+            f'so 10 g of 14K holds 5.85 g of pure gold worth {money_ref(ref_karat_g(14) * 10)}.' + end)
+
+
+def value_faq_weight():
+    """FAQ on the value of a common weight (A41, row 7): searchers type "N grams of 22k gold worth"."""
+    q = "How much is 10 grams of 22K, 18K or 14K gold worth today?"
+    if not REF:
+        return (q, "Multiply 10 by the purity (0.9167 for 22K, 0.75 for 18K, 0.585 for 14K) and by today's price of 1 gram of pure gold. Enter 10 g in the calculator for the live figure in your currency.")
+    when = REF["updated"].strftime("%d %B %Y").lstrip("0")
+    return (q, f"At the last reported spot price ({when}), 10 grams of 22K gold is worth {money_ref(ref_karat_g(22) * 10)} as metal, "
+               f"18K {money_ref(ref_karat_g(18) * 10)} and 14K {money_ref(ref_karat_g(14) * 10)}. For any other weight, such as 37 g or 14.5 g, "
+               "enter it in the calculator. A buyer pays less than these figures after its deduction.")
+
+
+tool_page("/tools/gold-value-calculator/", "Gold Value Calculator", "Gold Value Calculator: What Is My Gold Worth Per Gram Today?",
+          value_desc(),
+          "Gold value calculator: how much is your gold worth?", value_lede(),
           art.art_value(), ui.value_tool("v", heading=False),
           f'''<h2>How the value is calculated</h2>
 <p><strong>Melt value = weight in grams × purity × spot price per gram of pure gold.</strong></p>
@@ -118,6 +152,7 @@ tool_page("/tools/gold-value-calculator/", "Gold Value Calculator", "Gold Value 
 <li><a href="https://www.legislation.gov.uk/ukpga/1973/43/schedules" rel="noopener" target="_blank">UK Hallmarking Act 1973, Schedule 2: standards of fineness</a></li>
 </ul>''',
           [("How much is my gold worth?", "Multiply its weight in grams by its purity and by today's price of 1 gram of pure gold. That is its melt value. A buyer pays a percentage of melt value after deducting refining costs and margin, so ask for that percentage before you sell."),
+           value_faq_weight(),
            ("What is melt value?", "The value of the pure gold in an item at the current spot price, before any buyer's deductions."),
            ("Why does the calculator use grams?", "The spot price is set per troy ounce, and dividing by 31.1034768 gives the price per gram. Grams are the most precise unit for jewellery, and every other unit converts from them."),
            ("How accurate is the result?", "As accurate as the weight and karat you enter and the price feed. Results are calculated before rounding. A buyer's own test may find a slightly different purity."),
