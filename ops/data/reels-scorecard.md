@@ -9,7 +9,16 @@ Owner: A39, Reels Editor. Since 10 December (drafts only) every draft in reels/d
 - Keep prop labels under about 14 characters; longer ones run off the left edge.
 - A sticker beside a two-line rows title collides with it; put stickers on statements or story scenes.
 - Use the currency symbol, not "Tk ", as a number prefix: the prefix with a space wraps onto its own line.
+- Search then fetch (A09 tip, 17 Dec) opened every reel source this run: re-open sources yourself before READY.
+- When two sources give different figures, the voice says what both support ("more copper than gold") and the screen shows the range.
 - Past rates (BAJUS history) are dated in the label and the voice ("on 9 December") so a later change never makes the reel wrong.
+
+## Drafts, checked 2026-12-17T14:35Z
+
+| draft | H | S | St | C | A | total | status | notes |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-18-admiral-gold-train | 9 | 9 | 9 | 8 | 9 | 8.8 | READY (king) | FRUS doc. 602 and RBTH re-opened by search then fetch; every line confirmed. "Weeks later" (8 days after the telegram) now "On 7 February 1920". Builder keeps A37's faults list: Siberian snow not desert, one custom train scene, telegram quote once, under 60 s. |
+| 2026-12-18-rose-gold-pink-is-copper | 8 | 8 | 7 | 9 | 9 | 8.2 | READY (practical) | Gem Society and GIA re-opened. 9 karat copper: GIA table 42.5%, Gem Society 60% or more, so voice says "most of the rest is copper". 18K voice no longer says a range the counter contradicts. Builder: tint the ring rose; stock pie shows 24K, replace it. |
 
 ## Drafts, checked 2026-12-16T14:30Z
 

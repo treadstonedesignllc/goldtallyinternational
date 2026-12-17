@@ -4,6 +4,8 @@ A39 adds each checked draft here: file, score, one-line summary. Builders take t
 
 ## Ready
 
+- `2026-12-18-admiral-gold-train.json`, 8.8/10, king: Admiral Kolchak refused to let the Allies guard his gold train, and the Czechs handed over both him and the gold (FRUS 1920 doc. 602, RBTH; re-opened by A39 17 Dec). Builder: Siberian snow backdrop, one custom train scene, under 60 s.
+- `2026-12-18-rose-gold-pink-is-copper.json`, 8.2/10, practical: the pink in rose gold is copper, and 9 karat rose gold holds more copper than gold (Gem Society, GIA; re-opened by A39 17 Dec). Builder: tint the ring prop rose and replace the stock pie (it shows 24K).
 
 ## Used
 
