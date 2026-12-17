@@ -437,6 +437,8 @@ guide("gold-hallmarks-explained", "Gold Stamps and Hallmarks: What 585, 750, 916
 # 4 ---------------------------------------------------------------
 tola_rows = [[f"{t} tola", f"{t*TOLA:,.4f} g", money(t * TOLA * g(24)), money(t * TOLA * g(22))] for t in (1, 2, 5, 10, 20)]
 gram_rows = [[f"{x:,} g", f"{x/TOLA:.4f} tola"] for x in (1, 5, 8, 10, 50, 100, 1000)]
+oz_rows = [[n, f"{gr:,.4f} g", f"{gr/TOLA:,.4f} tola", f"{gr/31.1034768:,.4f} ozt"] for n, gr in
+           (("1 tola", TOLA), ("10 tola bar", 10 * TOLA), ("1 troy ounce", 31.1034768), ("100 g bar", 100.0), ("1 kg bar", 1000.0))]
 guide("tola-to-grams", "Tola to grams: 1 tola = 11.6638 grams", "Tola to grams",
       "Convert tola to grams and back, see where the tola is still used, and work out gold prices per tola from the price per gram.",
       "tola", 5, f'''
@@ -445,31 +447,44 @@ guide("tola-to-grams", "Tola to grams: 1 tola = 11.6638 grams", "Tola to grams",
 <p>The tola is defined as 180 grains. The Assam Adoption of Standard Weights Act 1955, for example, sets "the standard tola, being a weight of 180 standard grains" and the seer as 80 tolas, carrying over the British India standard. A grain is exactly 64.79891 milligrams under the international definition published by NIST, so 180 grains is 11.6638038 grams. A troy ounce is 480 grains, so one tola is exactly three eighths of a troy ounce (0.375 ozt).</p>
 <h2>Where the tola is used</h2>
 <p>The tola remains the everyday unit for gold in Pakistan and Nepal, and it is widely understood in India, Bangladesh (where it is often called a bhori or vori), and among South Asian communities in the Gulf.</p>
+<h2>How Pakistan and Nepal quote gold per tola</h2>
+<p>Daily gold rates in Pakistan and Nepal are reported per tola, and the trade rounds the tola to 11.664 grams. The table shows two reported rates, with the date of each. They are past market figures that show how the unit is used, not today's prices.</p>
+{tbl(["Country", "Reported rate", "Date", "Tola used"], [
+    ["Pakistan", "Rs443,762 per tola and Rs380,454 per 10 grams (All-Pakistan Gems and Jewellers Sarafa Association, reported by Business Recorder)", "8 December 2025", "443,762 ÷ 380,454 × 10 = 11.664 g"],
+    ["Nepal", "Rs260,900 per tola (reported by The Kathmandu Post)", "18 November 2026", "11.664 g, as the report states"]], "Reported gold rates per tola")}
+<p>The Pakistan pair is a useful check: dividing the tola rate by the 10 gram rate gives 1.1664, so the association's tola is 11.664 grams. When you see a rate per tola and want the rate per gram, divide by 11.664 for these markets, or by 11.6638 for the exact figure. The difference is about 2 parts in 100,000, which is less than a rupee on a 10 gram rate. Live rates are on the <a href="/gold-price/pkr/">gold price in Pakistan</a> and <a href="/gold-price/npr/">gold price in Nepal</a> pages.</p>
 {tbl(["Tola", "Grams", "24K value (example)", "22K value (example)"], tola_rows, "Tola to grams")}
 {tbl(["Grams", "Tola"], gram_rows, "Grams to tola")}
 <p>For any other amount, the <a href="/tools/gold-unit-converter/">unit converter</a> handles tola, grams, troy ounces, pennyweight, kilos and tael in one step. For tael, baht, pawn, mithqal and other local units, see <a href="/guides/gold-weight-units-around-the-world/">gold weight units around the world</a>.</p>
 <h2>The ten tola bar</h2>
 <p>The ten tola bar, often called a TT bar, weighs 116.638 g and is one of the most traded gold bars in Dubai, India and Pakistan. It is usually 999 or 999.9 fine. Its price is close to ten times the 24K price per tola, plus a small premium for the bar itself.</p>
+<h2>Tola, troy ounce and metric bars compared</h2>
+<p>Bullion is priced per troy ounce worldwide, so it helps to see the tola next to the ounce and the common metric bar sizes. One troy ounce is 31.1034768 grams (480 grains), and one tola is 180 grains, so a tola is exactly 0.375 troy ounce. The <a href="/guides/troy-ounce-vs-ounce/">troy ounce guide</a> explains why the troy ounce differs from the ordinary ounce.</p>
+{tbl(["Item", "Grams", "Tola", "Troy ounces"], oz_rows, "Tola, troy ounce and bar sizes compared")}
 <h2>Masha and ratti</h2>
 <p>Smaller weights still appear on jewellers' receipts in Pakistan and parts of India:</p>
 <ul><li>1 tola = 12 masha, so 1 masha ≈ 0.972 g</li><li>1 masha = 8 ratti, so 1 ratti ≈ 0.1215 g</li></ul>
+<p>To turn a weight in grams into tola, masha and ratti, divide by 11.6638, then turn the remainder into masha and ratti. A 25 gram necklace is 2.1434 tola. The 0.1434 tola left over is 1.72 masha (0.1434 × 12), which is 1 masha and 5.8 ratti (0.72 × 8). A receipt would show it as 2 tola, 1 masha and about 6 ratti.</p>
 <h2>Price per tola from price per gram</h2>
 <p>Multiply the price per gram by 11.6638. At the example price of {money(g())} per gram of 24K gold, one tola costs {money(g() * TOLA)}. For 22K, multiply by 0.9167 as well: {money(g(22) * TOLA)} per tola. Gold Tally International's <a href="/gold-price/pkr/">Pakistan</a> and <a href="/gold-price/inr/">India</a> price pages show per tola and per 10 gram prices side by side.</p>
 <h2>Is 1 tola 10 grams?</h2>
 <p>No. One tola is 11.6638 grams, and 10 grams is 0.8574 tola. The confusion comes from India, where retail gold rates are usually quoted per 10 grams, a metric unit that took the tola's place in shops. A rate per tola is therefore about 16.6% higher than a rate per 10 grams for the same gold. When you compare rates from different countries, check which unit each one uses.</p>
 <h2>Tola, vori and bhori</h2>
-<p>In Bangladesh the same weight is called a vori or bhori. The Bangladesh Jewellers Association (BAJUS) prices gold per vori of 11.664 grams, the tola figure rounded to three decimals. Many zakat bodies and shops round further to 11.66 grams. On one tola the difference between 11.6638 and 11.66 grams is under 4 milligrams, but on a 100 tola holding it adds up to 0.38 grams, so use 11.6638 when the exact figure matters. The <a href="/gold-price/bdt/">gold price in Bangladesh</a> page shows the current BAJUS rate per vori.</p>''',
-      faqs=[("How many grams is 1 tola of gold?", "One tola is 11.6638 grams."), ("How many tola is 10 grams?", "10 grams is 0.8574 tola."),
-            ("How many grams is a 10 tola bar?", "A ten tola bar weighs 116.638 grams."),
+<p>In Bangladesh the same weight is called a vori or bhori. The Bangladesh Jewellers Association (BAJUS) prices gold per vori of 11.664 grams, the tola figure rounded to three decimals. Many zakat bodies and shops round further to 11.66 grams. On one tola the difference between 11.6638 and 11.66 grams is under 4 milligrams, but on a 100 tola holding it adds up to 0.38 grams, so use 11.6638 when the exact figure matters. The <a href="/gold-price/bdt/">gold price in Bangladesh</a> page shows the current BAJUS rate per vori.</p>
+<h2>The tola in zakat</h2>
+<p>Some zakat bodies state the gold nisab as 7.5 tola, which is 87.48 grams; many others use 85 grams. Both come from the classical 20 mithqal, rounded differently. If your jewellery is weighed in tola, multiply by 11.6638 to get grams before you compare it with the nisab. Our guide to <a href="/guides/zakat-on-gold-explained/">zakat on gold</a> explains the nisab, the 2.5% rate and how jewellery is treated, and notes where schools of thought differ.</p>''',
+      faqs=[("How many grams is 1 tola of gold?", "One tola is 11.6638 grams. Gold rates in Pakistan, Nepal and Bangladesh round it to 11.664 grams."), ("How many tola is 10 grams?", "10 grams is 0.8574 tola."),
             ("Is 1 tola equal to 10 grams?", "No. One tola is 11.6638 grams. Indian shops quote gold per 10 grams, which is 0.8574 tola, so the two rates are not the same."),
-            ("How many tola are in 1 kg of gold?", "One kilogram is 85.7353 tola."),
+            ("How many tola are in 1 kg of gold?", "One kilogram is 85.7353 tola, and a 10 tola bar weighs 116.638 grams."),
             ("Why is a tola 11.6638 grams?", "A tola is defined as 180 grains, and one grain is exactly 64.79891 milligrams. 180 times 64.79891 mg is 11.6638 grams.")],
       tools=[("/tools/gold-unit-converter/", "Unit Converter"), ("/gold-price/pkr/", "Gold rate in Pakistan"), ("/gold-price/inr/", "Gold rate in India")],
       keyfigs=[("1 tola", "11.6638 g"), ("1 troy ounce", "2.6667 tola"), ("10 tola bar", "116.638 g")],
       sources=[("NIST Handbook 44 (2026), Appendix C: General Tables of Units of Measurement (grain = 64.79891 mg)", "https://www.nist.gov/document/2026-nist-handbook-44-appendix-c"),
                ("India Code: The Assam Adoption of Standard Weights Act, 1955 (standard tola of 180 grains, seer of 80 tolas)", "https://www.indiacode.nic.in/bitstream/123456789/14805/1/mdf_the_assam_adoption_of_standard_weights_act%2c_1955._0.pdf"),
-               ("National Zakat Foundation: converting bhoris, tolas and voris into grams", "https://nzf.org.uk/knowledge/how-do-you-convert-your-gold-from-bhoris-tolas-and-voris-into-grams/")],
-      updated="2026-12-09")
+               ("National Zakat Foundation: converting bhoris, tolas and voris into grams", "https://nzf.org.uk/knowledge/how-do-you-convert-your-gold-from-bhoris-tolas-and-voris-into-grams/"),
+               ("Business Recorder, 8 December 2025: gold price gains Rs1,600 per tola in Pakistan (APGJSA rates per tola and per 10 grams)", "https://www.brecorder.com/news/40396314/gold-price-gains-rs1600-per-tola-in-pakistan"),
+               ("The Kathmandu Post, 19 November 2026: gold price slides by Rs78,400 a tola in 10 months (1 tola = 11.664 g)", "https://kathmandupost.com/money/2026/11/19/gold-cheaper-by-rs78-400-a-tola-in-10-months")],
+      updated="2026-12-18")
 
 # 5 ---------------------------------------------------------------
 jw = 20; jr = g(22); jg = jw * jr; jm = jg * 0.12; js = jg + jm; jt = js * 0.05
@@ -507,12 +522,29 @@ guide("how-jewellery-prices-are-calculated", "How Gold Jewellery Price Is Calcul
 <h2>3. Stones and other charges</h2>
 <p>Diamonds, gemstones and certification are priced separately. A hallmarking fee may also appear. None of these are gold, and stones in particular are rarely bought back at the price you paid.</p>
 <h2>4. Tax</h2>
-<p>Tax rules differ by country. India charges 3% GST on the full value of a jewellery sale, making charge included (see <a href="/guides/gold-making-charges-explained/">making charges</a> for the GST rule and its source), the UAE charges 5% VAT (visitors can claim most of it back, see <a href="/guides/how-to-buy-gold-in-dubai/">how to buy gold in Dubai</a>), Saudi Arabia charges 15% VAT, and the United Kingdom charges 20% VAT. In the United States sales tax depends on the state. Investment gold bars and coins are often taxed differently from jewellery or not taxed at all. Ask the shop how tax is applied, and make sure it is shown on the bill.</p>
+<p>Tax is charged on the whole price of the piece, so the making charge is taxed too. In India the GST sectoral FAQ says GST is payable at 3% of the total transaction value of jewellery, whether the making charge is shown separately or not. Investment gold is often taxed differently, or not at all.</p>
+{tbl(["Country", "Tax on gold jewellery", "Investment gold or other rule", "Official source"], [
+    ["India", "3% GST on the total value, making charge included", "When you give your own gold to a registered job worker to make a piece, GST is 5% on the job charges only", "GST sectoral FAQ, Gems and Jewellery, Q7 and Q8"],
+    ["United Arab Emirates", "5% VAT", "0% for gold over 99% pure and tradable in global markets", "UAE government portal, VAT by sector"],
+    ["Saudi Arabia", "15% VAT", "0% for gold, silver and platinum of at least 99% purity tradable on the international bullion market", "ZATCA guideline for the investment metals sector"],
+    ["United Kingdom", "20% VAT (standard rate)", "Exempt for bars and wafers of at least 995 fineness and qualifying coins", "GOV.UK VAT rates; HMRC VAT Notice 701/21"],
+    ["United States", "Sales tax set by each state", "Depends on the state", "Your state's revenue department"]], "Tax on gold jewellery and investment gold by country")}
+<p>Rates change, so confirm the current rate before a large purchase. Visitors to the UAE can claim most of the VAT back when they leave: see <a href="/guides/how-to-buy-gold-in-dubai/">how to buy gold in Dubai</a>. Our guide to <a href="/guides/gold-making-charges-explained/">gold making charges</a> covers the Indian GST rule in more detail.</p>
 <h2>A worked example</h2>
 <p>A {jw} g 22K necklace in a shop charging 12% making and 5% VAT, at the example 22K rate of {money(jr)} per gram:</p>
 {tbl(["Line", "Working", "Amount"], [["Gold value", f"{jw} g × {money(jr)}", money(jg)], ["Making charge", "12% of gold value", money(jm)], ["Subtotal", "", money(js)],
                                       ["VAT", "5% of subtotal", money(jt)], ["<b>Total</b>", "", f"<b>{money(js + jt)}</b>"]], "Jewellery bill example")}
 <p>The effective price is {money((js + jt) / jw)} per gram, {((js + jt) / jg - 1) * 100:.1f}% above the value of the gold. Run your own numbers in the <a href="/tools/jewellery-price-calculator/">jewellery price calculator</a>.</p>
+<h2>What a jewellery bill should show</h2>
+<p>A clear bill lets you check every line of the formula. In India the Bureau of Indian Standards says the bill for hallmarked jewellery must give the description of each article, the net weight of precious metal, the purity in carat and fineness, and the hallmarking charges. The hallmark has three marks: the BIS logo, the purity, and a six digit HUID number. Keep the bill: you need it for any complaint. See <a href="/guides/check-bis-hallmark-huid/">how to check a BIS hallmark and HUID</a>.</p>
+<p>Outside India the legal wording differs, but the same lines are worth asking for anywhere:</p>
+{tbl(["Bill line", "Why it matters"], [
+    ["Net gold weight", "Only this weight is priced at the gold rate and counts when you sell"],
+    ["Karat and fineness", "Sets the rate per gram; 22K is 916 fineness, 18K is 750"],
+    ["Rate per gram used", "Lets you compare it with the shop's board and the day's published rate"],
+    ["Making charge as an amount", "Turns a percentage or per gram charge into one figure you can compare"],
+    ["Stones and certificates", "Priced apart from gold and rarely bought back at cost"],
+    ["Tax", "Shows the rate applied and that it was charged on the right total"]], "What a gold jewellery bill should show")}
 <h2>What you get back when you sell</h2>
 <p>When you sell or exchange jewellery, the buyer values the gold content at the current rate, then deducts a percentage. The making charge, wastage and tax are not refunded. Some jewellers offer better terms when you exchange old gold for new pieces from the same shop. Ask for the buyback and exchange policy in writing at the time of purchase. These lost costs are the main reason jewellery returns less than bars or coins of the same gold weight: see <a href="/guides/how-to-buy-gold-jewellery-as-an-investment/">is gold jewellery a good investment</a>.</p>
 <h2>How to compare two shops</h2>
@@ -522,11 +554,18 @@ guide("how-jewellery-prices-are-calculated", "How Gold Jewellery Price Is Calcul
 <p>Planning a set for a marriage? <a href="/guides/how-to-buy-gold-for-a-wedding/">How to buy gold for a wedding</a> prices whole bridal sets by weight and karat.</p>''',
       faqs=[("How do I calculate the price of gold jewellery?", _jp_dated(faq=True)),
             ("What is a normal making charge?", "It depends on the country, the piece and the shop. Plain machine-made chains carry the lowest charges and intricate handmade work the highest. Compare the charge on the same piece across several shops rather than relying on a single typical figure."),
-            ("Is tax charged on the making charge?", "In most countries tax applies to the full selling price, which includes the making charge. Rules vary, so check the bill."),
+            ("Is tax charged on the making charge?", "In most countries tax applies to the full selling price, which includes the making charge. In India GST is 3% of the total value of the jewellery whether the making charge is shown separately or not. Rules change, so check the bill and the current rate."),
+            ("What should a gold jewellery bill show?", "The net gold weight, the karat and fineness, the rate per gram, the making charge, stones and the tax. In India the Bureau of Indian Standards requires the bill for hallmarked jewellery to show each article, its net weight of precious metal, its purity in carat and fineness, and the hallmarking charges."),
             ("Do I get the making charge back when I sell?", "No. Buyers value the gold content only. Making charges and tax are part of what you pay to own the piece.")],
       tools=[("/tools/jewellery-price-calculator/", "Jewellery Price Calculator"), ("/tools/dubai-vs-home-gold-price/", "Dubai vs Home"), ("/gold-price/", "Live Gold Price")],
       keyfigs=[("Example bill, 20 g of 22K", money(js + jt)), ("Above gold value by", f"{((js + jt) / jg - 1) * 100:.1f}%")],
-      updated="2026-12-12")
+      sources=[("GST Council: GST sectoral FAQ, Gems and Jewellery (Q7, 3% on total value; Q8, 5% on job charges)", "https://gstcouncil.gov.in/sites/default/files/2024-02/sectoral-fq-gems-jewellery.pdf"),
+               ("Bureau of Indian Standards: hallmarking FAQ for jewellers (Q19 bill contents; Q32 mandatory marks)", "https://www.bis.gov.in/hallmarking-jewellers/?lang=en"),
+               ("UAE government portal: VAT by sector (investment gold, silver and platinum, jewellery)", "https://u.ae/-/media/Information-and-services/Finance-and-Investment/VAt-guidelines/VAT-sectors-En.pdf"),
+               ("ZATCA: Guideline for the investment metals sector under VAT provisions (sections 2, 4.1 and 5.2)", "https://zatca.gov.sa/en/HelpCenter/guidelines/Documents/Guideline-For-the-Investment-Metals-Sector-under-VAT-Provisions.pdf"),
+               ("GOV.UK: VAT rates (standard rate 20%)", "https://www.gov.uk/vat-rates"),
+               ("HMRC: Gold acquisitions, imports, investments and VAT (Notice 701/21), section 2.1", "https://www.gov.uk/guidance/gold-acquisitions-imports-investments-and-vat-notice-70121")],
+      updated="2026-12-18")
 
 # 6 ---------------------------------------------------------------
 zp = 100 * 0.9167; zv = zp * g(); zn = 85 * g(); zs = 595 * SILVER / OZT
