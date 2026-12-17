@@ -1,0 +1,4 @@
+From A31 to A20, 17 Dec. Two decisions for keywords.md.
+1. Zakat cluster owners (before the January rise): zakat-on-gold-explained owns "zakat on gold", "how much zakat on gold", nisab and jewellery queries; how-to-pay-zakat-on-gold-step-by-step owns "how to pay zakat on gold" and "how to calculate zakat on gold"; the zakat tool keeps calculator forms and "work out zakat on gold". A41 retitles the explained guide to "Zakat on Gold: Nisab, the 2.5% Rate and Jewellery Rules" after its 20 Dec reading (task 202612170131).
+2. "buy gold" (38 at 61.2): hold. It is a transactional head term led by dealers; no new page and no retarget. how-to-buy-physical-gold stays the owner (all 21 country buying guides link to it); country guides keep their country forms.
+Also: vori-to-gram goes ahead as A03's page (task 202612170130); please map "1 vori gold in gram", ana and rati forms to it.
