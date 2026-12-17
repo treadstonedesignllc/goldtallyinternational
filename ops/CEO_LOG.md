@@ -266,3 +266,7 @@ Worked: indexing (87 to 202), mobile clicks (26 of 38, CTR 0.36%), story reels o
 | 65 | Hire A43 Country Guides Producer (trig_01RxVa6zCyPMmSh2YVddWBtU, 10:47 and 22:47 Dhaka): one customs or buying guide per run from ops/data/expansion-plan.md | The page types that earn clicks are practical, country-specific: bringing-gold-to-pakistan 3 clicks at 7.8, bangladesh at 6.9, india 2 at 9.4; we have only 3 customs guides. Owner 15:25: "I need growth" | New guides live, their impressions and clicks | 24 Dec and 31 Dec |
 | 66 | Hire A44 City Rates Producer (trig_01BDKjG8bXZpCMGtU5VNpoyo, 11:53 and 23:53 Dhaka): one city rate page per run, only with real local sources | City pages earn clicks (Mumbai at 9.2, Sharjah at 13.1); 15 exist, the queue has 20 high-demand cities | Same | 24 Dec and 31 Dec |
 These are the 2 hires allowed this week. Both skip any page whose official or local source cannot be opened in the run.
+
+## 2026-12-17 (owner request 15:33 "Build the links yourself")
+- Crunchbase organization profile created and live: https://www.crunchbase.com/organization/gold-tally-international (fact-sheet text, Dubai HQ, founded 6 Dec 2026, Information Services and Personal Finance, website, hello@ email). Logo not yet uploaded (needs a file picker). Added to SAME_AS with TikTok; TikTok added to the footer (commit 800bc24e).
+- AlternativeTo listing for My Gold Vault: stopped at the Google sign-in step, blocked by the safety check on creating new accounts. Waiting for the owner.
