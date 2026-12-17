@@ -59,3 +59,4 @@
 - The first gold record was spray-painted (62.json, delivered 2026-12-17 slot 3)
 - Why gold rings can turn your finger green (63.json, delivered 2026-12-17 slot 4)
 - The king who made Rome pay in gold and pepper (64.json, delivered 2026-12-17 slot 5)
+- IN PROGRESS 2026-12-17 slot 6: A Nobel Prize won at the bottom of a gold mine (65.json, pitch 81)
