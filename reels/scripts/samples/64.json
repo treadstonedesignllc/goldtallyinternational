@@ -1,1 +1,312 @@
-{}
+{
+ "id": "sample-64",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "king",
+ "music": "hype",
+ "title": "The king who made Rome pay in gold and pepper",
+ "lesson": "In 408 CE the Gothic king Alaric besieged Rome, blocking all 13 gates until food was rationed. To lift the siege Rome paid thousands of pounds of gold (5,000 Roman pounds in Zosimus), even more silver, 4,000 silk tunics, 3,000 skins and 3,000 pounds of pepper, melting gold and silver statues because the treasury was nearly empty. Talks with the emperor broke down, and on 24 August 410 the Goths entered Rome and pillaged it for three days, the first sack of the city in about 800 years. Alaric died the same year.",
+ "surprise": "Rome paid a fortune in gold, plus 3,000 pounds of pepper, to make Alaric leave, and two years later he came back and sacked the city anyway.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "temple",
+   "camera": "punch",
+   "prop": {
+    "type": "goldpile",
+    "pos": "left"
+   },
+   "title": "Rome paid a king in gold and pepper to leave.",
+   "highlight": [
+    "gold",
+    "pepper"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Rome",
+     "s": "whoosh"
+    },
+    {
+     "at": "gold",
+     "s": "coin"
+    },
+    {
+     "at": "pepper,",
+     "s": "impact"
+    }
+   ],
+   "say": "Rome once paid a king in gold and pepper, just to make him leave."
+  },
+  {
+   "type": "story",
+   "setting": "temple",
+   "prop": {
+    "type": "goldpile",
+    "pos": "left"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "Who",
+     "s": "pop"
+    },
+    {
+     "at": "Rome?",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "Who was this king? And did all that gold save Rome?"
+  },
+  {
+   "type": "alaric",
+   "mode": "siege",
+   "title": "Rome, 408 CE",
+   "cue": "408.",
+   "king_cue": "Alaric",
+   "gates_cue": "13",
+   "food_cue": "Food",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "408.",
+     "s": "pop"
+    },
+    {
+     "at": "Alaric",
+     "s": "whoosh"
+    },
+    {
+     "at": "13",
+     "s": "impact"
+    },
+    {
+     "at": "Food",
+     "s": "pop"
+    }
+   ],
+   "say": "It's 408. The Gothic king Alaric surrounds Rome, blocking all 13 gates. Food runs short.",
+   "top_label": "The Goths surround Rome"
+  },
+  {
+   "type": "alaric",
+   "mode": "price",
+   "title": "The price to leave",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "gold,",
+     "s": "coin"
+    },
+    {
+     "at": "silver,",
+     "s": "coin"
+    },
+    {
+     "at": "silk",
+     "s": "pop"
+    },
+    {
+     "at": "pepper.",
+     "s": "impact"
+    }
+   ],
+   "say": "His price to leave? Thousands of pounds of gold, even more silver, 4,000 silk tunics, and 3,000 pounds of pepper."
+  },
+  {
+   "type": "alaric",
+   "mode": "melt",
+   "title": "Where the gold came from",
+   "cue": "treasury",
+   "statue_cue": "statues",
+   "melt_cue": "melted",
+   "pay_cue": "pay",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "empty.",
+     "s": "impact"
+    },
+    {
+     "at": "statues",
+     "s": "whoosh"
+    },
+    {
+     "at": "melted",
+     "s": "pop"
+    },
+    {
+     "at": "pay",
+     "s": "coin"
+    }
+   ],
+   "say": "The treasury was nearly empty. So statues of gold and silver were melted down to pay him."
+  },
+  {
+   "type": "alaric",
+   "mode": "lifted",
+   "title": "The deal",
+   "cue": "paid,",
+   "lift_cue": "lifted.",
+   "q_cue": "had",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "paid,",
+     "s": "coin"
+    },
+    {
+     "at": "lifted.",
+     "s": "ding"
+    },
+    {
+     "at": "it?",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "Rome paid, and the siege was lifted. The gold had worked. Or had it?"
+  },
+  {
+   "type": "alaric",
+   "mode": "sack",
+   "title": "The twist",
+   "cue": "back.",
+   "cal_cue": "August",
+   "enter_cue": "entered",
+   "days_cue": "three",
+   "riser": true,
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "whoosh2"
+    },
+    {
+     "at": "back.",
+     "s": "whoosh"
+    },
+    {
+     "at": "August",
+     "s": "pop"
+    },
+    {
+     "at": "entered",
+     "s": "impact"
+    },
+    {
+     "at": "three",
+     "s": "impact"
+    }
+   ],
+   "say": "Here's the twist. Talks broke down, and Alaric came back. On August 24, 410, his Goths entered Rome and looted it for three days."
+  },
+  {
+   "type": "alaric",
+   "mode": "years",
+   "title": "Rome falls",
+   "cue": "first",
+   "num_cue": "800",
+   "died_cue": "died",
+   "with": {
+    "who": "tally",
+    "expr": "sad",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "first",
+     "s": "whoosh"
+    },
+    {
+     "at": "800",
+     "s": "impact"
+    },
+    {
+     "at": "died",
+     "s": "pop"
+    }
+   ],
+   "say": "It was the first time Rome had been sacked in about 800 years. And Alaric died that same year.",
+   "num_label": "Rome's first sack in about"
+  },
+  {
+   "type": "end",
+   "line": "The gold bought Rome time, not safety",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "time,",
+     "s": "coin"
+    },
+    {
+     "at": "safety.",
+     "s": "impact"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "The gold bought Rome time, not safety. I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Rome once paid a king in gold and pepper, just to make him leave.\n\nIn 408 CE the Gothic king Alaric surrounded Rome and blocked all 13 gates. His price to lift the siege: thousands of pounds of gold, even more silver, 4,000 silk tunics, 3,000 skins and 3,000 pounds of pepper. The treasury was nearly empty, so statues of gold and silver were melted down to pay him.\n\nThe twist: talks broke down, and Alaric came back. On 24 August 410 his Goths entered Rome and looted it for three days, the first sack of the city in about 800 years. Alaric died that same year. The gold bought Rome time, not safety.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#history",
+  "#ancientrome",
+  "#romanempire",
+  "#alaric",
+  "#didyouknow"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=youtube&utm_medium=social&utm_campaign=tally-rome-gold-and-pepper",
+ "sources": [
+  "World History Encyclopedia, Alaric (opened by the builder 2026-12-17): 'two tons of gold, 13 tons of silver, 4,000 silk tunics, 3,000 fleeces, and 3,000 pounds of pepper'; 'surrounding all 13 gates of the city'; 'Although the treasury was virtually empty, the Senate finally succumbed'; 'on August 24, 410 CE, Alaric prepared to enter the city'; 'a three-day pillage began'; 'the first time the city had been sacked in over 800 years'; 'dying soon after in 410 CE'. https://www.worldhistory.org/Alaric/",
+  "World History Encyclopedia, Sack of Rome 410 CE (opened 2026-12-17): 'statues had to be melted and the treasury was completely emptied'; 'food was rationed'; 'Alaric agreed to lift the siege'; 'something that had not been done in over eight centuries'. https://www.worldhistory.org/article/1449/sack-of-rome-410-ce/",
+  "Encyclopaedia Romana, University of Chicago, The Sack of Rome, citing Zosimus V.40 (opened 2026-12-17): 'five thousand pounds of gold, thirty thousand pounds of silver'; 'four thousand silken tunics, three thousand scarlet-dyed hides'; 'three thousand pounds of pepper'; 'those of gold and silver melted down'; 'The siege of Rome was lifted'; 'When further negotiations ... broke down, Rome again was besieged and, this time, sacked'; 'The date was August 24, AD 410'; 'Alaric died that same year'. https://penelope.uchicago.edu/encyclopaedia_romana/greece/paganism/sack.html"
+ ],
+ "notes": "Built from backlog pitch 84 (king pattern, slot 5, 2026-12-17). No READY draft. Builder opened both WHE pages (.md) and Encyclopaedia Romana via search-then-fetch. Gold amount differs (WHE Alaric 2 tons, WHE Sack 12 tons, Zosimus 5,000 pounds): voice says 'thousands of pounds of gold'; silver is larger in every source, so 'even more silver'. WHE calls Alaric 'the Gothic king'. Three days of looting from WHE Alaric. New scene type alaric (siege, price, melt, lifted, sack, years); marching figures and objects only, no fighting or looting shown."
+}
