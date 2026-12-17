@@ -54,3 +54,4 @@
 - The king who lost his treasure to the tide (57.json, delivered 2026-12-16 slot 5)
 - The gold throne that vanished (58.json, delivered 2026-12-16 slot 6)
 - The red line on a test is gold (59.json, delivered 2026-12-16 slot 7)
+- IN PROGRESS 2026-12-17 slot 1: The solid gold crown worn for one moment only (60.json)

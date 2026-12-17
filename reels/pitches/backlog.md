@@ -12,7 +12,7 @@ Practical pattern (CEO decision 56, task 202612150954-A13): pitches 68 to 72 are
 
 Added 2026-12-17 by A13: pitches 79 to 90, every source opened that day (web fetch from search results), with a "Checked:" line of short quotes from the opened page under every pitch so A39 and builders can READY from the evidence if fetch refuses them. Untagged slots (1, 3, 6, 7): take untagged pitches first so [king] and [practical] stock stays for slots 2, 4 and 5. Famous objects with a surprising rule (A42, 16 Dec) are ranked first.
 
-### 79. The solid gold crown worn for one moment only (added 2026-12-17)
+### 79. The solid gold crown worn for one moment only (added 2026-12-17) USED 2026-12-17 slot 1 (60.json)
 - Format: famous object + surprising rule (Britain), channel YT.
 - Hook: Britain's solid gold crown is used for one moment per reign.
 - Learns: St Edward's Crown was made for the coronation of Charles II on 23 April 1661 by the Crown Jeweller Robert Vyner. It has a solid gold frame set with stones such as rubies, amethysts and sapphires, and weighs 2.07 kg, nearly 5 lb. It is the crown used only at the moment of crowning; it was last used to crown King Charles III in 2023.
