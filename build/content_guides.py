@@ -128,7 +128,7 @@ LOCAL_PRICE = {
            ["bajus-gold-price-history", "bringing-gold-to-bangladesh", "gold-rate-in-chattogram-today", "gold-rate-in-dhaka-today",
             "how-to-buy-gold-in-bangladesh"]),
     "hi": ("Hindi", "/hi/gold-price/inr/", "भारत में Gold का भाव", "IBJA rate per gram and 10 grams in India, in Hindi",
-           ["bringing-gold-to-india-from-abroad", "check-bis-hallmark-huid", "gold-rate-in-chennai-today", "gold-rate-in-delhi-today",
+           ["bringing-gold-to-india-from-abroad", "check-bis-hallmark-huid", "gold-rate-in-bangalore-today", "gold-rate-in-chennai-today", "gold-rate-in-delhi-today",
             "gold-rate-in-hyderabad-today", "gold-rate-in-kolkata-today", "gold-rate-in-mumbai-today", "how-to-buy-gold-in-india",
             "how-to-pay-tax-on-selling-gold-in-india"]),
     "ur": ("Urdu", "/ur/gold-price/pkr/", "پاکستان میں Gold کا ریٹ", "gold rate per tola and gram in Pakistan, in Urdu",

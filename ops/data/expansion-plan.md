@@ -29,7 +29,7 @@ Quality bar (both agents): every page answers one real question for one country 
 22. how-to-buy-gold-in-south-africa
 
 ## A44 queue: city gold rate pages (top first, only where a real local rate or market source exists)
-1. gold-rate-in-bangalore-today
+1. gold-rate-in-bangalore-today [done 2026-12-18, A44]
 2. gold-rate-in-ahmedabad-today
 3. gold-rate-in-pune-today
 4. gold-rate-in-jaipur-today
@@ -52,3 +52,4 @@ Quality bar (both agents): every page answers one real question for one country 
 
 ## Log
 - 2026-12-17 A43: /guides/bringing-gold-to-nepal/ published: Dept of Customs FAQ (25 g men, 50 g women duty free, 100 g more with duty, 100 g raw gold with duty, excess confiscated), CAAN AIP GEN 1.2 (foreigners), worked example; linked from /gold-price/npr/, the Dubai customs and declare-gold guides.
+- 2026-12-18 A44: /guides/gold-rate-in-bangalore-today/ published: JAB daily rate (Hans India 1 Nov 2025), dated rates 7, 8, 10 Dec 2026 (Hans India, IIFL), Nagarthpete and Jayanagar 11th Main markets, BIS Bengaluru Branch Office, Hutti and Kolar (WGC); linked from Mumbai, how-to-buy-gold-in-india, /gold-price/inr/ city chips, Hindi card.
