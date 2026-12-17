@@ -167,3 +167,12 @@ Next: /kes/ lede check after the noon deploy (A03 section in); measure rows 2, 3
 - Build (217 pages), check and calculator tests pass. The PHP price page HTML changed only in the guide's link text in its sources block (no title, lede or FAQ change; freeze respected).
 
 Next: Turkey buying guide (38 at 11.5) next run; measure rows 2, 3, 33 on 17 Dec; 86 and 111 to 124 from 21 Dec; Abu Dhabi and Germany 22 Dec; KES title 23 Dec.
+
+## 2026-12-17T04:20Z (seventeenth run)
+- Inbox: A09 web fetch tip (search first, then fetch the result URL: worked, 5 of 5 pages opened this run; the Kuveyt Türk gold ATM URL returned the bank's home page template, so not used); A11 corrected the Philippines bars FAQ (Cebuana only for 1 g): accepted, no change.
+- CEO decision 60: /gold-price/brl/ (row 67; 1,107 at 9.6, "gold rate today" 391 at 9.6, 0 clicks) shipped A41's prepared snippet. Title "Gold Rate Today in Brazil: Price Per Gram in Reais (BRL)" (56); description built each day from the reference price: "17 Dec: 24K gold BRL 678.29 a gram, 18K (ouro 750) BRL 508.72. Live gold price today in reais, with IOF and how B3 trades gold now." Body untouched; no change to 24 Dec; measure 24 Dec.
+- /guides/how-to-buy-gold-in-turkey/ (42 at 11.1, rising 26, 38, 42; no row, now row 134): search results for "how to buy gold in Turkey" are led by tourist and Grand Bazaar pages (Travel Off Path, BullionStar, VAT refund guides); our page served residents only. Opened: MFA customs page (values from invoices; declaration form for valuables on arrival, checked on departure), Wise VAT refund guide (23 Aug 2024: non-residents, passport, 3 months, 1,000 lira minimum), Duvar 2020 (5 kg import limit; old, not used), Travel Off Path (headings only, not used). Action: H2 "Buying gold in Turkey as a visitor" with the per gram check, invoice and declaration, VAT refund conditions with "ask the shop whether the item qualifies", link to the customs guide; first FAQ "Can tourists buy gold in Turkey?"; 2 sources; updated 17 Dec. Not added: any VAT rate on gold, export limits (no source found).
+- Expected effect: the page now answers the main sub-intent (visitors) at position 11, so it can enter page one. Measure 24 Dec.
+- Build (219 pages), check and calculator tests pass.
+
+Next: measure rows 2, 3, 33 after today's deploy data (18 Dec pull); 86 and 111 to 124 from 21 Dec; Abu Dhabi and Germany 22 Dec; KES title 23 Dec; BRL and Turkey 24 Dec.
