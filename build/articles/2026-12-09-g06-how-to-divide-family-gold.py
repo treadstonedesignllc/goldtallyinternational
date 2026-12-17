@@ -50,9 +50,9 @@ guide("how-to-divide-family-gold", "How to Divide Inherited Family Gold Fairly A
 
 <h2>What the law says in some countries</h2>
 <ul>
-<li><strong>England and Wales.</strong> Where there is no will and there are children, the spouse or civil partner receives all personal possessions and the first £322,000 for deaths from 26 July 2023, and the rest is split half to the spouse and half to the children. HMRC guidance says personal chattels exclude assets held only as an investment, so bullion bought as an investment may be treated differently from jewellery. See <a href="https://www.gov.uk/hmrc-internal-manuals/trusts-settlements-and-estates-manual/tsem7826" rel="noopener" target="_blank">HMRC TSEM7826</a>.</li>
+<li><strong>England and Wales.</strong> Where there is no will and there are children, the spouse or civil partner receives all personal possessions and the first £322,000 for deaths from 26 July 2023, and the rest is split half to the spouse and half to the children. HMRC guidance says personal chattels exclude assets held only as an investment, so bullion bought as an investment may be treated differently from jewellery. See the GOV.UK <a href="https://www.gov.uk/inherits-someone-dies-without-will/y/england-and-wales/yes/after-jul-2023/yes" rel="noopener" target="_blank">inheritance checker</a> and <a href="https://www.gov.uk/hmrc-internal-manuals/trusts-settlements-and-estates-manual/tsem7826" rel="noopener" target="_blank">HMRC TSEM7826</a>.</li>
 <li><strong>India.</strong> Under the Hindu Succession Act 1956, the widow, sons, daughters and mother of a Hindu man who dies without a will each take one share as Class I heirs. Since the 2005 amendment, daughters have the same coparcenary rights as sons, and the Supreme Court confirmed in 2020 that this applies to daughters born before 2005. Gold that is a woman's own property, such as stridhan, belongs to her. If an heir later sells their share, our guide on <a href="/guides/how-to-pay-tax-on-selling-gold-in-india/">tax on selling gold in India</a> explains how the gain is worked out.</li>
-<li><strong>United States.</strong> State law decides who inherits without a will. A court appointed personal representative collects the property, pays debts and distributes the rest. Alaska's court guidance, for example, lets heirs change their shares if everyone affected agrees in writing, and each recipient signs a receipt.</li>
+<li><strong>United States.</strong> State law decides who inherits without a will. A court appointed personal representative collects the property, pays debts and distributes the rest. <a href="https://courts.alaska.gov/shc/probate/distribution.htm" rel="noopener" target="_blank">Alaska's court guidance</a>, for example, lets heirs change their shares if everyone affected agrees in writing, and each recipient signs a receipt.</li>
 </ul>
 
 <h2>Keep a written record</h2>
@@ -65,4 +65,8 @@ guide("how-to-divide-family-gold", "How to Divide Inherited Family Gold Fairly A
             ("Should we sell inherited gold and split the money?", "That is a family decision. Selling avoids arguments over pieces, but buyers usually pay below melt value, so compare several offers first.")],
       tools=[("/my-gold/", "My Gold Vault"), ("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/karat-purity-converter/", "Karat and Purity")],
       keyfigs=[("22K purity", "91.67%"), ("21K purity", "87.5%"), ("18K purity", "75%")],
-      howto=_dfg_steps, date="2026-12-09", updated="2026-12-14", cat="howto")
+      howto=_dfg_steps,
+      sources=[("GOV.UK: Check who can apply for probate and inherit if someone dies without a will (England and Wales, death on or after 26 July 2023, spouse and children)", "https://www.gov.uk/inherits-someone-dies-without-will/y/england-and-wales/yes/after-jul-2023/yes"),
+               ("HMRC: TSEM7826, intestacy in England and Wales, surviving spouse or civil partner", "https://www.gov.uk/hmrc-internal-manuals/trusts-settlements-and-estates-manual/tsem7826"),
+               ("Alaska Court System: Distribution of Estate Assets", "https://courts.alaska.gov/shc/probate/distribution.htm")],
+      date="2026-12-09", updated="2026-12-14", cat="howto")
