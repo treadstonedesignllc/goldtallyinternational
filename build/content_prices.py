@@ -212,7 +212,9 @@ CUR_PAGES += [
      ["The Bahraini dinar is pegged to the US dollar at 0.376, so local gold prices follow the dollar spot price closely. A dinar is divided into 1,000 fils, so a price in dinars can be written to three decimal places; the tables on this page round to two, the nearest 10 fils. Correction, 17 Dec 2026: this paragraph said the prices here were shown to three decimal places.",
       "21K and 22K are the most popular jewellery karats, and 18K is common for diamond pieces. Making charges are quoted separately from the gold rate.",
       "Ask whether VAT is included in the quoted price, and keep an itemised invoice showing weight, karat and charges."],
-     [("Why are Bahrain gold prices sometimes written to three decimals?", "The dinar is divided into 1,000 fils, so a price in dinars can run to three decimal places: BHD 1.250, for example, is 1 dinar and 250 fils. The tables on this page round to two decimal places, the nearest 10 fils.")]),
+     [("Is there VAT on gold jewellery in Bahrain?", "Yes. The standard VAT rate in Bahrain is 10% (PwC Worldwide Tax Summaries, last reviewed 26 July 2026). Only gold, silver and platinum at least 99% pure and tradeable on global bullion markets are zero rated as investment metal (KPMG Bahrain, September 2021), so 21K and 22K jewellery carries the standard rate."),
+      ("What does the Bahrain gold hallmark look like?", "It is a block mark with the Kingdom of Bahrain logo and the fineness in parts per thousand: 916 for 22 carat, 875 for 21 carat, 750 for 18 carat and 585 for 14 carat, according to the Ministry of Industry and Commerce. Silver carries a Delmon head sign and platinum a camel."),
+      ("Why are Bahrain gold prices sometimes written to three decimals?", "The dinar is divided into 1,000 fils, so a price in dinars can run to three decimal places: BHD 1.250, for example, is 1 dinar and 250 fils. The tables on this page round to two decimal places, the nearest 10 fils.")]),
     ("omr", "OMR", "Omani rials", "Gold price in Oman today (OMR)", "Gold price in Oman today",
      "Gold per gram in Omani rials for 24K, 22K, 21K and 18K, with history.",
      ["The Omani rial is pegged to the US dollar at 0.3845 and is divided into 1,000 baisa, so a price in rials can be written to three decimal places; the tables on this page round to two, the nearest 10 baisa. Correction, 17 Dec 2026: this paragraph said the prices here were shown to three decimal places.",
@@ -1084,6 +1086,40 @@ def _omr_block():
             + _GULF_LINKS)
 
 
+def _bhd_block():
+    """Bahrain rate table, the MOIC block hallmark, VAT with the 99% investment gold test, and a labelled VAT example for /gold-price/bhd/ (A03, 17 Dec, task 202612150355)."""
+    if not ref_has("BHD"):
+        return ""
+    d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+    m = lambda v: money_ref(v, "BHD")
+    g21 = ref_karat_g(21) * 10
+    marks = "".join(f'<tr><th scope="row">{a}</th><td>{b}</td><td>{c}</td></tr>' for a, b, c in (
+        ("Gold", "Kingdom of Bahrain logo", "916 (22 carat), 875 (21 carat), 750 (18 carat), 585 (14 carat)"),
+        ("Silver", "Delmon head", "925, 830"),
+        ("Platinum", "Camel", "950")))
+    return (_gulf_table("BHD", "bhd-karat-table", "Bahrain", "The dinar is pegged to the US dollar at 0.376; a dinar is 1,000 fils, and the table rounds to two decimals.")
+            + '<h2 id="bhd-hallmark">How gold is hallmarked in Bahrain</h2>'
+              '<p>Jewellery in Bahrain is assayed and hallmarked by the Metals Assay Centre of the Ministry of Industry and Commerce. '
+              'The gold hallmark is a block mark: the Kingdom of Bahrain logo plus the fineness in parts per thousand. Silver and platinum carry their own signs '
+              '(<a href="https://moic.gov.bh/en/faq/23" rel="noopener" target="_blank">Ministry of Industry and Commerce FAQ</a>).</p>'
+              '<div class="tbl-wrap"><table class="tbl"><caption>Bahrain hallmarks and the fineness numbers the ministry lists</caption>'
+              '<thead><tr><th scope="col">Metal</th><th scope="col">Sign in the block mark</th><th scope="col">Fineness numbers</th></tr></thead>'
+              f'<tbody>{marks}</tbody></table></div>'
+              '<p>The same FAQ says assaying and hallmarking take 1 to 5 working days, and that a jeweller must give a receipt showing the hallmarked karat of each article and the total weight of the precious metal. '
+              'The centre&apos;s <a href="https://moic.gov.bh/sites/default/files/2025-09/Customer%20Advice_Metals%20Assay%20Centre%20%202025_0.pdf" rel="noopener" target="_blank">customer advice note</a> says it does not accept pieces with an erased hallmark or imported jewellery without customs papers, and that fees are paid online, not in cash. '
+              'In 2021 the ministry hallmarked more than 9.9 tonnes of precious metals and jewellery, 60% more than a year earlier, and tested more than 1,350,000 pieces, according to the Undersecretary for Domestic and Foreign Trade (<a href="https://www.newsofbahrain.com/business/78142.html" rel="noopener" target="_blank">News of Bahrain, 21 January 2022</a>).</p>'
+              '<ul><li><strong>Look for the block mark</strong> with the Bahrain logo and a fineness number, and check that the number matches the karat you are charged for. '
+              'Other countries&apos; marks are compared in <a href="/guides/gold-hallmarks-explained/">gold hallmarks explained</a>.</li>'
+              '<li><strong>Ask for the receipt the ministry requires,</strong> with the karat and the total gold weight, plus the gold rate and the making charge as separate lines.</li>'
+              '<li><strong>Check the gold part of the bill</strong> against the table above for the same karat, or with the <a href="/tools/gold-value-calculator/">gold value calculator</a>.</li></ul>'
+              '<h2 id="bhd-vat">Is there VAT on gold in Bahrain?</h2>'
+              '<p>Yes, on jewellery. Bahrain introduced VAT on 1 January 2019, and the standard rate is now 10% (<a href="https://taxsummaries.pwc.com/bahrain/corporate/other-taxes" rel="noopener" target="_blank">PwC Worldwide Tax Summaries</a>, last reviewed 26 July 2026). '
+              'Investment gold, silver and platinum are zero rated only when the metal is at least 99% pure and tradeable on global bullion markets (<a href="https://assets.kpmg.com/content/dam/kpmg/bh/pdf/2021/09/kpmg-tax-alerts-tax-learnings-05092021.pdf" rel="noopener" target="_blank">KPMG Bahrain tax alert, September 2021</a>). '
+              '21 and 22 carat jewellery is 875 and 916 parts per thousand gold, below that test, so expect the standard rate on a jewellery bill. Ask the dealer whether a bar or coin is sold as zero rated investment gold, and confirm the current rate with the National Bureau for Revenue.</p>'
+              f'<p><strong>Example, not a quote:</strong> at the last reported price ({d}), 10 grams of 21K gold had a gold value of {m(g21)}. Ten percent VAT on that gold value alone is {m(g21 * 0.10)}, making {m(g21 * 1.10)} before the making charge and the shop&apos;s margin.</p>'
+            + _GULF_LINKS)
+
+
 def _sar_block():
     """Dated riyal figures per gram by karat and a worked Saudi jewellery bill, from the reference price (A41, 11 Dec, queue row 19)."""
     if not ref_has("SAR"):
@@ -1170,7 +1206,7 @@ def _bdt_today():
     return vori, g, f"{d.day} {d.strftime('%B %Y')}", prev
 
 
-EXTRA = {"usd": _usd_block, "bdt": _bajus_block, "inr": lambda: _national_block("inr"), "pkr": lambda: _national_block("pkr"), "aed": lambda: _national_block("aed"), "try": lambda: _try_block() + _try_shops(), "cad": _cad_block, "aud": _aud_block, "sgd": _sgd_block, "myr": _myr_block, "egp": _egp_block, "ngn": _ngn_block, "php": _php_block, "idr": _idr_block, "lkr": _lkr_block, "hkd": _hkd_block, "sar": _sar_block, "thb": _thb_block, "jpy": _jpy_block, "chf": _chf_block, "eur": _eur_block, "dkk": _dkk_block, "kes": _kes_block, "mxn": _mxn_block, "qar": _qar_block, "kwd": _kwd_block, "omr": _omr_block}
+EXTRA = {"usd": _usd_block, "bdt": _bajus_block, "inr": lambda: _national_block("inr"), "pkr": lambda: _national_block("pkr"), "aed": lambda: _national_block("aed"), "try": lambda: _try_block() + _try_shops(), "cad": _cad_block, "aud": _aud_block, "sgd": _sgd_block, "myr": _myr_block, "egp": _egp_block, "ngn": _ngn_block, "php": _php_block, "idr": _idr_block, "lkr": _lkr_block, "hkd": _hkd_block, "sar": _sar_block, "thb": _thb_block, "jpy": _jpy_block, "chf": _chf_block, "eur": _eur_block, "dkk": _dkk_block, "kes": _kes_block, "mxn": _mxn_block, "qar": _qar_block, "kwd": _kwd_block, "omr": _omr_block, "bhd": _bhd_block}
 
 
 UNITS = {"bdt": "gram and vori", "inr": "gram and 10 grams", "pkr": "tola and 10 grams", "npr": "tola and 10 grams",
@@ -1462,18 +1498,19 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
                  "Each posts its own buying price, which sits below its selling price (on 1 June 2026 Citibanamex posted MXN 83,500 to buy and MXN 96,500 to sell, as reported by Infobae). "
                  "Take an official photo ID, expect to visit a branch, and ask more than one distributor on the same day.")] + [f for f in faqs if f[0] != "How much gold is in a Centenario?"]
         fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
-    if slug in ("qar", "kwd", "omr") and ref_has(code):
+    if slug in ("qar", "kwd", "omr", "bhd") and ref_has(code):
         # Answer-first dated lede for "gold price in Qatar/Kuwait/Oman today" and "gold rate in Doha/Muscat today" (A32, 17 Dec, task 202612091326, A31 note 14 Dec)
         d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
         m = lambda v: money_ref(v, code)
         head, tax = {"qar": ("Gold rate in Doha and across Qatar today", "Qatar has no VAT, so a shop adds only workmanship and its margin"),
                      "kwd": ("Gold price in Kuwait today", "Kuwait has no VAT on gold, so a shop adds only the making charge and its margin"),
-                     "omr": ("Gold rate in Muscat and across Oman today", "A jeweller adds the making charge and 5% VAT")}[slug]
+                     "omr": ("Gold rate in Muscat and across Oman today", "A jeweller adds the making charge and 5% VAT"),
+                     "bhd": ("Gold price in Bahrain today", "A jeweller adds the making charge and 10% VAT")}[slug]
         lede = (f"<strong>{head}: at the last reported price ({d}), 24K gold was {m(ref_karat_g(24))} per gram, "
                 f"22K {m(ref_karat_g(22))} and 21K {m(ref_karat_g(21))}, the gold value before charges.</strong> "
                 f"{tax}. The board below updates live with the time of each price, and the <a href='#{slug}-karat-table'>karat table</a> gives 10 grams and ounces.")
-        faqs = [(f"What is the gold price per gram in {dict(qar='Qatar', kwd='Kuwait', omr='Oman')[slug]} today?",
-                 f"At the last reported price ({d}), the gold value was {m(ref_karat_g(24))} per gram of 24K, {m(ref_karat_g(22))} of 22K, {m(ref_karat_g(21))} of 21K and {m(ref_karat_g(18))} of 18K, before {'VAT and ' if slug == 'omr' else ''}making charges. "
+        faqs = [(f"What is the gold price per gram in {dict(qar='Qatar', kwd='Kuwait', omr='Oman', bhd='Bahrain')[slug]} today?",
+                 f"At the last reported price ({d}), the gold value was {m(ref_karat_g(24))} per gram of 24K, {m(ref_karat_g(22))} of 22K, {m(ref_karat_g(21))} of 21K and {m(ref_karat_g(18))} of 18K, before {'VAT and ' if slug in ('omr', 'bhd') else ''}making charges. "
                  "The board on this page shows the live figure.")] + faqs
         fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     if slug == "sgd" and ref_has("SGD"):
