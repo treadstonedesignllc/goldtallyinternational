@@ -89,7 +89,7 @@ guide("gold-price-history-explained", "Gold Price History: Key Prices From 1971 
 ], "Gold market figures for 2025, World Gold Council")}
 <p>The LBMA PM price is the afternoon London benchmark, and the World Gold Council uses it for its average prices. The <a href="/guides/gold-spot-price-explained/">gold spot price explained</a> guide shows how spot and benchmark prices differ.</p>
 
-{_gph_recent}The <a href="/gold-price/usd/">gold price in the USA</a> page shows the live price and a history chart that updates every day.</p>
+{_gph_recent}The <a href="/gold-price/usd/">gold price in the USA</a> page shows the live price and a history chart that updates every day. To look up the closing price on one day, by karat and per gram, ounce or tola, use <a href="/tools/gold-price-on-a-date/">gold price on a date</a>, which covers each trading day from 14 October 2026.</p>
 
 <h2>How to read a gold price history chart</h2>
 <ul>
