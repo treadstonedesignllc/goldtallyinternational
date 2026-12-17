@@ -12,82 +12,254 @@
    "type": "story",
    "setting": "mountain",
    "camera": "punch",
-   "prop": {"type": "goldpile", "pos": "left"},
+   "prop": {
+    "type": "goldpile",
+    "pos": "left"
+   },
    "title": "A captured emperor promised 1.5 million gold coins.",
-   "highlight": ["1.5", "million"],
-   "characters": [{"who": "tally", "pos": "right", "expr": "surprised", "pose": "point"}],
-   "sfx": [{"at": "captured", "s": "whoosh"}, {"at": "million", "s": "impact"}, {"at": "free.", "s": "coin"}],
+   "highlight": [
+    "1.5",
+    "million"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "captured",
+     "s": "whoosh"
+    },
+    {
+     "at": "million",
+     "s": "impact"
+    },
+    {
+     "at": "free.",
+     "s": "coin"
+    }
+   ],
    "say": "A captured emperor promised 1.5 million gold coins, just to go free."
   },
   {
    "type": "story",
    "setting": "mountain",
-   "prop": {"type": "goldpile", "pos": "left"},
-   "characters": [{"who": "tally", "pos": "center", "expr": "thinking", "pose": "think", "emote": "question"}],
-   "bubble": {"who": "tally"},
-   "sfx": [{"at": "who", "s": "pop"}, {"at": "him?", "s": "whoosh2"}],
+   "prop": {
+    "type": "goldpile",
+    "pos": "left"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "who",
+     "s": "pop"
+    },
+    {
+     "at": "him?",
+     "s": "whoosh2"
+    }
+   ],
    "say": "So who was he, and did all that gold save him?"
   },
   {
    "type": "manzikert",
    "mode": "map",
    "title": "Manzikert, August 1071",
-   "with": {"who": "tally", "expr": "worried", "pose": "explain"},
-   "sfx": [{"at": "1071,", "s": "pop"}, {"at": "Turkey.", "s": "whoosh"}, {"at": "captured.", "s": "impact"}],
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "1071,",
+     "s": "pop"
+    },
+    {
+     "at": "Turkey.",
+     "s": "whoosh"
+    },
+    {
+     "at": "captured.",
+     "s": "impact"
+    }
+   ],
    "say": "It's August 1071, at Manzikert, in today's Turkey. The Byzantine emperor Romanos the Fourth loses a battle, and he's captured."
   },
   {
    "type": "manzikert",
    "mode": "tent",
    "title": "The captor",
-   "with": {"who": "tally", "expr": "surprised", "pose": "explain"},
-   "sfx": [{"at": "sultan", "s": "pop"}, {"at": "kindness.", "s": "ding"}],
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "sultan",
+     "s": "pop"
+    },
+    {
+     "at": "kindness.",
+     "s": "ding"
+    }
+   ],
    "say": "His captor is the Seljuk sultan Alp Arslan. And the sultan treats him with kindness."
   },
   {
    "type": "manzikert",
    "mode": "pile",
    "title": "The price",
-   "with": {"who": "tally", "expr": "surprised", "pose": "point"},
-   "sfx": [{"at": "1.5", "s": "impact"}, {"at": "360,000", "s": "coin"}, {"at": "year.", "s": "pop"}],
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "1.5",
+     "s": "impact"
+    },
+    {
+     "at": "360,000",
+     "s": "coin"
+    },
+    {
+     "at": "year.",
+     "s": "pop"
+    }
+   ],
    "say": "The price? 1.5 million gold coins up front, and 360,000 more, every single year."
   },
   {
    "type": "manzikert",
    "mode": "deal",
    "title": "The deal",
-   "with": {"who": "tally", "expr": "happy", "pose": "explain"},
-   "sfx": [{"at": "land,", "s": "pop"}, {"at": "marriage", "s": "ding"}, {"at": "free.", "s": "whoosh"}],
-   "say": "Plus land, and a marriage between their families. Romanos agrees, and he walks free."
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "land,",
+     "s": "pop"
+    },
+    {
+     "at": "marriage",
+     "s": "ding"
+    },
+    {
+     "at": "walks",
+     "s": "whoosh"
+    }
+   ],
+   "say": "Plus land, and a marriage between their families. Romanos agrees, and he walks free.",
+   "free_cue": "walks"
   },
   {
    "type": "manzikert",
    "mode": "doors",
    "title": "The twist",
    "riser": true,
-   "with": {"who": "tally", "expr": "worried", "pose": "explain"},
-   "sfx": [{"at": "twist.", "s": "whoosh2"}, {"at": "home,", "s": "whoosh"}, {"at": "deposed.", "s": "impact"}],
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "whoosh2"
+    },
+    {
+     "at": "home,",
+     "s": "whoosh"
+    },
+    {
+     "at": "deposed.",
+     "s": "impact"
+    }
+   ],
    "say": "But here's the twist. Back home, a rival family had already declared him deposed."
   },
   {
    "type": "manzikert",
    "mode": "throne",
    "title": "His own side",
-   "with": {"who": "tally", "expr": "sad", "pose": "explain"},
-   "sfx": [{"at": "enemy", "s": "pop"}, {"at": "own", "s": "impact"}, {"at": "dead.", "s": "pop"}],
-   "say": "The enemy let him go. His own side did not. He was blinded, and within a year, he was dead."
+   "with": {
+    "who": "tally",
+    "expr": "sad",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "enemy",
+     "s": "pop"
+    },
+    {
+     "at": "own",
+     "s": "impact"
+    },
+    {
+     "at": "within",
+     "s": "pop"
+    }
+   ],
+   "say": "The enemy let him go. His own side did not. He was blinded, and within a year, he was dead.",
+   "dead_cue": "within"
   },
   {
    "type": "end",
    "line": "His enemy asked for gold. His own side took everything.",
    "cta": "Follow Tally for a new gold story every day",
-   "with": {"who": "tally", "expr": "happy", "pose": "wave"},
-   "sfx": [{"at": "gold.", "s": "coin"}, {"at": "everything.", "s": "impact"}, {"at": "golden.", "s": "coin"}],
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "gold.",
+     "s": "coin"
+    },
+    {
+     "at": "everything.",
+     "s": "impact"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
    "say": "His enemy asked for gold. His own side took everything. I'm Tally. Stay curious, and stay golden."
   }
  ],
  "caption": "A captured emperor promised 1.5 million gold coins, just to go free.\n\nIn August 1071 the Byzantine emperor Romanos IV Diogenes lost the Battle of Manzikert, in today's Turkey, and was captured by the Seljuk sultan Alp Arslan. The sultan treated him kindly. The terms were 1.5 million gold coins at once, 360,000 gold coins every year, land, and a marriage between the two families. Romanos agreed and went free.\n\nThe twist: back home, the rival Doukas family had already declared him deposed. He was blinded and died of his wounds on 4 August 1072. His enemy asked for gold. His own side took everything.\n\nFollow for a new gold story every day.",
- "hashtags": ["#gold", "#history", "#byzantine", "#manzikert", "#ransom", "#didyouknow"],
+ "hashtags": [
+  "#gold",
+  "#history",
+  "#byzantine",
+  "#manzikert",
+  "#ransom",
+  "#didyouknow"
+ ],
  "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=youtube&utm_medium=social&utm_campaign=tally-emperor-gold-to-go-free",
  "sources": [
   "World History Encyclopedia, Battle of Manzikert, Mark Cartwright (opened by the builder 2026-12-17): 'The Battle of Manzikert (Mantzikert) in ancient Armenia in August 1071 CE'; 'The victorious Seljuk army captured the Byzantine emperor Romanos IV Diogenes'; 'was not treated at all badly by Arslan'; 'a one-off payment of 1.5 million gold coins'; 'a hefty annual tribute of 360,000 gold coins'; agreed to cede Armenia and the cities of Edessa, Hieropolis and Antioch, 'and offered one of his daughters to marry a son of the Seljuk leader'; 'Arslan released Romanos'; 'when he returned to Constantinople he was deposed and blinded'. https://www.worldhistory.org/article/1189/battle-of-manzikert/",
