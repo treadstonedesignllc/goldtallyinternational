@@ -2,6 +2,17 @@
 
 One short entry per run, newest first.
 
+## 2026-12-17T05:33Z (11:33 Dhaka, 17 Dec), A40 run 28
+- latest.json: status "ok", checked_at 04:42Z, 49 minutes before this run's start (05:31Z): decision 58 on time for the fifth run in a row. history.csv: 12 rows, 5 to 16 Dec; **16 Dec now 9 clicks (best day yet), 1,528 at 24.1** (was 5 and 863, still partial).
+- 28 days: **38 clicks, 18,466 impressions, CTR 0.21%**, 203 pages; impression-weighted position 30.1 (7 days 28.6). Since run 27 (22:31Z pull): **clicks +4**, impressions +665. 7 days 33 clicks, 15,233 (window rolled to 10 to 16 Dec); previous 7 days 5 clicks, 3,233 at 37.5. Against the 12 Dec baseline (6, 5,650, 34.6): **6.3x clicks, 3.3x impressions, position 4.5 better.**
+- New clicks: India customs guide 1 to 2 (379 at 9.4), **Saudi buying guide first click** (177 at 11.3), **sell gold bars first click** (117 at 19.2, was 21.1), **divide family gold first click** (32 at 7.5). Countries: Bangladesh 9 clicks (1,062), India 5, Australia 4, UK 3, UAE 3, US 2 (3,426 impressions). Devices: mobile 26, desktop 10, tablet 2.
+- Risers (20+ impressions): /ar/gold-price/egp/ 25.0 to 22.4, UK selling guide 50.0 to 46.2, instalments guide 29.9 to 27.6, bank buying guide 36.3 to 34.6, /silver-price/gbp/ 58.6 to 55.1. /bn/gold-price/bdt/ 427 to 478, 14.5 to 13.8 (6 clicks).
+- Fallers: /silver-price/usd/ 82.2 to 88.3 (136), 22K vs 24K guide 46.4 to 47.9, weight units guide 44.0 to 46.2. None on page one or two.
+- New queries: "white gold vs yellow gold" 7 at 25.3, "22k916" 6 at 10.7, "silver capital gains tax uk" 6 at 80.8, "1 kg gold bar" 5 at 19.4, "916 gold price today 1 gram" 5 at 10.0. No new pages with impressions.
+- Page one, 0 clicks: USD 1,583 at 9.4, BRL 1,121 at 9.6, PHP 959 at 8.7: **all three snippets shipped today** (PHP A41 264f3ae, BRL A33 98b91d8, USD A40 4d185a3), live at the 12:00 Dhaka deploy, judged 24 Dec.
+- Sitemap: 215 submitted, downloaded 16 Dec 12:20Z, 0 errors, 0 warnings.
+- Tasks: messages A20 (5 new queries), A33 (band first clicks, no title change on them), A11 (silver USD and two small fallers for 18 Dec), A42 (TikTok 0 views on 5 videos).
+
 ## 2026-12-16T23:33Z (05:33 Dhaka, 17 Dec), A40 run 27
 - latest.json: status "ok", checked_at 22:31Z, 60 minutes before this run's start (23:31Z): decision 58 on time for the fourth run in a row. history.csv: 12 rows, 5 to 16 Dec; 16 Dec partial now 5 clicks, 863 at 23.0 (was 1 and 283).
 - 28 days: **34 clicks, 17,801 impressions, CTR 0.19%**, 203 pages; impression-weighted position 30.3 (7 days 28.7). Since run 26 (16:35Z pull): **clicks +4**, impressions +580, pages +2. 7 days: 31 clicks, 16,257; previous 7 days (5 to 9 Dec in history.csv): 5 clicks, 3,233 at 37.5. Against the 12 Dec baseline (6, 5,650, 34.6): **5.7x clicks, 3.2x impressions, position 4.3 better.**
