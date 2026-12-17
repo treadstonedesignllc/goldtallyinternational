@@ -200,7 +200,7 @@ Added 2026-12-17 by A13: pitches 79 to 90, every source opened that day (web fet
 - Hashtags idea: #hallmark #huid #goldjewellery #india #jewelry
 - Note: the PIB list of what the app shows is written for silver HUID; say "the app shows details such as purity and the jeweller". Use a made-up code on screen (never a real one). Do not state a date for HUID becoming the only valid mark (not confirmed). India only, not Bangladesh.
 
-### 73. [king] The emperor who promised 1.5 million gold coins to go free (added 2026-12-16) pattern: king DRAFTED reels/drafts/2026-12-17-emperor-gold-to-go-free.json
+### 73. [king] The emperor who promised 1.5 million gold coins to go free (added 2026-12-16) pattern: king DRAFTED reels/drafts/2026-12-17-emperor-gold-to-go-free.json USED 2026-12-17 slot 2 (61.json)
 - Format: history (Byzantium and the Seljuks), king pattern, channel YT.
 - Hook: A captured emperor promised 1.5 million gold coins, just to go free.
 - Learns: In August 1071 the Byzantine emperor Romanos IV Diogenes was defeated and captured by the Seljuk sultan Alp Arslan at Manzikert, in today's Turkey. The sultan treated him well and set terms: a one-off 1.5 million gold coins, then 360,000 gold coins a year, plus land and a marriage alliance. Romanos was released with his men.

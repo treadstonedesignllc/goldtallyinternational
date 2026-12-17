@@ -55,4 +55,4 @@
 - The gold throne that vanished (58.json, delivered 2026-12-16 slot 6)
 - The red line on a test is gold (59.json, delivered 2026-12-16 slot 7)
 - The solid gold crown worn for one moment (60.json, delivered 2026-12-17 slot 1)
-- IN PROGRESS 2026-12-17 slot 2: The emperor who promised 1.5 million gold coins to go free (61.json)
+- The emperor who promised 1.5 million gold coins to go free (61.json, delivered 2026-12-17 slot 2)
