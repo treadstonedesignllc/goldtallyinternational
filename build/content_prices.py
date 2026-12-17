@@ -251,7 +251,7 @@ CUR_PAGES += [
       "The board above shows the gold value only: the world price converted to New Zealand dollars, before GST, the dealer's premium and making charges. When you sell, a buyer pays below it to cover testing, refining and margin, so compare each offer as a share of the gold value of the same carat and weight; <a href='/guides/how-to-get-the-best-price-selling-gold-jewellery/'>how to get the best price selling gold jewellery</a> shows the steps."],
      [("Is there GST on gold in New Zealand?", "Fine metal, gold of at least 99.5% fineness in any form, is exempt from GST when a dealer sells it, according to Inland Revenue. Jewellery of 9ct, 14ct or 18ct is below that fineness and carries GST at 15% when sold by a GST registered business. Confirm current rules with Inland Revenue."),
       ("What does 375 mean on gold?", "It is the fineness in parts per thousand: 375 is 9ct, 37.5% gold. 585 is 14ct and 750 is 18ct.")]),
-    ("hkd", "HKD", "Hong Kong dollars", "Gold Price Today in Hong Kong: Per Tael and Gram in HKD", "Gold price in Hong Kong today, per tael and per gram",
+    ("hkd", "HKD", "Hong Kong dollars", "Gold Price Today in Hong Kong: 24K Per Gram and Tael (HKD)", "Gold price in Hong Kong today, per tael and per gram",
      "Today's gold price in Hong Kong per tael (37.429 g), per gram and per ounce in Hong Kong dollars for 24K chuk kam, 22K and 18K, with a price graph.",
      ["Hong Kong jewellers, banks and bullion dealers quote gold in Hong Kong dollars per tael (leung) of 37.429 g. To turn a per gram price into a per tael price, multiply by 37.429; to go back, divide by 37.429.",
       "The Chinese Gold and Silver Exchange Society, founded in 1910, ran Hong Kong's tael gold market for more than a century; the Hong Kong Gold Exchange (HKGX) succeeded it as the city's physical gold and silver trading venue on 1 January 2025 (<a href='https://hkgx.com.hk/en/whatis' rel='noopener' target='_blank'>HKGX, What is HKGX</a>).",
@@ -1265,6 +1265,12 @@ def seo_desc(slug, code, plural, h1):
         day = f'{REF["updated"].day} {REF["updated"].strftime("%b")}'
         return (f"{day}: 24K gold {m(24)} a gram, 18K (ouro 750) {m(18)}. "
                 "Live gold price today in reais, with IOF and how B3 trades gold now.")
+    if slug == "hkd" and ref_has("HKD"):
+        # Dated per gram and per tael figures first in the snippet (A41, 17 Dec, queue row 8; "gold price for today per gram" 5.8, "gold price in hong kong" 13.3); refreshed at every build
+        m = lambda v: money_ref(v, "HKD")
+        day = f'{REF["updated"].day} {REF["updated"].strftime("%b")}'
+        return (f"{day}: 24K chuk kam gold {m(ref_karat_g(24))} a gram, {m(ref_karat_g(24) * 37.429)} a tael; 18K {m(ref_karat_g(18))} a gram. "
+                "Live price per gram, tael and mace in Hong Kong dollars.")
     if slug in NAT_DESC:
         return NAT_DESC[slug]
     u = UNITS.get(slug, "gram and ounce")
@@ -1473,8 +1479,8 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
         # Answer-first dated lede for "gold price today in Hong Kong" per tael (A32, 13 Dec, queue row 8, CEO decisions 22 and 35)
         d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
         m = lambda v: money_ref(v, "HKD")
-        lede = (f"<strong>Gold price today in Hong Kong: at the last reported price ({d}), one tael (37.429 g) of 足金 chuk kam gold held gold worth about {m(ref_karat_g(24) * 37.429)}, "
-                f"or {m(ref_karat_g(24))} per gram, and 18K was {m(ref_karat_g(18) * 37.429)} per tael.</strong> "
+        lede = (f"<strong>Gold price today in Hong Kong: at the last reported price ({d}), 24K (足金 chuk kam) gold was {m(ref_karat_g(24))} per gram, about {m(ref_karat_g(24) * 37.429)} per tael (37.429 g), "
+                f"and 18K was {m(ref_karat_g(18))} per gram, {m(ref_karat_g(18) * 37.429)} per tael.</strong> "
                 "These are gold values before the shop's spread and workmanship charge; Hong Kong charges no VAT or sales tax on gold. "
                 "The board below updates live with the time of each price, and the <a href='#hkd-tael-table'>tael table</a> gives 22K, 21K and the mace. "
                 "A shop sells above these figures and buys below them, so compare any quote per tael with the same karat.")
