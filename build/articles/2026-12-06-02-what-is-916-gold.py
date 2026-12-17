@@ -3,8 +3,8 @@ _m916 = "".join(f'<a class="mk" href="{{CURBASE}}{_c.lower()}/{{CURSUFFIX}}">{re
 _m916 = f'<div class="markets" data-markets="INR,AED,MYR,SGD" data-base="{{CURBASE}}" data-suffix="{{CURSUFFIX}}" style="margin:18px 0">{_m916}</div>'
 _r916 = [[f"{_w} g", f"{_w * 0.9167:.3f} g", money(melt(_w, 22)), money(melt(_w, 22, "INR"), "INR", 0), money(melt(_w, 22, "AED"), "AED")] for _w in (1, 5, 10, 20, 50)]
 
-guide("what-is-916-gold", "916 Gold Meaning: 22K Purity, Hallmark and Price Today", "916 gold",
-      "916 gold is 22 karat gold, 91.6% pure. See how 916 is stamped in India, the Gulf, the UK and Malaysia, and the value of 916 gold per gram today.",
+guide("what-is-916-gold", "What Is 916 Gold? 22 Carat, 91.6% Pure, Hallmark Meaning", "916 gold",
+      "916 gold is 22 carat gold, 91.6% pure. What 916 and 22K916 mean on hallmarks in India, the UK, the Gulf and Malaysia, and its value per gram.",
       "karat", 7, EX + f'''
 <p><strong>916 gold is 22 karat gold.</strong> The number means 916 parts of pure gold in every 1,000, or 91.6%. The remaining 8.4% is other metals, usually copper and silver, which make the gold harder and adjust its colour. If a ring, chain or bangle is stamped 916, it is being sold as 22K, and its gold is worth 91.67% of the price of pure gold, gram for gram.</p>
 
@@ -15,7 +15,7 @@ guide("what-is-916-gold", "916 Gold Meaning: 22K Purity, Hallmark and Price Toda
 
 <h2>How 916 is stamped in different countries</h2>
 <ul>
-<li><strong>India:</strong> hallmarked 22K jewellery carries the BIS logo, the purity grade written as 22K916, and a six digit HUID code that is unique to the piece. Since 1 April 2023, hallmarked gold jewellery sold in India must carry a HUID. Our guide on <a href="/guides/check-bis-hallmark-huid/">checking a BIS hallmark and HUID</a> shows how to verify it.</li>
+<li><strong>India:</strong> hallmarked 22K jewellery carries the BIS logo, the purity grade written as 22K916, and a six character alphanumeric HUID code that is unique to the piece. Since 1 April 2023, hallmarked gold jewellery sold in India must carry a HUID. Our guide on <a href="/guides/check-bis-hallmark-huid/">checking a BIS hallmark and HUID</a> shows how to verify it.</li>
 <li><strong>United Arab Emirates:</strong> Federal Law No. 11 of 2015 lists 22 karat gold at a fineness of 916 as one of the legal standards. The official hallmark shows the type of metal, the fineness, and a shape approved by the Ministry that identifies the hallmarking body.</li>
 <li><strong>Saudi Arabia:</strong> the Implementing Regulation of the Law of Precious Metals and Gemstones (2025) lists 22 karat at 916 among four legal standards for gold jewellery. A piece must carry the Kingdom's hallmark, a registered trademark and its fineness.</li>
 <li><strong>United Kingdom:</strong> 22 carat is one of the legal standards and carries the 916 fineness mark inside a hallmark struck by an assay office.</li>
@@ -54,11 +54,11 @@ guide("what-is-916-gold", "916 Gold Meaning: 22K Purity, Hallmark and Price Toda
             ("What is the price of 916 gold per gram today?", "One gram of 916 gold is worth 0.9167 times the price of one gram of pure gold. The cards on this page show that 22K value live in Indian rupees, UAE dirhams, Malaysian ringgit and Singapore dollars. Jewellers add making charges and tax to it when they sell."),
             ("Is 916 the same as 22K?", "Yes. 916 is the hallmark for 22 karat gold. 22 divided by 24 is 0.9167, written as 916 or sometimes 917."),
             ("Is 916 gold better than 24K?", "Not better or worse, but different. 24K is purer and softer and is mostly used for bars and coins. 916 is harder and is the standard for traditional jewellery."),
-            ("What does 22K916 mean on Indian jewellery?", "It is the BIS purity grade for 22 karat gold. It appears with the BIS logo and a six digit HUID code on hallmarked jewellery sold in India.")],
+            ("What does 22K916 mean on Indian jewellery?", "It is the BIS purity grade for 22 karat gold. It appears with the BIS logo and a six character alphanumeric HUID code on hallmarked jewellery sold in India.")],
       tools=[("/gold-price/22k/", "22K gold price today"), ("/tools/karat-purity-converter/", "Karat and Purity Converter"), ("/tools/gold-value-calculator/", "Gold Value Calculator")],
       keyfigs=[("916 gold", "22 karat"), ("Pure gold", "91.67%"), ("Other metals", "8.33%")],
       sources=[("UK Hallmarking Act 1973, Schedule 2: standards of fineness (916 for 22 carat)", "https://www.legislation.gov.uk/ukpga/1973/43/schedules"),
                ("Bureau of Indian Standards: hallmarking FAQ (IS 1417 grade 22K916, HUID)", "https://www.bis.gov.in/hallmarking-overview/hallmarking-faqs/hallmarking-faq"),
                ("UAE Federal Law No. 11 of 2015 on trade in and stamping of precious stones and metals (Article 2: 22 karat at 916; Article 7: hallmark contents)", "https://uaelegislation.gov.ae/en/legislations/1055/download"),
                ("Saudi Arabia, Implementing Regulation of the Law of Precious Metals and Gemstones, Ministerial Decision 74 of 2025 (Articles 3 and 4)", "https://qanoniah.com/en/File/R3BwpVm2vnpwrAP71AgM0bXra-Implementing-Regulation-of-the-Law-of-Precious-Metals-and-Gemstones")],
-      date="2026-12-06", updated="2026-12-12")
+      date="2026-12-06", updated="2026-12-17")
