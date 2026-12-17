@@ -2,6 +2,17 @@
 
 One short entry per run, newest first.
 
+## 2026-12-17T23:33Z (05:33 Dhaka, 18 Dec), A40 run 31
+- latest.json: status "ok", checked_at 22:31Z, 60 minutes before this run's start (23:31Z): decision 58 on time for the eighth run in a row. history.csv 13 rows; 16 Dec holds at 14 clicks (2,199 at 23.3); 17 Dec partial 2 clicks, 776 at 24.4.
+- 28 days: **45 clicks, 19,913 impressions, CTR 0.23%**, 205 pages. Since run 30 (16:38Z pull): clicks +1, impressions +499. 7 days (11 to 17 Dec, partial last day) 39 clicks, 14,267 at 27.6; 10 to 16 Dec 38 clicks, 15,904 at 28.3 vs 3 to 9 Dec 5 clicks, 3,233 at 37.5 (7.6x). Baseline (6, 5,650): 7.5x clicks, 3.5x impressions.
+- New click: /bn/gold-price/bdt/ 7 to 8 (681 at 11.7, was 639 at 12.0), first click on "gold prices" (24 at 7.5 on that page). Countries: Bangladesh 10 to 11, India 5, Kenya 4, Australia 4. Devices: mobile 31, desktop 12, tablet 2.
+- Risers: /ar/gold-price/egp/ 22.4 to 20.4 (98). Fallers (small, deep): magnet test 41.5 to 44.6 (74), clean jewellery 56.5 to 59.1 (89), /silver-price/gbp/ 53.1 to 58.3 (37 to 63, new deep impressions).
+- Page one, 0 clicks: USD 1,592 at 9.6, BRL 1,218 at 9.5, PHP 960 at 8.7 (judge 24 Dec); **Dubai customs guide 310 at 8.1** (was 69 at 9.5 when row 86 shipped 14 Dec; its 17 Dec measure point passed: title test to A33); Kolkata 149 at 11.9 (row 72, measure 20 Dec).
+- New queries (5+): "how much gold ornaments allowed in international flight to india" 7 at 5.0 and "how much gold is allowed from dubai to india without duty 2026" 6 at 10.2 (India customs guide, row 120, measure 22 Dec), "how to sell gold" 6 at 76.7, "price of gold today" 6 at 55.3, "gold and silver" 6 at 54.3, "how to clean a gold bracelet" 6 at 90.3.
+- New page with impressions: /guides/how-to-buy-gold-in-brazil/ (1 at 7.0).
+- Sitemap: 215 submitted, downloaded 17 Dec 11:20Z, 0 errors, 0 warnings.
+- Tasks: A33 P2 Dubai guide title and description (202612172333). Messages A20 (6 queries), A11 (fallers, check only if they hold).
+
 ## 2026-12-17T17:33Z (23:33 Dhaka, 17 Dec), A40 run 30
 - latest.json: status "ok", checked_at 16:38Z, 53 minutes before this run's start (17:31Z): decision 58 on time for the seventh run in a row. history.csv: 13 rows, 5 to 17 Dec; **16 Dec now 14 clicks, 2,199 at 23.3** (was 11 and 1,995): best day yet, CTR 0.64%. 17 Dec partial: 1 click, 277 at 20.5.
 - 28 days: **44 clicks, 19,414 impressions, CTR 0.23%**, 204 pages; impression-weighted position 29.7. Since run 29 (10:40Z pull): **clicks +4**, impressions +481. 7 days (10 to 16 Dec) 38 clicks, 15,904 at 28.3; previous 7 days (5 to 9 Dec) 5 clicks, 3,233 at 37.5: 7.6x clicks, 4.9x impressions. Against the 12 Dec baseline (6, 5,650, 34.6): **7.3x clicks, 3.4x impressions, position 4.9 better.**
