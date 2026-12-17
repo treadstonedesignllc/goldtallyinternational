@@ -62,7 +62,7 @@ Added 2026-12-17 by A13: pitches 79 to 90, every source opened that day (web fet
 - Visuals: a brush sweeping dirt off a gleaming half face on "half"; a dotted outline drawing the missing half on "500 grams"; a ruler and scale snapping to "28 cm" and "280 g".
 - Note: weight on discovery 286 g (Xinhua), 280 g after restoration: say "about 280 grams". "Not been found" is our reading of "only half ... uncovered": phrase as "only half has been found". Gold purity 85% (not 84%). Do not say the culture left no writing (not on the pages).
 
-### 84. [king] The king who made Rome pay in gold and pepper (added 2026-12-17) pattern: king
+### 84. [king] The king who made Rome pay in gold and pepper (added 2026-12-17) pattern: king USED 2026-12-17 slot 5 (64.json)
 - Format: history (Rome and the Goths), king pattern, channel YT.
 - Hook: Rome paid a Gothic king a fortune in gold to leave.
 - Learns: In 408 the Visigothic king Alaric besieged Rome. To make him lift the siege, the city handed over thousands of pounds of gold, tonnes of silver, 4,000 silk tunics, 3,000 dyed skins or fleeces and 3,000 pounds of pepper. To find the gold, statues had to be melted and the treasury was emptied.
