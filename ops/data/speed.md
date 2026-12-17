@@ -260,3 +260,38 @@ Notes:
 - New pages: /eur/ section added about 9 KB raw HTML (147 KB, 33 KB gzip), CLS 0; the date tool is 133 KB HTML, 30 KB gzip, CLS 0.
 - Images (A14): 109 photos and 109 800 px copies, none of the copies over 100 KB (largest 99 KB, how-to-buy-gold-in-the-usa). 4 of the 1200 px originals over 100 KB (largest 152 KB), loaded only by 2x desktops. 3 guides have no photo: bajus-gold-price-history, how-to-buy-gold-bars and how-to-redeem-sovereign-gold-bonds (the last two after A14's photo review 9 rejections; replacements are A14's). Skin-green guide now has its photo. Largest /og/ preview 49 KB.
 - Live: CEO confirms.
+
+## 2026-12-17T22:48Z (build of 222 pages; inline CSS split, task 202612170538 from A34)
+
+Change: `build/css_split.py` (called from `build/build.py`). Each page now inlines the base CSS plus only the rules its template can use. A rule leaves the base only when every page it could match loads the My Gold vault bundle, the Signal bundle, or is the homepage; class names found in the page HTML, in a bundle the page loads, or built by string joins in code ("chg-"+v) count as present. Original rule order is kept, so the cascade is unchanged. site.css stays one source file; nothing to change for other agents.
+
+Inline CSS per page (minified): 96,459 bytes before on all 222 pages. After: 43,053 on 218 pages, 56,341 on /my-gold/ and /bn/my-gold/, 67,607 on /gold-market-signal/, 83,171 on /. Guide HTML 31.3 to 20.2 KB gzip, /gold-price/usd/ 37.9 to 26.9 KB gzip.
+
+Check: computed styles of every element (and ::before, ::after) compared with the old build at 390 and 1280 px on 17 pages (home, both My Gold pages, Signal, USD, INR Hindi, AED Arabic, /bn/, a guide, guides index, 4 tools, silver, report, 404): identical. One difference found on the first pass (.chg-up built in code as "chg-"+v) and fixed before this table.
+
+Before (same commit, old build) and after:
+
+| Page | FCP ms before, after | LCP ms before, after | CLS | Requests | KB gzip before, after | LCP element |
+|---|---|---|---|---|---|---|
+| / | 740, 668 | 908, 708 | 0.011 | 8 | 89, 87 | p.h2-today-n |
+| /gold-price/usd/ | 740, 476 | 744, 492 | 0 | 7 | 86, 75 | p.lede |
+| /guides/gold-facts-and-figures/ | 752, 476 | 1344, 1076 | 0 | 8 | 115, 104 | img |
+| /my-gold/ | 748, 556 | 760, 556 | 0 | 9 | 106, 98 | p.lede |
+| /gold-market-signal/ | 732, 580 | 764, 636 | 0.016 | 8 | 88, 83 | p.sx-lede |
+
+After only:
+
+| Page | FCP ms | LCP ms | CLS | Requests | KB gzip | LCP element |
+|---|---|---|---|---|---|---|
+| /gold-price/ | 460 | 460 | 0 | 7 | 71 | p.lede |
+| /gold-price/bdt/ | 480 | 484 | 0 | 7 | 71 | h1 |
+| /gold-price/kes/ | 468 | 476 | 0 | 7 | 71 | p.lede |
+| /tools/ | 452 | 452 | 0 | 7 | 64 | p.lede |
+| /silver-price/ | 464 | 484 | 0 | 7 | 68 | p.lede |
+| /hi/gold-price/inr/ | 524 | 560 | 0 | 7 | 70 | p.lede |
+| /bn/gold-price/bdt/ | 528 | 544 | 0 | 7 | 70 | p |
+
+Notes:
+- First paint about 260 ms earlier on every non-template page on the throttled phone profile; CLS unchanged (0 to 0.016); no-flash and font fallback rules stay in the base.
+- Requests are the comparable count (blocked feed calls and favicons not counted by speed.py).
+- Live at the next noon deploy. Live: CEO confirms.

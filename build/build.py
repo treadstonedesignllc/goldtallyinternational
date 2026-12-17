@@ -101,7 +101,7 @@ def head(p, link):
 <link rel="preconnect" href="https://xaus.com" crossorigin><link rel="preconnect" href="https://open.er-api.com" crossorigin>
 <link rel="preload" as="style" href="{fonts}"><link rel="stylesheet" href="{fonts}" media="print" data-font>
 <noscript><link rel="stylesheet" href="{fonts}"></noscript>
-<style>{CSS_INLINE}</style>
+<style>{{CSS_INLINE}}</style>
 {thumb}{ld}
 <script src="{link("/assets/js/config.js")}" defer></script><script src="{link("/assets/js/" + JS_NAME)}" defer></script>
 </head>'''
@@ -376,10 +376,15 @@ def build():
     css_src = open(os.path.join(OUT, "assets", "css", "site.css")).read()
     CSS_INLINE = subprocess.run([ESB, "--minify", "--loader=css"], input=css_src, capture_output=True, text=True, check=True).stdout.strip() if ESB else css_src
     shutil.rmtree(os.path.join(OUT, "assets", "css"))
+    # A23 18 Dec: each page inlines the base CSS plus only its template's rules (build/css_split.py)
+    import css_split
+    rendered = {p["path"]: render(p).replace("{FONTS}", FONTS) for p in PAGES}
+    shared_js = mini + cfg
+    splitter = css_split.Splitter(CSS_INLINE, rendered, {VAULT_NAME: (vmini, "vault"), SIGNAL_NAME: (smini, "signal")}, shared_js)
     for p in PAGES:
         fp = out_path(p["path"])
         os.makedirs(os.path.dirname(fp), exist_ok=True)
-        html_out = render(p).replace("{FONTS}", FONTS).replace("{CSS_INLINE}", CSS_INLINE)
+        html_out = rendered[p["path"]].replace("{CSS_INLINE}", splitter.css_for(p["path"]))
         html_out = re.sub(r"\n\s+", "\n", html_out)
         open(fp, "w").write(html_out)
         if not p.get("lastmod"):
