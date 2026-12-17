@@ -334,7 +334,7 @@ CUR_PAGES += [
      [("Is there VAT on gold in Kenya?", "Yes, when the seller is VAT registered. The VAT Act 2013 sets a general rate of 16%, and its exempt and zero-rated schedules, as revised to 1 July 2026, do not name gold, bullion or jewellery. Exports of goods are zero rated. Confirm current treatment with the Kenya Revenue Authority."),
       ("Do you need a licence to buy and sell gold in Kenya?", "A business that buys, sells, barters or refines gold needs a mineral dealer's licence or permit under section 159 of the Mining Act 2016, issued through the Cabinet Secretary for mining. Dealing without one can bring up to two years in prison, a fine of up to KES 10 million, or both."),
       ("How do I check a gold price in Kenya?", "Weigh the piece in grams, read its karat stamp, and multiply the weight by the price per gram for that karat on this page. That is the gold value. Compare each dealer's quote with it, and remember that a VAT registered seller adds 16% VAT to its selling price.")]),
-    ("php", "PHP", "Philippine pesos", "Gold Rate Today in the Philippines: Per Gram 24K, 21K, 18K", "Gold rate today in the Philippines, per gram in pesos",
+    ("php", "PHP", "Philippine pesos", "Gold Rate Today Philippines: 24K, 21K, 18K Per Gram (PHP)", "Gold rate today in the Philippines, per gram in pesos",
      "Today's gold price per gram in Philippine pesos (PHP) for 24K, 22K, 21K, 18K and 14K, with the price per ounce and a history chart.",
      ["<strong>The gold price in the Philippines is the world price converted to pesos: no Philippine body publishes a daily retail gold rate for shops.</strong> Jewellers, pawnshops and gold buyers quote per gram for each karat and set their own margin, so quotes on the same day differ. The peso to dollar rate moves the local price as much as the world price does.",
       "<strong>The Bangko Sentral ng Pilipinas (BSP) is the main official buyer of locally mined gold.</strong> According to a BSP Senior Assistant Governor writing for the London Bullion Market Association, the BSP sets its daily gold rates from quotes by selected LBMA market makers, pays small-scale miners in pesos at the day's official peso to dollar rate, and refines the gold into London Good Delivery bars at its own LBMA-accredited refinery in Quezon City (<a href='https://www.lbma.org.uk/alchemist/issue-96/the-bangko-sentral-ng-pilipinas-and-gold' rel='noopener' target='_blank'>LBMA Alchemist, issue 96, 2019</a>). Sellers at a BSP buying station receive 99% of the value on the day and the rest after the final assay in Manila (<a href='https://mirror.pia.gov.ph/news/2021/07/08/zero-tax-on-selling-gold-at-bsp' rel='noopener' target='_blank'>Philippine Information Agency, 7 July 2021</a>).",
@@ -1247,6 +1247,12 @@ def _silver_link(slug, plural):
 
 
 def seo_desc(slug, code, plural, h1):
+    if slug == "php" and ref_has("PHP"):
+        # Dated per gram figures first in the snippet (A41, 17 Dec, CEO decision 60, task 202612131732); refreshed at every build
+        m = lambda k: money_ref(ref_karat_g(k), "PHP")
+        day = f'{REF["updated"].day} {REF["updated"].strftime("%b")}'
+        return (f"{day}: 24K gold {m(24)} a gram, 21K {m(21)}, 18K {m(18)}. "
+                "Live gold rate today in pesos, with pawnshop and BSP rules.")
     if slug in NAT_DESC:
         return NAT_DESC[slug]
     u = UNITS.get(slug, "gram and ounce")
