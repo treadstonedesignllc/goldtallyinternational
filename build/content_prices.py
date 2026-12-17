@@ -205,10 +205,10 @@ CUR_PAGES = [
 CUR_PAGES += [
     ("bhd", "BHD", "Bahraini dinars", "Gold price in Bahrain today (BHD)", "Gold price in Bahrain today",
      "Gold per gram in Bahraini dinars for 24K, 22K, 21K and 18K, with history.",
-     ["The Bahraini dinar is pegged to the US dollar at 0.376, so local gold prices follow the dollar spot price closely. Prices per gram are shown to three decimal places because the dinar is divided into 1,000 fils.",
+     ["The Bahraini dinar is pegged to the US dollar at 0.376, so local gold prices follow the dollar spot price closely. A dinar is divided into 1,000 fils, so a price in dinars can be written to three decimal places; the tables on this page round to two, the nearest 10 fils. Correction, 17 Dec 2026: this paragraph said the prices here were shown to three decimal places.",
       "21K and 22K are the most popular jewellery karats, and 18K is common for diamond pieces. Making charges are quoted separately from the gold rate.",
       "Ask whether VAT is included in the quoted price, and keep an itemised invoice showing weight, karat and charges."],
-     [("Why are Bahrain gold prices shown to three decimals?", "The dinar is divided into 1,000 fils, so prices are quoted to three decimal places.")]),
+     [("Why are Bahrain gold prices sometimes written to three decimals?", "The dinar is divided into 1,000 fils, so a price in dinars can run to three decimal places: BHD 1.250, for example, is 1 dinar and 250 fils. The tables on this page round to two decimal places, the nearest 10 fils.")]),
     ("omr", "OMR", "Omani rials", "Gold price in Oman today (OMR)", "Gold price in Oman today",
      "Gold per gram in Omani rials for 24K, 22K, 21K and 18K, with history.",
      ["The Omani rial is pegged to the US dollar at 0.3845 and is divided into 1,000 baisa, so prices per gram are shown to three decimal places.",
