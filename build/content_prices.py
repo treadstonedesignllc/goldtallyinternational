@@ -114,13 +114,17 @@ CUR_PAGES = [
      ["The Qatari riyal is pegged to the US dollar at 3.64, so local gold prices follow the dollar spot price closely.",
       "22K and 21K are the most common jewellery karats, with 18K for diamond and designer pieces.",
       "Making charges are quoted separately from the gold rate. Compare them between shops for the same piece."],
-     [("What is the 22K price per gram in Qatar?", "The board above shows it in riyals, with its source and update time.")]),
+     [("What is the 22K price per gram in Qatar?", "The board above shows it in riyals, with its source and update time."),
+      ("Is there VAT on gold in Qatar?", "No. Qatar imposes no VAT or sales tax, according to PwC Worldwide Tax Summaries (last reviewed 17 September 2026); a 5% GCC VAT is expected but not yet in force. A shop price is the gold value plus workmanship."),
+      ("Where is the Gold Souq in Doha?", "The newer Gold Souq is in Souq Al Najada on Ali Bin Abdulla Street, with more than 40 shops; an older gold market is behind Souq Al Faraj near the Karwa bus station (Marhaba Qatar, 2022).")]),
     ("kwd", "KWD", "Kuwaiti dinars", "Gold price in Kuwait today (KWD)", "Gold price in Kuwait today",
      "Gold per gram in Kuwaiti dinars for 24K, 22K, 21K and 18K, with history.",
      ["The Kuwaiti dinar is one of the highest-valued currencies, so gold prices per gram are small numbers. A dinar is divided into 1,000 fils, so a price in dinars can be written to three decimal places; the tables on this page round to two, the nearest 10 fils. Correction, 16 Dec 2026: this paragraph said the prices here were shown to three decimal places.",
       "21K and 22K are popular for jewellery, and 18K for diamond pieces.",
       "Ask for an invoice that shows weight, karat, gold rate and making charge separately."],
-     [("Why are Kuwait gold prices sometimes written to three decimals?", "The dinar is divided into 1,000 fils, so a price in dinars can run to three decimal places: KWD 1.250, for example, is 1 dinar and 250 fils. The tables on this page round to two decimal places, the nearest 10 fils.")]),
+     [("Why are Kuwait gold prices sometimes written to three decimals?", "The dinar is divided into 1,000 fils, so a price in dinars can run to three decimal places: KWD 1.250, for example, is 1 dinar and 250 fils. The tables on this page round to two decimal places, the nearest 10 fils."),
+      ("Is there VAT on gold in Kuwait?", "No. Kuwait does not impose VAT on gold purchases, as the Arab Times reported in April 2025. A shop price is the gold value plus the making charge."),
+      ("How do I know gold in Kuwait is genuine?", "Look for the Ministry of Commerce and Industry stamp, usually on the inside of a piece. The ministry tests and stamps gold for purity, and unstamped gold found in inspections is confiscated.")]),
     ("inr", "INR", "Indian rupees", "Gold Rate in India Today: 22K (916) and 24K per 10 Grams", "Gold rate in India today: 22K (916) and 24K per gram and 10 grams",
      "The IBJA gold rate per gram and per 10 grams for 24K, 22K, 18K and 14K, how duty and GST build the Indian price, and the live world price in rupees.",
      ["Retail gold rates in India are usually quoted per 10 grams for 24K (999) and 22K (916) gold. Most jewellers start from the benchmark published by the <a href='https://www.ibjarates.com/' rel='noopener' target='_blank'>India Bullion and Jewellers Association (IBJA)</a>, which issues AM and PM rates for 999, 995, 916, 750 and 585 gold on each trading day, then add their own margin. That is why rates differ slightly between cities and shops.",
@@ -211,10 +215,12 @@ CUR_PAGES += [
      [("Why are Bahrain gold prices sometimes written to three decimals?", "The dinar is divided into 1,000 fils, so a price in dinars can run to three decimal places: BHD 1.250, for example, is 1 dinar and 250 fils. The tables on this page round to two decimal places, the nearest 10 fils.")]),
     ("omr", "OMR", "Omani rials", "Gold price in Oman today (OMR)", "Gold price in Oman today",
      "Gold per gram in Omani rials for 24K, 22K, 21K and 18K, with history.",
-     ["The Omani rial is pegged to the US dollar at 0.3845 and is divided into 1,000 baisa, so prices per gram are shown to three decimal places.",
+     ["The Omani rial is pegged to the US dollar at 0.3845 and is divided into 1,000 baisa, so a price in rials can be written to three decimal places; the tables on this page round to two, the nearest 10 baisa. Correction, 17 Dec 2026: this paragraph said the prices here were shown to three decimal places.",
       "22K and 21K jewellery are the most common, with traditional Omani designs often made in 21K.",
       "Compare making charges between shops for the same piece, and check whether VAT is included in the quote."],
-     [("What karat is most common in Oman?", "22K and 21K are the most widely sold jewellery karats.")]),
+     [("What karat is most common in Oman?", "22K and 21K are the most widely sold jewellery karats."),
+      ("Is there VAT on gold in Oman?", "Yes. Oman's standard VAT rate is 5% (in force since 16 April 2021) and applies to jewellery. Investment gold, silver and platinum are zero-rated under the VAT Law."),
+      ("Where do people buy gold in Muscat?", "The Muttrah Souq has gold shops, and traders there quote a price per gram without workmanship, then add the making charge for the piece.")]),
     ("lkr", "LKR", "Sri Lankan rupees", "Gold Price Today in Sri Lanka: Per Pawn, 22K, 24K, Graph", "Gold price in Sri Lanka today, per pawn and per gram",
      "Today's gold price in Sri Lanka per pawn (8 g sovereign) and per gram in rupees for 24K, 22K, 21K and 18K, with a price graph from 1 month to 5 years.",
      ["In Sri Lanka gold is commonly priced per pawn, also called a sovereign, which weighs 8 grams. Rates are quoted for 24K and 22K.",
@@ -1002,6 +1008,82 @@ def _jpy_block():
             f'<li><strong>Ask for the buying price on the same day</strong> before you sell, and compare more than one buyer; <a href="/guides/how-to-get-the-best-price-selling-gold-jewellery/">how to get the best price selling gold jewellery</a> shows the steps.</li></ul>')
 
 
+def _gulf_table(cur, anchor, place, note):
+    """Spot-based gold value per gram, 10 g and troy ounce by karat for a Gulf currency page (A32, 17 Dec, task 202612091326)."""
+    d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+    m = lambda v: money_ref(v, cur)
+    rows = "".join(f'<tr><th scope="row">{k}K ({mk})</th><td>{m(ref_karat_g(k))}</td><td>{m(ref_karat_g(k) * 10)}</td><td>{m(ref_karat_g(k) * OZT_G)}</td></tr>'
+                   for k, mk in ((24, "999"), (22, "916"), (21, "875"), (18, "750")))
+    return (f'<h2 id="{anchor}">Gold rate in {place} today by karat</h2>'
+            f'<p>These figures use the last reported spot price ({d}). {note} They are the gold value only: a jeweller adds a making (workmanship) charge, and a shop buying used gold pays less. The board above shows the same figures live.</p>'
+            f'<div class="tbl-wrap"><table class="tbl"><caption>Spot-based gold value in {cur} at the last reported price</caption><thead><tr><th scope="col">Karat (mark)</th><th scope="col">Per gram</th><th scope="col">Per 10 grams</th><th scope="col">Per troy ounce</th></tr></thead><tbody>{rows}</tbody></table></div>')
+
+
+_GULF_LINKS = ('<p>For the karat itself, see <a href="/guides/21k-gold-explained/">21K gold explained</a> and the <a href="/gold-price/21k/">21K gold price in every currency</a>; '
+               'the <a href="/guides/gold-making-charges-explained/">making charges guide</a> shows how workmanship is quoted. Nearby markets: '
+               '<a href="/gold-price/aed/">gold rate in Dubai today</a>, <a href="/gold-price/sar/">gold price in Saudi Arabia today</a>, '
+               '<a href="/gold-price/qar/">Qatar</a>, <a href="/gold-price/kwd/">Kuwait</a>, <a href="/gold-price/omr/">Oman</a> and <a href="/gold-price/bhd/">Bahrain</a>.</p>')
+
+
+def _qar_block():
+    """Doha rate table, the Gold Souq, a dated market report and VAT for /gold-price/qar/ (A32, 17 Dec, task 202612091326, A31 note 14 Dec)."""
+    if not ref_has("QAR"):
+        return ""
+    return (_gulf_table("QAR", "qar-karat-table", "Doha and across Qatar", "The riyal is pegged to the US dollar at 3.64, so the riyal figure moves with the dollar spot price.")
+            + '<h2>How gold shops in Doha price gold</h2>'
+              '<p>Doha has two gold markets. The newer Gold Souq is a block of more than 40 shops in Souq Al Najada on Ali Bin Abdulla Street, and the older one is behind Souq Al Faraj near the Karwa bus station; most of the jewellery there is 18 and 22 carat (<a href="https://marhaba.qa/where-to-shop-for-gold-in-qatar/" rel="noopener" target="_blank">Marhaba Qatar</a>, updated 29 December 2022). '
+              'The same guide says gold is priced by its weight at the day&apos;s market rate, with workmanship charged on top, and that shops often issue invoices in the Ministry of Commerce and Industry format showing the unit price, the workmanship price, the purity and the maker&apos;s mark.</p>'
+              '<ul><li><strong>Ask for the weight, karat, gold rate and workmanship as separate lines.</strong> Multiply the weight by the per gram figure above for the same karat to see how much of the price is gold.</li>'
+              '<li><strong>Keep the receipt.</strong> Marhaba reports that you need the purchase receipt to sell jewellery in Qatar, and that a shop buying it back pays for the weight of the metal or stones, not the workmanship.</li>'
+              '<li><strong>Check the rules for selling before you go.</strong> The same 2022 guide describes a police no-objection certificate, issued through the Gold Sales Office in Souq Waqif, for people selling gold. Confirm the current requirement with the shop or the police, as it may have changed.</li></ul>'
+              '<h2>What Doha traders reported in February 2026</h2>'
+              '<p>Reported figures, dated, for comparison only. On 20 February 2026 the <a href="https://qna.org.qa/en/News-Area/Special-News/2026-2/20/report-ramadan-reinforces-gold-market-momentum-in-qatar-despite-record-global-prices" rel="noopener" target="_blank">Qatar News Agency</a> quoted trader Ali Salah Al Yafai: 24 karat gold had recently passed QR 595 a gram, against about QR 360 a year earlier, and 21 karat stood above QR 520, against about QR 315 in 2025. '
+              'Another trader, Jassim Ahmed Al Yafai, said buyers were combining jewellery with small gold bars or coins. Compare those figures with today&apos;s table for the same karat, not with each other.</p>'
+              '<h2>Is there VAT on gold in Qatar?</h2>'
+              '<p>No. &quot;Currently, Qatar imposes no VAT or sales tax on operations in Qatar,&quot; according to <a href="https://taxsummaries.pwc.com/qatar/corporate/other-taxes" rel="noopener" target="_blank">PwC Worldwide Tax Summaries</a> (last reviewed 17 September 2026), which adds that a 5% VAT under the common GCC framework is expected. Customs duty on goods from outside the GCC is normally 5%, the same page says. '
+              'So a shop price in Qatar is the gold value plus workmanship and the shop&apos;s margin, with no VAT line, unlike Saudi Arabia (15%) or the UAE.</p>'
+            + _GULF_LINKS)
+
+
+def _kwd_block():
+    """Kuwait rate table, Ministry stamp rules, Mubarakiya and dated KUNA figures for /gold-price/kwd/ (A32, 17 Dec, task 202612091326)."""
+    if not ref_has("KWD"):
+        return ""
+    return (_gulf_table("KWD", "kwd-karat-table", "Kuwait", "A dinar is 1,000 fils; the table rounds to two decimals, the nearest 10 fils.")
+            + '<h2>How gold is stamped and sold in Kuwait</h2>'
+              '<p>The Ministry of Commerce and Industry supervises the trading, manufacture and import of precious metals and tests and seals them: gold is analysed and stamped with a mark showing its purity, and the stamp designs change from time to time to prevent fraud (<a href="https://www.arabtimesonline.com/news/discovering-the-quality-control-process-for-gold-at-kuwaits-ministry-of-commerce/" rel="noopener" target="_blank">Arab Times, 3 November 2023</a>). '
+              'The current stamp was introduced under Resolution No. 114 of 2021; unstamped or unsealed gold found in inspections is confiscated and referred to the Commercial Affairs and Prosecution Office, and the ministry reported a ban on cash transactions in the precious metals sector (<a href="https://www.arabtimesonline.com/news/kuwait-cracks-down-on-counterfeit-and-unstamped-gold" rel="noopener" target="_blank">Arab Times, 30 September 2025</a>). '
+              'A dealer told the same paper that each piece is tested and stamped before it goes on display, and that the stamp is usually on the inside of a piece (<a href="https://www.arabtimesonline.com/news/heres-how-to-identify-genuine-gold-jewelry-in-kuwait" rel="noopener" target="_blank">Arab Times, 11 April 2025</a>).</p>'
+              '<ul><li><strong>Look for the ministry stamp</strong> and do not buy gold without one.</li>'
+              '<li><strong>Ask for weight, karat, gold rate and making charge as separate lines</strong> on the invoice, and check the gold part against the table above.</li>'
+              '<li><strong>Expect to pay by card or transfer,</strong> as the ministry has reported a cash ban in the sector.</li></ul>'
+              '<p>Al-Mubarakiya has Kuwait City&apos;s best-known gold market. In a field survey there reported on 29 March 2026, traders described steady demand for gold bars and liras, short supply after heavy buying, and buyers turning to low making charge jewellery and coin-style pieces (<a href="https://timeskuwait.com/kuwait-gold-buyers-turn-to-jewelry-and-coins-amid-bullion-shortage" rel="noopener" target="_blank">Times Kuwait, citing Al-Rai</a>).</p>'
+              '<h2>Kuwait gold prices reported by KUNA</h2>'
+              '<p>Reported figures, dated, for comparison only. The Kuwait News Agency put 24 karat at KD 44.30 and 22 karat at KD 40.61 a gram on 28 December 2025 (<a href="https://www.arabtimesonline.com/news/kuwait-gold-hits-record-kd-4430-per-gram" rel="noopener" target="_blank">Arab Times</a>), and 24 karat at KD 49.35 and 22 karat at KD 45.24 on 25 January 2026 (<a href="https://www.arabtimesonline.com/news/gold-prices-in-kuwait-near-kd-50-per-gram" rel="noopener" target="_blank">Arab Times</a>). '
+              'In both reports 22K is 91.7% of the 24K figure, the same ratio as the purity, so local per gram quotes follow the spot value in the table.</p>'
+              '<h2>Is there VAT on gold in Kuwait?</h2>'
+              '<p>Kuwait does not impose VAT on gold purchases, as the <a href="https://www.arabtimesonline.com/news/heres-how-to-identify-genuine-gold-jewelry-in-kuwait" rel="noopener" target="_blank">Arab Times</a> reported in April 2025. A shop price is the gold value plus the making charge and the shop&apos;s margin.</p>'
+            + _GULF_LINKS)
+
+
+def _omr_block():
+    """Muscat rate table, Muttrah souq reports and VAT for /gold-price/omr/ (A32, 17 Dec, task 202612091326, A31 note 14 Dec)."""
+    if not ref_has("OMR"):
+        return ""
+    return (_gulf_table("OMR", "omr-karat-table", "Muscat and across Oman", "The rial is pegged to the US dollar at 0.3845; a rial is 1,000 baisa, and the table rounds to two decimals.")
+            + '<h2>How shops in Muttrah and Muscat quote gold</h2>'
+              '<p>Traders in the Muttrah Souq quote the price of a gram of gold &quot;without workmanship&quot;, then add the making charge for the piece. Reported figures, dated, for comparison only: a Muttrah Souq shop owner told the <a href="https://www.omanobserver.om/article/1157120/oman/community/jewellery-traders-in-oman-affected-by-the-surge-in-gold-prices" rel="noopener" target="_blank">Oman Observer</a> on 3 August 2024 that this price had risen from about RO 22 a gram at the start of 2024 to RO 27, and on 23 April 2025 the paper reported 21 carat above RO 36.22 a gram, with Muttrah traders seeing many people selling old jewellery (<a href="https://www.omanobserver.om/article/1169522/oman/is-this-a-good-time-to-buy-or-sell-gold" rel="noopener" target="_blank">Oman Observer</a>).</p>'
+              '<p>The Ministry of Commerce, Industry and Investment Promotion runs regular inspections to verify the authenticity and pricing of gold (<a href="https://www.omanobserver.om/article/1157138/business/economy/gold-sales-in-oman-drop-amid-external-factors" rel="noopener" target="_blank">Oman Observer, 3 August 2024</a>), and buyers are told to check the stamp showing the type and quality of a piece.</p>'
+              '<ul><li><strong>Ask for the gold price per gram without workmanship</strong> and the making charge as separate figures, and compare the gold part with the table above for the same karat.</li>'
+              '<li><strong>Check the stamp</strong> for the karat before you pay.</li>'
+              '<li><strong>Ask whether VAT is included</strong> in the price quoted.</li></ul>'
+              '<h2>VAT on gold in Oman</h2>'
+              '<p>VAT has applied in Oman since 16 April 2021 at a standard rate of 5% (<a href="https://taxsummaries.pwc.com/oman/corporate/other-taxes" rel="noopener" target="_blank">PwC Worldwide Tax Summaries</a>, last reviewed 7 July 2026). '
+              'The VAT Law (Royal Decree No. 121/2020) zero-rates the supply of investment gold, silver and platinum (<a href="https://cms.law/en/omn/legal-updates/the-introduction-of-vat-in-the-sultanate-of-oman-a-brief-legal-guide" rel="noopener" target="_blank">CMS legal guide, 3 June 2021</a>). Jewellery is not on that zero-rated list, so expect 5% VAT on a jewellery bill; ask the dealer whether a bar or coin is sold as investment gold. '
+              'The zero-rated lists updated from 1 October 2026 cover food, medical and veterinary products and did not change the 5% rate (<a href="https://www.pwc.com/m1/en/tax/documents/2026/oman-vat-rate-update-tax-news-alert-october-2026.pdf" rel="noopener" target="_blank">PwC alert, October 2026</a>).</p>'
+            + _GULF_LINKS)
+
+
 def _sar_block():
     """Dated riyal figures per gram by karat and a worked Saudi jewellery bill, from the reference price (A41, 11 Dec, queue row 19)."""
     if not ref_has("SAR"):
@@ -1088,7 +1170,7 @@ def _bdt_today():
     return vori, g, f"{d.day} {d.strftime('%B %Y')}", prev
 
 
-EXTRA = {"usd": _usd_block, "bdt": _bajus_block, "inr": lambda: _national_block("inr"), "pkr": lambda: _national_block("pkr"), "aed": lambda: _national_block("aed"), "try": lambda: _try_block() + _try_shops(), "cad": _cad_block, "aud": _aud_block, "sgd": _sgd_block, "myr": _myr_block, "egp": _egp_block, "ngn": _ngn_block, "php": _php_block, "idr": _idr_block, "lkr": _lkr_block, "hkd": _hkd_block, "sar": _sar_block, "thb": _thb_block, "jpy": _jpy_block, "chf": _chf_block, "eur": _eur_block, "dkk": _dkk_block, "kes": _kes_block, "mxn": _mxn_block}
+EXTRA = {"usd": _usd_block, "bdt": _bajus_block, "inr": lambda: _national_block("inr"), "pkr": lambda: _national_block("pkr"), "aed": lambda: _national_block("aed"), "try": lambda: _try_block() + _try_shops(), "cad": _cad_block, "aud": _aud_block, "sgd": _sgd_block, "myr": _myr_block, "egp": _egp_block, "ngn": _ngn_block, "php": _php_block, "idr": _idr_block, "lkr": _lkr_block, "hkd": _hkd_block, "sar": _sar_block, "thb": _thb_block, "jpy": _jpy_block, "chf": _chf_block, "eur": _eur_block, "dkk": _dkk_block, "kes": _kes_block, "mxn": _mxn_block, "qar": _qar_block, "kwd": _kwd_block, "omr": _omr_block}
 
 
 UNITS = {"bdt": "gram and vori", "inr": "gram and 10 grams", "pkr": "tola and 10 grams", "npr": "tola and 10 grams",
@@ -1097,6 +1179,9 @@ UNITS = {"bdt": "gram and vori", "inr": "gram and 10 grams", "pkr": "tola and 10
 
 
 NAT_DESC = {
+    "qar": "Gold rate in Doha and Qatar today per gram in riyals for 24K, 22K, 21K and 18K, dated, with the Doha Gold Souq, no VAT and how shops add workmanship.",
+    "kwd": "Gold price in Kuwait today per gram in dinars for 24K, 22K, 21K and 18K, dated, with the Ministry of Commerce stamp, no VAT and dated KUNA prices.",
+    "omr": "Gold rate in Muscat and Oman today per gram in rials for 24K, 22K, 21K and 18K, dated, with Muttrah Souq pricing and the 5% VAT on jewellery.",
     "usd": "Gold price today in the USA: live spot gold per troy ounce and per gram in US dollars for 24K, 22K, 18K, 14K and 10K, with US Mint coins and IRS tax rules.",
     "bdt": "Gold price in Bangladesh today: the dated BAJUS rate per vori (bhori) and gram for 22K, 21K, 18K and traditional gold, VAT included, with the live price.",
     "inr": "Gold rate in India today: the latest IBJA 22K (916) and 24K (999) rate per gram and per 10 grams, dated and sourced, with duty, GST and the live price.",
@@ -1337,6 +1422,20 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
                  "At a bank or dealer authorised by Banco de México to distribute the Centenario family, such as Banorte, BBVA México, Banregio, Banco Azteca or Casa de Moneda de México. "
                  "Each posts its own buying price, which sits below its selling price (on 1 June 2026 Citibanamex posted MXN 83,500 to buy and MXN 96,500 to sell, as reported by Infobae). "
                  "Take an official photo ID, expect to visit a branch, and ask more than one distributor on the same day.")] + [f for f in faqs if f[0] != "How much gold is in a Centenario?"]
+        fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
+    if slug in ("qar", "kwd", "omr") and ref_has(code):
+        # Answer-first dated lede for "gold price in Qatar/Kuwait/Oman today" and "gold rate in Doha/Muscat today" (A32, 17 Dec, task 202612091326, A31 note 14 Dec)
+        d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+        m = lambda v: money_ref(v, code)
+        head, tax = {"qar": ("Gold rate in Doha and across Qatar today", "Qatar has no VAT, so a shop adds only workmanship and its margin"),
+                     "kwd": ("Gold price in Kuwait today", "Kuwait has no VAT on gold, so a shop adds only the making charge and its margin"),
+                     "omr": ("Gold rate in Muscat and across Oman today", "A jeweller adds the making charge and 5% VAT")}[slug]
+        lede = (f"<strong>{head}: at the last reported price ({d}), 24K gold was {m(ref_karat_g(24))} per gram, "
+                f"22K {m(ref_karat_g(22))} and 21K {m(ref_karat_g(21))}, the gold value before charges.</strong> "
+                f"{tax}. The board below updates live with the time of each price, and the <a href='#{slug}-karat-table'>karat table</a> gives 10 grams and ounces.")
+        faqs = [(f"What is the gold price per gram in {dict(qar='Qatar', kwd='Kuwait', omr='Oman')[slug]} today?",
+                 f"At the last reported price ({d}), the gold value was {m(ref_karat_g(24))} per gram of 24K, {m(ref_karat_g(22))} of 22K, {m(ref_karat_g(21))} of 21K and {m(ref_karat_g(18))} of 18K, before {'VAT and ' if slug == 'omr' else ''}making charges. "
+                 "The board on this page shows the live figure.")] + faqs
         fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     if slug == "sgd" and ref_has("SGD"):
         # Answer-first dated lede for "gold price today in Singapore", 916 and 999 per gram (A32, 13 Dec, queue row 9, CEO decisions 22 and 35)

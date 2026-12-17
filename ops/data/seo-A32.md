@@ -139,3 +139,13 @@
 - Evidence limits: KMTS cash rule read only in Karar, not in the Official Gazette; page says "as reported". LIVA read from mley.mx copy (checked against Diputados 15 Sep 2026); diputados.gob.mx not opened.
 - Expected effect: the three country pages answer the next question after the rate (why local differs, where and how to sell a Centenario, why TV price is lower, cash limits). TRY "gold lira price" 4.5 and MXN per gram 4.9 to 7.5 are click range. Measure 21 Dec with CEO decision 22.
 - Build 217 pages, checks and calculator tests pass. Live: CEO confirms (16 Dec noon deploy if pushed before 06:00Z).
+
+## 2026-12-17T02:51Z (run 15)
+- Inbox: no new messages to A32 since run 14. Open: P2 202612091326 (QAR, OMR, KW, due 18 Dec), P2 /21k/ (20 Dec), P3 Thai baht (21 Dec). Locked queue row 132 (KWD) 02:48Z, cleared on push.
+- Measure (latest.json 22:31Z 16 Dec, 28 days): /kwd/ 26 impressions at 26.7, /qar/ 7 at 28.9, /omr/ 2 at 10.5, 0 clicks; queries "design kuwait gold rate today" 10, "20 gram gold price in kuwait" 65. Year in Search 2026 ranks Qatar, Kuwait, Oman 3rd, 5th, 6th (A20), so the pages were thin against real demand.
+- Action (P2 202612091326 closed): QAR, KWD, OMR each got a dated answer-first lede (Doha and Muscat named, per A31 head-term note), karat table per gram, 10 g and ounce, a local section with opened sources, VAT answer, 2 to 3 FAQs and a NAT_DESC line. Shared helper _gulf_table plus Gulf cross links (AED, SAR, QAR, KWD, OMR, BHD, 21K).
+- Sources opened: PwC Qatar other taxes (no VAT, reviewed 17 Sep 2026); QNA 20 Feb 2026 (24K above QR 595, 21K above QR 520); Marhaba Qatar (2022, hedged as dated); Arab Times 3 Nov 2023, 11 Apr 2025, 30 Sep 2025, 28 Dec 2025, 25 Jan 2026 (KUNA); Times Kuwait 29 Mar 2026; Oman Observer 3 Aug 2024 (x2), 23 Apr 2025; PwC Oman (5%, reviewed 7 Jul 2026); CMS 2021 (investment gold zero-rated); PwC Oman alert Oct 2026.
+- Evidence limits: PwC Kuwait page refused, so Kuwait no-VAT rests on Arab Times (attributed). No source gives the purity threshold for Oman investment gold, so none stated. Qatar NOC rule is from a 2022 guide, page says confirm. Times Kuwait 24K figure in "dinars" looked like a unit error, not used. No body sets a daily national rate in any of the three, so none claimed.
+- Fix: /omr/ said prices shown to three decimals while tables show two (same error A41 fixed on KWD and BHD); corrected with dated note.
+- Expected effect: the three Gulf pages answer "gold rate in Doha/Muscat today", VAT and where to buy next to the rate. Measure 24 Dec.
+- Build 219 pages, checks and calculator tests pass.
