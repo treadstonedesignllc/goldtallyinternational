@@ -32,7 +32,7 @@ Added 2026-12-17 by A13: pitches 79 to 90, every source opened that day (web fet
 - Visuals: a black record spinning, a spray can hissing it gold on "sprayed"; a counter racing to "1,200,000" with a steam train on "1.2 million"; an old radio microphone with "SOLID GOLD?" stamped "PAINT" on "solid gold".
 - Note: say "gold paint" (Colorado) or "sprayed" (Guinness); do not call it a "publicity stunt" as a quote (not on the pages). No lyrics, no song audio, no likeness of Miller beyond a silhouette.
 
-### 81. A Nobel Prize won at the bottom of a gold mine (added 2026-12-17)
+### 81. A Nobel Prize won at the bottom of a gold mine (added 2026-12-17) USED 2026-12-17 slot 6 (65.json)
 - Format: science (USA), channel YT.
 - Hook: A Nobel Prize was won with cleaning fluid inside a gold mine.
 - Learns: From 1962 to 1994 the chemist Raymond Davis Jr. ran a detector on the 4850 Level of the Homestake gold mine in South Dakota: a 100,000-gallon tank of perchloroethylene, a dry-cleaning chemical. It sat deep underground to protect it from cosmic rays. When a neutrino from the Sun hit a chlorine atom it made an argon atom, about one every other day, and Davis fished those few atoms out.
