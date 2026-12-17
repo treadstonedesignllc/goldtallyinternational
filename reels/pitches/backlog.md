@@ -42,7 +42,7 @@ Added 2026-12-17 by A13: pitches 79 to 90, every source opened that day (web fet
 - Visuals: a lift dropping down a mine shaft past gold seams with "4,850 ft" on "gold mine"; a giant tank with a dry-cleaning hanger icon on "cleaning fluid"; tiny particles raining from a sun, only one in three lighting up on "one third", then a gold Nobel medal on "Nobel Prize".
 - Note: depth: APS "4850 Level"; BNL text says 4,800 feet and its caption 4,900: say "about 1.5 km" or "4,850 feet" citing APS. Do not explain neutrino oscillation beyond one line (the why is not on these pages: say "helped show"). Keep apart from #48 (Mponeng depth).
 
-### 82. The Golden Gate was named before California's gold (added 2026-12-17) IN PROGRESS 2026-12-17 slot 7 (66.json)
+### 82. The Golden Gate was named before California's gold (added 2026-12-17) USED 2026-12-17 slot 7 (66.json)
 - Format: famous place + surprising origin, channel YT.
 - Hook: The Golden Gate got its name before anyone found California's gold.
 - Learns: On 1 July 1846 the explorer John C. Frémont called the strait into San Francisco Bay "a golden gate to trade with the Orient". He named it "Chrysopylae", Golden Gate, for the same reason the harbour of Byzantium was called the Golden Horn. The name appeared in his memoir to the US Senate on 5 June 1848.

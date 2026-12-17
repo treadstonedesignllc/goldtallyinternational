@@ -60,4 +60,4 @@
 - Why gold rings can turn your finger green (63.json, delivered 2026-12-17 slot 4)
 - The king who made Rome pay in gold and pepper (64.json, delivered 2026-12-17 slot 5)
 - A Nobel Prize won at the bottom of a gold mine (65.json, delivered 2026-12-17 slot 6)
-- IN PROGRESS 2026-12-17 slot 7: The Golden Gate was named before California's gold (66.json)
+- The Golden Gate was named before California's gold (66.json, delivered 2026-12-17 slot 7)
