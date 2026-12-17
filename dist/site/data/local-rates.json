@@ -31,22 +31,22 @@
   "IN": {
     "currency": "INR",
     "body": "India Bullion and Jewellers Association (IBJA)",
-    "source_url": "https://www.timesbull.com/gold-price-crash-gold-falls-by-rs-1063-check-24k-23k-22k-18k-14k-live-rates/",
-    "announced": "2026-12-14",
-    "updated": "2026-12-14T13:26:33Z",
+    "source_url": "https://www.goodreturns.in/news/gold-rate-today-december-17-check-24k-22k-18k-gold-prices-at-tanishq-ibja-joyalukkas-malabar-kalyan-1554643.html",
+    "announced": "2026-12-16",
+    "updated": "2026-12-17T13:50:00Z",
     "gold": {
-      "24": 12618,
-      "22": 11558,
-      "18": 9463,
-      "14": 7381
+      "24": 12490,
+      "22": 11441,
+      "18": 9367,
+      "14": 7306
     }
   },
   "PK": {
     "currency": "PKR",
     "body": "All Pakistan Sarafa Gems and Jewellers Association",
-    "source_url": "https://www.nation.com.pk/16-Dec-2026/gold-prices-decline-rs-2-500-per-tola",
-    "announced": "2026-12-16",
-    "updated": "2026-12-16T13:40:00Z",
+    "source_url": "https://www.nation.com.pk/17-Dec-2026/gold-price-remains-unchanged-rs-390-236-per-tola-pakistan",
+    "announced": "2026-12-17",
+    "updated": "2026-12-17T13:50:00Z",
     "gold": {
       "24": 33457,
       "22": 30669
@@ -56,14 +56,14 @@
     "currency": "AED",
     "body": "Dubai Gold and Jewellery Group (reported by Gulf News)",
     "source_url": "https://gulfnews.com/gold-forex",
-    "announced": "2026-12-16",
-    "updated": "2026-12-17T03:25:35Z",
+    "announced": "2026-12-17",
+    "updated": "2026-12-17T13:50:00Z",
     "gold": {
-      "24": 442.5,
-      "22": 409.75,
-      "21": 393.0,
-      "18": 336.75,
-      "14": 262.75
+      "24": 443.0,
+      "22": 410.0,
+      "21": 393.25,
+      "18": 337.0,
+      "14": 263.0
     }
   }
 }
