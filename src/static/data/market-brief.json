@@ -1,163 +1,120 @@
 {
-  "updated": "2026-12-17T12:20:00Z",
-  "price_note": "Spot gold rose 0.6% to $3,679.89 an ounce by 09:03 GMT on Thursday 17 December, recovering from Wednesday's lowest level since 2 December, Reuters reported.",
+  "updated": "2026-12-17T18:22:00Z",
+  "price_note": "Spot gold traded at $3,686.30 an ounce, up 0.78% on the day, around the European Central Bank decision early on Thursday afternoon GMT, 17 December, Kitco reported.",
   "fundamental": {
-    "score": -0.55,
+    "score": -0.67,
     "confidence": "Medium"
   },
-  "headline": "Gold recovers to $3,680 as the dollar eases and the Bank of England holds rates at 4%",
-  "summary": "Spot gold rose 0.6% to $3,679.89 an ounce by 09:03 GMT on Thursday 17 December, recovering from a two-week low as the dollar eased from a 21-month high, Reuters reported. Markets still price an 83% chance of a Fed rate rise in January and the US 10-year yield rose about 4 basis points, which keeps pressure on gold. The Bank of England held rates at 4% in a 5 to 4 vote when markets had expected a rise, while the European Central Bank is expected to raise rates later on Thursday. Iran said two more tankers hit mines east of the Strait of Hormuz, which supports demand for safe assets. Bearish weight is 5 and bullish weight 2 out of 11, a reading of -0.55 with medium confidence, up from -0.73, because the Bank of England hold makes rate decisions abroad a neutral factor.",
+  "headline": "Gold holds near $3,686 as the ECB raises rates to 2.75% and Iran hits eight tankers in a day",
+  "summary": "Spot gold traded at $3,686.30 an ounce, up 0.78%, around the European Central Bank decision on Thursday 17 December, but fell 0.36% in euro terms, Kitco reported. The ECB raised its deposit rate to 2.75%, its third rise this year, and US jobless claims fell to 181,000, the lowest since 1969, which supports the Fed's plans for further rises in 2027. Iran hit at least eight oil tankers in a single day, the most since the war began in February, which supports demand for safe assets. Bearish weight is 5 and bullish weight 2 out of 9, a reading of -0.67 with medium confidence, down from -0.55, because the strong dollar now carries more weight and the oil and central bank gold factors were not updated in this run.",
   "factors": [
     {
       "name": "US interest rates",
       "direction": "bearish",
       "weight": 3,
-      "detail": "CME FedWatch showed an 83% chance of a Fed rate rise in January, Reuters reported on Thursday 17 December. Fed Vice Chair for Supervision Michelle Bowman said incoming data would guide policy and that returning inflation to the 2% target is the top priority. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
+      "detail": "The Fed raised its benchmark rate by 25 basis points to a range of 4.00% to 4.25% last week, and its new projections show at least another half a percentage point of rises in 2027, Reuters reported on 17 December. Oxford Economics said it does not expect any upcoming report to stand in the way of further rises. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
       "source": {
-        "title": "Reuters via MarketScreener: Gold gains as dollar softens; Fed rate concerns linger",
-        "url": "https://www.marketscreener.com/news/gold-gains-as-dollar-softens-fed-rate-concerns-linger-ce7850dcd181fe2c"
+        "title": "Reuters via Yahoo Finance: US weekly jobless claims back at more than 57-year lows",
+        "url": "https://finance.yahoo.com/economy/articles/us-weekly-jobless-claims-back-170443838.html"
       }
     },
     {
-      "name": "US dollar and Treasury yields",
+      "name": "US dollar",
       "direction": "bearish",
       "weight": 2,
-      "detail": "The dollar index eased 0.1% on Thursday 17 December after reaching a 21-month high, while the US 10-year Treasury yield rose about 4 basis points, Reuters reported. A strong dollar makes gold more expensive for buyers paying in other currencies, and higher yields raise the cost of holding gold.",
+      "detail": "Two Fed rate rises, the latest on 9 December, have lifted the dollar, and the euro traded around $1.076 on Monday, about 11% below its late January peak, Euronews reported. Kitco said gold continues to struggle as central banks led by the Fed keep hawkish policy stances. A strong dollar makes gold more expensive for buyers paying in other currencies.",
       "source": {
-        "title": "Reuters via MarketScreener: Gold gains as dollar softens; Fed rate concerns linger",
-        "url": "https://www.marketscreener.com/news/gold-gains-as-dollar-softens-fed-rate-concerns-linger-ce7850dcd181fe2c"
+        "title": "Euronews: ECB raises interest rates for third time in 2026 as energy shock keeps inflation high",
+        "url": "https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high"
       }
     },
     {
       "name": "Rate decisions abroad",
       "direction": "neutral",
       "weight": 1,
-      "detail": "The Bank of England held Bank Rate at 4% on 17 December in a 5 to 4 vote, with four members voting for a rise to 4.25%, after markets had priced a 73% chance of a rise, MoneyWeek reported. The committee lowered its estimate for the peak in UK inflation to around 4% by the middle of next year from 5%. The European Central Bank is widely expected to raise rates later on Thursday, Reuters reported. A hold eases the global rise in the cost of holding gold, while a rise in the euro area adds to it.",
+      "detail": "The European Central Bank raised its deposit rate by 25 basis points to 2.75% on 17 December, its third rise of 2026, effective 23 December, and said it is not pre-committing to a particular rate path. Staff expect euro area inflation to average 3.1% in 2026 and 2027. Kitco reported no significant reaction in gold to the decision. Rate rises abroad add to the global cost of holding gold, while a firmer euro can soften the dollar.",
       "source": {
-        "title": "MoneyWeek: Bank of England holds interest rates at 4%",
-        "url": "https://moneyweek.com/economy/news/live/bank-of-england-interest-rates"
+        "title": "European Central Bank: Monetary policy decisions, 17 December 2026",
+        "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
       }
     },
     {
       "name": "US economic data",
       "direction": "neutral",
       "weight": 1,
-      "detail": "US retail sales in the control group rose 0.7% in November against 0.4% expected, Trading Economics reported, which supports the case for further rate rises. The next US inflation reading, the November PCE price index, is due from the Bureau of Economic Analysis on 23 December; the October index was 3.8% higher than a year earlier.",
+      "detail": "Initial jobless claims fell 14,000 to 181,000 in the week ended 12 December against 195,000 expected, the lowest since 1969, though cyberattacks on unemployment systems in at least 17 states likely added to the fall, Reuters reported. Nonfarm payrolls fell 6,000 in November and import prices rose 0.8%, up 9.7% from a year earlier. Firm claims and import inflation support further rate rises, while falling payrolls point the other way.",
       "source": {
-        "title": "Trading Economics: Gold news, 16 and 17 December 2026",
-        "url": "https://tradingeconomics.com/commodity/gold/news/540346"
+        "title": "Reuters via Yahoo Finance: US weekly jobless claims back at more than 57-year lows",
+        "url": "https://finance.yahoo.com/economy/articles/us-weekly-jobless-claims-back-170443838.html"
       }
     },
     {
       "name": "Iran, the Strait of Hormuz and Gulf shipping",
       "direction": "bullish",
       "weight": 2,
-      "detail": "Iran's Revolutionary Guards navy said on Thursday 17 December that two tankers exploded and caught fire east of the Strait of Hormuz after striking naval mines, as part of \"a new phase of maritime traffic management and control\", and Iran's regular navy said another tanker hit a mine, Reuters reported; Reuters could not verify either report. Tehran says it will not reopen the waterway unless its demands are met, including an end to a US naval blockade. The risk of wider fighting in the Gulf usually supports demand for safe assets.",
+      "detail": "Iran hit at least eight oil tankers across the Middle East in 24 hours, the most in a single day since the US-Israeli war with Iran began in February, maritime security sources said on Thursday 17 December, Reuters reported. Iran's Revolutionary Guards navy declared a new phase of management of the strait on Wednesday, and Washington has imposed an oil blockade on Iran. The risk of wider fighting in the Gulf usually supports demand for safe assets.",
       "source": {
-        "title": "Reuters via Yahoo News: Iran says two tankers hit mines during oil transfers as part of new Hormuz management phase",
-        "url": "https://uk.news.yahoo.com/iran-says-two-tankers-hit-113359011.html"
-      }
-    },
-    {
-      "name": "Central bank gold flows",
-      "direction": "neutral",
-      "weight": 1,
-      "detail": "The Reserve Bank of Australia said on 15 December it sold 36 tonnes of gold, about half its reserves, for A$7.2 billion, to cap gold at 10% of its unhedged reserves. Assistant Governor Christopher Kent said \"Our gold sales did not reflect a view on the prevailing gold price nor its future direction.\" Central banks bought 675 tonnes in the first nine months of 2026, up 6%, Al Jazeera reported. Official buying adds to demand, while the Australian sale adds to supply.",
-      "source": {
-        "title": "Al Jazeera: Why has Australia sold half of its gold reserves?",
-        "url": "https://www.aljazeera.com/news/2026/12/16/why-has-australia-sold-half-of-its-gold-reserves"
-      }
-    },
-    {
-      "name": "Oil prices",
-      "direction": "neutral",
-      "weight": 1,
-      "detail": "Brent rose 2.1% to $88.02 a barrel and US crude 2% to $79.90 early on 17 December, about 5.5% higher over two sessions, after US crude stocks fell by 2.1 million barrels, The National reported. Higher oil can revive inflation concerns and the case for rate rises, while the supply risk supports demand for safe assets.",
-      "source": {
-        "title": "The National: Oil prices climb for a second day as tanker attacks spread across the Gulf",
-        "url": "https://www.thenationalnews.com/business/energy/2026/12/17/oil-prices-climb-for-a-second-day-as-tanker-attacks-spread-across-the-gulf"
+        "title": "Reuters via BOE Report: Iran hits at least eight oil tankers in a day, sources say",
+        "url": "https://boereport.com/2026/12/17/iran-hits-at-least-eight-oil-tankers-in-a-day-sources-say/"
       }
     }
   ],
   "news": [
     {
       "date": "2026-12-17",
-      "title": "Bank of England holds rates at 4% in a 5 to 4 vote after markets priced a 73% chance of a rise",
-      "source": "MoneyWeek",
-      "url": "https://moneyweek.com/economy/news/live/bank-of-england-interest-rates",
-      "impact": "bullish",
-      "why": "A hold where a rise was expected eases the global rise in the cost of holding gold."
+      "title": "US jobless claims fall to 181,000, the lowest since 1969, against 195,000 expected",
+      "source": "Reuters",
+      "url": "https://finance.yahoo.com/economy/articles/us-weekly-jobless-claims-back-170443838.html",
+      "impact": "bearish",
+      "why": "A firm labour market supports the case for further Fed rate rises, though cyberattacks on state systems may have distorted the figure."
     },
     {
       "date": "2026-12-17",
-      "title": "Iran says two tankers exploded after hitting mines east of the Strait of Hormuz",
+      "title": "Iran hits at least eight oil tankers in a day, the most since the war began in February",
       "source": "Reuters",
-      "url": "https://uk.news.yahoo.com/iran-says-two-tankers-hit-113359011.html",
+      "url": "https://boereport.com/2026/12/17/iran-hits-at-least-eight-oil-tankers-in-a-day-sources-say/",
       "impact": "bullish",
       "why": "Attacks on shipping in the Gulf usually raise demand for safe assets."
     },
     {
       "date": "2026-12-17",
-      "title": "Gold rises 0.6% to $3,679.89 from a two-week low as the dollar eases from a 21-month high",
-      "source": "Reuters",
-      "url": "https://www.marketscreener.com/news/gold-gains-as-dollar-softens-fed-rate-concerns-linger-ce7850dcd181fe2c",
-      "impact": "bullish",
-      "why": "A softer dollar makes gold cheaper for buyers paying in other currencies."
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Brent rises 2.1% to $88.02 as attacks on tankers spread across the Gulf",
-      "source": "The National",
-      "url": "https://www.thenationalnews.com/business/energy/2026/12/17/oil-prices-climb-for-a-second-day-as-tanker-attacks-spread-across-the-gulf",
+      "title": "European Central Bank raises its deposit rate by 25 basis points to 2.75%",
+      "source": "European Central Bank",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
       "impact": "neutral",
-      "why": "Higher oil can revive inflation concerns, while the supply risk supports safe asset demand."
+      "why": "A rise abroad adds to the global cost of holding gold, while a firmer euro can soften the dollar."
     },
     {
-      "date": "2026-12-16",
-      "title": "Iran's IRGC navy says four tankers exploded and caught fire in the Strait of Hormuz",
-      "source": "Xinhua",
-      "url": "https://english.news.cn/20261217/841dfc824d074ec18683323c7d2be3cb/c.html",
-      "impact": "bullish",
-      "why": "Attacks on shipping in the Gulf usually raise demand for safe assets."
+      "date": "2026-12-17",
+      "title": "Gold trades at $3,686.30, up 0.78%, and falls 0.36% in euro terms after the ECB decision",
+      "source": "Kitco News",
+      "url": "https://www.kitco.com/news/article/2026-12-17/gold-prices-struggling-against-euro-after-ecb-raises-interest-rates",
+      "impact": "neutral",
+      "why": "Kitco reported no significant reaction in gold to the ECB rate rise."
     },
     {
-      "date": "2026-12-16",
-      "title": "Gold falls to $3,640, its lowest since 2 December, as CME FedWatch shows 83% odds of a January Fed rise",
-      "source": "Trading Economics",
-      "url": "https://tradingeconomics.com/commodity/gold/news/540346",
+      "date": "2026-12-17",
+      "title": "US import prices rise 0.8% in November and 9.7% from a year earlier",
+      "source": "Reuters",
+      "url": "https://finance.yahoo.com/economy/articles/us-weekly-jobless-claims-back-170443838.html",
       "impact": "bearish",
-      "why": "Expected rate rises raise the cost of holding gold, which pays no interest."
+      "why": "Rising import prices add to inflation pressure and the case for higher rates."
     },
     {
       "date": "2026-12-16",
-      "title": "US retail sales control group rises 0.7% in November against 0.4% expected",
-      "source": "Trading Economics",
-      "url": "https://tradingeconomics.com/commodity/gold/news/540346",
-      "impact": "bearish",
-      "why": "Firm spending supports the case for further Fed rate rises."
-    },
-    {
-      "date": "2026-12-15",
-      "title": "Reserve Bank of Australia says it sold 36 tonnes of gold, about half its reserves, for A$7.2 billion",
+      "title": "Iran's Revolutionary Guards navy declares a new phase of control over the Strait of Hormuz",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/16/why-has-australia-sold-half-of-its-gold-reserves",
-      "impact": "bearish",
-      "why": "Official sales add to supply, though the bank said the sales did not reflect a view on the price."
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like",
+      "impact": "bullish",
+      "why": "A wider campaign against shipping raises supply risk and demand for safe assets."
     }
   ],
   "calendar": [
     {
-      "when": "2026-12-17T13:15:00Z",
-      "event": "European Central Bank monetary policy decision",
-      "country": "EU",
-      "why": "A rate rise is expected; ECB rates move the euro and the dollar, which affect the dollar price of gold.",
-      "source": "https://ecb.europa.eu/press/calendars/mgcgc"
-    },
-    {
       "when": "2026-12-18T03:00:00Z",
       "event": "Bank of Japan monetary policy decision (meeting on 17 and 18 December; announcement time not fixed, usually around 03:00 GMT)",
       "country": "JP",
-      "why": "A rise moves the yen and the dollar and adds to the global rise in the cost of holding gold.",
+      "why": "A rise moves the yen and the dollar and adds to the global cost of holding gold.",
       "source": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
     },
     {
@@ -183,11 +140,10 @@
     }
   ],
   "watch": [
-    "The European Central Bank decision at 13:15 GMT on Thursday 17 December and the Bank of Japan decision on Friday 18 December.",
-    "The dollar index after its 21-month high and the US 10-year Treasury yield.",
-    "Market odds of a Fed rate rise in January, near 83%, the November PCE price index on 23 December and the Fed minutes on 30 December.",
-    "Mine strikes and attacks on tankers in the Strait of Hormuz and across the Gulf, and Brent near $88 a barrel.",
-    "Central bank gold flows after the Reserve Bank of Australia's sale of about half its holdings."
+    "The Bank of Japan decision, expected around 03:00 GMT on Friday 18 December.",
+    "The dollar and the euro after the European Central Bank rise to 2.75%, which takes effect on 23 December.",
+    "Signals on further Fed rate rises, the November PCE price index on 23 December, where October showed 3.8% a year earlier, and the Fed minutes on 30 December.",
+    "Attacks on tankers in the Strait of Hormuz, the Gulf and the Gulf of Aden after the record eight in one day."
   ],
   "history": [
     {
@@ -369,6 +325,10 @@
     {
       "updated": "2026-12-17T12:20:00Z",
       "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-17T18:22:00Z",
+      "fundamental": -0.67
     }
   ]
 }

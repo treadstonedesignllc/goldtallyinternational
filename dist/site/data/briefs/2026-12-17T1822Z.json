@@ -1,0 +1,334 @@
+{
+  "updated": "2026-12-17T18:22:00Z",
+  "price_note": "Spot gold traded at $3,686.30 an ounce, up 0.78% on the day, around the European Central Bank decision early on Thursday afternoon GMT, 17 December, Kitco reported.",
+  "fundamental": {
+    "score": -0.67,
+    "confidence": "Medium"
+  },
+  "headline": "Gold holds near $3,686 as the ECB raises rates to 2.75% and Iran hits eight tankers in a day",
+  "summary": "Spot gold traded at $3,686.30 an ounce, up 0.78%, around the European Central Bank decision on Thursday 17 December, but fell 0.36% in euro terms, Kitco reported. The ECB raised its deposit rate to 2.75%, its third rise this year, and US jobless claims fell to 181,000, the lowest since 1969, which supports the Fed's plans for further rises in 2027. Iran hit at least eight oil tankers in a single day, the most since the war began in February, which supports demand for safe assets. Bearish weight is 5 and bullish weight 2 out of 9, a reading of -0.67 with medium confidence, down from -0.55, because the strong dollar now carries more weight and the oil and central bank gold factors were not updated in this run.",
+  "factors": [
+    {
+      "name": "US interest rates",
+      "direction": "bearish",
+      "weight": 3,
+      "detail": "The Fed raised its benchmark rate by 25 basis points to a range of 4.00% to 4.25% last week, and its new projections show at least another half a percentage point of rises in 2027, Reuters reported on 17 December. Oxford Economics said it does not expect any upcoming report to stand in the way of further rises. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
+      "source": {
+        "title": "Reuters via Yahoo Finance: US weekly jobless claims back at more than 57-year lows",
+        "url": "https://finance.yahoo.com/economy/articles/us-weekly-jobless-claims-back-170443838.html"
+      }
+    },
+    {
+      "name": "US dollar",
+      "direction": "bearish",
+      "weight": 2,
+      "detail": "Two Fed rate rises, the latest on 9 December, have lifted the dollar, and the euro traded around $1.076 on Monday, about 11% below its late January peak, Euronews reported. Kitco said gold continues to struggle as central banks led by the Fed keep hawkish policy stances. A strong dollar makes gold more expensive for buyers paying in other currencies.",
+      "source": {
+        "title": "Euronews: ECB raises interest rates for third time in 2026 as energy shock keeps inflation high",
+        "url": "https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high"
+      }
+    },
+    {
+      "name": "Rate decisions abroad",
+      "direction": "neutral",
+      "weight": 1,
+      "detail": "The European Central Bank raised its deposit rate by 25 basis points to 2.75% on 17 December, its third rise of 2026, effective 23 December, and said it is not pre-committing to a particular rate path. Staff expect euro area inflation to average 3.1% in 2026 and 2027. Kitco reported no significant reaction in gold to the decision. Rate rises abroad add to the global cost of holding gold, while a firmer euro can soften the dollar.",
+      "source": {
+        "title": "European Central Bank: Monetary policy decisions, 17 December 2026",
+        "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+      }
+    },
+    {
+      "name": "US economic data",
+      "direction": "neutral",
+      "weight": 1,
+      "detail": "Initial jobless claims fell 14,000 to 181,000 in the week ended 12 December against 195,000 expected, the lowest since 1969, though cyberattacks on unemployment systems in at least 17 states likely added to the fall, Reuters reported. Nonfarm payrolls fell 6,000 in November and import prices rose 0.8%, up 9.7% from a year earlier. Firm claims and import inflation support further rate rises, while falling payrolls point the other way.",
+      "source": {
+        "title": "Reuters via Yahoo Finance: US weekly jobless claims back at more than 57-year lows",
+        "url": "https://finance.yahoo.com/economy/articles/us-weekly-jobless-claims-back-170443838.html"
+      }
+    },
+    {
+      "name": "Iran, the Strait of Hormuz and Gulf shipping",
+      "direction": "bullish",
+      "weight": 2,
+      "detail": "Iran hit at least eight oil tankers across the Middle East in 24 hours, the most in a single day since the US-Israeli war with Iran began in February, maritime security sources said on Thursday 17 December, Reuters reported. Iran's Revolutionary Guards navy declared a new phase of management of the strait on Wednesday, and Washington has imposed an oil blockade on Iran. The risk of wider fighting in the Gulf usually supports demand for safe assets.",
+      "source": {
+        "title": "Reuters via BOE Report: Iran hits at least eight oil tankers in a day, sources say",
+        "url": "https://boereport.com/2026/12/17/iran-hits-at-least-eight-oil-tankers-in-a-day-sources-say/"
+      }
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-17",
+      "title": "US jobless claims fall to 181,000, the lowest since 1969, against 195,000 expected",
+      "source": "Reuters",
+      "url": "https://finance.yahoo.com/economy/articles/us-weekly-jobless-claims-back-170443838.html",
+      "impact": "bearish",
+      "why": "A firm labour market supports the case for further Fed rate rises, though cyberattacks on state systems may have distorted the figure."
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Iran hits at least eight oil tankers in a day, the most since the war began in February",
+      "source": "Reuters",
+      "url": "https://boereport.com/2026/12/17/iran-hits-at-least-eight-oil-tankers-in-a-day-sources-say/",
+      "impact": "bullish",
+      "why": "Attacks on shipping in the Gulf usually raise demand for safe assets."
+    },
+    {
+      "date": "2026-12-17",
+      "title": "European Central Bank raises its deposit rate by 25 basis points to 2.75%",
+      "source": "European Central Bank",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+      "impact": "neutral",
+      "why": "A rise abroad adds to the global cost of holding gold, while a firmer euro can soften the dollar."
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Gold trades at $3,686.30, up 0.78%, and falls 0.36% in euro terms after the ECB decision",
+      "source": "Kitco News",
+      "url": "https://www.kitco.com/news/article/2026-12-17/gold-prices-struggling-against-euro-after-ecb-raises-interest-rates",
+      "impact": "neutral",
+      "why": "Kitco reported no significant reaction in gold to the ECB rate rise."
+    },
+    {
+      "date": "2026-12-17",
+      "title": "US import prices rise 0.8% in November and 9.7% from a year earlier",
+      "source": "Reuters",
+      "url": "https://finance.yahoo.com/economy/articles/us-weekly-jobless-claims-back-170443838.html",
+      "impact": "bearish",
+      "why": "Rising import prices add to inflation pressure and the case for higher rates."
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Iran's Revolutionary Guards navy declares a new phase of control over the Strait of Hormuz",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like",
+      "impact": "bullish",
+      "why": "A wider campaign against shipping raises supply risk and demand for safe assets."
+    }
+  ],
+  "calendar": [
+    {
+      "when": "2026-12-18T03:00:00Z",
+      "event": "Bank of Japan monetary policy decision (meeting on 17 and 18 December; announcement time not fixed, usually around 03:00 GMT)",
+      "country": "JP",
+      "why": "A rise moves the yen and the dollar and adds to the global cost of holding gold.",
+      "source": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+    },
+    {
+      "when": "2026-12-23T13:30:00Z",
+      "event": "US Personal Income and Outlays for November, including the PCE price index",
+      "country": "US",
+      "why": "The PCE index is the Fed's preferred inflation measure and shapes the odds of further rate rises.",
+      "source": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "when": "2026-12-23T13:30:00Z",
+      "event": "US GDP third estimate for the third quarter of 2026",
+      "country": "US",
+      "why": "Growth figures affect expectations for Fed policy and the dollar.",
+      "source": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "when": "2026-12-30T19:00:00Z",
+      "event": "Minutes of the Fed meeting of 8 and 9 December",
+      "country": "US",
+      "why": "The minutes show how many officials favour further rate rises, which affect the cost of holding gold.",
+      "source": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    }
+  ],
+  "watch": [
+    "The Bank of Japan decision, expected around 03:00 GMT on Friday 18 December.",
+    "The dollar and the euro after the European Central Bank rise to 2.75%, which takes effect on 23 December.",
+    "Signals on further Fed rate rises, the November PCE price index on 23 December, where October showed 3.8% a year earlier, and the Fed minutes on 30 December.",
+    "Attacks on tankers in the Strait of Hormuz, the Gulf and the Gulf of Aden after the record eight in one day."
+  ],
+  "history": [
+    {
+      "updated": "2026-12-06T14:30:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-06T18:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-07T00:20:00Z",
+      "fundamental": 0.17
+    },
+    {
+      "updated": "2026-12-07T06:20:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-07T12:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-07T18:22:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T00:21:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T06:35:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T12:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T18:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-09T00:23:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-09T06:21:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-09T12:21:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-09T18:20:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-10T00:25:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-10T06:22:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-10T12:21:00Z",
+      "fundamental": -0.5
+    },
+    {
+      "updated": "2026-12-10T18:21:00Z",
+      "fundamental": -0.57
+    },
+    {
+      "updated": "2026-12-11T00:21:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-11T06:21:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-11T12:20:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-11T18:23:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-12T00:20:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-12T06:22:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-12T12:20:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-12T18:22:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-13T00:16:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-13T06:15:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-13T12:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-13T18:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T00:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T06:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T12:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T18:16:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T00:14:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T12:13:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T12:21:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T18:21:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-16T00:22:00Z",
+      "fundamental": -0.33
+    },
+    {
+      "updated": "2026-12-16T06:20:00Z",
+      "fundamental": -0.33
+    },
+    {
+      "updated": "2026-12-16T12:20:00Z",
+      "fundamental": -0.33
+    },
+    {
+      "updated": "2026-12-16T18:21:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-17T00:21:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-17T06:24:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-17T12:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-17T18:22:00Z",
+      "fundamental": -0.67
+    }
+  ]
+}
