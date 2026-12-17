@@ -10,6 +10,138 @@ King pattern first (CEO decision 52, task 202612141134-A13): pitches 58 to 65 an
 
 Practical pattern (CEO decision 56, task 202612150954-A13): pitches 68 to 72 are marked `[practical]` and `pattern: practical` on the title line, written to A42's rules in ops/data/social-insights.md (an object people own or buy, a belief overturned in the first 6 words, one reusable rule, jewellery or buying hashtags). Slot 4 takes the highest unused [practical] pitch. New [king] pitches 73 to 75 open with a "just to go free" line. Added 2026-12-16 by A13; every source opened that day. Channel note on each: YT = YouTube Shorts first, IG = Instagram first.
 
+Added 2026-12-17 by A13: pitches 79 to 90, every source opened that day (web fetch from search results), with a "Checked:" line of short quotes from the opened page under every pitch so A39 and builders can READY from the evidence if fetch refuses them. Untagged slots (1, 3, 6, 7): take untagged pitches first so [king] and [practical] stock stays for slots 2, 4 and 5. Famous objects with a surprising rule (A42, 16 Dec) are ranked first.
+
+### 79. The solid gold crown worn for one moment only (added 2026-12-17)
+- Format: famous object + surprising rule (Britain), channel YT.
+- Hook: Britain's solid gold crown is used for one moment per reign.
+- Learns: St Edward's Crown was made for the coronation of Charles II on 23 April 1661 by the Crown Jeweller Robert Vyner. It has a solid gold frame set with stones such as rubies, amethysts and sapphires, and weighs 2.07 kg, nearly 5 lb. It is the crown used only at the moment of crowning; it was last used to crown King Charles III in 2023.
+- Twist: It is a replacement. The medieval crown it is named after was melted down in 1649, after Charles I was executed and the monarchy abolished; when the monarchy returned, a new gold crown had to be made.
+- Sources: https://www.rct.uk/collection/31700 ; https://www.rct.uk/articles/the-crown-jewels-coronation-regalia ; https://www.hrp.org.uk/tower-of-london/history-and-stories/the-crown-jewels/
+- Checked: RCT 31700: "Commissioned for the Coronation of Charles II on 23 April 1661"; "a solid gold frame"; "it still weighs 2.07 kg - nearly 5lb"; "the crown used at the moment of coronation"; "the medieval crown which had been melted down in 1649". RCT article: "used at the moment of crowning during the coronation ceremony"; "last used for the crowning of King Charles III in 2023".
+- Visuals: a crown lowered slowly toward a cushion with a stopwatch ticking on "one moment"; a scale tipping to "2.07 kg" on "weighs"; a medieval crown melting in a crucible, then a new crown rising from the gold on "melted down".
+- Note: weight 2.07 kg is RCT (the owner of the object); HRP gives 2.23 kg in a part of its page that was only summarised: use 2.07 kg or "nearly 5 lb". No day for 2023. Keep apart from 53.json (emerald crown) and #78.
+
+### 80. The first gold record was spray-painted (added 2026-12-17)
+- Format: famous object (music), channel YT and IG.
+- Hook: The first gold record wasn't gold. It was sprayed.
+- Learns: Glenn Miller's "Chattanooga Choo Choo" sold 1.2 million copies. On 10 February 1942, during a live radio broadcast, RCA Victor presented Miller with a framed copy of the record sprayed with gold paint: Guinness lists it as the first gold disc. Official gold certification by the RIAA only began in 1958.
+- Twist: On air, the presenter said it was "in gold, solid gold". It was paint. The award every musician now wants started as a coat of gold paint on a record company's publicity.
+- Sources: https://www.guinnessworldrecords.com/world-records/first-gold-disc-music-award ; https://www.colorado.edu/coloradan/2017/12/01/origins-gold-record ; https://www.npr.org/2017/02/10/514522626/how-chattanooga-choo-choo-became-the-worlds-first-gold-record
+- Checked: Guinness: "When 10 February 1942"; "The first actual golden disc was once sprayed by R.C.A. Victor". Colorado: "a framed copy of the record sprayed with gold paint"; "In 1958, the Recording Industry Association of America (RIAA) began awarding gold records." NPR: "more than 1.2 million copies of the song had been sold"; announcer: "But it's in gold, solid gold".
+- Visuals: a black record spinning, a spray can hissing it gold on "sprayed"; a counter racing to "1,200,000" with a steam train on "1.2 million"; an old radio microphone with "SOLID GOLD?" stamped "PAINT" on "solid gold".
+- Note: say "gold paint" (Colorado) or "sprayed" (Guinness); do not call it a "publicity stunt" as a quote (not on the pages). No lyrics, no song audio, no likeness of Miller beyond a silhouette.
+
+### 81. A Nobel Prize won at the bottom of a gold mine (added 2026-12-17)
+- Format: science (USA), channel YT.
+- Hook: A Nobel Prize was won with cleaning fluid inside a gold mine.
+- Learns: From 1962 to 1994 the chemist Raymond Davis Jr. ran a detector on the 4850 Level of the Homestake gold mine in South Dakota: a 100,000-gallon tank of perchloroethylene, a dry-cleaning chemical. It sat deep underground to protect it from cosmic rays. When a neutrino from the Sun hit a chlorine atom it made an argon atom, about one every other day, and Davis fished those few atoms out.
+- Twist: He found only about one third of the neutrinos theory predicted. That gap helped show neutrinos change type on the way from the Sun, and in 2002 Davis shared the Nobel Prize in Physics.
+- Sources: https://www.bnl.gov/bnlweb/history/nobel/2002.php ; https://www.aps.org/funding-recognition/historic-sites/sanford ; https://www.nobelprize.org/prizes/physics/2002/9634-the-nobel-prize-in-physics-2002-2002-6/
+- Checked: APS: "From 1962 to 1994, Raymond Davis Jr. built and operated"; "on the 4850 Level of the Homestake Mine"; "just one third the theoretical expected flux"; "a share of the 2002 Nobel Prize in Physics". BNL: "100,000-gallon tank of perchloroethylene"; "a commonly used dry-cleaning chemical"; "deep underground to protect it from cosmic rays"; "shared the prize with Masatoshi Koshiba of Japan". Nobel: "a deserted gold mine"; "A neutrino produced an argon atom in the tank every other day."
+- Visuals: a lift dropping down a mine shaft past gold seams with "4,850 ft" on "gold mine"; a giant tank with a dry-cleaning hanger icon on "cleaning fluid"; tiny particles raining from a sun, only one in three lighting up on "one third", then a gold Nobel medal on "Nobel Prize".
+- Note: depth: APS "4850 Level"; BNL text says 4,800 feet and its caption 4,900: say "about 1.5 km" or "4,850 feet" citing APS. Do not explain neutrino oscillation beyond one line (the why is not on these pages: say "helped show"). Keep apart from #48 (Mponeng depth).
+
+### 82. The Golden Gate was named before California's gold (added 2026-12-17)
+- Format: famous place + surprising origin, channel YT.
+- Hook: The Golden Gate got its name before anyone found California's gold.
+- Learns: On 1 July 1846 the explorer John C. Frémont called the strait into San Francisco Bay "a golden gate to trade with the Orient". He named it "Chrysopylae", Golden Gate, for the same reason the harbour of Byzantium was called the Golden Horn. The name appeared in his memoir to the US Senate on 5 June 1848.
+- Twist: Gold was discovered in California two years after he named it. The "golden" was about trade with Asia; the gold rush only made the name look like a prophecy.
+- Sources: https://www.goldengate.org/bridge/history-research/statistics-data/whats-in-a-name/ ; https://www.nps.gov/places/000/7-manifest-destiny.htm
+- Checked: goldengate.org: "a golden gate to trade with the Orient"; "two years before the discovery of gold in California"; "I gave the name of "Chrysopylae" or "Golden Gate""; "the harbor of Byzantium was called Chrysoceras, or Golden Horn"; Geographical Memoir "submitted to the U.S. Senate on June 5, 1848". NPS: "John Frémont gave the Golden Gate its name in 1846."
+- Visuals: a ship's map with the strait glowing as Frémont's quill writes "Chrysopylae" on "named"; a split screen of the Golden Horn in Istanbul and San Francisco Bay on "Byzantium"; a calendar flipping 1846 to 1848 as a gold nugget appears in a river on "two years".
+- Note: the bridge (opened 1937) is not the subject; do not state its colour (not on these pages). Keep apart from 34.json (Sutter's gold rush story): one line only on the 1848 discovery.
+
+### 83. Archaeologists found half a gold mask (added 2026-12-17)
+- Format: archaeology (China), channel YT.
+- Hook: Archaeologists in China dug up half a gold mask.
+- Learns: On 5 January 2021, in pit No. 5 at Sanxingdui in Sichuan, China, archaeologists found a gold mask about 3,000 years old. Only half of it survived the dig. After restoration the half weighs about 280 grams, measures about 23 cm wide and 28 cm high, and is about 85 percent gold.
+- Twist: Experts project the complete mask weighed more than 500 grams: a gold face bigger than a human face, and the other half has not been found.
+- Sources: https://www.chinadaily.com.cn/a/202104/09/WS606ffdfda31024ad0bab4864.html ; https://www.stdaily.com/web/English/2023-12/21/content_1946619.html ; https://www.caixinglobal.com/2021-03-22/latest-haul-from-5000-year-old-site-shines-light-on-sichuans-ancient-culture-101678722.html
+- Checked: China Daily (Xinhua): "a 286-gram gold mask"; "We found the mask on Jan. 5 in the No. 5 pit."; "only half of the mask was uncovered"; "dating back about 3,000 years". Science and Technology Daily: "weighs about 280 grams"; "about 23 centimeters wide and 28 centimeters high"; "about 85 percent"; projected "more than 500 grams". Caixin: "a 280-gram fragment" of an originally "500-gram mask".
+- Visuals: a brush sweeping dirt off a gleaming half face on "half"; a dotted outline drawing the missing half on "500 grams"; a ruler and scale snapping to "28 cm" and "280 g".
+- Note: weight on discovery 286 g (Xinhua), 280 g after restoration: say "about 280 grams". "Not been found" is our reading of "only half ... uncovered": phrase as "only half has been found". Gold purity 85% (not 84%). Do not say the culture left no writing (not on the pages).
+
+### 84. [king] The king who made Rome pay in gold and pepper (added 2026-12-17) pattern: king
+- Format: history (Rome and the Goths), king pattern, channel YT.
+- Hook: Rome paid a Gothic king a fortune in gold to leave.
+- Learns: In 408 the Visigothic king Alaric besieged Rome. To make him lift the siege, the city handed over thousands of pounds of gold, tonnes of silver, 4,000 silk tunics, 3,000 dyed skins or fleeces and 3,000 pounds of pepper. To find the gold, statues had to be melted and the treasury was emptied.
+- Twist: The gold did not save Rome. Alaric came back, and on 24 August 410 the Goths entered the city and pillaged it for three days. The city that paid him was sacked anyway, and Alaric died a few months later.
+- Sources: https://www.worldhistory.org/Alaric/ ; https://www.worldhistory.org/article/1449/sack-of-rome-410-ce/ ; https://imperiumromanum.pl/en/article/sack-of-rome-by-visigoths-in-410-ce/
+- Checked: WHE Alaric: "two tons of gold, 13 tons of silver, 4,000 silk tunics, 3,000 fleeces, and 3,000 pounds of pepper"; "on August 24, 410 CE, Alaric prepared to enter the city"; "a three-day pillage began"; "died soon after in 410 CE". WHE Sack of Rome: "statues had to be melted and the treasury was completely emptied". Imperium Romanum: "5,000 pounds of gold, 30,000 pounds of silver, 4,000 silk tunics, 3,000 scarlet-dyed skins, 3,000 pounds of pepper"; "on August 24, 410, the Visigoths entered Rome".
+- Visuals: carts leaving a Roman gate piled with gold, silk and pepper sacks, items popping in one by one on "pepper"; a bronze statue sliding into a glowing furnace on "melted"; the gate swinging open again with a "410" stamp on "came back".
+- Note: the gold amount differs by source (5,000 Roman pounds; WHE Alaric "two tons"; WHE Sack article "12 tons"): say "thousands of pounds of gold", never a tonne figure. Pepper (3,000 pounds) and 4,000 silk tunics agree in all three: lead with the pepper as the picture. No burial-in-a-river legend (WHE says the grave is unknown). No violence on screen.
+
+### 85. [king] The admiral traded away with a train of gold (added 2026-12-17) pattern: king
+- Format: history (Russia, 1920), king pattern, channel YT.
+- Hook: An admiral guarded a train of gold. Then his allies handed him over.
+- Learns: In the Russian Civil War, Admiral Alexander Kolchak, the White forces' Supreme Ruler, held a train carrying a Russian gold reserve as he retreated east across Siberia under Allied protection. The French general Janin offered to take the gold train under Allied guard; Kolchak said he would sooner leave the gold to the Bolsheviks. Rebels in Irkutsk demanded Kolchak and the gold reserve, and the Czechoslovak troops needed their trains to go east.
+- Twist: On 15 January 1920 Kolchak was arrested at Irkutsk station. A US diplomatic telegram reported: "In Irkutsk Czechs have delivered both Kolchak and the gold to the Bolshevik." He was shot on 7 February 1920.
+- Sources: https://history.state.gov/historicaldocuments/frus1920v03/d602 ; https://www.rbth.com/history/334103-how-french-general-betrayed-kolchak
+- Checked: US Office of the Historian, FRUS 1920 vol. III doc. 602 (telegram, Peking, 30 January 1920): "In Irkutsk Czechs have delivered both Kolchak and the gold to the Bolshevik." RBTH: "Janin suggested to Kolchak handing over the echelon with gold under the protection of the Allies"; "I would sooner leave the gold to the Bolsheviks"; the Political Center wanted "Kolchak and Pepelyaev, as well as the gold reserve"; "Alexander Kolchak was arrested on January 15 at the Irkutsk railway station"; "were hastily shot on February 7".
+- Visuals: a steam train in snow with wagons glowing gold through the slats on "train of gold"; two hands shaking over the tracks, one wagon uncoupling on "handed him over"; a calendar page "7 Feb 1920" falling like a snowflake (no execution shown).
+- Note: neither opened page gives the gold amount: say "a train of gold", no tonnes or roubles. RBTH says the Czechoslovaks had taken part of the reserve: say "the gold" (FRUS), not "all of it". RBTH is Russian state media: use it for dates and quotes only; FRUS is the anchor. No violence on screen.
+
+### 86. [practical] Rose gold gets its pink from copper (added 2026-12-17) pattern: practical
+- Format: practical (jewellery colours), channel IG. Links to /guides/18k-vs-14k-gold/ and /guides/white-gold-vs-yellow-gold/.
+- Hook: Rose gold isn't pink gold. The pink is copper.
+- Learns: Rose gold is gold mixed with copper and sometimes a little silver. 18K rose gold is 75% gold, 22 to 25% copper and 2 to 3% silver. The shade, from pink to red, depends on how much copper is in the alloy.
+- Twist: An 18K rose ring and an 18K yellow ring hold the same 75% gold. Only the other 25% changes: more copper than silver turns it pink.
+- Rule to reuse: the karat tells you how much gold; the colour tells you what the rest is.
+- Sources: https://www.gemsociety.org/article/what-is-rose-gold/ ; https://www.perthmint.com/news/jewellery/buying-guides/how-are-the-colours-of-gold-created ; https://4cs.gia.edu/en-us/blog/yellow-gold-vs-rose-gold/
+- Checked: Gem Society: "made from mixing pure yellow gold, copper and sometimes a small amount of silver"; "18k rose gold is 75% pure gold, 22-25% copper, and 2-3% silver"; "The shade of pink or even red depends on the amount of copper content in the alloy". Perth Mint: "More copper than silver gives rose gold its beautiful colour" (from the later part of the page). GIA 4Cs: table 18K = 75% gold; "alloyed with other metals like copper and zinc".
+- Visuals: a gold ring split into a pie, 75% gold and a copper slice glowing on "copper"; a slider of copper turning a ring from pale pink to deep red on "depends"; two rings, yellow and rose, both stamped "750" on "same 75%".
+- Hashtags idea: #rosegold #18k #jewelry #jewelrytips #goldring
+- Note: keep apart from 35.json (white gold): one line at most. Gem Society is an education site; the Perth Mint is a government-owned mint (no products named on screen).
+
+### 87. [practical] Pure 24K gold is too soft for most rings (added 2026-12-17) pattern: practical
+- Format: practical (karats), channel IG. Links to /guides/22k-vs-24k-gold/.
+- Hook: The purest gold makes the worst everyday ring.
+- Learns: Pure gold is only 2 to 2.5 on the Mohs hardness scale, softer than a fingernail. A pure gold ring could easily bend and deform on your finger, so jewellers alloy gold with metals such as copper and zinc to make it harder. 22K is about 92% gold, 18K 75%, 14K 58%.
+- Twist: Lower karat is not only cheaper, it is tougher: the metals mixed in are what let a ring survive daily wear.
+- Rule to reuse: for jewellery you wear every day, the karat is a choice between more gold and more strength.
+- Sources: https://www.qcc.cuny.edu/biologicalSciences/faculty/RScal/gems/precmetal.html ; https://4cs.gia.edu/en-us/blog/yellow-gold-vs-rose-gold/ ; https://community.wvu.edu/~mahart/jewerly.html
+- Checked: CUNY Queensborough (course notes): "Hardness: 2-2.5 on Mohs scale in its pure state (softer than a fingernail)"; a pure gold ring "could easily get bent" and "deform on your finger"; "gold becomes harder when alloyed with various base metals". GIA 4Cs: "pure gold is often alloyed with other metals like copper and zinc to enhance its hardness"; table 22K = 92%, 18K = 75%, 14K = 58%. WVU: "Because of the softness of pure (24k) gold, it is usually alloyed with base metals."
+- Visuals: a fingernail pressing a dent into a pure gold bar on "softer than a fingernail"; a ring squashing into an oval on "bend"; copper and zinc atoms locking between gold atoms like bricks on "harder".
+- Hashtags idea: #24k #22k #18k #goldring #jewelrytips
+- Note: never "24K is a bad buy": the reel is about hardness for wear, not value. Many cultures wear 22K and 24K jewellery: say "everyday ring", not "jewellery". Keep apart from 15.json (why 24 is the top number).
+
+### 88. [practical] Carat weighs diamonds; karat measures gold (added 2026-12-17) pattern: practical
+- Format: practical (buying jewellery words), channel IG. Links to /guides/gold-karats-explained/.
+- Hook: Carat and karat sound the same. One is a weight.
+- Learns: A carat is a weight for gems: one carat is 0.2 grams, and the name comes from the carob seed. A karat is not a weight at all: it is how much of a gold alloy is gold, out of 24 parts, so 14 karat is 14 parts gold in 24.
+- Twist: In the UK and many other countries "carat" is used for both, as in "18ct gold", and dictionaries accept both spellings for gold. So the word alone will not tell you; the thing will: a stone means weight, a metal means purity.
+- Rule to reuse: on a ring tag, the number by the stone is its weight; the number by the gold is its purity.
+- Sources: https://www.gia.edu/gia-about/4Cs-carat ; https://www.merriam-webster.com/grammar/usage-carat-vs-karat ; https://www.dictionary.com/e/karat-vs-carat/
+- Checked: GIA: "one carat is equal to 0.2 grams"; "takes its name from the carob seed"; "Don't confuse carat with karat, as in '18K gold,' which refers to gold purity." Merriam-Webster: carat is "a unit of weight used to measure the size of a gemstone such as a diamond"; karat is the "proportion of gold in an alloy out of 24 parts"; "Both 'carat' and 'karat' to indicate fineness of gold are considered correct." Dictionary.com: "14-karat gold is made of 14 parts gold out of 24 total parts"; in the UK "the spelling carat is applied to both gems and gold".
+- Visuals: a diamond on a tiny scale reading "0.2 g" on "weight"; a gold bar cut into 24 slices with 14 lit up on "out of 24"; a ring tag "1 ct / 18K" with arrows to stone and band on "tag".
+- Hashtags idea: #carat #karat #diamond #18k #jewelrytips
+- Note: keep apart from 15.json (why 24) and 71 (fineness numbers). "Many other countries" is our phrase: only the UK is on the page, so say "in the UK, for example".
+
+### 89. [practical] Take your gold ring off before the pool (added 2026-12-17) pattern: practical
+- Format: practical (jewellery care), channel IG. Links to /guides/how-to-clean-gold-jewellery/.
+- Hook: Gold doesn't rust. So why take it off to swim?
+- Learns: The Gemological Institute of America (GIA) says chemicals can damage or discolour precious metals, that chlorine bleach can pit or damage gold alloys, and that fine jewellery should come off before a chlorinated pool or household cleaners. For cleaning, GIA's 4Cs site suggests diluted dish soap and water.
+- Twist: It's not the gold that's at risk. Pure gold doesn't tarnish, but the other metals in a gold alloy can: in a 14K ring that is the 42% that isn't gold.
+- Rule to reuse: bleach, pool and cleaning day: ring off. Wash with mild soap and water.
+- Sources: https://www.gia.edu/gia-news-research-tips-caring-jewelry ; https://4cs.gia.edu/en-us/blog/yellow-gold-vs-rose-gold/
+- Checked: GIA: "Exposure to chemicals can damage or discolor precious metals"; "Chlorine bleach, another common household solvent, can pit or damage gold alloys."; "Fine jewelry should be removed before diving into a chlorinated swimming pool"; "before using household cleaners". GIA 4Cs: "while pure gold doesn't tarnish, the alloys within gold jewelry can tarnish"; "Regularly clean your yellow gold jewelry with diluted dishsoap and water."; table 14K = 58% gold.
+- Visuals: a ring diving toward pool water, Tally catching it mid-air on "pool"; a bleach bottle with a ring showing small pits on "pit or damage"; a ring as a 14K pie, the 42% slice flickering on "the other metals".
+- Hashtags idea: #jewelrycare #goldring #jewelrytips #jewelry #gold
+- Note: GIA's damage claim is for chlorine bleach; for pools it only says to remove jewellery first: do not say "pool water dissolves gold". Keep apart from 11.json (why gold never rusts): one line only. 42% is 100 minus GIA's 58% for 14K.
+
+### 90. [practical] A troy ounce is heavier; a troy pound is lighter (added 2026-12-17) pattern: practical
+- Format: practical (buying coins and bars), channel IG and YT. Links to /guides/troy-ounce-vs-ounce/.
+- Hook: An ounce of gold weighs more than an ounce of sugar.
+- Learns: Gold is priced in troy ounces, not the everyday ounce. A troy ounce is about 31.1 grams; the everyday (avoirdupois) ounce is about 28.35 grams. The name is believed to come from Troyes, a market city in France.
+- Twist: Yet a troy pound is lighter than an everyday pound: it has only 12 troy ounces (373.24 grams), while an everyday pound has 16 ounces (16 x 28.35 g, about 453.6 grams).
+- Rule to reuse: when a coin says "1 oz", think 31.1 grams.
+- Sources: https://www.stonex.com/en/business/financial-glossary/troy-ounce/ ; https://www.perthmint.com/news/investor/investor-knowledge/troy-ounce-vs-ounce-whats-the-difference/ ; https://dwee.nebraska.gov/state-energy-information/energy-statistics/miscellaneous/conversion-factors/o-conversionequivalency-factors
+- Checked: StoneX glossary: "a troy ounce is equivalent to 31.103 grams"; "a standard ounce weighs slightly less at 28.35 grams"; "Consists of 12 troy ounces or 373.24 grams"; "One avoirdupois pound contains 16 ounces"; "The price of gold is usually quoted in U.S. dollars per troy ounce"; "believed to come from the city of Troyes in France". Perth Mint: "the troy ounce weighs 31.1034768 grams"; "slightly less, at 28.349523125 grams"; "12 troy ounces in one troy pound" (from the later part of the page). Nebraska energy office table: troy ounce x 31.10 = grams; avoirdupois ounce x 28.349 52 = grams.
+- Visuals: a balance with a gold coin on one side and a sugar packet on the other, the coin side dipping on "heavier"; two stacks of ounce blocks, 12 gold and 16 grey, the grey pound dropping lower on "lighter"; a coin stamped "1 OZ" flipping to "31.1 g" on "think 31.1".
+- Hashtags idea: #troyounce #goldcoin #goldbar #bullion #gold
+- Note: StoneX is a bullion dealer and the Perth Mint sells coins: name neither on screen. 453.6 g is our arithmetic from the sourced 28.35 g. Rhyme of the twist is the second hook (around 15 to 20 s).
+
 ### 68. [practical] "Gold filled" has more gold than "gold plated" (added 2026-12-16) pattern: practical USED 2026-12-16 slot 4 (56.json)
 - Format: practical (jewellery labels), channel IG.
 - Hook: "Gold plated" and "gold filled" are not the same thing.
@@ -39,6 +171,7 @@ Practical pattern (CEO decision 56, task 202612150954-A13): pitches 68 to 72 are
 - Twist: Some fake gold bars are made of tungsten, which is almost as heavy as gold and also ignores magnets. So a magnet can catch some fakes, but passing the test does not prove anything.
 - Rule to reuse: a magnet can say "fake", never "real"; for proof use a hallmark, an assay office or a proper test.
 - Sources: https://van.physics.illinois.edu/ask/listing/17267 ; https://www.gold-traders.co.uk/gold-information/is-gold-magnetic/ ; https://www.bullionbypost.co.uk/index/gold/is-gold-magnetic/
+- Checked (2026-12-17): Illinois Physics Van 378: "If it is attracted, then it certainly is not pure gold."; "However, if it's not attracted, that doesn't show that it is gold."; "the gold magnetizes so little even in a strong field". Physics Van 17267: "Pure gold is indeed weakly diamagnetic." Physics Van 20019: "slightly repelled by magnetic fields". Add https://van.physics.illinois.edu/ask/listing/378 as the anchor source. Dealer pages and the tungsten line were not re-opened: keep tungsten as one hedged line ("some fakes") or drop it.
 - Visuals: a horseshoe magnet sliding toward a gold chain that does not move on "pushes it away"; the magnet snapping onto a painted iron bar on "not pure gold"; a gold bar cracking open to show grey tungsten inside on "tungsten".
 - Hashtags idea: #realgold #fakegold #goldtest #jewelry #goldbar
 - Note: two sources are dealers (commercial interest); the Illinois physics answer is the anchor for "diamagnetic". Name no dealer on screen. Hallmarks link back to 32.json, do not repeat its story.
@@ -50,6 +183,7 @@ Practical pattern (CEO decision 56, task 202612150954-A13): pitches 68 to 72 are
 - Twist: The number is a minimum, not an average: gov.uk says 375 means the alloy "must have at least" 375 parts gold per 1,000.
 - Rule to reuse: move the decimal point one place left and you have the gold percentage (750 = 75.0%).
 - Sources: https://www.gov.uk/government/publications/hallmarking-guidance-notes/hallmarking-is-the-law-guidance-summary ; https://www.theassayoffice.co.uk/our-services/hallmarking/gold-assay-and-hallmarking/
+- Checked (2026-12-17): gov.uk summary: "recorded in parts per thousand"; "the fineness mark of 9 carat gold is 375"; "the alloy must have at least 375 parts gold per 1,000"; minimum weight "gold 1 gram". Only 375 is on the gov.uk page: 585, 750, 916, 990 and 999 rest on the Assay Office table opened 16 Dec (not re-opened today, fetch refused).
 - Visuals: a magnifier sliding inside a ring band until "750" fills the screen on "750"; the number turning into a pie chart 75% gold on "percentage"; a row of stamps 375, 585, 750, 916, 999 lighting up one by one.
 - Hashtags idea: #hallmark #18k #916gold #jewelry #goldring
 - Note: keep apart from 35.json (karat math via white gold), 15.json (why 24 karat) and 32.json (where "hallmark" comes from): this one is reading the stamp. The Birmingham page wrongly mentions palladium in one step; use only its gold table.
@@ -61,6 +195,7 @@ Practical pattern (CEO decision 56, task 202612150954-A13): pitches 68 to 72 are
 - Twist: Shoppers can check it themselves: the free BIS CARE app has a "Verify HUID" option that shows the article's purity, type, the jeweller and the hallmarking centre.
 - Rule to reuse: before you pay, type the HUID into BIS CARE and see if the details match the piece.
 - Sources: https://pib.gov.in/PressReleasePage.aspx?PRID=2198764 ; https://www.bis.gov.in/hallmarking-overview/consumer-protection/
+- Checked (2026-12-17): PIB 4 Dec 2025: "in a phased manner beginning 23 June 2021"; "made mandatory in 373 districts currently"; "each article assigned a unique six-digit HUID"; "Over 56 crore jewellery pieces have been hallmarked so far"; "with 7.81 crore pieces hallmarked in 2025-26 alone"; "by entering the HUID on the BIS CARE mobile app" (silver context); "The app displays key details such as:" purity, type, jeweller, hallmarking centre. Say "phased in from June 2021" and "as of December 2025".
 - Visuals: a laser beam etching "AB12CD"-style characters on a bangle on "six-character ID"; a phone screen with a verify box and a green tick on "app"; a map of India with dots lighting up on "districts".
 - Hashtags idea: #hallmark #huid #goldjewellery #india #jewelry
 - Note: the PIB list of what the app shows is written for silver HUID; say "the app shows details such as purity and the jeweller". Use a made-up code on screen (never a real one). Do not state a date for HUID becoming the only valid mark (not confirmed). India only, not Bangladesh.
@@ -71,6 +206,7 @@ Practical pattern (CEO decision 56, task 202612150954-A13): pitches 68 to 72 are
 - Learns: In August 1071 the Byzantine emperor Romanos IV Diogenes was defeated and captured by the Seljuk sultan Alp Arslan at Manzikert, in today's Turkey. The sultan treated him well and set terms: a one-off 1.5 million gold coins, then 360,000 gold coins a year, plus land and a marriage alliance. Romanos was released with his men.
 - Twist: He paid with more than gold. Back home a rival family had already declared him deposed; he was blinded and died of his wounds on 4 August 1072. The enemy let him go; his own side did not.
 - Sources: https://www.worldhistory.org/article/1189/battle-of-manzikert/ ; https://www.worldhistory.org/Romanos_IV_Diogenes ; https://www.thelatinlibrary.com/imperialism/notes/manzikert.html
+- Checked (2026-12-17): WHE battle article: "a one-off payment of 1.5 million gold coins"; "a hefty annual tribute of 360,000 gold coins"; "in ancient Armenia in August 1071 CE"; "Arslan released Romanos"; "he was deposed and blinded". WHE Romanos IV: "Romanos was captured by Alp Arslan."; "he was released along with his men"; "The Doukai lost no time in declaring Romanos deposed."; "he died from his wounds on August 4, 1072 CE." All three figures A09 asked for are confirmed. Latin Library page not re-opened (fetch refused).
 - Visuals: a fallen crown in the dust and a tent with a sultan's banner on "captured"; a counter racing to "1,500,000" over a river of gold coins on "1.5 million"; palace doors closing in his face with a "DEPOSED" stamp on "rival family" (no blinding shown).
 - Note: the gold figures are only in the WHE battle article (citing the sources it names); say "about" or "the terms were". Battle date 25 or 26 August: say "August 1071". No violence on screen.
 
@@ -80,6 +216,7 @@ Practical pattern (CEO decision 56, task 202612150954-A13): pitches 68 to 72 are
 - Learns: In 1250, during the Seventh Crusade, King Louis IX of France was captured in Egypt after Mansurah. Just to go free he agreed to hand back the city of Damietta and pay a ransom for his army: 400,000 livres (WHE). The money was weighed out on scales, 10,000 livres at a time.
 - Twist: His knight Joinville, who was there, wrote that his men had cheated the Egyptians by one weighing, 10,000 livres. When Louis heard, he was angry and ordered the full sum paid, because it was in his agreement.
 - Sources: https://sourcebooks.web.fordham.edu/basis/joinville.asp ; https://medievalist.globalfolio.net/eng/j/joinville-memoirs-of-sent-lois/index0114.php ; https://www.worldhistory.org/Seventh_Crusade/
+- Checked (2026-12-17): Medievalist (Joinville) 0113: "each weighing was to the amount of 10,000 livres"; the 200,000 livres paid was for the "ransom of the count de Poitiers" (the king's brother) before release. 0114: "the Saracens had miscounted one scale weight, which was worth ten thousand livres"; "The king was greatly enraged at this"; ordered them "to pay the Saracens these ten thousand livres" "should they in fact not have been paid". Fordham (Wedgwood): "a million gold besants (which were worth five hundred thousand pounds)"; "that Damietta was to be restored to the Sultan". CORRECTION to the twist: the Egyptians miscounted in the French favour; his men kept quiet; Louis ordered the missing 10,000 paid. Say "miscounted", not "cheated". 1250 is not on the opened pages: say "during the crusade in Egypt".
 - Visuals: a big balance scale on a riverbank with coin sacks thudding on "weighed"; one sack quietly slipped away behind a back on "cheated"; Louis pointing back at the scale as the sack returns on "pay it over".
 - Note: ransom figures differ (WHE 400,000 livres; History of War 800,000; Joinville's first offer a million besants worth 500,000 pounds): say "hundreds of thousands of livres". The opened sources do not say what metal the ransom was paid in: say "ransom" and "weighed out", never "gold bars"; the gold link is weak, so rank it after 73. In the Medievalist translation the shortfall is from the 200,000 livres paid before release.
 
@@ -89,6 +226,7 @@ Practical pattern (CEO decision 56, task 202612150954-A13): pitches 68 to 72 are
 - Learns: King Croesus of Lydia, so rich that "as rich as Croesus" is still said, sent Delphi 117 half-bricks of gold (four of refined gold of two and a half talents each, the rest pale gold of two talents) and a lion of refined gold weighing ten talents (Herodotus 1.50). He asked whether to attack Persia. The oracle answered that if he did, he would destroy a great empire.
 - Twist: He attacked, and the great empire destroyed was his own: Cyrus of Persia took Lydia, about 2,500 years ago.
 - Sources: https://cts.perseids.org/read/greekLit/tlg0016/tlg001/perseus-eng2/1.49.1-1.51.4 ; https://cts.perseids.org/read/greekLit/tlg0016/tlg001/perseus-eng2/1.91.2-1.92.2 ; https://www.worldhistory.org/Croesus/ ; https://livius.org/articles/person/croesus
+- Checked (2026-12-17): Herodotus 1.50, Perseids (Godley): "There were a hundred and seventeen of these."; "Four of them were of refined gold, each weighing two talents and a half"; "the rest were of gold with silver alloy, each of two talents' weight"; "a lion made of refined gold, weighing ten talents". LacusCurtius (Loeb, 1.53): "he would destroy a great empire" "if he should send an army against the Persians". Both say "ingots", not "half-bricks": say "117 gold ingots" and "gold mixed with silver", not "pale gold". Add https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/1B*.html.
 - Visuals: carts of gold bricks stacking into a pyramid at a temple, "117" counting up on "bricks"; a gold lion lowered on top on "lion"; the words "A GREAT EMPIRE WILL FALL" cracking, then Lydia's map crumbling on "his own".
 - Note: the brick counts and weights are Herodotus's account; say "the historian Herodotus says". Date: WHE late 547 BCE, Livius uncertain, #52 says 546: say "about 2,500 years ago". Keep apart from #52 (Croesus's coins): this is the oracle deal. Weaker "go free" stakes than 73 and 74: rank after them.
 
@@ -137,7 +275,7 @@ Practical pattern (CEO decision 56, task 202612150954-A13): pitches 68 to 72 are
 - Visuals: a stone cell with a scroll unrolling, "½ TON OF GOLD" in the promise on "promise"; ships crossing to a jungle river, an empty mine cart rolling back on "no gold"; a calendar page "29 OCT 1618" falling on "beheaded" (no axe shown).
 - Note: release year differs (1616 RMG and Live Science, 1617 Folger warrant and History Hit): use the Folger warrant date or say "in 1617". Tower term differs (12, 13 or 14 years): say "more than a decade". Keep away from 23.json's El Dorado payoff: this is the deal and its price, not the city legend.
 
-### 60. [king] The conquistador who told his men to take the gold (added 2026-12-15) pattern: king DRAFTED reels/drafts/2026-12-16-cortes-take-the-gold.json
+### 60. [king] The conquistador who told his men to take the gold (added 2026-12-15) pattern: king DRAFTED reels/drafts/2026-12-16-cortes-take-the-gold.json USED 2026-12-16 slot 2 (54.json)
 - Format: history (Mexico), king pattern.
 - Hook: Cortés told his men to grab the gold. It sank them.
 - Learns: On the night of 30 June 1520, Hernán Cortés and the Spanish fled the Aztec capital Tenochtitlan in the rain, across causeways whose bridges had been raised. Bernal Díaz, who was there, wrote that Cortés said over 700,000 pesos in gold could not be carried to safety and offered it to any soldier who wanted it, and many loaded themselves with it.
@@ -146,7 +284,7 @@ Practical pattern (CEO decision 56, task 202612150954-A13): pitches 68 to 72 are
 - Visuals: a night causeway in rain with a gap where a bridge should be on "bridges"; soldiers' packs bulging with gold sinking into dark water on "weighed down"; one figure holding up a few small green stones on "green stones".
 - Note: the death toll differs (PBS "more than 600", some estimates over 1,000): say "hundreds". Several thousand Tlaxcalan allies were also lost (PBS). The Spanish name for the night is "Noche Triste"; do not cheer either side, no blood or bodies on screen.
 
-### 61. [king] The king who lost his treasure to the tide (added 2026-12-15) pattern: king DRAFTED reels/drafts/2026-12-16-king-john-lost-treasure.json
+### 61. [king] The king who lost his treasure to the tide (added 2026-12-15) pattern: king DRAFTED reels/drafts/2026-12-16-king-john-lost-treasure.json USED 2026-12-16 slot 5 (57.json)
 - Format: lost treasure (England), king pattern.
 - Hook: A king's treasure vanished into the mud, and nobody has found it.
 - Learns: In October 1216 King John of England's baggage train crossed the Wash, a marshy estuary on England's east coast. The chronicler Roger of Wendover wrote that the ground opened among the waves and swallowed his wagons, carts and packhorses with their treasures. The treasure may have included a crown that had belonged to his grandmother, Empress Matilda.
@@ -161,6 +299,7 @@ Practical pattern (CEO decision 56, task 202612150954-A13): pitches 68 to 72 are
 - Learns: Marcus Licinius Crassus was perhaps the richest man in Roman history (Plutarch put his fortune at 7,100 talents) and one of the three most powerful men in the Republic. In 53 BCE he crossed the Euphrates to attack the Parthian Empire, was defeated near Carrhae, and was killed during a meeting to negotiate.
 - Twist: The historian Cassius Dio wrote that, "as some say", the Parthians poured molten gold into his mouth to mock his greed. Historians think it is most likely a Roman anecdote: a story told because it fit the man.
 - Sources: https://www.worldhistory.org/Marcus_Licinius_Crassus/ ; https://penelope.uchicago.edu/~grout/encyclopaedia_Romana/miscellanea/trivia/crassus.html ; https://historyhit.com/marcus-crassus
+- Checked (2026-12-17): WHE: "perhaps the richest man in Roman history"; "According to Plutarch, Crassus accumulated the vast sum of 7,100 talents."; "Crassus himself was defeated near Carrhae."; "According to legend, Crassus was captured alive". Encyclopaedia Romana: "In 53 BC, Crassus bridged the Euphrates"; "killed when he was enticed to parlay with Surenas"; "And the Parthians, as some say, poured molten gold into his mouth in mockery" (Dio XL.27). History Hit not re-opened.
 - Visuals: a Roman counting house with towers of coins growing on "richest"; an army crossing a river on "Euphrates"; a ladle of glowing gold tipping toward a marble bust (never a person) on "molten gold", then a "LEGEND?" stamp.
 - Note: the payoff is the lesson about the legend, so Tally says "one story says" and "most likely". No gore: show a statue or bust, never a face in pain.
 
@@ -170,6 +309,7 @@ Practical pattern (CEO decision 56, task 202612150954-A13): pitches 68 to 72 are
 - Learns: From 7 to 24 June 1520, near Guînes by Calais, Henry VIII of England and Francis I of France met at what became the Field of the Cloth of Gold. About 12,000 people attended. Henry's temporary palace was built in England and shipped over in sections, painted canvas made to look like stone, with windows of real glass and a fountain of wine. The French giant tent stood 120 feet tall and was covered in gold.
 - Twist: The friendship did not last. By 1522 Henry had allied with Charles V against Francis, and a three-year war followed.
 - Sources: https://blog.nationalarchives.gov.uk/the-field-of-the-cloth-of-gold-1520/ ; https://www.rct.uk/collection/405794 ; https://royalmint.com/stories/commemorate/the-field-of-cloth-of-gold
+- Checked (2026-12-17): Royal Collection 405794: "took place between 7 to 24 June 1520"; "canvas painted to look like a solid structure"; "the windows of real glass"; "Two fountains in front of the palace provided wine and beer". National Archives: "As many as 12,000 people dined over the two weeks"; "it was built in sections in England and shipped to its destination."; "Henry's firm alliance with Charles V against Francis" with Charles in London "May-July 1522". Royal Mint: "a giant tent standing at 120-feet tall and covered in gold"; "Approximately 12,000 people attended the meeting." Note: the National Archives says the walls were brick to about eight feet, then timber: say "much of it painted canvas", not "all canvas".
 - Visuals: a green valley filling with golden tents on "town of gold"; a fake stone palace with a painter's brush revealing canvas on "painted"; two crowns clinking, then cracking apart on "did not last".
 - Note: the wrestling story is hedged (National Archives: only a French commentator noted it): leave it out or say "a French writer claimed". HRP page not used (text not verifiable).
 
@@ -179,6 +319,7 @@ Practical pattern (CEO decision 56, task 202612150954-A13): pitches 68 to 72 are
 - Learns: In April 1945, two US military policemen near Merkers, Germany, stopped two French displaced women, and what they said led US Third Army officers to a salt mine. At the bottom of a shaft 2,100 feet deep they found 8,198 bars of gold, 711 bags of American 20 dollar gold coins and hundreds more bags of gold coins: the Reichsbank cashier said it was the entire reserve of the Reichsbank in Berlin. The mine also held about 400 tons of art.
 - Twist: On 12 April 1945, Generals Eisenhower, Bradley and Patton went down the mine themselves to see it.
 - Sources: https://www.archives.gov/publications/prologue/1999/spring/nazi-gold-merkers-mine-treasure.html ; https://text-message.blogs.archives.gov/2014/01/27/the-monuments-men-and-the-recovery-of-the-art-in-the-merkers-salt-mine-april-1945 ; https://www.docsteach.org/documents/document/capture-of-germanys-gold
+- Checked (2026-12-17): Prologue (National Archives, first part of the page read word for word): "Just before noon on April 4, the village of Merkers fell"; "two military policemen ... saw two women approaching"; "the women stated that they were French displaced persons"; "twenty-one hundred feet beneath the surface"; "there were 8,198 bars of gold bullion"; "711 bags of American twenty-dollar gold pieces"; "constituted the entire reserve of the Reichsbank in Berlin". NOT confirmed today: the 400 tons of art and the 12 April visit by Eisenhower, Bradley and Patton (only in the part the tool summarised). Builders: drop the generals twist or re-open the page first; a safe twist is that the gold sat 2,100 feet down in a potash mine ("Kaiseroda potassium mine").
 - Visuals: a jeep stopping two walkers on a country road on "two women"; a lift dropping down a shaft with a depth counter racing to 2,100 ft on "bottom"; rows of gold bars stretching into the dark with "8,198" counting up on "gold bars".
 - Note: use only figures from the verbatim Prologue text (8,198 bars, 711 bags, 2,100 feet); leave out dollar values and Patton's joke (only in an unverified part). Serious tone: much of this was looted; no swastikas on screen.
 
@@ -188,6 +329,7 @@ Practical pattern (CEO decision 56, task 202612150954-A13): pitches 68 to 72 are
 - Learns: In 1699 Captain William Kidd, accused of piracy, left a box of gold and bundles of goods with John Gardiner on Gardiners Island, New York, before giving himself up to Lord Bellomont, the governor who had backed his voyage. The hidden treasure was meant as a bargaining chip for a pardon. Bellomont's inventory of 25 July 1699 listed over 200 bars of silver, a diamond ring and 67 rubies.
 - Twist: Bellomont refused the deal, seized the treasure, and it was dug up as evidence against him. Kidd was hanged at Wapping, London, on 23 May 1701, and the rope snapped on the first try.
 - Sources: https://www.amdigital.co.uk/about/blog/item/captain-kidds-lost-treasure ; https://www.history.com/articles/captain-kidd-treasure ; https://www.bu.edu/sequitur/2024/01/11/a-piece-of-the-gold-blanket-gardiners-island-captain-william-kidd-and-the-gifting-of-family-history/ ; https://www.atlasobscura.com/articles/2657
+- Checked (2026-12-17): AM Digital: "a bargaining chip to help negotiate his pardon and release"; "over 200 bars of silver"; "a diamond ring and 67 rubies" (also History.com); "In July 1699 Kidd found himself locked up in Boston Gaol"; "the gallows on the shore of the River Thames at Wapping"; "on the first attempt the rope snapped". History.com: "Bellomont ordered the treasure to be seized."; "On May 23, 1701, Captain William Kidd met his fate"; "The rope broke on the first attempt". BU Sequitur: Gardiner kept "a box of gold". The burial year is 1699 in AM Digital (inventory) but BU dates the Gardiner meeting 1701: say "before his arrest".
 - Visuals: a rowboat landing on an island at dusk, a chest lowered into sand on "buried"; a governor's desk with a quill crossing out "PARDON" on "refused"; a snapping rope shown only as a frayed end (no hanging) on "snapped".
 - Note: no source gives a gold weight; say "a box of gold". The BU essay dates the Gardiner visit 1701, the others 1699: use 1699. Ranked last of the king pitches (the gold amount is not something you can picture).
 
@@ -298,7 +440,7 @@ Practical pattern (CEO decision 56, task 202612150954-A13): pitches 68 to 72 are
 - Visuals: a world map where one small region lights up and a pie chart fills a third; tents morphing into a skyline on "Johannesburg".
 - Note: use "30 to 40%" (SRK); sources range from 22% to 50% depending on the base.
 
-### 13. The world's biggest coin weighs a tonne (added 2026-12-11) DRAFTED reels/drafts/2026-12-15-worlds-biggest-coin.json
+### 13. The world's biggest coin weighs a tonne (added 2026-12-11) DRAFTED reels/drafts/2026-12-15-worlds-biggest-coin.json USED 2026-12-15 slot 1 (46.json)
 - Hook: The world's biggest coin weighs more than a tonne.
 - Learns: The Perth Mint's Australian Kangaroo coin, cast in 2011, weighs 1,012 kg of 99.99% gold, measures 80 cm across and 13 cm thick (Guinness).
 - Twist: It is real legal tender, with a face value of AUD 1 million printed on a coin nobody could ever lift into a till.
@@ -514,6 +656,7 @@ Practical pattern (CEO decision 56, task 202612150954-A13): pitches 68 to 72 are
 - Learns: The 1933 Double Eagle was a 20 dollar US gold coin, struck but never issued: in 1933 President Roosevelt took the US off the gold standard and an executive order stopped banks paying out gold. In 1934 the Mint ordered every coin melted; two went to the Smithsonian. A few slipped out, and the government recovered and destroyed all but one.
 - Twist: The survivor left the US in 1944 with an export licence, possibly for King Farouk of Egypt's collection, then was seized in 1996 at New York's Waldorf-Astoria when a dealer tried to sell it to Secret Service agents posing as buyers. After a five-year case it became the only one a private person may legally own, and in 2021 it sold for 18.9 million dollars, a record for a coin.
 - Sources: https://www.usmint.gov/news/press-releases/20020207-the-united-states-government-to-sell-the-famed-1933-double-eagle-the-most-valuable-gold-coin-in-the-world ; https://www.smithsonianmag.com/smart-news/1933-double-eagle-sells-189-million-sets-world-record-most-valuable-coin-180977965/
+- Checked (2026-12-17): US Mint 2002 release: "without ever being issued"; "as a result of Executive Order 6260"; "were ordered destroyed" (say destroyed, not melted); "seeking a license to export the coin to Egypt"; "It has been suggested, in sworn depositions" (the Farouk link: say "possibly"); "attempted to sell it to Secret Service agents who were posing as coin collectors"; "the only 1933 Double Eagle now or ever authorized for private ownership". Not re-opened today: "two to the Smithsonian" and the 2021 sale figure (Smithsonian page refused).
 - Visuals: a press stamping shiny coins that slide into a furnace on "melted"; one coin rolling away through a gap on "escaped"; a suitcase opening in a hotel room with sunglassed agents on "seized".
 - Note: the sale figure is a past auction result; no comment on value today or later. The Mint calls the Farouk link "possible": say "possibly". Do not give a count of escaped coins (later court cases changed it).
 
@@ -634,7 +777,7 @@ Practical pattern (CEO decision 56, task 202612150954-A13): pitches 68 to 72 are
 - Visuals: a river sparkling with pale gold-silver grains on "electrum"; one lump splitting into a gold and a silver coin on "separate"; a lion head and a bull head stamping onto a coin face to face on "lion".
 - Note: LBMA says "first minted gold coin", OpenLearn says Croesus is "credited with" the first gold and silver coins: say "credited with". Coin weight 10.72 g (LBMA) if needed. Keep apart from 15.json (carat and Constantine's solidus) and 14.json.
 
-### 53. Spacecraft "gold foil" is mostly not gold (added 2026-12-14)
+### 53. Spacecraft "gold foil" is mostly not gold (added 2026-12-14) USED 2026-12-15 slot 6 (51.json)
 - Format: myth buster (space).
 - Hook: That shiny gold foil on spacecraft usually is not gold.
 - Learns: Many spacecraft, from the Apollo lunar module to the Cassini probe to Saturn, are wrapped in what looks like gold foil. NASA says Cassini's blankets were up to 24 layers of materials such as aluminized Kapton, Mylar and Dacron, and the Smithsonian describes the lunar module's skin as a "gold-colored, aluminized plastic film". The blankets keep the craft from cooking in sunlight or freezing in shadow, and stop tiny meteoroids.
