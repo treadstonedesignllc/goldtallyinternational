@@ -4,15 +4,15 @@ _m21 = f'<div class="markets" data-markets="SAR,AED,EGP,KWD" data-k2="21" data-b
 _r21 = [[f"{_w} g", f"{_w * 0.875:.3f} g", money(melt(_w, 21)), money(melt(_w, 21, "SAR"), "SAR"), money(melt(_w, 21, "AED"), "AED")] for _w in (1, 5, 10, 20, 50, 100)]
 _cmp = [[f"{_k}K", f"{_p * 100:g}%", money(g(_k)), f"{_p / 0.875 * 100:.1f}%"] for _k, _p in ((24, 1.0), (22, 0.9167), (21, 0.875), (18, 0.75))]
 
-guide("21k-gold-explained", "21K Gold: 87.5% Purity, 875 Hallmark and Price Today", "21K gold",
-      "21K gold is 87.5% pure and stamped 875. See the live 21K price per gram in riyals, dirhams and pounds, how to check the mark, and what your piece is worth.",
+guide("21k-gold-explained", "What Is 21K Gold? 87.5% Pure, 875 Stamp and Markings", "21K gold",
+      "21K gold is 87.5% pure and stamped 875 or 21K. How it compares with 22K and 18K, where it is the legal standard, how to read the mark and what it is worth.",
       "karat", 7, EX + f'''
-<p><strong>21K gold is 87.5% pure gold.</strong> It is made of 21 parts gold and 3 parts other metals, and it is hallmarked 875. It is the everyday jewellery karat in Saudi Arabia and Egypt and is widely sold across the Gulf. Its price per gram is the pure gold price multiplied by 0.875, so 10 grams of 21K hold 8.75 grams of pure gold.</p>
+<p><strong>21K gold is 87.5% pure gold.</strong> Also written 21 carat or 21ct, it is made of 21 parts gold and 3 parts other metals, and it is hallmarked 875. It is the everyday jewellery karat in Saudi Arabia and Egypt and is widely sold across the Gulf. Its price per gram is the pure gold price multiplied by 0.875, so 10 grams of 21K hold 8.75 grams of pure gold.</p>
 
 <h2>What 21 karat means</h2>
 <p>Karats count gold in parts of 24. 21 out of 24 is 0.875, which is why 21K gold is stamped 875: 875 parts of pure gold in every 1,000. The other 12.5% is usually copper and silver. Copper gives a slightly warmer colour and makes the metal harder.</p>
 {tbl(["Karat", "Pure gold", "Price per gram (example)", "Gold compared with 21K"], _cmp, "21K compared with other karats")}
-<p>A gram of 22K contains about 4.8% more gold than a gram of 21K, and a gram of 18K about 14% less. That difference carries straight through to the price. For the full scale from 24K to 9K, see <a href="/guides/gold-karats-explained/">gold karats explained</a>.</p>
+<p>A gram of 22K contains about 4.8% more gold than a gram of 21K, and a gram of 18K about 14% less. That difference carries straight through to the price. 22K is the karat stamped 916, not 21K (see <a href="/guides/what-is-916-gold/">what 916 gold means</a>). For the full scale from 24K to 9K, see <a href="/guides/gold-karats-explained/">gold karats explained</a>.</p>
 
 <h2>Where 21K is the standard</h2>
 <ul>
@@ -53,6 +53,7 @@ guide("21k-gold-explained", "21K Gold: 87.5% Purity, 875 Hallmark and Price Toda
 <p>Keep the original invoice. In Saudi Arabia the sales invoice must state the weight, the type and description of the gold, the weight of any stones, and the labour price per gram (Article 10 of the Implementing Regulation), which is the record a later buyer will ask to see.</p>''',
       faqs=[("What is the price of 21K gold per gram today?", "One gram of 21K gold is worth 0.875 times the price of one gram of pure gold. The cards on this page show that 21K value live in Saudi riyals, UAE dirhams, Egyptian pounds and Kuwaiti dinars. Jewellers add making charges and VAT when they sell."),
             ("Is 21K gold real gold?", "Yes. 21K gold contains 87.5% pure gold. It is hallmarked 875."),
+            ("Is 21K gold 916?", "No. 916 is the mark for 22K gold, which is 91.6% pure. 21K gold is 87.5% pure and is marked 875 or 21K. A 21K piece stamped 916 is mismarked and should be tested."),
             ("What is the difference between 21K and 22K gold?", "22K is 91.67% gold and 21K is 87.5%. 22K costs about 4.8% more per gram and is slightly softer."),
             ("Why is 21K called Saudi gold?", "21K is the main jewellery karat in Saudi Arabia, so jewellery bought there and taken abroad, for example to the Philippines, is often called Saudi gold."),
             ("How do I calculate the price of 21K gold per gram?", "Multiply the price of pure 24K gold per gram by 0.875.")],
@@ -61,4 +62,4 @@ guide("21k-gold-explained", "21K Gold: 87.5% Purity, 875 Hallmark and Price Toda
       sources=[("Saudi Arabia, Implementing Regulation of the Law of Precious Metals and Gemstones, Ministerial Decision 74 of 2025 (Article 3: 21 karat at 875; Articles 4 and 10)", "https://qanoniah.com/en/File/R3BwpVm2vnpwrAP71AgM0bXra-Implementing-Regulation-of-the-Law-of-Precious-Metals-and-Gemstones"),
                ("UAE Federal Law No. 11 of 2015 on trade in and stamping of precious stones and metals (Article 2: 21 karat at 875; Article 7: hallmark contents)", "https://uaelegislation.gov.ae/en/legislations/1055/download"),
                ("Khaleej Times, 18 September 2026: Dubai gold rates per gram for 24K, 22K, 21K, 18K and 14K", "https://www.khaleejtimes.com/business/gold-prices-hold-steady-in-dubai-as-21k-trades-at-dh400-per-gram")],
-      date="2026-12-06", updated="2026-12-12")
+      date="2026-12-06", updated="2026-12-17")
