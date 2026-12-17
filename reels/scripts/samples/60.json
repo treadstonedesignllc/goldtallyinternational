@@ -1,1 +1,98 @@
-{}
+{
+ "id": "sample-60",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "music": "hype",
+ "title": "The solid gold crown worn for one moment",
+ "lesson": "St Edward's Crown, the crown used at the moment of coronation in Britain, has a solid gold frame and weighs 2.07 kg (nearly 5 lb); the monarch leaves Westminster Abbey in the lighter Imperial State Crown. Because of its weight it was carried, not worn, in the coronation procession for over 200 years, and until the early 20th century its stones were hired and returned; they were set for good in 1911. It was made for Charles II in 1661 to replace the medieval crown, thought to date back to Edward the Confessor, that was melted down in 1649 after Charles I was executed. It was last used to crown King Charles III in 2023.",
+ "surprise": "Britain's crowning crown is worn for just one moment per reign, and it is a 1661 replacement for a medieval crown that was melted down.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "museum",
+   "camera": "punch",
+   "prop": {"type": "edwardcrown", "pos": "right"},
+   "title": "This gold crown is worn for one moment.",
+   "highlight": ["one", "moment."],
+   "characters": [{"who": "tally", "pos": "center", "expr": "surprised", "pose": "point"}],
+   "sfx": [{"at": "crown", "s": "whoosh"}, {"at": "one", "s": "impact"}, {"at": "reign.", "s": "pop"}],
+   "say": "This solid gold crown is worn for just one moment in a whole reign."
+  },
+  {
+   "type": "story",
+   "setting": "museum",
+   "prop": {"type": "edwardcrown", "pos": "right"},
+   "characters": [{"who": "tally", "pos": "center", "expr": "thinking", "pose": "shrug", "emote": "question"}],
+   "bubble": {"who": "tally"},
+   "sfx": [{"at": "moment?", "s": "pop"}, {"at": "straight", "s": "whoosh2"}],
+   "say": "One moment? So why does such a famous crown come straight back off?"
+  },
+  {
+   "type": "edward",
+   "mode": "moment",
+   "title": "The crowning crown",
+   "with": {"who": "tally", "expr": "happy", "pose": "explain"},
+   "sfx": [{"at": "Edward's", "s": "ding"}, {"at": "moment", "s": "impact"}, {"at": "swaps", "s": "whoosh"}, {"at": "lighter", "s": "pop"}],
+   "say": "It's St Edward's Crown, used only at the moment of crowning. Right after, the monarch swaps to a lighter crown."
+  },
+  {
+   "type": "edward",
+   "mode": "weight",
+   "title": "Why so short?",
+   "with": {"who": "tally", "expr": "surprised", "pose": "point"},
+   "sfx": [{"at": "frame,", "s": "ding"}, {"at": "weighs", "s": "riser"}, {"at": "2.07", "s": "impact"}, {"at": "Nearly", "s": "coin"}],
+   "say": "Why? It has a solid gold frame, and it weighs 2.07 kilos. Nearly five pounds!"
+  },
+  {
+   "type": "edward",
+   "mode": "carried",
+   "title": "Too heavy to wear",
+   "with": {"who": "tally", "expr": "thinking", "pose": "explain"},
+   "sfx": [{"at": "200", "s": "whoosh"}, {"at": "carried", "s": "pop"}, {"at": "hired,", "s": "impact"}, {"at": "back.", "s": "whoosh2"}],
+   "say": "For over 200 years, it was carried in the procession, not worn. And until 1911, even its jewels were hired, then handed back."
+  },
+  {
+   "type": "edward",
+   "mode": "melt",
+   "title": "The twist",
+   "riser": true,
+   "with": {"who": "tally", "expr": "surprised", "pose": "shrug"},
+   "sfx": [{"at": "twist.", "s": "impact"}, {"at": "original.", "s": "pop"}, {"at": "Confessor,", "s": "ding"}, {"at": "melted", "s": "whoosh"}, {"at": "1649,", "s": "impact"}],
+   "say": "But here's the twist. It's not the original. The medieval crown, said to go back to Edward the Confessor, was melted down in 1649, after Charles the First was executed."
+  },
+  {
+   "type": "edward",
+   "mode": "remake",
+   "title": "When the monarchy returned",
+   "with": {"who": "tally", "expr": "happy", "pose": "cheer"},
+   "sfx": [{"at": "returned,", "s": "whoosh2"}, {"at": "new", "s": "riser"}, {"at": "1661.", "s": "coin"}],
+   "say": "When the monarchy returned, a new gold crown was made for Charles the Second, in 1661."
+  },
+  {
+   "type": "edward",
+   "mode": "last",
+   "title": "Still in use",
+   "with": {"who": "tally", "expr": "confident", "pose": "point"},
+   "sfx": [{"at": "2023,", "s": "impact"}, {"at": "King", "s": "ding"}],
+   "say": "It was last used in 2023, to crown King Charles the Third."
+  },
+  {
+   "type": "end",
+   "line": "A gold crown for one moment",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {"who": "tally", "expr": "happy", "pose": "wave"},
+   "sfx": [{"at": "replacement,", "s": "pop"}, {"at": "golden.", "s": "coin"}],
+   "say": "So this famous crown is a replacement, worn for one moment a reign. I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Britain's solid gold coronation crown is worn for one moment per reign.\n\nSt Edward's Crown is the crown used at the moment of crowning. It has a solid gold frame and weighs 2.07 kg, nearly 5 lb, so right after the crowning the monarch changes into the lighter Imperial State Crown to leave Westminster Abbey. For over 200 years it was carried in the coronation procession instead of worn, and until the early 20th century its stones were hired for each coronation and then returned. They were set for good in 1911.\n\nThe twist: it is a replacement. The medieval crown, thought to go back to Edward the Confessor, was melted down in 1649 after Charles I was executed. A new crown was made for the coronation of Charles II in 1661, and it was last used to crown King Charles III in 2023.\n\nFollow for a new gold story every day.",
+ "hashtags": ["#gold", "#crown", "#history", "#crownjewels", "#didyouknow", "#goldfacts"],
+ "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-st-edwards-crown",
+ "sources": [
+  "Royal Collection Trust, St Edward's Crown, RCIN 31700 (opened by the builder 2026-12-17): 'Commissioned for the Coronation of Charles II on 23 April 1661 from the Crown Jeweller, Robert Vyner'; 'The Crown is composed of a solid gold frame'; 'it still weighs 2.07 kg - nearly 5lb'; 'St Edward's Crown is the crown used at the moment of coronation'; 'Because of its weight St Edward's Crown was not worn but carried in the coronation procession for over 200 years'; 'Until the early 20th century the stones adorning the crown were hired for the occasion of the coronation and then returned'; 'It was only in 1911, for the Coronation of George V, that the Crown was permanently set'; a replacement for 'the medieval crown which had been melted down in 1649', 'thought to date back to the 11th century royal saint, Edward the Confessor'. https://www.rct.uk/collection/31700",
+  "Royal Collection Trust, The Crown Jewels: Coronation Regalia (opened 2026-12-17): 'the medieval crown melted down in 1649, after the execution of Charles I'; 'St Edward's Crown was last used for the crowning of King Charles III in 2023'; 'The Imperial State Crown is worn by the monarch to leave Westminster Abbey after the coronation ceremony.' https://www.rct.uk/collection/stories/the-crown-jewels-coronation-regalia",
+  "World History Encyclopedia, British Crown Jewels (opened 2026-12-17): used 'only at the moment of actually crowning the monarch'; 'It is then usually replaced by another lighter crown such as the Imperial State Crown'. https://www.worldhistory.org/British_Crown_Jewels/",
+  "Coronation Roll (UK government), St Edward's Crown (opened 2026-12-17): 'a solid gold frame'; 'after the previous crown was melted down following the Civil War in 1649'. https://www.coronationroll.gov.uk/further_info/st-edwards-crown"
+ ],
+ "notes": "Built from backlog pitch 79 (slot 1, 2026-12-17). Weight 2.07 kg is the Royal Collection figure (WHE says 2.3 kg, HRP 2.23 kg; owner's figure used). 'Lighter crown' follows WHE and RCT (Imperial State Crown to leave the Abbey). 'Said to go back to' follows RCT 'thought to date back to'. 'Until 1911 ... hired' combines RCT 'until the early 20th century' hired and returned with 'only in 1911 ... permanently set'. New scene type edward (moment, weight, carried, melt, remake, last) and prop edwardcrown."
+}

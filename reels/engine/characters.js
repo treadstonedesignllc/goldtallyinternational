@@ -460,6 +460,50 @@ function andesCrownSvg(id) {
   return andesArchesSvg(id) + andesGemsSvg(id, "arch") + andesTopSvg(id) + andesGemsSvg(id, "top") + andesBandSvg(id) + andesGemsSvg(id, "band");
 }
 
+/* St Edward's Crown (60.json): a generic drawing of a solid gold crown with a purple cap, an ermine band, crosses and fleurs on the rim,
+   two dipping arches, a monde and a cross. Base centre at 0,0; about 250 wide, the cross tip at about y -330. */
+function edGrads(id) {
+  return hatGrad(id) +
+    '<linearGradient id="' + id + 'p" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8A4AB8"/><stop offset=".6" stop-color="#5A2482"/><stop offset="1" stop-color="#3A1258"/></linearGradient>' +
+    '<linearGradient id="' + id + 'o" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E8C878"/><stop offset=".5" stop-color="#B8903C"/><stop offset="1" stop-color="#6E5018"/></linearGradient>';
+}
+// gem spots on the band and the arches: [x, y, r, colour]
+function edGemSpots() {
+  const c = ["#D8263C", "#3E7FE0", "#2FBF7F", "#9B5BD8", "#F2B33A"];
+  const g = [[-88, -49, 12, c[0]], [-44, -49, 10, c[1]], [0, -49, 14, c[3]], [44, -49, 10, c[2]], [88, -49, 12, c[0]]];
+  [[-1, 0], [1, 1]].forEach(([s, o]) => { for (let k = 1; k <= 3; k++) { const u = k / 4, x0 = s * 104, cx = s * 128, ex = s * 8; const x = (1 - u) * (1 - u) * x0 + 2 * (1 - u) * u * cx + u * u * ex, y = (1 - u) * (1 - u) * -78 + 2 * (1 - u) * u * -278 + u * u * -226; g.push([x, y, 8, c[(k + o) % 5]]); } });
+  return g;
+}
+function edGem(x, y, r, col, dia) {
+  if (dia) return '<path d="M' + x + ' ' + (y - r) + ' L' + (x + r) + ' ' + y + ' L' + x + ' ' + (y + r) + ' L' + (x - r) + ' ' + y + 'Z" fill="#F4FAFF" stroke="#7A8FA8" stroke-width="2.5"/><path d="M' + (x - r * .4) + ' ' + (y - r * .2) + ' L' + x + ' ' + (y - r * .6) + '" stroke="#FFFFFF" stroke-width="2"/>';
+  return '<ellipse cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" rx="' + r + '" ry="' + (r * 1.15).toFixed(1) + '" fill="' + col + '" stroke="#4A2E08" stroke-width="3"/><ellipse cx="' + (x - r * .3).toFixed(1) + '" cy="' + (y - r * .4).toFixed(1) + '" rx="' + (r * .3).toFixed(1) + '" ry="' + (r * .22).toFixed(1) + '" fill="#FFFFFF" opacity=".7"/>';
+}
+function edGemsSvg(dia) { return edGemSpots().map(([x, y, r, c]) => edGem(x, y, r, c, dia)).join(""); }
+function edCross(id, x, y, s) { return '<path d="M' + x + ' ' + (y - s) + ' L' + (x + s * .3) + ' ' + (y - s * .3) + ' L' + (x + s) + ' ' + y + ' L' + (x + s * .3) + ' ' + (y + s * .3) + ' L' + x + ' ' + (y + s) + ' L' + (x - s * .3) + ' ' + (y + s * .3) + ' L' + (x - s) + ' ' + y + ' L' + (x - s * .3) + ' ' + (y - s * .3) + 'Z" fill="url(#' + id + ')" stroke="#7A5210" stroke-width="3"/>'; }
+function edFleur(id, x, y, s) { return '<path d="M' + x + ' ' + (y + s) + ' Q' + (x - s * .2) + ' ' + y + ' ' + x + ' ' + (y - s) + ' Q' + (x + s * .2) + ' ' + y + ' ' + x + ' ' + (y + s) + 'Z M' + x + ' ' + (y + s) + ' Q' + (x - s * 1.1) + ' ' + (y + s * .1) + ' ' + (x - s * .8) + ' ' + (y - s * .5) + ' Q' + (x - s * .3) + ' ' + y + ' ' + x + ' ' + (y + s) + 'Z M' + x + ' ' + (y + s) + ' Q' + (x + s * 1.1) + ' ' + (y + s * .1) + ' ' + (x + s * .8) + ' ' + (y - s * .5) + ' Q' + (x + s * .3) + ' ' + y + ' ' + x + ' ' + (y + s) + 'Z" fill="url(#' + id + ')" stroke="#7A5210" stroke-width="3"/>'; }
+// the crown without stones (stones are added by edGemsSvg so scenes can move them)
+function edCrownBodySvg(id) {
+  const arch = (s) => { const d = 'M' + (s * 104) + ' -78 Q' + (s * 128) + ' -278 ' + (s * 8) + ' -226'; return '<path d="' + d + '" stroke="#7A5210" stroke-width="26" fill="none" stroke-linecap="round"/><path d="' + d + '" stroke="url(#' + id + ')" stroke-width="18" fill="none" stroke-linecap="round"/><path d="' + d + '" stroke="#FFF6D2" stroke-width="4" fill="none" opacity=".55"/>'; };
+  let b = '<path d="M-110 -70 Q-120 -246 0 -232 Q120 -246 110 -70Z" fill="url(#' + id + 'p)" stroke="#2A0A40" stroke-width="5"/>' +
+    '<path d="M-70 -110 Q-80 -190 -20 -206" stroke="#B88AE0" stroke-width="10" fill="none" opacity=".45" stroke-linecap="round"/>' +
+    arch(-1) + arch(1) +
+    '<circle cx="0" cy="-252" r="24" fill="url(#' + id + ')" stroke="#7A5210" stroke-width="5"/><path d="M-24 -252 L24 -252 M0 -276 L0 -228" stroke="#7A5210" stroke-width="4"/>' + edCross(id, 0, -300, 26) +
+    edCross(id, -96, -94, 20) + edFleur(id, -48, -92, 18) + edCross(id, 0, -96, 22) + edFleur(id, 48, -92, 18) + edCross(id, 96, -94, 20) +
+    '<rect x="-122" y="-72" width="244" height="46" rx="8" fill="url(#' + id + ')" stroke="#7A5210" stroke-width="5"/><path d="M-114 -64 L114 -64" stroke="#FFF6D2" stroke-width="4" opacity=".6"/>' +
+    [-66, -22, 22, 66].map(x => '<circle cx="' + x + '" cy="-49" r="5" fill="#FFF8E8" stroke="#8A7A5A" stroke-width="2"/>').join("") +
+    '<rect x="-128" y="-30" width="256" height="40" rx="18" fill="#FBF8F0" stroke="#B8AE98" stroke-width="4"/>';
+  for (let k = 0; k < 10; k++) { const x = -108 + k * 24; b += '<path d="M' + x + ' ' + (-18 + (k % 2) * 10) + ' q4 6 0 12 q-4 -6 0 -12Z" fill="#1B120C"/>'; }
+  return b;
+}
+function edCrownSvg(id, dia) { return edCrownBodySvg(id) + edGemsSvg(dia); }
+// an older, simpler open crown (the medieval one), base centre 0,0
+function edOldCrownSvg(id) {
+  return '<path d="M-118 0 L-118 -70 L-96 -70 L-84 -128 L-60 -70 L-24 -70 L0 -146 L24 -70 L60 -70 L84 -128 L96 -70 L118 -70 L118 0Z" fill="url(#' + id + 'o)" stroke="#5A3A0A" stroke-width="6" stroke-linejoin="round"/>' +
+    '<rect x="-124" y="-44" width="248" height="44" rx="6" fill="url(#' + id + 'o)" stroke="#5A3A0A" stroke-width="5"/>' +
+    [[-80, "#A81E2E"], [-26, "#2E5EA8"], [26, "#1E8A5A"], [80, "#A81E2E"]].map(([x, c]) => '<rect x="' + (x - 9) + '" y="-32" width="18" height="20" rx="4" fill="' + c + '" stroke="#3A2408" stroke-width="3"/>').join("") +
+    [[-84, -132], [0, -150], [84, -132]].map(([x, y]) => '<circle cx="' + x + '" cy="' + y + '" r="9" fill="#F2E2B0" stroke="#5A3A0A" stroke-width="3"/>').join("");
+}
+
 /* Golden Rock, Kyaiktiyo (55.json): a gilded granite boulder on a tiny contact point, a small pagoda on top.
    Contact point at 0,0; the boulder rises to about y -280 (about 340 wide), the pagoda to about y -525. */
 function goldRockGrads(id) {
@@ -592,6 +636,7 @@ function prop(type, label) {
     denture: `<defs><linearGradient id="pdg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".45" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><linearGradient id="pdt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFBEE"/><stop offset="1" stop-color="#E2CF9C"/></linearGradient></defs><path d="M80 130 L180 130 L176 270 Q170 320 130 324 Q90 320 84 270Z" fill="url(#pdt)" stroke="#8C7A5A" stroke-width="8"/><path d="M220 130 L320 130 L316 270 Q310 320 270 324 Q230 320 224 270Z" fill="url(#pdt)" stroke="#8C7A5A" stroke-width="8"/><path d="M104 150 Q98 220 110 280 M244 150 Q238 220 250 280" stroke="#FFFFFF" stroke-width="12" fill="none" stroke-linecap="round" opacity=".8"/><rect x="40" y="150" width="320" height="56" rx="22" fill="url(#pdg)" stroke="#8A5E12" stroke-width="9"/><path d="M64 170 L336 170" stroke="#FFF7D6" stroke-width="8" stroke-linecap="round" opacity=".7"/><circle cx="130" cy="178" r="12" fill="#FFF0B8" stroke="#8A5E12" stroke-width="5"/><circle cx="270" cy="178" r="12" fill="#FFF0B8" stroke="#8A5E12" stroke-width="5"/>`,
     pommel: `<defs><linearGradient id="ppm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".45" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><linearGradient id="ppg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF6A6A"/><stop offset=".5" stop-color="#C21E2E"/><stop offset="1" stop-color="#6E0E18"/></linearGradient></defs><path d="M60 290 Q70 110 200 80 Q330 110 340 290Z" fill="url(#ppm)" stroke="#8A5E12" stroke-width="9"/><path d="M110 270 L150 150 L200 270Z M200 270 L250 150 L290 270Z" fill="url(#ppg)" stroke="#8A5E12" stroke-width="5"/><circle cx="200" cy="130" r="20" fill="url(#ppg)" stroke="#8A5E12" stroke-width="4"/><rect x="50" y="288" width="300" height="34" rx="14" fill="url(#ppm)" stroke="#8A5E12" stroke-width="7"/><path d="M120 110 Q160 90 190 92" stroke="#FFF7D6" stroke-width="10" fill="none" stroke-linecap="round" opacity=".7"/>`,
     foldcrown: `<defs>${hatGrad("pbc")}<radialGradient id="pbcg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".55"/><stop offset="1" stop-color="#FFC93A" stop-opacity="0"/></radialGradient></defs><circle cx="200" cy="220" r="190" fill="url(#pbcg)"/><g transform="translate(200 280) scale(.66)">${bactCrownSvg("pbc")}</g>`,
+    edwardcrown: `<defs>${edGrads("pec")}<radialGradient id="pecg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".5"/><stop offset="1" stop-color="#FFC93A" stop-opacity="0"/></radialGradient></defs><circle cx="200" cy="200" r="190" fill="url(#pecg)"/><g transform="translate(200 330) scale(.92)">${edCrownSvg("pec")}</g>`,
     andescrown: `<defs>${andesGrads("pac")}<radialGradient id="pacg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#7FF0B0" stop-opacity=".45"/><stop offset=".6" stop-color="#FFE27A" stop-opacity=".25"/><stop offset="1" stop-color="#FFC93A" stop-opacity="0"/></radialGradient></defs><circle cx="200" cy="210" r="190" fill="url(#pacg)"/><g transform="translate(200 262) scale(.66)">${andesCrownSvg("pac")}</g>`,
     probe: `<g transform="translate(200 205) scale(.78)">${probeSvg("ppb")}</g>`,
     torch: `<defs><linearGradient id="ptg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><linearGradient id="ptgr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2F7A68"/><stop offset=".45" stop-color="#6CC2A6"/><stop offset="1" stop-color="#245E50"/></linearGradient><radialGradient id="ptgl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".7"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs><circle cx="200" cy="120" r="150" fill="url(#ptgl)"/>` +
