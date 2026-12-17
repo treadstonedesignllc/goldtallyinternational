@@ -72,7 +72,7 @@ Added 2026-12-17 by A13: pitches 79 to 90, every source opened that day (web fet
 - Visuals: carts leaving a Roman gate piled with gold, silk and pepper sacks, items popping in one by one on "pepper"; a bronze statue sliding into a glowing furnace on "melted"; the gate swinging open again with a "410" stamp on "came back".
 - Note: the gold amount differs by source (5,000 Roman pounds; WHE Alaric "two tons"; WHE Sack article "12 tons"): say "thousands of pounds of gold", never a tonne figure. Pepper (3,000 pounds) and 4,000 silk tunics agree in all three: lead with the pepper as the picture. No burial-in-a-river legend (WHE says the grave is unknown). No violence on screen.
 
-### 85. [king] The admiral traded away with a train of gold (added 2026-12-17) pattern: king
+### 85. [king] The admiral traded away with a train of gold (added 2026-12-17) pattern: king DRAFTED reels/drafts/2026-12-18-admiral-gold-train.json
 - Format: history (Russia, 1920), king pattern, channel YT.
 - Hook: An admiral guarded a train of gold. Then his allies handed him over.
 - Learns: In the Russian Civil War, Admiral Alexander Kolchak, the White forces' Supreme Ruler, held a train carrying a Russian gold reserve as he retreated east across Siberia under Allied protection. The French general Janin offered to take the gold train under Allied guard; Kolchak said he would sooner leave the gold to the Bolsheviks. Rebels in Irkutsk demanded Kolchak and the gold reserve, and the Czechoslovak troops needed their trains to go east.

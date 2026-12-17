@@ -1,0 +1,293 @@
+{
+ "id": "draft-2026-12-18-admiral-gold-train",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "king",
+ "music": "rise",
+ "title": "The admiral who would not trust his allies with his gold",
+ "lesson": "In the Russian Civil War, Admiral Alexander Kolchak, who had taken the post of Supreme Ruler of Russia on 18 November 1918, travelled east across Siberia in trains that carried a gold reserve. The French general Maurice Janin offered to move the gold train under Allied protection; Kolchak refused, saying he would sooner leave the gold to the Bolsheviks than hand it over to the Allies. He rode on in a carriage decorated with English, French, American, Japanese and Czechoslovak flags, a sign of their protection. In Irkutsk the new government demanded Kolchak and the gold reserve and threatened not to let the Czechoslovak trains go east. Kolchak was arrested at Irkutsk station on 15 January 1920, a US telegram reported that the Czechs had delivered both Kolchak and the gold to the Bolsheviks, and he was shot on 7 February 1920.",
+ "surprise": "He refused to trust his allies with the gold, and in the end they handed over both him and the gold.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "railroad",
+   "camera": "punch",
+   "title": "An admiral's gold train. His own allies handed him over.",
+   "highlight": [
+    "gold",
+    "allies"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "admiral",
+     "s": "whoosh"
+    },
+    {
+     "at": "gold.",
+     "s": "coin"
+    },
+    {
+     "at": "over.",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "Hook: a steam train in falling snow on the railroad setting, its wagons glowing gold through the slats; on 'gold' the glow flares and the camera punches in; on 'handed him over' a wagon uncouples with a clank. Tally at pos right, pointing. No soldiers fighting.",
+   "say": "An admiral guarded a train of gold. Then his own allies handed him over."
+  },
+  {
+   "type": "story",
+   "setting": "railroad",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "who",
+     "s": "pop"
+    },
+    {
+     "at": "go?",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "So who was he, and where did the gold go?"
+  },
+  {
+   "type": "statement",
+   "kicker": "Russian Civil War, Siberia",
+   "text": "The Supreme Ruler and a gold reserve.",
+   "highlight": [
+    "gold"
+   ],
+   "source": "RBTH, How a French general betrayed the Supreme Ruler of Russia",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "Kolchak,",
+     "s": "pop"
+    },
+    {
+     "at": "Siberia,",
+     "s": "whoosh"
+    },
+    {
+     "at": "reserve.",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "New visual: a long map strip of Siberia with a small train crawling right (east) on 'Siberia'; on 'gold reserve' the train's wagons light up gold one by one. A plain admiral's cap icon on 'Admiral'; no portrait of Kolchak beyond a silhouette.",
+   "say": "He's Admiral Alexander Kolchak, the Supreme Ruler of Russia. His trains are crossing Siberia, carrying a gold reserve."
+  },
+  {
+   "type": "statement",
+   "kicker": "The offer",
+   "text": "Let the Allies guard the gold.",
+   "highlight": [
+    "Allies"
+   ],
+   "source": "RBTH, How a French general betrayed the Supreme Ruler of Russia",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "But",
+     "s": "whoosh2"
+    },
+    {
+     "at": "French",
+     "s": "pop"
+    },
+    {
+     "at": "train.",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "Second hook (about 15 to 18 s): a French general's kepi icon slides in and a hand reaches toward the gold wagon on 'offer'; a shield with several flag stripes hovers over the wagon on 'guard'.",
+   "say": "But a French general, Janin, makes an offer: let the Allies guard the gold train."
+  },
+  {
+   "type": "statement",
+   "kicker": "Kolchak's answer",
+   "text": "\"I would sooner leave the gold to the Bolsheviks.\"",
+   "highlight": [
+    "Bolsheviks."
+   ],
+   "source": "RBTH, quoting Kolchak",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "sfx": [
+    {
+     "at": "says:",
+     "s": "pop"
+    },
+    {
+     "at": "Bolsheviks",
+     "s": "impact"
+    },
+    {
+     "at": "Allies.",
+     "s": "whoosh"
+    }
+   ],
+   "visual_note": "The shield from scene 4 cracks and falls away from the wagon on 'Bolsheviks'. Quote on screen is verbatim from RBTH; keep the quotation marks.",
+   "say": "Kolchak says: I'd sooner leave the gold to the Bolsheviks than hand it over to the Allies."
+  },
+  {
+   "type": "statement",
+   "kicker": "Five flags",
+   "text": "\"These allies will sell me.\"",
+   "highlight": [
+    "sell"
+   ],
+   "source": "RBTH: carriage with English, French, American, Japanese and Czechoslovak flags",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "five",
+     "s": "pop"
+    },
+    {
+     "at": "protection.",
+     "s": "ding"
+    },
+    {
+     "at": "me.",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "New visual: one railway carriage; on 'five Allied flags' five small flags pop onto its roof one by one (plain colour blocks are fine, no national emblems needed); on 'sell me' the carriage door shuts and the flags flutter. No figure needed besides Tally.",
+   "say": "So he rides on in a carriage flying five Allied flags, a promise of protection. As he boards, he says: these allies will sell me."
+  },
+  {
+   "type": "statement",
+   "kicker": "The twist",
+   "text": "Irkutsk station, 15 January 1920.",
+   "highlight": [
+    "1920."
+   ],
+   "riser": true,
+   "source": "RBTH, How a French general betrayed the Supreme Ruler of Russia",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "whoosh2"
+    },
+    {
+     "at": "gold,",
+     "s": "coin"
+    },
+    {
+     "at": "arrested.",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "New visual: a station sign 'IRKUTSK' with two sets of trains on the tracks; on 'Kolchak and the gold' a carriage and a gold wagon are both outlined in red; on 'stay put' a barrier drops in front of the eastbound trains; on 'arrested' the five flags drop off the carriage roof. No guns, no violence.",
+   "say": "Here's the twist. In Irkutsk, the new government demands Kolchak and the gold, or the Czechoslovak trains stay put. On 15 January 1920, he's arrested."
+  },
+  {
+   "type": "statement",
+   "kicker": "US telegram, 30 January 1920",
+   "text": "\"Czechs have delivered both Kolchak and the gold.\"",
+   "highlight": [
+    "both"
+   ],
+   "source": "US Office of the Historian, FRUS 1920 vol. III, doc. 602",
+   "with": {
+    "who": "tally",
+    "expr": "sad",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "telegram",
+     "s": "pop"
+    },
+    {
+     "at": "both",
+     "s": "impact"
+    },
+    {
+     "at": "executed.",
+     "s": "pop"
+    }
+   ],
+   "visual_note": "New visual: a paper telegram strip types itself out on 'telegram', the word 'both' stamped in gold; on 'executed' a calendar page '7 Feb 1920' falls like a snowflake. The execution is said, never shown.",
+   "say": "A US telegram put it in one line: the Czechs delivered both Kolchak and the gold. Weeks later, he was executed."
+  },
+  {
+   "type": "end",
+   "line": "He wouldn't trust his allies with the gold. They handed over both.",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "gold.",
+     "s": "coin"
+    },
+    {
+     "at": "both.",
+     "s": "impact"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "He wouldn't trust his allies with the gold. They handed over both. I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "An admiral guarded a train of gold. Then his own allies handed him over.\n\nIn the Russian Civil War, Admiral Alexander Kolchak, Supreme Ruler of Russia, crossed Siberia in trains carrying a gold reserve. When the French general Janin offered to put the gold train under Allied protection, Kolchak refused: he would sooner leave the gold to the Bolsheviks than hand it over to the Allies.\n\nIn Irkutsk the new government demanded Kolchak and the gold. He was arrested at the station on 15 January 1920, and a US telegram reported that the Czechs had delivered both Kolchak and the gold. He was executed on 7 February 1920.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#history",
+  "#russianhistory",
+  "#kolchak",
+  "#siberia"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=youtube&utm_medium=social&utm_campaign=tally-admiral-gold-train",
+ "sources": [
+  "US Office of the Historian, FRUS 1920 vol. III, doc. 602, telegram from the Charge in China (Tenney), Peking, 30 January 1920, forwarding Harris (opened by A36 2026-12-17): \"In Irkutsk Czechs have delivered both Kolchak and the gold to the Bolshevik.\" https://history.state.gov/historicaldocuments/frus1920v03/d602",
+  "RBTH, Boris Egorov, How a French general betrayed the Supreme Ruler of Russia, 16 Aug 2021 (opened by A36 2026-12-17): Supreme Ruler from 18 November 1918; trains carrying a gold reserve; Janin suggested handing over the echelon with gold under Allied protection; \"I would sooner leave the gold to the Bolsheviks than hand it over to the Allies\"; carriage with English, French, American, Japanese and Czechoslovak flags; \"These allies will sell me\"; the Political Center demanded Kolchak and the gold reserve and threatened not to let the Czechoslovak echelons go east; arrested 15 January at Irkutsk station; shot 7 February. https://www.rbth.com/history/334103-how-french-general-betrayed-kolchak"
+ ],
+ "notes": "Draft by A36, 2026-12-17 (16:07 Dhaka run), from backlog pitch 85 ([king]). Both sources opened this run via search then web fetch (A09 tip): FRUS doc. 602 and RBTH 334103, quotes in sources. No gold amount on either page: the voice says only 'a gold reserve' and 'the gold', never tonnes or roubles. RBTH says the Czechoslovaks kept part of the reserve: the reel quotes FRUS ('both Kolchak and the gold') and never says 'all of it'. Voice says 'executed' (RBTH: 'shot'); no violence on screen. RBTH is Russian state media: used for dates and quotes only, FRUS is the anchor for the handover. 'Heading/crossing Siberia' and 'retreat east' follow RBTH (trains stopped at Nizhneudinsk, Janin offering transport to Vladivostok). FRUS says 'to the Bolshevik' (singular, verbatim); the on-screen quote stops at 'the gold.' Second hook at scene 4 ('But a French general...'). Hook title 10 words, hook voice 14 words. No guest character: Kolchak and Janin appear only as icons or silhouettes. Closest engine scenes: manzikert (61.json) and alaric (64.json) for map, wagons and stamps; railroad setting exists."
+}
