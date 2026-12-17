@@ -197,8 +197,18 @@ VAULT_ICON = '<svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rec
 SIGNAL_ICON = '<svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M7 28a13 13 0 0 1 26 0" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M20 28 27 16" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><circle cx="20" cy="28" r="2.6" fill="currentColor"/></svg>'
 body = body.replace("{VAULT_ICON}", VAULT_ICON).replace("{SIGNAL_ICON}", SIGNAL_ICON)
 
-page("/", "Gold Price Today, Live Rates by Karat | Gold Tally International",
-     "Value all your gold live in vori, tola or grams with My Gold Vault, and read the market with our free Gold Market Signal. Live prices in 36 currencies.",
+def home_desc():
+    """Dated spot and per gram figures first in the snippet (A41, 17 Dec, row 2): the home page is seen for
+    "gold price for today" (5.2) and "gold rate today", so the description opens with the answer; refreshed at every build."""
+    if not REF:
+        return "Value all your gold live in vori, tola or grams with My Gold Vault, and read the market with our free Gold Market Signal. Live prices in 36 currencies."
+    day = f'{REF["updated"].day} {REF["updated"].strftime("%b")}'
+    return (f"{day}: spot gold {money_ref(REF['oz'])} an ounce, 24K {money_ref(ref_karat_g(24))} a gram, 22K {money_ref(ref_karat_g(22))}. "
+            "Live prices in 36 currencies, and value your own gold free.")
+
+
+page("/", "Gold Price Today: Spot Per Ounce, 24K to 9K Per Gram, Tola",
+     home_desc(),
      body, schema=[
          org_node(),
          {"@context": "https://schema.org", "@type": "WebApplication", "@id": DOMAIN + "/my-gold/#app", "name": "My Gold Vault", "url": DOMAIN + "/my-gold/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any",
