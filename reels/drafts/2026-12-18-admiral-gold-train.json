@@ -127,7 +127,7 @@
     }
    ],
    "visual_note": "Second hook (about 15 to 18 s): a French general's kepi icon slides in and a hand reaches toward the gold wagon on 'offer'; a shield with several flag stripes hovers over the wagon on 'guard'.",
-   "say": "But a French general, Janin, makes an offer: let the Allies guard the gold train."
+   "say": "But a French general makes an offer: let the Allies guard the gold train."
   },
   {
    "type": "statement",
@@ -144,7 +144,7 @@
    },
    "sfx": [
     {
-     "at": "says:",
+     "at": "no.",
      "s": "pop"
     },
     {
@@ -157,7 +157,7 @@
     }
    ],
    "visual_note": "The shield from scene 4 cracks and falls away from the wagon on 'Bolsheviks'. Quote on screen is verbatim from RBTH; keep the quotation marks.",
-   "say": "Kolchak says: I'd sooner leave the gold to the Bolsheviks than hand it over to the Allies."
+   "say": "Kolchak says no. He'd sooner leave the gold to the Bolsheviks than hand it over to the Allies."
   },
   {
    "type": "statement",
@@ -187,7 +187,7 @@
     }
    ],
    "visual_note": "New visual: one railway carriage; on 'five Allied flags' five small flags pop onto its roof one by one (plain colour blocks are fine, no national emblems needed); on 'sell me' the carriage door shuts and the flags flutter. No figure needed besides Tally.",
-   "say": "So he rides on in a carriage flying five Allied flags, a promise of protection. As he boards, he says: these allies will sell me."
+   "say": "He rides on under five Allied flags for protection. But he warns: these allies will sell me."
   },
   {
    "type": "statement",
@@ -217,8 +217,8 @@
      "s": "impact"
     }
    ],
-   "visual_note": "New visual: a station sign 'IRKUTSK' with two sets of trains on the tracks; on 'Kolchak and the gold' a carriage and a gold wagon are both outlined in red; on 'stay put' a barrier drops in front of the eastbound trains; on 'arrested' the five flags drop off the carriage roof. No guns, no violence.",
-   "say": "Here's the twist. In Irkutsk, the new government demands Kolchak and the gold, or the Czechoslovak trains stay put. On 15 January 1920, he's arrested."
+   "visual_note": "New visual: a station sign 'IRKUTSK' with two sets of trains on the tracks; on 'Kolchak and the gold' a carriage and a gold wagon are both outlined in red; on 'can't leave' a barrier drops in front of the eastbound trains; on 'arrested' the five flags drop off the carriage roof. No guns, no violence.",
+   "say": "Here's the twist. Irkutsk's new rulers demand Kolchak and the gold, or his Czech allies can't leave. In January 1920, he's arrested."
   },
   {
    "type": "statement",
@@ -248,7 +248,7 @@
     }
    ],
    "visual_note": "New visual: a paper telegram strip types itself out on 'telegram', the word 'both' stamped in gold; on 'executed' a calendar page '7 Feb 1920' falls like a snowflake. The execution is said, never shown.",
-   "say": "A US telegram put it in one line: the Czechs delivered both Kolchak and the gold. Weeks later, he was executed."
+   "say": "A US telegram reports: the Czechs delivered both Kolchak and the gold. Weeks later, he was executed."
   },
   {
    "type": "end",

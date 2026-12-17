@@ -183,7 +183,7 @@
      "s": "impact"
     },
     {
-     "at": "37.5",
+     "at": "37",
      "s": "riser"
     },
     {
@@ -195,8 +195,8 @@
      "s": "impact"
     }
    ],
-   "visual_note": "Second hook at about 16 to 19 seconds (A42 message 20261216T1225): big on-screen line 'More copper than gold?' Two bars side by side for a 9 karat rose ring: Gold 37.5% rises on '37.5', Copper '60% or more' rises past it on '60'; on 'gold!' the copper bar flashes. Could reuse the breakdown scene art as bars.",
-   "say": "But here's the catch. 9 karat rose gold is only 37.5 percent gold, and 60 percent or more copper. More copper than gold!"
+   "visual_note": "Second hook at about 16 to 19 seconds (A42 message 20261216T1225): big on-screen line 'More copper than gold?' Two bars side by side for a 9 karat rose ring: Gold 37.5% rises on '37', Copper '60% or more' rises past it on '60'; on 'gold!' the copper bar flashes. Could reuse the breakdown scene art as bars.",
+   "say": "But here's the catch. In 9 karat rose gold, only 37 and a half percent is gold. 60 percent or more is copper. More copper than gold!"
   },
   {
    "type": "pie",
@@ -218,12 +218,12 @@
      "s": "impact"
     },
     {
-     "at": "25",
+     "at": "quarter",
      "s": "ding"
     }
    ],
-   "visual_note": "The pie scene is hard-coded to 18 of 24 (75%), which fits. Better if possible: two rings, yellow and rose, both stamped '750', appear on 'same 75'; the gold slice of each pie matches and only the other quarter changes colour on '25'. New visual needed: twin 750 rings.",
-   "say": "And the twist? An 18 karat yellow ring and an 18 karat rose ring hold the same 75 percent gold. Only the other 25 changes."
+   "visual_note": "The pie scene is hard-coded to 18 of 24 (75%), which fits. Better if possible: two rings, yellow and rose, both stamped '750', appear on 'same 75'; the gold slice of each pie matches and only the other quarter changes colour on 'quarter'. New visual needed: twin 750 rings.",
+   "say": "And the twist? An 18 karat yellow ring and an 18 karat rose ring hold the same 75 percent gold. Only the other quarter changes."
   },
   {
    "type": "story",

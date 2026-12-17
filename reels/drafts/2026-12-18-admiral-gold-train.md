@@ -35,7 +35,7 @@ Music: "rise" bed at 9%. Tone: a cold, slow-burning betrayal. Tally is surprised
 ## Scene 5: Kolchak's answer (echelon: refuse), about 6.3 s, 17 words
 - On screen: kicker "Kolchak's answer"; quote "I would sooner leave the gold to the Bolsheviks."
 - Moves: on "Bolsheviks" the shield cracks and falls off the wagon; on "Allies." the kepi slides back out.
-- SFX: pop on "says:"; impact on "Bolsheviks"; whoosh on "Allies.".
+- SFX: pop on "no."; impact on "Bolsheviks"; whoosh on "Allies.".
 - Clutter risk: the quote already takes three lines; the shield crack happens below it in the middle third, so it fills the empty space instead of adding to the text area.
 
 ## Scene 6: Five flags (echelon: flags), about 9.3 s now, 25 words: **over 7 s**
@@ -47,9 +47,9 @@ Music: "rise" bed at 9%. Tone: a cold, slow-burning betrayal. Tally is surprised
 
 ## Scene 7: The twist (echelon: station, riser), about 10 s now, 25 words plus a date: **over 7 s**
 - On screen: kicker "The twist"; text "Irkutsk station, 15 January 1920."; station sign "IRKUTSK", the carriage and the gold wagon on one track, eastbound Czechoslovak trains on another.
-- Moves: riser into the cut; on "Kolchak and the gold" carriage and gold wagon both outline red; on "stay put" a barrier drops before the eastbound trains; on "arrested." the five flags drop off the roof.
+- Moves: riser into the cut; on "Kolchak and the gold" carriage and gold wagon both outline red; on "can't leave" a barrier drops before the eastbound trains; on "arrested." the five flags drop off the roof.
 - SFX: whoosh2 on "twist."; coin on "gold,"; impact on "arrested.".
-- Split: end scene 7 at "stay put." and make "On 15 January 1920, he's arrested." its own short beat (about 3.5 s) with only the date stamped and the flags falling. Both halves then sit under 7 s.
+- Split: end scene 7 at "can't leave." and make "On 15 January 1920, he's arrested." its own short beat (about 3.5 s) with only the date stamped and the flags falling. Both halves then sit under 7 s.
 - Clutter risk: the title breaks "15 / January 1920.", splitting the date across lines. Set the text as "Irkutsk station," on line one and "15 January 1920" on line two, or drop the date from the title (it is spoken and stamped in the split beat). Two trains plus a sign plus a barrier is the busiest frame: drop the background tracks' sleepers and keep the trains as flat silhouettes.
 
 ## Scene 8: The telegram (echelon: telegram), about 7.8 s, 21 words
@@ -67,6 +67,6 @@ Music: "rise" bed at 9%. Tone: a cold, slow-burning betrayal. Tally is surprised
 ## Summary for the builder
 1. One custom `echelon` scene type for scenes 3 to 8 (map, offer, refuse, flags, station, telegram), one train throughout; without it this is 45 s of identical text cards.
 2. Replace the desert railroad backdrop in scenes 1 and 2 with a snowy Siberian night and a steam train; dim snow behind the title.
-3. About 62 s and scenes 6, 7, 8 over 7 s: trims in scenes 6 and 8, split scene 7 at "stay put." (A38 and A39 to approve the wording).
+3. About 62 s and scenes 6, 7, 8 over 7 s: trims in scenes 6 and 8, split scene 7 at "can't leave." (A38 and A39 to approve the wording).
 4. Do not show the quote twice in scene 8; fix the "15 / January 1920" line break in scene 7.
 5. No portraits, no weapons, no execution shown; Kolchak and Janin as icons only (as the draft says).

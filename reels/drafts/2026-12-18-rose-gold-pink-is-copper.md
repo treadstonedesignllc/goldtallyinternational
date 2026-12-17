@@ -38,13 +38,13 @@ Note for A39 and the builder: yesterday's slot 4 (63.json, ring turns skin green
 ## Scene 5: The catch, second hook (story, punch), about 9 to 10 s, 23 words: **over 7 s**
 - Split at "9 karat":
   - 5a (about 2 s): "But here's the catch." Camera punch, big line "More copper than gold?" on screen. Impact on "catch.".
-  - 5b (about 7 s): two bars side by side for a 9 karat rose ring: Gold rises to 37.5% on "37.5", Copper rises past it to "60%+" on "60"; the copper bar flashes on "gold!". Riser on "37.5"; pop on "60"; impact on "gold!".
+  - 5b (about 7 s): two bars side by side for a 9 karat rose ring: Gold rises to 37.5% on "37", Copper rises past it to "60%+" on "60"; the copper bar flashes on "gold!". Riser on "37"; pop on "60"; impact on "gold!".
 - Clutter risk: in the still Tally left, surprised, with "?" and the caption "9 karat rose gold" across Tally's face and body. The bars need the middle third: Tally to the lower right, small, as in statement scenes. Labels "37.5%" and "60%+" big (at least 70 px), no other text in the bars.
 
 ## Scene 6: Same gold, different rest (pie), about 9.3 s, 25 words: **over 7 s**
 - On screen now: the pie first shows "24K, 24 of 24 parts" while the voice says "an 18 karat yellow ring", then "18K, 75% gold" with the last quarter grey.
-- Problems: "24K" on screen during "18 karat" is a wrong figure for this line; the grey quarter reads as white gold (35.json), not rose. Better: two rings stamped "750" side by side, yellow and rose, each over a small pie with the same 3/4 gold; on "25" the yellow ring's quarter tints pale yellow-green and the rose ring's quarter tints copper. If the pie must stay, start it at 18K (no 24K stage) and tint the quarter copper.
-- SFX: whoosh on "twist?"; impact on "75"; ding on "25".
+- Problems: "24K" on screen during "18 karat" is a wrong figure for this line; the grey quarter reads as white gold (35.json), not rose. Better: two rings stamped "750" side by side, yellow and rose, each over a small pie with the same 3/4 gold; on "quarter" the yellow ring's quarter tints pale yellow-green and the rose ring's quarter tints copper. If the pie must stay, start it at 18K (no 24K stage) and tint the quarter copper.
+- SFX: whoosh on "twist?"; impact on "75"; ding on "quarter".
 - Trim "And the twist?" (to "The twist: an 18 karat yellow ring...") or split at "Only the other 25" to get under 7 s.
 - Clutter risk: two pies plus two rings plus labels is a lot: ring stamps "750" small, pies medium, no "24 of 24 parts" line.
 
