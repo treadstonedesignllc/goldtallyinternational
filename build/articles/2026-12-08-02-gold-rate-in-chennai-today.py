@@ -58,7 +58,7 @@ guide("gold-rate-in-chennai-today", "Gold rate in Chennai today: per sovereign a
 <h2>Recent gold rates in Chennai</h2>
 <p>The table shows the closing Chennai rate for each day from 1 to 7 December 2026, as listed by LiveChennai and matched against DT Next's daily reports. The sovereign column is the gram rate multiplied by 8. Silver is per gram.</p>
 {tbl(["Date", "22K per gram", "22K per sovereign (8 g)", "24K per gram", "Silver per gram"], _ch_rows, "Chennai gold and silver rates, 1 to 7 December 2026")}
-<p>These are a dated record, not today's rate. On 5 December 2026 DT Next reported that the 22K rate rose ₹3,560 per sovereign in one day. For a live figure converted from the world price, use the card above, our <a href="/gold-price/inr/">gold price in India</a> page or the <a href="/gold-price/22k/">22K gold price</a> page.</p>
+<p>These are a dated record, not today's rate. The latest dated Chennai report we have checked is from 10 December 2026, when <a href="https://www.dtnext.in/news/chennai/chennai-gold-price-rises-by-rs-120-on-december-10-2026-check-todays-gold-silver-rate" rel="noopener" target="_blank">DT Next reported</a> 22K gold at ₹12,025 per gram, or ₹96,200 per sovereign, up ₹15 per gram, and silver at ₹175 per gram. On 5 December 2026 DT Next reported that the 22K rate rose ₹3,560 per sovereign in one day. For a live figure converted from the world price, use the card above, our <a href="/gold-price/inr/">gold price in India</a> page or the <a href="/gold-price/22k/">22K gold price</a> page.</p>
 
 <h2>Who sets the Chennai gold rate</h2>
 <p>Chennai jewellers quote the rate announced by The Jewellers and Diamond Traders' Association, Madras. The association's website says it announces gold and silver rates twice a day, at 9:30 am and 3:30 pm Indian time. DT Next's daily reports show how much the afternoon rate can move.</p>
@@ -100,4 +100,4 @@ guide("gold-rate-in-chennai-today", "Gold rate in Chennai today: per sovereign a
             ("What was the highest gold rate in Chennai in 2026?", "DT Next reported ₹1,34,400 per sovereign for 22K gold on 29 January 2026, after a record of ₹1,22,640 the day before.")],
       tools=[("/gold-price/inr/", "Gold price in India"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator"), ("/tools/gold-unit-converter/", "Gold Unit Converter")],
       keyfigs=[("22K, 7 Dec 2026", "₹95,960 per sovereign"), ("1 sovereign", "8 g"), ("GST on gold", "3%")],
-      date="2026-12-08", updated="2026-12-15")
+      date="2026-12-08", updated="2026-12-18")

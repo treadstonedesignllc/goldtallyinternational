@@ -34,7 +34,7 @@ guide("bringing-gold-to-bangladesh", "Gold Allowance in Bangladesh: 100 g Duty F
 <ol>
 <li><strong>Fill in the baggage declaration.</strong> The Hazrat Shahjalal airport customs page says the declaration form (Schedule 1) is handed out on the aircraft or at customs. The Financial Express reported that the July 2025 amendment allows declarations to be submitted online, but must be made before you leave the customs area.</li>
 <li><strong>Declare any bar.</strong> A gold bar is never duty free, so it must be declared and the duty paid at customs.</li>
-<li><strong>Late filing.</strong> If you cannot file before leaving the customs hall, the airport page says the declaration must be filed at the customs house within seven days.</li>
+<li><strong>Late filing.</strong> The sources give two deadlines. The Hazrat Shahjalal airport customs page, which cites SRO 261 of 2 June 2025, says in its section on unaccompanied baggage that if the declaration cannot be made before leaving the customs hall, it must be made at the customs house next to the airport within seven days of arrival (checked 18 December 2026). The Daily Star reported on 4 June 2025 that the new baggage rules extend the declaration deadline from seven to 30 days. Until the airport page shows 30 days, declaring within seven days is the safe course.</li>
 <li><strong>Foreign currency.</strong> The same page says foreign currency above US$10,000 must be declared on the FMJ form.</li>
 </ol>
 <p>Reports differ on whether a passenger carrying only jewellery within the 100 g limit must fill in the form. If you are unsure, declare: it costs nothing, and the declaration proves that you used your yearly allowance correctly. For the red and green channels and the receipts to keep, see <a href="/guides/how-to-declare-gold-at-customs/">how to declare gold at customs</a>.</p>
@@ -54,7 +54,7 @@ guide("bringing-gold-to-bangladesh", "Gold Allowance in Bangladesh: 100 g Duty F
             ("What happens if I bring more than 117 grams of gold to Bangladesh?", "The airport customs page says gold above 117 grams is confiscated, and undeclared gold can lead to detention and a criminal case.")],
       tools=[("/tools/dubai-vs-home-gold-price/", "Dubai vs Home"), ("/gold-price/bdt/", "Gold price in Bangladesh"), ("/tools/gold-unit-converter/", "Gold Unit Converter")],
       keyfigs=[("Jewellery, duty free", "100 g a year"), ("Gold bar", "117 g a year"), ("Bar duty", "Tk 5,000 per bhori")],
-      date="2026-12-10", updated="2026-12-15",
+      date="2026-12-10", updated="2026-12-18",
       sources=[("Hazrat Shahjalal International Airport: Customs, baggage rules", "https://www.hsia.gov.bd/content-details/10/Customs,-HSIA"),
                ("National Board of Revenue: Baggage rules", "https://nbr.gov.bd/information-library/baggage-rules/eng"),
                ("The Daily Star: Baggage rules for gold tightened, June 2025", "https://www.thedailystar.net/business/news/baggage-rules-gold-tightened-3911786"),
