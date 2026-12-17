@@ -15,7 +15,7 @@ VAULT_DOOR = '''<svg class="vdoor anim" viewBox="0 0 400 400" role="img" aria-la
 
 body = f'''<div id="vault" class="vault">
 <section class="v-hero"><div class="wrap v-hero-grid">
-<div><p class="v-kicker"><span class="v-live-dot"></span><span data-i18n="live">Live</span></p>
+<div>{{CRUMBS}}<p class="v-kicker"><span class="v-live-dot"></span><span data-i18n="live">Live</span></p>
 <h1 data-v="title">My Gold Vault</h1>
 <p class="lede" data-v="sub">Add each piece of gold you own. See what it is worth today, piece by piece and in total.</p>
 <div class="v-cta"><button type="button" class="btn v-big" data-add data-v="add">Add a piece of gold</button><button type="button" class="btn btn-ghost" data-example data-v="try_ex">See an example</button></div></div>
