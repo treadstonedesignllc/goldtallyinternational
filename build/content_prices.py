@@ -397,7 +397,7 @@ CUR_PAGES += [
       "10K, 14K and 18K are common in jewellery.",
       "Compare offers as a share of melt value and ask for a written receipt."],
      [("How much gold is in a Centenario?", "37.5 grams of fine gold, about 1.2057 troy ounces.")]),
-    ("brl", "BRL", "Brazilian reais", "Gold Price Today in Brazil: 24K and 18K per Gram in BRL", "Gold price today in Brazil: 24K and 18K (ouro 750) per gram in reais",
+    ("brl", "BRL", "Brazilian reais", "Gold Rate Today in Brazil: Price Per Gram in Reais (BRL)", "Gold price today in Brazil: 24K and 18K (ouro 750) per gram in reais",
      "Gold per gram, ounce and kilo in Brazilian reais, from 24K to 9K, with history.",
      ["<strong>In Brazil, gold bought as an investment through the financial system is a financial asset (ouro ativo financeiro)</strong>: Lei 7.766/1989 treats gold of any purity as a financial asset when it is traded for the financial market through institutions of the Sistema Financeiro Nacional, in the form the Banco Central do Brasil authorises. Such gold pays only IOF, which the law sets at 1%, charged once, on the first acquisition by an authorised institution (<a href='https://www.planalto.gov.br/ccivil_03/leis/l7766.htm' rel='noopener' target='_blank'>Lei 7.766/1989</a>, articles 1, 4, 8 and 10). Confirm the current rate with the Receita Federal. <a href='/guides/how-to-buy-gold-in-brazil/'>How to buy gold in Brazil</a> sets out the steps: an authorised institution, the IOF line and the NF-e Ouro invoice for investment gold, and what to ask for on a jewellery receipt.",
       "<strong>B3 no longer trades physical gold.</strong> The last trading day of ouro ativo financeiro on B3 was 28 March 2024; remaining 250 g bars were sold at a special auction on 8 April 2024 (<a href='https://www.b3.com.br/data/files/C4/10/0D/7A/3191E810D3F44BD8DC0D8AA8/OC%20030-2024-PRE%20Descontinuacao%20dos%20Contratos%20de%20Ouro%20Ativo%20Financeiro%20na%20B3%20%E2%80%93%20Prorrogacao%20do%20Periodo%20de%20Negociacao%20(PT).pdf' rel='noopener' target='_blank'>B3 Ofício Circular 030/2024-PRE</a>). B3 now lists a cash-settled gold future (ticker GLD) of one ounce of 995 gold, quoted in US dollars per ounce and settled against the LBMA Gold Price PM (<a href='https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/commodities/ficha-do-produto-8AA8D0CC982C97FE01982D320A3A5A93.htm' rel='noopener' target='_blank'>B3 product sheet</a>). A future gives price exposure, not gold you can collect.",
@@ -1253,6 +1253,12 @@ def seo_desc(slug, code, plural, h1):
         day = f'{REF["updated"].day} {REF["updated"].strftime("%b")}'
         return (f"{day}: 24K gold {m(24)} a gram, 21K {m(21)}, 18K {m(18)}. "
                 "Live gold rate today in pesos, with pawnshop and BSP rules.")
+    if slug == "brl" and ref_has("BRL"):
+        # Dated per gram figures first in the snippet (A33, 17 Dec, CEO decision 60, prepared by A41 16 Dec); refreshed at every build
+        m = lambda k: money_ref(ref_karat_g(k), "BRL")
+        day = f'{REF["updated"].day} {REF["updated"].strftime("%b")}'
+        return (f"{day}: 24K gold {m(24)} a gram, 18K (ouro 750) {m(18)}. "
+                "Live gold price today in reais, with IOF and how B3 trades gold now.")
     if slug in NAT_DESC:
         return NAT_DESC[slug]
     u = UNITS.get(slug, "gram and ounce")
