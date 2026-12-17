@@ -536,7 +536,7 @@ guide("how-jewellery-prices-are-calculated", "How Gold Jewellery Price Is Calcul
                                       ["VAT", "5% of subtotal", money(jt)], ["<b>Total</b>", "", f"<b>{money(js + jt)}</b>"]], "Jewellery bill example")}
 <p>The effective price is {money((js + jt) / jw)} per gram, {((js + jt) / jg - 1) * 100:.1f}% above the value of the gold. Run your own numbers in the <a href="/tools/jewellery-price-calculator/">jewellery price calculator</a>.</p>
 <h2>What a jewellery bill should show</h2>
-<p>A clear bill lets you check every line of the formula. In India the Bureau of Indian Standards says the bill for hallmarked jewellery must give the description of each article, the net weight of precious metal, the purity in carat and fineness, and the hallmarking charges. The hallmark has three marks: the BIS logo, the purity, and a six digit HUID number. Keep the bill: you need it for any complaint. See <a href="/guides/check-bis-hallmark-huid/">how to check a BIS hallmark and HUID</a>.</p>
+<p>A clear bill lets you check every line of the formula. In India the Bureau of Indian Standards says the bill for hallmarked jewellery must give the description of each article, the net weight of precious metal, the purity in carat and fineness, and the hallmarking charges. The hallmark has three marks: the BIS logo, the purity, and a six character alphanumeric HUID. Keep the bill: you need it for any complaint. See <a href="/guides/check-bis-hallmark-huid/">how to check a BIS hallmark and HUID</a>.</p>
 <p>Outside India the legal wording differs, but the same lines are worth asking for anywhere:</p>
 {tbl(["Bill line", "Why it matters"], [
     ["Net gold weight", "Only this weight is priced at the gold rate and counts when you sell"],
