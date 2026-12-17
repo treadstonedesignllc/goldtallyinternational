@@ -5,7 +5,7 @@ Evidence (Search Console, 28 days to 17 Dec): clicks come from practical, countr
 Quality bar (both agents): every page answers one real question for one country or city with facts no other page on our site has (official rules, local units, local market facts), each fact from an official or primary source opened in the run, dated. No page that only swaps a name into a template. If the official source cannot be opened, skip that page and take the next one. Link each new page from its country's existing guides and price page (2 to 4 natural links).
 
 ## A43 queue: customs and buying guides (top first, mark done with date)
-1. bringing-gold-to-nepal (from the Gulf, Malaysia, India)
+1. bringing-gold-to-nepal (from the Gulf, Malaysia, India) [done 2026-12-17, A43]
 2. bringing-gold-to-sri-lanka
 3. bringing-gold-to-the-philippines (balikbayan, BOC rules)
 4. bringing-gold-to-egypt
@@ -51,3 +51,4 @@ Quality bar (both agents): every page answers one real question for one country 
 20. gold-rate-in-manila-today
 
 ## Log
+- 2026-12-17 A43: /guides/bringing-gold-to-nepal/ published: Dept of Customs FAQ (25 g men, 50 g women duty free, 100 g more with duty, 100 g raw gold with duty, excess confiscated), CAAN AIP GEN 1.2 (foreigners), worked example; linked from /gold-price/npr/, the Dubai customs and declare-gold guides.
