@@ -57,4 +57,4 @@
 - The solid gold crown worn for one moment (60.json, delivered 2026-12-17 slot 1)
 - The emperor who promised 1.5 million gold coins to go free (61.json, delivered 2026-12-17 slot 2)
 - The first gold record was spray-painted (62.json, delivered 2026-12-17 slot 3)
-- IN PROGRESS 2026-12-17 slot 4: Why gold rings can turn your finger green
+- Why gold rings can turn your finger green (63.json, delivered 2026-12-17 slot 4)
