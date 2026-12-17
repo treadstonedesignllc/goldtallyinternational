@@ -221,7 +221,7 @@ CUR_PAGES += [
      [("What karat is most common in Oman?", "22K and 21K are the most widely sold jewellery karats."),
       ("Is there VAT on gold in Oman?", "Yes. Oman's standard VAT rate is 5% (in force since 16 April 2021) and applies to jewellery. Investment gold, silver and platinum are zero-rated under the VAT Law."),
       ("Where do people buy gold in Muscat?", "The Muttrah Souq has gold shops, and traders there quote a price per gram without workmanship, then add the making charge for the piece.")]),
-    ("lkr", "LKR", "Sri Lankan rupees", "Gold Price Today in Sri Lanka: Per Pawn, 22K, 24K, Graph", "Gold price in Sri Lanka today, per pawn and per gram",
+    ("lkr", "LKR", "Sri Lankan rupees", "Gold Price in Sri Lanka Today: 22K, 24K Per Pawn, Graph", "Gold price in Sri Lanka today, per pawn and per gram",
      "Today's gold price in Sri Lanka per pawn (8 g sovereign) and per gram in rupees for 24K, 22K, 21K and 18K, with a price graph from 1 month to 5 years.",
      ["In Sri Lanka gold is commonly priced per pawn, also called a sovereign, which weighs 8 grams. Rates are quoted for 24K and 22K.",
       "To convert a per gram price to a per pawn price, multiply by 8. Gold Tally International's figures are spot-based; local dealer rates add their own margins.",
@@ -853,7 +853,7 @@ def _lkr_block():
     ks = [(24, "999"), (22, "916"), (21, "875"), (18, "750")]
     pre = ref_has("LKR")
     rows = "".join(f'<tr><th scope="row">{k}K <small>{m}</small></th><td>{money_ref(ref_karat_g(k), "LKR") if pre else "…"}</td><td>{money_ref(ref_karat_g(k) * 8, "LKR") if pre else "…"}</td></tr>' for k, m in ks)
-    return (f'<h2>Gold price per pawn (8 g) today</h2>'
+    return (f'<h2 id="lkr-pawn-table">Gold price per pawn (8 g) today</h2>'
             f'<p>One pawn (pawuma), or sovereign, is 8 grams of gold, as the <a href="https://www.sundaytimes.lk/250914/news/gold-sovereign-price-on-the-boil-driven-by-record-highs-in-global-markets-612204.html" rel="noopener" target="_blank">Sunday Times</a> explains. The table converts the live per gram price to a pawn for each karat.</p>'
             f'<div class="tbl-wrap"><table class="tbl"><caption>Gold price per gram and per pawn in Sri Lankan rupees (spot-based)</caption><thead><tr><th scope="col">Karat</th><th scope="col">Per gram</th><th scope="col">Per pawn (8 g)</th></tr></thead><tbody data-unit-table="LKR" data-unit-g="8">{rows}</tbody></table></div>'
             f'<h2>Sea Street rates and the spot price</h2>'
@@ -1271,6 +1271,12 @@ def seo_desc(slug, code, plural, h1):
         day = f'{REF["updated"].day} {REF["updated"].strftime("%b")}'
         return (f"{day}: 24K chuk kam gold {m(ref_karat_g(24))} a gram, {m(ref_karat_g(24) * 37.429)} a tael; 18K {m(ref_karat_g(18))} a gram. "
                 "Live price per gram, tael and mace in Hong Kong dollars.")
+    if slug == "lkr" and ref_has("LKR"):
+        # Dated per pawn figures first in the snippet (A41, 17 Dec, queue row 6; "gold price graph in sri lanka" 6.7, "gold paum price in sri lanka", "gold price in sri lanka today" 23); refreshed at every build
+        m = lambda v: money_ref(v, "LKR", 0)
+        day = f'{REF["updated"].day} {REF["updated"].strftime("%b")}'
+        return (f"{day}: 22K gold {m(ref_karat_g(22) * 8)} a pawn (8 g), 24K {m(ref_karat_g(24) * 8)}. "
+                "Live price per pawn and gram in rupees, with a price graph to 5 years.")
     if slug in NAT_DESC:
         return NAT_DESC[slug]
     u = UNITS.get(slug, "gram and ounce")
@@ -1482,6 +1488,20 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
         faqs = [("What is the gold price today in Singapore per gram?",
                  f"At the last reported price ({d}), the gold value was {m(ref_karat_g(24))} per gram of 999 (24K) gold, {m(ref_karat_g(22))} of 916 (22K), "
                  f"{m(ref_karat_g(18))} of 750 (18K) and {m(ref_karat_g(14))} of 585 (14K). These are spot-based figures before GST and workmanship. "
+                 "The board on this page shows the live figure.")] + faqs
+        fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
+    if slug == "lkr" and ref_has("LKR"):
+        # Answer-first dated lede for "gold price in sri lanka today" and per pawn (A41, 17 Dec, queue row 6)
+        d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
+        m = lambda v: money_ref(v, "LKR", 0)
+        lede = (f"<strong>Gold price in Sri Lanka today: at the last reported price ({d}), one pawn (8 g sovereign) of 22K gold was worth about {m(ref_karat_g(22) * 8)} "
+                f"and one pawn of 24K about {m(ref_karat_g(24) * 8)}, or {m(ref_karat_g(22))} and {m(ref_karat_g(24))} per gram.</strong> "
+                "These are spot-based gold values before VAT, import taxes, the trader's margin and making charges, so a Sea Street rate is higher. "
+                "The board below updates live with the time of each price, the <a href='#lkr-pawn-table'>pawn table</a> adds 21K and 18K, "
+                "and the price graph shows the trend in rupees from 1 month to 5 years.")
+        faqs = [("What is the price of one pawn of gold in Sri Lanka today?",
+                 f"At the last reported price ({d}), the gold value of one pawn (8 g) was about {m(ref_karat_g(24) * 8)} for 24K, {m(ref_karat_g(22) * 8)} for 22K, "
+                 f"{m(ref_karat_g(21) * 8)} for 21K and {m(ref_karat_g(18) * 8)} for 18K. These are spot-based figures; a shop's selling price is higher and its buying price lower. "
                  "The board on this page shows the live figure.")] + faqs
         fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     if slug == "hkd" and ref_has("HKD"):
