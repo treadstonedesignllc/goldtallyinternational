@@ -195,6 +195,7 @@ def bdt_page():
 <li><a href="/guides/gold-rate-in-dhaka-today/">Gold rate in Dhaka</a> ও <a href="/guides/gold-rate-in-chattogram-today/">Gold rate in Chattogram</a>: শহরের বাজার ও দোকানের তথ্য (ইংরেজিতে)।</li>
 <li><a href="/guides/how-to-buy-gold-in-bangladesh/">How to buy gold in Bangladesh</a>: কেনার আগে কী দেখবেন (ইংরেজিতে)।</li>
 <li><a href="/bn/guides/zakat-on-gold-explained/">Gold এর যাকাত</a>: সাড়ে সাত ভরি নিসাব, ক্যারেট অনুযায়ী হিসাব ও উদাহরণ। বাংলায়।</li>
+<li><a href="/bn/guides/bringing-gold-to-bangladesh/">বিদেশ থেকে কত Gold আনা যায়</a>: ১০০ গ্রাম গহনা শুল্কমুক্ত, ১১৭ গ্রাম বারে ভরিপ্রতি ৫,০০০ টাকা শুল্ক। বাংলায়।</li>
 <li><a href="/tools/zakat-on-gold-calculator/">যাকাত ক্যালকুলেটর</a>: Gold এর যাকাত হিসাব (ইংরেজিতে)।</li>
 </ul>
 {sources_html([SRC_BAJUS, SRC_BB])}
@@ -220,6 +221,7 @@ def home_page():
         ("/tools/jewellery-price-calculator/", "গহনার দাম ক্যালকুলেটর", "Gold এর দাম, মজুরি আর ভ্যাট মিলিয়ে আসল বিল। ইংরেজিতে।"),
         ("/bn/guides/zakat-on-gold-explained/", "Gold এর যাকাত", "কত ভরি Gold থাকলে যাকাত, ২২ ও ২১ ক্যারেটে নিসাব, আর BAJUS রেটে উদাহরণ। বাংলায়।"),
         ("/tools/zakat-on-gold-calculator/", "যাকাত ক্যালকুলেটর", "Gold বা রুপার নিসাব ধরে ২.৫% যাকাত, প্রতিটি ধাপ দেখানো। ইংরেজিতে।"),
+        ("/bn/guides/bringing-gold-to-bangladesh/", "বিদেশ থেকে Gold আনা", "বছরে একবার ১০০ গ্রাম গহনা শুল্কমুক্ত আর ১১৭ গ্রামের বার, শুল্ক ও ঘোষণার নিয়ম। বাংলায়।"),
         ("/tools/gold-unit-converter/", "একক রূপান্তর", "গ্রাম, তোলা, ট্রয় আউন্স ও আরও একক। ইংরেজিতে।"),
     ]
     cards = "".join(f'<a class="tcard" href="{h}"><h3>{n}</h3><p>{d}</p><span class="go arrow">খুলুন </span></a>' for h, n, d in tools)
@@ -438,10 +440,90 @@ def zakat_page():
          alt_of="/guides/zakat-on-gold-explained/")
 
 
+# ---------------------------------------------------------------- /bn/guides/bringing-gold-to-bangladesh/
+# A12, 17 Dec 2026: Bangla version of the baggage rules guide (English page 110 impressions at 6.9).
+# Every fact below was re-opened this run (hsia.gov.bd, The Financial Express, The Daily Star, bdnews24).
+SRC_BAGGAGE = [
+    ("হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দর: কাস্টমস ও ব্যাগেজ রুলস (SRO ২৬১, ২ জুন ২০২৫)", "https://www.hsia.gov.bd/content-details/10/Customs,-HSIA"),
+    ("The Daily Star, ৪ জুন ২০২৫: Baggage rules for gold tightened", "https://www.thedailystar.net/business/news/baggage-rules-gold-tightened-3911786"),
+    ("The Financial Express, ৪ জুন ২০২৫: বছরে একবার ১১৭ গ্রাম Gold বার", "https://thefinancialexpress.com.bd/trade/travellers-can-bring-gold-via-baggage-only-once-a-year"),
+    ("bdnews24.com, ৪ জুন ২০২৫ (হালনাগাদ ২১ আগস্ট ২০২৬): বছরে একবার Gold বার", "https://bdnews24.com/business/28bb0c31cd05"),
+]
+
+
+def baggage_page():
+    duty = lambda grams: grams / VORI * 5000  # noqa: E731  Tk 5,000 per 11.664 g
+    rows = "".join(f'<tr><th scope="row">{bn_num(n)} ভরি ({bn_dec(n * VORI)} গ্রাম)</th><td>{bn_num(n * 5000)} টাকা</td></tr>' for n in (1, 2, 5))
+    rows += f'<tr><th scope="row">১১৭ গ্রাম (সর্বোচ্চ, প্রায় ১০ ভরি)</th><td>প্রায় {bn_num(duty(117))} টাকা</td></tr>'
+    faqs = [
+        ("বিদেশ থেকে কত ভরি Gold আনা যায়?",
+         f"শুল্কমুক্তভাবে সর্বোচ্চ ১০০ গ্রাম (প্রায় {bn_dec(100 / VORI)} ভরি) Gold এর গহনা, এক ধরনের গহনা ১২টির বেশি নয়। এর সাথে শুল্ক দিয়ে একটি Gold বার, সর্বোচ্চ ১১৭ গ্রাম (প্রায় ১০ ভরি)। ২০২৫ সালের ব্যাগেজ রুলস অনুযায়ী দুটোই বছরে একবার।"),
+        ("Gold বারে শুল্ক কত?",
+         f"প্রতি ১১.৬৬৪ গ্রাম (এক ভরি) Gold এ ৫,০০০ টাকা। পুরো ১১৭ গ্রামে প্রায় {bn_num(duty(117))} টাকা। শুল্ক ভরিপ্রতি নির্দিষ্ট অঙ্ক, তাই Gold এর দাম বাড়লে বা কমলে শুল্ক বদলায় না।"),
+        ("বছরে একাধিকবার Gold বার আনা যায় কি?",
+         "না। ২০২৫ সালের নিয়মে ১১৭ গ্রামের Gold বার বছরে একবারই আনা যায়। আগে প্রতিবার ভ্রমণে শুল্ক দিয়ে বার আনা যেত।"),
+        ("১১৭ গ্রামের বেশি Gold আনলে কী হয়?",
+         "বিমানবন্দরের কাস্টমস পাতা অনুযায়ী ১১৭ গ্রামের বেশি Gold বাজেয়াপ্ত বা আটক করা হয়। ঘোষণা না দিয়ে Gold আনলে যাত্রীকে আটক ও গ্রেপ্তার করা হয় এবং ফৌজদারি মামলা হয়।"),
+        ("বিদেশ থেকে কত গ্রাম রুপা আনা যায়?",
+         "শুল্কমুক্তভাবে সর্বোচ্চ ২০০ গ্রাম রুপার গহনা, এক ধরনের গহনা ১২টির বেশি নয়।"),
+    ]
+    body = f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>বিদেশ থেকে কত Gold আনা যায়: বাংলাদেশের ব্যাগেজ রুলস</h1>
+<p class="lede"><b>বিদেশ থেকে বাংলাদেশে আসা একজন যাত্রী সর্বোচ্চ ১০০ গ্রাম Gold এর গহনা শুল্ক ছাড়া আনতে পারেন, এক ধরনের গহনা ১২টির বেশি নয়। এর সাথে একটি Gold বার বা পিণ্ড, সর্বোচ্চ ১১৭ গ্রাম (প্রায় ১০ ভরি), ঘোষণা দিয়ে ভরিপ্রতি ৫,০০০ টাকা শুল্কে আনা যায়, পুরো ১১৭ গ্রামে প্রায় {bn_num(duty(117))} টাকা।</b> ২০২৫ সালের ব্যাগেজ রুলস অনুযায়ী দুটো সুবিধাই বছরে একবার।</p></div></div></section>
+<section class="band" style="padding-top:clamp(28px,4vw,48px)"><div class="wrap two"><div class="prose">
+<p class="small muted">নিয়ম বদলাতে পারে। ভ্রমণের আগে জাতীয় রাজস্ব বোর্ড (NBR) বা বিমানবন্দরের কাস্টমসের কাছে বর্তমান নিয়ম নিশ্চিত হয়ে নিন। এই পাতা নিয়মের ব্যাখ্যা, কেনার পরামর্শ নয়।</p>
+<h2>এক নজরে Gold ও রুপা আনার সীমা</h2>
+<div class="tbl-wrap"><table class="tbl"><caption>বাংলাদেশে আসা যাত্রীর জন্য Gold ও রুপার সীমা, ব্যাগেজ রুলস ২০২৫</caption><thead><tr><th scope="col">কী</th><th scope="col">সীমা</th><th scope="col">কতবার</th><th scope="col">শুল্ক</th></tr></thead><tbody>
+<tr><th scope="row">Gold এর গহনা</th><td>১০০ গ্রাম পর্যন্ত, এক ধরনের ১২টির বেশি নয়</td><td>বছরে একবার (সংবাদপত্রের খবর)</td><td>শুল্কমুক্ত</td></tr>
+<tr><th scope="row">রুপার গহনা</th><td>২০০ গ্রাম পর্যন্ত, এক ধরনের ১২টির বেশি নয়</td><td>বিমানবন্দরের পাতায় উল্লেখ নেই</td><td>শুল্কমুক্ত</td></tr>
+<tr><th scope="row">Gold বার বা পিণ্ড</th><td>১১৭ গ্রাম (প্রায় ১০ ভরি) পর্যন্ত</td><td>বছরে একবার</td><td>ভরিপ্রতি ৫,০০০ টাকা</td></tr>
+<tr><th scope="row">১১৭ গ্রামের বেশি Gold</th><td>অনুমতি নেই</td><td>প্রযোজ্য নয়</td><td>বাজেয়াপ্ত</td></tr>
+</tbody></table></div>
+<p>গহনা ও বারের সীমা <a href="{SRC_BAGGAGE[0][1]}" rel="noopener" target="_blank">শাহজালাল বিমানবন্দরের কাস্টমস পাতায়</a> দেওয়া আছে, যা ২ জুন ২০২৫ তারিখের SRO নং ২৬১ উল্লেখ করে। বারের ক্ষেত্রে বছরে একবারের সীমাও সেখানে লেখা। গহনার শুল্কমুক্ত সুবিধা বছরে একবারে সীমিত হয়েছে, এ কথা জানিয়েছে <a href="{SRC_BAGGAGE[1][1]}" rel="noopener" target="_blank">The Daily Star</a>; বিমানবন্দরের পাতার শুল্কমুক্ত তালিকায় এটি আলাদা করে লেখা নেই। বছরে দুইবার আসার পরিকল্পনা থাকলে কাস্টমসে জিজ্ঞেস করে নিন।</p>
+<h2>২০২৫ সালে কী বদলেছে</h2>
+<p>আগের নিয়মে প্রতিবার ভ্রমণে শুল্ক দিয়ে ১১৭ গ্রামের একটি বার আনা যেত, আর শুল্ক ছিল ভরিপ্রতি ৪,০০০ টাকা। জুন ২০২৫ এর নতুন নিয়মে বার আনা যায় বছরে একবার, আর শুল্ক বেড়ে ভরিপ্রতি ৫,০০০ টাকা হয়েছে (<a href="{SRC_BAGGAGE[1][1]}" rel="noopener" target="_blank">The Daily Star</a>, <a href="{SRC_BAGGAGE[2][1]}" rel="noopener" target="_blank">The Financial Express</a>, <a href="{SRC_BAGGAGE[3][1]}" rel="noopener" target="_blank">bdnews24.com</a>)। গহনার শুল্কমুক্ত সুবিধাও এখন বছরে একবার।</p>
+<h2>Gold বারে কত শুল্ক</h2>
+<p>শুল্ক Gold এর দামের শতাংশ নয়, ভরিপ্রতি নির্দিষ্ট ৫,০০০ টাকা। তাই বাজারে দাম যা-ই হোক, শুল্ক একই থাকে। এক ভরি ১১.৬৬৪ গ্রাম।</p>
+<div class="tbl-wrap"><table class="tbl"><caption>বাংলাদেশে আনা Gold বারের কাস্টমস শুল্ক</caption><thead><tr><th scope="col">বারের ওজন</th><th scope="col">শুল্ক</th></tr></thead><tbody>{rows}</tbody></table></div>
+<p>শুল্ক যোগ করার পর বারের মোট খরচ দেশের দামের সাথে মিলিয়ে দেখতে <a href="/bn/gold-price/bdt/">বাংলাদেশে আজকের Gold এর দাম</a> পাতায় BAJUS রেট দেখুন। দুবাই আর দেশের দামের তুলনা করতে <a href="/tools/dubai-vs-home-gold-price/">Dubai vs Home ক্যালকুলেটর</a> (ইংরেজিতে) ব্যবহার করুন।</p>
+<h2>বিমানবন্দরে কীভাবে ঘোষণা দেবেন</h2>
+<ol>
+<li><b>ঘোষণাপত্র পূরণ করুন।</b> বিমানবন্দরের পাতা অনুযায়ী ঘোষণাপত্র (শিডিউল ১) নামার আগে বিমানে দেওয়া হয়, কাস্টমসেও পাওয়া যায়।</li>
+<li><b>বার থাকলে অবশ্যই ঘোষণা দিন।</b> Gold বার কখনো শুল্কমুক্ত নয়, তাই কাস্টমসে ঘোষণা দিয়ে শুল্ক পরিশোধ করতে হয়।</li>
+<li><b>দেরিতে ঘোষণা।</b> ভুলে বা অনিবার্য কারণে কাস্টমস হল ছাড়ার আগে ঘোষণা দিতে না পারলে, বিমানবন্দরের পাতা অনুযায়ী পৌঁছানোর ৭ দিনের মধ্যে বিমানবন্দরের পাশের কাস্টম হাউসে ঘোষণা দিতে হয়। The Daily Star জানিয়েছিল, ২০২৫ সালের নিয়মে এই সময় ৭ দিন থেকে বাড়িয়ে ৩০ দিন করা হয়েছে। দুই উৎসে সময় আলাদা, তাই ৭ দিনের মধ্যেই ঘোষণা দেওয়া নিরাপদ।</li>
+<li><b>বৈদেশিক মুদ্রা।</b> ১০,০০০ মার্কিন ডলার বা সমমূল্যের বেশি বৈদেশিক মুদ্রা আনলে FMJ ফর্ম পূরণ করে কাস্টমসে ঘোষণা দিতে হয়।</li>
+</ol>
+<p>শুধু ১০০ গ্রামের মধ্যে গহনা থাকলে ফর্ম পূরণ লাগবে কিনা, তা নিয়ে খবরে ভিন্নতা আছে। নিশ্চিত না হলে ঘোষণা দিন: এতে খরচ নেই, আর ঘোষণাপত্র প্রমাণ রাখে যে আপনি বছরের সুবিধা নিয়ম মেনে নিয়েছেন। রসিদ সংরক্ষণ নিয়ে আরও জানতে পড়ুন <a href="/guides/how-to-declare-gold-at-customs/">How to declare gold at customs</a> (ইংরেজিতে)।</p>
+<h2>অঘোষিত বা বাড়তি Gold এর কী হয়</h2>
+<p>বিমানবন্দরের কাস্টমস পাতা অনুযায়ী ১১৭ গ্রামের বেশি Gold কাস্টমস বাজেয়াপ্ত বা আটক করে। ঘোষণা ছাড়া Gold বহনকারী যাত্রীকে আটক ও গ্রেপ্তার করা হয় এবং ফৌজদারি মামলা হয়। সীমা প্রতি যাত্রী ও প্রতি বছরের জন্য, তাই কেনার আগে হিসাব করে নিন।</p>
+<h2>Gold এর কয়েন</h2>
+<p>আমরা যে সরকারি তথ্য পড়েছি, তাতে গহনা আর বার বা পিণ্ডের সীমা আছে, কয়েনের কথা আলাদা করে নেই। বিদেশে কয়েন কেনার আগে বিমানবন্দরের কাস্টমসে জেনে নিন সেটি কীভাবে গণ্য হবে।</p>
+<p class="small muted">এই পাতা সাধারণ তথ্য, আইনি পরামর্শ নয়। Gold Tally International কখনো দামের পূর্বাভাস দেয় না এবং কাউকে কিনতে বা বেচতে বলে না।</p>
+</div><div><h2 style="margin-bottom:12px">সাধারণ প্রশ্ন</h2>{faq_html(faqs)}
+<div class="prose"><h2 style="margin:28px 0 12px">আরও দেখুন</h2>
+<ul>
+<li><a href="/bn/gold-price/bdt/">বাংলাদেশে আজকের Gold এর দাম</a>: BAJUS রেট প্রতি ভরি ও গ্রামে। বাংলায়।</li>
+<li><a href="/bn/my-gold/">আমার Gold ভল্ট</a>: আনা গহনা ভরি, আনা, রতিতে যোগ করে মোট মূল্য দেখুন। বাংলায়।</li>
+<li><a href="/bn/guides/zakat-on-gold-explained/">Gold এর যাকাত</a>: সাড়ে সাত ভরি নিসাব আর হিসাবের উদাহরণ। বাংলায়।</li>
+<li><a href="/guides/dubai-gold-customs-allowance/">Dubai gold customs allowance</a>: দুবাই থেকে Gold নিয়ে যাওয়ার নিয়ম (ইংরেজিতে)।</li>
+<li><a href="/guides/how-to-buy-gold-in-bangladesh/">How to buy gold in Bangladesh</a>: দেশে কেনার আগে কী দেখবেন (ইংরেজিতে)।</li>
+<li><a href="/guides/bringing-gold-to-bangladesh/">Gold allowance in Bangladesh</a>: এই পাতার ইংরেজি সংস্করণ।</li>
+</ul>
+{sources_html(SRC_BAGGAGE)}</div></div></div></section>'''
+    title = "বিদেশ থেকে কত Gold আনা যায়: ১০০ গ্রাম গহনা, ১১৭ গ্রাম বার"
+    desc = "বিদেশ থেকে বাংলাদেশে কত Gold আনা যায়: বছরে একবার ১০০ গ্রাম গহনা শুল্কমুক্ত, একটি ১১৭ গ্রামের বার ভরিপ্রতি ৫,০০০ টাকা শুল্কে, ঘোষণা আর বাজেয়াপ্তের নিয়ম।"
+    art = {"@context": "https://schema.org", "@type": "Article", "headline": title, "url": DOMAIN + "/bn/guides/bringing-gold-to-bangladesh/",
+           "inLanguage": "bn", "description": desc, "datePublished": "2026-12-17", "dateModified": "2026-12-17",
+           "author": ORG_REF, "publisher": ORG_REF, "isPartOf": {"@id": DOMAIN + "/#website"}}
+    page("/bn/guides/bringing-gold-to-bangladesh/", title, desc, body, schema=[art, faq_ld(faqs, "bn")],
+         crumbs=[(None, "বিদেশ থেকে Gold আনা")], nav="guides", og_type="article", priority="0.8", lang="bn",
+         alt_of="/guides/bringing-gold-to-bangladesh/")
+
+
 bdt_page()
 home_page()
 vault_page()
 zakat_page()
+baggage_page()
 
 import content_local_ar  # noqa: E402,F401  Arabic pages (A12)
 import content_local_ur  # noqa: E402,F401  Urdu pages (A12)
