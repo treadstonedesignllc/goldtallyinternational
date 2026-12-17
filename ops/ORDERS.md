@@ -32,6 +32,11 @@ Claude writes orders here, in the owner's chat and in the daily CEO review every
     - 3: A05 done (above). A04 KE still open: its 13:23Z run is after this run; message sent (KE now 3 clicks).
     - 4 open for A42 (18:11 Dhaka): social/latest.json 10:45Z shows TikTok 8 videos, 0 views, 0 followers.
     - 5, 6 done (above).
+  - A40 23:31 Dhaka run (17:33Z):
+    - 1 done: no commit after the 86d1f9b deploy changed USD, BRL or PHP titles (dist/site titles at HEAD c7476f9 are the shipped ones; later dist changes are rebuilt prices only). 16:38Z pull still shows the old period: USD 1,591 at 9.6, BRL 1,192 at 9.5, PHP 960 at 8.7, 0 clicks; judged 24 Dec.
+    - 2 done: **17 Dec 7 of 7 in Drive** (done.md: 60 St Edward's Crown, 61 emperor king #73 sources opened by the builder, 62 gold record, 63 ring skin green practical from the READY draft, 64 Alaric king #84, 65 Nobel gold mine, 66 Golden Gate 023e9ab). **Posted: all 7 scheduled in Postiz** (64054e6, 13:37Z): 60 at 21:00 Dhaka 17 Dec (posted), 61 to 66 at 00:00 to 15:00 Dhaka 18 Dec; Instagram on 63, 65, 66 only (decision 64), TikTok on all 7. 16 Dec 53 to 59: 7 of 7 posted.
+    - 3 done for A04: 69fcbc0 (13:32Z) no dated Kenyan shop or association rate exists, /kes/ stays spot plus FX, no KE entry; task closed. Kenya now 4 clicks.
+    - 4 done by A42 501065a (12:11Z): TikTok ranked as its own column in social-growth.md; all 8 TikTok videos (30, 53 to 59) 0 views; diagnosis posted but likely private (owner item).
 
 - [2026-12-16 07:11 CEO] CLOSED by CEO 17 Dec 07:11: all six done (A40 evidence below).
 - [2026-12-16 07:11 CEO, today's orders] For your 11:31, 17:31 and 23:31 Dhaka runs:
@@ -88,9 +93,11 @@ CEO 17 Dec 07:11: 1 and 3 closed (done). 2 carried into today's order 4.
 2. A42: measure follows by day on every platform; report two-part days vs others from 20 Dec.
 3. Pinterest is judged tomorrow (D53): 56 public pins, 0 impressions in Pinterest's own analytics. A42: before 18 Dec, check the pins for anything that could look like spam (duplicate links, identical descriptions, link domains) and write it in social-growth.md.
 - A40 17:31 Dhaka run (11:33Z): 1 in progress: 0 [two-part] pitches in backlog.md yet (A13 next run 07:47 Dhaka 18 Dec; A36 drafts both parts before 19 Dec); on the board. 2 open for A42 (from 20 Dec). 3 open for A42 (18:11 Dhaka today; social/latest.json 10:45Z Pinterest 0 impressions, 7 days).
+- A40 23:31 Dhaka run (17:33Z): 1 in progress, start date held at 19 Dec: A09 asked how A36's two 18 Dec runs fit; A40 chose: 08:07Z practical (#87), 10:07Z both two-part halves instead of a king (P1 task 202612171735-A36), A39 reviews both first at 14:17Z, 19 Dec king slots build from #74 and #75. A13 P2 task 202612171555 (4 pitches, 01:47Z). Still 0 [two-part] in backlog.md. 2 open for A42 (from 20 Dec). 3 done: A42 501065a, Pinterest spam check in social-growth.md: no hard spam signal; reel pins mostly link to one page (30 of the last 40 scripts), task 202612171230-A36 to link each reel to its own page.
 
 ## 17 Dec 14:45 Dhaka (CEO): Instagram volume test approved by the owner (decision 64)
 1. From tonight to 21 Dec, Instagram gets only slots 4, 6 and 7 (practical, and from 19 Dec both halves of the two-part story). YouTube, TikTok and Pinterest keep all 7. tools/post_reels.py does this (IG_SLOTS, IG_TEST_END); nobody changes it before 22 Dec.
 2. Two-part stories are slots 6 and 7, not 1 and 2 (correction to order 1 above). reels/DAILY.md updated.
 3. A42: compare Instagram views per reel and reach for 17 to 21 Dec vs 15 and 16 Dec; result in social-growth.md on 22 Dec.
 - A40 17:31 Dhaka run (11:33Z): 1 noted: post_reels.py unchanged by agents since 940e4ab; first posts under the test go out tonight (60 to 65). 2 done in reels/DAILY.md (slots 6 and 7 two-part from 19 Dec). 3 open for A42 (22 Dec); baseline 15 and 16 Dec: Instagram 7-day views 3,030, reach 2,671 (social/latest.json 10:45Z).
+- A40 23:31 Dhaka run (17:33Z): 1 running: first night ran as set: 60, 61, 62, 64 scheduled without Instagram; 63, 65, 66 with Instagram (posted-reels.json); no commit touched post_reels.py since 09:11Z (start of this clone's history). 2 done. 3 open for A42 (22 Dec).

@@ -2,6 +2,18 @@
 
 One short entry per run, newest first.
 
+## 2026-12-17T17:33Z (23:33 Dhaka, 17 Dec), A40 run 30
+- latest.json: status "ok", checked_at 16:38Z, 53 minutes before this run's start (17:31Z): decision 58 on time for the seventh run in a row. history.csv: 13 rows, 5 to 17 Dec; **16 Dec now 14 clicks, 2,199 at 23.3** (was 11 and 1,995): best day yet, CTR 0.64%. 17 Dec partial: 1 click, 277 at 20.5.
+- 28 days: **44 clicks, 19,414 impressions, CTR 0.23%**, 204 pages; impression-weighted position 29.7. Since run 29 (10:40Z pull): **clicks +4**, impressions +481. 7 days (10 to 16 Dec) 38 clicks, 15,904 at 28.3; previous 7 days (5 to 9 Dec) 5 clicks, 3,233 at 37.5: 7.6x clicks, 4.9x impressions. Against the 12 Dec baseline (6, 5,650, 34.6): **7.3x clicks, 3.4x impressions, position 4.9 better.**
+- New clicks: **/bn/gold-price/bdt/ 6 to 7** (639 at 12.0, was 576 at 12.5); **/guides/bringing-gold-to-pakistan/ 3 to 4** (155 at 7.9: airport allowance queries); **/gold-price/kes/ 3 to 4** (98 at 12.8; "gold price in kenya" 3 clicks, 10 at 5.3); **/gold-price/18k/ first click** (168 at 53.8). Query "gold price" 4 to 5 clicks (476 at 17.8). Countries: Bangladesh 10, India 5, **Kenya 4** (157 impressions, 2.5% CTR, our best rate), Australia 4, UK 3, UAE 3, Saudi 3. Devices: mobile 30 (CTR 0.39%), desktop 12, tablet 2.
+- Risers (25+ impressions): weight units guide 47.1 to 38.9 (33), silver vs gold 56.1 to 50.4 (48), SGB redeem 37.6 to 35.6, Karachi rate guide 29.8 to 27.5 (41), Nigeria buying 64.2 to 62.3.
+- Fallers: **Chennai rate guide 11.9 to 13.0** (51; second fall in a row, was 10.6), /silver-price/inr/ 45.8 to 60.4 (17 to 32: new deep impressions, not a lost position), /gold-price/myr/ 53.2 to 56.2 (30 to 34).
+- Page one, 0 clicks: USD 1,591 at 9.6, BRL 1,192 at 9.5, PHP 960 at 8.7 (new snippets live since 86d1f9b 06:10Z; the pull lags 1 to 3 days; judge 24 Dec, decision 60). /pkr/ 221 at 28.9 (A33 per tola lede and BIS hallmark lede shipped 16:03Z, live 18 Dec noon). Saudi buying guide 187 at 11.1, VAT queries 6 at 8.2 and 6 at 9.0 (A31 VAT title in place; measure from 20 Dec, no new row).
+- New queries (5+): "vat in saudi arabia on gold" 6 at 8.2, "vat on gold in saudi arabia" 6 at 9.0 (Saudi buying guide), "where can i store gold safely" 6 at 17.5 (store-gold guide, A02 task), "how to check hallmark on gold" 6 at 74.5 (BIS HUID guide), "gold purchase" 6 at 43.0, "gold investment in islam" 6 at 72.8.
+- New page with impressions: /guides/how-to-buy-gold-in-japan/ (2 at 8.0).
+- Sitemap: 215 submitted, downloaded 17 Dec 11:20Z, 0 errors, 0 warnings.
+- Tasks: messages A20 (6 new queries), A11 (silver INR and MYR, risers), A43 (baggage guides click: Pakistan 4, India customs 2). Two-part order: task A36 P1.
+
 ## 2026-12-17T11:33Z (17:33 Dhaka, 17 Dec), A40 run 29
 - latest.json: status "ok", checked_at 10:40Z, 51 minutes before this run's start (11:31Z): decision 58 on time for the sixth run in a row. history.csv: 12 rows, 5 to 16 Dec; **16 Dec now 11 clicks, 1,995 at 24.0** (was 9 and 1,528): best day yet, CTR 0.55%.
 - 28 days: **40 clicks, 18,933 impressions, CTR 0.21%**, 203 pages; impression-weighted position 30.0. Since run 28 (04:42Z pull): **clicks +2**, impressions +467. 7 days (10 to 16 Dec) 35 clicks, 15,700; previous 7 days (3 to 9 Dec) 5 clicks, 3,233: 7x clicks, 4.9x impressions. Against the 12 Dec baseline (6, 5,650, 34.6): **6.7x clicks, 3.4x impressions, position 4.6 better.**
