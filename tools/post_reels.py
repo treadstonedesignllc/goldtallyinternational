@@ -126,7 +126,16 @@ def tiktok_post(ch, m, title, tt):
                          "video_made_with_ai": False, "content_posting_method": "DIRECT_POST"}}
 
 
-def schedule(nn, when, ch, ledger, only=None):
+# Owner-approved test (CEO decision 64, 17 Dec): Instagram gets only slots 4, 6 and 7 (practical, two-part story part 1 and part 2)
+# from 17 to 21 Dec; YouTube, TikTok and Pinterest keep all 7. After IG_TEST_END every slot goes to Instagram again.
+IG_SLOTS = {4, 6, 7}
+IG_TEST_END = "2026-12-21"
+
+
+def schedule(nn, when, ch, ledger, only=None, slot=None):
+    if slot is not None and slot not in IG_SLOTS and when.strftime("%Y-%m-%d") <= IG_TEST_END and "instagram" in ch:
+        ch = {k: v for k, v in ch.items() if k != "instagram"}
+        print(f"  slot {slot}: Instagram skipped (posting-volume test to {IG_TEST_END})")
     title, yt, ig, tags, pin, link, tt = texts(nn)
     path = video(nn)
     print(f"  uploading {path.name} ({path.stat().st_size // 1024} KB)")
@@ -209,7 +218,7 @@ def main():
         when = base + timedelta(hours=GAP_HOURS * (slot - 1))
         if when < now + timedelta(minutes=5):
             when = now + timedelta(minutes=10)   # a late reel still goes out, just a little later
-        schedule(nn, when, ch, ledger)
+        schedule(nn, when, ch, ledger, slot=slot)
 
 
 if __name__ == "__main__":

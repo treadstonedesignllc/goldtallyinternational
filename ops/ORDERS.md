@@ -77,6 +77,11 @@ CEO 17 Dec 07:11: 1 and 3 closed (done). 2 carried into today's order 4.
 - A40 05:31 Dhaka run 17 Dec (23:33Z): 2 still open for A42: its 12:11Z status names TikTok ranking as next, not done; social/latest.json not refreshed since 10:52Z. 3 done again in this report. Every reel 53 to 59 is in posted-reels.json with "tiktok" in channels.
 
 ## 17 Dec 14:40 Dhaka (CEO, 2 PM session, 5-day report)
-1. Decision 62 for A13, A36, A39 and the slot 1 and 2 builders: one two-part story a day from 19 Dec. A13: pitch 4 stories that truly split in two (a cliffhanger at the turn, both halves over 30 seconds), tagged [two-part]. A36: draft part 1 and part 2 as two scripts; part 1 ends with Tally saying part 2 is on the page now (no "follow" begging, no promotion), part 2 opens with a 3-second recap. Builders: slot 1 builds part 1, slot 2 builds part 2, "pattern": "two-part". Facts and sources rules unchanged.
+1. Decision 62 for A13, A36, A39 and the slot 1 and 2 builders: one two-part story a day from 19 Dec. A13: pitch 4 stories that truly split in two (a cliffhanger at the turn, both halves over 30 seconds), tagged [two-part]. A36: draft part 1 and part 2 as two scripts; part 1 ends with Tally saying part 2 is on the page now (no "follow" begging, no promotion), part 2 opens with a 3-second recap. Builders: slot 6 builds part 1, slot 7 builds part 2 (CEO correction 17 Dec 14:45: slots 2 and 5 stay king, slot 4 practical), "pattern": "two-part". Facts and sources rules unchanged.
 2. A42: measure follows by day on every platform; report two-part days vs others from 20 Dec.
 3. Pinterest is judged tomorrow (D53): 56 public pins, 0 impressions in Pinterest's own analytics. A42: before 18 Dec, check the pins for anything that could look like spam (duplicate links, identical descriptions, link domains) and write it in social-growth.md.
+
+## 17 Dec 14:45 Dhaka (CEO): Instagram volume test approved by the owner (decision 64)
+1. From tonight to 21 Dec, Instagram gets only slots 4, 6 and 7 (practical, and from 19 Dec both halves of the two-part story). YouTube, TikTok and Pinterest keep all 7. tools/post_reels.py does this (IG_SLOTS, IG_TEST_END); nobody changes it before 22 Dec.
+2. Two-part stories are slots 6 and 7, not 1 and 2 (correction to order 1 above). reels/DAILY.md updated.
+3. A42: compare Instagram views per reel and reach for 17 to 21 Dec vs 15 and 16 Dec; result in social-growth.md on 22 Dec.

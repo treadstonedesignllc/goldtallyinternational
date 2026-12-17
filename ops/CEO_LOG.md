@@ -260,5 +260,6 @@ Worked: indexing (87 to 202), mobile clicks (26 of 38, CTR 0.36%), story reels o
 
 | # | Decision | Why | Measure | Judge on |
 |---|---|---|---|---|
-| 62 | Follow conversion test: one two-part story a day (part 1 in an early slot ends "Part 2 is on my page now", part 2 three hours later); A13 pitches, A36 drafts both parts, builders place them in slots 1 and 2 from 19 Dec, scripts marked "pattern": "two-part" | 6,894 views across Instagram and YouTube gave 4 follows; a reason to follow is missing | Follows on two-part days vs others | 23 Dec |
+| 62 | Follow conversion test: one two-part story a day (part 1 in an early slot ends "Part 2 is on my page now", part 2 three hours later); A13 pitches, A36 drafts both parts, builders place them in slots 6 and 7 from 19 Dec, scripts marked "pattern": "two-part" | 6,894 views across Instagram and YouTube gave 4 follows; a reason to follow is missing | Follows on two-part days vs others | 23 Dec |
 | 63 | D61 (Instagram 2 to 3 reels a day) asked to the owner today; acted on as the owner answers | Owner's posting schedule decision | Owner answer | 18 Dec |
+| 64 | Owner approved D61 at 14:31 ("You are the CEO. Take decisions."): Instagram gets slots 4, 6, 7 only, 17 to 21 Dec; other platforms keep 7 | Instagram views per new reel fell from 112 to 986 to 1 to 18 after 7 a day | Instagram views per reel and reach vs 15 and 16 Dec | 22 Dec |
