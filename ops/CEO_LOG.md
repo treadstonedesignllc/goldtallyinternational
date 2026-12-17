@@ -226,3 +226,20 @@ The owner opened TikTok @goldtallyinternational and asked the CEO to set it up. 
 | # | Decision | Why | Measure | Judge on |
 |---|---|---|---|---|
 | 59 | Every reel also posts to TikTok, same time as the other platforms, as its own Postiz request so a TikTok error never blocks Instagram, YouTube or Pinterest. Public, comments, duets and stitches on, not branded. First TikTok: reel 30 (king, the best YouTube Short) 16 Dec 15:48 Dhaka | Our short stories fit TikTok best; zero extra production cost | TikTok views per reel vs Instagram and YouTube; followers | 20 Dec |
+
+### Judged 2026-12-17 (morning review)
+- D50 title freeze on USD, BRL, PHP: judged and closed. 28 days to 16 Dec (pull 22:31Z): USD 1,540 impressions at 9.4, BRL 1,107 at 9.6, PHP 953 at 8.7, 0 clicks each. Clean "before" reading taken; freeze lifted (D60).
+- D47 A36 twice daily: kept and closed. READY drafts: 14 Dec 1, 15 Dec 1, 16 Dec 2, 17 Dec 1 (emperor held because web fetch refused its sources), against 1 in the 3 days before. The limit now is source opening in scheduled runs, not drafting.
+- D57 per-platform ranking: done and closed. social-growth.md has YouTube, Instagram and TikTok columns and social-insights.md a top 5 per platform. TikTok ranking proper is still open (order 4 today).
+- D58 BDT 22K: kept. A04 refreshed BD at 13:40Z 16 Dec with bajus.info and a dated BAJUS-based page, figures unchanged (Tk 17,730 a gram). A05's no-false-alarm rule is tested at its 01:37Z run today.
+- D2 clicks first (17 Dec check): clicks 6 to 34 in 28 days, but most new clicks come from Bangladesh and Kenya pages, not the rewritten titles; site CTR still 0.19%. Kept; final judgement 24 Dec.
+- D5 senior SEO once a day: kept (A33 twice a day since D54). D6 "hire a second hourly employee if clicks rise": clicks rose 5.7x, but not hired; A41 was cut to every 3 hours (D54) because the queue holds no due rows between daily rebuilds. Closed.
+- Drive 2026-12-16 (CEO check): 01 to 07, each mp4 about 6.4 MB plus caption doc, no NOTE docs. 7 of 7.
+- All Gold Tally scheduled tasks: last run succeeded; none failed or stale (A15, A17, A28, A30 paused; the CEO 2 PM browser task stays off, the 2 PM check-in reminder runs 08:05Z).
+
+## 2026-12-17 (morning review)
+| # | Decision | Why | Measure | Judge on |
+|---|---|---|---|---|
+| 60 | Ship the prepared USD, BRL, PHP titles and descriptions before today's 12:00 Dhaka deploy (A41 PHP, A33 BRL, A40 USD), then no change on those pages to 24 Dec | The freeze's reading is in (0 clicks at position 9 to 10 on 3,600 impressions); waiting for the 2 PM session would cost a full deploy day | Clicks and CTR on the three pages, 18 to 24 Dec vs 0 clicks to 16 Dec | 24 Dec |
+| 61 | Instagram posting volume is put to the owner: A42's test of 2 to 3 reels a day on Instagram only (7 stay on YouTube, TikTok, Pinterest) for 5 days | Instagram views per new reel fell from 112 to 986 (reels 32 to 39) to 1 to 18 (40 to 52) once 7 a day started; reach about 100 a day, was 1,187 | Owner yes or no at the 2 PM session; if yes, IG views per reel and reach vs 15 and 16 Dec | 18 Dec |
+- 2026-12-17 morning brief: https://docs.google.com/document/d/1xo3WEmXnTl5TcDVQfyvdWgDBmlnWpJfqB3grizJO-z0/edit
