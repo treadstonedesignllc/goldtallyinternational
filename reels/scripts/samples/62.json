@@ -1,1 +1,276 @@
-{}
+{
+ "id": "sample-62",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "music": "upbeat",
+ "title": "The first gold record was spray-painted",
+ "lesson": "Glenn Miller's \"Chattanooga Choo Choo\", recorded in 1941, sold 1.2 million copies, and on 10 February 1942, during a live radio broadcast, RCA Victor presented him with a framed copy of the record sprayed with gold paint. Guinness lists it as the first gold disc. Official gold records from the US record industry (RIAA) only began in 1958.",
+ "surprise": "The first gold record was not gold at all: it was an ordinary record sprayed with gold paint.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "museum",
+   "camera": "punch",
+   "prop": {
+    "type": "goldvinyl",
+    "pos": "right"
+   },
+   "title": "The first gold record wasn't gold.",
+   "highlight": [
+    "wasn't",
+    "gold."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "wasn't",
+     "s": "impact"
+    },
+    {
+     "at": "sprayed",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "The very first gold record wasn't gold. It was just sprayed with paint."
+  },
+  {
+   "type": "story",
+   "setting": "museum",
+   "prop": {
+    "type": "goldvinyl",
+    "pos": "right"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "paint",
+     "s": "pop"
+    }
+   ],
+   "say": "So how did a can of paint start one of music's biggest awards?"
+  },
+  {
+   "type": "goldrec",
+   "mode": "spin",
+   "title": "Where it starts",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "1941.",
+     "s": "pop"
+    },
+    {
+     "at": "Glenn",
+     "s": "ding"
+    },
+    {
+     "at": "Chattanooga",
+     "s": "whoosh"
+    }
+   ],
+   "say": "It's 1941. Glenn Miller and his band record a song called Chattanooga Choo Choo."
+  },
+  {
+   "type": "goldrec",
+   "mode": "count",
+   "title": "A smash hit",
+   "cue": "million",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "smash.",
+     "s": "pop"
+    },
+    {
+     "at": "February",
+     "s": "whoosh2"
+    },
+    {
+     "at": "million",
+     "s": "impact"
+    },
+    {
+     "at": "copies.",
+     "s": "coin"
+    }
+   ],
+   "say": "It's a smash. By February 1942, it has sold 1.2 million copies."
+  },
+  {
+   "type": "goldrec",
+   "mode": "radio",
+   "title": "Live on air",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "live",
+     "s": "pop"
+    },
+    {
+     "at": "RCA",
+     "s": "whoosh"
+    },
+    {
+     "at": "gold",
+     "s": "ding"
+    }
+   ],
+   "say": "So on February 10th, live on the radio, his record company, RCA Victor, hands him a gold record."
+  },
+  {
+   "type": "goldrec",
+   "mode": "spray",
+   "title": "The twist",
+   "riser": true,
+   "cue": "sprayed",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "whoosh2"
+    },
+    {
+     "at": "copy",
+     "s": "pop"
+    },
+    {
+     "at": "sprayed",
+     "s": "whoosh"
+    },
+    {
+     "at": "paint.",
+     "s": "impact"
+    }
+   ],
+   "say": "But here's the twist. It was just a copy of his record, in a frame, sprayed with gold paint."
+  },
+  {
+   "type": "goldrec",
+   "mode": "official",
+   "title": "The idea stuck",
+   "cue": "official",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "stuck.",
+     "s": "pop"
+    },
+    {
+     "at": "1958,",
+     "s": "impact"
+    },
+    {
+     "at": "official.",
+     "s": "ding"
+    }
+   ],
+   "say": "And the idea stuck. In 1958, America's record industry made gold records official."
+  },
+  {
+   "type": "story",
+   "setting": "museum",
+   "prop": {
+    "type": "goldvinyl",
+    "pos": "right"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "happy",
+     "pose": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "honours",
+     "s": "pop"
+    },
+    {
+     "at": "paint.",
+     "s": "coin"
+    }
+   ],
+   "say": "So one of music's biggest honours began as a can of gold paint."
+  },
+  {
+   "type": "end",
+   "line": "The first gold record was just paint",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "The very first gold record wasn't gold. It was sprayed with paint.\n\nIn 1941 Glenn Miller and his orchestra recorded \"Chattanooga Choo Choo\". It became a smash, and by February 1942 it had sold 1.2 million copies. On 10 February 1942, during a live radio broadcast, his record company RCA Victor presented him with a gold record: a framed copy of the record, sprayed with gold paint.\n\nThe idea stuck. In 1958 the Recording Industry Association of America began awarding official gold records. So one of music's biggest honours began as a can of gold paint.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#goldrecord",
+  "#musichistory",
+  "#glennmiller",
+  "#didyouknow",
+  "#goldfacts"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-first-gold-record",
+ "sources": [
+  "NPR, 10 Feb 2017, How 'Chattanooga Choo Choo' became the world's first gold record (transcript npr.org/transcripts/514522626): by February 10, 1942, more than 1.2 million copies sold; presented during a live radio broadcast by RCA Victor; in 1958 Perry Como's 'Catch A Falling Star' earned the first RIAA gold",
+  "Coloradan (University of Colorado Boulder), 1 Dec 2017, Origins: Gold record: a framed copy of the record sprayed with gold paint, given during a live broadcast; in 1958 the RIAA began awarding gold records",
+  "Guinness World Records, First 'gold' disc music award: 10 February 1942; the first actual golden disc was sprayed by RCA Victor",
+  "Wikipedia, Chattanooga Choo Choo: recorded May 7, 1941, for RCA Victor's Bluebird label; gold disc on February 10, 1942, for 1,200,000 sales"
+ ]
+}
