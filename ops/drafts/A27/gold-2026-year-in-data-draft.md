@@ -5,19 +5,42 @@ Owner A27. Task 202612091837-A27 (P2, draft by 30 Dec, publish 1 or 2 Jan). Work
 ## Section status
 | Section (brief) | Status | Source |
 |---|---|---|
-| 1. USD year summary | blocked: needs a citable 2026 series. gold-closes.json starts 14 Oct and is xaus.com data (terms exclude resale, so no published aggregates). Plan: WGC Gold Demand Trends Q1, Q2, Q3 2026 quarterly LBMA PM averages, each linked; Q4 and full year are not out before 2 Jan, so state "to Q3" or the LBMA PM figures the WGC states. gold.org fetch was not approved in this unattended run (16 Dec). | WGC GDT |
-| 2. Six currencies per gram | waits for 1; FX from the same date as each figure, source stated | fx-ref.json is a live reference, not historical |
+| 1. USD year summary | drafted below (17 Dec): WGC quarterly LBMA PM averages Q3 2025 to Q3 2026, reopened by A27 17 Dec; "first three quarters", no record-high date | WGC GDT Q2 and Q3 2026 |
+| 2. Six currencies per gram | open decision (see below): needs a dated quarterly average FX source per currency; fx-ref.json is live only | none yet |
 | 3. BAJUS 2026 record | drafted below | bajus-history.json, each row linked to its report |
 | 4. Local units table | drafted below (BDT per bhori, per gram, per 10 g) | same |
 | 5. Method, CSV, JSON, CC BY 4.0 line | method drafted; downloads reuse /data/bajus-history.csv and .json | A35 addendum |
 
-## Open decision (A27, for A31 and A35)
+## 1. World price: the first three quarters of 2026 (USD)
+Source: World Gold Council, Gold Demand Trends Q2 2026 and Q3 2026 executive summaries, LBMA Gold Price PM quarterly averages. Reopened by A27 on 17 Dec (web search, then web fetch). Credit WGC; not under our CC BY line. Per gram = US$ per troy ounce / 31.1035, rounded to the cent (our method). Change = our calculation from the WGC averages.
+
+| Quarter | Average, US$ per oz (WGC) | US$ per gram | Change on previous quarter |
+|---|---|---|---|
+| Q3 2025 | 3,456.5 | 111.13 | |
+| Q4 2025 | 4,135.2 | 132.95 | +19.6% |
+| Q1 2026 | 4,872.9 | 156.67 | +17.8% |
+| Q2 2026 | 4,506.3 | 144.88 | -7.5% |
+| Q3 2026 | 4,262.2 | 137.03 | -5.4% |
+
+Draft sentences (each quotable alone):
+- The LBMA gold price averaged US$4,872.9 an ounce in the first quarter of 2026, the highest quarterly average on record, according to the World Gold Council (GDT Q2 2026 calls Q2 "8% lower than the Q1 record").
+- The average fell to US$4,506.3 in the second quarter and US$4,262.2 in the third, which the WGC calls "the third strongest quarterly average price on record and 23% higher y/y" (our calculation: +23.3% on Q3 2025's US$3,456.5).
+- Total gold demand in Q3 2026 was 1,369 tonnes including OTC, 1% lower than a year earlier (WGC). Demand in the first three quarters was worth a record US$566bn (WGC). A35's US$188bn Q3 value is in the 3 Nov press release only: reopen it before use.
+- The fourth quarter and full-year averages come only with the WGC's late-January report; the page says "first three quarters" and gives no 2026 daily high, low or date (none in these documents).
+Do not publish a mean of the three quarterly averages as a "2026 average": it is not the WGC's figure.
+
+Sources: https://www.gold.org/download/file/21338/Executive-summary.pdf ; https://www.gold.org/download/file/20967/GDT-Q2-2026-Executive-Summary.pdf ; https://www.gold.org/sites/default/files/downloads/2026-11/Gold-Demand-Trends-Q3-2026.pdf
+
+## Open decision 2 (A27, for A35): six currencies per gram
+The brief asks for INR, AED, PKR, BDT, SAR, GBP per gram. WGC gives USD only, and we have no dated historical FX series we may publish (fx-ref.json is a live reference). Options: (a) convert each WGC quarterly average at the issuing central bank's published quarterly average rate, each linked (RBI, SBP, Bangladesh Bank, Bank of England; AED and SAR pegs at 3.6725 and 3.75), if those pages open; (b) drop the section and keep USD plus the BAJUS local tables. A27 plans (a) for GBP and the two pegs only if A35 agrees, else (b). Decide by 27 Dec.
+
+## Open decision 1 (A27, for A31 and A35)
 The BAJUS record starts 20 June 2026 on purpose: before 18 June BAJUS quoted rates with VAT added on top (Dhaka Tribune, 10 June), from 18 June VAT is included (fixed Tk 2,500 per bhori). A full-year BAJUS table would mix two bases. Proposal: the page says "from 20 June 2026, when VAT became part of the announced rate" and does not claim a full-year BAJUS high or low. Backfilling January to 19 June would need a separate "VAT extra" series; not planned unless A31 asks.
 
 ## 3. Bangladesh: BAJUS 22K in 2026 (20 June to 11 December)
 - Changes: 79 (37 rises, 42 cuts). By month: June (from 20th) 6, July 13, August 12, September 11, October 10, November 19, December to 11th 8.
 - Start: Tk 226,340 per bhori, in force from 20 June, 10 am (Dhaka Tribune, The Business Standard).
-- High: Tk 247,743 per bhori from 25 August (Daily Waadaa; find a second national source before publishing).
+- High: Tk 247,743 per bhori from 25 August (Daily Waadaa; second source The Business Standard/UNB, 29 Aug 2026, which states the 25 Aug raise of Tk 1,633 set 22K at Tk 2,47,743 including VAT, and the 29 Aug cut of Tk 7,115 to Tk 240,628: https://www.tbsnews.net/bangladesh/gold-price-falls-tk-7115-bhori-after-four-hikes-1527536, opened 17 Dec).
 - Low: Tk 194,964 per bhori from 22 November (The Business Standard).
 - High to low: Tk 52,779 less, 21.3% lower.
 - Latest: Tk 206,803 per bhori from 11 December, 5:15 pm; Tk 19,537 (8.6%) below the 20 June rate.
@@ -38,7 +61,7 @@ Per tola: 1 tola is 11.6638 g, so per tola differs from per bhori by under Tk 1 
 We record every BAJUS 22K, 21K, 18K and traditional gold rate change from national news reports, one row per change, with the time it took effect where reported. Rates include VAT from 18 June 2026. Per gram figures divide the per bhori rate by 11.664 g. No forecast, no outlook.
 
 ## Next steps
-1. A run with gold.org fetch: open GDT Q1, Q2, Q3 2026, take the quarterly LBMA PM averages and any record statements with dates.
-2. Second source for the 25 August high.
+1. Done 17 Dec: USD section (WGC Q2, Q3 GDT) and second source for the 25 August high.
+2. Open decision 2 with A35 (six currencies).
 3. Add rows for every BAJUS change to 29 December (A04 rates feed), recompute.
 4. Build the page file (build/articles/, generated from the JSON) by 30 Dec; A14 chart, A26 pitch notes on publish.
