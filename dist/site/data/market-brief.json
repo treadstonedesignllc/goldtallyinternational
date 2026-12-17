@@ -1,163 +1,147 @@
 {
-  "updated": "2026-12-17T00:21:00Z",
-  "price_note": "Spot gold was $3,659.00 an ounce at 5:01 p.m. New York time on Wednesday 16 December, down $43.80 or 1.18% on the day, as the dollar index traded above 106, Kitco reported.",
+  "updated": "2026-12-17T06:24:00Z",
+  "price_note": "Spot gold held just above $3,650 an ounce on Thursday 17 December, near two-week lows after a fall to $3,640 on Wednesday, Trading Economics reported.",
   "fundamental": {
-    "score": -0.55,
+    "score": -0.73,
     "confidence": "Medium"
   },
-  "headline": "Gold ends Wednesday 1.2% lower at $3,659 as the dollar holds above 106 before ECB and BoE decisions",
-  "summary": "Spot gold ended Wednesday down 1.18% at $3,659.00 an ounce as the dollar index held above 106, near its highest level of the year, and the 10-year Treasury yield rose to around 4.90%, Kitco reported. Traders price a chance of about 80% of another Fed rate rise in January, according to CME FedWatch, and the European Central Bank and the Bank of England are both expected to raise rates on Thursday 17 December. Iran's moves to control shipping in the Strait of Hormuz, reports of four tankers exploding near the strait and the Bank of Korea's first gold purchase in 13 years work against the pressure from rates and the dollar. Bearish weight is 6 and bullish weight 3 out of 11, a reading of -0.55 with medium confidence, up from -0.73, because a fall in the US flash PMI to 51.3 now leaves US data mixed rather than pointing to more rate rises.",
+  "headline": "Gold holds near $3,650 and two-week lows as the dollar reaches a 21-month high before ECB and BoE decisions",
+  "summary": "Spot gold held just above $3,650 an ounce on Thursday 17 December, near two-week lows, as the dollar index reached fresh 21-month highs, Trading Economics reported. Markets price a chance of about 80% of a Fed rate rise in January, and the European Central Bank and the Bank of England are both expected to raise rates later on Thursday, with the Bank of Japan deciding on Friday. Reports from Iran of four tankers exploding in the Strait of Hormuz and further attacks on tankers across the Gulf work against the pressure from rates and the dollar. Bearish weight is 6 and bullish weight 2 out of 11, a reading of -0.73 with medium confidence, down from -0.55, because the Reserve Bank of Australia's sale of about half its gold now offsets the support from official buying.",
   "factors": [
     {
       "name": "US interest rates",
       "direction": "bearish",
       "weight": 3,
-      "detail": "The Fed raised its target range by a quarter point to 4.00% to 4.25% on 9 December, and its projections pointed to two more quarter-point rises in 2027. Traders price a chance of about 80% of another rise in January, according to CME FedWatch, FXStreet reported. Fed Vice Chair for Supervision Michelle Bowman said on 16 December that incoming data would decide her view for the January meeting, Kitco reported. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
+      "detail": "Markets price a chance of about 80% of a quarter-point Fed rate rise in January and about 50% for March, Trading Economics reported on 17 December; CME FedWatch showed 83% for January on 16 December. New York Fed President John Williams said more rate rises may be needed next year and moved his forecast for inflation returning to 2% to 2029 from 2028. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
       "source": {
-        "title": "FXStreet: Gold slips over 1% as US Dollar hits fresh 21-month high",
-        "url": "https://www.fxstreet.com/news/gold-slips-over-1-as-us-dollar-hits-fresh-21-month-high-202612161100"
+        "title": "Trading Economics: Gold news, 16 and 17 December 2026",
+        "url": "https://tradingeconomics.com/commodity/gold/news/540346"
       }
     },
     {
       "name": "US dollar and Treasury yields",
       "direction": "bearish",
       "weight": 2,
-      "detail": "The dollar index traded above 106, near its highest level of the year, late on 16 December; the 10-year Treasury yield climbed to around 4.90% and the 2-year yield rose above 4.70%, Kitco reported. A strong dollar makes gold more expensive for buyers paying in other currencies, and higher yields raise the cost of holding gold.",
+      "detail": "The dollar index reached fresh 21-month highs on Thursday 17 December, and the US 10-year Treasury yield rose for a second session, Trading Economics reported. A strong dollar makes gold more expensive for buyers paying in other currencies, and higher yields raise the cost of holding gold.",
       "source": {
-        "title": "Kitco: Gold and silver prices decline as U.S. dollar tests yearly highs, Wall Street rebounds",
-        "url": "https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-decline-us-dollar-tests-yearly-highs-wall-street"
+        "title": "Trading Economics: Gold news, 16 and 17 December 2026",
+        "url": "https://tradingeconomics.com/commodity/gold/news/540346"
       }
     },
     {
       "name": "Rate rises abroad",
       "direction": "bearish",
       "weight": 1,
-      "detail": "The European Central Bank and the Bank of England are both expected to raise interest rates on Thursday 17 December, and the Bank of Japan decides on Friday 18 December, Kitco reported. UK inflation held at 3.6% in November, below the 3.7% expected, Newsquawk reported. Higher rates in other major economies add to the global rise in the cost of holding gold.",
+      "detail": "The European Central Bank and the Bank of England are widely expected to raise interest rates on Thursday 17 December, and the Bank of Japan may follow on Friday 18 December, Trading Economics reported. Higher rates in other major economies add to the global rise in the cost of holding gold.",
       "source": {
-        "title": "Kitco: Gold and silver prices decline as U.S. dollar tests yearly highs, Wall Street rebounds",
-        "url": "https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-decline-us-dollar-tests-yearly-highs-wall-street"
+        "title": "Trading Economics: Gold news, 16 and 17 December 2026",
+        "url": "https://tradingeconomics.com/commodity/gold/news/540346"
       }
     },
     {
       "name": "US economic data",
       "direction": "neutral",
       "weight": 1,
-      "detail": "US retail sales were unchanged in November, while sales excluding autos and gasoline rose 0.7%. The flash S&P Global composite PMI fell to 51.3 in December from 53.7; Chris Williamson of S&P Global Market Intelligence said the readings were consistent with annual growth of about 1% in December, Kitco reported. Firm spending supports the case for further rate rises, while slower growth works against it.",
+      "detail": "US retail sales in the control group rose 0.7% in November against 0.4% expected, Trading Economics reported, which supports the case for further rate rises. The next US inflation reading, the November PCE price index, is due from the Bureau of Economic Analysis on 23 December; the October index was 3.8% higher than a year earlier.",
       "source": {
-        "title": "Kitco: Gold and silver prices decline as U.S. dollar tests yearly highs, Wall Street rebounds",
-        "url": "https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-decline-us-dollar-tests-yearly-highs-wall-street"
+        "title": "Trading Economics: Gold news, 16 and 17 December 2026",
+        "url": "https://tradingeconomics.com/commodity/gold/news/540346"
       }
     },
     {
-      "name": "Iran and the Strait of Hormuz",
+      "name": "Iran, the Strait of Hormuz and Gulf shipping",
       "direction": "bullish",
       "weight": 2,
-      "detail": "Iran said it has begun controlling all vessels passing through the Strait of Hormuz, and army official Ahmad Reza Pourdastan said \"we will certainly carry out offensive operations\" if the US naval blockade continues, the Seoul Economic Daily reported on 16 December. The IRGC Navy said four tankers exploded east and west of the strait, and the UK maritime agency reported an incident at the Fujairah anchorage, Newsquawk reported. The risk of wider fighting in the Gulf usually supports demand for safe assets.",
+      "detail": "Iran's IRGC navy said four tankers exploded and caught fire in the Strait of Hormuz on Wednesday evening, two after hitting naval mines west of the strait, Xinhua reported. Drones also struck tankers near Basra, a tanker was hit east of Ras Al Khafji and a tanker sank near Djibouti, The National reported. The risk of wider fighting in the Gulf usually supports demand for safe assets.",
       "source": {
-        "title": "Seoul Economic Daily: Iran Moves to Shut Hormuz Again, Warns of Strikes on U.S. Ships",
-        "url": "https://en.sedaily.com/world/2026/12/16/iran-moves-to-shut-hormuz-again-warns-of-strikes-on-us-ships"
+        "title": "Xinhua: 4 \"violating\" oil tankers explode in Hormuz Strait, says Iran's IRGC",
+        "url": "https://english.news.cn/20261217/841dfc824d074ec18683323c7d2be3cb/c.html"
       }
     },
     {
-      "name": "Central bank gold buying",
-      "direction": "bullish",
+      "name": "Central bank gold flows",
+      "direction": "neutral",
       "weight": 1,
-      "detail": "The Bank of Korea bought physical gold for the first time in 13 years, taking its holdings to 104.75 tonnes, Kitco reported on 16 December. Official purchases add to demand for gold.",
+      "detail": "The Reserve Bank of Australia said on 15 December it sold 36 tonnes of gold, about half its reserves, for A$7.2 billion, to cap gold at 10% of its unhedged reserves. Assistant Governor Christopher Kent said \"Our gold sales did not reflect a view on the prevailing gold price nor its future direction.\" Central banks bought 675 tonnes in the first nine months of 2026, up 6%, Al Jazeera reported. Official buying adds to demand, while the Australian sale adds to supply.",
       "source": {
-        "title": "Kitco: Gold and silver prices slide as markets digest mixed U.S. retail sales",
-        "url": "https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-slide-markets-digest-mixed-us-retail-sales-kitco-am"
+        "title": "Al Jazeera: Why has Australia sold half of its gold reserves?",
+        "url": "https://www.aljazeera.com/news/2026/12/16/why-has-australia-sold-half-of-its-gold-reserves"
       }
     },
     {
       "name": "Oil prices",
       "direction": "neutral",
       "weight": 1,
-      "detail": "US crude rose 3.1% to $78.46 a barrel and Brent 3.7% to $86.23 on 16 December, Kitco reported, after US crude stocks fell by about 2.07 million barrels against an expected rise, Newsquawk reported. Higher oil can revive inflation concerns and the case for rate rises, while the supply risk supports demand for safe assets.",
+      "detail": "Brent rose 2.1% to $88.02 a barrel and US crude 2% to $79.90 early on 17 December, about 5.5% higher over two sessions, after US crude stocks fell by 2.1 million barrels, The National reported. Higher oil can revive inflation concerns and the case for rate rises, while the supply risk supports demand for safe assets.",
       "source": {
-        "title": "Kitco: Gold and silver prices decline as U.S. dollar tests yearly highs, Wall Street rebounds",
-        "url": "https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-decline-us-dollar-tests-yearly-highs-wall-street"
+        "title": "The National: Oil prices climb for a second day as tanker attacks spread across the Gulf",
+        "url": "https://www.thenationalnews.com/business/energy/2026/12/17/oil-prices-climb-for-a-second-day-as-tanker-attacks-spread-across-the-gulf"
       }
     }
   ],
   "news": [
     {
-      "date": "2026-12-16",
-      "title": "Gold ends the New York day down 1.18% at $3,659 as the dollar index trades above 106",
-      "source": "Kitco",
-      "url": "https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-decline-us-dollar-tests-yearly-highs-wall-street",
+      "date": "2026-12-17",
+      "title": "Gold steadies above $3,650 near two-week lows as the dollar index reaches a fresh 21-month high",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/commodity/gold/news/540346",
       "impact": "bearish",
       "why": "A stronger dollar makes gold more expensive for buyers paying in other currencies."
     },
     {
-      "date": "2026-12-16",
-      "title": "IRGC Navy says four tankers exploded near the Strait of Hormuz; UK maritime agency reports an incident at Fujairah",
-      "source": "Newsquawk",
-      "url": "https://www.newsquawk.com/headlines/daily-asia-pac-opening-news---17th-december-2026",
-      "impact": "bullish",
-      "why": "Attacks on shipping in the Gulf usually raise demand for safe assets."
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Iran says it has begun controlling all vessels in the Strait of Hormuz and warns of strikes on US ships",
-      "source": "Seoul Economic Daily",
-      "url": "https://en.sedaily.com/world/2026/12/16/iran-moves-to-shut-hormuz-again-warns-of-strikes-on-us-ships",
-      "impact": "bullish",
-      "why": "Signs of wider conflict usually raise demand for safe assets."
-    },
-    {
-      "date": "2026-12-16",
-      "title": "US flash composite PMI falls to 51.3 in December from 53.7",
-      "source": "Kitco",
-      "url": "https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-decline-us-dollar-tests-yearly-highs-wall-street",
-      "impact": "bullish",
-      "why": "Slower growth can ease pressure for further Fed rate rises, which raise the cost of holding gold."
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Brent rises 3.7% to $86.23 and US crude 3.1% to $78.46 after a fall in US crude stocks",
-      "source": "Kitco",
-      "url": "https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-decline-us-dollar-tests-yearly-highs-wall-street",
+      "date": "2026-12-17",
+      "title": "Brent rises 2.1% to $88.02 as attacks on tankers spread across the Gulf",
+      "source": "The National",
+      "url": "https://www.thenationalnews.com/business/energy/2026/12/17/oil-prices-climb-for-a-second-day-as-tanker-attacks-spread-across-the-gulf",
       "impact": "neutral",
       "why": "Higher oil can revive inflation concerns, while the supply risk supports safe asset demand."
     },
     {
       "date": "2026-12-16",
-      "title": "UK inflation holds at 3.6% in November, below the 3.7% expected, before the Bank of England decision",
-      "source": "Newsquawk",
-      "url": "https://www.newsquawk.com/headlines/daily-asia-pac-opening-news---17th-december-2026",
-      "impact": "neutral",
-      "why": "The UK rate decision moves sterling and the dollar, which affect the dollar price of gold."
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Dollar index reaches a 21-month high near 106.29; markets price about 80% odds of a January Fed rise",
-      "source": "FXStreet",
-      "url": "https://www.fxstreet.com/news/gold-slips-over-1-as-us-dollar-hits-fresh-21-month-high-202612161100",
-      "impact": "bearish",
-      "why": "Expected rate rises and a strong dollar raise the cost of holding gold."
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Bank of Korea buys gold for the first time in 13 years, taking holdings to 104.75 tonnes",
-      "source": "Kitco",
-      "url": "https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-slide-markets-digest-mixed-us-retail-sales-kitco-am",
+      "title": "Iran's IRGC navy says four tankers exploded and caught fire in the Strait of Hormuz",
+      "source": "Xinhua",
+      "url": "https://english.news.cn/20261217/841dfc824d074ec18683323c7d2be3cb/c.html",
       "impact": "bullish",
-      "why": "Central bank purchases add to official demand for gold."
+      "why": "Attacks on shipping in the Gulf usually raise demand for safe assets."
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Gold falls to $3,640, its lowest since 2 December, as CME FedWatch shows 83% odds of a January Fed rise",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/commodity/gold/news/540346",
+      "impact": "bearish",
+      "why": "Expected rate rises raise the cost of holding gold, which pays no interest."
+    },
+    {
+      "date": "2026-12-16",
+      "title": "US retail sales control group rises 0.7% in November against 0.4% expected",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/commodity/gold/news/540346",
+      "impact": "bearish",
+      "why": "Firm spending supports the case for further Fed rate rises."
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Reserve Bank of Australia says it sold 36 tonnes of gold, about half its reserves, for A$7.2 billion",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/16/why-has-australia-sold-half-of-its-gold-reserves",
+      "impact": "bearish",
+      "why": "Official sales add to supply, though the bank said the sales did not reflect a view on the price."
     }
   ],
   "calendar": [
     {
       "when": "2026-12-17T12:00:00Z",
-      "event": "Bank of England rate decision and minutes",
+      "event": "Bank of England Monetary Policy Summary and minutes",
       "country": "UK",
-      "why": "A quarter-point rise to 4.25% is expected but seen as a close call; a rise abroad adds to the global rise in the cost of holding gold.",
-      "source": "https://www.bankofengland.co.uk/news/2025/september/monetary-policy-committee-dates-for-2026"
+      "why": "A quarter-point rise to 4.25% is expected in a close vote; a rise abroad adds to the global rise in the cost of holding gold.",
+      "source": "https://www.bankofengland.co.uk/events/upcoming-events"
     },
     {
       "when": "2026-12-17T13:15:00Z",
       "event": "European Central Bank monetary policy decision",
       "country": "EU",
-      "why": "A rise in the deposit rate to 2.75% is expected; ECB rates move the euro and the dollar, which affect the dollar price of gold.",
+      "why": "A rate rise is expected; ECB rates move the euro and the dollar, which affect the dollar price of gold.",
       "source": "https://ecb.europa.eu/press/calendars/mgcgc"
     },
     {
@@ -168,19 +152,33 @@
       "source": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
     },
     {
+      "when": "2026-12-23T13:30:00Z",
+      "event": "US Personal Income and Outlays for November, including the PCE price index",
+      "country": "US",
+      "why": "The PCE index is the Fed's preferred inflation measure and shapes the odds of further rate rises.",
+      "source": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "when": "2026-12-23T13:30:00Z",
+      "event": "US GDP third estimate for the third quarter of 2026",
+      "country": "US",
+      "why": "Growth figures affect expectations for Fed policy and the dollar.",
+      "source": "https://www.bea.gov/news/schedule"
+    },
+    {
       "when": "2026-12-30T19:00:00Z",
-      "event": "Minutes of the Fed meeting of 8 and 9 December (released three weeks after the decision)",
+      "event": "Minutes of the Fed meeting of 8 and 9 December",
       "country": "US",
       "why": "The minutes show how many officials favour further rate rises, which affect the cost of holding gold.",
-      "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+      "source": "https://www.federalreserve.gov/newsevents/2026-december.htm"
     }
   ],
   "watch": [
     "Rate decisions from the Bank of England at 12:00 GMT and the European Central Bank at 13:15 GMT on Thursday 17 December, and the Bank of Japan on Friday 18 December.",
-    "The dollar index above 106, near its highest level of the year, and the 10-year Treasury yield near 4.90%.",
-    "Market odds of a Fed rate rise in January, near 80%, and the Fed minutes on 30 December.",
-    "Iran's control of shipping in the Strait of Hormuz, its threats against US ships and reports of attacks on tankers.",
-    "Oil prices, with Brent near $86 after a 3.7% rise on Wednesday."
+    "The dollar index at 21-month highs and the US 10-year Treasury yield after two sessions of gains.",
+    "Market odds of a Fed rate rise in January, near 80%, the November PCE price index on 23 December and the Fed minutes on 30 December.",
+    "Attacks on tankers in the Strait of Hormuz and across the Gulf, and Brent near $88 a barrel.",
+    "Central bank gold flows after the Reserve Bank of Australia's sale of about half its holdings."
   ],
   "history": [
     {
@@ -354,6 +352,10 @@
     {
       "updated": "2026-12-17T00:21:00Z",
       "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-17T06:24:00Z",
+      "fundamental": -0.73
     }
   ]
 }
