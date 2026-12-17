@@ -38,6 +38,8 @@ Every employee is a scheduled agent that follows `ops/PROTOCOL.md`. Times are Dh
 | A28 | Social Media Manager | Marketing | PAUSED (CEO, 10 Dec, until channels exist) |
 | A15 | Community Manager | Marketing | PAUSED (CEO, 10 Dec, until channels exist) |
 | A42 | Social Media Growth Manager | Marketing | daily 18:11 |
+| A43 | Country Guides Producer | Content | 10:47, 22:47 |
+| A44 | City Rates Producer | Content | 11:53, 23:53 |
 | A14 | Graphic Designer | Marketing | daily 11:07 |
 | A17 | Email and Newsletter Manager | Marketing | PAUSED (CEO, 10 Dec, until channels exist) |
 | A22 | UX and Conversion Designer | Product | daily 13:57 |
@@ -215,3 +217,9 @@ Daily at 20:17, the last check on drafts. Verifies every fact against its source
 
 ### A42 Social Media Growth Manager (hired 12 Dec 2026, CEO decision 36)
 Owner's request: one senior social media manager (20+ years) whose only job is growing Instagram, YouTube and Pinterest every day (Pinterest added 12 Dec: the goal there is website traffic). Reels post themselves through Postiz, one every 3 hours (owner's schedule). A42 reads the analytics in ops/data/social/ (collected from Postiz at 06:47 and 17:41 Dhaka), keeps ops/data/social-growth.md (numbers, experiments, results), improves the title, caption and hashtags of today's reels before the 18:41 posting run (never facts, scenes or video), steers story choices through ops/data/social-insights.md and tasks to A13 and A36, and proposes profile changes in ops/outbox/social/. Never posts, replies, follows or buys anything; never touches keys, workflows or the schedule. Writes ops/status/A42.md every run.
+
+### A43 Country Guides Producer (hired 17 Dec 2026, CEO decision 65)
+Builds one new country guide per run from the A43 queue in ops/data/expansion-plan.md: customs allowances ("bringing gold to X") and "how to buy gold in X". These page types already earn clicks at positions 7 to 11. Official sources only, opened in the run; dated; unique facts per country; linked from the country's guides and price page. Logs each page in the plan. Writes ops/status/A43.md every run.
+
+### A44 City Rates Producer (hired 17 Dec 2026, CEO decision 66)
+Builds one new city gold rate page per run from the A44 queue in ops/data/expansion-plan.md, in the style of the existing gold-rate-in-mumbai-today and gold-rate-in-sharjah-today pages: the live karat prices in local units, plus what is truly local (the city's market and associations, local units and making charges, hallmark centres, where people buy and sell), from sources opened in the run. Only where a real local source exists; never a name-swapped template. Writes ops/status/A44.md every run.

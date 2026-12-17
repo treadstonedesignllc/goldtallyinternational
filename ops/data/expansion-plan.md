@@ -1,0 +1,53 @@
+# Expansion plan (CEO decisions 65 and 66, 17 Dec 2026)
+
+Evidence (Search Console, 28 days to 17 Dec): clicks come from practical, country-specific pages with weak competition: bringing-gold-to-pakistan (3 clicks, position 7.8), bringing-gold-to-bangladesh (1, 6.9), bringing-gold-to-india (2, 9.4), how-to-buy-gold-in-saudi-arabia (1, 11.3), gold-rate-in-mumbai-today (1, 9.2), gold-rate-in-sharjah-today (1, 13.1), /bn/gold-price/bdt/ (6, 13.8). We have only 3 customs guides and 15 city pages. Scale what works, one excellent page at a time.
+
+Quality bar (both agents): every page answers one real question for one country or city with facts no other page on our site has (official rules, local units, local market facts), each fact from an official or primary source opened in the run, dated. No page that only swaps a name into a template. If the official source cannot be opened, skip that page and take the next one. Link each new page from its country's existing guides and price page (2 to 4 natural links).
+
+## A43 queue: customs and buying guides (top first, mark done with date)
+1. bringing-gold-to-nepal (from the Gulf, Malaysia, India)
+2. bringing-gold-to-sri-lanka
+3. bringing-gold-to-the-philippines (balikbayan, BOC rules)
+4. bringing-gold-to-egypt
+5. bringing-gold-to-kenya
+6. bringing-gold-to-nigeria
+7. bringing-gold-to-indonesia
+8. bringing-gold-to-vietnam
+9. bringing-gold-to-the-uk (personal allowance, VAT on investment gold)
+10. bringing-gold-to-the-usa (declaration rules, FinCEN over 10,000 dollars)
+11. bringing-gold-to-turkey
+12. leaving-saudi-arabia-with-gold
+13. leaving-qatar-kuwait-oman-with-gold (or one per country if rules differ)
+14. how-to-buy-gold-in-nepal
+15. how-to-buy-gold-in-sri-lanka
+16. how-to-buy-gold-in-qatar
+17. how-to-buy-gold-in-kuwait
+18. how-to-buy-gold-in-oman
+19. how-to-buy-gold-in-kenya
+20. how-to-buy-gold-in-indonesia
+21. how-to-buy-gold-in-thailand
+22. how-to-buy-gold-in-south-africa
+
+## A44 queue: city gold rate pages (top first, only where a real local rate or market source exists)
+1. gold-rate-in-bangalore-today
+2. gold-rate-in-ahmedabad-today
+3. gold-rate-in-pune-today
+4. gold-rate-in-jaipur-today
+5. gold-rate-in-lucknow-today
+6. gold-rate-in-coimbatore-today
+7. gold-rate-in-islamabad-today
+8. gold-rate-in-peshawar-today
+9. gold-rate-in-faisalabad-today
+10. gold-rate-in-sylhet-today
+11. gold-rate-in-doha-today
+12. gold-rate-in-kuwait-today
+13. gold-rate-in-muscat-today
+14. gold-rate-in-riyadh-today
+15. gold-rate-in-jeddah-today
+16. gold-rate-in-kathmandu-today
+17. gold-rate-in-colombo-today
+18. gold-rate-in-nairobi-today
+19. gold-rate-in-lagos-today
+20. gold-rate-in-manila-today
+
+## Log
