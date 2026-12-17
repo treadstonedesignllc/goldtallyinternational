@@ -87,3 +87,16 @@ Rejected 8. tools/pexels_images.py now also blocks cup, shaker, drink, cocktail,
 | how-to-clean-gold-coins-and-bars | Pixabay 3146939 | toy treasure chest of novelty coins, a prop | gold bullion -> gold coins closeup |
 | how-to-redeem-sovereign-gold-bonds | Pixabay 5418093 | Austrian Mint Philharmonic coin design, wrong country for an India bond guide | gold bullion -> gold bars small |
 | how-to-sell-gold-coins | Pixabay 5696427 | hand holding copper coins on a string, a body and no gold | gold coin stack -> gold coins pile |
+
+## Review 10, 2026-12-17T05:20Z
+New since review 9: 7 photos (workflow 76bfe521, 16 Dec 05:54Z). Contact sheet of all 7 viewed, the 1 kg bar photo also at full size (stamps unreadable, no maker mark).
+Kept 3: gold-rate-in-dhaka-today (South Asian style gold necklace and pendant, no person), how-to-buy-1-kg-gold-bar (stack of plain large bars on a display table), why-does-gold-turn-skin-green (plain gold band, no hand).
+Rejected 4. tools/pexels_images.py now also blocks rose, roses, petals, blossoms, flower, flowers, ducat, ducats, franz, joseph, can, milk, chocolate, pot, leprechaun, darling.
+
+| Guide | Photo | Why | Query old -> new |
+|---|---|---|---|
+| how-jewellery-prices-are-calculated | Pixabay 2823102 | white roses and a "Love" stone, a tiny silver ring, no gold jewellery | gold rings -> gold chain necklace |
+| how-to-buy-gold-in-japan | Pixabay 2269847 | raw gold nugget, nothing a buyer in Japan buys | gold bars closeup -> gold bullion bars |
+| how-to-clean-gold-coins-and-bars | Pixabay 866793 | Austrian ducat with Franz Joseph's face | gold coins closeup -> gold bullion coins |
+| how-to-sell-gold-coins | Pixabay 3324675 | chocolate euro coins in a milk can, a prop and euro design | gold coins pile -> gold coins stack |
+Today's 11:17 Dhaka run (17 Dec) not yet committed at review time; review it next run.

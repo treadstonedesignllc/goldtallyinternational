@@ -59,7 +59,10 @@ BAD = {"woman", "women", "girl", "man", "men", "person", "people", "model", "fac
        "bitcoins", "btc", "blockchain", "cyber", "cash", "emperor", "empress", "kaiser", "sisi", "tweezers",
        # A14 review 9 (16 Dec): bar counters and drinks, treasure chest props, national bullion coin designs, sycee
        "cup", "shaker", "drink", "drinks", "cocktail", "glass", "bottle", "chest", "philharmonic", "philharmoniker",
-       "vienna", "ancient", "chinese", "yuanbao", "sycee", "leather"}
+       "vienna", "ancient", "chinese", "yuanbao", "sycee", "leather",
+       # A14 review 10 (17 Dec): flower still lifes, portrait ducats, chocolate euro coins in a milk can
+       "rose", "roses", "petals", "blossoms", "flower", "flowers", "ducat", "ducats", "franz", "joseph", "can", "milk",
+       "chocolate", "pot", "leprechaun", "darling"}
 # Photographers whose gold bars all carry one company's logo and slogan.
 BAD_USERS = {"global_intergold", "hamiltonleen", "motionstock"}  # motionstock: 3D cash renders with currency signs
 # A gold photo must also show a gold object, not just a golden colour.
