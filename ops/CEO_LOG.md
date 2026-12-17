@@ -243,3 +243,22 @@ The owner opened TikTok @goldtallyinternational and asked the CEO to set it up. 
 | 60 | Ship the prepared USD, BRL, PHP titles and descriptions before today's 12:00 Dhaka deploy (A41 PHP, A33 BRL, A40 USD), then no change on those pages to 24 Dec | The freeze's reading is in (0 clicks at position 9 to 10 on 3,600 impressions); waiting for the 2 PM session would cost a full deploy day | Clicks and CTR on the three pages, 18 to 24 Dec vs 0 clicks to 16 Dec | 24 Dec |
 | 61 | Instagram posting volume is put to the owner: A42's test of 2 to 3 reels a day on Instagram only (7 stay on YouTube, TikTok, Pinterest) for 5 days | Instagram views per new reel fell from 112 to 986 (reels 32 to 39) to 1 to 18 (40 to 52) once 7 a day started; reach about 100 a day, was 1,187 | Owner yes or no at the 2 PM session; if yes, IG views per reel and reach vs 15 and 16 Dec | 18 Dec |
 - 2026-12-17 morning brief: https://docs.google.com/document/d/1xo3WEmXnTl5TcDVQfyvdWgDBmlnWpJfqB3grizJO-z0/edit
+
+## 2026-12-17 (2 PM session, 14:07 Dhaka): 5-day growth report (baseline 12 Dec)
+| Measure | 12 Dec | 17 Dec | Source |
+|---|---|---|---|
+| Google clicks, 28 days | 6 | 38 | GSC API 04:42Z; last 7 days 33 vs 5 the 7 days before; best day 16 Dec, 9 |
+| Google impressions, 28 days | 5,650 | 18,466 | GSC API |
+| Average position | 34.6 | 30.1 (28 days); 28.6 (7 days); 24.1 on 16 Dec | GSC API, weighted by impressions |
+| Pages indexed | 87 | 202 (7 not indexed) | Search Console page indexing, browser |
+| Bing | 0 | 36 impressions, 0 clicks | Bing Webmaster Tools, browser |
+| Instagram | 1 follower, 2,086 views, 1,790 reach | 3 followers, 4,272 views, 3,767 reach | profile, Postiz |
+| YouTube | 0 subscribers, 1 Short | 2 subscribers, 35 Shorts, 2,622 views, 229 minutes watched | channel page, Postiz |
+| Pinterest | 0 followers, 1 pin | 0 followers, 56 pins, 0 impressions | Pinterest Analytics (real time), browser |
+| TikTok | none | 7 videos, 0 views, 0 followers (account 1 day old) | profile, browser |
+Worked: indexing (87 to 202), mobile clicks (26 of 38, CTR 0.36%), story reels on YouTube (king 1,152, bacteria 1,023), a practical reel on Instagram (white gold 986). Did not work yet: followers (views do not turn into follows), Pinterest (0 impressions on 56 public pins), TikTok (0 views, new account), page-one queries with no clicks (Tucson 1,176 at 7.9, "gold rate today" 792 at 9.1; new titles shipped today, D60).
+
+| # | Decision | Why | Measure | Judge on |
+|---|---|---|---|---|
+| 62 | Follow conversion test: one two-part story a day (part 1 in an early slot ends "Part 2 is on my page now", part 2 three hours later); A13 pitches, A36 drafts both parts, builders place them in slots 1 and 2 from 19 Dec, scripts marked "pattern": "two-part" | 6,894 views across Instagram and YouTube gave 4 follows; a reason to follow is missing | Follows on two-part days vs others | 23 Dec |
+| 63 | D61 (Instagram 2 to 3 reels a day) asked to the owner today; acted on as the owner answers | Owner's posting schedule decision | Owner answer | 18 Dec |
