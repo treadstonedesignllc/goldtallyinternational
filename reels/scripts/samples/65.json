@@ -1,1 +1,290 @@
-{}
+{
+ "id": "sample-65",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "music": "curious",
+ "title": "A Nobel Prize won at the bottom of a gold mine",
+ "lesson": "From the 1960s to 1994 the chemist Raymond Davis Jr. ran a solar neutrino detector on the 4850 Level of the Homestake Gold Mine in South Dakota: a 100,000-gallon tank of perchloroethylene, a dry-cleaning fluid, deep underground to protect it from cosmic rays. A neutrino turned a chlorine atom into an argon atom about every other day, and Davis flushed the argon out and counted it. He found only about one third of the neutrinos theory predicted, the 'solar neutrino problem'. Later experiments showed neutrinos switch between three types while his tank could see only one, and Davis shared the 2002 Nobel Prize in Physics.",
+ "surprise": "A Nobel Prize in Physics came from a tank of dry-cleaning fluid 4,850 feet down a gold mine, and the mine's most famous find was not gold.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "goldfield",
+   "camera": "punch",
+   "prop": {
+    "type": "medal",
+    "pos": "right"
+   },
+   "title": "A Nobel Prize won at the bottom of a gold mine.",
+   "highlight": [
+    "Nobel",
+    "gold",
+    "mine."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "left",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Nobel",
+     "s": "impact"
+    },
+    {
+     "at": "gold",
+     "s": "coin"
+    },
+    {
+     "at": "cleaning",
+     "s": "pop"
+    }
+   ],
+   "say": "A Nobel Prize was won at the bottom of a gold mine. Using cleaning fluid!"
+  },
+  {
+   "type": "story",
+   "setting": "goldfield",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "Nobody",
+     "s": "whoosh2"
+    },
+    {
+     "at": "hunting",
+     "s": "pop"
+    }
+   ],
+   "say": "But nobody was digging for gold. So what were they hunting down there?"
+  },
+  {
+   "type": "davis",
+   "mode": "shaft",
+   "title": "Homestake, 1960s",
+   "cue": "Homestake",
+   "depth_cue": "4,850",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "1960s,",
+     "s": "pop"
+    },
+    {
+     "at": "Homestake",
+     "s": "whoosh"
+    },
+    {
+     "at": "4,850",
+     "s": "impact"
+    }
+   ],
+   "say": "In the 1960s, chemist Raymond Davis Jr. built a detector deep in South Dakota's Homestake gold mine. 4,850 feet down."
+  },
+  {
+   "type": "davis",
+   "mode": "tank",
+   "title": "The detector",
+   "cue": "100,000",
+   "dry_cue": "dry",
+   "ray_cue": "cosmic",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "100,000",
+     "s": "impact"
+    },
+    {
+     "at": "dry",
+     "s": "pop"
+    },
+    {
+     "at": "cosmic",
+     "s": "whoosh"
+    }
+   ],
+   "say": "It was a giant tank of 100,000 gallons of dry-cleaning fluid, buried deep to block cosmic rays."
+  },
+  {
+   "type": "davis",
+   "mode": "sun",
+   "title": "The hunt",
+   "cue": "neutrinos,",
+   "sun_cue": "Sun.",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "neutrinos,",
+     "s": "whoosh2"
+    },
+    {
+     "at": "Sun.",
+     "s": "ding"
+    }
+   ],
+   "say": "He was hunting neutrinos, tiny ghostly particles from the Sun.",
+   "hold": 1.0
+  },
+  {
+   "type": "davis",
+   "mode": "argon",
+   "title": "One atom at a time",
+   "cue": "hit",
+   "ar_cue": "argon",
+   "rate_cue": "every",
+   "flush_cue": "flushed",
+   "count_cue": "counted",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "hit",
+     "s": "impact"
+    },
+    {
+     "at": "argon",
+     "s": "ding"
+    },
+    {
+     "at": "every",
+     "s": "pop"
+    },
+    {
+     "at": "counted",
+     "s": "coin"
+    }
+   ],
+   "say": "When one hit chlorine, it made a single argon atom, about one every other day. Davis flushed them out and counted them."
+  },
+  {
+   "type": "davis",
+   "mode": "third",
+   "title": "The twist",
+   "cue": "found",
+   "third_cue": "third",
+   "pred_cue": "predicted.",
+   "q_cue": "wrong?",
+   "riser": true,
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "whoosh2"
+    },
+    {
+     "at": "third",
+     "s": "impact"
+    },
+    {
+     "at": "wrong?",
+     "s": "pop"
+    }
+   ],
+   "say": "Here's the twist. He found only about a third of the neutrinos theory predicted. Was he wrong?"
+  },
+  {
+   "type": "davis",
+   "mode": "nobel",
+   "title": "The answer",
+   "cue": "switch",
+   "one_cue": "only",
+   "year_cue": "2002,",
+   "prize_cue": "Nobel",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "No!",
+     "s": "impact"
+    },
+    {
+     "at": "switch",
+     "s": "whoosh"
+    },
+    {
+     "at": "only",
+     "s": "pop"
+    },
+    {
+     "at": "Nobel",
+     "s": "coin"
+    }
+   ],
+   "say": "No! Neutrinos can switch types, and his tank could see only one. In 2002, Davis shared the Nobel Prize in Physics."
+  },
+  {
+   "type": "end",
+   "line": "The mine's greatest find wasn't gold",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "wasn't",
+     "s": "impact"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "So the gold mine's greatest find wasn't gold at all. I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "A Nobel Prize was won at the bottom of a gold mine, with a tank of cleaning fluid.\n\nIn the 1960s, chemist Raymond Davis Jr. built a detector 4,850 feet down the Homestake gold mine in South Dakota: a 100,000-gallon tank of dry-cleaning fluid, deep in the rock to block cosmic rays. He was hunting neutrinos, tiny particles from the Sun. When one hit a chlorine atom it made an argon atom, about one every other day, and Davis flushed those atoms out and counted them.\n\nThe twist: he found only about a third of the neutrinos theory predicted. Later experiments showed neutrinos switch between three types, and his tank could see only one. In 2002 Davis shared the Nobel Prize in Physics. The gold mine's greatest find wasn't gold at all.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#science",
+  "#physics",
+  "#nobelprize",
+  "#goldmine",
+  "#didyouknow"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-nobel-gold-mine",
+ "sources": [
+  "Brookhaven National Laboratory, 2002 Nobel Prize (opened by the builder 2026-12-17): 'a 100,000-gallon tank of perchloroethylene, a commonly used dry-cleaning chemical'; 'the Homestake Gold Mine in South Dakota'; 'located deep underground to protect it from cosmic rays'; 'only about one-third of the number of neutrinos predicted by theory could be detected'. https://www.bnl.gov/bnlweb/history/nobel/2002.php",
+  "American Physical Society, Historic Site: Sanford Lab (opened 2026-12-17): 'From 1962 to 1994, Raymond Davis Jr. built and operated the first successful detector for solar neutrinos'; 'on the 4850 Level'; 'just one third the theoretical expected flux'; 'a share of the 2002 Nobel Prize in Physics'. https://www.aps.org/funding-recognition/historic-sites/sanford",
+  "Nobel Prize, Physics 2002 popular information (opened 2026-12-17): 'a deserted gold mine'; 'an enormous tank filled with chlorine-rich cleaning fluid'; 'A neutrino produced an argon atom in the tank every other day'; 'By pumping helium gas through the tank, Davis was able to flush out the argon atoms and count them'. https://www.nobelprize.org/prizes/physics/2002/9634-the-nobel-prize-in-physics-2002-2002-6/",
+  "Sanford Underground Research Facility, Davis Experiment (opened 2026-12-17): 'the Homestake Gold Mine in Lead, South Dakota'; 'The 100,000-gallon tank built on the 4850 Level was filled with perchloroethylene (chlorine), a dry-cleaning fluid'; 'detected just one third the number predicted by Bahcall'; 'neutrinos oscillate, or switch between three types'; 'Davis' experiment could detect just the electron neutrino'. https://sanfordlab.org/experiments/davis-experiment"
+ ],
+ "notes": "Built from backlog pitch 81 (slot 6, 2026-12-17; normal reel, two-part rule starts 19 Dec). No READY draft. Builder opened BNL, APS, Nobel and Sanford Lab via search-then-fetch. Start year differs (APS 1962, Sanford 1965 built, 1967 header): voice says 'In the 1960s'. Depth: '4,850 feet' (APS and Sanford 4850 Level), no metric. Oscillation line from Sanford only ('switch between three types', 'detect just the electron neutrino'). Co-laureates not named (BNL and APS differ). New scene type davis (shaft, tank, sun, argon, third, nobel); the medal drawn is a plain gold star medal, not the Nobel design."
+}
