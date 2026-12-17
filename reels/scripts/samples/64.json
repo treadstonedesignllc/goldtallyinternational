@@ -137,7 +137,8 @@
      "s": "impact"
     }
    ],
-   "say": "His price to leave? Thousands of pounds of gold, even more silver, 4,000 silk tunics, and 3,000 pounds of pepper."
+   "say": "His price to leave? Thousands of pounds of gold, even more silver, 4,000 silk tunics, and 3,000 pounds of pepper.",
+   "hold": 1.4
   },
   {
    "type": "alaric",
