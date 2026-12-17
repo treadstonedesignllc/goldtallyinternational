@@ -58,3 +58,4 @@
 - The emperor who promised 1.5 million gold coins to go free (61.json, delivered 2026-12-17 slot 2)
 - The first gold record was spray-painted (62.json, delivered 2026-12-17 slot 3)
 - Why gold rings can turn your finger green (63.json, delivered 2026-12-17 slot 4)
+- IN PROGRESS 2026-12-17 slot 5: The king who made Rome pay in gold and pepper (64.json, pitch 84)
