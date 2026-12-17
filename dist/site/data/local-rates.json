@@ -56,14 +56,14 @@
     "currency": "AED",
     "body": "Dubai Gold and Jewellery Group (reported by Gulf News)",
     "source_url": "https://gulfnews.com/gold-forex",
-    "announced": "2026-12-15",
-    "updated": "2026-12-15T13:28:06Z",
+    "announced": "2026-12-16",
+    "updated": "2026-12-17T03:25:35Z",
     "gold": {
-      "24": 443.0,
-      "22": 410.0,
-      "21": 393.25,
-      "18": 337.0,
-      "14": 263.0
+      "24": 442.5,
+      "22": 409.75,
+      "21": 393.0,
+      "18": 336.75,
+      "14": 262.75
     }
   }
 }
