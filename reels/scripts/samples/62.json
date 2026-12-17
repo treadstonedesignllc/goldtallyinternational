@@ -176,7 +176,8 @@
      "s": "impact"
     }
    ],
-   "say": "But here's the twist. It was just a copy of his record, in a frame, sprayed with gold paint."
+   "say": "But here's the twist. It was just a copy of his record, in a frame, sprayed with gold paint.",
+   "hold": 1.0
   },
   {
    "type": "goldrec",
@@ -202,7 +203,8 @@
      "s": "ding"
     }
    ],
-   "say": "And the idea stuck. In 1958, America's record industry made gold records official."
+   "say": "And the idea stuck. In 1958, America's record industry made gold records official.",
+   "hold": 0.6
   },
   {
    "type": "story",

@@ -8205,19 +8205,19 @@ function drawGoldrec(o, sc, lt) {
   if (o.mode === "spray") {
     const c0 = cueT(sc, sc.copy_cue || "copy", .6), s0 = cueT(sc, sc.cue || "sprayed", c0 + 1), p0 = cueT(sc, sc.paint_cue || "paint", s0 + .6);
     popIn(o.tTop, eb(prog(lt, Math.max(.05, c0 - .2), .45)), 468, 66);
-    const sp = prog(lt, s0 - .25, 1.5);
+    const sp = prog(lt, s0 - .2, .95);
     const edge = 293 + 350 * sp;
     o.clipR.setAttribute("width", (350 * sp).toFixed(1));
-    const canOn = sp > 0 && sp < 1 ? 1 : clamp(1 - (lt - (s0 + 1.25)) * 3, 0, 1) * (sp >= 1 ? 1 : 0);
+    const canOn = sp > 0 && sp < 1 ? 1 : clamp(1 - (lt - (s0 + .75)) * 3, 0, 1) * (sp >= 1 ? 1 : 0);
     o.can.style.opacity = (sp > 0 ? canOn : 0).toFixed(2);
     o.can.setAttribute("transform", "translate(" + (edge + 120).toFixed(1) + " " + (230 + Math.sin(lt * 10) * 30 * (sp > 0 && sp < 1 ? 1 : 0)).toFixed(1) + ")");
     o.mist.forEach(c => { const u = (lt * 2.2 + c._p) % 1; c.setAttribute("cx", (edge + 60 - 80 * u).toFixed(1)); c.setAttribute("cy", (250 + c._dy * u + 80 * u).toFixed(1)); c.setAttribute("opacity", (sp > 0 && sp < 1 ? (1 - u) * .9 : 0).toFixed(2)); });
-    o.glow.setAttribute("opacity", (.5 * prog(lt, s0 + 1, .4) * (.7 + .3 * Math.sin(lt * 4))).toFixed(2));
+    o.glow.setAttribute("opacity", (.5 * prog(lt, s0 + .7, .4) * (.7 + .3 * Math.sin(lt * 4))).toFixed(2));
     popIn(o.tBot, eb(prog(lt, s0 - .1, .45)), 468, 650);
     const st = prog(lt, p0 - .05, .3);
     o.stamp.style.opacity = st > 0 ? 1 : 0;
     o.stamp.setAttribute("transform", "translate(468 340) rotate(-12) scale(" + (1.5 - .72 * eo(st)).toFixed(3) + ")");
-    twinkle(o.sparks, eo(prog(lt, s0 + 1.2, .3)), ring8(468, 340, 220, 200));
+    twinkle(o.sparks, eo(prog(lt, s0 + .8, .3)), ring8(468, 340, 220, 200));
     return;
   }
   // official
