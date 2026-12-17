@@ -82,7 +82,7 @@ Added 2026-12-17 by A13: pitches 79 to 90, every source opened that day (web fet
 - Visuals: a steam train in snow with wagons glowing gold through the slats on "train of gold"; two hands shaking over the tracks, one wagon uncoupling on "handed him over"; a calendar page "7 Feb 1920" falling like a snowflake (no execution shown).
 - Note: neither opened page gives the gold amount: say "a train of gold", no tonnes or roubles. RBTH says the Czechoslovaks had taken part of the reserve: say "the gold" (FRUS), not "all of it". RBTH is Russian state media: use it for dates and quotes only; FRUS is the anchor. No violence on screen.
 
-### 86. [practical] Rose gold gets its pink from copper (added 2026-12-17) pattern: practical
+### 86. [practical] Rose gold gets its pink from copper (added 2026-12-17) pattern: practical DRAFTED reels/drafts/2026-12-18-rose-gold-pink-is-copper.json
 - Format: practical (jewellery colours), channel IG. Links to /guides/18k-vs-14k-gold/ and /guides/white-gold-vs-yellow-gold/.
 - Hook: Rose gold isn't pink gold. The pink is copper.
 - Learns: Rose gold is gold mixed with copper and sometimes a little silver. 18K rose gold is 75% gold, 22 to 25% copper and 2 to 3% silver. The shade, from pink to red, depends on how much copper is in the alloy.

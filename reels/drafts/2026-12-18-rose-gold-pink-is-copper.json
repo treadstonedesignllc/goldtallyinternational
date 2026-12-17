@@ -1,0 +1,312 @@
+{
+ "id": "draft-2026-12-18-rose-gold-pink-is-copper",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "practical",
+ "music": "drive",
+ "title": "Rose gold isn't pink gold. The pink is copper.",
+ "lesson": "Rose gold is pure gold mixed with copper and sometimes a little silver. 18 karat rose gold is 75% gold, 22 to 25% copper and 2 to 3% silver, and the shade, from pink to almost red, depends on how much copper is in the alloy. Lower karats carry more copper: 9 karat rose gold is 37.5% gold and 60% or more copper. An 18 karat yellow ring and an 18 karat rose ring hold the same 75% gold; only the other 25% changes. GIA says copper makes rose gold stronger than yellow gold of the same karat.",
+ "surprise": "The pink in rose gold is copper, and in 9 karat rose gold there is more copper than gold.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "shop",
+   "camera": "punch",
+   "prop": {
+    "type": "ring",
+    "pos": "left"
+   },
+   "title": "Rose gold isn't pink gold. The pink is copper.",
+   "highlight": [
+    "pink",
+    "copper."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Rose",
+     "s": "whoosh"
+    },
+    {
+     "at": "isn't",
+     "s": "impact"
+    },
+    {
+     "at": "copper.",
+     "s": "coin"
+    }
+   ],
+   "visual_note": "Hook: a rose gold ring on the left; on 'pink' the ring glows pink, on 'copper' a copper-coloured 'Cu' tag pops onto the band. Tally at pos right, pointing, so captions never cover Tally. The ring prop needs a rose tint option (does not exist yet; the alloy scene's 'rose' tone could be reused).",
+   "say": "Rose gold isn't pink gold. That pink? It's copper."
+  },
+  {
+   "type": "story",
+   "setting": "shop",
+   "prop": {
+    "type": "ring",
+    "pos": "right"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "left",
+     "expr": "thinking",
+     "pose": "shrug",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "So",
+     "s": "whoosh2"
+    },
+    {
+     "at": "ring?",
+     "s": "ding"
+    }
+   ],
+   "say": "So how much copper is hiding in your ring?"
+  },
+  {
+   "type": "breakdown",
+   "title": "Inside 18 karat rose gold",
+   "total": "One 18 karat rose ring",
+   "unit": "%",
+   "riser": true,
+   "parts": [
+    {
+     "label": "Gold",
+     "note": "75%",
+     "grams": 75,
+     "color": "#F0C75A",
+     "highlight": true,
+     "cue": "75"
+    },
+    {
+     "label": "Copper",
+     "note": "22 to 25%",
+     "grams": 22,
+     "color": "#B87333",
+     "cue": "copper,"
+    },
+    {
+     "label": "Silver",
+     "note": "2 to 3%",
+     "grams": 3,
+     "color": "#D5DAE2",
+     "cue": "silver."
+    }
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "75",
+     "s": "riser"
+    },
+    {
+     "at": "copper,",
+     "s": "coin"
+    },
+    {
+     "at": "silver.",
+     "s": "pop"
+    }
+   ],
+   "say": "An 18 karat rose ring is 75 percent gold, about 22 to 25 percent copper, and a pinch of silver."
+  },
+  {
+   "type": "story",
+   "setting": "shop",
+   "prop": {
+    "type": "ring",
+    "pos": "right"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "left",
+     "expr": "confident",
+     "pose": "explain"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "copper,",
+     "s": "whoosh"
+    },
+    {
+     "at": "pink",
+     "s": "pop"
+    },
+    {
+     "at": "red.",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "A slider labelled 'Copper' under the ring: on 'More copper' the handle slides right and the ring shifts from pale pink on 'pink' to deep red on 'red'. New visual needed: copper slider driving the ring tint.",
+   "say": "More copper, deeper color. The shade runs from soft pink to almost red."
+  },
+  {
+   "type": "story",
+   "setting": "shop",
+   "camera": "punch",
+   "prop": {
+    "type": "ring",
+    "pos": "right"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "left",
+     "expr": "surprised",
+     "pose": "point",
+     "emote": "question"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "catch.",
+     "s": "impact"
+    },
+    {
+     "at": "37.5",
+     "s": "riser"
+    },
+    {
+     "at": "60",
+     "s": "pop"
+    },
+    {
+     "at": "gold!",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "Second hook at about 16 to 19 seconds (A42 message 20261216T1225): big on-screen line 'More copper than gold?' Two bars side by side for a 9 karat rose ring: Gold 37.5% rises on '37.5', Copper '60% or more' rises past it on '60'; on 'gold!' the copper bar flashes. Could reuse the breakdown scene art as bars.",
+   "say": "But here's the catch. 9 karat rose gold is only 37.5 percent gold, and 60 percent or more copper. More copper than gold!"
+  },
+  {
+   "type": "pie",
+   "title": "Same gold, different rest",
+   "full_cue": "yellow",
+   "part_cue": "75",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "twist?",
+     "s": "whoosh"
+    },
+    {
+     "at": "75",
+     "s": "impact"
+    },
+    {
+     "at": "25",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "The pie scene is hard-coded to 18 of 24 (75%), which fits. Better if possible: two rings, yellow and rose, both stamped '750', appear on 'same 75'; the gold slice of each pie matches and only the other quarter changes colour on '25'. New visual needed: twin 750 rings.",
+   "say": "And the twist? An 18 karat yellow ring and an 18 karat rose ring hold the same 75 percent gold. Only the other 25 changes."
+  },
+  {
+   "type": "story",
+   "setting": "shop",
+   "prop": {
+    "type": "ring",
+    "pos": "right"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "left",
+     "expr": "confident",
+     "pose": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "copper",
+     "s": "coin"
+    },
+    {
+     "at": "stronger",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "On 'stronger' the rose ring shrugs off a falling scratch line while a yellow ring of the same karat shows a faint scratch. Small label 'Source: GIA'.",
+   "say": "That copper even helps. GIA says rose gold is stronger than yellow gold of the same karat."
+  },
+  {
+   "type": "statement",
+   "kicker": "The rule",
+   "text": "Karat tells you how much gold. Color tells you what the rest is.",
+   "highlight": [
+    "Karat",
+    "Color"
+   ],
+   "riser": true,
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "karat",
+     "s": "pop"
+    },
+    {
+     "at": "color",
+     "s": "ding"
+    }
+   ],
+   "say": "So remember: the karat tells you how much gold. The color tells you what the rest is."
+  },
+  {
+   "type": "end",
+   "line": "The pink is copper",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Rose gold isn't pink gold. The pink is copper. Rose gold is pure gold mixed with copper and sometimes a little silver: an 18 karat rose ring is 75 percent gold, about 22 to 25 percent copper and 2 to 3 percent silver. The more copper, the deeper the shade, from soft pink to almost red. Lower karats carry more copper, so 9 karat rose gold is 37.5 percent gold and 60 percent or more copper: more copper than gold. An 18 karat yellow ring and an 18 karat rose ring hold the same 75 percent gold; only the other quarter changes. GIA says the copper also makes rose gold stronger than yellow gold of the same karat. The rule to keep: the karat tells you how much gold, the color tells you what the rest is.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#rosegold",
+  "#18k",
+  "#goldring",
+  "#jewelrytips",
+  "#jewelry",
+  "#gold"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/18k-vs-14k-gold/?utm_source=instagram&utm_medium=social&utm_campaign=tally-rose-gold",
+ "sources": [
+  "International Gem Society, What is rose gold? (opened by A36 2026-12-17 via search then fetch, full page): \"made from mixing pure yellow gold, copper and sometimes a small amount of silver\"; \"18k rose gold is 75% pure gold, 22-25% copper, and 2-3% silver\"; \"The shade of pink or even red depends on the amount of copper content in the alloy\"; \"9k rose gold is 37.5% pure gold and 60% or more copper. It may not have any silver at all.\" https://www.gemsociety.org/article/what-is-rose-gold/",
+  "GIA 4Cs blog, Yellow gold vs rose gold (opened by A36 2026-12-17, full page): 18K = 75% gold and 25% alloyed metals; rose gold made by \"mixing pure gold with copper, and sometimes silver\"; \"Due to its copper content, rose gold is stronger and more durable than yellow gold of the same karat.\" https://4cs.gia.edu/en-us/blog/yellow-gold-vs-rose-gold",
+  "The Perth Mint, How are the colours of gold created? (opened by A36 2026-12-17, page read only in part): \"More copper than silver gives rose gold its beautiful colour\" (from the unread part, per A13's Checked line 2026-12-17). https://www.perthmint.com/news/jewellery/buying-guides/how-are-the-colours-of-gold-created",
+  "The Perth Mint, How is rose gold made? (opened by A36 2026-12-17, read in part): \"The percentage of copper added will determine the final colour of rose gold.\" Background only. https://www.perthmint.com/news/jewellery/buying-guides/how-is-rose-gold-made/"
+ ],
+ "notes": "Draft by A36, 2026-12-17 (14:07 Dhaka run, practical first per decision 59), from backlog pitch 86 (top-ranked unused [practical] pitch; 86 to 90 now rank above 70 in the backlog). Sources opened this run by search then fetch (A09 tip 20261217T0353): Gem Society and GIA full pages; Perth Mint pages only in part. Second hook in scene 5 (9 karat: more copper than gold, Gem Society 37.5% gold and 60% or more copper), about 16 to 19 s. Figures: 18K breakdown bars show 75 / 22 / 3, one composition inside Gem Society's ranges (22 to 25% copper, 2 to 3% silver); notes show the ranges. GIA's rose table gives 18K silver 9.2% and copper 22.2% (row sums to 106.4%, inconsistent), so the voice uses Gem Society's range and says 'a pinch of silver'. Durability line is GIA's wording ('stronger than yellow gold of the same karat'), attributed on screen; Gem Society says 'harder than higher-karat yellow or white gold'. Not claimed: rose gold history (Russian gold, Faberge) to keep the reel on the practical rule. Keep apart from 35.json (white gold): only scene 6 reuses its pie; 35 had one line 'Add copper, you get rose gold'. Hook title 9 words, hook voice 9, Tally pos right. Link /guides/18k-vs-14k-gold/ per the pitch (page is in build/content_guides.py; live site unreachable from this run)."
+}
