@@ -22,7 +22,7 @@ Added 2026-12-17 by A13: pitches 79 to 90, every source opened that day (web fet
 - Visuals: a crown lowered slowly toward a cushion with a stopwatch ticking on "one moment"; a scale tipping to "2.07 kg" on "weighs"; a medieval crown melting in a crucible, then a new crown rising from the gold on "melted down".
 - Note: weight 2.07 kg is RCT (the owner of the object); HRP gives 2.23 kg in a part of its page that was only summarised: use 2.07 kg or "nearly 5 lb". No day for 2023. Keep apart from 53.json (emerald crown) and #78.
 
-### 80. The first gold record was spray-painted (added 2026-12-17)
+### 80. The first gold record was spray-painted (added 2026-12-17) USED 2026-12-17 slot 3 (62.json)
 - Format: famous object (music), channel YT and IG.
 - Hook: The first gold record wasn't gold. It was sprayed.
 - Learns: Glenn Miller's "Chattanooga Choo Choo" sold 1.2 million copies. On 10 February 1942, during a live radio broadcast, RCA Victor presented Miller with a framed copy of the record sprayed with gold paint: Guinness lists it as the first gold disc. Official gold certification by the RIAA only began in 1958.
