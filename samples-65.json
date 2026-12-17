@@ -1,0 +1,29 @@
+{
+  "id": "sample-65",
+  "series": "tally",
+  "title": "A Nobel Prize won at the bottom of a gold mine",
+  "caption": "A Nobel Prize was won at the bottom of a gold mine, with a tank of cleaning fluid.\n\nIn the 1960s, chemist Raymond Davis Jr. built a detector 4,850 feet down the Homestake gold mine in South Dakota: a 100,000-gallon tank of dry-cleaning fluid, deep in the rock to block cosmic rays. He was hunting neutrinos, tiny particles from the Sun. When one hit a chlorine atom it made an argon atom, about one every other day, and Davis flushed those atoms out and counted them.\n\nThe twist: he found only about a third of the neutrinos theory predicted. Later experiments showed neutrinos switch between three types, and his tank could see only one. In 2002 Davis shared the Nobel Prize in Physics. The gold mine's greatest find wasn't gold at all.\n\nFollow for a new gold story every day.",
+  "hashtags": [
+    "#gold",
+    "#science",
+    "#physics",
+    "#nobelprize",
+    "#goldmine",
+    "#didyouknow"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-nobel-gold-mine",
+  "slot_utc": null,
+  "sources": [
+    "Brookhaven National Laboratory, 2002 Nobel Prize (opened by the builder 2026-12-17): 'a 100,000-gallon tank of perchloroethylene, a commonly used dry-cleaning chemical'; 'the Homestake Gold Mine in South Dakota'; 'located deep underground to protect it from cosmic rays'; 'only about one-third of the number of neutrinos predicted by theory could be detected'. https://www.bnl.gov/bnlweb/history/nobel/2002.php",
+    "American Physical Society, Historic Site: Sanford Lab (opened 2026-12-17): 'From 1962 to 1994, Raymond Davis Jr. built and operated the first successful detector for solar neutrinos'; 'on the 4850 Level'; 'just one third the theoretical expected flux'; 'a share of the 2002 Nobel Prize in Physics'. https://www.aps.org/funding-recognition/historic-sites/sanford",
+    "Nobel Prize, Physics 2002 popular information (opened 2026-12-17): 'a deserted gold mine'; 'an enormous tank filled with chlorine-rich cleaning fluid'; 'A neutrino produced an argon atom in the tank every other day'; 'By pumping helium gas through the tank, Davis was able to flush out the argon atoms and count them'. https://www.nobelprize.org/prizes/physics/2002/9634-the-nobel-prize-in-physics-2002-2002-6/",
+    "Sanford Underground Research Facility, Davis Experiment (opened 2026-12-17): 'the Homestake Gold Mine in Lead, South Dakota'; 'The 100,000-gallon tank built on the 4850 Level was filled with perchloroethylene (chlorine), a dry-cleaning fluid'; 'detected just one third the number predicted by Bahcall'; 'neutrinos oscillate, or switch between three types'; 'Davis' experiment could detect just the electron neutrino'. https://sanfordlab.org/experiments/davis-experiment"
+  ],
+  "sfx_events": 38,
+  "video": "samples-65.mp4",
+  "cover": "samples-65-cover.jpg",
+  "duration": 52.12,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
