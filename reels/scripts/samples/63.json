@@ -1,1 +1,311 @@
-{}
+{
+ "id": "sample-63",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "practical",
+ "music": "drive",
+ "title": "Why gold rings can turn your finger green",
+ "lesson": "Gold itself barely reacts, so pure gold does not stain skin. Most jewellery is not pure gold: 14 karat is 14 parts in 24, about 58% gold (stamped 585), and the rest is other metals, often including copper. Sweat, lotion and other products react with that copper and leave a green residue on the skin. Plated pieces do it too once their thin gold layer wears through (in the United States, gold electroplate can be as thin as 0.175 microns). Nebraska Medicine dermatologist Jennifer Adams says the green mark is not harmful and washes off with soap and water; a clear coat of nail polish inside the band is a barrier that needs renewing as it wears.",
+ "surprise": "The green ring mark is not the gold at all: it is copper in the alloy or under the plating, it does not prove the piece is fake, and it washes off with soap and water.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "home",
+   "camera": "punch",
+   "prop": {
+    "type": "greenfinger",
+    "pos": "left",
+    "size": 400,
+    "green_cue": "green",
+    "cu_cue": "copper."
+   },
+   "title": "That green ring mark isn't the gold.",
+   "highlight": [
+    "green",
+    "isn't"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "green",
+     "s": "whoosh"
+    },
+    {
+     "at": "isn't",
+     "s": "impact"
+    },
+    {
+     "at": "copper.",
+     "s": "pop"
+    }
+   ],
+   "say": "That green mark from your ring? It isn't the gold. It's copper."
+  },
+  {
+   "type": "story",
+   "setting": "home",
+   "prop": {
+    "type": "ring",
+    "pos": "right"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "left",
+     "expr": "thinking",
+     "pose": "shrug",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "So",
+     "s": "whoosh2"
+    },
+    {
+     "at": "skin?",
+     "s": "ding"
+    }
+   ],
+   "say": "So why does gold jewelry leave green on your skin?"
+  },
+  {
+   "type": "shield",
+   "title": "Gold barely reacts",
+   "cue": "Sweat,",
+   "label": "Still shining",
+   "label_cue": "shining.",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "Pure",
+     "s": "whoosh"
+    },
+    {
+     "at": "Sweat,",
+     "s": "pop"
+    },
+    {
+     "at": "shining.",
+     "s": "ding"
+    }
+   ],
+   "say": "Pure gold barely reacts with anything. Sweat, soap, water: it just keeps shining."
+  },
+  {
+   "type": "breakdown",
+   "title": "14 karat, counted in 24ths",
+   "total": "A 14 karat ring, often stamped 585",
+   "unit": " of 24",
+   "riser": true,
+   "parts": [
+    {
+     "label": "Gold",
+     "note": "14 of 24 parts: about 58%",
+     "grams": 14,
+     "color": "#F0C75A",
+     "highlight": true,
+     "cue": "58"
+    },
+    {
+     "label": "Other metals",
+     "note": "often including copper",
+     "grams": 10,
+     "color": "#B87333",
+     "cue": "rest?"
+    }
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "isn't",
+     "s": "impact"
+    },
+    {
+     "at": "58",
+     "s": "coin"
+    },
+    {
+     "at": "copper.",
+     "s": "coin"
+    }
+   ],
+   "say": "But most jewelry isn't pure gold. 14 karat is only about 58 percent gold. The rest? Other metals, often including copper."
+  },
+  {
+   "type": "greenring",
+   "mode": "zoom",
+   "title": "Inside a 14 karat band",
+   "fake_cue": "fake?",
+   "no_cue": "necessarily!",
+   "sweat_cue": "Sweat",
+   "react_cue": "react",
+   "residue_cue": "residue.",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "fake?",
+     "s": "impact"
+    },
+    {
+     "at": "necessarily!",
+     "s": "pop"
+    },
+    {
+     "at": "react",
+     "s": "whoosh"
+    },
+    {
+     "at": "residue.",
+     "s": "ding"
+    }
+   ],
+   "say": "So is your ring fake? Not necessarily! Sweat and lotion react with its copper, and leave a green residue."
+  },
+  {
+   "type": "greenring",
+   "mode": "plate",
+   "title": "Gold plated, up close",
+   "fifth_cue": "fifth",
+   "wear_cue": "wears",
+   "touch_cue": "touches",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "Plated",
+     "s": "whoosh2"
+    },
+    {
+     "at": "fifth",
+     "s": "pop"
+    },
+    {
+     "at": "wears",
+     "s": "whoosh"
+    },
+    {
+     "at": "touches",
+     "s": "impact"
+    }
+   ],
+   "say": "Plated jewelry? The gold coat can be under a fifth of a micron. Once it wears through, the metal below touches your skin."
+  },
+  {
+   "type": "statement",
+   "kicker": "The twist",
+   "text": "The green mark isn't harmful. Soap and water wash it off.",
+   "highlight": [
+    "harmful.",
+    "Soap"
+   ],
+   "riser": true,
+   "source": "Nebraska Medicine, dermatologist Jennifer Adams",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "news.",
+     "s": "impact"
+    },
+    {
+     "at": "harmful.",
+     "s": "pop"
+    },
+    {
+     "at": "wash",
+     "s": "whoosh"
+    }
+   ],
+   "say": "Here's the good news. A dermatologist at Nebraska Medicine says the mark isn't harmful. Soap and water wash it off."
+  },
+  {
+   "type": "greenring",
+   "mode": "polish",
+   "title": "Stop the green",
+   "polish_cue": "polish",
+   "redo_cue": "redo",
+   "rule_cue": "Green",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "polish",
+     "s": "whoosh"
+    },
+    {
+     "at": "redo",
+     "s": "pop"
+    },
+    {
+     "at": "Green",
+     "s": "ding"
+    },
+    {
+     "at": "gold.",
+     "s": "coin"
+    }
+   ],
+   "say": "Want to stop it? Paint clear nail polish inside the band, and redo it as it wears. Green means copper, not gold."
+  },
+  {
+   "type": "end",
+   "line": "Green means copper, not gold",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "That green mark from your ring is not the gold. Pure gold barely reacts with anything, but most jewelry is not pure gold: a 14 karat ring is about 58 percent gold (often stamped 585), and the rest is other metals, often including copper. Sweat, lotion and other products react with that copper and leave a green residue on your skin. Plated jewelry does it too once its thin gold coat rubs through: in the United States, gold electroplate can be just 0.175 microns thick. A green finger does not prove a piece is fake. A Nebraska Medicine dermatologist says the mark is not harmful and washes off with soap and water. A clear coat of nail polish inside the band stops the metal touching your skin; redo it as it wears. The rule to keep: green means copper is touching your skin. A red, itchy rash is different and can be a nickel allergy, so see a doctor if you get one.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#goldring",
+  "#jewelrytips",
+  "#jewelry",
+  "#greenfinger",
+  "#14k",
+  "#gold"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/why-does-gold-turn-skin-green/?utm_source=instagram&utm_medium=social&utm_campaign=tally-green-finger",
+ "sources": [
+  "Nebraska Medicine, You asked, we answered: Why does some jewelry turn my skin green? (Jennifer Adams, MD, 23 September 2021), opened 2026-12-17: 'the copper in the jewelry reacts with our sweat or lotion or other products'; 'the green residue isn't harmful and can be washed off your skin with soap and water'; 'cover the jewelry with a clear coat of nail polish'; 'reapply the nail polish every so often'. https://www.nebraskamed.com/dermatology/why-does-some-jewelry-turn-my-skin-green",
+  "16 CFR 23.3 (FTC Jewelry Guides), via Cornell LII, opened 2026-12-17: gold electroplate of not less than 10 karat fineness with 'a minimum thickness throughout equivalent to 0.175 microns ... of fine gold'. https://www.law.cornell.edu/cfr/text/16/23.3",
+  "Science Notes, Why do rings turn your finger green or black? (Anne Helmenstine), opened 2026-12-17: 'Gold jewelry often contains copper'; 14K yellow gold is more likely to contain enough copper to change skin color than 18K or 24K; green comes from copper reacting with salts, acids and other chemicals; clear nail polish inside a ring. https://sciencenotes.org/why-do-rings-turn-your-finger-green-or-black/",
+  "Karat arithmetic: 14 karat = 14 parts in 24 = 58.3%; the standard fineness stamp for 14 karat is 585.",
+  "HealthHub Singapore, National Skin Centre: Nickel Allergy (caption line on red, itchy rashes; from the studio draft). https://www.healthhub.sg/a-z/diseases-and-conditions/nickel_allergy_nsc"
+ ]
+}
