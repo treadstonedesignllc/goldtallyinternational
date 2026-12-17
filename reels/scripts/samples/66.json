@@ -1,1 +1,303 @@
-{}
+{
+ "id": "sample-66",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "music": "rise",
+ "title": "The Golden Gate was named before California's gold",
+ "lesson": "On 1 July 1846, US Army Captain John C. Frémont looked at the narrow strait into San Francisco Bay and called it 'a golden gate to trade with the Orient'. He gave it the Greek name Chrysopylae, Golden Gate, for the same reasons the harbour of Byzantium was called Chrysoceras, Golden Horn. Gold was discovered in California two years later, and the name first appeared in print in his Geographical Memoir, submitted to the US Senate on 5 June 1848.",
+ "surprise": "The Golden Gate was named for trade with Asia, two years before anyone found gold in California.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "bay",
+   "camera": "punch",
+   "prop": {
+    "type": "nugget",
+    "pos": "right"
+   },
+   "title": "The Golden Gate was named before the gold.",
+   "highlight": [
+    "Golden",
+    "Gate",
+    "before"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "left",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Golden",
+     "s": "impact"
+    },
+    {
+     "at": "before",
+     "s": "whoosh2"
+    },
+    {
+     "at": "gold",
+     "s": "coin"
+    }
+   ],
+   "say": "The Golden Gate got its name before anyone found gold in California!"
+  },
+  {
+   "type": "story",
+   "setting": "bay",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "So",
+     "s": "whoosh2"
+    },
+    {
+     "at": "from?",
+     "s": "pop"
+    }
+   ],
+   "say": "So if it wasn't the gold, where did the golden name come from?"
+  },
+  {
+   "type": "gate",
+   "mode": "strait",
+   "title": "San Francisco Bay",
+   "date_cue": "1846.",
+   "name_cue": "John",
+   "strait_cue": "strait",
+   "bay_cue": "Bay.",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "1846.",
+     "s": "impact"
+    },
+    {
+     "at": "John",
+     "s": "pop"
+    },
+    {
+     "at": "strait",
+     "s": "whoosh"
+    },
+    {
+     "at": "Bay.",
+     "s": "ding"
+    }
+   ],
+   "say": "July 1, 1846. US Army captain John C. Frémont gazes at the narrow strait into San Francisco Bay."
+  },
+  {
+   "type": "gate",
+   "mode": "trade",
+   "title": "What he saw",
+   "ships_cue": "ships",
+   "asia_cue": "Asia.",
+   "words_cue": "words,",
+   "cue": "golden",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "ships",
+     "s": "whoosh"
+    },
+    {
+     "at": "Asia.",
+     "s": "pop"
+    },
+    {
+     "at": "golden",
+     "s": "impact"
+    },
+    {
+     "at": "Orient.",
+     "s": "coin"
+    }
+   ],
+   "say": "He sees a doorway for ships sailing to Asia. In his own words, a golden gate to trade with the Orient."
+  },
+  {
+   "type": "gate",
+   "mode": "horn",
+   "title": "The name",
+   "greek_cue": "Greek",
+   "gate_cue": "Gate,",
+   "horn_cue": "Horn,",
+   "byz_cue": "Byzantium.",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "Greek",
+     "s": "pop"
+    },
+    {
+     "at": "Gate,",
+     "s": "ding"
+    },
+    {
+     "at": "Horn,",
+     "s": "whoosh2"
+    },
+    {
+     "at": "Byzantium.",
+     "s": "pop"
+    }
+   ],
+   "say": "He even names it in Greek, Golden Gate, for the same reason as the Golden Horn, the harbour of old Byzantium."
+  },
+  {
+   "type": "gate",
+   "mode": "found",
+   "title": "The twist",
+   "two_cue": "Two",
+   "cue": "gold",
+   "riser": true,
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "whoosh2"
+    },
+    {
+     "at": "Two",
+     "s": "pop"
+    },
+    {
+     "at": "gold",
+     "s": "impact"
+    },
+    {
+     "at": "California!",
+     "s": "coin"
+    }
+   ],
+   "say": "Here's the twist. Two years later, gold is discovered in California!"
+  },
+  {
+   "type": "gate",
+   "mode": "memoir",
+   "title": "In print",
+   "year_cue": "same",
+   "cue": "print,",
+   "senate_cue": "Senate.",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "same",
+     "s": "pop"
+    },
+    {
+     "at": "print,",
+     "s": "impact"
+    },
+    {
+     "at": "Senate.",
+     "s": "ding"
+    }
+   ],
+   "say": "That same year, his name first appears in print, in a report to the US Senate."
+  },
+  {
+   "type": "story",
+   "setting": "bay",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "happy",
+     "pose": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "never",
+     "s": "pop"
+    },
+    {
+     "at": "trade,",
+     "s": "ding"
+    },
+    {
+     "at": "later.",
+     "s": "coin"
+    }
+   ],
+   "say": "So the Golden Gate was never named for gold. It was named for trade, and the gold showed up later."
+  },
+  {
+   "type": "end",
+   "line": "The name came before the gold",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "first.",
+     "s": "impact"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "The name came first. I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "The Golden Gate got its name before anyone found gold in California.\n\nOn 1 July 1846, US Army Captain John C. Frémont looked at the narrow strait into San Francisco Bay and saw a doorway for ships to Asia: in his words, \"a golden gate to trade with the Orient\". He named it in Greek, Chrysopylae, Golden Gate, for the same reasons the harbour of Byzantium was called Chrysoceras, the Golden Horn.\n\nThe twist: gold was discovered in California two years later. The name first appeared in print in his report to the US Senate on 5 June 1848. So the Golden Gate was named for trade, and the gold showed up later.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#history",
+  "#goldengate",
+  "#sanfrancisco",
+  "#didyouknow",
+  "#goldfacts"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-golden-gate-name",
+ "sources": [
+  "Golden Gate Bridge, Highway and Transportation District, What's in a Name (opened by the builder 2026-12-17): 'On July 1, 1846, two years before the discovery of gold in California'; 'it is a golden gate to trade with the Orient'; 'to this Gate I gave the name of \"Chrysopylae\" or \"Golden Gate\" for the same reasons that the harbor of Byzantium was called Chrysoceras, or Golden Horn'; 'The name first appeared in his Geographical Memoir, submitted to the U.S. Senate on June 5, 1848'. https://www.goldengate.org/bridge/history-research/statistics-data/whats-in-a-name/",
+  "Sausalito Historical Society, The Name Game (opened 2026-12-17): 'dubbed the Golden Gate by U.S. Army Captain John C. Fremont on July 1, 1846'; 'two years before the discovery of gold at Sutter's Mill'; 'The name first appeared in his Geographical Memoir, submitted to the U.S. Senate on June 5, 1848'. https://www.sausalitohistoricalsociety.com/2019-columns/2019/8/14/the-name-game",
+  "National Park Service, Manifest Destiny (opened 2026-12-17): 'John Frémont gave the Golden Gate its name in 1846.' https://www.nps.gov/places/000/7-manifest-destiny.htm"
+ ],
+ "notes": "Built from backlog pitch 82 (slot 7, 2026-12-17; normal reel, two-part rule starts 19 Dec). No READY draft. Builder searched, then opened goldengate.org, the Sausalito Historical Society and NPS (Wikipedia refused by fetch, not used). 'Golden Gate' named for the strait, not the bridge; the bridge is never drawn or mentioned. Gold discovery stated only as 'two years later' (both pages); the calendar's 1848 follows from 1846 plus two. 'In print' = the Geographical Memoir (goldengate.org: 'The name first appeared in his Geographical Memoir'; the same page also credits Preuss' map, so the voice says 'in print' and 'a report to the US Senate', not 'first map'). Fremont shown only by name, no likeness. New setting bay and scene type gate (strait, trade, horn, found, memoir)."
+}
