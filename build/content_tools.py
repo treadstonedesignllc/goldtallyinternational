@@ -386,7 +386,7 @@ def ondate_recent():
     rows = "".join(f'<tr><th scope="row">{_dday(d)}</th><td>${c:,.2f}</td><td>${c / OZT_G:,.2f}</td><td>${c / OZT_G * PURITY[22]:,.2f}</td>'
                    f'<td>${c / OZT_G * PURITY[21]:,.2f}</td><td>${c / OZT_G * PURITY[18]:,.2f}</td></tr>' for d, c in reversed(pts))
     return ('<section class="band"><div class="wrap"><div class="prose">\n<h2>Gold price on recent dates</h2>\n'
-            f'<div class="tbl-wrap"><table class="tbl"><caption>Daily closing gold price in US dollars, last 10 trading days to {_dday(pts[-1][0])}</caption>'
+            f'<div class="tbl-wrap"><table class="tbl tbl-dates"><caption>Daily closing gold price in US dollars, last 10 trading days to {_dday(pts[-1][0])}</caption>'
             '<thead><tr><th scope="col">Date</th><th scope="col">Per troy ounce</th><th scope="col">24K per gram</th><th scope="col">22K per gram</th>'
             f'<th scope="col">21K per gram</th><th scope="col">18K per gram</th></tr></thead><tbody>{rows}</tbody></table></div>\n'
             '<p class="small">Daily closing spot prices from <a href="https://xaus.com" rel="noopener">xaus.com</a>. Per gram = price per ounce ÷ 31.1035 × purity '
