@@ -1,6 +1,6 @@
-To: not found (fibe.in/contact-us shows no email address or form to automated readers)
+To: pr@fibe.in
 Subject: Your 2026 customs duty on gold page: two figures out of date
-Status: hold: no address or form could be read on https://fibe.in/contact-us. Owner: open it, use the email or form shown there, then this is ready.
+Status: ready
 
 Hello,
 
@@ -20,3 +20,4 @@ www.goldtallyinternational.com
 Notes for the owner (not part of the email):
 Their page: https://www.fibe.in/blogs/calculate-custom-duty-on-gold/ (read 14 Dec 2026 from a stored copy).
 Check before sending: the 6% and the ₹50,000 and ₹1 lakh lines are still there, and that our guide still says 10% since 13 May 2026.
+Address: pr@fibe.in is labelled "Press Enquiry" on https://www.fibe.in/contact-us/ (read 17 Dec 2026 via a web search result, A09 tip). care@fibe.in is customer queries, not used.

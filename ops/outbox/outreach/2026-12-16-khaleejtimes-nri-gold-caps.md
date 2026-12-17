@@ -1,6 +1,6 @@
-To: not found (khaleejtimes.com corrections and contact pages could not be opened from a scheduled run)
+To: news@khaleejtimes.com
 Subject: For Waheed Abbas: the 2026 Baggage Rules removed the Rs50,000 and Rs100,000 gold caps
-Status: hold: no address or form read. Owner: open https://www.khaleejtimes.com/corrections-clarifications (or https://www.khaleejtimes.com/contact-us), use the corrections address or form shown there, then this is ready.
+Status: ready
 
 Hello,
 
@@ -24,3 +24,4 @@ Notes for the owner (not part of the email):
 Their page: https://www.khaleejtimes.com/business/can-nris-carry-gold-coins-bars-duty-free-from-uae-after-india-hikes-import-duty (Waheed Abbas, Assistant Editor, 19 May 2026, read 16 Dec 2026 from a stored copy). No email address on the article page.
 The page also says the import duty rose "from six per cent to 15 per cent"; the email does not argue rates (A11, 15 Dec).
 Check before sending: the Rs50,000 and Rs100,000 lines are still on the page.
+Address: news@khaleejtimes.com is listed under "News desk:" on https://www.khaleejtimes.com/contact-us (read 17 Dec 2026 via a web search result, A09 tip). The corrections page itself was not read; if it shows a corrections address, that one is better.
