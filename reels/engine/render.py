@@ -648,19 +648,27 @@ def sfx_events(script, words):
     return sorted((round(a, 3), n) for a, n in ev)
 
 def mix_sfx(events, duration, out_path):
+    """Lay every sound effect at its time into one stereo track. Each effect is decoded once by ffmpeg and summed in Python
+    (same gains, no normalising): one ffmpeg graph with 45+ inputs hung on the GitHub runner on 18 Dec 2026 (72.json)."""
+    import array, wave
     kit = ROOT / "reels/sfx"
     have = [(a, n) for a, n in events if (kit / f"{n}.mp3").exists()]
     if not have:
         return None
-    cmd = ["ffmpeg", "-y", "-loglevel", "error"]
-    parts = []
-    for k, (a, n) in enumerate(have):
-        cmd += ["-i", str(kit / f"{n}.mp3")]
-        ms = int(a * 1000)
-        parts.append(f"[{k}:a]aresample=44100,aformat=channel_layouts=stereo,volume={SFX_GAIN.get(n, .3)},adelay={ms}|{ms}[s{k}]")
-    mix = ";".join(parts) + ";" + "".join(f"[s{k}]" for k in range(len(have))) + f"amix=inputs={len(have)}:normalize=0:duration=longest,apad,atrim=0:{duration}[out]"
-    cmd += ["-filter_complex", mix, "-map", "[out]", "-ar", "44100", str(out_path)]
-    subprocess.run(cmd, check=True, timeout=600)
+    pcm = {}
+    for n in {n for _, n in have}:
+        raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(kit / f"{n}.mp3"), "-f", "s16le", "-ac", "2", "-ar", "44100", "-"],
+                             check=True, capture_output=True, timeout=120).stdout
+        pcm[n] = array.array("h", raw[:len(raw) // 2 * 2])
+    total = int(duration * 44100) * 2
+    buf = array.array("f", bytes(4 * total))
+    for a, n in have:
+        off, g, src = max(0, int(a * 44100)) * 2, SFX_GAIN.get(n, .3), pcm[n]
+        for i in range(min(len(src), total - off)):
+            buf[off + i] += src[i] * g
+    out = array.array("h", (32767 if v > 32767 else -32768 if v < -32768 else int(v) for v in buf))
+    with wave.open(str(out_path), "wb") as w:
+        w.setnchannels(2); w.setsampwidth(2); w.setframerate(44100); w.writeframes(out.tobytes())
     return out_path
 
 def mix_voice(clips, duration, out_path):
