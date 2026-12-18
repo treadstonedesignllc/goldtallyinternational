@@ -63,4 +63,4 @@
 - The Golden Gate was named before California's gold (66.json, delivered 2026-12-17 slot 7)
 - The admiral who would not trust his allies with his gold (67.json, delivered 2026-12-18 slot 1)
 - These towers have real gold in their windows (68.json, delivered 2026-12-18 slot 2)
-- IN PROGRESS 2026-12-18 slot 3: A fungus that wears gold
+- This pink fungus wears real gold (69.json, delivered 2026-12-18 slot 3)
