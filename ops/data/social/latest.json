@@ -1,15 +1,15 @@
 {
- "run_utc": "2026-12-17T10:45Z",
+ "run_utc": "2026-12-18T01:40Z",
  "channels": {
   "instagram": {
    "id": "cmxkai45n14acmx07d27gx30a",
    "name": "Gold Tally International",
    "last_7_days": {
     "Reach": {
-     "sum": 2671.0,
-     "last": 210.0,
+     "sum": 2850.0,
+     "last": 178.0,
      "change_pct": 5,
-     "days": 6
+     "days": 7
     },
     "Likes": {
      "sum": 11.0,
@@ -18,8 +18,8 @@
      "days": 1
     },
     "Views": {
-     "sum": 3030.0,
-     "last": 3030.0,
+     "sum": 3079.0,
+     "last": 3079.0,
      "change_pct": 5,
      "days": 1
     },
@@ -36,8 +36,8 @@
      "days": 1
     },
     "Saves": {
-     "sum": 3.0,
-     "last": 3.0,
+     "sum": 6.0,
+     "last": 6.0,
      "change_pct": 5,
      "days": 1
     },
@@ -48,8 +48,8 @@
      "days": 1
     },
     "Accounts Engaged": {
-     "sum": 19.0,
-     "last": 19.0,
+     "sum": 21.0,
+     "last": 21.0,
      "change_pct": 5,
      "days": 1
     },
@@ -60,18 +60,18 @@
      "days": 1
     },
     "Interactions": {
-     "sum": 19.0,
-     "last": 19.0,
+     "sum": 22.0,
+     "last": 22.0,
      "change_pct": 5,
      "days": 1
     }
    },
    "last_30_days": {
     "Reach": {
-     "sum": 3819.0,
-     "last": 210.0,
+     "sum": 3998.0,
+     "last": 178.0,
      "change_pct": 5,
-     "days": 29
+     "days": 30
     },
     "Likes": {
      "sum": 22.0,
@@ -80,8 +80,8 @@
      "days": 1
     },
     "Views": {
-     "sum": 4339.0,
-     "last": 4339.0,
+     "sum": 4388.0,
+     "last": 4388.0,
      "change_pct": 5,
      "days": 1
     },
@@ -98,8 +98,8 @@
      "days": 1
     },
     "Saves": {
-     "sum": 3.0,
-     "last": 3.0,
+     "sum": 6.0,
+     "last": 6.0,
      "change_pct": 5,
      "days": 1
     },
@@ -110,8 +110,8 @@
      "days": 1
     },
     "Accounts Engaged": {
-     "sum": 32.0,
-     "last": 32.0,
+     "sum": 34.0,
+     "last": 34.0,
      "change_pct": 5,
      "days": 1
     },
@@ -122,8 +122,8 @@
      "days": 1
     },
     "Interactions": {
-     "sum": 32.0,
-     "last": 32.0,
+     "sum": 35.0,
+     "last": 35.0,
      "change_pct": 5,
      "days": 1
     }
@@ -197,6 +197,86 @@
     }
    }
   },
+  "youtube": {
+   "id": "cmxk91c3z13f1mx07edexhf2x",
+   "name": "Gold Tally International",
+   "last_7_days": {
+    "Estimated Minutes Watched": {
+     "sum": 269.0,
+     "last": 40.0,
+     "change_pct": null,
+     "days": 5
+    },
+    "Average View Duration": {
+     "sum": 79.0,
+     "last": 24.0,
+     "change_pct": null,
+     "days": 5
+    },
+    "Average View Percentage": {
+     "sum": 151.88,
+     "last": 49.28,
+     "change_pct": null,
+     "days": 5
+    },
+    "Subscribers Gained": {
+     "sum": 2.0,
+     "last": 1.0,
+     "change_pct": null,
+     "days": 5
+    },
+    "Subscribers Lost": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": null,
+     "days": 5
+    },
+    "Likes": {
+     "sum": 23.0,
+     "last": 4.0,
+     "change_pct": null,
+     "days": 5
+    }
+   },
+   "last_30_days": {
+    "Estimated Minutes Watched": {
+     "sum": 269.0,
+     "last": 40.0,
+     "change_pct": null,
+     "days": 28
+    },
+    "Average View Duration": {
+     "sum": 79.0,
+     "last": 24.0,
+     "change_pct": null,
+     "days": 28
+    },
+    "Average View Percentage": {
+     "sum": 151.88,
+     "last": 49.28,
+     "change_pct": null,
+     "days": 28
+    },
+    "Subscribers Gained": {
+     "sum": 2.0,
+     "last": 1.0,
+     "change_pct": null,
+     "days": 28
+    },
+    "Subscribers Lost": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": null,
+     "days": 28
+    },
+    "Likes": {
+     "sum": 23.0,
+     "last": 4.0,
+     "change_pct": null,
+     "days": 28
+    }
+   }
+  },
   "tiktok": {
    "id": "cmxpwbq8o071ntj07n6hhtyml",
    "name": "Gold Tally International",
@@ -220,8 +300,8 @@
      "days": 1
     },
     "Videos": {
-     "sum": 8.0,
-     "last": 8.0,
+     "sum": 12.0,
+     "last": 12.0,
      "change_pct": 0,
      "days": 1
     },
@@ -270,8 +350,8 @@
      "days": 1
     },
     "Videos": {
-     "sum": 8.0,
-     "last": 8.0,
+     "sum": 12.0,
+     "last": 12.0,
      "change_pct": 0,
      "days": 1
     },
@@ -298,86 +378,6 @@
      "last": 0.0,
      "change_pct": 0,
      "days": 1
-    }
-   }
-  },
-  "youtube": {
-   "id": "cmxk91c3z13f1mx07edexhf2x",
-   "name": "Gold Tally International",
-   "last_7_days": {
-    "Estimated Minutes Watched": {
-     "sum": 229.0,
-     "last": 109.0,
-     "change_pct": null,
-     "days": 5
-    },
-    "Average View Duration": {
-     "sum": 55.0,
-     "last": 19.0,
-     "change_pct": null,
-     "days": 5
-    },
-    "Average View Percentage": {
-     "sum": 102.6,
-     "last": 37.5,
-     "change_pct": null,
-     "days": 5
-    },
-    "Subscribers Gained": {
-     "sum": 1.0,
-     "last": 1.0,
-     "change_pct": null,
-     "days": 5
-    },
-    "Subscribers Lost": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": null,
-     "days": 5
-    },
-    "Likes": {
-     "sum": 19.0,
-     "last": 9.0,
-     "change_pct": null,
-     "days": 5
-    }
-   },
-   "last_30_days": {
-    "Estimated Minutes Watched": {
-     "sum": 229.0,
-     "last": 109.0,
-     "change_pct": null,
-     "days": 28
-    },
-    "Average View Duration": {
-     "sum": 55.0,
-     "last": 19.0,
-     "change_pct": null,
-     "days": 28
-    },
-    "Average View Percentage": {
-     "sum": 102.6,
-     "last": 37.5,
-     "change_pct": null,
-     "days": 28
-    },
-    "Subscribers Gained": {
-     "sum": 1.0,
-     "last": 1.0,
-     "change_pct": null,
-     "days": 28
-    },
-    "Subscribers Lost": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": null,
-     "days": 28
-    },
-    "Likes": {
-     "sum": 19.0,
-     "last": 9.0,
-     "change_pct": null,
-     "days": 28
     }
    }
   }
@@ -1113,8 +1113,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 3.0,
-      "last": 3.0,
+      "sum": 4.0,
+      "last": 4.0,
       "change_pct": 0,
       "days": 1
      },
@@ -1497,8 +1497,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 27.0,
-      "last": 27.0,
+      "sum": 29.0,
+      "last": 29.0,
       "change_pct": 0,
       "days": 1
      },
@@ -1593,8 +1593,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 31.0,
-      "last": 31.0,
+      "sum": 32.0,
+      "last": 32.0,
       "change_pct": 0,
       "days": 1
      },
@@ -1652,8 +1652,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 1093.0,
-      "last": 1093.0,
+      "sum": 1095.0,
+      "last": 1095.0,
       "change_pct": 0,
       "days": 1
      },
@@ -1844,8 +1844,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 5.0,
-      "last": 5.0,
+      "sum": 6.0,
+      "last": 6.0,
       "change_pct": 0,
       "days": 1
      },
@@ -2420,8 +2420,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 25.0,
-      "last": 25.0,
+      "sum": 26.0,
+      "last": 26.0,
       "change_pct": 0,
       "days": 1
      },
@@ -2612,8 +2612,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 7.0,
-      "last": 7.0,
+      "sum": 8.0,
+      "last": 8.0,
       "change_pct": 0,
       "days": 1
      },
@@ -2638,14 +2638,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 3.0,
-      "last": 3.0,
+      "sum": 4.0,
+      "last": 4.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 3.0,
-      "last": 3.0,
+      "sum": 4.0,
+      "last": 4.0,
       "change_pct": 0,
       "days": 1
      },
@@ -2708,8 +2708,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 38.0,
-      "last": 38.0,
+      "sum": 39.0,
+      "last": 39.0,
       "change_pct": 0,
       "days": 1
      },
@@ -3028,8 +3028,8 @@
       "days": 1
      },
      "Reach": {
-      "sum": 12.0,
-      "last": 12.0,
+      "sum": 13.0,
+      "last": 13.0,
       "change_pct": 0,
       "days": 1
      },
@@ -3092,8 +3092,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 6.0,
-      "last": 6.0,
+      "sum": 8.0,
+      "last": 8.0,
       "change_pct": 0,
       "days": 1
      },
@@ -3118,14 +3118,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 51.0,
-      "last": 51.0,
+      "sum": 59.0,
+      "last": 59.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 42.0,
-      "last": 42.0,
+      "sum": 52.0,
+      "last": 52.0,
       "change_pct": 0,
       "days": 1
      },
@@ -3214,8 +3214,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 3.0,
-      "last": 3.0,
+      "sum": 6.0,
+      "last": 6.0,
       "change_pct": 0,
       "days": 1
      },
@@ -3240,14 +3240,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 0.0,
-      "last": 0.0,
+      "sum": 4.0,
+      "last": 4.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 0.0,
-      "last": 0.0,
+      "sum": 4.0,
+      "last": 4.0,
       "change_pct": 0,
       "days": 1
      },
@@ -3336,8 +3336,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 2.0,
-      "last": 2.0,
+      "sum": 3.0,
+      "last": 3.0,
       "change_pct": 0,
       "days": 1
      },
@@ -3362,14 +3362,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 3.0,
-      "last": 3.0,
+      "sum": 6.0,
+      "last": 6.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 3.0,
-      "last": 3.0,
+      "sum": 5.0,
+      "last": 5.0,
       "change_pct": 0,
       "days": 1
      },
@@ -3458,8 +3458,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 2.0,
-      "last": 2.0,
+      "sum": 3.0,
+      "last": 3.0,
       "change_pct": 0,
       "days": 1
      },
@@ -3484,20 +3484,20 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 168.0,
-      "last": 168.0,
+      "sum": 177.0,
+      "last": 177.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 149.0,
-      "last": 149.0,
+      "sum": 158.0,
+      "last": 158.0,
       "change_pct": 0,
       "days": 1
      },
      "Saves": {
-      "sum": 2.0,
-      "last": 2.0,
+      "sum": 3.0,
+      "last": 3.0,
       "change_pct": 0,
       "days": 1
      },
@@ -3728,14 +3728,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 6.0,
-      "last": 6.0,
+      "sum": 10.0,
+      "last": 10.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 4.0,
-      "last": 4.0,
+      "sum": 8.0,
+      "last": 8.0,
       "change_pct": 0,
       "days": 1
      },
@@ -3824,6 +3824,380 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
+      "sum": 3.0,
+      "last": 3.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Favorites": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxkai45n14acmx07d27gx30a": {
+     "Views": {
+      "sum": 3.0,
+      "last": 3.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Reach": {
+      "sum": 3.0,
+      "last": 3.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Shares": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxpwbq8o071ntj07n6hhtyml": {
+     "Views": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Shares": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    }
+   }
+  },
+  "60": {
+   "title": "Britain's solid gold crown is worn for just one moment",
+   "posted_dhaka": "2026-12-17 21:00",
+   "stats": {
+    "cmxkd9hku15xwmx075b5s5dow": {
+     "Impressions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Pin Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Outbound Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxk91c3z13f1mx07edexhf2x": {
+     "Views": {
+      "sum": 13.0,
+      "last": 13.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Favorites": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxpwbq8o071ntj07n6hhtyml": {
+     "Views": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Shares": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    }
+   }
+  },
+  "61": {
+   "title": "The emperor who promised 1.5 million gold coins to go free",
+   "posted_dhaka": "2026-12-18 00:00",
+   "stats": {
+    "cmxkd9hku15xwmx075b5s5dow": {
+     "Impressions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Pin Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Outbound Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxk91c3z13f1mx07edexhf2x": {
+     "Views": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Favorites": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxpwbq8o071ntj07n6hhtyml": {
+     "Views": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Shares": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    }
+   }
+  },
+  "62": {
+   "title": "The first gold record was spray-painted",
+   "posted_dhaka": "2026-12-18 03:00",
+   "stats": {
+    "cmxkd9hku15xwmx075b5s5dow": {
+     "Impressions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Pin Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Outbound Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxk91c3z13f1mx07edexhf2x": {
+     "Views": {
+      "sum": 1.0,
+      "last": 1.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Favorites": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxpwbq8o071ntj07n6hhtyml": {
+     "Views": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Shares": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    }
+   }
+  },
+  "63": {
+   "title": "Why gold rings can turn your finger green",
+   "posted_dhaka": "2026-12-18 06:00",
+   "stats": {
+    "cmxkd9hku15xwmx075b5s5dow": {
+     "Impressions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Pin Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Outbound Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxk91c3z13f1mx07edexhf2x": {
+     "Views": {
       "sum": 0.0,
       "last": 0.0,
       "change_pct": 0,
@@ -3850,20 +4224,20 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 0.0,
-      "last": 0.0,
+      "sum": 2.0,
+      "last": 2.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 0.0,
-      "last": 0.0,
+      "sum": 135.0,
+      "last": 135.0,
       "change_pct": 0,
       "days": 1
      },
      "Saves": {
-      "sum": 0.0,
-      "last": 0.0,
+      "sum": 2.0,
+      "last": 2.0,
       "change_pct": 0,
       "days": 1
      },
