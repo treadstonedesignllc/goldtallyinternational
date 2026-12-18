@@ -31,7 +31,7 @@ Quality bar (both agents): every page answers one real question for one country 
 ## A44 queue: city gold rate pages (top first, only where a real local rate or market source exists)
 1. gold-rate-in-bangalore-today [done 2026-12-18, A44]
 2. gold-rate-in-ahmedabad-today [done 2026-12-18, A44]
-3. gold-rate-in-pune-today
+3. gold-rate-in-pune-today [done 2026-12-18, A44]
 4. gold-rate-in-jaipur-today
 5. gold-rate-in-lucknow-today
 6. gold-rate-in-coimbatore-today
@@ -56,3 +56,4 @@ Quality bar (both agents): every page answers one real question for one country 
 - 2026-12-18 A43: /guides/bringing-gold-to-sri-lanka/ published: Sri Lanka Customs Passenger Services pages (no gram limit, worn personal jewellery untaxed, other jewellery declared and taxed, ingots and biscuits refused, ICL for other gold, Red Channel penalty scale 20/30/50%), Gazette 2329/46 remittance allowance, Chapter 71 tariff, GIC exit rule, BIA cases (Newswire 4 Oct 2026, Ada Derana 19 Mar 2024), 2013 '15 sovereigns' figure flagged; linked from /gold-price/lkr/, Dubai customs and declare-gold tables.
 - 2026-12-18 A44: /guides/gold-rate-in-ahmedabad-today/ published: dated Ahmedabad rates 4 Nov, 8 Dec, 17 Dec 2026 (Upstox, Open Press, All India Bullion; AIB Ahmedabad +₹100/10 g vs Mumbai), Manek Chowk and its Choksi Mahajan, JAA and the UAE CEPA quota, Dhanteras 2026 60 to 80 kg (Gujarat Samachar), BIS AHBO-I and AHBO-II districts; linked from Mumbai, Bangalore, how-to-buy-gold-in-india, /gold-price/inr/ chips, Hindi card.
 - 2026-12-18 A43: /guides/bringing-gold-to-the-philippines/ published: CMTA (RA 10863, 30 May 2016) Sections 118(d) fineness mark ban both ways, 423 PHP 10,000 de minimis, 800(f) returning residents PHP 150k/250k/350k excluding luxury items and pre-departure listing of jewellery, 800(g) balikbayan boxes, 800(h) personal adornment not for other persons, 1404 30% surcharge; BOC arriving travelers and currency pages; eTravel (BOC 22 Nov 2023, DFA advisory, 72 h, one QR from 10 May 2024); BSP Circular 922 PHP 50,000; OFW worked example; declare guide's Philippines section shrunk to row plus two sentences; linked from /gold-price/php/ and how-to-buy-gold-in-the-philippines.
+- 2026-12-18 A44: /guides/gold-rate-in-pune-today/ published: dated Pune rates 9, 12, 16, 18 Dec 2026 (Pune City Live, Open Press, Goodreturns, All India Bullion; AIB Pune 24K +₹40/10 g vs Mumbai), Pune Saraf Association (Ranka 8th term, Bridge Chronicle 12 Oct 2024), vedhani and GST-inclusive sale rate (FPJ Dhanteras 6 Nov 2026), Laxmi Road, Ravivar Peth, Sonya Maruti Chowk (PNG history, Gudi Padwa 2025), BIS PNBO address and districts; linked from Mumbai, Ahmedabad, how-to-buy-gold-in-india, /inr/ chips, Hindi card.
