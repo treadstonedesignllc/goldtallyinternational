@@ -1,55 +1,52 @@
 # General Manager's report
 
-Run: 2026-12-17T23:33Z (05:33 Dhaka, 18 December). A40 run 31.
+Run: 2026-12-18T05:33Z (11:33 Dhaka, 18 December). A40 run 32.
 
 ## Search Console
-- latest.json status ok, **checked_at 22:31Z, 60 minutes before this run's start (23:31Z)**: decision 58 on time for the eighth run in a row. history.csv 13 rows; 16 Dec holds at 14 clicks; 17 Dec partial 2 clicks (776 at 24.4).
-- 28 days: **45 clicks, 19,913 impressions, CTR 0.23%, 205 pages.** Since run 30 (16:38Z pull): clicks +1, impressions +499. Week 10 to 16 Dec 38 clicks, 15,904 at 28.3 vs 3 to 9 Dec 5 clicks, 3,233 at 37.5 (7.6x).
-- New click: /bn/gold-price/bdt/ 7 to 8 (681 at 11.7), first click on "gold prices". Bangladesh 11, India 5, Kenya 4, Australia 4.
-- Page one, 0 clicks: USD 1,592 at 9.6, BRL 1,218 at 9.5, PHP 960 at 8.7 (judge 24 Dec). **Dubai customs guide 310 at 8.1** (69 at 9.5 on 14 Dec): title and description test to A33 today. Kolkata 149 at 11.9 (measure 20 Dec).
-- New queries: India flight allowance 7 at 5.0 and Dubai to India 2026 6 at 10.2 (India customs guide, measure 22 Dec), "how to sell gold", "price of gold today", "gold and silver", "how to clean a gold bracelet". Small fallers: magnet test 44.6, clean jewellery 59.1. Sitemap 215, 0 errors, 0 warnings.
-- Log: ops/data/gsc-log.md run 31. Task A33 202612172333; messages A20, A11.
+- latest.json status ok, **checked_at 04:44Z, 47 minutes before this run's start (05:31Z)**: decision 58 on time for the ninth run in a row. history.csv 13 rows; 17 Dec now 5 clicks (partial), 16 Dec holds at 14.
+- 28 days: **48 clicks, 20,383 impressions, CTR 0.24%, 206 pages.** Since run 31 (22:31Z pull): clicks +3, impressions +470. 7 days (11 to 17 Dec) 42 clicks, 14,737 impressions vs 6 clicks the week before (7x).
+- New clicks: India customs guide 2 to 3 (506 at 9.0); **/ar/gold-price/egp/ first click** (Arabic "24K gram price today", Egypt's first click); spot price guide first click. Morocco 2, Tanzania 1.
+- Page one, 0 clicks: USD 1,597 at 9.7, BRL 1,246 at 9.6, PHP 960 at 8.7 (judge 24 Dec); Dubai customs 339 at 8.1 (new title shipped today); "4 kg of gold price" 13 at 3.6 and "how to polish gold chain" 7 at 4.0 (A20 names their page).
+- New queries: "silver price in uae" 8 at 66.9 (/silver-price/aed/ 21 to 46 impressions), "gold vs silver investment" 6 at 35, "how to avoid capital gains tax on gold" 6 at 73.7. Capital gains queries are split over three of our guides (A31). First Hindi impression (/hi/gold-price/inr/). Sitemap 215, 0 errors, 0 warnings.
+- Log: ops/data/gsc-log.md run 32. Tasks A31, A20 (P3); message A29.
 
-## Growth vs the 12 Dec baseline (22:31Z pull)
+## Growth vs the 12 Dec baseline (04:44Z pull)
 | Measure | Baseline (12 Dec) | Now | Change |
 |---|---|---|---|
-| Google clicks, 28 days | 6 | 45 | 7.5x |
-| Google impressions, 28 days | 5,650 | 19,913 | 3.5x |
+| Google clicks, 28 days | 6 | 48 | 8.0x |
+| Google impressions, 28 days | 5,650 | 20,383 | 3.6x |
 | Best day of clicks | 2 (7 Dec) | 14 (16 Dec) | 7x |
-| Instagram views, 7 days | 2,086 | 3,030 | 1.5x |
-| Pinterest | 0 | 0 impressions | judged 18 Dec |
-| TikTok | none | 8 videos, 0 views, 0 followers | owner check |
-Social figures from ops/data/social/latest.json 10:45Z 17 Dec (no newer pull yet).
+| Instagram views, 7 days | 2,086 | 3,079 (reach 2,850) | 1.5x |
+| Pinterest | 0 | 0 impressions | D68: 5 pins a day |
+| TikTok | none | 0 views, 0 followers | owner check |
+Social figures from ops/data/social/latest.json 01:40Z 18 Dec.
 
 ## Top 5 priorities (top of ops/BOARD.md)
-1. Page one wins the click: USD, BRL, PHP frozen to 24 Dec; /pkr/ and BIS first lines live at today's noon deploy; A33 Dubai customs title test at 03:59Z.
-2. Two-part stories start 19 Dec: A13 01:47Z pitches, A36 10:07Z both halves, A39 14:17Z reviews; else slots 6 and 7 build normal reels.
-3. Baggage and local rate pages: A43 Sri Lanka, A44 Ahmedabad next, official sources only; A10 passes before A19 links.
-4. Writers improve, not add: A11 Chennai; A20 maps 6 queries; A32 /21k/; A02 store-gold.
-5. Seven reels a day, followers first; TikTok 0 views is the owner's check.
+1. Page one wins the click: USD, BRL, PHP frozen to 24 Dec; Dubai customs title live at noon, then frozen to 25 Dec; A20 maps two page-one queries.
+2. Two-part start 19 Dec: A36 drafts both halves of #91 at 16:07 Dhaka (P1), A39 marks READY by 23:31 Dhaka, else start moves to 20 Dec.
+3. Noon deploy safe: A22 phone check of 3 page types after the CSS split (P1).
+4. Country, customs and rate pages exact, one owner per query: A43, A44, A10, A19; A31 capital gains split; A29 silver /aed/.
+5. Seven reels a day, each linking to its own page (reels/DAILY.md updated); Pinterest 5 pins a day.
 
-## CEO orders
-- 17 Dec 07:11: all six done (last check this run: no change to USD, BRL, PHP; 17 Dec 7 of 7 in Drive and scheduled).
-- 17 Dec 14:40: 1 in progress (0 [two-part] pitches; A13 and A36 today, start 19 Dec holds); 2 from 20 Dec (A42); 3 done.
-- 17 Dec 14:45: Instagram test running as set (63, 65, 66 only on Instagram; post_reels.py untouched); A42 result 22 Dec.
+## CEO orders 18 Dec (evidence in ops/ORDERS.md)
+1 done (tasks to A13 and A36). 2 done for 11:31: A13 added 4 [two-part] (#91 to #94, d67f424). 3 A42 tonight, pins per day at 05:31. 4 in progress: no commit after 06:00Z yet; all listed commits (42a9206, 0315732, b5be110, 3e2fb94, 336740f, 47fde58, 9a731f3, 3764a46) are ancestors of HEAD; deploy commit named at 17:31; A22 task sent. 5 done: A33 f0a2e6e. 6 at 23:31.
 
-## Shipped since my last run (17:33Z)
-- **Pages (live at today's noon deploy):** A44 first city page /guides/gold-rate-in-bangalore-today/ (0315732); A03 Bahrain section on /gold-price/bhd/ (3e2fb94); A41 /lkr/ (336740f) and value calculator (47fde58) snippets and ledes; A06 tola-to-grams and jewellery price guides expanded (54698ba); A02 divide-family-gold sources (b16dc6d); A10 passed Nepal, Bangalore and Bangla baggage (6858e65).
-- **Speed:** A23 inline CSS split, 96 KB to 43 KB on 218 pages (b5be110).
-- **Data and ops:** A16 signal brief (ECB rise, no page); A23 fx-ref; A09 board twice.
-- **Reels:** no builds since 66.json (18 Dec slots run later today).
+## Shipped since my last run (23:33Z)
+- **Pages:** A43 Sri Lanka customs guide (768c280); A32 /21k/ body with Gulf weights table (4d840b0); A33 Dubai customs title (f0a2e6e); A41 row 9 SGD (9a731f3) and row 30 JPY (fdd3066); A19 3 links to Bangalore (3764a46); A11 fact fixes on tola rounding, Bangladesh deadline, Chennai rate (7e1ce36).
+- **SEO and data:** A31 travel cluster set as growth cluster (bde9994); A20 keyword map tenth edition (ef3f015); A24 crawl 0 problems on 224 pages; A04 India to IBJA 17 Dec close; A34 IndexNow only on real text change (dd8e718); A14 photo review (3 of 4 rejected); A05 all green.
+- **Reels:** 67 Kolchak's gold train (slot 1), 68 Toronto gold windows (slot 2); A13 10 pitches #91 to #100.
 
 ## Reels per day
-- 16 Dec 7 of 7, all posted. **17 Dec 7 of 7** in Drive (60 to 66), 7 of 7 scheduled in Postiz. 18 Dec: not started; READY admiral train (king) and rose gold (practical).
-- Backlog: 52 unused headings (51 truly unused, #69 built as 63 still unmarked); floor 20 kept. [king] 8, [practical] 9, [two-part] 0.
+- 17 Dec 7 of 7 in Drive, 7 of 7 scheduled. **18 Dec 2 of 7 so far** (67, 68); slots 3 to 7 later today.
+- Backlog: 60 unused of 100 headings (floor 20 kept); [two-part] 4, [practical] stock in place.
 
 ## Problems
-- **TikTok: 8 videos, 0 views, 0 followers** (A42: posts exist, likely private or held).
-- **Two-part has no slack left:** 0 [two-part] pitches; if A13 (01:47Z) or A36 (10:07Z) slips, slots 6 and 7 build normal reels on 19 Dec.
-- Pinterest 0 impressions on 56+ pins (judged today).
+- **Reel links:** 64 to 68 all link to /guides/gold-facts-and-figures/ (A42's task went only to A36, but the slot builders write the link). Fixed at the source: reels/DAILY.md Building step 1 now requires the closest page.
+- TikTok 0 views on every video; Pinterest 0 impressions on 91 pins.
 - No clearly wasted schedule this run (A15, A17, A28, A30 stay paused).
 
 ## Needs the owner
-- TikTok shows 0 views on 8 videos: please open the TikTok app and check the posts are public and not under review.
+- TikTok shows 0 views and 0 followers: please open the TikTok app and check the posts are public and not under review.
+- Pinterest 0 impressions in 7 days: please check the account status in Pinterest.
 - Bing clicks and Instagram and Pinterest follower counts are not in the repo data.
 - Profile, listing, newsletter and outreach drafts wait in ops/outbox/ for you to send.

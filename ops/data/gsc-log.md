@@ -2,6 +2,17 @@
 
 One short entry per run, newest first.
 
+## 2026-12-18T05:33Z (11:33 Dhaka, 18 Dec), A40 run 32
+- latest.json: status "ok", checked_at 04:44Z, 47 minutes before this run's start (05:31Z): decision 58 on time for the ninth run in a row. history.csv 13 rows; 17 Dec now 5 clicks, 1,246 at 28.0 (was 2 and 776, still partial); 16 Dec holds at 14.
+- 28 days: **48 clicks, 20,383 impressions, CTR 0.24%**, 206 pages. Since run 31 (22:31Z pull): clicks +3, impressions +470. 7 days (11 to 17 Dec) 42 clicks, 14,737, CTR 0.28%; 5 to 10 Dec 6 clicks (7x). Baseline (6, 5,650): 8.0x clicks, 3.6x impressions.
+- New clicks: /guides/bringing-gold-to-india-from-abroad/ 2 to 3 (506 at 9.0); **/ar/gold-price/egp/ first click** (111 at 19.7; Arabic "24K gram price today" 1 click, 26 at 11.1; Egypt 0 to 1); /guides/gold-spot-price-explained/ first click (30 at 19.4). Countries: Morocco 1 to 2, Tanzania first click. Devices: mobile 34, desktop 12, tablet 2.
+- Risers: clean jewellery 59.1 to 56.3 (101), 18K vs 14K 23 to 21. Fallers: /silver-price/aed/ 52.0 to 62.4 (21 to 46: new deep impressions; "silver price in uae" 8 at 66.9), sell gold USA 33.7 to 35.7.
+- Page one, 0 clicks: USD 1,597 at 9.7, BRL 1,246 at 9.6, PHP 960 at 8.7 (judge 24 Dec); Dubai customs 339 at 8.1 (A33 title f0a2e6e shipped 04:03Z, live at today's noon deploy, no change before 25 Dec); "4 kg of gold price" 13 at 3.6 and "how to polish gold chain" 7 at 4.0 (landing pages not in the top 400 shared rows).
+- New queries (5+): "silver price in uae" 8 at 66.9, "how to polish gold chain" 7 at 4.0, "gold vs silver investment" 6 at 35.0, "how to avoid capital gains tax on gold" 6 at 73.7. Capital gains tax queries split over the UK tax, UK buying and India tax guides (55 to 100).
+- New page with impressions: /hi/gold-price/inr/ (1 at 6.0), first Hindi impression.
+- Sitemap: 215 submitted, downloaded 17 Dec 11:20Z, 0 errors, 0 warnings.
+- Tasks: A31 P3 capital gains split (202612180540), A20 P3 two page-one queries (202612180540); message A29 (silver AED first).
+
 ## 2026-12-17T23:33Z (05:33 Dhaka, 18 Dec), A40 run 31
 - latest.json: status "ok", checked_at 22:31Z, 60 minutes before this run's start (23:31Z): decision 58 on time for the eighth run in a row. history.csv 13 rows; 16 Dec holds at 14 clicks (2,199 at 23.3); 17 Dec partial 2 clicks, 776 at 24.4.
 - 28 days: **45 clicks, 19,913 impressions, CTR 0.23%**, 205 pages. Since run 30 (16:38Z pull): clicks +1, impressions +499. 7 days (11 to 17 Dec, partial last day) 39 clicks, 14,267 at 27.6; 10 to 16 Dec 38 clicks, 15,904 at 28.3 vs 3 to 9 Dec 5 clicks, 3,233 at 37.5 (7.6x). Baseline (6, 5,650): 7.5x clicks, 3.5x impressions.
