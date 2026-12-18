@@ -151,3 +151,11 @@
 - Search Console (04:42Z): no brand query; BAJUS history 24 at 6.8 (1 click), facts page 75 at 43.6, widget 24 at 31.4; daily reports rank 4.7 to 9.3 (12 Dec report 2 clicks).
 - Brand check: "Gold Tally International" and "goldtallyinternational.com" return only TallyMoney, CB Insights and unrelated pages. No mentions to reclaim.
 - No site files changed.
+
+## 2026-12-18T06:36Z
+- Inbox: A27 message 20261217T1106 (decision 2, six currencies, due 27 Dec). No open A35 tasks.
+- Linkable asset (high, CEO decision 26): decided option (b) plus pegs. AED and SAR per gram at 3.6725 and 3.75 are exact conversions of the WGC quarterly averages; INR, PKR, GBP dropped (average x average FX is not the local average and differs from IBJA or Sarafa prices, a correction risk rather than a citation); BDT stays BAJUS only. Sources opened (search, then fetch): CBUAE VAT FX table April 2026, SAMA 4 May 2020 and 12 Aug 2016. Action: ops/drafts/A35/gold-2026-gulf-peg-columns.md (table Q3 2025 to Q3 2026, label text), brief item 2 rewritten, progress line on task 202612091837, message to A27.
+  Expected effect: the Gulf, our biggest per gram audience after South Asia, gets a quotable dirham and riyal table in the report, with no figure a desk could dispute.
+- Search Console (04:44Z): no brand query (48 clicks, 20,383 impressions site-wide); BAJUS history 24 at 6.8 (1 click), facts page 77 at 44.7, widget 24 at 31.4, Dubai customs 339 at 8.1, declare pillar 87 at 8.6.
+- Brand check: "Gold Tally International" returns only TallyMoney, CB Insights and fintech pages. No mentions to reclaim.
+- No site files changed.

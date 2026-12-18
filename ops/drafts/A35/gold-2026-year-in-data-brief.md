@@ -7,7 +7,7 @@ Every year-end, business desks and bloggers write "how gold did this year" stori
 
 ## What the page holds (only figures we can source)
 1. Year summary in USD per troy ounce and per gram: first close, last close, change in percent, high and low with dates. From our own daily close series (A21's yearly table task, 202612091039), method stated. If the source terms do not allow published aggregates, use the World Gold Council's published annual figures with credit and a link.
-2. The same in INR, AED, PKR, BDT, SAR, GBP per gram (A27's yearly table), with the FX source stated.
+2. AED and SAR per gram at the fixed pegs (3.6725, 3.75; CBUAE and SAMA linked), next to USD. Changed 18 Dec 2026 (A35, decision 2): INR, PKR and GBP dropped because an average converted at an average FX rate is not the local average; BDT comes from BAJUS only. See ops/drafts/A35/gold-2026-gulf-peg-columns.md.
 3. Bangladesh: number of BAJUS price changes in 2026, the 22K high and low per bhori with dates, largest single rise and fall, each row linked to its news report (from bajus-history.json once the backfill reaches January).
 4. Local units table: the 2026 high and low per bhori, per tola and per 10 g, labelled with method.
 5. Method and sources section; download links (CSV, JSON); the suggested credit line as on the BAJUS page.
