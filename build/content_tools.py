@@ -417,6 +417,40 @@ def ondate_lede():
                    f"and ${c / OZT_G * PURITY[22]:,.2f} a gram of 22K.")
 
 
+def ondate_first():
+    """First day of the daily history (A29, task 202612170055): the feed's first close if recorded, else the oldest close we hold."""
+    if not CLOSES:
+        return None
+    hf = CLOSES.get("history_from") or ""
+    try:
+        from datetime import datetime as _dt
+        f = _dt.strptime(hf[:10], "%Y-%m-%d") if hf else None
+    except ValueError:
+        f = None
+    oldest = CLOSES["points"][0][0]
+    return min(f, oldest) if f else oldest
+
+
+def ondate_desc():
+    f = ondate_first()
+    if not f:
+        return "Find the gold price on a past date in our daily history: the daily close per gram, ounce, 10 g and tola, 24K to 14K, in dollars or your currency."
+    return (f"Gold price on a past date, from {f.day} {f.strftime('%b %Y')}: the daily close per gram, ounce, 10 g and tola, "
+            "24K to 14K, in dollars or your currency, with the change since.")
+
+
+def ondate_range_faq():
+    f = ondate_first()
+    base = ("The date box accepts every trading day in our daily history, which runs from its first close to the latest one. "
+            "Pick a day outside it and the tool names the range instead of guessing.")
+    if not f:
+        return base
+    lead = (f"Our daily history starts on {_dday(f)}, so the tool returns closes from that day to the latest close. " if CLOSES.get("history_from")
+            else f"Our daily history reaches back to at least {_dday(f)}; the exact first date shows under the tool when the history loads. ")
+    return (lead + base.split(". ", 1)[1] +
+            " For older years, our guide to gold price history gives key yearly prices from 1971.")
+
+
 def ondate_recent():
     """Server-rendered table of the last 10 daily closes (gold-closes.json, when fresh) so the page carries real dated figures without the script."""
     if not CLOSES:
@@ -443,14 +477,14 @@ ONDATE_HOW = '''<h2>How the price on a date is worked out</h2>
 <p>It is the spot price of the metal on that day: useful for records, for checking an old receipt, or as a starting point for an inheritance or a tax question. It is not a valuation. Tax authorities and courts often name the price or the valuer they accept, so check their rules first. Our guide <a href="/guides/how-to-value-inherited-gold/">how to value inherited gold</a> explains the date of death value, and the <a href="/tools/gold-value-calculator/">gold value calculator</a> values gold at today's price.</p>'''
 
 
-tool_page("/tools/gold-price-on-a-date/", "Gold Price on a Date", "Gold Price on a Date: Daily Close per Gram, Ounce and Tola",
-          "Find the gold price on any past date: the daily close per gram, ounce, 10 g and tola, for 24K to 14K, in dollars or your currency, with the change since.",
+tool_page("/tools/gold-price-on-a-date/", "Gold Price on a Date", "Gold Price on a Past Date: Daily Close per Gram and Tola",
+          ondate_desc(),
           "Gold price on a date", ondate_lede(), art.art_date(), ui.ondate_tool(), ONDATE_HOW,
           [("How do I find the gold price on a specific date?", "Pick the date in the tool above. It shows the daily closing spot price for that day per gram, per troy ounce, per 10 grams and per tola, for the karat you choose, from daily closes in US dollars."),
            ("Why does the tool show a different date from the one I picked?", "Gold has no closing price on weekends and market holidays. The tool then shows the last close before the date you picked and tells you so."),
            ("Can I see the old price in my own currency?", "Yes. Dirhams, Saudi and Qatari riyals, Bahraini dinars and Omani rials convert at their fixed dollar peg. For any other currency, enter the dollar exchange rate for that day, for example from your central bank, and the tool converts at that rate. It never uses today's rate for a past price."),
            ("Can I use this price for tax or an inheritance?", "Use it as a reference for your records. It is the spot price of the metal, not a valuation. Tax authorities often say which price or valuer they accept, so confirm with them or a tax professional."),
-           ("How far back does the history go?", "The date box accepts every day in our daily history, from the first close the feed returns to the latest one. The range shows under the tool when the history loads.")],
+           ("How far back does the history go?", ondate_range_faq())],
           [G("how-to-value-inherited-gold", "How to value inherited gold", "Date of death value, melt value and tax rules."),
            G("gold-price-history-explained", "Gold price history explained", "Key prices from 1971 to 2025."),
            G("how-to-pay-tax-on-selling-gold-in-the-uk", "Tax on gold in the UK", "Capital gains tax and exempt coins."),

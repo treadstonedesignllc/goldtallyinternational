@@ -159,7 +159,7 @@ def _closes():
         if (datetime.now(timezone.utc) - upd).total_seconds() / 3600 > REF_MAX_HOURS:
             return None
         pts = [(datetime.strptime(p["d"], "%Y-%m-%d"), float(p["c"])) for p in d["points"] if float(p["c"]) > 0]
-        return {"points": pts, "updated": upd} if len(pts) >= 12 else None
+        return {"points": pts, "updated": upd, "history_from": str(d.get("history_from") or "")} if len(pts) >= 12 else None
     except Exception:
         return None
 
