@@ -137,6 +137,7 @@ One owner page per query (A31 rule). Answers A40's messages 20261214T0533, T1134
 | work out zakat on gold 7 at 84.1 | /tools/zakat-on-gold-calculator/ | confirm against the step-by-step guide |
 | koto vori gold thakle jakat dite hoy 5 at 7.8 (romanised Bangla) | /bn/guides/zakat-on-gold-explained/ | |
 | সোনার দাম আজ 37 at 9.9 | /bn/gold-price/bdt/ | |
+| পুরোনো সোনা বিক্রি করলে কত কাটে, সোনা বদল কর্তন, gold exchange deduction bangladesh (no GSC data yet) | /bn/gold-price/bdt/#sell-old-gold | A12 18 Dec: 9% exchange, 15% cash (Dhaka Tribune 2 Dec 2026); English forms stay on Dhaka and Chattogram rate guides |
 Research 15 Dec: Google's Malaysia Year in Search 2026 (11 Dec 2026) names no gold or zakat entry in its text (top news: Rahmah cash aid); Malay forms stay as listed in By market. https://blog.google/intl/en-my/products/explore-get-answers/year-in-search-2026-what-malaysians-searched-celebrated-and-asked-ai-this-year/
 Effect on the queues (15 Dec): order kept in both plans (A31 accepted the December focus 15 Dec); demand notes on ten-tola-bar-guide and vori-to-gram.
 

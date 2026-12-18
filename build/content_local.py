@@ -111,6 +111,12 @@ def weight_table():
 
 SRC_BAJUS = ("বাংলাদেশ জুয়েলার্স সমিতি (BAJUS): Gold এর দাম", "https://www.bajus.org/gold-price")
 SRC_BB = ("বণিক বার্তা: BAJUS এর দাম পরিবর্তনের খবর", "https://en.bonikbarta.com/business/Yuq9q56YITtzECF9")
+# Buy-back deductions (A12, 18 Dec 2026). All three opened 18 Dec via search then fetch: Dhaka Tribune 2 Dec 2026
+# (9% exchange, 15% buy back, on the set price excluding making charge and stones); TBS 14 May 2024 (10% and 15%,
+# previously 9% and 13%); Financial Express 21 Jul 2023 (2023 guidelines: receipt with seller's NID, original owner only).
+SRC_DT_DED = ("ঢাকা ট্রিবিউন: Gold prices fall again, ২ ডিসেম্বর ২০২৬ (বদলে ৯%, বিক্রিতে ১৫% কর্তন)", "https://www.dhakatribune.com/business/426349/gold-prices-fall-again")
+SRC_TBS_DED = ("দ্য বিজনেস স্ট্যান্ডার্ড: Bajus cuts exchange, purchase rates of gold jewellery, ১৪ মে ২০২৪", "https://www.tbsnews.net/economy/bajus-cuts-exchange-purchase-rates-gold-jewellery-851191")
+SRC_FE_GUIDE = ("দ্য ফিন্যান্সিয়াল এক্সপ্রেস: BAJUS rolls out new jewellery guidelines, ২১ জুলাই ২০২৩", "https://thefinancialexpress.com.bd/trade/bajus-rolls-out-new-jewellery-guidelines")
 
 
 def sources_html(items):
@@ -127,6 +133,10 @@ def bdt_page():
     half = g22 * VORI / 2
     mk = half * 0.06
     ana_ring = 2 * 0.729 * g21
+    ded = BD.get("deductions") or {}
+    ex_pct, cash_pct = ded.get("exchange_pct", 9), ded.get("cash_pct", 15)
+    vori22 = g22 * VORI
+    ex_val, cash_val = vori22 * (100 - ex_pct) / 100, vori22 * (100 - cash_pct) / 100
     pv = _bajus_prev()
     prev_html = ""
     if pv:
@@ -145,6 +155,8 @@ def bdt_page():
          "এক ভরি (ভরিকে অনেকে ভোরিও বলেন) ১১.৬৬৪ গ্রাম। এক ভরি ১৬ আনা, এক আনা ৬ রতি। তাই এক আনা ০.৭২৯ গ্রাম আর এক রতি ০.১২১৫ গ্রাম।"),
         ("ঢাকা আর চট্টগ্রামে কি Gold এর দাম আলাদা?",
          "না। BAJUS এর রেট সারা দেশে একই। দোকানভেদে পার্থক্য হয় মজুরিতে, আর পুরোনো Gold কিনে নেওয়ার সময় দোকান কত কেটে রাখে তাতে।"),
+        ("পুরোনো Gold বিক্রি করলে দোকান কত টাকা কেটে রাখে?",
+         f"ঢাকা ট্রিবিউনে ২ ডিসেম্বর ২০২৬ প্রকাশিত BAJUS এর ঘোষণা অনুযায়ী, পুরোনো গহনা বদল করে নতুন নিলে নির্ধারিত দাম থেকে {bn_num(ex_pct)}% আর দোকানে বিক্রি করলে {bn_num(cash_pct)}% কাটা হয়। মজুরি আর পাথরের দাম ফেরত ধরা হয় না। যেমন ১ ভরি ২২ ক্যারেটে বদলে প্রায় {bn_num(ex_val)} টাকা আর বিক্রিতে প্রায় {bn_num(cash_val)} টাকা ({when} এর রেটে)। দোকানে লিখিতভাবে হিসাব চেয়ে নিন।"),
         ("BAJUS এর দামে কি ভ্যাট ধরা থাকে?",
          "হ্যাঁ। ১৮ জুন ২০২৬ থেকে BAJUS ভ্যাটসহ দাম ঘোষণা করে। Gold এর ওপর ভ্যাট এখন প্রতি ভরিতে নির্দিষ্ট ২,৫০০ টাকা, শতাংশ হিসাবে নয়। মজুরি আলাদা দিতে হয়।"),
         ("লাইভ বোর্ডের দাম BAJUS এর দামের সাথে মেলে না কেন?",
@@ -186,6 +198,14 @@ def bdt_page():
 <p>আধা ভরি (৮ আনা) মানে ৫.৮৩২ গ্রাম। ২২ ক্যারেটের রেট প্রতি গ্রাম {bn_num(g22)} টাকা ধরলে Gold এর দাম ৫.৮৩২ × {bn_num(g22)} = {bn_num(half)} টাকা, ভ্যাটসহ। উদাহরণ হিসেবে ৬% মজুরি ধরলে তা {bn_num(mk)} টাকা, মোট বিল {bn_num(half + mk)} টাকা। মজুরি দোকান আর নকশাভেদে আলাদা, তাই দোকানে মজুরি টাকার অঙ্কে জেনে নিন।</p>
 <p>আরেকটি উদাহরণ: ২ আনা (১.৪৫৮ গ্রাম) ওজনের ২১ ক্যারেটের নাকফুল বা আংটিতে, প্রতি গ্রাম {bn_num(g21)} টাকা ধরে, Gold এর দাম {bn_num(ana_ring)} টাকা, মজুরি আলাদা।</p>
 <div class="callout"><p class="mb0"><b>উদাহরণের দাম:</b> এই হিসাবগুলো {when} থেকে কার্যকর BAJUS রেট দিয়ে করা, শুধু বোঝানোর জন্য। আজকের দামে হিসাব করতে <a href="/tools/jewellery-price-calculator/">গহনার দাম ক্যালকুলেটর</a> (ইংরেজিতে) ব্যবহার করুন।</p></div>
+<h2 id="sell-old-gold">পুরোনো Gold বিক্রি বা বদল করলে কত কাটে</h2>
+<p>দোকান আপনার পুরোনো গহনা কেনে BAJUS এর নির্ধারিত দাম থেকে একটি অংশ কেটে রেখে। <a href="{SRC_DT_DED[1]}" rel="noopener" target="_blank">ঢাকা ট্রিবিউনে ২ ডিসেম্বর ২০২৬</a> প্রকাশিত BAJUS এর ঘোষণা অনুযায়ী, পুরোনো গহনা বদল করে নতুন গহনা নিলে নির্ধারিত দাম থেকে {bn_num(ex_pct)}% কাটা হয়, আর দোকানে নগদে বিক্রি করলে কাটা হয় {bn_num(cash_pct)}%। মজুরি আর পাথরের দাম এই হিসাবে ধরা হয় না, অর্থাৎ কেনার সময় দেওয়া মজুরি ফেরত পাবেন না।</p>
+<div class="tbl-wrap"><table class="tbl"><caption>১ ভরি ২২ ক্যারেট পুরোনো গহনা, {when} থেকে কার্যকর রেটে (উদাহরণ)</caption><thead><tr><th scope="col">কীভাবে দিচ্ছেন</th><th scope="col">কর্তন</th><th scope="col">আনুমানিক মূল্য</th></tr></thead><tbody>
+<tr><th scope="row">BAJUS এর দাম</th><td>নেই</td><td>{bn_num(vori22)} টাকা</td></tr>
+<tr><th scope="row">নতুন গহনার সাথে বদল</th><td>{bn_num(ex_pct)}%</td><td>{bn_num(ex_val)} টাকা</td></tr>
+<tr><th scope="row">দোকানে নগদ বিক্রি</th><td>{bn_num(cash_pct)}%</td><td>{bn_num(cash_val)} টাকা</td></tr>
+</tbody></table></div>
+<p>এই হার আগেও বদলেছে। <a href="{SRC_TBS_DED[1]}" rel="noopener" target="_blank">দ্য বিজনেস স্ট্যান্ডার্ড</a> ১৪ মে ২০২৪ জানিয়েছিল বদলে ১০% আর বিক্রিতে ১৫%, তার আগে ছিল ৯% ও ১৩%। তাই দোকানে আজকের হার জেনে নিন এবং হিসাবটি লিখিত চান। BAJUS এর ২০২৩ সালের নির্দেশিকা অনুযায়ী, পুরোনো গহনা কেনার সময় দোকান বিক্রেতার নাম, ঠিকানা, মোবাইল নম্বর ও জাতীয় পরিচয়পত্রের তথ্যসহ রসিদ দেবে, আর আসল মালিক ছাড়া অন্য কারো কাছ থেকে পুরোনো গহনা কেনা নিষেধ (<a href="{SRC_FE_GUIDE[1]}" rel="noopener" target="_blank">দ্য ফিন্যান্সিয়াল এক্সপ্রেস</a>)। তাই জাতীয় পরিচয়পত্র আর কেনার রসিদ সাথে নিন। আপনার সব গহনার বদল ও বিক্রির মূল্য একসাথে দেখতে <a href="/bn/my-gold/">আমার Gold ভল্ট</a> ব্যবহার করুন।</p>
 </div><div><h2 style="margin-bottom:12px">সাধারণ প্রশ্ন</h2>{faq_html(faqs)}</div></div></section>
 <section class="band band-cream2"><div class="wrap prose">
 <h2>আরও পড়ুন</h2>
@@ -198,7 +218,7 @@ def bdt_page():
 <li><a href="/bn/guides/bringing-gold-to-bangladesh/">বিদেশ থেকে কত Gold আনা যায়</a>: ১০০ গ্রাম গহনা শুল্কমুক্ত, ১১৭ গ্রাম বারে ভরিপ্রতি ৫,০০০ টাকা শুল্ক। বাংলায়।</li>
 <li><a href="/tools/zakat-on-gold-calculator/">যাকাত ক্যালকুলেটর</a>: Gold এর যাকাত হিসাব (ইংরেজিতে)।</li>
 </ul>
-{sources_html([SRC_BAJUS, SRC_BB])}
+{sources_html([SRC_BAJUS, SRC_BB, SRC_DT_DED, SRC_TBS_DED, SRC_FE_GUIDE])}
 <p class="small muted">Gold Tally International কখনো দামের পূর্বাভাস দেয় না এবং কাউকে কিনতে বা বেচতে বলে না। এখানকার সংখ্যা শুধু তথ্যের জন্য।</p>
 </div></section>'''
     title = "বাংলাদেশে আজকের Gold এর দাম: প্রতি ভরি ও গ্রাম"
@@ -316,7 +336,7 @@ def vault_page():
 <li><a href="/tools/zakat-on-gold-calculator/">যাকাত ক্যালকুলেটর</a>: Gold বা রুপার নিসাব ধরে বিস্তারিত হিসাব (ইংরেজিতে)।</li>
 <li><a href="/my-gold/">My Gold Vault</a>: এই পাতার ইংরেজি সংস্করণ। একই ব্রাউজারে আপনার তালিকা দুই পাতাতেই একই থাকে।</li>
 </ul>
-{sources_html([SRC_BAJUS, SRC_BB])}</div></div></div></section>
+{sources_html([SRC_BAJUS, SRC_BB, SRC_DT_DED, SRC_TBS_DED, SRC_FE_GUIDE])}</div></div></div></section>
 '''
     i = body.index('<script src="{VAULT_JS}"')
     body = body[:i] + guide + body[i:]
