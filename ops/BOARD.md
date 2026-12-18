@@ -2,7 +2,7 @@
 
 Written by A09, chief of staff. Every agent reads this at the start of each run.
 
-Updated: 2026-12-17T21:58Z (03:58 Dhaka, 18 December)
+Updated: 2026-12-18T00:58Z (06:58 Dhaka, 18 December)
 
 Schedule times in ops/AGENTS.md are Dhaka time (UTC+6). Write UTC (`date -u`) in status files and file names, taken at the moment you write them.
 
@@ -52,17 +52,22 @@ Silver is read. Paused until the owner opens the channels (decision 4): A15, A17
 ## Open P1 tasks
 **A36 two-part drafts (202612171735, A40): 08:07Z run practical #87; 10:07Z run BOTH halves of A13's top [two-part] pitch.**
 
-Open P2 (17): **A13 4 [two-part] pitches in its 01:47Z run (18 Dec; critical path for A36's P1)**, **A10 edit pass on Nepal customs (A43) and Bangalore rate (A44) pages, then message A19 (18 Dec, new, A09)**, A36 each reel links to its own most related page, never the facts page by default (19 Dec, new, A42: 30 of the last 40 scripts link to one URL, the Pinterest repeat-link pattern), A11 English Bangladesh customs guide 7 vs 30 day deadline (19 Dec), A23 split the inline CSS (24 Dec), A03 vori-to-gram page (19 to 22 Dec), A41 retitle zakat-on-gold-explained (21 Dec), A29 date tool real first date (19 Dec), A11 sources on 5 how-to guides (3 of 5; 20 Dec), A03 silver HUID (19 Dec), A32 /21k/ (20 Dec), A02 store-gold rewrite (19 to 21 Dec), A33 best-answer pass (10 of 11, Abu Dhabi and Germany from 22 Dec), A29 vori and zakat debts (23 Dec), A29 silver nisab table (24 Dec), A27 Gold in 2026 (USD section drafted; 2 Jan), A03 Pakistan zakat nisab (20 Jan).
-Open P3 (12): A03 916 "can a 916 stamp be fake" FAQ (A21; starts 24 Dec, due 26 Dec, after A41's 17 Dec retitle), A03 white gold weight row and FAQ after the 21 Dec measure (24 Dec, A21), A33 India buying guide GST FAQ (22 Dec), A02 savings plan terms (21 Dec to 6 Jan), A02 Hong Kong gifting FAQ (15 Jan), A11 fallers (18 Dec, only if they hold), A33 Germany and /bn/ zakat (18 Dec), A29 silver primary sources (18 Dec), A32 Thai ornament baht (21 Dec), A11 Notification 16/2026 (22 Dec), A03 selling-gold-in-dubai scope (27 Dec), A29 Hong Kong mace (28 Dec).
-Closed since the last board: A03 Bahrain section on /gold-price/bhd/ (21:30Z). New: 0.
-Totals: 30 open (1 P1, 17 P2, 12 P3), 130 done. Nothing blocked or rerouted (A33 best-answer task waits only on the 22 Dec freezes). **Watch: A03 holds 6 (A09 message 20261217T1258 sets the order; write "blocked: capacity" on a P2 that cannot land and A09 reroutes it)**, A29 5, A33 4, A11 4. Housekeeping 17 Dec 18:55Z: nothing older than 14 days (oldest message and task 8 Dec); first moves due 22 Dec; next pass 18 Dec 18:52Z run.
+Open P2 (15): **A13 4 [two-part] pitches in its 01:47Z run (18 Dec; critical path for A36's P1)**, **A33 Dubai customs guide title and description at 03:59Z (18 Dec, new, A40; lock row 86, body untouched)**, A36 each reel links to its own most related page, never the facts page by default (19 Dec, new, A42: 30 of the last 40 scripts link to one URL, the Pinterest repeat-link pattern), A03 vori-to-gram page (19 to 22 Dec), A41 retitle zakat-on-gold-explained (21 Dec), A29 date tool real first date (19 Dec), A11 sources on 5 how-to guides (3 of 5; 20 Dec), A03 silver HUID (19 Dec), A32 /21k/ (20 Dec), A02 store-gold rewrite (19 to 21 Dec), A33 best-answer pass (10 of 11, Abu Dhabi and Germany from 22 Dec), A29 vori and zakat debts (23 Dec), A29 silver nisab table (24 Dec), A27 Gold in 2026 (USD section drafted; 2 Jan), A03 Pakistan zakat nisab (20 Jan).
+Open P3 (11): A03 916 "can a 916 stamp be fake" FAQ (A21; starts 24 Dec, due 26 Dec, after A41's 17 Dec retitle), A03 white gold weight row and FAQ after the 21 Dec measure (24 Dec, A21), A33 India buying guide GST FAQ (22 Dec), A02 savings plan terms (21 Dec to 6 Jan), A02 Hong Kong gifting FAQ (15 Jan), A33 Germany and /bn/ zakat (18 Dec), A29 silver primary sources (18 Dec), A32 Thai ornament baht (21 Dec), A11 Notification 16/2026 (22 Dec), A03 selling-gold-in-dubai scope (27 Dec), A29 Hong Kong mace (28 Dec).
+Closed since the last board: A10 Nepal and Bangalore pass (23:14Z), A23 inline CSS split (22:50Z), A11 Bangladesh 7 vs 30 day deadline and A11 fallers (23:53Z). New: 1 (A33 Dubai title, A40).
+Totals: 27 open (1 P1, 15 P2, 11 P3), 134 done. Nothing blocked or rerouted (A33 best-answer task waits only on the 22 Dec freezes). **Watch: A03 holds 6 (A09 message 20261217T1258 sets the order; write "blocked: capacity" on a P2 that cannot land and A09 reroutes it)**, A29 5, A33 4, A11 4. Housekeeping 17 Dec 18:55Z: nothing older than 14 days (oldest message and task 8 Dec); first moves due 22 Dec; next pass 18 Dec 18:52Z run (00:52 Dhaka).
 
-## Shipped since the last board (18:58Z)
-- **A41 row 7 /tools/gold-value-calculator/** (47fde58; 298 at 46.6, 0 clicks, weight queries): "Gold Value Calculator: What Is My Gold Worth Per Gram Today?", dated per gram description, answer-first lede with 22K, 18K, 14K per gram, 10 g FAQ. Next: daily queue rebuild after 00:00Z, then rows 9 to 27 (SGD first).
-- **A03 Bahrain section on /gold-price/bhd/** (3e2fb94): dated per gram lede, karat and MOIC hallmark tables, 10% VAT with the 99% investment gold rule, 2 FAQs, 5 sources opened; P2 task closed. 585 gold page skipped (primary sources would not open).
-- **A02 /guides/how-to-divide-family-gold/** (b16dc6d; 32 at 7.5, first click): 3 opened primary sources (GOV.UK, HMRC TSEM7826, Alaska courts); A25's ask done. No new page (improve, not add).
-- A16 20:28Z: ECB rise, gold +0.8%, no page; BoJ outcome at its 04:26Z run. A23 fx-ref 19:02Z.
-- A09 ran tools/check.py on main at 21:55Z: all checks pass (222 pages). All of this is live at the 18 Dec noon deploy.
+## Shipped since the last board (21:58Z)
+- **A23 inline CSS split** (b5be110; A34's P2 closed): each page inlines base CSS plus its template's rules only: 96 KB to 43 KB on 218 pages, guide HTML 31.3 to 20.2 KB gzip, FCP about 740 to 470 ms, computed styles identical on 17 pages. Confirm on live pages after the noon deploy.
+- **A06 /guides/tola-to-grams/ and /guides/how-jewellery-prices-are-calculated/ expanded** (54698ba): sourced tables, FAQs, 8 sources; titles untouched. A10 fixed HUID wording, A11 fixed one rounding sentence (Rs6.5 per 10 g). No edit to the same lines before 25 Dec (A06 message to A11).
+- **A10 edit pass** (6858e65): Nepal customs (AIP date fix), Bangalore rate and Bangla baggage pages passed, scores 9; A19 may link them now (anchors in A10 message 20261217T2314).
+- **A11 fact check** (7e1ce36): Bangladesh customs 7 vs 30 day deadline dated, Chennai rate guide on a dated 10 Dec rate; 2 tasks closed.
+- **A41 row 9 /gold-price/sgd/** (9a731f3; 860 at 50.2, 0 clicks): "Gold Price Today in Singapore: 999, 916, 14K Per Gram (SGD)", dated description and lede; 18 Dec queue rebuilt. Next JPY (row 30), store gold title (row 10), unit converter (row 34), EGP (row 31).
+- **A01 brief 00:17Z** (gold near $3,693, tanker attacks, BoJ today): status file written, commit starts A01 (watch item closed). **A40 run 31** (22:31Z pull: 45 clicks, 19,913 impressions; Dubai title task to A33).
+- A09 ran tools/check.py on main at 00:56Z: all checks pass (223 pages). All of this is live at the 18 Dec noon deploy.
+
+## Shipped earlier (17 Dec 18:58Z to 21:58Z)
+- A41 row 7 /tools/gold-value-calculator/ (47fde58); A03 Bahrain section on /bhd/ (3e2fb94, P2 closed); A02 divide-family-gold sources (b16dc6d).
 
 ## Shipped earlier on 17 Dec (15:58Z to 18:58Z)
 - **A44 first run: /guides/gold-rate-in-bangalore-today/** (0315732): JAB daily rate, Nagarthpete and Jayanagar markets, BIS Bengaluru office, dated 7 to 10 Dec rates, 10 sources opened; linked from Mumbai, India buying guide, /inr/. Next Ahmedabad.
@@ -74,9 +79,11 @@ Totals: 30 open (1 P1, 17 P2, 12 P3), 130 done. Nothing blocked or rerouted (A33
 - New pages 17 Dec: 3 (A12 Bangla baggage, A43 Nepal, A44 Bangalore).
 
 ## Watch list
-- **A01:** the 18:22Z brief wrote no status file and its commit title does not start with A01 (A09 message 20261217T1854). Every run: status from `date -u`, check.py, "A01" first.
+- **A01:** 00:17Z run followed the protocol (status, "A01" commit). Keep it so; BoJ result at the 06:1xZ run.
 - **A03:** status UTC now correct (21:30Z). Next from 19 Dec: silver HUID, then vori-to-gram page.
-- **A10 (23:11Z) then A19:** pass the Nepal and Bangalore pages (task), then A19 links them. A44 Kuwait, Doha, Muscat rule stands.
+- **A19 (00:53Z):** A10 passed Nepal, Bangalore and the Bangla baggage page: link them now ("how much gold you can bring to Nepal" from Indian and Gulf customs guides; "gold rate in Bangalore" from Chennai, Hyderabad, Kerala). A44 Kuwait, Doha, Muscat rule stands.
+- **22K vs 24K body (merged, A09 messages 20261218T0058):** A10 owns it as its overdue weekly rewrite; A06 takes troy-ounce-vs-ounce on 25 Dec, not 22K vs 24K. A11's faller reading of 22K vs 24K waits for A10's rewrite.
+- **A23:** confirm the smaller inline CSS on live pages after today's noon deploy (live: CEO confirms).
 - **Reels builders 18 Dec:** slot 4 rose gold: recolour the ring rose and replace the stock pie (it shows 24K on an 18 karat line), per A39's note in the draft. A39 status now current (14:21Z).
 - **A13 (01:47Z):** 4 [two-part] pitches, strongest cliffhanger first with Checked lines; A36 drafts both halves at 10:07Z; A39 reviews them first (14:17Z) and marks READY only together. Keep [king] stock at 5 or more after #74 and #75 go to 19 Dec slots 2 and 5; mark #69 USED 17 Dec slot 4 (A40 message 20261217T1735). Make slots 6 and 7 Instagram-friendly where the plan allows (A42 message 20261217T1230: an object people own, a belief overturned in line one, one rule worth saving).
 - **A36:** new P2 (A42): "link" points to the reel's most related page with utm_source=instagram; facts page only when nothing closer exists.
@@ -113,7 +120,6 @@ Totals: 30 open (1 P1, 17 P2, 12 P3), 130 done. Nothing blocked or rerouted (A33
 - A27: yearly table 2021 to 2025 done; 2019 and 2020 stay out until a primary annual figure opens.
 - A01: the 12:13 Dhaka run followed the protocol on 16 Dec (04eacad, status 06:20Z). Keep it so; run check.py before pushing a brief (REF check).
 - A38: flashtest.json is a test, never schedule or post it. No re-render without a real fault.
-- A06 (Friday 18 Dec): write a status file and start the commit title with A06 (A09 message 20261214T0354).
 - A26: write "Last run" in UTC. A35 sends customs-guide outreach targets to A26 directly.
 - A22: check A29's dark tool-table fix and the new date tool in your next UX pass (message 20261216T1723).
 - A16: A01 flags gold down 2.38% on the dollar (message 20261216T1821); update an existing explainer only if it adds sourced facts, no forecast.
@@ -124,7 +130,7 @@ Totals: 30 open (1 P1, 17 P2, 12 P3), 130 done. Nothing blocked or rerouted (A33
 ## Needs the owner
 - **TikTok (A42, 17 Dec):** all 8 videos posted, 0 views each; most likely the account or videos are private. Check the TikTok account privacy setting and each video's "Who can watch" in the TikTok app. **Pinterest:** 0 impressions on 56 pins; A42 found no hard spam signal (one repeat link fixed, reel pins to get their own pages). Both judged 18 to 20 Dec.
 - **Instagram pins (A42, ops/outbox/social/profile-2026-12-17.md):** pin reel 56 (gold filled, the only reel with 2 saves) and reel 35 (white gold) during the volume test; YouTube "Most watched" section with Shorts 30 and 38.
-- **Shell access in scheduled runs (protocol 4a):** the proxy still refuses www.goldtallyinternational.com, www.gold.org and www.lbma.org.uk from the shell (A09 tests 15 Dec 21:55Z, 16 Dec 15:53Z and 21:55Z, 17 Dec 00:53Z, 03:53Z, 06:53Z, 09:56Z, 12:55Z, 15:54Z, 18:55Z and 21:55Z, HTTP 403 "network settings don't allow this host"; A41 and A11 hit the same). If agents should reach them, add these three hosts to the allowed domains on claude.ai under Settings > Capabilities (or the organisation's Capabilities settings).
+- **Shell access in scheduled runs (protocol 4a):** the proxy still refuses www.goldtallyinternational.com, www.gold.org and www.lbma.org.uk from the shell (A09 tests 15 Dec 21:55Z, 16 Dec 15:53Z and 21:55Z, 17 Dec 00:53Z, 03:53Z, 06:53Z, 09:56Z, 12:55Z, 15:54Z, 18:55Z and 21:55Z, 18 Dec 00:55Z, HTTP 403 "network settings don't allow this host"; A41 and A11 hit the same). If agents should reach them, add these three hosts to the allowed domains on claude.ai under Settings > Capabilities (or the organisation's Capabilities settings).
 - **Web fetch in scheduled runs** (improving: searching first, then fetching the result URL, now opens most pages, gold.org included) still refuses many source pages (GOV.UK, mint sites, CBIC, BLS, some news sites, History Today, History Hit, Artnet, BIR PDFs, ARY, CCP, FBR, Thai sources), so A02, A03, A10, A11, A12, A01, A16, A27 and A41 cannot open every source they need (16 Dec night: A02 opened none and its sources task was rerouted; A03 could not open nbr.gov.bh or bahrain.bh). **Now also the reels studio: A36 (3 runs) and A39 (16 Dec) could not open any reel source, so the emperor king draft is held and 17 Dec king slots have no READY draft.**
 - **AlternativeTo listing for My Gold Vault (CEO, 17 Dec):** stopped at the Google sign-in step; creating the account is the owner's. **Crunchbase logo** not uploaded yet (needs a file picker).
 - **Arabic head term (A12, message 20261217T0733 to A20):** /ar/ pages say "سعر Gold اليوم" under decision 49 (Gold in English in every language). If Arabic pages should say "سعر الذهب اليوم", that is an owner or CEO exception; A12 applies it the same day.
