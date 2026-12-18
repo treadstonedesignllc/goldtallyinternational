@@ -329,11 +329,33 @@ guide("22k-vs-24k-gold", "22K vs 24K Gold: Difference in Price per Gram and Puri
 {_k22v24_dated()}
 {EX}
 <p>24K gold is as pure as gold gets in everyday trade. 22K gold is 22 parts gold to 2 parts other metals. That small difference changes how the gold wears, how it looks and what you pay per gram. For every karat from 24K down to 9K side by side, see <a href="/guides/gold-karats-explained/">gold karats explained</a>.</p>
-{tbl(["", "24K", "22K"], [["Gold content", "99.9% and above", "91.67%"], ["Hallmark", "999 (bullion also 999.9)", "916"], ["Hardness", "Soft, scratches and bends easily", "Harder, holds shape and settings"],
+{tbl(["", "24K", "22K"], [["Gold content", "99.5% to 99.99%", "91.6% to 91.67%"], ["Hallmark", "995, 999 or 999.9", "916"], ["Hardness", "Soft, scratches and bends easily", "Harder, holds shape and settings"],
                           ["Colour", "Deep, rich yellow", "Warm yellow, a shade lighter"], ["Typical use", "Bars, coins, some plain jewellery", "Everyday and bridal jewellery in South Asia and the Gulf"],
                           ["Price per gram (example)", money(g(24)), money(g(22))]], "22K and 24K compared")}
 <h2>Purity and price</h2>
 <p>22K gold contains 91.67% pure gold, so one gram of 22K is worth 91.67% of a gram of 24K. At the example price that is {money(g(22))} against {money(g(24))}, a difference of {money(g(24) - g(22))} per gram. On a 20 gram bangle the metal difference is {money(20 * (g(24) - g(22)))}. Gold Tally International calculates 24K at full purity, because pure gold bars and coins are sold as 999 or finer and priced from the spot price.</p>
+<h2>How shops price 22K against 24K</h2>
+<p>In theory a gram of 22K costs 91.67% of a gram of 24K. Published rate sets show that this holds in some markets and not in others, so compare on gold content, not on the posted 22K rate alone.</p>
+{tbl(["Market and rate", "Date", "24K per gram", "22K per gram", "22K as a share of 24K"], [
+    ["India: IBJA benchmark, 999 and 916", "11 December 2026", "₹12,916", "₹11,831", "91.6%"],
+    ["Dubai: retail rates reported by Angel One", "15 December 2026", "AED 443.00", "AED 410.00", "92.6%"]],
+    "Dated 22K and 24K rates per gram in India and Dubai, before making charges and tax")}
+<p>The India Bullion and Jewellers Association (IBJA) rate for 916 gold was exactly 91.6% of its 999 rate, so the Indian benchmark follows the gold content. In Dubai the 22K rate was 92.6% of the 24K rate. At the 24K rate, the gold in a gram of 22K was worth AED 406.08 (443.00 × 22 ÷ 24), so the posted 22K rate was about AED 3.92 a gram above its gold content. The 21K and 18K rates that day sat above their gold content too: AED 393.25 against AED 387.63, and AED 337.00 against AED 332.25. These are dated records, not today's prices; for a current figure see the <a href="/gold-price/aed/">gold price in the UAE</a> and the <a href="/gold-price/inr/">gold price in India</a>. To check any shop's 22K rate, multiply its 24K rate by 0.9167 with the <a href="/tools/karat-purity-converter/">karat and purity converter</a>.</p>
+<h2>Is 24K gold always 999?</h2>
+<p>No. "24K" is used for several fineness marks, and the difference is small but real. The London Bullion Market Association (LBMA) sets the minimum fineness of a Good Delivery gold bar, the large bar traded between banks, at 995.0 parts per thousand, with 350 to 430 fine troy ounces of gold in each bar (about 10.9 to 13.4 kg). The Bureau of Indian Standards hallmarks gold under IS 1417:2016 in the grades 14K585, 18K750, 20K833, 22K916, 23K958 and 24KS995. Retail bars and coins are often stamped 999 or 999.9.</p>
+{tbl(["Mark", "Gold per 1,000 parts", "Where you see it"], [
+    ["995", "995.0", "LBMA Good Delivery minimum for large bars; the BIS 24KS grade"],
+    ["999", "999.0", "Many retail bars and coins; the IBJA 999 rate in India"],
+    ["999.9", "999.9", "Many minted bars and bullion coins"],
+    ["916", "916.0 (22 ÷ 24 is 916.7)", "22K jewellery: BIS 22K916, UK 916 standard"]],
+    "Fineness marks used for 24K and 22K gold")}
+<p>A gram stamped 999.9 holds 4.9 milligrams more gold than a gram stamped 995, about 0.5%. When two 24K prices differ, check the fineness before you compare.</p>
+<h2>Pure gold in common weights</h2>
+<p>The table shows how much pure gold is in common weights at 24K (999) and 22K (916). A tola is 11.6638 g and a vori (bhori) is 11.664 g, so the tola row also serves for 1 vori; see <a href="/guides/gold-facts-and-figures/">gold facts and figures</a>.</p>
+{tbl(["Weight", "Grams", "Pure gold at 999", "Pure gold at 916", "Difference"], [
+    [n, f"{w:,.4f}".rstrip("0").rstrip("."), f"{w * 0.999:,.3f} g", f"{w * 0.916:,.3f} g", f"{w * 0.083:,.3f} g"]
+    for n, w in (("1 gram", 1.0), ("10 grams", 10.0), ("1 tola", 11.6638), ("1 troy ounce", 31.1035), ("100 grams", 100.0))],
+    "Pure gold in common weights of 24K (999) and 22K (916) gold")}
 <h2>Strength and wear</h2>
 <p>Pure gold is soft. A 24K ring can pick up scratches and lose its shape with daily wear, and stones are harder to hold securely. The 8.33% of copper, silver or zinc in 22K gold makes it noticeably harder while keeping a deep colour. That is why 22K is the standard for bangles, necklaces and bridal sets across India, Pakistan, Bangladesh and much of the Gulf, while 21K is also widely sold in Saudi Arabia, Egypt and the wider Middle East (see <a href="/guides/21k-gold-explained/">21K gold explained</a>).</p>
 <h2>Colour</h2>
@@ -343,17 +365,22 @@ guide("22k-vs-24k-gold", "22K vs 24K Gold: Difference in Price per Gram and Puri
 <h2>Which is better for jewellery?</h2>
 <p>For pieces you plan to wear often, 22K balances colour and durability. For delicate designs or pieces with stones, 18K is stronger again. 24K jewellery suits occasional wear and gifts where purity matters most. Pieces sold as gold plated, gold filled or vermeil contain only a thin layer of gold, so they are not priced by karat at all: see <a href="/guides/gold-plated-vs-gold-filled-vs-vermeil/">gold plated vs gold filled vs vermeil</a>.</p>
 <h2>How to check what you are buying</h2>
-<p>Look for the hallmark. In India, hallmarked 22K jewellery carries 22K916 with a six-digit HUID code. In the Gulf and many other markets you will see 916 or 22K; <a href="/guides/what-is-916-gold/">what is 916 gold</a> explains the mark. Bars and coins are stamped 999 or 999.9 along with the refiner's mark and, on most bars, the weight. See <a href="/guides/gold-hallmarks-explained/">what hallmarks mean</a>.</p>''',
+<p>Look for the hallmark. In India, a hallmark since 1 July 2021 has three marks: the BIS logo, the purity (22K916 for 22K) and a six-digit alphanumeric HUID code unique to the piece. In the Gulf and many other markets you will see 916 or 22K; <a href="/guides/what-is-916-gold/">what is 916 gold</a> explains the mark. Bars and coins are stamped 999 or 999.9 along with the refiner's mark and, on most bars, the weight. See <a href="/guides/gold-hallmarks-explained/">what hallmarks mean</a>.</p>''',
       faqs=[("How much cheaper is 22K gold than 24K?", _k22v24_faq_gap()),
             ("Is 22K gold real gold?", "Yes. 22K gold is 91.67% pure gold, alloyed with small amounts of other metals for strength. It is solid gold, not plated."),
             ("Does 22K or 24K gold sell back better?", "Both are bought back on their pure gold content. 24K bars and coins usually lose less of their purchase price, because jewellery buyers do not refund the making charges and tax paid on 22K jewellery."),
             ("Is 22K or 24K better for investment?", "Gold Tally International does not recommend investments. As a fact, 24K bars and coins carry a small premium over spot while 22K jewellery carries making charges that are not recovered on sale. A licensed adviser can help with a personal decision."),
+            ("Is 24K gold 999 or 995?", "Both are sold as 24K. The LBMA Good Delivery minimum for large bars is 995.0, the Bureau of Indian Standards hallmarks 24K as 24KS995, and many retail bars and coins are 999 or 999.9. A gram of 999.9 holds about 0.5% more gold than a gram of 995."),
+            ("Why is 22K in Dubai more than 91.67% of the 24K price?", "Dubai retail rates are posted for each karat. On 15 December 2026 the 22K rate was AED 410.00 against AED 443.00 for 24K, 92.6% rather than 91.67%, so the 22K gram cost about AED 3.92 more than its gold content at the 24K rate. In India the IBJA 916 rate is 91.6% of its 999 rate."),
             ("What is 916 gold?", "916 is the hallmark for 22K gold: 916 parts gold per 1,000, or 91.6% to 91.67% depending on the standard used.")],
       tools=[("/tools/karat-purity-converter/", "Karat and Purity"), ("/gold-price/", "Live Gold Price"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator")],
-      keyfigs=[("22K purity", "91.67%"), ("24K purity", "99.9%"), ("22K hallmark", "916")],
+      keyfigs=[("22K purity", "91.6% to 91.67%"), ("24K purity", "99.5% to 99.99%"), ("22K hallmark", "916")],
       sources=[("UK Hallmarking Act 1973, Schedule 2: standards of fineness (916 for 22 carat, 999 and 990)", "https://www.legislation.gov.uk/ukpga/1973/43/schedules"),
-               ("Bureau of Indian Standards: hallmarking FAQ (IS 1417 grades 22K916 and 24K, HUID)", "https://www.bis.gov.in/hallmarking-overview/hallmarking-faqs/hallmarking-faq")],
-      updated="2026-12-13")
+               ("Bureau of Indian Standards: hallmarking FAQ (IS 1417 grades 22K916 and 24K, HUID)", "https://www.bis.gov.in/hallmarking-overview/hallmarking-faqs/hallmarking-faq"),
+               ("LBMA: Good Delivery Rules, technical specifications for gold bars (minimum fineness 995.0)", "https://www.lbma.org.uk/publications/good-delivery-rules/technical-specifications"),
+               ("Goodreturns: IBJA rates for 999, 995, 916, 750 and 585 gold (11 December 2026)", "https://www.goodreturns.in/gold/massive-rs-39-800-drop-in-24k-gold-check-todays-gold-rates-at-ibja-joyalukkas-malabar-and-kalyan-1553061.html"),
+               ("Angel One: Dubai gold rate, 24K at AED 443.00 a gram (15 December 2026)", "https://www.angelone.in/news/commodities/dubai-gold-rate-today-24-carat-gold-hold-steady-at-aed-443-00-per-gram-on-december-15-2026")],
+      updated="2026-12-19")
 
 # 3 ---------------------------------------------------------------
 def _hallmark_value():

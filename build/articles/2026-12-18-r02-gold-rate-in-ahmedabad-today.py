@@ -50,7 +50,7 @@ _ah_units = [["1 gram", "1 g", f"₹{_ah_inr(_ah_g22)}"],
 guide("gold-rate-in-ahmedabad-today", "Gold Rate in Ahmedabad Today: 22K, 24K per Gram, Manek Chowk", "Gold rate in Ahmedabad",
       "Gold rate in Ahmedabad today: 22K and 24K per gram and 10 g, dated Ahmedabad rates, Manek Chowk and its Choksi Mahajan, BIS Ahmedabad, GST.",
       "bill", 8, live("INR", "Ahmedabad") + _ah_ibja() + featured("gold-rate-in-ahmedabad-today") + f'''
-<p><strong>All India Bullion gave Ahmedabad gold at ₹1,18,786 per 10 grams for 22K, which is ₹11,879 per gram, and ₹1,29,679 per 10 grams for 24K on the evening of 17 December 2026. A jeweller's bill adds a making charge and 3% GST to that rate.</strong> Another rate page gave ₹1,17,050 for 22K the same evening, so Ahmedabad quotes for one day can differ by about ₹1,000 per 10 grams: always ask the shop which rate it is using. Check the live card above for a current figure converted from the world price.</p>
+<p><strong>All India Bullion gave Ahmedabad gold at ₹1,18,786 per 10 grams for 22K, which is ₹11,879 per gram, and ₹1,29,679 per 10 grams for 24K on the evening of 17 December 2026. A jeweller's bill adds a making charge and 3% GST to that rate.</strong> Another rate page gave ₹1,17,050 for 22K the same evening, so Ahmedabad quotes for one day can differ by about ₹1,700 per 10 grams: always ask the shop which rate it is using. Check the live card above for a current figure converted from the world price.</p>
 
 <h2>Who sets the gold rate in Ahmedabad</h2>
 <p>Ahmedabad has no single official board rate of the kind Kerala or Chennai publish. Shops start from the national bullion market, which follows the IBJA benchmark explained on our <a href="/guides/gold-rate-in-mumbai-today/">gold rate in Mumbai</a> page. Upstox reported in November 2026 that local jewellers usually reset their rates with the Ahmedabad bullion trade's morning rate rather than the national one. All India Bullion said on 17 December 2026 that its Ahmedabad rate stood ₹100 per 10 grams above Mumbai, a gap it put down to local transport, insurance and dealer margins.</p>
@@ -106,6 +106,8 @@ guide("gold-rate-in-ahmedabad-today", "Gold Rate in Ahmedabad Today: 22K, 24K pe
       tools=[("/gold-price/inr/", "Gold price in India"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator"), ("/tools/karat-purity-converter/", "Karat and Purity Converter")],
       keyfigs=[("22K, 17 Dec 2026", "₹11,879 per gram"), ("GST on gold", "3%"), ("1 tola", "11.6638 grams")],
       date="2026-12-18",
+      updated="2026-12-19",
+      corrections=[("2026-12-19", "The opening said two Ahmedabad 22K quotes of 17 December 2026 differed by about ₹1,000 per 10 grams. The quotes were ₹1,18,786 and ₹1,17,050, a gap of ₹1,736, so it now says about ₹1,700.")],
       sources=[("All India Bullion: Gold rate today in Ahmedabad (17 December 2026, 20:51 IST)", "https://allindiabullion.com/gold-rate/gujarat/ahmedabad"),
                ("The Open Press: Gold rate today in Ahmedabad, 17 December 2026", "https://theopenpress.in/article/gold-rate-today-ahmedabad-17-december-2026"),
                ("The Open Press: Gold rate today in Ahmedabad, 8 December 2026", "https://theopenpress.in/article/gold-rate-today-ahmedabad-december-2026"),
