@@ -3,7 +3,7 @@
  "series": "tally",
  "series_label": "Tally's gold stories",
  "music": "rise",
- "title": "The gold goddess kept as a doll",
+ "title": "A solid gold goddess found in the mud was kept as a doll",
  "lesson": "In 1917, after a storm and a flood, a Manobo woman found a seated gold goddess in the mud of the Wawa River near Esperanza, Agusan, on Mindanao in the Philippines. It is 21 karat gold and weighs about 2 kg (sources give 1.79 to 2 kg). She and her sisters first thought it was a shining doll, and she kept it as one. Fearing it would be melted down for the value of its gold, Louise Wood, wife of US Governor-General Leonard Wood, ran a fundraising campaign to buy it, and in 1922 it went to the Field Museum in Chicago, where it still is. It is commonly called the Golden Tara; scholars debate which goddess it shows and how old it is. The finder's relatives and others in the Philippines have asked for its return.",
  "surprise": "One of the most famous gold treasures of the Philippines was kept as a child's plaything, and was nearly melted down for its gold.",
  "scenes": [
@@ -283,15 +283,8 @@
    "say": "I'm Tally. Stay curious, and stay golden."
   }
  ],
- "caption": "This solid gold goddess was once kept as a doll. In 1917, after a storm and a flood, a Manobo woman found a seated figure shining in the mud of the Wawa River on Mindanao, in the Philippines. It is 21 karat gold and weighs about two kilos. She and her sisters first thought it was a shining doll, and she kept it as one. People feared it would be melted down for the value of its gold, so Louise Wood, wife of the American governor-general, raised money to buy it, and in 1922 it went to the Field Museum in Chicago, where it still is. It is known as the Golden Tara, scholars still debate which goddess it shows and how old it is, and many in the Philippines, including the finder's family, want it returned.\n\nFollow for a new gold story every day.",
- "hashtags": [
-  "#gold",
-  "#goldentara",
-  "#philippines",
-  "#history",
-  "#archaeology",
-  "#goldfacts"
- ],
+ "caption": "This solid gold goddess was once kept as a doll.\n\nIn 1917, after a storm and a flood, a Manobo woman found a seated figure shining in the mud of the Wawa River on Mindanao, in the Philippines. It is 21 karat gold and weighs about two kilos. She and her sisters first thought it was a shining doll, and she kept it as one. People feared it would be melted down for the value of its gold, so Louise Wood, wife of the American governor-general, raised money to buy it, and in 1922 it went to the Field Museum in Chicago, where it still is. It is known as the Golden Tara, scholars still debate which goddess it shows and how old it is, and many in the Philippines, including the finder's family, want it returned.\n\nFollow for a new gold story every day.",
+ "hashtags": ["#gold", "#goldentara", "#philippines", "#history", "#archaeology", "#fieldmuseum"],
  "link": "https://www.goldtallyinternational.com/guides/21k-gold-explained/?utm_source=instagram&utm_medium=social&utm_campaign=tally-golden-tara",
  "sources": [
   "Wikipedia, Agusan image (opened by the slot 5 builder 2026-12-18 via search then fetch): \"a 2 kg (4.4 lb), 21-karat gold statuette\"; \"In 1917, the Agusan image was found by a Manobo woman along the banks of the Wawa River near Esperanza, Agusan del Sur\"; \"following a storm and flood\"; \"She kept the artifact as a manika (doll)\"; \"Fearing the image might be melted down for its value in gold, Mrs. Wood conducted a fundraising campaign for the purchase\"; \"In 1922 ... housed at the Field Museum of Natural History in Chicago, where it remains to this day\"; \"commonly referred to in the Philippines as the Golden Tara\"; \"Filipinos have demanded reparation\". https://en.wikipedia.org/wiki/Agusan_image",
