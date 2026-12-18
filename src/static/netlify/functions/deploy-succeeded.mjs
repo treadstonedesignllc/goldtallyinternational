@@ -11,17 +11,20 @@ export const handler = async () => {
     // Builds stamp lastmod with the build machine date (Asia/Dhaka, UTC+6), so compare in that zone, not UTC.
     const today = new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Dhaka" });
     const urls = new Set();
-    for (const m of xml.matchAll(/<loc>([^<]+)<\/loc><lastmod>([^<]+)<\/lastmod>/g)) {
-      // lastmod changes only when a page's content changes (build/build.py), except live pages (LIVE_PREFIXES in build/build.py),
-      // which change daily by design and are sent from indexnow-live.json below only when their text changed.
-      if (m[2] === today && !LIVE.some((p) => m[1].startsWith(SITE + p))) urls.add(m[1]);
-    }
-    // Live pages: only when their text changed today (new section, FAQ, brief), not for new figures alone.
+    // indexnow-live.json (build/build.py) holds, for live pages and every page without its own date (tools, hubs,
+    // home, local price pages), the date its text last changed. Those pages are sent only on that date, never for
+    // new figures alone (A34, 18 Dec). Every other page is sent when its sitemap lastmod is today.
+    let live = null;
     try {
-      const live = await (await fetch(SITE + "/data/indexnow-live.json", { headers: { "cache-control": "no-cache" } })).json();
+      live = await (await fetch(SITE + "/data/indexnow-live.json", { headers: { "cache-control": "no-cache" } })).json();
       for (const [path, day] of Object.entries(live)) if (day === today) urls.add(SITE + path);
     } catch (e) {
       console.log("indexnow-live.json unreadable", e.message);
+    }
+    for (const m of xml.matchAll(/<loc>([^<]+)<\/loc><lastmod>([^<]+)<\/lastmod>/g)) {
+      const path = m[1].slice(SITE.length);
+      if (live && path in live) continue;
+      if (m[2] === today && !LIVE.some((p) => path.startsWith(p))) urls.add(m[1]);
     }
     if (!urls.size) return { statusCode: 200, body: "IndexNow: nothing changed today" };
     const res = await fetch("https://api.indexnow.org/indexnow", {

@@ -283,11 +283,19 @@ def content_key(doc):
     return hashlib.sha1(raw.encode()).hexdigest()
 
 
+_DAY_NAMES = re.compile(r"\b(?:Mon|Tues?|Wed(?:nes)?|Thu(?:rs)?|Fri|Sat(?:ur)?|Sun)(?:day)?\b|\b(?:January|February|March|April|May|June|July|August|September|October|November|December|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sept?|Oct|Nov|Dec)\b")
+
+
 def figures_key(doc):
-    """Content key of a live page without its daily figures: drops the dated price stamp and every digit,
-    so it changes only when the page's text or sections change (a new country section, a new FAQ)."""
+    """Content key of a page without its daily figures: drops the dated price stamp, every number (with its thousands and decimal separators) and the English
+    day and month names (the rolling "recent closing prices" table and dated ledes), so it changes only when the
+    page's text or sections change (a new country section, a new FAQ). A34 18 Dec: without the day and month names
+    every live page counted as changed every day and was sent to IndexNow daily (39 to 45 a deploy)."""
     doc = re.sub(r"data-stamp[^>]*>.*?</div>", "", doc, flags=re.S)
-    return content_key(re.sub(r"\d", "", doc))
+    # The cited source of a daily local rate is a new news article most days: keep the source's name, drop its URL and host.
+    doc = re.sub(r'href="https?://[^"]*"', "", doc)
+    doc = re.sub(r'<span class="muted">\([a-z0-9.-]+\)</span>', "", doc)
+    return content_key(_DAY_NAMES.sub("", re.sub(r"\d+(?:[.,\u066b\u066c]\d+)*", "", doc)))
 
 
 LIVE_CHANGES = "data/indexnow-live.json"
@@ -320,7 +328,7 @@ def previous_lastmods():
         doc = committed(fp) if from_git or not os.path.exists(fp) else open(fp).read()
         if doc:
             keys[p["path"]] = content_key(doc)
-            if p["path"].startswith(LIVE_PREFIXES):
+            if p["path"].startswith(LIVE_PREFIXES) or not p.get("lastmod"):
                 live[p["path"]] = [figures_key(doc), None]
     lc = os.path.join(OUT, LIVE_CHANGES)
     try:
@@ -330,6 +338,10 @@ def previous_lastmods():
     for path, d in dates.items():
         if path in live:
             live[path][1] = d
+    # A34 18 Dec: pages tracked here for the first time start from their last lastmod, so the switch sends nothing extra.
+    for path, v in live.items():
+        if v[1] is None and not path.startswith(LIVE_PREFIXES):
+            v[1] = mods.get(path)
     return mods, keys, live
 
 
@@ -381,6 +393,7 @@ def build():
     rendered = {p["path"]: render(p).replace("{FONTS}", FONTS) for p in PAGES}
     shared_js = mini + cfg
     splitter = css_split.Splitter(CSS_INLINE, rendered, {VAULT_NAME: (vmini, "vault"), SIGNAL_NAME: (smini, "signal")}, shared_js)
+    own_date = {p["path"] for p in PAGES if p.get("lastmod")}
     for p in PAGES:
         fp = out_path(p["path"])
         os.makedirs(os.path.dirname(fp), exist_ok=True)
@@ -389,7 +402,9 @@ def build():
         open(fp, "w").write(html_out)
         if not p.get("lastmod"):
             p["lastmod"] = real_lastmod(p["path"], html_out, prev_mod, prev_key)
-        if p["path"].startswith(LIVE_PREFIXES) and not p["noindex"]:
+        # IndexNow record: the date the text last changed, for live pages and for every page without its own date
+        # (tools, hubs, home, local price pages), whose figures can change daily while the text stays the same.
+        if (p["path"].startswith(LIVE_PREFIXES) or p["path"] not in own_date) and not p["noindex"] and p["path"] != "/404.html":
             key, when = prev_live.get(p["path"], (None, None))
             live_changed[p["path"]] = when if key == figures_key(html_out) and when else TODAY
     # sitemap
@@ -403,7 +418,8 @@ def build():
     import llms
     llms.build(OUT)
     # Live price and Signal pages keep the build date as lastmod (their figures change daily). This file records
-    # the date their text last changed, so the deploy hook sends them to IndexNow only on real changes.
+    # the date their text last changed (and that of every other page without its own date), so the deploy hook
+    # sends them to IndexNow only on real changes, not for new figures alone.
     if MODE == "prod":
         open(os.path.join(OUT, LIVE_CHANGES), "w").write(json.dumps(dict(sorted(live_changed.items())), indent=0) + "\n")
     open(os.path.join(OUT, "sitemap.xml"), "w").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">{urls}</urlset>\n')
