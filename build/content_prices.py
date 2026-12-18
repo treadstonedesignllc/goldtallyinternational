@@ -302,7 +302,7 @@ CUR_PAGES += [
       ("Why is the çeyrek price not exactly its gold value?", "Jewellers add a premium for minting and handling, and they quote a lower price when they buy a coin back. Compare the quote with the coin's pure gold content multiplied by the day's 24 ayar gram rate to see the premium."),
       ("Is there VAT on gold in Türkiye?", "Deliveries of bar gold are exempt under Article 17/4-g of the VAT Law. For jewellery and coins, VAT is charged on the price minus the bar gold value, so mainly on workmanship and margin. Confirm the current rate with GİB or a tax adviser."),
       ("Who sets the gold price in the Grand Bazaar?", "No single body. Each jeweller sets its own buying and selling prices from the world price and the dollar to lira rate, with Borsa Istanbul's Precious Metals Market as the wholesale reference.")]),
-    ("egp", "EGP", "Egyptian pounds", "Gold Price Today in Egypt: 21K, 24K, 18K per Gram in EGP", "Gold price today in Egypt: 21, 24 and 18 karat per gram in pounds",
+    ("egp", "EGP", "Egyptian pounds", "Gold Price in Egypt Today: 21K, 24K, 18K Per Gram (EGP)", "Gold price today in Egypt: 21, 24 and 18 karat per gram in pounds",
      "Gold price per gram in Egyptian pounds for 24K, 21K and 18K, with history.",
      ["<strong>Gold in Egypt is priced per gram for each karat, and 21 karat is the price most people ask for.</strong> Local prices move with the world gold price and with the pound to dollar exchange rate (<a href='https://egyptianstreets.com/2026/05/04/egypts-gold-boom-makes-fakes-harder-to-spot/' rel='noopener' target='_blank'>Egyptian Streets, 4 May 2026</a>). Jewellers add a workmanship charge (masna'eya) per gram on top of the gold price, and offer less than the gold price when they buy back.",
       "<strong>Karats and the official stamp.</strong> 21 karat (87.5% gold) is the most traded karat in Egypt, followed by 18 karat (75%) and 24 karat, which is nearly pure gold. Gold must be officially tested and stamped before it is sold. The stamp is applied by the Stamping and Weights Authority, which works under the Ministry of Supply and Internal Trade; in August 2026 the ministry said it would upgrade its stamping systems so that products carry the official stamp and meet the standards (<a href='https://www.dailynewsegypt.com/2026/08/10/egypts-supply-ministry-to-upgrade-gold-stamping-systems-with-modern-technology-to-tighten-market-regulation/' rel='noopener' target='_blank'>Daily News Egypt, 10 August 2026</a>). Ask for the stamp and the karat on your receipt.",
@@ -1325,6 +1325,12 @@ def seo_desc(slug, code, plural, h1):
         day = f'{REF["updated"].day} {REF["updated"].strftime("%b")}'
         return (f"{day}: 24K gold {m(ref_karat_g(24))} a gram, {m(ref_karat_g(24) * 1.1)} with 10% tax; 18K (K18) {m(ref_karat_g(18))}. "
                 "Live gold price in Japan in yen, and how dealers set buy prices.")
+    if slug == "egp" and ref_has("EGP"):
+        # Dated 21K first in the snippet, then 24K and the gold pound (A41, 18 Dec, queue row 31; "gold prices egypt today" 13 at 8.2, "gold price egypt today" 3.6, "latest gold prices egypt today" 3.7, "gold rate today egypt" 2.0); refreshed at every build
+        m = lambda v: money_ref(v, "EGP", 0)
+        day = f'{REF["updated"].day} {REF["updated"].strftime("%b")}'
+        return (f"{day}: 21K gold {m(ref_karat_g(21))} a gram, 24K {m(ref_karat_g(24))}, gold pound (8 g of 21K) {m(ref_karat_g(21) * 8)}. "
+                "Live price in Egyptian pounds, with masna'eya and VAT rules.")
     if slug in NAT_DESC:
         return NAT_DESC[slug]
     u = UNITS.get(slug, "gram and ounce")
