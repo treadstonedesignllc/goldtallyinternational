@@ -31,26 +31,33 @@
   "IN": {
     "currency": "INR",
     "body": "India Bullion and Jewellers Association (IBJA)",
-    "source_url": "https://theopenpress.in/article/gold-rate-today-india-december-18-2026",
-    "announced": "2026-12-17",
-    "updated": "2026-12-18T03:35:00Z",
+    "source_url": "https://www.ibjarates.com/",
+    "announced": "2026-12-18",
+    "updated": "2026-12-18T13:28:00Z",
     "gold": {
-      "24": 12555,
-      "22": 11500,
-      "18": 9416,
-      "14": 7345
-    }
+      "24": 12562,
+      "22": 11506,
+      "18": 9421,
+      "14": 7349
+    },
+    "sources": [
+      "https://www.ibjarates.com/",
+      "https://patnapress.com/gold-silver-prices-today-december-18-2026/"
+    ]
   },
   "PK": {
     "currency": "PKR",
     "body": "All Pakistan Sarafa Gems and Jewellers Association",
-    "source_url": "https://www.nation.com.pk/17-Dec-2026/gold-price-remains-unchanged-rs-390-236-per-tola-pakistan",
-    "announced": "2026-12-17",
-    "updated": "2026-12-17T13:50:00Z",
+    "source_url": "https://www.24newshd.tv/18-Dec-2026/gold-prices-fall-rs2-900-per-tola-pakistan",
+    "announced": "2026-12-18",
+    "updated": "2026-12-18T13:28:00Z",
     "gold": {
-      "24": 33457,
-      "22": 30669
-    }
+      "24": 33208
+    },
+    "sources": [
+      "https://www.24newshd.tv/18-Dec-2026/gold-prices-fall-rs2-900-per-tola-pakistan",
+      "https://dailytimes.com.pk/1598310/gold-price-falls-rs2900-per-tola-in-pakistan/"
+    ]
   },
   "AE": {
     "currency": "AED",
