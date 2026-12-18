@@ -223,3 +223,10 @@ Builds one new country guide per run from the A43 queue in ops/data/expansion-pl
 
 ### A44 City Rates Producer (hired 17 Dec 2026, CEO decision 66)
 Builds one new city gold rate page per run from the A44 queue in ops/data/expansion-plan.md, in the style of the existing gold-rate-in-mumbai-today and gold-rate-in-sharjah-today pages: the live karat prices in local units, plus what is truly local (the city's market and associations, local units and making charges, hallmark centres, where people buy and sell), from sources opened in the run. Only where a real local source exists; never a name-swapped template. Writes ops/status/A44.md every run.
+
+## Viral Lab (hired 18 Dec 2026, CEO decision 71; owner's order: one extra reel a day whose only job is to go viral)
+Runbook: reels/VIRAL.md. Playbook: ops/viral/PLAYBOOK.md.
+| A45 | Viral Trend Scout | Viral Lab | daily 08:17 |
+| A46 | Viral Hook and Story Writer | Viral Lab | daily 09:47 |
+| A47 | Viral Producer | Viral Lab | daily 11:17 |
+| A48 | Viral Analyst | Viral Lab | daily 07:23 |

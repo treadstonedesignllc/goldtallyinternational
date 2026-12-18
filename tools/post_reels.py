@@ -128,7 +128,7 @@ def tiktok_post(ch, m, title, tt):
 
 # Owner-approved test (CEO decision 64, 17 Dec): Instagram gets only slots 4, 6 and 7 (practical, two-part story part 1 and part 2)
 # from 17 to 21 Dec; YouTube, TikTok and Pinterest keep all 7. After IG_TEST_END every slot goes to Instagram again.
-IG_SLOTS = {4, 6, 7}
+IG_SLOTS = {4, 6, 7, 8}
 IG_TEST_END = "2026-12-21"
 
 
@@ -216,6 +216,8 @@ def main():
         if nn in ledger:
             print(f"  {nn} already scheduled for {ledger[nn]['scheduled_dhaka']}"); continue
         when = base + timedelta(hours=GAP_HOURS * (slot - 1))
+        if slot == 8:   # Viral Lab reel (CEO decision 71): 19:30 Dhaka on its delivery day, all platforms
+            when = base.replace(hour=19, minute=30)
         if when < now + timedelta(minutes=5):
             when = now + timedelta(minutes=10)   # a late reel still goes out, just a little later
         schedule(nn, when, ch, ledger, slot=slot)
