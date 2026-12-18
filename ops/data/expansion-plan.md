@@ -6,7 +6,7 @@ Quality bar (both agents): every page answers one real question for one country 
 
 ## A43 queue: customs and buying guides (top first, mark done with date)
 1. bringing-gold-to-nepal (from the Gulf, Malaysia, India) [done 2026-12-17, A43]
-2. bringing-gold-to-sri-lanka
+2. bringing-gold-to-sri-lanka [done 2026-12-18, A43]
 3. bringing-gold-to-the-philippines (balikbayan, BOC rules)
 4. bringing-gold-to-egypt
 5. bringing-gold-to-kenya
@@ -53,3 +53,4 @@ Quality bar (both agents): every page answers one real question for one country 
 ## Log
 - 2026-12-17 A43: /guides/bringing-gold-to-nepal/ published: Dept of Customs FAQ (25 g men, 50 g women duty free, 100 g more with duty, 100 g raw gold with duty, excess confiscated), CAAN AIP GEN 1.2 (foreigners), worked example; linked from /gold-price/npr/, the Dubai customs and declare-gold guides.
 - 2026-12-18 A44: /guides/gold-rate-in-bangalore-today/ published: JAB daily rate (Hans India 1 Nov 2025), dated rates 7, 8, 10 Dec 2026 (Hans India, IIFL), Nagarthpete and Jayanagar 11th Main markets, BIS Bengaluru Branch Office, Hutti and Kolar (WGC); linked from Mumbai, how-to-buy-gold-in-india, /gold-price/inr/ city chips, Hindi card.
+- 2026-12-18 A43: /guides/bringing-gold-to-sri-lanka/ published: Sri Lanka Customs Passenger Services pages (no gram limit, worn personal jewellery untaxed, other jewellery declared and taxed, ingots and biscuits refused, ICL for other gold, Red Channel penalty scale 20/30/50%), Gazette 2329/46 remittance allowance, Chapter 71 tariff, GIC exit rule, BIA cases (Newswire 4 Oct 2026, Ada Derana 19 Mar 2024), 2013 '15 sovereigns' figure flagged; linked from /gold-price/lkr/, Dubai customs and declare-gold tables.
