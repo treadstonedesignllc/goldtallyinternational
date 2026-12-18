@@ -660,7 +660,7 @@ def mix_sfx(events, duration, out_path):
         parts.append(f"[{k}:a]aresample=44100,aformat=channel_layouts=stereo,volume={SFX_GAIN.get(n, .3)},adelay={ms}|{ms}[s{k}]")
     mix = ";".join(parts) + ";" + "".join(f"[s{k}]" for k in range(len(have))) + f"amix=inputs={len(have)}:normalize=0:duration=longest,apad,atrim=0:{duration}[out]"
     cmd += ["-filter_complex", mix, "-map", "[out]", "-ar", "44100", str(out_path)]
-    subprocess.run(cmd, check=True)
+    subprocess.run(cmd, check=True, timeout=600)
     return out_path
 
 def mix_voice(clips, duration, out_path):
@@ -677,7 +677,7 @@ def mix_voice(clips, duration, out_path):
         parts.append(f"[{k}:a]adelay={ms}|{ms},apad[a{k}]")
     mix = ";".join(parts) + ";" + "".join(f"[a{k}]" for k in range(len(clips))) + f"amix=inputs={len(clips)}:normalize=0:duration=longest,atrim=0:{duration}[out]"
     cmd += ["-filter_complex", mix, "-map", "[out]", "-ar", "44100", "-ac", "2", str(out_path)]
-    subprocess.run(cmd, check=True)
+    subprocess.run(cmd, check=True, timeout=600)
     return out_path
 
 
@@ -708,8 +708,11 @@ def render(script_path, out_dir, use_voice=True, preview_frames=0, allow_sample=
     stem = Path(script_path).parent.name + "-" + Path(script_path).stem
     tmp = Path(tempfile.mkdtemp(prefix="reel-"))
     page_file = tmp / "reel.html"; page_file.write_text(make_html(reel))
+    print(f"mixing voice ({len(clips)} clips, {duration:.1f} s)", flush=True)
     audio_file = mix_voice(clips, duration, tmp / "voice.wav") if clips else None
+    print(f"mixing sfx ({len(events)} events)", flush=True)
     sfx_file = mix_sfx(events, duration, tmp / "sfx.wav") if not preview_frames else None
+    print("loading page", flush=True)
     with sync_playwright() as p:
         b = p.chromium.launch(args=["--disable-gpu-vsync"])
         pg = b.new_page(viewport={"width": 1080, "height": 1920}, device_scale_factor=1)
