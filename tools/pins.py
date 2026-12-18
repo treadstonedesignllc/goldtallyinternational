@@ -76,7 +76,7 @@ def catalogue():
             pages.append({"url": f"{SITE}/guides/{slug}/", "kind": "guide", "photo": str(STATIC / im["file"].lstrip("/")), **m})
     pool = [p["photo"] for p in pages]
     # Price and tool pins borrow a photo: use only bullion, bar and coin photos so the image matches the page (A42, 12 Dec).
-    gold = [p["photo"] for p in pages if any(k in p["url"] for k in ("bar", "coin", "bullion", "price", "ounce", "gram", "kilo", "sovereign", "krugerrand"))]
+    gold = [p["photo"] for p in pages if any(k in p["url"] for k in ("bar", "coin", "bullion", "price", "ounce", "gram", "kilo", "sovereign", "krugerrand")) and "bond" not in p["url"]]   # bond photo shows a "STARTUP" sign (A42, 18 Dec)
     pool = gold if len(gold) >= 8 else pool
     for d in sorted((DIST / "gold-price").glob("*/index.html")) + sorted((DIST / "tools").glob("*/index.html")):
         rel = d.parent.relative_to(DIST).as_posix()
@@ -294,6 +294,12 @@ def schedule(count):
         except ValueError:
             continue
         last_pin[u] = max(last_pin.get(u, d_), d_)
+    demand = {}
+    try:   # Search Console impressions per page, last 28 days
+        for r in json.loads((ROOT / "ops" / "data" / "gsc" / "latest.json").read_text()).get("top_pages_28d", []):
+            demand[r["page"].split("?")[0]] = r.get("impressions", 0)
+    except (OSError, ValueError):
+        pass
     cands = []
     for p in pages:
         if p["board"] not in boards:
@@ -305,8 +311,10 @@ def schedule(count):
             if key_ in ledger:
                 continue
             used = sum(1 for x in ledger if x.startswith(p["url"] + "|"))
-            cands.append((used, {"price": 0, "guide": 1, "tool": 2}[p["kind"]], random.random(), key_, k, p))
-    cands.sort(key=lambda c: c[:3])
+            # Inside a board, pages Google already shows most go first (A42, 18 Dec 2026, E16): their words are proven searches.
+            cands.append((used, -demand.get(p["url"], 0), {"price": 0, "guide": 1, "tool": 2}[p["kind"]], random.random(), key_, k, p))
+    cands.sort(key=lambda c: c[:4])
+    cands = [(c[0], c[2], c[3], c[4], c[5], c[6]) for c in cands]
     # Rotate through the boards so every day mixes prices, guides, jewellery, selling, zakat, basics, facts and tools.
     # Evergreen how-to boards lead (A42, 12 Dec): with 10 pins a day they get the two extra slots, since how-to pins keep earning clicks for months.
     by_board = {}
@@ -314,6 +322,11 @@ def schedule(count):
         by_board.setdefault(c[5]["board"], []).append(c)
     order = sorted(by_board, key=lambda b: ["gold-buying-guide", "gold-coins-and-bars", "gold-jewellery-guide", "gold-price-today", "selling-gold",
                                             "gold-calculators", "gold-basics", "zakat-on-gold", "gold-facts"].index(b) if b in boards else 99)
+    # At 5 pins a day (CEO decision 70) the fixed order gave the same 5 boards every day and calculators, basics, zakat and
+    # facts none. Start the rotation where yesterday's stopped, so every board gets pins every two days (A42, 18 Dec 2026, E16).
+    if order:
+        off = (day.toordinal() * count) % len(order)
+        order = order[off:] + order[:off]
     picked, seen = [], set()
     while len(picked) < count and any(by_board.values()):
         for b in order:
@@ -326,7 +339,10 @@ def schedule(count):
         if os.environ.get("PIN_START") == "now":   # first launch: start in 15 minutes, one pin an hour
             when = datetime.now(DHAKA).replace(second=0, microsecond=0) + timedelta(minutes=15 + 60 * i)
         else:
-            hh, mm = map(int, TIMES[i % len(TIMES)].split(":"))
+            # Spread the day's pins over the whole day (5 a day: 07:30, 11:30, 15:30, 19:30, 23:30 Dhaka) so they reach Asian,
+            # European and American evenings, not only 07:30 to 15:30 Dhaka (A42, 18 Dec 2026, E16).
+            slot = (i * len(TIMES)) // count if count <= len(TIMES) else i
+            hh, mm = map(int, TIMES[slot % len(TIMES)].split(":"))
             when = datetime(day.year, day.month, day.day, hh, mm, tzinfo=DHAKA) + (timedelta(days=1) if hh < 6 else timedelta())
         f = out / f"pin-{i}.jpg"; DESIGNS[k](p).save(f, quality=90)
         with open(f, "rb") as fh:
