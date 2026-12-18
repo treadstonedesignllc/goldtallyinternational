@@ -1,51 +1,51 @@
 {
-  "updated": "2026-12-18T00:17:00Z",
-  "price_note": "Spot gold ended Thursday 17 December at $3,693.20 an ounce, up $36.30 or 0.99%, Kitco reported, after falling to $3,620.99 on Wednesday 16 December.",
+  "updated": "2026-12-18T06:20:00Z",
+  "price_note": "Spot gold was down 0.6% at $3,672.29 an ounce at 04:36 GMT on Friday 18 December and headed for a second weekly fall, Reuters reported, after ending Thursday at $3,693.20, Kitco reported.",
   "fundamental": {
     "score": -0.6,
     "confidence": "Medium"
   },
-  "headline": "Gold ends Thursday near $3,693 as tanker attacks lift oil and Japan awaits a rate rise",
-  "summary": "Spot gold ended Thursday 17 December at $3,693.20 an ounce, up 0.99%, as the dollar eased from a 21-month high, Kitco reported, after a 2.3% fall on Wednesday. Markets put the odds of another Fed rate rise in January above 80% and the 10-year Treasury yield is near 4.99%, which weigh on gold, along with $1.6 billion of ETF outflows in November. Iran hit at least eight tankers in a day and Brent rose 3.11% to $88.86, while central banks kept buying gold in October, which support demand. Bearish weight is 6 and bullish weight 3 out of 10, a reading of -0.6 with medium confidence, up from -0.67, because this run adds central bank buying and ETF flows from the World Gold Council.",
+  "headline": "Gold slips near $3,672 on Friday as the Bank of Japan raises rates and Fed rise odds reach 85%",
+  "summary": "Spot gold was down 0.6% at $3,672.29 an ounce early on Friday 18 December and headed for a second weekly fall, Reuters reported. Traders put the odds of a Fed rate rise in January at 85%, Cleveland Fed President Beth Hammack said she expects further rises, and the dollar index near 105.95 was heading for an eighth weekly gain, which weigh on gold. The Bank of Japan raised its rate to 1.5%, a 31-year high, in a 7-2 vote, while Iran's record wave of attacks on at least eight tankers and central bank buying support demand. Bearish weight is 6 and bullish weight 3 out of 10, a reading of -0.6 with medium confidence, unchanged from the previous brief.",
   "factors": [
     {
       "name": "US interest rates",
       "direction": "bearish",
       "weight": 3,
-      "detail": "Markets assign a probability above 80% to another quarter-point Fed rate rise in January, and the 10-year Treasury yield climbed to around 4.99% on Thursday 17 December, Kitco reported. The Fed raised its range to 4.00% to 4.25% on 9 December. Higher rates and yields make interest-paying assets more attractive than gold, which pays no interest.",
+      "detail": "Traders see an 85% chance of a quarter-point Fed rate rise in January, according to CME's FedWatch Tool, Reuters reported on 18 December. Cleveland Fed President Beth Hammack said on Thursday that she expects further rises, and New York Fed President John Williams said on Tuesday that bringing inflation to target would take longer than he had expected. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
       "source": {
-        "title": "Kitco News: Gold and silver rebound as U.S. dollar eases, Wall Street surges despite elevated Treasury yields",
-        "url": "https://www.kitco.com/news/article/2026-12-17/gold-and-silver-rebound-us-dollar-eases-wall-street-surges-despite-elevated"
+        "title": "Reuters via Business Recorder: Gold set for second weekly fall as Fed rate concerns loom",
+        "url": "https://www.brecorder.com/news/40454236/gold-set-for-second-weekly-fall-as-fed-rate-concerns-loom"
       }
     },
     {
       "name": "US dollar",
       "direction": "bearish",
       "weight": 2,
-      "detail": "The dollar index rose 0.8% to 106.58 on 15 December, its highest since early March 2025, Investing.com reported, and it stayed near 106 on 17 December after easing from Wednesday's 21-month high, Kitco reported. A strong dollar makes gold more expensive for buyers paying in other currencies.",
+      "detail": "The dollar index last traded at 105.95 on 18 December, below its highest level since March 2025, and was up 0.4% for the week, on course for an eighth straight weekly gain, the longest run since July 2023, Reuters reported. A strong dollar makes gold more expensive for buyers paying in other currencies.",
       "source": {
-        "title": "Investing.com: Gold declines as U.S. dollar surges on reinforced Fed rate hike expectations",
-        "url": "https://investing.com/news/commodities-news/gold-prices-slip-as-dollar-strengthens-on-fed-hike-expectations-5088837"
+        "title": "Reuters via Business Recorder: Yen holds ground as BOJ delivers expected hike, dollar eyes best run since 2023",
+        "url": "https://www.brecorder.com/news/40454234/yen-holds-ground-as-boj-delivers-expected-hike-dollar-eyes-best-run-since-2023"
       }
     },
     {
       "name": "Rate decisions abroad",
       "direction": "neutral",
       "weight": 1,
-      "detail": "Japan's core consumer prices rose 2.6% in November from a year earlier, up from 2.2% in October and accelerating for a third month, ahead of a widely expected Bank of Japan rise to 1.5%, a level unseen in 31 years, at its meeting ending on Friday 18 December, Reuters reported. The European Central Bank raised its deposit rate to 2.75% on 17 December. Rate rises abroad add to the global cost of holding gold, while firmer yen and euro can soften the dollar.",
+      "detail": "The Bank of Japan raised its policy rate by a quarter point to 1.5%, a level unseen since 1995, in a 7-2 vote on 18 December and kept its guidance that it will continue raising rates, Reuters reported. The yen was at 161.40 per dollar after the decision. Rate rises abroad add to the global cost of holding gold, while a firmer yen can soften the dollar.",
       "source": {
-        "title": "Reuters via Investing.com: Japan's core consumer inflation jumps in November",
-        "url": "https://www.investing.com/news/economy-news/japans-core-consumer-inflation-jumps-in-november-5093916"
+        "title": "Reuters via Business Standard: Bank of Japan raises interest rates to 31-year high, signals more hikes",
+        "url": "https://www.business-standard.com/world-news/bank-of-japan-raises-interest-rates-to-31-year-high-signals-more-hikes-126121800203_1.html"
       }
     },
     {
       "name": "Iran, the Strait of Hormuz and oil",
       "direction": "bullish",
       "weight": 2,
-      "detail": "Iran hit at least eight oil tankers across the Middle East in 24 hours, the most in a single day since the war began in February, and Brent crude rose 3.11% to $88.86 a barrel on 17 December, Reuters reported. Washington has imposed an oil blockade on Iran. The risk of wider fighting and higher energy prices usually supports demand for safe assets.",
+      "detail": "Iran struck at least eight oil tankers across the Gulf in a record single-day wave, targeting vessels on the Omani side of the Strait of Hormuz in retaliation for the US blockade, Al Jazeera reported on 18 December. The risk of wider fighting and higher energy prices usually supports demand for safe assets.",
       "source": {
-        "title": "Reuters via Business Recorder: Oil prices up more than 3% as Middle East tanker attacks fan supply concerns",
-        "url": "https://www.brecorder.com/news/40454053/oil-prices-up-more-than-3-as-middle-east-tanker-attacks-fan-supply-concerns"
+        "title": "Al Jazeera: Iran war live, eight oil tankers hit in Hormuz in record single-day toll",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll"
       }
     },
     {
@@ -72,69 +72,62 @@
   "news": [
     {
       "date": "2026-12-18",
-      "title": "Japan's core inflation rises to 2.6% in November, the third month of faster price rises",
+      "title": "Bank of Japan raises its rate to 1.5%, a 31-year high, in a 7-2 vote and keeps its pledge of further rises",
       "source": "Reuters",
-      "url": "https://www.investing.com/news/economy-news/japans-core-consumer-inflation-jumps-in-november-5093916",
+      "url": "https://www.business-standard.com/world-news/bank-of-japan-raises-interest-rates-to-31-year-high-signals-more-hikes-126121800203_1.html",
       "impact": "neutral",
-      "why": "The figure supports the expected Bank of Japan rate rise on 18 December, which could move the yen and the dollar."
+      "why": "Higher rates abroad add to the global cost of holding gold, while a firmer yen can soften the dollar."
     },
     {
-      "date": "2026-12-17",
-      "title": "Gold ends Thursday at $3,693.20, up 0.99%, and silver gains 2.58% as the dollar eases",
-      "source": "Kitco News",
-      "url": "https://www.kitco.com/news/article/2026-12-17/gold-and-silver-rebound-us-dollar-eases-wall-street-surges-despite-elevated",
-      "impact": "bullish",
-      "why": "A softer dollar lowers the cost of gold for buyers paying in other currencies, though Treasury yields near 4.99% limit the support."
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Brent crude rises 3.11% to $88.86 after Iran hits at least eight tankers in a day",
+      "date": "2026-12-18",
+      "title": "Gold falls 0.6% to $3,672.29 and heads for a second weekly fall as traders see 85% odds of a January Fed rise",
       "source": "Reuters",
-      "url": "https://www.brecorder.com/news/40454053/oil-prices-up-more-than-3-as-middle-east-tanker-attacks-fan-supply-concerns",
+      "url": "https://www.brecorder.com/news/40454236/gold-set-for-second-weekly-fall-as-fed-rate-concerns-loom",
+      "impact": "bearish",
+      "why": "Expectations of higher US rates raise the cost of holding gold, which pays no interest."
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Dollar index near 105.95 is on course for an eighth weekly gain, its longest run since July 2023",
+      "source": "Reuters",
+      "url": "https://www.brecorder.com/news/40454234/yen-holds-ground-as-boj-delivers-expected-hike-dollar-eyes-best-run-since-2023",
+      "impact": "bearish",
+      "why": "A strong dollar makes gold more expensive for buyers paying in other currencies."
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Iran strikes at least eight tankers in a day, a record since the war began, near the Strait of Hormuz",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll",
       "impact": "bullish",
       "why": "Attacks on shipping and higher energy prices usually raise demand for safe assets."
     },
     {
       "date": "2026-12-17",
-      "title": "Iran's Revolutionary Guards say two tankers hit mines east of the Strait of Hormuz",
-      "source": "Asharq Al-Awsat",
-      "url": "https://english.aawsat.com/world/5353770-iran-says-two-tankers-hit-mines-during-oil-transfers-part-new-hormuz-management-phase",
-      "impact": "bullish",
-      "why": "Mines in the strait add to supply risk and to demand for safe assets."
+      "title": "Cleveland Fed President Beth Hammack says she expects further rate rises",
+      "source": "Reuters",
+      "url": "https://www.brecorder.com/news/40454236/gold-set-for-second-weekly-fall-as-fed-rate-concerns-loom",
+      "impact": "bearish",
+      "why": "Comments from Fed officials shape the odds of further rate rises, which weigh on gold."
     },
     {
       "date": "2026-12-17",
-      "title": "US jobless claims fall to 181,000 against 194,000 expected",
+      "title": "Gold ends Thursday at $3,693.20, up 0.99%, as the dollar eases from a 21-month high",
+      "source": "Kitco News",
+      "url": "https://www.kitco.com/news/article/2026-12-17/gold-and-silver-rebound-us-dollar-eases-wall-street-surges-despite-elevated",
+      "impact": "bullish",
+      "why": "A softer dollar lowers the cost of gold for buyers paying in other currencies."
+    },
+    {
+      "date": "2026-12-17",
+      "title": "US jobless claims fall to 181,000, the lowest in more than 57 years",
       "source": "Kitco News",
       "url": "https://kitco.com/news/article/2026-12-17/gold-price-nears-3700oz-after-us-weekly-jobless-claims-fall-181k",
       "impact": "bearish",
       "why": "A firm labour market supports the case for further Fed rate rises."
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Gold falls 2.3% to $3,620.99, its lowest since 2 December, as the dollar and yields rise",
-      "source": "Reuters",
-      "url": "https://www.brecorder.com/news/40454032/gold-dips-to-two-week-low-as-dollar-yields-rise",
-      "impact": "bearish",
-      "why": "A stronger dollar and higher yields raise the cost of holding gold."
-    },
-    {
-      "date": "2026-12-15",
-      "title": "Dollar index reaches 106.58, its highest since March 2025, as the Fed's Williams says more rises are likely",
-      "source": "Investing.com",
-      "url": "https://investing.com/news/commodities-news/gold-prices-slip-as-dollar-strengthens-on-fed-hike-expectations-5088837",
-      "impact": "bearish",
-      "why": "Expectations of further Fed rises lift the dollar, which usually weighs on gold."
     }
   ],
   "calendar": [
-    {
-      "when": "2026-12-18T03:00:00Z",
-      "event": "Bank of Japan monetary policy decision (meeting on 17 and 18 December; announcement time not fixed, usually 02:30 to 03:30 GMT; press conference at 06:30 GMT)",
-      "country": "JP",
-      "why": "A rise moves the yen and the dollar and adds to the global cost of holding gold.",
-      "source": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
-    },
     {
       "when": "2026-12-18T16:00:00Z",
       "event": "Fed Vice Chair for Supervision Michelle W. Bowman, panel discussion at the Policy Roundtable, Little Rock",
@@ -165,11 +158,11 @@
     }
   ],
   "watch": [
-    "The Bank of Japan decision on Friday 18 December, usually announced between 02:30 and 03:30 GMT, and the yen after November core inflation of 2.6%.",
-    "The dollar index near 106, the 10-year Treasury yield near 4.99%, and market odds above 80% of a Fed rate rise in January.",
+    "The yen near 161 per dollar after the Bank of Japan rise to 1.5% and its pledge of further rises.",
+    "The dollar index near 106 and market odds of about 85% for a Fed rate rise in January.",
     "The November PCE price index and third-quarter GDP on 23 December, and the Fed minutes on 30 December.",
-    "Attacks on tankers in and around the Strait of Hormuz and Brent crude near $89 a barrel.",
-    "US federal offices close on 24 December, so data releases move and trading may be thin over the holidays."
+    "Attacks on tankers in and around the Strait of Hormuz and the US blockade of Iranian oil.",
+    "US federal offices close on 24 December, and trading may be thin over the holidays."
   ],
   "history": [
     {
@@ -358,6 +351,10 @@
     },
     {
       "updated": "2026-12-18T00:17:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-18T06:20:00Z",
       "fundamental": -0.6
     }
   ]

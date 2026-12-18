@@ -1,0 +1,361 @@
+{
+  "updated": "2026-12-18T06:20:00Z",
+  "price_note": "Spot gold was down 0.6% at $3,672.29 an ounce at 04:36 GMT on Friday 18 December and headed for a second weekly fall, Reuters reported, after ending Thursday at $3,693.20, Kitco reported.",
+  "fundamental": {
+    "score": -0.6,
+    "confidence": "Medium"
+  },
+  "headline": "Gold slips near $3,672 on Friday as the Bank of Japan raises rates and Fed rise odds reach 85%",
+  "summary": "Spot gold was down 0.6% at $3,672.29 an ounce early on Friday 18 December and headed for a second weekly fall, Reuters reported. Traders put the odds of a Fed rate rise in January at 85%, Cleveland Fed President Beth Hammack said she expects further rises, and the dollar index near 105.95 was heading for an eighth weekly gain, which weigh on gold. The Bank of Japan raised its rate to 1.5%, a 31-year high, in a 7-2 vote, while Iran's record wave of attacks on at least eight tankers and central bank buying support demand. Bearish weight is 6 and bullish weight 3 out of 10, a reading of -0.6 with medium confidence, unchanged from the previous brief.",
+  "factors": [
+    {
+      "name": "US interest rates",
+      "direction": "bearish",
+      "weight": 3,
+      "detail": "Traders see an 85% chance of a quarter-point Fed rate rise in January, according to CME's FedWatch Tool, Reuters reported on 18 December. Cleveland Fed President Beth Hammack said on Thursday that she expects further rises, and New York Fed President John Williams said on Tuesday that bringing inflation to target would take longer than he had expected. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
+      "source": {
+        "title": "Reuters via Business Recorder: Gold set for second weekly fall as Fed rate concerns loom",
+        "url": "https://www.brecorder.com/news/40454236/gold-set-for-second-weekly-fall-as-fed-rate-concerns-loom"
+      }
+    },
+    {
+      "name": "US dollar",
+      "direction": "bearish",
+      "weight": 2,
+      "detail": "The dollar index last traded at 105.95 on 18 December, below its highest level since March 2025, and was up 0.4% for the week, on course for an eighth straight weekly gain, the longest run since July 2023, Reuters reported. A strong dollar makes gold more expensive for buyers paying in other currencies.",
+      "source": {
+        "title": "Reuters via Business Recorder: Yen holds ground as BOJ delivers expected hike, dollar eyes best run since 2023",
+        "url": "https://www.brecorder.com/news/40454234/yen-holds-ground-as-boj-delivers-expected-hike-dollar-eyes-best-run-since-2023"
+      }
+    },
+    {
+      "name": "Rate decisions abroad",
+      "direction": "neutral",
+      "weight": 1,
+      "detail": "The Bank of Japan raised its policy rate by a quarter point to 1.5%, a level unseen since 1995, in a 7-2 vote on 18 December and kept its guidance that it will continue raising rates, Reuters reported. The yen was at 161.40 per dollar after the decision. Rate rises abroad add to the global cost of holding gold, while a firmer yen can soften the dollar.",
+      "source": {
+        "title": "Reuters via Business Standard: Bank of Japan raises interest rates to 31-year high, signals more hikes",
+        "url": "https://www.business-standard.com/world-news/bank-of-japan-raises-interest-rates-to-31-year-high-signals-more-hikes-126121800203_1.html"
+      }
+    },
+    {
+      "name": "Iran, the Strait of Hormuz and oil",
+      "direction": "bullish",
+      "weight": 2,
+      "detail": "Iran struck at least eight oil tankers across the Gulf in a record single-day wave, targeting vessels on the Omani side of the Strait of Hormuz in retaliation for the US blockade, Al Jazeera reported on 18 December. The risk of wider fighting and higher energy prices usually supports demand for safe assets.",
+      "source": {
+        "title": "Al Jazeera: Iran war live, eight oil tankers hit in Hormuz in record single-day toll",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll"
+      }
+    },
+    {
+      "name": "Central bank gold buying",
+      "direction": "bullish",
+      "weight": 1,
+      "detail": "Central banks bought a net 40 tonnes of gold in October, the seventh month of net buying in a row, led by China with 26 tonnes and Poland with 17 tonnes, while Russia sold 9 tonnes, the World Gold Council reported on 3 December. Steady official buying adds to long-term demand.",
+      "source": {
+        "title": "World Gold Council: Central bank gold buying marches on in October",
+        "url": "https://www.gold.org/goldhub/gold-focus/2026/12/central-bank-gold-buying-marches-october"
+      }
+    },
+    {
+      "name": "Gold ETF flows",
+      "direction": "bearish",
+      "weight": 1,
+      "detail": "Global gold ETFs had outflows of $1.6 billion in November, ending a four-month run of inflows, and holdings fell 21 tonnes to 4,254 tonnes, the World Gold Council reported. North American funds lost $1.1 billion and European funds $709 million. Outflows from funds reduce investment demand for gold.",
+      "source": {
+        "title": "World Gold Council: Gold ETF Flows, November 2026",
+        "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12"
+      }
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-18",
+      "title": "Bank of Japan raises its rate to 1.5%, a 31-year high, in a 7-2 vote and keeps its pledge of further rises",
+      "source": "Reuters",
+      "url": "https://www.business-standard.com/world-news/bank-of-japan-raises-interest-rates-to-31-year-high-signals-more-hikes-126121800203_1.html",
+      "impact": "neutral",
+      "why": "Higher rates abroad add to the global cost of holding gold, while a firmer yen can soften the dollar."
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Gold falls 0.6% to $3,672.29 and heads for a second weekly fall as traders see 85% odds of a January Fed rise",
+      "source": "Reuters",
+      "url": "https://www.brecorder.com/news/40454236/gold-set-for-second-weekly-fall-as-fed-rate-concerns-loom",
+      "impact": "bearish",
+      "why": "Expectations of higher US rates raise the cost of holding gold, which pays no interest."
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Dollar index near 105.95 is on course for an eighth weekly gain, its longest run since July 2023",
+      "source": "Reuters",
+      "url": "https://www.brecorder.com/news/40454234/yen-holds-ground-as-boj-delivers-expected-hike-dollar-eyes-best-run-since-2023",
+      "impact": "bearish",
+      "why": "A strong dollar makes gold more expensive for buyers paying in other currencies."
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Iran strikes at least eight tankers in a day, a record since the war began, near the Strait of Hormuz",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll",
+      "impact": "bullish",
+      "why": "Attacks on shipping and higher energy prices usually raise demand for safe assets."
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Cleveland Fed President Beth Hammack says she expects further rate rises",
+      "source": "Reuters",
+      "url": "https://www.brecorder.com/news/40454236/gold-set-for-second-weekly-fall-as-fed-rate-concerns-loom",
+      "impact": "bearish",
+      "why": "Comments from Fed officials shape the odds of further rate rises, which weigh on gold."
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Gold ends Thursday at $3,693.20, up 0.99%, as the dollar eases from a 21-month high",
+      "source": "Kitco News",
+      "url": "https://www.kitco.com/news/article/2026-12-17/gold-and-silver-rebound-us-dollar-eases-wall-street-surges-despite-elevated",
+      "impact": "bullish",
+      "why": "A softer dollar lowers the cost of gold for buyers paying in other currencies."
+    },
+    {
+      "date": "2026-12-17",
+      "title": "US jobless claims fall to 181,000, the lowest in more than 57 years",
+      "source": "Kitco News",
+      "url": "https://kitco.com/news/article/2026-12-17/gold-price-nears-3700oz-after-us-weekly-jobless-claims-fall-181k",
+      "impact": "bearish",
+      "why": "A firm labour market supports the case for further Fed rate rises."
+    }
+  ],
+  "calendar": [
+    {
+      "when": "2026-12-18T16:00:00Z",
+      "event": "Fed Vice Chair for Supervision Michelle W. Bowman, panel discussion at the Policy Roundtable, Little Rock",
+      "country": "US",
+      "why": "Comments from Fed officials shape the odds of further rate rises.",
+      "source": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    },
+    {
+      "when": "2026-12-23T13:30:00Z",
+      "event": "US Personal Income and Outlays for November, including the PCE price index",
+      "country": "US",
+      "why": "The PCE index is the Fed's preferred inflation measure and shapes the odds of further rate rises.",
+      "source": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "when": "2026-12-23T13:30:00Z",
+      "event": "US GDP third estimate for the third quarter of 2026",
+      "country": "US",
+      "why": "Growth figures affect expectations for Fed policy and the dollar.",
+      "source": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "when": "2026-12-30T19:00:00Z",
+      "event": "Minutes of the Fed meeting of 8 and 9 December",
+      "country": "US",
+      "why": "The minutes show how many officials favour further rate rises, which affect the cost of holding gold.",
+      "source": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    }
+  ],
+  "watch": [
+    "The yen near 161 per dollar after the Bank of Japan rise to 1.5% and its pledge of further rises.",
+    "The dollar index near 106 and market odds of about 85% for a Fed rate rise in January.",
+    "The November PCE price index and third-quarter GDP on 23 December, and the Fed minutes on 30 December.",
+    "Attacks on tankers in and around the Strait of Hormuz and the US blockade of Iranian oil.",
+    "US federal offices close on 24 December, and trading may be thin over the holidays."
+  ],
+  "history": [
+    {
+      "updated": "2026-12-06T14:30:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-06T18:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-07T00:20:00Z",
+      "fundamental": 0.17
+    },
+    {
+      "updated": "2026-12-07T06:20:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-07T12:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-07T18:22:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T00:21:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T06:35:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T12:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T18:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-09T00:23:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-09T06:21:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-09T12:21:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-09T18:20:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-10T00:25:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-10T06:22:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-10T12:21:00Z",
+      "fundamental": -0.5
+    },
+    {
+      "updated": "2026-12-10T18:21:00Z",
+      "fundamental": -0.57
+    },
+    {
+      "updated": "2026-12-11T00:21:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-11T06:21:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-11T12:20:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-11T18:23:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-12T00:20:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-12T06:22:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-12T12:20:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-12T18:22:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-13T00:16:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-13T06:15:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-13T12:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-13T18:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T00:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T06:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T12:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T18:16:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T00:14:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T12:13:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T12:21:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T18:21:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-16T00:22:00Z",
+      "fundamental": -0.33
+    },
+    {
+      "updated": "2026-12-16T06:20:00Z",
+      "fundamental": -0.33
+    },
+    {
+      "updated": "2026-12-16T12:20:00Z",
+      "fundamental": -0.33
+    },
+    {
+      "updated": "2026-12-16T18:21:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-17T00:21:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-17T06:24:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-17T12:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-17T18:22:00Z",
+      "fundamental": -0.67
+    },
+    {
+      "updated": "2026-12-18T00:17:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-18T06:20:00Z",
+      "fundamental": -0.6
+    }
+  ]
+}
