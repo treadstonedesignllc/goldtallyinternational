@@ -639,6 +639,37 @@ function ptThroneParts(id) {
 }
 const PT_ORDER = ["fan", "pillars", "back", "base", "seat", "canopy", "bird", "rubies", "emeralds", "pearls", "diamonds", "koh"];
 function ptThroneSvg(id) { const P = ptThroneParts(id); return '<defs>' + ptThroneDefs(id) + '</defs>' + PT_ORDER.map(k => P[k]).join(""); }
+/* ---------- the Agusan gold figure (71.json): a small seated cross-legged goddess with a tall crown, generic and simplified. Local box 400x400, base at y 372 ---------- */
+function taraSvg(id) {
+  const G = "url(#" + id + "g)", L = "url(#" + id + "l)", O = "#7A5210";
+  return '<defs><linearGradient id="' + id + 'g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".45" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient>' +
+    '<linearGradient id="' + id + 'l" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7D774"/><stop offset="1" stop-color="#A8761C"/></linearGradient></defs>' +
+    // pedestal
+    '<path d="M96 352 Q200 330 304 352 L296 372 Q200 388 104 372Z" fill="' + L + '" stroke="' + O + '" stroke-width="5" stroke-linejoin="round"/>' +
+    // crossed legs (lap) with two feet
+    '<path d="M84 340 Q90 286 150 278 L250 278 Q310 286 316 340 Q200 362 84 340Z" fill="' + G + '" stroke="' + O + '" stroke-width="5" stroke-linejoin="round"/>' +
+    '<path d="M130 318 Q200 300 270 318" stroke="' + O + '" stroke-width="4" fill="none" opacity=".7"/>' +
+    '<ellipse cx="150" cy="316" rx="26" ry="11" fill="' + G + '" stroke="' + O + '" stroke-width="4"/><ellipse cx="250" cy="316" rx="26" ry="11" fill="' + G + '" stroke="' + O + '" stroke-width="4"/>' +
+    // torso
+    '<path d="M150 178 Q200 168 250 178 Q244 226 232 250 Q238 268 246 282 L154 282 Q162 268 168 250 Q156 226 150 178Z" fill="' + G + '" stroke="' + O + '" stroke-width="5" stroke-linejoin="round"/>' +
+    '<path d="M168 250 Q200 262 232 250" stroke="' + O + '" stroke-width="4" fill="none"/><path d="M162 266 L238 266" stroke="#FFF2C4" stroke-width="5" opacity=".6"/>' +
+    // necklace
+    '<path d="M164 184 Q200 222 236 184" stroke="' + O + '" stroke-width="7" fill="none"/><path d="M164 184 Q200 222 236 184" stroke="#FFE27A" stroke-width="3" fill="none" stroke-dasharray="3 9"/><circle cx="200" cy="206" r="7" fill="#FFE27A" stroke="' + O + '" stroke-width="3"/>' +
+    // left arm resting on the knee, right arm raised to the chest
+    '<path d="M154 186 Q122 214 118 252 Q116 284 134 300" stroke="' + O + '" stroke-width="23" fill="none" stroke-linecap="round"/><path d="M154 186 Q122 214 118 252 Q116 284 134 300" stroke="' + G + '" stroke-width="15" fill="none" stroke-linecap="round"/>' +
+    '<path d="M246 186 Q282 214 270 246 Q260 260 236 236" stroke="' + O + '" stroke-width="23" fill="none" stroke-linecap="round"/><path d="M246 186 Q282 214 270 246 Q260 260 236 236" stroke="' + G + '" stroke-width="15" fill="none" stroke-linecap="round"/>' +
+    '<rect x="112" y="226" width="22" height="9" rx="4" fill="#FFE27A" stroke="' + O + '" stroke-width="3" transform="rotate(-8 123 230)"/><rect x="264" y="212" width="22" height="9" rx="4" fill="#FFE27A" stroke="' + O + '" stroke-width="3" transform="rotate(30 275 216)"/>' +
+    // neck and head
+    '<rect x="188" y="158" width="24" height="24" fill="' + G + '" stroke="' + O + '" stroke-width="4"/>' +
+    '<ellipse cx="200" cy="134" rx="32" ry="36" fill="' + G + '" stroke="' + O + '" stroke-width="5"/>' +
+    '<path d="M184 134 Q190 139 196 134 M204 134 Q210 139 216 134" stroke="' + O + '" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M192 152 Q200 157 208 152" stroke="' + O + '" stroke-width="3.5" fill="none" stroke-linecap="round"/>' +
+    '<circle cx="166" cy="146" r="7" fill="#FFE27A" stroke="' + O + '" stroke-width="3"/><circle cx="234" cy="146" r="7" fill="#FFE27A" stroke="' + O + '" stroke-width="3"/>' +
+    // tall tiered crown
+    '<path d="M168 112 L232 112 L222 84 L178 84Z" fill="' + G + '" stroke="' + O + '" stroke-width="4" stroke-linejoin="round"/><path d="M178 84 L222 84 L214 60 L186 60Z" fill="' + G + '" stroke="' + O + '" stroke-width="4" stroke-linejoin="round"/><path d="M186 60 L214 60 L200 30Z" fill="' + G + '" stroke="' + O + '" stroke-width="4" stroke-linejoin="round"/>' +
+    '<circle cx="200" cy="98" r="6" fill="#FFF6D2"/><circle cx="200" cy="72" r="4.5" fill="#FFF6D2"/>' +
+    // shine
+    '<path d="M176 114 Q170 128 174 144" stroke="#FFFBE6" stroke-width="6" fill="none" stroke-linecap="round" opacity=".65"/><path d="M160 196 Q158 226 166 246" stroke="#FFFBE6" stroke-width="6" fill="none" stroke-linecap="round" opacity=".5"/>';
+}
 function prop(type, label) {
   const lab = label ? `<text x="200" y="380" text-anchor="middle" font-family="Inter" font-weight="800" font-size="40" fill="#F7F1E3">${label}</text>` : "";
   const P = {
@@ -729,6 +760,7 @@ function prop(type, label) {
       [4, 3, 2, 1].map((cnt, row) => Array.from({ length: cnt }, (_, c) => { const x = 200 + (c - (cnt - 1) / 2) * 92, y = 340 - row * 48; return `<path d="M${x - 40} ${y - 20} L${x + 40} ${y - 20} L${x + 48} ${y + 20} L${x - 48} ${y + 20}Z" fill="url(#pgp)" stroke="#7A5210" stroke-width="5" stroke-linejoin="round"/><path d="M${x - 32} ${y - 12} L${x + 32} ${y - 12}" stroke="#FFF6D2" stroke-width="4" opacity=".8"/>`; }).join("")).join("") +
       `<ellipse cx="66" cy="352" rx="44" ry="16" fill="url(#pgp)" stroke="#7A5210" stroke-width="4"/><ellipse cx="338" cy="356" rx="40" ry="14" fill="url(#pgp)" stroke="#7A5210" stroke-width="4"/><path d="M200 110 l8 -26 l8 26 l26 8 l-26 8 l-8 26 l-8 -26 l-26 -8Z" fill="#FFF6D2" opacity=".9"/>`,
     throne: '<g transform="translate(200 392) scale(.72)">' + ptThroneSvg("pthr") + '</g>',
+    goddess: `<defs><radialGradient id="pgdh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".8"/><stop offset="1" stop-color="#FFC93A" stop-opacity="0"/></radialGradient></defs><ellipse class="gdglow" cx="200" cy="210" rx="200" ry="200" fill="url(#pgdh)"/>` + taraSvg("pgd") + `<path d="M330 70 l7 -20 l7 20 l20 7 l-20 7 l-7 20 l-7 -20 l-20 -7Z" fill="#FFF6D2"/><path d="M62 120 l5 -14 l5 14 l14 5 l-14 5 l-5 14 l-5 -14 l-14 -5Z" fill="#FFF6D2"/>`,
     testkit: `<defs><radialGradient id="ptkg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FF5A6A" stop-opacity=".55"/><stop offset="1" stop-color="#FF2A3A" stop-opacity="0"/></radialGradient></defs>` +
       `<g transform="rotate(-16 200 200)"><rect x="40" y="140" width="320" height="120" rx="48" fill="#F4F6F9" stroke="#8A94A3" stroke-width="7"/><circle cx="104" cy="200" r="30" fill="#DDE2E9" stroke="#8A94A3" stroke-width="6"/><circle cx="104" cy="200" r="16" fill="#EEF1F5"/>` +
       `<rect x="160" y="178" width="170" height="44" rx="10" fill="#FFFFFF" stroke="#8A94A3" stroke-width="6"/><ellipse cx="236" cy="200" rx="70" ry="40" fill="url(#ptkg)"/><rect x="222" y="181" width="14" height="38" rx="3" fill="#C8203A"/><rect x="286" y="181" width="14" height="38" rx="3" fill="#C8203A"/>` +
