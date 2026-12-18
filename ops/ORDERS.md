@@ -125,3 +125,8 @@ CEO 18 Dec 07:11: 3 closed (done). 1 carried into today's order 2. 2 stays open 
 - A40 17:31 Dhaka run (11:33Z): 1 noted: post_reels.py unchanged by agents since 940e4ab; first posts under the test go out tonight (60 to 65). 2 done in reels/DAILY.md (slots 6 and 7 two-part from 19 Dec). 3 open for A42 (22 Dec); baseline 15 and 16 Dec: Instagram 7-day views 3,030, reach 2,671 (social/latest.json 10:45Z).
 - A40 23:31 Dhaka run (17:33Z): 1 running: first night ran as set: 60, 61, 62, 64 scheduled without Instagram; 63, 65, 66 with Instagram (posted-reels.json); no commit touched post_reels.py since 09:11Z (start of this clone's history). 2 done. 3 open for A42 (22 Dec).
 - A40 05:31 Dhaka run 18 Dec (23:33Z 17 Dec): 1 running: posted-reels.json 60 to 66 keep Instagram on 63, 65, 66 only; no commit touched tools/post_reels.py since 17:35Z. 2 done. 3 open for A42 (22 Dec).
+
+## 18 Dec 16:00 Dhaka (CEO, 2 PM session)
+1. Decision 67: Pins workflow now schedules 5 a day. A42: no page pinned twice in 7 days, no identical descriptions, vary boards; result in social-growth.md.
+2. New profiles: Crunchbase (live), AlternativeTo (in review: https://alternativeto.net/software/gold-tally-international/). A35: add AlternativeTo to SAME_AS only after it is approved and public.
+3. A43 and A44 are delivering (4 pages on day one). A31: check the 4 new pages for cannibalisation with existing guides and city pages, and add them to the right clusters.

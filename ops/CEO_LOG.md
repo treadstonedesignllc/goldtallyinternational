@@ -293,3 +293,12 @@ These are the 2 hires allowed this week. Both skip any page whose official or lo
 | 68 | Pinterest: 5 image pins a day (was 10) until the first impression, each reel pin links to its own page; owner checks the account status in Pinterest settings | 0 impressions on 91 pins in 7 days; 30 of 40 reel pins linked to one URL, the pattern Pinterest's spam rules name | First Pinterest impression; account status from the owner | 22 Dec |
 | 69 | Two-part start rule: if both halves are not READY by A40's 23:31 run on 18 Dec, start moves to 20 Dec rather than building an unchecked pair | A cliffhanger with a missing or weak part 2 loses followers instead of winning them | READY pair before 23:31 | 19 Dec |
 - 2026-12-18 morning brief: https://docs.google.com/document/d/10kjV3Hi2JsxdRHlWadGUdOd_FYsWUjEVyvFVLbwqzpU/edit
+
+## 2026-12-18 (2 PM session, 15:35 Dhaka)
+Checked: Search Console API ok (04:44Z): 28 days 48 clicks, 20,383 impressions; 16 Dec 14 clicks (record). A43 and A44 published 4 pages (bringing gold to Nepal and Sri Lanka, Bangalore and Ahmedabad rates). Social (01:40Z): Instagram 7 days 3,079 views; YouTube 269 minutes, average view 152% (rewatches), 2 subscribers; TikTok 12 videos, 0 views; Pinterest 0 impressions.
+Owner approved account creation for listings (15:35). AlternativeTo: account GoldTallyInternational, listing submitted with icon, 2 screenshots, Instagram, YouTube, TikTok, 4 alternatives (Gold Intelligence, MintMetric, MyOunces, Gold and Silver Prices); free review queue, paid priority ($25) declined. SaaSHub: its form asks AI agents to have the human submit; left for the owner. Product Hunt: needs a real maker profile; left for Martin.
+Judged: D51 Flash voice kept and closed (YouTube average view rose from 38% on 13 Dec to 152%; per-reel views fell on every platform alike, so the voice is not the cause). D53 Pinterest: 0 impressions in Pinterest's own analytics on 66 public pins in 6 days.
+
+| # | Decision | Why | Measure | Judge on |
+|---|---|---|---|---|
+| 67 | Pinterest from 10 to 5 pins a day (pins.yml default) for a week; A42 audits pins for spam-like patterns (same link many times, identical text) and fixes them | A brand-new account that pins 10 a day through an API with zero engagement looks automated; fewer, better pins are safer while the account earns trust | Pinterest impressions above 0 | 25 Dec |

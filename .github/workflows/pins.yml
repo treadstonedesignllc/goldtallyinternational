@@ -37,7 +37,7 @@ jobs:
         env:
           POSTIZ_API_KEY: ${{ secrets.POSTIZ_API_KEY }}
           PIN_START: ${{ github.event.inputs.start }}
-        run: python3 tools/pins.py schedule ${{ github.event.inputs.count || '10' }}
+        run: python3 tools/pins.py schedule ${{ github.event.inputs.count || '5' }}
       - name: Record
         run: |
           [ -f ops/data/pinned.json ] || exit 0
