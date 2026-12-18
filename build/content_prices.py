@@ -290,7 +290,7 @@ CUR_PAGES += [
       "The Krugerrand, first issued in 1967, is a 22K bullion coin that contains exactly one troy ounce of fine gold and weighs about 33.93 g. It trades on its gold content plus a dealer premium; check it against the 22K row or the ounce price on this page, and see <a href='/guides/how-to-spot-fake-gold-coins/'>how to spot fake gold coins</a> before buying one second-hand.",
       "<strong>VAT.</strong> The standard VAT rate is 15%. Section 11(1)(f) of the VAT Act zero-rates gold only when it is supplied in prescribed forms, such as bars, ingots and blank coins, to the South African Reserve Bank, the South African Mint or a registered bank, and only if it has not been made into anything else. In June 2026 the Constitutional Court confirmed, in Lueven Metals v SARS, that recycled gold such as scrap jewellery does not qualify (<a href='https://www.sars.gov.za/media-release/sars-commissioner-welcomes-constitutional-court-judgement-on-zero-rating-of-gold/' rel='noopener' target='_blank'>SARS, 23 June 2026</a>). The 2026 Budget Review proposed repealing this zero rating (<a href='https://www.mondaq.com/southafrica/tax-authorities/1758230/vat-on-bullion-gold-zero-rating-to-be-repealed' rel='noopener' target='_blank'>ENS via Mondaq, March 2026</a>). Tax rules change, so confirm with SARS or a registered tax practitioner."],
      [("How much gold is in a Krugerrand?", "One troy ounce (31.1035 g) of fine gold, in a 22K alloy coin weighing about 33.93 g. Its gold value is the ounce price on this page.")]),
-    ("try", "TRY", "Turkish lira", "Gold Rate Today in Turkey: Gram Altın and Çeyrek in Lira", "Gold rate today in Turkey (Türkiye): gram altın and çeyrek in lira",
+    ("try", "TRY", "Turkish lira", "Turkish Gold Prices Today: Gram Altın, Çeyrek, 22 Ayar (TRY)", "Gold rate today in Turkey (Türkiye): gram altın and çeyrek in lira",
      "Gram gold (gram altın), 22 ayar and çeyrek prices in Turkish lira, with history.",
      ["In Türkiye gold is priced per gram in lira. People buy it as gram altın, small 24 ayar bars sold by weight, as 22 ayar Cumhuriyet coins such as the çeyrek, and as 22 ayar bracelets (bilezik) and other jewellery priced at the day's 22 ayar gram rate plus a workmanship charge (işçilik). 14 ayar is common for everyday jewellery.",
       "There is no single official retail rate. The gram price follows the world price per troy ounce in US dollars and the dollar to lira rate: ounce price × USD/TRY ÷ 31.1035 gives the lira price of one gram of pure gold, as price sites such as <a href='https://altin.doviz.com/kapalicarsi/gram-altin/bilgi' rel='noopener' target='_blank'>Döviz.com</a> explain. The wholesale reference is the Precious Metals Market of <a href='https://borsaistanbul.com/piyasalar/kiymetli-madenler-ve-kiymetli-taslar-piyasasi' rel='noopener' target='_blank'>Borsa Istanbul</a>, where authorised members trade gold, silver, platinum and palladium on weekdays. Jewellers in the Kapalıçarşı (Grand Bazaar) and elsewhere then post their own buying and selling prices for gram altın, each coin and 22 ayar gold, and these move through the day.",
@@ -1331,6 +1331,12 @@ def seo_desc(slug, code, plural, h1):
         day = f'{REF["updated"].day} {REF["updated"].strftime("%b")}'
         return (f"{day}: 21K gold {m(ref_karat_g(21))} a gram, 24K {m(ref_karat_g(24))}, gold pound (8 g of 21K) {m(ref_karat_g(21) * 8)}. "
                 "Live price in Egyptian pounds, with masna'eya and VAT rules.")
+    if slug == "try" and ref_has("TRY"):
+        # Dated gram altın, 22 ayar and çeyrek first in the snippet (A41, 18 Dec, queue row 28; "turkish gold prices" 7 at 14.4, "1 lira gold price" 4 at 9.5, "current gram gold price try" 2 at 7.0); refreshed at every build
+        m = lambda v: money_ref(v, "TRY", 0)
+        day = f'{REF["updated"].day} {REF["updated"].strftime("%b")}'
+        return (f"{day}: gram altın (24 ayar) {m(ref_karat_g(24))} a gram, 22 ayar {m(ref_karat_g(22))}, gold in a çeyrek {m(ref_karat_g(24) * 1.754 * 22 / 24)}. "
+                "Live Turkish gold prices in lira, with coin weights and VAT.")
     if slug in NAT_DESC:
         return NAT_DESC[slug]
     u = UNITS.get(slug, "gram and ounce")
@@ -1457,8 +1463,10 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
         d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
         m = lambda v: money_ref(v, "TRY")
         cq = 1.754 * 22 / 24
-        lede = (f"<strong>Gold rate today in Turkey: at the last reported price ({d}), gram altın (24 ayar) was {m(ref_karat_g(24))} per gram "
-                f"and 22 ayar {m(ref_karat_g(22))} per gram, so the gold in a çeyrek ziynet ({cq:.3f} g pure) was worth about {m(ref_karat_g(24) * cq)}.</strong> "
+        ct = 7.016 * 22 / 24
+        lede = (f"<strong>Turkish gold prices today: at the last reported price ({d}), gram altın (24 ayar) was {m(ref_karat_g(24))} per gram "
+                f"and 22 ayar {m(ref_karat_g(22))} per gram, so the gold in a çeyrek ziynet ({cq:.3f} g pure) was worth about {m(ref_karat_g(24) * cq)} "
+                f"and in a tam (1 lira, Ata) ziynet ({ct:.3f} g pure) about {m(ref_karat_g(24) * ct)}.</strong> "
                 "These are gold values before the jeweller's margin and işçilik. The board below updates live with the time of each price; "
                 "Kapalıçarşı shops post their own buying and selling prices, so compare any quote with these figures. "
                 "The <a href='#try-coin-table'>coin table</a> gives every Cumhuriyet coin, and the <a href='/gold-price/22k/'>22K gold price</a> page shows 22 ayar in other currencies.")
@@ -1466,6 +1474,10 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
                  f"At the last reported price ({d}), the gold value was {m(ref_karat_g(24))} per gram of 24 ayar (gram altın), {m(ref_karat_g(22))} of 22 ayar, "
                  f"{m(ref_karat_g(18))} of 18 ayar and {m(ref_karat_g(14))} of 14 ayar. These are spot-based figures. Jewellers sell above them and buy back below them. "
                  "The board on this page shows the live figure."),
+                ("What is a 1 lira (tam) gold coin worth today?",
+                 f"The tam or birlik Cumhuriyet coin, also called the 1 lira or Ata coin, is 22 ayar. Darphane gives the ziynet version a weight of 7.016 g, which holds {ct:.3f} g of pure gold, "
+                 f"worth about {m(ref_karat_g(24) * ct)} at the last reported price ({d}). The heavier sikke version weighs 7.216 g ({7.216 * 22 / 24:.3f} g pure), about {m(ref_karat_g(24) * 7.216 * 22 / 24)}. "
+                 "Jewellers sell coins above their gold value and buy them back below it, so compare a quote with these figures; the <a href='#try-coin-table'>coin table</a> lists every Cumhuriyet coin."),
                 ("Why is the gold price on TV lower than at the jeweller in Turkey?",
                  "News channels show the price of pure gold without işçilik, while a jeweller's price includes workmanship and its margin, and each region sets its own board. "
                  "In March 2026 the chair of the Istanbul Jewellers Chamber said the per gram gap between the screen price and the bazaar price can reach 300 to 400 lira."),
