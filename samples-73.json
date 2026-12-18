@@ -1,0 +1,30 @@
+{
+  "id": "sample-73",
+  "series": "tally",
+  "title": "Doctors once injected gold for arthritis",
+  "caption": "For decades, doctors treated rheumatoid arthritis with gold. In the late 1920s the French doctor Jacques Forestier found that gold compounds could ease joint pain; at the time many doctors thought the disease was linked to tuberculosis, which was treated with metals including gold. Gold salts were injected into the muscle, often weekly, and later came as a pill. The therapy was widely used until the 1990s, when less toxic drugs took over. It could be toxic, and after years of large doses some patients' skin turned blue-grey. The main injectable gold medicines were discontinued in 2019. This is history, not medical advice. Follow for a new gold story every day.",
+  "hashtags": [
+    "#gold",
+    "#history",
+    "#medicalhistory",
+    "#science",
+    "#didyouknow",
+    "#goldfacts"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-gold-medicine",
+  "slot_utc": null,
+  "sources": [
+    "Healthline, Treating Rheumatoid Arthritis with Gold: What You Need to Know, 26 May 2023, medically reviewed by Nancy Carteron, M.D. (opened by the builder 2026-12-18): 'In 1929, French internist Jacques Forestier discovered that gold compounds could ease joint pain for people dealing with RA.'; gold salts 'are either injected into the muscle or taken as an oral tablet'; 'This therapy was widely used until the 1990s when more effective, less toxic medications like methotrexate became the treatment of choice.'; 'Injectable gold therapy, aurothiomalate (Myochrysine) and aurothioglucose (Solganal), was discontinued in 2019 due to a shortage of an active ingredient.'; 'a blue or gray discoloration of the skin'. https://www.healthline.com/health/rheumatoid-arthritis/gold-therapy-for-rheumatoid-arthritis",
+    "Healio Rheumatology, The Not So Golden Age of Rheumatology Therapy, Amanda Alexander, 13 Dec 2019 (opened 2026-12-18): 'In the 1920s and 1930s, RA was considered a manifestation of tuberculosis affecting the joints'; 'Before we had drugs to treat TB, like antibiotics, doctors used arsenic, silver and gold.'; Forestier 'had begun treating RA patients with gold salts in 1928'; 'shots administered weekly'; 'In 1985, gold was developed into a pill form'; 'despite the often toxic results'; 'patients who had received large [doses of] gold over a number of years would begin to develop a bluish discoloration to their skin'. https://www.healio.com/news/rheumatology/20191212/the-not-so-golden-age-of-rheumatology-treatment",
+    "UK MHRA-agreed letter from Sanofi, 10 June 2019 (opened 2026-12-18): 'Myocrisin (Sodium aurothiomalate) injection: Permanent discontinuation, end of supply in 2019', due to 'a shortage of Active Pharmaceutical Ingredient (API) and not due to any safety issue'. https://assets.publishing.service.gov.uk/media/5d2dbde940f0b64a81926b3e/Myocrisin-DHPC-upload.pdf",
+    "Wikipedia, Jacques Forestier (opened 2026-12-18): French rheumatologist known for introducing gold salts as a remedy for rheumatoid arthritis. https://en.wikipedia.org/wiki/Jacques_Forestier",
+    "Note: Healthline gives 1929 and Healio says treatment began in 1928, so the voice says 'the 1920s' and no year for Forestier. History only: no doses, no advice, no claim of a cure."
+  ],
+  "sfx_events": 41,
+  "video": "samples-73.mp4",
+  "cover": "samples-73-cover.jpg",
+  "duration": 49.68,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
