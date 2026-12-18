@@ -342,7 +342,7 @@ guide("22k-vs-24k-gold", "22K vs 24K Gold: Difference in Price per Gram and Puri
     "Dated 22K and 24K rates per gram in India and Dubai, before making charges and tax")}
 <p>The India Bullion and Jewellers Association (IBJA) rate for 916 gold was exactly 91.6% of its 999 rate, so the Indian benchmark follows the gold content. In Dubai the 22K rate was 92.6% of the 24K rate. At the 24K rate, the gold in a gram of 22K was worth AED 406.08 (443.00 × 22 ÷ 24), so the posted 22K rate was about AED 3.92 a gram above its gold content. The 21K and 18K rates that day sat above their gold content too: AED 393.25 against AED 387.63, and AED 337.00 against AED 332.25. These are dated records, not today's prices; for a current figure see the <a href="/gold-price/aed/">gold price in the UAE</a> and the <a href="/gold-price/inr/">gold price in India</a>. To check any shop's 22K rate, multiply its 24K rate by 0.9167 with the <a href="/tools/karat-purity-converter/">karat and purity converter</a>.</p>
 <h2>Is 24K gold always 999?</h2>
-<p>No. "24K" is used for several fineness marks, and the difference is small but real. The London Bullion Market Association (LBMA) sets the minimum fineness of a Good Delivery gold bar, the large bar traded between banks, at 995.0 parts per thousand, with 350 to 430 fine troy ounces of gold in each bar (about 10.9 to 13.4 kg). The Bureau of Indian Standards hallmarks gold under IS 1417:2016 in the grades 14K585, 18K750, 20K833, 22K916, 23K958 and 24KS995. Retail bars and coins are often stamped 999 or 999.9.</p>
+<p>No. "24K" is used for several fineness marks, and the difference is small but real. The London Bullion Market Association (LBMA) sets the minimum fineness of a Good Delivery gold bar, the large bar traded between banks, at 995.0 parts per thousand, with 350 to 430 fine troy ounces of gold in each bar (about 10.9 to 13.4 kg). The Bureau of Indian Standards hallmarks gold under IS 1417:2016 in the grades 9K375, 14K585, 18K750, 20K833, 22K916, 23K958 and 24KS995; 9K was added in July 2025. Retail bars and coins are often stamped 999 or 999.9.</p>
 {tbl(["Mark", "Gold per 1,000 parts", "Where you see it"], [
     ["995", "995.0", "LBMA Good Delivery minimum for large bars; the BIS 24KS grade"],
     ["999", "999.0", "Many retail bars and coins; the IBJA 999 rate in India"],
@@ -379,8 +379,10 @@ guide("22k-vs-24k-gold", "22K vs 24K Gold: Difference in Price per Gram and Puri
                ("Bureau of Indian Standards: hallmarking FAQ (IS 1417 grades 22K916 and 24K, HUID)", "https://www.bis.gov.in/hallmarking-overview/hallmarking-faqs/hallmarking-faq"),
                ("LBMA: Good Delivery Rules, technical specifications for gold bars (minimum fineness 995.0)", "https://www.lbma.org.uk/publications/good-delivery-rules/technical-specifications"),
                ("Goodreturns: IBJA rates for 999, 995, 916, 750 and 585 gold (11 December 2026)", "https://www.goodreturns.in/gold/massive-rs-39-800-drop-in-24k-gold-check-todays-gold-rates-at-ibja-joyalukkas-malabar-and-kalyan-1553061.html"),
-               ("Angel One: Dubai gold rate, 24K at AED 443.00 a gram (15 December 2026)", "https://www.angelone.in/news/commodities/dubai-gold-rate-today-24-carat-gold-hold-steady-at-aed-443-00-per-gram-on-december-15-2026")],
-      updated="2026-12-19")
+               ("Angel One: Dubai gold rate, 24K at AED 443.00 a gram (15 December 2026)", "https://www.angelone.in/news/commodities/dubai-gold-rate-today-24-carat-gold-hold-steady-at-aed-443-00-per-gram-on-december-15-2026"),
+               ("Business Standard: 9 carat gold gets BIS hallmarking approval (21 July 2025)", "https://www.business-standard.com/india-news/9-carat-gold-gets-bis-hallmarking-approval-affordable-jewellery-125072100728_1.html")],
+      updated="2026-12-19",
+      corrections=[("2026-12-19", "The list of BIS gold hallmark grades left out 9K375, which BIS added in July 2025. It now names all seven grades.")])
 
 # 3 ---------------------------------------------------------------
 def _hallmark_value():
