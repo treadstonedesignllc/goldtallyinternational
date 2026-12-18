@@ -62,9 +62,12 @@ BAD = {"woman", "women", "girl", "man", "men", "person", "people", "model", "fac
        "vienna", "ancient", "chinese", "yuanbao", "sycee", "leather",
        # A14 review 10 (17 Dec): flower still lifes, portrait ducats, chocolate euro coins in a milk can
        "rose", "roses", "petals", "blossoms", "flower", "flowers", "ducat", "ducats", "franz", "joseph", "can", "milk",
-       "chocolate", "pot", "leprechaun", "darling"}
+       "chocolate", "pot", "leprechaun", "darling",
+       # A14 review 11 (18 Dec): chimney sweep good-luck figures, currency coin stacks, dealer-branded bars
+       "chimney", "sweep", "luck", "lucky", "clover", "congratulations", "years", "currency", "platinum"}
 # Photographers whose gold bars all carry one company's logo and slogan.
-BAD_USERS = {"global_intergold", "hamiltonleen", "motionstock"}  # motionstock: 3D cash renders with currency signs
+BAD_USERS = {"global_intergold", "hamiltonleen", "motionstock",  # motionstock: 3D cash renders with currency signs
+             "zlaťáky"}  # Czech dealer: bars with refiner logos (Heraeus) next to platinum bars
 # A gold photo must also show a gold object, not just a golden colour.
 OBJECTS = {"jewelry", "jewellery", "ring", "rings", "necklace", "bracelet", "bracelets", "coin", "coins", "bar", "bars",
            "bullion", "bangle", "bangles", "chain", "earring", "earrings", "nugget", "ingot", "pendant", "wedding rings",

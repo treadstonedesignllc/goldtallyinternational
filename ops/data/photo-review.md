@@ -100,3 +100,14 @@ Rejected 4. tools/pexels_images.py now also blocks rose, roses, petals, blossoms
 | how-to-clean-gold-coins-and-bars | Pixabay 866793 | Austrian ducat with Franz Joseph's face | gold coins closeup -> gold bullion coins |
 | how-to-sell-gold-coins | Pixabay 3324675 | chocolate euro coins in a milk can, a prop and euro design | gold coins pile -> gold coins stack |
 Today's 11:17 Dhaka run (17 Dec) not yet committed at review time; review it next run.
+
+## Review 11, 2026-12-18T05:20Z
+New since review 10: 4 photos (workflow 05d130ce, 17 Dec 05:55Z). Contact sheet of all 4 viewed. Today's 11:17 Dhaka run (18 Dec) not yet committed at review time; review it next run.
+Kept 1: how-jewellery-prices-are-calculated (gold charm necklace on a plain background, no person, no maker mark).
+Rejected 3. tools/pexels_images.py now also blocks chimney, sweep, luck, lucky, clover, congratulations, years, currency, platinum, and the photographer Zlaťáky (dealer bars with refiner logos). Two guides now ask for renders, which carry no maker marks.
+
+| Guide | Photo | Why | Query old -> new |
+|---|---|---|---|
+| how-to-buy-gold-in-japan | Pixabay 6355963 | Heraeus branded Swiss bars with platinum bars, a brand and the wrong country | gold bullion bars -> gold bars render |
+| how-to-clean-gold-coins-and-bars | Pixabay 4730595 | chocolate chimney sweep figures with faces, a prop | gold bullion coins -> gold bullion render |
+| how-to-sell-gold-coins | Pixabay 605077 | stacks of brass currency coins, not gold coins | gold coins stack -> gold coins scale |

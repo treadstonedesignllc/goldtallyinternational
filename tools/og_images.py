@@ -93,6 +93,9 @@ def describe(p, guides):
             return NEWS[parts[1]], f'{g["minutes"]} min read · {human(g["date"])}', art.art_price(), "cream"
         if g and "price-history" in parts[1]:
             return "Guide · Price history", f'{g["minutes"]} min read · {human(g["date"])}', art.art_price(), "cream"
+        if g and ("bringing-gold-to" in parts[1] or ("customs" in parts[1] and "dubai" not in parts[1])):  # travel guides are not "Dubai gold" (A14, 18 Dec)
+            kick = ("How-to guide" if g["cat"] == "howto" else "Guide") + " · Travel and customs"
+            return kick, f'{g["minutes"]} min read · {human(g["date"])}', art.art_guide(g["kind"]), "ink big"
         if g:
             kick = ("How-to guide" if g["cat"] == "howto" else "Guide") + " · " + GUIDE_KIND.get(g["kind"], "Gold")
             return kick, f'{g["minutes"]} min read · {human(g["date"])}', art.art_guide(g["kind"]), "ink big"
