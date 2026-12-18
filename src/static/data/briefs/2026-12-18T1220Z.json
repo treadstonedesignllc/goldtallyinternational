@@ -1,0 +1,363 @@
+{
+  "updated": "2026-12-18T12:20:00Z",
+  "price_note": "Spot gold was $3,652.12 an ounce at 11:00 GMT on Friday 18 December, down 1.04% from the previous close of $3,690.54, USA Today reported, and Reuters said gold was headed for a second weekly fall.",
+  "fundamental": {
+    "score": -0.44,
+    "confidence": "Medium"
+  },
+  "headline": "Gold falls 1% to $3,652 on Friday as Fed rise odds hold at 85% and oil heads for a weekly gain",
+  "summary": "Spot gold was $3,652.12 an ounce at 11:00 GMT on Friday 18 December, down 1.04% on the day, USA Today reported, and Reuters said gold was headed for a second weekly fall. Traders put the odds of a Fed rate rise in January at 85%, the 10-year Treasury yield reached a five-day high near 4.98% and the dollar was firm against all G10 currencies on the week, which weigh on gold. Iran's record wave of attacks on at least eight tankers put Brent on track for a 5.5% weekly rise, and Swiss gold exports rose 16% in November with shipments to India at a 13-month high, which support demand. Bearish weight is 5 and bullish weight 3 out of 9, a reading of -0.44 with medium confidence, up from -0.6 in the previous brief as the November Swiss export figures add a sign of steady physical demand.",
+  "factors": [
+    {
+      "name": "US interest rates",
+      "direction": "bearish",
+      "weight": 3,
+      "detail": "Traders see an 85% chance of a Fed rate rise in January, according to CME's FedWatch Tool, Reuters reported on 18 December. Cleveland Fed President Beth Hammack said on Thursday that she expects further rises, and New York Fed President John Williams said on Tuesday that bringing inflation to target would take longer than he had expected. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
+      "source": {
+        "title": "Reuters via BusinessDay: Gold set for second weekly fall as Fed rate concerns loom",
+        "url": "https://www.businessday.co.za/markets/2026-12-18-gold-set-for-second-weekly-fall-as-fed-rate-concerns-loom/"
+      }
+    },
+    {
+      "name": "US Treasury yields and the dollar",
+      "direction": "bearish",
+      "weight": 2,
+      "detail": "The 10-year US Treasury yield reached a five-day high near 4.98% after 10-year yields rose 6 to 9 basis points in Europe and North America on Thursday, and the dollar was firm against all G10 currencies on the week, FXStreet reported on 18 December. Higher yields and a strong dollar usually weigh on gold.",
+      "source": {
+        "title": "FXStreet: BoJ hikes and Yen yawns",
+        "url": "https://www.fxstreet.com/analysis/boj-hikes-and-yen-yawns-202612181159"
+      }
+    },
+    {
+      "name": "Rate decisions abroad",
+      "direction": "neutral",
+      "weight": 1,
+      "detail": "The Bank of Japan raised its rate by a quarter point to 1.50% and Governor Kazuo Ueda said the adjustment is not over; markets put the odds of another Japanese rise in March near 65%, and the odds of a European Central Bank rise in the first quarter of 2027 rose to 100% on Thursday, FXStreet reported. The dollar traded near 161.55 yen in Europe. Rate rises abroad add to the global cost of holding gold, while a firmer yen or euro can soften the dollar.",
+      "source": {
+        "title": "FXStreet: BoJ hikes and Yen yawns",
+        "url": "https://www.fxstreet.com/analysis/boj-hikes-and-yen-yawns-202612181159"
+      }
+    },
+    {
+      "name": "Iran, the Strait of Hormuz and oil",
+      "direction": "bullish",
+      "weight": 2,
+      "detail": "Iran hit at least eight oil tankers across the Middle East in 24 hours on Thursday, the most in a single day since the war began at the end of February, and attacks have spread to ship-to-ship transfer hubs, The National reported. Brent was at $89.08 a barrel on Friday, on track for a 5.5% weekly rise. The risk of wider fighting and higher energy prices usually supports demand for safe assets.",
+      "source": {
+        "title": "The National: Oil prices on pace for 5 per cent weekly gain as Iran escalates Hormuz attacks",
+        "url": "https://www.thenationalnews.com/business/energy/2026/12/18/oil-prices-on-pace-for-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/"
+      }
+    },
+    {
+      "name": "Physical demand",
+      "direction": "bullish",
+      "weight": 1,
+      "detail": "Swiss gold exports rose 16% from October to 125.8 tonnes in November, with shipments to India at a 13-month high, Reuters reported on 18 December. Strong flows to large consumer markets point to steady physical demand.",
+      "source": {
+        "title": "Reuters via BusinessDay: Gold set for second weekly fall as Fed rate concerns loom",
+        "url": "https://www.businessday.co.za/markets/2026-12-18-gold-set-for-second-weekly-fall-as-fed-rate-concerns-loom/"
+      }
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-18",
+      "title": "Gold falls 1.04% to $3,652.12 an ounce by 11:00 GMT on Friday from a previous close of $3,690.54",
+      "source": "USA Today",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-18-110926001.html",
+      "impact": "bearish",
+      "why": "The fall leaves gold 2.10% below its level a week earlier, as expectations of higher US rates weigh on prices."
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Bank of Japan raises its rate to 1.50% and Governor Ueda says the adjustment is not over",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/analysis/boj-hikes-and-yen-yawns-202612181159",
+      "impact": "neutral",
+      "why": "Higher rates abroad add to the global cost of holding gold, while a firmer yen can soften the dollar."
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Brent is on track for a 5.5% weekly rise after Iran hits at least eight tankers in a day",
+      "source": "The National",
+      "url": "https://www.thenationalnews.com/business/energy/2026/12/18/oil-prices-on-pace-for-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/",
+      "impact": "bullish",
+      "why": "Attacks on shipping and higher energy prices usually raise demand for safe assets."
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Traders see an 85% chance of a January Fed rate rise as gold heads for a second weekly fall",
+      "source": "Reuters",
+      "url": "https://www.businessday.co.za/markets/2026-12-18-gold-set-for-second-weekly-fall-as-fed-rate-concerns-loom/",
+      "impact": "bearish",
+      "why": "Expectations of higher US rates raise the cost of holding gold, which pays no interest."
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Swiss gold exports rise 16% to 125.8 tonnes in November, with shipments to India at a 13-month high",
+      "source": "Reuters",
+      "url": "https://www.businessday.co.za/markets/2026-12-18-gold-set-for-second-weekly-fall-as-fed-rate-concerns-loom/",
+      "impact": "bullish",
+      "why": "Large flows to consumer markets point to steady physical demand."
+    },
+    {
+      "date": "2026-12-18",
+      "title": "US 10-year Treasury yield reaches a five-day high near 4.98%",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/analysis/boj-hikes-and-yen-yawns-202612181159",
+      "impact": "bearish",
+      "why": "Higher yields make interest-paying assets more attractive than gold."
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Cleveland Fed President Beth Hammack says she expects further rate rises",
+      "source": "Reuters",
+      "url": "https://www.businessday.co.za/markets/2026-12-18-gold-set-for-second-weekly-fall-as-fed-rate-concerns-loom/",
+      "impact": "bearish",
+      "why": "Comments from Fed officials shape the odds of further rate rises, which weigh on gold."
+    },
+    {
+      "date": "2026-12-15",
+      "title": "New York Fed President John Williams says bringing inflation to target will take longer than he expected",
+      "source": "Reuters",
+      "url": "https://www.businessday.co.za/markets/2026-12-18-gold-set-for-second-weekly-fall-as-fed-rate-concerns-loom/",
+      "impact": "bearish",
+      "why": "A slower fall in inflation supports the case for further Fed rate rises."
+    }
+  ],
+  "calendar": [
+    {
+      "when": "2026-12-18T16:00:00Z",
+      "event": "Fed Vice Chair for Supervision Michelle W. Bowman, panel discussion at the Policy Roundtable, Little Rock",
+      "country": "US",
+      "why": "Comments from Fed officials shape the odds of further rate rises.",
+      "source": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    },
+    {
+      "when": "2026-12-23T13:30:00Z",
+      "event": "US Personal Income and Outlays for November, including the PCE price index",
+      "country": "US",
+      "why": "The PCE index is the Fed's preferred inflation measure and shapes the odds of further rate rises.",
+      "source": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "when": "2026-12-23T13:30:00Z",
+      "event": "US GDP third estimate for the third quarter of 2026",
+      "country": "US",
+      "why": "Growth figures affect expectations for Fed policy and the dollar.",
+      "source": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "when": "2026-12-30T19:00:00Z",
+      "event": "Minutes of the Fed meeting of 8 and 9 December",
+      "country": "US",
+      "why": "The minutes show how many officials favour further rate rises, which affect the cost of holding gold.",
+      "source": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    }
+  ],
+  "watch": [
+    "Gold near $3,650 after a 1% fall on Friday and a second weekly fall.",
+    "Market odds of about 85% for a Fed rate rise in January and the 10-year Treasury yield near 4.98%.",
+    "The November PCE price index and third-quarter GDP on 23 December, and the Fed minutes on 30 December.",
+    "Attacks on tankers in and around the Strait of Hormuz and Brent near $89 a barrel.",
+    "US federal offices close on 24 December, and trading may be thin over the holidays."
+  ],
+  "history": [
+    {
+      "updated": "2026-12-06T14:30:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-06T18:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-07T00:20:00Z",
+      "fundamental": 0.17
+    },
+    {
+      "updated": "2026-12-07T06:20:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-07T12:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-07T18:22:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T00:21:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T06:35:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T12:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T18:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-09T00:23:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-09T06:21:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-09T12:21:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-09T18:20:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-10T00:25:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-10T06:22:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-10T12:21:00Z",
+      "fundamental": -0.5
+    },
+    {
+      "updated": "2026-12-10T18:21:00Z",
+      "fundamental": -0.57
+    },
+    {
+      "updated": "2026-12-11T00:21:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-11T06:21:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-11T12:20:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-11T18:23:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-12T00:20:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-12T06:22:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-12T12:20:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-12T18:22:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-13T00:16:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-13T06:15:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-13T12:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-13T18:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T00:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T06:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T12:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T18:16:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T00:14:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T12:13:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T12:21:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T18:21:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-16T00:22:00Z",
+      "fundamental": -0.33
+    },
+    {
+      "updated": "2026-12-16T06:20:00Z",
+      "fundamental": -0.33
+    },
+    {
+      "updated": "2026-12-16T12:20:00Z",
+      "fundamental": -0.33
+    },
+    {
+      "updated": "2026-12-16T18:21:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-17T00:21:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-17T06:24:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-17T12:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-17T18:22:00Z",
+      "fundamental": -0.67
+    },
+    {
+      "updated": "2026-12-18T00:17:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-18T06:20:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-18T12:20:00Z",
+      "fundamental": -0.44
+    }
+  ]
+}
