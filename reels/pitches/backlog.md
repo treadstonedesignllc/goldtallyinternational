@@ -70,7 +70,7 @@ Added 2026-12-18 by A13: pitches 91 to 100, every source opened that day (web fe
 - Visuals: a skyline with two towers flashing gold on "Toronto"; a window pane zooming in to a glowing film one layer thin on "in their windows"; sun rays bouncing off the glass on "heat".
 - Note: the 50years.gold.org page needs JavaScript and was not read: do not cite it. The insulation reason has one source (Canada Cool): say "to help keep out the heat". Do not state the gold's value. Keep apart from 17.json and 51.json (gold on spacecraft).
 
-### 96. A fungus that wears gold (added 2026-12-18)
+### 96. A fungus that wears gold (added 2026-12-18) USED 2026-12-18 slot 3 (69.json)
 - Format: nature and science (Australia), channel YT.
 - Hook: In Australia, scientists found a fungus that coats itself in gold.
 - Learns: Near Boddington in Western Australia, CSIRO scientists found the fungus Fusarium oxysporum dissolving tiny particles of gold from the soil, oxidising them and then solidifying the gold as nanoparticles on its own strands. The study was published in Nature Communications in 2019, led by Dr Tsing Bohu.
