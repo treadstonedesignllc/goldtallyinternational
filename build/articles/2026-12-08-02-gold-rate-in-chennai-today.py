@@ -33,7 +33,7 @@ def _ch_faq_rate():
     extra = ""
     if e and "22" in g:
         extra = f" The IBJA national benchmark on {when} was ₹{_ch_inr(g['22'])} per gram for 22K, or ₹{_ch_inr(g['22'] * 8)} per sovereign, before GST and making charges."
-    return ("Chennai uses the rate announced twice a day by The Jewellers and Diamond Traders' Association, Madras. On 7 December 2026, 22K gold was ₹11,995 per gram, or ₹95,960 per sovereign, before making charges and GST."
+    return ("Chennai uses the rate announced twice a day by The Jewellers and Diamond Traders' Association, Madras. On 18 December 2026, DT Next reported 22K gold at ₹11,675 per gram, or ₹93,400 per sovereign, before making charges and GST."
             + extra + " Check the live card on this page for a current figure.")
 
 
@@ -58,7 +58,7 @@ guide("gold-rate-in-chennai-today", "Gold rate in Chennai today: per sovereign a
 <h2>Recent gold rates in Chennai</h2>
 <p>The table shows the closing Chennai rate for each day from 1 to 7 December 2026, as listed by LiveChennai and matched against DT Next's daily reports. The sovereign column is the gram rate multiplied by 8. Silver is per gram.</p>
 {tbl(["Date", "22K per gram", "22K per sovereign (8 g)", "24K per gram", "Silver per gram"], _ch_rows, "Chennai gold and silver rates, 1 to 7 December 2026")}
-<p>These are a dated record, not today's rate. The latest dated Chennai report we have checked is from 10 December 2026, when <a href="https://www.dtnext.in/news/chennai/chennai-gold-price-rises-by-rs-120-on-december-10-2026-check-todays-gold-silver-rate" rel="noopener" target="_blank">DT Next reported</a> 22K gold at ₹12,025 per gram, or ₹96,200 per sovereign, up ₹15 per gram, and silver at ₹175 per gram. On 5 December 2026 DT Next reported that the 22K rate rose ₹3,560 per sovereign in one day. For a live figure converted from the world price, use the card above, our <a href="/gold-price/inr/">gold price in India</a> page or the <a href="/gold-price/22k/">22K gold price</a> page.</p>
+<p>These are a dated record, not today's rate. The latest dated Chennai report we have checked is from 18 December 2026, when <a href="https://www.dtnext.in/news/chennai/chennai-gold-price-fall-by-rs-200-per-sovereign-on-december-18-2026-check-todays-gold-silver-rate" rel="noopener" target="_blank">DT Next reported</a> 22K gold at ₹11,675 per gram, or ₹93,400 per sovereign, down ₹25 per gram (₹200 per sovereign) from ₹11,700 on 17 December, and silver at ₹165 per gram. On 10 December 2026 <a href="https://www.dtnext.in/news/chennai/chennai-gold-price-rises-by-rs-120-on-december-10-2026-check-todays-gold-silver-rate" rel="noopener" target="_blank">DT Next reported</a> ₹12,025 per gram, or ₹96,200 per sovereign. On 5 December 2026 DT Next reported that the 22K rate rose ₹3,560 per sovereign in one day. For a live figure converted from the world price, use the card above, our <a href="/gold-price/inr/">gold price in India</a> page or the <a href="/gold-price/22k/">22K gold price</a> page.</p>
 
 <h2>Who sets the Chennai gold rate</h2>
 <p>Chennai jewellers quote the rate announced by The Jewellers and Diamond Traders' Association, Madras. The association's website says it announces gold and silver rates twice a day, at 9:30 am and 3:30 pm Indian time. DT Next's daily reports show how much the afternoon rate can move.</p>
