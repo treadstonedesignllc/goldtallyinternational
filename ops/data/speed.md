@@ -295,3 +295,30 @@ Notes:
 - First paint about 260 ms earlier on every non-template page on the throttled phone profile; CLS unchanged (0 to 0.016); no-flash and font fallback rules stay in the base.
 - Requests are the comparable count (blocked feed calls and favicons not counted by speed.py).
 - Live at the next noon deploy. Live: CEO confirms.
+
+## 2026-12-19T04:20Z (build of 230 pages, main at 25bb026; throttled phone profile, median of 3)
+
+| Page | FCP ms | LCP ms | CLS | Requests | KB gzip | LCP element |
+|---|---|---|---|---|---|---|
+| / | 656 | 772 | 0.013 | 8 | 86 | p.h2-today-n |
+| /my-gold/ | 524 | 548 | 0.001 | 9 | 98 | p.lede |
+| /gold-market-signal/ | 604 | 616 | 0.018 | 8 | 83 | p.sx-lede |
+| /gold-price/ | 472 | 476 | 0 | 7 | 70 | p.lede |
+| /gold-price/usd/ | 500 | 500 | 0 | 7 | 75 | p.lede |
+| /gold-price/inr/ | 488 | 496 | 0 | 7 | 71 | p.lede |
+| /gold-price/bdt/ | 480 | 516 | 0 | 7 | 71 | p.lede |
+| /gold-price/22k/ | 456 | 496 | 0 | 7 | 70 | p.lede |
+| /guides/ | 532 | 532 | 0 | 7 | 75 | p.lede |
+| /guides/gold-facts-and-figures/ | 476 | 1076 | 0 | 8 | 104 | img |
+| /guides/how-to-store-gold-safely/ (rewritten 18 Dec) | 488 | 920 | 0 | 8 | 90 | img |
+| /guides/vori-to-gram/ (new 18 Dec) | 456 | 508 | 0.001 | 7 | 68 | p |
+| /guides/check-bis-hallmark-huid/ | 480 | 756 | 0 | 8 | 75 | img |
+| /tools/ | 460 | 464 | 0 | 7 | 64 | p.lede |
+| /gold-market-report/ | 464 | 464 | 0 | 7 | 64 | p.lede |
+| /silver-price/ | 452 | 492 | 0.001 | 7 | 68 | p.lede |
+
+Notes:
+- All 16 pages within budget (LCP under 2.5 s, CLS under 0.1), no render-blocking files. No regression against 17 Dec (CSS split numbers hold: USD 492 to 500 ms LCP, home 708 to 772 ms, within run-to-run spread); no code change this run.
+- The sticky karat column (A22, 51 price pages) adds no layout shift: CLS 0 on all price pages measured.
+- Images (A14): 114 photos and 114 800 px copies, none of the copies over 100 KB (largest 100 KB, how-to-buy-gold-in-the-usa, at the limit). 3 of the 1200 px originals over 100 KB (largest 152 KB), loaded only by 2x desktops. Largest /og/ preview 49 KB.
+- Live: CEO confirms.
