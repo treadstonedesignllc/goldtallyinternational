@@ -1,13 +1,9 @@
 {
- "updated": "2026-12-17T19:02:20Z",
+ "updated": "2026-12-18T01:19:23Z",
  "source": "xaus.com",
  "source_url": "https://xaus.com/api/v1/history",
  "unit": "USD per troy ounce, daily close",
  "points": [
-  {
-   "d": "2026-10-15",
-   "c": 4170.1
-  },
   {
    "d": "2026-10-16",
    "c": 4181.1
@@ -183,6 +179,10 @@
   {
    "d": "2026-12-16",
    "c": 3658.54
+  },
+  {
+   "d": "2026-12-17",
+   "c": 3695.24
   }
  ]
 }
