@@ -149,7 +149,7 @@ CUR_PAGES = [
       ("How do I convert the tola rate to a price per gram?", "Divide the tola rate by 11.6638. For the 10 gram rate, divide the tola rate by 1.16638."),
       ("How is the 22K rate worked out from the 24K tola rate?", "Multiply the 24K rate by 0.9167. For 21K multiply by 0.875, and for 18K by 0.75."),
       ("Why is the local tola rate different from Gold Tally International's figure?", "Gold Tally International converts the international spot price. Local rates add dealer premiums and reflect the exchange rate in the local market.")]),
-    ("bdt", "BDT", "Bangladeshi taka", "Gold Price in Bangladesh Today: BAJUS 22K Rate per Vori", "Gold price in Bangladesh today: BAJUS rate per vori and gram",
+    ("bdt", "BDT", "Bangladeshi taka", "Gold Price in Bangladesh Today: 22 Carat BAJUS Rate Per Vori", "Gold price in Bangladesh today: BAJUS rate per vori and gram",
      "The BAJUS gold rate per vori and per gram for 22K, 21K, 18K and traditional gold, with the live world price in taka and its history.",
      ["The gold price in Bangladesh is the retail rate set by the Bangladesh Jewellers Association (BAJUS). One BAJUS rate applies nationwide, so shops in Dhaka, Chattogram and every other city start from the same figure for each grade. BAJUS announces it per vori (also written bhori) for four grades: 22K, 21K, 18K and traditional gold.",
       "BAJUS reviews its rates against the price of local pure gold, which traders call tejabi gold, and the world market, and it can change them more than once in a week. A new rate usually takes effect from 10 am on the day it is announced, and national newspapers such as <a href='https://en.bonikbarta.com/business/Yuq9q56YITtzECF9' rel='noopener' target='_blank'>Bonik Barta</a> report each change. The official list is on the <a href='https://www.bajus.org/gold-price' rel='noopener' target='_blank'>BAJUS website</a>.",
@@ -1337,6 +1337,12 @@ def seo_desc(slug, code, plural, h1):
         day = f'{REF["updated"].day} {REF["updated"].strftime("%b")}'
         return (f"{day}: gram altın (24 ayar) {m(ref_karat_g(24))} a gram, 22 ayar {m(ref_karat_g(22))}, gold in a çeyrek {m(ref_karat_g(24) * 1.754 * 22 / 24)}. "
                 "Live Turkish gold prices in lira, with coin weights and VAT.")
+    if slug == "bdt" and _bdt_today():
+        # Dated BAJUS 22 carat rate per vori first in the snippet (A41, 18 Dec, queue row 17; "22 carat gold price in bangladesh" 9 at 25.3, "bajus gold price", "bd gold price"); refreshed at every build from local-rates.json and bajus-history.json
+        v, g, when, prev = _bdt_today()
+        day = f"{when.split()[0]} {when.split()[1][:3]}"
+        return (f"BAJUS rate from {day}: 22 carat gold Tk {v['22']:,} a vori, 21K Tk {v['21']:,}, 18K Tk {v['18']:,}, VAT included. "
+                "Per gram, ana and the live world price in taka.")
     if slug in NAT_DESC:
         return NAT_DESC[slug]
     u = UNITS.get(slug, "gram and ounce")
