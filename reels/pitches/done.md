@@ -65,4 +65,4 @@
 - These towers have real gold in their windows (68.json, delivered 2026-12-18 slot 2)
 - This pink fungus wears real gold (69.json, delivered 2026-12-18 slot 3)
 - Rose gold isn't pink gold. The pink is copper (70.json, delivered 2026-12-18 slot 4)
-- IN PROGRESS 2026-12-18 slot 5: The gold goddess a girl thought was a doll (71.json)
+- The gold goddess kept as a doll (71.json, delivered 2026-12-18 slot 5)
