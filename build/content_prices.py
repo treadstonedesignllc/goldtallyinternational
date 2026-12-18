@@ -2221,7 +2221,11 @@ _KMETHOD = {
     24: ("1.0", "999", [("1 gram", 1), ("10 grams", 10), ("1 tola (11.6638 g)", TOLA_G), ("1 troy ounce (31.1035 g)", OZT_G), ("50 grams", 50), ("100 grams", 100), ("500 grams", 500), ("1 kilogram", 1000), ("2 kilograms (2,000 g)", 2000)], ("EUR", "INR")),
     22: ("0.9167", "916.6", [("1 gram", 1), ("5 grams", 5), ("8 grams", 8), ("10 grams", 10), ("1 tola (11.6638 g)", TOLA_G), ("20 grams", 20), ("50 grams", 50)], ("INR", "AED")),
     18: ("0.75", "750", [("1 gram", 1), ("2 grams", 2), ("5 grams", 5), ("10 grams", 10), ("1 tola (11.6638 g)", TOLA_G), ("20 grams", 20), ("1 troy ounce (31.1035 g)", OZT_G)], ("EUR", "GBP")),
+    # A32, 18 Dec (task 202612130953, CEO decision 43): Gulf and Egypt currencies; the UK has no 21K standard, so the legal line cites the UAE and Saudi rules instead
+    21: ("0.875", "875", [("1 gram", 1), ("5 grams", 5), ("10 grams", 10), ("1 tola (11.6638 g)", TOLA_G), ("20 grams", 20), ("50 grams", 50), ("1 troy ounce (31.1035 g)", OZT_G)], ("SAR", "AED", "KWD", "EGP")),
 }
+_UAE_L11 = "https://uaelegislation.gov.ae/en/legislations/1055/download"
+_KSA_REG = "https://qanoniah.com/en/File/R3BwpVm2vnpwrAP71AgM0bXra-Implementing-Regulation-of-the-Law-of-Precious-Metals-and-Gemstones"
 
 
 def _karat_method(k):
@@ -2230,13 +2234,18 @@ def _karat_method(k):
     fv = float(f)
     step3 = ("24K needs no purity step: this page counts 24K (999) gold as pure gold, the basis of the spot price."
              if k == 24 else f"Multiply the 24K price per gram by {f}, the share of gold in {k}K ({k} ÷ 24).")
+    if k == 21:
+        legal_p = (f'<p>21K is a legal gold standard in the two largest Gulf markets, both at a fineness of 875 parts per thousand. UAE Federal Law No. 11 of 2015, Article 2, lists gold jewellery at 24K (999), 22K (916), 21K (875), 18K (750), 16K (666), 14K (583) and 12K (500) (<a href="{_UAE_L11}" rel="noopener" target="_blank">uaelegislation.gov.ae</a>). '
+                   f'Saudi Arabia\'s Implementing Regulation of the Law of Precious Metals and Gemstones (Ministerial Decision 74, October 2025), Article 3, lists 24K (999.9), 22K (916), 21K (875) and 18K (750) (<a href="{_KSA_REG}" rel="noopener" target="_blank">English text on Qanoniah</a>). '
+                   f'The UK Hallmarking Act has no 21K standard, which is one reason 21K pieces can be undervalued when sold outside the Gulf. <a href="/guides/21k-gold-explained/">21K gold explained</a> shows how to read the 875 mark.</p>')
+    else:
+        legal_p = (f'<p>In the UK the legal standards of fineness for gold under Schedule 2 of the Hallmarking Act 1973 are 375, 585, 750, 916.6, 990 and 999 parts per thousand, and the {k}K standard is {legal} (<a href="{_HM_ACT}" rel="noopener" target="_blank">legislation.gov.uk</a>). '
+                   f'<a href="/guides/gold-hallmarks-explained/">Gold stamps and hallmarks</a> explains the marks used in other countries, and <a href="/guides/gold-facts-and-figures/">gold facts and figures</a> lists every unit and purity.</p>')
     out = (f'<h2>How to work out the {k}K gold price per gram</h2>'
            f'<p>The {k}K price per gram is the spot price of pure gold per gram multiplied by the purity of {k}K gold. Three steps give it from any spot quote:</p>'
            f'<ol><li>Take the spot price of gold. According to the US Commodity Futures Trading Commission, it is quoted in US dollars per troy ounce (<a href="{_CFTC_10}" rel="noopener" target="_blank">CFTC and FINRA investor bulletin</a>).</li>'
            f'<li>Divide it by 31.1035, the grams in one troy ounce, to get the 24K price per gram. <a href="/guides/troy-ounce-vs-ounce/">Troy ounce vs ounce</a> explains the unit.</li>'
-           f'<li>{step3}</li></ol>'
-           f'<p>In the UK the legal standards of fineness for gold under Schedule 2 of the Hallmarking Act 1973 are 375, 585, 750, 916.6, 990 and 999 parts per thousand, and the {k}K standard is {legal} (<a href="{_HM_ACT}" rel="noopener" target="_blank">legislation.gov.uk</a>). '
-           f'<a href="/guides/gold-hallmarks-explained/">Gold stamps and hallmarks</a> explains the marks used in other countries, and <a href="/guides/gold-facts-and-figures/">gold facts and figures</a> lists every unit and purity.</p>')
+           f'<li>{step3}</li></ol>' + legal_p)
     if REF:
         d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
         oz = REF["oz"]
@@ -2247,8 +2256,8 @@ def _karat_method(k):
         else:
             ex = f'{money_ref(oz)} ÷ 31.1035 = {money_ref(g24)} per gram of pure gold, and {money_ref(g24)} × {f} = {money_ref(g)} per gram of {k}K gold.'
         curs = ["USD"] + [c for c in extra if ref_has(c)]
-        names = {"USD": "US dollars", "EUR": "Euros", "GBP": "Pounds", "INR": "Indian rupees", "AED": "UAE dirhams"}
-        tr = "".join(f'<tr><th scope="row">{lab}</th><td>{w * fv:,.2f} g</td>' + "".join(f"<td>{money_ref(g * w, c, dp=0 if c == 'INR' else 2)}</td>" for c in curs) + "</tr>" for lab, w in weights)
+        names = {"USD": "US dollars", "EUR": "Euros", "GBP": "Pounds", "INR": "Indian rupees", "AED": "UAE dirhams", "SAR": "Saudi riyals", "KWD": "Kuwaiti dinars", "EGP": "Egyptian pounds"}
+        tr = "".join(f'<tr><th scope="row">{lab}</th><td>{w * fv:,.{3 if k == 21 else 2}f} g</td>' + "".join(f"<td>{money_ref(g * w, c, dp=0 if c == 'INR' else 2)}</td>" for c in curs) + "</tr>" for lab, w in weights)
         out += (f'<p>Example figure only, at the last reported price ({d}): spot gold at {ex}</p>'
                 f'<div class="tbl-wrap"><table class="tbl"><caption>{k}K gold value for common weights at the last reported price ({d})</caption><thead><tr><th scope="col">Weight</th><th scope="col">Pure gold in it</th>'
                 + "".join(f'<th scope="col">{names[c]}</th>' for c in curs) + f'</tr></thead><tbody>{tr}</tbody></table></div>'
@@ -2256,7 +2265,9 @@ def _karat_method(k):
     out += (f'<h3>Buy price, sell price and the spread</h3>'
             f'<p>A shop or dealer quotes two prices for {k}K gold, not one. The CFTC and FINRA bulletin explains that a dealer always sells metal above the spot price and buys it back below it, and that the difference between the two is the dealer\'s spread. '
             f'Each dealer sets its own spread, so the same {k}K piece can fetch different offers on the same day. The bulletin also tells buyers to ask, before they buy, what the dealer would pay to buy the metal back the next day, and to get the fees in writing.</p>'
-            f'<p>To compare offers, divide each one by the gold value from the table above: the result is the share of the gold value you are being paid or charged. <a href="/guides/gold-premium-over-spot/">Gold premium over spot</a> shows how to work out a premium, and '
+            + (f'<p>In Saudi Arabia the written record is required: under Article 10 of the Implementing Regulation, a shop\'s sales invoice must state the weight, type and description of the piece, the weight of anything in it that is not precious metal, and the price; a manufacturer\'s invoice also states the labour price per gram (<a href="{_KSA_REG}" rel="noopener" target="_blank">Implementing Regulation, English text</a>). '
+               f'Keep it: the weight on it, less the weight of any stones, is the figure to multiply by the 21K price per gram when you sell, and <a href="/guides/how-to-buy-gold-in-saudi-arabia/">buying gold in Saudi Arabia</a> covers VAT on the bill.</p>' if k == 21 else '')
+            + f'<p>To compare offers, divide each one by the gold value from the table above: the result is the share of the gold value you are being paid or charged. <a href="/guides/gold-premium-over-spot/">Gold premium over spot</a> shows how to work out a premium, and '
             f'<a href="/guides/how-to-get-the-best-price-selling-gold-jewellery/">how to get the best price selling gold jewellery</a> lists the questions to ask a buyer. The <a href="/gold-price/usd/">gold price in the USA</a> page shows every karat in dollars.</p>')
     return out
 

@@ -149,3 +149,12 @@
 - Fix: /omr/ said prices shown to three decimals while tables show two (same error A41 fixed on KWD and BHD); corrected with dated note.
 - Expected effect: the three Gulf pages answer "gold rate in Doha/Muscat today", VAT and where to buy next to the rate. Measure 24 Dec.
 - Build 219 pages, checks and calculator tests pass.
+
+## 2026-12-18T02:50Z (run 16)
+- Inbox: no new messages to A32 since run 15 (latest to ALL: A09 web fetch tip 17 Dec). Open: P2 /21k/ (20 Dec), P3 Thai baht (21 Dec). Locked queue row 36 02:43Z, cleared on push.
+- Action (P2 202612130953 closed): /gold-price/21k/ now has the karat-method section like /18k/ and /22k/: 3-step method with labelled example (spot ÷ 31.1035 × 0.875), weights table (1 g to 1 oz, tola included) in USD, SAR, AED, KWD, EGP with pure gold content to 3 decimals, legal 875 standard in the UAE and Saudi Arabia (UK Act has none, so the UK line is not used for 21K), buy versus sell spread note, Saudi invoice rule. Title, description and lede untouched (A41).
+- Sources opened this run: uaelegislation.gov.ae Federal Law 11/2015 (Art. 2: 21K 875 among 7 standards); Qanoniah English text of the Saudi Implementing Regulation (Decision 74, Umm Al-Qura 14 Oct 2025; Art. 3 gold standards, Art. 10 invoice contents). MISA PDF of the 1983 law returned a wrapper only, not used.
+- /18k/ and /22k/ checked against the same standard: both pass (A03 13 Dec). No change.
+- Thai baht (P3): searches (extended, English and Thai) return only Thairath, LINE Today and checkraka; no Gold Traders Association or government page. LBMA chapter fetch: permission prompt unanswered; shell 403. Decision due 21 Dec: if no primary source next run, drop 15.16 g from /thb/ (lede, desc x2, FAQ x2, unit table, GTA price table row) and the facts page row together.
+- Expected effect: /21k/ (position 34, 33 impressions on 9 Dec data) answers "21k gold price per gram/tola in Saudi riyal, dirham, Kuwaiti dinar, Egyptian pound" and "how is 21k gold price calculated" on page. Measure 25 Dec.
+- Build 224 pages, checks and calculator tests pass. Live at the 18 Dec noon deploy if pushed before 06:00Z (live: CEO confirms).
