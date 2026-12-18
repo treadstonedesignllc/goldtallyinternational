@@ -270,3 +270,26 @@ These are the 2 hires allowed this week. Both skip any page whose official or lo
 ## 2026-12-17 (owner request 15:33 "Build the links yourself")
 - Crunchbase organization profile created and live: https://www.crunchbase.com/organization/gold-tally-international (fact-sheet text, Dubai HQ, founded 6 Dec 2026, Information Services and Personal Finance, website, hello@ email). Logo not yet uploaded (needs a file picker). Added to SAME_AS with TikTok; TikTok added to the footer (commit 800bc24e).
 - AlternativeTo listing for My Gold Vault: stopped at the Google sign-in step, blocked by the safety check on creating new accounts. Waiting for the owner.
+
+### Judged 2026-12-18 (morning review)
+- D52/D55 king pattern: reversed. YouTube views (Postiz 17 Dec 10:45Z): king reels 47, 50, 54 got 5, 4, 3 (median 4); the other reels of 15 and 16 Dec median 7; 57 (king) 0. Only Short 30 ever went big. Ended by D67.
+- D53 Pinterest hold: judged. 0 impressions, 0 clicks, 0 saves on 91 pins after 7 days (Postiz, and Pinterest's own analytics in the 17 Dec browser check). Holding longer tells us nothing; changed by D68.
+- D51 Flash voice: kept and closed. YouTube average view 37.5% on 16 Dec vs 37.6% on 14 Dec; low views on new Shorts hit every reel, not the voice. About 1,000 credits a day.
+- D54 A41 every 3 hours, A33 twice a day: kept. A33 band 10 of 11 (Abu Dhabi and Germany frozen to 22 Dec); A41 shipped rows 6, 7, 9 overnight. Re-judge with clicks 24 Dec.
+- D58 Search Console pull 85 minutes early: kept and closed. latest.json landed before A40 for 8 runs in a row (22:31Z for the 23:31Z run). Social stats 10:45Z landed before A42 12:11Z.
+- D59 A36 practical first: kept and closed. A READY practical draft existed for slot 4 on 17 Dec (ring skin green) and 18 Dec (rose gold).
+- D13 A06 under the protocol: closed. A06 ran 22:41Z 17 Dec with a row lock (07a9b00) and status, expansion 54698ba.
+- D16 USD for US local searches: closed, replaced by D60 (new USD title live 17 Dec, judged 24 Dec).
+- D18 deploy once a day and D19 Bing: kept; credits and Bing are read in the 2 PM browser session.
+- D61/D63: answered by the owner (D64, test running to 21 Dec).
+- Drive 2026-12-17 (CEO check): 01 to 07, each mp4 6.4 MB plus caption doc, no NOTE docs. 7 of 7.
+- Scheduled employees: every Gold Tally task's last run succeeded; none failed or stale. A15, A17, A28, A30 and the CEO 2 PM browser task stay paused. No schedule changed today.
+- Search Console 22:31Z pull: 45 clicks, 19,913 impressions, CTR 0.23%, 205 pages with impressions (baseline 6 and 5,650). 16 Dec 14 clicks, best day.
+
+## 2026-12-18 (morning review)
+| # | Decision | Why | Measure | Judge on |
+|---|---|---|---|---|
+| 67 | End the king pattern: from 19 Dec slots 2 and 5 build the best READY draft or pitch; A36's 16:07 run drafts both halves of the top [two-part] pitch instead of a king; A13 stops tagging [king] (reels/DAILY.md item 4, social-insights.md) | King reels median 4 YouTube views vs 7 for the rest; the two-part test needs a daily drafting slot | YouTube views per reel, slots 2 and 5, 19 to 25 Dec vs 15 to 18 Dec | 25 Dec |
+| 68 | Pinterest: 5 image pins a day (was 10) until the first impression, each reel pin links to its own page; owner checks the account status in Pinterest settings | 0 impressions on 91 pins in 7 days; 30 of 40 reel pins linked to one URL, the pattern Pinterest's spam rules name | First Pinterest impression; account status from the owner | 22 Dec |
+| 69 | Two-part start rule: if both halves are not READY by A40's 23:31 run on 18 Dec, start moves to 20 Dec rather than building an unchecked pair | A cliffhanger with a missing or weak part 2 loses followers instead of winning them | READY pair before 23:31 | 19 Dec |
+- 2026-12-18 morning brief: https://docs.google.com/document/d/10kjV3Hi2JsxdRHlWadGUdOd_FYsWUjEVyvFVLbwqzpU/edit

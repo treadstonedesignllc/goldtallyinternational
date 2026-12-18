@@ -41,6 +41,7 @@ For [practical] pitches (slot 4 from 16 Dec): an object people own or buy (ring,
 - Instagram, 7 days to 12 Dec: 2,086 views, 16 likes, 1 save, 0 shares. People watch; they do not save or send. That is the gap to close.
 
 ## Pattern: king (Short 30)
+ENDED by CEO decision 67 on 18 Dec: king reels 47, 50, 54 got 5, 4, 3 YouTube views (median 4) vs median 7 for the other reels of 15 and 16 Dec. Kept below as history only.
 CEO decision 52: from 15 Dec, 2 of the 7 daily reels follow this pattern and carry "pattern": "king" in the script JSON. A42 compares them with the other 5 from 15 to 18 Dec.
 
 Short 30 "The king who paid a room full of gold" had 1,151 YouTube views about 21 hours after posting (Postiz 14 Dec 02:40Z). The next best Short had 30. Instagram gave the same reel only 17 views, so this is a YouTube Shorts pattern first.
