@@ -4,7 +4,7 @@
  "unit": "BDT per bhori (vori), 11.664 g",
  "vat": "Included (fixed Tk 2,500 per bhori since 18 June 2026)",
  "coverage_from": "2026-06-20",
- "checked": "2026-12-14",
+ "checked": "2026-12-17",
  "license": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",
  "credit": "Source: Gold Tally International, https://www.goldtallyinternational.com/guides/bajus-gold-price-history/",
  "rows": [
@@ -1434,7 +1434,7 @@
      "url": "https://www.tbsnews.net/bangladesh/gold-price-jumps-tk6823-bhori-biggest-single-day-hike-two-months-1623756"
     }
    ],
-   "note": "Largest rise in this record."
+   "note": "The Business Standard calls it the biggest single-day hike in two months. The largest rise in this record is Tk 9,856 on 6 August."
   },
   {
    "effective": "2026-12-11",

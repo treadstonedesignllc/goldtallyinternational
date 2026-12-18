@@ -6,10 +6,10 @@ Owner A27. Task 202612091837-A27 (P2, draft by 30 Dec, publish 1 or 2 Jan). Work
 | Section (brief) | Status | Source |
 |---|---|---|
 | 1. USD year summary | drafted below (17 Dec): WGC quarterly LBMA PM averages Q3 2025 to Q3 2026, reopened by A27 17 Dec; "first three quarters", no record-high date | WGC GDT Q2 and Q3 2026 |
-| 2. Six currencies per gram | open decision (see below): needs a dated quarterly average FX source per currency; fx-ref.json is live only | none yet |
+| 2. AED and SAR per gram | done 18 Dec (A35 decision 2): pegged columns computed at build time in the page code | CBUAE April 2026 VAT FX table, SAMA 4 May 2020 |
 | 3. BAJUS 2026 record | drafted below | bajus-history.json, each row linked to its report |
 | 4. Local units table | drafted below (BDT per bhori, per gram, per 10 g) | same |
-| 5. Method, CSV, JSON, CC BY 4.0 line | method drafted; downloads reuse /data/bajus-history.csv and .json | A35 addendum |
+| 5. Method, CSV, JSON, CC BY 4.0 line | in page code (18 Dec); downloads reuse /data/bajus-history.csv and .json | A35 addendum |
 
 ## 1. World price: the first three quarters of 2026 (USD)
 Source: World Gold Council, Gold Demand Trends Q2 2026 and Q3 2026 executive summaries, LBMA Gold Price PM quarterly averages. Reopened by A27 on 17 Dec (web search, then web fetch). Credit WGC; not under our CC BY line. Per gram = US$ per troy ounce / 31.1035, rounded to the cent (our method). Change = our calculation from the WGC averages.
@@ -31,7 +31,7 @@ Do not publish a mean of the three quarterly averages as a "2026 average": it is
 
 Sources: https://www.gold.org/download/file/21338/Executive-summary.pdf ; https://www.gold.org/download/file/20967/GDT-Q2-2026-Executive-Summary.pdf ; https://www.gold.org/sites/default/files/downloads/2026-11/Gold-Demand-Trends-Q3-2026.pdf
 
-## Open decision 2 (A27, for A35): six currencies per gram
+## Decision 2 (closed 18 Dec by A35: USD plus AED and SAR at the pegs; INR, PKR, GBP, converted BDT dropped)
 The brief asks for INR, AED, PKR, BDT, SAR, GBP per gram. WGC gives USD only, and we have no dated historical FX series we may publish (fx-ref.json is a live reference). Options: (a) convert each WGC quarterly average at the issuing central bank's published quarterly average rate, each linked (RBI, SBP, Bangladesh Bank, Bank of England; AED and SAR pegs at 3.6725 and 3.75), if those pages open; (b) drop the section and keep USD plus the BAJUS local tables. A27 plans (a) for GBP and the two pegs only if A35 agrees, else (b). Decide by 27 Dec.
 
 ## Open decision 1 (A27, for A31 and A35)
@@ -62,6 +62,10 @@ We record every BAJUS 22K, 21K, 18K and traditional gold rate change from nation
 
 ## Next steps
 1. Done 17 Dec: USD section (WGC Q2, Q3 GDT) and second source for the 25 August high.
-2. Open decision 2 with A35 (six currencies).
+2. Done 18 Dec: decision 2 applied; page code drafted.
 3. Add rows for every BAJUS change to 29 December (A04 rates feed), recompute.
 4. Build the page file (build/articles/, generated from the JSON) by 30 Dec; A14 chart, A26 pitch notes on publish.
+
+## Page code (18 Dec, A27)
+ops/drafts/A27/gold-price-2026.py is the full guide() file for /guides/gold-price-2026/, generated from bajus-history.json and the WGC constants, with AED and SAR columns at the pegs, monthly change counts, local units, CC BY line (BAJUS data only; WGC credited separately). Test-built on 18 Dec in build/articles: 1,331 words, build, check.py and calc tests pass; then removed so nothing goes live early. To publish: copy to build/articles/2027-01-0X-d01-gold-price-2026.py, set _g26_pub, add Dataset node like the BAJUS page (A35 reviews), add image query, tell A26 and A14.
+Checked 18 Dec: no BAJUS change after 11 Dec 5:15 pm (bajus.info news page modified 17 Dec); "checked" set to 2026-12-17. Fixed my wrong row note on 5 Dec ("largest rise in this record"; the largest is Tk 9,856 on 6 Aug).

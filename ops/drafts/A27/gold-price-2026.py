@@ -1,0 +1,126 @@
+# DRAFT, NOT LOADED BY THE BUILD (A27, 18 Dec 2026). Task 202612091837-A27, "Gold in 2026: the year in data".
+# Goes to build/articles/2027-01-0X-d01-gold-price-2026.py on 1 or 2 Jan 2027, with date= set to that day.
+# Before publishing: add BAJUS rows to 31 Dec in src/static/data/bajus-history.json, reopen the WGC sources,
+# and check whether the WGC has published Q4 2026 (late January, so expect not: keep "first three quarters").
+# Tested 18 Dec: copied into build/articles, build, check.py and calc tests passed, then removed.
+import json as _g26_json, os as _g26_os, datetime as _g26_dt
+
+_g26_bj = _g26_json.load(open(_g26_os.path.join(_os.path.dirname(__file__), "..", "src", "static", "data", "bajus-history.json"), encoding="utf-8"))
+_g26_rows = [r for r in _g26_bj["rows"] if r["effective"].startswith("2026-")]
+_g26_V = 11.664
+_g26_OZ = 31.1035
+_g26_AED, _g26_SAR = 3.6725, 3.75
+
+# World Gold Council quarterly averages of the LBMA Gold Price PM, US$ per troy ounce (GDT Q2 and Q3 2026).
+# Not our data: credited to the WGC and kept out of the CC BY licence line.
+_g26_wgc = [("Q3 2025", 3456.5), ("Q4 2025", 4135.2), ("Q1 2026", 4872.9), ("Q2 2026", 4506.3), ("Q3 2026", 4262.2)]
+
+
+def _g26_day(iso, year=False):
+    d = _g26_dt.date.fromisoformat(iso)
+    return f"{d.day} {d.strftime('%B')}" + (f" {d.year}" if year else "")
+
+
+def _g26_pc(a, b):
+    return f"{(b - a) / a * 100:+.1f}%"
+
+
+# world price table: US$ per oz, per gram, AED and SAR per gram at the pegs, change on the quarter
+_g26_wrows = []
+for _i, (_q, _v) in enumerate(_g26_wgc):
+    _gr = _v / _g26_OZ
+    _g26_wrows.append([_q, f"US$ {_v:,.1f}", f"US$ {_gr:,.2f}", f"AED {_gr * _g26_AED:,.2f}", f"SAR {_gr * _g26_SAR:,.2f}",
+                       "" if not _i else _g26_pc(_g26_wgc[_i - 1][1], _v)])
+_g26_q1 = dict(_g26_wgc)["Q1 2026"]
+_g26_q3 = dict(_g26_wgc)["Q3 2026"]
+_g26_q325 = dict(_g26_wgc)["Q3 2025"]
+
+# BAJUS 22K record in 2026 (from 20 June, when VAT became part of the announced rate)
+_g26_ch = [None] + [b["k22"] - a["k22"] for a, b in zip(_g26_rows, _g26_rows[1:])]
+_g26_n = len(_g26_rows) - 1
+_g26_up = sum(1 for c in _g26_ch[1:] if c > 0)
+_g26_dn = sum(1 for c in _g26_ch[1:] if c < 0)
+_g26_first, _g26_last = _g26_rows[0], _g26_rows[-1]
+_g26_hi = max(_g26_rows, key=lambda r: r["k22"])
+_g26_lo = min(_g26_rows, key=lambda r: r["k22"])
+_g26_bu = max(range(1, len(_g26_rows)), key=lambda i: _g26_ch[i])
+_g26_bd = min(range(1, len(_g26_rows)), key=lambda i: _g26_ch[i])
+_g26_months = {}
+for _r in _g26_rows[1:]:
+    _m = _g26_dt.date.fromisoformat(_r["effective"]).strftime("%B")
+    _g26_months[_m] = _g26_months.get(_m, 0) + 1
+_g26_mrows = [[m, str(n)] for m, n in _g26_months.items()]
+_g26_upd = _g26_bj["checked"]
+_g26_pub = "2027-01-02"  # set to the publish day
+
+# local units: 2026 high and low for every grade, per bhori, per gram and per 10 g (per bhori / 11.664)
+_g26_lrows = []
+for _k, _lab in [("k22", "22K"), ("k21", "21K"), ("k18", "18K"), ("trad", "Traditional")]:
+    _vals = [r[_k] for r in _g26_rows if r[_k]]
+    _h, _l = max(_vals), min(_vals)
+    _g26_lrows.append([_lab, f"Tk {_h:,}", f"Tk {_l:,}", f"Tk {round(_h / _g26_V):,}", f"Tk {round(_l / _g26_V):,}",
+                       f"Tk {round(_h / _g26_V) * 10:,}", f"Tk {round(_l / _g26_V) * 10:,}"])
+
+
+def _g26_src(r):
+    return r["sources"][0]["publisher"]
+
+
+guide("gold-price-2026", "Gold price in 2026: the year in data, USD and BAJUS", "Gold in 2026: the year in data",
+      "Gold in 2026 in sourced figures: World Gold Council quarterly averages in US dollars, dirhams and riyals per gram, and every BAJUS 22K change in Bangladesh.",
+      "karat", 8, f'''
+<p><strong>The LBMA gold price averaged US$ {_g26_q1:,.1f} an ounce in the first quarter of 2026, the highest quarterly average on record, according to the World Gold Council. It averaged US$ {_g26_q3:,.1f} in the third quarter, {_g26_pc(_g26_q325, _g26_q3)} on a year earlier.</strong> In Bangladesh, BAJUS changed the 22K rate {_g26_n} times between {_g26_day(_g26_first["effective"])} and {_g26_day(_g26_upd)}, from a high of Tk {_g26_hi["k22"]:,} per bhori on {_g26_day(_g26_hi["effective"])} to a low of Tk {_g26_lo["k22"]:,} on {_g26_day(_g26_lo["effective"])}.</p>
+<p>This page records what happened to the gold price in 2026, with a source for every figure. It does not say where the price will go next. For today's price, see the <a href="/gold-price/">gold price today</a>; for earlier years, see our <a href="/guides/gold-price-history-explained/">gold price history</a>.</p>
+
+<h2>World gold price in 2026, by quarter</h2>
+<p>The World Gold Council publishes the average of the LBMA Gold Price PM for each quarter in its Gold Demand Trends reports. The table gives those averages for the first three quarters of 2026 and the two quarters before, converted to grams by us (1 troy ounce is {_g26_OZ} g). Dirham and riyal figures use the fixed rates of {_g26_AED} dirhams and {_g26_SAR} riyals per US dollar set by the Central Bank of the UAE and the Saudi Central Bank, so they are exact quarterly averages in those currencies.</p>
+{tbl(["Quarter", "Average, US$ per oz (WGC)", "US$ per gram", "AED per gram", "SAR per gram", "Change on previous quarter"], _g26_wrows, "LBMA Gold Price PM quarterly averages, World Gold Council; per gram and pegged columns are our calculation")}
+<p class="sm">All figures are for 24K pure gold before VAT, making charges and dealer premiums, so shop prices are higher. The fourth quarter and full-year 2026 averages appear in the World Gold Council's report for the fourth quarter, published late in January.</p>
+<ul>
+<li>The second quarter average, US$ {dict(_g26_wgc)["Q2 2026"]:,.1f}, was 8% lower than the first quarter record, the World Gold Council reported.</li>
+<li>The World Gold Council called the third quarter average "the third strongest quarterly average price on record and 23% higher y/y".</li>
+<li>Total gold demand in the third quarter, including over-the-counter trading, was 1,369 tonnes, 1% lower than a year earlier, and demand in the first three quarters was worth a record US$ 566 billion (World Gold Council).</li>
+</ul>
+
+<h2>Bangladesh: every BAJUS 22K change in 2026</h2>
+<p>The Bangladesh Jewellers Association (BAJUS) sets one retail rate for the whole country. Our record starts on {_g26_day(_g26_first["effective"], True)}: from 18 June 2026 the announced rates include VAT, a fixed Tk 2,500 per bhori, while earlier announcements added VAT on top, so rates from before and after that date cannot be compared. All figures are per bhori (11.664 g), VAT included, making charges extra.</p>
+{tbl(["Figure", "22K per bhori", "In force from", "Reported by"], [
+    ["Rate at the start of the record", f"Tk {_g26_first['k22']:,}", _g26_day(_g26_first["effective"], True), _g26_src(_g26_first)],
+    ["Highest rate", f"Tk {_g26_hi['k22']:,}", _g26_day(_g26_hi["effective"], True), _g26_src(_g26_hi)],
+    ["Lowest rate", f"Tk {_g26_lo['k22']:,}", _g26_day(_g26_lo["effective"], True), _g26_src(_g26_lo)],
+    ["Latest rate", f"Tk {_g26_last['k22']:,}", _g26_day(_g26_last["effective"], True), _g26_src(_g26_last)],
+    ["Largest rise", f"up Tk {_g26_ch[_g26_bu]:,}", _g26_day(_g26_rows[_g26_bu]["effective"], True), _g26_src(_g26_rows[_g26_bu])],
+    ["Largest cut", f"down Tk {-_g26_ch[_g26_bd]:,}", _g26_day(_g26_rows[_g26_bd]["effective"], True), _g26_src(_g26_rows[_g26_bd])],
+], "BAJUS 22K gold rate in 2026, key figures")}
+<ul>
+<li>BAJUS changed the rate {_g26_n} times: {_g26_up} rises and {_g26_dn} cuts.</li>
+<li>From the high to the low, 22K fell by Tk {_g26_hi["k22"] - _g26_lo["k22"]:,} per bhori ({_g26_pc(_g26_hi["k22"], _g26_lo["k22"])}).</li>
+<li>The latest rate is Tk {abs(_g26_last["k22"] - _g26_first["k22"]):,} ({_g26_pc(_g26_first["k22"], _g26_last["k22"])}) {"below" if _g26_last["k22"] < _g26_first["k22"] else "above"} the rate at the start of the record.</li>
+</ul>
+<p>Every change, with all four grades and a link to the news report for each, is in our <a href="/guides/bajus-gold-price-history/">BAJUS gold price history</a>.</p>
+{tbl(["Month", "BAJUS changes"], _g26_mrows, "Number of BAJUS 22K changes per month in 2026, from " + _g26_day(_g26_first["effective"]))}
+
+<h2>2026 high and low in local units</h2>
+<p>Per gram is the per bhori rate divided by 11.664 and rounded to the nearest taka; per 10 g is that per gram figure times 10. One tola (11.6638 g) is within a gram's rounding of one bhori, so the per bhori column also serves for tola. See <a href="/guides/gold-facts-and-figures/">gold facts and figures</a> for the units.</p>
+{tbl(["Grade", "High per bhori", "Low per bhori", "High per gram", "Low per gram", "High per 10 g", "Low per 10 g"], _g26_lrows, "BAJUS 2026 high and low by grade, VAT included")}
+
+<h2>Download and reuse the data</h2>
+<p>The BAJUS record behind this page is free to download as <a href="/data/bajus-history.json">JSON</a> or <a href="/data/bajus-history.csv">CSV</a> under the <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener" target="_blank">Creative Commons Attribution 4.0 licence (CC BY 4.0)</a>. Suggested credit: Source: Gold Tally International, https://www.goldtallyinternational.com/guides/gold-price-2026/. The quarterly US dollar averages belong to the World Gold Council: credit the World Gold Council for them. The per gram, dirham and riyal columns are our calculation from those averages.</p>
+
+<h2>How we compiled these figures</h2>
+<p>The US dollar averages are copied from the World Gold Council's Gold Demand Trends reports for the second and third quarters of 2026, which we opened and checked against each other. We do not average the three quarters into a 2026 figure, because the World Gold Council publishes its own full-year average. The BAJUS figures come from national news reports of each announcement, one row per change, last checked on {_g26_day(_g26_upd, True)}. Spotted an error? Tell us through the <a href="/contact/">contact page</a> and we will correct it under our <a href="/editorial-policy/#corrections">corrections policy</a>.</p>''',
+      faqs=[("What was the average gold price in 2026?", f"The World Gold Council's quarterly averages of the LBMA Gold Price PM were US$ {_g26_q1:,.1f} an ounce in the first quarter, US$ {dict(_g26_wgc)['Q2 2026']:,.1f} in the second and US$ {_g26_q3:,.1f} in the third. The full-year average comes with its fourth quarter report in late January."),
+            ("What was the highest gold price in Bangladesh in 2026?", f"The highest BAJUS 22K rate since VAT became part of the announced rate on 18 June was Tk {_g26_hi['k22']:,} per bhori, in force from {_g26_day(_g26_hi['effective'], True)}."),
+            ("How many times did BAJUS change the gold price in 2026?", f"{_g26_n} times between {_g26_day(_g26_first['effective'])} and {_g26_day(_g26_upd, True)}: {_g26_up} rises and {_g26_dn} cuts."),
+            ("What was gold per gram in dirhams and riyals in 2026?", f"At the fixed rates, the first quarter average was AED {_g26_q1 / _g26_OZ * _g26_AED:,.2f} and SAR {_g26_q1 / _g26_OZ * _g26_SAR:,.2f} per gram of pure gold, before VAT and making charges.")],
+      tools=[("/gold-price/", "Gold price today"), ("/gold-price/bdt/", "Gold price in Bangladesh"), ("/my-gold/", "My Gold Vault")],
+      keyfigs=[("Q1 2026 average (WGC)", f"US$ {_g26_q1:,.1f}/oz"), ("Q3 2026 vs Q3 2025", _g26_pc(_g26_q325, _g26_q3)), ("BAJUS 22K changes", str(_g26_n))],
+      date=_g26_pub, updated=max(_g26_pub, _g26_upd),
+      sources=[
+          ("World Gold Council: Gold Demand Trends Q3 2026, executive summary", "https://www.gold.org/download/file/21338/Executive-summary.pdf"),
+          ("World Gold Council: Gold Demand Trends Q2 2026, executive summary", "https://www.gold.org/download/file/20967/GDT-Q2-2026-Executive-Summary.pdf"),
+          ("Central Bank of the UAE: exchange rates against the UAE dirham for VAT related obligations, April 2026", "https://centralbank.ae/media/umjbieyr/fx_apr26_en.pdf"),
+          ("Saudi Central Bank: SAMA affirms commitment to exchange rate policy (4 May 2020)", "https://sama.gov.sa/en-US/MediaCenter/News/Pages/news-557.aspx"),
+          ("The Business Standard: Gold price falls Tk 7,115 per bhori after four hikes (29 August 2026)", "https://www.tbsnews.net/bangladesh/gold-price-falls-tk-7115-bhori-after-four-hikes-1527536"),
+          ("bdnews24: Gold prices plunge, fall by Tk 10,964 per Bhori in a day (20 November 2026)", "https://bdnews24.com/business/avhsllim7i"),
+      ])
