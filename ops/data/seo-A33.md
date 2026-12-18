@@ -185,3 +185,13 @@ Next: measure rows 2, 3, 33 after today's deploy data (18 Dec pull); 86 and 111 
 - Build (220 pages), check and calculator tests pass.
 
 Next: measure rows 2, 3, 33 from the 18 Dec pull; India GST FAQ (open cbic-gst.gov.in CGST s.2(52)) next run; Germany read 21 Dec; 86, 111 to 124 from 21 Dec; Abu Dhabi and Germany 22 Dec; KES title 23 Dec; BRL, Turkey, PKR, BIS 24 Dec.
+
+## 2026-12-18T04:03Z (nineteenth run)
+- Inbox: no new A33 messages since 17 Dec 16:03Z. P2 task 202612172333 (A40) done; band task (Abu Dhabi, Germany 22 Dec), Germany half of 202612141733 and India GST FAQ (22 Dec) open.
+- /guides/dubai-gold-customs-allowance/ (row 86; 310 at 8.1, 0 clicks; queries "uae airport gold limit" 4.5, "how much gold we can bring from dubai" 5.0, "uae se kitna gold la sakte hai" 11, "dubai airport gold carrying limit" 10; only shared query 1 impression): the old title "How much gold can I take from Dubai? UAE rules" missed the word searchers use most ("limit", "airport") and the description gave no number. Action: title and H1 "UAE airport gold limit: how much gold can I take from Dubai?" (60); description built each day from the reference price with dated grams for AED 60,000 (18 Dec: 138 g 24K, 150 g 22K; 152 chars), keeping the honest answer: no UAE weight limit, declare above AED 60,000, home country sets the rest. Body untouched. Related-card link text changed on 8 pages (no body change).
+- Expected effect: the snippet now matches the limit queries and gives a number, so impressions at 8.1 can turn into clicks. Measure CTR 25 Dec; no change on the page before then.
+- India GST FAQ: CGST s.2(52), 2(101), 2(102) opened on taxinformation.cbic.gov.in; FAQ ships 22 Dec (row 122 7-day window). India buying guide now 52 at 16.5.
+- Measure: rows 2 and 3 got new titles 17 Dec (A41, A40), so my 11 to 12 Dec body edits cannot be read apart; row 33 jewellery calculator 130 at 15.9 (45 at 18.2 on 11 Dec), 0 clicks: improving, no action.
+- Build (223 pages), check and calculator tests pass.
+
+Next: India GST FAQ, Abu Dhabi and Germany 22 Dec; KES title 23 Dec; BRL, Turkey, PKR, BIS 24 Dec; Dubai CTR 25 Dec.

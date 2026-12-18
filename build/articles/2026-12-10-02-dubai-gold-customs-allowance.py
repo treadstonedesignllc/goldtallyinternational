@@ -28,8 +28,20 @@ def _aed_rate():
     return REF_FX["rates"]["AED"]
 
 
-guide("dubai-gold-customs-allowance", "How much gold can I take from Dubai? UAE rules", "Gold from Dubai customs",
-      "How much gold you can take from Dubai: the UAE has no gold limit for travellers, but you declare gold worth over AED 60,000, then meet your home allowance.",
+def _desc():
+    """Search snippet (A33, 18 Dec, task 202612172333): the airport limit searchers type, with dated grams for AED 60,000 at each daily build."""
+    from registry import REF, ref_has, ref_karat_g
+    if not ref_has("AED"):
+        return ("The UAE has no gold weight limit at the airport. Declare gold, cash and valuables over AED 60,000, then your home country's "
+                "allowance applies. Grams by karat inside.")
+    when = REF["updated"].strftime("%d %b").lstrip("0")
+    k24, k22 = (60000 / (ref_karat_g(k) * _aed_rate()) for k in (24, 22))
+    return (f"{when}: no UAE gold weight limit. Declare gold, cash and valuables over AED 60,000, about {k24:,.0f} g of 24K "
+            f"or {k22:,.0f} g of 22K. Your home country sets the rest.")
+
+
+guide("dubai-gold-customs-allowance", "UAE airport gold limit: how much gold can I take from Dubai?", "Gold from Dubai customs",
+      _desc(),
       "dubai", 7, EX + f'''
 <p><strong>The UAE does not set a weight limit on gold that travellers take out of the country. What it does require is a declaration: anyone leaving or entering the UAE with cash, precious metals or valuable stones worth more than AED 60,000 in total must declare them to the Federal Authority for Identity, Citizenship, Customs and Port Security (ICP).</strong> The real limit on how much gold you can take from Dubai is set by the customs rules of the country you are flying to.</p>
 {_aed60k_dated()}
