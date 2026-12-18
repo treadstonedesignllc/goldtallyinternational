@@ -173,6 +173,7 @@ def tts_scene(text, voice_id, cfg):
                 j = json.loads(r.read().decode())
             return base64.b64decode(j["audio_base64"]), (j.get("alignment") or j.get("normalized_alignment"))
         except Exception as e:
+            print(f"voice attempt {attempt + 1} failed: {type(e).__name__}", flush=True)
             if attempt == 2:
                 raise
             time.sleep(3 * (attempt + 1))
@@ -195,6 +196,7 @@ def build_timeline(script, use_voice=True):
             res = None
             if use_voice:
                 who, vid = voice_for(sc, cfg)
+                print(f"voice scene {i + 1}/{len(script['scenes'])}", flush=True)
                 res = tts_scene(respell(say, cfg), vid, cfg)
             if res:
                 audio, al = res
@@ -743,7 +745,10 @@ def render(script_path, out_dir, use_voice=True, preview_frames=0, allow_sample=
         cmd += ["-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p", "-r", str(FPS),
                 "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-shortest", "-movflags", "+faststart", str(mp4)]
         ff = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+        print(f"frames: {n}", flush=True)
         for i in range(n):
+            if i % 300 == 0:
+                print(f"frame {i}/{n}", flush=True)
             pg.evaluate(f"render({i / FPS})")
             ff.stdin.write(pg.screenshot(type="jpeg", quality=92))
         ff.stdin.close(); ff.wait()
