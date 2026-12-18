@@ -182,7 +182,7 @@ CUR_PAGES = [
       ("Is there GST on gold jewellery in Australia?", "Yes. ATO ruling GSTR 2003/10 says jewellery made of gold is not precious metal for GST, so jewellery sales are taxable and the price includes GST."),
       ("Are proof and collectable gold coins GST free?", "Generally not. GSTR 2003/10 treats proof coins and other numismatic coins that sell on rarity and condition as outside the precious metal definition, so GST applies."),
       ("What is 9ct gold worth per gram in Australia?", "9ct gold is 37.5% pure, so a gram contains 0.375 g of gold. Multiply the 24K price per gram above by 0.375 for its gold value. Buyers pay less than this to cover refining and margin.")]),
-    ("sgd", "SGD", "Singapore dollars", "Gold Price Today in Singapore: 916 and 999 Per Gram in SGD", "Gold price in Singapore today, 916 and 999 per gram",
+    ("sgd", "SGD", "Singapore dollars", "Gold Price Today in Singapore: 999, 916, 14K Per Gram (SGD)", "Gold price in Singapore today, 916 and 999 per gram",
      "Today's gold price in Singapore per gram for 999 (24K) and 916 (22K) gold in Singapore dollars, plus 21K to 9K, per ounce and kilo, with a price graph.",
      ["<strong>The gold price in Singapore is the world spot price converted to Singapore dollars: there is no national gold rate.</strong> Jewellers quote a price per gram for 916 (22K) and 999 (24K) gold and add a workmanship charge. Banks and bullion dealers quote bars and coins per troy ounce and per gram, at a premium above spot.",
       "<strong>GST on investment gold.</strong> Since 1 October 2012 the import and supply of investment precious metals (IPM) in Singapore have been exempt from GST (<a href='https://www.iras.gov.sg/media/docs/default-source/e-tax/etaxguides_gst_gold-jewellery-industry.pdf' rel='noopener' target='_blank'>IRAS e-Tax Guide</a>). Gold bars qualify at 99.5% purity or higher in a form traded on the international bullion market, and coins qualify when they are listed in the Fourth Schedule of the GST Act. Jewellery, decorative pieces, collectible and commemorative coins, medals and scrap gold do not qualify (<a href='https://www.customs.gov.sg/individuals/GST-exemption-for-investment-precious-metals' rel='noopener' target='_blank'>Singapore Customs</a>).",
@@ -1313,6 +1313,12 @@ def seo_desc(slug, code, plural, h1):
         day = f'{REF["updated"].day} {REF["updated"].strftime("%b")}'
         return (f"{day}: 22K gold {m(ref_karat_g(22) * 8)} a pawn (8 g), 24K {m(ref_karat_g(24) * 8)}. "
                 "Live price per pawn and gram in rupees, with a price graph to 5 years.")
+    if slug == "sgd" and ref_has("SGD"):
+        # Dated per gram figures first in the snippet (A41, 18 Dec, queue row 9; "gold rate today" 114 at 12.3, "14k gold price singapore" 47, "999 gold price singapore" 31); refreshed at every build
+        m = lambda k: money_ref(ref_karat_g(k), "SGD")
+        day = f'{REF["updated"].day} {REF["updated"].strftime("%b")}'
+        return (f"{day}: 999 gold {m(24)} a gram, 916 {m(22)}, 14K (585) {m(14)}. "
+                "Live gold price in Singapore dollars, with GST rules and buy-back checks.")
     if slug in NAT_DESC:
         return NAT_DESC[slug]
     u = UNITS.get(slug, "gram and ounce")
@@ -1517,11 +1523,12 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
         # Answer-first dated lede for "gold price today in Singapore", 916 and 999 per gram (A32, 13 Dec, queue row 9, CEO decisions 22 and 35)
         d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
         m = lambda v: money_ref(v, "SGD")
-        lede = (f"<strong>Gold price today in Singapore: at the last reported price ({d}), 999 gold (24K) was {m(ref_karat_g(24))} per gram "
-                f"and 916 gold (22K) {m(ref_karat_g(22))} per gram, the gold value before a jeweller's workmanship charge and 9% GST on jewellery.</strong> "
+        lede = (f"<strong>Gold price today in Singapore: at the last reported price ({d}), 999 gold (24K) was {m(ref_karat_g(24))}, "
+                f"916 gold (22K) {m(ref_karat_g(22))}, 750 gold (18K) {m(ref_karat_g(18))} and 585 gold (14K) {m(ref_karat_g(14))} per gram, the gold value before a jeweller's workmanship charge and 9% GST on jewellery.</strong> "
                 "Investment bars and listed coins are exempt from GST. The board below updates live with the time of each price; "
                 "jewellers sell above these figures and buy back below them, so compare any quote per gram with the same karat. "
-                "For 916 in other currencies see the <a href='/gold-price/22k/'>22K gold price</a>, and for Malaysia the <a href='/gold-price/myr/'>harga emas page</a>.")
+                "For other currencies see the <a href='/gold-price/22k/'>22K gold price</a> and the <a href='/gold-price/14k/'>14K gold price</a>; "
+                "<a href='/guides/what-is-916-gold/'>what 916 gold means</a> explains the stamp, and for Malaysia see the <a href='/gold-price/myr/'>harga emas page</a>.")
         faqs = [("What is the gold price today in Singapore per gram?",
                  f"At the last reported price ({d}), the gold value was {m(ref_karat_g(24))} per gram of 999 (24K) gold, {m(ref_karat_g(22))} of 916 (22K), "
                  f"{m(ref_karat_g(18))} of 750 (18K) and {m(ref_karat_g(14))} of 585 (14K). These are spot-based figures before GST and workmanship. "
