@@ -270,7 +270,7 @@ CUR_PAGES += [
       "The board above shows the gold value only: the world price converted to yuan, before VAT, the shop's margin and the workmanship charge. When you sell, a buyer pays below it, so compare each offer per gram with the row for the same fineness; <a href='/guides/how-to-get-the-best-price-selling-gold-jewellery/'>how to get the best price selling gold jewellery</a> shows the steps."],
      [("What does 足金 (zu jin) mean on gold?", "At least 990 parts per thousand gold. Under China's national standard GB 11887-2012, as amended from 4 May 2016, jewellery above 990 is named 足金, and the 千足金 (999) name was dropped. Read the fineness number on the piece and the receipt to know whether it is 990, 999 or 999.9."),
       ("What is the Shanghai Gold Benchmark Price?", "The Shanghai Gold Exchange's yuan benchmark for 1 kg bars of at least 999.9 fineness, quoted in yuan per gram and set in auction rounds in a morning and an afternoon session each trading day since 19 April 2016. Exchange members trade in the auction; banks and shops use the result as a reference for their own prices.")]),
-    ("jpy", "JPY", "Japanese yen", "Gold Price Today in Japan: 24K, 22K, 18K per Gram in Yen", "Gold price today in Japan: 24K, 22K and 18K per gram in yen",
+    ("jpy", "JPY", "Japanese yen", "Gold Price in Japan Today: 24K, 22K, 18K Per Gram (JPY)", "Gold price today in Japan: 24K, 22K and 18K per gram in yen",
      "Gold per gram in Japanese yen for 24K, 18K and 14K, with history.",
      ["Japanese dealers quote gold per gram, and retail prices usually include the 10% consumption tax.",
       "Jewellery is marked with the karat before the number, such as K18 or K24, and sometimes with a national hallmark.",
@@ -1319,6 +1319,12 @@ def seo_desc(slug, code, plural, h1):
         day = f'{REF["updated"].day} {REF["updated"].strftime("%b")}'
         return (f"{day}: 999 gold {m(24)} a gram, 916 {m(22)}, 14K (585) {m(14)}. "
                 "Live gold price in Singapore dollars, with GST rules and buy-back checks.")
+    if slug == "jpy" and ref_has("JPY"):
+        # Dated per gram figures first in the snippet, before and with the 10% consumption tax (A41, 18 Dec, queue row 30; "gold price today" 95 at 6.8, "japanese gold price" 12, "gold price in japan" 9, "japan gold per gram"); refreshed at every build
+        m = lambda v: money_ref(v, "JPY", 0)
+        day = f'{REF["updated"].day} {REF["updated"].strftime("%b")}'
+        return (f"{day}: 24K gold {m(ref_karat_g(24))} a gram, {m(ref_karat_g(24) * 1.1)} with 10% tax; 18K (K18) {m(ref_karat_g(18))}. "
+                "Live gold price in Japan in yen, and how dealers set buy prices.")
     if slug in NAT_DESC:
         return NAT_DESC[slug]
     u = UNITS.get(slug, "gram and ounce")
