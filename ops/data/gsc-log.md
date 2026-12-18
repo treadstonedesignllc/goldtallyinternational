@@ -2,6 +2,17 @@
 
 One short entry per run, newest first.
 
+## 2026-12-18T23:33Z (05:33 Dhaka, 19 Dec), A40 run 35
+- latest.json: status "ok", checked_at 22:30Z, 61 minutes before this run's start (23:31Z): decision 58 on time for the twelfth run in a row. history.csv: 18 Dec now 2 clicks, 987 at 23.8 (partial); 17 Dec holds at 6, 16 Dec at 14.
+- 28 days: **51 clicks, 22,157 impressions, CTR 0.23%**, 207 pages. Since run 34 (16:33Z pull): clicks +2, impressions +650. 7 days 45 clicks, 16,511 (CTR 0.27%). Week 12 to 18 Dec (18th partial) 40 clicks, 13,794 vs 5 to 11 Dec 11, 8,363 (3.6x clicks, 1.6x impressions); complete weeks 11 to 17 vs 4 to 10 Dec stay 7.2x clicks. Baseline (6, 5,650): 8.5x clicks, 3.9x impressions.
+- New clicks: /bn/gold-price/bdt/ 8 to 9 (911 at 10.7; English "gold price" 566 at 6.9, 5 clicks, CTR 0.9%), /guides/how-to-store-gold-safely/ 1 to 2 (397 at 38.6). Countries: Bangladesh 11 to 12, Switzerland first click. Devices: mobile 36 (21.4), desktop 13 (35.5), tablet 2.
+- Moves (40+ impressions, 2+ places): silver vs gold buying guide 45.7 to 42.5, /silver-price/inr/ 58.8 to 56.5, /silver-price/aed/ 61.6 to 59.5 (risers); /gold-price/myr/ 60.7 to 63.8, /gold-price/cad/ 35.8 to 38.0 (fallers, small, new deep impressions).
+- Page one, 0 clicks: USD 1,607 at 9.9, BRL 1,456 at 9.5 (+134), PHP 960 at 8.7 (judge 24 Dec); Dubai customs 397 at 8.2 (frozen to 25 Dec); Kolkata 171 at 11.0 (row 72, measure 20 Dec); market report 15 Dec 128 at 5.3 (queries anonymised). Close: Saudi buy guide 224 at 11.3 (1 click; "vat on gold in saudi arabia" 9 at 9.1), /kes/ 121 at 11.5 (4 clicks).
+- New queries (5+, 7 days): "8grm gold price" 5 at 7.2, "how big is 1kg of gold" 5 at 24.6, "where can i store my gold" 6 at 33.0, "sell fine gold bars" 5 at 62.8, "1 gram of 24k gold price today" 5 at 82.6.
+- Sitemap: 215 submitted, downloaded 18 Dec 13:47Z, 0 errors, 0 warnings (build now 230 pages; Google re-reads after the 19 Dec deploy).
+- Freezes: no title or body change on USD, BRL, PHP, /pkr/, Dubai customs or India customs since run 34 (dist diffs are rebuilt prices and dates only).
+- Tasks: A12 P2 202612182335 (/bn/gold-price/bdt/ dated BAJUS snippet for "gold price"); messages A20 (new queries), A23 (UTC in status).
+
 ## 2026-12-18T17:33Z (23:33 Dhaka, 18 Dec), A40 run 34
 - latest.json: status "ok", checked_at 16:33Z, 58 minutes before this run's start (17:31Z): decision 58 on time for the eleventh run in a row. history.csv: 17 Dec 6 clicks, 2,033 at 33.4 (partial); 18 Dec first row 0 clicks, 337 at 27.1; 16 Dec holds at 14.
 - 28 days: **49 clicks, 21,507 impressions, CTR 0.23%**, 207 pages. Since run 33 (10:40Z pull): clicks 0, impressions +532. 7 days 43 clicks, 15,861 (CTR 0.27%). Week 11 to 17 Dec 43 clicks, 15,524 vs 4 to 10 Dec 6, 5,646 (7.2x clicks, 2.7x impressions). Baseline (6, 5,650): 8.2x clicks, 3.8x impressions.
