@@ -37,12 +37,12 @@
      "s": "impact"
     },
     {
-     "at": "lead!",
+     "at": "shot!",
      "s": "impact"
     }
    ],
    "visual_note": "Hook: a gold bar centre left; on 'lead!' it flips and turns into a grey heap of lead pellets with a dull thud. Setting: the railroad backdrop is a desert sunset (A37, admiral draft). This story needs an English night: dark blue sky, a small steam mail train with a lit guard's van. The siberia setting without snow, or a night variant of railroad, would do. New visual needed.",
-   "say": "Gold left London in locked safes, and reached Paris as lead!"
+   "say": "Gold left London in locked safes, and reached Paris as lead shot!"
   },
   {
    "type": "story",
@@ -86,7 +86,7 @@
    },
    "sfx": [
     {
-     "at": "London,",
+     "at": "London",
      "s": "whoosh"
     },
     {
@@ -99,7 +99,7 @@
     }
    ],
    "visual_note": "Map strip across the middle third: London Bridge, Folkestone, a sea gap, Boulogne, Paris. A small train crawls from London to Folkestone on 'Folkestone', a ferry crosses on 'ferry', a dot pulses on 'Boulogne'. New visual needed: route map (the echelon map mode from 67.json may be reused with new labels).",
-   "say": "London, 15 May 1855. A night mail train leaves London Bridge for Paris, by Folkestone and a ferry to Boulogne."
+   "say": "May 15th, 1855. A night mail train leaves London Bridge for Paris, via Folkestone and a ferry to Boulogne."
   },
   {
    "type": "statement",
@@ -121,7 +121,7 @@
      "s": "coin"
     },
     {
-     "at": "102",
+     "at": "hundred",
      "s": "impact"
     },
     {
@@ -130,7 +130,7 @@
     }
    ],
    "visual_note": "Gold bars and a scatter of coins slide into three small boxes; a counter rolls to '102 kg' on '102'. Label '£12,000 in 1855'. Never convert to today's money.",
-   "say": "On board: gold bars and coins, about 102 kilos of gold, worth 12,000 pounds back in 1855."
+   "say": "On board: gold bars and coins, about a hundred and two kilos, worth 12,000 pounds back then."
   },
   {
    "type": "statement",
@@ -169,7 +169,7 @@
     }
    ],
    "visual_note": "An iron safe with two padlocks snaps shut on 'two locks'. Then three keys fly to three labels in turn: 'London' on 'London,', 'Folkestone' on 'Folkestone', a ship's captain's cap on 'captain.'. New visual needed: safe with two locks and three-way key split.",
-   "say": "The gold rides in iron safes with two locks each. The keys? Split between London, Folkestone, and the ferry captain."
+   "say": "It rides in iron safes, two locks each. The keys? Split between London, Folkestone, and the ferry captain."
   },
   {
    "type": "story",
@@ -188,7 +188,7 @@
      "s": "pop"
     },
     {
-     "at": "40",
+     "at": "18",
      "s": "impact"
     },
     {
@@ -196,8 +196,8 @@
      "s": "whoosh2"
     }
    ],
-   "visual_note": "At Boulogne a big balance scale: three boxes weighed one by one; on '40' one box rises, too light, and a red '-40 lb (about 18 kg)' tag pops beside it. New visual needed: dockside scale.",
-   "say": "At Boulogne, the boxes are weighed. And one is 40 pounds too light!"
+   "visual_note": "At Boulogne a big balance scale: three boxes weighed one by one; on '18' one box rises, too light, and a red '-40 lb (about 18 kg)' tag pops beside it. New visual needed: dockside scale.",
+   "say": "At Boulogne, the boxes are weighed. And one is about 18 kilos too light!"
   },
   {
    "type": "statement",
@@ -259,7 +259,7 @@
     }
    ],
    "visual_note": "Cliffhanger: the two padlocks from scene 5 shown still closed; a big '?' over the three keys on 'keys?'. On 'Part 2' a gold 'PART 2' tag slides in at the bottom.",
-   "say": "But no lock was broken. So who had the keys? Part 2 is on the page now."
+   "say": "But no lock was broken. So who had the keys? Part 2 is on my page now."
   },
   {
    "type": "end",
@@ -283,7 +283,7 @@
    "say": "I'm Tally. Stay curious, and stay golden."
   }
  ],
- "caption": "Gold left London in locked safes and reached Paris as lead. On the night of 15 May 1855, about 102 kg of gold bars and coins, worth £12,000 at the time, left London Bridge on the night mail for Paris, by Folkestone and the ferry to Boulogne. The iron safes had two locks each, and the keys were split between London, Folkestone and the ferry captain. At Boulogne one box was 40 pounds too light. In Paris the safes were opened: lead shot. So who had the keys? Part 2 is on the page now.\n\nFollow for a new gold story every day.",
+ "caption": "Gold left London in locked safes and reached Paris as lead. On the night of 15 May 1855, about 102 kg of gold bars and coins, worth £12,000 at the time, left London Bridge on the night mail for Paris, by Folkestone and the ferry to Boulogne. The iron safes had two locks each, and the keys were split between London, Folkestone and the ferry captain. At Boulogne one box was 40 pounds too light. In Paris the safes were opened: lead shot. So who had the keys? Part 2 is on my page now.\n\nFollow for a new gold story every day.",
  "hashtags": [
   "#gold",
   "#goldbar",

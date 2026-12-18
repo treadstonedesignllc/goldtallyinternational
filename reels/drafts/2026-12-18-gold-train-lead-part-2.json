@@ -29,11 +29,11 @@
    ],
    "sfx": [
     {
-     "at": "gold",
+     "at": "Gold",
      "s": "coin"
     },
     {
-     "at": "lead",
+     "at": "Lead",
      "s": "impact"
     },
     {
@@ -42,7 +42,7 @@
     }
    ],
    "visual_note": "3-second recap: the gold bar flipping into lead pellets from part 1, fast, then a magnifying glass sweeps on 'who'. Setting: the railroad backdrop is a desert sunset (A37, admiral draft). This story needs an English night: dark blue sky, a small steam mail train with a lit guard's van. The siberia setting without snow, or a night variant of railroad, would do. New visual needed.",
-   "say": "Last time, locked safes took gold to Paris, and lead came out. Here's who did it."
+   "say": "Gold went into locked safes. Lead shot came out! Here's who did it."
   },
   {
    "type": "story",
@@ -95,7 +95,7 @@
     }
    ],
    "visual_note": "A hand presses a key into a slab of wax on 'wax.', leaving a clean key shape; a name tag 'William Tester' pops beside it on 'Tester'. New visual needed: key-in-wax press.",
-   "say": "You copy the keys. While the safes are being repaired, William Tester gets the keys briefly, and presses them into wax."
+   "say": "You copy the keys. While the safes are being repaired, William Tester presses the keys into wax."
   },
   {
    "type": "statement",
@@ -121,12 +121,12 @@
      "s": "impact"
     },
     {
-     "at": "Pierce",
+     "at": "it.",
      "s": "pop"
     }
    ],
    "visual_note": "Cutaway of the guard's van: a figure crouches in the corner on 'hides'; a guard's cap tag 'James Burgess' on 'Burgess,'; a lit carriage window with 'William Pierce' on 'Pierce'. Silhouettes only, never voiced, so the guest limit holds.",
-   "say": "That night, Edward Agar hides in the guard's van. The guard, James Burgess, is in on it. William Pierce rides along."
+   "say": "That night, Edward Agar hides in the guard's van. The guard, James Burgess, is in on it."
   },
   {
    "type": "statement",
@@ -218,7 +218,7 @@
     }
    ],
    "visual_note": "Prison bars close on 'forgery.'; a purse floats toward a name tag 'Fanny Kay' on 'Kay.' and vanishes on 'doesn't.'. New visual needed: purse that never arrives.",
-   "say": "The twist? Agar is jailed for a different crime, forgery. He asks Pierce to pay money to Fanny Kay. Pierce doesn't."
+   "say": "The twist? Agar is jailed for forgery. He asks his partner Pierce to pay Fanny Kay. Pierce doesn't."
   },
   {
    "type": "statement",

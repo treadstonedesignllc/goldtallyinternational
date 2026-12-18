@@ -12,84 +12,272 @@
    "type": "story",
    "setting": "shop",
    "camera": "punch",
-   "prop": {"type": "ring", "pos": "left"},
+   "prop": {
+    "type": "ring",
+    "pos": "left"
+   },
    "title": "The purest gold makes the worst everyday ring.",
-   "highlight": ["purest", "worst"],
-   "characters": [{"who": "tally", "pos": "right", "expr": "surprised", "pose": "point"}],
-   "sfx": [{"at": "purest", "s": "whoosh"}, {"at": "worst", "s": "impact"}, {"at": "ring.", "s": "coin"}],
+   "highlight": [
+    "purest",
+    "worst"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "purest",
+     "s": "whoosh"
+    },
+    {
+     "at": "worst",
+     "s": "impact"
+    },
+    {
+     "at": "ring.",
+     "s": "coin"
+    }
+   ],
    "visual_note": "Hook: a ring stamped '24K' on the left; on 'worst' it wobbles and sags slightly, like soft clay. Tally right, pointing, so the caption band never covers Tally. New visual needed: ring prop with a '24K' stamp and a soft wobble.",
    "say": "The purest gold makes the worst ring for everyday wear."
   },
   {
    "type": "story",
    "setting": "shop",
-   "prop": {"type": "ring", "pos": "right"},
-   "characters": [{"who": "tally", "pos": "left", "expr": "thinking", "pose": "shrug", "emote": "question"}],
-   "bubble": {"who": "tally"},
-   "sfx": [{"at": "Wait,", "s": "whoosh2"}, {"at": "ring?", "s": "ding"}],
+   "prop": {
+    "type": "ring",
+    "pos": "right"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "left",
+     "expr": "thinking",
+     "pose": "shrug",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "Wait,",
+     "s": "whoosh2"
+    },
+    {
+     "at": "ring?",
+     "s": "ding"
+    }
+   ],
    "say": "Wait, how can the best gold make a bad ring?"
   },
   {
    "type": "statement",
    "kicker": "Mohs hardness scale",
    "text": "Pure gold: 2 to 2.5. A fingernail: 2.",
-   "highlight": ["2", "2.5."],
+   "highlight": [
+    "2",
+    "2.5."
+   ],
    "riser": true,
    "source": "Queensborough Community College, CUNY",
-   "with": {"who": "tally", "expr": "surprised", "pose": "explain"},
-   "sfx": [{"at": "Mohs", "s": "whoosh"}, {"at": "2.5.", "s": "impact"}, {"at": "fingernail", "s": "pop"}],
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "Mohs",
+     "s": "whoosh"
+    },
+    {
+     "at": "half.",
+     "s": "impact"
+    },
+    {
+     "at": "fingernail?",
+     "s": "pop"
+    }
+   ],
    "visual_note": "A vertical hardness ruler from 1 to 10 in the middle third: a gold bar marker slides to 2 to 2.5 on 'only', then a fingernail icon lands at 2 on 'fingernail', almost level with the gold. Do not show a nail denting gold (the source compares scale numbers only). New visual needed: Mohs ruler with two markers.",
-   "say": "On the Mohs hardness scale, pure gold scores only 2 to 2.5. A fingernail scores about 2."
+   "say": "On the Mohs hardness scale, pure gold scores only 2 to 2 and a half. A fingernail? About 2."
   },
   {
    "type": "story",
    "setting": "shop",
-   "prop": {"type": "ring", "pos": "left"},
-   "characters": [{"who": "tally", "pos": "right", "expr": "worried", "pose": "explain"}],
-   "sfx": [{"at": "bend", "s": "whoosh"}, {"at": "off!", "s": "impact"}],
+   "prop": {
+    "type": "ring",
+    "pos": "left"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "worried",
+     "pose": "explain"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "bend",
+     "s": "whoosh"
+    },
+    {
+     "at": "off!",
+     "s": "impact"
+    }
+   ],
    "visual_note": "On 'bend' the round 24K ring squashes into an oval; on 'off!' a cartoon finger tugs and the bent ring sticks. New visual needed: ring squash animation.",
-   "say": "So a pure gold ring could easily bend out of shape on your finger, and be hard to get off!"
+   "say": "So a pure gold ring could bend out of shape on your finger, and be hard to get off!"
   },
   {
    "type": "story",
    "setting": "lab",
    "camera": "punch",
    "title": "So how do jewellers fix it?",
-   "highlight": ["fix"],
-   "characters": [{"who": "tally", "pos": "right", "expr": "confident", "pose": "point", "emote": "idea"}],
-   "sfx": [{"at": "But", "s": "impact"}, {"at": "copper", "s": "coin"}, {"at": "zinc,", "s": "coin"}, {"at": "harder.", "s": "impact"}],
+   "highlight": [
+    "fix"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "confident",
+     "pose": "point",
+     "emote": "idea"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "But",
+     "s": "impact"
+    },
+    {
+     "at": "copper",
+     "s": "coin"
+    },
+    {
+     "at": "zinc,",
+     "s": "coin"
+    },
+    {
+     "at": "harder.",
+     "s": "impact"
+    }
+   ],
    "visual_note": "Second hook, about 15 to 19 s: big line 'So how do jewellers fix it?' on screen first. Then a grid of gold atoms; on 'copper' and 'zinc,' smaller copper and grey atoms drop in between them like bricks, and on 'harder.' the grid locks with a flash. New visual needed: alloy atom grid (the alloy scene from 35.json could be reused for the colours).",
    "say": "But jewellers have a fix. They mix in other metals, like copper and zinc, and the gold gets harder."
   },
   {
    "type": "rows",
    "title": "How much of the ring is gold",
-   "rows": [["24 karat", "100%", "pure gold"], ["22 karat", "about 92%", ""], ["18 karat", "75%", ""], ["14 karat", "about 58%", ""]],
+   "rows": [
+    [
+     "24 karat",
+     "100%",
+     "pure gold"
+    ],
+    [
+     "22 karat",
+     "about 92%",
+     ""
+    ],
+    [
+     "18 karat",
+     "75%",
+     ""
+    ],
+    [
+     "14 karat",
+     "about 58%",
+     ""
+    ]
+   ],
    "note": "Source: GIA",
-   "with": {"who": "tally", "expr": "happy", "pose": "explain"},
-   "sfx": [{"at": "22", "s": "pop"}, {"at": "18", "s": "pop"}, {"at": "14", "s": "pop"}],
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "22",
+     "s": "pop"
+    },
+    {
+     "at": "18",
+     "s": "pop"
+    },
+    {
+     "at": "14",
+     "s": "pop"
+    }
+   ],
    "visual_note": "Rows appear one by one on the spoken karat: '22' on '22', '18' on '18', '14' on '14'; the 24 karat row is on screen from the start.",
-   "say": "That's why 22 karat is about 92 percent gold. 18 karat is 75. 14 karat, about 58."
+   "say": "So 22 karat is about 92 percent gold. 18 karat, 75 percent. 14 karat, about 58 percent."
   },
   {
    "type": "statement",
    "kicker": "The twist",
    "text": "The lower the karat, the more durable the jewelry.",
-   "highlight": ["lower", "durable"],
+   "highlight": [
+    "lower",
+    "durable"
+   ],
    "riser": true,
    "source": "GIA",
-   "with": {"who": "tally", "expr": "surprised", "pose": "cheer"},
-   "sfx": [{"at": "twist?", "s": "whoosh"}, {"at": "tougher.", "s": "impact"}, {"at": "durable", "s": "ding"}],
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "twist?",
+     "s": "whoosh"
+    },
+    {
+     "at": "tougher.",
+     "s": "impact"
+    },
+    {
+     "at": "durable",
+     "s": "ding"
+    }
+   ],
    "visual_note": "Two rings side by side, '24K' and '14K'; on 'tougher.' a small bump hits both: the 24K ring dents, the 14K ring bounces back. Keep the dent gentle. New visual needed: twin ring bump test.",
-   "say": "The twist? Lower karat isn't just less gold. It's tougher. GIA says the lower the karat, the more durable the jewelry."
+   "say": "The twist? Lower karat isn't just less gold. It's tougher. The lower the karat, the more durable the ring."
   },
   {
    "type": "statement",
    "kicker": "The rule",
    "text": "For a ring you wear every day: more gold, or more strength.",
-   "highlight": ["gold,", "strength."],
-   "with": {"who": "tally", "expr": "happy", "pose": "point"},
-   "sfx": [{"at": "gold,", "s": "coin"}, {"at": "strength.", "s": "ding"}],
+   "highlight": [
+    "gold,",
+    "strength."
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "gold,",
+     "s": "coin"
+    },
+    {
+     "at": "strength.",
+     "s": "ding"
+    }
+   ],
    "visual_note": "A see-saw under the text: 'more gold' on the left, 'more strength' on the right; it tips each way on the matching word. No product, no price, no advice on which to choose.",
    "say": "So for a ring you wear every day, picking a karat is a choice: more gold, or more strength."
   },
@@ -97,13 +285,33 @@
    "type": "end",
    "line": "Pure gold is soft gold",
    "cta": "Follow Tally for a new gold story every day",
-   "with": {"who": "tally", "expr": "happy", "pose": "wave"},
-   "sfx": [{"at": "Tally.", "s": "coin"}, {"at": "golden.", "s": "coin"}],
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
    "say": "I'm Tally. Stay curious, and stay golden."
   }
  ],
  "caption": "The purest gold makes the worst everyday ring. Pure gold scores only 2 to 2.5 on the Mohs hardness scale, about as hard as a fingernail, so a pure gold ring could easily bend out of shape on your finger. That's why jewellers mix gold with other metals such as copper and zinc: the alloy is harder. 22 karat is about 92 percent gold, 18 karat is 75 percent and 14 karat about 58 percent. GIA puts it simply: the lower the karat, the more durable the jewelry. For a ring you wear every day, the karat is a choice between more gold and more strength.\n\nFollow for a new gold story every day.",
- "hashtags": ["#24k", "#22k", "#18k", "#goldring", "#jewelrytips", "#gold"],
+ "hashtags": [
+  "#24k",
+  "#22k",
+  "#18k",
+  "#goldring",
+  "#jewelrytips",
+  "#gold"
+ ],
  "link": "https://www.goldtallyinternational.com/guides/22k-vs-24k-gold/?utm_source=instagram&utm_medium=social&utm_campaign=tally-pure-gold-soft",
  "sources": [
   "Queensborough Community College (CUNY), Precious metals, gemology course notes (opened by A36 2026-12-18 via search then fetch, full page): \"Hardness: 2-2.5 on Mohs scale in its pure state (softer than a fingernail).\"; \"You would not want to have a pure gold ring because it could easily get bent and deform on your finger and be difficult to remove.\"; \"gold becomes harder when alloyed with various base metals.\"; table 22 K = 91.67%, 14 K = 58.33%. https://www.qcc.cuny.edu/biologicalSciences/faculty/RScal/gems/precmetal.html",
