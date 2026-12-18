@@ -1915,7 +1915,7 @@ KARAT_PAGES = [
       ("How much is 1 tola of 21K gold today?", "Multiply the 21K price per gram by 11.6638, the grams in one tola. The table on this page shows the 21K price per tola live in 36 currencies, before VAT and making charges."),
       ("Why is a Dubai 21K shop rate above 87.5% of the 24K rate?", "The Dubai Gold and Jewellery Group sets each karat's retail rate itself, and its published 21K rate can work out above 0.875 times its 24K rate (the section above shows the latest figures). Our table values 21K at exactly 87.5% of the world price, so it shows the gold content only."),
       ("Where is 21K gold most common?", "Saudi Arabia, Egypt, the wider Gulf and Bangladesh, where BAJUS publishes a 21K rate per vori. The <a href='/gold-price/sar/'>gold price in Saudi Arabia</a> and <a href='/gold-price/egp/'>gold price in Egypt</a> pages show 21K in local currency.")]),
-    (18, "750", "75%", "18K Gold Price Today: 750 Gold per Gram, Ounce and Tola", "18K gold price today: 750 gold per gram, ounce and tola",
+    (18, "750", "75%", "18K Gold Price Per Gram Today: 18 Karat (750) Gold Rate", "18K gold price today: 18 karat (750) gold per gram, ounce and tola",
      "18K gold price per gram, per 10 grams and per ounce in 36 currencies, with a value calculator.",
      ["18K gold is 75% pure and hallmarked 750. It is the international standard for fine jewellery, watches and diamond settings.",
       "The 18K price per gram is the 24K price multiplied by 0.75.",
@@ -2340,6 +2340,12 @@ def karat_page(k, mark, pct, title, h1, desc, paras, faqs):
         lede = ("<strong>The 18K gold price today is the 24K price per gram multiplied by 0.75, because 18 karat gold is hallmarked 750 (75% pure).</strong>" + _k18_lede() +
                 " Jewellers add tax and making charges, and buyers pay less than this gold value.")
         meta = "18K gold price today: live 750 gold price per gram, 10 grams and ounce in 36 currencies, plus the latest India, UAE and Bangladesh 18K shop rates."
+        if ref_has("USD") and ref_has("EUR") and ref_has("GBP"):
+            # Dated per gram figures first in the snippet (A41, 18 Dec, queue row 23); refreshed at every build
+            m = lambda c: money_ref(ref_karat_g(18), c)
+            day = f'{REF["updated"].day} {REF["updated"].strftime("%b")}'
+            meta = (f"{day}: 18K gold {m('USD')} a gram, {m('EUR')}, {m('GBP')}. Live 18 karat (750) price per gram and ounce "
+                    "in 36 currencies, with India, UAE and BAJUS 18K rates.")
         u = _k18_local()
         local = f'<section class="band"><div class="wrap prose">{u}</div></section>' if u else ""
     if k in _KMETHOD:
