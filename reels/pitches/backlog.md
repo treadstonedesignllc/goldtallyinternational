@@ -202,7 +202,7 @@ Added 2026-12-18 by A13: pitches 91 to 100, every source opened that day (web fe
 - Hashtags idea: #rosegold #18k #jewelry #jewelrytips #goldring
 - Note: keep apart from 35.json (white gold): one line at most. Gem Society is an education site; the Perth Mint is a government-owned mint (no products named on screen).
 
-### 87. [practical] Pure 24K gold is too soft for most rings (added 2026-12-17) pattern: practical
+### 87. [practical] Pure 24K gold is too soft for most rings (added 2026-12-17) pattern: practical DRAFTED reels/drafts/2026-12-18-pure-gold-too-soft-for-rings.json
 - Format: practical (karats), channel IG. Links to /guides/22k-vs-24k-gold/.
 - Hook: The purest gold makes the worst everyday ring.
 - Learns: Pure gold is only 2 to 2.5 on the Mohs hardness scale, softer than a fingernail. A pure gold ring could easily bend and deform on your finger, so jewellers alloy gold with metals such as copper and zinc to make it harder. 22K is about 92% gold, 18K 75%, 14K 58%.
