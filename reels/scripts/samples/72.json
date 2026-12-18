@@ -1,1 +1,116 @@
-{}
+{
+ "id": "sample-72",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "music": "curious",
+ "title": "Scientists made gold just one atom thick",
+ "lesson": "In 2024 researchers at Linköping University in Sweden reported goldene: sheets of gold a single atom layer thick. Gold atoms tend to lump together, so the team freed one-atom gold layers trapped inside a titanium gold carbide crystal using Murakami's reagent, a hundred-year-old etching recipe used by Japanese smiths. The etching has to be done in the dark, because in light the reaction makes cyanide, which dissolves gold.",
+ "surprise": "The thinnest gold sheet was freed with an old Japanese knife-making recipe, and only works with the lights off.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "lab",
+   "camera": "punch",
+   "prop": {"type": "goldsheet", "pos": "right", "flat_cue": "sheet"},
+   "title": "Scientists made gold just one atom thick.",
+   "highlight": ["one", "atom"],
+   "characters": [{"who": "tally", "pos": "center", "expr": "surprised", "pose": "point"}],
+   "sfx": [{"at": "Scientists", "s": "whoosh2"}, {"at": "sheet", "s": "pop"}, {"at": "atom", "s": "impact"}, {"at": "thick!", "s": "coin"}],
+   "say": "Scientists made a sheet of gold just one atom thick!"
+  },
+  {
+   "type": "story",
+   "setting": "lab",
+   "characters": [{"who": "tally", "pos": "center", "expr": "thinking", "pose": "think", "emote": "question"}],
+   "bubble": {"who": "tally"},
+   "sfx": [{"at": "But", "s": "whoosh2"}, {"at": "flat.", "s": "pop"}, {"at": "do", "s": "pop"}],
+   "say": "But gold hates lying flat. So how do you even do that?"
+  },
+  {
+   "type": "goldene",
+   "mode": "clump",
+   "title": "Gold's bad habit",
+   "spread_cue": "Spread",
+   "cue": "ball",
+   "with": {"who": "tally", "expr": "surprised", "pose": "explain"},
+   "sfx": [{"at": "Gold", "s": "whoosh"}, {"at": "lump", "s": "pop"}, {"at": "Spread", "s": "riser"}, {"at": "ball", "s": "impact"}, {"at": "blob.", "s": "coin"}],
+   "say": "Gold atoms love to lump together. Spread them thin, and they ball up into a blob."
+  },
+  {
+   "type": "goldene",
+   "mode": "sandwich",
+   "title": "Trapped in a crystal",
+   "cue": "gold",
+   "stuck_cue": "stuck",
+   "with": {"who": "tally", "expr": "thinking", "pose": "explain"},
+   "sfx": [{"at": "Sweden,", "s": "whoosh"}, {"at": "gold", "s": "ding"}, {"at": "catch?", "s": "pop"}, {"at": "stuck", "s": "impact"}, {"at": "titanium", "s": "whoosh2"}],
+   "say": "In Sweden, a university team had layers of gold one atom thick. The catch? They were stuck inside a crystal of titanium and carbon."
+  },
+  {
+   "type": "goldene",
+   "mode": "smith",
+   "title": "An old recipe",
+   "chance_cue": "chance,",
+   "cue": "hundred-year-old",
+   "smith_cue": "Japanese",
+   "etch_cue": "etch",
+   "bottle_label": "Murakami's",
+   "with": {"who": "tally", "expr": "happy", "pose": "point"},
+   "sfx": [{"at": "chance,", "s": "whoosh2"}, {"at": "hundred-year-old", "s": "impact"}, {"at": "Japanese", "s": "ding"}, {"at": "etch", "s": "pop"}, {"at": "knife", "s": "whoosh"}],
+   "say": "Then, by chance, they found a hundred-year-old recipe from Japanese smiths, used to etch steel in knife making."
+  },
+  {
+   "type": "goldene",
+   "mode": "dark",
+   "title": "The twist",
+   "cue": "dark.",
+   "light_cue": "light,",
+   "cn_cue": "cyanide,",
+   "dissolve_cue": "dissolves",
+   "riser": true,
+   "with": {"who": "tally", "expr": "surprised", "pose": "shrug"},
+   "sfx": [{"at": "twist.", "s": "whoosh2"}, {"at": "dark.", "s": "impact"}, {"at": "light,", "s": "pop"}, {"at": "cyanide,", "s": "riser"}, {"at": "dissolves", "s": "impact"}],
+   "say": "And here's the twist. It only works in the dark. In light, the reaction makes cyanide, and cyanide dissolves gold."
+  },
+  {
+   "type": "goldene",
+   "mode": "sheet",
+   "title": "Gold set free",
+   "cue": "dissolved,",
+   "name_cue": "goldene,",
+   "semi_cue": "semiconductor.",
+   "top_label": "2024: gold set free",
+   "with": {"who": "tally", "expr": "happy", "pose": "cheer"},
+   "sfx": [{"at": "dark,", "s": "whoosh"}, {"at": "dissolved,", "s": "riser"}, {"at": "goldene,", "s": "impact"}, {"at": "semiconductor.", "s": "ding"}],
+   "say": "So in the dark, the crystal slowly dissolved, and the gold was left behind. They called it goldene, and it can even become a semiconductor."
+  },
+  {
+   "type": "story",
+   "setting": "lab",
+   "prop": {"type": "goldsheet", "pos": "right", "flat_cue": "gold"},
+   "characters": [{"who": "tally", "pos": "center", "expr": "happy", "pose": "cheer", "emote": "idea"}],
+   "bubble": {"who": "tally"},
+   "sfx": [{"at": "gold", "s": "pop"}, {"at": "recipe", "s": "ding"}, {"at": "off!", "s": "coin"}],
+   "say": "So the world got gold one atom thick, thanks to an old smith's recipe and the lights switched off!"
+  },
+  {
+   "type": "end",
+   "line": "Gold, one atom thick",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {"who": "tally", "expr": "happy", "pose": "wave"},
+   "sfx": [{"at": "thick.", "s": "impact"}, {"at": "golden.", "s": "coin"}],
+   "say": "Gold, one atom thick. I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Scientists made gold just one atom thick.\n\nIn April 2024, researchers at Linköping University in Sweden reported goldene: sheets of gold only a single atom layer thick. The hard part is that gold atoms tend to lump together. The team already had one-atom gold layers, but they were stuck inside a crystal of titanium gold carbide.\n\nBy chance, they found Murakami's reagent, a hundred-year-old recipe used by Japanese smiths to etch steel in knife making. The twist: the etching must be done in the dark, because in light the reaction makes cyanide, and cyanide dissolves gold. In the dark, the crystal slowly dissolved and the gold was left behind. At one atom thick, gold can even become a semiconductor.\n\nFollow for a new gold story every day.",
+ "hashtags": ["#gold", "#science", "#goldene", "#chemistry", "#didyouknow", "#goldfacts"],
+ "link": "https://www.goldtallyinternational.com/guides/gold-karats-explained/?utm_source=instagram&utm_medium=social&utm_campaign=tally-goldene",
+ "sources": [
+  "Linköping University news, 16 April 2024, A single atom layer of gold: researchers create goldene (opened by the builder 2026-12-18): 'sheets of gold only a single atom layer thick. The material has been termed goldene.'; 'the metal's tendency to lump together'; 'gold is embedded between layers of titanium and carbon'; 'By chance, Lars Hultman found a method that has been used in Japanese forging art for over a hundred years'; 'Murakami's reagent, which etches away carbon residue and changes the colour of steel in knife making'; 'The etching must also be carried out in the dark as cyanide develops in the reaction when it is struck by light, and it dissolves gold.'; 'if single-atom-layer thick, the gold can become a semiconductor instead'; Nature Synthesis, published online 16 April 2024. https://liu.se/en/news-item/ett-atomlager-guld-liu-forskare-skapar-gulden",
+  "ScienceDaily, 16 April 2024 (Linköping University release, opened 2026-12-18): same dark and cyanide wording; findings published in Nature Synthesis. https://www.sciencedaily.com/releases/2024/04/240416115933.htm",
+  "Scientific American (opened 2026-12-18): 'freestanding, single-atom-thick sheets of gold'; 'The good news was that we had gold layers that were just one atom thick... The bad news was that they were stuck inside the host crystal' (Lars Hultman); 'a century-old technique for etching Japanese swords and other metals'. https://www.scientificamerican.com/article/atom-thick-gold-coating-sparks-scientific-goldene-rush/",
+  "The Debrief (opened 2026-12-18): 'individual gold atoms tend to clump together, resulting in a 3D glob of gold'; 'as the etched titanium gold carbide slowly dissolved away, the desired single-atom layer of gold was left behind'; 'used by Japanese smiths to etch metals for things like art and knife making'. https://thedebrief.org/physics/first-ever-2d-single-atom-layer-of-gold-created-using-100-year-old-japanese-etching-technique",
+  "Singularity Hub, 18 April 2024 (opened 2026-12-18): 'its atoms tend to clump together'; 'a century-old technique developed by Japanese knife makers'; 'the goldene flakes were semiconductors'. https://singularityhub.com/2024/04/18/scientists-make-atomically-thin-gold-with-century-old-japanese-knife-making-technique/"
+ ],
+ "notes": "Built from backlog pitch 97 (slot 6, 2026-12-18; no READY drafts; two-part starts 19 Dec). Builder searched, then opened LiU, ScienceDaily, Scientific American, The Debrief and Singularity Hub; every voice line confirmed. 'In Sweden, a university team' in the voice (name on screen only, to avoid a mispronounced Linköping). 'Stuck inside' is Hultman's own word (SciAm). No thickness comparison with gold leaf (not on the opened pages). New scene type goldene (clump, sandwich, smith, dark, sheet) and hook prop goldsheet."
+}
