@@ -60,7 +60,7 @@ Added 2026-12-18 by A13: pitches 91 to 100, every source opened that day (web fe
 - Visuals: nesting dolls opening into coffins on "nested like dolls"; a scale with a coffin on one side and a row of people on the other on "110 kg"; the mask lifting out of the gold coffin on "inside".
 - Note: dates of opening the coffins differ across sources (1923 to 1925): no year for the coffin opening; the tomb was found in 1922. Do not repeat 11.json (mask still shines, aqua regia): mention the mask only as the payoff. No "how many men to lift" (not on the pages).
 
-### 95. Toronto's bank towers have gold in their windows (added 2026-12-18)
+### 95. Toronto's bank towers have gold in their windows (added 2026-12-18) USED 2026-12-18 slot 2 (68.json)
 - Format: everyday place + surprising fact (Canada), channel YT and IG.
 - Hook: Two Toronto skyscrapers have 2,500 ounces of gold in their windows.
 - Learns: Royal Bank Plaza in Toronto, built from 1976 to 1979, has about 14,000 windows. Over 2,500 ounces of gold, about 70.9 kg, is built into them as a very thin coating of 24 karat gold.
