@@ -70,4 +70,6 @@ guide("how-to-buy-gold-for-a-wedding", "How to buy gold for a wedding: budget, k
             ("How can I plan the cost of wedding gold in advance?", "Set a target weight for each piece, price it at today's rate plus making charges and tax, and use a savings planner to see the monthly amount needed.")],
       tools=[("/tools/jewellery-price-calculator/", "Jewellery Price Calculator"), ("/tools/gold-savings-planner/", "Gold Savings Planner"), ("/gold-price/inr/", "Gold price in Indian rupees")],
       keyfigs=[("India GST on jewellery", "3%"), ("Bangladesh VAT", "Tk 2,500 per bhori"), ("UAE VAT on jewellery", "5%")],
-      howto=_wd_steps, date="2026-12-09", updated="2026-12-15", cat="howto")
+      howto=_wd_steps, date="2026-12-09", updated="2026-12-15", cat="howto",
+      sources=[('World Gold Council: jewellery demand and trade, India gold market series (January 2023)', 'https://www.gold.org/goldhub/research/jewellery-demand-and-trade-india-gold-market-series'),
+               ('Press Information Bureau, Ministry of Consumer Affairs: hallmarking and HUID (March 2023)', 'https://pib.gov.in/PressReleasePage.aspx?PRID=1904262')])

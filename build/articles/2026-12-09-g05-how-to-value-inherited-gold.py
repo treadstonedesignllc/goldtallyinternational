@@ -56,4 +56,5 @@ guide("how-to-value-inherited-gold", "How to value inherited gold: a step by ste
             ("Are inherited gold sovereigns free of capital gains tax in the UK?", "HMRC treats sovereigns minted in 1837 or later and Britannia coins as sterling currency, which is exempt from capital gains tax.")],
       tools=[("/my-gold/", "My Gold Vault"), ("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/karat-purity-converter/", "Karat and Purity")],
       keyfigs=[("UK nil rate band", "£325,000"), ("US basis", "Value at date of death"), ("India LTCG on gold", "12.5% after 24 months")],
-      howto=_ih_steps, date="2026-12-09", cat="howto")
+      howto=_ih_steps, date="2026-12-09", cat="howto",
+      sources=[('GOV.UK: valuing the estate of someone who has died', 'https://www.gov.uk/valuing-estate-of-someone-who-died/estimate-estate-value')])

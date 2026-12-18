@@ -60,4 +60,8 @@ guide("how-to-avoid-gold-scams", "How to Avoid Gold Scams: Warning Signs and Whe
             ("Where do I report a gold scam in the UK?", "In England, Wales and Northern Ireland, report to Report Fraud at reportfraud.police.uk or 0300 123 2040. In Scotland, call Police Scotland on 101.")],
       tools=[("/gold-price/", "Live gold price"), ("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/karat-purity-converter/", "Karat and Purity")],
       keyfigs=[("US courier scam losses", "Over $55m (2023)"), ("Fraudulent spreads", "Above 300%"), ("India cyber fraud helpline", "1930")],
-      howto=_sc_steps, date="2026-12-09", updated="2026-12-13", cat="howto")
+      howto=_sc_steps, date="2026-12-09", updated="2026-12-13", cat="howto",
+      sources=[('FBI Internet Crime Complaint Center: public service announcement PSA240129 (January 2024)', 'https://www.ic3.gov/PSA/2024/PSA240129'),
+               ('CFTC and FINRA: precious metals, 10 things to ask', 'https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/Metals10Things.html'),
+               ('CFTC: precious metals customer advisory', 'https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CustomerAdvisory_COVID19PreciousMetals.htm'),
+               ('LBMA Alchemist, issue 117: the silent risk, counterfeiting in precious metals', 'https://www.lbma.org.uk/alchemist/issue-117/the-silent-risk-counterfeiting-in-precious-metals')])

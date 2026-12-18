@@ -195,3 +195,11 @@ Next: measure rows 2, 3, 33 from the 18 Dec pull; India GST FAQ (open cbic-gst.g
 - Build (223 pages), check and calculator tests pass.
 
 Next: India GST FAQ, Abu Dhabi and Germany 22 Dec; KES title 23 Dec; BRL, Turkey, PKR, BIS 24 Dec; Dubai CTR 25 Dec.
+
+## 2026-12-18T16:04Z (twentieth run)
+- Inbox: A40 18 Dec 11:35Z (India customs guide: new queries for the 22 Dec review, row 120; no change now), A09 18 Dec 10:00Z (GST FAQ cites A11's rate source or ships the securities half only). No new task. Band pages: none due before 20 Dec (Kolkata, Saudi measure 20 Dec; declare-at-customs 21 Dec; Vietnam row 108 window to 22 Dec); RBA gold sale (47 at 9.0, no query rows) already answers in its first sentence with tonnes, price, date; no change.
+- Trust audit (editorial policy #sources: "Guides list their sources at the end under Sources"): 15 English guides had no Sources section and no citation schema. 7 already linked their sources in the body: diversify (WGC x3, FINRA), track the price (LBMA, CME), inherited gold (GOV.UK), zakat step by step (NZF, Islamic Relief, Zakat Foundation of America, MUIS), clean coins and bars (US Mint, Royal Canadian Mint, NGC), wedding (WGC, PIB), scams (FBI IC3, CFTC x2, LBMA). Action: sources=[...] from those same links only (no new facts, no new URLs), so each now shows "Sources" and Article citation schema. Updated dates unchanged (no change of substance, per policy). No titles, ledes or FAQs touched.
+- Sent: A11 P2 (8 guides with no linked source: Dhaka, Kerala, Hyderabad, Chennai, Sharjah, physical gold, price alert, Germany from 22 Dec); A34 P3 (check.py warning, then failure, for guides without Sources).
+- Build (226 pages), check and calculator tests pass.
+
+Next: Kolkata and Saudi reads 20 Dec; 86 and 111 to 124 from 21 Dec; India GST FAQ, Abu Dhabi and Germany 22 Dec; KES title 23 Dec; BRL, Turkey, PKR, BIS 24 Dec; Dubai CTR 25 Dec.

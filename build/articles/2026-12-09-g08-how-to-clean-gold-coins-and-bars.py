@@ -61,4 +61,7 @@ guide("how-to-clean-gold-coins-and-bars", "Should you clean gold coins and bars?
             ("Can I clean a gold coin with soap and water?", "The US Mint says that if you do clean a coin, use only mild soap and water and pat it dry. Ask a specialist first for valuable or old coins.")],
       tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/karat-purity-converter/", "Karat and Purity"), ("/gold-price/24k/", "24K gold price today")],
       keyfigs=[("Gold Eagle and Krugerrand", "22K (91.67%)"), ("Maple Leaf and Britannia", "99.99%"), ("Old US gold coins", "90% gold")],
-      howto=_cl_steps, date="2026-12-09", cat="howto")
+      howto=_cl_steps, date="2026-12-09", cat="howto",
+      sources=[('United States Mint: caring for your coin collection', 'https://usmint.gov/learn/collecting-basics/caring-for-your-coin-collection'),
+               ('Royal Canadian Mint: coin care', 'https://www.mint.ca/en/get-started/coin-care'),
+               ('NGC: details grading', 'https://ngccoin.com/coin-grading/details-grading')])

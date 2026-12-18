@@ -70,4 +70,8 @@ guide("how-to-diversify-with-gold", "How Much Gold in a Portfolio? Research Test
             ("Is gold always a safe asset?", "No. According to the World Gold Council, gold rose close to 30% in 2010 and fell close to 30% in 2013, and it has underperformed over some medium term periods.")],
       tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/gold-savings-planner/", "Gold Savings Planner"), ("/gold-price/", "Live gold price")],
       keyfigs=[("WGC weights tested", "2.5% to 10%"), ("Central bank gold", "36,520.7 t"), ("Share of global reserves", "26.7%")],
-      howto=_dv_steps, date="2026-12-09", updated="2026-12-14", cat="howto")
+      howto=_dv_steps, date="2026-12-09", updated="2026-12-14", cat="howto",
+      sources=[('World Gold Council: Gold as a strategic asset, 2026 edition (4 February 2026)', 'https://www.gold.org/goldhub/research/gold-strategic-asset-2026-edition/20450'),
+               ("World Gold Council: You asked, we answered, gold's optimal portfolio weight in various macro scenarios (4 December 2026)", 'https://www.gold.org/goldhub/gold-focus/2026/12/you-asked-we-answered-what-golds-optimal-portfolio-weight-various-macro'),
+               ('World Gold Council: official gold reserves (IMF data)', 'https://www.gold.org/goldhub/data/official-gold-reserves'),
+               ('FINRA: rebalancing your portfolio', 'https://www.finra.org/investors/learn-to-invest/key-investing-concepts/rebalancing-your-portfolio')])

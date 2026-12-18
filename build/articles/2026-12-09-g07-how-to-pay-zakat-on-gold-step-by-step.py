@@ -72,4 +72,8 @@ guide("how-to-pay-zakat-on-gold-step-by-step", "How to pay zakat on gold: a step
             ("Do I pay zakat on gold I am keeping for my daughter?", "Zakat is due on wealth you own. If the gold already belongs to your daughter, it is her wealth, not yours. Ask your scholar about gifts that have not yet been handed over.")],
       tools=[("/tools/zakat-on-gold-calculator/", "Zakat on Gold calculator"), ("/tools/karat-purity-converter/", "Karat and Purity"), ("/gold-price/24k/", "24K gold price today")],
       keyfigs=[("Rate (lunar year)", "2.5%"), ("Rate (solar year, AAOIFI)", "2.577%"), ("Lunar year", "354 days")],
-      howto=_zk_steps, date="2026-12-09", cat="howto")
+      howto=_zk_steps, date="2026-12-09", cat="howto",
+      sources=[('National Zakat Foundation (UK): nisab', 'https://www.nzf.org.uk/nisab'),
+               ('Islamic Relief: nisab', 'https://islamic-relief.org/nisab/'),
+               ('Zakat Foundation of America: is there zakat on jewelry?', 'https://zakat.org/is-there-zakat-on-jewelry'),
+               ('MUIS (Islamic Religious Council of Singapore), Office of the Mufti: fatwa on zakat on gold jewellery', 'https://www.muis.gov.sg/officeofthemufti/Fatwa/Zakat-On-Gold-Jewellery')])

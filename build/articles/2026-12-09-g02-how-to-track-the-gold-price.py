@@ -67,4 +67,6 @@ guide("how-to-track-the-gold-price", "How to track the gold price: spot, benchma
             ("Why do websites show slightly different gold prices?", "Some show spot, some show the front month COMEX futures price, and some update at different times. Check the source and time stamp of each.")],
       tools=[("/gold-price/", "Live gold price"), ("/alerts/", "Gold price alerts"), ("/tools/gold-unit-converter/", "Unit Converter")],
       keyfigs=[("LBMA auctions", "10:30 and 15:00 UK"), ("COMEX contract", "100 troy oz"), ("1 troy ounce", "31.1035 g")],
-      howto=_tr_steps, date="2026-12-09", cat="howto")
+      howto=_tr_steps, date="2026-12-09", cat="howto",
+      sources=[('LBMA: LBMA Gold Price', 'https://www.lbma.org.uk/prices-and-data/lbma-gold-price/lbma-gold-price'),
+               ('CME Group: gold futures and options fact card (PDF)', 'https://www.cmegroup.com/content/dam/cmegroup/market-regulation/files/gold-futures-and-options-fact-card.pdf')])
