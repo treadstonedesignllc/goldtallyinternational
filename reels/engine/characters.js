@@ -158,6 +158,23 @@ function coin(o) {
 
 function drawChar(id, o) { return CAST[id] && CAST[id].kind === "coin" ? coin(o) : (CAST[id] ? human(id, o) : ""); }
 
+/* ---------- Royal Bank Plaza style gold towers (68.json): faceted sawtooth glass towers, gold coated windows ---------- */
+// one faceted gold tower: left x, top y, width, height, storeys; id = unique gradient prefix; dim = 0..1 darkening (0 = full gold)
+function goldTower(x, y, w, h, storeys, id, grey) {
+  const n = Math.max(3, Math.round(w / 64)), fw = w / n, out = [];
+  const L = grey ? ["#9AA6B6", "#6A7688"] : ["#FFEFB0", "#E8B442"], D = grey ? ["#5E6A7C", "#3A4454"] : ["#C98E2A", "#7A5210"];
+  out.push(`<defs><linearGradient id="${id}l" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${L[0]}"/><stop offset="1" stop-color="${L[1]}"/></linearGradient><linearGradient id="${id}d" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${D[0]}"/><stop offset="1" stop-color="${D[1]}"/></linearGradient></defs>`);
+  for (let k = 0; k < n; k++) {
+    const x0 = x + k * fw, x1 = x0 + fw, xm = x0 + fw * .5, top = y + (Math.abs(k - (n - 1) / 2) / ((n - 1) / 2 || 1)) * h * .06;
+    out.push(`<path d="M${x0.toFixed(1)} ${(top + 14).toFixed(1)} L${xm.toFixed(1)} ${top.toFixed(1)} L${xm.toFixed(1)} ${y + h} L${x0.toFixed(1)} ${y + h}Z" fill="url(#${id}l)"/>`);
+    out.push(`<path d="M${xm.toFixed(1)} ${top.toFixed(1)} L${x1.toFixed(1)} ${(top + 14).toFixed(1)} L${x1.toFixed(1)} ${y + h} L${xm.toFixed(1)} ${y + h}Z" fill="url(#${id}d)"/>`);
+  }
+  const fl = h / storeys;
+  for (let f = 1; f < storeys; f++) out.push(`<path d="M${x} ${(y + h * .06 + f * fl * .94).toFixed(1)} L${x + w} ${(y + h * .06 + f * fl * .94).toFixed(1)}" stroke="${grey ? "#2A3240" : "#5E3F0A"}" stroke-width="${fl > 18 ? 2.4 : 1.6}" opacity=".45"/>`);
+  out.push(`<path d="M${x + fw * .2} ${y + 40} L${x + fw * .2} ${y + h - 20}" stroke="#FFFFFF" stroke-width="6" opacity="${grey ? .12 : .35}" stroke-linecap="round"/>`);
+  return out.join("");
+}
+
 /* ---------- settings (full 1080 x 1920 backdrops, three parallax layers) ---------- */
 function setting(name) {
   const L = (cls, svg) => `<div class="layer ${cls}"><svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">${svg}</svg></div>`;
@@ -272,6 +289,18 @@ function setting(name) {
       L("near", `<path d="M-40 1580 Q200 1520 460 1560 Q760 1600 1120 1540 L1120 1960 L-40 1960Z" fill="#4A3A2E"/><path d="M-40 1580 Q200 1520 460 1560 Q760 1600 1120 1540" stroke="#7A6044" stroke-width="12" fill="none"/>` +
         [[60, 1570], [180, 1555], [900, 1560], [1010, 1548]].map(([x, y]) => Array.from({ length: 6 }, (_, i) => `<path d="M${x + i * 12} ${y} q${(i - 3) * 5} -50 ${(i - 3) * 8} -${70 + (i % 3) * 20}" stroke="#7A8A3A" stroke-width="6" fill="none" stroke-linecap="round"/>`).join("")).join("") +
         `<ellipse cx="760" cy="1640" rx="90" ry="34" fill="#5E4A3A"/><ellipse cx="300" cy="1700" rx="120" ry="40" fill="#5E4A3A"/>`);
+    case "city": return L("far", `<defs><linearGradient id="cysk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#101A3E"/><stop offset=".45" stop-color="#3A3A6E"/><stop offset=".75" stop-color="#C9705A"/><stop offset="1" stop-color="#FFB870"/></linearGradient><radialGradient id="cysun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFF2C0" stop-opacity=".95"/><stop offset=".4" stop-color="#FFC86A" stop-opacity=".6"/><stop offset="1" stop-color="#FFB050" stop-opacity="0"/></radialGradient><linearGradient id="cyhall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE7A0" stop-opacity=".85"/><stop offset="1" stop-color="#B07D22" stop-opacity=".9"/></linearGradient></defs><rect width="1080" height="1920" fill="url(#cysk)"/>` +
+        Array.from({ length: 30 }, (_, i) => `<circle cx="${(i * 197) % 1080}" cy="${50 + (i * 131) % 520}" r="${i % 3 ? 2 : 3.2}" fill="#FFFFFF" opacity=".5"/>`).join("") +
+        `<circle cx="560" cy="1060" r="420" fill="url(#cysun)"/>` +
+        `<path d="M470 1250 L470 640 L478 640 L478 520 L484 300 L490 520 L496 640 L504 640 L504 1250Z" fill="#2A2C4E" opacity=".8"/><ellipse cx="487" cy="660" rx="30" ry="18" fill="#2A2C4E" opacity=".8"/>` +
+        [[330, 820, 120], [420, 900, 90], [560, 760, 110], [660, 860, 120], [180, 960, 120], [890, 900, 120], [990, 980, 100]].map(([x, y, w], k) => `<rect x="${x}" y="${y}" width="${w}" height="${1250 - y}" fill="${k % 2 ? "#2E3456" : "#3A3E62"}"/>` + Array.from({ length: 12 }, (_, j) => `<rect x="${x + 14 + (j % 3) * (w - 28) / 3}" y="${y + 24 + Math.floor(j / 3) * 46}" width="${(w - 28) / 3 - 10}" height="18" fill="#FFD98A" opacity="${.15 + ((j * 7 + k) % 4) * .12}"/>`).join("")).join("") +
+        goldTower(40, 600, 300, 650, 41, "cyta") + goldTower(780, 860, 240, 390, 26, "cytb") +
+        `<path d="M330 1250 L330 1120 L780 1040 L780 1250Z" fill="url(#cyhall)"/>` + Array.from({ length: 9 }, (_, k) => `<path d="M${380 + k * 50} ${1110 - k * 9} L${380 + k * 50} 1250" stroke="#7A5210" stroke-width="4" opacity=".5"/>`).join("") +
+        `<rect x="-40" y="1250" width="1160" height="360" fill="#2A2438"/><path d="M-40 1380 L1120 1380" stroke="#F0C75A" stroke-width="6" stroke-dasharray="60 50" opacity=".45"/>` +
+        `<path d="M40 1250 L340 1250 L300 1600 L-40 1600Z" fill="#FFD36A" opacity=".10"/><path d="M780 1250 L1020 1250 L1120 1600 L760 1600Z" fill="#FFD36A" opacity=".10"/>`) +
+      L("near", `<path d="M-40 1560 L1120 1560 L1120 1960 L-40 1960Z" fill="#3A3346"/><path d="M-40 1560 L1120 1560" stroke="#6A5E78" stroke-width="12"/>` +
+        Array.from({ length: 8 }, (_, k) => `<path d="M${k * 150} 1566 L${k * 150 - 40} 1960" stroke="#2A2434" stroke-width="5"/>`).join("") +
+        [[90, 1560], [990, 1560]].map(([x, y]) => `<rect x="${x - 5}" y="${y - 260}" width="10" height="260" fill="#1E1A28"/><path d="M${x} ${y - 260} q40 0 46 24" stroke="#1E1A28" stroke-width="10" fill="none"/><circle cx="${x + 46}" cy="${y - 228}" r="14" fill="#FFE7A0"/><circle cx="${x + 46}" cy="${y - 228}" r="44" fill="#FFE7A0" opacity=".18"/>`).join(""));
     case "desert": return L("far", `<defs><linearGradient id="dsk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1E2A5A"/><stop offset=".45" stop-color="#7A3E5A"/><stop offset=".8" stop-color="#E0784A"/><stop offset="1" stop-color="#F2A65A"/></linearGradient></defs><rect width="1080" height="1920" fill="url(#dsk)"/><circle cx="260" cy="980" r="130" fill="#FFD08A" opacity=".9"/>` +
         `<path d="M-40 1120 L80 1120 L80 1060 L110 1040 L140 1060 L140 1120 L230 1120 L230 960 L240 940 L250 960 L250 1120 L330 1120 Q380 1030 430 1120 L560 1120 L560 1040 L610 1010 L660 1040 L660 1120 L760 1120 L760 930 L770 910 L780 930 L780 1120 L850 1120 Q900 1040 950 1120 L1120 1120 L1120 1240 L-40 1240Z" fill="#3A2238" opacity=".85"/>` +
         `<path d="M-40 1220 Q260 1120 560 1210 Q820 1140 1120 1200 L1120 1400 L-40 1400Z" fill="#C9844A"/><path d="M-40 1320 Q300 1240 640 1310 Q880 1260 1120 1300 L1120 1500 L-40 1500Z" fill="#B0703C"/>` +

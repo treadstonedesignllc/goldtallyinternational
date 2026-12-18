@@ -1,1 +1,113 @@
-{}
+{
+ "id": "sample-68",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "music": "upbeat",
+ "title": "These towers have real gold in their windows",
+ "lesson": "Royal Bank Plaza in Toronto, two towers of 41 and 26 storeys built from 1976 to 1979, has about 14,000 windows coated with a very thin layer of 24 karat gold, about 2,500 ounces in all. The gold is there to help insulate the buildings and cut heating bills.",
+ "surprise": "The gold on these skyscrapers is not decoration: a very thin gold coat on the glass helps keep the heat inside.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "city",
+   "camera": "punch",
+   "title": "These towers have real gold in their windows.",
+   "highlight": ["real", "gold"],
+   "characters": [{"who": "tally", "pos": "center", "expr": "surprised", "pose": "point"}],
+   "sfx": [{"at": "towers", "s": "whoosh2"}, {"at": "gold", "s": "impact"}, {"at": "Thousands", "s": "coin"}],
+   "say": "These two towers have real gold in their windows. Thousands of ounces of it!"
+  },
+  {
+   "type": "story",
+   "setting": "city",
+   "characters": [{"who": "tally", "pos": "center", "expr": "thinking", "pose": "think", "emote": "question"}],
+   "bubble": {"who": "tally"},
+   "sfx": [{"at": "So", "s": "whoosh2"}, {"at": "window?", "s": "pop"}, {"at": "closer", "s": "whoosh"}],
+   "say": "So why would anyone put gold in a window? Let's take a closer look."
+  },
+  {
+   "type": "plaza",
+   "mode": "skyline",
+   "title": "Two towers in Canada",
+   "plaza_cue": "Plaza",
+   "city_cue": "Toronto,",
+   "a_cue": "41",
+   "b_cue": "26",
+   "year_cue": "1976",
+   "with": {"who": "tally", "expr": "confident", "pose": "explain"},
+   "sfx": [{"at": "Plaza", "s": "riser"}, {"at": "Toronto,", "s": "pop"}, {"at": "41", "s": "ding"}, {"at": "26", "s": "ding"}, {"at": "1976", "s": "whoosh"}],
+   "say": "This is Royal Bank Plaza in Toronto, Canada. Two towers, 41 and 26 storeys tall, built from 1976 to 1979."
+  },
+  {
+   "type": "plaza",
+   "mode": "windows",
+   "title": "Count the windows",
+   "count_cue": "14,000",
+   "coat_cue": "coated",
+   "with": {"who": "tally", "expr": "surprised", "pose": "point"},
+   "sfx": [{"at": "14,000", "s": "riser"}, {"at": "every", "s": "whoosh"}, {"at": "coated", "s": "impact"}, {"at": "gold.", "s": "coin"}],
+   "say": "Together, they have about 14,000 windows. And every single one is coated with gold."
+  },
+  {
+   "type": "plaza",
+   "mode": "ounces",
+   "title": "How much gold?",
+   "cue": "2,500",
+   "glass_cue": "glass.",
+   "karat_cue": "24",
+   "with": {"who": "tally", "expr": "happy", "pose": "cheer"},
+   "sfx": [{"at": "2,500", "s": "riser"}, {"at": "gold", "s": "impact"}, {"at": "glass.", "s": "coin"}, {"at": "24", "s": "ding"}],
+   "say": "In total, about 2,500 ounces of gold went into that glass. Pure, 24 karat gold."
+  },
+  {
+   "type": "plaza",
+   "mode": "coat",
+   "title": "The twist",
+   "show_cue": "show.",
+   "cue": "thin",
+   "heat_cue": "heat",
+   "riser": true,
+   "with": {"who": "tally", "expr": "surprised", "pose": "explain"},
+   "sfx": [{"at": "twist.", "s": "whoosh2"}, {"at": "show.", "s": "pop"}, {"at": "thin", "s": "impact"}, {"at": "heat", "s": "whoosh"}, {"at": "in.", "s": "ding"}],
+   "say": "But here's the twist. It isn't just for show. The gold is a very thin coat, and its job is to help hold the heat in."
+  },
+  {
+   "type": "plaza",
+   "mode": "heat",
+   "title": "Gold against the cold",
+   "cold_cue": "cold.",
+   "warm_cue": "warmth",
+   "bills_cue": "bills",
+   "with": {"who": "tally", "expr": "confident", "pose": "point"},
+   "sfx": [{"at": "cold.", "s": "whoosh"}, {"at": "warmth", "s": "ding"}, {"at": "bills", "s": "pop"}, {"at": "down.", "s": "coin"}],
+   "say": "Toronto winters get really cold. That thin layer of gold helps keep the warmth inside, so the heating bills go down."
+  },
+  {
+   "type": "story",
+   "setting": "city",
+   "characters": [{"who": "tally", "pos": "center", "expr": "happy", "pose": "cheer", "emote": "idea"}],
+   "bubble": {"who": "tally"},
+   "sfx": [{"at": "aren't", "s": "pop"}, {"at": "warm!", "s": "coin"}],
+   "say": "So these golden towers aren't showing off. They wear gold just to stay warm!"
+  },
+  {
+   "type": "end",
+   "line": "Gold that keeps a building warm",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {"who": "tally", "expr": "happy", "pose": "wave"},
+   "sfx": [{"at": "warm.", "s": "impact"}, {"at": "golden.", "s": "coin"}],
+   "say": "Gold keeps them warm. I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Two Toronto skyscrapers have real gold in their windows.\n\nRoyal Bank Plaza, two towers of 41 and 26 storeys built from 1976 to 1979, has about 14,000 windows, and every one is coated with a very thin layer of 24 karat gold. In total, about 2,500 ounces of gold went into the glass.\n\nThe twist: the gold is not just for show. The thin coat helps insulate the towers and keep the heat inside, which cuts the heating bills in Toronto's cold winters. So these golden towers wear gold to stay warm.\n\nFollow for a new gold story every day.",
+ "hashtags": ["#gold", "#toronto", "#architecture", "#skyscraper", "#didyouknow", "#goldfacts"],
+ "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-gold-windows",
+ "sources": [
+  "Canada Cool, The towers of Toronto's Royal Bank Plaza are covered in 24-carat gold (opened by the builder 2026-12-18): 'The 41-and-26-storey towers have a total of 14,000 windows'; '2,500 ounces (70,875 grams) of gold'; 'insulated for heat by having the windows covered with very thin coating of 24-carat gold leaf'. https://www.canadacool.com/location/toronto-gold-towers/",
+  "Archiseek, 1979 Royal Bank Plaza South, Toronto (opened 2026-12-18): 'All 14,000 windows of the towers are coated with a layer of 24-karat gold'; 'it is designed to reduce heating bills'; architect WZMH Architects. https://www.archiseek.com/?p=9406",
+  "blogTO, September 2021 (opened 2026-12-18): 'Built from 1976-1979'; 'over 2,500 ounces of gold are built right into the towers' approximately 14,000 windows'. https://www.blogto.com/real-estate-toronto/2021/09/toronto-complex-sale-over-56-million-gold-built-its-windows/",
+  "Wikipedia, Royal Bank Plaza (opened 2026-12-18): South Tower 41 floors (1979), North Tower 26 floors (1976); 'more than 14,000 windows'; 'coloured using 2,500 oz (71,000 g) of gold'. https://en.wikipedia.org/wiki/Royal_Bank_Plaza",
+  "The Spaces, 8 September 2021 (opened 2026-12-18): '41 and 26 storeys office towers'; '2,500 ounces of gold melded into the building's 14,000 gleaming windows'. https://thespaces.com/a-gold-clad-toronto-skyscraper-is-asking-for-1bn/"
+ ],
+ "notes": "Built from backlog pitch 95 (slot 2, 2026-12-18; king pattern ended by CEO decision 67, so the highest unused pitch was taken). Builder searched, then opened Wikipedia, blogTO, Canada Cool, The Spaces and Archiseek (Northern Miner paywalled, not used). Weight given only in ounces (sources give 70,875 g and 71,000 g, which are avoirdupois conversions): no kilograms in the voice. Gold value left out (never state value). Reason for the gold: insulation (Canada Cool) and lower heating bills (Archiseek); the voice says 'help hold the heat in' and 'helps keep the warmth inside', never 'gold is an insulator'. No bank logo or name on the art. New setting city (gold faceted towers, glass banking hall, dusk skyline) and scene type plaza (skyline, windows, ounces, coat, heat)."
+}
