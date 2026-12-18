@@ -4,11 +4,11 @@ A39 adds each checked draft here: file, score, one-line summary. Builders take t
 
 ## Ready
 
-- `2026-12-18-admiral-gold-train.json`, 8.8/10, king: Admiral Kolchak refused to let the Allies guard his gold train, and the Czechs handed over both him and the gold (FRUS 1920 doc. 602, RBTH; re-opened by A39 17 Dec). Builder: Siberian snow backdrop, one custom train scene, under 60 s.
 - `2026-12-18-rose-gold-pink-is-copper.json`, 8.2/10, practical: the pink in rose gold is copper, and 9 karat rose gold holds more copper than gold (Gem Society, GIA; re-opened by A39 17 Dec). Builder: tint the ring prop rose and replace the stock pie (it shows 24K).
 
 ## Used
 
+- USED `2026-12-18-admiral-gold-train.json`, 8.8/10, king: built as 67.json, delivered 2026-12-18 slot 1. Builder searched, then fetched FRUS doc. 602 and RBTH 334103; every line confirmed. New setting siberia (snowy night, gold train, slats flare, last wagon uncouples, falling snow) and scene type echelon (map, offer, refuse, flags, station, telegram). 9-scene cap kept: arrest moved into the telegram scene, execution left to the caption. Render 48.7 s, -14.5 LUFS.
 - USED `2026-12-17-ring-turns-skin-green.json`, 8.2/10, practical: built as 63.json, 2026-12-17 slot 4. Builder opened Nebraska Medicine (node/22586), 16 CFR 23.3 on Cornell LII and Science Notes via search-then-fetch; voice now 'about 58 percent' (14/24 = 58.3%, stamp 585) and 'most jewelry isn't pure gold' (Science Notes: gold jewelry often contains copper). New scene type greenring (zoom, plate, polish) and animated hook prop greenfinger.
 - USED `2026-12-17-emperor-gold-to-go-free.json` (held, not READY; builder opened the sources): built as 61.json, delivered 2026-12-17 slot 2. Builder opened WHE battle article (.md), Wikipedia Romanos IV and the WHE timeline; 'released with his men' not on the pages, so 'he walks free'; Latin Library dropped; 'treats him with kindness'. New scene type manzikert (map, tent, pile, deal, doors, throne); counter shows 1,500,000.
 - USED `2026-12-16-king-john-lost-treasure.json`, 8.2/10: built as 57.json, delivered 2026-12-16 slot 5. Builder re-opened History Today, History Hit, Westminster Abbey, Historical Ragbag and Bite Sized Britain; scene 5 now 'the ground opened among the waves, and whirlpools swallowed...' (Wendover: whirlpools swallowed them). New setting marsh, prop chest, scene type wash (map, tide, swallow, crown, chair, search).
