@@ -125,7 +125,7 @@ CUR_PAGES = [
      [("Why are Kuwait gold prices sometimes written to three decimals?", "The dinar is divided into 1,000 fils, so a price in dinars can run to three decimal places: KWD 1.250, for example, is 1 dinar and 250 fils. The tables on this page round to two decimal places, the nearest 10 fils."),
       ("Is there VAT on gold in Kuwait?", "No. Kuwait does not impose VAT on gold purchases, as the Arab Times reported in April 2025. A shop price is the gold value plus the making charge."),
       ("How do I know gold in Kuwait is genuine?", "Look for the Ministry of Commerce and Industry stamp, usually on the inside of a piece. The ministry tests and stamps gold for purity, and unstamped gold found in inspections is confiscated.")]),
-    ("inr", "INR", "Indian rupees", "Gold Rate in India Today: 22K (916) and 24K per 10 Grams", "Gold rate in India today: 22K (916) and 24K per gram and 10 grams",
+    ("inr", "INR", "Indian rupees", "Gold Rate in India Today: 22K (916), 24K Per 10g and 1 kg", "Gold rate in India today: 22K (916) and 24K per gram and 10 grams",
      "The IBJA gold rate per gram and per 10 grams for 24K, 22K, 18K and 14K, how duty and GST build the Indian price, and the live world price in rupees.",
      ["Retail gold rates in India are usually quoted per 10 grams for 24K (999) and 22K (916) gold. Most jewellers start from the benchmark published by the <a href='https://www.ibjarates.com/' rel='noopener' target='_blank'>India Bullion and Jewellers Association (IBJA)</a>, which issues AM and PM rates for 999, 995, 916, 750 and 585 gold on each trading day, then add their own margin. That is why rates differ slightly between cities and shops.",
       "The Indian price is built in layers: the international price converted to rupees, plus import duty, which gives the bullion rate; then making charges; then GST. Since 13 May 2026 the duty on gold has been 15%, made up of 10% basic customs duty and 5% Agriculture Infrastructure and Development Cess, up from 6% (<a href='https://www.businesstoday.in/latest/economy/story/india-hikes-gold-silver-import-duty-to-15-to-curb-imports-but-industry-warns-grey-marketers-may-531170-2026-05-13' rel='noopener' target='_blank'>Business Today</a>, <a href='https://www.khaleejtimes.com/business/markets/indian-gold-silver-futures-jump-import-tariffs-raised' rel='noopener' target='_blank'>Khaleej Times</a>, 13 May 2026). The change was made by Customs notifications 15/2026 and 16/2026 of 12 May 2026. Travellers pay duty on gold above their baggage allowance: <a href='/guides/bringing-gold-to-india-from-abroad/'>how much gold you can bring to India</a> sets out the duty free limits, and <a href='/guides/dubai-gold-customs-allowance/'>how much gold you can take from Dubai</a> covers the UAE side of the trip.",
@@ -1343,6 +1343,13 @@ def seo_desc(slug, code, plural, h1):
         day = f"{when.split()[0]} {when.split()[1][:3]}"
         return (f"BAJUS rate from {day}: 22 carat gold Tk {v['22']:,} a vori, 21K Tk {v['21']:,}, 18K Tk {v['18']:,}, VAT included. "
                 "Per gram, ana and the live world price in taka.")
+    if slug == "inr" and national_rate("inr")[0] and {"24", "22"} <= set(national_rate("inr")[0].get("gold", {})):
+        # Dated IBJA 24K and 22K per 10 g and 1 kg first in the snippet (A41, 18 Dec, queue row 13; "price of 1 kg gold in india" 3 at 8.7, "1 kg gold price in india" 3 at 12.0, "gold rate in india", "gold price in india"); refreshed at every build from local-rates.json
+        e, when = national_rate("inr")
+        g = e["gold"]
+        day = f"{when.split()[0]} {when.split()[1][:3]}"
+        return (f"IBJA rate {day}: 24K gold ₹{_inr(g['24'] * 10)} per 10 g, 22K (916) ₹{_inr(g['22'] * 10)}, 1 kg of 24K ₹{_inr(g['24'] * 1000)}. "
+                "Before 3% GST and making charges, with the live price.")
     if slug in NAT_DESC:
         return NAT_DESC[slug]
     u = UNITS.get(slug, "gram and ounce")
@@ -1373,11 +1380,15 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
         g = (e or {}).get("gold", {})
         if "24" in g and "22" in g:
             lede = (f"<strong>Gold rate in India today: the latest IBJA rate, for {when}, is ₹{_inr(g['24'])} per gram of 24K (999) gold "
-                    f"and ₹{_inr(g['22'])} per gram of 22K (916), about ₹{_inr(g['24'] * 10)} and ₹{_inr(g['22'] * 10)} per 10 grams, before 3% GST and making charges.</strong> "
+                    f"and ₹{_inr(g['22'])} per gram of 22K (916), about ₹{_inr(g['24'] * 10)} and ₹{_inr(g['22'] * 10)} per 10 grams, before 3% GST and making charges. "
+                    f"At that rate 1 kg of 24K gold is about ₹{_inr(g['24'] * 1000)}.</strong> "
                     "The <a href='#ibja-rate'>IBJA table</a> lists 18K and 14K too. The board below shows the live world price in rupees, which excludes import duty and so sits lower.")
             faqs = [(f"What is the 916 gold rate per gram in India today?",
                      f"The latest IBJA rate, for {when}, is ₹{_inr(g['22'])} per gram of 22K (916) gold, about ₹{_inr(g['22'] * 10)} per 10 grams, before 3% GST and making charges. "
-                     "IBJA publishes new rates on each trading day, and a jeweller's own board rate can sit above it.")] + faqs
+                     "IBJA publishes new rates on each trading day, and a jeweller's own board rate can sit above it."),
+                    ("What is the price of 1 kg gold in India today?",
+                     f"At the latest IBJA 24K (999) rate, for {when}, 1 kg of gold is about ₹{_inr(g['24'] * 1000)}: the per gram rate of ₹{_inr(g['24'])} multiplied by 1,000, before 3% GST. "
+                     "A dealer selling a 1 kg bar adds its own premium, so ask for a written quote that shows the rate, the premium and the GST separately.")] + faqs
             fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     if slug == "aed":
         # Answer-first dated Dubai Gold and Jewellery Group lede for "gold rate in Dubai today" and per tola (A41, 11 Dec, queue row 15)
