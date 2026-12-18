@@ -1,0 +1,29 @@
+{
+  "id": "sample-72",
+  "series": "tally",
+  "title": "Scientists made gold just one atom thick",
+  "caption": "Scientists made gold just one atom thick.\n\nIn April 2024, researchers at Linköping University in Sweden reported goldene: sheets of gold only a single atom layer thick. The hard part is that gold atoms tend to lump together. The team already had one-atom gold layers, but they were stuck inside a crystal of titanium gold carbide.\n\nBy chance, they found Murakami's reagent, a hundred-year-old recipe used by Japanese smiths to etch steel in knife making. The twist: the etching must be done in the dark, because in light the reaction makes cyanide, and cyanide dissolves gold. In the dark, the crystal slowly dissolved and the gold was left behind. At one atom thick, gold can even become a semiconductor.\n\nFollow for a new gold story every day.",
+  "hashtags": [
+    "#gold",
+    "#science",
+    "#goldene",
+    "#chemistry",
+    "#materialsscience"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/gold-karats-explained/?utm_source=instagram&utm_medium=social&utm_campaign=tally-goldene",
+  "slot_utc": null,
+  "sources": [
+    "Linköping University news, 16 April 2024, A single atom layer of gold: researchers create goldene (opened by the builder 2026-12-18): 'sheets of gold only a single atom layer thick. The material has been termed goldene.'; 'the metal's tendency to lump together'; 'gold is embedded between layers of titanium and carbon'; 'By chance, Lars Hultman found a method that has been used in Japanese forging art for over a hundred years'; 'Murakami's reagent, which etches away carbon residue and changes the colour of steel in knife making'; 'The etching must also be carried out in the dark as cyanide develops in the reaction when it is struck by light, and it dissolves gold.'; 'if single-atom-layer thick, the gold can become a semiconductor instead'; Nature Synthesis, published online 16 April 2024. https://liu.se/en/news-item/ett-atomlager-guld-liu-forskare-skapar-gulden",
+    "ScienceDaily, 16 April 2024 (Linköping University release, opened 2026-12-18): same dark and cyanide wording; findings published in Nature Synthesis. https://www.sciencedaily.com/releases/2024/04/240416115933.htm",
+    "Scientific American (opened 2026-12-18): 'freestanding, single-atom-thick sheets of gold'; 'The good news was that we had gold layers that were just one atom thick... The bad news was that they were stuck inside the host crystal' (Lars Hultman); 'a century-old technique for etching Japanese swords and other metals'. https://www.scientificamerican.com/article/atom-thick-gold-coating-sparks-scientific-goldene-rush/",
+    "The Debrief (opened 2026-12-18): 'individual gold atoms tend to clump together, resulting in a 3D glob of gold'; 'as the etched titanium gold carbide slowly dissolved away, the desired single-atom layer of gold was left behind'; 'used by Japanese smiths to etch metals for things like art and knife making'. https://thedebrief.org/physics/first-ever-2d-single-atom-layer-of-gold-created-using-100-year-old-japanese-etching-technique",
+    "Singularity Hub, 18 April 2024 (opened 2026-12-18): 'its atoms tend to clump together'; 'a century-old technique developed by Japanese knife makers'; 'the goldene flakes were semiconductors'. https://singularityhub.com/2024/04/18/scientists-make-atomically-thin-gold-with-century-old-japanese-knife-making-technique/"
+  ],
+  "sfx_events": 49,
+  "video": "samples-72.mp4",
+  "cover": "samples-72-cover.jpg",
+  "duration": 50.89,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
