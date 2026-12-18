@@ -62,4 +62,4 @@
 - A Nobel Prize won at the bottom of a gold mine (65.json, delivered 2026-12-17 slot 6)
 - The Golden Gate was named before California's gold (66.json, delivered 2026-12-17 slot 7)
 - The admiral who would not trust his allies with his gold (67.json, delivered 2026-12-18 slot 1)
-- IN PROGRESS 2026-12-18 slot 2: Toronto's bank towers have gold in their windows (68.json)
+- These towers have real gold in their windows (68.json, delivered 2026-12-18 slot 2)
