@@ -5,6 +5,8 @@
   var C = GT.CONST = {
     OZT: 31.1034768,       // grams in one troy ounce
     TOLA: 11.6638,         // grams in one tola
+    VORI: 11.664,          // grams in one vori (bhori), Bangladesh, as BAJUS uses it
+    PAVAN: 8,              // grams in one jewellers' pavan or sovereign (South India, Sri Lanka pawn)
     DWT: 1.55517384,       // grams in one pennyweight
     KG: 1000,
     TAEL_HK: 37.429,       // Hong Kong tael (leung)
@@ -35,6 +37,8 @@
     kg:   { g: C.KG,       label: "Kilograms",        short: "kg" },
     ozt:  { g: C.OZT,      label: "Troy ounces",      short: "oz t" },
     tola: { g: C.TOLA,     label: "Tola",             short: "tola" },
+    vori: { g: C.VORI,     label: "Vori (bhori)",     short: "vori" },
+    pavan: { g: C.PAVAN,   label: "Pavan or sovereign (8 g)", short: "pavan" },
     dwt:  { g: C.DWT,      label: "Pennyweight",      short: "dwt" },
     taelhk: { g: C.TAEL_HK, label: "Tael (Hong Kong)", short: "tael HK" },
     taelcn: { g: C.TAEL_CN, label: "Tael (China, 50 g)", short: "tael CN" },

@@ -162,7 +162,8 @@ tool_page("/tools/gold-value-calculator/", "Gold Value Calculator", "Gold Value 
 
 def convert_lede():
     """Answer-first lede for the gold unit converter (A41, queue row 34): the factors people search, then the dated value of 1 gram and 1 tola."""
-    base = ('1 troy ounce is 31.1035 grams, 1 tola is 11.6638 grams, 1 pennyweight is 1.5552 grams and 1 Hong Kong tael is 37.429 grams. '
+    base = ('1 troy ounce is 31.1035 grams, 1 tola is 11.6638 grams, 1 vori (bhori) is 11.664 grams, 1 pavan (sovereign) is 8 grams, 1 pennyweight is 1.5552 grams '
+            'and 1 Hong Kong tael is 37.429 grams, so 1 troy ounce is about 2.667 tola or vori. '
             'Enter any amount below and every unit fills in at once, with its value at the karat you choose. ')
     end = (' For the full tola table see <a href="/guides/tola-to-grams/">tola to grams</a>, and for why a troy ounce is heavier than a kitchen ounce, '
            '<a href="/guides/troy-ounce-vs-ounce/">troy ounce vs ounce</a>.')
@@ -174,17 +175,20 @@ def convert_lede():
             f'<a href="/gold-price/24k/">24K gold</a> is worth {money_ref(g24)} and 1 tola {money_ref(g24 * 11.6638, "USD", 0)}.' + end)
 
 
-tool_page("/tools/gold-unit-converter/", "Unit Converter", "Gold Unit Converter: Grams to Troy Ounces, Tola and Tael",
-          "Convert gold weight between grams, troy ounces, tola, pennyweight, kilograms and tael (Hong Kong and China), with its value at today's gold price.",
-          "Gold unit converter: grams, troy ounces, tola and tael", convert_lede(),
+tool_page("/tools/gold-unit-converter/", "Unit Converter", "Gold Unit Converter: Ounce to Grams, Tola, Vori, Pavan",
+          "Convert gold between grams, troy ounces, tola, vori (bhori), pavan (8 g), pennyweight, kilos and tael, with its value at today's gold price.",
+          "Gold unit converter: grams, troy ounces, tola, vori, pavan and tael", convert_lede(),
           art.art_convert(), ui.convert_tool(),
           '''<h2>The conversion factors</h2>
 <div class="tbl-wrap"><table class="tbl"><thead><tr><th scope="col">Unit</th><th scope="col">Grams</th></tr></thead><tbody>
-<tr><th scope="row">Troy ounce</th><td>31.1034768</td></tr><tr><th scope="row">Tola</th><td>11.6638</td></tr><tr><th scope="row">Pennyweight (dwt)</th><td>1.55517384</td></tr>
+<tr><th scope="row">Troy ounce</th><td>31.1034768</td></tr><tr><th scope="row">Tola</th><td>11.6638</td></tr>
+<tr><th scope="row">Vori or bhori, <a href="/gold-price/bdt/">Bangladesh</a></th><td>11.664</td></tr><tr><th scope="row">Pavan or sovereign, South India; pawn, <a href="/gold-price/lkr/">Sri Lanka</a></th><td>8</td></tr><tr><th scope="row">Pennyweight (dwt)</th><td>1.55517384</td></tr>
 <tr><th scope="row">Kilogram</th><td>1,000</td></tr><tr><th scope="row">Tael, Hong Kong</th><td>37.429</td></tr><tr><th scope="row">Tael, mainland China</th><td>50</td></tr><tr><th scope="row">Avoirdupois ounce</th><td>28.3495</td></tr></tbody></table></div>
 <p>Every conversion goes through grams: <strong>amount × grams per unit = grams</strong>, then <strong>grams ÷ grams per target unit</strong>.</p>
 <p>Gold is priced in troy ounces. A troy ounce is about 10% heavier than the ounce used for food and parcels, so never weigh gold on a scale set to ordinary ounces and compare it with a price per troy ounce.</p>''',
           [("How many grams are in a troy ounce?", "31.1034768 grams."), ("How many grams is 1 tola?", "11.6638 grams."),
+           ("How many vori is 1 troy ounce of gold?", "About 2.667 vori. One vori (bhori), the unit of the Bangladesh BAJUS rate, is 11.664 grams, so 31.1035 ÷ 11.664 = 2.667. One ounce is also about 2.667 tola."),
+           ("How many grams is 1 pavan or sovereign of gold?", "8 grams. Jewellers in Tamil Nadu and Kerala price gold per pavan (sovereign) of 8 grams, and Sri Lanka quotes per pawn of 8 grams. The British gold sovereign coin is lighter: 7.98 grams, of which 7.32 grams is pure gold."),
            ("What is a pennyweight?", "One twentieth of a troy ounce, 1.555 grams. It is still used by some buyers in the United States."),
            ("Which tael does Gold Tally International use?", "Both common ones: the Hong Kong tael of 37.429 g, used in Hong Kong gold trading, and the 50 g tael used in mainland China."),
            ("How many troy ounces are in 1 kilogram of gold?", "32.1507 troy ounces. A 1 kg bar is about 32.15 oz t, and 100 g is 3.2151 oz t.")],

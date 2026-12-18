@@ -55,7 +55,7 @@ def value_tool(pfx="v", heading=True, k=14):
 
 
 def convert_tool():
-    rows = [("g", "Grams"), ("ozt", "Troy ounces"), ("tola", "Tola (11.6638 g)"), ("dwt", "Pennyweight"), ("kg", "Kilograms"),
+    rows = [("g", "Grams"), ("ozt", "Troy ounces"), ("tola", "Tola (11.6638 g)"), ("vori", "Vori or bhori (11.664 g)"), ("pavan", "Pavan, sovereign or pawn (8 g)"), ("dwt", "Pennyweight"), ("kg", "Kilograms"),
             ("taelhk", "Tael, Hong Kong (37.429 g)"), ("taelcn", "Tael, mainland China (50 g)"), ("avoz", "Ounce, avoirdupois (not used for gold)")]
     opts = "".join(f'<option value="{u}"{" selected" if u == "tola" else ""}>{t}</option>' for u, t in rows)
     trs = "".join(f'<tr data-unitrow="{u}"><th scope="row">{t}</th><td data-o="u-{u}"></td></tr>' for u, t in rows)
