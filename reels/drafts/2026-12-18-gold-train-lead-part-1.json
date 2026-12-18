@@ -1,0 +1,304 @@
+{
+ "id": "draft-2026-12-18-gold-train-lead-part-1",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "two-part",
+ "part": 1,
+ "pair": "2026-12-18-gold-train-lead-part-2.json",
+ "music": "cinematic",
+ "title": "Gold left London in locked safes and reached Paris as lead (part 1)",
+ "lesson": "On the night of 15 May 1855, gold bars and coins worth £12,000 in 1855 money, about 102 kg (224 pounds), left London Bridge on the South Eastern Railway night mail for Paris, via Folkestone and the ferry to Boulogne. It travelled in iron safes with two locks each; the keys were held by railway staff in London and Folkestone and by the captain of the cross-channel steamer. At Boulogne one box weighed forty pounds (about 18 kg) less than it should; in Paris the boxes held lead shot (BTP, Historic UK, Science Museum Group).",
+ "surprise": "Nobody broke a lock: the gold was gone, the safes were locked, and the boxes were full of lead shot.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "railroad",
+   "camera": "punch",
+   "title": "Gold left London locked up. It reached Paris as lead.",
+   "highlight": [
+    "Gold",
+    "lead."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "expr": "surprised",
+     "pose": "point",
+     "pos": "right"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Gold",
+     "s": "whoosh"
+    },
+    {
+     "at": "locked",
+     "s": "impact"
+    },
+    {
+     "at": "lead!",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "Hook: a gold bar centre left; on 'lead!' it flips and turns into a grey heap of lead pellets with a dull thud. Setting: the railroad backdrop is a desert sunset (A37, admiral draft). This story needs an English night: dark blue sky, a small steam mail train with a lit guard's van. The siberia setting without snow, or a night variant of railroad, would do. New visual needed.",
+   "say": "Gold left London in locked safes, and reached Paris as lead!"
+  },
+  {
+   "type": "story",
+   "setting": "railroad",
+   "characters": [
+    {
+     "who": "tally",
+     "expr": "thinking",
+     "pose": "think",
+     "pos": "center",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "How",
+     "s": "pop"
+    },
+    {
+     "at": "train?",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "How does gold turn into lead on a train? Let's ride along."
+  },
+  {
+   "type": "statement",
+   "kicker": "15 May 1855",
+   "text": "London Bridge to Paris, by Folkestone and Boulogne.",
+   "highlight": [
+    "Paris,"
+   ],
+   "source": "British Transport Police; Historic UK",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "London,",
+     "s": "whoosh"
+    },
+    {
+     "at": "Paris,",
+     "s": "ding"
+    },
+    {
+     "at": "ferry",
+     "s": "whoosh2"
+    }
+   ],
+   "visual_note": "Map strip across the middle third: London Bridge, Folkestone, a sea gap, Boulogne, Paris. A small train crawls from London to Folkestone on 'Folkestone', a ferry crosses on 'ferry', a dot pulses on 'Boulogne'. New visual needed: route map (the echelon map mode from 67.json may be reused with new labels).",
+   "say": "London, 15 May 1855. A night mail train leaves London Bridge for Paris, by Folkestone and a ferry to Boulogne."
+  },
+  {
+   "type": "statement",
+   "kicker": "On board",
+   "text": "Gold bars and coins: about 102 kg, worth £12,000 in 1855.",
+   "highlight": [
+    "102",
+    "£12,000"
+   ],
+   "source": "Historic UK; British Transport Police",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "bars",
+     "s": "coin"
+    },
+    {
+     "at": "102",
+     "s": "impact"
+    },
+    {
+     "at": "12,000",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "Gold bars and a scatter of coins slide into three small boxes; a counter rolls to '102 kg' on '102'. Label '£12,000 in 1855'. Never convert to today's money.",
+   "say": "On board: gold bars and coins, about 102 kilos of gold, worth 12,000 pounds back in 1855."
+  },
+  {
+   "type": "statement",
+   "kicker": "Locked tight",
+   "text": "Iron safes. Two locks each. The keys split three ways.",
+   "highlight": [
+    "Two",
+    "three"
+   ],
+   "source": "British Transport Police",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "iron",
+     "s": "impact"
+    },
+    {
+     "at": "two",
+     "s": "pop"
+    },
+    {
+     "at": "London,",
+     "s": "pop"
+    },
+    {
+     "at": "Folkestone,",
+     "s": "pop"
+    },
+    {
+     "at": "captain.",
+     "s": "pop"
+    }
+   ],
+   "visual_note": "An iron safe with two padlocks snaps shut on 'two locks'. Then three keys fly to three labels in turn: 'London' on 'London,', 'Folkestone' on 'Folkestone', a ship's captain's cap on 'captain.'. New visual needed: safe with two locks and three-way key split.",
+   "say": "The gold rides in iron safes with two locks each. The keys? Split between London, Folkestone, and the ferry captain."
+  },
+  {
+   "type": "story",
+   "setting": "railroad",
+   "characters": [
+    {
+     "who": "tally",
+     "expr": "worried",
+     "pose": "explain",
+     "pos": "left"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "weighed.",
+     "s": "pop"
+    },
+    {
+     "at": "40",
+     "s": "impact"
+    },
+    {
+     "at": "light!",
+     "s": "whoosh2"
+    }
+   ],
+   "visual_note": "At Boulogne a big balance scale: three boxes weighed one by one; on '40' one box rises, too light, and a red '-40 lb (about 18 kg)' tag pops beside it. New visual needed: dockside scale.",
+   "say": "At Boulogne, the boxes are weighed. And one is 40 pounds too light!"
+  },
+  {
+   "type": "statement",
+   "kicker": "Paris",
+   "text": "The safes open. Inside: lead shot.",
+   "highlight": [
+    "lead"
+   ],
+   "riser": true,
+   "source": "British Transport Police; Science Museum Group",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "opened.",
+     "s": "whoosh"
+    },
+    {
+     "at": "Not",
+     "s": "pop"
+    },
+    {
+     "at": "Lead",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "A box lid creaks open on 'opened.'; on 'Lead' grey pellets pour out instead of gold. Keep it in the middle third.",
+   "say": "Then in Paris, the safes are opened. Inside? Not gold. Lead shot!"
+  },
+  {
+   "type": "statement",
+   "kicker": "The mystery",
+   "text": "No lock was broken. So who had the keys?",
+   "highlight": [
+    "keys?"
+   ],
+   "riser": true,
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "point",
+    "emote": "question"
+   },
+   "sfx": [
+    {
+     "at": "broken.",
+     "s": "impact"
+    },
+    {
+     "at": "keys?",
+     "s": "whoosh2"
+    },
+    {
+     "at": "Part",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "Cliffhanger: the two padlocks from scene 5 shown still closed; a big '?' over the three keys on 'keys?'. On 'Part 2' a gold 'PART 2' tag slides in at the bottom.",
+   "say": "But no lock was broken. So who had the keys? Part 2 is on the page now."
+  },
+  {
+   "type": "end",
+   "line": "Gold in, lead out",
+   "cta": "Part 2 is on the page now",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Gold left London in locked safes and reached Paris as lead. On the night of 15 May 1855, about 102 kg of gold bars and coins, worth £12,000 at the time, left London Bridge on the night mail for Paris, by Folkestone and the ferry to Boulogne. The iron safes had two locks each, and the keys were split between London, Folkestone and the ferry captain. At Boulogne one box was 40 pounds too light. In Paris the safes were opened: lead shot. So who had the keys? Part 2 is on the page now.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#goldbar",
+  "#history",
+  "#trainrobbery",
+  "#victorian",
+  "#truecrime"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-tell-if-gold-is-real/?utm_source=instagram&utm_medium=social&utm_campaign=tally-gold-train-lead-1",
+ "sources": [
+  "British Transport Police, Crime history: the Great Gold Robbery (opened 2026-12-18 by A36 via search then fetch): \"On the night of 15 May 1855\"; \"three boxes of gold from London, via Folkestone and Boulogne, to Paris\"; \"travelling safes made of iron and secured with two locks\"; \"The safe keys were entrusted to railway staff in London and Folkestone and also to the captain of the cross-channel steamer\"; at Boulogne \"one weighed forty pounds less than it should have done\"; \"the boxes were full of lead shot\"; \"Gold bars to the value of £12,000 and a quantity of gold coins\"; \"the guard, James Burgess, in whose van the boxes had travelled\"; \"a year and a half after\"; Kay \"went to the governor of Newgate Prison\"; \"In January 1857, the three appeared at the Old Bailey, with Fanny Kay and Edward Agar testifying against them.\" https://www.btp.police.uk/police-forces/british-transport-police/areas/campaigns/our-history/crime-history/gold-robbery/",
+  "Historic UK, The Great Gold Robbery of 1855 (opened 2026-12-18 by A36): \"gold to the value of £12,000 in coin and bars. The total weight in gold was 224 pounds (102 kg)\"; train \"left London Bridge daily at 8.30 pm for Folkestone\"; \"filled not with gold but lead shot\"; \"Tester took advantage of some repairs being done to the safes to acquire the keys briefly and take wax imprints\"; \"Agar hid himself, while Pierce remained in one of the compartments\"; \"for nearly eighteen months the authorities on both sides of the Channel investigated the crime without success\"; Kay \"spilled the beans to the Newgate prison governor\". https://www.historic-uk.com/HistoryUK/HistoryofBritain/Great-Gold-Robbery-1855",
+  "Science Museum Group collection, Bullion box containing lead shot, object 1976-7961, National Railway Museum (opened 2026-12-18 by A36): \"on 15 May 1855\"; \"obtaining impressions of the keys needed to open the Chubb locks, and swapping the gold bars for lead shot\"; \"The crime was discovered in Paris\"; Pierce \"did not do this, so Kay in her desperation went to the authorities\"; \"Pierce, Tester, and Burgess were found guilty\". https://collection.sciencemuseumgroup.org.uk/objects/co224559/bullion-box-containing-lead-shot",
+  "Wikipedia, Great Gold Robbery (opened 2026-12-18 by A36, cross-check only): \"224 pounds (102 kg) of gold, valued at the time at £12,000\"; at Boulogne a box \"40 pounds (18 kg) lighter\"; \"Agar slipped into the guard's van\"; Agar \"made an impression of them in green wax\"; Agar \"sentenced to penal transportation for life\" for forgery (September 1855); Agar \"turned Queen's evidence\"; trial \"at the Old Bailey between 13 and 15 January 1857\". https://en.wikipedia.org/wiki/Great_Gold_Robbery",
+  "National Railway Museum blog, Turning gold to lead (opened 2026-12-18 by A36): \"a small wooden box and a small sack of lead shot\"; \"£12,000 of gold bullion\". Says Dover and that the loss was found in Paris: the draft follows BTP and Historic UK (Folkestone, Boulogne). https://blog.railwaymuseum.org.uk/turning-gold-to-lead-the-first-great-train-robbery"
+ ],
+ "notes": "Draft by A36, 2026-12-18 (16:07 Dhaka run, P1 task 202612180540, decisions 62 and 69), part 1 of backlog pitch 91 (top unused [two-part]). Pair: 2026-12-18-gold-train-lead-part-2.json; A39 marks both READY together. Sources opened this run by search then fetch: BTP, Historic UK, Science Museum Group, NRM blog, Wikipedia (all loaded). Where sources disagree: weight gap at Boulogne (BTP, Wikipedia) not Paris; Folkestone not Dover (BTP, Historic UK, Wikipedia vs NRM); 'iron safes' (BTP) not steel; value only in 1855 money. 'No lock was broken' rests on the copied keys (Historic UK, SMG, Wikipedia). 'pounds' is spoken twice with two meanings (money in scene 4, weight in scene 6): A38 may change scene 6 to '18 kilos' if it sounds confusing. Link: how to tell if gold is real (weight and density checks; the theft was caught on a scale), not the facts page."
+}

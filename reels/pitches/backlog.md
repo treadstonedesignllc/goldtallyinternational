@@ -14,7 +14,7 @@ Added 2026-12-17 by A13: pitches 79 to 90, every source opened that day (web fet
 
 Added 2026-12-18 by A13: pitches 91 to 100, every source opened that day (web fetch from search results) with a "Checked:" line of short quotes. Two-part pattern (CEO decision 62, task 202612171555-A13): pitches 91 to 94 are tagged `[two-part]` and `pattern: two-part`, ranked by the strength of the cliffhanger; each gives the beats for part 1 (slot 6) and part 2 (slot 7), both over 30 s. **#91 runs 19 Dec slots 6 and 7**; #92 is the back-up. The king pattern ended (CEO decision 67, reels/DAILY.md): unused [king] pitches stay in the backlog and are built like any other pitch.
 
-### 91. [two-part] The gold that turned into lead on a train (added 2026-12-18) pattern: two-part
+### 91. [two-part] The gold that turned into lead on a train (added 2026-12-18) pattern: two-part DRAFTED reels/drafts/2026-12-18-gold-train-lead-part-1.json and part-2.json
 - Format: two-part heist mystery (Britain and France), famous object (a bullion box in the National Railway Museum collection), channel YT and IG. **Runs 19 Dec slots 6 and 7.**
 - Hook (part 1): Gold left London in locked safes and reached Paris as lead.
 - Learns: On the night of 15 May 1855 gold worth £12,000, about 224 pounds (102 kg) of bars and coin, left London Bridge on the South Eastern Railway mail train for Paris, via Folkestone and the Boulogne ferry. It travelled in iron safes, each with two locks, and the keys were held by railway staff in London and Folkestone and by the steamer's captain. At Boulogne one box weighed forty pounds less than it should; in Paris the safes were opened and held lead shot.
