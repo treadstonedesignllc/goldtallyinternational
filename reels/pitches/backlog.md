@@ -80,7 +80,7 @@ Added 2026-12-18 by A13: pitches 91 to 100, every source opened that day (web fe
 - Visuals: pink fungal threads spreading through soil and sparkling on "coats itself in gold"; a fungus growing bigger next to a plain one on "grew larger"; a drill rig fading out while a glowing patch on a map lights up on "signpost".
 - Note: the gold is in nanoparticles, not visible flakes: never show shiny gold leaves on mushrooms; show a glitter on threads. Keep apart from 13.json (eucalyptus) and 38.json (bacteria): say "not a plant, not a bacterium, a fungus" at most once.
 
-### 97. Gold made one atom thick (added 2026-12-18)
+### 97. Gold made one atom thick (added 2026-12-18) USED 2026-12-18 slot 6 (72.json)
 - Format: science record (Sweden, Japan link), channel YT.
 - Hook: Scientists made a sheet of gold just one atom thick.
 - Learns: In April 2024 researchers at Linköping University in Sweden, led by Shun Kashiwaya and Lars Hultman, reported "goldene" in Nature Synthesis: free-standing sheets of gold a single atom layer thick. Gold normally lumps together, so they first trapped one gold layer inside a crystal of titanium and carbon, then etched the crystal away.
