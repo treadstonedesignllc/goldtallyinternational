@@ -1,1 +1,110 @@
-{}
+{
+ "id": "sample-69",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "music": "hype",
+ "title": "This pink fungus wears real gold",
+ "lesson": "Near Boddington in Western Australia, CSIRO scientists found the pink fungus Fusarium oxysporum dissolving tiny particles of gold from the soil and then turning the gold solid again on its own strands. The gold can only be seen under a microscope. Gold-coated fungi grew larger and spread faster than those that do not interact with gold, and scientists hope the fungus could offer clues to new gold deposits with less drilling.",
+ "surprise": "A fluffy pink fungus pulls gold out of the soil and wears it, and the gold seems to help it grow.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "goldfield",
+   "camera": "punch",
+   "prop": {"type": "fungus", "pos": "right"},
+   "title": "This pink fungus wears real gold.",
+   "highlight": ["real", "gold."],
+   "characters": [{"who": "tally", "pos": "center", "expr": "surprised", "pose": "point"}],
+   "sfx": [{"at": "pink", "s": "whoosh2"}, {"at": "gold.", "s": "impact"}, {"at": "itself!", "s": "coin"}],
+   "say": "This pink fungus wears real gold. And it collects the gold all by itself!"
+  },
+  {
+   "type": "story",
+   "setting": "goldfield",
+   "characters": [{"who": "tally", "pos": "center", "expr": "thinking", "pose": "think", "emote": "question"}],
+   "bubble": {"who": "tally"},
+   "sfx": [{"at": "But", "s": "whoosh2"}, {"at": "gold?", "s": "pop"}, {"at": "want", "s": "pop"}],
+   "say": "But how does a fungus get gold? And why would it even want it?"
+  },
+  {
+   "type": "fungus",
+   "mode": "soil",
+   "title": "Found in Australia",
+   "cue": "Boddington,",
+   "pink_cue": "pink",
+   "with": {"who": "tally", "expr": "confident", "pose": "explain"},
+   "sfx": [{"at": "2019,", "s": "whoosh"}, {"at": "Boddington,", "s": "pop"}, {"at": "Western", "s": "ding"}, {"at": "pink", "s": "riser"}],
+   "say": "In 2019, Australian scientists revealed it, in the soil near Boddington, Western Australia. A fluffy, pink fungus."
+  },
+  {
+   "type": "fungus",
+   "mode": "grab",
+   "title": "How it gets the gold",
+   "cue": "dissolves",
+   "solid_cue": "solid",
+   "strand_cue": "strands.",
+   "with": {"who": "tally", "expr": "surprised", "pose": "point"},
+   "sfx": [{"at": "trick.", "s": "whoosh2"}, {"at": "dissolves", "s": "riser"}, {"at": "solid", "s": "impact"}, {"at": "strands.", "s": "coin"}],
+   "say": "Here's its trick. It dissolves tiny bits of gold from the soil around it. Then it makes the gold solid again, and sticks it onto its own strands."
+  },
+  {
+   "type": "fungus",
+   "mode": "scope",
+   "title": "Can you see it?",
+   "cue": "microscope.",
+   "eye_cue": "never",
+   "with": {"who": "tally", "expr": "thinking", "pose": "explain"},
+   "sfx": [{"at": "never", "s": "pop"}, {"at": "tiny,", "s": "whoosh"}, {"at": "microscope.", "s": "ding"}],
+   "say": "You'd never notice, though. The gold is so tiny, it can only be seen under a microscope."
+  },
+  {
+   "type": "fungus",
+   "mode": "race",
+   "title": "The twist",
+   "cue": "larger",
+   "fast_cue": "faster",
+   "riser": true,
+   "with": {"who": "tally", "expr": "happy", "pose": "cheer"},
+   "sfx": [{"at": "twist.", "s": "whoosh2"}, {"at": "help", "s": "pop"}, {"at": "larger", "s": "impact"}, {"at": "faster", "s": "whoosh"}, {"at": "gold.", "s": "coin"}],
+   "say": "And here's the twist. The gold seems to help it. Fungi coated in gold grew larger and spread faster than fungi that don't touch gold."
+  },
+  {
+   "type": "fungus",
+   "mode": "signpost",
+   "title": "A clue for gold hunters",
+   "cue": "clue",
+   "drill_cue": "drilling.",
+   "with": {"who": "tally", "expr": "confident", "pose": "point"},
+   "sfx": [{"at": "hope", "s": "whoosh"}, {"at": "clue", "s": "riser"}, {"at": "below,", "s": "ding"}, {"at": "drilling.", "s": "impact"}],
+   "say": "So scientists hope it could become a clue to gold hidden below, with less drilling."
+  },
+  {
+   "type": "story",
+   "setting": "goldfield",
+   "prop": {"type": "fungus", "pos": "right"},
+   "characters": [{"who": "tally", "pos": "center", "expr": "happy", "pose": "cheer", "emote": "idea"}],
+   "bubble": {"who": "tally"},
+   "sfx": [{"at": "feet,", "s": "pop"}, {"at": "gold!", "s": "coin"}],
+   "say": "So right under our feet, a tiny pink fungus is quietly wearing gold!"
+  },
+  {
+   "type": "end",
+   "line": "The fungus that wears gold",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {"who": "tally", "expr": "happy", "pose": "wave"},
+   "sfx": [{"at": "gold.", "s": "impact"}, {"at": "golden.", "s": "coin"}],
+   "say": "A fungus that wears gold. I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "This pink fungus wears real gold.\n\nNear Boddington in Western Australia, scientists from CSIRO, Australia's national science agency, found the fluffy pink fungus Fusarium oxysporum doing something remarkable: it dissolves tiny particles of gold from the soil around it, then turns the gold solid again and attaches it to its own strands. The gold is so small it can only be seen under a microscope. The study was published in Nature Communications in 2019.\n\nThe twist: the gold seems to help. Gold-coated fungi grew larger and spread faster than fungi that don't interact with gold. Scientists hope the fungus could one day offer clues to gold deposits below, with less drilling.\n\nFollow for a new gold story every day.",
+ "hashtags": ["#gold", "#fungi", "#science", "#australia", "#didyouknow", "#goldfacts"],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-australia/?utm_source=instagram&utm_medium=social&utm_campaign=tally-gold-fungus",
+ "sources": [
+  "CSIRO news release, 24 May 2019, Gold coated fungi are the new gold diggers (opened by the builder 2026-12-18): 'Australian scientists have discovered gold-coated fungi near Boddington in Western Australia'; 'The fungi dissolves and precipitates particles of gold from their surroundings and then attaches it to their strands'; 'the particles of gold can only be seen under a microscope'; 'the gold-coated fungi have been found to grow larger and spread faster than those that don't interact with gold'; 'could offer clues for finding new gold deposits'; 'less impactful and more cost-effective than drilling'; 'CSIRO lead author Dr Tsing Bohu'; 'produce a pink mycelium'. https://www.csiro.au/en/news/All/News/2019/May/Gold-coated-fungi-are-the-new-gold-diggers",
+  "Smithsonian Magazine, 28 May 2019 (opened 2026-12-18): 'A fluffy pink fungus'; 'Fusarium oxysporum'; 'tiny, nanoscale particles of solid gold'. https://www.smithsonianmag.com/smart-news/scientists-discover-fungus-capable-collecting-gold-its-environment-180972293/",
+  "Nature Index on Bohu et al., Nature Communications 10, 2290, published 23 May 2019 (opened 2026-12-18): 'the pink fungus Fusarium oxysporum'; 'gathers gold flakes from its surroundings, oxidizes them, and then solidifies the tiny gold particles'; 'could be a natural signpost to gold'. https://www.nature.com/nature-index/article/10.1038/s41467-019-10006-5",
+  "Live Science, This Fungus Mines For Gold, Then Wears It (opened 2026-12-18): 'A pink, fluffy fungus'; findings published online May 23 in Nature Communications. https://www.livescience.com/65562-gold-studded-fungus-australia.html",
+  "SBS News (AAP), 24 May 2019 (opened 2026-12-18): 'Found near Boddington south of Perth'; 'the gold particles can only be seen with a microscope'. https://www.sbs.com.au/news/article/gold-speckled-fungi-discovered-in-wa/ixq7xs21d"
+ ],
+ "notes": "Built from backlog pitch 96 (slot 3, 2026-12-18; the only READY draft is practical and left for slot 4). Builder searched, then opened CSIRO, Smithsonian, Nature Index, Live Science and SBS. Voice says 'Australian scientists revealed it' in 2019 (CSIRO release 24 May 2019, paper 23 May 2019). Gold shown only as tiny beads on threads, never as shiny leaves (nanoparticles, microscope only). Twist worded 'seems to help' (Smithsonian: appears to). Deposits worded as a hope ('could become a clue'), since CSIRO says research continues. Species name on screen only (voice says 'a fluffy, pink fungus'). New scene type fungus (soil, grab, scope, race, signpost) and hook prop fungus."
+}
