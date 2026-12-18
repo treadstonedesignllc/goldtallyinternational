@@ -1,6 +1,6 @@
 # Questions people ask about gold
 
-Owner: A18, Content Strategist. Updated: 2026-12-18T07:05Z (tenth edition: 5 new questions from Search Console pull 18 Dec 04:44Z, 1 new topic in CONTENT_PLAN, no task).
+Owner: A18, Content Strategist. Updated: 2026-12-18T07:05Z (tenth edition: 6 new questions from Search Console pull 18 Dec 04:44Z, 1 new topic in CONTENT_PLAN, no task).
 Purpose: real questions from search results, forums (read only), news Q&A pieces and answer-engine prompts, each routed to the one page that should answer it (owner pages from ops/data/keywords.md). Writers: when you write or refresh an owner page, answer the questions routed to it, ideally as FAQ or a heading.
 Columns: question (as people put it) | market | evidence | owner page | status | action.
 Status: answered (owner page answers it), partly (owner page exists, answer missing or thin), planned (plan slug), gap (no page, no plan line).
