@@ -90,7 +90,7 @@ Added 2026-12-18 by A13: pitches 91 to 100, every source opened that day (web fe
 - Visuals: gold atoms clumping into a ball, then lying flat in one layer on "one atom thick"; a sandwich of layers with the outer layers dissolving on "etched"; a Japanese blade and a lamp switching off on "in the dark".
 - Note: do not compare thickness to gold leaf with numbers (not on these pages); 09.json covers how far gold stretches. Say "a lab first", not "will change electronics".
 
-### 98. Doctors once injected gold for arthritis (added 2026-12-18)
+### 98. Doctors once injected gold for arthritis (added 2026-12-18) USED 2026-12-18 slot 7 (73.json)
 - Format: medicine history and everyday life (France, worldwide), channel YT.
 - Hook: For decades, doctors treated arthritis with injections of gold.
 - Learns: In 1929 the French doctor Jacques Forestier found that gold compounds could ease the joint pain of rheumatoid arthritis. Gold salts such as aurothiomalate were injected into the muscle, and later auranofin was given as a tablet. The therapy was widely used until the 1990s.
