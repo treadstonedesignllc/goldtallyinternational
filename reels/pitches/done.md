@@ -64,4 +64,4 @@
 - The admiral who would not trust his allies with his gold (67.json, delivered 2026-12-18 slot 1)
 - These towers have real gold in their windows (68.json, delivered 2026-12-18 slot 2)
 - This pink fungus wears real gold (69.json, delivered 2026-12-18 slot 3)
-- IN PROGRESS 2026-12-18 slot 4: Rose gold is pink because of copper
+- Rose gold isn't pink gold. The pink is copper (70.json, delivered 2026-12-18 slot 4)

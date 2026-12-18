@@ -4,10 +4,10 @@ A39 adds each checked draft here: file, score, one-line summary. Builders take t
 
 ## Ready
 
-- `2026-12-18-rose-gold-pink-is-copper.json`, 8.2/10, practical: the pink in rose gold is copper, and 9 karat rose gold holds more copper than gold (Gem Society, GIA; re-opened by A39 17 Dec). Builder: tint the ring prop rose and replace the stock pie (it shows 24K).
 
 ## Used
 
+- USED `2026-12-18-rose-gold-pink-is-copper.json`, 8.2/10, practical: built as 70.json, delivered 2026-12-18 slot 4. Builder opened Gem Society and GIA via search then fetch; every voice line confirmed. New scene type rosegold (slider, nine, twin, strong) and hook prop rosering (pink glow, Cu tag); stock pie replaced by twin 750 rings. Render 44.8 s, -14.3 LUFS.
 - USED `2026-12-18-admiral-gold-train.json`, 8.8/10, king: built as 67.json, delivered 2026-12-18 slot 1. Builder searched, then fetched FRUS doc. 602 and RBTH 334103; every line confirmed. New setting siberia (snowy night, gold train, slats flare, last wagon uncouples, falling snow) and scene type echelon (map, offer, refuse, flags, station, telegram). 9-scene cap kept: arrest moved into the telegram scene, execution left to the caption. Render 48.7 s, -14.5 LUFS.
 - USED `2026-12-17-ring-turns-skin-green.json`, 8.2/10, practical: built as 63.json, 2026-12-17 slot 4. Builder opened Nebraska Medicine (node/22586), 16 CFR 23.3 on Cornell LII and Science Notes via search-then-fetch; voice now 'about 58 percent' (14/24 = 58.3%, stamp 585) and 'most jewelry isn't pure gold' (Science Notes: gold jewelry often contains copper). New scene type greenring (zoom, plate, polish) and animated hook prop greenfinger.
 - USED `2026-12-17-emperor-gold-to-go-free.json` (held, not READY; builder opened the sources): built as 61.json, delivered 2026-12-17 slot 2. Builder opened WHE battle article (.md), Wikipedia Romanos IV and the WHE timeline; 'released with his men' not on the pages, so 'he walks free'; Latin Library dropped; 'treats him with kindness'. New scene type manzikert (map, tent, pile, deal, doors, throne); counter shows 1,500,000.
