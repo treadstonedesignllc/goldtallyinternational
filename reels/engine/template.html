@@ -277,7 +277,7 @@ const S = R.scenes.map((sc, i) => {
     case "gauge": el = $('<div class="sc"><div class="kicker">' + esc(sc.label || "Gold Market Signal") + '</div><div class="gwrap"><svg viewBox="0 0 860 520"><defs><linearGradient id="ga" x1="0" x2="1"><stop offset="0" stop-color="#E0705F"/><stop offset=".5" stop-color="#C9A24B"/><stop offset="1" stop-color="#4FBF8B"/></linearGradient></defs><path d="M70 430 A360 360 0 0 1 790 430" fill="none" stroke="rgba(247,241,227,.10)" stroke-width="56" stroke-linecap="round"/><path class="garc" d="M70 430 A360 360 0 0 1 790 430" fill="none" stroke="url(#ga)" stroke-width="56" stroke-linecap="round" stroke-dasharray="1131" stroke-dashoffset="1131"/><g class="needle" style="transform-origin:430px 430px"><path d="M422 430 L430 120 L438 430 Z" fill="#F7F1E3"/><circle cx="430" cy="430" r="30" fill="#F0D48A"/></g><text x="70" y="512" fill="#B7AD98" font-size="28" font-family="Inter" text-anchor="middle">Bearish</text><text x="790" y="512" fill="#B7AD98" font-size="28" font-family="Inter" text-anchor="middle">Bullish</text></svg></div><div class="greading">' + esc(sc.reading) + '</div>' + (sc.score_text ? '<div class="gscore">' + esc(sc.score_text) + '</div>' : '') + '</div>'); break;
     case "breakdown": el = $('<div class="sc"><div class="title">' + esc(sc.title) + '</div>' + (sc.total ? '<div class="bdtotal">' + esc(sc.total) + '</div>' : '') + '<div class="bdbar">' + sc.parts.map(p => '<i class="bdseg" style="background:' + (p.color || "#C9A24B") + '"></i>').join("") + '</div>' + sc.parts.map(p => '<div class="bdrow"><i class="bdsw" style="background:' + (p.color || "#C9A24B") + '"></i><div><b>' + esc(p.label) + '</b>' + (p.note ? '<em>' + esc(p.note) + '</em>' : '') + '</div><span>0</span></div>').join("") + '</div>'); break;
     case "chain": el = $(chainHtml(sc)); break;
-    case "collide": case "earth": case "cube": case "wire": case "hammer": case "light": case "xray": case "versus": case "ageing": case "shield": case "flask": case "dig": case "scales": case "roots": case "leafzoom": case "treemap": case "route": case "rain": case "drop": case "words": case "balance": case "pie": case "family": case "atom": case "beam": case "thermo": case "scope": case "cup": case "statue": case "egg": case "foil": case "sea": case "lake": case "crown": case "core": case "quake": case "vault": case "varna": case "record": case "ransom": case "heist": case "hallmark": case "goldhat": case "rush": case "alloy": case "pyrite": case "edible": case "microbe": case "stool": case "fleece": case "reef": case "hoard": case "teeth": case "spike": case "erebus": case "bigcoin": case "brennus": case "liberty": case "trophy": case "raleigh": case "blanket": case "bactria": case "andes": case "noche": case "goldrock": case "filled": case "wash": case "peacock": case "strip": case "edward": case "manzikert": case "goldrec": case "greenring": case "alaric": case "davis": case "gate": case "echelon": case "plaza": case "fungus": el = $('<div class="sc"><div class="title">' + esc(sc.title) + '</div><div class="vis"></div></div>'); break;
+    case "collide": case "earth": case "cube": case "wire": case "hammer": case "light": case "xray": case "versus": case "ageing": case "shield": case "flask": case "dig": case "scales": case "roots": case "leafzoom": case "treemap": case "route": case "rain": case "drop": case "words": case "balance": case "pie": case "family": case "atom": case "beam": case "thermo": case "scope": case "cup": case "statue": case "egg": case "foil": case "sea": case "lake": case "crown": case "core": case "quake": case "vault": case "varna": case "record": case "ransom": case "heist": case "hallmark": case "goldhat": case "rush": case "alloy": case "pyrite": case "edible": case "microbe": case "stool": case "fleece": case "reef": case "hoard": case "teeth": case "spike": case "erebus": case "bigcoin": case "brennus": case "liberty": case "trophy": case "raleigh": case "blanket": case "bactria": case "andes": case "noche": case "goldrock": case "filled": case "wash": case "peacock": case "strip": case "edward": case "manzikert": case "goldrec": case "greenring": case "alaric": case "davis": case "gate": case "echelon": case "plaza": case "fungus": case "rosegold": el = $('<div class="sc"><div class="title">' + esc(sc.title) + '</div><div class="vis"></div></div>'); break;
     case "end": el = $('<div class="sc end"><img src="' + LOGO + '" alt=""><div class="line">' + esc(sc.line) + '</div><div class="url">' + esc(sc.url || "goldtallyinternational.com") + '</div><div class="cta">' + esc(sc.cta || "Follow for a new gold fact every day") + '</div></div>'); break;
     default: el = $('<div class="sc"><div class="statement">' + esc(sc.text || "") + '</div></div>');
   }
@@ -287,7 +287,7 @@ const S = R.scenes.map((sc, i) => {
   if (sc.with) { buddy = $('<div class="buddy"></div>'); stage.appendChild(buddy); }
   if (sc.type === "number") { const L = (String(sc.prefix || "") + String(Math.round(sc.value)) + String(sc.suffix || "")).length; if (L > 6) el.querySelector(".num").style.fontSize = Math.max(110, Math.round(196 * 6.5 / L)) + "px"; }
   const arts = [...el.querySelectorAll(".sart .m")];
-  const vis = ({ collide: () => buildCollide(el), earth: () => buildEarth(el, sc), cube: () => buildCube(el, sc), wire: () => buildWire(el, sc), hammer: () => buildHammer(el, sc), light: () => buildLight(el, sc), xray: () => buildXray(el, sc), versus: () => buildVersus(el, sc), ageing: () => buildAgeing(el, sc), shield: () => buildShield(el, sc), flask: () => buildFlask(el, sc), dig: () => buildDig(el, sc), scales: () => buildScales(el, sc), roots: () => buildRoots(el, sc), leafzoom: () => buildLeafZoom(el, sc), treemap: () => buildTreeMap(el, sc), route: () => buildRoute(el, sc), rain: () => buildRain(el, sc), drop: () => buildDrop(el, sc), words: () => buildWords(el, sc), balance: () => buildBalance(el, sc), pie: () => buildPie(el, sc), family: () => buildFamily(el, sc), atom: () => buildAtom(el, sc), beam: () => buildBeam(el, sc), thermo: () => buildThermo(el, sc), scope: () => buildScope(el, sc), cup: () => buildCup(el, sc), statue: () => buildStatue(el, sc), egg: () => buildEgg(el, sc), foil: () => buildFoil(el, sc), sea: () => buildSea(el, sc), lake: () => buildLake(el, sc), crown: () => buildCrown(el, sc), core: () => buildCore(el, sc), quake: () => buildQuake(el, sc), vault: () => buildVault(el, sc), varna: () => buildVarna(el, sc), record: () => buildRecord(el, sc), ransom: () => buildRansom(el, sc), heist: () => buildHeist(el, sc), hallmark: () => buildHallmark(el, sc), goldhat: () => buildGoldHat(el, sc), rush: () => buildRush(el, sc), alloy: () => buildAlloy(el, sc), pyrite: () => buildPyrite(el, sc), edible: () => buildEdible(el, sc), microbe: () => buildMicrobe(el, sc), stool: () => buildStool(el, sc), fleece: () => buildFleece(el, sc), reef: () => buildReef(el, sc), hoard: () => buildHoard(el, sc), teeth: () => buildTeeth(el, sc), spike: () => buildSpike(el, sc), erebus: () => buildErebus(el, sc), bigcoin: () => buildBigcoin(el, sc), brennus: () => buildBrennus(el, sc), liberty: () => buildLiberty(el, sc), trophy: () => buildTrophy(el, sc), raleigh: () => buildRaleigh(el, sc), blanket: () => buildBlanket(el, sc), bactria: () => buildBactria(el, sc), andes: () => buildAndes(el, sc), noche: () => buildNoche(el, sc), goldrock: () => buildGoldrock(el, sc), filled: () => buildFilled(el, sc), wash: () => buildWash(el, sc), peacock: () => buildPeacock(el, sc), strip: () => buildStrip(el, sc), edward: () => buildEdward(el, sc), manzikert: () => buildManzikert(el, sc), goldrec: () => buildGoldrec(el, sc), greenring: () => buildGreenring(el, sc), alaric: () => buildAlaric(el, sc), davis: () => buildDavis(el, sc), gate: () => buildGate(el, sc), echelon: () => buildEchelon(el, sc), plaza: () => buildPlaza(el, sc), fungus: () => buildFungus(el, sc) })[sc.type]?.() || null;
+  const vis = ({ collide: () => buildCollide(el), earth: () => buildEarth(el, sc), cube: () => buildCube(el, sc), wire: () => buildWire(el, sc), hammer: () => buildHammer(el, sc), light: () => buildLight(el, sc), xray: () => buildXray(el, sc), versus: () => buildVersus(el, sc), ageing: () => buildAgeing(el, sc), shield: () => buildShield(el, sc), flask: () => buildFlask(el, sc), dig: () => buildDig(el, sc), scales: () => buildScales(el, sc), roots: () => buildRoots(el, sc), leafzoom: () => buildLeafZoom(el, sc), treemap: () => buildTreeMap(el, sc), route: () => buildRoute(el, sc), rain: () => buildRain(el, sc), drop: () => buildDrop(el, sc), words: () => buildWords(el, sc), balance: () => buildBalance(el, sc), pie: () => buildPie(el, sc), family: () => buildFamily(el, sc), atom: () => buildAtom(el, sc), beam: () => buildBeam(el, sc), thermo: () => buildThermo(el, sc), scope: () => buildScope(el, sc), cup: () => buildCup(el, sc), statue: () => buildStatue(el, sc), egg: () => buildEgg(el, sc), foil: () => buildFoil(el, sc), sea: () => buildSea(el, sc), lake: () => buildLake(el, sc), crown: () => buildCrown(el, sc), core: () => buildCore(el, sc), quake: () => buildQuake(el, sc), vault: () => buildVault(el, sc), varna: () => buildVarna(el, sc), record: () => buildRecord(el, sc), ransom: () => buildRansom(el, sc), heist: () => buildHeist(el, sc), hallmark: () => buildHallmark(el, sc), goldhat: () => buildGoldHat(el, sc), rush: () => buildRush(el, sc), alloy: () => buildAlloy(el, sc), pyrite: () => buildPyrite(el, sc), edible: () => buildEdible(el, sc), microbe: () => buildMicrobe(el, sc), stool: () => buildStool(el, sc), fleece: () => buildFleece(el, sc), reef: () => buildReef(el, sc), hoard: () => buildHoard(el, sc), teeth: () => buildTeeth(el, sc), spike: () => buildSpike(el, sc), erebus: () => buildErebus(el, sc), bigcoin: () => buildBigcoin(el, sc), brennus: () => buildBrennus(el, sc), liberty: () => buildLiberty(el, sc), trophy: () => buildTrophy(el, sc), raleigh: () => buildRaleigh(el, sc), blanket: () => buildBlanket(el, sc), bactria: () => buildBactria(el, sc), andes: () => buildAndes(el, sc), noche: () => buildNoche(el, sc), goldrock: () => buildGoldrock(el, sc), filled: () => buildFilled(el, sc), wash: () => buildWash(el, sc), peacock: () => buildPeacock(el, sc), strip: () => buildStrip(el, sc), edward: () => buildEdward(el, sc), manzikert: () => buildManzikert(el, sc), goldrec: () => buildGoldrec(el, sc), greenring: () => buildGreenring(el, sc), alaric: () => buildAlaric(el, sc), davis: () => buildDavis(el, sc), gate: () => buildGate(el, sc), echelon: () => buildEchelon(el, sc), plaza: () => buildPlaza(el, sc), fungus: () => buildFungus(el, sc), rosegold: () => buildRosegold(el, sc) })[sc.type]?.() || null;
   const nodes = [...el.querySelectorAll(".node")], links = [...el.querySelectorAll(".link i")], cnote = el.querySelector(".chainnote");
   const segs = [...el.querySelectorAll(".bdseg")], bdrows = [...el.querySelectorAll(".bdrow")];
   if (sc.type === "breakdown") { const tot = sc.parts.reduce((n, p) => n + p.grams, 0), full = 936; let w = sc.parts.map(p => Math.max(22, p.grams / tot * full)); const over = w.reduce((a, b) => a + b, 0) - full; const big = w.indexOf(Math.max(...w)); w[big] -= over; sc._w = w; }
@@ -3977,6 +3977,162 @@ function drawAlloy(o, sc, lt) {
   const ba = brq * Math.PI * 2; o.brush.setAttribute("transform", "translate(" + (468 + Math.cos(ba) * 130).toFixed(1) + " " + (320 + Math.sin(ba) * 130).toFixed(1) + ")");
   alloySpark(o, lt, r0 + .6, 468, 320, 210);
   popIn(o.tBot, eb(prog(lt, r0, .45)), 468, 646);
+}
+/* ---------- rosegold: rose gold's pink is copper (70.json). modes: slider, nine, twin, strong ---------- */
+function rgMix(a, b, t) { const h = (c) => [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16)); const A = h(a), B = h(b); return "#" + A.map((v, i) => Math.round(v + (B[i] - v) * clamp(t, 0, 1)).toString(16).padStart(2, "0")).join(""); }
+function rgDefs(n) {
+  return alloyDefs(n).replace("</defs>", "") +
+    '<linearGradient id="rgvar' + n + '" x1="0" y1="0" x2="1" y2="1"><stop class="s0" offset="0" stop-color="#FFE6DA"/><stop class="s1" offset=".5" stop-color="#F1B79A"/><stop class="s2" offset="1" stop-color="#B8735A"/></linearGradient>' +
+    '<radialGradient id="rgpink' + n + '" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FF9DB0" stop-opacity=".6"/><stop offset="1" stop-color="#FF9DB0" stop-opacity="0"/></radialGradient></defs>';
+}
+function rgRingVar(n, r, w) {
+  return '<circle r="' + r + '" fill="none" stroke="#2A1410" stroke-width="' + (w + 8) + '"/>' +
+    '<circle r="' + r + '" fill="none" stroke="url(#rgvar' + n + ')" stroke-width="' + w + '"/>' +
+    '<circle r="' + (r - w * .32) + '" fill="none" stroke="#000" stroke-opacity=".16" stroke-width="' + (w * .3) + '"/>' +
+    '<path d="M' + (-r * .7) + ' ' + (-r * .7) + ' A' + r + ' ' + r + ' 0 0 1 ' + (r * .55) + ' ' + (-r * .83) + '" fill="none" stroke="#FFFFFF" stroke-opacity=".75" stroke-width="' + (w * .22) + '" stroke-linecap="round"/>';
+}
+function rgText(p, x, y, size, fill, txt, anchor) { const t = svgEl("text", { x, y, "text-anchor": anchor || "middle", "font-family": "Inter", "font-weight": 900, "font-size": size, fill, stroke: "#0E1428", "stroke-width": 6, "paint-order": "stroke" }, p); t.textContent = txt; return t; }
+function buildRosegold(el, sc) {
+  const s = svgEl("svg", { viewBox: "0 0 936 700" }, el.querySelector(".vis"));
+  const n = "rg" + (window.KRG = (window.KRG || 0) + 1);
+  const o = { s, n, mode: sc.mode || "slider" };
+  s.innerHTML = rgDefs(n);
+  const cl = svgEl("g", { "clip-path": "url(#albox" + n + ")" }, s);
+  svgEl("rect", { x: 0, y: 0, width: 936, height: 700, fill: "url(#alwall" + n + ")" }, cl);
+  o.spark = Array.from({ length: 10 }, () => svgEl("path", { d: "M0 -16 L4 -4 L16 0 L4 4 L0 16 L-4 4 L-16 0 L-4 -4Z", fill: "#FFFFFF", opacity: 0 }, s));
+  if (o.mode === "slider") {
+    // one big ring whose colour follows a copper slider: soft pink on the left, almost red on the right
+    o.glow = svgEl("circle", { cx: 468, cy: 290, r: 230, fill: "url(#rgpink" + n + ")", opacity: .4 }, cl);
+    o.ring = svgEl("g", {}, cl); o.ring.innerHTML = rgRingVar(n, 140, 56);
+    o.stops = [...s.querySelectorAll("#rgvar" + n + " stop")];
+    o.track = svgEl("g", { opacity: 0 }, s);
+    o.track.innerHTML = '<rect x="200" y="534" width="560" height="22" rx="11" fill="#2E3956"/><rect class="fill" x="200" y="534" width="0" height="22" rx="11" fill="#B87333"/>';
+    o.fill = o.track.querySelector(".fill");
+    o.lab = rgText(o.track, 120, 560, 34, "#F2B48A", "Cu", "middle");
+    o.knob = svgEl("g", { opacity: 0 }, s);
+    o.knob.innerHTML = '<circle r="34" fill="#F7F1E3" stroke="#5A2E12" stroke-width="6"/><circle r="14" fill="#B87333"/>';
+    o.tTop = lakePill(s, 468, 66, 430, "#FFFFFF", "#1B120C", sc.top_label || "Copper sets the color", 38);
+    o.tPink = lakePill(s, 300, 640, 260, "#F6C2B0", "#3A1A10", sc.pink_label || "Soft pink", 36);
+    o.tRed = lakePill(s, 660, 640, 260, "#A8402A", "#FFF3E6", sc.red_label || "Almost red", 36);
+    return o;
+  }
+  if (o.mode === "nine") {
+    // two bars for one 9 karat rose ring: gold 37.5%, copper rises past it
+    const B = 590, K = 8.4;
+    o.B = B; o.K = K;
+    svgEl("path", { d: "M120 " + B + " L816 " + B, stroke: "#5A6584", "stroke-width": 6, "stroke-linecap": "round" }, cl);
+    o.bars = [{ x: 270, pct: 37.5, fill: "#F0C75A", lab: "Gold", txt: (v) => v.toFixed(1) + "%", cue: sc.gold_cue },
+      { x: 666, pct: 42.5, fill: "#B87333", lab: "Copper", txt: (v) => v.toFixed(1) + "%+", cue: sc.cu_cue }];
+    o.bars.forEach(b => {
+      b.r = svgEl("rect", { x: b.x - 100, y: B, width: 200, height: 0, rx: 16, fill: b.fill, stroke: "#2A1410", "stroke-width": 5 }, cl);
+      b.v = rgText(s, b.x, B - 20, 64, "#FFFFFF", ""); b.v.style.opacity = 0;
+      b.l = rgText(s, b.x, B + 62, 40, "#E8DFC8", b.lab); b.l.style.opacity = 0;
+    });
+    o.gt = svgEl("g", { opacity: 0 }, s);
+    o.gt.innerHTML = '<circle r="58" fill="#FFFFFF" stroke="#B87333" stroke-width="8"/><text y="26" text-anchor="middle" font-family="Inter" font-weight="900" font-size="84" fill="#B87333">&lt;</text>';
+    o.tTop = lakePill(s, 468, 66, 400, "#FFFFFF", "#1B120C", sc.top_label || "9 karat rose gold", 38);
+    return o;
+  }
+  if (o.mode === "twin") {
+    // two 18 karat rings, yellow and rose: the same 75% gold, only the other quarter differs
+    o.rings = [{ x: 250, tone: "gold", other: sc.yellow_other || "#7E7663", name: "Yellow" }, { x: 686, tone: "rose", other: "#B87333", name: "Rose" }];
+    o.rings.forEach(r => {
+      r.glow = svgEl("circle", { cx: r.x, cy: 250, r: 160, fill: "url(#alglow" + n + ")", opacity: 0 }, cl);
+      r.g = svgEl("g", { opacity: 0 }, cl); r.g.innerHTML = alloyRing(r.tone, n, 100, 40);
+      r.stamp = lakePill(s, r.x, 250, 150, "#1B120C", "#FFE7A0", "750", 40);
+      r.name = rgText(s, r.x, 410, 40, "#E8DFC8", r.name + " 18K"); r.name.style.opacity = 0;
+      r.bg = svgEl("rect", { x: r.x - 160, y: 450, width: 320, height: 70, rx: 18, fill: "#2E3956", opacity: 0 }, cl);
+      r.au = svgEl("rect", { x: r.x - 160, y: 450, width: 0, height: 70, rx: 18, fill: "#F0C75A" }, cl);
+      r.ot = svgEl("rect", { x: r.x + 80, y: 450, width: 0, height: 70, rx: 18, fill: r.other }, cl);
+      r.p75 = rgText(s, r.x - 40, 500, 36, "#1B120C", "75%"); r.p75.setAttribute("stroke-width", 0); r.p75.style.opacity = 0;
+      r.p25 = rgText(s, r.x + 120, 495, 24, "#FFFFFF", "25%"); r.p25.setAttribute("stroke-width", 0); r.p25.style.opacity = 0;
+    });
+    o.tTop = lakePill(s, 468, 66, 400, "#FFFFFF", "#1B120C", sc.top_label || "Same 75% gold", 38);
+    o.tBot = lakePill(s, 468, 630, 480, "#1F3A68", "#FFE7A0", sc.label || "Only the other quarter changes", 34);
+    return o;
+  }
+  // strong: GIA's comparison, as a simple meter with no numbers: same karat, rose beats yellow
+  o.rings = [{ x: 260, tone: "gold", name: "Yellow 18K", h: 200 }, { x: 676, tone: "rose", name: "Rose 18K", h: 300 }];
+  const B = 560; o.B = B;
+  svgEl("path", { d: "M100 " + B + " L836 " + B, stroke: "#5A6584", "stroke-width": 6, "stroke-linecap": "round" }, cl);
+  o.rings.forEach(r => {
+    r.bar = svgEl("rect", { x: r.x - 90, y: B, width: 180, height: 0, rx: 16, fill: r.tone === "rose" ? "#E8A07E" : "#F0C75A", stroke: "#2A1410", "stroke-width": 5 }, cl);
+    r.g = svgEl("g", { opacity: 0 }, s); r.g.innerHTML = alloyRing(r.tone, n, 52, 22);
+    r.l = rgText(s, r.x, B + 60, 38, "#E8DFC8", r.name); r.l.style.opacity = 0;
+  });
+  o.bead = svgEl("g", { opacity: 0 }, s); o.bead.innerHTML = alloyBead("#B87333") + '<text y="8" text-anchor="middle" font-family="Inter" font-weight="900" font-size="20" fill="#FFF3E6">Cu</text>';
+  o.tTop = lakePill(s, 468, 66, 360, "#FFFFFF", "#1B120C", sc.top_label || "Same karat", 38);
+  o.tWin = lakePill(s, 676, 410, 230, "#F0C75A", "#1B120C", sc.win_label || "Stronger", 36);
+  o.tSrc = lakePill(s, 260, 130, 250, "#3A4560", "#FFFFFF", sc.source || "Source: GIA", 30);
+  return o;
+}
+function drawRosegold(o, sc, lt) {
+  if (o.mode === "slider") {
+    const m0 = cueT(sc, sc.cue, .2), p0 = cueT(sc, sc.pink_cue, m0 + 1.4), r0 = cueT(sc, sc.red_cue, p0 + 1.2);
+    popIn(o.tTop, eb(prog(lt, m0 - .1, .45)), 468, 66);
+    const tq = eo(prog(lt, m0 - .2, .4)); o.track.style.opacity = tq; o.knob.style.opacity = tq;
+    // slider: rests low, eases up as "more copper" is said, sits at pink, then runs to red
+    let v = .12 + .2 * eo(prog(lt, m0, .8));
+    v += .63 * eo(prog(lt, r0 - .45, .6));
+    v = clamp(v + Math.sin(lt * 3) * .006, 0, 1);
+    o.fill.setAttribute("width", (560 * v).toFixed(1));
+    o.knob.setAttribute("transform", "translate(" + (200 + 560 * v).toFixed(1) + " 545)");
+    const lo = ["#FFE6DA", "#F1B79A", "#B8735A"], hi = ["#F4A58C", "#B8442A", "#5E1A0E"], u = clamp((v - .12) / .83, 0, 1);
+    o.stops.forEach((st, k) => st.setAttribute("stop-color", rgMix(lo[k], hi[k], u)));
+    o.ring.setAttribute("transform", "translate(468 290) rotate(" + (Math.sin(lt * 1.4) * 6).toFixed(1) + ") scale(" + (.6 + .4 * eb(prog(lt, .05, .5))).toFixed(3) + ")");
+    o.glow.style.opacity = (.3 + .4 * u).toFixed(2);
+    popIn(o.tPink, eb(prog(lt, p0 - .05, .45)), 300, 640);
+    popIn(o.tRed, eb(prog(lt, r0 - .05, .45)), 660, 640);
+    alloySpark(o, lt, r0, 468, 290, 200);
+    return;
+  }
+  if (o.mode === "nine") {
+    const g0 = cueT(sc, sc.gold_cue, .8), c0 = cueT(sc, sc.cu_cue, g0 + 2), e0 = cueT(sc, sc.end_cue, c0 + 1.2);
+    popIn(o.tTop, eb(prog(lt, .1, .45)), 468, 66);
+    o.bars.forEach((b, k) => {
+      const t0 = k ? c0 - .3 : g0 - .1, q = eo(prog(lt, t0, .9)), h = b.pct * o.K * q;
+      const fl = k && lt > e0 ? (.5 + .5 * Math.sin((lt - e0) * 14)) : 0;
+      b.r.setAttribute("y", (o.B - h).toFixed(1)); b.r.setAttribute("height", h.toFixed(1));
+      b.r.setAttribute("fill", k ? rgMix("#B87333", "#FFB27A", fl) : b.fill);
+      b.v.textContent = b.txt(b.pct * q); b.v.setAttribute("y", (o.B - h - 22).toFixed(1)); b.v.style.opacity = clamp(q * 3, 0, 1);
+      b.l.style.opacity = clamp(prog(lt, t0 - .2, .3), 0, 1);
+    });
+    const gq = eb(prog(lt, e0 - .05, .45)); o.gt.style.opacity = clamp(gq * 1.6, 0, 1);
+    o.gt.setAttribute("transform", "translate(468 430) scale(" + (.3 + .7 * gq + .05 * Math.sin(lt * 8)).toFixed(3) + ")");
+    alloySpark(o, lt, e0, 666, 590 - 42.5 * o.K, 120);
+    return;
+  }
+  if (o.mode === "twin") {
+    const y0 = cueT(sc, sc.cue, .3), s0 = cueT(sc, sc.stamp_cue, y0 + 1), f0 = cueT(sc, sc.gold_cue, s0 + 1), q0 = cueT(sc, sc.quarter_cue, f0 + 1.5);
+    popIn(o.tTop, eb(prog(lt, f0 - .1, .45)), 468, 66);
+    o.rings.forEach((r, k) => {
+      const a = eb(prog(lt, (k ? s0 : y0) - .15, .5));
+      r.g.style.opacity = clamp(a * 1.6, 0, 1);
+      r.g.setAttribute("transform", "translate(" + r.x + " 250) scale(" + (.5 + .5 * a + .03 * Math.sin(lt * 2 + k)).toFixed(3) + ") rotate(" + (Math.sin(lt * 1.5 + k) * 5).toFixed(1) + ")");
+      popIn(r.stamp, eb(prog(lt, s0 + k * .15, .4)), r.x, 250);
+      r.name.style.opacity = clamp(a, 0, 1);
+      const bq = eo(prog(lt, f0 - .1, .7)); r.bg.style.opacity = clamp(prog(lt, f0 - .3, .3), 0, 1);
+      r.au.setAttribute("width", (240 * bq).toFixed(1)); r.p75.style.opacity = clamp(prog(lt, f0 + .4, .3), 0, 1);
+      const oq = eo(prog(lt, q0 - .1 + k * .2, .5)); r.ot.setAttribute("width", (80 * oq).toFixed(1)); r.p25.style.opacity = clamp(oq * 2 - 1, 0, 1);
+      r.glow.style.opacity = (oq * (.5 + .3 * Math.sin(lt * 5 + k))).toFixed(2);
+    });
+    popIn(o.tBot, eb(prog(lt, q0 + .1, .45)), 468, 630);
+    return;
+  }
+  const c0 = cueT(sc, sc.cue, .4), w0 = cueT(sc, sc.strong_cue, c0 + 1.5);
+  popIn(o.tTop, eb(prog(lt, .1, .45)), 468, 66);
+  o.rings.forEach((r, k) => {
+    const q = eo(prog(lt, k ? w0 - .2 : w0 - .6, .8)), h = r.h * q;
+    r.bar.setAttribute("y", (o.B - h).toFixed(1)); r.bar.setAttribute("height", h.toFixed(1));
+    const a = eb(prog(lt, .15 + k * .15, .5)); r.g.style.opacity = clamp(a * 1.6, 0, 1);
+    r.g.setAttribute("transform", "translate(" + r.x + " " + (o.B - h - 70).toFixed(1) + ") scale(" + (.5 + .5 * a).toFixed(3) + ") rotate(" + (lt * (k ? 14 : 10)).toFixed(1) + ")");
+    r.l.style.opacity = clamp(a, 0, 1);
+  });
+  const dq = prog(lt, c0 - .2, .6); o.bead.style.opacity = dq > 0 && dq < 1 ? 1 : 0;
+  o.bead.setAttribute("transform", "translate(" + (468 + 208 * eo(dq)).toFixed(1) + " " + (200 + 290 * dq * dq).toFixed(1) + ")");
+  popIn(o.tWin, eb(prog(lt, w0 + .4, .45)), 676, 410);
+  popIn(o.tSrc, eb(prog(lt, w0 + .3, .45)), 260, 130);
+  alloySpark(o, lt, w0 + .2, 676, 190, 140);
 }
 /* ---------- pyrite: fool's gold, the gold hidden in its defects, and how it could be leached out (36.json) ---------- */
 function pyrDefs(n) {
@@ -11019,6 +11175,10 @@ function render(t) {
       if (s.sticker) { const q = eb(prog(lt, .6, .4)); s.sticker.style.opacity = clamp(q * 2, 0, 1); s.sticker.style.transform = "rotate(" + (-8 + Math.sin(t * 6) * 3) + "deg) scale(" + (.3 + .7 * q) + ")"; }
       if (s.giant) drawGiant(s, lt);
       if (s.pr) { const pq = eb(prog(lt, .35, .55)); s.pr.style.opacity = clamp(pq * 1.4, 0, 1); s.pr.style.transform = "translateY(" + ((1 - pq) * 120 + Math.sin(t * 2.4) * 10) + "px) rotate(" + (Math.sin(t * 1.7) * 4) + "deg) scale(" + (.6 + .4 * pq) + ")"; }
+      if (s.pr && s.sc.prop.type === "rosering") { // hook prop: a rose ring glows pink on its cue word, a copper Cu tag pops on "copper"
+        const g0 = cueT(s.sc, s.sc.prop.pink_cue, null), c0 = cueT(s.sc, s.sc.prop.cu_cue, null), gl = s.pr.querySelector(".rrglow"), tg = s.pr.querySelector(".rrtag");
+        if (gl) gl.setAttribute("opacity", g0 == null ? 0 : (eo(prog(lt, g0 - .05, .4)) * (.75 + .25 * Math.sin(lt * 6))).toFixed(2));
+        if (tg) { const tq = c0 == null ? 0 : eb(prog(lt, c0 - .1, .4)); tg.setAttribute("opacity", clamp(tq * 1.6, 0, 1).toFixed(2)); tg.setAttribute("transform", "translate(315 290) scale(" + (.3 + .7 * tq).toFixed(3) + ") translate(-315 -290)"); } }
       if (s.pr && s.sc.prop.type === "greenfinger") { // hook prop: the ring slides up on the cue word, the green band shows, a Cu tag pops on "copper"
         const g0 = cueT(s.sc, s.sc.prop.green_cue || "green", .6), c0 = cueT(s.sc, s.sc.prop.cu_cue || "copper", g0 + 2), rg = s.pr.querySelector(".gfring"), bd = s.pr.querySelector(".gfband"), tg = s.pr.querySelector(".gftag");
         const rq = eo(prog(lt, g0 - .05, .5)); if (rg) rg.setAttribute("transform", "translate(0 " + (-132 * rq).toFixed(1) + ")"); if (bd) bd.setAttribute("opacity", (eo(prog(lt, g0 + .1, .5)) * .95).toFixed(2));
@@ -11038,7 +11198,7 @@ function render(t) {
       else { s.num.parentNode.style.opacity = s.sc.sub_after ? 1 : clamp(wq * 1.5, 0, 1); s.num.parentNode.style.transform = "scale(" + (s.sc.sub_after ? (1 + .1 * (1 - eo(prog(lt, nc - .12, .35)))) : (.6 + .4 * wq)) + ")"; s.num.textContent = s.sc.year ? (s.sc.prefix || "") + String(Math.round(s.sc.value - 12 * (1 - eo(prog(lt, nc - .5, .5))))) + (s.sc.suffix || "") : fmt(s.sc.value * q, s.sc.decimals || 0, s.sc.prefix, s.sc.suffix); } if (s.sc.sub_after) { const sb = s.el.querySelector(".num-sub"); if (sb) { const sq = eo(prog(lt, nc + .9, .45)); sb.style.opacity = sq; sb.style.transform = "translateY(" + ((1 - sq) * 30) + "px)"; } } const bq = clamp((lt - nc - 1.3) / .3, 0, 1); s.num.style.transform = "scale(" + (1 + .12 * Math.sin(Math.PI * bq)) + ")"; s.num.style.transformOrigin = "0 60%"; }
     if (s.delta) { const q = eb(prog(lt, 1.4, .5)); s.delta.style.opacity = clamp(q, 0, 1); s.delta.style.transform = "scale(" + (.6 + .4 * q) + ")"; }
     if (s.arc) { const f = (clamp(s.sc.score, -2, 2) + 2) / 4; const q = eo(prog(lt, .2, 1.4)); s.arc.style.strokeDashoffset = 1131 * (1 - f * q); const ang = -90 + 180 * f; const nq = eb(prog(lt, .2, 1.6)); s.needle.style.transform = "rotate(" + (-90 + (ang + 90) * nq) + "deg)"; }
-    if (s.vis) ({ collide: drawCollide, earth: drawEarth, cube: drawCube, wire: drawWire, hammer: drawHammer, light: drawLight, xray: drawXray, versus: drawVersus, ageing: drawAgeing, shield: drawShield, flask: drawFlask, dig: drawDig, scales: drawScales, roots: drawRoots, leafzoom: drawLeafZoom, treemap: drawTreeMap, route: drawRoute, rain: drawRain, drop: drawDrop, words: drawWords, balance: drawBalance, pie: drawPie, family: drawFamily, atom: drawAtom, beam: drawBeam, thermo: drawThermo, scope: drawScope , cup: drawCup, statue: drawStatue, egg: drawEgg, foil: drawFoil, sea: drawSea, lake: drawLake, crown: drawCrown, core: drawCore, quake: drawQuake, vault: drawVault, varna: drawVarna, record: drawRecord, ransom: drawRansom, heist: drawHeist, hallmark: drawHallmark, goldhat: drawGoldHat, rush: drawRush, alloy: drawAlloy, pyrite: drawPyrite, edible: drawEdible, microbe: drawMicrobe, stool: drawStool, fleece: drawFleece, reef: drawReef, hoard: drawHoard, teeth: drawTeeth, spike: drawSpike, erebus: drawErebus, bigcoin: drawBigcoin, brennus: drawBrennus, liberty: drawLiberty, trophy: drawTrophy, raleigh: drawRaleigh, blanket: drawBlanket, bactria: drawBactria, andes: drawAndes, noche: drawNoche, goldrock: drawGoldrock, filled: drawFilled, wash: drawWash, peacock: drawPeacock, strip: drawStrip, edward: drawEdward, manzikert: drawManzikert, goldrec: drawGoldrec, greenring: drawGreenring, alaric: drawAlaric, davis: drawDavis, gate: drawGate, echelon: drawEchelon, plaza: drawPlaza, fungus: drawFungus })[s.sc.type](s.vis, s.sc, lt);
+    if (s.vis) ({ collide: drawCollide, earth: drawEarth, cube: drawCube, wire: drawWire, hammer: drawHammer, light: drawLight, xray: drawXray, versus: drawVersus, ageing: drawAgeing, shield: drawShield, flask: drawFlask, dig: drawDig, scales: drawScales, roots: drawRoots, leafzoom: drawLeafZoom, treemap: drawTreeMap, route: drawRoute, rain: drawRain, drop: drawDrop, words: drawWords, balance: drawBalance, pie: drawPie, family: drawFamily, atom: drawAtom, beam: drawBeam, thermo: drawThermo, scope: drawScope , cup: drawCup, statue: drawStatue, egg: drawEgg, foil: drawFoil, sea: drawSea, lake: drawLake, crown: drawCrown, core: drawCore, quake: drawQuake, vault: drawVault, varna: drawVarna, record: drawRecord, ransom: drawRansom, heist: drawHeist, hallmark: drawHallmark, goldhat: drawGoldHat, rush: drawRush, alloy: drawAlloy, pyrite: drawPyrite, edible: drawEdible, microbe: drawMicrobe, stool: drawStool, fleece: drawFleece, reef: drawReef, hoard: drawHoard, teeth: drawTeeth, spike: drawSpike, erebus: drawErebus, bigcoin: drawBigcoin, brennus: drawBrennus, liberty: drawLiberty, trophy: drawTrophy, raleigh: drawRaleigh, blanket: drawBlanket, bactria: drawBactria, andes: drawAndes, noche: drawNoche, goldrock: drawGoldrock, filled: drawFilled, wash: drawWash, peacock: drawPeacock, strip: drawStrip, edward: drawEdward, manzikert: drawManzikert, goldrec: drawGoldrec, greenring: drawGreenring, alaric: drawAlaric, davis: drawDavis, gate: drawGate, echelon: drawEchelon, plaza: drawPlaza, fungus: drawFungus, rosegold: drawRosegold })[s.sc.type](s.vis, s.sc, lt);
     if (s.nodes && s.nodes.length) {
       const N = s.sc.nodes, times = N.map(n => n.cue ? cueT(s.sc, n.cue, null) : null);
       const first = times[0] != null ? times[0] : .3; let last = first; times.forEach(x => { if (x != null) last = Math.max(last, x); });

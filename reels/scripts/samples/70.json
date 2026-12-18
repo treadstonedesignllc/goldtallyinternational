@@ -1,1 +1,305 @@
-{}
+{
+ "id": "sample-70",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "practical",
+ "music": "drive",
+ "title": "Rose gold isn't pink gold. The pink is copper.",
+ "lesson": "Rose gold is pure gold mixed with copper and sometimes a little silver. 18 karat rose gold is 75% gold; most of the rest is copper (Gem Society: 22 to 25% copper, 2 to 3% silver), and the shade, from pink to almost red, depends on how much copper is in the alloy. Lower karats carry more copper: 9 karat rose gold is 37.5% gold and has more copper than gold (GIA table 42.5% copper, Gem Society 60% or more). An 18 karat yellow ring and an 18 karat rose ring hold the same 75% gold; only the other 25% changes. GIA says copper makes rose gold stronger than yellow gold of the same karat.",
+ "surprise": "The pink in rose gold is copper, and in 9 karat rose gold there is more copper than gold.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "shop",
+   "camera": "punch",
+   "prop": {
+    "type": "rosering",
+    "pos": "left",
+    "pink_cue": "pink",
+    "cu_cue": "copper."
+   },
+   "title": "Rose gold isn't pink gold. The pink is copper.",
+   "highlight": [
+    "pink",
+    "copper."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Rose",
+     "s": "whoosh"
+    },
+    {
+     "at": "isn't",
+     "s": "impact"
+    },
+    {
+     "at": "copper.",
+     "s": "coin"
+    }
+   ],
+   "say": "Rose gold isn't pink gold. That pink? It's copper."
+  },
+  {
+   "type": "story",
+   "setting": "shop",
+   "prop": {
+    "type": "rosering",
+    "pos": "right"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "left",
+     "expr": "thinking",
+     "pose": "shrug",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "So",
+     "s": "whoosh2"
+    },
+    {
+     "at": "ring?",
+     "s": "ding"
+    }
+   ],
+   "say": "So how much copper is hiding in your ring?"
+  },
+  {
+   "type": "breakdown",
+   "title": "Inside 18 karat rose gold",
+   "total": "One 18 karat rose ring",
+   "unit": "%",
+   "riser": true,
+   "parts": [
+    {
+     "label": "Gold",
+     "note": "18 of 24 parts",
+     "grams": 75,
+     "color": "#F0C75A",
+     "highlight": true,
+     "cue": "75"
+    },
+    {
+     "label": "Copper",
+     "note": "most of the rest",
+     "grams": 22,
+     "color": "#B87333",
+     "cue": "copper,"
+    },
+    {
+     "label": "Silver",
+     "note": "a little, sometimes none",
+     "grams": 3,
+     "color": "#D5DAE2",
+     "cue": "silver."
+    }
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "75",
+     "s": "riser"
+    },
+    {
+     "at": "copper,",
+     "s": "coin"
+    },
+    {
+     "at": "silver.",
+     "s": "pop"
+    }
+   ],
+   "say": "An 18 karat rose ring is 75 percent gold. Most of the rest is copper, plus a little silver."
+  },
+  {
+   "type": "rosegold",
+   "mode": "slider",
+   "title": "More copper, deeper color",
+   "cue": "More",
+   "pink_cue": "pink",
+   "red_cue": "red.",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "copper,",
+     "s": "whoosh"
+    },
+    {
+     "at": "pink",
+     "s": "pop"
+    },
+    {
+     "at": "red.",
+     "s": "impact"
+    }
+   ],
+   "say": "More copper, deeper color. The shade runs from soft pink to almost red."
+  },
+  {
+   "type": "rosegold",
+   "mode": "nine",
+   "title": "More copper than gold?",
+   "gold_cue": "37",
+   "cu_cue": "copper.",
+   "end_cue": "More",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "catch.",
+     "s": "impact"
+    },
+    {
+     "at": "37",
+     "s": "riser"
+    },
+    {
+     "at": "copper.",
+     "s": "pop"
+    },
+    {
+     "at": "gold!",
+     "s": "impact"
+    }
+   ],
+   "say": "But here's the catch. In 9 karat rose gold, only 37 and a half percent is gold. Most of the rest is copper. More copper than gold!",
+   "hold": 0.4
+  },
+  {
+   "type": "rosegold",
+   "mode": "twin",
+   "title": "Same gold, different rest",
+   "cue": "yellow",
+   "stamp_cue": "rose",
+   "gold_cue": "75",
+   "quarter_cue": "quarter",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "twist?",
+     "s": "whoosh"
+    },
+    {
+     "at": "yellow",
+     "s": "pop"
+    },
+    {
+     "at": "rose",
+     "s": "pop"
+    },
+    {
+     "at": "75",
+     "s": "impact"
+    },
+    {
+     "at": "quarter",
+     "s": "ding"
+    }
+   ],
+   "say": "And the twist? An 18 karat yellow ring and an 18 karat rose ring hold the same 75 percent gold. Only the other quarter changes."
+  },
+  {
+   "type": "rosegold",
+   "mode": "strong",
+   "title": "Copper adds strength",
+   "cue": "copper",
+   "strong_cue": "stronger",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "copper",
+     "s": "coin"
+    },
+    {
+     "at": "stronger",
+     "s": "impact"
+    }
+   ],
+   "say": "That copper even helps. GIA says rose gold is stronger than yellow gold of the same karat."
+  },
+  {
+   "type": "statement",
+   "kicker": "The rule",
+   "text": "Karat tells you how much gold. Color tells you what the rest is.",
+   "highlight": [
+    "Karat",
+    "Color"
+   ],
+   "riser": true,
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "karat",
+     "s": "pop"
+    },
+    {
+     "at": "color",
+     "s": "ding"
+    }
+   ],
+   "say": "So remember: the karat tells you how much gold. The color tells you what the rest is."
+  },
+  {
+   "type": "end",
+   "line": "The pink is copper",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Rose gold isn't pink gold. The pink is copper. Rose gold is pure gold mixed with copper and sometimes a little silver: an 18 karat rose ring is 75 percent gold, and most of the rest is copper. The more copper, the deeper the shade, from soft pink to almost red. Lower karats carry more copper, so 9 karat rose gold is only 37.5 percent gold and has more copper than gold. An 18 karat yellow ring and an 18 karat rose ring hold the same 75 percent gold; only the other quarter changes. GIA says the copper also makes rose gold stronger than yellow gold of the same karat. The rule to keep: the karat tells you how much gold, the color tells you what the rest is.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#rosegold",
+  "#18k",
+  "#goldring",
+  "#jewelrytips",
+  "#jewelry",
+  "#gold"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/18k-vs-14k-gold/?utm_source=instagram&utm_medium=social&utm_campaign=tally-rose-gold",
+ "sources": [
+  "International Gem Society, What Is Rose Gold? (updated 22 Oct 2024; opened by the slot 4 builder 2026-12-18 via search then fetch): \"made from mixing pure yellow gold, copper and sometimes a small amount of silver\"; \"18k rose gold is 75% pure gold, 22-25% copper, and 2-3% silver\"; \"The shade of pink or even red depends on the amount of copper content in the alloy\"; \"9k rose gold is 37.5% pure gold and 60% or more copper.\" https://www.gemsociety.org/article/what-is-rose-gold/",
+  "GIA 4Cs, Yellow Gold vs. Rose Gold (1 Jul 2025; opened by the slot 4 builder 2026-12-18): 18K = \"75% Gold and 25% Alloyed Metals\"; rose gold by \"mixing pure gold with copper\" and sometimes silver; \"Due to its copper content, rose gold is stronger and more durable than yellow gold of the same karat.\" Table: 9K Rose Gold 37.5% Gold, 20% Silver, 42.5% Copper. https://4cs.gia.edu/en-us/blog/yellow-gold-vs-rose-gold"
+ ]
+}
