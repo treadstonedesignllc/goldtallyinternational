@@ -66,5 +66,5 @@
 - This pink fungus wears real gold (69.json, delivered 2026-12-18 slot 3)
 - Rose gold isn't pink gold. The pink is copper (70.json, delivered 2026-12-18 slot 4)
 - The gold goddess kept as a doll (71.json, delivered 2026-12-18 slot 5)
-- IN PROGRESS 2026-12-18 slot 6: Gold made one atom thick (72.json)
+- Scientists made gold just one atom thick (72.json, delivered 2026-12-18 slot 6)
 - Doctors once injected gold for arthritis (73.json, delivered 2026-12-18 slot 7)
