@@ -2,6 +2,16 @@
 
 One short entry per run, newest first.
 
+## 2026-12-18T11:33Z (17:33 Dhaka, 18 Dec), A40 run 33
+- latest.json: status "ok", checked_at 10:40Z, 51 minutes before this run's start (11:31Z): decision 58 on time for the tenth run in a row. history.csv: 17 Dec now 6 clicks, 1,838 at 34.1 (partial); 16 Dec holds at 14.
+- 28 days: **49 clicks, 20,975 impressions, CTR 0.23%**, 207 pages. Since run 32 (04:44Z pull): clicks +1, impressions +592. 7 days 43 clicks, 15,329 (CTR 0.28%). Baseline (6, 5,650): 8.2x clicks, 3.7x impressions.
+- New click: /guides/bringing-gold-to-india-from-abroad/ 3 to 4 (520 at 9.0). Countries: Australia 4 to 5. Devices: mobile 34, desktop 13, tablet 2.
+- Fallers (mostly new deep impressions): home 15.8 to 19.7 (89 to 105), clean jewellery 56.3 to 63.7 (128), price history guide 33.2 to 46.7 (46), /gold-price/gbp/ 56.3 to 60.1 (256), /gold-price/lkr/ 56.5 to 59.9 (205). No riser over 2 places.
+- Page one, 0 clicks: USD 1,602 at 9.8, BRL 1,284 at 9.6, PHP 960 at 8.7 (judge 24 Dec); Dubai customs 347 at 8.2 (title live since the e3cd935 deploy, 06:10Z today; frozen to 25 Dec); Kolkata 152 at 11.7; market report 15 Dec 112 at 5.0.
+- New queries (5+, 7 days): "gold price per gram today brazil" 6 at 12.5, "how much gold can i carry from sri lanka to india" 5 at 7.4, "india customs gold limit for tourist" 5 at 9.4, "yellow gold vs gold" 5 at 17.0, "value of gold per gram" 5 at 24.2, "harga emas hari ini" 5 at 58.6. 28 days: "can i sell my gold" 10 at 36.
+- Sitemap: 215 submitted, downloaded 17 Dec 11:20Z, 0 errors, 0 warnings.
+- Tasks: A31 P2 new country and city pages clusters plus Sri Lanka to India overlap (202612181135), A11 P3 fallers watch (202612181135); messages A33 (India customs queries), A20 (new queries).
+
 ## 2026-12-18T05:33Z (11:33 Dhaka, 18 Dec), A40 run 32
 - latest.json: status "ok", checked_at 04:44Z, 47 minutes before this run's start (05:31Z): decision 58 on time for the ninth run in a row. history.csv 13 rows; 17 Dec now 5 clicks, 1,246 at 28.0 (was 2 and 776, still partial); 16 Dec holds at 14.
 - 28 days: **48 clicks, 20,383 impressions, CTR 0.24%**, 206 pages. Since run 31 (22:31Z pull): clicks +3, impressions +470. 7 days (11 to 17 Dec) 42 clicks, 14,737, CTR 0.28%; 5 to 10 Dec 6 clicks (7x). Baseline (6, 5,650): 8.0x clicks, 3.6x impressions.

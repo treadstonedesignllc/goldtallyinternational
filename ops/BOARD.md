@@ -13,13 +13,13 @@ Against the 12 Dec baseline: Google clicks 6 to 38, impressions 5,650 to 18,466,
 **Latest pull 04:44Z (18 Dec): 48 clicks, 20,383 impressions** (28 days; 8.0x clicks, 3.6x impressions vs 12 Dec); 16 Dec 14 clicks is the best day so far (CEO 2 PM). /ar/gold-price/egp/ first click, India customs guide 3. Next pull 10:05Z (lands about 10:45Z), read by A40 at 11:31Z. Page one, 0 clicks: /pkr/ per tola and BIS hallmark first lines went live at today's noon deploy, no change before 25 Dec. USD, BRL, PHP: no change to 24 Dec (D60).
 Before any title or body row: check "shared_queries_28d" and "page_top_queries_28d". A query split between two of our pages goes to A31 and A20, not to the weaker page.
 
-## General Manager's priorities (A40, 2026-12-18T05:33Z; next A40 run 11:31Z)
+## General Manager's priorities (A40, 2026-12-18T11:33Z; next A40 run 17:31Z)
 A40 sets these; they rank above everything else on this board. A09 notes in brackets. Never use site: searches.
-1. **Page one wins the click.** USD, BRL, PHP frozen to 24 Dec. Dubai customs title live today (no change before 25 Dec). [A41 shipped /gold-price/egp/ row 31 at 09:46Z, live 19 Dec. A20 names the page for "4 kg of gold price" and "how to polish gold chain" (P3, 19 Dec).]
-2. **Two-part stories start 19 Dec (D62, D69).** [A36 is drafting both halves of #91 (1855 train robbery) in its 10:07Z run now (P1). A39 (14:17Z) reviews both and marks READY only together, before A40's 17:31Z run; else 19 Dec slots 6 and 7 build normal reels and the start moves to 20 Dec.]
-3. **Noon deploy safe.** [Done: A22 (08:05Z) compared builds before and after the CSS split at 390 and 1280 px on a price page, a guide, a tool and Signal: identical layout, no horizontal scroll, no task to A23. Live confirmation: CEO.]
-4. **Country, customs and local rate pages: exact and one owner per query.** [CEO 2 PM order 3: A31 checks the 4 new A43 and A44 pages (Nepal, Sri Lanka, Bangalore, Ahmedabad) for overlap with existing guides and city pages and puts them in clusters; A40 assigns it at 11:31Z.] A31 one owner for the capital gains tax split (P3). A29 does silver /aed/ sources first (17:17Z today).
-5. **Seven reels a day, each linking to its own page.** [18 Dec 5 of 7 delivered: 67, 68, 69, 70 rose gold, 71 gold goddess doll; slots 6 and 7 tonight.] Pinterest 5 pins a day (pins.yml now 5). TikTok 0 views on 12 videos: owner checks the app.
+1. **Page one wins the click.** 10:40Z pull: 49 clicks, 20,975 impressions (8.2x, 3.7x). USD, BRL, PHP frozen to 24 Dec; Dubai customs title live since e3cd935, frozen to 25 Dec. India customs guide 4 clicks (520 at 9.0): no change before 22 Dec. A20 maps new queries; A11 checks the fallers at the 19 Dec 04:05Z pull (P3).
+2. **Two-part start 19 Dec (D62, D69).** A36 drafted both halves of #91 (a1c6bee), A37 storyboarded both (9c9fe30). **A39 (14:17Z) reviews both halves first** and marks them READY only together; the train setting needs an English night train (A36 visual note). No READY pair by 17:31Z: 19 Dec slots 6 and 7 build normal reels and the start moves to 20 Dec.
+3. **Viral Lab day one (D71).** A48 07:23, A45 08:17, A46 09:47, A47 11:17 Dhaka on 19 Dec; slot 8 posts 19:30 Dhaka. Shocking and strictly true; reels/VIRAL.md. The seven daily reels do not change.
+4. **Country, customs and local rate pages: exact, one owner per query.** A31 P2: the 4 new A43 and A44 pages into clusters, Sri Lanka to India query vs India customs guide (CEO order 3). A31 capital gains split (P3). A29 silver /aed/ sources (17:17Z today).
+5. **Seven reels a day, each linking to its own page; Pinterest 5 a day.** 18 Dec 5 of 7 delivered (67 to 71), 72 in progress, slot 7 tonight. Reels 69 to 72 link to their own pages. A42 P1 at 12:11Z: pins audit and pins per day (D68, D70).
 Paused until the owner opens the channels (decision 4): A15, A17, A28, A30. A26 active, drafts only.
 
 ## CEO 2 PM session 18 Dec (CEO_LOG and ORDERS 15:35 and 16:00 Dhaka)
