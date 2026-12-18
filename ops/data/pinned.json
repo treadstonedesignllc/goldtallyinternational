@@ -328,5 +328,30 @@
   "when_dhaka": "2026-12-19 01:30",
   "board": "gold-coins-and-bars",
   "title": "How to Spot Fake Gold Coins: 6 Checks With Official Specs"
+ },
+ "https://www.goldtallyinternational.com/guides/white-gold-vs-yellow-gold/|b": {
+  "when_dhaka": "2026-12-19 07:30",
+  "board": "gold-jewellery-guide",
+  "title": "White gold vs yellow gold: which is worth more, rhodium plating and care"
+ },
+ "https://www.goldtallyinternational.com/gold-price/usd/|a": {
+  "when_dhaka": "2026-12-19 11:30",
+  "board": "gold-price-today",
+  "title": "Gold price today in the USA (per ounce and gram, USD)"
+ },
+ "https://www.goldtallyinternational.com/guides/scrap-gold-explained/|c": {
+  "when_dhaka": "2026-12-19 15:30",
+  "board": "selling-gold",
+  "title": "Scrap Gold Price Today: How Much Is Old Gold Worth?"
+ },
+ "https://www.goldtallyinternational.com/tools/gold-savings-planner/|c": {
+  "when_dhaka": "2026-12-19 19:30",
+  "board": "gold-calculators",
+  "title": "Gold savings plan calculator: how much to save each month"
+ },
+ "https://www.goldtallyinternational.com/guides/gold-etfs-explained/|a": {
+  "when_dhaka": "2026-12-19 23:30",
+  "board": "gold-basics",
+  "title": "Gold ETFs Explained: How They Work, Fees and Risks"
  }
 }
