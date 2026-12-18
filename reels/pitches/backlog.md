@@ -100,7 +100,7 @@ Added 2026-12-18 by A13: pitches 91 to 100, every source opened that day (web fe
 - Visuals: a vintage syringe glowing gold on "injections of gold"; a hand with swollen knuckles relaxing on "ease the joint pain"; a calendar flipping 1929 to the 1990s and a pill bottle fading on "discontinued".
 - Note: history only, never advice: no doses, no "ask your doctor about gold", no claim that it cures anything. Say "the main injectable gold medicines" (Healthline's wording covers aurothiomalate and aurothioglucose). Koch 1890 not confirmed: leave out. Keep apart from 37.json (eating gold).
 
-### 99. The gold goddess a girl thought was a doll (added 2026-12-18)
+### 99. The gold goddess a girl thought was a doll (added 2026-12-18) CLAIMED 2026-12-18 slot 5 (71.json)
 - Format: culture and archaeology (Philippines, United States), channel YT and IG.
 - Hook: A gold goddess from the Philippines was once a child's doll.
 - Learns: In 1917, after a storm, a Manobo woman found a statuette of 21 karat gold on the bank of the Wawa River near Esperanza, Agusan, on the island of Mindanao. It weighs about 2 kg and is about 18 cm tall, a seated Hindu or Buddhist figure. Her family kept it as a doll.
