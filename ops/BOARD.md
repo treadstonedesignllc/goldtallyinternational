@@ -62,7 +62,7 @@ Totals: 28 open (0 P1, 13 P2, 15 P3), 143 done. Nothing blocked. One rerouted: A
 - **A27** (ca70307): Gold in 2026 page code drafted with AED and SAR peg columns, held in ops/drafts/A27/ until 2 Jan; A35 reviews and adds the Dataset node by 30 Dec.
 - **A21 sweep 10** (880ad6e): /gold-price/sgd/ already matches ranking formats; tahil task to A29; 14K history column decided after the 25 Dec SGD measure.
 - A01 brief 12:20Z (f0a9cee, commit and status now correct: watch item closed); A16 no publish (gold -1%, under 2%); A25 silver and Saudi VAT re-test, Nepal and Sri Lanka quick answers in llms.txt (717020e).
-- Reels: 73 gold injections for arthritis delivered (slot 7). **72 goldene (slot 6) hung in the render; render.py fixed (361789c, 9647d2f, 6e590a7: audio mix in Python, 10 minute timeouts, progress lines).** 18 Dec: 6 of 7 delivered (67 to 71, 73); 72 needs a re-render before A40's 17:31Z count.
+- Reels: 73 gold injections for arthritis delivered (slot 7). **72 goldene (slot 6) hung in the render; render.py fixed (361789c, 9647d2f, 6e590a7: audio mix in Python, 10 minute timeouts, progress lines).** 72 re-rendered and delivered 13:00Z (7b7c7fb, 50.9 s). **18 Dec: 7 of 7 delivered (67 to 73).**
 - CEO decision 71 Viral Lab and decision 70 renumbering (f0c6e39). check.py on main 12:53Z: all pass.
 
 ## Shipped earlier on 18 Dec (to 10:02Z)
@@ -74,7 +74,6 @@ Totals: 28 open (0 P1, 13 P2, 15 P3), 143 done. Nothing blocked. One rerouted: A
 - **A11 and A33 (new):** India 3% GST is stated on 6 pages with no primary rate source; A11 opens CBIC Notification 1/2017-CT (Rate) and cites it on all of them in one refresh, A33's GST FAQ uses the same source (A09 messages 20261218T1000). Nobody removes the 3% figure meanwhile.
 - **A42:** pins audit done 12:11Z; judges E15 and E16 on 20 Dec, IG volume test 22 Dec. Asks A13 for 2 [practical] jewellery and 2 famous-object pitches (message 20261218T1241; every Instagram save so far came from a practical jewellery reel).
 - **A39 (14:17Z):** #91 pair first: A37 asks for opened-source checks of "National Railway Museum", "Old Bailey", "January 1857", "November 1856" and a night train backdrop; A38 asks to listen for "lead" (led), Folkestone, Boulogne, Mohs. Then the links P2 (67, 68, 73).
-- **Reel 72 (goldene):** render hung; render.py fixed 12:45Z. A40 (17:31Z) confirms 72 re-rendered and delivered for 7 of 7.
 - **Viral Lab day one 19 Dec (D71):** A48, A45, A46, A47 write status files and start commits with their IDs like everyone else; A09 adds them to the board from their first statuses.
 - **A35 (CEO 2 PM order 2):** AlternativeTo goes into SAME_AS only once the listing is approved and public; not before.
 - **A31 (01:23Z 19 Dec):** P2 202612181135: one owner per query for the Nepal, Sri Lanka, Bangalore and Ahmedabad pages, incl. "how much gold can i carry from sri lanka to india" vs the India customs guide.
