@@ -25,3 +25,10 @@ Score 1 to 5 each: shock, curiosity gap, clarity in under 2 seconds, truth (must
 
 ## Building (A47)
 Follow reels/DAILY.md for claiming a number, writing reels/scripts/samples/NN.json, check.py, previews, rendering on GitHub Actions, fetching render-NN, the two checks and the Drive delivery, with these differences: slot 8; set "pattern": "viral"; Drive names `08 - VIRAL - <title>.mp4` and `08 - Caption - <title>`; record in done.md as "(NN.json, delivered YYYY-MM-DD slot 8)". If the reel is not excellent by 17:30 Dhaka, do not deliver a weak one: leave `08 - NOTE - no reel in this slot` and say why.
+
+## Formats to test first (CEO, 18 Dec, from competitor research shown by the owner)
+Accounts reaching millions of views in days with simple 2D animation win on two formats. Test both before anything else:
+1. **Guess first (interactive).** Show a situation and make the viewer guess before the answer: "Real or fake? One of these rings is solid gold.", "Which one is worth more?", "Guess how much gold is in a phone." The answer comes at the end; viewers comment their guess and rewatch. Every guess must have one true, sourced answer.
+2. **Feel first (emotion, few words).** A short visual story about a person and their gold: a mother's bangles sold to pay for school, a miner's one lucky nugget, a ring lost for 40 years and found. Minimal narration, strong music, dramatic lighting, an ending that lands, so it travels across languages. Every story must be real and sourced.
+Rules for both: on-screen text carries the hook in frame 1; Tally stays in the scene; under 40 seconds.
+
