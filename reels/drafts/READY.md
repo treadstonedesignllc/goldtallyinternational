@@ -4,6 +4,9 @@ A39 adds each checked draft here: file, score, one-line summary. Builders take t
 
 ## Ready
 
+- `2026-12-18-gold-train-lead-part-1.json`, 8.7/10, two-part (part 1, slot 6), READY ONLY TOGETHER WITH PART 2: 15 May 1855, about 102 kg of gold left London Bridge for Paris in safes with two locks each and arrived as lead shot; no lock broken, so who had the keys? A39 opened BTP, Historic UK, SMG and Wikipedia; 'iron safes' now 'locked safes' (sources differ). Builder: English night train setting (not desert), vary the five statement cards.
+- `2026-12-18-gold-train-lead-part-2.json`, 8.4/10, two-part (part 2, slot 7), READY ONLY TOGETHER WITH PART 1: Tester got the keys during repairs and wax copies were made, Agar hid in guard Burgess's van, the gold was swapped for lead; caught 18 months later when Pierce never paid Fanny Kay; three guilty at the Old Bailey, January 1857. Scene 3 no longer says Tester pressed the wax (Wikipedia says Agar). Builder: recap 12 words, vary the six statement cards.
+- `2026-12-18-pure-gold-too-soft-for-rings.json`, 8.3/10, practical (slot 4): pure gold is 2 to 2.5 on the Mohs scale, near a fingernail's 2, so jewellers alloy it; lower karat is tougher (GIA). A39 opened both CUNY pages and GIA; every line confirmed. Builder: A37's notes (hook ring needs a clear 24K stamp, scene 5 title vs Au tile).
 
 ## Used
 

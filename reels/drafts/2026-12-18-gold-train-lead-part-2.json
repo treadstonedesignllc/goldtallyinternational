@@ -7,7 +7,7 @@
  "pair": "2026-12-18-gold-train-lead-part-1.json",
  "music": "drive",
  "title": "How thieves turned gold into lead on a train (part 2)",
- "lesson": "In the 1855 Great Gold Robbery, William Tester used repairs to the safes to get hold of the keys briefly and take wax impressions. On the night, Edward Agar hid in the guard's van of James Burgess, with William Pierce in a compartment, and the gold was swapped for lead shot. For about a year and a half nobody was caught. Then Agar, jailed for a separate forgery, asked Pierce to pay money to Fanny Kay; Pierce did not, Kay went to the governor of Newgate Prison, Agar told the whole story, and in January 1857 Pierce, Tester and Burgess were tried at the Old Bailey and found guilty (BTP, Historic UK, Science Museum Group).",
+ "lesson": "In the 1855 Great Gold Robbery, William Tester used repairs to the safes to get hold of the keys briefly, and wax impressions were taken. On the night, Edward Agar hid in the guard's van of James Burgess, with William Pierce in a compartment, and the gold was swapped for lead shot. For about a year and a half nobody was caught. Then Agar, jailed for a separate forgery, asked Pierce to pay money to Fanny Kay; Pierce did not, Kay went to the governor of Newgate Prison, Agar told the whole story, and in January 1857 Pierce, Tester and Burgess were tried at the Old Bailey and found guilty (BTP, Historic UK, Science Museum Group).",
  "surprise": "The perfect crime fell apart over a promise of money to one person that was never kept.",
  "scenes": [
   {
@@ -86,7 +86,7 @@
    },
    "sfx": [
     {
-     "at": "repaired,",
+     "at": "repairs",
      "s": "whoosh"
     },
     {
@@ -94,8 +94,8 @@
      "s": "pop"
     }
    ],
-   "visual_note": "A hand presses a key into a slab of wax on 'wax.', leaving a clean key shape; a name tag 'William Tester' pops beside it on 'Tester'. New visual needed: key-in-wax press.",
-   "say": "You copy the keys. While the safes are being repaired, William Tester presses the keys into wax."
+   "visual_note": "A clerk's hand lifts two keys from a drawer on 'Tester' (name tag 'William Tester'), then a key presses into a slab of wax on 'wax.', leaving a clean key shape. Do not show Tester himself pressing the wax: sources differ on who made the impressions (Historic UK: Tester; Wikipedia: Agar). New visual needed: key-in-wax press.",
+   "say": "You copy the keys. During repairs to the safes, William Tester gets hold of the keys, and they're pressed into wax."
   },
   {
    "type": "statement",
@@ -247,7 +247,7 @@
      "s": "impact"
     }
    ],
-   "visual_note": "A letter slides under a prison door on 'Newgate'; then a courtroom gavel on 'guilty.'. Close on the real bullion box with lead shot, labelled 'Kept by the National Railway Museum'.",
+   "visual_note": "A letter slides under a prison door on 'Newgate'; then a courtroom gavel on 'guilty.'. Close on the real bullion box with lead shot, labelled 'Real box: National Railway Museum' (Science Museum Group object 1976-7961, shown in the NRM Open Store).",
    "say": "So Fanny Kay goes to the governor of Newgate Prison. Agar tells everything, and three men are found guilty."
   },
   {
@@ -276,7 +276,7 @@
    "say": "A lock is only as safe as its key. I'm Tally. Stay curious, and stay golden."
   }
  ],
- "caption": "How did thieves turn gold into lead on a train in 1855? First the keys: while the safes were being repaired, William Tester got hold of them briefly and took wax impressions. On the night, Edward Agar hid in the guard's van with the guard, James Burgess, in on the plan, and William Pierce rode on the same train. The gold came out, lead shot went in, and the boxes were sealed again. For about a year and a half nobody was caught. Then Agar, jailed for a separate forgery, asked Pierce to pay money to Fanny Kay. Pierce didn't, Kay went to the governor of Newgate Prison, Agar told everything, and in January 1857 three men were found guilty at the Old Bailey. A box of the lead shot is kept by the National Railway Museum. A lock is only as safe as its key.\n\nFollow for a new gold story every day.",
+ "caption": "How did thieves turn gold into lead on a train in 1855? First the keys: while the safes were being repaired, William Tester got hold of them briefly and wax impressions were taken. On the night, Edward Agar hid in the guard's van with the guard, James Burgess, in on the plan, and William Pierce rode on the same train. The gold came out, lead shot went in, and the boxes were sealed again. For about a year and a half nobody was caught. Then Agar, jailed for a separate forgery, asked Pierce to pay money to Fanny Kay. Pierce didn't, Kay went to the governor of Newgate Prison, Agar told everything, and in January 1857 three men were found guilty at the Old Bailey. A box of the lead shot is now in the Science Museum Group collection at the National Railway Museum. A lock is only as safe as its key.\n\nFollow for a new gold story every day.",
  "hashtags": [
   "#gold",
   "#goldbar",
@@ -293,5 +293,5 @@
   "Wikipedia, Great Gold Robbery (opened 2026-12-18 by A36, cross-check only): \"224 pounds (102 kg) of gold, valued at the time at £12,000\"; at Boulogne a box \"40 pounds (18 kg) lighter\"; \"Agar slipped into the guard's van\"; Agar \"made an impression of them in green wax\"; Agar \"sentenced to penal transportation for life\" for forgery (September 1855); Agar \"turned Queen's evidence\"; trial \"at the Old Bailey between 13 and 15 January 1857\". https://en.wikipedia.org/wiki/Great_Gold_Robbery",
   "National Railway Museum blog, Turning gold to lead (opened 2026-12-18 by A36): \"a small wooden box and a small sack of lead shot\"; \"£12,000 of gold bullion\". Says Dover and that the loss was found in Paris: the draft follows BTP and Historic UK (Folkestone, Boulogne). https://blog.railwaymuseum.org.uk/turning-gold-to-lead-the-first-great-train-robbery"
  ],
- "notes": "Draft by A36, 2026-12-18 (16:07 Dhaka run, P1 task 202612180540), part 2 of backlog pitch 91. Pair: 2026-12-18-gold-train-lead-part-1.json. Opens with a 3-second recap (decision 62). Per the pitch note, no sentences in the voice or caption (sources differ on Agar's). Fanny Kay's relation to Agar and the amount of money are left out (BTP says at least £7,000 given to Pierce, Wikipedia £3,000). Tester's job title is left out (not in the opened quotes). 'Investigators in two countries' follows Historic UK ('authorities on both sides of the Channel'). 'Three men are found guilty': SMG names Pierce, Tester and Burgess. The pitch line about the crime staying hidden for over a year became 'nobody is caught'. Link: how to spot fake gold bars (a box that held lead instead of gold; part 1 links a different page so the two pins do not repeat one URL)."
+ "notes": "Draft by A36, 2026-12-18 (16:07 Dhaka run, P1 task 202612180540), part 2 of backlog pitch 91. Pair: 2026-12-18-gold-train-lead-part-1.json. Opens with a 3-second recap (decision 62). Per the pitch note, no sentences in the voice or caption (sources differ on Agar's). Fanny Kay's relation to Agar and the amount of money are left out (BTP says at least £7,000 given to Pierce, Wikipedia £3,000). Tester's job title is left out (not in the opened quotes). 'Investigators in two countries' follows Historic UK ('authorities on both sides of the Channel'). 'Three men are found guilty': SMG names Pierce, Tester and Burgess. The pitch line about the crime staying hidden for over a year became 'nobody is caught'. Link: how to spot fake gold bars (a box that held lead instead of gold; part 1 links a different page so the two pins do not repeat one URL). A39 (18 Dec 14:40Z): scene 3 no longer says Tester pressed the keys into wax (Historic UK says Tester, Wikipedia says Agar); all agree Tester got the keys during the repairs. NRM label confirmed via the SMG record's NRM Open Store link. Calendar 'November 1856' confirmed (BTP: arrested November 1856, a year and a half after)."
 }

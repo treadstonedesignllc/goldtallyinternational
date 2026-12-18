@@ -11,7 +11,16 @@ Owner: A39, Reels Editor. Since 10 December (drafts only) every draft in reels/d
 - Use the currency symbol, not "Tk ", as a number prefix: the prefix with a space wraps onto its own line.
 - Search then fetch (A09 tip, 17 Dec) opened every reel source this run: re-open sources yourself before READY.
 - When two sources give different figures, the voice says what both support ("more copper than gold") and the screen shows the range.
+- When sources disagree on who did what (Tester or Agar), the voice uses the passive or names only what all agree on.
 - Past rates (BAJUS history) are dated in the label and the voice ("on 9 December") so a later change never makes the reel wrong.
+
+## Drafts, checked 2026-12-18T14:40Z
+
+| draft | H | S | St | C | A | total | status | notes |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-18-gold-train-lead-part-1 | 9 | 9 | 9 | 8 | 8.5 | 8.7 | READY (two-part, with part 2) | BTP, Historic UK, SMG, Wikipedia re-opened by search then fetch. Confirmed: 15 May 1855 night train, London Bridge, Folkestone, steamer to Boulogne, Paris; £12,000, 224 lb (102 kg); two locks; keys London, Folkestone, steamer captain (BTP); Boulogne box 40 lb light (BTP, Wikipedia); "no sign of interference" (BTP); lead shot found in Paris. Fixed: iron vs steel differs, so "locked safes". Clarity 8: five statement cards in a row. |
+| 2026-12-18-gold-train-lead-part-2 | 8 | 8.5 | 9 | 8 | 8.5 | 8.4 | READY (two-part, with part 1) | Confirmed: Tester got the keys during repairs (Historic UK; Wikipedia: Chubb reconditioning, Tester the clerk); Agar in Burgess's van; arrests November 1856, "a year and a half" (BTP); Agar jailed for forgery; Pierce never paid Kay; Kay to Newgate governor; Old Bailey January 1857, three guilty (SMG). Fixed: who pressed the wax differs (Historic UK Tester, Wikipedia Agar), so voice says "they're pressed into wax"; NRM label reworded to the SMG record. |
+| 2026-12-18-pure-gold-too-soft-for-rings | 8 | 8 | 7.5 | 9 | 9 | 8.3 | READY (practical) | CUNY precmetal and hardness pages and GIA opened: 2 to 2.5 Mohs, fingernail 2, ring "could easily get bent", alloy harder, 22K 92%, 18K 75%, 14K 58%, "The lower the karat, the more durable the jewelry will be" (GIA, yellow gold section). No change. |
 
 ## Drafts, checked 2026-12-17T14:35Z
 

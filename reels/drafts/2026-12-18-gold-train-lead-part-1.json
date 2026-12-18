@@ -7,7 +7,7 @@
  "pair": "2026-12-18-gold-train-lead-part-2.json",
  "music": "cinematic",
  "title": "Gold left London in locked safes and reached Paris as lead (part 1)",
- "lesson": "On the night of 15 May 1855, gold bars and coins worth £12,000 in 1855 money, about 102 kg (224 pounds), left London Bridge on the South Eastern Railway night mail for Paris, via Folkestone and the ferry to Boulogne. It travelled in iron safes with two locks each; the keys were held by railway staff in London and Folkestone and by the captain of the cross-channel steamer. At Boulogne one box weighed forty pounds (about 18 kg) less than it should; in Paris the boxes held lead shot (BTP, Historic UK, Science Museum Group).",
+ "lesson": "On the night of 15 May 1855, gold bars and coins worth £12,000 in 1855 money, about 102 kg (224 pounds), left London Bridge on the South Eastern Railway night mail for Paris, via Folkestone and the ferry to Boulogne. It travelled in locked safes with two locks each; the keys were held by railway staff in London and Folkestone and by the captain of the cross-channel steamer. At Boulogne one box weighed forty pounds (about 18 kg) less than it should; in Paris the boxes held lead shot (BTP, Historic UK, Science Museum Group).",
  "surprise": "Nobody broke a lock: the gold was gone, the safes were locked, and the boxes were full of lead shot.",
  "scenes": [
   {
@@ -135,7 +135,7 @@
   {
    "type": "statement",
    "kicker": "Locked tight",
-   "text": "Iron safes. Two locks each. The keys split three ways.",
+   "text": "Locked safes. Two locks each. The keys split three ways.",
    "highlight": [
     "Two",
     "three"
@@ -148,7 +148,7 @@
    },
    "sfx": [
     {
-     "at": "iron",
+     "at": "locked",
      "s": "impact"
     },
     {
@@ -168,8 +168,8 @@
      "s": "pop"
     }
    ],
-   "visual_note": "An iron safe with two padlocks snaps shut on 'two locks'. Then three keys fly to three labels in turn: 'London' on 'London,', 'Folkestone' on 'Folkestone', a ship's captain's cap on 'captain.'. New visual needed: safe with two locks and three-way key split.",
-   "say": "It rides in iron safes, two locks each. The keys? Split between London, Folkestone, and the ferry captain."
+   "visual_note": "A heavy safe with two padlocks snaps shut on 'two locks'. Then three keys fly to three labels in turn: 'London' on 'London,', 'Folkestone' on 'Folkestone', a ship's captain's cap on 'captain.'. New visual needed: safe with two locks and three-way key split.",
+   "say": "It rides in locked safes, two locks each. The keys? Split between London, Folkestone, and the ferry captain."
   },
   {
    "type": "story",
@@ -283,7 +283,7 @@
    "say": "I'm Tally. Stay curious, and stay golden."
   }
  ],
- "caption": "Gold left London in locked safes and reached Paris as lead. On the night of 15 May 1855, about 102 kg of gold bars and coins, worth £12,000 at the time, left London Bridge on the night mail for Paris, by Folkestone and the ferry to Boulogne. The iron safes had two locks each, and the keys were split between London, Folkestone and the ferry captain. At Boulogne one box was 40 pounds too light. In Paris the safes were opened: lead shot. So who had the keys? Part 2 is on my page now.\n\nFollow for a new gold story every day.",
+ "caption": "Gold left London in locked safes and reached Paris as lead. On the night of 15 May 1855, about 102 kg of gold bars and coins, worth £12,000 at the time, left London Bridge on the night mail for Paris, by Folkestone and the ferry to Boulogne. The safes had two locks each, and the keys were split between London, Folkestone and the ferry captain. At Boulogne one box was 40 pounds too light. In Paris the safes were opened: lead shot. So who had the keys? Part 2 is on my page now.\n\nFollow for a new gold story every day.",
  "hashtags": [
   "#gold",
   "#goldbar",
@@ -300,5 +300,5 @@
   "Wikipedia, Great Gold Robbery (opened 2026-12-18 by A36, cross-check only): \"224 pounds (102 kg) of gold, valued at the time at £12,000\"; at Boulogne a box \"40 pounds (18 kg) lighter\"; \"Agar slipped into the guard's van\"; Agar \"made an impression of them in green wax\"; Agar \"sentenced to penal transportation for life\" for forgery (September 1855); Agar \"turned Queen's evidence\"; trial \"at the Old Bailey between 13 and 15 January 1857\". https://en.wikipedia.org/wiki/Great_Gold_Robbery",
   "National Railway Museum blog, Turning gold to lead (opened 2026-12-18 by A36): \"a small wooden box and a small sack of lead shot\"; \"£12,000 of gold bullion\". Says Dover and that the loss was found in Paris: the draft follows BTP and Historic UK (Folkestone, Boulogne). https://blog.railwaymuseum.org.uk/turning-gold-to-lead-the-first-great-train-robbery"
  ],
- "notes": "Draft by A36, 2026-12-18 (16:07 Dhaka run, P1 task 202612180540, decisions 62 and 69), part 1 of backlog pitch 91 (top unused [two-part]). Pair: 2026-12-18-gold-train-lead-part-2.json; A39 marks both READY together. Sources opened this run by search then fetch: BTP, Historic UK, Science Museum Group, NRM blog, Wikipedia (all loaded). Where sources disagree: weight gap at Boulogne (BTP, Wikipedia) not Paris; Folkestone not Dover (BTP, Historic UK, Wikipedia vs NRM); 'iron safes' (BTP) not steel; value only in 1855 money. 'No lock was broken' rests on the copied keys (Historic UK, SMG, Wikipedia). 'pounds' is spoken twice with two meanings (money in scene 4, weight in scene 6): A38 may change scene 6 to '18 kilos' if it sounds confusing. Link: how to tell if gold is real (weight and density checks; the theft was caught on a scale), not the facts page."
+ "notes": "Draft by A36, 2026-12-18 (16:07 Dhaka run, P1 task 202612180540, decisions 62 and 69), part 1 of backlog pitch 91 (top unused [two-part]). Pair: 2026-12-18-gold-train-lead-part-2.json; A39 marks both READY together. Sources opened this run by search then fetch: BTP, Historic UK, Science Museum Group, NRM blog, Wikipedia (all loaded). Where sources disagree: weight gap at Boulogne (BTP, Wikipedia) not Paris; Folkestone not Dover (BTP, Historic UK, Wikipedia vs NRM); 'iron safes' (BTP) not steel; value only in 1855 money. 'No lock was broken' rests on the copied keys (Historic UK, SMG, Wikipedia). 'pounds' is spoken twice with two meanings (money in scene 4, weight in scene 6): A38 may change scene 6 to '18 kilos' if it sounds confusing. Link: how to tell if gold is real (weight and density checks; the theft was caught on a scale), not the facts page. A39 (18 Dec 14:40Z): 'iron safes' became 'locked safes' in voice, card and caption (BTP says iron, Historic UK and Wikipedia say steel)."
 }
