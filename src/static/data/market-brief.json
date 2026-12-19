@@ -1,51 +1,61 @@
 {
-  "updated": "2026-12-18T18:20:00Z",
-  "price_note": "Spot gold was $3,648.55 an ounce at 16:35 GMT on Friday 18 December, down 1.14% on the day and about 2% on the week, FXEmpire reported, its second weekly fall in a row.",
+  "updated": "2026-12-19T00:21:00Z",
+  "price_note": "Spot gold was near $3,653 an ounce late on Friday 18 December, down 1.4% on the day and heading for a second weekly fall, FXStreet reported, after touching $3,630.65 just after 15:00 GMT, according to Kitco.",
   "fundamental": {
-    "score": -0.2,
-    "confidence": "Low"
+    "score": -0.4,
+    "confidence": "Medium"
   },
-  "headline": "Gold near $3,649 on Friday, down about 2% on the week, as Fed rise odds hold at 85% and Brent nears $90",
-  "summary": "Spot gold was $3,648.55 an ounce at 16:35 GMT on Friday 18 December, down 1.14% on the day and about 2% on the week, its second weekly fall, FXEmpire reported. Markets price an 85% chance of a Fed rate rise on 27 January, Cleveland Fed President Beth Hammack expects a few more rises in 2027, and the dollar index sits just below its 21-month peak, which weigh on gold. Iran's attacks on at least eight tankers in one day put Brent on course for a weekly gain of over 6%, while Swiss exports to India at a 13-month high and central bank buying of 320 tonnes in the third quarter point to steady demand. Bearish weight is 5 and bullish weight 4 out of 10, a reading of -0.2 with low confidence because the two sides are close to even; the rise from -0.44 comes from adding central bank buying as a factor, not from a change in the rate outlook.",
+  "headline": "Gold near $3,653 after a second weekly fall as Fed's Williams backs higher rates and Brent holds near $90",
+  "summary": "Spot gold was near $3,653 an ounce late on Friday 18 December, down 1.4% on the day and heading for a second weekly fall, FXStreet reported. New York Fed President John Williams said on Friday that demand-driven inflation implies \"somewhat higher interest rates\", markets price about an 80% chance of a Fed rate rise on 27 January, and the dollar index rose above 106.50 this week for the first time since March 2025, all of which weigh on gold. Iran's attacks on at least eight tankers in one day put oil on course for a weekly gain of about 5%, and Swiss gold exports to India reached a 13-month high, which point to support from safe-haven and physical demand. Bearish weight is 5 and bullish weight 3 out of 10, a reading of -0.4 with medium confidence; the fall from -0.2 comes from dropping central bank buying as a factor because no new figure was confirmed in this run, not from a change in the rate outlook.",
   "factors": [
     {
       "name": "US interest rates",
       "direction": "bearish",
       "weight": 3,
-      "detail": "After the Fed raised its rate by a quarter point to 4.00% to 4.25% on 9 December, markets price an 85% chance of another rise at the meeting ending 27 January, according to CME's FedWatch Tool, FXEmpire reported on 18 December. Cleveland Fed President Beth Hammack wrote on Thursday that she expects the Committee \"will need to raise rates a few more times in 2027\". Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
+      "detail": "New York Fed President John Williams told CNBC on Friday 18 December that a shift towards demand-driven inflation \"does imply somewhat higher interest rates\", Reuters reported. Markets price about an 80% chance of a quarter-point rise at the Fed meeting ending 27 January, FXStreet reported on 18 December, after the Fed raised its range to 4.00% to 4.25% on 9 December. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
       "source": {
-        "title": "FXEmpire: Gold near $3,600 as hawkish Fed outlook drives second weekly loss",
-        "url": "https://www.fxempire.com/forecasts/article/gold-near-3600-as-hawkish-fed-outlook-drives-second-weekly-loss-1653643"
+        "title": "Reuters via Investing.com: Fed's Williams says demand-driven inflation calls for tighter monetary policy",
+        "url": "https://investing.com/news/economy-news/feds-williams-says-demanddriven-inflation-calls-for-tighter-monetary-policy--cnbc-5095302"
       }
     },
     {
       "name": "The dollar and Treasury yields",
       "direction": "bearish",
       "weight": 2,
-      "detail": "The US dollar index was above 106, just below its 21-month peak, and the 10-year Treasury yield was near 4.86% on Friday, FXEmpire reported. A strong dollar makes gold dearer for buyers using other currencies, and higher yields raise the cost of holding it.",
+      "detail": "The US dollar index rose above 106.50 this week for the first time since March 2025, FXStreet reported on 18 December. A strong dollar makes gold dearer for buyers using other currencies.",
       "source": {
-        "title": "FXEmpire: Gold near $3,600 as hawkish Fed outlook drives second weekly loss",
-        "url": "https://www.fxempire.com/forecasts/article/gold-near-3600-as-hawkish-fed-outlook-drives-second-weekly-loss-1653643"
+        "title": "FXStreet: Forecasting the upcoming week, US PCE inflation before the Christmas break",
+        "url": "https://www.fxstreet.com/analysis/forecasting-the-upcoming-week-us-pce-inflation-before-the-christmas-break-202612181729"
       }
     },
     {
-      "name": "Rate decisions abroad",
+      "name": "Rate rises abroad",
       "direction": "neutral",
       "weight": 1,
-      "detail": "The European Central Bank made its third rate rise of the year and the Bank of England held its rate while signalling a possible rise in February, FXEmpire reported on 18 December. Rate rises abroad add to the global cost of holding gold, while firmer foreign currencies can soften the dollar.",
+      "detail": "The Bank of Japan raised its policy rate to 1.5% on Friday, the highest in 31 years, on a 7 to 2 vote, after the European Central Bank raised its rate on Thursday and the Bank of England held at 4%, Invezz reported. Rate rises abroad add to the global cost of holding gold, while firmer foreign currencies can soften the dollar.",
       "source": {
-        "title": "FXEmpire: Gold near $3,600 as hawkish Fed outlook drives second weekly loss",
-        "url": "https://www.fxempire.com/forecasts/article/gold-near-3600-as-hawkish-fed-outlook-drives-second-weekly-loss-1653643"
+        "title": "Invezz: Gold price today, bullion falls below $3,700 on global rate hike fears",
+        "url": "https://invezz.com/news/2026/12/18/gold-price-today-second-weekly-fall-fed-boj-rate-hikes/"
+      }
+    },
+    {
+      "name": "US economic data",
+      "direction": "neutral",
+      "weight": 1,
+      "detail": "US jobless claims fell unexpectedly to a more than 57-year low, Reuters reported on 18 December, a sign of a tight labour market that supports further rate rises. On Friday the University of Michigan's final December survey showed year-ahead inflation expectations falling to 3.5% from 3.7%, Kitco reported, which eases some pressure for rises.",
+      "source": {
+        "title": "Kitco: Gold price slides to session low $3,630/oz after final Consumer Sentiment rises to 56.4",
+        "url": "https://www.kitco.com/news/article/2026-12-18/gold-price-slides-session-low-3630oz-after-final-consumer-sentiment-rises"
       }
     },
     {
       "name": "Iran, the Strait of Hormuz and oil",
       "direction": "bullish",
       "weight": 2,
-      "detail": "Iran hit at least eight oil tankers across the Middle East on Thursday, six of them carrying crude, the most in one day since the war began in February, Reuters reported. Brent was $89.93 a barrel at 13:55 GMT on Friday and set for a weekly gain of over 6%. The risk of wider fighting and higher energy prices usually supports demand for safe assets.",
+      "detail": "Iran hit at least eight oil tankers across the Middle East on Thursday 17 December, six of them carrying crude, the most in one day since the war began in February, Reuters reported. Brent was $89.49 a barrel at 04:20 GMT on Friday, and the main benchmarks were on track to rise more than 5% on the week. The risk of wider fighting and higher energy prices usually supports demand for safe assets.",
       "source": {
-        "title": "Reuters via AOL: Oil set for weekly gain on Middle East tanker attacks",
-        "url": "https://www.aol.com/articles/oil-slips-middle-east-tanker-014907000.html"
+        "title": "Reuters via Yahoo Finance: Oil heads for 5% weekly gain as Middle East tanker attacks reboot risk premium",
+        "url": "https://finance.yahoo.com/energy/articles/oil-heads-5-weekly-gain-043244612.html"
       }
     },
     {
@@ -54,77 +64,75 @@
       "weight": 1,
       "detail": "Swiss gold exports rose 16% from October to 125.8 tonnes in November, with shipments to India at a 13-month high, Reuters reported on 18 December. Strong flows to large consumer markets point to steady physical demand.",
       "source": {
-        "title": "Reuters via BusinessDay: Gold set for second weekly fall as Fed rate concerns loom",
-        "url": "https://www.businessday.co.za/markets/2026-12-18-gold-set-for-second-weekly-fall-as-fed-rate-concerns-loom/"
-      }
-    },
-    {
-      "name": "Central bank buying",
-      "direction": "bullish",
-      "weight": 1,
-      "detail": "Central banks bought 320 tonnes of gold in the third quarter of 2026, FXEmpire reported on 18 December. Steady official buying adds a long-term source of demand.",
-      "source": {
-        "title": "FXEmpire: Gold near $3,600 as hawkish Fed outlook drives second weekly loss",
-        "url": "https://www.fxempire.com/forecasts/article/gold-near-3600-as-hawkish-fed-outlook-drives-second-weekly-loss-1653643"
+        "title": "Reuters via Business Recorder: Gold set for second weekly fall as Fed rate concerns loom",
+        "url": "https://www.brecorder.com/news/40454236/gold-set-for-second-weekly-fall-as-fed-rate-concerns-loom"
       }
     }
   ],
   "news": [
     {
       "date": "2026-12-18",
-      "title": "Gold trades at $3,648.55 at 16:35 GMT on Friday, down 1.14% and about 2% on the week",
-      "source": "FXEmpire",
-      "url": "https://www.fxempire.com/forecasts/article/gold-near-3600-as-hawkish-fed-outlook-drives-second-weekly-loss-1653643",
+      "title": "New York Fed President John Williams says demand-driven inflation implies somewhat higher interest rates",
+      "source": "Reuters",
+      "url": "https://investing.com/news/economy-news/feds-williams-says-demanddriven-inflation-calls-for-tighter-monetary-policy--cnbc-5095302",
       "impact": "bearish",
-      "why": "A second weekly fall in a row reflects expectations of higher US rates and a strong dollar."
+      "why": "Comments from senior Fed officials shape the odds of further rate rises, which raise the cost of holding gold."
     },
     {
       "date": "2026-12-18",
-      "title": "Brent reaches $89.93 a barrel and is set for a weekly gain of over 6% after tanker attacks",
+      "title": "Gold touches $3,630.65 after the Michigan survey shows sentiment at 56.4 and year-ahead inflation expectations at 3.5%",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-18/gold-price-slides-session-low-3630oz-after-final-consumer-sentiment-rises",
+      "impact": "bearish",
+      "why": "The session low came as the dollar and rate expectations stayed firm."
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Dollar index rises above 106.50 for the first time since March 2025 as markets price about 80% odds of a January Fed rise",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/analysis/forecasting-the-upcoming-week-us-pce-inflation-before-the-christmas-break-202612181729",
+      "impact": "bearish",
+      "why": "A strong dollar and expected rate rises usually weigh on gold."
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Bank of Japan raises its policy rate to 1.5%, the highest in 31 years",
+      "source": "Invezz",
+      "url": "https://invezz.com/news/2026/12/18/gold-price-today-second-weekly-fall-fed-boj-rate-hikes/",
+      "impact": "neutral",
+      "why": "Rate rises abroad add to the global cost of holding gold but can soften the dollar."
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Oil heads for a weekly gain of more than 5% after tanker attacks, with Brent near $89.50",
       "source": "Reuters",
-      "url": "https://www.aol.com/articles/oil-slips-middle-east-tanker-014907000.html",
+      "url": "https://finance.yahoo.com/energy/articles/oil-heads-5-weekly-gain-043244612.html",
       "impact": "bullish",
       "why": "Higher energy prices and attacks on shipping usually raise demand for safe assets."
     },
     {
       "date": "2026-12-18",
-      "title": "Traders see an 85% chance of a January Fed rate rise as gold heads for a second weekly fall",
+      "title": "Gold heads for a second weekly fall as US jobless claims drop to a more than 57-year low",
       "source": "Reuters",
-      "url": "https://www.businessday.co.za/markets/2026-12-18-gold-set-for-second-weekly-fall-as-fed-rate-concerns-loom/",
+      "url": "https://www.brecorder.com/news/40454236/gold-set-for-second-weekly-fall-as-fed-rate-concerns-loom",
       "impact": "bearish",
-      "why": "Expectations of higher US rates raise the cost of holding gold, which pays no interest."
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Dollar index holds above 106, just below its 21-month peak, with the 10-year yield near 4.86%",
-      "source": "FXEmpire",
-      "url": "https://www.fxempire.com/forecasts/article/gold-near-3600-as-hawkish-fed-outlook-drives-second-weekly-loss-1653643",
-      "impact": "bearish",
-      "why": "A strong dollar and higher yields usually weigh on gold."
+      "why": "Strong labour data support further Fed rate rises, which weigh on gold."
     },
     {
       "date": "2026-12-17",
-      "title": "Cleveland Fed President Beth Hammack says rates may need to rise a few more times in 2027",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-friday-december-18-2026-gold-prices-fall-in-early-trading-after-feds-hammack-believes-more-rate-hikes-are-needed-in-27-121617049.html",
-      "impact": "bearish",
-      "why": "Comments from Fed officials shape the odds of further rate rises, which weigh on gold."
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Iran hits at least eight tankers in one day, six of them carrying crude",
-      "source": "Reuters",
-      "url": "https://www.aol.com/articles/oil-slips-middle-east-tanker-014907000.html",
+      "title": "Iran strikes at least eight tankers in 24 hours, the most in one day since the war began",
+      "source": "The National",
+      "url": "https://www.thenationalnews.com/business/energy/2026/12/18/oil-prices-on-pace-for-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks",
       "impact": "bullish",
       "why": "The risk of wider fighting usually supports demand for safe assets."
     },
     {
-      "date": "2026-12-17",
-      "title": "Swiss gold exports rise 16% to 125.8 tonnes in November, with shipments to India at a 13-month high",
+      "date": "2026-12-15",
+      "title": "Williams says some further tightening of policy will likely be appropriate in 2027",
       "source": "Reuters",
-      "url": "https://www.businessday.co.za/markets/2026-12-18-gold-set-for-second-weekly-fall-as-fed-rate-concerns-loom/",
-      "impact": "bullish",
-      "why": "Large flows to consumer markets point to steady physical demand."
+      "url": "https://www.investing.com/news/economy-news/feds-williams-says-some-further-tightening-of-us-monetary-policy-likely-5088058",
+      "impact": "bearish",
+      "why": "Signals of further rate rises raise the cost of holding gold, which pays no interest."
     }
   ],
   "calendar": [
@@ -151,11 +159,11 @@
     }
   ],
   "watch": [
-    "Gold near $3,650 after a fall of about 2% this week, with Wednesday's two-week low at $3,612.80.",
-    "Market odds of about 85% for a Fed rate rise on 27 January, and the dollar index just below its 21-month peak.",
-    "The November PCE price index and third-quarter GDP on 23 December, and the Fed minutes on 30 December.",
+    "Gold near $3,653 after a second weekly fall, with Friday's session low at $3,630.65.",
+    "Market odds of about 80% for a Fed rate rise on 27 January, comments from Fed officials, and the dollar index above 106.50.",
+    "The November PCE price index and third-quarter GDP at 13:30 GMT on 23 December, and the Fed minutes at 19:00 GMT on 30 December.",
     "Attacks on tankers in and around the Strait of Hormuz and Brent near $90 a barrel.",
-    "US federal offices close on 24 December and 25 December is a holiday, so trading may be thin."
+    "US federal offices close on 24 December, 25 December is a holiday and most markets outside Japan will be shut on Friday, so trading may be thin."
   ],
   "history": [
     {
@@ -357,6 +365,10 @@
     {
       "updated": "2026-12-18T18:20:00Z",
       "fundamental": -0.2
+    },
+    {
+      "updated": "2026-12-19T00:21:00Z",
+      "fundamental": -0.4
     }
   ]
 }
