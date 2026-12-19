@@ -4,7 +4,7 @@
  "unit": "BDT per bhori (vori), 11.664 g",
  "vat": "Included (fixed Tk 2,500 per bhori since 18 June 2026)",
  "coverage_from": "2026-06-20",
- "checked": "2026-12-17",
+ "checked": "2026-12-19",
  "license": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",
  "credit": "Source: Gold Tally International, https://www.goldtallyinternational.com/guides/bajus-gold-price-history/",
  "rows": [
@@ -1477,6 +1477,27 @@
     }
    ],
    "note": "Second change on 11 Dec: up Tk 2,625 from the 10:00 cut."
+  },
+  {
+   "effective": "2026-12-19",
+   "time": "10:00",
+   "k22": 203653,
+   "k21": 194497,
+   "k18": 167087,
+   "trad": 136177,
+   "sources": [
+    {
+     "publisher": "Dhaka Tribune",
+     "title": "Gold becomes cheaper by Tk3,150 per bhori",
+     "url": "https://www.dhakatribune.com/business/428000/gold-becomes-cheaper-by-tk3-150-per-bhori"
+    },
+    {
+     "publisher": "Times of Bangladesh",
+     "title": "BAJUS announces fresh reduction in gold rates",
+     "url": "https://tob.news/bajus-announces-fresh-reduction-in-gold-rates/"
+    }
+   ],
+   "note": "22K down Tk 3,150 from Tk 206,803 (11 Dec 17:15). Effective 10:00 per Times of Bangladesh. Silver unchanged per Dhaka Tribune (UNB)."
   }
  ]
 }
