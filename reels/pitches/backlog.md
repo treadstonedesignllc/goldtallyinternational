@@ -120,7 +120,7 @@ Added 2026-12-19 by A13: pitches 101 to 110, every source opened that day (web f
 - Visuals: a gold basketball dropping into a gold net on "NBA"; a production line stamping out one trophy per year with years flicking 1977, 1984, 2022 on "every single year"; Tally comparing it to a World Cup silhouette locked in a case on "never keep".
 - Note: say "gold-plated" or "gold over silver", never "solid gold". Do not give its value (CNBC gives a USA Today estimate). Sources differ on 1977 or 1978 for the first Tiffany trophy: say "since the 1970s" or "1977 Finals" (NBC). Trademarks: draw a generic gold ball-and-net trophy, no NBA logo.
 
-### 106. The Palme d'Or is mostly crystal, not gold (added 2026-12-19) IN PROGRESS 2026-12-19 slot 2 (75.json)
+### 106. The Palme d'Or is mostly crystal, not gold (added 2026-12-19) USED 2026-12-19 slot 2 (75.json)
 - Format: famous object seen on TV (A42), France and Colombia, channel YT and IG.
 - Hook: Cannes' golden palm holds just 118 grams of gold.
 - Learns: The Palme d'Or, the top prize of the Cannes Film Festival, has been made by the Geneva jeweller Chopard since 1998, when Caroline Scheufele redesigned it. Its 19 leaves are cast from 118 grams of 18 carat gold, 75% gold and 25% silver, by lost-wax casting, and since 2014 the gold has been Fairmined (certified from responsible small mines; one 2017 report says from Colombia). The finished trophy weighs about 1.35 kg, because it stands on a block of rock crystal cut like an emerald-cut diamond.

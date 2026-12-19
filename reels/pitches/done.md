@@ -69,4 +69,4 @@
 - Scientists made gold just one atom thick (72.json, delivered 2026-12-18 slot 6)
 - Doctors once injected gold for arthritis (73.json, delivered 2026-12-18 slot 7)
 - The NBA trophy is made again every single year (74.json, delivered 2026-12-19 slot 1)
-- IN PROGRESS 2026-12-19 slot 2: The Palme d'Or is mostly crystal, not gold (75.json)
+- The golden palm of Cannes is mostly crystal (75.json, delivered 2026-12-19 slot 2)
