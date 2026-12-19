@@ -264,7 +264,8 @@
      "s": "impact"
     }
    ],
-   "say": "The finished trophy weighs about 1.35 kilos. So the gold is less than a tenth of it."
+   "say": "The finished trophy weighs about 1.35 kilos. So the gold is less than a tenth of it.",
+   "hold": 1.0
   },
   {
    "type": "palme",
@@ -295,7 +296,8 @@
      "s": "coin"
     }
    ],
-   "say": "And no two crystals are ever alike, so every golden palm is one of a kind."
+   "say": "And no two crystals are ever alike, so every golden palm is one of a kind.",
+   "hold": 1.0
   },
   {
    "type": "end",
