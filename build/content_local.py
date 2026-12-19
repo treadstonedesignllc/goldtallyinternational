@@ -124,6 +124,30 @@ def sources_html(items):
     return f'<h2 id="sources">তথ্যসূত্র</h2><ol class="sources">{lis}</ol>'
 
 
+def _vori_rates():
+    """Per vori figures for 22K, 21K, 18K: the announced figures from bajus-history.json when its last row is the rate in force, else per gram x 11.664."""
+    g = BD["gold"]
+    v = {k: round(g[k] * VORI) for k in ("22", "21", "18") if k in g}
+    try:
+        r = json.load(open(os.path.join(HERE, "..", "src", "static", "data", "bajus-history.json"), encoding="utf-8"))["rows"][-1]
+        if r["effective"] == BD["announced"]:
+            v = {"22": r["k22"], "21": r["k21"], "18": r["k18"]}
+    except Exception:
+        pass
+    return v
+
+
+def _bdt_desc():
+    """Dated BAJUS 22 carat rate per vori first in the snippet, rebuilt at every build from local-rates.json (A12, 19 Dec, task 202612182335).
+    Bangla wording, with 22K per gram, so it differs from A41's English /gold-price/bdt/ description."""
+    v = _vori_rates()
+    if not {"22", "21", "18"} <= set(v):
+        return "BAJUS ঘোষিত ২২, ২১, ১৮ ক্যারেট ও সনাতন Gold এর দাম প্রতি ভরি ও গ্রামে, ভ্যাট ও মজুরির হিসাব, আর টাকায় বিশ্ববাজারের লাইভ দাম।"
+    d = f"{bn_digits(BD_DATE.day)} {BN_MONTHS[BD_DATE.month - 1]}"
+    return (f"আজকের Gold এর দাম: ২২ ক্যারেট প্রতি ভরি {bn_num(v['22'])} টাকা, গ্রাম {bn_num(BD['gold']['22'])} টাকা (BAJUS, {d} থেকে, ভ্যাটসহ)। "
+            f"ভরি ২১ ক্যারেট {bn_num(v['21'])}, ১৮ ক্যারেট {bn_num(v['18'])} টাকা।")
+
+
 # ---------------------------------------------------------------- /bn/gold-price/bdt/
 def bdt_page():
     if not BD:
@@ -221,8 +245,8 @@ def bdt_page():
 {sources_html([SRC_BAJUS, SRC_BB, SRC_DT_DED, SRC_TBS_DED, SRC_FE_GUIDE])}
 <p class="small muted">Gold Tally International কখনো দামের পূর্বাভাস দেয় না এবং কাউকে কিনতে বা বেচতে বলে না। এখানকার সংখ্যা শুধু তথ্যের জন্য।</p>
 </div></section>'''
-    title = "বাংলাদেশে আজকের Gold এর দাম: প্রতি ভরি ও গ্রাম"
-    desc = "BAJUS ঘোষিত ২২, ২১, ১৮ ক্যারেট ও সনাতন Gold এর দাম প্রতি ভরি ও গ্রামে, ভ্যাট ও মজুরির হিসাব, ভরি থেকে গ্রাম, আর টাকায় বিশ্ববাজারের লাইভ দাম।"
+    title = "বাংলাদেশে আজকের Gold এর দাম: ২২ ক্যারেট প্রতি ভরি ও গ্রাম"
+    desc = _bdt_desc()
     web = {"@context": "https://schema.org", "@type": "WebPage", "name": title, "url": DOMAIN + "/bn/gold-price/bdt/", "inLanguage": "bn",
            "description": desc, "publisher": ORG_REF, "isPartOf": {"@id": DOMAIN + "/#website"}}
     page("/bn/gold-price/bdt/", title, desc, body, schema=[web, faq_ld(faqs, "bn")],
@@ -439,6 +463,7 @@ def zakat_page():
 {ex}
 <h2>কোন তারিখ, কোন দাম</h2>
 <p>যাকাতের তারিখে (অনেকে রমজানে একটি নির্দিষ্ট দিন ঠিক রাখেন) সেদিনের বাজারদরে মূল্য ধরুন। যাকাত টাকায় বা Gold দিয়ে, দুইভাবেই দেওয়া যায়; বেশিরভাগ মানুষ টাকায় দেন। প্রতি বছর নতুন করে হিসাব করুন, কারণ আপনার Gold আর তার দাম দুটোই বদলায়। ২.৫% দিতে হয় পুরো যাকাতযোগ্য সম্পদের ওপর, শুধু নিসাবের বাড়তি অংশের ওপর নয়।</p>
+<p>প্রবাস থেকে আনা বা উপহার পাওয়া Gold ও আপনার মালিকানায় থাকলে একই নিয়মে হিসাবে ধরুন। বিদেশ থেকে কতটা Gold শুল্ক ছাড়া আনা যায়, তা দেখুন <a href="/bn/guides/bringing-gold-to-bangladesh/">বিদেশ থেকে কত Gold আনা যায়</a> পাতায়।</p>
 <p class="small muted">এই পাতা সাধারণ তথ্য, আর্থিক বা ধর্মীয় ফতোয়া নয়। Gold Tally International কখনো দামের পূর্বাভাস দেয় না এবং কাউকে কিনতে বা বেচতে বলে না।</p>
 </div><div><h2 style="margin-bottom:12px">সাধারণ প্রশ্ন</h2>{faq_html(faqs)}
 <div class="prose"><h2 style="margin:28px 0 12px">আরও দেখুন</h2>

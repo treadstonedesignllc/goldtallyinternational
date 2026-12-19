@@ -7,7 +7,7 @@ Shop figures: src/static/data/local-rates.json "AE" (Dubai Gold and Jewellery Gr
 Sources opened on 12 Dec 2026: u.ae VAT sectors guide, Ministry of Finance (Cabinet Decision 127 of 2024),
 The National (dirham peg).
 """
-import json, os, datetime
+import json, re, os, datetime
 from registry import page, DOMAIN, ORG_REF, REF, ref_stamp, ref_karat_g, ref_has, money_ref, OZT_G, TOLA_G
 import ui
 
@@ -96,22 +96,39 @@ def dubai_table():
 
 
 # ---------------------------------------------------------------- /ar/gold-price/aed/
+def _src_label(entry):
+    """Arabic source label from the entry's "body" text, for example "Dubai Gold and Jewellery Group (reported by Gulf News)"."""
+    body = entry.get("body", "Dubai Gold and Jewellery Group")
+    m = re.match(r"^(.*?)\s*\(reported by (.+?)\)\s*$", body)
+    return f"{m.group(1)}، كما نشرتها {m.group(2)}" if m else body
+
+
 def aed_page():
     if not AE:
         return
     when = ar_date(AE_DATE)
-    g24, g22, g21, g18 = (AE["gold"][k] for k in ("24", "22", "21", "18"))
+    gold = AE["gold"]
+    g24 = gold.get("24")
+    # 21K is the Gulf karat, but some days the paper A04 reads prints no 21K figure (Gulf News, 18 Dec). Then the
+    # 21K answer, lede figure and worked example switch to 22K and say so; nothing is derived (A12, 19 Dec, task 202612190327).
+    ek = "21" if "21" in gold else "22"
+    ge = gold[ek]
     src_rate = AE.get("source_url", "")
-    # Worked example: 10 g of 21K, example making charge AED 30 per gram, 5% VAT on the bill.
-    ex_gold = 10 * g21
+    src_lab = _src_label(AE)
+    lede_rates = "، و".join(f"عيار {k} بسعر {aed(gold[k])}" + (" للغرام" if i == 0 else "") for i, k in enumerate(k for k in ("24", "22", "21", "18", "14") if k in gold))
+    no21 = "" if ek == "21" else f" لم يذكر المصدر سعر عيار 21 في {when}، فذكرنا عيار 22 بدلا منه."
+    # Worked example: 10 g of 21K (22K when no 21K figure was published), example making charge AED 30 per gram, 5% VAT on the bill.
+    ex_gold = 10 * ge
     ex_make = 10 * 30
     ex_vat = (ex_gold + ex_make) * 0.05
     ex_total = ex_gold + ex_make + ex_vat
     faqs = [
         ("كم سعر Gold عيار 21 اليوم في دبي؟",
-         f"حسب آخر سعر لدينا من Dubai Gold and Jewellery Group، بتاريخ {when}، سعر عيار 21 هو {aed(g21)} للغرام، أي نحو {aed(g21 * TOLA_G)} للتولة، قبل ضريبة القيمة المضافة 5% والمصنعية. تنشر المجموعة أسعارا جديدة كل يوم، فتأكد من السعر المعروض في المحل."),
+         f"حسب آخر سعر لدينا من Dubai Gold and Jewellery Group، بتاريخ {when}، سعر عيار {ek} هو {aed(ge)} للغرام، أي نحو {aed(ge * TOLA_G)} للتولة، قبل ضريبة القيمة المضافة 5% والمصنعية.{no21} تنشر المجموعة أسعارا جديدة كل يوم، فتأكد من السعر المعروض في المحل."),
+    ] + ([] if g24 is None else [
         ("كم سعر تولة Gold عيار 24 في دبي؟",
          f"بسعر {aed(g24)} للغرام في {when}، تساوي التولة الواحدة (11.6638 غرام) من عيار 24 نحو {aed(g24 * TOLA_G)}، وسبيكة العشر تولات (116.64 غرام) نحو {aed(g24 * 116.64)}، قبل أي هامش للتاجر."),
+    ]) + [
         ("من يحدد سعر Gold في دبي؟",
          "تنشر Dubai Gold and Jewellery Group أسعارا يومية مقترحة للبيع بالتجزئة لكل غرام من كل عيار، ويعرضها معظم محلات المجوهرات في دبي. تضاف المصنعية وضريبة القيمة المضافة فوق هذا السعر."),
         ("هل على Gold ضريبة في الإمارات؟",
@@ -120,10 +137,10 @@ def aed_page():
          "اللوحة المباشرة تحول السعر العالمي لـ Gold بالدولار إلى الدرهم وتقسمه على الغرامات، ولا تشمل هامش السوق المحلي ولا المصنعية ولا الضريبة. سعر المحل يبدأ من سعر Dubai Gold and Jewellery Group. استخدم اللوحة لمتابعة حركة السوق، وسعر المجموعة لحساب فاتورة الشراء."),
     ]
     body = f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>سعر Gold اليوم في دبي والإمارات</h1>
-<p class="lede">آخر سعر من Dubai Gold and Jewellery Group، بتاريخ {when}: عيار 24 بسعر {aed(g24)} للغرام، وعيار 22 بسعر {aed(g22)}، وعيار 21 بسعر {aed(g21)}، وعيار 18 بسعر {aed(g18)}، قبل ضريبة القيمة المضافة 5% والمصنعية. وتجد أدناه سعر Gold العالمي مباشرة بالدرهم.</p></div></div></section>
+<p class="lede">آخر سعر من Dubai Gold and Jewellery Group، بتاريخ {when}: {lede_rates}، قبل ضريبة القيمة المضافة 5% والمصنعية. وتجد أدناه سعر Gold العالمي مباشرة بالدرهم.</p></div></div></section>
 <section class="band" style="padding-top:clamp(28px,4vw,48px)"><div class="wrap two"><div class="prose">
 <h2>سعر Gold في دبي للغرام والتولة</h2>
-<p>أسعار التجزئة عند افتتاح السوق في {when}، للغرام، قبل الضريبة والمصنعية. سعر التولة هو سعر الغرام مضروبا في 11.6638. المصدر: <a href="{src_rate}" rel="noopener" target="_blank">Dubai Gold and Jewellery Group، كما نشرتها Khaleej Times</a>.</p>
+<p>أسعار التجزئة عند افتتاح السوق في {when}، للغرام، قبل الضريبة والمصنعية. سعر التولة هو سعر الغرام مضروبا في 11.6638. المصدر: <a href="{src_rate}" rel="noopener" target="_blank">{src_lab}</a>.{no21}</p>
 {dubai_table()}
 <p>هذا سجل مؤرخ وليس سعرا مباشرا. قد تكون المجموعة أعلنت سعرا أحدث بعد {when}.</p>
 </div><div class="prose">
@@ -156,8 +173,8 @@ def aed_page():
 <li>المعادن الاستثمارية بنقاوة أقل من 99%: 5%.</li>
 </ul>
 <p>وفي يناير 2025 أعلنت <a href="{SRC_MOF[1]}" rel="noopener" target="_blank">وزارة المالية</a> قرار مجلس الوزراء رقم 127 لسنة 2024، الذي يطبق آلية الاحتساب العكسي على المعادن والأحجار الثمينة بين الشركات المسجلة في ضريبة القيمة المضافة، فيحتسب المشتري المسجل الضريبة بدلا من المورد. القرار يخص التعامل بين الشركات المسجلة. قواعد الضريبة قد تتغير، فتأكد من القاعدة الحالية لدى الهيئة الاتحادية للضرائب.</p>
-<h2>مثال: قطعة عيار 21 وزنها 10 غرامات</h2>
-<p>بسعر عيار 21 البالغ {aed(g21)} للغرام في {when}، تساوي 10 غرامات {aed(ex_gold)}. لو كانت المصنعية على سبيل المثال 30 درهما للغرام، أي {aed(ex_make)}، وأضيفت ضريبة 5% على المجموع، أي {aed(ex_vat)}، تصبح الفاتورة {aed(ex_total)}.</p>
+<h2>مثال: قطعة عيار {ek} وزنها 10 غرامات</h2>
+<p>بسعر عيار {ek} البالغ {aed(ge)} للغرام في {when}، تساوي 10 غرامات {aed(ex_gold)}. لو كانت المصنعية على سبيل المثال 30 درهما للغرام، أي {aed(ex_make)}، وأضيفت ضريبة 5% على المجموع، أي {aed(ex_vat)}، تصبح الفاتورة {aed(ex_total)}.</p>
 <div class="callout"><p class="mb0"><b>أسعار المثال:</b> هذه الأرقام مثال بسعر {when} للتوضيح فقط. المصنعية تختلف حسب المحل والتصميم، فاسأل عنها بالدرهم وقارنها للقطعة نفسها. لحساب فاتورة اليوم استخدم <a href="/tools/jewellery-price-calculator/">حاسبة سعر المجوهرات</a> (بالإنجليزية).</p></div>
 </div><div><h2 style="margin-bottom:12px">أسئلة شائعة</h2>{faq_html(faqs)}</div></div></section>
 <section class="band band-cream2"><div class="wrap prose">
@@ -170,7 +187,7 @@ def aed_page():
 <li><a href="/tools/dubai-vs-home-gold-price/">Dubai vs Home</a>: قارن سعر دبي بسعر بلدك (بالإنجليزية).</li>
 <li><a href="/tools/zakat-on-gold-calculator/">حاسبة زكاة Gold</a>: النصاب و2.5% مع كل خطوة (بالإنجليزية).</li>
 </ul>
-{sources_html([("Dubai Gold and Jewellery Group، كما نشرتها Khaleej Times", src_rate), SRC_VAT, SRC_REG, SRC_MOF, SRC_PEG])}
+{sources_html([(src_lab, src_rate), SRC_VAT, SRC_REG, SRC_MOF, SRC_PEG])}
 <p class="small muted">Gold Tally International لا تتوقع الأسعار ولا تنصح أحدا بالشراء أو البيع. الأرقام هنا للمعلومات فقط.</p>
 </div></section>'''
     title = "سعر Gold اليوم في دبي: عيار 24 و22 و21 للغرام"
