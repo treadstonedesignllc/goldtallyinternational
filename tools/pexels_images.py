@@ -64,7 +64,12 @@ BAD = {"woman", "women", "girl", "man", "men", "person", "people", "model", "fac
        "rose", "roses", "petals", "blossoms", "flower", "flowers", "ducat", "ducats", "franz", "joseph", "can", "milk",
        "chocolate", "pot", "leprechaun", "darling",
        # A14 review 11 (18 Dec): chimney sweep good-luck figures, currency coin stacks, dealer-branded bars
-       "chimney", "sweep", "luck", "lucky", "clover", "congratulations", "years", "currency", "platinum"}
+       "chimney", "sweep", "luck", "lucky", "clover", "congratulations", "years", "currency", "platinum",
+       # A14 review 12 (19 Dec): diamond bangle, pocket watch on a map, Florence shop front, bar stools, start-up safe,
+       # piggy bank, Bundesbank and refiner marked bars
+       "diamond", "diamonds", "clock", "watch", "pocket", "map", "florence", "shop", "shops", "barstools", "barstool",
+       "stools", "interior", "piggy", "pig", "startup", "start up", "begin", "stock exchange", "bundesbank", "deutsche",
+       "umicore"}
 # Photographers whose gold bars all carry one company's logo and slogan.
 BAD_USERS = {"global_intergold", "hamiltonleen", "motionstock",  # motionstock: 3D cash renders with currency signs
              "zlaťáky"}  # Czech dealer: bars with refiner logos (Heraeus) next to platinum bars

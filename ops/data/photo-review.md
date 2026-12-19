@@ -111,3 +111,19 @@ Rejected 3. tools/pexels_images.py now also blocks chimney, sweep, luck, lucky, 
 | how-to-buy-gold-in-japan | Pixabay 6355963 | Heraeus branded Swiss bars with platinum bars, a brand and the wrong country | gold bullion bars -> gold bars render |
 | how-to-clean-gold-coins-and-bars | Pixabay 4730595 | chocolate chimney sweep figures with faces, a prop | gold bullion coins -> gold bullion render |
 | how-to-sell-gold-coins | Pixabay 605077 | stacks of brass currency coins, not gold coins | gold coins stack -> gold coins scale |
+
+## Review 12, 2026-12-19T05:25Z
+New since review 11: 8 photos (workflow commit 7bb8fea, 18 Dec 05:55Z). Contact sheet of all 8 viewed, the two bar photos also cropped at full size (stamps read "Deutsche Bundesbank" with its eagle emblem, and refiner marks).
+Kept 0. Rejected 8. tools/pexels_images.py now also blocks diamond, clock, watch, pocket, map, florence, shop, barstools, stools, interior, piggy, pig, startup, begin, stock exchange, bundesbank, deutsche, umicore. Five guides still without a photo had long phrases that found nothing (Pune, Ahmedabad, vori, Philippines, leaving Saudi Arabia); they now have short object phrases.
+
+| Guide | Photo | Why | Query old -> new |
+|---|---|---|---|
+| bringing-gold-to-nepal | Pixabay 2535677 | white metal diamond bangle, no gold | gold bangles on red cloth -> gold bangles |
+| bringing-gold-to-sri-lanka | Pixabay 613842 | pocket watch on an old map, nothing about carrying gold | gold chain and bangles in travel bag -> gold chain necklace |
+| gold-rate-in-bangalore-today | Pixabay 228901 | Florence jewellery shop front with a woman, wrong city and a person | gold temple jewellery necklace on display -> indian gold jewellery |
+| how-to-buy-gold-bars | Pixabay 2801876 | bar stamped Deutsche Bundesbank with its emblem, an institution's mark | gold bars pile -> gold ingots stack |
+| how-to-buy-gold-in-japan | Pixabay 601324 | bar stools under "Bliss" signs, no gold | gold bars render -> gold bullion stack |
+| how-to-clean-gold-coins-and-bars | Pixabay 2640316 | refiner marked bars beside silver eagle coins | gold bullion render -> gold coin macro |
+| how-to-redeem-sovereign-gold-bonds | Pixabay 2614778 | safe with "STARTUP" lettering, off topic | gold bars small -> gold bars table |
+| how-to-sell-gold-coins | Pixabay 2889050 | gold piggy bank, no coins | gold coins scale -> gold coin collection |
+Today's 11:17 Dhaka run (19 Dec) not yet committed at review time; review it next run.
