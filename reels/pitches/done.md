@@ -75,3 +75,4 @@
 - The purest gold makes the worst everyday ring (78.json, delivered 2026-12-19 slot 4)
 - South Africa's gold rhino is hollow (79.json, delivered 2026-12-19 slot 5)
 - Gold left London in locked safes and reached Paris as lead (part 1) (80.json, delivered 2026-12-19 slot 6)
+- IN PROGRESS 2026-12-19 slot 7: Gold train lead part 2 (81.json)
