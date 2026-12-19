@@ -142,7 +142,7 @@ Added 2026-12-19 by A13: pitches 101 to 110, every source opened that day (web f
 - Hashtags idea: #hallmark #goldjewellery #ukjewellery #jewellerytips
 - Note: UK only: say "in Britain" or "in the UK"; other countries differ (keep apart from #72 India HUID and 32.json). Say "less than 1 gram" exactly. No shop names.
 
-### 108. Ghana weighed its gold with tiny brass elephants (added 2026-12-19) IN PROGRESS 2026-12-19 slot 3 (77.json)
+### 108. Ghana weighed its gold with tiny brass elephants (added 2026-12-19) USED 2026-12-19 slot 3 (77.json)
 - Format: culture and everyday life (Ghana and Côte d'Ivoire), channel YT and IG.
 - Hook: For centuries, a tiny brass elephant helped weigh West Africa's money.
 - Learns: Among the Akan peoples of Ghana and Côte d'Ivoire, gold dust was the main currency until silver coins came in around 1900. To weigh it, they cast small brass weights by the lost-wax method. The oldest are geometric, from the 1400s; from about 1600 makers added figures: elephants, birds, antelopes, stools, people and tools.
