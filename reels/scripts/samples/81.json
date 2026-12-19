@@ -1,1 +1,302 @@
-{}
+{
+ "id": "sample-81",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "two-part",
+ "part": 2,
+ "pair": "part 1 (80.json, delivered 2026-12-19 slot 6)",
+ "music": "drive",
+ "title": "How thieves turned gold into lead on a train (part 2)",
+ "lesson": "In the 1855 Great Gold Robbery, William Tester used repairs to the safes to get hold of the keys briefly, and wax impressions were taken. On the night, Edward Agar hid in the guard's van of James Burgess, who was in on it, and the gold was swapped for lead shot and the boxes resealed. For about a year and a half nobody was caught. Then Agar, jailed for a separate forgery, asked William Pierce to pass money to Fanny Kay; Pierce did not, Kay went to the governor of Newgate Prison, Agar told the whole story, and in January 1857 Pierce, Tester and Burgess were found guilty at the Old Bailey (BTP, Historic UK, Science Museum Group, Wikipedia).",
+ "surprise": "The perfect crime fell apart over a promise of money to one person that was never kept.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "nightmail",
+   "camera": "punch",
+   "prop": {
+    "type": "goldlead",
+    "pos": "left",
+    "size": 440,
+    "lock_cue": "went",
+    "lead_cue": "Lead"
+   },
+   "title": "Gold went in. Lead came out. Who did it?",
+   "highlight": [
+    "Gold",
+    "Lead"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "confident",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Gold",
+     "s": "coin"
+    },
+    {
+     "at": "Lead",
+     "s": "impact"
+    },
+    {
+     "at": "who",
+     "s": "whoosh"
+    }
+   ],
+   "say": "Gold went in. Lead shot came out. So who did it?"
+  },
+  {
+   "type": "story",
+   "setting": "nightmail",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "rob",
+     "s": "pop"
+    },
+    {
+     "at": "lock?",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "How do you rob locked safes without breaking a lock?"
+  },
+  {
+   "type": "goldtrain",
+   "mode": "wax",
+   "title": "Step 1: the keys",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "repairs",
+     "s": "whoosh"
+    },
+    {
+     "at": "Tester",
+     "s": "pop"
+    },
+    {
+     "at": "out,",
+     "s": "whoosh2"
+    },
+    {
+     "at": "wax",
+     "s": "impact"
+    },
+    {
+     "at": "copies",
+     "s": "pop"
+    }
+   ],
+   "say": "Step one: the keys. During repairs, William Tester slips the keys out, and wax copies are made."
+  },
+  {
+   "type": "goldtrain",
+   "mode": "van",
+   "title": "Step 2: the train",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "Agar",
+     "s": "pop"
+    },
+    {
+     "at": "hides",
+     "s": "whoosh"
+    },
+    {
+     "at": "Burgess,",
+     "s": "impact"
+    },
+    {
+     "at": "it.",
+     "s": "impact"
+    }
+   ],
+   "say": "Step two: the train. Edward Agar hides in the guard's van. The guard, James Burgess, is in on it."
+  },
+  {
+   "type": "goldtrain",
+   "mode": "swap",
+   "title": "Step 3: the swap",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "gold",
+     "s": "coin"
+    },
+    {
+     "at": "out,",
+     "s": "whoosh"
+    },
+    {
+     "at": "lead",
+     "s": "impact"
+    },
+    {
+     "at": "sealed",
+     "s": "ding"
+    }
+   ],
+   "say": "As the train rolls, the gold comes out, lead shot goes in, and the boxes are sealed again."
+  },
+  {
+   "type": "goldtrain",
+   "mode": "wait",
+   "title": "May 1855 to late 1856",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "shrug"
+   },
+   "sfx": [
+    {
+     "at": "year",
+     "s": "whoosh"
+    },
+    {
+     "at": "two",
+     "s": "pop"
+    },
+    {
+     "at": "Nobody",
+     "s": "impact"
+    }
+   ],
+   "say": "For about a year and a half, police in two countries get nowhere. Nobody is caught."
+  },
+  {
+   "type": "goldtrain",
+   "mode": "unpaid",
+   "title": "The twist",
+   "riser": true,
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "twist?",
+     "s": "whoosh2"
+    },
+    {
+     "at": "forgery.",
+     "s": "impact"
+    },
+    {
+     "at": "Pierce",
+     "s": "pop"
+    },
+    {
+     "at": "Kay.",
+     "s": "pop"
+    },
+    {
+     "at": "never",
+     "s": "impact"
+    }
+   ],
+   "say": "The twist? Agar is jailed for forgery. He asks his partner Pierce to pay Fanny Kay. Pierce never does."
+  },
+  {
+   "type": "goldtrain",
+   "mode": "verdict",
+   "title": "Caught",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "Newgate",
+     "s": "whoosh"
+    },
+    {
+     "at": "everything,",
+     "s": "pop"
+    },
+    {
+     "at": "three",
+     "s": "pop"
+    },
+    {
+     "at": "guilty.",
+     "s": "impact"
+    }
+   ],
+   "say": "So Kay goes to the governor of Newgate Prison. Agar tells everything, and three men are found guilty."
+  },
+  {
+   "type": "end",
+   "line": "A lock is only as safe as its key",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "key.",
+     "s": "ding"
+    },
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "A lock is only as safe as its key. I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Who turned the gold into lead? First the keys: while the safes were being repaired, William Tester got hold of them briefly and wax impressions were taken. On the night of 15 May 1855, Edward Agar hid in the guard's van, and the guard, James Burgess, was in on the plan. As the train rolled, the gold came out, lead shot went in, and the boxes were sealed again. For about a year and a half, police in England and France got nowhere. Then Agar, jailed for a separate forgery, asked his partner William Pierce to pass money to Fanny Kay. Pierce never did. Kay went to the governor of Newgate Prison, Agar told everything, and in January 1857 Pierce, Tester and Burgess were found guilty at the Old Bailey. A box of the lead shot is kept today by the National Railway Museum. A lock is only as safe as its key.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#goldbar",
+  "#history",
+  "#trainrobbery",
+  "#victorian",
+  "#truecrime"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-spot-fake-gold-bars/?utm_source=instagram&utm_medium=social&utm_campaign=tally-gold-train-lead-2",
+ "sources": [
+  "British Transport Police, Crime history: the Great Gold Robbery (opened 2026-12-19 by the slot 7 builder via search then fetch): \"In November 1856, a year and a half after they carried out the robbery, William Pierce, James Burgess and William Tester was arrested\"; \"officers of the Metropolitan Police, South Eastern Railway Police, the French police ... investigated for many months\"; Agar \"sentenced to life after being found guilty of forgery for his part in a separate crime\"; \"Fanny didn't receive a penny of it\"; Kay \"went to the governor of Newgate Prison\"; \"Agar supported her claims, making a statement describing the details of the bullion robbery\"; \"In January 1857, the three appeared at the Old Bailey\". https://www.btp.police.uk/police-forces/british-transport-police/areas/campaigns/our-history/crime-history/gold-robbery/",
+  "Historic UK, The Great Gold Robbery of 1855 (opened 2026-12-19 by the slot 7 builder): \"Tester took advantage of some repairs being done to the safes to acquire the keys briefly and take wax imprints\"; \"train guard James Burgess\"; \"Agar drew out the rivets from the iron bands round the boxes and nailed them back after the gold had been removed and replaced by the lead shot\"; \"The broken seals of the bullion dealers had been replaced\"; \"for nearly eighteen months the authorities on both sides of the Channel investigated the crime without success\"; \"Confined to jail, he asked Pierce to give some of his loot to Fanny Kay\"; \"Pierce didn't do this\"; Kay \"spilled the beans to the Newgate prison governor\". https://www.historic-uk.com/HistoryUK/HistoryofBritain/Great-Gold-Robbery-1855",
+  "Science Museum Group collection, Bullion box containing lead shot, object 1976-7961, National Railway Museum (opened 2026-12-19 by the slot 7 builder): \"obtaining impressions of the keys needed to open the Chubb locks\"; \"swapping the gold bars for lead shot\"; conspirators include \"James Burgess, a SER guard\"; \"Pierce did not do this\"; \"Edward Agar turned witness for the prosecution\"; \"Pierce, Tester, and Burgess were found guilty during a trial lasting three days\". https://collection.sciencemuseumgroup.org.uk/objects/co224559/bullion-box-containing-lead-shot",
+  "Wikipedia, Great Gold Robbery (opened 2026-12-19 by the slot 7 builder, cross-check only): Tester \"was able to smuggle them out of the office briefly\" and \"Agar made an impression of them in green wax\"; Agar \"slipped into the guard's van and hid in the corner\"; \"put the same weight of lead shot back into the box\" and \"resealed a wax seal\"; Agar convicted of forging, \"penal transportation for life\"; Kay \"went to see John Weatherhead, the governor of Newgate Prison\"; Agar \"turned Queen's evidence\"; trial \"between 13 and 15 January 1857\". https://en.wikipedia.org/wiki/Great_Gold_Robbery"
+ ],
+ "notes": "Built 2026-12-19 slot 7 from READY draft 2026-12-18-gold-train-lead-part-2.json (part 2 of 80.json). Builder searched, then fetched BTP, Historic UK, Science Museum Group and Wikipedia; every voice line confirmed. Who pressed the wax is left vague (Historic UK: Tester; Wikipedia: Agar); the money amount is left out (BTP £7,000, Wikipedia £3,000). Recap cut to 10 words (decision 62). Storyboard fixes: no statement cards; six new goldtrain modes (wax, van, swap, wait, unpaid, verdict) on custom visuals; people are faceless silhouettes with surname tags, never voiced; Pierce introduced in the twist scene."
+}

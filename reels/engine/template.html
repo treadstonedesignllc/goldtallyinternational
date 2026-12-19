@@ -12589,7 +12589,7 @@ function drawAkan(o, sc, lt) {
   bnSlam(o.sKnown, prog(lt, s0 + .2, .3), 250, 560);
 }
 
-/* ---------- goldtrain: the Great Gold Robbery of 1855, part 1 (80.json: route, cargo, safe, scale, open, mystery). Generic boxes, safe and keys, no railway company marks ---------- */
+/* ---------- goldtrain: the Great Gold Robbery of 1855, part 1 (80.json: route, cargo, safe, scale, open, mystery) and part 2 (81.json: wax, van, swap, wait, unpaid, verdict). Generic boxes, safe and keys, no railway company marks ---------- */
 function gtGrads(n) {
   return '<linearGradient id="gtwd' + n + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A8743E"/><stop offset="1" stop-color="#6A4420"/></linearGradient>' +
     '<linearGradient id="gtir' + n + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6A7280"/><stop offset=".5" stop-color="#454B56"/><stop offset="1" stop-color="#2A2E36"/></linearGradient>' +
@@ -12713,6 +12713,95 @@ function buildGoldtrain(el, sc) {
     o.sLight = bnStamp(s, 640, 160, sc.light_label || "TOO LIGHT", 50, "#B3262E");
     return o;
   }
+  // part 2 (81.json): wax, van, swap, wait, unpaid, verdict. People are faceless silhouettes with name tags, never voiced
+  if (o.mode === "wax") {
+    gtHall(cl, n);
+    cl.insertAdjacentHTML("beforeend", '<rect x="0" y="540" width="936" height="160" fill="#3A281C"/><path d="M0 540 L936 540" stroke="#6A4A30" stroke-width="8"/>');
+    o.safe = svgEl("g", {}, cl); o.safe.innerHTML = gtSafe(n); gtSet(o.safe, 210, 380, .62);
+    o.wrench = svgEl("g", { opacity: 0 }, cl);
+    o.wrench.innerHTML = '<path d="M-60 8 L40 8 L40 -8 L-60 -8Z" fill="#9AA2AE" stroke="#22252C" stroke-width="4"/><path d="M40 -22 A26 26 0 1 1 40 22 L40 8 L58 8 L58 -8 L40 -8Z" fill="#9AA2AE" stroke="#22252C" stroke-width="4"/>';
+    o.slab = svgEl("g", {}, cl);
+    o.slab.innerHTML = '<rect x="-150" y="-40" width="300" height="80" rx="14" fill="#2E8A52" stroke="#0E3A20" stroke-width="6"/><rect x="-138" y="-34" width="276" height="18" rx="9" fill="#5FC487" opacity=".5"/>';
+    gtSet(o.slab, 640, 500, 1);
+    o.dents = [0, 1].map(k => { const g = svgEl("g", { opacity: 0 }, cl); g.innerHTML = '<g transform="scale(.9 .55)">' + gtKey("#0E3A20") + '</g>'; gtSet(g, 575 + k * 130, 500, 1); return g; });
+    o.keys = [0, 1].map(() => { const g = svgEl("g", {}, s); g.innerHTML = gtKey("#E8C766"); return g; });
+    o.tRep = lakePill(s, 300, 64, 420, "#FFFFFF", "#1B120C", sc.repair_label || "Safes under repair", 38);
+    o.tTes = lakePill(s, 210, 640, 260, "#F0C75A", "#1B120C", sc.tester_label || "Tester", 40);
+    o.tWax = lakePill(s, 640, 640, 300, "#2E8A52", "#FFFFFF", sc.wax_label || "Wax copies", 40);
+    return o;
+  }
+  if (o.mode === "van" || o.mode === "swap") {
+    gtNightBg(cl, n);
+    o.lamps = Array.from({ length: 4 }, () => { const g = svgEl("g", {}, cl); g.innerHTML = '<path d="M0 0 L0 120" stroke="#14161E" stroke-width="6"/><circle cy="-6" r="40" fill="url(#tpglow' + n + ')"/><rect x="-10" y="-16" width="20" height="22" rx="4" fill="#FFE2A0" stroke="#14161E" stroke-width="4"/>'; return g; });
+    cl.insertAdjacentHTML("beforeend", '<rect x="0" y="640" width="936" height="60" fill="#22242C"/><path d="M0 646 L936 646" stroke="#8A8C96" stroke-width="6"/>');
+    o.car = svgEl("g", {}, cl);
+    o.car.innerHTML = '<rect x="40" y="130" width="856" height="480" rx="26" fill="#5A1A22" stroke="#1A0C0E" stroke-width="8"/><rect x="70" y="160" width="796" height="420" rx="14" fill="#E8D8B0" stroke="#1A0C0E" stroke-width="6"/><circle cx="468" cy="200" r="120" fill="url(#tpglow' + n + ')"/><path d="M448 160 L448 176 M488 160 L488 176" stroke="#14161E" stroke-width="4"/><rect x="446" y="176" width="44" height="34" rx="6" fill="#FFE2A0" stroke="#14161E" stroke-width="4"/><rect x="70" y="540" width="796" height="40" fill="#8A6A48"/>' +
+      '<g class="gtwh">' + [170, 290, 646, 766].map(x => '<g transform="translate(' + x + ' 620)"><circle r="40" fill="#1A120C" stroke="#4A4C56" stroke-width="8"/><path d="M-30 0 L30 0 M0 -30 L0 30" stroke="#4A4C56" stroke-width="6" class="gtsp"/></g>').join("") + '</g>';
+    o.spokes = [...o.car.querySelectorAll(".gtsp")];
+    if (o.mode === "van") {
+      o.boxes = [560, 720].map(x => { const g = svgEl("g", {}, cl); g.innerHTML = gtBox(n); gtSet(g, x, 540, .95); return g; });
+      s.querySelector("defs").insertAdjacentHTML("beforeend", '<clipPath id="gtvc' + n + '"><rect x="70" y="150" width="796" height="392"/></clipPath>'); o.agar = svgEl("g", {}, svgEl("g", { "clip-path": "url(#gtvc" + n + ")" }, cl)); o.agar.innerHTML = lakeFigure(1.25, "#1B1E28", "#0A0C12", true);
+      o.cover = svgEl("path", { d: "M96 540 Q100 470 170 452 Q262 436 304 488 Q326 514 326 540Z", fill: "#4A5A7A", stroke: "#1A2236", "stroke-width": 6 }, cl);
+      o.floor = svgEl("rect", { x: 70, y: 540, width: 796, height: 40, fill: "#8A6A48" }, cl);
+      o.guard = svgEl("g", { opacity: 0 }, cl); o.guard.innerHTML = lakeFigure(1.3, "#1F2A44", "#0A0C12", true) + '<g transform="translate(0 -170) scale(.62)">' + gtCap() + '</g>';
+      o.tAgar = lakePill(s, 215, 330, 240, "#F0C75A", "#1B120C", sc.agar_label || "Agar", 40);
+      o.tBur = lakePill(s, 468, 64, 420, "#1F3A68", "#FFE7A0", sc.guard_label || "Burgess: the guard", 38);
+      o.sIn = bnStamp(s, 690, 300, sc.in_label || "IN ON IT", 52, "#B3262E");
+      return o;
+    }
+    o.box = svgEl("g", {}, cl); o.box.innerHTML = gtBox(n); o.lid = o.box.querySelector(".gtlid");
+    o.shot = svgEl("g", { opacity: 0 }, cl); o.shot.innerHTML = gtShot(n, 40, 220, 80);
+    o.bars = Array.from({ length: 4 }, () => { const g = svgEl("g", { opacity: 0 }, cl); g.innerHTML = gtBar(); return g; });
+    o.pour = Array.from({ length: 22 }, () => svgEl("circle", { r: 11, fill: "url(#gtpb" + n + ")", stroke: "#2A2C34", "stroke-width": 2.5, opacity: 0 }, cl));
+    o.sack = svgEl("g", { opacity: 0 }, cl); o.sack.innerHTML = '<path d="M-50 -20 Q-70 70 0 76 Q70 70 50 -20Z" fill="#6A5A40" stroke="#2A2010" stroke-width="5"/><path d="M-30 -22 L30 -22 L18 -40 L-18 -40Z" fill="#5A4A30" stroke="#2A2010" stroke-width="4"/>';
+    o.seal = svgEl("g", { opacity: 0 }, cl); o.seal.innerHTML = '<circle r="26" fill="#B3262E" stroke="#5A0E14" stroke-width="5"/><circle r="12" fill="none" stroke="#FFB0A0" stroke-width="3" opacity=".7"/>';
+    o.tOut = lakePill(s, 200, 64, 280, "#F0C75A", "#1B120C", sc.out_label || "Gold out", 40);
+    o.tIn = lakePill(s, 468, 64, 290, "#3E424C", "#F2F4F8", sc.in_label || "Lead in", 40);
+    o.tSeal = lakePill(s, 740, 64, 280, "#B3262E", "#FFFFFF", sc.seal_label || "Sealed", 40);
+    return o;
+  }
+  if (o.mode === "wait") {
+    gtHall(cl, n);
+    o.cal = svgEl("g", {}, cl);
+    o.cal.innerHTML = '<rect x="-170" y="-150" width="340" height="300" rx="22" fill="#FFFFFF" stroke="#1B120C" stroke-width="7"/><path d="M-170 -128 Q-170 -150 -148 -150 L148 -150 Q170 -150 170 -128 L170 -70 L-170 -70Z" fill="#B3262E" stroke="#1B120C" stroke-width="7"/>' + [-90, 90].map(x => '<rect x="' + (x - 10) + '" y="-176" width="20" height="50" rx="8" fill="#3E424C" stroke="#1B120C" stroke-width="4"/>').join("");
+    o.mon = svgEl("text", { x: 0, y: -94, "text-anchor": "middle", "font-family": "Inter", "font-weight": 900, "font-size": 44, fill: "#FFFFFF", "letter-spacing": 3 }, o.cal);
+    o.yr = svgEl("text", { x: 0, y: 70, "text-anchor": "middle", "font-family": "Inter", "font-weight": 900, "font-size": 120, fill: "#1B120C" }, o.cal);
+    gtSet(o.cal, 468, 330, 1);
+    o.glass = svgEl("g", { opacity: 0 }, s); o.glass.innerHTML = '<circle r="46" fill="#BFE0FF" fill-opacity=".25" stroke="#1B120C" stroke-width="10"/><path d="M32 32 L80 80" stroke="#1B120C" stroke-width="16" stroke-linecap="round"/>';
+    o.tEng = lakePill(s, 190, 620, 250, "#FFFFFF", "#1B120C", sc.left_label || "England", 38);
+    o.tFra = lakePill(s, 746, 620, 250, "#FFFFFF", "#1B120C", sc.right_label || "France", 38);
+    o.sNo = bnStamp(s, 468, 330, sc.no_label || "NOBODY CAUGHT", 50, "#B3262E");
+    return o;
+  }
+  if (o.mode === "unpaid") {
+    gtHall(cl, n);
+    cl.insertAdjacentHTML("beforeend", '<rect x="40" y="150" width="250" height="330" rx="14" fill="#2A2E3A" stroke="#0E1014" stroke-width="6"/>');
+    o.agar = svgEl("g", {}, cl); o.agar.innerHTML = lakeFigure(1.2, "#3A4256", "#0A0C12", true); gtSet(o.agar, 165, 470, 1);
+    o.bars = svgEl("g", {}, cl); o.bars.innerHTML = [70, 120, 165, 210, 260].map(x => '<rect x="' + (x - 7) + '" y="150" width="14" height="330" fill="#9AA2AE" stroke="#22252C" stroke-width="3"/>').join("") + '<rect x="40" y="150" width="250" height="18" fill="#6A707C"/>';
+    o.pierce = svgEl("g", {}, cl); o.pierce.innerHTML = lakeFigure(1.3, "#1B1E28", "#0A0C12", true); gtSet(o.pierce, 468, 560, 1);
+    o.kay = svgEl("g", {}, cl); o.kay.innerHTML = '<g transform="scale(1.25)"><circle cx="0" cy="-118" r="22" fill="#4A2A3E" stroke="#0A0C12" stroke-width="4"/><path d="M-22 -96 Q0 -104 22 -96 L50 0 L-50 0Z" fill="#4A2A3E" stroke="#0A0C12" stroke-width="4"/></g>'; gtSet(o.kay, 770, 560, 1);
+    o.path = svgEl("path", { d: "M520 380 Q640 300 730 380", stroke: "#F0C75A", "stroke-width": 6, "stroke-dasharray": "14 12", fill: "none", opacity: 0 }, cl);
+    o.purse = svgEl("g", { opacity: 0 }, s); o.purse.innerHTML = '<path d="M-30 -10 Q-42 42 0 46 Q42 42 30 -10Z" fill="#8A5A2C" stroke="#3A2410" stroke-width="5"/><path d="M-18 -12 L18 -12 L10 -26 L-10 -26Z" fill="#6A4420" stroke="#3A2410" stroke-width="4"/><text y="28" text-anchor="middle" font-family="Inter" font-weight="900" font-size="32" fill="#F0C75A">£</text>';
+    o.x = svgEl("g", { opacity: 0 }, s); o.x.innerHTML = '<path d="M-40 -40 L40 40 M40 -40 L-40 40" stroke="#E03A3E" stroke-width="18" stroke-linecap="round"/>';
+    o.tAgar = lakePill(s, 165, 90, 240, "#F0C75A", "#1B120C", sc.agar_label || "Agar", 40);
+    o.tForg = lakePill(s, 165, 540, 260, "#B3262E", "#FFFFFF", sc.forgery_label || "Forgery", 36);
+    o.tPie = lakePill(s, 468, 640, 250, "#FFFFFF", "#1B120C", sc.pierce_label || "Pierce", 40);
+    o.tKay = lakePill(s, 770, 640, 280, "#FFFFFF", "#1B120C", sc.kay_label || "Fanny Kay", 38);
+    return o;
+  }
+  if (o.mode === "verdict") {
+    gtHall(cl, n);
+    o.door = svgEl("g", {}, cl);
+    o.door.innerHTML = '<path d="M60 600 L60 260 Q60 160 170 160 Q280 160 280 260 L280 600Z" fill="#5A5E68" stroke="#22252C" stroke-width="8"/><path d="M90 600 L90 270 Q90 190 170 190 Q250 190 250 270 L250 600Z" fill="#3A2A1C" stroke="#1A120C" stroke-width="6"/>' + [130, 170, 210].map(x => '<path d="M' + x + ' 230 L' + x + ' 300" stroke="#1A120C" stroke-width="6"/>').join("") + '<circle cx="230" cy="420" r="9" fill="#C9A24B"/>';
+    o.kay = svgEl("g", { opacity: 0 }, cl); o.kay.innerHTML = '<g transform="scale(1.1)"><circle cx="0" cy="-118" r="22" fill="#4A2A3E" stroke="#0A0C12" stroke-width="4"/><path d="M-22 -96 Q0 -104 22 -96 L50 0 L-50 0Z" fill="#4A2A3E" stroke="#0A0C12" stroke-width="4"/></g>';
+    o.agar = svgEl("g", { opacity: 0 }, s); o.agar.innerHTML = '<rect x="-150" y="-40" width="300" height="80" rx="40" fill="#FFFFFF" stroke="#1B120C" stroke-width="5"/><text y="16" text-anchor="middle" font-family="Inter" font-weight="900" font-size="40" fill="#1B120C">' + esc(sc.agar_label || "Agar talks") + '</text><path d="M-60 36 L-80 70 L-30 38Z" fill="#FFFFFF" stroke="#1B120C" stroke-width="5"/>';
+    o.names = (sc.names || ["Pierce", "Tester", "Burgess"]).map((t, k) => lakePill(s, 610, 330 + k * 92, 250, "#FFFFFF", "#1B120C", t, 38));
+    o.gavel = svgEl("g", { opacity: 0 }, s); o.gavel.innerHTML = '<rect x="-14" y="0" width="28" height="150" rx="10" fill="#8A5A2C" stroke="#3A2410" stroke-width="5"/><rect x="-80" y="-40" width="160" height="70" rx="16" fill="#A8743E" stroke="#3A2410" stroke-width="6"/><rect x="-92" y="-44" width="22" height="78" rx="8" fill="#C9A24B" stroke="#3A2410" stroke-width="4"/><rect x="70" y="-44" width="22" height="78" rx="8" fill="#C9A24B" stroke="#3A2410" stroke-width="4"/>';
+    o.tNew = lakePill(s, 170, 64, 280, "#FFFFFF", "#1B120C", sc.prison_label || "Newgate", 40);
+    o.tOld = lakePill(s, 640, 64, 420, "#1F3A68", "#FFE7A0", sc.court_label || "Old Bailey, 1857", 38);
+    o.sG = bnStamp(s, 600, 640, sc.guilty_label || "GUILTY", 54, "#B3262E");
+    return o;
+  }
   // open: Paris, a box opens: no gold, lead shot
   gtHall(cl, n);
   o.glow = svgEl("ellipse", { cx: 468, cy: 420, rx: 300, ry: 200, fill: "url(#tpglow" + n + ")", opacity: 0 }, cl);
@@ -12806,6 +12895,90 @@ function drawGoldtrain(o, sc, lt) {
     o.wt.setAttribute("opacity", dq > 0 ? 1 : 0); gtSet(o.wt, ends[1][0], ends[1][1] + 150 - (1 - dq) * 260, 1.0);
     popIn(o.tag, eb(prog(lt, m0 - .1, .45)), 200, 160);
     bnSlam(o.sLight, prog(lt, g0 - .05, .3), 640, 160);
+    return;
+  }
+  if (o.mode === "wax") {
+    const r0 = cueT(sc, sc.repair_cue || "repairs", .5), t0 = cueT(sc, sc.tester_cue || "Tester", r0 + .8), u0 = cueT(sc, sc.out_cue || "out", t0 + .8), w0 = cueT(sc, sc.wax_cue || "wax", u0 + .6), c0 = cueT(sc, sc.copy_cue || "copies", w0 + .5);
+    popIn(o.tRep, eb(prog(lt, r0 - .1, .45)), 300, 64);
+    const wq = eb(prog(lt, r0 - .1, .4)); o.wrench.setAttribute("opacity", clamp(wq * 1.6, 0, 1).toFixed(2)); gtSet(o.wrench, 330, 250, .8 * clamp(wq, .2, 1.1), -30 + Math.sin(lt * 9) * 25 * (lt < t0 ? 1 : .2));
+    popIn(o.tTes, eb(prog(lt, t0 - .1, .45)), 210, 640);
+    // keys: start on the safe, slip out on "out", then press into the wax on "wax" (key 1) and "copies" (key 2)
+    o.keys.forEach((g, k) => { const lq = eo(prog(lt, u0 - .25 + k * .1, .45)), pt = k ? c0 : w0, pq = eo(prog(lt, pt - .35, .3)), up = eo(prog(lt, pt + .15, .3));
+      const x0 = 180 + k * 60, y0 = 350, x1 = 575 + k * 130, y1 = 330 + 140 * pq - 110 * up;
+      const x = lq < 1 ? x0 + (x1 - x0) * lq : x1, y = lq < 1 ? y0 - Math.sin(lq * Math.PI) * 120 + (330 - y0) * lq : y1;
+      g.setAttribute("opacity", lt > t0 - .2 ? 1 : 0); gtSet(g, x, y, .9, lq < 1 ? (1 - lq) * -40 + 360 * lq : 0); });
+    o.dents.forEach((g, k) => g.setAttribute("opacity", eo(prog(lt, (k ? c0 : w0) - .05, .2)).toFixed(2)));
+    const sq = Math.max(0, 1 - Math.abs(lt - w0) / .2) + Math.max(0, 1 - Math.abs(lt - c0) / .2); gtSet(o.slab, 640, 500, 1 + .04 * sq);
+    popIn(o.tWax, eb(prog(lt, c0 - .1, .45)), 640, 640);
+    return;
+  }
+  if (o.mode === "van" || o.mode === "swap") {
+    const sp = lt * 260; o.lamps.forEach((g, k) => gtSet(g, 1000 - ((sp + k * 300) % 1240), 40, 1));
+    o.spokes.forEach(p => p.setAttribute("transform", "rotate(" + (lt * 400 % 360).toFixed(1) + ")"));
+    const rock = Math.sin(lt * 14) * 2.5; o.car.setAttribute("transform", "translate(0 " + rock.toFixed(1) + ")");
+    if (o.mode === "van") {
+      const a0 = cueT(sc, sc.agar_cue || "Agar", .4), h0 = cueT(sc, sc.hide_cue || "hides", a0 + .5), b0 = cueT(sc, sc.guard_cue || "Burgess", h0 + 1.5), i0 = cueT(sc, sc.in_cue || "it", b0 + .8);
+      o.boxes.forEach((g, k) => gtSet(g, [560, 720][k], 540 + rock, .95));
+      // Agar steps in on "Agar", ducks behind the cover on "hides", peeks out on "it"
+      const ent = eo(prog(lt, a0 - .3, .5)), duck = eo(prog(lt, h0 + .3, .45)), peek = eb(prog(lt, i0 - .2, .4));
+      gtSet(o.agar, 180 + (1 - ent) * 300, 540 + rock + 135 * duck - 80 * peek * duck, 1); o.floor.setAttribute("transform", "translate(0 " + rock.toFixed(1) + ")");
+      o.agar.setAttribute("opacity", ent > 0 ? 1 : 0);
+      o.cover.setAttribute("transform", "translate(0 " + rock.toFixed(1) + ")");
+      popIn(o.tAgar, eb(prog(lt, a0 - .1, .45)) * (1 - .0 * duck), 215, 330);
+      const gq = eo(prog(lt, b0 - .35, .45)); o.guard.setAttribute("opacity", gq.toFixed(2)); gtSet(o.guard, 470 - 60 * (1 - gq), 540 + rock, 1);
+      popIn(o.tBur, eb(prog(lt, b0 - .1, .45)), 468, 64);
+      bnSlam(o.sIn, prog(lt, i0 - .25, .3), 690, 300);
+      return;
+    }
+    // swap
+    const g0 = cueT(sc, sc.gold_cue || "gold", .5), u0 = cueT(sc, sc.out_cue || "out", g0 + .4), l0 = cueT(sc, sc.lead_cue || "lead", u0 + .6), s0 = cueT(sc, sc.seal_cue || "sealed", l0 + 1);
+    const K = 2.1, X = 468, Y = 540 + rock;
+    gtSet(o.box, X, Y, K);
+    const op = eo(prog(lt, g0 - .5, .4)) * (1 - eo(prog(lt, s0 - .3, .3)));
+    o.lid.setAttribute("transform", "translate(-80 -101) rotate(" + (-112 * op).toFixed(1) + ") translate(80 101)");
+    o.bars.forEach((g, k) => { const st = u0 - .3 + k * .12, q = eo(prog(lt, st, .5)); g.setAttribute("opacity", q > 0 && q < 1 ? 1 : 0); gtSet(g, X - 30 + k * 20 + (-230 - k * 10 - (X - 30 + k * 20 - 180)) * q * 0 - 290 * q, Y - 96 * K - Math.sin(q * Math.PI) * 180 + 40 * q, 1.1, -200 * q); });
+    const sk = eb(prog(lt, u0 - .3, .4)); o.sack.setAttribute("opacity", clamp(sk * 1.6, 0, 1).toFixed(2)); gtSet(o.sack, 140, 460 + rock, clamp(sk, .2, 1.1) * (1 + .06 * Math.max(0, 1 - Math.abs(lt - u0 - .3) / .3)));
+    o.pour.forEach((c, k) => { const st = l0 - .2 + (k % 11) * .06, q = clamp((lt - st) / .5, 0, 1); c.setAttribute("cx", (X - 60 + (k * 37) % 120).toFixed(1)); c.setAttribute("cy", (60 + (Y - 96 * K - 40) * q).toFixed(1)); c.setAttribute("opacity", q > 0 && q < 1 ? 1 : 0); });
+    const shq = eo(prog(lt, l0 + .1, .6)); o.shot.setAttribute("opacity", (shq * (op > .05 ? 1 : 0)).toFixed(2)); gtSet(o.shot, X, Y - 96 * K + 34, 1.4);
+    const se = eb(prog(lt, s0 - .05, .4)); o.seal.setAttribute("opacity", clamp(se * 1.6, 0, 1).toFixed(2)); gtSet(o.seal, X, Y - 50 * K, 1.3 * clamp(se, .3, 1.15));
+    popIn(o.tOut, eb(prog(lt, u0 - .1, .45)), 200, 64); popIn(o.tIn, eb(prog(lt, l0 - .1, .45)), 468, 64); popIn(o.tSeal, eb(prog(lt, s0 - .1, .45)), 740, 64);
+    return;
+  }
+  if (o.mode === "wait") {
+    const y0 = cueT(sc, sc.year_cue || "year", .3), h0 = cueT(sc, sc.half_cue || "half", y0 + .8), t0 = cueT(sc, sc.two_cue || "two", h0 + .5), n0 = cueT(sc, sc.nowhere_cue || "nowhere", t0 + .8), b0 = cueT(sc, sc.nobody_cue || "Nobody", n0 + .6);
+    const M = ["MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC", "JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV"];
+    const q = prog(lt, y0 - .1, Math.max(.8, h0 + .3 - y0)), i = Math.min(M.length - 1, Math.floor(q * M.length));
+    o.mon.textContent = M[i]; o.yr.textContent = i < 8 ? "1855" : "1856";
+    const flip = q > 0 && q < 1 ? Math.abs(Math.sin(q * M.length * Math.PI)) : 0; gtSet(o.cal, 468, 330 - 10 * flip, 1);
+    popIn(o.tEng, eb(prog(lt, t0 - .1, .45)), 190, 620); popIn(o.tFra, eb(prog(lt, t0 + .05, .45)), 746, 620);
+    const gq = prog(lt, t0, Math.max(1, b0 - t0)); o.glass.setAttribute("opacity", gq > 0 && gq < 1 ? 1 : 0); gtSet(o.glass, 190 + 556 * (.5 - .5 * Math.cos(gq * Math.PI * 2)), 520 - 40 * Math.sin(gq * Math.PI * 4), 1);
+    bnSlam(o.sNo, prog(lt, b0 - .05, .3), 468, 330);
+    return;
+  }
+  if (o.mode === "unpaid") {
+    const a0 = cueT(sc, sc.agar_cue || "Agar", .5), f0 = cueT(sc, sc.forgery_cue || "forgery", a0 + .8), p0 = cueT(sc, sc.pierce_cue || "Pierce", f0 + .8), k0 = cueT(sc, sc.kay_cue || "Kay", p0 + .8), n0 = cueT(sc, sc.never_cue || "never", k0 + .6);
+    popIn(o.tAgar, eb(prog(lt, a0 - .1, .45)), 165, 90);
+    const bq = eo(prog(lt, f0 - .35, .35)); o.bars.setAttribute("transform", "translate(0 " + (-340 * (1 - bq)).toFixed(1) + ")"); o.bars.setAttribute("opacity", bq > 0 ? 1 : 0);
+    popIn(o.tForg, eb(prog(lt, f0 - .05, .45)), 165, 540);
+    const pq = eb(prog(lt, p0 - .15, .45)); popIn(o.tPie, pq, 468, 640); o.pierce.setAttribute("opacity", clamp(pq * 1.6, 0, 1).toFixed(2));
+    const kq = eb(prog(lt, k0 - .15, .45)); popIn(o.tKay, kq, 770, 640); o.kay.setAttribute("opacity", clamp(kq * 1.6, 0, 1).toFixed(2));
+    // purse appears with Pierce, starts toward Kay on "Kay", then is snatched back on "never"
+    const go = eo(prog(lt, k0 - .1, .7)) * .6, back = eo(prog(lt, n0 - .1, .4)), m = go * (1 - back);
+    o.path.setAttribute("opacity", (kq > .5 ? .8 : 0) * 1);
+    const px = 520 + 210 * m, py = 380 - Math.sin(m * Math.PI) * 120 + Math.sin(lt * 5) * 4;
+    o.purse.setAttribute("opacity", clamp(pq * 1.6, 0, 1).toFixed(2)); gtSet(o.purse, px, py, 1.2);
+    const xq = eb(prog(lt, n0 + .05, .4)); o.x.setAttribute("opacity", clamp(xq * 1.6, 0, 1).toFixed(2)); gtSet(o.x, 640, 320, clamp(xq, .3, 1.1));
+    return;
+  }
+  if (o.mode === "verdict") {
+    const k0 = cueT(sc, sc.kay_cue || "Kay", .3), n0 = cueT(sc, sc.prison_cue || "Newgate", k0 + 1), a0 = cueT(sc, sc.agar_cue || "everything", n0 + .8), t0 = cueT(sc, sc.three_cue || "three", a0 + .6), g0 = cueT(sc, sc.guilty_cue || "guilty", t0 + .8);
+    const kq = eo(prog(lt, k0 - .2, Math.max(.6, n0 - k0 + .2))); o.kay.setAttribute("opacity", kq > 0 ? 1 : 0); gtSet(o.kay, 470 - 160 * kq, 600 + Math.abs(Math.sin(lt * 8)) * -6 * (kq < 1 ? 1 : 0), 1);
+    popIn(o.tNew, eb(prog(lt, n0 - .1, .45)), 170, 64);
+    const aq = eb(prog(lt, a0 - .2, .45)); o.agar.setAttribute("opacity", clamp(aq * 1.6, 0, 1).toFixed(2)); gtSet(o.agar, 610, 200, clamp(aq, .3, 1.1));
+    popIn(o.tOld, eb(prog(lt, t0 - .3, .45)), 640, 64);
+    o.names.forEach((g, k) => popIn(g, eb(prog(lt, t0 - .1 + k * .15, .45)), 610, 330 + k * 92));
+    const gq = prog(lt, g0 - .45, .45), hit = gq >= 1; o.gavel.setAttribute("opacity", gq > 0 ? 1 : 0); gtSet(o.gavel, 830, 380, .75, hit ? -10 : 60 - 70 * eo(gq));
+    bnSlam(o.sG, prog(lt, g0 - .05, .3), 600, 640);
     return;
   }
   // open
