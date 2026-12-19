@@ -1,5 +1,5 @@
-guide("check-bis-hallmark-huid", "HUID Check: How to Verify a BIS Hallmark on Gold Jewellery", "BIS hallmark and HUID",
-      "HUID check in the BIS Care app, step by step: what the BIS logo, a grade such as 22K916 and the six character HUID mean, and what to do if they do not match.",
+guide("check-bis-hallmark-huid", "BIS Hallmark on Gold: 3 Marks and How to Check the HUID", "BIS hallmark and HUID",
+      "What a BIS hallmark on gold shows: the BIS logo, a purity grade such as 22K916 and a six character HUID, and how to verify the HUID in the BIS Care app.",
       "mark", 7, f'''
 <p><strong>A BIS hallmark is the official purity mark on gold jewellery sold in India: the Bureau of Indian Standards (BIS) records how much gold the piece contains, after a BIS-recognised assaying and hallmarking centre has tested it.</strong> It has three marks: the BIS logo, a purity grade such as 22K916, and a six character HUID that is unique to the piece. To check a HUID, open the free BIS Care app, choose "Verify HUID" and type the code: the app shows the jeweller, the purity and the type of article. If the app returns no record, or the details do not match the piece, ask the jeweller to explain before you pay.</p>
 
