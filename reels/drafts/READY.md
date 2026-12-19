@@ -4,6 +4,9 @@ A39 adds each checked draft here: file, score, one-line summary. Builders take t
 
 ## Ready
 
+- `2026-12-19-warship-465-gold-bars-part-1.json`, 8.8/10, two-part (part 1, build with part 2 in slots 6 and 7): HMS Edinburgh loads 465 Soviet gold bars at Murmansk in 1942, is torpedoed, and a British destroyer sinks her with the gold on board.
+- `2026-12-19-uk-gold-under-1-gram-no-hallmark.json`, 8.5/10, practical: in the UK gold under 1 gram can be sold with no hallmark, while silver's line is 7.78 grams.
+- `2026-12-19-warship-465-gold-bars-part-2.json`, 8.4/10, two-part (part 2, only after part 1): divers live 30 days in a chamber and raise 431 of the 465 bars in 1981, 29 more in 1986, five never accounted for.
 
 ## Used
 

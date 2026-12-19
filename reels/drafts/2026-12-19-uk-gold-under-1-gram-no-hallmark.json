@@ -140,8 +140,8 @@
      "s": "ding"
     }
    ],
-   "visual_note": "New visual: a jeweller's scale. The earring drops on and reads '0.8 g', a green 'Exempt' tick pops on 'exempt'. Then a ring drops on and reads '1.4 g', and a hallmark flashes on it. Big on-screen line: 'Under 1 gram? No hallmark needed.'",
-   "say": "Unless it's really light. Gold that weighs less than 1 gram is exempt."
+   "visual_note": "New visual: a jeweller's scale. The earring drops on and reads '0.8 g', a green 'Exempt' tick pops on 'exempt'. Then a ring drops on and reads '1.4 g', and a hallmark flashes on it. Big on-screen line: 'Under 1 gram? Can be exempt.'",
+   "say": "Unless it's really light. Gold that weighs less than 1 gram can be exempt."
   },
   {
    "type": "rows",
@@ -281,7 +281,7 @@
   },
   {
    "type": "end",
-   "line": "Under 1 gram, no hallmark",
+   "line": "Under 1 gram? Can be exempt",
    "cta": "Follow Tally for a new gold story every day",
    "with": {
     "who": "tally",
@@ -307,5 +307,5 @@
   "Royal Borough of Kensington and Chelsea, Guidance for selling precious metal items to the public (3 Sep 2024, opened 2026-12-19): \"any item over a certain weight, which is being described... as wholly or partly made of gold... requires to have a hallmark when being sold to the public\"; table Gold 1.0g, Silver 7.78g, Platinum 0.5g, Palladium 1.0g. https://www.rbkc.gov.uk/business-and-enterprise/business-advice/street-trading-rules/guidance-selling-precious-metal-items-public",
   "Business Companion (Chartered Trading Standards Institute), Hallmarking quick guide (reviewed July 2025, opened 2026-12-19): same exemption weights and the dealer's notice duty. https://www.businesscompanion.info/en/quick-guides/miscellaneous/hallmarking"
  ],
- "notes": "Draft by A36, 2026-12-19 08:45Z (14:07 Dhaka run, practical first per decisions 59 and 67), from backlog pitch 107 (top-ranked unused [practical] pitch; 87 was already drafted 18 Dec and built as 78.json). Sources opened this run by search then fetch; all four exemption figures agree across GOV.UK, Pembrokeshire, RBKC and Business Companion. Fact care: 'nearly eight times' = 7.78 / 1. The twist '2 gram gold ring can't' follows GOV.UK ('over the minimum weight and it is not hallmarked, then the seller is breaking the law'); the Act's exemption also needs minimum fineness, so the voice never says every piece under 1 gram is unmarked, only 'might have no hallmark'. 'Every dealer must show a notice' from Pembrokeshire and Business Companion ('Any person that deals in precious metals must display ... a Hallmarking Act 1973 notice'); RBKC: 'shown at point of sale'. Withdrawn GOV.UK Digital Dealers Notice (withdrawn 30 Apr 2025) opened but not used. UK only: voice says 'In Britain' and 'In the UK'; caption says rules differ elsewhere. Keep apart from 32.json (word hallmark from Goldsmiths' Hall) and pitch 72 (India HUID). Second hook in scene 5 ('But here's the strange part'), about 17 to 20 s. Hook title 9 words, hook voice 13. Link /guides/gold-hallmarks-explained/ (covers UK hallmarks and the exemption weights; closest page). Hashtags #gold first, topic tags only (A42, 18 Dec)."
+ "notes": "Draft by A36, 2026-12-19 08:45Z (14:07 Dhaka run, practical first per decisions 59 and 67), from backlog pitch 107 (top-ranked unused [practical] pitch; 87 was already drafted 18 Dec and built as 78.json). Sources opened this run by search then fetch; all four exemption figures agree across GOV.UK, Pembrokeshire, RBKC and Business Companion. Fact care: 'nearly eight times' = 7.78 / 1. The twist '2 gram gold ring can't' follows GOV.UK ('over the minimum weight and it is not hallmarked, then the seller is breaking the law'); the Act's exemption also needs minimum fineness, so the voice never says every piece under 1 gram is unmarked, only 'might have no hallmark'. 'Every dealer must show a notice' from Pembrokeshire and Business Companion ('Any person that deals in precious metals must display ... a Hallmarking Act 1973 notice'); RBKC: 'shown at point of sale'. Withdrawn GOV.UK Digital Dealers Notice (withdrawn 30 Apr 2025) opened but not used. UK only: voice says 'In Britain' and 'In the UK'; caption says rules differ elsewhere. Keep apart from 32.json (word hallmark from Goldsmiths' Hall) and pitch 72 (India HUID). Second hook in scene 5 ('But here's the strange part'), about 17 to 20 s. Hook title 9 words, hook voice 13. Link /guides/gold-hallmarks-explained/ (covers UK hallmarks and the exemption weights; closest page). Hashtags #gold first, topic tags only (A42, 18 Dec). A39 19 Dec: scene 4 voice 'is exempt' to 'can be exempt', on-screen line and end card 'Under 1 gram? Can be exempt' (the Act's exemption also needs minimum fineness; A37 flag). RBKC confirms the dealer's notice 'shown at point of sale'."
 }

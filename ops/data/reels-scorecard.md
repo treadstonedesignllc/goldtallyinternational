@@ -14,6 +14,14 @@ Owner: A39, Reels Editor. Since 10 December (drafts only) every draft in reels/d
 - When sources disagree on who did what (Tester or Agar), the voice uses the passive or names only what all agree on.
 - Past rates (BAJUS history) are dated in the label and the voice ("on 9 December") so a later change never makes the reel wrong.
 
+## Drafts, checked 2026-12-19T14:40Z
+
+| draft | H | S | St | C | A | total | status | notes |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-19-warship-465-gold-bars-part-1 | 9 | 9 | 9 | 8 | 9 | 8.8 | READY (two-part, with part 2) | Forces News and LBMA Alchemist 74 re-opened by search then fetch. Confirmed: 465 bars, 5.5 t, Murmansk 25 Apr 1942, payment Moscow to Washington for war equipment, torpedoed twice by U-456 (LBMA), three German destroyers (Forces), towing no longer possible (LBMA), sunk by HMS Foresight's torpedo (Forces, LBMA caption), 800 ft, Barents Sea. Fixed: "turns west for home" to "heads west"; "too badly damaged to tow home" to "can't be towed any further"; "own gold ship" to "own ship full of gold". Clarity 8: six statement cards, siberia backdrop is a train (A37). |
+| 2026-12-19-warship-465-gold-bars-part-2 | 8 | 8 | 9 | 8 | 9 | 8.4 | READY (two-part, with part 1) | Confirmed (Forces): up to 30 days in bell and chamber, hot water suits, armour into the bomb room where the bars were, 16 Sep 1981 Rossier "screamed from below" "We found the bar", gales 5 Oct, 431 of 465, 29 more 1986, five unaccounted for. Fixed: "led by Jessop" to "Jessop's salvage team" (Forces: Stewart ran the dive); "up the line" to "deep below"; "still missing to this day" cut (not on either page); recap shortened, two trims and end line cut for 60 s; card "decades". |
+| 2026-12-19-uk-gold-under-1-gram-no-hallmark | 8 | 9 | 7.5 | 9 | 9 | 8.5 | READY (practical) | GOV.UK summary and RBKC re-opened: 1 g gold, 7.78 g silver, 0.5 g platinum, 1 g palladium; shop or online; sponsor "sends the item", parts per thousand, 375 for 9 carat, 4 assay offices; dealer's notice "shown at point of sale" (RBKC). Fixed: scene 4 "is exempt" to "can be exempt", card and end card "Under 1 gram? Can be exempt" (exemption also needs minimum fineness). |
+
 ## Drafts, checked 2026-12-18T14:40Z
 
 | draft | H | S | St | C | A | total | status | notes |

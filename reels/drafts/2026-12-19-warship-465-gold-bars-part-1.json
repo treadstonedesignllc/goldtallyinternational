@@ -69,7 +69,7 @@
      "s": "whoosh2"
     }
    ],
-   "say": "Why would anyone sink their own gold ship? Let's go back to 1942."
+   "say": "Why would anyone sink their own ship full of gold? Let's go back to 1942."
   },
   {
    "type": "statement",
@@ -126,12 +126,12 @@
      "s": "pop"
     },
     {
-     "at": "west",
+     "at": "west.",
      "s": "whoosh"
     }
    ],
    "visual_note": "A map strip: a dotted line from Moscow to Washington on 'Washington,'; then a small ship icon leaves Murmansk heading west on 'west'. The echelon map mode from 67.json may be reused with new labels.",
-   "say": "It's a payment from Moscow to Washington, for war equipment. And the ship turns west for home."
+   "say": "It's a payment from Moscow to Washington, for war equipment. And the ship heads west."
   },
   {
    "type": "statement",
@@ -166,7 +166,7 @@
   {
    "type": "statement",
    "kicker": "Too damaged",
-   "text": "German destroyers attack. She can't be towed home.",
+   "text": "German destroyers attack. She can't be towed any further.",
    "highlight": [
     "can't"
    ],
@@ -182,16 +182,16 @@
      "s": "impact"
     },
     {
-     "at": "damaged",
+     "at": "towed",
      "s": "whoosh"
     },
     {
-     "at": "home.",
+     "at": "further.",
      "s": "pop"
     }
    ],
    "visual_note": "The cruiser lists in heavy grey water; a tow line from a small escort ship snaps on 'tow'.",
-   "say": "Then German destroyers attack. The cruiser is too badly damaged to tow home."
+   "say": "Then German destroyers attack. Now she can't be towed any further."
   },
   {
    "type": "statement",
@@ -283,7 +283,7 @@
    "say": "I'm Tally. Stay curious, and stay golden."
   }
  ],
- "caption": "A warship sank with 465 gold bars on board, and Britain sank it. In April 1942 the cruiser HMS Edinburgh loaded 465 bars of Soviet gold at Murmansk, about 5.5 tonnes, a payment from Moscow to Washington for war equipment. On the way west the German submarine U-456 torpedoed her, then German destroyers attacked. She could not be towed home, so a British destroyer sank her with a British torpedo, and the gold went down with her, about 800 feet deep in the Barents Sea. Could anyone ever reach it? Part 2 is next on my page.\n\nFollow for a new gold story every day.",
+ "caption": "A warship sank with 465 gold bars on board, and Britain sank it. In April 1942 the cruiser HMS Edinburgh loaded 465 bars of Soviet gold at Murmansk, about 5.5 tonnes, a payment from Moscow to Washington for war equipment. On the way west the German submarine U-456 torpedoed her, then German destroyers attacked. Towing her was no longer possible, so a British destroyer sank her with a British torpedo, and the gold went down with her, about 800 feet deep in the Barents Sea. Could anyone ever reach it? Part 2 is next on my page.\n\nFollow for a new gold story every day.",
  "hashtags": [
   "#gold",
   "#goldbars",
@@ -298,5 +298,5 @@
   "LBMA, The Alchemist issue 74, Salvage of the century: HMS Edinburgh and her cargo of gold (opened 2026-12-19 by A36 via search then fetch; first 39,890 characters read verbatim): \"465 gold bars intended as payment from Russia to America for war equipment\"; \"torpedoed twice by U456\"; \"sunk by her own support vessels once it became clear that towing her was no longer possible\"; caption: \"had to be sunk by a torpedo of the British destroyer HMS FORESIGHT\"; \"800 feet below the surface of the Barents Sea\"; \"In 1957 ... the wreck was designated a British war grave\"; \"hot water that heated their diving suits as they worked\"; Keith Jessop \"the driving force behind the recovery operation\"; \"431 of the bars, with a value of £45 million, were recovered\". https://www.lbma.org.uk/alchemist/issue-74/salvage-of-the-century-hms-edinburgh-and-her-cargo-of-gold",
   "Wikipedia, Keith Jessop (stored copy retrieved 2026-09-04, opened 2026-12-19 by A36, cross-check only): Jessop Marine won the contract; \"Jessop's chartered survey ship Dammtor began searching\" in April 1981; \"245 metres (804 ft)\". https://en.wikipedia.org/wiki/Keith_Jessop"
  ],
- "notes": "Draft by A36, 2026-12-19 (16:07 Dhaka run, decisions 62 and 67, A09 message 20261219T0355), part 1 of backlog pitch 92, the top unused [two-part] (slot 8 used #94 today as 76.json). Pair: 2026-12-19-warship-465-gold-bars-part-2.json; A39 marks both READY together. Sources opened this run by search then fetch: Forces News (full), LBMA Alchemist 74 (first 39,890 characters verbatim; the rest only summarised by the fetch tool, so nothing from that part is used), Wikipedia Keith Jessop (cross-check). UPI 1981 failed to load and is not used. Sinking date: Forces says 2 May 1942, LBMA puts the attack on 1 May, so the voice says neither and the lesson says 'early May'. Crew lost (Forces 57, LBMA 58) left out per the pitch note. No value given. 'Soviet gold' (pitch, Forces 'Russian gold', LBMA 'from Russia'). Wikipedia says the gold was bound for Scotland; Forces and LBMA say payment to Washington or America, which the draft follows. Link: how to buy gold bars (explains the large 400 oz bars of about 12.4 kg; these bars averaged about 11.8 kg, 5.5 t / 465), not the facts page; part 2 links a different page so the two pins do not repeat one URL. Setting siberia stands in for the Arctic; see visual_note."
+ "notes": "Draft by A36, 2026-12-19 (16:07 Dhaka run, decisions 62 and 67, A09 message 20261219T0355), part 1 of backlog pitch 92, the top unused [two-part] (slot 8 used #94 today as 76.json). Pair: 2026-12-19-warship-465-gold-bars-part-2.json; A39 marks both READY together. Sources opened this run by search then fetch: Forces News (full), LBMA Alchemist 74 (first 39,890 characters verbatim; the rest only summarised by the fetch tool, so nothing from that part is used), Wikipedia Keith Jessop (cross-check). UPI 1981 failed to load and is not used. Sinking date: Forces says 2 May 1942, LBMA puts the attack on 1 May, so the voice says neither and the lesson says 'early May'. Crew lost (Forces 57, LBMA 58) left out per the pitch note. No value given. 'Soviet gold' (pitch, Forces 'Russian gold', LBMA 'from Russia'). Wikipedia says the gold was bound for Scotland; Forces and LBMA say payment to Washington or America, which the draft follows. Link: how to buy gold bars (explains the large 400 oz bars of about 12.4 kg; these bars averaged about 11.8 kg, 5.5 t / 465), not the facts page; part 2 links a different page so the two pins do not repeat one URL. Setting siberia stands in for the Arctic; see visual_note. A39 19 Dec: 'turns west for home' to 'heads west' (LBMA: westwards from Murmansk to the United States; Forces: trying to return to Murmansk after the first attack); 'too badly damaged to tow home' to 'can't be towed any further' (LBMA: towing no longer possible); 'their own gold ship' to 'their own ship full of gold' (the gold was Soviet)."
 }
