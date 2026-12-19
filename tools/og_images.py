@@ -56,6 +56,23 @@ def human(d):
     return f"{int(dd)} {MONTHS[int(m) - 1]} {y}"
 
 
+def travel_art():
+    """Our own travel emblem (A14, 19 Dec): a carry-on case holding a gold bar, beside a globe. No real place or brand."""
+    p = "gtrv"
+    body = ('<defs><linearGradient id="gtrvgf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E4C77F"/>'
+            '<stop offset="1" stop-color="#A8822F"/></linearGradient></defs>'
+            '<rect x="112" y="44" width="36" height="22" rx="8" fill="none" stroke="#C9A24B" stroke-width="6"/>'
+            '<rect x="70" y="62" width="120" height="130" rx="16" fill="none" stroke="#C9A24B" stroke-width="6"/>'
+            '<line x1="70" y1="100" x2="190" y2="100" stroke="#C9A24B" stroke-width="4"/>'
+            '<path d="M96 160 l10 -22 h48 l10 22 Z" fill="url(#gtrvgf)"/>'
+            '<circle cx="92" cy="200" r="7" fill="#E4C77F"/><circle cx="168" cy="200" r="7" fill="#E4C77F"/>'
+            '<circle cx="290" cy="118" r="56" fill="none" stroke="#E4C77F" stroke-width="4"/>'
+            '<ellipse cx="290" cy="118" rx="22" ry="56" fill="none" stroke="#E4C77F" stroke-width="3"/>'
+            '<line x1="234" y1="118" x2="346" y2="118" stroke="#E4C77F" stroke-width="3"/>'
+            '<path d="M240 90 Q290 80 340 90 M240 146 Q290 156 340 146" fill="none" stroke="#E4C77F" stroke-width="2.5"/>')
+    return art.svg(p, body, "0 0 400 225", cls="")
+
+
 def describe(p, guides):
     """Kicker, footer note, art HTML and art ground ('ink' or 'cream') for a page."""
     path = p["path"]
@@ -93,12 +110,15 @@ def describe(p, guides):
             return NEWS[parts[1]], f'{g["minutes"]} min read · {human(g["date"])}', art.art_price(), "cream"
         if g and "price-history" in parts[1]:
             return "Guide · Price history", f'{g["minutes"]} min read · {human(g["date"])}', art.art_price(), "cream"
-        if g and ("bringing-gold-to" in parts[1] or ("customs" in parts[1] and "dubai" not in parts[1])):  # travel guides are not "Dubai gold" (A14, 18 Dec)
+        if g and (any(w in parts[1] for w in ("bringing-gold-to", "leaving-", "declare-gold", "travelling"))
+                  or ("customs" in parts[1] and "dubai" not in parts[1])):  # travel guides are not "Dubai gold" (A14, 18 and 19 Dec)
             kick = ("How-to guide" if g["cat"] == "howto" else "Guide") + " · Travel and customs"
-            return kick, f'{g["minutes"]} min read · {human(g["date"])}', art.art_guide(g["kind"]), "ink big"
+            return kick, f'{g["minutes"]} min read · {human(g["date"])}', travel_art(), "ink big"
         if g:
             kick = ("How-to guide" if g["cat"] == "howto" else "Guide") + " · " + GUIDE_KIND.get(g["kind"], "Gold")
             return kick, f'{g["minutes"]} min read · {human(g["date"])}', art.art_guide(g["kind"]), "ink big"
+    if parts[0] == "guides" and parts[-1] == "travelling-with-gold":
+        return "Guides · Travel and customs", "Allowances by country, sourced and dated", travel_art(), "ink big"
     if parts[0] == "guides":
         return "Guides", "Sourced, dated, no predictions", art.art_guide("tola"), "ink big"
     if parts[0] == "gold-price":
