@@ -1,1 +1,281 @@
-{}
+{
+ "id": "sample-76",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "viral",
+ "slot": 8,
+ "music": "cinematic",
+ "title": "Tut's mask or his coffin: which has more gold?",
+ "lesson": "Tutankhamun's famous mask holds 10.23 kg of solid gold, but he was buried inside three nested coffins, and the innermost one is solid gold weighing 110.4 kg, more than ten times the mask. When found, it was covered from the hands to the ankles in a thick black layer left by about two buckets of anointing liquid.",
+ "surprise": "The most famous gold object on Earth was the smaller treasure: the coffin underneath it holds over ten times more gold.",
+ "on_screen_hook": "Mask or coffin: which has more gold?",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "museum",
+   "camera": "punch",
+   "instant": true,
+   "prop": {
+    "type": "tutpair",
+    "pos": "wide",
+    "mask_cue": "mask,",
+    "coffin_cue": "coffin.",
+    "guess_cue": "Guess"
+   },
+   "title": "Mask or coffin: which has more gold?",
+   "highlight": [
+    "more",
+    "gold?"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Tutankhamun's",
+     "s": "impact"
+    },
+    {
+     "at": "mask,",
+     "s": "whoosh2"
+    },
+    {
+     "at": "coffin.",
+     "s": "impact"
+    },
+    {
+     "at": "Guess",
+     "s": "ding"
+    }
+   ],
+   "say": "Tutankhamun's gold mask, or his coffin. Which one holds more gold? Guess now."
+  },
+  {
+   "type": "tutcoffin",
+   "mode": "mask",
+   "title": "The mask",
+   "mask_cue": "mask,",
+   "ten_cue": "ten",
+   "solid_cue": "solid",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "mask,",
+     "s": "pop"
+    },
+    {
+     "at": "ten",
+     "s": "impact"
+    },
+    {
+     "at": "solid",
+     "s": "coin"
+    }
+   ],
+   "say": "You said the mask, right? It's just over ten kilos of solid gold."
+  },
+  {
+   "type": "tutcoffin",
+   "mode": "nest",
+   "title": "But he lay inside...",
+   "three_cue": "three",
+   "dolls_cue": "nested",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "But",
+     "s": "whoosh"
+    },
+    {
+     "at": "three",
+     "s": "impact"
+    },
+    {
+     "at": "nested",
+     "s": "whoosh2"
+    },
+    {
+     "at": "dolls.",
+     "s": "pop"
+    }
+   ],
+   "say": "But Tutankhamun lay inside three coffins, nested like dolls."
+  },
+  {
+   "type": "tutcoffin",
+   "mode": "gilded",
+   "title": "Coffins 1 and 2",
+   "wood_cue": "wood,",
+   "gold_cue": "gold.",
+   "third_cue": "third.",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "wood,",
+     "s": "pop"
+    },
+    {
+     "at": "gold.",
+     "s": "coin"
+    },
+    {
+     "at": "came",
+     "s": "riser"
+    },
+    {
+     "at": "third.",
+     "s": "impact"
+    }
+   ],
+   "say": "The first two are wood, covered in gold. Then came the third."
+  },
+  {
+   "type": "tutcoffin",
+   "mode": "scale",
+   "title": "Mask vs coffin 3",
+   "solid_cue": "Solid",
+   "kg_cue": "110",
+   "ten_cue": "ten",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "hold": 0.4,
+   "sfx": [
+    {
+     "at": "Solid",
+     "s": "impact"
+    },
+    {
+     "at": "110",
+     "s": "impact"
+    },
+    {
+     "at": "ten",
+     "s": "ding"
+    }
+   ],
+   "say": "Solid gold. 110 kilos. More than ten times the gold in the mask."
+  },
+  {
+   "type": "tutcoffin",
+   "mode": "pitch",
+   "title": "When it was found",
+   "black_cue": "black",
+   "hands_cue": "hands",
+   "ankles_cue": "ankles.",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "sfx": [
+    {
+     "at": "black",
+     "s": "impact"
+    },
+    {
+     "at": "hands",
+     "s": "pop"
+    },
+    {
+     "at": "ankles.",
+     "s": "whoosh"
+    }
+   ],
+   "say": "And when it was found, a thick black layer covered it from the hands to the ankles."
+  },
+  {
+   "type": "tutcoffin",
+   "mode": "pour",
+   "title": "Carter's notes",
+   "two_cue": "two",
+   "oil_cue": "anointing",
+   "pour_cue": "poured",
+   "burial_cue": "burial.",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "two",
+     "s": "pop"
+    },
+    {
+     "at": "anointing",
+     "s": "whoosh2"
+    },
+    {
+     "at": "poured",
+     "s": "whoosh"
+    },
+    {
+     "at": "burial.",
+     "s": "ding"
+    }
+   ],
+   "say": "About two buckets of anointing liquid, poured over the gold at his burial."
+  },
+  {
+   "type": "end",
+   "line": "Mask or coffin? Now you know.",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "smaller",
+     "s": "impact"
+    },
+    {
+     "at": "curious,",
+     "s": "ding"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "So the world's most famous gold face? The smaller treasure. I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Tutankhamun's mask or his coffin: which holds more gold?\nThe mask is just over 10 kilos of solid gold, hammered from two sheets. But the king lay inside three coffins, nested like dolls. Watch to the end for the third one.\nGuess before the reveal: how many kilos of gold are in the coffin?",
+ "hashtags": [
+  "#gold",
+  "#tutankhamun",
+  "#ancientegypt",
+  "#history"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-weight-units-around-the-world/?utm_source=instagram&utm_medium=social&utm_campaign=tally-tut-coffin",
+ "sources": [
+  "Egyptian Ministry of Tourism and Antiquities, Gilded coffin of King Tutankhamun: 'This innermost coffin is mummy shaped and made of solid gold that weighs 110.4 kg'; 'three anthropoid coffins nested within each other'; 'The outer coffin is made of gilded wood'. https://egymonuments.gov.eg/en/news/gilded-coffin-of-king-tutankhamun/",
+  "Artnet News, 16 Feb 2023: innermost coffin 'made almost entirely out of 110.4 kilos of solid gold'; mask 'Composed of 10.23 kilos of solid gold'; 'The outer two coffins are made of fully gilded wood'; sarcophagus 'housed three nesting coffins'; burial chamber unsealed 16 Feb 1923. https://news.artnet.com/art-world/king-tut-tomb-opening-100-years-artifacts-2256730",
+  "Smarthistory and Lumen Learning (SUNY), Tutankhamun's tomb (innermost coffin and death mask): mask 'two sheets of gold that were hammered together and weighs 22.5 pounds (10.23 kg)'; 'The inner coffin, however, was made of solid gold'; Carter's notes (via N. Reeves, The Complete Tutankhamun, 1990, pp. 108-109): 'a thick black pitch-like layer which extended from the hands down to the ankles', an anointing liquid 'poured over the coffin during the burial ceremony' 'in great quantity (some two buckets full)'. https://smarthistory.org/tutankhamuns-tomb-innermost-coffin-and-death-mask and https://courses.lumenlearning.com/suny-ncc-zeliart/chapter/new-kingdom-tutankhamuns-tomb-innermost-coffin-and-death-mask/",
+  "Egypt Museum, Innermost gold coffin of Tutankhamun: 'made entirely of gold and weighs approximately 110.4 kilograms (243 pounds)'. https://egypt-museum.com/innermost-coffin-of-tutankhamun/",
+  "Arithmetic: 110.4 / 10.23 = 10.8, so 'more than ten times'."
+ ],
+ "viral_script": "reels/viral/2026-12-19.json"
+}

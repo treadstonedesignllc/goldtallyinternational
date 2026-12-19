@@ -730,6 +730,53 @@ function palmeMarkup(n, opts) {
     '<path d="M-14 -150 Q6 -176 26 -150Z" fill="' + F + '" stroke="' + INK + '" stroke-width="4"/>';
   return defs + crystal + stem + leaves;
 }
+/* Generic Egyptian funerary mask and mummy-shaped coffin (76.json, Tutankhamun's mask vs his innermost coffin). Simplified shapes, not copies of the real objects.
+   tutMaskMarkup: base centre 0,0, top about -300, about 240 wide. tutCoffinMarkup: upright, foot 0,0, head top -560, about 190 wide.
+   Coffin opts: fill (a fill string, default gold), ink, chip (show bare wood under a chipped gold skin), lid (draw only the outline, no details). */
+function tutGrads(n) {
+  return '<defs><linearGradient id="tug' + n + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient>' +
+    '<linearGradient id="tuf' + n + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF6D6"/><stop offset=".6" stop-color="#F6D57A"/><stop offset="1" stop-color="#C99A3A"/></linearGradient>' +
+    '<linearGradient id="tuw' + n + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9A6A3C"/><stop offset="1" stop-color="#5A3A1E"/></linearGradient></defs>';
+}
+function tutCoffinPath() { return 'M0 -560 C58 -560 80 -522 82 -470 L94 -408 C104 -330 98 -200 86 -120 L72 -32 Q66 0 38 0 L-38 0 Q-66 0 -72 -32 L-86 -120 C-98 -200 -104 -330 -94 -408 L-82 -470 C-80 -522 -58 -560 0 -560Z'; }
+function tutMaskMarkup(n) {
+  const G = 'url(#tug' + n + ')', F = 'url(#tuf' + n + ')', INK = '#7A5210', LAP = '#24408E';
+  let stripes = '';
+  for (let k = 0; k < 7; k++) { const y = -150 + k * 16; stripes += '<path d="M' + (-118 + k * .6) + ' ' + y + ' L-66 ' + (y + 2) + ' M66 ' + (y + 2) + ' L' + (118 - k * .6) + ' ' + y + '" stroke="' + LAP + '" stroke-width="8"/>'; }
+  for (let k = 0; k < 5; k++) { const r = 70 + k * 9; stripes += '<path d="M' + (-r) + ' -205 Q0 ' + (-300 - k * 3) + ' ' + r + ' -205" stroke="' + LAP + '" stroke-width="7" fill="none" opacity=".9"/>'; }
+  return tutGrads(n) +
+    '<path d="M0 -300 C74 -300 104 -258 108 -200 L124 -40 L66 -40 L62 -150 L-62 -150 L-66 -40 L-124 -40 L-108 -200 C-104 -258 -74 -300 0 -300Z" fill="' + G + '" stroke="' + INK + '" stroke-width="5" stroke-linejoin="round"/>' + stripes +
+    '<path d="M-124 -40 Q0 40 124 -40 L124 0 L-124 0Z" fill="' + G + '" stroke="' + INK + '" stroke-width="5"/>' +
+    [0, 1, 2, 3].map(k => '<path d="M' + (-110 + k * 4) + ' ' + (-60 + k * 13) + ' Q0 ' + (10 + k * 13) + ' ' + (110 - k * 4) + ' ' + (-60 + k * 13) + '" stroke="' + ['#F0C75A', LAP, '#D9603A', '#3FA9A0'][k] + '" stroke-width="11" fill="none"/>').join('') +
+    '<ellipse cx="0" cy="-188" rx="56" ry="68" fill="' + F + '" stroke="' + INK + '" stroke-width="5"/>' +
+    '<rect x="-12" y="-128" width="24" height="56" rx="10" fill="' + LAP + '" stroke="' + INK + '" stroke-width="4"/><path d="M-12 -112 L12 -112 M-12 -98 L12 -98 M-12 -84 L12 -84" stroke="#F0C75A" stroke-width="4"/>' +
+    '<path d="M-44 -214 Q-26 -226 -8 -214 M8 -214 Q26 -226 44 -214" stroke="' + LAP + '" stroke-width="7" fill="none" stroke-linecap="round"/>' +
+    '<path d="M-44 -196 Q-26 -210 -8 -196 Q-26 -186 -44 -196Z M8 -196 Q26 -210 44 -196 Q26 -186 8 -196Z" fill="#FFFFFF" stroke="#1B120C" stroke-width="4"/><circle cx="-26" cy="-197" r="6" fill="#1B120C"/><circle cx="26" cy="-197" r="6" fill="#1B120C"/>' +
+    '<path d="M-8 -196 L-14 -192 M44 -196 L58 -190 M-44 -196 L-58 -190" stroke="#1B120C" stroke-width="4" stroke-linecap="round"/>' +
+    '<path d="M0 -190 L-7 -158 L7 -158" stroke="' + INK + '" stroke-width="4" fill="none"/><path d="M-16 -142 Q0 -134 16 -142" stroke="#B0582A" stroke-width="5" fill="none" stroke-linecap="round"/>' +
+    '<path d="M0 -296 L-8 -262 L0 -250 L8 -262Z" fill="' + LAP + '" stroke="' + INK + '" stroke-width="3"/><path d="M-60 -270 Q-40 -290 -10 -292" stroke="#FFF6D2" stroke-width="7" fill="none" opacity=".7" stroke-linecap="round"/>';
+}
+function tutCoffinMarkup(n, opts) {
+  opts = opts || {};
+  const G = opts.fill || 'url(#tug' + n + ')', INK = opts.ink || '#7A5210', LAP = '#24408E', F = opts.face || 'url(#tuf' + n + ')';
+  const out = '<path d="' + tutCoffinPath() + '" fill="' + G + '" stroke="' + INK + '" stroke-width="6" stroke-linejoin="round"/>';
+  if (opts.lid) return tutGrads(n) + out;
+  let feathers = '';
+  for (let r = 0; r < 9; r++) { const y = -268 + r * 26, hw = 84 - r * 2; for (let c = -3; c <= 3; c++) { const x = c * hw / 3.4; feathers += '<path d="M' + (x - 11).toFixed(1) + ' ' + y + ' Q' + x.toFixed(1) + ' ' + (y + 22) + ' ' + (x + 11).toFixed(1) + ' ' + y + '" stroke="' + (r % 2 ? LAP : INK) + '" stroke-width="4" fill="none" opacity=".75"/>'; } }
+  let nem = '';
+  for (let k = 0; k < 6; k++) { const y = -456 + k * 12; nem += '<path d="M-90 ' + y + ' L-56 ' + (y + 2) + ' M56 ' + (y + 2) + ' L90 ' + y + '" stroke="' + LAP + '" stroke-width="6"/>'; }
+  const chip = opts.chip ? '<path d="M44 -150 L80 -160 L84 -112 L60 -96 L40 -118Z" fill="url(#tuw' + n + ')" stroke="#3A2410" stroke-width="4"/><path d="M50 -140 L74 -146 M48 -124 L70 -128 M58 -108 L76 -114" stroke="#3A2410" stroke-width="3" opacity=".7"/><path d="M44 -150 L80 -160" stroke="#FFF0B8" stroke-width="4"/>' : '';
+  return tutGrads(n) + out + feathers + nem +
+    '<ellipse cx="0" cy="-476" rx="44" ry="54" fill="' + F + '" stroke="' + INK + '" stroke-width="5"/>' +
+    '<path d="M-34 -490 Q-20 -500 -6 -490 Q-20 -482 -34 -490Z M6 -490 Q20 -500 34 -490 Q20 -482 6 -490Z" fill="#FFFFFF" stroke="#1B120C" stroke-width="3"/><circle cx="-20" cy="-490" r="5" fill="#1B120C"/><circle cx="20" cy="-490" r="5" fill="#1B120C"/>' +
+    '<path d="M-36 -504 Q-20 -514 -4 -504 M4 -504 Q20 -514 36 -504" stroke="' + LAP + '" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M-12 -448 Q0 -442 12 -448" stroke="#B0582A" stroke-width="4" fill="none" stroke-linecap="round"/>' +
+    '<rect x="-9" y="-428" width="18" height="40" rx="8" fill="' + LAP + '" stroke="' + INK + '" stroke-width="3"/>' +
+    [0, 1, 2].map(k => '<path d="M' + (-90 + k * 3) + ' ' + (-396 + k * 13) + ' Q0 ' + (-326 + k * 13) + ' ' + (90 - k * 3) + ' ' + (-396 + k * 13) + '" stroke="' + ['#F0C75A', LAP, '#3FA9A0'][k] + '" stroke-width="11" fill="none"/>').join('') +
+    '<path d="M-74 -318 L52 -290 M74 -318 L-52 -290" stroke="' + INK + '" stroke-width="20" stroke-linecap="round"/><path d="M-74 -318 L52 -290 M74 -318 L-52 -290" stroke="' + G + '" stroke-width="13" stroke-linecap="round"/>' +
+    '<circle cx="-46" cy="-300" r="13" fill="' + F + '" stroke="' + INK + '" stroke-width="4"/><circle cx="46" cy="-300" r="13" fill="' + F + '" stroke="' + INK + '" stroke-width="4"/>' +
+    '<path d="M-46 -300 L-46 -360 Q-46 -384 -24 -380" stroke="' + LAP + '" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M46 -300 L46 -364 M46 -364 L62 -332 M46 -364 L54 -326 M46 -364 L38 -330" stroke="' + LAP + '" stroke-width="7" fill="none" stroke-linecap="round"/>' +
+    '<path d="M-60 -60 L60 -60" stroke="' + INK + '" stroke-width="5"/><path d="M-30 -520 Q-10 -552 30 -540" stroke="#FFF6D2" stroke-width="6" fill="none" opacity=".7" stroke-linecap="round"/>' + chip;
+}
 function prop(type, label) {
   const lab = label ? `<text x="200" y="380" text-anchor="middle" font-family="Inter" font-weight="800" font-size="40" fill="#F7F1E3">${label}</text>` : "";
   const P = {
@@ -836,6 +883,15 @@ function prop(type, label) {
       `<rect x="160" y="178" width="170" height="44" rx="10" fill="#FFFFFF" stroke="#8A94A3" stroke-width="6"/><ellipse cx="236" cy="200" rx="70" ry="40" fill="url(#ptkg)"/><rect x="222" y="181" width="14" height="38" rx="3" fill="#C8203A"/><rect x="286" y="181" width="14" height="38" rx="3" fill="#C8203A"/>` +
       `<text x="229" y="170" text-anchor="middle" font-family="Inter" font-weight="900" font-size="26" fill="#5A606C">T</text><text x="293" y="170" text-anchor="middle" font-family="Inter" font-weight="900" font-size="26" fill="#5A606C">C</text></g>` +
       `<path d="M330 70 l7 -20 l7 20 l20 7 l-20 7 l-7 20 l-7 -20 l-20 -7Z" fill="#FFF6D2"/><path d="M66 300 l5 -14 l5 14 l14 5 l-14 5 l-5 14 l-5 -14 l-14 -5Z" fill="#FFF6D2"/>`,
+    tutpair: `<defs><radialGradient id="ptug" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".8"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
+      `<path d="M8 0 L-30 400 L140 400Z" fill="#FFF6D0" opacity=".07"/><path d="M392 0 L260 400 L430 400Z" fill="#FFF6D0" opacity=".07"/>` +
+      `<ellipse class="tuglowL" cx="72" cy="235" rx="70" ry="90" fill="url(#ptug)" opacity=".35"/><ellipse class="tuglowR" cx="344" cy="190" rx="70" ry="140" fill="url(#ptug)" opacity=".35"/>` +
+      `<g><rect x="6" y="292" width="104" height="72" rx="4" fill="#2A2E3E" stroke="#5A6078" stroke-width="3"/><rect x="0" y="286" width="116" height="12" rx="3" fill="#454B62"/></g>` +
+      `<g><rect x="292" y="292" width="104" height="72" rx="4" fill="#2A2E3E" stroke="#5A6078" stroke-width="3"/><rect x="286" y="286" width="116" height="12" rx="3" fill="#454B62"/></g>` +
+      `<g class="tumask"><g transform="translate(72 287) scale(.42)">${tutMaskMarkup("pa")}</g></g>` +
+      `<g class="tucof"><g transform="translate(344 287) scale(.37)">${tutCoffinMarkup("pb", {})}</g></g>` +
+      `<g class="tutagL" opacity="0"><rect x="24" y="150" width="96" height="26" rx="13" fill="#1F3A68" stroke="#F0C75A" stroke-width="2.5"/><text x="72" y="169" text-anchor="middle" font-family="Inter" font-weight="900" font-size="17" fill="#FFE7A0">MASK</text></g>` +
+      `<g class="tutagR" opacity="0"><rect x="276" y="50" width="108" height="26" rx="13" fill="#1F3A68" stroke="#F0C75A" stroke-width="2.5"/><text x="330" y="69" text-anchor="middle" font-family="Inter" font-weight="900" font-size="17" fill="#FFE7A0">COFFIN</text></g>`,
     bar: `<path d="M70 250 L120 120 L300 120 L350 250Z" fill="#E3B54A" stroke="#A8761C" stroke-width="6"/><path d="M120 120 L300 120 L280 150 L140 150Z" fill="#FFF0B8" opacity=".6"/><text x="210" y="215" text-anchor="middle" font-family="Inter" font-weight="800" font-size="34" fill="#7A5514">999.9</text>`
   };
   const own = type === "phone" || (type === "magnifier" && String(label || "").trim().length <= 8);
