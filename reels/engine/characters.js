@@ -670,6 +670,34 @@ function taraSvg(id) {
     // shine
     '<path d="M176 114 Q170 128 174 144" stroke="#FFFBE6" stroke-width="6" fill="none" stroke-linecap="round" opacity=".65"/><path d="M160 196 Q158 226 166 246" stroke="#FFFBE6" stroke-width="6" fill="none" stroke-linecap="round" opacity=".5"/>';
 }
+/* A generic gold basketball trophy (74.json): a ball resting on a rim and net, a short stem and two stacked discs. Not the real design, no league marks.
+   Base centre at 0,0, top of the ball near -500. metal: "gold" (gold over silver, the ball seams and net lines left silver) | "silver". */
+function hoopTrophyMarkup(n, metal) {
+  const gold = metal !== "silver";
+  const F = gold ? "url(#htg" + n + ")" : "url(#hts" + n + ")", INK = gold ? "#7A5210" : "#5E6672", LINE = gold ? "#E4E8EE" : "#9AA3AE", BALL = gold ? "url(#htb" + n + ")" : "url(#htbs" + n + ")";
+  const defs = '<defs><linearGradient id="htg' + n + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient>' +
+    '<linearGradient id="hts' + n + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".5" stop-color="#C9D0DA"/><stop offset="1" stop-color="#7E8794"/></linearGradient>' +
+    '<radialGradient id="htb' + n + '" cx=".36" cy=".32" r=".75"><stop offset="0" stop-color="#FFF6D2"/><stop offset=".45" stop-color="#F0C75A"/><stop offset="1" stop-color="#9A6A1A"/></radialGradient>' +
+    '<radialGradient id="htbs' + n + '" cx=".36" cy=".32" r=".75"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".5" stop-color="#C9D0DA"/><stop offset="1" stop-color="#6E7784"/></radialGradient></defs>';
+  // net: a tapering cone of diamond mesh under the rim
+  let mesh = '';
+  for (let k = -4; k <= 4; k++) { const x0 = k * 26, x1 = k * 10; mesh += '<path d="M' + x0 + ' -318 L' + (x1 + 12) + ' -206 M' + x0 + ' -318 L' + (x1 - 12) + ' -206" stroke="' + LINE + '" stroke-width="4" opacity=".9"/>'; }
+  return defs +
+    // two stacked discs
+    '<path d="M-150 -30 L-150 0 A150 22 0 0 0 150 0 L150 -30Z" fill="' + F + '" stroke="' + INK + '" stroke-width="5"/><ellipse cx="0" cy="-30" rx="150" ry="22" fill="' + F + '" stroke="' + INK + '" stroke-width="5"/>' +
+    '<path d="M-118 -72 L-118 -40 A118 18 0 0 0 118 -40 L118 -72Z" fill="' + F + '" stroke="' + INK + '" stroke-width="5"/><ellipse cx="0" cy="-72" rx="118" ry="18" fill="' + F + '" stroke="' + INK + '" stroke-width="5"/>' +
+    // stem
+    '<path d="M-40 -76 L-22 -200 L22 -200 L40 -76Z" fill="' + F + '" stroke="' + INK + '" stroke-width="5" stroke-linejoin="round"/><path d="M-26 -90 L-14 -190" stroke="#FFFBE6" stroke-width="6" opacity=".5" stroke-linecap="round"/>' +
+    // net body and mesh
+    '<path d="M-112 -322 L-44 -204 L44 -204 L112 -322Z" fill="' + F + '" stroke="' + INK + '" stroke-width="5" stroke-linejoin="round"/>' + mesh +
+    '<path d="M-86 -280 L86 -280 M-64 -242 L64 -242" stroke="' + LINE + '" stroke-width="4"/>' +
+    // ball resting in the rim
+    '<circle cx="14" cy="-404" r="92" fill="' + BALL + '" stroke="' + INK + '" stroke-width="5"/>' +
+    '<path d="M14 -496 Q-26 -404 14 -312 M-78 -404 L106 -404 M-48 -474 Q2 -404 -48 -334 M76 -474 Q26 -404 76 -334" stroke="' + LINE + '" stroke-width="6" fill="none" stroke-linecap="round"/>' +
+    '<ellipse cx="-24" cy="-452" rx="24" ry="13" fill="#FFFFFF" opacity=".55" transform="rotate(-30 -24 -452)"/>' +
+    // rim in front of the ball
+    '<ellipse cx="0" cy="-322" rx="116" ry="22" fill="none" stroke="' + INK + '" stroke-width="16"/><ellipse cx="0" cy="-322" rx="116" ry="22" fill="none" stroke="' + F + '" stroke-width="10"/>';
+}
 function prop(type, label) {
   const lab = label ? `<text x="200" y="380" text-anchor="middle" font-family="Inter" font-weight="800" font-size="40" fill="#F7F1E3">${label}</text>` : "";
   const P = {
@@ -736,6 +764,7 @@ function prop(type, label) {
     torch: `<defs><linearGradient id="ptg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><linearGradient id="ptgr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2F7A68"/><stop offset=".45" stop-color="#6CC2A6"/><stop offset="1" stop-color="#245E50"/></linearGradient><radialGradient id="ptgl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".7"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs><circle cx="200" cy="120" r="150" fill="url(#ptgl)"/>` +
       `<path d="M182 250 L218 250 L212 380 L188 380Z" fill="url(#ptgr)" stroke="#1C4A3E" stroke-width="4"/><path d="M120 214 Q200 244 280 214 L262 262 Q200 280 138 262Z" fill="url(#ptgr)" stroke="#1C4A3E" stroke-width="4"/><rect x="112" y="190" width="176" height="18" rx="7" fill="url(#ptgr)" stroke="#1C4A3E" stroke-width="4"/>` +
       `<path d="M200 10 C222 46 268 72 265 126 C263 158 242 180 200 186 C158 180 137 158 135 126 C132 72 178 46 200 10Z" fill="url(#ptg)" stroke="#8A5E12" stroke-width="5"/><path d="M200 34 C214 70 242 90 238 126 C236 148 222 160 200 164 C184 158 172 144 174 122 C178 86 192 62 200 34Z" fill="#FFF6D2" opacity=".5"/>`,
+    hooptrophy: `<defs><radialGradient id="phtg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".75"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs><ellipse class="htglow" cx="200" cy="230" rx="190" ry="200" fill="url(#phtg)" opacity=".5"/><g transform="translate(200 392) scale(.7)">${hoopTrophyMarkup("p", "gold")}</g><g class="httag" opacity="0"><rect x="236" y="36" width="150" height="74" rx="18" fill="#E5534B" stroke="#7A1E18" stroke-width="5"/><text x="311" y="88" text-anchor="middle" font-family="Inter" font-weight="900" font-size="46" fill="#FFFFFF">NEW</text></g>`,
     trophy: `<defs><linearGradient id="ptp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><linearGradient id="ptpm" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0E5A3A"/><stop offset=".4" stop-color="#2FA36A"/><stop offset="1" stop-color="#0C4A30"/></linearGradient><radialGradient id="ptpg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".7"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs><circle cx="200" cy="170" r="170" fill="url(#ptpg)"/>` +
       `<path d="M130 380 L270 380 L262 356 L138 356Z" fill="url(#ptp)" stroke="#8A5E12" stroke-width="4"/><rect x="140" y="336" width="120" height="20" rx="4" fill="url(#ptpm)" stroke="#0A3A26" stroke-width="3"/><path d="M142 336 L258 336 L250 322 L150 322Z" fill="url(#ptp)" stroke="#8A5E12" stroke-width="3"/><rect x="150" y="304" width="100" height="18" rx="4" fill="url(#ptpm)" stroke="#0A3A26" stroke-width="3"/><path d="M152 304 L248 304 L234 290 L166 290Z" fill="url(#ptp)" stroke="#8A5E12" stroke-width="4"/>` +
       `<path d="M168 290 C148 248 226 232 214 196 C206 172 156 172 146 142 L168 140 C174 160 214 166 228 192 C244 226 180 250 194 290Z" fill="url(#ptp)" stroke="#8A5E12" stroke-width="4"/><path d="M232 290 C252 248 174 232 186 196 C194 172 244 172 254 142 L232 140 C226 160 186 166 172 192 C156 226 220 250 206 290Z" fill="url(#ptp)" stroke="#8A5E12" stroke-width="4"/><circle cx="200" cy="96" r="54" fill="url(#ptp)" stroke="#8A5E12" stroke-width="4"/><path d="M164 76 Q186 82 180 98 Q172 114 192 122 M214 58 Q232 72 226 90 Q222 104 240 110" stroke="#8A5E12" stroke-width="4" fill="none" opacity=".55"/><ellipse cx="182" cy="72" rx="14" ry="8" fill="#FFFFFF" opacity=".6" transform="rotate(-30 182 72)"/>`,
