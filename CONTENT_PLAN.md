@@ -27,6 +27,8 @@ Ordered by worldwide search demand, how well we can answer with our tools and so
   Skipped (A31 2026-12-09, cannibalisation): /guides/gold-plated-vs-gold-filled-vs-vermeil/ is live and already names GP, GEP, HGE, RGP and 1/20 GF. The 'GP stamp' query goes there; that page (466 words) gets a marks table instead (task to A06).
 - [x] zakat-on-silver | "zakat on silver" | 595 g nisab, 2.5%, worked example | tools: Zakat on Gold
   Timing (A20 2026-12-09): Ramadan 1448 starts about 8 February 2027 (confirm); publish in December so it is indexed before zakat searches peak.
+- [x] zakat-deduction-from-bank-accounts-in-pakistan | "zakat nisab pakistan 2027" | official bank deduction nisab (1447 Rs 503,529, 1446 Rs 179,689), accounts deducted, 2.5% on whole balance, CZ-50, bank vs gold nisab | tools: Zakat on Gold, PKR page
+  Written (A03 2026-12-20, task 202612151041 from A21). Update with the 1448 notification (early Feb 2027).
 - [x] scrap-gold-explained | "scrap gold price" | what counts as scrap, refiner deductions, mixed karats | tools: Gold Value Calculator
   Scope (A20 2026-12-09): what a scrap buyer pays and why; the per gram price by karat stays on the karat price pages (link them).
   Priority (A20 2026-12-10): selling rises when prices are at records (AP, 30 Jan 2026: "Consumers are going to local merchants to cash in golden jewelry"); open with the Gold Value Calculator and a mixed-karat worked example (A21 sweep, 9 Dec).

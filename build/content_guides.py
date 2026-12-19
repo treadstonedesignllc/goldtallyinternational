@@ -1411,13 +1411,20 @@ _COUNTRY_TOKENS = {
 }
 
 
+# Guides kept off a frozen pillar page until its freeze ends (board freezes): slug -> first build date with the chip.
+_CLUSTER_HOLD = {"zakat-deduction-from-bank-accounts-in-pakistan": "2026-12-26"}  # /gold-price/pkr/ frozen to 25 Dec (A03, 20 Dec)
+
+
 def country_guides(code):
     from registry import CURRENCIES
     country = next((c for k, _, c in CURRENCIES if k == code), "")
     toks = set(_COUNTRY_TOKENS.get(code, [])) | {_re_t.sub(r"[^a-z]+", "-", country.lower()).strip("-")}
     toks.discard("")
     rx = _re_t.compile(r"(?:^|-)(?:" + "|".join(_re_t.escape(t) for t in sorted(toks)) + r")(?:-|$)")
-    items = [x for x in _AZ if rx.search(x["slug"]) and not _re_t.match(r"gold-(?:rate|price)-in-", x["slug"])]
+    import datetime as _dt
+    _today = _dt.datetime.utcnow().strftime("%Y-%m-%d")
+    items = [x for x in _AZ if rx.search(x["slug"]) and not _re_t.match(r"gold-(?:rate|price)-in-", x["slug"])
+             and _today >= _CLUSTER_HOLD.get(x["slug"], "")]
     if not items:
         return ""
     chips = "".join(f'<a class="chip" href="/guides/{x["slug"]}/">{x["title"]}</a>' for x in items)
