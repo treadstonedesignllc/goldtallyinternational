@@ -75,7 +75,8 @@ guide("gold-premium-over-spot", "Gold Premium Over Spot: How to Calculate and Co
             ("How do I calculate the premium on a 22K coin?", "Use the pure gold content, for example 31.104 g for a 1 oz Krugerrand, not its total weight. Divide the price by the spot value of that gold, subtract 1 and multiply by 100. A price of 1.04 times the gold value is a 4% premium.")],
       tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/gold-price/24k/", "24K gold price today"), ("/tools/gold-unit-converter/", "Unit Converter")],
       keyfigs=[("Formula", "(Price ÷ gold value − 1) × 100"), ("Smaller items", "Higher premium"), ("Also check", "Buy back price")],
-      sources=[("Council Directive 2006/112/EC, Article 344: definition of investment gold (legislation.gov.uk)", "https://www.legislation.gov.uk/eudr/2006/112/article/344"),
+      sources=[("Karnataka Commercial Taxes Department: Updated schedule of CGST rates on goods as on 31 March 2021, under Notification 1/2017-Central Tax (Rate) (Schedule V, 1.5% central GST: headings 7108 and 7113)", "https://gst.kar.nic.in/Documents/General/GSTratescheduleforgoodsason31032021.pdf"),
+               ("Council Directive 2006/112/EC, Article 344: definition of investment gold (legislation.gov.uk)", "https://www.legislation.gov.uk/eudr/2006/112/article/344"),
                ("HMRC: Investment gold coins (VAT Notice 701/21A)", "https://www.gov.uk/guidance/investment-gold-coins-and-vat-notice-70121a")],
       corrections=[("2026-12-16", "The 22K coin answer and the formula summary said only to divide the price by the gold value, which gives a ratio, not a premium; both now subtract 1 and multiply by 100, as the formula section does.")],
       updated="2026-12-16", date="2026-12-06", cat="howto")

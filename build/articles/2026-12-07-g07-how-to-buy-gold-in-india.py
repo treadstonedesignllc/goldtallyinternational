@@ -64,7 +64,8 @@ guide("how-to-buy-gold-in-india", "How to buy gold in India: hallmark, GST and b
       tools=[("/gold-price/inr/", "Gold price in India"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator"), ("/tools/dubai-vs-home-gold-price/", "Dubai vs Home")],
       keyfigs=[("GST on gold", "3%"), ("Import duty from 13 May 2026", "15%"), ("HUID", "6 characters")],
       howto=_in_steps, date="2026-12-07", updated="2026-12-15", cat="howto",
-      sources=[("Khaleej Times: India hikes gold import duty to 15% (13 May 2026)", "https://www.khaleejtimes.com/business/markets/indian-gold-silver-futures-jump-import-tariffs-raised"),
+      sources=[("Karnataka Commercial Taxes Department: Updated schedule of CGST rates on goods as on 31 March 2021, under Notification 1/2017-Central Tax (Rate) (Schedule V, 1.5% central GST: headings 7108 and 7113)", "https://gst.kar.nic.in/Documents/General/GSTratescheduleforgoodsason31032021.pdf"),
+               ("Khaleej Times: India hikes gold import duty to 15% (13 May 2026)", "https://www.khaleejtimes.com/business/markets/indian-gold-silver-futures-jump-import-tariffs-raised"),
                ("Business Today: India hikes gold, silver import duty to 15% (13 May 2026)", "https://www.businesstoday.in/latest/economy/story/india-hikes-gold-silver-import-duty-to-15-to-curb-imports-but-industry-warns-grey-marketers-may-531170-2026-05-13"),
                ("A2Z Taxcorp: Budget 2026-27 keeps customs duty unchanged for gold (5% BCD plus 1% AIDC, 2 February 2026)", "https://a2ztaxcorp.net/budget-2026-27-keeps-customs-duty-unchanged-for-gold-and-silver-bullions/"),
                ("Income Tax Department: Mode of receipts and payments (section 269ST, penalty under section 271DA)", "https://www.incometaxindia.gov.in/w/mode-of-receipts-and-payments")])

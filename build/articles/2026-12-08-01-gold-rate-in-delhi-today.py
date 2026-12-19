@@ -12,6 +12,31 @@ def _dl_inr(n):
     return ",".join(parts) + "," + tail
 
 
+
+def _dl_ibja():
+    """Latest IBJA national benchmark from src/static/data/local-rates.json via national_rate("inr"), as on the Kolkata page (A11, A33 task 19 Dec).
+    Empty when no dated 22K and 24K rate is held. Excludes GST and making charges."""
+    from content_prices import national_rate
+    e, when = national_rate("inr")
+    g = (e or {}).get("gold", {})
+    if not e or "22" not in g or "24" not in g:
+        return ""
+    src = e.get("source_url", "")
+    cite = f' (<a href="{src}" rel="noopener" target="_blank">source</a>)' if src else ""
+    return (f'<p><strong>Latest national benchmark: the India Bullion and Jewellers Association (IBJA) rate on {when} was ₹{_dl_inr(g["24"])} per gram for 24K (999), '
+            f'₹{_dl_inr(g["24"] * 10)} per 10 grams, and ₹{_dl_inr(g["22"])} per gram for 22K (916), ₹{_dl_inr(g["22"] * 10)} per 10 grams</strong>{cite}. '
+            'These rates exclude 3% GST and making charges. Delhi jewellers set their own board rates from the national market, so a shop quote can sit above or below IBJA.</p>')
+
+
+def _dl_faq_rate():
+    from content_prices import national_rate
+    e, when = national_rate("inr")
+    g = (e or {}).get("gold", {})
+    base = ""
+    if e and "22" in g and "24" in g:
+        base = f"The IBJA national benchmark on {when} was ₹{_dl_inr(g['24'])} per gram for 24K and ₹{_dl_inr(g['22'])} per gram for 22K, before GST and making charges. "
+    return base + "Delhi's most quoted local figure is the All India Sarafa Association rate for 99.9% gold, reported by PTI; the latest in our dated record is ₹1,34,300 per 10 g on 7 December 2026, with all taxes included. Check the live card on this page for a current figure."
+
 _dl_sarafa = [("2 December 2026", 126700, None, 163500), ("3 December 2026", 128300, 1600, 166500), ("4 December 2026", 125500, -2800, 166500),
               ("5 December 2026", 131000, 5500, 166500), ("7 December 2026", 134300, 3300, 164300)]
 _dl_rows = [[d, f"₹{_dl_inr(p)}", ("previous close" if c is None else f"{'+' if c > 0 else '−'}₹{_dl_inr(abs(c))}"), f"₹{_dl_inr(p / 10)}", f"₹{_dl_inr(s)}"] for d, p, c, s in _dl_sarafa]
@@ -25,8 +50,8 @@ for _w in (5, 10, 20):
 
 guide("gold-rate-in-delhi-today", "Gold rate in Delhi today: Sarafa rates, GST and HUID", "Gold rate in Delhi",
       "Gold rate in Delhi today: recent All India Sarafa Association rates per 10 g, how Delhi compares with the IBJA benchmark, GST, making charges and HUID checks.",
-      "bill", 8, live("INR", "Delhi") + featured("gold-rate-in-delhi-today") + f'''
-<p><strong>The gold rate in Delhi is most often quoted from the All India Sarafa Association, whose rate for 99.9% gold is reported each trading day by the Press Trust of India. On 7 December 2026 that rate rose ₹3,300 to ₹1,34,300 per 10 grams, which is ₹13,430 per gram, with all taxes included.</strong> A jewellery bill in Delhi then adds a making charge, so check the shop's own board rate, its making charge and the HUID on every piece before you pay.</p>
+      "bill", 8, live("INR", "Delhi") + _dl_ibja() + featured("gold-rate-in-delhi-today") + f'''
+<p>The local gold rate in Delhi is most often quoted from the All India Sarafa Association, whose rate for 99.9% gold is reported each trading day by the Press Trust of India. The latest in our dated record is 7 December 2026, when that rate rose ₹3,300 to ₹1,34,300 per 10 grams, which is ₹13,430 per gram, with all taxes included. A jewellery bill in Delhi then adds a making charge, so check the shop's own board rate, its making charge and the HUID on every piece before you pay.</p>
 
 <h2>Recent gold rates in Delhi</h2>
 <p>The table records the Delhi rates for 99.9% gold that PTI reported between 2 and 7 December 2026, as published by the Free Press Journal and Asianet Newsable. PTI credited the 7 December figure to the All India Sarafa Association and the 3 and 4 December figures to local traders. The per gram column is worked out from the per 10 g figure. Silver is per kilogram; the <a href="/silver-price/inr/">silver rate today in India</a> gives the world price in rupees per gram, 10 grams and kilo, before duty and GST.</p>
@@ -67,14 +92,17 @@ guide("gold-rate-in-delhi-today", "Gold rate in Delhi today: Sarafa rates, GST a
 <li><strong>Buy back.</strong> Ask what the shop deducts when it buys back or exchanges its own jewellery. Our guide to <a href="/guides/how-to-get-the-best-price-selling-gold-jewellery/">getting the best price for gold jewellery</a> shows how to compare offers.</li>
 </ul>
 <p>Our guide on <a href="/guides/how-to-buy-gold-in-india/">how to buy gold in India</a> covers these checks in full. Duty and tax rates change with budgets and notifications, so confirm the current rates with the Central Board of Indirect Taxes and Customs before a large purchase.</p>''',
-      faqs=[("What is the gold rate in Delhi today?", "The most quoted Delhi figure is the All India Sarafa Association rate for 99.9% gold, reported by PTI each trading day. On 7 December 2026 it was ₹1,34,300 per 10 g, with all taxes included. Check the latest report or the live card on this page."),
+      faqs=[("What is the gold rate in Delhi today?", _dl_faq_rate()),
             ("Why is the Delhi gold rate different from Mumbai?", "The Delhi figure includes all taxes and is reported at a different time from IBJA's Mumbai benchmark, which excludes GST. Local demand, levies and jewellers' associations also cause differences between cities."),
-            ("How much GST is charged on gold jewellery in Delhi?", "GST on gold jewellery is 3%, charged on the total value including the making charge, according to the GST Council's guidance. The rate is the same across India."),
+            ("How much GST is charged on gold jewellery in Delhi?", "GST on gold jewellery is 3%, charged on the total value including the making charge, according to the GST Council's guidance: 1.5% central GST under Schedule V of Notification 1/2017-Central Tax (Rate) plus 1.5% state GST. The rate is the same across India."),
             ("What is the import duty on gold in India?", "PTI, Khaleej Times and Business Today reported that the duty was raised from 6% to 15% (10% basic customs duty plus 5% AIDC) with effect from 13 May 2026. Confirm the current rate with CBIC, as duties can change."),
             ("Is Dariba Kalan still a gold market?", "Dariba Kalan in Chandni Chowk is Delhi's historic jewellery street, but Wikipedia notes that most of its shops now sell costume jewellery. Check for a BIS hallmark and HUID wherever you buy.")],
       tools=[("/gold-price/inr/", "Gold price in India"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator"), ("/tools/gold-unit-converter/", "Gold Unit Converter")],
       keyfigs=[("99.9%, 7 Dec 2026", "₹1,34,300 per 10 g"), ("GST on gold", "3%"), ("Import duty from May 2026", "15%")],
-      date="2026-12-08", updated="2026-12-13",
-      sources=[("IBJA: Bullion Daily Report, 11 December 2026 (AM and PM rates, excluding GST)", "https://www.ibja.co/Upload/IBJA_Bullion%20Daily%20Report%20-%2011-12-2026.pdf"),
+      date="2026-12-08", updated="2026-12-19",
+      corrections=[("2026-12-19", "The page opened with the 7 December 2026 Delhi sarafa rate as if it were today's rate. It now opens with the latest dated IBJA national benchmark, and keeps the 2 to 7 December Delhi rates as a dated record.")],
+      sources=[("IBJA: daily benchmark rates (excluding GST)", "https://www.ibjarates.com/"),
+               ("Karnataka Commercial Taxes Department: Updated schedule of CGST rates on goods as on 31 March 2021, under Notification 1/2017-Central Tax (Rate) (Schedule V, 1.5%: headings 7108 and 7113)", "https://gst.kar.nic.in/Documents/General/GSTratescheduleforgoodsason31032021.pdf"),
+               ("IBJA: Bullion Daily Report, 11 December 2026 (AM and PM rates, excluding GST)", "https://www.ibja.co/Upload/IBJA_Bullion%20Daily%20Report%20-%2011-12-2026.pdf"),
                ("Khaleej Times: India hikes gold import duty to 15% (13 May 2026)", "https://www.khaleejtimes.com/business/markets/indian-gold-silver-futures-jump-import-tariffs-raised"),
                ("Business Today: India hikes gold, silver import duty to 15% (13 May 2026)", "https://www.businesstoday.in/latest/economy/story/india-hikes-gold-silver-import-duty-to-15-to-curb-imports-but-industry-warns-grey-marketers-may-531170-2026-05-13")])

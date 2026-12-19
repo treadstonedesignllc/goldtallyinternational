@@ -41,7 +41,7 @@ else:
 guide("gold-price-history-explained", "Gold Price History: Key Prices From 1971 to 2025", "Gold price history",
       "Gold price history in US dollars per ounce: the fixed $35 price to 1971, the 1980 high, the 1999 to 2001 lows and the record 2025 average, with sources.",
       "tola", 8, f'''
-<p><strong>Gold was fixed at $35 per troy ounce until 15 August 1971, when the United States stopped exchanging dollars for gold. Since then the price has been set by the market: it reached a record London afternoon fix of $850 on 21 January 1980, averaged about $270 to $280 from 1999 to 2001, and averaged a record $3,431 in 2025.</strong> All figures on this page are US dollars per troy ounce (31.1035 g), the unit the world gold price is quoted in. This page records what happened. It does not forecast what the price will do next.</p>
+<p><strong>Gold was fixed at $35 per troy ounce until 15 August 1971, when the United States stopped exchanging dollars for gold. Since then the price has been set by the market: it reached a record London afternoon fix of $850 on 21 January 1980, averaged about $270 to $280 from 1999 to 2001, and averaged a record $3,431 in 2025. In the third quarter of 2026 it averaged $4,262, according to the World Gold Council.</strong> All figures on this page are US dollars per troy ounce (31.1035 g), the unit the world gold price is quoted in. This page records what happened. It does not forecast what the price will do next.</p>
 
 <h2>Gold price history at a glance</h2>
 {tbl(["Date or period", "Gold price (USD per troy ounce)", "What it was", "Source"], [
@@ -53,7 +53,9 @@ guide("gold-price-history-explained", "Gold Price History: Key Prices From 1971 
     ["2001 (average)", "$271.04", "Annual average", "Royal Mint"],
     ["2024 (average)", "$2,386.2", "LBMA PM price, annual average", "World Gold Council"],
     ["2025 (average)", "$3,431.5", "LBMA PM price, highest annual average on record", "World Gold Council"],
-    ["October to December 2025 (average)", "$4,135.2", "Record quarterly average", "World Gold Council"],
+    ["October to December 2025 (average)", "$4,135.2", "Record quarterly average at the time", "World Gold Council"],
+    ["April to June 2026 (average)", "$4,506.3", "Quarterly average", "World Gold Council, Q3 2026 report"],
+    ["July to September 2026 (average)", "$4,262.2", "Quarterly average, up 23% on a year earlier", "World Gold Council, Q3 2026 report"],
 ], "Gold price milestones in US dollars per troy ounce")}
 <p>The averages are not the price on any single day. An annual average smooths out the highs and lows inside the year, so a year's peak is always above its average and its low is always below it.</p>
 
@@ -87,6 +89,18 @@ guide("gold-price-history-explained", "Gold Price History: Key Prices From 1971 
     ["Central bank purchases", "863 tonnes", "Bought by central banks during the year"],
     ["Inflows into gold ETFs", "801 tonnes", "Added to gold exchange traded funds"],
 ], "Gold market figures for 2025, World Gold Council")}
+<h2>2026 so far</h2>
+<p>The World Gold Council's Gold Demand Trends report for the third quarter of 2026, published on 3 November 2026, gives these figures. The full year 2026 report is due after the year ends, so this table will be updated then.</p>
+{tbl(["Measure", "Figure", "Change or comparison"], [
+    ["Average gold price, April to June 2026 (LBMA PM)", "$4,506.3 per troy ounce", "Quarterly average"],
+    ["Average gold price, July to September 2026 (LBMA PM)", "$4,262.2 per troy ounce", "Up 23% on a year earlier ($3,456.5); third highest quarterly average on record"],
+    ["Total gold demand in the third quarter", "1,369 tonnes", "Down 1% on a year earlier"],
+    ["Value of that demand", "US$188 billion", "Up 22% on a year earlier"],
+    ["Central bank purchases in the third quarter", "321 tonnes", "675 tonnes in the first nine months of 2026"],
+    ["Inflows into gold ETFs in the third quarter", "211 tonnes", "Global ETF holdings a record 4,256 tonnes"],
+], "Gold market figures for 2026 to the end of September, World Gold Council")}
+<p>The third quarter average was below the second quarter's, but higher than any full year average before 2026. For the price on any day since 14 October 2026, see the daily closes below.</p>
+
 <p>The LBMA PM price is the afternoon London benchmark, and the World Gold Council uses it for its average prices. The <a href="/guides/gold-spot-price-explained/">gold spot price explained</a> guide shows how spot and benchmark prices differ.</p>
 
 {_gph_recent}The <a href="/gold-price/usd/">gold price in the USA</a> page shows the live price and a history chart that updates every day. To look up the closing price on one day, by karat and per gram, ounce or tola, use <a href="/tools/gold-price-on-a-date/">gold price on a date</a>, which covers each trading day from 14 October 2026.</p>
@@ -104,12 +118,15 @@ guide("gold-price-history-explained", "Gold Price History: Key Prices From 1971 
             ("What was the average gold price in 2025?", "$3,431.5 per troy ounce, according to the World Gold Council's full year 2025 report using the LBMA PM price. It was the highest annual average on record, up 44% on 2024."),
             ("What was the average gold price in 2023?", "$1,940.54 per troy ounce, about $62.39 per gram, according to the World Gold Council's full year 2023 report using the LBMA PM price. It was a record annual average at the time, 8% higher than 2022."),
             ("How many record highs did gold set in 2025?", "53. The World Gold Council reports that the LBMA PM gold price set 53 new all time highs during 2025."),
+            ("What was the average gold price in 2026?", "The full year figure is not yet published. The World Gold Council reports that the LBMA PM price averaged $4,506.3 per troy ounce from April to June 2026 and $4,262.2 from July to September 2026, 23% higher than a year earlier."),
             ("Does gold price history predict future prices?", "No. Past prices show what happened under past conditions. They do not tell you what the price will do next, and this page makes no forecast.")],
       tools=[("/gold-price/usd/", "Gold Price in USD"), ("/tools/gold-value-calculator/", "Gold Value Calculator")],
       keyfigs=[("Fixed price to 1971", "$35 per oz"), ("21 January 1980", "$850"), ("2025 average", "$3,431.5")],
-      date="2026-12-13", updated="2026-12-15",
+      date="2026-12-13", updated="2026-12-19",
       sources=[("Federal Reserve History: Nixon Ends Convertibility of U.S. Dollars to Gold", "https://www.federalreservehistory.org/essays/gold_convertibility_ends"),
                ("US Department of State, Office of the Historian: Nixon and the End of the Bretton Woods System, 1971 to 1973", "https://history.state.gov/milestones/1969-1976/nixon-shock"),
+               ("World Gold Council: Gold Demand Trends, Q3 2026 (3 November 2026)", "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026"),
+               ("World Gold Council press release: Central bank buying and ETF inflows support gold demand in Q3 (3 November 2026)", "https://www.gold.org/news-and-events/press-releases/central-bank-buying-and-etf-inflows-support-gold-demand-q3"),
                ("World Gold Council: Gold Demand Trends, Full Year 2025 (29 January 2026)", "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-full-year-2025"),
                ("World Gold Council: Gold Demand Trends, Full Year 2024 (5 February 2025)", "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-full-year-2024"),
                ("World Gold Council: Gold Demand Trends, Full Year 2023 (31 January 2024)", "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-full-year-2023"),
