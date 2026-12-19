@@ -143,5 +143,21 @@ try:
         elif not re.search(_js.group(1), _note): fails.append(f"src/assets/js/data.js: reference price regex reads no price from price_note {_note!r}")
 except Exception as e:
     fails.append(f"Reference price check could not run: {e}")
+# Warnings (A34, 19 Dec 2026): listed, never fail the build.
+warns = []
+# (1) Sources list (task from A33): every English guide /guides/<slug>/ should end with id="sources" (editorial policy).
+# Hubs (/guides/, /guides/topics/...) are exempt. Switch to a failure once A11's task 202612181604-A11-sources-lists-8-guides is done.
+for f in sorted(glob.glob("guides/*/index.html")):
+    if f.startswith("guides/topics/"): continue
+    if 'id="sources"' not in open(f).read(): warns.append(f"{f}: no Sources list (guide(..., sources=[...]))")
+# (2) Guide photo alt text (area 7): tools/pexels_images.py sets alt to the search phrase, which often does not describe the
+# photo (a "Gold ring macro" that shows a white metal ring). A14 writes what the photo shows and sets "alt_seen" to its photo_id.
+try:
+    _imgs = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "build", "data", "article_images.json"), encoding="utf-8"))
+    for _slug, _i in sorted(_imgs.items()):
+        if _i.get("alt_seen") != _i.get("photo_id"): warns.append(f"build/data/article_images.json {_slug}: photo alt {_i.get('alt')!r} is the search phrase; look at the photo, describe it, set alt_seen to its photo_id")
+except Exception as e:
+    warns.append(f"photo alt check could not run: {e}")
+if warns: print(f"{len(warns)} WARNINGS (not failures):\n  " + "\n  ".join(warns))
 print("\n".join(fails) if fails else "ALL CHECKS PASS")
 sys.exit(1 if fails else 0)
