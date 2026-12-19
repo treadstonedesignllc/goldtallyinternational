@@ -27,6 +27,20 @@ guide("how-to-buy-silver-vs-gold", "Gold or silver investment: how the two metal
       "karat", 8, EX + f'''
 <p><strong>Gold and silver can both be held as bars, coins or funds, but they behave differently: industry accounted for about 58% of silver demand in 2025, against about 6% for gold, and silver's price has moved far more sharply.</strong> The same money also buys many times more weight of silver, and in the UK the VAT exemption for investment gold does not extend to silver. This guide compares the two on facts and costs. It does not say which, if either, suits you; for a personal decision, speak to a licensed financial adviser.</p>
 
+<h2>What is the difference between gold and silver?</h2>
+<p>Gold (symbol Au, atomic number 79) is a yellow metal with a density of 19.3 g/cm3 that is unaffected by air, while silver (symbol Ag, atomic number 47) is a shiny white metal with a density of 10.5 g/cm3 that tarnishes slowly as sulfur compounds in the air form black silver sulfide on its surface. Gold is also far dearer: at our <strong>example</strong> prices, one gram of gold buys about {_ratio:.0f} grams of silver.</p>
+{tbl(["Property", "Gold", "Silver"], [
+    ["Chemical symbol", "Au", "Ag"],
+    ["Atomic number", "79", "47"],
+    ["Colour", "Yellow", "Shiny white"],
+    ["Density", "19.3 g/cm3", "10.5 g/cm3"],
+    ["Melting point", "1,064.18 °C", "961.78 °C"],
+    ["In air", "Unaffected, does not tarnish", "Tarnishes slowly to black silver sulfide"],
+    ["Example price per gram", money(_gpo / OZT), money(_spo / OZT)],
+    ["Grams of silver one gram of gold buys (example)", f"{_ratio:.1f}", ""],
+], "Gold and silver compared: physical properties and an example price")}
+<p>Element data are from the Royal Society of Chemistry periodic table; the Los Alamos National Laboratory periodic table also describes gold as unaffected by air and most reagents. Because gold is about 1.8 times as dense, a gram of gold takes up a little over half the space of a gram of silver. Prices are <strong>examples</strong>; see the live <a href="/gold-price/24k/">24K gold price</a> and the <a href="/silver-price/">silver price today</a> for current figures. The rest of this guide compares the two as investments.</p>
+
 <h2>What drives demand for each metal?</h2>
 <p>According to the World Gold Council, total gold demand reached 5,002.3 tonnes in 2025, the first year above 5,000 tonnes. Investment in bars, coins and exchange traded funds (ETFs) was the largest part, followed by jewellery and central bank buying. Technology used 322.8 tonnes.</p>
 <p>The Silver Institute's World Silver Survey 2026 puts total silver demand in 2025 at 1,130.6 million ounces, of which industrial uses took 657.4 million ounces. Silver's price therefore depends on manufacturing as well as on investors, while gold's is driven more by interest rates, the US dollar and central bank buying. Our guide <a href="/guides/what-moves-the-gold-price/">what moves the gold price</a> explains those drivers with past examples.</p>
@@ -70,15 +84,18 @@ guide("how-to-buy-silver-vs-gold", "Gold or silver investment: how the two metal
 <li><strong>Mining shares:</strong> shares in companies that produce the metal, which carry company risks as well as price risk.</li>
 </ul>
 <p>Our guide <a href="/guides/how-to-invest-in-gold/">how to invest in gold</a> compares the routes for gold, and <a href="/guides/how-to-diversify-with-gold/">how much gold in a portfolio</a> summarises what published research says about holding it, without personal advice. If you pay zakat, silver counts too: <a href="/guides/zakat-on-silver/">zakat on silver</a> sets out the 595 g nisab and how to count sterling silver.</p>''',
-      faqs=[("Is silver or gold a better investment?", "Neither is better for everyone. Gold demand comes mainly from investors, jewellery and central banks; about 58% of silver demand in 2025 was industrial, and silver's price has swung more sharply. A licensed adviser can help with a personal decision."),
+      faqs=[("What is the difference between gold and silver?", f"Gold (Au, atomic number 79) is a yellow metal with a density of 19.3 g/cm3 that does not tarnish in air. Silver (Ag, atomic number 47) is a shiny white metal with a density of 10.5 g/cm3 that tarnishes slowly to black silver sulfide. At our example prices one gram of gold buys about {_ratio:.0f} grams of silver."),
+            ("Is silver or gold a better investment?", "Neither is better for everyone. Gold demand comes mainly from investors, jewellery and central banks; about 58% of silver demand in 2025 was industrial, and silver's price has swung more sharply. A licensed adviser can help with a personal decision."),
             ("Does the UK VAT exemption for investment gold cover silver?", "No. HMRC VAT Notice 701/21 exempts investment gold only. Check with HMRC how silver bars and coins are taxed before you compare prices."),
             ("What is the gold to silver ratio?", f"It is the gold price per ounce divided by the silver price per ounce. At our example prices of {money(_gpo)} and {money(_spo)} it is {_ratio:.1f}. The Silver Institute reports it peaked at 107 to 1 in April 2025 and fell below 55 to 1 in December 2025."),
-            ("How much of silver demand is industrial?", "The Silver Institute's World Silver Survey 2026 puts industrial demand at 657.4 million ounces of 1,130.6 million ounces in 2025, about 58%."),
             ("What size is a Good Delivery silver bar?", "The LBMA specifies 1,000 troy ounces, plus or minus 10%, about 32 kg, at a minimum fineness of 999.0. A Good Delivery gold bar is 350 to 430 fine troy ounces at a minimum of 995.0.")],
       tools=[("/tools/gold-unit-converter/", "Unit Converter"), ("/gold-price/usd/", "Gold price in US dollars"), ("/gold-price/24k/", "24K gold price today")],
       keyfigs=[("Industrial share of silver demand, 2025", "About 58%"), ("Gold demand, 2025", "5,002.3 t"), ("Example gold to silver ratio", f"{_ratio:.1f}")],
       howto=_sg_steps, date="2026-12-10", cat="howto",
       sources=[("HMRC: Gold imports and exports (VAT Notice 701/21)", "https://www.gov.uk/guidance/gold-acquisitions-imports-investments-and-vat-notice-70121"),
+               ("Royal Society of Chemistry: Periodic table, gold", "https://periodic-table.rsc.org/element/79/gold"),
+               ("Royal Society of Chemistry: Periodic table, silver", "https://periodic-table.rsc.org/element/47/silver"),
+               ("Los Alamos National Laboratory: Periodic table, gold", "https://periodic.lanl.gov/79.shtml"),
                ("LBMA: Good Delivery technical specifications", "https://www.lbma.org.uk/publications/good-delivery-rules/technical-specifications"),
                ("The Silver Institute: World Silver Survey 2026 (April 2026)", "https://silverinstitute.org/wp-content/uploads/2026/04/World-Silver-Survey-2026.pdf"),
                ("World Gold Council: Gold Demand Trends full year 2025 (29 January 2026)", "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-full-year-2025")])
