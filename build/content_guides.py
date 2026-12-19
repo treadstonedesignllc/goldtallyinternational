@@ -646,6 +646,7 @@ guide("zakat-on-gold-explained", "How to Calculate Zakat on Gold: Nisab, 2.5% an
 <h2>How much gold of each karat reaches the nisab</h2>
 <p>Because only pure gold counts, you need more than 85 grams of jewellery to reach the nisab. Divide 85 by the purity of the karat. Most jewellery in South Asia is <a href="/guides/what-is-916-gold/">916 (22K) gold</a>, and in Saudi Arabia and the Gulf often 21K:</p>
 {tbl(["Karat", "Pure gold", "Weight that holds 85 g pure", "In tola"], [[k, f"{pct}%", f"{85 / f:.2f} g", f"{85 / f / TOLA:.2f} tola"] for k, pct, f in (("24K", "99.9", 0.999), ("22K", "91.67", 0.9167), ("21K", "87.5", 0.875), ("18K", "75", 0.75))], "Gold nisab by karat")}
+<p>In Bangladesh jewellery is weighed in vori (bhori) of 11.664 g, so 85 g of pure gold is {85 / 11.664:.2f} vori, and 22K jewellery reaches it at about {85 / 0.9167 / 11.664:.2f} vori. Our <a href="/guides/vori-to-gram/">vori to gram table</a> converts vori, ana and rati into grams.</p>
 <h2>Gold or silver nisab?</h2>
 <p>Because silver is far cheaper than gold, the silver nisab is a much lower amount of money. At example prices, the gold nisab is {money(zn)} and the silver nisab is {money(zs)}. Many scholars and zakat organisations advise using the silver nisab when gold is held together with cash and other assets, because it brings more wealth into zakat for the benefit of those who receive it. Others use the gold nisab for gold held on its own. The <a href="/tools/zakat-on-gold-calculator/">zakat calculator</a> lets you choose either.</p>
 <h2>Only the pure gold counts</h2>

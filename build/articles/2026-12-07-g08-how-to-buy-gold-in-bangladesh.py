@@ -47,7 +47,7 @@ guide("how-to-buy-gold-in-bangladesh", "How to buy gold in Bangladesh: BAJUS rat
 <h2>Vori, ana and grams</h2>
 <p>One vori is 11.664 g and is divided into 16 ana. The table converts common weights and shows the value of 22K gold at our example price. It shows the method only; Bangladeshi retail prices follow the BAJUS rate, not this example.</p>
 {tbl(["Weight", "Grams", "22K gold value (example)"], _bd_wrows, "Vori and ana in grams with example 22K values")}
-<p>The <a href="/tools/gold-unit-converter/">unit converter</a> converts vori, tola, grams and ounces. To keep a record of what you own by weight and karat, use <a href="/my-gold/">My Gold Vault</a>.</p>
+<p>For smaller weights, our <a href="/guides/vori-to-gram/">vori to gram guide</a> also converts ana and rati. The <a href="/tools/gold-unit-converter/">unit converter</a> converts vori, tola, grams and ounces. To keep a record of what you own by weight and karat, use <a href="/my-gold/">My Gold Vault</a>.</p>
 
 <h2>Making charges</h2>
 <p>BAJUS announcements state that making charges apply depending on design, so they differ from shop to shop and piece to piece. Ask for the making charge as a total amount, and compare it across shops as a share of the gold price. Our guide to <a href="/guides/gold-making-charges-explained/">making charges explained</a> shows how to compare quotes, and the <a href="/tools/jewellery-price-calculator/">jewellery price calculator</a> builds a full price from weight, rate and making charge.</p>

@@ -39,7 +39,7 @@ guide("how-to-diversify-with-gold", "How Much Gold in a Portfolio? Research Test
     ["China", "2,306.3 t", "8.6%", "Dec 2025"],
     ["India", "880.2 t", "17.5%", "Dec 2025"],
 ], "Official gold holdings, World Gold Council table based on IMF International Financial Statistics, February 2026")}
-<p>Figures are from the World Gold Council's <a href="https://www.gold.org/goldhub/data/official-gold-reserves" rel="noopener" target="_blank">official gold reserves</a> table, which uses IMF data. The share of reserves rises and falls with the gold price as well as with buying, so a high percentage can reflect price gains. A later WGC note put China at about 2,387 t, or about 9% of reserves, at the end of August 2026.</p>
+<p>Figures are from the World Gold Council's <a href="https://www.gold.org/goldhub/data/official-gold-reserves" rel="noopener" target="_blank">official gold reserves</a> table, which uses IMF data. The share of reserves rises and falls with the gold price as well as with buying, so a high percentage can reflect price gains. The Reserve Bank of Australia said in December 2026 that rising prices had taken gold to 22% of its reserves, and it <a href="/guides/reserve-bank-of-australia-gold-sale/">sold about 36 tonnes</a> to bring the share back toward a new 10% benchmark. A later WGC note put China at about 2,387 t, or about 9% of reserves, at the end of August 2026.</p>
 
 <h2>What are the risks of holding gold?</h2>
 <ul>
