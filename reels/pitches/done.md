@@ -73,3 +73,4 @@
 - Tut's mask or his coffin: which has more gold? (76.json, delivered 2026-12-19 slot 8)
 - This brass elephant helped weigh gold money (77.json, delivered 2026-12-19 slot 3)
 - The purest gold makes the worst everyday ring (78.json, delivered 2026-12-19 slot 4)
+- IN PROGRESS 2026-12-19 slot 5: South Africa's golden rhino is hollow (79.json)

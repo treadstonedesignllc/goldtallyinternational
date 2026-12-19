@@ -152,7 +152,7 @@ Added 2026-12-19 by A13: pitches 101 to 110, every source opened that day (web f
 - Visuals: a pinch of gold dust settling on a hand scale against a brass elephant on "weigh"; a parade of brass weights (square, bird, stool, antelope) marching across on "elephants, birds, antelopes"; the antelope's horns growing comically long as Tally reads the proverb on "Had I known".
 - Note: the Met says recent research suggests mainly the geometric weights were used for weighing; figurative ones may have been "conversation pieces": say "many" were sayings, and the elephant "helped" (hook). Keep apart from 39.json (Golden Stool); a stool weight may appear in one frame only. No sale prices.
 
-### 109. South Africa's golden rhino is hollow (added 2026-12-19)
+### 109. South Africa's golden rhino is hollow (added 2026-12-19) USED 2026-12-19 slot 5 (79.json)
 - Format: famous object and culture (South Africa), channel YT.
 - Hook: South Africa's famous golden rhino weighs only 37 grams.
 - Learns: The gold rhinoceros of Mapungubwe was buried in a grave on Mapungubwe Hill, dated about 1250 to 1290 CE, when Mapungubwe was a trading city linked to the Indian Ocean ports of Kilwa and receiving glass beads and cloth through the Swahili trade. Fragments were found in 1933. It is about 14.5 cm long and weighs 37.4 g.
