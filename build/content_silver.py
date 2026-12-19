@@ -174,16 +174,18 @@ add("aed", "AED", "the UAE", "Silver Rate Today in UAE: Per Gram and Kilo in AED
              ("What is the price of 1 kg silver in the UAE?", f"{fmt(per_g('AED', .999) * 1000, 'AED', 0)} for the silver in a 1 kilo 999 bar at the last reported price ({_d()}). Dealers sell bars above this; 99% pure bars are zero rated for VAT.")])
 
 # ---------- GBP ----------
-add("gbp", "GBP", "the UK", "Silver Price Today in the UK: Per Gram, Ounce, Kilo",
-    "Silver price today in the UK (per gram, ounce and kilo, GBP)",
+add("gbp", "GBP", "the UK", "Silver Price UK Today: Per Gram, Ounce and Sterling (GBP)",
+    "Silver price in the UK today (per gram, ounce, kilo and sterling, GBP)",
     "Silver price today in pounds per gram, troy ounce and kilo, for 999, Britannia and sterling silver, with UK VAT and the date and source of every figure.",
     lambda: (f"<strong>Silver price today in the UK: at the last reported price ({_d()}), silver was {fmt(SREF['oz'] * FX['rates']['GBP'], 'GBP')} per troy ounce, "
              f"{fmt(per_g('GBP'), 'GBP')} per gram and {fmt(per_g('GBP') * 1000, 'GBP', 0)} per kilo of pure silver; sterling (925) holds {fmt(per_g('GBP', .925), 'GBP')} of silver per gram.</strong> "
              "The board below updates live with the time of each price. These are spot figures, before VAT and the dealer's margin."),
     [f"<strong>No VAT exemption for silver.</strong> The UK VAT exemption for investment gold covers gold only: bars or wafers of at least 995 fineness and gold coins of at least 900 fineness minted after 1800 ({A('https://www.gov.uk/guidance/gold-acquisitions-imports-investments-and-vat-notice-70121', 'HMRC VAT Notice 701/21')}). Silver bars and most silver coins bought in the UK carry VAT, which is why dealers quote them well above spot.",
-     f"<strong>UK silver hallmarks.</strong> The Hallmarking Act 1973 sets four standards of fineness for silver: 999, 958 (Britannia), 925 (sterling) and 800 ({A(_HM_ACT, 'Hallmarking Act 1973, Schedule 2')}). Read the number in the hallmark and use the matching row on the board."],
+     f"<strong>UK silver hallmarks.</strong> The Hallmarking Act 1973 sets four standards of fineness for silver: 999, 958 (Britannia), 925 (sterling) and 800 ({A(_HM_ACT, 'Hallmarking Act 1973, Schedule 2')}). Read the number in the hallmark and use the matching row on the board; <a href='/guides/gold-hallmarks-explained/'>gold stamps and hallmarks</a> explains why 925 on a gold-coloured piece means sterling silver, not gold.",
+     "Silver costs more than spot in the UK mainly because of that VAT; <a href='/guides/how-to-buy-silver-vs-gold/'>buying silver or gold</a> compares how the two metals are taxed, priced and held."],
     [("Sterling silver spoon, 40 g, 925", 40, .925), ("Britannia 1 oz coin, 999", 31.1035, .999), ("1 kilo silver bar, 999", 1000, .999), ("Sterling silver tray, 500 g, 925", 500, .925)],
     lambda: [("What is silver worth per gram in the UK today?", f"{fmt(per_g('GBP'), 'GBP')} per gram of pure silver, {fmt(per_g('GBP', .958), 'GBP')} for Britannia (958) and {fmt(per_g('GBP', .925), 'GBP')} for sterling (925), at the last reported price ({_d()})."),
+             ("How much is sterling silver worth?", f"Sterling silver is 92.5% silver, so one gram holds {fmt(per_g('GBP', .925), 'GBP')} of silver at the last reported price ({_d()}), and a 100 g sterling piece holds {fmt(per_g('GBP', .925) * 100, 'GBP')}. Check for 925 in the hallmark, weigh the piece and multiply. Buyers of second-hand or scrap silver pay below this silver value."),
              ("Is there VAT on silver in the UK?", "Yes for most purchases. The VAT exemption for investment gold does not cover silver, so silver bars and most silver coins carry VAT at the standard rate. Check the dealer's price includes it.")])
 
 # ---------- EUR ----------
@@ -211,6 +213,11 @@ add("sgd", "SGD", "Singapore", "Silver Price Today in Singapore: Per Ounce and K
     [("1 oz silver coin, 999", 31.1035, .999), ("1 kilo silver bar, 999", 1000, .999), ("925 silver bracelet, 25 g", 25, .925)],
     lambda: [("What is the silver price per ounce in Singapore today?", f"{fmt(SREF['oz'] * FX['rates']['SGD'], 'SGD')} per troy ounce of pure silver at the last reported price ({_d()}). The board shows the live figure."),
              ("Is silver GST exempt in Singapore?", "Investment-grade silver is: bars, ingots, wafers and approved coins of the required purity (Singapore Customs gives 99.9% bars as an example). Silver jewellery and collectible coins carry GST.")])
+
+# Dated description for the UK page (A41, 19 Dec, queue row 135): built each day from the reference price.
+PAGES_[[x["slug"] for x in PAGES_].index("gbp")]["ddesc"] = lambda: (
+    f"{SREF['updated'].strftime('%d %b').lstrip('0')}: silver {fmt(SREF['oz'] * FX['rates']['GBP'], 'GBP')} an ounce, {fmt(per_g('GBP'), 'GBP')} a gram, "
+    f"sterling 925 {fmt(per_g('GBP', .925), 'GBP')} a gram. Live UK silver price in pounds, with VAT and hallmark rules.")
 
 GENERIC_FAQ = [("How is the silver price on this page worked out?",
                 "Gold Tally International takes the spot price of silver in US dollars per troy ounce from xaus.com, converts it at the latest exchange rate from ExchangeRate-API, divides by 31.1034768 for one gram and multiplies by fineness (0.925 for sterling). Live figures show their update time."),
@@ -242,7 +249,8 @@ def silver_page(p):
 <section class="band"><div class="wrap"><div class="sec-head"><div><h2>Silver price in other currencies</h2><p>Or see <a href="/silver-price/">all 36 currencies</a> on one page.</p></div></div>
 {_chips(p["slug"])}
 <div class="sec-head mt2"><div><h2>Gold tools</h2></div></div>{tool_grid(lambda x: x)}</div></section>'''
-    page(f"/silver-price/{p['slug']}/", p["title"], p["desc"], body, schema=_schema(faqs),
+    desc = p["ddesc"]() if ok and "ddesc" in p else p["desc"]
+    page(f"/silver-price/{p['slug']}/", p["title"], desc, body, schema=_schema(faqs),
          crumbs=[("/silver-price/", "Silver price"), (None, code)], nav="price", priority="0.8")
 
 
