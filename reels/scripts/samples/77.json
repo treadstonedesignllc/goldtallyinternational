@@ -1,1 +1,331 @@
-{}
+{
+ "id": "sample-77",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "music": "rise",
+ "title": "This brass elephant helped weigh gold money",
+ "lesson": "Among the Akan peoples of Ghana and Côte d'Ivoire, gold dust was the main money until silver coins came in around 1900, so every payment was weighed. The weights were cast in brass by the lost-wax method: the oldest, from the 1400s, are geometric, and from around 1600 makers added animals and people. Many figurative weights illustrate proverbs, like the elephant and the antelope with long horns.",
+ "surprise": "West Africa's money was weighed, not counted, and many of the little brass weights were proverbs you could hold.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "market",
+   "camera": "punch",
+   "prop": {
+    "type": "brasselephant",
+    "pos": "right",
+    "tag_cue": "weigh",
+    "size": 380
+   },
+   "title": "This brass elephant weighed money.",
+   "highlight": [
+    "elephant",
+    "money."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "For",
+     "s": "whoosh"
+    },
+    {
+     "at": "gold",
+     "s": "coin"
+    },
+    {
+     "at": "elephant",
+     "s": "impact"
+    },
+    {
+     "at": "weigh",
+     "s": "pop"
+    }
+   ],
+   "say": "For centuries, West Africa's money was gold dust. And this brass elephant helped weigh it."
+  },
+  {
+   "type": "story",
+   "setting": "market",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "shrug",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "Wait.",
+     "s": "whoosh2"
+    },
+    {
+     "at": "dust?",
+     "s": "ding"
+    }
+   ],
+   "say": "Wait. How do you pay for anything with dust?"
+  },
+  {
+   "type": "akan",
+   "mode": "dust",
+   "title": "Money you weigh",
+   "akan_cue": "Akan",
+   "place_cue": "Ghana",
+   "money_cue": "money",
+   "year_cue": "1900,",
+   "scale_cue": "scale.",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "Akan",
+     "s": "whoosh"
+    },
+    {
+     "at": "Ghana",
+     "s": "pop"
+    },
+    {
+     "at": "money",
+     "s": "coin"
+    },
+    {
+     "at": "1900,",
+     "s": "impact"
+    },
+    {
+     "at": "scale.",
+     "s": "ding"
+    }
+   ],
+   "say": "For the Akan peoples of Ghana and Côte d'Ivoire, gold dust was money until about 1900, weighed on a scale."
+  },
+  {
+   "type": "akan",
+   "mode": "cast",
+   "title": "How a weight is made",
+   "brass_cue": "brass,",
+   "wax_cue": "lost",
+   "old_cue": "1400s,",
+   "geo_cue": "geometric",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "brass,",
+     "s": "impact"
+    },
+    {
+     "at": "lost",
+     "s": "riser"
+    },
+    {
+     "at": "1400s,",
+     "s": "coin"
+    },
+    {
+     "at": "geometric",
+     "s": "pop"
+    }
+   ],
+   "say": "The weights were brass, cast by the lost-wax method. The oldest, from the 1400s, are simple geometric shapes."
+  },
+  {
+   "type": "akan",
+   "mode": "parade",
+   "title": "Then came the figures",
+   "year_cue": "1600,",
+   "ele_cue": "elephants",
+   "ant_cue": "antelopes,",
+   "ppl_cue": "people",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "1600,",
+     "s": "ding"
+    },
+    {
+     "at": "elephants",
+     "s": "whoosh"
+    },
+    {
+     "at": "antelopes,",
+     "s": "whoosh2"
+    },
+    {
+     "at": "people",
+     "s": "pop"
+    }
+   ],
+   "say": "Then from around 1600, makers added wild animals, like elephants and antelopes, and people busy at work."
+  },
+  {
+   "type": "akan",
+   "mode": "proverb",
+   "title": "Here's the twist",
+   "proverb_cue": "proverbs",
+   "track_cue": "track,",
+   "dew_cue": "dew",
+   "riser": true,
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "whoosh"
+    },
+    {
+     "at": "proverbs",
+     "s": "impact"
+    },
+    {
+     "at": "track,",
+     "s": "riser"
+    },
+    {
+     "at": "dew",
+     "s": "pop"
+    },
+    {
+     "at": "wet.",
+     "s": "ding"
+    }
+   ],
+   "say": "Here's the twist. Many were proverbs you could hold. The elephant says: follow the elephant's track, and the dew never gets you wet."
+  },
+  {
+   "type": "akan",
+   "mode": "horns",
+   "title": "The antelope's warning",
+   "antelope_cue": "antelope",
+   "horns_cue": "horns:",
+   "grow_cue": "grow",
+   "started_cue": "started.",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "antelope",
+     "s": "whoosh2"
+    },
+    {
+     "at": "horns:",
+     "s": "pop"
+    },
+    {
+     "at": "grow",
+     "s": "riser"
+    },
+    {
+     "at": "started.",
+     "s": "impact"
+    }
+   ],
+   "say": "And this antelope has long horns: if I'd known my horns were to grow so long, I might not have started.",
+   "hold": 0.6
+  },
+  {
+   "type": "story",
+   "setting": "market",
+   "prop": {
+    "type": "brasselephant",
+    "pos": "right",
+    "tag_cue": "weighed",
+    "size": 340
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "happy",
+     "pose": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "So",
+     "s": "whoosh"
+    },
+    {
+     "at": "gold,",
+     "s": "coin"
+    },
+    {
+     "at": "wisdom",
+     "s": "ding"
+    }
+   ],
+   "say": "So every payment weighed gold, with a little wisdom on the side."
+  },
+  {
+   "type": "end",
+   "line": "Gold money, weighed with brass proverbs",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "curious,",
+     "s": "ding"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "For centuries, West Africa's money was gold dust, and you paid by weighing it.\n\nAmong the Akan peoples of Ghana and Côte d'Ivoire, gold dust was the main currency until silver coins came in around 1900. To weigh it, people used small brass weights cast by the lost-wax method. The oldest are geometric and date to the 1400s; from around 1600, makers added wild animals and people.\n\nMany of these figures illustrate proverbs. The elephant: \"One who follows the track of the elephant never gets wet from the dew on the bushes\", meaning the safest place is behind a strong protector. The antelope with long horns: \"If I'd known my horns were to grow so long I might not have started\", a joke about hindsight.\n\nWhich proverb would you carry? Tell me below.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#ghana",
+  "#akan",
+  "#history",
+  "#proverbs",
+  "#goldfacts"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-weight-units-around-the-world/?utm_source=instagram&utm_medium=social&utm_campaign=tally-akan-weights",
+ "sources": [
+  "The Met, Stool gold weight, Akan artist, 18th to 19th century (opened by the slot 3 builder 2026-12-19 via search then fetch): \"their introduction of silver coinage in about 1900, gold dust was the dominant form of currency in that region\"; \"The geometric weights with abstract designs are among the oldest ones, dating to the 1400s\"; \"Representational weights ... first appear around 1600\"; \"All of the weights were made using the lost-wax technique\"; \"Almost all of the gold weights are made of brass\"; \"recent scholarship suggests it was mainly the geometric ones that were used for weighing gold dust\". https://www.metmuseum.org/art/collection/search/317686",
+  "The Met, Gold Weight: Elephant, Akan artist, Ghana, brass (opened 2026-12-19): \"one who follows the track of the elephant never gets wet from the dew on the bushes\"; read as the safest place being behind a chief's protection. https://www.metmuseum.org/art/collection/search/310836",
+  "V&A, Goldweight (antelope), before 1874 (opened 2026-12-19): \"From around 1600 small weights (mbrammoo) in brass and bronze were used to weigh gold dust, which was used for all commercial transactions\"; 'Had I known' or, \"If I'd known my horns were to grow so long I might not have started.\" https://collections.vam.ac.uk/item/O76455",
+  "National Museum of Ireland, The Weight of Words, Brass weights from the Museum collection (opened 2026-12-19): \"Brass weights (pl. abrammuo) were used by the Akan peoples of Ghana and Côte d'Ivoire to weigh gold dust\"; \"Figurative weights often illustrate local proverbs and stories\"; \"Cast from brass using the lost-wax technique\". https://cms.museum.ie/en-IE/Collections-Research/Art-and-Industry-Collections/Exhibition-detail-pages/The-Weight-of-Words-artworks/Brass-weights-from-the-Museum-collection"
+ ],
+ "notes": "Built 2026-12-19 slot 3 from backlog pitch 108. Builder searched, then opened both Met pages, the V&A record and the National Museum of Ireland page; every spoken fact is on an opened page. Met note honoured: the elephant 'helped' weigh (hook), and 'many were proverbs' (Irish museum: figurative weights 'often illustrate' proverbs). Elephant proverb shortened in the voice ('follow the elephant's track, and the dew never gets you wet'), exact wording in the caption. Antelope proverb spoken verbatim. Birds left out (not on an opened page). Generic brass figures, no museum objects copied. New engine scene type 'akan' (dust, cast, parade, proverb, horns) and hook prop 'brasselephant'."
+}
