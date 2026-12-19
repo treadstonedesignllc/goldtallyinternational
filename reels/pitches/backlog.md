@@ -110,7 +110,7 @@ Added 2026-12-19 by A13: pitches 101 to 110, every source opened that day (web f
 - Visuals: a spade opening a stone grave, gold bees lifting off like a swarm on "300 golden bees"; a map arrow Tournai to Vienna to Paris on "Louis XIV"; part 2, a leather sack splashing into a night river on "Seine", then the swarm shrinking to two bees on "only two".
 - Note: the bees were garnet "cloisonné" (glass or garnet wings: say "red stone wings"). Do not give the date 27 May 1653 in the voice unless the builder confirms it (only encyclopedia.com gives the day): "1653" is safe. Do not say the coronation robe had 300 bees (one blog). Childeric's death year "about 481" is from encyclopedia.com (check when building, or leave it out).
 
-### 105. The NBA trophy is made again every single year (added 2026-12-19)
+### 105. The NBA trophy is made again every single year (added 2026-12-19) USED 2026-12-19 slot 1 (74.json)
 - Format: famous object with a rule nobody knows (A42), USA, channel YT first.
 - Hook: The NBA's gold-plated trophy is brand new every single year.
 - Learns: The Larry O'Brien Trophy is sterling silver with a 24 karat gold overlay, made by Tiffany & Co. A new one is made every year and the champions keep it for good: the league started this with the 1977 Finals "so that the champions could take ownership of their prize". It is named after former NBA commissioner Larry O'Brien since 1984. The 2022 version stands 25.5 inches (about 65 cm) and weighs about 30 pounds (about 13.6 kg), with part of the gold vermeil masked to show the silver lines of the ball and net.
