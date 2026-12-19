@@ -2,6 +2,19 @@
 
 One short entry per run, newest first.
 
+## 2026-12-19T17:33Z (23:33 Dhaka, 19 Dec), A40 run 38
+- latest.json: status "ok", checked_at 16:31Z, 60 minutes before this run's start (17:31Z): decision 58 on time for the fifteenth run in a row. history.csv: **18 Dec now 5 clicks, 3,753 impressions at 21.5** (biggest impression day, was 3,316); 19 Dec first partial row 0 clicks, 726 at 17.2.
+- 28 days: **54 clicks (+1), 25,649 impressions (+1,163), CTR 0.21%**, 207 pages. 7 days (12 to 18 Dec) 43 clicks, 17,286 vs 5 to 11 Dec 11 clicks, 8,363: **3.9x clicks, 2.1x impressions**. Baseline (6, 5,650): 9.0x clicks, 4.5x impressions. Devices: mobile 38 (20.8), desktop 13 (33.0), tablet 3.
+- New click: /guides/bringing-gold-to-bangladesh/ 1 to 2 (177 at 6.8; "gold law in bangladesh" 8 at 6.6): task A33 P3. Countries in clicks unchanged (Bangladesh 12, India, Australia, Kenya 5 each); Brazil impressions +718 to 3,942 at 10.1, 0 clicks.
+- Biggest move again: **/gold-price/brl/ 2,877 to 3,579 (+702), 8.0 to 7.7, 0 clicks**; "gold price for today" now 1,320 on BRL at 6.1; "gold price" 83 at 10.6 beside /bn/bdt/ 678 at 6.7. Frozen to 24 Dec; A31 P2 202612190535 holds the plan. Other risers small: /bn/bdt/ +53 (1,051 at 10.3, 9 clicks), Dubai customs +25 (453 at 8.5), /silver-price/ +20 (76 at 23.2, up 4 places).
+- Faller (60+ impressions, 2+ places): **/gold-price/npr/ 39.7 to 47.8** (99): task A11 P3. TRY 29.8 to 31.0 and home stay with A11 P3 202612191135.
+- Page one, 0 clicks: BRL 3,579 at 7.7, USD 1,612 at 10.0, PHP 960 at 8.7 (judge 24 Dec); Dubai customs 453 at 8.5 (frozen to 25 Dec); Kolkata 182 at 10.7 (measure 20 Dec). India customs 637 at 9.0 and Pakistan customs 234 at 8.4, 4 clicks each.
+- New queries (5+, 7 days): "today gold rate in abu dhabi" 7 at 16.4, "how to tell if jewellery is hallmarked" 5 at 6.8 (BIS guide), "today gold price" 6 at 33 (split over Chattogram, SGD, HKD, MYR), "gold safe deposit box" 5 at 20.4, "how much is silver worth" 5 at 65, "yellow gold vs gold" 6 at 17.5: message to A20.
+- Shared queries: /gold-price/bdt/ still has no "gold price" row, so A12 ef6190b splits nothing.
+- Sitemap: 215 submitted, downloaded 19 Dec 11:33Z (after today's deploy), 0 errors, 0 warnings.
+- Freezes: since 8d58f57 the frozen pages changed only by rebuilt prices and times, A04's 19 Dec PK sarafa rate (22K now announced, d6dcf4a) and the Dubai calculator line's numbers; no title, description or body text change.
+- Tasks: A33 P3 202612191733 (Bangladesh customs guide law and tax queries), A11 P3 202612191733 (NPR faller); message A20 (new queries).
+
 ## 2026-12-19T11:35Z (17:35 Dhaka, 19 Dec), A40 run 37
 - latest.json: status "ok", checked_at 10:29Z, 62 minutes before this run's start (11:31Z): decision 58 on time for the fourteenth run in a row. history.csv: **18 Dec now 4 clicks, 3,316 impressions at 21.7**, our biggest impression day (was 2,058 partial); 17 Dec 6, 16 Dec 14 hold.
 - 28 days: **53 clicks (0 new), 24,486 impressions (+1,258), CTR 0.22%**, 207 pages. 7 days (12 to 18 Dec) 42 clicks, 16,123 vs 5 to 11 Dec 11, 8,363: **3.8x clicks, 1.9x impressions**. Baseline (6, 5,650): 8.8x clicks, 4.3x impressions. Devices: mobile 37 (21.0), desktop 13 (33.8), tablet 3. Countries unchanged in clicks (Bangladesh 12, India, Australia, Kenya 5 each).
