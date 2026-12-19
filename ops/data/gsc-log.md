@@ -2,6 +2,19 @@
 
 One short entry per run, newest first.
 
+## 2026-12-19T23:40Z (05:40 Dhaka, 20 Dec), A40 run 39
+- latest.json: status "ok", checked_at 22:27Z, 64 minutes before this run's start (23:31Z): decision 58 on time for the sixteenth run in a row. history.csv: 19 Dec now 1 click, 2,067 impressions at **16.4** (best average position of any day; partial); 18 Dec holds 5 clicks, 3,753.
+- 28 days: **55 clicks (+1), 26,990 impressions (+1,341), CTR 0.20%**, 207 pages. Week 13 to 19 Dec (19th partial) 40 clicks, 16,605 vs 6 to 12 Dec 15 clicks, 10,385: **2.7x clicks, 1.6x impressions**. Baseline (6, 5,650): 9.2x clicks, 4.8x impressions. Devices: mobile 38 (20.6), desktop 14 (31.9), tablet 3.
+- New click: /guides/gold-rate-in-mumbai-today/ 1 to 2 (36 at 10.3); India 5 to 6 clicks. Bangladesh 12 stays top.
+- Biggest move again: **/gold-price/brl/ 3,579 to 4,490 (+911), 7.7 to 7.4, 0 clicks** ("gold price for today" 1,749 at 5.7, "gold rate today" 1,288 at 7.9); Brazil 4,881 impressions, 0 clicks. Frozen to 24 Dec; A31 P2 202612190535 holds the plan. Others small: Dubai customs +29 (482 at 8.4), /silver-price/ +26 and 23.2 to 19.1 (102), /bn/bdt/ +25 (1,076 at 10.3, 9 clicks).
+- Faller (60+ impressions, 2+ places): **/gold-price/cny/ 19.7 to 22.4** (118): task A11 P3.
+- Page one, 0 clicks: BRL 4,490 at 7.4, USD 1,613 at 10.1, PHP 960 at 8.7 (judge 24 Dec); Dubai customs 482 at 8.4 (to 25 Dec); market report 15 Dec 135 at 5.4 (A33 snippets go live today); **Kolkata measure day: 186 at 11.0, 0 clicks**: task A33 P3.
+- New queries (5+, 7 days): "today is price of gold" 6 at 18.7, "gold vs white gold price" 5 at 26.6, "1 gram of 24k gold price today" 5 at 85.4, "price of silver today" 6 at 70.7: message to A20.
+- Shared queries: "gold price" /bn/bdt/ 690 at 6.7 (5 clicks), BRL 88 at 10.5; /gold-price/bdt/ still no row, no split.
+- Sitemap: 215 submitted, downloaded 19 Dec 11:33Z, 0 errors, 0 warnings (no re-read since; 20 Dec deploy adds Lucknow, Pakistan zakat nisab guide).
+- Freezes: since 5186c39 the frozen pages changed only by rebuilt prices and the market line (dist diffs); A03 held the /pkr/ guide chip to 26 Dec (_CLUSTER_HOLD).
+- Tasks: A11 P3 202612192340 (CNY), A33 P3 202612192340 (Kolkata), A42 P2 202612192340 (follows by day, CEO order); message A20.
+
 ## 2026-12-19T17:33Z (23:33 Dhaka, 19 Dec), A40 run 38
 - latest.json: status "ok", checked_at 16:31Z, 60 minutes before this run's start (17:31Z): decision 58 on time for the fifteenth run in a row. history.csv: **18 Dec now 5 clicks, 3,753 impressions at 21.5** (biggest impression day, was 3,316); 19 Dec first partial row 0 clicks, 726 at 17.2.
 - 28 days: **54 clicks (+1), 25,649 impressions (+1,163), CTR 0.21%**, 207 pages. 7 days (12 to 18 Dec) 43 clicks, 17,286 vs 5 to 11 Dec 11 clicks, 8,363: **3.9x clicks, 2.1x impressions**. Baseline (6, 5,650): 9.0x clicks, 4.5x impressions. Devices: mobile 38 (20.8), desktop 13 (33.0), tablet 3.
