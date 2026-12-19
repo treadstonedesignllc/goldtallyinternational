@@ -18,7 +18,7 @@
 "/gold-price/14k/": "2026-12-17",
 "/gold-price/18k/": "2026-12-18",
 "/gold-price/21k/": "2026-12-19",
-"/gold-price/22k/": "2026-12-18",
+"/gold-price/22k/": "2026-12-19",
 "/gold-price/24k/": "2026-12-18",
 "/gold-price/9k/": "2026-12-16",
 "/gold-price/aed/": "2026-12-19",
@@ -48,7 +48,7 @@
 "/gold-price/nzd/": "2026-12-18",
 "/gold-price/omr/": "2026-12-18",
 "/gold-price/php/": "2026-12-18",
-"/gold-price/pkr/": "2026-12-18",
+"/gold-price/pkr/": "2026-12-19",
 "/gold-price/qar/": "2026-12-18",
 "/gold-price/sar/": "2026-12-19",
 "/gold-price/sek/": "2026-12-18",
@@ -91,5 +91,5 @@
 "/tools/jewellery-price-calculator/": "2026-12-18",
 "/tools/karat-purity-converter/": "2026-12-18",
 "/tools/zakat-on-gold-calculator/": "2026-12-16",
-"/ur/gold-price/pkr/": "2026-12-18"
+"/ur/gold-price/pkr/": "2026-12-19"
 }
