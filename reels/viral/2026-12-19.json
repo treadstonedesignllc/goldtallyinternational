@@ -1,0 +1,482 @@
+{
+ "id": "viral-2026-12-19",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "viral",
+ "slot": 8,
+ "music": "cinematic",
+ "title": "Tut's mask or his coffin: which has more gold?",
+ "lesson": "Tutankhamun's famous mask holds 10.23 kg of solid gold, but he was buried inside three nested coffins, and the innermost one is solid gold weighing 110.4 kg, more than ten times the mask. When found, it was covered from the hands to the ankles in a thick black layer left by about two buckets of anointing liquid.",
+ "surprise": "The most famous gold object on Earth was the smaller treasure: the coffin underneath it holds over ten times more gold.",
+ "on_screen_hook": "Mask or coffin: which has more gold?",
+ "words": 107,
+ "hook_scores": [
+  {
+   "n": 1,
+   "hook": "Tutankhamun's mask or his coffin. Which holds more gold?",
+   "shock": 4,
+   "curiosity": 5,
+   "clarity": 5,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 5,
+   "total": 29,
+   "usable": true,
+   "pick": true
+  },
+  {
+   "n": 2,
+   "hook": "Tutankhamun's mask isn't his biggest gold.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 5,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 27,
+   "usable": true
+  },
+  {
+   "n": 3,
+   "hook": "Tutankhamun was buried in 110 kilos of gold.",
+   "shock": 5,
+   "curiosity": 3,
+   "clarity": 5,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 27,
+   "usable": true
+  },
+  {
+   "n": 4,
+   "hook": "The gold mask was the small one.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 3,
+   "truth": 5,
+   "worldwide": 4,
+   "visual": 3,
+   "total": 23,
+   "usable": false
+  },
+  {
+   "n": 5,
+   "hook": "Tut's coffin holds over ten masks of gold.",
+   "shock": 5,
+   "curiosity": 4,
+   "clarity": 4,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 27,
+   "usable": true
+  },
+  {
+   "n": 6,
+   "hook": "Guess how much gold was in Tut's coffin.",
+   "shock": 3,
+   "curiosity": 5,
+   "clarity": 4,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 3,
+   "total": 25,
+   "usable": true
+  },
+  {
+   "n": 7,
+   "hook": "Everyone knows this mask. Nobody knows what's underneath.",
+   "shock": 4,
+   "curiosity": 5,
+   "clarity": 4,
+   "truth": 4,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 26,
+   "usable": false,
+   "note": "truth 4: 'nobody knows' overstates"
+  },
+  {
+   "n": 8,
+   "hook": "They poured two buckets of black liquid on his gold.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 3,
+   "truth": 5,
+   "worldwide": 4,
+   "visual": 4,
+   "total": 24,
+   "usable": false
+  },
+  {
+   "n": 9,
+   "hook": "The most famous gold face on Earth lost.",
+   "shock": 3,
+   "curiosity": 4,
+   "clarity": 2,
+   "truth": 4,
+   "worldwide": 5,
+   "visual": 3,
+   "total": 21,
+   "usable": false,
+   "note": "truth 4: 'lost' is vague, payoff is a comparison not a defeat"
+  },
+  {
+   "n": 10,
+   "hook": "A boy king slept inside solid gold.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 4,
+   "truth": 4,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 25,
+   "usable": false,
+   "note": "truth 4: age not confirmed on a page opened in this run"
+  },
+  {
+   "n": 11,
+   "hook": "Real or fake? This coffin is solid gold.",
+   "shock": 3,
+   "curiosity": 4,
+   "clarity": 4,
+   "truth": 5,
+   "worldwide": 4,
+   "visual": 4,
+   "total": 24,
+   "usable": false
+  },
+  {
+   "n": 12,
+   "hook": "Heavier than a grown man, and all gold.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 3,
+   "truth": 3,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 23,
+   "usable": false,
+   "note": "truth 3: weight comparison to a person not sourced"
+  },
+  {
+   "n": 13,
+   "hook": "Three coffins. Only one was solid gold.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 4,
+   "truth": 5,
+   "worldwide": 4,
+   "visual": 4,
+   "total": 25,
+   "usable": true
+  },
+  {
+   "n": 14,
+   "hook": "You've seen this mask. You've never seen his coffin.",
+   "shock": 3,
+   "curiosity": 4,
+   "clarity": 4,
+   "truth": 4,
+   "worldwide": 4,
+   "visual": 4,
+   "total": 23,
+   "usable": false,
+   "note": "truth 4: 'never seen' assumes the viewer"
+  },
+  {
+   "n": 15,
+   "hook": "Mask: 10 kilos. Coffin: guess.",
+   "shock": 3,
+   "curiosity": 5,
+   "clarity": 4,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 26,
+   "usable": true
+  }
+ ],
+ "chosen_hook": {
+  "n": 1,
+  "hook": "Tutankhamun's mask or his coffin. Which holds more gold?",
+  "total": 29,
+  "truth": 5
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "museum",
+   "camera": "punch",
+   "title": "Mask or coffin: which has more gold?",
+   "highlight": [
+    "more",
+    "gold?"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "mask",
+     "s": "whoosh2"
+    },
+    {
+     "at": "coffin",
+     "s": "impact"
+    },
+    {
+     "at": "Guess",
+     "s": "ding"
+    }
+   ],
+   "say": "Tutankhamun's gold mask, or his coffin. Which one holds more gold? Guess now.",
+   "visual_note": "Frame 1, no build-up: two plinths side by side under museum spotlights. Left a generic gold Egyptian funerary mask (striped headdress, no real-object copy), right a gold mummy-shaped coffin standing upright. Tally between them, pointing left on 'mask', right on 'coffin'. Big on-screen hook text from the first frame. Generic Egyptian shapes only, no photographs."
+  },
+  {
+   "type": "number",
+   "label": "The mask",
+   "value": 10,
+   "suffix": " kilos",
+   "sub": "of solid gold, hammered from two sheets",
+   "cue": "ten",
+   "sub_after": true,
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "mask",
+     "s": "pop"
+    },
+    {
+     "at": "ten",
+     "s": "impact"
+    }
+   ],
+   "say": "You said the mask, right? It's just over ten kilos of solid gold.",
+   "visual_note": "Counter rolls to 10 kilos beside the mask (label 10.23 kg small under it). Tally nods smugly, as if the viewer won."
+  },
+  {
+   "type": "story",
+   "setting": "temple",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "explain",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "three",
+     "s": "whoosh"
+    },
+    {
+     "at": "dolls",
+     "s": "pop"
+    }
+   ],
+   "say": "But Tutankhamun lay inside three coffins, nested like dolls.",
+   "visual_note": "NEW VISUAL: three mummy-shaped coffins inside a stone sarcophagus slide apart sideways like nesting dolls, one per beat (pop on each)."
+  },
+  {
+   "type": "story",
+   "setting": "temple",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "wood",
+     "s": "pop"
+    },
+    {
+     "at": "third",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "The first two are wood, covered in gold. Then came the third.",
+   "visual_note": "Outer two coffins shown as wood with gold skin (a chipped corner shows wood under the gilding). On 'third' the innermost coffin is revealed with a blaze of light and a riser."
+  },
+  {
+   "type": "versus",
+   "title": "Mask vs coffin",
+   "left_cue": "Solid",
+   "right_cue": "110",
+   "left_label": "Mask: 10.23 kg",
+   "right_label": "Coffin: 110.4 kg",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "hold": 0.4,
+   "sfx": [
+    {
+     "at": "Solid",
+     "s": "impact"
+    },
+    {
+     "at": "110",
+     "s": "impact"
+    },
+    {
+     "at": "ten",
+     "s": "ding"
+    }
+   ],
+   "say": "Solid gold. 110 kilos. More than ten times the gold in the mask.",
+   "visual_note": "NEW VISUAL: a balance scale, mask on one pan, coffin on the other. On '110' the coffin pan slams down and the mask pan flies up (hard hit, screen shake). Labels 10.23 kg and 110.4 kg. Overlay 'x10' on 'ten times'."
+  },
+  {
+   "type": "story",
+   "setting": "temple",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "surprised",
+     "pose": "shrug"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "black",
+     "s": "impact"
+    },
+    {
+     "at": "ankles",
+     "s": "whoosh"
+    }
+   ],
+   "say": "And when it was found, a thick black layer covered it from the hands to the ankles.",
+   "visual_note": "NEW VISUAL: the gold coffin lying flat; a dark, glossy pitch-like layer spreads down it from the crossed hands to the ankles, gold still shining at the face and feet. Tally recoils."
+  },
+  {
+   "type": "statement",
+   "kicker": "Carter's notes",
+   "text": "About two buckets of anointing liquid, poured over the gold.",
+   "highlight": [
+    "two",
+    "buckets"
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "two",
+     "s": "pop"
+    },
+    {
+     "at": "poured",
+     "s": "whoosh"
+    }
+   ],
+   "say": "About two buckets of anointing liquid, poured over the gold at his burial.",
+   "visual_note": "Two simple ancient vessels tip and pour dark liquid over the coffin during a candle-lit burial. No people shown beyond hands, or none."
+  },
+  {
+   "type": "end",
+   "line": "Mask or coffin? Now you know.",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "So the world's most famous gold face? The smaller treasure. I'm Tally. Stay curious, and stay golden.",
+   "visual_note": "Back on the two plinths from frame 1, the coffin now glowing brighter than the mask, so the last frame flows into the first for the loop."
+  }
+ ],
+ "title_options": [
+  {
+   "text": "Tut's mask or his coffin: which has more gold?",
+   "pick": true
+  },
+  {
+   "text": "Tutankhamun's mask isn't his biggest gold"
+  },
+  {
+   "text": "The coffin with 10 times the gold of Tut's mask"
+  }
+ ],
+ "caption_options": [
+  {
+   "text": "Tutankhamun's mask or his coffin: which holds more gold?\nThe mask is just over 10 kilos of solid gold, hammered from two sheets. But the king lay inside three coffins, nested like dolls. Watch to the end for the third one.\nGuess before the reveal: how many kilos of gold are in the coffin?",
+   "pick": true
+  },
+  {
+   "text": "Tutankhamun's mask or his coffin: which holds more gold?\nHis innermost coffin is solid gold, 110.4 kilos of it, more than ten times the 10.23 kilos in the mask. When it was found, about two buckets of anointing liquid had left a thick black layer over it from the hands to the ankles.\nWhich did you guess, mask or coffin?"
+  },
+  {
+   "text": "Everyone knows this mask. Few know what was around it.\nTutankhamun was buried in three nested coffins. The first two are gilded wood. The third is something else.\nHow many kilos of gold do you think it holds?"
+  }
+ ],
+ "hashtag_options": [
+  {
+   "tags": [
+    "#gold",
+    "#tutankhamun",
+    "#ancientegypt",
+    "#history"
+   ],
+   "pick": true
+  },
+  {
+   "tags": [
+    "#gold",
+    "#kingtut",
+    "#egypt",
+    "#archaeology",
+    "#didyouknow"
+   ]
+  },
+  {
+   "tags": [
+    "#gold",
+    "#tutankhamun",
+    "#pharaoh",
+    "#goldfacts"
+   ]
+  }
+ ],
+ "caption": "Tutankhamun's mask or his coffin: which holds more gold?\nThe mask is just over 10 kilos of solid gold, hammered from two sheets. But the king lay inside three coffins, nested like dolls. Watch to the end for the third one.\nGuess before the reveal: how many kilos of gold are in the coffin?",
+ "hashtags": [
+  "#gold",
+  "#tutankhamun",
+  "#ancientegypt",
+  "#history"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-weight-units-around-the-world/?utm_source=instagram&utm_medium=social&utm_campaign=tally-tut-coffin",
+ "sources": [
+  "Egyptian Ministry of Tourism and Antiquities, Gilded coffin of King Tutankhamun: 'This innermost coffin is mummy shaped and made of solid gold that weighs 110.4 kg'; 'three anthropoid coffins nested within each other'; 'The outer coffin is made of gilded wood'. https://egymonuments.gov.eg/en/news/gilded-coffin-of-king-tutankhamun/",
+  "Artnet News, 16 Feb 2023: innermost coffin 'made almost entirely out of 110.4 kilos of solid gold'; mask 'Composed of 10.23 kilos of solid gold'; 'The outer two coffins are made of fully gilded wood'; sarcophagus 'housed three nesting coffins'; burial chamber unsealed 16 Feb 1923. https://news.artnet.com/art-world/king-tut-tomb-opening-100-years-artifacts-2256730",
+  "Smarthistory and Lumen Learning (SUNY), Tutankhamun's tomb (innermost coffin and death mask): mask 'two sheets of gold that were hammered together and weighs 22.5 pounds (10.23 kg)'; 'The inner coffin, however, was made of solid gold'; Carter's notes (via N. Reeves, The Complete Tutankhamun, 1990, pp. 108-109): 'a thick black pitch-like layer which extended from the hands down to the ankles', an anointing liquid 'poured over the coffin during the burial ceremony' 'in great quantity (some two buckets full)'. https://smarthistory.org/tutankhamuns-tomb-innermost-coffin-and-death-mask and https://courses.lumenlearning.com/suny-ncc-zeliart/chapter/new-kingdom-tutankhamuns-tomb-innermost-coffin-and-death-mask/",
+  "Egypt Museum, Innermost gold coffin of Tutankhamun: 'made entirely of gold and weighs approximately 110.4 kilograms (243 pounds)'. https://egypt-museum.com/innermost-coffin-of-tutankhamun/",
+  "Arithmetic: 110.4 / 10.23 = 10.8, so 'more than ten times'."
+ ],
+ "sources_checked": "All four pages opened 19 Dec 2026 by A46 (search result, then web fetch). Do not say: when the coffins were opened, how they were opened, the coffin's length, which museum holds it today, any money value, any curse.",
+ "visual_note": "Scenes 3 to 7 need new visuals (nesting coffins, balance slam, black layer, pouring vessels); suggested new scene type 'tutcoffin' with modes nest, scale, pitch, pour. Generic Egyptian shapes only. Loop: last frame returns to the two plinths of frame 1."
+}
