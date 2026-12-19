@@ -1,3 +1,39 @@
+def _kr_latest(kind="lede"):
+    """Latest association rate (A33, 19 Dec), from src/static/data/local-rates.json via national_rate("pkr"), kept current by A04.
+    A04 stores the announced 24K rate per gram; 22K is calculated at 91.67% unless stored. Falls back to the dated 12 December record."""
+    from content_prices import national_rate
+    e, when = national_rate("pkr")
+    gr = (e or {}).get("gold", {})
+    if not e or "24" not in gr:
+        return None
+    c22 = "" if "22" in gr else " (calculated at 91.67%)"
+    g22 = gr.get("22", round(gr["24"] * 0.9167))
+    t24, t22 = gr["24"] * TOLA, g22 * TOLA
+    if kind == "faq":
+        return (f"The latest rate in our record, of {when}, was Rs {gr['24']:,} per gram for 24K, about Rs {t24:,.0f} per tola, and Rs {g22:,} per gram for 22K{c22}, "
+                f"about Rs {t22:,.0f} per tola, as announced by the All Pakistan Sarafa Gems and Jewellers Association. Check the day's rate with your jeweller before you pay.")
+    if kind == "key":
+        return (f"24K, {when}", f"Rs {t24:,.0f} per tola")
+    src = e.get("source_url", "")
+    cite = f' (<a href="{src}" rel="noopener" target="_blank">source</a>)' if src else ""
+    return (f'On {when} it was Rs {gr["24"]:,} per gram for 24K, about Rs {t24:,.0f} per tola, and Rs {g22:,} per gram for 22K{c22}, about Rs {t22:,.0f} per tola.</strong>{cite} '
+            'Per tola figures are the per gram rate multiplied by 11.6638, so they can differ by a few rupees from the announced tola rate.')
+
+
+def _kr_lede():
+    rec = ("On Saturday 12 December 2026 it was Rs 395,536 per tola and Rs 339,108 per 10 g for 24K, with gold at $3,730 an ounce internationally, "
+           "according to the association's rates reported by Business Recorder.")
+    head = ("<p><strong>The gold rate in Karachi is the sarafa rate announced each trading day by the All Pakistan Sarafa Gems and Jewellers Association, "
+            "quoted for 24K gold per tola and per 10 grams. ")
+    tail = ("The live card above shows today's value from the world price. The rate is the price of the gold only. "
+            "Jewellers add a making charge, and the karat of the piece decides how much of the 24K rate applies.</p>")
+    latest = _kr_latest()
+    if latest is None:
+        return (head + rec + "</strong> At 22K purity (91.67%) that 24K rate works out to about Rs 362,588 per tola and Rs 310,860 per 10 g. " + tail)
+    return (head + latest + " " + tail + "\n<p>" + rec.replace("it was", "the rate was", 1)
+            + " At 22K purity (91.67%) that works out to about Rs 362,588 per tola and Rs 310,860 per 10 g; the karat table further down uses these 12 December figures.</p>")
+
+
 _kr_t24 = 395536
 _kr_g10 = 339108
 _kr_hist = [["1 December 2026", "Rs 386,936", "Rs 331,735", "$3,644"],
@@ -13,7 +49,7 @@ _kr_ex = [[f"{k}K", money(g(k, "PKR"), "PKR", 0), money(g(k, "PKR") * TOLA, "PKR
 guide("gold-rate-in-karachi-today", "Gold Rate in Karachi Today: 24K, 22K per Tola and 10 Gram", "Gold rate in Karachi",
       "Gold rate in Karachi today per tola and 10 grams: the latest dated sarafa rate for 24K, 22K and 21K, who sets it, making charges and purity testing.",
       "tola", 8, live("PKR", "Karachi") + featured("gold-rate-in-karachi-today") + EX + f'''
-<p><strong>The gold rate in Karachi is the sarafa rate announced each trading day by the All Pakistan Sarafa Gems and Jewellers Association, quoted for 24K gold per tola and per 10 grams. On Saturday 12 December 2026 it was Rs 395,536 per tola and Rs 339,108 per 10 g for 24K, with gold at $3,730 an ounce internationally, according to the association's rates reported by Business Recorder.</strong> At 22K purity (91.67%) that 24K rate works out to about Rs 362,588 per tola and Rs 310,860 per 10 g. The live card above shows today's value from the world price. The rate is the price of the gold only. Jewellers add a making charge, and the karat of the piece decides how much of the 24K rate applies.</p>
+{_kr_lede()}
 
 <h2>Who sets the Karachi gold rate</h2>
 <p>The daily rate reported by Pakistan's newspapers is announced in Karachi. ARY News attributed the 3 December 2026 figures to the All Pakistan Sarafa Gems and Jewellers Association, and Dawn has reported its rates in the same way through 2025 and 2026. The Competition Commission of Pakistan, in its assessment of the gold market, describes the Karachi Sarafa Association as playing a central role in the daily rate announcements. The rate follows the international price per ounce and the rupee exchange rate, and the association publishes the international figure it used alongside the local one.</p>
@@ -51,12 +87,13 @@ guide("gold-rate-in-karachi-today", "Gold Rate in Karachi Today: 24K, 22K per To
 <h2>Receipts and records</h2>
 <p>A Karachi receipt should show the shop's name and address, the karat, the weight in tola and grams, the rate used and its date, the making charge and the total. Keep it with a photo of the piece and the test reading. Our guide on <a href="/guides/how-to-buy-gold-in-pakistan/">how to buy gold in Pakistan</a> covers the full process, and the <a href="/guides/gold-rate-in-lahore-today/">gold rate in Lahore</a> page covers Lahore's markets.</p>''',
       faqs=[("Who announces the gold rate in Karachi?", "The All Pakistan Sarafa Gems and Jewellers Association announces the daily 24K rate per tola and per 10 g. Newspapers such as Dawn and ARY News report it."),
-            ("What is the latest reported gold rate in Karachi?", "On 12 December 2026, 24K gold was Rs 395,536 per tola and Rs 339,108 per 10 g, according to the association's rates reported by Business Recorder. At 22K purity that is about Rs 362,588 per tola. Check the day's rate with your jeweller before you pay."),
+            ("What is the latest reported gold rate in Karachi?", _kr_latest("faq") or "On 12 December 2026, 24K gold was Rs 395,536 per tola and Rs 339,108 per 10 g, according to the association's rates reported by Business Recorder. At 22K purity that is about Rs 362,588 per tola. Check the day's rate with your jeweller before you pay."),
             ("How is the 22K rate worked out from the 24K rate?", "Multiply the 24K rate by 0.9167, the purity of 22K gold. The 3 December 2026 figures follow this: Rs 335,679 times 0.9167 is about Rs 307,716 per 10 g."),
             ("Is the gold rate the same in Karachi and Lahore?", "The association's daily rate is reported nationally and shops across Pakistan start from it. Ask each shop which rate it is applying and compare making charges.")],
       tools=[("/gold-price/pkr/", "Gold price in Pakistan"), ("/tools/gold-unit-converter/", "Unit Converter"), ("/tools/karat-purity-converter/", "Karat and Purity Converter")],
-      keyfigs=[("24K, 12 Dec 2026", "Rs 395,536 per tola"), ("1 tola", "11.6638 g"), ("22K purity", "91.67%")],
-      date="2026-12-07", updated="2026-12-14",
+      keyfigs=[_kr_latest("key") or ("24K, 12 Dec 2026", "Rs 395,536 per tola"), ("1 tola", "11.6638 g"), ("22K purity", "91.67%")],
+      date="2026-12-07", updated="2026-12-19",
+      corrections=[("2026-12-19", "The opening answer, the latest rate FAQ and the key figure gave only the 12 December rate on a page about today's rate. They now show the latest rate announced by the association, updated with each new announcement; the 12 December figures stay as a dated record.")],
       sources=[("Business Recorder: Gold price per tola gains Rs6,400 in Pakistan (APGJSA rates, 12 December 2026)", "https://www.brecorder.com/news/40453296/gold-price-per-tola-gains-rs6400-in-pakistan"),
                ("Business Recorder: Gold price per tola plunges Rs11,500 in Pakistan (APGJSA rates, 11 December 2026)", "https://www.brecorder.com/news/40453160/gold-price-per-tola-plunges-rs11500-in-pakistan"),
                ("ARY News: Gold surges to Rs401,936 per tola (All Pakistan Sarafa Gems and Jewellers Association, 5 December 2026)", "https://arynews.tv/gold-surges-to-rs401936-per-tola-as-international-prices-rally"),

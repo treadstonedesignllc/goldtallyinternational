@@ -4,23 +4,28 @@ def _lh_latest(kind="p"):
     from content_prices import national_rate
     e, when = national_rate("pkr")
     gr = (e or {}).get("gold", {})
-    if not e or "24" not in gr or "22" not in gr:
+    if not e or "24" not in gr:
         if kind == "faq":
             return "Lahore shops quote from the daily 24K rate announced by the All Pakistan Sarafa Gems and Jewellers Association. On 12 December 2026 it was Rs 395,536 per tola. Check the day's rate before you buy."
         if kind == "key":
             return ("24K, 12 Dec 2026", "Rs 395,536 per tola")
         return ""
+    calc = "22" not in gr
+    if calc:
+        # A33 19 Dec: A04 now stores only the announced 24K rate for PK; 22K is calculated at 91.67%, as on /gold-price/pkr/.
+        gr = dict(gr, **{"22": round(gr["24"] * 0.9167)})
+    c22 = " (calculated at 91.67%)" if calc else ""
     t24, t22 = gr["24"] * TOLA, gr["22"] * TOLA
     if kind == "faq":
         return (f"Lahore shops quote from the daily rate announced by the All Pakistan Sarafa Gems and Jewellers Association. The latest rate, of {when}, "
-                f"was Rs {gr['24']:,} per gram for 24K (about Rs {t24:,.0f} per tola) and Rs {gr['22']:,} per gram for 22K (about Rs {t22:,.0f} per tola), "
+                f"was Rs {gr['24']:,} per gram for 24K (about Rs {t24:,.0f} per tola) and Rs {gr['22']:,} per gram for 22K{c22} (about Rs {t22:,.0f} per tola), "
                 "before sales tax and making charges. Check the day's rate before you buy.")
     if kind == "key":
         return (f"24K, {when}", f"Rs {t24:,.0f} per tola")
     src = e.get("source_url", "")
     cite = f' (<a href="{src}" rel="noopener" target="_blank">source</a>)' if src else ""
     return (f'<p><strong>Latest association rate: on {when} it was Rs {gr["24"]:,} per gram for 24K, about Rs {t24:,.0f} per tola, '
-            f'and Rs {gr["22"]:,} per gram for 22K, about Rs {t22:,.0f} per tola</strong>{cite}, before sales tax and making charges. '
+            f'and Rs {gr["22"]:,} per gram for 22K{c22}, about Rs {t22:,.0f} per tola</strong>{cite}, before sales tax and making charges. '
             'Per tola figures are the per gram rate multiplied by 11.6638, so they can differ by a few rupees from the announced tola rate. '
             'The 12 December figures below are a dated record of how the rate is quoted.</p>')
 
@@ -37,8 +42,9 @@ for _t in (0.5, 1, 2, 5):
 guide("gold-rate-in-lahore-today", "Gold rate in Lahore today: tola rates and markets", "Gold rate in Lahore",
       "Gold rate in Lahore today: the daily sarafa rate per tola by karat, Sooha Bazar and the Walled City markets, making charges and the rules for selling gold.",
       "tola", 8, live("PKR", "Lahore") + featured("gold-rate-in-lahore-today") + EX + f'''
-<p><strong>The gold rate in Lahore starts from the daily sarafa rate for 24K gold announced by the All Pakistan Sarafa Gems and Jewellers Association, quoted per tola and per 10 grams. On 12 December 2026 that rate was Rs 395,536 per tola for 24K, which works out to about Rs 362,600 per tola for 22K and Rs 346,100 for 21K.</strong> Lahore jewellers add a making charge on top, and the karat of the piece decides how much of the 24K rate you pay for.</p>
 {_lh_latest()}
+<p><strong>The gold rate in Lahore starts from the daily sarafa rate for 24K gold announced by the All Pakistan Sarafa Gems and Jewellers Association, quoted per tola and per 10 grams. On 12 December 2026 that rate was Rs 395,536 per tola for 24K, which works out to about Rs 362,600 per tola for 22K and Rs 346,100 for 21K.</strong> Lahore jewellers add a making charge on top, and the karat of the piece decides how much of the 24K rate you pay for.</p>
+
 
 <h2>How the Lahore rate is set</h2>
 <p>Pakistan's daily gold rate is announced in Karachi and reported nationally by newspapers including Dawn and ARY News. Lahore shops quote from that rate. The city's trade body is the Lahore Division Sarafa and Jewelers Association, which asked the police for the procedures described further down this page. For the live figure converted from the world price, use the card above or our <a href="/gold-price/pkr/">gold price in Pakistan</a> page. Our <a href="/guides/gold-rate-in-karachi-today/">gold rate in Karachi</a> page shows the recent run of published rates.</p>

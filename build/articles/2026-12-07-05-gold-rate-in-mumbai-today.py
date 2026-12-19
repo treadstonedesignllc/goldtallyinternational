@@ -27,6 +27,21 @@ def _mb_latest():
             'The dated IBJA report figures below show how the rate is quoted.</p>')
 
 
+def _mb_lede():
+    """Answer-first lede (A33, 19 Dec): the latest IBJA rate leads; the 11 December report figures stay as the dated record below."""
+    from content_prices import national_rate
+    e, when = national_rate("inr")
+    g = (e or {}).get("gold", {})
+    head = "<p><strong>The gold rate in Mumbai is usually quoted from the India Bullion and Jewellers Association (IBJA), which publishes benchmark rates from its base in Zaveri Bazaar every trading day. "
+    tail = " A jeweller's bill then adds a making charge and 3% GST, so the price you pay for jewellery is higher than the benchmark.</p>"
+    if not e or "22" not in g or "24" not in g:
+        return (head + "IBJA's daily bullion report dated 11 December 2026 gave PM rates of ₹1,29,157 per 10 g (₹12,916 per gram) for 999 (24K) gold and ₹1,18,308 per 10 g (₹11,831 per gram) for 916 (22K) gold, before GST.</strong>" + tail)
+    src = e.get("source_url", "")
+    cite = f' (<a href="{src}" rel="noopener" target="_blank">source</a>)' if src else ""
+    return (head + f'On {when} the IBJA rate was ₹{_mb_inr(g["24"])} per gram (₹{_mb_inr(g["24"] * 10)} per 10 g) for 24K (999) '
+            f'and ₹{_mb_inr(g["22"])} per gram (₹{_mb_inr(g["22"] * 10)} per 10 g) for 22K (916), before GST.</strong>{cite}' + tail)
+
+
 _mb = [("999 (24K)", 128701, 129157), ("995", 128186, 128640), ("916 (22K)", 117890, 118308), ("750 (18K)", 96526, 96868), ("585 (14K)", 75290, 75557)]
 _mb_rows = [[n, f"₹{round(a / 10):,}", f"₹{round(b / 10):,}", f"₹{b:,}"] for n, a, b in _mb]
 _mb_bill = []
@@ -39,15 +54,14 @@ for _w in (5, 10, 20):
 guide("gold-rate-in-mumbai-today", "Gold rate in Mumbai today: IBJA rates, GST and HUID", "Gold rate in Mumbai",
       "Gold rate in Mumbai today: how IBJA sets the benchmark from Zaveri Bazaar, recent 24K and 22K rates per gram, how GST and making charges build the bill.",
       "bill", 8, live("INR", "Mumbai") + featured("gold-rate-in-mumbai-today") + f'''
-<p><strong>The gold rate in Mumbai is usually quoted from the India Bullion and Jewellers Association (IBJA), which publishes benchmark rates from its base in Zaveri Bazaar every trading day. IBJA's daily bullion report dated 11 December 2026 gave PM rates of ₹1,29,157 per 10 g (₹12,916 per gram) for 999 (24K) gold and ₹1,18,308 per 10 g (₹11,831 per gram) for 916 (22K) gold, before GST.</strong> A jeweller's bill then adds a making charge and 3% GST, so the price you pay for jewellery is higher than the benchmark.</p>
-{_mb_latest()}
+{_mb_lede()}
 
 <h2>Who sets the gold rate in Mumbai</h2>
 <p>IBJA describes itself as the apex association for bullion and jewellery associations in India. It traces its history to 1919, has offices in 29 states, and its head office is on 2nd Agiary Lane in Zaveri Bazaar, Mumbai. IBJA publishes gold rates twice a day, labelled AM and PM, for five purities: 999, 995, 916, 750 and 585, quoted per 10 grams, plus silver 999 per kilogram. It does not publish rates on Saturdays, Sundays or exchange holidays.</p>
 <p>The rates carry official weight. IBJA states that they are the benchmark for issuing sovereign gold bonds under Ministry of Finance and Reserve Bank of India notifications, and for lending against jewellery by banks and non bank lenders under RBI rules. A jeweller's retail rate is its own decision, so ask which rate the shop is using and how it compares with IBJA's latest figure.</p>
 
 <h2>Recent IBJA rates</h2>
-<p>The table shows IBJA PM (closing) rates from its daily bullion reports dated 10 and 11 December 2026. IBJA quotes per 10 g and states that the rates exclude GST; the per gram figures are the per 10 g rate divided by 10 and rounded. They are a dated record, not today's rate.</p>
+<p>The table shows IBJA PM (closing) rates from its daily bullion reports dated 10 and 11 December 2026. IBJA quotes per 10 g and states that the rates exclude GST; the per gram figures are the per 10 g rate divided by 10 and rounded. They are a dated record, not today's rate. On 11 December 2026 the PM rate was ₹1,29,157 per 10 g (₹12,916 per gram) for 999 (24K) and ₹1,18,308 per 10 g (₹11,831 per gram) for 916 (22K).</p>
 {tbl(["Purity", "10 Dec 2026 PM, per gram", "11 Dec 2026 PM, per gram", "11 Dec 2026 PM, per 10 g"], _mb_rows, "IBJA gold rates, 10 and 11 December 2026 (PM, excluding GST)")}
 <p>The rate moves with the international price, the rupee and import duty. From 13 May 2026 India raised the import duty on gold from 6% to 15% (10% basic customs duty plus 5% agriculture infrastructure and development cess), Khaleej Times and Business Today reported, citing a CBIC notification. That lifted the Indian price relative to the world price. For a live figure, see the card above or our <a href="/gold-price/inr/">gold price in India</a> page. Duty also applies to gold that travellers bring in above their allowance; see <a href="/guides/bringing-gold-to-india-from-abroad/">how much gold you can bring to India</a>.</p>
 
@@ -76,7 +90,7 @@ guide("gold-rate-in-mumbai-today", "Gold rate in Mumbai today: IBJA rates, GST a
             ("Does IBJA publish rates on weekends?", "No. IBJA does not publish rates on Saturdays, Sundays or exchange holidays, so a weekend quote is not a fresh IBJA rate. Ask the jeweller which rate it is using.")],
       tools=[("/gold-price/inr/", "Gold price in India"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator"), ("/tools/karat-purity-converter/", "Karat and Purity Converter")],
       keyfigs=[("22K, 11 Dec 2026 PM", "₹11,831 per gram"), ("GST on gold", "3%"), ("Import duty from May 2026", "15%")],
-      date="2026-12-07", updated="2026-12-15",
+      date="2026-12-07", updated="2026-12-19",
       corrections=[("2026-12-15", "The cash limit cited only the Income-tax Act, 1961; it now notes that the Income-tax Act, 2025 replaced it on 1 April 2026. The opening answer now also shows the latest IBJA benchmark, updated with each new rate, as well as the dated 11 December report.")],
       sources=[("IBJA: Bullion Daily Report, 11 December 2026 (AM and PM rates, excluding GST)", "https://www.ibja.co/Upload/IBJA_Bullion%20Daily%20Report%20-%2011-12-2026.pdf"),
                ("IBJA: Bullion Daily Report, 10 December 2026", "https://www.ibja.co/Upload/IBJA_Bullion%20Daily%20Report%20-%2010-12-2026.pdf"),
