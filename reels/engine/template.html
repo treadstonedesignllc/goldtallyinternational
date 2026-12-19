@@ -11810,14 +11810,16 @@ function buildHoop(el, sc) {
   }
   if (o.mode === "discs") {
     hpBg(cl, n, true);
-    // a close-up of the base: two stacked bands
-    cl.insertAdjacentHTML("beforeend",
-      '<path d="M120 150 L120 290 A348 40 0 0 0 816 290 L816 150Z" fill="url(#hpband' + n + ')" stroke="#7A5210" stroke-width="6"/><ellipse cx="468" cy="150" rx="348" ry="40" fill="#FFE7A0" stroke="#7A5210" stroke-width="6"/>' +
-      '<path d="M60 340 L60 500 A408 46 0 0 0 876 500 L876 340Z" fill="url(#hpband' + n + ')" stroke="#7A5210" stroke-width="6"/><path d="M60 340 A408 46 0 0 0 876 340" fill="none" stroke="#7A5210" stroke-width="6"/>' +
-      '<path d="M120 290 A348 40 0 0 0 816 290" fill="none" stroke="#FFF6D2" stroke-width="3" opacity=".6"/>');
-    o.top = []; for (let r = 0; r < 5; r++) for (let c = 0; c < 15; c++) { const x = 160 + c * 42 + (r % 2 ? 10 : 0), y = 196 + r * 20; o.top.push(svgEl("rect", { x, y, width: 28, height: 6, rx: 3, fill: "#6A4410", opacity: 0 }, cl)); }
-    o.slots = []; for (let r = 0; r < 2; r++) for (let c = 0; c < 13; c++) { if (r === 1 && c === 12) continue; const x = 100 + c * 58, y = 404 + r * 46; o.slots.push(svgEl("rect", { x, y, width: 46, height: 12, rx: 5, fill: "none", stroke: "#6A4410", "stroke-width": 3, "stroke-dasharray": "6 5", opacity: 0 }, cl)); }
-    o.etch = svgEl("rect", { x: 100, y: 404, width: 0, height: 12, rx: 5, fill: "#5A3608" }, cl);
+    // a close-up of the base: two stacked bands. The bottom band rises in, the top band drops onto it on "two"
+    o.bot = svgEl("g", {}, cl);
+    o.bot.innerHTML = '<path d="M60 340 L60 500 A408 46 0 0 0 876 500 L876 340Z" fill="url(#hpband' + n + ')" stroke="#7A5210" stroke-width="6"/><path d="M60 340 A408 46 0 0 0 876 340" fill="none" stroke="#7A5210" stroke-width="6"/>';
+    o.topG = svgEl("g", {}, cl);
+    o.topG.innerHTML = '<path d="M120 150 L120 290 A348 40 0 0 0 816 290 L816 150Z" fill="url(#hpband' + n + ')" stroke="#7A5210" stroke-width="6"/><ellipse cx="468" cy="150" rx="348" ry="40" fill="#FFE7A0" stroke="#7A5210" stroke-width="6"/><path d="M120 290 A348 40 0 0 0 816 290" fill="none" stroke="#FFF6D2" stroke-width="3" opacity=".6"/>';
+    o.top = []; for (let r = 0; r < 5; r++) for (let c = 0; c < 15; c++) { const x = 160 + c * 42 + (r % 2 ? 10 : 0), y = 196 + r * 20; o.top.push(svgEl("rect", { x, y, width: 28, height: 6, rx: 3, fill: "#6A4410", opacity: 0 }, o.topG)); }
+    o.slots = []; for (let r = 0; r < 2; r++) for (let c = 0; c < 13; c++) { if (r === 1 && c === 12) continue; const x = 100 + c * 58, y = 404 + r * 46; o.slots.push(svgEl("rect", { x, y, width: 46, height: 12, rx: 5, fill: "none", stroke: "#6A4410", "stroke-width": 3, "stroke-dasharray": "6 5", opacity: 0 }, o.bot)); }
+    o.dust = svgEl("g", { opacity: 0 }, cl); o.dust.innerHTML = [[110, 330], [200, 318], [736, 318], [826, 330], [468, 312]].map(([x, y]) => '<circle cx="' + x + '" cy="' + y + '" r="18" fill="#FFF2C4" opacity=".7"/>').join("");
+    o.tYr = lakePill(s, 468, 60, 260, "#F0C75A", "#1B120C", sc.year_label || "Since 2022", 38);
+    o.etch = svgEl("rect", { x: 100, y: 404, width: 0, height: 12, rx: 5, fill: "#5A3608" }, o.bot);
     o.spark = svgEl("g", { opacity: 0 }, cl); o.spark.innerHTML = '<circle r="16" fill="#FFFFFF"/><circle r="30" fill="#FFF2A0" opacity=".45"/>' + [0, 60, 120, 180, 240, 300].map(a => '<path d="M0 0 L' + (Math.cos(a * Math.PI / 180) * 40).toFixed(1) + ' ' + (Math.sin(a * Math.PI / 180) * 40).toFixed(1) + '" stroke="#FFE27A" stroke-width="4"/>').join("");
     o.tTop = lakePill(s, 468, 60, 420, "#FFFFFF", "#1B120C", sc.top_label || "The first 75 champions", 36);
     o.tNew = lakePill(s, 240, 596, 420, "#F0C75A", "#1B120C", sc.new_label || "The new champion's name", 32);
@@ -11888,7 +11890,12 @@ function drawHoop(o, sc, lt) {
     return;
   }
   if (o.mode === "discs") {
-    const t0 = cueT(sc, sc.top_cue || "75", .6), e0 = cueT(sc, sc.etch_cue || "etched", t0 + 1.5), r0 = cueT(sc, sc.room_cue || "25", e0 + 1.4);
+    const t0 = cueT(sc, sc.top_cue || "75", .6), e0 = cueT(sc, sc.etch_cue || "etched", t0 + 1.5), r0 = cueT(sc, sc.room_cue || "25", e0 + 1.4), y0 = cueT(sc, sc.year_cue || "2022", .3), d0 = cueT(sc, sc.two_cue || "two", y0 + .8);
+    const bq = eb(prog(lt, 0, .6)), dq = prog(lt, d0 - .25, .35), land = eo(clamp(dq, 0, 1)) * (dq < 1 ? 1 : 1);
+    o.bot.setAttribute("transform", "translate(0 " + (420 * (1 - bq)).toFixed(1) + ")");
+    o.topG.setAttribute("transform", "translate(0 " + (-520 * (1 - land)).toFixed(1) + ")"); o.topG.setAttribute("opacity", dq > 0 ? 1 : 0);
+    const pq = prog(lt, d0 + .1, .5); o.dust.setAttribute("opacity", (pq > 0 && pq < 1 ? 1 - pq : 0).toFixed(2)); o.dust.setAttribute("transform", "translate(468 320) scale(" + (1 + .8 * pq).toFixed(2) + ") translate(-468 -320)");
+    popIn(o.tYr, eb(prog(lt, y0 - .1, .45)) * (1 - eo(prog(lt, t0 - .4, .3))), 468, 60);
     o.top.forEach((m, k) => m.setAttribute("opacity", (eo(prog(lt, t0 - .2 + k * .012, .2)) * .85).toFixed(2)));
     const eq = eo(prog(lt, e0 - .1, .9));
     o.etch.setAttribute("width", (46 * eq).toFixed(1));

@@ -11,19 +11,70 @@
    "type": "story",
    "setting": "stadium",
    "camera": "punch",
-   "prop": {"type": "hooptrophy", "pos": "right", "size": 380, "new_cue": "brand"},
+   "prop": {
+    "type": "hooptrophy",
+    "pos": "right",
+    "size": 380,
+    "new_cue": "brand"
+   },
    "title": "A brand new golden trophy, every single year.",
-   "highlight": ["new", "every"],
-   "characters": [{"who": "tally", "pos": "center", "expr": "surprised", "pose": "point"}],
-   "sfx": [{"at": "The", "s": "whoosh"}, {"at": "brand", "s": "impact"}, {"at": "every", "s": "coin"}, {"at": "year.", "s": "pop"}],
+   "highlight": [
+    "new",
+    "every"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "The",
+     "s": "whoosh"
+    },
+    {
+     "at": "brand",
+     "s": "impact"
+    },
+    {
+     "at": "every",
+     "s": "coin"
+    },
+    {
+     "at": "year.",
+     "s": "pop"
+    }
+   ],
    "say": "The NBA's golden trophy is brand new, every single year."
   },
   {
    "type": "story",
    "setting": "stadium",
-   "characters": [{"who": "tally", "pos": "center", "expr": "thinking", "pose": "shrug", "emote": "question"}],
-   "bubble": {"who": "tally"},
-   "sfx": [{"at": "So", "s": "whoosh2"}, {"at": "go?", "s": "ding"}],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "shrug",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "So",
+     "s": "whoosh2"
+    },
+    {
+     "at": "go?",
+     "s": "ding"
+    }
+   ],
    "say": "So where does last year's trophy go?"
   },
   {
@@ -36,8 +87,33 @@
    "silver_label": "Sterling silver",
    "gold_label": "24 karat gold overlay",
    "lb_label": "About 30 pounds",
-   "with": {"who": "tally", "expr": "happy", "pose": "explain"},
-   "sfx": [{"at": "First,", "s": "whoosh"}, {"at": "silver,", "s": "pop"}, {"at": "24", "s": "riser"}, {"at": "gold.", "s": "coin"}, {"at": "30", "s": "impact"}],
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "First,",
+     "s": "whoosh"
+    },
+    {
+     "at": "silver,",
+     "s": "pop"
+    },
+    {
+     "at": "24",
+     "s": "riser"
+    },
+    {
+     "at": "gold.",
+     "s": "coin"
+    },
+    {
+     "at": "30",
+     "s": "impact"
+    }
+   ],
    "say": "First, what is it? Sterling silver, covered in 24 karat gold. It weighs about 30 pounds."
   },
   {
@@ -52,8 +128,29 @@
    "keep_label": "KEPT FOR GOOD",
    "year_from": 1977,
    "year_to": 2026,
-   "with": {"who": "tally", "expr": "surprised", "pose": "point"},
-   "sfx": [{"at": "1977", "s": "ding"}, {"at": "every", "s": "riser"}, {"at": "keep", "s": "impact"}, {"at": "good.", "s": "coin"}],
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "1977",
+     "s": "ding"
+    },
+    {
+     "at": "every",
+     "s": "riser"
+    },
+    {
+     "at": "keep",
+     "s": "impact"
+    },
+    {
+     "at": "good.",
+     "s": "coin"
+    }
+   ],
    "say": "Since the 1977 Finals, the league has made a new one every year, so the champions can keep theirs for good."
   },
   {
@@ -66,8 +163,29 @@
    "old_label": "Until 1983",
    "year_label": "1984",
    "who_label": "The third commissioner",
-   "with": {"who": "tally", "expr": "confident", "pose": "explain"},
-   "sfx": [{"at": "Walter", "s": "pop"}, {"at": "1984,", "s": "whoosh2"}, {"at": "Larry", "s": "ding"}, {"at": "third", "s": "pop"}],
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "Walter",
+     "s": "pop"
+    },
+    {
+     "at": "1984,",
+     "s": "whoosh2"
+    },
+    {
+     "at": "Larry",
+     "s": "ding"
+    },
+    {
+     "at": "third",
+     "s": "pop"
+    }
+   ],
    "say": "It was named after Walter Brown until 1983. Since 1984, it's the Larry O'Brien Trophy, after the league's third commissioner."
   },
   {
@@ -81,15 +199,47 @@
    "new_label": "Each new champion",
    "room_label": "Room for 25 more",
    "riser": true,
-   "with": {"who": "tally", "expr": "surprised", "pose": "cheer"},
-   "sfx": [{"at": "twist.", "s": "whoosh"}, {"at": "two", "s": "pop"}, {"at": "75", "s": "riser"}, {"at": "etched", "s": "coin"}, {"at": "25", "s": "impact"}],
-   "say": "Here's the twist. Since 2022, the base has two discs. The top one lists the first 75 champions. Each new champion's name is etched on the bottom disc, with room for 25 more."
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "whoosh"
+    },
+    {
+     "at": "2022,",
+     "s": "ding"
+    },
+    {
+     "at": "two",
+     "s": "impact"
+    },
+    {
+     "at": "75",
+     "s": "riser"
+    },
+    {
+     "at": "etched",
+     "s": "coin"
+    },
+    {
+     "at": "25",
+     "s": "impact"
+    }
+   ],
+   "say": "Here's the twist. Since 2022, the base has two discs. The top one lists the first 75 champions. Each new champion's name is etched on the bottom disc, with room for 25 more.",
+   "year_cue": "2022,",
+   "two_cue": "two",
+   "year_label": "Since 2022"
   },
   {
    "type": "hoop",
    "mode": "versus",
    "title": "Football is different",
-   "left_cue": "World",
+   "left_cue": "Football",
    "back_cue": "back.",
    "right_cue": "Basketball",
    "keep_cue": "keep",
@@ -97,31 +247,87 @@
    "right_label": "Basketball",
    "back_label": "HANDED BACK",
    "keep_label": "KEPT",
-   "with": {"who": "tally", "expr": "happy", "pose": "point"},
-   "sfx": [{"at": "World", "s": "whoosh"}, {"at": "back.", "s": "impact"}, {"at": "Basketball", "s": "whoosh2"}, {"at": "keep", "s": "coin"}],
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "Football",
+     "s": "whoosh"
+    },
+    {
+     "at": "back.",
+     "s": "impact"
+    },
+    {
+     "at": "Basketball",
+     "s": "whoosh2"
+    },
+    {
+     "at": "keep",
+     "s": "coin"
+    }
+   ],
    "say": "Football is different. World Cup winners hand the gold original back. Basketball champions keep the real thing."
   },
   {
    "type": "statement",
    "kicker": "The rule",
    "text": "Some gold trophies are lent. This one is made to be kept.",
-   "highlight": ["lent.", "kept."],
+   "highlight": [
+    "lent.",
+    "kept."
+   ],
    "riser": true,
-   "with": {"who": "tally", "expr": "happy", "pose": "point"},
-   "sfx": [{"at": "lent.", "s": "pop"}, {"at": "kept.", "s": "ding"}],
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "lent.",
+     "s": "pop"
+    },
+    {
+     "at": "kept.",
+     "s": "ding"
+    }
+   ],
    "say": "So some gold trophies are only lent. This one is made to be kept."
   },
   {
    "type": "end",
    "line": "A new trophy, every year",
    "cta": "Follow Tally for a new gold story every day",
-   "with": {"who": "tally", "expr": "happy", "pose": "wave"},
-   "sfx": [{"at": "curious,", "s": "ding"}, {"at": "golden.", "s": "coin"}],
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "curious,",
+     "s": "ding"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
    "say": "I'm Tally. Stay curious, and stay golden."
   }
  ],
  "caption": "The NBA's golden trophy is brand new every single year.\n\nThe Larry O'Brien Trophy is sterling silver with a 24 karat gold overlay, and today's version stands 25.5 inches tall and weighs about 30 pounds. Since the 1977 Finals, the league has had a new one made every year so the champions can keep theirs for good, so last year's trophy simply stays with last year's winners.\n\nIt was named after Walter Brown through the 1983 Finals, and since 1984 it has carried the name of Larry O'Brien, the league's third commissioner. Since 2022 the base has two discs: the top one lists the first 75 champions, and each new champion's name is etched on the bottom disc, which has space for the next 25.\n\nFootball works the other way: World Cup winners hand the gold original back and keep a gold-plated bronze copy.\n\nHow many champions' names fit on the bottom disc? Guess before the end.\n\nFollow for a new gold story every day.",
- "hashtags": ["#gold", "#nba", "#basketball", "#trophy", "#goldfacts"],
+ "hashtags": [
+  "#gold",
+  "#nba",
+  "#basketball",
+  "#trophy",
+  "#goldfacts"
+ ],
  "link": "https://www.goldtallyinternational.com/guides/gold-plated-vs-gold-filled-vs-vermeil/?utm_source=instagram&utm_medium=social&utm_campaign=tally-nba-trophy",
  "sources": [
   "NBA Communications, 12 May 2022, NBA introduces new lineup of postseason hardware featuring an evolution of the Larry O'Brien Trophy (opened by the slot 1 builder 2026-12-19 via search then fetch): \"stands 25.5 inches tall and weighs approximately 30 pounds\"; \"The 24k gold vermeil has been masked to reveal sterling silver\"; \"named after Larry O'Brien since 1984, honors the NBA's third commissioner\"; \"The top disc lists the first 75 NBA champions\"; \"the name of each NBA champion will be etched on the bottom disc of each new trophy\"; \"enough space to display the next 25 NBA champions\". https://pr.nba.com/nba-introduces-new-lineup-of-postseason-hardware-featuring-an-evolution-of-the-larry-obrien-trophy/",
