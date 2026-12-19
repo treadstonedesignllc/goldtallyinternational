@@ -172,7 +172,7 @@ CUR_PAGES = [
       ("What does 10K mean on Canadian jewellery?", "10K gold is 10 parts gold in 24, or 41.7% pure. Canadian rules also allow it to be marked .417. Multiply the weight by 0.417 to get the pure gold it contains."),
       ("Does gold have to be stamped in Canada?", "No. Under the Precious Metals Marking Act a quality mark is voluntary. If a quality mark such as 14K is applied, the item must also carry a registered or applied-for Canadian trademark."),
       ("How pure is a Gold Maple Leaf coin?", "The standard 1 oz Gold Maple Leaf from the Royal Canadian Mint is 99.99% pure gold, weighs 31.11 g and has a $50 face value. It meets the CRA purity test for GST/HST exempt precious metal.")]),
-    ("aud", "AUD", "Australian dollars", "Gold Price Today in Australia: Per Gram and Ounce in AUD", "Gold price in Australia today: per gram (24K, 18ct, 9ct) and ounce in AUD",
+    ("aud", "AUD", "Australian dollars", "Gold Spot Price Australia Today: AUD Per Ounce and Gram", "Gold spot price in Australia today: per ounce and gram (24K, 18ct, 9ct) in AUD",
      "Gold per ounce, gram and kilo in Australian dollars, from 24K to 9K, with history.",
      ["<strong>The gold price in Australia is the world spot price converted to Australian dollars: there is no separate national gold rate.</strong> Dealers quote per troy ounce, per gram and per kilo, and buyers of jewellery and scrap usually quote a price per gram for each karat. Jewellery is mostly 9ct, 14ct and 18ct.",
       "The Perth Mint, operated by Gold Corporation and wholly owned by the Government of Western Australia, issues the Australian Kangaroo bullion coin. The 1 oz coin contains one troy ounce of 99.99% pure gold and is legal tender with a face value of A$100 (<a href='https://www.perthmint.com/shop/bullion/bullion-coins/australian-kangaroo-2026-1oz-gold-bullion-coin/' rel='noopener' target='_blank'>Perth Mint</a>). The Reserve Bank of Australia also holds gold in the country's reserves: in December 2026 it said it had sold around 36 tonnes, a little under half of its 80 tonnes, as explained in <a href='/guides/reserve-bank-of-australia-gold-sale/'>why the Reserve Bank of Australia sold 36 tonnes of gold</a>.",
@@ -1331,6 +1331,12 @@ def seo_desc(slug, code, plural, h1):
         day = f'{REF["updated"].day} {REF["updated"].strftime("%b")}'
         return (f"{day}: 21K gold {m(ref_karat_g(21))} a gram, 24K {m(ref_karat_g(24))}, gold pound (8 g of 21K) {m(ref_karat_g(21) * 8)}. "
                 "Live price in Egyptian pounds, with masna'eya and VAT rules.")
+    if slug == "aud" and ref_has("AUD"):
+        # Dated spot per ounce and per gram by karat first in the snippet (A41, 19 Dec, queue row 51; "gold spot price australia" 11 at 45.5, "gold price aud" 16, "australian gold price" 10, "australian dollar gold price" 10, "gold aud" 9); refreshed at every build
+        m = lambda v: money_ref(v, "AUD")
+        day = f'{REF["updated"].day} {REF["updated"].strftime("%b")}'
+        return (f"{day}: gold spot {m(REF['oz'])} an ounce, 24K {m(ref_karat_g(24))} a gram, 18ct {m(ref_karat_g(18))}, 9ct {m(ref_karat_g(9))}. "
+                "Live in Australian dollars, with GST rules.")
     if slug == "try" and ref_has("TRY"):
         # Dated gram altın, 22 ayar and çeyrek first in the snippet (A41, 18 Dec, queue row 28; "turkish gold prices" 7 at 14.4, "1 lira gold price" 4 at 9.5, "current gram gold price try" 2 at 7.0); refreshed at every build
         m = lambda v: money_ref(v, "TRY", 0)
@@ -1630,9 +1636,10 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
         # Answer-first dated lede for "gold price today in Australia" and per gram by karat (A41, 12 Dec, most-impressions page, queue row 51)
         d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
         m = lambda v: money_ref(v, "AUD")
-        lede = (f"<strong>Gold price today in Australia: at the last reported price ({d}), one troy ounce of pure gold was {m(REF['oz'])}, "
+        lede = (f"<strong>Gold spot price in Australia today: at the last reported price ({d}), one troy ounce of pure gold was {m(REF['oz'])}, "
                 f"24K gold {m(ref_karat_g(24))} per gram, 18ct {m(ref_karat_g(18))}, 14ct {m(ref_karat_g(14))} and 9ct {m(ref_karat_g(9))}, the gold value before the dealer's margin.</strong> "
                 "The board below updates live with the time of each price, per gram, ounce and kilo. No GST applies to investment bullion of 99.5% or finer; jewellery prices include 10% GST. "
+                "The spot price is the world price for gold traded now, converted to Australian dollars at the current exchange rate (<a href='/guides/gold-spot-price-explained/'>gold spot price explained</a>). "
                 "For the same karats in other currencies see the <a href='/gold-price/9k/'>9ct gold price</a> and the <a href='/gold-price/18k/'>18K gold price</a>.")
         faqs = [("What is the gold price per gram in Australia today?",
                  f"At the last reported price ({d}), the gold value was {m(ref_karat_g(24))} per gram of 24K, {m(ref_karat_g(22))} of 22K, {m(ref_karat_g(18))} of 18ct, "
