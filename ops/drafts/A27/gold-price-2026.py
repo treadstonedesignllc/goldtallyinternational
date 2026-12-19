@@ -79,7 +79,7 @@ guide("gold-price-2026", "Gold price in 2026: the year in data, USD and BAJUS", 
 <ul>
 <li>The second quarter average, US$ {dict(_g26_wgc)["Q2 2026"]:,.1f}, was 8% lower than the first quarter record, the World Gold Council reported.</li>
 <li>The World Gold Council called the third quarter average "the third strongest quarterly average price on record and 23% higher y/y".</li>
-<li>Total gold demand in the third quarter, including over-the-counter trading, was 1,369 tonnes, 1% lower than a year earlier, and demand in the first three quarters was worth a record US$ 566 billion (World Gold Council).</li>
+<li>Total gold demand in the third quarter, including over-the-counter trading, was 1,369 tonnes, 1% lower than a year earlier, and demand in the first three quarters was worth US$ 566 billion (World Gold Council).</li>
 </ul>
 
 <h2>Bangladesh: every BAJUS 22K change in 2026</h2>
@@ -101,7 +101,7 @@ guide("gold-price-2026", "Gold price in 2026: the year in data, USD and BAJUS", 
 {tbl(["Month", "BAJUS changes"], _g26_mrows, "Number of BAJUS 22K changes per month in 2026, from " + _g26_day(_g26_first["effective"]))}
 
 <h2>2026 high and low in local units</h2>
-<p>Per gram is the per bhori rate divided by 11.664 and rounded to the nearest taka; per 10 g is that per gram figure times 10. One tola (11.6638 g) is within a gram's rounding of one bhori, so the per bhori column also serves for tola. See <a href="/guides/gold-facts-and-figures/">gold facts and figures</a> for the units.</p>
+<p>Per gram is the per bhori rate divided by 11.664 and rounded to the nearest taka; per 10 g is that per gram figure times 10. One tola is 11.6638 g and one bhori 11.664 g, so the per bhori columns also serve as per tola figures. See <a href="/guides/gold-facts-and-figures/">gold facts and figures</a> for the units.</p>
 {tbl(["Grade", "High per bhori", "Low per bhori", "High per gram", "Low per gram", "High per 10 g", "Low per 10 g"], _g26_lrows, "BAJUS 2026 high and low by grade, VAT included")}
 
 <h2>Download and reuse the data</h2>
@@ -124,3 +124,33 @@ guide("gold-price-2026", "Gold price in 2026: the year in data, USD and BAJUS", 
           ("The Business Standard: Gold price falls Tk 7,115 per bhori after four hikes (29 August 2026)", "https://www.tbsnews.net/bangladesh/gold-price-falls-tk-7115-bhori-after-four-hikes-1527536"),
           ("bdnews24: Gold prices plunge, fall by Tk 10,964 per Bhori in a day (20 November 2026)", "https://bdnews24.com/business/avhsllim7i"),
       ])
+
+
+# Dataset node (A35, 19 Dec 2026): the 2026 slice of our BAJUS record, published by our Organization under CC BY 4.0.
+# Scoped to the BAJUS figures only: the WGC quarterly averages are not ours to license, so they stay out of this node.
+# isBasedOn points to the full record's Dataset on /guides/bajus-gold-price-history/ so search engines see one series, not two.
+import registry as _g26_r
+_g26_r.PAGES[-1]["schema"].append({
+    "@context": "https://schema.org", "@type": "Dataset",
+    "@id": _g26_r.DOMAIN + "/guides/gold-price-2026/#dataset",
+    "name": "BAJUS gold price changes in 2026",
+    "description": ("Every retail gold price change announced by the Bangladesh Jewellers Association (BAJUS) from "
+                    + _g26_day(_g26_first["effective"], True) + ", with the 22K, 21K, 18K and traditional gold rates in Bangladeshi taka per bhori "
+                    "(11.664 g, VAT included), the date each rate took effect, and a link to the news report each row was read from."),
+    "url": _g26_r.DOMAIN + "/guides/gold-price-2026/",
+    "creator": _g26_r.ORG_REF, "publisher": _g26_r.ORG_REF,
+    "isAccessibleForFree": True, "inLanguage": "en",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "creditText": "Source: Gold Tally International, " + _g26_r.DOMAIN + "/guides/gold-price-2026/",
+    "isBasedOn": {"@id": _g26_r.DOMAIN + "/guides/bajus-gold-price-history/#dataset"},
+    "datePublished": _g26_pub, "dateModified": max(_g26_pub, _g26_upd),
+    "temporalCoverage": _g26_first["effective"] + "/" + _g26_last["effective"],
+    "spatialCoverage": {"@type": "Country", "name": "Bangladesh"},
+    "keywords": ["BAJUS", "gold price 2026", "Bangladesh", "bhori", "22 carat"],
+    "variableMeasured": ["22K gold rate, BDT per bhori", "21K gold rate, BDT per bhori", "18K gold rate, BDT per bhori",
+                         "Traditional gold rate, BDT per bhori"],
+    "distribution": [
+        {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": _g26_r.DOMAIN + "/data/bajus-history.csv"},
+        {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": _g26_r.DOMAIN + "/data/bajus-history.json"},
+    ],
+})

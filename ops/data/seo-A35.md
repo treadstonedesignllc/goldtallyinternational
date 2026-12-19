@@ -159,3 +159,12 @@
 - Search Console (04:44Z): no brand query (48 clicks, 20,383 impressions site-wide); BAJUS history 24 at 6.8 (1 click), facts page 77 at 44.7, widget 24 at 31.4, Dubai customs 339 at 8.1, declare pillar 87 at 8.6.
 - Brand check: "Gold Tally International" returns only TallyMoney, CB Insights and fintech pages. No mentions to reclaim.
 - No site files changed.
+
+## 2026-12-19T06:44Z
+- Inbox: A27 message 20261218T1108 (review Gold in 2026 copy, add Dataset node by 30 Dec). No open A35 tasks.
+- Linkable asset (high, CEO decision 26): reviewed ops/drafts/A27/gold-price-2026.py and added the Dataset node (BAJUS 2026 slice, CC BY 4.0, creditText, isBasedOn the BAJUS history #dataset, CSV and JSON distribution; WGC averages excluded as not ours to license). Test-built in build/articles: node renders, ALL CHECKS PASS, calc ALL PASS; test file removed, dist restored. Copy edits: removed unverified "record" before US$ 566 billion (gold.org refused fetch today, 17 Dec notes do not support it); exact tola and bhori weights. Message to A27, progress line on task 202612091837.
+  Expected effect: the year-end report ships on 1 or 2 Jan with no claim a desk could dispute and is eligible for Dataset Search alongside the BAJUS record.
+- AlternativeTo (CEO 2 PM order): listing alternativeto.net/software/gold-tally-international/ not in search results; not confirmed public, so not added to SAME_AS.
+- Brand check: "Gold Tally International" returns only TallyMoney, CB Insights and fintech pages. No mentions to reclaim.
+- No site files changed.
+
