@@ -1,1 +1,329 @@
-{}
+{
+ "id": "sample-78",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "practical",
+ "music": "upbeat",
+ "title": "The purest gold makes the worst everyday ring.",
+ "lesson": "Pure gold scores only 2 to 2.5 on the Mohs hardness scale, about as hard as a fingernail (Queensborough Community College, CUNY: fingernail 2). A pure gold ring could easily bend out of shape on the finger, so jewellers alloy gold with metals such as copper and zinc to make it harder. 22 karat is about 92% gold, 18 karat 75%, 14 karat about 58% (GIA). GIA: the lower the karat, the more durable the jewellery.",
+ "surprise": "Lower karat gold is not only less gold: the metals mixed in are what make it tough enough for a ring you wear every day.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "shop",
+   "camera": "punch",
+   "prop": {
+    "type": "softring",
+    "pos": "left",
+    "sag_cue": "worst"
+   },
+   "title": "The purest gold makes the worst everyday ring.",
+   "highlight": [
+    "purest",
+    "worst"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "purest",
+     "s": "whoosh"
+    },
+    {
+     "at": "worst",
+     "s": "impact"
+    },
+    {
+     "at": "ring.",
+     "s": "coin"
+    }
+   ],
+   "say": "The purest gold makes the worst ring for everyday wear."
+  },
+  {
+   "type": "story",
+   "setting": "shop",
+   "prop": {
+    "type": "softring",
+    "pos": "right"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "left",
+     "expr": "thinking",
+     "pose": "shrug",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "Wait,",
+     "s": "whoosh2"
+    },
+    {
+     "at": "ring?",
+     "s": "ding"
+    }
+   ],
+   "say": "Wait, how can the best gold make a bad ring?"
+  },
+  {
+   "type": "softgold",
+   "mode": "mohs",
+   "title": "Pure gold vs a fingernail",
+   "gold_cue": "only",
+   "nail_cue": "fingernail?",
+   "end_cue": "About",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "Mohs",
+     "s": "whoosh"
+    },
+    {
+     "at": "only",
+     "s": "riser"
+    },
+    {
+     "at": "half.",
+     "s": "impact"
+    },
+    {
+     "at": "fingernail?",
+     "s": "pop"
+    },
+    {
+     "at": "About",
+     "s": "ding"
+    }
+   ],
+   "say": "On the Mohs hardness scale, pure gold scores only 2 to 2 and a half. A fingernail? About 2."
+  },
+  {
+   "type": "softgold",
+   "mode": "bend",
+   "title": "Too soft to stay round",
+   "bend_cue": "bend",
+   "off_cue": "off!",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "bend",
+     "s": "whoosh"
+    },
+    {
+     "at": "shape",
+     "s": "impact"
+    },
+    {
+     "at": "off!",
+     "s": "impact"
+    }
+   ],
+   "say": "So a pure gold ring could bend out of shape on your finger, and be hard to get off!"
+  },
+  {
+   "type": "softgold",
+   "mode": "atoms",
+   "title": "So how do jewellers fix it?",
+   "cu_cue": "copper",
+   "zn_cue": "zinc,",
+   "lock_cue": "harder.",
+   "camera": "punch",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "But",
+     "s": "impact"
+    },
+    {
+     "at": "mix",
+     "s": "whoosh"
+    },
+    {
+     "at": "copper",
+     "s": "coin"
+    },
+    {
+     "at": "zinc,",
+     "s": "coin"
+    },
+    {
+     "at": "harder.",
+     "s": "impact"
+    }
+   ],
+   "say": "But jewellers have a fix. They mix in other metals, like copper and zinc, and the gold gets harder."
+  },
+  {
+   "type": "rows",
+   "title": "How much of the ring is gold",
+   "rows": [
+    [
+     "24 karat",
+     "100%",
+     "pure gold"
+    ],
+    [
+     "22 karat",
+     "about 92%",
+     ""
+    ],
+    [
+     "18 karat",
+     "75%",
+     ""
+    ],
+    [
+     "14 karat",
+     "about 58%",
+     ""
+    ]
+   ],
+   "note": "Source: GIA",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "22",
+     "s": "pop"
+    },
+    {
+     "at": "18",
+     "s": "pop"
+    },
+    {
+     "at": "14",
+     "s": "pop"
+    }
+   ],
+   "say": "So 22 karat is about 92 percent gold. 18 karat, 75 percent. 14 karat, about 58 percent.",
+   "row_cues": [
+    "",
+    "22",
+    "18",
+    "14"
+   ]
+  },
+  {
+   "type": "softgold",
+   "mode": "bump",
+   "title": "The twist",
+   "cue": "Lower",
+   "bump_cue": "tougher.",
+   "dur_cue": "durable",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "twist?",
+     "s": "whoosh"
+    },
+    {
+     "at": "Lower",
+     "s": "pop"
+    },
+    {
+     "at": "tougher.",
+     "s": "impact"
+    },
+    {
+     "at": "durable",
+     "s": "ding"
+    }
+   ],
+   "say": "The twist? Lower karat isn't just less gold. It's tougher. The lower the karat, the more durable the ring."
+  },
+  {
+   "type": "softgold",
+   "mode": "seesaw",
+   "title": "The everyday ring choice",
+   "gold_cue": "gold,",
+   "strength_cue": "strength.",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "choice:",
+     "s": "whoosh2"
+    },
+    {
+     "at": "gold,",
+     "s": "coin"
+    },
+    {
+     "at": "strength.",
+     "s": "ding"
+    }
+   ],
+   "say": "So for a ring you wear every day, picking a karat is a choice: more gold, or more strength."
+  },
+  {
+   "type": "end",
+   "line": "Pure gold is soft gold",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "The purest gold makes the worst everyday ring. Pure gold scores only 2 to 2.5 on the Mohs hardness scale, about as hard as a fingernail, so a pure gold ring could easily bend out of shape on your finger. That's why jewellers mix gold with other metals such as copper and zinc: the alloy is harder. 22 karat is about 92 percent gold, 18 karat is 75 percent and 14 karat about 58 percent. GIA puts it simply: the lower the karat, the more durable the jewelry. For a ring you wear every day, the karat is a choice between more gold and more strength.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#24k",
+  "#22k",
+  "#18k",
+  "#goldring",
+  "#jewelrytips",
+  "#gold"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/22k-vs-24k-gold/?utm_source=instagram&utm_medium=social&utm_campaign=tally-pure-gold-soft",
+ "sources": [
+  "Queensborough Community College (CUNY), Precious metals, gemology course notes (opened 2026-12-19 via search then fetch): \"Hardness: 2-2.5 on Mohs scale in its pure state\"; \"You would not want to have a pure gold ring because it could easily get bent and deform on your finger and be difficult to remove.\"; \"gold becomes harder when alloyed with various base metals.\"; 22 K = 91.67%, 14 K = 58.33%, 18K = 75%. https://www.qcc.cuny.edu/biologicalSciences/faculty/RScal/gems/precmetal.html",
+  "Queensborough Community College (CUNY), Hardness of minerals (opened 2026-12-19): common test substances table \"Fingernail | 2\". https://www.qcc.cuny.edu/biologicalSciences/faculty/RScal/gems/hardness.html",
+  "GIA 4Cs blog, Yellow gold vs rose gold (opened 2026-12-19 via search then fetch): \"pure gold is often alloyed with other metals like copper and zinc to enhance its hardness.\"; 22K = 92% gold, 18K = 75%, 14K = 58%; \"The lower the karat, the more durable the jewelry will be.\" https://4cs.gia.edu/en-us/blog/yellow-gold-vs-rose-gold"
+ ]
+}
