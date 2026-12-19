@@ -1,1 +1,340 @@
-{}
+{
+ "id": "sample-75",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "music": "drive",
+ "title": "The golden palm of Cannes is mostly crystal",
+ "lesson": "The Palme d'Or, the top prize of the Cannes Film Festival, has a palm of 19 leaves cast from 118 grams of 18 karat gold (75% gold, 25% silver) by lost-wax casting, Fairmined since 2014 and from miners in La Llanada, Colombia. It sits on a rock crystal cut to look like an emerald-cut diamond, cut from a block of nearly 3 kilos, and the finished trophy weighs about 1.35 kg, so the gold is less than a tenth of its weight. No two crystals are identical, so every trophy is unique.",
+ "surprise": "Cinema's famous golden palm is less than a tenth gold by weight: most of it is a block of clear rock crystal.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "city",
+   "camera": "punch",
+   "prop": {
+    "type": "palme",
+    "pos": "right",
+    "tag_cue": "118",
+    "size": 380
+   },
+   "title": "Just 118 grams of gold.",
+   "highlight": [
+    "118",
+    "gold."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "The",
+     "s": "whoosh"
+    },
+    {
+     "at": "palm",
+     "s": "impact"
+    },
+    {
+     "at": "118",
+     "s": "coin"
+    },
+    {
+     "at": "gold.",
+     "s": "pop"
+    }
+   ],
+   "say": "The golden palm of Cannes holds just 118 grams of gold."
+  },
+  {
+   "type": "story",
+   "setting": "city",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "shrug",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "So",
+     "s": "whoosh2"
+    },
+    {
+     "at": "of?",
+     "s": "ding"
+    }
+   ],
+   "say": "So what is the rest of this famous film prize made of?"
+  },
+  {
+   "type": "palme",
+   "mode": "leaves",
+   "title": "The palm",
+   "leaves_cue": "19",
+   "karat_cue": "18",
+   "gold_cue": "75",
+   "silver_cue": "25",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "top",
+     "s": "whoosh"
+    },
+    {
+     "at": "19",
+     "s": "riser"
+    },
+    {
+     "at": "18",
+     "s": "coin"
+    },
+    {
+     "at": "75",
+     "s": "pop"
+    },
+    {
+     "at": "25",
+     "s": "pop"
+    }
+   ],
+   "say": "The top prize at Cannes has a palm of 19 leaves, cast in 18 karat gold: 75 percent gold, 25 percent silver."
+  },
+  {
+   "type": "palme",
+   "mode": "wax",
+   "title": "How each leaf is cast",
+   "wax_cue": "wax.",
+   "plaster_cue": "Plaster",
+   "kiln_cue": "760",
+   "melts_cue": "melts",
+   "gold_cue": "gold",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "wax.",
+     "s": "pop"
+    },
+    {
+     "at": "Plaster",
+     "s": "whoosh2"
+    },
+    {
+     "at": "760",
+     "s": "impact"
+    },
+    {
+     "at": "melts",
+     "s": "riser"
+    },
+    {
+     "at": "gold",
+     "s": "coin"
+    },
+    {
+     "at": "space.",
+     "s": "ding"
+    }
+   ],
+   "say": "Each leaf starts as blue wax. Plaster sets around it, a kiln at 760 degrees melts the wax away, and gold pours into the empty space."
+  },
+  {
+   "type": "palme",
+   "mode": "mine",
+   "title": "Where the gold comes from",
+   "year_cue": "2014,",
+   "fair_cue": "Fairmined",
+   "cert_cue": "certified",
+   "miners_cue": "miners",
+   "town_cue": "Colombian",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "2014,",
+     "s": "ding"
+    },
+    {
+     "at": "Fairmined",
+     "s": "impact"
+    },
+    {
+     "at": "miners",
+     "s": "coin"
+    },
+    {
+     "at": "Colombian",
+     "s": "pop"
+    }
+   ],
+   "say": "Since 2014, that gold has been Fairmined, certified fair trade gold from miners in a small Colombian town."
+  },
+  {
+   "type": "palme",
+   "mode": "crystal",
+   "title": "What the palm stands on",
+   "crystal_cue": "crystal.",
+   "kg_cue": "3",
+   "sawn_cue": "sawn,",
+   "cut_cue": "cut",
+   "polished_cue": "polished",
+   "emerald_cue": "emerald",
+   "riser": true,
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "whoosh"
+    },
+    {
+     "at": "crystal.",
+     "s": "impact"
+    },
+    {
+     "at": "3",
+     "s": "pop"
+    },
+    {
+     "at": "sawn,",
+     "s": "whoosh2"
+    },
+    {
+     "at": "polished",
+     "s": "riser"
+    },
+    {
+     "at": "emerald",
+     "s": "ding"
+    }
+   ],
+   "say": "Here's the twist. The palm sits on rock crystal. A block of nearly 3 kilos is sawn, cut and polished to look like an emerald-cut diamond."
+  },
+  {
+   "type": "palme",
+   "mode": "weigh",
+   "title": "Weigh the whole trophy",
+   "weigh_cue": "weighs",
+   "goldbar_cue": "gold",
+   "tenth_cue": "tenth",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "finished",
+     "s": "whoosh"
+    },
+    {
+     "at": "1.35",
+     "s": "impact"
+    },
+    {
+     "at": "gold",
+     "s": "coin"
+    },
+    {
+     "at": "tenth",
+     "s": "impact"
+    }
+   ],
+   "say": "The finished trophy weighs about 1.35 kilos. So the gold is less than a tenth of it."
+  },
+  {
+   "type": "palme",
+   "mode": "unique",
+   "title": "Every crystal is different",
+   "two_cue": "two",
+   "one_cue": "one",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "two",
+     "s": "whoosh2"
+    },
+    {
+     "at": "alike,",
+     "s": "pop"
+    },
+    {
+     "at": "one",
+     "s": "impact"
+    },
+    {
+     "at": "kind.",
+     "s": "coin"
+    }
+   ],
+   "say": "And no two crystals are ever alike, so every golden palm is one of a kind."
+  },
+  {
+   "type": "end",
+   "line": "The golden palm is mostly crystal",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "curious,",
+     "s": "ding"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "The golden palm of Cannes holds just 118 grams of gold.\n\nThe Palme d'Or, the top prize of the Cannes Film Festival, has a palm of 19 leaves cast in 18 karat gold: 75 percent gold and 25 percent silver. Each leaf starts as blue wax; plaster sets around it, a kiln at 760 °C melts the wax away and gold is poured into the space it left. Since 2014 the gold has been Fairmined, certified fair trade gold from miners in La Llanada, Colombia.\n\nThe palm stands on rock crystal: a block of nearly 3 kilos is sawn, cut and polished to look like an emerald-cut diamond. The finished trophy weighs about 1.35 kg, so the gold is less than a tenth of it. And since no two crystals are alike, every palm is one of a kind.\n\nHow many leaves does the palm have? Guess before the end.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#cannes",
+  "#palmedor",
+  "#film",
+  "#18karat",
+  "#goldfacts"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/18k-vs-14k-gold/?utm_source=instagram&utm_medium=social&utm_campaign=tally-golden-palm",
+ "sources": [
+  "Festival de Cannes, The Palme d'Or: from its creation to the present day (opened by the slot 2 builder 2026-12-19 via search then fetch): \"18-carat, made up of 75% pure gold and 25% silver\"; \"its 19 regulation leaves are sculpted one by one in a block of blue jewellery wax\"; \"The plaster hardens in a kiln heated to 760ºC and the wax melts, creating a negative form\"; \"Since 2014, the Palme has been manufactured using 'Fairmined' gold with a 'fair trade' certificate\"; \"produced by Columbian gold miners in La Llanada\"; \"A rock crystal weighing nearly 3 kilos is sawn, cut and polished\"; \"sculpted to look like an emerald-cut diamond\"; \"As nature never produces two identical crystals, each one is unique, making every trophy distinct\". https://www.festival-cannes.com/en/the-festival/the-palme-d-or/",
+  "Wallpaper, Behind the scenes of Chopard's Palme d'Or trophy (opened 2026-12-19): \"19 leaves crafted from 118 grams of Fairmined-certified ethical 18ct yellow gold\"; \"approximately 1.35kg\"; \"shaped like a classic emerald-cut diamond\"; made by Chopard since 1998. https://www.wallpaper.com/watches-and-jewellery/palme-dor-trophy-explained",
+  "FH Swiss watch federation, 13 June 2024, Chopard once again produces the Palme d'or (opened 2026-12-19): \"begins with 118 grams of Fairmined-certified ethical gold\"; \"the 'lost-wax casting' technique\". https://www.fhs.swiss/eng/2024_06_13_05_Chopard.html",
+  "Festival de Cannes, 2015, The making of the Palme d'or, a brief guide (opened 2026-12-19): \"18 carat gold (the easiest to handle), composed of 75% pure gold and 25% silver\"; \"pure crystal sourced in the mountains\". https://www.festival-cannes.com/en/2015/wide-angle-the-making-of-the-palme-dor-a-brief-guide/",
+  "Swissinfo, 2018 (opened 2026-12-19): \"made from 118 grams (4.16 oz) of 18-carat yellow gold\". https://swissinfo.ch/eng/culture/yes-we-cannes-_the-swiss-artisans-behind-the-palme-d-or/44106448"
+ ],
+ "notes": "Built 2026-12-19 slot 2 from backlog pitch 106. Builder searched, then opened the Festival de Cannes Palme d'Or page and 2015 guide, Wallpaper, FH Swiss and Swissinfo; every spoken figure is on an opened page (118 g on four; 1.35 kg on Wallpaper only; nearly 3 kilos of raw crystal on the festival page). 118 / 1350 = 8.7%, so 'less than a tenth'. Hours of work left out (40 vs 70 across sources). Maker named only in sources, never praised. Drawn as a generic gold palm on a crystal block, no festival marks. New engine scene type 'palme' (leaves, wax, mine, crystal, weigh, unique) and hook prop 'palme'."
+}

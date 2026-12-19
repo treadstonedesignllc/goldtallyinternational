@@ -698,6 +698,38 @@ function hoopTrophyMarkup(n, metal) {
     // rim in front of the ball
     '<ellipse cx="0" cy="-322" rx="116" ry="22" fill="none" stroke="' + INK + '" stroke-width="16"/><ellipse cx="0" cy="-322" rx="116" ry="22" fill="none" stroke="' + F + '" stroke-width="10"/>';
 }
+/* A generic golden palm trophy (75.json): a gold palm branch of 19 leaves on an emerald-cut rock crystal block. Not the real design, no festival marks.
+   Base centre 0,0, crystal top at -150, palm tip near -520. opts.veins: a seed that varies the crystal's inner lines (no two crystals alike). opts.noLeaves: draw the stem only.
+   Leaves carry class "pml" (bottom to top, alternating sides) so scenes can grow them one by one. */
+function palmeMarkup(n, opts) {
+  opts = opts || {};
+  const defs = '<defs><linearGradient id="pmg' + n + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient>' +
+    '<linearGradient id="pmc' + n + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".95"/><stop offset=".45" stop-color="#CFE6F7" stop-opacity=".85"/><stop offset="1" stop-color="#7FA9CC" stop-opacity=".9"/></linearGradient>' +
+    '<linearGradient id="pmt' + n + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".95"/><stop offset="1" stop-color="#BFDDF2" stop-opacity=".8"/></linearGradient></defs>';
+  // emerald-cut crystal: chamfered octagon front, a step facet and a table
+  const oct = (w, h, c, y0) => 'M' + (-w + c) + ' ' + (y0 - h) + ' L' + (w - c) + ' ' + (y0 - h) + ' L' + w + ' ' + (y0 - h + c) + ' L' + w + ' ' + (y0 - c) + ' L' + (w - c) + ' ' + y0 + ' L' + (-w + c) + ' ' + y0 + ' L' + (-w) + ' ' + (y0 - c) + ' L' + (-w) + ' ' + (y0 - h + c) + 'Z';
+  let veins = '';
+  if (opts.veins != null) { let r = (+opts.veins * 9301 + 49297) % 233280; const rnd = () => (r = (r * 9301 + 49297) % 233280) / 233280; for (let k = 0; k < 4; k++) { const x = -100 + rnd() * 200, y = -130 + rnd() * 110; veins += '<path d="M' + x.toFixed(0) + ' ' + y.toFixed(0) + ' l' + (rnd() * 70 - 35).toFixed(0) + ' ' + (rnd() * 40 - 20).toFixed(0) + ' l' + (rnd() * 50 - 25).toFixed(0) + ' ' + (rnd() * 30 - 15).toFixed(0) + '" stroke="#FFFFFF" stroke-width="' + (2 + rnd() * 3).toFixed(1) + '" fill="none" opacity=".75" stroke-linecap="round"/>'; } }
+  const crystal = '<g class="pmcry"><path d="' + oct(140, 150, 34, 0) + '" fill="url(#pmc' + n + ')" stroke="#6E93B4" stroke-width="5" stroke-linejoin="round"/>' +
+    '<path d="' + oct(112, 122, 26, -14) + '" fill="none" stroke="#FFFFFF" stroke-width="3" opacity=".7"/><path d="' + oct(84, 94, 18, -28) + '" fill="url(#pmt' + n + ')" stroke="#9CC0DC" stroke-width="3"/>' +
+    '<path d="M-140 -116 L-112 -108 M140 -116 L112 -108 M-140 -34 L-112 -40 M140 -34 L112 -40 M-106 -150 L-86 -122 M106 -150 L86 -122 M-106 0 L-86 -28 M106 0 L86 -28" stroke="#FFFFFF" stroke-width="3" opacity=".6"/>' + veins +
+    '<path d="M-96 -136 L-40 -136" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity=".8"/></g>';
+  // stem: a quadratic curve from the crystal top to the tip
+  const P0 = [6, -146], P1 = [-46, -330], P2 = [26, -520];
+  const at = t => [(1 - t) * (1 - t) * P0[0] + 2 * (1 - t) * t * P1[0] + t * t * P2[0], (1 - t) * (1 - t) * P0[1] + 2 * (1 - t) * t * P1[1] + t * t * P2[1]];
+  const tan = t => Math.atan2(2 * (1 - t) * (P1[1] - P0[1]) + 2 * t * (P2[1] - P1[1]), 2 * (1 - t) * (P1[0] - P0[0]) + 2 * t * (P2[0] - P1[0])) * 180 / Math.PI;
+  const F = 'url(#pmg' + n + ')', INK = '#7A5210';
+  let leaves = '';
+  if (!opts.noLeaves) for (let k = 0; k < 19; k++) {
+    const tip = k === 18, t = tip ? 1 : .2 + (k >> 1) * .088 + (k % 2) * .035, [x, y] = at(t), side = k % 2 ? 1 : -1;
+    const L = tip ? 70 : 150 - (k >> 1) * 11, w = tip ? 14 : 20 - (k >> 1) * .9;
+    const a = tip ? tan(1) : tan(t) + side * (58 - (k >> 1) * 3);
+    leaves += '<g transform="translate(' + x.toFixed(1) + ' ' + y.toFixed(1) + ') rotate(' + a.toFixed(1) + ')"><g class="pml"><path d="M0 0 Q' + (L * .45).toFixed(1) + ' ' + (-w * side).toFixed(1) + ' ' + L + ' ' + (-6 * side) + ' Q' + (L * .5).toFixed(1) + ' ' + (w * .55 * side).toFixed(1) + ' 0 0Z" fill="' + F + '" stroke="' + INK + '" stroke-width="3.5" stroke-linejoin="round"/><path d="M6 0 Q' + (L * .5).toFixed(1) + ' ' + (-2 * side) + ' ' + (L - 10) + ' ' + (-6 * side) + '" stroke="#FFF6D2" stroke-width="2.5" fill="none" opacity=".7"/></g></g>';
+  }
+  const stem = '<path class="pmstem" d="M' + P0.join(' ') + ' Q' + P1.join(' ') + ' ' + P2.join(' ') + '" stroke="' + INK + '" stroke-width="16" fill="none" stroke-linecap="round"/><path d="M' + P0.join(' ') + ' Q' + P1.join(' ') + ' ' + P2.join(' ') + '" stroke="#F0C75A" stroke-width="9" fill="none" stroke-linecap="round"/>' +
+    '<path d="M-14 -150 Q6 -176 26 -150Z" fill="' + F + '" stroke="' + INK + '" stroke-width="4"/>';
+  return defs + crystal + stem + leaves;
+}
 function prop(type, label) {
   const lab = label ? `<text x="200" y="380" text-anchor="middle" font-family="Inter" font-weight="800" font-size="40" fill="#F7F1E3">${label}</text>` : "";
   const P = {
@@ -764,6 +796,7 @@ function prop(type, label) {
     torch: `<defs><linearGradient id="ptg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><linearGradient id="ptgr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2F7A68"/><stop offset=".45" stop-color="#6CC2A6"/><stop offset="1" stop-color="#245E50"/></linearGradient><radialGradient id="ptgl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".7"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs><circle cx="200" cy="120" r="150" fill="url(#ptgl)"/>` +
       `<path d="M182 250 L218 250 L212 380 L188 380Z" fill="url(#ptgr)" stroke="#1C4A3E" stroke-width="4"/><path d="M120 214 Q200 244 280 214 L262 262 Q200 280 138 262Z" fill="url(#ptgr)" stroke="#1C4A3E" stroke-width="4"/><rect x="112" y="190" width="176" height="18" rx="7" fill="url(#ptgr)" stroke="#1C4A3E" stroke-width="4"/>` +
       `<path d="M200 10 C222 46 268 72 265 126 C263 158 242 180 200 186 C158 180 137 158 135 126 C132 72 178 46 200 10Z" fill="url(#ptg)" stroke="#8A5E12" stroke-width="5"/><path d="M200 34 C214 70 242 90 238 126 C236 148 222 160 200 164 C184 158 172 144 174 122 C178 86 192 62 200 34Z" fill="#FFF6D2" opacity=".5"/>`,
+    palme: `<defs><radialGradient id="ppmg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".75"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs><ellipse class="pmglow" cx="190" cy="200" rx="180" ry="200" fill="url(#ppmg)" opacity=".5"/><g transform="translate(190 388) scale(.66)">${palmeMarkup("p", {})}</g><g class="pmtag" opacity="0"><rect x="236" y="40" width="158" height="74" rx="18" fill="#1F3A68" stroke="#F0C75A" stroke-width="5"/><text x="315" y="92" text-anchor="middle" font-family="Inter" font-weight="900" font-size="44" fill="#FFE7A0">118 g</text></g>`,
     hooptrophy: `<defs><radialGradient id="phtg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".75"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs><ellipse class="htglow" cx="200" cy="230" rx="190" ry="200" fill="url(#phtg)" opacity=".5"/><g transform="translate(200 392) scale(.7)">${hoopTrophyMarkup("p", "gold")}</g><g class="httag" opacity="0"><rect x="236" y="36" width="150" height="74" rx="18" fill="#E5534B" stroke="#7A1E18" stroke-width="5"/><text x="311" y="88" text-anchor="middle" font-family="Inter" font-weight="900" font-size="46" fill="#FFFFFF">NEW</text></g>`,
     trophy: `<defs><linearGradient id="ptp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><linearGradient id="ptpm" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0E5A3A"/><stop offset=".4" stop-color="#2FA36A"/><stop offset="1" stop-color="#0C4A30"/></linearGradient><radialGradient id="ptpg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".7"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs><circle cx="200" cy="170" r="170" fill="url(#ptpg)"/>` +
       `<path d="M130 380 L270 380 L262 356 L138 356Z" fill="url(#ptp)" stroke="#8A5E12" stroke-width="4"/><rect x="140" y="336" width="120" height="20" rx="4" fill="url(#ptpm)" stroke="#0A3A26" stroke-width="3"/><path d="M142 336 L258 336 L250 322 L150 322Z" fill="url(#ptp)" stroke="#8A5E12" stroke-width="3"/><rect x="150" y="304" width="100" height="18" rx="4" fill="url(#ptpm)" stroke="#0A3A26" stroke-width="3"/><path d="M152 304 L248 304 L234 290 L166 290Z" fill="url(#ptp)" stroke="#8A5E12" stroke-width="4"/>` +
