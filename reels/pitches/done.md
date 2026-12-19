@@ -68,4 +68,4 @@
 - The gold goddess kept as a doll (71.json, delivered 2026-12-18 slot 5)
 - Scientists made gold just one atom thick (72.json, delivered 2026-12-18 slot 6)
 - Doctors once injected gold for arthritis (73.json, delivered 2026-12-18 slot 7)
-- IN PROGRESS 2026-12-19 slot 1: The NBA trophy is made again every single year (74.json)
+- The NBA trophy is made again every single year (74.json, delivered 2026-12-19 slot 1)
