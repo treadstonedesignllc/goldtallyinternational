@@ -71,3 +71,4 @@
 - The NBA trophy is made again every single year (74.json, delivered 2026-12-19 slot 1)
 - The golden palm of Cannes is mostly crystal (75.json, delivered 2026-12-19 slot 2)
 - Tut's mask or his coffin: which has more gold? (76.json, delivered 2026-12-19 slot 8)
+- IN PROGRESS 2026-12-19 slot 3: Ghana weighed its gold with tiny brass elephants (77.json, pitch #108)
