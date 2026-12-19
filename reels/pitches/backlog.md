@@ -130,7 +130,7 @@ Added 2026-12-19 by A13: pitches 101 to 110, every source opened that day (web f
 - Visuals: a gold palm branch rising on a red carpet on "golden palm"; a kitchen scale showing "118 g" on one side and "1.35 kg" on the other as a crystal block drops on "crystal"; wax leaves melting away in a mould and gold pouring in on "lost wax".
 - Note: hours differ (40 vs 70): say "dozens of hours". Fairmined start 2014 (JCK); the 2015 festival page implies 2013: say "since 2014". No brand promotion: name Chopard once as maker, never praise it. Draw a generic palm, no festival logo.
 
-### 107. [practical] In Britain, gold under 1 gram needs no hallmark (added 2026-12-19) pattern: practical
+### 107. [practical] In Britain, gold under 1 gram needs no hallmark (added 2026-12-19) pattern: practical DRAFTED reels/drafts/2026-12-19-uk-gold-under-1-gram-no-hallmark.json
 - Format: practical (jewellery people buy), UK, channel IG.
 - Hook: Your tiny gold earring may legally have no hallmark at all.
 - Learns: In the UK, the Hallmarking Act 1973 says any item over a set weight described as gold, silver, platinum or palladium must carry an approved hallmark when sold. Gold items weighing less than 1 gram are exempt; for silver the limit is 7.78 grams, platinum 0.5 gram, palladium 1 gram. Above those weights, a seller who sells an unhallmarked gold item is breaking the law, and every dealer must display the official Dealer's Notice explaining the marks.
