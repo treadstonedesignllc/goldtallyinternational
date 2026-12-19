@@ -72,4 +72,4 @@
 - The golden palm of Cannes is mostly crystal (75.json, delivered 2026-12-19 slot 2)
 - Tut's mask or his coffin: which has more gold? (76.json, delivered 2026-12-19 slot 8)
 - This brass elephant helped weigh gold money (77.json, delivered 2026-12-19 slot 3)
-- IN PROGRESS 2026-12-19 slot 4: The purest gold makes the worst everyday ring (78.json)
+- The purest gold makes the worst everyday ring (78.json, delivered 2026-12-19 slot 4)
