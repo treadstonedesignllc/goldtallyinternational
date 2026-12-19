@@ -397,8 +397,8 @@ def _hallmark_value():
             'These are melt values before any buyer\'s margin; see the live <a href="/gold-price/18k/">18K</a> and <a href="/gold-price/14k/">14K gold price</a> in your currency.')
 
 
-guide("gold-hallmarks-explained", "Gold Stamps and Hallmarks: What 585, 750, 916 and 999 Mean", "Gold hallmarks",
-      "Gold stamps decoded: 375 is 9K, 417 10K, 585 14K, 750 18K, 875 21K, 916 22K, 999 24K. UK, India, US and Gulf hallmarks, and marks that mean plated.",
+guide("gold-hallmarks-explained", "Gold Stamp Numbers: What 375, 585, 750, 916 and 999 Mean", "Gold hallmarks",
+      "What the number stamped on gold means: 375 is 9K, 585 14K, 750 18K, 916 22K, 999 24K. Chart from 417 to 999.9, plus UK, BIS, US, Gulf and plated marks.",
       "mark", 7, f'''
 <p><strong>The number stamped on gold is its purity in parts per 1,000: 375 is 9K, 417 is 10K, 585 is 14K, 750 is 18K, 875 is 21K, 916 is 22K and 999 is 24K.</strong> A karat mark such as 14K or 18ct says the same thing in karats. {_hallmark_value()}</p>
 <p>A full hallmark adds marks from an independent assay office or national scheme, which differ by country and are explained below. Marks such as GP, GF or HGE mean the piece is plated or filled, not solid gold.</p>
@@ -442,7 +442,8 @@ guide("gold-hallmarks-explained", "Gold Stamps and Hallmarks: What 585, 750, 916
                           ["Vermeil", "Gold over sterling silver"], ["925 on a gold-coloured piece", "Sterling silver (92.5% silver), often gold plated: not a gold mark"]], "Non-solid gold marks")}
 <h2>A stamp is evidence, not proof</h2>
 <p>Stamps can be worn away, and counterfeit stamps exist. Reputable buyers test gold with an electronic tester, acid test or X-ray fluorescence (XRF) analyser. If you are buying a valuable piece without an independent hallmark, ask for a test result or buy from a seller who offers one. Checks you can do yourself are in <a href="/guides/how-to-tell-if-gold-is-real/">how to tell if gold is real</a>.</p>''',
-      faqs=[("What does 585 mean on gold?", "585 means 585 parts gold per 1,000, or 58.5% pure gold. It is 14K gold."),
+      faqs=[("What number is stamped on real gold?", "There is no single number. Solid gold carries its purity in parts per 1,000, most often 375, 417, 585, 750, 875, 916 or 999, or a karat mark such as 14K or 18ct. A number alone does not prove a piece is real: GP, GF or HGE beside it means plated or filled, 925 means silver, and stamps can be faked, so have a valuable piece tested."),
+            ("What does 585 mean on gold?", "585 means 585 parts gold per 1,000, or 58.5% pure gold. It is 14K gold."),
             ("What does 750 mean on gold?", "750 means 750 parts gold per 1,000, or 75% pure gold. It is 18K gold."),
             ("What is the hallmark number for 14 carat gold?", "585, meaning 58.5% gold. Older 14K pieces may be stamped 583, the exact value of 14 divided by 24. Both mean 14K."),
             ("Is 925 stamped jewellery gold?", "No. 925 is the mark for sterling silver, 92.5% silver. A gold-coloured piece stamped 925 is silver with gold plating, valued as silver."),
@@ -461,7 +462,7 @@ guide("gold-hallmarks-explained", "Gold Stamps and Hallmarks: What 585, 750, 916
                ("Press Information Bureau, 30 April 2022: second phase of mandatory hallmarking adds 20, 23 and 24 carats from 1 June 2022", "https://pib.gov.in/PressReleasePage.aspx?PRID=1821626"),
                ("Bureau of Indian Standards: IS 1417:2016, gold and gold alloys, fineness and marking", "https://consumerhelpline.gov.in/public/assets/docs/bis/1417.pdf"),
                ("Wikipedia: Soviet jewelry (583 fineness of Soviet 14K gold)", "https://en.wikipedia.org/wiki/Soviet_jewelry")],
-      updated="2026-12-15")
+      updated="2026-12-19")
 
 # 4 ---------------------------------------------------------------
 tola_rows = [[f"{t} tola", f"{t*TOLA:,.4f} g", money(t * TOLA * g(24)), money(t * TOLA * g(22))] for t in (1, 2, 5, 10, 20)]
