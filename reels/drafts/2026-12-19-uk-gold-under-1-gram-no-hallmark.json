@@ -188,12 +188,12 @@
     }
    ],
    "visual_note": "Second hook (about 17 to 20 s). Better if possible: four bars growing side by side, platinum, gold, palladium, then silver shooting up on '7.78' and towering over gold on 'eight'. Figures from GOV.UK, Pembrokeshire, RBKC and Business Companion, all identical.",
-   "say": "But here's the strange part. Silver's line is 7.78 grams. Nearly eight times higher than gold's!"
+   "say": "But here's the strange part. For silver, the limit is 7.78 grams. Nearly eight times higher than gold's!"
   },
   {
    "type": "statement",
    "kicker": "The twist",
-   "text": "A light silver ring can skip the mark. A 2 gram gold ring can't.",
+   "text": "A 5 gram silver ring can skip the mark. A 2 gram gold ring can't.",
    "highlight": [
     "silver",
     "gold"
@@ -219,7 +219,7 @@
      "s": "impact"
     }
    ],
-   "say": "And the twist? A light silver ring can skip the mark. A 2 gram gold ring can't."
+   "say": "And the twist? A 5 gram silver ring can skip the mark. A 2 gram gold ring can't."
   },
   {
    "type": "story",
@@ -251,7 +251,7 @@
     }
    ],
    "visual_note": "New visual: a zoomed hallmark with three boxes lighting up one by one: a sponsor's initials box on 'who', '375' in a shaped frame on '375', an assay office symbol on 'office'. Generic shapes only, no real sponsor or office logo.",
-   "say": "A real hallmark tells you who sent it, how pure it is, like 375 for 9 carat, and which assay office tested it."
+   "say": "A real hallmark tells you three things: who sent it, how pure it is, like 375 for 9 carat, and which assay office tested it."
   },
   {
    "type": "statement",

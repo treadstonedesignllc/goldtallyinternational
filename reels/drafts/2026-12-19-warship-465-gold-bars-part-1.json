@@ -100,7 +100,7 @@
     }
    ],
    "visual_note": "Crates swing aboard a grey cruiser in falling snow; a counter rolls to '465 bars' on '465', then '5.5 tonnes' on 'tonnes!'. New visual needed: crates loading on a cruiser.",
-   "say": "April 1942. In the Arctic port of Murmansk, the cruiser HMS Edinburgh loads 465 bars of Soviet gold. About five and a half tonnes!"
+   "say": "That April, in the Arctic port of Murmansk, the cruiser HMS Edinburgh loads 465 bars of Soviet gold. About five and a half tonnes!"
   },
   {
    "type": "statement",
@@ -161,7 +161,7 @@
     }
    ],
    "visual_note": "Second hook at about 15 to 18 seconds: a periscope rises on 'submarine'; two torpedo tracks race to the cruiser on 'torpedoes' and a plume of white water bursts. New visual needed: periscope and torpedo tracks.",
-   "say": "But a German submarine is waiting. U-456 fires, and torpedoes tear into her!"
+   "say": "But a German submarine is waiting. It fires, and torpedoes tear into her!"
   },
   {
    "type": "statement",

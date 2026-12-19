@@ -25,7 +25,7 @@ Music: "cinematic" bed at 9%. Tone: a war thriller told by a coin who cannot bel
 - On screen: kicker "Murmansk, April 1942"; "465 gold bars. About 5.5 tonnes."; source "Forces News; LBMA".
 - Moves: crates swing aboard the cruiser in falling snow; counter rolls to "465 bars" on "465"; "5.5 tonnes" lands on "tonnes!".
 - SFX: whoosh on "Murmansk,"; coin on "465"; impact on "tonnes!".
-- Split: 3a "April 1942. In the Arctic port of Murmansk, the cruiser HMS Edinburgh" (ship name tag on "Edinburgh", about 5 s); 3b "loads 465 bars of Soviet gold. About five and a half tonnes!" (counter, about 5 s).
+- Split: 3a "That April, in the Arctic port of Murmansk, the cruiser HMS Edinburgh" (ship name tag on "Edinburgh", about 5 s); 3b "loads 465 bars of Soviet gold. About five and a half tonnes!" (counter, about 5 s).
 - Clutter risk: voice says "five and a half", card says "5.5": fine. The ship name "HMS Edinburgh" is not on screen anywhere in part 1: put it as a name tag on the cruiser in 3a; part 2 viewers need it.
 
 ## Scene 4: The deal (statement), about 6.3 s, 17 words

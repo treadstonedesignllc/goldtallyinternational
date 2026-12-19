@@ -130,7 +130,7 @@
     }
    ],
    "visual_note": "A cutaway of a diving bell on a cable from a ship; a '30 days' counter on '30'; red warm lines flow down a hose into a diver's suit on 'hot water'. Divers are silhouettes, never voiced. New visual needed: diving bell cutaway.",
-   "say": "The divers live for up to 30 days at a time, sealed in a pressure chamber, with hot water pumped into their suits against the cold."
+   "say": "The divers live for up to 30 days at a time, sealed in a pressure chamber. And hot water is pumped into their suits, against the cold."
   },
   {
    "type": "statement",
@@ -221,7 +221,7 @@
     }
    ],
    "visual_note": "A stack of bars grows on the ship's deck, counter rolling to '431' on '431'; a calendar flip to '1986' and '+29' on '29'.",
-   "say": "By October 5th, gales end the dive. They've raised 431 of the 465 bars, and 29 more come up in 1986."
+   "say": "On October 5th, gales stop the dive. By then, 431 of the 465 bars are up. 29 more follow in 1986."
   },
   {
    "type": "statement",

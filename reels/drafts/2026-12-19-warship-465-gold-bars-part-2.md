@@ -32,7 +32,7 @@ Music: "drive" bed at 9%. Tone: a heist in reverse, cold and patient, then trium
 - On screen: kicker "Living deep"; "Up to 30 days sealed in a chamber. Hot water in their suits."; source.
 - Moves: diving bell cutaway on a cable; "30 days" counter on "30"; warm red lines flow down a hose into a diver's suit on "hot".
 - SFX: impact on "30"; pop on "sealed"; whoosh on "hot".
-- Trim: cut "at a time" and "against the cold" ("The divers live for up to 30 days, sealed in a pressure chamber, with hot water pumped into their suits." about 7.5 s). Or split at "chamber," (4a counter, 4b hot water hose).
+- Trim: cut "at a time" and "against the cold" ("The divers live for up to 30 days, sealed in a pressure chamber, with hot water pumped into their suits." about 7.5 s). Or split at "chamber." (4a counter, 4b hot water hose). A38 19 Dec: voice now two sentences, split at "chamber.", "And hot water is pumped into their suits, against the cold."
 - Clutter risk: cutaway, counter, hose, diver and a three-line statement. Divers: one silhouette only (cast rule: at most one guest; draw one diver, not a team). Shorten the card to "30 days sealed in. Hot water suits." if the cutaway is built.
 
 ## Scene 5: Second hook, the way in (statement), about 6.7 s, 18 words
@@ -51,7 +51,7 @@ Music: "drive" bed at 9%. Tone: a heist in reverse, cold and patient, then trium
 - On screen: kicker "5 October"; "431 of the 465 bars raised."; source "Forces News; LBMA".
 - Moves: stack of bars grows on deck, counter rolls to "431" on "431"; calendar flips to "1986" and "+29" on "29".
 - SFX: whoosh on "gales"; coin on "431"; coin on "29".
-- Split: 7a "By October 5th, gales end the dive. They've raised 431 of the 465 bars," (counter); 7b "and 29 more come up in 1986." (calendar flip). Or cut "By October 5th, gales end the dive." from the voice and keep "5 October" as the kicker only (saves about 3 s toward problem 4).
+- Split: 7a "By October 5th, gales end the dive. They've raised 431 of the 465 bars," (counter); 7b "and 29 more come up in 1986." (calendar flip). A38 19 Dec: voice now "On October 5th, gales stop the dive. By then, 431 of the 465 bars are up. 29 more follow in 1986." Split 7a up to "are up." (counter), 7b "29 more follow in 1986." (calendar flip). Or cut "By October 5th, gales end the dive." from the voice and keep "5 October" as the kicker only (saves about 3 s toward problem 4).
 - Arithmetic check: 431 + 29 = 460; 465 - 460 = 5. Matches scene 8. The card never shows "460": add a small line "460 of 465" on the 1986 flip so the "five" in scene 8 adds up on screen.
 
 ## Scene 8: The twist (statement, riser), about 5.9 s, 16 words

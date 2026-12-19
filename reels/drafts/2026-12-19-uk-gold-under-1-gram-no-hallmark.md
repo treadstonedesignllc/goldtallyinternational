@@ -41,7 +41,7 @@ Music: "curious" bed at 9%. Tone: a friendly loophole reveal at the jeweller's c
 - Clutter risk: see problem 3. With rows, the lower third is empty under the table; with bars it fills naturally. Gold's bar in gold, silver in silver-grey, platinum and palladium in pale grey so only the two compared bars stand out. Voice never names platinum or palladium: fine as context, but they must not compete.
 
 ## Scene 6: The twist (statement, riser), about 6.3 s, 17 words
-- On screen: kicker "The twist"; "A light silver ring can skip the mark. A 2 gram gold ring can't." ("silver", "gold" highlighted); source "GOV.UK hallmarking guidance".
+- On screen: kicker "The twist"; "A 5 gram silver ring can skip the mark. A 2 gram gold ring can't." ("silver", "gold" highlighted); source "GOV.UK hallmarking guidance".
 - Moves: two rings under the text: a silver ring on a scale reading e.g. "5 g", tick on "skip"; a gold ring reading "2 g", hallmark stamps on it on "can't.".
 - SFX: whoosh on "twist?"; pop on "skip"; impact on "can't.".
 - Clutter risk: the line breaks "A 2 / gram gold ring" in the still: keep "2 gram" together (non-breaking space). "5 g" is an example weight under 7.78 g: label the scale "example" or show no figure on the silver one, only the tick.
