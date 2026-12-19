@@ -70,3 +70,4 @@
 - Doctors once injected gold for arthritis (73.json, delivered 2026-12-18 slot 7)
 - The NBA trophy is made again every single year (74.json, delivered 2026-12-19 slot 1)
 - The golden palm of Cannes is mostly crystal (75.json, delivered 2026-12-19 slot 2)
+- IN PROGRESS 2026-12-19 slot 8: Tut's mask or his coffin: which has more gold?
