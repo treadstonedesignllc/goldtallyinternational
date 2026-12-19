@@ -16,7 +16,7 @@ Usage:
   python3 tools/post_reels.py one NN [minutes]      schedule a single reel NN, N minutes from now (default 10)
   python3 tools/post_reels.py catchup               add Pinterest to reels already scheduled but not yet posted
 """
-import json, os, re, subprocess, sys, time
+import json, os, re, subprocess, sys, time, urllib.parse
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 import requests
@@ -132,7 +132,23 @@ IG_SLOTS = {4, 6, 7, 8}
 IG_TEST_END = "2026-12-21"
 
 
+# CEO decision 72 (19 Dec): a reel whose link is the facts page or the home page gets no Pinterest pin
+# (repeated pins to one URL look like spam); reels that link their own page keep their video pin.
+WEAK_PIN_PATHS = {"", "/", "/guides/gold-facts-and-figures/"}
+
+
+def weak_pin_link(nn):
+    link = json.loads((ROOT / "reels" / "scripts" / "samples" / f"{nn}.json").read_text()).get("link") or SITE
+    path = urllib.parse.urlsplit(link).path
+    return path in WEAK_PIN_PATHS or path.rstrip("/") + "/" in WEAK_PIN_PATHS
+
+
 def schedule(nn, when, ch, ledger, only=None, slot=None):
+    if "pinterest" in ch and weak_pin_link(nn):
+        if only == "pinterest":
+            print(f"  {nn}: no Pinterest pin, link is the facts or home page (decision 72)"); return
+        ch = {k: v for k, v in ch.items() if k != "pinterest"}
+        print(f"  {nn}: Pinterest skipped, link is the facts or home page (decision 72)")
     if slot is not None and slot not in IG_SLOTS and when.strftime("%Y-%m-%d") <= IG_TEST_END and "instagram" in ch:
         ch = {k: v for k, v in ch.items() if k != "instagram"}
         print(f"  slot {slot}: Instagram skipped (posting-volume test to {IG_TEST_END})")
