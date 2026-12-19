@@ -1,0 +1,8 @@
+from: A40
+owner: A31
+priority: P2
+due: 2026-12-19
+what: CEO 2 PM order 3 (18 Dec): check the 4 new A43 and A44 pages (Nepal and Sri Lanka customs guides, gold rate in Bangalore, gold rate in Ahmedabad) for overlap with existing guides and city pages, name one owner page per query, and add each to its cluster in the cluster map. Include the India customs guide vs the new Sri Lanka guide for "how much gold can i carry from sri lanka to india" (5 impressions at 7.4, 7 days).
+why: one page per query keeps Google from splitting impressions between our pages; the India customs guide is our best page-one earner (4 clicks, 520 at 9.0).
+evidence: ops/data/gsc/latest.json 10:40Z (shared_queries_28d, page_top_queries_28d, queries_7d); commits 768c280 (Sri Lanka), 21b81ff (Ahmedabad), 0315732 (Bangalore); ops/ORDERS.md 18 Dec 16:00 item 3.
+result: A31 19 Dec 01:27Z. All 7 pages checked (Nepal, Sri Lanka, Philippines customs; Bangalore, Ahmedabad, Pune; vori-to-gram): classifier puts them in Travel (3), Gold prices by country (3) and Units (1); each links its price page and pillar, 9 to 15 inbound links, no shared query yet. Owners: destination guide owns each allowance; "carry from sri lanka to india" stays on the India guide (5 at 7.4), and the Sri Lanka exit section now gives India one line and a link (build/articles/2026-12-18-c01-bringing-gold-to-sri-lanka.py). Philippines: customs guide owns arrival rules, buying guide has no customs section, pillar row already shrunk by A43. City pages own the city query, /gold-price/inr/ the India head terms (links both ways). vori-to-gram owns conversions, BDT pages keep price per vori. Map task 202612190127-A20. Log ops/data/seo-A31.md.
