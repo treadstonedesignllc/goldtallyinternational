@@ -353,5 +353,60 @@
   "when_dhaka": "2026-12-19 23:30",
   "board": "gold-basics",
   "title": "Gold ETFs Explained: How They Work, Fees and Risks"
+ },
+ "https://www.goldtallyinternational.com/guides/bringing-gold-to-india-from-abroad/|a": {
+  "when_dhaka": "2026-12-20 07:30",
+  "board": "gold-buying-guide",
+  "title": "How Much Gold Can I Bring to India? 2026 Duty Free Limit",
+  "postiz": [
+   {
+    "postId": "cmxun8n130u87ny08egcf91lm",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/how-to-store-gold-safely/|a": {
+  "when_dhaka": "2026-12-20 11:30",
+  "board": "gold-coins-and-bars",
+  "title": "Where to Store Gold Safely: Home, Safe Deposit Box or Vault",
+  "postiz": [
+   {
+    "postId": "cmxun8pf800j5qd07lqzd4avc",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/gold-karats-explained/|c": {
+  "when_dhaka": "2026-12-20 15:30",
+  "board": "gold-jewellery-guide",
+  "title": "Gold Karat Chart: 24K to 9K Purity, Hallmarks and Value",
+  "postiz": [
+   {
+    "postId": "cmxun8rq50u8dny08yz4es6tz",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/gold-price/php/|c": {
+  "when_dhaka": "2026-12-20 19:30",
+  "board": "gold-price-today",
+  "title": "Gold rate today in the Philippines, per gram in pesos",
+  "postiz": [
+   {
+    "postId": "cmxun8u3j0vj9n207c3amal95",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/how-to-sell-gold-bars/|c": {
+  "when_dhaka": "2026-12-20 23:30",
+  "board": "selling-gold",
+  "title": "How to Sell Gold Bars: Best Buyers and How Much You Get",
+  "postiz": [
+   {
+    "postId": "cmxun8wee0vjan207qghbq4mk",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
  }
 }
