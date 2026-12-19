@@ -116,6 +116,20 @@ def report(day, b, prev_day, next_day):
     # dated, sourced price sentence; the date keeps each title unique. Reports never take "today" (owned by /gold-price/).
     title = f"Gold Price on {long_date(day)}: Daily Market Report"
     desc = b["headline"] + ". Rates, the dollar, central banks and the news that moved gold."
+    # A33 (19 Dec): reports sit at 5.4 to 9.3 with 0 clicks (15 Dec report 133 impressions at 5.4, latest.json 10:29Z).
+    # The searcher of "gold price on <date>" wants that day's figure, and the description gave only the news headline.
+    # When the day's close is known, the description now opens with the dated close per ounce and per gram, 24K and 22K.
+    # The 9 Dec report (row 111) keeps its old description until its title test ends (A34 title 14 Dec, 7-day rule).
+    _c = CLOSES.get(day)
+    if _c and not (day == "2026-12-09" and datetime.date.today() < datetime.date(2026, 12, 22)):
+        _pd = [d for d in sorted(CLOSES) if d < day]
+        _mv = ""
+        if _pd:
+            _ch = (_c - CLOSES[_pd[-1]]) / CLOSES[_pd[-1]] * 100
+            _mv = f", {'up' if _ch >= 0 else 'down'} {abs(_ch):.1f}%"
+        _dd = datetime.date.fromisoformat(day)
+        desc = (f"Gold closed at ${_c:,.2f} an ounce on {_dd.day} {_dd:%b} {_dd.year}{_mv}: 24K ${_c / OZT_G:,.2f} a gram, "
+                f"22K ${_c / OZT_G * 0.9167:,.2f}. Karat table and the news that moved gold.")
     # Measure the escaped length, as build.py writes it (an apostrophe becomes &#x27;). Never cut mid-word (A14 fix, A05 escape fix).
     _esc_len = lambda t: len(__import__("html").escape(t))
     if _esc_len(desc) > 158:

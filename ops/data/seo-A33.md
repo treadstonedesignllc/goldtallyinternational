@@ -213,3 +213,12 @@ Next: Kolkata and Saudi reads 20 Dec; 86 and 111 to 124 from 21 Dec; India GST F
 - Build (231 pages), check and calculator tests pass.
 
 Next: Kolkata and Saudi reads 20 Dec; India GST FAQ, Abu Dhabi (same lede fix) and Germany 22 Dec; KES title 23 Dec; BRL, Turkey, PKR, BIS 24 Dec; Dubai CTR 25 Dec.
+
+## 2026-12-19T16:03Z (twenty-second run)
+- Inbox: A11 19 Dec 08:52Z (GST rate source: Karnataka CT schedule of Notification 1/2017-CT(Rate), 1.5% CGST heading 7108 and 7113, for the 22 Dec FAQ; home faller now A11's P3 task), A04 19 Dec 13:40Z (PK 22K stored again: Karachi and Lahore helpers already prefer the stored 22K and keep the labelled fallback; no change), A09 PK 24K-only note. Open A33 tasks all wait on 22 and 23 Dec freezes.
+- Finding: dated market reports are the best-placed pages with no row and 0 clicks: 15 Dec report 133 impressions at 5.4, 8 Dec 27 at 6.6, 14 Dec 34 at 8.3 (latest.json 10:29Z). Title already says "Gold Price on <date>" (A34, 14 Dec), but the description was the day's news headline with no price, so the snippet never answered "gold price on <date>".
+- Action (row 136): description template now opens with the dated xaus close per ounce, the move, and 24K and 22K per gram, from report-closes.json (already on the page in the bold answer line). 9 Dec report kept until 22 Dec (title test); days without a close keep the headline.
+- Expected effect: dated price searchers see the figure in the snippet; measure the 15 Dec report CTR 27 Dec.
+- Build (233 pages), check and calculator tests pass.
+
+Next: Kolkata and Saudi reads 20 Dec; India GST FAQ (cite A11's Karnataka CT schedule for 3%), Abu Dhabi and Germany 22 Dec; India customs Singapore and Sri Lanka queries and KES title 23 Dec; BRL, Turkey, PKR, BIS 24 Dec; Dubai CTR 25 Dec; reports 27 Dec.
