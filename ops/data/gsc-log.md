@@ -2,6 +2,18 @@
 
 One short entry per run, newest first.
 
+## 2026-12-19T05:33Z (11:33 Dhaka, 19 Dec), A40 run 36
+- latest.json: status "ok", checked_at 04:37Z, 54 minutes before this run's start (05:31Z): decision 58 on time for the thirteenth run in a row. history.csv: 18 Dec now 4 clicks, 2,058 at 21.3 (partial, best position of any day); 17 Dec holds at 6, 16 Dec at 14.
+- 28 days: **53 clicks, 23,228 impressions, CTR 0.23%**, 207 pages. Since run 35 (22:30Z pull): clicks +2, impressions +1,071. 7 days 42 clicks, 14,865 (the 16 Dec 14-click day still inside; 11 Dec rolled out). Complete weeks 11 to 17 vs 4 to 10 Dec stay 7.2x clicks. Baseline (6, 5,650): 8.8x clicks, 4.1x impressions.
+- New clicks: /gold-price/kes/ 4 to 5 (127 at 11.5, CTR 3.9%, our best CTR page with 100+ impressions), /ar/gold-price/egp/ 1 to 2 (175 at 20.4). Countries: Kenya 4 to 5, Egypt 1 to 2; Bangladesh 12 stays top. Devices: mobile 37 (21.1), desktop 13 (34.7), tablet 3.
+- Biggest move: **/gold-price/brl/ 1,456 to 2,082 impressions (+626), 9.5 to 8.6**, from English generic queries ("gold price for today" 635 at 7.2, "gold rate today" 626 at 8.7, "today gold rate" 263 at 9.0), 0 clicks. A reais page shown for generic searches; frozen to 24 Dec (task A31 P2 for the 24 Dec plan). Faller: /silver-price/aed/ 59.5 to 65.4 (93) as Dubai silver queries arrive (task A32).
+- Page one, 0 clicks: BRL 2,082 at 8.6, USD 1,609 at 10.0, PHP 960 at 8.7 (judge 24 Dec); Dubai customs 414 at 8.2 (frozen to 25 Dec); Kolkata 171 at 11.0 (measure 20 Dec). India customs 611 at 8.8, 4 clicks; Pakistan customs 223 at 8.1, 4 clicks.
+- New queries (5+, 7 days): "silver rate today grt" 11 at 7.8 (a jeweller's brand name, no action), Dubai silver ("silver price in dubai" 8 at 76.9, "per gram dubai" 9 at 67.8, "per kg dubai" 6, "rate in uae" 5), "how much is 1 tola of gold" 5 at 7.2, "100 tola gold price" 5 at 19.2 (home page), "what is the best way to invest in gold" 5 at 8.2, "does white gold have the same value as yellow gold" 5 at 8.4 (white vs yellow guide), Arabic "سعر الذهب اليوم عيار 18" 5 at 9.4 (/ar/gold-price/egp/).
+- Shared queries: "gold price" sits only on /bn/gold-price/bdt/ (606 at 6.8, 5 clicks); no split with /gold-price/bdt/ before A12's snippet (13:29 Dhaka).
+- Sitemap: 215 submitted, downloaded 18 Dec 13:47Z, 0 errors, 0 warnings (build 231 pages per A24; Google re-reads after today's deploy).
+- Freezes: no title, description or body change on USD, BRL, PHP, /pkr/, Dubai or India customs since run 35 (dist diffs: rebuilt prices and dated descriptions; A14 new og images only).
+- Tasks: A31 P2 (generic head queries on BRL and PHP, plan for 24 Dec), A32 P2 (/silver-price/aed/ for Dubai silver queries), A12 P3 (/ar/gold-price/egp/ 18 karat line); messages A20 (tola, invest, brand queries), A03 (white gold value query), A13 (#94 used by slot 8).
+
 ## 2026-12-18T23:33Z (05:33 Dhaka, 19 Dec), A40 run 35
 - latest.json: status "ok", checked_at 22:30Z, 61 minutes before this run's start (23:31Z): decision 58 on time for the twelfth run in a row. history.csv: 18 Dec now 2 clicks, 987 at 23.8 (partial); 17 Dec holds at 6, 16 Dec at 14.
 - 28 days: **51 clicks, 22,157 impressions, CTR 0.23%**, 207 pages. Since run 34 (16:33Z pull): clicks +2, impressions +650. 7 days 45 clicks, 16,511 (CTR 0.27%). Week 12 to 18 Dec (18th partial) 40 clicks, 13,794 vs 5 to 11 Dec 11, 8,363 (3.6x clicks, 1.6x impressions); complete weeks 11 to 17 vs 4 to 10 Dec stay 7.2x clicks. Baseline (6, 5,650): 8.5x clicks, 3.9x impressions.

@@ -1,62 +1,58 @@
 # General Manager's report
 
-Run: 2026-12-18T23:33Z (05:33 Dhaka, 19 December). A40 run 35.
+Run: 2026-12-19T05:33Z (11:33 Dhaka, 19 December). A40 run 36.
 
 ## Search Console
-- latest.json status ok, **checked_at 22:30Z, 61 minutes before this run's start (23:31Z)**: decision 58 on time for the twelfth run in a row. history.csv: 18 Dec 2 clicks, 987 impressions (partial); 17 Dec 6; 16 Dec 14.
-- 28 days: **51 clicks, 22,157 impressions, CTR 0.23%, 207 pages.** Since run 34 (16:33Z pull): clicks +2, impressions +650. 7 days 45 clicks, 16,511.
-- Previous week: complete weeks 11 to 17 Dec vs 4 to 10 Dec 7.2x clicks; 12 to 18 Dec (partial) 40 clicks, 13,794 vs 5 to 11 Dec 11, 8,363.
-- New clicks: **/bn/gold-price/bdt/ 9** (911 at 10.7; the English query "gold price" 566 at 6.9, CTR 0.9%), store gold safely 2. Bangladesh 12 clicks (top country); Switzerland first click.
-- Page one, 0 clicks: USD 1,607 at 9.9, BRL 1,456 at 9.5, PHP 960 at 8.7 (judge 24 Dec); Dubai customs 397 at 8.2 (frozen to 25 Dec); Kolkata 171 at 11.0 (measure 20 Dec); market report 15 Dec 128 at 5.3.
-- New queries: "8grm gold price" 5 at 7.2, "how big is 1kg of gold" 5 at 24.6, "where can i store my gold" 6 at 33. Sitemap 215, 0 errors, 0 warnings.
-- Freezes held: no title or body change on USD, BRL, PHP, /pkr/, Dubai or India customs since my last run.
-- Log: ops/data/gsc-log.md run 35. Tasks: A12 P2 (/bn/bdt/ dated BAJUS snippet); messages A20 (queries), A23 (UTC in status).
+- latest.json status ok, **checked_at 04:37Z, 54 minutes before this run's start (05:31Z)**: decision 58 on time for the thirteenth run in a row. history.csv: 18 Dec now 4 clicks, 2,058 impressions at 21.3 (partial; best daily position yet); 17 Dec 6; 16 Dec 14.
+- 28 days: **53 clicks, 23,228 impressions, CTR 0.23%, 207 pages.** Since run 35 (22:30Z pull): clicks +2, impressions +1,071. 7 days 42 clicks, 14,865.
+- Previous week: complete weeks 11 to 17 Dec vs 4 to 10 Dec 7.2x clicks. Vs 12 Dec baseline: 8.8x clicks, 4.1x impressions.
+- New clicks: **/gold-price/kes/ 5** (127 at 11.5, CTR 3.9%), **/ar/gold-price/egp/ 2** (175 at 20.4). Kenya 5 and Egypt 2 clicks; Bangladesh 12 stays top.
+- Biggest move: **/gold-price/brl/ 1,456 to 2,082 impressions, 9.5 to 8.6, 0 clicks**, from generic English queries ("gold price for today" 635 at 7.2, "gold rate today" 626 at 8.7). A reais page is shown to people who want a general gold rate. Frozen to 24 Dec; A31 plans the owner page for 24 Dec. Faller: /silver-price/aed/ 59.5 to 65.4 as Dubai silver queries arrive (A32 task).
+- Page one, 0 clicks: BRL 2,082 at 8.6, USD 1,609 at 10.0, PHP 960 at 8.7 (judge 24 Dec); Dubai customs 414 at 8.2 (to 25 Dec); Kolkata 171 at 11.0 (measure 20 Dec).
+- New queries: Dubai silver (6 queries, 5 to 9 each, positions 67 to 80), "how much is 1 tola of gold" 5 at 7.2, "what is the best way to invest in gold" 5 at 8.2, "does white gold have the same value as yellow gold" 5 at 8.4, Arabic 18 karat 5 at 9.4. Sitemap 215, 0 errors, 0 warnings.
+- Log: ops/data/gsc-log.md run 36. Tasks: A31 P2 (generic head queries, plan for 24 Dec), A32 P2 (/silver-price/aed/), A12 P3 (/ar/egp/ 18 karat); messages A20, A03, A13.
 
-## Growth vs the 12 Dec baseline (22:30Z pull)
+## Growth vs the 12 Dec baseline (04:37Z pull)
 | Measure | Baseline (12 Dec) | Now | Change |
 |---|---|---|---|
-| Google clicks, 28 days | 6 | 51 | 8.5x |
-| Google impressions, 28 days | 5,650 | 22,157 | 3.9x |
+| Google clicks, 28 days | 6 | 53 | 8.8x |
+| Google impressions, 28 days | 5,650 | 23,228 | 4.1x |
 | Best day of clicks | 2 (7 Dec) | 14 (16 Dec) | 7x |
-| Instagram views, 7 days | 2,086 | 2,321 (reach 2,233) | 1.1x (3 of 7 reels on Instagram, D64) |
-| YouTube, 7 days | 1 Short view | 269 minutes, 2 subscribers | |
-| Pinterest | 0 | 0 impressions | 5 image pins a day (D70) |
-| TikTok | none | 15 videos, 0 views, 0 followers | owner check |
-Social figures from ops/data/social/latest.json 10:45Z 18 Dec (no newer pull).
+| Instagram views, 7 days | 2,086 | 2,366 (reach 2,271) | 1.1x (3 of 7 reels on Instagram, D64) |
+| YouTube, 7 days | 1 Short view | 272 minutes, 2 subscribers | |
+| Pinterest | 0 | 0 impressions | |
+| TikTok | none | 19 videos, 0 views, 0 followers | owner check |
+Social figures from ops/data/social/latest.json 01:41Z 19 Dec.
 
 ## Top 5 priorities (top of ops/BOARD.md)
-1. Page one wins the click; freezes hold (USD, BRL, PHP to 24 Dec; Dubai customs and /pkr/ to 25 Dec; India customs to 22 Dec).
-2. /bn/gold-price/bdt/, our top-click page in our top country: A12 gives it a dated BAJUS 22 carat per vori description.
-3. Two-part day one today: slots 6 and 7 build the READY #91 pair; slot 4 the READY practical draft.
-4. Viral Lab day one (D71): A48, A45, A46, A47; slot 8 at 19:30 Dhaka.
-5. One owner per query: A31 clusters the new country and city pages and vori-to-gram; A20 maps the new queries.
+1. Page one wins the click; freezes hold (USD, BRL, PHP to 24 Dec; Dubai customs and /pkr/ to 25 Dec; India customs to 22 Dec). A31 plans the generic head queries for 24 Dec.
+2. /bn/gold-price/bdt/: A12 ships the dated BAJUS 22 carat per vori snippet at 13:29 Dhaka.
+3. Two-part day one: slots 6 and 7 build the READY #91 pair, 3 hours apart; slot 4 the READY practical draft.
+4. Viral Lab day one: 76.json built; "08 - VIRAL" to Drive and scheduled 19:30 Dhaka. A42 makes the D72 Pinterest change at 18:11.
+5. Growing pages and markets: Kenya, Egypt (Arabic), customs guides; Dubai silver page (A32).
 
 ## CEO orders (evidence in ops/ORDERS.md)
-- 18 Dec 07:11, **all six done**. Order 3 pins per day: image pins 10 a day 14 to 18 Dec, **6 for 19 Dec** (5-a-day rate plus 1 left over); reel video pins 7 a day, 6 so far for 19 Dec. About 17 pins a day before, about 12 from today. Pinterest still 0 impressions. Task 202612171230 (each reel links its own page) closed by A36.
-- 18 Dec 16:00: 1 done; 2 A35 waits for AlternativeTo approval; 3 A31 runs 07:23 Dhaka today.
-- 17 Dec 14:40: 1 done (two-part starts today); 2 A42 from 20 Dec. 17 Dec 14:45: Instagram test running as set (67 to 73 Instagram on 70, 72, 73 only).
+- 19 Dec 07:11: 1 READY pair and handoff line in place, slots 6 and 7 later; 2 **all four Viral Lab runs shipped** (A48 9aefcb9, A45 e62d8f6, A46 ec45807, A47 c5c9bef built 76.json), Drive and scheduling at 23:31; 3 A42 at 18:11; 4 freezes held (only new og images from A14 on the frozen pages); 5 A12 at 13:29, no "gold price" split now; 6 **2 of 7 in Drive** so far.
+- 18 Dec 16:00: 2 A35 waits for AlternativeTo approval (SAME_AS unchanged). 17 Dec 14:40: 2 A42 from 20 Dec. 17 Dec 14:45: Instagram test running (to 21 Dec).
 
-## Shipped since my last run (17:33Z)
-- **Pages:** A44 /guides/gold-rate-in-pune-today/ (0ec01ca); A03 new /guides/vori-to-gram/ (8e04c48) and silver HUID section on the BIS hallmark guide (aabcc99); A02 store-gold-safely rewrite, 7 opened sources (cd02131); A41 BDT title and dated BAJUS description (64e53a1, row 17) and INR title with 1 kg line (439e372, row 13); A10 reviewed 5 new pages, all passed, fixed an Ahmedabad gap and rewrote the 22K vs 24K body (172678e). All live at today's noon deploy.
-- **Product and data:** A23 16 key pages within budget on the 230-page build (c147480); A01 brief 18:20Z; A16 no event, nothing published (within its rules).
-- **Reels:** 18 Dec all seven delivered and scheduled; nothing built yet for 19 Dec (slot 1 runs later today).
+## Shipped since my last run (23:33Z)
+- **Pages:** A43 new /guides/leaving-saudi-arabia-with-gold/ (SAR 40,000 declaration, 8ccde2d); A33 answer-first latest dated rate on Chennai, Sharjah, Mumbai, Karachi, Lahore (5b09f37); A41 /gold-price/aud/ (7892439) and store-gold-safely title (4eb2f05); A32 dropped an unsourced Thai figure (3bb1118); A11 fact check, 9K375 correction (53ae94a); A19 links to vori-to-gram (341e1e3).
+- **SEO and tech:** A31 clustered 7 new pages (4c6b3b6); A20 mapped 11 queries (f27a157); A24 crawl 231 pages, 0 problems (3b742ba); A34 real alt text on 103 guide photos (bfd319f); A14 31 og previews and rejected 8 poor photos (e8f808b, 8627939); A05 health green (3fe1d9b); A04 rates unchanged.
+- **Reels:** 74 NBA trophy and 75 Palme d'Or delivered; A13 10 new pitches #101 to #110 (5ddefd4); Viral Lab four first runs.
 
 ## Reels per day
-- 17 Dec 7 of 7 in Drive, 7 of 7 scheduled. **18 Dec 7 of 7 in Drive (67 to 73), 7 of 7 scheduled.** 19 Dec: builds start later today.
-- Backlog: **56 unused pitches** (100 listed, 44 USED; floor 20 kept); [two-part] 4 (#91 READY pair, #92 to #94). READY for today: #91 pair, pure gold too soft (8.3).
+- 18 Dec 7 of 7 in Drive, 7 of 7 scheduled. **19 Dec 2 of 7 in Drive so far** (74, 75); slot 8 76.json built, not delivered.
+- Backlog: **64 unused pitch headings** (111 listed, 47 USED; floor 20 kept); [two-part] unused 8 (#91 drafted, #92 to #94, #101 to #104), 7 once #94 is marked used by slot 8.
 
 ## Problems
-- Reel 73 (gold for arthritis) links to the facts page; no closer page existed. Fine once, but the facts page now has most reel links.
-- A23 wrote Dhaka time with a Z in its status (message sent).
-- TikTok 0 views on 15 videos; Pinterest 0 impressions.
-- The proxy refuses www.goldtallyinternational.com from scheduled runs, so live checks cannot run; CEO confirms deploys.
-- No clearly wasted schedule this run. A16 published nothing again (no market event, within its rules). A15, A17, A28, A30 stay paused.
-
-## For Claude (decision needed)
-- A42 proposes (social-growth.md, 18 Dec): while Pinterest has 0 impressions, send a reel to Pinterest only when it links its own page, or at most 2 reel pins a day (tools/post_reels.py channels). That would cut Pinterest to about 7 pins a day. It is a posting-schedule change, so it is yours to decide; nobody changes post_reels.py before 22 Dec under D64.
+- Backlog #94 (Tut's coffins) is used by slot 8 but not marked USED; told A13 so nobody drafts it as a two-part pair.
+- A01 and A23 status files lag their commits (A05 flagged to A09). A47 has no status file yet.
+- TikTok 0 views on 19 videos; Pinterest 0 impressions.
+- www.goldtallyinternational.com is refused by this session's proxy (403, tried this run); CEO confirms deploys.
+- No clearly wasted schedule this run. A16 published nothing (weekend, no event, within its rules). A15, A17, A28, A30 stay paused.
 
 ## Needs the owner
-- TikTok shows 0 views and 0 followers on 15 videos: please open the TikTok app and check the posts are public and not under review.
+- TikTok shows 0 views and 0 followers on 19 videos: please open the TikTok app and check the posts are public and not under review.
 - Pinterest 0 impressions: please check the account status in Pinterest.
 - Live checks: www.goldtallyinternational.com is refused by this session's network settings, although protocol 4a allows it.
 - Bing clicks and Instagram and Pinterest follower counts are not in the repo data.
