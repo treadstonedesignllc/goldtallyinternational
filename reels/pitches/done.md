@@ -74,3 +74,4 @@
 - This brass elephant helped weigh gold money (77.json, delivered 2026-12-19 slot 3)
 - The purest gold makes the worst everyday ring (78.json, delivered 2026-12-19 slot 4)
 - South Africa's gold rhino is hollow (79.json, delivered 2026-12-19 slot 5)
+- IN PROGRESS 2026-12-19 slot 6: The gold train that arrived as lead, part 1
