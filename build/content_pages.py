@@ -204,7 +204,8 @@ page("/alerts/", "Gold price alerts", "Free gold price alerts by email: choose a
 <ul class="steps-list mt1"><li>Enter your email, currency and target price per gram of 24K gold.</li><li>Confirm your email with the link we send.</li><li>We email you when the price reaches your target, with its source and time.</li></ul></div>
 {ui.alert_form("pg-al")}</div></section>
 <section class="band"><div class="wrap two"><div class="prose"><h2>What you will receive</h2><p>One email when your target is reached, showing the price, its source and the time. If you tick the weekly summary, you also get a short Monday email with the week's prices in your currency, a chart and any new guides.</p>
-<p>We never send predictions, tips or "buy now" messages.</p></div>
+<p>We never send predictions, tips or "buy now" messages.</p>
+<h2>Choosing a target</h2><p>The <a href="/gold-price/">live gold price</a> page shows today's price by karat with a chart of recent moves, and the <a href="/gold-market-signal/">Gold Market Signal</a> lists the events and price levels the market is watching, with sources.</p></div>
 <div class="prose"><h2>Your data</h2><p>We keep only your email, currency, target and preferences, and use them only for these emails. Unsubscribe from any email in one click. Read the <a href="/privacy/">privacy policy</a>.</p></div></div></section>''',
      crumbs=[(None, "Price alerts")], priority="0.6")
 
