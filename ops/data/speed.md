@@ -296,7 +296,7 @@ Notes:
 - Requests are the comparable count (blocked feed calls and favicons not counted by speed.py).
 - Live at the next noon deploy. Live: CEO confirms.
 
-## 2026-12-19T04:20Z (build of 230 pages, main at 25bb026; throttled phone profile, median of 3)
+## 2026-12-18T22:12Z (heading first written as 2026-12-19T04:20Z, Dhaka time; corrected 20 Dec) (build of 230 pages, main at 25bb026; throttled phone profile, median of 3)
 
 | Page | FCP ms | LCP ms | CLS | Requests | KB gzip | LCP element |
 |---|---|---|---|---|---|---|
@@ -321,4 +321,34 @@ Notes:
 - All 16 pages within budget (LCP under 2.5 s, CLS under 0.1), no render-blocking files. No regression against 17 Dec (CSS split numbers hold: USD 492 to 500 ms LCP, home 708 to 772 ms, within run-to-run spread); no code change this run.
 - The sticky karat column (A22, 51 price pages) adds no layout shift: CLS 0 on all price pages measured.
 - Images (A14): 114 photos and 114 800 px copies, none of the copies over 100 KB (largest 100 KB, how-to-buy-gold-in-the-usa, at the limit). 3 of the 1200 px originals over 100 KB (largest 152 KB), loaded only by 2x desktops. Largest /og/ preview 49 KB.
+- Live: CEO confirms.
+
+## 2026-12-19T22:14Z (build of 236 pages, main at f238caa; throttled phone profile, median of 3)
+
+| Page | FCP ms | LCP ms | CLS | Requests | KB gzip | LCP element |
+|---|---|---|---|---|---|---|
+| / | 680 | 680 | 0.011 | 8 | 87 | p.h2-today-n |
+| /my-gold/ | 544 | 544 | 0 | 9 | 98 | p.lede |
+| /gold-market-signal/ | 608 | 608 | 0.016 | 8 | 84 | p.sx-lede |
+| /gold-price/ | 476 | 484 | 0 | 7 | 71 | p.lede |
+| /gold-price/usd/ | 484 | 500 | 0 | 7 | 76 | p.lede |
+| /gold-price/inr/ | 484 | 508 | 0 | 7 | 71 | p.lede |
+| /gold-price/bdt/ | 484 | 484 | 0 | 7 | 71 | p.lede |
+| /bn/gold-price/bdt/ (new, A12) | 520 | 584 | 0 | 7 | 72 | p |
+| /gold-price/brl/ | 476 | 504 | 0 | 7 | 70 | p.lede |
+| /gold-price/22k/ | 488 | 488 | 0 | 7 | 71 | p.lede |
+| /guides/ | 544 | 544 | 0 | 7 | 76 | p.lede |
+| /guides/gold-facts-and-figures/ | 468 | 1076 | 0.001 | 8 | 105 | img |
+| /guides/zakat-deduction-from-bank-accounts-in-pakistan/ (new, A03) | 476 | 516 | 0 | 7 | 69 | p |
+| /guides/how-to-buy-silver-vs-gold/ (new, A02) | 496 | 1148 | 0 | 8 | 111 | img |
+| /guides/bringing-gold-to-kenya/ (new, A43) | 480 | 536 | 0 | 7 | 70 | h1 |
+| /guides/check-bis-hallmark-huid/ | 484 | 756 | 0 | 8 | 76 | img |
+| /tools/ | 460 | 480 | 0 | 7 | 65 | p.lede |
+| /gold-market-report/ | 488 | 492 | 0 | 7 | 65 | p.lede |
+| /silver-price/ | 484 | 484 | 0 | 7 | 68 | p.lede |
+
+Notes:
+- All 19 pages within budget (LCP under 2.5 s, CLS under 0.1, under 150 KB gzip), no render-blocking files. No regression against 18 Dec (home 772 to 680 ms, other pages within run-to-run spread); no code change this run.
+- New pages: the silver vs gold guide has the slowest LCP measured (1,148 ms, its 41 KB 800 px hero photo), well inside budget. The /bn/ BDT page and the Kenya and Pakistan zakat guides match their templates.
+- Images (A14): 115 photos, each with an 800 px copy; largest copy 99 KB (how-to-buy-gold-in-the-usa, at the limit, unchanged). 3 of the 1200 px originals over 100 KB (largest 152 KB), loaded only by 2x desktops. Diagrams none over 100 KB; largest /og/ preview 49 KB.
 - Live: CEO confirms.
