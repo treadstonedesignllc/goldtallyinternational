@@ -1,8 +1,8 @@
 _inv = 10000.0
 _erows = [[f"{r:.2f}%", money(_inv * r / 100), money(_inv * r / 100 * 5), money(_inv * r / 100 * 10)] for r in (0.10, 0.25, 0.40, 0.60, 1.00)]
 
-guide("gold-etfs-explained", "Gold ETFs Explained: How They Work, Fees and Risks", "Gold ETFs",
-      "What a gold ETF is, how physically backed funds hold vaulted gold, what yearly fees cost over 10 years, how to buy one and what to check first.",
+guide("gold-etfs-explained", "What Is a Gold ETF? How It Works, Fees and How to Buy", "Gold ETFs",
+      "A gold ETF is a fund on a stock exchange that holds vaulted gold. How it works, what fees cost over 10 years, how to buy one in 5 steps, and the risks.",
       "bill", 9, f'''
 <p><strong>A gold ETF is a fund listed on a stock exchange that holds gold, so its share price follows the gold price.</strong> You buy and sell shares through a broker like any other share, and the fund stores the gold in a vault. You avoid storage and insurance, but you pay a yearly fund fee and you never hold the metal. Before choosing one, check that it is physically backed, how much it charges, and who looks after the gold.</p>
 <p>At the end of November 2026, gold ETFs worldwide held 4,254 tonnes of gold with assets of US$502 billion, according to the World Gold Council.</p>
