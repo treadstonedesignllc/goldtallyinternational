@@ -72,7 +72,7 @@ CUR_PAGES = [
       ("What is 14K gold worth per gram in USD?", "14K gold is 58.5% pure, so one gram is worth 58.5% of the 24K price per gram. The board above shows the figure."),
       ("How much do pawn shops pay for gold per gram?", "There is no fixed rate. Pawn shops, jewelers and gold buyers each set their own offer below the gold value at spot, and a pawn loan is a loan against the item, not a sale. Work out the gold value per gram from the board above, then compare each offer as a share of it."),
       ("Why is the gold price at a shop near me different from the spot price?", "Spot is the wholesale price of pure gold. A shop selling coins or jewelry adds a premium, making charges and any state sales tax, and a shop buying gold pays below spot to cover testing, refining and its margin. Ask for the price per gram and the karat, and compare it with the live figure on this page.")]),
-    ("gbp", "GBP", "British pounds", "Gold Price Today in the UK: 9ct, 18ct, 22ct per Gram (GBP)", "Gold price today in the UK: 24ct, 22ct, 18ct and 9ct per gram in pounds",
+    ("gbp", "GBP", "British pounds", "Gold Price Today UK: Per Gram and Ounce, 24ct to 9ct (GBP)", "Gold price today in the UK: 24ct, 22ct, 18ct and 9ct per gram in pounds",
      "Gold per gram, ounce and kilo in pounds sterling, for 24K, 22K, 18K, 14K and 9K, with history.",
      ["The UK is the centre of the wholesale gold market. The LBMA Gold Price, the main global benchmark, is set twice each working day, at 10:30 and 15:00 UK time, in US dollars per troy ounce, in an auction run by ICE Benchmark Administration (<a href='https://www.lbma.org.uk/prices-and-data/lbma-gold-price/lbma-gold-price' rel='noopener' target='_blank'>LBMA</a>). UK dealers convert the dollar price to pounds and add their premium, and quote per gram and per troy ounce.",
       "UK jewellery is most often 9ct, 18ct or 22ct. Under the Hallmarking Act 1973, gold items of 1 g or more must be hallmarked before sale: a sponsor's mark, a fineness mark such as 375 for 9ct, 750 for 18ct or 916 for 22ct, and the mark of one of the four UK assay offices in London, Birmingham, Sheffield and Edinburgh (<a href='https://www.gov.uk/government/publications/hallmarking-guidance-notes/hallmarking-is-the-law-guidance-summary' rel='noopener' target='_blank'>GOV.UK hallmarking guidance</a>).",
@@ -1338,6 +1338,12 @@ def seo_desc(slug, code, plural, h1):
         day = f'{REF["updated"].day} {REF["updated"].strftime("%b")}'
         return (f"{day}: gold spot {m(REF['oz'])} an ounce, 24K {m(ref_karat_g(24))} a gram, 18ct {m(ref_karat_g(18))}, 9ct {m(ref_karat_g(9))}. "
                 "Live in Australian dollars, with GST rules.")
+    if slug == "gbp" and ref_has("GBP"):
+        # Dated ounce and per gram by carat first in the snippet (A41, 19 Dec, queue row 52; latest.json 04:37Z: 306 impressions at 62.8, generic "gold price", "gold prices today", "gold price for today", "1 gram of 24k gold price today", "current gold price"); refreshed at every build
+        m = lambda v: money_ref(v, "GBP")
+        day = f'{REF["updated"].day} {REF["updated"].strftime("%b")}'
+        return (f"{day}: gold {m(REF['oz'])} an ounce, 24ct {m(ref_karat_g(24))} a gram, 22ct {m(ref_karat_g(22))}, 18ct {m(ref_karat_g(18))}, 9ct {m(ref_karat_g(9))}. "
+                "Live UK price in pounds, with VAT and hallmark rules.")
     if slug == "try" and ref_has("TRY"):
         # Dated gram altın, 22 ayar and çeyrek first in the snippet (A41, 18 Dec, queue row 28; "turkish gold prices" 7 at 14.4, "1 lira gold price" 4 at 9.5, "current gram gold price try" 2 at 7.0); refreshed at every build
         m = lambda v: money_ref(v, "TRY", 0)

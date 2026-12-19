@@ -107,7 +107,7 @@ Each line repeats the first statement of the live silver page: the value of pure
 
 ## Live gold prices
 - [Gold Price Today in the USA: 24K to 10K Per Gram and Ounce](https://www.goldtallyinternational.com/gold-price/usd/): 19 Dec: 24K gold $117.45 a gram, 14K $68.71, 10K $48.98. Live spot per gram and ounce in US dollars, and what local dealers pay.
-- [Gold Price Today in the UK: 9ct, 18ct, 22ct per Gram (GBP)](https://www.goldtallyinternational.com/gold-price/gbp/): Gold price today in the UK per gram in pounds for 24ct, 22ct, 18ct and 9ct, dated, with the LBMA price, VAT on jewellery and bullion, and UK hallmarks.
+- [Gold Price Today UK: Per Gram and Ounce, 24ct to 9ct (GBP)](https://www.goldtallyinternational.com/gold-price/gbp/): 19 Dec: gold GBP 2,858.76 an ounce, 24ct GBP 91.91 a gram, 22ct GBP 84.26, 18ct GBP 68.93, 9ct GBP 34.47. Live UK price in pounds, with VAT and hallmark rules.
 - [Gold Price Today in Euros: 24K, 18K, 14K per Gram (EUR)](https://www.goldtallyinternational.com/gold-price/eur/): Gold price today in euros per gram for 24K, 18K (750) and 14K (585), dated, with the EU VAT exemption for investment gold, fineness marks and a price graph.
 - [Gold Rate in Dubai Today: 24K, 22K, 21K per Gram and Tola](https://www.goldtallyinternational.com/gold-price/aed/): Gold rate in Dubai today: the dated Dubai Gold and Jewellery Group rate per gram and tola for 24K, 22K, 21K and 18K, with VAT, making charges and live price.
 - [Gold Price in Saudi Arabia Today: 21K, 22K, 24K per Gram](https://www.goldtallyinternational.com/gold-price/sar/): Gold price in Saudi Arabia today per gram in riyals for 21K, 22K, 24K and 18K, dated, with 15% VAT, making charges and a worked jewellery bill.
