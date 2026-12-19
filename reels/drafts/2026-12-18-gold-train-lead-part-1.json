@@ -259,12 +259,12 @@
     }
    ],
    "visual_note": "Cliffhanger: the two padlocks from scene 5 shown still closed; a big '?' over the three keys on 'keys?'. On 'Part 2' a gold 'PART 2' tag slides in at the bottom.",
-   "say": "But no lock was broken. So who had the keys? Part 2 is on my page now."
+   "say": "But no lock was broken. So who had the keys? Part 2 is next on my page."
   },
   {
    "type": "end",
    "line": "Gold in, lead out",
-   "cta": "Part 2 is on the page now",
+   "cta": "Part 2 is next on my page",
    "with": {
     "who": "tally",
     "expr": "happy",
@@ -283,7 +283,7 @@
    "say": "I'm Tally. Stay curious, and stay golden."
   }
  ],
- "caption": "Gold left London in locked safes and reached Paris as lead. On the night of 15 May 1855, about 102 kg of gold bars and coins, worth £12,000 at the time, left London Bridge on the night mail for Paris, by Folkestone and the ferry to Boulogne. The safes had two locks each, and the keys were split between London, Folkestone and the ferry captain. At Boulogne one box was 40 pounds too light. In Paris the safes were opened: lead shot. So who had the keys? Part 2 is on my page now.\n\nFollow for a new gold story every day.",
+ "caption": "Gold left London in locked safes and reached Paris as lead. On the night of 15 May 1855, about 102 kg of gold bars and coins, worth £12,000 at the time, left London Bridge on the night mail for Paris, by Folkestone and the ferry to Boulogne. The safes had two locks each, and the keys were split between London, Folkestone and the ferry captain. At Boulogne one box was 40 pounds too light. In Paris the safes were opened: lead shot. So who had the keys? Part 2 is next on my page.\n\nFollow for a new gold story every day.",
  "hashtags": [
   "#gold",
   "#goldbar",

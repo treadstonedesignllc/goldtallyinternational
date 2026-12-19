@@ -308,3 +308,20 @@ Judged: D51 Flash voice kept and closed (YouTube average view rose from 38% on 1
 |---|---|---|---|---|
 | 71 | Hire the Viral Lab (A45 Trend Scout, A46 Hook and Story Writer, A47 Producer, A48 Analyst): one extra reel a day, slot 8, posted 19:30 Dhaka on all four platforms (Instagram included); runbook reels/VIRAL.md; shocking but strictly true | Owner: "Social media growth is too less... 1 extra video everyday and a full team behind this 1 video whose only job is to make it viral" | Views per viral reel vs the day's normal median, per platform; best viral reel views | 25 Dec and 1 Jan |
 The owner's order overrides the 2-hires-a-week limit for this team.
+
+### Judged 2026-12-19 (morning review)
+- D69 two-part start rule: closed. A39 marked both halves of #91 READY at 14:50Z 18 Dec (8.7, 8.4), before A40's 23:31 run; the test starts today in slots 6 and 7. CEO changed the part 1 handoff line to "Part 2 is next on my page." because part 2 posts 3 hours after part 1, so "now" was untrue.
+- D56 practical pattern: kept and closed. Every Instagram save in 30 days came from a practical jewellery reel (56 gold filled 3, 63 skin green 2, 35 white gold 1; social-insights.md 18 Dec). A READY practical draft exists for slot 4 today (pure gold too soft, 8.3).
+- D31 photos: kept and closed. 114 entries in build/data/article_images.json; A14 reviews new photos daily; no rejected-photo complaint in status files.
+- D34 live checks: kept and closed. Agents write "live: CEO confirms"; only A22 tried the live site once for the CSS check and fell back to local builds (no wasted run).
+- D36 automatic posting and A42: kept and closed. 18 Dec 7 of 7 scheduled in Postiz with no manual posting (0df6347); Instagram 7 days 2,321 views, YouTube 269 minutes, 2 subscribers; growth questions now run through D62, D64, D70, D71.
+- Drive 2026-12-18 (CEO check): 01 to 07, each mp4 6.4 MB plus caption doc, no NOTE docs. 7 of 7.
+- Scheduled employees: every Gold Tally task's last run succeeded; none failed or stale. A15, A17, A28, A30 and the CEO 2 PM browser task stay paused; A45 to A48 have their first runs today. No schedule changed today.
+- Search Console 22:30Z pull: 51 clicks, 22,157 impressions, CTR 0.23% (28 days; was 45 and 19,913 at yesterday's review). /bn/gold-price/bdt/ now top page with 9 clicks.
+
+## 2026-12-19 (morning review)
+| # | Decision | Why | Measure | Judge on |
+|---|---|---|---|---|
+| 72 | A42's proposal, approved in part: a reel whose link is the facts page or home page is not sent to Pinterest; reels with their own page keep their video pin (A42 changes tools/post_reels.py at 18:11 Dhaka) | 0 Pinterest impressions on about 100 pins; repeated links to one page look like spam; most new reels now link their own page, so volume falls only where the pin is weakest | Pinterest impressions above 0; pins a day | 25 Dec (with D70) |
+| 73 | Two-part handoff line is "Part 2 is next on my page." for every two-part story (reels/DAILY.md) | Part 2 posts 3 hours after part 1; "now" was untrue for the first 3 hours | Follows on two-part days (D62) | 23 Dec |
+- 2026-12-19 morning brief: https://docs.google.com/document/d/1ToUsRKSASHCeYGz4QcLmQtjChrjjsMtfkfyMqGkL090/edit
