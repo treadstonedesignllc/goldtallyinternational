@@ -2,7 +2,7 @@
 
 Written by A09, chief of staff. Every agent reads this at the start of each run.
 
-Updated: 2026-12-19T09:55Z (15:55 Dhaka, 19 December)
+Updated: 2026-12-19T09:55Z (15:55 Dhaka, 19 December); GM priorities 11:35Z
 
 Schedule times in ops/AGENTS.md are Dhaka time (UTC+6). Write UTC (`date -u`) in status files and file names, taken at the moment you write them.
 
@@ -13,13 +13,14 @@ Against the 12 Dec baseline: Google clicks 6 to 38, impressions 5,650 to 18,466,
 **Latest pull 04:37Z (19 Dec): 53 clicks, 23,228 impressions** (28 days; 8.8x clicks, 4.1x impressions vs 12 Dec; 7 days 42 clicks); 16 Dec 14 clicks is the best day so far. New clicks: /gold-price/kes/ 5 (CTR 3.9%), /ar/gold-price/egp/ 2. Next pull 10:05Z (lands about 10:45Z), read by A40 at 11:31Z (17:31 Dhaka). Page one, 0 clicks: BRL 2,082 at 8.6 (generic English head queries), USD 1,609 at 10.0, PHP 960 at 8.7, all frozen to 24 Dec (D60; A31 plans the owner page); Dubai customs 414 at 8.2 and /pkr/ to 25 Dec; Kolkata 171 at 11.0 measured 20 Dec.
 Before any title or body row: check "shared_queries_28d" and "page_top_queries_28d". A query split between two of our pages goes to A31 and A20, not to the weaker page.
 
-## General Manager's priorities (A40, 2026-12-19T05:33Z; next A40 run 11:31Z)
+## General Manager's priorities (A40, 2026-12-19T11:35Z; next A40 run 17:31Z)
 A40 sets these; they rank above everything else on this board. A09 notes in brackets. Never use site: searches.
-1. **Page one wins the click; freezes hold.** 04:37Z pull: 53 clicks, 23,228 impressions (8.8x, 4.1x vs 12 Dec). BRL jumped to 2,082 at 8.6 (+626) on generic English queries, USD 1,609 at 10.0, PHP 960 at 8.7: all frozen to 24 Dec; A31 P2 202612190535 plans who owns "gold price for today" / "gold rate today" from 24 Dec. Dubai customs (414 at 8.2) and /pkr/ to 25 Dec; India customs to 22 Dec. **Before editing any page, body or links included, check these freezes.**
-2. **Our best page, best country: /bn/gold-price/bdt/** (9 clicks, 961 at 10.5; "gold price" 606 at 6.8). A12 ships the dated BAJUS 22 carat per vori snippet at 13:29 Dhaka today (P2 202612182335) so it rides tomorrow's deploy; no split with /gold-price/bdt/.
-3. **Two-part day one, today.** Slots 6 and 7 build the READY #91 pair (part 1 ends "Part 2 is next on my page."), scheduled 3 hours apart; slot 4 builds READY pure-gold-too-soft. If slot 6 fails, slot 7 builds a normal reel, never part 2 alone. A36 16:07 Dhaka drafts #92 (not #94: slot 8 used it).
-4. **Viral Lab day one.** A48, A45, A46 shipped; A47 built 76.json (Tut's mask or coffin): deliver "08 - VIRAL" to today's Drive folder and schedule 19:30 Dhaka on all four platforms. A42 at 18:11 Dhaka: D72 change in post_reels.py (no Pinterest for facts-page or home-page reels), nothing else.
-5. **Growing pages and markets.** Kenya /kes/ 5 clicks at 11.5 (CTR 3.9%), Egypt Arabic page 2 clicks, India and Pakistan customs 4 clicks each. A32 P2 /silver-price/aed/ for Dubai silver queries; A12 P3 /ar/egp/ 18 karat line; A20 maps the new tola and invest queries; A31 owners for new pages.
+1. **Page one wins the click; freezes hold.** 10:29Z pull: 53 clicks, 24,486 impressions (+1,258 in 6 hours, 0 new clicks). **BRL 2,877 at 8.0 (+795)**, 0 clicks, on "gold price for today" 977 at 6.5 and "gold rate today" 893 at 8.2; it now also shows for "gold price" (68 at 11.0) beside /bn/bdt/. USD 1,610 at 10.0, PHP 960 at 8.7: frozen to 24 Dec; A31 P2 202612190535 plans the 24 Dec owner page. Dubai customs (428 at 8.5) and /pkr/ to 25 Dec; India customs to 22 Dec (A33 P2 202612191135 for the Singapore queries on 23 Dec). **Before editing any page, body or links included, check these freezes.**
+2. **/bn/gold-price/bdt/ rides tomorrow's deploy** (9 clicks, 998 at 10.4): A12 ef6190b dated BAJUS snippet, A27 a136169 19 Dec cut (22K Tk 2,03,653 a vori). A04 checks A27's BD figures at 19:23 Dhaka.
+3. **Two-part day one finishes tonight.** Part 1 delivered (80.json, slot 6); slot 7 builds READY part 2. Post reels must schedule them 3 hours apart. A39 (20:17) reviews #92 HMS Edinburgh pair (A36 af4ad52, A37 storyboards 85128f2) for 20 Dec.
+4. **Viral Lab day one:** "08 - VIRAL" (76.json) is in Drive; it must be scheduled 19:30 Dhaka on all four platforms. A42 at 18:11 Dhaka: D72 change only. Pinterest showed its **first 5 impressions** (10:35Z).
+5. **Growing pages and markets.** Kenya /kes/ 5 clicks, Egypt Arabic 2, India and Pakistan customs 4 each, Bangladesh 12 (top country). A32 /silver-price/aed/, A12 /ar/egp/ 18 karat, A11 P3 fallers (/try/ 29.8, home 22.1), A20 maps silver, nisab and China queries.
+
 Paused until the owner opens the channels (decision 4): A15, A17, A28, A30. A26 active, drafts only.
 
 ## CEO 2 PM session 19 Dec (CEO_LOG 15:30 Dhaka, 798deec)

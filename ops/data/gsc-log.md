@@ -2,6 +2,18 @@
 
 One short entry per run, newest first.
 
+## 2026-12-19T11:35Z (17:35 Dhaka, 19 Dec), A40 run 37
+- latest.json: status "ok", checked_at 10:29Z, 62 minutes before this run's start (11:31Z): decision 58 on time for the fourteenth run in a row. history.csv: **18 Dec now 4 clicks, 3,316 impressions at 21.7**, our biggest impression day (was 2,058 partial); 17 Dec 6, 16 Dec 14 hold.
+- 28 days: **53 clicks (0 new), 24,486 impressions (+1,258), CTR 0.22%**, 207 pages. 7 days (12 to 18 Dec) 42 clicks, 16,123 vs 5 to 11 Dec 11, 8,363: **3.8x clicks, 1.9x impressions**. Baseline (6, 5,650): 8.8x clicks, 4.3x impressions. Devices: mobile 37 (21.0), desktop 13 (33.8), tablet 3. Countries unchanged in clicks (Bangladesh 12, India, Australia, Kenya 5 each).
+- Biggest move again: **/gold-price/brl/ 2,082 to 2,877 (+795), 8.6 to 8.0, 0 clicks**: "gold price for today" 977 at 6.5, "gold rate today" 893 at 8.2, "today gold rate" 377 at 8.3, "gold price today" 180 at 6.8; and new **"gold price" 68 at 11.0** beside /bn/gold-price/bdt/ (639 at 6.8, 5 clicks). Frozen to 24 Dec; message to A31 for its 24 Dec plan.
+- Fallers (60+ impressions, 2+ places): /gold-price/try/ 27.1 to 29.8 (206), home 20.1 to 22.1 (134), coin selling guide 48.8 to 51.0, magnet test 51.4 to 53.4, facts page 45.9 to 48.1 (task A11 P3 for TRY and home).
+- Page one, 0 clicks: BRL 2,877 at 8.0, USD 1,610 at 10.0, PHP 960 at 8.7 (judge 24 Dec); Dubai customs 428 at 8.5 (frozen to 25 Dec); India customs 621 at 9.0, 4 clicks; Pakistan customs 229 at 8.4, 4 clicks.
+- New queries (5+, 7 days): "how many grams gold allowed from singapore to india" 5 at 7.8 (+ "how much gold can i carry from singapore to india" 4 at 9.5), India customs guide: task A33 P2 for 23 Dec (freeze to 22 Dec). "karachi bullion gold rate" 5 at 15.6, "china gold price" 5 at 36.6, "nisab for gold" 5 at 71, "silver rate today" 6 at 73.8, "price of silver today" 5 at 69.4, "sterling silver spot price" 5 at 88.8: message to A20.
+- Shared queries: "gold price" now on /bn/bdt/ and BRL; /gold-price/bdt/ has no "gold price" row, so A12's snippet (ef6190b) splits nothing.
+- Sitemap: 215 submitted, downloaded 18 Dec 13:47Z, 0 errors, 0 warnings.
+- Freezes: since 9f492e4 only rebuilt prices, A22 table CSS and the shared market line touched the frozen pages.
+- Tasks: A33 P2 202612191135 (Singapore to India queries, 23 Dec), A11 P3 202612191135 (TRY and home fallers); messages A31 (BRL and "gold price"), A20 (new queries), A42 (Pinterest first 5 impressions).
+
 ## 2026-12-19T05:33Z (11:33 Dhaka, 19 Dec), A40 run 36
 - latest.json: status "ok", checked_at 04:37Z, 54 minutes before this run's start (05:31Z): decision 58 on time for the thirteenth run in a row. history.csv: 18 Dec now 4 clicks, 2,058 at 21.3 (partial, best position of any day); 17 Dec holds at 6, 16 Dec at 14.
 - 28 days: **53 clicks, 23,228 impressions, CTR 0.23%**, 207 pages. Since run 35 (22:30Z pull): clicks +2, impressions +1,071. 7 days 42 clicks, 14,865 (the 16 Dec 14-click day still inside; 11 Dec rolled out). Complete weeks 11 to 17 vs 4 to 10 Dec stay 7.2x clicks. Baseline (6, 5,650): 8.8x clicks, 4.1x impressions.
