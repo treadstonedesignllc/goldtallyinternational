@@ -82,7 +82,7 @@ CUR_PAGES = [
       ("Is there VAT on gold in the UK?", "Jewellery carries 20% VAT. Investment gold that meets HMRC's definition in VAT Notice 701/21, such as bars of at least 995 fineness and qualifying coins, is VAT exempt."),
       ("When is the LBMA Gold Price set?", "Twice each working day, at 10:30 and 15:00 UK time, in US dollars per troy ounce. ICE Benchmark Administration runs the auction."),
       ("Which gold items need a UK hallmark?", "Gold items weighing 1 g or more must carry a hallmark before they are sold: a sponsor's mark, a fineness mark and a UK assay office mark. Lighter items are exempt.")]),
-    ("eur", "EUR", "euros", "Gold Price Today in Euros: 24K, 18K, 14K per Gram (EUR)", "Gold price today in euros: 24K, 18K (750) and 14K (585) per gram",
+    ("eur", "EUR", "euros", "Gold Price Today in Euros: 24K, 18K Per Gram and Ounce (EUR)", "Gold price today in euros: 24K, 18K (750) and 14K (585) per gram",
      "Gold per gram, ounce and kilo in euros, from 24K to 9K, with history.",
      ["<strong>Investment gold is exempt from VAT across the European Union under one special scheme, while gold jewellery carries each country's standard VAT rate.</strong> Article 344 of Council Directive 2006/112/EC defines investment gold as bars or wafers of at least 995 thousandths purity in weights accepted by the bullion markets, and gold coins of at least 900 thousandths purity, minted after 1800, that are or have been legal tender in their country of origin and normally sell for no more than 80% above the open market value of their gold (<a href='https://www.legislation.gov.uk/eudr/2006/112/article/344' rel='noopener' target='_blank'>Article 344, Directive 2006/112/EC</a>). Member States may leave bars or wafers of 1 g or less out of the scheme. The European Commission publishes each year a list of coins that meet the coin test; the current one is <a href='https://eur-lex.europa.eu/eli/C/2025/5923/oj/eng' rel='noopener' target='_blank'>valid for the year 2026</a>.",
       "18K (750) is the standard for fine jewellery in Italy, France and Spain. 14K (585) and 8K (333) are common in Germany and Central Europe. Each number is the gold content in parts per thousand, so 585 is 58.5% gold; <a href='/guides/gold-hallmarks-explained/'>gold stamps and hallmarks</a> lists every fineness number.",
@@ -1344,6 +1344,12 @@ def seo_desc(slug, code, plural, h1):
         day = f'{REF["updated"].day} {REF["updated"].strftime("%b")}'
         return (f"{day}: gold {m(REF['oz'])} an ounce, 24ct {m(ref_karat_g(24))} a gram, 22ct {m(ref_karat_g(22))}, 18ct {m(ref_karat_g(18))}, 9ct {m(ref_karat_g(9))}. "
                 "Live UK price in pounds, with VAT and hallmark rules.")
+    if slug == "eur" and ref_has("EUR"):
+        # Dated ounce and per gram by karat first in the snippet (A41, 19 Dec, queue row 50; latest.json 10:29Z: 241 impressions at 33.8, "euro gold" 15 at 24.5, "gold price today in euro" 11, "18k gold price per gram euro" 7 at 20.7, "24k gold price in euro" 5, "bir tam altın kaç euro" 4 at 9.0); refreshed at every build
+        m = lambda v: money_ref(v, "EUR")
+        day = f'{REF["updated"].day} {REF["updated"].strftime("%b")}'
+        return (f"{day}: gold {m(REF['oz'])} an ounce, 24K {m(ref_karat_g(24))} a gram, 18K (750) {m(ref_karat_g(18))}, 14K (585) {m(ref_karat_g(14))}. "
+                "Live in euros, with EU VAT rules for bars and coins.")
     if slug == "try" and ref_has("TRY"):
         # Dated gram altın, 22 ayar and çeyrek first in the snippet (A41, 18 Dec, queue row 28; "turkish gold prices" 7 at 14.4, "1 lira gold price" 4 at 9.5, "current gram gold price try" 2 at 7.0); refreshed at every build
         m = lambda v: money_ref(v, "TRY", 0)
@@ -1810,7 +1816,11 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
         faqs = [("What is the gold price per gram in euros today?",
                  f"At the last reported price ({d}), the gold value was {m(ref_karat_g(24))} per gram of 24K, {m(ref_karat_g(22))} of 22K, {m(ref_karat_g(18))} of 18K (750), "
                  f"{m(ref_karat_g(14))} of 14K (585) and {m(ref_karat_g(9))} of 9K (375). These are spot-based figures before VAT. Dealers sell above them and buy back below them. "
-                 "The board on this page shows the live figure.")] + faqs
+                 "The board on this page shows the live figure."),
+                ("How much is a tam altın (Turkish 1 lira gold coin) in euros?",
+                 f"A tam (Ata) ziynet coin weighs 7.016 g and a tam sikke 7.216 g, both 22 ayar (Darphane), so they hold {7.016 * 22 / 24:.3f} g and {7.216 * 22 / 24:.3f} g of pure gold. "
+                 f"At the last reported price ({d}) that gold was worth about {m(ref_karat_g(24) * 7.016 * 22 / 24)} and {m(ref_karat_g(24) * 7.216 * 22 / 24)}. "
+                 "Jewellers in Turkey and Europe sell above this gold value and buy below it; the <a href='/gold-price/try/'>Turkish gold prices</a> page has every coin weight and the lira price.")] + faqs
         fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     if slug == "ngn" and ref_has("NGN"):
         # Answer-first dated lede for "gold price in Nigeria today" and "price of gold per gram in naira" (A41, 12 Dec, queue row 43)
