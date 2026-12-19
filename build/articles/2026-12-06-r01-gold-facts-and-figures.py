@@ -8,7 +8,7 @@ _units = [
     ["Rati", "0.1215 g", "Bangladesh and South Asia"],
     ["Masha", "0.97198 g = 8 ratti", "South Asia, traditional"],
     ["Tael (Hong Kong gold tael)", "37.429 g", "Hong Kong and southern China"],
-    ["Baht weight", "15.244 g bullion, 15.16 g jewellery", "Thailand"],
+    ["Baht weight", "15.244 g (gold bars)", "Thailand"],
     ["Pennyweight (dwt)", "1.55517384 g", "United States jewellery trade"],
     ["Grain", "0.06479891 g", "Historic coin and bullion weights"],
     ["Avoirdupois ounce", "28.349523 g", "Not used for gold; about 8.9% lighter than a troy ounce"],
