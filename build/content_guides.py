@@ -129,7 +129,7 @@ LOCAL_PRICE = {
             "how-to-buy-gold-in-bangladesh"]),
     "hi": ("Hindi", "/hi/gold-price/inr/", "भारत में Gold का भाव", "IBJA rate per gram and 10 grams in India, in Hindi",
            ["bringing-gold-to-india-from-abroad", "check-bis-hallmark-huid", "gold-rate-in-ahmedabad-today", "gold-rate-in-bangalore-today", "gold-rate-in-chennai-today", "gold-rate-in-delhi-today",
-            "gold-rate-in-hyderabad-today", "gold-rate-in-kolkata-today", "gold-rate-in-mumbai-today", "gold-rate-in-pune-today", "how-to-buy-gold-in-india",
+            "gold-rate-in-hyderabad-today", "gold-rate-in-jaipur-today", "gold-rate-in-kolkata-today", "gold-rate-in-mumbai-today", "gold-rate-in-pune-today", "how-to-buy-gold-in-india",
             "how-to-pay-tax-on-selling-gold-in-india"]),
     "ur": ("Urdu", "/ur/gold-price/pkr/", "پاکستان میں Gold کا ریٹ", "gold rate per tola and gram in Pakistan, in Urdu",
            ["bringing-gold-to-pakistan", "gold-rate-in-karachi-today", "gold-rate-in-lahore-today", "how-to-buy-gold-in-pakistan"]),
