@@ -1,5 +1,5 @@
-guide("how-to-store-gold-safely", "How to Store Gold Safely: Home Safe, Bank Box or Vault", "Storing gold safely",
-      "How to store gold safely at home, in a bank locker or in a vault: what each costs, what insurance and the bank cover, and habits that protect your gold.",
+guide("how-to-store-gold-safely", "Where to Store Gold Safely: Home, Safe Deposit Box or Vault", "Storing gold safely",
+      "Where to keep gold safe: home safe ratings, what a bank safe deposit box or Indian locker pays if robbed, allocated vs unallocated vaults and their fees.",
       "sell", 9, f'''
 <p><strong>The safest places to keep gold are a fixed, rated safe at home, a bank safe deposit box, or a professional bullion vault.</strong> A home safe gives instant access but carries the most theft risk; a bank box adds security, but the bank rarely insures what is inside; a vault charges a yearly fee (1% to 2% of the value at two mints that publish theirs) and records specific bars as yours if the storage is allocated. Whichever you choose, keep a written list of every piece and confirm that an insurance policy covers gold by name.</p>
 
