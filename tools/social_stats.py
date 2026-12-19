@@ -2,7 +2,7 @@
 
 Runs in GitHub Actions (.github/workflows/social-stats.yml) with the secret POSTIZ_API_KEY; agents never see the key.
 Writes:
-  ops/data/social/latest.json          channel metrics (7 and 30 days) and per-reel metrics
+  ops/data/social/latest.json          channel metrics (7 and 30 days), per-reel metrics and per-pin metrics (image pins)
   ops/data/social/YYYY-MM-DD.json      the same, one file per Dhaka day (last run of the day wins)
   ops/data/social/history.csv          one row per channel per run: date, channel, metric, latest daily value, total
 """
@@ -78,6 +78,28 @@ for nn, row in ledger.items():
         stats[p.get("integration", pid)] = summary(get(f"/analytics/post/{pid}", date=30))
     report["reels"][nn] = {"title": row["title"], "posted_dhaka": row["scheduled_dhaka"], "stats": stats}
 
+# Per-pin metrics for image pins scheduled by tools/pins.py in the last 14 days (A42, 19 Dec): impressions, saves and
+# outbound clicks per pin, so pins and boards can be ranked. Only pins whose ledger row holds a Postiz post id.
+report["pins"] = {}
+pins_path = ROOT / "ops" / "data" / "pinned.json"
+pinned = json.loads(pins_path.read_text()) if pins_path.exists() else {}
+for key, row in pinned.items():
+    res = row.get("postiz") if isinstance(row, dict) else None
+    if not res:
+        continue
+    try:
+        when = datetime.strptime(row["when_dhaka"], "%Y-%m-%d %H:%M").replace(tzinfo=DHAKA)
+    except (KeyError, ValueError):
+        continue
+    if when > now or when < now - timedelta(days=14):
+        continue
+    got = res if isinstance(res, list) else (res.get("posts") if isinstance(res, dict) else None) or []
+    for p in got if isinstance(got, list) else []:
+        pid = p.get("postId") or p.get("id")
+        if pid:
+            report["pins"][key] = {"title": row.get("title"), "board": row.get("board"), "posted_dhaka": row["when_dhaka"],
+                                   "stats": summary(get(f"/analytics/post/{pid}", date=30))}
+
 text = json.dumps(report, indent=1, ensure_ascii=False) + "\n"
 (OUT / "latest.json").write_text(text)
 (OUT / f"{now:%Y-%m-%d}.json").write_text(text)
@@ -93,4 +115,4 @@ with hist.open("a", newline="") as f:
                 w.writerow([report["run_utc"], ch, label, v.get("last"), v.get("sum")])
 print(json.dumps({k: list((v.get("last_7_days") or {}).keys()) if isinstance(v.get("last_7_days"), dict) else v.get("last_7_days")
                   for k, v in report["channels"].items()}, ensure_ascii=False))
-print(f"reels with stats: {len(report['reels'])}")
+print(f"reels with stats: {len(report['reels'])}, pins with stats: {len(report['pins'])}")

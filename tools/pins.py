@@ -358,6 +358,10 @@ def schedule(count):
         if r.status_code >= 300:
             print("failed", p["url"], r.status_code, r.text[:300]); continue
         ledger[key_] = {"when_dhaka": when.strftime("%Y-%m-%d %H:%M"), "board": p["board"], "title": title}
+        try:   # Postiz post id, so tools/social_stats.py can read impressions, saves and outbound clicks per pin (A42, 19 Dec)
+            ledger[key_]["postiz"] = r.json()
+        except ValueError:
+            pass
         LEDGER.write_text(json.dumps(ledger, indent=1, ensure_ascii=False) + "\n")
         print("pinned", when.strftime("%m-%d %H:%M"), p["board"], k, title)
         time.sleep(2)
