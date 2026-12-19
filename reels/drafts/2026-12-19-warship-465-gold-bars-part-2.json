@@ -1,0 +1,299 @@
+{
+ "id": "draft-2026-12-19-warship-465-gold-bars-part-2",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "two-part",
+ "part": 2,
+ "pair": "2026-12-19-warship-465-gold-bars-part-1.json",
+ "music": "drive",
+ "title": "Divers went 800 feet down for a warship's gold (part 2)",
+ "lesson": "In 1981, 39 years after HMS Edinburgh was sunk with 465 gold bars, a salvage team led by Keith Jessop found the wreck in the Barents Sea. Divers lived for up to 30 days at a time in a bell and chamber system, with hot water heating their suits, and cut through the armour plating into the bomb room. On 16 September 1981 a diver shouted 'We found the bar'. When gales ended the work on 5 October they had raised 431 of the 465 bars; 29 more came up in 1986, leaving five unaccounted for (Forces News, LBMA).",
+ "surprise": "After two salvage operations, five of the 465 bars are still unaccounted for.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "siberia",
+   "camera": "punch",
+   "title": "Britain sank a ship full of gold. Divers went back for it.",
+   "highlight": [
+    "gold.",
+    "Divers"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "expr": "confident",
+     "pose": "point",
+     "pos": "right"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "sank",
+     "s": "impact"
+    },
+    {
+     "at": "gold.",
+     "s": "coin"
+    },
+    {
+     "at": "divers",
+     "s": "whoosh"
+    }
+   ],
+   "visual_note": "3-second recap: the cruiser sliding under with the crates from part 1, fast, then a diving bell drops into frame on 'divers'. Setting: siberia (snow) stands in for the Arctic. This story needs a grey Arctic sea with a grey cruiser; a sea variant of siberia, or the bay setting in grey and ice, would do. New visual needed.",
+   "say": "Britain sank a ship full of gold. Thirty-nine years later, divers went back for it!"
+  },
+  {
+   "type": "story",
+   "setting": "siberia",
+   "characters": [
+    {
+     "who": "tally",
+     "expr": "thinking",
+     "pose": "think",
+     "pos": "center",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "lift",
+     "s": "pop"
+    },
+    {
+     "at": "Arctic",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "How do you lift gold from 800 feet under the Arctic sea?"
+  },
+  {
+   "type": "statement",
+   "kicker": "1981",
+   "text": "A salvage team led by Keith Jessop finds the wreck.",
+   "highlight": [
+    "Jessop"
+   ],
+   "source": "LBMA; Forces News",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "1981,",
+     "s": "whoosh"
+    },
+    {
+     "at": "Jessop",
+     "s": "pop"
+    },
+    {
+     "at": "wreck,",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "A sonar sweep line passes over the seabed and the outline of the wreck lights up on 'wreck,'. Name tag 'Keith Jessop' on 'Jessop'. New visual needed: sonar sweep.",
+   "say": "In 1981, a salvage team led by Keith Jessop finds the wreck, deep in the Barents Sea."
+  },
+  {
+   "type": "statement",
+   "kicker": "Living deep",
+   "text": "Up to 30 days sealed in a chamber. Hot water in their suits.",
+   "highlight": [
+    "30",
+    "Hot"
+   ],
+   "source": "Forces News; LBMA",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "30",
+     "s": "impact"
+    },
+    {
+     "at": "sealed",
+     "s": "pop"
+    },
+    {
+     "at": "hot",
+     "s": "whoosh"
+    }
+   ],
+   "visual_note": "A cutaway of a diving bell on a cable from a ship; a '30 days' counter on '30'; red warm lines flow down a hose into a diver's suit on 'hot water'. Divers are silhouettes, never voiced. New visual needed: diving bell cutaway.",
+   "say": "The divers live for up to 30 days at a time, sealed in a pressure chamber, with hot water pumped into their suits against the cold."
+  },
+  {
+   "type": "statement",
+   "kicker": "The way in",
+   "text": "Cut through armour plate into the bomb room.",
+   "highlight": [
+    "armour"
+   ],
+   "source": "Forces News",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "But",
+     "s": "whoosh2"
+    },
+    {
+     "at": "armour",
+     "s": "impact"
+    },
+    {
+     "at": "bomb",
+     "s": "pop"
+    }
+   ],
+   "visual_note": "Second hook at about 15 to 18 seconds: a cutting torch sparks against a thick steel wall on 'armour'; a hole opens onto a dark room on 'bomb room'.",
+   "say": "But the gold is locked deep inside. So they cut through the armour plating into the bomb room."
+  },
+  {
+   "type": "statement",
+   "kicker": "16 September 1981",
+   "text": "\"We found the bar!\"",
+   "highlight": [
+    "found"
+   ],
+   "riser": true,
+   "source": "Forces News",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "September",
+     "s": "whoosh"
+    },
+    {
+     "at": "screams",
+     "s": "pop"
+    },
+    {
+     "at": "bar!",
+     "s": "coin"
+    }
+   ],
+   "visual_note": "A gloved hand closes on a dull gold bar on 'found'; the bar rises up the bell cable to the surface with a ding of light.",
+   "say": "September 16th, 1981. A diver screams up the line: We found the bar!"
+  },
+  {
+   "type": "statement",
+   "kicker": "5 October",
+   "text": "431 of the 465 bars raised.",
+   "highlight": [
+    "431"
+   ],
+   "source": "Forces News; LBMA",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "gales",
+     "s": "whoosh"
+    },
+    {
+     "at": "431",
+     "s": "coin"
+    },
+    {
+     "at": "29",
+     "s": "coin"
+    }
+   ],
+   "visual_note": "A stack of bars grows on the ship's deck, counter rolling to '431' on '431'; a calendar flip to '1986' and '+29' on '29'.",
+   "say": "By October 5th, gales end the dive. They've raised 431 of the 465 bars, and 29 more come up in 1986."
+  },
+  {
+   "type": "statement",
+   "kicker": "The twist",
+   "text": "Five bars have never been accounted for.",
+   "highlight": [
+    "Five"
+   ],
+   "riser": true,
+   "source": "Forces News",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "shrug"
+   },
+   "sfx": [
+    {
+     "at": "twist?",
+     "s": "whoosh2"
+    },
+    {
+     "at": "Five",
+     "s": "impact"
+    },
+    {
+     "at": "missing",
+     "s": "pop"
+    }
+   ],
+   "visual_note": "Five empty outlines of bars glow faintly on the dark seabed; a big '?' on 'missing'.",
+   "say": "The twist? Five gold bars have never been accounted for. They're still missing to this day."
+  },
+  {
+   "type": "end",
+   "line": "Gold can wait 39 years in the dark",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "dark.",
+     "s": "ding"
+    },
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "Gold can wait a long time in the dark. I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "How do you lift gold from 800 feet under the Arctic sea? In 1981, 39 years after HMS Edinburgh went down with 465 bars of Soviet gold, a salvage team led by Keith Jessop found the wreck in the Barents Sea. The divers lived for up to 30 days at a time sealed in a bell and chamber system, with hot water pumped into their suits against the cold, and cut through the armour plating into the bomb room. On 16 September 1981 a diver shouted \"We found the bar!\" By 5 October, when gales ended the work, they had raised 431 of the 465 bars. Another 29 came up in 1986. Five bars have never been accounted for.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#goldbars",
+  "#history",
+  "#ww2",
+  "#shipwreck",
+  "#treasure"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-weight-units-around-the-world/?utm_source=instagram&utm_medium=social&utm_campaign=tally-warship-gold-bars-2",
+ "sources": [
+  "Forces News, History focus: the story of HMS Edinburgh's sunken cargo of Russian gold, 26 January 2024 (opened 2026-12-19 by A36 via search then fetch): \"In Murmansk, in northwest Russia, on 25 April 1942, 5.5 tonnes of Russian gold was loaded onto the vessel as payment from Moscow to Washington\"; \"badly damaged in a torpedo attack by German submarine U-456\"; \"a follow-up attack by three Kriegsmarine destroyers\"; \"HMS Foresight was ordered to sink HMS Edinburgh\"; \"she was finally scuttled, being sent to the bottom by a British torpedo\"; \"On 2 May 1942\"; \"lived and worked for up to 30 days at a time in a controlled environment within a bell and chamber system\"; \"a mixture of helium and oxygen\"; \"cut through the armoured plating protecting the bomb room\"; \"on 16 September 1981\"; \"We found the bar, we found the bar, we found the bar!\"; \"By the time hurricane gales put an end to the salvage operation on 5 October, the team had recovered 431 of the 465 gold bars\"; \"Another 29 bars were brought up in 1986, leaving five unaccounted for.\"; \"divided between the Soviet Union, Britain and the consortium\". https://www.forcesnews.com/feature/history-focus-story-hms-edinburghs-sunken-cargo-russian-gold",
+  "LBMA, The Alchemist issue 74, Salvage of the century: HMS Edinburgh and her cargo of gold (opened 2026-12-19 by A36 via search then fetch; first 39,890 characters read verbatim): \"465 gold bars intended as payment from Russia to America for war equipment\"; \"torpedoed twice by U456\"; \"sunk by her own support vessels once it became clear that towing her was no longer possible\"; caption: \"had to be sunk by a torpedo of the British destroyer HMS FORESIGHT\"; \"800 feet below the surface of the Barents Sea\"; \"In 1957 ... the wreck was designated a British war grave\"; \"hot water that heated their diving suits as they worked\"; Keith Jessop \"the driving force behind the recovery operation\"; \"431 of the bars, with a value of £45 million, were recovered\". https://www.lbma.org.uk/alchemist/issue-74/salvage-of-the-century-hms-edinburgh-and-her-cargo-of-gold",
+  "Wikipedia, Keith Jessop (stored copy retrieved 2026-09-04, opened 2026-12-19 by A36, cross-check only): Jessop Marine won the contract; \"Jessop's chartered survey ship Dammtor began searching\" in April 1981; \"245 metres (804 ft)\". https://en.wikipedia.org/wiki/Keith_Jessop"
+ ],
+ "notes": "Draft by A36, 2026-12-19 (16:07 Dhaka run), part 2 of backlog pitch 92. Pair: 2026-12-19-warship-465-gold-bars-part-1.json. Opens with a 3-second recap (decision 62). 'Thirty-nine years later': sunk 1942, found 1981 (pitch, Forces). The diver who shouted is John Rossier (Forces); name left out to keep one guest at most and the line short. 'Bomb room, where the gold was' is not claimed: the voice says the gold is 'locked deep inside' and they cut into the bomb room (Forces: 'cut through the armoured plating protecting the bomb room'). How the gold was shared (Forces: Soviet Union, Britain and the salvors, no shares given) is left out; LBMA's 158 and 272 bar split came only from the fetch tool's summary, so it is not used. 1957 war grave (LBMA) left out for length. Link: gold weight units around the world (tonnes, kilos and bars), different from part 1's link."
+}

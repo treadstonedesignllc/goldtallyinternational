@@ -28,7 +28,7 @@ Added 2026-12-19 by A13: pitches 101 to 110, every source opened that day (web f
 - Visuals: a gold bar flipping into a grey lead pellet on "lead"; a train racing across a map London to Folkestone to Paris with a padlock on each safe on "locked"; a hand pressing a key into a slab of wax on "wax" (part 2), then a letter sliding under a prison door on "Fanny Kay".
 - Note: sources disagree on where the weight gap was seen (Boulogne, BTP; Paris, Historic UK): say "on the way to Paris" or use BTP's Boulogne. The Railway Museum blog says Dover; use Folkestone (three sources). No sentences in the voice (sources differ). Value £12,000 is the 1855 figure; never convert to today's money.
 
-### 92. [two-part] The warship that sank with 465 gold bars (added 2026-12-18) pattern: two-part
+### 92. [two-part] The warship that sank with 465 gold bars (added 2026-12-18) pattern: two-part DRAFTED reels/drafts/2026-12-19-warship-465-gold-bars-part-1.json and part-2.json
 - Format: two-part war and salvage story (Arctic, Britain and USSR), channel YT.
 - Hook (part 1): A warship sank with 465 gold bars, and Britain sank it.
 - Learns: In April 1942 the cruiser HMS Edinburgh loaded 465 bars of Soviet gold at Murmansk, about 5.5 tonnes, a payment from Moscow to Washington for war equipment. On the way west she was torpedoed by the German submarine U-456 and attacked by destroyers. She could not be towed, so British ships sank her with a British torpedo on 2 May 1942, and the gold went down with her, about 800 feet deep in the Barents Sea.
