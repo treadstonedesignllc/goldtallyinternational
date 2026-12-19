@@ -53,7 +53,8 @@
      "s": "ding"
     }
    ],
-   "say": "Tutankhamun's gold mask, or his coffin. Which one holds more gold? Guess now."
+   "say": "Tutankhamun's gold mask, or his coffin. Which one holds more gold? Guess now.",
+   "hold": 0.4
   },
   {
    "type": "tutcoffin",
@@ -144,7 +145,8 @@
      "s": "impact"
     }
    ],
-   "say": "The first two are wood, covered in gold. Then came the third."
+   "say": "The first two are wood, covered in gold. Then came the third.",
+   "hold": 1.0
   },
   {
    "type": "tutcoffin",
@@ -234,7 +236,54 @@
      "s": "ding"
     }
    ],
-   "say": "About two buckets of anointing liquid, poured over the gold at his burial."
+   "say": "About two buckets of anointing liquid, poured over the gold at his burial.",
+   "hold": 0.5
+  },
+  {
+   "type": "story",
+   "setting": "museum",
+   "camera": "punch",
+   "prop": {
+    "type": "tutpair",
+    "pos": "wide",
+    "mask_cue": "famous",
+    "coffin_cue": "smaller",
+    "guess_cue": "treasure.",
+    "win": "coffin"
+   },
+   "title": "The mask was the smaller treasure.",
+   "highlight": [
+    "smaller",
+    "treasure."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "happy",
+     "pose": "cheer"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "So",
+     "s": "whoosh"
+    },
+    {
+     "at": "famous",
+     "s": "pop"
+    },
+    {
+     "at": "smaller",
+     "s": "impact"
+    },
+    {
+     "at": "treasure.",
+     "s": "coin"
+    }
+   ],
+   "say": "So the world's most famous gold face? The smaller treasure.",
+   "hold": 0.3
   },
   {
    "type": "end",
@@ -247,10 +296,6 @@
    },
    "sfx": [
     {
-     "at": "smaller",
-     "s": "impact"
-    },
-    {
      "at": "curious,",
      "s": "ding"
     },
@@ -259,7 +304,7 @@
      "s": "coin"
     }
    ],
-   "say": "So the world's most famous gold face? The smaller treasure. I'm Tally. Stay curious, and stay golden."
+   "say": "I'm Tally. Stay curious, and stay golden."
   }
  ],
  "caption": "Tutankhamun's mask or his coffin: which holds more gold?\nThe mask is just over 10 kilos of solid gold, hammered from two sheets. But the king lay inside three coffins, nested like dolls. Watch to the end for the third one.\nGuess before the reveal: how many kilos of gold are in the coffin?",

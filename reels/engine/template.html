@@ -12453,10 +12453,11 @@ function render(t) {
         const gL = s.pr.querySelector(".tuglowL"), gR = s.pr.querySelector(".tuglowR"), tL = s.pr.querySelector(".tutagL"), tR = s.pr.querySelector(".tutagR"), mk = s.pr.querySelector(".tumask"), cf = s.pr.querySelector(".tucof");
         const mq = eo(prog(lt, m0 - .1, .35)), cq = eo(prog(lt, c0 - .1, .35)), gq = lt > g0 - .1 ? .5 + .5 * Math.sin((lt - g0) * 9) : 0;
         const hitL = Math.max(0, 1 - Math.abs(lt - m0) / .35), hitR = Math.max(0, 1 - Math.abs(lt - c0) / .35);
-        if (gL) gL.setAttribute("opacity", (.35 + .5 * mq * (1 - .5 * cq) + .3 * gq).toFixed(2));
-        if (gR) gR.setAttribute("opacity", (.35 + .6 * cq + .3 * gq).toFixed(2));
-        if (mk) mk.setAttribute("transform", "translate(72 287) scale(" + (1 + .12 * hitL).toFixed(3) + ") translate(-72 -287)");
-        if (cf) cf.setAttribute("transform", "translate(344 287) scale(" + (1 + .1 * hitR).toFixed(3) + ") translate(-344 -287)");
+        const wq = s.sc.prop.win === "coffin" ? eo(prog(lt, c0, .6)) : 0; // loop scene: the coffin wins, grows and blazes, the mask dims
+        if (gL) gL.setAttribute("opacity", ((.35 + .5 * mq * (1 - .5 * cq) + .3 * gq) * (1 - .8 * wq)).toFixed(2));
+        if (gR) gR.setAttribute("opacity", Math.min(1, .35 + .6 * cq + .3 * gq + .4 * wq * (.8 + .2 * Math.sin(lt * 6))).toFixed(2));
+        if (mk) { mk.setAttribute("transform", "translate(72 287) scale(" + (1 + .12 * hitL - .12 * wq).toFixed(3) + ") translate(-72 -287)"); mk.setAttribute("opacity", (1 - .4 * wq).toFixed(2)); }
+        if (cf) cf.setAttribute("transform", "translate(344 287) scale(" + (1 + .1 * hitR + .16 * wq).toFixed(3) + ") translate(-344 -287)");
         [[tL, 72, 163], [tR, 344, 63]].forEach(([g, x, y]) => { if (!g) return; const b = eb(prog(lt, (g === tL ? m0 : c0) - .1, .35)); g.setAttribute("opacity", clamp(b * 1.6, 0, 1).toFixed(2)); g.setAttribute("transform", "translate(" + x + " " + y + ") scale(" + (.3 + .7 * b).toFixed(3) + ") translate(" + (-x) + " " + (-y) + ")"); }); }
       if (s.pr && s.sc.prop.type === "palme") { // hook prop: the golden palm glows and a "118 g" tag pops on its cue word
         const n0 = cueT(s.sc, s.sc.prop.tag_cue || "118", .8), gl = s.pr.querySelector(".pmglow"), tg = s.pr.querySelector(".pmtag");
