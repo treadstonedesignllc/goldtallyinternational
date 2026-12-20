@@ -27,15 +27,17 @@ def _pn_ibja():
             'before GST and making charges. Pune shops start from the national market and set their own counter rates, as the dated Pune figures below show.</p>')
 
 
-# Dated Pune rates reported in December 2026 (per 10 g, before GST and making charges).
+# Dated Pune rates reported in December 2026 (per 10 g; the All India Bullion row appears to include 3% GST, see the text).
+# IBJA national closing rate of 17 Dec 2026 (The Open Press, read 20 Dec 2026; excludes GST and making charges), per 10 g.
+_pn_ibja17 = (125548, 115002, 94161)
 _pn_rates = [("9 Dec 2026", "Pune City Live", 131030, 120110, 98270),
              ("12 Dec 2026, 16:28 IST", "The Open Press", 127750, 117104, 95813),
              ("16 Dec 2026, 08:16 IST", "The Open Press", 127900, 117240, 95920),
              ("18 Dec 2026", "Goodreturns", 127370, 116750, 95530),
-             ("18 Dec 2026, 23:20 IST", "All India Bullion reference rate", 129344, 118479, 97008)]
+             ("18 Dec 2026, 23:20 IST", "All India Bullion reference rate (appears to include 3% GST)", 129344, 118479, 97008)]
 _pn_rows = [[d, s, f"₹{_pn_inr(a)}", f"₹{_pn_inr(b)}", f"₹{_pn_inr(c)}", f"₹{_pn_inr(b / 10)}"] for d, s, a, b, c in _pn_rates]
 
-_pn_g22 = 11848  # All India Bullion, 18 Dec 2026 23:20 IST: Pune 22K ₹11,848 per gram
+_pn_g22 = 11500  # IBJA closing rate, 17 Dec 2026: 22K (916) ₹11,500.20 per gram, excludes GST (A44 correction 20 Dec 2026)
 _pn_bill = []
 for _w in (5, 10, 20, 40):
     _gv = _pn_g22 * _w
@@ -50,29 +52,29 @@ _pn_dh_rows = [[n, f"₹{_pn_inr(a)}", f"₹{_pn_inr(b)}", f"₹{_pn_inr(b - a)}
 guide("gold-rate-in-pune-today", "Gold Rate in Pune Today: 22K, 24K per Gram, Laxmi Road", "Gold rate in Pune",
       "Gold rate in Pune today: 22K and 24K per gram and 10 g, dated Pune rates, Laxmi Road and Ravivar Peth, the Pune Saraf Association, vedhani, BIS Pune.",
       "bill", 8, live("INR", "Pune") + _pn_ibja() + featured("gold-rate-in-pune-today") + f'''
-<p><strong>All India Bullion gave Pune gold at ₹1,18,479 per 10 grams for 22K, which is ₹11,848 per gram, and ₹1,29,344 per 10 grams for 24K at 23:20 IST on 18 December 2026. A Pune jeweller's bill adds a making charge and 3% GST to that rate.</strong> Goodreturns gave ₹1,16,750 for 22K the same day, so published Pune rates for one day can sit about ₹1,700 per 10 grams apart: ask the shop which rate it is using. Check the live card above for a current figure converted from the world price.</p>
+<p><strong>Goodreturns gave Pune 22K gold at ₹1,16,750 per 10 grams, which is ₹11,675 per gram, and 24K at ₹1,27,370 per 10 grams on 18 December 2026, before GST and making charges. The national IBJA closing rate on 17 December 2026 was ₹1,15,002 per 10 grams for 22K, also before GST. A Pune jeweller's bill adds a making charge and 3% GST to the gold value.</strong> All India Bullion gave ₹1,18,479 for 22K at 23:20 IST on 18 December, about 3% above the IBJA rate, which suggests its figure already includes GST: ask the shop whether a rate it quotes is before or after GST. Check the live card above for a current figure converted from the world price.</p>
 
 <h2>Who sets the gold rate in Pune</h2>
 <p>Pune has no single official daily board rate of the kind Kerala or Chennai publish. Shops start from the national bullion market, which follows the IBJA benchmark explained on our <a href="/guides/gold-rate-in-mumbai-today/">gold rate in Mumbai</a> page, and add their own margin. All India Bullion, which quotes from Zaveri Bazar in Mumbai, put Pune 24K just ₹40 per 10 grams above Mumbai on 18 December 2026 and said a city price differs by the local premium a dealer applies there.</p>
 <p>The city's trade body is the <strong>Pune Saraf Association</strong> (saraf is the Marathi and Hindi word for a gold dealer). In October 2024 it re-elected Fatehchand Ranka as president for his eighth term in a row, with Abhay Gadgil as vice president, The Bridge Chronicle reported. The association publishes a quarterly magazine, Suvarnapatra, and runs seminars for members on hallmarking, HUID, GST and anti money laundering rules. Its president is the voice reporters quote on Pune festival demand.</p>
 
 <h2>Recent gold rates in Pune</h2>
-<p>The table records Pune rates published in December 2026, per 10 grams and before GST and making charges. The 22K per gram column is the per 10 g figure divided by 10. These are a dated record, not today's rate.</p>
-{tbl(["Date", "Source", "24K per 10 g", "22K per 10 g", "18K per 10 g", "22K per gram"], _pn_rows, "Pune gold rates reported in December 2026, before GST and making charges")}
-<p>The two 18 December rows show how far published Pune rates can sit apart on the same day: All India Bullion describes its figures as reference rates built from the international price plus the local premium, while other sites call theirs indicative. For the live national figure, see the <a href="/gold-price/inr/">gold price in India</a> page.</p>
+<p>The table records Pune rates published in December 2026, per 10 grams and before making charges. All rows except All India Bullion are stated before GST. The 22K per gram column is the per 10 g figure divided by 10. These are a dated record, not today's rate.</p>
+{tbl(["Date", "Source", "24K per 10 g", "22K per 10 g", "18K per 10 g", "22K per gram"], _pn_rows, "Pune gold rates reported in December 2026, before making charges")}
+<p>The two 18 December rows sit about ₹1,700 per 10 grams apart, and most of that gap is tax. The IBJA national closing rate on 17 December 2026 was ₹{_pn_inr(_pn_ibja17[0])} for 24K and ₹{_pn_inr(_pn_ibja17[1])} for 22K per 10 grams, excluding GST and making charges, as The Open Press reported. The All India Bullion figures are about 3.0% above those IBJA rates for both 24K and 22K, so we treat them as GST-inclusive. All India Bullion describes its figures as reference rates built from the international price plus the local premium. For the live national figure, see the <a href="/gold-price/inr/">gold price in India</a> page.</p>
 
 <h2>Vedhani and the "sale rate" on a Pune counter</h2>
 <p>Pune counters list small 24K coins and pieces as <strong>vedhani</strong> (वेढणी), the Marathi word used alongside "coin" on local rate boards. Many counters quote two figures: the rate, and a "sale rate" that already includes 3% GST. On Dhanteras, 6 November 2026, Ranka Jewellers in Kothrud quoted the figures below to the Free Press Journal, with a making charge of ₹8 per gram on coins and chips.</p>
 {tbl(["Item, per 10 g", "Rate", "Sale rate", "Difference"], _pn_dh_rows, "Pune counter rates on Dhanteras, 6 November 2026 (Free Press Journal): the sale rate is the rate plus 3% GST")}
-<p>The difference in both rows is exactly 3%, the GST on gold. When you compare Pune shops, compare like with like: a rate before GST against a rate before GST. The same jeweller said buyers that Dhanteras wanted 9K and 14K lightweight jewellery, temple jewellery, mangalsutras and necklaces, and that rates were the lowest in nine months after gold had reached ₹1.8 lakh per 10 grams in January. Older buyers also still use the tola, 11.6638 grams; All India Bullion priced one tola of Pune 22K at ₹1,38,192 on 18 December 2026. See <a href="/guides/gold-facts-and-figures/">gold facts and figures</a> for exact unit conversions.</p>
+<p>The difference in both rows is exactly 3%, the GST on gold. When you compare Pune shops, compare like with like: a rate before GST against a rate before GST. The same jeweller said buyers that Dhanteras wanted 9K and 14K lightweight jewellery, temple jewellery, mangalsutras and necklaces, and that rates were the lowest in nine months after gold had reached ₹1.8 lakh per 10 grams in January. Older buyers also still use the tola, 11.6638 grams; at the IBJA 22K closing rate of 17 December 2026, one tola of 22K was worth ₹{_pn_inr(_pn_g22 * 11.6638)} before GST and making charges. See <a href="/guides/gold-facts-and-figures/">gold facts and figures</a> for exact unit conversions.</p>
 
 <h2>Laxmi Road and Ravivar Peth, the old gold market</h2>
 <p>Pune's traditional gold trade sits in the old city, in the lanes of Ravivar Peth around Sonya Maruti Chowk and along Laxmi Road through Narayan and Sadashiv Peth. P. N. Gadgil &amp; Sons, which dates its business to 29 November 1832 in Sangli, says the traditional market was confined to the Sonya Maruti Chowk area of Ravivar Peth when the family moved to Pune in 1958 and opened its first showroom on Laxmi Road. Laxmi Road became the city's jewellery street; P. N. Gadgil &amp; Sons opened a new 5,000 square foot showroom there, at Saraswati Sadan near Kunte Chowk, on 30 March 2025.</p>
 <p>On Gudi Padwa, the Marathi new year and one of Maharashtra's main gold buying days, The Bridge Chronicle found jewellery shops on Laxmi Road, Kumthekar Road, Tulshibaug, Appa Balwant Chowk, Sonya Maruti Chowk, Deccan and Kothrud packed through the day in March 2025. Retail now also spreads to showrooms in Kothrud, Aundh, Camp, Hadapsar and Pimpri-Chinchwad, so compare an old city quote with a showroom quote for the same weight and karat.</p>
 
 <h2>How a Pune jewellery bill is built</h2>
-<p>A bill has four parts: net gold weight, the rate for the karat, the making charge and GST. GST on gold jewellery is 3% of the full value, including the making charge. Pune City Live put Pune making charges at typically 8% to 18% in December 2026, and coins and vedhani carry much lower charges. The table uses the All India Bullion 22K rate of 18 December 2026 and an <strong>example</strong> making charge of 10%, the assumption All India Bullion uses for its own Pune example; shops quote making charges as a percentage or per gram, and they vary by design.</p>
-{tbl(["Weight", "22K gold at ₹11,848/g", "Making at 10% (example)", "GST 3%", "Total"], _pn_bill, "Example 22K jewellery bills at the Pune rate of 18 December 2026")}
+<p>A bill has four parts: net gold weight, the rate for the karat, the making charge and GST. GST on gold jewellery is 3% of the full value, including the making charge. Pune City Live put Pune making charges at typically 8% to 18% in December 2026, and coins and vedhani carry much lower charges. The table uses the IBJA 22K closing rate of 17 December 2026, which excludes GST, and an <strong>example</strong> making charge of 10%; shops quote making charges as a percentage or per gram, and they vary by design.</p>
+{tbl(["Weight", "22K gold at ₹11,500/g", "Making at 10% (example)", "GST 3%", "Total"], _pn_bill, "Example 22K jewellery bills at the IBJA 22K closing rate of 17 December 2026")}
 <p>Put your own shop's figures into the <a href="/tools/jewellery-price-calculator/">jewellery price calculator</a>, and see <a href="/guides/how-jewellery-prices-are-calculated/">how jewellery prices are calculated</a> for the full method.</p>
 
 <h2>Hallmarks and the BIS Pune Branch Office</h2>
@@ -87,14 +89,16 @@ guide("gold-rate-in-pune-today", "Gold Rate in Pune Today: 22K, 24K per Gram, La
 <li><strong>Coming from abroad.</strong> Allowances and duty for gold brought home from the Gulf and elsewhere are in <a href="/guides/bringing-gold-to-india-from-abroad/">how much gold you can bring to India</a>.</li>
 </ul>
 <p>Tax and duty rates change with budgets, so confirm current rates with CBIC and the Income Tax Department. Other Indian city pages: <a href="/guides/gold-rate-in-mumbai-today/">Mumbai</a>, <a href="/guides/gold-rate-in-ahmedabad-today/">Ahmedabad</a>, <a href="/guides/gold-rate-in-jaipur-today/">Jaipur</a>, <a href="/guides/gold-rate-in-bangalore-today/">Bangalore</a>, <a href="/guides/gold-rate-in-hyderabad-today/">Hyderabad</a> and <a href="/guides/gold-rate-in-delhi-today/">Delhi</a>.</p>''',
-      faqs=[("What was the 22K gold rate in Pune on 18 December 2026?", "All India Bullion gave ₹1,18,479 per 10 grams, about ₹11,848 per gram, for 22K and ₹1,29,344 per 10 grams for 24K at 23:20 IST, before GST and making charges. Goodreturns gave ₹1,16,750 for 22K the same day."),
+      faqs=[("What was the 22K gold rate in Pune on 18 December 2026?", "Goodreturns gave ₹1,16,750 per 10 grams, about ₹11,675 per gram, for 22K and ₹1,27,370 per 10 grams for 24K, before GST and making charges. All India Bullion gave ₹1,18,479 for 22K, a figure about 3% higher that appears to include GST."),
             ("Is gold cheaper in Pune than in Mumbai?", "Hardly different. All India Bullion put Pune 24K only ₹40 per 10 grams above Mumbai on 18 December 2026. Making charges matter far more to the final bill."),
             ("What is vedhani?", "The Marathi word Pune counters use, alongside coin, for small 24K gold pieces. They carry a far lower making charge than jewellery; one Kothrud jeweller charged ₹8 per gram on coins and chips on Dhanteras 2026."),
             ("Where is the main gold market in Pune?", "Laxmi Road and the lanes of Ravivar Peth around Sonya Maruti Chowk in the old city. The city's trade body is the Pune Saraf Association.")],
       tools=[("/gold-price/inr/", "Gold price in India"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator"), ("/tools/karat-purity-converter/", "Karat and Purity Converter")],
-      keyfigs=[("22K, 18 Dec 2026", "₹11,848 per gram"), ("GST on gold", "3%"), ("Pune vs Mumbai, 24K", "+₹40 per 10 g")],
-      date="2026-12-18",
-      sources=[("All India Bullion: Gold rate today in Pune (18 December 2026, 23:20 IST)", "https://allindiabullion.com/gold-rate/maharashtra/pune"),
+      keyfigs=[("22K, 18 Dec 2026", "₹11,675 per gram"), ("GST on gold", "3%"), ("Pune vs Mumbai, 24K", "+₹40 per 10 g")],
+      date="2026-12-18", updated="2026-12-20",
+      corrections=[("2026-12-20", "The lead, the bill table, the tola figure and the first FAQ used the All India Bullion rate of 18 December 2026 as a rate before GST. Those figures sit about 3% above the IBJA rate, which excludes GST, so they appear to include GST already and the bill table counted GST twice. The bill table and tola figure now use the IBJA 22K closing rate of 17 December 2026 (₹11,500 per gram), and the All India Bullion row is labelled as appearing to include GST.")],
+      sources=[("The Open Press: Gold rate today in India, 18 December 2026 (IBJA closing rates of 17 December, excluding GST)", "https://theopenpress.in/article/gold-rate-today-india-december-18-2026"),
+               ("All India Bullion: Gold rate today in Pune (18 December 2026, 23:20 IST)", "https://allindiabullion.com/gold-rate/maharashtra/pune"),
                ("Goodreturns: Gold rate in Pune, 18 December 2026", "https://www.goodreturns.in/gold-rates/pune.html"),
                ("The Open Press: Pune gold rate today, 16 December 2026", "https://theopenpress.in/article/pune-gold-rate-today-16-december-2026"),
                ("The Open Press: Gold rate today in Pune, 12 December 2026", "https://theopenpress.in/article/gold-rate-today-in-pune-december-12-2026"),

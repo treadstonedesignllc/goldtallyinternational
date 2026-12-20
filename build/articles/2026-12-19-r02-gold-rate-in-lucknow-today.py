@@ -53,7 +53,7 @@ _lk_g22 = _lk_l22 / 10
 # Lucknow figures on national rate websites, per 10 g, ex GST: (date, site, 24K, 22K).
 _lk_sites = [("17 Dec 2026", "The Open Press", 127890, 117240),
              ("17 Dec 2026", "Policybazaar", 123900, 118000),
-             ("19 Dec 2026", "All India Bullion", 129583, 118698),
+             ("19 Dec 2026", "All India Bullion (appears to include 3% GST)", 129583, 118698),
              ("19 Dec 2026", "Policybazaar", 123640, 117750)]
 _lk_site_rows = [[d, s, f"₹{_lk_inr(a)}", f"₹{_lk_inr(b)}", f"{b / a * 100:.1f}%"] for d, s, a, b in _lk_sites]
 _lk_gap17 = abs(_lk_sites[0][2] - _lk_sites[1][2])
@@ -81,9 +81,9 @@ guide("gold-rate-in-lucknow-today", "Gold Rate in Lucknow Today: 22K, 24K, Chowk
 <p>The last two columns are the local point. 22K gold is 91.6% pure and 18K is 75% pure. Patrika's report of 13 August 2026 listed the Lucknow karats as 92% (22K) and 76% (18K), and the association's rates follow that: 22K sat at {_lk_lo22:.1f}% to {_lk_hi22:.1f}% of the 24K rate and 18K at {_lk_lo18:.1f}% to {_lk_hi18:.1f}% across these dates. So in Lucknow a 22K piece costs a little more per gram, compared with 24K, than its gold content alone would give. Before you pay, check that the piece is stamped 22K916 (or 18K750) and that the bill shows the per gram rate used.</p>
 
 <h2>Why websites show different Lucknow rates</h2>
-<p>National rate websites publish a "gold rate in Lucknow" too, but they do not use the association's list and they disagree with each other. The table shows the figures they gave in the week of this update, all before GST.</p>
+<p>National rate websites publish a "gold rate in Lucknow" too, but they do not use the association's list and they disagree with each other. The table shows the figures they gave in the week of this update. All are stated before GST except All India Bullion, whose figures sit about 3% above the IBJA national rate, which excludes GST, so they appear to include GST already.</p>
 {tbl(["Date", "Website", "24K per 10 g", "22K per 10 g", "22K as % of 24K"], _lk_site_rows, "Lucknow gold rates on national websites, 17 and 19 December 2026")}
-<p>On 17 December the two 24K figures were ₹{_lk_inr(_lk_gap17)} apart, and on 19 December ₹{_lk_inr(_lk_gap19)} apart, per 10 grams. All India Bullion, whose desk is in Zaveri Bazaar, Mumbai, put Lucknow 24K ₹305 per 10 grams above Mumbai on 19 December. None of these websites is the rate a Lucknow counter works from, so ask the shop for the day's association rate and see the <a href="/gold-price/inr/">gold price in India</a> page for the national figure.</p>
+<p>On 17 December the two 24K figures were ₹{_lk_inr(_lk_gap17)} apart, and on 19 December ₹{_lk_inr(_lk_gap19)} apart, per 10 grams; about ₹3,800 of the 19 December gap is the 3% GST that the All India Bullion figure appears to include. All India Bullion, whose desk is in Zaveri Bazaar, Mumbai, put Lucknow 24K ₹305 per 10 grams above Mumbai on 19 December. None of these websites is the rate a Lucknow counter works from, so ask the shop for the day's association rate and see the <a href="/gold-price/inr/">gold price in India</a> page for the national figure.</p>
 
 <h2>Chowk, Aminabad and the newer markets</h2>
 <p><strong>Chowk</strong>, in the old city, is the centre of Lucknow's sarafa trade and gives the rate-setting association its name. <strong>Aminabad</strong> is the other old market: it took its present form and name under the Nawabs of Awadh, when the land passed to Nawab Imdad Husain Khan Aminuddaulah around the 1840s, and its shops sell gold and silver alongside everything else. Patrika (15 March 2026) quoted Aminabad sarafa trader Pradeep Agrawal saying buyers now look more closely at quality and hallmarks since hallmarking became mandatory.</p>
@@ -112,7 +112,8 @@ guide("gold-rate-in-lucknow-today", "Gold Rate in Lucknow Today: 22K, 24K, Chowk
             ("Where is the BIS office for hallmark complaints in Lucknow?", "The BIS Lucknow Branch Office, which covers 54 districts of Uttar Pradesh. Its branch page (updated 24 August 2026) gives the BSNL Building, Sector G, LDA Colony, Ashiana, Lucknow 226012, email lkbo@bis.gov.in.")],
       tools=[("/gold-price/inr/", "Gold price in India"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator"), ("/tools/karat-purity-converter/", "Karat and Purity Converter")],
       keyfigs=[("22K, 4 Dec 2026", "₹12,120 per gram"), ("Rate basis", "before GST"), ("GST on gold", "3%")],
-      date="2026-12-19",
+      date="2026-12-19", updated="2026-12-20",
+      corrections=[("2026-12-20", "The website table said every figure was before GST. The All India Bullion figures sit about 3% above the IBJA rate, which excludes GST, so they appear to include GST; the row is now labelled that way and the text says how much of the 19 December gap that explains.")],
       sources=[("Patrika: Lucknow gold and silver rates, BIS hallmarking update (4 December 2026)", "https://www.patrika.com/lucknow-news/gold-silver-price-lucknow-latest-rates-bis-hallmarking-update-21122878"),
                ("Patrika: Lucknow rates issued by the Lucknow Chowk Sarafa Association (26 November 2026)", "https://www.patrika.com/lucknow-news/gold-silver-price-26-november-2026-latest-gold-rate-silver-rate-lucknow-sarafa-association-21088763"),
                ("Patrika: Lucknow 24K gold and 999 silver rates (20 November 2026)", "https://www.patrika.com/lucknow-news/gold-silver-price-today-24-carat-gold-silver-latest-rates-21070796"),
