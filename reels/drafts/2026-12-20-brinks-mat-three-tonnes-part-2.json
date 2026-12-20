@@ -1,0 +1,282 @@
+{
+ "id": "draft-2026-12-20-brinks-mat-three-tonnes-part-2",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "two-part",
+ "part": 2,
+ "pair": "2026-12-20-brinks-mat-three-tonnes-part-1.json",
+ "music": "cinematic",
+ "title": "Where the three tonnes of Brink's-Mat gold went (part 2)",
+ "lesson": "Much of the gold stolen from the Brink's-Mat warehouse in 1983 was melted down, mixed with copper and brass to look like scrap, recast and sold to dealers. The vast majority was never recovered; just 11 bars were found. It is thought that anyone who bought jewellery in London's Hatton Garden shops in the 1980s had a 50:50 chance of wearing gold from the robbery (World History Encyclopedia, History Hit).",
+ "surprise": "Melted and sold back into the trade, the stolen gold may have ended up as jewellery in London's shops.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "vault",
+   "camera": "punch",
+   "title": "They came for cash and took 3 tonnes of gold.",
+   "highlight": [
+    "3 tonnes"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "expr": "surprised",
+     "pose": "point",
+     "pos": "right"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "cash",
+     "s": "whoosh"
+    },
+    {
+     "at": "three",
+     "s": "impact"
+    },
+    {
+     "at": "Where",
+     "s": "whoosh2"
+    }
+   ],
+   "visual_note": "3-second recap: the part 1 bar wall in the vault, the van pulling away; '?' on 'Where'.",
+   "say": "Robbers came for cash and took three tonnes of gold. Where did it go?"
+  },
+  {
+   "type": "story",
+   "setting": "shop",
+   "characters": [
+    {
+     "who": "tally",
+     "expr": "thinking",
+     "pose": "think",
+     "pos": "center",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "closer",
+     "s": "pop"
+    }
+   ],
+   "say": "The answer might be closer to someone's finger than you think."
+  },
+  {
+   "type": "statement",
+   "kicker": "The furnace",
+   "text": "Melted down. Mixed with copper and brass.",
+   "highlight": [
+    "Melted",
+    "copper"
+   ],
+   "source": "History Hit; World History Encyclopedia",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "melted",
+     "s": "whoosh"
+    },
+    {
+     "at": "copper",
+     "s": "pop"
+    },
+    {
+     "at": "scrap",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "Bars drop into a glowing crucible on 'melted'; a few copper-coloured pieces tumble in on 'copper'; the pour comes out as an untidy lump labelled 'scrap' on 'scrap'. New visual needed: crucible pour.",
+   "say": "Much of it is melted down, mixed with copper and brass, and passed off as scrap gold."
+  },
+  {
+   "type": "statement",
+   "kicker": "Back in the trade",
+   "text": "Recast and sold to dealers.",
+   "highlight": [
+    "dealers."
+   ],
+   "source": "World History Encyclopedia",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "recast",
+     "s": "whoosh2"
+    },
+    {
+     "at": "dealers.",
+     "s": "coin"
+    }
+   ],
+   "visual_note": "Plain new ingots slide along a counter to a dealer's scale on 'dealers'.",
+   "say": "Then it's recast and sold to dealers, back into the gold trade."
+  },
+  {
+   "type": "statement",
+   "kicker": "But",
+   "text": "Most of it was never found. Just 11 bars.",
+   "highlight": [
+    "11"
+   ],
+   "source": "World History Encyclopedia; Crime+Investigation",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "sfx": [
+    {
+     "at": "But",
+     "s": "whoosh2"
+    },
+    {
+     "at": "never",
+     "s": "impact"
+    },
+    {
+     "at": "11",
+     "s": "coin"
+    }
+   ],
+   "visual_note": "Second hook at about 15 to 18 seconds: a police evidence tray with exactly eleven bars on '11', next to a huge empty outline of the three tonnes.",
+   "say": "But most of the gold is never recovered. Just 11 bars are ever found."
+  },
+  {
+   "type": "statement",
+   "kicker": "The twist",
+   "text": "Hatton Garden, London, 1980s.",
+   "highlight": [
+    "Hatton Garden,"
+   ],
+   "source": "World History Encyclopedia",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "whoosh"
+    },
+    {
+     "at": "Hatton",
+     "s": "pop"
+    }
+   ],
+   "visual_note": "A street of jewellery shop windows glints, rings and chains on velvet. New visual needed: jewellery street (the shop setting can stand in).",
+   "say": "And here's the twist. Picture the jewellery shops of Hatton Garden in London, in the 1980s."
+  },
+  {
+   "type": "statement",
+   "kicker": "It's thought",
+   "text": "A 50:50 chance of wearing Brink's-Mat gold.",
+   "highlight": [
+    "50:50"
+   ],
+   "riser": true,
+   "source": "World History Encyclopedia",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "thought",
+     "s": "pop"
+    },
+    {
+     "at": "50:50",
+     "s": "impact"
+    },
+    {
+     "at": "robbery!",
+     "s": "coin"
+    }
+   ],
+   "visual_note": "A ring on a hand under a jeweller's loupe; a big '50:50' splits the screen on '50:50'. On-screen text keeps 'It's thought' visible as the kicker.",
+   "say": "It's thought anyone who bought jewellery there had a 50:50 chance of wearing gold from this robbery!"
+  },
+  {
+   "type": "statement",
+   "kicker": "The lesson",
+   "text": "Melted gold keeps its value, not its past.",
+   "highlight": [
+    "value,",
+    "past."
+   ],
+   "source": "World History Encyclopedia; CBC Archives",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "melt",
+     "s": "whoosh"
+    },
+    {
+     "at": "value,",
+     "s": "coin"
+    },
+    {
+     "at": "past",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "A bar melts into a ring; the bar's stamp fades away as it melts on 'past'.",
+   "say": "So once you melt gold, it keeps its value, but its past gets very hard to see."
+  },
+  {
+   "type": "end",
+   "line": "Melted gold forgets its past",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Robbers came for cash and took three tonnes of gold. So where did it go?\n\nAfter the Brink's-Mat robbery at Heathrow in 1983, much of the gold was melted down, mixed with copper and brass to look like scrap, recast and sold to dealers. The vast majority was never recovered: just 11 bars were found. It is thought that anyone who bought jewellery in London's Hatton Garden in the 1980s had a 50:50 chance of wearing gold from the robbery. Melted gold keeps its value, but its past is hard to see.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#goldjewellery",
+  "#history",
+  "#heist",
+  "#truecrime",
+  "#london"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-karats-explained/?utm_source=instagram&utm_medium=social&utm_campaign=tally-brinks-mat-gold-2",
+ "sources": [
+  "World History Encyclopedia, Mark Cartwright, The Brink's-Mat Robbery (opened 2026-12-20 by A36 via search then fetch): \"on 26 November 1983\"; \"the Brink's-Mat secure storage facility on the edge of London's Heathrow airport\"; \"75 boxes of gold worth £26 million at the time\"; \"The gang loaded up their two vans and drove off\"; \"melted down and recast to hide its origins, was kept in ingot form or sold to dealers as scrap gold\"; \"The vast majority of the stolen gold was never recovered. Just 11 bars were found buried in a garden.\"; Hatton Garden shops in the 1980s: \"had a 50:50 chance of wearing gold from the robbery\" (stated as \"It is thought\"). https://www.worldhistory.org/article/2778/the-brinks-mat-robbery/",
+  "History Hit, What Was the Brink's-Mat Robbery? (opened 2026-12-20 by A36 via search then fetch): \"took place at Heathrow airport's International Trading Estate on 26 November 1983\"; \"there was £3 million in cash locked in the vault\"; \"more than three tonnes of gold bullion\"; \"more than 70 cardboard boxes were almost 7,000 gold bars\"; \"Leaving Heathrow by van\"; \"melted down after being mixed with copper and brass to look like scrap gold\"; owner \"Johnson Matthey Bankers Ltd\". https://www.historyhit.com/what-was-the-brinks-mat-robbery/",
+  "CBC Archives, The 'fast and ruthless' $46M Brink's-Mat gold robbery of 1983 (opened 2026-12-20 by A36 via search then fetch): \"the Brink's-Mat warehouse near London's Heathrow Airport\"; \"an incredible three tons of pure gold\"; \"it would have to be melted down before it could be sold\". https://www.cbc.ca/1.5359437",
+  "Crime+Investigation, The curse of Brink's-Mat (opened 2026-12-20 by A36 via search then fetch, cross-check only): \"hoped to make off with £3 million in cash\"; \"6,800 gold bars worth £26 million\"; \"introducing copper into the process, altering the gold's carat rating and effectively making it untraceable\"; \"upwards of £20 million in bullion remains unrecovered\". https://www.crimeandinvestigation.co.uk/articles/brinks-mat-heist-robbery-century"
+ ],
+ "notes": "Draft by A36, 2026-12-20 (16:07 Dhaka run), part 2 of backlog pitch 93. Pair: 2026-12-20-brinks-mat-three-tonnes-part-1.json; A39 marks both READY together. Opens with a 3-second recap (decision 62). Scene 2 'closer to someone's finger' sets up the jewellery twist without claiming it as fact; scene 7 says 'It's thought' in voice and on screen (WHE). The method is one line only (HH: mixed with copper and brass to look like scrap; WHE: melted down and recast, sold to dealers as scrap gold); the Sheffield Assay Office detail (HH) and C&I's 'untraceable' wording are left out so the reel never explains how to launder gold. C&I's claim about all UK jewellery after 1983 (Wensley Clarkson) is not used. Payoff 'keeps its value, but its past gets very hard to see' is Tally's plain reading of WHE ('recast to hide its origins'), not a technical claim that melted gold can never be traced. Link: gold karats explained (copper and brass change the karat of the melted gold), different from part 1's link. Sources opened this run by search then fetch: World History Encyclopedia, History Hit, CBC Archives, Crime+Investigation (all loaded); World Gold Council 50 years page (50years.gold.org moment 3) returned only a JavaScript shell, so it is not used. Pitch notes kept: no living or convicted person named (no guard, no robber, no receiver); values are 1983 figures, never converted; 'more than three tonnes' (HH, WHE 'three tons', CBC 'three tons'); the Hatton Garden 50:50 line is spoken as 'it's thought' (WHE 'It is thought'); the laundering method is one line only. Conflicts left out: boxes (WHE 75, HH 'more than 70', voice says 'more than 70'), bars (HH 'almost 7,000', C&I 6,800, voice says 'almost 7,000'), vans (WHE two, HH one: voice says 'drive off'), where the 11 bars were found (WHE garden, HH and C&I a home: voice says only 'just 11 bars'). The 'expected cash' figure is in HH and C&I, not WHE. A42 task 202612191217: part 1's first line names gold bars and Heathrow Airport, objects and a place viewers know."
+}

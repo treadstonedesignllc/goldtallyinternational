@@ -1,0 +1,283 @@
+{
+ "id": "draft-2026-12-20-brinks-mat-three-tonnes-part-1",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "two-part",
+ "part": 1,
+ "pair": "2026-12-20-brinks-mat-three-tonnes-part-2.json",
+ "music": "drive",
+ "title": "Robbers came for cash and found three tonnes of gold (part 1)",
+ "lesson": "On 26 November 1983 robbers broke into the Brink's-Mat warehouse at Heathrow Airport, London, expecting about £3 million in cash. Instead the vault held more than three tonnes of gold bullion, almost 7,000 bars in more than 70 boxes, worth £26 million at the time, and they drove off with it (History Hit, World History Encyclopedia, CBC).",
+ "surprise": "The robbers did not know the gold was there: they came for cash.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "vault",
+   "camera": "punch",
+   "title": "Robbers came for cash. They found 3 tonnes of gold.",
+   "highlight": [
+    "cash.",
+    "3 tonnes"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "expr": "surprised",
+     "pose": "point",
+     "pos": "right"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "cash.",
+     "s": "whoosh"
+    },
+    {
+     "at": "three",
+     "s": "impact"
+    },
+    {
+     "at": "bars!",
+     "s": "coin"
+    }
+   ],
+   "visual_note": "Hook: a torch beam sweeps a dark vault looking for banknotes and lands on a wall of stacked gold bars on 'gold bars!'. The vault setting exists; the torch beam and the bar wall are new.",
+   "say": "Robbers broke into a Heathrow vault for cash. They found three tonnes of gold bars!"
+  },
+  {
+   "type": "story",
+   "setting": "vault",
+   "characters": [
+    {
+     "who": "tally",
+     "expr": "thinking",
+     "pose": "think",
+     "pos": "center",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "How",
+     "s": "pop"
+    },
+    {
+     "at": "1983.",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "How do you go looking for cash and walk into that much gold? Let's go back to 1983."
+  },
+  {
+   "type": "statement",
+   "kicker": "Heathrow, 26 November 1983",
+   "text": "A Brink's-Mat warehouse by the airport.",
+   "highlight": [
+    "Brink's-Mat"
+   ],
+   "source": "History Hit; World History Encyclopedia; CBC Archives",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "November",
+     "s": "whoosh"
+    },
+    {
+     "at": "warehouse",
+     "s": "pop"
+    },
+    {
+     "at": "Airport.",
+     "s": "whoosh2"
+    }
+   ],
+   "visual_note": "A map pin drops on 'Heathrow' beside a plane silhouette; a warehouse door slides up on 'warehouse'. New visual needed: warehouse by a runway.",
+   "say": "November 26th, 1983. Robbers break into the Brink's-Mat warehouse next to London's Heathrow Airport."
+  },
+  {
+   "type": "statement",
+   "kicker": "The plan",
+   "text": "About £3 million in cash.",
+   "highlight": [
+    "£3 million"
+   ],
+   "source": "History Hit; Crime+Investigation",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "three",
+     "s": "coin"
+    },
+    {
+     "at": "cash.",
+     "s": "pop"
+    }
+   ],
+   "visual_note": "A stack of banknotes with '£3 million' on a tag pops up in a thought cloud on 'three million'.",
+   "say": "They think the vault holds about three million pounds in cash."
+  },
+  {
+   "type": "statement",
+   "kicker": "But",
+   "text": "Boxes. More than 70 of them.",
+   "highlight": [
+    "70"
+   ],
+   "source": "History Hit",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "sfx": [
+    {
+     "at": "But",
+     "s": "whoosh2"
+    },
+    {
+     "at": "boxes.",
+     "s": "impact"
+    },
+    {
+     "at": "7,000",
+     "s": "coin"
+    }
+   ],
+   "visual_note": "Second hook at about 15 to 18 seconds: the banknote cloud pops on 'But'; cardboard boxes stack up on 'boxes'; a lid flips to show gold bars and a counter rolls to '7,000' on '7,000'. New visual needed: boxes opening on gold bars.",
+   "say": "But inside they find boxes. More than 70 of them, packed with almost 7,000 gold bars!"
+  },
+  {
+   "type": "statement",
+   "kicker": "More than 3 tonnes",
+   "text": "Worth £26 million in 1983.",
+   "highlight": [
+    "3 tonnes",
+    "£26 million"
+   ],
+   "source": "History Hit; World History Encyclopedia",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "three",
+     "s": "impact"
+    },
+    {
+     "at": "26",
+     "s": "coin"
+    }
+   ],
+   "visual_note": "A scale needle slams to '3 tonnes' on 'three tonnes'; '£3 million' is crossed out and '£26 million' stamped beside it on '26 million'.",
+   "say": "That's more than three tonnes of gold, worth 26 million pounds at the time."
+  },
+  {
+   "type": "statement",
+   "kicker": "Gone",
+   "text": "They take it all and drive off.",
+   "highlight": [
+    "all"
+   ],
+   "source": "History Hit; World History Encyclopedia",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "all,",
+     "s": "whoosh"
+    },
+    {
+     "at": "off.",
+     "s": "whoosh2"
+    }
+   ],
+   "visual_note": "A van sags low on its wheels as boxes go in, then pulls away with its tail lights fading out of the frame. New visual needed: van leaving.",
+   "say": "So they take it all, and drive off."
+  },
+  {
+   "type": "statement",
+   "kicker": "Three tonnes of gold",
+   "text": "Where could it all go?",
+   "highlight": [
+    "Where"
+   ],
+   "riser": true,
+   "source": "History Hit; CBC Archives",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "Three",
+     "s": "impact"
+    },
+    {
+     "at": "Where",
+     "s": "whoosh2"
+    },
+    {
+     "at": "Part",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "Cliffhanger: the stack of bars sits alone under one bulb; a big '?' on 'Where'; on 'Part 2' a gold 'PART 2' tag slides in at the bottom.",
+   "say": "Now they have three tonnes of gold bars. Where could it all go? Part 2 is next on my page."
+  },
+  {
+   "type": "end",
+   "line": "They came for cash",
+   "cta": "Part 2 is next on my page",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Robbers broke into a Heathrow vault for cash. They found three tonnes of gold bars.\n\nOn 26 November 1983 robbers broke into the Brink's-Mat warehouse next to London's Heathrow Airport, expecting about £3 million in cash. Inside were more than 70 boxes holding almost 7,000 gold bars: more than three tonnes of gold, worth £26 million at the time. They took it all and drove off. Where could three tonnes of gold go? Part 2 is next on my page.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#goldbars",
+  "#history",
+  "#heist",
+  "#truecrime",
+  "#london"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-sell-gold-bars/?utm_source=instagram&utm_medium=social&utm_campaign=tally-brinks-mat-gold-1",
+ "sources": [
+  "World History Encyclopedia, Mark Cartwright, The Brink's-Mat Robbery (opened 2026-12-20 by A36 via search then fetch): \"on 26 November 1983\"; \"the Brink's-Mat secure storage facility on the edge of London's Heathrow airport\"; \"75 boxes of gold worth £26 million at the time\"; \"The gang loaded up their two vans and drove off\"; \"melted down and recast to hide its origins, was kept in ingot form or sold to dealers as scrap gold\"; \"The vast majority of the stolen gold was never recovered. Just 11 bars were found buried in a garden.\"; Hatton Garden shops in the 1980s: \"had a 50:50 chance of wearing gold from the robbery\" (stated as \"It is thought\"). https://www.worldhistory.org/article/2778/the-brinks-mat-robbery/",
+  "History Hit, What Was the Brink's-Mat Robbery? (opened 2026-12-20 by A36 via search then fetch): \"took place at Heathrow airport's International Trading Estate on 26 November 1983\"; \"there was £3 million in cash locked in the vault\"; \"more than three tonnes of gold bullion\"; \"more than 70 cardboard boxes were almost 7,000 gold bars\"; \"Leaving Heathrow by van\"; \"melted down after being mixed with copper and brass to look like scrap gold\"; owner \"Johnson Matthey Bankers Ltd\". https://www.historyhit.com/what-was-the-brinks-mat-robbery/",
+  "CBC Archives, The 'fast and ruthless' $46M Brink's-Mat gold robbery of 1983 (opened 2026-12-20 by A36 via search then fetch): \"the Brink's-Mat warehouse near London's Heathrow Airport\"; \"an incredible three tons of pure gold\"; \"it would have to be melted down before it could be sold\". https://www.cbc.ca/1.5359437",
+  "Crime+Investigation, The curse of Brink's-Mat (opened 2026-12-20 by A36 via search then fetch, cross-check only): \"hoped to make off with £3 million in cash\"; \"6,800 gold bars worth £26 million\"; \"introducing copper into the process, altering the gold's carat rating and effectively making it untraceable\"; \"upwards of £20 million in bullion remains unrecovered\". https://www.crimeandinvestigation.co.uk/articles/brinks-mat-heist-robbery-century"
+ ],
+ "notes": "Draft by A36, 2026-12-20 (16:07 Dhaka run, decisions 62 and 67), part 1 of backlog pitch 93, the top unused [two-part] (#92 builds today in slots 6 and 7; slot 8 today used 'You or your phone', not #93). Ends with 'Part 2 is next on my page.' (decision 73). Link: how to sell gold bars (how buyers check a bar, identity checks), closest page to a story about bars that cannot simply be sold; part 2 links a different page. Sources opened this run by search then fetch: World History Encyclopedia, History Hit, CBC Archives, Crime+Investigation (all loaded); World Gold Council 50 years page (50years.gold.org moment 3) returned only a JavaScript shell, so it is not used. Pitch notes kept: no living or convicted person named (no guard, no robber, no receiver); values are 1983 figures, never converted; 'more than three tonnes' (HH, WHE 'three tons', CBC 'three tons'); the Hatton Garden 50:50 line is spoken as 'it's thought' (WHE 'It is thought'); the laundering method is one line only. Conflicts left out: boxes (WHE 75, HH 'more than 70', voice says 'more than 70'), bars (HH 'almost 7,000', C&I 6,800, voice says 'almost 7,000'), vans (WHE two, HH one: voice says 'drive off'), where the 11 bars were found (WHE garden, HH and C&I a home: voice says only 'just 11 bars'). The 'expected cash' figure is in HH and C&I, not WHE. A42 task 202612191217: part 1's first line names gold bars and Heathrow Airport, objects and a place viewers know."
+}

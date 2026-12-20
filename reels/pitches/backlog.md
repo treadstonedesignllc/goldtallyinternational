@@ -41,7 +41,7 @@ Added 2026-12-20 by A13: pitches 111 to 122, every source opened today (web fetc
 - Visuals: crates of gold bars swinging aboard a grey cruiser in snow on "465 gold bars"; a torpedo track and the ship tilting, then a British torpedo on "Britain sank it"; a diving bell dropping through dark water past a depth counter to "800 ft", a gloved hand closing on a bar on "found the bar".
 - Note: crew lost 57 (Forces) or 58 (LBMA): leave the number out or say "dozens". Do not give the bars' value. Keep apart from 52.json and #46 (hidden gold).
 
-### 93. [two-part] Robbers came for cash and found three tonnes of gold (added 2026-12-18) pattern: two-part
+### 93. [two-part] Robbers came for cash and found three tonnes of gold (added 2026-12-18) pattern: two-part DRAFTED reels/drafts/2026-12-20-brinks-mat-three-tonnes-part-1.json and part-2.json
 - Format: two-part heist (Britain), with an everyday jewellery angle, channel IG and YT.
 - Hook (part 1): Robbers broke in for cash and found three tonnes of gold.
 - Learns: On 26 November 1983 robbers broke into the Brink's-Mat warehouse at Heathrow, London. They expected about £3 million in cash; instead the vault held more than three tonnes of gold bullion, almost 7,000 bars in more than 70 boxes, worth more than £26 million then. They took it.
