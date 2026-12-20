@@ -1,1 +1,373 @@
-{}
+{
+ "id": "sample-83",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "music": "drive",
+ "title": "Fort Knox once guarded the Constitution, not just gold",
+ "lesson": "The United States Bullion Depository at Fort Knox, Kentucky, was finished in December 1936, took its first gold in January 1937 and allows no visitors. It held its most gold ever, 649.6 million troy ounces, on 31 December 1941. Shortly after Pearl Harbor, the Declaration of Independence and the Constitution were sent there by train with armed officers, along with the Gettysburg Address; the Bill of Rights was stored there too, and the documents returned to Washington in 1944. Fort Knox has also stored a Magna Carta and three volumes of the Gutenberg Bible (US Mint; army.mil; Smithsonian; National Park Service).",
+ "surprise": "America's most famous gold fortress once guarded the country's founding papers, not just its gold.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "vault",
+   "camera": "punch",
+   "prop": {
+    "type": "knoxdoc",
+    "pos": "left",
+    "size": 420,
+    "doc_cue": "Constitution.",
+    "tag_cue": "Not"
+   },
+   "title": "Fort Knox once guarded America's Constitution.",
+   "highlight": [
+    "Fort",
+    "Knox",
+    "Constitution."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Fort",
+     "s": "whoosh2"
+    },
+    {
+     "at": "Constitution.",
+     "s": "impact"
+    },
+    {
+     "at": "Not",
+     "s": "pop"
+    },
+    {
+     "at": "gold!",
+     "s": "coin"
+    }
+   ],
+   "say": "Fort Knox once guarded America's Constitution. Not just its gold!",
+   "wall": false
+  },
+  {
+   "type": "story",
+   "setting": "vault",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "why",
+     "s": "whoosh"
+    },
+    {
+     "at": "papers",
+     "s": "pop"
+    },
+    {
+     "at": "gold",
+     "s": "ding"
+    }
+   ],
+   "say": "So why would America's founding papers end up at a gold depository?"
+  },
+  {
+   "type": "knox",
+   "mode": "build",
+   "title": "The gold fortress",
+   "cue": "Fort",
+   "year_cue": "1936,",
+   "granite_cue": "granite,",
+   "concrete_cue": "concrete",
+   "steel_cue": "steel.",
+   "gold_cue": "gold",
+   "visit_cue": "visitors",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "Fort",
+     "s": "whoosh"
+    },
+    {
+     "at": "1936,",
+     "s": "pop"
+    },
+    {
+     "at": "granite,",
+     "s": "impact"
+    },
+    {
+     "at": "concrete",
+     "s": "impact"
+    },
+    {
+     "at": "steel.",
+     "s": "impact"
+    },
+    {
+     "at": "gold",
+     "s": "coin"
+    },
+    {
+     "at": "visitors",
+     "s": "impact"
+    }
+   ],
+   "say": "Fort Knox, Kentucky. Finished in 1936, from granite, concrete and steel. Its first gold arrived in January 1937. And no visitors are allowed."
+  },
+  {
+   "type": "number",
+   "label": "Most gold Fort Knox has ever held",
+   "value": 649.6,
+   "decimals": 1,
+   "suffix": " million",
+   "sub": "troy ounces, 31 December 1941",
+   "cue": "650",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "1941,",
+     "s": "whoosh"
+    },
+    {
+     "at": "most",
+     "s": "riser"
+    },
+    {
+     "at": "650",
+     "s": "impact"
+    },
+    {
+     "at": "ounces!",
+     "s": "coin"
+    }
+   ],
+   "say": "By the end of 1941, it held its most gold ever. Almost 650 million ounces!",
+   "sub_after": true
+  },
+  {
+   "type": "knox",
+   "mode": "train",
+   "title": "The train to Fort Knox",
+   "pearl_cue": "Pearl",
+   "docs_cue": "Declaration",
+   "dest_cue": "Fort",
+   "guard_cue": "armed",
+   "guard_label": "Armed guards",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "Pearl",
+     "s": "impact"
+    },
+    {
+     "at": "Declaration",
+     "s": "whoosh"
+    },
+    {
+     "at": "Constitution",
+     "s": "pop"
+    },
+    {
+     "at": "train",
+     "s": "riser"
+    },
+    {
+     "at": "Fort",
+     "s": "whoosh2"
+    },
+    {
+     "at": "armed",
+     "s": "impact"
+    }
+   ],
+   "say": "Then came Pearl Harbor. Soon after, the Declaration of Independence and the Constitution rode a train to Fort Knox, guarded by armed officers."
+  },
+  {
+   "type": "knox",
+   "mode": "shelf",
+   "title": "The twist: what else it kept",
+   "items": [
+    {
+     "label": "Gettysburg Address",
+     "art": "sheet",
+     "cue": "Gettysburg"
+    },
+    {
+     "label": "Bill of Rights",
+     "art": "scroll",
+     "cue": "Bill"
+    },
+    {
+     "label": "A Magna Carta",
+     "art": "seal",
+     "cue": "Magna"
+    },
+    {
+     "label": "Gutenberg Bible",
+     "art": "books",
+     "cue": "three"
+    }
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "whoosh2"
+    },
+    {
+     "at": "Gettysburg",
+     "s": "pop"
+    },
+    {
+     "at": "Bill",
+     "s": "pop"
+    },
+    {
+     "at": "Magna",
+     "s": "impact"
+    },
+    {
+     "at": "three",
+     "s": "ding"
+    },
+    {
+     "at": "Bible!",
+     "s": "coin"
+    }
+   ],
+   "say": "Here's the twist. The Gettysburg Address rode along, and the Bill of Rights was kept there too. Over the years, Fort Knox has also stored a Magna Carta and three volumes of the Gutenberg Bible!"
+  },
+  {
+   "type": "knox",
+   "mode": "home",
+   "title": "Going home",
+   "year_cue": "1944,",
+   "home_cue": "back",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "1944,",
+     "s": "pop"
+    },
+    {
+     "at": "back",
+     "s": "whoosh"
+    },
+    {
+     "at": "Washington.",
+     "s": "ding"
+    }
+   ],
+   "say": "In 1944, the papers went back to Washington."
+  },
+  {
+   "type": "story",
+   "setting": "vault",
+   "prop": {
+    "type": "knoxdoc",
+    "pos": "left",
+    "size": 320,
+    "doc_cue": "guarded"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "happy",
+     "pose": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "guarded",
+     "s": "pop"
+    },
+    {
+     "at": "rarer:",
+     "s": "ding"
+    },
+    {
+     "at": "country.",
+     "s": "coin"
+    }
+   ],
+   "say": "So America's most famous gold fortress once guarded something even rarer: the papers that founded the country."
+  },
+  {
+   "type": "end",
+   "line": "A gold vault that kept the Constitution",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "impact"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Fort Knox once guarded America's Constitution, not just its gold.\n\nThe United States Bullion Depository at Fort Knox, Kentucky, was finished in December 1936 from granite, concrete and steel, and its first gold arrived in January 1937. No visitors are allowed. At the end of 1941 it held its most gold ever: 649.6 million troy ounces. Shortly after Pearl Harbor, the Declaration of Independence and the Constitution rode a train to Fort Knox with armed guards, along with the Gettysburg Address, and the Bill of Rights was stored there too. In 1944 the documents went back to Washington. Over the years the depository has also stored a Magna Carta and three volumes of the Gutenberg Bible.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#fortknox",
+  "#history",
+  "#ushistory",
+  "#didyouknow",
+  "#goldfacts"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-store-gold-safely/?utm_source=instagram&utm_medium=social&utm_campaign=tally-fort-knox-constitution",
+ "sources": [
+  "US Mint, Fort Knox Bullion Depository (opened by the builder 2026-12-20 via search then fetch): 'December - Construction of the bullion depository is complete.'; 'January 13 - Fort Knox receives its first shipment of gold from the Philadelphia Mint and New York Assay Office.'; 'no visitors are permitted at the bullion depository'; 'Fort Knox stores the Declaration of Independence, Constitution, and Bill of Rights during World War II to protect them from danger.'; 'In 1944 the documents are returned to Washington, DC.'; 'has stored valuable items for other government agencies, including the Magna Carta'; 'Highest historic gold holdings: 649.6 million ounces (December 31, 1941)'; '16,000 cubic feet of granite; 4,200 cubic yards of concrete; 750 tons of reinforcing steel'. https://www.usmint.gov/learn/tours-and-locations/fort-knox",
+  "US Mint, Inside the Mint: Fort Knox history (28 Apr 2017, opened 2026-12-20): 'completed in December 1936'; 'The first gold was moved to the Depository by railroad in January 1937'; 'No visitors are permitted into the facility'. https://www.usmint.gov/news/inside-the-mint/fort-knox-history",
+  "US Army, Rediscovering Fort Knox: US Bullion Depository constructed (23 Mar 2018, opened 2026-12-20): 'constructed in 1936'; 'In addition to gold, the Depository has stored important documents, including' the Declaration of Independence, the Constitution, Lincoln's Gettysburg Address, three volumes of the Gutenberg Bible and the Magna Carta. https://www.army.mil/article/202656/rediscovering_fort_knox_us_bullion_depository_constructed",
+  "Smithsonian Magazine, What happened to America's most precious documents after Pearl Harbor? (6 Dec 2016, opened 2026-12-20): 'They were put on a train along with the Gettysburg Address and taken to Fort Knox in Kentucky'; 'shielded by a retinue of armed' officers of the federal protective service. https://www.smithsonianmag.com/smart-news/what-happened-americas-most-precious-documents-after-pearl-harbor-180961325/",
+  "National Park Service, How the National Archives became home to the Constitution, Declaration and Bill of Rights (opened 2026-12-20): 'Shortly after the bombing of Pearl Harbor in December 1941, the Charters of Freedom were transferred to Fort Knox for safekeeping and returned to the Library of Congress in 1944.' https://www.nps.gov/articles/000/how-the-national-archives-became-home-to-the-us-constitution-declaration-of-independence-and-bill-of-rights.htm"
+ ]
+}
