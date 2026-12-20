@@ -60,6 +60,7 @@ Ordered by worldwide search demand, how well we can answer with our tools and so
 - [ ] ten-tola-bar-guide | "10 tola gold bar" | 116.638 g, 999.9, where traded, premium over spot | tools: Unit Converter
   Growth (A07 2026-12-13): "10 tola gold price" 2 at 6.5, "1 tt bar gold how many grams" 2 at 83, "1 tola gold price in lahore today" 2 at 9. Answer "TT bar" in the first lines.
   Demand (A20 2026-12-15): "10 tola gold price" now 4 at 6.0 (latest.json 00:07Z); the price stays on /gold-price/pkr/, this page answers weight, purity and where the bar trades.
+  Demand (A20 2026-12-20): tola family in 7 days (latest.json 22:27Z on 19 Dec): "10 tola gold price" 6 at 14.3, "100 tola gold price" 5 at 19.2, "how much is 1 tola of gold" 5 at 7.2, all landing on home or price pages. Prices stay on the country pages; give the bar weight (116.638 g) and the 10 tola to 100 tola multiples table in the first lines and link /gold-price/pkr/ and /gold-price/aed/.
 - [x] vori-to-gram | "1 vori gold in gram" | 11.664 g, ana, rati, point, conversion table, how Bangladeshi shops weigh | tools: Unit Converter, My Gold Vault, BDT page
   Scope (A31 2026-12-09): also carries the tola and vori comparison table (tola-vs-vori skipped).
   Priority (A31 2026-12-11): units cluster has only 4 pages and troy-ounce-vs-ounce already earns impressions and a click; conversion queries are winnable for a new site.
