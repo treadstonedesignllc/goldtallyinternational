@@ -43,6 +43,16 @@
   "source": "Pixabay",
   "source_url": "https://pixabay.com/photos/wedding-rings-engagement-rings-3611277/"
  },
+ "bringing-gold-to-bangladesh": {
+  "alt": "Gold earrings",
+  "file": "/img/guides/bringing-gold-to-bangladesh.webp",
+  "photo_id": 334067,
+  "photographer": "stux",
+  "photographer_url": "https://pixabay.com/users/stux-12364/",
+  "query": "gold earrings",
+  "source": "Pixabay",
+  "source_url": "https://pixabay.com/photos/gems-jewellery-collected-gold-334067/"
+ },
  "bringing-gold-to-india-from-abroad": {
   "alt": "Gold necklace",
   "file": "/img/guides/bringing-gold-to-india-from-abroad.webp",
@@ -52,6 +62,16 @@
   "query": "gold necklace",
   "source": "Pixabay",
   "source_url": "https://pixabay.com/photos/jewels-silver-gold-treasure-gems-395112/"
+ },
+ "bringing-gold-to-kenya": {
+  "alt": "Gold chain and bracelet on wooden table",
+  "file": "/img/guides/bringing-gold-to-kenya.webp",
+  "photo_id": 1944727,
+  "photographer": "kalhh",
+  "photographer_url": "https://pixabay.com/users/kalhh-86169/",
+  "query": "gold chain and bracelet on wooden table",
+  "source": "Pixabay",
+  "source_url": "https://pixabay.com/photos/gold-bracelet-golden-shine-elegant-1944727/"
  },
  "bringing-gold-to-pakistan": {
   "alt": "Gold ring with a dark green stone and small diamonds on dark cloth",
@@ -66,14 +86,24 @@
  },
  "bringing-gold-to-sri-lanka": {
   "alt": "Rows of gold chain links on a white background",
+  "alt_seen": 315491,
   "file": "/img/guides/bringing-gold-to-sri-lanka.webp",
   "photo_id": 315491,
   "photographer": "PublicDomainPictures",
   "photographer_url": "https://pixabay.com/users/PublicDomainPictures-14/",
   "query": "gold chain necklace",
   "source": "Pixabay",
-  "source_url": "https://pixabay.com/photos/chains-golden-yellow-patterns-315491/",
-  "alt_seen": 315491
+  "source_url": "https://pixabay.com/photos/chains-golden-yellow-patterns-315491/"
+ },
+ "bringing-gold-to-the-philippines": {
+  "alt": "Gold chain bracelet",
+  "file": "/img/guides/bringing-gold-to-the-philippines.webp",
+  "photo_id": 2342072,
+  "photographer": "SuradechK",
+  "photographer_url": "https://pixabay.com/users/SuradechK-5457174/",
+  "query": "gold chain bracelet",
+  "source": "Pixabay",
+  "source_url": "https://pixabay.com/photos/gold-cameo-96-5-percent-grade-2342072/"
  },
  "check-bis-hallmark-huid": {
   "alt": "Gold ring with a flower-shaped cluster of white stones resting on pearls",
@@ -128,6 +158,16 @@
   "query": "gold jewelry closeup",
   "source": "Pixabay",
   "source_url": "https://pixabay.com/photos/jewels-jewelry-bracelet-necklace-1090711/"
+ },
+ "gold-hallmarks-explained": {
+  "alt": "Gold ring hallmark",
+  "file": "/img/guides/gold-hallmarks-explained.webp",
+  "photo_id": 688924,
+  "photographer": "Albatros67",
+  "photographer_url": "https://pixabay.com/users/Albatros67-881252/",
+  "query": "gold ring hallmark",
+  "source": "Pixabay",
+  "source_url": "https://pixabay.com/photos/wedding-wedding-rings-688924/"
  },
  "gold-karats-explained": {
   "alt": "Rose gold and yellow gold bands engraved with scroll patterns",
@@ -197,25 +237,25 @@
  },
  "gold-rate-in-ahmedabad-today": {
   "alt": "Gold rings set with clear stones in a jeweller's display tray",
+  "alt_seen": 5475921,
   "file": "/img/guides/gold-rate-in-ahmedabad-today.webp",
   "photo_id": 5475921,
   "photographer": "Servetphotograph",
   "photographer_url": "https://pixabay.com/users/Servetphotograph-6643463/",
   "query": "gold bangles display",
   "source": "Pixabay",
-  "source_url": "https://pixabay.com/photos/rings-wedding-ring-engagement-5475921/",
-  "alt_seen": 5475921
+  "source_url": "https://pixabay.com/photos/rings-wedding-ring-engagement-5475921/"
  },
  "gold-rate-in-bangalore-today": {
   "alt": "Coiled gold chain necklace with its clasp on a white background",
+  "alt_seen": 2535774,
   "file": "/img/guides/gold-rate-in-bangalore-today.webp",
   "photo_id": 2535774,
   "photographer": "sarakgraves",
   "photographer_url": "https://pixabay.com/users/sarakgraves-1001502/",
   "query": "indian gold jewellery",
   "source": "Pixabay",
-  "source_url": "https://pixabay.com/photos/gold-golden-chain-necklace-jewelry-2535774/",
-  "alt_seen": 2535774
+  "source_url": "https://pixabay.com/photos/gold-golden-chain-necklace-jewelry-2535774/"
  },
  "gold-rate-in-chattogram-today": {
   "alt": "Two carved gold bangles with animal head ends",
@@ -272,6 +312,16 @@
   "source": "Pixabay",
   "source_url": "https://pixabay.com/photos/watches-store-fashion-accessories-2562055/"
  },
+ "gold-rate-in-jaipur-today": {
+  "alt": "Kundan gold necklace with gemstones",
+  "file": "/img/guides/gold-rate-in-jaipur-today.webp",
+  "photo_id": 2900730,
+  "photographer": "MAKY_OREL",
+  "photographer_url": "https://pixabay.com/users/MAKY_OREL-436253/",
+  "query": "kundan gold necklace with gemstones",
+  "source": "Pixabay",
+  "source_url": "https://pixabay.com/photos/necklace-with-winged-heart-2900730/"
+ },
  "gold-rate-in-karachi-today": {
   "alt": "Wide patterned gold bangles reflected on a glass surface",
   "alt_seen": 3184582,
@@ -282,6 +332,16 @@
   "query": "gold bangles",
   "source": "Pixabay",
   "source_url": "https://pixabay.com/photos/gold-jewelry-wedding-indian-3184582/"
+ },
+ "gold-rate-in-kerala-today": {
+  "alt": "Indian gold necklace",
+  "file": "/img/guides/gold-rate-in-kerala-today.webp",
+  "photo_id": 19940,
+  "photographer": "PublicDomainPictures",
+  "photographer_url": "https://pixabay.com/users/PublicDomainPictures-14/",
+  "query": "indian gold necklace",
+  "source": "Pixabay",
+  "source_url": "https://pixabay.com/photos/necklace-metallic-indian-ethnic-19940/"
  },
  "gold-rate-in-kolkata-today": {
   "alt": "Rows of two-tone gold and silver wedding bands in a display tray",
@@ -307,14 +367,14 @@
  },
  "gold-rate-in-pune-today": {
   "alt": "Gold filigree pendant with blue and green enamel in a lit window",
+  "alt_seen": 1868783,
   "file": "/img/guides/gold-rate-in-pune-today.webp",
   "photo_id": 1868783,
   "photographer": "Pexels",
   "photographer_url": "https://pixabay.com/users/Pexels-2286921/",
   "query": "gold necklace closeup",
   "source": "Pixabay",
-  "source_url": "https://pixabay.com/photos/blue-gold-green-jewellery-1868783/",
-  "alt_seen": 1868783
+  "source_url": "https://pixabay.com/photos/blue-gold-green-jewellery-1868783/"
  },
  "gold-rate-in-sharjah-today": {
   "alt": "Sharjah city skyline across the water",
@@ -392,6 +452,16 @@
   "query": "gold bars stack",
   "source": "Pixabay",
   "source_url": "https://pixabay.com/photos/gold-golden-bullion-86057/"
+ },
+ "how-to-buy-gold-bars": {
+  "alt": "Gold ingot",
+  "file": "/img/guides/how-to-buy-gold-bars.webp",
+  "photo_id": 4957492,
+  "photographer": "Christian_DuB",
+  "photographer_url": "https://pixabay.com/users/Christian_DuB-6411991/",
+  "query": "gold ingot",
+  "source": "Pixabay",
+  "source_url": "https://pixabay.com/photos/gold-ingot-bank-museum-brazil-4957492/"
  },
  "how-to-buy-gold-coins": {
   "alt": "Vienna Philharmonic gold bullion coin leaning on a stack of coins",
@@ -678,6 +748,16 @@
   "source": "Pixabay",
   "source_url": "https://pixabay.com/photos/gold-bullion-ing-gold-bullion-295936/"
  },
+ "how-to-buy-silver-vs-gold": {
+  "alt": "Gold and silver bars",
+  "file": "/img/guides/how-to-buy-silver-vs-gold.webp",
+  "photo_id": 3813522,
+  "photographer": "HiepHoang",
+  "photographer_url": "https://pixabay.com/users/HiepHoang-4790331/",
+  "query": "gold and silver bars",
+  "source": "Pixabay",
+  "source_url": "https://pixabay.com/photos/rings-wedding-rings-white-gold-ring-3813522/"
+ },
  "how-to-calculate-gold-value-at-home": {
   "alt": "Gold ring set with a large clear stone and rows of small stones",
   "alt_seen": 2920596,
@@ -732,6 +812,16 @@
   "query": "gold necklace",
   "source": "Pixabay",
   "source_url": "https://pixabay.com/photos/jewellery-chain-pearl-necklace-1203959/"
+ },
+ "how-to-hold-gold-in-an-ira": {
+  "alt": "Gold bar closeup",
+  "file": "/img/guides/how-to-hold-gold-in-an-ira.webp",
+  "photo_id": 987912,
+  "photographer": "Negrobike",
+  "photographer_url": "https://pixabay.com/users/Negrobike-284346/",
+  "query": "gold bar closeup",
+  "source": "Pixabay",
+  "source_url": "https://pixabay.com/photos/germany-tape-tap-celebration-987912/"
  },
  "how-to-insure-gold": {
   "alt": "Open silver jewellery box with a red lining holding gold rings",
@@ -1063,6 +1153,16 @@
   "source": "Pixabay",
   "source_url": "https://pixabay.com/photos/gold-bars-wealth-finance-gold-bars-163519/"
  },
+ "vori-to-gram": {
+  "alt": "Gold scale weighing",
+  "file": "/img/guides/vori-to-gram.webp",
+  "photo_id": 1010888,
+  "photographer": "Peggy_Marco",
+  "photographer_url": "https://pixabay.com/users/Peggy_Marco-1553824/",
+  "query": "gold scale weighing",
+  "source": "Pixabay",
+  "source_url": "https://pixabay.com/photos/analysis-antique-background-balance-1010888/"
+ },
  "what-is-916-gold": {
   "alt": "Gold bangle and bracelet set with coloured stones on red cloth",
   "alt_seen": 1369453,
@@ -1106,6 +1206,26 @@
   "query": "gold ring macro",
   "source": "Pixabay",
   "source_url": "https://pixabay.com/photos/ring-gold-jewelry-detail-blur-6579268/"
+ },
+ "zakat-deduction-from-bank-accounts-in-pakistan": {
+  "alt": "Gold jewellery and rupee notes on table",
+  "file": "/img/guides/zakat-deduction-from-bank-accounts-in-pakistan.webp",
+  "photo_id": 2900407,
+  "photographer": "Andry_S",
+  "photographer_url": "https://pixabay.com/users/Andry_S-6826037/",
+  "query": "gold jewellery and rupee notes on table",
+  "source": "Pixabay",
+  "source_url": "https://pixabay.com/photos/rings-velvet-3d-2900407/"
+ },
+ "zakat-on-gold-explained": {
+  "alt": "Gold jewellery set",
+  "file": "/img/guides/zakat-on-gold-explained.webp",
+  "photo_id": 5654712,
+  "photographer": "anarosadebastiani",
+  "photographer_url": "https://pixabay.com/users/anarosadebastiani-453794/",
+  "query": "gold jewellery set",
+  "source": "Pixabay",
+  "source_url": "https://pixabay.com/photos/pendant-jewel-topaz-gold-jewelry-5654712/"
  },
  "zakat-on-silver": {
   "alt": "German 10 euro silver coins, stacked and standing",
