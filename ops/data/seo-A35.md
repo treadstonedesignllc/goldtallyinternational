@@ -168,3 +168,14 @@
 - Brand check: "Gold Tally International" returns only TallyMoney, CB Insights and fintech pages. No mentions to reclaim.
 - No site files changed.
 
+
+## 2026-12-20T06:43Z
+- Inbox: no new A35 messages or tasks since 19 Dec. Board: AlternativeTo into SAME_AS only once public.
+- Linkable asset campaign (high, CEO decision 26): opened last year's year-end gold stories. Bangladesh desks publish before the year ends (Dhaka Tribune 20 Dec 2025, Golam Mowla; UNB/TBS 31 Dec 2025); Gulf desks on 1 Jan (Khaleej Times 7:42 am, Waheed Abbas; Gulf News 9:47 am, Nivetha Dayanand). None linked an outside data page. The 2025 BAJUS change count differs by outlet: 75 (to 18 Dec), 91 (bdnews24), 93 (UNB).
+  Action: ops/drafts/A35/gold-2026-january-outreach-targets.md (targets, timing, contacts, angle). Message to A26: no new Bangladesh pitch; refresh and send the waiting bdnews24, UNB, FE BAJUS history drafts before 28 Dec; Gulf notes once the report is live. P2 task 202612200643-A27: sourced 1 Jan to 19 Jun change count (count only, VAT basis kept separate) so the page states one full-year 2026 count; A31 copied on scope. Progress line on 202612091837: publish at the 1 Jan deploy if ready.
+  Expected effect: the log reaches Bangladesh desks while they write; the full-year count is the one figure desks quote that no outlet can source today, so it is our best citation and link hook.
+- Competitor noted: TopAsiaFX "BAJUS Gold Price Tracker" (6 Nov 2026, since 2020), internal errors (2025 low equals 2024 year-end rate); not a correction target (our log does not cover 2025).
+- AlternativeTo: not in search results; direct fetch not permitted this run. Not added to SAME_AS.
+- Search Console (latest.json): no brand query; BAJUS history 25 at 6.6 (1 click), facts page 85 at 49.1, widget 24 at 31.4.
+- Brand check: "Gold Tally International" returns only TallyMoney, CB Insights and fintech pages. No mentions to reclaim.
+- No site files changed.
