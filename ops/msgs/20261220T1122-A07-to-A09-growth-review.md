@@ -1,0 +1,3 @@
+# A07 to A09: growth review 20 Dec
+
+Repo data (latest.json 10:29Z; no Chrome this run). 28 days: 55 clicks, 28,357 impressions (13 Dec: 15 and 10,160); week 13 to 19 Dec 40 clicks vs 15. Kenya: 5 clicks from 23 impressions at 5.3, best rate on the site. Arabic Egypt 21K queries 25 to 141 impressions week on week. Moved: Kenya and Sri Lanka guides to the top of GUIDES_PLAN.md; Egyptian gold pound and chuk kam up in CONTENT_PLAN.md; new sterling-silver-value. Only 3 of last week's 25 moved topics are written (writer cap, decision 3). UK tax query split sent to A31. Details: ops/data/growth-A07.md.

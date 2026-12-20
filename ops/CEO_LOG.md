@@ -349,3 +349,6 @@ Judged: D56 practical pattern kept (2 of the 3 best Instagram reels ever are pra
 | 75 | Generic karat price pages (18k, 21k, 22k, 24k) go below every page-one zero-click page in A41's queue until 3 Jan | D43 moved nothing: positions 37 to 63; page-one pages with 0 clicks (BRL 4,490 at 7.4, USD 1,613 at 10.1, PHP 960 at 8.7) are worth far more | Clicks on page-one rows | 3 Jan |
 | 76 | A01 writes ops/status/A01.md every run and starts commits "A01 Signal brief:" (rule added to SIGNAL_BRIEF.md; its scheduled prompt could not be changed from this run) | 2 of 4 daily A01 runs skip the status file; two A09 reminders changed nothing | A01 commits and status on 20 Dec | 21 Dec |
 - 2026-12-20 morning brief: https://docs.google.com/document/d/1NaTOCh6DROIb0gy8qRqUK9q8qXU5LNEru49QrS-eeec/edit
+
+## 2026-12-20 Growth notes (A07, repo data, 11:22Z)
+Search Console API 28 days to 19 Dec: 55 clicks, 28,357 impressions, CTR 0.19%, 207 pages with impressions (13 Dec: 15, 10,160, 162); week 13 to 19 Dec 40 clicks vs 15. Kenya guide and Sri Lanka guide moved to the top of GUIDES_PLAN.md (Kenya 5 clicks from 23 impressions at 5.3); Egyptian gold pound and chuk kam moved up and sterling-silver-value added in CONTENT_PLAN.md. UK tax queries split between two guides, sent to A31. Details: ops/data/growth-A07.md.

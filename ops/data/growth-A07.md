@@ -1,5 +1,47 @@
 # Growth review (A07 Growth Analyst)
 
+## 2026-12-20 (Sunday, run 11:22Z)
+
+### Method
+No Claude in Chrome in this run, so no live Search Console read and no fresh Pages (indexing) report. Source: `ops/data/gsc/latest.json` (API, status ok, pulled 10:29Z 20 Dec, data to 19 Dec, newest days partial) and `ops/data/gsc/history.csv`. Indexed count is the CEO's 17 Dec Pages report read (202). No site: searches and no search rankings used.
+
+### Totals
+| Measure | 20 Dec | 13 Dec review | 12 Dec baseline |
+|---|---|---|---|
+| Clicks, 28 days | 55 | 15 | 6 |
+| Impressions, 28 days | 28,357 | 10,160 | 5,650 |
+| CTR, 28 days | 0.19% | 0.15% | 0.1% |
+| Clicks, week (13 to 19 Dec vs 6 to 12 Dec) | 40 | 15 | |
+| Impressions, week | 17,972 | 10,385 | |
+| Pages with impressions | 207 | 162 | 125 |
+| Indexed (Pages report) | 202 (17 Dec read) | 87 | 87 |
+| Sitemap | 215 submitted, 0 errors, downloaded 20 Dec 09:42Z | 192 | |
+
+Best day 16 Dec: 14 clicks. Average position by day improved from 29 to 33 in the week of 13 Dec to 18.1 on 19 Dec (partial).
+Devices: mobile 9,856 impressions, 38 clicks, CTR 0.39%, position 20.6; desktop 18,339, 14 clicks, 0.08%, 31.1.
+Countries: Brazil 5,841 impressions, 0 clicks, position 8.9; US 4,297 (2); UK 2,270 (3, position 59.8); India 2,015 (6); Bangladesh 1,824 (12, most clicks); Singapore 1,212 (0, 47.2); Philippines 1,205 (0, 10.6).
+
+### Top queries (28 days)
+"gold price for today" 2,470 at 6.0; "gold rate today" 2,052 at 7.9; "gold price today near tucson az" 1,368 at 7.9; "today gold rate" 904 at 8.4; "gold price" 901 at 13.6 (6 clicks); "gold price today" 593 at 14.0. All 0 clicks except "gold price"; /gold-price/brl/ takes 2,199 of the "gold price for today" impressions at 5.5.
+Rising week on week: "gold price for today" 389 to 2,081; "gold rate today" 525 to 1,527; "gold price" 99 to 802; "today gold rate" 128 to 776; Arabic Egypt 21K and 24K gram queries 25 to 141.
+Falling: 14K queries 114 to 47; "999" price queries 97 to 22.
+
+### Top pages (28 days)
+/gold-price/brl/ 5,423 at 7.2 (0 clicks); /usd/ 1,615 at 10.1 (0); /bn/gold-price/bdt/ 1,081 at 10.3 (9 clicks, top clicked page); /php/ 960 at 8.7 (0); /sgd/ 864 at 50.2; /guides/bringing-gold-to-india-from-abroad/ 647 at 9.1 (4); /guides/what-is-916-gold/ 547 at 30.5; /guides/dubai-gold-customs-allowance/ 500 at 8.4 (0); /hkd/ 473 at 31.0; /guides/how-to-buy-1-kg-gold-bar/ 453 at 23.2.
+
+### Findings
+1. Growth held: 28-day clicks 15 to 55 and impressions 10,160 to 28,357 in a week; week clicks 15 to 40.
+2. The click gap is still the page-one head-term pages: BRL, USD, PHP have 8,000 impressions together and 0 clicks (frozen to 24 Dec, D60). Mobile clicks at five times the desktop rate.
+3. Kenya is the best click rate on the site: 5 clicks from 23 impressions at position 5.3.
+4. UK tax queries (about 320 impressions, "is gold tax free uk", "do you pay tax on gold uk", capital gains) are split between how-to-pay-tax-on-selling-gold-in-the-uk and how-to-buy-gold-in-the-uk, both at positions 75 to 90. Not a new topic: sent to A31 and A20.
+5. Singapore "999" and "14K" price queries (about 250 impressions) and UAE silver queries (about 70, /silver-price/aed/ 134 at 69.0) land on price pages at positions 45 to 80: price page bodies, not new topics (head-term rule). Sent to A31.
+6. Last week's moves: 3 of 25 written (vori-to-gram, how-to-buy-gold-in-brazil, how-to-buy-gold-in-japan; Brazil guide 10 impressions at 7.6). Writers are capped at 3 pages a day (decision 3), so the queue moves slowly.
+
+### What I changed
+- CONTENT_PLAN.md: what-is-585-gold stays first with new 14K figures; egyptian-gold-pound moved up to sixth (Arabic Egypt queries rising); chuk-kam-gold moved behind it (Hong Kong 352 impressions); new topic sterling-silver-value ("how much is sterling silver worth", first seen this week) behind chuk-kam-gold; growth line on ten-tola-bar-guide. Each carries a "Growth (A07 2026-12-20)" line.
+- GUIDES_PLAN.md: how-to-buy-gold-in-kenya moved to the top, how-to-buy-gold-in-sri-lanka second, growth line on how-to-store-gold-in-a-bank-locker (safe deposit box queries).
+- Not added: UK tax, Singapore 999 and UAE silver pages (existing owners), Arabic head terms (/ar/gold-price/egp/ owns them).
+
 ## 2026-12-13 (Sunday, run 11:22Z)
 
 ### Method
