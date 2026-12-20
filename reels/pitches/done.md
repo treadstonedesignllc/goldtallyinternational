@@ -82,3 +82,4 @@
 - The Grammy looks like gold. It's mostly zinc (85.json, delivered 2026-12-20 slot 3)
 - In Britain, gold under 1 gram needs no hallmark (86.json, delivered 2026-12-20 slot 4)
 - There are two Rugby World Cup trophies (87.json, delivered 2026-12-20 slot 5)
+- IN PROGRESS 2026-12-20 slot 6: A warship sank with 465 gold bars, and Britain sank it (part 1) (88.json)
