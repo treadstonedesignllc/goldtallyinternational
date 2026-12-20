@@ -229,6 +229,6 @@ Next: Kolkata and Saudi reads 20 Dec; India GST FAQ (cite A11's Karnataka CT sch
 - Bangladesh customs (row 87; 185 at 6.7, 2 clicks): "gold law in bangladesh" 8 at 6.6, "gold tax" 2 at 10. Description now names the Baggage Rules 2025 and Tk 5,000 per bhori; new first FAQ answers the law and the tax from the page's existing sources. No query split with the buying guide.
 - Saudi buying guide (row 71; 253 at 11.8, 1 click): due for A41 next in its queue; no A33 change.
 - Idea, not done: "gold law in bangladesh" may also mean the Gold Policy 2018 (dealers, import licences); add one sourced line only after opening the Bangladesh Bank text.
-- Build (237 pages), check and calculator tests pass. Live 21 Dec noon deploy; measure both 27 Dec.
+- Build (237 pages), check and calculator tests pass. Live 20 Dec noon deploy; measure both 27 Dec.
 
 Next: India GST FAQ, Abu Dhabi and Germany 22 Dec; India customs Singapore queries and KES title 23 Dec; BRL, Turkey, PKR, BIS 24 Dec; Dubai CTR 25 Dec; Kolkata, Bangladesh customs, reports 27 Dec.
