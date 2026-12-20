@@ -8,7 +8,9 @@ _sgb_steps = [
 ]
 
 _sgb_prices = [
+    ("SGB 2021-22 Series III", "8 Jun 2021", "8 Dec 2026", 12746),
     ("SGB 2021-22 Series VIII", "7 Dec 2021", "7 Dec 2026", 12613),
+    ("SGB 2021-22 Series II", "1 Jun 2021", "1 Dec 2026", 12469),
     ("SGB 2019-20 Series VI", "30 Oct 2019", "30 Oct 2026", 14213),
     ("SGB 2020-21 Series I", "28 Apr 2020", "28 Oct 2026", 14159),
     ("SGB 2021-22 Series VI", "7 Sep 2021", "7 Sep 2026", 15334),
@@ -42,7 +44,7 @@ guide("how-to-redeem-sovereign-gold-bonds", "SGB redemption: how to redeem sover
 <p>The table lists premature redemption prices published by the RBI in 2026, newest first. Each price is per unit, that is per gram, and was set from the IBJA average for the three business days before the redemption date.</p>
 {tbl(["Series", "Issue date", "Redemption date", "Price per unit"], _sgb_rows, "RBI premature redemption prices for sovereign gold bonds, 2026")}
 <p>Source: RBI press releases on premature redemption prices, May to December 2026. The price for a given date is the same for every series redeemed on that date, because it depends only on the gold price, not on the issue price you paid.</p>
-<p>To see what your holding would bring at one of these prices, multiply the number of units by the price. For example, 50 units redeemed on 7 December 2026 at ₹12,613 per unit came to ₹630,650. The <a href="/tools/gold-value-calculator/">gold value calculator</a> does the same sum for any weight at today's price.</p>
+<p>To see what your holding would bring at one of these prices, multiply the number of units by the price. For example, 50 units redeemed on 8 December 2026 at ₹12,746 per unit came to ₹637,300. The <a href="/tools/gold-value-calculator/">gold value calculator</a> does the same sum for any weight at today's price.</p>
 
 <h2>Where to apply</h2>
 <p>SGBs were sold through nationalised banks, scheduled private and foreign banks, designated post offices, the Stock Holding Corporation of India (SHCIL) and authorised stock exchanges, either directly or through agents. To redeem early, the RBI tells investors to approach the same bank, SHCIL office, post office or agent about 30 days before the interest date. A request made less than one day before the interest date will not be accepted, so the safe course is to apply well inside the window.</p>
@@ -76,10 +78,12 @@ guide("how-to-redeem-sovereign-gold-bonds", "SGB redemption: how to redeem sover
             ("Can I sell an SGB before five years?", "Yes, if it is held in demat form you can sell it on a stock exchange. The price is set by the market and can differ from the RBI redemption price, and the gain is taxed as a capital gain.")],
       tools=[("/gold-price/inr/", "Gold price in India (INR)"), ("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/gold-price/24k/", "24K gold price today")],
       keyfigs=[("Tenor", "8 years"), ("Early redemption", "From year 5"), ("Interest", "2.50% a year"), ("1 unit", "1 g of 999 gold")],
-      howto=_sgb_steps, date="2026-12-10", cat="howto",
+      howto=_sgb_steps, date="2026-12-10", updated="2026-12-20", cat="howto",
       sources=[("Reserve Bank of India: Sovereign Gold Bond Scheme FAQs", "https://www.rbi.org.in/scripts/FS_FAQs.aspx?Id=109"),
                ("Income Tax Department: Income under the head Capital Gains", "https://incometaxindia.gov.in/Documents/Left%20Menu/income-from-capital-gains.htm"),
                ("Business Today: Tax rules on selling gold and SGBs from 23 July 2024 (30 October 2024)", "https://www.businesstoday.in/personal-finance/investment/story/diwali-2024-bought-gold-on-dhanteras-here-are-the-new-tax-rules-on-purchase-and-selling-of-yellow-metal-452058-2024-10-30"),
+               ("Reserve Bank of India: Premature redemption price for SGB 2021-22 Series III (7 December 2026)", "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64144"),
+               ("Reserve Bank of India: Premature redemption price for SGB 2021-22 Series II (30 November 2026)", "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64084"),
                ("Reserve Bank of India: Premature redemption price for SGB 2021-22 Series VIII (4 December 2026)", "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64127"),
                ("Reserve Bank of India: Premature redemption price for SGB 2019-20 Series VI (29 October 2026)", "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63884"),
                ("Reserve Bank of India: Premature redemption price for SGB 2021-22 Series VI (4 September 2026)", "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63525"),
