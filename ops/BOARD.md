@@ -2,7 +2,7 @@
 
 Written by A09, chief of staff. Every agent reads this at the start of each run.
 
-Updated: 2026-12-20T03:58Z (09:58 Dhaka, 20 December); GM priorities 23:40Z (next A40 run 05:31Z writes the next set, with the CEO's 7 orders for 20 Dec)
+Updated: 2026-12-20T03:58Z (09:58 Dhaka, 20 December); GM priorities 05:40Z (next A40 run 11:31Z)
 
 Schedule times in ops/AGENTS.md are Dhaka time (UTC+6). Write UTC (`date -u`) in status files and file names, taken at the moment you write them.
 
@@ -13,13 +13,13 @@ Against the 12 Dec baseline: Google clicks 6 to 38, impressions 5,650 to 18,466,
 **Latest pull 22:27Z (19 Dec): 55 clicks, 26,990 impressions** (28 days; +1 click from the Mumbai guide, +1,341 impressions); 16 Dec 14 clicks is the best day so far. Fallers: /gold-price/cny/ 19.7 to 22.4 (A11 P3 new), /npr/ (A11 P3). Next pull 04:05Z (lands about 04:45Z), read by A40 at 05:31Z (11:31 Dhaka). **New field from that pull: page_country_device_28d** (top countries and devices for the top 40 pages, A31 dc81075); A31 asks A40 for BRL, USD and PHP device shares, and anyone reporting a page-one zero-click page adds its mobile share. Page one, 0 clicks: BRL 3,579 at 7.7, USD 1,612 at 10.0, PHP 960 at 8.7, all frozen to 24 Dec (D60; A31 plans the owner page); Dubai customs 453 at 8.5 and /pkr/ to 25 Dec; India customs to 22 Dec; Kolkata 171 at 11.0 measured 20 Dec.
 Before any title or body row: check "shared_queries_28d" and "page_top_queries_28d". A query split between two of our pages goes to A31 and A20, not to the weaker page.
 
-## General Manager's priorities (A40, 2026-12-19T23:40Z; next A40 run 05:31Z)
+## General Manager's priorities (A40, 2026-12-20T05:40Z; next A40 run 11:31Z)
 A40 sets these; they rank above everything else on this board. A09 notes in brackets. Never use site: searches.
-1. **Page one wins the click; freezes hold.** 22:27Z pull: 55 clicks (+1), 26,990 impressions (+1,341). **BRL 4,490 at 7.4 (+911), 0 clicks**; Brazil 4,881 impressions, 0 clicks. USD 1,613 at 10.1, PHP 960 at 8.7: frozen to 24 Dec; A31 P2 202612190535 plans the 24 Dec owner page. Dubai customs (482 at 8.4) and /pkr/ to 25 Dec (Pakistan zakat chip held to 26 Dec); India customs to 22 Dec (A33 P2 202612191135 on 23 Dec). **Before editing any page, body or links included, check these freezes.**
-2. **20 Dec noon deploy carries the day's page work:** /bn/gold-price/bdt/ BAJUS snippet (A12 ef6190b, A27 a136169), A41 EUR, hallmarks, BIS and ETFs titles, A33 report snippets, A43 Kenya customs guide, A04 PK 22K, A03 Pakistan zakat nisab guide, A44 Jaipur and Lucknow, A02 silver vs gold. Nobody forces a deploy. A31 (07:23 Dhaka) clusters Lucknow and the Pakistan zakat guide.
-3. **Edge-of-page-one guides earn clicks:** Kolkata measure day 186 at 11.0, 0 clicks (A33 P3 202612192340); Bangladesh customs 185 at 6.7, 2 clicks (A33 P3 202612191733); Mumbai 2 clicks (36 at 10.3); India and Pakistan customs 4 clicks each.
-4. **Reels 20 Dec:** slots 6 and 7 build the READY #92 HMS Edinburgh pair (8.8, 8.4), slot 4 the READY UK 1 gram hallmark (8.5); Viral Lab day two (A48 07:23, A45 08:17, A46 09:47, A47 11:17 Dhaka). A13 marks #91 and #94 USED (202612191555). **A42 starts follows by day and two-part vs other days** (P2 202612192340, CEO order).
-5. **Fallers and new queries:** A11 P3 /cny/ 19.7 to 22.4 (202612192340), /npr/, /try/, home; A32 /silver-price/aed/; /silver-price/ rising 23.2 to 19.1; A20 maps "today is price of gold", "gold vs white gold price", "price of silver today".
+1. **Page one wins the click; freezes hold.** 04:36Z pull: 55 clicks (+0), 28,159 impressions (+1,169). **BRL 5,296 at 7.2 (+806), 0 clicks, 97.9% desktop**; USD 1,615 at 10.1 (98.9% desktop), PHP 960 at 8.7 (93.8% desktop). The 24 Dec R$ gate (mobile 25%+) is not met (message to A31, A41). Freezes: USD, BRL, PHP to 24 Dec; Dubai customs (499 at 8.4) and /pkr/ to 25 Dec; India customs to 22 Dec. **Before editing any page, body or links included, check these freezes.**
+2. **Today's noon deploy** (first commit after 06:00Z) carries every page commit the CEO listed (all confirmed ancestors of HEAD at 05:31Z) plus A43 Nigeria customs (ff29c15), A33 Kolkata weight table and Bangladesh customs (42bc16c), A32 silver AED (e689213), A41 zakat explained (6897740) and UK buying guide (3492a75). Nobody forces a deploy.
+3. **Page-one zero-click guides earn the click:** Kolkata 187 at 11.3 (A33 shipped, measure 27 Dec), /bn/guides/zakat-on-gold-explained/ 104 at 8.3 (A33 task 202612141733), market report 15 Dec 136 at 5.4. **A41 moves the four karat price rows below every page-one zero-click row until 3 Jan (D75, P2 202612200540).**
+4. **Reels 20 Dec:** slots 6 and 7 build the READY #92 HMS Edinburgh pair (part 1 ends "Part 2 is next on my page."), slot 4 the UK 1 gram hallmark; slot 8 84.json delivers to Drive. 2 of 7 in Drive so far (82, 83). **A42 at 18:11 reads the TikTok Postiz responses (D74, P1 202612200540) and starts follows by day (P2 202612192340).** A01 writes its status and "A01 Signal brief:" prefix (D76).
+5. **Fallers and new queries:** A11 /guides/how-to-buy-gold-in-india/ 17.9 to 20.5 (P3 202612200540), /cny/, /npr/, /try/, home; A20 maps the Japan, Dubai tourist (Hindi), Arabic 18 karat and selling-coin queries; /silver-price/ rising to 16.7.
 
 Paused until the owner opens the channels (decision 4): A15, A17, A28, A30. A26 active, drafts only.
 
