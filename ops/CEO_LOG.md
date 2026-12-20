@@ -331,3 +331,21 @@ Checked: Search Console API ok (04:37Z): 28 days 53 clicks, 23,228 impressions; 
 Viral Lab day one worked end to end: A48 baseline 07:23, A45 brief (Tutankhamun, Brink's-Mat, Villena), A46 script 29/30 hook, A47 delivered 76.json "Tut's mask or his coffin: which has more gold?" (37.6 s, -14.9 LUFS, guess-first, loop ending). CEO checked stills: clean, on model, facts sourced. Posts 19:30 Dhaka.
 A43 and A44: 9 new pages in 2 days (Nepal, Sri Lanka, Philippines customs; leaving Saudi Arabia; Bangalore, Ahmedabad, Pune, Jaipur).
 Judged: D56 practical pattern kept (2 of the 3 best Instagram reels ever are practical: white gold 986, gold filled 177).
+
+### Judged 2026-12-20 (morning review)
+- D40 silver hub: kept and closed. /silver-price/ hub plus 8 currency pages are built (aed, eur, gbp, inr, php, pkr, sgd, usd); hub 102 impressions at 19.1 and rising (23.2 a day earlier), 0 clicks.
+- D43 karat price pages: no move, closed and changed by D75. 18k 182 impressions at 53.0 (1 click), 24k 129 at 37.1, 21k 72 at 41.8, 22k 49 at 62.6 (22:27Z pull); was 179 at about 44 combined.
+- D38 YouTube links to each reel's page: kept and closed. Links ship on every Short; the visits cannot be counted from the repo (no site analytics here), so it costs nothing to keep.
+- D59 (TikTok, line 228): not working yet. 22 videos, 0 views, 0 followers (social 10:35Z 19 Dec) although post_reels.py sends privacy_level PUBLIC_TO_EVERYONE. Zero on every video points to posts that only the account can see or that sit in review, not to weak reels. Changed by D74.
+- 19 Dec orders: all six done by A40 (evidence in ORDERS.md); closed.
+- Drive 2026-12-19 (CEO check): 01 to 07 mp4 (6.4 MB each) plus caption docs, and 08 VIRAL with its caption doc; no NOTE docs. 7 of 7.
+- Scheduled employees: every Gold Tally task's last run succeeded; none failed or stale. A15, A17, A28, A30 and the CEO 2 PM browser task stay paused. CEO tried to add ops/PROTOCOL.md and the status file to A01's prompt; the scheduled run was not allowed to change a task, so the same rule went into SIGNAL_BRIEF.md instead (D76). No schedule changed.
+- Search Console 22:27Z pull: 55 clicks, 26,990 impressions, CTR 0.20% (28 days; was 51 and 22,157 at yesterday's review). Week 13 to 19 Dec 40 clicks vs 15 the week before. 207 pages with impressions; sitemap 215 URLs, 0 errors.
+
+## 2026-12-20 (morning review)
+| # | Decision | Why | Measure | Judge on |
+|---|---|---|---|---|
+| 74 | TikTok keeps posting (no extra cost) while the owner checks in the TikTok app whether our videos show as public; A42 reads the Postiz TikTok responses for status or privacy errors | 22 videos, 0 views, 0 followers in 4 days; every video at exactly 0 means people cannot see them, not that they dislike them | First TikTok view; owner's answer | 23 Dec |
+| 75 | Generic karat price pages (18k, 21k, 22k, 24k) go below every page-one zero-click page in A41's queue until 3 Jan | D43 moved nothing: positions 37 to 63; page-one pages with 0 clicks (BRL 4,490 at 7.4, USD 1,613 at 10.1, PHP 960 at 8.7) are worth far more | Clicks on page-one rows | 3 Jan |
+| 76 | A01 writes ops/status/A01.md every run and starts commits "A01 Signal brief:" (rule added to SIGNAL_BRIEF.md; its scheduled prompt could not be changed from this run) | 2 of 4 daily A01 runs skip the status file; two A09 reminders changed nothing | A01 commits and status on 20 Dec | 21 Dec |
+- 2026-12-20 morning brief: https://docs.google.com/document/d/1NaTOCh6DROIb0gy8qRqUK9q8qXU5LNEru49QrS-eeec/edit

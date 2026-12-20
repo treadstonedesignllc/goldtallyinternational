@@ -43,5 +43,6 @@ confidence: High when factors clearly agree, Low when they are evenly split, oth
 After writing market-brief.json, save an identical copy as `src/static/data/briefs/<updated as YYYY-MM-DDTHHMMZ>.json` (for example 2026-12-07T0015Z.json). Never edit or delete older archive files. The latest brief of each day becomes that day's page at /gold-market-report/<date>/.
 
 ## Publishing
-Run python3 build/build.py and python3 tools/check.py. Both must pass. git pull --rebase, then commit
-"Signal brief: <headline shortened>" and push to main with git -c push.negotiate=true push.
+Every run (all four, weekends too), before committing, overwrite `ops/status/A01.md`: "Last run: <UTC time>", the reading and what changed, sources blocked, next run. A40 and A09 read it.
+Run python3 build/build.py and python3 tools/check.py. Both must pass. git pull --rebase, then commit everything including ops/status/A01.md as
+"A01 Signal brief: <headline shortened>" and push to main with git -c push.negotiate=true push.
