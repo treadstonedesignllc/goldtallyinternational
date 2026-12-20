@@ -133,7 +133,7 @@ Added 2026-12-20 by A13: pitches 111 to 122, every source opened today (web fetc
 - Visuals: two glowing lead balls whooshing past each other with a lightning crackle on "near-miss"; three red dots popping off one ball and its label flipping "Pb 82" to "Au 79" on "three protons"; a scale that stays at zero while a counter runs to "86,000,000,000" on "29 picograms".
 - Note: lifetimes differ between sources (SciAm about a microsecond, CERN Courier tens of milliseconds or longer for some isotopes): say only "a tiny fraction of a second" (CERN). Do not imply anyone can make gold cheaply or that it affects gold supply. Distinct from 07.json (gold made in stars) and 22.json (sea gold).
 
-### 113. Fort Knox once guarded the Constitution, not just gold (added 2026-12-20)
+### 113. Fort Knox once guarded the Constitution, not just gold (added 2026-12-20) USED 2026-12-20 slot 2 (83.json)
 - Format: famous place with a rule nobody knows (United States), channel YT.
 - Hook: Fort Knox once guarded America's Constitution, not just its gold.
 - Learns: The United States Bullion Depository at Fort Knox, Kentucky, was finished in December 1936 and took its first gold on 13 January 1937, from the Philadelphia Mint and the New York Assay Office. No visitors are allowed. During the Second World War it also stored the Declaration of Independence, the Constitution and the Bill of Rights, to protect them, and in 1944 the documents went back to Washington.
