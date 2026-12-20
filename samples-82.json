@@ -1,0 +1,29 @@
+{
+  "id": "sample-82",
+  "series": "tally",
+  "title": "Scientists turned lead into gold, for a split second",
+  "caption": "Scientists turned lead into real gold, for a split second.\n\nAt CERN's Large Hadron Collider, lead nuclei race around the ring at 99.999993% of the speed of light. When two pass very close without hitting, their electromagnetic fields are so intense they can knock protons out. Lead has 82 protons and gold has 79, so lose exactly three and lead becomes gold. Between 2015 and 2018 the collider made about 86 billion gold nuclei. The twist: all of it together weighed just 29 picograms, 29 trillionths of a gram, and each nucleus lasted only a tiny fraction of a second. The medieval alchemists' dream came true, trillions of times too small for a piece of jewellery.\n\nFollow for a new gold story every day.",
+  "hashtags": [
+    "#gold",
+    "#science",
+    "#physics",
+    "#alchemy",
+    "#cern",
+    "#didyouknow"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/how-to-tell-if-gold-is-real/?utm_source=instagram&utm_medium=social&utm_campaign=tally-lead-into-gold",
+  "slot_utc": null,
+  "sources": [
+    "CERN, 8 May 2025, ALICE detects the conversion of lead into gold at the LHC (opened by the builder 2026-12-20 via search then fetch): 'Near-miss collisions between high-energy lead nuclei at the LHC generate intense electromagnetic fields'; 'To create gold (a nucleus containing 79 protons), three protons must be removed from a lead nucleus'; 'during Run 2 of the LHC (2015-2018), about 86 billion gold nuclei were created at the four major experiments'; 'just 29 picograms (2.9 x10-11 g)'; 'The gold exists for just a tiny fraction of a second'; 'hit the LHC beam pipe or collimators'; '99.999993% of the speed of light'; 'a dream of medieval alchemists'; 'trillions of times less than would be required to make a piece of jewellery'. https://home.cern/alice-detects-conversion-lead-gold-lhc/",
+    "ALICE collaboration media update, 8 May 2025 (opened 2026-12-20): same text as the CERN release. https://alice.web.cern.ch/index.php/node/211",
+    "Scientific American (Elizabeth Gibney, from Nature, 9 May 2025; opened 2026-12-20): '82 for lead and 79 for gold'; 'between 2015 and 2018, collisions at the LHC created 86 billion gold nuclei'; 'around 29 trillionths of a gram'; gold atoms 'lasted around 1 microsecond before smashing into experimental apparatus or breaking into other particles'. https://www.scientificamerican.com/article/large-hadron-collider-physicists-turn-lead-into-gold-for-a-fraction-of-a/",
+    "Live Science (Ben Turner; opened 2026-12-20): 'some 86 billion gold nuclei were created during the accelerator's second run, between 2015 and 2018'; 'just 29 trillionths of a gram'; '99.999993% the speed of light'; 'collides with the beam pipe and fragments in a fraction of a second'. https://www.livescience.com/physics-mathematics/particle-physics/worlds-largest-atom-smasher-turned-lead-into-gold-and-then-destroyed-it-in-an-instant"
+  ],
+  "sfx_events": 51,
+  "video": "samples-82.mp4",
+  "cover": "samples-82-cover.jpg",
+  "duration": 51.08,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
