@@ -199,7 +199,7 @@
    "label": "Gold nuclei made at the collider",
    "value": 86,
    "suffix": " billion",
-   "sub": "Between 2015 and 2018",
+   "sub": "From 2015 to 2018",
    "cue": "86",
    "with": {
     "who": "tally",
@@ -220,7 +220,8 @@
      "s": "impact"
     }
    ],
-   "say": "Between 2015 and 2018, the collider made about 86 billion gold nuclei."
+   "say": "Between 2015 and 2018, the collider made about 86 billion gold nuclei.",
+   "sub_after": true
   },
   {
    "type": "alchemy",
