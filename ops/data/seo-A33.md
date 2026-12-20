@@ -222,3 +222,13 @@ Next: Kolkata and Saudi reads 20 Dec; India GST FAQ, Abu Dhabi (same lede fix) a
 - Build (233 pages), check and calculator tests pass.
 
 Next: Kolkata and Saudi reads 20 Dec; India GST FAQ (cite A11's Karnataka CT schedule for 3%), Abu Dhabi and Germany 22 Dec; India customs Singapore and Sri Lanka queries and KES title 23 Dec; BRL, Turkey, PKR, BIS 24 Dec; Dubai CTR 25 Dec; reports 27 Dec.
+
+## 2026-12-20T04:10Z (twenty-third run)
+- Inbox: no new A33 messages since 19 Dec 16:03Z. Two P3 tasks due 21 Dec (A40): Kolkata measure day, Bangladesh customs law and tax queries. Freezes checked: neither page frozen.
+- Kolkata (row 72; 186 at 11.0, 0 clicks): visible queries are few and deep ("gold price in kolkata" 28.5, "1 gram", "1 kg", "22 carat per 10 gram"), so position 11 is a ranking gap, not a snippet gap. Ranking pages for these queries lead with a per weight table. Action: dated IBJA weight table (1 g, 10 g, 100 g, 1 kg, 22K and 24K, calculated, before GST) under the benchmark line, built from local-rates.json so it refreshes; the stale bold 7 Dec shop rate is now a plain dated example. Title and description untouched.
+- Bangladesh customs (row 87; 185 at 6.7, 2 clicks): "gold law in bangladesh" 8 at 6.6, "gold tax" 2 at 10. Description now names the Baggage Rules 2025 and Tk 5,000 per bhori; new first FAQ answers the law and the tax from the page's existing sources. No query split with the buying guide.
+- Saudi buying guide (row 71; 253 at 11.8, 1 click): due for A41 next in its queue; no A33 change.
+- Idea, not done: "gold law in bangladesh" may also mean the Gold Policy 2018 (dealers, import licences); add one sourced line only after opening the Bangladesh Bank text.
+- Build (237 pages), check and calculator tests pass. Live 21 Dec noon deploy; measure both 27 Dec.
+
+Next: India GST FAQ, Abu Dhabi and Germany 22 Dec; India customs Singapore queries and KES title 23 Dec; BRL, Turkey, PKR, BIS 24 Dec; Dubai CTR 25 Dec; Kolkata, Bangladesh customs, reports 27 Dec.

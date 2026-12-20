@@ -27,6 +27,19 @@ def _kk_ibja():
             'These rates exclude 3% GST and making charges. Kolkata jewellers set their own board rates from the national market, so a shop quote can sit above or below IBJA.</p>')
 
 
+def _kk_weights():
+    """IBJA benchmark for the weights Kolkata searchers ask about (A33, row 72, 20 Dec): 1 g, 10 g, 100 g, 1 kg; calculated from the dated per gram rate."""
+    from content_prices import national_rate
+    e, when = national_rate("inr")
+    g = (e or {}).get("gold", {})
+    if not e or "22" not in g or "24" not in g:
+        return ""
+    rows = [[lab, f"₹{_kk_inr(g['22'] * w)}", f"₹{_kk_inr(g['24'] * w)}"] for lab, w in (("1 gram", 1), ("10 grams", 10), ("100 grams", 100), ("1 kilogram", 1000))]
+    return ('<h2>Gold rate in Kolkata for 1 gram, 10 grams and 1 kg</h2>'
+            f'<p>The table multiplies the IBJA benchmark of {when} by weight. It excludes 3% GST and making charges, and a Kolkata shop board rate can differ from it.</p>'
+            + tbl(["Weight", "22K (916)", "24K (999)"], rows, f"Gold rate by weight at the IBJA benchmark of {when}, before GST and making charges (calculated)"))
+
+
 def _kk_faq_rate():
     from content_prices import national_rate
     e, when = national_rate("inr")
@@ -50,7 +63,8 @@ for _w in (4, 8, 10, 20):
 guide("gold-rate-in-kolkata-today", "Gold Rate in Kolkata Today: 22K, 24K per Gram and 10 Grams", "Gold rate in Kolkata",
       "Today's gold rate in Kolkata: the IBJA benchmark for 22K (916) and 24K per gram and 10 grams, why shop rates differ, a sample bill with GST, and Bowbazar.",
       "bill", 8, live("INR", "Kolkata") + _kk_ibja() + featured("gold-rate-in-kolkata-today") + f'''
-<p><strong>On 7 December 2026 Goenka Jewellers, a Kolkata retailer, listed 22K (916) gold at ₹1,21,440 per 10 grams, which is ₹12,144 per gram, and 24K (995) gold at ₹1,31,604 per 10 grams, both before GST.</strong> Kolkata does not have one rate that every shop must follow, so quotes differ between jewellers. A bill adds a making charge and 3% GST to the gold value.</p>
+<p>Kolkata does not have one rate that every shop must follow, so quotes differ between jewellers. For example, on 7 December 2026 Goenka Jewellers, a Kolkata retailer, listed 22K (916) gold at ₹1,21,440 per 10 grams, which is ₹12,144 per gram, and 24K (995) gold at ₹1,31,604 per 10 grams, both before GST. A bill adds a making charge and 3% GST to the gold value.</p>
+{_kk_weights()}
 
 <h2>Recent gold rates in Kolkata</h2>
 <p>The table records Kolkata rates published between 1 and 7 December 2026 by news sites and one Kolkata jeweller. The per gram column is worked out from the per 10 g figure.</p>
@@ -98,7 +112,7 @@ guide("gold-rate-in-kolkata-today", "Gold Rate in Kolkata Today: 22K, 24K per Gr
             ("How much GST is charged on gold jewellery in Kolkata?", "GST is 3% of the total value of the jewellery, including the making charge, according to the GST Council's guidance. The rate is the same across India.")],
       tools=[("/gold-price/inr/", "Gold price in India"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator"), ("/tools/karat-purity-converter/", "Karat and Purity Converter")],
       keyfigs=[("22K shop rate, 7 Dec 2026", "₹1,21,440 per 10 g"), ("GST on gold", "3%"), ("Import duty from May 2026", "15%")],
-      date="2026-12-08", updated="2026-12-13",
+      date="2026-12-08", updated="2026-12-20",
       sources=[("Central Board of Excise and Customs: GST sectoral FAQ, Gems and Jewellery (Q7, 3% on total value)", "https://gstcouncil.gov.in/sites/default/files/2024-02/sectoral-fq-gems-jewellery.pdf"),
                ("Press Information Bureau, 4 March 2023: six-digit HUID compulsory for sale of hallmarked gold jewellery", "https://pib.gov.in/PressReleasePage.aspx?PRID=1904262"),
                ("Bureau of Indian Standards: hallmarking FAQ (IS 1417 grades 22K916 and 24K, HUID)", "https://www.bis.gov.in/hallmarking-overview/hallmarking-faqs/hallmarking-faq"),
