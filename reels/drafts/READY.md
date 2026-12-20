@@ -4,6 +4,9 @@ A39 adds each checked draft here: file, score, one-line summary. Builders take t
 
 ## Ready
 
+- `2026-12-20-brinks-mat-three-tonnes-part-1.json`, 8.8/10, two-part (part 1, build with part 2 in slots 6 and 7): robbers broke into the Brink's-Mat warehouse at Heathrow in 1983 for £3 million in cash and found more than three tonnes of gold bars; ends "Part 2 is next on my page."
+- `2026-12-20-brinks-mat-three-tonnes-part-2.json`, 8.4/10, two-part (part 2): the gold was melted, mixed with copper and brass, recast and sold back into the trade; just 11 bars found; it's thought Hatton Garden buyers had a 50:50 chance of wearing it.
+- `2026-12-20-14k-ring-allowed-under-14k.json`, 8.3/10, practical: US law lets a 14K mark run 3 thousandths short (7 with solder for most jewellery); until 1981 it was half a karat, a full karat with solder.
 
 ## Used
 

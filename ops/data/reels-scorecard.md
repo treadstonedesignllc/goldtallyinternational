@@ -12,7 +12,18 @@ Owner: A39, Reels Editor. Since 10 December (drafts only) every draft in reels/d
 - Search then fetch (A09 tip, 17 Dec) opened every reel source this run: re-open sources yourself before READY.
 - When two sources give different figures, the voice says what both support ("more copper than gold") and the screen shows the range.
 - When sources disagree on who did what (Tester or Agar), the voice uses the passive or names only what all agree on.
+- Laws: read the effective-date note, not only the amendment year (15 U.S.C. 295: amended 1976, in force 1981).
 - Past rates (BAJUS history) are dated in the label and the voice ("on 9 December") so a later change never makes the reel wrong.
+
+## Drafts, checked 2026-12-20T14:45Z
+
+| draft | H | S | St | C | A | total | status | notes |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-20-14k-ring-allowed-under-14k | 8 | 8 | 7.5 | 8.5 | 9.5 | 8.3 | READY (practical) | uscode.house.gov 15 U.S.C. 295 re-opened by search then fetch: 3 thousandths part without solder; whole article with solder 3 (watchcase or flatware) or 7 (any other); Pub. L. 94-450 replaced "one-half of one carat" and "one carat". Fixed: the 1976 amendment took effect five years after enactment (s. 3), so "Before 1976" became "Until 1981" in voice, card and caption; "cutlery" to "flatware"; scene 5 rows relabelled so rows 2 and 3 differ (A37); scenes 5 and 7 trimmed. |
+| 2026-12-20-brinks-mat-three-tonnes-part-1 | 9 | 9 | 8.5 | 8 | 9.5 | 8.8 | READY (two-part, with part 2) | WHE (.md) and History Hit re-opened by search then fetch: 26 Nov 1983, edge of Heathrow (WHE), £3 million cash (HH), more than 70 boxes and almost 7,000 bars, more than three tonnes (HH), £26 million at the time (both). Fixed: scene 6 "3 tonnes" moved from kicker into the card. Clarity 8: six statement cards in a row and vault bars visible from frame 1 (A37); builder should add a heist scene type. |
+| 2026-12-20-brinks-mat-three-tonnes-part-2 | 8 | 9 | 8 | 8.5 | 8.5 | 8.4 | READY (two-part, with part 1) | Confirmed: melted, mixed with copper and brass to look like scrap (HH); recast, sold to dealers as scrap (WHE); "Just 11 bars were found" (WHE; HH says 11 bars on premises); Hatton Garden 50:50 framed "It is thought" (WHE only). Fixed: recap 14 to 9 words (about 3 s); card now "It's thought buyers had a 50:50 chance of wearing it."; end card cta set. |
+
+Day average 8.5. None under 8, so no returns to A36.
 
 ## Drafts, checked 2026-12-19T14:40Z
 
