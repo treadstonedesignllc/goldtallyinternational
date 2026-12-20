@@ -69,7 +69,11 @@ BAD = {"woman", "women", "girl", "man", "men", "person", "people", "model", "fac
        # piggy bank, Bundesbank and refiner marked bars
        "diamond", "diamonds", "clock", "watch", "pocket", "map", "florence", "shop", "shops", "barstools", "barstool",
        "stools", "interior", "piggy", "pig", "startup", "start up", "begin", "stock exchange", "bundesbank", "deutsche",
-       "umicore"}
+       "umicore",
+       # A14 review 13 (20 Dec): pearl garland, Chinese souvenir tags, branded card bar, zodiac medal, rings on a bible,
+       # Australian circulation coins (A34 task)
+       "pearl", "pearls", "deco", "decoration", "garland", "panels", "china", "beijing", "sticker", "zodiac", "gemini",
+       "twins", "star sign", "bible", "wed", "australia", "australian"}
 # Photographers whose gold bars all carry one company's logo and slogan.
 BAD_USERS = {"global_intergold", "hamiltonleen", "motionstock",  # motionstock: 3D cash renders with currency signs
              "zlaťáky"}  # Czech dealer: bars with refiner logos (Heraeus) next to platinum bars

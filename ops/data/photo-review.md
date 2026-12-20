@@ -127,3 +127,25 @@ Kept 0. Rejected 8. tools/pexels_images.py now also blocks diamond, clock, watch
 | how-to-redeem-sovereign-gold-bonds | Pixabay 2614778 | safe with "STARTUP" lettering, off topic | gold bars small -> gold bars table |
 | how-to-sell-gold-coins | Pixabay 2889050 | gold piggy bank, no coins | gold coins scale -> gold coin collection |
 Today's 11:17 Dhaka run (19 Dec) not yet committed at review time; review it next run.
+
+## Review 13, 2026-12-20T05:25Z
+New since review 12: 9 photos (workflow commit 26f6203f, 19 Dec 05:49Z). Contact sheet of all 9 viewed, the gold-bars photo also cropped at full size (Chinese souvenir tags with a temple emblem, not bars). Also reviewed the 12 photos in A34's task 202612190522 on a second sheet.
+Kept 4, alt written and alt_seen set: bringing-gold-to-sri-lanka (rows of gold chain links), gold-rate-in-ahmedabad-today (gold rings with clear stones in a display tray), gold-rate-in-bangalore-today (coiled gold chain), gold-rate-in-pune-today (gold filigree pendant with enamel).
+Rejected 5 new and 8 from the A34 task. tools/pexels_images.py now also blocks pearl, pearls, deco, decoration, garland, panels, china, beijing, sticker, zodiac, gemini, twins, star sign, bible, wed, australia, australian. Kept from the near-duplicate sets: bringing-gold-to-india-from-abroad (frozen to 22 Dec), how-to-buy-physical-gold, how-to-pay-zakat-on-gold-business-stock, how-to-sell-gold-safely.
+
+| Guide | Photo | Why | Query old -> new |
+|---|---|---|---|
+| bringing-gold-to-the-philippines | Pixabay 1016724 | pearl bead garland, no gold | gold necklace jewelry -> gold chain bracelet |
+| how-to-buy-gold-bars | Pixabay 1028334 | Chinese souvenir tags with a temple emblem and characters, not bars, wrong country | gold ingots stack -> gold ingot |
+| how-to-buy-gold-in-japan | Pixabay 2588581 | "Global Intergold" branded card bar, a brand | gold bullion stack -> small gold bars |
+| how-to-sell-gold-coins | Pixabay 684015 | Gemini zodiac medal with figures beside silver coins, not a gold coin | gold coin collection -> gold coins heap |
+| vori-to-gram | Pixabay 2407552 | wedding bands on an open Bible, nothing about weighing | gold jewelry scale -> gold scale weighing |
+| gold-rate-in-kerala-today | Pixabay 395994 | same shoot as India customs and zakat (A34), pearls in a silver box | gold necklace -> indian gold necklace |
+| zakat-on-gold-explained | Pixabay 396441 | same shoot (A34), mostly pearls and silver | gold jewelry box -> gold jewellery set |
+| how-to-hold-gold-in-an-ira | Pixabay 296115 | same shoot as how-to-buy-physical-gold (A34) | gold bullion -> gold bar closeup |
+| how-to-diversify-with-gold | Pixabay 866795 | same shoot (A34), ducat with Franz Joseph's face | gold bars and coins -> gold coins and bars |
+| bringing-gold-to-bangladesh | Pixabay 7237774 | same shoot as how-to-sell-gold-safely (A34), blue topaz pendant | gold necklace -> gold earrings |
+| gold-hallmarks-explained | Pixabay 2093824 | white metal diamond ring, no hallmark (A34) | default -> gold ring hallmark |
+| how-to-buy-silver-vs-gold | Pixabay 4952628 | Australian circulation coins, not bullion (A34) | silver and gold coins -> gold and silver bars |
+| gold-rate-in-mumbai-today | Pixabay 11492 | silver-coloured bands, not Indian gold (A34) | default -> indian gold bangles |
+Today's 11:17 Dhaka run (20 Dec) not yet committed at review time; review it next run.
