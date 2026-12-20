@@ -632,7 +632,7 @@ def _zakat_faq_nisab():
     return base + f" At the spot price of {when}, 85 g of pure gold was worth about {money_ref(85 * pg, 'USD', 0)}."
 
 
-guide("zakat-on-gold-explained", "How to Calculate Zakat on Gold: Nisab, 2.5% and Jewellery", "Zakat on gold",
+guide("zakat-on-gold-explained", "Zakat on Gold: Nisab, the 2.5% Rate and Jewellery Rules", "Zakat on gold",
       "Zakat on gold: the 85 g or 87.48 g nisab and its value today, how much 22K, 21K or 18K reaches it, the 2.5% rate, worn jewellery and a worked example.",
       "zakat", 8, f'''
 <p><strong>Zakat on gold is 2.5% of the value of the pure gold you have owned for a full lunar year, if it is at or above the nisab: 85 grams of pure gold (about 7.29 tola) for many zakat bodies, 87.48 grams (7.5 tola) for others.</strong> Work out the pure gold in each piece (weight × karat ÷ 24), add it up, and if the total reaches the nisab your scholar or zakat body uses, pay 2.5% of its value on your zakat date.</p>
