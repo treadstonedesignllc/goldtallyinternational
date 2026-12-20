@@ -1,1 +1,340 @@
-{}
+{
+ "id": "sample-82",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "music": "hype",
+ "title": "Scientists turned lead into gold, for a split second",
+ "lesson": "At CERN's Large Hadron Collider, lead nuclei that fly close past each other without colliding create intense electromagnetic fields that can knock three protons out of a lead nucleus (82 protons), turning it into gold (79 protons). In Run 2 (2015 to 2018) about 86 billion gold nuclei were made at the four major experiments, just 29 picograms in all, and each lasted only a tiny fraction of a second (ALICE collaboration, CERN, 8 May 2025).",
+ "surprise": "The alchemists' dream really came true, but all that gold together weighed 29 trillionths of a gram and vanished almost at once.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "lab",
+   "camera": "punch",
+   "prop": {
+    "type": "leadgold",
+    "pos": "left",
+    "size": 420,
+    "gold_cue": "gold.",
+    "tag_cue": "split"
+   },
+   "title": "Scientists turned lead into real gold.",
+   "highlight": [
+    "lead",
+    "gold."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Scientists",
+     "s": "whoosh2"
+    },
+    {
+     "at": "lead",
+     "s": "pop"
+    },
+    {
+     "at": "gold.",
+     "s": "impact"
+    },
+    {
+     "at": "split",
+     "s": "coin"
+    }
+   ],
+   "say": "Scientists turned lead into real gold. For a split second!",
+   "wall": false
+  },
+  {
+   "type": "story",
+   "setting": "lab",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "Medieval",
+     "s": "whoosh"
+    },
+    {
+     "at": "dreamed",
+     "s": "ding"
+    },
+    {
+     "at": "how",
+     "s": "pop"
+    }
+   ],
+   "say": "Medieval alchemists dreamed of this. So how did science pull it off?"
+  },
+  {
+   "type": "alchemy",
+   "mode": "ring",
+   "title": "Inside the collider",
+   "lhc_cue": "Large",
+   "lead_cue": "lead",
+   "speed_cue": "speed",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "Large",
+     "s": "whoosh"
+    },
+    {
+     "at": "lead",
+     "s": "pop"
+    },
+    {
+     "at": "race",
+     "s": "riser"
+    },
+    {
+     "at": "speed",
+     "s": "impact"
+    }
+   ],
+   "say": "At the Large Hadron Collider, lead nuclei race around a giant ring at almost the speed of light."
+  },
+  {
+   "type": "alchemy",
+   "mode": "miss",
+   "title": "The near miss",
+   "crash_cue": "crash.",
+   "miss_cue": "past",
+   "field_cue": "field",
+   "knock_cue": "knocks",
+   "field_label": "Electromagnetic field",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "crash.",
+     "s": "impact"
+    },
+    {
+     "at": "zip",
+     "s": "whoosh"
+    },
+    {
+     "at": "past",
+     "s": "whoosh2"
+    },
+    {
+     "at": "field",
+     "s": "riser"
+    },
+    {
+     "at": "knocks",
+     "s": "impact"
+    },
+    {
+     "at": "out!",
+     "s": "pop"
+    }
+   ],
+   "say": "Sometimes two don't crash. They zip right past each other. And that near miss makes a field so strong, it knocks protons out!"
+  },
+  {
+   "type": "alchemy",
+   "mode": "count",
+   "title": "Lead minus three",
+   "lead_cue": "82",
+   "gold_cue": "79.",
+   "three_cue": "three,",
+   "become_cue": "becomes",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "82",
+     "s": "pop"
+    },
+    {
+     "at": "79.",
+     "s": "ding"
+    },
+    {
+     "at": "three,",
+     "s": "pop"
+    },
+    {
+     "at": "becomes",
+     "s": "impact"
+    },
+    {
+     "at": "gold!",
+     "s": "coin"
+    }
+   ],
+   "say": "Lead has 82 protons. Gold has 79. Knock out exactly three, and lead becomes gold!"
+  },
+  {
+   "type": "number",
+   "label": "Gold nuclei made at the collider",
+   "value": 86,
+   "suffix": " billion",
+   "sub": "Between 2015 and 2018",
+   "cue": "86",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "2015",
+     "s": "whoosh"
+    },
+    {
+     "at": "86",
+     "s": "riser"
+    },
+    {
+     "at": "nuclei.",
+     "s": "impact"
+    }
+   ],
+   "say": "Between 2015 and 2018, the collider made about 86 billion gold nuclei."
+  },
+  {
+   "type": "alchemy",
+   "mode": "scale",
+   "title": "The twist",
+   "weigh_cue": "weighed",
+   "num_cue": "29",
+   "gone_cue": "fraction",
+   "hit_cue": "smashed",
+   "riser": true,
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "whoosh2"
+    },
+    {
+     "at": "weighed",
+     "s": "pop"
+    },
+    {
+     "at": "29",
+     "s": "impact"
+    },
+    {
+     "at": "fraction",
+     "s": "whoosh"
+    },
+    {
+     "at": "smashed",
+     "s": "impact"
+    },
+    {
+     "at": "apart.",
+     "s": "pop"
+    }
+   ],
+   "say": "But here's the twist. All that gold weighed just 29 trillionths of a gram. And each bit lasted a tiny fraction of a second, then smashed into the machine or broke apart."
+  },
+  {
+   "type": "story",
+   "setting": "lab",
+   "prop": {
+    "type": "ring",
+    "pos": "right"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "happy",
+     "pose": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "dream",
+     "s": "ding"
+    },
+    {
+     "at": "trillions",
+     "s": "pop"
+    },
+    {
+     "at": "ring!",
+     "s": "coin"
+    }
+   ],
+   "say": "So the alchemists' dream came true. Just trillions of times too small to make a ring!"
+  },
+  {
+   "type": "end",
+   "line": "Real gold, for a split second",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "second.",
+     "s": "impact"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "Real gold, for a split second. I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Scientists turned lead into real gold, for a split second.\n\nAt CERN's Large Hadron Collider, lead nuclei race around the ring at 99.999993% of the speed of light. When two pass very close without hitting, their electromagnetic fields are so intense they can knock protons out. Lead has 82 protons and gold has 79, so lose exactly three and lead becomes gold. Between 2015 and 2018 the collider made about 86 billion gold nuclei. The twist: all of it together weighed just 29 picograms, 29 trillionths of a gram, and each nucleus lasted only a tiny fraction of a second. The medieval alchemists' dream came true, trillions of times too small for a piece of jewellery.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#science",
+  "#physics",
+  "#alchemy",
+  "#cern",
+  "#didyouknow"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-tell-if-gold-is-real/?utm_source=instagram&utm_medium=social&utm_campaign=tally-lead-into-gold",
+ "sources": [
+  "CERN, 8 May 2025, ALICE detects the conversion of lead into gold at the LHC (opened by the builder 2026-12-20 via search then fetch): 'Near-miss collisions between high-energy lead nuclei at the LHC generate intense electromagnetic fields'; 'To create gold (a nucleus containing 79 protons), three protons must be removed from a lead nucleus'; 'during Run 2 of the LHC (2015-2018), about 86 billion gold nuclei were created at the four major experiments'; 'just 29 picograms (2.9 x10-11 g)'; 'The gold exists for just a tiny fraction of a second'; 'hit the LHC beam pipe or collimators'; '99.999993% of the speed of light'; 'a dream of medieval alchemists'; 'trillions of times less than would be required to make a piece of jewellery'. https://home.cern/alice-detects-conversion-lead-gold-lhc/",
+  "ALICE collaboration media update, 8 May 2025 (opened 2026-12-20): same text as the CERN release. https://alice.web.cern.ch/index.php/node/211",
+  "Scientific American (Elizabeth Gibney, from Nature, 9 May 2025; opened 2026-12-20): '82 for lead and 79 for gold'; 'between 2015 and 2018, collisions at the LHC created 86 billion gold nuclei'; 'around 29 trillionths of a gram'; gold atoms 'lasted around 1 microsecond before smashing into experimental apparatus or breaking into other particles'. https://www.scientificamerican.com/article/large-hadron-collider-physicists-turn-lead-into-gold-for-a-fraction-of-a/",
+  "Live Science (Ben Turner; opened 2026-12-20): 'some 86 billion gold nuclei were created during the accelerator's second run, between 2015 and 2018'; 'just 29 trillionths of a gram'; '99.999993% the speed of light'; 'collides with the beam pipe and fragments in a fraction of a second'. https://www.livescience.com/physics-mathematics/particle-physics/worlds-largest-atom-smasher-turned-lead-into-gold-and-then-destroyed-it-in-an-instant"
+ ]
+}
