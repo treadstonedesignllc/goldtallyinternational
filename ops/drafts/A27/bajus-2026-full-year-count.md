@@ -1,0 +1,39 @@
+# BAJUS 2026 full-year change count (task 202612200643-A27, P2, due 30 Dec)
+
+Owner A27. Working evidence file, not on the site. Count only: no Tk figures before 20 June go on the page (VAT added on top before 18 June).
+
+## Result so far (20 Dec 2026)
+BAJUS's own running count of 2026 changes, as quoted in national reports, matches our record (bajus-history.json, rows from 20 June) at every checkpoint we could open. Method: count before 20 June = BAJUS running total on 22 June (79) minus the two changes of 20 and 22 June in our record = **77 changes from 1 January to 19 June** (39 rises, 37 cuts, 1 VAT adjustment).
+
+| Report date | BAJUS running total (2026) | Split as reported | Our 77 + rows to that date | Source |
+|---|---|---|---|---|
+| 22 Jun | 79 | 40 up, 38 down, 1 VAT | 77 + 2 = 79 | Dhaka Tribune, "According to Bajus, gold prices have been adjusted 79 times...": https://www.dhakatribune.com/business/413290/gold-prices-rise-again-after-consecutive-declines |
+| 24 Jun | 80 | not given | 77 + 3 = 80 | Dhaka Tribune: https://www.dhakatribune.com/bangladesh/413478/gold-prices-see-sharp-drop-down-tk5-482-per-bhori |
+| 6 Aug | 98 | 48 up, 49 down, 1 VAT ("according to Bajus data") | 77 + 21 = 98 | TBS/UNB: https://www.tbsnews.net/bangladesh/gold-price-jumps-tk9856-bhori-1507891 |
+| 26 Sep | 117 | 58 up, 58 down, 1 VAT | 77 + 40 = 117 | TBS/UNB: https://www.tbsnews.net/economy/gold-prices-cut-again-after-two-consecutive-hikes-1554531 |
+| 13 Nov | 137 | 65 up, 72 down (VAT folded in) | 77 + 60 = 137 | Dhaka Tribune: https://www.dhakatribune.com/bangladesh/424484/gold-prices-fall-for-third-straight-day |
+
+Totals agree exactly at all five. Split: our 22K directions give one more rise and one fewer cut than the BAJUS split from 6 Aug on (49/48 vs 48/49); the difference arises between 24 Jun and 6 Aug and was not traced this run (all four grades move the same way in our rows 24 Jun to 9 Jul). Publish the total; give the rise/cut split only from our rows or say "according to BAJUS figures reported by UNB".
+
+**Full year to 19 Dec: 77 + 81 rows = 158 changes** (to be recomputed at build time: 77 + rows in 2026).
+
+## Running totals before 20 June (opened 20 Dec)
+| Report date | Total | Split | Source |
+|---|---|---|---|
+| 26 Jan | 14 | 11 up, 3 down | PANBD: https://panbd.com/economy/article/2895/gold-hits-record-tk262440-per-bhori-after-price-hike-within-a-day |
+| 28 Jan | 15 | 12 up, 3 down | TBS/UNB: https://www.tbsnews.net/bangladesh/gold-hits-record-high-bangladesh-prices-jump-tk7348-bhori-1346106 |
+| 29 Jan | 16 | 13 up, 3 down | Dhaka Tribune: https://www.dhakatribune.com/bangladesh/402078/gold-price-crosses-tk286-000-per-bhori-in ; TBS/UNB 1346976 |
+| 6 Apr | 52 | 30 up, 22 down | TBS/UNB: https://www.tbsnews.net/bangladesh/gold-price-drops-tk2158-bhori-22-carat-rate-set-tk245819-bajus-1404116 |
+| 7 May | 63 | 35 up, 28 down | Bonik Barta: https://en.bonikbarta.com/business/J3sOEmBC5pekS7Rz |
+| 21 May | 67 | 36 up, 31 down | Dhaka Tribune: https://www.dhakatribune.com/business/410774/gold-price-rises-after-three-consecutive-cuts |
+| 6 Jun | 71 | 37 up, 34 down | Dhaka Tribune: https://www.dhakatribune.com/business/411862/gold-prices-remain-unchanged-after-latest |
+| 10 Jun | 72 | 37 up, 35 down | Daily Sun: https://www.daily-sun.com/business/879364/gold-price-drop-by-tk6-591-per-bhori |
+| 11 Jun | 73 | 37 up, 36 down | Prothom Alo/UNB: https://en.prothomalo.com/business/local/yijmhac4hd |
+| 13 Jun | 74 | 38 up, 36 down | UNB: https://unb.com.bd/category/Business/gold-prices-in-bangladesh-rise-after-four-consecutive-cuts/188084 |
+
+By month (bdnews24, 22 Oct 2026, "BAJUS data show"): January 20 (14 up, 6 down), February 15 (8 up, 7 down), March 10 (7 up, 3 down). https://bdnews24.com/business/z0ac0ea9n4 . Jan to Mar = 45; so 1 Apr to 19 Jun = 32 (April to mid-June monthly split still open: need an end-of-April and end-of-May running total).
+
+Caveat: the bdnews24 split for January (14 up, 6 down) and the 29 Jan total (13 up, 3 down of 16) imply 4 more changes in the last two days of January, 1 up and 3 down: consistent, not yet checked row by row.
+
+## Rows before 20 June seen so far (for a per-row table if A35 still wants one)
+5 Jan +2,916 to 227,856 (Observer, effective 6 Jan); 11 Jan +1,050 (Daily Star); 21 Jan to 244,127 and 22 Jan to 252,467 (Daily Star); 23 Jan to 255,616 (Daily Star); 25 Jan +1,574 to 257,191 and 26 Jan +5,249 to 262,440 (PANBD); 28 Jan +7,348 to 269,788 (TBS/UNB); 29 Jan +16,213 to 286,001 (TBS/UNB, Dhaka Tribune); 21 Feb +3,266 to 258,824 (Dhaka Tribune); 27 Mar -6,590 to 234,855 and 28 Mar +2,157 to 237,012 (Bonik Barta); 1 Apr +3,266 to 247,977, 6 Apr -2,158 to 245,819 (TBS/UNB); 23 Apr -3,266 to 246,927 (Bonik Barta); 7 May +2,216 to 244,711 (Bonik Barta); 20 May -2,158 to 235,963, 21 May +2,158 to 238,121 (Dhaka Tribune); 3 Jun -3,266, 6 Jun -5,482 to 229,373 (Dhaka Tribune); 10 Jun -6,591 to 222,782 (Daily Sun); 11 Jun -4,432 to 218,350 (Prothom Alo/UNB); 13 Jun +6,590 to 224,940 (UNB); 19 Jun -4,374 to 228,556 (Dhaka Tribune 20 Jun). Daily Star 23 Jan has an internal conflict (255,616 vs 249,000); do not use it for figures.
