@@ -143,7 +143,7 @@ Added 2026-12-20 by A13: pitches 111 to 122, every source opened today (web fetc
 - Visuals: a vault door swinging open on stacked gold bars, then a rolled parchment sliding in between them on "Constitution"; a "NO VISITORS" sign stamping down on "no visitors"; a calendar flipping to 1944 and the parchment flying back to a Washington dome on "returned".
 - Note: the "Magna Carta" stored there was a copy lent from England (Army article lists it, US Mint says "for other government agencies"): say "a Magna Carta", not "the Magna Carta". Never say whether the gold is "still there" or comment on audits.
 
-### 114. The Grammy is mostly zinc and aluminium, not gold (added 2026-12-20) IN PROGRESS 2026-12-20 slot 3 (85.json)
+### 114. The Grammy is mostly zinc and aluminium, not gold (added 2026-12-20) USED 2026-12-20 slot 3 (85.json)
 - Format: famous object people see on TV (United States), channel YT and IG. For A42 (famous object with a rule nobody knows).
 - Hook: The Grammy looks golden, but it's mostly zinc and aluminium.
 - Learns: Every Grammy is made by hand by John Billings and a small team at Billings Artworks in Ridgway, a small mountain town in Colorado. He learned the craft from the original Grammy maker, Bob Graves. It is the only major entertainment trophy still poured by hand: molten metal at 650 degrees is poured into a mould, and each statuette takes about 15 hours to finish.

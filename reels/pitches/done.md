@@ -79,4 +79,4 @@
 - Scientists turned lead into gold, for a split second (82.json, delivered 2026-12-20 slot 1)
 - Fort Knox once guarded the Constitution, not just gold (83.json, delivered 2026-12-20 slot 2)
 - You or your phone: who has more gold? (84.json, delivered 2026-12-20 slot 8)
-- IN PROGRESS 2026-12-20 slot 3: The Grammy is mostly zinc and aluminium, not gold (85.json)
+- The Grammy looks like gold. It's mostly zinc (85.json, delivered 2026-12-20 slot 3)
