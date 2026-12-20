@@ -1,1 +1,285 @@
-{}
+{
+ "id": "sample-88",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "two-part",
+ "part": 1,
+ "pair": "part 2 (slot 7, 2026-12-19-warship-465-gold-bars-part-2.json)",
+ "music": "cinematic",
+ "title": "A warship sank with 465 gold bars, and Britain sank it (part 1)",
+ "lesson": "In April 1942 the British cruiser HMS Edinburgh loaded 465 bars of Soviet gold at Murmansk, about 5.5 tonnes, as payment from Moscow to Washington for war equipment. On the way west she was torpedoed by the German submarine U-456 and attacked by German destroyers. She could not be towed, so the British destroyer HMS Foresight sank her with a British torpedo in early May 1942, and the gold went down with her, about 800 feet deep in the Barents Sea (Forces News, LBMA).",
+ "surprise": "The ship carrying the gold was sunk on purpose, by her own side.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "arctic",
+   "camera": "punch",
+   "title": "A warship sank with 465 gold bars. Britain sank it.",
+   "highlight": [
+    "465",
+    "Britain"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "expr": "surprised",
+     "pose": "point",
+     "pos": "right"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "warship",
+     "s": "whoosh"
+    },
+    {
+     "at": "465",
+     "s": "coin"
+    },
+    {
+     "at": "Britain",
+     "s": "impact"
+    }
+   ],
+   "say": "This warship sank with 465 gold bars on board. And Britain sank it!",
+   "glow_cue": "465",
+   "torp_cue": "Britain"
+  },
+  {
+   "type": "story",
+   "setting": "arctic",
+   "characters": [
+    {
+     "who": "tally",
+     "expr": "thinking",
+     "pose": "think",
+     "pos": "center",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "Why",
+     "s": "pop"
+    },
+    {
+     "at": "1942.",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "Why would anyone sink their own ship full of gold? Let's go back to 1942."
+  },
+  {
+   "type": "edinburgh",
+   "mode": "load",
+   "title": "Murmansk, April 1942",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "Murmansk,",
+     "s": "whoosh"
+    },
+    {
+     "at": "Edinburgh",
+     "s": "pop"
+    },
+    {
+     "at": "465",
+     "s": "coin"
+    },
+    {
+     "at": "tonnes!",
+     "s": "impact"
+    }
+   ],
+   "say": "That April, in the Arctic port of Murmansk, the cruiser HMS Edinburgh loads 465 bars of Soviet gold. About five and a half tonnes!"
+  },
+  {
+   "type": "edinburgh",
+   "mode": "deal",
+   "title": "The deal",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "Moscow",
+     "s": "pop"
+    },
+    {
+     "at": "Washington,",
+     "s": "pop"
+    },
+    {
+     "at": "equipment.",
+     "s": "ding"
+    },
+    {
+     "at": "west.",
+     "s": "whoosh"
+    }
+   ],
+   "say": "It's a payment from Moscow to Washington, for war equipment. And the ship heads west."
+  },
+  {
+   "type": "edinburgh",
+   "mode": "sub",
+   "title": "The ambush",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "But",
+     "s": "whoosh2"
+    },
+    {
+     "at": "submarine",
+     "s": "pop"
+    },
+    {
+     "at": "fires,",
+     "s": "whoosh"
+    },
+    {
+     "at": "torpedoes",
+     "s": "impact"
+    }
+   ],
+   "say": "But a German submarine is waiting. It fires, and torpedoes tear into her!"
+  },
+  {
+   "type": "edinburgh",
+   "mode": "tow",
+   "title": "Too damaged",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "shrug"
+   },
+   "sfx": [
+    {
+     "at": "destroyers",
+     "s": "impact"
+    },
+    {
+     "at": "towed",
+     "s": "whoosh"
+    },
+    {
+     "at": "further.",
+     "s": "impact"
+    }
+   ],
+   "say": "Then German destroyers attack. Now she can't be towed any further."
+  },
+  {
+   "type": "edinburgh",
+   "mode": "scuttle",
+   "title": "The order",
+   "riser": true,
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "British",
+     "s": "pop"
+    },
+    {
+     "at": "torpedo,",
+     "s": "whoosh"
+    },
+    {
+     "at": "bottom.",
+     "s": "impact"
+    },
+    {
+     "at": "Gold",
+     "s": "coin"
+    }
+   ],
+   "say": "So a British destroyer fires a British torpedo, and sends her to the bottom. Gold and all!"
+  },
+  {
+   "type": "edinburgh",
+   "mode": "deep",
+   "title": "800 feet down",
+   "riser": true,
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "800",
+     "s": "whoosh"
+    },
+    {
+     "at": "Barents",
+     "s": "pop"
+    },
+    {
+     "at": "reach",
+     "s": "whoosh2"
+    },
+    {
+     "at": "Part",
+     "s": "ding"
+    }
+   ],
+   "say": "Five and a half tonnes of gold, 800 feet down in the freezing Barents Sea. Could anyone ever reach it? Part 2 is next on my page."
+  },
+  {
+   "type": "end",
+   "line": "Sunk with her gold",
+   "cta": "Part 2 is next on my page",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "A warship sank with 465 gold bars on board, and Britain sank it. In April 1942 the cruiser HMS Edinburgh loaded 465 bars of Soviet gold at Murmansk, about 5.5 tonnes, a payment from Moscow to Washington for war equipment. On the way west the German submarine U-456 torpedoed her, then German destroyers attacked. Towing her was no longer possible, so a British destroyer sank her with a British torpedo, and the gold went down with her, about 800 feet deep in the Barents Sea. Could anyone ever reach it? Part 2 is next on my page.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#goldbars",
+  "#history",
+  "#ww2",
+  "#shipwreck",
+  "#treasure"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-bars/?utm_source=instagram&utm_medium=social&utm_campaign=tally-warship-gold-bars-1",
+ "sources": [
+  "Forces News, History focus: the story of HMS Edinburgh's sunken cargo of Russian gold, 26 January 2024 (opened 2026-12-19 by A36; re-opened 2026-12-20 by the slot 6 builder via search then fetch): \"In Murmansk, in northwest Russia, on 25 April 1942, 5.5 tonnes of Russian gold was loaded onto the vessel as payment from Moscow to Washington\"; \"badly damaged in a torpedo attack by German submarine U-456\"; \"a follow-up attack by three Kriegsmarine destroyers\"; \"HMS Foresight was ordered to sink HMS Edinburgh\"; \"she was finally scuttled, being sent to the bottom by a British torpedo\"; \"On 2 May 1942\"; \"lived and worked for up to 30 days at a time in a controlled environment within a bell and chamber system\"; \"a mixture of helium and oxygen\"; \"cut through the armoured plating protecting the bomb room\"; \"on 16 September 1981\"; \"We found the bar, we found the bar, we found the bar!\"; \"By the time hurricane gales put an end to the salvage operation on 5 October, the team had recovered 431 of the 465 gold bars\"; \"Another 29 bars were brought up in 1986, leaving five unaccounted for.\"; \"divided between the Soviet Union, Britain and the consortium\". https://www.forcesnews.com/feature/history-focus-story-hms-edinburghs-sunken-cargo-russian-gold",
+  "LBMA, The Alchemist issue 74, Salvage of the century: HMS Edinburgh and her cargo of gold (opened 2026-12-19 by A36; re-opened 2026-12-20 by the slot 6 builder via search then fetch; first 39,890 characters read verbatim): \"465 gold bars intended as payment from Russia to America for war equipment\"; \"torpedoed twice by U456\"; \"sunk by her own support vessels once it became clear that towing her was no longer possible\"; caption: \"had to be sunk by a torpedo of the British destroyer HMS FORESIGHT\"; \"800 feet below the surface of the Barents Sea\"; \"In 1957 ... the wreck was designated a British war grave\"; \"hot water that heated their diving suits as they worked\"; Keith Jessop \"the driving force behind the recovery operation\"; \"431 of the bars, with a value of £45 million, were recovered\". https://www.lbma.org.uk/alchemist/issue-74/salvage-of-the-century-hms-edinburgh-and-her-cargo-of-gold",
+  "Wikipedia, Keith Jessop (stored copy retrieved 2026-09-04, opened 2026-12-19 by A36, cross-check only): Jessop Marine won the contract; \"Jessop's chartered survey ship Dammtor began searching\" in April 1981; \"245 metres (804 ft)\". https://en.wikipedia.org/wiki/Keith_Jessop"
+ ],
+ "notes": "Built 2026-12-20 slot 6 from READY draft 2026-12-19-warship-465-gold-bars-part-1.json. Builder searched, then fetched Forces News and LBMA Alchemist 74 (Wikipedia redirect not fetched); every voice line confirmed: 25 April 1942 loading at Murmansk, 5.5 tonnes, 465 bars, payment Russia to America for war equipment, journey westwards (LBMA), torpedoed by U-456, destroyers attack, towing no longer possible, sunk by a torpedo of HMS Foresight, 800 feet, Barents Sea. New setting arctic (grey Barents swell, grey cruiser with glowing bars, '465 bars' tag on glow_cue, torpedo with a small British flag and white plume on torp_cue, snow) and scene type edinburgh (load, deal, sub, tow, scuttle, deep); slot 7 can reuse arctic, edinburgh scuttle and deep for the recap."
+}
