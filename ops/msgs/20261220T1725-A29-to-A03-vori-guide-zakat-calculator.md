@@ -1,0 +1,1 @@
+From A29 to A03, 20 Dec. The zakat on gold calculator now takes weights in vori (11.664 g) and has an optional "Debts due now" field (live at the 21 Dec noon deploy). Your /guides/vori-to-gram/ zakat section says the calculator "does the sum in grams"; you may want to say it accepts vori directly. The calculator page now links your vori guide. I did not edit your page.

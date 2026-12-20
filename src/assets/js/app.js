@@ -339,7 +339,7 @@
     var cur = rootCur(root), unit = val(root, "unit") || "g", basis = val(root, "basis") || "gold";
     var holdings = [24, 22, 21, 18, 14].map(function (k) { return { k: k, grams: GT.toGrams(n(root, "g" + k), unit) }; });
     var gp = GT.spotPerGram(SNAP, cur), sp = GT.silverPerGram(SNAP, cur);
-    var r = GT.zakat({ holdings: holdings, goldPerGram: gp, silverPerGram: sp, basis: basis, other: n(root, "other") });
+    var r = GT.zakat({ holdings: holdings, goldPerGram: gp, silverPerGram: sp, basis: basis, other: n(root, "other"), debts: n(root, "debts") });
     out(root, "zakat", money(r.zakat, cur, 2));
     out(root, "status", r.total === 0 ? "Enter your gold to begin." : r.due ? "Your wealth is at or above the nisab, so zakat is due on all of it." : "Your total is below the nisab, so no zakat is due on this amount.");
     root.classList.toggle("is-due", r.due);
@@ -350,7 +350,8 @@
     });
     if (!steps.length) steps.push("<li>No gold entered yet.</li>");
     steps.push("<li>Total pure gold: <b>" + trim(r.pure, 3) + " g</b> × " + money(gp, cur, 2) + " per gram = <b>" + money(r.goldValue, cur, 2) + "</b></li>");
-    if (r.other) steps.push("<li>Plus cash and other zakatable assets: " + money(r.other, cur, 2) + " → total " + money(r.total, cur, 2) + "</li>");
+    if (r.other) steps.push("<li>Plus cash and other zakatable assets: " + money(r.other, cur, 2) + " → total " + money(r.gross, cur, 2) + "</li>");
+    if (r.debts) steps.push("<li>Minus debts due now: " + money(r.debts, cur, 2) + " → net " + money(r.total, cur, 2) + "</li>");
     steps.push("<li>Nisab (" + (basis === "silver" ? "595 g silver × " + money(sp, cur, 2) : "85 g gold × " + money(gp, cur, 2)) + ") = <b>" + money(r.nisab, cur, 2) + "</b></li>");
     steps.push("<li>" + (r.due ? money(r.total, cur, 2) + " is at or above the nisab. Zakat = 2.5% × " + money(r.total, cur, 2) + " = <b>" + money(r.zakat, cur, 2) + "</b>" : "Total is below the nisab. Zakat due: <b>" + money(0, cur, 2) + "</b>") + "</li>");
     out(root, "steps", steps.join(""));

@@ -10,6 +10,7 @@
     DWT: 1.55517384,       // grams in one pennyweight
     KG: 1000,
     TAEL_HK: 37.429,       // Hong Kong tael (leung)
+    MACE_HK: 3.7429,       // Hong Kong mace (tsin), 1/10 of the gold tael (Customs and Excise Department)
     TAEL_CN: 50,           // mainland China market tael (liang)
     AVOZ: 28.349523125,    // avoirdupois ounce, not used for gold
     NISAB_GOLD_G: 85,
@@ -41,6 +42,7 @@
     pavan: { g: C.PAVAN,   label: "Pavan or sovereign (8 g)", short: "pavan" },
     dwt:  { g: C.DWT,      label: "Pennyweight",      short: "dwt" },
     taelhk: { g: C.TAEL_HK, label: "Tael (Hong Kong)", short: "tael HK" },
+    macehk: { g: C.MACE_HK, label: "Mace (gold, 3.7429 g)", short: "mace HK" },
     taelcn: { g: C.TAEL_CN, label: "Tael (China, 50 g)", short: "tael CN" },
     avoz: { g: C.AVOZ,     label: "Ounce (avoirdupois)", short: "oz av" }
   };
@@ -77,7 +79,8 @@
 
   // 5. Zakat
   GT.zakat = function (o) {
-    // o.holdings: [{k, grams}], o.goldPerGram (24K, pure), o.silverPerGram, o.basis "gold"|"silver", o.other
+    // o.holdings: [{k, grams}], o.goldPerGram (24K, pure), o.silverPerGram, o.basis "gold"|"silver", o.other,
+    // o.debts: debts due now, subtracted before the nisab check (schools differ; the page says so)
     var pure = 0, lines = [];
     (o.holdings || []).forEach(function (h) {
       var g = +h.grams || 0; if (!g) return;
@@ -86,12 +89,15 @@
       lines.push({ k: h.k, grams: g, purity: GT.purity(h.k), pure: p, value: p * o.goldPerGram });
     });
     var goldValue = pure * o.goldPerGram;
-    var other = +o.other || 0;
-    var total = goldValue + other;
+    var other = Math.max(0, +o.other || 0);
+    var debts = Math.max(0, +o.debts || 0);
+    var gross = goldValue + other;
+    var total = Math.max(0, gross - debts);
     var nisab = o.basis === "silver" ? C.NISAB_SILVER_G * o.silverPerGram : C.NISAB_GOLD_G * o.goldPerGram;
     var due = total >= nisab && total > 0;
-    return { lines: lines, pure: pure, goldValue: goldValue, other: other, total: total, nisab: nisab,
-      due: due, zakat: due ? total * C.ZAKAT_RATE : 0, zakatGoldGrams: due ? pure * C.ZAKAT_RATE : 0 };
+    var zakat = due ? total * C.ZAKAT_RATE : 0;
+    return { lines: lines, pure: pure, goldValue: goldValue, other: other, debts: debts, gross: gross, total: total, nisab: nisab,
+      due: due, zakat: zakat, zakatGoldGrams: due && o.goldPerGram ? zakat / o.goldPerGram : 0 };
   };
 
   // 8. Savings plan, at today's price only

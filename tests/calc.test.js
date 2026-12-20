@@ -23,6 +23,13 @@ eq('zakat pure grams',z.pure,91.67);eq('zakat nisab gold',z.nisab,9743.85);eq('z
 const zs=GT.zakat({holdings:[{k:22,grams:50}],goldPerGram:g,silverPerGram:GT.silverPerGram(snap,'USD'),basis:'gold'});
 console.log((zs.due?'FAIL':'PASS')+' 50g 22K below gold nisab');
 eq('silver nisab',GT.zakat({holdings:[],goldPerGram:g,silverPerGram:GT.silverPerGram(snap,'USD'),basis:'silver'}).nisab,788.14);
+eq('1 vori in g',GT.toGrams(1,'vori'),11.66);eq('10 vori in g (x100)',GT.toGrams(10,'vori')*100,11664);
+eq('1 HK tael in mace',GT.fromGrams(GT.toGrams(1,'taelhk'),'macehk'),10);eq('1 mace in g (x100)',GT.toGrams(1,'macehk')*100,374.29);
+const zd=GT.zakat({holdings:[{k:22,grams:100}],goldPerGram:g,silverPerGram:GT.silverPerGram(snap,'USD'),basis:'gold',other:1000,debts:500});
+eq('zakat with debts net',zd.total,11008.45);eq('zakat with debts due',zd.zakat,275.21);eq('zakat in pure gold grams',zd.zakatGoldGrams,2.4);
+const zd2=GT.zakat({holdings:[{k:22,grams:100}],goldPerGram:g,silverPerGram:GT.silverPerGram(snap,'USD'),basis:'gold',debts:2000});
+console.log((zd2.due?'FAIL':'PASS')+' debts take 100g 22K below gold nisab');if(zd2.due)fail++;
+eq('debts larger than wealth floor at 0',GT.zakat({holdings:[{k:22,grams:10}],goldPerGram:g,silverPerGram:1,basis:'gold',debts:1e9}).total,0);
 const s=GT.savingsPlan({target:100,unit:'g',karat:24,owned:0,months:20,spotPerGram:g});
 eq('savings monthly 100g/20m',s.monthly,573.17);
 const c=GT.compare({grams:10,karat:22,aedSpotG:GT.spotPerGram(snap,'AED'),homeSpotG:GT.spotPerGram(snap,'INR'),aedToHome:snap.fx.INR/snap.fx.AED,dMaking:0,dVatOn:false,homeMode:'est'});

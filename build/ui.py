@@ -19,7 +19,7 @@ def cur_select(id_, name="cur"):
 
 
 def unit_select(name, units, default, label="Unit"):
-    names = {"g": "grams", "tola": "tola", "ozt": "troy oz", "dwt": "pennyweight", "kg": "kilograms"}
+    names = {"g": "grams", "tola": "tola", "vori": "vori (bhori)", "ozt": "troy oz", "dwt": "pennyweight", "kg": "kilograms"}
     o = "".join(f'<option value="{u}"{" selected" if u == default else ""}>{names[u]}</option>' for u in units)
     return f'<select name="{name}" aria-label="{label}">{o}</select>'
 
@@ -56,7 +56,7 @@ def value_tool(pfx="v", heading=True, k=14):
 
 def convert_tool():
     rows = [("g", "Grams"), ("ozt", "Troy ounces"), ("tola", "Tola (11.6638 g)"), ("vori", "Vori or bhori (11.664 g)"), ("pavan", "Pavan, sovereign or pawn (8 g)"), ("dwt", "Pennyweight"), ("kg", "Kilograms"),
-            ("taelhk", "Tael, Hong Kong (37.429 g)"), ("taelcn", "Tael, mainland China (50 g)"), ("avoz", "Ounce, avoirdupois (not used for gold)")]
+            ("taelhk", "Tael, Hong Kong (37.429 g)"), ("macehk", "Mace, Hong Kong gold (3.7429 g)"), ("taelcn", "Tael, mainland China (50 g)"), ("avoz", "Ounce, avoirdupois (not used for gold)")]
     opts = "".join(f'<option value="{u}"{" selected" if u == "tola" else ""}>{t}</option>' for u, t in rows)
     trs = "".join(f'<tr data-unitrow="{u}"><th scope="row">{t}</th><td data-o="u-{u}"></td></tr>' for u, t in rows)
     return f'''<form class="tool" data-tool="convert" novalidate aria-label="Gold unit converter">
@@ -107,10 +107,11 @@ def zakat_tool():
     rows = "".join(f'<div class="field"><label for="z-{k}">{k}K gold</label><input id="z-{k}" name="g{k}" type="number" inputmode="decimal" min="0" step="any" value="{100 if k == 22 else ""}" placeholder="0"></div>' for k in (24, 22, 21, 18, 14))
     return f'''<form class="tool" data-tool="zakat" novalidate aria-label="Zakat on gold calculator">
 <div class="tool-in"><div class="fgrid">
-<div class="field"><label for="z-u">Weights entered in</label>{unit_select("unit", ["g", "tola"], "g", "Weight unit")}</div>
+<div class="field"><label for="z-u">Weights entered in</label>{unit_select("unit", ["g", "tola", "vori"], "g", "Weight unit")}</div>
 <div class="field"><label for="z-c">Currency</label>{cur_select("z-c")}</div>
 {rows}
 <div class="field full"><label for="z-x">Cash and other zakatable assets (optional)</label><input id="z-x" name="other" type="number" inputmode="decimal" min="0" step="any" placeholder="0"><small>Savings, cash and business stock, if you assess them together with your gold.</small></div>
+<div class="field full"><label for="z-d">Debts due now (optional)</label><input id="z-d" name="debts" type="number" inputmode="decimal" min="0" step="any" placeholder="0"><small>Subtracted before the nisab check. Schools differ on deducting debts, so please confirm with a scholar you trust.</small></div>
 <div class="field full"><span class="lbl">Nisab threshold</span>{seg("basis", [("gold", "Gold, 85 g"), ("silver", "Silver, 595 g")], "gold", "Nisab basis")}<small>Many scholars use the silver nisab when gold is combined with cash and other assets. Follow the view of the scholar you trust.</small></div>
 </div></div>
 <div class="tool-out" aria-live="polite">

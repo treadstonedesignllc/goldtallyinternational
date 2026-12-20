@@ -291,12 +291,12 @@ tool_page("/tools/jewellery-price-calculator/", "Jewellery Price Calculator", "G
            G("gold-making-charges-explained", "How to calculate gold making charges", "Percentage, per gram and wastage quotes."), G("is-gold-cheaper-in-dubai", "Is gold cheaper in Dubai?", "Where the saving comes from.")], extra=jewel_extra())
 
 tool_page("/tools/zakat-on-gold-calculator/", "Zakat on Gold", "Zakat on Gold Calculator: Nisab Today and the 2.5% Due",
-          "Zakat on gold calculator: enter grams or tola by karat and get the 2.5% due, with today's gold nisab (85 g and 87.48 g) in 20 currencies.",
-          "Zakat on gold calculator: nisab today and the 2.5% due", "Zakat on gold is 2.5% of the value of your zakatable gold, once it and your other zakatable wealth reach the nisab of 85 g of pure gold (87.48 g for some bodies). Enter your gold by karat in grams or tola: the calculator finds the pure gold, compares it with the nisab and shows the amount due, step by step.",
+          "Zakat on gold calculator: enter grams, tola or vori by karat and get the 2.5% due, with today's gold nisab (85 g and 87.48 g) in 20 currencies.",
+          "Zakat on gold calculator: nisab today and the 2.5% due", "Zakat on gold is 2.5% of the value of your zakatable gold, once it and your other zakatable wealth reach the nisab of 85 g of pure gold (87.48 g for some bodies). Enter your gold by karat in grams, tola or vori: the calculator finds the pure gold, compares it with the nisab and shows the amount due, step by step.",
           art.art_zakat(), ui.zakat_tool(),
           '''<h2>How it works</h2>
 <ol class="steps-list"><li>Each weight is multiplied by its purity to find the pure gold.</li><li>Pure gold is valued at today's price per gram of 24K gold.</li>
-<li>Cash and other assets you enter are added.</li><li>The total is compared with the nisab: 85 g of gold or 595 g of silver at today's price.</li>
+<li>Cash and other assets you enter are added, and debts due now, if you enter them, are subtracted.</li><li>The total is compared with the nisab: 85 g of gold or 595 g of silver at today's price.</li>
 <li>If the total is at or above the nisab, zakat is 2.5% of the whole total.</li></ol>
 <p>Zakat is due on wealth held at or above the nisab for a full lunar year. Scholars differ on jewellery worn regularly and on which nisab to use. Our guide <a href="/guides/zakat-on-gold-explained/">zakat on gold explained</a> sets out the main views, and <a href="/guides/how-to-pay-zakat-on-gold-step-by-step/">how to pay zakat on gold, step by step</a> covers the zakat date and record keeping. For silver you own, see <a href="/guides/zakat-on-silver/">zakat on silver</a>, and for a jeweller's stock held for sale, <a href="/guides/how-to-pay-zakat-on-gold-business-stock/">zakat on jewellery shop stock</a>.</p>
 <p class="callout">This calculator does the arithmetic. It is not a religious ruling. Please confirm what applies to you with a trusted scholar.</p>''',
@@ -305,9 +305,11 @@ tool_page("/tools/zakat-on-gold-calculator/", "Zakat on Gold", "Zakat on Gold Ca
            ("What is the nisab for silver?", "595 grams of pure silver. Because silver costs far less than gold, the silver nisab is a lower amount of money."),
            ("How much zakat is due on 10 tola of 22K gold?", "10 tola is 116.64 g. At 22K (91.67%) that is 106.92 g of pure gold, above the 85 g nisab, so zakat is 2.5% of it: the value of 2.67 g of pure gold at the price on your zakat date."),
            ("Is zakat paid on the whole amount or only the part above the nisab?", "On the whole zakatable amount, once it reaches the nisab."),
+           ("Can I subtract debts before working out zakat?", "Schools of thought differ on whether debts are deducted and on which debts count. If the scholar you follow allows it, enter the debts due now in the optional field: the calculator subtracts them before comparing the total with the nisab, and the working shows the step."),
+           ("Can I enter my gold in vori (bhori)?", "Yes. Choose vori in \"Weights entered in\". The calculator uses 11.664 g per vori, the figure the Bangladesh Jewellers Association (BAJUS) uses in its price lists, so 1 vori of 22K gold holds 10.69 g of pure gold."),
            ("Does Gold Tally International decide whether my jewellery is zakatable?", "No. Schools of thought differ. Enter the gold that is zakatable according to the guidance you follow.")],
           [G("zakat-on-gold-explained", "Zakat on gold explained", "Nisab, hawl, jewellery and a worked example."), G("tola-to-grams", "Tola to grams", "For weights recorded in tola."),
-           G("gold-hallmarks-explained", "Gold hallmarks explained", "Find the karat of each piece.")], extra=nisab_today())
+           G("vori-to-gram", "Vori to gram", "Vori, ana and rati for Bangladeshi gold."), G("gold-hallmarks-explained", "Gold hallmarks explained", "Find the karat of each piece.")], extra=nisab_today())
 
 KARAT_SHOWN = ((24, "999", "99.9%"), (22, "916", "91.67%"), (21, "875", "87.5%"), (18, "750", "75%"), (14, "585", "58.5%"), (10, "417", "41.7%"), (9, "375", "37.5%"))
 
