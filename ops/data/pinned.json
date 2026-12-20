@@ -408,5 +408,60 @@
     "integration": "cmxkd9hku15xwmx075b5s5dow"
    }
   ]
+ },
+ "https://www.goldtallyinternational.com/guides/zakat-deduction-from-bank-accounts-in-pakistan/|a": {
+  "when_dhaka": "2026-12-21 07:30",
+  "board": "zakat-on-gold",
+  "title": "Zakat Nisab in Pakistan: Bank Deduction Limit and 2.5%",
+  "postiz": [
+   {
+    "postId": "cmxw3bolt066boa07jwe3x4ux",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-saudi-arabia/|c": {
+  "when_dhaka": "2026-12-21 11:30",
+  "board": "gold-buying-guide",
+  "title": "Buying Gold in Saudi Arabia: 15% VAT, 21K Jewellery, Marks",
+  "postiz": [
+   {
+    "postId": "cmxw3bqv708t5o4072aarkpza",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/how-to-insure-gold/|c": {
+  "when_dhaka": "2026-12-21 15:30",
+  "board": "gold-coins-and-bars",
+  "title": "Gold Insurance: How to Insure Gold Jewellery and Bullion",
+  "postiz": [
+   {
+    "postId": "cmxw3bt1e08t6o407bs2kyo5n",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/how-to-clean-gold-jewellery/|b": {
+  "when_dhaka": "2026-12-21 19:30",
+  "board": "gold-jewellery-guide",
+  "title": "How to Clean Gold Jewellery at Home: 6 Safe Steps",
+  "postiz": [
+   {
+    "postId": "cmxw3bv9w08t8o407p68pstkf",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/gold-price/sgd/|a": {
+  "when_dhaka": "2026-12-21 23:30",
+  "board": "gold-price-today",
+  "title": "Gold price in Singapore today, 916 and 999 per gram",
+  "postiz": [
+   {
+    "postId": "cmxw3bxic08tao4079iovdxhz",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
  }
 }
