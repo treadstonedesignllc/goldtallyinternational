@@ -247,7 +247,7 @@ CUR_PAGES += [
       ("How many grams is a tola in Nepal?", "One tola is 11.664 grams. Ten grams is about 0.857 tola."),
       ("Why is gold more expensive in Nepal than the world price?", "Banks pay customs duty on imported gold (20% as reported in November 2026), and buyers also bear bank charges and dealer margins. These sit on top of the converted international price."),
       ("What was the highest gold price in Nepal?", "The Kathmandu Post reported a record of Rs 339,300 per tola on 29 January 2026.")]),
-    ("nzd", "NZD", "New Zealand dollars", "Gold Price Today in New Zealand: 9ct, 18ct per Gram in NZD", "Gold price today in New Zealand: 24K, 18ct and 9ct per gram in NZ dollars",
+    ("nzd", "NZD", "New Zealand dollars", "Gold Price Today NZ: 24K, 18ct, 9ct Per Gram and Ounce (NZD)", "Gold price today in New Zealand: 24K, 18ct and 9ct per gram in NZ dollars",
      "Gold per ounce, gram and kilo in New Zealand dollars, from 24K to 9K, with history.",
      ["<strong>New Zealand charges no GST on fine metal: gold of at least 99.5% fineness.</strong> Inland Revenue lists it as an exempt supply when a dealer sells it or anyone imports it; newly refined fine metal sold by a refiner to a dealer as an investment item is zero-rated (<a href='https://www.ird.govt.nz/en/gst/charging-gst/exempt-supplies' rel='noopener' target='_blank'>Inland Revenue, exempt supplies</a>). The Goods and Services Tax Act 1985 defines fine metal as gold \"in any form\" of that fineness, and sets GST at 15% (<a href='https://www.legislation.govt.nz/act/public/1985/141/en/latest/' rel='noopener' target='_blank'>GST Act 1985</a>, sections 2 and 8).",
       "Jewellery is not fine metal. 9ct (375), 14ct (585) and 18ct (750) gold is 37.5%, 58.5% and 75% pure, so it is taxed like other goods, and a GST registered jeweller's price includes 15% GST (<a href='https://taxpolicy.ird.govt.nz/publications/2015/2015-ip-gst-current-issues/chapter-4' rel='noopener' target='_blank'>Inland Revenue policy paper on alloy gold</a>). Read the carat from the stamp on the piece; <a href='/guides/gold-hallmarks-explained/'>gold stamps and hallmarks</a> explains each number.",
@@ -1341,6 +1341,12 @@ def seo_desc(slug, code, plural, h1):
         day = f'{REF["updated"].day} {REF["updated"].strftime("%b")}'
         return (f"{day}: gold spot {m(REF['oz'])} an ounce, 24K {m(ref_karat_g(24))} a gram, 18ct {m(ref_karat_g(18))}, 9ct {m(ref_karat_g(9))}. "
                 "Live in Australian dollars, with GST rules.")
+    if slug == "nzd" and ref_has("NZD"):
+        # Dated ounce and per gram by carat first in the snippet (A41, 20 Dec, queue row 70; latest.json 20 Dec 16:51Z: 131 impressions at 50.9, 0 clicks, "how much is gold worth" 6, "gold value" 6, "18k gold per gram" 3 at 44.7); refreshed at every build
+        m = lambda v: money_ref(v, "NZD")
+        day = f'{REF["updated"].day} {REF["updated"].strftime("%b")}'
+        return (f"{day}: gold {m(REF['oz'])} an ounce, 24K {m(ref_karat_g(24))} a gram, 18ct {m(ref_karat_g(18))}, 9ct {m(ref_karat_g(9))}. "
+                "Live in NZ dollars, with GST rules for bullion and jewellery.")
     if slug == "gbp" and ref_has("GBP"):
         # Dated ounce and per gram by carat first in the snippet (A41, 19 Dec, queue row 52; latest.json 04:37Z: 306 impressions at 62.8, generic "gold price", "gold prices today", "gold price for today", "1 gram of 24k gold price today", "current gold price"); refreshed at every build
         m = lambda v: money_ref(v, "GBP")
