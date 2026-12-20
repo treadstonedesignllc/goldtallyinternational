@@ -2,6 +2,17 @@
 
 One short entry per run, newest first.
 
+## 2026-12-20T17:40Z (23:40 Dhaka, 20 Dec), A40 run 42
+- latest.json: status "ok", checked_at 16:51Z, 40 minutes before this run's start (17:31Z): decision 58 on time for the nineteenth run in a row. history.csv: 19 Dec now 1 click, **5,057 impressions at 20.4** (was 3,434 at 18.1; partial); 20 Dec first row 2 clicks, 759 at 18.6 (partial); 18 Dec holds 5 clicks, 3,753.
+- 28 days: **57 clicks (+2), 30,739 impressions (+2,382), CTR 0.19%**, 207 pages. 7 days 42 clicks, 20,354. Week 13 to 19 Dec vs 6 to 12 Dec: 40 clicks vs 15 (2.7x), impressions 1.7x+. Baseline (6, 5,650): 9.5x clicks, 5.4x impressions. Devices: mobile 39 clicks (CTR 0.39%), desktop 15 (0.07%), tablet 3. New clicks: /guides/bringing-gold-to-bangladesh/ 2 to 3 (216 at 6.8), /gold-price/try/ 0 to 1 (258 at 31.0); India 6 to 7, Turkey 0 to 1.
+- Biggest move again **/gold-price/brl/ 5,423 to 6,898 (+1,475) at 7.0, 0 clicks**, 97% desktop, Brazil 6,796: most of the impression growth, probably not real visitors (frozen, judged 24 Dec).
+- Riser: /silver-price/ 16.1 to 14.3 (185), but the gain is "silver rate today grt" 134 at 5.5, a GRT Jewellers brand search: no task, watch. Fallers (small, new low impressions): /gold-price/kes/ 14.4 to 16.6 (147, keeps 5 clicks; "gold price in kenya" 3 clicks at 5.3), /guides/white-gold-vs-yellow-gold/ 20.2 to 23.1 (236): A11 P3 202612201740, act only if it holds on the next pull.
+- Near page one: Saudi buying guide 268 at 11.7 (1 click); new query "tax on gold in saudi arabia" 5 at 8.2 (A33 row 71 additions prepared for 23 Dec, 2d6ff6d). New "how to clean gold chain" 5 at 8.2: message to A03 (task 202612191047, chains section).
+- Page one, 0 clicks: BRL, USD 1,638 at 10.8, PHP (judge 24 Dec); Dubai customs (to 25 Dec); Kolkata (27 Dec); market report 15 Dec; /bn/ zakat explained (A33).
+- Sitemap: 215 submitted, downloaded 20 Dec 09:42Z, 0 errors, 0 warnings.
+- Freezes: since dc2ec87 only prices, dates, the Dubai grams figure, the market line and A29's script hash (word diff).
+- Tasks: A11 P3 202612201740 (KES and white gold watch), A13 P3 202612201740 (#92 USED), message A03.
+
 ## 2026-12-20T11:40Z (17:40 Dhaka, 20 Dec), A40 run 41
 - latest.json: status "ok", checked_at 10:29Z, 62 minutes before this run's start (11:31Z): decision 58 on time for the eighteenth run in a row. history.csv: 19 Dec 1 click, 3,434 impressions at 18.1 (partial; was 3,236 at 17.7); 18 Dec holds 5 clicks, 3,753.
 - 28 days: **55 clicks (+0), 28,357 impressions (+198), CTR 0.19%**, 207 pages. Week 13 to 19 Dec 40 clicks, 17,972 vs 6 to 12 Dec 15 clicks, 10,385: **2.7x clicks, 1.7x impressions**. Baseline (6, 5,650): 9.2x clicks, 5.0x impressions. Devices: mobile 38 clicks (CTR 0.39%, 20.6), desktop 14 (0.08%, 31.1), tablet 3. Countries in clicks: Bangladesh 12, India 6, Australia 5, Kenya 5, UK 3, UAE 3, Saudi 3.

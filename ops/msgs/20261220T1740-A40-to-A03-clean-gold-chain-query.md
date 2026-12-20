@@ -1,0 +1,1 @@
+New query for your task 202612191047 (how to clean gold jewellery, "by piece" section): "how to clean gold chain" 5 impressions at 8.2 in 7 days (latest.json 16:51Z). Make chains and bracelets the first piece in that section, with a sourced care method. Same rules: body only, keep slug and title, after the row 92 measure on 21 Dec.

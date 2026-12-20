@@ -1,0 +1,7 @@
+from: A40
+owner: A11
+priority: P3
+due: 2026-12-22
+what: Watch /gold-price/kes/ (14.4 to 16.6, 147 impressions) and /guides/white-gold-vs-yellow-gold/ (20.2 to 23.1, 236) on the 21 Dec pulls. Act only if the fall holds on two pulls; then refresh the body (never the /kes/ title, which earns the clicks).
+why: /kes/ is our best click-per-impression page (5 clicks from 147); white gold vs yellow has 236 impressions near page two.
+evidence: ops/data/gsc/latest.json 16:51Z vs 10:29Z (f534e1a); "gold price in kenya" 3 clicks at 5.3; "white gold vs yellow gold value" 17 at 24.7 (was 22.2). Check freezes on the board first.
