@@ -27,6 +27,17 @@ guide("how-to-clean-gold-jewellery", "How to Clean Gold Jewellery at Home: 6 Saf
 ], "Products to keep away from gold jewellery")}
 <p>Ammonia is a special case. GIA's 4Cs blog says a mild ammonia solution is safe for most diamond jewellery, and Jewelers Mutual adds a few drops to its method for solid gold. GIA's care guide also warns that ammonia can be too harsh for delicate gems and vintage pieces. If your piece has coloured stones or pearls, leave the ammonia out and use soap and water only.</p>
 
+<h2>How to clean a gold chain, ring or earrings</h2>
+<p><strong>A gold chain or bracelet cleans with the same warm soapy water, but lay it flat in the bowl, brush along the links a section at a time and pat it dry along its length.</strong> Jewelers Mutual notes that necklaces and bracelets tangle easily and can be scratched, so clean and dry chains one at a time rather than together. The table sets out what differs for each kind of piece.</p>
+{tbl(["Piece", "What to do", "Watch for", "Source"], [
+    ["Chain, necklace or bracelet", "Soak, then brush gently along the links and around the clasp; rinse in a bowl; pat dry with a lint free cloth or let it air dry", "Tangling and scratches; store each chain on its own", "Jewelers Mutual"],
+    ["Plain gold ring", "Soak and brush, focusing on crevices and engraving where dirt builds up", "Lotion and soap film that dulls the surface", "Jewelers Mutual"],
+    ["Ring with stones", "Brush around the setting and under the stone; rinse in a bowl, not over a drain", "Loose stones; no ultrasonic cleaner for a set diamond ring", "Jewelers Mutual; GIA"],
+    ["Earrings", "Soak and brush as above; dry fully before storing", "Hairspray, perfume and sunscreen: put earrings on after them", "Jewelers Mutual"],
+    ["Gold plated or rhodium plated piece", "Short soak, soft brush, dry at once", "Long soaking, ammonia, bleach and abrasives wear the plating", "Jewelers Mutual"],
+], "Cleaning gold jewellery by type of piece")}
+<p>To bring back the shine on a clean, plain gold chain, Jewelers Mutual suggests a polishing cloth. Treated gold polishing cloths are mildly abrasive, so rub in small circles with light pressure. Rinse and dry a plated piece straight after. For a chain with a worn clasp or a stretched link, a jeweller should repair it before you clean or wear it again.</p>
+
 <h2>Gold with gemstones and pearls</h2>
 <p>The gold itself is rarely the problem. The stones set in it are. GIA lists the stones that should not go in an ultrasonic cleaner, and its advice is a useful guide for home cleaning too:</p>
 {tbl(["Stone or material", "Safe home method", "Avoid"], [
@@ -39,7 +50,7 @@ guide("how-to-clean-gold-jewellery", "How to Clean Gold Jewellery at Home: 6 Saf
 <p>If you do not know whether a stone has been treated, clean it as if it had been. Ask the seller for the stone's details when you buy, and keep them with the receipt.</p>
 
 <h2>White gold and gold plated jewellery</h2>
-<p>Most white gold is plated with rhodium, and gold plated jewellery has only a thin layer of gold over another metal. The Sheffield Assay Office notes that plating applied after hallmarking in the UK must be no more than 2 micrometres thick, so treat both kinds gently: soapy water, a soft brush, a short soak and immediate drying. Jewelers Mutual warns that long soaking, bleach and harsh cleaning products can break down plating. When white gold starts to look yellow, it needs replating by a jeweller, not harder cleaning. Our guides to <a href="/guides/white-gold-vs-yellow-gold/">white gold vs yellow gold</a> and <a href="/guides/gold-plated-vs-gold-filled-vs-vermeil/">plated, filled and vermeil</a> explain the layers.</p>
+<p>Most white gold is plated with rhodium, and gold plated jewellery has only a thin layer of gold over another metal. The Sheffield Assay Office notes that plating applied after hallmarking in the UK must be no more than 2 micrometres thick, so treat both kinds gently: soapy water, a soft brush, a short soak and immediate drying. Jewelers Mutual warns that long soaking, bleach and harsh cleaning products can break down plating, and its white gold care page lists ammonia with bleach and chlorine as chemicals that can damage rhodium plating, so leave ammonia out for white gold. When white gold starts to look yellow, it needs replating by a jeweller, not harder cleaning. Our guides to <a href="/guides/white-gold-vs-yellow-gold/">white gold vs yellow gold</a> and <a href="/guides/gold-plated-vs-gold-filled-vs-vermeil/">plated, filled and vermeil</a> explain the layers.</p>
 
 <h2>How often should you clean gold jewellery?</h2>
 {tbl(["Task", "How often", "Source"], [
@@ -56,17 +67,17 @@ guide("how-to-clean-gold-jewellery", "How to Clean Gold Jewellery at Home: 6 Saf
 <h2>Storing gold jewellery after cleaning</h2>
 <p>GIA advises keeping pieces in a lined box or individual pouches rather than loose in a drawer, where harder stones and metals scratch each other. Put rings and bracelets on after lotion and perfume have dried, and take them off before swimming, cleaning the house or using a hot tub. For valuable collections, see <a href="/guides/how-to-store-gold-safely/">how to store gold safely</a>, and record what you own in <a href="/my-gold/">My Gold Vault</a>.</p>''',
       faqs=[("What is the best way to clean gold jewellery at home?", "Warm water with a few drops of mild dish soap, a soft toothbrush, a rinse in a bowl of clean water and a soft, lint free cloth to dry. GIA recommends this method for gold and most gems."),
+            ("How do I clean a gold chain?", "Soak it in warm water with a few drops of mild dish soap, lay it flat and brush gently along the links and around the clasp, rinse it in a bowl and pat it dry along its length. A polishing cloth brings back the shine on plain gold. Jewelers Mutual notes that chains tangle and scratch easily, so clean and store each one separately."),
             ("How do I make dull gold jewellery shine again?", "Most dullness is skin oil, lotion and soap film. A short soak in warm soapy water, a gentle brush and drying with a soft, lint free cloth usually brings the shine back. If white gold looks yellow, the rhodium plating has worn and a jeweller needs to replate it; harder scrubbing will not help. GIA suggests a professional check and clean about every six months."),
-            ("Can I clean gold with toothpaste?", "No. GIA says abrasives such as toothpaste and some metal polishes can wear the metal and scratch gems."),
-            ("Can I clean gold with baking soda or vinegar?", "It is best avoided. Jewelers Mutual warns that baking soda, vinegar and hydrogen peroxide can damage gold plating, and GIA advises against abrasive cleaners."),
-            ("Is it safe to wear gold in a swimming pool?", "Take it off. GIA and Jewelers Mutual both warn that chlorine can damage or discolour gold alloys, especially in hot water."),
-            ("Can I use an ultrasonic cleaner on gold jewellery?", "Not for pearls, opals, emeralds, treated stones and other delicate gems: GIA warns the vibration can damage them or shake them loose. For plain gold, ask your jeweller first.")],
+            ("Can I clean gold jewellery with rubbing alcohol?", "It is not needed and is best avoided. Jewelers Mutual lists alcohol, with bleach, acetone, window cleaner, vinegar and lemon juice, among household products too harsh for gold jewellery. Mild dish soap in warm water removes the same skin oil and lotion."),
+            ("Can I clean gold with hydrogen peroxide, baking soda, vinegar or toothpaste?", "No. Jewelers Mutual warns that hydrogen peroxide, baking soda, vinegar and hot water can damage gold plating, and neither it nor GIA uses them for solid gold. GIA says abrasives such as toothpaste can wear the metal and scratch gems.")],
       tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/my-gold/", "My Gold Vault")],
       keyfigs=[("Water", "Warm, not hot"), ("Professional check", "every 6 months"), ("Avoid", "chlorine and abrasives")],
       howto=_steps,
-      date="2026-12-11", updated="2026-12-14",
+      date="2026-12-11", updated="2026-12-20",
       sources=[("GIA: Tips on caring for jewelry", "https://www.gia.edu/gia-news-research-tips-caring-jewelry"),
                ("GIA 4Cs: How to clean jewelry", "https://4cs.gia.edu/en-us/blog/holiday-buying-guide-clean-jewelry"),
                ("Jewelers Mutual: How to clean gold jewelry the right way", "https://www.jewelersmutual.com/the-jewelry-box/how-to-clean-gold-jewelry-the-right-way"),
+               ("Jewelers Mutual: How to clean white gold jewelry", "https://www.jewelersmutual.com/resources/individuals/gold/how-to-clean-white-gold-jewelry"),
                ("Jewelers Mutual: How to clean gold plated jewelry", "https://www.jewelersmutual.com/the-jewelry-box/how-to-clean-gold-plated-jewelry"),
                ("Sheffield Assay Office: Is your plating breaking the rules?", "https://www.assayoffice.co.uk/news/is-your-plating-breaking-the-rules")])
