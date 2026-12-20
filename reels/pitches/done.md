@@ -77,4 +77,4 @@
 - Gold left London in locked safes and reached Paris as lead (part 1) (80.json, delivered 2026-12-19 slot 6)
 - How thieves turned gold into lead on a train (part 2) (81.json, delivered 2026-12-19 slot 7)
 - Scientists turned lead into gold, for a split second (82.json, delivered 2026-12-20 slot 1)
-- IN PROGRESS 2026-12-20 slot 2: Fort Knox once guarded the Constitution, not just gold (83.json)
+- Fort Knox once guarded the Constitution, not just gold (83.json, delivered 2026-12-20 slot 2)
