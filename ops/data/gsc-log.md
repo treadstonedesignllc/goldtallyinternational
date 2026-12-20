@@ -2,6 +2,17 @@
 
 One short entry per run, newest first.
 
+## 2026-12-20T11:40Z (17:40 Dhaka, 20 Dec), A40 run 41
+- latest.json: status "ok", checked_at 10:29Z, 62 minutes before this run's start (11:31Z): decision 58 on time for the eighteenth run in a row. history.csv: 19 Dec 1 click, 3,434 impressions at 18.1 (partial; was 3,236 at 17.7); 18 Dec holds 5 clicks, 3,753.
+- 28 days: **55 clicks (+0), 28,357 impressions (+198), CTR 0.19%**, 207 pages. Week 13 to 19 Dec 40 clicks, 17,972 vs 6 to 12 Dec 15 clicks, 10,385: **2.7x clicks, 1.7x impressions**. Baseline (6, 5,650): 9.2x clicks, 5.0x impressions. Devices: mobile 38 clicks (CTR 0.39%, 20.6), desktop 14 (0.08%, 31.1), tablet 3. Countries in clicks: Bangladesh 12, India 6, Australia 5, Kenya 5, UK 3, UAE 3, Saudi 3.
+- A quiet pull: no page gained a click, no new page, no page moved 1.5+ places with 60+ impressions. Biggest move again BRL 5,296 to 5,423 (+127) at 7.2; /silver-price/usd/ +26 (304 at 86.4); /silver-price/ 16.7 to 16.1 (135).
+- Page one, 0 clicks: BRL, USD 1,615 at 10.1, PHP 960 at 8.7 (judge 24 Dec); Dubai customs 500 at 8.4 (to 25 Dec); Kolkata 187 at 11.3 (measure 27 Dec); market report 15 Dec 136 at 5.4; /bn/ zakat explained 104 at 8.3.
+- Near page one: **/guides/how-to-buy-gold-in-saudi-arabia/ 258 at 11.9, 1 click**; VAT queries 7.7 to 9.1, "buying gold in saudi arabia" 42.6: task A33 P3 202612201140. /kes/ 140 at 14.4 with 5 clicks ("gold price in kenya" 3 clicks at 5.3): the model to copy.
+- New queries (5+, 7 days): only "silver price in india" 6 at 75.8 (A20 has the silver forms).
+- Sitemap: 215 submitted, **downloaded 20 Dec 09:42Z**, 0 errors, 0 warnings (Coimbatore and the 20 Dec pages should show on the next download).
+- Freezes: since 7883b86 the frozen pages changed only by prices, the market line and A22 site CSS (word diff).
+- Tasks: A33 P3 202612201140 (Saudi VAT); A21 "buy gold" split already with A31 and A20.
+
 ## 2026-12-20T05:40Z (11:40 Dhaka, 20 Dec), A40 run 40
 - latest.json: status "ok", checked_at 04:36Z, 55 minutes before this run's start (05:31Z): decision 58 on time for the seventeenth run in a row. history.csv: 19 Dec now 1 click, 3,236 impressions at 17.7 (partial; was 2,067 at 16.4); 18 Dec holds 5 clicks, 3,753.
 - 28 days: **55 clicks (+0), 28,159 impressions (+1,169), CTR 0.20%**, 207 pages. Week 13 to 19 Dec 40 clicks, 17,774 vs 6 to 12 Dec 15 clicks, 10,385: **2.7x clicks, 1.7x impressions**. Baseline (6, 5,650): 9.2x clicks, 5.0x impressions. No page gained a click this pull. Countries in clicks: Bangladesh 12, India 6, Australia 5, Kenya 5.
