@@ -161,17 +161,27 @@ add("php", "PHP", "the Philippines", "Silver Price Today in the Philippines: Per
              ("How much is 925 silver worth per gram?", f"925 silver is 92.5% silver, so one gram holds 0.925 g of pure silver: {fmt(per_g('PHP', .925), 'PHP')} at the last reported price ({_d()}).")])
 
 # ---------- AED ----------
-add("aed", "AED", "the UAE", "Silver Rate Today in UAE: Per Gram and Kilo in AED",
-    "Silver rate today in the UAE (per gram and kilo, AED)",
-    "Silver rate today in UAE dirhams per gram, kilo and tola, for 999 and 925 silver, with VAT rules and the date and source of every figure.",
-    lambda: (f"<strong>Silver rate today in the UAE: at the last reported price ({_d()}), silver was {fmt(per_g('AED'), 'AED')} per gram, "
-             f"{fmt(per_g('AED') * 1000, 'AED', 0)} per kilo and {fmt(per_g('AED') * TOLA_G, 'AED')} per tola of pure silver.</strong> "
-             "The dirham is pegged at 3.6725 to the US dollar, so these figures follow the dollar spot price. The board below updates live."),
-    [f"<strong>VAT on silver.</strong> Under Article 36 of the UAE VAT Executive Regulation (Cabinet Decision No. 52 of 2017), the supply or import of investment precious metals is zero rated, and investment precious metals means gold, silver and platinum of 99% purity or more in a form tradeable in global bullion markets ({A('https://mof.gov.ae/wp-content/uploads/2026/10/Cabinet-Decision-No.-52-of-2017-of-the-Executive-Regulation-of-Federal-Decree-Law-No-8-of-2017-and-its-amendments_En.pdf', 'UAE Ministry of Finance, Executive Regulation with amendments to October 2026')}). Silver below 99% purity and silver jewellery do not meet that test and carry the standard 5% VAT. So a 999 silver bar is priced without VAT, and a 925 silver bracelet with it. Confirm the current rule with the Federal Tax Authority.",
-     "Many shops in Dubai also quote per tola (11.6638 g), the unit used for gold across South Asia and the Gulf; the board shows both."],
-    [("1 tola silver bar, 999", TOLA_G, .999), ("1 kilo silver bar, 999", 1000, .999), ("Silver bracelet, 30 g, 925", 30, .925)],
-    lambda: [("What is the silver rate per gram in Dubai today?", f"{fmt(per_g('AED'), 'AED')} per gram of pure silver and {fmt(per_g('AED', .925), 'AED')} per gram of 925 silver at the last reported price ({_d()}), the silver value before VAT and the shop's margin."),
-             ("What is the price of 1 kg silver in the UAE?", f"{fmt(per_g('AED', .999) * 1000, 'AED', 0)} for the silver in a 1 kilo 999 bar at the last reported price ({_d()}). Dealers sell bars above this; 99% pure bars are zero rated for VAT.")])
+# A32 20 Dec (task 202612190535): title, H1, lede and FAQs on the words Dubai searchers use (Dubai, UAE, per gram, per kg, 1 kg);
+# unsourced "shops quote per tola" line replaced by the sourced Dubai per kilo quoting and premium (Khaleej Times, 31 Jan 2026).
+_KT_SILVER = "https://www.khaleejtimes.com/uae/silver-shortage-dubai-buyers-pay-premium"
+add("aed", "AED", "Dubai and the UAE", "Silver Price in Dubai and UAE Today: Per Gram and 1 Kg",
+    "Silver price in Dubai and the UAE today (per gram and kg, AED)",
+    "Silver price in Dubai and the UAE today in dirhams per gram and per kg, for 999 and 925 silver, with VAT rules and the date and source of every figure.",
+    lambda: (f"<strong>Silver price in Dubai and the UAE today: at the last reported price ({_d()}), pure silver was {fmt(per_g('AED'), 'AED')} per gram "
+             f"and {fmt(per_g('AED') * 1000, 'AED', 0)} per kg (1 kilo); 925 silver held {fmt(per_g('AED', .925), 'AED')} of silver per gram.</strong> "
+             "These are spot values in dirhams, before VAT and the dealer's premium. The dirham is pegged at 3.6725 to the US dollar, so the figures follow the dollar spot price. The board below updates live."),
+    [f"<strong>How Dubai dealers quote silver.</strong> Bullion dealers in Dubai quote silver bars per kilogram against the market rate, and add a premium for the physical bar. When bars ran short in January 2026, Khaleej Times reported buyers in Dubai paying premiums of up to AED 2,000 per kg over the market rate, with a Gold Souk salesman putting it at up to AED 1,500 per kg ({A(_KT_SILVER, 'Khaleej Times, 31 Jan 2026')}). To see the premium in any quote, subtract the per kilo figure on the board from the dealer's price for a 1 kg bar.",
+     f"<strong>VAT on silver.</strong> Under Article 36 of the UAE VAT Executive Regulation (Cabinet Decision No. 52 of 2017), the supply or import of investment precious metals is zero rated, and investment precious metals means gold, silver and platinum of 99% purity or more in a form tradeable in global bullion markets ({A('https://mof.gov.ae/wp-content/uploads/2026/10/Cabinet-Decision-No.-52-of-2017-of-the-Executive-Regulation-of-Federal-Decree-Law-No-8-of-2017-and-its-amendments_En.pdf', 'UAE Ministry of Finance, Executive Regulation with amendments to October 2026')}). Silver below 99% purity and silver jewellery do not meet that test and carry the standard 5% VAT. So a 999 silver bar is priced without VAT, and a 925 silver bracelet with it. Confirm the current rule with the Federal Tax Authority.",
+     "The board also gives the tola (11.6638 g), the unit used for gold across South Asia, for visitors comparing with prices at home."],
+    [("1 tola silver bar, 999", TOLA_G, .999), ("100 g silver bar, 999", 100, .999), ("1 kilo silver bar, 999", 1000, .999), ("Silver bracelet, 30 g, 925", 30, .925)],
+    lambda: [("What is the silver price per gram in Dubai today?", f"{fmt(per_g('AED'), 'AED')} per gram of pure silver and {fmt(per_g('AED', .925), 'AED')} per gram of 925 silver at the last reported price ({_d()}), the silver value before VAT and the shop's margin."),
+             ("What is the price of 1 kg silver in Dubai?", f"{fmt(per_g('AED', .999) * 1000, 'AED', 0)} for the silver in a 1 kilo 999 bar at the last reported price ({_d()}). Dubai dealers quote bars per kg above this market rate; in January 2026 buyers paid premiums of up to AED 2,000 per kg when bars were short (Khaleej Times). 99% pure bars are zero rated for VAT."),
+             ("Is there VAT on silver in the UAE?", "Silver of 99% purity or more in a form traded on global bullion markets, such as a 999 bar, is zero rated under Article 36 of the UAE VAT Executive Regulation. Silver jewellery and silver below 99% carry 5% VAT.")])
+
+# Dated description for the UAE page (A32, 20 Dec): built each day from the reference price.
+PAGES_[-1]["ddesc"] = lambda: (
+    f"{SREF['updated'].strftime('%d %b').lstrip('0')}: silver {fmt(per_g('AED'), 'AED')} a gram, {fmt(per_g('AED') * 1000, 'AED', 0)} per kg, 925 {fmt(per_g('AED', .925), 'AED')} a gram. "
+    "Live silver price in Dubai and the UAE in dirhams, with VAT rules.")
 
 # ---------- GBP ----------
 add("gbp", "GBP", "the UK", "Silver Price UK Today: Per Gram, Ounce and Sterling (GBP)",
