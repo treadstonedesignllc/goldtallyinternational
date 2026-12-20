@@ -2,6 +2,14 @@ _sc_coins = [("Britannia, 1 oz", 31.104), ("Maple Leaf, 1 oz", 31.104), ("Kruger
              ("Sovereign", 7.322), ("Half sovereign", 3.661), ("1/10 oz bullion coin", 3.110)]
 _sc_rows = [[n, f"{w:.3f} g", money(melt(w, 24)), money(melt(w, 24) * 0.98), money(melt(w, 24) * 0.95)] for n, w in _sc_coins]
 
+_sc_channels = [
+    ["Bullion dealer", "The gold in widely known bullion coins", "Its published buy price for each coin, usually linked to the spot price", "Often the same day in a shop; by post, after the coins arrive and are checked", "ID for larger or cash sales; ask about postage, insurance and any handling fee"],
+    ["Mint buyback", "The metal in the coins on its accepted list", "A share of a published market price, set on the day the mint tests the coins", "Working days after the coins arrive and are tested", "An account with the mint; you usually pay for insured postage"],
+    ["Coin dealer or auction house", "Gold plus rarity, date, condition and certificates", "The dealer's offer, or the hammer price at auction", "Dealer: often at once; auction: after the sale date and the settlement period", "Auctions charge the seller a commission; ask for the rate and any photo or listing fees in writing"],
+    ["Jeweller or pawnbroker", "Often only the gold, sometimes priced as scrap", "The shop's own offer, often per gram of the karat it tests", "Usually at once, in cash or by transfer", "ID is usually required; a pawn loan is a loan, not a sale, and has its own charges"],
+    ["Private buyer through an online marketplace", "Whatever price you and the buyer agree", "You set the asking price; buyers compare it with dealer prices", "When the buyer pays; check the platform's rules on payment and bullion", "Platform and payment fees, insured shipping, and the risk of fake buyers and disputed payments"],
+]
+
 _sc_steps = [
     ("Identify each coin", "Write down the name, year, weight and condition of every coin, and whether it is a bullion coin, a proof coin or an older collectable coin."),
     ("Work out the gold value", "Multiply the pure gold content by today's price per gram of 24K gold. This is the number every offer is measured against."),
@@ -57,11 +65,19 @@ guide("how-to-sell-gold-coins", "How to Sell Gold Coins: Best Places and How Muc
 <p>For today's value, enter the pure gold weight in the <a href="/tools/gold-value-calculator/">gold value calculator</a>, or read the price per gram on the <a href="/gold-price/24k/">24K gold price</a> page. Our <a href="/guides/how-to-buy-gold-coins/">bullion coins guide</a> lists the weight and fineness of each major coin.</p>
 
 <h2>Where can you sell gold coins?</h2>
+<p>You can sell gold coins to a bullion dealer, a mint that runs a buyback service, a coin dealer or auction house, a jeweller or pawnbroker, or a private buyer through an online marketplace. Each pays for something different: bullion buyers pay for the gold, coin dealers and auctions can also pay for rarity and condition, and a private buyer pays whatever you agree. The table compares them.</p>
+{tbl(["Where you sell", "What it pays for", "How the price is set", "How fast you are paid", "ID and fees to ask about"], _sc_channels, "Where to sell gold coins compared")}
+<p>The percentages a buyer pays vary by buyer, coin and day, so the table gives none except the one mint figure we could check. Ask each buyer for its price as a figure per coin, then divide it by the gold value above to compare offers on the same basis.</p>
+<p>One published example of mint terms: on its sell page, read on 20 December 2026, the Royal Mint in the United Kingdom said it buys back gold coins and bars of 22 carat and above from any mint, pays 96% of the LBMA gold price for gold, sets the final price at the LBMA price on the working day after it tests the items, and pays within two working days of each item being checked. Its buyback terms say you need an approved account with it, you post items at your own risk by a tracked and insured service, and once posted the sale cannot be cancelled. Other mints set their own terms and accepted lists, so read the terms of the mint you are dealing with before you post anything.</p>
+
+<h2>Warning signs when selling gold coins</h2>
 <ul>
-<li><strong>Bullion dealers.</strong> Most publish a buy back price for each popular coin. Widely known coins are easy for them to resell, so they usually pay close to the gold value.</li>
-<li><strong>The issuing mint.</strong> Some national mints buy back their own coins. Ask about fees, minimum amounts and how long payment takes.</li>
-<li><strong>Coin dealers and auction houses.</strong> These are the right place for rare dates, older coins in fine condition and proof sets, where the value can be above the gold content. Auction houses charge a commission, so ask for the rate in writing.</li>
-<li><strong>Jewellers and pawnbrokers.</strong> They buy coins, but some price them as scrap gold, so compare their offer against the gold value before you accept.</li>
+<li>The buyer will not put the price per coin, and every fee, in writing before you hand over or post the coins. The US Commodity Futures Trading Commission says fees that are not available in writing are a red flag.</li>
+<li>The price is given only by phone, or changes once the coins arrive without a stated reason such as a failed test or a weight difference.</li>
+<li>Your coins are not weighed or tested where you can see it, or the buyer will not tell you the weight and purity it used.</li>
+<li>You are pressed to accept on the spot, or told an offer ends within minutes.</li>
+<li>The buyer approached you by cold call, at your home or at a temporary stall. The CFTC warns buyers of metals about cold calls, home visits and pop-up dealers, and the same caution applies when you sell.</li>
+<li>Payment by a method you cannot check before the coins leave your hands, such as a cheque that may not clear or a transfer you cannot see in your account.</li>
 </ul>
 
 <h2>Bullion coins, proof coins and collectable coins</h2>
@@ -91,9 +107,12 @@ guide("how-to-sell-gold-coins", "How to Sell Gold Coins: Best Places and How Muc
             ("Do I pay tax when I sell gold coins?", "It depends on your country. UK residents pay no capital gains tax on Britannias and sovereigns. Gains on other coins may be taxable. Check with your tax authority.")],
       tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/gold-price/24k/", "24K gold price today"), ("/tools/gold-unit-converter/", "Unit Converter")],
       keyfigs=[("1 oz coin gold", "31.104 g"), ("Sovereign gold", "7.322 g"), ("US cash report", "Over $10,000")],
-      howto=_sc_steps, date="2026-12-07", updated="2026-12-17", cat="howto",
+      howto=_sc_steps, date="2026-12-07", updated="2026-12-20", cat="howto",
       sources=[("IRS: Form 8300 and reporting cash payments of over $10,000", "https://www.irs.gov/businesses/small-businesses-self-employed/form-8300-and-reporting-cash-payments-of-over-10000"),
                ("IRS: Instructions for Form 1099-B (2026), Sales of precious metals", "https://www.irs.gov/pub/irs-prior/i1099b--2026.pdf"),
+               ("The Royal Mint: Sell your precious metals (buyback prices and payment times)", "https://royalmint.com/invest/sell-your-precious-metals"),
+               ("The Royal Mint: Buy back of bullion terms and conditions", "https://www.royalmint.com/terms/buy-back-of-bullion/"),
+               ("CFTC: Customer Advisory, 10 Things to Ask Before Buying Physical Gold, Silver, or Other Metals", "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/Metals10Things.html"),
                ("HMRC Capital Gains Manual: CG78305 Foreign currency (sovereigns and Britannias)", "https://www.gov.uk/hmrc-internal-manuals/capital-gains-manual/cg78305")],
       corrections=[("2026-12-17", "The page said US dealers report sales of 1 oz Krugerrands, Maple Leafs and Mexican Onzas in lots of 25 or more on Form 1099-B. The IRS removed its example from the 2025 and 2026 instructions and lists no coins. The page now gives the corrected IRS rule: a sale is reportable only if the CFTC has approved a regulated futures contract for that form of gold and the quantity meets its minimum, with sales within 24 hours combined."),
                    ("2026-12-17", "The page said the US Federal Trade Commission explains that a seller can recover only part of a coin's premium at resale. We could not find that statement in the FTC guidance we opened, so the sentence no longer names the FTC.")])
