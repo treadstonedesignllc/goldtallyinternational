@@ -1,0 +1,27 @@
+{
+  "id": "sample-84",
+  "series": "tally",
+  "title": "You or your phone: who has more gold?",
+  "caption": "You or your phone: who has more gold?\nThere is real gold inside your body right now, in your blood and bones. And there is gold inside the phone you are holding. Only one of you wins, by more than 100 times.\nYou or your phone? Comment your guess.",
+  "hashtags": [
+    "#gold",
+    "#humanbody",
+    "#smartphone",
+    "#science"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/scrap-gold-explained/?utm_source=instagram&utm_medium=social&utm_campaign=tally-you-or-your-phone",
+  "slot_utc": null,
+  "sources": [
+    "University of Cambridge NetElements (from J. Emsley, The Elements), Gold: 'Total mass of element in average (70 kg) person: 0.2 mg'; Blood (0.1 - 4.2) x 10-4 mg dm-3; Bone 0.016 ppm. https://www-jmg.ch.cam.ac.uk/data/weii/gold.html",
+    "US EPA news release, 1 April 2010, EPA Highlights Recycling Opportunities During National Cell Phone Recycling Week: 'For every 1 million cell phones recycled, we can recover 75 pounds of gold, 772 pounds of silver, 33 pounds of palladium, and 35,274 pounds of copper.' https://www.epa.gov/archive/epapages/newsroom_archive/newsreleases/2f0711847e1f1c18852576f80053f5fd.html",
+    "NPR, 7 April 2010, Don't Trash Or Stash Old Cell Phones: 'The EPA says recycling those phones would reap 75 pounds of gold' (1 million phones). https://www.npr.org/2010/04/07/125657764/dont-trash-or-stash-old-cell-phones-recycle-them",
+    "Arithmetic: 75 lb = 34.0 kg, / 1,000,000 phones = 34 mg a phone; 34 / 0.2 = 170, so 'over 100 times'. 0.2 mg / 19.3 g per cm3 = 0.0104 mm3, cube side 0.218 mm, so 'a fifth of a millimetre'."
+  ],
+  "sfx_events": 35,
+  "video": "samples-84.mp4",
+  "cover": "samples-84-cover.jpg",
+  "duration": 40.75,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
