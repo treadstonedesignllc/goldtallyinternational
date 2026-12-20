@@ -80,4 +80,4 @@
 - Fort Knox once guarded the Constitution, not just gold (83.json, delivered 2026-12-20 slot 2)
 - You or your phone: who has more gold? (84.json, delivered 2026-12-20 slot 8)
 - The Grammy looks like gold. It's mostly zinc (85.json, delivered 2026-12-20 slot 3)
-- IN PROGRESS 2026-12-20 slot 4: In Britain, gold under 1 gram needs no hallmark
+- In Britain, gold under 1 gram needs no hallmark (86.json, delivered 2026-12-20 slot 4)
