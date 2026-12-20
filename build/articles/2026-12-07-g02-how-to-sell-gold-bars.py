@@ -31,6 +31,25 @@ def _sb_dated():
             + '<p>Bullion dealers usually offer a little below these figures. For the live figure, see the <a href="/gold-price/24k/">24K gold price today</a>.</p>')
 
 
+def _sb_desc():
+    """Dated description (A41, row 74, 20 Dec): the gold value of a 1 oz and a 1 kg bar at the reference spot price; plain fallback."""
+    from registry import REF, money_ref, OZT_G
+    base = "Where to sell a bar, what dealers test and how close to spot they pay."
+    if not REF:
+        return "How to sell gold bars: today's gold value of a 1 oz, 100 g and 1 kg bar. " + base
+    when = REF["updated"].strftime("%d %b").lstrip("0")
+    g = REF["oz"] / OZT_G * 0.9999
+    return (f"{when}: the gold in a 1 oz bar is worth {money_ref(g * OZT_G, 'USD', 0)} and in a 1 kg bar {money_ref(g * 1000, 'USD', 0)}. " + base)
+
+
+_sb_buyers = [
+    ("Bullion dealer", "Buys most branded bars; quotes a buy price against spot, often online or by phone", "Ask for the price in writing and whether testing or postage is charged"),
+    ("Refiner buyback", "Some refiners buy back their own bars, which they can check against their records", "Ask whether it buys bars from private sellers and the minimum size"),
+    ("Bank", "Some banks that sell bullion buy it back, often only bars they sold", "Ask before you go; many banks do not buy bullion at all"),
+    ("Jeweller or pawnbroker", "Quick and local, but may price a bar like scrap gold", "Compare the offer with the gold value before you agree"),
+]
+
+
 def _sb_faq_kg():
     from registry import REF, money_ref, OZT_G
     base = ("A 1 kg bar of 999.9 fine gold contains 999.9 g of pure gold (32.15 troy ounces), so its gold value is 999.9 times the price of a gram of pure gold. "
@@ -41,11 +60,15 @@ def _sb_faq_kg():
     return base + f" At the spot price of {when} the gold in a 1 kg bar was worth about {money_ref(REF['oz'] / OZT_G * 999.9, 'USD', 0)}."
 
 
-guide("how-to-sell-gold-bars", "How to Sell Gold Bars: Best Buyers and How Much You Get", "Selling gold bars",
-      "How to sell gold bars: today's gold value of a 1 oz, 100 g and 1 kg bar, which buyers pay closest to spot, what they test and the papers to keep.",
+guide("how-to-sell-gold-bars", "How to Sell Gold Bars: Value Today and Where to Sell", "Selling gold bars",
+      _sb_desc(),
       "tola", 8, EX + f'''
 <p><strong>To sell a gold bar, work out the value of its gold from the weight and fineness, then ask several bullion dealers or the refiner for a written buy price, and keep the bar in its sealed card until you agree a deal.</strong> Bars from well known refiners with matching paperwork are the easiest to sell and usually get offers closest to spot. Unbranded or damaged bars may need testing first, which takes time and can cost money.</p>
 {_sb_dated()}
+
+<h2>Where to sell a gold bar</h2>
+{tbl(["Buyer", "What to expect", "Before you go"], [list(b) for b in _sb_buyers], "Where to sell a gold bar")}
+<p>Whoever you sell to, compare each written offer with the gold value above. Country rules on identity checks and tax differ: see <a href="/guides/how-to-sell-gold-in-the-usa/">selling gold in the USA</a> and <a href="/guides/how-to-sell-gold-in-the-uk/">selling gold in the UK</a>.</p>
 
 <h2>Step by step</h2>
 <ol>{"".join(f"<li><strong>{a}.</strong> {b}</li>" for a, b in _sb_steps)}</ol>
@@ -86,7 +109,7 @@ guide("how-to-sell-gold-bars", "How to Sell Gold Bars: Best Buyers and How Much 
             ("How much below spot do dealers pay for gold bars?", "It varies by dealer, bar size and refiner. Ask for written quotes and divide each by the gold value to compare them.")],
       tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/gold-unit-converter/", "Unit Converter"), ("/gold-price/24k/", "24K gold price today")],
       keyfigs=[("100 g bar, 999.9", "99.99 g gold"), ("10 tola bar", "116.638 g"), ("1 kg bar", "32.15 troy oz")],
-      howto=_sb_steps, date="2026-12-07", updated="2026-12-17", cat="howto",
+      howto=_sb_steps, date="2026-12-07", updated="2026-12-20", cat="howto",
       sources=[("LBMA: Good Delivery Current List (gold)", "https://www.lbma.org.uk/good-delivery/gold-current-list"),
                ("LBMA: Good Delivery Rules and Governance", "https://www.lbma.org.uk/good-delivery/good-delivery-rules-and-governance"),
                ("IRS: Form 8300 and reporting cash payments of over $10,000", "https://www.irs.gov/businesses/small-businesses-self-employed/form-8300-and-reporting-cash-payments-of-over-10000"),
