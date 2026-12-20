@@ -73,6 +73,25 @@ try:
             page_q[pg] = sorted([r for r in qp if r["page"] == pg], key=lambda r: -r["impressions"])[:8]
     except SystemExit as e:
         shared = [{"error": str(e)[:200]}]
+    # Who sees each top page (A31, 20 Dec): country and device per page, so a page with page-one
+    # impressions and no clicks (BRL, USD, PHP) can be judged: real searchers in that country, or
+    # desktop-only impressions that no title change will turn into clicks. Optional, like the above.
+    page_cd = {}
+    try:
+        pcd = query(today - dt.timedelta(days=28), today, ["page", "country", "device"], 25000)
+        for pg in [p["page"] for p in p28[:40]]:
+            rs = [r for r in pcd if r["page"] == pg]
+            by_c, by_d = {}, {}
+            for r in rs:
+                for key, agg in ((r["country"], by_c), (r["device"], by_d)):
+                    a = agg.setdefault(key, {"clicks": 0, "impressions": 0})
+                    a["clicks"] += r["clicks"]; a["impressions"] += r["impressions"]
+            page_cd[pg] = {
+                "countries": [{"country": k, **v} for k, v in sorted(by_c.items(), key=lambda kv: -kv[1]["impressions"])[:5]],
+                "devices": [{"device": k, **v} for k, v in sorted(by_d.items(), key=lambda kv: -kv[1]["impressions"])],
+            }
+    except SystemExit as e:
+        page_cd = {"error": str(e)[:200]}
 except SystemExit as e:
     write_latest({"status": "error", "checked_at": now.strftime("%Y-%m-%dT%H:%MZ"), "error": str(e)})
     print(e); sys.exit(0)
@@ -88,7 +107,8 @@ ok = {
     "totals_last_7_days": total([d for d in by_day if d["date"] >= (today - dt.timedelta(days=7)).isoformat()]),
     "by_day": by_day, "top_queries_28d": q28, "queries_7d": q7, "queries_prev_7d": q7prev,
     "top_pages_28d": p28,
-    "shared_queries_28d": shared, "page_top_queries_28d": page_q, "countries_28d": countries, "devices_28d": devices, "sitemaps": sitemaps,
+    "shared_queries_28d": shared, "page_top_queries_28d": page_q, "countries_28d": countries, "devices_28d": devices,
+    "page_country_device_28d": page_cd, "sitemaps": sitemaps,
 }
 write_latest(ok)
 # Dated copy of each successful pull (error and not_connected pulls never overwrite it).
