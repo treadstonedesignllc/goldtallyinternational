@@ -1245,6 +1245,13 @@ def hub_of(key):
     return f"/guides/topics/{HUBS[key][0]}/", HUBS[key][1]
 
 
+def _topic_jump():
+    # A22 2026-12-20: topic shortcuts in the /guides/ hero, so a phone reader reaches a topic without scrolling past 24 cards.
+    keys = [t for t in TOPICS if _cluster_items(t[0]) or pillar_of(t)]
+    chips = "".join(f'<a class="chip" href="#topic-{t[0]}">{t[1]}</a>' for t in keys)
+    return f'<nav class="topic-jump" aria-label="Guide topics"><p class="small"><strong>Jump to a topic:</strong></p><div class="chipgrid">{chips}</div></nav>'
+
+
 def _topic_sections():
     out = []
     for t in TOPICS + [_OTHER]:
@@ -1267,7 +1274,7 @@ def _topic_sections():
         out.append(f'<h3 id="topic-{t[0]}" class="mt2">{head}</h3><p class="muted small">{t[2]}</p><ul class="az">{"".join(lis)}</ul>{more}')
     return "".join(out)
 page("/guides/", "Gold guides: prices, karats, zakat and selling", "Clear, sourced guides on gold prices, karats, hallmarks, tola and vori, jewellery pricing, zakat, buying and selling gold in every country.",
-     f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>Gold guides</h1><p class="lede">Plain explanations with the working shown. Each guide links to the calculator that does the maths for you with today's price. New guides are added every day.</p></div>
+     f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>Gold guides</h1><p class="lede">Plain explanations with the working shown. Each guide links to the calculator that does the maths for you with today's price. New guides are added every day.</p>{_topic_jump()}</div>
 <div class="art">{art.art_karat()}</div></div></section>
 <section class="band band-ink"><div class="wrap"><div class="sec-head"><div><h2>How-to guides</h2><p>Step by step: investing in gold, buying bars and coins, storing and selling.</p></div></div>{cards([x for x in _ALL if x["cat"] == "howto"][:12])}</div></section>
 <section class="band"><div class="wrap"><div class="sec-head"><div><h2>Latest articles</h2><p>Prices, karats, hallmarks and local markets explained.</p></div><a class="btn" href="/guides/feed.xml">RSS feed</a></div>{cards([x for x in _ALL if x["cat"] != "howto"][:12])}</div></section>
