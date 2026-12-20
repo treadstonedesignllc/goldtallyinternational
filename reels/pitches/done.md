@@ -76,4 +76,4 @@
 - South Africa's gold rhino is hollow (79.json, delivered 2026-12-19 slot 5)
 - Gold left London in locked safes and reached Paris as lead (part 1) (80.json, delivered 2026-12-19 slot 6)
 - How thieves turned gold into lead on a train (part 2) (81.json, delivered 2026-12-19 slot 7)
-- IN PROGRESS 2026-12-20 slot 1: Scientists turned lead into gold, for a split second (82.json)
+- Scientists turned lead into gold, for a split second (82.json, delivered 2026-12-20 slot 1)
