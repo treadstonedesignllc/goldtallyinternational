@@ -352,3 +352,34 @@ Notes:
 - New pages: the silver vs gold guide has the slowest LCP measured (1,148 ms, its 41 KB 800 px hero photo), well inside budget. The /bn/ BDT page and the Kenya and Pakistan zakat guides match their templates.
 - Images (A14): 115 photos, each with an 800 px copy; largest copy 99 KB (how-to-buy-gold-in-the-usa, at the limit, unchanged). 3 of the 1200 px originals over 100 KB (largest 152 KB), loaded only by 2x desktops. Diagrams none over 100 KB; largest /og/ preview 49 KB.
 - Live: CEO confirms.
+
+## 2026-12-20T22:14Z (build of 243 pages, main at b76827c; throttled phone profile, median of 3)
+
+| Page | FCP ms | LCP ms | CLS | Requests | KB gzip | LCP element |
+|---|---|---|---|---|---|---|
+| / | 664 | 752 | 0.011 | 8 | 88 | p.h2-today-n |
+| /my-gold/ | 528 | 544 | 0 | 9 | 99 | p.lede |
+| /gold-market-signal/ | 576 | 616 | 0.016 | 8 | 85 | p.sx-lede |
+| /gold-price/ | 452 | 472 | 0 | 7 | 72 | p.lede |
+| /gold-price/usd/ | 488 | 488 | 0 | 7 | 76 | p.lede |
+| /gold-price/inr/ | 476 | 492 | 0 | 7 | 72 | p.lede |
+| /gold-price/bdt/ | 544 | 544 | 0 | 7 | 72 | p.lede |
+| /gold-price/zar/ (A41 row 55) | 476 | 488 | 0 | 7 | 70 | p.lede |
+| /gold-price/22k/ | 476 | 484 | 0 | 7 | 72 | p.lede |
+| /guides/ (A22 topic chips) | 548 | 548 | 0 | 7 | 77 | p.lede |
+| /guides/gold-facts-and-figures/ | 516 | 1076 | 0 | 8 | 105 | img |
+| /guides/what-is-585-gold/ (new, A03) | 476 | 536 | 0 | 7 | 70 | p |
+| /guides/how-to-store-gold-in-a-bank-locker/ (new, A02) | 500 | 500 | 0 | 7 | 70 | p.lede |
+| /guides/gold-rate-in-islamabad-today/ (new, A44) | 472 | 532 | 0.001 | 7 | 73 | h1 |
+| /guides/bringing-gold-to-indonesia/ (new, A43) | 488 | 488 | 0 | 7 | 72 | p.lede |
+| /guides/how-to-buy-1-kg-gold-bar/ (A41 row 75) | 500 | 904 | 0 | 8 | 87 | img |
+| /tools/jewellery-price-calculator/ (A41 row 33) | 456 | 480 | 0.001 | 7 | 70 | p.lede |
+| /tools/zakat-on-gold-calculator/ (A29 vori and debts) | 460 | 484 | 0.001 | 7 | 69 | p.lede |
+| /tools/ | 460 | 492 | 0 | 7 | 66 | p.lede |
+| /silver-price/ | 540 | 540 | 0 | 7 | 69 | p.lede |
+
+Notes:
+- All 20 pages within budget (LCP under 2.5 s, CLS under 0.1, under 150 KB gzip), no render-blocking files. No regression against 19 Dec (home 680 to 752 ms, BDT 484 to 544 ms, silver 484 to 540 ms: within run-to-run spread); no code change this run.
+- The 21 Dec noon deploy queue measured from the build: the four new guides, A41 rows 33, 55 and 75, the A22 chips and the A29 zakat calculator change add no weight or layout shift beyond their templates.
+- Images (A14): 114 photos, each with an 800 px copy; largest copy 99 KB (how-to-buy-gold-in-the-usa, at the limit, unchanged). 2 of the 1200 px originals over 100 KB (largest 152 KB), loaded only by 2x desktops. Largest /og/ preview 49 KB.
+- Live: CEO confirms.
