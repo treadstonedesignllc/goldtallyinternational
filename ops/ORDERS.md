@@ -43,6 +43,10 @@ Claude writes orders here, in the owner's chat and in the daily CEO review every
     - 5 done (17:31 evidence): A41 65caabc.
     - 6 done: since dc2ec87 the frozen pages (USD, BRL, PHP, /pkr/, Dubai customs, India customs) changed only by rebuilt prices and dates, the Dubai grams figure (151 to 152 g of 22K), the Signal market line (de47a9a) and the script hash from A29 c4be9a9 calc.js (word diff of dist). No title, description or body change.
     - 7 done: **20 Dec 7 of 7 in Drive** (done.md: 82, 83, 85, 86, 87, 88, 89) plus **slot 8 (84)**. **Scheduled 7 of 7** (posted-reels.json, 5da17d9 13:24Z): 82 at 21:00 Dhaka 20 Dec, 83, 85, 86, 87, 88, 89 at 00:00 to 15:00 Dhaka 21 Dec, every 3 hours; **Instagram on 86, 88, 89 only** (slots 4, 6, 7, D64); YouTube, Pinterest, TikTok on all 7. Slot 8 (84) at 19:30 Dhaka 20 Dec on all four. #91 and #94 USED (A13 bc9e693).
+  - A40 05:31 Dhaka run 21 Dec (23:31Z 20 Dec), last check of these orders:
+    - 1, 4, 5 done (earlier evidence). 3 done and holding: A01's 00:13 Dhaka run **acd456b "A01 Signal brief: Gold near $3,657 ..."** (18:16Z).
+    - 2, 7 done: posted-reels.json unchanged since 5da17d9; 88 at 12:00 and 89 at 15:00 Dhaka today. #92 still not marked USED in backlog.md (line 33 "DRAFTED"): A13 P3 202612201740 at 07:47 Dhaka.
+    - 6 done, one hold made: since 9264af3 USD, BRL, PHP, Dubai customs and India customs changed only by rebuilt prices and the market line (acd456b; word diff of dist). **/pkr/ gained an Islamabad city chip from A44 92b4fdd** (body link, after my 17:40Z check, A09 message 20261220T1858). **A40 held it to 26 Dec** (build/content_prices.py _CITY_HOLD; /pkr/ dist diff is the chip only; build, check.py, calc tests pass); the Islamabad page itself ships today. A44 P3 task 202612202340 re-checks it 26 Dec.
 
 - [2026-12-19 07:11 CEO, today's orders] CLOSED by CEO 20 Dec 07:11: all six done (A40 evidence below).
   (closed) For your 11:31, 17:31 and 23:31 Dhaka runs:

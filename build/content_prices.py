@@ -48,8 +48,15 @@ def _city_pages():
 CITY_PAGES = _city_pages()
 
 
+# City chips kept off a frozen currency page until its freeze ends: slug -> first build date with the chip (A40, 21 Dec).
+_CITY_HOLD = {"gold-rate-in-islamabad-today": "2026-12-26"}  # /gold-price/pkr/ frozen to 25 Dec; A44 re-checks 26 Dec
+
+
 def city_block(code=None):
-    items = [(s, c) for k, v in sorted(CITY_PAGES.items()) if code in (None, k) for s, c in v]
+    import datetime as _dt
+    _today = _dt.datetime.utcnow().strftime("%Y-%m-%d")
+    items = [(s, c) for k, v in sorted(CITY_PAGES.items()) if code in (None, k) for s, c in v
+             if code is None or _today >= _CITY_HOLD.get(s, "")]
     if not items:
         return ""
     chips = "".join(f'<a class="chip" href="/guides/{s}/">Gold rate in {c}</a>' for s, c in items)
