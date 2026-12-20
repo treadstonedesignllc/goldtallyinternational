@@ -256,7 +256,7 @@ guide("how-much-is-a-14k-gold-chain-worth", "14K Gold Chain Price per Gram: How 
 <p>{_c14_dated()}</p>
 <h2>The formula</h2>
 <p><strong>Melt value = weight in grams × 0.585 × spot price per gram of pure gold.</strong></p>
-<p>14K gold is 14 parts gold out of 24. Most 14K jewellery is made to the international 585 standard, which means 58.5% pure gold, and that is the figure Gold Tally International uses. The other 41.5% is copper, silver, zinc or nickel, which add strength and colour but carry little value.</p>
+<p>14K gold is 14 parts gold out of 24. Most 14K jewellery is made to the international <a href="/guides/what-is-585-gold/">585 standard</a>, which means 58.5% pure gold, and that is the figure Gold Tally International uses. The other 41.5% is copper, silver, zinc or nickel, which add strength and colour but carry little value.</p>
 <p>Worked example: a 10 gram 14K chain at the example price contains 5.85 g of pure gold. 5.85 × {money(g())} = <strong>{money(melt(10, 14))}</strong>. That is its melt value.</p>
 {tbl(["Chain weight", "Pure gold inside", "Melt value (example)"], [[f"{w} g", f"{w*0.585:.3f} g", money(melt(w, 14))] for w in w14], "14K chain melt values")}
 <p>Try your own weight in the <a href="/tools/gold-value-calculator/">gold value calculator</a>. It uses the current price and shows the working.</p>

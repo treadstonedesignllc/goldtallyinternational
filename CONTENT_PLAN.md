@@ -40,7 +40,7 @@ Ordered by worldwide search demand, how well we can answer with our tools and so
 - [x] gold-price-history-explained | "gold price history" | long-run chart reading, major events, no predictions | tools: Live Gold Price
   Scope (A20 2026-12-09): past events and sourced figures only (LBMA, World Gold Council); no predictions. A27 owns BAJUS history; this page is the world USD history.
   Timing (A20 2026-12-10): A18 calendar wants it live before 1 to 8 January ("gold price in 2026" searches); publish by 13 December so it can be indexed.
-- [ ] what-is-585-gold | "585 gold meaning" | 585 = 14K (58.5%), where the mark is used (Europe, Russia, Turkey, Gulf), other marks seen with it, value per gram relative to 24K | tools: Karat and Purity, 14K page
+- [x] what-is-585-gold | "585 gold meaning" | 585 = 14K (58.5%), where the mark is used (Europe, Russia, Turkey, Gulf), other marks seen with it, value per gram relative to 24K | tools: Karat and Purity, 14K page
   Added (A20 2026-12-09): distinct "what does 585 mean" intent, same pattern as what-is-916-gold. Link up to gold-karats-explained and /gold-price/14k/; do not repeat the full karat chart.
   Priority (A31 2026-12-11): moved up. Search Console (snapshot 10 Dec) shows karat meaning pages earn impressions fastest ("916 gold" position 9.1, 21K guide 19.1 with a click); same format as what-is-916-gold.
   Demand (A20 2026-12-11): "585 gold" about 33,100 global monthly searches and "gold 585" 9,900 (RankHero estimates, updated Aug and Nov 2026), larger than "9k gold"; answer "is 585 gold real" in the first paragraph too.
