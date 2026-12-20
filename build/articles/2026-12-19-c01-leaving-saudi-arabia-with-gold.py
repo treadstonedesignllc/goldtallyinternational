@@ -84,6 +84,7 @@ guide("leaving-saudi-arabia-with-gold", "Leaving Saudi Arabia With Gold: SAR 40,
 <li><strong>Nepal:</strong> 25 g duty free for a man and 50 g for a woman, up to 100 g more with duty. See <a href="/guides/bringing-gold-to-nepal/">bringing gold to Nepal</a>.</li>
 <li><strong>Sri Lanka:</strong> worn personal jewellery is not taxed, other jewellery is declared and taxed, and gold biscuits are refused. See <a href="/guides/bringing-gold-to-sri-lanka/">bringing gold to Sri Lanka</a>.</li>
 <li><strong>Kenya:</strong> jewellery you already own and wear pays no duty; new jewellery above the passenger allowance pays 25% import duty and 16% VAT, and gold bars are declared. See <a href="/guides/bringing-gold-to-kenya/">bringing gold to Kenya</a>.</li>
+<li><strong>Indonesia:</strong> gold bought here shares each passenger's USD 500 duty-free allowance, and above it pays 10% import duty plus VAT; umrah travellers get no larger allowance. See <a href="/guides/bringing-gold-to-indonesia/">bringing gold to Indonesia</a>.</li>
 <li><strong>United Arab Emirates:</strong> declare gold and cash over AED 60,000 on arrival or departure. See <a href="/guides/dubai-gold-customs-allowance/">the UAE gold customs rule</a>.</li>
 </ul>
 
