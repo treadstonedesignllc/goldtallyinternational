@@ -1,0 +1,277 @@
+{
+ "id": "draft-2026-12-20-14k-ring-allowed-under-14k",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "practical",
+ "music": "upbeat",
+ "title": "Your 14K ring is allowed to be slightly under 14K",
+ "lesson": "Under the US National Gold and Silver Stamping Act of 1906 (15 U.S.C. 295, 'Standard of fineness of gold articles; deviation'), a gold article marked with its fineness may be no more than three one-thousandth parts below the mark when a part without solder is tested, and, when the whole article is assayed with its solder, no more than three thousandths for a watchcase or flatware and seven thousandths for any other article. The Gold Labeling Act of 1976 (Pub. L. 94-450) substituted 'three one-thousandth parts' for 'one-half of one carat' and for 'one carat'.",
+ "surprise": "A 14K mark in the US is allowed a few thousandths of slack, and before 1976 a soldered piece could legally be a full karat short.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "shop",
+   "camera": "punch",
+   "prop": {
+    "type": "ring",
+    "pos": "left"
+   },
+   "title": "Your 14K ring is allowed to be under 14K.",
+   "highlight": [
+    "allowed",
+    "under 14K."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "14K",
+     "s": "whoosh"
+    },
+    {
+     "at": "legally",
+     "s": "impact"
+    },
+    {
+     "at": "less",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "Hook: a 14K ring on the left under a magnifier, '585' glowing inside the band on '14K'. On 'less' a tiny downward arrow pops beside the 585. Tally at pos right, pointing, so captions never cover Tally.",
+   "say": "Your 14K gold ring is legally allowed to be a little less than 14K!"
+  },
+  {
+   "type": "story",
+   "setting": "shop",
+   "prop": {
+    "type": "ring",
+    "pos": "right"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "left",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "1906",
+     "s": "coin"
+    },
+    {
+     "at": "less",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "On '1906' an old paper scroll labelled 'US law, 1906' unrolls above the ring (generic, no seal or government logo).",
+   "say": "In the United States, a law from 1906 sets the gap. So how much less can it be?"
+  },
+  {
+   "type": "story",
+   "setting": "shop",
+   "prop": {
+    "type": "ring",
+    "pos": "right"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "left",
+     "expr": "confident",
+     "pose": "explain"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "585",
+     "s": "pop"
+    },
+    {
+     "at": "1,000.",
+     "s": "impact"
+    },
+    {
+     "at": "promise,",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "New visual: a grid of 1,000 tiny squares; on '585' 585 of them fill gold, the rest stay grey. On 'promise' a stamp '585' presses onto the ring band.",
+   "say": "The stamp 585 means 585 parts gold in every 1,000. It's a promise, written in thousandths."
+  },
+  {
+   "type": "story",
+   "setting": "shop",
+   "camera": "punch",
+   "prop": {
+    "type": "ring",
+    "pos": "right"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "left",
+     "expr": "surprised",
+     "pose": "point",
+     "emote": "idea"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "solder,",
+     "s": "whoosh"
+    },
+    {
+     "at": "three",
+     "s": "impact"
+    },
+    {
+     "at": "mark.",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "New visual: a ruler marked in thousandths zooms in; a tiny gap of 3 marks lights up below the 585 line on 'three'. On 'no solder' a small sliver is snipped from the ring away from the joint.",
+   "say": "Test a bit of the gold with no solder, and it can be only three thousandths below the mark."
+  },
+  {
+   "type": "rows",
+   "title": "How far below the mark, US law",
+   "rows": [
+    [
+     "Part tested, no solder",
+     "3 in 1,000",
+     "any article"
+    ],
+    [
+     "Whole piece, solder in",
+     "7 in 1,000",
+     "rings, chains, most jewellery"
+    ],
+    [
+     "Whole piece, solder in",
+     "3 in 1,000",
+     "watch cases and cutlery"
+    ]
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "sfx": [
+    {
+     "at": "But",
+     "s": "riser"
+    },
+    {
+     "at": "seven",
+     "s": "impact"
+    },
+    {
+     "at": "three.",
+     "s": "pop"
+    }
+   ],
+   "visual_note": "Second hook (about 16 to 20 s): 'But' on screen and in the voice. Better if possible: the ruler gap widens from 3 to 7 on 'seven' as a soldered joint on the ring glows grey. Figures from 15 U.S.C. 295.",
+   "say": "But test the whole ring, solder and all, and the gap grows to seven thousandths. Watch cases and cutlery? Still three."
+  },
+  {
+   "type": "statement",
+   "kicker": "The twist",
+   "text": "Before 1976: half a karat short was legal. With solder, a full karat.",
+   "highlight": [
+    "half a karat",
+    "a full karat."
+   ],
+   "riser": true,
+   "source": "15 U.S.C. 295, 1976 amendment",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "twist?",
+     "s": "whoosh"
+    },
+    {
+     "at": "1976,",
+     "s": "impact"
+    },
+    {
+     "at": "full",
+     "s": "pop"
+    }
+   ],
+   "visual_note": "A calendar flips back to 1976 and the ruler gap stretches to '1/2 karat', then to '1 karat' on 'full karat'.",
+   "say": "And the twist? Before 1976, the law allowed half a karat short. With solder, a full karat!"
+  },
+  {
+   "type": "statement",
+   "kicker": "The rule",
+   "text": "Today a US gold mark can be short by only a few thousandths.",
+   "highlight": [
+    "few thousandths."
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "today,",
+     "s": "pop"
+    },
+    {
+     "at": "thousandths.",
+     "s": "ding"
+    },
+    {
+     "at": "own",
+     "s": "pop"
+    }
+   ],
+   "say": "So today, the number on your ring can be short by only a few thousandths. Other countries set their own rules."
+  },
+  {
+   "type": "end",
+   "line": "585 is a promise, in thousandths",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Your 14K gold ring is legally allowed to be a little less than 14K.\n\nIn the United States, the National Gold and Silver Stamping Act of 1906 sets how accurate a gold mark must be. 585 (14K) means 585 parts gold in every 1,000. A part tested without solder may be no more than 3 thousandths below the mark. The whole piece tested with its solder may be up to 7 thousandths below, or 3 for watch cases and flatware. Before the 1976 change, the law allowed half a karat, and a full karat with solder. Other countries set their own rules.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#14kgold",
+  "#goldjewelry",
+  "#jewelrytips",
+  "#goldring"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-sell-gold-in-the-usa/?utm_source=instagram&utm_medium=social&utm_campaign=tally-14k-tolerance",
+ "sources": [
+  "uscode.house.gov, 15 U.S.C. 295 'Standard of fineness of gold articles; deviation' (opened by A36 2026-12-20 via search then fetch): fineness 'shall not be less by more than three one-thousandth parts' than the mark, test part that 'does not contain or have attached thereto any solder or alloy of inferior fineness'; whole article assayed as one piece: 'three one-thousandth parts, in the case of a watchcase or flatware', 'seven one-thousandth parts, in the case of any other such article'; source credit 'June 13, 1906, ch. 3289, § 2, 34 Stat. 260'; amendment note Pub. L. 94-450, § 2, Oct. 1, 1976 'substituted \"three one-thousandth parts\" for \"one-half of one carat\"' and for 'than one carat'. https://uscode.house.gov/us/usc/t15/s295/",
+  "Cornell LII, 15 U.S.C. 295 (opened 2026-12-20): same text and amendment note. https://www.law.cornell.edu/uscode/text/15/295",
+  "Justia, 2024 US Code, 15 U.S.C. 295 (opened 2026-12-20): same text. https://law.justia.com/codes/us/title-15/chapter-8/sec-295/",
+  "GovInfo, US Code Title 15 (opened 2026-12-20): short title note, 'National Gold and Silver Stamping Act of 1906'; Pub. L. 94-450 § 1 'Gold Labeling Act of 1976'. https://www.govinfo.gov/link/uscode/15/296"
+ ],
+ "notes": "Draft by A36, 2026-12-20 (14:07 Dhaka run, practical first per decisions 59 and 67), from backlog pitch 120 (top-ranked unused [practical] pitch). Sources opened this run (direct fetch refused, search then fetch worked). Fact care: 'half a karat' and 'a full karat' are the pre-1976 words 'one-half of one carat' (part without solder) and 'one carat' (whole article with solder, both watchcases and other articles); the voice does not say 'about 13K' (pitch note). Voice keeps '585' and never computes 582 (14K is 583.3 by arithmetic). 'Cutlery' in the voice stands for the statute's 'flatware'; caption keeps 'flatware'. The law covers gold articles imported, exported, mailed or shipped by carrier in the US (section 295 scope), so the voice says 'In the United States' and the payoff says other countries set their own rules. Second hook in scene 5 ('But'), about 16 to 20 s. Sentence 1 names the ring and overturns a belief (task 202612191217); caption line 1 is that sentence alone. Link /guides/how-to-sell-gold-in-the-usa/ (its 'Check the karat mark' section states these exact tolerances; closest page). Distinct from 56.json (filled vs plated) and pitch 71 (what the ring number means)."
+}

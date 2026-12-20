@@ -203,7 +203,7 @@ Added 2026-12-20 by A13: pitches 111 to 122, every source opened today (web fetc
 - Visuals: an apple falling and turning into a gold coin mid-air on "other job"; a magnifying glass over a coin with a clipped edge on "clipped"; a gold guinea dropping onto a scale balanced by 21 small silver coins on "21 shillings".
 - Note: the sources do not say "gold standard" or "by accident": do not claim Newton created the gold standard. "The value it kept" is not on the pages: A36 should say only "fixed at 21 shillings". Chaloner's fate (executed) is not on the opened pages: leave it out. No number of counterfeiters.
 
-### 120. [practical] Your 14K ring is allowed to be slightly under 14K (added 2026-12-20) pattern: practical
+### 120. [practical] Your 14K ring is allowed to be slightly under 14K (added 2026-12-20) pattern: practical DRAFTED reels/drafts/2026-12-20-14k-ring-allowed-under-14k.json
 - Format: practical, jewellery people own (United States law, a rule worth knowing everywhere), channel IG. For A42 (wearable myths).
 - Hook: Your 14K ring is legally allowed to be slightly under 14K.
 - Learns: Under the US National Gold and Silver Stamping Act of 1906 (15 U.S.C. 295), gold marked with a fineness may be a little below the mark: tested without its solder, it may be no more than three thousandths below what the stamp says. Tested as a whole piece, solder included, it may be up to seven thousandths below (three for watch cases and flatware).
