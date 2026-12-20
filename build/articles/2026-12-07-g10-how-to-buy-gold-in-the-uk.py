@@ -1,7 +1,6 @@
 _uk_steps = [
     ("Decide what you want to hold", "Choose between investment bars, legal tender coins such as Britannias and sovereigns, other bullion coins, jewellery, or a gold fund."),
     ("Check the VAT position", "Investment gold that meets the HMRC definition is exempt from VAT. Jewellery and gold that does not qualify carry VAT."),
-    ("Consider capital gains tax", "Gains on Britannias and on sovereigns minted from 1837 are exempt for UK residents. Gains on bars and most other coins can be taxable."),
     ("Choose a seller", "Buy from the Royal Mint, an established bullion dealer or a jeweller that displays the hallmarking dealer's notice. Check its address and buy back prices."),
     ("Compare the premium over spot", "Convert each quote into a percentage above the value of the gold it contains."),
     ("Check hallmarks on jewellery", "Gold articles of 1 g or more sold in the UK must be hallmarked by one of the four UK assay offices; items under 1 g are exempt."),
@@ -39,10 +38,10 @@ def _uk_faq_sov():
     return base + f" At the spot price of {when}, the gold in a sovereign was worth {money_ref(REF['oz'] / OZT_G * 7.3224, 'GBP', 0)}."
 
 
-guide("how-to-buy-gold-in-the-uk", "How to Buy Gold in the UK: VAT Free Bars, CGT Free Coins", "Buying gold in the UK",
-      "How to buy gold in the UK: which bars and coins are VAT free and CGT free, the gold value of a sovereign and a Britannia in pounds, hallmarks and dealers.",
+guide("how-to-buy-gold-in-the-uk", "How to Buy Gold in the UK: VAT Free Bars, Coins and Dealers", "Buying gold in the UK",
+      "How to buy gold in the UK without VAT: which bars and coins count as investment gold, the gold value of a sovereign in pounds, hallmarks and dealers.",
       "mark", 9, live("GBP", "United Kingdom") + EX + f'''
-<p><strong>In the UK, investment gold bars and qualifying coins are exempt from VAT, and UK legal tender coins, Britannias and sovereigns minted from 1837, are also free of capital gains tax for UK residents.</strong> Jewellery carries VAT and must be hallmarked if it weighs 1 g or more. Buy from the Royal Mint, an established bullion dealer or a jeweller, compare prices as a premium over the gold value, and keep the invoice.</p>
+<p><strong>In the UK, you pay no VAT when you buy investment gold: bars of at least 995 fineness and qualifying gold coins such as the Britannia and the sovereign are exempt.</strong> Jewellery carries VAT and must be hallmarked if it weighs 1 g or more. Buy from the Royal Mint, an established bullion dealer or a jeweller, compare prices as a premium over the gold value, and keep the invoice.</p>
 {_uk_dated()}
 
 <h2>Step by step</h2>
@@ -57,16 +56,16 @@ guide("how-to-buy-gold-in-the-uk", "How to Buy Gold in the UK: VAT Free Bars, CG
 </ul>
 <p>Gold that does not meet the definition, including jewellery and most collectable items, is subject to VAT. Check the current notices on GOV.UK before relying on them.</p>
 
-<h2>Which coins and bars are free of VAT and capital gains tax</h2>
-{tbl(["Item", "VAT on purchase", "CGT on gains for UK residents"], [
-    ["Britannia (gold)", "Exempt as investment gold", "Exempt: UK legal tender"],
-    ["Sovereign and half sovereign minted from 1837", "Exempt as investment gold", "Exempt: UK legal tender"],
-    ["Sovereign minted before 1837", "Depends on the coin", "Not currency: treated as a chattel, check HMRC guidance"],
-    ["Foreign bullion coins (Krugerrand, Maple Leaf and others)", "Exempt if they qualify as investment gold", "Taxable above the annual exempt amount"],
-    ["Gold bars of 995 fineness or more", "Exempt as investment gold", "Taxable above the annual exempt amount"],
-    ["Gold jewellery", "VAT charged", "Depends on the item and value; check HMRC guidance"],
-], "UK tax treatment of common gold purchases")}
-<p>HMRC's Capital Gains Manual treats sovereigns minted in 1837 and later and Britannias as sterling currency, which is why gains on them are exempt; foreign legal tender coins such as Krugerrands, and gold bars, are chargeable assets. The rates, the annual exempt amount, the personal possessions rules for jewellery and worked examples are in our guide <a href="/guides/how-to-pay-tax-on-selling-gold-in-the-uk/">Is gold tax free in the UK? Capital gains tax on gold</a>. Our <a href="/guides/how-to-buy-gold-coins/">bullion coins guide</a> compares the gold content of each coin.</p>
+<h2>Which gold coins and bars are VAT free</h2>
+{tbl(["Item", "VAT when you buy"], [
+    ["Britannia (gold)", "Exempt as investment gold"],
+    ["Sovereign and half sovereign", "Exempt as investment gold"],
+    ["Foreign bullion coins (Krugerrand, Maple Leaf and others)", "Exempt if they qualify as investment gold"],
+    ["Gold bars of 995 fineness or more", "Exempt as investment gold"],
+    ["Gold bars below 995 fineness", "VAT charged"],
+    ["Gold jewellery", "VAT charged"],
+], "VAT on common gold purchases in the UK")}
+<p>A coin that is not on HMRC's list and fails the 180% test, such as a rare collector's coin, carries VAT even if it is gold. Selling is taxed separately: Britannias and sovereigns minted from 1837 are free of capital gains tax for UK residents, while bars and foreign coins can be taxable, as explained in our guide to <a href="/guides/how-to-pay-tax-on-selling-gold-in-the-uk/">capital gains tax on gold in the UK</a>. Our <a href="/guides/how-to-buy-gold-coins/">bullion coins guide</a> compares the gold content of each coin.</p>
 
 <h2>Hallmarks on UK gold jewellery</h2>
 <p>Under the Hallmarking Act 1973, gold articles weighing 1 g or more must be hallmarked before they are sold as gold; articles under 1 g are exempt. A UK hallmark has three compulsory marks: the sponsor's mark, the metal and fineness mark, and the assay office mark. The date letter is now optional. There are four assay offices: London, Birmingham, Sheffield and Edinburgh.</p>
@@ -87,15 +86,14 @@ guide("how-to-buy-gold-in-the-uk", "How to Buy Gold in the UK: VAT Free Bars, CG
 
 <h2>Paying and identity checks</h2>
 <p>Expect dealers to ask for identification for large purchases, because businesses dealing in high value goods must follow money laundering rules. Pay by bank transfer or card so there is a record, and keep the invoice with the item's details.</p>
-<p>For how gains are worked out and reported when you sell, see <a href="/guides/how-to-pay-tax-on-selling-gold-in-the-uk/">capital gains tax on gold in the UK</a>. When you come to sell, see <a href="/guides/how-to-sell-gold-in-the-uk/">how to sell gold in the UK</a>.</p>''',
+<p>When you come to sell, see <a href="/guides/how-to-sell-gold-in-the-uk/">how to sell gold in the UK</a>.</p>''',
       faqs=[("Is there VAT on gold in the UK?", "Investment gold bars of at least 995 fineness and qualifying gold coins are exempt from VAT. Jewellery and other gold that does not meet HMRC's definition carry VAT."),
-            ("Which gold coins are free of capital gains tax in the UK?", "Britannias and sovereigns minted in 1837 or later, because HMRC treats them as sterling currency. Gains on foreign coins such as Krugerrands, on bars and on pre-1837 sovereigns can be taxable for UK residents."),
             ("How much is a gold sovereign worth in pounds?", _uk_faq_sov()),
             ("Does all gold jewellery in the UK have to be hallmarked?", "Gold articles weighing 1 g or more must be hallmarked before being sold as gold; articles under 1 g are exempt. There are four UK assay offices: London, Birmingham, Sheffield and Edinburgh."),
             ("Where is the safest place to buy gold in the UK?", "From the Royal Mint, an established bullion dealer with a physical address and published buy back prices, or a jeweller that displays the hallmarking dealer's notice.")],
       tools=[("/gold-price/gbp/", "Gold price in pounds"), ("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/karat-purity-converter/", "Karat and Purity Converter")],
-      keyfigs=[("Investment bar fineness", "995 or more"), ("Hallmark exemption", "Under 1 g of gold"), ("CGT free coins", "Britannia, sovereign")],
-      howto=_uk_steps, date="2026-12-07", updated="2026-12-15", cat="howto",
+      keyfigs=[("Investment bar fineness", "995 or more"), ("Hallmark exemption", "Under 1 g of gold"), ("VAT on investment gold", "None (exempt)")],
+      howto=_uk_steps, date="2026-12-07", updated="2026-12-20", cat="howto",
       corrections=[("2026-12-15", "The page said gold articles over 1 g must be hallmarked. Under the Hallmarking Act 1973 the exemption covers gold articles under 1 g, so articles of exactly 1 g must be hallmarked too; it now says so."), ("2026-12-13", "The page said all sovereigns are free of capital gains tax. HMRC treats only sovereigns minted in 1837 and later as sterling currency; it now says so.")],
       sources=[("HMRC: Gold acquisitions, imports, investments and VAT (VAT Notice 701/21), definition of investment gold", "https://www.gov.uk/guidance/gold-acquisitions-imports-investments-and-vat-notice-70121"),
                ("HMRC: Investment gold coins (VAT Notice 701/21A), updated 3 July 2026", "https://www.gov.uk/guidance/investment-gold-coins-and-vat-notice-70121a"),
