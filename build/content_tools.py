@@ -263,9 +263,17 @@ def _jewel_faq_chain():
             "<a href='/guides/how-much-is-a-14k-gold-chain-worth/'>How much is a 14K gold chain worth</a> covers the resale side.")
 
 
-tool_page("/tools/jewellery-price-calculator/", "Jewellery Price Calculator", "Jewellery Price Calculator: Gold Rate, Making Charges, Tax",
-          "Jewellery price calculator: weight and karat at today's gold rate, plus making charges (% or per gram), stones and GST or VAT, for the full bill.",
-          "Jewellery price calculator: gold rate, making charges and tax", jewel_lede(),
+def jewel_desc():
+    """Dated description (A41, row 33, 20 Dec): the gold value of 1 g of 18K at the reference spot price, then what the calculator adds."""
+    tail = "Add making charges (% or per gram), stones and GST or VAT to today's gold rate for the full jewellery bill."
+    if not REF:
+        return tail
+    return f'{REF["updated"].strftime("%d %b").lstrip("0")}: 1 g of 18K gold is worth {money_ref(ref_karat_g(18))}. ' + tail
+
+
+tool_page("/tools/jewellery-price-calculator/", "Jewellery Price Calculator", "Gold Jewellery Price Calculator With Making Charges and Tax",
+          jewel_desc(),
+          "Gold jewellery price calculator with making charges and tax", jewel_lede(),
           art.art_jewel(), ui.jewel_tool(),
           f'''<h2>The formula</h2>
 <p><strong>Total = gold value + making charge + stones and other charges + tax.</strong></p>
