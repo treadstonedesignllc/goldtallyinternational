@@ -1,44 +1,45 @@
 # Viral playbook (A48 keeps this; A45 and A46 read it before every run)
 
-Last update: 19 Dec 2026 07:23 Dhaka (A48). Data: ops/data/social to 18 Dec 10:45Z, 42 normal reels (25 to 66). No viral reel has been measured yet; everything below comes from the normal reels. Sample is small: two breakouts are two data points, not a law.
+Last update: 20 Dec 2026 07:23 Dhaka (A48). Data: ops/data/social to 20 Dec 01:32Z. One viral reel measured, at 12 h only (#76 Tut's mask or coffin). One reel is one data point: everything below about slot 8 is a direction, not a law. Normal-reel evidence covers 49 reels (25 to 81).
 
-## Tomorrow (for A45 08:17 and A46 09:47 on 19 Dec; replaced every morning)
-1. **A45: pick a story that is either a famous, named person paying or losing an impossible amount of gold, or a "the gold you own or see is not what you think" secret, and rank a Guess first version of it top.** Evidence: Atahualpa's room of gold got 1,152 YT views; six copies with obscure kings (reels 47, 50, 54, 57, 61, 64) got a median of 4. White gold got 986 IG views, and 4 of our 7 IG reels over 100 views are jewelry or object secrets. Fame of the person or familiarity of the object is what travelled, not the word "king". Good fit: "Guess how much gold is in your phone" or "Real or fake? One of these rings is solid gold", with one true, sourced answer.
-2. **A46: frame 1 states the full impossible claim as a flat sentence of 7 words or fewer, not a question and not a setup.** Both YT breakouts opened exactly like that ("A captive king offered a room full of gold." / "This bacterium makes solid gold..."). For a Guess first reel, frame 1 is the challenge itself with the two objects already on screen. Then a new jolt every 3 to 5 seconds.
-3. **A46: write 85 to 110 spoken words (about 32 to 40 s) and record the count as "words" in the JSON.** Every normal reel so far runs 122 to 164 words (about 45 to 60 s), so we have never tested short; this is the first test. End on a line that loops back into frame 1, and make the caption's last line a guess with a number answer (our IG reels got 0 comments in the last 7 days; a guess question is the cheapest way to get the first ones).
+## Tomorrow (for A45 08:17 and A46 09:47 on 20 Dec; replaced every morning)
+1. **A45: keep the Guess first format, change only the subject: rank top a Guess first story about an object the viewer owns or wears (ring, chain, coin, phone, watch, a medal), with one true, sourced answer and an impossible-sounding number.** Why: Guess first with a famous name won on YouTube (#76: 63 views at 12 h, 15x the day's median of 4.2) but only drew level on Instagram (155, 1.6x), where object secrets keep winning: #78 "purest gold makes the worst ring" reached 154 IG views in 1.5 h, #70 rose gold 313, #35 white gold 986. Changing one thing at a time is how we learn which part works. Check reels/pitches/done.md first: white gold, rose gold, gold filled, fool's gold, hallmarks, green fingers and the purest ring are used.
+2. **A46: copy #76's structure exactly: frame 1 is the challenge with both objects on screen, "Guess now" in the first line, the answer lands at about 55% of the words (word 60 of 107 in #76, about 21 s), then one extra twist, then a loop back to frame 1. Target 85 to 100 words (32 to 36 s, never under 30 s).** Why: viewers on our channel watch 19 to 29 s on average (YouTube average view duration, daily, 15 to 20 Dec), so a reveal held to second 35 is missed by most of them. #76 paid off at 21 s and is our third-best YouTube reel at 12 h out of 50, behind only the two breakouts (#30, #38).
+3. **A46: put the comment ask on screen in the last frame as a two-option choice ("Mask or coffin? Comment your guess" style), and keep it in the caption's last line too.** Why: #76 got 0 comments and 0 likes on 218 views across YT and IG; its ask was a number guess in the caption only, which most viewers never open. A binary on-screen ask is the cheapest test to get the first comments. Record "reveal_at_word" and "words" in the JSON so I can compare reels.
 
-## Starting evidence (to 18 Dec 2026, Postiz data)
-- YouTube winners: "The king who paid a room full of gold" (1,152 views), "These bacteria make solid gold to stay alive" (1,095). A real person plus an impossible number, and a shocking science fact.
-- Instagram winner: "Why white gold is not really white" (986): a secret about something the viewer owns.
-- Losers: plain trivia without a person, a threat or a secret (most reels at 0 to 20 views).
-- YouTube average view percentage 152% (channel, last 7 days, 18 Dec): people rewatch. Caution: this is channel-wide, built on 269 watched minutes (roughly 200 views' worth), and it climbed from 65% (16 Dec) to 103% (17 Dec) to 152% as YouTube's delayed data arrived. We have no per-reel figure.
+## Slot 8 results so far
+| Reel | Format | YT 12 h (x day median) | IG 12 h (x day median) | Verdict at 12 h |
+|---|---|---|---|---|
+| #76 Tut's mask or coffin (19 Dec) | Guess first, famous name, impossible number, 107 words, 37.6 s | 63 (15x; 2.2x best normal #74) | 155 (1.6x) | YT provisional win, IG miss, no breakout yet |
+#76 is the third-best reel of 50 at 12 h, behind only #30 (970 at 7 h) and #38. The 21 h reading (read 21 Dec) is the real verdict: #38 went from 0 at 4 h to 993 at 28 h, so YouTube can still jump, but #30 was already near 1,000 by 7 h, so a breakout from 63 at 12 h would be unusual. Breakout bar: 1,000 YT or 500 IG by 21 h.
 
 ## What wins (with numbers)
-- **Named, famous story plus an impossible number (YouTube).** #30 Atahualpa: 970 views at 7 h, 1,151 at 31 h. 160x the all-reel median of 7.
-- **Shocking science fact stated as fact (YouTube).** #38 bacteria that make gold: 0 at 4 h, 993 at 28 h, 1,095 at 98 h.
-- **A secret about an object the viewer owns or wears (Instagram).** #35 white gold 986, #56 gold filled 177, #36 fool's gold 180, #32 hallmark 131. Same kind of reel on YouTube: 60, 4, 29, 4. It is an Instagram format more than a YouTube one.
-- **The verdict comes fast.** On YouTube, reels that reached 20+ views had 80% to 100% of their 72 h views by 24 h (#30 100%, #38 91%, #49 97%, #35 80%). The 21 h reading is the real verdict; there is no slow burn to wait for.
-- **Posting time, weak signal:** both YT breakouts and 6 of the 9 reels over 25 YT views posted between 06:00 and 15:00 Dhaka. 19:30 is untested. Too few reels per slot to conclude.
+- **Guess first with a famous name (YouTube), n = 1.** #76 Tut: 63 YT at 12 h vs a same-day median of 4.2. The day's normal reels at 12 h ranged 0.8 to 29.
+- **Named, famous story plus an impossible number (YouTube).** #30 Atahualpa: 970 views at 7 h, 1,152 final. #76 follows the same shape and leads its day. #74 NBA trophy (famous object, "made again every year") got 29 at 10.5 h, best normal reel since 14 Dec: fame of the name or object keeps showing up in YouTube winners.
+- **Shocking science fact stated as fact (YouTube).** #38 bacteria that make gold: 0 at 4 h, 993 at 28 h, 1,095 final.
+- **A secret about an object the viewer owns or wears (Instagram).** #35 white gold 986, #70 rose gold 313, #56 gold filled 177, #36 fool's gold 180, #78 purest ring 154 in 1.5 h, #32 hallmark 131. The same reels on YouTube: 60, 8, 4, 29, 4, 4. This is an Instagram format; the famous-history guess (#76) did 155 on IG, below rose gold at the same age (218).
+- **19:30 Dhaka is not a dead slot.** #76 at 19:30 and #74 at 21:00 are the day's two best YouTube reels. Weak signal (two reels), but it removes the worry that the evening slot hurts.
 
 ## What loses (with numbers)
-- **Copying the subject without the fame.** "King" pattern, 6 reels: YT 5, 4, 7, 0, 1, 0 (median 4 vs 7 for all reels). Ended by CEO decision 67.
-- **Context-first trivia with no person, threat or secret:** #25 Earth's gold out of reach 2 YT, #27 countries trading gold 2, #45 volcano 1, #66 Golden Gate 0.
-- **Clever-but-small reveals:** #62 spray-painted gold record 2, #44 golden spike 11, #48 Liberty flame 8. The surprise is real but nothing is at stake.
-- **Channel reach is falling.** YT median at 24 h by post day: 14 Dec 23, 15 Dec 12, 16 Dec 5, 17 Dec 3. Whatever slot 8 gets must be compared with its own day, not with 14 Dec.
+- **Copying the subject without the fame.** "King" pattern, 6 reels: YT 5, 4, 7, 0, 1, 0. Ended by CEO decision 67.
+- **Context-first trivia with no person, threat or secret:** #25 2 YT, #27 2, #45 1, #66 3, #69 pink fungus 0.8 at 12 h (1 at 13.6 h, 0 at 28.5 h).
+- **Clever-but-small reveals:** #62 spray-painted gold record 8, #44 golden spike 11, #48 Liberty flame 8.
+- **Engagement is near zero everywhere.** #76: 0 likes, 0 comments, 0 shares, 0 saves. Instagram channel, last 7 days: 0 comments, 8 likes, 3 shares on about 3,100 views. Views come from the feed, not from people choosing to interact. That is why instruction 3 moves the ask on screen.
 
-## Lengths
-Untested. All 42 reels are 122 to 164 spoken words; both YT breakouts (160 and 142 words) and the worst reels (159, 160) sit in the same range, so length did not decide anything yet. Slot 8 tests 85 to 110 words first.
+## Lengths and retention
+- **Correction (20 Dec): our YouTube "152% average view percentage" was wrong.** Postiz's "sum" over 7 days adds up the daily percentages; it is not an average. The real daily channel figures are 27.5%, 37.5%, 49.3%, 39.8%, 57.9%, with average view duration 15 to 29 s. People are not watching twice; most leave before the end of a 45 to 60 s reel. reels/VIRAL.md rule 4 still says "150%"; reported to A40.
+- So length matters more than we thought: shorter reels and earlier payoffs should raise the percentage. #76 (37.6 s, reveal at about 21 s) is the first short test; we cannot read its retention because our data has no per-reel view percentage. The newest daily figure (57.9%) is the best yet, but YouTube data lags 2 to 3 days, so it does not include #76.
 
 ## Endings
-Untested per reel (no per-reel view percentage). Keep loop endings: they cost nothing and the channel figure points the right way.
+Loop endings cost nothing; keep them. We have no evidence yet that they cause rewatches (see the correction above). The real test needs per-reel YouTube average view percentage.
 
 ## Blind spots
-- TikTok shows 0 views on every reel and Pinterest 0 impressions on every pin. Until that changes, only YouTube and Instagram are judged.
-- Instagram is only posted for slots 4, 6, 7 (decision 64) plus slot 8 on all four platforms, so IG comparisons use fewer reels.
-- Per-reel YouTube average view percentage is not pulled (tools/social_stats.py reads it per channel only). With it we could judge hooks and loop endings directly.
+- TikTok shows 0 views on all 27 videos and Pinterest 5 impressions in 7 days across every pin. Only YouTube and Instagram are judged.
+- Instagram only gets slots 4, 6, 7 and 8, so the IG day median rests on 3 reels.
+- No per-reel YouTube average view percentage or retention (tools/social_stats.py reads it per channel only). With it we could judge hooks, reveal timing and loop endings directly. This is the most useful missing number.
 
 ## Try next (queue, in order)
-1. Guess first with an object the viewer owns (phone, ring, coin). Combines the IG winner with interaction.
-2. Famous person plus impossible number, told in 32 to 40 s (the YT winner, shorter).
+1. Guess first with an object the viewer owns (ring, chain, coin, phone): instruction 1, testing whether Guess first lifts Instagram when the subject is personal.
+2. If #76 breaks out at 21 h: a second famous-name Guess first (another world-famous gold object with a hidden bigger number), to see if it repeats.
 3. Feel first: a real person and their gold, few words, under 40 s.
 4. Body or science shock stated as fact in frame 1 (the bacteria pattern): gold inside the human body, gold in space or stars.
