@@ -123,7 +123,7 @@ Added 2026-12-20 by A13: pitches 111 to 122, every source opened today (web fetc
 - Visuals: boxes stamped with a crown sliding into a ship's hold by lantern light on "7,800 boxes"; a map line Cartagena to Odessa to Moscow with four little ships on "four ships"; part 2, a stack of gold bars shrinking bar by bar into rifles and crates on "spent", then an empty vault shelf on "never came back".
 - Note: politically sensitive war story: no side is the villain, no judgement words. Leave out the Stalin "ears" quote (only in a summary, not confirmed). Ship names differ between sources: do not name ships. Use "about three quarters" or 72.6%. "3,000 km" is a rough map distance: drop it unless the builder measures it, or say "far from home". Distinct from 52.json and #92 (a cargo lost at sea).
 
-### 112. Scientists turned lead into gold, for a split second (added 2026-12-20)
+### 112. Scientists turned lead into gold, for a split second (added 2026-12-20) USED 2026-12-20 slot 1 (82.json)
 - Format: science (Switzerland and France, CERN), channel YT and IG.
 - Hook: Scientists finally turned lead into gold, for a split second.
 - Learns: In May 2025 the ALICE team at CERN's Large Hadron Collider reported that lead nuclei passing very close to each other, without hitting, create electromagnetic fields so strong that they can knock three protons out of a lead nucleus. Lead has 82 protons; gold has 79. So the lead becomes gold. In Run 2 (2015 to 2018) about 86 billion gold nuclei were made at the four big LHC experiments.
