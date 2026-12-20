@@ -1,1 +1,294 @@
-{}
+{
+ "id": "sample-87",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "music": "rise",
+ "title": "There are two Rugby World Cup trophies",
+ "lesson": "The Webb Ellis Cup, presented to the Rugby World Cup winners since the first tournament in 1987, is sterling silver gilded in gold, a reproduction of a trophy believed to date from around 1740 (World Rugby). In August 2011 the IRB's Head of Rugby World Cup, Kit McConnell, revealed that two versions existed; both were acquired before the 1987 tournament and are used interchangeably, only one at a time, and both have been held by winning captains (NZHistory, ODT, RNZ). The 2011 tournament's chief executive said he had only just found out (RNZ).",
+ "surprise": "The Rugby World Cup has two identical gold-covered cups, used interchangeably since 1987, and even the 2011 tournament's chief executive only learned it that week.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "stadium",
+   "camera": "punch",
+   "prop": {
+    "type": "twincups",
+    "pos": "right",
+    "size": 400,
+    "two_cue": "two!"
+   },
+   "title": "There are two Rugby World Cup trophies.",
+   "highlight": [
+    "two"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "left",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "isn't",
+     "s": "whoosh"
+    },
+    {
+     "at": "two!",
+     "s": "impact"
+    }
+   ],
+   "say": "There isn't one Rugby World Cup trophy. There are two!"
+  },
+  {
+   "type": "story",
+   "setting": "stadium",
+   "prop": {
+    "type": "twincups",
+    "pos": "right",
+    "size": 340,
+    "two_cue": "which"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "left",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally",
+    "text": "So which one do champions lift?"
+   },
+   "sfx": [
+    {
+     "at": "which",
+     "s": "whoosh2"
+    },
+    {
+     "at": "out.",
+     "s": "ding"
+    }
+   ],
+   "say": "So which one do champions actually lift? Let's find out."
+  },
+  {
+   "type": "webb",
+   "mode": "gild",
+   "title": "The Webb Ellis Cup",
+   "not_cue": "not",
+   "silver_cue": "silver,",
+   "coat_cue": "coat",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "not",
+     "s": "impact"
+    },
+    {
+     "at": "silver,",
+     "s": "whoosh"
+    },
+    {
+     "at": "coat",
+     "s": "coin"
+    }
+   ],
+   "say": "It's called the Webb Ellis Cup. But it's not solid gold. It's silver, with a coat of gold on top."
+  },
+  {
+   "type": "webb",
+   "mode": "history",
+   "title": "Old design, young tournament",
+   "design_cue": "1740.",
+   "lift_cue": "lifted",
+   "year_cue": "1987.",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "1740.",
+     "s": "pop"
+    },
+    {
+     "at": "lifted",
+     "s": "riser"
+    },
+    {
+     "at": "1987.",
+     "s": "ding"
+    }
+   ],
+   "say": "Its design copies a cup from around 1740. Champions have lifted it since the very first tournament, in 1987."
+  },
+  {
+   "type": "webb",
+   "mode": "reveal",
+   "title": "Then came the surprise",
+   "camera": "punch",
+   "date_cue": "August",
+   "two_cue": "two",
+   "both_cue": "Both",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer",
+    "emote": "exclaim"
+   },
+   "sfx": [
+    {
+     "at": "August",
+     "s": "whoosh"
+    },
+    {
+     "at": "two",
+     "s": "impact"
+    },
+    {
+     "at": "Both",
+     "s": "pop"
+    }
+   ],
+   "say": "Then, in August 2011, the organisers revealed there were two cups! Both were acquired before the first tournament."
+  },
+  {
+   "type": "webb",
+   "mode": "news",
+   "title": "Big news, even inside",
+   "headline": "TWO CUPS?!",
+   "chief_cue": "chief",
+   "found_cue": "found",
+   "who_label": "Tournament chief",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "sfx": [
+    {
+     "at": "Even",
+     "s": "whoosh2"
+    },
+    {
+     "at": "chief",
+     "s": "pop"
+    },
+    {
+     "at": "found",
+     "s": "impact"
+    }
+   ],
+   "say": "Even the chief executive of that year's tournament said he had only just found out!"
+  },
+  {
+   "type": "webb",
+   "mode": "swap",
+   "title": "Which one is the real one?",
+   "orig_cue": "original.",
+   "swap_cue": "interchangeable,",
+   "one_cue": "one",
+   "both_cue": "both",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "original.",
+     "s": "impact"
+    },
+    {
+     "at": "interchangeable,",
+     "s": "whoosh"
+    },
+    {
+     "at": "one",
+     "s": "pop"
+    },
+    {
+     "at": "both",
+     "s": "coin"
+    }
+   ],
+   "say": "Officially, there is no original. The cups are interchangeable, only one is used at a time, and both have been held up by winning captains."
+  },
+  {
+   "type": "webb",
+   "mode": "which",
+   "title": "So what are you watching?",
+   "say_cue": "say",
+   "lift_cue": "lifts",
+   "two_cue": "two",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point",
+    "emote": "idea"
+   },
+   "sfx": [
+    {
+     "at": "say",
+     "s": "pop"
+    },
+    {
+     "at": "lifts",
+     "s": "riser"
+    },
+    {
+     "at": "two",
+     "s": "ding"
+    }
+   ],
+   "say": "And organisers don't say which is which. So when a captain lifts it, you can't know which of the two you're seeing!"
+  },
+  {
+   "type": "end",
+   "line": "Two cups, one trophy",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "There are two Webb Ellis Cups. The Rugby World Cup trophy is sterling silver covered in gold, not solid gold, and its design copies a cup from around 1740. In August 2011 the organisers revealed that two versions exist, both acquired before the first tournament in 1987. They are used interchangeably, only one at a time, and both have been held up by winning captains. Even the chief executive of the 2011 tournament said he had only just found out.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#rugby",
+  "#rugbyworldcup",
+  "#trophy",
+  "#didyouknow",
+  "#goldfacts"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-plated-vs-gold-filled-vs-vermeil/?utm_source=instagram&utm_medium=social&utm_campaign=tally-two-rugby-cups",
+ "sources": [
+  "World Rugby, The Webb Ellis Cup (opened by the slot 5 builder 2026-12-20 via search then fetch): \"Made of sterling silver, gilded in gold\"; \"made in 1906 by the Garrards silversmiths\"; \"a reproduction of a trophy believed to have been made around 1740\"; \"Paul de Lamerie\". https://www.world.rugby/news/306717",
+  "NZHistory, Webb Ellis Cup (opened 2026-12-20): \"the gilded silver trophy\"; \"a 1906 trophy based on a 1740 design\"; \"In August 2011 Kit McConnell, the IRB's Head of Rugby World Cup, revealed that two versions of the trophy existed.\"; \"Both had been acquired before the 1987 tournament and they were used interchangeably.\" https://nzhistory.govt.nz/media/photo/webb-ellis-cup",
+  "Otago Daily Times, 18 Aug 2011, Rugby: Double-take over World Cup (opened 2026-12-20): McConnell, \"There is no original cup as such, they are interchangeable and we don't distinguish between the two\"; \"only one is ever used at any given point in time\"; \"Both have been used at past tournaments and both have been in the hands of winning captains and teams.\" https://www.odt.co.nz/sport/rugby/rugby-double-take-over-world-cup",
+  "RNZ, 18 Aug 2011, There's not just one Rugby World Cup (opened 2026-12-20): \"Rugby World Cup 2011 chief executive Martin Snedden says he only found out on Thursday that two trophies exist\"; McConnell \"says there is no original Cup and both were acquired before the first tournament in 1987\". https://www.rnz.co.nz/news/national/82825/there's-not-just-one-rugby-world-cup",
+  "Wikipedia, Webb Ellis Cup (opened 2026-12-20): \"has been presented to the winner of the Rugby World Cup since the first competition in 1987\"; \"There are two official Webb Ellis Cups, which are used interchangeably.\" Maker (Garrard vs Carrington) and year (1906 vs 1911) differ between sources, so neither is in the voice. https://en.wikipedia.org/wiki/Webb_Ellis_Cup"
+ ]
+}

@@ -846,6 +846,28 @@ function gramMarkup(n, opts) {
     '<rect x="-12" y="-6" width="24" height="16" rx="4" fill="' + HF + '" stroke="' + HI + '" stroke-width="3"/></g></g>';
   return defs + base + '<g class="grbody">' + body + cracks + '</g>' + horn;
 }
+/* A generic two-handled gilt cup on a dark plinth (87.json, two Rugby World Cup trophies). Not a copy of the real trophy: no marks, no names.
+   Base centre at 0,0, rim near -400, handles reach about +-200. metal: "gold" (gilded) | "silver" (the silver body under the gilding). */
+function webbCupMarkup(n, metal) {
+  const gold = metal !== "silver";
+  const F = gold ? "url(#wbg" + n + ")" : "url(#wbs" + n + ")", INK = gold ? "#7A5210" : "#5E6672", HI = gold ? "#FFF6D2" : "#FFFFFF", RIM = gold ? "#FFF0B8" : "#EEF1F5";
+  const defs = '<defs><linearGradient id="wbg' + n + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient>' +
+    '<linearGradient id="wbs' + n + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".5" stop-color="#C9D0DA"/><stop offset="1" stop-color="#7E8794"/></linearGradient></defs>';
+  return defs +
+    '<rect x="-112" y="-54" width="224" height="54" rx="8" fill="#1E2436" stroke="#0E1222" stroke-width="5"/><rect x="-112" y="-40" width="224" height="8" fill="#C9A24B" opacity=".8"/>' +
+    '<path d="M-84 -54 L84 -54 Q66 -86 30 -96 L-30 -96 Q-66 -86 -84 -54Z" fill="' + F + '" stroke="' + INK + '" stroke-width="5" stroke-linejoin="round"/>' +
+    '<rect x="-17" y="-160" width="34" height="66" rx="6" fill="' + F + '" stroke="' + INK + '" stroke-width="5"/>' +
+    '<ellipse cx="0" cy="-132" rx="36" ry="15" fill="' + F + '" stroke="' + INK + '" stroke-width="5"/>' +
+    '<path d="M-114 -360 C-200 -372 -214 -262 -124 -236" stroke="' + INK + '" stroke-width="26" fill="none" stroke-linecap="round"/><path d="M-114 -360 C-200 -372 -214 -262 -124 -236" stroke="' + F + '" stroke-width="16" fill="none" stroke-linecap="round"/>' +
+    '<path d="M114 -360 C200 -372 214 -262 124 -236" stroke="' + INK + '" stroke-width="26" fill="none" stroke-linecap="round"/><path d="M114 -360 C200 -372 214 -262 124 -236" stroke="' + F + '" stroke-width="16" fill="none" stroke-linecap="round"/>' +
+    '<circle cx="-176" cy="-300" r="14" fill="' + F + '" stroke="' + INK + '" stroke-width="5"/><circle cx="176" cy="-300" r="14" fill="' + F + '" stroke="' + INK + '" stroke-width="5"/>' +
+    '<path d="M-124 -400 C-124 -268 -84 -176 0 -164 C84 -176 124 -268 124 -400Z" fill="' + F + '" stroke="' + INK + '" stroke-width="6" stroke-linejoin="round"/>' +
+    '<path d="M-118 -318 Q0 -296 118 -318" stroke="' + INK + '" stroke-width="5" fill="none" opacity=".7"/><path d="M-104 -250 Q0 -232 104 -250" stroke="' + INK + '" stroke-width="5" fill="none" opacity=".6"/>' +
+    [-80, -40, 0, 40, 80].map(x => '<path d="M' + x + ' -312 Q' + (x + 10) + ' -284 ' + x + ' -258" stroke="' + INK + '" stroke-width="4" fill="none" opacity=".5"/>').join("") +
+    '<ellipse cx="0" cy="-400" rx="126" ry="20" fill="' + RIM + '" stroke="' + INK + '" stroke-width="6"/><ellipse cx="0" cy="-398" rx="104" ry="12" fill="' + INK + '" opacity=".35"/>' +
+    '<path d="M-84 -370 Q-90 -270 -44 -200" stroke="' + HI + '" stroke-width="12" fill="none" opacity=".55" stroke-linecap="round"/>';
+}
+
 function prop(type, label) {
   const lab = label ? `<text x="200" y="380" text-anchor="middle" font-family="Inter" font-weight="800" font-size="40" fill="#F7F1E3">${label}</text>` : "";
   const P = {
@@ -991,6 +1013,10 @@ function prop(type, label) {
       `<g class="smbox" opacity="0"><rect x="105" y="216" width="190" height="64" rx="12" fill="#1B120C" fill-opacity=".8" stroke="#FFFFFF" stroke-width="5" stroke-dasharray="12 9"/><text x="200" y="260" text-anchor="middle" font-family="Inter" font-weight="900" font-size="36" fill="#FFFFFF">no mark</text></g>` +
       `<g class="smlens" opacity="0"><path d="M60 60 L110 112" stroke="#7A5514" stroke-width="22" stroke-linecap="round"/><path d="M60 60 L110 112" stroke="#C9A24B" stroke-width="15" stroke-linecap="round"/><circle cx="0" cy="0" r="72" fill="#FFFFFF" fill-opacity=".14" stroke="#C9A24B" stroke-width="14"/><path d="M-40 -26 Q-28 -50 0 -54" stroke="#FFFFFF" stroke-width="7" fill="none" stroke-linecap="round" opacity=".7"/></g>` +
       `<g class="smtick" opacity="0"><circle cx="330" cy="70" r="52" fill="#3FA86A" stroke="#FFFFFF" stroke-width="6"/><path d="M306 70 L324 90 L356 52" stroke="#FFFFFF" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>`,
+    twincups: `<defs><radialGradient id="ptcg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".7"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
+      `<ellipse class="tcglow" cx="200" cy="230" rx="195" ry="190" fill="url(#ptcg)" opacity=".5"/>` +
+      `<g class="tc2" opacity="0"><g transform="scale(.5)">${webbCupMarkup("ptc2", "gold")}</g></g><g class="tc1"><g transform="scale(.5)">${webbCupMarkup("ptc1", "gold")}</g></g>` +
+      `<g class="tctag" opacity="0"><rect x="268" y="18" width="120" height="78" rx="20" fill="#E5534B" stroke="#7A1E18" stroke-width="5"/><text x="328" y="74" text-anchor="middle" font-family="Inter" font-weight="900" font-size="52" fill="#FFFFFF">x2</text></g>`,
     bar: `<path d="M70 250 L120 120 L300 120 L350 250Z" fill="#E3B54A" stroke="#A8761C" stroke-width="6"/><path d="M120 120 L300 120 L280 150 L140 150Z" fill="#FFF0B8" opacity=".6"/><text x="210" y="215" text-anchor="middle" font-family="Inter" font-weight="800" font-size="34" fill="#7A5514">999.9</text>`
   };
   const own = type === "phone" || (type === "magnifier" && String(label || "").trim().length <= 8);
