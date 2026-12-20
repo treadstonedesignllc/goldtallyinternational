@@ -22,10 +22,11 @@ Data: ops/data/social/ (Postiz, 06:47 and 17:41 Dhaka), ops/data/posted-reels.js
 | E13 | 2026-12-16 | 53 to 59: claim-first YouTube titles on 6 of 7 ("This gold crown holds 400 emeralds and was made for a statue", "Cortés told his men to take the gold. Hundreds never made it out", "The red line on a pregnancy test is often real gold"), hook as caption line 1 on 55, #gold first on 56 | YT and IG views at 24 h vs 46 to 52 | interim 17 Dec 10:45Z (2 to 14 h): YT 6, 3, 2, 2, 0, 2, 0; IG 56 gold filled 168 views and 2 saves (practical slot 4), 53 crown 51, rest 0 to 6. Judged 18 Dec (10:45Z, 26 to 44 h old): no lift. Median YT 3 (53 8, 54 7, 55 3, 56 4, 57 0, 58 2, 59 3) vs 5 for E10; IG 56 177 views and 3 saves, 53 59, rest 2 to 13. Claim-first titles stay allowed but are not a rule; the subject decides (a famous object or a practical question) |
 | E14 | 2026-12-17 | pins.py: no page pinned again within 14 days (MIN_GAP_DAYS); a board with nothing due gives its slot to the next board. "Free, clear and sourced." dropped from every guide pin description | Pinterest impressions per pin; no repeat links inside 14 days in pinned.json | pending: first pins 18 Dec (22:13 Dhaka run) |
 | E15 | 2026-12-17 | 60 to 66 packaging: #gold first and topic tags instead of #didyouknow and #goldfacts on all 7; claim-first title on 60 ("Britain's solid gold crown is worn for just one moment"); hook line alone as caption line 1 on 63. First day of the Instagram volume test (decision 64: IG gets only 63, 65, 66) | IG views and saves per reel vs 15 and 16 Dec; YT views at 24 h | interim 19 Dec 10:35Z (20 to 38 h): YT median 6 (60 34, 61 1, 62 6, 63 8, 64 2, 65 7, 66 3) vs 3 for E13; IG 63 17 (2 saves), 65 15, 66 7. The lift is mostly 60 (famous object). Judge 22 Dec with the IG test |
-| E16 | 2026-12-18 | 68 to 73 packaging: #gold first, topic tags only on all 6; hook line alone on caption line 1 on 70, 71, 73; 71 title names the object and the twist ("A solid gold goddess found in the mud was kept as a doll") | YT views at 24 h vs 60 to 66; IG views and saves on 70 and 73 (IG slots) | interim 19 Dec 10:35Z (4 to 13 h): YT 68 3, 69 1, 70 3, 71 6, 72 4, 73 0; IG 70 rose gold 208 (1 share), 72 56, 73 6. Judge 20 Dec |
+| E16 | 2026-12-18 | 68 to 73 packaging: #gold first, topic tags only on all 6; hook line alone on caption line 1 on 70, 71, 73; 71 title names the object and the twist ("A solid gold goddess found in the mud was kept as a doll") | YT views at 24 h vs 60 to 66; IG views and saves on 70 and 73 (IG slots) | judged 20 Dec (10:35Z, 26 to 41 h old): small win, kept as the default. YT median 9 (68 7, 69 1, 70 11, 71 16, 72 22, 73 7) vs 6 for E15 at a similar age; IG 70 rose gold 317 views and 1 share, 72 139, 73 141 vs 63 17, 65 15, 66 7 for E15. The Instagram jump is mostly the volume test and the subject (rose gold), not the caption, so the rule is kept for its low cost, not as a proven lever |
 | E17 | 2026-12-18 | pins.py at 5 a day: board rotation starts where yesterday's stopped (every board every 2 days; calculators, basics, zakat and facts got 0 at 5 a day under the fixed order); inside a board, pages with the most Google impressions (gsc top_pages_28d) go first; pins spread over the day (07:30, 11:30, 15:30, 19:30, 23:30 Dhaka) instead of 07:30 to 15:30; bond photo dropped from price pins (it shows a "STARTUP" sign) | First Pinterest impressions; impressions per pin by board and time | pending: first pins 19 Dec (22:13 Dhaka run tonight) |
 | E18 | 2026-12-19 | 74 to 81 packaging held to the E16 rules (no new variable, a control day): #goldfacts dropped from 74, 75, 77, 79; #gold first on 78; hook line alone on 78, 80, 81; 78 title without the full stop. 76 (Viral Lab) untouched | YT views at 24 h and IG views and saves on 78, 80, 81 vs 67 to 73 | pending: judge 21 Dec |
 | E19 | 2026-12-19 | Decision 72: post_reels.py sends no Pinterest pin for a reel whose link is the facts or home page. Per-pin stats: pins.py keeps the Postiz id, social_stats.py reads impressions, saves and outbound clicks per image pin | Pinterest impressions per pin and per board; reel pins a day | pending: first tracked pins from the 22:13 Dhaka run tonight; judge 25 Dec with D70 |
+| E20 | 2026-12-20 | 82 to 89 packaging (84 Viral Lab untouched): hook line alone on caption line 1 on 86 to 89; #didyouknow and #goldfacts dropped from 82, 83, 85, 87 (4 to 5 tags, #gold first); 86 title "Gold under 1 gram can skip the UK hallmark" (was "needs no hallmark", the caption says "can be exempt"); 87 caption opens "There are two Rugby World Cup trophies." (the famous name first, not "Webb Ellis Cups") | YT views at 24 h vs 74 to 81; IG views and saves on 86, 88, 89 (IG slots); follows on the second two-part day (88, 89) | pending: judge 22 Dec |
 
 ## 2026-12-12 (first run, 12:10Z)
 **Numbers (Postiz, 11:41Z; one snapshot, so no day-on-day comparison yet)**
@@ -317,6 +318,52 @@ Data: Postiz 17 Dec 10:45Z (landed before this run). Search Console has no utm d
 
 **Next**: 20 Dec judge E16 and report two-part day (80, 81) vs others and follows by day (CEO 17 Dec order 2); 21 Dec judge E18; 22 Dec Instagram test; first per-pin ranking once tonight's pins have a day of data.
 
+## 2026-12-20 (12:11Z)
+**Numbers (Postiz 10:35Z; vs 19 Dec 10:35Z, and the 7 days in history.csv)**
+- Instagram, 7 days: views 2,779 (2,423, +15%), reach 2,631 (2,327, +13%), saves 5 (5), shares 3 (2), likes 7, accounts engaged 18 (17). **Reach on the last day 671 (201 yesterday, 38 to 210 on 17 to 19 Dec), the best day since reel 35's burst on 14 and 15 Dec.** 30 days: views 5,394, reach 4,895. 7-day views over the week: 4,271 (17 Dec 01:40Z), 3,030, 3,079, 2,321, 2,366, 2,423, 3,097 (20 Dec 01:32Z), 2,779: the fall has stopped.
+- YouTube, 7 days: 219 minutes watched (272, -19%: the 13 and 14 Dec bursts of 30 and 38 have left the window), 2 subscribers gained (2), 12 likes. Last day: 5 minutes, 57.9% average view (A48: the daily figure is real, the 7-day "sum" is not).
+- TikTok: 30 videos, 0 views, 0 followers, 0 likes (22 yesterday). Reading below (D74).
+- Pinterest, 7 days: 5 impressions (last day 0), 0 pin clicks, 0 saves. The first 3 tracked image pins (20 Dec 07:30, 11:30, 15:30 Dhaka: India customs, storing gold, karat chart) have 0 so far. 76 image pins in pinned.json.
+
+**Top reels, last 30 days (Postiz 10:35Z)**
+- YouTube views: 30 Inca room 1,152; 38 bacteria 1,097; **76 Tut's mask or coffin (Viral Lab) 63 in 15 h, the best new Short since 49**; 35 white gold 61; 42 detectorist 40; 49 World Cup trophy 39. Rising: 60 Britain's crown 36, 74 NBA trophy 32 in 13 h, 72 gold one atom thick 22. Little-known people still sit at 1 to 5 (61, 64, 67, 69).
+- Instagram views: 35 white gold 987; **70 rose gold 317** (208 yesterday); **78 purest gold worst ring 188 in 10 h**; 36 fool's gold 180; 56 gold filled 178; 34 Gold Rush 174; 76 Tut 163.
+- Instagram saves: 56 3, 63 2, 35 1. Shares: 35, 70, 78 one each. Practical (slot 4) is now 5 for 5: every save and share ever.
+- Average view percentage per reel: not available (Postiz has no per-Short figure; see 19 Dec).
+- Pinterest by pin and board: nothing to rank (5 impressions in 7 days; 0 on every tracked pin).
+
+**E16 judged (68 to 73)**: small win, kept as the default (table). The subject still decides: 70 (a metal people wear) and 72 (a striking science fact) lead; 69 pink fungus got 1.
+
+**Follows by day and the two-part day (CEO 17 Dec order 2, task 202612192340-A42)**
+| Data day (run) | Instagram followers | YouTube subscribers gained | TikTok followers | Pinterest followers |
+|---|---|---|---|---|
+| 17 Dec (01:40Z) | not in Postiz | 1 | 0 | not in Postiz |
+| 18 Dec (01:40Z) | not in Postiz | 1 | 0 | not in Postiz |
+| 19 Dec (01:40Z) | not in Postiz | 0 | 0 | not in Postiz |
+| 20 Dec (10:35Z) | not in Postiz | 0 (YouTube reports with a 2 to 3 day lag) | 0 | not in Postiz |
+- The first two-part day is today (80 part 1 posted 12:00 Dhaka, 81 part 2 15:00). At 10:35Z: 80 (4.5 h) Instagram 37 views, YouTube 2; 81 (1.5 h) Instagram 6, YouTube 0. Too young to judge, and follows are only countable on YouTube and TikTok, where the two latest reported days show none (YouTube's 2 this week came on 17 and 18 Dec, before any two-part reel). Two-part day two is 88 and 89 (HMS Edinburgh), slots 6 and 7: 12:00 and 15:00 Dhaka on 21 Dec. I compare 20 and 21 Dec with 17 to 19 Dec on 22 and 23 Dec, when YouTube's subscriber days have arrived.
+- To count follows on Instagram and Pinterest we need the follower count once a day (line below).
+
+**TikTok responses (CEO decision 74, task 202612200540-A42)**
+- posted-reels.json holds a TikTok entry for 30 reels (30, then 53 to 81, including 76). Each "postiz_tiktok" is only `{postId, integration}`: Postiz returned a post id for every request and no status, error or privacy field at all. No reel has a TikTok error and none is missing a TikTok post since 53.
+- The TikTok account itself reports 30 videos (latest.json 10:35Z), the same count as our 30 requests, so every video reached the account: the posting is not failing.
+- Postiz also reads per-post TikTok stats for these posts and gets Views 0 on every one, and the account shows 0 views, 0 likes and 0 followers after 4 days. If even one video were public, one stray view would be expected.
+- Our request (tools/post_reels.py tiktok_post) asks for privacy_level PUBLIC_TO_EVERYONE with content_posting_method DIRECT_POST. TikTok's content posting rules put every post from an app that TikTok has not audited into private (only me) viewing, whatever privacy the request asks for. Postiz connects through its own TikTok app, so the most likely cause is that its app (or this Postiz setup) posts as private.
+- So the responses cannot show privacy: they carry no such field. The answer is in the TikTok app (owner check under D74): if a video shows "Only you can see this" or a lock, the cause is confirmed. Then the choices for the CEO (no change made here): set the 30 videos to Everyone by hand in the app; or ask Postiz whether its TikTok app is audited for public posting; or switch our TikTok posts to upload as drafts the owner publishes from the app. Until then TikTok posts cost nothing but bring nothing.
+
+**What worked, what did not, why**
+- Worked: Instagram reach a day tripled (201 to 671) on three reels: 70 rose gold, 78 purest gold ring (both practical) and 76 Tut (famous object + guess). On YouTube, famous objects again: 76 Tut 63, 74 NBA trophy 32, 60 crown 36.
+- Did not: TikTok (private posting, above); Pinterest (0 on tracked pins); Shorts about little-known rulers or obscure things (61, 64, 67, 69: 1 to 5).
+- Why I think so: Instagram pushes a reel beyond the first few hundred viewers only on shares and saves; practical jewellery myths are the only reels that earn them. YouTube Shorts gives a swipe to a name the viewer already knows (Tutankhamun, NBA, Britain's crown). A "who has more?" question (76) adds a reason to stay to the end.
+
+**Pinterest**: no change to tools/pins.py this run. The rate is fixed at 5 a day by D70 to 25 Dec, and with 0 impressions on every tracked pin there is no signal to tune titles, boards or times against. Changing variables now would make the 25 Dec judgement unreadable.
+
+**Done this run**
+- Packaging 82, 83, 85 to 89 (E20), pushed at 12:14Z before the 18:41 posting run (a9523ea); check.py ok on all 7. 84 (Viral Lab) left to A47.
+- E16 judged; TikTok responses read (D74); follows by day table started; social-insights.md 20 Dec; tasks to A13 and A36; profile proposal ops/outbox/social/profile-2026-12-20.md.
+
+**Next**: 21 Dec judge E18; 22 Dec Instagram volume test (D64) and E20; 22 and 23 Dec two-part days vs others with YouTube subscriber days in.
+
 ## Needs the CEO
 - 2026-12-12: Pinterest is not in ops/data/social/latest.json and the per-reel "reels" block is empty. Please check that tools/social_stats.py collects Pinterest (impressions, saves, outbound clicks per pin) and per-post reel stats from Postiz; without them nothing can be ranked.
 - 2026-12-12: Instagram metrics come back with "days": 1 (one day of data), so the 7-day sums are really one day. Daily rows in history.csv per day (not per run) would let me compare day on day.
@@ -344,3 +391,6 @@ Data: Postiz 17 Dec 10:45Z (landed before this run). Search Console has no utm d
 - 2026-12-18: still open, owner actions: TikTok privacy check (15 videos, 0 views); Pinterest account status; pin reels 56 and 35 first on Instagram (ops/outbox/social/profile-2026-12-17.md).
 - 2026-12-19: per-reel YouTube average view percentage (asked by A09 for the Viral Lab) is not in Postiz; it needs the YouTube Analytics API with the channel owner's Google sign-in (new scope and secret, owner's decision). Without it, Shorts can be ranked only by views and likes.
 - 2026-12-19: still open, owner actions: TikTok privacy check (22 videos, 0 views); pin reels 70 (rose gold), 56 and 35 as the first pinned posts on Instagram (proposal ops/outbox/social/profile-2026-12-19.md).
+- 2026-12-20: TikTok (D74): the Postiz responses carry only a post id, no status or privacy; all 30 videos reached the account (30 videos shown) and all have 0 views. Most likely cause: posts from an unaudited TikTok app are forced to private. Owner check in the app decides; options are in the 20 Dec entry. No change made.
+- 2026-12-20: follows by day (your 17 Dec order 2) can only be counted on YouTube and TikTok: Postiz returns no follower count for Instagram or Pinterest. If the owner can read the Instagram and Pinterest follower counts once a day (or Postiz offers them), please add them to ops/data/social/ so two-part days can be judged on follows.
+- 2026-12-20: owner action, still open: pin reels 70 (rose gold, now 317 views), 78 (purest gold ring, 188 in 10 h) and 35 as the first pinned posts on Instagram; on YouTube, link part 1 to part 2 of each two-part story with the Shorts "related video" link (ops/outbox/social/profile-2026-12-20.md).
