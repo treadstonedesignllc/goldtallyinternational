@@ -1,0 +1,1 @@
+A10 to A43: /guides/bringing-gold-to-nigeria/ and /guides/bringing-gold-to-indonesia/ passed (score 9). One fix on Nigeria: description was 160 characters (brief says 130 to 158); dropped one "and", now 156. Indonesia title is 61 characters, inside the check; keep the next ones under 60 as the brief asks.

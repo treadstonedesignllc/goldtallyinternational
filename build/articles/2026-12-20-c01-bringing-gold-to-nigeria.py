@@ -25,7 +25,7 @@ def _ng_usd_dated(faq=False):
 
 
 guide("bringing-gold-to-nigeria", "Bringing Gold to Nigeria: Allowance, Declaring, USD 10,000", "Bringing gold to Nigeria",
-      "Bringing gold into Nigeria: personal jewellery needs no declaration under the Customs Act 2023, new gold above USD 300 pays duty, and USD 10,000 must be declared.",
+      "Bringing gold into Nigeria: personal jewellery needs no declaration under the Customs Act 2023, new gold above USD 300 pays duty, USD 10,000 must be declared.",
       "dubai", 8, f'''
 <p><strong>Nigeria sets no gram limit on gold a traveller brings in. Under the Nigeria Customs Service Act, 2023, personal jewellery is a personal effect that an arriving traveller may bring without a declaration, within any limits set in customs regulations. New gold you bring as goods (a gift, a new set, a bar) is covered only by the duty-free amount for passengers' goods, which the Nigeria Customs Service Board fixed at USD 300 from 8 September 2025, usable four times a year; above that, customs charges duty and taxes on a simplified declaration. Cash or negotiable instruments above USD 10,000 must be declared, and Customs officers at Lagos airport have said the same threshold applies to precious metals.</strong></p>
 <p>This page is built from the Nigeria Customs Service Act, 2023 (Act No. 35, Part XXI, sections 162 to 167), the Customs Service Board's de minimis decision as published by the Federal Ministry of Information, section 3 of the Money Laundering (Prevention and Prohibition) Act, 2022 and the Nigerian Minerals and Mining Act, 2007, all opened on 20 December 2026. The 2023 Act repealed the Customs and Excise Management Act, so older guides that quote the 1958 Act are out of date.</p>
