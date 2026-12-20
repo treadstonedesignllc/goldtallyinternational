@@ -1,42 +1,43 @@
 {
-  "_note": "Owned by A38 Voice Director. The series has ONE voice: series_voice (Tally). Do not change it without the owner's approval; see reels/CHARACTER.md. Pronunciations replace one word with a one-word respelling so captions stay in sync.",
-  "voice_id": "IKne3meq5aSn9XLyUdCD",
-  "model_id": "eleven_flash_v2_5",
-  "voice_settings": {
-    "stability": 0.32,
-    "similarity_boost": 0.8,
-    "style": 0.55,
-    "use_speaker_boost": true,
-    "speed": 1.12
-  },
-  "pronunciations": {
-    "BAJUS": "Ba-joos",
-    "IBJA": "Eye-bee-jay-ay",
-    "LBMA": "El-bee-em-ay",
-    "HUID": "Aitch-you-eye-dee",
-    "BIS": "Bee-eye-ess",
-    "Vermeil": "Vermay",
-    "vermeil": "vermay",
-    "tael": "tail",
-    "Colchis": "Kol-kiss",
-    "Svaneti": "Svah-neh-tee",
-    "eGoli": "eh-GOH-lee",
-    "Witwatersrand": "Wit-waters-rand",
-    "Nader": "Nah-der"
-  },
-  "cast": {
-    "narrator": "JBFqnCBsd6RMkjVDRZzb",
-    "tally": "IKne3meq5aSn9XLyUdCD",
-    "mira": "XrExE9yKIg1WjnnlVkGX",
-    "aisha": "pFZP5JQG7iQjIQuC4Bku",
-    "dev": "pNInz6obpgDQGcFmaJgB",
-    "karim": "onwK4e9ZLuTAKqWW03F9",
-    "sam": "N2lVS1w4EtoT3dr4eOWO",
-    "leo": "TX3LPaxmHKxFdv7VOQHJ",
-    "ada": "XB0fDUnXU5powFXDhCwa",
-    "omar": "onwK4e9ZLuTAKqWW03F9",
-    "yuki": "cgSgspJ2msm6clMCkdW9"
-  },
-  "series_voice": "tally",
-  "_model_note": "Owner decision 13 Dec 2026: Flash v2.5 (0.5 credit per character, half the cost of Multilingual v2). Same Tally voice ID."
+ "_note": "Owned by A38 Voice Director. The series has ONE voice: series_voice (Tally). Do not change it without the owner's approval; see reels/CHARACTER.md. Pronunciations replace one word with a one-word respelling so captions stay in sync.",
+ "voice_id": "IKne3meq5aSn9XLyUdCD",
+ "model_id": "eleven_flash_v2_5",
+ "voice_settings": {
+  "stability": 0.32,
+  "similarity_boost": 0.8,
+  "style": 0.55,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "pronunciations": {
+  "BAJUS": "Ba-joos",
+  "IBJA": "Eye-bee-jay-ay",
+  "LBMA": "El-bee-em-ay",
+  "HUID": "Aitch-you-eye-dee",
+  "BIS": "Bee-eye-ess",
+  "Vermeil": "Vermay",
+  "vermeil": "vermay",
+  "tael": "tail",
+  "Colchis": "Kol-kiss",
+  "Svaneti": "Svah-neh-tee",
+  "eGoli": "eh-GOH-lee",
+  "Witwatersrand": "Wit-waters-rand",
+  "Nader": "Nah-der",
+  "EPA": "Ee-pee-ay"
+ },
+ "cast": {
+  "narrator": "JBFqnCBsd6RMkjVDRZzb",
+  "tally": "IKne3meq5aSn9XLyUdCD",
+  "mira": "XrExE9yKIg1WjnnlVkGX",
+  "aisha": "pFZP5JQG7iQjIQuC4Bku",
+  "dev": "pNInz6obpgDQGcFmaJgB",
+  "karim": "onwK4e9ZLuTAKqWW03F9",
+  "sam": "N2lVS1w4EtoT3dr4eOWO",
+  "leo": "TX3LPaxmHKxFdv7VOQHJ",
+  "ada": "XB0fDUnXU5powFXDhCwa",
+  "omar": "onwK4e9ZLuTAKqWW03F9",
+  "yuki": "cgSgspJ2msm6clMCkdW9"
+ },
+ "series_voice": "tally",
+ "_model_note": "Owner decision 13 Dec 2026: Flash v2.5 (0.5 credit per character, half the cost of Multilingual v2). Same Tally voice ID."
 }

@@ -1,1 +1,294 @@
-{}
+{
+ "id": "sample-84",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "viral",
+ "slot": 8,
+ "music": "curious",
+ "title": "You or your phone: who has more gold?",
+ "lesson": "An average 70 kg adult carries about 0.2 milligrams of gold, in blood and bone. The US EPA says 1 million recycled cell phones yield 75 pounds of gold, about 34 milligrams a phone, so one phone holds over 100 times the gold in a whole human body. Pressed together, the body's gold would be a cube about a fifth of a millimetre wide.",
+ "surprise": "You contain real gold, and the phone in your hand still beats you by over 100 times.",
+ "on_screen_hook": "You or your phone: more gold?",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "lab",
+   "camera": "punch",
+   "instant": true,
+   "prop": {
+    "type": "youphone",
+    "pos": "wide",
+    "you_cue": "You,",
+    "phone_cue": "phone",
+    "guess_cue": "Guess"
+   },
+   "title": "You or your phone: more gold?",
+   "highlight": [
+    "more",
+    "gold?"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "You,",
+     "s": "impact"
+    },
+    {
+     "at": "phone",
+     "s": "whoosh2"
+    },
+    {
+     "at": "gold?",
+     "s": "pop"
+    },
+    {
+     "at": "Guess",
+     "s": "ding"
+    }
+   ],
+   "say": "You, or the phone in your hand. Which one holds more gold? Guess now.",
+   "hold": 0.3,
+   "wall": false
+  },
+  {
+   "type": "youphone",
+   "mode": "body",
+   "title": "Inside your body",
+   "real_cue": "real",
+   "blood_cue": "blood",
+   "bones_cue": "bones.",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain",
+    "emote": "idea"
+   },
+   "sfx": [
+    {
+     "at": "real",
+     "s": "impact"
+    },
+    {
+     "at": "blood",
+     "s": "pop"
+    },
+    {
+     "at": "bones.",
+     "s": "pop"
+    }
+   ],
+   "say": "There's real gold inside your body right now, in your blood and bones."
+  },
+  {
+   "type": "youphone",
+   "mode": "mg",
+   "title": "Gold in an average adult",
+   "num_cue": "0.2",
+   "adult_cue": "adult.",
+   "tiny_cue": "Tiny.",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "0.2",
+     "s": "impact"
+    },
+    {
+     "at": "adult.",
+     "s": "whoosh"
+    },
+    {
+     "at": "Tiny.",
+     "s": "impact"
+    }
+   ],
+   "say": "About 0.2 milligrams in an average adult. Tiny.",
+   "hold": 0.2
+  },
+  {
+   "type": "youphone",
+   "mode": "phone",
+   "title": "Now the phone",
+   "inside_cue": "inside",
+   "wins_cue": "wins?",
+   "phone_cue": "The",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "inside",
+     "s": "whoosh"
+    },
+    {
+     "at": "wins?",
+     "s": "riser"
+    },
+    {
+     "at": "The",
+     "s": "impact"
+    },
+    {
+     "at": "Easily.",
+     "s": "coin"
+    }
+   ],
+   "say": "Now your phone. It has gold inside too. So who wins? The phone. Easily.",
+   "hold": 0.3
+  },
+  {
+   "type": "youphone",
+   "mode": "scale",
+   "title": "You vs your phone",
+   "top_cue": "75",
+   "kg_cue": "34",
+   "x_cue": "100",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "75",
+     "s": "impact"
+    },
+    {
+     "at": "34",
+     "s": "impact"
+    },
+    {
+     "at": "100",
+     "s": "ding"
+    }
+   ],
+   "say": "America's EPA says a million recycled phones can yield 75 pounds of gold. That's about 34 milligrams each. Over 100 times yours.",
+   "hold": 0.3
+  },
+  {
+   "type": "youphone",
+   "mode": "cube",
+   "title": "The twist",
+   "all_cue": "All",
+   "squeeze_cue": "squeezed",
+   "fifth_cue": "fifth",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "sfx": [
+    {
+     "at": "twist?",
+     "s": "whoosh2"
+    },
+    {
+     "at": "squeezed",
+     "s": "riser"
+    },
+    {
+     "at": "cube,",
+     "s": "pop"
+    },
+    {
+     "at": "fifth",
+     "s": "impact"
+    }
+   ],
+   "say": "The twist? All your body's gold, squeezed into one cube, is a fifth of a millimetre wide.",
+   "hold": 0.3
+  },
+  {
+   "type": "story",
+   "setting": "lab",
+   "camera": "punch",
+   "prop": {
+    "type": "youphone",
+    "pos": "wide",
+    "you_cue": "you",
+    "phone_cue": "phone?",
+    "guess_cue": "guess",
+    "win": "phone"
+   },
+   "title": "Did you guess right?",
+   "highlight": [
+    "right?"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "happy",
+     "pose": "cheer"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "So,",
+     "s": "whoosh"
+    },
+    {
+     "at": "phone?",
+     "s": "impact"
+    },
+    {
+     "at": "right?",
+     "s": "ding"
+    }
+   ],
+   "say": "So, you or your phone? Did you guess right?",
+   "hold": 0.2,
+   "wall": false
+  },
+  {
+   "type": "end",
+   "line": "You or your phone? What did you guess?",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "curious,",
+     "s": "ding"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "You or your phone: who has more gold?\nThere is real gold inside your body right now, in your blood and bones. And there is gold inside the phone you are holding. Only one of you wins, by more than 100 times.\nYou or your phone? Comment your guess.",
+ "hashtags": [
+  "#gold",
+  "#humanbody",
+  "#smartphone",
+  "#science"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/scrap-gold-explained/?utm_source=instagram&utm_medium=social&utm_campaign=tally-you-or-your-phone",
+ "sources": [
+  "University of Cambridge NetElements (from J. Emsley, The Elements), Gold: 'Total mass of element in average (70 kg) person: 0.2 mg'; Blood (0.1 - 4.2) x 10-4 mg dm-3; Bone 0.016 ppm. https://www-jmg.ch.cam.ac.uk/data/weii/gold.html",
+  "US EPA news release, 1 April 2010, EPA Highlights Recycling Opportunities During National Cell Phone Recycling Week: 'For every 1 million cell phones recycled, we can recover 75 pounds of gold, 772 pounds of silver, 33 pounds of palladium, and 35,274 pounds of copper.' https://www.epa.gov/archive/epapages/newsroom_archive/newsreleases/2f0711847e1f1c18852576f80053f5fd.html",
+  "NPR, 7 April 2010, Don't Trash Or Stash Old Cell Phones: 'The EPA says recycling those phones would reap 75 pounds of gold' (1 million phones). https://www.npr.org/2010/04/07/125657764/dont-trash-or-stash-old-cell-phones-recycle-them",
+  "Arithmetic: 75 lb = 34.0 kg, / 1,000,000 phones = 34 mg a phone; 34 / 0.2 = 170, so 'over 100 times'. 0.2 mg / 19.3 g per cm3 = 0.0104 mm3, cube side 0.218 mm, so 'a fifth of a millimetre'."
+ ],
+ "viral_script": "reels/viral/2026-12-20.json",
+ "words": 104,
+ "reveal_at_word": 48
+}

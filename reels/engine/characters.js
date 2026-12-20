@@ -790,6 +790,35 @@ function tutCoffinMarkup(n, opts) {
     '<path d="M-46 -300 L-46 -360 Q-46 -384 -24 -380" stroke="' + LAP + '" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M46 -300 L46 -364 M46 -364 L62 -332 M46 -364 L54 -326 M46 -364 L38 -330" stroke="' + LAP + '" stroke-width="7" fill="none" stroke-linecap="round"/>' +
     '<path d="M-60 -60 L60 -60" stroke="' + INK + '" stroke-width="5"/><path d="M-30 -520 Q-10 -552 30 -540" stroke="#FFF6D2" stroke-width="6" fill="none" opacity=".7" stroke-linecap="round"/>' + chip;
 }
+/* ---------- youphone (84.json): a generic x-ray human figure (no face, no gender detail) and a generic smartphone (no brand). Feet / bottom centre at 0,0 ---------- */
+const YP_SPK_B = [[-62, -334], [-96, -246], [70, -336], [98, -236], [-14, -312], [-26, -230], [-46, -112], [46, -104], [-48, -36], [48, -48], [-4, -392]];
+const YP_SPK_K = [[0, -296], [0, -236], [-42, -352], [44, -330], [-38, -142], [38, -70], [-90, -290], [90, -282], [22, -186], [12, -462], [-40, -40]];
+function ypHumanMarkup(k, o) {
+  o = o || {};
+  const body = "M-20 -394 L20 -394 L22 -380 Q86 -376 98 -336 L120 -190 Q122 -172 108 -170 Q98 -170 96 -184 L78 -300 L72 -300 L70 -180 L64 0 L14 0 L8 -160 L-8 -160 L-14 0 L-64 0 L-70 -180 L-72 -300 L-78 -300 L-96 -184 Q-98 -170 -108 -170 Q-122 -172 -120 -190 L-98 -336 Q-86 -376 -22 -380 Z";
+  let ribs = ""; for (let i = 0; i < 5; i++) { const y = -362 + i * 24; ribs += `<path d="M0 ${y} Q-48 ${y - 8} -54 ${y + 16} M0 ${y} Q48 ${y - 8} 54 ${y + 16}"/>`; }
+  const spk = (L, cls) => L.map(([x, y]) => `<g class="${cls}" transform="translate(${x} ${y})"><circle r="15" fill="#FFD54A" opacity=".35"/><circle r="8" fill="#FFD54A" stroke="#FFF6C0" stroke-width="3"/></g>`).join("");
+  return `<defs><linearGradient id="${k}hb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9BD8FF" stop-opacity=".55"/><stop offset="1" stop-color="#3A7ACC" stop-opacity=".35"/></linearGradient></defs>` +
+    `<g class="yphbody"><circle cx="0" cy="-440" r="48" fill="url(#${k}hb)" stroke="#BFE6FF" stroke-width="6"/><path d="${body}" fill="url(#${k}hb)" stroke="#BFE6FF" stroke-width="6" stroke-linejoin="round"/></g>` +
+    `<g class="ypbone" fill="none" stroke="#EAF6FF" stroke-width="7" stroke-linecap="round" opacity=".75"><circle cx="0" cy="-444" r="32"/><path d="M-18 -412 Q0 -398 18 -412"/><path d="M0 -396 L0 -200 M-80 -358 L80 -358 M-80 -352 L-92 -262 L-104 -188 M80 -352 L92 -262 L104 -188 M-36 -184 L-40 -92 L-40 -10 M36 -184 L40 -92 L40 -10"/>${ribs}<path d="M-46 -204 Q0 -184 46 -204 Q40 -172 0 -170 Q-40 -172 -46 -204Z"/></g>` +
+    `<g class="ypvein" fill="none" stroke="#FF6E7E" stroke-width="4" stroke-linecap="round" opacity=".6"><path d="M-14 -312 L-62 -336 L-96 -250 L-104 -190 M-14 -312 L70 -338 L98 -240 L104 -190 M-14 -312 L-26 -230 L-10 -200 L-44 -172 L-48 0 M-10 -200 L44 -172 L48 0 M-8 -330 L-4 -404"/><path d="M-14 -300 C-34 -316 -30 -336 -14 -326 C2 -336 6 -316 -14 -300Z" fill="#FF6E7E" stroke="none"/></g>` +
+    (o.specks === false ? "" : `<g class="ypspks">${spk(YP_SPK_B, "ypspkB")}${spk(YP_SPK_K, "ypspkK")}</g>`);
+}
+function ypPhoneMarkup(k, o) {
+  o = o || {};
+  if (!o.xray) return `<rect x="-100" y="-400" width="200" height="400" rx="34" fill="#1B1E24" stroke="#5A606C" stroke-width="7"/><rect x="-86" y="-384" width="172" height="368" rx="22" fill="#0E1626"/><rect x="-24" y="-376" width="48" height="12" rx="6" fill="#2A2E36"/>` +
+    [0, 1, 2, 3, 4].map(r => [0, 1, 2].map(c => `<rect x="${-66 + c * 48}" y="${-340 + r * 56}" width="36" height="36" rx="10" fill="${["#E5533B", "#3E8FE0", "#3FBF7F", "#F0C75A", "#9A6AE0", "#E58A3B"][(r * 3 + c) % 6]}" opacity=".9"/>`).join("")).join("") + `<rect x="-40" y="-40" width="80" height="8" rx="4" fill="#5A606C"/>`;
+  const pins = Array.from({ length: 8 }, (_, i) => `<rect x="${-36 + i * 9.5}" y="-20" width="5" height="14" rx="1.5"/>`).join("");
+  const cpin = (x, y, w, h) => Array.from({ length: 5 }, (_, i) => `<rect x="${x - 6}" y="${y + 6 + i * (h - 12) / 5}" width="6" height="4"/><rect x="${x + w}" y="${y + 6 + i * (h - 12) / 5}" width="6" height="4"/>`).join("");
+  return `<rect x="-100" y="-400" width="200" height="400" rx="34" fill="#142238" fill-opacity=".85" stroke="#8FD3FF" stroke-width="7"/>` +
+    `<rect x="-80" y="-372" width="160" height="230" rx="14" fill="#0F3A2A" stroke="#2E7A56" stroke-width="4"/><rect x="-78" y="-126" width="156" height="96" rx="12" fill="#2A3442" stroke="#5A6A80" stroke-width="4"/><path d="M-60 -78 L60 -78" stroke="#5A6A80" stroke-width="4"/>` +
+    `<g class="ypgold" fill="#FFD54A" stroke="#FFD54A">` +
+    `<g fill="none" stroke-width="4" stroke-linecap="round"><path d="M-60 -330 L-60 -290 L-20 -290 M20 -330 L20 -300 L60 -300 L60 -250 M-60 -250 L-30 -250 L-30 -200 L10 -200 M40 -220 L40 -170 L-50 -170 L-50 -150 M0 -350 L0 -310"/></g>` +
+    `<rect x="-6" y="-142" width="12" height="20" rx="2"/>${pins}<g stroke="none">${cpin(-50, -340, 40, 40)}${cpin(10, -280, 48, 48)}${cpin(-46, -240, 36, 36)}</g>` +
+    `<rect x="54" y="-360" width="20" height="26" rx="3" fill="none" stroke-width="3"/><rect x="58" y="-356" width="5" height="5"/><rect x="65" y="-356" width="5" height="5"/><rect x="58" y="-347" width="5" height="5"/><rect x="65" y="-347" width="5" height="5"/></g>` +
+    `<rect x="-50" y="-340" width="40" height="40" rx="4" fill="#1A1E26" stroke="#4A5468" stroke-width="3"/><rect x="10" y="-280" width="48" height="48" rx="4" fill="#1A1E26" stroke="#4A5468" stroke-width="3"/><rect x="-46" y="-240" width="36" height="36" rx="4" fill="#1A1E26" stroke="#4A5468" stroke-width="3"/>` +
+    `<rect x="-40" y="-24" width="80" height="20" rx="8" fill="none" stroke="#8FD3FF" stroke-width="4"/>`;
+}
 function prop(type, label) {
   const lab = label ? `<text x="200" y="380" text-anchor="middle" font-family="Inter" font-weight="800" font-size="40" fill="#F7F1E3">${label}</text>` : "";
   const P = {
@@ -906,6 +935,16 @@ function prop(type, label) {
       `<rect x="160" y="178" width="170" height="44" rx="10" fill="#FFFFFF" stroke="#8A94A3" stroke-width="6"/><ellipse cx="236" cy="200" rx="70" ry="40" fill="url(#ptkg)"/><rect x="222" y="181" width="14" height="38" rx="3" fill="#C8203A"/><rect x="286" y="181" width="14" height="38" rx="3" fill="#C8203A"/>` +
       `<text x="229" y="170" text-anchor="middle" font-family="Inter" font-weight="900" font-size="26" fill="#5A606C">T</text><text x="293" y="170" text-anchor="middle" font-family="Inter" font-weight="900" font-size="26" fill="#5A606C">C</text></g>` +
       `<path d="M330 70 l7 -20 l7 20 l20 7 l-20 7 l-7 20 l-7 -20 l-20 -7Z" fill="#FFF6D2"/><path d="M66 300 l5 -14 l5 14 l14 5 l-14 5 l-5 14 l-5 -14 l-14 -5Z" fill="#FFF6D2"/>`,
+    youphone: `<defs><radialGradient id="pypg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".8"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient><radialGradient id="pypb" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#8FD3FF" stop-opacity=".6"/><stop offset="1" stop-color="#5AB8FF" stop-opacity="0"/></radialGradient></defs>` +
+      `<path d="M8 0 L-30 400 L150 400Z" fill="#FFF6D0" opacity=".07"/><path d="M392 0 L250 400 L430 400Z" fill="#FFF6D0" opacity=".07"/>` +
+      `<ellipse class="ypglowL" cx="76" cy="180" rx="80" ry="130" fill="url(#pypb)" opacity=".4"/><ellipse class="ypglowR" cx="330" cy="180" rx="80" ry="130" fill="url(#pypg)" opacity=".35"/>` +
+      `<g><rect x="24" y="292" width="104" height="72" rx="4" fill="#2A2E3E" stroke="#5A6078" stroke-width="3"/><rect x="18" y="286" width="116" height="12" rx="3" fill="#454B62"/></g>` +
+      `<g><rect x="278" y="292" width="104" height="72" rx="4" fill="#2A2E3E" stroke="#5A6078" stroke-width="3"/><rect x="272" y="286" width="116" height="12" rx="3" fill="#454B62"/></g>` +
+      `<g class="yphum"><g transform="translate(76 287) scale(.5)">${ypHumanMarkup("pyh")}</g></g>` +
+      `<g class="ypph"><g transform="translate(330 287) scale(.52)">${ypPhoneMarkup("pyp", { xray: true })}</g></g>` +
+      `<text class="ypq" x="203" y="120" text-anchor="middle" font-family="Inter" font-weight="900" font-size="80" fill="#F0C75A" stroke="#3A2A0C" stroke-width="4" paint-order="stroke" opacity="0">?</text>` +
+      `<g class="yptagL" opacity="0"><rect x="28" y="12" width="96" height="28" rx="14" fill="#1F3A68" stroke="#F0C75A" stroke-width="2.5"/><text x="76" y="32" text-anchor="middle" font-family="Inter" font-weight="900" font-size="18" fill="#FFE7A0">YOU</text></g>` +
+      `<g class="yptagR" opacity="0"><rect x="276" y="44" width="108" height="28" rx="14" fill="#1F3A68" stroke="#F0C75A" stroke-width="2.5"/><text x="330" y="64" text-anchor="middle" font-family="Inter" font-weight="900" font-size="18" fill="#FFE7A0">PHONE</text></g>`,
     tutpair: `<defs><radialGradient id="ptug" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".8"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
       `<path d="M8 0 L-30 400 L140 400Z" fill="#FFF6D0" opacity=".07"/><path d="M392 0 L260 400 L430 400Z" fill="#FFF6D0" opacity=".07"/>` +
       `<ellipse class="tuglowL" cx="72" cy="235" rx="70" ry="90" fill="url(#ptug)" opacity=".35"/><ellipse class="tuglowR" cx="344" cy="190" rx="70" ry="140" fill="url(#ptug)" opacity=".35"/>` +
