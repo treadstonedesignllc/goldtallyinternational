@@ -83,4 +83,4 @@
 - In Britain, gold under 1 gram needs no hallmark (86.json, delivered 2026-12-20 slot 4)
 - There are two Rugby World Cup trophies (87.json, delivered 2026-12-20 slot 5)
 - A warship sank with 465 gold bars, and Britain sank it (part 1) (88.json, delivered 2026-12-20 slot 6)
-- IN PROGRESS 2026-12-20 slot 7: Warship 465 gold bars (part 2)
+- Divers went 800 feet down for a warship's gold (part 2) (89.json, delivered 2026-12-20 slot 7)
