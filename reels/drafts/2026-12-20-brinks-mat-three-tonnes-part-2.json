@@ -151,7 +151,7 @@
     }
    ],
    "visual_note": "Second hook at about 15 to 18 seconds: a police evidence tray with exactly eleven bars on '11', next to a huge empty outline of the three tonnes.",
-   "say": "But most of the gold is never recovered. Just 11 bars are ever found."
+   "say": "But most of it is never recovered. Just 11 bars ever turn up."
   },
   {
    "type": "statement",
@@ -199,7 +199,7 @@
      "s": "pop"
     },
     {
-     "at": "50:50",
+     "at": "fifty",
      "s": "impact"
     },
     {
@@ -208,7 +208,7 @@
     }
    ],
    "visual_note": "A ring on a hand under a jeweller's loupe; a big '50:50' splits the screen on '50:50'. On-screen text keeps 'It's thought' visible as the kicker.",
-   "say": "It's thought anyone who bought jewellery there had a 50:50 chance of wearing gold from this robbery!"
+   "say": "It's thought that anyone who bought jewellery there had a fifty-fifty chance of wearing gold from this robbery!"
   },
   {
    "type": "statement",

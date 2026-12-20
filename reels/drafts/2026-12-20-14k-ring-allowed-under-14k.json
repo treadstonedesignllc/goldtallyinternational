@@ -31,7 +31,7 @@
    ],
    "sfx": [
     {
-     "at": "14K",
+     "at": "14",
      "s": "whoosh"
     },
     {
@@ -44,7 +44,7 @@
     }
    ],
    "visual_note": "Hook: a 14K ring on the left under a magnifier, '585' glowing inside the band on '14K'. On 'less' a tiny downward arrow pops beside the 585. Tally at pos right, pointing, so captions never cover Tally.",
-   "say": "Your 14K gold ring is legally allowed to be a little less than 14K!"
+   "say": "Your 14 karat gold ring is legally allowed to be a little less than 14 karat!"
   },
   {
    "type": "story",
@@ -76,7 +76,7 @@
     }
    ],
    "visual_note": "On '1906' an old paper scroll labelled 'US law, 1906' unrolls above the ring (generic, no seal or government logo).",
-   "say": "In the United States, a law from 1906 sets the gap. So how much less can it be?"
+   "say": "In the United States, a law from 1906 sets the limit. So how much less can it be?"
   },
   {
    "type": "story",
@@ -108,7 +108,7 @@
     }
    ],
    "visual_note": "New visual: a grid of 1,000 tiny squares; on '585' 585 of them fill gold, the rest stay grey. On 'promise' a stamp '585' presses onto the ring band.",
-   "say": "The stamp 585 means 585 parts gold in every 1,000. It's a promise, written in thousandths."
+   "say": "14 karat is often stamped 585. That means 585 parts of gold in every 1,000. It's a promise, in thousandths."
   },
   {
    "type": "story",
@@ -137,12 +137,12 @@
      "s": "impact"
     },
     {
-     "at": "mark.",
+     "at": "stamp.",
      "s": "ding"
     }
    ],
    "visual_note": "New visual: a ruler marked in thousandths zooms in; a tiny gap of 3 marks lights up below the 585 line on 'three'. On 'no solder' a small sliver is snipped from the ring away from the joint.",
-   "say": "Test a bit of the gold with no solder, and it can be only three thousandths below the mark."
+   "say": "Test a bit with no solder, and it may fall just three thousandths below the stamp."
   },
   {
    "type": "rows",
@@ -216,7 +216,7 @@
     }
    ],
    "visual_note": "A calendar flips back to 1976 and the ruler gap stretches to '1/2 karat', then to '1 karat' on 'full karat'.",
-   "say": "And the twist? Before 1976, the law allowed half a karat short. With solder, a full karat!"
+   "say": "And the twist? Before 1976, a ring could legally be half a karat short. With solder, a full karat!"
   },
   {
    "type": "statement",

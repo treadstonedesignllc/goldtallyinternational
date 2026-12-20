@@ -12,8 +12,8 @@ Music: "upbeat" bed at 9%. Tone: a friendly fine-print reveal at the jeweller's 
 
 ## Scene 1: Hook (story, shop, camera punch), about 5 s, 13 words
 - On screen: title "Your 14K ring is allowed to be under 14K." ("allowed", "under 14K." highlighted); ring left; Tally right, surprised, pointing.
-- Moves: on "14K" the inside of the band turns to camera and "585" glows; on "legally" a small gavel or check mark taps once (generic, no seal); on "less" a small down arrow pops beside the 585.
-- SFX: whoosh on "14K"; impact on "legally"; ding on "less".
+- Moves: on "14" (voice now says "14 karat", A38 20 Dec) the inside of the band turns to camera and "585" glows; on "legally" a small gavel or check mark taps once (generic, no seal); on "less" a small down arrow pops beside the 585.
+- SFX: whoosh on "14"; impact on "legally"; ding on "less".
 - Clutter risk: see problem 1. The title wraps to "Your 14K ring is / allowed to be under / 14K." with "14K." alone on line 3; keep "under 14K" together (non-breaking space). The caption band crosses Tally's body: raise Tally slightly, as in 86.json.
 
 ## Scene 2: Question (story, shop, bubble), about 5.5 s, 15 words
@@ -30,8 +30,8 @@ Music: "upbeat" bed at 9%. Tone: a friendly fine-print reveal at the jeweller's 
 
 ## Scene 4: Three thousandths (story, shop, camera punch), about 6.3 s, 17 words
 - On screen today: Tally and ring only (problem 2).
-- Moves: on "solder," a tiny sliver is clipped from the band away from the joint (small scissors or a spark, no blade close-up); a ruler marked 575 to 590 zooms in; on "three" three ticks below the 585 line light up gold; on "mark." the 585 line glows.
-- SFX: whoosh on "solder,"; impact on "three"; ding on "mark.".
+- Moves: on "solder," a tiny sliver is clipped from the band away from the joint (small scissors or a spark, no blade close-up); a ruler marked 575 to 590 zooms in; on "three" three ticks below the 585 line light up gold; on "stamp." the 585 line glows (voice now ends "below the stamp.", A38 20 Dec).
+- SFX: whoosh on "solder,"; impact on "three"; ding on "stamp.".
 - Clutter risk: ruler numbers only at 580 and 585 (two labels, 48 px); the gap itself is the point, so make it at least 120 px tall on the ruler even though it is "only" 3.
 
 ## Scene 5: Second hook, with solder (rows), about 8 s, 21 words: over 7 s

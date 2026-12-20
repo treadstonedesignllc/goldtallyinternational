@@ -99,7 +99,7 @@
     }
    ],
    "visual_note": "A map pin drops on 'Heathrow' beside a plane silhouette; a warehouse door slides up on 'warehouse'. New visual needed: warehouse by a runway.",
-   "say": "November 26th, 1983. Robbers break into the Brink's-Mat warehouse next to London's Heathrow Airport."
+   "say": "It's November 26th. Robbers break into the Brink's-Mat warehouse next to London's Heathrow Airport."
   },
   {
    "type": "statement",
@@ -125,7 +125,7 @@
     }
    ],
    "visual_note": "A stack of banknotes with '£3 million' on a tag pops up in a thought cloud on 'three million'.",
-   "say": "They think the vault holds about three million pounds in cash."
+   "say": "The robbers expect about three million pounds in cash."
   },
   {
    "type": "statement",
@@ -155,7 +155,7 @@
     }
    ],
    "visual_note": "Second hook at about 15 to 18 seconds: the banknote cloud pops on 'But'; cardboard boxes stack up on 'boxes'; a lid flips to show gold bars and a counter rolls to '7,000' on '7,000'. New visual needed: boxes opening on gold bars.",
-   "say": "But inside they find boxes. More than 70 of them, packed with almost 7,000 gold bars!"
+   "say": "But inside, they find boxes. More than 70 of them, packed with almost 7,000 gold bars!"
   },
   {
    "type": "statement",
@@ -239,7 +239,7 @@
     }
    ],
    "visual_note": "Cliffhanger: the stack of bars sits alone under one bulb; a big '?' on 'Where'; on 'Part 2' a gold 'PART 2' tag slides in at the bottom.",
-   "say": "Now they have three tonnes of gold bars. Where could it all go? Part 2 is next on my page."
+   "say": "Three tonnes of stolen gold. Where could it all go? Part 2 is next on my page."
   },
   {
    "type": "end",

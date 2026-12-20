@@ -48,8 +48,8 @@ Music: "cinematic" bed at 9%. Tone: the trail goes cold, then the twist brings i
 
 ## Scene 7: It's thought (statement today), about 6.3 s, 17 words
 - On screen: see problem 3.
-- Moves: the hand from scene 2 returns under a jeweller's loupe; on "50:50" the screen splits down the middle (one half gold glow, one half plain); on "robbery!" the ring glints.
-- SFX: pop on "thought"; impact on "50:50"; coin on "robbery!".
+- Moves: the hand from scene 2 returns under a jeweller's loupe; on "fifty" (voice now says "fifty-fifty", A38 20 Dec) the screen splits down the middle (one half gold glow, one half plain); on "robbery!" the ring glints.
+- SFX: pop on "thought"; impact on "fifty"; coin on "robbery!".
 - Clutter risk: the card text breaks "Brink's-Mat / gold." with "gold." alone on line 3; with "It's thought:" added it gets longer, so shorten to "It's thought: 50:50 it was Brink's-Mat gold."
 
 ## Scene 8: The lesson (statement today), about 6.3 s, 17 words
