@@ -1,1 +1,363 @@
-{}
+{
+ "id": "sample-85",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "music": "upbeat",
+ "title": "The Grammy looks like gold. It's mostly zinc",
+ "lesson": "Every Grammy is made by hand by John Billings and his team at Billings Artworks in Ridgway, Colorado, who learned from Bob Graves, maker of the first Grammy in 1959. It is the only major entertainment award trophy still poured by hand, with molten metal poured into a custom mould. The metal is Billings's own zinc and aluminium alloy with undisclosed trace elements, named Grammium, introduced when he redesigned the fragile old award to be stronger. Each statue takes about 15 hours to assemble, finished when the gold-plated horn is screwed into place (CBS News 2017, CBS Chicago 2018, Fast Company 2016, Grammy.com 2018).",
+ "surprise": "Music's famous golden gramophone is cast from a zinc and aluminium alloy its maker named Grammium.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "city",
+   "camera": "punch",
+   "prop": {
+    "type": "gramxray",
+    "pos": "right",
+    "size": 500,
+    "xray_cue": "Inside,",
+    "tag_cue": "zinc"
+   },
+   "title": "The Grammy isn't solid gold.",
+   "highlight": [
+    "isn't",
+    "gold."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "left",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Grammy",
+     "s": "whoosh2"
+    },
+    {
+     "at": "gold.",
+     "s": "coin"
+    },
+    {
+     "at": "Inside,",
+     "s": "riser"
+    },
+    {
+     "at": "zinc",
+     "s": "impact"
+    },
+    {
+     "at": "aluminium!",
+     "s": "pop"
+    }
+   ],
+   "say": "The Grammy looks like solid gold. Inside, it's mostly zinc and aluminium!",
+   "wall": false
+  },
+  {
+   "type": "story",
+   "setting": "city",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "shrug",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "So",
+     "s": "whoosh"
+    },
+    {
+     "at": "made",
+     "s": "pop"
+    },
+    {
+     "at": "who",
+     "s": "ding"
+    }
+   ],
+   "say": "So what is this famous music award really made of, and who makes it?"
+  },
+  {
+   "type": "grammy",
+   "mode": "town",
+   "title": "Where every Grammy is made",
+   "hand_cue": "hand,",
+   "place_cue": "Ridgway,",
+   "team_cue": "John",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "Every",
+     "s": "whoosh"
+    },
+    {
+     "at": "hand,",
+     "s": "impact"
+    },
+    {
+     "at": "mountain",
+     "s": "riser"
+    },
+    {
+     "at": "Ridgway,",
+     "s": "pop"
+    },
+    {
+     "at": "John",
+     "s": "ding"
+    }
+   ],
+   "say": "Every Grammy is made by hand, in a tiny mountain town in Colorado called Ridgway, by John Billings and his small team."
+  },
+  {
+   "type": "grammy",
+   "mode": "promise",
+   "title": "A promise from the first maker",
+   "graves_cue": "Bob",
+   "first_cue": "first",
+   "year_cue": "1959.",
+   "promise_cue": "promise",
+   "company_cue": "company",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "learned",
+     "s": "whoosh"
+    },
+    {
+     "at": "first",
+     "s": "riser"
+    },
+    {
+     "at": "1959.",
+     "s": "pop"
+    },
+    {
+     "at": "promise",
+     "s": "impact"
+    },
+    {
+     "at": "company",
+     "s": "whoosh2"
+    },
+    {
+     "at": "Grammys.",
+     "s": "impact"
+    }
+   ],
+   "say": "He learned from Bob Graves, who made the very first Grammy in 1959. Graves asked him to promise he'd never let another company take the Grammys."
+  },
+  {
+   "type": "grammy",
+   "mode": "pour",
+   "title": "Poured by hand",
+   "hand_cue": "poured",
+   "temp_cue": "Glowing",
+   "mould_cue": "mould.",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "only",
+     "s": "whoosh"
+    },
+    {
+     "at": "poured",
+     "s": "riser"
+    },
+    {
+     "at": "hand.",
+     "s": "impact"
+    },
+    {
+     "at": "Glowing",
+     "s": "impact"
+    },
+    {
+     "at": "mould.",
+     "s": "pop"
+    }
+   ],
+   "say": "It's the only major entertainment award still poured by hand. Glowing molten metal goes straight into a mould.",
+   "temp_label": "Molten metal"
+  },
+  {
+   "type": "grammy",
+   "mode": "alloy",
+   "title": "The twist: a metal with its own name",
+   "break_cue": "breaking.",
+   "strong_cue": "stronger,",
+   "zn_cue": "zinc",
+   "al_cue": "aluminium,",
+   "name_cue": "Grammium!",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "whoosh2"
+    },
+    {
+     "at": "breaking.",
+     "s": "impact"
+    },
+    {
+     "at": "stronger,",
+     "s": "riser"
+    },
+    {
+     "at": "zinc",
+     "s": "pop"
+    },
+    {
+     "at": "aluminium,",
+     "s": "pop"
+    },
+    {
+     "at": "Grammium!",
+     "s": "coin"
+    }
+   ],
+   "say": "Here's the twist. The old Grammys kept breaking. So Billings made them stronger, with his own mix of zinc and aluminium, and named it Grammium!",
+   "hold": 0.6
+  },
+  {
+   "type": "grammy",
+   "mode": "hours",
+   "title": "15 hours for each one",
+   "hours_cue": "15",
+   "parts_cue": "together,",
+   "horn_cue": "horn",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "Each",
+     "s": "whoosh"
+    },
+    {
+     "at": "15",
+     "s": "impact"
+    },
+    {
+     "at": "together,",
+     "s": "pop"
+    },
+    {
+     "at": "gold-plated",
+     "s": "riser"
+    },
+    {
+     "at": "horn",
+     "s": "ding"
+    },
+    {
+     "at": "last.",
+     "s": "coin"
+    }
+   ],
+   "say": "Each one takes about 15 hours to put together, and the gold-plated horn is screwed on last."
+  },
+  {
+   "type": "story",
+   "setting": "mountain",
+   "prop": {
+    "type": "gramgold",
+    "pos": "right",
+    "size": 340
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "left",
+     "expr": "happy",
+     "pose": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "So",
+     "s": "whoosh"
+    },
+    {
+     "at": "Grammium",
+     "s": "coin"
+    },
+    {
+     "at": "mountain",
+     "s": "ding"
+    }
+   ],
+   "say": "So every Grammy is Grammium inside, made by hand in a tiny mountain town."
+  },
+  {
+   "type": "end",
+   "line": "The Grammy is mostly zinc and aluminium",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "curious,",
+     "s": "ding"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "The Grammy looks like solid gold, but inside it's mostly zinc and aluminium.\n\nEvery Grammy is made by hand by John Billings and his small team at Billings Artworks in Ridgway, a tiny mountain town in Colorado. Billings learned the craft from Bob Graves, who made the very first Grammy in 1959, and promised him he would never let another company take the Grammys.\n\nIt is the only major entertainment award still poured by hand: glowing molten metal is poured into a mould. The old design was fragile and kept breaking, so Billings made it stronger, using his own mix of zinc and aluminium with a few trace elements. He named the metal Grammium. Each statue takes about 15 hours to assemble, and the familiar gold-plated horn is screwed on last.\n\nWhat do you think the Grammy weighs? Guess before you look it up.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#grammys",
+  "#goldplated",
+  "#didyouknow",
+  "#music",
+  "#goldfacts"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-plated-vs-gold-filled-vs-vermeil/?utm_source=instagram&utm_medium=social&utm_campaign=tally-grammy-zinc",
+ "sources": [
+  "CBS News, 7 Feb 2017, Meet the man who crafts Grammy Awards (opened 2026-12-20 by the slot 3 builder via search then fetch): \"it's the only major entertainment award trophy still poured by hand\"; \"Six-hundred-fifty-degree molten metal is hand-poured into a custom mold\"; \"it's a mixture of zinc and aluminum and it has some trace elements in it and I can't tell you what those are\"; \"He even gave it his own name: 'Grammium.'\"; \"It takes 15 meticulous hours to assemble each statue, piece by piece\"; \"finished only when the familiar gold-plated horn is screwed into place\"; \"Billings apprenticed for Bob Graves, who crafted the very first Grammy statue in 1959\"; \"He asked me to promise that I would not let another company get the Grammy awards, that I would keep them\". https://www.cbsnews.com/news/meet-the-man-who-crafts-grammy-awards-john-billings",
+  "Fast Company, 11 Feb 2016, The tiny Colorado town that makes the Grammys (opened 2026-12-20): \"all made by hand by the same person in the tiny town of Ridgway, Colorado\"; old awards \"notoriously fragile ('they would constantly break,' says Billings)\"; Billings's redesign made it \"sleeker, stronger, and larger\"; \"a new metal formula (called 'Grammium,' a mixture of aluminum and zinc)\"; \"Each award can take 15 hours to finish.\" https://www.fastcompany.com/3056599/the-tiny-colorado-town-that-makes-the-grammys",
+  "Grammy.com, 12 Dec 2018, Meet the GRAMMY man (opened 2026-12-20): \"his small but mighty team at Billings Artworks in the tiny mountain town of Ridgway, Colo. make all of the GRAMMY trophies\"; learned casting \"under the original GRAMMY maker, Bob Graves\". https://grammy.com/news/meet-grammy-man-how-golden-gramophones-are-made",
+  "CBS Chicago, 28 Jan 2018 (opened 2026-12-20): \"the only major entertainment award trophies that are still poured by hand\"; \"a mixture of zinc, aluminium, and some [undisclosed] trace elements\"; \"They take 15 hours to make.\" https://www.cbsnews.com/chicago/news/grammy-awards-trophies-process-how-are-they-made",
+  "Note: no source says which parts besides the horn are gold-plated, so the reel only says the horn is gold-plated and the metal inside is Grammium. CBS gives the pouring heat as 650 degrees with no unit, so the reel says only 'glowing molten metal'."
+ ]
+}
