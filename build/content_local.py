@@ -357,6 +357,7 @@ def vault_page():
 <ul>
 <li><a href="/bn/gold-price/bdt/">বাংলাদেশে আজকের Gold এর দাম</a>: BAJUS রেট প্রতি ভরি ও গ্রামে।</li>
 <li><a href="/bn/guides/zakat-on-gold-explained/">Gold এর যাকাত</a>: নিসাব, ব্যবহারের গহনা নিয়ে মত আর পূর্ণ উদাহরণ।</li>
+<li><a href="/bn/guides/bringing-gold-to-bangladesh/">বিদেশ থেকে কত Gold আনা যায়</a>: বিদেশ থেকে আনা গহনা ভল্টে যোগ করার আগে ১০০ গ্রামের শুল্কমুক্ত সীমা আর বারের শুল্ক জেনে নিন।</li>
 <li><a href="/tools/zakat-on-gold-calculator/">যাকাত ক্যালকুলেটর</a>: Gold বা রুপার নিসাব ধরে বিস্তারিত হিসাব (ইংরেজিতে)।</li>
 <li><a href="/my-gold/">My Gold Vault</a>: এই পাতার ইংরেজি সংস্করণ। একই ব্রাউজারে আপনার তালিকা দুই পাতাতেই একই থাকে।</li>
 </ul>
