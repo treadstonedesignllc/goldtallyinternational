@@ -14073,17 +14073,17 @@ function drawSalvage(o, sc, lt) {
     return;
   }
   if (o.mode === "cut") {
-    const r0 = cueT(sc, sc.room_cue || "bomb", .5), a0 = cueT(sc, sc.arm_cue || "armour", r0 + 1), c0 = cueT(sc, sc.cut_cue || "cut", a0 + 1.2), i0 = cueT(sc, sc.in_cue || "way", c0 + 1) + .3;
+    const r0 = cueT(sc, sc.room_cue || "bomb", .5), a0 = cueT(sc, sc.arm_cue || "armour", r0 + 1), c0 = cueT(sc, sc.cut_cue || "So", a0 + 1.2), i0 = cueT(sc, sc.in_cue || "way", c0 + 1);
     const gq = eo(prog(lt, r0 - .1, .4)) * (1 - prog(lt, c0 - .2, .4)); o.ghost.setAttribute("opacity", (gq * (.7 + .3 * Math.sin(lt * 6))).toFixed(2));
     popIn(o.tRoom, eb(prog(lt, r0 - .1, .45)), 468, 140);
     bnSlam(o.sArm, prog(lt, a0 - .05, .3), 468, 610);
-    const span = Math.max(.8, i0 - c0 + .05), cq = prog(lt, c0 - .1, span), L = 2 * Math.PI * 150;
+    const span = Math.max(.6, i0 - c0 - .05), cq = prog(lt, c0 - .1, span), L = 2 * Math.PI * 150;
     [o.line, o.glowLine].forEach(c => { c.setAttribute("stroke-dasharray", (L * cq).toFixed(1) + " " + L.toFixed(1)); c.setAttribute("opacity", cq > 0 ? 1 : 0); });
-    const ang = -Math.PI / 2 + cq * Math.PI * 2, tx = 468 + 150 * Math.cos(ang), ty = 360 + 150 * Math.sin(ang), tOn = cq > 0 && lt < i0 + .2;
+    const ang = -Math.PI / 2 + cq * Math.PI * 2, tx = 468 + 150 * Math.cos(ang), ty = 360 + 150 * Math.sin(ang), tOn = cq > 0 && lt < i0 + .05;
     o.torch.setAttribute("opacity", tOn ? 1 : 0); o.torch.setAttribute("transform", "translate(" + tx.toFixed(1) + " " + ty.toFixed(1) + ")");
     o.flame.setAttribute("r", (22 + 8 * Math.sin(lt * 40)).toFixed(1));
     o.sparks.forEach((c, k) => { const u = ((lt * 2.2 + k / 9) % 1), a = k * 2.4 + Math.floor(lt * 2.2 + k / 9) * 1.7; c.setAttribute("cx", (tx + Math.cos(a) * 90 * u).toFixed(1)); c.setAttribute("cy", (ty + Math.sin(a) * 60 * u + 120 * u * u).toFixed(1)); c.setAttribute("opacity", tOn ? (1 - u).toFixed(2) : 0); });
-    const fq = prog(lt, i0 + .05, .7); o.room.setAttribute("opacity", fq > 0 ? 1 : 0);
+    const fq = prog(lt, i0 - .05, .45); o.room.setAttribute("opacity", fq > 0 ? 1 : 0);
     o.disc.setAttribute("transform", "translate(0 " + (500 * fq * fq).toFixed(1) + ") rotate(" + (40 * fq).toFixed(1) + " 468 360)"); o.disc.setAttribute("opacity", (1 - fq * .3).toFixed(2));
     if (fq > 0) [o.line, o.glowLine].forEach(c => c.setAttribute("opacity", (1 - fq).toFixed(2)));
     return;
