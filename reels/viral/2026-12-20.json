@@ -1,0 +1,459 @@
+{
+ "id": "viral-2026-12-20",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "viral",
+ "slot": 8,
+ "music": "curious",
+ "title": "You or your phone: who has more gold?",
+ "lesson": "An average 70 kg adult carries about 0.2 milligrams of gold, in blood and bone. The US EPA says 1 million recycled cell phones yield 75 pounds of gold, about 34 milligrams a phone, so one phone holds over 100 times the gold in a whole human body. Pressed together, the body's gold would be a cube about a fifth of a millimetre wide.",
+ "surprise": "You contain real gold, and the phone in your hand still beats you by over 100 times.",
+ "on_screen_hook": "You or your phone: more gold?",
+ "words": 99,
+ "reveal_at_word": 48,
+ "hook_scores": [
+  {
+   "n": 1,
+   "hook": "You or your phone: who has more gold?",
+   "shock": 4,
+   "curiosity": 5,
+   "clarity": 5,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 5,
+   "total": 29,
+   "usable": true,
+   "pick": true
+  },
+  {
+   "n": 2,
+   "hook": "There is real gold inside your body right now.",
+   "shock": 5,
+   "curiosity": 4,
+   "clarity": 5,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 28,
+   "usable": true
+  },
+  {
+   "n": 3,
+   "hook": "Your phone holds over 100 times more gold than you.",
+   "shock": 5,
+   "curiosity": 3,
+   "clarity": 4,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 26,
+   "usable": true
+  },
+  {
+   "n": 4,
+   "hook": "Guess now: you, or the phone in your hand?",
+   "shock": 3,
+   "curiosity": 5,
+   "clarity": 4,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 26,
+   "usable": true
+  },
+  {
+   "n": 5,
+   "hook": "You are carrying gold in your blood.",
+   "shock": 5,
+   "curiosity": 4,
+   "clarity": 5,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 28,
+   "usable": true
+  },
+  {
+   "n": 6,
+   "hook": "Your phone just beat you. In gold.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 3,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 3,
+   "total": 24,
+   "usable": false
+  },
+  {
+   "n": 7,
+   "hook": "Real or fake? Your bones contain gold.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 4,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 3,
+   "total": 25,
+   "usable": true
+  },
+  {
+   "n": 8,
+   "hook": "Your phone is richer than you.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 3,
+   "truth": 3,
+   "worldwide": 5,
+   "visual": 3,
+   "total": 22,
+   "usable": false,
+   "note": "truth 3: 'richer' implies money value; the brief says never compare worth"
+  },
+  {
+   "n": 9,
+   "hook": "All the gold in your body fits on a pinhead.",
+   "shock": 4,
+   "curiosity": 3,
+   "clarity": 4,
+   "truth": 4,
+   "worldwide": 5,
+   "visual": 3,
+   "total": 23,
+   "usable": false,
+   "note": "truth 4: 'pinhead' is not sourced; the arithmetic gives a cube about 0.22 mm wide"
+  },
+  {
+   "n": 10,
+   "hook": "Scientists found gold in every human body.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 4,
+   "truth": 3,
+   "worldwide": 5,
+   "visual": 3,
+   "total": 23,
+   "usable": false,
+   "note": "truth 3: 'every human body' and 'scientists found' go beyond the Cambridge average figure"
+  },
+  {
+   "n": 11,
+   "hook": "Your body makes gold.",
+   "shock": 5,
+   "curiosity": 4,
+   "clarity": 5,
+   "truth": 1,
+   "worldwide": 5,
+   "visual": 3,
+   "total": 23,
+   "usable": false,
+   "note": "truth 1: false, the body does not make gold"
+  },
+  {
+   "n": 12,
+   "hook": "Recycle a million phones, get 75 pounds of gold.",
+   "shock": 4,
+   "curiosity": 3,
+   "clarity": 3,
+   "truth": 5,
+   "worldwide": 4,
+   "visual": 4,
+   "total": 23,
+   "usable": false
+  },
+  {
+   "n": 13,
+   "hook": "0.2 milligrams vs 34. Guess who is who.",
+   "shock": 2,
+   "curiosity": 4,
+   "clarity": 2,
+   "truth": 5,
+   "worldwide": 4,
+   "visual": 3,
+   "total": 20,
+   "usable": false
+  },
+  {
+   "n": 14,
+   "hook": "Which holds more gold: your body or your phone?",
+   "shock": 4,
+   "curiosity": 5,
+   "clarity": 4,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 27,
+   "usable": true
+  },
+  {
+   "n": 15,
+   "hook": "Put down your phone. It holds more gold than you.",
+   "shock": 4,
+   "curiosity": 3,
+   "clarity": 4,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 3,
+   "total": 24,
+   "usable": false,
+   "note": "gives the answer away in the hook, no guess"
+  }
+ ],
+ "chosen_hook": {
+  "n": 1,
+  "hook": "You or your phone: who has more gold?",
+  "total": 29,
+  "truth": 5
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "lab",
+   "camera": "punch",
+   "title": "You or your phone: who has more gold?",
+   "highlight": [
+    "more",
+    "gold?"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "You,",
+     "s": "whoosh2"
+    },
+    {
+     "at": "phone",
+     "s": "impact"
+    },
+    {
+     "at": "Guess",
+     "s": "ding"
+    }
+   ],
+   "say": "You, or the phone in your hand. Which one holds more gold? Guess now.",
+   "visual_note": "Frame 1, no build-up: two lit plinths. Left a glowing generic human outline (no face, no gender detail), right a giant generic smartphone (no brand, no logo). Tally between them, pointing left on 'You', right on 'phone'. Hook text on screen from the first frame."
+  },
+  {
+   "type": "story",
+   "setting": "lab",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "surprised",
+     "pose": "explain",
+     "emote": "idea"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "real",
+     "s": "impact"
+    },
+    {
+     "at": "bones.",
+     "s": "pop"
+    }
+   ],
+   "say": "There's real gold inside your body right now, in your blood and bones.",
+   "visual_note": "NEW VISUAL: an X-ray sweep passes over the human outline; a few tiny gold specks twinkle in the veins on 'blood' and in the skeleton on 'bones'. Tally leans in, amazed."
+  },
+  {
+   "type": "statement",
+   "kicker": "Gold in an average 70 kg adult",
+   "text": "About 0.2 milligrams",
+   "highlight": [
+    "0.2"
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "0.2",
+     "s": "impact"
+    },
+    {
+     "at": "Tiny.",
+     "s": "pop"
+    }
+   ],
+   "say": "About 0.2 milligrams in an average adult. Tiny.",
+   "visual_note": "Big '0.2 mg' lands with a hit beside the human outline; the gold specks pull together into one barely visible dot."
+  },
+  {
+   "type": "xray",
+   "title": "Now the phone",
+   "cue": "inside",
+   "amount": "Gold inside",
+   "amount_note": "chips and connectors",
+   "amount_cue": "wins",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "inside",
+     "s": "whoosh"
+    },
+    {
+     "at": "wins?",
+     "s": "riser"
+    },
+    {
+     "at": "phone.",
+     "s": "impact"
+    }
+   ],
+   "say": "Now your phone. It has gold inside too. So who wins? The phone. Easily.",
+   "visual_note": "X-ray of the generic phone: gold lines on the circuit board and connectors light up. On 'The phone' the phone's plinth rises with a hard hit. The amount badge reads 'Gold inside' (no mg yet; the number comes in the next scene)."
+  },
+  {
+   "type": "versus",
+   "title": "You vs your phone",
+   "left_cue": "million",
+   "right_cue": "34",
+   "left_label": "You: about 0.2 mg",
+   "right_label": "One phone: about 34 mg",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "hold": 0.4,
+   "sfx": [
+    {
+     "at": "75",
+     "s": "impact"
+    },
+    {
+     "at": "34",
+     "s": "impact"
+    },
+    {
+     "at": "100",
+     "s": "ding"
+    }
+   ],
+   "say": "The US EPA says a million recycled phones can yield 75 pounds of gold. About 34 milligrams each. Over 100 times yours.",
+   "visual_note": "NEW VISUAL: a balance scale, the human outline's speck on one pan, a phone on the other. On '34' the phone pan slams down and the body pan flies up (screen shake). Overlay 'x100+' on '100'. Small caption under: 'US EPA, 2010'."
+  },
+  {
+   "type": "story",
+   "setting": "lab",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "surprised",
+     "pose": "shrug"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "twist?",
+     "s": "whoosh2"
+    },
+    {
+     "at": "fifth",
+     "s": "impact"
+    }
+   ],
+   "say": "The twist? All your body's gold, squeezed into one cube, is a fifth of a millimetre wide.",
+   "visual_note": "NEW VISUAL: the body's gold specks fly together into a tiny gold cube; a ruler zooms in to show it at about 0.2 mm, next to the tip of a pencil line. Tally squints at it with a magnifying glass."
+  },
+  {
+   "type": "end",
+   "line": "You or your phone? Comment your guess",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "You or your phone? I'm Tally. Stay curious, and stay golden.",
+   "visual_note": "Back on the two plinths of frame 1, the phone now glowing brighter, so the last frame flows into the first for the loop. On-screen two-option ask: 'You or your phone? Comment your guess'."
+  }
+ ],
+ "title_options": [
+  {
+   "text": "You or your phone: who has more gold?",
+   "pick": true
+  },
+  {
+   "text": "There is real gold inside your body"
+  },
+  {
+   "text": "Your phone has 100 times more gold than you"
+  }
+ ],
+ "caption_options": [
+  {
+   "text": "You or your phone: who has more gold?\nThere is real gold inside your body right now, in your blood and bones. And there is gold inside the phone you are holding. Only one of you wins, by more than 100 times.\nYou or your phone? Comment your guess before the reveal.",
+   "pick": true
+  },
+  {
+   "text": "There is real gold inside your body right now.\nAn average adult carries about 0.2 milligrams, in blood and bone. The US EPA says a million recycled phones can yield 75 pounds of gold, about 34 milligrams each.\nWhich did you guess, you or your phone?"
+  },
+  {
+   "text": "Your phone holds over 100 times more gold than you.\nPressed into one cube, all the gold in your body would be about a fifth of a millimetre wide.\nDid you know there was gold in your blood?"
+  }
+ ],
+ "hashtag_options": [
+  {
+   "tags": [
+    "#gold",
+    "#humanbody",
+    "#smartphone",
+    "#science"
+   ],
+   "pick": true
+  },
+  {
+   "tags": [
+    "#gold",
+    "#didyouknow",
+    "#recycling",
+    "#ewaste"
+   ]
+  },
+  {
+   "tags": [
+    "#gold",
+    "#sciencefacts",
+    "#phone",
+    "#goldfacts",
+    "#chemistry"
+   ]
+  }
+ ],
+ "caption": "You or your phone: who has more gold?\nThere is real gold inside your body right now, in your blood and bones. And there is gold inside the phone you are holding. Only one of you wins, by more than 100 times.\nYou or your phone? Comment your guess before the reveal.",
+ "hashtags": [
+  "#gold",
+  "#humanbody",
+  "#smartphone",
+  "#science"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/scrap-gold-explained/?utm_source=instagram&utm_medium=social&utm_campaign=tally-you-or-your-phone",
+ "sources": [
+  "University of Cambridge NetElements (from J. Emsley, The Elements), Gold: 'Total mass of element in average (70 kg) person: 0.2 mg'; Blood (0.1 - 4.2) x 10-4 mg dm-3; Bone 0.016 ppm. https://www-jmg.ch.cam.ac.uk/data/weii/gold.html",
+  "US EPA news release, 1 April 2010, EPA Highlights Recycling Opportunities During National Cell Phone Recycling Week: 'For every 1 million cell phones recycled, we can recover 75 pounds of gold, 772 pounds of silver, 33 pounds of palladium, and 35,274 pounds of copper.' https://www.epa.gov/archive/epapages/newsroom_archive/newsreleases/2f0711847e1f1c18852576f80053f5fd.html",
+  "NPR, 7 April 2010, Don't Trash Or Stash Old Cell Phones: 'The EPA says recycling those phones would reap 75 pounds of gold' (1 million phones). https://www.npr.org/2010/04/07/125657764/dont-trash-or-stash-old-cell-phones-recycle-them",
+  "Science Insights, How Much Gold Is in the Human Body? (15 Nov 2025): 'A person weighing 70 kilograms contains, on average, approximately 0.2 milligrams of gold'; pressed into a cube 'each side would measure only about 0.22 millimeters'. https://scienceinsights.org/how-much-gold-is-in-the-human-body/",
+  "Arithmetic: 75 lb = 34.0 kg, / 1,000,000 phones = 34 mg a phone; 34 / 0.2 = 170, so 'over 100 times'. 0.2 mg / 19.3 g per cm3 = 0.0104 mm3, cube side 0.218 mm, so 'a fifth of a millimetre'."
+ ],
+ "sources_checked": "All four pages opened 20 Dec 2026 by A46 (web fetch). Do not say: that the body needs or uses gold; where in the body beyond blood and bone; any money value or 'worth'; 'pinhead' or 'grain of sand'; 170 times without naming the EPA; reel 10's phone vs ore comparison.",
+ "visual_note": "Scenes 1, 2, 5 and 6 need new visuals (human outline vs phone plinths, X-ray specks in blood and bones, balance slam, tiny cube with ruler); suggested new scene type 'youphone' with modes plinths, xray, scale, cube. Generic shapes only, no phone brand. Loop: last frame returns to the two plinths of frame 1 with the on-screen ask 'You or your phone? Comment your guess'."
+}
