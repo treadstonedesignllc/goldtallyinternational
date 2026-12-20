@@ -153,7 +153,7 @@ Added 2026-12-20 by A13: pitches 111 to 122, every source opened today (web fetc
 - Visuals: a gold gramophone spinning, then an X-ray sweep turning the body grey with "Zn + Al" on "zinc and aluminium"; a ladle pouring glowing metal into a mould with "650°" on "poured by hand"; a clock spinning to 15 hours, then the gold horn screwing on with a ding on "gold-plated".
 - Note: 650 degrees is Fahrenheit in CBS (about 343 °C): say "glowing hot metal" or "650 degrees Fahrenheit". Yearly counts differ (600 vs 362 plus 230): leave out. No celebrity names. Keep apart from #24 (Oscars, plaster in wartime).
 
-### 115. There are two Rugby World Cup trophies (added 2026-12-20)
+### 115. There are two Rugby World Cup trophies (added 2026-12-20) USED 2026-12-20 slot 5 (87.json)
 - Format: famous object with a rule nobody knows (worldwide sport, made in London), channel YT.
 - Hook: There are two Rugby World Cup trophies, not one.
 - Learns: The Webb Ellis Cup, lifted by the Rugby World Cup winners since the first tournament in 1987, is sterling silver gilded in gold. It was made in 1906 by the London silversmiths Garrard as a copy of a cup believed to date from about 1740, by the Huguenot silversmith Paul de Lamerie. The cup weighs 3 kg, 4.5 kg with its base.

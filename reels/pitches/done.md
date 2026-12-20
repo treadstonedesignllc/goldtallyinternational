@@ -81,3 +81,4 @@
 - You or your phone: who has more gold? (84.json, delivered 2026-12-20 slot 8)
 - The Grammy looks like gold. It's mostly zinc (85.json, delivered 2026-12-20 slot 3)
 - In Britain, gold under 1 gram needs no hallmark (86.json, delivered 2026-12-20 slot 4)
+- IN PROGRESS 2026-12-20 slot 5: There are two Rugby World Cup trophies
