@@ -17,6 +17,14 @@ def _csp_ok(directive, url):
     if url.startswith("data:"): return "data:" in allowed
     host = re.match(r"(?:https?:)?//([^/]+)", url)
     return "*" in allowed or bool(host and any(a.rstrip("/").split("//")[-1] == host.group(1) for a in allowed))
+# connect-src guard (A34, area 8, 20 Dec 2026): the live feed hosts in config.js (spot, history, FX) and the vault's
+# Supabase host must be in connect-src, or switching a provider kills live prices and sign-in on the live site only.
+if _csp:
+    for _f in glob.glob("assets/js/*.js"):
+        _s = open(_f, encoding="utf-8").read()
+        _urls = re.findall(r'"(https://[^"/]+)[^"]*"', _s) if _f.endswith("config.js") else re.findall(r'"(https://[a-z0-9-]+\.supabase\.co)', _s)
+        for _u in _urls:
+            if not _csp_ok("connect-src", _u): fails.append(f"{_f}: {_u} is not in the live CSP connect-src (_headers, owner); the browser will block this request")
 def csp_fails(f, s):
     out = []
     tags = re.sub(r"<script(?![^>]*\ssrc=)[^>]*>.*?</script>|<style.*?</style>", lambda m: m.group(0)[:m.group(0).find(">") + 1], s, flags=re.S)
