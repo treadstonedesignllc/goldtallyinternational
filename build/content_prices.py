@@ -285,7 +285,7 @@ CUR_PAGES += [
      [("Is investment gold VAT free in Switzerland?", "Yes. Under Article 44 of the Swiss VAT Ordinance, sales of state-minted gold coins, of investment bars and granules of at least 995 fineness that carry the stamp of a recognised assayer-melter, and of gold sold for refining are exempt from VAT. Confirm current rules with the Federal Tax Administration (ESTV)."),
       ("What is the VAT on gold jewellery in Switzerland?", "Gold jewellery and watches are not in the exempt list, so they carry the standard VAT rate, 8.1% since 1 January 2024 according to the ESTV. A shop's price normally includes it."),
       ("What is the St Bernard hallmark on Swiss gold?", "It is the official Swiss hallmark, a St Bernard dog's head, used for all precious metals and all fineness standards. It is compulsory on precious metal watch cases sold in Switzerland and optional on jewellery, according to the BAZG.")]),
-    ("zar", "ZAR", "South African rand", "Gold Price Today in South Africa: Per Gram in Rand (ZAR)", "Gold price in South Africa today: per gram (24K, 18ct, 9ct) and ounce in rand",
+    ("zar", "ZAR", "South African rand", "Gold Price Today South Africa: 24K, 18ct, 9ct Per Gram (ZAR)", "Gold price in South Africa today: per gram (24K, 18ct, 9ct) and ounce in rand",
      "Gold per gram, ounce and kilo in rand, from 24K to 9K, with history.",
      ["<strong>The gold price in South Africa is the world spot price converted to rand: there is no separate national retail rate.</strong> Because the rand moves against the US dollar, the rand price of gold can change even when the dollar price is flat. The LBMA Gold Price, the twice-daily benchmark, is also published in rand.",
       "The Krugerrand, first issued in 1967, is a 22K bullion coin that contains exactly one troy ounce of fine gold and weighs about 33.93 g. It trades on its gold content plus a dealer premium; check it against the 22K row or the ounce price on this page, and see <a href='/guides/how-to-spot-fake-gold-coins/'>how to spot fake gold coins</a> before buying one second-hand.",
@@ -1347,6 +1347,12 @@ def seo_desc(slug, code, plural, h1):
         day = f'{REF["updated"].day} {REF["updated"].strftime("%b")}'
         return (f"{day}: gold {m(REF['oz'])} an ounce, 24K {m(ref_karat_g(24))} a gram, 18ct {m(ref_karat_g(18))}, 9ct {m(ref_karat_g(9))}. "
                 "Live in NZ dollars, with GST rules for bullion and jewellery.")
+    if slug == "zar" and ref_has("ZAR"):
+        # Dated ounce (the gold in a Krugerrand) and per gram by carat first in the snippet (A41, 20 Dec, queue row 55; latest.json 20 Dec 16:51Z: 131 impressions at 49.2, 0 clicks, no query rows); refreshed at every build
+        m = lambda v: money_ref(v, "ZAR")
+        day = f'{REF["updated"].day} {REF["updated"].strftime("%b")}'
+        return (f"{day}: gold {m(REF['oz'])} an ounce (the gold in a Krugerrand), 24K {m(ref_karat_g(24))} a gram, 18ct {m(ref_karat_g(18))}, 9ct {m(ref_karat_g(9))}. "
+                "Live in rand, with VAT rules.")
     if slug == "gbp" and ref_has("GBP"):
         # Dated ounce and per gram by carat first in the snippet (A41, 19 Dec, queue row 52; latest.json 04:37Z: 306 impressions at 62.8, generic "gold price", "gold prices today", "gold price for today", "1 gram of 24k gold price today", "current gold price"); refreshed at every build
         m = lambda v: money_ref(v, "GBP")
@@ -1756,7 +1762,10 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
         faqs = [("What is the gold price per gram in South Africa today?",
                  f"At the last reported price ({d}), the gold value was {m(ref_karat_g(24))} per gram of 24K, {m(ref_karat_g(22))} of 22K, {m(ref_karat_g(18))} of 18ct, "
                  f"{m(ref_karat_g(14))} of 14ct and {m(ref_karat_g(9))} of 9ct, and {m(REF['oz'])} per troy ounce of pure gold. These are spot-based figures before VAT. Dealers sell above them and buy back below them. "
-                 "The board on this page shows the live figure.")] + faqs
+                 "The board on this page shows the live figure.")] + [
+                ("How much gold is in a Krugerrand?",
+                 f"One troy ounce (31.1035 g) of fine gold, in a 22K alloy coin weighing about 33.93 g. Its gold value was {m(REF['oz'])} at the last reported price ({d}), the ounce price on this page. "
+                 "Dealers sell the coin above its gold value and buy it back below their selling price.") if q == "How much gold is in a Krugerrand?" else (q, a) for q, a in faqs]
         fq = '<div class="faq">' + "".join(f"<details><summary>{q}</summary><div><p>{a}</p></div></details>" for q, a in faqs) + "</div>"
     if slug == "brl" and ref_has("BRL"):
         # Answer-first dated lede for "gold price today Brazil" per gram (A41, 13 Dec, 755 impressions at 9.7 with 0 clicks, queue row 67)
