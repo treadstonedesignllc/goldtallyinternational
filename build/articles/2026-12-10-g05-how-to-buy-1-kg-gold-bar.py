@@ -95,10 +95,10 @@ def _kg_faq_value():
 _prem = [("1 troy oz bar", OZT, 0.03), ("100 g bar", 100.0, 0.02), ("1 kg bar", 1000.0, 0.01)]
 _prem_rows = [[n, f"{p * 100:.0f}%", money(g(24) * (1 + p)), money(w * g(24) * p, dp=0)] for n, w, p in _prem]
 
-guide("how-to-buy-1-kg-gold-bar", "1 kg Gold Bar Price Today: Value, Size in cm, How to Buy", "1 kg gold bar",
-      "What a 1 kg gold bar is worth at the latest spot price in six currencies and in India, its size in cm, 32.15 troy ounces, 999.9 vs 995, and how to buy one.",
+guide("how-to-buy-1-kg-gold-bar", "1 kg Gold Bar: Size in cm, Price Today and How to Buy", "1 kg gold bar",
+      "A 1 kg gold bar is about 11 to 12 cm long, 5 to 5.3 cm wide and under 1 cm thick. Sizes by mint, its gold value today in six currencies and how to buy one.",
       "tola", 8, EX + f'''
-<p><strong>A 1 kg gold bar weighs 1,000 grams, which is {_kg_oz:.4f} troy ounces or {_kg_tola:.3f} tola, and a 999.9 fine kilobar contains 999.9 g of pure gold.</strong> Its value is that pure gold weight times the price per gram, plus the dealer's premium. A kilobar is sold whole, buyers may test it before paying, and it needs secure, insured storage. Most kilobars are about 11 to 12 cm long, 5 to 5.3 cm wide and under 1 cm thick.</p>
+<p><strong>A 1 kg gold bar is about 11 to 12 cm long, 5 to 5.3 cm wide and under 1 cm thick, roughly the size of a smartphone, and weighs 1,000 grams: {_kg_oz:.4f} troy ounces or {_kg_tola:.3f} tola.</strong> A 999.9 fine kilobar contains 999.9 g of pure gold, and its value is that weight times the price per gram, plus the dealer's premium. A kilobar is sold whole, buyers may test it before paying, and it needs secure, insured storage.</p>
 {_kg_ref_line()}
 <p>This guide covers the kilobar only. For bar sizes in general, marks and refiners, read <a href="/guides/how-to-buy-gold-bars/">how to buy gold bars</a>.</p>
 
@@ -112,9 +112,9 @@ guide("how-to-buy-1-kg-gold-bar", "1 kg Gold Bar Price Today: Value, Size in cm,
 <p>For the live figure in your currency, see the <a href="/gold-price/24k/">24K gold price</a> page and multiply the price per gram by 1,000 and by the bar's fineness.</p>
 
 <h2>What size is a 1 kg gold bar in cm?</h2>
-<p>Kilobars are flat rectangles about 11.2 to 11.8 cm long, 5.2 to 5.3 cm wide and 0.8 to 0.9 cm thick, roughly the size of a smartphone but far heavier. The exact size depends on the maker. The figures below are as published by two national mints and by the Shanghai Gold Exchange in its gold ingot standard.</p>
+<p>Kilobars are flat rectangles about 11.2 to 11.8 cm long, 5.2 to 5.3 cm wide and 0.8 to 0.9 cm thick, roughly the size of a smartphone but far heavier. The exact size depends on the maker. Gold is so dense, 19.3 g per cubic centimetre according to the Royal Society of Chemistry, that 1 kg of it fills only about 52 cm³: melted into a cube, it would measure about 3.7 cm on each side. The figures below are as published by two national mints and by the Shanghai Gold Exchange in its gold ingot standard.</p>
 {tbl(["Bar", "Fineness", "Gold content", "Size", "Marking"], _specs, "Published specifications of 1 kg gold bars")}
-<p>The Perth Mint describes its kilobar as a cast bar, made by melting metal in bar shaped moulds. The Shanghai Gold Exchange standard sets three ingot weights, 1 kg, 3 kg and 12.5 kg, and allows only the Au99.99 grade for the 1 kg size. Measuring a bar and comparing it with the maker's published size is one of the simplest checks you can make; our guide on <a href="/guides/how-to-spot-fake-gold-bars/">spotting fake gold bars</a> explains why size and weight together matter.</p>
+<p>The Perth Mint describes its kilobar as a cast bar, made by melting metal in bar shaped moulds. The Shanghai Gold Exchange standard sets three ingot weights, 1 kg, 3 kg and 12.5 kg, and allows only the Au99.99 grade for the 1 kg size. Measuring a bar and comparing it with the maker's published size is one of the simplest checks you can make; our guide on <a href="/guides/how-to-spot-fake-gold-bars/">spotting fake gold bars</a> explains why size and weight together matter, and <a href="/guides/how-to-tell-if-gold-is-real/">how to tell if gold is real</a> shows the density check.</p>
 
 <h2>999.9 or 995: which fineness are kilobars?</h2>
 <p>The kilobars that the Royal Mint, the Perth Mint and the Shanghai Gold Exchange standard describe are all 999.9 fine, often called four nines. In the wholesale and futures markets the minimum is lower. The COMEX gold futures contract, which covers 100 troy ounces, can be settled with one 100 oz bar or three 1 kilo bars, each at least 995 fine and of a brand approved by the exchange. The London Bullion Market Association's Good Delivery bars, the only bars accepted to settle a loco London contract, hold 350 to 430 fine troy ounces at a minimum of 995.0.</p>
@@ -143,14 +143,16 @@ guide("how-to-buy-1-kg-gold-bar", "1 kg Gold Bar Price Today: Value, Size in cm,
             ("How many ounces are in a 1 kg gold bar?", f"A 1 kg gold bar weighs {_kg_oz:.4f} troy ounces. Gold is priced in troy ounces of 31.1034768 g, not the 28.35 g ounce used for food."),
             ("How many tola is 1 kg of gold?", f"One kilogram is {_kg_tola:.3f} tola, using the tola of 11.6638 g."),
             ("What is the size of a 1 kg gold bar in cm?", "About 11 to 12 cm long, 5 to 5.3 cm wide and under 1 cm thick. The Royal Mint's cast kilobar is 11.8 by 5.3 cm and 0.8 cm thick, the Perth Mint's is at most 11.2 by 5.2 by 0.9 cm, and the Shanghai Gold Exchange standard ingot is 11.5 by 5.25 cm."),
+            ("How big is 1 kg of gold?", "About 52 cubic centimetres. Gold weighs 19.3 g per cubic centimetre (Royal Society of Chemistry), so 1,000 g would make a cube about 3.7 cm on each side. As a flat kilobar it is about the length and width of a smartphone and under 1 cm thick."),
             ("Is a 1 kg gold bar 24 karat?", "Yes. Kilobars are usually 999.9 fine, and bars of 995 used in futures markets also count as 24 karat."),
             ("Can I sell part of a 1 kg gold bar?", "No. A bar is sold whole. If you may want to sell in stages, smaller bars give more flexibility at a higher cost per gram.")],
       tools=[("/tools/gold-unit-converter/", "Unit Converter"), ("/gold-price/24k/", "24K gold price today"), ("/tools/gold-value-calculator/", "Gold Value Calculator")],
       keyfigs=[("1 kg in troy ounces", f"{_kg_oz:.4f} oz"), ("1 kg in tola", f"{_kg_tola:.3f}"), ("Retail fineness", "999.9")],
-      howto=_kg_steps, date="2026-12-10", updated="2026-12-13", cat="howto",
+      howto=_kg_steps, date="2026-12-10", updated="2026-12-20", cat="howto",
       sources=[("Karnataka Commercial Taxes Department: Updated schedule of CGST rates on goods as on 31 March 2021, under Notification 1/2017-Central Tax (Rate) (Schedule V, 1.5% central GST: headings 7108 and 7113)", "https://gst.kar.nic.in/Documents/General/GSTratescheduleforgoodsason31032021.pdf"),
                ("Royal Mint: 1kg gold bar cast", "https://www.royalmint.com/invest/bullion/bullion-bars/gold-bars/1-kg-gold-bar-cast/"),
                ("The Perth Mint: 1kg gold cast bar", "https://perthmint.com/shop/bullion/cast-bars/1-kilo-gold-cast-bar"),
+               ("Royal Society of Chemistry: Periodic table, gold (density 19.3 g/cm³)", "https://periodic-table.rsc.org/element/79/gold"),
                ("Shanghai Gold Exchange: Gold ingot standard SGEB1-2019", "https://en.sge.com.cn/upload/file/202001/17/SzezpDJeHMoSlnON.pdf"),
                ("CME Group: COMEX Rulebook chapter 113, Gold Futures", "https://www.cmegroup.com/content/dam/cmegroup/rulebook/COMEX/1a/113.pdf"),
                ("LBMA: About Good Delivery", "https://www.lbma.org.uk/good-delivery/about-good-delivery"),
