@@ -1,1 +1,292 @@
-{}
+{
+ "id": "sample-86",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "practical",
+ "music": "curious",
+ "title": "In Britain, gold under 1 gram needs no hallmark",
+ "lesson": "In the UK, an item over a set weight that is sold as gold, silver, platinum or palladium must carry an approved hallmark, in a shop or online; if it is over the minimum weight and not hallmarked, the seller is breaking the law (GOV.UK). The exemption weights are 1 gram for gold, 7.78 grams for silver, 0.5 gram for platinum and 1 gram for palladium (GOV.UK, Pembrokeshire and RBKC Trading Standards, Business Companion; Hallmarking Act 1973 Sch. 1 para 12B: gold where 'the total weight of the metal is less than 1 gram'). The hallmark shows the sponsor (who sent the item), the fineness in parts per thousand (9 carat gold is 375) and which of the 4 UK assay offices tested it. Every dealer must display a Hallmarking Act notice, which shows the marks (Pembrokeshire, RBKC).",
+ "surprise": "A tiny gold earring under 1 gram can legally carry no hallmark in Britain, and silver's exemption line is nearly eight times higher than gold's.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "shop",
+   "camera": "punch",
+   "prop": {
+    "type": "studmark",
+    "pos": "left",
+    "size": 400,
+    "glint_cue": "tiny",
+    "no_cue": "no",
+    "tick_cue": "legal!"
+   },
+   "title": "Your tiny gold earring may legally have no hallmark.",
+   "highlight": [
+    "legally",
+    "hallmark."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "tiny",
+     "s": "whoosh"
+    },
+    {
+     "at": "no",
+     "s": "impact"
+    },
+    {
+     "at": "legal!",
+     "s": "ding"
+    }
+   ],
+   "say": "Your tiny gold earring might have no hallmark at all. And that's legal!"
+  },
+  {
+   "type": "story",
+   "setting": "shop",
+   "prop": {
+    "type": "studmark",
+    "pos": "right",
+    "size": 340
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "left",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally",
+    "text": "So why does this one get a pass?"
+   },
+   "sfx": [
+    {
+     "at": "Britain,",
+     "s": "whoosh2"
+    },
+    {
+     "at": "pass?",
+     "s": "ding"
+    }
+   ],
+   "say": "In Britain, gold has strict rules about marks. So why does this one get a pass?"
+  },
+  {
+   "type": "ukmark",
+   "mode": "law",
+   "title": "The UK hallmark law",
+   "law_cue": "law,",
+   "mark_cue": "hallmark,",
+   "shop_cue": "shop",
+   "online_cue": "online.",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "law,",
+     "s": "impact"
+    },
+    {
+     "at": "hallmark,",
+     "s": "coin"
+    },
+    {
+     "at": "shop",
+     "s": "pop"
+    },
+    {
+     "at": "online.",
+     "s": "pop"
+    }
+   ],
+   "say": "By UK law, gold sold as gold must carry an official hallmark, in a shop or online."
+  },
+  {
+   "type": "ukmark",
+   "mode": "scale",
+   "title": "Unless it's really light",
+   "camera": "punch",
+   "drop_cue": "weighs",
+   "exempt_cue": "exempt.",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point",
+    "emote": "idea"
+   },
+   "sfx": [
+    {
+     "at": "Unless",
+     "s": "riser"
+    },
+    {
+     "at": "weighs",
+     "s": "impact"
+    },
+    {
+     "at": "exempt.",
+     "s": "ding"
+    }
+   ],
+   "say": "Unless it's really light. Gold that weighs less than 1 gram can be exempt."
+  },
+  {
+   "type": "ukmark",
+   "mode": "lines",
+   "title": "The strange part",
+   "silver_cue": "7.78",
+   "x_cue": "eight",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "sfx": [
+    {
+     "at": "But",
+     "s": "whoosh"
+    },
+    {
+     "at": "7.78",
+     "s": "impact"
+    },
+    {
+     "at": "eight",
+     "s": "pop"
+    }
+   ],
+   "say": "But here's the strange part. For silver, the limit is 7.78 grams. Nearly eight times higher than gold's!"
+  },
+  {
+   "type": "ukmark",
+   "mode": "twist",
+   "title": "The twist",
+   "silver_cue": "silver",
+   "skip_cue": "skip",
+   "gold_cue": "gold",
+   "cant_cue": "can't.",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "twist?",
+     "s": "whoosh"
+    },
+    {
+     "at": "skip",
+     "s": "pop"
+    },
+    {
+     "at": "can't.",
+     "s": "impact"
+    }
+   ],
+   "say": "And the twist? A 5 gram silver ring can skip the mark. A 2 gram gold ring can't."
+  },
+  {
+   "type": "ukmark",
+   "mode": "marks",
+   "title": "What a hallmark tells you",
+   "who_cue": "who",
+   "pure_cue": "pure",
+   "office_cue": "office",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "who",
+     "s": "pop"
+    },
+    {
+     "at": "pure",
+     "s": "pop"
+    },
+    {
+     "at": "office",
+     "s": "pop"
+    }
+   ],
+   "say": "A real hallmark shows three things: who sent it, how pure it is, and which assay office tested it."
+  },
+  {
+   "type": "ukmark",
+   "mode": "notice",
+   "title": "The rule to remember",
+   "gram_cue": "gram",
+   "notice_cue": "notice",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "gram",
+     "s": "pop"
+    },
+    {
+     "at": "notice",
+     "s": "ding"
+    }
+   ],
+   "say": "So in the UK: 1 gram or more, look for the hallmark. And every dealer must display a notice showing the marks."
+  },
+  {
+   "type": "end",
+   "line": "The 1 gram hallmark line",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Your tiny gold earring might have no hallmark at all, and in Britain that's legal. Under UK law, gold sold as gold must carry an official hallmark, in a shop or online, but gold items weighing less than 1 gram can be exempt. The other lines: platinum 0.5 gram, palladium 1 gram and silver 7.78 grams, nearly eight times gold's. So a 5 gram silver ring can be sold without a mark, while a 2 gram gold ring cannot. A UK hallmark shows who sent the item, how pure it is (375 is 9 carat gold) and which of the four assay offices tested it, and every dealer must display a notice showing the marks. Rules differ in other countries.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#hallmark",
+  "#goldjewellery",
+  "#ukjewellery",
+  "#jewellerytips"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-hallmarks-explained/?utm_source=instagram&utm_medium=social&utm_campaign=tally-uk-1-gram-hallmark",
+ "sources": [
+  "GOV.UK, Hallmarking: practical guidance - summary (British Hallmarking Council, updated 30 Dec 2022; opened by A36 2026-12-19 and re-opened by the slot 4 builder 2026-12-20 via search then fetch): exemption weights \"gold 1 gram\", \"silver 7.78 grams\", \"platinum 0.5 gram\", \"palladium 1 gram\"; \"over the minimum weight and it is not hallmarked, then the seller is breaking the law\"; \"regardless of whether the sale is in a shop or online\"; fineness \"recorded in parts per thousand\", \"the fineness mark of 9 carat gold is 375\"; Assay Office mark \"shows which of the 4 Assay Office in the UK tested and hallmarked the item\". https://www.gov.uk/government/publications/hallmarking-guidance-notes/hallmarking-is-the-law-guidance-summary",
+  "Hallmarking Act 1973, Schedule 1 Part II para 12B (legislation.gov.uk, opened 2026-12-20 via search then fetch): gold exempt where it \"contains gold of minimum fineness\" and \"the total weight of the metal is less than 1 gram\"; para 12 table: gold 1 gram, silver 7.78 grams, platinum 0.5 gram, palladium 1 gram. https://legislation.gov.uk/ukpga/1973/43/schedule/1/data.html",
+  "Pembrokeshire County Council Trading Standards, Hallmarking (updated July 2025, opened 2026-12-19 and 2026-12-20): \"1g for gold\", \"7.78g for silver\", \"0.5g for platinum\", \"1g for palladium\"; dealers \"must display on their premises, in a conspicuous position, a Hallmarking Act 1973 notice\". https://cms.pembrokeshire.gov.uk/trading-standards-information/hallmarking",
+  "Royal Borough of Kensington and Chelsea, Guidance for selling precious metal items to the public (3 Sep 2024, opened 2026-12-19 and 2026-12-20): \"any item over a certain weight, which is being described... as wholly or partly made of gold... requires to have a hallmark when being sold to the public\"; table Gold 1.0g, Silver 7.78g, Platinum 0.5g, Palladium 1.0g. https://www.rbkc.gov.uk/business-and-enterprise/business-advice/street-trading-rules/guidance-selling-precious-metal-items-public Also: \"By law the Dealer's Notice needs to be shown at point of sale\"; \"The hallmark images are able to be seen in the Dealer's Notice\"."
+ ],
+ "notes": "Built by slot 4, 2026-12-20, from READY draft 2026-12-19-uk-gold-under-1-gram-no-hallmark (A37 storyboard fixes applied). Builder searched, then fetched GOV.UK, Pembrokeshire, RBKC and the Act Sch 1. Changes: 'a notice explaining it' became 'a notice showing the marks' (RBKC: hallmark images seen in the Dealer's Notice); 'over 1 gram' became '1 gram or more' (exemption is 'less than 1 gram'); '375 for 9 carat' moved from voice to an on-screen label (keeps scene under 7 s). New scene type ukmark (law, scale, lines, twist, marks, notice) and hook prop studmark (gold stud, magnifier finds an empty mark box, green tick on 'legal')."
+}
