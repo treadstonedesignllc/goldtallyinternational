@@ -78,4 +78,4 @@
 - How thieves turned gold into lead on a train (part 2) (81.json, delivered 2026-12-19 slot 7)
 - Scientists turned lead into gold, for a split second (82.json, delivered 2026-12-20 slot 1)
 - Fort Knox once guarded the Constitution, not just gold (83.json, delivered 2026-12-20 slot 2)
-- IN PROGRESS 2026-12-20 slot 8: You or your phone: who has more gold?
+- You or your phone: who has more gold? (84.json, delivered 2026-12-20 slot 8)
