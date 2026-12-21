@@ -463,5 +463,60 @@
     "integration": "cmxkd9hku15xwmx075b5s5dow"
    }
   ]
+ },
+ "https://www.goldtallyinternational.com/gold-price/hkd/|c": {
+  "when_dhaka": "2026-12-22 07:30",
+  "board": "gold-price-today",
+  "title": "Gold price in Hong Kong today, per tael and per gram",
+  "postiz": [
+   {
+    "postId": "cmxxiimhc03wdp307wcza0z2v",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/how-to-sell-gold-in-the-usa/|b": {
+  "when_dhaka": "2026-12-22 11:30",
+  "board": "selling-gold",
+  "title": "Where to Sell Gold in the USA: Buyers, ID and State Rules",
+  "postiz": [
+   {
+    "postId": "cmxxiiom103wgp307x50rq6vt",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/tools/gold-price-on-a-date/|a": {
+  "when_dhaka": "2026-12-22 15:30",
+  "board": "gold-calculators",
+  "title": "Gold price on a date",
+  "postiz": [
+   {
+    "postId": "cmxxiiqmy03wjp3078hn3pe7s",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/how-to-start-a-gold-savings-plan/|c": {
+  "when_dhaka": "2026-12-22 19:30",
+  "board": "gold-basics",
+  "title": "How to Start a Gold Savings Plan: Monthly Amounts and Costs",
+  "postiz": [
+   {
+    "postId": "cmxxiisrn0a39pk07cz8jbhm6",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/bringing-gold-to-bangladesh/|b": {
+  "when_dhaka": "2026-12-22 23:30",
+  "board": "gold-buying-guide",
+  "title": "Gold Allowance in Bangladesh: 100 g Duty Free, 117 g Bar",
+  "postiz": [
+   {
+    "postId": "cmxxiiuu60a3epk0732cnm6d5",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
  }
 }
