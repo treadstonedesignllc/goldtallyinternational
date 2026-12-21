@@ -137,6 +137,8 @@ LOCAL_PRICE = {
            ["dubai-gold-customs-allowance", "gold-rate-in-abu-dhabi-today", "gold-rate-in-sharjah-today", "how-to-buy-gold-in-dubai",
             "is-gold-cheaper-in-dubai"]),
     "ar-eg": ("Arabic", "/ar/gold-price/egp/", "سعر Gold في مصر", "gold price per gram in Egypt, in Arabic", ["how-to-buy-gold-in-egypt"]),
+    "ar-sa": ("Arabic", "/ar/gold-price/sar/", "سعر Gold في السعودية", "gold price per gram in Saudi Arabia, in Arabic",
+              ["how-to-buy-gold-in-saudi-arabia", "leaving-saudi-arabia-with-gold"]),
 }
 
 

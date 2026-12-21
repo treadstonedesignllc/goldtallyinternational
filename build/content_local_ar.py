@@ -185,6 +185,7 @@ def aed_page():
 <li><a href="/guides/dubai-gold-customs-allowance/">How much gold can I take from Dubai?</a>: قواعد الجمارك عند السفر (بالإنجليزية).</li>
 <li><a href="/guides/gold-rate-in-abu-dhabi-today/">Gold rate in Abu Dhabi</a> و<a href="/guides/gold-rate-in-sharjah-today/">Gold rate in Sharjah</a>: أسواق المدن (بالإنجليزية).</li>
 <li><a href="/tools/dubai-vs-home-gold-price/">Dubai vs Home</a>: قارن سعر دبي بسعر بلدك (بالإنجليزية).</li>
+<li><a href="/ar/gold-price/sar/">سعر Gold اليوم في السعودية</a>: عيار 21 و22 و24 و18 بالريال.</li>
 <li><a href="/tools/zakat-on-gold-calculator/">حاسبة زكاة Gold</a>: النصاب و2.5% مع كل خطوة (بالإنجليزية).</li>
 </ul>
 {sources_html([(src_lab, src_rate), SRC_VAT, SRC_REG, SRC_MOF, SRC_PEG])}
@@ -295,6 +296,7 @@ def egp_page():
 <li><a href="/guides/21k-gold-explained/">21K gold explained</a>: كل شيء عن عيار 21 (بالإنجليزية).</li>
 <li><a href="/guides/gold-making-charges-explained/">Making charges explained</a>: كيف تحسب المصنعية وتقارنها (بالإنجليزية).</li>
 <li><a href="/ar/gold-price/aed/">سعر Gold اليوم في دبي والإمارات</a>.</li>
+<li><a href="/ar/gold-price/sar/">سعر Gold اليوم في السعودية</a>.</li>
 <li><a href="/tools/zakat-on-gold-calculator/">حاسبة زكاة Gold</a>: النصاب و2.5% مع كل خطوة (بالإنجليزية).</li>
 </ul>
 {sources_html([SRC_EG_LAW, SRC_EG_REG, SRC_EG_STAMP, SRC_EG_ST, SRC_EG_POUND])}
@@ -311,3 +313,111 @@ def egp_page():
 
 
 egp_page()
+
+
+# ---------------------------------------------------------------- /ar/gold-price/sar/
+# Third Arabic page (A12, 21 Dec 2026, task 202612210245 from A32). Saudi Arabia has no national body that publishes a
+# daily retail gold rate, so the dated figures are the reference spot price converted at the 3.75 peg (as on /gold-price/sar/),
+# and the page never speaks of an "official rate". Saudi usage: جرام, المصنعية, عيار 21 first, ريال.
+# Sources are the ones already cited on /gold-price/sar/, the Saudi buying guide, 21K explained and the Saudi customs guide.
+SRC_SA_ZATCA = ("هيئة الزكاة والضريبة والجمارك: دليل قطاع المعادن الاستثمارية وفق أحكام ضريبة القيمة المضافة، الإصدار الثاني، مايو 2026", "https://zatca.gov.sa/en/HelpCenter/guidelines/Documents/Guideline-For-the-Investment-Metals-Sector-under-VAT-Provisions.pdf")
+SRC_SA_REG = ("اللائحة التنفيذية لنظام المعادن الثمينة والأحجار الكريمة، القرار الوزاري رقم 74 لسنة 2025، المادتان 3 و4", "https://qanoniah.com/en/File/R3BwpVm2vnpwrAP71AgM0bXra-Implementing-Regulation-of-the-Law-of-Precious-Metals-and-Gemstones")
+SRC_SA_MC = ("وزارة التجارة: تعديلات نظام المعادن الثمينة والأحجار الكريمة النافذة من 11 أكتوبر 2025", "https://mc.gov.sa/en/mediacenter/News/Pages/16-10-25-02.aspx")
+SRC_SA_DECL = ("هيئة الزكاة والضريبة والجمارك: إقرار المسافرين عن النقد وGold والمعادن الثمينة والمجوهرات", "https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/customs-individual/Travel-pages/declare.aspx")
+
+
+def sar_page():
+    from registry import REF_FX
+    if not ref_has("SAR"):
+        return
+    rate = REF_FX["rates"]["SAR"]
+    gram = lambda k: ref_karat_g(k) * rate  # noqa: E731
+    sar = lambda v, dp=2: f"{v:,.{dp}f} ريال"  # noqa: E731
+    upd = REF["updated"]
+    when = f"{ar_date(upd)}، الساعة {upd:%H:%M} بتوقيت UTC"
+    g24, g22, g21, g18 = gram(24), gram(22), gram(21), gram(18)
+    # Worked example (same as /gold-price/sar/): a 20 g 21K bracelet, example making charge SAR 20 per gram, 15% VAT on gold and making charge.
+    w, mk = 20, 20
+    ex_gold = w * g21
+    ex_make = w * mk
+    ex_vat = (ex_gold + ex_make) * 0.15
+    ex_total = ex_gold + ex_make + ex_vat
+    karat_rows = "".join(
+        f'<tr><th scope="row">{lab}</th><td>{mark}</td><td>{sar(gram(k))}</td><td>{sar(gram(k) * 10)}</td><td>{sar(gram(k) * OZT_G)}</td></tr>'
+        for k, lab, mark in ((21, "عيار 21", "875"), (22, "عيار 22", "916"), (24, "عيار 24", "999.9"), (18, "عيار 18", "750")))
+    faqs = [
+        ("كم سعر جرام Gold عيار 21 اليوم في السعودية؟",
+         f"حسب آخر سعر مسجل ({when})، قيمة Gold في جرام عيار 21 هي {sar(g21)}، و{sar(g21 * 10)} لكل 10 جرامات. "
+         "هذه قيمة Gold فقط، وهي سعر عيار 24 مضروبا في 0.875. المحل يضيف المصنعية وضريبة القيمة المضافة 15%، فسعر البيع أعلى، وسعر الشراء من الزبون أقل."),
+        ("كم سعر جرام Gold عيار 24 اليوم في السعودية؟",
+         f"حسب آخر سعر مسجل ({when})، قيمة Gold في جرام عيار 24 هي {sar(g24)}، محسوبة من السعر العالمي للأونصة (31.1035 جرام) بسعر صرف 3.75 ريال للدولار. "
+         "عيار 24 يباع غالبا سبائك وعملات، وما كان منها للاستثمار بنقاوة 99% أو أكثر يخضع لنسبة صفر من ضريبة القيمة المضافة وفق دليل الهيئة."),
+        ("كم سعر جرام Gold عيار 18 وعيار 22 اليوم في السعودية؟",
+         f"حسب آخر سعر مسجل ({when})، قيمة Gold في جرام عيار 18 هي {sar(g18)} (سعر عيار 24 مضروبا في 0.75)، وفي جرام عيار 22 {sar(g22)}. "
+         "سعر المحل يضيف المصنعية وضريبة القيمة المضافة 15%."),
+        ("هل على Gold ضريبة قيمة مضافة في السعودية؟",
+         "نعم على المجوهرات: 15% على قيمة Gold والمصنعية معا. أما Gold الاستثماري بنقاوة 99% أو أكثر، بشكل قابل للتداول في سوق السبائك الدولية مثل السبائك والعملات المسكوكة، فيخضع لنسبة صفر "
+         "وفق دليل قطاع المعادن الاستثمارية الصادر عن هيئة الزكاة والضريبة والجمارك (الإصدار الثاني، مايو 2026). المجوهرات لا تعد معدنا استثماريا حتى لو كان Gold مكونها الرئيسي."),
+        ("من يحدد سعر Gold في السعودية؟",
+         "لا توجد جهة وطنية تنشر سعرا يوميا موحدا للبيع بالتجزئة. كل محل يحدد سعر الجرام لكل عيار من السعر العالمي لـ Gold بالدولار، والريال مربوط بالدولار عند 3.75، "
+         "ثم يضيف المصنعية وهامشه. لذلك قارن سعر أي محل بأرقام هذه الصفحة واطلب المصنعية رقما منفصلا."),
+        ("ما العيارات المسموح بها للمشغولات الذهبية في السعودية؟",
+         "تحدد المادة 3 من اللائحة التنفيذية لنظام المعادن الثمينة والأحجار الكريمة أربعة عيارات للمشغولات الذهبية: عيار 24 (999.9) وعيار 22 (916) وعيار 21 (875) وعيار 18 (750). "
+         "وعيار 14 ليس منها. ويجب أن تحمل القطعة دمغة المملكة وعلامة مسجلة وعيارها (المادة 4)."),
+        ("ماذا أحتاج عند بيع Gold لمحل في السعودية؟",
+         "منذ تعديلات النظام النافذة في 11 أكتوبر 2025، يجب على المحل الذي يشتري Gold من فرد أن يصدر فاتورة خاصة تذكر اسم البائع ورقم هويته وجنسيته، فخذ هويتك معك. "
+         "وتساعدك فاتورة الشراء الأصلية في إثبات الوزن والعيار."),
+    ]
+    body = f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>سعر Gold اليوم في السعودية: عيار 21 و22 و24 و18 بالريال</h1>
+<p class="lede">حسب آخر سعر مسجل ({when})، قيمة Gold في جرام عيار 21 هي {sar(g21)}، وعيار 24 {sar(g24)}، وعيار 22 {sar(g22)}، وعيار 18 {sar(g18)}. هذه قيمة Gold قبل المصنعية وضريبة القيمة المضافة 15% وهامش المحل. اللوحة أدناه تعرض السعر المباشر بالريال.</p></div></div></section>
+<section class="band" style="padding-top:clamp(28px,4vw,48px)"><div class="wrap two"><div class="prose">
+<h2>سعر جرام Gold حسب العيار</h2>
+<p>قيمة Gold في الجرام وفي 10 جرامات وفي الأونصة لكل عيار، بآخر سعر مسجل وبسعر صرف 3.75 ريال للدولار. هذه أرقام مؤرخة للتوضيح وليست سعر محل.</p>
+<div class="tbl-wrap"><table class="tbl"><caption>قيمة Gold بالريال السعودي حسب العيار، {ar_date(upd)}</caption><thead><tr><th scope="col">العيار</th><th scope="col">الدمغة</th><th scope="col">للجرام</th><th scope="col">لـ 10 جرامات</th><th scope="col">للأونصة</th></tr></thead><tbody>{karat_rows}</tbody></table></div>
+<p>عيار 21 هو الأكثر انتشارا في مجوهرات السعودية، ويليه عيار 18 وعيار 22، أما السبائك والعملات فهي غالبا عيار 24. كل محل يعلن سعرا مستقلا لجرام كل عيار، فلا تقارن سعر عيار 21 بسعر عيار 24 مباشرة.</p>
+</div><div class="prose">
+<h2>كيف يتحدد سعر Gold في السعودية</h2>
+<p>لا توجد جهة وطنية تنشر سعرا يوميا موحدا لـ Gold بالتجزئة. يحسب كل محل سعر الجرام من السعر العالمي بالدولار. ولأن الريال مربوط بالدولار عند 3.75، يتحرك سعر الجرام بالريال مع السعر العالمي وحده تقريبا، دون أثر لسعر الصرف.</p>
+<p>سعر البيع في المحل يساوي الوزن مضروبا في سعر جرام العيار، مضافا إليه المصنعية، ثم ضريبة القيمة المضافة 15% على المجموع. والمحل يشتري Gold المستعمل بأقل من قيمته في اللوحة.</p>
+</div></div></section>
+<section class="band band-cream2"><div class="wrap" style="display:grid;gap:20px">
+<div class="sec-head"><div><h2>سعر Gold العالمي مباشرة بالريال السعودي</h2><p>السعر الفوري العالمي محولا إلى الريال، قبل المصنعية والضريبة وهامش المحل. هذا ليس سعر المحل.</p></div></div>
+{board_ar("SAR", "Saudi riyal")}{chart_ar("SAR")}</div></section>
+<section class="band"><div class="wrap two"><div class="prose">
+<h2>ضريبة القيمة المضافة على Gold</h2>
+<p>تفرض ضريبة القيمة المضافة بنسبة 15% على المجوهرات الذهبية، وتحسب على قيمة Gold والمصنعية معا. وبحسب <a href="{SRC_SA_ZATCA[1]}" rel="noopener" target="_blank">دليل قطاع المعادن الاستثمارية</a> الصادر عن هيئة الزكاة والضريبة والجمارك (الإصدار الثاني، مايو 2026)، يخضع لنسبة صفر Gold المورد للاستثمار بنقاوة لا تقل عن 99% وبشكل قابل للتداول في سوق السبائك الدولية، مثل السبائك والرقائق والعملات المسكوكة. المجوهرات لا تعد معدنا استثماريا حتى لو كان Gold مكونها الرئيسي. والنسخة العربية من الدليل هي المعتمدة، فتأكد من الإصدار الحالي قبل الاعتماد على النسبة الصفرية.</p>
+<h2>العيارات والدمغة</h2>
+<p>تحدد المادة 3 من <a href="{SRC_SA_REG[1]}" rel="noopener" target="_blank">اللائحة التنفيذية لنظام المعادن الثمينة والأحجار الكريمة</a> أربعة عيارات قانونية للمشغولات الذهبية: 999.9 لعيار 24، و916 لعيار 22، و875 لعيار 21، و750 لعيار 18. وتشترط المادة 4 أن تحمل القطعة دمغة المملكة وعلامة تجارية مسجلة وعيارها، وتقبل الدمغة الأجنبية إذا بينت عيارا قانونيا.</p>
+<p>وبحسب <a href="{SRC_SA_MC[1]}" rel="noopener" target="_blank">وزارة التجارة</a>، ألغت تعديلات النظام النافذة في 11 أكتوبر 2025 التفاوت المسموح به في العيار الذي كان يصل إلى أربعة قراريط، وألزمت المحل الذي يشتري Gold من فرد بإصدار فاتورة خاصة تذكر اسم البائع ورقم هويته وجنسيته. ويجب أن يذكر الإعلان نوع القطعة ووزنها وعيارها وسعرها.</p>
+<h2>الفاتورة</h2>
+<p>اطلب فاتورة ضريبية إلكترونية تذكر اسم المحل ورقمه الضريبي، ولكل قطعة الوزن والعيار وسعر الجرام والمصنعية والضريبة في سطور منفصلة. احتفظ بها لأي شكوى في العيار وعند البيع لاحقا.</p>
+<h2>مثال: إسورة عيار 21 وزنها 20 جراما</h2>
+<p>بقيمة {sar(g21)} لجرام عيار 21، تساوي 20 جراما {sar(ex_gold)}. لو كانت المصنعية على سبيل المثال {mk} ريالا للجرام، أي {sar(ex_make)}، تحسب الضريبة 15% على Gold والمصنعية معا، أي {sar(ex_vat)}. المجموع {sar(ex_total)}.</p>
+<div class="callout"><p class="mb0"><b>أسعار المثال:</b> هذه الأرقام مثال بسعر {ar_date(upd)} للتوضيح فقط، وليست عرض سعر من محل. المصنعية تختلف حسب المحل والتصميم، فاسأل عنها بالريال للجرام وقارنها للقطعة نفسها. لحساب فاتورتك استخدم <a href="/tools/jewellery-price-calculator/">حاسبة سعر المجوهرات</a> (بالإنجليزية).</p></div>
+<h2>السفر بـ Gold</h2>
+<p>على المسافر القادم إلى المملكة أو المغادر منها أن يقر لدى الجمارك بما معه من نقد وGold ومعادن ثمينة ومجوهرات إذا بلغت قيمتها معا 40,000 ريال أو أكثر، بما فيها المجوهرات التي يلبسها، بحسب <a href="{SRC_SA_DECL[1]}" rel="noopener" target="_blank">هيئة الزكاة والضريبة والجمارك</a>. وكان الحد 60,000 ريال حتى يونيو 2026.</p>
+</div><div><h2 style="margin-bottom:12px">أسئلة شائعة</h2>{faq_html(faqs)}</div></div></section>
+<section class="band band-cream2"><div class="wrap prose">
+<h2>اقرأ أيضا</h2>
+<ul>
+<li><a href="/gold-price/sar/">Gold price in Saudi Arabia</a>: النسخة الإنجليزية من هذه الصفحة (بالإنجليزية).</li>
+<li><a href="/guides/how-to-buy-gold-in-saudi-arabia/">Buying gold in Saudi Arabia</a>: الضريبة والدمغة والفاتورة بالتفصيل (بالإنجليزية).</li>
+<li><a href="/guides/leaving-saudi-arabia-with-gold/">Leaving Saudi Arabia with gold</a>: الإقرار الجمركي والنماذج والغرامات (بالإنجليزية).</li>
+<li><a href="/guides/21k-gold-explained/">21K gold explained</a>: كل شيء عن عيار 21 (بالإنجليزية).</li>
+<li><a href="/guides/gold-making-charges-explained/">Making charges explained</a>: كيف تحسب المصنعية وتقارنها (بالإنجليزية).</li>
+<li><a href="/ar/gold-price/aed/">سعر Gold اليوم في دبي والإمارات</a> و<a href="/ar/gold-price/egp/">سعر Gold اليوم في مصر</a>.</li>
+<li><a href="/tools/zakat-on-gold-calculator/">حاسبة زكاة Gold</a>: النصاب و2.5% مع كل خطوة (بالإنجليزية).</li>
+</ul>
+{sources_html([SRC_SA_ZATCA, SRC_SA_REG, SRC_SA_MC, SRC_SA_DECL])}
+<p class="small muted">Gold Tally International لا تتوقع الأسعار ولا تنصح أحدا بالشراء أو البيع. الأرقام هنا للمعلومات فقط.</p>
+</div></section>'''
+    title = "سعر Gold اليوم في السعودية: عيار 21 و22 و24 للجرام"
+    desc = (f"سعر Gold في السعودية ({ar_date(upd)}): جرام عيار 21 {sar(g21, 0)}، وعيار 22 {sar(g22, 0)}، وعيار 24 {sar(g24, 0)}، "
+            "مع ضريبة 15% والمصنعية والدمغة والسعر المباشر.")
+    web = {"@context": "https://schema.org", "@type": "WebPage", "name": title, "url": DOMAIN + "/ar/gold-price/sar/", "inLanguage": "ar",
+           "description": desc, "publisher": ORG_REF, "isPartOf": {"@id": DOMAIN + "/#website"}}
+    page("/ar/gold-price/sar/", title, desc, body, schema=[web, faq_ld(faqs)],
+         crumbs=[(None, "سعر Gold في السعودية")], nav="price", priority="0.9", lang="ar", alt_of="/gold-price/sar/")
+
+
+sar_page()
