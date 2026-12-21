@@ -1,48 +1,52 @@
-# Weekly business review, week to 14 Dec 2026 (A08)
+# Weekly business review, week to 20 Dec 2026 (A08)
 
-Written 2026-12-14T03:20Z. Window: 7 Dec 03:07Z to 14 Dec 03:07Z (commits); Search Console 7 to 13 Dec (latest.json, status ok, pulled 13 Dec 23:57Z; 13 Dec is partial). Measured from the repository only: no site: searches, no live fetches.
+Written 2026-12-21T03:20Z. Window: 14 Dec 03:07Z to 21 Dec 03:07Z (commits); Search Console 14 to 20 Dec (latest.json, status ok, pulled 20 Dec 22:42Z; 20 Dec is partial) against 7 to 13 Dec, plus the dated copy ops/data/gsc/daily/2026-12-14.json (pulled 14 Dec 18:17Z) for page movement. Measured from the repository only: no site: searches, no live fetches.
 
 ## Output
 | Measure | Start of week | Now | Change |
 |---|---|---|---|
-| Commits to main | | 753 | |
-| Pages built (index.html in dist/site) | 114 | 209 | +95 |
-| Guides and articles (/guides/<slug>/) | 44 | 109 | +65 |
-| Guide topic hubs | 0 | 6 | +6 |
-| Market report pages | 3 | 10 | +7 |
-| Silver pages (built, live at today's noon deploy) | 0 | 9 | +9 |
-| Article source files changed (improved) | | 75 | |
-| Pages improved by A41 (improve-log, distinct) | | 80 | 82 runs, 10 to 14 Dec |
-| Reels in Drive | | 22 | 10 Dec 2, 11 Dec 7, 12 Dec 7, 13 Dec 6 |
-| Reels posted (done.md) | | 23 | 38.json posted, not in Drive |
-| Reel pitches unused in backlog | | 33 | target 27 met |
+| Commits to main | | 892 | last week 753 |
+| Pages built (index.html in dist/site) | 209 | 243 | +34 |
+| Guides and articles (/guides/<slug>/) | 109 | 130 | +21 |
+| Guide topic hubs | 6 | 8 | +2 (how the gold price works, travelling with gold) |
+| Local-language pages (/bn/, /hi/, /ur/, /ar/) | 6 | 9 | +3 (/bn/ Bangladesh customs guide, /hi/inr/, /ur/pkr/) |
+| Market report pages | 10 | 17 | +7 (one a day) |
+| New tools | | 1 | /tools/gold-price-on-a-date/ |
+| Article source files improved (build/articles, modified) | | 83 | 21 added |
+| Page rewrites by A41 (improve-log) | | 76 runs, 74 pages | 21 on 14 Dec, then 8 to 13 a day |
+| Reels delivered (done.md) | | 51 | 7 a day 14 to 18 Dec, 8 on 19 and 20 Dec (slot 8) |
+| Unused reel pitches (A40 count) | 33 | about 64 | floor of 20 kept |
 
-Commits by employee (message prefix): A41 155, A09 44, A40 38, CEO 34, A23 21, A14 19, A32 17, A16 17, A33 15, A11 14, A34 13, A31 12, A35 10, A19 10, A04 10, A13 8, A03 8, A01 8, A38 6, A37 6, A24 6, A21 6, A18 6, A10 6, A39 5, A36 5, A27 5, A25 5, A22 5, A20 5, A12 5, A05 5, A02 5, A42 4, A28 4, A26 4, A29 3, A30 2, A15 2, A17 1, A07 1, A08 0, A06 1 (titled "Weekly SEO maintenance", 11 Dec). Automated jobs (Reels, Signal, Social, Pins, Search Console and similar): 183.
-Paused employees (A15, A17, A28, A30) and A26 on hold produced 1 to 4 commits each, as expected. A41 alone is 21% of all commits.
+New guides: bringing gold to Indonesia, Kenya, Nepal, Nigeria, Sri Lanka and the Philippines; leaving Saudi Arabia with gold; gold rate in Ahmedabad, Bangalore, Coimbatore, Islamabad, Jaipur, Lucknow and Pune; how to buy gold in Japan; bank locker storage; 585 gold; vori to gram; why gold turns skin green; RBA gold sale; zakat deduction from bank accounts in Pakistan. Indonesia, Islamabad, bank locker and 585 are committed and go live at today's noon deploy.
+
+Commits by employee (message prefix): A41 130, A09 60, A40 60, A23 37, A33 27, CEO 22, A16 21, A01 17, A03 17, A11 16, A02 16, A42 16, A14 15, A32 14, A19 14, A04 14, A36 13, A05 8, A31 8, A10 8, A38 8, A21 8, A12 8, A18 8, A34 8, A24 7, A13 7, A44 7, A43 7, A39 7, A37 7, A27 7, A25 7, A22 7, A35 7, A26 7, A47 7, A20 7, A29 4, A45 3, A48 3, A46 2, A06 2, A07 1, A08 1. Automated jobs (reel slots, Signal, social stats, pins, reel posting): 212.
+A41 is 15% of commits (21% last week) and its daily pace fell from 21 rewrites to 8, in line with last week's recommendation 2.
 
 ## Visibility (Search Console API)
-| Measure | Week before (30 Nov to 6 Dec) | This week (7 to 13 Dec) | 12 Dec baseline |
+| Measure | 7 to 13 Dec | 14 to 20 Dec | Change |
 |---|---|---|---|
-| Clicks | 0 | 17 | 6 |
-| Impressions | 6 | 11,327 | 5,650 |
-| CTR | 0 | 0.15% | 0.1% |
-| Average position (by day) | 9.5 (6 impressions) | 39.1 on 7 Dec to 24.2 to 29.2 on 11 to 13 Dec | 34.6 |
-| Pages with impressions | | 165 | 125 |
-| Sitemap | | 197 submitted, 0 errors, 0 warnings | |
+| Clicks | 19 | 38 | 2.0x |
+| Impressions | 12,670 | 19,385 | 1.5x |
+| CTR | 0.15% | 0.20% | |
+| Average position (by day) | 24.2 to 40.0 | 18.6 to 33.4 (21.5, 20.4, 18.6 on 18 to 20 Dec) | better |
+| Pages with impressions (28 days) | 165 | 207 | +42 |
+| Sitemap | 197 submitted | 215 submitted, downloaded 20 Dec, 0 errors, 0 warnings | |
 
-By day (clicks / impressions): 7 Dec 2/539, 8 Dec 1/999, 9 Dec 2/1,689, 10 Dec 1/2,413, 11 Dec 5/2,717, 12 Dec 4/2,022, 13 Dec 2/948 (partial).
+By day (clicks / impressions): 14 Dec 7/2,170, 15 Dec 3/2,092, 16 Dec 14/2,199, 17 Dec 6/2,033, 18 Dec 5/3,753, 19 Dec 1/5,057, 20 Dec 2/2,081 (partial). 28 days: 57 clicks, 32,061 impressions, CTR 0.18%.
 
 ## What moved clicks and impressions
-- **Clicks come from specific pages, not page one.** 29 pages rank on page one (3,056 impressions) and gave 2 clicks. Pages at 11 to 20 gave 6, pages below 20 gave 9. The 14 pages with clicks are mostly specific guides and smaller price pages: /bn/gold-price/bdt/ 2, /gold-price/lkr/ 2, /guides/21k-gold-explained/ 2, storage, troy ounce, Germany, India, UK buying guides, bringing gold to Pakistan and to Bangladesh, Sharjah rate, assay card, THB, AUD 1 each.
-- **Guides convert three times better than price pages.** Guides: 102 pages, 3,810 impressions, 11 clicks (0.29%). Price pages: 40 pages, 6,738 impressions, 6 clicks (0.09%).
-- **About 23% of impressions are generic head and local queries with 0 clicks:** "gold price today near tucson az" 1,031 at 8.0 (local, we cannot serve it), "gold rate today" 577 at 9.4, "gold price for today" 420 at 8.7, "gold price today" 382 at 13.9, "today gold rate" 130 at 9.9, "gold price for today in usa" 93 at 9.4. These drove the impression growth on /gold-price/usd/ (1,223), /brl/ (802) and /php/ (674), all 0 clicks.
-- **Countries:** US 2,163 and Brazil 1,088 impressions, 0 clicks each; Bangladesh 3, Australia 3, India 2 clicks. Desktop CTR 0.07% (7,301 impressions) against mobile 0.28% (3,982).
-- **Position is improving:** daily average from 39.1 (7 Dec) to 24.2 to 29.2 (11 to 13 Dec); A40's 14 Dec measurement shows better positions on 23 of 32 baseline pages, clicks 5 to 7.
-- **Not yet measurable:** A41's 80 page rewrites (rows 66 to 82 go live at today's noon deploy) and the silver hub. With one deploy a day and Google needing 3 to 7 days, most of this week's improvement work shows in data from 17 to 21 Dec.
+- **Brazil inflated impressions, not visitors.** /gold-price/brl/ gained 6,907 of the 28-day impressions since 14 Dec (7,792 now, position 6.9, 0 clicks): 99% Brazil, 97% desktop, English queries ("gold price for today" 3,404 at 5.1, "gold rate today" 2,050). Brazil is the top country (8,267 impressions, 0 clicks). Without BRL, 28-day impressions are 24,269 and CTR 0.23%. The 18 and 19 Dec impression jumps (3,753 and 5,057) are mostly this.
+- **Local-language pages convert best.** /bn/, /ar/, /hi/, /ur/ pages: 11 clicks on 1,535 impressions (0.72%). /bn/gold-price/bdt/ alone gained 6 clicks this week (9 in 28 days), 5 of them on the plain query "gold price" at 6.8 from Bangladesh; /ar/gold-price/egp/ 2. Bangladesh gives 12 of 57 clicks from 6% of impressions (CTR 0.62%).
+- **Guides keep their lead.** Guides: 117 pages, 32 clicks on 10,698 impressions (0.30%). English price pages: 53 pages, 12 clicks on 18,363 (0.07%). Click gains this week came from customs and city guides: bringing gold to India +3, Pakistan +3, Bangladesh +2, Mumbai +2, Karachi, Saudi buying, hallmarks, gold bars, family gold +1 each.
+- **One new country earned at once.** /gold-price/kes/ 5 clicks from 147 impressions ("gold price in kenya" 3 clicks at 5.3); the Kenya customs guide shipped this week.
+- **Page-one zero-click pages remain the biggest gap.** 40 pages average position 10 or better: 11,507 impressions, 15 clicks. USD 1,642 at 10.9, PHP 960 at 8.7 and Dubai customs at 8.4 still 0 (frozen to 24 and 25 Dec).
+- **Clicks dipped after 16 Dec.** 14 on 16 Dec, then 6, 5, 1, 2 while position improved. Weekend and partial days explain part; the 21 Dec order to A31 covers the rest.
+- **A41 rewrites show no measurable click edge yet.** Pages rewritten by 17 Dec (120 with impressions) gained 20 clicks since the 14 Dec copy, 0.17 a page; pages never rewritten (87) gained 16, 0.18 a page. Median position change is flat for both. The 28-day windows overlap, so this is an early reading, not a verdict.
+- **Desktop vs mobile:** mobile 39 clicks at 0.38% CTR; desktop 15 at 0.07% (21,651 impressions, BRL is 7,581 of them).
+
+Last week's recommendations: 1 adopted (D78 guides first), 2 adopted (A41 pace down), 3 done (dated daily copies in ops/data/gsc/daily/, used above).
 
 ## Recommendations for the CEO (at most three)
-1. **Point more of the effort at specific guides and long-tail pages.** They earn 15 of 17 clicks and 3 times the CTR of price pages. If the 17 Dec reading still shows 0 clicks on USD, BRL and PHP, stop judging success on head terms (and the Tucson query) and give A41's next rows to guides and pages ranking 11 to 20 with clear questions (Pakistan per tola 80 at 9.6, BIS hallmark 26 at 6.9, "gold price today per gram" 27 at 5.9, "gold prices egypt today" 13 at 8.2).
-2. **Match A41's rewrite pace to what can be measured.** 82 runs and 80 pages in 4 days, but one deploy a day and 3 to 7 days for Google to react. Consider fewer A41 runs (or a rule: no second rewrite of a page within 7 days of its deploy) and spend the freed capacity on a written measurement of rows 1 to 40 on 17 and 21 Dec, so we learn which title and lede patterns earn clicks before repeating them on 80 more pages.
-3. **Keep a dated copy of Search Console data per page.** latest.json is overwritten every 6 hours and history.csv holds only daily totals, so week-on-week page and query movement cannot be shown from the repo (queries_prev_7d is empty). A daily dated copy (for example ops/data/gsc/daily/YYYY-MM-DD.json, a change to tools/gsc_pull.py for A24 or A23) would make the 17 and 21 Dec judgments, and next Monday's review, exact.
-
-Also noted: A06 ran once this week under its old commit title and has no status file; A08 had no status file before this run.
+1. **Report and judge clicks and impressions without BRL.** Brazil desktop impressions on /brl/ are 24% of all impressions with no click and look like automated traffic; they blur the real trend (28-day impressions without BRL went from 12,192 on 14 Dec to 24,269, the trend worth judging). Ask A40 to show a column "ex-BRL" in MANAGER_REPORT and gsc-log, and judge D60 on 24 Dec on whether BRL has any human signal (mobile, Portuguese queries, a click) before more work goes into it.
+2. **Give the localisation desk more of the capacity.** Local-language pages convert at 0.72%, more than double the guides and ten times English price pages, from only 9 pages. A12 runs once a day and is blocked on sources. A next step that fits D78: Bangla and Urdu versions of the guides already earning clicks (bringing gold to Bangladesh and Pakistan, Karachi rate), and Arabic for the Saudi buying guide and Dubai customs, ranked by impressions in the 14 Dec and 21 Dec daily copies.
+3. **Set a measured stop rule for A41.** 150 rewrites in two weeks have not yet separated rewritten pages from untouched ones. Ask A31 to compare rows 1 to 60 against untouched pages on 28 Dec with the daily copies (clicks and position, same window), and keep A41 at about 8 rows a day until then; if no edge shows, move part of its runs to near page-one guides and new local-language pages.
