@@ -1,1 +1,264 @@
-{}
+{
+ "id": "sample-96",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "two-part",
+ "part": 1,
+ "pair": "slot 7 2026-12-21 (Brink's-Mat part 2)",
+ "music": "hype",
+ "title": "Robbers came for cash and found three tonnes of gold (part 1)",
+ "lesson": "On 26 November 1983 robbers broke into the Brink's-Mat warehouse at Heathrow Airport, London, looking for cash. Inside were more than 70 boxes holding almost 7,000 gold bars, three tonnes of gold; the whole haul was worth £26 million at the time, and they drove off with it (History Hit, World History Encyclopedia, Wikipedia, CBC).",
+ "surprise": "The robbers did not come for the gold: they came for cash.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "heathrow",
+   "camera": "punch",
+   "title": "Robbers came for cash. They found 3 tonnes of gold.",
+   "highlight": [
+    "cash.",
+    "3 tonnes"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "expr": "surprised",
+     "pose": "point",
+     "pos": "right"
+    }
+   ],
+   "cash_cue": "cash",
+   "gold_cue": "three",
+   "tag_cue": "tonnes",
+   "sfx": [
+    {
+     "at": "cash.",
+     "s": "whoosh"
+    },
+    {
+     "at": "three",
+     "s": "impact"
+    },
+    {
+     "at": "bars!",
+     "s": "coin"
+    }
+   ],
+   "say": "Robbers broke into a Heathrow vault for cash. They found three tonnes of gold bars!"
+  },
+  {
+   "type": "story",
+   "setting": "heathrow",
+   "lit": true,
+   "characters": [
+    {
+     "who": "tally",
+     "expr": "thinking",
+     "pose": "think",
+     "pos": "center",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally",
+    "text": "Cash? Three tonnes of gold? Back to 1983."
+   },
+   "sfx": [
+    {
+     "at": "How",
+     "s": "pop"
+    },
+    {
+     "at": "1983.",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "How do you go looking for cash and walk into that much gold? Let's go back to 1983."
+  },
+  {
+   "type": "brinksmat",
+   "mode": "place",
+   "title": "Heathrow, 1983",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "November",
+     "s": "whoosh"
+    },
+    {
+     "at": "warehouse",
+     "s": "pop"
+    },
+    {
+     "at": "Airport.",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "It's November 26th. Robbers break into the Brink's-Mat warehouse next to London's Heathrow Airport."
+  },
+  {
+   "type": "brinksmat",
+   "mode": "cash",
+   "title": "The plan",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "cash",
+     "s": "coin"
+    },
+    {
+     "at": "vault.",
+     "s": "pop"
+    }
+   ],
+   "say": "The plan? Steal the cash locked in the vault."
+  },
+  {
+   "type": "brinksmat",
+   "mode": "boxes",
+   "title": "But inside...",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "sfx": [
+    {
+     "at": "But",
+     "s": "whoosh2"
+    },
+    {
+     "at": "boxes.",
+     "s": "impact"
+    },
+    {
+     "at": "70",
+     "s": "pop"
+    },
+    {
+     "at": "7,000",
+     "s": "coin"
+    }
+   ],
+   "say": "But inside, they find boxes. More than 70 of them, packed with almost 7,000 gold bars!"
+  },
+  {
+   "type": "brinksmat",
+   "mode": "haul",
+   "title": "The haul",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "three",
+     "s": "impact"
+    },
+    {
+     "at": "26",
+     "s": "coin"
+    }
+   ],
+   "say": "That's three tonnes of gold! The whole haul was worth 26 million pounds back then."
+  },
+  {
+   "type": "brinksmat",
+   "mode": "van",
+   "title": "Gone",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "load",
+     "s": "whoosh"
+    },
+    {
+     "at": "all",
+     "s": "impact"
+    },
+    {
+     "at": "off.",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "So they load it all up, and drive off."
+  },
+  {
+   "type": "brinksmat",
+   "mode": "where",
+   "title": "Three tonnes of gold",
+   "riser": true,
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "Three",
+     "s": "impact"
+    },
+    {
+     "at": "Where",
+     "s": "whoosh2"
+    },
+    {
+     "at": "Part",
+     "s": "ding"
+    }
+   ],
+   "say": "Three tonnes of stolen gold. Where could it all go? Part 2 is next on my page."
+  },
+  {
+   "type": "end",
+   "line": "They came for cash",
+   "cta": "Part 2 is next on my page",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Robbers broke into a Heathrow vault for cash. They found three tonnes of gold bars.\n\nOn 26 November 1983 robbers broke into the Brink's-Mat warehouse next to London's Heathrow Airport, looking for cash. Inside were more than 70 boxes holding almost 7,000 gold bars: three tonnes of gold. The whole haul was worth £26 million at the time. They loaded it up and drove off. Where could three tonnes of gold go? Part 2 is next on my page.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#goldbars",
+  "#history",
+  "#heist",
+  "#truecrime",
+  "#london"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-sell-gold-bars/?utm_source=instagram&utm_medium=social&utm_campaign=tally-brinks-mat-gold-1",
+ "sources": [
+  "History Hit, What Was the Brink's-Mat Robbery? (opened 2026-12-21 by the slot 6 builder via search then fetch): \"took place at Heathrow airport's International Trading Estate on 26 November 1983\"; \"they knew there was £3 million in cash locked in the vault\"; \"Whilst they'd come for the £3 million, in a happy accident their plans went awry\"; \"more than three tonnes of gold bullion\"; \"packed into more than 70 cardboard boxes were almost 7,000 gold bars\"; \"approximately £26 million worth of gold bars, cash, and diamonds\"; \"Leaving Heathrow by van\". https://www.historyhit.com/what-was-the-brinks-mat-robbery/",
+  "World History Encyclopedia, The Brink's-Mat Robbery (opened 2026-12-21 via search then fetch): \"on 26 November 1983\"; \"on the edge of London's Heathrow airport\"; \"75 boxes of gold worth £26 million at the time\"; \"The gang loaded up their two vans and drove off\". https://www.worldhistory.org/article/2778/the-brinks-mat-robbery/",
+  "Wikipedia, Brink's-Mat robbery (opened 2026-12-21 via search then fetch): \"The Brink's-Mat robbery of 26 November 1983\"; \"Heathrow International Trading Estate near Heathrow Airport\"; \"three tonnes (96,000 troy oz) of pure gold bullion\" \"in 6,800 bars\"; \"£26 million ... worth of gold bullion, diamonds, and cash stolen\"; the robbers had expected about £1 million in Spanish pesetas (so the voice says only 'cash', no amount). https://en.wikipedia.org/wiki/Brink%27s-Mat_robbery",
+  "CBC Archives, The 'fast and ruthless' $46M Brink's-Mat gold robbery of 1983 (opened 2026-12-21 via search then fetch): \"from the Brink's-Mat warehouse near London's Heathrow Airport on Nov. 26, 1983\"; \"three tons of pure gold\". https://www.cbc.ca/1.5359437"
+ ],
+ "notes": "Built by the slot 6 run, 2026-12-21, from READY draft 2026-12-20-brinks-mat-three-tonnes-part-1.json (8.8). Changes from the draft after opening the sources: the expected cash amount is not spoken (History Hit says £3 million, Wikipedia about £1 million in pesetas); 'more than three tonnes' became 'three tonnes' (Wikipedia, WHE, CBC say three; History Hit more than three); £26 million is 'the whole haul' (History Hit and Wikipedia: gold, cash and diamonds); 'more than 70 boxes' fits WHE 75 and History Hit 'more than 70'; 'almost 7,000 bars' fits Wikipedia 6,800. New setting heathrow (dark vault, torch beam, cash cloud on cash_cue, boxes of bars light up on gold_cue, '3 tonnes' tag on tag_cue; lit: true starts lit) and scene type brinksmat (place, cash, boxes, haul, van, where). Part 2 can reuse heathrow (lit), brinksmat van and where for its recap."
+}
