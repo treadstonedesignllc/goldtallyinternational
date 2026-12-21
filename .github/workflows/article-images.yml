@@ -24,6 +24,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -q pillow
+      - name: Install esbuild (same version the agents build with, so minified output matches)
+        run: npm install -g --no-audit --no-fund esbuild@0.28.2
       - name: Fetch, build, commit and push
         env:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}

@@ -357,6 +357,9 @@ def build():
     import content_home, content_tools, content_prices, content_guides, content_pages, content_vault, content_signal, content_reports, content_partners, content_local, content_newsletter, content_silver  # noqa: registers pages
     prev_mod, prev_key, prev_live = previous_lastmods()
     live_changed = {}
+    ESB = shutil.which("esbuild") or next((p for p in ("/opt/npm-tools/node_modules/esbuild/bin/esbuild", os.path.join(ROOT, "..", "node_modules", ".bin", "esbuild")) if os.path.exists(p)), None)
+    if not ESB:  # A05: never build unminified CSS and JS (bc75cb8, 20 Dec)
+        sys.exit("ERROR: esbuild not found; dist/site left unchanged. Install it first: npm i -g esbuild@0.28.2")
     if os.path.exists(OUT):
         shutil.rmtree(OUT)
     shutil.copytree(os.path.join(SRC, "static"), OUT)
@@ -364,7 +367,6 @@ def build():
     shutil.copytree(os.path.join(SRC, "assets"), os.path.join(OUT, "assets"), dirs_exist_ok=True)
     global CSS_INLINE, JS_NAME
     import subprocess, hashlib
-    ESB = shutil.which("esbuild") or next((p for p in ("/opt/npm-tools/node_modules/esbuild/bin/esbuild", os.path.join(ROOT, "..", "node_modules", ".bin", "esbuild")) if os.path.exists(p)), None)
     js = os.path.join(OUT, "assets", "js")
     bundle = "\n".join(open(os.path.join(js, f)).read() for f in ("data.js", "calc.js", "i18n.js", "app.js"))
     mini = subprocess.run([ESB, "--minify", "--target=es2017", "--loader=js"], input=bundle, capture_output=True, text=True, check=True).stdout if ESB else bundle
