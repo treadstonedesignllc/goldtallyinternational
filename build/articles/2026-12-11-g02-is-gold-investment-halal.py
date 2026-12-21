@@ -36,6 +36,35 @@ guide("is-gold-investment-halal", "Is gold investment halal? What the Shariah st
 ], "How gold investment routes compare under AAOIFI Shari'ah Standard No. 57")}
 <p>The World Gold Council, which worked with AAOIFI on the standard, says it has supported the growth of gold investment accounts, physical gold ETFs, spot contracts and gold savings plans designed for Islamic finance. Our guide to <a href="/guides/gold-etfs-explained/">gold ETFs</a> explains how a fund holds its gold, and <a href="/guides/how-to-invest-in-gold/">how to invest in gold</a> compares the main routes on cost and risk.</p>
 
+<h2>How national Shariah bodies rule on gold investment products</h2>
+<p>Some countries have their own rulings on gold investment products, and banks in those countries design their products to meet them. Malaysia has the most detailed published set.</p>
+<p>The Fatwa Committee of Malaysia's National Council for Islamic Religious Affairs adopted Gold Investment Parameters at its 96th meeting (Muzakarah), held 13 to 15 October 2011. Maybank Islamic publishes the 23 clauses in English. The main points:</p>
+{tbl(["Point", "What the 2011 Malaysian parameters say", "Clause"], [
+    ["Seller's ownership", "The gold must exist and be wholly owned by the seller when the contract is made", "4"],
+    ["Description", "Both sides must know the gold: its purity (by karat or a mark such as 999) and its form, such as coin, wafer or bar", "6"],
+    ["Possession", "Possession (taqabudh) must take place before the parties leave the contract session", "11"],
+    ["Payment", "Cash, certified cheque, debit card, credit card and account transfer count as cash", "12"],
+    ["Constructive delivery", "If the gold is not handed over physically, the buyer must be able to obtain it at any time without obstruction", "13"],
+    ["Deferral", "No delay in either the price or the gold; full credit and instalment payment are prohibited", "15, 16"],
+    ["Late delivery", "Delivery of the gold later than three days after the contract is prohibited outright", "17"],
+    ["Safekeeping", "Gold held for the buyer under a safekeeping (wadiah) contract must be held in trust (yad amanah)", "19"],
+    ["Promises", "A one-sided promise (wa'd) may be used, but a price lock that works like a sale contract is prohibited", "22"],
+], "Main points of Malaysia's Gold Investment Parameters, 96th Muzakarah, October 2011")}
+<p>Clause 10 limits the parameters to gold coins and bars and leaves jewellery out, which is why Malaysian rulings on jewellery instalments are handled separately (see the next section). Bank Negara Malaysia's Shariah Advisory Council, which rules for Islamic banks in Malaysia, discussed "Shariah Parameters on Gold and Silver Investment in Islamic Financial Products" at its 135th meeting on 28 May 2013, covering the contracting parties, the subject of the contract, offer and acceptance, and delivery. Our guide to <a href="/guides/how-to-buy-gold-in-malaysia/">buying gold in Malaysia</a> covers Kijang Emas and bank gold accounts, and the <a href="/gold-price/myr/">gold price in ringgit</a> page shows the current rate.</p>
+
+<h2>Checklist before you buy a gold product</h2>
+<p>These checks follow from AAOIFI Standard 57 and the Malaysian parameters. Ask for the answers in writing.</p>
+<ul>
+<li><strong>Spot payment:</strong> you pay the full price now, not in instalments or on credit.</li>
+<li><strong>Spot delivery or title:</strong> you receive the gold, or a certificate naming specific bars, in the same session or on the trade date.</li>
+<li><strong>Allocated, identified gold:</strong> the account or certificate states the weight, purity and, for bars, the serial numbers held for you.</li>
+<li><strong>Delivery terms:</strong> the terms say how and when you can take the physical gold, the minimum quantity and any fee.</li>
+<li><strong>Safekeeping terms:</strong> the terms say the provider holds your gold in trust for you, as the Malaysian parameters require of safekeeping contracts.</li>
+<li><strong>No price lock or forward feature:</strong> the price is fixed at the moment of sale, not promised for a later date.</li>
+<li><strong>Shariah statement:</strong> the product names its Shariah board and the standard it follows.</li>
+</ul>
+<p>The <a href="/gold-price/24k/">24K gold price</a> page shows the pure gold price per gram, so you can compare a product's price with the market before you pay.</p>
+
 <h2>Is buying gold in instalments halal?</h2>
 <p>This is the point where published opinions differ most.</p>
 <ul>
@@ -74,4 +103,6 @@ guide("is-gold-investment-halal", "Is gold investment halal? What the Shariah st
                ("Sunnah.com: Sahih Muslim 1587c", "https://sunnah.com/muslim:1587c"),
                ("Dar al-Ifta al-Misriyyah: Selling gold in installments", "https://www.dar-alifta.org/en/fatwa/details/4264/selling-gold-in-installments"),
                ("Federal Territory Mufti Office, Malaysia: Al-Kafi 1817, the ruling of purchasing gold by instalment", "https://muftiwp.gov.my/en/artikel/al-kafi-li-al-fatawi/4917-al-kafi-1817-the-ruling-of-purchasing-gold-by-instalment"),
-               ("International Islamic Fiqh Academy: Resolution 84 (1/9)", "https://iifa-aifi.org/en/32503.html")])
+               ("International Islamic Fiqh Academy: Resolution 84 (1/9)", "https://iifa-aifi.org/en/32503.html"),
+               ("Maybank Islamic: Gold Investment Parameters (96th Muzakarah of the National Fatwa Council Committee, 13 to 15 October 2011)", "https://www.maybank.com/islamic/en/coe/fatwa/others/gold_investment_parameters.page"),
+               ("Bank Negara Malaysia: The Shariah Advisory Council 135th Meeting (28 May 2013)", "https://www.bnm.gov.my/-/sac-135th-meeting")])
