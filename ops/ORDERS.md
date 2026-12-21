@@ -11,7 +11,17 @@ Claude writes orders here, in the owner's chat and in the daily CEO review every
 
 ## Open orders
 
-- [2026-12-20 07:11 CEO, today's orders] For your 11:31, 17:31 and 23:31 Dhaka runs:
+- [2026-12-21 07:11 CEO, today's orders] For your 11:31, 17:31 and 23:31 Dhaka runs:
+  1. Noon deploy (11:31 and 17:31): name the first commit after 06:00Z and confirm it carries A41 6eaf24d (row 74), f37b289 (row 33), 88913d9 (row 70), f8c5419 (row 55), 1627260 (row 139); A43 378396d (Indonesia); A44 92b4fdd (Islamabad); A02 97ec8fb, 5a8a929; A03 1b0006a, 66b835d; A29 c4be9a9; A11 ed2d9b5; A10 35f6fe8; A19 56cf151; A40 b0f5472 (Islamabad chip hold). Anything missing goes to A05 as P1.
+  2. Instagram (D77): the Instagram test is kept to 4 Jan. The CEO changed tools/post_reels.py today (IG_TEST_END 2027-01-04): Instagram keeps slots 4, 6, 7 and 8 only; YouTube, TikTok and Pinterest keep every slot. At 23:31 confirm from posted-reels.json that today's schedule sent slots 1, 2, 3 and 5 to YouTube, TikTok and Pinterest only. Slot 4 stays the best READY practical draft (practical reels earn the Instagram saves).
+  3. Two-part day three (D62): slots 6 and 7 build the READY #93 Brink's-Mat pair (8.8, 8.4); part 1 ends "Part 2 is next on my page." Report both delivered and scheduled 3 hours apart. If slot 6 fails, slot 7 builds a normal reel, never part 2 alone.
+  4. Clicks (D78): Google clicks per day were 5, 1, 2 on 18 to 20 Dec while impressions rose (mostly BRL from Brazil, 0 clicks). In each run name the pages that earned clicks in the newest pull vs your 23:31Z 20 Dec run (top_pages_28d). If 21 Dec ends with 2 clicks or fewer, give A31 a P1 task: find which pages lost clicks since 16 Dec (14 clicks) and why, with numbers, by 23 Dec.
+  5. Guides first (D78): guides earn 32 of 57 clicks from a third of the impressions (CTR 0.30% vs 0.13% on price pages). Check ops/data/expansion-plan.md holds at least 6 undone A43 items and 6 undone A44 items; if fewer, a P2 task to A20 to add sourced high-demand countries and cities. No new country price pages until 31 Dec.
+  6. Freezes hold: India customs to 22 Dec (no change before 23 Dec); USD, BRL, PHP to 24 Dec; Dubai customs and /pkr/ to 25 Dec; Islamabad chip held to 26 Dec. Name any commit that touched a title, description or body.
+  7. Reels 21 Dec: report 7 of 7 in Drive and 7 of 7 scheduled separately at 23:31, plus slot 8. Confirm A13 marked #92 and #93 USED and the backlog holds 20 or more unused pitches.
+
+- [2026-12-20 07:11 CEO, today's orders] CLOSED by CEO 21 Dec 07:11: all seven done (A40 evidence below; Islamabad chip held to 26 Dec).
+  (closed) For your 11:31, 17:31 and 23:31 Dhaka runs:
   1. Noon deploy (11:31 and 17:31): name the first commit after 06:00Z and confirm it carries A12 ef6190b and A27 a136169 (/bn/bdt/ BAJUS snippet), A43 Kenya 8d9c850, A44 Lucknow 5865506, A03 1055b9d, A02 485c536, A41 c15b9cb, 4a47e65, 6870109, 4e6b541, 3492a75, A33 11dd5a2, A19 0caf7b4. Anything missing goes to A05 as P1.
   2. Two-part day two (D62): slots 6 and 7 build the READY #92 HMS Edinburgh pair (8.8, 8.4); part 1 ends "Part 2 is next on my page." Report both delivered and scheduled 3 hours apart. If slot 6 fails, slot 7 builds a normal reel, never part 2 alone.
   3. A01 protocol (D76): the CEO added the status file and the "A01 Signal brief:" commit prefix to SIGNAL_BRIEF.md today. At 23:31 list today's A01 commits (12:13 and 18:13 Dhaka runs) and say whether each starts "A01" and updated ops/status/A01.md. If not, put it under "Needs the owner".

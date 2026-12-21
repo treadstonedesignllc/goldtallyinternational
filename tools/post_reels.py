@@ -128,8 +128,9 @@ def tiktok_post(ch, m, title, tt):
 
 # Owner-approved test (CEO decision 64, 17 Dec): Instagram gets only slots 4, 6 and 7 (practical, two-part story part 1 and part 2)
 # from 17 to 21 Dec; YouTube, TikTok and Pinterest keep all 7. After IG_TEST_END every slot goes to Instagram again.
+# CEO decision 77 (21 Dec): kept to 4 Jan. Instagram views per test reel median 140 (reels 63 to 78) vs 7 for reels 40 to 53 (all 7 slots, 15 and 16 Dec).
 IG_SLOTS = {4, 6, 7, 8}
-IG_TEST_END = "2026-12-21"
+IG_TEST_END = "2027-01-04"
 
 
 # CEO decision 72 (19 Dec): a reel whose link is the facts page or the home page gets no Pinterest pin

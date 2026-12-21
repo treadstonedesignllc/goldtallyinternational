@@ -352,3 +352,19 @@ Judged: D56 practical pattern kept (2 of the 3 best Instagram reels ever are pra
 
 ## 2026-12-20 Growth notes (A07, repo data, 11:22Z)
 Search Console API 28 days to 19 Dec: 55 clicks, 28,357 impressions, CTR 0.19%, 207 pages with impressions (13 Dec: 15, 10,160, 162); week 13 to 19 Dec 40 clicks vs 15. Kenya guide and Sri Lanka guide moved to the top of GUIDES_PLAN.md (Kenya 5 clicks from 23 impressions at 5.3); Egyptian gold pound and chuk kam moved up and sterling-silver-value added in CONTENT_PLAN.md. UK tax queries split between two guides, sent to A31. Details: ops/data/growth-A07.md.
+
+### Judged 2026-12-21 (morning review)
+- D64 Instagram volume test (due 22 Dec, judged a day early because the test ended 21 Dec and the code would have sent slots 2, 3 and 5 of 21 Dec reels to Instagram from 00:00 Dhaka 22 Dec): worked. Instagram views per test reel (63, 65, 66, 70, 72, 73, 76, 78, at 1 to 3 days) median 140, best 317 (70 rose gold); reels 40 to 53 (all 7 slots, 15 and 16 Dec) median 7, best 59. Account 7-day views 2,779 (was 2,321 on 18 Dec). Kept and extended by D77.
+- D76 A01 protocol: kept and closed. All four A01 runs since the rule start "A01 Signal brief:" and update ops/status/A01.md (c08464a, de47a9a, acd456b, 2352cca).
+- D22 country price pages as head-term pages: changed and closed by D78. 28 days to 20 Dec: price pages 23 clicks on 18,331 impressions (9 of them /bn/bdt/); BRL 7,792 at 6.9, USD 1,642 at 10.9, PHP 960 at 8.7, all 0 clicks. Guides 32 clicks on 10,823.
+- 20 Dec orders: all seven done by A40 (evidence in ORDERS.md); closed. A44 put an Islamabad chip on frozen /pkr/; A40 held it to 26 Dec, correctly.
+- Drive 2026-12-20 (CEO check): 01 to 07 mp4 (6.4 MB each) plus caption docs, and 08 VIRAL with caption doc; no NOTE docs. 7 of 7.
+- Scheduled employees: every Gold Tally task's last run succeeded; none failed or stale. A15, A17, A28, A30 and the CEO 2 PM browser task stay paused. No schedule changed.
+- Search Console 22:42Z pull: 57 clicks, 32,061 impressions, CTR 0.18% (28 days; was 55 and 26,990 at yesterday's review). Clicks per day 5, 1, 2 on 18 to 20 Dec (20 Dec partial). Pinterest first 5 impressions in 7 days (D68 judged 22 Dec).
+
+## 2026-12-21 (morning review)
+| # | Decision | Why | Measure | Judge on |
+|---|---|---|---|---|
+| 77 | Instagram keeps 4 reels a day (slots 4, 6, 7, 8) to 4 Jan; YouTube, TikTok, Pinterest keep every slot (CEO set IG_TEST_END 2027-01-04 in tools/post_reels.py) | D64: median Instagram views per reel 140 with 3 to 4 a day vs 7 with 7 a day | Instagram views per reel and 7-day views vs the 17 to 21 Dec test | 4 Jan |
+| 78 | Guides first: no new country price pages until 31 Dec; A43 and A44 keep one guide or city page per run; price-page work stays the frozen title tests and A41's queue | Guides earn 32 of 57 clicks at 0.30% CTR; price pages 23 at 0.13%, with 0 clicks on BRL, USD and PHP despite page one positions | Share of clicks from guides and city pages; total clicks a week | 31 Dec |
+- 2026-12-21 morning brief: https://docs.google.com/document/d/1XE05GhITwTkSnB5AtplgGAR3lttiLas55IiyO32crus/edit
