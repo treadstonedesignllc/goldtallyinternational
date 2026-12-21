@@ -140,7 +140,7 @@ LOCAL_PRICE = {
             "gold-rate-in-hyderabad-today", "gold-rate-in-jaipur-today", "gold-rate-in-kolkata-today", "gold-rate-in-lucknow-today", "gold-rate-in-mumbai-today", "gold-rate-in-pune-today", "how-to-buy-gold-in-india",
             "how-to-pay-tax-on-selling-gold-in-india"]),
     "ur": ("Urdu", "/ur/gold-price/pkr/", "پاکستان میں Gold کا ریٹ", "gold rate per tola and gram in Pakistan, in Urdu",
-           ["bringing-gold-to-pakistan", "gold-rate-in-islamabad-today", "gold-rate-in-karachi-today", "gold-rate-in-lahore-today", "gold-rate-in-peshawar-today", "how-to-buy-gold-in-pakistan"]),
+           ["bringing-gold-to-pakistan", "gold-rate-in-faisalabad-today", "gold-rate-in-islamabad-today", "gold-rate-in-karachi-today", "gold-rate-in-lahore-today", "gold-rate-in-peshawar-today", "how-to-buy-gold-in-pakistan"]),
     "ar": ("Arabic", "/ar/gold-price/aed/", "سعر Gold في دبي", "gold price per gram in the UAE, in Arabic",
            ["dubai-gold-customs-allowance", "gold-rate-in-abu-dhabi-today", "gold-rate-in-sharjah-today", "how-to-buy-gold-in-dubai",
             "is-gold-cheaper-in-dubai"]),

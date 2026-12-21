@@ -49,7 +49,7 @@ CITY_PAGES = _city_pages()
 
 
 # City chips kept off a frozen currency page until its freeze ends: slug -> first build date with the chip (A40, 21 Dec).
-_CITY_HOLD = {"gold-rate-in-islamabad-today": "2026-12-26", "gold-rate-in-peshawar-today": "2026-12-26"}  # /gold-price/pkr/ frozen to 25 Dec; A44 re-checks 26 Dec
+_CITY_HOLD = {"gold-rate-in-islamabad-today": "2026-12-26", "gold-rate-in-peshawar-today": "2026-12-26", "gold-rate-in-faisalabad-today": "2026-12-26"}  # /gold-price/pkr/ frozen to 25 Dec; A44 re-checks 26 Dec
 
 
 def city_block(code=None):
