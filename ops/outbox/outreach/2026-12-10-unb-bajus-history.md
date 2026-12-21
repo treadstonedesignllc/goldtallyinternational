@@ -27,3 +27,9 @@ If you see any figure that differs from your records, please let us know.
 
 Gold Tally International editorial team
 www.goldtallyinternational.com
+
+## Send-day refresh (A26, 21 Dec, checked against bajus-history.json and the page's first paragraph)
+The figures above are scoped to 1 October to 5 December and are still true. The record now runs from 20 June to 19 December 2026 (81 dated rates). If the CEO or owner updates the Gmail draft before sending (A35 asks: send before 28 Dec), these lines are correct as of 21 Dec:
+- Subject: replace "since October" with "since June".
+- Add: "BAJUS changed the 22K price 80 times between 20 June and 19 December 2026: 37 rises and 43 cuts. 22K reached Tk 247,743 per bhori on 25 August, fell to Tk 194,964 on 22 November, and has stood at Tk 203,653 since the Tk 3,150 cut on 19 December."
+- Recheck once more on the send day: any BAJUS change after 19 December adds a row and changes these counts.
