@@ -90,3 +90,4 @@
 - The Ballon d'Or: solid gold or brass? (93.json, delivered 2026-12-21 slot 3)
 - Your 14K ring is allowed to be slightly under 14K (94.json, delivered 2026-12-21 slot 4)
 - King Tut's dagger came from space (95.json, delivered 2026-12-21 slot 5)
+- IN PROGRESS 2026-12-21 slot 6: Robbers came for cash and found three tonnes of gold (part 1) (96.json)
