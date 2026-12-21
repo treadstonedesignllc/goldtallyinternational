@@ -22,6 +22,17 @@ guide("white-gold-vs-yellow-gold", "White Gold vs Yellow Gold Value: Is White Go
 ], "Example white gold alloy compositions from the CAMEO database")}
 <p>CAMEO describes the palladium alloy as soft and the nickel alloy as hard. Many white alloys still have a faint warm tint, which is where rhodium comes in.</p>
 
+<h2>What is yellow gold made of?</h2>
+<p>Yellow gold is gold alloyed with silver and copper, and sometimes a little zinc. Pure 24K gold is also yellow, so "yellow gold" can mean either pure gold or a yellow alloy; the karat stamp tells you which. CAMEO gives these example yellow alloys, with the density of each where it lists one:</p>
+{tbl(["Example alloy", "Gold", "Silver", "Copper", "Density (g/cm³)"], [
+    ["24K", "100%", "None", "None", "19.23"],
+    ["22K yellow gold", "91.7%", "5.5%", "2.8%", "17.9"],
+    ["18K yellow gold", "75%", "12.5%", "12.5%", "15.45"],
+    ["18K pale yellow gold", "75%", "16.0%", "9.0%", "15.6"],
+    ["14K yellow gold", "58.5%", "30.0%", "11.5%", "Not listed"],
+], "Example yellow gold alloy compositions from the CAMEO database")}
+<p>The London Bullion Market Association gives the density of pure gold as 19.32 at room temperature, and 15.4 for 18 carat gold made with equal parts of silver and copper. A lower karat is lighter for its size, as the table shows, because the metals mixed in are less dense than gold: the LBMA notes that gold is almost twice as dense as silver. Gold is priced by weight, though, so two pieces of the same karat and the same weight hold the same gold whatever their colour or size.</p>
+
 <h2>Why white gold is rhodium plated</h2>
 <p>The Sheffield Assay Office notes that white gold usually looks yellowish, so it is often plated with rhodium to give it a pure white colour. Under the UK hallmarking rules it sets out, gold articles may only be plated with gold, platinum or rhodium, and plating applied after hallmarking must not be more than 2 micrometres thick. A plating that thin wears where the piece rubs, such as the underside of a ring band, and the warmer alloy colour starts to show through. A jeweller can replate it. No official body sets a fixed interval; how often depends on how the piece is worn.</p>
 <p>Yellow gold has no plating to wear away.</p>
@@ -53,15 +64,17 @@ guide("white-gold-vs-yellow-gold", "White Gold vs Yellow Gold Value: Is White Go
       faqs=[("Is white gold real gold?", "Yes. White gold is real gold alloyed with white metals such as palladium or nickel. 18K white gold is 75% gold, the same as 18K yellow gold."),
             ("Does white gold have the same value as yellow gold?", "Yes, at the same karat. Both contain the same amount of gold, so the metal value per gram is the same and a gold buyer pays the same for it. A new white gold piece can cost more in a shop because of a palladium alloy and rhodium plating, but that does not raise its resale value."),
             ("Is 14K white gold the same price per gram as 14K yellow gold?", "The gold in it is worth the same: both are 58.5% gold, so the metal value per gram follows the 14K gold price whatever the colour. A shop price for a finished piece also includes making charges and, for white gold, rhodium plating."),
-            ("Why is my white gold ring turning yellow?", "Most white gold is plated with rhodium to make it bright white. As the plating wears, the slightly yellow colour of the alloy underneath shows. A jeweller can replate it."),
-            ("Does white gold contain nickel?", "Some white gold does. Other white gold uses palladium. In the EU, jewellery in prolonged skin contact must not release more than 0.5 micrograms of nickel per square centimetre per week.")],
+            ("Is yellow gold the same as pure gold?", "Not always. Pure 24K gold is yellow, but most yellow gold jewellery is an alloy of gold with silver and copper, such as 18K (75% gold) or 14K (58.5% gold). The karat stamp shows how much of the piece is gold."),
+            ("Why is my white gold ring turning yellow?", "Most white gold is plated with rhodium to make it bright white. As the plating wears, the slightly yellow colour of the alloy underneath shows. A jeweller can replate it.")],
       tools=[("/tools/karat-purity-converter/", "Karat and Purity"), ("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/gold-price/18k/", "18K gold price")],
       keyfigs=[("18K gold content", "75%"), ("Max plating after hallmark (UK)", "2 micrometres"), ("EU nickel limit", "0.5 µg/cm²/week")],
-      date="2026-12-11", updated="2026-12-21",
+      date="2026-12-11", updated="2026-12-22",
       sources=[("APMEX: How to sell white gold", "https://learn.apmex.com/selling-guide/how-to-sell-white-gold/"),
                ("StoneX Bullion: What is white gold?", "https://stonexbullion.com/en/blog/what-is-white-gold/"),
                ("Sheffield Assay Office: Is your plating breaking the rules?", "https://www.assayoffice.co.uk/news/is-your-plating-breaking-the-rules"),
                ("Birmingham Assay Office: Gold assay and hallmarking", "https://www.theassayoffice.co.uk/our-services/hallmarking/gold-assay-and-hallmarking/"),
                ("European Chemicals Agency: Nickel restriction, articles in prolonged contact with the skin", "https://echa.europa.eu/documents/10162/13641/nickel_restriction_prolonged_contact_skin_en.pdf/b6f35357-da40-4a04-8085-fe42f6f543ab"),
                ("Danish Environmental Protection Agency: Fact sheet, nickel", "https://eng.mst.dk/chemicals/chemicals-in-products/chemical-legislation/fact-sheets-on-legislation/fact-sheet-nickel"),
-               ("Museum of Fine Arts, Boston, CAMEO: White gold", "https://cameo.mfa.org/wiki/White_gold")])
+               ("Museum of Fine Arts, Boston, CAMEO: White gold", "https://cameo.mfa.org/wiki/White_gold"),
+               ("Museum of Fine Arts, Boston, CAMEO: Yellow gold (alloy compositions and densities)", "https://cameo.mfa.org/wiki/Yellow_gold"),
+               ("London Bullion Market Association: Density of gold", "https://www.lbma.org.uk/wonders-of-gold/items/density-of-gold")])
