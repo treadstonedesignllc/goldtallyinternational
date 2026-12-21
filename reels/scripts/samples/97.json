@@ -1,1 +1,267 @@
-{}
+{
+ "id": "sample-97",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "two-part",
+ "part": 2,
+ "pair": "96.json (Brink's-Mat part 1, slot 6 2026-12-21)",
+ "music": "cinematic",
+ "title": "Where the three tonnes of Brink's-Mat gold went (part 2)",
+ "lesson": "Much of the gold stolen in the 1983 Brink's-Mat robbery was mixed with copper and brass, melted down to look like scrap gold, recast and sold to dealers, back into the gold trade. Most of it has never been recovered. It is thought that anyone who bought jewellery in London's Hatton Garden shops in the 1980s had a 50:50 chance of wearing gold from the robbery (History Hit, World History Encyclopedia, Wikipedia).",
+ "surprise": "Melted and sold back into the trade, the stolen gold may have ended up as jewellery in London's shops.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "heathrow",
+   "lit": true,
+   "camera": "punch",
+   "title": "3 tonnes of stolen gold. Where did it go?",
+   "highlight": [
+    "3 tonnes"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "expr": "surprised",
+     "pose": "point",
+     "pos": "right"
+    }
+   ],
+   "tag_cue": "tonnes",
+   "sfx": [
+    {
+     "at": "Three",
+     "s": "impact"
+    },
+    {
+     "at": "stolen",
+     "s": "whoosh"
+    },
+    {
+     "at": "Where",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "Three tonnes of stolen gold. Where did it go?"
+  },
+  {
+   "type": "brinksmat",
+   "mode": "finger",
+   "title": "Where did it go?",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "think"
+   },
+   "sfx": [
+    {
+     "at": "closer",
+     "s": "whoosh"
+    },
+    {
+     "at": "finger",
+     "s": "ding"
+    },
+    {
+     "at": "think.",
+     "s": "pop"
+    }
+   ],
+   "say": "The answer might be closer to someone's finger than you think."
+  },
+  {
+   "type": "brinksmat",
+   "mode": "melt",
+   "title": "The furnace",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "copper",
+     "s": "pop"
+    },
+    {
+     "at": "brass,",
+     "s": "pop"
+    },
+    {
+     "at": "melted",
+     "s": "whoosh"
+    },
+    {
+     "at": "scrap",
+     "s": "impact"
+    }
+   ],
+   "say": "Much of it is mixed with copper and brass, melted down, and made to look like scrap gold."
+  },
+  {
+   "type": "brinksmat",
+   "mode": "dealer",
+   "title": "Back in the trade",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "recast",
+     "s": "whoosh2"
+    },
+    {
+     "at": "dealers,",
+     "s": "coin"
+    },
+    {
+     "at": "trade.",
+     "s": "coin"
+    }
+   ],
+   "say": "Then it's recast and sold to dealers, back into the gold trade."
+  },
+  {
+   "type": "brinksmat",
+   "mode": "missing",
+   "title": "But...",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "sfx": [
+    {
+     "at": "But",
+     "s": "whoosh2"
+    },
+    {
+     "at": "never",
+     "s": "impact"
+    },
+    {
+     "at": "today.",
+     "s": "pop"
+    }
+   ],
+   "say": "But most of the gold has never been recovered, even today."
+  },
+  {
+   "type": "brinksmat",
+   "mode": "street",
+   "title": "Picture this",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "whoosh"
+    },
+    {
+     "at": "Hatton",
+     "s": "pop"
+    },
+    {
+     "at": "1980s.",
+     "s": "ding"
+    }
+   ],
+   "say": "And here's the twist. Picture the jewellery shops of Hatton Garden in London, in the 1980s."
+  },
+  {
+   "type": "brinksmat",
+   "mode": "chance",
+   "title": "It's thought: a 50:50 chance",
+   "riser": true,
+   "thought_label": "Anyone who bought there",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "thought",
+     "s": "pop"
+    },
+    {
+     "at": "fifty",
+     "s": "impact"
+    },
+    {
+     "at": "robbery!",
+     "s": "coin"
+    }
+   ],
+   "say": "It's thought that anyone who bought jewellery there had a fifty-fifty chance of wearing gold from this robbery!"
+  },
+  {
+   "type": "brinksmat",
+   "mode": "fade",
+   "title": "The lesson",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "melted,",
+     "s": "whoosh"
+    },
+    {
+     "at": "value,",
+     "s": "coin"
+    },
+    {
+     "at": "past",
+     "s": "ding"
+    }
+   ],
+   "say": "So once gold is melted, it keeps its value, but its past gets very hard to see."
+  },
+  {
+   "type": "end",
+   "line": "Melted gold, hidden past",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Three tonnes of stolen gold. So where did it go?\n\nAfter the Brink's-Mat robbery at Heathrow in 1983, much of the gold was mixed with copper and brass, melted down to look like scrap gold, recast and sold to dealers, back into the gold trade. Most of it has never been recovered. It is thought that anyone who bought jewellery in London's Hatton Garden shops in the 1980s had a 50:50 chance of wearing gold from the robbery. Melted gold keeps its value, but its past gets very hard to see.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#goldjewellery",
+  "#history",
+  "#heist",
+  "#truecrime",
+  "#london"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-karats-explained/?utm_source=instagram&utm_medium=social&utm_campaign=tally-brinks-mat-gold-2",
+ "sources": [
+  "History Hit, What Was the Brink's-Mat Robbery? (opened 2026-12-21 by the slot 7 builder via search then fetch): \"on 26 November 1983\"; \"more than three tonnes of gold bullion\"; \"quickly melted down after being mixed with copper and brass to look like scrap gold\"; \"sold on the black market, making it nearly impossible to trace\". https://www.historyhit.com/what-was-the-brinks-mat-robbery/",
+  "World History Encyclopedia, The Brink's-Mat Robbery (opened 2026-12-21 via search then fetch): \"melted down and recast to hide its origins, was kept in ingot form or sold to dealers as scrap gold\"; \"The vast majority of the stolen gold was never recovered.\"; \"It is thought that anyone who bought jewellery in London's Hatton Garden shops in the 1980s had a 50:50 chance of wearing gold from the robbery\". https://www.worldhistory.org/article/2778/the-brinks-mat-robbery/",
+  "Wikipedia, Brink's-Mat robbery (opened 2026-12-21 via search then fetch): \"three tonnes (96,000 troy oz) of pure gold bullion\"; \"melted down the bullion and recast it for sale\"; about half of the gold, \"the portion which had been smelted and recast, was thought to have found its way back into the legitimate gold market\"; \"Most of the gold has never been recovered.\" https://en.wikipedia.org/wiki/Brink%27s-Mat_robbery",
+  "CBC Archives, The 'fast and ruthless' $46M Brink's-Mat gold robbery of 1983 (opened 2026-12-21 via search then fetch): \"three tons of pure gold\"; \"Nov. 26, 1983\". https://www.cbc.ca/lite/story/1.5359437"
+ ],
+ "notes": "Built by the slot 7 run, 2026-12-21, from READY draft 2026-12-20-brinks-mat-three-tonnes-part-2.json (8.4). Changes after opening the sources: '11 bars' dropped from the voice (WHE: buried in a garden; History Hit: on one man's premises; Wikipedia also lists other recovered gold), scene 5 now 'most of the gold has never been recovered, even today' (Wikipedia, WHE); scene 3 order follows History Hit (mixed with copper and brass, melted down, to look like scrap gold); 'It's thought' is in the voice and the scene title (WHE is the only source for 50:50). No names, no real marks, 1983 only. Six new brinksmat modes replace the draft's statement cards: finger (hand with a gold ring slides onto a shop counter), melt (copper and brass bits, bars drop into a glowing crucible, cooled lump with a SCRAP stamp), dealer (plain ingots to a scale, coins), missing (dashed outline of the whole haul, NEVER RECOVERED stamp), street (three plain jewellery windows, lamp post, 1980s), chance (ring under a loupe, 50:50 split), fade (bar stamped 1983 melts into a ring, the stamp fades on 'past')."
+}

@@ -15092,7 +15092,7 @@ function drawEdinburgh(o, sc, lt) {
   const qq = eb(prog(lt, r0 - .1, .45)); o.q.setAttribute("opacity", clamp(qq * 1.6, 0, 1).toFixed(2)); o.q.setAttribute("transform", "translate(700 370) scale(" + (.3 + .7 * qq + .05 * Math.sin(lt * 5)).toFixed(3) + ") translate(-700 -370)");
   popIn(o.tPart, eb(prog(lt, p0 - .1, .45)), 468, 630);
 }
-/* ---------- brinksmat: the Brink's-Mat gold robbery, Heathrow 1983 (96.json part 1: place, cash, boxes, haul, van, where). Faceless silhouettes, a plain unmarked van and warehouse, no company logo, no real banknote designs ---------- */
+/* ---------- brinksmat: the Brink's-Mat gold robbery, Heathrow 1983 (96.json part 1: place, cash, boxes, haul, van, where; 97.json part 2: finger, melt, dealer, missing, street, chance, fade). Faceless silhouettes, a plain unmarked van and warehouse, no company logo, no real banknote designs ---------- */
 function bmGrads(n) {
   return '<linearGradient id="bmcb' + n + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C89A5E"/><stop offset="1" stop-color="#8E6634"/></linearGradient>' +
     '<radialGradient id="bmgl' + n + '" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".9"/><stop offset="1" stop-color="#FFB83A" stop-opacity="0"/></radialGradient>' +
@@ -15122,6 +15122,12 @@ function bmPlane() { // airliner silhouette pointing right, centre 0,0
     '<circle class="bmblink" cx="-118" cy="-54" r="6" fill="#FF4A3A"/>';
 }
 function bmQ(s, x, y) { const q = svgEl("text", { x, y, "text-anchor": "middle", "font-family": "Fraunces, Georgia, serif", "font-weight": 900, "font-size": 220, fill: "#FFE27A", stroke: "#1B120C", "stroke-width": 8, "paint-order": "stroke", opacity: 0 }, s); q.textContent = "?"; return q; }
+function bmBand(n, x, y, rx, ry, w) { // a plain gold band seen from the side (on a finger or on velvet)
+  return '<g transform="translate(' + x + ' ' + y + ')"><ellipse rx="' + rx + '" ry="' + ry + '" fill="none" stroke="#5E3F0A" stroke-width="' + (w + 6) + '"/><ellipse rx="' + rx + '" ry="' + ry + '" fill="none" stroke="url(#bmgo' + n + ')" stroke-width="' + w + '"/><path d="M' + (-rx * .5) + ' ' + (-ry * .85) + ' Q0 ' + (-ry * 1.05) + ' ' + (rx * .5) + ' ' + (-ry * .85) + '" stroke="#FFFFFF" stroke-width="' + Math.max(2, w * .3).toFixed(1) + '" fill="none" stroke-linecap="round" opacity=".8"/></g>';
+}
+function bmChain(n, x, y, w) { // a short gold chain hanging in a curve, centre top at x,y
+  return Array.from({ length: 9 }, (_, k) => { const u = k / 8 - .5, cx = x + u * w * 2, cy = y + (1 - 4 * u * u) * w * .9; return '<ellipse cx="' + cx.toFixed(1) + '" cy="' + cy.toFixed(1) + '" rx="6" ry="4" fill="none" stroke="#F0C75A" stroke-width="3"/>'; }).join("");
+}
 function buildBrinksmat(el, sc) {
   const s = svgEl("svg", { viewBox: "0 0 936 700" }, el.querySelector(".vis"));
   const n = "bm" + (window.KBM = (window.KBM || 0) + 1);
@@ -15194,6 +15200,95 @@ function buildBrinksmat(el, sc) {
     o.tAll = lakePill(s, 470, 640, 300, "#F0C75A", "#1B120C", sc.all_label || "All of it", 38);
     return o;
   }
+  // ---- part 2 (97.json): finger, melt, dealer, missing, street, chance, fade. Cartoon only: no furnace controls, no steps, no temperatures, no real refiner or shop marks ----
+  if (o.mode === "finger" || o.mode === "chance") {
+    if (o.mode === "finger") {
+      gtHall(cl, n);
+      cl.insertAdjacentHTML("beforeend", '<rect x="0" y="150" width="936" height="18" fill="#5A3518"/>' +
+        [120, 300, 640, 820].map((x, k) => '<g transform="translate(' + x + ' 150)"><path d="M-40 0 L-30 -50 L30 -50 L40 0Z" fill="#2A1A3A" stroke="#120A1A" stroke-width="4"/>' + (k % 2 ? bmChain(n, 0, -34, 26) : bmBand(n, 0, -30, 16, 12, 7)) + '</g>').join("") +
+        '<rect x="0" y="470" width="936" height="230" fill="#3A2418"/><rect x="0" y="462" width="936" height="22" fill="#C9D6E2" opacity=".75"/><rect x="0" y="484" width="936" height="216" fill="#1A2230" opacity=".55"/>' +
+        '<path d="M0 520 L936 520" stroke="#9EC4E8" stroke-width="3" opacity=".25"/>');
+    } else {
+      svgEl("rect", { x: 0, y: 0, width: 936, height: 700, fill: "#141A26" }, cl);
+      o.half = svgEl("rect", { x: 0, y: 0, width: 468, height: 700, fill: "url(#bmgl" + n + ")", opacity: 0 }, cl);
+      o.split = svgEl("path", { d: "M468 0 L468 700", stroke: "#FFE7A0", "stroke-width": 8, "stroke-dasharray": "26 18", opacity: 0 }, cl);
+    }
+    o.hand = svgEl("g", {}, cl); o.hand.innerHTML = lrHand("#E8B48A", "#5A3A22", "#2E3A52", "#E8ECF2", false) + bmBand(n, -96, 0, 14, 25, 11);
+    o.glint = ebSparkle(cl, 34, "#FFFFFF");
+    if (o.mode === "finger") {
+      o.q = bmQ(s, 760, 300);
+      o.tClose = lakePill(s, 468, 64, 420, "#FFFFFF", "#1B120C", sc.close_label || "Closer than you think", 36);
+    } else {
+      o.lens = svgEl("g", { opacity: 0 }, cl); o.lens.innerHTML = '<circle r="118" fill="#FFF6D0" fill-opacity=".14" stroke="#20262E" stroke-width="16"/><circle r="118" fill="none" stroke="#C9CED6" stroke-width="6"/><path d="M84 84 L176 176" stroke="#20262E" stroke-width="30" stroke-linecap="round"/>';
+      o.tThought = lakePill(s, 468, 64, 420, "#FFFFFF", "#1B120C", sc.thought_label || "It's thought...", 40);
+      o.big = svBigText(s, 700, 420, 150, "#FFE27A"); o.big.textContent = sc.big_label || "50:50";
+      o.tFrom = lakePill(s, 700, 560, 360, "#F0C75A", "#1B120C", sc.from_label || "gold from the robbery?", 30);
+    }
+    return o;
+  }
+  if (o.mode === "melt") {
+    svgEl("rect", { x: 0, y: 0, width: 936, height: 700, fill: "#120E10" }, cl);
+    o.heat = svgEl("circle", { cx: 468, cy: 430, r: 330, fill: "url(#bmgl" + n + ")", opacity: .25 }, cl);
+    cl.insertAdjacentHTML("beforeend", '<rect x="0" y="600" width="936" height="100" fill="#221A18"/>');
+    o.bars = [0, 1, 2].map(k => { const g = svgEl("g", { opacity: 0 }, cl); g.innerHTML = gtBar(); return g; });
+    o.bits = Array.from({ length: 8 }, (_, k) => { const g = svgEl("g", { opacity: 0 }, cl); g.innerHTML = '<path d="M-14 -8 L6 -14 L14 4 L-4 12Z" fill="' + (k % 2 ? "#C8743A" : "#B89A3A") + '" stroke="#4A2A10" stroke-width="3"/>'; return g; });
+    const cru = svgEl("g", { transform: "translate(468 470)" }, cl);
+    cru.innerHTML = '<path d="M-150 -100 L150 -100 L118 80 Q0 108 -118 80Z" fill="#4A4C52" stroke="#1E2024" stroke-width="8" stroke-linejoin="round"/><path d="M-130 -70 L130 -70" stroke="#2E3036" stroke-width="6"/>';
+    o.pool = svgEl("ellipse", { cx: 468, cy: 370, rx: 150, ry: 30, fill: "#FFB83A", stroke: "#1E2024", "stroke-width": 7 }, cl);
+    o.poolHi = svgEl("ellipse", { cx: 440, cy: 364, rx: 70, ry: 9, fill: "#FFF2B0", opacity: .7 }, cl);
+    o.lump = svgEl("g", { opacity: 0 }, cl); o.lump.innerHTML = '<path d="M-70 0 Q-80 -40 -40 -52 Q-10 -70 20 -50 Q70 -58 76 -20 Q84 0 60 4Z" fill="#B8923A" stroke="#4A3010" stroke-width="5"/><path d="M-30 -40 Q0 -54 30 -40" stroke="#E8D08A" stroke-width="6" fill="none" opacity=".7"/>';
+    o.tMelt = lakePill(s, 468, 64, 340, "#FFFFFF", "#1B120C", sc.melt_label || "Melted down", 40);
+    o.tCu = lakePill(s, 200, 240, 280, "#C8743A", "#FFFFFF", sc.copper_label || "+ copper", 34);
+    o.tBr = lakePill(s, 736, 240, 260, "#B89A3A", "#1B120C", sc.brass_label || "+ brass", 34);
+    o.sScrap = bnStamp(s, 720, 560, sc.scrap_label || "\"SCRAP\"", 46, "#5E6672");
+    return o;
+  }
+  if (o.mode === "dealer") {
+    gtHall(cl, n);
+    cl.insertAdjacentHTML("beforeend", '<rect x="0" y="500" width="936" height="200" fill="#5A3518"/><rect x="0" y="492" width="936" height="16" fill="#8A5A2C"/>');
+    o.scale = ukScale(cl, 640, 360, 300);
+    o.ingots = [0, 1, 2].map(k => { const g = svgEl("g", { opacity: 0 }, cl); g.innerHTML = '<g transform="scale(1.1)">' + gtBar() + '</g><path class="bmshine" d="M-20 -30 L-6 -30 L-22 0 L-36 0Z" fill="#FFFFFF" opacity="0"/>'; return g; });
+    o.coins = [0, 1, 2, 3].map(() => { const g = svgEl("g", { opacity: 0 }, cl); g.innerHTML = gtCoin(); return g; });
+    o.tNew = lakePill(s, 230, 64, 340, "#FFFFFF", "#1B120C", sc.new_label || "Recast", 40);
+    o.tDeal = lakePill(s, 640, 64, 380, "#2E8A52", "#FFFFFF", sc.deal_label || "Sold to dealers", 36);
+    o.tTrade = lakePill(s, 468, 640, 440, "#F0C75A", "#1B120C", sc.trade_label || "Back in the gold trade", 36);
+    return o;
+  }
+  if (o.mode === "missing") {
+    svgEl("rect", { x: 0, y: 0, width: 936, height: 700, fill: "#0C1018" }, cl);
+    cl.insertAdjacentHTML("beforeend", '<rect x="0" y="600" width="936" height="100" fill="#151A24"/>');
+    o.slots = []; for (let r = 0; r < 6; r++) for (let i = 0; i < 9 - r; i++) { const x = 468 + (i - (8 - r) / 2) * 96, y = 600 - r * 44; const g = svgEl("g", { opacity: 0 }, cl); g.innerHTML = '<path transform="translate(' + x + ' ' + y + ')" d="M-44 0 L-30 -30 L30 -30 L44 0Z" fill="none" stroke="#9AA6B6" stroke-width="4" stroke-dasharray="10 8"/>'; o.slots.push(g); }
+    o.found = [0, 1].map(i => { const g = svgEl("g", { opacity: 0 }, cl); g.innerHTML = '<g transform="translate(' + (468 + (i - 4) * 96) + ' 600)">' + gtBar() + '</g>'; return g; });
+    o.tMost = lakePill(s, 468, 64, 340, "#FFFFFF", "#1B120C", sc.most_label || "Most of it", 40);
+    o.sNever = bnStamp(s, 468, 300, sc.never_label || "NEVER RECOVERED", 50, "#B3262E");
+    o.tToday = lakePill(s, 468, 662, 340, "#F0C75A", "#1B120C", sc.today_label || "Even today", 38);
+    return o;
+  }
+  if (o.mode === "street") {
+    gtNightBg(cl, n);
+    cl.insertAdjacentHTML("beforeend", '<rect x="0" y="600" width="936" height="100" fill="#2A2C34"/><path d="M0 604 L936 604" stroke="#5A5E68" stroke-width="5"/>');
+    o.shops = [0, 1, 2].map(k => { const g = svgEl("g", { opacity: 0 }, cl), x = 160 + k * 308; g.innerHTML = '<g transform="translate(' + x + ' 600)"><rect x="-140" y="-420" width="280" height="420" fill="' + ["#5A3A4A", "#3A4A5A", "#4A4A36"][k] + '" stroke="#12141A" stroke-width="6"/>' +
+      '<path d="M-150 -330 L150 -330 L130 -290 L-130 -290Z" fill="' + ["#1F3A68", "#7A2A34", "#2E6A4A"][k] + '" stroke="#12141A" stroke-width="5"/>' + [-110, -55, 0, 55, 110].map(dx => '<path d="M' + (dx - 20) + ' -290 L' + (dx + 20) + ' -290 L' + dx + ' -270Z" fill="#E8ECF0" opacity=".8"/>').join("") +
+      '<rect class="bmwin" x="-110" y="-250" width="220" height="170" fill="#FFE7A0" stroke="#12141A" stroke-width="6"/><rect x="-100" y="-150" width="200" height="60" fill="#2A1A3A"/>' + bmBand(n, -50, -170, 18, 14, 8) + bmChain(n, 10, -190, 30) + bmBand(n, 64, -170, 18, 14, 8) +
+      '<rect x="-110" y="-60" width="220" height="60" fill="#22242C"/></g>'; return g; });
+    o.lamp = svgEl("g", { opacity: 0 }, cl); o.lamp.innerHTML = '<g transform="translate(468 600)"><path d="M0 0 L0 -250" stroke="#1A1C22" stroke-width="12"/><circle cy="-262" r="18" fill="#FFE7A0"/></g>';
+    o.glints = [0, 1, 2].map(() => ebSparkle(cl, 26, "#FFFFFF"));
+    o.tTwist = lakePill(s, 468, 64, 320, "#FFFFFF", "#1B120C", sc.twist_label || "The twist", 40);
+    o.tPlace = lakePill(s, 468, 150, 520, "#1F3A68", "#FFE7A0", sc.place_label || "Hatton Garden, London", 38);
+    o.tYear = lakePill(s, 468, 662, 240, "#F0C75A", "#1B120C", sc.year_label || "1980s", 42);
+    return o;
+  }
+  if (o.mode === "fade") {
+    gtHall(cl, n);
+    o.glow = svgEl("circle", { cx: 468, cy: 380, r: 280, fill: "url(#bmgl" + n + ")", opacity: .25 }, cl);
+    o.bar = svgEl("g", {}, cl); o.bar.innerHTML = '<g transform="scale(4)">' + gtBar() + '</g>';
+    o.stamp = svgEl("g", {}, cl); o.stamp.innerHTML = '<rect x="-100" y="-104" width="200" height="66" rx="10" fill="none" stroke="#8A5E12" stroke-width="6"/><text x="0" y="-52" text-anchor="middle" font-family="Inter" font-weight="900" font-size="50" fill="#8A5E12">1983</text>';
+    o.ring = svgEl("g", { opacity: 0 }, cl); o.ring.innerHTML = '<ellipse rx="120" ry="120" fill="none" stroke="#5E3F0A" stroke-width="58"/><ellipse rx="120" ry="120" fill="none" stroke="url(#bmgo' + n + ')" stroke-width="44"/><path d="M-96 -70 A120 120 0 0 1 20 -118" stroke="#FFFFFF" stroke-width="10" fill="none" stroke-linecap="round" opacity=".7"/>';
+    o.glint = ebSparkle(cl, 40, "#FFFFFF");
+    o.tValue = lakePill(s, 250, 600, 360, "#2E8A52", "#FFFFFF", sc.value_label || "Value: kept", 38);
+    o.tPast = lakePill(s, 690, 600, 400, "#5E6672", "#FFFFFF", sc.past_label || "Past: hard to see", 36);
+    return o;
+  }
   // where: one bulb over a stack of bars; a big "?" and the PART 2 tag
   svgEl("rect", { x: 0, y: 0, width: 936, height: 700, fill: "#07090E" }, cl);
   o.cone = svgEl("path", { d: "M468 150 L230 600 L706 600Z", fill: "#FFF6D0", opacity: 0 }, cl);
@@ -15263,6 +15358,86 @@ function drawBrinksmat(o, sc, lt) {
     o.thief.setAttribute("opacity", (1 - prog(lt, f0 - .6, .3)).toFixed(2)); gtSet(o.thief, 300 + Math.sin(lt * 5) * 6, 566, 1, 0);
     popIn(o.tAll, eb(prog(lt, a0 - .1, .45)) * (1 - prog(lt, f0 + .3, .3)), 470, 640);
     popIn(o.tGone, eb(prog(lt, f0 + .1, .45)), 680, 90);
+    return;
+  }
+  if (o.mode === "finger") {
+    const c0 = cueT(sc, sc.close_cue || "closer", .8), f0 = cueT(sc, sc.finger_cue || "finger", c0 + .6), k0 = cueT(sc, sc.think_cue || "think", f0 + 1);
+    const u = eo(prog(lt, c0 - .35, .7)), hx = -120 + 740 * u, hy = 420 + Math.sin(lt * 2) * 3;
+    gtSet(o.hand, hx, hy, 1.3, 0);
+    const gq = prog(lt, f0 - .05, .6); gtSet(o.glint, hx - 125, hy - 34, .4 + 1.1 * Math.sin(Math.PI * gq), 45 * gq); o.glint.setAttribute("opacity", gq > 0 && gq < 1 ? 1 : 0);
+    popIn(o.tClose, eb(prog(lt, c0 - .1, .45)), 468, 64);
+    const qq = eb(prog(lt, k0 - .2, .45)); o.q.setAttribute("opacity", clamp(qq * 1.6, 0, 1).toFixed(2)); o.q.setAttribute("transform", "translate(760 300) scale(" + (.3 + .7 * qq + .05 * Math.sin(lt * 5)).toFixed(3) + ") translate(-760 -300)");
+    return;
+  }
+  if (o.mode === "chance") {
+    const t0 = cueT(sc, sc.thought_cue || "thought", .3), f0 = cueT(sc, sc.fifty_cue || "fifty", t0 + 2.4), r0 = cueT(sc, sc.rob_cue || "robbery", f0 + 1.4);
+    const u = eo(prog(lt, .0, .6)), hx = -120 + 560 * u, hy = 440;
+    gtSet(o.hand, hx, hy, 1.3, 0);
+    const lq = eo(prog(lt, t0 + .3, .6)); o.lens.setAttribute("opacity", lq.toFixed(2)); gtSet(o.lens, hx - 125 + 10 * Math.sin(lt * 1.5), hy - 6, .7 + .5 * lq, 0);
+    popIn(o.tThought, eb(prog(lt, t0 - .2, .45)), 468, 64);
+    const fq = prog(lt, f0 - .1, .35); o.split.setAttribute("opacity", eo(fq).toFixed(2)); o.half.setAttribute("opacity", (.45 * eo(fq)).toFixed(2));
+    o.big.setAttribute("opacity", clamp(fq * 2, 0, 1).toFixed(2)); svPulse(o.big, lt, f0, 700, 380, .25);
+    if (fq <= 0) o.big.setAttribute("transform", "");
+    popIn(o.tFrom, eb(prog(lt, r0 - .5, .45)), 700, 560);
+    const gq = prog(lt, r0 - .05, .6); gtSet(o.glint, hx - 125, hy - 34, .4 + 1.2 * Math.sin(Math.PI * gq), 45 * gq); o.glint.setAttribute("opacity", gq > 0 && gq < 1 ? 1 : 0);
+    return;
+  }
+  if (o.mode === "melt") {
+    const m0 = cueT(sc, sc.melt_cue || "melted", .5), c0 = cueT(sc, sc.copper_cue || "copper", m0 + 1.2), b0 = cueT(sc, sc.brass_cue || "brass", c0 + .6), s0 = cueT(sc, sc.scrap_cue || "scrap", b0 + 1.2);
+    o.bars.forEach((g, k) => { const q = prog(lt, m0 - .4 + k * .18, .5); g.setAttribute("opacity", q > 0 && q < 1 ? 1 : 0); gtSet(g, 400 + k * 68, 40 + 340 * q * q, .9, 20 * q * (k - 1)); });
+    o.bits.forEach((g, k) => { const st = (k % 2 ? b0 : c0) - .35 + (k >> 1) * .08, q = prog(lt, st, .45); g.setAttribute("opacity", q > 0 && q < 1 ? 1 : 0); gtSet(g, (k % 2 ? 620 : 316) + (k >> 1) * 14 - 160 * q * (k % 2 ? 1 : -1), 260 + 120 * q * q, 1.2, 200 * q); });
+    const hot = eo(prog(lt, m0, .6)); o.heat.setAttribute("opacity", (.25 + .4 * hot + .06 * Math.sin(lt * 7)).toFixed(2));
+    const cool = prog(lt, s0 - .3, .5); o.pool.setAttribute("fill", cool > .5 ? "#D8A848" : (Math.sin(lt * 9) > 0 ? "#FFB83A" : "#FFC85A"));
+    o.poolHi.setAttribute("rx", (70 + 10 * Math.sin(lt * 4)).toFixed(1));
+    popIn(o.tMelt, eb(prog(lt, m0 - .1, .45)), 468, 64);
+    popIn(o.tCu, eb(prog(lt, c0 - .1, .45)), 200, 240);
+    popIn(o.tBr, eb(prog(lt, b0 - .1, .45)), 736, 240);
+    const lq = eo(prog(lt, s0 - .4, .5)); o.lump.setAttribute("opacity", lq.toFixed(2)); gtSet(o.lump, 468 + 250 * lq, 400 + 200 * lq, 1.3, 0);
+    bnSlam(o.sScrap, prog(lt, s0 - .05, .3), 720, 560);
+    return;
+  }
+  if (o.mode === "dealer") {
+    const r0 = cueT(sc, sc.recast_cue || "recast", .5), d0 = cueT(sc, sc.deal_cue || "dealers", r0 + 1.2), t0 = cueT(sc, sc.trade_cue || "trade", d0 + 1);
+    let onPan = 0;
+    o.ingots.forEach((g, k) => { const a = prog(lt, r0 - .3 + k * .12, .4), b = eo(prog(lt, d0 - .45 + k * .12, .45)); g.setAttribute("opacity", a > 0 ? 1 : 0);
+      const x0 = 120 + k * 120, y0 = 492, x1 = 580 + k * 60, y1 = 360 - (k === 1 ? 36 : 0); gtSet(g, x0 + (x1 - x0) * b, (y0 + (y1 - y0) * b) - 40 * Math.sin(Math.PI * b) - 60 * (1 - eb(a)) * (b > 0 ? 0 : 1), 1, 0);
+      g.querySelector(".bmshine").setAttribute("opacity", (Math.max(0, 1 - Math.abs(lt - r0 - .3 - k * .12) / .3) * .8).toFixed(2)); if (b >= 1) onPan++; });
+    o.scale.t.textContent = onPan >= 3 ? "SOLD" : "0.00 g";
+    o.coins.forEach((g, k) => { const q = prog(lt, t0 - .2 + k * .12, .6); g.setAttribute("opacity", q > 0 && q < 1 ? 1 : 0); gtSet(g, 640 + (k - 1.5) * 70, 300 - 140 * Math.sin(Math.PI * q), 1.3, 0); });
+    popIn(o.tNew, eb(prog(lt, r0 - .1, .45)), 230, 64);
+    popIn(o.tDeal, eb(prog(lt, d0 - .1, .45)), 640, 64);
+    popIn(o.tTrade, eb(prog(lt, t0 - .2, .45)), 468, 640);
+    return;
+  }
+  if (o.mode === "missing") {
+    const m0 = cueT(sc, sc.most_cue || "most", .4), v0 = cueT(sc, sc.never_cue || "never", m0 + 1), t0 = cueT(sc, sc.today_cue || "today", v0 + 1.4);
+    o.slots.forEach((g, k) => g.setAttribute("opacity", clamp(prog(lt, m0 - .3 + k * .015, .25), 0, 1).toFixed(2)));
+    o.found.forEach(g => g.setAttribute("opacity", eo(prog(lt, m0 + .3, .4)).toFixed(2)));
+    popIn(o.tMost, eb(prog(lt, m0 - .1, .45)), 468, 64);
+    bnSlam(o.sNever, prog(lt, v0 - .05, .3), 468, 300);
+    popIn(o.tToday, eb(prog(lt, t0 - .2, .45)), 468, 662);
+    return;
+  }
+  if (o.mode === "street") {
+    const w0 = cueT(sc, sc.twist_cue || "twist", .4), h0 = cueT(sc, sc.place_cue || "Hatton", w0 + 1.5), y0 = cueT(sc, sc.year_cue || "1980s", h0 + 1.6);
+    o.shops.forEach((g, k) => { const q = eo(prog(lt, h0 - 1.0 + k * .15, .5)); g.setAttribute("opacity", q.toFixed(2)); g.setAttribute("transform", "translate(0 " + (60 * (1 - q)).toFixed(1) + ")"); });
+    o.glints.forEach((g, k) => { const q = ((lt - h0 + k * .7) % 2.1) / .6; const on = lt > h0 && q < 1; gtSet(g, 160 + k * 308 + 10, 410, .4 + .9 * Math.sin(Math.PI * clamp(q, 0, 1)), 45 * q); g.setAttribute("opacity", on ? 1 : 0); });
+    o.lamp.setAttribute("opacity", eo(prog(lt, y0 - .4, .4)).toFixed(2));
+    popIn(o.tTwist, eb(prog(lt, w0 - .1, .45)), 468, 64);
+    popIn(o.tPlace, eb(prog(lt, h0 - .1, .45)), 468, 150);
+    popIn(o.tYear, eb(prog(lt, y0 - .1, .45)), 468, 662);
+    return;
+  }
+  if (o.mode === "fade") {
+    const m0 = cueT(sc, sc.melt_cue || "melt", .5), v0 = cueT(sc, sc.value_cue || "value", m0 + 1.2), p0 = cueT(sc, sc.past_cue || "past", v0 + 1.2);
+    const mq = eo(prog(lt, m0 - .1, .9)), sf = 1 - .3 * mq;
+    o.bar.setAttribute("opacity", (1 - mq).toFixed(2)); o.bar.setAttribute("transform", "translate(468 " + (400 + 20 * mq) + ") scale(" + (1 - .2 * mq).toFixed(3) + " " + sf.toFixed(3) + ")");
+    const pq = prog(lt, p0 - .1, .8); gtSet(o.stamp, 468, 400 + 20 * mq - (400 + 20 * mq - 330 - 71) * mq, 1, 0); o.stamp.setAttribute("opacity", (1 - pq).toFixed(2));
+    o.ring.setAttribute("opacity", mq.toFixed(2)); gtSet(o.ring, 468, 330, .4 + .6 * mq, 0);
+    o.glow.setAttribute("opacity", (.25 + .4 * Math.max(0, 1 - Math.abs(lt - m0 - .4) / .6)).toFixed(2));
+    const gq = prog(lt, v0 - .05, .6); gtSet(o.glint, 560, 240, .4 + 1.1 * Math.sin(Math.PI * gq), 45 * gq); o.glint.setAttribute("opacity", gq > 0 && gq < 1 ? 1 : 0);
+    popIn(o.tValue, eb(prog(lt, v0 - .1, .45)), 250, 600);
+    popIn(o.tPast, eb(prog(lt, p0 - .1, .45)), 690, 600);
     return;
   }
   const t0 = cueT(sc, sc.three_cue || "Three", .2), q0 = cueT(sc, sc.q_cue || "Where", t0 + 1.4), p0 = cueT(sc, sc.part_cue || "Part", q0 + 1.2);
