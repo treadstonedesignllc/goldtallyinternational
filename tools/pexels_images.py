@@ -73,7 +73,10 @@ BAD = {"woman", "women", "girl", "man", "men", "person", "people", "model", "fac
        # A14 review 13 (20 Dec): pearl garland, Chinese souvenir tags, branded card bar, zodiac medal, rings on a bible,
        # Australian circulation coins (A34 task)
        "pearl", "pearls", "deco", "decoration", "garland", "panels", "china", "beijing", "sticker", "zodiac", "gemini",
-       "twins", "star sign", "bible", "wed", "australia", "australian"}
+       "twins", "star sign", "bible", "wed", "australia", "australian",
+       # A14 review 14 (21 Dec): engraved love-message bracelet, wedding rings on hallmark and silver guides, winged heart
+       # costume pendant, market stall with people, Brazil museum bars with refiner marks, German beer tap
+       "love", "wedding", "winged", "ethnic", "museum", "brazil", "germany", "german", "tap", "tape", "celebration"}
 # Photographers whose gold bars all carry one company's logo and slogan.
 BAD_USERS = {"global_intergold", "hamiltonleen", "motionstock",  # motionstock: 3D cash renders with currency signs
              "zlaťáky"}  # Czech dealer: bars with refiner logos (Heraeus) next to platinum bars

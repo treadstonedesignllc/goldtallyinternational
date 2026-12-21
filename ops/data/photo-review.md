@@ -149,3 +149,19 @@ Rejected 5 new and 8 from the A34 task. tools/pexels_images.py now also blocks p
 | how-to-buy-silver-vs-gold | Pixabay 4952628 | Australian circulation coins, not bullion (A34) | silver and gold coins -> gold and silver bars |
 | gold-rate-in-mumbai-today | Pixabay 11492 | silver-coloured bands, not Indian gold (A34) | default -> indian gold bangles |
 Today's 11:17 Dhaka run (20 Dec) not yet committed at review time; review it next run.
+
+## Review 14, 2026-12-21T05:12Z
+New since review 13: 12 photos (workflow commit bc75cb8, 20 Dec 05:49Z). Contact sheet of all 12 viewed; Kerala and gold-bars photos also cropped at full size.
+Kept 5, alt written and alt_seen set: bringing-gold-to-bangladesh (gold earrings with green stones), bringing-gold-to-the-philippines (chain with heart pendant), vori-to-gram (gold balance scale), zakat-deduction-from-bank-accounts-in-pakistan (two rings in a ring box), zakat-on-gold-explained (pendant with blue stone).
+Rejected 7. tools/pexels_images.py now also blocks love, wedding, winged, ethnic, museum, brazil, germany, german, tap, tape, celebration. Shortened 7 writer phrases that could never pass the filter (bride, shop, fabric, long scenes) for Lucknow, Coimbatore, Islamabad, Nigeria, Indonesia, 585 gold, Vietnam.
+
+| Guide | Photo | Why | Query old -> new |
+|---|---|---|---|
+| bringing-gold-to-kenya | Pixabay 1944727 | bracelet engraved "I LOVE YOU", a slogan, nothing about customs | gold chain and bracelet on wooden table -> gold bangles |
+| gold-hallmarks-explained | Pixabay 688924 | wedding rings on a ribbon pillow, no hallmark | gold ring hallmark -> gold ring closeup |
+| gold-rate-in-jaipur-today | Pixabay 2900730 | brass winged heart costume pendant, not Jaipur gold or kundan | kundan gold necklace with gemstones -> gold necklace red stones |
+| gold-rate-in-kerala-today | Pixabay 19940 | bead necklaces on a stall with people behind | indian gold necklace -> gold necklace closeup |
+| how-to-buy-gold-bars | Pixabay 4957492 | museum bars with refiner emblems and a "Brasil" label | gold ingot -> gold bullion bars |
+| how-to-buy-silver-vs-gold | Pixabay 3813522 | white metal diamond wedding rings, no bars | gold and silver bars -> silver and gold bullion |
+| how-to-hold-gold-in-an-ira | Pixabay 987912 | German beer tap with a flag ribbon, no gold | gold bar closeup -> gold bars stacked |
+Today's 11:17 Dhaka run (21 Dec) not yet committed at review time; review it next run.
