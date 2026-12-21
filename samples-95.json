@@ -1,0 +1,28 @@
+{
+  "id": "sample-95",
+  "series": "tally",
+  "title": "King Tut's dagger came from space",
+  "caption": "King Tut was buried with a dagger that came from outer space.\n\nIn 1925, Howard Carter found two daggers in the wrappings of Tutankhamun's mummy. One has a gold handle, a rock crystal knob, a gold sheath and an iron blade, still free of rust. Egypt was not yet making its own iron. In 2016, Italian and Egyptian scientists scanned the blade with X-rays: 10.8% nickel and 0.58% cobalt, the mark of a meteorite. It closely matches a meteorite found near Marsa Matruh, on Egypt's coast. Back then iron was so rare it was valued even more than gold, and Egyptians called iron \"iron from the sky\".\n\nFollow for a new gold story every day.",
+  "hashtags": [
+    "#gold",
+    "#tutankhamun",
+    "#ancientegypt",
+    "#meteorite",
+    "#history",
+    "#didyouknow"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-egypt/?utm_source=instagram&utm_medium=social&utm_campaign=tally-tut-dagger",
+  "slot_utc": null,
+  "sources": [
+    "Eos (AGU), 'Pharaoh's Iron Dagger Made from a Meteorite, Study Confirms' (opened by the slot 5 builder 2026-12-21 via search then fetch): 'When archaeologists first examined the mummy of King Tutankhamun in 1925, they found two beautiful daggers in the pharaoh's linen wrappings'; 'a rock crystal pommel, a golden hilt, and a blade hammered from meteoritic iron'; 'the dry conditions in Tutankhamun's tomb kept the dagger rust-free'; portable X-ray fluorescence at the Egyptian Museum of Cairo; 'more than 10% nickel'; Egypt 'had yet to smelt and forge its own iron'; 'Many ancient people valued iron more than gold'; Egyptians 'referred to all kinds of iron at the time as iron of the sky'; published in Meteoritics and Planetary Science. https://eos.org/articles/pharaohs-iron-dagger-made-from-a-meteorite-study-confirms",
+    "HISTORY, 'Researchers Say King Tut's Dagger Was Made From a Meteorite' (opened 2026-12-21): Howard Carter found two daggers in 1925 in the folds of material wrapped around the mummy; 'an iron blade with a decorated gold handle ending in a round crystal knob, encased in an ornate gold sheath'; 'a team of Italian and Egyptian researchers' used portable X-ray fluorescence spectrometry; '10.8 percent nickel and 0.58 percent cobalt'; 'matched up closely with the meteorite known as Kharga, which was discovered near Marsa Matruh in 2000', a seaport city 150 miles west of Alexandria; 'Iron was still relatively rare in the Bronze Age, and was considered even more valuable than gold'; Egyptians of Tut's era 'reverently called iron from the sky'. https://www.history.com/articles/researchers-say-king-tuts-dagger-was-made-from-a-meteorite",
+    "Comelli et al., 'The meteoritic origin of Tutankhamun's iron dagger blade', Meteoritics and Planetary Science, 2016 (the study both articles report)."
+  ],
+  "sfx_events": 37,
+  "video": "samples-95.mp4",
+  "cover": "samples-95-cover.jpg",
+  "duration": 45.34,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
