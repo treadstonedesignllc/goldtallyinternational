@@ -86,3 +86,4 @@
 - Divers went 800 feet down for a warship's gold (part 2) (89.json, delivered 2026-12-20 slot 7)
 - Old Nobel medal or new: which has more gold? (90.json, delivered 2026-12-21 slot 1)
 - Wimbledon's golden trophies: gold or silver? (91.json, delivered 2026-12-21 slot 2)
+- IN PROGRESS 2026-12-21 slot 8: His late wife's ring vanished for 8 years
