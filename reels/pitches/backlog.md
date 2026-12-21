@@ -20,7 +20,7 @@ Added 2026-12-20 by A13: pitches 111 to 122, every source opened today (web fetc
 
 Added 2026-12-21 by A13: pitches 123 to 132, every source opened today (web fetch from search results) with a "Checked:" line of short quotes. Answers A42 task 202612201215: famous objects everyone has seen are ranked first (#123 to #129), four of them with a two-choice question in line 1 (#123 Nobel medal, #124 Wimbledon, #125 Ballon d'Or, #126 Tut's dagger); two practical jewellery myths for slot 4 (#130 nickel in white gold, #131 "solid gold"). New [two-part]: #129 San José galleon. Two-part order now: #101 to #104, #111, #129.
 
-### 123. Old Nobel medal or new: which has more gold? (added 2026-12-21)
+### 123. Old Nobel medal or new: which has more gold? (added 2026-12-21) USED 2026-12-21 slot 1 (90.json)
 - Format: famous object with a two-choice question (Sweden, worldwide), channel YT and IG.
 - Hook: Old Nobel medal or new one: which holds more gold?
 - Learns: Nobel Prize medals have been struck since 1902 (Myntverket, the Swedish mint, until 2010; Svenska Medalj in Eskilstuna since 2012). Until 1980 the Swedish medals were 23 carat gold, about 96% pure, and weighed about 200 g, 66 mm across. Since 1980 they have been 18 carat gold, and the weight is now set at 175 g (185 g for the economic sciences medal).
