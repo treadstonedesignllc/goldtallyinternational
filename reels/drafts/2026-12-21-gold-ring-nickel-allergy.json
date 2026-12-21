@@ -16,10 +16,10 @@
     "type": "ring",
     "pos": "left"
    },
-   "title": "Your gold ring itches? Gold isn't to blame.",
+   "title": "Your gold ring itches? It's usually not the gold.",
    "highlight": [
     "itches?",
-    "isn't"
+    "not"
    ],
    "characters": [
     {
@@ -44,7 +44,7 @@
     }
    ],
    "visual_note": "Hook: a big white gold ring on the left, tipped toward camera; on 'itch' a red itchy zigzag flickers on a finger under the band; on 'isn't' a gold 'Au' badge pops with a green tick (gold cleared). Tally right, pointing, clear of the caption band.",
-   "say": "Your gold ring can make your skin itch, and the gold isn't to blame!"
+   "say": "Your gold ring can make your skin itch, and the gold usually isn't to blame!"
   },
   {
    "type": "story",
@@ -236,9 +236,9 @@
      "nickel is the usual one"
     ],
     [
-     "24 karat",
-     "Pure gold",
-     "no room for nickel"
+     "18 karat or more",
+     "Yellow gold",
+     "on Mayo Clinic's list"
     ],
     [
      "Nickel-free white gold",
@@ -257,7 +257,7 @@
      "s": "pop"
     },
     {
-     "at": "24",
+     "at": "18",
      "s": "ding"
     },
     {
@@ -265,7 +265,7 @@
      "s": "ding"
     }
    ],
-   "say": "Itchy? Ask what the other metal is. Pure 24 karat has no nickel. And ask a dermatologist."
+   "say": "Itchy? Ask what the other metal is. Look for 18 karat or higher yellow gold. And ask a dermatologist."
   },
   {
    "type": "end",
@@ -279,7 +279,7 @@
    "say": "I'm Tally. Stay curious, and stay golden."
   }
  ],
- "caption": "Your gold ring can make your skin itch, and the gold isn't to blame.\n\nNickel is the most common jewellery allergy, according to DermNet. White gold is usually gold mixed with nickel, and cheaper jewellery often has nickel under a thin coat of gold or silver. The bright white shine of white gold is often rhodium plating, which wears off over months or years. Once a nickel allergy starts, it often lasts for many years. If gold jewellery makes you itch, ask what the other metal is, and ask a dermatologist for advice. Mayo Clinic lists nickel-free white gold among the metals to look for.\n\nFollow for a new gold story every day.",
+ "caption": "Your gold ring can make your skin itch, and the gold usually isn't to blame.\n\nNickel is the most common jewellery allergy, according to DermNet. White gold is usually gold mixed with nickel, and cheaper jewellery often has nickel under a thin coat of gold or silver. The bright white shine of white gold is often rhodium plating, which wears off over months or years. Once a nickel allergy starts, it often lasts for many years. If gold jewellery makes you itch, ask what the other metal is, and ask a dermatologist for advice. Mayo Clinic lists 18, 22 or 24 karat yellow gold and nickel-free white gold among the metals to look for.\n\nFollow for a new gold story every day.",
  "hashtags": [
   "#gold",
   "#whitegold",
@@ -291,7 +291,7 @@
  "sources": [
   "DermNet, 'Jewellery allergy' (modified 2024-08-19; opened by A36 2026-12-21 via search then fetch): 'white gold is usually alloyed with nickel'; 'In less expensive jewellery, nickel is often used in the base metal which is then plated with gold or silver.'; 'nickel allergy is the most common jewellery allergy to occur'; 'once it has occurred, it persists for many years, often life-long.'; 'Rhodium, a silvery white metal related to platinum, is often used to plate yellow gold to make it into white gold.'; 'it eventually wears off over months or years.'; assume nickel 'unless it made of stainless (surgical) steel, is either 18- or 24 carat gold, is sterling silver, or pure platinum.' https://dermnetnz.org/topics/jewellery-allergy",
   "DermNet, 'Nickel allergy' (last reviewed April 2023; opened 2026-12-21): 'Nine-carat gold and white gold contain nickel.'; 'Once this nickel allergy has developed, it persists for many years, often life-long.' https://dermnetnz.org/topics/nickel-allergy",
-  "Mayo Clinic, 'Nickel allergy: Symptoms and causes' (Sept. 19, 2025; opened 2026-12-21): 'Nickel allergy is usually related to earrings and other jewelry.'; 'usually causes an itchy rash where the metal comes in contact with the skin.'; look for jewelry made from metals including 'nickel-free white gold'. https://www.mayoclinic.org/diseases-conditions/nickel-allergy/symptoms-causes/syc-20351529"
+  "Mayo Clinic, 'Nickel allergy: Symptoms and causes' (Sept. 19, 2025; opened 2026-12-21): 'Nickel allergy is usually related to earrings and other jewelry.'; 'usually causes an itchy rash where the metal comes in contact with the skin.'; 'Look for jewelry made from such metals as ... 18-, 22- or 24-karat yellow gold, nickel-free white gold, or sterling silver.' https://www.mayoclinic.org/diseases-conditions/nickel-allergy/symptoms-causes/syc-20351529"
  ],
- "notes": "Draft by A36, 2026-12-21 (14:07 Dhaka run, practical first per decisions 59 and 67), from backlog pitch 130 (top-ranked unused [practical] pitch, added today above #121 and #122). Sources opened this run (direct fetch refused, search then fetch worked). Health care: no diagnosis or treatment; 'usually' and 'often' kept as the sources say; voice ends the rule with 'And ask a dermatologist.'; nickel-free white gold (Mayo) is on the rows card and in the caption only The voice does not repeat DermNet's '18 carat' as safe, because DermNet and our white gold guide also say white gold (any karat) is usually nickel-alloyed; it says only that pure 24 karat has no room for nickel (24K is pure gold) and the rows card adds that nickel-free white gold exists (Mayo). Twist wording: 'the metal underneath meets your skin' (DermNet: rhodium wears off over months or years; it does not say every white gold alloy under it has nickel, so the voice does not claim that). Mayo says onset is 'within a couple of days'; not used. Distinct from 63.json (green skin is copper) and 35.json (white gold colour): this one is the itch. Second hook 'But' in scene 5. Line 1 names the gold ring and overturns a belief; caption line 1 is that sentence. Link /guides/white-gold-vs-yellow-gold/ (its 'Nickel and skin reactions' section; closest page; /guides/why-does-gold-turn-skin-green/ is the alternative)."
+ "notes": "Draft by A36, 2026-12-21 (14:07 Dhaka run, practical first per decisions 59 and 67), from backlog pitch 130 (top-ranked unused [practical] pitch, added today above #121 and #122). Sources opened this run (direct fetch refused, search then fetch worked). Health care: no diagnosis or treatment; 'usually' and 'often' kept as the sources say; voice ends the rule with 'And ask a dermatologist.'; nickel-free white gold (Mayo) is on the rows card and in the caption only The voice does not repeat DermNet's '18 carat' as safe, because DermNet and our white gold guide also say white gold (any karat) is usually nickel-alloyed; it says only that pure 24 karat has no room for nickel (24K is pure gold) and the rows card adds that nickel-free white gold exists (Mayo). Twist wording: 'the metal underneath meets your skin' (DermNet: rhodium wears off over months or years; it does not say every white gold alloy under it has nickel, so the voice does not claim that). Mayo says onset is 'within a couple of days'; not used. Distinct from 63.json (green skin is copper) and 35.json (white gold colour): this one is the itch. Second hook 'But' in scene 5. Line 1 names the gold ring and overturns a belief; caption line 1 is that sentence. Link /guides/white-gold-vs-yellow-gold/ (its 'Nickel and skin reactions' section; closest page; /guides/why-does-gold-turn-skin-green/ is the alternative). A39 (2026-12-21): 'Pure 24 karat has no nickel' replaced (DermNet: 24 karat is 99.9% gold plus 0.1% other metal, and nickel can be a trace element in gold) by Mayo's own advice, 'Look for 18 karat or higher yellow gold'; hook now 'usually isn't to blame' (gold contact allergy exists, DermNet)."
 }

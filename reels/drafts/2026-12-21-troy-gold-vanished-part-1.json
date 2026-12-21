@@ -74,7 +74,7 @@
   {
    "type": "statement",
    "kicker": "Troy, 31 May 1873",
-   "text": "A hoard of gold in the ruins of Troy.",
+   "text": "A hoard of gold and silver in the ruins of Troy.",
    "highlight": [
     "gold"
    ],
@@ -94,12 +94,12 @@
      "s": "pop"
     },
     {
-     "at": "gold.",
+     "at": "silver.",
      "s": "coin"
     }
    ],
    "visual_note": "A trench in a hillside; a gold diadem rises out of the soil with a 'TROY 1873' tag on 'gold'. New visual needed: dig trench with rising diadem.",
-   "say": "On May 31st, Heinrich Schliemann is digging at Troy, in today's Turkey, and finds a hoard of gold."
+   "say": "On May 31st, Heinrich Schliemann is digging at Troy, in today's Turkey, and finds a hoard of gold and silver."
   },
   {
    "type": "statement",
@@ -274,7 +274,7 @@
    "say": "I'm Tally. Stay curious, and stay golden."
   }
  ],
- "caption": "The gold of Troy vanished in 1945. For almost 50 years, the world didn't know where.\n\nOn 31 May 1873 Heinrich Schliemann found a hoard of gold at Troy and named it Priam's treasure, after the king in Homer's story. He smuggled it to Greece, and it ended up in Berlin, sent there to be kept forever. In 1941 the best pieces went into a bank safe, then a bunker by Berlin Zoo. In May 1945 the war ended, and the gold was gone. Where did it go? Part 2 is next on my page.\n\nFollow for a new gold story every day.",
+ "caption": "The gold of Troy vanished in 1945. For almost 50 years, the world didn't know where.\n\nOn 31 May 1873 Heinrich Schliemann found a hoard of gold and silver at Troy and named it Priam's treasure, after the king in Homer's story. He smuggled it to Greece, and it ended up in Berlin, sent there to be kept forever. In 1941 the best pieces went into a bank safe, then a bunker by Berlin Zoo. In May 1945 the war ended, and the gold was gone. Where did it go? Part 2 is next on my page.\n\nFollow for a new gold story every day.",
  "hashtags": [
   "#gold",
   "#troy",
@@ -290,5 +290,5 @@
   "The Christian Science Monitor, Under protest from Germany, Moscow displays ancient gold treasures, 17 April 1996 (opened 2026-12-21 by A36 via search then fetch): \"unveiling one of the most famous archaeological finds in history on April 15 after a half-century of secrecy\"; \"was later determined to date to about 2500 BC during the Bronze Age and long before Homer.\" https://csmonitor.com/1996/0417/17121.html",
   "The Art Newspaper, David Keys, Archaeologists delighted as Schliemann's Trojan treasure becomes available for research, 1 December 1994 (opened 2026-12-21 by A36 via search then fetch, cross-check): \"it was siezed by the Red Army the end of World War II\"; \"It was only last year that the Russian authorities confirmed its existence.\" https://www.theartnewspaper.com/1994/12/01/archaeologists-delighted-as-schliemanns-trojan-treasure-becomes-available-for-research"
  ],
- "notes": "Draft by A36, 2026-12-21 (16:07 Dhaka run, decisions 62 and 73), part 1 of backlog pitch 101, the top unused [two-part] (#93 builds today in slots 6 and 7). Ends with 'Part 2 is next on my page.' Famous name in line 1: Troy (task 202612201215). Sources opened this run by search then fetch: SMB (31 May 1873, smuggled to Greece, Sophia caption, 1941 safe and bunker, Red Army, 'Until 1994', permanent exhibition), RFE/RL ('forever', May 1945, cellars 1945 to 1993, 48 years, August 1993), CSM (15 April, half-century, 2500 BC), Art Newspaper (cross-check). Voice says 'almost fifty years' and 'the world didn't know where' (SMB: nobody outside Russia knew until 1994; RFE/RL: 48 years). 'In today's Turkey' is the site of Troy (Hisarlik), common geography; drop it if A39 wants a source. 'By Berlin Zoo' renders SMB's 'anti-aircraft bunker at Zoologischer Garten'. 'Gone' in scene 8 means gone from Berlin; part 2 says where. Sophia is shown only as a silhouette. Never say who owns the gold today (disputed: SMB, RFE/RL). Link: how to declare gold at customs (the gold was smuggled across a border); part 2 links a different page."
+ "notes": "Draft by A36, 2026-12-21 (16:07 Dhaka run, decisions 62 and 73), part 1 of backlog pitch 101, the top unused [two-part] (#93 builds today in slots 6 and 7). Ends with 'Part 2 is next on my page.' Famous name in line 1: Troy (task 202612201215). Sources opened this run by search then fetch: SMB (31 May 1873, smuggled to Greece, Sophia caption, 1941 safe and bunker, Red Army, 'Until 1994', permanent exhibition), RFE/RL ('forever', May 1945, cellars 1945 to 1993, 48 years, August 1993), CSM (15 April, half-century, 2500 BC), Art Newspaper (cross-check). Voice says 'almost fifty years' and 'the world didn't know where' (SMB: nobody outside Russia knew until 1994; RFE/RL: 48 years). 'In today's Turkey' is the site of Troy (Hisarlik), common geography; drop it if A39 wants a source. 'By Berlin Zoo' renders SMB's 'anti-aircraft bunker at Zoologischer Garten'. 'Gone' in scene 8 means gone from Berlin; part 2 says where. Sophia is shown only as a silhouette. Never say who owns the gold today (disputed: SMB, RFE/RL). Link: how to declare gold at customs (the gold was smuggled across a border); part 2 links a different page. A39 (2026-12-21): 'a hoard of gold' became 'a hoard of gold and silver' (SMB lists gold and silver vessels, diadems, jewellery and bronze; only the gold went to Moscow, so 'the gold is gone' stays)."
 }

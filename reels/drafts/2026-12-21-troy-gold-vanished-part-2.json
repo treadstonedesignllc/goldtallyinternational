@@ -6,7 +6,7 @@
  "part": 2,
  "pair": "2026-12-21-troy-gold-vanished-part-1.json",
  "music": "curious",
- "title": "Where the gold of Troy went, and why it isn't Priam's (part 2)",
+ "title": "Where the gold of Troy went, and how old it really is (part 2)",
  "lesson": "Soviet troops found the Troy gold in Berlin in May 1945 and sent it to Moscow, where the Pushkin Museum kept it in its cellars, still in its Berlin boxes, for 48 years. The museum admitted it had the treasure in August 1993, and showed it on 15 April 1996 after a half-century of secrecy. The gold dates to about 2500 BC, in the Bronze Age, long before Homer (RFE/RL, Christian Science Monitor, Berlin State Museums).",
  "surprise": "'Priam's treasure' is far older than King Priam's story: about 2500 BC, long before Homer.",
  "scenes": [
@@ -41,7 +41,7 @@
     }
    ],
    "visual_note": "3-second recap: the part 1 empty bunker with the crate outline; '?' on 'Where'.",
-   "say": "The gold of Troy vanished from Berlin in 1945. Where did it go?"
+   "say": "Troy's gold vanished in 1945. Where did it go?"
   },
   {
    "type": "story",
@@ -224,7 +224,7 @@
    ],
    "riser": true,
    "visual_note": "A timeline stretches across the screen: a 'HOMER' scroll on the right, and the diadem slides far to the left onto '2500 BC' on '2500'. The 'KING PRIAM' label from part 1 peels off on 'older'. New visual needed: timeline.",
-   "say": "The twist? This gold is far older than King Priam's story. About 2500 BC, long before Homer!"
+   "say": "The twist? This gold is far older than Homer's story of King Priam. About 2500 BC, long before Homer!"
   },
   {
    "type": "statement",
@@ -258,7 +258,7 @@
   },
   {
    "type": "end",
-   "line": "Priam's treasure isn't Priam's",
+   "line": "Older than Homer's story",
    "cta": "Follow Tally for a new gold story every day",
    "with": {
     "who": "tally",
@@ -278,7 +278,7 @@
    "say": "I'm Tally. Stay curious, and stay golden."
   }
  ],
- "caption": "The gold of Troy vanished from Berlin in 1945. So where did it go?\n\nSoviet troops found it in Berlin in May 1945 and sent it to Moscow. The Pushkin Museum kept it in its cellars, still in its Berlin boxes, for 48 years, and admitted it had the gold in 1993. It went on show in Moscow on 15 April 1996, after half a century of secrecy. The twist: the gold dates to about 2500 BC, long before Homer, so it was never King Priam's. A famous name is a guess until someone dates it.\n\nFollow for a new gold story every day.",
+ "caption": "Troy's gold vanished from Berlin in 1945. So where did it go?\n\nSoviet troops found it in Berlin in May 1945 and sent it to Moscow. The Pushkin Museum kept it in its cellars, still in its Berlin boxes, for 48 years, and admitted it had the gold in 1993. It went on show in Moscow on 15 April 1996, after half a century of secrecy. The twist: the gold dates to about 2500 BC, long before Homer: far older than Homer's story of King Priam. A famous name is a guess until someone dates it.\n\nFollow for a new gold story every day.",
  "hashtags": [
   "#gold",
   "#troy",
@@ -294,5 +294,5 @@
   "The Christian Science Monitor, Under protest from Germany, Moscow displays ancient gold treasures, 17 April 1996 (opened 2026-12-21 by A36 via search then fetch): \"unveiling one of the most famous archaeological finds in history on April 15 after a half-century of secrecy\"; \"was later determined to date to about 2500 BC during the Bronze Age and long before Homer.\" https://csmonitor.com/1996/0417/17121.html",
   "The Art Newspaper, David Keys, Archaeologists delighted as Schliemann's Trojan treasure becomes available for research, 1 December 1994 (opened 2026-12-21 by A36 via search then fetch, cross-check): \"it was siezed by the Red Army the end of World War II\"; \"It was only last year that the Russian authorities confirmed its existence.\" https://www.theartnewspaper.com/1994/12/01/archaeologists-delighted-as-schliemanns-trojan-treasure-becomes-available-for-research"
  ],
- "notes": "Draft by A36, 2026-12-21 (16:07 Dhaka run), part 2 of backlog pitch 101. Pair: 2026-12-21-troy-gold-vanished-part-1.json; A39 marks both READY together. Opens with a 3-second recap (decision 62). Facts: May 1945, Soviet troops, Moscow, cellars, still in the Berlin boxes, 48 years, August 1993 admission (RFE/RL; Art Newspaper 1994: 'only last year ... confirmed'); 15 April 1996, half-century of secrecy, about 2500 BC, Bronze Age, long before Homer (CSM). Voice says 'in 1993' only, since SMB says nobody outside Russia knew until 1994 (the admission and outside knowledge differ by months). 'This gold is far older than King Priam's story' is Tally's reading of CSM's dating; the caption's 'so it was never King Priam's' follows the pitch twist; A39 may soften it to 'far older than Priam's Troy' if preferred. Never say who owns the gold today (disputed: SMB, RFE/RL, CSM); the voice says only where it is shown. No value given. Link: gold hallmarks explained (marks that date and identify gold, the reel's lesson), different from part 1's link."
+ "notes": "Draft by A36, 2026-12-21 (16:07 Dhaka run), part 2 of backlog pitch 101. Pair: 2026-12-21-troy-gold-vanished-part-1.json; A39 marks both READY together. Opens with a 3-second recap (decision 62). Facts: May 1945, Soviet troops, Moscow, cellars, still in the Berlin boxes, 48 years, August 1993 admission (RFE/RL; Art Newspaper 1994: 'only last year ... confirmed'); 15 April 1996, half-century of secrecy, about 2500 BC, Bronze Age, long before Homer (CSM). Voice says 'in 1993' only, since SMB says nobody outside Russia knew until 1994 (the admission and outside knowledge differ by months). 'This gold is far older than King Priam's story' is Tally's reading of CSM's dating; the caption's 'so it was never King Priam's' follows the pitch twist; A39 may soften it to 'far older than Priam's Troy' if preferred. Never say who owns the gold today (disputed: SMB, RFE/RL, CSM); the voice says only where it is shown. No value given. Link: gold hallmarks explained (marks that date and identify gold, the reel's lesson), different from part 1's link. A39 (2026-12-21): recap 13 to 9 words (about 3 s); twist now 'far older than Homer's story of King Priam' and the caption's 'so it was never King Priam's' and the end line 'Priam's treasure isn't Priam's' dropped: CSM gives only 'about 2500 BC ... long before Homer', and no opened page says it was not Priam's."
 }

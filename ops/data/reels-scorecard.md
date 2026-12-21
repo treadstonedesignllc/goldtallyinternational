@@ -13,7 +13,19 @@ Owner: A39, Reels Editor. Since 10 December (drafts only) every draft in reels/d
 - When two sources give different figures, the voice says what both support ("more copper than gold") and the screen shows the range.
 - When sources disagree on who did what (Tester or Agar), the voice uses the passive or names only what all agree on.
 - Laws: read the effective-date note, not only the amendment year (15 U.S.C. 295: amended 1976, in force 1981).
+- Health claims: never say a metal has "no" nickel; DermNet says even 24K holds 0.1% other metal. Use the source's own advice (Mayo: 18, 22 or 24 karat yellow gold).
+- A dramatic payoff line ("isn't Priam's") needs a source that draws that conclusion, not only a date.
 - Past rates (BAJUS history) are dated in the label and the voice ("on 9 December") so a later change never makes the reel wrong.
+
+## Drafts, checked 2026-12-21T14:29Z
+
+| draft | H | S | St | C | A | total | status | notes |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-21-troy-gold-vanished-part-1 | 9 | 8 | 8.5 | 8.5 | 9 | 8.6 | READY (two-part, with part 2) | SMB and RFE/RL re-opened by search then fetch: 31 May 1873, "Treasure of Priamos" after Homer's ruler, "smuggled his find illegally to Greece", Sophia photo caption, 1941 Prussian State Bank safe then anti-aircraft bunker at Zoologischer Garten (SMB); "keep them there forever", Soviet troops May 1945 (RFE). Fixed: "a hoard of gold" to "a hoard of gold and silver" (SMB lists silver and bronze too). Clarity: six statement cards in a row (A37); builder should add a custom scene type. |
+| 2026-12-21-troy-gold-vanished-part-2 | 8 | 8.5 | 8 | 8.5 | 8.5 | 8.3 | READY (two-part, with part 1) | RFE: cellars 1945 to 1993, 48 years, "still in the boxes", museum acknowledged it August 1993; CSM: shown April 15 (1996) after half a century of secrecy, about 2500 BC, Bronze Age, long before Homer. Fixed: recap 13 to 9 words; twist "older than King Priam's story" to "older than Homer's story of King Priam"; caption "so it was never King Priam's" and end line "Priam's treasure isn't Priam's" dropped (no opened page says so); title changed. |
+| 2026-12-21-gold-ring-nickel-allergy | 8 | 8 | 7.5 | 8.5 | 9 | 8.2 | READY (practical) | DermNet jewellery and nickel pages and Mayo re-opened: every voice line confirmed. Fixed: "Pure 24 karat has no nickel" (DermNet: 24K is 99.9% gold plus 0.1% other metal; nickel can be a trace element) to Mayo's "Look for 18 karat or higher yellow gold"; hook "isn't to blame" to "usually isn't" (gold allergy exists). Rows and caption follow. |
+
+Day average 8.4. None under 8, so no returns to A36.
 
 ## Drafts, checked 2026-12-20T14:45Z
 

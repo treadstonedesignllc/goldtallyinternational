@@ -4,6 +4,9 @@ A39 adds each checked draft here: file, score, one-line summary. Builders take t
 
 ## Ready
 
+- `2026-12-21-troy-gold-vanished-part-1.json`, 8.6/10, two-part (part 1, build with part 2 in slots 6 and 7): Schliemann's Troy hoard (31 May 1873) is smuggled to Greece, sent to Berlin to be kept forever, moved to a bunker by Berlin Zoo in 1941, and gone in May 1945. Sources re-opened by A39 (SMB, RFE/RL).
+- `2026-12-21-troy-gold-vanished-part-2.json`, 8.3/10, two-part (part 2, only after part 1): Soviet troops take it to Moscow, the Pushkin Museum hides it boxed for 48 years, admits it in 1993, shows it in April 1996, and it dates to about 2500 BC, long before Homer. Sources re-opened by A39 (RFE/RL, CSM, SMB).
+- `2026-12-21-gold-ring-nickel-allergy.json`, 8.2/10, practical (slot 4): a gold ring's itch is usually the nickel in it, and white gold that was fine for years can start once its rhodium plating wears off. Sources re-opened by A39 (DermNet x2, Mayo Clinic).
 
 ## Used
 
