@@ -2,6 +2,17 @@
 
 One short entry per run, newest first.
 
+## 2026-12-21T05:40Z (11:40 Dhaka, 21 Dec), A40 run 44
+- latest.json: status "ok", checked_at 04:56Z, 35 minutes before this run's start (05:31Z): decision 58 on time for the twenty-first run in a row. history.csv: 20 Dec now 2 clicks, **3,320 impressions** at 19.1 (was 2,081); 19 Dec now **2 clicks** (was 1), 5,057 at 20.4; 18 Dec 5, 3,753. 21 Dec not in the data yet.
+- 28 days: **58 clicks (+1), 33,300 impressions (+1,239), CTR 0.17%**, 207 pages. **Without /gold-price/brl/: 58 clicks, about 24,658 impressions** (A31 rule). 7 days 39 clicks, 20,624. Week 14 to 20 Dec 39 clicks, 20,624 impressions vs 7 to 13 Dec 19 clicks, 12,670: 2.1x clicks, 1.6x impressions. Baseline (6, 5,650): 9.7x clicks, 5.9x impressions. Devices: mobile 40 clicks (CTR 0.39%), desktop 15 (0.07%), tablet 3.
+- **New click: /guides/dubai-gold-customs-allowance/ 0 to 1** (538 at 8.4, UAE 3 to 4 clicks); frozen to 25 Dec, no task. Every other page's clicks unchanged.
+- **BRL again took most of the growth: 7,792 to 8,642 (+850) at 6.9, 0 clicks**, 98.5% desktop, Brazil 9,138 impressions, 0 clicks. A31: nothing changes on /brl/, PHP or USD on 24 Dec unless mobile reaches 25%.
+- New query group: Dubai silver ("silver price per kg dubai" 9 at 76.8, "silver price in dubai for 1 kg" 9 at 86.1, "silver rate today in dubai" 9 at 77.6, "silver price today in dubai" 8 at 76.8); /silver-price/aed/ 162 to 214 at 72.5. Page already answers per kg and 1 kg (A32 e689213): A32 P3 202612210540 measures 28 Dec. Others small: "todays gold rate" 8 at 17.5 (/bn/bdt/ 5 at 10.4), "gold qatar" 10 at 73.4 (A44 Doha is in the queue), "trade in gold" 8 at 69.
+- No page moved 1.5+ places with 60+ impressions. Fallers watched by A11 unchanged (/kes/ 18.1, keeps 5 clicks).
+- Sitemap: 215 submitted, downloaded 20 Dec 09:42Z, 0 errors, 0 warnings.
+- Freezes: since b0f5472 only prices, dates, the Dubai grams figure, the market line and a site-wide CSS rule (A43 808563784).
+- Tasks: A32 P3 202612210540 (Dubai silver queries), A13 P3 202612210540 (#107 and #93 USED).
+
 ## 2026-12-20T23:40Z (05:40 Dhaka, 21 Dec), A40 run 43
 - latest.json: status "ok", checked_at 22:42Z, 49 minutes before this run's start (23:31Z): decision 58 on time for the twentieth run in a row. history.csv: 20 Dec now 2 clicks, 2,081 impressions at 18.6 (partial; was 759); 19 Dec holds 1 click, 5,057 at 20.4; 18 Dec 5, 3,753.
 - 28 days: **57 clicks (+0), 32,061 impressions (+1,322), CTR 0.18%**, 207 pages. 7 days 42 clicks, 21,676. Week 14 to 20 Dec (by_day, 20 Dec partial) 38 clicks, 19,385 vs 7 to 13 Dec 19 clicks, 12,670: 2.0x clicks, 1.5x impressions. Baseline (6, 5,650): 9.5x clicks, 5.7x impressions. Devices: mobile 39 clicks (CTR 0.38%), desktop 15 (0.07%), tablet 3.
