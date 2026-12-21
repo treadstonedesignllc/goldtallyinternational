@@ -129,7 +129,7 @@ def tiktok_post(ch, m, title, tt):
 # Owner-approved test (CEO decision 64, 17 Dec): Instagram gets only slots 4, 6 and 7 (practical, two-part story part 1 and part 2)
 # from 17 to 21 Dec; YouTube, TikTok and Pinterest keep all 7. After IG_TEST_END every slot goes to Instagram again.
 # CEO decision 77 (21 Dec): kept to 4 Jan. Instagram views per test reel median 140 (reels 63 to 78) vs 7 for reels 40 to 53 (all 7 slots, 15 and 16 Dec).
-IG_SLOTS = {4, 6, 7, 8}
+IG_SLOTS = {4, 6, 7, 8, 9}
 IG_TEST_END = "2027-01-04"
 
 
@@ -146,7 +146,7 @@ def weak_pin_link(nn):
 
 # CEO decision 79 (21 Dec): TikTok shows 0 views on 35 public videos, so until it shows views
 # only slots 4 (practical) and 8 (viral) go to TikTok; posting 8 a day into silence looks automated.
-TT_SLOTS = {4, 8}
+TT_SLOTS = {4, 8, 9}
 
 
 def schedule(nn, when, ch, ledger, only=None, slot=None):
@@ -243,6 +243,8 @@ def main():
         when = base + timedelta(hours=GAP_HOURS * (slot - 1))
         if slot == 8:   # Viral Lab reel (CEO decision 71): 19:30 Dhaka on its delivery day, all platforms
             when = base.replace(hour=19, minute=30)
+        if slot == 9:   # Story Studio reel (CEO decision 82): 22:30 Dhaka on its delivery day, all platforms
+            when = base.replace(hour=22, minute=30)
         if when < now + timedelta(minutes=5):
             when = now + timedelta(minutes=10)   # a late reel still goes out, just a little later
         schedule(nn, when, ch, ledger, slot=slot)

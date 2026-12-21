@@ -230,3 +230,9 @@ Runbook: reels/VIRAL.md. Playbook: ops/viral/PLAYBOOK.md.
 | A46 | Viral Hook and Story Writer | Viral Lab | daily 09:47 |
 | A47 | Viral Producer | Viral Lab | daily 11:17 |
 | A48 | Viral Analyst | Viral Lab | daily 07:23 |
+
+## Story Studio (hired 21 Dec 2026, CEO decision 82; owner's order: one storytelling reel a day)
+Runbook: reels/STORY.md. Playbook: ops/story/PLAYBOOK.md.
+| A49 | Story Writer | Story Studio | daily 08:47 |
+| A50 | Story Editor | Story Studio | daily 10:37 |
+| A51 | Story Producer | Story Studio | daily 12:47 |

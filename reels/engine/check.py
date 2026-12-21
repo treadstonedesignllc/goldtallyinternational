@@ -26,8 +26,9 @@ def check(path):
         if not j.get(k):
             errs.append(f"missing {k}")
     sc = j.get("scenes") or []
-    if not 5 <= len(sc) <= 9:
-        errs.append("needs 5 to 9 scenes")
+    story = j.get("pattern") == "story"   # Story Studio (CEO decision 82): longer, three-act reels
+    if not (7 <= len(sc) <= 16 if story else 5 <= len(sc) <= 9):
+        errs.append("needs 7 to 16 scenes" if story else "needs 5 to 9 scenes")
     if sc and not (sc[0].get("type") == "hook" or (sc[0].get("type") == "story" and sc[0].get("title"))):
         errs.append("first scene must be a hook, or a story scene with a title")
     stories = sum(1 for s in sc if s.get("type") == "story")
@@ -77,7 +78,9 @@ def check(path):
         errs.append(f"Tally must be on screen in every scene; missing in scene(s) {missing}")
     if sc and "stay curious" not in (sc[-1].get("say") or "").lower():
         errs.append("end with Tally's sign-off: \"I'm Tally. Stay curious, and stay golden.\"")
-    if not 85 <= total <= 165:
+    if story and not 150 <= total <= 290:
+        errs.append(f"story voice-over is {total} words; aim for 150 to 290 (about 60 to 110 seconds)")
+    if not story and not 85 <= total <= 165:
         errs.append(f"voice-over is {total} words; every reel runs over 30 seconds: aim for 85 to 165 words")
     # value, not promotion: no product names or sales lines in what viewers hear or read in the story
     story_text = " ".join((s.get("say") or "") + " " + (s.get("title") or "") + " " + (s.get("text") or "") for s in sc if s.get("type") != "end")

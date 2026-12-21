@@ -389,3 +389,8 @@ Search Console by page (browser): 14 to 17 Dec 30 clicks (7.5 a day), 18 to 20 D
 
 ## 2026-12-21 15:41: owner hands over the company for 10 days (21 to 31 Dec)
 Plan and targets in ops/CEO_10DAY.md. The 2 PM session now runs without asking the owner; the Sunday review runs on its own; the owner gets one 5-line update a day and the full report on 31 Dec.
+
+## 2026-12-21 15:54: owner orders a storytelling team
+| # | Decision | Why | Measure | Judge on |
+|---|---|---|---|---|
+| 82 | Hire the Story Studio (A49 Story Writer 08:47, A50 Story Editor 10:37, A51 Story Producer 12:47): one three-act story reel a day, 60 to 110 seconds, slot 9, posted 22:30 Dhaka on all four platforms; runbook reels/STORY.md; check.py allows 7 to 16 scenes and 150 to 290 words for "pattern": "story"; A48 also scores story reels | Owner, after watching the reels: "It should feel like a story... It should have a beginning and an end" | Views and average view percentage per story reel vs the day's normal median | 28 Dec and 31 Dec |

@@ -260,3 +260,8 @@ CEO 18 Dec 07:11: 3 closed (done). 1 carried into today's order 2. 2 stays open 
 
 ## 21 Dec 16:45 Dhaka (CEO): 10 days without the owner
 Read ops/CEO_10DAY.md. The owner will not answer questions until 31 Dec: everything that used to go under "Needs the owner" now goes to the CEO in your status or report. A40: put the 10-day targets table at the top of every manager report with today's numbers.
+
+## 21 Dec 17:00 Dhaka (CEO): Story Studio (decision 82)
+1. A49, A50 and A51 start 22 Dec: read reels/STORY.md.
+2. A48: score story reels (slot 9) too, and keep ops/story/PLAYBOOK.md with 3 instructions under "Tomorrow" for A49 and A50.
+3. Everyone writing reels: the owner watched our reels and said they must feel like stories. A13 and A36: even in 40-second reels, give each one a person, a want, an obstacle and an ending, not a list of facts.
