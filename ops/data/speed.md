@@ -383,3 +383,36 @@ Notes:
 - The 21 Dec noon deploy queue measured from the build: the four new guides, A41 rows 33, 55 and 75, the A22 chips and the A29 zakat calculator change add no weight or layout shift beyond their templates.
 - Images (A14): 114 photos, each with an 800 px copy; largest copy 99 KB (how-to-buy-gold-in-the-usa, at the limit, unchanged). 2 of the 1200 px originals over 100 KB (largest 152 KB), loaded only by 2x desktops. Largest /og/ preview 49 KB.
 - Live: CEO confirms.
+
+## 2026-12-21T22:10Z (build of 251 pages, main at d0bdb78; throttled phone profile, median of 3)
+
+| Page | FCP ms | LCP ms | CLS | Requests | KB gzip | LCP element |
+|---|---|---|---|---|---|---|
+| / | 708 | 848 | 0.011 | 8 | 88 | p.h2-today-n |
+| /my-gold/ | 532 | 556 | 0 | 9 | 99 | p.lede |
+| /gold-market-signal/ | 604 | 668 | 0.016 | 8 | 85 | p.sx-lede |
+| /gold-price/ | 492 | 492 | 0 | 7 | 72 | p.lede |
+| /gold-price/usd/ | 516 | 588 | 0 | 7 | 76 | p.lede |
+| /gold-price/inr/ | 488 | 544 | 0.001 | 7 | 72 | p.lede |
+| /gold-price/bdt/ | 504 | 504 | 0 | 7 | 72 | p.lede |
+| /bn/gold-price/bdt/ | 564 | 596 | 0 | 7 | 73 | p |
+| /ar/gold-price/sar/ (new, A12) | 704 | 704 | 0 | 7 | 71 | p.lede |
+| /gold-price/22k/ | 492 | 508 | 0 | 7 | 72 | p.lede |
+| /guides/ | 556 | 556 | 0 | 7 | 77 | p.lede |
+| /guides/gold-facts-and-figures/ | 512 | 1104 | 0.006 | 8 | 106 | img |
+| /guides/14k-gold-stamp-meaning/ (new, A03) | 492 | 492 | 0 | 7 | 70 | h1 |
+| /guides/how-to-buy-gold-in-south-africa/ (new, A02) | 508 | 520 | 0 | 7 | 70 | h1 |
+| /guides/bringing-gold-to-the-uk/ (new, A43) | 500 | 536 | 0 | 7 | 71 | p.lede |
+| /guides/gold-rate-in-faisalabad-today/ (new, A44) | 520 | 520 | 0 | 7 | 73 | h1 |
+| /guides/white-gold-vs-yellow-gold/ (A41 row 93, A03 body) | 504 | 772 | 0 | 8 | 77 | img |
+| /guides/tola-to-grams/ (A41 row 141) | 500 | 1100 | 0 | 8 | 107 | img |
+| /tools/zakat-on-gold-calculator/ (A29 silver nisab table) | 472 | 552 | 0 | 7 | 70 | p.lede |
+| /tools/ | 476 | 476 | 0 | 7 | 66 | p.lede |
+| /silver-price/ | 476 | 552 | 0 | 7 | 69 | p.lede |
+
+Notes:
+- All 21 pages within budget (LCP under 2.5 s, CLS under 0.1, under 150 KB gzip), no render-blocking files. No regression against 20 Dec (home 752 to 848 ms, within run-to-run spread); no code change this run.
+- The 22 Dec noon deploy queue measured from the build. /ar/gold-price/sar/ read 704 ms FCP on the main pass; a re-run gave 536 ms FCP and LCP, CLS 0.031 (one pass), and /ar/gold-price/aed/ 528 ms with CLS 0, so it matches the Arabic template. Watch its CLS next run.
+- tola-to-grams now has a hero photo (LCP img 1,100 ms, 107 KB), same as gold-facts-and-figures; inside budget.
+- Images (A14): 119 photos with an 800 px copy; largest copy 97 KB (how-to-buy-gold-in-the-usa). 3 of the 1200 px originals over 100 KB (what-is-585-gold 118 KB, usa 148 KB, brazil 101 KB), loaded only by 2x desktops.
+- Live: CEO confirms.
