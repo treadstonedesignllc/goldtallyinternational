@@ -62,18 +62,26 @@ def _human_date(iso):
 
 def _answer_first(body):
     """Snippets and answer engines quote the first paragraph, so a leading example-price notice (EX) moves
-    below the first answer paragraph (the first plain <p> before the first <h2>). If there is none, it stays."""
-    b = body.lstrip()
-    if not b.startswith(EX):
+    below the first answer paragraph (the first plain <p> after it and before the first <h2>). This also covers
+    bodies that open with a live price card or the city partner prompt before EX. If there is no answer
+    paragraph, it stays."""
+    i = body.find(EX)
+    if i < 0:
         return body
-    rest = b[len(EX):]
+    h2 = body.find("<h2")
+    if 0 <= h2 < i:
+        return body
+    lead, rest = body[:i], body[i + len(EX):]
+    import re as _re
+    plain_p = r'<p(?=[\s>])(?![^>]*class=)[^>]*>.*?</p>'
+    if _re.search(plain_p, lead, _re.S):
+        return body  # a text paragraph already comes before EX
     h2 = rest.find("<h2")
     head = rest if h2 < 0 else rest[:h2]
-    import re as _re
-    m = _re.search(r'<p(?=[\s>])(?![^>]*class="callout")[^>]*>.*?</p>' , head, _re.S)
+    m = _re.search(plain_p, head, _re.S)
     if not m:
         return body
-    return rest[:m.end()] + "\n" + EX + rest[m.end():]
+    return lead + rest[:m.end()] + "\n" + EX + rest[m.end():]
 
 
 def _img(slug):
