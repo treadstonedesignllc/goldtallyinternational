@@ -107,18 +107,19 @@ def _d():
 
 
 # ---------- USD ----------
-add("usd", "USD", "the USA", "Silver Price Today in the USA: Per Ounce, Gram, Kilo",
+add("usd", "USD", "the USA", "Silver Price Today in the USA: Ounce, Gram, Sterling 925",
     "Silver price today in the USA (per ounce, gram and kilo, USD)",
     "Silver price today in US dollars per troy ounce, gram and kilo, for 999, 925 sterling and 900 coin silver, with the date and source of every figure.",
     lambda: (f"<strong>Silver price today in the USA: at the last reported price ({_d()}), spot silver was {fmt(SREF['oz'], 'USD')} per troy ounce, "
              f"{fmt(per_g('USD'), 'USD')} per gram and {fmt(per_g('USD') * 1000, 'USD', 0)} per kilo of pure silver.</strong> "
              f"Sterling silver (925) holds {fmt(per_g('USD', .925), 'USD')} of silver per gram and 90% US coin silver {fmt(per_g('USD', .9), 'USD')}. "
              "The board below updates live with the time of each price. These are spot figures, before dealer premiums and any state sales tax."),
-    [f"Silver is priced in US dollars per troy ounce (31.1035 g) worldwide, so the US price is the reference every other currency on this site is converted from. Coins and bars sell above spot because dealers add a premium; dealers buy back below the selling price.",
+    [f"Silver is priced in US dollars per troy ounce (31.1035 g) worldwide, so the US price is the reference every other currency on this site is converted from. Coins and bars sell above spot because dealers add a premium; dealers buy back below the selling price. For how silver and gold differ as holdings, see <a href='/guides/how-to-buy-silver-vs-gold/'>silver vs gold</a>.",
      f"<strong>Federal tax.</strong> IRS Publication 550 lists metal such as gold, silver and platinum bullion as collectibles, and according to {A('https://www.irs.gov/taxtopics/tc409', 'IRS Topic 409')} net capital gains from selling collectibles held more than one year are taxed at a maximum rate of 28%. State sales tax on bullion differs by state: see <a href='/gold-price/usd/#us-sales-tax'>state sales tax on bullion</a> on our US gold page."],
     [("1 oz silver coin or round, 999", 31.1035, .999), ("10 oz silver bar, 999", 311.035, .999), ("100 oz silver bar, 999", 3110.35, .999), ("1 kilo silver bar, 999", 1000, .999), ("Sterling teaspoon, 25 g", 25, .925)],
     lambda: [("What is the price of silver per ounce today?", f"At the last reported price ({_d()}), spot silver was {fmt(SREF['oz'], 'USD')} per troy ounce of pure silver. The board on this page shows the live figure with its time. Coins and bars sell above spot."),
-             ("What is silver worth per gram?", f"{fmt(per_g('USD'), 'USD')} per gram of pure silver at the last reported price ({_d()}), {fmt(per_g('USD', .925), 'USD')} for sterling (925) and {fmt(per_g('USD', .9), 'USD')} for 90% coin silver.")])
+             ("What is silver worth per gram?", f"{fmt(per_g('USD'), 'USD')} per gram of pure silver at the last reported price ({_d()}), {fmt(per_g('USD', .925), 'USD')} for sterling (925) and {fmt(per_g('USD', .9), 'USD')} for 90% coin silver."),
+             ("What is the spot price of sterling silver?", f"There is no separate spot market for sterling. Sterling silver is 92.5% silver, so its metal value is the spot price times 0.925: {fmt(SREF['oz'] * .925, 'USD')} per troy ounce and {fmt(per_g('USD', .925), 'USD')} per gram at the last reported price ({_d()}). A troy ounce is 31.1035 g, heavier than the 28.35 g ounce on a kitchen scale (see <a href='/guides/troy-ounce-vs-ounce/'>troy ounce vs ounce</a>). Buyers of used sterling pay below this metal value.")])
 
 # ---------- INR ----------
 add("inr", "INR", "India", "Silver Rate Today in India: Per Gram, 10 g and Kg",
@@ -223,6 +224,11 @@ add("sgd", "SGD", "Singapore", "Silver Price Today in Singapore: Per Ounce and K
     [("1 oz silver coin, 999", 31.1035, .999), ("1 kilo silver bar, 999", 1000, .999), ("925 silver bracelet, 25 g", 25, .925)],
     lambda: [("What is the silver price per ounce in Singapore today?", f"{fmt(SREF['oz'] * FX['rates']['SGD'], 'SGD')} per troy ounce of pure silver at the last reported price ({_d()}). The board shows the live figure."),
              ("Is silver GST exempt in Singapore?", "Investment-grade silver is: bars, ingots, wafers and approved coins of the required purity (Singapore Customs gives 99.9% bars as an example). Silver jewellery and collectible coins carry GST.")])
+
+# Dated description for the US page (A41, 21 Dec, queue row 137): built each day from the reference price.
+PAGES_[[x["slug"] for x in PAGES_].index("usd")]["ddesc"] = lambda: (
+    f"{SREF['updated'].strftime('%d %b').lstrip('0')}: spot silver {fmt(SREF['oz'], 'USD')} an ounce, {fmt(per_g('USD'), 'USD')} a gram, "
+    f"sterling 925 {fmt(per_g('USD', .925), 'USD')} a gram. Live US silver price in dollars, with coin and bar values and IRS tax.")
 
 # Dated description for the UK page (A41, 19 Dec, queue row 135): built each day from the reference price.
 PAGES_[[x["slug"] for x in PAGES_].index("gbp")]["ddesc"] = lambda: (

@@ -160,7 +160,7 @@ Each line repeats the first statement of the live silver page: the value of pure
 
 ## Live silver prices
 - [Silver Price Today: Silver Rate Per Ounce, Gram and Kilo](https://www.goldtallyinternational.com/silver-price/): 21 Dec: spot silver $43.23 an ounce, $1.39 a gram, $1,390 a kilo. Silver rate today in 36 currencies, 999 and 925 per gram, with source and time.
-- [Silver Price Today in the USA: Per Ounce, Gram, Kilo](https://www.goldtallyinternational.com/silver-price/usd/): Silver price today in US dollars per troy ounce, gram and kilo, for 999, 925 sterling and 900 coin silver, with the date and source of every figure.
+- [Silver Price Today in the USA: Ounce, Gram, Sterling 925](https://www.goldtallyinternational.com/silver-price/usd/): 21 Dec: spot silver $43.23 an ounce, $1.39 a gram, sterling 925 $1.29 a gram. Live US silver price in dollars, with coin and bar values and IRS tax.
 - [Silver Rate Today in India: Per Gram, 10 g and Kg](https://www.goldtallyinternational.com/silver-price/inr/): Silver rate today in rupees per gram, 10 grams and kilo, for 999 and 925 silver, with import duty explained and the date and source of every figure.
 - [Silver Rate Today in Pakistan: Per Tola and 10 Gram](https://www.goldtallyinternational.com/silver-price/pkr/): Silver rate today in Pakistani rupees per tola, 10 grams and kilo, with the sarafa rate explained and the date and source of every figure.
 - [Silver Price Today in the Philippines: Per Gram, PHP](https://www.goldtallyinternational.com/silver-price/php/): Silver price today in Philippine pesos per gram, ounce and kilo, for 999 and 925 silver, with the date and source of every figure.
