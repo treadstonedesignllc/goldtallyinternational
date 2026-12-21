@@ -475,14 +475,54 @@ guide("gold-hallmarks-explained", "Gold Stamp Numbers: What 375, 585, 750, 916 a
       updated="2026-12-19")
 
 # 4 ---------------------------------------------------------------
-tola_rows = [[f"{t} tola", f"{t*TOLA:,.4f} g", money(t * TOLA * g(24)), money(t * TOLA * g(22))] for t in (1, 2, 5, 10, 20)]
+def _tola_dated():
+    """Dated value of 1 tola, 22K tola and a 10 tola bar (A41, queue row 141, task 202612211735) from the reference spot
+    price and the dated exchange-rate snapshot; plain fallback without them. Only currencies with a dated rate are shown."""
+    from registry import REF, REF_FX, ref_has, money_ref, ref_karat_g
+    if not REF:
+        return ('<p>For today\'s price per tola, see the live <a href="/gold-price/pkr/">gold rate in Pakistan</a> (per tola and per 10 grams) '
+                'or multiply any price per gram by 11.6638.</p>')
+    when = REF["updated"].strftime("%d %B %Y").lstrip("0")
+    t24, t22 = ref_karat_g(24) * TOLA, ref_karat_g(22) * TOLA
+    rows = [[c, money_ref(t24, c, 0), money_ref(t22, c, 0), money_ref(10 * t24, c, 0)]
+            for c in ("USD", "PKR", "INR", "NPR", "BDT", "AED") if ref_has(c)]
+    fx = f" and exchange rates of {REF_FX['updated'].strftime('%d %B %Y').lstrip('0')}" if REF_FX and len(rows) > 1 else ""
+    return (f'<p>At the last reported spot price of {money_ref(REF["oz"], "USD", 0)} an ounce ({when}), the gold in 1 tola of 24K was worth '
+            f'{money_ref(t24, "USD", 0)} and in 1 tola of 22K {money_ref(t22, "USD", 0)}. These are melt values at that spot price' + fx +
+            ', before making charges, premiums or tax. Pakistan and Nepal board rates include local premiums and duties, so they can differ.</p>'
+            + tbl(["Currency", "1 tola 24K", "1 tola 22K", "10 tola bar 24K"], rows, "Gold value per tola at the dated spot price"))
+
+
+def _tola_desc():
+    from registry import REF, money_ref, ref_karat_g
+    base = "1 tola = 11.6638 grams. Convert tola to grams and back, with masha and ratti, and work out the gold price per tola from the price per gram."
+    if not REF:
+        return base
+    when = REF["updated"].strftime("%d %B").lstrip("0")
+    return (f"1 tola = 11.6638 grams. At the {when} spot price, 1 tola of 24K gold was worth {money_ref(ref_karat_g(24) * TOLA, 'USD', 0)}. "
+            "Tola to grams tables, 10 tola bar, masha and ratti.")
+
+
+def _tola_faq():
+    from registry import REF, money_ref, ref_karat_g
+    base = ("Multiply the price per gram by 11.6638. In Pakistan and Nepal, gold rates are quoted per tola every day; "
+            "the gold rate in Pakistan page shows the current rate per tola and per 10 grams.")
+    if not REF:
+        return base
+    when = REF["updated"].strftime("%d %B %Y").lstrip("0")
+    return (f"At the spot price of {when}, the gold in 1 tola of 24K was worth about {money_ref(ref_karat_g(24) * TOLA, 'USD', 0)} and in 1 tola of 22K "
+            f"about {money_ref(ref_karat_g(22) * TOLA, 'USD', 0)}, before making charges, premiums or tax. " + base)
+
+
+tola_rows = [[f"{t} tola", f"{t*TOLA:,.4f} g", money(t * TOLA * g(24)), money(t * TOLA * g(22))] for t in (1, 2, 5, 10, 20, 100)]
 gram_rows = [[f"{x:,} g", f"{x/TOLA:.4f} tola"] for x in (1, 5, 8, 10, 50, 100, 1000)]
 oz_rows = [[n, f"{gr:,.4f} g", f"{gr/TOLA:,.4f} tola", f"{gr/31.1034768:,.4f} ozt"] for n, gr in
            (("1 tola", TOLA), ("10 tola bar", 10 * TOLA), ("1 troy ounce", 31.1034768), ("100 g bar", 100.0), ("1 kg bar", 1000.0))]
-guide("tola-to-grams", "Tola to grams: 1 tola = 11.6638 grams", "Tola to grams",
-      "Convert tola to grams and back, see where the tola is still used, and work out gold prices per tola from the price per gram.",
+guide("tola-to-grams", "Tola to Grams: 1 Tola = 11.6638 g, Gold Price per Tola", "Tola to grams",
+      _tola_desc(),
       "tola", 5, f'''
-<p><strong>One tola equals 11.6638 grams.</strong> To convert tola to grams, multiply by 11.6638. To convert grams to tola, divide by 11.6638.</p>
+<p><strong>One tola equals 11.6638 grams.</strong> To convert tola to grams, multiply by 11.6638. To convert grams to tola, divide by 11.6638. A 10 tola bar weighs 116.638 grams.</p>
+{_tola_dated()}
 <h2>Why a tola is 11.6638 grams</h2>
 <p>The tola is defined as 180 grains. The Assam Adoption of Standard Weights Act 1955, for example, sets "the standard tola, being a weight of 180 standard grains" and the seer as 80 tolas, carrying over the British India standard. A grain is exactly 64.79891 milligrams under the international definition published by NIST, so 180 grains is 11.6638038 grams. A troy ounce is 480 grains, so one tola is exactly three eighths of a troy ounce (0.375 ozt).</p>
 <h2>Where the tola is used</h2>
@@ -513,7 +553,8 @@ guide("tola-to-grams", "Tola to grams: 1 tola = 11.6638 grams", "Tola to grams",
 <p>In Bangladesh the same weight is called a vori or bhori. The Bangladesh Jewellers Association (BAJUS) prices gold per vori of 11.664 grams, the tola figure rounded to three decimals. Many zakat bodies and shops round further to 11.66 grams. On one tola the difference between 11.6638 and 11.66 grams is under 4 milligrams, but on a 100 tola holding it adds up to 0.38 grams, so use 11.6638 when the exact figure matters. The <a href="/gold-price/bdt/">gold price in Bangladesh</a> page shows the current BAJUS rate per vori, and <a href="/guides/vori-to-gram/">1 vori gold in gram</a> converts vori, ana and rati to grams.</p>
 <h2>The tola in zakat</h2>
 <p>Some zakat bodies state the gold nisab as 7.5 tola, which is 87.48 grams; many others use 85 grams. Both come from the classical 20 mithqal, rounded differently. If your jewellery is weighed in tola, multiply by 11.6638 to get grams before you compare it with the nisab. Our guide to <a href="/guides/zakat-on-gold-explained/">zakat on gold</a> explains the nisab, the 2.5% rate and how jewellery is treated, and notes where schools of thought differ.</p>''',
-      faqs=[("How many grams is 1 tola of gold?", "One tola is 11.6638 grams. Gold rates in Pakistan, Nepal and Bangladesh round it to 11.664 grams."), ("How many tola is 10 grams?", "10 grams is 0.8574 tola."),
+      faqs=[("How many grams is 1 tola of gold?", "One tola is 11.6638 grams. Gold rates in Pakistan, Nepal and Bangladesh round it to 11.664 grams."), ("How much is 1 tola of gold worth?", _tola_faq()),
+            ("How many tola is 10 grams?", "10 grams is 0.8574 tola."),
             ("Is 1 tola equal to 10 grams?", "No. One tola is 11.6638 grams. Indian shops quote gold per 10 grams, which is 0.8574 tola, so the two rates are not the same."),
             ("How many tola are in 1 kg of gold?", "One kilogram is 85.7353 tola, and a 10 tola bar weighs 116.638 grams."),
             ("Why is a tola 11.6638 grams?", "A tola is defined as 180 grains, and one grain is exactly 64.79891 milligrams. 180 times 64.79891 mg is 11.6638 grams.")],
@@ -524,7 +565,7 @@ guide("tola-to-grams", "Tola to grams: 1 tola = 11.6638 grams", "Tola to grams",
                ("National Zakat Foundation: converting bhoris, tolas and voris into grams", "https://nzf.org.uk/knowledge/how-do-you-convert-your-gold-from-bhoris-tolas-and-voris-into-grams/"),
                ("Business Recorder, 8 December 2025: gold price gains Rs1,600 per tola in Pakistan (APGJSA rates per tola and per 10 grams)", "https://www.brecorder.com/news/40396314/gold-price-gains-rs1600-per-tola-in-pakistan"),
                ("The Kathmandu Post, 19 November 2026: gold price slides by Rs78,400 a tola in 10 months (1 tola = 11.664 g)", "https://kathmandupost.com/money/2026/11/19/gold-cheaper-by-rs78-400-a-tola-in-10-months")],
-      updated="2026-12-18")
+      updated="2026-12-21")
 
 # 5 ---------------------------------------------------------------
 jw = 20; jr = g(22); jg = jw * jr; jm = jg * 0.12; js = jg + jm; jt = js * 0.05
