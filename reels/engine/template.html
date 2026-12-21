@@ -4714,7 +4714,7 @@ function buildBallon(el, sc) {
     o.ball = blBall(cl, n + "b", "gold", 130);
     o.tMaker = lakePill(s, 680, 70, 380, "#FFFFFF", "#1B120C", sc.maker_label || "Mellerio, Paris", 40);
     o.tYear = lakePill(s, 680, 160, 300, "#1F3A68", "#FFE7A0", sc.year_label || "Since 1956", 40);
-    o.cnt = scopePill(s, 220, 630, 380, "#F0C75A", "#1B120C", "0 hours", 44); o.cntT = o.cnt.querySelector("text");
+    o.cnt = scopePill(s, 270, 630, 460, "#F0C75A", "#1B120C", "0 hours", 40); o.cntT = o.cnt.querySelector("text");
     return o;
   }
   if (o.mode === "halves") {
@@ -4786,7 +4786,7 @@ function drawBallon(o, sc, lt) {
     o.glow.setAttribute("opacity", (.45 + .12 * Math.sin(lt * 3) + .4 * pulse(p0) + .4 * pulse(y0)).toFixed(2));
     popIn(o.tMaker, eb(prog(lt, p0 - .05, .45)), 680, 70);
     popIn(o.tYear, eb(prog(lt, y0 - .05, .45)), 680, 160);
-    const hq = prog(lt, h0 - .1, .9); popIn(o.cnt, eb(prog(lt, h0 - .15, .4)), 220, 630);
+    const hq = prog(lt, h0 - .1, .9); popIn(o.cnt, eb(prog(lt, h0 - .15, .4)), 270, 630);
     const v = Math.min(95, Math.round(100 * eo(hq))); o.cntT.textContent = hq >= 1 ? (sc.hours_label || "Almost 100 hours") : v + " hours";
     alloySpark(o, lt, y0, 680, 400, 160);
     return;
