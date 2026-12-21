@@ -4786,8 +4786,8 @@ function drawBallon(o, sc, lt) {
     o.glow.setAttribute("opacity", (.45 + .12 * Math.sin(lt * 3) + .4 * pulse(p0) + .4 * pulse(y0)).toFixed(2));
     popIn(o.tMaker, eb(prog(lt, p0 - .05, .45)), 680, 70);
     popIn(o.tYear, eb(prog(lt, y0 - .05, .45)), 680, 160);
-    const hq = prog(lt, h0 - .1, 1.1); popIn(o.cnt, eb(prog(lt, h0 - .15, .4)), 220, 630);
-    const v = Math.round(100 * eo(hq)); o.cntT.textContent = hq >= 1 ? (sc.hours_label || "Almost 100 hours") : v + " hours";
+    const hq = prog(lt, h0 - .1, .9); popIn(o.cnt, eb(prog(lt, h0 - .15, .4)), 220, 630);
+    const v = Math.min(95, Math.round(100 * eo(hq))); o.cntT.textContent = hq >= 1 ? (sc.hours_label || "Almost 100 hours") : v + " hours";
     alloySpark(o, lt, y0, 680, 400, 160);
     return;
   }

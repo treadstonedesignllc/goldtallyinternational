@@ -34,7 +34,7 @@
    "title": "Who makes it?",
    "paris_cue": "Paris",
    "year_cue": "1956.",
-   "hours_cue": "hundred",
+   "hours_cue": "almost",
    "with": {"who": "tally", "expr": "happy", "pose": "explain"},
    "sfx": [{"at": "Ballon", "s": "whoosh"}, {"at": "Paris", "s": "pop"}, {"at": "1956.", "s": "impact"}, {"at": "hundred", "s": "riser"}, {"at": "hours!", "s": "ding"}],
    "say": "It's the Ballon d'Or, made by the Paris jeweller Mellerio since 1956. Each one takes almost a hundred hours!"
