@@ -1023,6 +1023,50 @@ function ballonPropMarkup() {
     '<g class="blq" opacity="0"><circle cx="200" cy="40" r="30" fill="#E5534B" stroke="#FFFFFF" stroke-width="4"/><text x="200" y="53" text-anchor="middle" font-family="Inter" font-weight="900" font-size="38" fill="#FFFFFF">?</text></g>';
 }
 
+// Tutankhamun's iron dagger, generic drawing (95.json): horizontal, guard centre at 0,0, blade pointing right (tip at x=330), crystal knob at x=-270.
+// Classes: dgblade (iron blade), dgglow (blade glow, opacity 0), dgsheath (gold sheath over the blade; slide it along +x to draw the blade). No photographs, no museum marks.
+function daggerMarkup(n, opts) {
+  const o = opts || {};
+  const defs = '<defs><linearGradient id="dgir' + n + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2F5F8"/><stop offset=".45" stop-color="#B9C2CC"/><stop offset=".55" stop-color="#8A949F"/><stop offset="1" stop-color="#5E6773"/></linearGradient>' +
+    '<linearGradient id="dggo' + n + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#A8761C"/></linearGradient>' +
+    '<radialGradient id="dgcr' + n + '" cx=".38" cy=".34" r=".75"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".5" stop-color="#D6ECF6"/><stop offset="1" stop-color="#86A8BC"/></radialGradient>' +
+    '<radialGradient id="dggl' + n + '" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#CFEFFF" stop-opacity=".9"/><stop offset="1" stop-color="#7FC8FF" stop-opacity="0"/></radialGradient></defs>';
+  const go = "url(#dggo" + n + ")", ink = "#6A4A10";
+  let bands = "";
+  for (let k = 0; k < 7; k++) { const x = -224 + k * 27; bands += '<rect x="' + x + '" y="-26" width="13" height="52" rx="3" fill="' + (k % 2 ? "#2A4A9A" : "#B0302A") + '" opacity=".9"/>'; }
+  let dots = "";
+  for (let k = 0; k < 13; k++) dots += '<circle cx="' + (-228 + k * 15) + '" cy="-24" r="3.2" fill="#FFF3C4"/><circle cx="' + (-228 + k * 15) + '" cy="24" r="3.2" fill="#FFF3C4"/>';
+  let chev = "";
+  for (let k = 0; k < 9; k++) { const x = 10 + k * 28; chev += '<path d="M' + x + ' -20 L' + (x + 14) + ' 0 L' + x + ' 20" stroke="' + ink + '" stroke-width="3.5" fill="none" opacity=".55"/>'; }
+  return defs +
+    '<ellipse class="dgglow" cx="150" cy="0" rx="230" ry="70" fill="url(#dggl' + n + ')" opacity="0"/>' +
+    '<g class="dgblade"><path d="M-20 -24 L250 -17 L332 0 L250 17 L-20 24Z" fill="url(#dgir' + n + ')" stroke="#3A424C" stroke-width="5" stroke-linejoin="round"/>' +
+    '<path d="M-10 0 L300 0" stroke="#E8EDF2" stroke-width="3" opacity=".8"/><path d="M0 -12 L240 -9" stroke="#FFFFFF" stroke-width="4" opacity=".35" stroke-linecap="round"/></g>' +
+    // grip
+    '<rect x="-240" y="-31" width="208" height="62" rx="12" fill="' + go + '" stroke="' + ink + '" stroke-width="5"/>' + bands + dots +
+    // guard
+    '<path d="M-40 -48 Q-28 -30 -24 0 Q-28 30 -40 48 L-14 48 Q-6 24 -6 0 Q-6 -24 -14 -48Z" fill="' + go + '" stroke="' + ink + '" stroke-width="5" stroke-linejoin="round"/>' +
+    // collar and crystal knob
+    '<rect x="-256" y="-24" width="20" height="48" rx="5" fill="' + go + '" stroke="' + ink + '" stroke-width="4"/>' +
+    '<circle cx="-284" cy="0" r="34" fill="url(#dgcr' + n + ')" stroke="#4E6A7C" stroke-width="5"/>' +
+    '<path d="M-300 -18 L-284 -6 L-266 -18 M-284 -6 L-284 18" stroke="#FFFFFF" stroke-width="2.5" opacity=".7" fill="none"/><ellipse cx="-294" cy="-14" rx="9" ry="5" fill="#FFFFFF" opacity=".85"/>' +
+    (o.sheath === false ? '' : '<g class="dgsheath"><path d="M-16 -33 L250 -25 Q352 -6 352 0 Q352 6 250 25 L-16 33Z" fill="' + go + '" stroke="' + ink + '" stroke-width="5" stroke-linejoin="round"/>' +
+      '<rect x="-16" y="-33" width="22" height="66" fill="#2A4A9A" opacity=".85"/>' + chev +
+      '<circle cx="346" cy="0" r="12" fill="' + go + '" stroke="' + ink + '" stroke-width="4"/><path d="M20 -18 L230 -12" stroke="#FFF6D2" stroke-width="5" opacity=".5" stroke-linecap="round"/></g>');
+}
+// hook and payoff prop (95.json): the dagger on a diagonal in a night sky; the sheath slides off on slide_cue, a meteor streaks into the blade on meteor_cue and the blade glows; an optional tag pops on tag_cue (tag_text)
+function skydaggerPropMarkup() {
+  let stars = "";
+  for (let k = 0; k < 22; k++) { const x = (k * 97 + 31) % 390 + 5, y = (k * 53 + 17) % 230 + 8; stars += '<circle class="sdstar" cx="' + x + '" cy="' + y + '" r="' + (1.6 + (k % 3)) + '" fill="#FFF6D2"/>'; }
+  return '<defs><radialGradient id="psdg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".6"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient>' +
+    '<linearGradient id="psdt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset=".75" stop-color="#FFD27A" stop-opacity=".7"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient></defs>' +
+    '<g opacity=".8">' + stars + '</g>' +
+    '<circle cx="200" cy="215" r="175" fill="url(#psdg)" opacity=".55"/>' +
+    '<g class="sddagger"><g transform="translate(196 214) rotate(-32) scale(.5)">' + daggerMarkup("psd", {}) + '</g></g>' +
+    '<g class="sdmeteor" opacity="0"><path d="M-150 -90 L-6 -7 L0 0 L-12 6Z" fill="url(#psdt)"/><circle r="15" fill="#FFFFFF"/><circle r="26" fill="#FFD27A" opacity=".45"/></g>' +
+    '<g class="sdflash" opacity="0"><circle cx="0" cy="0" r="60" fill="#FFFFFF" opacity=".55"/>' + [0, 1, 2, 3, 4, 5, 6, 7].map(k => '<path d="M0 0 L' + (Math.cos(k * .785) * 120).toFixed(0) + ' ' + (Math.sin(k * .785) * 120).toFixed(0) + '" stroke="#FFF6D2" stroke-width="6" stroke-linecap="round"/>').join("") + '</g>' +
+    '<g class="sdtag" opacity="0"><rect x="36" y="338" width="328" height="50" rx="25" fill="#1F3A68" stroke="#F0C75A" stroke-width="3"/><text class="sdtagtxt" x="200" y="371" text-anchor="middle" font-family="Inter" font-weight="900" font-size="27" fill="#FFE7A0">FROM SPACE</text></g>';
+}
 function prop(type, label) {
   const lab = label ? `<text x="200" y="380" text-anchor="middle" font-family="Inter" font-weight="800" font-size="40" fill="#F7F1E3">${label}</text>` : "";
   const P = {
@@ -1169,6 +1213,7 @@ function prop(type, label) {
       `<path class="mrstar" d="M0 -22 L5 -5 L22 0 L5 5 L0 22 L-5 5 L-22 0 L-5 -5Z" fill="#FFFFFF" opacity=".8"/>` +
       `<g class="mrtag" opacity="0"><circle cx="330" cy="70" r="30" fill="#E5534B" stroke="#FFFFFF" stroke-width="4"/><text x="330" y="83" text-anchor="middle" font-family="Inter" font-weight="900" font-size="38" fill="#FFFFFF">?</text></g>`,
     ballonsplit: ballonPropMarkup(),
+    skydagger: skydaggerPropMarkup(),
     tennispair: `<defs><radialGradient id="ptpg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".8"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
       `<path d="M8 0 L-30 400 L140 400Z" fill="#FFF6D0" opacity=".07"/><path d="M392 0 L260 400 L430 400Z" fill="#FFF6D0" opacity=".07"/>` +
       `<ellipse class="tpglowL" cx="72" cy="270" rx="80" ry="100" fill="url(#ptpg)" opacity=".35"/><ellipse class="tpglowR" cx="334" cy="262" rx="78" ry="78" fill="url(#ptpg)" opacity=".35"/>` +
