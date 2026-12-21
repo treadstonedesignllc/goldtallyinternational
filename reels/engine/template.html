@@ -4825,6 +4825,21 @@ function buildLostring(el, sc) {
     lrSparks(o, s);
     return o;
   }
+  if (o.mode === "fifty") {
+    // close-up: the older hand with the ring back on, warm glow; "1977" and "2027" tags join into "50 years" on fifty_cue; his words pop on quote_cue
+    svgEl("rect", { x: 0, y: 0, width: 936, height: 700, fill: "url(#lrcafe" + n + ")" }, cl);
+    let bk = ""; for (let k = 0; k < 12; k++) bk += '<circle cx="' + ((k * 173) % 936) + '" cy="' + (50 + (k * 97) % 600) + '" r="' + (20 + k % 4 * 12) + '" fill="#FFC870" opacity="' + (.08 + (k % 3) * .05) + '"/>';
+    svgEl("g", {}, cl).innerHTML = bk;
+    o.glow = svgEl("ellipse", { cx: 560, cy: 400, rx: 300, ry: 220, fill: "url(#lrg" + n + ")", opacity: .5 }, cl);
+    o.hand = svgEl("g", {}, cl); o.hand.innerHTML = lrHand("#E8BE94", "#6A4428", "#5A6A7E", "#6E8096", true);
+    o.ring = svgEl("g", {}, o.hand); o.ring.innerHTML = lrRingSide(n, 15, 26, 11); o.ring.setAttribute("transform", "translate(-63 0)");
+    o.t77 = lakePill(s, 190, 110, 200, "#F4EAD6", "#3A2A1E", sc.from_label || "1977", 44);
+    o.t27 = lakePill(s, 746, 110, 200, "#F4EAD6", "#3A2A1E", sc.to_label || "2027", 44);
+    o.t50 = lakePill(s, 468, 110, 300, "#F0C75A", "#1B120C", sc.fifty_label || "50 years", 54);
+    o.tQuote = lakePill(s, 468, 630, 560, "#FFFFFF", "#1B120C", sc.quote_label || "\u201cIt's not gonna come off.\u201d", 46);
+    lrSparks(o, s);
+    return o;
+  }
   // cafe: two cups on a table, an older hand; a link pings on link_cue; the ring slides back on on slip_cue; a date tag on date_cue
   svgEl("rect", { x: 0, y: 0, width: 936, height: 700, fill: "url(#lrcafe" + n + ")" }, cl);
   let bk = ""; for (let k = 0; k < 14; k++) bk += '<circle cx="' + ((k * 151) % 936) + '" cy="' + (60 + (k * 83) % 280) + '" r="' + (18 + k % 4 * 10) + '" fill="' + (k % 3 ? "#FFC870" : "#FFE7B0") + '" opacity="' + (.12 + (k % 3) * .06) + '"/>';
@@ -4866,7 +4881,7 @@ function drawLostring(o, sc, lt) {
     const on = eo(prog(lt, g0 + .55, .5));
     let rx = herX - 6 - (herX - 6 - (hisX - 70)) * on, ry = fy;
     const lq = prog(lt, l0 - .1, .9);
-    if (lq > 0) { const sl = eo(Math.min(1, lq * 2.2)); rx = (hisX - 70) + 90 * sl; ry = fy + 330 * Math.pow(clamp((lq - .3) / .7, 0, 1), 2); }
+    if (lq > 0) { const sl = eo(Math.min(1, lq * 2.2)); rx = (hisX - 70) + 90 * sl; ry = fy + 255 * Math.pow(clamp((lq - .3) / .7, 0, 1), 2); }
     o.ring.setAttribute("transform", "translate(" + rx.toFixed(1) + " " + ry.toFixed(1) + ") rotate(" + (lq > .3 ? 140 * (lq - .3) : 0).toFixed(1) + ") scale(" + (1 + .12 * pulse(g0 + .9)).toFixed(3) + ")");
     o.dark.setAttribute("opacity", (.55 * eo(prog(lt, d0 - .15, .5))).toFixed(2));
     const cq = eo(prog(lt, d0 - .3, .4)); o.candle.style.opacity = cq.toFixed(2);
@@ -4924,6 +4939,20 @@ function drawLostring(o, sc, lt) {
     popIn(o.tFound, eb(prog(lt, d0 + .4, .45)), 468, 80);
     popIn(o.tAsk, eb(prog(lt, p0 + .2, .45)), 250, 640);
     alloySpark(o, lt, d0 + .7, rx, ry, 150);
+    return;
+  }
+  if (o.mode === "fifty") {
+    const f0 = cueT(sc, sc.fifty_cue, 1.2), q0 = cueT(sc, sc.quote_cue, f0 + 1.5);
+    const zq = eo(prog(lt, 0, 3));
+    o.hand.setAttribute("transform", "translate(" + (600 - 20 * zq) + " 380) scale(" + (1.45 + .1 * zq).toFixed(3) + ")");
+    o.ring.setAttribute("transform", "translate(-63 0) scale(" + (1 + .15 * pulse(q0)).toFixed(3) + ")");
+    o.glow.setAttribute("opacity", (.45 + .15 * Math.sin(lt * 3) + .4 * pulse(f0) + .3 * pulse(q0)).toFixed(2));
+    const mq = eo(prog(lt, f0 - .1, .45));
+    popIn(o.t77, eb(prog(lt, .1, .45)) * (1 - mq), 190 + 278 * mq, 110);
+    popIn(o.t27, eb(prog(lt, .4, .45)) * (1 - mq), 746 - 278 * mq, 110);
+    popIn(o.t50, eb(prog(lt, f0 + .1, .45)), 468, 110);
+    popIn(o.tQuote, eb(prog(lt, q0 - .1, .45)), 468, 630);
+    alloySpark(o, lt, f0 + .1, 468, 110, 180);
     return;
   }
   const k0 = cueT(sc, sc.link_cue, .3), s0 = cueT(sc, sc.slip_cue, k0 + 2), t0 = cueT(sc, sc.date_cue, s0 - .8);

@@ -222,6 +222,34 @@
    "say": "An old friend sends John the link. December 12, he slips it back on."
   },
   {
+   "type": "lostring",
+   "mode": "fifty",
+   "title": "Back where it belongs",
+   "fifty_cue": "fiftieth.",
+   "quote_cue": "it's",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain",
+    "emote": "heart"
+   },
+   "sfx": [
+    {
+     "at": "Next",
+     "s": "whoosh"
+    },
+    {
+     "at": "fiftieth.",
+     "s": "ding"
+    },
+    {
+     "at": "it's",
+     "s": "impact"
+    }
+   ],
+   "say": "Next year would have been their fiftieth. His words: it's not gonna come off."
+  },
+  {
    "type": "end",
    "line": "Would you search for the owner? Yes or no",
    "cta": "Follow Tally for a new gold story every day",
@@ -232,19 +260,15 @@
    },
    "sfx": [
     {
-     "at": "fiftieth.",
+     "at": "curious,",
      "s": "ding"
-    },
-    {
-     "at": "off.",
-     "s": "impact"
     },
     {
      "at": "golden.",
      "s": "coin"
     }
    ],
-   "say": "Next year would have been their fiftieth. His words: it's not gonna come off. I'm Tally. Stay curious, and stay golden."
+   "say": "I'm Tally. Stay curious, and stay golden."
   }
  ],
  "caption": "This wedding ring vanished for eight years.\nInside, in tiny letters: To John love Cindy, November 1977. It was her gift to him on their wedding day. Cindy died in 2015, then John lost the ring. Eight years later a metal detectorist dug it out of a school soccer field in London, Ontario, and went looking for him online. On December 12 it went back on his finger.\nFound a ring like this? Would you search for the owner? Yes or no.",
