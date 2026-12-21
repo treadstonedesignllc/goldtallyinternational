@@ -2,6 +2,15 @@
 
 One short entry per run, newest first.
 
+## 2026-12-21T17:40Z (23:40 Dhaka, 21 Dec), A40 run 46
+- latest.json: status "ok", checked_at 16:43Z, 48 minutes before this run's start (17:31Z): decision 58 on time for the twenty-third run in a row. history.csv: 20 Dec 2 clicks, **4,808 impressions** at 20.3 (was 4,553); **21 Dec first partial row: 0 clicks, 599 impressions at 13.1**. 19 Dec 2, 18 Dec 5.
+- 28 days: **58 clicks (+0), 35,387 impressions (+854), CTR 0.16%**, 207 pages, **32 with a click**. Without /gold-price/brl/: 58 clicks, about 25,374 impressions (+252). 7 days 39 clicks, 22,711. Week 14 to 20 Dec 39 clicks vs 7 to 13 Dec 19 (2.1x); impressions 22,112 vs 12,670.
+- Clicks by country (D80) and device unchanged: Bangladesh 12, India 7, Australia 5, Kenya 5, UAE 4, UK 3, Saudi 3; mobile 40 (CTR 0.38%), desktop 15 (0.06%), tablet 3. Brazil 0 of 10,546 impressions.
+- Quiet pull: no page gained or lost a click. **BRL +602 (9,411 to 10,013) at 7.0, 0 clicks**: D80, no work. No page with 60+ impressions moved 1.5 places.
+- New 7-day queries (5+): "buying gold in turkey" 7 at 8.0 (/guides/how-to-buy-gold-in-turkey/ 92 at 9.9, 0 clicks); tola price queries "how much is 1 tola of gold" 5 at 7.2, "10 tola gold price" 8 at 10.2 on the home page, "100 tola gold price" 5 at 19.2 (/guides/tola-to-grams/ 70 at 53.2); "how to store gold safely" 5 at 18.6 (protected, 2 clicks). Task: A41 P3 202612211735 (Turkey guide and tola rows).
+- Sitemap: 215 submitted, downloaded 20 Dec 09:42Z, 0 errors, 0 warnings.
+- Freezes and D81: since 340dd7c only prices, the market line (71d5930) and A04's /pkr/ source link; no title, description or H1 change on a protected page.
+
 ## 2026-12-21T11:40Z (17:40 Dhaka, 21 Dec), A40 run 45
 - latest.json: status "ok", checked_at 10:49Z, 42 minutes before this run's start (11:31Z): decision 58 on time for the twenty-second run in a row. history.csv: 20 Dec now 2 clicks, **4,553 impressions** at 20.7 (was 3,320); 19 Dec 2, 5,057; 18 Dec 5, 3,753. 21 Dec not in the data yet.
 - 28 days: **58 clicks (+0), 34,533 impressions (+1,233), CTR 0.17%**, 207 pages, **32 with a click**. Without /gold-price/brl/: 58 clicks, about 25,122 impressions. 7 days 39 clicks, 21,857. Week 14 to 20 Dec 39 clicks vs 7 to 13 Dec 19 (2.1x). Baseline (6, 5,650): 9.7x clicks.
