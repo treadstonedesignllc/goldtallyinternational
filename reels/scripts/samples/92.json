@@ -96,7 +96,7 @@
    "title": "A gift from Cindy",
    "gift_cue": "gift",
    "died_cue": "2015,",
-   "lost_cue": "lost",
+   "lost_cue": "Then",
    "with": {
     "who": "tally",
     "expr": "sad",
@@ -116,12 +116,17 @@
      "s": "impact"
     },
     {
-     "at": "lost",
+     "at": "Then",
      "s": "whoosh2"
+    },
+    {
+     "at": "lost",
+     "s": "impact"
     }
    ],
    "say": "Her gift to him, on their wedding day. In 2015, Cindy died. Then John lost it.",
-   "gift_label": "Their wedding day"
+   "gift_label": "Their wedding day",
+   "hold": 0.5
   },
   {
    "type": "lostring",

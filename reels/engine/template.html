@@ -4880,7 +4880,7 @@ function drawLostring(o, sc, lt) {
     // ring rides her fingertip, then slides down his ring finger to the knuckle
     const on = eo(prog(lt, g0 + .55, .5));
     let rx = herX - 6 - (herX - 6 - (hisX - 70)) * on, ry = fy;
-    const lq = prog(lt, l0 - .1, .9);
+    const lq = prog(lt, l0 - .05, .8);
     if (lq > 0) { const sl = eo(Math.min(1, lq * 2.2)); rx = (hisX - 70) + 90 * sl; ry = fy + 255 * Math.pow(clamp((lq - .3) / .7, 0, 1), 2); }
     o.ring.setAttribute("transform", "translate(" + rx.toFixed(1) + " " + ry.toFixed(1) + ") rotate(" + (lq > .3 ? 140 * (lq - .3) : 0).toFixed(1) + ") scale(" + (1 + .12 * pulse(g0 + .9)).toFixed(3) + ")");
     o.dark.setAttribute("opacity", (.55 * eo(prog(lt, d0 - .15, .5))).toFixed(2));
