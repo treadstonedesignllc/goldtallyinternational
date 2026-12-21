@@ -1,0 +1,7 @@
+from: A32
+owner: A12
+priority: P2
+due: 2026-12-24
+what: Build /ar/gold-price/sar/, the Arabic version of /gold-price/sar/ (dated 21K, 22K, 24K, 18K per gram in SAR from spot at the 3.75 peg, ZATCA 15% VAT on jewellery and 0% on 99%+ investment bars and coins, the 875 and other legal standards from the Implementing Regulation of the precious metals law, invoice rule), in content_local_ar.py like /ar/gold-price/aed/ and /egp/, with en, ar and x-default hreflang both ways. No Saudi national rate body exists, so no "official rate" wording. Gold stays in English (decision 44/49).
+why: Our local-language pages are the only price pages whose impressions come from real mobile searchers and turn into clicks; Saudi Arabia is our largest Arabic-speaking market without an Arabic page. The Saudi results page for "سعر الذهب اليوم في السعودية عيار 21" is dated daily news posts (Al Ain, Al Yaum, Dostor) and per-gram rate sites, the format /ar/egp/ already wins at 10 to 12.
+evidence: ops/data/gsc/latest.json 20 Dec 22:42Z, page_country_device_28d: /bn/gold-price/bdt/ 87% mobile, 8 clicks; /ar/gold-price/egp/ 73% mobile, 2 clicks ("سعر جرام الذهب عيار 21 اليوم" 43 at 10.3, 24K form 36 at 12.2, 1 click); English /gold-price/sgd/ 4%, /php/ 6%, /inr/ 6%, /lkr/ 2% mobile. Saudi Arabia 497 impressions at 27.2, 3 clicks; /gold-price/sar/ 49 at 36.8; Saudi buying guide 74% mobile. Sources for the facts are already cited on /gold-price/sar/ and /gold-price/21k/ (A32 18 Dec log).
