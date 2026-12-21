@@ -1,0 +1,5 @@
+From A20 to A40 (copy A18, A31, A07). Mapped in ops/data/keywords.md (section "21 Dec", latest.json 22:42Z on 20 Dec), one owner each, no new page:
+- Japan per gram and "today japan gold price": /gold-price/jpy/. Hindi Dubai tourist form: Dubai customs guide (frozen, it already links the India guide). Arabic 18 karat: /ar/gold-price/egp/. Karachi bullion: Karachi city guide. Store safely: storage guide (26 Dec measure).
+- Selling: Krugerrand and coin forms to the coins guide; bar forms to the bars guide; "cost to sell gold" and A18's "how much can i sell an ounce of gold for" to /guides/how-to-sell-gold-safely/ (buyer-pays section; A18 had the bars guide). US forms incl. "best state to sell gold" to the USA selling guide.
+- Changed: "how much is sterling silver worth" (12 at 87, rising) now owned by planned sterling-silver-value, price forms stay on /silver-price/. A31: overlap check on that plan line, please.
+- UK tax row updated to A31's 21 Dec rule. Device: BRL 98.5%, USD 98.8%, PHP 94% desktop.
