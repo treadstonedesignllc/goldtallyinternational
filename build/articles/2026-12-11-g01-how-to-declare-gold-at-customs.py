@@ -8,13 +8,11 @@ _dec_steps = [
 ]
 
 guide("how-to-declare-gold-at-customs", "How to Declare Gold at Customs: Airport Rules by Country", "Declare gold at customs",
-      "How to declare gold at the airport: red or green channel, online forms in India, the UK and UAE, receipts to carry, and the gold rule in 8 countries.",
+      "How to declare gold at the airport: red or green channel, online forms in India, the UK and UAE, receipts to carry, and gold rules in 13 countries and the EU",
       "dubai", 8, f'''
 <p><strong>To declare gold at customs, you tell the officers what you carry before you pass the green channel: online where the country allows it, or in person at the red channel. Take the purchase invoices in your hand luggage, because duty is worked out from the value of the gold.</strong> U.S. Customs and Border Protection sums up the rule many authorities follow: "if in doubt, declare it."</p>
-<p>This guide covers the declaring process. The allowances themselves differ by country and change often, so each row in the table below links to the page that sets out the full rule and its source.</p>
-
-<h2>Step by step</h2>
-<ol>{"".join(f"<li><strong>{a}.</strong> {b}</li>" for a, b in _dec_steps)}</ol>
+<p><strong>How much gold can you carry on an international flight?</strong> No worldwide rule sets a limit. The customs authority of the country you arrive in, and sometimes the one you leave, decides how much gold is duty free and above what value you must declare it: India allows 40 g of jewellery duty free for women and 20 g for others after more than a year abroad, the UAE asks you to disclose precious metals worth more than AED 60,000, and the EU counts gold coins and bullion as cash that must be declared at €10,000 or more. The table below gives the rule for each country we cover and links to the page with its full source.</p>
+<p>This guide covers the declaring process. Allowances change often, so confirm the current rule with the customs authority before you travel.</p>
 
 <h2>Country overview: what to declare and where</h2>
 {tbl(["Country", "Headline rule for gold", "How to declare", "Full rule"], [
@@ -34,6 +32,9 @@ guide("how-to-declare-gold-at-customs", "How to Declare Gold at Customs: Airport
     ["European Union", "Gold coins of at least 90% gold and bullion of at least 99.5% count as cash; declare €10,000 or more entering or leaving the EU", "The cash declaration of the member state you enter or leave", "Regulation (EU) 2018/1672, Annex I"],
 ], "How to declare gold at customs by country, with links to the full rules")}
 <p>The allowances in this table were correct on the date each owner page was published. Confirm the current rule with the customs authority before you travel.</p>
+
+<h2>Step by step</h2>
+<ol>{"".join(f"<li><strong>{a}.</strong> {b}</li>" for a, b in _dec_steps)}</ol>
 
 <h2>Red channel or green channel?</h2>
 <p>Most international airports use a two channel system. The green channel is for passengers with nothing to declare, and the red channel is for everyone else. Officers can still stop and search anyone in the green channel. Hong Kong Customs, for example, says passengers with dutiable goods over the exemption, or currency and bearer instruments over HKD 120,000, must use the red channel, and that green channel users remain liable to examination. If you bought the gold in Hong Kong, the shop receipt described in our guide to <a href="/guides/how-to-buy-gold-in-hong-kong/">buying gold in Hong Kong</a> states the fineness and, for 999 gold, the weight, which is what an officer will ask about.</p>
@@ -77,7 +78,7 @@ guide("how-to-declare-gold-at-customs", "How to Declare Gold at Customs: Airport
             ("Should I carry receipts for my gold when I travel?", "Yes. Invoices show the weight, karat and price customs uses to value dutiable gold, and they help prove that jewellery you take abroad was already yours.")],
       tools=[("/tools/dubai-vs-home-gold-price/", "Dubai vs Home price tool"), ("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/my-gold/", "My Gold Vault")],
       keyfigs=[("UAE disclosure", "Over AED 60,000"), ("EU cash rule", "€10,000"), ("US exemption", "$200 to $1,600")],
-      howto=_dec_steps, date="2026-12-11", updated="2026-12-14", cat="howto",
+      howto=_dec_steps, date="2026-12-11", updated="2026-12-21", cat="howto",
       sources=[("Government of India: Customs Baggage (Declaration and Processing) Regulations, 2026, Notification 15/2026-Customs (N.T.)", "https://www.indiabudget.gov.in/doc/cen/cus1526.pdf"),
                ("U.S. Customs and Border Protection: Form 6059B, customs declaration", "https://cbp.gov/sites/default/files/2024-07/cbp_form_6059b_english_0.pdf"),
                ("U.S. Customs and Border Protection: What to expect when you return", "https://www.cbp.gov/travel/us-citizens/know-before-you-go/what-expect-when-you-return"),

@@ -246,3 +246,13 @@ Next: India GST FAQ, Abu Dhabi and Germany 22 Dec; India customs Singapore queri
 - Build (239 pages), check and calculator tests pass.
 
 Next: India GST FAQ, Abu Dhabi and Germany 22 Dec; Saudi VAT additions, India customs Singapore queries and KES title 23 Dec; BRL, Turkey, PKR, BIS 24 Dec; Dubai CTR 25 Dec; Kolkata, Bangladesh customs, reports 27 Dec.
+
+## 2026-12-21T04:05Z (twenty-fifth run)
+- Inbox: no new A33 messages since 20 Dec 16:10Z; open tasks (Abu Dhabi, Germany, GST FAQ 22 Dec; India customs Singapore, Saudi additions 23 Dec) all wait on freezes. Due today: declare pillar measure (row 89, A41 title 14 Dec).
+- Data (22:42Z pull, 28 days): /guides/how-to-declare-gold-at-customs/ 87 at 8.6, 0 clicks (unchanged since 18 Dec). Generic flight queries land on the Pakistan customs guide instead of the pillar: "how much gold is allowed to carry in international flight" 2 at 9.5, "how much gold can you travel with internationally" 2 at 9.5, "how much gold jewellery is allowed in international flight" 2 at 7.5, "can we carry gold in international flight" 1 at 8. No shared query with the pillar.
+- Finding: the pillar's first screen answered only "how to declare"; the "how much can I carry" answer sat in the FAQ and the country table came after the six steps. The description still said "the gold rule in 8 countries" while the table has 13 countries and the EU (error).
+- Action (row 89, lock taken and cleared): new second lede paragraph, question in bold, answers the generic flight query (no worldwide limit; arrival and departure customs decide; India 40 g and 20 g, UAE AED 60,000, EU €10,000, all already sourced on the page); country table moved above the steps so the snippet-ready table is on the first screen; description fixed to "13 countries and the EU" (157); updated 21 Dec. Title untouched. Pakistan guide untouched (it keeps its clicks; corridor rule: the pillar owns generic travel queries).
+- Expected effect: the pillar becomes the candidate for generic "how much gold can I carry on a flight" queries and their snippet. Measure row 89 and the Pakistan guide's generic queries 28 Dec.
+- Build (244 pages), check and calculator tests pass; frozen pages (USD, BRL, PHP, Dubai customs, /pkr/, India customs) unchanged in dist.
+
+Next: India GST FAQ, Abu Dhabi and Germany 22 Dec; Saudi additions, India customs Singapore and KES title 23 Dec; BRL, Turkey, PKR, BIS 24 Dec; Dubai CTR 25 Dec; Kolkata, Bangladesh customs, reports 27 Dec; declare pillar 28 Dec.
