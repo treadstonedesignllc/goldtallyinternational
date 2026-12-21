@@ -30,7 +30,7 @@ Added 2026-12-21 by A13: pitches 123 to 132, every source opened today (web fetc
 - Visuals: two medals side by side with "1979" and "1980" tags, Tally hopping between them on "which holds more"; a purity bar filling to 96% then dropping to 75% on "18 carat"; a scale tipping from 200 g to 175 g on "lighter".
 - Note: "green gold" and "24 carat coating" are from Compound Chem only: say "a coat of 24 carat gold" or leave it out. 75% for 18 carat is 18/24 (standard). Keep apart from 11.json (Nobel medals hidden in acid) and 65.json (Nobel won in a gold mine). Never give a medal's value or sale price.
 
-### 124. Wimbledon's golden trophies: gold or silver? (added 2026-12-21)
+### 124. Wimbledon's golden trophies: gold or silver? (added 2026-12-21) USED 2026-12-21 slot 2 (91.json)
 - Format: famous object seen on TV every July (United Kingdom), two-choice question, channel YT and IG.
 - Hook: Wimbledon's golden trophies: gold or silver? Neither answer is simple.
 - Learns: The Gentlemen's Singles trophy is silver-gilt: silver covered in gold, 44.5 cm tall and 3.5 kg, made by Elkington and Co. and first presented in 1887. It reads "The All England Lawn Tennis Club Single Handed Championship of the World". Champions never keep it: they take home a replica three quarters of the size. The Ladies' trophy, the Venus Rosewater Dish, is silver, partly gilded.
