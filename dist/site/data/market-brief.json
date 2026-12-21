@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-21T06:15:00Z",
-  "price_note": "Spot gold was up 0.5% at $3,673.54 an ounce at 01:54 GMT on Monday 21 December as the dollar eased off recent highs, Reuters reported, after falling nearly 2% last week.",
+  "updated": "2026-12-21T12:20:00Z",
+  "price_note": "Spot gold was $3,643.84 an ounce at 11:00 GMT on Monday 21 December, down 0.81% from the previous close of $3,673.70, USA TODAY reported, after Reuters had it little changed at $3,658.59 at 05:53 GMT.",
   "fundamental": {
     "score": -0.4,
     "confidence": "Medium"
   },
-  "headline": "Gold rises 0.5% to $3,673 as the dollar eases and two more ships are struck in Hormuz",
-  "summary": "Spot gold was up 0.5% at $3,673.54 an ounce at 01:54 GMT on Monday 21 December as the dollar eased a touch off recent highs, Reuters reported, after falling nearly 2% last week. Traders see an 84% chance of a Fed rate rise in January on CME FedWatch, and the 10-year Treasury yield ended last week at 4.979%, which with the dollar near its 21-month high and November outflows from gold ETFs weighs on gold. Two vessels were struck by projectiles and caught fire in the Strait of Hormuz, UKMTO said on Monday, and Brent crude rose to $90.50 a barrel, which keeps the risk to energy supply high and usually supports demand for safe assets, as does steady central bank buying. Bearish weight is 6 and bullish weight 4 out of 10, a reading of -0.40 with medium confidence, unchanged from the last brief because no factor changed direction or weight.",
+  "headline": "Gold slips 0.8% to $3,644 as rate rise bets hold and Iran says three tankers hit mines in Hormuz",
+  "summary": "Spot gold was $3,643.84 an ounce at 11:00 GMT on Monday 21 December, down 0.81% on the day, USA TODAY reported and below $3,650 in the European session, FXStreet reported. Traders see about an 84% chance of a Fed rate rise in January on CME FedWatch, the 10-year Treasury yield ended last week at 4.979% and the dollar stays near its 21-month high, which together weigh on gold, as do November outflows from gold ETFs. Iran's Revolutionary Guards said two oil tankers hit mines and exploded in the Strait of Hormuz and a third caught fire, Iran's foreign minister said no one in Iran would kneel to pressure, and Brent crude held near $90.50 a barrel, which keeps the risk to energy supply high and usually supports demand for safe assets, as does steady central bank buying. Bearish weight is 6 and bullish weight 4 out of 10, a reading of -0.40 with medium confidence, unchanged from the last brief because no factor changed direction or weight.",
   "factors": [
     {
       "name": "US interest rates",
       "direction": "bearish",
       "weight": 3,
-      "detail": "Traders see an 84% chance of a Fed rate rise in January, according to CME's FedWatch tool, and New York Fed President John Williams said on Friday that the drivers of inflation point to a need for tighter policy, Reuters reported on 21 December. The Fed raised its range to 4.00% to 4.25% on 9 December, and the 10-year Treasury yield ended last week at 4.979%. Higher rates and yields make interest-paying assets more attractive than gold, which pays no interest.",
+      "detail": "Traders see an 84% chance of a Fed rate rise in January, according to CME's FedWatch tool, and New York Fed President John Williams said on Friday that the drivers of inflation point to a need for tighter policy, Reuters reported on 21 December. Reuters said on Monday that investors are waiting for this week's US inflation data for clues on the Fed's rate path. The Fed raised its range to 4.00% to 4.25% on 9 December, and the 10-year Treasury yield ended last week at 4.979%. Higher rates and yields make interest-paying assets more attractive than gold, which pays no interest.",
       "source": {
         "title": "Reuters via Business Recorder: Gold rises on softer dollar ahead of key US inflation data",
         "url": "https://www.brecorder.com/news/40454577/gold-rises-on-softer-dollar-ahead-of-key-us-inflation-data"
@@ -22,7 +22,7 @@
       "name": "The US dollar",
       "direction": "bearish",
       "weight": 2,
-      "detail": "The US dollar index rose to 106.41 on 18 December for a weekly gain of 0.7%, near its 21-month high, Investing.com reported, and the dollar eased only a touch off those highs in Asian trading on Monday 21 December, Reuters reported. A strong dollar makes gold dearer for buyers using other currencies.",
+      "detail": "The US dollar index rose to 106.41 on 18 December for a weekly gain of 0.7%, near its 21-month high, Investing.com reported. FXStreet reported on Monday 21 December that expected Fed rate rises and the risk from Iran keep the dollar supported just below that high. A strong dollar makes gold dearer for buyers using other currencies.",
       "source": {
         "title": "Investing.com: Gold drops about 2% for the week as dollar surges on reinforced Fed rate hike bets",
         "url": "https://ca.investing.com/news/commodities-news/gold-heads-for-second-weekly-loss-as-fed-rate-hike-bets-weigh-on-bullion-5020403"
@@ -32,10 +32,10 @@
       "name": "Iran and the Strait of Hormuz",
       "direction": "bullish",
       "weight": 2,
-      "detail": "A bulk carrier and a tanker were struck by unknown projectiles in the Strait of Hormuz, starting fires, with no casualties reported, UKMTO said on Monday 21 December, Reuters reported. Brent crude rose 0.53% to $90.50 a barrel by 01:16 GMT after a 6% weekly gain, as Iran attacks tankers and the Houthis attack Saudi Arabia. Shipping has been disrupted since Iran moved to close the waterway after US-Israeli attacks on Iran began on 28 February. The risk of wider fighting and disrupted energy supply usually supports demand for safe assets.",
+      "detail": "Iran's Revolutionary Guards said two oil tankers hit mines and exploded in the Strait of Hormuz and a third caught fire after hitting a mine, and US Central Command said US forces have redirected 174 vessels and disabled seven trying to break the naval blockade of Iran, FXStreet reported on 21 December. UKMTO said a tanker and a bulk carrier were hit by projectiles on Sunday, Al Jazeera reported. Foreign Minister Abbas Araghchi said \"No one in Iran will kneel before the enemy because of this pressure\", and US Secretary of State Marco Rubio said the US was no closer to a resolution. The risk of wider fighting and disrupted energy supply usually supports demand for safe assets.",
       "source": {
-        "title": "Reuters via Business Recorder: Two vessels struck by projectiles in Strait of Hormuz, UKMTO says",
-        "url": "https://www.brecorder.com/news/40454585/two-vessels-struck-by-projectiles-in-strait-of-hormuz-ukmto-says"
+        "title": "Al Jazeera: Two more ships attacked in Hormuz as Iran remains defiant",
+        "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant"
       }
     },
     {
@@ -72,11 +72,43 @@
   "news": [
     {
       "date": "2026-12-21",
-      "title": "Spot gold rises 0.5% to $3,673.54 as the dollar eases, while traders see an 84% chance of a January Fed rate rise",
-      "source": "Reuters via Business Recorder",
-      "url": "https://www.brecorder.com/news/40454577/gold-rises-on-softer-dollar-ahead-of-key-us-inflation-data",
+      "title": "Spot gold falls 0.81% to $3,643.84 by 11:00 GMT as it slips below $3,650 in European trade",
+      "source": "USA TODAY via Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-21-111002601.html",
+      "impact": "bearish",
+      "why": "Gold is easing as expected Fed rate rises and a firm dollar raise the cost of holding it ahead of this week's US inflation data."
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Iran's Revolutionary Guards say two oil tankers hit mines and exploded in the Strait of Hormuz and a third caught fire",
+      "source": "FXStreet via TalkMarkets",
+      "url": "https://talkmarkets.com/article/gold-slides-below-3650-as-fed-hike-bets-and-iran-risks-support-usd-ahead-of-us-p",
+      "impact": "bullish",
+      "why": "Mines in a key oil route raise the risk to energy supply, which usually supports demand for safe assets, although the same risk is also supporting the dollar."
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Iran's foreign minister says Iran will not kneel to pressure, and Rubio says the US is no closer to a resolution",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant",
+      "impact": "bullish",
+      "why": "No sign of an end to the conflict keeps geopolitical risk high, which usually supports demand for safe assets."
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Spot gold little changed at $3,658.59 at 05:53 GMT as investors wait for US inflation data",
+      "source": "Reuters via TradingView",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47W045:0-gold-holds-steady-as-markets-await-inflation-data-for-fed-rate-clues/",
       "impact": "neutral",
-      "why": "A softer dollar usually supports gold, while expected Fed rate rises raise the cost of holding it, so the forces point both ways."
+      "why": "Markets are holding back before the PCE inflation figures, which shape the odds of further Fed rate rises."
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Brent crude rises 0.6% to $90.57 a barrel as Iran steps up attacks on tankers and the Houthis hit a pier near Jazan",
+      "source": "The Nation (Thailand)",
+      "url": "https://www.nationthailand.com/news/world/40074861",
+      "impact": "bullish",
+      "why": "Higher oil prices and attacks on energy supply usually support demand for safe assets."
     },
     {
       "date": "2026-12-21",
@@ -87,36 +119,12 @@
       "why": "Fresh attacks on ships in a key oil route keep geopolitical risk high, which usually supports demand for safe assets."
     },
     {
-      "date": "2026-12-21",
-      "title": "Brent crude rises to $90.50 a barrel on supply worries from Iranian tanker attacks and Houthi attacks on Saudi Arabia",
-      "source": "Reuters via Business Standard",
-      "url": "https://www.business-standard.com/markets/commodities/oil-prices-rise-as-west-asia-attacks-stoke-fears-over-supply-disruptions-126122100052_1.html",
-      "impact": "bullish",
-      "why": "Higher oil prices and attacks on energy supply usually support demand for safe assets."
-    },
-    {
-      "date": "2026-12-20",
-      "title": "A drone strikes two oil tankers in the ship-to-ship loading area at Iraq's Basra ports, with no casualties reported",
-      "source": "Business Recorder",
-      "url": "https://www.brecorder.com/news/40454505/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports-say-sources",
-      "impact": "bullish",
-      "why": "Attacks on tankers outside the Strait of Hormuz widen the risk to Gulf oil exports, which usually supports demand for safe assets."
-    },
-    {
       "date": "2026-12-20",
       "title": "US Treasury yields edge up, with the 10-year at 4.979%, as futures price 58 basis points of Fed tightening next year",
       "source": "Reuters via Business Recorder",
       "url": "https://www.brecorder.com/news/40454553/us-yields-edge-up-as-traders-weigh-fed-hike-path-before-holiday-lull",
       "impact": "bearish",
       "why": "Higher yields and expected rate rises raise the cost of holding gold, which pays no interest."
-    },
-    {
-      "date": "2026-12-20",
-      "title": "The Saudi-led coalition says a Houthi drone attack targeted Khazeen Gas Company in Jeddah",
-      "source": "Al Arabiya",
-      "url": "https://english.alarabiya.net/News/middle-east/2026/12/20/houthi-drone-attack-targets-gas-company-in-saudi-arabia-s-jeddah-coalition-says",
-      "impact": "bullish",
-      "why": "Attacks on Gulf energy facilities raise the risk to energy supply, which usually supports demand for safe assets."
     },
     {
       "date": "2026-12-18",
@@ -151,16 +159,12 @@
     }
   ],
   "watch": [
-    "Gold near $3,673 in thin trade in a week shortened by the Christmas holiday.",
-    "An 84% chance of a January Fed rate rise priced on CME FedWatch, the 10-year Treasury yield near 4.98% and the dollar near its 21-month high.",
+    "Gold near $3,644, below $3,650, in thin trade in a week shortened by the Christmas holiday.",
+    "About an 84% chance of a January Fed rate rise priced on CME FedWatch, the 10-year Treasury yield near 4.98% and the dollar near its 21-month high.",
     "The November PCE price index and the third-quarter GDP third estimate at 13:30 GMT on 23 December, and the Fed minutes on 30 December.",
-    "Further attacks on ships in the Strait of Hormuz and at Basra and on Saudi energy sites such as Jazan, and whether Brent holds above $90."
+    "Reports of mines and further attacks on tankers in the Strait of Hormuz, Houthi attacks on Saudi energy sites, and whether Brent holds above $90."
   ],
   "history": [
-    {
-      "updated": "2026-12-06T14:30:00Z",
-      "fundamental": 0.0
-    },
     {
       "updated": "2026-12-06T18:20:00Z",
       "fundamental": 0.0
@@ -395,6 +399,10 @@
     },
     {
       "updated": "2026-12-21T06:15:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-21T12:20:00Z",
       "fundamental": -0.4
     }
   ]
