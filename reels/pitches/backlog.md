@@ -40,7 +40,7 @@ Added 2026-12-21 by A13: pitches 123 to 132, every source opened today (web fetc
 - Visuals: a gold cup glinting, then the gold layer peeling back like foil to show silver on "silver-gilt"; a full-size cup shrinking to a three-quarter replica in a champion's arms on "replica"; the dish morphing back through time into a dull grey pewter plate with a "LOUVRE" tag on "pewter".
 - Note: the fact sheet is the 2023 edition: no claims about later years. Dates differ (fact sheet: ladies' dish dates from 1884; V&A: made 1864): say "made in the 1800s" or use V&A 1864 with V&A cited. The pineapple on top is unexplained (fact sheet): may be a one-line extra. No value in money.
 
-### 125. The Ballon d'Or: solid gold or brass? (added 2026-12-21)
+### 125. The Ballon d'Or: solid gold or brass? (added 2026-12-21) USED 2026-12-21 slot 3 (93.json)
 - Format: famous object seen on TV (France, world football), two-choice question, channel YT.
 - Hook: Football's golden ball: solid gold or brass? It's brass inside.
 - Learns: The Ballon d'Or has been made by the Paris jeweller Mellerio since the award began in 1956. Silversmiths join two half-spheres of brass, chisel the ball, then a gilder covers it in a thin layer of gold. It sits on a block of pyrite. It takes almost a hundred hours of work and starts six months before the ceremony.
