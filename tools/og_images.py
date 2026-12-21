@@ -73,6 +73,24 @@ def travel_art():
     return art.svg(p, body, "0 0 400 225", cls="")
 
 
+def mark_art(mark):
+    """A hallmark fineness stamp in a frame, our own drawing (A14, 21 Dec)."""
+    return art.svg("gmk", '<rect x="120" y="50" width="160" height="110" rx="18" fill="none" stroke="#C9A24B" stroke-width="4"/>'
+                   f'<text x="200" y="128" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="700" font-size="56" fill="#E4C77F">{mark}</text>'
+                   '<text x="200" y="196" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="600" font-size="18" fill="#C9A24B">14 karat · 58.5%</text>',
+                   "0 0 400 225", cls="")
+
+
+def locker_art():
+    """A wall of safe deposit lockers, one open with a gold bar inside; our own drawing, no bank's design (A14, 21 Dec)."""
+    doors = "".join(f'<rect x="{70+c*66}" y="{24+r*60}" width="58" height="52" rx="6" fill="none" stroke="#C9A24B" stroke-width="3"/>'
+                    f'<circle cx="{110+c*66}" cy="{50+r*60}" r="4" fill="#C9A24B"/>' for r in range(3) for c in range(4) if (r, c) != (1, 2))
+    open_box = ('<rect x="202" y="84" width="58" height="52" rx="6" fill="#1C1A16" stroke="#E4C77F" stroke-width="3"/>'
+                '<rect x="214" y="110" width="34" height="18" rx="3" fill="#E4C77F"/>'
+                '<path d="M260 84 l26 -8 v68 l-26 -8 Z" fill="none" stroke="#E4C77F" stroke-width="3" stroke-linejoin="round"/>')
+    return art.svg("glk", doors + open_box, "0 0 400 225", cls="")
+
+
 def describe(p, guides):
     """Kicker, footer note, art HTML and art ground ('ink' or 'cream') for a page."""
     path = p["path"]
@@ -114,6 +132,15 @@ def describe(p, guides):
                   or ("customs" in parts[1] and "dubai" not in parts[1])):  # travel guides are not "Dubai gold" (A14, 18 and 19 Dec)
             kick = ("How-to guide" if g["cat"] == "howto" else "Guide") + " · Travel and customs"
             return kick, f'{g["minutes"]} min read · {human(g["date"])}', travel_art(), "ink big"
+        if g and parts[1].startswith("gold-rate-in-"):  # city rate pages: one kicker; tola art only where the tola or bhori is the unit (A14, 21 Dec)
+            tola = any(c in parts[1] for c in ("dhaka", "chattogram", "karachi", "lahore", "islamabad"))
+            a = art.art_guide("dubai") if g["kind"] == "dubai" else art.art_guide("tola" if tola else "bill")
+            return "Guide · City gold rate", f'{g["minutes"]} min read · {human(g["date"])}', a, "ink big"
+        if g and parts[1] == "what-is-585-gold":  # 585 stamp, not the 22K and 24K bars of the karat emblem (A14, 21 Dec)
+            return "Guide · Karats and purity", f'{g["minutes"]} min read · {human(g["date"])}', mark_art("585"), "ink big"
+        if g and ("locker" in parts[1] or "store-gold" in parts[1]):  # storage guides are not "Selling gold" (A14, 21 Dec)
+            kick = ("How-to guide" if g["cat"] == "howto" else "Guide") + " · Storing gold"
+            return kick, f'{g["minutes"]} min read · {human(g["date"])}', locker_art(), "ink big"
         if g:
             kick = ("How-to guide" if g["cat"] == "howto" else "Guide") + " · " + GUIDE_KIND.get(g["kind"], "Gold")
             return kick, f'{g["minutes"]} min read · {human(g["date"])}', art.art_guide(g["kind"]), "ink big"
