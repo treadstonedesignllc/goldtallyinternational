@@ -1,5 +1,5 @@
 """Tool pages and the tools hub."""
-from registry import CLOSES, page, DOMAIN, TOOLS, tool_grid, BRAND, ORG_REF, REF, REF_FX, ref_has, money_ref, OZT_G, CURRENCIES, PURITY, ref_karat_g
+from registry import CLOSES, page, DOMAIN, TOOLS, tool_grid, BRAND, ORG_REF, REF, REF_FX, ref_has, money_ref, _ref_fx, OZT_G, CURRENCIES, PURITY, ref_karat_g
 import art, ui
 from figs import g, money, melt, SPOT
 
@@ -63,12 +63,59 @@ def nisab_today():
               f'the value of {pure * 0.025:.2f} g of pure gold. This is an example at the spot price; value your own gold at the price on your zakat date, '
               'and use the <a href="/gold-price/22k/">22K gold price today</a> or your local rate. To find the purity of other marks, use the '
               '<a href="/tools/karat-purity-converter/">karat and purity converter</a>.</p>')
+    silver = silver_nisab_today()
+    sil_txt = ('the <a href="#silver-nisab-today">silver nisab table</a> above gives its value in each currency.' if silver
+               else "choose Silver in the calculator to see its value today.")
     return f'''<section class="band"><div class="wrap"><div class="prose">
-<h2>Nisab today</h2>{lead}{table}{ex}
+<h2>Nisab today</h2>{lead}{table}{ex}{silver}
 <h3>Which nisab figure should I use?</h3>
-<p>Both 85 g and 87.48 g describe the classical 20 mithqal of gold; zakat bodies convert it differently. The silver nisab is 595 g of pure silver, a much lower amount of money; choose Silver in the calculator to see its value today. Many scholars advise the silver nisab when gold is held together with cash and other assets. Our guide <a href="/guides/zakat-on-gold-explained/">zakat on gold explained</a> lists which bodies use which figure. Please confirm the nisab you follow with a scholar you trust.</p>
+<p>Both 85 g and 87.48 g describe the classical 20 mithqal of gold; zakat bodies convert it differently. The silver nisab is 595 g of pure silver, a much lower amount of money; {sil_txt} Many scholars advise the silver nisab when gold is held together with cash and other assets. Our guide <a href="/guides/zakat-on-gold-explained/">zakat on gold explained</a> lists which bodies use which figure. Please confirm the nisab you follow with a scholar you trust.</p>
 </div></div></section>
 '''
+
+
+def _silver_ref():
+    """Dated silver spot from src/static/data/silver-ref.json, with the same 96-hour limit as the silver price pages
+    (build/content_silver.py _sref). Read here rather than imported so content_silver's pages keep their build order."""
+    import json, os
+    from datetime import datetime, timezone
+    try:
+        with open(os.path.join(os.path.dirname(__file__), "..", "src", "static", "data", "silver-ref.json"), encoding="utf-8") as f:
+            d = json.load(f)
+        upd = datetime.fromisoformat(d["updated"].replace("Z", "+00:00"))
+        oz = float(d["usd_oz"])
+        if not (5 < oz < 500) or (datetime.now(timezone.utc) - upd).total_seconds() / 3600 > 96:
+            return None
+        return {"oz": oz, "updated": upd, "source": d.get("source", ""), "source_url": d.get("source_url", "")}
+    except Exception:
+        return None
+
+
+def silver_nisab_today():
+    """Server-rendered silver nisab (595 g, and 612.36 g for the National Zakat Foundation) in the 20 nisab currencies at
+    the dated silver reference price (A29, task 202612111038, A21). Left out entirely when no dated silver price exists."""
+    s = _silver_ref()
+    fx = _ref_fx()
+    if not s:
+        return ""
+    names = {c: n for c, n, _ in CURRENCIES}
+    gpure = s["oz"] / OZT_G
+
+    def m(v, c, dp=0):
+        return f"${v:,.{dp}f}" if c == "USD" else f"{c} {v * fx['rates'][c]:,.{dp}f}"
+    curs = [c for c in NISAB_CURS if c == "USD" or (fx and c in fx["rates"])]
+    rows = "".join(f'<tr><th scope="row">{names[c]}</th><td>{m(gpure * 595, c)}</td><td>{m(gpure * 612.36, c)}</td></tr>' for c in curs)
+    when = s["updated"].strftime("%d %B %Y, %H:%M UTC").lstrip("0")
+    src = f'<a href="{s["source_url"]}" rel="noopener">{s["source"]}</a>' if s["source_url"] else s["source"]
+    fxs = f' and exchange rates from <a href="https://www.exchangerate-api.com" rel="noopener">ExchangeRate-API</a> ({fx["updated"].strftime("%d %B %Y").lstrip("0")})' if fx else ""
+    return (f'<h3 id="silver-nisab-today">Silver nisab today</h3>'
+            f'<p><strong>The silver nisab today is about {m(gpure * 595, "USD")}: the value of 595 grams of pure silver at the last reported spot price of '
+            f'${s["oz"]:,.2f} an ounce. At the National Zakat Foundation\'s 612.36 grams it is about {m(gpure * 612.36, "USD")}.</strong></p>'
+            f'<div class="tbl-wrap"><table class="tbl"><caption class="sr">Silver nisab in {len(curs)} currencies</caption><thead><tr><th scope="col">Currency</th>'
+            f'<th scope="col">595 g of pure silver</th><th scope="col">612.36 g of pure silver</th></tr></thead><tbody>{rows}</tbody></table></div>'
+            f'<p class="small">Silver spot price from {src}, {when}{fxs}. Spot value only; a dealer\'s buying price is usually lower. '
+            'Choose Silver in the calculator above for the live figure. Why the figures differ, and how to count sterling and other alloys, is in our guide '
+            '<a href="/guides/zakat-on-silver/">zakat on silver</a>.</p>')
 
 
 G = lambda slug, t, d: (f"/guides/{slug}/", t, d)
@@ -302,7 +349,7 @@ tool_page("/tools/zakat-on-gold-calculator/", "Zakat on Gold", "Zakat on Gold Ca
 <p class="callout">This calculator does the arithmetic. It is not a religious ruling. Please confirm what applies to you with a trusted scholar.</p>''',
           [("What is the nisab for gold?", "85 grams of pure gold for many zakat bodies, and 87.48 grams (7.5 tola) for others. Both come from the classical measure of 20 mithqal."),
            ("What is the nisab value today?", "It is the value of 85 grams (or 87.48 grams) of pure gold at today's price. The table on this page gives both figures in 20 currencies, and the calculator shows the live figure in your currency."),
-           ("What is the nisab for silver?", "595 grams of pure silver. Because silver costs far less than gold, the silver nisab is a lower amount of money."),
+           ("What is the nisab for silver?", "595 grams of pure silver. Because silver costs far less than gold, the silver nisab is a lower amount of money. The silver nisab table on this page gives its value at the last reported silver price in 20 currencies."),
            ("How much zakat is due on 10 tola of 22K gold?", "10 tola is 116.64 g. At 22K (91.67%) that is 106.92 g of pure gold, above the 85 g nisab, so zakat is 2.5% of it: the value of 2.67 g of pure gold at the price on your zakat date."),
            ("Is zakat paid on the whole amount or only the part above the nisab?", "On the whole zakatable amount, once it reaches the nisab."),
            ("Can I subtract debts before working out zakat?", "Schools of thought differ on whether debts are deducted and on which debts count. If the scholar you follow allows it, enter the debts due now in the optional field: the calculator subtracts them before comparing the total with the nisab, and the working shows the step."),

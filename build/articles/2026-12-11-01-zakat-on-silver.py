@@ -22,7 +22,7 @@ guide("zakat-on-silver", "Zakat on silver: 595 g nisab, 2.5% and examples", "Zak
     ["612.36 g of pure silver", "National Zakat Foundation (UK), which gives 595 g as another opinion", money(612.36 * _ag)],
     ["592.9 g of pure silver", "Shaykh Nuh Ha Mim Keller, quoted by SeekersGuidance", money(592.9 * _ag)],
 ], "Silver nisab figures and their example value")}
-<p>The figures differ by under 20 grams, a few percent in money terms. Pick the figure your mosque, scholar or zakat body uses and keep to it each year. Gold has its own nisab of 85 grams of pure gold, explained with the karat maths in <a href="/guides/zakat-on-gold-explained/">zakat on gold explained</a>.</p>
+<p>The figures differ by under 20 grams, a few percent in money terms. Pick the figure your mosque, scholar or zakat body uses and keep to it each year. For both figures in 20 currencies at the last reported silver price, see the <a href="/tools/zakat-on-gold-calculator/#silver-nisab-today">silver nisab today</a> table. Gold has its own nisab of 85 grams of pure gold, explained with the karat maths in <a href="/guides/zakat-on-gold-explained/">zakat on gold explained</a>.</p>
 
 <h2>Only the pure silver counts</h2>
 <p>Islam Question and Answer (fatwa 193553) says zakat is due when the amount of pure gold or pure silver reaches the threshold, and that alloyed items are judged by the pure metal they contain. Silver jewellery, cutlery and coins are usually alloys, so multiply the weight by the fineness mark and divide by 1,000. A fineness mark of 925 means 925 parts of silver per 1,000.</p>
