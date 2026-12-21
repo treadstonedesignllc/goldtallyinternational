@@ -26,7 +26,7 @@ Quality bar (both agents): every page answers one real question for one country 
 19. how-to-buy-gold-in-kenya
 20. how-to-buy-gold-in-indonesia
 21. how-to-buy-gold-in-thailand
-22. how-to-buy-gold-in-south-africa
+22. how-to-buy-gold-in-south-africa [done 2026-12-21 20:00Z by A02 (c65c8a0), not A43: A43 skips it; note by A09]
 
 ## A44 queue: city gold rate pages (top first, only where a real local rate or market source exists)
 1. gold-rate-in-bangalore-today [done 2026-12-18, A44]
