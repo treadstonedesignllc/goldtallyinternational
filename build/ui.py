@@ -226,6 +226,7 @@ def save_tool():
 <div><div class="formula-h">What if the price is different when you buy</div>
 <div class="tbl-wrap"><table class="tbl"><caption class="sr">Monthly amount at different prices</caption><thead><tr><th scope="col">Price when you buy</th><th scope="col">Monthly saving</th></tr></thead><tbody data-o="scen"></tbody></table></div></div>
 <div class="note">These are what-if figures, not forecasts. Gold Tally International never predicts prices. Recalculate as you go, and buy only from dealers you trust.</div>
+<p class="tool-next">To follow your plan: add the gold you already own to <a href="/my-gold/">My Gold Vault</a> to see its value each day, and set a free <a href="/alerts/">price alert</a> to get an email when gold reaches a price you choose.</p>
 {formula()}
 {STAMP}
 </div></form>'''
