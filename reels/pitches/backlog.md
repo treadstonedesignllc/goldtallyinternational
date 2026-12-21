@@ -50,7 +50,7 @@ Added 2026-12-21 by A13: pitches 123 to 132, every source opened today (web fetc
 - Visuals: a gold ball splitting open into two brass half-spheres on "brass"; a gilder's brush sweeping gold across the ball on "thin layer"; Tally tapping the base, which flashes "FeS2: fool's gold" on "pyrite".
 - Note: gold karat differs (SI: 24 karat; Mellerio: thin layer): say "a thin layer of gold". No weight or size (not on the pages). Name no player. Keep apart from 36.json (fool's gold hides real gold): pyrite is only the twist line. Distinct from 49.json (World Cup) and 85.json (Grammy).
 
-### 126. Tut's gold dagger: was the blade from Earth or space? (added 2026-12-21)
+### 126. Tut's gold dagger: was the blade from Earth or space? (added 2026-12-21) USED 2026-12-21 slot 5 (95.json) Builder searched, then fetched Eos and HISTORY; 'almost 11 percent nickel' (10.8), 'still no rust' (Eos rust-free), thigh left out. New scene type skydagger (find, parts, smelt, scan, meteor, worth) and hook prop skydagger. Render 45.3 s, -14.4 LUFS.
 - Format: famous object (Egypt) with a two-choice question, channel YT and IG.
 - Hook: Tutankhamun's gold dagger has a blade that came from space.
 - Learns: In 1925 Howard Carter found two daggers in the wrappings of Tutankhamun's mummy. One has a gold handle, a rock crystal knob and an ornate gold sheath, and an iron blade that never rusted away. In 2016 Italian and Egyptian scientists scanned it with X-rays without touching it: the blade holds about 10.8% nickel and 0.58% cobalt, the mix found in iron meteorites, and close to a meteorite called Kharga found near Marsa Matruh.
