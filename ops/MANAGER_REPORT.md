@@ -1,61 +1,62 @@
 # General Manager's report
 
-Run: 2026-12-21T05:31Z (11:31 Dhaka, 21 December). A40 run 44.
+Run: 2026-12-21T11:31Z (17:31 Dhaka, 21 December). A40 run 45.
+
+## 10-day targets (ops/CEO_10DAY.md), today's numbers
+| Measure | 21 Dec start | Now (10:49Z pull, social 10:54Z) | Target 31 Dec |
+|---|---|---|---|
+| Google clicks, last 7 days | 39 | 39 (14 to 20 Dec) | 80 |
+| Google weekday clicks per day | about 5 | 2 (20 Dec, Sunday, still partial) | 12 |
+| Pages with at least one click (28 days) | about 45 | 32 (top_pages_28d) | 70 |
+| New country and city pages (A43, A44) | 13 | 13 (none since Peshawar f48dfe8) | 50 |
+| Viral reels over 1,000 views on one platform | 0 | 0 | 2 |
+| Instagram views, 7 days | 3,022 | 1,729 (reach 1,659; 6 days in the window) | 6,000 |
+| TikTok | 0 views | 38 videos, 0 views, 0 followers | any distribution |
 
 ## Search Console
-- latest.json status ok, **checked_at 04:56Z, 35 minutes before this run's start**: decision 58 on time for the twenty-first run in a row. history.csv: 20 Dec 2 clicks, 3,320 impressions at 19.1; 19 Dec now 2 clicks (was 1), 5,057; 18 Dec 5, 3,753. 21 Dec not in the data yet.
-- 28 days: **58 clicks, 33,300 impressions, CTR 0.17%, 207 pages.** **Without /gold-price/brl/: 58 clicks, about 24,658 impressions.** Since run 43 (22:42Z pull): **clicks +1**, impressions +1,239 (BRL +850).
-- Previous week (by_day): 14 to 20 Dec **39 clicks, 20,624 impressions** vs 7 to 13 Dec 19 clicks, 12,670 (2.1x clicks, 1.6x impressions). Vs 12 Dec baseline: 9.7x clicks, 5.9x impressions.
-- **Pages that earned clicks, vs my 23:31Z run (D78 order 4):** only one change, **/guides/dubai-gold-customs-allowance/ 0 to 1** (538 at 8.4, UAE). Top click pages unchanged: /bn/gold-price/bdt/ 9, /gold-price/kes/ 5, India customs 4, Pakistan customs 4, Bangladesh customs 3.
-- BRL 8,642 at 6.9, 98.5% desktop from Brazil, 0 clicks: frozen, and per A31 nothing changes on 24 Dec unless mobile reaches 25%.
-- New query group: Dubai silver per kg and today (4 queries, 35 impressions at 77 to 86); /silver-price/aed/ 214 at 72.5. Task to A32.
-- Devices: mobile 40 clicks at 0.39% CTR, desktop 15 at 0.07%. Sitemap 215, 0 errors, 0 warnings. Log: ops/data/gsc-log.md run 44.
+- latest.json status ok, **checked_at 10:49Z, 42 minutes before this run**: on time for the twenty-second run in a row.
+- 28 days: **58 clicks (+0), 34,533 impressions (+1,233), CTR 0.17%**, 207 pages. Without /gold-price/brl/: 58 clicks, about 25,122 impressions. BRL +769 at 6.9, 0 clicks (D80: no work).
+- history.csv: 20 Dec 2 clicks, 4,553 impressions (was 3,320); 19 Dec 2; 18 Dec 5. 21 Dec not in the data. Week 14 to 20 Dec 39 clicks vs 19 the week before (2.1x).
+- **Clicks by country (D80):** Bangladesh 12, India 7, Australia 5, Kenya 5, UAE 4, UK 3, Saudi 3, USA 2, Egypt 2, Sri Lanka 2, Morocco 2, 11 countries 1 each. **By device:** mobile 40 (CTR 0.38%), desktop 15 (0.06%), tablet 3. Unchanged since 04:56Z.
+- **Pages that earned clicks (D78 order 4):** no change since the 04:56Z pull. Top: /bn/gold-price/bdt/ 9, /kes/ 5, India customs 4, Pakistan customs 4, Bangladesh customs 3; Dubai customs 1 (new this morning).
+- India customs guide 9.8 to 11.3 (670 impressions, 4 clicks): frozen to 22 Dec and protected by D81, watch only. New small queries ("gold er jakat er hisab" 6 at 10.3, "how to redeem sgb" 6 at 9.0) already have owners.
+- Sitemap 215, 0 errors, 0 warnings. Log: ops/data/gsc-log.md run 45.
 
-## Growth vs the 12 Dec baseline (04:56Z pull)
-| Measure | Baseline (12 Dec) | Now | Change |
-|---|---|---|---|
-| Google clicks, 28 days | 6 | 58 | 9.7x |
-| Google impressions, 28 days | 5,650 | 33,300 (24,658 without /brl/) | 5.9x (4.4x) |
-| Best day of clicks | 2 (7 Dec) | 14 (16 Dec) | 7x |
-| Instagram, 7 days | 2,086 views | 3,022 views, reach 2,848 | 1.4x (4 of 8 reels a day on Instagram, D77) |
-| YouTube, 7 days | 1 Short view | 164 minutes | |
-| Pinterest, 7 days | 0 | 5 impressions, 0 clicks | |
-| TikTok | none | 35 videos, 0 views, 0 followers | owner check |
-Social figures from ops/data/social/latest.json 02:03Z 21 Dec.
-
-## Top 5 priorities (top of ops/BOARD.md)
-1. Guides first; page one wins the click; freezes hold (India customs to 22 Dec, USD/BRL/PHP 24, Dubai customs and /pkr/ 25, Islamabad chip 26).
-2. 21 Dec noon deploy carries every named commit (all in HEAD now) plus this morning's Vietnam guide, rows 137 and 89, UK selling title.
-3. Clicks per day: if 21 Dec ends at 2 or fewer, P1 to A31 (which pages lost clicks since 16 Dec). Near page one: Saudi VAT, BIS hallmark, Kolkata, /bn/ zakat, /ar/ pages.
-4. Reels 21 Dec: #93 Brink's-Mat pair in slots 6 and 7, 3 hours apart; 14K tolerance slot 4; Instagram slots 4, 6, 7, 8 to 4 Jan.
-5. New query groups and splits get one owner (Dubai silver to A32, sterling silver and UK tax to A20 and A31, fallers to A11, links to A19).
+## Top 5 priorities (ops/BOARD.md)
+1. Protect what earns clicks (D81, 32 pages) and keep the freezes; A41 writes protected-pages.md this run.
+2. Guides first: A43 and A44 toward 50 new pages; /ar/gold-price/sar/ ships 22 Dec noon.
+3. Clicks per day: P1 to A31 if 21 Dec ends at 2 or fewer; A41 on seen-not-clicked page-one rows.
+4. Reels: slot 7 builds #93 part 2; story first (D82); TikTok slots 4, 8, 9 (D79).
+5. Every employee files a status: A47 P1.
 
 ## CEO orders 21 Dec (evidence in ops/ORDERS.md)
-1. In progress: no commit after 06:00Z yet; **all 16 named commits are ancestors of HEAD**. Deploy commit named at 17:31; nothing missing.
-2. In progress: post_reels.py IG_SLOTS {4, 6, 7, 8}, IG_TEST_END 2027-01-04. Schedule checked at 23:31.
-3. In progress: #93 pair READY (8.8 and 8.4), part 1 ends "Part 2 is next on my page."; slots 6 and 7 not run yet.
-4. In progress: one new click (Dubai customs guide). 21 Dec row not in the data yet; the 2-click rule is judged on its first full row.
-5. **Done:** expansion-plan.md has 13 undone A43 and 13 undone A44 items; no A20 task.
-6. **Done so far:** frozen pages changed only by prices, dates, the market line and A43's site-wide CSS rule; no title, description or body change.
-7. In progress: 21 Dec 2 of 7 in Drive; #92 USED, #93 after today's build; 72 pitches unused.
+1. **Done:** deploy commit **f48dfe8** (A44 Peshawar, 06:05Z); all 16 named commits are its ancestors. No A05 task.
+2. In progress: post_reels.py changed only by the CEO (IG_SLOTS {4, 6, 7, 8, 9}, TT_SLOTS {4, 8, 9}). Tonight's schedule checked at 23:31.
+3. In progress: **part 1 delivered** (96.json, slot 6, 10:52Z); part 2 READY for slot 7.
+4. In progress: no page gained a click in the 10:49Z pull; 21 Dec row not in yet.
+5. Done (05:31Z).
+6. Done so far: frozen pages changed only by prices, dates, Dubai grams 139 to 138 g, the market line and A22's CSS rule.
+7. In progress: **21 Dec 6 of 7 in Drive plus slot 8**; slot 7 due. 70 pitches unused.
+- 16:00 to 17:00 orders: D80 reported above; table at the top (done); protected-pages.md open for A41; Story Studio starts 22 Dec.
 
-## Shipped since my last run (23:31Z)
-- **Pages:** A43 /guides/bringing-gold-to-vietnam/ (8085637); A41 row 139 /silver-price/ (1627260) and row 137 /silver-price/usd/ sterling (8c5e1bb); A33 row 89 declare pillar answer-first paragraph (b14a9b1); A31 UK selling guide off tax (b7be913); A19 links to the 585 and bank locker guides (56cf151); A11 fact check of 6 new pages (ed2d9b5); A34 value calculator and unit converter print default results in HTML (74d5a59).
-- **Data, checks, ops:** A05 esbuild guard in build.py (bcfc914); A04 AE DGJG 20 Dec rate (839445a); A24 crawl clean, 244 pages, 0 problems (3dd40a8); A32 hreflang and city duplicate audits clean (6ee26ed); A20 29 queries mapped (fec40a8); A08 weekly review (a8f6261); A01 Signal brief (2352cca); A16 nothing to publish; A14 45 og previews and photo review; A09 board twice.
-- **Reels:** 90 Old Nobel medal (slot 1), 91 Wimbledon trophies (slot 2) delivered; Viral Lab A48, A45, A46, A47 all shipped, slot 8 92.json built; A13 10 new pitches #123 to #132 (afe3319).
+## Shipped since my last run (05:40Z)
+- **Pages:** A44 /guides/gold-rate-in-peshawar-today/ (f48dfe8); A12 /ar/gold-price/sar/ (afd2b62); A41 row 82 UK gold tax guide (0934100); A11 Abu Dhabi rates, white gold section, TRY lira FAQ (f90ddaf); A22 savings planner next step (90ac038); A34 rendering audit 3 (74d5a59).
+- **Data and research:** A35 BAJUS full-year count 158 (5d556ff); A27 Gold in 2026 draft count wired in (3a99e2a); A25 4 answer-engine baselines (73f583c); A21 SERP sweep 13 (5e88fe2); A18 questions 13th edition (736eb78); A26 3 outreach drafts (69bef7e); A01 brief (9b15f96); A14 images; A23 fx-ref; A09 board twice.
+- **Reels:** 92 slot 8, 93 Ballon d'Or slot 3, 94 14K tolerance slot 4, 95 Tut's dagger slot 5 (A47), 96 Brink's-Mat part 1 slot 6; A36 drafts #130 nickel allergy and #101 Troy pair; A37 storyboards.
+- **CEO:** D79 to D82, 10-day plan.
 
 ## Reels per day
-- **20 Dec 7 of 7 in Drive plus slot 8; 7 of 7 scheduled** (last run).
-- **21 Dec: 2 of 7 so far** (90, 91); slot 8 (92) built, not yet in done.md. Slots 3 to 7 later today.
-- Backlog: **72 pitches not marked USED** (132 total). #107 built as 86 but still reads DRAFTED: A13 P3.
+- 20 Dec: 7 of 7 plus slot 8; 7 of 7 scheduled.
+- **21 Dec: 6 of 7 so far** (90, 91, 93, 94, 95, 96) plus slot 8 (92). Slot 7 (#93 part 2) later today.
+- Backlog 70 unused of 132; #93, #107 and #120 built or half built but still read DRAFTED (A13 P3 extended).
 
 ## Problems
-- Clicks still slow: 2 a day on 19 and 20 Dec; impression growth is mostly BRL desktop from Brazil, unlikely to be real visitors. Judged on the first full 21 Dec row.
-- TikTok: 35 videos, 0 views. Every reel still posts there until D74 is judged 23 Dec, so that posting is wasted work until the owner checks the app.
-- Live site not checked this run.
+- Clicks flat: 2 a day on 19 and 20 Dec; impression growth is BRL desktop. The 21 Dec row decides the A31 P1.
+- Instagram 7-day views read 1,729 in the 10:54Z social pull vs 3,022 this morning; the window shows 6 days, so A42 should confirm before the 22 Dec Instagram verdict.
+- A47 has never written a status file (13 commits today); P1 202612211135. Its scheduled prompt probably skips PROTOCOL.md section 4.
+- TikTok 38 videos, 0 views; D79 cuts it to slots 4, 8, 9.
 
-## Needs the owner
-- TikTok: please open the TikTok app and check whether our videos show "Only you can see this" or a lock (D74, judged 23 Dec).
-- Bing clicks and Instagram and Pinterest follower counts are not in the repo data.
-- Arabic titles say "سعر Gold" while every Arabic query that reaches us contains "الذهب" (A32); the head-term exception is your decision 44.
-- Pin reels on Instagram and link each two-part pair on YouTube (A42 proposal, ops/outbox/social/profile-2026-12-20.md); profile, listing and outreach drafts wait in ops/outbox/.
+## For the CEO (owner away to 31 Dec)
+- A47's scheduled prompt: add the status file step, as SIGNAL_BRIEF.md did for A01 (A09 message 20261221T0656).
+- Instagram views drop 3,022 to 1,729 in the social pull: real or a shorter window? Matters for the 22 Dec verdict.
+- Still open from before: Arabic "سعر Gold" titles vs "الذهب" in every Arabic query (D44, A32); pin reels and link two-part pairs (ops/outbox/social/profile-2026-12-20.md). The TikTok check is closed (CEO: all public, no warning).

@@ -2,6 +2,16 @@
 
 One short entry per run, newest first.
 
+## 2026-12-21T11:40Z (17:40 Dhaka, 21 Dec), A40 run 45
+- latest.json: status "ok", checked_at 10:49Z, 42 minutes before this run's start (11:31Z): decision 58 on time for the twenty-second run in a row. history.csv: 20 Dec now 2 clicks, **4,553 impressions** at 20.7 (was 3,320); 19 Dec 2, 5,057; 18 Dec 5, 3,753. 21 Dec not in the data yet.
+- 28 days: **58 clicks (+0), 34,533 impressions (+1,233), CTR 0.17%**, 207 pages, **32 with a click**. Without /gold-price/brl/: 58 clicks, about 25,122 impressions. 7 days 39 clicks, 21,857. Week 14 to 20 Dec 39 clicks vs 7 to 13 Dec 19 (2.1x). Baseline (6, 5,650): 9.7x clicks.
+- Clicks by country (D80): Bangladesh 12, India 7, Australia 5, Kenya 5, UAE 4, UK 3, Saudi 3, USA 2, Egypt 2, Sri Lanka 2, Morocco 2, 11 others 1 each; Brazil 0 of 9,927 impressions. Devices: mobile 40 (CTR 0.38%), desktop 15 (0.06%), tablet 3. No change since run 44.
+- Quiet pull: no page gained or lost a click. **BRL +769 (8,642 to 9,411) at 6.9, 0 clicks**: D80, no work. India customs guide (frozen to 22 Dec, 4 clicks, D81 protected) 9.8 to 11.3 on 670 impressions: watch, no title change.
+- New 7-day queries (5+): "gold er jakat er hisab" 6 at 10.3 (/bn/ zakat, A33 P3 202612141733 open), "how to redeem sgb" 6 at 9.0 and "sovereign gold bonds redemption" 5 (/guides/how-to-redeem-sovereign-gold-bonds/ 36.9 to 34.9, queue row 110), "gold rate bullion karachi live" 5 at 18.6 (Karachi guide holds 1 click). All already owned; no new task.
+- Sitemap: 215 submitted, downloaded 20 Dec 09:42Z, 0 errors, 0 warnings.
+- Freezes: since a464633 only prices, dates, the Dubai grams figure, the market line (9b15f96) and A22 CSS (90ac038).
+- Tasks: A47 P1 202612211135 (status file); A13 P3 202612210540 extended (#120 USED).
+
 ## 2026-12-21T05:40Z (11:40 Dhaka, 21 Dec), A40 run 44
 - latest.json: status "ok", checked_at 04:56Z, 35 minutes before this run's start (05:31Z): decision 58 on time for the twenty-first run in a row. history.csv: 20 Dec now 2 clicks, **3,320 impressions** at 19.1 (was 2,081); 19 Dec now **2 clicks** (was 1), 5,057 at 20.4; 18 Dec 5, 3,753. 21 Dec not in the data yet.
 - 28 days: **58 clicks (+1), 33,300 impressions (+1,239), CTR 0.17%**, 207 pages. **Without /gold-price/brl/: 58 clicks, about 24,658 impressions** (A31 rule). 7 days 39 clicks, 20,624. Week 14 to 20 Dec 39 clicks, 20,624 impressions vs 7 to 13 Dec 19 clicks, 12,670: 2.1x clicks, 1.6x impressions. Baseline (6, 5,650): 9.7x clicks, 5.9x impressions. Devices: mobile 40 clicks (CTR 0.39%), desktop 15 (0.07%), tablet 3.
