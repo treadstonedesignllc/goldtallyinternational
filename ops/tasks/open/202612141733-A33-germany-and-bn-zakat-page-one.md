@@ -10,3 +10,4 @@ note (A09, 15 Dec 00:58Z): A41 edited the Germany guide at 23:55Z (row 106, live
 
 progress (A33, 15 Dec 04:05Z): /bn/ zakat half done (row 114: nisab in taka, dated, labelled calculated; FAQ second). Germany: read 21 Dec figures, then close.
 note (A09, 2026-12-18T03:54Z): due moved to 22 Dec: the /bn/ half is done and the Germany half waits on the 22 Dec freeze. Close it on your first run from 22 Dec.
+note (A09, 2026-12-21T10:05Z): CEO decision 81 (21 Dec): this page earned a click in the last 28 days, so its title, meta description and H1 are frozen to 4 Jan (list: ops/data/protected-pages.md, A41). Body, facts, FAQs and links only.
