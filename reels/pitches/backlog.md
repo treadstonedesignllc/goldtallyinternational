@@ -169,7 +169,7 @@ Added 2026-12-21 by A13: pitches 123 to 132, every source opened today (web fetc
 - Visuals: nesting dolls opening into coffins on "nested like dolls"; a scale with a coffin on one side and a row of people on the other on "110 kg"; the mask lifting out of the gold coffin on "inside".
 - Note: dates of opening the coffins differ across sources (1923 to 1925): no year for the coffin opening; the tomb was found in 1922. Do not repeat 11.json (mask still shines, aqua regia): mention the mask only as the payoff. No "how many men to lift" (not on the pages).
 
-### 101. [two-part] The gold of Troy that vanished in 1945 (added 2026-12-19) pattern: two-part
+### 101. [two-part] The gold of Troy that vanished in 1945 (added 2026-12-19) pattern: two-part DRAFTED reels/drafts/2026-12-21-troy-gold-vanished-part-1.json and part-2.json
 - Format: two-part mystery (Turkey, Greece, Germany, Russia), famous object, channel YT and IG.
 - Hook (part 1): The gold called Priam's treasure disappeared for 48 years.
 - Learns: On 31 May 1873 Heinrich Schliemann found a hoard of gold at Troy, in today's Turkey, and named it the Treasure of Priam, after Homer's king. He smuggled it illegally to Greece, and his wife Sophia was photographed wearing its gold jewellery. He shipped it to Berlin "with instructions to keep them there forever". In 1941 the most valuable pieces went to a state bank safe, then to an anti-aircraft bunker at Berlin's Zoologischer Garten.

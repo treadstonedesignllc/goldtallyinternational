@@ -1,0 +1,298 @@
+{
+ "id": "draft-2026-12-21-troy-gold-vanished-part-2",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "two-part",
+ "part": 2,
+ "pair": "2026-12-21-troy-gold-vanished-part-1.json",
+ "music": "curious",
+ "title": "Where the gold of Troy went, and why it isn't Priam's (part 2)",
+ "lesson": "Soviet troops found the Troy gold in Berlin in May 1945 and sent it to Moscow, where the Pushkin Museum kept it in its cellars, still in its Berlin boxes, for 48 years. The museum admitted it had the treasure in August 1993, and showed it on 15 April 1996 after a half-century of secrecy. The gold dates to about 2500 BC, in the Bronze Age, long before Homer (RFE/RL, Christian Science Monitor, Berlin State Museums).",
+ "surprise": "'Priam's treasure' is far older than King Priam's story: about 2500 BC, long before Homer.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "museum",
+   "camera": "punch",
+   "title": "Troy's gold vanished in 1945. Where did it go?",
+   "highlight": [
+    "1945."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "expr": "surprised",
+     "pose": "point",
+     "pos": "right"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Troy",
+     "s": "whoosh"
+    },
+    {
+     "at": "vanished",
+     "s": "impact"
+    },
+    {
+     "at": "Where",
+     "s": "whoosh2"
+    }
+   ],
+   "visual_note": "3-second recap: the part 1 empty bunker with the crate outline; '?' on 'Where'.",
+   "say": "The gold of Troy vanished from Berlin in 1945. Where did it go?"
+  },
+  {
+   "type": "story",
+   "setting": "museum",
+   "characters": [
+    {
+     "who": "tally",
+     "expr": "thinking",
+     "pose": "think",
+     "pos": "center",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "museum",
+     "s": "pop"
+    },
+    {
+     "at": "Berlin.",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "Spoiler: it was in a museum the whole time. Just not in Berlin."
+  },
+  {
+   "type": "statement",
+   "kicker": "May 1945",
+   "text": "Found in Berlin. Sent to Moscow.",
+   "highlight": [
+    "Moscow."
+   ],
+   "source": "RFE/RL; Berlin State Museums (SMB)",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "Soviet",
+     "s": "whoosh"
+    },
+    {
+     "at": "Berlin",
+     "s": "pop"
+    },
+    {
+     "at": "Moscow.",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "A map arrow runs from a 'BERLIN' pin east to a 'MOSCOW' pin on 'Moscow', the crate riding along it. New visual needed: map arrow.",
+   "say": "In May 1945, Soviet troops find the treasure in Berlin and send it to Moscow."
+  },
+  {
+   "type": "statement",
+   "kicker": "The Pushkin Museum",
+   "text": "Hidden in the cellars, still boxed.",
+   "highlight": [
+    "cellars,"
+   ],
+   "source": "RFE/RL",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "Pushkin",
+     "s": "pop"
+    },
+    {
+     "at": "cellars,",
+     "s": "impact"
+    },
+    {
+     "at": "boxes",
+     "s": "whoosh2"
+    }
+   ],
+   "visual_note": "A heavy cellar door creaks shut on a stack of crates on 'cellars'. New visual needed: cellar door with crates.",
+   "say": "The Pushkin Museum hides it in its cellars, still in the boxes it left Berlin in."
+  },
+  {
+   "type": "statement",
+   "kicker": "48 years",
+   "text": "Then, in 1993, the museum admits it.",
+   "highlight": [
+    "48",
+    "1993,"
+   ],
+   "source": "RFE/RL; The Art Newspaper",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "sfx": [
+    {
+     "at": "48",
+     "s": "impact"
+    },
+    {
+     "at": "1993,",
+     "s": "whoosh"
+    },
+    {
+     "at": "admits",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "Second hook at about 15 to 18 seconds: a calendar flips from 1945 to 1993 with a counter rolling to '48' on '48'; the cellar door creaks open on 'admits'.",
+   "say": "For 48 years! Then, in 1993, the museum finally admits it has the gold."
+  },
+  {
+   "type": "statement",
+   "kicker": "15 April 1996",
+   "text": "On show, after half a century of secrecy.",
+   "highlight": [
+    "half a century"
+   ],
+   "source": "Christian Science Monitor",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "April",
+     "s": "whoosh"
+    },
+    {
+     "at": "secrecy,",
+     "s": "pop"
+    },
+    {
+     "at": "Moscow.",
+     "s": "coin"
+    }
+   ],
+   "visual_note": "The diadem rises into a lit display case with a little spotlight on 'show'.",
+   "say": "On April 15th, 1996, after half a century of secrecy, it goes on show in Moscow."
+  },
+  {
+   "type": "statement",
+   "kicker": "The twist",
+   "text": "About 2500 BC. Long before Homer.",
+   "highlight": [
+    "2500 BC."
+   ],
+   "source": "Christian Science Monitor",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "whoosh2"
+    },
+    {
+     "at": "older",
+     "s": "impact"
+    },
+    {
+     "at": "2500",
+     "s": "impact"
+    },
+    {
+     "at": "Homer!",
+     "s": "ding"
+    }
+   ],
+   "riser": true,
+   "visual_note": "A timeline stretches across the screen: a 'HOMER' scroll on the right, and the diadem slides far to the left onto '2500 BC' on '2500'. The 'KING PRIAM' label from part 1 peels off on 'older'. New visual needed: timeline.",
+   "say": "But here's the twist. This gold is far older than King Priam's story. About 2500 BC, long before Homer!"
+  },
+  {
+   "type": "statement",
+   "kicker": "The lesson",
+   "text": "A famous name is a guess until someone dates it.",
+   "highlight": [
+    "guess"
+   ],
+   "source": "Christian Science Monitor",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "famous",
+     "s": "pop"
+    },
+    {
+     "at": "guess,",
+     "s": "impact"
+    },
+    {
+     "at": "dates",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "The peeled 'KING PRIAM' label turns into a question mark, then a gold date stamp '2500 BC' lands on the diadem on 'dates'.",
+   "say": "So a famous name on gold is just a guess, until someone dates it."
+  },
+  {
+   "type": "end",
+   "line": "Priam's treasure isn't Priam's",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "The gold of Troy vanished from Berlin in 1945. So where did it go?\n\nSoviet troops found it in Berlin in May 1945 and sent it to Moscow. The Pushkin Museum kept it in its cellars, still in its Berlin boxes, for 48 years, and admitted it had the gold in 1993. It went on show in Moscow on 15 April 1996, after half a century of secrecy. The twist: the gold dates to about 2500 BC, long before Homer, so it was never King Priam's. A famous name is a guess until someone dates it.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#troy",
+  "#history",
+  "#archaeology",
+  "#museum",
+  "#treasure"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-hallmarks-explained/?utm_source=instagram&utm_medium=social&utm_campaign=tally-troy-gold-2",
+ "sources": [
+  "Staatliche Museen zu Berlin, Museum für Vor- und Frühgeschichte, 150 Years Since Heinrich Schliemann Uncovered the \"Treasure of Priamos\" in Troy, 31 May 2023 (opened 2026-12-21 by A36 via search then fetch): \"On 31 May 1873, precisely 150 years ago, Heinrich Schliemann made the archaeological find of his life in Troy\"; \"Schliemann smuggled his find illegally to Greece.\"; caption \"Sophia Schliemann wearing the golden jewellery ensemble\"; \"In 1941, the most valuable items ... were moved to the safe of the Prussian State Bank, and later to an anti-aircraft bunker at Zoologischer Garten.\"; \"the Red Army transported these items to the Soviet Union as spoils of war\"; \"Until 1994, nobody outside of Russia knew the whereabouts of the golden objects\"; \"presented in the permanent exhibition of the Pushkin Museum in Moscow\". https://www.smb.museum/en/whats-new/detail/150-years-since-heinrich-schliemann-uncovered-the-treasure-of-priamos-in-troy/",
+  "RFE/RL, Roland Eggleston, Looting The Treasures Of Ancient Troy. Again!, March 1996 (opened 2026-12-21 by A36 via search then fetch): \"had them shipped to Berlin with instructions to keep them there forever.\"; \"Invading Soviet troops found the treasure in Berlin in May 1945 and sent it to Moscow.\"; \"hidden away in its cellars from 1945 until 1993.\"; \"For 48 years, the Pushkin Museum kept it secreted still in the boxes from which it left Berlin.\"; \"as soon as the museum acknowledged its existence in August 1993.\" https://www.rferl.org/a/1080095.html",
+  "The Christian Science Monitor, Under protest from Germany, Moscow displays ancient gold treasures, 17 April 1996 (opened 2026-12-21 by A36 via search then fetch): \"unveiling one of the most famous archaeological finds in history on April 15 after a half-century of secrecy\"; \"was later determined to date to about 2500 BC during the Bronze Age and long before Homer.\" https://csmonitor.com/1996/0417/17121.html",
+  "The Art Newspaper, David Keys, Archaeologists delighted as Schliemann's Trojan treasure becomes available for research, 1 December 1994 (opened 2026-12-21 by A36 via search then fetch, cross-check): \"it was siezed by the Red Army the end of World War II\"; \"It was only last year that the Russian authorities confirmed its existence.\" https://www.theartnewspaper.com/1994/12/01/archaeologists-delighted-as-schliemanns-trojan-treasure-becomes-available-for-research"
+ ],
+ "notes": "Draft by A36, 2026-12-21 (16:07 Dhaka run), part 2 of backlog pitch 101. Pair: 2026-12-21-troy-gold-vanished-part-1.json; A39 marks both READY together. Opens with a 3-second recap (decision 62). Facts: May 1945, Soviet troops, Moscow, cellars, still in the Berlin boxes, 48 years, August 1993 admission (RFE/RL; Art Newspaper 1994: 'only last year ... confirmed'); 15 April 1996, half-century of secrecy, about 2500 BC, Bronze Age, long before Homer (CSM). Voice says 'in 1993' only, since SMB says nobody outside Russia knew until 1994 (the admission and outside knowledge differ by months). 'This gold is far older than King Priam's story' is Tally's reading of CSM's dating; the caption's 'so it was never King Priam's' follows the pitch twist; A39 may soften it to 'far older than Priam's Troy' if preferred. Never say who owns the gold today (disputed: SMB, RFE/RL, CSM); the voice says only where it is shown. No value given. Link: gold hallmarks explained (marks that date and identify gold, the reel's lesson), different from part 1's link."
+}
