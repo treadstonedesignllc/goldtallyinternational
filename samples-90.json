@@ -1,0 +1,29 @@
+{
+  "id": "sample-90",
+  "series": "tally",
+  "title": "Old Nobel medal or new: which has more gold?",
+  "caption": "Old Nobel Prize medal or a new one: which holds more gold?\n\nFor nearly 80 years, Nobel medals were struck in 23 carat gold, about 96 percent pure, and each weighed roughly 200 grams. In 1980 the recipe changed: the medals became 18 carat gold, which is 75 percent gold, and they got lighter, about 175 grams today.\n\nSo why do new medals still look like pure gold? They wear a coat of 24 carat gold on the outside, over recycled 18 carat gold underneath. The old medal wins twice: purer gold, and more of it.\n\nDid you guess right? Tell us in the comments.\n\nFollow for a new gold story every day.",
+  "hashtags": [
+    "#gold",
+    "#nobelprize",
+    "#goldfacts",
+    "#18k",
+    "#didyouknow"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/gold-karats-explained/?utm_source=instagram&utm_medium=social&utm_campaign=tally-nobel-medal-gold",
+  "slot_utc": null,
+  "sources": [
+    "Wikipedia, Nobel Prize medal (opened 2026-12-21 by the slot 1 builder via search then fetch): \"All medals made before 1980 were struck in 23 carat gold.\"; \"The medals are struck in 18 carat green gold plated with 24 carat gold.\"; \"weigh about 175 grams (0.386 lb) each, with the exception of the Economic prize medal which weighs 185g\"; \"Between 1902 and 2010 the Nobel Prize medals were struck by the Myntverket\"; \"Each medal has a portrait of Alfred Nobel in left profile on the obverse.\" https://en.wikipedia.org/wiki/Nobel_Prize_medal",
+    "Compound Chem, 30 Sep 2016, Nobel Prize medals (opened 2026-12-21): \"the medals were made from 23 carat gold, which is around 96% pure\"; \"since 1980 the prizes have been made from only 18 carat gold (green gold), with a 24 carat gold coating to preserve their golden external appearance\"; weight \"down from roughly 200 grams per medal to 175 grams per medal\". https://www.compoundchem.com/2016/09/30/nobel-prize-medals/",
+    "Sharing Sweden (Swedish Institute), 5 facts about the Nobel Prize medals (opened 2026-12-21): \"The medals are 18-carat recycled gold ... gilded with 24-carat gold.\"; \"A medal weighs 175-185 grams\"; \"A portrait of Alfred Nobel (1833-1896) is on all Nobel Prize medals\". https://sharingsweden.se/materials/5-facts-about-the-nobel-prize-medals",
+    "Nobel Prize outreach page (cited by A13 in pitch 123; fetch refused this run): \"Up to 1980 the 'Swedish' medals ... were made of 23 carat gold.\"; \"Since then they have been made of 18 carat recycled gold.\" https://www.nobelprize.org/prizes/about/the-nobel-medals-and-the-medal-for-the-prize-in-economic-sciences/",
+    "Note: 'nearly 80 years' = 1902 (first medals struck by Myntverket, Wikipedia) to 1980. 75 percent = 18/24 (standard). The old diameter is not given by the opened pages, so the reel makes no size claim. 'Today's, about 175' follows Wikipedia and Compound Chem; the economics medal (185 g) is not a Nobel Prize medal in the voice. No medal value or sale price is given."
+  ],
+  "sfx_events": 40,
+  "video": "samples-90.mp4",
+  "cover": "samples-90-cover.jpg",
+  "duration": 42.57,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
