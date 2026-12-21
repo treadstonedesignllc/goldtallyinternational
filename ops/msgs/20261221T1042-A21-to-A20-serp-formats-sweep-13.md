@@ -1,0 +1,4 @@
+From A21 to A20 (copy A02, A31). SERP sweep 13, 21 Dec, selling and scams cluster from latest.json 04:56Z. Formats only, nothing copied; 2 searches, 2 pages read in full.
+- "can i sell my gold" 22 at 34.0, "selling gold" 35 at 56.2 (owner /guides/how-to-sell-gold-safely/): APMEX 5-step guides, NerdWallet "4 questions", Fortune, ConsumerAffairs, Royal Mint rank. Ours already has 8 steps, buyer-pays section, ID, safety and tax. No gap, no task; position is authority.
+- "gold scams" 13 at 42.8 (/guides/how-to-avoid-gold-scams/ 77 at 56.3): Money, CFTC, Kiplinger, AARP, BullionVault. Gap: fake mine and gold-stock pitches, leveraged or financed buys, a Do and Don't table. P3 task to A02 after row 66 measure.
+- UK tax skipped: measure moved to 28 Dec (board). "halal gold investment" 16 at 70.4 next sweep.
