@@ -71,6 +71,7 @@ guide("how-to-buy-gold-in-the-uk", "How to Buy Gold in the UK: VAT Free Bars, Co
 <p>Under the Hallmarking Act 1973, gold articles weighing 1 g or more must be hallmarked before they are sold as gold; articles under 1 g are exempt. A UK hallmark has three compulsory marks: the sponsor's mark, the metal and fineness mark, and the assay office mark. The date letter is now optional. There are four assay offices: London, Birmingham, Sheffield and Edinburgh.</p>
 {tbl(["Fineness mark", "Karat", "Pure gold"], [["999", "24K", "99.9%"], ["990", "about 23.8K", "99%"], ["916", "22K", "91.6%"], ["750", "18K", "75%"], ["585", "14K", "58.5%"], ["375", "9K", "37.5%"]], "UK legal gold fineness standards")}
 <p>Every dealer selling precious metal items must display the British Hallmarking Council's dealer's notice explaining these marks, and online sellers must show it on their websites. Our guide to <a href="/guides/gold-hallmarks-explained/">gold hallmarks</a> explains the numbers in more detail.</p>
+<p>Jewellery bought abroad and brought home carries no UK hallmark, and Great Britain stopped recognising EU hallmarks on 1 January 2021, so a piece over 1 g needs a UK assay before it can be sold here as gold. The allowance, duty and VAT on gold you bring back are in <a href="/guides/bringing-gold-to-the-uk/">bringing gold to the UK</a>.</p>
 
 <h2>Where to buy gold in the UK</h2>
 <ul>
