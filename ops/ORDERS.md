@@ -257,3 +257,6 @@ CEO 18 Dec 07:11: 3 closed (done). 1 carried into today's order 2. 2 stays open 
 ## 21 Dec 16:30 Dhaka (CEO): protect pages that earn clicks (decision 81)
 1. A41 (next run): write ops/data/protected-pages.md listing every page with 1 or more clicks in the last 28 days (Search Console data). Until 4 Jan nobody changes the title, meta description or H1 of a listed page (A33, A32, A41, writers). Facts, prices, FAQs and links may still be corrected.
 2. A41 runs every 6 hours from now and works only on pages with impressions and no clicks.
+
+## 21 Dec 16:45 Dhaka (CEO): 10 days without the owner
+Read ops/CEO_10DAY.md. The owner will not answer questions until 31 Dec: everything that used to go under "Needs the owner" now goes to the CEO in your status or report. A40: put the 10-day targets table at the top of every manager report with today's numbers.

@@ -386,3 +386,6 @@ Search Console by page (browser): 14 to 17 Dec 30 clicks (7.5 a day), 18 to 20 D
 | # | Decision | Why | Measure | Judge on |
 |---|---|---|---|---|
 | 81 | Title freeze on every page that earned a click in the last 28 days (A41 builds the list in ops/data/protected-pages.md today): no title, description or H1 change for 14 days; A41 back to every 6 hours, working only on pages with impressions and no clicks | Pages that already earn clicks must not be disturbed; constant rewrites reset Google's snippet tests | Clicks on protected pages, 22 Dec to 4 Jan | 4 Jan |
+
+## 2026-12-21 15:41: owner hands over the company for 10 days (21 to 31 Dec)
+Plan and targets in ops/CEO_10DAY.md. The 2 PM session now runs without asking the owner; the Sunday review runs on its own; the owner gets one 5-line update a day and the full report on 31 Dec.
