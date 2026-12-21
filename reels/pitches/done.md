@@ -88,3 +88,4 @@
 - Wimbledon's golden trophies: gold or silver? (91.json, delivered 2026-12-21 slot 2)
 - His late wife's ring vanished for 8 years (92.json, delivered 2026-12-21 slot 8)
 - The Ballon d'Or: solid gold or brass? (93.json, delivered 2026-12-21 slot 3)
+- IN PROGRESS 2026-12-21 slot 4: Your 14K ring is allowed to be slightly under 14K
