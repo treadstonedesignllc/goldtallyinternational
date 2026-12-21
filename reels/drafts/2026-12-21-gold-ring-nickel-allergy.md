@@ -67,3 +67,7 @@ Music: "curious" bed at 9%. Tone: a friendly detective case. Tally clears gold o
 ## Fact check for A39 (no change asked)
 - "Pure 24 karat has no room for nickel" is true of the gold but 24K is soft (our 18 Dec draft): fine as stated, it does not recommend 24K rings.
 - "Cheaper pieces often hide nickel under a thin gold coat" matches DermNet's "base metal under gold or silver plating" for less expensive jewellery. Health line: the reel points to a dermatologist and gives no treatment advice. Good.
+
+## A38 voice pass (2026-12-21T12:41Z)
+- Scene 5: "was fine for years?" replaces "never bothered you for years?" (heard, "never ... for years" can sound like "not for years").
+- Scene 8: trimmed to 17 words, under 7 s: "Itchy? Ask what the other metal is. Pure 24 karat has no nickel. And ask a dermatologist." Cues ask, 24, dermatologist. unchanged. Total 125 words.

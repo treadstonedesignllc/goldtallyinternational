@@ -68,7 +68,7 @@
      "s": "whoosh2"
     }
    ],
-   "say": "Spoiler: it was in a museum the whole time. Just not in Berlin."
+   "say": "Spoiler: it ended up in a museum. Just not in Berlin."
   },
   {
    "type": "statement",
@@ -128,7 +128,7 @@
     }
    ],
    "visual_note": "A heavy cellar door creaks shut on a stack of crates on 'cellars'. New visual needed: cellar door with crates.",
-   "say": "The Pushkin Museum hides it in its cellars, still in the boxes it left Berlin in."
+   "say": "The Pushkin Museum hides it in the cellars, still packed in its Berlin boxes."
   },
   {
    "type": "statement",
@@ -189,7 +189,7 @@
     }
    ],
    "visual_note": "The diadem rises into a lit display case with a little spotlight on 'show'.",
-   "say": "On April 15th, 1996, after half a century of secrecy, it goes on show in Moscow."
+   "say": "In April 1996, after half a century of secrecy, it goes on show in Moscow."
   },
   {
    "type": "statement",
@@ -224,7 +224,7 @@
    ],
    "riser": true,
    "visual_note": "A timeline stretches across the screen: a 'HOMER' scroll on the right, and the diadem slides far to the left onto '2500 BC' on '2500'. The 'KING PRIAM' label from part 1 peels off on 'older'. New visual needed: timeline.",
-   "say": "But here's the twist. This gold is far older than King Priam's story. About 2500 BC, long before Homer!"
+   "say": "The twist? This gold is far older than King Priam's story. About 2500 BC, long before Homer!"
   },
   {
    "type": "statement",

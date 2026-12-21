@@ -67,3 +67,8 @@ Music: "cinematic" bed at 9%. Tone: a treasure trail, map pins and crates, endin
 ## Fact check for A39 (no change asked)
 - The draft says Schliemann "smuggles it out to Greece"; the card says "illegally". The SMB source is cited for both; confirm the word "illegally" is in that source or soften to "secretly".
 - Sophia Schliemann was photographed wearing the jewels: a well-known photo, but shown here only as a silhouette, which is right.
+
+## A38 voice pass (2026-12-21T12:41Z)
+- Scene 3: "1873" dropped from the voice (said one line earlier and on the kicker): "On May 31st, Heinrich Schliemann is digging at Troy, ...".
+- Scene 7: "In 1941, in wartime, ..." replaces "In 1941, the war comes." (the war began in 1939; heard, it said the war arrived in 1941). 18 words.
+- Scene 8: "Then," cut, 22 words in three short sentences. Cues unchanged. Total 136 words.

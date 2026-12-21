@@ -163,7 +163,7 @@
     }
    ],
    "visual_note": "Second hook (about 16 to 20 s): 'But' on screen. A calendar flips pages fast beside the ring, the ring still shining white.",
-   "say": "But what if your white gold ring never bothered you for years?"
+   "say": "But what if your white gold ring was fine for years?"
   },
   {
    "type": "story",
@@ -265,7 +265,7 @@
      "s": "ding"
     }
    ],
-   "say": "If gold makes you itch, ask what the other metal is. Pure 24 karat has no room for nickel. And ask a dermatologist."
+   "say": "Itchy? Ask what the other metal is. Pure 24 karat has no nickel. And ask a dermatologist."
   },
   {
    "type": "end",

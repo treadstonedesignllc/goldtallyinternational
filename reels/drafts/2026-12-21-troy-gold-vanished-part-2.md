@@ -16,7 +16,7 @@ Music: "curious" bed at 9%. Tone: the case is solved, then the label on the case
 - Clutter risk: the title is three lines with "go?" alone on line 3; "Troy's gold vanished in 1945. Where?" fits two lines. The caption band crosses Tally: raise him, as in part 1.
 
 ## Scene 2: Spoiler (story, bubble), about 5 s, 13 words
-- On screen: Tally centre, thinking; bubble "Spoiler: it was in a museum the whole time. Just not in Berlin."
+- On screen: Tally centre, thinking; bubble "Spoiler: it ended up in a museum. Just not in Berlin." (A38 voice pass)
 - Moves: on "museum" a small museum front pops behind Tally; on "Berlin." a "Berlin" pin gets a red cross.
 - SFX: pop on "museum"; whoosh2 on "Berlin.".
 - Clutter risk: at 14.0 s the bubble shows a stray small "Berlin." floating right of the typed text (typing artefact, seen before in the 14K draft). Check that frame in the render.
@@ -66,3 +66,9 @@ Music: "curious" bed at 9%. Tone: the case is solved, then the label on the case
 ## Fact check for A39 (no change asked)
 - "Far older than King Priam's story": Homer's Troy is usually placed around 1200 BC, the hoard about 2500 BC (CSM). The voice says "about": keep it.
 - "48 years" from 1945 to 1993 is correct.
+
+## A38 voice pass (2026-12-21T12:41Z)
+- Scene 2: "it ended up in a museum" replaces "it was in a museum the whole time" (it sat in a Berlin bunker first).
+- Scene 4: "hides it in the cellars, still packed in its Berlin boxes" (no triple "in", no line ending on "in").
+- Scene 6: "In April 1996" (the kicker keeps 15 April; one number less in one breath).
+- Scene 7: A37's trim taken, keeping "King Priam's story": 16 words, under 7 s. Cues unchanged. Total 120 words.

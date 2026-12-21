@@ -99,7 +99,7 @@
     }
    ],
    "visual_note": "A trench in a hillside; a gold diadem rises out of the soil with a 'TROY 1873' tag on 'gold'. New visual needed: dig trench with rising diadem.",
-   "say": "On May 31st, 1873, Heinrich Schliemann digs at Troy, in today's Turkey, and finds a hoard of gold."
+   "say": "On May 31st, Heinrich Schliemann is digging at Troy, in today's Turkey, and finds a hoard of gold."
   },
   {
    "type": "statement",
@@ -215,7 +215,7 @@
     }
    ],
    "visual_note": "The crate slides into a round steel safe door on 'safe', then into a thick grey concrete tower beside a zoo gate on 'bunker'. New visual needed: safe door and concrete flak tower.",
-   "say": "In 1941, the war comes. The best pieces go into a bank safe, then a bunker by Berlin Zoo."
+   "say": "In 1941, in wartime, the best pieces go into a bank safe, then a bunker by Berlin Zoo."
   },
   {
    "type": "statement",
@@ -250,7 +250,7 @@
    ],
    "riser": true,
    "visual_note": "Cliffhanger: the bunker door swings open on an empty floor with the crate's dusty outline on 'gone'; a big '?' on 'Where'; a gold 'PART 2' tag slides in on 'Part 2'.",
-   "say": "Then, in May 1945, the war ends, and the gold is gone. Where did it go? Part 2 is next on my page."
+   "say": "In May 1945, the war ends, and the gold is gone. Where did it go? Part 2 is next on my page."
   },
   {
    "type": "end",
