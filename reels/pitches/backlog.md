@@ -91,7 +91,7 @@ Added 2026-12-21 by A13: pitches 123 to 132, every source opened today (web fetc
 - Visuals: a galleon at anchor, British sails on the horizon, a flash and a fireball on "exploded"; a yellow robot sub gliding into blackness past a depth counter to 600 m (part 2); a torch beam on a bronze cannon where a carved dolphin glints on "dolphins", then four flags tugging at one gold coin on "claim".
 - Note: HISTORY says the find was announced in 2014; Smithsonian and Live Science say 2015: use 2015 (two sources). Never give the treasure's value (sources give 4 to 20 billion dollars; it is an estimate). Never say who owns it. Keep apart from 52.json and #31 (ship of gold, SS Central America).
 
-### 130. [practical] Your gold ring can still give you a nickel allergy (added 2026-12-21) pattern: practical
+### 130. [practical] Your gold ring can still give you a nickel allergy (added 2026-12-21) pattern: practical DRAFTED reels/drafts/2026-12-21-gold-ring-nickel-allergy.json
 - Format: practical, jewellery people wear every day (worldwide), channel IG.
 - Hook: Gold isn't the problem. The nickel hiding in it can be.
 - Learns: Nickel allergy is the most common jewellery allergy, and it usually starts with earrings and other jewellery. White gold is usually made by alloying gold with nickel, and cheaper jewellery often has a nickel base metal plated with gold or silver. Once the allergy starts it usually lasts for many years, often for life.
