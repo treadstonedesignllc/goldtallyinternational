@@ -9,10 +9,17 @@ YT, IG and TikTok are views; Pinterest is impressions. "Normal median" is the me
 | Date | NN | Title | Hook (frame 1) | Format | Words / length | Age | YT | IG | TikTok | Pinterest | Normal median YT / IG (same day, same age) | x normal YT / IG | YT avg view % |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-19 | 76 | Tut's mask or his coffin: which has more gold? | "Mask or coffin: which has more gold?" (both objects on screen) | Guess first, famous name, impossible number | 107 / 37.6 s | **12.0 h** (20 Dec 01:32Z) | **63** | **155** | 0 | 0 | 4.2 / 96 | **15x / 1.6x** | channel only (see note) |
-| 2026-12-19 | 76 | | | | | 21 h (pull of 20 Dec about 10:40Z, read 21 Dec 07:23) | pending | pending | pending | pending | pending | pending | |
+| 2026-12-19 | 76 | | | | | **21.1 h** (20 Dec 10:37Z) | **63** (flat since 12 h) | **163** | 0 | 0 | 6.5 / 137 | **9.7x / 1.2x** | channel only |
 | 2026-12-19 | 76 | | | | | 69 h (pull of 22 Dec about 10:40Z, read 23 Dec 07:23) | pending | pending | pending | pending | pending | pending | |
+| 2026-12-20 | 84 | You or your phone: who has more gold? | "You or your phone: more gold?" (human outline and phone on plinths) | Guess first, object the viewer owns (phone) plus the human body, impossible ratio (over 100x) | 99 / 40.7 s, reveal at word 48 (48%) | 12 h (pull of 21 Dec about 01:35Z) | pending: the 21 Dec morning pull had not run by 01:51Z (last run 20 Dec 10:35Z) | pending | pending | pending | pending | pending | |
+| 2026-12-20 | 84 | | | | | 21 h (pull of 21 Dec about 10:40Z, read 22 Dec 07:23) | pending | pending | pending | pending | pending | pending | |
+| 2026-12-20 | 84 | | | | | 69 h (pull of 23 Dec about 10:40Z, read 24 Dec 07:23) | pending | pending | pending | pending | pending | pending | |
 
 Reel 76 at 12 h, detail: YT 63 views, 0 likes, 0 comments. IG 155 views, reach 142, 0 likes, 0 comments, 0 shares, 0 saves. TikTok 0, Pinterest 0 (same as every reel).
+
+**Reel 76 at 21 h (verdict, read 21 Dec): no breakout.** YT 63 views, unchanged since 12 h; the same-day normal reels kept growing in the same 9 hours (#72 10 to 17, #71 7.5 to 10.5, #74 29.5 to 32), so YouTube data did refresh and #76 simply stopped. IG 155 to 163 (+5%). Still 0 likes, 0 comments, 0 shares, 0 saves on 226 views. Versus the day: YT 9.7x the median of 6.5 (just under the 10x win bar) and 2.0x the best normal reel (#74, 32); IG 1.2x the median of 137 and well below #70 rose gold (282 at the same age). Breakout bar (1,000 YT or 500 IG by 21 h) missed by 16x and 3x. Shape: one burst in the first 12 h, then nothing. Compare #38 bacteria (0 at 4 h, 993 at 28 h): the only kind of reel that has had a second wave.
+
+Same-day normal reels at 21.1 h (interpolated), YT: #68 4.2, #69 0.5, #70 6.5, #71 10.5, #72 17.1, #73 6.5, #74 32. IG: #70 282, #72 137, #73 133.
 
 Same-day normal reels at 12 h (posted 19 Dec Dhaka, interpolated), YT: #68 gold windows 2.0, #69 pink fungus 0.8, #70 rose gold 3.5, #71 goddess doll 7.5, #72 one-atom gold 10.0, #73 gold injections 4.2, #74 NBA trophy 29 (10.5 h, posted 90 minutes after #76). IG (only 3 posted there): #70 218, #72 96, #73 89.
 - YT: 15x the day's median and 2.2x the best normal reel of the day (#74). By our bar (10x = win) a **provisional YT win**; at 63 it is far from a breakout (1,000 by 21 h). The 21 h reading decides it: #38 bacteria went from 0 at 4 h to 993 at 28 h, so a jump is still possible.
@@ -30,7 +37,8 @@ Same-day normal reels at 12 h (posted 19 Dec Dhaka, interpolated), YT: #68 gold 
 | 16 Dec | 4.3 | 5.0 | 5.0 | 6.9 | 9.5 | 11.0 | 7 |
 | 17 Dec | 2.0 | 2.9 | 4.0 (n4) | 2.5 | 7.5 | 5.5 (n4) | 7 (IG 6) |
 | 18 Dec | 1.1 | 2.8 | not yet | 11.4 (n3) | 15.0 (n3) | not yet | 7 (IG 3) |
-| 19 Dec | 4.2 | 6.2 (n4) | not yet | 96.2 (n3) | 302 (n1) | not yet | 7 normal (IG 3) + viral #76 |
+| 19 Dec | 4.2 | 7.2 (n6) | not yet | 96.2 (n3) | 138.2 (n3) | not yet | 7 normal (IG 3) + viral #76 |
+| 20 Dec | not yet (n2 at 12 h: #75 11, #77 5) | not yet | not yet | not yet (#78 188 at 10.6 h) | not yet | not yet | 7 normal (IG 4) + viral #84 |
 
 (Method changed on 20 Dec from raw nearest readings to interpolation, so 13 to 17 Dec differ slightly from the 19 Dec table.)
 
