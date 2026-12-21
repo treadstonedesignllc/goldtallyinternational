@@ -77,7 +77,7 @@ for _lbl, _r24 in (("National rate (APGJSA)", _fs_apg), ("Karachi board", _fs_bo
         _fs_bill.append([_lbl, f"{_m}%", f"Rs {_gv:,.0f}", f"Rs {_mk:,.0f}", f"Rs {_gv + _mk:,.0f}"])
 _fs_bill_gap = (_fs_board - _fs_apg) * _fs_r22 * 2
 
-guide("gold-rate-in-faisalabad-today", "Gold Rate in Faisalabad Today: 24K, 22K per Tola, Rail Bazaar", "Gold rate in Faisalabad",
+guide("gold-rate-in-faisalabad-today", "Gold Rate in Faisalabad Today: 24K, 22K per Tola", "Gold rate in Faisalabad",
       "Gold rate in Faisalabad today per tola: the association rate against the board shops quote, Rail Bazaar, pathoor gold and making charges.",
       "tola", 8, live("PKR", "Faisalabad") + featured("gold-rate-in-faisalabad-today") + EX + f'''
 {_fs_latest()}
@@ -114,7 +114,7 @@ guide("gold-rate-in-faisalabad-today", "Gold Rate in Faisalabad Today: 24K, 22K 
 <p>PakBiz lists Faisalabad shops including Murad Jewellers and Ikram Jewellers and says their rates are usually close to the citywide rate.</p>
 
 <h2>Who represents Faisalabad jewellers</h2>
-<p>The Pakistan Gems and Jewellery Development Company lists the Gems and Jewellery Association Faisalabad in its directory of local associations, with Muhammad Ali Rana as president and an office at Farhat Ali Jewellers, Main Satiana Road. The national rate itself comes from the All Pakistan Sarafa Gems and Jewellers Association, which on Tuesday 16 June 2026 issued no daily rate at all because a nationwide strike against Federal Board of Revenue raids had suspended trading (Dawn, 17 June 2026). On such days, any "today's rate" a site shows is an older figure or a board.</p>
+<p>The Pakistan Gems and Jewellery Development Company lists the Gems and Jewellery Association Faisalabad in its directory of local associations, with an office at Farhat Ali Jewellers, Main Satiana Road. The national rate itself comes from the All Pakistan Sarafa Gems and Jewellers Association, which on Tuesday 16 June 2026 issued no daily rate at all because a nationwide strike against Federal Board of Revenue raids had suspended trading (Dawn, 17 June 2026). On such days, any "today's rate" a site shows is an older figure or a board.</p>
 <p>Faisalabad jewellers are also on the tax authority's list. In September 2025 the FBR served notices on jewellers in Rawalpindi, Islamabad, Faisalabad and Multan asking them to explain their tax affairs; Daily Times reported that of about 60,000 jewellers the FBR had data on, only 21,000 were registered with it and 10,524 had filed returns, and that a first list of 900 Punjab jewellers was prepared for action. A registered shop issues a proper sales tax invoice; ask for one.</p>
 
 <h2>Making charges and a sample bill</h2>
@@ -131,7 +131,7 @@ guide("gold-rate-in-faisalabad-today", "Gold Rate in Faisalabad Today: 24K, 22K 
 <p>Our guide to <a href="/guides/how-to-get-the-best-price-selling-gold-jewellery/">getting the best price for gold jewellery</a> shows how to check an offer against melt value.</p>
 
 <h2>Purity and testing</h2>
-<p>We found no public hallmarking or assay office for gold in Faisalabad,. Ask for an electronic or XRF test reading before you pay, have the karat written on the receipt, and for a large purchase get a second test at another shop. Our guide on <a href="/guides/how-to-tell-if-gold-is-real/">how to tell if gold is real</a> explains what each test shows. If you are bringing jewellery home from the Gulf, the allowance and duty are in our guide to <a href="/guides/bringing-gold-to-pakistan/">how much gold you can bring to Pakistan</a>. Other city pages: <a href="/guides/gold-rate-in-lahore-today/">Lahore</a>, <a href="/guides/gold-rate-in-karachi-today/">Karachi</a> and <a href="/guides/gold-rate-in-islamabad-today/">Islamabad</a>.</p>''',
+<p>We found no public hallmarking or assay office for gold in Faisalabad. Ask for an electronic or XRF test reading before you pay, have the karat written on the receipt, and for a large purchase get a second test at another shop. Our guide on <a href="/guides/how-to-tell-if-gold-is-real/">how to tell if gold is real</a> explains what each test shows. If you are bringing jewellery home from the Gulf, the allowance and duty are in our guide to <a href="/guides/bringing-gold-to-pakistan/">how much gold you can bring to Pakistan</a>. Other city pages: <a href="/guides/gold-rate-in-lahore-today/">Lahore</a>, <a href="/guides/gold-rate-in-karachi-today/">Karachi</a> and <a href="/guides/gold-rate-in-islamabad-today/">Islamabad</a>.</p>''',
       faqs=[("What is the gold rate in Faisalabad today?", _fs_latest("faq")),
             ("Is gold cheaper in Faisalabad than in Lahore or Karachi?", "Not by much. On todaygoldrate.pk at 10:30 am on 21 December 2026, 24K was Rs 403,100 a tola in Faisalabad, Rs 403,000 in Karachi and Rs 402,700 in Lahore. Peshawar was the exception at Rs 414,700."),
             ("Where is the gold market in Faisalabad?", "The traditional one is Rail Bazaar, one of the eight bazaars around the Clock Tower (Ghanta Ghar). Branded showrooms are on Susan Road and around D Ground."),
