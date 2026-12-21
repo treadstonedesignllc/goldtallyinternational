@@ -959,6 +959,70 @@ function nobelMedalMarkup(id, r, tone) { // a generic prize medal centred on 0,0
   m += `<path d="M${-r * .62} ${-r * .5} A${r * .8} ${r * .8} 0 0 1 ${-r * .05} ${-r * .8}" fill="none" stroke="#FFFFFF" stroke-width="${5 * k}" stroke-linecap="round" opacity=".6"/>`;
   return m;
 }
+// ballon (93.json): a generic golden football trophy ball (centre 0,0, radius R) with engraved panel seams, and a generic pyrite block (base centre 0,0, top about -110). No lettering, no logos.
+const BL_PAL = { gold: ["#FFF3C4", "#F0C75A", "#B07D22", "#7A5210"], brass: ["#F1DE9A", "#CDAE55", "#8E7528", "#5C4A16"], pyrite: ["#F2E6A8", "#C9B866", "#857636", "#4E4520"] };
+function blSeamPaths(R) {
+  const P = (a, r) => [Math.cos(a * Math.PI / 180) * r, Math.sin(a * Math.PI / 180) * r];
+  const f = (p) => p[0].toFixed(1) + " " + p[1].toFixed(1);
+  const out = [];
+  const c = [0, 1, 2, 3, 4].map(k => P(-90 + 72 * k, R * .3));
+  out.push("M" + c.map(f).join(" L") + "Z");
+  const sp = [0, 1, 2, 3, 4].map(k => P(-90 + 72 * k, R * .56));
+  c.forEach((v, k) => out.push("M" + f(v) + " L" + f(sp[k])));
+  [0, 1, 2, 3, 4].forEach(k => {
+    const a = -54 + 72 * k, oc = P(a, R * .8);
+    const pts = [0, 1, 2, 3, 4].map(j => { const b = a + 180 + 72 * j; return [oc[0] + Math.cos(b * Math.PI / 180) * R * .22 * (j === 0 ? 1 : 1), oc[1] + Math.sin(b * Math.PI / 180) * R * .22]; });
+    out.push("M" + pts.map(f).join(" L") + "Z");
+    out.push("M" + f(sp[k]) + " L" + f(pts[0]) + " M" + f(sp[(k + 1) % 5]) + " L" + f(pts[0]));
+    const nx = P(a + 36, R * 1.02); out.push("M" + f(sp[(k + 1) % 5]) + " L" + f(nx));
+  });
+  return out;
+}
+function ballonBallMarkup(n, metal, R, seamCls) {
+  const p = BL_PAL[metal] || BL_PAL.gold; R = R || 100;
+  let m = '<defs><radialGradient id="blb' + n + '" cx=".36" cy=".3" r=".85"><stop offset="0" stop-color="' + p[0] + '"/><stop offset=".5" stop-color="' + p[1] + '"/><stop offset="1" stop-color="' + p[2] + '"/></radialGradient>' +
+    '<clipPath id="blc' + n + '"><circle r="' + R + '"/></clipPath></defs>';
+  m += '<circle r="' + (R + 5) + '" fill="' + p[3] + '"/><circle r="' + R + '" fill="url(#blb' + n + ')"/>';
+  if (seamCls !== "none") m += '<g clip-path="url(#blc' + n + ')" fill="none" stroke="' + p[3] + '" stroke-width="' + (R * .045).toFixed(1) + '" stroke-linejoin="round" stroke-linecap="round" opacity=".8">' +
+    blSeamPaths(R).map(d => '<path' + (seamCls ? ' class="' + seamCls + '" pathLength="100"' : '') + ' d="' + d + '"/>').join("") + '</g>';
+  m += '<path d="M' + (-R * .62) + ' ' + (-R * .42) + ' A' + (R * .78) + ' ' + (R * .78) + ' 0 0 1 ' + (-R * .1) + ' ' + (-R * .76) + '" fill="none" stroke="#FFFFFF" stroke-width="' + (R * .09).toFixed(1) + '" stroke-linecap="round" opacity=".55"/>';
+  return m;
+}
+function pyriteBlockMarkup(n, w) {
+  w = w || 220; const k = w / 220;
+  // a rough grey rock with pale brassy pyrite cubes growing out of it at different angles (base centre 0,0, top about -110)
+  const cubes = [[-72, -52, 50, -14], [-8, -78, 66, 8], [64, -54, 52, 18], [-48, -18, 40, 24], [30, -20, 44, -10], [96, -22, 30, -22], [-100, -16, 28, 12]];
+  let m = '<defs><linearGradient id="pyt' + n + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F4EDC0"/><stop offset="1" stop-color="#C8BC78"/></linearGradient>' +
+    '<linearGradient id="pys' + n + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BDB070"/><stop offset="1" stop-color="#8C8048"/></linearGradient>' +
+    '<linearGradient id="pyk' + n + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5C5850"/><stop offset="1" stop-color="#2C2A26"/></linearGradient></defs><g transform="scale(' + k.toFixed(3) + ')">';
+  m += '<path d="M-124 0 L-120 -30 L-96 -46 L-70 -40 L-40 -60 L10 -54 L50 -70 L92 -48 L118 -36 L124 0Z" fill="url(#pyk' + n + ')" stroke="#1C1A16" stroke-width="4" stroke-linejoin="round"/>' +
+    '<path d="M-100 -20 L-70 -26 M-20 -30 L20 -24 M60 -40 L96 -30" stroke="#7A766C" stroke-width="3" opacity=".6"/>';
+  cubes.forEach(([x, y, s, r]) => {
+    const h = s / 2, d = s * .3;
+    m += '<g transform="translate(' + x + ' ' + y + ') rotate(' + r + ')">' +
+      '<path d="M' + (-h) + ' ' + (-h + d) + ' L' + (-h + d) + ' ' + (-h) + ' L' + (h + d) + ' ' + (-h) + ' L' + h + ' ' + (-h + d) + 'Z" fill="url(#pyt' + n + ')" stroke="#4E4520" stroke-width="2.5" stroke-linejoin="round"/>' +
+      '<path d="M' + h + ' ' + (-h + d) + ' L' + (h + d) + ' ' + (-h) + ' L' + (h + d) + ' ' + (h - d) + ' L' + h + ' ' + h + 'Z" fill="#6E6436" stroke="#4E4520" stroke-width="2.5" stroke-linejoin="round"/>' +
+      '<rect x="' + (-h) + '" y="' + (-h + d) + '" width="' + s + '" height="' + (s - d) + '" fill="url(#pys' + n + ')" stroke="#4E4520" stroke-width="2.5"/>' +
+      [.25, .45, .65, .85].map(f => '<path d="M' + (-h + 3) + ' ' + (-h + d + (s - d) * f).toFixed(1) + ' L' + (h - 3) + ' ' + (-h + d + (s - d) * f).toFixed(1) + '" stroke="#5E5528" stroke-width="1.4" opacity=".45"/>').join("") +
+      '<path d="M' + (-h + 4) + ' ' + (-h + d + 4) + ' L' + (-h + 4) + ' ' + (h - 6) + '" stroke="#FFFFF0" stroke-width="2.5" opacity=".7" stroke-linecap="round"/></g>';
+  });
+  m += '</g>';
+  return m;
+}
+function ballonPropMarkup() {
+  const tag = (cls, x, y, w, fill, ink, txt, tcls) => '<g class="' + cls + '" opacity="0"><rect x="' + (x - w / 2) + '" y="' + (y - 24) + '" width="' + w + '" height="48" rx="24" fill="' + fill + '" stroke="#1B120C" stroke-width="3"/><text class="' + tcls + '" x="' + x + '" y="' + (y + 11) + '" text-anchor="middle" font-family="Inter" font-weight="900" font-size="30" fill="' + ink + '">' + '</text></g>';
+  return '<defs><radialGradient id="pblg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".8"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient>' +
+    '<clipPath id="pblL"><rect x="-130" y="-130" width="130" height="260"/></clipPath><clipPath id="pblR"><rect x="0" y="-130" width="130" height="260"/></clipPath></defs>' +
+    '<ellipse class="blglow" cx="200" cy="190" rx="190" ry="180" fill="url(#pblg)" opacity=".4"/>' +
+    '<g transform="translate(200 352)">' + pyriteBlockMarkup("pbp", 230) + '</g>' +
+    '<g class="blcore" opacity="0"><ellipse cx="200" cy="186" rx="4" ry="104" fill="#CDAE55" stroke="#5C4A16" stroke-width="3"/></g>' +
+    '<g class="blhalfL"><g transform="translate(200 186)"><g clip-path="url(#pblL)">' + ballonBallMarkup("pbl", "gold", 104) + '</g><ellipse class="blfaceL" cx="0" cy="0" rx="0" ry="104" fill="#B8963E" stroke="#4A3A10" stroke-width="3"/></g></g>' +
+    '<g class="blhalfR"><g transform="translate(200 186)"><g clip-path="url(#pblR)">' + ballonBallMarkup("pbr", "gold", 104) + '</g><ellipse class="blfaceR" cx="0" cy="0" rx="0" ry="104" fill="#B8963E" stroke="#4A3A10" stroke-width="3"/></g></g>' +
+    tag("bltagA", 92, 40, 170, "#F0C75A", "#1B120C", "", "bltxtA") + tag("bltagB", 308, 40, 170, "#CDAE55", "#1B120C", "", "bltxtB") +
+    tag("bltagC", 200, 382, 260, "#1F3A68", "#FFE7A0", "", "bltxtC") +
+    '<g class="blq" opacity="0"><circle cx="200" cy="40" r="30" fill="#E5534B" stroke="#FFFFFF" stroke-width="4"/><text x="200" y="53" text-anchor="middle" font-family="Inter" font-weight="900" font-size="38" fill="#FFFFFF">?</text></g>';
+}
+
 function prop(type, label) {
   const lab = label ? `<text x="200" y="380" text-anchor="middle" font-family="Inter" font-weight="800" font-size="40" fill="#F7F1E3">${label}</text>` : "";
   const P = {
@@ -1098,6 +1162,7 @@ function prop(type, label) {
       `<ellipse cx="90" cy="310" rx="16" ry="7" fill="#8A6040" opacity=".6"/><ellipse cx="250" cy="320" rx="20" ry="8" fill="#8A6040" opacity=".6"/>` +
       `<path class="mrstar" d="M0 -22 L5 -5 L22 0 L5 5 L0 22 L-5 5 L-22 0 L-5 -5Z" fill="#FFFFFF" opacity=".8"/>` +
       `<g class="mrtag" opacity="0"><circle cx="330" cy="70" r="30" fill="#E5534B" stroke="#FFFFFF" stroke-width="4"/><text x="330" y="83" text-anchor="middle" font-family="Inter" font-weight="900" font-size="38" fill="#FFFFFF">?</text></g>`,
+    ballonsplit: ballonPropMarkup(),
     tennispair: `<defs><radialGradient id="ptpg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".8"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
       `<path d="M8 0 L-30 400 L140 400Z" fill="#FFF6D0" opacity=".07"/><path d="M392 0 L260 400 L430 400Z" fill="#FFF6D0" opacity=".07"/>` +
       `<ellipse class="tpglowL" cx="72" cy="270" rx="80" ry="100" fill="url(#ptpg)" opacity=".35"/><ellipse class="tpglowR" cx="334" cy="262" rx="78" ry="78" fill="url(#ptpg)" opacity=".35"/>` +
