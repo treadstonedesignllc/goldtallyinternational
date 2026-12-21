@@ -284,7 +284,7 @@ def hub():
         rows += f"<tr><th scope=row><b>{c}</b> {nm} <small>{n}</small></th>{cells}</tr>"
     table = (f'<div class="card"><h2 style="margin-bottom:8px">Silver price in 36 currencies</h2><p class="muted small">Pure silver per gram, sterling (925) per gram, per troy ounce and per kilo. <span data-sstamp-text></span></p>'
              f'<div class="tbl-scroll" style="overflow-x:auto"><table class="tbl" data-silver-table><thead><tr><th scope=col>Country</th><th scope=col>999 per gram</th><th scope=col>925 per gram</th><th scope=col>Per troy oz</th><th scope=col>Per kilo</th></tr></thead><tbody>{rows}</tbody></table></div></div>')
-    faqs = ([("What is the silver price per ounce today?", f"At the last reported price ({_d()}), spot silver was {fmt(SREF['oz'], 'USD')} per troy ounce of pure silver, or {fmt(per_g('USD'), 'USD')} per gram. The board on this page shows the live figure with its time.")] if ok else []) + [
+    faqs = ([("What is the silver rate today per ounce, gram and kilo?", f"At the last reported price ({_d()}), spot silver was {fmt(SREF['oz'], 'USD')} per troy ounce of pure silver, {fmt(per_g('USD'), 'USD')} per gram and {fmt(per_g('USD') * 1000, 'USD', 0)} per kilo. The board on this page shows the live figure with its time, and the table gives it in 36 currencies.")] if ok else []) + [
         ("What is the difference between 999 and 925 silver?", "999 (fine silver) is 99.9% silver and is used for bars and bullion coins. 925 (sterling) is 92.5% silver with copper or other metals for strength, and is used for jewellery and cutlery. Per gram, 925 holds 7.4% less silver than 999."),
         ("Why is the silver price in shops higher than spot?", "Spot is the price of the metal alone. Shops and dealers add a premium for making, distribution and their margin, and many countries add VAT or GST on silver, which unlike investment gold is often not exempt.")] + GENERIC_FAQ
     body = f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>Silver price today (per gram, ounce and kilo)</h1><p class="lede">{lede}</p></div></div></section>
@@ -297,8 +297,12 @@ def hub():
 <div><h2 style="margin-bottom:12px">Questions</h2>{_faq_html(faqs)}</div></div></section>
 <section class="band"><div class="wrap"><div class="sec-head"><div><h2>Silver price by country</h2></div></div>{_chips()}
 <div class="sec-head mt2"><div><h2>Gold tools</h2></div></div>{tool_grid(lambda x: x)}</div></section>'''
-    page("/silver-price/", "Silver Price Today: Per Gram, Ounce and Kilo, Live",
-         "Silver price today per gram, troy ounce and kilo in 36 currencies, for 999 and 925 silver, updated live with the time and source of every figure.",
+    # Dated description (A41, 21 Dec, queue row 139): built each day from the reference price.
+    desc = (f"{SREF['updated'].strftime('%d %b').lstrip('0')}: spot silver {fmt(SREF['oz'], 'USD')} an ounce, {fmt(per_g('USD'), 'USD')} a gram, "
+            f"{fmt(per_g('USD') * 1000, 'USD', 0)} a kilo. Silver rate today in 36 currencies, 999 and 925 per gram, with source and time.") if ok else \
+        "Silver price today per gram, troy ounce and kilo in 36 currencies, for 999 and 925 silver, updated live with the time and source of every figure."
+    page("/silver-price/", "Silver Price Today: Silver Rate Per Ounce, Gram and Kilo",
+         desc,
          body, schema=_schema(faqs), crumbs=[(None, "Silver price")], nav="price", priority="0.9")
 
 

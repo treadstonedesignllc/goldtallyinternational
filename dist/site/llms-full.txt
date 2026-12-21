@@ -159,7 +159,7 @@ Each line repeats the first statement of the live silver page: the value of pure
 - [9ct Gold Price per Gram Today: 9K (375) in GBP, AUD, USD](https://www.goldtallyinternational.com/gold-price/9k/): 9ct gold price today: live 9K (375) price per gram, 10 grams and ounce in pounds, Australian dollars and 36 currencies, with a worked 9ct chain example.
 
 ## Live silver prices
-- [Silver Price Today: Per Gram, Ounce and Kilo, Live](https://www.goldtallyinternational.com/silver-price/): Silver price today per gram, troy ounce and kilo in 36 currencies, for 999 and 925 silver, updated live with the time and source of every figure.
+- [Silver Price Today: Silver Rate Per Ounce, Gram and Kilo](https://www.goldtallyinternational.com/silver-price/): 20 Dec: spot silver $42.91 an ounce, $1.38 a gram, $1,379 a kilo. Silver rate today in 36 currencies, 999 and 925 per gram, with source and time.
 - [Silver Price Today in the USA: Per Ounce, Gram, Kilo](https://www.goldtallyinternational.com/silver-price/usd/): Silver price today in US dollars per troy ounce, gram and kilo, for 999, 925 sterling and 900 coin silver, with the date and source of every figure.
 - [Silver Rate Today in India: Per Gram, 10 g and Kg](https://www.goldtallyinternational.com/silver-price/inr/): Silver rate today in rupees per gram, 10 grams and kilo, for 999 and 925 silver, with import duty explained and the date and source of every figure.
 - [Silver Rate Today in Pakistan: Per Tola and 10 Gram](https://www.goldtallyinternational.com/silver-price/pkr/): Silver rate today in Pakistani rupees per tola, 10 grams and kilo, with the sarafa rate explained and the date and source of every figure.
