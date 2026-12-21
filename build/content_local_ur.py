@@ -168,7 +168,7 @@ def pkr_page():
 <li><a href="/gold-price/pkr/">Gold rate in Pakistan</a>: اس صفحے کا انگریزی ورژن، پچھلے دس دن کے ریٹ کے ساتھ۔</li>
 <li><a href="/guides/how-to-buy-gold-in-pakistan/">How to buy gold in Pakistan</a>: تولہ ریٹ، ٹیسٹ اور رسید (انگریزی میں)۔</li>
 <li><a href="/guides/bringing-gold-to-pakistan/">How much gold can I bring to Pakistan?</a>: ایئرپورٹ کے قواعد (انگریزی میں)۔</li>
-<li><a href="/guides/gold-rate-in-karachi-today/">Gold rate in Karachi</a>، <a href="/guides/gold-rate-in-lahore-today/">Gold rate in Lahore</a> اور <a href="/guides/gold-rate-in-islamabad-today/">Gold rate in Islamabad</a>: شہروں کے بازار (انگریزی میں)۔</li>
+<li><a href="/guides/gold-rate-in-karachi-today/">Gold rate in Karachi</a>، <a href="/guides/gold-rate-in-lahore-today/">Gold rate in Lahore</a>، <a href="/guides/gold-rate-in-islamabad-today/">Gold rate in Islamabad</a> اور <a href="/guides/gold-rate-in-peshawar-today/">Gold rate in Peshawar</a>: شہروں کے بازار (انگریزی میں)۔</li>
 <li><a href="/silver-price/pkr/">Silver rate in Pakistan</a>: چاندی فی تولہ اور 10 گرام (انگریزی میں)۔</li>
 <li><a href="/tools/zakat-on-gold-calculator/">Zakat on gold calculator</a>: نصاب اور 2.5% ہر قدم کے ساتھ (انگریزی میں)۔</li>
 </ul>
