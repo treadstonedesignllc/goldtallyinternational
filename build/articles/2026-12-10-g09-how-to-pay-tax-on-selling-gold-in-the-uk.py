@@ -47,12 +47,12 @@ _rows = [
     ["Gold bracelet", "£7,000", "£4,000", "£3,000", money(_chat_gain(7000, 4000), "GBP") + ": capped at 5/3 of £1,000"],
 ]
 
-guide("how-to-pay-tax-on-selling-gold-in-the-uk", "Is Gold Tax Free in the UK? Capital Gains Tax on Gold", "Tax on gold UK",
-      "Is gold tax free in the UK? Sovereigns and Britannias are free of CGT, bars, Krugerrands and jewellery can be taxed at 18% or 24%, with worked examples.",
+guide("how-to-pay-tax-on-selling-gold-in-the-uk", "Do You Pay Tax on Gold in the UK? Capital Gains Tax Rules", "Tax on gold UK",
+      "Do you pay tax on gold in the UK? Sovereigns and Britannias are free of CGT; bars, Krugerrands and jewellery can be taxed at 18% or 24%. Worked examples.",
       "sell", 8, EX + f'''
-<p><strong>Gold is only partly tax free in the UK. Gains on gold sovereigns minted in 1837 or later and on Britannia gold coins are free of capital gains tax, because HMRC treats them as sterling currency. Gains on gold bars, foreign coins such as the Krugerrand, and jewellery can be taxed at 18% or 24% once your total gains for the year pass the £3,000 annual exempt amount.</strong> Jewellery sold for £6,000 or less is covered by the personal possessions rules, but foreign gold coins are not. When you buy, investment gold (bars of 995 fineness or more and qualifying coins) is exempt from VAT under HMRC VAT Notice 701/21, while jewellery carries VAT.</p>
+<p><strong>Whether you pay tax on gold in the UK depends on what you sell, because gold is only partly tax free. Gains on gold sovereigns minted in 1837 or later and on Britannia gold coins are free of capital gains tax, because HMRC treats them as sterling currency. Gains on gold bars, foreign coins such as the Krugerrand, and jewellery can be taxed at 18% or 24% once your total gains for the year pass the £3,000 annual exempt amount.</strong> Jewellery sold for £6,000 or less is covered by the personal possessions rules, but foreign gold coins are not. When you buy, investment gold (bars of 995 fineness or more and qualifying coins) is exempt from VAT under HMRC VAT Notice 701/21, while jewellery carries VAT.</p>
 {_uk_tax_dated()}
-<p>This page covers tax when you sell. For VAT and buying, see <a href="/guides/how-to-buy-gold-in-the-uk/">how to buy gold in the UK</a>. The figures are those published on GOV.UK for the 2026 to 2027 tax year. Confirm the current rates on GOV.UK before you report.</p>
+<p>This page covers tax when you sell. For VAT and buying, see <a href="/guides/how-to-buy-gold-in-the-uk/">how to buy gold in the UK</a>. The figures are those published on GOV.UK for the 2026 to 2027 tax year. Confirm the current rates on GOV.UK before you report. Selling elsewhere? See tax on selling gold in <a href="/guides/how-to-pay-tax-on-selling-gold-in-the-us/">the US</a> and <a href="/guides/how-to-pay-tax-on-selling-gold-in-india/">India</a>.</p>
 
 <h2>Step by step</h2>
 <ol>{"".join(f"<li><strong>{a}.</strong> {b}</li>" for a, b in _uk_steps)}</ol>
@@ -119,7 +119,7 @@ guide("how-to-pay-tax-on-selling-gold-in-the-uk", "Is Gold Tax Free in the UK? C
             ("Do I have to report a gold sale if no tax is due?", "GOV.UK says you must report in Self Assessment if your total sale proceeds for the year were more than £50,000, even if your gains are under the £3,000 allowance.")],
       tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/gold-price/gbp/", "Gold price in pounds"), ("/my-gold/", "My Gold Vault")],
       keyfigs=[("Annual exempt amount", "£3,000"), ("CGT rates", "18% and 24%"), ("Chattels limit", "£6,000")],
-      howto=_uk_steps, date="2026-12-10", updated="2026-12-14", cat="howto",
+      howto=_uk_steps, date="2026-12-10", updated="2026-12-21", cat="howto",
       sources=[("GOV.UK: Capital Gains Tax rates and allowances", "https://www.gov.uk/guidance/capital-gains-tax-rates-and-allowances"),
                ("HMRC: Gold acquisitions, imports, investments and VAT (VAT Notice 701/21), definition of investment gold", "https://www.gov.uk/guidance/gold-acquisitions-imports-investments-and-vat-notice-70121"),
                ("HMRC Capital Gains Manual: CG78305, foreign currency", "https://www.gov.uk/hmrc-internal-manuals/capital-gains-manual/cg78305"),
