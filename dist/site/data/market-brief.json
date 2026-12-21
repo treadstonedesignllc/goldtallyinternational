@@ -1,31 +1,31 @@
 {
-  "updated": "2026-12-21T12:20:00Z",
-  "price_note": "Spot gold was $3,643.84 an ounce at 11:00 GMT on Monday 21 December, down 0.81% from the previous close of $3,673.70, USA TODAY reported, after Reuters had it little changed at $3,658.59 at 05:53 GMT.",
+  "updated": "2026-12-21T18:17:00Z",
+  "price_note": "Spot gold was $3,625.57 an ounce at 16:48 GMT on Monday 21 December, down 0.9% on the day, after touching $3,612.89, its lowest since 2 December, Reuters reported.",
   "fundamental": {
     "score": -0.4,
     "confidence": "Medium"
   },
-  "headline": "Gold slips 0.8% to $3,644 as rate rise bets hold and Iran says three tankers hit mines in Hormuz",
-  "summary": "Spot gold was $3,643.84 an ounce at 11:00 GMT on Monday 21 December, down 0.81% on the day, USA TODAY reported and below $3,650 in the European session, FXStreet reported. Traders see about an 84% chance of a Fed rate rise in January on CME FedWatch, the 10-year Treasury yield ended last week at 4.979% and the dollar stays near its 21-month high, which together weigh on gold, as do November outflows from gold ETFs. Iran's Revolutionary Guards said two oil tankers hit mines and exploded in the Strait of Hormuz and a third caught fire, Iran's foreign minister said no one in Iran would kneel to pressure, and Brent crude held near $90.50 a barrel, which keeps the risk to energy supply high and usually supports demand for safe assets, as does steady central bank buying. Bearish weight is 6 and bullish weight 4 out of 10, a reading of -0.40 with medium confidence, unchanged from the last brief because no factor changed direction or weight.",
+  "headline": "Gold falls 0.9% to $3,626, its lowest since 2 December, as January rate rise odds reach 85%",
+  "summary": "Spot gold was $3,625.57 an ounce at 16:48 GMT on Monday 21 December, down 0.9% after a low of $3,612.89, the lowest since 2 December, and is down more than 15% this year, on track for its largest yearly fall since 2013, Reuters reported. Traders see an 85% chance of a Fed rate rise in January and 60% for another in March on CME FedWatch, the 10-year Treasury yield rose to a near two-week high above 5%, and the dollar index is only modestly below last week's 21-month high of 106.65, which together weigh on gold, as do November outflows from gold ETFs. Iran's Revolutionary Guards said tankers hit mines in the Strait of Hormuz, UKMTO reported more ships struck by projectiles, and Houthi attacks on Saudi energy sites continue, which keeps the risk to energy supply high and usually supports demand for safe assets, as does steady central bank buying. Bearish weight is 6 and bullish weight 4 out of 10, a reading of -0.40 with medium confidence, unchanged from the last brief because no factor changed direction or weight.",
   "factors": [
     {
       "name": "US interest rates",
       "direction": "bearish",
       "weight": 3,
-      "detail": "Traders see an 84% chance of a Fed rate rise in January, according to CME's FedWatch tool, and New York Fed President John Williams said on Friday that the drivers of inflation point to a need for tighter policy, Reuters reported on 21 December. Reuters said on Monday that investors are waiting for this week's US inflation data for clues on the Fed's rate path. The Fed raised its range to 4.00% to 4.25% on 9 December, and the 10-year Treasury yield ended last week at 4.979%. Higher rates and yields make interest-paying assets more attractive than gold, which pays no interest.",
+      "detail": "Traders see an 85% chance of a 25 basis point Fed rate rise in January and a 60% chance of another in March, according to CME's FedWatch tool, and the 10-year Treasury yield rose on Monday 21 December to a near two-week high above 5%, Reuters reported. New York Fed President John Williams said on Friday that evolving inflation pressures called for tighter policy, and investors are waiting for Wednesday's PCE inflation data. The Fed raised its range to 4.00% to 4.25% on 9 December. Higher rates and yields make interest-paying assets more attractive than gold, which pays no interest.",
       "source": {
-        "title": "Reuters via Business Recorder: Gold rises on softer dollar ahead of key US inflation data",
-        "url": "https://www.brecorder.com/news/40454577/gold-rises-on-softer-dollar-ahead-of-key-us-inflation-data"
+        "title": "Reuters via The Korea Times: Gold slips to near three-week low as rate-hike bets lift yields",
+        "url": "https://www.koreatimes.co.kr/world/20261222/gold-slips-to-near-three-week-low-as-rate-hike-bets-lift-yields"
       }
     },
     {
       "name": "The US dollar",
       "direction": "bearish",
       "weight": 2,
-      "detail": "The US dollar index rose to 106.41 on 18 December for a weekly gain of 0.7%, near its 21-month high, Investing.com reported. FXStreet reported on Monday 21 December that expected Fed rate rises and the risk from Iran keep the dollar supported just below that high. A strong dollar makes gold dearer for buyers using other currencies.",
+      "detail": "The US dollar index eased modestly on Monday 21 December from last week's 21-month high of 106.65, FXStreet reported, with traders pricing about an 83% chance of a January Fed rate rise and above 50% for March. A strong dollar makes gold dearer for buyers using other currencies.",
       "source": {
-        "title": "Investing.com: Gold drops about 2% for the week as dollar surges on reinforced Fed rate hike bets",
-        "url": "https://ca.investing.com/news/commodities-news/gold-heads-for-second-weekly-loss-as-fed-rate-hike-bets-weigh-on-bullion-5020403"
+        "title": "FXStreet: US Dollar may need more than Fed hikes for another sustained rally",
+        "url": "https://www.fxstreet.com/analysis/us-dollar-may-need-more-than-fed-hikes-for-another-sustained-rally-202612211716"
       }
     },
     {
@@ -72,11 +72,35 @@
   "news": [
     {
       "date": "2026-12-21",
+      "title": "Spot gold falls 0.9% to $3,625.57 by 16:48 GMT after touching $3,612.89, its lowest since 2 December",
+      "source": "Reuters via The Korea Times",
+      "url": "https://www.koreatimes.co.kr/world/20261222/gold-slips-to-near-three-week-low-as-rate-hike-bets-lift-yields",
+      "impact": "bearish",
+      "why": "Expected Fed rate rises and higher yields raise the cost of holding gold, which is down more than 15% this year and on track for its largest yearly fall since 2013."
+    },
+    {
+      "date": "2026-12-21",
+      "title": "10-year Treasury yield rises to a near two-week high above 5% as FedWatch shows 85% odds of a January rate rise and 60% for March",
+      "source": "Reuters via The Korea Times",
+      "url": "https://www.koreatimes.co.kr/world/20261222/gold-slips-to-near-three-week-low-as-rate-hike-bets-lift-yields",
+      "impact": "bearish",
+      "why": "Higher yields and expected rate rises make interest-paying assets more attractive than gold."
+    },
+    {
+      "date": "2026-12-21",
+      "title": "US dollar index eases modestly from last week's 21-month high of 106.65 ahead of Wednesday's PCE data",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/analysis/us-dollar-may-need-more-than-fed-hikes-for-another-sustained-rally-202612211716",
+      "impact": "neutral",
+      "why": "The dollar remains near a high that weighs on gold, though the small pullback eases some of that pressure."
+    },
+    {
+      "date": "2026-12-21",
       "title": "Spot gold falls 0.81% to $3,643.84 by 11:00 GMT as it slips below $3,650 in European trade",
       "source": "USA TODAY via Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-21-111002601.html",
       "impact": "bearish",
-      "why": "Gold is easing as expected Fed rate rises and a firm dollar raise the cost of holding it ahead of this week's US inflation data."
+      "why": "Gold eased in the European session as expected Fed rate rises and a firm dollar raised the cost of holding it."
     },
     {
       "date": "2026-12-21",
@@ -96,11 +120,11 @@
     },
     {
       "date": "2026-12-21",
-      "title": "Spot gold little changed at $3,658.59 at 05:53 GMT as investors wait for US inflation data",
-      "source": "Reuters via TradingView",
-      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47W045:0-gold-holds-steady-as-markets-await-inflation-data-for-fed-rate-clues/",
-      "impact": "neutral",
-      "why": "Markets are holding back before the PCE inflation figures, which shape the odds of further Fed rate rises."
+      "title": "UKMTO says a bulk carrier and a tanker were struck by projectiles in the Strait of Hormuz, starting fires",
+      "source": "Reuters via Business Recorder",
+      "url": "https://www.brecorder.com/news/40454585/two-vessels-struck-by-projectiles-in-strait-of-hormuz-ukmto-says",
+      "impact": "bullish",
+      "why": "Fresh attacks on ships in a key oil route keep geopolitical risk high, which usually supports demand for safe assets."
     },
     {
       "date": "2026-12-21",
@@ -109,30 +133,6 @@
       "url": "https://www.nationthailand.com/news/world/40074861",
       "impact": "bullish",
       "why": "Higher oil prices and attacks on energy supply usually support demand for safe assets."
-    },
-    {
-      "date": "2026-12-21",
-      "title": "UKMTO says a bulk carrier and a tanker were struck by projectiles in the Strait of Hormuz, starting fires",
-      "source": "Reuters via Business Recorder",
-      "url": "https://www.brecorder.com/news/40454585/two-vessels-struck-by-projectiles-in-strait-of-hormuz-ukmto-says",
-      "impact": "bullish",
-      "why": "Fresh attacks on ships in a key oil route keep geopolitical risk high, which usually supports demand for safe assets."
-    },
-    {
-      "date": "2026-12-20",
-      "title": "US Treasury yields edge up, with the 10-year at 4.979%, as futures price 58 basis points of Fed tightening next year",
-      "source": "Reuters via Business Recorder",
-      "url": "https://www.brecorder.com/news/40454553/us-yields-edge-up-as-traders-weigh-fed-hike-path-before-holiday-lull",
-      "impact": "bearish",
-      "why": "Higher yields and expected rate rises raise the cost of holding gold, which pays no interest."
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Spot gold falls 1.2% to $3,651.32 as the dollar index rises to 106.41 and gold is sold to cover losses in technology shares",
-      "source": "Investing.com",
-      "url": "https://ca.investing.com/news/commodities-news/gold-heads-for-second-weekly-loss-as-fed-rate-hike-bets-weigh-on-bullion-5020403",
-      "impact": "bearish",
-      "why": "A firmer dollar, expected Fed rate rises and forced selling to meet share losses usually weigh on gold."
     }
   ],
   "calendar": [
@@ -159,16 +159,12 @@
     }
   ],
   "watch": [
-    "Gold near $3,644, below $3,650, in thin trade in a week shortened by the Christmas holiday.",
-    "About an 84% chance of a January Fed rate rise priced on CME FedWatch, the 10-year Treasury yield near 4.98% and the dollar near its 21-month high.",
+    "Gold near $3,626 after a low of $3,612.89, the lowest since 2 December, in thin trade in a week shortened by the Christmas holiday.",
+    "About an 85% chance of a January Fed rate rise and 60% for March on CME FedWatch, the 10-year Treasury yield above 5% and the dollar index near its 21-month high of 106.65.",
     "The November PCE price index and the third-quarter GDP third estimate at 13:30 GMT on 23 December, and the Fed minutes on 30 December.",
-    "Reports of mines and further attacks on tankers in the Strait of Hormuz, Houthi attacks on Saudi energy sites, and whether Brent holds above $90."
+    "Reports of mines and further attacks on ships in the Strait of Hormuz, Houthi attacks on Saudi energy sites, and whether Brent holds above $90."
   ],
   "history": [
-    {
-      "updated": "2026-12-06T18:20:00Z",
-      "fundamental": 0.0
-    },
     {
       "updated": "2026-12-07T00:20:00Z",
       "fundamental": 0.17
@@ -403,6 +399,10 @@
     },
     {
       "updated": "2026-12-21T12:20:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-21T18:17:00Z",
       "fundamental": -0.4
     }
   ]
