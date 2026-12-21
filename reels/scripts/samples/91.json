@@ -1,1 +1,120 @@
-{}
+{
+ "id": "sample-91",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "music": "upbeat",
+ "title": "Wimbledon's golden trophies: gold or silver?",
+ "lesson": "Wimbledon's Gentlemen's Singles trophy is silver-gilt (silver covered in gold), first presented in 1887, and champions take home a three-quarter-size replica. The Ladies' trophy, the Venus Rosewater Dish, is silver and only partly gilded, and it is an electrotype copy of an early 1600s pewter basin owned by the Louvre, which itself was based on a basin of about 1585 (Wimbledon fact sheet 2023, V&A).",
+ "surprise": "The most famous golden dish in tennis is silver, only partly gilded, and a copy of a copy of a pewter basin.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "stadium",
+   "camera": "punch",
+   "instant": true,
+   "prop": {"type": "tennispair", "pos": "wide", "left_cue": "gold,", "right_cue": "silver?", "guess_cue": "Guess"},
+   "title": "Wimbledon's golden trophies: gold or silver?",
+   "highlight": ["gold", "silver?"],
+   "characters": [{"who": "tally", "pos": "center", "expr": "surprised", "pose": "point"}],
+   "sfx": [{"at": "Wimbledon's", "s": "impact"}, {"at": "gold,", "s": "coin"}, {"at": "silver?", "s": "whoosh2"}, {"at": "Guess", "s": "ding"}],
+   "say": "Wimbledon's golden trophies. Are they gold, or silver? Guess now!",
+   "hold": 0.4
+  },
+  {
+   "type": "story",
+   "setting": "stadium",
+   "characters": [{"who": "tally", "pos": "center", "expr": "thinking", "pose": "shrug", "emote": "question"}],
+   "bubble": {"who": "tally"},
+   "sfx": [{"at": "Champions", "s": "whoosh"}, {"at": "summer.", "s": "pop"}, {"at": "shine?", "s": "ding"}],
+   "say": "Champions hold them up every summer. So what's really under all that shine?"
+  },
+  {
+   "type": "wimbledon",
+   "mode": "gild",
+   "title": "The men's trophy",
+   "gilt_cue": "gilt.",
+   "silver_cue": "Underneath,",
+   "coat_cue": "coat",
+   "year_cue": "1887.",
+   "with": {"who": "tally", "expr": "confident", "pose": "explain"},
+   "sfx": [{"at": "gilt.", "s": "impact"}, {"at": "Underneath,", "s": "whoosh"}, {"at": "coat", "s": "coin"}, {"at": "1887.", "s": "pop"}],
+   "say": "The men's trophy is silver gilt. Underneath, it's silver, with a coat of gold on top. It was first presented in 1887."
+  },
+  {
+   "type": "wimbledon",
+   "mode": "keep",
+   "title": "Who takes it home?",
+   "club_cue": "club",
+   "replica_cue": "replica,",
+   "size_cue": "three",
+   "with": {"who": "tally", "expr": "surprised", "pose": "point"},
+   "sfx": [{"at": "keep", "s": "whoosh2"}, {"at": "club", "s": "impact"}, {"at": "replica,", "s": "pop"}, {"at": "three", "s": "ding"}],
+   "say": "And champions don't keep it. The club does! Winners take home a replica, three quarters the size."
+  },
+  {
+   "type": "wimbledon",
+   "mode": "dish",
+   "title": "The Venus Rosewater Dish",
+   "dish_cue": "Venus",
+   "silver_cue": "silver,",
+   "parts_cue": "parts",
+   "with": {"who": "tally", "expr": "happy", "pose": "explain"},
+   "sfx": [{"at": "Now", "s": "whoosh"}, {"at": "Venus", "s": "riser"}, {"at": "silver,", "s": "pop"}, {"at": "parts", "s": "coin"}, {"at": "gilded.", "s": "ding"}],
+   "say": "Now the ladies' trophy, the Venus Rosewater Dish. It's silver, and only parts of it are gilded."
+  },
+  {
+   "type": "wimbledon",
+   "mode": "copy",
+   "title": "The twist",
+   "camera": "punch",
+   "copy_cue": "copy!",
+   "pewter_cue": "pewter",
+   "louvre_cue": "Louvre,",
+   "with": {"who": "tally", "expr": "surprised", "pose": "cheer", "emote": "exclaim"},
+   "sfx": [{"at": "twist.", "s": "whoosh2"}, {"at": "copy!", "s": "impact"}, {"at": "pewter", "s": "pop"}, {"at": "Louvre,", "s": "riser"}],
+   "say": "Here's the twist. The dish is a copy! It copies a pewter basin owned by the Louvre, in Paris.",
+   "hold": 0.3
+  },
+  {
+   "type": "wimbledon",
+   "mode": "chain",
+   "title": "And it goes back further",
+   "mid_cue": "1600s,",
+   "old_cue": "1585.",
+   "copy_cue": "copy",
+   "with": {"who": "tally", "expr": "confident", "pose": "explain"},
+   "sfx": [{"at": "And", "s": "whoosh"}, {"at": "1600s,", "s": "pop"}, {"at": "1585.", "s": "impact"}, {"at": "copy", "s": "coin"}],
+   "say": "And that pewter basin, from the early 1600s, copied an even older one, from about 1585. A copy of a copy!"
+  },
+  {
+   "type": "story",
+   "setting": "stadium",
+   "camera": "punch",
+   "prop": {"type": "tennispair", "pos": "wide", "left_cue": "Silver,", "right_cue": "copied", "win_cue": "pewter!", "left_text": "SILVER-GILT", "right_text": "A COPY"},
+   "title": "Silver, part gold, and a copy.",
+   "highlight": ["Silver,", "copy."],
+   "characters": [{"who": "tally", "pos": "center", "expr": "happy", "pose": "cheer"}],
+   "sfx": [{"at": "So", "s": "whoosh"}, {"at": "Silver,", "s": "impact"}, {"at": "gold,", "s": "coin"}, {"at": "pewter!", "s": "ding"}],
+   "say": "So, the most famous golden dish in tennis? Silver, part gold, and copied from pewter!",
+   "hold": 0.3
+  },
+  {
+   "type": "end",
+   "line": "Wimbledon's gold is mostly silver",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {"who": "tally", "expr": "happy", "pose": "wave"},
+   "sfx": [{"at": "curious,", "s": "ding"}, {"at": "golden.", "s": "coin"}],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Wimbledon's golden trophies: gold or silver?\n\nThe men's singles trophy is silver-gilt: silver underneath, with a coat of gold on top. It was first presented in 1887. Champions don't keep it: the club does, and winners take home a replica three quarters the size.\n\nThe ladies' trophy, the Venus Rosewater Dish, is silver and only partly gilded. And here's the twist: it's a copy of a pewter basin owned by the Louvre in Paris, made in the early 1600s, which was itself based on an even older basin from about 1585. A copy of a copy!\n\nDid you guess right? Tell us in the comments.\n\nFollow for a new gold story every day.",
+ "hashtags": ["#gold", "#wimbledon", "#tennis", "#goldfacts", "#silvergilt", "#didyouknow"],
+ "link": "https://www.goldtallyinternational.com/guides/gold-plated-vs-gold-filled-vs-vermeil/?utm_source=instagram&utm_medium=social&utm_campaign=tally-wimbledon-trophies",
+ "sources": [
+  "Wimbledon, Media Fact Sheet: Trophies (2023 edition, opened 2026-12-21 by the slot 2 builder via search then fetch): Gentlemen's Singles trophy \"It is a silver-gilt trophy\", \"17.5 inches (44.5cm) in height\", \"It was first presented in 1887\", \"Champions do not get to keep the trophy ... they receive a replica to keep which is ¾ size.\"; Ladies' Singles trophy \"a silver parcel-gilt (i.e. part-gilded) salver\". https://www.wimbledon.com/pdf/7.%20Media%20Fact%20Sheet%20-%20Trophies%202023.pdf",
+  "V&A blog, A Unique Replica: The Wimbledon Ladies Singles Trophy (opened 2026-12-21): \"an electrotype copy of a pewter basin that is owned by the Louvre in Paris\"; \"The pewter original dates from the early 17th century and was created by the Nuremberg modeller, Caspar Enderlein\"; \"a famous basin of around 1585 by the French medallist and die-cutter, François Briot\". https://www.vam.ac.uk/blog/news/a-unique-replica-the-wimbledon-ladies-singles-trophy",
+  "V&A, The Temperance basin (opened 2026-12-21): \"In the early 17th century, the Nuremberg artist Caspar Enderlein engraved new moulds based on Briot's dish\"; Briot's \"Temperance Basin from 1585\". https://www.vam.ac.uk/articles/temperence-basin",
+  "Wikipedia, Venus Rosewater Dish (opened 2026-12-21): \"partially gilded, sterling silver salver\"; \"The winner does not keep the trophy\". https://en.wikipedia.org/wiki/Venus_Rosewater_Dish",
+  "Note: the year the dish itself was made differs (V&A and Wikipedia: 1864; Wimbledon fact sheet: dates from 1884), so the reel gives no year for it. 'Owned by the Louvre' follows the V&A blog. No value or price is given."
+ ]
+}

@@ -886,6 +886,67 @@ function webbCupMarkup(n, metal) {
     '<path d="M-84 -370 Q-90 -270 -44 -200" stroke="' + HI + '" stroke-width="12" fill="none" opacity=".55" stroke-linecap="round"/>';
 }
 
+// wimbledon (91.json): a generic lidded tennis cup (base centre 0,0, finial top about -505) and a generic round dish (centre 0,0, r 200). No lettering, no club marks.
+function wimCupMarkup(n, metal) {
+  const gold = metal !== "silver";
+  const F = gold ? "url(#wcg" + n + ")" : "url(#wcs" + n + ")", INK = gold ? "#7A5210" : "#5E6672", HI = gold ? "#FFF6D2" : "#FFFFFF", RIM = gold ? "#FFF0B8" : "#EEF1F5";
+  const defs = '<defs><linearGradient id="wcg' + n + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient>' +
+    '<linearGradient id="wcs' + n + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".5" stop-color="#C9D0DA"/><stop offset="1" stop-color="#7E8794"/></linearGradient></defs>';
+  let m = defs +
+    '<rect x="-104" y="-50" width="208" height="50" rx="8" fill="#14301F" stroke="#0A1A10" stroke-width="5"/><rect x="-104" y="-36" width="208" height="7" fill="#C9A24B" opacity=".8"/>' +
+    '<path d="M-76 -50 L76 -50 Q60 -80 24 -90 L-24 -90 Q-60 -80 -76 -50Z" fill="' + F + '" stroke="' + INK + '" stroke-width="5" stroke-linejoin="round"/>' +
+    '<rect x="-15" y="-156" width="30" height="68" rx="6" fill="' + F + '" stroke="' + INK + '" stroke-width="5"/>' +
+    '<ellipse cx="0" cy="-124" rx="32" ry="13" fill="' + F + '" stroke="' + INK + '" stroke-width="5"/>';
+  // two tall handles running from the lip down to the waist
+  [-1, 1].forEach(sx => {
+    const d = "M" + (98 * sx) + " -352 C" + (190 * sx) + " -380 " + (196 * sx) + " -250 " + (86 * sx) + " -196";
+    m += '<path d="' + d + '" stroke="' + INK + '" stroke-width="24" fill="none" stroke-linecap="round"/><path d="' + d + '" stroke="' + F + '" stroke-width="14" fill="none" stroke-linecap="round"/>';
+  });
+  m += '<path d="M-104 -368 C-112 -280 -80 -186 0 -160 C80 -186 112 -280 104 -368Z" fill="' + F + '" stroke="' + INK + '" stroke-width="6" stroke-linejoin="round"/>' +
+    '<path d="M-106 -330 Q0 -312 106 -330" stroke="' + INK + '" stroke-width="5" fill="none" opacity=".7"/><path d="M-84 -226 Q0 -210 84 -226" stroke="' + INK + '" stroke-width="5" fill="none" opacity=".6"/>' +
+    [-64, -32, 0, 32, 64].map(x => '<path d="M' + x + ' -318 Q' + (x + 8) + ' -276 ' + x + ' -236" stroke="' + INK + '" stroke-width="4" fill="none" opacity=".45"/>').join("") +
+    // lid: a low dome, a short neck and a pineapple finial with crossed lines and a crown of leaves
+    '<ellipse cx="0" cy="-368" rx="110" ry="17" fill="' + RIM + '" stroke="' + INK + '" stroke-width="6"/>' +
+    '<path d="M-98 -372 Q-90 -432 0 -440 Q90 -432 98 -372Z" fill="' + F + '" stroke="' + INK + '" stroke-width="5" stroke-linejoin="round"/>' +
+    '<rect x="-11" y="-458" width="22" height="22" rx="5" fill="' + F + '" stroke="' + INK + '" stroke-width="4"/>' +
+    '<path d="M-6 -486 Q-24 -520 -4 -530 Q-2 -510 0 -486 Q4 -514 14 -528 Q26 -514 6 -486Z" fill="' + F + '" stroke="' + INK + '" stroke-width="4" stroke-linejoin="round"/>' +
+    '<ellipse cx="0" cy="-472" rx="19" ry="23" fill="' + F + '" stroke="' + INK + '" stroke-width="4"/>' +
+    '<path d="M-14 -486 L12 -458 M-6 -494 L18 -468 M-18 -472 L2 -452 M14 -486 L-12 -458 M6 -494 L-18 -468 M18 -472 L-2 -452" stroke="' + INK + '" stroke-width="2.5" opacity=".6"/>' +
+    '<path d="M-78 -350 Q-86 -266 -42 -200" stroke="' + HI + '" stroke-width="12" fill="none" opacity=".55" stroke-linecap="round"/>' +
+    '<path d="M-60 -400 Q-30 -424 10 -428" stroke="' + HI + '" stroke-width="8" fill="none" opacity=".5" stroke-linecap="round"/>';
+  return m;
+}
+// tone: silver (silver with gilded parts in a .wdgilt group, opacity set by the scene) | pewter (dull grey, no gilt) | gold (all gold look, for the hook)
+function wimDishMarkup(n, tone) {
+  const P = { silver: ["#FFFFFF", "#C9D0DA", "#7E8794", "#5E6672"], pewter: ["#B9BCB8", "#8E928D", "#5F635E", "#3E423D"], gold: ["#FFF0B8", "#F0C75A", "#B07D22", "#7A5210"] }[tone] || ["#FFFFFF", "#C9D0DA", "#7E8794", "#5E6672"];
+  const INK = P[3];
+  let m = '<defs><radialGradient id="wdm' + n + '" cx=".38" cy=".32" r=".85"><stop offset="0" stop-color="' + P[0] + '"/><stop offset=".55" stop-color="' + P[1] + '"/><stop offset="1" stop-color="' + P[2] + '"/></radialGradient>' +
+    '<radialGradient id="wdg' + n + '" cx=".38" cy=".32" r=".85"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".55" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></radialGradient></defs>';
+  m += '<circle r="206" fill="' + INK + '"/><circle r="200" fill="url(#wdm' + n + ')" stroke="' + INK + '" stroke-width="5"/>';
+  m += '<circle r="150" fill="none" stroke="' + INK + '" stroke-width="5" opacity=".8"/><circle r="146" fill="' + P[2] + '" opacity=".18"/>';
+  const ovals = [], rounds = [];
+  for (let k = 0; k < 8; k++) { const a = k * Math.PI / 4 - Math.PI / 2, x = (Math.cos(a) * 175).toFixed(1), y = (Math.sin(a) * 175).toFixed(1); ovals.push([x, y, (a * 180 / Math.PI + 90).toFixed(1)]); }
+  for (let k = 0; k < 4; k++) { const a = k * Math.PI / 2 - Math.PI / 4, x = (Math.cos(a) * 100).toFixed(1), y = (Math.sin(a) * 100).toFixed(1); rounds.push([x, y]); }
+  ovals.forEach(([x, y, r]) => { m += '<ellipse cx="' + x + '" cy="' + y + '" rx="30" ry="17" transform="rotate(' + r + ' ' + x + ' ' + y + ')" fill="' + P[2] + '" stroke="' + INK + '" stroke-width="3.5" opacity=".9"/>'; });
+  for (let k = 0; k < 40; k++) { const a = k * Math.PI / 20; m += '<circle cx="' + (Math.cos(a) * 138).toFixed(1) + '" cy="' + (Math.sin(a) * 138).toFixed(1) + '" r="3" fill="' + INK + '" opacity=".6"/>'; }
+  rounds.forEach(([x, y]) => { m += '<circle cx="' + x + '" cy="' + y + '" r="28" fill="' + P[2] + '" stroke="' + INK + '" stroke-width="3.5" opacity=".9"/>'; });
+  m += '<circle r="58" fill="' + P[1] + '" stroke="' + INK + '" stroke-width="5"/>';
+  // a simple rosette in the central boss (no figure)
+  for (let k = 0; k < 8; k++) { const a = k * 45; m += '<ellipse cx="0" cy="-30" rx="10" ry="22" transform="rotate(' + a + ')" fill="' + P[0] + '" stroke="' + INK + '" stroke-width="2.5" opacity=".85"/>'; }
+  m += '<circle r="12" fill="' + P[2] + '" stroke="' + INK + '" stroke-width="3"/>';
+  if (tone === "silver") {
+    // the gilded parts: rim ovals, the four round reserves and the central boss
+    m += '<g class="wdgilt" opacity="0">';
+    ovals.forEach(([x, y, r]) => { m += '<ellipse cx="' + x + '" cy="' + y + '" rx="30" ry="17" transform="rotate(' + r + ' ' + x + ' ' + y + ')" fill="url(#wdg' + n + ')" stroke="#7A5210" stroke-width="3.5"/>'; });
+    rounds.forEach(([x, y]) => { m += '<circle cx="' + x + '" cy="' + y + '" r="28" fill="url(#wdg' + n + ')" stroke="#7A5210" stroke-width="3.5"/>'; });
+    m += '<circle r="58" fill="url(#wdg' + n + ')" stroke="#7A5210" stroke-width="5"/>';
+    for (let k = 0; k < 8; k++) m += '<ellipse cx="0" cy="-30" rx="10" ry="22" transform="rotate(' + k * 45 + ')" fill="#FFF0B8" stroke="#7A5210" stroke-width="2.5"/>';
+    m += '<circle r="12" fill="#B07D22" stroke="#7A5210" stroke-width="3"/></g>';
+  }
+  if (tone !== "pewter") m += '<path d="M-150 -96 A178 178 0 0 1 -60 -168" stroke="#FFFFFF" stroke-width="12" fill="none" stroke-linecap="round" opacity=".55"/>';
+  return m;
+}
+
 function nobelMedalMarkup(id, r, tone) { // a generic prize medal centred on 0,0: dark rim, gold face, beaded border, an engraved generic profile facing left (no lettering)
   const pal = tone === "pale" ? ["#FFF3C8", "#E9C766", "#A98230"] : ["#FFF0B8", "#F0C75A", "#B07D22"];
   const k = r / 100;
@@ -1026,6 +1087,14 @@ function prop(type, label) {
       `<text class="ypq" x="203" y="120" text-anchor="middle" font-family="Inter" font-weight="900" font-size="80" fill="#F0C75A" stroke="#3A2A0C" stroke-width="4" paint-order="stroke" opacity="0">?</text>` +
       `<g class="yptagL" opacity="0"><rect x="28" y="12" width="96" height="28" rx="14" fill="#1F3A68" stroke="#F0C75A" stroke-width="2.5"/><text x="76" y="32" text-anchor="middle" font-family="Inter" font-weight="900" font-size="18" fill="#FFE7A0">YOU</text></g>` +
       `<g class="yptagR" opacity="0"><rect x="276" y="44" width="108" height="28" rx="14" fill="#1F3A68" stroke="#F0C75A" stroke-width="2.5"/><text x="330" y="64" text-anchor="middle" font-family="Inter" font-weight="900" font-size="18" fill="#FFE7A0">PHONE</text></g>`,
+    tennispair: `<defs><radialGradient id="ptpg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".8"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
+      `<path d="M8 0 L-30 400 L140 400Z" fill="#FFF6D0" opacity=".07"/><path d="M392 0 L260 400 L430 400Z" fill="#FFF6D0" opacity=".07"/>` +
+      `<ellipse class="tpglowL" cx="72" cy="270" rx="80" ry="100" fill="url(#ptpg)" opacity=".35"/><ellipse class="tpglowR" cx="334" cy="262" rx="78" ry="78" fill="url(#ptpg)" opacity=".35"/>` +
+      `<g class="tpcup"><g transform="translate(72 372) scale(.36)">${wimCupMarkup("ptpc", "gold")}</g></g>` +
+      `<g class="tpdish"><path d="M334 300 L310 372 M334 300 L358 372" stroke="#3A2A18" stroke-width="7" stroke-linecap="round"/><g transform="translate(334 262) scale(.32)">${wimDishMarkup("ptpd", "gold")}</g></g>` +
+      `<g class="tptagL" opacity="0"><rect x="8" y="132" width="128" height="30" rx="15" fill="#F0C75A" stroke="#7A5210" stroke-width="2.5"/><text class="tptxtL" x="72" y="153" text-anchor="middle" font-family="Inter" font-weight="900" font-size="17" fill="#1B120C">GOLD?</text></g>` +
+      `<g class="tptagR" opacity="0"><rect x="270" y="150" width="128" height="30" rx="15" fill="#E4E8EE" stroke="#5E6672" stroke-width="2.5"/><text class="tptxtR" x="334" y="171" text-anchor="middle" font-family="Inter" font-weight="900" font-size="17" fill="#1B120C">SILVER?</text></g>` +
+      `<g class="tpq" opacity="0"><circle cx="200" cy="120" r="30" fill="#E5534B" stroke="#FFFFFF" stroke-width="4"/><text x="200" y="133" text-anchor="middle" font-family="Inter" font-weight="900" font-size="38" fill="#FFFFFF">?</text></g>`,
     nobelpair: `<defs><radialGradient id="pnbg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".8"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
       `<path d="M8 0 L-30 400 L140 400Z" fill="#FFF6D0" opacity=".07"/><path d="M392 0 L260 400 L430 400Z" fill="#FFF6D0" opacity=".07"/>` +
       `<ellipse class="nbglowL" cx="76" cy="220" rx="80" ry="80" fill="url(#pnbg)" opacity=".35"/><ellipse class="nbglowR" cx="324" cy="220" rx="80" ry="80" fill="url(#pnbg)" opacity=".35"/>` +
