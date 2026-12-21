@@ -4395,7 +4395,7 @@ function buildNobel(el, sc) {
     // a big medal on the left; a purity tube on the right fills to 96% (old) or drains from 96% to 75% (drop, with a calendar flipping to 1980)
     o.glow = flash(290, 370, 240);
     o.med = medal(cl, "m", 170, o.mode === "drop" ? "pale" : "gold");
-    nobelBar(o, cl, s, 700, 170, 400, 130);
+    nobelBar(o, cl, s, 700, 215, 355, 130);
     if (o.mode === "drop") {
       o.cal = svgEl("g", { opacity: 0 }, s);
       o.cal.innerHTML = '<rect x="-90" y="-74" width="180" height="156" rx="16" fill="#F7F1E3" stroke="#2A1E10" stroke-width="6"/><rect x="-90" y="-74" width="180" height="44" rx="16" fill="#E5534B"/><rect x="-90" y="-44" width="180" height="14" fill="#E5534B"/><circle cx="-46" cy="-76" r="10" fill="#2A1E10"/><circle cx="46" cy="-76" r="10" fill="#2A1E10"/>';
