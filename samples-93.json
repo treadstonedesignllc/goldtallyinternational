@@ -1,0 +1,31 @@
+{
+  "id": "sample-93",
+  "series": "tally",
+  "title": "The Ballon d'Or: solid gold or brass?",
+  "caption": "The Ballon d'Or: solid gold or brass?\n\nIt's brass! The Paris jeweller Mellerio has made football's golden ball since the award began in 1956. Two half-spheres of brass are welded together with a blowtorch, an engraver draws the seams by hand, and a gilder covers it in a thin layer of gold. Underneath, it's solid brass. Each one takes almost a hundred hours of work.\n\nAnd here's the twist: the ball sits on a block of pyrite, the mineral known as fool's gold.\n\nDid you guess right? Tell us in the comments.\n\nFollow for a new gold story every day.",
+  "hashtags": [
+    "#gold",
+    "#ballondor",
+    "#football",
+    "#goldfacts",
+    "#foolsgold",
+    "#didyouknow"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/how-to-tell-if-gold-is-real/?utm_source=instagram&utm_medium=social&utm_campaign=tally-ballon-dor",
+  "slot_utc": null,
+  "sources": [
+    "Mellerio, Le Ballon d'Or created by Mellerio (opened 2026-12-21 by the slot 3 builder via search then fetch): \"Since 1956, Maison Mellerio has been discreetly crafting the Ballon d'Or\" (meta: \"in its workshop at 9 rue de la Paix\"); \"After soldering two half-spheres of brass\"; the gilder \"will cover the balloon with a thin layer of gold\"; \"almost a hundred hours of work, and begins 6 months before delivery\"; \"the block of pyrite\". https://mellerio.fr/blogs/news/mellerio-realise-the-ballon-dor",
+    "Sports Illustrated, Who makes the Ballon d'Or trophy (opened 2026-12-21): \"French jewelry house Mellerio dits Meller has designed and manufactured every Ballon d'Or trophy\"; \"two half-spheres of brass are welding together with a blowtorch\"; \"An engraver then hand-draws the seams to fully make the sphere resemble a soccer ball\"; \"a base made out of a mineral called pyrite\". https://www.si.com/soccer/who-makes-the-ballon-dor-trophy",
+    "SoccerBible, Lifting the veil on the creation of the Ballon d'Or trophy, 2024 (opened 2026-12-21): \"Beneath the thin layer of gold, it is solid brass\"; \"a trophy made of brass, gold-plated, and pyrite\"; \"it requires almost a hundred hours of work\"; \"entirely made in Paris\"; \"it is made from natural pyrite\". https://www.soccerbible.com/interviews/2024/10/lifting-the-veil-on-the-creation-of-the-ballon-d-or-trophy/",
+    "Topend Sports, Ballon d'Or Trophy Design (opened 2026-12-21): \"a jewelry firm located at 9 rue de la Paix in Paris\"; \"The ball sits on a block of pyrite\". https://www.topendsports.com/sport/soccer/awards/ballondor-trophy-design.htm",
+    "Curtin University media release, 25 June 2021 (opened for 36.json): pyrite, \"commonly known as fool's gold\". https://www.curtin.edu.au/news/media-release/curtin-research-finds-fools-gold-not-so-foolish-after-all/",
+    "Note: the gold layer's karat differs between sources (SI: 24 karat; Topend: 18 carat), so the reel says only 'a thin layer of gold'. Sources also say soldered (Mellerio) or welded (SI, SoccerBible): the reel follows SI's 'welded together with a blowtorch'. No value or price is given and no player is named."
+  ],
+  "sfx_events": 46,
+  "video": "samples-93.mp4",
+  "cover": "samples-93-cover.jpg",
+  "duration": 42.67,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
