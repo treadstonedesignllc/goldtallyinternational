@@ -32,49 +32,49 @@
     "currency": "INR",
     "body": "India Bullion and Jewellers Association (IBJA)",
     "source_url": "https://www.ibjarates.com/",
-    "announced": "2026-12-18",
-    "updated": "2026-12-18T13:28:00Z",
+    "announced": "2026-12-21",
+    "updated": "2026-12-21T13:32:00Z",
     "gold": {
-      "24": 12562,
-      "22": 11506,
-      "18": 9421,
-      "14": 7349
+      "24": 12509,
+      "22": 11458,
+      "18": 9381,
+      "14": 7318
     },
     "sources": [
-      "https://www.ibjarates.com/",
-      "https://patnapress.com/gold-silver-prices-today-december-18-2026/"
+      "https://www.ibjarates.com/"
     ]
   },
   "PK": {
     "currency": "PKR",
     "body": "All Pakistan Sarafa Gems and Jewellers Association",
-    "source_url": "https://mmnews.tv/gold-prices-jump-by-rs900-per-tola-in-pakistan-silver-also-gets-costlier/",
-    "announced": "2026-12-19",
-    "updated": "2026-12-19T13:40:00Z",
+    "source_url": "https://www.nation.com.pk/21-Dec-2026/gold-prices-decline-rs-700-per-tola",
+    "announced": "2026-12-21",
+    "updated": "2026-12-21T13:32:00Z",
     "gold": {
-      "24": 33286,
-      "22": 30512
+      "24": 33226,
+      "22": 30457
     },
     "sources": [
-      "https://mmnews.tv/gold-prices-jump-by-rs900-per-tola-in-pakistan-silver-also-gets-costlier/"
+      "https://www.nation.com.pk/21-Dec-2026/gold-prices-decline-rs-700-per-tola",
+      "https://pakobserver.net/gold-price-in-pakistan-drops-to-rs3-87-lac-per-tola-december-21-2026/"
     ]
   },
   "AE": {
     "currency": "AED",
-    "body": "Dubai Gold and Jewellery Group (reported by Gulf News)",
-    "source_url": "https://gulfnews.com/gold-forex/historical-gold-rates",
-    "announced": "2026-12-20",
-    "updated": "2026-12-21T03:40:00Z",
+    "body": "Dubai Gold and Jewellery Group (reported by Khaleej Times)",
+    "source_url": "https://www.khaleejtimes.com/gold-forex",
+    "announced": "2026-12-21",
+    "updated": "2026-12-21T13:32:00Z",
     "gold": {
-      "24": 440.75,
-      "22": 408.25,
-      "21": 391.5,
-      "18": 335.5,
-      "14": 261.75
+      "24": 442.25,
+      "22": 409.5,
+      "21": 392.5,
+      "18": 336.5,
+      "14": 260.75
     },
     "sources": [
-      "https://gulfnews.com/gold-forex/historical-gold-rates",
-      "https://gulfnews.com/gold-forex"
+      "https://www.khaleejtimes.com/gold-forex",
+      "https://www.khaleejtimes.com/business/markets/dubai-gold-prices-edge-higher-december-21"
     ]
   }
 }
