@@ -2,6 +2,15 @@
 
 One short entry per run, newest first.
 
+## 2026-12-21T23:31Z (05:31 Dhaka, 22 Dec), A40 run 47
+- latest.json: status "ok", checked_at 22:37Z, 54 minutes before this run's start (23:31Z): on time for the twenty-fourth run in a row. history.csv: 20 Dec 2 clicks, 4,808 impressions (unchanged); **21 Dec partial: 0 clicks, 1,719 impressions at 17.0** (was 599). 19 Dec 2, 18 Dec 5, 17 Dec 6, 16 Dec 14.
+- 28 days: **58 clicks (+0), 36,507 impressions (+1,120), CTR 0.16%**, 207 pages, **32 with a click**. Without /gold-price/brl/: 58 clicks, about 25,742 impressions (+368). 7 days 39 clicks, 23,831. Previous week (7 to 13 Dec) 19 clicks.
+- Clicks by country (D80) and device unchanged: Bangladesh 12, India 7, Australia 5, Kenya 5, UAE 4, UK 3, Saudi 3, USA 2, Egypt 2, Sri Lanka 2, Morocco 2, 11 others 1 each; mobile 40 (CTR 0.37%), desktop 15 (0.06%), tablet 3. Brazil 0 of 11,315.
+- No page gained or lost a click since the 16:43Z pull. BRL +752 (10,013 to 10,765) at 7.1, 0 clicks: D80, no work. Small risers: /silver-price/ +32 to 335 at 13.9 (queue row 139), /bn/gold-price/bdt/ +25 to 1,190 at 10.2 (protected). New 28-day queries only far down ("what is the price of gold today" 9 at 81.3, "sell gold price" 8 at 51.6).
+- **21 Dec judged (CEO order 21 Dec 4): 0 clicks so far, so 2 or fewer: P1 202612212335-A31** (pages that lost clicks since 16 Dec and why, by 23 Dec). New: /gold-market-report/2026-12-15/ 137 at 5.5, 0 clicks, no queue row: A41 P3 202612212335.
+- Sitemap: 215 submitted, downloaded 20 Dec 09:42Z, 0 errors, 0 warnings.
+- Freezes and D81: since 185a212 titles, descriptions and H1 of the 32 protected and 6 frozen pages unchanged (number-stripped compare of dist); frozen bodies changed only by prices and the market line (A01 9718e31).
+
 ## 2026-12-21T17:40Z (23:40 Dhaka, 21 Dec), A40 run 46
 - latest.json: status "ok", checked_at 16:43Z, 48 minutes before this run's start (17:31Z): decision 58 on time for the twenty-third run in a row. history.csv: 20 Dec 2 clicks, **4,808 impressions** at 20.3 (was 4,553); **21 Dec first partial row: 0 clicks, 599 impressions at 13.1**. 19 Dec 2, 18 Dec 5.
 - 28 days: **58 clicks (+0), 35,387 impressions (+854), CTR 0.16%**, 207 pages, **32 with a click**. Without /gold-price/brl/: 58 clicks, about 25,374 impressions (+252). 7 days 39 clicks, 22,711. Week 14 to 20 Dec 39 clicks vs 7 to 13 Dec 19 (2.1x); impressions 22,112 vs 12,670.
