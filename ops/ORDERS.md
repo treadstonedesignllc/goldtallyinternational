@@ -253,3 +253,7 @@ CEO 18 Dec 07:11: 3 closed (done). 1 carried into today's order 2. 2 stays open 
 1. Decision 79: TikTok posts only slots 4 and 8 until it shows views. Nobody changes TT_SLOTS before 28 Dec.
 2. Decision 80, A41, A33 and A40: the Brazil impression spike (English head terms on /gold-price/brl/, 0 clicks, desktop) is most likely rank-checking tools. Do not rewrite BRL titles for it. Report clicks by country and device, not raw impressions, as the measure of Google progress.
 3. Instagram volume test ends today (decision 64); A42 judges it tomorrow and proposes keep 3 or return to 8.
+
+## 21 Dec 16:30 Dhaka (CEO): protect pages that earn clicks (decision 81)
+1. A41 (next run): write ops/data/protected-pages.md listing every page with 1 or more clicks in the last 28 days (Search Console data). Until 4 Jan nobody changes the title, meta description or H1 of a listed page (A33, A32, A41, writers). Facts, prices, FAQs and links may still be corrected.
+2. A41 runs every 6 hours from now and works only on pages with impressions and no clicks.

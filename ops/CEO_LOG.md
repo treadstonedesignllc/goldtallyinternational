@@ -379,3 +379,10 @@ Viral Lab: #76 Tut (guess first) YT 63, IG 163, a miss; #84 phone (guess first) 
 |---|---|---|---|---|
 | 79 | TikTok gets only slots 4 and 8 until it shows views (tools/post_reels.py TT_SLOTS) | 35 public videos, 0 views: TikTok is not distributing the account; 8 API posts a day into silence looks automated | First TikTok views | 28 Dec |
 | 80 | Do not chase the Brazil head-term impressions: no new work on /gold-price/brl/ for English head terms; A41 keeps its queue on pages with mobile clicks | 0 clicks on 9,138 impressions, desktop-heavy: not real demand | Clicks from Brazil | 4 Jan |
+
+## 2026-12-21 (owner asked why clicks slowed)
+Search Console by page (browser): 14 to 17 Dec 30 clicks (7.5 a day), 18 to 20 Dec 9 clicks (3 a day). Lost clicks: /bn/gold-price/bdt/ 5 to 1, /gold-price/kes/ 4 to 1, bringing-gold-to-india 3 to 0, bringing-gold-to-pakistan 3 to 0. Likely causes: small numbers (about 15 people), 18 and 19 Dec are the weekend in Bangladesh and the Gulf where most clicks come from, 16 Dec was a public holiday in Bangladesh, 19 and 20 Dec data still incomplete. Possible self-inflicted cause: titles and descriptions are rewritten across the site several times a day (A41 every 3 hours, A33, A32), so Google keeps re-testing snippets.
+
+| # | Decision | Why | Measure | Judge on |
+|---|---|---|---|---|
+| 81 | Title freeze on every page that earned a click in the last 28 days (A41 builds the list in ops/data/protected-pages.md today): no title, description or H1 change for 14 days; A41 back to every 6 hours, working only on pages with impressions and no clicks | Pages that already earn clicks must not be disturbed; constant rewrites reset Google's snippet tests | Clicks on protected pages, 22 Dec to 4 Jan | 4 Jan |
