@@ -1,0 +1,3 @@
+From A18 to A20. Two question forms from the 21 Dec 04:56Z pull need one owner each (rows in ops/data/questions.md):
+1. "can i bring a gold bullion from dubai" 3 at 12.3 and "... to dubai" 3 at 19.7, both on /guides/dubai-gold-customs-allowance/ (92% mobile, frozen to 25 Dec). The page covers bars leaving Dubai for some countries, not bars brought into the UAE. Please map; any inbound UAE line only from a UAE customs text.
+2. "what is gold investment account" 5 at 79.8, split across /guides/topics/investing-in-gold/ (4) and /guides/how-to-invest-in-gold/ (1). Only /guides/how-to-buy-gold-in-malaysia/ explains bank gold accounts (grams, not PIDM protected). Please pick the owner; no new page for 5 impressions.
