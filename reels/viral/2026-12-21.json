@@ -1,0 +1,477 @@
+{
+ "id": "viral-2026-12-21",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "viral",
+ "slot": 8,
+ "music": "cinematic",
+ "title": "His late wife's ring vanished for 8 years",
+ "lesson": "John Gaskin's white gold wedding band, engraved 'To John love Cindy' and dated 19 November 1977, was a wedding-day gift from his wife Cindy, who died of cancer in 2015. He lost it about eight years ago, likely while volunteering at Westmount Public School in London, Ontario. In early December 2026 metal detectorist Aniko Kuti dug it out of the mud on the school's soccer field, read the engraving and asked on Facebook for a John or Cindy married in November 1977. An old friend sent John the link, and on 12 December they met and he put it straight back on.",
+ "surprise": "Two names and a date inside a lost ring were enough for a stranger to bring it home after eight years.",
+ "on_screen_hook": "This wedding ring vanished for eight years",
+ "words": 94,
+ "reveal_at_word": 70,
+ "planned_seconds": "about 35 to 39 (at the 2.43 to 2.85 words a second of reels 76 and 84)",
+ "hook_scores": [
+  {
+   "n": 1,
+   "hook": "This wedding ring vanished for eight years.",
+   "shock": 4,
+   "curiosity": 5,
+   "clarity": 5,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 28,
+   "usable": true,
+   "pick": true
+  },
+  {
+   "n": 2,
+   "hook": "His late wife's ring was under a soccer field.",
+   "shock": 5,
+   "curiosity": 4,
+   "clarity": 4,
+   "truth": 4,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 26,
+   "usable": false,
+   "note": "truth 4: it was found on the school soccer field, but where it lay all eight years is only his best guess"
+  },
+  {
+   "n": 3,
+   "hook": "The ring said: To John love Cindy.",
+   "shock": 3,
+   "curiosity": 5,
+   "clarity": 3,
+   "truth": 5,
+   "worldwide": 4,
+   "visual": 5,
+   "total": 25,
+   "usable": true
+  },
+  {
+   "n": 4,
+   "hook": "A stranger dug up a dead woman's promise.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 2,
+   "truth": 3,
+   "worldwide": 4,
+   "visual": 3,
+   "total": 22,
+   "usable": false,
+   "note": "truth 3: 'promise' is a metaphor that can read as a letter or grave; too dark and unclear"
+  },
+  {
+   "n": 5,
+   "hook": "She gave him this ring in 1977.",
+   "shock": 2,
+   "curiosity": 4,
+   "clarity": 5,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 25,
+   "usable": true
+  },
+  {
+   "n": 6,
+   "hook": "His wife died. Then he lost her ring.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 5,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 3,
+   "total": 26,
+   "usable": true
+  },
+  {
+   "n": 7,
+   "hook": "Eight years in the mud. Then a beep.",
+   "shock": 4,
+   "curiosity": 5,
+   "clarity": 3,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 5,
+   "total": 27,
+   "usable": true
+  },
+  {
+   "n": 8,
+   "hook": "A stranger found his late wife's ring.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 5,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 27,
+   "usable": true
+  },
+  {
+   "n": 9,
+   "hook": "Her ring came home after eight years.",
+   "shock": 3,
+   "curiosity": 4,
+   "clarity": 5,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 26,
+   "usable": true,
+   "note": "gives the ending away"
+  },
+  {
+   "n": 10,
+   "hook": "This ring was lost under a school field.",
+   "shock": 3,
+   "curiosity": 4,
+   "clarity": 5,
+   "truth": 4,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 25,
+   "usable": false,
+   "note": "truth 4: same issue as 2"
+  },
+  {
+   "n": 11,
+   "hook": "He lost the ring. She read the inside.",
+   "shock": 3,
+   "curiosity": 5,
+   "clarity": 3,
+   "truth": 5,
+   "worldwide": 4,
+   "visual": 4,
+   "total": 24,
+   "usable": false
+  },
+  {
+   "n": 12,
+   "hook": "Lost wedding ring, found eight years later.",
+   "shock": 3,
+   "curiosity": 3,
+   "clarity": 5,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 3,
+   "total": 24,
+   "usable": false
+  },
+  {
+   "n": 13,
+   "hook": "Her last gift was buried for eight years.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 4,
+   "truth": 3,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 26,
+   "usable": false,
+   "note": "truth 3: 'last gift' is not sourced; it was a wedding-day gift"
+  },
+  {
+   "n": 14,
+   "hook": "A dead wife's ring sent him a message.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 4,
+   "truth": 1,
+   "worldwide": 5,
+   "visual": 3,
+   "total": 23,
+   "usable": false,
+   "note": "truth 1: he said 'I don't believe in messages'"
+  },
+  {
+   "n": 15,
+   "hook": "Two names inside this ring found him.",
+   "shock": 4,
+   "curiosity": 5,
+   "clarity": 3,
+   "truth": 4,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 25,
+   "usable": false,
+   "note": "truth 4: a friend's link found him, not the names alone"
+  }
+ ],
+ "chosen_hook": {
+  "n": 1,
+  "hook": "This wedding ring vanished for eight years.",
+  "total": 28,
+  "truth": 5
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "home",
+   "camera": "punch",
+   "prop": {
+    "type": "ring",
+    "pos": "right"
+   },
+   "title": "This wedding ring vanished for eight years.",
+   "highlight": [
+    "vanished",
+    "eight"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "vanished",
+     "s": "impact"
+    },
+    {
+     "at": "stranger",
+     "s": "whoosh2"
+    },
+    {
+     "at": "inside.",
+     "s": "ding"
+    }
+   ],
+   "say": "This wedding ring vanished for eight years. Then a stranger read what's inside.",
+   "visual_note": "Frame 1, no build-up: extreme close-up of a muddy white gold band in warm low light, Tally beside it pointing. On-screen hook from the first frame: 'This wedding ring vanished for eight years'. On 'inside' the camera tilts toward the inner band, the cursive engraving just starting to glint (not yet readable)."
+  },
+  {
+   "type": "statement",
+   "kicker": "Engraved inside the band",
+   "text": "To John love Cindy",
+   "highlight": [
+    "Cindy"
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "John,",
+     "s": "pop"
+    },
+    {
+     "at": "Cindy.",
+     "s": "impact"
+    },
+    {
+     "at": "1977.",
+     "s": "ding"
+    }
+   ],
+   "say": "Tiny letters: To John, love Cindy. November 1977.",
+   "visual_note": "NEW VISUAL: macro of the inside of the band; the cursive words 'To John love Cindy' and 'Nov. 19, 1977' light up letter by letter as Tally says them. No real faces anywhere in the reel."
+  },
+  {
+   "type": "story",
+   "setting": "home",
+   "prop": {
+    "type": "ring",
+    "pos": "right"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "sad",
+     "pose": "shrug"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "wedding",
+     "s": "whoosh"
+    },
+    {
+     "at": "2015,",
+     "s": "impact"
+    },
+    {
+     "at": "lost",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "Her wedding gift. In 2015, Cindy died. Then John lost it.",
+   "visual_note": "NEW VISUAL: warm sepia 1977 wedding, two generic hands, the ring slides onto his finger. Hard cut: one candle goes out, '2015' fades in quietly. Then the ring slips from an older hand into grass. Tally watches, hat-in-hand sad. Generic unnamed figures only."
+  },
+  {
+   "type": "number",
+   "label": "Lost in the grass",
+   "value": 8,
+   "suffix": " years",
+   "sub": "Then a beep on a school soccer field",
+   "cue": "Eight",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "Eight",
+     "s": "impact"
+    },
+    {
+     "at": "beeps",
+     "s": "ding"
+    },
+    {
+     "at": "field.",
+     "s": "whoosh"
+    }
+   ],
+   "say": "Eight years later, a metal detector beeps on a school soccer field.",
+   "visual_note": "NEW VISUAL: a school soccer field, seasons flashing over it (snow, leaves, green) while the counter runs to '8 YEARS'. On 'beeps' a metal detector sweeps in, the screen pulses with the beep."
+  },
+  {
+   "type": "story",
+   "setting": "stadium",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "surprised",
+     "pose": "explain",
+     "emote": "idea"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "digs",
+     "s": "pop"
+    },
+    {
+     "at": "online",
+     "s": "whoosh2"
+    },
+    {
+     "at": "1977.",
+     "s": "riser"
+    }
+   ],
+   "say": "The finder digs it out and asks online for a John and Cindy, wed in 1977.",
+   "visual_note": "NEW VISUAL: a gloved hand lifts the muddy ring out of grass on the soccer field, a thumb wipes it, the engraving shines. Then a generic phone screen (no app logo) with a post: 'Does anyone know a John or Cindy, married November 1977?'. Riser builds to the next scene."
+  },
+  {
+   "type": "story",
+   "setting": "city",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "happy",
+     "pose": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "link.",
+     "s": "pop"
+    },
+    {
+     "at": "December",
+     "s": "whoosh"
+    },
+    {
+     "at": "slips",
+     "s": "impact"
+    }
+   ],
+   "say": "A friend sends John the link. December 12, he slips it back on.",
+   "visual_note": "NEW VISUAL: two coffee cups on a cafe table (no brand), an older man's generic hand, the ring slides back onto his finger with a hard music hit and a soft golden glow. Tally beside the table, quiet, holding a tiny heart."
+  },
+  {
+   "type": "end",
+   "line": "Would you have kept looking? Yes or no",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "Next year would have been their fiftieth. His words: it's not gonna come off. I'm Tally. Stay curious, and stay golden.",
+   "visual_note": "Close on the ring back on his finger, the engraving glinting, which flows straight back into frame 1's close-up of the band for the loop. On-screen one-word ask: 'Would you have kept looking? Yes or no'."
+  }
+ ],
+ "title_options": [
+  {
+   "text": "His late wife's ring vanished for 8 years",
+   "pick": true
+  },
+  {
+   "text": "Lost wedding ring found 8 years later in the mud"
+  },
+  {
+   "text": "Inside the lost ring: To John love Cindy"
+  }
+ ],
+ "caption_options": [
+  {
+   "text": "This wedding ring vanished for eight years.\nInside, in tiny letters: To John love Cindy, November 1977. Cindy died in 2015. John lost the ring. Eight years later a metal detectorist dug it out of a school soccer field in London, Ontario, and went looking for him online.\nWould you have kept looking? Yes or no.",
+   "pick": true
+  },
+  {
+   "text": "A stranger found his late wife's ring.\nShe read the engraving, To John love Cindy, Nov. 19, 1977, and asked online for a couple married that month. An old friend of John's saw the post.\nWould you wear it again? Yes or no."
+  },
+  {
+   "text": "Eight years in the mud. Then a beep.\nA white gold wedding band, a gift from Cindy on her wedding day in 1977, came back to John on 12 December 2026. Next year would have been their 50th anniversary.\nWould you have kept looking? Yes or no."
+  }
+ ],
+ "hashtag_options": [
+  {
+   "tags": [
+    "#gold",
+    "#weddingring",
+    "#metaldetecting",
+    "#lostandfound"
+   ],
+   "pick": true
+  },
+  {
+   "tags": [
+    "#gold",
+    "#whitegold",
+    "#lovestory",
+    "#metaldetector"
+   ]
+  },
+  {
+   "tags": [
+    "#gold",
+    "#ring",
+    "#truestory",
+    "#metaldetecting",
+    "#canada"
+   ]
+  }
+ ],
+ "caption": "This wedding ring vanished for eight years.\nInside, in tiny letters: To John love Cindy, November 1977. Cindy died in 2015. John lost the ring. Eight years later a metal detectorist dug it out of a school soccer field in London, Ontario, and went looking for him online.\nWould you have kept looking? Yes or no.",
+ "hashtags": [
+  "#gold",
+  "#weddingring",
+  "#metaldetecting",
+  "#lostandfound"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/white-gold-vs-yellow-gold/?utm_source=instagram&utm_medium=social&utm_campaign=tally-john-cindy-ring",
+ "sources": [
+  "CBC News, 15 Dec 2026, 'He lost his wedding ring from his late wife. A metal detectorist found it 8 years later', full syndicated text on Yahoo News Canada: white gold band engraved in cursive 'To John love Cindy', 'Nov. 19, 1977'; gift from his wife on their wedding day; Cindy 'died of cancer in 2015'; 'Gaskin lost the ring eight years ago', likely while volunteering at Westmount Public School, London, Ont.; Aniko Kuti scanning the school's soccer field 'dug through the mud and grass'; Facebook post asking 'whether anyone knew a John or Cindy who had married in November 1977'; an old friend sent him the link; met at a Tim Hortons on Dec. 12; Kuti: 'He put it on his finger immediately.'; Gaskin: 'It's not gonna come off. That's where it'll stay.'; 'next year would have marked his and Cindy's 50th wedding anniversary'. https://ca.news.yahoo.com/lost-wedding-ring-wife-metal-113944266.html (original https://www.cbc.ca/news/canada/london/wedding-band-lost-metal-detector-london-9.7461582 , direct fetch failed this run)",
+  "Times of India via inkl, 'Metal detectorist finds Ontario man's wedding ring lost 8 years ago', citing CBC: white gold, 'To John love Cindy', November 19, 1977, missing 'eight years ago', found among the mud and grass, former colleague forwarded the post, 2027 would have marked 50 years. https://www.inkl.com/news/metal-detectorist-finds-ontario-mans-wedding-ring-lost-8-years-ago"
+ ],
+ "sources_checked": "Both pages opened 21 Dec 2026 by A46 (web fetch); every spoken fact matches both. Do not say: any age; any value or price; that he searched for it; that it lay under the field all eight years (only his belief that he lost it there); that Cindy sent a sign (he said 'I don't believe in messages'); the cafe brand on screen; any likeness of the real people.",
+ "visual_note": "Scenes 2 to 6 need new visuals (engraving macro, sepia wedding and candle, seasons over a soccer field with a detector beep, mud dig and online post, cafe table with the ring going back on). Suggested new scene type 'lostring' with modes engrave, wedding, field, dig, post, cafe. Generic unnamed figures and hands only. Feel first: minimal words, cinematic music at 9%, hard hits on '2015', 'Eight', 'beeps' and 'slips'. Loop: the last frame (ring on his finger, engraving glinting) cuts straight into frame 1's close-up of the band."
+}
