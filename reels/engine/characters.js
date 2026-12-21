@@ -886,6 +886,18 @@ function webbCupMarkup(n, metal) {
     '<path d="M-84 -370 Q-90 -270 -44 -200" stroke="' + HI + '" stroke-width="12" fill="none" opacity=".55" stroke-linecap="round"/>';
 }
 
+function nobelMedalMarkup(id, r, tone) { // a generic prize medal centred on 0,0: dark rim, gold face, beaded border, an engraved generic profile facing left (no lettering)
+  const pal = tone === "pale" ? ["#FFF3C8", "#E9C766", "#A98230"] : ["#FFF0B8", "#F0C75A", "#B07D22"];
+  const k = r / 100;
+  let m = `<defs><radialGradient id="nmf${id}" cx=".38" cy=".32" r=".8"><stop offset="0" stop-color="${pal[0]}"/><stop offset=".5" stop-color="${pal[1]}"/><stop offset="1" stop-color="${pal[2]}"/></radialGradient></defs>`;
+  m += `<circle r="${r + 6 * k}" fill="#5E3F0A"/><circle r="${r}" fill="url(#nmf${id})" stroke="#8A5E12" stroke-width="${4 * k}"/>`;
+  m += `<circle r="${r * .84}" fill="none" stroke="#8A5E12" stroke-width="${2.5 * k}" opacity=".7"/>`;
+  for (let j = 0; j < 36; j++) { const a = j * Math.PI / 18; m += `<circle cx="${(Math.cos(a) * r * .92).toFixed(1)}" cy="${(Math.sin(a) * r * .92).toFixed(1)}" r="${(2.6 * k).toFixed(1)}" fill="#8A5E12" opacity=".75"/>`; }
+  m += `<g transform="scale(${k})"><path d="M22 -62 Q-14 -68 -30 -40 Q-36 -28 -44 -14 L-34 -8 Q-38 2 -32 8 Q-36 16 -28 22 Q-26 36 -8 40 Q-10 52 -4 62 L44 62 Q34 44 40 22 Q56 -8 48 -38 Q40 -60 22 -62Z" fill="#C9962E" stroke="#7A5210" stroke-width="4" stroke-linejoin="round"/>`;
+  m += `<path d="M-28 22 Q-12 46 14 36 Q30 30 38 10" fill="none" stroke="#7A5210" stroke-width="3.5" opacity=".7"/><path d="M8 -50 Q30 -46 38 -24" fill="none" stroke="#FFF6D2" stroke-width="4" stroke-linecap="round" opacity=".55"/></g>`;
+  m += `<path d="M${-r * .62} ${-r * .5} A${r * .8} ${r * .8} 0 0 1 ${-r * .05} ${-r * .8}" fill="none" stroke="#FFFFFF" stroke-width="${5 * k}" stroke-linecap="round" opacity=".6"/>`;
+  return m;
+}
 function prop(type, label) {
   const lab = label ? `<text x="200" y="380" text-anchor="middle" font-family="Inter" font-weight="800" font-size="40" fill="#F7F1E3">${label}</text>` : "";
   const P = {
@@ -1014,6 +1026,16 @@ function prop(type, label) {
       `<text class="ypq" x="203" y="120" text-anchor="middle" font-family="Inter" font-weight="900" font-size="80" fill="#F0C75A" stroke="#3A2A0C" stroke-width="4" paint-order="stroke" opacity="0">?</text>` +
       `<g class="yptagL" opacity="0"><rect x="28" y="12" width="96" height="28" rx="14" fill="#1F3A68" stroke="#F0C75A" stroke-width="2.5"/><text x="76" y="32" text-anchor="middle" font-family="Inter" font-weight="900" font-size="18" fill="#FFE7A0">YOU</text></g>` +
       `<g class="yptagR" opacity="0"><rect x="276" y="44" width="108" height="28" rx="14" fill="#1F3A68" stroke="#F0C75A" stroke-width="2.5"/><text x="330" y="64" text-anchor="middle" font-family="Inter" font-weight="900" font-size="18" fill="#FFE7A0">PHONE</text></g>`,
+    nobelpair: `<defs><radialGradient id="pnbg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".8"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
+      `<path d="M8 0 L-30 400 L140 400Z" fill="#FFF6D0" opacity=".07"/><path d="M392 0 L260 400 L430 400Z" fill="#FFF6D0" opacity=".07"/>` +
+      `<ellipse class="nbglowL" cx="76" cy="220" rx="80" ry="80" fill="url(#pnbg)" opacity=".35"/><ellipse class="nbglowR" cx="324" cy="220" rx="80" ry="80" fill="url(#pnbg)" opacity=".35"/>` +
+      `<g><rect x="24" y="292" width="104" height="72" rx="4" fill="#2A2E3E" stroke="#5A6078" stroke-width="3"/><rect x="18" y="286" width="116" height="12" rx="3" fill="#454B62"/></g>` +
+      `<g><rect x="272" y="292" width="104" height="72" rx="4" fill="#2A2E3E" stroke="#5A6078" stroke-width="3"/><rect x="266" y="286" width="116" height="12" rx="3" fill="#454B62"/></g>` +
+      `<g class="nbmedL"><g transform="translate(76 226)">${nobelMedalMarkup("pL", 54)}</g></g>` +
+      `<g class="nbmedR"><g transform="translate(324 226)">${nobelMedalMarkup("pR", 54)}</g></g>` +
+      `<g class="nbtagL" opacity="0"><rect x="14" y="128" width="124" height="28" rx="14" fill="#1F3A68" stroke="#F0C75A" stroke-width="2.5"/><text x="76" y="148" text-anchor="middle" font-family="Inter" font-weight="900" font-size="16" fill="#FFE7A0">BEFORE 1980</text></g>` +
+      `<g class="nbtagR" opacity="0"><rect x="274" y="128" width="100" height="28" rx="14" fill="#1F3A68" stroke="#F0C75A" stroke-width="2.5"/><text x="324" y="148" text-anchor="middle" font-family="Inter" font-weight="900" font-size="17" fill="#FFE7A0">TODAY</text></g>` +
+      `<g class="nbq" opacity="0"><circle cx="200" cy="120" r="30" fill="#E5534B" stroke="#FFFFFF" stroke-width="4"/><text x="200" y="133" text-anchor="middle" font-family="Inter" font-weight="900" font-size="38" fill="#FFFFFF">?</text></g>`,
     tutpair: `<defs><radialGradient id="ptug" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".8"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
       `<path d="M8 0 L-30 400 L140 400Z" fill="#FFF6D0" opacity=".07"/><path d="M392 0 L260 400 L430 400Z" fill="#FFF6D0" opacity=".07"/>` +
       `<ellipse class="tuglowL" cx="72" cy="235" rx="70" ry="90" fill="url(#ptug)" opacity=".35"/><ellipse class="tuglowR" cx="344" cy="190" rx="70" ry="140" fill="url(#ptug)" opacity=".35"/>` +

@@ -1,1 +1,106 @@
-{}
+{
+ "id": "sample-90",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "music": "hype",
+ "title": "Old Nobel medal or new: which has more gold?",
+ "lesson": "Nobel Prize medals made before 1980 were struck in 23 carat gold, about 96 percent pure, and weighed roughly 200 grams. Since 1980 they have been 18 carat gold (75 percent) with a 24 carat gold coating, weighing about 175 grams, and today they are made from recycled gold (Wikipedia, Compound Chem, Sharing Sweden).",
+ "surprise": "Today's Nobel medals look like pure gold only because of a thin 24 carat coat over 18 carat recycled gold; the old ones were purer and heavier.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "museum",
+   "camera": "punch",
+   "instant": true,
+   "prop": {"type": "nobelpair", "pos": "wide", "old_cue": "Old", "new_cue": "new", "guess_cue": "Guess"},
+   "title": "Old Nobel medal or new: which has more gold?",
+   "highlight": ["more", "gold?"],
+   "characters": [{"who": "tally", "pos": "center", "expr": "surprised", "pose": "point"}],
+   "sfx": [{"at": "Old", "s": "impact"}, {"at": "new", "s": "whoosh2"}, {"at": "gold?", "s": "coin"}, {"at": "Guess", "s": "ding"}],
+   "say": "Old Nobel Prize medal, or a new one. Which holds more gold? Guess now!",
+   "hold": 0.4
+  },
+  {
+   "type": "story",
+   "setting": "museum",
+   "characters": [{"who": "tally", "pos": "center", "expr": "thinking", "pose": "shrug", "emote": "question"}],
+   "bubble": {"who": "tally"},
+   "sfx": [{"at": "Both", "s": "whoosh"}, {"at": "face.", "s": "pop"}, {"at": "changed,", "s": "ding"}],
+   "say": "Both show Alfred Nobel's face. So what changed, and when?"
+  },
+  {
+   "type": "nobel",
+   "mode": "old",
+   "title": "The old medals",
+   "top_label": "Nobel medals before 1980",
+   "carat_cue": "23",
+   "pct_cue": "96",
+   "with": {"who": "tally", "expr": "happy", "pose": "explain"},
+   "sfx": [{"at": "For", "s": "whoosh"}, {"at": "80", "s": "pop"}, {"at": "23", "s": "impact"}, {"at": "96", "s": "riser"}, {"at": "pure!", "s": "coin"}],
+   "say": "For nearly 80 years, Nobel medals were struck in 23 carat gold. About 96 percent pure!"
+  },
+  {
+   "type": "nobel",
+   "mode": "drop",
+   "title": "1980: a new recipe",
+   "year_cue": "1980,",
+   "carat_cue": "18",
+   "pct_cue": "75",
+   "with": {"who": "tally", "expr": "surprised", "pose": "point"},
+   "sfx": [{"at": "Then,", "s": "whoosh2"}, {"at": "1980,", "s": "impact"}, {"at": "18", "s": "pop"}, {"at": "75", "s": "impact"}],
+   "say": "Then, in 1980, the recipe changed. New medals are 18 carat gold. Just 75 percent!"
+  },
+  {
+   "type": "nobel",
+   "mode": "weight",
+   "title": "And lighter too",
+   "old_cue": "200",
+   "new_cue": "175.",
+   "with": {"who": "tally", "expr": "confident", "pose": "explain"},
+   "sfx": [{"at": "lighter,", "s": "whoosh"}, {"at": "200", "s": "impact"}, {"at": "175.", "s": "pop"}],
+   "say": "They got lighter, too. The old ones weighed roughly 200 grams. Today's, about 175."
+  },
+  {
+   "type": "nobel",
+   "mode": "coat",
+   "title": "The twist: a golden coat",
+   "cut_cue": "look",
+   "skin_cue": "24",
+   "recycled_cue": "recycled",
+   "with": {"who": "tally", "expr": "surprised", "pose": "cheer"},
+   "sfx": [{"at": "twist.", "s": "whoosh2"}, {"at": "look", "s": "riser"}, {"at": "24", "s": "impact"}, {"at": "Underneath,", "s": "whoosh"}, {"at": "recycled", "s": "ding"}],
+   "say": "Here's the twist. So why do new medals still look like pure gold? A coat of 24 carat gold on the outside. Underneath, recycled 18 carat.",
+   "hold": 0.4
+  },
+  {
+   "type": "story",
+   "setting": "museum",
+   "camera": "punch",
+   "prop": {"type": "nobelpair", "pos": "wide", "old_cue": "old", "new_cue": "So", "win": "old", "win_cue": "twice:"},
+   "title": "The old medal wins twice.",
+   "highlight": ["old", "twice."],
+   "characters": [{"who": "tally", "pos": "center", "expr": "happy", "pose": "cheer", "emote": "idea"}],
+   "sfx": [{"at": "So", "s": "whoosh"}, {"at": "twice:", "s": "impact"}, {"at": "purer", "s": "pop"}, {"at": "more", "s": "coin"}],
+   "say": "So the old medal wins twice: purer gold, and more of it.",
+   "hold": 0.3
+  },
+  {
+   "type": "end",
+   "line": "Old Nobel medals hold more gold",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {"who": "tally", "expr": "happy", "pose": "wave"},
+   "sfx": [{"at": "curious,", "s": "ding"}, {"at": "golden.", "s": "coin"}],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Old Nobel Prize medal or a new one: which holds more gold?\n\nFor nearly 80 years, Nobel medals were struck in 23 carat gold, about 96 percent pure, and each weighed roughly 200 grams. In 1980 the recipe changed: the medals became 18 carat gold, which is 75 percent gold, and they got lighter, about 175 grams today.\n\nSo why do new medals still look like pure gold? They wear a coat of 24 carat gold on the outside, over recycled 18 carat gold underneath. The old medal wins twice: purer gold, and more of it.\n\nDid you guess right? Tell us in the comments.\n\nFollow for a new gold story every day.",
+ "hashtags": ["#gold", "#nobelprize", "#goldfacts", "#18k", "#didyouknow"],
+ "link": "https://www.goldtallyinternational.com/guides/gold-karats-explained/?utm_source=instagram&utm_medium=social&utm_campaign=tally-nobel-medal-gold",
+ "sources": [
+  "Wikipedia, Nobel Prize medal (opened 2026-12-21 by the slot 1 builder via search then fetch): \"All medals made before 1980 were struck in 23 carat gold.\"; \"The medals are struck in 18 carat green gold plated with 24 carat gold.\"; \"weigh about 175 grams (0.386 lb) each, with the exception of the Economic prize medal which weighs 185g\"; \"Between 1902 and 2010 the Nobel Prize medals were struck by the Myntverket\"; \"Each medal has a portrait of Alfred Nobel in left profile on the obverse.\" https://en.wikipedia.org/wiki/Nobel_Prize_medal",
+  "Compound Chem, 30 Sep 2016, Nobel Prize medals (opened 2026-12-21): \"the medals were made from 23 carat gold, which is around 96% pure\"; \"since 1980 the prizes have been made from only 18 carat gold (green gold), with a 24 carat gold coating to preserve their golden external appearance\"; weight \"down from roughly 200 grams per medal to 175 grams per medal\". https://www.compoundchem.com/2016/09/30/nobel-prize-medals/",
+  "Sharing Sweden (Swedish Institute), 5 facts about the Nobel Prize medals (opened 2026-12-21): \"The medals are 18-carat recycled gold ... gilded with 24-carat gold.\"; \"A medal weighs 175-185 grams\"; \"A portrait of Alfred Nobel (1833-1896) is on all Nobel Prize medals\". https://sharingsweden.se/materials/5-facts-about-the-nobel-prize-medals",
+  "Nobel Prize outreach page (cited by A13 in pitch 123; fetch refused this run): \"Up to 1980 the 'Swedish' medals ... were made of 23 carat gold.\"; \"Since then they have been made of 18 carat recycled gold.\" https://www.nobelprize.org/prizes/about/the-nobel-medals-and-the-medal-for-the-prize-in-economic-sciences/",
+  "Note: 'nearly 80 years' = 1902 (first medals struck by Myntverket, Wikipedia) to 1980. 75 percent = 18/24 (standard). The old diameter is not given by the opened pages, so the reel makes no size claim. 'Today's, about 175' follows Wikipedia and Compound Chem; the economics medal (185 g) is not a Nobel Prize medal in the voice. No medal value or sale price is given."
+ ]
+}
