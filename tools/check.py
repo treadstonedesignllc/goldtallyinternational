@@ -151,6 +151,20 @@ try:
         elif not re.search(_js.group(1), _note): fails.append(f"src/assets/js/data.js: reference price regex reads no price from price_note {_note!r}")
 except Exception as e:
     fails.append(f"Reference price check could not run: {e}")
+# Tool defaults in the HTML (A34, area 1, 21 Dec 2026): build/ui.py prints the value calculator and unit converter results
+# for the default inputs with registry.PURITY and its own unit table. app.js replaces them with calc.js figures, so both
+# must use the same purities and unit weights, or crawlers and visitors without scripts read a different number.
+try:
+    _calc = open(os.path.join(_root, "src", "assets", "js", "calc.js"), encoding="utf-8").read()
+    _jsp = {int(k): float(p) for k, p in re.findall(r"\{\s*k:\s*(\d+),\s*purity:\s*([\d.]+)", _calc)}
+    if _jsp != _reg.PURITY: fails.append(f"build/registry.py PURITY {_reg.PURITY} differs from GT.KARATS in calc.js {_jsp}")
+    _ui = open(os.path.join(_root, "build", "ui.py"), encoding="utf-8").read()
+    for _u, _g in (("tola", "11.6638"), ("vori", "11.664"), ("dwt", "1.55517384"), ("taelhk", "37.429"), ("macehk", "3.7429"), ("avoz", "28.349523125")):
+        if f'"{_u}": {_g}' not in _ui: fails.append(f"build/ui.py convert_tool: unit {_u} is not {_g} g as in calc.js GT.CONST")
+    for _p, _o in (("tools/gold-value-calculator/index.html", 'data-o="value">'), ("tools/gold-unit-converter/index.html", 'data-o="u-g">')):
+        if _reg.REF and (_o + "…") in open(_p, encoding="utf-8").read(): fails.append(f"{_p}: default result is '…' in the HTML (build/ui.py)")
+except Exception as e:
+    fails.append(f"Tool default check could not run: {e}")
 # Warnings (A34, 19 Dec 2026): listed, never fail the build.
 warns = []
 # (1) Sources list (task from A33): every English guide /guides/<slug>/ should end with id="sources" (editorial policy).

@@ -30,12 +30,43 @@ from registry import ref_stamp as _ref_stamp
 STAMP = f'<div class="stamp" data-stamp>{_ref_stamp(note=False)}</div>'
 
 
-def formula(title="Formula, with your numbers"):
-    return f'<div class="formula"><div class="formula-h">{title}</div><div data-o="formula"></div></div>'
+# Default results printed in the HTML (A34, 21 Dec, rendering audit, third pass). The value calculator (tools page and
+# the 7 karat pages) and the unit converter showed "…" and empty rows until scripts ran, so crawlers and answer engines
+# that do not run scripts read a tool with no answer. These print the result of the default inputs (USD, the dated
+# reference price named in the stamp below) with the same formulas and formatting as app.js, which replaces them.
+from registry import REF as _REF, OZT_G as _OZT, PURITY as _PUR
+
+
+def _trim(v, dp=4):
+    """Intl.NumberFormat("en-US", {maximumFractionDigits: dp}), as trim() in app.js."""
+    t = f"{round(v, dp):,.{dp}f}"
+    return t.rstrip("0").rstrip(".") if "." in t else t
+
+
+def _usd(v):
+    return f"${v:,.2f}"
+
+
+def _value_defaults(k, w=10, pct=80):
+    if not _REF:
+        return None
+    p, spot = _PUR[k], _REF["oz"] / _OZT
+    pure = w * p
+    shown = f"{p * 100:.{2 if p == 0.9167 else 1}f}"
+    shown = shown[:-2] if shown.endswith(".0") else shown
+    return {"value": _usd(pure * spot), "grams": f"{_trim(w, 3)} g", "pure": f"{_trim(pure, 3)} g", "perg": _usd(spot * p),
+            "offer": _usd(pure * spot * pct / 100),
+            "formula": (f"{_trim(w, 4)} g × {shown}% purity = {_trim(pure, 4)} g pure gold<br>"
+                        f"{_trim(pure, 4)} g × {_usd(spot)} per gram (24K) = <b>{_usd(pure * spot)}</b>")}
+
+
+def formula(title="Formula, with your numbers", body=""):
+    return f'<div class="formula"><div class="formula-h">{title}</div><div data-o="formula">{body}</div></div>'
 
 
 def value_tool(pfx="v", heading=True, k=14):
     h = '<h2>Gold value calculator</h2><p class="muted small">What your gold is worth as metal, today.</p>' if heading else ""
+    d = _value_defaults(k) or {}
     return f'''<form class="tool" data-tool="value" novalidate aria-label="Gold value calculator">
 <div class="tool-in">{h}
 <div class="fgrid">
@@ -45,11 +76,11 @@ def value_tool(pfx="v", heading=True, k=14):
 <div class="field"><label for="{pfx}-o">A buyer's offer, as % of melt</label><input id="{pfx}-o" name="offer" type="range" min="50" max="100" step="1" value="80"><small>Set this to the percentage a buyer quotes you. <b data-o="offerpct">80%</b> is an example.</small></div>
 </div></div>
 <div class="tool-out" aria-live="polite">
-<div><div class="lbl">Melt value</div><div class="big" data-o="value">…</div></div>
-<dl class="kv"><dt>Total weight</dt><dd data-o="grams"></dd><dt>Pure gold content</dt><dd data-o="pure"></dd><dt>Price per gram at this karat</dt><dd data-o="perg"></dd>
-<dt class="tot">At <span data-o="offerpct">80%</span> of melt, you would receive</dt><dd class="tot" data-o="offer"></dd></dl>
+<div><div class="lbl">Melt value</div><div class="big" data-o="value">{d.get("value", "…")}</div></div>
+<dl class="kv"><dt>Total weight</dt><dd data-o="grams">{d.get("grams", "")}</dd><dt>Pure gold content</dt><dd data-o="pure">{d.get("pure", "")}</dd><dt>Price per gram at this karat</dt><dd data-o="perg">{d.get("perg", "")}</dd>
+<dt class="tot">At <span data-o="offerpct">80%</span> of melt, you would receive</dt><dd class="tot" data-o="offer">{d.get("offer", "")}</dd></dl>
 <div class="note">Buyers pay less than melt value. Refiners, dealers and pawnbrokers deduct their refining cost and margin, so always ask what percentage of melt a buyer pays before you sell.</div>
-{formula()}
+{formula(body=d.get("formula", ""))}
 {STAMP}
 </div></form>'''
 
@@ -58,7 +89,13 @@ def convert_tool():
     rows = [("g", "Grams"), ("ozt", "Troy ounces"), ("tola", "Tola (11.6638 g)"), ("vori", "Vori or bhori (11.664 g)"), ("pavan", "Pavan, sovereign or pawn (8 g)"), ("dwt", "Pennyweight"), ("kg", "Kilograms"),
             ("taelhk", "Tael, Hong Kong (37.429 g)"), ("macehk", "Mace, Hong Kong gold (3.7429 g)"), ("taelcn", "Tael, mainland China (50 g)"), ("avoz", "Ounce, avoirdupois (not used for gold)")]
     opts = "".join(f'<option value="{u}"{" selected" if u == "tola" else ""}>{t}</option>' for u, t in rows)
-    trs = "".join(f'<tr data-unitrow="{u}"><th scope="row">{t}</th><td data-o="u-{u}"></td></tr>' for u, t in rows)
+    g_of = {"g": 1, "ozt": _OZT, "tola": 11.6638, "vori": 11.664, "pavan": 8, "dwt": 1.55517384, "kg": 1000,
+            "taelhk": 37.429, "macehk": 3.7429, "taelcn": 50, "avoz": 28.349523125}  # GT.UNITS in calc.js
+    g = g_of["tola"]  # default input: 1 tola
+    FROM_CLS = ' class="is-from"'
+    cv = {u: _trim(g / g_of[u], 6 if u == "kg" else 4) for u, _ in rows}
+    trs = "".join(f'<tr data-unitrow="{u}"{FROM_CLS if u == "tola" else ""}><th scope="row">{t}</th><td data-o="u-{u}">{cv[u]}</td></tr>' for u, t in rows)
+    worth = _usd(g * _REF["oz"] / _OZT) if _REF else ""
     return f'''<form class="tool" data-tool="convert" novalidate aria-label="Gold unit converter">
 <div class="tool-in"><div class="fgrid">
 <div class="field"><label for="c-a">Amount</label><input id="c-a" name="amount" type="number" inputmode="decimal" min="0" step="any" value="1"></div>
@@ -69,10 +106,10 @@ def convert_tool():
 <div class="tbl-wrap mt2"><table class="tbl conv"><caption class="sr">Converted amounts</caption><thead><tr><th scope="col">Unit</th><th scope="col">Amount</th></tr></thead><tbody>{trs}</tbody></table></div>
 </div>
 <div class="tool-out" aria-live="polite">
-<div><div class="lbl">In grams</div><div class="big" data-o="u-g">…</div></div>
-<dl class="kv"><dt>Troy ounces</dt><dd data-o="u-ozt"></dd><dt>Tola</dt><dd data-o="u-tola"></dd><dt>Pennyweight</dt><dd data-o="u-dwt"></dd>
-<dt class="tot">Worth at <span data-o="worthk">24K</span></dt><dd class="tot" data-o="worth"></dd></dl>
-{formula()}
+<div><div class="lbl">In grams</div><div class="big" data-o="u-g">{cv["g"]}</div></div>
+<dl class="kv"><dt>Troy ounces</dt><dd data-o="u-ozt">{cv["ozt"]}</dd><dt>Tola</dt><dd data-o="u-tola">{cv["tola"]}</dd><dt>Pennyweight</dt><dd data-o="u-dwt">{cv["dwt"]}</dd>
+<dt class="tot">Worth at <span data-o="worthk">24K</span></dt><dd class="tot" data-o="worth">{worth}</dd></dl>
+{formula(body="1 tola × 11.6638 g = 11.6638 g")}
 <div class="note">A troy ounce (31.1035 g) is heavier than the everyday ounce (28.3495 g). Gold is always priced in troy ounces.</div>
 {STAMP}
 </div></form>'''
