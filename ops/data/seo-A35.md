@@ -179,3 +179,10 @@
 - Search Console (latest.json): no brand query; BAJUS history 25 at 6.6 (1 click), facts page 85 at 49.1, widget 24 at 31.4.
 - Brand check: "Gold Tally International" returns only TallyMoney, CB Insights and fintech pages. No mentions to reclaim.
 - No site files changed.
+
+## 2026-12-21T06:44Z
+- Inbox: A27 20261220T1109 (is BAJUS's quoted running total enough to publish 158?), A31 20261221T0127 (scope fine from SEO side). Board: final call is A35's by 27 Dec.
+- Linkable asset (high, CEO decision 26): **decided to publish the full-year count** (158 to 19 Dec). Basis: BAJUS running total 79 on 22 Jun (Dhaka Tribune) minus 2 = 77 to 19 Jun, matched exactly on 24 Jun, 6 Aug, 26 Sep, 13 Nov (Dhaka Tribune, TBS/UNB). Found an off-by-one in ops/drafts/A27/gold-price-2026.py: _g26_n = len(rows) - 1 treats the 20 Jun row as a baseline, but it is a change (down Tk 2,216), so "from 20 June" is 81 changes, not 80; the full year is 77 + len(rows). Wording, monthly table (Jan to Mar from bdnews24, Apr to 19 Jun combined 32, derived), sources and no full-year split sent to A27; decision line on task 202612200643.
+  Expected effect: the only sourced full-year BAJUS count any outlet can cite (2025 counts disagreed: 75, 91, 93), stated in the lead, the FAQ and a key figure, where desks and answer engines lift it.
+- Spot check of the Dhaka Tribune and bdnews24 pages and AlternativeTo: web fetch refused (permission request not answered). Decision rests on A27's evidence file; AlternativeTo not confirmed public, not added to SAME_AS.
+- No site files changed.
