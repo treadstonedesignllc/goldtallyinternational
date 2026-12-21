@@ -1,1 +1,262 @@
-{}
+{
+ "id": "sample-92",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "viral",
+ "slot": 8,
+ "music": "cinematic",
+ "title": "His late wife's ring vanished for 8 years",
+ "lesson": "John Gaskin's white gold wedding band, engraved 'To John love Cindy' and dated 19 November 1977, was a wedding-day gift from his wife Cindy, who died of cancer in 2015. He lost it about eight years ago, likely while volunteering at Westmount Public School in London, Ontario. In early December 2026 metal detectorist Aniko Kuti dug it out of the mud on the school's soccer field, read the engraving and asked on Facebook for a John or Cindy married in November 1977. An old friend sent John the link, and on 12 December they met and he put it straight back on.",
+ "surprise": "Two names and a date inside a lost ring were enough for a stranger to bring it home after eight years.",
+ "on_screen_hook": "This wedding ring vanished for eight years",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "marsh",
+   "camera": "punch",
+   "instant": true,
+   "prop": {
+    "type": "mudring",
+    "pos": "left",
+    "inside_cue": "inside.",
+    "q_cue": "stranger",
+    "size": 640
+   },
+   "title": "This wedding ring vanished for eight years",
+   "highlight": [
+    "vanished",
+    "eight"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "This",
+     "s": "impact"
+    },
+    {
+     "at": "vanished",
+     "s": "impact"
+    },
+    {
+     "at": "stranger",
+     "s": "whoosh2"
+    },
+    {
+     "at": "inside.",
+     "s": "ding"
+    }
+   ],
+   "say": "This wedding ring vanished for eight years. Then a stranger read what's inside.",
+   "hold": 0.2,
+   "wall": false
+  },
+  {
+   "type": "lostring",
+   "mode": "engrave",
+   "title": "Engraved inside the band",
+   "john_cue": "John,",
+   "cindy_cue": "Cindy.",
+   "year_cue": "November",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain",
+    "emote": "heart"
+   },
+   "sfx": [
+    {
+     "at": "Tiny",
+     "s": "whoosh"
+    },
+    {
+     "at": "John,",
+     "s": "pop"
+    },
+    {
+     "at": "Cindy.",
+     "s": "impact"
+    },
+    {
+     "at": "1977.",
+     "s": "ding"
+    }
+   ],
+   "say": "Tiny letters. To John, love Cindy. November 1977."
+  },
+  {
+   "type": "lostring",
+   "mode": "wedding",
+   "title": "A gift from Cindy",
+   "gift_cue": "gift",
+   "died_cue": "2015,",
+   "lost_cue": "lost",
+   "with": {
+    "who": "tally",
+    "expr": "sad",
+    "pose": "shrug"
+   },
+   "sfx": [
+    {
+     "at": "gift",
+     "s": "whoosh"
+    },
+    {
+     "at": "wedding",
+     "s": "ding"
+    },
+    {
+     "at": "2015,",
+     "s": "impact"
+    },
+    {
+     "at": "lost",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "Her gift to him, on their wedding day. In 2015, Cindy died. Then John lost it.",
+   "gift_label": "Their wedding day"
+  },
+  {
+   "type": "lostring",
+   "mode": "field",
+   "title": "Eight years later",
+   "years_cue": "years",
+   "beep_cue": "beeps",
+   "field_cue": "school",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point",
+    "emote": "exclaim"
+   },
+   "sfx": [
+    {
+     "at": "Eight",
+     "s": "impact"
+    },
+    {
+     "at": "later,",
+     "s": "riser"
+    },
+    {
+     "at": "beeps",
+     "s": "ding"
+    },
+    {
+     "at": "field.",
+     "s": "impact"
+    }
+   ],
+   "say": "Eight years later, a metal detector beeps on a school soccer field."
+  },
+  {
+   "type": "lostring",
+   "mode": "dig",
+   "title": "A stranger finds it",
+   "dig_cue": "digs",
+   "post_cue": "online",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain",
+    "emote": "idea"
+   },
+   "sfx": [
+    {
+     "at": "digs",
+     "s": "impact"
+    },
+    {
+     "at": "out,",
+     "s": "coin"
+    },
+    {
+     "at": "online",
+     "s": "whoosh2"
+    },
+    {
+     "at": "1977.",
+     "s": "pop"
+    }
+   ],
+   "say": "The finder digs it out, then asks online for a John or Cindy, married in 1977."
+  },
+  {
+   "type": "lostring",
+   "mode": "cafe",
+   "title": "The ring comes home",
+   "link_cue": "friend",
+   "slip_cue": "slips",
+   "date_cue": "December",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer",
+    "emote": "heart"
+   },
+   "sfx": [
+    {
+     "at": "friend",
+     "s": "pop"
+    },
+    {
+     "at": "December",
+     "s": "whoosh"
+    },
+    {
+     "at": "slips",
+     "s": "impact"
+    },
+    {
+     "at": "on.",
+     "s": "coin"
+    }
+   ],
+   "say": "An old friend sends John the link. December 12, he slips it back on."
+  },
+  {
+   "type": "end",
+   "line": "Would you search for the owner? Yes or no",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "fiftieth.",
+     "s": "ding"
+    },
+    {
+     "at": "off.",
+     "s": "impact"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "Next year would have been their fiftieth. His words: it's not gonna come off. I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "This wedding ring vanished for eight years.\nInside, in tiny letters: To John love Cindy, November 1977. It was her gift to him on their wedding day. Cindy died in 2015, then John lost the ring. Eight years later a metal detectorist dug it out of a school soccer field in London, Ontario, and went looking for him online. On December 12 it went back on his finger.\nFound a ring like this? Would you search for the owner? Yes or no.",
+ "hashtags": [
+  "#gold",
+  "#weddingring",
+  "#metaldetecting",
+  "#lostandfound"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/white-gold-vs-yellow-gold/?utm_source=instagram&utm_medium=social&utm_campaign=tally-john-cindy-ring",
+ "sources": [
+  "CBC News, 15 Dec 2026, 'He lost his wedding ring from his late wife. A metal detectorist found it 8 years later', full syndicated text on Yahoo News Canada: white gold band engraved in cursive 'To John love Cindy', 'Nov. 19, 1977'; gift from his wife on their wedding day; Cindy 'died of cancer in 2015'; 'Gaskin lost the ring eight years ago', likely while volunteering at Westmount Public School, London, Ont.; Aniko Kuti scanning the school's soccer field 'dug through the mud and grass'; Facebook post asking 'whether anyone knew a John or Cindy who had married in November 1977'; an old friend sent him the link; met at a Tim Hortons on Dec. 12; Kuti: 'He put it on his finger immediately.'; Gaskin: 'It's not gonna come off. That's where it'll stay.'; 'next year would have marked his and Cindy's 50th wedding anniversary'. https://ca.news.yahoo.com/lost-wedding-ring-wife-metal-113944266.html (original https://www.cbc.ca/news/canada/london/wedding-band-lost-metal-detector-london-9.7461582 , direct fetch failed this run)",
+  "Times of India via inkl, 'Metal detectorist finds Ontario man's wedding ring lost 8 years ago', citing CBC: white gold, 'To John love Cindy', November 19, 1977, missing 'eight years ago', found among the mud and grass, former colleague forwarded the post, 2027 would have marked 50 years. https://www.inkl.com/news/metal-detectorist-finds-ontario-mans-wedding-ring-lost-8-years-ago"
+ ]
+}
