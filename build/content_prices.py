@@ -307,6 +307,7 @@ CUR_PAGES += [
       "VAT works differently for bars and for jewellery. Article 17/4-g of the VAT Law (Law No. 3065) exempts deliveries of bar gold (külçe altın), under conditions linked to the exchange. For gold jewellery and coins, Article 23(e) sets the VAT base as the sale price minus the value of the bar gold they contain, so VAT falls on the workmanship and margin rather than on the gold (<a href='https://www.lexpera.com.tr/mevzuat/kanunlar/katma-deger-vergisi-kanunu-3065' rel='noopener' target='_blank'>Law No. 3065</a>; <a href='https://www.alomaliye.com/2025/07/02/kuyumculuk-sektorunde-kdv-uygulamasi/' rel='noopener' target='_blank'>Alomaliye, 2 July 2025</a>, which gives 20% as the rate on that amount). Rates and conditions change, so confirm the current rule with the Revenue Administration (GİB) or a tax adviser. Bank gold accounts carry a separate tax, BSMV; see <a href='/guides/how-to-buy-gold-in-turkey/'>how to buy gold in Turkey</a>."],
      [("What is gram altın?", "A small bar of 24 ayar gold sold by weight, most often 1 gram. Its price is the world price per ounce converted to lira and divided by 31.1035, plus the seller's margin."),
       ("How much does a çeyrek altın weigh?", "According to Darphane, a çeyrek ziynet weighs 1.754 g and a çeyrek sikke weighs 1.804 g. Both are 22 ayar, so a çeyrek ziynet holds about 1.608 g of pure gold."),
+      ("How much gold is in a Turkish gold lira?", "The one lira coin, called birlik, tam or Ata lira, is 22 ayar. According to Darphane the sikke version weighs 7.216 g and the ziynet version 7.016 g, so they hold about 6.615 g and 6.431 g of pure gold. Multiply that by the day's 24 ayar gram rate for its gold value before the jeweller's premium."),
       ("Why is the çeyrek price not exactly its gold value?", "Jewellers add a premium for minting and handling, and they quote a lower price when they buy a coin back. Compare the quote with the coin's pure gold content multiplied by the day's 24 ayar gram rate to see the premium."),
       ("Is there VAT on gold in Türkiye?", "Deliveries of bar gold are exempt under Article 17/4-g of the VAT Law. For jewellery and coins, VAT is charged on the price minus the bar gold value, so mainly on workmanship and margin. Confirm the current rate with GİB or a tax adviser."),
       ("Who sets the gold price in the Grand Bazaar?", "No single body. Each jeweller sets its own buying and selling prices from the world price and the dollar to lira rate, with Borsa Istanbul's Precious Metals Market as the wholesale reference.")]),
@@ -560,7 +561,7 @@ def _national_block(slug):
             f'<p>This is a dated record, not a live price. A newer rate may have been announced since {when}.</p>{lag}{calc}{ex}')
 
 
-_TR_COINS = [("Çeyrek (quarter)", 1.804, 1.754), ("Yarım (half)", 3.608, 3.508), ("Birlik (tam, Ata)", 7.216, 7.016),
+_TR_COINS = [("Çeyrek (quarter)", 1.804, 1.754), ("Yarım (half)", 3.608, 3.508), ("Birlik (tam, Ata, gold lira)", 7.216, 7.016),
              ("İki buçukluk", 18.040, 17.540), ("Beşlik", 36.080, 35.080)]
 
 

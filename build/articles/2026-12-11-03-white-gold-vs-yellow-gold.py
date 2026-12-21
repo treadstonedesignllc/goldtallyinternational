@@ -45,8 +45,11 @@ guide("white-gold-vs-yellow-gold", "White Gold vs Yellow Gold: Which Is Worth Mo
 ], "White gold and yellow gold compared")}
 <p>Harder wearing jewellery comes from a lower karat or a harder alloy, not from the colour. Our guide to <a href="/guides/18k-vs-14k-gold/">18K vs 14K gold</a> covers that trade off. To look after either colour, see <a href="/guides/how-to-clean-gold-jewellery/">how to clean gold jewellery</a>.</p>
 
+<h2>Why can white gold cost more in a shop?</h2>
+<p>The gold in it costs the same, but the finished piece can cost more. StoneX Bullion notes that palladium costs more than nickel, so pieces made with a palladium alloy can carry a higher price, and that white gold takes a slightly more involved production process, which is why some shops price white gold items above similar yellow gold items. Rhodium plating is an extra step at the start and a cost each time the piece is replated. None of this adds to what a gold buyer pays later. When you compare quotes, ask for the weight, the karat and the making charge to be shown separately, as explained in <a href="/guides/gold-making-charges-explained/">gold making charges explained</a>.</p>
+
 <h2>Does white gold sell for less than yellow gold?</h2>
-<p>A gold buyer pays on the gold content, so at the same weight and karat the metal value is the same. The rhodium layer adds nothing to scrap value. Check the karat stamp, weigh the piece and run it through the <a href="/tools/gold-value-calculator/">gold value calculator</a>. If the stamp is unclear, our <a href="/guides/gold-hallmarks-explained/">hallmarks guide</a> lists marks by country.</p>''',
+<p>A gold buyer pays on the gold content, so at the same weight and karat the metal value is the same. APMEX, a US bullion dealer, states in its guide to selling white gold that in most scrap transactions white and yellow gold of the same karat are treated alike, while offers still vary by buyer, alloy and payout method. The rhodium layer adds nothing to scrap value. Karat matters more than colour: an 18K white piece holds more gold than a 14K yellow piece of the same weight, so it is worth more as metal. Check the karat stamp, weigh the piece and run it through the <a href="/tools/gold-value-calculator/">gold value calculator</a>. If the stamp is unclear, our <a href="/guides/gold-hallmarks-explained/">hallmarks guide</a> lists marks by country.</p>''',
       faqs=[("Is white gold real gold?", "Yes. White gold is real gold alloyed with white metals such as palladium or nickel. 18K white gold is 75% gold, the same as 18K yellow gold."),
             ("Is white gold worth more than yellow gold?", "No. At the same karat both contain the same amount of gold, so the metal value per gram is the same."),
             ("Is 14K white gold the same price per gram as 14K yellow gold?", "The gold in it is worth the same: both are 58.5% gold, so the metal value per gram follows the 14K gold price whatever the colour. A shop price for a finished piece also includes making charges and, for white gold, rhodium plating."),
@@ -54,8 +57,10 @@ guide("white-gold-vs-yellow-gold", "White Gold vs Yellow Gold: Which Is Worth Mo
             ("Does white gold contain nickel?", "Some white gold does. Other white gold uses palladium. In the EU, jewellery in prolonged skin contact must not release more than 0.5 micrograms of nickel per square centimetre per week.")],
       tools=[("/tools/karat-purity-converter/", "Karat and Purity"), ("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/gold-price/18k/", "18K gold price")],
       keyfigs=[("18K gold content", "75%"), ("Max plating after hallmark (UK)", "2 micrometres"), ("EU nickel limit", "0.5 µg/cm²/week")],
-      date="2026-12-11", updated="2026-12-14",
-      sources=[("Sheffield Assay Office: Is your plating breaking the rules?", "https://www.assayoffice.co.uk/news/is-your-plating-breaking-the-rules"),
+      date="2026-12-11", updated="2026-12-21",
+      sources=[("APMEX: How to sell white gold", "https://learn.apmex.com/selling-guide/how-to-sell-white-gold/"),
+               ("StoneX Bullion: What is white gold?", "https://stonexbullion.com/en/blog/what-is-white-gold/"),
+               ("Sheffield Assay Office: Is your plating breaking the rules?", "https://www.assayoffice.co.uk/news/is-your-plating-breaking-the-rules"),
                ("Birmingham Assay Office: Gold assay and hallmarking", "https://www.theassayoffice.co.uk/our-services/hallmarking/gold-assay-and-hallmarking/"),
                ("European Chemicals Agency: Nickel restriction, articles in prolonged contact with the skin", "https://echa.europa.eu/documents/10162/13641/nickel_restriction_prolonged_contact_skin_en.pdf/b6f35357-da40-4a04-8085-fe42f6f543ab"),
                ("Danish Environmental Protection Agency: Fact sheet, nickel", "https://eng.mst.dk/chemicals/chemicals-in-products/chemical-legislation/fact-sheets-on-legislation/fact-sheet-nickel"),
