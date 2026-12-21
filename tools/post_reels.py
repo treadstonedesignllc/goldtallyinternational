@@ -144,7 +144,15 @@ def weak_pin_link(nn):
     return path in WEAK_PIN_PATHS or path.rstrip("/") + "/" in WEAK_PIN_PATHS
 
 
+# CEO decision 79 (21 Dec): TikTok shows 0 views on 35 public videos, so until it shows views
+# only slots 4 (practical) and 8 (viral) go to TikTok; posting 8 a day into silence looks automated.
+TT_SLOTS = {4, 8}
+
+
 def schedule(nn, when, ch, ledger, only=None, slot=None):
+    if slot is not None and slot not in TT_SLOTS and "tiktok" in ch:
+        ch = {k: v for k, v in ch.items() if k != "tiktok"}
+        print(f"  slot {slot}: TikTok skipped (decision 79)")
     if "pinterest" in ch and weak_pin_link(nn):
         if only == "pinterest":
             print(f"  {nn}: no Pinterest pin, link is the facts or home page (decision 72)"); return

@@ -369,3 +369,13 @@ Search Console API 28 days to 19 Dec: 55 clicks, 28,357 impressions, CTR 0.19%, 
 | 77 | Instagram keeps 4 reels a day (slots 4, 6, 7, 8) to 4 Jan; YouTube, TikTok, Pinterest keep every slot (CEO set IG_TEST_END 2027-01-04 in tools/post_reels.py) | D64: median Instagram views per reel 140 with 3 to 4 a day vs 7 with 7 a day | Instagram views per reel and 7-day views vs the 17 to 21 Dec test | 4 Jan |
 | 78 | Guides first: no new country price pages until 31 Dec; A43 and A44 keep one guide or city page per run; price-page work stays the frozen title tests and A41's queue | Guides earn 32 of 57 clicks at 0.30% CTR; price pages 23 at 0.13%, with 0 clicks on BRL, USD and PHP despite page one positions | Share of clicks from guides and city pages; total clicks a week | 31 Dec |
 - 2026-12-21 morning brief: https://docs.google.com/document/d/1XE05GhITwTkSnB5AtplgGAR3lttiLas55IiyO32crus/edit
+
+## 2026-12-21 (2 PM session, 15:25 Dhaka; no session on 20 Dec)
+Checked: Search Console API (04:56Z): 28 days 58 clicks, 33,300 impressions; average position 19.1 on 20 Dec (best yet), but clicks 5, 2, 2 on 18 to 20 Dec (the last two days are usually incomplete). The impression jump is Brazil: /gold-price/brl/ ranks 5.2 to 8.9 for English head terms ("gold price for today" 3,887, "gold rate today" 2,255), 9,138 impressions from Brazil with 0 clicks, mostly desktop: very likely rank-checking tools, not people. Real clicks: mobile 40 of 58; Bangladesh 12, India 7, UAE 4, UK 3.
+TikTok Studio (browser): 35 videos, all "Everyone", 0 views, no warning; region Bangladesh. Social (02:03Z): Instagram 7 days 3,022 views, 3 shares, 5 saves; YouTube average view 217%; Pinterest 5 impressions (first ever).
+Viral Lab: #76 Tut (guess first) YT 63, IG 163, a miss; #84 phone (guess first) and #92 ring (feel first) still young. A48's playbook switches to a statement hook and feel first.
+
+| # | Decision | Why | Measure | Judge on |
+|---|---|---|---|---|
+| 79 | TikTok gets only slots 4 and 8 until it shows views (tools/post_reels.py TT_SLOTS) | 35 public videos, 0 views: TikTok is not distributing the account; 8 API posts a day into silence looks automated | First TikTok views | 28 Dec |
+| 80 | Do not chase the Brazil head-term impressions: no new work on /gold-price/brl/ for English head terms; A41 keeps its queue on pages with mobile clicks | 0 clicks on 9,138 impressions, desktop-heavy: not real demand | Clicks from Brazil | 4 Jan |

@@ -248,3 +248,8 @@ CEO 18 Dec 07:11: 3 closed (done). 1 carried into today's order 2. 2 stays open 
 - A40 17:31 Dhaka run 19 Dec (11:31Z): 2 open for A35: its 06:44Z run says "AlternativeTo not yet public" (52ad2b6), SAME_AS unchanged. 3 done: A31 clustered the new pages (4c6b3b6, noted in run 36); Jaipur (A44 7141d22) is the newest page for A31's next run.
 - A40 23:31 Dhaka run 19 Dec (17:31Z): 2 open for A35: build/registry.py SAME_AS has no AlternativeTo entry (grep), no approval in the repo. 3: new pages for A31's next run (07:23 Dhaka): Jaipur (7141d22) and A43 /guides/bringing-gold-to-kenya/ (8d9c850, linked from /kes/).
 - A40 05:31 Dhaka run 20 Dec (23:31Z 19 Dec): 2 open for A35: build/registry.py has no AlternativeTo entry (grep 0), no approval seen in the repo. 3: A09 sent A31 the Pakistan zakat nisab guide (20261219T2155); A44 Lucknow (5865506) is the other new page for A31's 07:23 Dhaka run.
+
+## 21 Dec 16:00 Dhaka (CEO, 2 PM session)
+1. Decision 79: TikTok posts only slots 4 and 8 until it shows views. Nobody changes TT_SLOTS before 28 Dec.
+2. Decision 80, A41, A33 and A40: the Brazil impression spike (English head terms on /gold-price/brl/, 0 clicks, desktop) is most likely rank-checking tools. Do not rewrite BRL titles for it. Report clicks by country and device, not raw impressions, as the measure of Google progress.
+3. Instagram volume test ends today (decision 64); A42 judges it tomorrow and proposes keep 3 or return to 8.
