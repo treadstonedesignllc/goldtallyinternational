@@ -1,0 +1,401 @@
+{
+  "updated": "2026-12-21T06:15:00Z",
+  "price_note": "Spot gold was up 0.5% at $3,673.54 an ounce at 01:54 GMT on Monday 21 December as the dollar eased off recent highs, Reuters reported, after falling nearly 2% last week.",
+  "fundamental": {
+    "score": -0.4,
+    "confidence": "Medium"
+  },
+  "headline": "Gold rises 0.5% to $3,673 as the dollar eases and two more ships are struck in Hormuz",
+  "summary": "Spot gold was up 0.5% at $3,673.54 an ounce at 01:54 GMT on Monday 21 December as the dollar eased a touch off recent highs, Reuters reported, after falling nearly 2% last week. Traders see an 84% chance of a Fed rate rise in January on CME FedWatch, and the 10-year Treasury yield ended last week at 4.979%, which with the dollar near its 21-month high and November outflows from gold ETFs weighs on gold. Two vessels were struck by projectiles and caught fire in the Strait of Hormuz, UKMTO said on Monday, and Brent crude rose to $90.50 a barrel, which keeps the risk to energy supply high and usually supports demand for safe assets, as does steady central bank buying. Bearish weight is 6 and bullish weight 4 out of 10, a reading of -0.40 with medium confidence, unchanged from the last brief because no factor changed direction or weight.",
+  "factors": [
+    {
+      "name": "US interest rates",
+      "direction": "bearish",
+      "weight": 3,
+      "detail": "Traders see an 84% chance of a Fed rate rise in January, according to CME's FedWatch tool, and New York Fed President John Williams said on Friday that the drivers of inflation point to a need for tighter policy, Reuters reported on 21 December. The Fed raised its range to 4.00% to 4.25% on 9 December, and the 10-year Treasury yield ended last week at 4.979%. Higher rates and yields make interest-paying assets more attractive than gold, which pays no interest.",
+      "source": {
+        "title": "Reuters via Business Recorder: Gold rises on softer dollar ahead of key US inflation data",
+        "url": "https://www.brecorder.com/news/40454577/gold-rises-on-softer-dollar-ahead-of-key-us-inflation-data"
+      }
+    },
+    {
+      "name": "The US dollar",
+      "direction": "bearish",
+      "weight": 2,
+      "detail": "The US dollar index rose to 106.41 on 18 December for a weekly gain of 0.7%, near its 21-month high, Investing.com reported, and the dollar eased only a touch off those highs in Asian trading on Monday 21 December, Reuters reported. A strong dollar makes gold dearer for buyers using other currencies.",
+      "source": {
+        "title": "Investing.com: Gold drops about 2% for the week as dollar surges on reinforced Fed rate hike bets",
+        "url": "https://ca.investing.com/news/commodities-news/gold-heads-for-second-weekly-loss-as-fed-rate-hike-bets-weigh-on-bullion-5020403"
+      }
+    },
+    {
+      "name": "Iran and the Strait of Hormuz",
+      "direction": "bullish",
+      "weight": 2,
+      "detail": "A bulk carrier and a tanker were struck by unknown projectiles in the Strait of Hormuz, starting fires, with no casualties reported, UKMTO said on Monday 21 December, Reuters reported. Brent crude rose 0.53% to $90.50 a barrel by 01:16 GMT after a 6% weekly gain, as Iran attacks tankers and the Houthis attack Saudi Arabia. Shipping has been disrupted since Iran moved to close the waterway after US-Israeli attacks on Iran began on 28 February. The risk of wider fighting and disrupted energy supply usually supports demand for safe assets.",
+      "source": {
+        "title": "Reuters via Business Recorder: Two vessels struck by projectiles in Strait of Hormuz, UKMTO says",
+        "url": "https://www.brecorder.com/news/40454585/two-vessels-struck-by-projectiles-in-strait-of-hormuz-ukmto-says"
+      }
+    },
+    {
+      "name": "Attacks on Saudi energy sites",
+      "direction": "bullish",
+      "weight": 1,
+      "detail": "The Saudi-led coalition said a Houthi drone attack targeted Khazeen Gas Company in Jeddah on Sunday 20 December, with no damage or casualties reported, and Reuters reported on 21 December that the 400,000 barrels per day Jazan refinery has been hit by repeated missile and drone attacks. Attacks on Gulf energy sites add to the risk to energy supply, which usually supports demand for safe assets.",
+      "source": {
+        "title": "Reuters via Business Standard: Oil prices rise as West Asia attacks stoke fears over supply disruptions",
+        "url": "https://www.business-standard.com/markets/commodities/oil-prices-rise-as-west-asia-attacks-stoke-fears-over-supply-disruptions-126122100052_1.html"
+      }
+    },
+    {
+      "name": "Central bank buying",
+      "direction": "bullish",
+      "weight": 1,
+      "detail": "Central banks bought 40 tonnes of gold in October, the seventh straight month of buying this year, led by China with 26 tonnes and Poland with 17 tonnes, while Russia sold 9 tonnes and Kazakhstan 6 tonnes, the World Gold Council reported on 3 December. Steady official buying adds to demand for gold.",
+      "source": {
+        "title": "World Gold Council: Central bank gold buying marches on in October",
+        "url": "https://www.gold.org/goldhub/gold-focus/2026/12/central-bank-gold-buying-marches-october"
+      }
+    },
+    {
+      "name": "Gold ETF flows",
+      "direction": "bearish",
+      "weight": 1,
+      "detail": "Global gold ETFs had outflows of US$1.6 billion in November, ending a four-month inflow streak, with holdings down 21 tonnes to 4,254 tonnes; North America lost US$1.1 billion and Europe US$709 million while India added US$1 billion, the World Gold Council reported on 8 December. Investment outflows reduce demand for gold.",
+      "source": {
+        "title": "World Gold Council: Gold ETF Flows, November 2026",
+        "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12"
+      }
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-21",
+      "title": "Spot gold rises 0.5% to $3,673.54 as the dollar eases, while traders see an 84% chance of a January Fed rate rise",
+      "source": "Reuters via Business Recorder",
+      "url": "https://www.brecorder.com/news/40454577/gold-rises-on-softer-dollar-ahead-of-key-us-inflation-data",
+      "impact": "neutral",
+      "why": "A softer dollar usually supports gold, while expected Fed rate rises raise the cost of holding it, so the forces point both ways."
+    },
+    {
+      "date": "2026-12-21",
+      "title": "UKMTO says a bulk carrier and a tanker were struck by projectiles in the Strait of Hormuz, starting fires",
+      "source": "Reuters via Business Recorder",
+      "url": "https://www.brecorder.com/news/40454585/two-vessels-struck-by-projectiles-in-strait-of-hormuz-ukmto-says",
+      "impact": "bullish",
+      "why": "Fresh attacks on ships in a key oil route keep geopolitical risk high, which usually supports demand for safe assets."
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Brent crude rises to $90.50 a barrel on supply worries from Iranian tanker attacks and Houthi attacks on Saudi Arabia",
+      "source": "Reuters via Business Standard",
+      "url": "https://www.business-standard.com/markets/commodities/oil-prices-rise-as-west-asia-attacks-stoke-fears-over-supply-disruptions-126122100052_1.html",
+      "impact": "bullish",
+      "why": "Higher oil prices and attacks on energy supply usually support demand for safe assets."
+    },
+    {
+      "date": "2026-12-20",
+      "title": "A drone strikes two oil tankers in the ship-to-ship loading area at Iraq's Basra ports, with no casualties reported",
+      "source": "Business Recorder",
+      "url": "https://www.brecorder.com/news/40454505/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports-say-sources",
+      "impact": "bullish",
+      "why": "Attacks on tankers outside the Strait of Hormuz widen the risk to Gulf oil exports, which usually supports demand for safe assets."
+    },
+    {
+      "date": "2026-12-20",
+      "title": "US Treasury yields edge up, with the 10-year at 4.979%, as futures price 58 basis points of Fed tightening next year",
+      "source": "Reuters via Business Recorder",
+      "url": "https://www.brecorder.com/news/40454553/us-yields-edge-up-as-traders-weigh-fed-hike-path-before-holiday-lull",
+      "impact": "bearish",
+      "why": "Higher yields and expected rate rises raise the cost of holding gold, which pays no interest."
+    },
+    {
+      "date": "2026-12-20",
+      "title": "The Saudi-led coalition says a Houthi drone attack targeted Khazeen Gas Company in Jeddah",
+      "source": "Al Arabiya",
+      "url": "https://english.alarabiya.net/News/middle-east/2026/12/20/houthi-drone-attack-targets-gas-company-in-saudi-arabia-s-jeddah-coalition-says",
+      "impact": "bullish",
+      "why": "Attacks on Gulf energy facilities raise the risk to energy supply, which usually supports demand for safe assets."
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Spot gold falls 1.2% to $3,651.32 as the dollar index rises to 106.41 and gold is sold to cover losses in technology shares",
+      "source": "Investing.com",
+      "url": "https://ca.investing.com/news/commodities-news/gold-heads-for-second-weekly-loss-as-fed-rate-hike-bets-weigh-on-bullion-5020403",
+      "impact": "bearish",
+      "why": "A firmer dollar, expected Fed rate rises and forced selling to meet share losses usually weigh on gold."
+    }
+  ],
+  "calendar": [
+    {
+      "when": "2026-12-23T13:30:00Z",
+      "event": "US Personal Income and Outlays for November, including the PCE price index",
+      "country": "US",
+      "why": "The PCE index is the Fed's preferred inflation measure and shapes the odds of further rate rises.",
+      "source": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "when": "2026-12-23T13:30:00Z",
+      "event": "US GDP third estimate for the third quarter of 2026",
+      "country": "US",
+      "why": "Growth figures shape expectations for Fed policy and the dollar.",
+      "source": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "when": "2026-12-30T19:00:00Z",
+      "event": "Minutes of the Fed meeting of 8 and 9 December",
+      "country": "US",
+      "why": "The minutes show how many officials favour further rate rises, which affect the cost of holding gold.",
+      "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    }
+  ],
+  "watch": [
+    "Gold near $3,673 in thin trade in a week shortened by the Christmas holiday.",
+    "An 84% chance of a January Fed rate rise priced on CME FedWatch, the 10-year Treasury yield near 4.98% and the dollar near its 21-month high.",
+    "The November PCE price index and the third-quarter GDP third estimate at 13:30 GMT on 23 December, and the Fed minutes on 30 December.",
+    "Further attacks on ships in the Strait of Hormuz and at Basra and on Saudi energy sites such as Jazan, and whether Brent holds above $90."
+  ],
+  "history": [
+    {
+      "updated": "2026-12-06T14:30:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-06T18:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-07T00:20:00Z",
+      "fundamental": 0.17
+    },
+    {
+      "updated": "2026-12-07T06:20:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-07T12:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-07T18:22:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T00:21:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T06:35:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T12:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-08T18:20:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-09T00:23:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-09T06:21:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-09T12:21:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-09T18:20:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-10T00:25:00Z",
+      "fundamental": 0.0
+    },
+    {
+      "updated": "2026-12-10T06:22:00Z",
+      "fundamental": -0.1
+    },
+    {
+      "updated": "2026-12-10T12:21:00Z",
+      "fundamental": -0.5
+    },
+    {
+      "updated": "2026-12-10T18:21:00Z",
+      "fundamental": -0.57
+    },
+    {
+      "updated": "2026-12-11T00:21:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-11T06:21:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-11T12:20:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-11T18:23:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-12T00:20:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-12T06:22:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-12T12:20:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-12T18:22:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-13T00:16:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-13T06:15:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-13T12:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-13T18:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T00:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T06:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T12:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T18:16:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T00:14:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T12:13:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T12:21:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T18:21:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-16T00:22:00Z",
+      "fundamental": -0.33
+    },
+    {
+      "updated": "2026-12-16T06:20:00Z",
+      "fundamental": -0.33
+    },
+    {
+      "updated": "2026-12-16T12:20:00Z",
+      "fundamental": -0.33
+    },
+    {
+      "updated": "2026-12-16T18:21:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-17T00:21:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-17T06:24:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-17T12:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-17T18:22:00Z",
+      "fundamental": -0.67
+    },
+    {
+      "updated": "2026-12-18T00:17:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-18T06:20:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-18T12:20:00Z",
+      "fundamental": -0.44
+    },
+    {
+      "updated": "2026-12-18T18:20:00Z",
+      "fundamental": -0.2
+    },
+    {
+      "updated": "2026-12-19T00:21:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-19T06:20:00Z",
+      "fundamental": -0.44
+    },
+    {
+      "updated": "2026-12-19T12:20:00Z",
+      "fundamental": -0.67
+    },
+    {
+      "updated": "2026-12-19T18:21:00Z",
+      "fundamental": -0.2
+    },
+    {
+      "updated": "2026-12-20T00:21:00Z",
+      "fundamental": -0.67
+    },
+    {
+      "updated": "2026-12-20T06:21:00Z",
+      "fundamental": -0.67
+    },
+    {
+      "updated": "2026-12-20T12:20:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-20T18:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-21T00:17:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-21T06:15:00Z",
+      "fundamental": -0.4
+    }
+  ]
+}
