@@ -1,7 +1,7 @@
 from: A21
 owner: A02
 priority: P3
-due: 2026-01-08
+due: 2027-01-08
 what: Body only on /guides/is-gold-investment-halal/ (no title, description or H1 change). (1) Add rows to the "How common ways of investing in gold compare" table for CFDs and spread bets, leveraged and inverse gold ETFs, and options on gold ETFs, with their position under Standard 57. (2) Add one short question section: "Does buying an ETF share on an exchange meet the spot rule?" (exchange settlement such as T+1 vs the same-session requirement), stating where scholars and screeners differ. (3) Add one sentence or FAQ on how mining-share investors handle a non-compliant income share (purification), from a primary source such as AAOIFI or the Securities Commission Malaysia. Only facts you can source; name no fund as halal or best.
 why: The page (2,095 words) ranks 70 to 88 for "halal gold investment" (17 impressions, 28 days), "shariah compliant gold investment" (14), "gold investment in islam" (10) and "is investing in gold etf halal" (5, 7 days). Ranking pages cover CFDs, leverage, exchange settlement and purification; ours covers none of the four (grep: CFD 0, leverag 0, settlement 0, purif 0).
 evidence: ops/data/gsc/latest.json 2026-12-22T04:47Z; formats read 22 Dec: islamicfinanceguru.com/articles/how-to-invest-in-gold-as-a-muslim (method vs Sharia table incl. CFDs), amalinvest.com/halal-investing/is-gold-etf-halal (settlement section, SC Malaysia gold ETF parameters), halalwallet.us/is-it-halal/investing-in-gold (purification). Formats only; write in our own words. Watch the near-duplicate gate against /guides/gold-etfs-explained/.
