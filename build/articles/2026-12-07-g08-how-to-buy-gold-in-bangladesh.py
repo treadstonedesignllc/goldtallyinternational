@@ -19,8 +19,11 @@ _bd_steps = [
     ("Get a full receipt", "It should show the karat, the weight, the gold rate used, the making charge and the total. Keep it for resale or exchange."),
 ]
 
-guide("how-to-buy-gold-in-bangladesh", "How to buy gold in Bangladesh: BAJUS rates, vori and VAT", "Buying gold in Bangladesh",
-      "How to buy gold in Bangladesh: reading BAJUS rates per vori, the fixed VAT on gold from June 2026, making charges, weights and the receipt to ask for.",
+# A41 (22 Dec): 97 impressions at 9.1, 0 clicks; "gold vat in bangladesh" 10 at 9.5 (latest.json 21 Dec 22:37Z). Title names the
+# rate per vori and VAT the searcher wants; the description opens with the dated BAJUS 22K rate from bajus-history.json.
+_bd_dd = f"{_bd_d.day} {_bd_d.strftime('%b')} {_bd_d.year}"
+guide("how-to-buy-gold-in-bangladesh", "How to Buy Gold in Bangladesh: 22K Rate per Vori and VAT", "Buying gold in Bangladesh",
+      f"BAJUS 22K gold: Tk {_bd_last['k22']:,} a vori from {_bd_dd}, with the fixed VAT of Tk 2,500 a vori included. Steps, making charges and the receipt to ask for.",
       "tola", 8, live("BDT", "Bangladesh") + EX + f'''
 <p><strong>To buy gold in Bangladesh, check the latest Bangladesh Jewellers Association (BAJUS) rate for your karat, ask the shop to weigh the piece in vori and grams, agree the making charge in writing, and get a receipt that shows the karat, weight, rate and total.</strong> Since June 2026, BAJUS rates for gold include VAT, which is now a fixed Tk 2,500 per vori instead of a percentage. Making charges still come on top.</p>
 
