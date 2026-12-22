@@ -94,3 +94,4 @@
 - Where the three tonnes of Brink's-Mat gold went (part 2) (97.json, delivered 2026-12-21 slot 7)
 - Hungary's royal crown was once locked in Fort Knox (98.json, delivered 2026-12-22 slot 1)
 - The Iron Crown has no iron in it (99.json, delivered 2026-12-22 slot 2)
+- IN PROGRESS 2026-12-22 slot 8: Her gold engagement ring cost her a finger
