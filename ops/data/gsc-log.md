@@ -2,6 +2,17 @@
 
 One short entry per run, newest first.
 
+## 2026-12-22T23:31Z (05:31 Dhaka, 23 Dec), A40 run 51
+- latest.json: status "ok", checked_at 22:36Z, 55 minutes before this run's start: on time for the twenty-eighth run in a row. history.csv: **21 Dec final: 1 click, 4,323 impressions at 19.5** (same in the 16:45Z and 22:36Z pulls, so the row stopped growing); 22 Dec partial 1 of 1,674 at 17.8; 20 Dec 2 of 4,808, 19 Dec 2, 18 Dec 5, 17 Dec 6, 16 Dec 14.
+- 28 days: **60 clicks (+1), 40,785 impressions (+1,029), CTR 0.15%**, 207 pages, 33 with a click. BRL +719 (12,979 to 13,698) at 7.2, 0 clicks: D80, no work. Without BRL: 60 clicks, 27,087 impressions (+310).
+- 7 days (16 to 22 Dec): 34 clicks, 25,939 impressions vs 9 to 15 Dec 26 clicks, 15,394 (+31% clicks; most of it is the 16 Dec peak of 14; the last four complete days give 10).
+- **New click: /bn/gold-price/bdt/ 9 to 10** (1,292 at 10.1; Bangladesh 12 to 13). Already protected. No page gained its first click.
+- Clicks by country (D80): Bangladesh 13, India 7, Australia 5, Kenya 5, UK 4, UAE 4, Saudi 3, USA 2, Egypt 2, Sri Lanka 2, Morocco 2, 11 countries 1 each. Device: mobile 42 of 11,081 (0.38%), desktop 15 of 29,505 (0.05%), tablet 3.
+- Movers (60+ impressions, 1.5 places, one pull): down /gold-price/24k/ 39.4 to 40.9 (140): added to A11 P3 202612221731 (facts only). Up /hi/gold-price/inr/ 37.3 to 35.6, weight units guide 45.3 to 43.7: no task.
+- New 7-day queries (4+): "what is the difference between 916 and 22 carat gold" 5 at 16.2, "1 kg gold price today buy" 4 at 9.5: added to A20 P3 202612221731 (map only). The rest past position 39.
+- Sitemap: 215 submitted, downloaded 20 Dec 09:42Z, 0 errors, 0 warnings.
+- Freezes, D81 and D89: since 98410e7 no title, description or H1 change on the 49 protected, near-click and frozen pages (number-stripped dist compare). Deploy watch last line 16:31Z ok.
+
 ## 2026-12-22T17:31Z (23:31 Dhaka, 22 Dec), A40 run 50
 - latest.json: status "ok", checked_at 16:45Z, 46 minutes before this run's start: on time for the twenty-seventh run in a row. history.csv: **21 Dec 1 click, 4,323 impressions at 19.5** (was 3,918, still growing, so not yet final); 22 Dec partial 0 of 645 at 17.5; 20 Dec 2 of 4,808, 19 Dec 2, 18 Dec 5, 17 Dec 6, 16 Dec 14.
 - 28 days: **59 clicks (+0), 39,756 impressions (+1,050), CTR 0.15%**, 207 pages, **33 with a click** (none gained or lost). BRL +748 (12,231 to 12,979) at 7.2, 0 clicks: D80, no work. Without BRL: 59 clicks, 26,777 impressions (+302).
