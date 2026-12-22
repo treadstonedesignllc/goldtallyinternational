@@ -10614,7 +10614,7 @@ function drawTroy(o, sc, lt) {
       const sh = prog(lt, f0 - .4, .35); o.leafL.setAttribute("width", (46 * sh).toFixed(1)); o.leafR.setAttribute("x", (46 - 46 * sh).toFixed(1)); o.leafR.setAttribute("width", (46 * sh).toFixed(1));
       if (lt > l0 + .2) { const c = eo(prog(lt, l0 + .2, Math.max(.3, f0 - l0 - .7))); const cx = o.B[0] + (770 - o.B[0]) * c, cy = o.B[1] - 140 + (520 - o.B[1] + 140) * c; o.crate.setAttribute("transform", "translate(" + cx.toFixed(1) + " " + cy.toFixed(1) + ") scale(" + (1 - .5 * c).toFixed(3) + ")"); o.crate.style.opacity = 1 - prog(lt, f0 - .45, .2); }
       const tq = eb(prog(lt, f0 - .1, .4)); o.tag.style.opacity = clamp(tq * 1.6, 0, 1);
-      o.tag.setAttribute("transform", "translate(770 250) rotate(" + (-6 + 4 * Math.sin(lt * 3)).toFixed(1) + ") scale(" + (.3 + .7 * tq).toFixed(3) + ")");
+      o.tag.setAttribute("transform", "translate(775 300) rotate(" + (-6 + 4 * Math.sin(lt * 3)).toFixed(1) + ") scale(" + (.85 * (.3 + .7 * tq)).toFixed(3) + ")");
       tySpark(o, lt, f0);
     }
     return;

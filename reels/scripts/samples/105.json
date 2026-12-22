@@ -48,7 +48,8 @@
     "size": 470,
     "vanish_cue": "vanished",
     "q_cue": "where!"
-   }
+   },
+   "instant": true
   },
   {
    "type": "story",
