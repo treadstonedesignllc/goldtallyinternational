@@ -1,1 +1,187 @@
-{}
+{
+ "id": "sample-101",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "music": "rise",
+ "title": "The gold in Klimt's The Kiss is real",
+ "lesson": "Gustav Klimt, whose father Ernst was a goldsmith and engraver, used real gold leaf, silver and platinum in his paintings. He first used real gold leaf on a large scale in Judith I (1901), and in 1903 he saw the gold Byzantine mosaics of Ravenna, Italy. His Golden Period peaked with The Kiss, about 180 cm square and finished with real silver and gold leaf. In 1908 the Austrian Ministry of Education bought it for 25,000 crowns while the exhibition was still on, though it was clearly unfinished, and the 1908 catalogue called it Lovers.",
+ "surprise": "The shining gold in The Kiss is real gold leaf, and the painting was bought before it was even finished.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "museum",
+   "camera": "punch",
+   "prop": {
+    "type": "kisspaint",
+    "pos": "left",
+    "paint_cue": "Kiss",
+    "tag_cue": "real",
+    "shine_cue": "leaf",
+    "size": 520
+   },
+   "title": "The gold in The Kiss is real gold.",
+   "highlight": [
+    "real",
+    "gold."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {"at": "Kiss", "s": "impact"},
+    {"at": "real", "s": "pop"},
+    {"at": "leaf", "s": "ding"}
+   ],
+   "say": "The gold you see in Klimt's The Kiss is real. Actual gold leaf, on canvas."
+  },
+  {
+   "type": "story",
+   "setting": "museum",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "shrug",
+     "emote": "question"
+    }
+   ],
+   "bubble": {"who": "tally"},
+   "sfx": [
+    {"at": "So", "s": "whoosh2"},
+    {"at": "canvas?", "s": "pop"}
+   ],
+   "say": "So why would a painter press real metal onto a canvas?"
+  },
+  {
+   "type": "klimt",
+   "mode": "father",
+   "title": "Gold ran in the family",
+   "name_cue": "father",
+   "gold_cue": "goldsmith",
+   "eng_cue": "engraver",
+   "with": {"who": "tally", "expr": "happy", "pose": "explain"},
+   "sfx": [
+    {"at": "Gold", "s": "whoosh"},
+    {"at": "father,", "s": "pop"},
+    {"at": "goldsmith", "s": "coin"},
+    {"at": "engraver.", "s": "ding"}
+   ],
+   "say": "Gold ran in Klimt's family. His father, Ernst, was a goldsmith and an engraver."
+  },
+  {
+   "type": "klimt",
+   "mode": "ravenna",
+   "title": "The trip that changed him",
+   "year_cue": "1903",
+   "place_cue": "Ravenna",
+   "mos_cue": "mosaics",
+   "gold_cue": "gold.",
+   "with": {"who": "tally", "expr": "surprised", "pose": "point"},
+   "sfx": [
+    {"at": "1903", "s": "whoosh2"},
+    {"at": "Ravenna", "s": "pop"},
+    {"at": "mosaics", "s": "riser"},
+    {"at": "gold.", "s": "ding"}
+   ],
+   "say": "In 1903 he traveled to Ravenna, Italy, and saw old Byzantine mosaics glowing with gold."
+  },
+  {
+   "type": "klimt",
+   "mode": "leaf",
+   "title": "Real metal on canvas",
+   "leaf_cue": "leaf",
+   "year_cue": "1901",
+   "silver_cue": "silver,",
+   "plat_cue": "platinum.",
+   "with": {"who": "tally", "expr": "confident", "pose": "explain"},
+   "sfx": [
+    {"at": "leaf", "s": "whoosh"},
+    {"at": "1901.", "s": "pop"},
+    {"at": "silver,", "s": "coin"},
+    {"at": "platinum.", "s": "ding"}
+   ],
+   "say": "He'd already laid real gold leaf across a painting called Judith in 1901. Then came silver, and even platinum."
+  },
+  {
+   "type": "klimt",
+   "mode": "kiss",
+   "title": "The Kiss",
+   "peak_cue": "peaked",
+   "size_cue": "square,",
+   "leaf_cue": "gold",
+   "with": {"who": "tally", "expr": "happy", "pose": "cheer", "emote": "idea"},
+   "sfx": [
+    {"at": "Golden", "s": "riser"},
+    {"at": "peaked", "s": "impact"},
+    {"at": "square,", "s": "pop"},
+    {"at": "gold", "s": "coin"}
+   ],
+   "say": "His Golden Period peaked with The Kiss. Two lovers, 180 centimetres square, finished with real gold and silver leaf."
+  },
+  {
+   "type": "klimt",
+   "mode": "bought",
+   "title": "Here's the twist",
+   "year_cue": "1908,",
+   "buy_cue": "bought",
+   "price_cue": "25,000",
+   "unf_cue": "unfinished.",
+   "with": {"who": "tally", "expr": "surprised", "pose": "point"},
+   "sfx": [
+    {"at": "twist.", "s": "whoosh"},
+    {"at": "bought", "s": "pop"},
+    {"at": "25,000", "s": "impact"},
+    {"at": "unfinished.", "s": "ding"}
+   ],
+   "say": "Here's the twist. In 1908, with the show still on, the state bought it for 25,000 crowns, though it was clearly unfinished."
+  },
+  {
+   "type": "klimt",
+   "mode": "lovers",
+   "title": "Its first name",
+   "kiss_cue": "Kiss.",
+   "lovers_cue": "Lovers.",
+   "gold_cue": "gold.",
+   "with": {"who": "tally", "expr": "happy", "pose": "cheer", "emote": "idea"},
+   "sfx": [
+    {"at": "Kiss.", "s": "pop"},
+    {"at": "Lovers.", "s": "ding"},
+    {"at": "glow", "s": "riser"},
+    {"at": "gold.", "s": "coin"}
+   ],
+   "say": "And its first catalogue didn't call it The Kiss. It called it Lovers. Either way, that glow is real gold."
+  },
+  {
+   "type": "end",
+   "line": "The gold in The Kiss is real",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {"who": "tally", "expr": "happy", "pose": "wave"},
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "The shining gold in Gustav Klimt's The Kiss is real metal. Klimt's father, Ernst, was a goldsmith and an engraver. Klimt first used real gold leaf on a large scale in Judith I in 1901, and in 1903 he traveled to Ravenna, Italy, to see Byzantine mosaics glowing with gold. He also worked with silver and platinum. His Golden Period peaked with The Kiss, a 180 cm square canvas finished with real gold and silver leaf, now in Vienna's Belvedere. In 1908, while the exhibition was still on, the state bought it for 25,000 crowns, even though it was clearly unfinished. And the 1908 catalogue called it Lovers. Follow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#klimt",
+  "#arthistory",
+  "#goldleaf",
+  "#didyouknow",
+  "#goldfacts"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-plated-vs-gold-filled-vs-vermeil/?utm_source=instagram&utm_medium=social&utm_campaign=tally-klimt-kiss",
+ "sources": [
+  "Belvedere, Why did Gustav Klimt use gold? (belvedere.at/en/stories/why-did-gustav-klimt-use-gold): Klimt used real gold leaf, silver and platinum; in Judith I (completed 1901) he used real gold leaf on a large scale for the first time; The Kiss is almost unimaginable without gold; the Golden Period reached its peak with Adele Bloch-Bauer I and The Kiss",
+  "Belvedere, Who was Gustav Klimt? (belvedere.at/en/stories/who-was-gustav-klimt): his father was an engraver; The Kiss (1908/09) at the centre of the Belvedere's permanent collection",
+  "artnet News, 1 Oct 2024, Gustav Klimt and gold: his father Ernst Klimt was a goldsmith and an engraver; in 1903 Klimt took trips to Venice and (twice) to Ravenna; Byzantine mosaics and icons; The Kiss called The Lovers by the artist; Klimt used gold on the man's robe",
+  "Google Arts and Culture (Belvedere), Zoom Into 'The Kiss': the painting is finished with real silver and gold leaf; first exhibited in 1908 at the Kunstschau; the Ministry bought it for 25,000 Kronen",
+  "Google Arts and Culture (Belvedere), 'The Kiss' and 'The Three Ages': clearly unfinished, the Ministry of Education purchased it for 25,000 crowns while the exhibit was still ongoing; in the 1908 catalogue it was entitled Lovers (Liebespaar)",
+  "Google Arts and Culture, The Kiss asset page: 1908 to 1909, oil on canvas, 180 x 180 cm, Belvedere, Vienna",
+  "Smarthistory, Gustav Klimt, The Kiss: oil and gold leaf on canvas, 180 x 180 cm"
+ ]
+}
