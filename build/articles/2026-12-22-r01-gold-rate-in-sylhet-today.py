@@ -37,7 +37,7 @@ _sy_air_vori = 681 / _sy_vori
 _sy_air_duty = _sy_air_vori * 5000
 
 guide("gold-rate-in-sylhet-today", "Gold Price in Sylhet Today: BAJUS Rate per Vori", "Gold price in Sylhet",
-      "Gold price in Sylhet today: the BAJUS rate per vori and gram, why some Sylhet rate sites differ, Zindabazar markets, selling deductions and Osmani airport duty.",
+      "Gold price in Sylhet today: the BAJUS rate per vori and gram, why some Sylhet rate sites differ, Zindabazar markets, selling deductions and airport duty.",
       "tola", 8, live("BDT", "Sylhet") + featured("gold-rate-in-sylhet-today") + f'''
 <p><strong>The gold price in Sylhet is the national rate set by the Bangladesh Jewellers Association (BAJUS), the same figure used in Dhaka and Chattogram. In the latest change in our verified record, effective {_sy_date}, 22K gold was Tk {_sy_last['k22']:,} per vori (bhori), about Tk {_sy_last['k22'] / _sy_vori:,.0f} per gram, with VAT included.</strong>{_sy_note} Sylhet shops add a making charge on top, and BAJUS now sets a minimum of 8% for it. A few rate websites publish a separate "Sylhet price" worked out from the world price; it is not the rate shops in Zindabazar charge.</p>
 

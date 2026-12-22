@@ -28,9 +28,9 @@ def _sv_dated(faq=False):
 
 
 guide("sovereign-gold-weight", "Sovereign Gold Weight: 7.98 g Coin and the 8 g Pawn", "Sovereign gold weight",
-      "A gold sovereign coin weighs 7.98 g of 22K gold (about 7.32 g pure). In Sri Lanka and South India a sovereign or pawn of jewellery gold means 8 g. Tables.",
+      "A gold sovereign coin weighs 7.98 g of 22K gold, about 7.32 g pure. In Sri Lanka and South India, a sovereign or pawn of jewellery gold means 8 g.",
       "tola", 6, EX + f'''
-<p><strong>A British gold sovereign coin weighs 7.98 grams and is struck in 22 carat gold, so it holds about 7.32 grams of pure gold. In Sri Lanka, a sovereign or pawn (pawuma) of gold is a unit of weight, not a coin: it means 8 grams, and the gold sold and pawned by the pawn is usually 22 carat.</strong> The two are 0.02 grams apart in weight and are easy to mix up when you read a price.</p>
+<p><strong>A British gold sovereign coin weighs 7.98 grams and is struck in 22 carat gold, so it holds about 7.32 grams of pure gold. In Sri Lanka, a sovereign or pawn (pawuma) of gold is a unit of weight, not a coin: it means 8 grams, and jewellery sold or pawned by the pawn is usually 22 carat.</strong> The two are 0.02 grams apart in weight and are easy to mix up when you read a price.</p>
 {_sv_dated()}
 <p>The <a href="/tools/gold-unit-converter/">gold unit converter</a> turns pawn, grams, troy ounces and tola into each other and shows the value at today's price.</p>
 

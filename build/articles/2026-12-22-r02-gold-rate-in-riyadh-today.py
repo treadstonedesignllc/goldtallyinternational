@@ -22,7 +22,7 @@ _ry_bill = [["Gold: 15 g × SAR 393.00 (21K board, 22 Dec 2026)", f"SAR {_ry_gol
             ["Total", f"SAR {_ry_gold + _ry_mk + _ry_vat:,.2f}"]]
 
 guide("gold-rate-in-riyadh-today", "Gold Rate in Riyadh Today: 21K Board Rate and Souqs", "Gold rate in Riyadh",
-      "Gold rate in Riyadh today: the 21K, 22K and 24K shop board rates per gram, how far they sit above spot, the Deerah, Batha and Taiba gold markets, and a bill.",
+      "Gold rate in Riyadh today: the 21K, 22K and 24K shop board rates per gram, how far they sit above spot, the Deerah, Batha and Taiba souqs, and a sample bill.",
       "dubai", 8, live("SAR", "Riyadh") + featured("gold-rate-in-riyadh-today") + f'''
 <p><strong>Riyadh has no official city gold rate: no association or government body publishes one, and each jeweller sets the rate on its own board from the world price. On 22 December 2026 at 8 pm Riyadh time, the Joyalukkas Saudi Arabia board showed SAR {_ry_board['21K']:,.2f} per gram for 21K, the usual Saudi jewellery karat, SAR {_ry_board['22K']:,.2f} for 22K and SAR {_ry_board['24K']:,.2f} for 24K, before the making charge and 15% VAT.</strong> The live card above follows the world price in riyals; a shop board in Riyadh sits a few per cent above it.</p>
 
