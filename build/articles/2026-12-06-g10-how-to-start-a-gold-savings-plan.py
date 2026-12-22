@@ -24,6 +24,21 @@ guide("how-to-start-a-gold-savings-plan", "How to Start a Gold Savings Plan: Mon
     ["Jeweller savings scheme", "Saving towards a jewellery purchase", "Making charges; terms if you leave early"],
     ["Digital gold app", "Very small amounts", "Regulation; spreads; who holds the gold"]], "Ways to run a gold savings plan")}
 <p>Accumulation plans run by banks are long established. In China, ICBC launched a gold accumulation plan with the World Gold Council in December 2010, with a minimum of RMB 200 a month or 1 gram a day, and customers could convert their holding to cash or exchange it for physical gold at designated branches. Terms vary by provider, so read the current plan rules.</p>
+<h2>What published plan terms look like</h2>
+<p>Plan rules differ more than the idea behind them. The table sets out the published terms of three plans run by a mint, a government owned mint and a savings bank, as stated on each provider's own page when we checked them on 22 December 2026. It shows the kind of terms to compare; it is not a ranking or a recommendation, and terms change, so read the provider's current rules before you join any plan.</p>
+{tbl(["Plan", "Regular amount", "Costs stated", "When the gold is bought", "Taking physical gold", "Pausing or stopping"], [
+    ["Münze Österreich (Austrian Mint), Gold Savings Plan", "No minimum stated on the plan page; small amounts allowed", "No set-up fee; you pay the product price, plus shipping if delivered", "On the interval and start date you choose; invoice about two weeks before each delivery", "Yes: coins or bars become yours on purchase, sent insured by post or collected at the Vienna shop", "Pause up to two times in a row; stop at any time by moving the end date; no minimum term"],
+    ["The Perth Mint (Western Australia), Depository Online savings plan", "Up to 5,000 a month in the account currency (AUD or USD); no minimum stated", "Transaction fees at half the normal rate", "First working day of each month; the day cannot be changed; skipped if the account lacks cash", "Not covered on the plan page; the metal is held unallocated with a state government guarantee", "Cancel up to two working days before the first day of the month; to restart, set up a new plan"],
+    ["Sparkasse Lienz (Austrian savings bank), Gold-Sparplan", "From EUR 50 a month; one-off amounts of any size", "Transaction fee (amount not on the page), 20% lower for plans opened online", "Not stated on the page", "Yes: whole Vienna Philharmonic coins and bars, handed over by appointment", "Raise, lower or suspend the monthly amount at any time"]],
+    "Published gold savings plan terms, checked 22 December 2026")}
+<p>Three differences matter most. First, whether you own specific coins or bars (as with the Austrian Mint plan) or a share of unallocated metal (as with the Perth Mint plan), which changes your position if the provider fails. Second, whether you can take the gold out as coins or bars, and at what cost. Third, how flexible the plan is: one plan lets you pause, another only lets you cancel and start again. Before you join, ask the provider these questions:</p>
+<ul>
+<li>What is the smallest regular payment, and is there a set-up, purchase or yearly fee?</li>
+<li>On which day is the gold bought, and at what price: spot plus a premium, or a product price?</li>
+<li>Is the gold allocated to you, where is it stored, and who insures it?</li>
+<li>Can I take delivery of coins or bars, and what does delivery or collection cost?</li>
+<li>Can I pause, change the amount or stop, how much notice do you need, and what do I get back when I stop?</li>
+</ul>
 <p>Our guides on <a href="/guides/how-to-invest-in-gold/">how to invest in gold</a> and <a href="/guides/gold-etfs-explained/">gold ETFs</a> compare these routes in detail.</p>
 
 <h2>Step 3: keep the costs down</h2>
@@ -43,14 +58,18 @@ guide("how-to-start-a-gold-savings-plan", "How to Start a Gold Savings Plan: Mon
 <h2>Zakat and tax</h2>
 <p>Gold savings may count towards zakat once they reach the nisab. Our <a href="/tools/zakat-on-gold-calculator/">zakat calculator</a> shows how. Tax on gains from gold differs by country and product, so check your local rules.</p>
 <p>If you are considering a jeweller's monthly scheme, our guide to <a href="/guides/how-to-buy-gold-in-instalments/">jewellery gold schemes</a> explains how they work, the 365 day guidance in India and what happens if you stop paying.</p>''',
-      faqs=[("Can I save in gold monthly?", "Yes. You can buy small bars or coins, invest monthly in a regulated gold fund or ETF, or join an accumulation plan with a bank, mint or jeweller."),
-            ("How much gold can I buy with a small monthly amount?", "Divide the amount by the price per gram, then allow for costs. The gold savings planner does this with today's price."),
+      faqs=[("How much gold can I buy with a small monthly amount?", "Divide the amount by the price per gram, then allow for costs. The gold savings planner does this with today's price."),
             ("Is it cheaper to buy gold monthly or all at once?", "Costs depend on the route. With physical gold, fewer larger purchases usually cost less per gram. Regular buying spreads purchases across different prices."),
             ("What is a gold accumulation plan?", "A plan run by a bank, mint or dealer that buys gold for you with a fixed amount each day, week or month and stores it on your behalf. At the end you can usually sell the gold for cash or take it as coins or bars, depending on the plan's rules."),
-            ("Do gold savings plans pay interest?", "No. Gold pays no interest, so the result depends on the gold price and costs.")],
+            ("Can I take delivery of the gold from a savings plan?", "It depends on the plan. Some mint and bank plans buy coins or bars that you can have posted or collect in person, often with a shipping or handling charge. Others hold unallocated metal or digital gold that you sell for cash instead. Check the plan's delivery rules and costs before you join."),
+            ("Can I pause or stop a gold savings plan?", "Most plans let you stop, but the rules differ. Some allow a pause or a lower monthly amount, others only allow you to cancel before a cut-off date and open a new plan later. Ask how much notice is needed and whether you get your gold, or its cash value, when you stop.")],
       tools=[("/tools/gold-savings-planner/", "Gold Savings Planner"), ("/my-gold/", "My Gold Vault"), ("/gold-price/", "Live gold price today")],
       keyfigs=[("Method", "Fixed amount, regular"), ("Interest paid", "None"), ("Biggest lever", "Costs per gram")],
       howto=[("Set the amount and the goal", "Choose a monthly sum you can spare and a target."), ("Choose how you will hold it", "Small bars, a gold fund, an accumulation plan or a scheme."), ("Keep the costs down", "Buy physical gold in larger pieces less often and check fees."), ("Automate it", "Set up a standing monthly payment."), ("Track and review", "Record purchases and review twice a year.")],
-      date="2026-12-06", updated="2026-12-12", cat="howto",
+      date="2026-12-06", updated="2026-12-22", cat="howto",
       sources=[("World Gold Council: How to invest in gold (gold savings plans)", "https://www.gold.org/goldhub/how-to-invest"),
-               ("World Gold Council: World Gold Council and ICBC launch first gold accumulation plan in China (16 December 2010)", "https://www.gold.org/news-and-events/press-releases/world-gold-council-and-icbc-launch-first-gold-accumulation-plan")])
+               ("World Gold Council: World Gold Council and ICBC launch first gold accumulation plan in China (16 December 2010)", "https://www.gold.org/news-and-events/press-releases/world-gold-council-and-icbc-launch-first-gold-accumulation-plan"),
+               ("Münze Österreich: Gold Savings Plan", "https://www.muenzeoesterreich.com/invest/service-products/gold-savings-plan"),
+               ("Münze Österreich: FAQs regarding our Gold Savings Plan", "https://www.muenzeoesterreich.com/customer-service/faqs/gold-savings-plan"),
+               ("The Perth Mint: Savings plans for gold and silver", "https://www.perthmint.com/invest/information-about-gold-and-silver-storage/savings-plans/"),
+               ("Sparkasse Lienz: Gold-Sparplan (in German)", "https://www.sparkasse.at/lienz/privatkunden/sparen-anlegen/anlegen-investieren/unsere-anlageprodukte/investment-plan/gold-plan")])
