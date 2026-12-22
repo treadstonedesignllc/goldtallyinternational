@@ -1392,6 +1392,18 @@ function prop(type, label) {
       `<ellipse class="tcglow" cx="200" cy="230" rx="195" ry="190" fill="url(#ptcg)" opacity=".5"/>` +
       `<g class="tc2" opacity="0"><g transform="scale(.5)">${webbCupMarkup("ptc2", "gold")}</g></g><g class="tc1"><g transform="scale(.5)">${webbCupMarkup("ptc1", "gold")}</g></g>` +
       `<g class="tctag" opacity="0"><rect x="268" y="18" width="120" height="78" rx="20" fill="#E5534B" stroke="#7A1E18" stroke-width="5"/><text x="328" y="74" text-anchor="middle" font-family="Inter" font-weight="900" font-size="52" fill="#FFFFFF">x2</text></g>`,
+    troycase: (() => { // hook prop (105.json): a gold diadem of dangling chains in a glass case; it fades to a dotted outline on vanish_cue; a red ? pops in the empty case on q_cue
+      const ch = (x, len) => `<path d="M${x} 150 L${x} ${150 + len}" stroke="#B07D22" stroke-width="3"/>` + Array.from({ length: Math.floor(len / 16) }, (_, k) => `<ellipse cx="${x}" cy="${160 + k * 16}" rx="5" ry="7" fill="url(#ptyg)" stroke="#8A5E12" stroke-width="1.5"/>`).join("");
+      const xs = [120, 136, 152, 168, 184, 200, 216, 232, 248, 264, 280], lens = [130, 110, 60, 52, 48, 46, 48, 52, 60, 110, 130];
+      const dia = `<path d="M112 148 Q200 132 288 148" stroke="url(#ptyg)" stroke-width="12" fill="none" stroke-linecap="round"/>` + xs.map((x, i) => ch(x, lens[i])).join("");
+      const out = `<path d="M112 148 Q200 132 288 148" stroke="#FFE7A0" stroke-width="4" fill="none" stroke-dasharray="6 8"/>` + xs.map((x, i) => `<path d="M${x} 150 L${x} ${150 + lens[i]}" stroke="#FFE7A0" stroke-width="3" stroke-dasharray="5 8"/>`).join("");
+      return `<defs><linearGradient id="ptyg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><radialGradient id="ptyh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".8"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
+        `<rect x="70" y="330" width="260" height="60" rx="8" fill="#1F3A68" stroke="#F0C75A" stroke-width="5"/>` +
+        `<ellipse class="tyglow" cx="200" cy="200" rx="150" ry="140" fill="url(#ptyh)" opacity=".6"/>` +
+        `<g class="tyout" opacity="0">${out}</g><g class="tydia">${dia}</g>` +
+        `<rect x="80" y="70" width="240" height="262" rx="6" fill="#CFE4FF" fill-opacity=".10" stroke="#DDEBFF" stroke-width="5"/><path d="M100 90 L150 90 L100 160Z" fill="#FFFFFF" opacity=".22"/>` +
+        `<g class="tyq" opacity="0"><circle cx="200" cy="230" r="58" fill="#E5534B" stroke="#FFFFFF" stroke-width="6"/><text x="200" y="258" text-anchor="middle" font-family="Inter" font-weight="900" font-size="80" fill="#FFFFFF">?</text></g>`;
+    })(),
     bar: `<path d="M70 250 L120 120 L300 120 L350 250Z" fill="#E3B54A" stroke="#A8761C" stroke-width="6"/><path d="M120 120 L300 120 L280 150 L140 150Z" fill="#FFF0B8" opacity=".6"/><text x="210" y="215" text-anchor="middle" font-family="Inter" font-weight="800" font-size="34" fill="#7A5514">999.9</text>`
   };
   const own = type === "phone" || (type === "magnifier" && String(label || "").trim().length <= 8);
