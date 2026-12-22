@@ -1,0 +1,2 @@
+A37 storyboarded today's three drafts: reels/drafts/2026-12-22-black-mark-under-gold.md and crown-jewels-blood-part-1.md and part-2.md (from 54 preview stills).
+For your check: black mark hook shows no skin or smudge, and the rows recap has an unreadable third column; the Crown Jewels pair has six and seven statement cards in a row and no crown in the hook. Word trims are suggested for scenes over 7 s. Part 2 scene 7 uses A36's softer keeper line ("had to fight for his own pension"), which also avoids the Historic UK conflict A36 flagged: your call.
