@@ -68,7 +68,7 @@ guide("gold-rate-in-dhaka-today", "Gold price in Dhaka today: BAJUS rates per vo
 <li>The BAJUS rate used and the date.</li>
 <li>The making charge as an amount, and the total paid.</li>
 </ul>
-<p>For buyers in Bangladesh's second city, our page on the <a href="/guides/gold-rate-in-chattogram-today/">gold price in Chattogram</a> covers the local markets there.</p>''',
+<p>For buyers in Bangladesh's second city, our page on the <a href="/guides/gold-rate-in-chattogram-today/">gold price in Chattogram</a> covers the local markets there, and the <a href="/guides/gold-rate-in-sylhet-today/">gold price in Sylhet</a> covers Zindabazar's jewellers and gold arriving through Osmani airport.</p>''',
       faqs=[("What is the gold price in Dhaka today?", f"Dhaka uses the national rate set by BAJUS. In the latest change in our record, effective {_dk_date}, 22K gold was Tk {_dk_22:,} per vori, about Tk {_dk_22 / _dk_vori:,.0f} per gram, VAT included. Check the latest BAJUS announcement, as rates change often."),
             ("Is the gold price the same in Dhaka and the rest of Bangladesh?", "Yes. BAJUS rates take effect nationwide, so shops in Dhaka, Chattogram and other cities start from the same rate. Making charges and buy back deductions differ by shop."),
             ("Do Dhaka jewellers add VAT to the gold price?", "No. Since 18 June 2026 BAJUS rates include VAT, which is a fixed Tk 2,500 per vori on gold, and jewellers may not collect VAT separately. Making charges are extra."),
