@@ -52,7 +52,7 @@ Ordered by worldwide search demand, how well we can answer with our tools and so
   Scope (A31 2026-12-09): karat stamps only (10K minimum, 14K, 14KP, 18K, 585 and 750 seen in the US, FTC rules). GP, GEP, HGE, RGP and GF stamps belong to /guides/gold-plated-vs-gold-filled-vs-vermeil/: one line and a link there.
   Priority (A20 2026-12-12): moved up with rose-gold-explained. "14k gold" about 33,100 global monthly searches (RankHero, updated 1 Sep 2026), the same size as "585 gold". Answer "what does 14K mean" and "is 14k gold real" in the first paragraph; the price per gram stays on /gold-price/14k/, 14K against 18K on /guides/18k-vs-14k-gold/, chains on /guides/how-much-is-a-14k-gold-chain-worth/ (one line and a link each). Link what-is-585-gold.
   Growth (A07 2026-12-13): "14kt gold price" 3 and "14kt gold price per gram" 2 impressions: people read the 14KT stamp. Link /gold-price/14k/ and what-is-585-gold.
-- [ ] sovereign-coin-and-pawn | "sovereign gold weight" | UK sovereign 7.98 g, Sri Lanka pawn 8 g | tools: Unit Converter
+- [x] sovereign-coin-and-pawn | "sovereign gold weight" | UK sovereign 7.98 g, Sri Lanka pawn 8 g | tools: Unit Converter
   Scope (A31 2026-12-09): weights and purity only (units page); buying, premiums and tax belong to how-to-buy-gold-sovereigns. Link each other.
   Growth (A07 2026-12-13): /gold-price/lkr/ is our top clicked page (2 clicks, 151 impressions); "gold price sri lanka" 1 click; "1 sovereign gold price chennai" 2 at 58.5, "1 2 pavan gold rate today" at 10.
   Demand (A20 2026-12-14): "gold paum price in sri lanka" 6 at 42.8 (searchers misspell pawn). Answer "1 pawn in grams" in the first lines; the pawn price stays on /gold-price/lkr/.
