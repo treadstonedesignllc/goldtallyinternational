@@ -1,130 +1,112 @@
 {
-  "updated": "2026-12-22T12:25:00Z",
-  "price_note": "Spot gold was trading around $3,590 an ounce, down 0.75% on the day and at its lowest since 2 December, FXStreet reported at 11:12 GMT on Tuesday 22 December.",
+  "updated": "2026-12-22T18:20:00Z",
+  "price_note": "Spot gold was trading at $3,610.14 an ounce, down 0.20% on the day, at 10:00 ET (15:00 GMT) on Tuesday 22 December after recovering from a low near $3,567, Kitco reported.",
   "fundamental": {
-    "score": -0.4,
+    "score": -0.44,
     "confidence": "Medium"
   },
-  "headline": "Gold slips below $3,600 to its lowest since 2 December as the 10-year yield tops 5% before PCE data",
-  "summary": "Spot gold was trading around $3,590 an ounce at 11:12 GMT on Tuesday 22 December, down 0.75% and at its lowest since 2 December, FXStreet reported, after falling below $3,600. Markets price about an 85% chance of a Fed rate rise in January and about 62% for March, the 10-year Treasury yield closed at 5.008% on Monday, the dollar index is near 106, and rising oil prices have revived inflation worries before Wednesday's PCE data; with November gold ETF outflows, these weigh on gold. Iran's claims of two more tankers hitting mines in the Strait of Hormuz, an IRGC strike claim on a US base in Kuwait and Houthi drones and a missile aimed at Saudi Arabia keep the risk to energy supply high, which usually supports demand for safe assets, as does steady central bank buying. Bearish weight is 6 and bullish weight 4 out of 10, a reading of -0.40 with medium confidence, unchanged from the last brief because no factor changed direction or weight.",
+  "headline": "Gold recovers to $3,610 after a three-week low as US consumer confidence drops to 92.2 before PCE data",
+  "summary": "Spot gold traded at $3,610.14 at 15:00 GMT on Tuesday 22 December, down 0.20% on the day, after falling to $3,580.10 earlier in the session, its lowest in nearly three weeks, Kitco reported. Traders see about an 85% chance of a Fed rate rise in January and about 62% for March, the 10-year Treasury yield is near 5.03% and the dollar index near 106.20; these weigh on gold, which pays no interest. The Conference Board's consumer confidence index fell to 92.2 in December against a forecast of 101.6, and gold moved back above $3,600 after the release. Attacks on shipping near the Strait of Hormuz, threats against Kuwait and a strike on Saudi Arabia's Jazan port keep the risk to energy supply high, which usually supports demand for safe assets. Bearish weight is 5 and bullish weight 3 out of 9, a reading of -0.44 with medium confidence; central bank buying and ETF flows were left out this run because the World Gold Council pages could not be read.",
   "factors": [
     {
       "name": "US interest rates",
       "direction": "bearish",
       "weight": 3,
-      "detail": "Traders are pricing in about an 85% chance of another Fed rate rise in January, FXStreet reported at 11:12 GMT on Tuesday 22 December, and about a 62% chance of one in March, FXLeaders reported. The 10-year Treasury yield closed at 5.008% on Monday, its highest since 4 December, and Rabobank's Jane Foley said the market is priced for around two more Fed rate rises during 2027. Rising oil prices have revived inflation concerns before Wednesday's November core PCE data, expected at 0.2% for the month and 3.3% for the year. Higher rates and yields make interest-paying assets more attractive than gold, which pays no interest.",
+      "detail": "Traders see an 85% chance of another Fed rate rise in January, according to CME FedWatch, Reuters reported on 22 December, and FXStreet cited a 62% chance of another rise in March. The Fed raised rates to 4.00% to 4.25% on 9 December, and the 10-year Treasury yield was around 5.03% on Tuesday, Kitco reported. Higher rates and yields make interest-paying assets more attractive than gold, which pays no interest.",
       "source": {
-        "title": "FXStreet: Gold slips below $3,600 as rising Oil prices, elevated US yields weigh",
-        "url": "https://www.fxstreet.com/news/gold-slips-below-3-600-as-rising-oil-prices-elevated-us-yields-weigh-202612221112"
+        "title": "Kitco: Gold breaks below $3,600, silver sheds 2.5% as Treasury yields climb, Fed rate hike bets persist",
+        "url": "https://www.kitco.com/news/article/2026-12-22/gold-breaks-below-3600-silver-sheds-25-treasury-yields-climb-fed-rate-hike"
       }
     },
     {
       "name": "The US dollar",
       "direction": "bearish",
       "weight": 2,
-      "detail": "The US dollar index was trading around 106.18 on Tuesday 22 December after reaching 106.65, a 21-month high, last week, FXStreet reported. A strong dollar makes gold dearer for buyers using other currencies.",
+      "detail": "The US dollar index was holding near 106.20 on Tuesday 22 December, Kitco reported, close to the 21-month high of 106.65 reached last week, FXStreet reported. A strong dollar makes gold dearer for buyers using other currencies.",
       "source": {
-        "title": "FXStreet: Gold slips below $3,600 as rising Oil prices, elevated US yields weigh",
-        "url": "https://www.fxstreet.com/news/gold-slips-below-3-600-as-rising-oil-prices-elevated-us-yields-weigh-202612221112"
+        "title": "Kitco: Gold breaks below $3,600, silver sheds 2.5% as Treasury yields climb, Fed rate hike bets persist",
+        "url": "https://www.kitco.com/news/article/2026-12-22/gold-breaks-below-3600-silver-sheds-25-treasury-yields-climb-fed-rate-hike"
       }
     },
     {
-      "name": "Iran and the Strait of Hormuz",
+      "name": "Iran and shipping near the Strait of Hormuz",
       "direction": "bullish",
       "weight": 2,
-      "detail": "Iran's Revolutionary Guards navy said on Tuesday 22 December that two more oil tankers hit naval mines in the Strait of Hormuz on routes Iran had not authorised, one catching fire east of the strait and the other exploding in its western part, OilPrice.com reported; US Central Command has often disputed Iran's near daily claims. UKMTO reported on Monday that a tanker was struck by an unknown projectile 8 nautical miles north of Sohar, Oman, and the IRGC said on Tuesday it had struck a US military base in Kuwait, FXStreet reported. The risk of wider fighting and disrupted energy supply usually supports demand for safe assets.",
+      "detail": "UK Maritime Trade Operations said a bulk carrier and a tanker were hit by unknown projectiles in separate incidents on Monday 21 December and both caught fire, and Kuwait's army reported hostile drone and missile threats, Reuters reported. The risk of wider fighting and disrupted energy supply usually supports demand for safe assets.",
       "source": {
-        "title": "OilPrice.com: Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz",
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html"
+        "title": "Reuters via Yahoo Finance: Oil holds steady as Middle East risks offset rising supply",
+        "url": "https://finance.yahoo.com/news/oil-holds-steady-middle-east-012746428.html"
       }
     },
     {
-      "name": "Attacks on Saudi Arabia and oil supply",
+      "name": "Attacks on Saudi Arabia and oil prices",
       "direction": "bullish",
       "weight": 1,
-      "detail": "Saudi air defences intercepted two drones heading for Riyadh and a ballistic missile aimed at the Eastern Province, attacks attributed to the Houthis, FXStreet reported on 22 December. WTI crude was around $82 a barrel on Tuesday, up for a fifth day in a row, FXStreet reported. Attacks on Gulf energy sites add to the risk to energy supply, which usually supports demand for safe assets, while the higher oil price also feeds the inflation worries that weigh on gold through interest rates.",
+      "detail": "A projectile struck Saudi Arabia's Jazan port on Sunday, killing one worker and wounding two, state media said, Reuters reported. Brent crude climbed to $92.04 a barrel and WTI traded around $82.88 on Tuesday, Kitco reported. Attacks on Gulf energy sites add to the risk to energy supply, which usually supports demand for safe assets, while the higher oil price also feeds the inflation worries that weigh on gold through interest rates.",
       "source": {
-        "title": "FXStreet: Gold holds near three-week low as traders eye US PCE for Fed rate cues",
-        "url": "https://www.fxstreet.com/news/gold-hangs-near-three-week-low-bulls-trying-to-defend-3-600-as-focus-remains-on-us-pce-202612220409"
+        "title": "Reuters via Yahoo Finance: Oil holds steady as Middle East risks offset rising supply",
+        "url": "https://finance.yahoo.com/news/oil-holds-steady-middle-east-012746428.html"
       }
     },
     {
-      "name": "Central bank buying",
-      "direction": "bullish",
+      "name": "US consumer confidence",
+      "direction": "neutral",
       "weight": 1,
-      "detail": "Central banks bought 40 tonnes of gold in October, the seventh straight month of buying this year, led by China with 26 tonnes and Poland with 17 tonnes, while Russia sold 9 tonnes and Kazakhstan 6 tonnes, the World Gold Council reported on 3 December. Steady official buying adds to demand for gold.",
+      "detail": "The Conference Board's consumer confidence index fell to 92.2 in December from a revised 102.4 in November, against a forecast of 101.6, while 12-month inflation expectations eased for a third month but stayed high at 5.4%, Kitco reported. Spot gold moved back above $3,600 after the release. Weaker spending plans can soften expectations for rate rises, while high inflation expectations keep pressure on the Fed, so the effect is mixed.",
       "source": {
-        "title": "World Gold Council: Central bank gold buying marches on in October",
-        "url": "https://www.gold.org/goldhub/gold-focus/2026/12/central-bank-gold-buying-marches-october"
-      }
-    },
-    {
-      "name": "Gold ETF flows",
-      "direction": "bearish",
-      "weight": 1,
-      "detail": "Global gold ETFs had outflows of US$1.6 billion in November, ending a four-month inflow streak, with holdings down 21 tonnes to 4,254 tonnes; North America lost US$1.1 billion and Europe US$709 million while India added US$1 billion, the World Gold Council reported on 8 December. Investment outflows reduce demand for gold.",
-      "source": {
-        "title": "World Gold Council: Gold ETF Flows, November 2026",
-        "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12"
+        "title": "Kitco: Spot gold price reclaims $3,600/oz after Consumer Confidence falls to 92.2",
+        "url": "https://www.kitco.com/news/article/2026-12-22/spot-gold-price-reclaims-3600oz-after-consumer-confidence-falls-922"
       }
     }
   ],
   "news": [
     {
       "date": "2026-12-22",
-      "title": "Gold falls below $3,600 to trade around $3,590, down 0.75% on the day and at its lowest since 2 December",
+      "title": "Spot gold recovers to $3,610.14 after the Conference Board consumer confidence index falls to 92.2 against a 101.6 forecast",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-22/spot-gold-price-reclaims-3600oz-after-consumer-confidence-falls-922",
+      "impact": "bullish",
+      "why": "A weaker reading on US households can soften expectations for further Fed rate rises, which usually eases pressure on gold."
+    },
+    {
+      "date": "2026-12-22",
+      "title": "FXStreet: gold holds just below $3,600 near an 18-day low with the 10-year yield above 5% and a 62% chance of a March Fed rise",
       "source": "FXStreet",
-      "url": "https://www.fxstreet.com/news/gold-slips-below-3-600-as-rising-oil-prices-elevated-us-yields-weigh-202612221112",
+      "url": "https://www.fxstreet.com/analysis/experts-agree-gold-remains-vulnerable-to-a-bearish-continuation-in-the-near-term-202612221410",
       "impact": "bearish",
-      "why": "Expected Fed rate rises, a 10-year yield above 5% and inflation worries from rising oil prices weigh on gold, which pays no interest."
+      "why": "Expected rate rises and high yields raise the cost of holding gold, which pays no interest."
     },
     {
       "date": "2026-12-22",
-      "title": "Gold in Pakistan drops Rs5,900 to Rs381,636 per tola as spot gold falls $59 to $3,591 an ounce",
-      "source": "Business Recorder",
-      "url": "https://www.brecorder.com/news/40454806/gold-price-drops-rs5900-per-tola-in-pakistan",
+      "title": "Spot gold falls nearly 1% to $3,583.49 by 12:38 GMT, its lowest since 2 December and a third straight daily loss, as the dollar firms",
+      "source": "Reuters via Kitco",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-22/gold-extends-losses-dollar-firms-ahead-us-inflation-data",
       "impact": "bearish",
-      "why": "The fall in the world price passes through to local jewellery rates."
+      "why": "An 85% chance of a January Fed rate rise and a dollar near a 21-month high weigh on gold."
     },
     {
       "date": "2026-12-22",
-      "title": "Iran's Revolutionary Guards say two more tankers hit naval mines in the Strait of Hormuz; US Central Command has often disputed such claims",
-      "source": "OilPrice.com",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
+      "title": "Gold trades at $3,580.10 at 8:38 ET as the 10-year yield reaches about 5.03% and Brent climbs to $92.04",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-22/gold-breaks-below-3600-silver-sheds-25-treasury-yields-climb-fed-rate-hike",
+      "impact": "bearish",
+      "why": "Higher yields weigh on gold, while higher oil prices feed inflation worries and rate rise expectations."
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Oil holds steady as projectile strikes on a bulk carrier and a tanker near Hormuz offset a rise in Saudi crude exports",
+      "source": "Reuters via Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/oil-holds-steady-middle-east-012746428.html",
       "impact": "bullish",
       "why": "Continued attacks on shipping keep the risk to energy supply high, which usually supports demand for safe assets."
     },
     {
       "date": "2026-12-22",
-      "title": "The 10-year Treasury yield closed at 5.008% on Monday, its highest since 4 December, with about 62% odds of a March Fed rate rise",
-      "source": "FXLeaders",
-      "url": "https://www.fxleaders.com/news/2026/12/22/gold-price-forecast-xauusd-treasury-yields-pce-inflation/",
+      "title": "Gold for 2026 is heading for its steepest yearly loss since 2013, down 17%, as central banks tighten against inflation from the Iran war",
+      "source": "Reuters via Kitco",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-22/gold-extends-losses-dollar-firms-ahead-us-inflation-data",
       "impact": "bearish",
-      "why": "Higher yields raise the cost of holding gold, which pays no interest."
-    },
-    {
-      "date": "2026-12-22",
-      "title": "Spot gold touches $3,603.09, its lowest since 2 December, and trades at $3,613.85 at 03:49 GMT, down more than 16% this year",
-      "source": "Reuters via Business Recorder",
-      "url": "https://www.brecorder.com/news/40454767/gold-hits-near-three-week-low-as-us-rate-hike-bets-weigh",
-      "impact": "bearish",
-      "why": "Bets on further Fed rate rises and a dollar near a 21-month top weigh on gold, which pays no interest."
-    },
-    {
-      "date": "2026-12-22",
-      "title": "IRGC says it fired missiles at a US Patriot site in Kuwait as Saudi defences intercept Houthi drones and a missile",
-      "source": "FXStreet",
-      "url": "https://www.fxstreet.com/news/gold-hangs-near-three-week-low-bulls-trying-to-defend-3-600-as-focus-remains-on-us-pce-202612220409",
-      "impact": "bullish",
-      "why": "Wider attacks across the Gulf keep geopolitical risk high, which usually supports demand for safe assets."
-    },
-    {
-      "date": "2026-12-21",
-      "title": "Gold trades around $3,620 in early Asian trade on Tuesday as FedWatch shows 82.7% odds of a January rate rise and the 2-year yield reaches 4.86%",
-      "source": "FXStreet",
-      "url": "https://www.fxstreet.com/news/gold-falls-to-near-3-600-on-higher-us-yields-ahead-of-us-pce-inflation-data-202612212320",
-      "impact": "bearish",
-      "why": "Expected Fed rate rises and higher yields raise the cost of holding gold, which pays no interest."
+      "why": "Tighter monetary policy raises the cost of holding gold, which pays no interest."
     }
   ],
   "calendar": [
@@ -148,19 +130,22 @@
       "country": "US",
       "why": "The minutes show how many officials favour further rate rises, which affect the cost of holding gold.",
       "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "when": "2027-01-05T15:00:00Z",
+      "event": "US Job Openings and Labor Turnover Survey (JOLTS) for November",
+      "country": "US",
+      "why": "Labour market strength shapes expectations for Fed rate rises and the dollar.",
+      "source": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
     }
   ],
   "watch": [
-    "Gold around $3,590 after falling below $3,600 to its lowest since 2 December, with US markets closing early on Thursday 24 December and shut on Friday 25 December, which usually thins trade.",
-    "About an 85% chance of a January Fed rate rise and about 62% for March, the 10-year Treasury yield above 5% and the dollar index near 106 after a 21-month high of 106.65.",
-    "The November PCE price index, expected at 0.2% for the month in core terms, and the third-quarter GDP third estimate at 13:30 GMT on 23 December, then the Fed minutes on 30 December.",
-    "Further tanker attacks and mine claims in the Strait of Hormuz, strikes on US bases in the Gulf, Houthi attacks on Saudi Arabia, and whether WTI extends its run of gains near $82."
+    "Gold back around $3,610 after touching its lowest since 2 December, with US markets closing early on Thursday 24 December and shut on Friday 25 December, which usually thins trade.",
+    "The November PCE price index, the third-quarter GDP third estimate and durable goods orders at 13:30 GMT on Wednesday 23 December, then the Fed minutes on 30 December.",
+    "About an 85% chance of a January Fed rate rise and 62% for March, the 10-year yield near 5.03% and the dollar index near 106.20.",
+    "Attacks on ships near the Strait of Hormuz, threats against Kuwait and strikes on Saudi Arabia, with Brent near $92."
   ],
   "history": [
-    {
-      "updated": "2026-12-07T18:22:00Z",
-      "fundamental": 0.0
-    },
     {
       "updated": "2026-12-08T00:21:00Z",
       "fundamental": 0.0
@@ -396,6 +381,10 @@
     {
       "updated": "2026-12-22T12:25:00Z",
       "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-22T18:20:00Z",
+      "fundamental": -0.44
     }
   ]
 }
