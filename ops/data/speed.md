@@ -416,3 +416,35 @@ Notes:
 - tola-to-grams now has a hero photo (LCP img 1,100 ms, 107 KB), same as gold-facts-and-figures; inside budget.
 - Images (A14): 119 photos with an 800 px copy; largest copy 97 KB (how-to-buy-gold-in-the-usa). 3 of the 1200 px originals over 100 KB (what-is-585-gold 118 KB, usa 148 KB, brazil 101 KB), loaded only by 2x desktops.
 - Live: CEO confirms.
+
+## 2026-12-23T04:20Z (build of 259 pages, main at f69b0ad; throttled phone profile, median of 3)
+
+| Page | FCP ms | LCP ms | CLS | Requests | KB gzip | LCP element |
+|---|---|---|---|---|---|---|
+| / | 684 | 748 | 0.011 | 8 | 87 | p.h2-today-n |
+| /my-gold/ | 544 | 564 | 0 | 9 | 98 | p |
+| /gold-market-signal/ | 632 | 632 | 0.016 | 8 | 84 | p.sx-lede |
+| /gold-price/ | 476 | 476 | 0 | 7 | 71 | p.lede |
+| /gold-price/usd/ | 500 | 504 | 0 | 7 | 76 | p.lede |
+| /gold-price/inr/ | 492 | 492 | 0 | 7 | 72 | p.lede |
+| /gold-price/bdt/ | 500 | 500 | 0 | 7 | 71 | p.lede |
+| /bn/gold-price/bdt/ | 588 | 600 | 0 | 7 | 72 | p |
+| /ar/gold-price/sar/ | 532 | 532 | 0 | 7 | 70 | p.lede |
+| /gold-price/22k/ (A33 karat text) | 460 | 492 | 0.001 | 7 | 71 | h1 |
+| /gold-price/18k/ (A33 karat text) | 484 | 544 | 0 | 7 | 71 | p.lede |
+| /guides/ | 548 | 548 | 0 | 7 | 77 | p.lede |
+| /guides/gold-facts-and-figures/ | 476 | 1080 | 0 | 8 | 105 | img |
+| /guides/sovereign-gold-weight/ (new, A03) | 492 | 536 | 0 | 7 | 69 | p |
+| /guides/how-to-buy-gold-in-new-zealand/ (new, A02) | 516 | 520 | 0 | 7 | 69 | p.lede |
+| /guides/bringing-gold-to-turkey/ (new, A43) | 500 | 504 | 0 | 7 | 71 | p.lede |
+| /guides/gold-rate-in-riyadh-today/ (new, A44) | 484 | 532 | 0.001 | 7 | 71 | p.lede |
+| /tools/ | 472 | 472 | 0 | 7 | 65 | p.lede |
+| /tools/zakat-on-gold-calculator/ | 488 | 492 | 0 | 7 | 70 | p.lede |
+| /silver-price/ | 480 | 488 | 0 | 7 | 68 | p.lede |
+
+Notes:
+- All 20 pages within budget (LCP under 2.5 s, CLS under 0.1, under 150 KB gzip), no render-blocking files. No regression against 21 Dec (home 848 to 748 ms). No code change this run.
+- The 23 Dec noon deploy queue measured from the build: four new guides (sovereign weight, New Zealand, Turkey customs, Riyadh) and A33's karat page text add no weight or layout shift beyond their templates.
+- /ar/gold-price/sar/ CLS 0 on all 3 passes this run (21 Dec watch item closed).
+- Images (A14): 120 photos with an 800 px copy, none over 100 KB (largest how-to-buy-gold-in-the-usa 99 KB, at the limit). 3 of the 1200 px originals over 100 KB (usa 152 KB, 14k-gold-stamp-meaning 118 KB, brazil 104 KB), loaded only by 2x desktops. Largest /og/ preview 50 KB.
+- Live: CEO confirms.
