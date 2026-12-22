@@ -64,16 +64,6 @@
   "source": "Pixabay",
   "source_url": "https://pixabay.com/photos/jewels-silver-gold-treasure-gems-395112/"
  },
- "bringing-gold-to-indonesia": {
-  "alt": "Gold bracelets",
-  "file": "/img/guides/bringing-gold-to-indonesia.webp",
-  "photo_id": 3544690,
-  "photographer": "peteyp8",
-  "photographer_url": "https://pixabay.com/users/peteyp8-2334680/",
-  "query": "gold bracelets",
-  "source": "Pixabay",
-  "source_url": "https://pixabay.com/photos/bracelet-jewelry-beaded-beads-gold-3544690/"
- },
  "bringing-gold-to-pakistan": {
   "alt": "Gold ring with a dark green stone and small diamonds on dark cloth",
   "alt_seen": 5329970,
@@ -106,16 +96,6 @@
   "query": "gold chain bracelet",
   "source": "Pixabay",
   "source_url": "https://pixabay.com/photos/gold-cameo-96-5-percent-grade-2342072/"
- },
- "bringing-gold-to-vietnam": {
-  "alt": "Gold rings",
-  "file": "/img/guides/bringing-gold-to-vietnam.webp",
-  "photo_id": 4585724,
-  "photographer": "MrGajowy3",
-  "photographer_url": "https://pixabay.com/users/MrGajowy3-7396567/",
-  "query": "gold rings",
-  "source": "Pixabay",
-  "source_url": "https://pixabay.com/photos/leaf-ivy-colorful-autumn-ring-4585724/"
  },
  "check-bis-hallmark-huid": {
   "alt": "Gold ring with a flower-shaped cluster of white stones resting on pearls",
@@ -170,16 +150,6 @@
   "query": "gold jewelry closeup",
   "source": "Pixabay",
   "source_url": "https://pixabay.com/photos/jewels-jewelry-bracelet-necklace-1090711/"
- },
- "gold-hallmarks-explained": {
-  "alt": "Gold ring closeup",
-  "file": "/img/guides/gold-hallmarks-explained.webp",
-  "photo_id": 1966556,
-  "photographer": "avaiomedia",
-  "photographer_url": "https://pixabay.com/users/avaiomedia-3915222/",
-  "query": "gold ring closeup",
-  "source": "Pixabay",
-  "source_url": "https://pixabay.com/photos/the-keys-keychain-keys-on-a-ring-1966556/"
  },
  "gold-karats-explained": {
   "alt": "Rose gold and yellow gold bands engraved with scroll patterns",
@@ -291,16 +261,6 @@
   "source": "Pixabay",
   "source_url": "https://pixabay.com/photos/gold-bullion-bank-finance-savings-163553/"
  },
- "gold-rate-in-coimbatore-today": {
-  "alt": "Gold chains",
-  "file": "/img/guides/gold-rate-in-coimbatore-today.webp",
-  "photo_id": 626623,
-  "photographer": "422737",
-  "photographer_url": "https://pixabay.com/users/422737-422737/",
-  "query": "gold chains",
-  "source": "Pixabay",
-  "source_url": "https://pixabay.com/photos/pendulum-cone-chain-gold-626623/"
- },
  "gold-rate-in-delhi-today": {
   "alt": "Two gold bangles with a flower pattern on a display stand",
   "alt_seen": 4284599,
@@ -334,16 +294,6 @@
   "source": "Pixabay",
   "source_url": "https://pixabay.com/photos/watches-store-fashion-accessories-2562055/"
  },
- "gold-rate-in-jaipur-today": {
-  "alt": "Gold necklace red stones",
-  "file": "/img/guides/gold-rate-in-jaipur-today.webp",
-  "photo_id": 4333047,
-  "photographer": "Hans",
-  "photographer_url": "https://pixabay.com/users/Hans-2/",
-  "query": "gold necklace red stones",
-  "source": "Pixabay",
-  "source_url": "https://pixabay.com/photos/gold-gold-nugget-nugget-4333047/"
- },
  "gold-rate-in-karachi-today": {
   "alt": "Wide patterned gold bangles reflected on a glass surface",
   "alt_seen": 3184582,
@@ -356,14 +306,15 @@
   "source_url": "https://pixabay.com/photos/gold-jewelry-wedding-indian-3184582/"
  },
  "gold-rate-in-kerala-today": {
-  "alt": "Gold necklace closeup",
+  "alt": "Gold jhumka earrings with a filigree dome and a thin gold chain",
   "file": "/img/guides/gold-rate-in-kerala-today.webp",
   "photo_id": 2870460,
   "photographer": "amarpreet25",
   "photographer_url": "https://pixabay.com/users/amarpreet25-4181363/",
   "query": "gold necklace closeup",
   "source": "Pixabay",
-  "source_url": "https://pixabay.com/photos/necklace-neck-piece-jewellery-2870460/"
+  "source_url": "https://pixabay.com/photos/necklace-neck-piece-jewellery-2870460/",
+  "alt_seen": 2870460
  },
  "gold-rate-in-kolkata-today": {
   "alt": "Rows of two-tone gold and silver wedding bands in a display tray",
@@ -474,16 +425,6 @@
   "query": "gold bars stack",
   "source": "Pixabay",
   "source_url": "https://pixabay.com/photos/gold-golden-bullion-86057/"
- },
- "how-to-buy-gold-bars": {
-  "alt": "Gold bullion bars",
-  "file": "/img/guides/how-to-buy-gold-bars.webp",
-  "photo_id": 5376736,
-  "photographer": "MLbay",
-  "photographer_url": "https://pixabay.com/users/MLbay-16623146/",
-  "query": "gold bullion bars",
-  "source": "Pixabay",
-  "source_url": "https://pixabay.com/photos/gold-bars-bullion-bars-gold-golden-5376736/"
  },
  "how-to-buy-gold-coins": {
   "alt": "Vienna Philharmonic gold bullion coin leaning on a stack of coins",
@@ -1024,14 +965,15 @@
   "source_url": "https://pixabay.com/photos/gold-coin-museum-darling-valleys-1633073/"
  },
  "how-to-store-gold-in-a-bank-locker": {
-  "alt": "Bank safe deposit lockers wall",
+  "alt": "Rows of metal lockers with key locks, some doors open",
   "file": "/img/guides/how-to-store-gold-in-a-bank-locker.webp",
   "photo_id": 1866433,
   "photographer": "Pexels",
   "photographer_url": "https://pixabay.com/users/Pexels-2286921/",
   "query": "bank safe deposit lockers wall",
   "source": "Pixabay",
-  "source_url": "https://pixabay.com/photos/cabinet-close-up-indoors-lockers-1866433/"
+  "source_url": "https://pixabay.com/photos/cabinet-close-up-indoors-lockers-1866433/",
+  "alt_seen": 1866433
  },
  "how-to-store-gold-safely": {
   "alt": "Numbered safe deposit boxes with one drawer open",
@@ -1175,16 +1117,6 @@
   "query": "gold scale weighing",
   "source": "Pixabay",
   "source_url": "https://pixabay.com/photos/analysis-antique-background-balance-1010888/"
- },
- "what-is-585-gold": {
-  "alt": "Gold ring macro",
-  "file": "/img/guides/what-is-585-gold.webp",
-  "photo_id": 4708034,
-  "photographer": "fotoblend",
-  "photographer_url": "https://pixabay.com/users/fotoblend-87167/",
-  "query": "gold ring macro",
-  "source": "Pixabay",
-  "source_url": "https://pixabay.com/photos/gold-loosen-metal-closure-4708034/"
  },
  "what-is-916-gold": {
   "alt": "Gold bangle and bracelet set with coloured stones on red cloth",

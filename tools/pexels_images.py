@@ -76,7 +76,11 @@ BAD = {"woman", "women", "girl", "man", "men", "person", "people", "model", "fac
        "twins", "star sign", "bible", "wed", "australia", "australian",
        # A14 review 14 (21 Dec): engraved love-message bracelet, wedding rings on hallmark and silver guides, winged heart
        # costume pendant, market stall with people, Brazil museum bars with refiner marks, German beer tap
-       "love", "wedding", "winged", "ethnic", "museum", "brazil", "germany", "german", "tap", "tape", "celebration"}
+       "love", "wedding", "winged", "ethnic", "museum", "brazil", "germany", "german", "tap", "tape", "celebration",
+       # A14 review 15 (22 Dec): glass bead costume bracelet, autumn leaf with a silver ring, key ring, brass pendulum,
+       # Swiss Bank Corporation kilo bars, brass eyelets
+       "bead", "beads", "beaded", "leaf", "leaves", "ivy", "autumn", "key", "keys", "keychain", "pendulum", "cone",
+       "swiss", "eyelet", "eyelets", "grommet", "loosen", "closure"}
 # Photographers whose gold bars all carry one company's logo and slogan.
 BAD_USERS = {"global_intergold", "hamiltonleen", "motionstock",  # motionstock: 3D cash renders with currency signs
              "zlaťáky"}  # Czech dealer: bars with refiner logos (Heraeus) next to platinum bars
