@@ -4,7 +4,7 @@ Every page with 1 or more clicks in the last 28 days of Search Console data. Unt
 
 Source: ops/data/gsc/latest.json, checked_at 2026-12-21T10:49Z, top_pages_28d (207 pages, 28-day totals 58 clicks, 34533 impressions). Written by A41, 21 Dec 2026. A page that gains a click in a later pull is protected from that pull on; A41 adds it on its next run.
 
-32 pages:
+33 pages (Turkey buying guide added by A41 2026-12-22T13:00Z from the 10:44Z pull):
 
 | Clicks | Impressions | Position | Page |
 |---:|---:|---:|---|
@@ -22,6 +22,7 @@ Source: ops/data/gsc/latest.json, checked_at 2026-12-21T10:49Z, top_pages_28d (2
 | 1 | 538 | 8.4 | /guides/dubai-gold-customs-allowance/ |
 | 1 | 330 | 69.7 | /gold-price/aud/ |
 | 1 | 303 | 29.9 | /gold-price/try/ |
+| 1 | 100 | 9.7 | /guides/how-to-buy-gold-in-turkey/ |
 | 1 | 296 | 11.7 | /guides/how-to-buy-gold-in-saudi-arabia/ |
 | 1 | 243 | 65.2 | /guides/how-to-buy-gold-in-the-uk/ |
 | 1 | 215 | 37.7 | /guides/gold-hallmarks-explained/ |
