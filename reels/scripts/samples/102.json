@@ -1,1 +1,566 @@
-{}
+{
+ "id": "sample-102",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "story",
+ "slot": 9,
+ "music": "cinematic",
+ "music_by_act": {
+  "1": "cinematic",
+  "2": "rise",
+  "3": "cinematic"
+ },
+ "title": "He found a ship of gold. Then he vanished",
+ "lesson": "In 1988 Tommy Thompson found the 1857 wreck of the SS Central America and its gold; after investors sued he fled, was caught in 2015, and was jailed for over a decade for not revealing where 500 gold coins went. He was freed in March 2026; the coins are still missing.",
+ "surprise": "The man who found a lost ship of gold spent more than ten years in jail over 500 coins he says he cannot locate.",
+ "words": 241,
+ "planned_seconds": 93,
+ "twist_at_word": 153,
+ "scenes": [
+  {
+   "type": "story",
+   "act": 1,
+   "setting": "bay",
+   "camera": "punch",
+   "prop": {
+    "type": "goldcell",
+    "pos": "left",
+    "size": 560,
+    "gold_cue": "gold.",
+    "jail_cue": "decade"
+   },
+   "title": "He found the gold. Then came jail.",
+   "highlight": [
+    "gold.",
+    "jail."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Tommy",
+     "s": "riser"
+    },
+    {
+     "at": "gold.",
+     "s": "coin"
+    },
+    {
+     "at": "decade",
+     "s": "impact"
+    }
+   ],
+   "say": "Tommy Thompson finds a ship full of gold. Then he spends over a decade in jail.",
+   "instant": true
+  },
+  {
+   "type": "shipgold",
+   "mode": "storm",
+   "act": 1,
+   "title": "September 1857",
+   "year_cue": "1857.",
+   "storm_cue": "hurricane.",
+   "dead_cue": "425",
+   "gold_cue": "Thousands",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "1857.",
+     "s": "whoosh"
+    },
+    {
+     "at": "hurricane.",
+     "s": "impact"
+    },
+    {
+     "at": "425",
+     "s": "impact"
+    },
+    {
+     "at": "gold",
+     "s": "coin"
+    }
+   ],
+   "say": "Go back to 1857. The SS Central America sinks in a hurricane. 425 people drown. Thousands of pounds of California gold go down with her."
+  },
+  {
+   "type": "shipgold",
+   "mode": "plan",
+   "act": 1,
+   "title": "The man with a plan",
+   "who_cue": "Tommy,",
+   "says_cue": "says",
+   "money_cue": "13",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "century,",
+     "s": "whoosh2"
+    },
+    {
+     "at": "Tommy,",
+     "s": "pop"
+    },
+    {
+     "at": "says",
+     "s": "ding"
+    },
+    {
+     "at": "13",
+     "s": "coin"
+    }
+   ],
+   "say": "For over a century, nobody can reach her. Then Tommy, a research scientist from Ohio, says he can. Investors hand him nearly 13 million dollars."
+  },
+  {
+   "type": "shipgold",
+   "mode": "find",
+   "act": 2,
+   "title": "1988: the find",
+   "year_cue": "1988.",
+   "deep_cue": "two",
+   "find_cue": "finds",
+   "bars_cue": "bars.",
+   "coins_cue": "coins.",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer",
+    "emote": "idea"
+   },
+   "sfx": [
+    {
+     "at": "1988.",
+     "s": "whoosh"
+    },
+    {
+     "at": "two",
+     "s": "riser"
+    },
+    {
+     "at": "finds",
+     "s": "impact"
+    },
+    {
+     "at": "bars.",
+     "s": "coin"
+    },
+    {
+     "at": "Everywhere.",
+     "s": "ding"
+    }
+   ],
+   "say": "1988. Off South Carolina, more than two kilometres down, his team finds her. Gold bars. Gold coins. Everywhere."
+  },
+  {
+   "type": "shipgold",
+   "mode": "hero",
+   "act": 2,
+   "title": "A hero",
+   "hero_cue": "hero.",
+   "sale_cue": "50",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "hero.",
+     "s": "ding"
+    },
+    {
+     "at": "sells",
+     "s": "whoosh2"
+    },
+    {
+     "at": "50",
+     "s": "coin"
+    }
+   ],
+   "say": "He's a hero. The gold sells for 50 million dollars."
+  },
+  {
+   "type": "shipgold",
+   "mode": "sue",
+   "act": 2,
+   "title": "Then the money goes quiet",
+   "cent_cue": "cent.",
+   "sue_cue": "sue.",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "shrug"
+   },
+   "sfx": [
+    {
+     "at": "Then",
+     "s": "whoosh2"
+    },
+    {
+     "at": "cent.",
+     "s": "pop"
+    },
+    {
+     "at": "2005,",
+     "s": "whoosh"
+    },
+    {
+     "at": "sue.",
+     "s": "impact"
+    }
+   ],
+   "say": "Then his investors say they never see a cent. In 2005, they sue."
+  },
+  {
+   "type": "shipgold",
+   "mode": "court",
+   "act": 2,
+   "title": "The empty chair",
+   "year_cue": "August",
+   "order_cue": "orders",
+   "empty_cue": "empty.",
+   "gone_cue": "gone.",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "August",
+     "s": "whoosh"
+    },
+    {
+     "at": "orders",
+     "s": "pop"
+    },
+    {
+     "at": "empty.",
+     "s": "impact"
+    },
+    {
+     "at": "gone.",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "August 2012. A federal judge orders him into court. His seat stays empty. Tommy Thompson is gone.",
+   "hold": 0.4
+  },
+  {
+   "type": "shipgold",
+   "mode": "hunt",
+   "act": 2,
+   "title": "The manhunt",
+   "hunt_cue": "Marshals",
+   "years_cue": "two",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "think",
+    "emote": "question"
+   },
+   "sfx": [
+    {
+     "at": "Marshals",
+     "s": "riser"
+    },
+    {
+     "at": "hunt",
+     "s": "pop"
+    },
+    {
+     "at": "two",
+     "s": "pop"
+    },
+    {
+     "at": "years.",
+     "s": "impact"
+    }
+   ],
+   "say": "U.S. Marshals hunt him for more than two years."
+  },
+  {
+   "type": "shipgold",
+   "mode": "hotel",
+   "act": 2,
+   "title": "Room service",
+   "year_cue": "January",
+   "place_cue": "Boca",
+   "fake_cue": "fake",
+   "cash_cue": "cash.",
+   "knock_cue": "knock.",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "January",
+     "s": "whoosh"
+    },
+    {
+     "at": "fake",
+     "s": "pop"
+    },
+    {
+     "at": "cash.",
+     "s": "coin"
+    },
+    {
+     "at": "knock.",
+     "s": "impact"
+    }
+   ],
+   "say": "January 2015. A hotel in Boca Raton, Florida. He's hiding under a fake name, paying in cash. Then, a knock.",
+   "hold": 0.7
+  },
+  {
+   "type": "shipgold",
+   "mode": "coins",
+   "act": 2,
+   "hush": true,
+   "title": "The one question",
+   "coins_cue": "500",
+   "made_cue": "ship's",
+   "empty_cue": "gold?",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point",
+    "emote": "question"
+   },
+   "sfx": [
+    {
+     "at": "answer.",
+     "s": "whoosh2"
+    },
+    {
+     "at": "500",
+     "s": "coin"
+    },
+    {
+     "at": "gold?",
+     "s": "impact"
+    }
+   ],
+   "say": "The judge wants one answer. Where are 500 gold coins made from the ship's gold?",
+   "hold": 0.4
+  },
+  {
+   "type": "shipgold",
+   "mode": "belize",
+   "act": 2,
+   "title": "His answer",
+   "card_cue": "Belize",
+   "blank_cue": "Nothing",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "trust",
+     "s": "pop"
+    },
+    {
+     "at": "Belize.",
+     "s": "whoosh2"
+    },
+    {
+     "at": "Nothing",
+     "s": "impact"
+    }
+   ],
+   "say": "He says a trust in Belize has them. Nothing more."
+  },
+  {
+   "type": "shipgold",
+   "mode": "cell",
+   "act": 2,
+   "title": "Jail until he talks",
+   "year_cue": "December",
+   "slam_cue": "jails",
+   "fine_cue": "thousand",
+   "with": {
+    "who": "tally",
+    "expr": "sad",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "December",
+     "s": "whoosh"
+    },
+    {
+     "at": "jails",
+     "s": "impact"
+    },
+    {
+     "at": "talks.",
+     "s": "pop"
+    },
+    {
+     "at": "thousand",
+     "s": "coin"
+    }
+   ],
+   "say": "So in December 2015, the judge jails him until he talks. Plus a thousand dollars a day."
+  },
+  {
+   "type": "shipgold",
+   "mode": "years",
+   "act": 3,
+   "title": "Year after year",
+   "one_cue": "One",
+   "five_cue": "Five.",
+   "ten_cue": "Ten.",
+   "never_cue": "never",
+   "with": {
+    "who": "tally",
+    "expr": "sad",
+    "pose": "think"
+   },
+   "sfx": [
+    {
+     "at": "One",
+     "s": "pop"
+    },
+    {
+     "at": "Five.",
+     "s": "pop"
+    },
+    {
+     "at": "Ten.",
+     "s": "impact"
+    },
+    {
+     "at": "never",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "One year. Five. Ten. The coins never turn up."
+  },
+  {
+   "type": "shipgold",
+   "mode": "release",
+   "act": 3,
+   "title": "March 2026",
+   "year_cue": "March",
+   "walk_cue": "walks",
+   "coins_cue": "coins?",
+   "missing_cue": "missing.",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "March",
+     "s": "whoosh"
+    },
+    {
+     "at": "walks",
+     "s": "riser"
+    },
+    {
+     "at": "coins?",
+     "s": "pop"
+    },
+    {
+     "at": "missing.",
+     "s": "impact"
+    }
+   ],
+   "say": "March 2026. After more than ten years inside, Tommy walks free. And the 500 coins? Still missing."
+  },
+  {
+   "type": "shipgold",
+   "mode": "loop",
+   "act": 3,
+   "title": "He found the gold nobody could find.",
+   "find_cue": "found",
+   "turn_cue": "now,",
+   "his_cue": "his.",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "found",
+     "s": "ding"
+    },
+    {
+     "at": "now,",
+     "s": "whoosh2"
+    },
+    {
+     "at": "his.",
+     "s": "impact"
+    }
+   ],
+   "say": "He found the gold nobody could find. And now, nobody can find his.",
+   "hold": 0.6
+  },
+  {
+   "type": "end",
+   "act": 3,
+   "line": "Nobody can find his gold",
+   "cta": "Follow Tally for a new gold story every day",
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden.",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   }
+  }
+ ],
+ "caption": "He found a ship of gold that sank in 1857. Then he spent more than ten years in a cell over 500 coins nobody can find.\n\nIn 1988 Tommy Thompson, an Ohio-born research scientist, found the SS Central America more than two kilometres down off South Carolina. Gold from the wreck sold for 50 million dollars, but his investors said they never saw any of it and sued in 2005. In 2012 he skipped court and vanished. U.S. Marshals found him in January 2015 in a Florida hotel, living under a fake name and paying in cash. The judge wanted one answer: where are the 500 gold coins made from the ship's gold? He said a trust in Belize, and nothing more. In December 2015 he was jailed until he talked, plus 1,000 dollars a day. He walked free in March 2026. The coins are still missing.\n\nFollow for a new gold story every day.\n\nIf you were the judge, would you have let him go?",
+ "hashtags": [
+  "#gold",
+  "#truecrime",
+  "#shipwreck",
+  "#treasure",
+  "#truestory",
+  "#history"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-coins/?utm_source=instagram&utm_medium=social&utm_campaign=story-ship-of-gold",
+ "sources": [
+  "AP via Fortune, 10 Mar 2026 (Ohio-born research scientist; 1857 hurricane, 425 drowned; found 1988 off South Carolina; $50 million sale; investors sued 2005, had yet to receive money; 500 coins minted from the ship's gold, said to be in a trust in Belize; released from prison the previous Wednesday): https://fortune.com/2026/03/10/tommy-thompson-ship-of-gold-treasure-hunter-released-prison",
+  "CBS News, 10 Mar 2026 (more than 7,000 feet below the surface; 30,000 pounds of gold; fake name in a Florida hotel): https://www.cbsnews.com/news/tommy-thompson-treasure-hunter-ship-of-gold-missing-coins-released-prison/",
+  "Deseret News, 12 Mar 2026 (investors put in nearly $13 million; warrant 2012; Hilton in West Boca Raton, 27 Jan 2015): https://www.deseret.com/lifestyle/2026/03/12/treasure-hunter-tommy-thompson-released-from-prison/",
+  "U.S. Attorney's Office, Southern District of Ohio, 8 Apr 2015 (ordered to appear at an 13 August 2012 hearing; arrested 27 Jan 2015 in Boca Raton under fake names, paying with cash): https://www.justice.gov/usao-sdoh/pr/treasure-hunter-girlfriend-plead-guilty-criminal-contempt",
+  "U.S. Attorney's Office, Southern District of Ohio, 16 Dec 2015 (jailed indefinitely and fined $1,000 per day until he complies; 500 re-strike gold coins): https://www.justice.gov/usao-sdoh/pr/treasure-hunter-sentenced-criminal-contempt",
+  "Wikipedia, Tommy Gregory Thompson (released 4 March 2026 after serving more than 10 years): https://en.wikipedia.org/wiki/Tommy_Gregory_Thompson"
+ ],
+ "notes": "A51 22 Dec 2026, from A49/A50 story script. Facts re-checked: dropped '161 investors' (not in any source found; replaced by 'nearly 13 million dollars', Deseret) and the '$3 million' fine total (not stated by any source). Hook says 'over a decade in jail' (custody Jan 2015 to Mar 2026). Real people are faceless silhouettes; Tommy is the one with the gold outline. Dramatised: the knock, lamp glints, the blank postcard."
+}

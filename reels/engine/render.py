@@ -689,6 +689,48 @@ def mix_voice(clips, duration, out_path):
     return out_path
 
 
+
+def music_by_act(script, music, duration, tmp):
+    """Story reels (slot 9): one music bed per act ("music_by_act": {"1": "cinematic", "2": "rise", ...}), each act's track
+    loudness-matched and crossfaded in at the act's first scene; scenes with "hush": true duck the bed to a third.
+    Returns a wav at full level (the caller applies the 9% bed volume), or None to fall back to one track."""
+    by = script.get("music_by_act") or {}
+    starts = {}
+    for sc in script["scenes"]:
+        a = str(sc.get("act", ""))
+        if a in by and a not in starts:
+            starts[a] = sc["start"]
+    acts = sorted(starts, key=lambda a: starts[a])
+    files = {m.stem: m for m in music}
+    if not acts or any(by[a] not in files for a in acts):
+        return None
+    XF = 1.5
+    ins, parts = [], []
+    for k, a in enumerate(acts):
+        st = 0.0 if k == 0 else starts[a]
+        en = duration if k == len(acts) - 1 else starts[acts[k + 1]] + XF
+        ln = max(0.5, en - st)
+        ins += ["-stream_loop", "-1", "-i", str(files[by[a]])]
+        f = "[%d:a]atrim=0:%.2f,asetpts=PTS-STARTPTS,loudnorm=I=-15:TP=-1.5:LRA=11,aresample=44100,aformat=channel_layouts=stereo" % (k, ln)
+        if k:
+            f += ",afade=t=in:d=%.2f" % XF
+        if k < len(acts) - 1:
+            f += ",afade=t=out:st=%.2f:d=%.2f" % (max(0, ln - XF), XF)
+        f += ",adelay=%d|%d[p%d]" % (int(st * 1000), int(st * 1000), k)
+        parts.append(f)
+    mix = ";".join(parts) + ";" + "".join("[p%d]" % k for k in range(len(acts))) + "amix=inputs=%d:duration=longest:dropout_transition=0:normalize=0" % len(acts)
+    for a, b in [(sc["start"], sc["end"]) for sc in script["scenes"] if sc.get("hush")]:
+        mix += ",volume=0.33:enable='between(t,%.2f,%.2f)'" % (a, b)
+    mix += ",atrim=0:%.2f[o]" % duration
+    out = tmp / "music_acts.wav"
+    try:
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error"] + ins + ["-filter_complex", mix, "-map", "[o]", "-ar", "44100", str(out)], check=True, timeout=600)
+    except Exception as e:
+        print(f"music by act failed ({e}); one track instead", flush=True)
+        return None
+    return out
+
+
 # ---------------------------------------------------------------- render
 def logo_data_uri():
     p = ROOT / "brand/icon.png"
@@ -738,12 +780,17 @@ def render(script_path, out_dir, use_voice=True, preview_frames=0, allow_sample=
             cmd += ["-i", str(audio_file)]
         else:
             cmd += ["-f", "lavfi", "-t", str(duration), "-i", "anullsrc=r=44100:cl=stereo"]
-        if music:
+        acts_bed = music_by_act(script, music, duration, tmp) if music and script.get("music_by_act") else None
+        if acts_bed:
+            cmd += ["-i", str(acts_bed)]
+            fx = "[2:a]aresample=44100,volume=0.09,afade=t=in:d=0.6,afade=t=out:st=%.2f:d=1.2[m];" % max(0, duration - 1.2)
+        elif music:
             want = script.get("music") or ""
             named = [m for m in music if m.stem == want]
             pick = named[0] if named else music[sum(map(ord, stem)) % len(music)]
             cmd += ["-stream_loop", "-1", "-i", str(pick)]
             fx = "[2:a]loudnorm=I=-15:TP=-1.5:LRA=11,aresample=44100,volume=0.09,afade=t=in:d=0.6,afade=t=out:st=%.2f:d=1.2[m];" % max(0, duration - 1.2)
+        if music:
             if sfx_file:
                 cmd += ["-i", str(sfx_file)]
                 fx += "[1:a]loudnorm=I=-15:TP=-1.5:LRA=11,aresample=44100[v];[3:a]aresample=44100[x];[v][m][x]amix=inputs=3:duration=first:dropout_transition=0:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100[a]"
