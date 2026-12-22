@@ -98,7 +98,8 @@
    "leaf_cue": "leaf",
    "year_cue": "1901",
    "silver_cue": "silver,",
-   "plat_cue": "platinum.",
+   "plat_cue": "even",
+   "hold": 0.6,
    "with": {"who": "tally", "expr": "confident", "pose": "explain"},
    "sfx": [
     {"at": "leaf", "s": "whoosh"},
