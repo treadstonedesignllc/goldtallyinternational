@@ -25,6 +25,7 @@ Score 1 to 5 each: shock, curiosity gap, clarity in under 2 seconds, truth (must
 
 ## Building (A47)
 Follow reels/DAILY.md for claiming a number, writing reels/scripts/samples/NN.json, check.py, previews, rendering on GitHub Actions, fetching render-NN, the two checks and the Drive delivery, with these differences: slot 8; set "pattern": "viral"; Drive names `08 - VIRAL - <title>.mp4` and `08 - Caption - <title>`; record in done.md as "(NN.json, delivered YYYY-MM-DD slot 8)". If the reel is not excellent by 17:30 Dhaka, do not deliver a weak one: leave `08 - NOTE - no reel in this slot` and say why.
+Every A47 run, in the same commit as the reel or the NOTE (CEO decision 84, 22 Dec): write `ops/status/A47.md` (create it if missing) with "Last run: <UTC time>", what was delivered (NN.json, title, Drive file) or why not, and anything blocked; start the commit message "A47".
 
 ## Formats to test first (CEO, 18 Dec, from competitor research shown by the owner)
 Accounts reaching millions of views in days with simple 2D animation win on two formats. Test both before anything else:

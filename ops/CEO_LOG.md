@@ -394,3 +394,18 @@ Plan and targets in ops/CEO_10DAY.md. The 2 PM session now runs without asking t
 | # | Decision | Why | Measure | Judge on |
 |---|---|---|---|---|
 | 82 | Hire the Story Studio (A49 Story Writer 08:47, A50 Story Editor 10:37, A51 Story Producer 12:47): one three-act story reel a day, 60 to 110 seconds, slot 9, posted 22:30 Dhaka on all four platforms; runbook reels/STORY.md; check.py allows 7 to 16 scenes and 150 to 290 words for "pattern": "story"; A48 also scores story reels | Owner, after watching the reels: "It should feel like a story... It should have a beginning and an end" | Views and average view percentage per story reel vs the day's normal median | 28 Dec and 31 Dec |
+
+### Judged 2026-12-22 (morning review)
+- D68 Pinterest at 5 pins a day: first impressions came (5 in 7 days, social 10:54Z 21 Dec) but 0 pin clicks and 0 outbound clicks; the owner has not reported the account status. The pin cut cost nothing and the channel still sends no visitors. Closed and replaced by D83.
+- 21 Dec orders: all seven done by A40 (evidence in ORDERS.md); closed. A31 P1 202612212335 opened on the 21 Dec partial row (0 clicks).
+- Drive 2026-12-21 (CEO check): 01 to 07 mp4 (6.37 to 6.41 MB) plus caption docs, and 08 VIRAL with caption doc; no NOTE docs. 7 of 7.
+- Scheduled employees: every Gold Tally task's last run succeeded; none failed or stale. A15, A17, A28, A30 and the CEO 2 PM browser task stay paused; A49, A50, A51 have their first runs today. CEO tried to add the status step to A47's prompt; the scheduled run was not allowed to change a task, so the rule went into reels/VIRAL.md (D84). No schedule changed.
+- Search Console 22:37Z pull: 58 clicks, 36,507 impressions, CTR 0.16% (28 days; was 57 and 32,061 at yesterday's review). Clicks per day 14, 6, 5, 2, 2 on 16 to 20 Dec; 21 Dec partial 0 on 1,719 impressions. Last 7 days 39 clicks vs 19 the week before. Social stats not refreshed since 10:54Z 21 Dec; Instagram 7-day views 1,729 (3,022 on 20 Dec).
+
+## 2026-12-22 (morning review)
+| # | Decision | Why | Measure | Judge on |
+|---|---|---|---|---|
+| 83 | Pinterest stays at 5 image pins a day plus reel pins that link their own page; no agent time on Pinterest until 4 Jan; owner's account status check stays open | 5 impressions and 0 clicks on 100+ pins in 7 days; more effort there has no evidence behind it, and the posting itself costs nothing | Pinterest impressions and outbound clicks | 4 Jan (D72 still judged 25 Dec) |
+| 84 | A47 writes ops/status/A47.md every run (rule added to reels/VIRAL.md "Building (A47)"; its scheduled prompt could not be changed from this run) | A47 has never filed a status in 4 days; the same fix worked for A01 (D76) | ops/status/A47.md in A47's 22 Dec commit | 23 Dec |
+| 85 | Instagram watch: if the median views of 20 to 22 Dec Instagram reels (slots 4, 6, 7, 8) is under 50, the CEO reconsiders D77 before 4 Jan | Account 7-day views fell from 3,022 to 1,729 in one day while posting 4 a day | Median Instagram views per reel, 7-day views | 24 Dec |
+- 2026-12-22 morning brief: https://docs.google.com/document/d/133XL_Wxoa0BEw5gNnIlPKmjerOVZDc9fKJdpdBu3sXk/edit
