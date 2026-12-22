@@ -1,0 +1,473 @@
+{
+ "id": "viral-2026-12-22",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "viral",
+ "slot": 8,
+ "music": "curious",
+ "title": "Her gold engagement ring cost her a finger",
+ "lesson": "In the 1930s and 1940s, used gold brachytherapy seeds that had held radon gas to treat cancer were melted down by unknown people, mixed with clean gold and made into jewellery, presumably in upstate New York. The gold kept radon's long-lived decay products (lead-210, bismuth-210, polonium-210). From February 1981 New York's Department of Health evaluated about 160,000 pieces and found 177 radioactive; 9 wearers developed skin cancer. Elizabeth Riley of Salamanca, New York, needed a finger amputated because of radiation damage from her 1947 engagement ring.",
+ "surprise": "Gold from used cancer treatment seeds ended up in rings, and a 1996 medical journal warned that radioactive gold rings still exist.",
+ "on_screen_hook": "Her gold engagement ring cost her a finger",
+ "words": 88,
+ "reveal_at_word": 24,
+ "planned_seconds": "about 31 to 36 (at the 2.43 to 2.85 words a second of reels 76, 84 and 92)",
+ "hook_scores": [
+  {
+   "n": 1,
+   "hook": "Some gold rings were radioactive.",
+   "shock": 5,
+   "curiosity": 4,
+   "clarity": 5,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 28,
+   "usable": true
+  },
+  {
+   "n": 2,
+   "hook": "Her engagement ring cost her a finger.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 4,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 28,
+   "usable": true,
+   "note": "clarity 4: 'ring' without 'gold' leaves the viewer unsure for a beat"
+  },
+  {
+   "n": 3,
+   "hook": "Her gold engagement ring cost her a finger.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 5,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 29,
+   "usable": true,
+   "pick": true
+  },
+  {
+   "n": 4,
+   "hook": "This gold came out of cancer treatment.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 3,
+   "truth": 4,
+   "worldwide": 4,
+   "visual": 3,
+   "total": 24,
+   "usable": false,
+   "note": "truth 4: the seeds were made and used for cancer treatment, but no source says every melted seed had been inside a patient"
+  },
+  {
+   "n": 5,
+   "hook": "Doctors' cancer seeds ended up in rings.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 3,
+   "truth": 5,
+   "worldwide": 4,
+   "visual": 3,
+   "total": 25,
+   "usable": true,
+   "note": "clarity 3: 'seeds' needs explaining before it lands"
+  },
+  {
+   "n": 6,
+   "hook": "Her 1947 engagement ring was radioactive.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 5,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 27,
+   "usable": true
+  },
+  {
+   "n": 7,
+   "hook": "Radioactive gold rings still exist.",
+   "shock": 5,
+   "curiosity": 4,
+   "clarity": 5,
+   "truth": 4,
+   "worldwide": 5,
+   "visual": 3,
+   "total": 26,
+   "usable": false,
+   "note": "truth 4: the source says it in 1996; said today it implies a present-day count we do not have"
+  },
+  {
+   "n": 8,
+   "hook": "Your gold ring could be radioactive.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 5,
+   "truth": 2,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 26,
+   "usable": false,
+   "note": "truth 2: implies the viewer's ring is at risk; 177 pieces, one region, decades ago"
+  },
+  {
+   "n": 9,
+   "hook": "These wedding rings gave people cancer.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 5,
+   "truth": 3,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 27,
+   "usable": false,
+   "note": "truth 3: no source says 'wedding' rings; Riley's was an engagement ring, others class rings and pins"
+  },
+  {
+   "n": 10,
+   "hook": "177 gold rings were radioactive.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 4,
+   "truth": 3,
+   "worldwide": 4,
+   "visual": 3,
+   "total": 22,
+   "usable": false,
+   "note": "truth 3: 177 was pieces of jewellery, not all rings"
+  },
+  {
+   "n": 11,
+   "hook": "160,000 pieces tested. 177 were radioactive.",
+   "shock": 3,
+   "curiosity": 4,
+   "clarity": 3,
+   "truth": 5,
+   "worldwide": 4,
+   "visual": 4,
+   "total": 23,
+   "usable": false
+  },
+  {
+   "n": 12,
+   "hook": "A ring took her finger.",
+   "shock": 4,
+   "curiosity": 5,
+   "clarity": 2,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 3,
+   "total": 24,
+   "usable": false,
+   "note": "clarity 2: sounds like an accident, not radiation"
+  },
+  {
+   "n": 13,
+   "hook": "Gold from cancer seeds, worn for decades.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 2,
+   "truth": 5,
+   "worldwide": 4,
+   "visual": 3,
+   "total": 22,
+   "usable": false
+  },
+  {
+   "n": 14,
+   "hook": "Her ring was radioactive for decades.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 5,
+   "truth": 4,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 26,
+   "usable": false,
+   "note": "truth 4: no source gives how long she wore it"
+  },
+  {
+   "n": 15,
+   "hook": "The gold ring that needed a Geiger counter.",
+   "shock": 4,
+   "curiosity": 5,
+   "clarity": 3,
+   "truth": 5,
+   "worldwide": 4,
+   "visual": 4,
+   "total": 25,
+   "usable": true
+  }
+ ],
+ "chosen_hook": {
+  "n": 3,
+  "hook": "Her gold engagement ring cost her a finger.",
+  "total": 29,
+  "truth": 5
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "home",
+   "camera": "punch",
+   "prop": {
+    "type": "ring",
+    "pos": "right"
+   },
+   "title": "Her gold engagement ring cost her a finger.",
+   "highlight": [
+    "finger."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "finger.",
+     "s": "impact"
+    },
+    {
+     "at": "radioactive.",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "Her gold engagement ring cost her a finger. It was radioactive.",
+   "visual_note": "Frame 1, no build-up: a plain gold band on a generic hand in cold low light, Tally beside it pointing. On-screen hook from the first frame: 'Her gold engagement ring cost her a finger'. On 'radioactive' a Geiger counter slides in and starts clicking fast (the sound does the shock; the ring does NOT glow, at most a faint pulse of the counter's needle)."
+  },
+  {
+   "type": "statement",
+   "kicker": "New York, USA",
+   "text": "Elizabeth Riley. Engagement ring: 1947.",
+   "highlight": [
+    "1947."
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "Elizabeth",
+     "s": "pop"
+    },
+    {
+     "at": "1947.",
+     "s": "ding"
+    }
+   ],
+   "say": "Elizabeth Riley, New York. Engagement ring, 1947.",
+   "visual_note": "NEW VISUAL: a 1940s ring box opens in warm sepia, a generic gold band inside, a '1947' date card flips in. Name as text only, no likeness of the real person."
+  },
+  {
+   "type": "story",
+   "setting": "lab",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "surprised",
+     "pose": "explain",
+     "emote": "idea"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "seeds,",
+     "s": "pop"
+    },
+    {
+     "at": "radon",
+     "s": "whoosh"
+    },
+    {
+     "at": "cancer.",
+     "s": "impact"
+    }
+   ],
+   "say": "Doctors used tiny hollow gold seeds, filled with radon gas, to treat cancer.",
+   "visual_note": "NEW VISUAL: a 1930s clinic tray of tiny gold beads labelled 'RADON SEEDS'; one bead turns see-through to show a wisp of gas inside. No patients, no needles, no gore."
+  },
+  {
+   "type": "story",
+   "setting": "lab",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "sad",
+     "pose": "shrug"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "melted",
+     "s": "whoosh2"
+    },
+    {
+     "at": "jewellery",
+     "s": "impact"
+    }
+   ],
+   "say": "In the 1930s and 40s, used seeds were melted into jewellery gold.",
+   "visual_note": "NEW VISUAL: a small crucible, the tray of seeds tips in and melts (hard hit), the molten gold pours beside a pile of clean gold and the two mix into a ring mould. A faceless silhouette only: the melters were never identified."
+  },
+  {
+   "type": "story",
+   "setting": "home",
+   "prop": {
+    "type": "ring",
+    "pos": "right"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "explain"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "faded,",
+     "s": "pop"
+    },
+    {
+     "at": "lead-210,",
+     "s": "impact"
+    },
+    {
+     "at": "decades.",
+     "s": "riser"
+    }
+   ],
+   "say": "The radon faded, but its leftovers, like lead-210, stayed for decades.",
+   "visual_note": "NEW VISUAL: the finished ring; a radon wisp fades out of it, then small red 'Pb-210' tags pop onto the metal and stay, while a calendar flips through the years behind it. Geiger clicks continue softly under the voice."
+  },
+  {
+   "type": "number",
+   "label": "Jewellery tested in New York from 1981",
+   "value": 160000,
+   "suffix": " pieces",
+   "sub": "177 were radioactive. 9 wearers got skin cancer.",
+   "cue": "160,000",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "160,000",
+     "s": "coin"
+    },
+    {
+     "at": "177",
+     "s": "impact"
+    },
+    {
+     "at": "Nine",
+     "s": "impact"
+    }
+   ],
+   "say": "From 1981, New York tested about 160,000 pieces. 177 were radioactive. Nine wearers got skin cancer.",
+   "visual_note": "NEW VISUAL: a long queue of generic hands holding out rings to a Geiger counter on a desk; the counter runs to '160,000', then a red '177' slams in, then '9 skin cancers'. Keep the scale honest on screen: one region, decades ago."
+  },
+  {
+   "type": "end",
+   "line": "Radioactive gold rings still exist",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "exist.",
+     "s": "impact"
+    }
+   ],
+   "say": "In 1996, a medical journal warned: radioactive gold rings still exist. I'm Tally. Stay curious, and stay golden.",
+   "visual_note": "Back on the gold band on a hand, the Geiger counter clicking once, which cuts straight into frame 1's ring for the loop."
+  }
+ ],
+ "title_options": [
+  {
+   "text": "Her gold engagement ring cost her a finger",
+   "pick": true
+  },
+  {
+   "text": "The gold rings that were radioactive"
+  },
+  {
+   "text": "Cancer treatment gold ended up in rings"
+  }
+ ],
+ "caption_options": [
+  {
+   "text": "Her gold engagement ring cost her a finger.\nIt was radioactive. In the 1930s and 40s, hollow gold seeds once filled with radon gas to treat cancer were melted down and mixed into jewellery gold, most likely in upstate New York. The leftovers, like lead-210, stayed in the metal. From 1981 New York tested about 160,000 pieces: 177 were radioactive.\nWould you test an old family ring?",
+   "pick": true
+  },
+  {
+   "text": "Some gold rings were radioactive.\nElizabeth Riley's 1947 engagement ring damaged her finger so badly it had to be amputated. Its gold came from melted cancer treatment seeds. Of about 160,000 pieces tested in New York, 177 were radioactive.\nWould you still wear it?"
+  },
+  {
+   "text": "This gold came from cancer treatment seeds.\nDoctors used tiny hollow gold seeds filled with radon gas. Used seeds were melted into jewellery gold, and in 1996 a medical journal warned that radioactive gold rings still exist.\nWould you ever buy an antique gold ring?"
+  }
+ ],
+ "hashtag_options": [
+  {
+   "tags": [
+    "#gold",
+    "#engagementring",
+    "#radioactive",
+    "#history"
+   ],
+   "pick": true
+  },
+  {
+   "tags": [
+    "#gold",
+    "#goldring",
+    "#radiation",
+    "#truestory"
+   ]
+  },
+  {
+   "tags": [
+    "#gold",
+    "#jewelry",
+    "#science",
+    "#weirdhistory",
+    "#radioactive"
+   ]
+  }
+ ],
+ "caption": "Her gold engagement ring cost her a finger.\nIt was radioactive. In the 1930s and 40s, hollow gold seeds once filled with radon gas to treat cancer were melted down and mixed into jewellery gold, most likely in upstate New York. The leftovers, like lead-210, stayed in the metal. From 1981 New York tested about 160,000 pieces: 177 were radioactive.\nWould you test an old family ring?",
+ "hashtags": [
+  "#gold",
+  "#engagementring",
+  "#radioactive",
+  "#history"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-tell-if-gold-is-real/?utm_source=instagram&utm_medium=social&utm_campaign=tally-radioactive-rings",
+ "sources": [
+  "ORAU Health Physics Museum, 'Poster Issued by the New York Department of Health (ca. 1981-1983)': gold brachytherapy seeds that previously contained radon-222 'were melted down by an unknown individual or individuals', 'Presumably this occurred somewhere in upstate New York', 'During the 1930s and 1940s', mixed with uncontaminated gold to make jewellery; contaminated with 'Pb-210, Bi-210 and Po-210'; campaign began February 1981, 'Some 160,000 pieces of jewelry were evaluated and of these, 177 were found to be radioactive'; of 127 wearers 'nine had developed skin cancer'; Elizabeth Riley of Salamanca, New York: 'The radiation damage from her 1947 engagement ring had been sufficient to require the amputation of a finger'. https://orau.org/health-physics-museum/collection/health-physics-posters/other/poster-issued-by-the-new-york-department-of-health.html",
+  "TIME, 13 Sep 1968, 'Radiology: Rings and Cancer': doctors implant gold 'seeds' to treat certain types of cancer by radiation; 'The seeds are actually hollow gold beads, each containing radon gas'; radon turns into lead-210, which takes 22 years to lose half its activity; 'Other used seeds have been melted down and the salvaged gold has found its way into rings'. https://time.com/archive/6632791/radiology-rings-and-cancer",
+  "Cutis 57(6):435-436, 1 Dec 1996, 'Radiation Keratosis Associated with Exposure to a Gold Ring' (abstract; page title misspells Ring as King): a woman who wore a radioactive gold ring forty-three years earlier; 'Radioactive gold rings still exist.' https://pure.psu.edu/en/publications/radiation-keratosis-associated-with-exposure-to-a-gold-king/",
+  "ACSH, 14 Oct 2022, 'The Case of the Killer Wedding Rings': seeds used 'for brachytherapy to treat prostate and other internal cancers'; 'only 177 of 160,000 items tested (0.1%) were radioactive'; lead-210 (22 years). https://www.acsh.org/news/2022/10/14/case-killer-wedding-rings-16606"
+ ],
+ "sources_checked": "All four pages re-opened 22 Dec 2026 by A46 (web fetch); every spoken and on-screen fact matches. Do not say: that any ring today, or the viewer's, is likely radioactive; 'wedding' rings (no source says it; hers was an engagement ring); any count beyond 177; that radon itself is in the ring; who melted the seeds; that Riley died, her age, or which finger; that rings literally glow; that it happened worldwide; the 127 or 135 exposed-people count; any value or price.",
+ "visual_note": "Scenes 2 to 6 need new visuals (1947 ring box, radon seed tray, crucible melt and mix, Pb-210 tags on the ring with years flipping, testing queue with Geiger counter and 160,000 / 177 / 9 counters). Suggested new scene type 'hotring' with modes box, seeds, melt, leftovers, test. Generic hands and faceless figures only, no real likenesses, no gore, no hospital patients. Sound design is the shock: Geiger clicks from frame 1, hard hits on 'finger', 'cancer', 'jewellery', '177' and 'exist'. The rings never glow. Loop: the last frame (gold band, one Geiger click) cuts into frame 1's ring."
+}
