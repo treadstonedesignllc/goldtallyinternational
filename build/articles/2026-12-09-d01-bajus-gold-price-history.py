@@ -30,9 +30,17 @@ def _bj_tk(v):
 # change in 22K from the previous row, and summary figures
 _bj_ch = [None] + [b["k22"] - a["k22"] for a, b in zip(_bj_rows, _bj_rows[1:])]
 _bj_changes = _bj_rows[1:]
-_bj_up = sum(1 for c in _bj_ch[1:] if c > 0)
-_bj_down = sum(1 for c in _bj_ch[1:] if c < 0)
 _bj_first, _bj_last = _bj_rows[0], _bj_rows[-1]
+# The oldest row is itself a change: its note gives the 22K rate before it ("from Tk 228,556").
+# Counts include it (A35 decision, 22 Dec), so the count equals len(_bj_rows); title, description and H1 unchanged (D81).
+import re as _bj_re
+_bj_m0 = _bj_re.search(r"from Tk ([\d,]+)", _bj_first.get("note", ""))
+_bj_ch0 = _bj_first["k22"] - int(_bj_m0.group(1).replace(",", "")) if _bj_m0 else None
+_bj_cnt_ch = ([_bj_ch0] if _bj_ch0 else []) + _bj_ch[1:]
+_bj_n = len(_bj_cnt_ch)
+_bj_up = sum(1 for c in _bj_cnt_ch if c > 0)
+_bj_down = sum(1 for c in _bj_cnt_ch if c < 0)
+_bj_basis = (f", counting the Tk {abs(_bj_ch0):,} {'cut' if _bj_ch0 < 0 else 'rise'} on {_bj_day(_bj_first['effective'])}" if _bj_ch0 else "")
 _bj_hi = max(_bj_rows, key=lambda r: r["k22"])
 _bj_lo = min(_bj_rows, key=lambda r: r["k22"])
 _bj_bigdown = min(range(1, len(_bj_rows)), key=lambda i: _bj_ch[i])
@@ -146,7 +154,7 @@ _bj_upd = _bj["checked"]
 guide("bajus-gold-price-history", f"BAJUS gold price history: every change since {_bj_since}", "BAJUS gold price history",
       f"Every BAJUS gold price change since {_bj_since} in one sourced table: 22K, 21K, 18K and traditional gold per bhori, with the date and news source for each.",
       "karat", 7, f'''
-<p><strong>BAJUS changed the 22K gold price in Bangladesh {len(_bj_changes)} times between {_bj_start} and {_bj_day(_bj_upd, True)}: {_bj_up} rises and {_bj_down} cuts. 22K gold went from Tk {_bj_first["k22"]:,} per bhori on {_bj_start} to a high of Tk {_bj_hi["k22"]:,} on {_bj_day(_bj_hi["effective"])}, fell to a low of Tk {_bj_lo["k22"]:,} on {_bj_day(_bj_lo["effective"])}, and stood at Tk {_bj_last["k22"]:,} from {_bj_day(_bj_last["effective"])}.</strong> The table below lists every change with all four grades and the news report we took the figures from, so you can check any row yourself.</p>
+<p><strong>BAJUS changed the 22K gold price in Bangladesh {_bj_n} times from {_bj_start} to {_bj_day(_bj_upd, True)}{_bj_basis}: {_bj_up} rises and {_bj_down} cuts. 22K gold went from Tk {_bj_first["k22"]:,} per bhori on {_bj_start} to a high of Tk {_bj_hi["k22"]:,} on {_bj_day(_bj_hi["effective"])}, fell to a low of Tk {_bj_lo["k22"]:,} on {_bj_day(_bj_lo["effective"])}, and stood at Tk {_bj_last["k22"]:,} from {_bj_day(_bj_last["effective"])}.</strong> The table below lists every change with all four grades and the news report we took the figures from, so you can check any row yourself.</p>
 <p>This is a record of past rates. It is not today's price and says nothing about where the price will go next. For the current rate, see <a href="/gold-price/bdt/">gold price in Bangladesh today</a>. For the world gold price in US dollars since 1971, see our <a href="/guides/gold-price-history-explained/">gold price history</a>.</p>
 
 <h2>22K gold rate since {_bj_since}</h2>
@@ -181,13 +189,13 @@ guide("bajus-gold-price-history", f"BAJUS gold price history: every change since
 <h3>Notes on individual rows</h3>
 <ul class="sm">{"".join(f"<li><strong>{_bj_when(r)}:</strong> {_bj_esc(r['note'])}</li>" for r in _bj_rows if r.get("note"))}</ul>
 <p>Spotted a rate that differs from the BAJUS announcement? Tell us through the <a href="/contact/">contact page</a> and we will check and correct it under our <a href="/editorial-policy/#corrections">corrections policy</a>. For units and conversions, see <a href="/guides/gold-facts-and-figures/">gold facts and figures</a>, and for the city markets, the <a href="/guides/gold-rate-in-dhaka-today/">gold price in Dhaka</a> and <a href="/guides/gold-rate-in-chattogram-today/">gold price in Chattogram</a>.</p>''',
-      faqs=[("How often does BAJUS change the gold price?", f"Often. BAJUS changed the 22K rate {len(_bj_changes)} times between {_bj_start} and {_bj_day(_bj_upd, True)}, and on {len(_bj_twice)} of those days it changed the rate twice."),
+      faqs=[("How often does BAJUS change the gold price?", f"Often. BAJUS changed the 22K rate {_bj_n} times from {_bj_start} to {_bj_day(_bj_upd, True)}{_bj_basis}: {_bj_up} rises and {_bj_down} cuts. On {len(_bj_twice)} days in that period it changed the rate twice."),
             ("Who sets the gold price in Bangladesh?", "The Bangladesh Jewellers Association (BAJUS), through its Standing Committee on Pricing and Price Monitoring. One rate applies nationwide for 22K, 21K, 18K and traditional gold."),
             ("Does the BAJUS gold price include VAT?", "Yes. Since 18 June 2026 BAJUS rates include VAT, a fixed Tk 2,500 per bhori. Making charges are extra."),
             (f"What was the highest 22K BAJUS rate since {_bj_since}?", f"Tk {_bj_hi['k22']:,} per bhori, in force from {_bj_day(_bj_hi['effective'], True)}. The lowest was Tk {_bj_lo['k22']:,}, from {_bj_day(_bj_lo['effective'], True)}."),
             ("Can I use this data?", "Yes. The record is published under the Creative Commons Attribution 4.0 licence (CC BY 4.0). Download it as JSON or CSV from this page and credit Gold Tally International with a link to the page. Each row carries the news report the figures came from.")],
       tools=[("/gold-price/bdt/", "Gold price in Bangladesh"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator"), ("/my-gold/", "My Gold Vault")],
-      keyfigs=[(f"22K, from {_bj_day(_bj_last['effective'])}", f"Tk {_bj_last['k22']:,} per bhori"), (f"Changes since {_bj_start_d.day} {_bj_start_d.strftime('%b')}", f"{len(_bj_changes)} ({_bj_up} up, {_bj_down} down)"),
+      keyfigs=[(f"22K, from {_bj_day(_bj_last['effective'])}", f"Tk {_bj_last['k22']:,} per bhori"), (f"Changes since {_bj_start_d.day} {_bj_start_d.strftime('%b')}", f"{_bj_n} ({_bj_up} up, {_bj_down} down)"),
                ("High to low", f"Tk {-_bj_fall:,}")],
       date="2026-12-09", updated=_bj_upd,
       sources=[
