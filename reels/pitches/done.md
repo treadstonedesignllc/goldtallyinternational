@@ -92,3 +92,4 @@
 - King Tut's dagger came from space (95.json, delivered 2026-12-21 slot 5)
 - Robbers came for cash and found three tonnes of gold (part 1) (96.json, delivered 2026-12-21 slot 6)
 - Where the three tonnes of Brink's-Mat gold went (part 2) (97.json, delivered 2026-12-21 slot 7)
+- IN PROGRESS 2026-12-22 slot 1: For 33 years, Hungary's royal crown sat in Fort Knox (98.json)
