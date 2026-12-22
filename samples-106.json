@@ -1,0 +1,28 @@
+{
+  "id": "sample-106",
+  "series": "tally",
+  "title": "Where the gold of Troy went (part 2)",
+  "caption": "Troy's gold vanished from Berlin in 1945. So where did it go?\n\nSoviet troops found it in Berlin in May 1945 and sent it to Moscow. The Pushkin Museum kept it in its cellars, still in its Berlin boxes, for 48 years before admitting it had the gold. It went on show in Moscow on 15 April 1996, after half a century of secrecy. The twist: the gold dates to about 2500 BC, long before Homer and older than King Priam's Troy. A famous name is a guess until someone dates it.\n\nFollow for a new gold story every day.",
+  "hashtags": [
+    "#gold",
+    "#troy",
+    "#history",
+    "#archaeology",
+    "#museum",
+    "#treasure"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/gold-hallmarks-explained/?utm_source=instagram&utm_medium=social&utm_campaign=tally-troy-gold-2",
+  "slot_utc": null,
+  "sources": [
+    "RFE/RL, Roland Eggleston, Looting The Treasures Of Ancient Troy. Again!, March 1996 (opened 2026-12-22 by the slot 7 builder via search then fetch): \"Invading Soviet troops found the treasure in Berlin in May 1945 and sent it to Moscow.\"; \"hidden away in its cellars from 1945 until 1993.\"; \"For 48 years, the Pushkin Museum kept it secreted still in the boxes from which it left Berlin.\"; \"as soon as the museum acknowledged its existence in August 1993.\" https://www.rferl.org/a/1080095.html",
+    "The Christian Science Monitor, Under protest from Germany, Moscow displays ancient gold treasures, 17 April 1996 (opened 2026-12-22 via search then fetch): \"unveiling one of the most famous archaeological finds in history on April 15 after a half-century of secrecy\"; \"went on public display for a year at Moscow's Pushkin Museum\"; \"was later determined to date to about 2500 BC during the Bronze Age and long before Homer.\" https://csmonitor.com/1996/0417/17121.html",
+    "Wikipedia, Priam's Treasure (opened 2026-12-22 via search then fetch): the layer \"was assigned to Troy II, whereas Priam would have been king of Troy VI or VII, occupied hundreds of years later\"; \"the described layer of origin is now agreed to be prior to King Priam's lifetime.\" Note: Wikipedia dates the museum's admission to 1994, RFE/RL to August 1993, so the voice gives no admission year. https://en.wikipedia.org/wiki/Priam%27s_Treasure"
+  ],
+  "sfx_events": 39,
+  "video": "samples-106.mp4",
+  "cover": "samples-106-cover.jpg",
+  "duration": 38.12,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
