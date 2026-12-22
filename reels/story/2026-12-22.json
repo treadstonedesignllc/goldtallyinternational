@@ -1,0 +1,539 @@
+{
+ "id": "story-2026-12-22",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "story",
+ "slot": 9,
+ "date": "2026-12-22",
+ "music": "cinematic",
+ "music_acts": {
+  "1": "cinematic: dark, stormy, slow pulse under the wreck and the sinking",
+  "2": "rise: tension builds, ticking percussion through the hunt and the hotel knock, drops to near silence on the 500 coins question",
+  "3": "cinematic, soft and hollow: a slow, lonely theme for the years in jail and the release; last note rings out on 'find his.'"
+ },
+ "title": "He found a ship of gold. Then he vanished",
+ "title_options": [
+  {
+   "text": "He found a ship of gold. Then he vanished",
+   "pick": true
+  },
+  {
+   "text": "The treasure hunter who wouldn't talk",
+   "pick": false
+  },
+  {
+   "text": "500 gold coins, 10 years in jail, one answer",
+   "pick": false
+  }
+ ],
+ "lesson": "In 1988 Tommy Thompson found the 1857 wreck of the SS Central America and its gold; after investors sued he fled, was caught in 2015, and was jailed for over a decade for not revealing where 500 gold coins went. He was freed in March 2026; the coins are still missing.",
+ "surprise": "The man who found a lost ship of gold spent more than ten years in jail over 500 coins he says he cannot locate.",
+ "acts": {
+  "1": "scenes 1 to 3: the wreck, the man, the mission",
+  "2": "scenes 4 to 12: the find, the money, the lawsuit, the escape, the capture, the question (twist at scene 10), jail",
+  "3": "scenes 13 to 16: ten years, release, the coins still missing, sign-off"
+ },
+ "words": 238,
+ "planned_seconds": 92,
+ "twist_at_word": 151,
+ "scenes": [
+  {
+   "type": "story",
+   "act": 1,
+   "setting": "bay",
+   "camera": "punch",
+   "title": "He found the gold. Then came jail.",
+   "highlight": [
+    "gold.",
+    "jail."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "gold.",
+     "s": "coin"
+    },
+    {
+     "at": "jail.",
+     "s": "impact"
+    }
+   ],
+   "say": "Tommy Thompson finds a sunken ship full of gold. It costs him ten years in jail.",
+   "visual_note": "Night sea, lightning. A diver's lamp sweeps a dark wreck and catches a glint of gold bars; on 'jail' the lamp snaps off and a cell door slams in a flash. Tally at the right, wide eyed."
+  },
+  {
+   "type": "story",
+   "act": 1,
+   "setting": "bay",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "worried",
+     "pose": "explain"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "1857.",
+     "s": "whoosh"
+    },
+    {
+     "at": "425",
+     "s": "impact"
+    }
+   ],
+   "say": "Go back to 1857. The SS Central America sinks in a hurricane. 425 people drown. Thousands of pounds of California gold go down with her.",
+   "visual_note": "A paddle steamer heaves in a hurricane off the American coast, passengers clinging to rails; crates of gold slide off the deck and sink into black water. Tally watches from a lifeboat, worried."
+  },
+  {
+   "type": "story",
+   "act": 1,
+   "setting": "lab",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "confident",
+     "pose": "point"
+    },
+    {
+     "who": "sam",
+     "pos": "left",
+     "expr": "confident",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Ohio,",
+     "s": "pop"
+    },
+    {
+     "at": "161",
+     "s": "coin"
+    }
+   ],
+   "say": "For over a century, nobody can reach her. Then Tommy, a research scientist from Ohio, says he can. 161 investors back him.",
+   "visual_note": "Tommy Thompson (guest, never voiced) at a cluttered workbench with charts of the ocean floor and a robot sub model; a wall of 161 small investor portraits lights up behind him. Tally beside him, impressed."
+  },
+  {
+   "type": "number",
+   "act": 2,
+   "label": "1988, off South Carolina",
+   "value": 2,
+   "suffix": " km down",
+   "sub": "His robot finds the ship of gold.",
+   "cue": "1988.",
+   "say": "1988. Off South Carolina, more than two kilometres down, his robot finds her. Gold bars. Gold coins. Everywhere.",
+   "visual_note": "A depth gauge spins down to 2 km; a remote vehicle's beams reveal a ghostly wreck with stacks of gold bars and scattered coins in the silt. Tally rides on top of the robot, cheering.",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer"
+   }
+  },
+  {
+   "type": "story",
+   "act": 2,
+   "setting": "vault",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "happy",
+     "pose": "cheer"
+    },
+    {
+     "who": "sam",
+     "pos": "left",
+     "expr": "happy",
+     "pose": "cheer"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "hero.",
+     "s": "ding"
+    },
+    {
+     "at": "50",
+     "s": "coin"
+    }
+   ],
+   "say": "He's a hero. The gold sells for 50 million dollars.",
+   "visual_note": "Flash bulbs and newspaper front pages spin in: 'SHIP OF GOLD FOUND'. Thompson holds up a gold bar; a counter rolls to $50 million. Tally cheers next to him."
+  },
+  {
+   "type": "story",
+   "act": 2,
+   "setting": "city",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "worried",
+     "pose": "shrug"
+    },
+    {
+     "who": "sam",
+     "pos": "left",
+     "expr": "thinking",
+     "pose": "think"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "But",
+     "s": "whoosh2"
+    },
+    {
+     "at": "sue.",
+     "s": "impact"
+    }
+   ],
+   "say": "But his investors say they never see a cent. In 2005, they sue.",
+   "visual_note": "Rain on a city street; the 161 investor portraits turn from smiles to frowns one by one; a lawsuit stamped 2005 slams onto a desk. Thompson looks away. Tally shrugs, uneasy."
+  },
+  {
+   "type": "story",
+   "act": 2,
+   "setting": "city",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "2012.",
+     "s": "whoosh"
+    },
+    {
+     "at": "empty.",
+     "s": "impact"
+    },
+    {
+     "at": "gone.",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "August 2012. A federal judge orders him into court. His seat stays empty. Tommy Thompson is gone.",
+   "visual_note": "A wood-panelled courtroom in Ohio. The judge looks at the clock; the defendant's chair is empty. A 'WANTED' bench warrant prints out. Tally points at the empty chair."
+  },
+  {
+   "type": "story",
+   "act": 2,
+   "setting": "city",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Marshals",
+     "s": "pop"
+    },
+    {
+     "at": "two",
+     "s": "pop"
+    }
+   ],
+   "say": "U.S. Marshals hunt him for more than two years.",
+   "visual_note": "A map of the United States with pins and red string; Marshals' torches sweep motels at night. A calendar flips from 2012 to 2015. Tally peeks over the map, puzzled."
+  },
+  {
+   "type": "story",
+   "act": 2,
+   "setting": "city",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    },
+    {
+     "who": "sam",
+     "pos": "left",
+     "expr": "worried",
+     "pose": "shrug"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "January",
+     "s": "whoosh"
+    },
+    {
+     "at": "knock.",
+     "s": "impact"
+    }
+   ],
+   "say": "January 2015. A hotel in Boca Raton, Florida. He's hiding under a fake name, paying in cash. Then, a knock.",
+   "visual_note": "Palm trees and a hotel corridor at dusk. Inside a room, stacks of cash on the dresser and Thompson with his partner, both under fake names; Thompson freezes as the door shakes with a knock. Tally ducks behind the curtain."
+  },
+  {
+   "type": "statement",
+   "act": 2,
+   "kicker": "The question",
+   "text": "Where are the 500 gold coins?",
+   "highlight": [
+    "500",
+    "coins?"
+   ],
+   "sfx": [
+    {
+     "at": "500",
+     "s": "coin"
+    }
+   ],
+   "say": "The judge wants one answer. Where are the 500 gold coins made from the ship's gold?",
+   "visual_note": "Twist moment. A single spotlight on 500 gold coins stamped with a paddle steamer, then they fade to empty velvet slots. Tally stares at the empty case.",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   }
+  },
+  {
+   "type": "story",
+   "act": 2,
+   "setting": "city",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "explain"
+    },
+    {
+     "who": "sam",
+     "pos": "left",
+     "expr": "thinking",
+     "pose": "shrug"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Belize.",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "He says a trust in Belize has them. Nothing more.",
+   "visual_note": "Interview room. Thompson shrugs; a postcard of a Belize beach slides across the table and goes blank. Tally squints at him, not convinced."
+  },
+  {
+   "type": "statement",
+   "act": 2,
+   "kicker": "The judge's answer",
+   "text": "Jail until he talks. $1,000 a day.",
+   "highlight": [
+    "Jail",
+    "$1,000"
+   ],
+   "sfx": [
+    {
+     "at": "jail",
+     "s": "impact"
+    },
+    {
+     "at": "thousand",
+     "s": "coin"
+    }
+   ],
+   "say": "So in December 2015, the judge jails him until he talks. Plus a thousand dollars a day.",
+   "visual_note": "Cell door slams. A fine meter starts ticking up a thousand dollars at a time. Tally grips the bars from outside, sad.",
+   "with": {
+    "who": "tally",
+    "expr": "sad",
+    "pose": "explain"
+   }
+  },
+  {
+   "type": "story",
+   "act": 3,
+   "setting": "vault",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "sad",
+     "pose": "think"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "One",
+     "s": "pop"
+    },
+    {
+     "at": "Five.",
+     "s": "pop"
+    },
+    {
+     "at": "Ten.",
+     "s": "impact"
+    }
+   ],
+   "say": "One year. Five. Ten. His answer never changes.",
+   "visual_note": "Seasons pass outside a cell window; Thompson's hair turns white; tally marks fill the wall. The fine meter passes three million. Tally sits quietly by the window."
+  },
+  {
+   "type": "story",
+   "act": 3,
+   "setting": "city",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    },
+    {
+     "who": "sam",
+     "pos": "left",
+     "expr": "neutral",
+     "pose": "wave"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "March",
+     "s": "whoosh"
+    },
+    {
+     "at": "missing.",
+     "s": "impact"
+    }
+   ],
+   "say": "March 2026. After more than ten years inside, Tommy walks out. The 500 coins are still missing.",
+   "visual_note": "Prison gate opens onto a grey morning; an older Thompson walks out alone, hands in pockets. An empty coin case floats beside him. Tally watches from the gate."
+  },
+  {
+   "type": "statement",
+   "act": 3,
+   "kicker": "",
+   "text": "He found the gold nobody could find.",
+   "highlight": [
+    "nobody"
+   ],
+   "sfx": [
+    {
+     "at": "nobody",
+     "s": "ding"
+    }
+   ],
+   "say": "He found the gold nobody could find. And now, nobody can find his.",
+   "visual_note": "The opening wreck returns, gold glinting in the lamp light, then the lamp turns towards a dark ocean with no glint at all; loops to frame 1. Tally looks out to sea.",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "point"
+   }
+  },
+  {
+   "type": "end",
+   "act": 3,
+   "line": "Nobody can find his gold",
+   "cta": "A new gold story every day",
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden.",
+   "visual_note": "End card, Tally waves.",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   }
+  }
+ ],
+ "caption": "He found a ship of gold that sank in 1857. Ten years later, he was in a jail cell over 500 coins nobody can find.\n\nIn 1988 Tommy Thompson, a research scientist from Ohio, found the SS Central America more than two kilometres down off South Carolina. Gold from the wreck sold for 50 million dollars, but his 161 investors said they never saw any of it and sued. In 2012 he skipped court and vanished. Marshals found him in January 2015 in a Florida hotel, living under a fake name and paying in cash. The judge wanted one answer: where are the 500 gold coins made from the ship's gold? He said a trust in Belize, and nothing more. He was jailed from December 2015 and walked out in March 2026. The coins are still missing.\n\nIf you were the judge, would you have let him go?",
+ "caption_options": [
+  {
+   "text": "He found a ship of gold that sank in 1857. Ten years later, he was in a jail cell over 500 coins nobody can find.\n\nIn 1988 Tommy Thompson, a research scientist from Ohio, found the SS Central America more than two kilometres down off South Carolina. Gold from the wreck sold for 50 million dollars, but his 161 investors said they never saw any of it and sued. In 2012 he skipped court and vanished. Marshals found him in January 2015 in a Florida hotel, living under a fake name and paying in cash. The judge wanted one answer: where are the 500 gold coins made from the ship's gold? He said a trust in Belize, and nothing more. He was jailed from December 2015 and walked out in March 2026. The coins are still missing.\n\nIf you were the judge, would you have let him go?",
+   "pick": true
+  },
+  {
+   "text": "The man who found the lost gold has lost some of it again.\n\nTommy Thompson found the SS Central America in 1988, more than two kilometres under the Atlantic. The gold sold for 50 million dollars; his investors sued, saying they never got paid. He went on the run in 2012, was caught in a Boca Raton hotel in 2015, and spent more than a decade jailed for not explaining where 500 gold coins went. He is free now. The coins are not found.\n\nWhat would you have done with the coins?",
+   "pick": false
+  },
+  {
+   "text": "425 people drowned in 1857. Their ship's gold waited 131 years for one man.\n\nTommy Thompson found it. Then came the lawsuit, the escape, the fake name in a Florida hotel, and a judge who asked one question he would not answer: where are the 500 gold coins? More than ten years in jail later, he is free, and the coins are still missing.\n\nWould you have talked?",
+   "pick": false
+  }
+ ],
+ "hashtags": [
+  "#gold",
+  "#truecrime",
+  "#shipwreck",
+  "#treasure",
+  "#truestory",
+  "#history"
+ ],
+ "hashtags_options": [
+  {
+   "tags": [
+    "#gold",
+    "#truecrime",
+    "#shipwreck",
+    "#treasure",
+    "#truestory",
+    "#history"
+   ],
+   "pick": true
+  },
+  {
+   "tags": [
+    "#gold",
+    "#treasurehunter",
+    "#shipofgold",
+    "#truecrime",
+    "#mystery"
+   ],
+   "pick": false
+  },
+  {
+   "tags": [
+    "#gold",
+    "#treasure",
+    "#shipwreck",
+    "#coldcase",
+    "#storytime",
+    "#goldcoins"
+   ],
+   "pick": false
+  }
+ ],
+ "link": "https://www.goldtallyinternational.com/?utm_source=instagram&utm_medium=social&utm_campaign=story-ship-of-gold",
+ "sources": [
+  "AP via WTOP, March 2026: 'Ship of Gold' treasure hunter released from prison, but 500 gold coins remain unaccounted for (sank 1857 in a hurricane, 425 drowned, thousands of pounds of gold; found 1988 off South Carolina; investors sued 2005 over the $50 million sale of more than 500 gold bars and thousands of coins; 500 coins minted from the ship's gold, said to be in a trust in Belize; fugitive after 2012 warrant): https://wtop.com/lifestyle/2026/03/ship-of-gold-treasure-hunter-released-from-prison-but-500-gold-coins-remain-unaccounted-for/",
+  "Divernet, 13 Mar 2026: Ship of Gold treasure hunter freed but still not talking (research scientist / salvor; about 2.1 km deep; 161 investors; released 4 March 2026 after more than a decade; $1,000 daily fine reached about $3.3 million): https://divernet.com/scuba-news/wrecks/ship-of-gold-treasure-hunter-freed-but-still-not-talking/",
+  "U.S. Attorney's Office, Southern District of Ohio, 16 Dec 2015: Treasure hunter sentenced for criminal contempt (missed the 13 Aug 2012 hearing; arrested 27 Jan 2015 in a Boca Raton, Florida Hilton under fake names, paying cash, with Alison Antekeier; 500 re-strike gold coins; jailed indefinitely and fined $1,000 a day until he complies): https://www.justice.gov/usao-sdoh/pr/treasure-hunter-sentenced-criminal-contempt",
+  "CBS News, Feb 2025: judge ends civil contempt after nearly 10 years (search result, not opened): https://www.cbsnews.com/news/treasure-hunter-jailed-gold-coins-legal-win-tommy-thompson/"
+ ],
+ "notes": "A49 22 Dec 2026. Thompson's partner is not named in the voice (DOJ names Alison Antekeier). Dramatised: the lamp glints, the knock, Belize postcard, white hair; events, names, places, dates and numbers are from the sources. 'Never see a cent' is the investors' claim (AP: they had 'yet to receive any money'), voiced as 'his investors say'. No value is given for the coins. Guest 'sam' stands in for Tommy Thompson (shown, never voiced). Statement and number scenes carry Tally via 'with'."
+}
