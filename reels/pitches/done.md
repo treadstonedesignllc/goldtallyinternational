@@ -99,4 +99,4 @@
 - He found a ship of gold. Then he vanished (102.json, delivered 2026-12-22 slot 9)
 - Your gold ring can still give you a nickel allergy (103.json, delivered 2026-12-22 slot 4)
 - This real gold coin is under 3 millimetres wide (104.json, delivered 2026-12-22 slot 5)
-- IN PROGRESS 2026-12-22 slot 6: The gold of Troy that vanished in 1945 (part 1) (105.json)
+- The gold of Troy that vanished in 1945 (part 1) (105.json, delivered 2026-12-22 slot 6)
