@@ -467,7 +467,7 @@
    "year_cue": "March",
    "walk_cue": "walks",
    "coins_cue": "coins?",
-   "missing_cue": "missing.",
+   "missing_cue": "Still",
    "with": {
     "who": "tally",
     "expr": "surprised",
@@ -487,11 +487,12 @@
      "s": "pop"
     },
     {
-     "at": "missing.",
+     "at": "Still",
      "s": "impact"
     }
    ],
-   "say": "March 2026. After more than ten years inside, Tommy walks free. And the 500 coins? Still missing."
+   "say": "March 2026. After more than ten years inside, Tommy walks free. And the 500 coins? Still missing.",
+   "hold": 0.9
   },
   {
    "type": "shipgold",
