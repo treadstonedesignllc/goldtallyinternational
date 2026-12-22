@@ -103,7 +103,7 @@ Added 2026-12-22 by A13: pitches 133 to 143, every source opened today (web fetc
 - Visuals: a gold crown with a tilted cross on top sliding into a vault beside stacks of bars on "Fort Knox"; a calendar flipping 1945 to 1978 on "33 years"; a plane landing in snow and the crown passing into many hands on "the people".
 - Note: the tilted cross is famous but no opened page mentions it: show it, do not say why. 1945 to 1978 is about 33 years (NIST says 33). Political: no judgment on the regimes; say "the Cold War". Keep apart from 83.json (Fort Knox and the Constitution): build on a different day and say Fort Knox kept other treasures in one line only.
 
-### 140. The Iron Crown of Lombardy has no iron in it (added 2026-12-22)
+### 140. The Iron Crown of Lombardy has no iron in it (added 2026-12-22) USED 2026-12-22 slot 2 (99.json) Builder searched, then fetched Wikipedia, Aleteia and the Monza Cathedral Museum (Coronations); Charlemagne kept without a year (Wikipedia 774, Museum 800); 'too small for an adult's head' and 'may once have had two more panels' per Aleteia. New scene type ironcrown (crown, nail, kings, lab, small) and hook prop ironcrown. Render 48.0 s, -14.4 LUFS.
 - Format: famous object and science test (Italy), channel YT.
 - Hook: The Iron Crown of Lombardy has no iron in it at all.
 - Story: a crown (and the kings who wanted it), a want (a holy relic to crown them), an obstacle (a 1993 lab test), an ending (the band is silver).
