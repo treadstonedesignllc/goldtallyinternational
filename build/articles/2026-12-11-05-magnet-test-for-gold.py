@@ -2,8 +2,8 @@ _PUR = {24: 1.0, 22: 0.9167, 21: 0.875, 18: 0.75, 14: 0.585, 10: 0.417, 9: 0.375
 _MARK = {24: "999", 22: "916", 21: "875", 18: "750", 14: "585", 10: "417", 9: "375"}
 _alloy = [[f"{k}K", _MARK[k], f"{_PUR[k] * 100:.1f}%", f"{100 - _PUR[k] * 100:.1f}%", f"{10 * (1 - _PUR[k]):.2f} g"] for k in (24, 22, 21, 18, 14, 10, 9)]
 
-guide("magnet-test-for-gold", "Does gold stick to a magnet? What the test shows", "Does gold stick to a magnet",
-      "Does gold stick to a magnet? No: pure gold is weakly repelled. Learn what a magnet test proves, what it misses, why clasps stick and which tests to use next.",
+guide("magnet-test-for-gold", "How to Tell If Gold Is Real With a Magnet: The Magnet Test", "Does gold stick to a magnet",
+      "Does gold stick to a magnet? No, pure gold is weakly repelled. How to do the magnet test on rings, chains and bars, why clasps stick, and what to test next.",
       "mark", 7, f'''
 <p><strong>No, gold does not stick to a magnet. Pure gold is diamagnetic, which means it is very weakly pushed away by a magnetic field, far too weakly to notice with an ordinary magnet.</strong> So if a piece sold as solid gold is pulled firmly towards a magnet, the part that moved is not gold. The test only works one way, though: a piece that does not react is not proven to be gold, because many common fakes are not magnetic either.</p>
 <p>The physics department of the University of Illinois explains it in plain terms in its Ask the Van service: the magnet test only shows whether an item is made of iron or another strongly magnetic material. If it is attracted, it is certainly not pure gold; if it is not attracted, that does not show it is gold.</p>
@@ -46,14 +46,15 @@ guide("magnet-test-for-gold", "Does gold stick to a magnet? What the test shows"
 <li><strong>Get a real test for anything valuable.</strong> A jeweller's acid or XRF test, or an assay for bars, is the only way to know the gold content. JCK notes XRF reads only a few microns deep, so plated items need filing first.</li>
 </ol>
 <p>If a piece passes and the marks look right, weigh it and use the <a href="/tools/gold-value-calculator/">gold value calculator</a> to see its metal value before you sell or insure it.</p>''',
-      faqs=[("Does real gold stick to a magnet?", "No. Pure gold is diamagnetic and is very weakly repelled by a magnet. If a piece is strongly attracted, it is not solid gold."),
+      faqs=[("How do you tell if gold is real with a magnet?", "Hold a strong magnet, such as a neodymium magnet, against each part of the piece in turn. If the body of a ring, chain or bar is pulled firmly, it is not solid gold. If nothing happens, the piece may be gold or a non magnetic fake, so check the marks and have it tested with acid, XRF or an assay."),
+            ("Does real gold stick to a magnet?", "No. Pure gold is diamagnetic and is very weakly repelled by a magnet. If a piece is strongly attracted, it is not solid gold."),
             ("If gold does not stick to a magnet, is it real?", "Not necessarily. Copper and tungsten do not stick to an ordinary magnet either, so a piece that does not react still needs a proper test."),
             ("Why does my gold chain stick to a magnet only at the clasp?", "The clasp or its spring may contain iron or steel. Test the chain away from the clasp; if the links do not react, the clasp alone is the magnetic part."),
             ("Is tungsten magnetic?", "Tungsten is paramagnetic, so it is attracted very weakly. Silver Bullion in Singapore says this cannot be detected with a standard magnet, which is why tungsten fakes pass a simple magnet test."),
             ("Is white gold magnetic?", "Gold alloys made with silver are non magnetic, as Bullion By Post notes. If a white gold piece is pulled firmly by a magnet, have it tested by a jeweller.")],
       tools=[("/tools/karat-purity-converter/", "Karat and Purity"), ("/tools/gold-value-calculator/", "Gold Value Calculator")],
       keyfigs=[("Gold's response", "Diamagnetic"), ("Proves real gold?", "No"), ("Proves not solid gold?", "Yes, if strongly attracted")],
-      date="2026-12-11",
+      date="2026-12-11", updated="2026-12-22",
       sources=[("University of Illinois, Ask the Van: Is gold magnetic?", "https://van.physics.illinois.edu/qa/listing.php?id=378"),
                ("University of Illinois, Ask the Van: Diamagnetic gold?", "https://van.physics.illinois.edu/ask/listing/17267"),
                ("University of Illinois, Ask the Van: Magnetic test for gold?", "https://van.physics.illinois.edu/ask/listing/16445"),
