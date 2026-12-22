@@ -1,1 +1,279 @@
-{}
+{
+ "id": "sample-98",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "music": "upbeat",
+ "title": "Hungary's royal crown was once locked in Fort Knox",
+ "lesson": "The Holy Crown of Hungary, the crown of Saint Stephen, was given to the US Army by the Hungarian Crown Guard in 1945 to keep it from the Soviet Union. The United States kept it safe for 33 years, for much of that time at Fort Knox beside the bulk of America's gold reserves, and on 6 January 1978 Secretary of State Cyrus Vance returned it to the people of Hungary, not the government. It is now on show in Hungary's Parliament.",
+ "surprise": "America's gold vault once guarded a foreign nation's thousand-year-old crown, and gave it back to the people rather than the government.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "vault",
+   "camera": "punch",
+   "prop": {
+    "type": "hcrown",
+    "pos": "left",
+    "crown_cue": "crown",
+    "tag_cue": "Fort",
+    "size": 440
+   },
+   "title": "Hungary's royal crown was locked in Fort Knox.",
+   "highlight": [
+    "Fort",
+    "Knox."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "crown",
+     "s": "impact"
+    },
+    {
+     "at": "Fort",
+     "s": "whoosh"
+    },
+    {
+     "at": "gold!",
+     "s": "coin"
+    }
+   ],
+   "say": "Hungary's royal crown was once locked in Fort Knox, next to America's gold!"
+  },
+  {
+   "type": "story",
+   "setting": "vault",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "shrug",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "thousand",
+     "s": "pop"
+    },
+    {
+     "at": "vault?",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "So how does a thousand-year-old crown end up in a gold vault?"
+  },
+  {
+   "type": "holycrown",
+   "mode": "kings",
+   "title": "The Holy Crown of Hungary",
+   "cue": "Holy",
+   "year_cue": "thousand",
+   "kings_cue": "fifty",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "Holy",
+     "s": "riser"
+    },
+    {
+     "at": "thousand",
+     "s": "ding"
+    },
+    {
+     "at": "fifty",
+     "s": "coin"
+    }
+   ],
+   "say": "It's the Holy Crown of Saint Stephen, nearly a thousand years old. Some fifty kings were crowned with it."
+  },
+  {
+   "type": "holycrown",
+   "mode": "guard",
+   "title": "The end of the war",
+   "year_cue": "1945,",
+   "hand_cue": "hand",
+   "army_cue": "Army,",
+   "soviet_cue": "Soviet",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "1945,",
+     "s": "impact"
+    },
+    {
+     "at": "hand",
+     "s": "whoosh"
+    },
+    {
+     "at": "Soviet",
+     "s": "impact"
+    }
+   ],
+   "say": "In 1945, as the war ends, its own guards hand it to the US Army, to keep it from the Soviet Union."
+  },
+  {
+   "type": "holycrown",
+   "mode": "knox",
+   "title": "Inside Fort Knox",
+   "cue": "Fort",
+   "gold_cue": "gold.",
+   "officer_cue": "State",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "Fort",
+     "s": "whoosh"
+    },
+    {
+     "at": "gold.",
+     "s": "coin"
+    },
+    {
+     "at": "State",
+     "s": "pop"
+    }
+   ],
+   "say": "It's kept in Fort Knox, beside the bulk of America's gold. Once a year, a State Department officer comes to see it."
+  },
+  {
+   "type": "holycrown",
+   "mode": "fly",
+   "title": "Going home",
+   "years_cue": "33",
+   "vance_cue": "Cyrus",
+   "date_cue": "January",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "33",
+     "s": "riser"
+    },
+    {
+     "at": "Cyrus",
+     "s": "whoosh2"
+    },
+    {
+     "at": "January",
+     "s": "ding"
+    }
+   ],
+   "say": "After 33 years in American hands, Secretary of State Cyrus Vance brings it home, on 6 January 1978."
+  },
+  {
+   "type": "holycrown",
+   "mode": "people",
+   "title": "Here's the twist",
+   "people_cue": "people",
+   "gov_cue": "government.",
+   "door_cue": "Hungarian",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point",
+    "emote": "idea"
+   },
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "whoosh"
+    },
+    {
+     "at": "people",
+     "s": "ding"
+    },
+    {
+     "at": "government.",
+     "s": "impact"
+    },
+    {
+     "at": "Hungarian",
+     "s": "pop"
+    }
+   ],
+   "say": "Here's the twist. It's returned to the people of Hungary, not the government. And any Hungarian must be allowed in to see it."
+  },
+  {
+   "type": "holycrown",
+   "mode": "parliament",
+   "title": "Where it is today",
+   "show_cue": "show",
+   "parl_cue": "Parliament.",
+   "home_cue": "back",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "show",
+     "s": "ding"
+    },
+    {
+     "at": "Parliament.",
+     "s": "coin"
+    },
+    {
+     "at": "back",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "Today it's on show in Hungary's Parliament. From America's gold vault, back to its own people."
+  },
+  {
+   "type": "end",
+   "line": "Hungary's crown came home",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Hungary's Holy Crown, the crown of Saint Stephen, is nearly a thousand years old, and some fifty kings were crowned with it. In 1945 its guards handed it to the US Army to keep it from the Soviet Union. America kept it safe for 33 years, much of that time at Fort Knox, beside the bulk of its gold, and a State Department officer came to see it once a year. On 6 January 1978, on President Carter's order, Secretary of State Cyrus Vance returned it to the people of Hungary, not the government. Today it is on show in Hungary's Parliament. Follow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#history",
+  "#fortknox",
+  "#hungary",
+  "#didyouknow",
+  "#goldfacts"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-store-gold-safely/?utm_source=instagram&utm_medium=social&utm_campaign=tally-holy-crown",
+ "sources": [
+  "ADST (Association for Diplomatic Studies and Training), A Crown for Hungary, December 2014: given to the US Army by the Hungarian Crown Guard to keep it from the Soviet Union; kept at Fort Knox alongside the bulk of America's gold reserves; returned 6 January 1978 by a delegation led by Cyrus Vance; dates back to the year 1000; used in the coronations of some fifty kings",
+  "AFSA, Foreign Service Journal, Beatrice Camp, The Safe Return of the Hungarian Crown: the Department's Hungarian desk officer visited it once a year at Fort Knox; returned to the people of Hungary, not the government",
+  "NIST, How a Scientist Smuggled Crown Jewels to Safety: taken to the US Bullion Depository at Fort Knox; President Carter authorized the return; kept safe for 33 years",
+  "Daily News Hungary, 6th of January 1978, the return of the Holy Crown: recovered at Mattsee, Austria, on 4 May 1945; returned by order of President Carter; transferred to the Parliament on 1 January 2000"
+ ]
+}
