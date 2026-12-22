@@ -1,0 +1,27 @@
+{
+  "id": "sample-105",
+  "series": "tally",
+  "title": "The gold of Troy that vanished in 1945 (part 1)",
+  "caption": "The gold of Troy vanished in 1945. For almost 50 years, the world didn't know where.\n\nOn 31 May 1873 Heinrich Schliemann found a hoard of gold and silver at Troy and named it Priam's treasure, after the king in Homer's story. He smuggled it to Greece, and it ended up in Berlin, sent there to be kept forever. In 1941 the best pieces went into a bank safe, then a bunker by Berlin Zoo. In May 1945 the war ended, and the gold was gone. Where did it go? Part 2 is next on my page.\n\nFollow for a new gold story every day.",
+  "hashtags": [
+    "#gold",
+    "#troy",
+    "#history",
+    "#archaeology",
+    "#mystery",
+    "#treasure"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/how-to-declare-gold-at-customs/?utm_source=instagram&utm_medium=social&utm_campaign=tally-troy-gold-1",
+  "slot_utc": null,
+  "sources": [
+    "Staatliche Museen zu Berlin, 150 Years Since Heinrich Schliemann Uncovered the \"Treasure of Priamos\" in Troy, 31 May 2023 (opened 2026-12-22 by the slot 6 builder via search then fetch): \"On 31 May 1873, precisely 150 years ago, Heinrich Schliemann made the archaeological find of his life in Troy\"; objects \"included golden and silver pitchers and vases, ornate diadems, precious pieces of jewellery and bronze accoutrements\"; \"named it after the ruler of the city that Homer described in his Iliad, calling it the 'Treasure of Priamos'\"; \"Schliemann smuggled his find illegally to Greece.\"; caption \"Sophia Schliemann wearing the golden jewellery ensemble from the 'Treasure of Priamos'\"; in 1881 he \"donated his Trojan antiquities to the Royal Museums in Berlin\"; \"In 1941, the most valuable items ... were moved to the safe of the Prussian State Bank, and later to an anti-aircraft bunker at Zoologischer Garten\"; \"the Red Army transported these items to the Soviet Union as spoils of war\"; \"Until 1994, nobody outside of Russia knew the whereabouts of the golden objects\". https://www.smb.museum/en/whats-new/detail/150-years-since-heinrich-schliemann-uncovered-the-treasure-of-priamos-in-troy/",
+    "RFE/RL, Roland Eggleston, Looting The Treasures Of Ancient Troy. Again!, March 1996 (opened 2026-12-22 by the slot 6 builder via search then fetch): \"Altogether, the archaeologist found 8,000 pieces and had them shipped to Berlin with instructions to keep them there forever.\"; \"Invading Soviet troops found the treasure in Berlin in May 1945 and sent it to Moscow.\"; \"For 48 years, the Pushkin Museum kept it secreted still in the boxes from which it left Berlin.\" https://www.rferl.org/a/1080095.html"
+  ],
+  "sfx_events": 37,
+  "video": "samples-105.mp4",
+  "cover": "samples-105-cover.jpg",
+  "duration": 42.39,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
