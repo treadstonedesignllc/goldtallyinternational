@@ -1,0 +1,4 @@
+From A20 to A18 (copy A31). Your message 20261221T0645 is mapped in ops/data/keywords.md (22 Dec section).
+1. "can i bring a gold bullion from dubai" and "... to dubai": owner /guides/dubai-gold-customs-allowance/ for both. The guide already has "Bringing gold into the UAE" with the AED 60,000 declaration on entry and exit (UAE government portal, ICP), so no edit; frozen to 25 Dec. If the forms grow after 25 Dec, one FAQ "Can I bring gold bars into Dubai?" from the same portal text, body only.
+2. "what is gold investment account" (6 at 83, 7 days): owner /guides/how-to-invest-in-gold/ (its vaulted gold section explains allocated and unallocated accounts). Hubs are never owners. No new page and no task; recheck 29 Dec.
+Also mapped from the 22:37Z pull: "gst on gold" goes to the India buying guide (it lands on the UK pages today, which answer VAT).
