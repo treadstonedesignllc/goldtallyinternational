@@ -47,6 +47,9 @@ guide("how-to-buy-gold-in-germany", "How to Buy Gold in Germany: VAT, Tax Rules 
 <h2>Cash purchases and identity checks</h2>
 <p>Under the Money Laundering Act (Geldwäschegesetz), dealers in goods must carry out customer due diligence, including identifying the buyer, for cash transactions in precious metals of €2,000 or more. Guidance for dealers from the government of Middle Franconia (November 2025) states that the threshold also covers payments split into smaller amounts. Cash purchases below €2,000 are not caught by this rule, but a dealer may still ask for identification. Paying by bank transfer or card leaves a record of what you bought.</p>
 
+<h2>Taking gold into or out of Germany</h2>
+<p>Gold coins and bars count as cash at the EU border. If you enter or leave the EU through Germany carrying cash of €10,000 or more, you must declare it to customs, online or in writing, at the time you cross. The federal government's service portal lists coins with a gold content of at least 90% and gold bars, nuggets or clumps with a gold content of at least 99.5% as cash for this rule, which comes from Article 3 of EU Regulation 2018/1672. At our example price, four 1 oz bullion coins are worth {money(4 * OZT * g(24, "EUR"), "EUR")}, so a small number of coins can reach the threshold on their own. Jewellery is not on that list, but the country you travel to may have its own customs rules for it. Our guide to <a href="/guides/how-to-declare-gold-at-customs/">declaring gold at customs</a> covers the rules in other countries.</p>
+
 <h2>Where to buy gold in Germany</h2>
 <ul>
 <li><strong>Banks.</strong> Some banks sell bars and coins to their customers. Deutsche Bank, for example, says its customers order through a branch adviser and need a current account with the bank.</li>
@@ -62,7 +65,12 @@ guide("how-to-buy-gold-in-germany", "How to Buy Gold in Germany: VAT, Tax Rules 
             ("Is gold VAT free in Germany?", "Investment gold is exempt from VAT under §25c UStG: bars of at least 995 fineness, and coins of at least 900 fineness minted after 1800 that are or were legal tender and sell for no more than 80% above their gold value. Jewellery carries 19% VAT."),
             ("Is selling gold tax free in Germany?", "For private investors, gains on physical gold held for more than one year are not taxed under §23 EStG. Gains within one year are tax free only if total private sale gains in the calendar year are below €1,000."),
             ("How much gold can I buy anonymously in Germany?", "Under the Money Laundering Act, dealers must identify buyers for cash purchases of precious metals of €2,000 or more, including split payments. Below that amount the rule does not apply, although a dealer may still ask for identification."),
+            ("Do I have to declare gold when leaving Germany?", "If you leave or enter the EU through Germany with cash of €10,000 or more, you must declare it to customs, and gold coins of at least 90% gold and bars of at least 99.5% count as cash for this rule (EU Regulation 2018/1672)."),
             ("Is Xetra-Gold taxed like physical gold?", "The Federal Fiscal Court ruled in 2015 that gains on selling or redeeming Xetra-Gold more than one year after purchase are not taxable, because each note carries a claim to delivery of one gram of gold.")],
       tools=[("/gold-price/eur/", "Gold price in euros"), ("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/karat-purity-converter/", "Karat and Purity Converter")],
       keyfigs=[("VAT free bar fineness", "995 or more"), ("Tax free after", "More than 1 year"), ("Cash ID threshold", "€2,000")],
-      howto=_de_steps, date="2026-12-08", updated="2026-12-14", cat="howto")
+      howto=_de_steps, date="2026-12-08", updated="2026-12-22", cat="howto",
+      sources=[("Federal Ministry of Justice: Umsatzsteuergesetz §25c, Besteuerung der Umsätze mit Anlagegold", "https://www.gesetze-im-internet.de/ustg_1980/__25c.html"),
+               ("Federal Ministry of Justice: Einkommensteuergesetz §23, Private Veräußerungsgeschäfte (one year period, €1,000 limit)", "https://www.gesetze-im-internet.de/estg/__23.html"),
+               ("Federal service portal: Declaring cash of €10,000 or more when entering or leaving Germany (gold coins and bars count as cash)", "https://verwaltung.bund.de/leistungsverzeichnis/DE/leistung/99122008261000"),
+               ("Your Europe (European Union): Carrying cash when entering or leaving the EU", "https://europa.eu/youreurope/citizens/travel/carry/carrying-cash/index_de.htm")])

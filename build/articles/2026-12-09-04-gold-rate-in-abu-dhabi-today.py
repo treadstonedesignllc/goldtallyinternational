@@ -12,10 +12,10 @@ for _w in (5, 10, 20, 40):
     _vat = (_gv + _mk) * 0.05
     _ad_bill.append([f"{_w} g", f"AED {_gv:,.2f}", f"AED {_mk:,.2f}", f"AED {_vat:,.2f}", f"AED {_gv + _mk + _vat:,.2f}"])
 
-guide("gold-rate-in-abu-dhabi-today", "Gold rate in Abu Dhabi today: souks, VAT and refunds", "Gold rate in Abu Dhabi",
-      "Gold rate in Abu Dhabi today: recent 24K, 22K, 21K and 18K rates per gram, the Madinat Zayed Gold Centre, how making charges and 5% VAT build the bill.",
+guide("gold-rate-in-abu-dhabi-today", "Gold rate in Abu Dhabi today: 24K, 22K and 21K per gram", "Gold rate in Abu Dhabi",
+      "Gold rate in Abu Dhabi today: dated 24K, 22K, 21K and 18K rates per gram in dirhams, the Madinat Zayed Gold Centre, making charges, 5% VAT and refunds.",
       "dubai", 8, live("AED", "Abu Dhabi") + featured("gold-rate-in-abu-dhabi-today") + f'''
-<p><strong>The gold rate in Abu Dhabi follows the same daily per gram rates used across the UAE, which track the world gold price and the dirham's peg to the US dollar. On 20 December 2026, the Dubai Jewellery Group rates reported by Gulf News were AED 440.75 per gram for 24K, AED 408.25 for 22K, AED 391.50 for 21K and AED 335.50 for 18K, and the Abu Dhabi rate trackers Goodreturns and Paisabazaar listed the same 24K, 22K and 18K rates.</strong> A jewellery bill then adds a making charge and 5% VAT on the whole amount, so the price of a finished piece is above the board rate.</p>
+<p><strong>On 20 December 2026 the gold rate in Abu Dhabi was AED 440.75 per gram for 24K, AED 408.25 for 22K, AED 391.50 for 21K and AED 335.50 for 18K: the Dubai Jewellery Group rates reported by Gulf News, and the Abu Dhabi rate trackers Goodreturns and Paisabazaar listed the same 24K, 22K and 18K rates. Abu Dhabi uses the same daily per gram rates as the rest of the UAE, which track the world gold price and the dirham's peg to the US dollar.</strong> A jewellery bill then adds a making charge and 5% VAT on the whole amount, so the price of a finished piece is above the board rate.</p>
 
 <h2>Where the Abu Dhabi rate comes from</h2>
 <p>UAE jewellers price gold by the gram from a daily rate for each karat. The rates most shops display are published by the Dubai Jewellery Group, the trade body for the emirate's gold and jewellery sector, which publishes rates for 24K, 22K, 21K and 18K, and since late November 2025 for 14K as well. Khaleej Times reported that Dubai Jewellery Group rates follow the global price, and a Dubai jeweller told the paper that daily rates are standard across legitimate retailers. Visit Abu Dhabi, the emirate's official tourism site, says gold is priced according to the international daily gold rate and is sold in 18, 21, 22 and 24 karats.</p>
@@ -64,4 +64,4 @@ guide("gold-rate-in-abu-dhabi-today", "Gold rate in Abu Dhabi today: souks, VAT 
                ("UAE Government portal: VAT refund for tourists", "https://u.ae/en/information-and-services/finance-and-investment/taxation/vat/tax-refund-for-tourists"),
                ("Bayut: Guide to Madinat Zayed Shopping Centre and Gold Centre", "https://www.bayut.com/mybayut/madinat-zayed-shopping-centre")],
       keyfigs=[("22K, 20 Dec 2026", "AED 408.25 per gram"), ("UAE VAT", "5%"), ("Karats sold", "18K, 21K, 22K, 24K")],
-      date="2026-12-09", updated="2026-12-21")
+      date="2026-12-09", updated="2026-12-22")

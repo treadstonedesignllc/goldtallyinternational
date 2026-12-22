@@ -266,3 +266,17 @@ Next: India GST FAQ, Abu Dhabi and Germany 22 Dec; Saudi additions, India custom
 - Build (246 pages), check and calculator tests pass.
 
 Next: India GST FAQ, Abu Dhabi and Germany 22 Dec; Saudi additions, India customs Singapore and KES title 23 Dec; BRL, Turkey, PKR, BIS 24 Dec; Dubai CTR 25 Dec; Kolkata, Bangladesh customs, reports 27 Dec; declare pillar 28 Dec.
+
+## 2026-12-22T04:11Z (twenty-seventh run)
+- Inbox: A09 21 Dec 10:05Z (D81, already applied); new P2 202612220131 from A31 (India and Pakistan customs as answers, after the 23 Dec freeze, with Singapore P2 202612191135 in one pass). Board: core update reassessment (A31), no title churn on clicking pages.
+- Data (latest.json 21 Dec 22:37Z, 28 days): Germany buying 80 at 13.3, 1 click (protected); India buying 71 at 19.6, 1 click (protected); Abu Dhabi 40 at 17.9, 0 clicks ("today gold rate in abu dhabi" 6 at 15.3 in 7 days); "can we buy gold without gst" 5 at 14.8 (7 days).
+- Actions (locks on rows 106, 107, 122 taken 0d2931d and cleared):
+  1. India buying (row 122, body only): bold question paragraph and FAQ "Can I buy gold without GST in India?" (physical gold 3%; ETF units and SGBs are securities, excluded from goods by CGST Act s.2(52); brokerage carries GST under s.2(102); digital gold: check the invoice). CBIC section 2 source added. Closes P3 202612170644.
+  2. Abu Dhabi (row 107, 0 clicks, not protected): title "Gold rate in Abu Dhabi today: 24K, 22K and 21K per gram" (55, was "souks, VAT and refunds"), description 151 leading with dated per gram rates, bold lede now starts with the dated 24K to 18K figures instead of a general sentence. Ships with A11's 21 Dec rate refresh, so measure both together.
+  3. Germany (row 106, body only, D81): first lines already answered (VAT, one year rule, where to buy, ID from €2,000). Gaps: no sources list (E-E-A-T, the eighth guide on A11's task 202612181604) and nothing on carrying gold across the EU border. Added "Taking gold into or out of Germany" (EU Regulation 2018/1672: cash of €10,000 or more declared on entry or exit; coins 90%+ gold and bars 99.5%+ count as cash, per verwaltung.bund.de), an example four 1 oz coins value, a FAQ, and 4 sources opened today (§25c UStG, §23 EStG with the €1,000 Freigrenze confirmed, federal portal, Your Europe).
+- Closed: 202612131134 (11 of 11), 202612141733, 202612170644.
+- Sources audit: 7 English guides still have no sources list (Dhaka, Chennai, Kerala, Hyderabad, Sharjah, physical gold, price alert); all on A11's open task 202612181604; A11 told Germany is done.
+- Expected effect: Abu Dhabi title and lede match the rate intent of its page-one-band queries; India FAQ answers the GST query directly; Germany gains a unique, sourced border answer. Measure rows 106, 107, 122 on 29 Dec.
+- Build 252 pages, all checks and calculator tests pass; titles of protected Germany and India unchanged in dist.
+
+Next: 23 Dec: Saudi VAT additions, India customs (Singapore, GST cross-check, A31 answers pass) in one pass, KES title (protected now: body only, title dropped); Pakistan customs answers by 27 Dec; BRL, Turkey, PKR, BIS 24 Dec; Dubai CTR 25 Dec; Kolkata, Bangladesh customs, reports 27 Dec; declare pillar 28 Dec.
