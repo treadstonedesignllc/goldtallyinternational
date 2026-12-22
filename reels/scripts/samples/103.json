@@ -1,1 +1,286 @@
-{}
+{
+ "id": "sample-103",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "practical",
+ "music": "drive",
+ "title": "Your gold ring can still give you a nickel allergy",
+ "lesson": "DermNet: white gold is usually alloyed with nickel; in less expensive jewellery nickel is often the base metal, plated with gold or silver; nickel allergy is the most common jewellery allergy; rhodium is often plated on yellow gold to make it white gold and eventually wears off over months or years; once nickel allergy has occurred it persists for many years, often life-long. Mayo Clinic: nickel allergy usually causes an itchy rash where the metal touches the skin, and it suggests jewellery of 18-, 22- or 24-karat yellow gold or nickel-free white gold.",
+ "surprise": "The itch from a gold ring is usually the nickel mixed into it, and a white gold ring that never bothered you can start to once its rhodium plating wears off.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "shop",
+   "camera": "punch",
+   "prop": {
+    "type": "itchring",
+    "pos": "left",
+    "size": 400,
+    "itch_cue": "itch,",
+    "gold_cue": "usually",
+    "ni_cue": "blame!"
+   },
+   "title": "Your gold ring itches? It's usually not the gold.",
+   "highlight": [
+    "itches?",
+    "not"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "itch,",
+     "s": "whoosh"
+    },
+    {
+     "at": "isn't",
+     "s": "impact"
+    },
+    {
+     "at": "blame!",
+     "s": "ding"
+    }
+   ],
+   "say": "Your gold ring can make your skin itch, and the gold usually isn't to blame!"
+  },
+  {
+   "type": "story",
+   "setting": "shop",
+   "prop": {
+    "type": "whitering",
+    "pos": "right"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "left",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "not",
+     "s": "pop"
+    },
+    {
+     "at": "what",
+     "s": "ding"
+    }
+   ],
+   "say": "So if it's not the gold, what is it?"
+  },
+  {
+   "type": "nickel",
+   "mode": "mix",
+   "title": "What's inside white gold",
+   "ni_cue": "nickel.",
+   "cheap_cue": "Cheaper",
+   "hide_cue": "hide",
+   "coat_cue": "coat.",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "White",
+     "s": "whoosh"
+    },
+    {
+     "at": "nickel.",
+     "s": "impact"
+    },
+    {
+     "at": "hide",
+     "s": "whoosh2"
+    },
+    {
+     "at": "coat.",
+     "s": "pop"
+    }
+   ],
+   "say": "White gold is usually mixed with nickel. Cheaper pieces often hide nickel under a thin gold coat."
+  },
+  {
+   "type": "nickel",
+   "mode": "common",
+   "title": "The most common jewellery allergy",
+   "top_cue": "most",
+   "rash_cue": "itchy",
+   "touch_cue": "touches",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "most",
+     "s": "impact"
+    },
+    {
+     "at": "itchy",
+     "s": "pop"
+    },
+    {
+     "at": "touches",
+     "s": "ding"
+    }
+   ],
+   "say": "Nickel is the most common jewellery allergy. It can cause an itchy rash right where the metal touches your skin."
+  },
+  {
+   "type": "nickel",
+   "mode": "years",
+   "camera": "punch",
+   "title": "Fine for years?",
+   "flip_cue": "fine",
+   "q_cue": "years?",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "shrug",
+    "emote": "question"
+   },
+   "sfx": [
+    {
+     "at": "But",
+     "s": "riser"
+    },
+    {
+     "at": "years?",
+     "s": "ding"
+    }
+   ],
+   "say": "But what if your white gold ring was fine for years?"
+  },
+  {
+   "type": "nickel",
+   "mode": "rhodium",
+   "camera": "punch",
+   "title": "The white shine is a coat",
+   "rh_cue": "rhodium",
+   "wear_cue": "wears",
+   "time_cue": "months",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point",
+    "emote": "idea"
+   },
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "whoosh"
+    },
+    {
+     "at": "rhodium",
+     "s": "coin"
+    },
+    {
+     "at": "wears",
+     "s": "impact"
+    },
+    {
+     "at": "years.",
+     "s": "pop"
+    }
+   ],
+   "say": "Here's the twist. That bright white shine is often rhodium plating, and it wears off over months or years."
+  },
+  {
+   "type": "nickel",
+   "mode": "skin",
+   "title": "Coat gone, metal on skin",
+   "skin_cue": "skin.",
+   "allergy_cue": "allergy",
+   "years_cue": "lasts",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "skin.",
+     "s": "impact"
+    },
+    {
+     "at": "allergy",
+     "s": "pop"
+    },
+    {
+     "at": "years.",
+     "s": "ding"
+    }
+   ],
+   "say": "Then the metal underneath meets your skin. And once a nickel allergy starts, it often lasts for years."
+  },
+  {
+   "type": "nickel",
+   "mode": "tips",
+   "title": "If gold jewellery makes you itch",
+   "a_cue": "Ask",
+   "b_cue": "18",
+   "c_cue": "dermatologist.",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "Ask",
+     "s": "pop"
+    },
+    {
+     "at": "18",
+     "s": "ding"
+    },
+    {
+     "at": "dermatologist.",
+     "s": "coin"
+    }
+   ],
+   "say": "Itchy? Ask what the other metal is. Look for 18 karat or higher yellow gold. And ask a dermatologist."
+  },
+  {
+   "type": "end",
+   "line": "Blame the nickel, not the gold",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Your gold ring can make your skin itch, and the gold usually isn't to blame.\n\nNickel is the most common jewellery allergy, according to DermNet. White gold is usually gold mixed with nickel, and cheaper jewellery often has nickel under a thin coat of gold or silver. The bright white shine of white gold is often rhodium plating, which wears off over months or years. Once a nickel allergy starts, it often lasts for many years. If gold jewellery makes you itch, ask what the other metal is, and ask a dermatologist for advice. Mayo Clinic lists 18, 22 or 24 karat yellow gold and nickel-free white gold among the metals to look for.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#whitegold",
+  "#nickelallergy",
+  "#jewelrytips",
+  "#goldring"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/white-gold-vs-yellow-gold/?utm_source=instagram&utm_medium=social&utm_campaign=tally-nickel-allergy",
+ "sources": [
+  "DermNet, 'Jewellery allergy' (re-opened by the slot 4 builder 2026-12-22 via search then fetch): 'white gold is usually alloyed with nickel'; 'In less expensive jewellery, nickel is often used in the base metal which is then plated with gold or silver.'; 'nickel allergy is the most common jewellery allergy to occur'; 'Rhodium, a silvery-white metal related to platinum, is often used to plate yellow gold to make it into white gold.'; 'it eventually wears off over months or years'; 'it persists for many years, often life-long'; 'a dermatologist can perform a skin patch test'. https://dermnetnz.org/topics/jewellery-allergy",
+  "DermNet, 'Nickel allergy' (re-opened 2026-12-22): 'Nine-carat gold and white gold contain nickel.'; 'Once this nickel allergy has developed, it persists for many years, often life-long.' https://dermnetnz.org/topics/nickel-allergy",
+  "Mayo Clinic, 'Nickel allergy: Symptoms and causes' (Sept. 19, 2025; re-opened 2026-12-22): 'Nickel allergy is usually related to earrings and other jewelry.'; 'usually causes an itchy rash where the metal comes in contact with the skin'; look for jewelry made from '18-, 22- or 24-karat yellow gold, nickel-free white gold, or sterling silver'. https://www.mayoclinic.org/diseases-conditions/nickel-allergy/symptoms-causes/syc-20351529"
+ ],
+ "notes": "Built by slot 4, 2026-12-22, from READY draft 2026-12-21-gold-ring-nickel-allergy (practical). Builder searched, then fetched both DermNet pages and Mayo Clinic; every voice line confirmed. Changes from the draft: scene 4 second line now Mayo's 'itchy rash where the metal touches your skin' (stronger and visual) instead of 'usually linked to earrings'; scene 6 opens 'Here's the twist.' Statement and rows cards replaced by new scene type nickel (mix, common, years, rhodium, skin, tips) and new hook prop itchring (white gold band on a finger, red itch marks on itch_cue, Au badge with green tick on gold_cue, red Ni tag on ni_cue)."
+}
