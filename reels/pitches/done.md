@@ -95,3 +95,4 @@
 - Hungary's royal crown was once locked in Fort Knox (98.json, delivered 2026-12-22 slot 1)
 - The Iron Crown has no iron in it (99.json, delivered 2026-12-22 slot 2)
 - Her gold engagement ring cost her a finger (100.json, delivered 2026-12-22 slot 8)
+- IN PROGRESS 2026-12-22 slot 3: The gold in Klimt's The Kiss is real (101.json)
