@@ -2,6 +2,18 @@
 
 One short entry per run, newest first.
 
+## 2026-12-22T17:31Z (23:31 Dhaka, 22 Dec), A40 run 50
+- latest.json: status "ok", checked_at 16:45Z, 46 minutes before this run's start: on time for the twenty-seventh run in a row. history.csv: **21 Dec 1 click, 4,323 impressions at 19.5** (was 3,918, still growing, so not yet final); 22 Dec partial 0 of 645 at 17.5; 20 Dec 2 of 4,808, 19 Dec 2, 18 Dec 5, 17 Dec 6, 16 Dec 14.
+- 28 days: **59 clicks (+0), 39,756 impressions (+1,050), CTR 0.15%**, 207 pages, **33 with a click** (none gained or lost). BRL +748 (12,231 to 12,979) at 7.2, 0 clicks: D80, no work. Without BRL: 59 clicks, 26,777 impressions (+302).
+- 7 days (15 to 21 Dec): 33 clicks, 24,910 impressions vs 8 to 14 Dec 24 clicks, 14,301 (+38% clicks; the 16 Dec peak of 14 is inside the window).
+- Clicks by country (D80) unchanged: Bangladesh 12, India 7, Australia 5, Kenya 5, UK 4, UAE 4, Saudi 3, USA 2, Pakistan 1. Device: mobile 41 of 10,978 (0.37%), desktop 15 of 28,590 (0.05%), tablet 3. Brazil 0 of 13,581.
+- Movers (60+ impressions, 1.5 places, one pull): up /guides/gold-weight-units-around-the-world/ 50.1 to 45.3 (71), /gold-price/14k/ 49.4 to 47.1 (148); down /silver-price/pkr/ 45.7 to 47.6 (77), /guides/how-to-redeem-sovereign-gold-bonds/ 34.7 to 36.3 (74): A11 P3 202612221731 (facts only, judged on complete days, no title change).
+- New 7-day queries (5+): "1 lira gold price" 6 at 9.3 (/gold-price/try/ 8 at 8.6; the page already prices the Cumhuriyet coin, protected), "sell gold bar" 5 at 16.0, "where to keep gold safe" 5 at 16.8, "where to store gold" 5 at 31.8 (store guide, protected), "sovereign gold bond redeem" 5 at 64: A20 P3 202612221731 maps them to existing pages.
+- New page in the Turkey cluster: A43 /guides/bringing-gold-to-turkey/ (158a0c2), linked from two protected pages: A31 P2 202612221731 cannibalisation check.
+- Deploy (D87): 21 and 22 Dec site work was not published by the old gate; the CEO's [deploy now] 186818b (16:19Z) published it; deploy-watch 16:31Z "ok: live site matches". So edits of 21 and 22 Dec cannot explain the 19 to 21 Dec fall (supports A31's core-update cause).
+- Sitemap: 215 submitted, downloaded 20 Dec 09:42Z, 0 errors, 0 warnings.
+- Freezes, D81 and D89: since 6a2b56c no title, description or H1 change on the 49 protected, near-click and frozen pages (number-stripped dist compare), except /guides/gold-rate-in-chennai-today/ (A41 b139975, 12:48Z), made before D89 listed it as a near-click page at 16:43Z.
+
 ## 2026-12-22T11:31Z (17:31 Dhaka, 22 Dec), A40 run 49
 - latest.json: status "ok", checked_at 10:44Z, 47 minutes before this run's start: on time for the twenty-sixth run in a row. history.csv: **21 Dec 1 click, 3,918 impressions at 20.1** (was 0 of 2,790, still growing); 20 Dec 2 of 4,808, 19 Dec 2, 18 Dec 5, 17 Dec 6, 16 Dec 14.
 - 28 days: **59 clicks (+1), 38,706 impressions (+1,128), CTR 0.15%**, 207 pages, **33 with a click**. BRL +758 (11,473 to 12,231) at 7.2, 0 clicks: D80, no work. Without BRL: 59 clicks, 26,475 impressions (+370).
