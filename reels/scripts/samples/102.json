@@ -224,7 +224,8 @@
      "s": "impact"
     }
    ],
-   "say": "Then his investors say they never see a cent. In 2005, they sue."
+   "say": "Then his investors say they never see a cent. In 2005, they sue.",
+   "hold": 0.9
   },
   {
    "type": "shipgold",
@@ -388,7 +389,7 @@
      "s": "impact"
     }
    ],
-   "say": "He says a trust in Belize has them. Nothing more."
+   "say": "He claims a trust in Belize has them. Nothing more."
   },
   {
    "type": "shipgold",
@@ -455,7 +456,8 @@
      "s": "whoosh2"
     }
    ],
-   "say": "One year. Five. Ten. The coins never turn up."
+   "say": "One year. Five. Ten. The coins never turn up.",
+   "never_label": "Still no coins"
   },
   {
    "type": "shipgold",
