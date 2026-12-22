@@ -63,18 +63,17 @@
     "currency": "AED",
     "body": "Dubai Gold and Jewellery Group (reported by Khaleej Times)",
     "source_url": "https://www.khaleejtimes.com/gold-forex",
-    "announced": "2026-12-21",
-    "updated": "2026-12-21T13:32:00Z",
+    "announced": "2026-12-22",
+    "updated": "2026-12-22T03:31:00Z",
     "gold": {
-      "24": 442.25,
-      "22": 409.5,
-      "21": 392.5,
-      "18": 336.5,
-      "14": 260.75
+      "24": 437.0,
+      "22": 404.75,
+      "21": 388.0,
+      "18": 332.5,
+      "14": 259.5
     },
     "sources": [
-      "https://www.khaleejtimes.com/gold-forex",
-      "https://www.khaleejtimes.com/business/markets/dubai-gold-prices-edge-higher-december-21"
+      "https://www.khaleejtimes.com/gold-forex"
     ]
   }
 }
