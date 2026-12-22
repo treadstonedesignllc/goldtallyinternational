@@ -22,7 +22,7 @@ Added 2026-12-21 by A13: pitches 123 to 132, every source opened today (web fetc
 
 Added 2026-12-22 by A13: pitches 133 to 143, every source opened today (web fetch from search results) with a "Checked:" line of short quotes, and a "Story:" line (person, want, obstacle, ending; CEO decision 82). Answers A42 task 202612211230: [two-part] #133 (Crown Jewels) and #134 (Oscars), both naming something famous in line 1; [practical] #135 black marks from makeup, #136 UK assay office symbols, #137 toothpaste scratches gold, #138 US karat stamp needs a maker's mark. Only one award pitch (#134): build it on a day with no other trophy reel. Famous names for slots 1 to 3 and 5: #139 Hungary's crown in Fort Knox, #140 Iron Crown, #141 Klimt, #142 smallest gold coin, #143 Big Ben. Two-part order now: #101 (READY, 22 Dec), #133, #134, #102 to #104, #111, #129.
 
-### 133. [two-part] A man stole the Crown Jewels, and the King rewarded him (added 2026-12-22) pattern: two-part
+### 133. [two-part] A man stole the Crown Jewels, and the King rewarded him (added 2026-12-22) pattern: two-part DRAFTED reels/drafts/2026-12-22-crown-jewels-blood-part-1.json and part-2.json
 - Format: famous object and heist (Tower of London, United Kingdom), two-part, channel YT and IG. Line 1 of both parts names the Crown Jewels.
 - Hook: A man stole Britain's Crown Jewels, and the King rewarded him.
 - Story: a person (Thomas Blood), a want (the crown), an obstacle (the keeper and the Tower's gates), an ending nobody expects (a pardon and a pension).

@@ -1,0 +1,308 @@
+{
+ "id": "draft-2026-12-22-crown-jewels-blood-part-1",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "two-part",
+ "part": 1,
+ "pair": "2026-12-22-crown-jewels-blood-part-2.json",
+ "music": "drive",
+ "title": "A man stole the Crown Jewels, and the King rewarded him (part 1)",
+ "lesson": "In 1671 Thomas Blood, disguised as a parson, made friends with Talbot Edwards, the keeper of the Crown Jewels in the Tower of London, and arranged a marriage between his 'nephew' and the keeper's daughter. On 9 May 1671 at 7 am he came with the 'nephew' and two other men, attacked the keeper, flattened the crown with a mallet, hid the orb in a pair of breeches and tried to saw the sceptre in half (Historic UK, World History Encyclopedia, The National Archives).",
+ "surprise": "The only man ever to try to steal Britain's Crown Jewels got in by making friends with the keeper and planning a family wedding.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "vault",
+   "camera": "punch",
+   "title": "A man stole the Crown Jewels. The King rewarded him.",
+   "highlight": [
+    "Crown",
+    "Jewels.",
+    "rewarded"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "expr": "surprised",
+     "pose": "point",
+     "pos": "right"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Crown",
+     "s": "whoosh"
+    },
+    {
+     "at": "stole",
+     "s": "impact"
+    },
+    {
+     "at": "rewarded",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "Hook: a jewelled gold crown glows on a velvet cushion behind bars; a cartoon hand snatches it on 'stole'; a royal seal thumps down on 'rewarded'. The vault setting exists; the crown on a cushion is new (the 'crown' scene type may serve).",
+   "say": "A man stole the Crown Jewels, and then the King rewarded him!"
+  },
+  {
+   "type": "story",
+   "setting": "vault",
+   "characters": [
+    {
+     "who": "tally",
+     "expr": "thinking",
+     "pose": "think",
+     "pos": "center",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "How",
+     "s": "pop"
+    },
+    {
+     "at": "Blood.",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "How do you rob the Tower of London? Meet Thomas Blood."
+  },
+  {
+   "type": "statement",
+   "kicker": "London, 1671",
+   "text": "Dressed as a parson, he befriends the keeper.",
+   "highlight": [
+    "parson,"
+   ],
+   "source": "Historic UK; World History Encyclopedia",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "parson",
+     "s": "pop"
+    },
+    {
+     "at": "friends",
+     "s": "ding"
+    },
+    {
+     "at": "Edwards.",
+     "s": "whoosh"
+    }
+   ],
+   "visual_note": "A cartoon man (the one guest, never voiced) in a black parson's hat and white collar shakes hands with a grey-haired keeper holding a ring of keys on 'parson'. New visual needed: parson disguise and keeper.",
+   "say": "It's 1671. Blood dresses up as a parson and makes friends with the old keeper of the jewels, Talbot Edwards."
+  },
+  {
+   "type": "statement",
+   "kicker": "Getting close",
+   "text": "A wedding plan: his 'nephew' and the keeper's daughter.",
+   "highlight": [
+    "wedding"
+   ],
+   "source": "The National Archives; World History Encyclopedia",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "marriage",
+     "s": "pop"
+    },
+    {
+     "at": "daughter.",
+     "s": "ding"
+    },
+    {
+     "at": "Not",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "Two wedding rings clink together on 'marriage', then crack in half on 'Not quite'. New visual needed: rings that crack.",
+   "say": "He even arranges a marriage between his 'nephew' and the keeper's daughter. Sweet, right? Not quite."
+  },
+  {
+   "type": "statement",
+   "kicker": "9 May 1671, 7 am",
+   "text": "Four men at the Jewel House.",
+   "highlight": [
+    "Four"
+   ],
+   "source": "Historic UK; World History Encyclopedia",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "seven",
+     "s": "whoosh"
+    },
+    {
+     "at": "nephew",
+     "s": "pop"
+    },
+    {
+     "at": "two",
+     "s": "pop"
+    },
+    {
+     "at": "men.",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "A clock hand snaps to 7; four silhouettes step in one by one, landing on 'Blood', 'nephew', 'two' and 'men'.",
+   "say": "On 9 May, at seven in the morning, Blood arrives with the nephew and two more men."
+  },
+  {
+   "type": "statement",
+   "kicker": "But",
+   "text": "No wedding. The keeper is knocked down.",
+   "highlight": [
+    "knocked"
+   ],
+   "source": "Historic UK; The National Archives",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "But",
+     "s": "whoosh2"
+    },
+    {
+     "at": "knock",
+     "s": "impact"
+    },
+    {
+     "at": "treasure.",
+     "s": "coin"
+    }
+   ],
+   "visual_note": "Second hook at about 15 to 18 seconds: the keeper's ring of keys drops and clatters on 'knock' (no blows shown, no blood, no weapons); the vault door swings open on 'treasure'.",
+   "say": "But nobody is here for a wedding. They knock the old keeper down and go for the treasure."
+  },
+  {
+   "type": "statement",
+   "kicker": "The Crown Jewels",
+   "text": "Crown flattened. Orb hidden. Sceptre sawn.",
+   "highlight": [
+    "flattened."
+   ],
+   "source": "Historic UK; World History Encyclopedia; HISTORY",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "flattens",
+     "s": "impact"
+    },
+    {
+     "at": "orb",
+     "s": "pop"
+    },
+    {
+     "at": "breeches.",
+     "s": "whoosh"
+    },
+    {
+     "at": "saw",
+     "s": "whoosh2"
+    }
+   ],
+   "visual_note": "Three quick beats: a mallet comes down and the crown squashes flat on 'flattens'; a gold orb drops into baggy breeches on 'breeches'; a little saw zigzags across a long gold sceptre on 'saw'. New visual needed: squash crown, orb, sceptre and saw.",
+   "say": "Blood flattens the crown with a mallet. The orb goes down a pair of breeches. And the sceptre? They try to saw it in half!"
+  },
+  {
+   "type": "statement",
+   "kicker": "Run!",
+   "text": "They run for the gate with the crown.",
+   "highlight": [
+    "gate"
+   ],
+   "source": "Historic UK; The National Archives",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "run",
+     "s": "whoosh"
+    },
+    {
+     "at": "gate",
+     "s": "impact"
+    },
+    {
+     "at": "make",
+     "s": "riser"
+    },
+    {
+     "at": "Part",
+     "s": "ding"
+    }
+   ],
+   "riser": true,
+   "visual_note": "Cliffhanger: the four silhouettes race toward a big iron gate with a bag; freeze frame on 'make it'; a gold 'PART 2' tag slides in on 'Part 2'. New visual needed: Tower gate chase.",
+   "say": "Then they run for the gate with the King's crown. Will they make it? Part 2 is next on my page."
+  },
+  {
+   "type": "end",
+   "line": "The Crown Jewels heist",
+   "cta": "Part 2 is next on my page",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "A man stole the Crown Jewels, and then the King rewarded him.\n\nIn 1671 Thomas Blood dressed as a parson, made friends with the keeper of the Crown Jewels at the Tower of London, and even arranged a marriage between his 'nephew' and the keeper's daughter. On 9 May, at 7 in the morning, he came back with the nephew and two more men. They knocked the keeper down, flattened the crown with a mallet, hid the orb in a pair of breeches and tried to saw the sceptre in half. Then they ran for the gate. Did they make it? Part 2 is next on my page.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#crownjewels",
+  "#toweroflondon",
+  "#history",
+  "#heist",
+  "#treasure"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-store-gold-safely/?utm_source=instagram&utm_medium=social&utm_campaign=tally-crown-jewels-1",
+ "sources": [
+  "Historic UK, Ben Johnson, Colonel Blood and the theft of the Crown Jewels (modified 30 Nov 2023; opened 2026-12-22 by A36 via search then fetch): \"disguised as a 'parson' went to see the Crown Jewels and became friendly with Edwards\"; \"proposed a meeting between his wealthy nephew and Edward's daughter\"; \"On 9th May 1671, 'Parson Blood' arrived at 7am. with his 'nephew' and two other men.\"; \"The crown was flattened with the mallet and stuffed into a bag, and the orb stuffed down Blood's breeches.\"; \"Blood's brother-in-law Hunt tried to saw it in half!\"; \"Blood was arrested as he tried to leave the Tower by the Iron-Gate\"; \"I'll answer to none but the King himself\"; \"Blood was not only pardoned\"; \"was given Irish lands worth £500 a year\"; Edwards \"was rewarded by the King and lived to a ripe old age\". https://www.historic-uk.com/HistoryUK/HistoryofEngland/The-Theft-of-the-Crown-Jewels/",
+  "World History Encyclopedia, Mark Cartwright, Colonel Blood & the Theft of the Crown Jewels, 24 Feb 2022 (opened 2026-12-22 by A36 via search then fetch): \"Disguised as a clergyman\"; \"He first made sure that he became friendly with Talbot Edwards\"; \"suggesting a nephew of his would make a fine husband for Edwards' daughter\"; \"The day of the heist was 9 May, the time 7 am.\"; \"That the keeper was 77 years old\"; \"took a hammer to the crown in order to flatten it\"; \"Perrot put the orb down his trousers.\"; \"Halliwell applied a saw to the sceptre\"; keeper's son \"returned home from Flanders\"; \"King Charles did indeed meet Blood.\"; \"a full royal pardon for all past crimes and a grant for land in Ireland worth an annual income of £500\"; Edwards \"struggled to gain a pension until the very end of his life\". https://www.worldhistory.org/article/1953/colonel-blood--the-theft-of-the-crown-jewels/",
+  "The National Archives (UK), Education, The King, the Crown and the Colonel (opened 2026-12-22 by A36 via search then fetch): \"In 1671 Thomas Blood was the first and only man who attempted to steal them.\"; \"He even arranged a marriage between his 'nephew' and keeper Edward's daughter.\"; \"King Charles II visited Blood in the Tower in private.\"; \"Father and son were pardoned and Blood was given a pension in August of that year.\"; \"It is not clear why Thomas Blood was treated with such generosity.\" https://www.nationalarchives.gov.uk/education/resources/the-king-the-crown-the-colonel/",
+  "HISTORY, Irish adventurer \"Colonel Blood\" steals crown jewels, May 9, 1671 (updated 27 May 2025; opened 2026-12-22 by A36 via search then fetch): \"they were caught in the act when the keeper's son showed up unexpectedly, and an alarm went out to the Tower guard\"; \"One man shoved the Royal Orb down his breeches while Blood flattened the Crown with a mallet\"; \"Blood was brought before the king.\" https://www.history.com/this-day-in-history/captain-blood-steals-crown-jewels",
+  "The National Archives (UK), Education, Attempt to steal the Crown Jewels (newsletter of 9 May 1671, SP 29/289/187; opened 2026-12-22 by A36 via search then fetch, cross-check): \"one a Clergy habit\"; \"bound wounded and gagged Mr. Edwards\"; \"Mr Edwards son coming in and finding his father in that condition pursued\"; \"2 were taken about the Iron Gate\"; \"the first and only man who attempted to steal them\". https://www.nationalarchives.gov.uk/education/resources/significant-events/attempt-to-steal-the-crown-jewels/"
+ ],
+ "notes": "Draft by A36, 2026-12-22 (16:07 Dhaka run, decisions 62 and 73), part 1 of backlog pitch 133, the next unused [two-part] after #101 (READY, building today). Ends with 'Part 2 is next on my page.' Famous name in line 1 and caption line 1: the Crown Jewels (task 202612201215). All five sources opened this run by search then fetch. 'Stole' in the hook follows HISTORY's headline ('steals crown jewels'); The National Archives says he 'attempted to steal them', and part 2 shows he was caught. 'Old keeper': WHE says he was 77. 'Four men': Historic UK (Blood, his 'nephew' and two other men); The National Archives newsletter says 5 men at about 6 am, so the time comes from Historic UK and WHE (7 am). Sources differ on who carried the orb (Historic UK: Blood; WHE: Perrot; HISTORY: 'one man') and who sawed the sceptre (Hunt or Halliwell), so the voice names nobody for those. Violence kept to 'knock down'; no stabbing on screen or in voice. Blood is the one guest, shown not voiced; the keeper appears only as part of the guest beat (A37: draw him as a silhouette if two figures count as two guests). Link: how to store gold safely (the story is about guarding treasure); part 2 links a different page."
+}

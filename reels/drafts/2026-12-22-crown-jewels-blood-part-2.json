@@ -1,0 +1,290 @@
+{
+ "id": "draft-2026-12-22-crown-jewels-blood-part-2",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "two-part",
+ "part": 2,
+ "pair": "2026-12-22-crown-jewels-blood-part-1.json",
+ "music": "drive",
+ "title": "A man stole the Crown Jewels, and the King rewarded him (part 2)",
+ "lesson": "Thomas Blood's gang was caught on 9 May 1671 when the keeper's son came home unexpectedly; Blood was arrested at the Tower's Iron Gate and would answer to none but the King. Charles II met him, pardoned him and gave him Irish lands worth £500 a year. The National Archives says it is not clear why he was treated so generously, and calls him the first and only man who attempted to steal the Crown Jewels.",
+ "surprise": "The man caught running off with the Crown Jewels was not punished: the King pardoned him and gave him land worth £500 a year, while the keeper he attacked struggled to get his pension.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "vault",
+   "camera": "punch",
+   "title": "The Crown Jewels thief: did he get away?",
+   "highlight": [
+    "Crown",
+    "Jewels"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "expr": "surprised",
+     "pose": "point",
+     "pos": "right"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Crown",
+     "s": "whoosh"
+    },
+    {
+     "at": "ran.",
+     "s": "whoosh2"
+    },
+    {
+     "at": "away?",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "3-second recap: fast replay of part 1 (parson hat, flattened crown, orb in breeches, the run for the gate) as a strip of snapshots on 'grabbed', ending on a '?' over the gate on 'away'. New visual needed: recap strip.",
+   "say": "Last time, a fake parson grabbed the Crown Jewels and ran. Did he get away?"
+  },
+  {
+   "type": "statement",
+   "kicker": "Bad timing",
+   "text": "The keeper's son comes home.",
+   "highlight": [
+    "son"
+   ],
+   "source": "HISTORY; World History Encyclopedia",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "son",
+     "s": "pop"
+    },
+    {
+     "at": "unexpectedly,",
+     "s": "impact"
+    },
+    {
+     "at": "alarm",
+     "s": "whoosh2"
+    }
+   ],
+   "visual_note": "A door bursts open on 'son'; a big brass bell swings and rings on 'alarm'. New visual needed: alarm bell.",
+   "say": "No! The keeper's son turns up unexpectedly, and the alarm goes out."
+  },
+  {
+   "type": "statement",
+   "kicker": "The Iron Gate",
+   "text": "Caught at the gate.",
+   "highlight": [
+    "Caught"
+   ],
+   "source": "Historic UK; The National Archives",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "caught",
+     "s": "impact"
+    },
+    {
+     "at": "Iron",
+     "s": "whoosh"
+    },
+    {
+     "at": "Gate.",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "The iron gate slams shut with a clang on 'Gate'; the bag drops and the flattened crown slides out.",
+   "say": "Blood is caught as he tries to leave the Tower by the Iron Gate."
+  },
+  {
+   "type": "statement",
+   "kicker": "His one demand",
+   "text": "\"None but the King himself.\"",
+   "highlight": [
+    "King"
+   ],
+   "source": "Historic UK",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "none",
+     "s": "pop"
+    },
+    {
+     "at": "King",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "A tiny cartoon crown pops above the words on 'King'.",
+   "say": "And he says: I'll answer to none but the King himself!"
+  },
+  {
+   "type": "statement",
+   "kicker": "King Charles II",
+   "text": "The King meets the thief.",
+   "highlight": [
+    "meets"
+   ],
+   "source": "The National Archives; World History Encyclopedia",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "Charles",
+     "s": "whoosh"
+    },
+    {
+     "at": "private.",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "A curtain closes around two chairs on 'private' (the King shown only as a crown above a chair, so Blood stays the one guest).",
+   "say": "And it works. King Charles the Second really meets him, in private."
+  },
+  {
+   "type": "statement",
+   "kicker": "The twist",
+   "text": "Pardoned. And Irish lands worth £500 a year.",
+   "highlight": [
+    "Pardoned."
+   ],
+   "source": "Historic UK; World History Encyclopedia",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "get?",
+     "s": "pop"
+    },
+    {
+     "at": "pardon,",
+     "s": "impact"
+    },
+    {
+     "at": "Ireland",
+     "s": "whoosh"
+    },
+    {
+     "at": "year!",
+     "s": "coin"
+    }
+   ],
+   "visual_note": "A royal seal stamps 'PARDONED' on 'pardon'; a map of Ireland lights up gold on 'Ireland'; coins tick up to '£500 a year' on 'year'. New visual needed: seal stamp and Ireland map.",
+   "say": "So what does he get? A pardon, and lands in Ireland worth five hundred pounds a year!"
+  },
+  {
+   "type": "statement",
+   "kicker": "And the keeper?",
+   "text": "He struggled to get his own pension.",
+   "highlight": [
+    "pension."
+   ],
+   "source": "World History Encyclopedia",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "keeper",
+     "s": "whoosh"
+    },
+    {
+     "at": "pension",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "The grey-haired keeper's silhouette holds out an empty purse on 'pension'.",
+   "say": "And the old keeper they knocked down? He struggled for the rest of his life to get his own pension."
+  },
+  {
+   "type": "statement",
+   "kicker": "Why?",
+   "text": "\"It is not clear why.\" The National Archives",
+   "highlight": [
+    "not",
+    "clear"
+   ],
+   "source": "The National Archives",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "Why",
+     "s": "pop"
+    },
+    {
+     "at": "clear.",
+     "s": "impact"
+    },
+    {
+     "at": "only",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "A big gold question mark over the crown on 'Why'; the words 'FIRST AND ONLY' stamp in on 'only'.",
+   "say": "Why so generous? The National Archives says it isn't clear. Blood was the first and only man who tried to steal the Crown Jewels."
+  },
+  {
+   "type": "end",
+   "line": "Caught, then rewarded",
+   "cta": "Follow for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "The man who grabbed the Crown Jewels was caught at the gate. Then the King rewarded him.\n\nOn 9 May 1671 the keeper's son came home unexpectedly and raised the alarm. Thomas Blood was arrested at the Tower's Iron Gate and said he would answer to none but the King himself. King Charles II met him in private, pardoned him and gave him lands in Ireland worth £500 a year. The keeper struggled for years to get his own pension. The National Archives says it is not clear why Blood was treated so generously. He was the first and only man who tried to steal the Crown Jewels.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#crownjewels",
+  "#toweroflondon",
+  "#history",
+  "#heist",
+  "#london"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-the-uk/?utm_source=instagram&utm_medium=social&utm_campaign=tally-crown-jewels-2",
+ "sources": [
+  "Historic UK, Ben Johnson, Colonel Blood and the theft of the Crown Jewels (modified 30 Nov 2023; opened 2026-12-22 by A36 via search then fetch): \"disguised as a 'parson' went to see the Crown Jewels and became friendly with Edwards\"; \"proposed a meeting between his wealthy nephew and Edward's daughter\"; \"On 9th May 1671, 'Parson Blood' arrived at 7am. with his 'nephew' and two other men.\"; \"The crown was flattened with the mallet and stuffed into a bag, and the orb stuffed down Blood's breeches.\"; \"Blood's brother-in-law Hunt tried to saw it in half!\"; \"Blood was arrested as he tried to leave the Tower by the Iron-Gate\"; \"I'll answer to none but the King himself\"; \"Blood was not only pardoned\"; \"was given Irish lands worth £500 a year\"; Edwards \"was rewarded by the King and lived to a ripe old age\". https://www.historic-uk.com/HistoryUK/HistoryofEngland/The-Theft-of-the-Crown-Jewels/",
+  "World History Encyclopedia, Mark Cartwright, Colonel Blood & the Theft of the Crown Jewels, 24 Feb 2022 (opened 2026-12-22 by A36 via search then fetch): \"Disguised as a clergyman\"; \"He first made sure that he became friendly with Talbot Edwards\"; \"suggesting a nephew of his would make a fine husband for Edwards' daughter\"; \"The day of the heist was 9 May, the time 7 am.\"; \"That the keeper was 77 years old\"; \"took a hammer to the crown in order to flatten it\"; \"Perrot put the orb down his trousers.\"; \"Halliwell applied a saw to the sceptre\"; keeper's son \"returned home from Flanders\"; \"King Charles did indeed meet Blood.\"; \"a full royal pardon for all past crimes and a grant for land in Ireland worth an annual income of £500\"; Edwards \"struggled to gain a pension until the very end of his life\". https://www.worldhistory.org/article/1953/colonel-blood--the-theft-of-the-crown-jewels/",
+  "The National Archives (UK), Education, The King, the Crown and the Colonel (opened 2026-12-22 by A36 via search then fetch): \"In 1671 Thomas Blood was the first and only man who attempted to steal them.\"; \"He even arranged a marriage between his 'nephew' and keeper Edward's daughter.\"; \"King Charles II visited Blood in the Tower in private.\"; \"Father and son were pardoned and Blood was given a pension in August of that year.\"; \"It is not clear why Thomas Blood was treated with such generosity.\" https://www.nationalarchives.gov.uk/education/resources/the-king-the-crown-the-colonel/",
+  "HISTORY, Irish adventurer \"Colonel Blood\" steals crown jewels, May 9, 1671 (updated 27 May 2025; opened 2026-12-22 by A36 via search then fetch): \"they were caught in the act when the keeper's son showed up unexpectedly, and an alarm went out to the Tower guard\"; \"One man shoved the Royal Orb down his breeches while Blood flattened the Crown with a mallet\"; \"Blood was brought before the king.\" https://www.history.com/this-day-in-history/captain-blood-steals-crown-jewels",
+  "The National Archives (UK), Education, Attempt to steal the Crown Jewels (newsletter of 9 May 1671, SP 29/289/187; opened 2026-12-22 by A36 via search then fetch, cross-check): \"one a Clergy habit\"; \"bound wounded and gagged Mr. Edwards\"; \"Mr Edwards son coming in and finding his father in that condition pursued\"; \"2 were taken about the Iron Gate\"; \"the first and only man who attempted to steal them\". https://www.nationalarchives.gov.uk/education/resources/significant-events/attempt-to-steal-the-crown-jewels/"
+ ],
+ "notes": "Draft by A36, 2026-12-22 (16:07 Dhaka run), part 2 of backlog pitch 133. Pair: 2026-12-22-crown-jewels-blood-part-1.json; A39 marks both READY together. Opens with a 3-second recap (decision 62); famous name (Crown Jewels) in line 1 and caption line 1. All five sources opened this run by search then fetch. Keeper's son and alarm: HISTORY ('showed up unexpectedly, and an alarm went out'), WHE, TNA newsletter. Iron Gate and 'none but the King himself': Historic UK. 'In private': TNA ('visited Blood in the Tower in private'); Historic UK says he was questioned at the Palace, so the voice names no place. Pardon and £500 a year of Irish land: Historic UK and WHE; TNA says 'pardoned' and 'a pension'. FOR A39: the keeper's pension line rests on WHE only ('struggled to gain a pension until the very end of his life'); Historic UK says Edwards 'was rewarded by the King and lived to a ripe old age'. If A39 judges the two in conflict, cut scene 7's say to 'And the old keeper they knocked down? He had to fight for his own pension.' or drop the scene and add 10 words to scene 8. 'First and only man who tried': TNA in past tense, no 'to this day' claim (A39, 19 Dec). The King is shown only as a crown over a chair, so Blood stays the single guest. Link: how to buy gold in the UK (the story is set in London); part 1 links how to store gold safely."
+}
