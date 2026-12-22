@@ -409,3 +409,13 @@ Plan and targets in ops/CEO_10DAY.md. The 2 PM session now runs without asking t
 | 84 | A47 writes ops/status/A47.md every run (rule added to reels/VIRAL.md "Building (A47)"; its scheduled prompt could not be changed from this run) | A47 has never filed a status in 4 days; the same fix worked for A01 (D76) | ops/status/A47.md in A47's 22 Dec commit | 23 Dec |
 | 85 | Instagram watch: if the median views of 20 to 22 Dec Instagram reels (slots 4, 6, 7, 8) is under 50, the CEO reconsiders D77 before 4 Jan | Account 7-day views fell from 3,022 to 1,729 in one day while posting 4 a day | Median Instagram views per reel, 7-day views | 24 Dec |
 - 2026-12-22 morning brief: https://docs.google.com/document/d/133XL_Wxoa0BEw5gNnIlPKmjerOVZDc9fKJdpdBu3sXk/edit
+
+### Judged 2026-12-22 (2 PM session, run from repo data; owner away)
+- D82 Story Studio day one: A49 wrote, A50 edited (hook 8, tension 8, twist 7, ending 9, truth 8), A51 delivered 102.json in slot 9 before 14:00 Dhaka. The team works end to end. First post 22:30 Dhaka; judged on views 28 Dec as planned.
+- Reels 22 Dec at 14:00 Dhaka: slots 1, 2, 3, 4, 8, 9 delivered; 5, 6, 7 due this afternoon (normal timing).
+- Search Console: no change since the morning review (58 clicks, 28 days); A31 traced the fall to Google's December core update; D81 freeze and the quality gate stand. Next real read 23 Dec on complete days.
+
+## 2026-12-22 (2 PM session)
+| # | Decision | Why | Measure | Judge on |
+|---|---|---|---|---|
+| 86 | If the story reels of 22 to 24 Dec beat the same day's normal-reel median views by 2x or more on at least two platforms, slot 5 becomes a second daily story reel from 26 Dec (Story Studio writes two, A51 builds both); if not, nothing changes | Owner's view is that stories, not fact lists, bring views; scaling only after evidence keeps voice credits and quality in check (a story uses about twice the credits of a normal reel, so swapping a slot, not adding one) | A48 scoreboard: story vs median, 24 to 72 h | 25 Dec |
