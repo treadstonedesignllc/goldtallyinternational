@@ -3,18 +3,18 @@
   "BD": {
     "currency": "BDT",
     "body": "Bangladesh Jewellers Association (BAJUS)",
-    "source_url": "https://www.dhakatribune.com/business/428000/gold-becomes-cheaper-by-tk3-150-per-bhori",
+    "source_url": "https://bdnews24.com/business/d4densjcw1",
     "sources": [
-      "https://www.dhakatribune.com/business/428000/gold-becomes-cheaper-by-tk3-150-per-bhori",
-      "https://tob.news/bajus-announces-fresh-reduction-in-gold-rates/"
+      "https://bdnews24.com/business/d4densjcw1",
+      "https://www.dhakatribune.com/bangladesh/428256/gold-gets-cheaper-by-tk3-149-a-bhori"
     ],
-    "announced": "2026-12-19",
-    "updated": "2026-12-19T11:25:00Z",
+    "announced": "2026-12-22",
+    "updated": "2026-12-22T19:40:00Z",
     "gold": {
-      "22": 17460,
-      "21": 16675,
-      "18": 14325,
-      "trad": 11675
+      "22": 17190,
+      "21": 16420,
+      "18": 14105,
+      "trad": 11495
     },
     "silver": {
       "22": 275,
@@ -47,16 +47,15 @@
   "PK": {
     "currency": "PKR",
     "body": "All Pakistan Sarafa Gems and Jewellers Association",
-    "source_url": "https://www.nation.com.pk/21-Dec-2026/gold-prices-decline-rs-700-per-tola",
-    "announced": "2026-12-21",
-    "updated": "2026-12-21T13:32:00Z",
+    "source_url": "https://www.24newshd.tv/22-Dec-2026/gold-price-plummets-rs5-900-per-tola-pakistan",
+    "announced": "2026-12-22",
+    "updated": "2026-12-22T19:40:00Z",
     "gold": {
-      "24": 33226,
-      "22": 30457
+      "24": 32720,
+      "22": 29994
     },
     "sources": [
-      "https://www.nation.com.pk/21-Dec-2026/gold-prices-decline-rs-700-per-tola",
-      "https://pakobserver.net/gold-price-in-pakistan-drops-to-rs3-87-lac-per-tola-december-21-2026/"
+      "https://www.24newshd.tv/22-Dec-2026/gold-price-plummets-rs5-900-per-tola-pakistan"
     ]
   },
   "AE": {

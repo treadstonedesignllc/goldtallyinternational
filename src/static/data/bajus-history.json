@@ -4,7 +4,7 @@
  "unit": "BDT per bhori (vori), 11.664 g",
  "vat": "Included (fixed Tk 2,500 per bhori since 18 June 2026)",
  "coverage_from": "2026-06-20",
- "checked": "2026-12-19",
+ "checked": "2026-12-22",
  "license": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",
  "credit": "Source: Gold Tally International, https://www.goldtallyinternational.com/guides/bajus-gold-price-history/",
  "rows": [
@@ -1498,6 +1498,26 @@
     }
    ],
    "note": "22K down Tk 3,150 from Tk 206,803 (11 Dec 17:15). Effective 10:00 per Times of Bangladesh. Silver unchanged per Dhaka Tribune (UNB)."
+  },
+  {
+   "effective": "2026-12-22",
+   "k22": 200504,
+   "k21": 191523,
+   "k18": 164521,
+   "trad": 134078,
+   "sources": [
+    {
+     "publisher": "bdnews24",
+     "title": "Gold prices drop twice in three days",
+     "url": "https://bdnews24.com/business/d4densjcw1"
+    },
+    {
+     "publisher": "Dhaka Tribune",
+     "title": "Gold gets cheaper by Tk3,149 a bhori",
+     "url": "https://www.dhakatribune.com/bangladesh/428256/gold-gets-cheaper-by-tk3-149-a-bhori"
+    }
+   ],
+   "note": "22K down Tk 3,149 from Tk 203,653 (19 Dec). Effective Tuesday morning, 22 Dec, per bdnews24; no clock time reported. The Business Standard (UNB) report of the same day gives the old 21K, 18K and traditional rates as the new ones; bdnews24 and Dhaka Tribune agree on the figures used here."
   }
  ]
 }
