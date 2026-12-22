@@ -96,5 +96,5 @@
 - The Iron Crown has no iron in it (99.json, delivered 2026-12-22 slot 2)
 - Her gold engagement ring cost her a finger (100.json, delivered 2026-12-22 slot 8)
 - The gold in Klimt's The Kiss is real (101.json, delivered 2026-12-22 slot 3)
-- IN PROGRESS 2026-12-22 slot 9: He found a ship of gold. Then he vanished
+- He found a ship of gold. Then he vanished (102.json, delivered 2026-12-22 slot 9)
 - Your gold ring can still give you a nickel allergy (103.json, delivered 2026-12-22 slot 4)
