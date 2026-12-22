@@ -15765,7 +15765,7 @@ function drawShipgold(o, sc, lt) {
     const bq = prog(lt, s0 - .3, .3), bounce = sgHit(lt, s0, .25);
     o.bars.setAttribute("transform", "translate(" + (700 * (1 - bq * bq) - 10 * bounce).toFixed(1) + " 0)");
     const mq = eb(prog(lt, f0 - .2, .4)); o.meter.setAttribute("opacity", clamp(mq * 1.5, 0, 1).toFixed(2)); o.meter.setAttribute("transform", "translate(785 355) scale(" + (.4 + .6 * clamp(mq, 0, 1.1)).toFixed(3) + ") translate(-785 -355)");
-    const days = Math.max(1, Math.floor(prog(lt, f0 + .6, 3) * 40) + 1); sgCount(o.fine, "$" + (days * 1000).toLocaleString("en-US"));
+    sgCount(o.fine, "$1,000"); svPulse(o.fine, lt, f0 + .3, 785, 355, .18);
     popIn(o.tYear, eb(prog(lt, y0 - .1, .45)), 260, 62);
     popIn(o.tUntil, eb(prog(lt, s0 + .3, .45)), 330, 640);
     return;
