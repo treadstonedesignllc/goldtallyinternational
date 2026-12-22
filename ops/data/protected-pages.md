@@ -41,3 +41,24 @@ Source: ops/data/gsc/latest.json, checked_at 2026-12-21T10:49Z, top_pages_28d (2
 | 1 | 27 | 12.7 | /guides/gold-rate-in-sharjah-today/ |
 | 1 | 25 | 6.6 | /guides/bajus-gold-price-history/ |
 | 1 | 14 | 32.4 | /guides/how-to-buy-gold-online-safely/ |
+
+## Near-click pages (CEO decision 89, 22 Dec 2026, owner's concern)
+Pages on Google's first page (position 12 or better) with 30 or more impressions and no click yet. Same freeze as above until 4 Jan 2027: no title, meta description or H1 change. They are closest to their first click; rewriting them resets Google's tests. A41 adds a page here when a later pull puts it in this band.
+
+| Clicks | Impressions | Position | Page |
+|---:|---:|---:|---|
+| 0 | 12231 | 7.2 | /gold-price/brl/ |
+| 0 | 1659 | 11.1 | /gold-price/usd/ |
+| 0 | 960 | 8.7 | /gold-price/php/ |
+| 0 | 150 | 8.1 | /bn/guides/zakat-on-gold-explained/ |
+| 0 | 137 | 5.5 | /gold-market-report/2026-12-15/ |
+| 0 | 104 | 8.2 | /guides/how-to-declare-gold-at-customs/ |
+| 0 | 102 | 9.2 | /guides/how-to-buy-gold-in-bangladesh/ |
+| 0 | 94 | 11.6 | /guides/gold-rate-in-chennai-today/ |
+| 0 | 69 | 9.0 | /guides/gold-rate-in-chattogram-today/ |
+| 0 | 65 | 8.5 | /guides/reserve-bank-of-australia-gold-sale/ |
+| 0 | 53 | 10.8 | /guides/how-to-buy-gold-in-vietnam/ |
+| 0 | 52 | 7.9 | /guides/how-to-buy-gold-in-the-philippines/ |
+| 0 | 50 | 6.5 | /gold-market-report/2026-12-08/ |
+| 0 | 50 | 9.3 | /gold-market-report/2026-12-09/ |
+| 0 | 43 | 8.8 | /gold-market-report/2026-12-14/ |
