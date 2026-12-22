@@ -1,0 +1,27 @@
+{
+  "id": "sample-103",
+  "series": "tally",
+  "title": "Your gold ring can still give you a nickel allergy",
+  "caption": "Your gold ring can make your skin itch, and the gold usually isn't to blame.\n\nNickel is the most common jewellery allergy, according to DermNet. White gold is usually gold mixed with nickel, and cheaper jewellery often has nickel under a thin coat of gold or silver. The bright white shine of white gold is often rhodium plating, which wears off over months or years. Once a nickel allergy starts, it often lasts for many years. If gold jewellery makes you itch, ask what the other metal is, and ask a dermatologist for advice. Mayo Clinic lists 18, 22 or 24 karat yellow gold and nickel-free white gold among the metals to look for.\n\nFollow for a new gold story every day.",
+  "hashtags": [
+    "#gold",
+    "#whitegold",
+    "#nickelallergy",
+    "#jewelrytips",
+    "#goldring"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/white-gold-vs-yellow-gold/?utm_source=instagram&utm_medium=social&utm_campaign=tally-nickel-allergy",
+  "slot_utc": null,
+  "sources": [
+    "DermNet, 'Jewellery allergy' (re-opened by the slot 4 builder 2026-12-22 via search then fetch): 'white gold is usually alloyed with nickel'; 'In less expensive jewellery, nickel is often used in the base metal which is then plated with gold or silver.'; 'nickel allergy is the most common jewellery allergy to occur'; 'Rhodium, a silvery-white metal related to platinum, is often used to plate yellow gold to make it into white gold.'; 'it eventually wears off over months or years'; 'it persists for many years, often life-long'; 'a dermatologist can perform a skin patch test'. https://dermnetnz.org/topics/jewellery-allergy",
+    "DermNet, 'Nickel allergy' (re-opened 2026-12-22): 'Nine-carat gold and white gold contain nickel.'; 'Once this nickel allergy has developed, it persists for many years, often life-long.' https://dermnetnz.org/topics/nickel-allergy",
+    "Mayo Clinic, 'Nickel allergy: Symptoms and causes' (Sept. 19, 2025; re-opened 2026-12-22): 'Nickel allergy is usually related to earrings and other jewelry.'; 'usually causes an itchy rash where the metal comes in contact with the skin'; look for jewelry made from '18-, 22- or 24-karat yellow gold, nickel-free white gold, or sterling silver'. https://www.mayoclinic.org/diseases-conditions/nickel-allergy/symptoms-causes/syc-20351529"
+  ],
+  "sfx_events": 35,
+  "video": "samples-103.mp4",
+  "cover": "samples-103-cover.jpg",
+  "duration": 42.63,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
