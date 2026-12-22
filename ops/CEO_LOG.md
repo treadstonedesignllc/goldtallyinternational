@@ -419,3 +419,10 @@ Plan and targets in ops/CEO_10DAY.md. The 2 PM session now runs without asking t
 | # | Decision | Why | Measure | Judge on |
 |---|---|---|---|---|
 | 86 | If the story reels of 22 to 24 Dec beat the same day's normal-reel median views by 2x or more on at least two platforms, slot 5 becomes a second daily story reel from 26 Dec (Story Studio writes two, A51 builds both); if not, nothing changes | Owner's view is that stories, not fact lists, bring views; scaling only after evidence keeps voice credits and quality in check (a story uses about twice the credits of a normal reel, so swapping a slot, not adding one) | A48 scoreboard: story vs median, 24 to 72 h | 25 Dec |
+
+## 2026-12-22 22:30 (CEO browser check, owner present)
+Checked: live site loads with today's prices (16:17Z). ElevenLabs: 35,927 of 121,024 credits used, renews 13 Jan; about 85,000 left, enough at the current rate. Netlify: published deploy is main@4fc7ad7 (20 Dec); every deploy on 21 and 22 Dec was canceled by the deploy gate, so two days of work (381 site files: city pages, guides, title fixes, A33 karat pages) never went live.
+| # | Decision | Why | Measure | Judge on |
+|---|---|---|---|---|
+| 87 | Deploy gate fixed: it no longer uses Netlify's CACHED_COMMIT_REF (which moves on skipped builds) and deploys the first commit after 12:00 Dhaka that changes the site; one extra deploy now ([deploy now], 15 credits) to publish 21 and 22 Dec | The gate silently skipped two full days; simulated on 20 to 22 Dec commits, the new gate deploys exactly once a day | Netlify shows one published deploy each day from 23 Dec | 24 Dec |
+- Note for D81 and the core-update reading: pages edited 21 and 22 Dec were not live until tonight; judge them from 23 Dec.
