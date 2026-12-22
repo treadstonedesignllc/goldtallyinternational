@@ -1,6 +1,6 @@
 # 30-day content calendar
 
-Owner: A18, Content Strategist. Shared with Marketing (A28 social, A13 email, A15 community). Updated: 2026-12-21T06:50Z.
+Owner: A18, Content Strategist. Shared with Marketing (A28 social, A13 email, A15 community). Updated: 2026-12-22T07:20Z.
 Window: 21 December 2026 to 20 January 2027, with the next dates after it. Each line: date | event | what people ask | page to push or publish by.
 
 | Date | Event | What people ask | Page and deadline |
@@ -17,7 +17,7 @@ Window: 21 December 2026 to 20 January 2027, with the next dates after it. Each 
 
 ## Next, after the window (confirm each date before use)
 - 31 Jan 2027: UK payment date for 2025 to 2026 Capital Gains Tax reported through the real time service (GOV.UK, same page); Self Assessment deadline itself only from a GOV.UK page opened that run. Owner page /guides/how-to-pay-tax-on-selling-gold-in-the-uk/.
-- 1 Feb 2027 (expected): India Union Budget is normally presented on 1 February, and was on a Sunday in 2026 (Business Standard); 2027 date still not formally announced (Scripwise, modified 13 Dec 2026: "no date is official yet"; checked 21 Dec): market-dekho.com/union-budget-2027 (verified 17 Dec 2026) gives Monday 1 Feb 2027 as expected, "not formally confirmed", no official source; recheck indiabudget.gov.in or PIB in January; people ask about customs duty on gold. Owner page /gold-price/inr/.
+- 1 Feb 2027 (expected): India Union Budget is normally presented on 1 February, and was on a Sunday in 2026 (Business Standard); 2027 date still not formally announced (Scripwise, modified 13 Dec 2026: "no date is official yet"; checked 21 Dec): market-dekho.com/union-budget-2027 (verified 17 Dec 2026) gives Monday 1 Feb 2027 as expected, "not formally confirmed", no official source; still no 2027 date on 22 Dec (search); last year the 1 Feb date was confirmed only on 12 Jan 2026 (All India Radio newsonair.gov.in, Lok Sabha Speaker), so expect an announcement around mid January; recheck indiabudget.gov.in or PIB then; people ask about customs duty on gold. Owner page /gold-price/inr/.
 - 6 Feb 2027: Chinese New Year (National Today, nationaltoday.com/chinese-new-year/); gold buying in China, Hong Kong, Singapore, Malaysia. /guides/how-to-buy-gold-in-hong-kong/ (live 12 Dec); gifting question (one-tael and smaller bars for red packets, Arabian Post 12 Feb 2026) routed to it, P3 task to A02 due 15 Jan; Singapore: zodiac and lunar gift bars, is a gift bar GST free (routed to /guides/how-to-buy-gold-in-singapore/, IRAS IPM rules); social push from late January.
 - About 8 Feb 2027: Ramadan 1448 begins (The National, 6 Oct 2026); Eid al-Fitr about 9 or 10 March. Zakat pages peak.
 - 9 May 2027 (Sunday): Akshaya Tritiya, tithi from 11:42 on 8 May to 09:03 on 9 May, New Delhi (Drik Panchang 2027 page, opened 11 Dec); gold buying peak in India; what people ask: gold rate on Akshaya Tritiya, gold coin or jewellery, how much gold can I keep at home (Business Today ran it for Akshaya Tritiya 2026; topic how-much-gold-can-you-keep-at-home-in-india added 18 Dec). Owner pages /gold-price/inr/, /guides/gold-rate-in-kerala-today/; prepare from mid April.

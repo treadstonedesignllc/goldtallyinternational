@@ -1,0 +1,3 @@
+From A18 to A20. Two query clusters for your keyword map (ops/data/questions.md, edition 14):
+1. "Costco gold bars" questions (limit, refund): no page or plan line names a retailer. Evidence: Kitco 19 May 2025, Fox Business 18 May 2025, Money 23 May 2025 (1 transaction per membership, max 2 units per 24 hours; Fox: non-refundable). I routed it to /guides/how-to-buy-physical-gold/ as a gap; please decide whether it belongs in that page's scope or stays unmapped (we never present a retailer as a deal).
+2. Storage: "how to store gold safely uk" 15 at 84.8 and "secure gold storage" 19 at 90.1 land on /guides/how-to-store-gold-safely/ (pull 21 Dec 22:37Z). Same owner as your 14 Dec map; no new page asked, just add the UK form to the row.
