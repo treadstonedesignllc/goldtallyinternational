@@ -237,7 +237,7 @@ def bdt_page():
 <li><a href="/bn/my-gold/">আমার Gold ভল্ট</a>: ভরি, আনা, রতিতে প্রতিটি গহনা যোগ করুন, BAJUS রেটে মোট মূল্য দেখুন। বাংলায় ব্যবহার করা যায়।</li>
 <li><a href="/gold-price/bdt/">Gold price in Bangladesh</a>: এই পাতার ইংরেজি সংস্করণ।</li>
 <li><a href="/guides/gold-rate-in-dhaka-today/">Gold rate in Dhaka</a> ও <a href="/guides/gold-rate-in-chattogram-today/">Gold rate in Chattogram</a>: শহরের বাজার ও দোকানের তথ্য (ইংরেজিতে)।</li>
-<li><a href="/guides/how-to-buy-gold-in-bangladesh/">How to buy gold in Bangladesh</a>: কেনার আগে কী দেখবেন (ইংরেজিতে)।</li>
+<li><a href="/bn/guides/how-to-buy-gold-in-bangladesh/">বাংলাদেশে Gold কেনার নিয়ম</a>: ভ্যাট, মজুরি, রসিদ আর বিক্রিতে কত কাটে। বাংলায়।</li>
 <li><a href="/bn/guides/zakat-on-gold-explained/">Gold এর যাকাত</a>: সাড়ে সাত ভরি নিসাব, ক্যারেট অনুযায়ী হিসাব ও উদাহরণ। বাংলায়।</li>
 <li><a href="/bn/guides/bringing-gold-to-bangladesh/">বিদেশ থেকে কত Gold আনা যায়</a>: ১০০ গ্রাম গহনা শুল্কমুক্ত, ১১৭ গ্রাম বারে ভরিপ্রতি ৫,০০০ টাকা শুল্ক। বাংলায়।</li>
 <li><a href="/tools/zakat-on-gold-calculator/">যাকাত ক্যালকুলেটর</a>: Gold এর যাকাত হিসাব (ইংরেজিতে)।</li>
@@ -266,6 +266,7 @@ def home_page():
         ("/bn/guides/zakat-on-gold-explained/", "Gold এর যাকাত", "কত ভরি Gold থাকলে যাকাত, ২২ ও ২১ ক্যারেটে নিসাব, আর BAJUS রেটে উদাহরণ। বাংলায়।"),
         ("/tools/zakat-on-gold-calculator/", "যাকাত ক্যালকুলেটর", "Gold বা রুপার নিসাব ধরে ২.৫% যাকাত, প্রতিটি ধাপ দেখানো। ইংরেজিতে।"),
         ("/bn/guides/bringing-gold-to-bangladesh/", "বিদেশ থেকে Gold আনা", "বছরে একবার ১০০ গ্রাম গহনা শুল্কমুক্ত আর ১১৭ গ্রামের বার, শুল্ক ও ঘোষণার নিয়ম। বাংলায়।"),
+        ("/bn/guides/how-to-buy-gold-in-bangladesh/", "Gold কেনার নিয়ম", "BAJUS রেট, দামের ভেতরে ভ্যাট, মজুরি, রসিদ আর বিক্রিতে কত কাটে। বাংলায়।"),
         ("/tools/gold-unit-converter/", "একক রূপান্তর", "গ্রাম, তোলা, ট্রয় আউন্স ও আরও একক। ইংরেজিতে।"),
     ]
     cards = "".join(f'<a class="tcard" href="{h}"><h3>{n}</h3><p>{d}</p><span class="go arrow">খুলুন </span></a>' for h, n, d in tools)
@@ -551,7 +552,7 @@ def baggage_page():
 <li><a href="/bn/my-gold/">আমার Gold ভল্ট</a>: আনা গহনা ভরি, আনা, রতিতে যোগ করে মোট মূল্য দেখুন। বাংলায়।</li>
 <li><a href="/bn/guides/zakat-on-gold-explained/">Gold এর যাকাত</a>: সাড়ে সাত ভরি নিসাব আর হিসাবের উদাহরণ। বাংলায়।</li>
 <li><a href="/guides/dubai-gold-customs-allowance/">Dubai gold customs allowance</a>: দুবাই থেকে Gold নিয়ে যাওয়ার নিয়ম (ইংরেজিতে)।</li>
-<li><a href="/guides/how-to-buy-gold-in-bangladesh/">How to buy gold in Bangladesh</a>: দেশে কেনার আগে কী দেখবেন (ইংরেজিতে)।</li>
+<li><a href="/bn/guides/how-to-buy-gold-in-bangladesh/">বাংলাদেশে Gold কেনার নিয়ম</a>: দেশে কেনার আগে কী দেখবেন। বাংলায়।</li>
 <li><a href="/guides/bringing-gold-to-bangladesh/">Gold allowance in Bangladesh</a>: এই পাতার ইংরেজি সংস্করণ।</li>
 </ul>
 {sources_html(SRC_BAGGAGE)}</div></div></div></section>'''
@@ -565,11 +566,138 @@ def baggage_page():
          alt_of="/guides/bringing-gold-to-bangladesh/")
 
 
+# Bangla buying guide (A12, 22 Dec 2026). Sources opened 22 Dec via search then fetch: Daily Star 30 Jun 2026
+# (fixed VAT Tk 2,500 per bhori on gold, 5% capital gains tax on gold sale profits), UNB 18 Jun 2026 (VAT inclusive
+# BAJUS prices from 18 Jun 10:00, no separate VAT on gold, making charge by design), Dhaka Tribune 19 Dec 2026
+# (rates, 9% exchange and 15% sale deduction on the price excluding making charge and stones), Financial Express
+# 31 Oct 2026 (NBR: BIN before new gold-dealing licences). FE 2023 guidelines opened 18 Dec (receipt with seller NID).
+SRC_BUY = [
+    ("The Daily Star: Govt fixes flat VAT on gold, diamonds, silver, ৩০ জুন ২০২৬", "https://www.thedailystar.net/business/news/govt-fixes-flat-vat-gold-diamonds-silver-4212521"),
+    ("UNB: Gold ornament prices fall as BAJUS adopts new VAT inclusive pricing system, ১৮ জুন ২০২৬", "https://unb.com.bd/category/Business/gold-ornament-prices-fall-as-bajus-adopts-new-vat-inclusive-pricing-system/188524"),
+    ("ঢাকা ট্রিবিউন: Gold becomes cheaper by Tk3,150 per bhori, ১৯ ডিসেম্বর ২০২৬", "https://www.dhakatribune.com/business/428000/gold-becomes-cheaper-by-tk3-150-per-bhori"),
+    ("দ্য ফিন্যান্সিয়াল এক্সপ্রেস: NBR takes DCs onboard to tighten jewellery oversight for VAT netting, ৩১ অক্টোবর ২০২৬", "https://thefinancialexpress.com.bd/trade/nbr-takes-dcs-onboard-to-tighten-jewellery-oversight-for-vat-netting"),
+    SRC_FE_GUIDE,
+    SRC_BAJUS,
+]
+
+
+def buy_page():
+    v = _vori_rates()
+    when = bn_date(BD_DATE)
+    k22 = v["22"]
+    vat_share = 2500 / k22 * 100
+    rows = "".join(f'<tr><th scope="row">{lab}</th><td>{bn_num(v[k])} টাকা</td><td>{bn_num(v[k] / VORI)} টাকা</td><td>{bn_num(v[k] / 16)} টাকা</td></tr>'
+                   for k, lab in GRADES_BN[:3] if k in v)
+    if "trad" in BD["gold"]:
+        tv = round(BD["gold"]["trad"] * VORI)
+        try:
+            r = json.load(open(os.path.join(HERE, "..", "src", "static", "data", "bajus-history.json"), encoding="utf-8"))["rows"][-1]
+            if r["effective"] == BD["announced"]:
+                tv = r["trad"]
+        except Exception:
+            pass
+        rows += f'<tr><th scope="row">সনাতন পদ্ধতি</th><td>{bn_num(tv)} টাকা</td><td>{bn_num(tv / VORI)} টাকা</td><td>{bn_num(tv / 16)} টাকা</td></tr>'
+    # Worked bill: a 4 ana 22K ring and a 1 bhori 22K chain, with an example making charge.
+    ring = k22 / 4
+    mk = 3000
+    chain = k22
+    mk2 = 10000
+    ex_d, sale_d = 9, 15
+    steps = [
+        ("আজকের BAJUS রেট দেখে নিন", "BAJUS ২২, ২১, ১৮ ক্যারেট আর সনাতন পদ্ধতির Gold এর দাম প্রতি ভরিতে ঘোষণা করে, আর প্রায়ই বদলায়। দোকানে যাওয়ার আগে সর্বশেষ রেট জেনে নিন।"),
+        ("ক্যারেট ঠিক করুন", "২২ ক্যারেটে খাঁটি Gold বেশি, তাই ভরিপ্রতি দামও বেশি। ২১ ও ১৮ ক্যারেট আর সনাতন পদ্ধতির Gold এর দাম ক্রমে কম।"),
+        ("সামনে ওজন করিয়ে নিন", "গহনা আপনার সামনে ওজন করতে বলুন, আর ভরি, আনা, রতির সাথে গ্রামেও ওজন লিখে নিন।"),
+        ("মজুরি আগে লিখিতভাবে ঠিক করুন", "মজুরি নকশা অনুযায়ী আলাদা হয় এবং Gold এর দামের উপর যোগ হয়। মোট মজুরি টাকায় লিখে নিন।"),
+        ("ভ্যাট আলাদা দেবেন না", "১৮ জুন ২০২৬ থেকে BAJUS এর Gold এর দামে ভ্যাট ধরা থাকে। বিলে Gold এর উপর আলাদা ভ্যাট থাকলে প্রশ্ন করুন।"),
+        ("পূর্ণ রসিদ নিন", "রসিদে ক্যারেট, ওজন, যে রেটে হিসাব হয়েছে, মজুরি আর মোট টাকা লেখা থাকবে। পরে বিক্রি বা বদলের জন্য রসিদটি রেখে দিন।"),
+    ]
+    faqs = [
+        ("বাংলাদেশে Gold এর দাম কে ঠিক করে?",
+         "বাংলাদেশ জুয়েলার্স সমিতি (BAJUS) ২২, ২১, ১৮ ক্যারেট আর সনাতন পদ্ধতির Gold এর দাম প্রতি ভরিতে ঘোষণা করে। দেশের জুয়েলাররা এই রেটে বিক্রি করে, আর বিশ্ববাজারের সাথে মিলিয়ে BAJUS প্রায়ই দাম বদলায়।"),
+        ("Gold এর দামে কি ভ্যাট ধরা থাকে?",
+         f"হ্যাঁ। ১৮ জুন ২০২৬ থেকে BAJUS এর ঘোষিত Gold এর দামে ভ্যাট ধরা থাকে, আর জুয়েলাররা ক্রেতার কাছ থেকে আলাদা ভ্যাট নিতে পারে না। অর্থ আইন ২০২৬ অনুযায়ী Gold এ ভ্যাট এখন ভরিপ্রতি নির্দিষ্ট ২,৫০০ টাকা, যা আগের ৫% এর জায়গায় এসেছে। মজুরি আলাদা।"),
+        ("Gold এর মজুরি কত?",
+         "মজুরির কোনো নির্দিষ্ট হার নেই। BAJUS এর ঘোষণায় বলা থাকে, মজুরি গহনার নকশা অনুযায়ী ঠিক হবে। তাই কেনার আগে কয়েকটি দোকানে মোট মজুরি টাকায় জেনে তুলনা করুন।"),
+        ("পুরোনো গহনা বিক্রি বা বদল করলে কত কাটে?",
+         f"১৯ ডিসেম্বর ২০২৬ এর BAJUS ঘোষণা অনুযায়ী বদলের সময় {bn_digits(ex_d)}% আর বিক্রির সময় {bn_digits(sale_d)}% কাটা হয়, মজুরি ও পাথরের দাম বাদ দিয়ে Gold এর দামের উপর। আলাদা ভ্যাট কাটা যায় না।"),
+        ("Gold বিক্রি করলে কি কর দিতে হয়?",
+         "The Daily Star জানিয়েছে, অর্থ আইন ২০২৬ এ Gold ও গহনা বিক্রির মুনাফায় মূলধনী লাভ কর ৫% রাখা হয়েছে (প্রস্তাব ছিল ১৫%)। কেনার রসিদ রাখুন, কারণ সেটিই আপনার ক্রয়মূল্যের প্রমাণ। নিজের ক্ষেত্রে কী প্রযোজ্য, তা কর উপদেষ্টা বা জাতীয় রাজস্ব বোর্ডের (NBR) কাছে নিশ্চিত হয়ে নিন।"),
+        ("১ ভরি Gold কত গ্রাম?",
+         "১ ভরি ১১.৬৬৪ গ্রাম। ১ ভরিতে ১৬ আনা, ১ আনা ০.৭২৯ গ্রাম, আর ১ আনায় ৬ রতি।"),
+    ]
+    li = "".join(f"<li><b>{a}।</b> {b}</li>" for a, b in steps)
+    body = f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>বাংলাদেশে Gold কেনার নিয়ম: BAJUS রেট, ভ্যাট, মজুরি ও রসিদ</h1>
+<p class="lede"><b>বাংলাদেশে Gold কিনতে প্রথমে আপনার ক্যারেটের সর্বশেষ BAJUS রেট দেখুন, দোকানে সামনে ওজন করিয়ে ভরি ও গ্রামে লিখে নিন, মজুরি আগে লিখিতভাবে ঠিক করুন, আর ক্যারেট, ওজন, রেট ও মোট টাকা লেখা রসিদ নিন।</b> ১৮ জুন ২০২৬ থেকে BAJUS এর দামে ভ্যাট ধরা থাকে, Gold এ ভ্যাট এখন ভরিপ্রতি নির্দিষ্ট ২,৫০০ টাকা, তাই বিলে আলাদা ভ্যাট যোগ হওয়ার কথা নয়। মজুরি আলাদা।</p></div></div></section>
+<section class="band" style="padding-top:clamp(28px,4vw,48px)"><div class="wrap two"><div class="prose">
+<p class="small muted">এই পাতা কেনার নিয়মের ব্যাখ্যা, কেনার পরামর্শ নয়। Gold Tally International কখনো দামের পূর্বাভাস দেয় না এবং কাউকে কিনতে বা বেচতে বলে না।</p>
+<h2>ধাপে ধাপে Gold কেনা</h2>
+<ol>{li}</ol>
+<h2>BAJUS এর আজকের রেট</h2>
+<p>BAJUS প্রতি ভরির দাম ঘোষণা করে; প্রতি গ্রাম আর প্রতি আনার দাম আমরা ভরির দাম থেকে হিসাব করেছি (১ ভরি ১১.৬৬৪ গ্রাম, ১৬ আনা)। দামে ভ্যাট ধরা আছে, মজুরি নেই।</p>
+<div class="tbl-wrap"><table class="tbl"><caption>BAJUS ঘোষিত Gold এর দাম, কার্যকর {when} থেকে, ভ্যাটসহ</caption><thead><tr><th scope="col">ধরন</th><th scope="col">প্রতি ভরি</th><th scope="col">প্রতি গ্রাম (হিসাব)</th><th scope="col">প্রতি আনা (হিসাব)</th></tr></thead><tbody>{rows}</tbody></table></div>
+<p>এটি একটি তারিখসহ রেকর্ড; এরপর BAJUS নতুন দাম ঘোষণা করে থাকতে পারে। সর্বশেষ রেট আর টাকায় বিশ্ববাজারের লাইভ দাম দেখুন <a href="/bn/gold-price/bdt/">বাংলাদেশে আজকের Gold এর দাম</a> পাতায়।</p>
+<h2>Gold এ ভ্যাট কত?</h2>
+<p><b>বাংলাদেশে Gold ও Gold এর গহনায় ভ্যাট ভরিপ্রতি নির্দিষ্ট ২,৫০০ টাকা, যা অর্থ আইন ২০২৬ আগের ৫% এর জায়গায় ঠিক করেছে, আর এটি BAJUS এর দামের ভেতরেই ধরা।</b> {when} এর ২২ ক্যারেট রেটে (ভরিপ্রতি {bn_num(k22)} টাকা) এটি দামের প্রায় {bn_dec(vat_share, 1)}%।</p>
+<p><a href="{SRC_BUY[1][1]}" rel="noopener" target="_blank">UNB</a> জানিয়েছে, ১৮ জুন ২০২৬ সকাল ১০টা থেকে BAJUS ভ্যাটসহ দাম ঘোষণা শুরু করে, আর জুয়েলাররা ক্রেতার কাছ থেকে Gold এর উপর আলাদা ভ্যাট নিতে পারবে না। সংসদে পাস হওয়া সংশোধিত অর্থ বিলে Gold ও প্লাটিনামে ভরিপ্রতি ২,৫০০ টাকা আর রুপায় ভরিপ্রতি ১০০ টাকা ভ্যাট ঠিক হয় (<a href="{SRC_BUY[0][1]}" rel="noopener" target="_blank">The Daily Star</a>, ৩০ জুন ২০২৬)। ১৯ ডিসেম্বর ২০২৬ এর ঘোষণাতেও BAJUS আবার বলেছে, ক্রেতার কাছ থেকে আলাদা ভ্যাট নেওয়া যাবে না (<a href="{SRC_BUY[2][1]}" rel="noopener" target="_blank">ঢাকা ট্রিবিউন</a>)। প্রতিটি বাজেটে কর বদলাতে পারে, তাই বর্তমান হার NBR এর কাছে নিশ্চিত হয়ে নিন।</p>
+<h2>মজুরি কীভাবে হিসাব হয়</h2>
+<p>BAJUS এর প্রতিটি ঘোষণায় বলা থাকে, মজুরি গহনার নকশা অনুযায়ী ঠিক হবে। তাই একই ওজনের দুটি গহনার মজুরি আলাদা হতে পারে, আর দোকানভেদেও আলাদা। মজুরি শতাংশে না শুনে মোট টাকায় জেনে নিন, তারপর কয়েকটি দোকানে তুলনা করুন।</p>
+<div class="callout"><p class="mb0"><b>উদাহরণ (মজুরির অঙ্কগুলো শুধু হিসাব দেখানোর জন্য ধরা):</b> {when} এর রেটে ৪ আনার একটি ২২ ক্যারেটের আংটির Gold এর দাম {bn_num(k22)} ÷ ৪ = {bn_num(ring)} টাকা। মজুরি {bn_num(mk)} টাকা হলে মোট {bn_num(ring + mk)} টাকা। ১ ভরির একটি ২২ ক্যারেটের চেইনে Gold {bn_num(chain)} টাকা, মজুরি {bn_num(mk2)} টাকা হলে মোট {bn_num(chain + mk2)} টাকা। দুটো বিলেই ভ্যাট আলাদা যোগ হয় না।</p></div>
+<p>নিজের গহনার পুরো দাম বানাতে <a href="/tools/jewellery-price-calculator/">গহনার দাম ক্যালকুলেটর</a> (ইংরেজিতে) ব্যবহার করুন।</p>
+<h2>ভরি, আনা ও গ্রাম</h2>
+<p>দোকানে ওজন সাধারণত ভরি, আনা আর রতিতে বলা হয়। ১ ভরি ১১.৬৬৪ গ্রাম, ১ ভরিতে ১৬ আনা, ১ আনা ০.৭২৯ গ্রাম, আর ১ আনায় ৬ রতি। ওজন অনুযায়ী ২২ ও ২১ ক্যারেটের দাম:</p>
+{weight_table()}
+<h2>রসিদে কী লেখা থাকবে</h2>
+<p>রসিদ পরে বিক্রি, বদল বা করের হিসাবে আপনার প্রমাণ। দেখে নিন এতে আছে:</p>
+<ul>
+<li>দোকানের নাম ও ঠিকানা, আর তারিখ;</li>
+<li>গহনার ক্যারেট (২২, ২১, ১৮ বা সনাতন পদ্ধতি);</li>
+<li>ওজন, ভরি-আনা-রতিতে আর গ্রামে;</li>
+<li>যে ভরিপ্রতি রেটে হিসাব হয়েছে;</li>
+<li>মজুরি টাকায়, আর পাথর থাকলে তার দাম আলাদা করে;</li>
+<li>মোট টাকা।</li>
+</ul>
+<p>জুয়েলারদের Gold ব্যবসার লাইসেন্স লাগে। <a href="{SRC_BUY[3][1]}" rel="noopener" target="_blank">দ্য ফিন্যান্সিয়াল এক্সপ্রেস</a> জানিয়েছে, ২০২৬ সালে NBR জেলা প্রশাসকদের বলেছে নতুন লাইসেন্স দেওয়ার আগে ব্যবসায় শনাক্তকরণ নম্বর (BIN) আছে কিনা দেখতে, যাতে লাইসেন্সধারী জুয়েলাররা ভ্যাট নিবন্ধনের আওতায় আসে।</p>
+<h2>পরে বিক্রি বা বদল করলে কত কাটে</h2>
+<p>১৯ ডিসেম্বর ২০২৬ এর BAJUS ঘোষণা অনুযায়ী, পুরোনো গহনা বদল করলে {bn_digits(ex_d)}% আর বিক্রি করলে {bn_digits(sale_d)}% কাটা হয়, মজুরি ও পাথরের দাম বাদ দিয়ে Gold এর দামের উপর; আলাদা ভ্যাট কাটা যায় না (<a href="{SRC_BUY[2][1]}" rel="noopener" target="_blank">ঢাকা ট্রিবিউন</a>)। মজুরি ফেরত আসে না, তাই কেনার সময় যত মজুরি দেন, বিক্রিতে তা পুরোটাই খরচ।</p>
+<div class="tbl-wrap"><table class="tbl"><caption>১ ভরি ২২ ক্যারেট Gold, {when} এর রেটে, মজুরি ও পাথর বাদে</caption><thead><tr><th scope="col">কী করছেন</th><th scope="col">কাটা হয়</th><th scope="col">আপনি পাবেন (প্রায়)</th></tr></thead><tbody>
+<tr><th scope="row">বদল (নতুন গহনা নেওয়া)</th><td>{bn_digits(ex_d)}% = {bn_num(k22 * ex_d / 100)} টাকা</td><td>{bn_num(k22 * (100 - ex_d) / 100)} টাকা</td></tr>
+<tr><th scope="row">বিক্রি (নগদ টাকা)</th><td>{bn_digits(sale_d)}% = {bn_num(k22 * sale_d / 100)} টাকা</td><td>{bn_num(k22 * (100 - sale_d) / 100)} টাকা</td></tr>
+</tbody></table></div>
+<p>BAJUS এর ২০২৩ সালের নির্দেশিকা অনুযায়ী, দোকান পুরোনো গহনা কেনার সময় বিক্রেতার নাম, ঠিকানা, মোবাইল নম্বর ও জাতীয় পরিচয়পত্রের তথ্যসহ রসিদ দেবে, আর আসল মালিক ছাড়া অন্য কারো কাছ থেকে পুরোনো গহনা কেনা নিষেধ (<a href="{SRC_FE_GUIDE[1]}" rel="noopener" target="_blank">দ্য ফিন্যান্সিয়াল এক্সপ্রেস</a>)। তাই বিক্রি করতে গেলে জাতীয় পরিচয়পত্র আর কেনার রসিদ সাথে নিন।</p>
+<h2>বিক্রির মুনাফায় কর</h2>
+<p>The Daily Star জানিয়েছে, চূড়ান্ত অর্থ আইন ২০২৬ এ Gold ও গহনা বিক্রির মুনাফায় মূলধনী লাভ কর ১৫% প্রস্তাব থেকে কমিয়ে ৫% রাখা হয়েছে। কেনার রসিদই আপনার ক্রয়মূল্যের প্রমাণ। নিজের ক্ষেত্রে কর প্রযোজ্য কিনা, তা কর উপদেষ্টা বা NBR এর কাছে জেনে নিন।</p>
+<h2>খাঁটি কিনা যাচাই</h2>
+<p>দোকান ইলেকট্রনিক বা XRF যন্ত্রে গহনা পরীক্ষা করে রিডিং দেখাতে পারে কিনা জিজ্ঞেস করুন। গহনার গায়ের ছাপ কাজের, তবে রসিদে লেখা ক্যারেটই পরে আপনার নির্ভরযোগ্য প্রমাণ। সনাতন পদ্ধতির Gold কিনলে দোকান এর বিশুদ্ধতা কত ধরছে, তাও রসিদে লিখিয়ে নিন। বিস্তারিত পড়ুন <a href="/guides/how-to-tell-if-gold-is-real/">How to tell if gold is real</a> (ইংরেজিতে)।</p>
+</div><div><h2 style="margin-bottom:12px">সাধারণ প্রশ্ন</h2>{faq_html(faqs)}
+<div class="prose"><h2 style="margin:28px 0 12px">আরও দেখুন</h2>
+<ul>
+<li><a href="/bn/gold-price/bdt/">বাংলাদেশে আজকের Gold এর দাম</a>: BAJUS রেট প্রতি ভরি ও গ্রামে। বাংলায়।</li>
+<li><a href="/bn/my-gold/">আমার Gold ভল্ট</a>: কেনা গহনা ভরি, আনা, রতিতে যোগ করে আজকের দামে মোট মূল্য দেখুন। বাংলায়।</li>
+<li><a href="/bn/guides/bringing-gold-to-bangladesh/">বিদেশ থেকে কত Gold আনা যায়</a>: বিদেশে কেনার আগে শুল্কমুক্ত সীমা আর বারের শুল্ক। বাংলায়।</li>
+<li><a href="/bn/guides/zakat-on-gold-explained/">Gold এর যাকাত</a>: সাড়ে সাত ভরি নিসাব আর হিসাবের উদাহরণ। বাংলায়।</li>
+<li><a href="/guides/bajus-gold-price-history/">BAJUS gold price history</a>: ২০ জুন ২০২৬ থেকে প্রতিটি দাম পরিবর্তন (ইংরেজিতে)।</li>
+<li><a href="/guides/how-to-buy-gold-in-bangladesh/">How to buy gold in Bangladesh</a>: এই পাতার ইংরেজি সংস্করণ।</li>
+</ul>
+{sources_html(SRC_BUY)}</div></div></div></section>'''
+    title = "বাংলাদেশে Gold কেনার নিয়ম: BAJUS রেট, ভ্যাট ও মজুরি"
+    desc = "বাংলাদেশে Gold কেনার নিয়ম: BAJUS রেট ভরি ও গ্রামে, দামের ভেতরে ভরিপ্রতি ২,৫০০ টাকা ভ্যাট, মজুরি, রসিদে কী থাকবে, আর বিক্রি বা বদলে কত কাটে।"
+    art = {"@context": "https://schema.org", "@type": "Article", "headline": title, "url": DOMAIN + "/bn/guides/how-to-buy-gold-in-bangladesh/",
+           "inLanguage": "bn", "description": desc, "datePublished": "2026-12-22", "dateModified": "2026-12-22",
+           "author": ORG_REF, "publisher": ORG_REF, "isPartOf": {"@id": DOMAIN + "/#website"},
+           "citation": [u for _, u in SRC_BUY]}
+    howto = {"@context": "https://schema.org", "@type": "HowTo", "name": "বাংলাদেশে Gold কেনার ধাপ", "inLanguage": "bn",
+             "step": [{"@type": "HowToStep", "position": i + 1, "name": a, "text": b} for i, (a, b) in enumerate(steps)]}
+    page("/bn/guides/how-to-buy-gold-in-bangladesh/", title, desc, body, schema=[art, howto, faq_ld(faqs, "bn")],
+         crumbs=[(None, "Gold কেনার নিয়ম")], nav="guides", og_type="article", priority="0.8", lang="bn",
+         alt_of="/guides/how-to-buy-gold-in-bangladesh/")
+
+
 bdt_page()
 home_page()
 vault_page()
 zakat_page()
 baggage_page()
+buy_page()
 
 import content_local_ar  # noqa: E402,F401  Arabic pages (A12)
 import content_local_ur  # noqa: E402,F401  Urdu pages (A12)

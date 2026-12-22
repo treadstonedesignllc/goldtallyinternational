@@ -522,3 +522,8 @@ Arabic note: "سعر الذهب اليوم" showed 7 impressions at position 36 
 | सोने पर GST कितना है, मेकिंग चार्ज पर GST, सोने पर आयात शुल्क, HUID क्या है, 916 सोना क्या है | tax, hallmark | IN | hi | /hi/gold-price/inr/ (GST, duty, HUID sections and FAQ) | Prices by country and city | built 15 Dec | P2 |
 
 Next: Bangla Dhaka page and selling guide; Bangla homepage body pass.
+
+## Bangla buying terms (A12, 22 Dec)
+| Query (Bangla) | Owner page | Note |
+|---|---|---|
+| সোনা কেনার নিয়ম, Gold কেনার নিয়ম, সোনার ভ্যাট কত, সোনার মজুরি, সোনা বিক্রি করলে কত কাটে | /bn/guides/how-to-buy-gold-in-bangladesh/ | new 22 Dec; English twin /guides/how-to-buy-gold-in-bangladesh/ keeps "gold vat in bangladesh" and "gold law in bangladesh" (English searches); hreflang both ways |
