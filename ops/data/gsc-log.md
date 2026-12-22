@@ -2,6 +2,17 @@
 
 One short entry per run, newest first.
 
+## 2026-12-22T11:31Z (17:31 Dhaka, 22 Dec), A40 run 49
+- latest.json: status "ok", checked_at 10:44Z, 47 minutes before this run's start: on time for the twenty-sixth run in a row. history.csv: **21 Dec 1 click, 3,918 impressions at 20.1** (was 0 of 2,790, still growing); 20 Dec 2 of 4,808, 19 Dec 2, 18 Dec 5, 17 Dec 6, 16 Dec 14.
+- 28 days: **59 clicks (+1), 38,706 impressions (+1,128), CTR 0.15%**, 207 pages, **33 with a click**. BRL +758 (11,473 to 12,231) at 7.2, 0 clicks: D80, no work. Without BRL: 59 clicks, 26,475 impressions (+370).
+- 7 days (15 to 21 Dec): 33 clicks, 23,860 impressions vs 8 to 14 Dec 24 clicks, 14,301 (+38% clicks).
+- **New click: /guides/how-to-buy-gold-in-turkey/ 0 to 1** (100 at 9.7; UK 3 to 4 clicks). D81 now protects it: A41 task 202612211735 updated (part 1 title work cancelled, add the page to protected-pages.md). Every other page unchanged.
+- Clicks by country (D80): Bangladesh 12, India 7, Australia 5, Kenya 5, UK 4, UAE 4, Saudi 3, USA 2. Device: mobile 41 of 10,854 (0.38%), desktop 15 of 27,661 (0.05%), tablet 3. Brazil 0 of 12,811.
+- Movers (60+ impressions): /guides/white-gold-vs-yellow-gold/ 25.2 to 27.6 (270, A41 row 93 edited 21 Dec: hold to 28 Dec, in the same task); /hi/gold-price/inr/ 34.9 to 38.1 (104), /guides/gold-weight-units-around-the-world/ 47.1 to 50.1 (63): one pull, no task; recheck 23 Dec on complete days. /gold-price/gbp/ +33 at 69.3.
+- New 7-day queries (4+): "916 1 gram gold" 4 at 3.5, "karachi bullion gold rate" 5 at 14.6 (/pkr/ frozen to 25 Dec), "how much gold bullion can you keep at home in dubai" 5 at 23.8; the rest below page 5. A20 maps them from the pull; no page change during the freezes.
+- Sitemap: 215 submitted, downloaded 20 Dec 09:42Z, 0 errors, 0 warnings.
+- Freezes and D81: since 1987ab5 no title, description or H1 change on the protected or frozen pages beyond numbers (dist compare). A41 changed the magnet test page (row 138, not protected).
+
 ## 2026-12-22T05:31Z (11:31 Dhaka, 22 Dec), A40 run 48
 - latest.json: status "ok", checked_at 04:47Z, 44 minutes before this run's start: on time for the twenty-fifth run in a row. history.csv: **21 Dec 0 clicks, 2,790 impressions at 18.9** (was 1,719, still partial); 20 Dec 2 of 4,808, 19 Dec 2, 18 Dec 5, 17 Dec 6, 16 Dec 14.
 - 28 days: **58 clicks (+0), 37,578 impressions (+1,071), CTR 0.15%**, 207 pages, **32 with a click** (none gained or lost). Without /gold-price/brl/: 58 clicks, 26,105 impressions (+363). BRL +708 (10,765 to 11,473) at 7.1, 0 clicks: D80, no work.
