@@ -1,1 +1,290 @@
-{}
+{
+ "id": "sample-104",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "music": "hype",
+ "title": "This real gold coin is under 3 millimetres wide",
+ "lesson": "Swissmint, the Swiss federal mint, machine-minted a quarter-franc gold coin in 2020 that is 2.96 mm across and weighs 0.063 g. Guinness World Records recognised it as the world's smallest commemorative coin. It shows Albert Einstein sticking out his tongue, an image that cannot be seen with the naked eye, so it came in packaging with magnifying lenses and a light. Only 999 were made and they sold out quickly.",
+ "surprise": "A real gold coin smaller than a peppercorn carries Einstein's face, and you need a magnifier to see it.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "museum",
+   "camera": "punch",
+   "prop": {
+    "type": "tinydot",
+    "pos": "left",
+    "size": 520,
+    "size_cue": "three",
+    "pepper_cue": "peppercorn!"
+   },
+   "title": "This real gold coin is under 3 millimetres wide.",
+   "highlight": [
+    "real",
+    "3",
+    "millimetres"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "This",
+     "s": "whoosh"
+    },
+    {
+     "at": "three",
+     "s": "impact"
+    },
+    {
+     "at": "peppercorn!",
+     "s": "pop"
+    }
+   ],
+   "say": "This real gold coin is under three millimetres wide. About the size of a peppercorn!"
+  },
+  {
+   "type": "story",
+   "setting": "museum",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "So",
+     "s": "pop"
+    },
+    {
+     "at": "why?",
+     "s": "ding"
+    }
+   ],
+   "say": "So who would make a coin that tiny, and why?"
+  },
+  {
+   "type": "tinycoin",
+   "mode": "mint",
+   "title": "Struck by a real mint",
+   "mint_cue": "Swissmint,",
+   "strike_cue": "struck",
+   "size_cue": "2.96",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "Swissmint,",
+     "s": "whoosh"
+    },
+    {
+     "at": "struck",
+     "s": "impact"
+    },
+    {
+     "at": "2.96",
+     "s": "ding"
+    }
+   ],
+   "say": "In 2020, Swissmint, the Swiss state mint, struck it by machine. It's just 2.96 millimetres across."
+  },
+  {
+   "type": "tinycoin",
+   "mode": "scale",
+   "title": "Tiny, and still money",
+   "weight_cue": "weighs",
+   "value_cue": "quarter",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "weighs",
+     "s": "whoosh2"
+    },
+    {
+     "at": "0.063",
+     "s": "coin"
+    },
+    {
+     "at": "quarter",
+     "s": "pop"
+    }
+   ],
+   "say": "It weighs 0.063 grams. And it has a face value of a quarter of a Swiss franc.",
+   "light_label": "1/500 of an ounce"
+  },
+  {
+   "type": "tinycoin",
+   "mode": "record",
+   "title": "A world record",
+   "rec_cue": "Guinness",
+   "name_cue": "smallest",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "Guinness",
+     "s": "riser"
+    },
+    {
+     "at": "smallest",
+     "s": "impact"
+    },
+    {
+     "at": "coin.",
+     "s": "ding"
+    }
+   ],
+   "say": "Guinness World Records recognised it as the world's smallest commemorative coin."
+  },
+  {
+   "type": "tinycoin",
+   "mode": "face",
+   "camera": "punch",
+   "title": "Look closer",
+   "face_cue": "Albert",
+   "tongue_cue": "tongue.",
+   "eye_cue": "naked",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point",
+    "emote": "idea"
+   },
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "whoosh"
+    },
+    {
+     "at": "Albert",
+     "s": "coin"
+    },
+    {
+     "at": "tongue.",
+     "s": "pop"
+    },
+    {
+     "at": "naked",
+     "s": "impact"
+    }
+   ],
+   "say": "Here's the twist. On its face is Albert Einstein, sticking out his tongue. But you can't see him with the naked eye!"
+  },
+  {
+   "type": "tinycoin",
+   "mode": "box",
+   "title": "Sold with its own magnifier",
+   "box_cue": "came",
+   "light_cue": "light.",
+   "count_cue": "999",
+   "sold_cue": "sold",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "came",
+     "s": "whoosh"
+    },
+    {
+     "at": "light.",
+     "s": "ding"
+    },
+    {
+     "at": "999",
+     "s": "coin"
+    },
+    {
+     "at": "sold",
+     "s": "impact"
+    }
+   ],
+   "say": "So each coin came with magnifying lenses and a light. Only 999 were made, and they sold out quickly."
+  },
+  {
+   "type": "story",
+   "setting": "museum",
+   "prop": {
+    "type": "tinydot",
+    "pos": "left",
+    "size": 520,
+    "lens_cue": "lens"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "happy",
+     "pose": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "lens",
+     "s": "whoosh"
+    },
+    {
+     "at": "hello.",
+     "s": "ding"
+    }
+   ],
+   "say": "Real gold, so small you need a lens just to say hello.",
+   "title": "So small you need a lens to say hello.",
+   "highlight": [
+    "lens"
+   ]
+  },
+  {
+   "type": "end",
+   "line": "The coin you need a lens to see",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "This real gold coin is under 3 millimetres wide, roughly the size of a peppercorn.\n\nIn 2020 Swissmint, the Swiss mint, machine-minted a gold coin just 2.96 mm across, weighing 0.063 grams, with a face value of a quarter of a Swiss franc. Guinness World Records recognised it as the world's smallest commemorative coin. On its face is the famous image of Albert Einstein sticking out his tongue, but it can't be seen with the naked eye, so each coin came in special packaging with magnifying lenses and a light. Only 999 were made, and they sold out quickly.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#goldcoin",
+  "#coincollecting",
+  "#switzerland",
+  "#didyouknow",
+  "#goldfacts"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-spot-fake-gold-coins/?utm_source=instagram&utm_medium=social&utm_campaign=tally-smallest-gold-coin",
+ "sources": [
+  "Swissmint press release, 13 Apr 2021, 'Two numismatic world records' (opened 2026-12-22 via search then fetch): 'GUINNESS WORLD RECORDS has recognised the 1/4-franc gold coin issued in 2020 as the world's smallest commemorative coin'; 'a diameter of only 2.96mm'; 'weighing 0.063g'; 'machine-minted'; 'the famous image of Albert Einstein sticking out his tongue'; 'cannot be discerned with the naked eye'; 'special packaging, complete with magnifying lenses and light'; 'Only 999 examples of the coin were produced, and it sold out in no time'. https://www.swissmint.ch/swissmint/en/home/aktuell/mm.msg-id-83065.html",
+  "swissinfo.ch, 13 Apr 2021, 'Swiss coins set world records for size and antiquity' (opened 2026-12-22): 'roughly the size of a peppercorn'; 'The machine-minted gold coin'; 'Only 999 examples of the coin were produced, and it quickly sold out.' https://www.swissinfo.ch/eng/society/swiss-coins-set-world-records-for-size-and-antiquity/46527220",
+  "phys.org (AFP), April 2021 (opened 2026-12-22): 'a face value of a quarter of a Swiss franc'; 'Only 999 coins were struck, which all sold out quickly.' https://phys.org/news/2021-04-swiss-gold-world-smallest-commemorative.html",
+  "Times of Israel (AP), 25 Jan 2020 (opened 2026-12-22): 'State-owned Swissmint'; '0.063 grams (1/500th of an ounce)'; 'a nominal value of 1/4 Swiss francs'. https://www.timesofisrael.com/switzerland-puts-einsteins-face-on-worlds-smallest-gold-coin/"
+ ]
+}
