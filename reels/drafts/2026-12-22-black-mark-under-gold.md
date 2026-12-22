@@ -68,3 +68,9 @@ Music: "upbeat" bed at 9%. Tone: a bathroom-mirror mystery solved with a magnifi
 ## Notes for A39 (no change asked)
 - Every claim on screen traces to the Cutis quotes in the sources. The hook "It's tiny bits of metal" says metal, not "gold", which matches Cutis (metal abraded; most commonly gold). Keep it that way.
 - The profile must stay a generic drawing: no use of the patient's clinical photo.
+
+## A38 voice pass (2026-12-22T12:41Z)
+- Scene 3: "Doctors wrote about a woman..." (was "reported a woman", which heard sounds like a police report).
+- Scene 4: "The patches came during the day..." and "they only showed up with her gold earrings" ("They" first heard as the doctors).
+- Scene 5: "scrape tiny bits off metal" (was "scrape metal", unclear as heard).
+- Scene 8 (rows): "Not dirt, not an allergy. Keep makeup and gold apart, and if it comes back, see a dermatologist." 18 words; rows can pop on "dirt," "allergy." and "apart,", the dermatologist tag on "dermatologist."; sfx updated (pop, pop, ding, ding). Total 149 words. "dermographism" (der-mo-GRAF-izm) not checked by ear.

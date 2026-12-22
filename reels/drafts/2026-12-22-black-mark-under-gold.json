@@ -35,7 +35,7 @@
    "characters": [{"who": "tally", "pos": "left", "expr": "confident", "pose": "explain"}],
    "sfx": [{"at": "Doctors", "s": "whoosh"}, {"at": "jaw,", "s": "impact"}, {"at": "earrings.", "s": "pop"}],
    "visual_note": "New visual: a simple face outline in profile (no real person, no likeness) with two dark patches on the jaw angles on 'jaw'; gold hoop earrings swing in just above them on 'earrings'. A small 'Cutis, 2026' tag in a corner.",
-   "say": "Doctors reported a woman with black patches on her jaw, right under her gold hoop earrings."
+   "say": "Doctors wrote about a woman with black patches on her jaw, right under her gold hoop earrings."
   },
   {
    "type": "story",
@@ -43,7 +43,7 @@
    "characters": [{"who": "tally", "pos": "left", "expr": "thinking", "pose": "shrug", "emote": "question"}],
    "sfx": [{"at": "day", "s": "whoosh"}, {"at": "morning.", "s": "pop"}, {"at": "sunscreen", "s": "pop"}, {"at": "gold", "s": "ding"}],
    "visual_note": "New visual: a sun crosses a small sky strip and the patches appear on 'day'; a moon, then sunrise, and the patches are gone on 'morning'. A sunscreen tube pops in on 'sunscreen'; the hoops glow on 'gold earrings'.",
-   "say": "They appeared during the day and were gone by morning. She wore sunscreen daily, but the patches only came with the gold earrings."
+   "say": "The patches came during the day and were gone by morning. She wore sunscreen daily, but they only showed up with her gold earrings."
   },
   {
    "type": "statement",
@@ -54,7 +54,7 @@
    "with": {"who": "tally", "expr": "surprised", "pose": "point"},
    "sfx": [{"at": "Makeup,", "s": "pop"}, {"at": "scrape", "s": "impact"}, {"at": "black", "s": "whoosh"}],
    "visual_note": "Zoom into powder grains rubbing against a gold surface like sandpaper on 'scrape'; tiny flecks fall onto skin and turn dark on 'look black', a light ray bouncing off the gold but vanishing into the flecks on 'reflect light'.",
-   "say": "Makeup, sunscreen, even toothpaste can scrape metal. The specks land on your skin and look black, because they don't reflect light."
+   "say": "Makeup, sunscreen, even toothpaste can scrape tiny bits off metal. The specks land on your skin and look black, because they don't reflect light."
   },
   {
    "type": "story",
@@ -86,8 +86,8 @@
     ["Keep apart", "Makeup, sunscreen, gold", "marks fade"]
    ],
    "with": {"who": "tally", "expr": "confident", "pose": "point"},
-   "sfx": [{"at": "back,", "s": "pop"}, {"at": "apart,", "s": "ding"}, {"at": "dermatologist.", "s": "ding"}],
-   "say": "If it keeps coming back, keep makeup and gold apart, and ask a dermatologist."
+   "sfx": [{"at": "dirt,", "s": "pop"}, {"at": "allergy.", "s": "pop"}, {"at": "apart,", "s": "ding"}, {"at": "dermatologist.", "s": "ding"}],
+   "say": "Not dirt, not an allergy. Keep makeup and gold apart, and if it comes back, see a dermatologist."
   },
   {
    "type": "end",

@@ -72,7 +72,7 @@
     }
    ],
    "visual_note": "A door bursts open on 'son'; a big brass bell swings and rings on 'alarm'. New visual needed: alarm bell.",
-   "say": "No! The keeper's son turns up unexpectedly, and the alarm goes out."
+   "say": "No! The keeper's son turns up unexpectedly, and the alarm is raised."
   },
   {
    "type": "statement",
@@ -102,7 +102,7 @@
     }
    ],
    "visual_note": "The iron gate slams shut with a clang on 'Gate'; the bag drops and the flattened crown slides out.",
-   "say": "Blood is caught as he tries to leave the Tower by the Iron Gate."
+   "say": "Thomas Blood is caught as he tries to leave the Tower by the Iron Gate."
   },
   {
    "type": "statement",
@@ -154,7 +154,7 @@
     }
    ],
    "visual_note": "A curtain closes around two chairs on 'private' (the King shown only as a crown above a chair, so Blood stays the one guest).",
-   "say": "And it works. King Charles the Second really meets him, in private."
+   "say": "It works! King Charles the Second really meets him, in private."
   },
   {
    "type": "statement",

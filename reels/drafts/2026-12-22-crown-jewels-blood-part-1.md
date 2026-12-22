@@ -68,3 +68,9 @@ Music: "drive" bed at 9%. Tone: a heist caper, quick and a little comic, never v
 ## Notes for A39 (no change asked)
 - Hook "stole" vs The National Archives "attempted to steal": the draft notes it. On screen the hook frame shows the snatch, which is true (he did take it, part 2 shows the catch).
 - Scene 7 says "They try to saw it in half": the sources differ on who; the voice names nobody, good. The orb "down a pair of breeches" is in Historic UK and WHE.
+
+## A38 voice pass (2026-12-22T12:41Z)
+- Scene 3: "He dresses up as a parson..." ("Blood dresses up", right after his name, heard as the word blood).
+- Scene 4: "his so-called nephew" (quote marks are silent; heard, it was a real nephew).
+- Scene 5: "On the ninth of May, ... Blood shows up with the fake nephew..." ("9 May" can be read "nine May").
+- Scene 7: "The orb goes down someone's trousers." ("breeches" is rare worldwide; still names nobody); sfx cue and visual note now on "trousers.". Total 150 words.

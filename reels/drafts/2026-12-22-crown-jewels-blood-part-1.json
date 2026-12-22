@@ -100,7 +100,7 @@
     }
    ],
    "visual_note": "A cartoon man (the one guest, never voiced) in a black parson's hat and white collar shakes hands with a grey-haired keeper holding a ring of keys on 'parson'. New visual needed: parson disguise and keeper.",
-   "say": "It's 1671. Blood dresses up as a parson and makes friends with the old keeper of the jewels, Talbot Edwards."
+   "say": "It's 1671. He dresses up as a parson and makes friends with the old keeper of the jewels, Talbot Edwards."
   },
   {
    "type": "statement",
@@ -130,7 +130,7 @@
     }
    ],
    "visual_note": "Two wedding rings clink together on 'marriage', then crack in half on 'Not quite'. New visual needed: rings that crack.",
-   "say": "He even arranges a marriage between his 'nephew' and the keeper's daughter. Sweet, right? Not quite."
+   "say": "He even arranges a marriage between his so-called nephew and the keeper's daughter. Sweet, right? Not quite."
   },
   {
    "type": "statement",
@@ -164,7 +164,7 @@
     }
    ],
    "visual_note": "A clock hand snaps to 7; four silhouettes step in one by one, landing on 'Blood', 'nephew', 'two' and 'men'.",
-   "say": "On 9 May, at seven in the morning, Blood arrives with the nephew and two more men."
+   "say": "On the ninth of May, at seven in the morning, Blood shows up with the fake nephew and two more men."
   },
   {
    "type": "statement",
@@ -219,7 +219,7 @@
      "s": "pop"
     },
     {
-     "at": "breeches.",
+     "at": "trousers.",
      "s": "whoosh"
     },
     {
@@ -227,8 +227,8 @@
      "s": "whoosh2"
     }
    ],
-   "visual_note": "Three quick beats: a mallet comes down and the crown squashes flat on 'flattens'; a gold orb drops into baggy breeches on 'breeches'; a little saw zigzags across a long gold sceptre on 'saw'. New visual needed: squash crown, orb, sceptre and saw.",
-   "say": "Blood flattens the crown with a mallet. The orb goes down a pair of breeches. And the sceptre? They try to saw it in half!"
+   "visual_note": "Three quick beats: a mallet comes down and the crown squashes flat on 'flattens'; a gold orb drops into baggy trousers on 'trousers'; a little saw zigzags across a long gold sceptre on 'saw'. New visual needed: squash crown, orb, sceptre and saw.",
+   "say": "Blood flattens the crown with a mallet. The orb goes down someone's trousers. And the sceptre? They try to saw it in half!"
   },
   {
    "type": "statement",

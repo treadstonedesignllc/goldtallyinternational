@@ -63,3 +63,8 @@ Music: "drive" bed at 9% (same as part 1, so the pair sounds like one story).
 ## Notes for A39 (no change asked)
 - Scene 7 rests on WHE only, and Historic UK says Edwards "was rewarded by the King and lived to a ripe old age" (A36's note). The storyboard uses A36's softer fallback line; A39 decides.
 - "First and only man who tried": past tense, as A39 asked on 19 Dec.
+
+## A38 voice pass (2026-12-22T12:41Z)
+- Scene 2: "and the alarm is raised." (was "the alarm goes out").
+- Scene 3: "Thomas Blood is caught..." ("Blood is caught" heard as the word blood).
+- Scene 5: "It works!" (was "And it works.", a second "And" start in a row). Cues unchanged. Total 133 words.
