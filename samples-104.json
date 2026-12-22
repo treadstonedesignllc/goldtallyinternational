@@ -1,0 +1,29 @@
+{
+  "id": "sample-104",
+  "series": "tally",
+  "title": "This real gold coin is under 3 millimetres wide",
+  "caption": "This real gold coin is under 3 millimetres wide, roughly the size of a peppercorn.\n\nIn 2020 Swissmint, the Swiss mint, machine-minted a gold coin just 2.96 mm across, weighing 0.063 grams, with a face value of a quarter of a Swiss franc. Guinness World Records recognised it as the world's smallest commemorative coin. On its face is the famous image of Albert Einstein sticking out his tongue, but it can't be seen with the naked eye, so each coin came in special packaging with magnifying lenses and a light. Only 999 were made, and they sold out quickly.\n\nFollow for a new gold story every day.",
+  "hashtags": [
+    "#gold",
+    "#goldcoin",
+    "#coincollecting",
+    "#switzerland",
+    "#didyouknow",
+    "#goldfacts"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/how-to-spot-fake-gold-coins/?utm_source=instagram&utm_medium=social&utm_campaign=tally-smallest-gold-coin",
+  "slot_utc": null,
+  "sources": [
+    "Swissmint press release, 13 Apr 2021, 'Two numismatic world records' (opened 2026-12-22 via search then fetch): 'GUINNESS WORLD RECORDS has recognised the 1/4-franc gold coin issued in 2020 as the world's smallest commemorative coin'; 'a diameter of only 2.96mm'; 'weighing 0.063g'; 'machine-minted'; 'the famous image of Albert Einstein sticking out his tongue'; 'cannot be discerned with the naked eye'; 'special packaging, complete with magnifying lenses and light'; 'Only 999 examples of the coin were produced, and it sold out in no time'. https://www.swissmint.ch/swissmint/en/home/aktuell/mm.msg-id-83065.html",
+    "swissinfo.ch, 13 Apr 2021, 'Swiss coins set world records for size and antiquity' (opened 2026-12-22): 'roughly the size of a peppercorn'; 'The machine-minted gold coin'; 'Only 999 examples of the coin were produced, and it quickly sold out.' https://www.swissinfo.ch/eng/society/swiss-coins-set-world-records-for-size-and-antiquity/46527220",
+    "phys.org (AFP), April 2021 (opened 2026-12-22): 'a face value of a quarter of a Swiss franc'; 'Only 999 coins were struck, which all sold out quickly.' https://phys.org/news/2021-04-swiss-gold-world-smallest-commemorative.html",
+    "Times of Israel (AP), 25 Jan 2020 (opened 2026-12-22): 'State-owned Swissmint'; '0.063 grams (1/500th of an ounce)'; 'a nominal value of 1/4 Swiss francs'. https://www.timesofisrael.com/switzerland-puts-einsteins-face-on-worlds-smallest-gold-coin/"
+  ],
+  "sfx_events": 35,
+  "video": "samples-104.mp4",
+  "cover": "samples-104-cover.jpg",
+  "duration": 42.25,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
