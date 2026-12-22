@@ -114,7 +114,7 @@ Added 2026-12-22 by A13: pitches 133 to 143, every source opened today (web fetc
 - Visuals: a gold crown glowing with an "Fe?" label hovering on "iron"; a lab scanner beam sweeping the inner band and "Fe 0%, Ag 99%" appearing on "silver"; Napoleon's hat appearing above the crown with the quote on "woe to him".
 - Note: religious relic: say "tradition held", never mock the belief; Tally ends on the craft, not on faith. Purity differs (Wikipedia "pure", Aleteia 99%): say "silver". Leave out the headline's "47 emperors" (not supported in the article body). Keep apart from 60.json (Britain's crown).
 
-### 141. The gold in Klimt's The Kiss is real (added 2026-12-22)
+### 141. The gold in Klimt's The Kiss is real (added 2026-12-22) USED 2026-12-22 slot 3 (101.json) Builder searched, then fetched Belvedere (.md and who-was), artnet 2024 (gustav-klimt-gold), Google Arts and Culture (Zoom Into 'The Kiss', 'The Kiss' and 'The Three Ages', asset page) and Smarthistory; 'real gold leaf' for The Kiss itself confirmed by Google A&C ('finished with real silver and gold-leaf') and Smarthistory ('oil and gold leaf on canvas'); 'isn't gold paint' avoided (Belvedere: Klimt also used gold powder bound in oil); buyer is 'the state' (Ministry), 'while the show was still on' and 'clearly unfinished' per Google A&C; 'Lovers' per the 1908 catalogue. New scene type klimt (father, ravenna, leaf, kiss, bought, lovers) and hook prop kisspaint. Render 49.3 s, -14.4 LUFS.
 - Format: famous painting (Austria), channel YT and IG.
 - Hook: The gold in Klimt's The Kiss is real gold leaf.
 - Story: a person (Gustav Klimt, son of an engraver and goldsmith), a want (a new kind of painting), an obstacle (paint can't shine like gold), an ending (real metal on canvas).
