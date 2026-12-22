@@ -1109,6 +1109,36 @@ function hcCrownSvg(id) {
     Array.from({ length: 17 }, (_, k) => { const x = -120 + k * 15; return `<circle cx="${x}" cy="${(-68 + 16 * (1 - Math.pow(x / 124, 2))).toFixed(1)}" r="4" fill="#FFFDF4" stroke="#B8A880" stroke-width="1.5"/><circle cx="${x}" cy="${(-4 + 14 * (1 - Math.pow(x / 124, 2))).toFixed(1)}" r="4" fill="#FFFDF4" stroke="#B8A880" stroke-width="1.5"/>`; }).join("") +
     `<path d="M-110 -16 Q0 2 110 -16" stroke="#FFFFFF" stroke-width="5" fill="none" opacity=".25"/>`;
 }
+function icCrownSvg(id, band) {
+  // the Iron Crown (99.json): a low circlet of hinged gold panels with gems and enamel rosettes, seen slightly from above; the thin inner band (class icband) shows along the back rim.
+  // Base centre at 0,0, about 300 wide and 140 tall. band: colour of the inner band ("#4E545E" reads as iron, "#E4E9F0" as silver)
+  const g = "icg" + id, e = "ice" + id, ry = 30, R = 150, H = 110;
+  const top = x => (-H + ry * Math.sqrt(Math.max(0, 1 - (x / R) * (x / R)))).toFixed(1), bot = x => (ry * Math.sqrt(Math.max(0, 1 - (x / R) * (x / R)))).toFixed(1);
+  const bc = band || "#4E545E";
+  let o = `<defs><linearGradient id="${g}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><linearGradient id="${e}" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8A5E12"/><stop offset=".25" stop-color="#F0C75A"/><stop offset=".55" stop-color="#FFF0B8"/><stop offset=".8" stop-color="#E0B24A"/><stop offset="1" stop-color="#7A5514"/></linearGradient></defs>`;
+  // inside of the circlet and the back rim
+  o += `<ellipse cx="0" cy="${-H}" rx="${R}" ry="${ry}" fill="#3A2810" stroke="#7A5514" stroke-width="4"/><path d="M${-R + 6} ${-H + 8} A${R - 6} ${ry - 4} 0 0 1 ${R - 6} ${-H + 8} L${R - 6} ${-H + 40} A${R - 6} ${ry - 4} 0 0 0 ${-R + 6} ${-H + 40}Z" fill="#6A4A18" opacity=".7"/>`;
+  // the thin inner band along the back
+  o += `<path class="icband" d="M${-R + 12} ${-H + 12} A${R - 12} ${ry - 6} 0 0 1 ${R - 12} ${-H + 12}" fill="none" stroke="${bc}" stroke-width="13" stroke-linecap="round"/><path class="icbandhi" d="M${-R + 40} ${-H - 4} A${R - 30} ${ry - 10} 0 0 1 ${R - 60} ${-H - 6}" fill="none" stroke="#FFFFFF" stroke-width="3" opacity=".35"/>`;
+  // front face
+  o += `<path d="M${-R} ${-H} A${R} ${ry} 0 0 0 ${R} ${-H} L${R} 0 A${R} ${ry} 0 0 1 ${-R} 0Z" fill="url(#${e})" stroke="#7A5514" stroke-width="5" stroke-linejoin="round"/>`;
+  // hinges between the panels (six panels round the circlet, three on show)
+  [-75, 75].forEach(x => { o += `<path d="M${x} ${top(x)} L${x} ${bot(x)}" stroke="#7A5514" stroke-width="5"/>` + [0, 1, 2, 3].map(k => `<circle cx="${x}" cy="${(+top(x) + 14 + k * 30).toFixed(1)}" r="4.5" fill="#FFF0B8" stroke="#7A5514" stroke-width="2"/>`).join(""); });
+  // panel decoration: a big gem in the middle, four enamel rosettes round it, small gems at the corners
+  const gems = ["#B3262E", "#2F5FB3", "#7A3FA0"];
+  [[-118, .62, 0], [0, 1, 1], [118, .62, 2]].forEach(([cx, sx, gi]) => {
+    const mid = (+top(cx) + +bot(cx)) / 2;
+    o += `<g transform="translate(${cx} ${mid.toFixed(1)}) scale(${sx} 1)">` +
+      `<rect x="-20" y="-25" width="40" height="50" rx="10" fill="${gems[gi]}" stroke="#7A5514" stroke-width="4"/><rect x="-12" y="-19" width="9" height="14" rx="4" fill="#FFFFFF" opacity=".55"/>` +
+      [[-40, -26], [40, -26], [-40, 26], [40, 26]].map(([x, y], k) => `<g transform="translate(${x} ${y})">` + [0, 72, 144, 216, 288].map(a => `<ellipse cx="0" cy="-8" rx="5" ry="8" fill="${k % 2 ? "#2FA36A" : "#3A7AD0"}" transform="rotate(${a})"/>`).join("") + `<circle r="4" fill="#FFE7A0"/></g>`).join("") +
+      [[0, -38], [0, 38]].map(([x, y], k) => `<circle cx="${x}" cy="${y}" r="7" fill="${gems[(gi + k + 1) % 3]}" stroke="#7A5514" stroke-width="2.5"/>`).join("") +
+      `</g>`;
+  });
+  // gold lips on the top and bottom edges, and a shine
+  o += `<path d="M${-R} ${-H} A${R} ${ry} 0 0 0 ${R} ${-H}" fill="none" stroke="#FFF0B8" stroke-width="5"/><path d="M${-R} 0 A${R} ${ry} 0 0 0 ${R} 0" fill="none" stroke="#7A5514" stroke-width="6"/>` +
+    `<path d="M${-R + 20} ${-H + 30} L${-R + 20} ${-14}" stroke="#FFFFFF" stroke-width="6" opacity=".22" stroke-linecap="round"/>`;
+  return o;
+}
 function prop(type, label) {
   const lab = label ? `<text x="200" y="380" text-anchor="middle" font-family="Inter" font-weight="800" font-size="40" fill="#F7F1E3">${label}</text>` : "";
   const P = {
@@ -1186,6 +1216,9 @@ function prop(type, label) {
     hcrown: `<defs><radialGradient id="phcw" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE9B0" stop-opacity=".9"/><stop offset="1" stop-color="#FFC24A" stop-opacity="0"/></radialGradient><linearGradient id="phcg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient></defs><ellipse class="hcglow" cx="200" cy="230" rx="200" ry="175" fill="url(#phcw)" opacity="0"/>` +
       `<path d="M70 390 Q70 336 200 332 Q330 336 330 390 Q200 410 70 390Z" fill="#B3262E" stroke="#6E0E18" stroke-width="5"/><path d="M96 372 Q200 360 304 372" stroke="#E0525A" stroke-width="6" fill="none" opacity=".6"/><g class="hccrown"><g transform="translate(200 346) scale(.92)">${hcCrownSvg("p")}</g></g>` +
       `<g class="hctag" opacity="0"><rect x="96" y="2" width="208" height="58" rx="16" fill="#1F3A68" stroke="#F0C75A" stroke-width="5"/><text x="200" y="46" text-anchor="middle" font-family="Inter" font-weight="900" font-size="32" fill="#FFE7A0">FORT KNOX</text></g>`,
+    ironcrown: `<defs><radialGradient id="picw" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE9B0" stop-opacity=".9"/><stop offset="1" stop-color="#FFC24A" stop-opacity="0"/></radialGradient></defs><ellipse class="icglow" cx="200" cy="260" rx="200" ry="170" fill="url(#picw)" opacity="0"/>` +
+      `<path d="M60 392 Q60 334 200 330 Q340 334 340 392 Q200 412 60 392Z" fill="#1F3A68" stroke="#0E1E3A" stroke-width="5"/><path d="M86 372 Q200 358 314 372" stroke="#F0C75A" stroke-width="5" fill="none" opacity=".6"/><g class="iccrown"><g transform="translate(200 352) scale(.95)">${icCrownSvg("p")}</g></g>` +
+      `<g class="ictag" opacity="0"><rect x="112" y="4" width="176" height="80" rx="18" fill="#FFFFFF" stroke="#1B120C" stroke-width="5"/><text x="200" y="62" text-anchor="middle" font-family="Inter" font-weight="900" font-size="48" fill="#1B120C">Fe</text><path class="icx" d="M130 18 L270 70" stroke="#E5534B" stroke-width="10" stroke-linecap="round" stroke-dasharray="150" stroke-dashoffset="150"/></g>`,
     knoxdoc: `<defs><linearGradient id="pkxg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><linearGradient id="pkxp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBF1D6"/><stop offset="1" stop-color="#E2CE9E"/></linearGradient><radialGradient id="pkxw" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE9B0" stop-opacity=".85"/><stop offset="1" stop-color="#FFC24A" stop-opacity="0"/></radialGradient></defs><ellipse class="kxglow" cx="200" cy="210" rx="200" ry="170" fill="url(#pkxw)" opacity="0"/>` +
       [[100, 3], [300, 3]].map(([cx, rows]) => { let o = ""; for (let r = 0; r < rows; r++) { const k = rows - r; for (let c = 0; c < k; c++) { const x = cx + (c - (k - 1) / 2) * 62, y = 384 - r * 34; o += `<path d="M${x - 30} ${y} L${x - 22} ${y - 30} L${x + 22} ${y - 30} L${x + 30} ${y}Z" fill="url(#pkxg)" stroke="#8A5E12" stroke-width="4" stroke-linejoin="round"/><path d="M${x - 22} ${y - 30} L${x + 22} ${y - 30} L${x + 19} ${y - 23} L${x - 19} ${y - 23}Z" fill="#FFF6D2" opacity=".6"/>`; } } return o; }).join("") +
       `<g class="kxdoc"><rect x="118" y="96" width="164" height="230" rx="6" fill="url(#pkxp)" stroke="#8A6A3A" stroke-width="5"/>` + [0, 1].map(k => `<rect x="104" y="${k ? 312 : 82}" width="192" height="28" rx="14" fill="#E8D4A2" stroke="#8A6A3A" stroke-width="5"/>`).join("") +

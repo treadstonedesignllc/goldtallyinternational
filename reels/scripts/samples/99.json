@@ -1,1 +1,288 @@
-{}
+{
+ "id": "sample-99",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "music": "hype",
+ "title": "The Iron Crown has no iron in it",
+ "lesson": "The Iron Crown of Lombardy, kept in Monza Cathedral in Italy, is a small circlet of six gold segments with enamel and 22 gems. Tradition held that its thin inner band was beaten from a nail of the Crucifixion, which gave it its name. Charlemagne was crowned with it, and on 26 May 1805 Napoleon crowned himself King of Italy with it. In 1993 the University of Milan analysed it: the crown contains no iron, and the band is silver.",
+ "surprise": "The famous Iron Crown contains no iron at all: its 'iron' band is silver.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "museum",
+   "camera": "punch",
+   "prop": {
+    "type": "ironcrown",
+    "pos": "left",
+    "crown_cue": "Iron",
+    "tag_cue": "no",
+    "strike_cue": "Not",
+    "size": 440
+   },
+   "title": "The Iron Crown has no iron in it.",
+   "highlight": [
+    "no",
+    "iron"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Iron",
+     "s": "impact"
+    },
+    {
+     "at": "no",
+     "s": "pop"
+    },
+    {
+     "at": "Not",
+     "s": "whoosh"
+    }
+   ],
+   "say": "The Iron Crown of Lombardy has no iron in it. Not one bit."
+  },
+  {
+   "type": "story",
+   "setting": "museum",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "shrug",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "So",
+     "s": "whoosh2"
+    },
+    {
+     "at": "inside?",
+     "s": "pop"
+    }
+   ],
+   "say": "So why call it iron? And what's really inside?"
+  },
+  {
+   "type": "ironcrown",
+   "mode": "crown",
+   "title": "The Iron Crown of Lombardy",
+   "name_cue": "Monza",
+   "seg_cue": "six",
+   "gem_cue": "22",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "small",
+     "s": "riser"
+    },
+    {
+     "at": "six",
+     "s": "coin"
+    },
+    {
+     "at": "22",
+     "s": "ding"
+    },
+    {
+     "at": "Monza",
+     "s": "pop"
+    }
+   ],
+   "say": "It's a small crown of six gold panels, with enamel and 22 gems, kept at Monza Cathedral in Italy."
+  },
+  {
+   "type": "ironcrown",
+   "mode": "nail",
+   "title": "Why \"iron\"?",
+   "band_cue": "band",
+   "trad_cue": "Tradition",
+   "nail_cue": "nails",
+   "iron_cue": "iron",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "band",
+     "s": "whoosh"
+    },
+    {
+     "at": "nails",
+     "s": "impact"
+    },
+    {
+     "at": "iron",
+     "s": "pop"
+    }
+   ],
+   "say": "Inside runs a thin metal band. Tradition held it was beaten from one of the nails of the Crucifixion. Hence, iron."
+  },
+  {
+   "type": "ironcrown",
+   "mode": "kings",
+   "title": "Crowned with it",
+   "k1_cue": "Charlemagne",
+   "year_cue": "1805",
+   "k2_cue": "Napoleon",
+   "self_cue": "himself",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "Charlemagne",
+     "s": "ding"
+    },
+    {
+     "at": "1805",
+     "s": "whoosh2"
+    },
+    {
+     "at": "himself",
+     "s": "impact"
+    }
+   ],
+   "say": "Kings were crowned with it, even Charlemagne. In 1805, Napoleon crowned himself King of Italy with it."
+  },
+  {
+   "type": "ironcrown",
+   "mode": "lab",
+   "title": "The test",
+   "lab_cue": "1993",
+   "scan_cue": "tested",
+   "fe_cue": "No",
+   "ag_cue": "silver",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point",
+    "emote": "idea"
+   },
+   "sfx": [
+    {
+     "at": "1993",
+     "s": "riser"
+    },
+    {
+     "at": "tested",
+     "s": "whoosh"
+    },
+    {
+     "at": "No",
+     "s": "impact"
+    },
+    {
+     "at": "silver",
+     "s": "ding"
+    }
+   ],
+   "say": "Then, in 1993, scientists in Milan tested it. The result? No iron at all. That band is silver."
+  },
+  {
+   "type": "ironcrown",
+   "mode": "small",
+   "title": "Here's the twist",
+   "small_cue": "small",
+   "two_cue": "two",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "shrug"
+   },
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "whoosh"
+    },
+    {
+     "at": "small",
+     "s": "pop"
+    },
+    {
+     "at": "two",
+     "s": "coin"
+    }
+   ],
+   "say": "Here's the twist. The crown is too small for an adult's head. It may once have had two more panels."
+  },
+  {
+   "type": "story",
+   "setting": "museum",
+   "prop": {
+    "type": "ironcrown",
+    "pos": "right",
+    "crown_cue": "Iron"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "left",
+     "expr": "happy",
+     "pose": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "gold",
+     "s": "coin"
+    },
+    {
+     "at": "silver",
+     "s": "ding"
+    }
+   ],
+   "say": "So the Iron Crown is gold outside and silver inside. Its name is the only iron left."
+  },
+  {
+   "type": "end",
+   "line": "The Iron Crown has no iron",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "The Iron Crown of Lombardy, kept in Monza Cathedral in Italy, is a small crown of six gold panels with enamel and 22 gems. Tradition held that its thin inner band was beaten from one of the nails of the Crucifixion, which is how it got its name. Charlemagne was crowned with it, and in 1805 Napoleon crowned himself King of Italy with it. Then in 1993, scientists at the University of Milan analysed it and found no iron at all: the band is silver. It is also too small for an adult's head, and it may once have had two more panels. Follow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#history",
+  "#italy",
+  "#crown",
+  "#didyouknow",
+  "#goldfacts"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-tell-if-gold-is-real/?utm_source=instagram&utm_medium=social&utm_campaign=tally-iron-crown",
+ "sources": [
+  "Wikipedia, Iron Crown: kept in the Duomo of Monza; six segments of beaten gold, partly enamelled, joined by hinges, set with 22 gemstones; central silver band which tradition held to be iron beaten out of a nail of the True Cross; used in Charlemagne's coronation as King of the Lombards in 774; on 26 May 1805 Napoleon crowned himself King of Italy at Milan Cathedral; in 1993 analysed by the University of Milan (X-ray fluorescence and radiocarbon dating), found to contain no iron, the supposed iron band being silver",
+  "Aleteia, 14 Nov 2019, The Iron Crown of Lombardy: housed in Monza Cathedral; six gold segments, partially enameled, with 22 gemstones; the 'iron' nail is made of 99% silver; the crown is too small for an adult's head, possibly because it has lost two of its golden segments",
+  "Museo e Tesoro del Duomo di Monza, The Coronations: coronations with the Iron Crown, including Charlemagne and Napoleon in 1805"
+ ]
+}
