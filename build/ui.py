@@ -328,6 +328,7 @@ def chart(fixed=None):
 <div class="fig" data-chart{attr}><svg role="img" aria-label="Gold price history chart"></svg><div class="chart-tip" hidden></div></div>
 {recent_table(fixed)}
 <p class="muted small mb0">This chart covers up to five years. Key prices since 1971, each with its source, are in our <a href="/guides/gold-price-history-explained/">gold price history</a>.</p>
+<p class="small mb0 chart-next">To get an email when 24K gold reaches a price per gram you choose, set a free <a href="/alerts/">price alert</a>. To see what the gold you own is worth each day, add it to <a href="/my-gold/">My Gold Vault</a>.</p>
 </div>'''
 
 

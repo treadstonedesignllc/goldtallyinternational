@@ -200,6 +200,7 @@ input[type=range]{width:100%;accent-color:var(--ink);height:28px}
 
 /* chart */
 .chart-card{padding:clamp(16px,2.4vw,24px)}
+.chart-card .chart-next{margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}
 .chart-bar{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:10px}
 .pills{display:inline-flex;background:var(--cream2);border-radius:10px;padding:3px;gap:2px}
 .pills button{border:0;background:transparent;font:700 14px var(--sans);padding:0 12px;min-height:36px;border-radius:8px;cursor:pointer;color:var(--ink)}
