@@ -228,9 +228,9 @@ def egp_page():
     pound = g21 * 8
     # Worked example: a 10 g 21K bracelet, example masna'eya EGP 300 per gram, 14% VAT on the masna'eya only.
     w, mk = 10, 300
-    ex_gold = w * g21
+    ex_gold = w * round(g21)  # from the shown whole-pound gram figure, so the sum adds up on the page (A32, 22 Dec)
     ex_make = w * mk
-    ex_vat = ex_make * 0.14
+    ex_vat = round(ex_make * 0.14)
     ex_total = ex_gold + ex_make + ex_vat
     karat_rows = "".join(
         f'<tr><th scope="row">{lab}</th><td>{pur}</td><td>{egp(gram(k))}</td><td>{egp(gram(k) * 8)}</td></tr>'
@@ -338,9 +338,9 @@ def sar_page():
     g24, g22, g21, g18 = gram(24), gram(22), gram(21), gram(18)
     # Worked example (same as /gold-price/sar/): a 20 g 21K bracelet, example making charge SAR 20 per gram, 15% VAT on gold and making charge.
     w, mk = 20, 20
-    ex_gold = w * g21
+    ex_gold = w * round(g21, 2)  # from the shown gram figure, so the sum adds up on the page (A32, 22 Dec)
     ex_make = w * mk
-    ex_vat = (ex_gold + ex_make) * 0.15
+    ex_vat = round((ex_gold + ex_make) * 0.15, 2)
     ex_total = ex_gold + ex_make + ex_vat
     karat_rows = "".join(
         f'<tr><th scope="row">{lab}</th><td>{mark}</td><td>{sar(gram(k))}</td><td>{sar(gram(k) * 10)}</td><td>{sar(gram(k) * OZT_G)}</td></tr>'
