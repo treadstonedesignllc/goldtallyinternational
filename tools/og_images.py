@@ -73,11 +73,11 @@ def travel_art():
     return art.svg(p, body, "0 0 400 225", cls="")
 
 
-def mark_art(mark):
-    """A hallmark fineness stamp in a frame, our own drawing (A14, 21 Dec)."""
+def mark_art(mark, sub="14 karat · 58.5%"):
+    """A hallmark fineness stamp in a frame, our own drawing (A14, 21 Dec; sub line added 22 Dec)."""
     return art.svg("gmk", '<rect x="120" y="50" width="160" height="110" rx="18" fill="none" stroke="#C9A24B" stroke-width="4"/>'
                    f'<text x="200" y="128" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="700" font-size="56" fill="#E4C77F">{mark}</text>'
-                   '<text x="200" y="196" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="600" font-size="18" fill="#C9A24B">14 karat · 58.5%</text>',
+                   f'<text x="200" y="196" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="600" font-size="18" fill="#C9A24B">{sub}</text>',
                    "0 0 400 225", cls="")
 
 
@@ -100,6 +100,8 @@ def describe(p, guides):
             return "বাংলা · BAJUS", "প্রতি ভরি ও গ্রাম · উৎস ও সময় সহ", art.art_price(), "cream"
         if path == "/bn/my-gold/":
             return "বাংলা · My Gold Vault", "বিনামূল্যে, বাংলায়", art.art_save(), "cream"
+        if "bringing-gold" in path:  # Bangla travel guide: travel kicker and emblem (A14, 22 Dec)
+            return "বাংলা · ভ্রমণ ও কাস্টমস", "সীমা ও শুল্ক · উৎস ও তারিখ সহ", travel_art(), "ink big"
         if "zakat" in path:
             return "বাংলা · যাকাত", "BAJUS রেটে পূর্ণ উদাহরণ", art.art_guide("zakat"), "ink big"
         return "বাংলা", "প্রতিটি দামের সাথে উৎস ও সময়", art.board_art(), "ink"
@@ -138,6 +140,12 @@ def describe(p, guides):
             return "Guide · City gold rate", f'{g["minutes"]} min read · {human(g["date"])}', a, "ink big"
         if g and parts[1] == "what-is-585-gold":  # 585 stamp, not the 22K and 24K bars of the karat emblem (A14, 21 Dec)
             return "Guide · Karats and purity", f'{g["minutes"]} min read · {human(g["date"])}', mark_art("585"), "ink big"
+        if g and parts[1] == "14k-gold-stamp-meaning":  # the 14K stamp itself, with its 585 fineness (A14, 22 Dec)
+            return "Guide · Hallmarks and stamps", f'{g["minutes"]} min read · {human(g["date"])}', mark_art("14K", "585 · 58.5% gold"), "ink big"
+        if g and parts[1].startswith("how-to-buy-gold-in-") and g["kind"] != "dubai" and parts[1] != "how-to-buy-gold-in-instalments":
+            # country buying guides read "Buying gold", not the art kind's label such as "Hallmarks and testing" (A14, 22 Dec)
+            kick = ("How-to guide" if g["cat"] == "howto" else "Guide") + " · Buying gold"
+            return kick, f'{g["minutes"]} min read · {human(g["date"])}', art.art_guide(g["kind"]), "ink big"
         if g and ("locker" in parts[1] or "store-gold" in parts[1]):  # storage guides are not "Selling gold" (A14, 21 Dec)
             kick = ("How-to guide" if g["cat"] == "howto" else "Guide") + " · Storing gold"
             return kick, f'{g["minutes"]} min read · {human(g["date"])}', locker_art(), "ink big"

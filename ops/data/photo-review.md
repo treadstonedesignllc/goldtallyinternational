@@ -165,3 +165,18 @@ Rejected 7. tools/pexels_images.py now also blocks love, wedding, winged, ethnic
 | how-to-buy-silver-vs-gold | Pixabay 3813522 | white metal diamond wedding rings, no bars | gold and silver bars -> silver and gold bullion |
 | how-to-hold-gold-in-an-ira | Pixabay 987912 | German beer tap with a flag ribbon, no gold | gold bar closeup -> gold bars stacked |
 Today's 11:17 Dhaka run (21 Dec) not yet committed at review time; review it next run.
+
+## Review 15, 2026-12-22T05:13Z
+New since review 14: 9 photos (workflow commit 6253e171, 21 Dec 06:13Z). Contact sheet of all 9 viewed; the gold-bars and locker photos also viewed at full size.
+Kept 2, alt written and alt_seen set: gold-rate-in-kerala-today (gold jhumka earrings with filigree dome), how-to-store-gold-in-a-bank-locker (rows of metal lockers, some open). Also set the seen alt on how-to-buy-gold-in-germany (gold ring with a filigree crown setting and green crystal; alt only, D81 allows it). India customs alt after its freeze (from 23 Dec), Dubai customs after 25 Dec.
+Rejected 7 (data and files pushed 05:13Z, before the 05:17Z image run). tools/pexels_images.py now also blocks bead, beads, beaded, leaf, leaves, ivy, autumn, key, keys, keychain, pendulum, cone, swiss, eyelet, eyelets, grommet, loosen, closure.
+
+| Guide | Photo | Why | Query old -> new |
+|---|---|---|---|
+| bringing-gold-to-indonesia | Pixabay 3544690 | pink glass bead costume bracelet, not gold | gold bracelets -> gold bangles stack |
+| bringing-gold-to-vietnam | Pixabay 4585724 | autumn ivy leaf with a silver ring | gold rings -> gold chain necklace |
+| gold-hallmarks-explained | Pixabay 1966556 | bunch of house keys with maker marks, no gold | gold ring closeup -> gold ring hallmark closeup |
+| gold-rate-in-coimbatore-today | Pixabay 626623 | brass dowsing pendulum, not jewellery | gold chains -> gold bangles |
+| gold-rate-in-jaipur-today | Pixabay 4333047 | raw nugget on river stones, nothing about Jaipur jewellery rates | gold necklace red stones -> gold jewellery set |
+| how-to-buy-gold-bars | Pixabay 5376736 | kilo bars stamped "Swiss Bank Corporation", a brand | gold bullion bars -> gold bars closeup |
+| what-is-585-gold | Pixabay 4708034 | heap of brass and silver eyelets, not gold | gold ring macro -> 14k gold ring |
