@@ -92,7 +92,7 @@ Added 2026-12-22 by A13: pitches 133 to 143, every source opened today (web fetc
 - Visuals: a chain clasp under a magnifier, "14K" glowing, then an empty space beside it flashing "?" on "beside it"; a stamp hammer pressing a small logo next to the number on "trademark"; a plated bangle with "STERLING" crossed out on "plated".
 - Note: the duty applies to manufacturers and dealers "subject to section 294" and to articles with a quality mark; say "the law says sellers who stamp the karat must add their mark". Never say a piece without the mark is fake, and never give penalties (section 298 not opened). US only: say "in the United States". Distinct from #120 (14K tolerance, same Act) and #131 (FTC "solid gold").
 
-### 139. For 33 years, Hungary's royal crown sat in Fort Knox (added 2026-12-22) USED 2026-12-22 slot 1 (98.json)
+### 139. For 33 years, Hungary's royal crown sat in Fort Knox (added 2026-12-22) USED 2026-12-22 slot 1 (98.json) Builder searched, then fetched ADST, AFSA (Camp PDF), NIST and Daily News Hungary; hook now 'was once locked in Fort Knox' (NIST: 33 years is US custody, not all at Fort Knox; AFSA: 'for much of the Cold War'), '33 years in American hands' in scene 6; 'year 1000' became 'nearly a thousand years old' (AFSA, NIST); Carter's order and Mattsee left to the caption/sources; tilted cross shown, not said. New scene type holycrown (kings, guard, knox, fly, people, parliament) and hook prop hcrown. Render 52.1 s, -14.5 LUFS.
 - Format: famous object and famous place (Hungary, United States), channel YT.
 - Hook: For 33 years, Hungary's holy royal crown sat in Fort Knox.
 - Story: a nation (Hungary), a want (its crown back), an obstacle (the Cold War), an ending (handed back to the people, not the regime).
