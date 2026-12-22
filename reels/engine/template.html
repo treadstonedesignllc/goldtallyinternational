@@ -14849,7 +14849,7 @@ function drawHolycrown(o, sc, lt) {
     const p0 = cueT(sc, sc.people_cue || "people", .3), g0 = cueT(sc, sc.gov_cue || "government", p0 + 1), d0 = cueT(sc, sc.door_cue || "Hungarian", g0 + 1.2);
     gtSet(o.crown, 468, 402 + Math.sin(lt * 2) * 3, .62);
     o.glow.setAttribute("opacity", (.45 + .3 * eo(prog(lt, d0, .5)) + .15 * Math.sin(lt * 4)).toFixed(2));
-    const rq = prog(lt, p0 - .3, 1.0), wq = eo(prog(lt, d0 - .1, 1.2));
+    const rq = prog(lt, .1, Math.max(1, p0 + .2)), wq = eo(prog(lt, d0 - .1, 1.2));
     o.crowd.forEach((m, k) => { const q = eb(clamp((rq - m.d * .5) * 2, 0, 1)), bob = Math.abs(Math.sin(lt * 4 + k)) * 4 * q; gtSet(m.g, m.x + (468 - m.x) * .12 * wq, m.y + 200 * (1 - q) - 30 * wq - bob, .8 + .08 * wq); });
     popIn(o.tPeople, eb(prog(lt, p0 - .1, .45)), 468, 64);
     popIn(o.tGov, eb(prog(lt, g0 - .3, .4)), 468, 158);
