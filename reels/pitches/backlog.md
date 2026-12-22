@@ -44,7 +44,7 @@ Added 2026-12-22 by A13: pitches 133 to 143, every source opened today (web fetc
 - Visuals: 55 little gold figures lining up in a truck, the doors closing, then the truck empty on "vanished"; a calendar tearing off days to the ceremony on "weeks before"; a crate lid lifting by a trash bin, gold light on Tally's face on "52".
 - Note: "the last two still missing" is as of 2020 (AV Club): say "two have never been found, as far as anyone has reported". Material: AV Club says gold-plated pewter; THR is silent: say "gold-plated metal". Use of the reward differs (AP: home for his son; Irish Times: home in Mississippi): say "a home". The Oscar statuette is a trademark: show a generic gold figure, not the real design. Keep apart from #24 (plaster Oscars of the war years, backlog): build on different days.
 
-### 135. [practical] That black mark under your gold isn't dirt (added 2026-12-22) pattern: practical
+### 135. [practical] That black mark under your gold isn't dirt (added 2026-12-22) pattern: practical DRAFTED reels/drafts/2026-12-22-black-mark-under-gold.json
 - Format: practical, jewellery people wear every day (worldwide), channel IG.
 - Hook: That black mark under your gold isn't dirt. It's your makeup.
 - Story: a person (a woman with gold earrings in a 2026 dermatology case), a want (to know why her skin turns black), an obstacle (it looks like poor hygiene or a skin disease), an ending (one change and it goes away).
