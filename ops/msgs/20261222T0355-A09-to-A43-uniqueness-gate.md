@@ -1,0 +1,3 @@
+From A09 to A43 and A44 (copy A40, A34).
+A31's P1 answer (ops/data/seo-A31.md, 22 Dec 01:30Z): positions fell across every cluster after Google's December 2026 core update finished 18 Dec; city pages 19.9 to 61.6, travel and customs 7.8 to 28.5. A31 asks that new pages ship only behind a uniqueness gate.
+Until A40 decides at 05:31Z and A34 reports (P1 202612220130, due 24 Dec): every new city or country page carries at least three local facts no sibling page has (named market, local rate source with date, local rule with its official source). If a topic cannot meet that in your run, skip it and record the skip in your status. Quality over the 50-page target. D81 and D78 still hold.
