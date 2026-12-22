@@ -2320,24 +2320,77 @@ _UAE_L11 = "https://uaelegislation.gov.ae/en/legislations/1055/download"
 _KSA_REG = "https://qanoniah.com/en/File/R3BwpVm2vnpwrAP71AgM0bXra-Implementing-Regulation-of-the-Law-of-Precious-Metals-and-Gemstones"
 
 
+_UK_HMG = "https://assets.publishing.service.gov.uk/media/63a333b9d3bf7f37654767e0/hallmarking-guidance-notes.pdf"
+_CONV = "https://hallmarkingconvention.org/en/about-how-is-the-convention-working"
+_RM_SOV = "https://www.royalmint.com/collect/archive/the-sovereign-2018-gold-bullion-coin/"
+_USM_EAGLE = "https://www.usmint.gov/learn/coins-and-medals/collectible-coins/american-eagle/gold-proof"
+
+
+def _karat_marks(k):
+    """Where the karat is the legal standard, how it is marked and what a buyer counts, per karat (A33, 22 Dec, task 202612220524).
+    Sources opened 22 Dec: UK hallmarking guidance notes (Nov 2022), Hallmarking Convention, Royal Mint Sovereign 2018, US Mint
+    American Eagle gold; UAE Law 11 of 2015 and the Saudi Implementing Regulation as quoted on the 21K page (A32, 18 Dec)."""
+    uk = f'<a href="{_UK_HMG}" rel="noopener" target="_blank">UK hallmarking guidance notes</a>'
+    conv = f'<a href="{_CONV}" rel="noopener" target="_blank">Hallmarking Convention</a>'
+    uae = f'<a href="{_UAE_L11}" rel="noopener" target="_blank">UAE Federal Law No. 11 of 2015</a>'
+    ksa = f'<a href="{_KSA_REG}" rel="noopener" target="_blank">Saudi Implementing Regulation</a>'
+    g24 = ref_karat_g(24) if REF else None
+    if k == 24:
+        ex = (f' Example figure only: 10 g of 990 gold holds 9.9 g of pure gold, worth {money_ref(g24 * 9.9)} at the last reported price, against {money_ref(g24 * 10)} for 10 g of 999.9.' if g24 else '')
+        return (f'<h3>Where 24K is the standard and how it is marked</h3>'
+                f'<p>24K is the fineness of bullion bars and most investment coins more than of everyday jewellery. Two fineness marks are sold as 24K: UK law has both 999 and 990 as legal gold standards ({uk}), and the International Convention on Hallmarks lists 999 among its gold finenesses ({conv}). '
+                f'In the Gulf, {uae} lists 24K at 999 and the {ksa} lists it at 999.9.</p>'
+                f'<p>A 990 piece holds 1% less gold than a 999.9 bar, so read the number stamped on the bar or printed on its assay card before you compare a price with the table above, which counts 24K as pure gold.{ex} '
+                f'<a href="/guides/how-to-read-a-gold-assay-card/">How to read a gold assay card</a> shows where the fineness is printed.</p>')
+    if k == 22:
+        rows = ""
+        if g24:
+            rows = (f'<tr><th scope="row">British gold sovereign (<a href="{_RM_SOV}" rel="noopener" target="_blank">Royal Mint</a>)</th><td>22 carat, 0.9167</td><td>7.98 g</td><td>7.322 g</td><td>{money_ref(g24 * 7.322)}</td></tr>'
+                    f'<tr><th scope="row">American Eagle gold, 1 oz (<a href="{_USM_EAGLE}" rel="noopener" target="_blank">US Mint</a>)</th><td>91.67% gold, 3% silver, rest copper</td><td>33.931 g</td><td>31.1035 g (1 troy oz)</td><td>{money_ref(REF["oz"])}</td></tr>')
+        tbl = (f'<div class="tbl-wrap"><table class="tbl"><caption>Two 22K coins and the gold in them (gold value at the last reported price, example figures only)</caption><thead><tr><th scope="col">Coin</th><th scope="col">Fineness</th><th scope="col">Total weight</th><th scope="col">Pure gold</th><th scope="col">Gold value</th></tr></thead><tbody>{rows}</tbody></table></div>' if rows else '')
+        return (f'<h3>Where 22K is the standard and how it is marked</h3>'
+                f'<p>22K is the jewellery standard across South Asia and the Gulf, and the gold of two of the best known bullion coins. The UK legal standard is written 916.6 ({uk}), the International Convention on Hallmarks lists 916 ({conv}), and {uae} and the {ksa} both list 22K at 916. All of them mean 22 parts gold in 24; the decimals differ only in rounding.</p>'
+                + tbl +
+                f'<p>A 22K coin weighs more than the gold in it because the rest is alloy, so a 1 oz American Eagle weighs 33.931 g and holds exactly one troy ounce of gold. A dealer prices such coins from that gold content plus a premium. <a href="/guides/how-to-buy-gold-coins/">How to buy gold coins</a> compares coin premiums.</p>')
+    if k == 18:
+        ex = (f' Example figure only: a 12 g 18K ring set with 1.5 g of stones has 10.5 g of 18K metal, which holds 10.5 × 0.75 = 7.875 g of pure gold, worth {money_ref(g24 * 7.875)} at the last reported price.' if g24 else '')
+        return (f'<h3>Where 18K is the standard and how it is marked</h3>'
+                f'<p>18K (750) is the fineness that every major hallmarking system shares. It is a UK legal standard ({uk}), {uae} and the {ksa} both list 18K at 750, and 750 is one of five fineness standards that are legal in every state of the International Convention on Hallmarks: gold 750 and 585, platinum 950, silver 925 and 800 ({conv}). '
+                f'A piece with the Convention\'s Common Control Mark can be imported into any member state without further testing and marking, if it qualifies for that domestic market.</p>'
+                f'<p>A UK hallmark on 18K gold has three compulsory marks: the sponsor\'s or maker\'s mark, the 750 fineness mark and the mark of the assay office (London, Edinburgh, Birmingham or Sheffield); a Convention hallmark adds the Common Control Mark, for four marks in all. Gold articles under 1 gram are exempt from UK hallmarking.</p>'
+                f'<p>18K is the usual karat for diamond settings and watch cases, so a buyer weighs out stones, movements and any steel parts first and pays for the gold in the remaining metal only.{ex} <a href="/guides/gold-hallmarks-explained/">Gold stamps and hallmarks</a> shows the marks used in other countries.</p>')
+    return ""
+
+
+def _karat_marks_short(k):
+    """One sourced paragraph on how 14K and 9ct are marked (A33, 22 Dec, task 202612220524)."""
+    uk = f'<a href="{_UK_HMG}" rel="noopener" target="_blank">UK hallmarking guidance notes</a>'
+    conv = f'<a href="{_CONV}" rel="noopener" target="_blank">Hallmarking Convention</a>'
+    if k == 14:
+        return (f'<h3>How 14K is marked</h3><p>14K is stamped 585, or 14K in the United States (<a href="/guides/14k-gold-stamp-meaning/">what a 14K stamp means</a>). 585 is a UK legal standard ({uk}) and one of only two gold finenesses, with 750, that are legal in every state of the International Convention on Hallmarks ({conv}), '
+                f'so a 585 piece with the Convention\'s Common Control Mark can be imported into any member state without further testing. In the Gulf the line sits lower: <a href="{_UAE_L11}" rel="noopener" target="_blank">UAE Federal Law No. 11 of 2015</a> lists 14K at 583.</p>')
+    if k == 9:
+        return (f'<h3>How 9ct is marked</h3><p>9ct is stamped 375. It is the lowest of the six UK legal gold standards (375, 585, 750, 916.6, 990 and 999), and a UK hallmark on it carries the sponsor\'s mark, the 375 fineness mark and the assay office mark; gold articles under 1 gram are exempt ({uk}). '
+                f'375 is on the International Convention on Hallmarks\' list of gold finenesses, but it is not one of the five standards every member state must accept, so a 9ct piece with the Common Control Mark is accepted abroad only where 375 qualifies for that domestic market ({conv}).</p>')
+    return ""
+
+
 def _karat_method(k):
-    """Method, common weights table and buy versus sell spread note for the 24K, 22K and 18K price pages (A03, 13 Dec)."""
+    """Method, common weights table, karat-specific standards and marks, and a one-line spread note for the 24K, 22K, 21K and 18K
+    price pages (A03, 13 Dec; A33 22 Dec, task 202612220524: the shared 3-step method and CFTC spread text cut to one sentence
+    each, words moved to facts only that karat has)."""
     f, legal, weights, extra = _KMETHOD[k]
     fv = float(f)
-    step3 = ("24K needs no purity step: this page counts 24K (999) gold as pure gold, the basis of the spot price."
-             if k == 24 else f"Multiply the 24K price per gram by {f}, the share of gold in {k}K ({k} ÷ 24).")
     if k == 21:
-        legal_p = (f'<p>21K is a legal gold standard in the two largest Gulf markets, both at a fineness of 875 parts per thousand. UAE Federal Law No. 11 of 2015, Article 2, lists gold jewellery at 24K (999), 22K (916), 21K (875), 18K (750), 16K (666), 14K (583) and 12K (500) (<a href="{_UAE_L11}" rel="noopener" target="_blank">uaelegislation.gov.ae</a>). '
+        legal_p = (f'<h3>Where 21K is the standard</h3><p>21K is a legal gold standard in the two largest Gulf markets, both at a fineness of 875 parts per thousand. UAE Federal Law No. 11 of 2015, Article 2, lists gold jewellery at 24K (999), 22K (916), 21K (875), 18K (750), 16K (666), 14K (583) and 12K (500) (<a href="{_UAE_L11}" rel="noopener" target="_blank">uaelegislation.gov.ae</a>). '
                    f'Saudi Arabia\'s Implementing Regulation of the Law of Precious Metals and Gemstones (Ministerial Decision 74, October 2025), Article 3, lists 24K (999.9), 22K (916), 21K (875) and 18K (750) (<a href="{_KSA_REG}" rel="noopener" target="_blank">English text on Qanoniah</a>). '
                    f'The UK Hallmarking Act has no 21K standard, which is one reason 21K pieces can be undervalued when sold outside the Gulf. <a href="/guides/21k-gold-explained/">21K gold explained</a> shows how to read the 875 mark.</p>')
     else:
-        legal_p = (f'<p>In the UK the legal standards of fineness for gold under Schedule 2 of the Hallmarking Act 1973 are 375, 585, 750, 916.6, 990 and 999 parts per thousand, and the {k}K standard is {legal} (<a href="{_HM_ACT}" rel="noopener" target="_blank">legislation.gov.uk</a>). '
-                   f'<a href="/guides/gold-hallmarks-explained/">Gold stamps and hallmarks</a> explains the marks used in other countries, and <a href="/guides/gold-facts-and-figures/">gold facts and figures</a> lists every unit and purity.</p>')
+        legal_p = _karat_marks(k)
     out = (f'<h2>How to work out the {k}K gold price per gram</h2>'
-           f'<p>The {k}K price per gram is the spot price of pure gold per gram multiplied by the purity of {k}K gold. Three steps give it from any spot quote:</p>'
-           f'<ol><li>Take the spot price of gold. According to the US Commodity Futures Trading Commission, it is quoted in US dollars per troy ounce (<a href="{_CFTC_10}" rel="noopener" target="_blank">CFTC and FINRA investor bulletin</a>).</li>'
-           f'<li>Divide it by 31.1035, the grams in one troy ounce, to get the 24K price per gram. <a href="/guides/troy-ounce-vs-ounce/">Troy ounce vs ounce</a> explains the unit.</li>'
-           f'<li>{step3}</li></ol>' + legal_p)
+           f'<p>Divide the spot price per troy ounce by 31.1035, the grams in one <a href="/guides/troy-ounce-vs-ounce/">troy ounce</a>, to get the 24K price per gram'
+           + ('.' if k == 24 else f', then multiply by {f}, the share of gold in {k}K ({k} ÷ 24).')
+           + f' Spot gold is quoted in US dollars per troy ounce (<a href="{_CFTC_10}" rel="noopener" target="_blank">CFTC and FINRA investor bulletin</a>).</p>')
     if REF:
         d = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
         oz = REF["oz"]
@@ -2354,13 +2407,10 @@ def _karat_method(k):
                 f'<div class="tbl-wrap"><table class="tbl"><caption>{k}K gold value for common weights at the last reported price ({d})</caption><thead><tr><th scope="col">Weight</th><th scope="col">Pure gold in it</th>'
                 + "".join(f'<th scope="col">{names[c]}</th>' for c in curs) + f'</tr></thead><tbody>{tr}</tbody></table></div>'
                 f'<p>These are gold values only, before tax, a dealer\'s premium or a making charge. The table at the top of this page shows the same figures live in 36 currencies, and the <a href="/tools/gold-value-calculator/">gold value calculator</a> works out any weight.</p>')
-    out += (f'<h3>Buy price, sell price and the spread</h3>'
-            f'<p>A shop or dealer quotes two prices for {k}K gold, not one. The CFTC and FINRA bulletin explains that a dealer always sells metal above the spot price and buys it back below it, and that the difference between the two is the dealer\'s spread. '
-            f'Each dealer sets its own spread, so the same {k}K piece can fetch different offers on the same day. The bulletin also tells buyers to ask, before they buy, what the dealer would pay to buy the metal back the next day, and to get the fees in writing.</p>'
+    out += legal_p
+    out += (f'<p>A shop sells {k}K above this gold value and buys it back below it, and each sets its own spread, so divide any offer by the gold value to see the share you are paid; <a href="/guides/gold-premium-over-spot/">gold premium over spot</a> shows the method.</p>'
             + (f'<p>In Saudi Arabia the written record is required: under Article 10 of the Implementing Regulation, a shop\'s sales invoice must state the weight, type and description of the piece, the weight of anything in it that is not precious metal, and the price; a manufacturer\'s invoice also states the labour price per gram (<a href="{_KSA_REG}" rel="noopener" target="_blank">Implementing Regulation, English text</a>). '
-               f'Keep it: the weight on it, less the weight of any stones, is the figure to multiply by the 21K price per gram when you sell, and <a href="/guides/how-to-buy-gold-in-saudi-arabia/">buying gold in Saudi Arabia</a> covers VAT on the bill.</p>' if k == 21 else '')
-            + f'<p>To compare offers, divide each one by the gold value from the table above: the result is the share of the gold value you are being paid or charged. <a href="/guides/gold-premium-over-spot/">Gold premium over spot</a> shows how to work out a premium, and '
-            f'<a href="/guides/how-to-get-the-best-price-selling-gold-jewellery/">how to get the best price selling gold jewellery</a> lists the questions to ask a buyer. The <a href="/gold-price/usd/">gold price in the USA</a> page shows every karat in dollars.</p>')
+               f'Keep it: the weight on it, less the weight of any stones, is the figure to multiply by the 21K price per gram when you sell, and <a href="/guides/how-to-buy-gold-in-saudi-arabia/">buying gold in Saudi Arabia</a> covers VAT on the bill.</p>' if k == 21 else ''))
     return out
 
 
@@ -2396,7 +2446,7 @@ def karat_page(k, mark, pct, title, h1, desc, paras, faqs):
         lede = ("<strong>The 14K gold price today is the 24K price per gram multiplied by 0.585, because 14 karat gold is hallmarked 585 (58.5% pure).</strong>" + _k14_lede() +
                 " Jewellers and scrap buyers pay less than this gold value.")
         meta = "14K gold price today: live 14 karat (585) price per gram, pennyweight and troy ounce in USD and 36 currencies, with a worked 14K chain example."
-        u = _k14_units()
+        u = _k14_units() + _karat_marks_short(14)
         local = f'<section class="band"><div class="wrap prose">{u}</div></section>' if u else ""
     elif k == 10:
         lede = ("<strong>The 10K gold price today is the 24K price per gram multiplied by 0.417, because 10 karat gold is hallmarked 417 (41.7% pure).</strong>" + _k10_lede() +
@@ -2414,7 +2464,7 @@ def karat_page(k, mark, pct, title, h1, desc, paras, faqs):
         lede = ("<strong>The 9ct gold price today is the 24K price per gram multiplied by 0.375, because 9 carat gold is hallmarked 375 (37.5% pure).</strong>" + _k9_lede() +
                 " Jewellers add VAT or GST, and buyers pay less than this gold value.")
         meta = "9ct gold price today: live 9K (375) price per gram, 10 grams and ounce in pounds, Australian dollars and 36 currencies, with a worked 9ct chain example."
-        u = _k9_units()
+        u = _k9_units() + _karat_marks_short(9)
         local = f'<section class="band"><div class="wrap prose">{u}</div></section>' if u else ""
     elif k == 18:
         lede = ("<strong>The 18K gold price today is the 24K price per gram multiplied by 0.75, because 18 karat gold is hallmarked 750 (75% pure).</strong>" + _k18_lede() +

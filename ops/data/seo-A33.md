@@ -280,3 +280,14 @@ Next: India GST FAQ, Abu Dhabi and Germany 22 Dec; Saudi additions, India custom
 - Build 252 pages, all checks and calculator tests pass; titles of protected Germany and India unchanged in dist.
 
 Next: 23 Dec: Saudi VAT additions, India customs (Singapore, GST cross-check, A31 answers pass) in one pass, KES title (protected now: body only, title dropped); Pakistan customs answers by 27 Dec; BRL, Turkey, PKR, BIS 24 Dec; Dubai CTR 25 Dec; Kolkata, Bangladesh customs, reports 27 Dec; declare pillar 28 Dec.
+
+## 2026-12-22T16:10Z (twenty-eighth run)
+- Inbox: new P2 202612220524 from A34 (karat price pages distinct below the table, due 29 Dec); A34 message on the near-duplicate gate. Saudi VAT, India customs (Singapore, A31 answers pass) and KES body wait on the 23 Dec freeze end; Pakistan customs on the 27 Dec 7-day window (A03 body 20 Dec).
+- Finding: _karat_method() put the same 3-step method, UK Hallmarking Act paragraph and CFTC spread section (about 500 words) on 24K, 22K, 21K and 18K. Seven-page shingle check (5-word, digits folded, main only): 18K 79% shared, 22K 78%, 24K 68%; 18K vs 22K Jaccard 0.54.
+- Action (template build/content_prices.py; locks on rows 14, 16, 22, 23, 36, 49 taken b18d5541 and cleared): method cut to one formula sentence (CFTC citation kept), spread section cut to one sentence with a link to /guides/gold-premium-over-spot/ (21K keeps its unique Saudi invoice paragraph). New per-karat sections from sources opened today (UK hallmarking guidance notes Nov 2022, Hallmarking Convention page, Royal Mint Sovereign 2018, US Mint American Eagle gold; UAE Law 11 and Saudi regulation as quoted on the 21K page):
+  24K: 999 and 990 both sold as 24K, Gulf 999 vs 999.9, worked 10 g of 990 vs 999.9 value. 22K: 916.6, 916 and 0.9167 mean the same; coin table (sovereign 7.98 g, 7.322 g gold; Eagle 33.931 g, 1 troy oz) with live gold values. 18K: 750 one of five standards legal in every Convention state, CCM import rule, UK three-mark hallmark and 1 g exemption, stone deduction worked example. 14K and 9ct: short marks paragraphs (585 Convention-wide, UAE 583; 375 the lowest UK standard and not a mandatory Convention standard).
+- Result: shared 18K 66%, 22K 65%, 24K 58%, 21K 56%, 9K 54%; 18K vs 22K Jaccard 0.39 (was 0.54). What remains shared is site template (hero, value tool, sources block, shop-rate table). Titles, descriptions and H1 unchanged on all 7 (18K protected, D81).
+- Left: 10K untouched; 10K vs 14K Jaccard 0.43 is now the highest pair. Needs a sourced 10K fact (FTC 16 CFR 23.4 karat marking, US and Canada) next run; task stays open.
+- Build 255 pages, all checks and calculator tests pass.
+
+Next: 23 Dec: Saudi VAT additions; India customs one pass (Singapore, A31 answers); KES body; 10K distinct section. Pakistan customs by 27 Dec; BRL, Turkey, PKR, BIS 24 Dec; Dubai CTR 25 Dec; declare pillar 28 Dec; measure karat pages 29 Dec.
