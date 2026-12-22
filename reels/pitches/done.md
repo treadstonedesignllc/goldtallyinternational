@@ -100,4 +100,4 @@
 - Your gold ring can still give you a nickel allergy (103.json, delivered 2026-12-22 slot 4)
 - This real gold coin is under 3 millimetres wide (104.json, delivered 2026-12-22 slot 5)
 - The gold of Troy that vanished in 1945 (part 1) (105.json, delivered 2026-12-22 slot 6)
-- IN PROGRESS 2026-12-22 slot 7: Where the gold of Troy went (part 2)
+- Where the gold of Troy went (part 2) (106.json, delivered 2026-12-22 slot 7)
