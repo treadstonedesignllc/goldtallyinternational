@@ -33,9 +33,9 @@
   "2": "scenes 4 to 12: the find, the money, the lawsuit, the escape, the capture, the question (twist at scene 10), jail",
   "3": "scenes 13 to 16: ten years, release, the coins still missing, sign-off"
  },
- "words": 238,
- "planned_seconds": 92,
- "twist_at_word": 151,
+ "words": 245,
+ "planned_seconds": 94,
+ "twist_at_word": 150,
  "scenes": [
   {
    "type": "story",
@@ -61,11 +61,11 @@
      "s": "coin"
     },
     {
-     "at": "jail.",
+     "at": "jail",
      "s": "impact"
     }
    ],
-   "say": "Tommy Thompson finds a sunken ship full of gold. It costs him ten years in jail.",
+   "say": "Tommy Thompson finds a ship of gold. He spends a decade in jail over one question.",
    "visual_note": "Night sea, lightning. A diver's lamp sweeps a dark wreck and catches a glint of gold bars; on 'jail' the lamp snaps off and a cell door slams in a flash. Tally at the right, wide eyed."
   },
   {
@@ -130,9 +130,9 @@
    "label": "1988, off South Carolina",
    "value": 2,
    "suffix": " km down",
-   "sub": "His robot finds the ship of gold.",
+   "sub": "His team finds the ship of gold.",
    "cue": "1988.",
-   "say": "1988. Off South Carolina, more than two kilometres down, his robot finds her. Gold bars. Gold coins. Everywhere.",
+   "say": "1988. Off South Carolina, more than two kilometres down, his team finds her. Gold bars. Gold coins. Everywhere.",
    "visual_note": "A depth gauge spins down to 2 km; a remote vehicle's beams reveal a ghostly wreck with stacks of gold bars and scattered coins in the silt. Tally rides on top of the robot, cheering.",
    "with": {
     "who": "tally",
@@ -191,7 +191,7 @@
    ],
    "sfx": [
     {
-     "at": "But",
+     "at": "Then",
      "s": "whoosh2"
     },
     {
@@ -199,7 +199,7 @@
      "s": "impact"
     }
    ],
-   "say": "But his investors say they never see a cent. In 2005, they sue.",
+   "say": "Then his investors say they never see a cent. In 2005, they sue.",
    "visual_note": "Rain on a city street; the 161 investor portraits turn from smiles to frowns one by one; a lawsuit stamped 2005 slams onto a desk. Thompson looks away. Tally shrugs, uneasy."
   },
   {
@@ -303,7 +303,7 @@
      "s": "coin"
     }
    ],
-   "say": "The judge wants one answer. Where are the 500 gold coins made from the ship's gold?",
+   "say": "The judge wants one answer. Where are 500 gold coins made from the ship's gold?",
    "visual_note": "Twist moment. A single spotlight on 500 gold coins stamped with a paddle steamer, then they fade to empty velvet slots. Tally stares at the empty case.",
    "with": {
     "who": "tally",
@@ -389,9 +389,13 @@
     {
      "at": "Ten.",
      "s": "impact"
+    },
+    {
+     "at": "million",
+     "s": "coin"
     }
    ],
-   "say": "One year. Five. Ten. His answer never changes.",
+   "say": "One year. Five. Ten. The fine passes three million dollars. His answer never changes.",
    "visual_note": "Seasons pass outside a cell window; Thompson's hair turns white; tally marks fill the wall. The fine meter passes three million. Tally sits quietly by the window."
   },
   {
@@ -418,11 +422,15 @@
      "s": "whoosh"
     },
     {
+     "at": "silent.",
+     "s": "pop"
+    },
+    {
      "at": "missing.",
      "s": "impact"
     }
    ],
-   "say": "March 2026. After more than ten years inside, Tommy walks out. The 500 coins are still missing.",
+   "say": "March 2026. After more than ten years inside, Tommy walks out. Still silent. And the 500 coins? Still missing.",
    "visual_note": "Prison gate opens onto a grey morning; an older Thompson walks out alone, hands in pockets. An empty coin case floats beside him. Tally watches from the gate."
   },
   {
