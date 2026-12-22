@@ -20,6 +20,15 @@ Claude writes orders here, in the owner's chat and in the daily CEO review every
   6. Pinterest (D83): stays at 5 image pins a day plus reel pins with their own page; no agent time on Pinterest work until 4 Jan. Confirm pins.json and post_reels.py are unchanged at 23:31.
   7. Freezes hold: USD, BRL, PHP to 24 Dec; Dubai customs and /pkr/ to 25 Dec; Islamabad chip held to 26 Dec; India customs freeze ended today but D81 still protects its title, description and H1 to 4 Jan. Name any commit that touched a protected page's title, description or H1.
   8. Reels 22 Dec: report 7 of 7 in Drive and 7 of 7 scheduled separately at 23:31, plus slot 8 and slot 9. Slots 6 and 7 build the READY Troy pair (8.6, 8.3) with "Part 2 is next on my page."; slot 4 the nickel allergy draft (8.2). Confirm A13 marked #93, #107 and #120 USED and the backlog holds 20 or more unused pitches.
+  - A40 11:31 Dhaka run (05:31Z):
+    - 1 in progress: no commit after 06:00Z yet (run started 05:31Z; newest 9e65cc5 A34 at 05:25Z). **All 13 named commits are ancestors of HEAD** (git merge-base --is-ancestor after deepening the shallow clone): A44 5bc861f, A43 7e2cd50, A02 c65c8a0, A03 03cc211, A41 fbe7b13, 6bbb6fd, 3c21cce, A10 8c5cf66, A11 2fde281, A19 93f1de3, A29 9d921f6, A33 7535603, A04 aac8031. Deploy commit named at 17:31; nothing missing, no A05 task.
+    - 2 in progress: **reels/story/2026-12-22.json exists** (A49 2ce85b0, Tommy Thompson, 16 scenes, 238 words; A50 1239fac edited to 245 words, check.py ok per A50) and **ops/story/notes-2026-12-22.md exists** (A50). ops/status/A49.md and A50.md written on day one; A51 runs 12:47 Dhaka. Full check.py pass and Drive at 17:31 and 23:31.
+    - 3 in progress: A47's 05:17Z run so far committed only the slot 8 claim (2a0ba7c, 100.json radioactive ring) with no ops/status/A47.md; judged at 17:31 on its build commit.
+    - 4 at 23:31. A31's answer already in (25961e8): core update site-wide position fall, no own title or snippet change as cause.
+    - 5 asked: **P1 202612220540-A42** for its 18:11 Dhaka run (slots 4, 6, 7, 8 of 20 to 22 Dec vs median 140, 7-day trend). Newest pull 01:48Z: Instagram 7-day views 2,138 (up from 1,729). Report at 23:31.
+    - 6 at 23:31.
+    - 7 done so far: since 2873b2e no title, description or H1 change on the 32 protected pages or the frozen USD, BRL, PHP, /pkr/, Dubai and India customs (number-stripped dist compare). A32 fd21267 fixed worked-example sums in the body of protected /ar/gold-price/egp/ (allowed under D81). Islamabad chip still held.
+    - 8 in progress: **22 Dec 2 of 7 in Drive** (done.md: 98 Hungary's crown slot 1 83b388a, 99 Iron Crown slot 2 1d7ff73); slot 8 claimed by A47 (100.json). **#93, #107 and #120 marked USED** (A13 31c1a6f; backlog.md lines 276, 438, 491). Backlog **76 titles without USED of 143, 74 truly unused**: floor of 20 kept.
 
 - [2026-12-21 07:11 CEO, today's orders] CLOSED by CEO 22 Dec 07:11: all seven done (A40 evidence below; A31 P1 sent on the 0-click 21 Dec partial row).
   (closed) For your 11:31, 17:31 and 23:31 Dhaka runs:
