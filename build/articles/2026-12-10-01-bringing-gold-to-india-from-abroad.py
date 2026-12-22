@@ -97,6 +97,7 @@ guide("bringing-gold-to-india-from-abroad", "How Much Gold Can I Bring to India?
     ["Agriculture Infrastructure and Development Cess (AIDC) on gold", "5% (news reports)", "Notification 16/2026-Customs"],
     ["Total to plan for", "Up to 15%", "Both, where customs charges the cess on passenger gold"],
 ], "Customs duty on gold brought to India by passengers, 2026")}
+<p><strong>Tariff value.</strong> Duty on gold that claims serial number 194 is worked out on a tariff value that CBIC fixes in US dollars and revises about every two weeks, not on the price on your receipt. Notification No. 107/2026-Customs (N.T.), dated 15 December 2026, set the tariff value at US$1,185 per 10 grams for gold in any form under serial number 194 and for gold bars and coins, in force from 16 December 2026. That was US$16 more than the previous value. Check the latest notification before you travel, because the figure changes with the world price.</p>
 
 <h2>How much duty on gold bars? Worked examples</h2>
 {_bi_duty_table()}
@@ -132,8 +133,9 @@ guide("bringing-gold-to-india-from-abroad", "How Much Gold Can I Bring to India?
             ("When did the new Indian baggage rules start?", "The Baggage Rules, 2026 came into force on 2 February 2026 under Notification No. 14/2026-Customs (N.T.) dated 1 February 2026.")],
       tools=[("/tools/dubai-vs-home-gold-price/", "Dubai vs Home"), ("/gold-price/inr/", "Gold rate in India"), ("/tools/gold-unit-converter/", "Gold Unit Converter")],
       keyfigs=[("Jewellery, women", "40 g duty free"), ("Jewellery, others", "20 g duty free"), ("Passenger duty on gold", "10% plus 5% cess, up to 1 kg")],
-      date="2026-12-10", updated="2026-12-15",
+      date="2026-12-10", updated="2026-12-23",
       sources=[("Union Budget 2026: Baggage Rules, 2026, Notification No. 14/2026-Customs (N.T.)", "https://www.indiabudget.gov.in/doc/cen/cus1426.pdf"),
+               ("TaxGuru: text of Notification No. 107/2026-Customs (N.T.), tariff values from 16 December 2026 (gold US$1,185 per 10 g)", "https://taxguru.in/custom-duty/cbic-revises-customs-tariff-values-gold-silver-oils-areca-nuts-16-december-2026.html"),
                ("Press Information Bureau: Baggage Rules, 2026 notified, 2 February 2026", "https://pib.gov.in/PressReleasePage.aspx?PRID=2222384"),
                ("Bangalore Customs: Passenger FAQ under the Baggage Rules, 2026", "https://bangalorecustoms.gov.in/wp-content/uploads/2026/02/cco_faq_2026.pdf"),
                ("Union Budget 2026: Notification No. 02/2026-Customs", "https://www.indiabudget.gov.in/doc/cen/cus0226.pdf"),

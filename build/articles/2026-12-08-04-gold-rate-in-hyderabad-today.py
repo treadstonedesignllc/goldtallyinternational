@@ -102,4 +102,6 @@ guide("gold-rate-in-hyderabad-today", "Gold Rate in Hyderabad Today: 22K, 24K pe
             ("How much GST is charged on gold in Hyderabad?", "GST on gold jewellery is 3% of the total value, including the making charge, according to the GST Council's guidance. The rate is the same across India.")],
       tools=[("/gold-price/inr/", "Gold price in India"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator"), ("/tools/karat-purity-converter/", "Karat and Purity Converter")],
       keyfigs=[("22K, 4 Dec 2026", "₹1,18,000 per 10 g"), ("GST on gold", "3%"), ("Telangana hallmarking districts", "13")],
+      sources=[('The Hans India, 4 December 2026: Gold and Silver rates today in Hyderabad, Visakhapatnam (22K ₹1,18,000 and 24K ₹1,28,730 per 10 g)', 'https://www.thehansindia.com/business/gold-and-silver-rates-today-4-dec-2026-in-hyderabad-visakhapatnam-check-gold-prices-of-18k-22k-24k-1148324'),
+               ('Karnataka Commercial Taxes Department: Schedule of CGST rates on goods as on 31 March 2021 (headings 7108 and 7113 at 1.5% CGST, 3% with SGST)', 'https://gst.kar.nic.in/Documents/General/GSTratescheduleforgoodsason31032021.pdf')],
       date="2026-12-08", updated="2026-12-14")

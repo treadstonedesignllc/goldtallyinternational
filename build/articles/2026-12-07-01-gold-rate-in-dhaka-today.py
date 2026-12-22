@@ -76,5 +76,9 @@ guide("gold-rate-in-dhaka-today", "Gold price in Dhaka today: BAJUS rates per vo
             ("Where is the main gold market in Dhaka?", "Baitul Mukarram in central Dhaka has about 120 jewellery establishments, and Tantibazar in Old Dhaka is the historic centre of gold making.")],
       tools=[("/gold-price/bdt/", "Gold price in Bangladesh"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator"), ("/my-gold/", "My Gold Vault")],
       keyfigs=[("22K, " + _dk_short, f"Tk {_dk_22:,} per vori"), ("1 vori", "11.664 g"), ("VAT on gold", "Included in rate")],
+      sources=[('UNB, 18 June 2026: Gold ornament prices fall as BAJUS adopts new VAT-inclusive pricing system (fixed VAT of Tk 2,500 per bhori, no separate VAT)', 'https://unb.com.bd/category/Business/gold-ornament-prices-fall-as-bajus-adopts-new-vat-inclusive-pricing-system/188524'),
+               ('The Daily Star, 30 June 2026: Govt fixes flat VAT on gold, diamonds, silver (Tk 2,500 per bhori, Finance Bill passed)', 'https://www.thedailystar.net/business/news/govt-fixes-flat-vat-gold-diamonds-silver-4212521'),
+               ('UNB, 19 September 2026: Gold prices rise again in Bangladesh (116 adjustments in 2026: 58 rises, 57 cuts, one VAT adjustment)', 'https://unb.com.bd/category/business/gold-prices-rise-again-in-bangladesh/195712'),
+               ('Dhaka Tribune, 29 January 2026: Gold price crosses Tk286,000 per bhori in Bangladesh, hits fresh record (22K Tk 286,001)', 'https://www.dhakatribune.com/bangladesh/402078/gold-price-crosses-tk286-000-per-bhori-in')],
       date="2026-12-07", updated="2026-12-11",
       corrections=[("2026-12-11", "The page gave the 4 December 2026 morning rate (22K Tk 204,703 per vori) as the latest BAJUS rate. BAJUS cut it to Tk 202,604 at 14:30 the same day and raised it to Tk 209,427 on 5 December. The rate tables, bills and answers now use the newest change in our verified BAJUS record.")])

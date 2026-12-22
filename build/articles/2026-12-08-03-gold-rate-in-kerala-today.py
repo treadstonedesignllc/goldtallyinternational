@@ -108,4 +108,6 @@ guide("gold-rate-in-kerala-today", "Gold Rate in Kerala Today: 22K per Pavan (8 
             ("What was Kerala's highest gold rate in 2026?", "Kerala Kaumudi reported a record of ₹1,31,160 per sovereign, ₹16,395 per gram, for 22K gold on 29 January 2026.")],
       tools=[("/gold-price/inr/", "Gold price in India"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator"), ("/tools/gold-unit-converter/", "Gold Unit Converter")],
       keyfigs=[("22K, 7 Dec 2026", "₹95,960 per pavan"), ("1 pavan", "8 g"), ("GST on gold", "3%")],
+      sources=[('Onmanorama, 2 February 2026: Kerala gold prices swing wildly, drop ₹9,800 (Kerala rate above ₹1.31 lakh per sovereign at the January peak)', 'https://www.onmanorama.com/news/business/2026/02/02/kerala-gold-rates-volatility.html'),
+               ('Karnataka Commercial Taxes Department: Schedule of CGST rates on goods as on 31 March 2021 (headings 7108 and 7113 at 1.5% CGST, 3% with SGST)', 'https://gst.kar.nic.in/Documents/General/GSTratescheduleforgoodsason31032021.pdf')],
       date="2026-12-08", updated="2026-12-12")

@@ -85,4 +85,6 @@ guide("gold-rate-in-sharjah-today", "Gold rate in Sharjah today: Central Souk an
             ("When is the Sharjah jewellery show?", "The Watch and Jewellery Middle East Show is held at Expo Centre Sharjah. In 2026 the 57th edition was in June and the 58th ran from 30 September to 4 October.")],
       tools=[("/gold-price/aed/", "Gold rate in the UAE"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator"), ("/tools/gold-unit-converter/", "Unit Converter")],
       keyfigs=[("22K, 9 Dec 2026", "AED 420.50 per gram"), ("UAE VAT", "5%"), ("Central Souq shops", "About 600")],
+      sources=[('Khaleej Times, 29 November 2025: 14K gold price revealed for first time in Dubai (Dubai Jewellery Group rates for 24K, 22K, 21K, 18K and 14K)', 'https://www.khaleejtimes.com/uae-14k-gold-price-revealed-for-first-time-in-dubai'),
+               ("Gulf News, 18 July 2025: Over 47 years on, Sharjah's Central Souq remains a timeless treasure (opened 1978, about 600 shops)", 'https://gulfnews.com/uae/over-47-years-on-sharjahs-central-souq-remains-a-timeless-treasure-1.500201632')],
       date="2026-12-09", updated="2026-12-19")

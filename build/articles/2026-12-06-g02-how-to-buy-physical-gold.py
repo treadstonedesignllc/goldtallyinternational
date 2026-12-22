@@ -66,4 +66,6 @@ guide("how-to-buy-physical-gold", "How to Buy Physical Gold: 7 Steps, Premiums a
             ("Do I need to declare physical gold I buy?", "Rules differ by country, especially for carrying gold across borders. Check customs and tax rules where you live.")],
       tools=[("/gold-price/24k/", "24K gold price today"), ("/tools/gold-unit-converter/", "Unit Converter"), ("/tools/gold-value-calculator/", "Gold Value Calculator")],
       keyfigs=[("Bar fineness", "999.9"), ("1 troy ounce", "31.1035 g"), ("Main check", "Premium over spot")],
+      sources=[('Council Directive 2006/112/EC (EU VAT Directive), Title XII, Chapter 5: special scheme for investment gold, Article 344 definition', 'https://www.legislation.gov.uk/eudr/2006/112/title/XII/chapter/5/section/1'),
+               ('Karnataka Commercial Taxes Department: Schedule of CGST rates on goods as on 31 March 2021 (headings 7108 and 7113 at 1.5% CGST, 3% with SGST)', 'https://gst.kar.nic.in/Documents/General/GSTratescheduleforgoodsason31032021.pdf')],
       howto=_steps, date="2026-12-06", updated="2026-12-13", cat="howto")
