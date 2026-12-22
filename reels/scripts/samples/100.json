@@ -409,7 +409,8 @@
      "s": "geiger"
     }
    ],
-   "say": "In the 1930s and 40s, used seeds were melted into jewellery gold."
+   "say": "In the 1930s and 40s, used seeds were melted into jewellery gold.",
+   "hold": 0.7
   },
   {
    "type": "hotring",
@@ -502,7 +503,8 @@
      "s": "impact"
     }
    ],
-   "say": "In 1996, a medical journal warned: radioactive gold rings still exist."
+   "say": "In 1996, a medical journal warned: radioactive gold rings still exist.",
+   "hold": 0.6
   },
   {
    "type": "end",

@@ -5273,23 +5273,23 @@ function drawHotring(o, sc, lt) {
     const bq = prog(lt, m0 + .25, .5);
     o.bar.style.opacity = bq > 0 && bq < 1 ? 1 : 0; o.bar.setAttribute("transform", "translate(" + (720 - 252 * eo(bq)).toFixed(1) + " " + (160 + 180 * bq * bq).toFixed(1) + ") rotate(" + (-30 * bq).toFixed(1) + ")");
     const fq = eo(prog(lt, m0 - .1, .7));
-    const pour = eo(prog(lt, r0 - .7, .5));
+    const pour = eo(prog(lt, r0 - .9, .45));
     o.cru.setAttribute("transform", "translate(468 520) rotate(" + (32 * pour).toFixed(1) + ") scale(" + (1 + .05 * pulse(m0)).toFixed(3) + ")");
     o.molten.setAttribute("rx", (118 * fq).toFixed(1)); o.molten.setAttribute("ry", (22 * fq).toFixed(1));
     o.molten.setAttribute("fill", "hsl(" + (30 + 8 * Math.sin(lt * 6)).toFixed(0) + ",100%," + (58 + 6 * Math.sin(lt * 9)).toFixed(0) + "%)");
     o.heat.setAttribute("opacity", (fq * (.55 + .15 * Math.sin(lt * 7)) * (1 - .4 * prog(lt, r0 + .8, .8))).toFixed(2));
-    const sq = prog(lt, r0 - .3, .5), se = prog(lt, r0 + .6, .4);
+    const sq = prog(lt, r0 - .5, .4), se = prog(lt, r0 + .4, .4);
     o.stream.setAttribute("stroke-dashoffset", (400 - 400 * sq + 400 * se).toFixed(0));
     o.stream.setAttribute("opacity", sq > 0 && se < 1 ? 1 : 0);
-    o.mfill.setAttribute("opacity", eo(prog(lt, r0, .4)).toFixed(2));
-    const ringq = eb(prog(lt, r0 + .55, .5));
+    o.mfill.setAttribute("opacity", eo(prog(lt, r0 - .2, .3)).toFixed(2));
+    const ringq = eb(prog(lt, r0 + .15, .45));
     o.ring.style.opacity = clamp(ringq * 1.5, 0, 1); o.ring.setAttribute("transform", "translate(720 " + (520 - 140 * ringq).toFixed(1) + ") scale(" + (.5 + .5 * ringq).toFixed(3) + ")");
     o.smoke.forEach((c, k) => { const u = ((lt * .5 + k / 6) % 1); c.setAttribute("cx", (440 + (k * 23) % 60 + Math.sin(lt + k) * 20).toFixed(1)); c.setAttribute("cy", (300 - u * 260).toFixed(1)); c.setAttribute("r", (20 + 40 * u).toFixed(1)); c.setAttribute("opacity", (fq * .25 * (1 - u)).toFixed(2)); });
     popIn(o.tYears, eb(prog(lt, .05, .45)), 200, 70);
     popIn(o.tClean, eb(prog(lt, m0 + .2, .4)) * (1 - prog(lt, r0 - .2, .3)), 740, 160);
     popIn(o.tWho, eb(prog(lt, m0 + .1, .45)), 260, 650);
-    popIn(o.tJewel, eb(prog(lt, r0 + .7, .45)), 720, 650);
-    alloySpark(o, lt, r0 + .6, 720, 380, 110);
+    popIn(o.tJewel, eb(prog(lt, r0 + .25, .4)), 720, 650);
+    alloySpark(o, lt, r0 + .3, 720, 380, 110);
     return;
   }
   if (o.mode === "leftovers") {
