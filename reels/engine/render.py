@@ -219,7 +219,7 @@ def build_timeline(script, use_voice=True):
     return clips, words, round(t + 0.15, 2)
 
 
-SFX_GAIN = {"whoosh": .34, "whoosh2": .34, "impact": .5, "pop": .3, "riser": .32, "ding": .3, "coin": .32}
+SFX_GAIN = {"geiger": .42, "whoosh": .34, "whoosh2": .34, "impact": .5, "pop": .3, "riser": .32, "ding": .3, "coin": .32}
 
 def _cue(sc, words, cue, fallback):
     """Local time (from scene start) of the first spoken word in the scene that starts with `cue`."""
