@@ -98,3 +98,4 @@
 - The gold in Klimt's The Kiss is real (101.json, delivered 2026-12-22 slot 3)
 - He found a ship of gold. Then he vanished (102.json, delivered 2026-12-22 slot 9)
 - Your gold ring can still give you a nickel allergy (103.json, delivered 2026-12-22 slot 4)
+- IN PROGRESS 2026-12-22 slot 5: This real Swiss gold coin is under 3 millimetres wide (104.json)

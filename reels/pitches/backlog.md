@@ -125,7 +125,7 @@ Added 2026-12-22 by A13: pitches 133 to 143, every source opened today (web fetc
 - Visuals: a gold leaf floating down and settling on a canvas, a brush pressing it smooth on "gold leaf"; a mosaic wall of tiny gold tiles glittering behind Tally on "Ravenna"; a "SOLD" tag landing on an unfinished canvas on "before he finished".
 - Note: dates differ (artnet 1907 to 1908; Belvedere 1908/09): say "around 1908". Buyer: artnet says the city of Vienna; the Belvedere pages do not say: say "it was bought before he finished it". Show an abstract golden painting, not a copy of The Kiss (keep it our own drawing). 72 inches is about 183 cm: say "almost 2 metres square" or leave out. No money value today.
 
-### 142. This real Swiss gold coin is under 3 millimetres wide (added 2026-12-22)
+### 142. This real Swiss gold coin is under 3 millimetres wide (added 2026-12-22) USED 2026-12-22 slot 5 (104.json)
 - Format: record object (Switzerland), channel YT.
 - Hook: This real gold coin is under 3 millimetres wide.
 - Story: a mint (Swissmint), a want (the smallest gold coin ever), an obstacle (a face too small to see), an ending (a coin sold with its own magnifier).
