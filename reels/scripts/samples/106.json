@@ -1,1 +1,295 @@
-{}
+{
+ "id": "sample-106",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "two-part",
+ "part": 2,
+ "music": "upbeat",
+ "title": "Where the gold of Troy went (part 2)",
+ "lesson": "Soviet troops found the Troy gold in Berlin in May 1945 and sent it to Moscow, where the Pushkin Museum kept it in its cellars, still in its Berlin boxes, for 48 years before admitting it had it. It went on show in Moscow on 15 April 1996 after a half-century of secrecy. The gold dates to about 2500 BC, long before Homer and before King Priam's Troy (RFE/RL, Christian Science Monitor, Wikipedia).",
+ "surprise": "'Priam's treasure' is older than King Priam's Troy: about 2500 BC, long before Homer.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "museum",
+   "camera": "punch",
+   "instant": true,
+   "title": "Troy's gold vanished in 1945.",
+   "highlight": [
+    "Troy's",
+    "1945."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "expr": "surprised",
+     "pose": "point",
+     "pos": "right"
+    }
+   ],
+   "prop": {
+    "type": "troycase",
+    "pos": "left",
+    "size": 470,
+    "vanish_cue": "vanished",
+    "q_cue": "Where"
+   },
+   "sfx": [
+    {
+     "at": "Troy's",
+     "s": "whoosh"
+    },
+    {
+     "at": "vanished",
+     "s": "impact"
+    },
+    {
+     "at": "Where",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "Troy's gold vanished in 1945. Where did it go?"
+  },
+  {
+   "type": "story",
+   "setting": "museum",
+   "characters": [
+    {
+     "who": "tally",
+     "expr": "thinking",
+     "pose": "think",
+     "pos": "center",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally",
+    "text": "It ended up in a museum. Just not in Berlin."
+   },
+   "sfx": [
+    {
+     "at": "museum.",
+     "s": "pop"
+    },
+    {
+     "at": "Berlin.",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "Spoiler: it ended up in a museum. Just not in Berlin."
+  },
+  {
+   "type": "troy",
+   "mode": "moscow",
+   "title": "Found, then moved east",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "find_cue": "Berlin",
+   "move_cue": "send",
+   "land_cue": "Moscow.",
+   "sfx": [
+    {
+     "at": "Soviet",
+     "s": "whoosh"
+    },
+    {
+     "at": "Berlin",
+     "s": "pop"
+    },
+    {
+     "at": "send",
+     "s": "whoosh2"
+    },
+    {
+     "at": "Moscow.",
+     "s": "impact"
+    }
+   ],
+   "say": "In May 1945, Soviet troops find the treasure in Berlin and send it to Moscow."
+  },
+  {
+   "type": "troy",
+   "mode": "cellar",
+   "title": "Hidden in the cellars",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "point"
+   },
+   "museum_cue": "Pushkin",
+   "cellar_cue": "cellars,",
+   "box_cue": "boxes.",
+   "sfx": [
+    {
+     "at": "Pushkin",
+     "s": "pop"
+    },
+    {
+     "at": "cellars,",
+     "s": "impact"
+    },
+    {
+     "at": "boxes.",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "The Pushkin Museum hides it in the cellars, still packed in its Berlin boxes."
+  },
+  {
+   "type": "troy",
+   "mode": "years",
+   "title": "48 years in the dark",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "years_cue": "48",
+   "admit_cue": "admits",
+   "sfx": [
+    {
+     "at": "48",
+     "s": "impact"
+    },
+    {
+     "at": "Then",
+     "s": "whoosh"
+    },
+    {
+     "at": "admits",
+     "s": "ding"
+    }
+   ],
+   "say": "For 48 years! Then the museum finally admits it has the gold."
+  },
+  {
+   "type": "troy",
+   "mode": "show",
+   "title": "On show in Moscow",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer"
+   },
+   "date_cue": "April",
+   "light_cue": "secrecy,",
+   "show_cue": "show",
+   "sfx": [
+    {
+     "at": "April",
+     "s": "whoosh"
+    },
+    {
+     "at": "secrecy,",
+     "s": "pop"
+    },
+    {
+     "at": "show",
+     "s": "coin"
+    }
+   ],
+   "say": "In April 1996, after half a century of secrecy, it goes on show in Moscow."
+  },
+  {
+   "type": "troy",
+   "mode": "timeline",
+   "title": "The twist",
+   "riser": true,
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "older_cue": "older",
+   "bc_cue": "2500",
+   "homer_cue": "Homer!",
+   "sfx": [
+    {
+     "at": "twist?",
+     "s": "whoosh2"
+    },
+    {
+     "at": "older",
+     "s": "pop"
+    },
+    {
+     "at": "2500",
+     "s": "impact"
+    },
+    {
+     "at": "Homer!",
+     "s": "ding"
+    }
+   ],
+   "say": "The twist? This gold is far older than King Priam's Troy. About 2500 BC, long before Homer!"
+  },
+  {
+   "type": "troy",
+   "mode": "stamp",
+   "title": "The lesson",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "famous_cue": "famous",
+   "guess_cue": "guess,",
+   "date_cue": "dates",
+   "sfx": [
+    {
+     "at": "famous",
+     "s": "pop"
+    },
+    {
+     "at": "guess,",
+     "s": "impact"
+    },
+    {
+     "at": "dates",
+     "s": "ding"
+    }
+   ],
+   "say": "So a famous name on gold is just a guess, until someone dates it."
+  },
+  {
+   "type": "end",
+   "line": "Older than King Priam's Troy",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Troy's gold vanished from Berlin in 1945. So where did it go?\n\nSoviet troops found it in Berlin in May 1945 and sent it to Moscow. The Pushkin Museum kept it in its cellars, still in its Berlin boxes, for 48 years before admitting it had the gold. It went on show in Moscow on 15 April 1996, after half a century of secrecy. The twist: the gold dates to about 2500 BC, long before Homer and older than King Priam's Troy. A famous name is a guess until someone dates it.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#troy",
+  "#history",
+  "#archaeology",
+  "#museum",
+  "#treasure"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-hallmarks-explained/?utm_source=instagram&utm_medium=social&utm_campaign=tally-troy-gold-2",
+ "sources": [
+  "RFE/RL, Roland Eggleston, Looting The Treasures Of Ancient Troy. Again!, March 1996 (opened 2026-12-22 by the slot 7 builder via search then fetch): \"Invading Soviet troops found the treasure in Berlin in May 1945 and sent it to Moscow.\"; \"hidden away in its cellars from 1945 until 1993.\"; \"For 48 years, the Pushkin Museum kept it secreted still in the boxes from which it left Berlin.\"; \"as soon as the museum acknowledged its existence in August 1993.\" https://www.rferl.org/a/1080095.html",
+  "The Christian Science Monitor, Under protest from Germany, Moscow displays ancient gold treasures, 17 April 1996 (opened 2026-12-22 via search then fetch): \"unveiling one of the most famous archaeological finds in history on April 15 after a half-century of secrecy\"; \"went on public display for a year at Moscow's Pushkin Museum\"; \"was later determined to date to about 2500 BC during the Bronze Age and long before Homer.\" https://csmonitor.com/1996/0417/17121.html",
+  "Wikipedia, Priam's Treasure (opened 2026-12-22 via search then fetch): the layer \"was assigned to Troy II, whereas Priam would have been king of Troy VI or VII, occupied hundreds of years later\"; \"the described layer of origin is now agreed to be prior to King Priam's lifetime.\" Note: Wikipedia dates the museum's admission to 1994, RFE/RL to August 1993, so the voice gives no admission year. https://en.wikipedia.org/wiki/Priam%27s_Treasure"
+ ],
+ "notes": "Built by slot 7 on 2026-12-22 from READY draft 2026-12-21-troy-gold-vanished-part-2.json (A36/A37/A38/A39). Changes: 'in 1993' dropped from the voice (RFE/RL August 1993 vs Wikipedia 1994); twist now 'far older than King Priam's Troy' (Wikipedia: Troy II layer, prior to Priam's lifetime); six statement cards replaced by new troy modes moscow, cellar, years, show, timeline, stamp; recap reuses the part 1 troycase hook prop."
+}

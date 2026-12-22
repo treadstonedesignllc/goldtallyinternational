@@ -10447,6 +10447,7 @@ function buildTroy(el, sc) {
   const map = o.mode === "smuggle" || o.mode === "berlin";
   svgEl("rect", { x: 0, y: 0, width: 936, height: 700, fill: "url(#" + (o.mode === "dig" ? "tysky" : map ? "tysea" : "tybg") + n + ")" }, cl);
   o.sparks = Array.from({ length: 6 }, (_, k) => { const p = ebSparkle(cl, 18, "#FFFFFF"); p._x = 110 + k * 145; p._y = k % 2 ? 120 : 600; return p; });
+  if (["moscow", "cellar", "years", "show", "timeline", "stamp"].includes(o.mode)) return tyBuild2(o, sc, s, cl);
   if (o.mode === "dig") {
     cl.insertAdjacentHTML("beforeend", '<circle cx="760" cy="120" r="60" fill="#FFF3C8" opacity=".9"/><path d="M0 330 Q200 250 420 300 Q640 240 936 290 L936 700 L0 700Z" fill="#C9A26A"/>' +
       '<path d="M0 380 L936 380 L936 700 L0 700Z" fill="url(#tyearth' + n + ')"/>' + [430, 500, 570, 640].map((y, k) => '<path d="M0 ' + y + ' Q468 ' + (y - 14 + k * 4) + ' 936 ' + y + '" stroke="#4A2A10" stroke-width="3" opacity=".35" fill="none"/>').join("") +
@@ -10557,9 +10558,182 @@ function buildTroy(el, sc) {
   o.part.innerHTML = '<rect x="-150" y="-46" width="300" height="92" rx="46" fill="#F0C75A" stroke="#8A5E12" stroke-width="6"/><text y="18" text-anchor="middle" font-family="Inter" font-weight="900" font-size="52" fill="#1B120C">PART 2</text>';
   return o;
 }
+/* ---------- troy part 2 (106.json): moscow (crate rides a dashed route from a Berlin pin east to a Moscow pin), cellar (camera drops from a museum front to a dark cellar; crates stamped BERLIN pop in), years (a heavy cellar door, a counter rolls to 48 years, the door swings open on admit_cue), show (spotlight snaps on, the diadem rises into a glass case, date pill), timeline (a time line: the diadem sits by King Priam's Troy, its KING PRIAM tag peels off on older_cue, it slides back to about 2500 BC on bc_cue, the gap to Homer glows on homer_cue), stamp (a KING PRIAM? label turns to ? on guess_cue, a gold date stamp lands on the diadem on date_cue). No faces, no flags, no soldiers: the crate tells it ---------- */
+
+function tyBuild2(o, sc, s, cl) {
+  const n = o.n; o.p2 = true;
+  const crate = (sc2) => '<g transform="scale(' + sc2 + ')">' + tyCrate(n) + '<text y="12" text-anchor="middle" font-family="Inter" font-weight="900" font-size="26" fill="#FFF3D0" stroke="#4A2A10" stroke-width="2" paint-order="stroke">' + esc(sc.crate_label || "BERLIN") + '</text></g>';
+  if (o.mode === "moscow") {
+    cl.insertAdjacentHTML("beforeend", '<path d="M0 0 L936 0 L936 700 L0 700Z" fill="#B9C98A"/>' +
+      '<path d="M0 0 L160 0 Q190 80 150 150 Q120 210 60 230 L0 240Z" fill="#2C5C8A" stroke="#7A8A50" stroke-width="5"/>' +
+      '<path d="M380 0 Q420 60 400 110 Q450 140 520 120 Q560 60 540 0Z" fill="#2C5C8A" stroke="#7A8A50" stroke-width="5"/>' +
+      [[120, 520], [330, 640], [620, 560], [800, 640], [700, 120]].map(([x, y]) => '<path d="M' + x + ' ' + y + ' l14 -26 l14 26z M' + (x + 22) + ' ' + (y + 8) + ' l12 -22 l12 22z" fill="#8FA866" opacity=".7"/>').join(""));
+    o.A = [210, 440]; o.B = [730, 300]; o.mid = [470, 180];
+    o.path = svgEl("path", { d: "M" + o.A + " Q" + o.mid + " " + o.B, stroke: "#FFFFFF", "stroke-width": 7, fill: "none", "stroke-dasharray": "16 14", "stroke-linecap": "round" }, cl);
+    o.pinA = svgEl("g", {}, cl); o.pinA.innerHTML = tyPin(n, sc.from_label || "Berlin"); o.pinA.setAttribute("transform", "translate(" + o.A + ")");
+    o.pinB = svgEl("g", { opacity: 0 }, s); o.pinB.innerHTML = tyPin(n, sc.to_label || "Moscow");
+    o.crate = svgEl("g", {}, s); o.crate.innerHTML = crate(.75);
+    o.tYear = tyPill(s, 468, 640, sc.year_label || "May 1945", "#E5534B", "#FFFFFF", 42);
+    return o;
+  }
+  if (o.mode === "cellar") {
+    // a tall world: museum front from y 0 to 600, cellar from 600 to 1300; the camera drops 620 on cellar_cue
+    o.cam = svgEl("g", {}, cl);
+    o.cam.innerHTML = '<rect x="0" y="0" width="936" height="620" fill="url(#tybg' + n + ')"/>' +
+      '<path d="M200 230 L468 120 L736 230Z" fill="#E8DCC4" stroke="#6A5A40" stroke-width="6"/><rect x="210" y="230" width="516" height="34" fill="#D8CCB0" stroke="#6A5A40" stroke-width="5"/>' +
+      [250, 340, 430, 506, 596, 686].map(x => '<rect x="' + (x - 16) + '" y="264" width="32" height="286" fill="#F3EAD6" stroke="#8A7A5A" stroke-width="4"/>').join("") +
+      '<rect x="190" y="550" width="556" height="30" fill="#D8CCB0" stroke="#6A5A40" stroke-width="5"/><rect x="430" y="400" width="76" height="150" fill="#3A2A1C"/>' +
+      '<rect x="0" y="580" width="936" height="40" fill="#5A4A3A"/><rect x="0" y="620" width="936" height="700" fill="#1A1410"/>' +
+      '<path d="M0 620 L936 620" stroke="#0A0806" stroke-width="10"/>' + [700, 820, 940, 1060, 1180].map(y => '<path d="M0 ' + y + ' L936 ' + y + '" stroke="#2A221A" stroke-width="4"/>').join("") +
+      [120, 300, 480, 660, 840].map(x => '<path d="M' + x + ' 620 L' + x + ' 1300" stroke="#2A221A" stroke-width="4"/>').join("") +
+      '<path d="M0 1230 L936 1230 L936 1320 L0 1320Z" fill="#2E241A"/><path d="M468 640 L468 700" stroke="#5A5040" stroke-width="4"/>';
+    o.sign = svgEl("g", { opacity: 0 }, o.cam);
+    o.sign.innerHTML = '<rect x="-210" y="-36" width="420" height="72" rx="14" fill="#1F3A68" stroke="#F0C75A" stroke-width="6"/><text y="16" text-anchor="middle" font-family="Inter" font-weight="900" font-size="38" fill="#FFE7A0">' + esc(sc.museum_label || "PUSHKIN MUSEUM") + '</text>';
+    o.bulb = svgEl("g", { opacity: 0 }, o.cam);
+    o.bulb.innerHTML = '<path d="M268 700 L668 700 L860 1240 L76 1240Z" fill="#FFF3C0" opacity=".16"/><circle cx="468" cy="712" r="18" fill="#FFF3C0"/><circle cx="468" cy="712" r="46" fill="url(#tyh' + n + ')"/>';
+    o.crates = [[290, 1130], [468, 1130], [646, 1130], [379, 1000], [557, 1000]].map(([x, y]) => { const g = svgEl("g", { opacity: 0 }, o.cam); g.innerHTML = crate(1.15); g._x = x; g._y = y; return g; });
+    o.tBox = tyPill(s, 468, 70, sc.box_label || "Still in the Berlin boxes", "#F0C75A", "#1B120C", 38);
+    return o;
+  }
+  if (o.mode === "years") {
+    cl.insertAdjacentHTML("beforeend", '<rect x="0" y="0" width="936" height="700" fill="#1A1410"/><path d="M0 600 L936 600 L936 700 L0 700Z" fill="#2E241A"/>' +
+      '<rect x="258" y="196" width="420" height="404" fill="#0A0806" stroke="#5A5040" stroke-width="10"/>');
+    o.inside = svgEl("g", { opacity: 0 }, cl);
+    o.inside.innerHTML = '<path d="M268 206 L668 206 L668 600 L268 600Z" fill="#FFF3C0" opacity=".22"/><g transform="translate(468 520) scale(.9)">' + tyCrate(n) + '</g>';
+    o.leaf = svgEl("g", {}, cl);
+    o.leaf.innerHTML = '<rect x="0" y="0" width="420" height="404" fill="url(#tysteel' + n + ')" stroke="#2A2E36" stroke-width="8"/>' +
+      [30, 202, 374].map(y => '<rect x="0" y="' + y + '" width="420" height="22" fill="#5A6270"/>').join("") +
+      [24, 396].map(x => [60, 140, 220, 300, 360].map(y => '<circle cx="' + x + '" cy="' + y + '" r="8" fill="#3A404A"/>').join("")).join("") +
+      '<rect x="340" y="170" width="40" height="70" rx="8" fill="#3A404A"/><circle cx="360" cy="190" r="8" fill="#1A1E24"/>';
+    o.cnt = svgEl("g", { opacity: 0 }, s);
+    o.cnt.innerHTML = '<rect x="-190" y="-70" width="380" height="140" rx="24" fill="#FFFFFF" stroke="#1B120C" stroke-width="6"/>';
+    o.cntT = svgEl("text", { y: 30, "text-anchor": "middle", "font-family": "Inter", "font-weight": 900, "font-size": 88, fill: "#B3262E" }, o.cnt);
+    o.tAdmit = tyPill(s, 468, 650, sc.admit_label || "The museum admits it", "#F0C75A", "#1B120C", 38);
+    return o;
+  }
+  if (o.mode === "show") {
+    cl.insertAdjacentHTML("beforeend", '<rect x="0" y="0" width="936" height="700" fill="#141A2E"/><path d="M0 560 L936 560 L936 700 L0 700Z" fill="#2A2238"/>' +
+      '<rect x="318" y="470" width="300" height="200" fill="#E8DCC4" stroke="#6A5A40" stroke-width="6"/><rect x="300" y="454" width="336" height="26" fill="#D8CCB0" stroke="#6A5A40" stroke-width="5"/>');
+    o.beam = svgEl("path", { d: "M420 0 L516 0 L680 454 L256 454Z", fill: "#FFF6D0", opacity: 0 }, cl);
+    o.glow = svgEl("ellipse", { cx: 468, cy: 330, rx: 200, ry: 150, fill: "url(#tyh" + n + ")", opacity: 0 }, cl);
+    o.dia = svgEl("g", { opacity: 0 }, cl); o.dia.innerHTML = tyDiadem(n);
+    cl.insertAdjacentHTML("beforeend", '<rect x="318" y="190" width="300" height="264" fill="#CFE4FF" fill-opacity=".14" stroke="#FFFFFF" stroke-opacity=".8" stroke-width="5"/><path d="M340 210 L380 210 L340 260Z" fill="#FFFFFF" opacity=".35"/>' +
+      '<text x="468" y="590" text-anchor="middle" font-family="Inter" font-weight="900" font-size="30" fill="#6A5A40">' + esc(sc.plinth_label || "MOSCOW") + '</text>');
+    o.tDate = tyPill(s, 468, 80, sc.date_label || "15 April 1996", "#F0C75A", "#1B120C", 44);
+    return o;
+  }
+  if (o.mode === "timeline") {
+    cl.insertAdjacentHTML("beforeend", '<rect x="0" y="0" width="936" height="700" fill="url(#tybg' + n + ')"/>');
+    o.gap = svgEl("rect", { x: 140, y: 452, width: 660, height: 16, rx: 8, fill: "#F0C75A", opacity: 0 }, cl);
+    cl.insertAdjacentHTML("beforeend", '<path d="M70 460 L860 460" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/><path d="M846 436 L884 460 L846 484Z" fill="#FFFFFF"/>' +
+      '<text x="860" y="520" text-anchor="end" font-family="Inter" font-weight="800" font-size="26" fill="#C9D0DA">' + esc(sc.time_label || "TIME") + ' \u2192</text>');
+    o.mPriam = svgEl("g", {}, cl);
+    o.mPriam.innerHTML = '<path d="M0 440 L0 480" stroke="#FFFFFF" stroke-width="6"/><path d="M-44 560 L-34 530 L-18 548 L0 522 L18 548 L34 530 L44 560Z" fill="#C9D0DA" stroke="#5A6270" stroke-width="4"/>' +
+      '<text y="610" text-anchor="middle" font-family="Inter" font-weight="900" font-size="30" fill="#FFFFFF">' + esc(sc.priam_label || "Priam's Troy") + '</text>';
+    o.mPriam.setAttribute("transform", "translate(560 0)");
+    o.mHomer = svgEl("g", {}, cl);
+    o.mHomer.innerHTML = '<path d="M0 440 L0 480" stroke="#FFFFFF" stroke-width="6"/><rect x="-34" y="510" width="68" height="70" fill="#F3E2B8" stroke="#8A6A3A" stroke-width="4"/><rect x="-42" y="502" width="84" height="14" rx="7" fill="#C9A26A"/><rect x="-42" y="574" width="84" height="14" rx="7" fill="#C9A26A"/>' +
+      '<text y="636" text-anchor="middle" font-family="Inter" font-weight="900" font-size="30" fill="#FFFFFF">' + esc(sc.homer_label || "Homer") + '</text>';
+    o.mHomer.setAttribute("transform", "translate(800 0)");
+    o.mBC = svgEl("g", { opacity: 0 }, cl);
+    o.mBC.innerHTML = '<path d="M0 440 L0 480" stroke="#F0C75A" stroke-width="8"/><rect x="-140" y="500" width="280" height="74" rx="37" fill="#F0C75A" stroke="#8A5E12" stroke-width="5"/><text y="550" text-anchor="middle" font-family="Inter" font-weight="900" font-size="34" fill="#1B120C">' + esc(sc.bc_label || "about 2500 BC") + '</text>';
+    o.glow = svgEl("ellipse", { cx: 0, cy: 0, rx: 150, ry: 110, fill: "url(#tyh" + n + ")", opacity: .6 }, cl);
+    o.dia = svgEl("g", {}, cl); o.dia.innerHTML = '<g transform="scale(.9)">' + tyDiadem(n) + '</g>';
+    o.tag = svgEl("g", {}, s);
+    o.tag.innerHTML = '<rect x="-130" y="-34" width="260" height="68" rx="12" fill="#1F3A68" stroke="#F0C75A" stroke-width="6"/><text y="14" text-anchor="middle" font-family="Inter" font-weight="900" font-size="36" fill="#FFE7A0">' + esc(sc.name_label || "KING PRIAM") + '</text>';
+    return o;
+  }
+  // stamp
+  cl.insertAdjacentHTML("beforeend", '<rect x="0" y="0" width="936" height="700" fill="url(#tybg' + n + ')"/><rect x="250" y="560" width="436" height="40" rx="10" fill="#2E4C86" stroke="#F0C75A" stroke-width="5"/>');
+  o.glow = svgEl("ellipse", { cx: 468, cy: 400, rx: 260, ry: 200, fill: "url(#tyh" + n + ")", opacity: .5 }, cl);
+  o.dia = svgEl("g", {}, cl); o.dia.innerHTML = '<g transform="scale(1.35)">' + tyDiadem(n) + '</g>';
+  o.label = svgEl("g", { opacity: 0 }, s);
+  o.labA = svgEl("g", {}, o.label);
+  o.labA.innerHTML = '<rect x="-180" y="-46" width="360" height="92" rx="16" fill="#1F3A68" stroke="#F0C75A" stroke-width="7"/><text y="17" text-anchor="middle" font-family="Inter" font-weight="900" font-size="46" fill="#FFE7A0">' + esc(sc.name_label || "KING PRIAM?") + '</text>';
+  o.labQ = svgEl("g", { opacity: 0 }, o.label);
+  o.labQ.innerHTML = '<circle r="70" fill="#E5534B" stroke="#FFFFFF" stroke-width="8"/><text y="36" text-anchor="middle" font-family="Inter" font-weight="900" font-size="104" fill="#FFFFFF">?</text>';
+  o.stamp = svgEl("g", { opacity: 0 }, s);
+  o.stamp.innerHTML = '<rect x="-190" y="-50" width="380" height="100" rx="14" fill="#F0C75A" fill-opacity=".95" stroke="#8A5E12" stroke-width="8"/><rect x="-176" y="-36" width="352" height="72" rx="10" fill="none" stroke="#8A5E12" stroke-width="3" stroke-dasharray="10 6"/><text y="18" text-anchor="middle" font-family="Inter" font-weight="900" font-size="50" fill="#1B120C">' + esc(sc.stamp_label || "c. 2500 BC") + '</text>';
+  o.flash = svgEl("circle", { cx: 0, cy: 0, r: 220, fill: "url(#tyf" + n + ")", opacity: 0 }, s);
+  return o;
+}
+function tyDraw2(o, sc, lt) {
+  if (o.mode === "moscow") {
+    const m0 = cueT(sc, sc.move_cue || "send", .8), l0 = cueT(sc, sc.land_cue || "Moscow.", m0 + 1), f0 = cueT(sc, sc.find_cue || "Berlin", .5);
+    popIn(o.tYear, eb(prog(lt, .1, .4)), 468, 640);
+    const pa = 1 + .12 * Math.max(0, 1 - Math.abs(lt - f0) / .35); o.pinA.setAttribute("transform", "translate(" + o.A + ") scale(" + pa.toFixed(3) + ")");
+    const u = eo(prog(lt, m0 - .1, Math.max(.6, l0 - m0 + .1)));
+    const [x, y] = tyQuad(o.A, o.mid, o.B, u);
+    const hop = Math.abs(Math.sin(u * Math.PI * 4)) * 26 * (u < 1 ? 1 : 0);
+    o.crate.setAttribute("transform", "translate(" + x.toFixed(1) + " " + (y - 150 - hop).toFixed(1) + ") rotate(" + (u < 1 && u > 0 ? 8 * Math.sin(lt * 14) : 0).toFixed(1) + ")");
+    o.path.setAttribute("stroke-dashoffset", (-lt * 40).toFixed(1)); o.path.style.opacity = .35 + .65 * clamp(u * 3, 0, 1);
+    const bq = eb(prog(lt, l0 - .15, .4)); o.pinB.style.opacity = clamp(bq * 1.6, 0, 1);
+    o.pinB.setAttribute("transform", "translate(" + o.B[0] + " " + (o.B[1] - 30 * (1 - bq)) + ")");
+    tySpark(o, lt, l0);
+    return;
+  }
+  if (o.mode === "cellar") {
+    const p0 = cueT(sc, sc.museum_cue || "Pushkin", .3), c0 = cueT(sc, sc.cellar_cue || "cellars,", p0 + 1.2), b0 = cueT(sc, sc.box_cue || "boxes.", c0 + 1.2);
+    const sq = eb(prog(lt, p0 - .1, .4)); o.sign.style.opacity = clamp(sq * 1.6, 0, 1); o.sign.setAttribute("transform", "translate(468 " + (180 - 40 * (1 - sq)).toFixed(1) + ") scale(" + (.5 + .5 * sq).toFixed(3) + ")");
+    const cq = eo(prog(lt, c0 - .35, .7)); o.cam.setAttribute("transform", "translate(0 " + (-620 * cq).toFixed(1) + ")");
+    o.bulb.style.opacity = clamp(prog(lt, c0, .25), 0, 1) * (.85 + .15 * Math.sin(lt * 9));
+    o.crates.forEach((g, k) => { const q = eb(prog(lt, b0 - .25 + k * .09, .35)); g.style.opacity = clamp(q * 1.6, 0, 1); g.setAttribute("transform", "translate(" + g._x + " " + (g._y - 60 * (1 - q)).toFixed(1) + ")"); });
+    popIn(o.tBox, eb(prog(lt, b0, .4)), 468, 70);
+    tySpark(o, lt, b0);
+    return;
+  }
+  if (o.mode === "years") {
+    const y0 = cueT(sc, sc.years_cue || "48", .3), a0 = cueT(sc, sc.admit_cue || "admits", y0 + 1.5);
+    const cq = eb(prog(lt, y0 - .15, .35)); o.cnt.style.opacity = clamp(cq * 1.6, 0, 1);
+    o.cnt.setAttribute("transform", "translate(468 100) scale(" + (.5 + .5 * cq).toFixed(3) + ")");
+    const v = Math.round(48 * eo(prog(lt, y0 - .1, .9))); o.cntT.textContent = v + " " + (sc.years_word || "years");
+    const oq = eo(prog(lt, a0 - .15, .6));
+    o.leaf.setAttribute("transform", "translate(258 196) scale(" + (1 - .82 * oq).toFixed(3) + " 1)");
+    o.inside.style.opacity = oq * (.85 + .15 * Math.sin(lt * 5));
+    popIn(o.tAdmit, eb(prog(lt, a0, .4)), 468, 650);
+    tySpark(o, lt, a0);
+    return;
+  }
+  if (o.mode === "show") {
+    const d0 = cueT(sc, sc.date_cue || "April", .3), l0 = cueT(sc, sc.light_cue || "secrecy,", d0 + 1.2), s0 = cueT(sc, sc.show_cue || "show", l0 + 1);
+    popIn(o.tDate, eb(prog(lt, d0 - .1, .4)), 468, 80);
+    const lq = prog(lt, l0 - .1, .15); o.beam.setAttribute("opacity", (lq * (.2 + .04 * Math.sin(lt * 4))).toFixed(2));
+    const dq = eo(prog(lt, s0 - .3, .7)); o.dia.style.opacity = clamp(dq * 2, 0, 1);
+    o.dia.setAttribute("transform", "translate(468 " + (520 - 200 * dq + 4 * Math.sin(lt * 2)).toFixed(1) + ") scale(.85)");
+    o.glow.setAttribute("opacity", (dq * (.6 + .2 * Math.sin(lt * 5))).toFixed(2));
+    tySpark(o, lt, s0);
+    return;
+  }
+  if (o.mode === "timeline") {
+    const r0 = cueT(sc, sc.older_cue || "older", .8), b0 = cueT(sc, sc.bc_cue || "2500", r0 + 1.2), h0 = cueT(sc, sc.homer_cue || "Homer!", b0 + 1);
+    const u = eo(prog(lt, b0 - .5, .6)), x = 560 - 385 * u, y = 330 + 6 * Math.sin(lt * 2);
+    o.dia.setAttribute("transform", "translate(" + x.toFixed(1) + " " + y.toFixed(1) + ")");
+    o.glow.setAttribute("transform", "translate(" + x.toFixed(1) + " " + (y - 10).toFixed(1) + ")");
+    const pq = eo(prog(lt, r0 - .1, .7));
+    o.tag.style.opacity = 1 - prog(lt, r0 + .4, .3);
+    o.tag.setAttribute("transform", "translate(" + (560 + 80 * pq).toFixed(1) + " " + (170 + 260 * pq * pq).toFixed(1) + ") rotate(" + (-4 + 50 * pq).toFixed(1) + ")");
+    const bq = eb(prog(lt, b0 - .1, .4)); o.mBC.style.opacity = clamp(bq * 1.6, 0, 1); o.mBC.setAttribute("transform", "translate(175 " + (30 * (1 - bq)).toFixed(1) + ")");
+    const gq = prog(lt, h0 - .2, .5); o.gap.setAttribute("opacity", (gq * (.55 + .25 * Math.sin(lt * 6))).toFixed(2));
+    o.mHomer.setAttribute("transform", "translate(800 0) translate(0 450) scale(" + (1 + .12 * Math.max(0, 1 - Math.abs(lt - h0) / .35)).toFixed(3) + ") translate(0 -450)");
+    tySpark(o, lt, b0);
+    return;
+  }
+  const f0 = cueT(sc, sc.famous_cue || "famous", .3), g0 = cueT(sc, sc.guess_cue || "guess,", f0 + 1), d0 = cueT(sc, sc.date_cue || "dates", g0 + 1.2);
+  o.dia.setAttribute("transform", "translate(468 " + (400 + 6 * Math.sin(lt * 2)).toFixed(1) + ")");
+  const lq = eb(prog(lt, f0 - .1, .4)); o.label.style.opacity = clamp(lq * 1.6, 0, 1);
+  o.label.setAttribute("transform", "translate(468 " + (110 + 4 * Math.sin(lt * 3)).toFixed(1) + ") scale(" + (.5 + .5 * lq).toFixed(3) + ")");
+  const gq = eb(prog(lt, g0 - .1, .35)); o.labA.style.opacity = 1 - clamp(gq * 2, 0, 1); o.labQ.style.opacity = clamp(gq * 1.6, 0, 1);
+  o.labQ.setAttribute("transform", "scale(" + (.4 + .6 * gq).toFixed(3) + ")");
+  const sq = prog(lt, d0 - .2, .25), sk = eo(sq); o.stamp.style.opacity = clamp(sq * 3, 0, 1);
+  o.stamp.setAttribute("transform", "translate(468 430) rotate(-8) scale(" + (2.2 - 1.2 * sk).toFixed(3) + ")");
+  const fl = lt > d0 + .05 ? Math.max(0, 1 - (lt - d0 - .05) / .45) : 0; o.flash.setAttribute("opacity", (fl * .8).toFixed(2)); o.flash.setAttribute("transform", "translate(468 430)");
+  o.glow.setAttribute("opacity", (.45 + .2 * Math.sin(lt * 4) + .4 * fl).toFixed(2));
+  tySpark(o, lt, d0);
+}
 function tySpark(o, lt, t0) { o.sparks.forEach((p, j) => { const q = t0 == null ? 0 : prog(lt, t0 + j * .06, .7); const v = q > 0 && q < 1 ? Math.sin(q * Math.PI) : 0; p.setAttribute("opacity", v.toFixed(2)); p.setAttribute("transform", "translate(" + p._x + " " + p._y + ") scale(" + (.5 + .7 * v).toFixed(2) + ")"); }); }
 function tyQuad(A, M, B, u) { const a = (1 - u) * (1 - u), b = 2 * u * (1 - u), c = u * u; return [a * A[0] + b * M[0] + c * B[0], a * A[1] + b * M[1] + c * B[1]]; }
 function drawTroy(o, sc, lt) {
+  if (o.p2) return tyDraw2(o, sc, lt);
   if (o.mode === "dig") {
     const p0 = cueT(sc, sc.dig_cue || "digging", .6), t0 = cueT(sc, sc.place_cue || "Troy,", p0 + .5), g0 = cueT(sc, sc.gold_cue || "gold", t0 + 1.5), s0 = cueT(sc, sc.silver_cue || "silver", g0 + .6);
     const sw = lt < g0 ? Math.abs(Math.sin((lt - p0) * 4.2)) * (lt > p0 - .3 ? 1 : 0) : 0;
