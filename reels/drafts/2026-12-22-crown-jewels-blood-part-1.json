@@ -7,7 +7,7 @@
  "pair": "2026-12-22-crown-jewels-blood-part-2.json",
  "music": "drive",
  "title": "A man stole the Crown Jewels, and the King rewarded him (part 1)",
- "lesson": "In 1671 Thomas Blood, disguised as a parson, made friends with Talbot Edwards, the keeper of the Crown Jewels in the Tower of London, and arranged a marriage between his 'nephew' and the keeper's daughter. On 9 May 1671 at 7 am he came with the 'nephew' and two other men, attacked the keeper, flattened the crown with a mallet, hid the orb in a pair of breeches and tried to saw the sceptre in half (Historic UK, World History Encyclopedia, The National Archives).",
+ "lesson": "In 1671 Thomas Blood, disguised as a parson, made friends with Talbot Edwards, the keeper of the Crown Jewels in the Tower of London, and planned a marriage between his 'nephew' and the keeper's daughter. On 9 May 1671 early in the morning he came with the 'nephew' and his gang, attacked the keeper, flattened the crown with a mallet, hid the orb in a pair of breeches and tried to saw the sceptre in half (Historic UK, World History Encyclopedia, The National Archives).",
  "surprise": "The only man ever to try to steal Britain's Crown Jewels got in by making friends with the keeper and planning a family wedding.",
  "scenes": [
   {
@@ -130,16 +130,16 @@
     }
    ],
    "visual_note": "Two wedding rings clink together on 'marriage', then crack in half on 'Not quite'. New visual needed: rings that crack.",
-   "say": "He even arranges a marriage between his so-called nephew and the keeper's daughter. Sweet, right? Not quite."
+   "say": "He even plans a marriage between his so-called nephew and the keeper's daughter. Sweet, right? Not quite."
   },
   {
    "type": "statement",
-   "kicker": "9 May 1671, 7 am",
-   "text": "Four men at the Jewel House.",
+   "kicker": "9 May 1671",
+   "text": "The gang arrives at the Jewel House.",
    "highlight": [
-    "Four"
+    "gang"
    ],
-   "source": "Historic UK; World History Encyclopedia",
+   "source": "Historic UK; World History Encyclopedia; HISTORY; The National Archives",
    "with": {
     "who": "tally",
     "expr": "worried",
@@ -147,7 +147,7 @@
    },
    "sfx": [
     {
-     "at": "seven",
+     "at": "early",
      "s": "whoosh"
     },
     {
@@ -155,16 +155,12 @@
      "s": "pop"
     },
     {
-     "at": "two",
-     "s": "pop"
-    },
-    {
-     "at": "men.",
+     "at": "gang.",
      "s": "impact"
     }
    ],
-   "visual_note": "A clock hand snaps to 7; four silhouettes step in one by one, landing on 'Blood', 'nephew', 'two' and 'men'.",
-   "say": "On the ninth of May, at seven in the morning, Blood shows up with the fake nephew and two more men."
+   "visual_note": "Dawn light over the Tower; silhouettes step in one by one, the last group landing on 'gang'. No headcount on screen (sources say four or five men).",
+   "say": "On the ninth of May, early in the morning, Blood shows up with the fake nephew and his gang."
   },
   {
    "type": "statement",
@@ -287,7 +283,7 @@
    "say": "I'm Tally. Stay curious, and stay golden."
   }
  ],
- "caption": "A man stole the Crown Jewels, and then the King rewarded him.\n\nIn 1671 Thomas Blood dressed as a parson, made friends with the keeper of the Crown Jewels at the Tower of London, and even arranged a marriage between his 'nephew' and the keeper's daughter. On 9 May, at 7 in the morning, he came back with the nephew and two more men. They knocked the keeper down, flattened the crown with a mallet, hid the orb in a pair of breeches and tried to saw the sceptre in half. Then they ran for the gate. Did they make it? Part 2 is next on my page.\n\nFollow for a new gold story every day.",
+ "caption": "A man stole the Crown Jewels, and then the King rewarded him.\n\nIn 1671 Thomas Blood dressed as a parson, made friends with the keeper of the Crown Jewels at the Tower of London, and even planned a marriage between his 'nephew' and the keeper's daughter. On 9 May, early in the morning, he came back with the nephew and his gang. They knocked the keeper down, flattened the crown with a mallet, hid the orb in a pair of breeches and tried to saw the sceptre in half. Then they ran for the gate. Did they make it? Part 2 is next on my page.\n\nFollow for a new gold story every day.",
  "hashtags": [
   "#gold",
   "#crownjewels",
@@ -304,5 +300,5 @@
   "HISTORY, Irish adventurer \"Colonel Blood\" steals crown jewels, May 9, 1671 (updated 27 May 2025; opened 2026-12-22 by A36 via search then fetch): \"they were caught in the act when the keeper's son showed up unexpectedly, and an alarm went out to the Tower guard\"; \"One man shoved the Royal Orb down his breeches while Blood flattened the Crown with a mallet\"; \"Blood was brought before the king.\" https://www.history.com/this-day-in-history/captain-blood-steals-crown-jewels",
   "The National Archives (UK), Education, Attempt to steal the Crown Jewels (newsletter of 9 May 1671, SP 29/289/187; opened 2026-12-22 by A36 via search then fetch, cross-check): \"one a Clergy habit\"; \"bound wounded and gagged Mr. Edwards\"; \"Mr Edwards son coming in and finding his father in that condition pursued\"; \"2 were taken about the Iron Gate\"; \"the first and only man who attempted to steal them\". https://www.nationalarchives.gov.uk/education/resources/significant-events/attempt-to-steal-the-crown-jewels/"
  ],
- "notes": "Draft by A36, 2026-12-22 (16:07 Dhaka run, decisions 62 and 73), part 1 of backlog pitch 133, the next unused [two-part] after #101 (READY, building today). Ends with 'Part 2 is next on my page.' Famous name in line 1 and caption line 1: the Crown Jewels (task 202612201215). All five sources opened this run by search then fetch. 'Stole' in the hook follows HISTORY's headline ('steals crown jewels'); The National Archives says he 'attempted to steal them', and part 2 shows he was caught. 'Old keeper': WHE says he was 77. 'Four men': Historic UK (Blood, his 'nephew' and two other men); The National Archives newsletter says 5 men at about 6 am, so the time comes from Historic UK and WHE (7 am). Sources differ on who carried the orb (Historic UK: Blood; WHE: Perrot; HISTORY: 'one man') and who sawed the sceptre (Hunt or Halliwell), so the voice names nobody for those. Violence kept to 'knock down'; no stabbing on screen or in voice. Blood is the one guest, shown not voiced; the keeper appears only as part of the guest beat (A37: draw him as a silhouette if two figures count as two guests). Link: how to store gold safely (the story is about guarding treasure); part 2 links a different page."
+ "notes": "Draft by A36, 2026-12-22 (16:07 Dhaka run, decisions 62 and 73), part 1 of backlog pitch 133, the next unused [two-part] after #101 (READY, building today). Ends with 'Part 2 is next on my page.' Famous name in line 1 and caption line 1: the Crown Jewels (task 202612201215). All five sources opened this run by search then fetch. 'Stole' in the hook follows HISTORY's headline ('steals crown jewels'); The National Archives says he 'attempted to steal them', and part 2 shows he was caught. 'Old keeper': WHE says he was 77. 'Four men': Historic UK (Blood, his 'nephew' and two other men); The National Archives newsletter says 5 men at about 6 am, so the time comes from Historic UK and WHE (7 am). Sources differ on who carried the orb (Historic UK: Blood; WHE: Perrot; HISTORY: 'one man') and who sawed the sceptre (Hunt or Halliwell), so the voice names nobody for those. Violence kept to 'knock down'; no stabbing on screen or in voice. Blood is the one guest, shown not voiced; the keeper appears only as part of the guest beat (A37: draw him as a silhouette if two figures count as two guests). Link: how to store gold safely (the story is about guarding treasure); part 2 links a different page. A39 (2026-12-22T14:50Z): all five sources re-opened by search then fetch (HISTORY at its current URL history.com/articles/the-man-who-stole-the-crown-jewels). 'arranges a marriage' to 'plans a marriage' (only TNA says arranged; Historic UK, WHE and HISTORY describe a proposed match and meeting). 'two more men' and '7 am' dropped: WHE and HISTORY count five men, TNA's newsletter says 5 men at about 6; voice now 'early in the morning ... his gang'. 'Knock down' kept (all sources: beaten, Historic UK 'knocked him unconscious')."
 }

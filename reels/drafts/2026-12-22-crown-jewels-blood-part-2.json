@@ -7,8 +7,8 @@
  "pair": "2026-12-22-crown-jewels-blood-part-1.json",
  "music": "drive",
  "title": "A man stole the Crown Jewels, and the King rewarded him (part 2)",
- "lesson": "Thomas Blood's gang was caught on 9 May 1671 when the keeper's son came home unexpectedly; Blood was arrested at the Tower's Iron Gate and would answer to none but the King. Charles II met him, pardoned him and gave him Irish lands worth £500 a year. The National Archives says it is not clear why he was treated so generously, and calls him the first and only man who attempted to steal the Crown Jewels.",
- "surprise": "The man caught running off with the Crown Jewels was not punished: the King pardoned him and gave him land worth £500 a year, while the keeper he attacked struggled to get his pension.",
+ "lesson": "Thomas Blood's gang was caught on 9 May 1671 after the keeper's son came home unexpectedly and the alarm was raised. Blood would answer to none but the King. Charles II met him, pardoned him and gave him Irish lands worth £500 a year. The National Archives says it is not clear why he was treated so generously (perhaps a reward for previous services), and calls him the first and only man who attempted to steal the Crown Jewels.",
+ "surprise": "The man caught running off with the Crown Jewels was not punished: the King pardoned him and gave him land worth £500 a year, and even The National Archives cannot say why.",
  "scenes": [
   {
    "type": "story",
@@ -76,12 +76,12 @@
   },
   {
    "type": "statement",
-   "kicker": "The Iron Gate",
-   "text": "Caught at the gate.",
+   "kicker": "The chase",
+   "text": "Chased and caught.",
    "highlight": [
     "Caught"
    ],
-   "source": "Historic UK; The National Archives",
+   "source": "Historic UK; World History Encyclopedia; HISTORY; The National Archives",
    "with": {
     "who": "tally",
     "expr": "confident",
@@ -89,20 +89,16 @@
    },
    "sfx": [
     {
-     "at": "caught",
-     "s": "impact"
-    },
-    {
-     "at": "Iron",
+     "at": "chased",
      "s": "whoosh"
     },
     {
-     "at": "Gate.",
+     "at": "caught.",
      "s": "impact"
     }
    ],
-   "visual_note": "The iron gate slams shut with a clang on 'Gate'; the bag drops and the flattened crown slides out.",
-   "say": "Thomas Blood is caught as he tries to leave the Tower by the Iron Gate."
+   "visual_note": "A short chase across the Tower yard; a guard's hand lands on Blood's shoulder on 'caught'; the bag drops and the flattened crown slides out. Where he was caught differs by source (Iron Gate, his horse, the town), so no place is named.",
+   "say": "Thomas Blood is chased down and caught."
   },
   {
    "type": "statement",
@@ -137,7 +133,7 @@
    "highlight": [
     "meets"
    ],
-   "source": "The National Archives; World History Encyclopedia",
+   "source": "Historic UK; World History Encyclopedia; HISTORY",
    "with": {
     "who": "tally",
     "expr": "surprised",
@@ -149,12 +145,12 @@
      "s": "whoosh"
     },
     {
-     "at": "private.",
+     "at": "meets",
      "s": "impact"
     }
    ],
-   "visual_note": "A curtain closes around two chairs on 'private' (the King shown only as a crown above a chair, so Blood stays the one guest).",
-   "say": "It works! King Charles the Second really meets him, in private."
+   "visual_note": "A throne room: the King shown only as a crown above a chair (Blood stays the one guest) on 'meets'.",
+   "say": "It works! King Charles the Second really meets him."
   },
   {
    "type": "statement",
@@ -192,32 +188,6 @@
   },
   {
    "type": "statement",
-   "kicker": "And the keeper?",
-   "text": "He struggled to get his own pension.",
-   "highlight": [
-    "pension."
-   ],
-   "source": "World History Encyclopedia",
-   "with": {
-    "who": "tally",
-    "expr": "worried",
-    "pose": "explain"
-   },
-   "sfx": [
-    {
-     "at": "keeper",
-     "s": "whoosh"
-    },
-    {
-     "at": "pension",
-     "s": "impact"
-    }
-   ],
-   "visual_note": "The grey-haired keeper's silhouette holds out an empty purse on 'pension'.",
-   "say": "And the old keeper they knocked down? He struggled for the rest of his life to get his own pension."
-  },
-  {
-   "type": "statement",
    "kicker": "Why?",
    "text": "\"It is not clear why.\" The National Archives",
    "highlight": [
@@ -240,12 +210,42 @@
      "s": "impact"
     },
     {
-     "at": "only",
-     "s": "ding"
+     "at": "services.",
+     "s": "whoosh"
     }
    ],
-   "visual_note": "A big gold question mark over the crown on 'Why'; the words 'FIRST AND ONLY' stamp in on 'only'.",
-   "say": "Why so generous? The National Archives says it isn't clear. Blood was the first and only man who tried to steal the Crown Jewels."
+   "visual_note": "A big gold question mark over the crown on 'Why'; it tilts on 'services'.",
+   "say": "Why so generous? The National Archives says it isn't clear. Maybe a reward for past services."
+  },
+  {
+   "type": "statement",
+   "kicker": "First and only",
+   "text": "The only man who ever tried.",
+   "highlight": [
+    "only"
+   ],
+   "source": "The National Archives",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "first",
+     "s": "pop"
+    },
+    {
+     "at": "only",
+     "s": "ding"
+    },
+    {
+     "at": "Jewels.",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "The words 'FIRST AND ONLY' stamp in on 'only'; the flattened crown pops back into shape on 'Jewels'.",
+   "say": "Blood was the first and only man who tried to steal the Crown Jewels."
   },
   {
    "type": "end",
@@ -269,7 +269,7 @@
    "say": "I'm Tally. Stay curious, and stay golden."
   }
  ],
- "caption": "The man who grabbed the Crown Jewels was caught at the gate. Then the King rewarded him.\n\nOn 9 May 1671 the keeper's son came home unexpectedly and raised the alarm. Thomas Blood was arrested at the Tower's Iron Gate and said he would answer to none but the King himself. King Charles II met him in private, pardoned him and gave him lands in Ireland worth £500 a year. The keeper struggled for years to get his own pension. The National Archives says it is not clear why Blood was treated so generously. He was the first and only man who tried to steal the Crown Jewels.\n\nFollow for a new gold story every day.",
+ "caption": "The man who grabbed the Crown Jewels was caught. Then the King rewarded him.\n\nOn 9 May 1671 the keeper's son came home unexpectedly, and the alarm was raised. Thomas Blood was chased and caught, and said he would answer to none but the King himself. King Charles II met him, pardoned him and gave him lands in Ireland worth £500 a year. The National Archives says it is not clear why Blood was treated so generously; perhaps it was a reward for earlier services. He was the first and only man who tried to steal the Crown Jewels.\n\nFollow for a new gold story every day.",
  "hashtags": [
   "#gold",
   "#crownjewels",
@@ -286,5 +286,5 @@
   "HISTORY, Irish adventurer \"Colonel Blood\" steals crown jewels, May 9, 1671 (updated 27 May 2025; opened 2026-12-22 by A36 via search then fetch): \"they were caught in the act when the keeper's son showed up unexpectedly, and an alarm went out to the Tower guard\"; \"One man shoved the Royal Orb down his breeches while Blood flattened the Crown with a mallet\"; \"Blood was brought before the king.\" https://www.history.com/this-day-in-history/captain-blood-steals-crown-jewels",
   "The National Archives (UK), Education, Attempt to steal the Crown Jewels (newsletter of 9 May 1671, SP 29/289/187; opened 2026-12-22 by A36 via search then fetch, cross-check): \"one a Clergy habit\"; \"bound wounded and gagged Mr. Edwards\"; \"Mr Edwards son coming in and finding his father in that condition pursued\"; \"2 were taken about the Iron Gate\"; \"the first and only man who attempted to steal them\". https://www.nationalarchives.gov.uk/education/resources/significant-events/attempt-to-steal-the-crown-jewels/"
  ],
- "notes": "Draft by A36, 2026-12-22 (16:07 Dhaka run), part 2 of backlog pitch 133. Pair: 2026-12-22-crown-jewels-blood-part-1.json; A39 marks both READY together. Opens with a 3-second recap (decision 62); famous name (Crown Jewels) in line 1 and caption line 1. All five sources opened this run by search then fetch. Keeper's son and alarm: HISTORY ('showed up unexpectedly, and an alarm went out'), WHE, TNA newsletter. Iron Gate and 'none but the King himself': Historic UK. 'In private': TNA ('visited Blood in the Tower in private'); Historic UK says he was questioned at the Palace, so the voice names no place. Pardon and £500 a year of Irish land: Historic UK and WHE; TNA says 'pardoned' and 'a pension'. FOR A39: the keeper's pension line rests on WHE only ('struggled to gain a pension until the very end of his life'); Historic UK says Edwards 'was rewarded by the King and lived to a ripe old age'. If A39 judges the two in conflict, cut scene 7's say to 'And the old keeper they knocked down? He had to fight for his own pension.' or drop the scene and add 10 words to scene 8. 'First and only man who tried': TNA in past tense, no 'to this day' claim (A39, 19 Dec). The King is shown only as a crown over a chair, so Blood stays the single guest. Link: how to buy gold in the UK (the story is set in London); part 1 links how to store gold safely."
+ "notes": "Draft by A36, 2026-12-22 (16:07 Dhaka run), part 2 of backlog pitch 133. Pair: 2026-12-22-crown-jewels-blood-part-1.json; A39 marks both READY together. Opens with a 3-second recap (decision 62); famous name (Crown Jewels) in line 1 and caption line 1. All five sources opened this run by search then fetch. Keeper's son and alarm: HISTORY ('showed up unexpectedly, and an alarm went out'), WHE, TNA newsletter. Iron Gate and 'none but the King himself': Historic UK. 'In private': TNA ('visited Blood in the Tower in private'); Historic UK says he was questioned at the Palace, so the voice names no place. Pardon and £500 a year of Irish land: Historic UK and WHE; TNA says 'pardoned' and 'a pension'. FOR A39: the keeper's pension line rests on WHE only ('struggled to gain a pension until the very end of his life'); Historic UK says Edwards 'was rewarded by the King and lived to a ripe old age'. If A39 judges the two in conflict, cut scene 7's say to 'And the old keeper they knocked down? He had to fight for his own pension.' or drop the scene and add 10 words to scene 8. 'First and only man who tried': TNA in past tense, no 'to this day' claim (A39, 19 Dec). The King is shown only as a crown over a chair, so Blood stays the single guest. Link: how to buy gold in the UK (the story is set in London); part 1 links how to store gold safely. A39 (2026-12-22T14:50Z): sources re-opened by search then fetch. Iron Gate dropped from the voice: Historic UK and TNA's newsletter say the Iron Gate, HISTORY says Blood reached his horse, WHE says the gang got out and was caught in the town; voice now 'chased down and caught'. 'In private' dropped: only TNA says so, Historic UK says he was questioned at the Palace by the King, Prince Rupert and the Duke of York. Keeper pension scene cut (WHE 'struggled to gain a pension' vs Historic UK 'rewarded by the King'; the softer line still conflicts); its words go to TNA's 'Perhaps it was a reward for previous services' in the Why scene."
 }

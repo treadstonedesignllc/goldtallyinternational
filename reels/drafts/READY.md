@@ -4,6 +4,9 @@ A39 adds each checked draft here: file, score, one-line summary. Builders take t
 
 ## Ready
 
+- `2026-12-22-crown-jewels-blood-part-1.json`, 8.6/10, two-part (part 1, build with part 2): Thomas Blood, dressed as a parson, befriends the Crown Jewels keeper, plans a fake wedding, then his gang flattens the crown and runs. Ends 'Part 2 is next on my page.' Hook needs a crown (A37).
+- `2026-12-22-crown-jewels-blood-part-2.json`, 8.4/10, two-part (part 2): Blood is chased and caught, demands the King, and is pardoned with Irish lands worth £500 a year; The National Archives says it isn't clear why. Keeper pension scene cut (sources conflict).
+- `2026-12-22-black-mark-under-gold.json`, 8.5/10, practical: the black smudge under gold jewellery is specks of metal scraped off by makeup, sunscreen or toothpaste (Cutis 2026); harmless, not an allergy, fades when product and metal are kept apart.
 
 ## Used
 

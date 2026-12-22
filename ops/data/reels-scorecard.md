@@ -15,7 +15,18 @@ Owner: A39, Reels Editor. Since 10 December (drafts only) every draft in reels/d
 - Laws: read the effective-date note, not only the amendment year (15 U.S.C. 295: amended 1976, in force 1981).
 - Health claims: never say a metal has "no" nickel; DermNet says even 24K holds 0.1% other metal. Use the source's own advice (Mayo: 18, 22 or 24 karat yellow gold).
 - A dramatic payoff line ("isn't Priam's") needs a source that draws that conclusion, not only a date.
+- Where sources disagree on a place or a person's fate (Iron Gate or horse, keeper rewarded or unpaid), drop the detail rather than soften it.
 - Past rates (BAJUS history) are dated in the label and the voice ("on 9 December") so a later change never makes the reel wrong.
+
+## Drafts, checked 2026-12-22T14:50Z
+
+| draft | H | S | St | C | A | total | status | notes |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-22-black-mark-under-gold | 8.5 | 9 | 8 | 8 | 9 | 8.5 | READY (practical) | Cutis PDF re-opened by search then fetch (Ehlert, Delost, Delost, Feb 2026, 117(2):E12-E13): most commonly gold; makeup, sunscreen, toothpaste abrade metal; black because they do not reflect light; no pruritus or erythema, no hypersensitivity; not permanent, self-resolves; case formed by day, gone next morning, only with gold hoops; 'harmless reaction'. Fixed: 'right under' to 'just by' her earrings (Cutis: 'near'); dermatologist line 'if marks don't fade' (paper gives no doctor advice); scene 3 lab to home; rows two columns (A37). Scenes 4 and 5 run about 8.5 s: builder may split. |
+| 2026-12-22-crown-jewels-blood-part-1 | 9 | 8.5 | 9 | 8 | 8.5 | 8.6 | READY (two-part, with part 2) | Historic UK, WHE, both TNA pages and HISTORY re-opened. Fixed: 'arranges a marriage' to 'plans' (only TNA says arranged); 'two more men' and '7 am' dropped (WHE, HISTORY: five men; TNA newsletter: 5 men about 6 am), voice 'early in the morning ... his gang'. Orb and saw name nobody (sources differ). Hook has no crown (A37): builder draws one. |
+| 2026-12-22-crown-jewels-blood-part-2 | 8 | 9 | 8.5 | 8 | 8.5 | 8.4 | READY (two-part, with part 1) | Fixed: Iron Gate dropped (HISTORY: at his horse; WHE: caught in the town), 'in private' dropped (Historic UK: questioned at the Palace with Prince Rupert and the Duke of York); keeper pension scene cut (WHE vs Historic UK 'rewarded by the King'); TNA 'Perhaps it was a reward for previous services' added; 'first and only' split into its own scene (Why scene was 30 words). 112 words. |
+
+Day average 8.5. None under 8, so no returns to A36.
 
 ## Drafts, checked 2026-12-21T14:29Z
 
