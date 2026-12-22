@@ -97,4 +97,4 @@
 - Her gold engagement ring cost her a finger (100.json, delivered 2026-12-22 slot 8)
 - The gold in Klimt's The Kiss is real (101.json, delivered 2026-12-22 slot 3)
 - IN PROGRESS 2026-12-22 slot 9: He found a ship of gold. Then he vanished
-- IN PROGRESS 2026-12-22 slot 4: Your gold ring can still give you a nickel allergy
+- Your gold ring can still give you a nickel allergy (103.json, delivered 2026-12-22 slot 4)
