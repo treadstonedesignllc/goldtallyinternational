@@ -518,5 +518,60 @@
     "integration": "cmxkd9hku15xwmx075b5s5dow"
    }
   ]
+ },
+ "https://www.goldtallyinternational.com/guides/how-to-spot-fake-gold-bars/|c": {
+  "when_dhaka": "2026-12-23 07:30",
+  "board": "gold-coins-and-bars",
+  "title": "How to Spot Fake Gold Bars: Weight, Size and Tungsten Tests",
+  "postiz": [
+   {
+    "postId": "cmxyy12uy0113od07qh96nerj",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/21k-gold-explained/|b": {
+  "when_dhaka": "2026-12-23 11:30",
+  "board": "gold-jewellery-guide",
+  "title": "What Is 21K Gold? 87.5% Pure, 875 Stamp and Markings",
+  "postiz": [
+   {
+    "postId": "cmxyy156x0114od072risc4wf",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/gold-price/try/|a": {
+  "when_dhaka": "2026-12-23 15:30",
+  "board": "gold-price-today",
+  "title": "Gold rate today in Turkey (Türkiye): gram altın and çeyrek in lira",
+  "postiz": [
+   {
+    "postId": "cmxyy17kw012sqy07u06h6xut",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/how-to-calculate-gold-value-at-home/|c": {
+  "when_dhaka": "2026-12-23 19:30",
+  "board": "selling-gold",
+  "title": "How to Calculate Gold Value at Home: Weight × Purity × Price",
+  "postiz": [
+   {
+    "postId": "cmxyy19us011dod07i005fx2k",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/is-gold-investment-halal/|c": {
+  "when_dhaka": "2026-12-23 23:30",
+  "board": "gold-basics",
+  "title": "Is gold investment halal? What the Shariah standard says",
+  "postiz": [
+   {
+    "postId": "cmxyy1c73011hod07a7niefwk",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
  }
 }
