@@ -165,8 +165,39 @@ try:
         if _reg.REF and (_o + "…") in open(_p, encoding="utf-8").read(): fails.append(f"{_p}: default result is '…' in the HTML (build/ui.py)")
 except Exception as e:
     fails.append(f"Tool default check could not run: {e}")
-# Warnings (A34, 19 Dec 2026): listed, never fail the build.
+# Near-duplicate gate for guides (A34, area 2, 22 Dec 2026, task 202612220130 from A31): after Google's December 2026
+# core update every cluster fell, and templated sibling pages are what we control. Each daily guide's article body
+# (sources list, asides and scripts removed, digits folded so dates and rates do not count as different text) is cut
+# into 5-word shingles. Fail when a guide shares 40% or more of its shingles with one sibling (Jaccard) or when 65% or
+# more of its shingles appear in other guides; warn from 30% and 55%. Baseline 22 Dec, 124 guides: max Jaccard 0.27
+# (Ahmedabad, Pune), max shared share 0.50 (Hyderabad). A page that trips it needs its own local facts, not rewording.
 warns = []
+try:
+    _sh = {}
+    for _f in sorted(glob.glob("guides/*/index.html")):
+        _m = re.search(r'<article class="prose" data-daily>(.*?)</article>', open(_f, encoding="utf-8").read(), re.S)
+        if not _m: continue
+        _b = re.sub(r'<h2 id="sources">.*', "", _m.group(1), flags=re.S)
+        _b = re.sub(r"<script.*?</script>|<style.*?</style>|<aside.*?</aside>", " ", _b, flags=re.S)
+        _w = re.findall(r"\w+", re.sub(r"\d[\d,.]*", "0", re.sub(r"<[^>]+>", " ", _b).lower()))
+        if len(_w) > 50: _sh[_f] = {" ".join(_w[i:i + 5]) for i in range(len(_w) - 4)}
+    _cnt = {}
+    for _v in _sh.values():
+        for _x in _v: _cnt[_x] = _cnt.get(_x, 0) + 1
+    _keys = sorted(_sh)
+    for _i, _a in enumerate(_keys):
+        _share = sum(1 for _x in _sh[_a] if _cnt[_x] > 1) / len(_sh[_a])
+        if _share >= 0.65: fails.append(f"{_a}: {_share:.0%} of its text also appears in other guides (near-duplicate gate, max 65%): add facts only this page has")
+        elif _share >= 0.55: warns.append(f"{_a}: {_share:.0%} of its text also appears in other guides (fails at 65%)")
+        for _c in _keys[_i + 1:]:
+            _n = len(_sh[_a] & _sh[_c])
+            if not _n: continue
+            _j = _n / len(_sh[_a] | _sh[_c])
+            if _j >= 0.40: fails.append(f"{_a} and {_c}: {_j:.0%} shared text (near-duplicate gate, max 40%): merge them or give each its own local facts")
+            elif _j >= 0.30: warns.append(f"{_a} and {_c}: {_j:.0%} shared text (fails at 40%)")
+except Exception as e:
+    fails.append(f"Near-duplicate gate could not run: {e}")
+# Warnings (A34, 19 Dec 2026): listed, never fail the build.
 # (1) Sources list (task from A33): every English guide /guides/<slug>/ should end with id="sources" (editorial policy).
 # Hubs (/guides/, /guides/topics/...) are exempt. Switch to a failure once A11's task 202612181604-A11-sources-lists-8-guides is done.
 for f in sorted(glob.glob("guides/*/index.html")):
