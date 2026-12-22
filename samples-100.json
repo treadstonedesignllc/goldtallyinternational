@@ -1,0 +1,27 @@
+{
+  "id": "sample-100",
+  "series": "tally",
+  "title": "Her gold engagement ring cost her a finger",
+  "caption": "Her gold engagement ring cost her a finger.\nIt was radioactive. In the 1930s and 40s, hollow gold seeds once filled with radon gas to treat cancer were melted down and mixed into jewellery gold, most likely in upstate New York. The leftovers, like lead-210, stayed in the metal. From 1981 New York tested about 160,000 pieces: 177 were radioactive.\nWould you test an old family ring?",
+  "hashtags": [
+    "#gold",
+    "#engagementring",
+    "#radioactive",
+    "#history"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/how-to-tell-if-gold-is-real/?utm_source=instagram&utm_medium=social&utm_campaign=tally-radioactive-rings",
+  "slot_utc": null,
+  "sources": [
+    "ORAU Health Physics Museum, 'Poster Issued by the New York Department of Health (ca. 1981-1983)': gold brachytherapy seeds that previously contained radon-222 'were melted down by an unknown individual or individuals', 'Presumably this occurred somewhere in upstate New York', 'During the 1930s and 1940s', mixed with uncontaminated gold to make jewellery; contaminated with 'Pb-210, Bi-210 and Po-210'; campaign began February 1981, 'Some 160,000 pieces of jewelry were evaluated and of these, 177 were found to be radioactive'; of 127 wearers 'nine had developed skin cancer'; Elizabeth Riley of Salamanca, New York: 'The radiation damage from her 1947 engagement ring had been sufficient to require the amputation of a finger'. https://orau.org/health-physics-museum/collection/health-physics-posters/other/poster-issued-by-the-new-york-department-of-health.html",
+    "TIME, 13 Sep 1968, 'Radiology: Rings and Cancer': doctors implant gold 'seeds' to treat certain types of cancer by radiation; 'The seeds are actually hollow gold beads, each containing radon gas'; radon turns into lead-210, which takes 22 years to lose half its activity; 'Other used seeds have been melted down and the salvaged gold has found its way into rings'. https://time.com/archive/6632791/radiology-rings-and-cancer",
+    "Cutis 57(6):435-436, 1 Dec 1996, 'Radiation Keratosis Associated with Exposure to a Gold Ring' (abstract; page title misspells Ring as King): a woman who wore a radioactive gold ring forty-three years earlier; 'Radioactive gold rings still exist.' https://pure.psu.edu/en/publications/radiation-keratosis-associated-with-exposure-to-a-gold-king/",
+    "ACSH, 14 Oct 2022, 'The Case of the Killer Wedding Rings': seeds used 'for brachytherapy to treat prostate and other internal cancers'; 'only 177 of 160,000 items tested (0.1%) were radioactive'; lead-210 (22 years). https://www.acsh.org/news/2022/10/14/case-killer-wedding-rings-16606"
+  ],
+  "sfx_events": 37,
+  "video": "samples-100.mp4",
+  "cover": "samples-100-cover.jpg",
+  "duration": 38.79,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
