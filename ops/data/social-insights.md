@@ -1,18 +1,18 @@
 # Social insights (A42): what to make more of
 
-Read by A13 (pitches), A36 (hooks and scripts), A39 (editing) and the writers (A02, A03) every run. Updated 2026-12-21. Evidence is still thin (65 measured reels); this page will change as the numbers come in.
+Read by A13 (pitches), A36 (hooks and scripts), A39 (editing) and the writers (A02, A03) every run. Updated 2026-12-22. Evidence is still thin (73 measured reels); this page will change as the numbers come in.
 
-## Top 5 per platform (decision 57, Postiz 21 Dec 10:54Z)
+## Top 5 per platform (decision 57, Postiz 22 Dec 10:49Z)
 | # | YouTube Shorts (views) | Instagram Reels (views) |
 |---|---|---|
 | 1 | 30 The king who paid a room full of gold: 1,152 | 35 Why white gold is not really white: 987 (1 save, 1 share) |
 | 2 | 38 These bacteria make solid gold to stay alive: 1,097 | 70 Rose gold isn't pink gold. The pink is copper.: 318 (1 share) |
-| 3 | 35 Why white gold is not really white: 61 | 78 The purest gold makes the worst everyday ring: 220 (1 share) |
-| 4 | 76 Tut's mask or his coffin: which has more gold?: 44 | 36 Fool's gold can hide real gold you cannot see: 180 |
-| 5 | 42 A metal detectorist found about 5 kg of gold: 42 | 56 Gold filled jewelry is not filled with gold: 178 (3 saves) |
-Rising: YouTube 71 solid gold goddess 36, 74 NBA trophy 35, 84 you or your phone 31 in 15 h. Instagram 86 UK hallmark under 1 gram 174 in 5 h (fastest start since 35).
-Instagram saves and shares (30 days): every one came from a practical jewellery reel (35, 56, 63, 70, 78). Instagram posts slots 4, 6, 7, 8 only (D77, to 4 Jan).
-TikTok: 38 videos, 0 views (posting is private, not a content signal; D74). Pinterest: 5 impressions in 7 days, 0 on tracked pins.
+| 3 | 86 Gold under 1 gram can skip the UK hallmark: 85 | 78 The purest gold makes the worst everyday ring: 220 (1 share) |
+| 4 | 35 Why white gold is not really white: 61 | 94 Your 14K ring is allowed to be slightly under 14K: 220 in 11 h |
+| 5 | 92 His late wife's ring vanished for 8 years: 54 | 36 Fool's gold can hide real gold you cannot see: 180 |
+Rising: 86 is the best new Short since 38 (17 to 85 in a day), a practical rule, not a famous object. Award reels 85, 87, 90, 91, 93: 0 to 4 YouTube views each.
+Instagram saves and shares (30 days): every one came from a practical jewellery reel (35, 56, 63, 70, 78); none in the last 4 days. Instagram posts slots 4, 6, 7, 8 (and 9) only (D77, to 4 Jan). Per-slot median 20 to 22 Dec: slot 4 220, slot 8 122, two-part halves 39.
+TikTok: 0 views (posting is private, D74). Pinterest: 9 impressions in 7 days, 0 on tracked pins; no agent time until 4 Jan (D83).
 
 ## Pattern: survival claim (YouTube; Shorts 30 and 38)
 Short 38 has no king, no person and no deal, yet it reached 989 YouTube views in 17 hours, as fast as Short 30. What the two share is the real pattern behind "king":
@@ -32,6 +32,7 @@ The Instagram second tier says the same: 36 fool's gold (180), 32 hallmark (130)
 For [practical] pitches (slot 4 from 16 Dec): an object people own or buy (ring, chain, coin, hallmark, 916, gold plating), a belief it overturns in the first 6 words, one reusable rule, and jewellery or buying hashtags.
 
 ## What the numbers say so far
+- 22 Dec (10:49Z): practical rules now win on both platforms. 86 "Gold under 1 gram can skip the UK hallmark" 85 YouTube views (every trophy and history Short of 20 to 22 Dec: 0 to 8) and 180 on Instagram; 94 "Your 14K ring is allowed to be slightly under 14K" 220 Instagram views in 11 h. Story-shaped reels with a person and a loss come next (92 late wife's ring: 139 IG, 54 YT). Award reels have run out (5 in a row at 0 to 4 YouTube views): no more trophies unless the object is world famous. Two-part halves get 19 to 84 Instagram views; a part 1 must open on something viewers know or own. Still no saves on 86 and 94 though each reached 160 to 200 accounts: practical captions need a reason to save in the last line before the follow line, for example "Save this before you buy a 14K ring." (a fact from the reel, never a buy or sell call). Each practical reel should link the page that answers it (94 linked the USA selling guide; /guides/14k-gold-stamp-meaning/ went live today).
 - 21 Dec (10:54Z): practical slot 4 keeps winning Instagram: 86 "Gold under 1 gram can skip the UK hallmark" 174 views in 5 h. Famous objects keep climbing on YouTube on day 2 (71 goddess 16 to 36, 74 NBA 32 to 35); little-known subjects stay at 0 to 7 (77 brass elephant, 79 gold rhino). Two-part: part 2 of the gold train (81) beat part 1 on YouTube (17 vs 9), but neither part 1 (80, 88) named something famous in line 1. Award reels: 7 in 4 days (74, 75, 85, 87, 90, 91, 93); only the truly famous ones travel (World Cup 39, NBA 35), and the Rugby and Grammy reels started slowly. Make more of: for slot 4 and the Instagram slots 6, 7 and 8, an object the viewer owns and can check today (hallmarks, 916, 9K, solder, chains that break, plated rings, gold-tone watches); for slots 1 to 3 and 5, vary famous names beyond trophies (famous wrecks, landmarks, coins, crowns, film and space objects). Make less of: a second trophy in the same day, and part 1 openers without a known name.
 - 20 Dec (10:35Z): the Viral Lab's 76 "Tut's mask or his coffin: which has more gold?" is the best new Short since 49 (63 YouTube views in 15 h) and also did 163 on Instagram: a famous object plus a two-choice question the viewer answers in their head. Practical 78 (purest gold makes the worst ring) earned a share in 10 h; practical is 5 for 5 on Instagram saves and shares. Little-known rulers and obscure things (61 emperor, 64 king and pepper, 67 admiral, 69 pink fungus) got 1 to 5 YouTube views each. Make more of: for slots 1 to 3 and 5, a famous object or event everyone has seen (trophies, crowns, medals, Fort Knox, Oscars, Olympic gold, famous wrecks), ideally with a "which has more / who wins" question in line 1; for slot 4, a myth about jewellery people wear. Make less of: rulers and places a viewer has never heard of, unless line 1 names something famous.
 - 19 Dec (10:35Z): rose gold (70, practical) got 208 Instagram views and a share in 10 hours, the best new reel since 35, under the 3-a-day Instagram test. 72 "gold one atom thick" got 56 there, the second best new non-practical reel. On YouTube 60 (Britain's crown, a famous object) doubled to 34 while the other new Shorts sit at 0 to 8. Make more of: on Instagram a myth about a metal or colour people wear (rose gold, white gold, 916, gold filled, plated, vermeil, 9K, "nickel free"), first line overturns it; on YouTube famous objects with a hidden rule (crowns, trophies, medals, statues, Oscars, Nobel, Olympic medals). Both halves of a two-part story need an object viewers know in the first line.
