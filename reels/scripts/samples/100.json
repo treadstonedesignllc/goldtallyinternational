@@ -477,25 +477,53 @@
    "say": "From 1981, New York tested about 160,000 pieces. 177 were radioactive. Nine wearers got skin cancer."
   },
   {
+   "type": "hotring",
+   "mode": "journal",
+   "title": "A medical journal, 1996",
+   "hl_cue": "radioactive",
+   "exist_cue": "exist.",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point",
+    "emote": "exclaim"
+   },
+   "sfx": [
+    {
+     "at": "1996,",
+     "s": "whoosh2"
+    },
+    {
+     "at": "radioactive",
+     "s": "geiger"
+    },
+    {
+     "at": "exist.",
+     "s": "impact"
+    }
+   ],
+   "say": "In 1996, a medical journal warned: radioactive gold rings still exist."
+  },
+  {
    "type": "end",
-   "line": "1996 warning: radioactive gold rings still exist",
+   "line": "Radioactive gold rings still exist",
    "cta": "Follow Tally for a new gold story every day",
    "with": {
     "who": "tally",
-    "expr": "thinking",
+    "expr": "happy",
     "pose": "wave"
    },
    "sfx": [
     {
-     "at": "exist.",
-     "s": "impact"
+     "at": "curious,",
+     "s": "ding"
     },
     {
      "at": "golden.",
      "s": "coin"
     }
    ],
-   "say": "In 1996, a medical journal warned: radioactive gold rings still exist. I'm Tally. Stay curious, and stay golden."
+   "say": "I'm Tally. Stay curious, and stay golden."
   }
  ],
  "words": 88,

@@ -5029,7 +5029,7 @@ function drawBallon(o, sc, lt) {
   bnSlam(o.stamp, prog(lt, f0 - .05, .3), 468, 636);
   alloySpark(o, lt, f0 + .1, 468, 470, 220);
 }
-/* ---------- hotring: radioactive gold rings (100.json). modes: box (a 1940s ring box opens in sepia on open_cue, a 1947 card flips on year_cue), seeds (a clinic tray of tiny gold seeds; a lens shows one is hollow on hollow_cue, radon gas fills it on gas_cue, a cancer treatment tag on cancer_cue), melt (the tray tips into a crucible on melt_cue, clean gold drops in, the crucible pours into a ring mould on ring_cue), leftovers (a gold ring; radon wisps fade on fade_cue, Pb-210 tags stick on lead_cue, the years count to 1981 by years_cue), test (a Geiger counter over a moving line of rings; 160,000 counts up on count_cue, a red 177 slams in on hot_cue, 9 skin cancers on sick_cue). The rings never glow; the Geiger counter carries the danger. Generic hands and objects only ---------- */
+/* ---------- hotring: radioactive gold rings (100.json). modes: box (a 1940s ring box opens in sepia on open_cue, a 1947 card flips on year_cue), seeds (a clinic tray of tiny gold seeds; a lens shows one is hollow on hollow_cue, radon gas fills it on gas_cue, a cancer treatment tag on cancer_cue), melt (the tray tips into a crucible on melt_cue, clean gold drops in, the crucible pours into a ring mould on ring_cue), leftovers (a gold ring; radon wisps fade on fade_cue, Pb-210 tags stick on lead_cue, the years count to 1981 by years_cue), test (a Geiger counter over a moving line of rings; 160,000 counts up from the scene start and lands on count_cue, a red 177 slams in on hot_cue, 9 skin cancers on sick_cue), journal (a December 1996 Cutis page; the quote is highlighted from hl_cue and a radiation sign stamps on exist_cue). The rings never glow; the Geiger counter carries the danger. Generic hands and objects only ---------- */
 function hrDefs(n) {
   return '<defs><linearGradient id="hrg' + n + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".45" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient>' +
     '<linearGradient id="hrb' + n + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF4C8"/><stop offset=".45" stop-color="#E8B84A"/><stop offset=".55" stop-color="#B8862A"/><stop offset="1" stop-color="#F6D477"/></linearGradient>' +
@@ -5184,6 +5184,26 @@ function buildHotring(el, sc) {
     hrSparks(o, s);
     return o;
   }
+  if (o.mode === "journal") {
+    svgEl("rect", { x: 0, y: 0, width: 936, height: 700, fill: "#17130E" }, cl);
+    svgEl("ellipse", { cx: 468, cy: 360, rx: 460, ry: 340, fill: "#F4E4C0", opacity: .08 }, cl);
+    o.page = svgEl("g", {}, cl);
+    let pg = '<rect x="-306" y="-300" width="612" height="640" rx="8" fill="#000000" opacity=".35" transform="translate(10 12)"/><rect x="-306" y="-300" width="612" height="640" rx="8" fill="#F7F3EA"/>' +
+      '<text x="-262" y="-236" font-family="Fraunces" font-weight="700" font-size="54" fill="#1B2A44">CUTIS</text><text x="262" y="-240" text-anchor="end" font-family="Inter" font-weight="800" font-size="26" fill="#6A6A6A">December 1996</text>' +
+      '<path d="M-262 -214 L262 -214" stroke="#1B2A44" stroke-width="4"/>' +
+      '<text x="-262" y="-166" font-family="Fraunces" font-weight="700" font-size="31" fill="#1B1B1B">Radiation keratosis associated</text><text x="-262" y="-128" font-family="Fraunces" font-weight="700" font-size="31" fill="#1B1B1B">with exposure to a gold ring</text>';
+    [-96, -68, -40].forEach((y, k) => { pg += '<rect x="-262" y="' + y + '" width="' + [524, 500, 470][k] + '" height="12" rx="6" fill="#C9C4B8"/>'; });
+    [150, 180, 210, 240].forEach((y, k) => { pg += '<rect x="-262" y="' + y + '" width="' + [524, 490, 512, 380][k] + '" height="12" rx="6" fill="#C9C4B8"/>'; });
+    o.page.innerHTML = pg;
+    o.hl = svgEl("rect", { x: -272, y: -12, width: 0, height: 60, rx: 6, fill: "#FFE04A", opacity: .85 }, o.page);
+    o.hl2 = svgEl("rect", { x: -272, y: 54, width: 0, height: 60, rx: 6, fill: "#FFE04A", opacity: .85 }, o.page);
+    o.sent = svgEl("text", { x: -262, y: 34, "font-family": "Inter", "font-weight": 900, "font-size": 46, fill: "#1B1B1B" }, o.page); o.sent.textContent = sc.quote1 || "Radioactive gold rings";
+    o.sent2 = svgEl("text", { x: -262, y: 100, "font-family": "Inter", "font-weight": 900, "font-size": 46, fill: "#1B1B1B" }, o.page); o.sent2.textContent = sc.quote2 || "still exist";
+    o.stamp = svgEl("g", { opacity: 0 }, s);
+    o.stamp.innerHTML = '<g transform="translate(0 0)">' + hrTrefoil(46) + '</g>';
+    o.flash = svgEl("rect", { x: 0, y: 0, width: 936, height: 700, fill: "#FFFFFF", opacity: 0 }, s);
+    return o;
+  }
   if (o.mode === "test") {
     svgEl("rect", { x: 0, y: 0, width: 936, height: 700, fill: "url(#hroff" + n + ")" }, cl);
     svgEl("path", { d: "M0 560 L936 560 L936 700 L0 700Z", fill: "#5A3E26" }, cl);
@@ -5289,6 +5309,17 @@ function drawHotring(o, sc, lt) {
     o.yearSub.setAttribute("opacity", eo(prog(lt, l0 + .3, .4)).toFixed(2));
     return;
   }
+  if (o.mode === "journal") {
+    const r0 = cueT(sc, sc.hl_cue, 1.4), x0 = cueT(sc, sc.exist_cue, r0 + 1.2);
+    const zq = eo(prog(lt, r0 - .4, 1.4)), z = .98 + .14 * zq;
+    o.page.setAttribute("transform", "translate(468 " + (372 - 20 * zq).toFixed(1) + ") rotate(" + (-3 + 3 * zq).toFixed(2) + ") scale(" + z.toFixed(3) + ")");
+    const hq = eo(prog(lt, r0 - .1, Math.max(.5, x0 - r0 - .2)));
+    o.hl.setAttribute("width", (520 * clamp(hq * 1.6, 0, 1)).toFixed(1)); o.hl2.setAttribute("width", (250 * clamp((hq - .62) / .38, 0, 1)).toFixed(1));
+    const sq = eb(prog(lt, x0 - .05, .35));
+    o.stamp.style.opacity = clamp(sq * 1.6, 0, 1); o.stamp.setAttribute("transform", "translate(800 560) rotate(" + (-20 + 20 * sq).toFixed(1) + ") scale(" + (.3 + .7 * sq).toFixed(3) + ")");
+    o.flash.setAttribute("opacity", (.25 * pulse(x0 - .05)).toFixed(2));
+    return;
+  }
   if (o.mode === "test") {
     const c0 = cueT(sc, sc.count_cue, .8), h0 = cueT(sc, sc.hot_cue, c0 + 1.6), k0 = cueT(sc, sc.sick_cue, h0 + 1.4);
     const sp = lt < h0 - .1 ? 1 : (lt < h0 + .9 ? 0 : 1); // the belt stops on the hot ring
@@ -5298,7 +5329,7 @@ function drawHotring(o, sc, lt) {
     o.hotRing.style.opacity = hot ? (.6 + .4 * Math.sin(lt * 20)).toFixed(2) : 0; o.hotRing.setAttribute("transform", "translate(530 596)");
     const hv = clamp(prog(lt, h0 - .15, .15) - prog(lt, h0 + 1.3, .4), 0, 1);
     hrNeedle(o.needle, lt, hv * .95); hrLed(o.led, lt, hv);
-    const cq = prog(lt, c0 - .15, 1.1);
+    const cq = prog(lt, .15, Math.max(.6, c0 + .25));
     o.count.textContent = Math.round(160000 * eo(cq)).toLocaleString("en-US");
     o.count.setAttribute("transform", "translate(468 80) scale(" + (1 + .15 * pulse(c0 + .95)).toFixed(3) + ") translate(-468 -80)");
     o.countSub.setAttribute("opacity", eo(prog(lt, c0 + .2, .4)).toFixed(2));
