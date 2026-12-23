@@ -523,6 +523,7 @@ Owner's rule: "Gold" stays in English on our pages in every language, so our pag
 | এক ভরি কত গ্রাম, আনা রতি হিসাব | units | BD | bn | /bn/gold-price/bdt/ (unit table) | live | P2 |
 | ১ আনা সোনার দাম, ৪ আনা সোনার দাম, আধা ভরি সোনার দাম, ১০ ভরি সোনার দাম, 1 vori gold price | rate | BD | bn | /bn/gold-price/bdt/#weights (weight table, A12 16 Dec) | live 17 Dec | P2 |
 | সোনার দাম বাংলায়, Gold Tally বাংলা | nav | BD | bn | /bn/ | live | P3 |
+| विदेश से कितना सोना ला सकते हैं, दुबई से कितना सोना ला सकते हैं, सोना लाने का नियम, गोल्ड पर कस्टम ड्यूटी | rules | IN, Gulf | hi | /hi/guides/bringing-gold-to-india-from-abroad/ (A12 23 Dec) | live 24 Dec | P1 |
 | আমার সোনার গহনার দাম কত, গহনার দাম হিসাব, পুরাতন সোনা বিক্রি দাম, সোনার যাকাত হিসাব (vault answers per piece) | tool | BD | bn | /bn/my-gold/ | live (10 Dec) | P2 |
 | সোনার যাকাত, স্বর্ণের যাকাত হিসাব, কত ভরি স্বর্ণ থাকলে যাকাত ফরজ, সাড়ে সাত ভরি স্বর্ণের নিসাব, ব্যবহৃত গহনার যাকাত | info | BD | bn | /bn/guides/zakat-on-gold-explained/ | live (11 Dec) | P1 before Ramadan |
 | বিদেশ থেকে কত ভরি সোনা আনা যায়, প্রবাসী সোনা আনার নিয়ম, সোনার বারে শুল্ক কত, ব্যাগেজ রুলস সোনা, koto vori gold ana jay | rules | BD, Gulf | bn | /bn/guides/bringing-gold-to-bangladesh/ (A12 17 Dec, hreflang with the English guide) | live 18 Dec | P1 |

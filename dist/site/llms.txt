@@ -359,6 +359,7 @@ Each line repeats the first statement of the live silver page: the value of pure
 - [سعر Gold اليوم في السعودية: عيار 21 و22 و24 للجرام](https://www.goldtallyinternational.com/ar/gold-price/sar/): سعر Gold في السعودية (23 ديسمبر 2026): جرام عيار 21 380 ريال، وعيار 22 398 ريال، وعيار 24 434 ريال، مع ضريبة 15% والمصنعية والدمغة والسعر المباشر. (language: ar)
 - [آج Gold کا ریٹ پاکستان میں: 24 اور 22 قیراط فی تولہ](https://www.goldtallyinternational.com/ur/gold-price/pkr/): آج پاکستان میں Gold کا ریٹ فی تولہ، فی گرام اور 10 گرام: 24، 22، 21 اور 18 قیراط کا صرافہ ریٹ، 3% سیلز ٹیکس، بنوائی کی مثال اور روپے میں لائیو عالمی ریٹ۔ (language: ur)
 - [आज Gold का भाव भारत में: 24 और 22 कैरेट, 10 ग्राम](https://www.goldtallyinternational.com/hi/gold-price/inr/): आज भारत में Gold का भाव प्रति ग्राम और 10 ग्राम: 24, 22, 18 और 14 कैरेट का IBJA रेट, 3% GST, HUID हॉलमार्क और रुपये में लाइव भाव। (language: hi)
+- [विदेश से भारत कितना Gold ला सकते हैं: 2026 के नियम](https://www.goldtallyinternational.com/hi/guides/bringing-gold-to-india-from-abroad/): विदेश से भारत कितना Gold ला सकते हैं: महिला 40 ग्राम और पुरुष 20 ग्राम गहने बिना ड्यूटी, बार और सिक्कों पर 10% ड्यूटी और 5% उपकर, 1 किलो तक, घोषणा के नियम। (language: hi)
 
 ## Trust and methodology
 - [Methodology and data sources](https://www.goldtallyinternational.com/methodology/): How Gold Tally International gets its gold and currency prices, the formulas and constants every tool uses, rounding rules and known limits.

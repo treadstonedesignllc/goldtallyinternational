@@ -54,8 +54,10 @@ def sources_html(items):
     return f'<h2 id="sources">المصادر</h2><ol class="sources">{lis}</ol>'
 
 
-def board_ar(fixed="AED", curname="UAE dirham"):
-    """The live price board (same data hooks as ui.board) with Arabic labels."""
+def board_ar(fixed="AED", curname="الدرهم الإماراتي", gram="غرام"):
+    """The live price board (same data hooks as ui.board) with Arabic labels. The currency name is plain Arabic text,
+    not a data-o="curname" hook, because app.js would overwrite it with the English name (A32 note, 22 Dec).
+    gram: "غرام" on the UAE page, "جرام" on the Saudi and Egyptian pages to match their prose and searches."""
     pre = ref_has(fixed)
     m = lambda v, dp=2: money_ref(v, fixed, dp)  # noqa: E731
 
@@ -71,10 +73,10 @@ def board_ar(fixed="AED", curname="UAE dirham"):
         oz, g, tola, kg = m(o), m(o / OZT_G), m(o / OZT_G * TOLA_G), m(o / OZT_G * 1000, 0)
     return f'''<section class="board" data-board="full" data-fixed-cur="{fixed}" aria-label="سعر Gold المباشر">
 <div class="board-art">{{BOARD_ART}}</div>
-<div class="board-top"><div class="board-lbl">السعر العالمي لـ Gold، للأونصة (<span data-o="curname">{curname}</span>)</div>
+<div class="board-top"><div class="board-lbl">السعر العالمي لـ Gold، للأونصة ({curname})</div>
 <div class="board-oz" data-o="oz">{oz}</div><div data-o="change"></div></div>
-<div class="board-units"><div><span>للغرام</span><b data-o="g">{g}</b></div><div><span>للتولة</span><b data-o="tola">{tola}</b></div><div><span>للكيلو</span><b data-o="kg">{kg}</b></div></div>
-<div class="tbl-scroll" style="overflow-x:auto"><table><caption class="sr">سعر Gold حسب العيار</caption><thead><tr><th scope=col>العيار</th><th scope=col>للغرام</th><th scope=col>لـ 10 غرامات</th><th scope=col>للتولة</th><th scope=col>للأونصة</th><th scope=col>للكيلو</th></tr></thead><tbody data-o="rows">{rows}</tbody></table></div>
+<div class="board-units"><div><span>لل{gram}</span><b data-o="g">{g}</b></div><div><span>للتولة</span><b data-o="tola">{tola}</b></div><div><span>للكيلو</span><b data-o="kg">{kg}</b></div></div>
+<div class="tbl-scroll" style="overflow-x:auto"><table><caption class="sr">سعر Gold حسب العيار</caption><thead><tr><th scope=col>العيار</th><th scope=col>لل{gram}</th><th scope=col>لـ 10 {gram}ات</th><th scope=col>للتولة</th><th scope=col>للأونصة</th><th scope=col>للكيلو</th></tr></thead><tbody data-o="rows">{rows}</tbody></table></div>
 <div class="board-foot dark"><div class="stamp" data-stamp>{ref_stamp()}</div></div>
 </section>'''
 
@@ -275,7 +277,7 @@ def egp_page():
 </div></div></section>
 <section class="band band-cream2"><div class="wrap" style="display:grid;gap:20px">
 <div class="sec-head"><div><h2>سعر Gold العالمي مباشرة بالجنيه المصري</h2><p>السعر الفوري العالمي محولا إلى الجنيه المصري، قبل المصنعية والضريبة وهامش التاجر. هذا ليس سعر المحل.</p></div></div>
-{board_ar("EGP", "Egyptian pound")}{chart_ar("EGP")}</div></section>
+{board_ar("EGP", "الجنيه المصري", "جرام")}{chart_ar("EGP")}</div></section>
 <section class="band"><div class="wrap two"><div class="prose">
 <h2>كيف يتحدد سعر Gold في مصر</h2>
 <p>لا تنشر جهة رسمية سعرا يوميا موحدا للبيع بالتجزئة. يتحرك السعر المحلي مع السعر العالمي ومع سعر صرف الجنيه أمام الدولار، بحسب <a href="{SRC_EG_ST[1]}" rel="noopener" target="_blank">Egyptian Streets</a>. ولذلك قد يتغير سعر الجرام في يوم واحد بسبب الدولار حتى لو ثبت السعر العالمي.</p>
@@ -382,7 +384,7 @@ def sar_page():
 </div></div></section>
 <section class="band band-cream2"><div class="wrap" style="display:grid;gap:20px">
 <div class="sec-head"><div><h2>سعر Gold العالمي مباشرة بالريال السعودي</h2><p>السعر الفوري العالمي محولا إلى الريال، قبل المصنعية والضريبة وهامش المحل. هذا ليس سعر المحل.</p></div></div>
-{board_ar("SAR", "Saudi riyal")}{chart_ar("SAR")}</div></section>
+{board_ar("SAR", "الريال السعودي", "جرام")}{chart_ar("SAR")}</div></section>
 <section class="band"><div class="wrap two"><div class="prose">
 <h2>ضريبة القيمة المضافة على Gold</h2>
 <p>تفرض ضريبة القيمة المضافة بنسبة 15% على المجوهرات الذهبية، وتحسب على قيمة Gold والمصنعية معا. وبحسب <a href="{SRC_SA_ZATCA[1]}" rel="noopener" target="_blank">دليل قطاع المعادن الاستثمارية</a> الصادر عن هيئة الزكاة والضريبة والجمارك (الإصدار الثاني، مايو 2026)، يخضع لنسبة صفر Gold المورد للاستثمار بنقاوة لا تقل عن 99% وبشكل قابل للتداول في سوق السبائك الدولية، مثل السبائك والرقائق والعملات المسكوكة. المجوهرات لا تعد معدنا استثماريا حتى لو كان Gold مكونها الرئيسي. والنسخة العربية من الدليل هي المعتمدة، فتأكد من الإصدار الحالي قبل الاعتماد على النسبة الصفرية.</p>
