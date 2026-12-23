@@ -79,6 +79,15 @@ def karat_table(day):
             f'Source: <a href="https://xaus.com/api/v1/history" rel="noopener nofollow" target="_blank">xaus.com daily history</a>.</p>')
 
 
+# A22, 23 Dec: report readers follow the price day by day, yet no report linked price alerts, and on phones the
+# vault came only in the sidebar card after the report (6,810 px of 8,568). It is an <aside>, so the sitemap
+# content key ignores it and no report's lastmod changes.
+REPORT_NEXT = ('<aside class="callout whatnext" aria-label="What next"><p><strong>Follow the price from here</strong></p><ul>'
+               '<li><a href="/alerts/">Price alerts</a>: one free email when 24K gold reaches a price per gram you choose.</li>'
+               '<li><a href="/my-gold/">My Gold Vault</a>: add the gold you own once and see what it is worth at each day\'s price.</li>'
+               '</ul></aside>')
+
+
 def long_date(day):
     d = datetime.date.fromisoformat(day)
     return f"{d.day} {d.strftime('%B %Y')}"
@@ -108,6 +117,7 @@ def report(day, b, prev_day, next_day):
 {f"<h2>What to watch</h2><ul>{watch}</ul>" if watch else ""}
 <h2>Today's live reading</h2>
 <p>This report records the market brief published on {long_date(day)} by the {BRAND} analysis desk. For the live technical reading, the current brief and countdowns to the next events, open the <a href="/gold-market-signal/">Gold Market Signal</a>. For prices in your currency, see the <a href="/gold-price/">live gold price</a>, and browse <a href="/gold-market-report/">all daily reports</a> or the weekly recap in <a href="/newsletter/">The Weekly Gold Tally</a>.</p>
+{REPORT_NEXT}
 <p class="callout">This report describes market conditions on the day it was written. It is not investment advice and does not predict prices or tell anyone to buy or sell.</p>
 <p class="mt2">{nav}</p>
 </article><aside class="aside"><div class="card"><h2>Live tools</h2><ul><li><a href="/gold-market-signal/">Gold Market Signal</a></li><li><a href="/my-gold/">My Gold Vault</a></li><li><a href="/gold-price/">Live gold price</a></li></ul></div></aside></div></section>'''
