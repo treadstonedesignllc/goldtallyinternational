@@ -1,1 +1,116 @@
-{}
+{
+ "id": "sample-113",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "slot": 5,
+ "music": "curious",
+ "title": "This red liquid is real gold, sealed since 1856",
+ "lesson": "In 1856 Michael Faraday, mounting thin sheets of gold leaf onto microscope slides at the Royal Institution in London, accidentally made a faint ruby coloured liquid. A beam of light shone through it lit up the tiny gold particles inside, and Faraday recognised that the colour came from the miniature size of the gold particles. These liquids are the first examples of metallic gold colloids; the bottles have stayed sealed and unopened since 1856 and are still optically active.",
+ "surprise": "Gold broken into small enough pieces is not yellow but ruby red, and Faraday's red gold bottles from 1856 have never been opened.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "museum",
+   "camera": "punch",
+   "prop": {"type": "rubyflask", "pos": "left", "size": 520, "gold_cue": "gold.", "seal_cue": "sealed"},
+   "title": "This red liquid is full of real gold.",
+   "highlight": ["red", "gold."],
+   "characters": [{"who": "tally", "pos": "right", "expr": "surprised", "pose": "point"}],
+   "sfx": [{"at": "This", "s": "whoosh"}, {"at": "gold.", "s": "coin"}, {"at": "sealed", "s": "impact"}],
+   "say": "This ruby red liquid is full of real gold. And it's been sealed since 1856!",
+   "instant": true,
+   "hold": 0.4
+  },
+  {
+   "type": "story",
+   "setting": "museum",
+   "characters": [{"who": "tally", "pos": "center", "expr": "thinking", "pose": "think", "emote": "question"}],
+   "bubble": {"who": "tally"},
+   "sfx": [{"at": "So", "s": "pop"}, {"at": "red?", "s": "whoosh2"}],
+   "say": "So how can gold be red?"
+  },
+  {
+   "type": "faraday",
+   "mode": "lab",
+   "title": "Faraday's lab",
+   "name_cue": "Michael",
+   "leaf_cue": "gold",
+   "slide_cue": "glass",
+   "with": {"who": "tally", "expr": "happy", "pose": "point"},
+   "sfx": [{"at": "In", "s": "whoosh"}, {"at": "Michael", "s": "ding"}, {"at": "gold", "s": "coin"}, {"at": "glass", "s": "pop"}],
+   "say": "In 1856, the scientist Michael Faraday was in his London lab, laying thin sheets of gold leaf on glass slides."
+  },
+  {
+   "type": "faraday",
+   "mode": "ruby",
+   "title": "An accident",
+   "ruby_cue": "ruby",
+   "no_cue": "yellow.",
+   "red_cue": "Red!",
+   "with": {"who": "tally", "expr": "surprised", "pose": "shrug"},
+   "sfx": [{"at": "By", "s": "whoosh2"}, {"at": "ruby", "s": "riser"}, {"at": "yellow.", "s": "pop"}, {"at": "Red!", "s": "impact"}],
+   "say": "By accident, he made a faint, ruby coloured liquid. Not yellow. Red!",
+   "hold": 0.3
+  },
+  {
+   "type": "faraday",
+   "mode": "beam",
+   "title": "A beam of light",
+   "beam_cue": "beam",
+   "lit_cue": "lit",
+   "specks_cue": "specks",
+   "with": {"who": "tally", "expr": "happy", "pose": "explain"},
+   "sfx": [{"at": "He", "s": "whoosh"}, {"at": "beam", "s": "riser"}, {"at": "lit", "s": "ding"}, {"at": "specks", "s": "pop"}],
+   "say": "He shone a beam of light through it, and the beam lit up, as tiny specks inside caught the light."
+  },
+  {
+   "type": "faraday",
+   "mode": "tiny",
+   "title": "Why it's red",
+   "tiny_cue": "tiny",
+   "break_cue": "Break",
+   "red_cue": "red.",
+   "with": {"who": "tally", "expr": "confident", "pose": "explain"},
+   "sfx": [{"at": "Faraday", "s": "whoosh"}, {"at": "tiny", "s": "pop"}, {"at": "Break", "s": "impact"}, {"at": "red.", "s": "ding"}],
+   "say": "Faraday worked out why. The colour comes from the tiny size of the gold pieces. Break gold small enough, and it turns red."
+  },
+  {
+   "type": "faraday",
+   "mode": "sealed",
+   "title": "Still here today",
+   "seal_cue": "opened.",
+   "place_cue": "Royal",
+   "light_cue": "react",
+   "years_cue": "170",
+   "with": {"who": "tally", "expr": "surprised", "pose": "cheer"},
+   "sfx": [{"at": "twist.", "s": "riser"}, {"at": "opened.", "s": "impact"}, {"at": "Royal", "s": "ding"}, {"at": "react", "s": "pop"}, {"at": "170", "s": "coin"}],
+   "say": "Here's the twist. His bottles have never been opened. They're still at the Royal Institution in London, and they still react to light, about 170 years later!",
+   "hold": 0.3
+  },
+  {
+   "type": "story",
+   "setting": "museum",
+   "prop": {"type": "rubyflask", "pos": "left", "size": 520, "split": true, "split_cue": "tiny"},
+   "title": "Tiny gold turns red.",
+   "highlight": ["Tiny", "red."],
+   "characters": [{"who": "tally", "pos": "right", "expr": "happy", "pose": "cheer", "emote": "idea"}],
+   "sfx": [{"at": "So", "s": "whoosh"}, {"at": "tiny", "s": "pop"}, {"at": "red!", "s": "ding"}],
+   "say": "So gold only looks golden in big pieces. Make it tiny enough, and it turns red!"
+  },
+  {
+   "type": "end",
+   "line": "Faraday's red gold, sealed since 1856",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {"who": "tally", "expr": "happy", "pose": "wave"},
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "This ruby red liquid is full of real gold, and it has been sealed in its bottle since 1856.\n\nIn 1856 the scientist Michael Faraday was mounting thin sheets of gold leaf onto microscope slides at the Royal Institution in London when, by accident, he made a faint ruby coloured liquid. When he shone a beam of light through it, the beam lit up as the tiny gold particles inside caught the light.\n\nFaraday recognised that the colour came from the tiny size of the gold particles. Gold broken into pieces far too small to see stops looking yellow and turns red.\n\nThese liquids are the first examples of metallic gold colloids. The bottles have never been opened, they are kept at the Royal Institution, and they still react to light today.\n\nFollow for a new gold story every day.",
+ "hashtags": ["#gold", "#science", "#history", "#faraday", "#didyouknow", "#goldfacts"],
+ "link": "https://www.goldtallyinternational.com/guides/white-gold-vs-yellow-gold/?utm_source=instagram&utm_medium=social&utm_campaign=tally-faraday-red-gold",
+ "sources": [
+  "Royal Institution, collection object 'Michael Faraday's gold colloids', Date: 1856 (opened 2026-12-23 via search then fetch): 'They were made, accidentally, by Michael Faraday whilst he was mounting thin sheets of gold leaf onto microscope slides.'; 'Faraday noticed produced a faint ruby coloured fluid.'; 'shining a beam of light through the liquid'; 'The cone was well defined in the fluid by the illuminated particles'; 'These liquids are the first examples of metallic gold colloids.'; 'Interestingly, these colloids are still optically active'. https://rigb.org/node/3130",
+  "The Royal Society, Summer Science 2025 display 'Michael Faraday's gold colloids' (opened 2026-12-23 via search then fetch): 'These remarkable ruby-red liquids'; 'owe their colour to tiny gold particles suspended in solution.'; 'the bottles have remained sealed and unopened since Faraday himself prepared them in 1856 in his Ri laboratory.'; 'preserved in the archive of the Royal Institution (Ri)'. https://royalsociety.org/science-events-and-lectures/2025/07/ri-faraday-colloid/",
+  "Wikipedia, Colloidal gold (opened 2026-12-23 via search then fetch): 'Faraday accidentally created a ruby red solution while mounting pieces of gold leaf onto microscope slides.'; 'Faraday recognized that the color was actually due to the miniature size of the gold particles.'; 'The colloidal gold Faraday made 150 years ago is still optically active.'; colloid 'wine red (for spherical particles less than 100 nm)'. https://en.wikipedia.org/wiki/Colloidal_gold"
+ ]
+}
