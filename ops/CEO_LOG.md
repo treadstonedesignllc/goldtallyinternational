@@ -444,3 +444,13 @@ Checked: live site loads with today's prices (16:17Z). ElevenLabs: 35,927 of 121
 | 90 | Two-part stories end after today's Crown Jewels pair; from 24 Dec slot 6 builds a second practical reel and slot 7 a normal reel (reels/DAILY.md); A13 stops [two-part] pitches, A36 drafts practical first | Two-part halves median 39 Instagram views vs 220 for practical reels; no follow lift in 4 days; the story reel (slot 9) now carries the narrative bet | Instagram median for slots 6 and 7, 24 to 30 Dec, vs 20 to 22 Dec (39) | 31 Dec |
 | 91 | Status rule for A51 added to reels/STORY.md; A40 stops tasking A47 and A51 about status and reports their slots from done.md; the owner is asked to add one status sentence to both scheduled prompts | Two runs show repo rules alone do not reach these two prompts; P1 tasks waste A09 and A40 time | ops/status/A47.md and A51.md exist | 27 Dec |
 - 2026-12-23 morning brief: https://docs.google.com/document/d/1ZUYB4DjFjCOwiIQynWTX8OTwUiCvTwuRZnK1pCK3_dg/edit
+
+### Judged 2026-12-23 (2 PM session, repo data)
+- D87 deploy gate (due 24 Dec, judged early): worked. Today's first site commit after noon (A44 Jeddah, 12:04 Dhaka) published on its own; deploy watch 08:07Z ok (live sitemap matches 12:04 commit). The scheduled 07:47Z watch run did not start (new GitHub schedule); started by hand, checked again tomorrow.
+- Clicks recheck on complete days (10-day plan): 21 Dec final 1 click of 4,323 impressions; 22 Dec partial 1 of 2,693. No recovery yet. D81 and D89 freezes stand; no title churn.
+- Reels 23 Dec at 15:00 Dhaka: slots 1, 2, 3, 4, 8, 9 delivered; ops/status/A47.md now exists (written 14:06 Dhaka).
+
+## 2026-12-23 (2 PM session)
+| # | Decision | Why | Measure | Judge on |
+|---|---|---|---|---|
+| 92 | The CEO added the status step to the A47 and A51 scheduled prompts from this session (the owner action in D91 is no longer needed) | Scheduled runs cannot change tasks; this owner-present session can | ops/status/A47.md and A51.md updated every run | 27 Dec |
