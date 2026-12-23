@@ -449,7 +449,7 @@ Notes:
 - Images (A14): 120 photos with an 800 px copy, none over 100 KB (largest how-to-buy-gold-in-the-usa 99 KB, at the limit). 3 of the 1200 px originals over 100 KB (usa 152 KB, 14k-gold-stamp-meaning 118 KB, brazil 104 KB), loaded only by 2x desktops. Largest /og/ preview 50 KB.
 - Live: CEO confirms.
 
-## 2026-12-24T04:30Z (build of 265 pages, main at 7dd59d2; throttled phone profile, median of 3)
+## 2026-12-23T22:13Z (build of 265 pages, main at 7dd59d2; throttled phone profile, median of 3)
 
 | Page | FCP ms | LCP ms | CLS | Requests | KB gzip | LCP element |
 |---|---|---|---|---|---|---|
