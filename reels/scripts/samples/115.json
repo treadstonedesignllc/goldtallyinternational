@@ -182,7 +182,8 @@
      "s": "coin"
     }
    ],
-   "say": "So what does he get? A pardon, and lands in Ireland worth five hundred pounds a year!"
+   "say": "So what does he get? A pardon, and lands in Ireland worth five hundred pounds a year!",
+   "count_cue": "five"
   },
   {
    "type": "blood",
@@ -224,7 +225,7 @@
    },
    "first_cue": "first",
    "only_cue": "only",
-   "jewels_cue": "shape.",
+   "jewels_cue": "bent",
    "sfx": [
     {
      "at": "first",
@@ -239,7 +240,7 @@
      "s": "whoosh"
     },
     {
-     "at": "shape.",
+     "at": "bent",
      "s": "ding"
     }
    ],

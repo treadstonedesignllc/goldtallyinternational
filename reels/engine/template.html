@@ -10828,14 +10828,14 @@ function drawBlood(o, sc, lt) {
     const sq = eo(prog(lt, p0 - .05, .22)), sh = lt > p0 + .17 ? 5 * Math.sin((lt - p0) * 30) * Math.max(0, 1 - (lt - p0 - .17) / .4) : 0;
     o.seal.style.opacity = clamp(sq * 2, 0, 1); o.seal.setAttribute("transform", "translate(150 " + (110 + sh).toFixed(1) + ") scale(" + (2.4 - 1.4 * sq).toFixed(3) + ")");
     const ps = eb(prog(lt, p0 + .1, .35)); o.pstamp.style.opacity = clamp(ps * 1.6, 0, 1); o.pstamp.setAttribute("transform", "translate(-20 -60) rotate(-10) scale(" + (1.6 - .6 * ps).toFixed(3) + ")");
-    const mi = eo(prog(lt, i0 - .25, .45)), mg = eo(prog(lt, i0, .6)), mshrink = eo(prog(lt, y0 - .25, .45));
+    const mi = eo(prog(lt, i0 - .25, .45)), mg = eo(prog(lt, i0, .6)), mshrink = eo(prog(lt, T("count_cue", "year!", y0) - .25, .45));
     o.map.style.opacity = mi; o.mapGold.setAttribute("opacity", mg.toFixed(2));
     o.map.setAttribute("transform", "translate(" + (468 + 600 * (1 - mi)).toFixed(1) + " " + (375 - 40 * mshrink).toFixed(1) + ") scale(" + (1.05 - .25 * mshrink).toFixed(3) + ")");
     o.glow.setAttribute("opacity", (.3 + .4 * mg + .1 * Math.sin(lt * 5)).toFixed(2));
     popIn(o.tIre, eb(prog(lt, i0, .4)), 468, 70);
-    const cq = eb(prog(lt, y0 - .25, .4)); o.count.style.opacity = clamp(cq * 1.6, 0, 1);
+    const n0 = T("count_cue", "year!", y0) - (sc.count_cue ? 0 : .25), cq = eb(prog(lt, n0, .4)); o.count.style.opacity = clamp(cq * 1.6, 0, 1);
     o.count.setAttribute("transform", "translate(468 600) scale(" + (.4 + .6 * cq).toFixed(3) + ")");
-    const v = Math.round(500 * eo(prog(lt, y0 - .3, .6))); o.countT.textContent = "\u00A3" + v + " a year";
+    const v = Math.round(500 * eo(prog(lt, n0 - .05, .8))); o.countT.textContent = "\u00A3" + v + " a year";
     o.coins.forEach((c, k) => { const q = prog(lt, y0 - .1 + k * .05, .9); c.setAttribute("opacity", q > 0 && q < 1 ? Math.sin(q * Math.PI).toFixed(2) : 0); c.setAttribute("transform", "translate(" + c._x + " " + (480 - 380 * eo(q)).toFixed(1) + ") scale(" + (.6 + .4 * Math.sin(q * Math.PI)).toFixed(2) + ")"); });
     tySpark(o, lt, lt < i0 ? p0 : lt < y0 ? i0 : y0);
     return;
