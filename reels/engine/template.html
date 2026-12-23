@@ -11025,7 +11025,8 @@ function buildSpringcore(el, sc) {
     o.l2 = svgEl("g", { opacity: 0 }, s); o.l2.innerHTML = '<text x="468" y="330" text-anchor="middle" font-family="Inter" font-weight="900" font-size="60" fill="#F7F1E3">where gold <tspan fill="#FF6B5E">can\'t</tspan> do the job</text>';
     o.uline = svgEl("path", { d: "M418 352 L548 352", stroke: "#FF6B5E", "stroke-width": 10, "stroke-linecap": "round", opacity: 0 }, s);
     o.spring = svgEl("g", { opacity: 0 }, cl); o.spring.innerHTML = scSpring(170, "#D9E1EA", "#2A3340");
-    o.tSpring = lakePill(s, 620, 535, 200, "#F0C75A", "#1B120C", sc.spring_label || "Like a spring", 42);
+    o.tOk = lakePill(s, 620, 440, 200, "#4FD08B", "#10301E", sc.ok_label || "Permission first", 36);
+    o.tSpring = lakePill(s, 620, 570, 200, "#F0C75A", "#1B120C", sc.spring_label || "Like a spring", 42);
     return o;
   }
   if (o.mode === "clasp") {
@@ -11060,6 +11061,7 @@ function buildSpringcore(el, sc) {
     o.line.innerHTML = '<path d="M578 380 L812 380" stroke="#FF6B5E" stroke-width="8" stroke-dasharray="18 12"/><g transform="translate(860 380)"><rect x="-58" y="-50" width="116" height="100" rx="18" fill="#FF6B5E"/><text y="-6" text-anchor="middle" font-family="Inter" font-weight="900" font-size="38" fill="#FFFFFF">50%</text><text y="32" text-anchor="middle" font-family="Inter" font-weight="900" font-size="30" fill="#FFFFFF">MAX</text></g>';
     o.flash = svgEl("rect", { x: 590, y: 360, width: 210, height: 40, rx: 20, fill: "#FFFFFF", opacity: 0 }, s);
     o.tMost = lakePill(s, 300, 640, 200, "#FF6B5E", "#FFFFFF", sc.most_label || "never more than half", 36);
+    o.tNeed = lakePill(s, 300, 640, 200, "#FFFFFF", "#1B120C", sc.need_label || "no heavier than needed", 36);
     return o;
   }
   // stamp: the inside of the bangle, three hallmark punches and + SPRING
@@ -11092,7 +11094,8 @@ function drawSpringcore(o, sc, lt) {
     const dq = prog(lt, p0 - .35, .35), land = p0, sq = lt < land ? 0 : Math.exp(-(lt - land) * 3.2) * Math.sin((lt - land) * 18);
     o.spring.setAttribute("opacity", dq > 0 ? 1 : 0);
     o.spring.setAttribute("transform", "translate(" + (lt < land ? (-120 + 420 * eo(clamp(dq, 0, 1))) : 300).toFixed(1) + " 520) rotate(" + (lt < land ? -90 * (1 - eo(clamp(dq, 0, 1))) : 0).toFixed(1) + ") scale(1.4 " + (1.4 * (1 - .35 * sq)).toFixed(3) + ")");
-    popIn(o.tSpring, eb(prog(lt, p0, .4)), 620, 535);
+    const k0 = cueT(sc, sc.ok_cue || "permission", null); if (k0 != null) popIn(o.tOk, eb(prog(lt, k0 - .1, .4)), 620, 440);
+    popIn(o.tSpring, eb(prog(lt, p0, .4)), 620, 570);
     scSpark(o, lt, p0);
     return;
   }
@@ -11124,7 +11127,9 @@ function drawSpringcore(o, sc, lt) {
     const hv = Math.max(0, 1 - Math.abs(lt - h0 - .1) / .35);
     o.flash.setAttribute("opacity", (hv * .9).toFixed(2));
     o.line.setAttribute("transform", "translate(0 " + (5 * hv * Math.sin(lt * 70)).toFixed(1) + ")");
-    popIn(o.tMost, eb(prog(lt, h0 + .25, .4)), 300, 640);
+    const n0 = cueT(sc, sc.need_cue || "heavier", null), nq = n0 == null ? 0 : eb(prog(lt, n0 - .1, .4));
+    popIn(o.tMost, eb(prog(lt, h0 + .25, .4)) * (1 - clamp(nq * 1.6, 0, 1)), 300, 640);
+    if (n0 != null) popIn(o.tNeed, nq, 300, 640);
     scSpark(o, lt, h0);
     return;
   }

@@ -373,11 +373,16 @@
      "s": "impact"
     },
     {
+     "at": "permission.",
+     "s": "coin"
+    },
+    {
      "at": "spring.",
      "s": "pop"
     }
    ],
-   "say": "Assay Offices allow base metal only where gold can't do the job. Like a spring."
+   "say": "Assay Offices allow base metal only where gold can't do the job, and only with their permission. Like a spring.",
+   "ok_cue": "permission."
   },
   {
    "type": "springcore",
@@ -429,11 +434,12 @@
      "s": "impact"
     },
     {
-     "at": "piece!",
-     "s": "ding"
+     "at": "heavier",
+     "s": "pop"
     }
    ],
-   "say": "But a steel spring hidden inside a bangle can weigh up to half the whole piece!"
+   "say": "But a steel spring hidden inside a bangle can weigh up to half the whole piece! And no heavier than the job needs.",
+   "need_cue": "heavier"
   },
   {
    "type": "springcore",
@@ -476,7 +482,7 @@
    "say": "I'm Tally. Stay curious, and stay golden."
   }
  ],
- "words": 88,
+ "words": 100,
  "reveal_at_word": 64,
- "planned_seconds": "about 38 (at 2.3 words a second, playbook 23 Dec)"
+ "planned_seconds": "about 33 (first render of 88 words ran 28.5 s, 3.1 words a second; two sourced clauses added)"
 }
