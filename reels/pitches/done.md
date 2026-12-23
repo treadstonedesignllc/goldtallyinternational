@@ -108,3 +108,4 @@
 - The $6 billion gold mine that never existed (111.json, delivered 2026-12-23 slot 9)
 - That black mark under your gold isn't dirt (112.json, delivered 2026-12-23 slot 4)
 - This red liquid is real gold, sealed since 1856 (113.json, delivered 2026-12-23 slot 5)
+- IN PROGRESS 2026-12-23 slot 6: Thomas Blood and the Crown Jewels (part 1)
