@@ -114,4 +114,7 @@ guide("gold-rate-in-chennai-today", "Gold Rate in Chennai Today: 22K, 24K per So
       tools=[("/gold-price/inr/", "Gold price in India"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator"), ("/tools/gold-unit-converter/", "Gold Unit Converter")],
       keyfigs=[("22K, 7 Dec 2026", "₹95,960 per sovereign"), ("1 sovereign", "8 g"), ("GST on gold", "3%")],
       date="2026-12-08", updated="2026-12-22",
+      sources=[("The Jewellers and Diamond Traders' Association, Madras: gold and silver rates (published at 9:30 am and 3:30 pm IST)", "https://thejewellersassociation.org/gold-silver-priceapi.php"),
+               ("The Royal Mint: The Sovereign 2022 gold proof coin (22 carat, 7.98 g)", "https://royalmint.com/sovereign/sovereign-2022-gold-coin"),
+               ("LiveChennai: Chennai gold rate news (daily association rates)", "https://www.livechennai.com/Gold_Rate_news_chennai.asp")],
       corrections=[("2026-12-19", "The opening answer and the sovereign FAQ gave the 7 December rate on a page about today's rate. They now give the latest dated Chennai rate we have checked (18 December, DT Next); the 1 to 7 December table and the bill examples stay as a dated record.")])
