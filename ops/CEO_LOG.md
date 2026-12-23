@@ -443,4 +443,4 @@ Checked: live site loads with today's prices (16:17Z). ElevenLabs: 35,927 of 121
 |---|---|---|---|---|
 | 90 | Two-part stories end after today's Crown Jewels pair; from 24 Dec slot 6 builds a second practical reel and slot 7 a normal reel (reels/DAILY.md); A13 stops [two-part] pitches, A36 drafts practical first | Two-part halves median 39 Instagram views vs 220 for practical reels; no follow lift in 4 days; the story reel (slot 9) now carries the narrative bet | Instagram median for slots 6 and 7, 24 to 30 Dec, vs 20 to 22 Dec (39) | 31 Dec |
 | 91 | Status rule for A51 added to reels/STORY.md; A40 stops tasking A47 and A51 about status and reports their slots from done.md; the owner is asked to add one status sentence to both scheduled prompts | Two runs show repo rules alone do not reach these two prompts; P1 tasks waste A09 and A40 time | ops/status/A47.md and A51.md exist | 27 Dec |
-- 2026-12-23 morning brief: see Drive folder Gold Tally CEO Briefs.
+- 2026-12-23 morning brief: https://docs.google.com/document/d/1ZUYB4DjFjCOwiIQynWTX8OTwUiCvTwuRZnK1pCK3_dg/edit
