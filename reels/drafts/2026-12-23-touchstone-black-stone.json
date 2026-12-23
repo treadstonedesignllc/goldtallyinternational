@@ -114,20 +114,20 @@
    ],
    "sfx": [
     {
-     "at": "needles,",
+     "at": "needles",
      "s": "pop"
     },
     {
-     "at": "10K",
+     "at": "10",
      "s": "pop"
     },
     {
-     "at": "14K.",
+     "at": "14",
      "s": "ding"
     }
    ],
    "visual_note": "New visual: test needles fan out, each tip gold and stamped with its karat on 'needles'; a '10K' streak draws beside the ring's streak on '10K', then a '14K' streak on '14K'. Three labelled streaks side by side: 10K, RING, 14K.",
-   "say": "Beside it go streaks from test needles, tipped with gold of known karats, like 10K and 14K."
+   "say": "Next, test needles tipped with 10 karat or 14 karat gold draw their own streaks right beside it."
   },
   {
    "type": "story",
@@ -144,24 +144,24 @@
    ],
    "sfx": [
     {
-     "at": "acid.",
+     "at": "acid",
      "s": "pop"
     },
     {
-     "at": "dissolves,",
+     "at": "dissolves",
      "s": "whoosh"
     },
     {
-     "at": "stays.",
+     "at": "still",
      "s": "impact"
     },
     {
-     "at": "10K!",
+     "at": "purer",
      "s": "ding"
     }
    ],
-   "visual_note": "New visual: a dropper lets one drop fall across the three streaks on 'acid'; the 10K streak fizzes and fades on 'dissolves'; the RING streak stays bright on 'stays'; a green tag 'finer than 10K' on '10K'. No hands near the acid without gloves.",
-   "say": "Then, a drop of acid. The 10K streak dissolves, but the ring's streak stays. So the ring is finer than 10K!"
+   "visual_note": "New visual: a dropper lets one drop fall across the three streaks on 'acid'; the 10K streak fizzes and fades on 'dissolves'; the RING streak stays bright on 'stays'; a green tag 'finer than 10K' on 'purer'. No hands near the acid without gloves.",
+   "say": "Now, one drop of acid. The 10 karat streak dissolves, but the ring's streak is still there. So the ring is purer than 10 karat!"
   },
   {
    "type": "statement",
@@ -193,7 +193,7 @@
     }
    ],
    "visual_note": "Twist (about 25 s): a cutaway of the ring shows a thin gold skin over grey metal on 'plated'; the streak on the stone is drawn only from the gold skin on 'surface'.",
-   "say": "But here's the twist: a gold plated ring can pass the stone, because a streak only shows the surface."
+   "say": "But here's the twist: a gold plated ring can pass this test, because the streak only shows the surface."
   },
   {
    "type": "story",
@@ -216,16 +216,16 @@
      "s": "pop"
     },
     {
-     "at": "see",
+     "at": "hidden",
      "s": "whoosh"
     },
     {
-     "at": "underneath.",
+     "at": "underneath",
      "s": "ding"
     }
    ],
-   "visual_note": "New visual: a tiny file nicks the inside of the band on 'nick'; a 'hidden spot' arrow on 'see'; the real metal colour peeks through on 'underneath', and a fresh streak is drawn from that spot.",
-   "say": "So testers first file a tiny nick where nobody will see it, to reach the metal underneath."
+   "visual_note": "New visual: a tiny file nicks the inside of the band on 'nick'; a 'hidden spot' arrow on 'hidden'; the real metal colour peeks through on 'underneath', and a fresh streak is drawn from that spot.",
+   "say": "So testers first file a tiny nick in a hidden spot, to reach the metal underneath."
   },
   {
    "type": "rows",
@@ -251,19 +251,19 @@
    },
    "sfx": [
     {
-     "at": "below",
+     "at": "nick",
      "s": "pop"
     },
     {
-     "at": "acid.",
+     "at": "acid",
      "s": "pop"
     },
     {
-     "at": "jeweller.",
+     "at": "jeweller",
      "s": "ding"
     }
    ],
-   "say": "Streak from below the surface, then the acid. And acids are dangerous, so leave it to a jeweller."
+   "say": "Remember: nick, streak, then acid. And acid is dangerous, so leave it to a jeweller."
   },
   {
    "type": "end",

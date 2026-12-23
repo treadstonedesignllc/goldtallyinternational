@@ -35,12 +35,12 @@
      "s": "whoosh"
     },
     {
-     "at": "10K!",
+     "at": "10",
      "s": "impact"
     }
    ],
    "visual_note": "Hook prop needed (new): a gold pendant on a lab tray with an '18K SOLID' tag on 'solid'; on '10K' the pendant slices open like a cake, a thin bright 18K skin over a paler 10K core, red '10K' tag on the core. Pendant shows from frame 1. Tally right, pointing.",
-   "say": "This pendant was sent to a lab as solid 18K gold. Inside, it was 10K!"
+   "say": "This pendant went to a lab as solid 18 karat gold. Inside, it was 10 karat!"
   },
   {
    "type": "story",
@@ -59,16 +59,16 @@
    },
    "sfx": [
     {
-     "at": "10K",
+     "at": "10",
      "s": "pop"
     },
     {
-     "at": "18K?",
+     "at": "18",
      "s": "ding"
     }
    ],
    "visual_note": "A '10K' badge tries on an '18K' mask on '18K'; Tally scratches head.",
-   "say": "So how can 10K gold pass as 18K?"
+   "say": "So how can 10 karat gold pass as 18 karat?"
   },
   {
    "type": "story",
@@ -123,12 +123,12 @@
      "s": "whoosh"
     },
     {
-     "at": "layer.",
+     "at": "layer",
      "s": "ding"
     }
    ],
    "visual_note": "New visual: cutaway of a ring; the X-ray beam lights only a thin top band on 'outer layer', the core below stays dark.",
-   "say": "But XRF is a surface measurement. It reads the outer layer of the metal."
+   "say": "But XRF only reads the surface: the outer layer of the metal."
   },
   {
    "type": "story",
@@ -149,16 +149,16 @@
      "s": "pop"
     },
     {
-     "at": "18K,",
+     "at": "18",
      "s": "impact"
     },
     {
-     "at": "noticing",
+     "at": "see",
      "s": "whoosh"
     }
    ],
-   "visual_note": "New visual: a 10K bar gets a precise gold coat sprayed on 'plating'; the tester reading flips 14K then 18K on '18K'; a 'plating?' tag stays grey and unticked on 'noticing'.",
-   "say": "GIA's lab says the right amount of gold plating on 10K gold can make XRF read 14K or 18K, without noticing the plating at all."
+   "visual_note": "New visual: a 10K bar gets a precise gold coat sprayed on 'plating'; the tester reading flips to 18K on '18'; a 'plating?' tag stays grey and unticked on 'see'.",
+   "say": "A top gem lab warns: the right plating can make 10 karat gold read 18 karat. XRF may not even see the plating!"
   },
   {
    "type": "statement",
@@ -176,20 +176,20 @@
    },
    "sfx": [
     {
-     "at": "twist:",
+     "at": "twist",
      "s": "riser"
     },
     {
-     "at": "gold!",
+     "at": "plated",
      "s": "impact"
     },
     {
-     "at": "core.",
+     "at": "core",
      "s": "whoosh"
     }
    ],
    "visual_note": "Twist (about 25 s): the hook pendant returns in cutaway, 18K skin glowing over the pale 10K core on 'core'.",
-   "say": "Here's the twist: this pendant was gold plated with gold! A thin 18K layer over a 10K core."
+   "say": "Here's the twist: the pendant was real gold, plated with finer gold! A thin 18 karat layer over a 10 karat core."
   },
   {
    "type": "story",
@@ -216,12 +216,12 @@
      "s": "pop"
     },
     {
-     "at": "10K.",
+     "at": "10",
      "s": "ding"
     }
    ],
    "visual_note": "New visual: a microscope eyepiece circle zooms to the pendant's edge on 'microscope'; worn spots with arrows where the yellow skin has rubbed away on 'rubbed off'; the paler metal underneath gets a '10K' tag on '10K'.",
-   "say": "Under the microscope, the lab found spots where the plating had rubbed off. Underneath, the gold tested 10K."
+   "say": "Under the microscope, the lab found spots where the plating had rubbed off. Underneath, the gold tested 10 karat."
   },
   {
    "type": "rows",
