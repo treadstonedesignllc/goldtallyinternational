@@ -96,7 +96,7 @@ Added 2026-12-23 by A13: pitches 144 to 153, every source opened today (web fetc
 - Visuals: a watch flips over and a magnifier finds a tiny dog's head on "dog's head"; a stamp marked "compulsory" thumps onto a watch case while a ring beside it gets "optional" on "everything else"; a parade of tiny squirrel, bear, grouse and chamois stamps marching past on "not the first".
 - Note: no date for the dog-head design was found (1995 is unverified): do not date it. Which old animal meant which fineness is unclear in the PDF: show them as a parade only. No brand names on the watch. Distinct from #122 (Vienna Convention scales mark).
 
-### 150. The first Olympic champions won silver, not gold (added 2026-12-23)
+### 150. The first Olympic champions won silver, not gold (added 2026-12-23) USED 2026-12-23 slot 1 (107.json)
 - Format: famous object (the Olympic medal), history, channel YT. Famous name in line 1 (A42's bar: Olympic medal).
 - Hook: The first modern Olympic champions didn't win gold. They won silver.
 - Story: a person (a winner at Athens 1896), a want (the top prize), an obstacle (there was no gold medal yet), an ending (silver, an olive branch and a diploma).
