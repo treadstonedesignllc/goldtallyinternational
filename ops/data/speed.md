@@ -448,3 +448,36 @@ Notes:
 - /ar/gold-price/sar/ CLS 0 on all 3 passes this run (21 Dec watch item closed).
 - Images (A14): 120 photos with an 800 px copy, none over 100 KB (largest how-to-buy-gold-in-the-usa 99 KB, at the limit). 3 of the 1200 px originals over 100 KB (usa 152 KB, 14k-gold-stamp-meaning 118 KB, brazil 104 KB), loaded only by 2x desktops. Largest /og/ preview 50 KB.
 - Live: CEO confirms.
+
+## 2026-12-24T04:30Z (build of 265 pages, main at 7dd59d2; throttled phone profile, median of 3)
+
+| Page | FCP ms | LCP ms | CLS | Requests | KB gzip | LCP element |
+|---|---|---|---|---|---|---|
+| / | 676 | 904 | 0.011 | 8 | 87 | p.h2-today-n |
+| /my-gold/ | 568 | 568 | 0 | 9 | 98 | p.lede |
+| /gold-market-signal/ | 648 | 648 | 0.018 | 8 | 84 | p.sx-lede |
+| /gold-price/ | 492 | 492 | 0 | 7 | 72 | p.lede |
+| /gold-price/usd/ | 480 | 520 | 0 | 7 | 76 | p.lede |
+| /gold-price/inr/ | 516 | 516 | 0 | 7 | 72 | p.lede |
+| /gold-price/bdt/ | 476 | 508 | 0 | 7 | 71 | p.lede |
+| /bn/gold-price/bdt/ | 568 | 568 | 0 | 7 | 72 | p.lede |
+| /gold-price/try/ (clicked 23 Dec) | 512 | 528 | 0 | 7 | 76 | p.lede |
+| /gold-price/10k/ (A33 FTC section) | 496 | 496 | 0 | 7 | 70 | p.lede |
+| /silver-price/pkr/ (A29 local facts) | 460 | 536 | 0.001 | 7 | 67 | p.lede |
+| /guides/ | 552 | 552 | 0 | 7 | 77 | p.lede |
+| /guides/gold-facts-and-figures/ | 500 | 1072 | 0 | 8 | 105 | img |
+| /guides/what-is-916-gold/ (A03 FAQ) | 472 | 1216 | 0.001 | 8 | 120 | img |
+| /guides/how-to-buy-gold-in-instalments/ (A02 body) | 504 | 820 | 0 | 8 | 81 | img |
+| /guides/how-to-buy-gold-in-nepal/ (new, A43) | 504 | 572 | 0 | 7 | 74 | p.lede |
+| /guides/gold-rate-in-kathmandu-today/ (new, A44) | 496 | 528 | 0 | 7 | 71 | p.lede |
+| /guides/gold-rate-in-jeddah-today/ (new, A44) | 492 | 540 | 0 | 7 | 71 | p.lede |
+| /guides/leaving-oman-with-gold/ (new, A43) | 508 | 508 | 0 | 7 | 70 | p.lede |
+| /tools/ | 476 | 476 | 0 | 7 | 65 | p.lede |
+| /tools/zakat-on-gold-calculator/ | 484 | 504 | 0 | 7 | 69 | p.lede |
+
+Notes:
+- All 21 pages within budget (LCP under 2.5 s, CLS under 0.1, under 150 KB gzip), no render-blocking files. No regression against 23 Dec (home 748 to 904 ms, within run-to-run spread seen since 9 Dec). No code change this run.
+- The 24 Dec noon deploy queue measured from the build: Nepal buying, Kathmandu, Jeddah and Oman customs guides, A02's instalments body, A03's 916 FAQ, A29's silver currency facts and A33's 10K section add no weight or layout shift beyond their templates.
+- /guides/what-is-916-gold/ is the heaviest page measured (120 KB gzip, hero photo 50 KB, LCP 1,216 ms): inside budget, watch it.
+- Images (A14): 118 photos with an 800 px copy (120 on 23 Dec; A14 rejected photos in review 16), none over 100 KB (largest how-to-buy-gold-in-the-usa 99 KB). 3 of the 1200 px originals over 100 KB (usa 152 KB, 14k-gold-stamp-meaning 116 KB, brazil 104 KB), loaded only by 2x desktops. Every /img/guides/ path referenced by a page exists. Largest /og/ preview 50 KB.
+- Live: CEO confirms.
