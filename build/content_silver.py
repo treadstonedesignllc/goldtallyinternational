@@ -8,11 +8,13 @@ Every page has its own local figures, units and one sourced local fact. Maximum 
 """
 import json, os, re
 from datetime import datetime, timezone
-from registry import page, tool_grid, CURRENCIES, OZT_G, TOLA_G, _ref_fx, REF
+from registry import page, tool_grid, CURRENCIES, OZT_G, TOLA_G, _ref_fx, REF, TOOLS
+import art
 
 SILVER_MAX_HOURS = 96  # Friday close to Monday open, plus a missed Action run
 FINENESS = [(999, "Fine silver", 0.999), (958, "Britannia", 0.958), (925, "Sterling", 0.925), (900, "Coin silver", 0.9), (800, "800 silver", 0.8)]
 _HM_ACT = "https://www.legislation.gov.uk/id/ukpga/1973/43/schedule/2/part/I"
+_FBR_STA = "https://download1.fbr.gov.pk/Docs/20267171373418951SalesTaxAct1990updatedupto30.06.2026.pdf"
 
 
 def _sref():
@@ -144,6 +146,7 @@ add("pkr", "PKR", "Pakistan", "Silver Rate Today in Pakistan: Per Tola and 10 Gr
              f"{fmt(per_g('PKR') * 10, 'PKR')} per 10 grams and {fmt(per_g('PKR'), 'PKR')} per gram of pure silver.</strong> "
              "The sarafa (bullion market) rate in Pakistani cities is set from this world price and the rupee rate and can sit above it. The board below updates live."),
     [f"<strong>Pakistan quotes silver per tola.</strong> Bullion dealers announce silver per tola (11.6638 g) and per 10 grams alongside gold. On 22 December 2026, for example, the All Pakistan Sarafa Gems and Jewellers Association rate put one tola of silver at Rs. 4,605 and 10 grams at Rs. 3,948, down Rs. 151 per tola from the day before ({A('https://mmnews.tv/gold-prices-fall-rs5900-per-tola-in-pakistan-as-silver-drops/', 'MM News, 22 Dec 2026')}). On 3 December 2026 the same rate was Rs. 5,200 per tola ({A('https://bolnews.com/business/silver-prices-hold-steady-across-pakistan', 'Bol News, 3 Dec 2026')}), which shows how far the tola rate can move in a few weeks. Compare any quote with the tola column on the board.",
+     f"<strong>Sales tax on silver jewellery.</strong> Under serial 78 of the Eighth Schedule of Pakistan's Sales Tax Act 1990, the supply of locally made jewellery of precious metal (customs heading 71.13, which covers silver as well as gold) is taxed at a reduced rate of 3%, with no input tax adjusted. Silver in unworked condition, such as bars and grain, is listed among the goods excluded from the 3% value addition tax that the Twelfth Schedule charges on imports ({A(_FBR_STA, 'FBR, Sales Tax Act 1990 updated to 30 June 2026')}). Rates change with each budget, so confirm the current rate with the Federal Board of Revenue.",
      "Jewellery silver in Pakistan is often below 999; the board's rows show the silver value per tola for 925 and lower grades."],
     [("1 tola silver, 999", TOLA_G, .999), ("5 tola silver bar, 999", TOLA_G * 5, .999), ("10 tola silver bar, 999", TOLA_G * 10, .999), ("Silver ring, 5 g, 925", 5, .925)],
     lambda: [("What is the silver rate per tola in Pakistan today?", f"The world price converted to rupees was {fmt(per_g('PKR') * TOLA_G, 'PKR')} per tola of pure silver at the last reported price ({_d()}). The sarafa rate in your city may be higher; the board shows the live world figure."),
@@ -157,6 +160,7 @@ add("php", "PHP", "the Philippines", "Silver Price Today in the Philippines: Per
              f"{fmt(per_g('PHP', .925), 'PHP')} per gram of 925 silver and {fmt(SREF['oz'] * FX['rates']['PHP'], 'PHP')} per troy ounce.</strong> "
              "These are world prices in pesos, before VAT and the shop's margin. The board below updates live with the time of each price."),
     [f"<strong>VAT is 12%.</strong> The Philippines charges value added tax at a uniform rate of 12% on sales by VAT-registered sellers ({A('https://taxsummaries.pwc.com/Philippines/Corporate/Other-taxes', 'PwC Worldwide Tax Summaries, reviewed 1 August 2026')}), so a shop's price for silver jewellery includes VAT on top of the silver and the workmanship.",
+     f"<strong>Silver must carry its fineness mark to cross the border.</strong> Section 118(d) of the Customs Modernization and Tariff Act (Republic Act No. 10863) prohibits importing or exporting goods made wholly or partly of gold, silver or other precious metals without a mark of their fineness or quality, as the Philippines records in its notification to the World Trade Organization ({A('https://qr.wto.org/en/qrs/767/10670', 'WTO, Philippines measure 767, in force since 2016')}). A stamp such as 925 or 999 on a piece is that mark; read it, then use the matching row on the board.",
      "Most silver jewellery sold in the Philippines is 925 (sterling). Weigh a piece, multiply by the 925 row and you have its silver value; a buyer pays below it."],
     [("Silver ring, 5 g, 925", 5, .925), ("Silver necklace, 20 g, 925", 20, .925), ("1 oz silver coin, 999", 31.1035, .999), ("1 kilo silver bar, 999", 1000, .999)],
     lambda: [("How much is silver per gram in the Philippines today?", f"{fmt(per_g('PHP'), 'PHP')} per gram of pure silver and {fmt(per_g('PHP', .925), 'PHP')} per gram of 925 silver at the last reported price ({_d()}), before VAT and the shop's margin."),
@@ -208,6 +212,7 @@ add("eur", "EUR", "euros", "Silver Price Today in Euros: Per Gram, Ounce and Kil
              f"{fmt(per_g('EUR'), 'EUR')} per gram and {fmt(per_g('EUR') * 1000, 'EUR', 0)} per kilo of pure silver.</strong> "
              "The board below updates live with the time of each price. These are spot figures, before VAT and the dealer's margin."),
     [f"<strong>EU VAT treats silver differently from gold.</strong> The EU special VAT scheme for investment gold (Article 344 of Council Directive 2006/112/EC) covers gold bars of at least 995 fineness and gold coins of at least 900 fineness only; it does not mention silver ({A('https://www.legislation.gov.uk/eudr/2006/112/article/344/2020-01-01/data.htm', 'Directive 2006/112/EC, Article 344')}). Silver bars and coins therefore carry VAT under each member state's own rules, so euro prices from dealers sit well above spot.",
+     f"<strong>The VAT rate differs by country.</strong> Each euro area country sets its own standard rate of VAT. The VAT Directive only says that the standard rate may not be lower than 15% (Article 97), and that a country may apply one or two reduced rates to the categories of goods and services listed in Annex III (Article 98) ({A('https://www.legislation.gov.uk/eudr/2006/112/title/VIII/chapter/2', 'Directive 2006/112/EC, Articles 96 to 98')}). So the same silver bar, at the same spot price, costs a different amount in Germany, France or Italy. The board gives the silver value before VAT; add your country's rate to compare it with a dealer's price.",
      "European silver is stamped with its fineness in thousandths: 999, 925 and 800 are common, and 800 is widely seen on older German and Italian cutlery."],
     [("1 oz silver coin, 999", 31.1035, .999), ("1 kilo silver bar, 999", 1000, .999), ("800 silver spoon, 50 g", 50, .8), ("925 silver chain, 15 g", 15, .925)],
     lambda: [("What is the silver price per gram in euros today?", f"{fmt(per_g('EUR'), 'EUR')} per gram of pure silver, {fmt(per_g('EUR', .925), 'EUR')} for 925 and {fmt(per_g('EUR', .8), 'EUR')} for 800 silver, at the last reported price ({_d()})."),
@@ -221,6 +226,7 @@ add("sgd", "SGD", "Singapore", "Silver Price Today in Singapore: Per Ounce and K
              f"{fmt(per_g('SGD'), 'SGD')} per gram and {fmt(per_g('SGD') * 1000, 'SGD', 0)} per kilo of pure silver.</strong> "
              "The board below updates live with the time of each price. These are spot figures, before any GST and the dealer's margin."),
     [f"<strong>GST on silver.</strong> Investment precious metals are exempt from GST in Singapore: refined gold, silver or platinum of a specified purity in the form of ingots, bars, wafers or coins meeting approved international standards. Singapore Customs gives silver bars with a purity of 99.9% or higher as an example; collectible and commemorative coins and metal below the required purity are not exempt ({A('https://www.customs.gov.sg/at-customs/arriving-in-singapore/gst-exemption-for-investment-precious-metals/', 'Singapore Customs, updated 20 May 2026')}). Silver jewellery carries GST.",
+     f"<strong>Silver dealers must be registered.</strong> Under the Precious Stones and Precious Metals (Prevention of Money Laundering, Terrorism Financing and Proliferation Financing) Act 2019, a business that deals in precious metals in Singapore must register with the Registrar of Regulated Dealers before it starts, and the Ministry of Law lists silver among the precious metals covered; pawnbrokers and firms regulated by the Monetary Authority of Singapore are exempt ({A('https://acd.mlaw.gov.sg/regulated-dealers/regulatory-regime/', 'Ministry of Law, regulatory regime, updated 23 October 2026')}). A registered dealer must file a cash transaction report with the Suspicious Transaction Reporting Office within 15 business days for any cash transaction above S$20,000 ({A('https://acd.mlaw.gov.sg/compliance/transaction-based-requirements/', 'Ministry of Law, transaction requirements, updated 23 May 2026')}). So a cash purchase of silver bars above S$20,000 is reported.",
      "Dealers in Singapore quote silver per troy ounce and per kilo bar; the board shows both."],
     [("1 oz silver coin, 999", 31.1035, .999), ("1 kilo silver bar, 999", 1000, .999), ("925 silver bracelet, 25 g", 25, .925)],
     lambda: [("What is the silver price per ounce in Singapore today?", f"{fmt(SREF['oz'] * FX['rates']['SGD'], 'SGD')} per troy ounce of pure silver at the last reported price ({_d()}). The board shows the live figure."),
@@ -239,6 +245,19 @@ PAGES_[[x["slug"] for x in PAGES_].index("gbp")]["ddesc"] = lambda: (
 GENERIC_FAQ = [("How is the silver price on this page worked out?",
                 "Gold Tally International takes the spot price of silver in US dollars per troy ounce from xaus.com, converts it at the latest exchange rate from ExchangeRate-API, divides by 31.1034768 for one gram and multiplies by fineness (0.925 for sterling). Live figures show their update time."),
                ("Do these prices include tax or a dealer premium?", "No. They are spot-based values of the silver alone, before any VAT, GST, duty, dealer premium or making charge.")]
+
+
+# Tools that take silver (A29, 23 Dec, task 202612220525): the currency pages list these three, not all 12 gold tools,
+# so the shared template text on each page stays small next to its own local facts. The hub keeps the full grid.
+SILVER_TOOLS = [
+    ("/tools/zakat-on-gold-calculator/", "Zakat calculator", "Silver nisab of 595 g, silver you own and 2.5% due.", "zakat"),
+    ("/tools/gold-unit-converter/", "Unit Converter", "Grams, troy ounces, tola and kilos, for any metal.", "convert"),
+    ("/gold-price/", "Live Gold Price", "Gold in the same currencies, for the gold to silver ratio.", "price"),
+]
+
+
+def _silver_tools():
+    return '<div class="tgrid">' + "".join(f'<a class="tcard" href="{h}"><span class="ic">{art.icon(ic)}</span><h3>{n}</h3><p>{d}</p><span class="go arrow">Open tool </span></a>' for h, n, d, ic in SILVER_TOOLS) + "</div>"
 
 
 def _faq_html(faqs):
@@ -265,7 +284,7 @@ def silver_page(p):
 <div><h2 style="margin-bottom:12px">Questions</h2>{_faq_html(faqs)}</div></div></section>
 <section class="band"><div class="wrap"><div class="sec-head"><div><h2>Silver price in other currencies</h2><p>Or see <a href="/silver-price/">all 36 currencies</a> on one page.</p></div></div>
 {_chips(p["slug"])}
-<div class="sec-head mt2"><div><h2>Gold tools</h2></div></div>{tool_grid(lambda x: x)}</div></section>'''
+<div class="sec-head mt2"><div><h2>Tools for silver</h2></div></div>{_silver_tools()}</div></section>'''
     desc = p["ddesc"]() if ok and "ddesc" in p else p["desc"]
     page(f"/silver-price/{p['slug']}/", p["title"], desc, body, schema=_schema(faqs),
          crumbs=[("/silver-price/", "Silver price"), (None, code)], nav="price", priority="0.8")
