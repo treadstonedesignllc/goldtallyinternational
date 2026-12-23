@@ -410,7 +410,8 @@
      "s": "impact"
     }
    ],
-   "say": "A tiny spring inside a clasp? That can be ignored."
+   "say": "A tiny spring inside a clasp? That can be ignored.",
+   "hold": 0.7
   },
   {
    "type": "springcore",
@@ -484,5 +485,5 @@
  ],
  "words": 100,
  "reveal_at_word": 64,
- "planned_seconds": "about 33 (first render of 88 words ran 28.5 s, 3.1 words a second; two sourced clauses added)"
+ "planned_seconds": "about 32.5 (render 2 ran 31.8 s at 100 words; 0.7 s hold added so the CAN BE IGNORED stamp reads)"
 }
