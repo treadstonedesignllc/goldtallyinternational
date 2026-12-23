@@ -22,7 +22,6 @@
    "type": "story",
    "act": 1,
    "setting": "goldfield",
-   "camera": "punch",
    "instant": true,
    "prop": {
     "type": "dustmine",
