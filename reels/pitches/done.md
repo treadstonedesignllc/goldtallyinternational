@@ -103,4 +103,4 @@
 - Where the gold of Troy went (part 2) (106.json, delivered 2026-12-22 slot 7)
 - The first Olympic champions won silver, not gold (107.json, delivered 2026-12-23 slot 1)
 - King Tut's gold mask lost its beard (108.json, delivered 2026-12-23 slot 2)
-- IN PROGRESS 2026-12-23 slot 8: Your hallmarked gold bangle can hide steel
+- Your hallmarked gold bangle can hide steel (109.json, delivered 2026-12-23 slot 8)
