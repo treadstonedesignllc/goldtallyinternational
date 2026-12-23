@@ -1,0 +1,29 @@
+{
+  "id": "sample-107",
+  "series": "tally",
+  "title": "The first Olympic champions won silver, not gold",
+  "caption": "The first modern Olympic champions didn't win gold. They won silver.\n\nAt Athens 1896, first place was awarded a silver medal, an olive branch and a diploma. Second place got a bronze or copper medal and a laurel branch, and third place got no medal at all: gold was considered too expensive. At Paris 1900 some athletes received trophies or cups instead of medals, and one winning swimmer received a 22 kilo bronze statue of a horse. Gold, silver and bronze for first, second and third began at St Louis 1904, and those gold medals were made entirely of gold. The last solid gold Olympic medals were awarded at Stockholm in 1912.\n\nFollow for a new gold story every day.",
+  "hashtags": [
+    "#gold",
+    "#olympics",
+    "#history",
+    "#didyouknow",
+    "#goldfacts",
+    "#sportshistory"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/gold-karats-explained/?utm_source=instagram&utm_medium=social&utm_campaign=tally-first-olympic-silver",
+  "slot_utc": null,
+  "sources": [
+    "Olympics.com, Athens 1896 medal design (opened 2026-12-23 via search then fetch): 'First place winners were awarded a silver medal, an olive branch and a diploma.'; 'Those in second place were given a bronze/copper medal, a branch of laurel and a diploma.' https://olympics.com/en/olympic-games/athens-1896/medal-design",
+    "IOC, Olympic innovations (opened 2026-12-23): Paris 1900 'some athletes receiving trophies or cups rather than medals'; 'one victorious swimmer received a 22-kilo bronze statue of a horse for his efforts'; gold, silver and bronze 'began at St Louis 1904'; 'The gold medals were made entirely of gold'. https://www.olympics.com/ioc/news/olympic-innovations",
+    "Guinness World Records, First Olympic gold medal (opened 2026-12-23): first gold medals at St. Louis 1904; 'gold had been considered too expensive, so the winner of an event had received a silver medal and the runner-up a bronze, while there was no medal at all for third place'; 'The last time gold medals were made from solid gold was at the Stockholm Games in 1912'. https://www.guinnessworldrecords.com/world-records/first-olympic-gold-medal",
+    "Olympics.com, St. Louis 1904 medal design (opened 2026-12-23): '1st Place (Gold), 2nd Place (Silver), 3rd Place (Bronze)'. https://olympics.com/en/olympic-games/st-louis-1904/medal-design"
+  ],
+  "sfx_events": 41,
+  "video": "samples-107.mp4",
+  "cover": "samples-107-cover.jpg",
+  "duration": 48.99,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
