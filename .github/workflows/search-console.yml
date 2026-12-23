@@ -2,6 +2,7 @@
 # and the SEO team. Keyless: GitHub signs in to Google Cloud with Workload Identity Federation (project
 # gold-tally-search-console, pool github, provider github, limited to this repository) and acts as the
 # read-only robot account gsc-reader, which is a Restricted user in Search Console. No key or secret exists.
+# Once a day it also reads the index status of the URLs in ops/data/gsc/inspect-urls.txt (tools/gsc_inspect.py, read only).
 name: Search Console
 
 on:
@@ -39,6 +40,7 @@ jobs:
           for i in 1 2 3; do
             git fetch -q origin main && git reset -q --hard origin/main
             python3 tools/gsc_pull.py
+            python3 tools/gsc_inspect.py || echo "URL Inspection step failed (non-fatal)"
             if [ -z "$(git status --porcelain ops/data/gsc)" ]; then echo "No change"; exit 0; fi
             git add ops/data/gsc
             git commit -qm "A40 Search Console data: $(date -u +%Y-%m-%dT%H:%MZ)"

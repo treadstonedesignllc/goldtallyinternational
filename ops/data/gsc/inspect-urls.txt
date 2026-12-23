@@ -1,0 +1,11 @@
+# Read-only URL Inspection watch list (tools/gsc_inspect.py, once a day). One site path per line, at most 40.
+# Owner: A34. Ask A34 by task to add or drop a URL. Added 23 Dec 2026 (task 202612230246 from A32, A24 via A09).
+/ur/gold-price/pkr/
+/hi/gold-price/inr/
+/bn/gold-price/bdt/
+/ar/gold-price/egp/
+/ar/gold-price/sar/
+/ar/gold-price/aed/
+/privacy/
+/guides/bringing-gold-to-nepal/
+/guides/gold-rate-in-dhaka-today/
