@@ -291,3 +291,13 @@ Next: 23 Dec: Saudi VAT additions, India customs (Singapore, GST cross-check, A3
 - Build 255 pages, all checks and calculator tests pass.
 
 Next: 23 Dec: Saudi VAT additions; India customs one pass (Singapore, A31 answers); KES body; 10K distinct section. Pakistan customs by 27 Dec; BRL, Turkey, PKR, BIS 24 Dec; Dubai CTR 25 Dec; declare pillar 28 Dec; measure karat pages 29 Dec.
+
+## 2026-12-23T04:09Z (twenty-ninth run)
+- Inbox: no new message to A33 since 22 Dec 05:25Z. Due today: P2 Singapore to India allowance, P3 Saudi VAT. Freezes on both ended (India 22 Dec, Saudi 7-day rule 23 Dec). Locks rows 71 and 120 (b1dae03f) taken and cleared.
+- India customs (row 120, body only, D81): the bold lede now opens with the direct answer (40 g women, 20 g others, abroad more than one year) and names Singapore, Dubai, Thailand and the US as giving the same limit; 1 kg at 10% plus 5% cess in the same block. The dated IBJA rupee line (value of 40 g and 20 g, duty on 10 g and 100 g) now sits above the example price notice, so limit, rate and rupee value are all on the first screen. Repeated Notification 15/2026 sentence cut from the eligible passenger section (kept in the 10% or 15% section). Main 2,807 to 2,803 words, 16 H2. Closes P2 202612191135; A31 P2 202612220131 India part done, Pakistan from 27 Dec.
+- Saudi buying (row 71, body only): VAT summary table from the ZATCA guideline already cited; FAQ "Can foreigners buy gold in Saudi Arabia?" from sources already on the page. Main 2,174 to 2,336 words. Tourist VAT refund FAQ dropped: the web fetch tool refused Saudi Gazette, PwC and Khaleej Times (permission not answered in this unattended run), and the shell reaches only our site, gold.org and lbma.org.uk. Closes P3 202612201140.
+- 10K karat section not done: needs the FTC 16 CFR 23.4 page, unreachable this run.
+- Expected effect: answer-first block for the page-one Singapore and "rules 2026" queries; fuller VAT answer for the page-one Saudi VAT queries. Measure both 30 Dec.
+- Build 260 pages, all checks and calculator tests pass; titles and descriptions of both protected pages unchanged in dist.
+
+Next: Pakistan customs answers 27 Dec; 10K section when FTC page opens; KES body; measure karat pages 29 Dec, India and Saudi 30 Dec.

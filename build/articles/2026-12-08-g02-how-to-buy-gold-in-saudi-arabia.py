@@ -59,6 +59,12 @@ guide("how-to-buy-gold-in-saudi-arabia", "Buying Gold in Saudi Arabia: 15% VAT, 
 <li><strong>Later supplies.</strong> A later sale in the supply chain is zero rated only if the metal meets the investment metal definition, or if it is exported. Otherwise VAT is charged at the standard rate of 15%.</li>
 <li><strong>Jewellery.</strong> Jewellery and other precious articles are generally not investment metal, even when gold is the main component, and their sale in the Kingdom carries VAT at 15%.</li>
 </ul>
+{tbl(["What you buy", "VAT in Saudi Arabia"], [
+    ["Gold jewellery, 21K, 22K or 18K, including the making charge", "15% on the full price"],
+    ["Bars, ingots, wafers or coins of 99% purity or more, tradable on the international bullion market, bought for investment", "0% (zero rated)"],
+    ["Gold exported from the Kingdom by the seller", "0% (zero rated)"],
+    ["A later sale of gold that does not meet the investment metal definition", "15%"],
+], "Which gold purchases carry VAT in Saudi Arabia, from ZATCA's investment metals guideline")}
 <p>ZATCA notes that the Arabic version of the guideline prevails over the English one. Check the current guideline on the ZATCA website, or ask a tax adviser, before relying on the zero rate for a particular bar or coin.</p>
 
 <h2>Marks, purity and who regulates gold shops</h2>
@@ -92,6 +98,7 @@ guide("how-to-buy-gold-in-saudi-arabia", "Buying Gold in Saudi Arabia: 15% VAT, 
             ("What karat is gold jewellery in Saudi Arabia?", "Most jewellery sold in Saudi Arabia is 21K, which is 87.5% pure gold. 22K and 18K jewellery is also sold, and investment bars and coins are usually 24K."),
             ("Do gold items in Saudi Arabia need a hallmark?", "Yes. The Law of Precious Metals and Gemstones says gold products may not be sold or displayed without the Kingdom's official mark or an accepted registered mark showing their purity standard."),
             ("What is the gold rate per gram in Saudi Arabia?", _sa_faq_price()),
+            ("Can foreigners buy gold in Saudi Arabia?", "Yes. The rules on this page apply to every buyer: 15% VAT on jewellery, the official purity mark and the electronic tax invoice. For cash purchases or sales of SAR 50,000 or more, gold traders must check identity with a national ID, a residency permit or a passport, as Saudi Gazette reported in October 2026. Gold, jewellery and cash worth SAR 40,000 or more together must be declared to customs when you leave."),
             ("Do I need ID to sell gold in Saudi Arabia?", "Yes. Since amendments that took effect on 11 October 2025, a shop buying gold from an individual must issue a special invoice that records the seller's name, ID number and nationality.")],
       tools=[("/gold-price/sar/", "Gold price in Saudi riyals"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator"), ("/tools/karat-purity-converter/", "Karat and Purity Converter")],
       keyfigs=[("VAT on jewellery", "15%"), ("Investment metal purity", "99% or more"), ("Common jewellery karat", "21K, 87.5% gold")],
@@ -99,4 +106,4 @@ guide("how-to-buy-gold-in-saudi-arabia", "Buying Gold in Saudi Arabia: 15% VAT, 
                ("Ministry of Commerce, amendments to the Precious Metals and Gemstones Law effective 11 October 2025", "https://mc.gov.sa/en/mediacenter/News/Pages/16-10-25-02.aspx"),
                ("Gulf News, counterfeit gold penalties of up to 2 years and SR400,000, 4 July 2023", "https://gulfnews.com/world/gulf/saudi/saudi-arabia-cracks-down-on-counterfeit-gold-up-to-2-year-jail-and-sr400000-fine-1.96781246"),
                ("Saudi Gazette, identity checks for gold deals of SR50,000 or more, 6 October 2026", "https://saudigazette.com.sa/article/665175/saudi-arabia/commerce-ministry-to-gold-traders-verify-buyer-identity-for-transactions-exceeding-sr50000")],
-      howto=_sa_steps, date="2026-12-08", updated="2026-12-13", cat="howto")
+      howto=_sa_steps, date="2026-12-08", updated="2026-12-23", cat="howto")
