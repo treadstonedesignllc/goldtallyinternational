@@ -333,7 +333,7 @@ Each line repeats the first statement of the live silver page: the value of pure
 
 ## Daily gold market reports
 - [Daily gold market reports: what moved gold each day](https://www.goldtallyinternational.com/gold-market-report/): A dated archive of the daily gold market report: interest rates, the dollar, central banks, economic data and the news that moved gold, with sources.
-- [Gold Price on 23 December 2026: Daily Market Report](https://www.goldtallyinternational.com/gold-market-report/2026-12-23/): Gold slips below $3,580 after US core PCE inflation rises to 3.4%, its highest since November 2023.
+- [Gold Price on 23 December 2026: Daily Market Report](https://www.goldtallyinternational.com/gold-market-report/2026-12-23/): Gold slips below $3,580 after US core PCE inflation rises to 3.4%, its highest since 2023. Rates, the dollar, central banks and the news that moved gold.
 - [Gold Price on 22 December 2026: Daily Market Report](https://www.goldtallyinternational.com/gold-market-report/2026-12-22/): Gold closed at $3,599.39 an ounce on 22 Dec 2026, down 0.5%: 24K $115.72 a gram, 22K $106.08. Karat table and the news that moved gold.
 - [Gold Price on 21 December 2026: Daily Market Report](https://www.goldtallyinternational.com/gold-market-report/2026-12-21/): Gold closed at $3,619.04 an ounce on 21 Dec 2026, down 1.1%: 24K $116.35 a gram, 22K $106.66. Karat table and the news that moved gold.
 - [Gold Price on 20 December 2026: Daily Market Report](https://www.goldtallyinternational.com/gold-market-report/2026-12-20/): Gold holds near $3,657 before the PCE week as Brent stays above $90 on Hormuz tanker attacks. Rates, the dollar, central banks and the news that moved gold.
