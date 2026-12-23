@@ -804,6 +804,19 @@ function tutMaskMarkup(n) {
     '<path d="M0 -190 L-7 -158 L7 -158" stroke="' + INK + '" stroke-width="4" fill="none"/><path d="M-16 -142 Q0 -134 16 -142" stroke="#B0582A" stroke-width="5" fill="none" stroke-linecap="round"/>' +
     '<path d="M0 -296 L-8 -262 L0 -250 L8 -262Z" fill="' + LAP + '" stroke="' + INK + '" stroke-width="3"/><path d="M-60 -270 Q-40 -290 -10 -292" stroke="#FFF6D2" stroke-width="7" fill="none" opacity=".7" stroke-linecap="round"/>';
 }
+/* ---------- tutbeard (108.json): Tutankhamun's mask without its beard, and the beard on its own, in tutMaskMarkup coordinates (base centre 0,0). The beard hangs from 0,-132 (its pivot) to about y -46 ---------- */
+function tbMaskNoBeard(n) {
+  return tutMaskMarkup(n).replace(/<rect x="-12" y="-128"[^>]*\/>/, '').replace(/<path d="M-12 -112 L12 -112[^>]*\/>/, '');
+}
+function tbBeard(opts) {
+  opts = opts || {};
+  const LAP = '#24408E', INK = '#7A5210';
+  let st = '';
+  for (let k = 0; k < 6; k++) { const y = -120 + k * 12; st += '<path d="M-14 ' + y + ' Q0 ' + (y + 5) + ' 14 ' + y + '" stroke="#F0C75A" stroke-width="4.5" fill="none"/>'; }
+  return '<path d="M-15 -132 L15 -132 L14 -62 Q14 -46 0 -44 Q-14 -46 -14 -62Z" fill="' + LAP + '" stroke="' + INK + '" stroke-width="4" stroke-linejoin="round"/>' + st +
+    '<path d="M-12 -58 Q0 -40 14 -52 Q20 -40 6 -34 Q-8 -34 -12 -58Z" fill="#F0C75A" stroke="' + INK + '" stroke-width="3.5"/>' +
+    '<path d="M-9 -128 L-9 -70" stroke="#FFFFFF" stroke-width="3" opacity=".35" stroke-linecap="round"/>' + (opts.tube ? '<rect x="-5" y="-150" width="10" height="92" rx="5" fill="#FFD54A" stroke="#FFF6C0" stroke-width="3"/>' : '');
+}
 function tutCoffinMarkup(n, opts) {
   opts = opts || {};
   const G = opts.fill || 'url(#tug' + n + ')', INK = opts.ink || '#7A5210', LAP = '#24408E', F = opts.face || 'url(#tuf' + n + ')';
@@ -1392,6 +1405,19 @@ function prop(type, label) {
       `<ellipse class="tcglow" cx="200" cy="230" rx="195" ry="190" fill="url(#ptcg)" opacity=".5"/>` +
       `<g class="tc2" opacity="0"><g transform="scale(.5)">${webbCupMarkup("ptc2", "gold")}</g></g><g class="tc1"><g transform="scale(.5)">${webbCupMarkup("ptc1", "gold")}</g></g>` +
       `<g class="tctag" opacity="0"><rect x="268" y="18" width="120" height="78" rx="20" fill="#E5534B" stroke="#7A1E18" stroke-width="5"/><text x="328" y="74" text-anchor="middle" font-family="Inter" font-weight="900" font-size="52" fill="#FFFFFF">x2</text></g>`,
+    beardmask: (() => { // hook and payoff prop (108.json): see the beardmask block in template.html. Mask on a plinth; the beard drops off on drop_cue and is glued back crooked with epoxy on glue_cue; fixed: true shows it whole, with a BEESWAX label on wax_cue
+      return `<defs><radialGradient id="pbmh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".8"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
+        `<path d="M200 0 L80 400 L320 400Z" fill="#FFF6D0" opacity=".07"/>` +
+        `<ellipse class="bmglow" cx="200" cy="200" rx="195" ry="195" fill="url(#pbmh)" opacity=".5"/>` +
+        `<g><rect x="60" y="372" width="280" height="40" rx="6" fill="#2A2E3E" stroke="#5A6078" stroke-width="4"/><rect x="46" y="364" width="308" height="14" rx="4" fill="#454B62"/></g>` +
+        `<g class="bmmask"><g transform="translate(200 368) scale(1.2)">${tbMaskNoBeard("pbm")}</g></g>` +
+        `<g class="bmbeard"><g transform="translate(200 368) scale(1.2)">${tbBeard()}</g></g>` +
+        `<g class="bmooze" opacity="0"><path d="M178 206 Q200 198 222 206 L220 218 Q212 232 207 218 Q200 230 193 218 Q186 228 182 216Z" fill="#F2D23C" stroke="#8A7A10" stroke-width="3"/></g>` +
+        `<g class="bmsnap" opacity="0"><path d="M0 -56 L15 -17 L56 -20 L22 7 L37 49 L0 22 L-37 49 L-22 7 L-56 -20 L-15 -17Z" fill="#FFFFFF" stroke="#E5534B" stroke-width="6"/><text y="12" text-anchor="middle" font-family="Inter" font-weight="900" font-size="26" fill="#E5534B">SNAP</text></g>` +
+        `<g class="bmtube" opacity="0"><g transform="rotate(-30)"><rect x="-30" y="-70" width="60" height="120" rx="10" fill="#DDE3EA" stroke="#3A4250" stroke-width="5"/><rect x="-30" y="-30" width="60" height="38" fill="#E5534B"/><path d="M-10 -70 L-6 -100 L6 -100 L10 -70Z" fill="#9AA3B0" stroke="#3A4250" stroke-width="4"/></g></g>` +
+        `<g class="bmtag" opacity="0"><rect x="100" y="352" width="200" height="56" rx="28" fill="#F2D23C" stroke="#1B120C" stroke-width="5"/><text x="200" y="392" text-anchor="middle" font-family="Inter" font-weight="900" font-size="34" fill="#1B120C">EPOXY</text></g>` +
+        `<g class="bmwax" opacity="0"><rect x="84" y="352" width="232" height="56" rx="28" fill="#F7D774" stroke="#7A5210" stroke-width="5"/><text x="200" y="392" text-anchor="middle" font-family="Inter" font-weight="900" font-size="34" fill="#5A3A0A">BEESWAX</text></g>`;
+    })(),
     silvermedal: (() => { // hook and payoff prop (107.json): see the silvermedal block in template.html
       const g = (id, a, b, d) => `<linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${a}"/><stop offset=".5" stop-color="${b}"/><stop offset="1" stop-color="${d}"/></linearGradient>`;
       const face = (f, edge, line) => `<circle cx="200" cy="250" r="118" fill="${edge}"/><circle cx="200" cy="250" r="110" fill="url(#${f})"/><circle cx="200" cy="250" r="84" fill="none" stroke="${line}" stroke-width="6" opacity=".85"/><path d="M168 278 Q200 200 232 278" stroke="${line}" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M140 214 A80 80 0 0 1 212 172" stroke="#FFFFFF" stroke-width="10" fill="none" stroke-linecap="round" opacity=".75"/>`;

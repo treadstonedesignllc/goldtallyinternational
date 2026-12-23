@@ -1,1 +1,114 @@
-{}
+{
+ "id": "sample-108",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "music": "drive",
+ "title": "King Tut's gold mask lost its beard",
+ "lesson": "In August 2014 the beard of Tutankhamun's gold mask snapped off while museum staff worked on its display, and it was hastily stuck back with epoxy. In 2015 a German and Egyptian team warmed the mask and removed the epoxy with wooden tools, a step that took more than four weeks, then reattached the beard with beeswax, a material common in ancient Egypt. The beard had come off before: it was not fixed back until 1946, with soft solder.",
+ "surprise": "The world's most famous gold mask once had its beard glued on with epoxy, and today it is held on with beeswax.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "museum",
+   "camera": "punch",
+   "prop": {"type": "beardmask", "pos": "left", "size": 520, "drop_cue": "beard.", "glue_cue": "epoxy!"},
+   "title": "King Tut's gold mask lost its beard.",
+   "highlight": ["lost", "beard."],
+   "characters": [{"who": "tally", "pos": "right", "expr": "surprised", "pose": "point"}],
+   "sfx": [{"at": "King", "s": "whoosh"}, {"at": "beard.", "s": "impact"}, {"at": "epoxy!", "s": "pop"}],
+   "say": "King Tut's gold mask lost its beard. And someone glued it back on with epoxy!",
+   "instant": true,
+   "hold": 0.6
+  },
+  {
+   "type": "story",
+   "setting": "museum",
+   "characters": [{"who": "tally", "pos": "center", "expr": "thinking", "pose": "think", "emote": "question"}],
+   "bubble": {"who": "tally"},
+   "sfx": [{"at": "Wait,", "s": "pop"}, {"at": "2014.", "s": "whoosh2"}],
+   "say": "Wait, how does a 3,300 year old treasure lose its beard? Let's go back to 2014."
+  },
+  {
+   "type": "tutbeard",
+   "mode": "snap",
+   "title": "The day it snapped",
+   "date_cue": "August",
+   "work_cue": "working",
+   "snap_cue": "snap!",
+   "off_cue": "off.",
+   "with": {"who": "tally", "expr": "surprised", "pose": "shrug"},
+   "sfx": [{"at": "August", "s": "whoosh"}, {"at": "working", "s": "whoosh2"}, {"at": "snap!", "s": "impact"}, {"at": "off.", "s": "pop"}],
+   "say": "In August 2014, museum staff were working on its display. Then, snap! The beard came off.",
+   "hold": 0.5
+  },
+  {
+   "type": "tutbeard",
+   "mode": "glue",
+   "title": "The quick fix",
+   "hasty_cue": "hastily",
+   "glue_cue": "epoxy,",
+   "bad_cue": "badly",
+   "with": {"who": "tally", "expr": "worried", "pose": "explain"},
+   "sfx": [{"at": "hastily", "s": "whoosh"}, {"at": "epoxy,", "s": "pop"}, {"at": "badly", "s": "impact"}],
+   "say": "It was hastily stuck back on with epoxy, a hard modern glue, and badly applied."
+  },
+  {
+   "type": "tutbeard",
+   "mode": "scrape",
+   "title": "Taking the glue off",
+   "team_cue": "German",
+   "warm_cue": "warmed",
+   "scrape_cue": "scraped",
+   "weeks_cue": "four",
+   "with": {"who": "tally", "expr": "confident", "pose": "explain"},
+   "sfx": [{"at": "2015,", "s": "whoosh"}, {"at": "warmed", "s": "riser"}, {"at": "scraped", "s": "pop"}, {"at": "wooden", "s": "coin"}, {"at": "four", "s": "ding"}],
+   "say": "In 2015, German and Egyptian experts warmed the mask and scraped the glue off with wooden tools. That took over four weeks!"
+  },
+  {
+   "type": "tutbeard",
+   "mode": "wax",
+   "title": "The ancient way",
+   "wax_cue": "beeswax,",
+   "egypt_cue": "ancient",
+   "with": {"who": "tally", "expr": "happy", "pose": "point"},
+   "sfx": [{"at": "Then", "s": "whoosh2"}, {"at": "beeswax,", "s": "pop"}, {"at": "ancient", "s": "ding"}],
+   "say": "Then they put the beard back with beeswax, a glue the ancient Egyptians used too."
+  },
+  {
+   "type": "tutbeard",
+   "mode": "solder",
+   "title": "The twist",
+   "before_cue": "before,",
+   "year_cue": "1946,",
+   "solder_cue": "solder.",
+   "with": {"who": "tally", "expr": "surprised", "pose": "cheer"},
+   "sfx": [{"at": "twist.", "s": "riser"}, {"at": "before,", "s": "impact"}, {"at": "1946,", "s": "coin"}, {"at": "solder.", "s": "pop"}],
+   "say": "Here's the twist. It wasn't the first time! The beard had come off before, and wasn't fixed back on until 1946, with soft solder."
+  },
+  {
+   "type": "story",
+   "setting": "museum",
+   "prop": {"type": "beardmask", "pos": "left", "size": 520, "fixed": true, "wax_cue": "beeswax."},
+   "title": "Held on with beeswax.",
+   "highlight": ["beeswax."],
+   "characters": [{"who": "tally", "pos": "right", "expr": "happy", "pose": "cheer", "emote": "idea"}],
+   "sfx": [{"at": "So", "s": "whoosh"}, {"at": "beeswax.", "s": "ding"}],
+   "say": "So today, the world's most famous gold face holds its beard on with beeswax."
+  },
+  {
+   "type": "end",
+   "line": "Tut's beard is held on with beeswax",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {"who": "tally", "expr": "happy", "pose": "wave"},
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "King Tut's gold mask lost its beard, and it was glued back on with epoxy.\n\nIn August 2014 the long beard of Tutankhamun's gold mask snapped off while museum staff were working on its display, and it was hastily stuck back on with epoxy. In 2015 a German and Egyptian team warmed the mask and removed the glue with wooden tools, millimetre by millimetre, a step that took more than four weeks. Then they reattached the beard with beeswax, a material common in ancient Egypt, and the mask went back on show in December 2015. The twist: the beard had come off before, and was only fixed back on in 1946, with soft solder.\n\nFollow for a new gold story every day.",
+ "hashtags": ["#gold", "#tutankhamun", "#ancientegypt", "#history", "#didyouknow", "#goldfacts"],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-clean-gold-jewellery/?utm_source=instagram&utm_medium=social&utm_campaign=tally-tut-beard",
+ "sources": [
+  "National Geographic, 17 Dec 2015, King Tut's mask beard repaired (opened 2026-12-23 via search then fetch): 'snapped off while museum staff worked on the display in August 2014'; 'An attempt to restore the royal beard with epoxy followed'; 'millimeter by millimeter with wooden tools after raising the temperature of the mask. This step alone took more than four weeks.'; 'The team has used beeswax as an adhesive since it was a common material in ancient Egypt'; 'A 9-week restoration'; 'the 1946 reattachment of the beard was done using soft solder'; Eckmann: 'was not fixed back till 1946'. https://www.nationalgeographic.com/culture/article/151217-king-tut-mask-beard-repaired-egypt-archaeology",
+  "Live Science, The Beard Is Back: Beeswax Fixes King Tut's Broken Goatee (opened 2026-12-23): 'more than 3,300-year-old mask'; 'mistakenly reattached it with epoxy glue'; 'over a four-week period, they heated the metal mask and carefully removed the epoxy glue with wooden tools'; 'The beard remained detached until 1946, when it was reconnected using a soft solder.' https://www.livescience.com/53160-king-tut-beard-restored.html",
+  "PBS NewsHour, 24 Jan 2016 (opened 2026-12-23): 'The 3,300-year-old solid gold mask'; 'The curators then haphazardly glued the piece back on with epoxy'; re-attached 'using beeswax'. https://www.pbs.org/newshour/arts/prosecutors-claim-cover-up-as-8-face-trial-for-damaging-king-tut-mask"
+ ]
+}
