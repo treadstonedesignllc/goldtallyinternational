@@ -2325,6 +2325,8 @@ _KSA_REG = "https://qanoniah.com/en/File/R3BwpVm2vnpwrAP71AgM0bXra-Implementing-
 
 _UK_HMG = "https://assets.publishing.service.gov.uk/media/63a333b9d3bf7f37654767e0/hallmarking-guidance-notes.pdf"
 _CONV = "https://hallmarkingconvention.org/en/about-how-is-the-convention-working"
+_FTC_233 = "https://www.law.cornell.edu/cfr/text/16/23.3"
+_FR_2018 = "https://www.govinfo.gov/content/pkg/FR-2018-08-16/pdf/2018-17454.pdf"
 _RM_SOV = "https://www.royalmint.com/collect/archive/the-sovereign-2018-gold-bullion-coin/"
 _USM_EAGLE = "https://www.usmint.gov/learn/coins-and-medals/collectible-coins/american-eagle/gold-proof"
 
@@ -2375,6 +2377,24 @@ def _karat_marks_short(k):
     if k == 9:
         return (f'<h3>How 9ct is marked</h3><p>9ct is stamped 375. It is the lowest of the six UK legal gold standards (375, 585, 750, 916.6, 990 and 999), and a UK hallmark on it carries the sponsor\'s mark, the 375 fineness mark and the assay office mark; gold articles under 1 gram are exempt ({uk}). '
                 f'375 is on the International Convention on Hallmarks\' list of gold finenesses, but it is not one of the five standards every member state must accept, so a 9ct piece with the Common Control Mark is accepted abroad only where 375 qualifies for that domestic market ({conv}).</p>')
+    if k == 10:
+        # A33, 23 Dec (task 202612220524, last of 7): FTC facts as opened by A03 on 22 Dec for /guides/14k-gold-stamp-meaning/
+        # (16 CFR 23.3 tolerances and layer rule; Federal Register 16 Aug 2018 threshold removal). Tolerance figures are our arithmetic.
+        cfr = f'<a href="{_FTC_233}" rel="noopener" target="_blank">FTC Jewelry Guides, 16 CFR 23.3</a>'
+        fr = f'<a href="{_FR_2018}" rel="noopener" target="_blank">Federal Register, 16 August 2018</a>'
+        g24 = ref_karat_g(24) if REF else None
+        ex = (f' Example figure only: an 8 g ring at exactly 10 karat (416.7) holds 3.33 g of pure gold, worth {money_ref(g24 * 8 * 0.4167)} at the last reported price; at 409.7 it holds 3.28 g, worth {money_ref(g24 * 8 * 0.4097)}.' if g24 else '')
+        rows = "".join(f'<tr><th scope="row">{a}</th><td>{b}</td><td>{c}</td></tr>' for a, b, c in [
+            ("Exact 10 karat (10 ÷ 24)", "416.7", "41.67%"),
+            ("Lowest for a stamp of 10K, no solder (3 parts below)", "413.7", "41.37%"),
+            ("Lowest for a stamp of 10K, part tested contains solder (7 parts below)", "409.7", "40.97%")])
+        return (f'<h3>How 10K is marked and what US rules allow</h3><p>10K is stamped 10K or 417. It is sold mostly in the United States and Canada, and it is not among the six UK legal gold standards, which run from 375 to 999 ({uk}). '
+                f'In the United States, the {cfr} require a gold alloy to be described with its karat, such as "10 karat gold" or "10K", and allow the tolerances of the National Gold and Silver Stamping Act: 3 parts per thousand for gold with no solder and 7 parts per thousand when the part tested contains solder. '
+                f'So a piece stamped 10K may hold slightly less than 10 ÷ 24 of gold. The figures below are our arithmetic from that rule.</p>'
+                f'<div class="tbl-wrap"><table class="tbl"><caption>Gold content of a piece stamped 10K under US rules</caption><thead><tr><th scope="col">Measure</th><th scope="col">Parts per thousand</th><th scope="col">Gold content</th></tr></thead><tbody>{rows}</tbody></table></div>'
+                f'<p>The gold value of a piece depends on the gold it actually holds, which a test shows.{ex}</p>'
+                f'<p>10K is no longer the lowest karat that may be sold as gold in the US. In the revised Jewelry Guides ({fr}), the FTC removed the thresholds for gold alloys, so solid gold below 10 karat may be called gold if its karat fineness is shown as clearly. '
+                f'The 10 karat minimum still applies to the gold layer on gold filled, rolled gold plate and gold plated pieces, so 10K on a piece also described as gold filled or gold plated refers to the layer, not to the whole piece. <a href="/guides/14k-gold-stamp-meaning/">What a 14K stamp means</a> sets out the same rules for 14K.</p>')
     return ""
 
 
@@ -2455,7 +2475,7 @@ def karat_page(k, mark, pct, title, h1, desc, paras, faqs):
         lede = ("<strong>The 10K gold price today is the 24K price per gram multiplied by 0.417, because 10 karat gold is hallmarked 417 (41.7% pure).</strong>" + _k10_lede() +
                 " Jewellers and scrap buyers pay less than this gold value.")
         meta = "10K gold price today: live 10 karat (417) price per gram, pennyweight and troy ounce in USD, CAD and 36 currencies, with a worked class ring example."
-        u = _k10_units()
+        u = _k10_units() + _karat_marks_short(10)
         local = f'<section class="band"><div class="wrap prose">{u}</div></section>' if u else ""
     elif k == 21:
         lede = ("<strong>The 21K gold price today is the 24K price per gram multiplied by 0.875, because 21 karat gold is hallmarked 875 (87.5% pure).</strong>" + _k21_lede() +

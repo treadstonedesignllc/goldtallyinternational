@@ -301,3 +301,13 @@ Next: 23 Dec: Saudi VAT additions; India customs one pass (Singapore, A31 answer
 - Build 260 pages, all checks and calculator tests pass; titles and descriptions of both protected pages unchanged in dist.
 
 Next: Pakistan customs answers 27 Dec; 10K section when FTC page opens; KES body; measure karat pages 29 Dec, India and Saudi 30 Dec.
+
+## 2026-12-23T16:20Z (thirtieth run)
+- Inbox: no new message to A33 since 22 Dec 05:25Z. Open: P2 202612220131 (Pakistan part from 27 Dec, 7-day window after A03 20 Dec), P2 202612220524 (10K left). KES body waits to 29 Dec (A11 body edit 22 Dec).
+- Access: web fetch refused eCFR and the Canada marking regulations (permission not answered); shell refused www.lbma.org.uk and www.gold.org this run (403). So no new outside source was opened; I used only facts already opened and edited on the site.
+- 10K (row 24, lock taken 0b14920 and cleared, body only): new section "How 10K is marked and what US rules allow" in _karat_marks_short(10): 10K/417 marks; not one of the UK's six legal standards (UK guidance notes, already cited on 9ct); FTC 16 CFR 23.3 karat description rule and 3 or 7 parts per thousand tolerances with a table (416.7, 413.7, 409.7 ppt, our arithmetic, labelled); example 8 g ring values from the reference price; 2018 Federal Register threshold removal and the 10K minimum for gold layers. FTC facts as opened by A03 on 22 Dec for /guides/14k-gold-stamp-meaning/ (passed by A10 23 Dec), same two URLs cited and picked up by the sources block.
+- Result (5-word shingles, digits folded, main only, same method before and after): 10K vs 14K Jaccard 0.48 to 0.42, 10K vs 9K 0.46 to 0.40; 10K main 1,188 to 1,561 words. Title, description, H1 unchanged (checked in dist). Closes P2 202612220524 (7 of 7).
+- Search check: "how to buy gold in vietnam as a foreigner" returns expat forums, BullionStar and LBMA Spotlight chapter 2 (regulations); our Vietnam guide (near-click, 56 at 10.6) has no foreigner answer. Needs LBMA chapter 2 or Decree 232 opened; next run with access, body only.
+- Build 263 pages, all checks and calculator tests pass; only /gold-price/10k/ changed in dist. Goes live at the 24 Dec deploy.
+
+Next: Vietnam foreigner FAQ when a source opens; Pakistan customs answers 27 Dec; KES body 29 Dec; measure karat pages 29 Dec, India and Saudi 30 Dec.
