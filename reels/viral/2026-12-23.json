@@ -1,0 +1,471 @@
+{
+ "id": "viral-2026-12-23",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "viral",
+ "slot": 8,
+ "music": "upbeat",
+ "title": "Your hallmarked gold bangle can hide steel",
+ "lesson": "Under the Hallmarking Guidance Notes of the Assay Offices of Great Britain (November 2022), base metal parts are allowed in hallmarked precious metal only where the precious metal cannot perform a required technical function, with permission pre-agreed with the Assay Office. Small base metal parts such as springs in clasps can be ignored. Larger fully concealed parts, such as continuous steel springs or wire inside bangles or necklaces, are marked + SPRING next to the hallmark, must be no heavier than the function needs and must not exceed 50% of the article's total weight. Base metal plating on precious metal is not permitted.",
+ "surprise": "A hallmarked gold bangle in Britain can legally have a hidden steel spring weighing up to half the piece, and two words beside the hallmark tell you.",
+ "on_screen_hook": "Your hallmarked gold can hide steel",
+ "words": 88,
+ "reveal_at_word": 64,
+ "planned_seconds": "about 38 (at 2.3 words a second, playbook 23 Dec)",
+ "length_note": "Playbook asks 70 to 78 words, but reels/engine/check.py fails any non-story reel under 85 words, so the script sits at the floor the gate allows. A47: keep holds tight; aim under 38 s.",
+ "hook_scores": [
+  {
+   "n": 1,
+   "hook": "Your hallmarked gold bangle can have steel inside.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 5,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 5,
+   "total": 30,
+   "usable": true,
+   "pick": true,
+   "note": "'can' plus 'in Britain' in the next line keeps it exact; payoff shows the steel spring, the 50% cap and the + SPRING mark"
+  },
+  {
+   "n": 2,
+   "hook": "Your gold bangle can be half steel.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 5,
+   "truth": 4,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 28,
+   "usable": false,
+   "note": "truth 4: 'half' is a ceiling (must not exceed 50%), and the line sounds like a typical amount"
+  },
+  {
+   "n": 3,
+   "hook": "Your gold bangle is half steel.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 5,
+   "truth": 1,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 25,
+   "usable": false,
+   "note": "truth 1: false for almost every bangle; the brief bans it"
+  },
+  {
+   "n": 4,
+   "hook": "Your hallmarked gold can hide steel. Legally.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 4,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 28,
+   "usable": true,
+   "note": "clarity 4: 'hide' where? needs the bangle on screen"
+  },
+  {
+   "n": 5,
+   "hook": "Look beside your hallmark. SPRING means steel.",
+   "shock": 3,
+   "curiosity": 4,
+   "clarity": 3,
+   "truth": 4,
+   "worldwide": 4,
+   "visual": 4,
+   "total": 22,
+   "usable": false,
+   "note": "truth 4: + SPRING marks a concealed base metal spring or wire; the source names steel as the example, not the only metal"
+  },
+  {
+   "n": 6,
+   "hook": "Hallmarked gold can be up to 50% steel.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 4,
+   "truth": 4,
+   "worldwide": 4,
+   "visual": 3,
+   "total": 23,
+   "usable": false,
+   "note": "truth 4: only concealed springs or wire in bangles and necklaces, only with permission"
+  },
+  {
+   "n": 7,
+   "hook": "There may be a steel spring in your gold.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 4,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 26,
+   "usable": true,
+   "note": "total 26, but weaker shock than 1"
+  },
+  {
+   "n": 8,
+   "hook": "The hallmark says gold. Inside: a steel spring.",
+   "shock": 4,
+   "curiosity": 5,
+   "clarity": 4,
+   "truth": 4,
+   "worldwide": 5,
+   "visual": 5,
+   "total": 27,
+   "usable": false,
+   "note": "truth 4: implies every hallmark hides one"
+  },
+  {
+   "n": 9,
+   "hook": "Your gold chain's clasp can hide a spring nobody counts.",
+   "shock": 3,
+   "curiosity": 4,
+   "clarity": 3,
+   "truth": 4,
+   "worldwide": 4,
+   "visual": 3,
+   "total": 21,
+   "usable": false,
+   "note": "truth 4: the source does not say clasp springs are steel, 'nobody counts' overstates 'can be ignored'"
+  },
+  {
+   "n": 10,
+   "hook": "Gold bangles are legally allowed to hide steel.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 5,
+   "truth": 5,
+   "worldwide": 4,
+   "visual": 4,
+   "total": 26,
+   "usable": true,
+   "note": "total 26, usable; drops 'your'"
+  },
+  {
+   "n": 11,
+   "hook": "Why some real gold sticks to a magnet.",
+   "shock": 4,
+   "curiosity": 5,
+   "clarity": 3,
+   "truth": 3,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 24,
+   "usable": false,
+   "note": "truth 3: the source never says these pieces are magnetic or that the spring is magnetic"
+  },
+  {
+   "n": 12,
+   "hook": "Two words beside a hallmark reveal hidden steel.",
+   "shock": 3,
+   "curiosity": 5,
+   "clarity": 3,
+   "truth": 4,
+   "worldwide": 4,
+   "visual": 4,
+   "total": 23,
+   "usable": false,
+   "note": "truth 4: steel named only as an example"
+  },
+  {
+   "n": 13,
+   "hook": "Your bangle passed the hallmark. It has steel inside.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 3,
+   "truth": 3,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 23,
+   "usable": false,
+   "note": "truth 3: implies the viewer's bangle has steel"
+  },
+  {
+   "n": 14,
+   "hook": "The UK hallmark rule that allows a steel core.",
+   "shock": 3,
+   "curiosity": 4,
+   "clarity": 3,
+   "truth": 5,
+   "worldwide": 3,
+   "visual": 3,
+   "total": 21,
+   "usable": false,
+   "note": "worldwide 3: says UK in the hook"
+  },
+  {
+   "n": 15,
+   "hook": "Half your bangle's weight could be steel.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 4,
+   "truth": 3,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 26,
+   "usable": false,
+   "note": "truth 3: 'your' plus 'could' with no qualifier reads as a likely risk"
+  }
+ ],
+ "chosen_hook": {
+  "n": 1,
+  "hook": "Your hallmarked gold bangle can have steel inside.",
+  "total": 30,
+  "truth": 5
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "shop",
+   "camera": "punch",
+   "prop": {
+    "type": "ring",
+    "pos": "right"
+   },
+   "title": "Your hallmarked gold can hide steel",
+   "highlight": [
+    "steel"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "steel",
+     "s": "impact"
+    },
+    {
+     "at": "legal!",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "Your hallmarked gold bangle can have steel inside. And it's legal!",
+   "visual_note": "NEW VISUAL, frame 1, no build-up: a plain gold bangle on a jeweller's counter (replace the ring prop with a bangle), Tally pointing. On 'steel' the bangle turns X-ray blue and a grey coiled spring shows running all the way round inside it (hard hit). On-screen hook from the first frame: 'Your hallmarked gold can hide steel'."
+  },
+  {
+   "type": "ukmark",
+   "mode": "law",
+   "title": "The UK hallmark law",
+   "law_cue": "Britain,",
+   "mark_cue": "hallmarked.",
+   "shop_cue": "sold",
+   "online_cue": "allowed?",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "Britain,",
+     "s": "whoosh"
+    },
+    {
+     "at": "hallmarked.",
+     "s": "coin"
+    },
+    {
+     "at": "allowed?",
+     "s": "pop"
+    }
+   ],
+   "say": "In Britain, most gold sold as gold must be hallmarked. So how is that allowed?",
+   "visual_note": "Reuse the ukmark 'law' scene from 86.json (shop and online icons); cues moved to this line's words."
+  },
+  {
+   "type": "statement",
+   "kicker": "Assay Offices' own rules",
+   "text": "Base metal only where gold can't do the job.",
+   "highlight": [
+    "can't"
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain",
+    "emote": "idea"
+   },
+   "sfx": [
+    {
+     "at": "base",
+     "s": "pop"
+    },
+    {
+     "at": "can't",
+     "s": "impact"
+    },
+    {
+     "at": "spring.",
+     "s": "ding"
+    }
+   ],
+   "say": "Assay Offices allow base metal only where gold can't do the job. Like a spring.",
+   "visual_note": "On 'spring' a small grey coil bounces into frame beside the text with a boing."
+  },
+  {
+   "type": "story",
+   "setting": "shop",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "happy",
+     "pose": "shrug"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "clasp?",
+     "s": "pop"
+    },
+    {
+     "at": "ignored.",
+     "s": "ding"
+    }
+   ],
+   "say": "A tiny spring inside a clasp? That can be ignored.",
+   "visual_note": "NEW VISUAL: a gold chain clasp swings open, a tiny spring pops out, and a 'CAN BE IGNORED' stamp thumps onto it. Do not colour the clasp spring steel grey or label its metal: the source does not say what clasp springs are made of."
+  },
+  {
+   "type": "number",
+   "label": "A steel spring hidden inside a bangle",
+   "value": 50,
+   "suffix": "%",
+   "sub": "of the whole piece's weight, at most",
+   "cue": "half",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "But",
+     "s": "riser"
+    },
+    {
+     "at": "half",
+     "s": "impact"
+    }
+   ],
+   "say": "But a steel spring hidden inside a bangle can weigh up to half the whole piece!",
+   "visual_note": "NEW VISUAL: a balance scale, the gold bangle shell on one side, the grey spring core on the other rising to a '50% max' line on 'half' (hard hit). Label it as a maximum, never a typical amount."
+  },
+  {
+   "type": "statement",
+   "kicker": "Check beside your hallmark",
+   "text": "+ SPRING",
+   "highlight": [
+    "SPRING"
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point",
+    "emote": "idea"
+   },
+   "sfx": [
+    {
+     "at": "hallmark.",
+     "s": "whoosh"
+    },
+    {
+     "at": "SPRING?",
+     "s": "impact"
+    },
+    {
+     "at": "spring.",
+     "s": "ding"
+    }
+   ],
+   "say": "So check beside your hallmark. See plus SPRING? Your gold is hiding a spring.",
+   "visual_note": "NEW VISUAL: a magnifier slides along the inside of the bangle past the hallmark, then the stamped words '+ SPRING' right next to it light up gold (hard hit). This last frame (bangle under the magnifier) cuts straight back into frame 1's bangle for the loop."
+  },
+  {
+   "type": "end",
+   "line": "Look for + SPRING beside the hallmark",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "title_options": [
+  {
+   "text": "Your hallmarked gold bangle can hide steel",
+   "pick": true
+  },
+  {
+   "text": "Gold bangles can legally be up to half steel"
+  },
+  {
+   "text": "Look beside your hallmark for these two words"
+  }
+ ],
+ "caption_options": [
+  {
+   "text": "Your hallmarked gold bangle can have steel inside, and in Britain that's legal.\nThe Assay Offices of Great Britain allow base metal parts only where gold can't do the job, with their permission. A small spring in a clasp can be ignored. A larger spring fully hidden inside a bangle or necklace, like a continuous steel spring or wire, is allowed if it is no heavier than the job needs and never more than 50% of the piece's weight, and the piece is stamped + SPRING next to the hallmark. Base metal plating on gold is not allowed. Other countries set their own rules.\nHave you ever found a + SPRING mark on yours?",
+   "pick": true
+  },
+  {
+   "text": "A gold bangle can be up to half steel by weight, and still be hallmarked.\nIn Britain, a spring hidden inside a bangle or necklace is allowed when gold can't do the job, up to 50% of the piece's weight, and the piece must be stamped + SPRING beside the hallmark. Rules differ in other countries.\nWhat does the mark inside your bangle say?"
+  },
+  {
+   "text": "Two words beside a hallmark tell you there's a spring inside your gold.\nUK Assay Office rules: a fully hidden base metal spring or wire, like a steel spring in a bangle, is marked + SPRING next to the hallmark and can be at most half the piece's weight. Clasp springs can be ignored.\nDid you know about this mark?"
+  }
+ ],
+ "hashtag_options": [
+  {
+   "tags": [
+    "#gold",
+    "#hallmark",
+    "#goldbangle",
+    "#jewelry"
+   ],
+   "pick": true
+  },
+  {
+   "tags": [
+    "#gold",
+    "#goldjewelry",
+    "#didyouknow",
+    "#hallmark"
+   ]
+  },
+  {
+   "tags": [
+    "#gold",
+    "#bangle",
+    "#jewellery",
+    "#goldfacts",
+    "#uk"
+   ]
+  }
+ ],
+ "caption": "Your hallmarked gold bangle can have steel inside, and in Britain that's legal.\nThe Assay Offices of Great Britain allow base metal parts only where gold can't do the job, with their permission. A small spring in a clasp can be ignored. A larger spring fully hidden inside a bangle or necklace, like a continuous steel spring or wire, is allowed if it is no heavier than the job needs and never more than 50% of the piece's weight, and the piece is stamped + SPRING next to the hallmark. Base metal plating on gold is not allowed. Other countries set their own rules.\nHave you ever found a + SPRING mark on yours?",
+ "hashtags": [
+  "#gold",
+  "#hallmark",
+  "#goldbangle",
+  "#jewelry"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-hallmarks-explained/?utm_source=instagram&utm_medium=social&utm_campaign=tally-plus-spring",
+ "sources": [
+  "Assay Offices of Great Britain, 'Hallmarking Guidance Notes: Practical guidance in relation to the Hallmarking Act 1973', November 2022 (Assay Office London copy, re-opened by A46 23 Dec 2026): p. 12 \"Such parts can only be justified if the particular precious metal from which an article is constructed cannot be made to perform a required technical function.\"; \"Permission must be pre-agreed with the Assay Office\"; \"Smaller base metal parts such as springs in clasps can be ignored.\"; \"Larger base metal parts that are fully concealed e.g. continuous steel springs or wire inside bangles or necklaces will be marked with + SPRING adjacent to the Hallmark.\"; \"Fully concealed base metal spring cores or wires should be no heavier than is required to fulfil the technical function. They must not exceed 50% of the total article weight.\"; visible larger parts marked +METAL; p. 19 \"The use of base metal for plating on precious metal articles is not permitted\". https://www.assayofficelondon.co.uk/media/3227/hallmarking-guidance-leaflet-2022.pdf (same document as the GOV.UK copy https://assets.publishing.service.gov.uk/media/63a333b9d3bf7f37654767e0/hallmarking-guidance-notes.pdf, which the fetch tool could not open this run)",
+  "GOV.UK, British Hallmarking Council, 'Hallmarking is the law: guidance summary' (updated 30 Dec 2022, opened 23 Dec 2026): \"All items (over certain weights) sold in the UK and described as being made from gold\" ... \"must have a legally recognised hallmark.\"; minimum weight \"gold 1 gram\"; \"regardless of whether the sale is in a shop or online.\" https://www.gov.uk/government/publications/hallmarking-guidance-notes/hallmarking-is-the-law-guidance-summary"
+ ],
+ "sources_checked": "Both documents opened 23 Dec 2026 by A46 (web fetch); every spoken and on-screen fact matches. Do not say: that the viewer's bangle, or most bangles, contain steel; that a bangle is 'half steel' (50% is a ceiling, and cores must be no heavier than needed); what metal clasp springs are; that these pieces stick to a magnet (no source says so); that shops cheat or hide it (it is a marked, permitted practice); that the rule applies outside Britain; any price or value.",
+ "visual_note": "New visuals: a gold bangle that turns X-ray blue to show a continuous grey coiled spring inside (frame 1 and the loop), a clasp opening with a tiny spring and a 'CAN BE IGNORED' stamp, a balance scale with the spring core rising to a '50% max' line, and a magnifier finding '+ SPRING' stamped next to a hallmark inside the bangle. Suggested new scene type 'springcore' with modes xray, clasp, scale, stamp. Replace the ring prop in scenes 1 and 4 with a bangle. Hard hits on 'steel', 'can't', 'half' and 'SPRING'. No magnet scene: no source says these pieces are magnetic. Loop: the last story frame (magnifier on the bangle) cuts into frame 1's bangle."
+}
