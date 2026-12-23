@@ -1,0 +1,139 @@
+{
+ "status": "ok",
+ "checked_at": "2026-12-23T10:45Z",
+ "note": "Read-only URL Inspection (index status only). List: ops/data/gsc/inspect-urls.txt.",
+ "results": [
+  {
+   "url": "/ur/gold-price/pkr/",
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "indexingState": "INDEXING_ALLOWED",
+   "googleCanonical": "https://www.goldtallyinternational.com/ur/gold-price/pkr/",
+   "userCanonical": "https://www.goldtallyinternational.com/ur/gold-price/pkr/",
+   "lastCrawlTime": "2026-12-22T01:48:00Z",
+   "crawledAs": "MOBILE",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "sitemap": [
+    "https://www.goldtallyinternational.com/sitemap.xml"
+   ]
+  },
+  {
+   "url": "/hi/gold-price/inr/",
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "indexingState": "INDEXING_ALLOWED",
+   "googleCanonical": "https://www.goldtallyinternational.com/hi/gold-price/inr/",
+   "userCanonical": "https://www.goldtallyinternational.com/hi/gold-price/inr/",
+   "lastCrawlTime": "2026-12-16T21:24:21Z",
+   "crawledAs": "MOBILE",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "sitemap": [
+    "https://www.goldtallyinternational.com/sitemap.xml"
+   ]
+  },
+  {
+   "url": "/bn/gold-price/bdt/",
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "indexingState": "INDEXING_ALLOWED",
+   "googleCanonical": "https://www.goldtallyinternational.com/bn/gold-price/bdt/",
+   "userCanonical": "https://www.goldtallyinternational.com/bn/gold-price/bdt/",
+   "lastCrawlTime": "2026-12-09T20:48:59Z",
+   "crawledAs": "MOBILE",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "sitemap": [
+    "https://www.goldtallyinternational.com/sitemap.xml"
+   ]
+  },
+  {
+   "url": "/ar/gold-price/egp/",
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "indexingState": "INDEXING_ALLOWED",
+   "googleCanonical": "https://www.goldtallyinternational.com/ar/gold-price/egp/",
+   "userCanonical": "https://www.goldtallyinternational.com/ar/gold-price/egp/",
+   "lastCrawlTime": "2026-12-13T18:21:04Z",
+   "crawledAs": "MOBILE",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "sitemap": [
+    "https://www.goldtallyinternational.com/sitemap.xml"
+   ]
+  },
+  {
+   "url": "/ar/gold-price/sar/",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "googleCanonical": null,
+   "userCanonical": null,
+   "lastCrawlTime": null,
+   "crawledAs": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "sitemap": null
+  },
+  {
+   "url": "/ar/gold-price/aed/",
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "indexingState": "INDEXING_ALLOWED",
+   "googleCanonical": "https://www.goldtallyinternational.com/ar/gold-price/aed/",
+   "userCanonical": "https://www.goldtallyinternational.com/ar/gold-price/aed/",
+   "lastCrawlTime": "2026-12-13T21:42:41Z",
+   "crawledAs": "MOBILE",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "sitemap": [
+    "https://www.goldtallyinternational.com/sitemap.xml"
+   ]
+  },
+  {
+   "url": "/privacy/",
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "indexingState": "INDEXING_ALLOWED",
+   "googleCanonical": "https://www.goldtallyinternational.com/privacy/",
+   "userCanonical": "https://www.goldtallyinternational.com/privacy/",
+   "lastCrawlTime": "2026-12-15T05:27:04Z",
+   "crawledAs": "MOBILE",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "sitemap": [
+    "https://www.goldtallyinternational.com/sitemap.xml"
+   ]
+  },
+  {
+   "url": "/guides/bringing-gold-to-nepal/",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "googleCanonical": null,
+   "userCanonical": null,
+   "lastCrawlTime": null,
+   "crawledAs": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "sitemap": null
+  },
+  {
+   "url": "/guides/gold-rate-in-dhaka-today/",
+   "verdict": "NEUTRAL",
+   "coverageState": "Crawled - currently not indexed",
+   "indexingState": "INDEXING_ALLOWED",
+   "googleCanonical": "https://www.goldtallyinternational.com/guides/gold-rate-in-dhaka-today/",
+   "userCanonical": "https://www.goldtallyinternational.com/guides/gold-rate-in-dhaka-today/",
+   "lastCrawlTime": "2026-12-09T00:02:18Z",
+   "crawledAs": "MOBILE",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "sitemap": [
+    "https://www.goldtallyinternational.com/sitemap.xml"
+   ]
+  }
+ ],
+ "errors": []
+}
