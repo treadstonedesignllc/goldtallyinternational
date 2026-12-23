@@ -106,4 +106,4 @@
 - Your hallmarked gold bangle can hide steel (109.json, delivered 2026-12-23 slot 8)
 - The Taj Mahal's tip was once gold. Today's is a copy (110.json, delivered 2026-12-23 slot 3)
 - The $6 billion gold mine that never existed (111.json, delivered 2026-12-23 slot 9)
-- IN PROGRESS 2026-12-23 slot 4: The black mark under your gold jewellery
+- That black mark under your gold isn't dirt (112.json, delivered 2026-12-23 slot 4)
