@@ -36,7 +36,7 @@ Added 2026-12-23 by A13: pitches 144 to 153, every source opened today (web fetc
 - Visuals: a ring swiping a bright gold line across a black stone on "scratching"; an acid drop falls, the 10K streak fizzles away while the unknown streak stays on "dissolves"; a tiny file nicks the inside of a band and grey metal peeks out on "plated".
 - Note: acids are dangerous: Tally describes what jewellers do and never says "try this at home". GIA only says "age-old": no dates or ancient names. Distinct from 24.json (Archimedes, density), #70 (magnet) and #145 (XRF).
 
-### 145. [practical] The X-ray gold tester can be fooled by a thin gold coat (added 2026-12-23) pattern: practical
+### 145. [practical] The X-ray gold tester can be fooled by a thin gold coat (added 2026-12-23) pattern: practical DRAFTED reels/drafts/2026-12-23-xrf-gold-plated-gold.json
 - Format: practical, testing gold people buy (worldwide), channel IG and YT. Link idea: /guides/gold-plated-vs-gold-filled-vs-vermeil/.
 - Hook: A pendant sold as solid 18K gold was 10K inside.
 - Story: a person (a GIA lab gemologist), a want (to confirm a pendant sold as 18K solid gold), an obstacle (the X-ray reading says 18K), an ending (a worn spot under the microscope shows 10K below).
