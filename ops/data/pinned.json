@@ -573,5 +573,60 @@
     "integration": "cmxkd9hku15xwmx075b5s5dow"
    }
   ]
+ },
+ "https://www.goldtallyinternational.com/guides/bringing-gold-to-pakistan/|b": {
+  "when_dhaka": "2026-12-24 07:30",
+  "board": "gold-buying-guide",
+  "title": "How Much Gold Can I Bring to Pakistan? Airport Rules 2026",
+  "postiz": [
+   {
+    "postId": "cmy0dfxq106clnm07ipf7v0ot",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/how-to-buy-gold-coins/|a": {
+  "when_dhaka": "2026-12-24 11:30",
+  "board": "gold-coins-and-bars",
+  "title": "How to buy gold coins: bullion coins compared",
+  "postiz": [
+   {
+    "postId": "cmy0dfzst06conm07nt3baafc",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/how-much-is-a-14k-gold-chain-worth/|b": {
+  "when_dhaka": "2026-12-24 15:30",
+  "board": "gold-jewellery-guide",
+  "title": "14K Gold Chain Price per Gram: How Much Is It Worth?",
+  "postiz": [
+   {
+    "postId": "cmy0dg1v606cqnm07h9a9r4ua",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/gold-price/inr/|a": {
+  "when_dhaka": "2026-12-24 19:30",
+  "board": "gold-price-today",
+  "title": "Gold rate in India today: 22K (916) and 24K per gram and 10 grams",
+  "postiz": [
+   {
+    "postId": "cmy0dg3x9076wqn08rgzmzdcl",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/how-to-sell-gold-safely/|c": {
+  "when_dhaka": "2026-12-24 23:30",
+  "board": "selling-gold",
+  "title": "How to sell gold safely and get a fair price",
+  "postiz": [
+   {
+    "postId": "cmy0dg5xq06cunm073lw0tihk",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
  }
 }
