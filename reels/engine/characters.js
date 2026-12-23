@@ -1392,6 +1392,20 @@ function prop(type, label) {
       `<ellipse class="tcglow" cx="200" cy="230" rx="195" ry="190" fill="url(#ptcg)" opacity=".5"/>` +
       `<g class="tc2" opacity="0"><g transform="scale(.5)">${webbCupMarkup("ptc2", "gold")}</g></g><g class="tc1"><g transform="scale(.5)">${webbCupMarkup("ptc1", "gold")}</g></g>` +
       `<g class="tctag" opacity="0"><rect x="268" y="18" width="120" height="78" rx="20" fill="#E5534B" stroke="#7A1E18" stroke-width="5"/><text x="328" y="74" text-anchor="middle" font-family="Inter" font-weight="900" font-size="52" fill="#FFFFFF">x2</text></g>`,
+    silvermedal: (() => { // hook and payoff prop (107.json): see the silvermedal block in template.html
+      const g = (id, a, b, d) => `<linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${a}"/><stop offset=".5" stop-color="${b}"/><stop offset="1" stop-color="${d}"/></linearGradient>`;
+      const face = (f, edge, line) => `<circle cx="200" cy="250" r="118" fill="${edge}"/><circle cx="200" cy="250" r="110" fill="url(#${f})"/><circle cx="200" cy="250" r="84" fill="none" stroke="${line}" stroke-width="6" opacity=".85"/><path d="M168 278 Q200 200 232 278" stroke="${line}" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M140 214 A80 80 0 0 1 212 172" stroke="#FFFFFF" stroke-width="10" fill="none" stroke-linecap="round" opacity=".75"/>`;
+      let lv = `<path d="M30 372 Q110 352 190 372" stroke="#6B4A22" stroke-width="6" fill="none" stroke-linecap="round"/>`;
+      for (let k = 0; k < 6; k++) { const x = 46 + k * 26, sg = k % 2 ? 1 : -1; lv += `<ellipse cx="${x}" cy="${366 + sg * 12}" rx="17" ry="7" transform="rotate(${sg * 30} ${x} ${366 + sg * 12})" fill="#8FA65A" stroke="#55682F" stroke-width="2.5"/>`; }
+      lv += [80, 130].map(x => `<circle cx="${x}" cy="384" r="6" fill="#3C3F2A"/>`).join("");
+      return `<defs>${g("polmg", "#FFF0B8", "#F0C75A", "#B07D22")}${g("polms", "#FFFFFF", "#C9CFD8", "#7E8794")}<radialGradient id="polmh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".8"/><stop offset="1" stop-color="#FFC93A" stop-opacity="0"/></radialGradient><clipPath id="polmc"><circle cx="200" cy="250" r="118"/></clipPath></defs>` +
+        `<circle class="olmglow" cx="200" cy="250" r="190" fill="url(#polmh)" opacity=".5"/>` +
+        `<g class="olmmedal"><path d="M160 150 L118 8 L178 8 L208 140Z" fill="#1F3A68" stroke="#0E1830" stroke-width="5"/><path d="M240 150 L282 8 L222 8 L192 140Z" fill="#2E4C86" stroke="#0E1830" stroke-width="5"/>` +
+        face("polms", "#5D6572", "#8E97A4") + `<g class="olmgold">${face("polmg", "#8A5E12", "#B07D22")}</g>` +
+        `<g clip-path="url(#polmc)"><rect class="olmshine" x="150" y="100" width="70" height="320" transform="translate(-220 0)" fill="#FFFFFF" opacity="0" style="transform-box:view-box"/></g></g>` +
+        `<g class="olmtag" opacity="0"><rect x="250" y="34" width="136" height="60" rx="30" fill="#FFFFFF" stroke="#1B120C" stroke-width="4"/><text x="318" y="76" text-anchor="middle" font-family="Inter" font-weight="900" font-size="36" fill="#1B120C">1896</text></g>` +
+        `<g class="olmolive" opacity="0">${lv}</g>`;
+    })(),
     troycase: (() => { // hook prop (105.json): a gold diadem of dangling chains in a glass case; it fades to a dotted outline on vanish_cue; a red ? pops in the empty case on q_cue
       const ch = (x, len) => `<path d="M${x} 150 L${x} ${150 + len}" stroke="#B07D22" stroke-width="3"/>` + Array.from({ length: Math.floor(len / 16) }, (_, k) => `<ellipse cx="${x}" cy="${160 + k * 16}" rx="5" ry="7" fill="url(#ptyg)" stroke="#8A5E12" stroke-width="1.5"/>`).join("");
       const xs = [120, 136, 152, 168, 184, 200, 216, 232, 248, 264, 280], lens = [130, 110, 60, 52, 48, 46, 48, 52, 60, 110, 130];
