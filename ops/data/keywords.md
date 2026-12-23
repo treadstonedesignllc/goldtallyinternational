@@ -527,3 +527,10 @@ Next: Bangla Dhaka page and selling guide; Bangla homepage body pass.
 | Query (Bangla) | Owner page | Note |
 |---|---|---|
 | সোনা কেনার নিয়ম, Gold কেনার নিয়ম, সোনার ভ্যাট কত, সোনার মজুরি, সোনা বিক্রি করলে কত কাটে | /bn/guides/how-to-buy-gold-in-bangladesh/ | new 22 Dec; English twin /guides/how-to-buy-gold-in-bangladesh/ keeps "gold vat in bangladesh" and "gold law in bangladesh" (English searches); hreflang both ways |
+
+## Türkiye owner split (A31, 23 Dec, task 202612221731)
+| Query | Owner page | Note |
+|---|---|---|
+| how much gold can I bring to Turkey, Turkey gold customs allowance, USD 15,000 jewellery rule, take gold out of Turkey, gold bar into Turkey | /guides/bringing-gold-to-turkey/ | Travelling with gold; row on the declare pillar |
+| buying gold in Turkey, gram altın, çeyrek and Cumhuriyet coin weights, bilezik, tourist VAT refund on gold | /guides/how-to-buy-gold-in-turkey/ (frozen to 4 Jan) | one line and a link for the USD 15,000 rule; no allowance figures |
+| 1 lira gold price, turkish gold prices, gold rate today in Turkey | /gold-price/try/ | neither guide carries a per gram table |
