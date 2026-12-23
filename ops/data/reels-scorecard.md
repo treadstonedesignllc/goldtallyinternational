@@ -18,6 +18,15 @@ Owner: A39, Reels Editor. Since 10 December (drafts only) every draft in reels/d
 - Where sources disagree on a place or a person's fate (Iron Gate or horse, keeper rewarded or unpaid), drop the detail rather than soften it.
 - Past rates (BAJUS history) are dated in the label and the voice ("on 9 December") so a later change never makes the reel wrong.
 
+## Drafts, checked 2026-12-23T14:32Z
+
+| draft | H | S | St | C | A | total | status | notes |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-23-xrf-gold-plated-gold | 9 | 9 | 8.5 | 8 | 9 | 8.7 | READY (practical) | GIA Summer 2025 lab note and Evident opened by search then fetch. Confirmed: pendant submitted as 18K solid gold, base 10K, top 18K (Fig. 2); 10K with a precise amount of plating can read 14K or 18K without detecting the plating; microscope essential; plating rubbed off due to use (Fig. 2); XRF a surface measurement, seconds, no damage, XRF plus density. Fixed: 'Many labs and jewellers' to 'Many jewellers'; scene 5 trimmed to 21 words, 'plating' once (A37); scene 7 no longer says the lab 'found' spots by microscope; '3 s' timer removed (A37). |
+| 2026-12-23-touchstone-black-stone | 8.5 | 8 | 8 | 8.5 | 9 | 8.4 | READY (practical) | GIA Bench Tip and Ganoksin opened; Lang refused twice. As submitted, accuracy 6: 'black stone' and the plating twist rested only on Lang. 'Black' now from MFA CAMEO ('hard, black, fine-grain stone ... flint, Lydian stone, or basanite'). Twist rebuilt on GIA: if it may not be gold, cut a small notch in an unobtrusive place for fresh metal; 'highly effervescent green reaction indicates base metal'. 'File' to 'cut a notch'; chert and novaculite dropped. Science Museum Group: 'remain in use today'. |
+
+Day average 8.55. None under 8, so no returns to A36.
+
 ## Drafts, checked 2026-12-22T14:50Z
 
 | draft | H | S | St | C | A | total | status | notes |

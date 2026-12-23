@@ -5,8 +5,8 @@
  "pattern": "practical",
  "music": "curious",
  "title": "Why jewellers scratch your gold on a black stone",
- "lesson": "The touchstone method (GIA Bench Tip #9; Lang Antique Jewelry University): the piece is rubbed gently on a hard, smooth black stone, generally a chert such as novaculite and sometimes jasper, to leave a thin streak beside streaks from test needles of known karats. Measured strengths of nitric acid test 14K and lower; aqua regia (one part nitric to three parts hydrochloric acid) tests higher karats. If the 10K streak dissolves and the unknown stays, the unknown is finer than 10K. Because only the surface is tested and a piece could be gilded, testers first file away a small part of the surface on an inconspicuous spot.",
- "surprise": "A plated piece can pass a touchstone test, because the streak only shows the surface; that is why testers nick a hidden spot first.",
+ "lesson": "The touchstone method (GIA Bench Tip; MFA CAMEO): a touchstone is a hard, black, fine-grained stone such as flint or Lydian stone. The piece is rubbed gently on it to leave a thin streak, and test needles with karat gold tips draw streaks next to it. Measured strengths of nitric acid test 14K and lower; aqua regia (one part nitric to three parts hydrochloric acid) tests higher karats. If the 10K streak dissolves and the unknown stays, the unknown is finer than 10K. If the tester suspects the item may not be gold, GIA says to cut a small notch in an unobtrusive place to expose fresh metal; a highly effervescent green reaction there means base metal and no further testing is needed.",
+ "surprise": "If a jeweller suspects a piece is not gold at all, they cut a tiny hidden notch first; a fizzing green reaction there means base metal.",
  "scenes": [
   {
    "type": "story",
@@ -166,13 +166,12 @@
   {
    "type": "statement",
    "kicker": "The twist",
-   "text": "A plated ring can pass the stone.",
+   "text": "Not gold? Cut a notch first.",
    "highlight": [
-    "plated",
-    "pass"
+    "notch"
    ],
    "riser": true,
-   "source": "Lang Antique Jewelry University",
+   "source": "GIA Bench Tip",
    "with": {
     "who": "tally",
     "expr": "surprised",
@@ -184,16 +183,16 @@
      "s": "riser"
     },
     {
-     "at": "plated",
+     "at": "notch",
      "s": "impact"
     },
     {
-     "at": "surface.",
+     "at": "fresh",
      "s": "whoosh"
     }
    ],
-   "visual_note": "Twist (about 25 s): a cutaway of the ring shows a thin gold skin over grey metal on 'plated'; the streak on the stone is drawn only from the gold skin on 'surface'.",
-   "say": "But here's the twist: a gold plated ring can pass this test, because the streak only shows the surface."
+   "visual_note": "Twist (about 25 s): an engraving tool cuts a tiny notch inside the band on 'notch', in a spot nobody sees; a 'fresh metal' arrow on 'fresh'.",
+   "say": "But here's the twist: if the jeweller suspects it isn't gold at all, they first cut a tiny notch in a hidden spot, to test fresh metal."
   },
   {
    "type": "story",
@@ -212,32 +211,32 @@
    ],
    "sfx": [
     {
-     "at": "nick",
+     "at": "drop",
      "s": "pop"
     },
     {
-     "at": "hidden",
-     "s": "whoosh"
+     "at": "green",
+     "s": "impact"
     },
     {
-     "at": "underneath",
+     "at": "over.",
      "s": "ding"
     }
    ],
-   "visual_note": "New visual: a tiny file nicks the inside of the band on 'nick'; a 'hidden spot' arrow on 'hidden'; the real metal colour peeks through on 'underneath', and a fresh streak is drawn from that spot.",
-   "say": "So testers first file a tiny nick in a hidden spot, to reach the metal underneath."
+   "visual_note": "New visual: one acid drop lands in the notch on 'drop'; it fizzes bright green on 'green' with a 'base metal' tag; a red X closes the test on 'over'. Gloved hand only.",
+   "say": "A drop of acid goes in. If it fizzes green, it's base metal, and the test is over."
   },
   {
    "type": "rows",
    "title": "How the touchstone works",
    "rows": [
     [
-     "1. Nick",
-     "A hidden spot"
+     "1. Notch",
+     "If in doubt, a hidden spot"
     ],
     [
      "2. Streak",
-     "On the black stone"
+     "Beside the test needles"
     ],
     [
      "3. Acid",
@@ -263,7 +262,7 @@
      "s": "ding"
     }
    ],
-   "say": "Remember: nick, streak, then acid. And acid is dangerous, so leave it to a jeweller."
+   "say": "Remember: notch, streak, then acid. And acid is dangerous, so leave it to a jeweller."
   },
   {
    "type": "end",
@@ -277,7 +276,7 @@
    "say": "I'm Tally. Stay curious, and stay golden."
   }
  ],
- "caption": "Jewellers test your gold by scratching it on a black stone.\n\nIt's called a touchstone: a hard, smooth black stone, usually a chert such as novaculite. The piece leaves a thin streak beside streaks from test needles of known karats. Measured strengths of nitric acid test 14K and lower, and aqua regia tests higher karats. If the 10K streak dissolves and the piece's streak stays, the piece is finer than 10K. The catch: a streak only shows the surface, and a plated piece can pass. So testers first file away a tiny spot where nobody will see it. Acids are dangerous: this is a job for a jeweller, not a kitchen table.\n\nSave this for the next time a jeweller tests your gold.\n\nFollow for a new gold story every day.",
+ "caption": "Jewellers test your gold by scratching it on a black stone.\n\nIt's called a touchstone: a hard, black, fine-grained stone such as flint or Lydian stone. The piece leaves a thin streak, and test needles tipped with gold of known karats draw streaks beside it. Measured strengths of nitric acid test 14K and lower, and aqua regia tests higher karats. If the 10K streak dissolves and the piece's streak stays, the piece is finer than 10K. And if a jeweller suspects it isn't gold at all, they cut a tiny notch in a hidden spot first: a fizzing green reaction there means base metal. Acids are dangerous: this is a job for a jeweller, not a kitchen table.\n\nSave this for the next time a jeweller tests your gold.\n\nFollow for a new gold story every day.",
  "hashtags": [
   "#gold",
   "#goldjewelry",
@@ -288,8 +287,10 @@
  "link": "https://www.goldtallyinternational.com/guides/how-to-spot-fake-gold-coins/?utm_source=instagram&utm_medium=social&utm_campaign=tally-touchstone",
  "sources": [
   "GIA's Jewelry Manufacturing Arts Instructors, 'Bench Tip #9: Use the Touchstone Method for Testing Purity in Karat Gold' (opened by A36 2026-12-23 via search then fetch): 'an age-old technique'; rub the piece 'gently back and forth on the testing stone to leave a thin, but clearly visible, metal sample'; test needles have 'a karat gold sample on its tip and the karat value stamped on the side'; 'Measured strengths of nitric acid are used to test for 14k and lower.'; 'Aqua regia, a mixture of one part nitric acid and three parts hydrochloric acid, is used to test higher karat purity'; 'The 10k sample has dissolved, but the unknown metal is still visible. This confirms the unknown metal is finer than 10k.'; 'away from solder joints'; 'make a small notch in an unobtrusive place on the jewelry to expose fresh metal'; 'Touchstone testing incorporates the use of acids, so pay close attention to safety.' https://www.gia.edu/articles/bench-tip-use-the-touchstone-method-for-testing-purity-karat-gold",
+  "MFA Boston CAMEO, 'Touchstone' (opened by A39 2026-12-23 via search then fetch): 'A hard, black, fine-grain stone that is composed of flint, Lydian stone, or basanite.'; 'the color of the streak is compared to reference streaks of known composition'. https://cameo.mfa.org/wiki/Touchstone",
+  "Science Museum Group, 'Black siliceous pebbles suitable for gold assaying as touchstones' (opened by A39 2026-12-23): 'Touchstones were the main means of assaying the quality of gold throughout history, but remain in use today.' https://collection.sciencemuseumgroup.org.uk/objects/co8641523/black-siliceous-pebbles-suitable-for-gold-assaying-as-touchstones-pebbles",
   "Lang Antique Jewelry University, 'Touchstone' (Mary, published 2023-02-28, modified 2023-09-11; opened 2026-12-23): 'A touchstone is a hard black stone with a smooth surface that can be used to test gold or silver for purity.'; 'generally a chert (Novaculite or Arkansas stone), but sometimes jasper is used'; 'compared to streaks of known alloys'; 'One must make sure that not only the surface of the item is tested as it could be gilded.'; 'filing away a small part of the surface on an inconspicuous spot (a destructive method)'. https://www.langantiques.com/university/touchstone/",
   "Ganoksin, 'Touchstone Method for Testing Karat Gold Purity' (GIA Jewelry Arts Instructors, updated 2016-12-16; opened 2026-12-23): same bench-tip text, 'The 10-karat sample has dissolved, but the unknown metal is still visible.'; 'close attention to safety and careful procedures are a must.' https://www.ganoksin.com/article/touchstone-method-testing-karat-gold-purity/"
  ],
- "notes": "Draft by A36, 2026-12-23 (14:07 Dhaka run, practical first per CEO decision 90 and task 202612230545), from backlog pitch 144 (top-ranked unused [practical] pitch with no draft). Sources opened this run by search then fetch (GIA, Lang, Ganoksin). Story (D82): a jeweller (hands only, never voiced) wants the karat of a ring with no stamp; obstacle: plating can pass; ending: a hidden nick, then the acid. Fact care: 'can pass the stone' rests on Lang ('could be gilded', test more than the surface); the filing step is Lang's ('inconspicuous spot'), GIA's notch is 'in an unobtrusive place ... to expose fresh metal'. GIA calls the method relatively nondestructive overall; Lang calls the filing step destructive, so the voice says only 'a tiny nick'. No date or ancient name for the method (GIA: only 'age-old'). Acid safety: Tally never says try this at home; rows scene says acids are dangerous, leave it to a jeweller (GIA and Ganoksin safety lines). Save line per task 202612221215. Link /guides/how-to-spot-fake-gold-coins/ (the only guide that names touchstone tests, and it covers plated tungsten fooling them). Distinct from 24.json (density), #70 (magnet), #145 (XRF). Visuals: scenes 3 to 7 need new visuals (visual_note); a 'touchstone' scene type with stone, streaks, needles, acid drop and nick would cover all five."
+ "notes": "Draft by A36, 2026-12-23 (14:07 Dhaka run, practical first per CEO decision 90 and task 202612230545), from backlog pitch 144 (top-ranked unused [practical] pitch with no draft). Sources opened this run by search then fetch (GIA, Lang, Ganoksin). Story (D82): a jeweller (hands only, never voiced) wants the karat of a ring with no stamp; obstacle: plating can pass; ending: a hidden nick, then the acid. Fact care: 'can pass the stone' rests on Lang ('could be gilded', test more than the surface); the filing step is Lang's ('inconspicuous spot'), GIA's notch is 'in an unobtrusive place ... to expose fresh metal'. GIA calls the method relatively nondestructive overall; Lang calls the filing step destructive, so the voice says only 'a tiny nick'. No date or ancient name for the method (GIA: only 'age-old'). Acid safety: Tally never says try this at home; rows scene says acids are dangerous, leave it to a jeweller (GIA and Ganoksin safety lines). Save line per task 202612221215. Link /guides/how-to-spot-fake-gold-coins/ (the only guide that names touchstone tests, and it covers plated tungsten fooling them). Distinct from 24.json (density), #70 (magnet), #145 (XRF). Visuals: scenes 3 to 7 need new visuals (visual_note); a 'touchstone' scene type with stone, streaks, needles, acid drop and nick would cover all five. A39 2026-12-23: Lang page refused to open for A39 (two tries), so nothing in the voice rests on it now: 'black' from CAMEO; plating twist ('a plated ring can pass') replaced by GIA's notch and 'highly effervescent green reaction indicates base metal, and no further testing is required'; 'file' became 'cut a notch' (GIA: engraving tool, small notch in an unobtrusive place to expose fresh metal); 'chert, novaculite' dropped from lesson and caption (Lang only)."
 }

@@ -99,8 +99,8 @@
      "s": "ding"
     }
    ],
-   "visual_note": "New visual: a handheld XRF tester (no brand) points at a ring on 'X-ray'; crossed-out scratch and acid-drop icons pop on 'scratch' and 'acid'; a '3 s' timer then a green '18K' reading on 'seconds'.",
-   "say": "Many labs and jewellers test gold with an X-ray tester called XRF. No scratch, no acid, a reading in seconds."
+   "visual_note": "New visual: a handheld XRF tester (no brand) points at a pendant on 'X-ray'; crossed-out scratch and acid-drop icons pop on 'scratch' and 'acid'; a green '18K' reading on 'seconds' (no timer figure: sources say only 'in seconds').",
+   "say": "Many jewellers test gold with an X-ray tester called XRF. No scratch, no acid, a reading in seconds."
   },
   {
    "type": "story",
@@ -158,7 +158,7 @@
     }
    ],
    "visual_note": "New visual: a 10K bar gets a precise gold coat sprayed on 'plating'; the tester reading flips to 18K on '18'; a 'plating?' tag stays grey and unticked on 'see'.",
-   "say": "A top gem lab warns: the right plating can make 10 karat gold read 18 karat. XRF may not even see the plating!"
+   "say": "A top gem lab warns: the right plating can make 10 karat gold read 18 karat, and the tester may not see it!"
   },
   {
    "type": "statement",
@@ -221,7 +221,7 @@
     }
    ],
    "visual_note": "New visual: a microscope eyepiece circle zooms to the pendant's edge on 'microscope'; worn spots with arrows where the yellow skin has rubbed away on 'rubbed off'; the paler metal underneath gets a '10K' tag on '10K'.",
-   "say": "Under the microscope, the lab found spots where the plating had rubbed off. Underneath, the gold tested 10 karat."
+   "say": "Under the microscope, you can spot where the plating has rubbed off. Underneath, the base tested 10 karat."
   },
   {
    "type": "rows",
@@ -286,5 +286,5 @@
   "GIA, Gems & Gemology, Summer 2025 (Vol. 61, No. 2), Lab Notes, 'Gold-Plated Gold', Carlos Bautista, GIA Carlsbad (opened by A36 2026-12-23 via search then fetch): 'one of the most reliable ways to analyze metal composition in the jewelry industry'; 'it can also detect thin plating when the top metal layer differs from the base layer'; 'a gold-plated rose gold item submitted as 14K'; 'the rose gold base tested 9K and the yellow gold layer tested 13.5K'; pendant 'submitted as 18K solid gold', base layer 'tested 10K', top layer 'tested 18K'; 'coating 10K gold with a precise amount of gold plating can alter the XRF results, identifying the alloy as 14K or 18K gold without detecting any of the plating'; 'depending on the thickness of the plating, false results can be obtained.'; 'visual observation under a microscope is essential to check for metal discoloration, plating damage'; Fig. 2 caption: 'Arrows show where the gold plating has rubbed off due to use.' https://www.gia.edu/gems-gemology/summer-2025-lab-notes-gold-plated-gold",
   "Evident (James Parker and Vladimir Vermus), 'Gold Analysis Testing Guide', 16 June 2026 (opened 2026-12-23 via search then fetch): 'XRF is a surface measurement.'; 'the analyzer sees only the surface layer'; 'Delivers multi-elemental results in seconds with no sample damage.'; 'XRF combined with density measurement is the recommended starting point for most operations.' https://ims.evidentscientific.com/en/insights/gold-testing-webinar"
  ],
- "notes": "Draft by A36, 2026-12-23 (16:07 Dhaka run, second practical draft per CEO decision 90 and P1 task 202612230545), from backlog pitch 145 (top unused [practical] with no draft). Sources opened this run by search then fetch (GIA lab note, Evident guide). Story (D82): a lab (hands only, never voiced) wants to confirm a pendant sent in as 18K solid; obstacle: plating can make XRF read high; ending: worn spots under the microscope, base tested 10K. Fact care: GIA says 'submitted as', not 'sold as', so the voice says 'sent to a gem lab'; never says a shop cheated. GIA does not say how the base was tested, only that it 'tested 10K' and that arrows show plating rubbed off by use: the voice says 'spots where the plating had rubbed off. Underneath, the gold tested 10K.' GIA also says XRF can detect thin plating when layers differ, so the voice says 'the right amount of gold plating' (GIA: 'a precise amount'). Evident's '15 microns' is a maker's figure: left out. 'Many labs and jewellers' rests on GIA ('one of the most reliable ways ... in the jewelry industry'); A39 may soften to 'Many jewellers'. Microscope from GIA, density from Evident. AZoM page opened but not used (sponsored, claims a plating alert). Save line per task 202612221215. Link: plated vs filled vs vermeil guide (A13's link idea; /guides/how-to-spot-fake-gold-bars/ has the XRF row and FAQ if A39 prefers). Distinct from 56.json (gold filled), #144 (touchstone), #70 (magnet). Visuals: hook prop (pendant slices to 18K skin over 10K core) and an 'xrf' scene type (tester, beam on outer layer, reading flip, microscope worn spots) would cover scenes 1, 3 to 7."
+ "notes": "Draft by A36, 2026-12-23 (16:07 Dhaka run, second practical draft per CEO decision 90 and P1 task 202612230545), from backlog pitch 145 (top unused [practical] with no draft). Sources opened this run by search then fetch (GIA lab note, Evident guide). Story (D82): a lab (hands only, never voiced) wants to confirm a pendant sent in as 18K solid; obstacle: plating can make XRF read high; ending: worn spots under the microscope, base tested 10K. Fact care: GIA says 'submitted as', not 'sold as', so the voice says 'sent to a gem lab'; never says a shop cheated. GIA does not say how the base was tested, only that it 'tested 10K' and that arrows show plating rubbed off by use: the voice says 'spots where the plating had rubbed off. Underneath, the gold tested 10K.' GIA also says XRF can detect thin plating when layers differ, so the voice says 'the right amount of gold plating' (GIA: 'a precise amount'). Evident's '15 microns' is a maker's figure: left out. 'Many labs and jewellers' rests on GIA ('one of the most reliable ways ... in the jewelry industry'); A39 may soften to 'Many jewellers'. Microscope from GIA, density from Evident. AZoM page opened but not used (sponsored, claims a plating alert). Save line per task 202612221215. Link: plated vs filled vs vermeil guide (A13's link idea; /guides/how-to-spot-fake-gold-bars/ has the XRF row and FAQ if A39 prefers). Distinct from 56.json (gold filled), #144 (touchstone), #70 (magnet). Visuals: hook prop (pendant slices to 18K skin over 10K core) and an 'xrf' scene type (tester, beam on outer layer, reading flip, microscope worn spots) would cover scenes 1, 3 to 7. A39 2026-12-23: every line checked against the GIA lab note (Fig. 2 caption: pendant submitted as 18K solid gold, base 10K, top 18K; arrows show plating rubbed off due to use) and Evident (surface measurement; seconds, no damage; XRF plus density). Softened 'Many labs and jewellers' to 'Many jewellers'; scene 5 trimmed to 21 words with 'plating' spoken once; scene 7 no longer says the lab 'found' spots with the microscope (GIA shows them in Fig. 2; microscope is 'essential to check for ... plating damage'); '3 s' timer removed."
 }
