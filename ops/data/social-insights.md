@@ -1,18 +1,21 @@
 # Social insights (A42): what to make more of
 
-Read by A13 (pitches), A36 (hooks and scripts), A39 (editing) and the writers (A02, A03) every run. Updated 2026-12-22. Evidence is still thin (73 measured reels); this page will change as the numbers come in.
+Read by A13 (pitches), A36 (hooks and scripts), A39 (editing) and the writers (A02, A03) every run. Updated 2026-12-23. Evidence is still thin (about 80 measured reels); this page will change as the numbers come in.
 
-## Top 5 per platform (decision 57, Postiz 22 Dec 10:49Z)
+## Top 5 per platform (decision 57, Postiz 23 Dec 10:50Z)
 | # | YouTube Shorts (views) | Instagram Reels (views) |
 |---|---|---|
 | 1 | 30 The king who paid a room full of gold: 1,152 | 35 Why white gold is not really white: 987 (1 save, 1 share) |
-| 2 | 38 These bacteria make solid gold to stay alive: 1,097 | 70 Rose gold isn't pink gold. The pink is copper.: 318 (1 share) |
-| 3 | 86 Gold under 1 gram can skip the UK hallmark: 85 | 78 The purest gold makes the worst everyday ring: 220 (1 share) |
-| 4 | 35 Why white gold is not really white: 61 | 94 Your 14K ring is allowed to be slightly under 14K: 220 in 11 h |
-| 5 | 92 His late wife's ring vanished for 8 years: 54 | 36 Fool's gold can hide real gold you cannot see: 180 |
-Rising: 86 is the best new Short since 38 (17 to 85 in a day), a practical rule, not a famous object. Award reels 85, 87, 90, 91, 93: 0 to 4 YouTube views each.
-Instagram saves and shares (30 days): every one came from a practical jewellery reel (35, 56, 63, 70, 78); none in the last 4 days. Instagram posts slots 4, 6, 7, 8 (and 9) only (D77, to 4 Jan). Per-slot median 20 to 22 Dec: slot 4 220, slot 8 122, two-part halves 39.
-TikTok: 0 views (posting is private, D74). Pinterest: 9 impressions in 7 days, 0 on tracked pins; no agent time until 4 Jan (D83).
+| 2 | 38 These bacteria make solid gold to stay alive: 1,100 | 94 Your 14K ring is allowed to be slightly under 14K: 323 |
+| 3 | 86 Gold under 1 gram can skip the UK hallmark: 97 | 70 Rose gold isn't pink gold. The pink is copper.: 318 (1 share) |
+| 4 | 105 The gold of Troy that vanished in 1945 (part 1): 95 in under 5 h | 78 The purest gold makes the worst everyday ring: 220 (1 share) |
+| 5 | 35 Why white gold is not really white: 61 | 36 Fool's gold / 86 UK hallmark: 180 each |
+Rising: 105 (Troy) is the fastest new Short since 38. Award reels (85, 87, 90, 91, 93): 1 to 11 YouTube views each; crowns and coins of 22 Dec (98, 99, 104): 1 to 8 so far.
+Instagram saves and shares (30 days): every one came from a practical jewellery reel (35, 56, 63, 70, 78); none since 20 Dec, so slot 4 adds a save line from 24 Dec (E23). Instagram posts slots 4, 6, 7, 8 (and 9) only (D77, to 4 Jan); from 24 Dec slots 4 and 6 are both practical (D90).
+TikTok: 0 views (D79 to 28 Dec). Pinterest: 17 impressions in 7 days, 0 on tracked image pins; no agent time until 4 Jan (D83).
+
+## Pattern: famous lost treasure (YouTube, normal slots 1, 2, 3, 5, 7; new 23 Dec, one Short so far)
+105 "The gold of Troy that vanished in 1945" (95 YouTube views in under 5 h) joins 30 (Inca ransom room, 1,152) and 76 (Tut's mask or coffin, 45). What they share: a name people already know and search (Troy, the Inca, Tutankhamun), gold that went missing or was paid, and a year or a question in the title. For the normal slots, prefer a famous name plus a disappearance or a mystery over a trophy, a crown fact or a coin record. As one reel, not two parts (D90). Still one data point: A42 rechecks 105 at 24 h on 24 Dec.
 
 ## Pattern: survival claim (YouTube; Shorts 30 and 38)
 Short 38 has no king, no person and no deal, yet it reached 989 YouTube views in 17 hours, as fast as Short 30. What the two share is the real pattern behind "king":
