@@ -1,1 +1,314 @@
-{}
+{
+ "id": "sample-112",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "practical",
+ "music": "rise",
+ "title": "That black mark under your gold isn't dirt",
+ "lesson": "Cutis (February 2026, 117(2):E12-E13, Ehlert, Delost and Delost): black dermographism is asymptomatic black discoloration on the skin caused by contact with metals, most commonly gold. Topical products (makeup, sunscreens, especially those with zinc oxide or titanium oxide, and toothpaste) can abrade metal, which deposits on the skin and looks black because the particles do not reflect light. It is not a hypersensitivity reaction, it is not permanent, and it can be prevented by avoiding contact between the product and the metal. In the case reported, a 30-year-old woman had black patches on both angles of her jaw that formed during the day and were gone the next morning; she used a physical sunscreen daily, but the patches appeared only when she wore gold hoop earrings.",
+ "surprise": "The black smudge under gold jewellery is specks of the metal itself, scraped off by makeup or sunscreen. It looks black because the tiny particles don't reflect light, and it's harmless, not an allergy.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "home",
+   "instant": true,
+   "prop": {
+    "type": "smudgering",
+    "pos": "left",
+    "size": 400,
+    "smudge_cue": "black",
+    "dirt_cue": "dirt.",
+    "metal_cue": "metal!"
+   },
+   "title": "That black mark under your gold isn't dirt.",
+   "highlight": [
+    "black mark",
+    "isn't dirt."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "black",
+     "s": "whoosh"
+    },
+    {
+     "at": "dirt.",
+     "s": "impact"
+    },
+    {
+     "at": "metal!",
+     "s": "ding"
+    }
+   ],
+   "say": "That black mark under your gold isn't dirt. It's tiny bits of metal!"
+  },
+  {
+   "type": "story",
+   "setting": "home",
+   "prop": {
+    "type": "magnifier",
+    "pos": "right"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "left",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "how",
+     "s": "pop"
+    },
+    {
+     "at": "skin?",
+     "s": "ding"
+    }
+   ],
+   "say": "So how does gold end up on your skin?"
+  },
+  {
+   "type": "blackmark",
+   "mode": "case",
+   "title": "A real case, from a skin journal",
+   "jaw_cue": "jaw,",
+   "hoop_cue": "hoop",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "Doctors",
+     "s": "whoosh"
+    },
+    {
+     "at": "jaw,",
+     "s": "impact"
+    },
+    {
+     "at": "hoop",
+     "s": "pop"
+    }
+   ],
+   "say": "Doctors wrote about a woman with black patches on her jaw, just by her gold hoop earrings."
+  },
+  {
+   "type": "blackmark",
+   "mode": "daynight",
+   "title": "Day, night, morning",
+   "day_cue": "day",
+   "morning_cue": "morning.",
+   "sun_cue": "sunscreen",
+   "gold_cue": "only",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "shrug",
+    "emote": "question"
+   },
+   "sfx": [
+    {
+     "at": "day",
+     "s": "whoosh"
+    },
+    {
+     "at": "morning.",
+     "s": "pop"
+    },
+    {
+     "at": "sunscreen",
+     "s": "pop"
+    },
+    {
+     "at": "only",
+     "s": "ding"
+    }
+   ],
+   "say": "The patches came during the day and were gone by morning. She wore sunscreen daily, but they only showed up with her gold earrings."
+  },
+  {
+   "type": "blackmark",
+   "mode": "scrape",
+   "title": "The clue",
+   "a_cue": "Makeup,",
+   "b_cue": "sunscreen,",
+   "c_cue": "toothpaste",
+   "scrape_cue": "scrape",
+   "land_cue": "land",
+   "light_cue": "reflect",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "Makeup,",
+     "s": "pop"
+    },
+    {
+     "at": "toothpaste",
+     "s": "pop"
+    },
+    {
+     "at": "scrape",
+     "s": "impact"
+    },
+    {
+     "at": "land",
+     "s": "whoosh"
+    },
+    {
+     "at": "reflect",
+     "s": "ding"
+    }
+   ],
+   "say": "Makeup, sunscreen, even toothpaste can scrape tiny bits off metal. The specks land on your skin and look black, because they don't reflect light."
+  },
+  {
+   "type": "blackmark",
+   "mode": "twist",
+   "camera": "punch",
+   "title": "Here's the twist",
+   "no_cue": "not",
+   "name_cue": "dermographism,",
+   "gold_cue": "often",
+   "metals": [
+    "Silver",
+    "Nickel",
+    "Zinc",
+    "Gold"
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point",
+    "emote": "idea"
+   },
+   "sfx": [
+    {
+     "at": "But",
+     "s": "riser"
+    },
+    {
+     "at": "not",
+     "s": "impact"
+    },
+    {
+     "at": "dermographism,",
+     "s": "whoosh"
+    },
+    {
+     "at": "gold!",
+     "s": "ding"
+    }
+   ],
+   "say": "But here's the twist: it's not an allergy. Doctors call it black dermographism, and it happens most often with gold!"
+  },
+  {
+   "type": "blackmark",
+   "mode": "apart",
+   "title": "Good to know",
+   "harm_cue": "harmless",
+   "perm_cue": "permanent.",
+   "apart_cue": "apart,",
+   "fade_cue": "fade.",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "harmless",
+     "s": "pop"
+    },
+    {
+     "at": "permanent.",
+     "s": "pop"
+    },
+    {
+     "at": "apart,",
+     "s": "whoosh"
+    },
+    {
+     "at": "fade.",
+     "s": "ding"
+    }
+   ],
+   "say": "It's harmless and it isn't permanent. Keep the product and the metal apart, and the marks fade."
+  },
+  {
+   "type": "blackmark",
+   "mode": "recap",
+   "title": "Black mark under your gold?",
+   "a_cue": "dirt,",
+   "b_cue": "allergy.",
+   "c_cue": "Keep",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "dirt,",
+     "s": "pop"
+    },
+    {
+     "at": "allergy.",
+     "s": "pop"
+    },
+    {
+     "at": "apart,",
+     "s": "ding"
+    },
+    {
+     "at": "dermatologist.",
+     "s": "coin"
+    }
+   ],
+   "say": "Not dirt, not an allergy. Keep makeup and gold apart, and if marks don't fade, see a dermatologist."
+  },
+  {
+   "type": "end",
+   "line": "Not dirt. Just gold, rubbed off",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "That black mark under your gold isn't dirt. It's tiny bits of metal.\n\nDoctors call it black dermographism: harmless black marks where metal touches the skin, most often gold. Makeup, sunscreens (especially those with zinc oxide or titanium oxide) and even toothpaste can scrape microscopic specks off the metal. The specks settle on the skin and look black because they don't reflect light. It isn't an allergy, and it isn't permanent. In a case reported in the journal Cutis in 2026, a woman's black patches appeared only when she wore gold hoop earrings and were gone by the next morning. Keeping the product and the metal apart prevents it. If marks don't fade, ask a dermatologist.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#goldjewelry",
+  "#jewelrytips",
+  "#goldearrings",
+  "#makeuptips"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/why-does-gold-turn-skin-green/?utm_source=instagram&utm_medium=social&utm_campaign=tally-black-mark",
+ "sources": [
+  "Ehlert B, Delost G, Delost R. 'Black Patches on the Angles of the Mandible', Cutis 2026 February;117(2):E12-E13, doi:10.12788/cutis.1365 (re-opened by the slot 4 builder 2026-12-23 via search then fetch, PDF); also: 'most commonly gold but also silver, nickel, zinc, lead, and aluminum'; earrings 'were near the black patches': 'Black dermographism is characterized by asymptomatic black discoloration on the skin caused by contact with various metals, most commonly gold'; 'Certain topical products (eg, makeup, sunscreens [especially those containing zinc oxide or titanium oxide], toothpaste) can abrade metal'; 'causing it to deposit on the skin and absorb light.'; 'These metallic particles have a black appearance as they do not reflect light.'; 'did not manifest with a hypersensitivity reaction.'; 'patients will not experience pruritus or erythema.'; 'The black discoloration is not permanent and can be prevented by avoiding contact between inciting products and metals.'; 'the patches will self-resolve if contact with the product is avoided.'; 'can mimic concerning skin disorders or poor hygiene'; 'a harmless reaction between gold and certain topical products'. Case: 30-year-old woman, 'ill-defined black patches on both mandibular angles', formed during the day and gone the next morning, gold hoop earrings, physical sunscreen daily, patches only with the gold earrings. https://cdn.mdedge.com/files/s3fs-public/issues/articles/CT117002012_e.pdf",
+  "Altmeyers Encyclopedia, 'Dermographism niger' (L98.8; updated 2020-10-29; re-opened 2026-12-23): 'Darkening of the skin due to abrasion of finest metal particles from rings, bracelets, etc. can be further intensified by powder particles lying on the skin.' https://www.altmeyers.org/en/dermatology/dermographism-niger-119058"
+ ],
+ "notes": "Built by slot 4, 2026-12-23, from READY draft 2026-12-22-black-mark-under-gold (practical). Builder searched, then fetched the Cutis PDF and Altmeyers; every voice line confirmed (Cutis: 'most commonly gold but also silver, nickel, zinc, lead, and aluminum'; earrings 'near the black patches'; patches formed during the day and were gone the next morning; physical sunscreen daily, patches only with the gold hoops). Voice kept as drafted. Statement and rows cards replaced by new scene type blackmark (case, daynight, scrape, twist, apart, recap) and new hook prop smudgering (gold band slides up and leaves a smudge, Dirt? tag crossed out, magnifier shows metal specks). The face in the case scene is a generic cartoon, no likeness."
+}
