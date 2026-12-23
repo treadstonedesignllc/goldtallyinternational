@@ -122,8 +122,8 @@ add("usd", "USD", "the USA", "Silver Price Today in the USA: Ounce, Gram, Sterli
              ("What is the spot price of sterling silver?", f"There is no separate spot market for sterling. Sterling silver is 92.5% silver, so its metal value is the spot price times 0.925: {fmt(SREF['oz'] * .925, 'USD')} per troy ounce and {fmt(per_g('USD', .925), 'USD')} per gram at the last reported price ({_d()}). A troy ounce is 31.1035 g, heavier than the 28.35 g ounce on a kitchen scale (see <a href='/guides/troy-ounce-vs-ounce/'>troy ounce vs ounce</a>). Buyers of used sterling pay below this metal value.")])
 
 # ---------- INR ----------
-add("inr", "INR", "India", "Silver Rate Today in India: 1 Kg, 10 Gram and 1 Gram (INR)",
-    "Silver rate today in India (per kg, 10 grams and gram, INR)",
+add("inr", "INR", "India", "Silver Rate Today in India: Per Gram, 10 g and Kg",
+    "Silver rate today in India (per gram, 10 grams and kg, INR)",
     "Silver rate today in rupees per gram, 10 grams and kilo, for 999 and 925 silver, with import duty explained and the date and source of every figure.",
     lambda: (f"<strong>Silver rate today in India: at the last reported price ({_d()}), the world price of silver converted to rupees was {fmt(per_g('INR'), 'INR')} per gram, "
              f"{fmt(per_g('INR') * 10, 'INR')} per 10 grams and {fmt(per_g('INR') * 1000, 'INR', 0)} per kilo of pure silver.</strong> "
@@ -225,11 +225,6 @@ add("sgd", "SGD", "Singapore", "Silver Price Today in Singapore: Per Ounce and K
     [("1 oz silver coin, 999", 31.1035, .999), ("1 kilo silver bar, 999", 1000, .999), ("925 silver bracelet, 25 g", 25, .925)],
     lambda: [("What is the silver price per ounce in Singapore today?", f"{fmt(SREF['oz'] * FX['rates']['SGD'], 'SGD')} per troy ounce of pure silver at the last reported price ({_d()}). The board shows the live figure."),
              ("Is silver GST exempt in Singapore?", "Investment-grade silver is: bars, ingots, wafers and approved coins of the required purity (Singapore Customs gives 99.9% bars as an example). Silver jewellery and collectible coins carry GST.")])
-
-# Dated description for the India page (A41, 23 Dec, queue row 142): built each day from the reference price.
-PAGES_[[x["slug"] for x in PAGES_].index("inr")]["ddesc"] = lambda: (
-    f"{SREF['updated'].strftime('%d %b').lstrip('0')}: silver {fmt(per_g('INR') * 1000, 'INR', 0)} a kg, {fmt(per_g('INR') * 10, 'INR')} per 10 g, {fmt(per_g('INR'), 'INR')} a gram (world price in rupees). "
-    "Live silver rate in India, with 15% import duty and GST.")
 
 # Dated description for the US page (A41, 21 Dec, queue row 137): built each day from the reference price.
 PAGES_[[x["slug"] for x in PAGES_].index("usd")]["ddesc"] = lambda: (
