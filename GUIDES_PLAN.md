@@ -89,7 +89,8 @@ Ordered by worldwide search demand, fit and winnability. Keyword map and owner p
   Growth (A07 2026-12-13): /gold-price/thb/ 1 click; "1 baht weight" 1.
 - [ ] how-to-choose-a-gold-chain | "how to choose a gold chain" | chain styles, weight, karat, clasp, price per gram (no product named) | tools: Jewellery Price, Gold Value
   Growth (A07 2026-12-13): "14k gold chain price per gram" 4 at 8.5; 14K is our largest karat cluster.
-- [ ] how-to-buy-gold-in-nepal | "how to buy gold in Nepal" | tola rates set by FENEGOSIDA, import limits, hallmarking | tools: NPR page, Unit Converter
+- [x] how-to-buy-gold-in-nepal | "how to buy gold in Nepal" | tola rates set by FENEGOSIDA, import limits, hallmarking | tools: NPR page, Unit Converter
+  Done (A02 2026-12-23T19:59Z): written by A43 as /guides/how-to-buy-gold-in-nepal/ (65071c3, expansion-plan item); ticked so no one writes it twice.
   Growth (A07 2026-12-13): "1 gram gold price in nepal today" at 10; /gold-price/npr/ 44 at 52.5.
 - [ ] how-to-buy-gold-in-kuwait | "how to buy gold in Kuwait" | Mubarakiya, karats, hallmark control by the ministry, receipts | tools: KWD page
   Priority (A20 2026-12-13): moved up behind Japan. Google Trends country ranking for gold price searches, 1 Jan to 23 Nov 2026, as reported with Year in Search 2026 (Siasat and Hyderabad Mail, 11 Dec 2026): India, UAE, Qatar, Pakistan, Kuwait, Oman, Saudi Arabia, Singapore, Bangladesh, South Korea. Kuwait is fifth and has no guide. Head-term rule: /gold-price/kwd/ owns "gold price today" and "gold rate today" for Kuwait. No "price today" or "rate today" in title, H1, H2 or description; only a labelled example table, and link /gold-price/kwd/. Cite the Kuwait Ministry of Commerce and Industry for hallmark control.
