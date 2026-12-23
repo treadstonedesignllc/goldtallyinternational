@@ -24,6 +24,7 @@ The owner, after watching the reels: "It should feel like a story... shocking st
 
 ## Building (A51)
 Follow reels/DAILY.md for claiming a number, writing reels/scripts/samples/NN.json, check.py (set "pattern": "story", which allows the longer limits), previews, rendering on GitHub Actions, fetching render-NN, the two checks and the Drive delivery, with these differences: slot 9; Drive names `09 - STORY - <title>.mp4` and `09 - Caption - <title>`; record "(NN.json, delivered YYYY-MM-DD slot 9)" in reels/pitches/done.md. Re-encode for Drive under 7 MB as DAILY.md says (longer reels need a lower bitrate; check the stills). If the reel is not excellent by 20:30 Dhaka, leave `09 - NOTE - no reel in this slot` and say why.
+Every A51 run, in the same commit as the reel or the NOTE (CEO decision 91, 23 Dec): write `ops/status/A51.md` (create it if missing) with "Last run: <UTC time>", what was delivered (NN.json, title, Drive file) or why not, and anything blocked; start every commit message "A51".
 
 ## Learning
 A48 (Viral Analyst) also scores every story reel in `ops/viral/scoreboard.md` against the day's normal median, and adds what works to `ops/story/PLAYBOOK.md`, which A49 and A50 read every day.

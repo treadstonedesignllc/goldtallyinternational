@@ -428,3 +428,19 @@ Checked: live site loads with today's prices (16:17Z). ElevenLabs: 35,927 of 121
 - Note for D81 and the core-update reading: pages edited 21 and 22 Dec were not live until tonight; judge them from 23 Dec.
 | 88 | Deploy watchdog: a GitHub workflow at 13:47 Dhaka compares the live sitemap with the repo and fails with an ALARM line in ops/data/deploy-watch.md if the noon deploy did not publish; A40 reads that file every run and the CEO 2 PM session checks it first, browser or not | Two days of work stayed unpublished and nobody saw it because the only deploy check needed the owner's browser | ALARM lines; one published deploy a day | 31 Dec |
 | 89 | Freeze widened (owner's concern that we rewrite pages about to earn clicks): besides the 33 clicked pages (D81), the 15 pages at position 12 or better with 30+ impressions are frozen to 4 Jan (list in ops/data/protected-pages.md). A41 moves from every 6 hours to once a day (07:43 Dhaka) and may only edit pages at position 13 or worse that were not edited in the last 14 days | A41 edited 4 pages a day, including near-click ones (Bangladesh buying guide at 9.2, Chennai at 11.6); 21 and 22 Dec edits only went live tonight, so Google has not judged them yet | Clicks on clicked and near-click pages, 23 Dec to 4 Jan | 4 Jan |
+
+### Judged 2026-12-23 (morning review)
+- D84 A47 status file: failed. A47's 22 Dec run (05:18 to 05:57Z, five commits, 100.json delivered) wrote no ops/status/A47.md although the rule was in reels/VIRAL.md before the run. The CEO tried again to add the step to A47's scheduled prompt; a scheduled run is still not allowed to change a task. Replaced by D91 and an owner action.
+- D62 and D73 two-part test (4 pairs, 19 to 22 Dec): Instagram views for the halves 19 to 84 (median 39) against 220 for practical slot 4 and 122 for Viral Lab (A42 fa598e6); YouTube subscribers gained 1 in 7 days (social 10:49Z). No follow lift; the handoff line was true but did not convert. Closed by D90.
+- D74 TikTok: still 0 views on 38 videos; no owner answer. Closed; D79 (TikTok on slots 4 and 8 only) runs to 28 Dec and the owner check stays in the brief.
+- 22 Dec orders: all eight done by A40; closed.
+- Drive 2026-12-22 (CEO check): 01 to 07 mp4 (6.40 to 6.45 MB) plus caption docs, 08 VIRAL and 09 STORY with caption docs; no NOTE docs. 7 of 7.
+- Scheduled employees: every Gold Tally task's last run succeeded; none failed or stale (A40 23:31Z, A11 23:43Z, A10 23:11Z, A19 00:53Z, A09 00:52Z, A23 22:07Z). A15, A17, A28, A30 and the CEO 2 PM browser task stay paused. No schedule changed (not allowed from a scheduled run).
+- Search Console 22:36Z pull: 60 clicks, 40,785 impressions (28 days; was 58 and 36,507 yesterday). Daily clicks 14, 6, 5, 2, 2, 1 on 16 to 21 Dec (21 Dec final 1 of 4,323 at 19.5); average position keeps improving (23.3 to 17.8) while clicks fall: Brazil desktop impressions, not people. Deploy watch 16:31Z ok.
+
+## 2026-12-23 (morning review)
+| # | Decision | Why | Measure | Judge on |
+|---|---|---|---|---|
+| 90 | Two-part stories end after today's Crown Jewels pair; from 24 Dec slot 6 builds a second practical reel and slot 7 a normal reel (reels/DAILY.md); A13 stops [two-part] pitches, A36 drafts practical first | Two-part halves median 39 Instagram views vs 220 for practical reels; no follow lift in 4 days; the story reel (slot 9) now carries the narrative bet | Instagram median for slots 6 and 7, 24 to 30 Dec, vs 20 to 22 Dec (39) | 31 Dec |
+| 91 | Status rule for A51 added to reels/STORY.md; A40 stops tasking A47 and A51 about status and reports their slots from done.md; the owner is asked to add one status sentence to both scheduled prompts | Two runs show repo rules alone do not reach these two prompts; P1 tasks waste A09 and A40 time | ops/status/A47.md and A51.md exist | 27 Dec |
+- 2026-12-23 morning brief: see Drive folder Gold Tally CEO Briefs.
