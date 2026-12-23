@@ -1097,6 +1097,7 @@ def _omr_block():
               '<p>VAT has applied in Oman since 16 April 2021 at a standard rate of 5% (<a href="https://taxsummaries.pwc.com/oman/corporate/other-taxes" rel="noopener" target="_blank">PwC Worldwide Tax Summaries</a>, last reviewed 7 July 2026). '
               'The VAT Law (Royal Decree No. 121/2020) zero-rates the supply of investment gold, silver and platinum (<a href="https://cms.law/en/omn/legal-updates/the-introduction-of-vat-in-the-sultanate-of-oman-a-brief-legal-guide" rel="noopener" target="_blank">CMS legal guide, 3 June 2021</a>). Jewellery is not on that zero-rated list, so expect 5% VAT on a jewellery bill; ask the dealer whether a bar or coin is sold as investment gold. '
               'The zero-rated lists updated from 1 October 2026 cover food, medical and veterinary products and did not change the 5% rate (<a href="https://www.pwc.com/m1/en/tax/documents/2026/oman-vat-rate-update-tax-news-alert-october-2026.pdf" rel="noopener" target="_blank">PwC alert, October 2026</a>).</p>'
+              '<p>Taking gold abroad: Oman sets no gram limit, but gold, gemstones and cash worth OMR 6,000 or more in total must be declared to Oman Customs when you leave or arrive. See <a href="/guides/leaving-oman-with-gold/">leaving Oman with gold</a>.</p>'
             + _GULF_LINKS)
 
 
