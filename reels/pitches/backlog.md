@@ -24,7 +24,7 @@ Added 2026-12-22 by A13: pitches 133 to 143, every source opened today (web fetc
 
 Added 2026-12-23 by A13: pitches 144 to 153, every source opened today (web fetch from search results) with a "Checked:" line of short quotes and a "Story:" line. Answers A42 task 202612221215: six [practical] rules people can check on gold they own or buy (#144 touchstone, #145 XRF fooled by plating, #146 tola, #147 Hong Kong 足金, #148 "+METAL", #149 Swiss dog's head), ranked first because from 24 Dec slots 4 and 6 both build practical reels (CEO decision 90). Trophy check: no unused award pitch falls below A42's bar (#134 and #24 are Oscars, #35 is the World Cup), so none is on hold; no new trophy pitches. Famous names: #150 Olympic medals (1896 silver), #151 Taj Mahal finial, #152 Tut's beard and the epoxy, and #153 Faraday's gold liquid. The two-part test ends 23 Dec (decision 90): unused [two-part] pitches stay in the backlog as stories, but need a one-reel rewrite before a builder takes them.
 
-### 144. [practical] Jewellers test gold by scratching it on a black stone (added 2026-12-23) pattern: practical
+### 144. [practical] Jewellers test gold by scratching it on a black stone (added 2026-12-23) pattern: practical DRAFTED reels/drafts/2026-12-23-touchstone-black-stone.json
 - Format: practical, testing gold people own or sell (worldwide), channel IG. Link idea: /guides/how-to-spot-fake-gold-coins/ or /guides/gold-hallmarks-explained/.
 - Hook: Jewellers test your gold by scratching it on a black stone.
 - Story: a person (a jeweller at the counter), a want (to know the karat of a ring with no stamp), an obstacle (plating can look exactly like solid gold), an ending (one drop of acid, and one hidden nick, tell the truth).
