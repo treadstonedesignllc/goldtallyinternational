@@ -1,1 +1,284 @@
-{}
+{
+ "id": "sample-115",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "slot": 7,
+ "pattern": "two-part",
+ "part": 2,
+ "pair": "114.json",
+ "music": "hype",
+ "title": "A man stole the Crown Jewels, and the King rewarded him (part 2)",
+ "lesson": "Thomas Blood's gang was caught on 9 May 1671 after the keeper's son came home unexpectedly and the alarm was raised. Blood would answer to none but the King. Charles II met him, pardoned him and gave him Irish lands worth £500 a year. The National Archives says it is not clear why he was treated so generously (perhaps a reward for previous services), and calls him the first and only man who attempted to steal the Crown Jewels.",
+ "surprise": "The man caught running off with the Crown Jewels was not punished: the King pardoned him and gave him land worth £500 a year, and even The National Archives cannot say why.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "museum",
+   "camera": "punch",
+   "title": "The Crown Jewels thief: did he get away?",
+   "highlight": [
+    "Crown",
+    "Jewels",
+    "away?"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "expr": "surprised",
+     "pose": "point",
+     "pos": "right"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Crown",
+     "s": "whoosh"
+    },
+    {
+     "at": "grabbed",
+     "s": "impact"
+    },
+    {
+     "at": "ran.",
+     "s": "whoosh2"
+    },
+    {
+     "at": "away?",
+     "s": "ding"
+    }
+   ],
+   "say": "Last time, a fake parson grabbed the Crown Jewels and ran. Did he get away?",
+   "prop": {
+    "type": "jewelcrown",
+    "pos": "left",
+    "size": 470,
+    "grab_cue": "grabbed",
+    "q_cue": "away?"
+   },
+   "instant": true
+  },
+  {
+   "type": "blood",
+   "mode": "alarm",
+   "title": "Bad timing",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "son_cue": "son",
+   "unexpected_cue": "unexpectedly,",
+   "alarm_cue": "alarm",
+   "sfx": [
+    {
+     "at": "son",
+     "s": "pop"
+    },
+    {
+     "at": "unexpectedly,",
+     "s": "impact"
+    },
+    {
+     "at": "alarm",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "No! The keeper's son turns up unexpectedly, and the alarm is raised."
+  },
+  {
+   "type": "blood",
+   "mode": "caught",
+   "title": "The chase",
+   "riser": true,
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "point"
+   },
+   "chased_cue": "chased",
+   "caught_cue": "caught.",
+   "sfx": [
+    {
+     "at": "chased",
+     "s": "whoosh"
+    },
+    {
+     "at": "caught.",
+     "s": "impact"
+    }
+   ],
+   "say": "Thomas Blood is chased down and caught."
+  },
+  {
+   "type": "blood",
+   "mode": "demand",
+   "title": "His one demand",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "point"
+   },
+   "none_cue": "none",
+   "king_cue": "King",
+   "sfx": [
+    {
+     "at": "none",
+     "s": "pop"
+    },
+    {
+     "at": "King",
+     "s": "ding"
+    }
+   ],
+   "say": "And he says: I'll answer to none but the King himself!"
+  },
+  {
+   "type": "blood",
+   "mode": "king",
+   "title": "The King",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "charles_cue": "Charles",
+   "meets_cue": "meets",
+   "sfx": [
+    {
+     "at": "Charles",
+     "s": "whoosh"
+    },
+    {
+     "at": "meets",
+     "s": "impact"
+    }
+   ],
+   "say": "It works! King Charles the Second really meets him."
+  },
+  {
+   "type": "blood",
+   "mode": "pardon",
+   "title": "The twist",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "get_cue": "get?",
+   "pardon_cue": "pardon,",
+   "ireland_cue": "Ireland",
+   "year_cue": "year!",
+   "sfx": [
+    {
+     "at": "pardon,",
+     "s": "impact"
+    },
+    {
+     "at": "Ireland",
+     "s": "whoosh"
+    },
+    {
+     "at": "year!",
+     "s": "coin"
+    }
+   ],
+   "say": "So what does he get? A pardon, and lands in Ireland worth five hundred pounds a year!"
+  },
+  {
+   "type": "blood",
+   "mode": "why",
+   "title": "But why?",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "think"
+   },
+   "why_cue": "Why",
+   "clear_cue": "clear.",
+   "maybe_cue": "Maybe",
+   "services_cue": "services.",
+   "sfx": [
+    {
+     "at": "Why",
+     "s": "pop"
+    },
+    {
+     "at": "clear.",
+     "s": "impact"
+    },
+    {
+     "at": "Maybe",
+     "s": "whoosh"
+    }
+   ],
+   "say": "Why so generous? The National Archives says it isn't clear. Maybe a reward for past services."
+  },
+  {
+   "type": "blood",
+   "mode": "only",
+   "title": "First and only",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "first_cue": "first",
+   "only_cue": "only",
+   "jewels_cue": "Jewels.",
+   "sfx": [
+    {
+     "at": "first",
+     "s": "pop"
+    },
+    {
+     "at": "only",
+     "s": "impact"
+    },
+    {
+     "at": "Jewels.",
+     "s": "ding"
+    }
+   ],
+   "say": "Blood was the first and only man who tried to steal the Crown Jewels."
+  },
+  {
+   "type": "end",
+   "line": "Caught, then rewarded",
+   "cta": "Follow for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "The man who grabbed the Crown Jewels was caught. Then the King rewarded him.\n\nOn 9 May 1671 the keeper's son came home unexpectedly, and the alarm was raised. Thomas Blood was chased and caught, and said he would answer to none but the King himself. King Charles II met him, pardoned him and gave him lands in Ireland worth £500 a year. The National Archives says it is not clear why Blood was treated so generously; perhaps it was a reward for earlier services. He was the first and only man who tried to steal the Crown Jewels.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#crownjewels",
+  "#toweroflondon",
+  "#history",
+  "#heist",
+  "#london"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-the-uk/?utm_source=instagram&utm_medium=social&utm_campaign=tally-crown-jewels-2",
+ "sources": [
+  "Historic UK, Ben Johnson, Colonel Blood and the theft of the Crown Jewels (modified 30 Nov 2023; opened 2026-12-22 by A36 and 2026-12-23 by the slot 7 builder via search then fetch): \"disguised as a 'parson' went to see the Crown Jewels and became friendly with Edwards\"; \"proposed a meeting between his wealthy nephew and Edward's daughter\"; \"On 9th May 1671, 'Parson Blood' arrived at 7am. with his 'nephew' and two other men.\"; \"The crown was flattened with the mallet and stuffed into a bag, and the orb stuffed down Blood's breeches.\"; \"Blood's brother-in-law Hunt tried to saw it in half!\"; \"Blood was arrested as he tried to leave the Tower by the Iron-Gate\"; \"I'll answer to none but the King himself\"; \"Blood was not only pardoned\"; \"was given Irish lands worth £500 a year\"; Edwards \"was rewarded by the King and lived to a ripe old age\". https://www.historic-uk.com/HistoryUK/HistoryofEngland/The-Theft-of-the-Crown-Jewels/",
+  "World History Encyclopedia, Mark Cartwright, Colonel Blood & the Theft of the Crown Jewels, 24 Feb 2022 (opened 2026-12-22 by A36 and 2026-12-23 by the slot 7 builder via search then fetch): \"Disguised as a clergyman\"; \"He first made sure that he became friendly with Talbot Edwards\"; \"suggesting a nephew of his would make a fine husband for Edwards' daughter\"; \"The day of the heist was 9 May, the time 7 am.\"; \"That the keeper was 77 years old\"; \"took a hammer to the crown in order to flatten it\"; \"Perrot put the orb down his trousers.\"; \"Halliwell applied a saw to the sceptre\"; keeper's son \"returned home from Flanders\"; \"King Charles did indeed meet Blood.\"; \"a full royal pardon for all past crimes and a grant for land in Ireland worth an annual income of £500\"; Edwards \"struggled to gain a pension until the very end of his life\". https://www.worldhistory.org/article/1953/colonel-blood--the-theft-of-the-crown-jewels/",
+  "The National Archives (UK), Education, The King, the Crown and the Colonel (opened 2026-12-22 by A36 and 2026-12-23 by the slot 7 builder via search then fetch): \"In 1671 Thomas Blood was the first and only man who attempted to steal them.\"; \"He even arranged a marriage between his 'nephew' and keeper Edward's daughter.\"; \"King Charles II visited Blood in the Tower in private.\"; \"Father and son were pardoned and Blood was given a pension in August of that year.\"; \"It is not clear why Thomas Blood was treated with such generosity.\" https://www.nationalarchives.gov.uk/education/resources/the-king-the-crown-the-colonel/",
+  "HISTORY, Irish adventurer \"Colonel Blood\" steals crown jewels, May 9, 1671 (updated 27 May 2025; opened 2026-12-22 by A36 and 2026-12-23 by the slot 7 builder via search then fetch): \"they were caught in the act when the keeper's son showed up unexpectedly, and an alarm went out to the Tower guard\"; \"One man shoved the Royal Orb down his breeches while Blood flattened the Crown with a mallet\"; \"Blood was brought before the king.\" https://www.history.com/this-day-in-history/captain-blood-steals-crown-jewels",
+  "The National Archives (UK), Education, Attempt to steal the Crown Jewels (newsletter of 9 May 1671, SP 29/289/187; opened 2026-12-22 by A36 and 2026-12-23 by the slot 7 builder via search then fetch, cross-check): \"one a Clergy habit\"; \"bound wounded and gagged Mr. Edwards\"; \"Mr Edwards son coming in and finding his father in that condition pursued\"; \"2 were taken about the Iron Gate\"; \"the first and only man who attempted to steal them\". https://www.nationalarchives.gov.uk/education/resources/significant-events/attempt-to-steal-the-crown-jewels/"
+ ],
+ "notes": "Built by the slot 7 run, 2026-12-23, from READY draft 2026-12-22-crown-jewels-blood-part-2.json (8.4), voice as drafted (A38 and A39 passes). Builder searched, then fetched Historic UK, WHE, TNA, HISTORY and History Hit: keeper's son turned up unexpectedly (HISTORY, WHE, History Hit); caught (all five, place differs, so none named); 'I'll answer to none but the King himself' (Historic UK verbatim); Charles II met him (all five); pardon (WHE, TNA, History Hit) and Irish lands worth £500 a year (Historic UK, WHE, History Hit); TNA: 'It is not clear why... Perhaps it was a reward for previous services' and 'first and only man who attempted to steal them'; crown bent back into shape (WHE). Seven statement cards replaced by new blood modes alarm, caught, demand, king, pardon, why, only; the hook reuses jewelcrown with a new q_cue red '?'. Music hype to match part 1."
+}
