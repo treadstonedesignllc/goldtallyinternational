@@ -1,68 +1,68 @@
 {
-  "updated": "2026-12-23T06:30:00Z",
-  "price_note": "Spot gold held steady near $3,600 an ounce in Asian trading on Wednesday 23 December, after rebounding on Tuesday from about $3,568, its lowest level this month, FXStreet reported.",
+  "updated": "2026-12-23T12:25:00Z",
+  "price_note": "Spot gold consolidated near $3,600 an ounce on Wednesday 23 December, above Tuesday's low of $3,568, FXStreet reported at 10:39 GMT, ahead of US inflation data due at 13:30 GMT.",
   "fundamental": {
     "score": -0.6,
     "confidence": "Medium"
   },
-  "headline": "Gold steadies near $3,600 after a monthly low as markets wait for US PCE inflation data",
-  "summary": "Spot gold held near $3,600 in Asian trading on Wednesday 23 December after touching about $3,568 on Tuesday, its lowest level this month, FXStreet reported, and Reuters reported that gold is on course for its steepest yearly loss since 2013, down 17%. Traders see more than an 80% chance of a Fed rate rise in January and about 60% for March, the 10-year Treasury yield is above 5% and the dollar is near a 21-month high; these weigh on gold, which pays no interest. Attacks on tankers near the Strait of Hormuz and on Saudi energy sites keep the risk to energy supply high, although Brent eased 0.5% to $93.42 after President Trump said there was no plan for new action against Iran. China's wholesale gold demand rose to 144 tonnes in November and its central bank added gold for a 25th month, the World Gold Council reported, while global gold ETFs had outflows. Bearish weight is 6 and bullish weight 3 out of 10, a reading of -0.6 with medium confidence, unchanged from the last run; the November PCE price index is due at 13:30 GMT today.",
+  "headline": "Gold holds near $3,600 above Tuesday's low as markets wait for US PCE inflation data at 13:30 GMT",
+  "summary": "Gold consolidated near $3,600 on Wednesday 23 December, above Tuesday's low of $3,568, FXStreet reported, with the November PCE price index and the third-quarter GDP estimate due at 13:30 GMT. Traders price around an 83% chance of another Fed rate rise in January, according to CME FedWatch as cited by FXStreet, after the Fed raised its target range to 4.00% to 4.25% this month and signalled two more quarter-point rises in 2027; Treasury yields above 5% and a dollar index near 106.25 also weigh on gold, which pays no interest. Brent fell 3.5% to $90.61 after President Trump said there were no immediate plans for further military action against Iran, TipRanks reported, while tanker incidents near the Strait of Hormuz and Iranian attacks on US targets keep supply risk in view. Global gold ETFs had outflows of US$1.6bn in November, while China's wholesale demand was strong and its central bank added gold for a 25th month, the World Gold Council reported. Bearish weight is 6 and bullish weight 3 out of 10, a reading of -0.6 with medium confidence, unchanged from the last run.",
   "factors": [
     {
       "name": "US interest rates",
       "direction": "bearish",
       "weight": 3,
-      "detail": "The CME FedWatch tool implies more than an 80% chance of a quarter-point Fed rate rise in January and roughly a 60% chance of another rise in March, FXStreet reported on 23 December, and Reuters cited 85% for January. The 10-year Treasury yield is near a two-week high above 5.0%, and Fed officials projected at least two more rate rises next year after raising the target range to 4.00% to 4.25% on 9 December. Higher rates and yields make interest-paying assets more attractive than gold, which pays no interest.",
+      "detail": "Traders are pricing around an 83% chance of another quarter-point Fed rate rise in January, according to CME FedWatch, FXStreet reported on 23 December. The Fed raised its target range by 25 basis points to 4.00% to 4.25% earlier this month and signalled two more quarter-point rises in 2027, and Kitco reported on 21 December that Treasury yields had breached 5%. Higher rates and yields make interest-paying assets more attractive than gold, which pays no interest.",
       "source": {
-        "title": "FXStreet: Gold holds steady near $3,600 as markets await US PCE inflation data",
-        "url": "https://www.fxstreet.com/news/gold-holds-steady-around-3-600-as-traders-look-to-us-inflation-data-for-fed-rate-cues-202612230348"
+        "title": "FXStreet: Gold consolidates near $3,600 ahead of US PCE inflation data",
+        "url": "https://www.fxstreet.com/news/gold-consolidates-near-3-600-ahead-of-us-pce-inflation-data-202612231039"
       }
     },
     {
       "name": "The US dollar",
       "direction": "bearish",
       "weight": 2,
-      "detail": "The dollar held near a 21-month high on Tuesday 22 December, Reuters reported. A strong dollar makes gold dearer for buyers using other currencies.",
+      "detail": "The dollar index traded around 106.25 on Wednesday, regaining some ground after two days of losses and just below last week's 21-month high of 106.65, FXStreet reported. A strong dollar makes gold dearer for buyers using other currencies.",
       "source": {
-        "title": "Reuters via Kitco: Gold extends losses as dollar firms ahead of US inflation data",
-        "url": "https://www.kitco.com/news/off-the-wire/2026-12-22/gold-extends-losses-dollar-firms-ahead-us-inflation-data"
+        "title": "FXStreet: Gold consolidates near $3,600 ahead of US PCE inflation data",
+        "url": "https://www.fxstreet.com/news/gold-consolidates-near-3-600-ahead-of-us-pce-inflation-data-202612231039"
       }
     },
     {
       "name": "Gold ETF flows",
       "direction": "bearish",
       "weight": 1,
-      "detail": "Global gold ETFs had outflows of US$1.6bn in November, ending a four-month run of inflows, and holdings fell 21 tonnes to 4,254 tonnes, the World Gold Council reported. North American funds lost US$1.1bn and European funds US$709mn, while Indian funds added about US$1bn. Outflows from funds reduce investment demand for gold.",
+      "detail": "Global gold ETFs had outflows of US$1.6bn in November, ending a four-month run of inflows, the World Gold Council reported. Outflows from funds reduce investment demand for gold.",
       "source": {
         "title": "World Gold Council: Gold ETF Flows, November 2026",
         "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12"
       }
     },
     {
-      "name": "Iran and attacks on Gulf energy",
+      "name": "Iran and the Strait of Hormuz",
       "direction": "bullish",
       "weight": 2,
-      "detail": "Iran's navy said an oil tanker hit a mine and caught fire east of the Strait of Hormuz, US Central Command said it disabled a commercial vessel trying to breach the blockade of Iran, and the Houthis claimed attacks on a Saudi gas plant in the Eastern Province, Aramco facilities in Riyadh and the Red Sea port of Jazan, FXStreet reported. At least four tankers were hit in separate attacks this week, Reuters reported, while President Trump said on Tuesday there was no plan for new action against Iran. The risk of wider fighting usually supports demand for safe assets.",
+      "detail": "Iran launched ballistic missile and drone attacks on US targets in Kuwait and Bahrain, a Qatari LNG carrier was damaged in the Gulf, several tanker incidents were reported in Hormuz, and the US warned that hostilities could escalate rapidly, Euronews reported. Iran's navy said a tanker hit a mine and caught fire east of the Strait, and US Central Command said it disabled a vessel trying to breach the blockade of Iran, Al Jazeera reported on 23 December. The risk of wider fighting usually supports demand for safe assets.",
       "source": {
-        "title": "FXStreet: Gold holds steady near $3,600 as markets await US PCE inflation data",
-        "url": "https://www.fxstreet.com/news/gold-holds-steady-around-3-600-as-traders-look-to-us-inflation-data-for-fed-rate-cues-202612230348"
+        "title": "Euronews: US warns hostilities with Iran may escalate rapidly as Iranian attacks and Hormuz clashes intensify",
+        "url": "https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-"
       }
     },
     {
       "name": "Oil prices",
       "direction": "neutral",
       "weight": 1,
-      "detail": "Brent crude fell 48 cents, or 0.5%, to $93.42 a barrel and WTI was 0.2% lower at $84.17 by 01:50 GMT on Wednesday, after both rose more than 3% on Tuesday, Reuters reported. Attacks on energy supply usually support demand for safe assets, while higher oil prices also feed the inflation worries that keep rate rise bets high, so the effect is mixed.",
+      "detail": "Brent crude fell 3.5% to $90.61 a barrel and WTI fell 3.4% to $81.47 on Wednesday morning, TipRanks reported, after President Trump said there were no immediate plans for further military action against Iran. Attacks on energy supply usually support demand for safe assets, while higher oil prices also feed the inflation worries that keep rate rise bets high, so the effect is mixed.",
       "source": {
-        "title": "Reuters via MyJoyOnline: Oil prices fall slightly after Trump says no Iran attack plan",
-        "url": "https://www.myjoyonline.com/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan/"
+        "title": "TipRanks: Stock Market Today, Dec. 23: Markets brace for November's PCE inflation report",
+        "url": "https://www.tipranks.com/news/stock-market-today-dec-23-markets-brace-for-novembers-pce-inflation-report"
       }
     },
     {
       "name": "China demand and central bank buying",
       "direction": "bullish",
       "weight": 1,
-      "detail": "Withdrawals from the Shanghai Gold Exchange, a measure of wholesale demand in China, rose to 144 tonnes in November, up 53% on the month and 71% on the year, the strongest November since 2021, and the People's Bank of China added 20 tonnes, its 25th straight monthly addition, bringing purchases from January to November to 149 tonnes, the World Gold Council reported. Chinese gold ETFs lost 8.5 tonnes. Steady central bank buying and strong physical demand support gold.",
+      "detail": "The World Gold Council reported strong wholesale gold demand in China in November, and Kitco reported that the People's Bank of China extended its gold buying to 25 straight months. Steady central bank buying and strong physical demand support gold.",
       "source": {
         "title": "World Gold Council: China gold market update, strong wholesale demand in November",
         "url": "https://www.gold.org/goldhub/gold-focus/2026/12/china-gold-market-update-strong-wholesale-demand-november"
@@ -72,31 +72,31 @@
   "news": [
     {
       "date": "2026-12-23",
-      "title": "Gold holds steady near $3,600 in Asian trade on Wednesday after rebounding from a monthly low of about $3,568",
+      "title": "Gold consolidates near $3,600 above Tuesday's low of $3,568 as traders price an 83% chance of a January Fed rise",
       "source": "FXStreet",
-      "url": "https://www.fxstreet.com/news/gold-holds-steady-around-3-600-as-traders-look-to-us-inflation-data-for-fed-rate-cues-202612230348",
+      "url": "https://www.fxstreet.com/news/gold-consolidates-near-3-600-ahead-of-us-pce-inflation-data-202612231039",
       "impact": "neutral",
-      "why": "Gold is steady before the PCE inflation data, while rate rise bets above 80% for January keep the cost of holding gold high."
+      "why": "Gold is steady before the PCE data, while high odds of a January rate rise keep the cost of holding gold high."
     },
     {
       "date": "2026-12-23",
-      "title": "Brent eases 0.5% to $93.42 after President Trump says there is no plan for new action against Iran",
-      "source": "Reuters via MyJoyOnline",
-      "url": "https://www.myjoyonline.com/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan/",
+      "title": "Brent falls 3.5% to $90.61 after President Trump says there are no immediate plans for further action against Iran",
+      "source": "TipRanks",
+      "url": "https://www.tipranks.com/news/stock-market-today-dec-23-markets-brace-for-novembers-pce-inflation-report",
       "impact": "neutral",
-      "why": "Less talk of new US action can ease the risk premium, while attacks on tankers this week keep supply worries alive."
+      "why": "Less talk of new US action can ease the risk premium, while lower fuel prices may ease headline inflation."
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Iran's navy says a tanker hit a mine east of the Strait of Hormuz and US forces disable a vessel trying to breach the blockade",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response",
+      "impact": "bullish",
+      "why": "Attacks on shipping keep the risk to energy supply high, which usually supports demand for safe assets."
     },
     {
       "date": "2026-12-22",
-      "title": "Spot gold falls nearly 1% to $3,583.49 by 12:38 GMT, its lowest since 2 December, and is set for its steepest yearly loss since 2013",
-      "source": "Reuters via Kitco",
-      "url": "https://www.kitco.com/news/off-the-wire/2026-12-22/gold-extends-losses-dollar-firms-ahead-us-inflation-data",
-      "impact": "bearish",
-      "why": "A dollar near a 21-month high and an 85% chance of a January Fed rise weigh on gold."
-    },
-    {
-      "date": "2026-12-22",
-      "title": "Iran fires missiles and drones at US targets in Kuwait and Bahrain and a Qatari LNG carrier is hit, as the US warns of rapid escalation",
+      "title": "Iran fires missiles and drones at US targets in Kuwait and Bahrain and a Qatari LNG carrier is damaged, as the US warns of rapid escalation",
       "source": "Euronews",
       "url": "https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-",
       "impact": "bullish",
@@ -104,19 +104,27 @@
     },
     {
       "date": "2026-12-22",
-      "title": "US consumer confidence falls to 92.2 in December, below a consensus of 101.6 and November's revised 102.4",
+      "title": "US consumer confidence falls to 92.2 in December from a revised 102.4 in November, below the consensus Kitco cited of 101.6",
       "source": "Kitco",
       "url": "https://www.kitco.com/news/article/2026-12-22/spot-gold-price-reclaims-3600oz-after-consumer-confidence-falls-922",
       "impact": "neutral",
       "why": "Weaker households can soften rate rise expectations, while inflation worries keep pressure on the Fed."
     },
     {
-      "date": "2026-12-21",
-      "title": "Spot gold falls 0.6% to $3,635.23 by 12:56 GMT on Monday as Williams says inflation pressures call for tighter policy",
-      "source": "Reuters via Kitco",
-      "url": "https://www.kitco.com/news/off-the-wire/2026-12-21/gold-falls-hawkish-fed-rate-outlook-ahead-us-inflation-data",
+      "date": "2026-12-22",
+      "title": "Gold breaks below $3,600 to its lowest level in nearly three weeks as Treasury yields climb and Fed rate rise bets persist",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-22/gold-breaks-below-3600-silver-sheds-25-treasury-yields-climb-fed-rate-hike",
       "impact": "bearish",
-      "why": "Signals of tighter Fed policy raise the cost of holding gold, which pays no interest."
+      "why": "Rising yields and rate rise bets raise the cost of holding gold, which pays no interest."
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Gold and silver ease as Treasury yields breach 5% before the PCE inflation data",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-21/gold-and-silver-prices-ease-treasury-yields-breach-5-investors-await-pce",
+      "impact": "bearish",
+      "why": "Yields above 5% make interest-paying assets more attractive than gold."
     }
   ],
   "calendar": [
@@ -150,16 +158,12 @@
     }
   ],
   "watch": [
-    "Gold near $3,600 after a monthly low of about $3,568 on Tuesday, with US markets closing early on Thursday 24 December and shut on Friday 25 December, which usually thins trade.",
-    "The November PCE price index and the third-quarter GDP third estimate at 13:30 GMT today, Wednesday 23 December, then the Fed minutes on 30 December.",
-    "More than an 80% chance of a January Fed rate rise, the 10-year yield above 5% and the dollar near a 21-month high.",
-    "Attacks on tankers near the Strait of Hormuz and on Saudi energy sites, the US blockade of Iran, and Brent near $93."
+    "The November PCE price index and the third-quarter GDP third estimate at 13:30 GMT today, Wednesday 23 December; FXStreet cited forecasts of core PCE easing to 0.2% on the month.",
+    "Around an 83% chance of a January Fed rate rise, Treasury yields above 5% and the dollar index near 106.25, just below its 21-month high.",
+    "Tanker incidents near the Strait of Hormuz, Iranian attacks on US targets in the Gulf and the US blockade of Iran, with Brent near $91.",
+    "US markets close early on Thursday 24 December and are shut on Friday 25 December, which usually thins trade, then the Fed minutes on 30 December."
   ],
   "history": [
-    {
-      "updated": "2026-12-08T12:20:00Z",
-      "fundamental": 0.0
-    },
     {
       "updated": "2026-12-08T18:20:00Z",
       "fundamental": 0.0
@@ -394,6 +398,10 @@
     },
     {
       "updated": "2026-12-23T06:30:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-23T12:25:00Z",
       "fundamental": -0.6
     }
   ]
