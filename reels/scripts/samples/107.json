@@ -11,19 +11,68 @@
    "type": "story",
    "setting": "stadium",
    "camera": "punch",
-   "prop": {"type": "silvermedal", "pos": "left", "size": 460, "silver_cue": "silver!", "year_cue": "first"},
+   "prop": {
+    "type": "silvermedal",
+    "pos": "left",
+    "size": 460,
+    "silver_cue": "silver!",
+    "year_cue": "first"
+   },
    "title": "The first Olympic champions won silver, not gold.",
-   "highlight": ["silver,", "gold."],
-   "characters": [{"who": "tally", "pos": "right", "expr": "surprised", "pose": "point"}],
-   "sfx": [{"at": "The", "s": "whoosh"}, {"at": "gold.", "s": "impact"}, {"at": "silver!", "s": "pop"}],
-   "say": "The first modern Olympic champions didn't win gold. They won silver!"
+   "highlight": [
+    "silver,",
+    "gold."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "The",
+     "s": "whoosh"
+    },
+    {
+     "at": "gold.",
+     "s": "impact"
+    },
+    {
+     "at": "silver!",
+     "s": "pop"
+    }
+   ],
+   "say": "The first modern Olympic champions didn't win gold. They won silver!",
+   "instant": true
   },
   {
    "type": "story",
    "setting": "stadium",
-   "characters": [{"who": "tally", "pos": "center", "expr": "thinking", "pose": "think", "emote": "question"}],
-   "bubble": {"who": "tally"},
-   "sfx": [{"at": "So", "s": "pop"}, {"at": "1896.", "s": "whoosh2"}],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "So",
+     "s": "pop"
+    },
+    {
+     "at": "1896.",
+     "s": "whoosh2"
+    }
+   ],
    "say": "So where was the gold? Let's go back to Athens, in 1896."
   },
   {
@@ -34,9 +83,31 @@
    "silver_cue": "silver",
    "olive_cue": "olive",
    "diploma_cue": "diploma.",
-   "with": {"who": "tally", "expr": "confident", "pose": "explain"},
-   "sfx": [{"at": "first", "s": "whoosh"}, {"at": "silver", "s": "coin"}, {"at": "olive", "s": "pop"}, {"at": "diploma.", "s": "ding"}],
-   "say": "At the first modern Games, each winner got a silver medal, an olive branch and a diploma."
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "first",
+     "s": "whoosh"
+    },
+    {
+     "at": "silver",
+     "s": "coin"
+    },
+    {
+     "at": "olive",
+     "s": "pop"
+    },
+    {
+     "at": "diploma.",
+     "s": "ding"
+    }
+   ],
+   "say": "At the first modern Games, each winner got a silver medal, an olive branch and a diploma.",
+   "hold": 0.8
   },
   {
    "type": "olympia",
@@ -45,8 +116,29 @@
    "second_cue": "Second",
    "laurel_cue": "laurel",
    "no_cue": "No",
-   "with": {"who": "tally", "expr": "surprised", "pose": "point"},
-   "sfx": [{"at": "Second", "s": "whoosh2"}, {"at": "bronze", "s": "coin"}, {"at": "laurel", "s": "pop"}, {"at": "No", "s": "impact"}],
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "Second",
+     "s": "whoosh2"
+    },
+    {
+     "at": "bronze",
+     "s": "coin"
+    },
+    {
+     "at": "laurel",
+     "s": "pop"
+    },
+    {
+     "at": "No",
+     "s": "impact"
+    }
+   ],
    "say": "Second place got a bronze or copper medal and a laurel branch. Third place? No medal at all!"
   },
   {
@@ -55,8 +147,25 @@
    "title": "Why no gold?",
    "gold_cue": "gold?",
    "cost_cue": "expensive.",
-   "with": {"who": "tally", "expr": "thinking", "pose": "explain"},
-   "sfx": [{"at": "gold?", "s": "ding"}, {"at": "considered", "s": "whoosh"}, {"at": "expensive.", "s": "impact"}],
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "gold?",
+     "s": "ding"
+    },
+    {
+     "at": "considered",
+     "s": "whoosh"
+    },
+    {
+     "at": "expensive.",
+     "s": "impact"
+    }
+   ],
    "say": "Why no gold? Back then, gold was considered too expensive."
   },
   {
@@ -66,10 +175,40 @@
    "title": "Paris, 1900: anything goes",
    "place_cue": "Paris,",
    "cup_cue": "trophies",
-   "horse_cue": "bronze",
-   "kg_cue": "horse!",
-   "with": {"who": "tally", "expr": "surprised", "pose": "cheer", "emote": "idea"},
-   "sfx": [{"at": "twist.", "s": "riser"}, {"at": "Paris,", "s": "whoosh"}, {"at": "trophies", "s": "pop"}, {"at": "bronze", "s": "impact"}, {"at": "horse!", "s": "ding"}],
+   "horse_cue": "given",
+   "kg_cue": "22",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer",
+    "emote": "idea"
+   },
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "riser"
+    },
+    {
+     "at": "Paris,",
+     "s": "whoosh"
+    },
+    {
+     "at": "trophies",
+     "s": "pop"
+    },
+    {
+     "at": "given",
+     "s": "impact"
+    },
+    {
+     "at": "22",
+     "s": "ding"
+    },
+    {
+     "at": "horse!",
+     "s": "pop"
+    }
+   ],
    "say": "Here's the twist. In Paris, in 1900, some winners got trophies or cups instead. One winning swimmer was given a 22 kilo bronze statue of a horse!"
   },
   {
@@ -81,30 +220,97 @@
    "silver_cue": "silver",
    "bronze_cue": "bronze",
    "solid_cue": "entirely",
-   "with": {"who": "tally", "expr": "happy", "pose": "cheer"},
-   "sfx": [{"at": "Gold", "s": "whoosh"}, {"at": "1904.", "s": "impact"}, {"at": "silver", "s": "coin"}, {"at": "bronze", "s": "coin"}, {"at": "entirely", "s": "ding"}],
-   "say": "Gold for first place finally arrived at St Louis, in 1904. With silver for second and bronze for third. And those gold medals were made entirely of gold!"
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "Gold",
+     "s": "whoosh"
+    },
+    {
+     "at": "1904.",
+     "s": "impact"
+    },
+    {
+     "at": "silver",
+     "s": "coin"
+    },
+    {
+     "at": "bronze",
+     "s": "coin"
+    },
+    {
+     "at": "entirely",
+     "s": "ding"
+    }
+   ],
+   "say": "Gold for first place finally arrived at St Louis, in 1904. With silver for second and bronze for third. And those gold medals were made entirely of gold!",
+   "hold": 0.5
   },
   {
    "type": "story",
    "setting": "stadium",
-   "prop": {"type": "silvermedal", "pos": "left", "size": 460, "start_silver": true, "olive_cue": "golden"},
+   "prop": {
+    "type": "silvermedal",
+    "pos": "left",
+    "size": 460,
+    "start_silver": true,
+    "olive_cue": "golden"
+   },
    "title": "Champions, with no gold medal.",
-   "highlight": ["no", "gold"],
-   "characters": [{"who": "tally", "pos": "right", "expr": "happy", "pose": "cheer", "emote": "idea"}],
-   "sfx": [{"at": "So", "s": "whoosh"}, {"at": "golden", "s": "ding"}, {"at": "medal.", "s": "pop"}],
+   "highlight": [
+    "no",
+    "gold"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "happy",
+     "pose": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "So",
+     "s": "whoosh"
+    },
+    {
+     "at": "golden",
+     "s": "ding"
+    },
+    {
+     "at": "medal.",
+     "s": "pop"
+    }
+   ],
    "say": "So the very first Olympic champions were golden in everything but their medal."
   },
   {
    "type": "end",
    "line": "The first champions won silver",
    "cta": "Follow Tally for a new gold story every day",
-   "with": {"who": "tally", "expr": "happy", "pose": "wave"},
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
    "say": "I'm Tally. Stay curious, and stay golden."
   }
  ],
  "caption": "The first modern Olympic champions didn't win gold. They won silver.\n\nAt Athens 1896, first place was awarded a silver medal, an olive branch and a diploma. Second place got a bronze or copper medal and a laurel branch, and third place got no medal at all: gold was considered too expensive. At Paris 1900 some athletes received trophies or cups instead of medals, and one winning swimmer received a 22 kilo bronze statue of a horse. Gold, silver and bronze for first, second and third began at St Louis 1904, and those gold medals were made entirely of gold. The last solid gold Olympic medals were awarded at Stockholm in 1912.\n\nFollow for a new gold story every day.",
- "hashtags": ["#gold", "#olympics", "#history", "#didyouknow", "#goldfacts", "#sportshistory"],
+ "hashtags": [
+  "#gold",
+  "#olympics",
+  "#history",
+  "#didyouknow",
+  "#goldfacts",
+  "#sportshistory"
+ ],
  "link": "https://www.goldtallyinternational.com/guides/gold-karats-explained/?utm_source=instagram&utm_medium=social&utm_campaign=tally-first-olympic-silver",
  "sources": [
   "Olympics.com, Athens 1896 medal design (opened 2026-12-23 via search then fetch): 'First place winners were awarded a silver medal, an olive branch and a diploma.'; 'Those in second place were given a bronze/copper medal, a branch of laurel and a diploma.' https://olympics.com/en/olympic-games/athens-1896/medal-design",
