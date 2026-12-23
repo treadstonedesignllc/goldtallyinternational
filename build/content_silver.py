@@ -122,17 +122,18 @@ add("usd", "USD", "the USA", "Silver Price Today in the USA: Ounce, Gram, Sterli
              ("What is the spot price of sterling silver?", f"There is no separate spot market for sterling. Sterling silver is 92.5% silver, so its metal value is the spot price times 0.925: {fmt(SREF['oz'] * .925, 'USD')} per troy ounce and {fmt(per_g('USD', .925), 'USD')} per gram at the last reported price ({_d()}). A troy ounce is 31.1035 g, heavier than the 28.35 g ounce on a kitchen scale (see <a href='/guides/troy-ounce-vs-ounce/'>troy ounce vs ounce</a>). Buyers of used sterling pay below this metal value.")])
 
 # ---------- INR ----------
-add("inr", "INR", "India", "Silver Rate Today in India: Per Gram, 10 g and Kg",
-    "Silver rate today in India (per gram, 10 grams and kg, INR)",
+add("inr", "INR", "India", "Silver Rate Today in India: 1 Kg, 10 Gram and 1 Gram (INR)",
+    "Silver rate today in India (per kg, 10 grams and gram, INR)",
     "Silver rate today in rupees per gram, 10 grams and kilo, for 999 and 925 silver, with import duty explained and the date and source of every figure.",
     lambda: (f"<strong>Silver rate today in India: at the last reported price ({_d()}), the world price of silver converted to rupees was {fmt(per_g('INR'), 'INR')} per gram, "
              f"{fmt(per_g('INR') * 10, 'INR')} per 10 grams and {fmt(per_g('INR') * 1000, 'INR', 0)} per kilo of pure silver.</strong> "
-             "Prices in Indian shops and on MCX sit above this because of the 15% import duty and GST. The board below updates live with the time of each price."),
-    [f"<strong>Import duty on silver is 15%.</strong> On 13 May 2026 India raised the import tariff on gold and silver to 15%, made up of a 10% basic customs duty and a 5% Agriculture Infrastructure and Development Cess, reversing the 2024 duty cuts ({A('https://www.kitco.com/news/article/2026-05-13/indias-15-import-tariffs-gold-and-silver-will-impact-precious-metals-demand', 'Kitco, 13 May 2026')}; {A('https://www.businesstoday.in/latest/economy/story/india-hikes-gold-silver-import-duty-to-15-to-curb-imports-but-industry-warns-grey-marketers-may-531170-2026-05-13', 'Business Today')}). So the Indian silver rate is roughly the world price in rupees plus that duty, plus GST and the dealer's margin.",
-     f"Indian silver is quoted per kilogram on MCX and by bullion dealers, and per 10 grams or per gram in shops. A shop price per gram also carries 3% GST ({A('https://gstcouncil.gov.in/sites/default/files/2024-02/sectoral-fq-gems-jewellery.pdf', 'GST Council, Gems and Jewellery FAQ')}) and the shop's margin, so it sits above the bullion rate per kilogram divided by 1,000.",
+             f"Add the 15% import duty and it is about {fmt(per_g('INR') * 1000 * 1.15, 'INR', 0)} per kilo; 3% GST on a sale takes that to about {fmt(per_g('INR') * 1000 * 1.15 * 1.03, 'INR', 0)} (our calculation, not a quoted rate). "
+             "Dealer and MCX prices differ from this by the dealer's margin and the tariff value customs uses. The board below updates live with the time of each price."),
+    [f"<strong>Import duty on silver is 15%.</strong> On 13 May 2026 India raised the import tariff on gold and silver to 15%, made up of a 10% basic customs duty and a 5% Agriculture Infrastructure and Development Cess, reversing the 2024 duty cuts ({A('https://www.kitco.com/news/article/2026-05-13/indias-15-import-tariffs-gold-and-silver-will-impact-precious-metals-demand', 'Kitco, 13 May 2026')}; {A('https://www.businesstoday.in/latest/economy/story/india-hikes-gold-silver-import-duty-to-15-to-curb-imports-but-industry-warns-grey-marketers-may-531170-2026-05-13', 'Business Today')}). So the Indian silver rate is roughly the world price in rupees plus that duty, plus GST and the dealer's margin. Gold carries the same 15% import tariff; for what a traveller may bring in, see <a href='/guides/bringing-gold-to-india-from-abroad/'>how much gold you can bring to India</a>.",
+     f"Indian silver is quoted per kilogram on MCX and by bullion dealers, and per 10 grams or per gram in shops. A shop price per gram also carries 3% GST ({A('https://gstcouncil.gov.in/sites/default/files/2024-02/sectoral-fq-gems-jewellery.pdf', 'GST Council, Gems and Jewellery FAQ')}) and the shop's margin, so it sits above the bullion rate per kilogram divided by 1,000. If you are choosing between the two metals, see <a href='/guides/how-to-buy-silver-vs-gold/'>silver vs gold</a>.",
      "Silver jewellery and articles are commonly 925 (sterling) or 999; the board's rows give the silver value per gram of each grade."],
     [("10 g silver coin, 999", 10, .999), ("100 g silver bar, 999", 100, .999), ("1 kg silver bar, 999", 1000, .999), ("Silver anklets (payal) pair, 50 g, 925", 50, .925)],
-    lambda: [("What is the silver rate per kg in India today?", f"The world price of silver converted to rupees was {fmt(per_g('INR') * 1000, 'INR', 0)} per kilo at the last reported price ({_d()}). Dealer and MCX prices are higher because they include the 15% import duty; GST is added on a sale."),
+    lambda: [("What is the silver rate per kg in India today?", f"The world price of silver converted to rupees was {fmt(per_g('INR') * 1000, 'INR', 0)} per kilo at the last reported price ({_d()}). With the 15% import duty that is about {fmt(per_g('INR') * 1000 * 1.15, 'INR', 0)}, and about {fmt(per_g('INR') * 1000 * 1.15 * 1.03, 'INR', 0)} with 3% GST (our calculation). Dealer and MCX prices also carry a margin and use the customs tariff value, so they differ from this."),
              ("What is the 1 gram silver rate in India?", f"{fmt(per_g('INR'), 'INR')} per gram of pure silver and {fmt(per_g('INR', .925), 'INR')} per gram of 925 silver, world price in rupees, at the last reported price ({_d()}), before duty and GST.")])
 
 # ---------- PKR ----------
@@ -224,6 +225,11 @@ add("sgd", "SGD", "Singapore", "Silver Price Today in Singapore: Per Ounce and K
     [("1 oz silver coin, 999", 31.1035, .999), ("1 kilo silver bar, 999", 1000, .999), ("925 silver bracelet, 25 g", 25, .925)],
     lambda: [("What is the silver price per ounce in Singapore today?", f"{fmt(SREF['oz'] * FX['rates']['SGD'], 'SGD')} per troy ounce of pure silver at the last reported price ({_d()}). The board shows the live figure."),
              ("Is silver GST exempt in Singapore?", "Investment-grade silver is: bars, ingots, wafers and approved coins of the required purity (Singapore Customs gives 99.9% bars as an example). Silver jewellery and collectible coins carry GST.")])
+
+# Dated description for the India page (A41, 23 Dec, queue row 142): built each day from the reference price.
+PAGES_[[x["slug"] for x in PAGES_].index("inr")]["ddesc"] = lambda: (
+    f"{SREF['updated'].strftime('%d %b').lstrip('0')}: silver {fmt(per_g('INR') * 1000, 'INR', 0)} a kg, {fmt(per_g('INR') * 10, 'INR')} per 10 g, {fmt(per_g('INR'), 'INR')} a gram (world price in rupees). "
+    "Live silver rate in India, with 15% import duty and GST.")
 
 # Dated description for the US page (A41, 21 Dec, queue row 137): built each day from the reference price.
 PAGES_[[x["slug"] for x in PAGES_].index("usd")]["ddesc"] = lambda: (
