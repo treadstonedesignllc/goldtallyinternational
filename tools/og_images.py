@@ -81,6 +81,18 @@ def mark_art(mark, sub="14 karat · 58.5%"):
                    "0 0 400 225", cls="")
 
 
+def coin_weight_art(weight, sub):
+    """A plain gold coin with a milled rim and its weight, beside a pan of a balance; our own drawing, no mint's design (A14, 23 Dec)."""
+    ticks = "".join(f'<line x1="200" y1="34" x2="200" y2="42" stroke="#A8822F" stroke-width="3" transform="rotate({i*10} 200 112)"/>' for i in range(36))
+    return art.svg("gsv", '<defs><radialGradient id="gsvg" cx="0.4" cy="0.35" r="0.75"><stop offset="0" stop-color="#F1DC9E"/>'
+                   '<stop offset="1" stop-color="#B38A35"/></radialGradient></defs>'
+                   '<circle cx="200" cy="112" r="80" fill="url(#gsvg)"/>' + ticks +
+                   '<circle cx="200" cy="112" r="64" fill="none" stroke="#8A6A24" stroke-width="2.5"/>'
+                   f'<text x="200" y="126" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="700" font-size="40" fill="#3A2C0E">{weight}</text>'
+                   f'<text x="200" y="218" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="600" font-size="18" fill="#C9A24B">{sub}</text>',
+                   "0 0 400 225", cls="")
+
+
 def locker_art():
     """A wall of safe deposit lockers, one open with a gold bar inside; our own drawing, no bank's design (A14, 21 Dec)."""
     doors = "".join(f'<rect x="{70+c*66}" y="{24+r*60}" width="58" height="52" rx="6" fill="none" stroke="#C9A24B" stroke-width="3"/>'
@@ -142,6 +154,8 @@ def describe(p, guides):
             return "Guide · Karats and purity", f'{g["minutes"]} min read · {human(g["date"])}', mark_art("585"), "ink big"
         if g and parts[1] == "14k-gold-stamp-meaning":  # the 14K stamp itself, with its 585 fineness (A14, 22 Dec)
             return "Guide · Hallmarks and stamps", f'{g["minutes"]} min read · {human(g["date"])}', mark_art("14K", "585 · 58.5% gold"), "ink big"
+        if g and parts[1] == "sovereign-gold-weight":  # coin weight and pure gold content as the guide states them (A14, 23 Dec)
+            return "Guide · Coins and weights", f'{g["minutes"]} min read · {human(g["date"])}', coin_weight_art("7.98 g", "22K · 7.322 g pure gold"), "ink big"
         if g and parts[1].startswith("how-to-buy-gold-in-") and g["kind"] != "dubai" and parts[1] != "how-to-buy-gold-in-instalments":
             # country buying guides read "Buying gold", not the art kind's label such as "Hallmarks and testing" (A14, 22 Dec)
             kick = ("How-to guide" if g["cat"] == "howto" else "Guide") + " · Buying gold"
