@@ -1,0 +1,489 @@
+{
+ "id": "story-2026-12-23",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "story",
+ "slot": 9,
+ "date": "2026-12-23",
+ "music": "cinematic",
+ "music_acts": {
+  "1": "cinematic: warm, hopeful jungle dawn with a hint of unease; one dark low note on 'real'",
+  "2": "rise: driving percussion as the numbers and the stock climb, rotors and a ticking pulse in the helicopter scene, cut to silence on 'he falls', then low drones through the crash and the verdict",
+  "3": "cinematic, slow and hollow: a lonely theme over the dust and the missing man; last note rings out on 'belief'"
+ },
+ "title": "$6 billion of gold that never existed",
+ "title_options": [
+  {
+   "text": "$6 billion of gold that never existed",
+   "pick": true
+  },
+  {
+   "text": "He fell from a helicopter. Then the gold vanished",
+   "pick": false
+  },
+  {
+   "text": "The gold mine that was only dust",
+   "pick": false
+  }
+ ],
+ "on_screen_hook": "$6 billion of gold that never existed",
+ "lesson": "In the 1990s the Calgary company Bre-X claimed up to 70 million ounces of gold at Busang, Borneo, and reached a market value above C$6 billion. In March 1997 geologist Michael de Guzman fell from a helicopter; tests then found insignificant gold, and in May 1997 independent experts found the samples had been salted with gold dust. Shares fell to six cents; nobody was criminally convicted.",
+ "surprise": "One of the biggest gold finds ever announced was built on gold dust sprinkled into rock samples.",
+ "acts": {
+  "1": "scenes 1 to 3: the claim, the man, the jungle",
+  "2": "scenes 4 to 10: the numbers, the boom, the check, the fall (twist at scene 7), the body, the crash, the verdict",
+  "3": "scenes 11 to 15: the panned gold, six cents and no convictions, the missing body, the closing line, sign-off"
+ },
+ "words": 185,
+ "planned_seconds": 71,
+ "twist_at_word": 84,
+ "scenes": [
+  {
+   "type": "story",
+   "act": 1,
+   "setting": "goldfield",
+   "camera": "punch",
+   "title": "$6 billion of gold that never existed",
+   "highlight": [
+    "$6",
+    "never"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "billion",
+     "s": "coin"
+    },
+    {
+     "at": "real.",
+     "s": "impact"
+    }
+   ],
+   "say": "Six billion dollars of gold. Not one ounce of it is real.",
+   "visual_note": "Dawn over a steaming Borneo jungle. A mountain of glittering gold bars fills the frame, then on 'real' it crumbles into a puff of dust. Tally at the right, wide eyed, pointing at the empty spot."
+  },
+  {
+   "type": "story",
+   "act": 1,
+   "setting": "city",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "explain"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "1993.",
+     "s": "whoosh"
+    },
+    {
+     "at": "money.",
+     "s": "pop"
+    }
+   ],
+   "say": "1993. David Walsh's small Calgary company has always lost money.",
+   "visual_note": "A modest Calgary house in winter, the company run from home. David Walsh (shown, never voiced) at a kitchen table with unpaid bills and a falling chart. Tally sits on the table, sympathetic."
+  },
+  {
+   "type": "story",
+   "act": 1,
+   "setting": "goldfield",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "confident",
+     "pose": "point"
+    },
+    {
+     "who": "miner",
+     "pos": "left",
+     "expr": "confident",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Borneo.",
+     "s": "whoosh2"
+    },
+    {
+     "at": "Busang.",
+     "s": "ding"
+    }
+   ],
+   "say": "Then he buys a patch of jungle in Borneo. Busang.",
+   "visual_note": "A map of Borneo zooms into dense rainforest by a river; a sign reads BUSANG. A geologist in a field hat (the miner, standing in for the drilling team) plants a drill rig. Tally points at the sign, excited."
+  },
+  {
+   "type": "number",
+   "act": 2,
+   "label": "Busang gold estimate, 1997",
+   "value": 70,
+   "suffix": " million oz",
+   "sub": "From 2 million, to 30, to 70.",
+   "cue": "Seventy",
+   "say": "The samples come back. Gold. Two million ounces. Thirty million. Seventy million.",
+   "visual_note": "Core samples slide out of the drill one after another, each glinting brighter; a counter jumps 2, 30, 70 million ounces. Tally rides the counter up, cheering.",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer"
+   }
+  },
+  {
+   "type": "story",
+   "act": 2,
+   "setting": "city",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "happy",
+     "pose": "cheer"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "soars",
+     "s": "whoosh"
+    },
+    {
+     "at": "thousand",
+     "s": "coin"
+    }
+   ],
+   "say": "A penny stock soars past six billion Canadian dollars. Forty thousand investors pile in.",
+   "visual_note": "A stock ticker in a busy trading hall rockets from pennies to the top of the screen; crowds of ordinary people wave share certificates. Tally surfs the rising line."
+  },
+  {
+   "type": "story",
+   "act": 2,
+   "setting": "goldfield",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "worried",
+     "pose": "think"
+    },
+    {
+     "who": "miner",
+     "pos": "left",
+     "expr": "worried",
+     "pose": "shrug"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "March",
+     "s": "whoosh"
+    },
+    {
+     "at": "check.",
+     "s": "impact"
+    }
+   ],
+   "say": "March 1997. The partner sends a team to check. Geologist Michael de Guzman flies out to meet them.",
+   "visual_note": "A jungle helipad. Michael de Guzman (the miner, never voiced) climbs into a small helicopter, eyes down, clutching a bag. Rotors start. Tally watches from the grass, uneasy."
+  },
+  {
+   "type": "statement",
+   "act": 2,
+   "kicker": "March 19, 1997",
+   "text": "800 feet up, he falls.",
+   "highlight": [
+    "800",
+    "falls."
+   ],
+   "sfx": [
+    {
+     "at": "falls.",
+     "s": "impact"
+    }
+   ],
+   "say": "Eight hundred feet above the jungle, he falls.",
+   "visual_note": "Twist moment. The helicopter seen from far away over endless green canopy; the side door is open and the seat is empty. Silence, then the impact sound. Tally covers his mouth.",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   }
+  },
+  {
+   "type": "story",
+   "act": 2,
+   "setting": "marsh",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "sad",
+     "pose": "think"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Four",
+     "s": "pop"
+    },
+    {
+     "at": "swamp.",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "Four days later, his body is found in a jungle swamp.",
+   "visual_note": "Searchers with torches wade through a misty jungle swamp; a calendar flips four pages. The body is not shown, only searchers stopping and lowering their hats. Tally stands quietly at the edge."
+  },
+  {
+   "type": "story",
+   "act": 2,
+   "setting": "city",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Insignificant",
+     "s": "impact"
+    },
+    {
+     "at": "eighty",
+     "s": "whoosh"
+    }
+   ],
+   "say": "Then the partner's tests come back. Insignificant amounts of gold. The stock drops eighty percent in minutes.",
+   "visual_note": "A lab report stamped 'insignificant amounts of gold' lands on a desk. In the trading hall the ticker plunges off a cliff; investors freeze. Tally points at the crashing line."
+  },
+  {
+   "type": "statement",
+   "act": 2,
+   "kicker": "The verdict, May 1997",
+   "text": "The samples were salted with gold.",
+   "highlight": [
+    "salted"
+   ],
+   "sfx": [
+    {
+     "at": "salted",
+     "s": "impact"
+    },
+    {
+     "at": "precedent",
+     "s": "ding"
+    }
+   ],
+   "say": "In May, the verdict. The samples were salted with gold dust, on a scale without precedent in mining history.",
+   "visual_note": "Close up: a hand sprinkles fine gold dust from a small jar into crushed rock in a sample bag. Tally stares, shocked.",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   }
+  },
+  {
+   "type": "story",
+   "act": 3,
+   "setting": "goldfield",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "thinking",
+     "pose": "think"
+    },
+    {
+     "who": "miner",
+     "pos": "left",
+     "expr": "neutral",
+     "pose": "explain"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "61,000",
+     "s": "coin"
+    }
+   ],
+   "say": "Reports say de Guzman bought about 61,000 dollars of panned gold from locals.",
+   "visual_note": "A riverbank village; locals pan the river and pour small flakes into the geologist's pouch, one handful at a time, season after season. Tally watches the pouch slowly fill."
+  },
+  {
+   "type": "story",
+   "act": 3,
+   "setting": "city",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "sad",
+     "pose": "shrug"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "six",
+     "s": "pop"
+    },
+    {
+     "at": "convicted.",
+     "s": "impact"
+    }
+   ],
+   "say": "Bre-X shares fall to six cents. Nobody is ever convicted.",
+   "visual_note": "An empty trading hall, a single share certificate drifting to the floor showing 6 cents. A courtroom door closes on an empty bench. Tally sits on the steps, shrugging."
+  },
+  {
+   "type": "story",
+   "act": 3,
+   "setting": "marsh",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "DNA",
+     "s": "whoosh2"
+    },
+    {
+     "at": "alive.",
+     "s": "ding"
+    }
+   ],
+   "say": "His body is cremated without a DNA test. Some believe he is still alive.",
+   "visual_note": "Smoke rises from the jungle at dusk; then a figure in a hat walks away down a far-off sunny street, face never seen. Tally squints after him, one eyebrow raised."
+  },
+  {
+   "type": "statement",
+   "act": 3,
+   "kicker": "",
+   "text": "$61,000 of dust. $6 billion of belief.",
+   "highlight": [
+    "dust.",
+    "belief."
+   ],
+   "sfx": [
+    {
+     "at": "belief.",
+     "s": "ding"
+    }
+   ],
+   "say": "Sixty-one thousand dollars of dust. Six billion dollars of belief.",
+   "visual_note": "The gold mountain from frame 1 returns, then blows away as dust into the jungle wind; loops to frame 1. Tally looks out over the trees.",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "point"
+   }
+  },
+  {
+   "type": "end",
+   "act": 3,
+   "line": "61,000 dollars of dust. 6 billion of belief.",
+   "cta": "A new gold story every day",
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden.",
+   "visual_note": "End card, Tally waves.",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   }
+  }
+ ],
+ "caption": "Six billion dollars of gold, and not one ounce of it was real.\n\nIn 1993 David Walsh's small Calgary company, Bre-X, bought a patch of jungle at Busang, on Borneo in Indonesia. Its drill samples showed more and more gold, until the estimate reached 70 million ounces and a penny stock passed C$6 billion. In March 1997 its chief geologist, Michael de Guzman, fell from a helicopter on his way to meet a partner's checking team. Four days later his body was found in a swamp. Then the tests came back: insignificant amounts of gold. In May, independent experts found the samples had been salted with gold dust. The shares fell to six cents and nobody was ever convicted.\n\nWould you have bought in at the top, or seen it coming?",
+ "caption_options": [
+  {
+   "text": "Six billion dollars of gold, and not one ounce of it was real.\n\nIn 1993 David Walsh's small Calgary company, Bre-X, bought a patch of jungle at Busang, on Borneo in Indonesia. Its drill samples showed more and more gold, until the estimate reached 70 million ounces and a penny stock passed C$6 billion. In March 1997 its chief geologist, Michael de Guzman, fell from a helicopter on his way to meet a partner's checking team. Four days later his body was found in a swamp. Then the tests came back: insignificant amounts of gold. In May, independent experts found the samples had been salted with gold dust. The shares fell to six cents and nobody was ever convicted.\n\nWould you have bought in at the top, or seen it coming?",
+   "pick": true
+  },
+  {
+   "text": "A geologist fell from a helicopter over the jungle. Weeks later, the world learned his gold mine was dust.\n\nBre-X claimed 70 million ounces of gold at Busang in Borneo and became worth more than C$6 billion. Independent tests in 1997 found the samples had been salted with gold dust. Forty thousand investors lost their money.\n\nWhat would you have done with Bre-X shares in 1996?",
+   "pick": false
+  },
+  {
+   "text": "The richest gold find of the 1990s was made of 61,000 dollars of panned gold.\n\nThe Bre-X story: a Calgary company, a jungle in Borneo, a 70 million ounce claim, a fall from a helicopter and a stock that went from C$6 billion to six cents.\n\nWould you have trusted the samples?",
+   "pick": false
+  }
+ ],
+ "hashtags": [
+  "#gold",
+  "#truecrime",
+  "#fraud",
+  "#truestory",
+  "#mining",
+  "#history"
+ ],
+ "hashtags_options": [
+  {
+   "tags": [
+    "#gold",
+    "#truecrime",
+    "#fraud",
+    "#truestory",
+    "#mining",
+    "#history"
+   ],
+   "pick": true
+  },
+  {
+   "tags": [
+    "#gold",
+    "#brex",
+    "#scandal",
+    "#truecrime",
+    "#mystery"
+   ],
+   "pick": false
+  },
+  {
+   "tags": [
+    "#gold",
+    "#goldrush",
+    "#fraud",
+    "#storytime",
+    "#stockmarket",
+    "#truestory"
+   ],
+   "pick": false
+  }
+ ],
+ "link": "https://www.goldtallyinternational.com/?utm_source=instagram&utm_medium=social&utm_campaign=story-bre-x",
+ "sources": [
+  "Wikipedia, Bre-X (https://en.wikipedia.org/wiki/Bre-X): founded 1989 by David Walsh, based in Calgary, company always lost money before Busang; bought Busang site March 1993 on John Felderhof's advice; estimates 2 million, 30 million (1995), 60 million (1996), 70 million troy ounces (1997); penny stock to a market value over C$6 billion; Freeport due diligence found an insignificant amount of gold; de Guzman died 19 March 1997 from a helicopter, body found 4 days later in the jungle, cremated without DNA testing; Strathcona found samples salted with gold dust; de Guzman bought an estimated $61,000 of panned gold from locals; shares to 6 cents on 7 May 1997; about 40,000 investors; no one criminally convicted; Felderhof acquitted 2007",
+  "Reuters chronology via CNNfn, 5 May 1997 (https://money.cnn.com/1997/05/05/companies/brex/chron.htm): 19 March de Guzman falls out of helicopter en route to site; 23 March body found; 26 March Freeport analyses 'indicate insignificant amounts of gold'; 27 March stock plunges 80 percent within minutes; Strathcona: falsified on a scale 'without precedent in mining history'",
+  "CNNfn, 5 May 1997 (https://money.cnn.com/1997/05/05/companies/brex/): Strathcona report on tampering; de Guzman fell out of a helicopter en route to the Freeport meeting",
+  "Maclean's via The Canadian Encyclopedia, 13 June 2005 (https://thecanadianencyclopedia.ca/en/article/bre-x-geologist-mike-de-guzman-rumoured-to-be-alive): fall from a helicopter 800 feet above the jungle on 19 March 1997; body recovered from a jungle swamp after four days, cremated without dental confirmation, no DNA tests; rumours he is alive"
+ ],
+ "notes": "A49 23 Dec 2026. Guest 'miner' stands in for de Guzman and the drilling team (never voiced). Dramatised: the kitchen table, the pouch filling, the figure walking away, the empty seat; events, names, places, dates and numbers are from the sources. De Guzman's death was officially ruled a suicide; the script says only that he falls, and does not show the body. 'Reports say' marks the $61,000 panned gold as an estimate. Planned at 2.6 words a second."
+}
