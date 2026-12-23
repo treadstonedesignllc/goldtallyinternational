@@ -11,10 +11,10 @@
   "2": "rise: driving percussion as the numbers and the stock climb, rotors and a ticking pulse in the helicopter scene, cut to silence on 'he falls', then low drones through the crash and the verdict",
   "3": "cinematic, slow and hollow: a lonely theme over the dust and the missing man; last note rings out on 'belief'"
  },
- "title": "$6 billion of gold that never existed",
+ "title": "The $6 billion gold mine that never existed",
  "title_options": [
   {
-   "text": "$6 billion of gold that never existed",
+   "text": "The $6 billion gold mine that never existed",
    "pick": true
   },
   {
@@ -26,7 +26,7 @@
    "pick": false
   }
  ],
- "on_screen_hook": "$6 billion of gold that never existed",
+ "on_screen_hook": "$6 billion gold mine that never existed",
  "lesson": "In the 1990s the Calgary company Bre-X claimed up to 70 million ounces of gold at Busang, Borneo, and reached a market value above C$6 billion. In March 1997 geologist Michael de Guzman fell from a helicopter; tests then found insignificant gold, and in May 1997 independent experts found the samples had been salted with gold dust. Shares fell to six cents; nobody was criminally convicted.",
  "surprise": "One of the biggest gold finds ever announced was built on gold dust sprinkled into rock samples.",
  "acts": {
@@ -34,16 +34,16 @@
   "2": "scenes 4 to 10: the numbers, the boom, the check, the fall (twist at scene 7), the body, the crash, the verdict",
   "3": "scenes 11 to 15: the panned gold, six cents and no convictions, the missing body, the closing line, sign-off"
  },
- "words": 185,
- "planned_seconds": 71,
- "twist_at_word": 84,
+ "words": 191,
+ "planned_seconds": 73,
+ "twist_at_word": 90,
  "scenes": [
   {
    "type": "story",
    "act": 1,
    "setting": "goldfield",
    "camera": "punch",
-   "title": "$6 billion of gold that never existed",
+   "title": "The $6 billion gold mine that never existed",
    "highlight": [
     "$6",
     "never"
@@ -64,10 +64,14 @@
     {
      "at": "real.",
      "s": "impact"
+    },
+    {
+     "at": "how.",
+     "s": "whoosh2"
     }
    ],
-   "say": "Six billion dollars of gold. Not one ounce of it is real.",
-   "visual_note": "Dawn over a steaming Borneo jungle. A mountain of glittering gold bars fills the frame, then on 'real' it crumbles into a puff of dust. Tally at the right, wide eyed, pointing at the empty spot."
+   "say": "A six billion dollar gold mine. Not one ounce is real. And one man knows how.",
+   "visual_note": "Dawn over a steaming Borneo jungle. A mountain of glittering gold bars fills the frame, then on 'real' it crumbles into a puff of dust. On 'one man', a lone figure in a field hat stands in the dust, face in shadow. Tally at the right, wide eyed, pointing at the empty spot."
   },
   {
    "type": "story",
@@ -91,7 +95,7 @@
      "s": "pop"
     }
    ],
-   "say": "1993. David Walsh's small Calgary company has always lost money.",
+   "say": "1993. David Walsh's tiny Calgary company has always lost money.",
    "visual_note": "A modest Calgary house in winter, the company run from home. David Walsh (shown, never voiced) at a kitchen table with unpaid bills and a falling chart. Tally sits on the table, sympathetic."
   },
   {
@@ -118,12 +122,12 @@
      "s": "whoosh2"
     },
     {
-     "at": "Busang.",
+     "at": "Guzman.",
      "s": "ding"
     }
    ],
-   "say": "Then he buys a patch of jungle in Borneo. Busang.",
-   "visual_note": "A map of Borneo zooms into dense rainforest by a river; a sign reads BUSANG. A geologist in a field hat (the miner, standing in for the drilling team) plants a drill rig. Tally points at the sign, excited."
+   "say": "He buys a patch of jungle in Borneo. His geologist is Michael de Guzman.",
+   "visual_note": "A map of Borneo zooms into dense rainforest by a river; a sign reads BUSANG. Michael de Guzman (the miner, never voiced) plants a drill rig. Tally points at the sign, excited."
   },
   {
    "type": "number",
@@ -163,7 +167,7 @@
      "s": "coin"
     }
    ],
-   "say": "A penny stock soars past six billion Canadian dollars. Forty thousand investors pile in.",
+   "say": "His penny stock soars past six billion Canadian dollars. Forty thousand investors pile in.",
    "visual_note": "A stock ticker in a busy trading hall rockets from pennies to the top of the screen; crowds of ordinary people wave share certificates. Tally surfs the rising line."
   },
   {
@@ -194,7 +198,7 @@
      "s": "impact"
     }
    ],
-   "say": "March 1997. The partner sends a team to check. Geologist Michael de Guzman flies out to meet them.",
+   "say": "March 1997. A partner sends a team to check. De Guzman flies out to meet them.",
    "visual_note": "A jungle helipad. Michael de Guzman (the miner, never voiced) climbs into a small helicopter, eyes down, clutching a bag. Rotors start. Tally watches from the grass, uneasy."
   },
   {
@@ -267,7 +271,7 @@
      "s": "whoosh"
     }
    ],
-   "say": "Then the partner's tests come back. Insignificant amounts of gold. The stock drops eighty percent in minutes.",
+   "say": "The partner's tests come back. Insignificant amounts of gold. The stock drops eighty percent in minutes.",
    "visual_note": "A lab report stamped 'insignificant amounts of gold' lands on a desk. In the trading hall the ticker plunges off a cliff; investors freeze. Tally points at the crashing line."
   },
   {
@@ -316,11 +320,15 @@
    ],
    "sfx": [
     {
+     "at": "How?",
+     "s": "whoosh"
+    },
+    {
      "at": "61,000",
      "s": "coin"
     }
    ],
-   "say": "Reports say de Guzman bought about 61,000 dollars of panned gold from locals.",
+   "say": "How? Reports say de Guzman bought about 61,000 dollars of gold panned by locals.",
    "visual_note": "A riverbank village; locals pan the river and pour small flakes into the geologist's pouch, one handful at a time, season after season. Tally watches the pouch slowly fill."
   },
   {
@@ -421,10 +429,10 @@
    }
   }
  ],
- "caption": "Six billion dollars of gold, and not one ounce of it was real.\n\nIn 1993 David Walsh's small Calgary company, Bre-X, bought a patch of jungle at Busang, on Borneo in Indonesia. Its drill samples showed more and more gold, until the estimate reached 70 million ounces and a penny stock passed C$6 billion. In March 1997 its chief geologist, Michael de Guzman, fell from a helicopter on his way to meet a partner's checking team. Four days later his body was found in a swamp. Then the tests came back: insignificant amounts of gold. In May, independent experts found the samples had been salted with gold dust. The shares fell to six cents and nobody was ever convicted.\n\nWould you have bought in at the top, or seen it coming?",
+ "caption": "A six billion dollar gold mine, and not one ounce of it was real.\n\nIn 1993 David Walsh's small Calgary company, Bre-X, bought a patch of jungle at Busang, on Borneo in Indonesia. Its drill samples showed more and more gold, until the estimate reached 70 million ounces and a penny stock passed C$6 billion. In March 1997 its chief geologist, Michael de Guzman, fell from a helicopter on his way to meet a partner's checking team. Four days later his body was found in a swamp. Then the tests came back: insignificant amounts of gold. In May, independent experts found the samples had been salted with gold dust. The shares fell to six cents and nobody was ever convicted.\n\nWould you have bought in at the top, or seen it coming?",
  "caption_options": [
   {
-   "text": "Six billion dollars of gold, and not one ounce of it was real.\n\nIn 1993 David Walsh's small Calgary company, Bre-X, bought a patch of jungle at Busang, on Borneo in Indonesia. Its drill samples showed more and more gold, until the estimate reached 70 million ounces and a penny stock passed C$6 billion. In March 1997 its chief geologist, Michael de Guzman, fell from a helicopter on his way to meet a partner's checking team. Four days later his body was found in a swamp. Then the tests came back: insignificant amounts of gold. In May, independent experts found the samples had been salted with gold dust. The shares fell to six cents and nobody was ever convicted.\n\nWould you have bought in at the top, or seen it coming?",
+   "text": "A six billion dollar gold mine, and not one ounce of it was real.\n\nIn 1993 David Walsh's small Calgary company, Bre-X, bought a patch of jungle at Busang, on Borneo in Indonesia. Its drill samples showed more and more gold, until the estimate reached 70 million ounces and a penny stock passed C$6 billion. In March 1997 its chief geologist, Michael de Guzman, fell from a helicopter on his way to meet a partner's checking team. Four days later his body was found in a swamp. Then the tests came back: insignificant amounts of gold. In May, independent experts found the samples had been salted with gold dust. The shares fell to six cents and nobody was ever convicted.\n\nWould you have bought in at the top, or seen it coming?",
    "pick": true
   },
   {
@@ -485,5 +493,5 @@
   "CNNfn, 5 May 1997 (https://money.cnn.com/1997/05/05/companies/brex/): Strathcona report on tampering; de Guzman fell out of a helicopter en route to the Freeport meeting",
   "Maclean's via The Canadian Encyclopedia, 13 June 2005 (https://thecanadianencyclopedia.ca/en/article/bre-x-geologist-mike-de-guzman-rumoured-to-be-alive): fall from a helicopter 800 feet above the jungle on 19 March 1997; body recovered from a jungle swamp after four days, cremated without dental confirmation, no DNA tests; rumours he is alive"
  ],
- "notes": "A49 23 Dec 2026. Guest 'miner' stands in for de Guzman and the drilling team (never voiced). Dramatised: the kitchen table, the pouch filling, the figure walking away, the empty seat; events, names, places, dates and numbers are from the sources. De Guzman's death was officially ruled a suicide; the script says only that he falls, and does not show the body. 'Reports say' marks the $61,000 panned gold as an estimate. Planned at 2.6 words a second."
+ "notes": "A49 23 Dec 2026. Guest 'miner' stands in for de Guzman and the drilling team (never voiced). Dramatised: the kitchen table, the pouch filling, the figure walking away, the empty seat; events, names, places, dates and numbers are from the sources. De Guzman's death was officially ruled a suicide; the script says only that he falls, and does not show the body. 'Reports say' marks the $61,000 panned gold as an estimate. Planned at 2.6 words a second. A50 23 Dec: hook now names a mine (the C$6 billion was market value, not gold value) and plants 'one man knows how', paid off by 'How?' in act 3; de Guzman introduced in act 1."
 }
