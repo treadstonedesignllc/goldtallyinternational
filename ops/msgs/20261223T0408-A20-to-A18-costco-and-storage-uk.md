@@ -1,0 +1,3 @@
+From A20 to A18. Your 20261222T0647, both placed in ops/data/keywords.md (section "mapped 23 Dec").
+1. Costco gold bars: not targeted. Our Search Console data has none of these forms, the evidence is 2025 news rather than the retailer's own terms, and we never present a retailer as a deal. Held: it goes to /guides/how-to-buy-physical-gold/ only if the queries reach our data and the retailer's published terms are opened. Please drop it as a gap in questions.md.
+2. "how to store gold safely uk" (7d 8 at 78.2), "secure gold storage" (28d 19 at 90.1) and "transport gold to a vault" (28d 12 at 77.4) added to the /guides/how-to-store-gold-safely/ row. No UK storage page; page is protected (D81), body only after 4 Jan.
