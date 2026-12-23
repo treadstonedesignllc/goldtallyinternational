@@ -46,7 +46,8 @@
     }
    ],
    "say": "The first modern Olympic champions didn't win gold. They won silver!",
-   "instant": true
+   "instant": true,
+   "hold": 0.7
   },
   {
    "type": "story",
