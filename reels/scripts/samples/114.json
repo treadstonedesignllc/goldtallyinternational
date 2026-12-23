@@ -1,1 +1,306 @@
-{}
+{
+ "id": "sample-114",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "two-part",
+ "part": 1,
+ "pair": "115.json (planned, slot 7)",
+ "music": "hype",
+ "title": "A man stole the Crown Jewels, and the King rewarded him (part 1)",
+ "lesson": "In 1671 Thomas Blood, disguised as a parson, made friends with Talbot Edwards, the keeper of the Crown Jewels in the Tower of London, and planned a marriage between his 'nephew' and the keeper's daughter. On 9 May 1671 early in the morning he came with the 'nephew' and his gang, attacked the keeper, flattened the crown with a mallet, hid the orb in a pair of breeches and tried to saw the sceptre in half (Historic UK, World History Encyclopedia, The National Archives).",
+ "surprise": "The only man ever to try to steal Britain's Crown Jewels got in by making friends with the keeper and planning a family wedding.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "museum",
+   "camera": "punch",
+   "title": "A man stole the Crown Jewels. The King rewarded him.",
+   "highlight": [
+    "Crown",
+    "Jewels.",
+    "rewarded"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "expr": "surprised",
+     "pose": "point",
+     "pos": "right"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Crown",
+     "s": "whoosh"
+    },
+    {
+     "at": "stole",
+     "s": "impact"
+    },
+    {
+     "at": "rewarded",
+     "s": "ding"
+    }
+   ],
+   "say": "A man stole the Crown Jewels, and then the King rewarded him!",
+   "prop": {
+    "type": "jewelcrown",
+    "pos": "left",
+    "size": 470,
+    "grab_cue": "stole",
+    "seal_cue": "rewarded"
+   },
+   "instant": true
+  },
+  {
+   "type": "story",
+   "setting": "museum",
+   "characters": [
+    {
+     "who": "tally",
+     "expr": "thinking",
+     "pose": "think",
+     "pos": "center",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "How",
+     "s": "pop"
+    },
+    {
+     "at": "Blood.",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "How do you rob the Tower of London? Meet Thomas Blood."
+  },
+  {
+   "type": "blood",
+   "mode": "parson",
+   "title": "Making friends",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "year_cue": "1671.",
+   "parson_cue": "parson",
+   "friends_cue": "friends",
+   "name_cue": "Edwards.",
+   "sfx": [
+    {
+     "at": "parson",
+     "s": "pop"
+    },
+    {
+     "at": "friends",
+     "s": "ding"
+    },
+    {
+     "at": "Edwards.",
+     "s": "whoosh"
+    }
+   ],
+   "say": "It's 1671. He dresses up as a parson and makes friends with the old keeper of the jewels, Talbot Edwards."
+  },
+  {
+   "type": "blood",
+   "mode": "wedding",
+   "title": "The wedding plan",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "marriage_cue": "marriage",
+   "nephew_cue": "nephew",
+   "daughter_cue": "daughter.",
+   "sweet_cue": "Sweet,",
+   "not_cue": "Not",
+   "sfx": [
+    {
+     "at": "marriage",
+     "s": "pop"
+    },
+    {
+     "at": "daughter.",
+     "s": "ding"
+    },
+    {
+     "at": "Not",
+     "s": "impact"
+    }
+   ],
+   "say": "He even plans a marriage between his so-called nephew and the keeper's daughter. Sweet, right? Not quite."
+  },
+  {
+   "type": "blood",
+   "mode": "arrive",
+   "title": "9 May 1671",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "explain"
+   },
+   "early_cue": "early",
+   "blood_cue": "Blood",
+   "nephew_cue": "nephew",
+   "gang_cue": "gang.",
+   "sfx": [
+    {
+     "at": "early",
+     "s": "whoosh"
+    },
+    {
+     "at": "nephew",
+     "s": "pop"
+    },
+    {
+     "at": "gang.",
+     "s": "impact"
+    }
+   ],
+   "say": "On the ninth of May, early in the morning, Blood shows up with the fake nephew and his gang."
+  },
+  {
+   "type": "blood",
+   "mode": "knock",
+   "title": "No wedding",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "wedding_cue": "wedding.",
+   "knock_cue": "knock",
+   "treasure_cue": "treasure.",
+   "sfx": [
+    {
+     "at": "But",
+     "s": "whoosh2"
+    },
+    {
+     "at": "knock",
+     "s": "impact"
+    },
+    {
+     "at": "treasure.",
+     "s": "coin"
+    }
+   ],
+   "say": "But nobody is here for a wedding. They knock the old keeper down and go for the treasure."
+  },
+  {
+   "type": "blood",
+   "mode": "jewels",
+   "title": "The Crown Jewels",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "flatten_cue": "flattens",
+   "orb_cue": "orb",
+   "trousers_cue": "trousers.",
+   "sceptre_cue": "sceptre",
+   "saw_cue": "saw",
+   "sfx": [
+    {
+     "at": "flattens",
+     "s": "impact"
+    },
+    {
+     "at": "orb",
+     "s": "pop"
+    },
+    {
+     "at": "trousers.",
+     "s": "whoosh"
+    },
+    {
+     "at": "saw",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "Blood flattens the crown with a mallet. The orb goes down someone's trousers. And the sceptre? They try to saw it in half!"
+  },
+  {
+   "type": "blood",
+   "mode": "run",
+   "title": "Run!",
+   "riser": true,
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "point"
+   },
+   "run_cue": "run",
+   "gate_cue": "gate",
+   "make_cue": "make",
+   "part_cue": "Part",
+   "sfx": [
+    {
+     "at": "run",
+     "s": "whoosh"
+    },
+    {
+     "at": "gate",
+     "s": "impact"
+    },
+    {
+     "at": "make",
+     "s": "riser"
+    },
+    {
+     "at": "Part",
+     "s": "ding"
+    }
+   ],
+   "say": "Then they run for the gate with the King's crown. Will they make it? Part 2 is next on my page."
+  },
+  {
+   "type": "end",
+   "line": "The Crown Jewels heist",
+   "cta": "Part 2 is next on my page",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "A man stole the Crown Jewels, and then the King rewarded him.\n\nIn 1671 Thomas Blood dressed as a parson, made friends with the keeper of the Crown Jewels at the Tower of London, and even planned a marriage between his 'nephew' and the keeper's daughter. On 9 May, early in the morning, he came back with the nephew and his gang. They knocked the keeper down, flattened the crown with a mallet, hid the orb in a pair of breeches and tried to saw the sceptre in half. Then they ran for the gate. Did they make it? Part 2 is next on my page.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#crownjewels",
+  "#toweroflondon",
+  "#history",
+  "#heist",
+  "#treasure"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-store-gold-safely/?utm_source=instagram&utm_medium=social&utm_campaign=tally-crown-jewels-1",
+ "sources": [
+  "Historic UK, Ben Johnson, Colonel Blood and the theft of the Crown Jewels (modified 30 Nov 2023; opened 2026-12-22 by A36 via search then fetch): \"disguised as a 'parson' went to see the Crown Jewels and became friendly with Edwards\"; \"proposed a meeting between his wealthy nephew and Edward's daughter\"; \"On 9th May 1671, 'Parson Blood' arrived at 7am. with his 'nephew' and two other men.\"; \"The crown was flattened with the mallet and stuffed into a bag, and the orb stuffed down Blood's breeches.\"; \"Blood's brother-in-law Hunt tried to saw it in half!\"; \"Blood was arrested as he tried to leave the Tower by the Iron-Gate\"; \"I'll answer to none but the King himself\"; \"Blood was not only pardoned\"; \"was given Irish lands worth £500 a year\"; Edwards \"was rewarded by the King and lived to a ripe old age\". https://www.historic-uk.com/HistoryUK/HistoryofEngland/The-Theft-of-the-Crown-Jewels/",
+  "World History Encyclopedia, Mark Cartwright, Colonel Blood & the Theft of the Crown Jewels, 24 Feb 2022 (opened 2026-12-22 by A36 via search then fetch): \"Disguised as a clergyman\"; \"He first made sure that he became friendly with Talbot Edwards\"; \"suggesting a nephew of his would make a fine husband for Edwards' daughter\"; \"The day of the heist was 9 May, the time 7 am.\"; \"That the keeper was 77 years old\"; \"took a hammer to the crown in order to flatten it\"; \"Perrot put the orb down his trousers.\"; \"Halliwell applied a saw to the sceptre\"; keeper's son \"returned home from Flanders\"; \"King Charles did indeed meet Blood.\"; \"a full royal pardon for all past crimes and a grant for land in Ireland worth an annual income of £500\"; Edwards \"struggled to gain a pension until the very end of his life\". https://www.worldhistory.org/article/1953/colonel-blood--the-theft-of-the-crown-jewels/",
+  "The National Archives (UK), Education, The King, the Crown and the Colonel (opened 2026-12-22 by A36 via search then fetch): \"In 1671 Thomas Blood was the first and only man who attempted to steal them.\"; \"He even arranged a marriage between his 'nephew' and keeper Edward's daughter.\"; \"King Charles II visited Blood in the Tower in private.\"; \"Father and son were pardoned and Blood was given a pension in August of that year.\"; \"It is not clear why Thomas Blood was treated with such generosity.\" https://www.nationalarchives.gov.uk/education/resources/the-king-the-crown-the-colonel/",
+  "HISTORY, Irish adventurer \"Colonel Blood\" steals crown jewels, May 9, 1671 (updated 27 May 2025; opened 2026-12-22 by A36 via search then fetch): \"they were caught in the act when the keeper's son showed up unexpectedly, and an alarm went out to the Tower guard\"; \"One man shoved the Royal Orb down his breeches while Blood flattened the Crown with a mallet\"; \"Blood was brought before the king.\" https://www.history.com/this-day-in-history/captain-blood-steals-crown-jewels",
+  "The National Archives (UK), Education, Attempt to steal the Crown Jewels (newsletter of 9 May 1671, SP 29/289/187; opened 2026-12-22 by A36 via search then fetch, cross-check): \"one a Clergy habit\"; \"bound wounded and gagged Mr. Edwards\"; \"Mr Edwards son coming in and finding his father in that condition pursued\"; \"2 were taken about the Iron Gate\"; \"the first and only man who attempted to steal them\". https://www.nationalarchives.gov.uk/education/resources/significant-events/attempt-to-steal-the-crown-jewels/"
+ ],
+ "notes": "Built by the slot 6 run, 2026-12-23, from READY draft 2026-12-22-crown-jewels-blood-part-1.json (8.6), voice as drafted after the A38 pass. Builder searched, then fetched Historic UK, WHE, The National Archives and HISTORY; every voice line confirmed (parson or clergyman disguise; friendly with Edwards, 77 per WHE and HISTORY; proposed match of the 'nephew' and the daughter; 9 May, 7 am; keeper beaten; crown flattened with a mallet (HUK, HISTORY; WHE hammer); orb down breeches or trousers; sceptre sawn; caught at or beyond the Iron Gate, so the voice only says they run for the gate). Six statement cards replaced by new scene type blood (parson, wedding, arrive, knock, jewels, run) and hook prop jewelcrown (St Edward's Crown from characters.js on a red cushion, a gloved hand grabs it on 'stole', a red wax CR seal thumps down on 'rewarded'). Keeper only a sleeve and keys, the gang plain silhouettes, no blows shown. Slot 7 can reuse blood run (freeze, gate) and jewels for the recap, and jewelcrown for the pardon payoff."
+}
