@@ -1,1 +1,464 @@
-{}
+{
+ "id": "sample-111",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "story",
+ "slot": 9,
+ "music": "cinematic",
+ "music_by_act": {
+  "1": "cinematic",
+  "2": "rise",
+  "3": "cinematic"
+ },
+ "title": "The $6 billion gold mine that never existed",
+ "on_screen_hook": "$6 billion gold mine that never existed",
+ "lesson": "In the 1990s the Calgary company Bre-X claimed up to 70 million ounces of gold at Busang, Borneo, and reached a market value above C$6 billion. In March 1997 geologist Michael de Guzman fell from a helicopter; tests then found insignificant gold, and in May 1997 independent experts found the samples had been salted with gold dust. Shares fell to six cents; nobody was criminally convicted.",
+ "surprise": "One of the biggest gold finds ever announced was built on gold dust sprinkled into rock samples.",
+ "words": 188,
+ "planned_seconds": 72,
+ "twist_at_word": 90,
+ "scenes": [
+  {
+   "type": "story",
+   "act": 1,
+   "setting": "goldfield",
+   "camera": "punch",
+   "instant": true,
+   "prop": {
+    "type": "dustmine",
+    "pos": "left",
+    "size": 560,
+    "gold_cue": "billion",
+    "dust_cue": "real.",
+    "man_cue": "man"
+   },
+   "title": "$6 billion gold mine that never existed",
+   "highlight": [
+    "$6",
+    "never"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "billion",
+     "s": "coin"
+    },
+    {
+     "at": "real.",
+     "s": "impact"
+    },
+    {
+     "at": "how.",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "A six billion dollar gold mine. Not one ounce is real. And one man knows how."
+  },
+  {
+   "type": "brex",
+   "mode": "calgary",
+   "act": 1,
+   "title": "Calgary, 1993",
+   "year_cue": "1993.",
+   "who_cue": "David",
+   "tiny_cue": "tiny",
+   "place_cue": "Calgary.",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "1993.",
+     "s": "whoosh"
+    },
+    {
+     "at": "David",
+     "s": "pop"
+    },
+    {
+     "at": "Calgary.",
+     "s": "ding"
+    }
+   ],
+   "say": "1993. David Walsh runs a tiny mining company in Calgary."
+  },
+  {
+   "type": "brex",
+   "mode": "borneo",
+   "act": 1,
+   "title": "A patch of jungle",
+   "borneo_cue": "Borneo.",
+   "geo_cue": "Michael",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "Borneo.",
+     "s": "whoosh2"
+    },
+    {
+     "at": "Michael",
+     "s": "ding"
+    }
+   ],
+   "say": "He buys a patch of jungle in Borneo. His geologist is Michael de Guzman."
+  },
+  {
+   "type": "brex",
+   "mode": "samples",
+   "act": 2,
+   "title": "The samples come back",
+   "gold_cue": "Gold.",
+   "c1_cue": "Two",
+   "c2_cue": "Thirty",
+   "c3_cue": "Seventy",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "Gold.",
+     "s": "coin"
+    },
+    {
+     "at": "Two",
+     "s": "pop"
+    },
+    {
+     "at": "Thirty",
+     "s": "pop"
+    },
+    {
+     "at": "Seventy",
+     "s": "impact"
+    }
+   ],
+   "say": "The samples come back. Gold. Two million ounces. Thirty million. Seventy million."
+  },
+  {
+   "type": "brex",
+   "mode": "boom",
+   "act": 2,
+   "title": "The boom",
+   "penny_cue": "penny",
+   "soar_cue": "soars",
+   "val_cue": "six",
+   "crowd_cue": "Thousands",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "soars",
+     "s": "riser"
+    },
+    {
+     "at": "six",
+     "s": "coin"
+    },
+    {
+     "at": "Thousands",
+     "s": "whoosh"
+    }
+   ],
+   "say": "His penny stock soars past six billion Canadian dollars. Thousands of investors pile in."
+  },
+  {
+   "type": "brex",
+   "mode": "check",
+   "act": 2,
+   "title": "Someone checks",
+   "year_cue": "March",
+   "team_cue": "check.",
+   "fly_cue": "flies",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "think"
+   },
+   "sfx": [
+    {
+     "at": "March",
+     "s": "whoosh"
+    },
+    {
+     "at": "check.",
+     "s": "impact"
+    },
+    {
+     "at": "flies",
+     "s": "riser"
+    }
+   ],
+   "say": "March 1997. A partner sends a team to check. De Guzman flies out to meet them."
+  },
+  {
+   "type": "brex",
+   "mode": "fall",
+   "act": 2,
+   "hush": true,
+   "title": "800 feet up, he falls.",
+   "alt_cue": "Eight",
+   "fall_cue": "falls.",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "Eight",
+     "s": "whoosh2"
+    },
+    {
+     "at": "falls.",
+     "s": "impact"
+    }
+   ],
+   "say": "Eight hundred feet above the jungle, he falls.",
+   "hold": 0.6
+  },
+  {
+   "type": "brex",
+   "mode": "swamp",
+   "act": 2,
+   "title": "The search",
+   "day_cue": "Four",
+   "found_cue": "found",
+   "with": {
+    "who": "tally",
+    "expr": "sad",
+    "pose": "think"
+   },
+   "sfx": [
+    {
+     "at": "Four",
+     "s": "pop"
+    },
+    {
+     "at": "found",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "Four days later, his body is found in a jungle swamp."
+  },
+  {
+   "type": "brex",
+   "mode": "crash",
+   "act": 2,
+   "title": "The tests come back",
+   "who_cue": "partner's",
+   "rep_cue": "Insignificant",
+   "crash_cue": "eighty",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "partner's",
+     "s": "whoosh"
+    },
+    {
+     "at": "Insignificant",
+     "s": "impact"
+    },
+    {
+     "at": "eighty",
+     "s": "impact"
+    }
+   ],
+   "say": "The partner's tests come back. Insignificant amounts of gold. The stock crashes eighty percent."
+  },
+  {
+   "type": "brex",
+   "mode": "salted",
+   "act": 2,
+   "title": "The verdict",
+   "may_cue": "May,",
+   "salt_cue": "salted",
+   "prec_cue": "precedent",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "May,",
+     "s": "whoosh"
+    },
+    {
+     "at": "salted",
+     "s": "impact"
+    },
+    {
+     "at": "precedent",
+     "s": "ding"
+    }
+   ],
+   "say": "In May, the verdict. The samples were salted with gold, on a scale without precedent in mining history."
+  },
+  {
+   "type": "brex",
+   "mode": "panned",
+   "act": 3,
+   "title": "Where the gold came from",
+   "how_cue": "How?",
+   "money_cue": "61,000",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "think"
+   },
+   "sfx": [
+    {
+     "at": "How?",
+     "s": "whoosh"
+    },
+    {
+     "at": "61,000",
+     "s": "coin"
+    }
+   ],
+   "say": "How? Reports say de Guzman bought about 61,000 dollars of gold panned by locals."
+  },
+  {
+   "type": "brex",
+   "mode": "cents",
+   "act": 3,
+   "title": "The end of Bre-X",
+   "cent_cue": "six",
+   "conv_cue": "convicted.",
+   "with": {
+    "who": "tally",
+    "expr": "sad",
+    "pose": "shrug"
+   },
+   "sfx": [
+    {
+     "at": "six",
+     "s": "pop"
+    },
+    {
+     "at": "convicted.",
+     "s": "impact"
+    }
+   ],
+   "say": "Bre-X shares fall to six cents. Nobody is ever convicted."
+  },
+  {
+   "type": "brex",
+   "mode": "alive",
+   "act": 3,
+   "hush": true,
+   "title": "The missing man",
+   "dna_cue": "DNA",
+   "some_cue": "Some",
+   "alive_cue": "alive.",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "think",
+    "emote": "question"
+   },
+   "sfx": [
+    {
+     "at": "DNA",
+     "s": "whoosh2"
+    },
+    {
+     "at": "Some",
+     "s": "riser"
+    },
+    {
+     "at": "alive.",
+     "s": "ding"
+    }
+   ],
+   "say": "His body is cremated without a DNA test. Some believe he is still alive.",
+   "hold": 0.4
+  },
+  {
+   "type": "brex",
+   "mode": "loop",
+   "act": 3,
+   "title": "All that was ever there",
+   "dust_cue": "dust.",
+   "belief_cue": "belief.",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "dust.",
+     "s": "whoosh2"
+    },
+    {
+     "at": "belief.",
+     "s": "ding"
+    }
+   ],
+   "say": "Sixty-one thousand dollars of dust. Six billion dollars of belief.",
+   "hold": 0.6
+  },
+  {
+   "type": "end",
+   "act": 3,
+   "line": "$61,000 of dust. $6 billion of belief.",
+   "cta": "Follow Tally for a new gold story every day",
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden.",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   }
+  }
+ ],
+ "caption": "A six billion dollar gold mine, and not one ounce of it was real.\n\nIn 1993 David Walsh's tiny Calgary company, Bre-X, bought a patch of jungle at Busang, on Borneo in Indonesia. Its samples showed more and more gold, until the estimate reached 70 million ounces and a penny stock passed C$6 billion. In March 1997 its chief geologist, Michael de Guzman, fell from a helicopter on his way to meet a partner's checking team. Four days later his body was found in a swamp. Then the tests came back: insignificant amounts of gold. In May, independent experts found the samples had been salted with gold. The shares fell to six cents and nobody was ever convicted.\n\nWould you have bought in at the top, or seen it coming?",
+ "hashtags": [
+  "#gold",
+  "#truecrime",
+  "#fraud",
+  "#truestory",
+  "#mining",
+  "#history"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-tell-if-gold-is-real/?utm_source=instagram&utm_medium=social&utm_campaign=tally-bre-x",
+ "sources": [
+  "Wikipedia, Bre-X (https://en.wikipedia.org/wiki/Bre-X): founded 1989 by David Walsh, based in Calgary, company always lost money before Busang; bought Busang site March 1993 on John Felderhof's advice; estimates 2 million, 30 million (1995), 60 million (1996), 70 million troy ounces (1997); penny stock to a market value over C$6 billion; Freeport due diligence found an insignificant amount of gold; de Guzman died 19 March 1997 from a helicopter, body found 4 days later in the jungle, cremated without DNA testing; Strathcona found samples salted with gold dust; de Guzman bought an estimated $61,000 of panned gold from locals; shares to 6 cents on 7 May 1997; about 40,000 investors; no one criminally convicted; Felderhof acquitted 2007",
+  "Reuters chronology via CNNfn, 5 May 1997 (https://money.cnn.com/1997/05/05/companies/brex/chron.htm): 19 March de Guzman falls out of helicopter en route to site; 23 March body found; 26 March Freeport analyses 'indicate insignificant amounts of gold'; 27 March stock plunges 80 percent within minutes; Strathcona: falsified on a scale 'without precedent in mining history'",
+  "CNNfn, 5 May 1997 (https://money.cnn.com/1997/05/05/companies/brex/): Strathcona report on tampering; de Guzman fell out of a helicopter en route to the Freeport meeting",
+  "Maclean's via The Canadian Encyclopedia, 13 June 2005 (https://thecanadianencyclopedia.ca/en/article/bre-x-geologist-mike-de-guzman-rumoured-to-be-alive): fall from a helicopter 800 feet above the jungle on 19 March 1997; body recovered from a jungle swamp after four days, cremated without dental confirmation, no DNA tests; rumours he is alive"
+ ],
+ "notes": "A51 23 Dec 2026, from A49/A50 story script 2026-12-23. Changes for truth: 'always lost money' became 'runs a tiny mining company' and 'Forty thousand investors' became 'Thousands of investors' (source pages could not be opened this run, so only claims in A49's quoted source notes and the wider record are kept); 'drops eighty percent in minutes' became 'crashes eighty percent'; 'salted with gold dust' became 'salted with gold'. Real people are faceless silhouettes; de Guzman wears the field hat with the gold outline. The fall is shown only as an empty seat and a falling hat; the body is never shown. Dramatised: the kitchen window, the panning, the figure walking away."
+}
