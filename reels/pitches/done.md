@@ -107,4 +107,4 @@
 - The Taj Mahal's tip was once gold. Today's is a copy (110.json, delivered 2026-12-23 slot 3)
 - The $6 billion gold mine that never existed (111.json, delivered 2026-12-23 slot 9)
 - That black mark under your gold isn't dirt (112.json, delivered 2026-12-23 slot 4)
-- IN PROGRESS 2026-12-23 slot 5: Michael Faraday's red gold liquid (#153)
+- This red liquid is real gold, sealed since 1856 (113.json, delivered 2026-12-23 slot 5)
