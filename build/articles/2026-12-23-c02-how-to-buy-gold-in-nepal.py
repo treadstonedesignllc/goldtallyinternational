@@ -25,7 +25,7 @@ _np_steps = [
 ]
 
 guide("how-to-buy-gold-in-nepal", "How to Buy Gold in Nepal: Tola Rate, 0.5% Fee, Rs 1M Rule", "How to buy gold in Nepal",
-      "How to buy gold in Nepal: the FENEGOSIDA tola rate, why shops sell only jewellery, the 0.5% skill promotion fee that replaced the 2% luxury fee, and the Rs 1 million bank rule.",
+      "How to buy gold in Nepal: the FENEGOSIDA tola rate, why shops sell only jewellery, the 0.5% fee that replaced the 2% luxury fee, and the Rs 1M bank rule.",
       "bill", 8, live("NPR", "Nepal") + f'''
 <p><strong>In Nepal you buy gold as jewellery from a jeweller, priced by the tola (11.664 g) at the day's rate set by the Federation of Nepal Gold and Silver Dealers' Association (FENEGOSIDA), plus a making charge and, since fiscal year 2083/84 (from mid-July 2026), a 0.5% skill promotion fee in place of the old 2% luxury fee.</strong> Shops do not sell gold bars to the public: bars come from commercial banks and go only to registered bullion traders. For any purchase of Rs 1 million or more, the Inland Revenue Department requires payment from your own or a family member's bank account, never in cash.</p>
 <p>On 20 December 2026 the federation's rate was Rs {_np_rate:,} per tola for fine (hallmark) gold and Rs {_np_tejabi:,} for tejabi gold, as reported by ShareSansar. That is about Rs {_np_rate / _np_tola:,.0f} a gram. Today's rate is on the <a href="/gold-price/npr/">gold price in Nepal</a> page. This guide covers what you pay on top of the rate and the rules on how you pay.</p>
