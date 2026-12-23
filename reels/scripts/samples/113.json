@@ -72,7 +72,8 @@
    "red_cue": "red.",
    "with": {"who": "tally", "expr": "confident", "pose": "explain"},
    "sfx": [{"at": "Faraday", "s": "whoosh"}, {"at": "tiny", "s": "pop"}, {"at": "Break", "s": "impact"}, {"at": "red.", "s": "ding"}],
-   "say": "Faraday worked out why. The colour comes from the tiny size of the gold pieces. Break gold small enough, and it turns red."
+   "say": "Faraday worked out why. The colour comes from the tiny size of the gold pieces. Break gold small enough, and it turns red.",
+   "hold": 1.0
   },
   {
    "type": "faraday",
