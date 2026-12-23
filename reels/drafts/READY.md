@@ -4,7 +4,7 @@ A39 adds each checked draft here: file, score, one-line summary. Builders take t
 
 ## Ready
 
-- `2026-12-22-crown-jewels-blood-part-2.json`, 8.4/10, two-part (part 2): Blood is chased and caught, demands the King, and is pardoned with Irish lands worth £500 a year; The National Archives says it isn't clear why. Keeper pension scene cut (sources conflict).
+- USED `2026-12-22-crown-jewels-blood-part-2.json`, 8.4/10: built as 115.json, delivered 2026-12-23 slot 7 (38.4 s, -14.5 LUFS; new blood modes alarm, caught, demand, king, pardon, why, only; added 'home from Flanders' and 'bent back into shape', both WHE). Original entry:, two-part (part 2): Blood is chased and caught, demands the King, and is pardoned with Irish lands worth £500 a year; The National Archives says it isn't clear why. Keeper pension scene cut (sources conflict).
 
 ## Used
 
