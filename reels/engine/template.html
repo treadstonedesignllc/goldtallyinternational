@@ -10618,7 +10618,7 @@ function buildBlood(el, sc) {
     o.q = svgEl("g", { opacity: 0 }, s); o.q.innerHTML = '<text y="80" text-anchor="middle" font-family="Inter" font-weight="900" font-size="300" fill="url(#bdg' + n + ')" stroke="#7A5210" stroke-width="8">?</text>';
     o.card = svgEl("g", { opacity: 0 }, s);
     o.card.innerHTML = '<rect x="-370" y="-96" width="740" height="192" rx="30" fill="#FFFFFF" stroke="#1B120C" stroke-width="6"/><text y="6" text-anchor="middle" font-family="Inter" font-weight="900" font-size="58" fill="#1B120C">' + esc(sc.quote || "\u201CIt is not clear why.\u201D") + '</text><text y="62" text-anchor="middle" font-family="Inter" font-weight="800" font-size="30" letter-spacing="3" fill="#8A5E12">' + esc(sc.quote_by || "THE NATIONAL ARCHIVES") + '</text>';
-    o.tSv = tyPill(s, 468, 470, sc.services_label || "A reward for past services?", "#F0C75A", "#1B120C", 38);
+    o.tSv = tyPill(s, 468, 432, sc.services_label || "A reward for past services?", "#F0C75A", "#1B120C", 38);
   } else if (o.mode === "only") {
     // 115.json part 2: the flattened crown on its cushion; "1671" pill on first_cue; a FIRST AND ONLY stamp on only_cue; on jewels_cue the crown pops back into shape and glows
     cl.insertAdjacentHTML("beforeend", '<rect x="0" y="0" width="936" height="700" fill="url(#bdnight' + n + ')"/><rect x="0" y="620" width="936" height="80" fill="#2A2420"/><path d="M0 620 L936 620" stroke="#1A1410" stroke-width="6"/><rect x="298" y="588" width="340" height="46" rx="22" fill="#A8323A" stroke="#3A0A10" stroke-width="5"/>');
@@ -10847,7 +10847,7 @@ function drawBlood(o, sc, lt) {
     o.q.setAttribute("transform", "translate(" + (468 + 340 * up).toFixed(1) + " " + (300 - 210 * up + 6 * Math.sin(lt * 3)).toFixed(1) + ") scale(" + ((.3 + .7 * qa) * (1 - .62 * up)).toFixed(3) + ") rotate(" + tilt.toFixed(1) + ")");
     const cq = eb(prog(lt, c0 - .9, .45)); o.card.style.opacity = clamp(cq * 1.6, 0, 1);
     o.card.setAttribute("transform", "translate(468 270) scale(" + (.4 + .6 * cq).toFixed(3) + ")");
-    popIn(o.tSv, eb(prog(lt, m0 - .05, .4)), 468, 470);
+    popIn(o.tSv, eb(prog(lt, m0 - .05, .4)), 468, 432);
     o.glow.setAttribute("opacity", (.4 + .1 * Math.sin(lt * 4)).toFixed(2));
     tySpark(o, lt, lt < c0 ? w0 : lt < m0 ? c0 : m0);
     return;

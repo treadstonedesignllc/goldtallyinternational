@@ -83,7 +83,7 @@
      "s": "whoosh2"
     }
    ],
-   "say": "No! The keeper's son turns up unexpectedly, and the alarm is raised."
+   "say": "No! The keeper's son turns up unexpectedly, home from Flanders, and the alarm is raised."
   },
   {
    "type": "blood",
@@ -224,7 +224,7 @@
    },
    "first_cue": "first",
    "only_cue": "only",
-   "jewels_cue": "Jewels.",
+   "jewels_cue": "shape.",
    "sfx": [
     {
      "at": "first",
@@ -235,11 +235,15 @@
      "s": "impact"
     },
     {
-     "at": "Jewels.",
+     "at": "crown?",
+     "s": "whoosh"
+    },
+    {
+     "at": "shape.",
      "s": "ding"
     }
    ],
-   "say": "Blood was the first and only man who tried to steal the Crown Jewels."
+   "say": "Blood was the first and only man who tried to steal the Crown Jewels. And the crown? It was bent back into shape."
   },
   {
    "type": "end",
@@ -263,7 +267,7 @@
    "say": "I'm Tally. Stay curious, and stay golden."
   }
  ],
- "caption": "The man who grabbed the Crown Jewels was caught. Then the King rewarded him.\n\nOn 9 May 1671 the keeper's son came home unexpectedly, and the alarm was raised. Thomas Blood was chased and caught, and said he would answer to none but the King himself. King Charles II met him, pardoned him and gave him lands in Ireland worth £500 a year. The National Archives says it is not clear why Blood was treated so generously; perhaps it was a reward for earlier services. He was the first and only man who tried to steal the Crown Jewels.\n\nFollow for a new gold story every day.",
+ "caption": "The man who grabbed the Crown Jewels was caught. Then the King rewarded him.\n\nOn 9 May 1671 the keeper's son came home unexpectedly, and the alarm was raised. Thomas Blood was chased and caught, and said he would answer to none but the King himself. King Charles II met him, pardoned him and gave him lands in Ireland worth £500 a year. The National Archives says it is not clear why Blood was treated so generously; perhaps it was a reward for earlier services. He was the first and only man who tried to steal the Crown Jewels, and the crown was bent back into shape.\n\nFollow for a new gold story every day.",
  "hashtags": [
   "#gold",
   "#crownjewels",
@@ -275,10 +279,11 @@
  "link": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-the-uk/?utm_source=instagram&utm_medium=social&utm_campaign=tally-crown-jewels-2",
  "sources": [
   "Historic UK, Ben Johnson, Colonel Blood and the theft of the Crown Jewels (modified 30 Nov 2023; opened 2026-12-22 by A36 and 2026-12-23 by the slot 7 builder via search then fetch): \"disguised as a 'parson' went to see the Crown Jewels and became friendly with Edwards\"; \"proposed a meeting between his wealthy nephew and Edward's daughter\"; \"On 9th May 1671, 'Parson Blood' arrived at 7am. with his 'nephew' and two other men.\"; \"The crown was flattened with the mallet and stuffed into a bag, and the orb stuffed down Blood's breeches.\"; \"Blood's brother-in-law Hunt tried to saw it in half!\"; \"Blood was arrested as he tried to leave the Tower by the Iron-Gate\"; \"I'll answer to none but the King himself\"; \"Blood was not only pardoned\"; \"was given Irish lands worth £500 a year\"; Edwards \"was rewarded by the King and lived to a ripe old age\". https://www.historic-uk.com/HistoryUK/HistoryofEngland/The-Theft-of-the-Crown-Jewels/",
-  "World History Encyclopedia, Mark Cartwright, Colonel Blood & the Theft of the Crown Jewels, 24 Feb 2022 (opened 2026-12-22 by A36 and 2026-12-23 by the slot 7 builder via search then fetch): \"Disguised as a clergyman\"; \"He first made sure that he became friendly with Talbot Edwards\"; \"suggesting a nephew of his would make a fine husband for Edwards' daughter\"; \"The day of the heist was 9 May, the time 7 am.\"; \"That the keeper was 77 years old\"; \"took a hammer to the crown in order to flatten it\"; \"Perrot put the orb down his trousers.\"; \"Halliwell applied a saw to the sceptre\"; keeper's son \"returned home from Flanders\"; \"King Charles did indeed meet Blood.\"; \"a full royal pardon for all past crimes and a grant for land in Ireland worth an annual income of £500\"; Edwards \"struggled to gain a pension until the very end of his life\". https://www.worldhistory.org/article/1953/colonel-blood--the-theft-of-the-crown-jewels/",
+  "World History Encyclopedia, Mark Cartwright, Colonel Blood & the Theft of the Crown Jewels, 24 Feb 2022 (opened 2026-12-22 by A36 and 2026-12-23 by the slot 7 builder via search then fetch): \"Disguised as a clergyman\"; \"He first made sure that he became friendly with Talbot Edwards\"; \"suggesting a nephew of his would make a fine husband for Edwards' daughter\"; \"The day of the heist was 9 May, the time 7 am.\"; \"That the keeper was 77 years old\"; \"took a hammer to the crown in order to flatten it\"; \"Perrot put the orb down his trousers.\"; \"Halliwell applied a saw to the sceptre\"; keeper's son \"returned home from Flanders\"; \"King Charles did indeed meet Blood.\"; \"a full royal pardon for all past crimes and a grant for land in Ireland worth an annual income of £500\"; Edwards \"struggled to gain a pension until the very end of his life\"; \"St. Edward's crown was bent back into shape\". https://www.worldhistory.org/article/1953/colonel-blood--the-theft-of-the-crown-jewels/",
   "The National Archives (UK), Education, The King, the Crown and the Colonel (opened 2026-12-22 by A36 and 2026-12-23 by the slot 7 builder via search then fetch): \"In 1671 Thomas Blood was the first and only man who attempted to steal them.\"; \"He even arranged a marriage between his 'nephew' and keeper Edward's daughter.\"; \"King Charles II visited Blood in the Tower in private.\"; \"Father and son were pardoned and Blood was given a pension in August of that year.\"; \"It is not clear why Thomas Blood was treated with such generosity.\" https://www.nationalarchives.gov.uk/education/resources/the-king-the-crown-the-colonel/",
   "HISTORY, Irish adventurer \"Colonel Blood\" steals crown jewels, May 9, 1671 (updated 27 May 2025; opened 2026-12-22 by A36 and 2026-12-23 by the slot 7 builder via search then fetch): \"they were caught in the act when the keeper's son showed up unexpectedly, and an alarm went out to the Tower guard\"; \"One man shoved the Royal Orb down his breeches while Blood flattened the Crown with a mallet\"; \"Blood was brought before the king.\" https://www.history.com/this-day-in-history/captain-blood-steals-crown-jewels",
-  "The National Archives (UK), Education, Attempt to steal the Crown Jewels (newsletter of 9 May 1671, SP 29/289/187; opened 2026-12-22 by A36 and 2026-12-23 by the slot 7 builder via search then fetch, cross-check): \"one a Clergy habit\"; \"bound wounded and gagged Mr. Edwards\"; \"Mr Edwards son coming in and finding his father in that condition pursued\"; \"2 were taken about the Iron Gate\"; \"the first and only man who attempted to steal them\". https://www.nationalarchives.gov.uk/education/resources/significant-events/attempt-to-steal-the-crown-jewels/"
+  "The National Archives (UK), Education, Attempt to steal the Crown Jewels (newsletter of 9 May 1671, SP 29/289/187; opened 2026-12-22 by A36 and 2026-12-23 by the slot 7 builder via search then fetch, cross-check): \"one a Clergy habit\"; \"bound wounded and gagged Mr. Edwards\"; \"Mr Edwards son coming in and finding his father in that condition pursued\"; \"2 were taken about the Iron Gate\"; \"the first and only man who attempted to steal them\". https://www.nationalarchives.gov.uk/education/resources/significant-events/attempt-to-steal-the-crown-jewels/",
+  "History Hit, 10 Facts About Thomas Blood's Daredevil Attempt to Steal the Crown Jewels (opened 2026-12-23 by the slot 7 builder via search then fetch, cross-check): Wythe Edwards \"unexpectedly returned home from his military duties in Flanders\"; Blood \"refused to be questioned by anyone but the King himself\"; \"Blood was pardoned for his crimes and given lands in Ireland worth £500\"; \"the Crown Jewels were eventually repaired\". https://www.historyhit.com/facts-about-thomas-bloods-attempt-to-steal-crown-jewels/"
  ],
- "notes": "Built by the slot 7 run, 2026-12-23, from READY draft 2026-12-22-crown-jewels-blood-part-2.json (8.4), voice as drafted (A38 and A39 passes). Builder searched, then fetched Historic UK, WHE, TNA, HISTORY and History Hit: keeper's son turned up unexpectedly (HISTORY, WHE, History Hit); caught (all five, place differs, so none named); 'I'll answer to none but the King himself' (Historic UK verbatim); Charles II met him (all five); pardon (WHE, TNA, History Hit) and Irish lands worth £500 a year (Historic UK, WHE, History Hit); TNA: 'It is not clear why... Perhaps it was a reward for previous services' and 'first and only man who attempted to steal them'; crown bent back into shape (WHE). Seven statement cards replaced by new blood modes alarm, caught, demand, king, pardon, why, only; the hook reuses jewelcrown with a new q_cue red '?'. Music hype to match part 1."
+ "notes": "Built by the slot 7 run, 2026-12-23, from READY draft 2026-12-22-crown-jewels-blood-part-2.json (8.4), voice as drafted (A38 and A39 passes). Builder searched, then fetched Historic UK, WHE, TNA, HISTORY and History Hit: keeper's son turned up unexpectedly (HISTORY, WHE, History Hit); caught (all five, place differs, so none named); 'I'll answer to none but the King himself' (Historic UK verbatim); Charles II met him (all five); pardon (WHE, TNA, History Hit) and Irish lands worth £500 a year (Historic UK, WHE, History Hit); TNA: 'It is not clear why... Perhaps it was a reward for previous services' and 'first and only man who attempted to steal them'; crown bent back into shape (WHE). Seven statement cards replaced by new blood modes alarm, caught, demand, king, pardon, why, only; the hook reuses jewelcrown with a new q_cue red '?'. Music hype to match part 1. Added after the first render (33.9 s): 'home from Flanders' (WHE, History Hit) and 'It was bent back into shape' (WHE: St. Edward's crown was bent back into shape)."
 }
