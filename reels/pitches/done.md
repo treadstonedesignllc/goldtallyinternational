@@ -102,4 +102,4 @@
 - The gold of Troy that vanished in 1945 (part 1) (105.json, delivered 2026-12-22 slot 6)
 - Where the gold of Troy went (part 2) (106.json, delivered 2026-12-22 slot 7)
 - The first Olympic champions won silver, not gold (107.json, delivered 2026-12-23 slot 1)
-- IN PROGRESS 2026-12-23 slot 2: King Tut's gold mask lost its beard (pitch 152)
+- King Tut's gold mask lost its beard (108.json, delivered 2026-12-23 slot 2)

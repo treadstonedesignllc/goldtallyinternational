@@ -118,7 +118,7 @@ Added 2026-12-23 by A13: pitches 144 to 153, every source opened today (web fetc
 - Visuals: a camera rising up the white dome to the glinting tip on "tip"; the gold finial swapped for a slightly duller copy with a "19th century" label on "copy"; lightning, the Humayun finial tipping, then cut-away layers (wood, copper pots, gold skin) on "not solid".
 - Note: the Taj gold was replaced, not "stolen": a Wikipedia line says its gold shield was removed during the Jat despoliation, single source, so leave it out. Sources differ on the Taj copy's metal (gilded bronze, official site; "a similar copper finial", Aga Khan Trust): say "a gilded copy". 15 ft height is Wikipedia only: optional. Distinct from 58.json (Peacock Throne).
 
-### 152. King Tut's gold mask lost its beard, then got epoxy (added 2026-12-23)
+### 152. King Tut's gold mask lost its beard, then got epoxy (added 2026-12-23) USED 2026-12-23 slot 2 (108.json)
 - Format: famous object (Egyptian Museum, Cairo), conservation story, channel YT. Famous name in line 1.
 - Hook: King Tut's gold mask lost its beard. Someone glued it with epoxy.
 - Story: a person (conservator Christian Eckmann), a want (to put the beard back properly), an obstacle (hard epoxy stuck to 3,300-year-old gold), an ending (weeks of wooden tools, beeswax, and the mask back on show).
