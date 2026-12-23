@@ -80,7 +80,9 @@ BAD = {"woman", "women", "girl", "man", "men", "person", "people", "model", "fac
        # A14 review 15 (22 Dec): glass bead costume bracelet, autumn leaf with a silver ring, key ring, brass pendulum,
        # Swiss Bank Corporation kilo bars, brass eyelets
        "bead", "beads", "beaded", "leaf", "leaves", "ivy", "autumn", "key", "keys", "keychain", "pendulum", "cone",
-       "swiss", "eyelet", "eyelets", "grommet", "loosen", "closure"}
+       "swiss", "eyelet", "eyelets", "grommet", "loosen", "closure",
+       # A14 review 16 (23 Dec): crystal costume ring cluster for Jaipur, silver signet ring beside a brass wax seal
+       "crystal", "crystals", "rhinestone", "seal", "imprint", "wax", "signet"}
 # Photographers whose gold bars all carry one company's logo and slogan.
 BAD_USERS = {"global_intergold", "hamiltonleen", "motionstock",  # motionstock: 3D cash renders with currency signs
              "zlaťáky"}  # Czech dealer: bars with refiner logos (Heraeus) next to platinum bars

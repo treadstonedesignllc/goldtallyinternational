@@ -180,3 +180,15 @@ Rejected 7 (data and files pushed 05:13Z, before the 05:17Z image run). tools/pe
 | gold-rate-in-jaipur-today | Pixabay 4333047 | raw nugget on river stones, nothing about Jaipur jewellery rates | gold necklace red stones -> gold jewellery set |
 | how-to-buy-gold-bars | Pixabay 5376736 | kilo bars stamped "Swiss Bank Corporation", a brand | gold bullion bars -> gold bars closeup |
 | what-is-585-gold | Pixabay 4708034 | heap of brass and silver eyelets, not gold | gold ring macro -> 14k gold ring |
+
+## Review 16, 2026-12-23T05:20Z
+New since review 15: 4 photos (workflow commit 28737c54, 22 Dec 06:00Z). Contact sheet of all 4 viewed. Also viewed India customs at full size now its freeze has ended (22 Dec).
+Kept 2, alt written and alt_seen set: 14k-gold-stamp-meaning (plain gold band on mossy bark), bringing-gold-to-vietnam (fine chain with blue teardrop pendant).
+Rejected 3. tools/pexels_images.py now also blocks crystal, crystals, rhinestone, seal, imprint, wax, signet. Dubai customs alt after its freeze (25 Dec).
+
+| Guide | Photo | Why | Query old -> new |
+|---|---|---|---|
+| gold-rate-in-jaipur-today | Pixabay 10316406 | crystal costume ring cluster, not gold jewellery | gold jewellery set -> gold bangles pair |
+| what-is-585-gold | Pixabay 1017797 | silver signet ring with a green stone beside a brass wax seal, not 14K gold | 14k gold ring -> plain gold ring |
+| bringing-gold-to-india-from-abroad | Pixabay 395112 | same A34 shoot as Kerala and zakat: silver dome, pearls and costume chains | gold necklace -> gold bangles closeup |
+Today's 11:17 Dhaka run (23 Dec) not yet committed at review time; review it next run.
