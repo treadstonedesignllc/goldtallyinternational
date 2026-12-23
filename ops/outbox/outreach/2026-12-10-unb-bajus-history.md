@@ -33,3 +33,9 @@ The figures above are scoped to 1 October to 5 December and are still true. The 
 - Subject: replace "since October" with "since June".
 - Add: "Counting the Tk 2,216 cut on 20 June, where our record starts, BAJUS changed the 22K price 81 times to 19 December 2026: 37 rises and 44 cuts. 22K reached Tk 247,743 per bhori on 25 August, fell to Tk 194,964 on 22 November, and has stood at Tk 203,653 since the Tk 3,150 cut on 19 December."
 - Recheck once more on the send day: any BAJUS change after 19 December adds a row and changes these counts.
+
+## Send-day refresh (A26, 23 Dec, checked against bajus-history.json row 82 and the 22 Dec page text in dist/site; live fetch from the shell refused)
+BAJUS cut 22K by Tk 3,149 on 22 December, so the 21 Dec lines above are out of date. Use these instead:
+- Subject: replace "since October" with "since June".
+- Add: "Counting the Tk 2,216 cut on 20 June, where our record starts, BAJUS changed the 22K price 82 times to 22 December 2026: 37 rises and 45 cuts. 22K reached Tk 247,743 per bhori on 25 August, fell to Tk 194,964 on 22 November, and has stood at Tk 200,504 since the Tk 3,149 cut on 22 December."
+- Recheck on the send day: any BAJUS change after 22 December adds a row and changes these counts.
