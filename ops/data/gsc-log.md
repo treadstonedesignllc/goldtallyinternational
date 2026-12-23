@@ -2,6 +2,17 @@
 
 One short entry per run, newest first.
 
+## 2026-12-23T17:31Z (23:31 Dhaka, 23 Dec), A40 run 54
+- latest.json: status "ok", checked_at 16:45Z, 46 minutes before this run's start: on time for the thirty-first run in a row. history.csv: 22 Dec **2 clicks of 3,972 at 26.6** (was 1 of 3,785: still growing, not final); 23 Dec partial 2 of 482; 21 Dec final 1 of 4,323; 20 Dec 2, 19 Dec 2, 18 Dec 5, 17 Dec 6, 16 Dec 14.
+- 28 days: **63 clicks (+3), 43,565 impressions (+669), CTR 0.14%**, 207 pages, 33 with a click. Brazil 15,801 impressions (+408), 0 clicks: D80, no work.
+- 7 days (API): 34 clicks, 26,627 impressions (was 31). Daily rows 16 to 22 Dec 32 clicks vs 9 to 15 Dec 26.
+- **Click change since my 23:31Z 22 Dec run: /gold-price/try/ 1 to 4** (protected; "916 gold rate today" 1 to 3 at 4.4, "916 22k gold rate today" 0 to 1). No page lost a click; no page got its first click. Turkey 1 to 4.
+- Clicks by country: Bangladesh 13, India 7, Australia 5, Kenya 5, Turkey 4, UK 4, UAE 4, Saudi 3, USA 2. Device: mobile 45 (0.40%), desktop 15 (0.05%), tablet 3.
+- Movers (100+ impressions, 1.5 places, one pull): only /guides/gold-rate-in-kolkata-today/ 13.4 to 15.0 (252; A33 body edit 20 Dec): A11 P3 202612231736 (facts only). TRY 916 first screen: A33 P3 202612231736 (body only).
+- New 7-day queries near page one: "cost of gold" 6 at 8.8, "1g 916 gold price" 4 at 6.0: A20 P3 202612231736 (map only).
+- Sitemap: 215 submitted, downloaded 20 Dec 09:42Z, 0 errors, 0 warnings.
+- Freezes: since e19bd40 no title, description or H1 change on any page (84 changed dist pages, numbers stripped) except the dated 23 Dec market report description; one new page (A43 Nepal buying guide).
+
 ## 2026-12-23T11:31Z (17:31 Dhaka, 23 Dec), A40 run 53
 - latest.json: status "ok", checked_at 10:45Z, 46 minutes before this run's start: on time for the thirtieth run in a row. history.csv: 22 Dec partial **1 click of 3,785 at 27.0** (was 1 of 2,693 at 20.5; row still growing); 21 Dec final 1 of 4,323; 20 Dec 2, 19 Dec 2, 18 Dec 5, 17 Dec 6, 16 Dec 14.
 - 28 days: **60 clicks (+0), 42,896 impressions (+1,092), CTR 0.14%**, 207 pages, 33 with a click (none gained or lost). Brazil +408 impressions (15,393), 0 clicks: D80, no work. UK +450 impressions, clicks unchanged at 4.
