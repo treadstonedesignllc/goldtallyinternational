@@ -72,7 +72,7 @@ guide("leaving-saudi-arabia-with-gold", "Leaving Saudi Arabia With Gold: SAR 40,
     ["Husband", "6 g 21K ring and SAR 8,000 cash", money(_sa_husband, "SAR", 0), "No: below SAR 40,000"],
     ["Wife, not declaring", "The same jewellery", "First violation fine of 25%: " + money((_sa_wife_worn + _sa_wife_new) * 0.25, "SAR", 0), "Seized and fined, if no crime is suspected"],
 ], "Worked example: how the Saudi SAR 40,000 declaration applies to a family leaving with gold")}
-<p>The worn jewellery alone is worth {money(_sa_wife_worn, "SAR", 0)} at the example price, so the new necklace is what takes the wife over the line. At any 21K rate above about {money(40000 / 90, "SAR", 0)} a gram, the worn pieces alone reach SAR 40,000. Check the day's 21K rate before you fly rather than relying on the price you paid years ago.</p>
+<p>The worn jewellery alone is worth {money(_sa_wife_worn, "SAR", 0)} at the example price, so the new necklace is what takes the wife over the line. At any 21K rate above about {money(40000 / 90, "SAR", 0)} a gram, the worn pieces alone reach SAR 40,000. Check the day's 21K rate before you fly rather than relying on the price you paid years ago; our page on the <a href="/guides/gold-rate-in-riyadh-today/">gold rate in Riyadh</a> explains how the city's jewellers set their board rates.</p>
 
 <h2>Where you land: one line per country</h2>
 <p>Saudi customs only checks that you declare. What you pay depends on the country you fly to:</p>

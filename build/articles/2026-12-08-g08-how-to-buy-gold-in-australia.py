@@ -29,7 +29,7 @@ guide("how-to-buy-gold-in-australia", "How to Buy Gold in Australia: Where to Bu
     ["Proof or collector coin", "10% GST", "Priced on finish and rarity, not only gold content"],
     ["Gold jewellery", "10% GST", "Not precious metal under the GST Act"],
 ], "GST on common gold purchases in Australia, based on ATO ruling GSTR 2003/10")}
-<p>GST rules can change and individual products can be borderline. Confirm the treatment of a specific item with the ATO or a tax adviser. Our <a href="/guides/gold-facts-and-figures/">gold facts and figures</a> page lists standard purities such as 999.9 and 995.</p>
+<p>GST rules can change and individual products can be borderline. Confirm the treatment of a specific item with the ATO or a tax adviser. Our <a href="/guides/gold-facts-and-figures/">gold facts and figures</a> page lists standard purities such as 999.9 and 995. New Zealand draws its GST line at the same 99.5% fineness, as our guide on <a href="/guides/how-to-buy-gold-in-new-zealand/">how to buy gold in New Zealand</a> explains.</p>
 
 <h2>The Perth Mint and the Kangaroo coin</h2>
 <p>The Perth Mint is owned by the Government of Western Australia and run by Gold Corporation. According to the Perth Mint, the government guarantees Gold Corporation's liabilities under the Gold Corporation Act 1987. It sells bullion coins and bars directly, and many dealers stock its products.</p>
