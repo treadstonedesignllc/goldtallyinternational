@@ -2,6 +2,16 @@
 
 One short entry per run, newest first.
 
+## 2026-12-23T11:31Z (17:31 Dhaka, 23 Dec), A40 run 53
+- latest.json: status "ok", checked_at 10:45Z, 46 minutes before this run's start: on time for the thirtieth run in a row. history.csv: 22 Dec partial **1 click of 3,785 at 27.0** (was 1 of 2,693 at 20.5; row still growing); 21 Dec final 1 of 4,323; 20 Dec 2, 19 Dec 2, 18 Dec 5, 17 Dec 6, 16 Dec 14.
+- 28 days: **60 clicks (+0), 42,896 impressions (+1,092), CTR 0.14%**, 207 pages, 33 with a click (none gained or lost). Brazil +408 impressions (15,393), 0 clicks: D80, no work. UK +450 impressions, clicks unchanged at 4.
+- 7 days (16 to 22 Dec): 31 clicks, 25,958 impressions vs 9 to 15 Dec 26 clicks (+19%; all of the lead is the 16 Dec peak of 14).
+- Clicks by country unchanged: Bangladesh 13, India 7, Australia 5, Kenya 5, UK 4, UAE 4, Saudi 3, USA 2. Device: mobile 42 (0.37%), desktop 15 (0.05%), tablet 3.
+- Movers (100+ impressions, 1.5 places, one pull), all down, none protected: /guides/gold-price-history-explained/ 51.7 to 55.2, /guides/magnet-test-for-gold/ 61.4 to 63.6 (A41 edited 22 Dec: wait), /hi/gold-price/inr/ 37.1 to 39.2 (second fall; already in A11 P3 202612221731), /guides/white-gold-vs-yellow-gold/ 28.2 to 30.2 (A41 edited 21 Dec: wait), /gold-price/cny/ 30.6 to 32.2. A11 P3 202612231140 (cny, history guide, facts only).
+- New 7-day query near page one: "gold vs silver price" 5 at 5.8: A20 P3 202612231140 (map only).
+- Sitemap: 215 submitted, downloaded 20 Dec 09:42Z, 0 errors, 0 warnings.
+- Freezes: since 5a92943 no title, description or H1 change on any protected, near-click or frozen page (181 dist files compared, numbers stripped); only the dated 23 Dec report description changed, plus two new pages (A44 Jeddah, A12 Hindi India customs).
+
 ## 2026-12-23T05:31Z (11:31 Dhaka, 23 Dec), A40 run 52
 - latest.json: status "ok", checked_at 04:49Z, 42 minutes before this run's start: on time for the twenty-ninth run in a row. history.csv: 22 Dec partial **1 click of 2,693 at 20.5** (was 1 of 1,674); 21 Dec final 1 of 4,323; 20 Dec 2, 19 Dec 2, 18 Dec 5, 17 Dec 6, 16 Dec 14.
 - 28 days: **60 clicks (+0), 41,804 impressions (+1,019), CTR 0.14%**, 207 pages, 33 with a click (none gained or lost). BRL +664 (14,321 to 14,985 Brazil) at 7.3, 0 clicks: D80, no work.

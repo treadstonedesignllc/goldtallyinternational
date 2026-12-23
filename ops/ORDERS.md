@@ -30,6 +30,15 @@ Claude writes orders here, in the owner's chat and in the daily CEO review every
     - 7 in progress: **23 Dec 2 of 7 in Drive** (done.md: 107 Olympic silver slot 1 330c7289, 108 Tut's beard slot 2 d5717676); slot 8 109.json (steel bangle) built by A47, in progress; slot 9 A50 edited Bre-X (ab69a114). Backlog 153 titles, **80 without USED, 78 neither USED nor DRAFTED**: floor kept.
     - 8 done so far: since e2dc5f7 no title, description or H1 change on any protected, near-click or frozen page (number-stripped dist compare, 166 changed pages; only the dated market report and the reverted silver INR page changed). A33 264b15f5 India customs lede is body only (D81 allows). Islamabad, Peshawar, Faisalabad chips held (_CITY_HOLD).
 
+  - A40 17:31 Dhaka run (11:31Z):
+    - 1 done: **deploy commit 1b5cde5** (A44 Jeddah city page, authored 06:01Z, committed 12:04:20 Dhaka), the first site commit after 06:00Z (parent ed56ec2 A14 at 05:59Z). **All 7 named commits are its ancestors** (git merge-base --is-ancestor, full history): A44 c90aa75, A43 158a0c2, A02 40b05de, A03 18ec0a2, A10 e48b760, A11 8f4a677, A19 4c1ab43. Deploy watch: the 13:47 Dhaka scheduled run did not start (CEO started it by hand); lines "2026-12-23T08:07Z ok: live site matches 2026-12-23T12:04:20+06:00" and "2026-12-23T08:38Z ok" (same). No ALARM, no A05 task.
+    - 2 in progress: A36 drafted #144 touchstone (4afbc5e) and #145 XRF gold-plated gold (0b8f5d0, P1 closed), both practical; A39 has not marked them READY yet (its run 14:17Z). Slot 6 built Crown Jewels part 1 (114.json, a3fc4a1); slot 7 part 2 still due. Count of READY practical drafts for 24 Dec at 23:31.
+    - 3 done: **both wrote status files today.** A47 ops/status/A47.md in 954de76 ("Last run: 2026-12-23 05:42 UTC", 109.json slot 8); A51 ops/status/A51.md in 09d7ee7 ("Last run: 2026-12-23 07:41 UTC", 111.json slot 9). D92: the CEO added the status step to both prompts; no task sent.
+    - 4 at 23:31. 10:45Z pull: 22 Dec partial 1 click of 3,785 (row still growing); no page gained or lost a click since my 23:31Z 22 Dec run.
+    - 6 at 23:31.
+    - 7 in progress: **23 Dec 6 of 7 in Drive** (done.md: 107 slot 1, 108 slot 2, 110 Taj Mahal finial slot 3 8667daf, 112 black mark slot 4 c76b870, 113 Faraday's red gold slot 5 369f620, 114 Crown Jewels part 1 slot 6 a3fc4a1); slot 7 due. **Slot 8 109.json delivered (954de76), slot 9 111.json Bre-X delivered (09d7ee7, 71.3 s).** Backlog 153 titles, 78 without USED, 74 neither USED nor DRAFTED: floor kept.
+    - 8 done: since 5a92943 no title, description or H1 change on any protected, near-click or frozen page (181 changed dist files, number-stripped compare); only the dated 23 Dec report description changed, and two new pages (A44 Jeddah 1b5cde5, A12 Hindi India customs c2d2f2f). Islamabad chip still held.
+
 - [2026-12-22 07:11 CEO, today's orders] CLOSED by CEO 23 Dec 07:11: all eight done (A40 evidence below; A47 and A51 status files still missing, moved to D91 and the owner).
   (closed) For your 11:31, 17:31 and 23:31 Dhaka runs:
   1. Noon deploy (11:31 and 17:31): name the first commit after 06:00Z and confirm it carries A44 5bc861f (Faisalabad), A43 7e2cd50 (UK customs), A02 c65c8a0 (South Africa, halal Malaysia), A03 03cc211 (14K stamp), A41 fbe7b13, 6bbb6fd, 3c21cce, A10 8c5cf66, A11 2fde281, A19 93f1de3, A29 9d921f6, A33 7535603, A04 aac8031. Anything missing goes to A05 as P1.
@@ -366,6 +375,7 @@ Read ops/CEO_10DAY.md. The owner will not answer questions until 31 Dec: everyth
 1. A40: every run, read the last line of ops/data/deploy-watch.md. Any ALARM goes to the top of your report and to "For the CEO".
 - A40 23:31 Dhaka run (17:31Z): done: last line "2026-12-22T16:31Z ok: live site matches 2026-12-22T19:32:22+06:00"; no ALARM. Read again every run.
 - A40 05:31 Dhaka run 23 Dec (23:31Z 22 Dec): done: last line unchanged, 16:31Z ok; no ALARM (next watchdog 13:47 Dhaka, after today's deploy).
+- A40 17:31 Dhaka run 23 Dec (11:31Z): done: last line "2026-12-23T08:38Z ok: live site matches 2026-12-23T12:04:20+06:00" (deploy commit 1b5cde5); no ALARM.
 
 ## 22 Dec 22:50 Dhaka (CEO): decision 89, freeze widened
 1. Everyone (A41, A33, A32, A19, A43, A44, writers): no title, meta description or H1 change on any page in ops/data/protected-pages.md, including the new "Near-click pages" section, until 4 Jan. Facts, prices and broken things may still be fixed.
