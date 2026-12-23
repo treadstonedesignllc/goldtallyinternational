@@ -44,7 +44,7 @@ _g26_up = sum(1 for c in _g26_ch if c > 0)
 _g26_dn = sum(1 for c in _g26_ch if c < 0)
 # Full-year count (task 202612200643, A35 decision 21 Dec): BAJUS's own running total gives 77 changes from 1 January
 # to 19 June (Dhaka Tribune, 22 June: 79 including our 20 and 22 June rows); checked against BAJUS totals quoted on
-# 24 Jun (80), 6 Aug (98), 26 Sep (117) and 13 Nov (137). Evidence: ops/drafts/A27/bajus-2026-full-year-count.md.
+# 24 Jun (80), 6 Aug (98), 26 Sep (117), 13 Nov (137) and 11 Dec 10:00 (156, Daily Sun). Evidence: ops/drafts/A27/bajus-2026-full-year-count.md.
 _g26_PRE = 77
 _g26_total = _g26_PRE + _g26_n
 _g26_first, _g26_last = _g26_rows[0], _g26_rows[-1]
@@ -106,7 +106,7 @@ guide("gold-price-2026", "Gold price in 2026: the year in data, USD and BAJUS", 
 ], "BAJUS 22K gold rate in 2026, key figures")}
 <ul>
 <li>From {_g26_day(_g26_first["effective"])} to {_g26_day(_g26_upd)}, BAJUS changed the rate {_g26_n} times: {_g26_up} rises and {_g26_dn} cuts.</li>
-<li>Across the whole year to {_g26_day(_g26_upd)}, BAJUS changed its rates {_g26_total} times, including one VAT adjustment. The {_g26_PRE} changes from 1 January to 19 June are BAJUS's own count, as reported by the Dhaka Tribune on 22 June 2026. BAJUS's running totals reported on 24 June, 6 August, 26 September and 13 November match that count plus our record exactly.</li>
+<li>Across the whole year to {_g26_day(_g26_upd)}, BAJUS changed its rates {_g26_total} times, including one VAT adjustment. The {_g26_PRE} changes from 1 January to 19 June are BAJUS's own count, as reported by the Dhaka Tribune on 22 June 2026. BAJUS's running totals reported on 24 June, 6 August, 26 September, 13 November and 11 December match that count plus our record exactly.</li>
 <li>From the high to the low, 22K fell by Tk {_g26_hi["k22"] - _g26_lo["k22"]:,} per bhori ({_g26_pc(_g26_hi["k22"], _g26_lo["k22"])}).</li>
 <li>The latest rate is Tk {abs(_g26_last["k22"] - _g26_first["k22"]):,} ({_g26_pc(_g26_first["k22"], _g26_last["k22"])}) {"below" if _g26_last["k22"] < _g26_first["k22"] else "above"} the rate at the start of the record.</li>
 </ul>
@@ -141,6 +141,7 @@ guide("gold-price-2026", "Gold price in 2026: the year in data, USD and BAJUS", 
           ("The Business Standard: Gold price jumps Tk 9,856 per bhori (6 August 2026, BAJUS count of 98)", "https://www.tbsnews.net/bangladesh/gold-price-jumps-tk9856-bhori-1507891"),
           ("The Business Standard: Gold prices cut again after two consecutive hikes (26 September 2026, BAJUS count of 117)", "https://www.tbsnews.net/economy/gold-prices-cut-again-after-two-consecutive-hikes-1554531"),
           ("Dhaka Tribune: Gold prices fall for third straight day (13 November 2026, BAJUS count of 137)", "https://www.dhakatribune.com/bangladesh/424484/gold-prices-fall-for-third-straight-day"),
+          ("Daily Sun: Gold prices drop by Tk5,252 per bhori in Bangladesh (11 December 2026, BAJUS count of 156)", "https://www.daily-sun.com/business/914287"),
           ("bdnews24: BAJUS monthly change counts for January, February and March 2026 (22 October 2026)", "https://bdnews24.com/business/z0ac0ea9n4"),
           ("bdnews24: Gold prices plunge, fall by Tk 10,964 per Bhori in a day (20 November 2026)", "https://bdnews24.com/business/avhsllim7i"),
       ])
