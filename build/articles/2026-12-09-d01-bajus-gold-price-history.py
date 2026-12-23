@@ -41,6 +41,13 @@ _bj_n = len(_bj_cnt_ch)
 _bj_up = sum(1 for c in _bj_cnt_ch if c > 0)
 _bj_down = sum(1 for c in _bj_cnt_ch if c < 0)
 _bj_basis = (f", counting the Tk {abs(_bj_ch0):,} {'cut' if _bj_ch0 < 0 else 'rise'} on {_bj_day(_bj_first['effective'])}" if _bj_ch0 else "")
+# Full-year 2026 count (A35, 23 Dec): BAJUS's own running total was 79 on 22 June (Dhaka Tribune), so 77 changes from
+# 1 January to 19 June; add every counted change in this record from 20 June to 31 December. Checked against BAJUS's
+# reported totals on 24 Jun, 6 Aug, 26 Sep, 13 Nov, 11 Dec and 22 Dec (ops/drafts/A27/bajus-2026-full-year-count.md).
+_bj_cnt_rows = ([_bj_first] if _bj_ch0 else []) + _bj_rows[1:]
+_bj_n26 = sum(1 for r in _bj_cnt_rows if "2026-06-20" <= r["effective"][:10] <= "2026-12-31")
+_bj_y26 = 77 + _bj_n26
+_bj_y26_to = min(_bj["checked"], "2026-12-31")
 _bj_hi = max(_bj_rows, key=lambda r: r["k22"])
 _bj_lo = min(_bj_rows, key=lambda r: r["k22"])
 _bj_bigdown = min(range(1, len(_bj_rows)), key=lambda i: _bj_ch[i])
@@ -173,6 +180,7 @@ guide("bajus-gold-price-history", f"BAJUS gold price history: every change since
 <li><strong>The largest single rise was Tk {_bj_ch[_bj_bigup]:,}</strong>, on {_bj_day(_bj_rows[_bj_bigup]["effective"])}. {_bj_rows[_bj_bigup]["sources"][0]["publisher"]} reported that it took 22K from Tk {_bj_rows[_bj_bigup - 1]["k22"]:,} to Tk {_bj_rows[_bj_bigup]["k22"]:,}.</li>
 <li><strong>Prices changed twice in one day on {len(_bj_twice)} days</strong> ({" and ".join(_bj_day(d) for d in _bj_twice)}). On 4 December BAJUS raised 22K by Tk 2,099 at 10 am and cut it by the same amount at 2:30 pm.</li>
 <li><strong>Net change over the period:</strong> Tk {_bj_net:+,} per bhori for 22K ({_bj_pct(_bj_first["k22"], _bj_last["k22"])}) from {_bj_start} to {_bj_day(_bj_upd)}. From the low on {_bj_day(_bj_lo["effective"])} to the latest rate, 22K rose by Tk {_bj_last["k22"] - _bj_lo["k22"]:,} ({_bj_pct(_bj_lo["k22"], _bj_last["k22"])}).</li>
+<li><strong>Across 2026 as a whole, BAJUS changed its gold rates {_bj_y26} times to {_bj_day(_bj_y26_to, True)}</strong>, including one VAT adjustment: 77 times from 1 January to 19 June by BAJUS's own running count (79 on 22 June, as reported by the Dhaka Tribune, less the changes of 20 and 22 June in this record), and {_bj_n26} times from 20 June. The running totals BAJUS gave the press later in the year (156 on 11 December, reported by the Daily Sun) match this record on the day.</li>
 </ul>
 
 <h2>How BAJUS sets the gold price</h2>
@@ -189,7 +197,7 @@ guide("bajus-gold-price-history", f"BAJUS gold price history: every change since
 <h3>Notes on individual rows</h3>
 <ul class="sm">{"".join(f"<li><strong>{_bj_when(r)}:</strong> {_bj_esc(r['note'])}</li>" for r in _bj_rows if r.get("note"))}</ul>
 <p>Spotted a rate that differs from the BAJUS announcement? Tell us through the <a href="/contact/">contact page</a> and we will check and correct it under our <a href="/editorial-policy/#corrections">corrections policy</a>. For units and conversions, see <a href="/guides/gold-facts-and-figures/">gold facts and figures</a>, and for the city markets, the <a href="/guides/gold-rate-in-dhaka-today/">gold price in Dhaka</a> and <a href="/guides/gold-rate-in-chattogram-today/">gold price in Chattogram</a>.</p>''',
-      faqs=[("How often does BAJUS change the gold price?", f"Often. BAJUS changed the 22K rate {_bj_n} times from {_bj_start} to {_bj_day(_bj_upd, True)}{_bj_basis}: {_bj_up} rises and {_bj_down} cuts. On {len(_bj_twice)} days in that period it changed the rate twice."),
+      faqs=[("How often does BAJUS change the gold price?", f"Often. BAJUS changed the 22K rate {_bj_n} times from {_bj_start} to {_bj_day(_bj_upd, True)}{_bj_basis}: {_bj_up} rises and {_bj_down} cuts. On {len(_bj_twice)} days in that period it changed the rate twice. Across 2026 as a whole, BAJUS changed its rates {_bj_y26} times to {_bj_day(_bj_y26_to, True)}, using its own running count for 1 January to 19 June."),
             ("Who sets the gold price in Bangladesh?", "The Bangladesh Jewellers Association (BAJUS), through its Standing Committee on Pricing and Price Monitoring. One rate applies nationwide for 22K, 21K, 18K and traditional gold."),
             ("Does the BAJUS gold price include VAT?", "Yes. Since 18 June 2026 BAJUS rates include VAT, a fixed Tk 2,500 per bhori. Making charges are extra."),
             (f"What was the highest 22K BAJUS rate since {_bj_since}?", f"Tk {_bj_hi['k22']:,} per bhori, in force from {_bj_day(_bj_hi['effective'], True)}. The lowest was Tk {_bj_lo['k22']:,}, from {_bj_day(_bj_lo['effective'], True)}."),
@@ -205,6 +213,8 @@ guide("bajus-gold-price-history", f"BAJUS gold price history: every change since
           ("The Business Standard: Gold price jumps Tk6,823 per bhori, biggest single-day hike in two months (5 December 2026)", "https://www.tbsnews.net/bangladesh/gold-price-jumps-tk6823-bhori-biggest-single-day-hike-two-months-1623756"),
           ("UNB: Gold prices fall by Tk 4,199 in two rounds after four straight hikes (2 December 2026)", "https://unb.com.bd/category/Business/gold-prices-fall-by-tk-4199-in-two-rounds-after-four-straight-hikes/201804"),
           ("Dhaka Tribune: Gold prices fall again (2 December 2026)", "https://www.dhakatribune.com/business/426349/gold-prices-fall-again"),
+          ("Dhaka Tribune: Gold prices rise again after consecutive declines (22 June 2026, BAJUS count of 79 changes)", "https://www.dhakatribune.com/business/413290/gold-prices-rise-again-after-consecutive-declines"),
+          ("Daily Sun: BAJUS gold price change of 11 December 2026 (BAJUS count of 156 changes)", "https://www.daily-sun.com/business/914287"),
           ("Barlekha Today: BAJUS cuts gold price by same amount four and a half hours after raising it in the morning (4 December 2026)", "https://barlekhatoday.com/en/news/bn-20261204-17869"),
       ])
 
