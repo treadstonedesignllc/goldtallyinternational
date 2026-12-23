@@ -2,6 +2,16 @@
 
 One short entry per run, newest first.
 
+## 2026-12-23T05:31Z (11:31 Dhaka, 23 Dec), A40 run 52
+- latest.json: status "ok", checked_at 04:49Z, 42 minutes before this run's start: on time for the twenty-ninth run in a row. history.csv: 22 Dec partial **1 click of 2,693 at 20.5** (was 1 of 1,674); 21 Dec final 1 of 4,323; 20 Dec 2, 19 Dec 2, 18 Dec 5, 17 Dec 6, 16 Dec 14.
+- 28 days: **60 clicks (+0), 41,804 impressions (+1,019), CTR 0.14%**, 207 pages, 33 with a click (none gained or lost). BRL +664 (14,321 to 14,985 Brazil) at 7.3, 0 clicks: D80, no work.
+- 7 days (16 to 22 Dec, history.csv): 31 clicks, 24,866 impressions vs 9 to 15 Dec 26 clicks, 15,394 (+19% clicks; all of the lead is the 16 Dec peak of 14).
+- Clicks by country (D80) unchanged: Bangladesh 13, India 7, Australia 5, Kenya 5, UK 4, UAE 4, Saudi 3, USA 2, Egypt 2, Sri Lanka 2, Morocco 2, 11 countries 1 each. Device: mobile 42 of 11,163 (0.38%), desktop 15 of 30,440 (0.05%), tablet 3.
+- Movers (60+ impressions, 1.5 places, one pull): down /hi/gold-price/inr/ 35.6 to 37.1 (131; rose one pull earlier), /guides/gold-rate-in-karachi-today/ 35.8 to 37.4 (60, protected): added to A11 P3 202612221731 (facts only).
+- New 7-day queries near page one: "916 1 gram gold" 5 at 3.8 (/gold-price/try/), "3 sovereign gold rate" 4 at 10.0, "bullion gold rate in karachi" 4 at 12.8: A20 P3 202612230545 (map only). The rest past position 23.
+- Sitemap: 215 submitted, downloaded 20 Dec 09:42Z, 0 errors, 0 warnings (A24: Google has not re-read it since 20 Dec; A34 P2 URL Inspection covers it).
+- D89 check of A41 (order 5): row 142 /silver-price/inr/ was edited by A29 on 18 Dec (e645c2a93), inside 14 days: A40 reverted A41's title, H1 and description (57ace102, before the noon deploy); body kept. Freezes: since e2dc5f7 no other title, description or H1 change in dist (number-stripped compare of 166 changed pages).
+
 ## 2026-12-22T23:31Z (05:31 Dhaka, 23 Dec), A40 run 51
 - latest.json: status "ok", checked_at 22:36Z, 55 minutes before this run's start: on time for the twenty-eighth run in a row. history.csv: **21 Dec final: 1 click, 4,323 impressions at 19.5** (same in the 16:45Z and 22:36Z pulls, so the row stopped growing); 22 Dec partial 1 of 1,674 at 17.8; 20 Dec 2 of 4,808, 19 Dec 2, 18 Dec 5, 17 Dec 6, 16 Dec 14.
 - 28 days: **60 clicks (+1), 40,785 impressions (+1,029), CTR 0.15%**, 207 pages, 33 with a click. BRL +719 (12,979 to 13,698) at 7.2, 0 clicks: D80, no work. Without BRL: 60 clicks, 27,087 impressions (+310).
