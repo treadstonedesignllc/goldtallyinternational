@@ -804,6 +804,45 @@ function tutMaskMarkup(n) {
     '<path d="M0 -190 L-7 -158 L7 -158" stroke="' + INK + '" stroke-width="4" fill="none"/><path d="M-16 -142 Q0 -134 16 -142" stroke="#B0582A" stroke-width="5" fill="none" stroke-linecap="round"/>' +
     '<path d="M0 -296 L-8 -262 L0 -250 L8 -262Z" fill="' + LAP + '" stroke="' + INK + '" stroke-width="3"/><path d="M-60 -270 Q-40 -290 -10 -292" stroke="#FFF6D2" stroke-width="7" fill="none" opacity=".7" stroke-linecap="round"/>';
 }
+/* ---------- finial (110.json): a Mughal dome finial, base centre 0,0, rising to about y -236 (stacked bulbs on a pole, a crescent moon with its horns pointing up). kind: gold (original gold), copy (gilded bronze: a warmer, slightly duller gold), cut (copy with its right half cut away to show a thin gold skin over bronze). fnDefs(id) gives the gradients; fnDome draws a white onion dome (Taj-like) with its tip at 0,-340 and drum below 0,0; fnHumDome a rounder white dome with tip at 0,-215 ---------- */
+function fnDefs(id) {
+  const g = (k, a, b, c) => '<linearGradient id="' + id + k + '" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="' + a + '"/><stop offset=".45" stop-color="' + b + '"/><stop offset="1" stop-color="' + c + '"/></linearGradient>';
+  return g("g", "#FFF0B8", "#F0C75A", "#A8741C") + g("c", "#F6D98A", "#D9A441", "#8E5E1A") + g("w", "#FFFFFF", "#F1EEE6", "#C9C3B6") + g("b", "#B07A48", "#8C5A2B", "#5E3A18");
+}
+function fnShape() { // the finial silhouette as a list of [svg tag string] with {F} for fill
+  return [
+    '<path d="M-36 0 L36 0 L27 -16 L-27 -16Z" fill="{F}" stroke="{E}" stroke-width="4" stroke-linejoin="round"/>',
+    '<ellipse cx="0" cy="-44" rx="37" ry="29" fill="{F}" stroke="{E}" stroke-width="4"/>',
+    '<rect x="-11" y="-80" width="22" height="10" rx="3" fill="{F}" stroke="{E}" stroke-width="4"/>',
+    '<ellipse cx="0" cy="-100" rx="29" ry="23" fill="{F}" stroke="{E}" stroke-width="4"/>',
+    '<rect x="-17" y="-129" width="34" height="8" rx="3" fill="{F}" stroke="{E}" stroke-width="4"/>',
+    '<ellipse cx="0" cy="-148" rx="20" ry="18" fill="{F}" stroke="{E}" stroke-width="4"/>',
+    '<rect x="-5" y="-206" width="10" height="44" rx="3" fill="{F}" stroke="{E}" stroke-width="3"/>',
+    '<circle cx="0" cy="-180" r="10" fill="{F}" stroke="{E}" stroke-width="3"/>',
+    '<path d="M-26 -236 A26 26 0 0 0 26 -236 A34 34 0 0 1 -26 -236Z" fill="{F}" stroke="{E}" stroke-width="4" stroke-linejoin="round"/>'
+  ];
+}
+function fnFinial(id, kind) {
+  const F = kind === "gold" ? "url(#" + id + "g)" : "url(#" + id + "c)", E = kind === "gold" ? "#7A5210" : "#6B4310";
+  let s = fnShape().map(t => t.replace("{F}", F).replace("{E}", E)).join("");
+  s += '<path d="M-24 -52 Q-22 -66 -10 -70 M-18 -104 Q-16 -114 -8 -118 M-12 -152 Q-10 -160 -4 -162" stroke="#FFFFFF" stroke-width="5" fill="none" stroke-linecap="round" opacity="' + (kind === "gold" ? .85 : .45) + '"/>';
+  if (kind === "cut") {
+    const inner = fnShape().map(t => t.replace("{F}", "url(#" + id + "b)").replace("{E}", "none")).join("");
+    s += '<g transform="translate(0 -2) scale(.9)"><clipPath id="' + id + 'k"><rect x="0" y="-260" width="60" height="270"/></clipPath><g clip-path="url(#' + id + 'k)">' + inner + '</g></g>';
+  }
+  return s;
+}
+function fnDome(id) {
+  return '<rect x="-170" y="0" width="340" height="70" fill="url(#' + id + 'w)" stroke="#9A9384" stroke-width="5"/><path d="M-150 70 L-150 30 M-90 70 L-90 30 M-30 70 L-30 30 M30 70 L30 30 M90 70 L90 30 M150 70 L150 30" stroke="#C9C3B6" stroke-width="4"/>' +
+    '<path d="M-150 0 C-215 -110 -200 -235 -62 -292 Q-12 -312 0 -340 Q12 -312 62 -292 C200 -235 215 -110 150 0Z" fill="url(#' + id + 'w)" stroke="#9A9384" stroke-width="6"/>' +
+    '<path d="M-96 -40 C-130 -120 -110 -210 -40 -262" stroke="#FFFFFF" stroke-width="16" fill="none" stroke-linecap="round" opacity=".8"/>' +
+    '<path d="M-40 -318 Q0 -300 40 -318 L28 -330 Q0 -318 -28 -330Z" fill="#E6E1D6" stroke="#9A9384" stroke-width="3"/>';
+}
+function fnHumDome(id) {
+  return '<path d="M-140 0 C-150 -150 -62 -210 0 -215 C62 -210 150 -150 140 0Z" fill="url(#' + id + 'w)" stroke="#9A9384" stroke-width="6"/>' +
+    '<path d="M-92 -30 C-104 -110 -60 -168 -14 -186" stroke="#FFFFFF" stroke-width="14" fill="none" stroke-linecap="round" opacity=".8"/>' +
+    '<rect x="-160" y="0" width="320" height="56" fill="#E9E4DA" stroke="#9A9384" stroke-width="5"/>';
+}
 /* ---------- tutbeard (108.json): Tutankhamun's mask without its beard, and the beard on its own, in tutMaskMarkup coordinates (base centre 0,0). The beard hangs from 0,-132 (its pivot) to about y -46 ---------- */
 function tbMaskNoBeard(n) {
   return tutMaskMarkup(n).replace(/<rect x="-12" y="-128"[^>]*\/>/, '').replace(/<path d="M-12 -112 L12 -112[^>]*\/>/, '');
@@ -1455,6 +1494,17 @@ function prop(type, label) {
         `<g class="tyout" opacity="0">${out}</g><g class="tydia">${dia}</g>` +
         `<rect x="80" y="70" width="240" height="262" rx="6" fill="#CFE4FF" fill-opacity=".10" stroke="#DDEBFF" stroke-width="5"/><path d="M100 90 L150 90 L100 160Z" fill="#FFFFFF" opacity=".22"/>` +
         `<g class="tyq" opacity="0"><circle cx="200" cy="230" r="58" fill="#E5534B" stroke="#FFFFFF" stroke-width="6"/><text x="200" y="258" text-anchor="middle" font-family="Inter" font-weight="900" font-size="80" fill="#FFFFFF">?</text></g>`;
+    })(),
+    tajtip: (() => { // hook and payoff prop (110.json): see the tajtip block in template.html. A white onion dome with a big gold finial; GOLD tag on gold_cue; on copy_cue the finial flashes and turns to a gilded copy with a red COPY stamp; cut: true starts as the copy and on cut_cue its right half opens to show bronze under a thin gold skin, with a THIN GOLD SKIN tag
+      return `<defs>${fnDefs("ptj")}<radialGradient id="ptjh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".85"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
+        `<ellipse class="tjglow" cx="200" cy="140" rx="170" ry="170" fill="url(#ptjh)" opacity=".6"/>` +
+        `<g transform="translate(200 392) scale(.44)">${fnDome("ptj")}</g>` +
+        `<g class="tjfin"><g transform="translate(200 244) scale(1.02)"><g class="tjgold">${fnFinial("ptj", "gold")}</g><g class="tjcopy" opacity="0">${fnFinial("ptj", "copy")}</g><g class="tjcut" opacity="0">${fnFinial("ptjx", "cut")}</g></g></g>` +
+        `<defs>${fnDefs("ptjx")}</defs>` +
+        `<ellipse class="tjflash" cx="200" cy="130" rx="110" ry="140" fill="#FFFFFF" opacity="0"/>` +
+        `<g class="tjtag" opacity="0"><rect x="-6" y="62" width="160" height="74" rx="37" fill="#F0C75A" stroke="#7A5210" stroke-width="6"/><text x="74" y="113" text-anchor="middle" font-family="Inter" font-weight="900" font-size="46" fill="#3A2606">GOLD</text></g>` +
+        `<g class="tjstamp" opacity="0"><g transform="translate(316 92) rotate(12)"><rect x="-90" y="-40" width="180" height="80" rx="12" fill="#FFFFFF" fill-opacity=".85" stroke="#E5534B" stroke-width="9"/><text y="19" text-anchor="middle" font-family="Inter" font-weight="900" font-size="54" fill="#E5534B">COPY</text></g></g>` +
+        `<g class="tjskin" opacity="0"><rect x="10" y="262" width="380" height="68" rx="34" fill="#FFFFFF" stroke="#1B120C" stroke-width="5"/><text x="200" y="308" text-anchor="middle" font-family="Inter" font-weight="900" font-size="38" fill="#1B120C">THIN GOLD SKIN</text></g>`;
     })(),
     bar: `<path d="M70 250 L120 120 L300 120 L350 250Z" fill="#E3B54A" stroke="#A8761C" stroke-width="6"/><path d="M120 120 L300 120 L280 150 L140 150Z" fill="#FFF0B8" opacity=".6"/><text x="210" y="215" text-anchor="middle" font-family="Inter" font-weight="800" font-size="34" fill="#7A5514">999.9</text>`
   };

@@ -1,1 +1,119 @@
-{}
+{
+ "id": "sample-110",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "slot": 3,
+ "music": "cinematic",
+ "title": "The Taj Mahal's tip was once gold. Today's is a copy",
+ "lesson": "The official Taj Mahal site says the main finial on the great dome was originally made of gold and was replaced by a copy made of gilded bronze in the early 19th century; it is topped by a moon whose horns point heavenward. Golden finials like these are not solid: when a storm on 30 May 2014 snapped the 18 foot finial of Humayun's Tomb in Delhi, it showed a wooden log core, 11 copper vessels and a brass top, finished with gold. Restorers gilded the copper with layers of gold leaf, using over 3 kg of gold, and a gilded finial was back on the tomb in 2016.",
+ "surprise": "The golden tip on the Taj Mahal today is a gilded bronze copy, and a storm in Delhi showed that golden crowns like it are wood, copper and brass under a skin of gold.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "desert",
+   "camera": "punch",
+   "prop": {"type": "tajtip", "pos": "left", "size": 520, "gold_cue": "gold.", "copy_cue": "copy!"},
+   "title": "The Taj Mahal's tip was once gold.",
+   "highlight": ["tip", "gold."],
+   "characters": [{"who": "tally", "pos": "right", "expr": "surprised", "pose": "point"}],
+   "sfx": [{"at": "The", "s": "whoosh"}, {"at": "gold.", "s": "coin"}, {"at": "copy!", "s": "impact"}],
+   "say": "The tip of the Taj Mahal was once made of gold. Today, it's a copy!",
+   "instant": true,
+   "hold": 0.5
+  },
+  {
+   "type": "story",
+   "setting": "desert",
+   "characters": [{"who": "tally", "pos": "center", "expr": "thinking", "pose": "think", "emote": "question"}],
+   "bubble": {"who": "tally"},
+   "sfx": [{"at": "So", "s": "pop"}, {"at": "there?", "s": "whoosh2"}],
+   "say": "So what's really sitting up there?"
+  },
+  {
+   "type": "finial",
+   "mode": "climb",
+   "title": "The top of the great dome",
+   "finial_cue": "finial.",
+   "moon_cue": "moon,",
+   "with": {"who": "tally", "expr": "happy", "pose": "point"},
+   "sfx": [{"at": "At", "s": "riser"}, {"at": "finial.", "s": "ding"}, {"at": "moon,", "s": "pop"}, {"at": "sky.", "s": "whoosh2"}],
+   "say": "At the top of the great dome sits a spike called a finial. Its tip is a moon, horns pointing to the sky."
+  },
+  {
+   "type": "finial",
+   "mode": "swap",
+   "title": "The original was gold",
+   "gold_cue": "gold.",
+   "year_cue": "early",
+   "copy_cue": "copy,",
+   "bronze_cue": "bronze",
+   "with": {"who": "tally", "expr": "surprised", "pose": "shrug"},
+   "sfx": [{"at": "gold.", "s": "coin"}, {"at": "early", "s": "whoosh"}, {"at": "copy,", "s": "impact"}, {"at": "bronze", "s": "pop"}],
+   "say": "The first one was gold. But in the early 1800s, it was replaced with a copy, bronze covered in gold."
+  },
+  {
+   "type": "finial",
+   "mode": "storm",
+   "title": "A storm in Delhi",
+   "date_cue": "May",
+   "storm_cue": "storm",
+   "height_cue": "18",
+   "snap_cue": "snapped",
+   "crash_cue": "crashed",
+   "with": {"who": "tally", "expr": "worried", "pose": "shrug"},
+   "sfx": [{"at": "May", "s": "whoosh"}, {"at": "storm", "s": "impact"}, {"at": "18", "s": "ding"}, {"at": "snapped", "s": "whoosh2"}, {"at": "crashed", "s": "impact"}],
+   "say": "In May 2014, a storm hit another famous tomb in Delhi, Humayun's Tomb. Its 18 foot finial snapped and crashed onto the roof.",
+   "hold": 0.4
+  },
+  {
+   "type": "finial",
+   "mode": "inside",
+   "title": "What was inside",
+   "solid_cue": "solid",
+   "wood_cue": "wooden",
+   "pots_cue": "eleven",
+   "brass_cue": "brass",
+   "with": {"who": "tally", "expr": "surprised", "pose": "cheer"},
+   "sfx": [{"at": "twist.", "s": "riser"}, {"at": "solid", "s": "impact"}, {"at": "wooden", "s": "pop"}, {"at": "eleven", "s": "coin"}, {"at": "brass", "s": "ding"}],
+   "say": "Here's the twist. It wasn't solid gold at all! Inside was a wooden log, eleven copper pots, and a brass top."
+  },
+  {
+   "type": "finial",
+   "mode": "gild",
+   "title": "Gold, layer by layer",
+   "leaf_cue": "layers",
+   "kg_cue": "three",
+   "back_cue": "crowned",
+   "with": {"who": "tally", "expr": "confident", "pose": "explain"},
+   "sfx": [{"at": "Restorers", "s": "whoosh"}, {"at": "layers", "s": "riser"}, {"at": "three", "s": "coin"}, {"at": "crowned", "s": "ding"}],
+   "say": "Restorers covered the copper in layers of gold leaf, over three kilos of gold. Two years later, a gilded finial crowned the tomb again."
+  },
+  {
+   "type": "story",
+   "setting": "desert",
+   "prop": {"type": "tajtip", "pos": "left", "size": 520, "cut": true, "cut_cue": "skin"},
+   "title": "A thin skin of gold.",
+   "highlight": ["skin"],
+   "characters": [{"who": "tally", "pos": "right", "expr": "happy", "pose": "cheer", "emote": "idea"}],
+   "sfx": [{"at": "So", "s": "whoosh"}, {"at": "skin", "s": "pop"}, {"at": "wood!", "s": "ding"}],
+   "say": "So these golden crowns aren't solid gold. They're a thin skin of gold over bronze, copper, even wood!"
+  },
+  {
+   "type": "end",
+   "line": "The Taj Mahal's golden tip is a copy",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {"who": "tally", "expr": "happy", "pose": "wave"},
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "The tip of the Taj Mahal was once made of gold. The one you see today is a copy.\n\nThe official Taj Mahal site says the main finial on the great dome was originally gold and was replaced in the early 19th century by a copy made of gilded bronze. It is topped by a moon whose horns point to the sky.\n\nSo what is inside a golden crown like that? In May 2014 a storm snapped the 18 foot finial of Humayun's Tomb in Delhi. Inside was a wooden log, 11 copper vessels and a brass top, all finished with gold. Restorers covered the copper in layers of gold leaf, using over 3 kg of gold, and two years later a gilded finial was back on top.\n\nFollow for a new gold story every day.",
+ "hashtags": ["#gold", "#tajmahal", "#history", "#architecture", "#didyouknow", "#goldfacts"],
+ "link": "https://www.goldtallyinternational.com/guides/gold-plated-vs-gold-filled-vs-vermeil/?utm_source=instagram&utm_medium=social&utm_campaign=tally-taj-finial",
+ "sources": [
+  "Taj Mahal official site (Archaeological Survey of India / UP Tourism), Exterior Decoration, 'The Main Finial' (opened 2026-12-23 via search then fetch): 'The main finial was originally made of gold but was replaced by a copy made of gilded bronze in the early 19th century.'; 'The finial is topped by a moon, a typical Islamic motif whose horns point heavenward.' https://tajmahal.gov.in/the-taj-exteriors.aspx",
+  "Wikipedia, Taj Mahal (Wayback capture 7 Mar 2022, opened 2026-12-23): same sentence on the gold finial replaced by a gilded bronze copy in the early 19th century. https://webcf.waybackmachine.org/web/20220307221526/https://en.wikipedia.org/wiki/Taj_Mahal",
+  "The News Minute (PTI, 9 May 2016), Humayun Tomb finial: How the king got its crown back (opened 2026-12-23): 'hit by a massive storm in May 2014'; 'The 18-ft ornamental ensemble, consisting or Sal wood core and 11 copper vessels topped with a brass piece'; 'a coating of 22-carat gold'; 'over 3 kgs of pure gold was used'. https://www.thenewsminute.com/amp/story/news/humayun-tomb-finial-how-king-got-its-crown-back-42944",
+  "The Tribune (PTI), 2 years on, gilded finial back in Humayun tomb's crown (opened 2026-12-23): 'hit by a massive storm in May 2014'; 'consisting of Sal wood core and 11 copper vessels topped with a brass piece'; 'over 3-kg pure gold was used'. https://www.tribuneindia.com/news/archive/nation/2-years-on-gilded-finial-back-in-humayun-tomb-s-crown-234034",
+  "Aga Khan Trust for Culture, Nizamuddin Urban Renewal, Humayun's Tomb finial (opened 2026-12-23): 'On 30th May 2014, during a thunderstorm of unprecedented velocity the wooden core of the 18 feet tall finial at Humayun's Tomb snapped and the entire finial collapsed on to the roof'; '11 vessels of pure copper crowned by a brass inscription'; 'finished by the Mughals with layers of pure gold'; 'Layers of thin gold foil were applied on the vessels'; unveiled 19 April 2016. https://nizamuddinrenewal.org/conservation/humayun-tomb/data/finial.php ; case study: https://www.nizamuddinrenewal.org/case-studies/humayun-tomb-finial"
+ ]
+}
