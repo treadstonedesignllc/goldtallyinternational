@@ -117,3 +117,4 @@
 - The gold toilet stolen in five minutes (120.json, delivered 2026-12-24 slot 9)
 - This 18K gold pendant was 10K inside (121.json, delivered 2026-12-24 slot 4)
 - Why jewellers rub your gold on a black stone (122.json, delivered 2026-12-24 slot 5)
+- IN PROGRESS 2026-12-24 slot 6: A one-ounce Krugerrand weighs more than one ounce
