@@ -1,0 +1,29 @@
+{
+  "id": "sample-123",
+  "series": "tally",
+  "title": "A one-ounce Krugerrand weighs more than one ounce",
+  "caption": "A one-ounce Krugerrand weighs more than one ounce, and that's by design.\n\nThe Royal Mint lists the gold Krugerrand at 33.93 grams and 22 carat (.9167 fine), minted since 1967. A troy ounce, the unit gold is weighed in, is 31.1 grams. The rest of the coin is copper (91.67% gold, 8.33% copper). Multiply the weight by the purity, 33.93 x 0.9167, and you get 31.1 grams: one troy ounce of pure gold. The British sovereign works the same way: 7.98 grams of 22 carat gold, holding about 7.32 grams of gold.\n\nSave this for the next time you weigh a gold coin: gold = weight x purity.\n\nFollow for a new gold story every day.",
+  "hashtags": [
+    "#gold",
+    "#goldcoins",
+    "#krugerrand",
+    "#coincollecting",
+    "#goldfacts"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-coins/?utm_source=instagram&utm_medium=social&utm_campaign=tally-krugerrand-ounce",
+  "slot_utc": null,
+  "sources": [
+    "The Royal Mint, South African 2017 Gold Krugerrand One Ounce (archive page, opened by A36 2026-12-24 via search then fetch): 'Alloy | 22 Carat Gold'; 'Weight | 33.930g'; 'Fineness | .9167'; 'Much like The Sovereign, Krugerrand coins are .9167 fineness and are 22 carat gold.'; 'has been minted since 1967'. The page's meta description says '999.9 fine gold', which contradicts its own table; the table is used. https://royalmint.com/collect/archive/south-african-2017-gold-krugerrand-one-ounce-gold-coin",
+    "The Royal Mint, South African 2018 Gold Krugerrand One Ounce (opened 2026-12-24): 'The Krugerrand is 916.7 fineness and contains 1 troy ounce of gold'; 'Weight | 33.930g'. https://www.royalmint.com/collect/archive/south-african-2018-gold-krugerrand-one-ounce-gold-coin-7fa39e9e/",
+    "CoinWeek, 'South Africa 2017 Gold Krugerrand' (4 Apr 2017, opened 2026-12-24): 'Gold Krugerrands consist of 91.67% gold and 8.33% copper'; 'Weight: 33.93 g'; 'first produced ... in 1967'. https://coinweek.com/south-africa-2017-gold-krugerrand/",
+    "The Royal Mint, Sovereign 2022 gold coin (opened 2026-12-24): 'Alloy | 22 Carat Gold'; 'Weight | 7.98 g'. https://royalmint.com/sovereign/sovereign-2022-gold-coin",
+    "Chards, 'What is the Exact Weight and Purity of Gold Sovereigns?' (updated 12 Nov 2025, opened 2026-12-24): 'The gold content was set at 22 carats, or 91.67% pure gold.'; 'Sovereign fine gold content | 7.32238084109149 | grams'. https://chards.co.uk/guides/what-is-the-weight-&-purity-of-gold-sovereign-coins/1257"
+  ],
+  "sfx_events": 38,
+  "video": "samples-123.mp4",
+  "cover": "samples-123-cover.jpg",
+  "duration": 57.46,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
