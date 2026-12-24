@@ -566,3 +566,8 @@ Next: Bangla Dhaka page and selling guide; Bangla homepage body pass.
 | how much gold can I bring to Turkey, Turkey gold customs allowance, USD 15,000 jewellery rule, take gold out of Turkey, gold bar into Turkey | /guides/bringing-gold-to-turkey/ | Travelling with gold; row on the declare pillar |
 | buying gold in Turkey, gram altın, çeyrek and Cumhuriyet coin weights, bilezik, tourist VAT refund on gold | /guides/how-to-buy-gold-in-turkey/ (frozen to 4 Jan) | one line and a link for the USD 15,000 rule; no allowance figures |
 | 1 lira gold price, turkish gold prices, gold rate today in Turkey | /gold-price/try/ | neither guide carries a per gram table |
+
+## Bangla BAJUS history terms (A12, 24 Dec)
+| Query (Bangla) | Owner page | Note |
+|---|---|---|
+| সোনার দামের ইতিহাস, BAJUS সোনার দাম পরিবর্তন, এ বছর কতবার সোনার দাম বদলেছে, সোনার সর্বোচ্চ দাম কত ছিল | /bn/guides/bajus-gold-price-history/ | new 24 Dec (task 202612230127); today's rate stays on /bn/gold-price/bdt/ (owner rule); English twin keeps "bajus gold price history"; hreflang en, bn, x-default both ways |
