@@ -84,7 +84,7 @@ Added 2026-12-24 by A13: pitches 154 to 164, every source opened today (web fetc
 - Visuals: a book opens and 11 riddle cards fly out on "riddles"; a calendar flips 1993 to 2024 on "31 years"; a spade stops and a phone pops "Do not keep digging!" on the payoff.
 - Note: the buried replica is bronze per Artnet: do not say what it is made of. The place and winner were not named in the opened pages: leave out. No em dashes in the voice (the Dawn quote has one; it is a quote only).
 
-### 159. A golden hare was buried for a book puzzle. The finder cheated (added 2026-12-24)
+### 159. A golden hare was buried for a book puzzle. The finder cheated (added 2026-12-24) IN PROGRESS 2026-12-24 slot 3 (119.json)
 - Format: famous treasure hunt (England), channel YT. Link idea: /guides/gold-facts-and-figures/.
 - Hook: A book hid a golden hare in England. The winner cheated.
 - Story: a person (the artist Kit Williams), a want (a fair hunt hidden in his paintings), an obstacle (a link to his former girlfriend), an ending (the winner's real name came out in 1988).
