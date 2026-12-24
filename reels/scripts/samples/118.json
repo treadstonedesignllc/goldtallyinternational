@@ -358,7 +358,8 @@
      "s": "ding"
     }
    ],
-   "say": "925 is the mark for sterling silver. 925 parts in every 1,000 are pure silver."
+   "say": "925 is the mark for sterling silver. 925 parts in every 1,000 are pure silver.",
+   "parts_cue": "mark"
   },
   {
    "type": "stamp925",
@@ -414,7 +415,8 @@
      "s": "ding"
     }
    ],
-   "say": "On a gold-coloured 925 piece, it's most likely just a coating over the silver."
+   "say": "On a gold-coloured 925 piece, it's most likely just a coating over the silver.",
+   "hold": 0.3
   },
   {
    "type": "stamp925",
@@ -443,7 +445,8 @@
      "s": "impact"
     }
    ],
-   "say": "In the US, the gold coat on vermeil only has to be 2.5 microns thick. Thinner than the finest human hair!"
+   "say": "In the US, the gold coat on vermeil only has to be 2.5 microns thick. Thinner than the finest human hair!",
+   "hold": 0.8
   },
   {
    "type": "stamp925",
