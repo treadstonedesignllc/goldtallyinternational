@@ -192,3 +192,12 @@ Rejected 3. tools/pexels_images.py now also blocks crystal, crystals, rhinestone
 | what-is-585-gold | Pixabay 1017797 | silver signet ring with a green stone beside a brass wax seal, not 14K gold | 14k gold ring -> plain gold ring |
 | bringing-gold-to-india-from-abroad | Pixabay 395112 | same A34 shoot as Kerala and zakat: silver dome, pearls and costume chains | gold necklace -> gold bangles closeup |
 Today's 11:17 Dhaka run (23 Dec) not yet committed at review time; review it next run.
+
+## Review 17, 2026-12-24T05:15Z
+New since review 16: 1 photo (the 23 Dec 11:17 Dhaka run added only the new Riyadh guide; the Jaipur, 585 and India customs slots are still empty). Contact sheet viewed with the Riyadh photo and the Dubai customs photo (kept; alt after its freeze ends 25 Dec).
+Rejected 1. tools/pexels_images.py now also blocks toronto, canada, ontario, and a city phrase (no "gold" in it) now needs the city named first in the phrase to be in the photo's tags, so a skyline from another country cannot pass.
+
+| Guide | Photo | Why | Query old -> new |
+|---|---|---|---|
+| gold-rate-in-riyadh-today | Pixabay 1298016 | Toronto skyline with the CN Tower, wrong city and country | riyadh skyline kingdom centre -> gold bangles closeup |
+Today's 11:17 Dhaka run (24 Dec) not yet committed at review time; review it next run.

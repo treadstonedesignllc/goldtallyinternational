@@ -123,6 +123,10 @@ def describe(p, guides):
     if parts and parts[0] == "ur":  # Urdu pages: Urdu kicker and note, right to left (A14, 15 Dec)
         cur = parts[2].upper() if len(parts) > 2 else ""
         return ("اردو · " + cur).strip(" ·"), "فی تولہ اور گرام · ماخذ اور وقت کے ساتھ", art.art_price(), "cream"
+    if parts and parts[0] == "hi" and len(parts) > 1 and parts[1] == "guides":  # Hindi guides (A14, 24 Dec)
+        if "bringing-gold" in path:
+            return "हिन्दी · यात्रा और कस्टम", "सीमा और शुल्क · स्रोत और तारीख के साथ", travel_art(), "ink big"
+        return "हिन्दी · गाइड", "स्रोत और तारीख के साथ", art.board_art(), "ink"
     if parts and parts[0] == "hi":  # Hindi pages: Hindi kicker and note (A14, 16 Dec)
         cur = parts[2].upper() if len(parts) > 2 else ""
         return ("हिन्दी · IBJA · " + cur).strip(" ·"), "प्रति ग्राम और 10 ग्राम · स्रोत और समय के साथ", art.art_price(), "cream"

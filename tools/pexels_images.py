@@ -82,7 +82,9 @@ BAD = {"woman", "women", "girl", "man", "men", "person", "people", "model", "fac
        "bead", "beads", "beaded", "leaf", "leaves", "ivy", "autumn", "key", "keys", "keychain", "pendulum", "cone",
        "swiss", "eyelet", "eyelets", "grommet", "loosen", "closure",
        # A14 review 16 (23 Dec): crystal costume ring cluster for Jaipur, silver signet ring beside a brass wax seal
-       "crystal", "crystals", "rhinestone", "seal", "imprint", "wax", "signet"}
+       "crystal", "crystals", "rhinestone", "seal", "imprint", "wax", "signet",
+       # A14 review 17 (24 Dec): Toronto skyline with the CN Tower picked for "riyadh skyline kingdom centre"
+       "toronto", "canada", "ontario"}
 # Photographers whose gold bars all carry one company's logo and slogan.
 BAD_USERS = {"global_intergold", "hamiltonleen", "motionstock",  # motionstock: 3D cash renders with currency signs
              "zlaťáky"}  # Czech dealer: bars with refiner logos (Heraeus) next to platinum bars
@@ -94,7 +96,9 @@ def ok_photo(text, q):
     tags = {x.strip().lower() for x in re.split(r"[,;]", text) if x.strip()}
     words = set(re.findall(r"[a-z]+", text.lower()))
     if tags & BAD or words & BAD: return False
-    if "gold" not in q.lower(): return True
+    if "gold" not in q.lower():  # city photo: the city named first in the phrase must be in the tags (A14, 24 Dec)
+        first = (re.findall(r"[a-z]+", q.lower()) or [""])[0]
+        return first in words
     return "gold" in words and bool(tags & OBJECTS or words & OBJECTS)
 
 done = 0
