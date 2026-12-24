@@ -625,6 +625,25 @@ function slSaliera(id) {
     `<g transform="translate(-108 -78)"><path d="M-44 -6 Q0 22 44 -6 L34 -22 L-34 -22Z" fill="${G}" stroke="${S}" stroke-width="4"/><ellipse class="slsalt" cx="0" cy="-22" rx="30" ry="8" fill="#FFFFFF" stroke="#C9CFD8" stroke-width="2"/><path d="M40 -10 Q58 -30 50 -44" stroke="#E3B54A" stroke-width="6" fill="none" stroke-linecap="round"/></g>` +
     `<g transform="translate(108 -80)"><rect x="-26" y="-34" width="52" height="34" fill="${G}" stroke="${S}" stroke-width="4"/><path d="M-14 -34 L-14 0 M0 -34 L0 0 M14 -34 L14 0" stroke="${S}" stroke-width="3"/><path d="M-34 -34 L0 -56 L34 -34Z" fill="${G}" stroke="${S}" stroke-width="4"/></g>`;
 }
+/* ---------- the Golden Owl (117.json): an original cartoon owl, not the real sculpture. Feet at 0,0, about 300 tall, 260 wide.
+   kind "gold": gold body, silver wings, diamond chips round the eyes (the prize); "copy": a plain dull owl with no shine (the buried replica, material never shown) ---------- */
+function goOwlGrads(id) {
+  const lg = (k, a, b, c) => `<linearGradient id="${id}${k}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${a}"/><stop offset=".55" stop-color="${b}"/><stop offset="1" stop-color="${c}"/></linearGradient>`;
+  return lg("g", "#FFF0B8", "#F0C75A", "#B07D22") + lg("s", "#FFFFFF", "#C9D0DA", "#7E8794") + lg("c", "#A39A88", "#857C6A", "#5E5748");
+}
+function goOwl(id, kind) {
+  const cp = kind === "copy", B = cp ? `url(#${id}c)` : `url(#${id}g)`, Wg = cp ? `url(#${id}c)` : `url(#${id}s)`, S = cp ? "#3E3A30" : "#7A5210";
+  return `<path d="M-30 -6 L-44 6 M-30 -6 L-30 8 M-30 -6 L-16 6 M30 -6 L16 6 M30 -6 L30 8 M30 -6 L44 6" stroke="${S}" stroke-width="8" stroke-linecap="round"/>` +
+    `<path d="M-116 -250 L-96 -306 L-60 -262 Q0 -286 60 -262 L96 -306 L116 -250 Q134 -150 104 -60 Q70 -6 0 -4 Q-70 -6 -104 -60 Q-134 -150 -116 -250Z" fill="${B}" stroke="${S}" stroke-width="7" stroke-linejoin="round"/>` +
+    `<path d="M-112 -200 Q-150 -120 -92 -40 Q-70 -110 -88 -190Z" fill="${Wg}" stroke="${cp ? S : "#5E6672"}" stroke-width="6"/><path d="M112 -200 Q150 -120 92 -40 Q70 -110 88 -190Z" fill="${Wg}" stroke="${cp ? S : "#5E6672"}" stroke-width="6"/>` +
+    (cp ? "" : `<path d="M-104 -170 Q-118 -120 -96 -70 M104 -170 Q118 -120 96 -70" stroke="#FFFFFF" stroke-width="5" fill="none" opacity=".7"/>`) +
+    [[-40, -120], [0, -100], [40, -120], [-20, -70], [20, -70]].map(([x, y]) => `<path d="M${x - 16} ${y} Q${x} ${y + 18} ${x + 16} ${y}" stroke="${S}" stroke-width="5" fill="none" opacity=".55"/>`).join("") +
+    `<circle cx="-46" cy="-200" r="44" fill="${cp ? "#6E6656" : Wg}" stroke="${S}" stroke-width="6"/><circle cx="46" cy="-200" r="44" fill="${cp ? "#6E6656" : Wg}" stroke="${S}" stroke-width="6"/>` +
+    `<circle cx="-46" cy="-200" r="24" fill="${cp ? "#3E3A30" : "#1B120C"}"/><circle cx="46" cy="-200" r="24" fill="${cp ? "#3E3A30" : "#1B120C"}"/>` +
+    (cp ? "" : `<circle cx="-54" cy="-208" r="8" fill="#FFFFFF"/><circle cx="38" cy="-208" r="8" fill="#FFFFFF"/>` +
+      Array.from({ length: 16 }, (_, k) => { const a = k / 8 * Math.PI, side = k < 8 ? -46 : 46; return `<path class="godia" d="M0 -6 L5 0 L0 6 L-5 0Z" fill="#E8F6FF" stroke="#7FB8E0" stroke-width="1.5" transform="translate(${(side + Math.cos(a) * 44).toFixed(1)} ${(-200 + Math.sin(a) * 44).toFixed(1)})"/>`; }).join("")) +
+    `<path d="M-16 -168 L16 -168 L0 -136Z" fill="${cp ? "#4E483C" : "#C9962E"}" stroke="${S}" stroke-width="5" stroke-linejoin="round"/>`;
+}
 function edCrownSvg(id, dia) { return edCrownBodySvg(id) + edGemsSvg(dia); }
 // an older, simpler open crown (the medieval one), base centre 0,0
 function edOldCrownSvg(id) {
@@ -1568,6 +1587,16 @@ function prop(type, label) {
         `<g class="tjtag" opacity="0"><rect x="-6" y="62" width="160" height="74" rx="37" fill="#F0C75A" stroke="#7A5210" stroke-width="6"/><text x="74" y="113" text-anchor="middle" font-family="Inter" font-weight="900" font-size="46" fill="#3A2606">GOLD</text></g>` +
         `<g class="tjstamp" opacity="0"><g transform="translate(316 92) rotate(12)"><rect x="-90" y="-40" width="180" height="80" rx="12" fill="#FFFFFF" fill-opacity=".85" stroke="#E5534B" stroke-width="9"/><text y="19" text-anchor="middle" font-family="Inter" font-weight="900" font-size="54" fill="#E5534B">COPY</text></g></g>` +
         `<g class="tjskin" opacity="0"><rect x="10" y="262" width="380" height="68" rx="34" fill="#FFFFFF" stroke="#1B120C" stroke-width="5"/><text x="200" y="308" text-anchor="middle" font-family="Inter" font-weight="900" font-size="38" fill="#1B120C">THIN GOLD SKIN</text></g>`;
+    })(),
+    goldowl: (() => { // hook prop (117.json): see the owl block in template.html. The gold owl glows on a grassy mound; on hide_cue it sinks into the mound and a red ? pops; on years_cue a 31 YEARS tag pops and a spade digs beside the mound
+      return `<defs>${goOwlGrads("pgo")}<radialGradient id="pgoh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".85"/><stop offset="1" stop-color="#FFC93A" stop-opacity="0"/></radialGradient><clipPath id="pgoclip"><path d="M-100 -400 L500 -400 L500 318 Q200 290 -100 318Z"/></clipPath></defs>` +
+        `<ellipse class="goglow" cx="200" cy="200" rx="190" ry="180" fill="url(#pgoh)" opacity=".6"/>` +
+        `<g clip-path="url(#pgoclip)"><g class="goobj"><g transform="translate(200 322) scale(.9)">${goOwl("pgo", "gold")}</g></g></g>` +
+        `<path d="M20 330 Q200 290 380 330 Q400 370 380 392 L20 392 Q0 370 20 330Z" fill="#6A4A2E" stroke="#3A2414" stroke-width="6"/><path d="M28 328 Q200 286 372 328" stroke="#4E8A3A" stroke-width="16" fill="none" stroke-linecap="round"/>` + Array.from({ length: 10 }, (_, k) => `<circle cx="${50 + (k * 61) % 300}" cy="${348 + (k * 37) % 36}" r="${4 + k % 3 * 2}" fill="#8A6440"/>`).join("") +
+        `<g class="godirt" opacity="0"><path d="M120 316 Q200 270 280 316Z" fill="#7A5634" stroke="#3A2414" stroke-width="5"/></g>` +
+        `<g class="gospade" opacity="0"><g transform="rotate(24)"><rect x="-7" y="-150" width="14" height="150" rx="5" fill="#9A6A3A" stroke="#4A2A10" stroke-width="3"/><rect x="-24" y="-166" width="48" height="18" rx="8" fill="#9A6A3A" stroke="#4A2A10" stroke-width="3"/><path d="M-32 0 L32 0 L26 60 Q0 82 -26 60Z" fill="#AEB6C2" stroke="#4A5260" stroke-width="4"/></g></g>` +
+        `<g class="goq" opacity="0"><text x="200" y="250" text-anchor="middle" font-family="Inter" font-weight="900" font-size="170" fill="#E5534B" stroke="#FFFFFF" stroke-width="7" paint-order="stroke">?</text></g>` +
+        `<g class="gotag" opacity="0"><rect x="120" y="14" width="250" height="72" rx="36" fill="#F0C75A" stroke="#7A5210" stroke-width="5"/><text x="245" y="63" text-anchor="middle" font-family="Inter" font-weight="900" font-size="40" fill="#1B120C">31 YEARS</text></g>`;
     })(),
     saliera: (() => { // hook prop (116.json): see the saliera block in template.html. The Cellini Salt Cellar (slSaliera) glows on a navy museum plinth; on grab_cue a dark gloved hand swoops down and lifts it; a $60 MILLION tag pops on value_cue; on bury_cue the hand pushes it down into a mound of earth that rises in front, with a spade, and leaves only the trident tip showing
       return `<defs>${slGrads("psl")}<radialGradient id="pslh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".85"/><stop offset="1" stop-color="#FFC93A" stop-opacity="0"/></radialGradient></defs>` +

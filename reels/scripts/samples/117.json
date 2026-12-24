@@ -1,1 +1,311 @@
-{}
+{
+ "id": "sample-117",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "slot": 2,
+ "music": "upbeat",
+ "title": "France hid a golden owl. It took 31 years to find",
+ "lesson": "In 1993 the writer Régis Hauser (Max Valentin) and the artist Michel Becker launched a treasure hunt in France: 11 riddles in a book led to a replica owl buried in April 1993, which could be exchanged for the real prize. More than 200,000 'owlers' searched; Hauser died in 2009 and legal battles followed; the replica was dug up overnight in October 2024. The prize owl is made of about 3 kg of gold and 7 kg of silver, with diamonds.",
+ "surprise": "The famous golden owl is mostly silver: about 3 kg of gold and 7 kg of silver, and what was buried was only a replica.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "goldfield",
+   "camera": "punch",
+   "title": "A golden owl hunt that lasted 31 years.",
+   "highlight": [
+    "golden",
+    "owl",
+    "31",
+    "years."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "expr": "surprised",
+     "pose": "point",
+     "pos": "right"
+    }
+   ],
+   "prop": {
+    "type": "goldowl",
+    "pos": "left",
+    "size": 470,
+    "hide_cue": "Nobody",
+    "years_cue": "thirty"
+   },
+   "instant": true,
+   "sfx": [
+    {
+     "at": "1993,",
+     "s": "whoosh"
+    },
+    {
+     "at": "owl.",
+     "s": "ding"
+    },
+    {
+     "at": "Nobody",
+     "s": "impact"
+    },
+    {
+     "at": "thirty",
+     "s": "coin"
+    }
+   ],
+   "say": "In 1993, France began hunting for a golden owl. Nobody found it for thirty one years."
+  },
+  {
+   "type": "owl",
+   "mode": "book",
+   "title": "The riddle book",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "writer_cue": "Valentin",
+   "artist_cue": "Becker",
+   "riddles_cue": "eleven",
+   "spot_cue": "spot.",
+   "sfx": [
+    {
+     "at": "Valentin",
+     "s": "pop"
+    },
+    {
+     "at": "Becker",
+     "s": "pop"
+    },
+    {
+     "at": "eleven",
+     "s": "whoosh"
+    },
+    {
+     "at": "spot.",
+     "s": "ding"
+    }
+   ],
+   "say": "So how do you hide treasure that well? Writer Max Valentin and artist Michel Becker made a book of eleven riddles. Solve them all, and they lead to one spot."
+  },
+  {
+   "type": "owl",
+   "mode": "bury",
+   "title": "April 1993",
+   "riser": true,
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "date_cue": "April",
+   "ground_cue": "ground,",
+   "france_cue": "France.",
+   "sfx": [
+    {
+     "at": "April",
+     "s": "whoosh"
+    },
+    {
+     "at": "ground,",
+     "s": "impact"
+    },
+    {
+     "at": "France.",
+     "s": "ding"
+    }
+   ],
+   "say": "In April 1993, an owl goes into the ground, somewhere in France."
+  },
+  {
+   "type": "owl",
+   "mode": "owlers",
+   "title": "The hunt",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "count_cue": "two",
+   "owlers_cue": "owlers.",
+   "dig_cue": "dig.",
+   "sfx": [
+    {
+     "at": "two",
+     "s": "coin"
+    },
+    {
+     "at": "owlers.",
+     "s": "pop"
+    },
+    {
+     "at": "dig.",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "More than two hundred thousand people join the hunt. They call themselves owlers. And they dig, and dig."
+  },
+  {
+   "type": "owl",
+   "mode": "years",
+   "title": "Years go by",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "shrug"
+   },
+   "year_cue": "2009,",
+   "legal_cue": "Legal",
+   "nobody_cue": "nobody",
+   "sfx": [
+    {
+     "at": "2009,",
+     "s": "impact"
+    },
+    {
+     "at": "Legal",
+     "s": "impact"
+    },
+    {
+     "at": "nobody",
+     "s": "whoosh"
+    }
+   ],
+   "say": "In 2009, Max Valentin dies. Legal battles follow, between his heirs and the artist. Still, nobody finds it."
+  },
+  {
+   "type": "owl",
+   "mode": "message",
+   "title": "October 2024",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "date_cue": "October",
+   "digging_cue": "digging!",
+   "overnight_cue": "overnight.",
+   "sfx": [
+    {
+     "at": "October",
+     "s": "whoosh"
+    },
+    {
+     "at": "digging!",
+     "s": "impact"
+    },
+    {
+     "at": "overnight.",
+     "s": "ding"
+    }
+   ],
+   "say": "Then, in October 2024, a message to every owler: Do not keep digging! It was dug up overnight."
+  },
+  {
+   "type": "owl",
+   "mode": "twist",
+   "title": "The twist",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "replica_cue": "replica.",
+   "real_cue": "real",
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "whoosh"
+    },
+    {
+     "at": "replica.",
+     "s": "impact"
+    },
+    {
+     "at": "real",
+     "s": "coin"
+    },
+    {
+     "at": "owl.",
+     "s": "ding"
+    }
+   ],
+   "say": "Here's the twist. That owl wasn't the treasure. It was a replica. Dig it up, and you win the real golden owl."
+  },
+  {
+   "type": "owl",
+   "mode": "metals",
+   "title": "The real owl",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer"
+   },
+   "three_cue": "three",
+   "seven_cue": "seven",
+   "diamonds_cue": "diamonds.",
+   "mostly_cue": "mostly",
+   "sfx": [
+    {
+     "at": "three",
+     "s": "coin"
+    },
+    {
+     "at": "seven",
+     "s": "coin"
+    },
+    {
+     "at": "diamonds.",
+     "s": "pop"
+    },
+    {
+     "at": "mostly",
+     "s": "impact"
+    },
+    {
+     "at": "silver.",
+     "s": "ding"
+    }
+   ],
+   "say": "And the real one? About three kilos of gold, seven kilos of silver, and diamonds. The golden owl is mostly silver.",
+   "hold": 1.0
+  },
+  {
+   "type": "end",
+   "line": "The golden owl is mostly silver.",
+   "cta": "Follow for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "France hid a golden owl. It took 31 years to find.\n\nIn 1993 the writer Régis Hauser, known as Max Valentin, and the artist Michel Becker published a book of 11 riddles. Solve them all and they lead to one spot, where a replica owl was buried in April 1993. Dig it up, and you can claim the real prize. More than 200,000 people, the \"owlers\", joined the hunt. Hauser died in 2009 and legal battles followed, but the owl stayed hidden. Then, in October 2024, the organisers told everyone: \"Do not keep digging!\" The replica had been dug up overnight. The real owl, estimated at about €150,000, is made of about 3 kg of gold and 7 kg of silver, with diamonds. So the golden owl is mostly silver.\n\nWould you have joined the hunt?\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#treasurehunt",
+  "#france",
+  "#history",
+  "#didyouknow",
+  "#goldfacts"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-buy-silver-vs-gold/?utm_source=instagram&utm_medium=social&utm_campaign=tally-golden-owl",
+ "sources": [
+  "AP via ABC News, 3 Oct 2024 (https://abcnews.go.com/Weird/wireStory/after-31-years-french-treasure-hunt-winner-prize-114472081): book published in 1993 by author Régis Hauser and artist Michel Becker; 11 puzzles plus a hidden 12th; he and Becker buried a replica, keeping the precious original in a safe place; the prize is an owl made of 3 kilograms of gold and 7 kilograms of silver, estimated at 150,000 euros; more than 200,000 players, known as owlers; Hauser died in 2009; Discord: 'Don't go digging!', the countermark was unearthed last night",
+  "Smithsonian Magazine, 11 Oct 2024 (https://www.smithsonianmag.com/smart-news/a-treasure-hunt-for-an-ornate-golden-owl-buried-in-france-has-ended-after-31-years-180985207/): more than 6 pounds of gold and more than 15 pounds of silver, with diamond chips; Hauser buried a replica of the owl underground; the first to solve the clues and dig up the copy would win the real deal; 'Do not keep digging!'; the replica was unearthed during the course of last night",
+  "Dawn / AFP, 4 Oct 2024 (https://www.dawn.com/news/1862956/french-golden-owl-treasure-hunt-ends-after-31-years): hunt launched in France in 1993; replica buried in April 1993; 11 riddles in an accompanying book; the replica could be exchanged for the real thing; value one million French francs at the time, about 150,000 euros; a string of legal and financial battles",
+  "Euronews, 3 Oct 2024 (https://www.euronews.com/culture/2024/10/03/treasure-hunt-finally-over-for-frances-famous-150000-golden-owl): launched in 1993 by Régis Hauser (aka Max Valentin) and painter Michel Becker; after Hauser's death in 2009, legal proceedings pit his heirs against Becker; the winner and location have not been announced"
+ ]
+}
