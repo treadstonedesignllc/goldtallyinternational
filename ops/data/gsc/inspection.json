@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "checked_at": "2026-12-23T10:45Z",
+ "checked_at": "2026-12-24T04:50Z",
  "note": "Read-only URL Inspection (index status only). List: ops/data/gsc/inspect-urls.txt.",
  "results": [
   {
@@ -14,9 +14,7 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": [
-    "https://www.goldtallyinternational.com/sitemap.xml"
-   ]
+   "sitemap": null
   },
   {
    "url": "/hi/gold-price/inr/",
