@@ -1,160 +1,164 @@
 {
-  "updated": "2026-12-24T00:21:00Z",
-  "price_note": "Spot gold traded around $3,620 an ounce in early Asian trade on Thursday 24 December, back above $3,600 after Wednesday's fall below that level but still near a four-week low, FXStreet reported.",
+  "updated": "2026-12-24T06:20:00Z",
+  "price_note": "Spot gold traded around $3,628 an ounce in Asian trade on Thursday 24 December, holding above $3,600 in thin Christmas Eve trade, FXStreet reported, after ending Wednesday at $3,621.10, up 0.63%, Kitco reported.",
   "fundamental": {
     "score": -0.55,
     "confidence": "Medium"
   },
-  "headline": "Gold steadies near $3,620 in holiday trade as January Fed rate rise odds climb to 86%",
-  "summary": "Spot gold traded around $3,620 an ounce early on Thursday 24 December, recovering from Wednesday's drop below $3,600 but near a four-week low, FXStreet reported. After the BEA reported core PCE inflation of 3.4% for November, the CME FedWatch tool put the chance of a quarter-point Fed rate rise in January at 86.1%, up from 83.0% before the data, FXStreet reported, and the Motley Fool put the chance of another rise in March at about 62.5%. With the 10-year Treasury yield above 5% and the Fed outlook supporting the dollar, the cost of holding gold, which pays no interest, stays high. Iran said four tankers hit mines and caught fire in the Strait of Hormuz, and drones hit two more tankers near Basra, while President Trump said he was thinking about resuming operations against Iran but that there was \"nothing urgent\". Bearish weight is 6 and bullish weight 2 out of 10, a raw reading of -0.80, adjusted by 0.25 towards zero to -0.55 because a January rate rise is already largely priced in; confidence is medium.",
+  "headline": "Gold holds near $3,628 in thin Christmas Eve trade as rate rise bets and a strong dollar weigh",
+  "summary": "Spot gold traded around $3,628 an ounce in Asian trade on Thursday 24 December, holding above $3,600 after a rebound from a monthly low of $3,568, FXStreet reported. November core PCE inflation of 3.4%, a three-year high, keeps bets on further Fed rate rises in place, Reuters and FXStreet reported, and the 10-year Treasury yield stood near 5.03% on Wednesday with the dollar index near its highest in nearly two years, Kitco reported. Iran said four oil tankers caught fire in the Strait of Hormuz and a Saudi-led coalition intercepted more Houthi missiles, Khaleej Times reported, while President Trump said further action against Iran was not imminent. The United States and China agreed to extend their Busan trade truce by six months to 10 July, Treasury Secretary Scott Bessent said, though Reuters reported China is weighing new rare earth curbs. Bearish weight is 6 and bullish weight 2 out of 10, a raw reading of -0.80, adjusted by 0.25 towards zero to -0.55 because a January rate rise is already largely priced in; confidence is medium.",
   "factors": [
     {
       "name": "US interest rates",
       "direction": "bearish",
       "weight": 3,
-      "detail": "After the 23 December PCE data, the CME FedWatch tool showed an 86.1% chance of a 25 basis point Fed rate rise at the January meeting, up from 83.0% before the data, FXStreet reported. The Motley Fool put the chance of another rise in March at about 62.5%, up from about 59% a day earlier. The Fed raised its target range to 4.00% to 4.25% on 9 December. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
+      "detail": "The Fed raised its target range to 4.00% to 4.25% in December and signalled two more quarter-point rises next year, FXStreet reported; the CME FedWatch tool showed about an 83% chance of a January rise before the PCE data, Kitco reported. FXStreet said on 24 December that the hotter core PCE reading kept bets on at least two rate rises next year alive. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
       "source": {
-        "title": "FXStreet: Gold recovers above $3,600 despite soft US PCE inflation data",
-        "url": "https://www.fxstreet.com/news/gold-recovers-above-3-600-despite-soft-us-pce-inflation-data-202612232319"
+        "title": "Kitco: Precious metals recover as Wall Street rallies, investors weigh mixed U.S. economic data",
+        "url": "https://www.kitco.com/news/article/2026-12-23/precious-metals-recover-wall-street-rallies-investors-weigh-mixed-us"
       }
     },
     {
       "name": "The US dollar and Treasury yields",
       "direction": "bearish",
       "weight": 2,
-      "detail": "TD Securities said a sell-off in Treasuries pushed the 10-year yield above 5%, and the Fed outlook remains supportive for the dollar, FXStreet reported on 23 December. A strong dollar makes gold dearer for buyers using other currencies, and high yields raise the cost of holding gold.",
+      "detail": "The 10-year Treasury yield was about 5.027% on Wednesday afternoon and the dollar index was testing its highest level in nearly two years, Kitco reported. Reuters reported the dollar is on track for its sharpest annual rise in four years, up more than 8% against major currencies. A strong dollar makes gold dearer for buyers using other currencies, and high yields raise the cost of holding gold.",
       "source": {
-        "title": "FXStreet: Gold recovers above $3,600 despite soft US PCE inflation data",
-        "url": "https://www.fxstreet.com/news/gold-recovers-above-3-600-despite-soft-us-pce-inflation-data-202612232319"
+        "title": "Kitco: Precious metals recover as Wall Street rallies, investors weigh mixed U.S. economic data",
+        "url": "https://www.kitco.com/news/article/2026-12-23/precious-metals-recover-wall-street-rallies-investors-weigh-mixed-us"
       }
     },
     {
       "name": "US labour market",
       "direction": "bearish",
       "weight": 1,
-      "detail": "Weekly jobless claims held at 181,000 in data released on 23 December, Kitco reported, after falling to 181,000 the week before, matching the 2026 low, AP reported. A strong labour market supports the case for further Fed rate rises, which usually weighs on gold.",
+      "detail": "Initial jobless claims were unchanged at 181,000 in the week to 19 December, against 190,000 expected, and continuing claims fell by 19,000 to 1.652 million, Kitco reported; it noted that cyberattacks on unemployment insurance systems in at least 17 states raise questions about the data. A strong labour market supports the case for further Fed rate rises, which usually weighs on gold.",
       "source": {
-        "title": "AP via WSB-TV: US applications for jobless benefits fall to 181,000, matching a 2026 low",
-        "url": "https://www.wsbtv.com/news/business/us-applications/BX3G3FQWHEY5LKTJX7XRLKXJIY/"
+        "title": "Kitco: Precious metals recover as Wall Street rallies, investors weigh mixed U.S. economic data",
+        "url": "https://www.kitco.com/news/article/2026-12-23/precious-metals-recover-wall-street-rallies-investors-weigh-mixed-us"
       }
     },
     {
       "name": "US inflation",
       "direction": "neutral",
       "weight": 1,
-      "detail": "The PCE price index rose 0.1% in November and 3.8% from a year earlier; excluding food and energy it rose 0.2% and 3.4%, the BEA reported on 23 December. Higher core inflation supports bets on further Fed rate rises, which weigh on gold, while lasting inflation also supports demand for gold as a store of value, so the effect is mixed.",
+      "detail": "The PCE price index rose 0.1% in November and 3.8% from a year earlier; excluding food and energy it rose 0.2% and 3.4%, the highest annual rate in three years, Kitco reported. Higher core inflation supports bets on further Fed rate rises, which weigh on gold, while lasting inflation also supports demand for gold as a store of value, so the effect is mixed.",
       "source": {
-        "title": "BEA: Personal Income and Outlays, November 2026",
-        "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
-      }
-    },
-    {
-      "name": "US growth data",
-      "direction": "neutral",
-      "weight": 1,
-      "detail": "Third-quarter GDP growth was confirmed at an annual 4.3%, Kitco reported on 23 December, while FXStreet described durable goods orders as soft. Strong growth supports the case for higher rates, while weak orders can soften it, so the data point in both directions.",
-      "source": {
-        "title": "Kitco: Gold falls below $3,580, silver sheds nearly 2% as U.S. Q3 GDP holds at 4.3%",
-        "url": "https://www.kitco.com/news/article/2026-12-23/gold-falls-below-3580-silver-sheds-nearly-2-us-q3-gdp-holds-43-kitco-am"
+        "title": "Kitco: Precious metals recover as Wall Street rallies, investors weigh mixed U.S. economic data",
+        "url": "https://www.kitco.com/news/article/2026-12-23/precious-metals-recover-wall-street-rallies-investors-weigh-mixed-us"
       }
     },
     {
       "name": "Iran and the Strait of Hormuz",
       "direction": "bullish",
       "weight": 2,
-      "detail": "Iran said at least four oil tankers hit sea mines and caught fire trying to cross the Strait of Hormuz on 23 December, Al Jazeera reported; the claim was not independently confirmed. Drones hit two tankers near Basra in Iraqi waters the same day, ABC News reported, and President Trump said he was thinking about resuming operations against Iran but that there was \"nothing urgent\". The risk of wider fighting usually supports demand for safe assets.",
+      "detail": "Iran said four oil tankers caught fire in the Strait of Hormuz, a Saudi-led coalition intercepted more Houthi missiles and Bahrain issued its first alert since November, Khaleej Times reported on 24 December. President Trump said further military action against Iran was not imminent, and US crude fell about 3.6% on Wednesday, Kitco reported. The risk of wider fighting usually supports demand for safe assets.",
       "source": {
-        "title": "ABC News: Iran live updates",
-        "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
+        "title": "Khaleej Times: Middle East live updates, 24 December 2026",
+        "url": "https://www.khaleejtimes.com/world/mena/worldmenaus-israel-iran-saudi-arabia-yemen-war-live-updates-december-24-2026"
+      }
+    },
+    {
+      "name": "US and China trade",
+      "direction": "neutral",
+      "weight": 1,
+      "detail": "Treasury Secretary Scott Bessent said the United States and China agreed a six-month extension of the Busan trade agreement to 10 July, Reuters reported, which eases one source of trade risk. Reuters also reported that China is weighing broad new rare earth export restrictions in response to US curbs on chip exports, so the trade risk points in both directions.",
+      "source": {
+        "title": "Reuters via Yahoo Finance: US, China trade truce lends Christmas lift to stocks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/us-china-trade-truce-lends-033105868.html"
       }
     }
   ],
   "news": [
     {
       "date": "2026-12-24",
-      "title": "Spot gold trades around $3,620 in early Asian trade, back above $3,600 but near a four-week low",
+      "title": "Spot gold holds above $3,600 at around $3,628 in thin Christmas Eve trade in Asia",
       "source": "FXStreet",
-      "url": "https://www.fxstreet.com/news/gold-recovers-above-3-600-despite-soft-us-pce-inflation-data-202612232319",
+      "url": "https://www.fxstreet.com/analysis/gold-price-forecast-xau-usd-holds-3-600-amid-thin-trading-on-christmas-eve-202612240322",
       "impact": "neutral",
-      "why": "The recovery is small in thin holiday trade, and rate rise bets and high yields still weigh on gold."
+      "why": "The move is small in thin holiday trade, and rate rise bets still weigh on gold."
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Iran says four oil tankers caught fire in the Strait of Hormuz as more Houthi missiles are intercepted and Bahrain issues an alert",
+      "source": "Khaleej Times",
+      "url": "https://www.khaleejtimes.com/world/mena/worldmenaus-israel-iran-saudi-arabia-yemen-war-live-updates-december-24-2026",
+      "impact": "bullish",
+      "why": "Attacks on shipping keep the risk to energy supply high, which usually supports demand for safe assets."
+    },
+    {
+      "date": "2026-12-24",
+      "title": "The United States and China extend their Busan trade truce by six months to 10 July, while China weighs new rare earth curbs",
+      "source": "Reuters via Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-china-trade-truce-lends-033105868.html",
+      "impact": "neutral",
+      "why": "The extension eases trade risk, but possible rare earth curbs keep it alive."
     },
     {
       "date": "2026-12-23",
-      "title": "CME FedWatch odds of a January Fed rate rise climb to 86.1% from 83.0% after the PCE data",
-      "source": "FXStreet",
-      "url": "https://www.fxstreet.com/news/gold-recovers-above-3-600-despite-soft-us-pce-inflation-data-202612232319",
+      "title": "Spot gold ends Wednesday at $3,621.10, up 0.63%, reversing morning losses as the dollar index nears a two-year high",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-23/precious-metals-recover-wall-street-rallies-investors-weigh-mixed-us",
+      "impact": "neutral",
+      "why": "Gold recovered even as a firm dollar and 10-year yields above 5% raise the cost of holding it."
+    },
+    {
+      "date": "2026-12-23",
+      "title": "President Trump says further military action against Iran is not imminent, and US crude falls about 3.6%",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-23/precious-metals-recover-wall-street-rallies-investors-weigh-mixed-us",
       "impact": "bearish",
-      "why": "Expected rate rises raise the cost of holding gold, which pays no interest."
+      "why": "Less risk of renewed US strikes reduces demand for safe assets."
     },
     {
       "date": "2026-12-23",
-      "title": "US core PCE prices rise 3.4% from a year earlier in November, the highest since 2023, while the headline index rises 3.8%",
-      "source": "BEA",
-      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "title": "US core PCE prices rise 3.4% from a year earlier in November, the highest annual rate in three years",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-23/precious-metals-recover-wall-street-rallies-investors-weigh-mixed-us",
       "impact": "bearish",
       "why": "Firmer core inflation supports bets on further Fed rate rises."
     },
     {
       "date": "2026-12-23",
-      "title": "Trump says he is thinking about resuming operations against Iran but that there is nothing urgent, and drones hit two tankers near Basra",
-      "source": "ABC News",
-      "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
-      "impact": "bullish",
-      "why": "Attacks on shipping and the chance of renewed US strikes keep demand for safe assets in view."
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Iran says four tankers hit mines and caught fire in the Strait of Hormuz and says it downed a US drone",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response",
-      "impact": "bullish",
-      "why": "Attacks on shipping keep the risk to energy supply high, which usually supports demand for safe assets."
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Spot gold falls below $3,580 and silver sheds nearly 2% as US third-quarter GDP growth holds at 4.3%",
+      "title": "US jobless claims hold at 181,000, below the 190,000 expected",
       "source": "Kitco",
-      "url": "https://www.kitco.com/news/article/2026-12-23/gold-falls-below-3580-silver-sheds-nearly-2-us-q3-gdp-holds-43-kitco-am",
+      "url": "https://www.kitco.com/news/article/2026-12-23/precious-metals-recover-wall-street-rallies-investors-weigh-mixed-us",
       "impact": "bearish",
-      "why": "Strong growth and firm yields support the case for higher rates."
+      "why": "A strong labour market supports the case for further rate rises."
     },
     {
-      "date": "2026-12-23",
-      "title": "Chance of a March Fed rate rise rises to about 62.5% from about 59% a day earlier",
-      "source": "The Motley Fool",
-      "url": "https://www.fool.com/investing/2026/12/23/the-fed-s-preferred-core-inflation-metric-just-hit-a-three-year-high-increasing-the-odds-of-a-rate-hike-in-january",
+      "date": "2026-12-22",
+      "title": "UN reports progress in talks with Iran on a proposal for safe passage of commercial ships through the Strait of Hormuz",
+      "source": "AP via The Times of Israel",
+      "url": "https://www.timesofisrael.com/liveblog_entry/un-reports-productive-talks-with-iran-on-strait-of-hormuz/",
       "impact": "bearish",
-      "why": "Bets on a second rate rise keep the cost of holding gold high."
+      "why": "A deal on safe passage would ease the risk to shipping that supports demand for safe assets."
     }
   ],
   "calendar": [
     {
       "when": "2026-12-30T19:00:00Z",
-      "event": "Minutes of the Fed meeting of 8 and 9 December",
+      "event": "Minutes of the Fed meeting of 8 and 9 December (released three weeks after the decision)",
       "country": "US",
       "why": "The minutes show how many officials favour further rate rises, which affect the cost of holding gold.",
-      "source": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+      "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
     },
     {
       "when": "2027-01-05T15:00:00Z",
       "event": "US Job Openings and Labor Turnover Survey (JOLTS) for November",
       "country": "US",
       "why": "Labour market strength shapes expectations for Fed rate rises and the dollar.",
-      "source": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+      "source": "https://www.bls.gov/schedule/news_release/jolts.htm"
     }
   ],
   "watch": [
-    "Whether January Fed rate rise odds, 86.1% after the PCE data, and March odds near 62.5% keep rising.",
-    "The 10-year Treasury yield above 5% and the dollar, which the Fed outlook continues to support.",
-    "Iran's claims of mined tankers in the Strait of Hormuz, drone attacks on tankers off Iraq and whether President Trump moves to resume operations against Iran.",
-    "Thin trade into the Christmas holiday, which can exaggerate price moves.",
+    "Whether bets on a January Fed rate rise, about 83% before the PCE data, and on further rises in 2027 keep building.",
+    "The 10-year Treasury yield near 5.03% and the dollar index near its highest level in nearly two years.",
+    "Attacks on tankers in the Strait of Hormuz, UN talks on safe passage and whether the United States resumes action against Iran.",
+    "Thin trade over Christmas, with US markets closing early on 24 December and shut on 25 December, which can exaggerate price moves.",
     "The Fed minutes on 30 December and the JOLTS report on 5 January."
   ],
   "history": [
-    {
-      "updated": "2026-12-09T06:21:00Z",
-      "fundamental": -0.1
-    },
     {
       "updated": "2026-12-09T12:21:00Z",
       "fundamental": 0.0
@@ -389,6 +393,10 @@
     },
     {
       "updated": "2026-12-24T00:21:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-24T06:20:00Z",
       "fundamental": -0.55
     }
   ]
