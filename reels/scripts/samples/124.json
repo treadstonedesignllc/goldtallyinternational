@@ -1,1 +1,333 @@
-{}
+{
+ "id": "sample-124",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "slot": 7,
+ "music": "rise",
+ "title": "Poland was 99% sure it found a Nazi gold train",
+ "lesson": "Legend says a train loaded with gold left Breslau (now Wroclaw) in spring 1945 and vanished before reaching Waldenburg (Walbrzych), perhaps into the Riese tunnels under the Owl Mountains. In August 2015 two treasure hunters said ground-penetrating radar showed a buried train at kilometre 65; Poland's deputy culture minister said radar images left him '99 percent convinced', describing a train 100 metres long and armoured. In December 2015 an AGH Krakow team using magnetic and gravitation methods concluded 'There may be a tunnel. But there is no train.' A dig began on 15 August 2016 and was halted after seven days with no train and no tunnel; the anomaly was natural geology. A local historian says records show Breslau's gold was evacuated to the German central bank in Berlin and elsewhere.",
+ "surprise": "A government minister was '99 percent convinced' a buried gold train had been found, and the radar shape turned out to be natural geology.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "mountain",
+   "wall": false,
+   "camera": "punch",
+   "instant": true,
+   "title": "99% convinced: a lost Nazi gold train was found.",
+   "highlight": [
+    "99%",
+    "gold",
+    "train"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "prop": {
+    "type": "radartrain",
+    "pos": "left",
+    "size": 480,
+    "pct_cue": "99",
+    "train_cue": "train"
+   },
+   "sfx": [
+    {
+     "at": "99",
+     "s": "impact"
+    },
+    {
+     "at": "train",
+     "s": "whoosh"
+    },
+    {
+     "at": "found!",
+     "s": "ding"
+    }
+   ],
+   "say": "A Polish minister was 99 percent convinced: a lost Nazi gold train was found!"
+  },
+  {
+   "type": "story",
+   "setting": "mountain",
+   "wall": false,
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "left",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "prop": {
+    "type": "radartrain",
+    "pos": "right",
+    "size": 400,
+    "top": 880,
+    "left": 640,
+    "q_cue": "gold"
+   },
+   "sfx": [
+    {
+     "at": "gold",
+     "s": "pop"
+    },
+    {
+     "at": "there?",
+     "s": "ding"
+    }
+   ],
+   "say": "So was a train full of gold really down there?"
+  },
+  {
+   "type": "riese",
+   "mode": "legend",
+   "title": "The legend",
+   "with": {
+    "who": "tally",
+    "expr": "explain",
+    "pose": "explain"
+   },
+   "year_cue": "1945,",
+   "city_cue": "Breslau,",
+   "vanish_cue": "vanished.",
+   "tunnel_cue": "tunnels",
+   "sfx": [
+    {
+     "at": "1945,",
+     "s": "whoosh"
+    },
+    {
+     "at": "Breslau,",
+     "s": "pop"
+    },
+    {
+     "at": "vanished.",
+     "s": "impact"
+    },
+    {
+     "at": "tunnels",
+     "s": "ding"
+    }
+   ],
+   "say": "The legend says that in 1945, a train loaded with gold left Breslau, and vanished. Maybe into tunnels under the Owl Mountains."
+  },
+  {
+   "type": "riese",
+   "mode": "radar",
+   "title": "The radar",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "date_cue": "2015,",
+   "radar_cue": "radar",
+   "train_cue": "train.",
+   "images_cue": "images:",
+   "len_cue": "100",
+   "arm_cue": "armoured!",
+   "sfx": [
+    {
+     "at": "radar",
+     "s": "whoosh2"
+    },
+    {
+     "at": "train.",
+     "s": "impact"
+    },
+    {
+     "at": "100",
+     "s": "pop"
+    },
+    {
+     "at": "armoured!",
+     "s": "impact"
+    }
+   ],
+   "say": "Then, in 2015, two treasure hunters say ground radar shows a buried train. A minister sees the images: 100 metres long, and armoured!"
+  },
+  {
+   "type": "riese",
+   "mode": "science",
+   "title": "December 2015",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "kr_cue": "Krakow",
+   "mag_cue": "magnetic",
+   "grav_cue": "gravity",
+   "tunnel_cue": "tunnel.",
+   "train_cue": "train.",
+   "sfx": [
+    {
+     "at": "Krakow",
+     "s": "pop"
+    },
+    {
+     "at": "magnetic",
+     "s": "whoosh"
+    },
+    {
+     "at": "gravity",
+     "s": "pop"
+    },
+    {
+     "at": "tunnel.",
+     "s": "ding"
+    },
+    {
+     "at": "train.",
+     "s": "impact"
+    }
+   ],
+   "say": "But scientists from Krakow scan the spot with magnetic and gravity tools. Their verdict: there may be a tunnel. But there is no train."
+  },
+  {
+   "type": "riese",
+   "mode": "dig",
+   "title": "The dig",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "shrug"
+   },
+   "date_cue": "August",
+   "seven_cue": "seven",
+   "train_cue": "train,",
+   "tunnel_cue": "tunnel.",
+   "sfx": [
+    {
+     "at": "August",
+     "s": "whoosh2"
+    },
+    {
+     "at": "seven",
+     "s": "coin"
+    },
+    {
+     "at": "train,",
+     "s": "impact"
+    },
+    {
+     "at": "tunnel.",
+     "s": "impact"
+    }
+   ],
+   "say": "The hunters dig anyway, in August 2016. After seven days: no train, no tunnel."
+  },
+  {
+   "type": "riese",
+   "mode": "twist",
+   "title": "The twist",
+   "riser": true,
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "train_cue": "train",
+   "nat_cue": "natural",
+   "geo_cue": "geology.",
+   "sfx": [
+    {
+     "at": "train",
+     "s": "pop"
+    },
+    {
+     "at": "natural",
+     "s": "whoosh"
+    },
+    {
+     "at": "geology.",
+     "s": "impact"
+    }
+   ],
+   "say": "Here's the twist: that train on the radar? It was just natural geology.",
+   "hold": 0.5
+  },
+  {
+   "type": "riese",
+   "mode": "berlin",
+   "title": "Where the gold went",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "records_cue": "records",
+   "berlin_cue": "Berlin,",
+   "other_cue": "elsewhere.",
+   "proof_cue": "proof.",
+   "sfx": [
+    {
+     "at": "records",
+     "s": "pop"
+    },
+    {
+     "at": "Berlin,",
+     "s": "coin"
+    },
+    {
+     "at": "elsewhere.",
+     "s": "pop"
+    },
+    {
+     "at": "proof.",
+     "s": "ding"
+    }
+   ],
+   "say": "A local historian says records show Breslau's gold went to the central bank in Berlin, and elsewhere. 99 percent sure isn't proof.",
+   "hold": 0.6
+  },
+  {
+   "type": "end",
+   "line": "99% sure is not proof.",
+   "cta": "Follow for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Poland was \"99 percent convinced\" it had found a Nazi gold train.\n\nThe legend says that in spring 1945 a train loaded with gold left Breslau (today Wroclaw) and never arrived, maybe hidden in tunnels under the Owl Mountains. In August 2015 two treasure hunters said ground radar showed a buried train, and Poland's deputy culture minister said the radar images left him 99 percent convinced: 100 metres long, and armoured.\n\nIn December 2015 scientists from Krakow checked the spot with magnetic and gravity methods. Their verdict: \"There may be a tunnel. But there is no train.\" The hunters dug anyway in August 2016. After seven days: no train, no tunnel. The shape on the radar was natural geology. A local historian says records show Breslau's gold went to the German central bank in Berlin and elsewhere.\n\nThe lesson: 99 percent sure is not proof.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#history",
+  "#treasure",
+  "#mystery",
+  "#poland",
+  "#goldfacts"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-bars/?utm_source=instagram&utm_medium=social&utm_campaign=tally-gold-train-poland",
+ "sources": [
+  "CBS News / AP, 'Big dig for legendary Nazi \"gold train\" in Poland a bust, explorers say' (24 Aug 2016, opened 2026-12-24 via search then fetch): 'The local legend says in 1945, the Nazi Germans hid a train laden with gold'; 'a train that left the German city of Breslau (today Poland's Wroclaw) in the spring of 1945'; 'disappeared before ever making it to Waldenburg (now Walbrzych)'; 'tunnels under the Owl Mountains'; found 'no train, no tunnel'; historian Pawel Rodziewicz: documentation leaves no doubt that gold in Breslau was evacuated to the German central bank in Berlin and elsewhere. https://www.cbsnews.com/amp/news/big-dig-legendary-nazi-gold-train-poland-a-bust-explorers-say",
+  "NPR, 'Polish officials say they may have found Nazi treasure train' (28 Aug 2015, opened 2026-12-24): deputy culture minister Piotr Zuchowski '99 percent convinced' from 'images obtained from ground-penetrating radar'; 'The train is 100 meters long and is protected'; 'The fact that it is armored indicates it has a special cargo'. https://www.nhpr.org/npr-blogs/2015-08-28/polish-officials-say-they-may-have-found-%73ecret-nazi-treasure-train",
+  "NPR, 'No Nazi train filled with gold, experts say' (15 Dec 2015, opened 2026-12-24): 'There may be a tunnel,' Janusz Madej ... 'But there is no train.'; Krakow University of Science and Technology team used 'magnetic and gravitation methods'; Piotr Koper and Andreas Richter claimed to have located the train. https://www.npr.org/sections/thetwo-way/2015/12/15/459884272/no-nazi-train-filled-with-gold-experts-say",
+  "Wikipedia, 'Nazi gold train' (opened 2026-12-24): 'claimed to have discovered it using ground-penetrating radar'; 'at kilometre 65'; 'The excavation commenced on 15 August 2016'; 'The dig was halted after seven days when no tracks, tunnel or train were found.'; 'the detected anomaly was found to be natural geology'. https://en.wikipedia.org/wiki/Nazi_gold_train",
+  "Smithsonian Magazine, 'Sorry, Treasure Hunters: That Legendary Nazi Gold Train Is a Total Bust' (opened 2026-12-24): 'There may be a tunnel, but there is no train,' Madej told the Times. https://www.smithsonianmag.com/smart-news/sorry-treasure-hunters-legendary-nazi-gold-train-total-bust-180957573/"
+ ],
+ "notes": "Built from backlog pitch 162 by slot 7 on 2026-12-24 (no unused READY draft; the tooth crown draft is practical and held for a practical slot). Fact care: 'Polish minister' is the deputy culture minister; '99 percent convinced' is NPR's wording; the voice never says the hunters lied; 'and elsewhere' kept from the historian's paraphrase; Krakow spelt without the accent in the voice for the narrator, with it on screen. No flags or insignia drawn. No gold tonnage (Wikipedia's 300 t figure is the legend's, unproven)."
+}
