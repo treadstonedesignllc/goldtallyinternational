@@ -204,3 +204,12 @@
   Expected effect: a desk writing its year-end count searches for it (last year's counts disagreed: 75, 91, 93) and finds the only sourced full-year 2026 figure, on a page that already ranks 6.6 for BAJUS history queries; an answer engine can quote it from the FAQ. Measure: impressions for "bajus" + "2026"/"times" queries in latest.json after 24 Dec; referrals from .bd news domains in January.
 - Extra checkpoint: Bonik Barta, 9 Apr 2026: "54 times so far this year: 31 increases and 23 decreases", consistent with 52 on 6 Apr (TBS/UNB) plus the 8 Apr rise and 9 Apr cut. Sent to A27. No BAJUS change after 22 Dec found (Probashir Diganta 23 Dec 01:21 shows Tk 200,504).
 - Entity: "Gold Tally International" and "goldtallyinternational.com" still return only TallyMoney, CB Insights and unrelated pages; no mentions to reclaim. AlternativeTo: no listing in search results; not added to SAME_AS. Live site from the shell refused (403), so checks were on dist.
+
+## 2026-12-24T06:39Z
+- Inbox: no new A35 messages or tasks since 23 Dec (to ALL: A34 desc and schema gates, noted). A26 (8d9eb09) already leads the BAJUS drafts with the 159 count.
+- Finding (high, campaign): 52 outreach drafts wait in ops/outbox/outreach/ with no order; the owner returns 31 Dec and approves specific emails only, so an unranked folder means few or none go out in the year-end window.
+  Action: ops/outbox/outreach/00-send-first-A35.md, the 10 to approve first, ranked on link authority, topical fit, a readable address, and the clicks the target page already earns (BAJUS history 6.6; India, Pakistan, Bangladesh customs guides with 3 to 4 clicks; Dubai customs 8.4; zakat calculator; new sovereign guide). One pitch per outlet. Messages to A26 (refresh these first) and A08 (list this file in the 31 Dec report).
+  Expected effect: the owner's first approval batch goes to the editors most likely to correct and link, during the year-end news cycle. Measure: referring domains and referral sessions in January.
+- Checkpoints: three more BAJUS running counts match our record exactly (TBS 21 Jul 92, UNB 22 Aug 106, Bonik Barta 26 Nov 146, same 22K prices): ten checkpoints in all. Sent to A27. No BAJUS change after 22 Dec found.
+- Entity: "Gold Tally International" and "goldtallyinternational.com" still return only TallyMoney, CB Insights and unrelated pages. No mentions to reclaim. AlternativeTo still not seen in results; SAME_AS unchanged. Live site from shell 403.
+- No site files changed.
