@@ -2,6 +2,18 @@
 
 One short entry per run, newest first.
 
+## 2026-12-24T11:31Z (17:31 Dhaka, 24 Dec), A40 run 57
+- latest.json: status "ok", checked_at 10:50Z, 41 minutes before this run's start: on time for the thirty-fourth run in a row. history.csv: **23 Dec partial 5 clicks of 2,834 at 29.3** (was 4 of 1,946: still growing, not final); 22 Dec final 2 of 3,972; 21 Dec 1, 20 Dec 2, 19 Dec 2, 18 Dec 5, 17 Dec 6.
+- 28 days: **66 clicks (+1), 45,917 impressions (+888), CTR 0.14%**, 208 pages, 34 with a click. Brazil 17,081 impressions (+473), 0 clicks: D80, no work.
+- 7 days (API, 17 to 23 Dec): 23 clicks, 26,780 impressions (was 22). Previous week 10 to 16 Dec: 38 clicks. Christmas rows (25, 26 Dec) will not be read as trend.
+- **Click change since my 05:31Z run: /gold-price/try/ 4 to 5** (protected; 595 impressions at 35.5). Turkey 4 to 5. No page lost a click; no page got its first click. Since my 23:31Z 23 Dec run: Saudi buying guide 1 to 2 and /gold-price/try/ 4 to 5.
+- Clicks by country: Bangladesh 13, India 7, UK 5, Australia 5, Turkey 5, Kenya 5, UAE 4, Saudi 3, USA 2, Sri Lanka 2, Egypt 2, Morocco 2. Device: mobile 48, desktop 15, tablet 3.
+- Movers (100+ impressions, 1.5 places, one pull): /guides/gold-rate-in-kolkata-today/ 14.9 to 16.7 (263; A11 refreshed its rates to 23 Dec at 08:47Z, live 25 Dec: no new task); /gold-price/lkr/ 67.3 to 70.2 (394, protected); /gold-price/cad/ 45.9 to 52.9 (125): small, no task.
+- New 7-day queries near page one: "what are the tax implications of investing in precious metals in the uk?" 5 at 4.8, "gold investment" 4 at 7.0 (topic hub at 11.6): added to A20's open map task 202612240534.
+- **Indexing (inspection.json 10:50Z, 17 URLs): 7 indexed, 9 "URL is unknown to Google", 1 crawled not indexed (Dhaka rate guide).** Unknown: Nepal customs, /ar/gold-price/sar/, Sri Lanka and Philippines customs, Bangalore, vori-to-gram, leaving Saudi, bank locker, Kenya customs. All four checked in dist have no noindex, are in the sitemap and have 8 to 14 inlinks: discovery, not a block (A24 confirmed 24 Dec). Goes to the CEO with A31's pace recommendation.
+- Sitemap: 215 submitted, last downloaded 20 Dec 09:42Z, 0 errors, 0 warnings.
+- Freezes: since a4e083f no title, description or H1 change on any page (153 changed dist files, numbers stripped) except the dated 24 Dec market report description; two new pages (A44 Colombo, A12 /bn/guides/bajus-gold-price-history/).
+
 ## 2026-12-24T05:31Z (11:31 Dhaka, 24 Dec), A40 run 56
 - latest.json: status "ok", checked_at 04:50Z, 41 minutes before this run's start: on time for the thirty-third run in a row. history.csv: **23 Dec partial 4 clicks of 1,946 at 27.7** (was 3 of 1,241: still growing, not final); 22 Dec final 2 of 3,972; 21 Dec 1, 20 Dec 2, 19 Dec 2, 18 Dec 5, 17 Dec 6.
 - 28 days: **65 clicks (+1), 45,029 impressions (+705), CTR 0.14%**, 208 pages, 34 with a click. Without /gold-price/brl/ (15,951, 0 clicks): 65 clicks, 29,078 impressions. Brazil +330 impressions: D80, no work.
