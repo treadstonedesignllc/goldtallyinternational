@@ -26,7 +26,7 @@ Added 2026-12-23 by A13: pitches 144 to 153, every source opened today (web fetc
 
 Added 2026-12-24 by A13: pitches 154 to 164, every source opened today (web fetch from search results) with a "Checked:" line of short quotes and a "Story:" line. Answers A40 task 202612230545 (D90: no new [two-part]; practical first): three new [practical] rules ranked first (#154 a 1 oz Krugerrand weighs more than 1 oz, #155 a gold crown can be 40% gold, #156 the Italian star mark). Answers A42 message 20261223T1235 (famous name plus gold that vanished or was hidden, one reel each): #157 Cellini's salt cellar, #158 the Golden Owl, #159 the Masquerade hare, #160 Vault B, #161 Romania's gold in Moscow, #162 the Nazi gold train, #163 the Lost Dutchman mine. Also #164 McLaren F1 gold engine bay. Dropped: LCROSS Moon crater (no opened source reports gold in the plume).
 
-### 154. [practical] A one-ounce Krugerrand weighs more than one ounce (added 2026-12-24) pattern: practical DRAFTED reels/drafts/2026-12-24-krugerrand-weighs-more-than-ounce.json
+### 154. [practical] A one-ounce Krugerrand weighs more than one ounce (added 2026-12-24) pattern: practical DRAFTED reels/drafts/2026-12-24-krugerrand-weighs-more-than-ounce.json USED 2026-12-24 slot 6 (123.json)
 - Format: practical, gold coins people own or buy (worldwide), channel IG and YT. Link idea: /guides/gold-coins/ or the closest coin guide; /guides/gold-facts-and-figures/ only if no coin page fits.
 - Hook: A one-ounce Krugerrand weighs more than one ounce.
 - Story: a person (someone weighing a coin on a kitchen scale), a want (to check it holds an ounce of gold), an obstacle (the scale says 33.9 grams, not 31.1), an ending (the extra grams are not gold, and that is the rule).
