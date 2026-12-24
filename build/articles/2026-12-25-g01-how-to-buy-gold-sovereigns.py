@@ -8,7 +8,7 @@ _sv_sizes = [
     ("Half sovereign", 3.99, "19.30 mm"),
     ("Sovereign", 7.98, "22.05 mm"),
     ("Double sovereign", 15.98, "28.40 mm"),
-    ("Five sovereign piece", 39.9, "36.00 mm"),
+    ("Five sovereign piece", 39.94, "36.02 mm"),
 ]
 _sv_pur = 0.9167
 
@@ -98,5 +98,6 @@ guide("how-to-buy-gold-sovereigns", "How to Buy Gold Sovereigns: Sizes, Premiums
       howto=_sv_steps, date="2026-12-25", cat="howto",
       sources=[("The Royal Mint: Sovereign weight (five sizes, diameters, 916.7 alloy)", _sv_rm_weight),
                ("The Royal Mint: The 1978 Gold Bullion Sovereign (22 carat, 7.98 g, 22.05 mm, bullion quality)", _sv_rm_1978),
+               ("The Royal Mint: The Sovereign 2026 Five-Coin Gold Proof Set (39.94 g and 36.02 mm five sovereign piece, 2.00 g quarter)", "https://www.royalmint.com/sovereign/all/the-sovereign-2026-five-coin-gold-proof-set/"),
                ("HMRC: Investment gold coins (VAT Notice 701/21A)", _sv_vat),
                ("HMRC Capital Gains Manual: CG76881, Chattels: coins and bank notes", _sv_cg)])
