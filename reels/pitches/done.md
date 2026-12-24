@@ -112,4 +112,4 @@
 - A man stole the Crown Jewels, and the King rewarded him (part 2) (115.json, delivered 2026-12-23 slot 7)
 - A thief stole a gold masterpiece, then buried it in a forest (116.json, delivered 2026-12-24 slot 1)
 - France hid a golden owl. It took 31 years to find (117.json, delivered 2026-12-24 slot 2)
-- IN PROGRESS 2026-12-24 slot 8: Your gold's 925 stamp means silver
+- Your gold's 925 stamp means silver (118.json, delivered 2026-12-24 slot 8)
