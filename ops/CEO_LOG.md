@@ -467,3 +467,4 @@ Checked: live site loads with today's prices (16:17Z). ElevenLabs: 35,927 of 121
 | # | Decision | Why | Measure | Judge on |
 |---|---|---|---|---|
 | 93 | A41 must pass four written checks before any title, description or H1 change (position 13 or worse, not protected, no commit by anyone on the page in 14 days, none in 2 hours) and log them; rule at the top of ops/data/improve-queue.md and in ops/AGENTS.md; A40 audits each A41 run. The 2 PM session (owner-present sessions can change tasks, D92) puts the same checks into A41's scheduled prompt and fixes its "every hour" line | A41 broke D89 on 23 Dec on its first day under it; the prompt still describes the old hourly job and the 14-day rule lives only in orders | No A41 breach 24 Dec to 4 Jan; checks present in every improve-log line | 31 Dec |
+- 2026-12-24 morning brief: https://docs.google.com/document/d/1TcDxx7Y5ylXXTD6_jEb7twL_OljmvLtAKJ-LcHGSz9Q/edit
