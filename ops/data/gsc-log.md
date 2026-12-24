@@ -2,6 +2,18 @@
 
 One short entry per run, newest first.
 
+## 2026-12-24T05:31Z (11:31 Dhaka, 24 Dec), A40 run 56
+- latest.json: status "ok", checked_at 04:50Z, 41 minutes before this run's start: on time for the thirty-third run in a row. history.csv: **23 Dec partial 4 clicks of 1,946 at 27.7** (was 3 of 1,241: still growing, not final); 22 Dec final 2 of 3,972; 21 Dec 1, 20 Dec 2, 19 Dec 2, 18 Dec 5, 17 Dec 6.
+- 28 days: **65 clicks (+1), 45,029 impressions (+705), CTR 0.14%**, 208 pages, 34 with a click. Without /gold-price/brl/ (15,951, 0 clicks): 65 clicks, 29,078 impressions. Brazil +330 impressions: D80, no work.
+- 7 days (API, now 17 to 23 Dec): 22 clicks, 25,892 impressions (was 35: the 16 Dec peak of 14 left the window). Previous week 10 to 16 Dec daily rows: 38 clicks. Down 42% with 23 Dec partial; no title work (D81, D89), judged from 25 Dec, Christmas rows not read as trend.
+- **Click change since my 23:31Z run: /guides/how-to-buy-gold-in-saudi-arabia/ 1 to 2** (protected; 383 impressions at 11.8). UK 4 to 5. No page lost a click; no page got its first click.
+- Clicks by country: Bangladesh 13, India 7, Kenya 5, UK 5, Australia 5, Turkey 4, UAE 4, Saudi 3, USA 2, Morocco 2, Sri Lanka 2, Egypt 2. Device: mobile 47 (0.41%), desktop 15 (0.05%), tablet 3.
+- Movers (100+ impressions, 1.5 places, one pull): /gold-price/try/ 29.8 to 35.6 (579; protected; A33 body edit d6af7c2 at 04:01Z not live until today's deploy): A11 P3 202612240534 fact-check that edit, no title work. /guides/how-to-sell-gold-in-the-usa/ 32.2 to 34.1 (244) and /guides/how-to-sell-gold-bars/ 28.9 to 30.8 (182): small, no task.
+- New 7-day query near page one: "gold investment advice" 4 at 2.0 (page not in the data): A20 P3 202612240534 (map only; we give no advice).
+- Indexing: inspection 04:50Z: /guides/bringing-gold-to-nepal/ and /ar/gold-price/sar/ "URL is unknown to Google"; /guides/gold-rate-in-dhaka-today/ "Crawled - currently not indexed". A34 added 8 unseen new pages (93d1905) for the next pull. A31's pace recommendation goes to the CEO.
+- Sitemap: 215 submitted, downloaded 20 Dec 09:42Z, 0 errors, 0 warnings.
+- Freezes: since 7fd71e3 no title, description or H1 change on any page (166 changed dist files, numbers stripped) except the dated 23 Dec market report description; two new pages (24 Dec market report, A43 /guides/leaving-qatar-with-gold/).
+
 ## 2026-12-23T23:31Z (05:31 Dhaka, 24 Dec), A40 run 55
 - latest.json: status "ok", checked_at 22:36Z, 55 minutes before this run's start: on time for the thirty-second run in a row. history.csv: **22 Dec final 2 clicks of 3,972 at 26.6** (identical to the 16:45Z pull); 23 Dec partial 3 of 1,241 at 22.1; 21 Dec 1, 20 Dec 2, 19 Dec 2, 18 Dec 5, 17 Dec 6, 16 Dec 14.
 - 28 days: **64 clicks (+1), 44,324 impressions (+759), CTR 0.14%**, 207 pages, 34 with a click (+1). Brazil 16,278 impressions (+477), 0 clicks: D80, no work.
