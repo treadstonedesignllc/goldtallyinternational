@@ -628,5 +628,60 @@
     "integration": "cmxkd9hku15xwmx075b5s5dow"
    }
   ]
+ },
+ "https://www.goldtallyinternational.com/guides/gold-spot-price-explained/|b": {
+  "when_dhaka": "2026-12-25 07:30",
+  "board": "gold-basics",
+  "title": "Gold Spot Price Explained: How It Is Set and When It Moves",
+  "postiz": [
+   {
+    "postId": "cmy1su0k203wtnc07oxoul02c",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-the-uk/|b": {
+  "when_dhaka": "2026-12-25 11:30",
+  "board": "gold-buying-guide",
+  "title": "How to Buy Gold in the UK: VAT Free Bars, Coins and Dealers",
+  "postiz": [
+   {
+    "postId": "cmy1su2oi05q5p606bkiyzv4l",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/how-to-store-gold-in-a-bank-locker/|b": {
+  "when_dhaka": "2026-12-25 15:30",
+  "board": "gold-coins-and-bars",
+  "title": "Bank Locker for Gold: RBI Rules and What the Bank Pays",
+  "postiz": [
+   {
+    "postId": "cmy1su4o005qbp606ref91sg9",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/how-jewellery-prices-are-calculated/|a": {
+  "when_dhaka": "2026-12-25 19:30",
+  "board": "gold-jewellery-guide",
+  "title": "How Gold Jewellery Price Is Calculated: Formula and Example",
+  "postiz": [
+   {
+    "postId": "cmy1su6of03wznc07qzduj1kq",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/gold-price/lkr/|a": {
+  "when_dhaka": "2026-12-25 23:30",
+  "board": "gold-price-today",
+  "title": "Gold price in Sri Lanka today, per pawn and per gram",
+  "postiz": [
+   {
+    "postId": "cmy1su8qn03x6nc07g0p1rprw",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
  }
 }
