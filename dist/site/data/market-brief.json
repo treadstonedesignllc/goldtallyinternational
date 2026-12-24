@@ -1,31 +1,41 @@
 {
-  "updated": "2026-12-23T18:25:00Z",
-  "price_note": "Spot gold traded at $3,576.20 an ounce at 8:59 a.m. ET on Wednesday 23 December, down $22.30 or 0.62% on the day, after the US PCE inflation and GDP data, Kitco reported.",
+  "updated": "2026-12-24T00:21:00Z",
+  "price_note": "Spot gold traded around $3,620 an ounce in early Asian trade on Thursday 24 December, back above $3,600 after Wednesday's fall below that level but still near a four-week low, FXStreet reported.",
   "fundamental": {
-    "score": -0.6,
+    "score": -0.55,
     "confidence": "Medium"
   },
-  "headline": "Gold slips below $3,580 after US core PCE inflation rises to 3.4%, its highest since 2023",
-  "summary": "Spot gold fell 0.62% to $3,576.20 an ounce on Wednesday 23 December after US data, Kitco reported. The BEA said the PCE price index rose 0.1% in November and 3.8% from a year earlier, while the core index rose 0.2% and 3.4%, up from 3.3% in October and the highest since 2023, according to StockAnalysis. Before the data, traders priced an 83% chance of a quarter-point Fed rate rise in January and about 60% for another in March, Reuters reported via Kitco; with the 10-year Treasury yield near 5.02% and the dollar index near 106.32, the cost of holding gold, which pays no interest, stays high. Iran said four tankers hit mines and caught fire trying to cross the Strait of Hormuz, Al Jazeera reported, which keeps supply risk in view even as Brent eased to about $90.66. Bearish weight is 5 and bullish weight 2 out of 10, a reading of -0.6 with medium confidence, unchanged from the last run.",
+  "headline": "Gold steadies near $3,620 in holiday trade as January Fed rate rise odds climb to 86%",
+  "summary": "Spot gold traded around $3,620 an ounce early on Thursday 24 December, recovering from Wednesday's drop below $3,600 but near a four-week low, FXStreet reported. After the BEA reported core PCE inflation of 3.4% for November, the CME FedWatch tool put the chance of a quarter-point Fed rate rise in January at 86.1%, up from 83.0% before the data, FXStreet reported, and the Motley Fool put the chance of another rise in March at about 62.5%. With the 10-year Treasury yield above 5% and the Fed outlook supporting the dollar, the cost of holding gold, which pays no interest, stays high. Iran said four tankers hit mines and caught fire in the Strait of Hormuz, and drones hit two more tankers near Basra, while President Trump said he was thinking about resuming operations against Iran but that there was \"nothing urgent\". Bearish weight is 6 and bullish weight 2 out of 10, a raw reading of -0.80, adjusted by 0.25 towards zero to -0.55 because a January rate rise is already largely priced in; confidence is medium.",
   "factors": [
     {
       "name": "US interest rates",
       "direction": "bearish",
       "weight": 3,
-      "detail": "Before the PCE data, traders saw an 83% chance of a 25 basis point Fed rate rise next month and roughly a 60% chance of another rise in March, according to CME FedWatch, Reuters reported via Kitco on 23 December. The Fed raised its target range to 4.00% to 4.25% on 9 December. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
+      "detail": "After the 23 December PCE data, the CME FedWatch tool showed an 86.1% chance of a 25 basis point Fed rate rise at the January meeting, up from 83.0% before the data, FXStreet reported. The Motley Fool put the chance of another rise in March at about 62.5%, up from about 59% a day earlier. The Fed raised its target range to 4.00% to 4.25% on 9 December. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
       "source": {
-        "title": "Kitco (Reuters): Gold holds steady ahead of key US inflation data",
-        "url": "https://www.kitco.com/news/off-the-wire/2026-12-23/gold-holds-steady-ahead-key-us-inflation-data"
+        "title": "FXStreet: Gold recovers above $3,600 despite soft US PCE inflation data",
+        "url": "https://www.fxstreet.com/news/gold-recovers-above-3-600-despite-soft-us-pce-inflation-data-202612232319"
       }
     },
     {
       "name": "The US dollar and Treasury yields",
       "direction": "bearish",
       "weight": 2,
-      "detail": "The dollar index was firmer at around 106.32 and the 10-year Treasury yield was around 5.021% in early US trading on 23 December, Kitco reported; Reuters said the dollar held close to a 21-month high. A strong dollar makes gold dearer for buyers using other currencies, and high yields raise the cost of holding gold.",
+      "detail": "TD Securities said a sell-off in Treasuries pushed the 10-year yield above 5%, and the Fed outlook remains supportive for the dollar, FXStreet reported on 23 December. A strong dollar makes gold dearer for buyers using other currencies, and high yields raise the cost of holding gold.",
       "source": {
-        "title": "Kitco: Gold falls below $3,580, silver sheds nearly 2% as U.S. Q3 GDP holds at 4.3%",
-        "url": "https://www.kitco.com/news/article/2026-12-23/gold-falls-below-3580-silver-sheds-nearly-2-us-q3-gdp-holds-43-kitco-am"
+        "title": "FXStreet: Gold recovers above $3,600 despite soft US PCE inflation data",
+        "url": "https://www.fxstreet.com/news/gold-recovers-above-3-600-despite-soft-us-pce-inflation-data-202612232319"
+      }
+    },
+    {
+      "name": "US labour market",
+      "direction": "bearish",
+      "weight": 1,
+      "detail": "Weekly jobless claims held at 181,000 in data released on 23 December, Kitco reported, after falling to 181,000 the week before, matching the 2026 low, AP reported. A strong labour market supports the case for further Fed rate rises, which usually weighs on gold.",
+      "source": {
+        "title": "AP via WSB-TV: US applications for jobless benefits fall to 181,000, matching a 2026 low",
+        "url": "https://www.wsbtv.com/news/business/us-applications/BX3G3FQWHEY5LKTJX7XRLKXJIY/"
       }
     },
     {
@@ -42,7 +52,7 @@
       "name": "US growth data",
       "direction": "neutral",
       "weight": 1,
-      "detail": "Third-quarter GDP growth was confirmed at an annual 4.3%, unchanged from the second estimate, while November durable goods orders fell 1.6%, Kitco reported. Strong growth supports the case for higher rates, while weak orders can soften it, so the data point in both directions.",
+      "detail": "Third-quarter GDP growth was confirmed at an annual 4.3%, Kitco reported on 23 December, while FXStreet described durable goods orders as soft. Strong growth supports the case for higher rates, while weak orders can soften it, so the data point in both directions.",
       "source": {
         "title": "Kitco: Gold falls below $3,580, silver sheds nearly 2% as U.S. Q3 GDP holds at 4.3%",
         "url": "https://www.kitco.com/news/article/2026-12-23/gold-falls-below-3580-silver-sheds-nearly-2-us-q3-gdp-holds-43-kitco-am"
@@ -52,39 +62,45 @@
       "name": "Iran and the Strait of Hormuz",
       "direction": "bullish",
       "weight": 2,
-      "detail": "Iran said four oil tankers hit sea mines and caught fire trying to cross the Strait of Hormuz on 23 December and the Revolutionary Guards said they downed a US drone south of Qeshm Island, Al Jazeera reported; these claims were not independently confirmed. Gulf News reported that President Trump told Iran to effectively surrender or face a US decision in January. The risk of wider fighting usually supports demand for safe assets.",
+      "detail": "Iran said at least four oil tankers hit sea mines and caught fire trying to cross the Strait of Hormuz on 23 December, Al Jazeera reported; the claim was not independently confirmed. Drones hit two tankers near Basra in Iraqi waters the same day, ABC News reported, and President Trump said he was thinking about resuming operations against Iran but that there was \"nothing urgent\". The risk of wider fighting usually supports demand for safe assets.",
       "source": {
-        "title": "Al Jazeera: Iran war live, Tehran says 4 tankers on fire in Hormuz, US drone downed",
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response"
-      }
-    },
-    {
-      "name": "Oil prices",
-      "direction": "neutral",
-      "weight": 1,
-      "detail": "Crude fell sharply on 23 December after President Trump indicated no immediate plans for further military action against Iran, with Brent near $90.66 and WTI near $81.81, Kitco reported. Lower oil can ease inflation worries and the risk premium, while attacks on shipping keep supply risk high, so the effect is mixed.",
-      "source": {
-        "title": "Kitco: Gold falls below $3,580, silver sheds nearly 2% as U.S. Q3 GDP holds at 4.3%",
-        "url": "https://www.kitco.com/news/article/2026-12-23/gold-falls-below-3580-silver-sheds-nearly-2-us-q3-gdp-holds-43-kitco-am"
+        "title": "ABC News: Iran live updates",
+        "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
       }
     }
   ],
   "news": [
     {
-      "date": "2026-12-23",
-      "title": "Spot gold falls 0.62% to $3,576.20 after the PCE and GDP data, with silver down 1.74% to $40.74",
-      "source": "Kitco",
-      "url": "https://www.kitco.com/news/article/2026-12-23/gold-falls-below-3580-silver-sheds-nearly-2-us-q3-gdp-holds-43-kitco-am",
-      "impact": "bearish",
-      "why": "A firmer dollar and yields near 5% raise the cost of holding gold, which pays no interest."
+      "date": "2026-12-24",
+      "title": "Spot gold trades around $3,620 in early Asian trade, back above $3,600 but near a four-week low",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/news/gold-recovers-above-3-600-despite-soft-us-pce-inflation-data-202612232319",
+      "impact": "neutral",
+      "why": "The recovery is small in thin holiday trade, and rate rise bets and high yields still weigh on gold."
     },
     {
       "date": "2026-12-23",
-      "title": "US core PCE prices rise 3.4% from a year earlier in November, while the headline index rises 3.8%",
+      "title": "CME FedWatch odds of a January Fed rate rise climb to 86.1% from 83.0% after the PCE data",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/news/gold-recovers-above-3-600-despite-soft-us-pce-inflation-data-202612232319",
+      "impact": "bearish",
+      "why": "Expected rate rises raise the cost of holding gold, which pays no interest."
+    },
+    {
+      "date": "2026-12-23",
+      "title": "US core PCE prices rise 3.4% from a year earlier in November, the highest since 2023, while the headline index rises 3.8%",
       "source": "BEA",
       "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
       "impact": "bearish",
       "why": "Firmer core inflation supports bets on further Fed rate rises."
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Trump says he is thinking about resuming operations against Iran but that there is nothing urgent, and drones hit two tankers near Basra",
+      "source": "ABC News",
+      "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
+      "impact": "bullish",
+      "why": "Attacks on shipping and the chance of renewed US strikes keep demand for safe assets in view."
     },
     {
       "date": "2026-12-23",
@@ -96,27 +112,19 @@
     },
     {
       "date": "2026-12-23",
-      "title": "Traders price an 83% chance of a January Fed rate rise before the data, and gold is on course for its steepest yearly fall since 2013",
-      "source": "Reuters via Kitco",
-      "url": "https://www.kitco.com/news/off-the-wire/2026-12-23/gold-holds-steady-ahead-key-us-inflation-data",
+      "title": "Spot gold falls below $3,580 and silver sheds nearly 2% as US third-quarter GDP growth holds at 4.3%",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-23/gold-falls-below-3580-silver-sheds-nearly-2-us-q3-gdp-holds-43-kitco-am",
       "impact": "bearish",
-      "why": "Expected rate rises raise the cost of holding gold, which pays no interest."
+      "why": "Strong growth and firm yields support the case for higher rates."
     },
     {
       "date": "2026-12-23",
-      "title": "Trump tells Iran to effectively surrender or face a US decision in January, as the UN reports progress on a Hormuz shipping mechanism",
-      "source": "Gulf News",
-      "url": "https://gulfnews.com/world/mena/usisrael-iran-war-what-uae-residents-need-to-know-today-dec-23-2026-1.500793418",
-      "impact": "neutral",
-      "why": "A deadline raises the risk of escalation, while a shipping deal could ease supply worries."
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Gold is valued at $3,581 an ounce at 9:05 a.m. ET, $17 lower than a day earlier and below $4,468 a year ago",
-      "source": "Fortune",
-      "url": "https://fortune.com/article/current-price-of-gold-12-23-2026/",
+      "title": "Chance of a March Fed rate rise rises to about 62.5% from about 59% a day earlier",
+      "source": "The Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/23/the-fed-s-preferred-core-inflation-metric-just-hit-a-three-year-high-increasing-the-odds-of-a-rate-hike-in-january",
       "impact": "bearish",
-      "why": "Gold extends its December slide as rate rise bets and a strong dollar weigh on it."
+      "why": "Bets on a second rate rise keep the cost of holding gold high."
     }
   ],
   "calendar": [
@@ -136,17 +144,13 @@
     }
   ],
   "watch": [
-    "Whether January Fed rate rise odds, about 83% before the data, move after core PCE rose to 3.4%.",
-    "The 10-year Treasury yield near 5.02% and the dollar index near 106.32, close to its 21-month high.",
-    "Iran's claims of mined tankers in the Strait of Hormuz, the US blockade of Iran and the US decision on Iran that President Trump set for January.",
-    "Thin holiday trade: US federal offices close on Thursday 24 December, with that day's Fed statistical releases moved to 28 December, and US markets are shut on Friday 25 December.",
+    "Whether January Fed rate rise odds, 86.1% after the PCE data, and March odds near 62.5% keep rising.",
+    "The 10-year Treasury yield above 5% and the dollar, which the Fed outlook continues to support.",
+    "Iran's claims of mined tankers in the Strait of Hormuz, drone attacks on tankers off Iraq and whether President Trump moves to resume operations against Iran.",
+    "Thin trade into the Christmas holiday, which can exaggerate price moves.",
     "The Fed minutes on 30 December and the JOLTS report on 5 January."
   ],
   "history": [
-    {
-      "updated": "2026-12-09T00:23:00Z",
-      "fundamental": -0.1
-    },
     {
       "updated": "2026-12-09T06:21:00Z",
       "fundamental": -0.1
@@ -382,6 +386,10 @@
     {
       "updated": "2026-12-23T18:25:00Z",
       "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-24T00:21:00Z",
+      "fundamental": -0.55
     }
   ]
 }
