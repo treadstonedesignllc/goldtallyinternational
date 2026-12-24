@@ -47,36 +47,32 @@
   "PK": {
     "currency": "PKR",
     "body": "All Pakistan Sarafa Gems and Jewellers Association",
-    "source_url": "https://dailytimes.com.pk/1600696/gold-price-climbs-rs1100-per-tola/",
-    "announced": "2026-12-23",
-    "updated": "2026-12-23T13:30:00Z",
+    "source_url": "https://mmnews.tv/gold-and-silver-prices-surge-in-pakistan-as-gold-gains-rs4400-per-tola/",
+    "announced": "2026-12-24",
+    "updated": "2026-12-24T13:34:00Z",
     "gold": {
-      "24": 32814,
-      "22": 30080
+      "24": 33191,
+      "22": 30426
     },
     "sources": [
-      "https://dailytimes.com.pk/1600696/gold-price-climbs-rs1100-per-tola/",
-      "https://www.dialoguepakistan.com/en/business/gold-prices-rise-by-rs1-100-per-tola",
-      "https://timesofkarachi.pk/101092-gold-rate-in-pakistan-23-december-2026/"
+      "https://mmnews.tv/gold-and-silver-prices-surge-in-pakistan-as-gold-gains-rs4400-per-tola/",
+      "https://en.dailypakistan.com.pk/24-Dec-2026/pakistan-gold-rates-today-december"
     ]
   },
   "AE": {
     "currency": "AED",
-    "body": "Dubai Gold and Jewellery Group (reported by Gulf News and Khaleej Times)",
-    "source_url": "https://www.khaleejtimes.com/business/markets/dubai-gold-prices-steady-december-23-investors-await-us-inflation-data",
-    "announced": "2026-12-23",
-    "updated": "2026-12-23T13:30:00Z",
+    "body": "Dubai Gold and Jewellery Group (reported by Gulf News)",
+    "source_url": "https://gulfnews.com/gold-forex",
+    "announced": "2026-12-24",
+    "updated": "2026-12-24T13:34:00Z",
     "gold": {
-      "24": 432,
-      "22": 400,
-      "21": 383.5,
-      "18": 328.75,
-      "14": 256.5
+      "24": 440.25,
+      "22": 407.75,
+      "21": 390.75,
+      "18": 335.0,
+      "14": 261.25
     },
     "sources": [
-      "https://www.khaleejtimes.com/business/markets/dubai-gold-prices-steady-december-23-investors-await-us-inflation-data",
-      "https://gulfnews.com/business/retail/dubai-gold-holds-steady-as-global-pressure-builds-1.500793452",
-      "https://www.khaleejtimes.com/gold-forex",
       "https://gulfnews.com/gold-forex"
     ]
   }
