@@ -81,17 +81,25 @@ guide("gold-making-charges-explained", "How to Calculate Gold Making Charges: Fo
 <li><strong>Weight:</strong> per gram charges often fall for heavier plain pieces such as bangles and coins.</li>
 <li><strong>Brand:</strong> branded and designer pieces usually carry higher charges than local shops.</li>
 <li><strong>Karat:</strong> 18K and 14K pieces are often more detailed and may carry a higher charge per gram of gold.</li>
-<li><strong>Coins and bars:</strong> these carry a small premium rather than a making charge, which is why they cost much less over the gold value than jewellery.</li>
+<li><strong>Coins and bars:</strong> these carry a small premium rather than a making charge, which is why they cost much less over the gold value than jewellery. In many countries they are also taxed less than jewellery (see the tax tables below).</li>
 </ul>
 
 <h2>Is tax charged on making charges?</h2>
 <p>In most countries, yes: the tax is worked out on the whole price of the piece, making charge included. The rules differ by country and change with budgets, so check the invoice and confirm the current rate locally.</p>
 {tbl(["Country", "Tax on gold jewellery", "Does it cover the making charge?"], [
     ["India", "GST 3% on a retail sale of jewellery", "Yes. GST is 3% of the total transaction value, whether the making charge is shown separately or not (CBIC FAQ). A registered job worker who only makes a piece from gold you supply charges 5% GST on the job charges."],
-    ["United Arab Emirates", "VAT 5%", "Yes. VAT applies to the full price of jewellery. Visitors can claim most of it back when they leave."],
+    ["United Arab Emirates", "VAT 5% on jewellery (UAE VAT sectors guide)", "Yes. VAT is charged on the price of the piece, making charge included. Visitors can claim a refund of part of it when they leave; see the Dubai buying guide below."],
     ["Bangladesh", "Fixed VAT of Tk 2,500 per bhori (vori) on gold, from June 2026", "No separate VAT line on gold: since 18 June 2026 BAJUS prices include VAT and jewellers may not collect it separately. Making charges vary by design and are added to the price."]],
     "How tax is applied to gold jewellery and making charges")}
 <p>India's GST Council kept the 3% rate for gold and jewellery at its September 2025 meeting, Business Standard reported. Bangladesh's flat VAT replaced the earlier 5% VAT on gold, diamonds and silver in the revised Finance Bill of June 2026, The Daily Star reported. For the UAE rules and the tourist refund, see <a href="/guides/how-to-buy-gold-in-dubai/">how to buy gold in Dubai</a>; for Bangladesh, <a href="/guides/how-to-buy-gold-in-bangladesh/">how to buy gold in Bangladesh</a>. Many other countries apply their standard VAT or sales tax to jewellery, while investment gold bars and coins are often taxed differently or exempt.</p>
+
+<h2>Why jewellery is taxed more than coins and bars</h2>
+<p>Tax rules usually treat high purity bars and coins as investment gold, which is exempt from VAT or taxed at zero, and treat jewellery as an ordinary product taxed at the standard rate. A piece of jewellery does not meet the investment gold tests, so the tax falls on the whole price, making charge included. Two examples:</p>
+{tbl(["Country", "Investment gold", "Test for investment gold", "Jewellery"], [
+    ["United Arab Emirates", "0% VAT (zero rated)", "Investment grade precious metals of 99% purity that trade in global markets (UAE Ministry of Finance; the federal VAT sectors guide says over 99%)", "5% VAT"],
+    ["United Kingdom", "Exempt from VAT", "Bars or wafers of at least 995 fine in a weight the bullion markets accept; coins of at least 900 fine, minted after 1800, that are or have been legal tender in their country of origin and are normally sold for no more than 180% of their gold value (HMRC VAT Notice 701/21)", "Not investment gold, so not exempt"]],
+    "VAT on investment gold compared with jewellery")}
+<p>So a 22K chain bought in Dubai carries 5% VAT on its gold value and its making charge, while a 24K bar of 99.99% purity carries none. Rules change, so confirm the current treatment with the tax authority before a large purchase. Our <a href="/guides/gold-facts-and-figures/">gold facts and figures</a> page lists the standard purities.</p>
 
 <h2>Do you get making charges back when you sell gold?</h2>
 <p>When you sell or exchange jewellery, you are paid for the gold, not for the making charge. A buyer values the piece on its gold content and deducts a margin. This is why jewellery with a high making charge loses more value at resale than coins or bars, and why it is worth keeping the making charge low on pieces you think of as savings. <a href="/guides/how-to-buy-gold-jewellery-as-an-investment/">Is gold jewellery a good investment?</a> works through what a piece returns after these costs. Read <a href="/guides/how-to-sell-gold-safely/">how to sell gold safely</a> before you sell.</p>
@@ -108,14 +116,14 @@ guide("gold-making-charges-explained", "How to Calculate Gold Making Charges: Fo
             ("How much is the making charge on 10 grams of 22K gold?", _mc_faq_10g()),
             ("What is a normal making charge for gold jewellery?", "It depends on the design, weight and shop. Plain machine made pieces carry low charges and handmade or branded pieces carry higher ones. Compare quotes as a percentage of the gold value."),
             ("Is the making charge refunded when I sell gold?", "No. Buyers pay for the gold content only, so the making charge is not recovered when you sell."),
-            ("What is wastage in gold jewellery?", "Some jewellers add a wastage percentage, charged at the gold rate, to cover gold said to be lost in making the piece. It works like extra weight on the bill."),
-            ("Is GST on making charges 5% in India?", "For a retail sale of jewellery, GST is 3% of the whole transaction value, including the making charge. The 5% rate applies to job work, where a registered job worker makes a piece from gold you supply and charges GST on the job charges only."),
-            ("Is VAT charged on making charges in Bangladesh?", "Since 18 June 2026, BAJUS gold prices include a fixed VAT of Tk 2,500 per bhori, and jewellers may not collect VAT separately on gold. Making charges vary by design and are added to the price. Confirm the current rule with the National Board of Revenue."),
-            ("Do gold coins and bars have making charges?", "They carry a premium over the gold value instead, which is usually much smaller than the making charge on jewellery.")],
+            ("Is GST on making charges 5% in India?", "For a retail sale of jewellery, GST is 3% of the whole transaction value, including the making charge. The 5% rate applies to job work, where a registered job worker makes a piece from gold you supply and charges GST on the job charges only.")],
       tools=[("/tools/jewellery-price-calculator/", "Jewellery Price Calculator"), ("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/gold-price/22k/", "22K gold price today")],
       keyfigs=[("UAE VAT", "5% of full price"), ("India GST", "3% of full price"), ("Making charge", "Not paid back on sale")],
-      date="2026-12-06", updated="2026-12-12",
+      date="2026-12-06", updated="2026-12-25",
       sources=[("Central Board of Excise and Customs: GST sectoral FAQ, Gems and Jewellery (Q7, 3% on total value; Q8, 5% on job charges)", "https://gstcouncil.gov.in/sites/default/files/2024-02/sectoral-fq-gems-jewellery.pdf"),
                ("Business Standard (PTI), 4 September 2025: GST rate for jewellery unchanged at 3%", "https://www.business-standard.com/industry/news/gst-rate-for-jewellery-unchanged-at-3-pc-but-industry-sees-indirect-gains-125090401225_1.html"),
                ("The Daily Star, 30 June 2026: Govt fixes flat VAT on gold, diamonds, silver", "https://www.thedailystar.net/business/news/govt-fixes-flat-vat-gold-diamonds-silver-4212521"),
-               ("UNB, 18 June 2026: Gold ornament prices fall as BAJUS adopts new VAT-inclusive pricing system", "https://unb.com.bd/category/Business/gold-ornament-prices-fall-as-bajus-adopts-new-vat-inclusive-pricing-system/188524")])
+               ("UNB, 18 June 2026: Gold ornament prices fall as BAJUS adopts new VAT-inclusive pricing system", "https://unb.com.bd/category/Business/gold-ornament-prices-fall-as-bajus-adopts-new-vat-inclusive-pricing-system/188524"),
+               ("UAE Ministry of Finance: Value Added Tax (5% standard rate; zero rated investment precious metals of 99% purity)", "https://mof.gov.ae/vat"),
+               ("UAE Government portal: VAT sectors guide (jewellery 5%, investment gold over 99% pure 0%)", "https://u.ae/-/media/Information-and-services/Finance-and-Investment/VAt-guidelines/VAT-sectors-En.pdf"),
+               ("HMRC: Gold, acquisitions, imports, investments and VAT (VAT Notice 701/21), section 2", "https://www.gov.uk/guidance/gold-acquisitions-imports-investments-and-vat-notice-70121")])
