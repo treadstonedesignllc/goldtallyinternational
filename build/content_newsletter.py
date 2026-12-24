@@ -52,7 +52,7 @@ def edition(ed, prev_ed, next_ed):
 {src}
 <p class="callout">{DISCLAIMER}</p>
 <p class="mt2">{nav}<a class="btn btn-line" href="/newsletter/">All issues</a></p>
-</article><aside class="aside"><div class="card"><h2>Live tools</h2><ul><li><a href="/gold-price/">Live gold price</a></li><li><a href="/my-gold/">My Gold Vault</a></li><li><a href="/gold-market-signal/">Gold Market Signal</a></li><li><a href="/gold-market-report/">Daily market reports</a></li></ul></div></aside></div></section>'''
+</article><aside class="aside"><div class="card"><h2>Live tools</h2><ul><li><a href="/gold-price/">Live gold price</a></li><li><a href="/my-gold/">My Gold Vault</a></li><li><a href="/alerts/">Price alerts</a></li><li><a href="/gold-market-signal/">Gold Market Signal</a></li><li><a href="/gold-market-report/">Daily market reports</a></li></ul></div></aside></div></section>'''
     schema = [{"@context": "https://schema.org", "@type": "Article", "headline": ed["title"], "description": ed["desc"],
                "datePublished": day, "dateModified": ed.get("updated", day), "url": DOMAIN + path, "mainEntityOfPage": DOMAIN + path,
                "isPartOf": {"@type": "CreativeWorkSeries", "name": NAME, "url": DOMAIN + "/newsletter/"},
@@ -78,6 +78,7 @@ page("/newsletter/", "The Weekly Gold Tally: weekly gold newsletter archive",
 <section class="band"><div class="wrap narrow"><ul class="rep-list">{rows}</ul>
 <div class="prose mt2"><h2>How to follow it</h2>
 <p>Each issue is published on this page first. Email delivery has not started yet, so there is nothing to sign up for. New guides also appear in our <a href="/guides/feed.xml">guides feed</a>, and the <a href="/gold-market-report/">daily market reports</a> cover each trading day.</p>
+<p>To follow the price between issues, set a free <a href="/alerts/">price alert</a> and get one email when 24K gold reaches a price per gram you choose, or add the gold you own to <a href="/my-gold/">My Gold Vault</a> to see what it is worth each day. For the events moving gold this week, read the <a href="/gold-market-signal/">Gold Market Signal</a>.</p>
 <p class="callout">{DISCLAIMER}</p></div></div></section>''',
      crumbs=[(None, NAME)], priority="0.6")
 if EDITIONS:
