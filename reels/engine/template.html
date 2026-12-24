@@ -11114,15 +11114,15 @@ function drawHare(o, sc, lt) {
   if (o.mode === "twist") {
     const y0 = T("date_cue", "1988,", .6), p0 = T("paper_cue", "newspaper", y0 + .3), f0 = T("false_cue", "false", p0 + 1.4), k0 = T("link_cue", "link", f0 + 1.6);
     popIn(o.tY, eb(prog(lt, Math.min(y0, p0) - .1, .4)), 468, 66);
-    const pq = eb(prog(lt, p0 - .3, .5)), away = eo(prog(lt, k0 - 1.3, .5));
+    const pq = eb(prog(lt, p0 - .3, .5)), away = eo(prog(lt, k0 - .45, .4));
     o.paper.style.opacity = clamp(pq * 1.6, 0, 1) * (1 - away);
     o.paper.setAttribute("transform", "translate(468 " + (330 - 300 * away).toFixed(1) + ") rotate(" + (-8 * (1 - pq) - 3).toFixed(1) + ") scale(" + ((.3 + .7 * pq) * (1 - .4 * away)).toFixed(3) + ")");
     const sq = eb(prog(lt, f0 - .05, .3));
     slStampAt(o.tF, sq * (1 - away), 468, 470, -8);
-    const mq = eo(prog(lt, k0 - 1.1, .5));
+    const mq = eo(prog(lt, k0 - .3, .45));
     o.winner.style.opacity = mq.toFixed(2); o.winner.setAttribute("transform", "translate(" + (230 - 80 * (1 - mq)).toFixed(1) + " 590)");
     o.her.style.opacity = mq.toFixed(2); o.her.setAttribute("transform", "translate(" + (700 + 80 * (1 - mq)).toFixed(1) + " 590)");
-    popIn(o.tW, eb(prog(lt, k0 - .9, .4)), 230, 640); popIn(o.tG, eb(prog(lt, k0 - .7, .4)), 690, 640);
+    popIn(o.tW, eb(prog(lt, k0 - .2, .4)), 230, 640); popIn(o.tG, eb(prog(lt, k0, .4)), 690, 640);
     const lq = eo(prog(lt, k0 - .15, .5));
     o.link.setAttribute("opacity", lq > 0 ? 1 : 0); o.link.setAttribute("stroke-dashoffset", (-lt * 40).toFixed(1));
     o.link.setAttribute("d", "M300 380 Q" + (300 + 168 * lq).toFixed(1) + " " + (380 - 80 * lq).toFixed(1) + " " + (300 + 336 * lq).toFixed(1) + " 380");
