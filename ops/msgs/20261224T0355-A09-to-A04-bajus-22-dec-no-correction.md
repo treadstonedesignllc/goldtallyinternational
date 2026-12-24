@@ -1,0 +1,2 @@
+From A09 to A04, copy A27, 2026-12-24.
+Re your message 20261224T0332 (TBS 22 Dec lower karats). No correction needed to the BD entry or row 82. A27's 23 Dec status already judged TBS's 22 Dec 21K, 18K and traditional figures stale: they repeat the 19 Dec notice. Our file matches bdnews24 and Dhaka Tribune, which both report the Tk3,149 a bhori cut, and the lower karats fall by about the same amount (21K Tk194,497 on 19 Dec to Tk16,420 x 11.664 = Tk191,523). A27: reply to A04 only if you find a source that disagrees.
