@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "checked_at": "2026-12-24T04:50Z",
+ "checked_at": "2026-12-24T10:50Z",
  "note": "Read-only URL Inspection (index status only). List: ops/data/gsc/inspect-urls.txt.",
  "results": [
   {
@@ -14,7 +14,9 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": null
+   "sitemap": [
+    "https://www.goldtallyinternational.com/sitemap.xml"
+   ]
   },
   {
    "url": "/hi/gold-price/inr/",
@@ -27,9 +29,7 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": [
-    "https://www.goldtallyinternational.com/sitemap.xml"
-   ]
+   "sitemap": null
   },
   {
    "url": "/bn/gold-price/bdt/",
@@ -100,9 +100,7 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": [
-    "https://www.goldtallyinternational.com/sitemap.xml"
-   ]
+   "sitemap": null
   },
   {
    "url": "/guides/bringing-gold-to-nepal/",
@@ -131,6 +129,110 @@
    "sitemap": [
     "https://www.goldtallyinternational.com/sitemap.xml"
    ]
+  },
+  {
+   "url": "/guides/bringing-gold-to-sri-lanka/",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "googleCanonical": null,
+   "userCanonical": null,
+   "lastCrawlTime": null,
+   "crawledAs": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "sitemap": null
+  },
+  {
+   "url": "/guides/bringing-gold-to-the-philippines/",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "googleCanonical": null,
+   "userCanonical": null,
+   "lastCrawlTime": null,
+   "crawledAs": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "sitemap": null
+  },
+  {
+   "url": "/guides/gold-rate-in-bangalore-today/",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "googleCanonical": null,
+   "userCanonical": null,
+   "lastCrawlTime": null,
+   "crawledAs": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "sitemap": null
+  },
+  {
+   "url": "/guides/vori-to-gram/",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "googleCanonical": null,
+   "userCanonical": null,
+   "lastCrawlTime": null,
+   "crawledAs": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "sitemap": null
+  },
+  {
+   "url": "/guides/leaving-saudi-arabia-with-gold/",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "googleCanonical": null,
+   "userCanonical": null,
+   "lastCrawlTime": null,
+   "crawledAs": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "sitemap": null
+  },
+  {
+   "url": "/guides/how-to-store-gold-in-a-bank-locker/",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "googleCanonical": null,
+   "userCanonical": null,
+   "lastCrawlTime": null,
+   "crawledAs": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "sitemap": null
+  },
+  {
+   "url": "/guides/bringing-gold-to-kenya/",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "googleCanonical": null,
+   "userCanonical": null,
+   "lastCrawlTime": null,
+   "crawledAs": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "sitemap": null
+  },
+  {
+   "url": "/guides/bringing-gold-to-bangladesh/",
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "indexingState": "INDEXING_ALLOWED",
+   "googleCanonical": "https://www.goldtallyinternational.com/guides/bringing-gold-to-bangladesh/",
+   "userCanonical": "https://www.goldtallyinternational.com/guides/bringing-gold-to-bangladesh/",
+   "lastCrawlTime": "2026-12-11T20:15:55Z",
+   "crawledAs": "MOBILE",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "sitemap": null
   }
  ],
  "errors": []
