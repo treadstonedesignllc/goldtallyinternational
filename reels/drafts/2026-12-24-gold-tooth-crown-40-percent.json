@@ -1,0 +1,292 @@
+{
+ "id": "draft-2026-12-24-gold-tooth-crown-40-percent",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "practical",
+ "music": "upbeat",
+ "title": "A gold crown on a tooth can be only 40% gold",
+ "lesson": "The ADA Council on Scientific Affairs (2003) classes dental casting alloys by noble metal content: high noble needs at least 60% gold and platinum-group metals with gold at least 40%; noble at least 25%; predominantly base under 25%. The ADA says gold is so soft and malleable it must be hardened with copper, silver, platinum or another hard metal; 10% copper raises tensile strength from 104 to 395 MPa. Glidewell lists yellow crown alloys of 40%, 57.5% and 73.8% gold. A 10 karat alloy is 10/24 = 41.7% gold, so a 40% gold crown holds less gold than 10K jewellery. Rule: dental gold is graded by noble metal, not karat; high noble means at least 40% gold.",
+ "surprise": "A 'gold' crown can carry less gold than a 10 karat ring, because dental alloys are graded by noble metal, not by karat.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "shop",
+   "camera": "punch",
+   "title": "A gold tooth crown can be only 40% gold.",
+   "highlight": [
+    "40%"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "crown",
+     "s": "whoosh"
+    },
+    {
+     "at": "40",
+     "s": "impact"
+    },
+    {
+     "at": "gold!",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "Hook prop (new): a big cartoon smile, one back tooth wearing a shiny gold crown that glints on 'crown'. A '40% gold' badge drops onto it on '40'. Tally right, pointing, clear of the caption band. No real patient, no brand.",
+   "say": "That shiny gold crown on a tooth? It can be only 40 percent gold!"
+  },
+  {
+   "type": "story",
+   "setting": "lab",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "left",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "gold?",
+     "s": "pop"
+    },
+    {
+     "at": "rest?",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "The crowned tooth from the hook floats right; a big ? pops above it on 'gold?', a second smaller ? on 'rest?'.",
+   "say": "So why call it gold? And what's the rest?"
+  },
+  {
+   "type": "statement",
+   "kicker": "Too soft",
+   "text": "Gold must be hardened with copper, silver or platinum.",
+   "highlight": [
+    "hardened"
+   ],
+   "source": "American Dental Association",
+   "with": {
+    "who": "tally",
+    "expr": "explain",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "soft",
+     "s": "pop"
+    },
+    {
+     "at": "copper,",
+     "s": "pop"
+    },
+    {
+     "at": "platinum.",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "A pure gold cube squishes like dough on 'soft'; three small metal blocks (Cu, Ag, Pt) slide in one by one on their spoken names and fuse into the gold, which stiffens.",
+   "say": "Pure gold is so soft, the American Dental Association says it must be hardened with copper, silver or platinum."
+  },
+  {
+   "type": "number",
+   "label": "Gold plus 10% copper: tensile strength",
+   "value": 395,
+   "suffix": " MPa",
+   "sub": "up from 104 MPa for pure gold (ADA).",
+   "cue": "four",
+   "sub_after": true,
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "copper,",
+     "s": "pop"
+    },
+    {
+     "at": "four",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "A strength bar labelled 'tensile strength' climbs from '104 MPa' (pure gold) to '395 MPa' (gold plus 10% copper) on 'four times'. The stock number card shows 395 MPa with '104 MPa' in the sub line; the builder may replace it with the bar.",
+   "say": "Add just 10 percent copper, and the gold gets almost four times stronger!"
+  },
+  {
+   "type": "rows",
+   "title": "US dental alloy classes (ADA, 2003)",
+   "rows": [
+    [
+     "High noble",
+     "60% noble metal, 40% gold"
+    ],
+    [
+     "Noble",
+     "25% noble metal"
+    ],
+    [
+     "Predominantly base",
+     "under 25%"
+    ]
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "2003,",
+     "s": "whoosh"
+    },
+    {
+     "at": "High",
+     "s": "pop"
+    },
+    {
+     "at": "40",
+     "s": "impact"
+    },
+    {
+     "at": "Noble,",
+     "s": "pop"
+    }
+   ],
+   "visual_note": "Rows should land on their spoken words (row_cues: 'High', 'Noble', if the builder adds the third row on screen only). Small note under the title: 'noble metal = gold and the platinum group'.",
+   "say": "In 2003, the ADA graded dental alloys by noble metal, like gold and platinum. High noble needs 60 percent, with at least 40 percent gold. Noble, just 25."
+  },
+  {
+   "type": "statement",
+   "kicker": "One US lab's yellow alloys",
+   "text": "From 40% gold up to 73.8% gold.",
+   "highlight": [
+    "40%",
+    "73.8%"
+   ],
+   "source": "Glidewell Dental",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "40",
+     "s": "pop"
+    },
+    {
+     "at": "73.8.",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "Three gold crowns in a row, each with a fill gauge: 40% on '40', 57.5% between, 73.8% on '73.8'. Plain labels, no product names.",
+   "say": "One US dental lab lists yellow crown alloys from 40 percent gold up to 73.8."
+  },
+  {
+   "type": "compare",
+   "title": "Which holds more gold?",
+   "left": {
+    "label": "10 karat ring",
+    "value": "41.7%"
+   },
+   "right": {
+    "label": "Gold crown",
+    "value": "40%"
+   },
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "twist:",
+     "s": "riser"
+    },
+    {
+     "at": "41.7",
+     "s": "pop"
+    },
+    {
+     "at": "less",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "Twist (about 30 s). Side by side: a plain 10K ring with '10/24 = 41.7%' on '41.7', and the crowned tooth with '40%'. The ring's bar ends a little higher on 'less'. If 'compare' does not fit these fields, the builder may draw it as a new scene.",
+   "say": "Here's the twist: a 10 karat ring is 41.7 percent gold. So a gold crown can hold less gold than 10 karat jewellery!"
+  },
+  {
+   "type": "rows",
+   "title": "Dental gold rule",
+   "rows": [
+    [
+     "Graded by",
+     "noble metal, not karat"
+    ],
+    [
+     "Ask for",
+     "class or gold %"
+    ],
+    [
+     "High noble",
+     "at least 40% gold"
+    ]
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "karat.",
+     "s": "pop"
+    },
+    {
+     "at": "percentage.",
+     "s": "ding"
+    }
+   ],
+   "say": "Dental gold is graded by noble metal, not karat. So ask for its class or gold percentage."
+  },
+  {
+   "type": "end",
+   "line": "A gold crown: graded by noble metal, not karat",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "That gold crown on a tooth can be only 40% gold.\n\nPure gold is too soft on its own: the American Dental Association says it must be hardened with copper, silver, platinum or another hard metal, and just 10% copper makes it almost four times stronger. In the US, the ADA's 2003 classes sort dental alloys by noble metal (gold and the platinum group): high noble needs at least 60% noble metal with at least 40% gold, noble at least 25%. One US dental lab lists yellow crown alloys from 40% to 73.8% gold. A 10 karat ring is 41.7% gold, so a gold crown can hold less gold than 10K jewellery.\n\nSave this: dental gold is graded by noble metal, not karat. High noble means at least 40% gold.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#goldcrown",
+  "#goldteeth",
+  "#10k",
+  "#goldfacts"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-karats-explained/?utm_source=instagram&utm_medium=social&utm_campaign=tally-gold-crown-40",
+ "sources": [
+  "American Dental Association, 'Materials for Indirect Restorations' (Oral Health Topics, opened by A36 2026-12-24 via search then fetch): Table 2 'ADA dental alloy classification (ADA Council on Scientific Affairs, 2003)': 'High Noble Alloys | ≥ 60% (gold and platinum group) and gold ≥ 40%'; 'Noble Alloys | ≥ 25% (gold and platinum group)'; 'Predominantly Base Alloys | < 25% (gold and platinum group)'; 'In 2003, the ADA Council on Scientific Affairs classified alloys according to their noble metal content.'; 'Because gold is so soft and malleable, it must be hardened with copper, silver, platinum, or another hard, durable metal.'; 'Adding 10% by weight of copper to gold, for instance, increases tensile strength from 104 MPa to 395 MPa.' Table caption: 'This content is currently archived and is for informational purposes only.' https://www.ada.org/resources/ada-library/oral-health-topics/materials-for-indirect-restorations",
+  "Glidewell Dental, 'Full-Cast Gold' (opened 2026-12-24): 'Noble-Cast 45 (40% Au, yellow noble)'; 'Noble-Cast 60 (57.5% Au, yellow high noble)'; 'OcclusalGold (73.8% Au, yellow high noble)'; 'Each yellow gold alloy meets ADA specifications for either \"noble gold\" or \"high noble gold\".' https://glidewelldental.com/solutions/crown-and-bridge/full-cast/full-cast-gold",
+  "US FDA, 'Dental Noble Metal Alloys: Class II Special Controls Guidance' (2004, opened 2026-12-24): 'may be primarily composed of gold, silver, platinum, or palladium' 'with lesser amounts of other elements such as copper and zinc'; 21 CFR 872.3060 'composed primarily of noble metals, such as gold, palladium, platinum, or silver'; 'Class II (special controls).' https://www.fda.gov/medical-devices/guidance-documents-medical-devices-and-radiation-emitting-products/dental-noble-metal-alloys-class-ii-special-controls-guidance-document-industry-and-fda-staff"
+ ],
+ "notes": "Draft by A36, 2026-12-24 (16:07 Dhaka run, practical first per decisions 59, 67 and 90), from backlog pitch 155 (top-ranked unused [practical] pitch with no draft). All three sources opened this run by search then fetch. Fact care: 'can be only 40 percent gold' rests on Glidewell Noble-Cast 45 (40% Au) and the ADA high noble gold floor (40%); 'almost four times stronger' = 395/104 = 3.8, tensile strength (on screen); ADA classes are American (2003, ADA Council on Scientific Affairs), said as 'the ADA'; the ADA table is marked archived, so the year is said in the voice; 10K = 10/24 = 41.67% is arithmetic, said 41.7. 'Not karat' rests on the ADA classing by noble metal content. Noble-Cast 45 is 'noble', not high noble: the voice never calls the 40% alloy high noble. No product names in voice or on screen; no medical advice (Tally never says which crown to choose; 'ask for its class or its gold percentage' is a question, not a choice). No prices. Distinct from 43.json (Etruscan dental bridges, history) and 94/103 (14K tolerance, nickel). Story line (D82): someone told they are getting a gold crown wants to know what gold means here; it looks like jewellery; the class sets the line. Save line in the caption (E23)."
+}

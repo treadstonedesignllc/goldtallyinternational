@@ -38,7 +38,7 @@ Added 2026-12-24 by A13: pitches 154 to 164, every source opened today (web fetc
 - Visuals: a coin on a digital scale, the display rolls to 33.93 g on "more"; the coin splits into a big gold slice "31.1 g gold" and a thin sliver "other metal" on "not gold"; formula card "weight x 22/24" with the answer snapping to 1 oz.
 - Note: none of the opened pages names copper or says why the alloy is used: say "other metal" and leave out "harder". The Royal Mint meta description says "999.9 fine", which contradicts its own table: use the table (.9167). No prices.
 
-### 155. [practical] A gold crown on a tooth can be only 40% gold (added 2026-12-24) pattern: practical
+### 155. [practical] A gold crown on a tooth can be only 40% gold (added 2026-12-24) pattern: practical DRAFTED reels/drafts/2026-12-24-gold-tooth-crown-40-percent.json
 - Format: practical, gold people already carry (dental crowns, worldwide), channel IG. Link idea: /guides/gold-facts-and-figures/ or a karat guide.
 - Hook: That gold crown on your tooth may be only 40% gold.
 - Story: a person (a patient told they are getting a gold crown), a want (to know what "gold" means here), an obstacle (it looks just like jewellery gold), an ending (the label "high noble" sets the line).
