@@ -23,6 +23,21 @@ _nz_rows = [
 _nz_ex_gold = OZT * g(24)
 _nz_ex_bar = round(_nz_ex_gold * 1.04, -1)
 _nz_ex_coin22 = round(_nz_ex_gold * 1.05, -1)
+_nz_fx = 1.8609  # NZ$ per US$, ExchangeRate-API reference rate of 24 Dec 2026 (src/static/data/fx-ref.json)
+_nz_gst_rate = 0.15
+
+
+def _nzd(v):
+    return f"NZ${v:,.0f}"
+
+
+_nz_ex_rows = [
+    ["Fine gold in the item (1 troy ounce)", _nzd(_nz_ex_gold * _nz_fx), _nzd(_nz_ex_gold * _nz_fx)],
+    ["Dealer's price before GST", _nzd(_nz_ex_bar * _nz_fx), _nzd(_nz_ex_coin22 * _nz_fx)],
+    ["GST", "None (fine metal, exempt)", _nzd(_nz_ex_coin22 * _nz_fx * _nz_gst_rate)],
+    ["Price you pay", _nzd(_nz_ex_bar * _nz_fx), _nzd(_nz_ex_coin22 * _nz_fx * (1 + _nz_gst_rate))],
+    ["Premium over the gold value", f"{(_nz_ex_bar / _nz_ex_gold - 1) * 100:.1f}%", f"{(_nz_ex_coin22 * (1 + _nz_gst_rate) / _nz_ex_gold - 1) * 100:.1f}%"],
+]
 
 guide("how-to-buy-gold-in-new-zealand", "How to Buy Gold in New Zealand: GST, Cash Limit and Tax", "How to buy gold in New Zealand",
       "How to buy gold in New Zealand: why 99.5% bullion is GST free and jewellery is not, the NZ$10,000 cash limit, and when Inland Revenue taxes a gain.",
@@ -48,7 +63,9 @@ guide("how-to-buy-gold-in-new-zealand", "How to Buy Gold in New Zealand: GST, Ca
 <p>Our guides to <a href="/guides/how-to-buy-gold-bars/">buying gold bars</a> and <a href="/guides/how-to-buy-gold-coins/">buying gold coins</a> explain sizes, brands and premiums in more detail.</p>
 
 <h2>How to compare a dealer's price</h2>
-<p>Turn each quote into a premium over the gold the item contains. These are <strong>example</strong> figures in US dollars, not today's prices: a bar holding 1 troy ounce of fine gold is worth {money(_nz_ex_gold)} at the example price. Offered at {money(_nz_ex_bar)}, its premium is {money(_nz_ex_bar - _nz_ex_gold)}, or {(_nz_ex_bar / _nz_ex_gold - 1) * 100:.1f}%. A 22 carat coin with the same fine gold offered at {money(_nz_ex_coin22)} has standard GST added on top of that price, because the exemption does not cover 22 carat gold, so compare the two on their GST inclusive prices. Ask for the selling and the buy back price on the same day.</p>
+<p>Turn each quote into a premium over the gold the item contains, in NZ dollars and with GST included. The figures below are <strong>examples</strong>, not today's prices: an example gold price of {money(SPOT)} an ounce, converted at NZ${_nz_fx} to the US dollar (ExchangeRate-API reference rate, 24 December 2026). A bar holding 1 troy ounce of fine gold contains {_nzd(_nz_ex_gold * _nz_fx)} of gold. A 22 carat coin with the same fine gold is below 99.5% fineness, so a GST registered seller adds GST at 15%, the standard rate Inland Revenue states, on top of its price.</p>
+{tbl(["Example", "1 oz bar, 99.99%", "22 carat coin, 1 oz fine gold"], _nz_ex_rows, "Example: comparing a bar and a 22 carat coin in NZ dollars with GST")}
+<p>Before GST the coin looks only slightly dearer than the bar. Once 15% GST is added, the coin costs {_nzd(_nz_ex_coin22 * _nz_fx * (1 + _nz_gst_rate) - _nz_ex_bar * _nz_fx)} more for the same amount of gold. Compare the two on their GST inclusive prices, and ask for the selling and the buy back price on the same day.</p>
 {EX}
 <p>Value any weight and carat at today's price with the <a href="/tools/gold-value-calculator/">gold value calculator</a>, and see <a href="/guides/gold-premium-over-spot/">gold premium over spot</a> for what drives the margin.</p>
 
@@ -82,8 +99,9 @@ guide("how-to-buy-gold-in-new-zealand", "How to Buy Gold in New Zealand: GST, Ca
             ("Do I pay tax when I sell gold in New Zealand?", "Possibly. Inland Revenue's statement QB 17/08 says a gain on gold is income under section CB 4 if you acquired it for the dominant purpose of selling it, and that bullion's nature strongly points to that purpose. Check your case with a chartered accountant.")],
       tools=[("/gold-price/nzd/", "Gold price in New Zealand dollars"), ("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/gold-unit-converter/", "Gold Unit Converter")],
       keyfigs=[("GST free fineness", "99.5% or more"), ("Cash limit", "Under NZ$10,000"), ("Tax test", "Dominant purpose of sale")],
-      howto=_nz_steps, date="2026-12-23", cat="howto",
+      howto=_nz_steps, date="2026-12-23", updated="2026-12-25", cat="howto",
       sources=[("Inland Revenue: Exempt supplies (fine metal)", _nz_gst),
+               ("Inland Revenue: What GST is (rate 15%)", "https://www.ird.govt.nz/gst/what-gst-is"),
                ("Inland Revenue: QB 17/08, Are proceeds from the sale of gold bullion income? (20 September 2017)", _nz_qb),
                ("Department of Internal Affairs: Prohibited cash transactions for specified high value goods", _nz_cash),
                ("Ministry of Justice: Prohibited cash transactions for specified high value goods", _nz_moj)])

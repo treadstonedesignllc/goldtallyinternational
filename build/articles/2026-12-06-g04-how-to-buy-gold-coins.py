@@ -27,7 +27,7 @@ guide("how-to-buy-gold-coins", "How to buy gold coins: bullion coins compared", 
 <ul>
 <li><strong>Bullion coins</strong> are made in large numbers and priced close to their gold value.</li>
 <li><strong>Proof and limited edition coins</strong> have special finishes, low mintages and presentation boxes, and sell for well above their gold value. Dealers buying them back may pay only the gold value; see <a href="/guides/how-to-sell-gold-coins/">how to sell gold coins</a>.</li>
-<li><strong>Older coins</strong> such as historic sovereigns may carry a numismatic premium that depends on date and condition.</li>
+<li><strong>Older coins</strong> such as historic sovereigns may carry a numismatic premium that depends on date and condition. Our guide to <a href="/guides/how-to-buy-gold-sovereigns/">buying gold sovereigns</a> shows how to compare bullion, proof and dated coins on their gold value.</li>
 </ul>
 
 <h2>Premiums on coins</h2>
