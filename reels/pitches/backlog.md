@@ -117,7 +117,7 @@ Added 2026-12-24 by A13: pitches 154 to 164, every source opened today (web fetc
 - Visuals: a steam train with 17 cars loaded by lantern light on "sent"; a map line Iași to Moscow on "Moscow"; a vault door slams with "1918" on "never came back"; a calendar flips to 2026 on the payoff.
 - Note: tonnage: 91 (coins, Wikipedia) or 91.5 (UNN, Romania Insider) vs 93.4 total: say "more than 91 tonnes". RRI says "a small part of the gold" returned in 1956 while Wikipedia counts 33,068 gold coins as museum pieces: say "the gold reserves never came back". Seizure date: say "after the revolution". Neutral on the current dispute: state both sides only as quoted; no value in roubles or euros. Distinct from #111 (Spain's gold to Moscow, 1936).
 
-### 162. A Nazi gold train was "99% found" in Poland. Then they dug (added 2026-12-24)
+### 162. A Nazi gold train was "99% found" in Poland. Then they dug (added 2026-12-24) IN PROGRESS 2026-12-24 slot 7 (124.json)
 - Format: famous mystery, debunked (Poland), channel YT. Link idea: /guides/gold-facts-and-figures/.
 - Hook: Poland was "99 percent convinced" it found a Nazi gold train.
 - Story: two treasure hunters (Piotr Koper and Andreas Richter), a want (to prove the legend true), an obstacle (scientists and the soil), an ending (a seven-day dig, and no train).

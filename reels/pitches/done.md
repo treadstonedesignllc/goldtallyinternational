@@ -118,3 +118,4 @@
 - This 18K gold pendant was 10K inside (121.json, delivered 2026-12-24 slot 4)
 - Why jewellers rub your gold on a black stone (122.json, delivered 2026-12-24 slot 5)
 - A one-ounce Krugerrand weighs more than one ounce (123.json, delivered 2026-12-24 slot 6)
+- IN PROGRESS 2026-12-24 slot 7: Poland was "99 percent convinced" it found a Nazi gold train
