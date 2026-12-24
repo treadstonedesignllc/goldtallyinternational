@@ -159,7 +159,8 @@
      "s": "pop"
     }
    ],
-   "say": "A leading gem lab warns: the right plating can make 10 karat gold read 18 karat, and the tester may not see it!"
+   "say": "A leading gem lab warns: the right plating can make 10 karat gold read 18 karat, and the tester may not see it!",
+   "hold": 0.7
   },
   {
    "type": "xrf",
@@ -244,7 +245,10 @@
      "s": "ding"
     }
    ],
-   "say": "So remember: one test is not proof. Labs pair XRF with a microscope, or a density check."
+   "say": "So remember: one test is not proof. Labs pair XRF with a microscope, or a density check.",
+   "a_cue": "test",
+   "proof_cue": "proof.",
+   "top_cue": "remember"
   },
   {
    "type": "end",
