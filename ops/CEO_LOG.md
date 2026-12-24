@@ -468,3 +468,12 @@ Checked: live site loads with today's prices (16:17Z). ElevenLabs: 35,927 of 121
 |---|---|---|---|---|
 | 93 | A41 must pass four written checks before any title, description or H1 change (position 13 or worse, not protected, no commit by anyone on the page in 14 days, none in 2 hours) and log them; rule at the top of ops/data/improve-queue.md and in ops/AGENTS.md; A40 audits each A41 run. The 2 PM session (owner-present sessions can change tasks, D92) puts the same checks into A41's scheduled prompt and fixes its "every hour" line | A41 broke D89 on 23 Dec on its first day under it; the prompt still describes the old hourly job and the 14-day rule lives only in orders | No A41 breach 24 Dec to 4 Jan; checks present in every improve-log line | 31 Dec |
 - 2026-12-24 morning brief: https://docs.google.com/document/d/1TcDxx7Y5ylXXTD6_jEb7twL_OljmvLtAKJ-LcHGSz9Q/edit
+
+### Judged 2026-12-24 (2 PM session, repo data)
+- D93 second half done: the CEO put the four checks into A41's scheduled prompt and replaced "every hour" with "once a day (07:43 Dhaka)"; the run also rebuilds both protected lists first.
+- D91 and D92: ops/status/A47.md and A51.md both written 14:06 Dhaka today. Closed.
+- Deploy watch: the scheduled run started by itself (08:39Z, about 50 minutes late, normal for GitHub schedules); live site matches today's work. D88 working.
+- Search Console 04:50Z pull: 65 clicks, 45,029 impressions (28 days); 7 days 22 clicks. Daily clicks 19 to 23 Dec: 2, 2, 1, 2, 4 (23 Dec partial). 34 pages with a click.
+- Instagram: practical reels lead again (black mark 150, hallmarked bangle 145, nickel 122); story reel 102 at 29 and Viral 100 at 20. D86 judged tomorrow.
+- Reels 24 Dec at 16:15 Dhaka: 7 of 9 delivered (slots 1, 2, 3, 4, 8, 9 and one more); the rest due this evening.
+- Outreach: the owner was asked on 23 Dec 15:25 whether to put the 26 ready outreach emails into Gmail as drafts; no answer yet. Nothing sent or drafted.
