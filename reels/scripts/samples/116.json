@@ -276,7 +276,8 @@
      "s": "pop"
     }
    ],
-   "say": "Here's the twist. The thief is an alarm systems expert. He gets four years. The alarms worked. Nobody listened."
+   "say": "Here's the twist. The thief is an alarm systems expert. He gets four years. The alarms worked. Nobody listened.",
+   "hold": 1.2
   },
   {
    "type": "end",
