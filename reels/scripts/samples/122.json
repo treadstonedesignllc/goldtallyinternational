@@ -1,1 +1,309 @@
-{}
+{
+ "id": "sample-122",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "music": "curious",
+ "title": "Why jewellers rub your gold on a black stone",
+ "lesson": "The touchstone method (GIA Bench Tip; MFA CAMEO): a touchstone is a hard, black, fine-grained stone such as flint or Lydian stone. The piece is rubbed gently on it to leave a thin streak, and test needles with karat gold tips draw streaks next to it. Measured strengths of nitric acid test 14K and lower; aqua regia (one part nitric to three parts hydrochloric acid) tests higher karats. If the 10K streak dissolves and the unknown stays, the unknown is finer than 10K. If the tester suspects the item may not be gold, GIA says to cut a small notch in an unobtrusive place to expose fresh metal; a highly effervescent green reaction there means base metal and no further testing is needed.",
+ "surprise": "If a jeweller suspects a piece is not gold at all, they cut a tiny hidden notch first; a fizzing green reaction there means base metal.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "museum",
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.2,
+   "wall": false,
+   "prop": {
+    "type": "touchprop",
+    "pos": "left",
+    "size": 580,
+    "swipe_cue": "rubbing",
+    "stone_cue": "stone!"
+   },
+   "title": "Jewellers test gold on a black stone.",
+   "highlight": [
+    "black",
+    "stone."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "rubbing",
+     "s": "whoosh"
+    },
+    {
+     "at": "stone!",
+     "s": "impact"
+    }
+   ],
+   "say": "Jewellers can test your gold by rubbing it on a black stone!"
+  },
+  {
+   "type": "touchstone",
+   "mode": "ask",
+   "title": "A ring with no stamp",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "think",
+    "emote": "question"
+   },
+   "sfx": [
+    {
+     "at": "streak",
+     "s": "pop"
+    },
+    {
+     "at": "karat",
+     "s": "pop"
+    },
+    {
+     "at": "stamp?",
+     "s": "ding"
+    }
+   ],
+   "karat_cue": "karat",
+   "stamp_cue": "stamp?",
+   "say": "So how can one streak reveal the karat of a ring with no stamp?"
+  },
+  {
+   "type": "touchstone",
+   "mode": "rub",
+   "title": "The touchstone",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "rubs",
+     "s": "whoosh"
+    },
+    {
+     "at": "touchstone",
+     "s": "impact"
+    },
+    {
+     "at": "streak.",
+     "s": "ding"
+    }
+   ],
+   "rub_cue": "rubs",
+   "touch_cue": "touchstone",
+   "streak_cue": "streak.",
+   "say": "The jeweller rubs the ring on a hard, black touchstone and leaves a thin gold streak."
+  },
+  {
+   "type": "touchstone",
+   "mode": "needles",
+   "title": "Test needles",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "needles",
+     "s": "pop"
+    },
+    {
+     "at": "10",
+     "s": "pop"
+    },
+    {
+     "at": "14",
+     "s": "ding"
+    }
+   ],
+   "needles_cue": "needles",
+   "c10_cue": "10",
+   "c14_cue": "14",
+   "say": "Next, test needles tipped with 10 karat or 14 karat gold draw their own streaks right beside it."
+  },
+  {
+   "type": "touchstone",
+   "mode": "acid",
+   "camera": "punch",
+   "title": "The acid",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point",
+    "emote": "idea"
+   },
+   "sfx": [
+    {
+     "at": "acid.",
+     "s": "pop"
+    },
+    {
+     "at": "dissolves,",
+     "s": "whoosh"
+    },
+    {
+     "at": "still",
+     "s": "impact"
+    },
+    {
+     "at": "purer",
+     "s": "ding"
+    }
+   ],
+   "acid_cue": "acid.",
+   "dissolve_cue": "dissolves,",
+   "still_cue": "still",
+   "purer_cue": "purer",
+   "hold": 0.3,
+   "say": "Now, one drop of acid. The 10 karat streak dissolves, but the ring's streak is still there. So the ring is purer than 10 karat!"
+  },
+  {
+   "type": "touchstone",
+   "mode": "notch",
+   "title": "Here's the twist",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "sfx": [
+    {
+     "at": "But",
+     "s": "riser"
+    },
+    {
+     "at": "notch",
+     "s": "impact"
+    },
+    {
+     "at": "hidden",
+     "s": "whoosh"
+    },
+    {
+     "at": "fresh",
+     "s": "ding"
+    }
+   ],
+   "suspect_cue": "suspects",
+   "notch_cue": "notch",
+   "hidden_cue": "hidden",
+   "fresh_cue": "fresh",
+   "say": "But here's the twist: if the jeweller suspects it isn't gold at all, they first cut a tiny notch in a hidden spot, to test fresh metal."
+  },
+  {
+   "type": "touchstone",
+   "mode": "green",
+   "title": "The notch test",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "drop",
+     "s": "pop"
+    },
+    {
+     "at": "green,",
+     "s": "impact"
+    },
+    {
+     "at": "over.",
+     "s": "ding"
+    }
+   ],
+   "drop_cue": "drop",
+   "green_cue": "green,",
+   "over_cue": "over.",
+   "hold": 0.3,
+   "say": "A drop of acid goes in. If it fizzes green, it's base metal, and the test is over."
+  },
+  {
+   "type": "touchstone",
+   "mode": "recap",
+   "title": "So remember",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "notch,",
+     "s": "pop"
+    },
+    {
+     "at": "streak,",
+     "s": "pop"
+    },
+    {
+     "at": "acid.",
+     "s": "pop"
+    },
+    {
+     "at": "dangerous,",
+     "s": "impact"
+    },
+    {
+     "at": "jeweller.",
+     "s": "ding"
+    }
+   ],
+   "a_cue": "notch,",
+   "b_cue": "streak,",
+   "c_cue": "acid.",
+   "danger_cue": "dangerous,",
+   "hold": 0.4,
+   "cards_text": [
+    [
+     "Notch",
+     "if it may not be gold"
+    ],
+    [
+     "Streak",
+     "beside test needles"
+    ],
+    [
+     "Acid",
+     "reveals the karat"
+    ]
+   ],
+   "say": "Remember: notch, streak, then acid. And acid is dangerous, so leave it to a jeweller."
+  },
+  {
+   "type": "end",
+   "line": "The black stone that tells the karat",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Jewellers can test your gold by rubbing it on a black stone.\n\nIt's called a touchstone: a hard, black, fine-grained stone such as flint or Lydian stone. The piece leaves a thin streak, and test needles tipped with gold of known karats draw streaks beside it. Measured strengths of nitric acid test 14K and lower, and aqua regia tests higher karats. If the 10K streak dissolves and the piece's streak stays, the piece is finer than 10K. And if a jeweller suspects it isn't gold at all, they cut a tiny notch in a hidden spot first: a fizzing green reaction there means base metal. Acids are dangerous: this is a job for a jeweller, not a kitchen table.\n\nSave this for the next time a jeweller tests your gold.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#goldjewelry",
+  "#jewelrytips",
+  "#goldtesting",
+  "#didyouknow"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-spot-fake-gold-coins/?utm_source=instagram&utm_medium=social&utm_campaign=tally-touchstone",
+ "sources": [
+  "GIA's Jewelry Manufacturing Arts Instructors, 'Bench Tip #9: Use the Touchstone Method for Testing Purity in Karat Gold' (opened by A36 2026-12-23 and re-opened by the slot 5 builder 2026-12-24 via search then fetch): 'an age-old technique'; rub the piece 'gently back and forth on the testing stone to leave a thin, but clearly visible, metal sample'; test needles have 'a karat gold sample on its tip and the karat value stamped on the side'; 'Measured strengths of nitric acid are used to test for 14k and lower.'; 'Aqua regia, a mixture of one part nitric acid and three parts hydrochloric acid, is used to test higher karat purity'; 'The 10k sample has dissolved, but the unknown metal is still visible. This confirms the unknown metal is finer than 10k.'; 'away from solder joints'; 'make a small notch in an unobtrusive place on the jewelry to expose fresh metal'; 'Touchstone testing incorporates the use of acids, so pay close attention to safety.' https://www.gia.edu/articles/bench-tip-use-the-touchstone-method-for-testing-purity-karat-gold",
+  "MFA Boston CAMEO, 'Touchstone' (opened by A39 2026-12-23 and re-opened by the slot 5 builder 2026-12-24 via search then fetch): 'A hard, black, fine-grain stone that is composed of flint, Lydian stone, or basanite.'; 'the color of the streak is compared to reference streaks of known composition'. https://cameo.mfa.org/wiki/Touchstone"
+ ],
+ "notes": "Built by slot 5 on 2026-12-24 from READY draft 2026-12-23-touchstone-black-stone.json (A36, checked by A39, 8.4). Builder searched, then fetched the GIA Bench Tip and MFA CAMEO; every voice line confirmed (GIA: rub 'gently back and forth' to leave a thin sample, needles with karat gold tips, 10k dissolved and unknown still visible so finer than 10k, 'If you suspect the item may not be gold' notch with an engraving tool 'to expose fresh metal', 'A highly effervescent green reaction indicates base metal, and no further testing is required'; CAMEO: 'A hard, black, fine-grain stone'). Hook 'scratching' became 'rubbing' (GIA's word); title follows. Statement and rows cards replaced by new scene type touchstone (ask, rub, needles, acid, notch, green, recap) and hook prop touchprop (black stone from frame 1, ring leaves a streak on 'rubbing', KARAT? tag on 'stone'); plain dark bench, no display rings. Lang, Ganoksin and Science Museum sources dropped from the list (not opened by this builder)."
+}
