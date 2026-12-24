@@ -11065,7 +11065,7 @@ function drawHare(o, sc, lt) {
     const dq = eo(prog(lt, x0 - .8, .5)), sw = dq > 0 ? 50 * Math.sin(lt * 4) : 0;
     o.det.style.opacity = dq.toFixed(2); o.det.setAttribute("transform", "translate(" + (468 + 380 * (1 - dq) + sw).toFixed(1) + " 380)");
     const xq = eb(prog(lt, x0 - .05, .3));
-    o.x.setAttribute("opacity", clamp(xq * 1.6, 0, 1).toFixed(2)); o.x.setAttribute("transform", "translate(" + (468 + sw).toFixed(1) + " 220) scale(" + (.4 + .6 * xq).toFixed(3) + ")");
+    o.x.setAttribute("opacity", clamp(xq * 1.6, 0, 1).toFixed(2)); o.x.setAttribute("transform", "translate(" + (448 + sw).toFixed(1) + " 290) scale(" + (.4 + .6 * xq).toFixed(3) + ")");
     tySpark(o, lt, x0);
     return;
   }
@@ -11106,7 +11106,7 @@ function drawHare(o, sc, lt) {
     const uq = eo(prog(lt, g0, .7));
     o.hole.setAttribute("opacity", clamp(prog(lt, g0 - .6, .3), 0, 1).toFixed(2));
     o.spade.setAttribute("transform", "translate(" + (720 + 60 * uq).toFixed(1) + " " + (430 - dy).toFixed(1) + ") rotate(" + (-24 + (dg >= 0 ? 14 * Math.sin(dg * Math.PI) : 30 * uq)).toFixed(1) + ")");
-    o.cask.setAttribute("transform", "translate(560 " + (620 - 190 * uq + (uq >= 1 ? bob(3) : 0)).toFixed(1) + ")");
+    o.cask.setAttribute("transform", "translate(560 " + (680 - 250 * uq + (uq >= 1 ? bob(3) : 0)).toFixed(1) + ")");
     popIn(o.tP, eb(prog(lt, p0 - .2, .4)), 300, 70);
     tySpark(o, lt, g0 + .4);
     return;
