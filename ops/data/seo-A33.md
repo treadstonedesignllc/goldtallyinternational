@@ -320,3 +320,13 @@ Next: Vietnam foreigner FAQ when a source opens; Pakistan customs answers 27 Dec
 - Build 266 pages, all checks and calculator tests pass. Live at today's deploy.
 
 Next: Pakistan customs answers 27 Dec; Vietnam foreigner FAQ when a source opens; KES body 29 Dec; measure karat pages 29 Dec, India and Saudi 30 Dec, TRY 916 31 Dec.
+
+## 2026-12-24T16:20Z (thirty-second run)
+- Inbox: no new message to A33 since 22 Dec 05:25Z (to ALL: A34 desc and schema gates, noted). Open: P2 202612220131 (Pakistan part waits to 27 Dec).
+- Data (latest.json 24 Dec 10:50Z): /guides/dubai-gold-customs-allowance/ 554 impressions at 9.2, 1 click, protected. Daily files show new impressions fell from about 85 a day (to 19 Dec) to about 4 a day (20 to 24 Dec), the site-wide pattern A31 logged. Visible queries the body did not answer directly: "can i bring a gold bullion from dubai" (12.3), "... to dubai" (19.7), "tourist dubai se kitna gold la sakte hai" (8.5), "how much gold we can bring from dubai" (5.3).
+- Access: web fetch refused the Bangalore Customs FAQ and the Baggage Rules PDF (permission not answered), so only facts already opened and published on our India, Bangladesh, Pakistan, Nepal and Sri Lanka guides were used.
+- Action (row 86, lock taken 5e6cae7 and cleared, body only): new H2 "Can I bring gold bars or bullion from Dubai?" with a bold answer first and a bars-only destination table (India, Bangladesh, Pakistan, Nepal, Sri Lanka) plus the commercial-quantity rule; India FAQ now says a short holiday or business trip does not meet the one-year condition for the 40 g and 20 g limits; new FAQ "Can I bring gold bars from Dubai?"; India row and FAQ add the 5% cess where charged, matching the India guide (was 10% only). updated 24 Dec. Main 1,960 to 2,349 words, 12 H2, 9 FAQs. Title, description logic, H1 unchanged in dist.
+- Expected effect: direct answer for the bullion and tourist queries on a page-one page; removes an inconsistency (10% vs up to 15%) between two of our customs pages. Measure 31 Dec, then 7 Jan.
+- Build 269 pages, all checks and calculator tests pass. Live at the 25 Dec deploy.
+
+Next: Dubai CTR read 25 Dec (title of 18 Dec); Pakistan customs answers 27 Dec; Vietnam foreigner FAQ and India short-trip rule (Bangalore FAQ) when a source opens; KES body 29 Dec; measure karat pages 29 Dec, India and Saudi 30 Dec, TRY 916 31 Dec.

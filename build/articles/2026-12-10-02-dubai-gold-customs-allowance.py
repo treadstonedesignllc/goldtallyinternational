@@ -71,13 +71,24 @@ guide("dubai-gold-customs-allowance", "UAE airport gold limit: how much gold can
 <h2>Personal use, not trade</h2>
 <p>The Dubai Customs passenger guide says baggage and gifts must be of a personal nature and not in commercial quantities, and that the passenger must not be someone who frequently visits the same customs centre or trades in the items carried. Goods in commercial quantities are treated as imports and go through full customs procedures. The guide does not give a number of grams that separates personal from commercial quantities.</p>
 
+<h2>Can I bring gold bars or bullion from Dubai?</h2>
+<p><strong>Yes, the UAE lets you leave with gold bars and coins: it sets no weight limit, and bars count towards the same AED 60,000 declaration as jewellery and cash. Whether you can bring them into your home country, and at what duty, depends on that country's rules, and several treat bars far more strictly than jewellery.</strong> Carry the tax invoice, which shows the weight, purity and price of each bar.</p>
+{tbl(["Destination", "Gold bars and coins from Dubai"], [
+    ["India", "No duty free allowance for bars or coins. An eligible passenger (abroad at least six months) can bring up to 1 kg at 10% basic customs duty, plus a 5% cess where charged, paid in foreign currency."],
+    ["Bangladesh", "One bar of up to 117 g once a year, with duty of Tk 5,000 per 11.664 g."],
+    ["Pakistan", "Bars are not named in the Baggage Rules, so they fall outside the duty free allowance; declare them on arrival."],
+    ["Nepal", "Raw gold up to 100 g with duty; gold above the limits is confiscated."],
+    ["Sri Lanka", "Ingots and gold biscuits are not allowed as passenger baggage."],
+], "Rules for gold bars and coins carried from the UAE, by destination")}
+<p>A few bars for yourself are baggage; the Dubai Customs passenger guide treats goods in commercial quantities, or carried by someone who trades in them, as imports that go through full customs procedures. The same rules in the table above apply to bars bought anywhere, not only in Dubai.</p>
+
 <h2>Bringing gold into the UAE</h2>
 <p>The same AED 60,000 declaration applies when you arrive. The UAE portal lists personal jewellery among the items that may enter without duty, and allows gifts, perfumes and personal luggage up to a combined value of AED 3,000, in limited, non commercial quantities.</p>
 
 <h2>What your home country allows</h2>
 <p>Your destination decides how much gold you can bring in duty free and what you pay above that. The main rules for the largest routes from the UAE, as published by each country's customs authority:</p>
 {tbl(["Destination", "Duty free jewellery", "Bars and coins", "Detailed guide"], [
-    ["India", "40 g for women, 20 g for others, after more than one year abroad", "Up to 1 kg for eligible passengers after six months abroad, 10% basic customs duty", '<a href="/guides/bringing-gold-to-india-from-abroad/">Gold allowance India</a>'],
+    ["India", "40 g for women, 20 g for others, after more than one year abroad", "Up to 1 kg for eligible passengers after six months abroad, 10% basic customs duty plus a 5% cess where charged (up to 15%)", '<a href="/guides/bringing-gold-to-india-from-abroad/">Gold allowance India</a>'],
     ["Bangladesh", "100 g of gold ornaments, once a year, no more than 12 pieces of one type", "One bar of up to 117 g a year, duty Tk 5,000 per 11.664 g", '<a href="/guides/bringing-gold-to-bangladesh/">Gold allowance Bangladesh</a>'],
     ["Pakistan", "Personal jewellery in reasonable quantity, on the first visit in a year", "Not named in the Baggage Rules; goods outside the allowances pay duty", '<a href="/guides/bringing-gold-to-pakistan/">Gold allowance Pakistan</a>'],
     ["Nepal", "25 g for men, 50 g for women; 100 g more with duty", "Raw gold up to 100 g with duty; gold above the limits is confiscated", '<a href="/guides/bringing-gold-to-nepal/">Gold allowance Nepal</a>'],
@@ -92,12 +103,13 @@ guide("dubai-gold-customs-allowance", "UAE airport gold limit: how much gold can
             ("How do I declare gold in the UAE?", "Through the official customs declaration website or the Afseh app, before or during your journey, according to the UAE government portal and ICP."),
             ("Does my child have a separate AED 60,000 limit?", "No. For passengers under 18, the amount they carry is added to the limit of their parent, guardian or accompanying adult."),
             ("How many grams of gold can I carry from Dubai without declaring?", _aed60k_dated(faq=True)),
-            ("How much gold can I take from Dubai to India?", "India allows 40 g of jewellery duty free for women and 20 g for other passengers who have lived abroad for more than one year. Eligible passengers can bring up to 1 kg of gold on payment of 10% basic customs duty."),
+            ("How much gold can I take from Dubai to India?", "India allows 40 g of jewellery duty free for women and 20 g for other passengers who have lived abroad for more than one year. A short holiday or business trip to Dubai does not meet that condition, so the 40 g and 20 g limits do not apply to it; declare gold above your free allowance at the Red Channel. Eligible passengers who have been abroad at least six months can bring up to 1 kg of gold on payment of 10% basic customs duty, plus a 5% cess where charged."),
+            ("Can I bring gold bars from Dubai?", "Yes. The UAE sets no weight limit and only asks you to declare gold, cash and valuables worth more than AED 60,000 in total. Your destination decides the rest: India gives bars no duty free allowance but lets an eligible passenger bring up to 1 kg with duty, Bangladesh allows one bar of up to 117 g a year with duty, and Sri Lanka does not allow ingots as passenger baggage."),
             ("How much gold can I take from Dubai to Pakistan?", "Pakistan's Baggage Rules, 2006 allow personal jewellery in reasonable quantity duty free on the first visit of the year and set no gram or tola limit; the customs officer decides what is reasonable. Gold bars are not named in the rules, so they fall outside the duty free allowance. Declare gold on the customs declaration when you arrive."),
             ("How much gold can I take from Dubai to Bangladesh?", "Bangladesh allows 100 g of gold jewellery duty free once a year, with no more than 12 pieces of one type, and one gold bar of up to 117 g once a year on payment of duty of Tk 5,000 per 11.664 g.")],
       tools=[("/tools/dubai-vs-home-gold-price/", "Dubai vs Home"), ("/gold-price/aed/", "Gold rate in the UAE"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator")],
       keyfigs=[("Declaration threshold", "AED 60,000"), ("UAE weight limit", "None set"), ("Gift allowance on entry", "AED 3,000")],
-      date="2026-12-10", updated="2026-12-14",
+      date="2026-12-10", updated="2026-12-24",
       sources=[("UAE Government portal: Customs clearance for visitors", "https://u.ae/en/information-and-services/visiting-and-exploring-the-uae/Tourist-services-and-information/Customs-clearance"),
                ("UAE Government portal: Customs rules to follow when travelling", "https://u.ae/en/information-and-services/passports-and-traveling/customs-regulations/rules-to-follow-"),
                ("ICP: travellers instructed to disclose cash amounts", "https://icp.gov.ae/en/media-center/identity-citizenship-customs-and-ports-security-instructs-travellers-to-disclose-cash-amounts"),
