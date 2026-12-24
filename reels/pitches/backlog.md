@@ -73,7 +73,7 @@ Added 2026-12-24 by A13: pitches 154 to 164, every source opened today (web fetc
 - Visuals: scaffolding on a museum at night, a window slides open on "stole"; an alarm bell rings and a guard waves it off on "ignored"; a shovel in a snowy forest, a box lid lifts to a gold glow on "buried".
 - Note: lead box (Wikipedia) vs wooden case (AP): say "a box". Value: say "valued at about $60 million" (AP, UPI), never a current price. Smarthistory says it was first designed for a cardinal: leave out.
 
-### 158. A golden owl hidden in France took 31 years to find (added 2026-12-24) IN PROGRESS 2026-12-24 slot 2 (117.json)
+### 158. A golden owl hidden in France took 31 years to find (added 2026-12-24) USED 2026-12-24 slot 2 (117.json) Builder searched, then fetched AP (ABC), Smithsonian, Dawn and Euronews; every voice line confirmed. 'secret' is banned, so 'somewhere in France'; replica material left out (no opened source); twist is the replica, payoff 'The golden owl is mostly silver' (AP: prize is 3 kg gold and 7 kg silver; Smithsonian citing AP). New scene type owl (book, bury, owlers, years, message, twist, metals) and hook prop goldowl (owl sinks into a mound on hide_cue, ? and 31 YEARS tag). Render 54.5 s, -14.4 LUFS.
 - Format: famous treasure hunt (France), channel YT and IG. Link idea: /guides/gold-facts-and-figures/.
 - Hook: France hid a golden owl in 1993. It took 31 years to find.
 - Story: a person (the puzzle's creator, Max Valentin), a want (a hunt nobody could shortcut), an obstacle (he died in 2009 with the answer, and the hunt stalled in court), an ending (October 2024: "Do not keep digging!").
