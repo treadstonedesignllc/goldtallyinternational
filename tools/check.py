@@ -77,11 +77,22 @@ def sd_fails(f, s):
             if [i.get("position") for i in items] != list(range(1, len(items) + 1)): out.append(f"{f}: breadcrumb positions are not 1..n")
             last = items[-1].get("item") if items else None
             if canon and last and last != canon.group(1): out.append(f"{f}: last breadcrumb item {last} is not the canonical URL")
+            for it in items:  # A34 24 Dec: every crumb must point at a page we serve
+                u = it.get("item")
+                if isinstance(u, str) and u.startswith("https://www.goldtallyinternational.com/"):
+                    up = u.split("://", 1)[1].split("/", 1)[1]
+                    if up and not (os.path.isfile(up) or os.path.isfile(os.path.join(up, "index.html"))): out.append(f"{f}: breadcrumb item {u} is not a page")
         elif t in ("Article", "NewsArticle", "BlogPosting"):
             miss = [k for k in ("headline", "image", "datePublished", "dateModified", "author", "publisher") if not n.get(k)]
             if miss: out.append(f"{f}: {t} schema missing {', '.join(miss)}")
             if n.get("datePublished") and n.get("dateModified") and n["dateModified"][:10] < n["datePublished"][:10]: out.append(f"{f}: {t} dateModified is before datePublished")
             if len(n.get("headline", "")) > 110: out.append(f"{f}: {t} headline over 110 characters")
+            # A34 24 Dec: the schema image must be a file we serve (a renamed or rejected photo leaves a dead image URL)
+            img = n.get("image"); img = img[0] if isinstance(img, list) and img else img
+            img = img.get("url") if isinstance(img, dict) else img
+            if isinstance(img, str) and img.startswith("https://www.goldtallyinternational.com/"):
+                ip = img.split("://", 1)[1].split("/", 1)[1]
+                if not os.path.isfile(ip): out.append(f"{f}: {t} schema image {img} is not in dist/site")
     return out
 for f in glob.glob("**/*.html", recursive=True):
     if re.match(r"google[0-9a-f]+\.html$", f): continue
@@ -120,6 +131,14 @@ for f in glob.glob("**/*.html", recursive=True):
             src_m = re.search(r'<h2 id="sources">Sources</h2><ol class="sources[^"]*">(.*?)</ol>', body, re.S)
             n_src = len(set(re.findall(r'href="(https?://[^"]+)"', src_m.group(1)))) if src_m else 0
             if n_src < 2: fails.append(f"{f}: needs guide(sources=[...]) with 2+ linked primary sources, has {n_src}")
+        # desc length (A34, task 202612240100): guide() cuts a desc of 160+ to 157 plus "..." in the meta tag, so the
+        # 160 check above never fires. The lede carries the full desc: guides published from 24 Dec need 158 or fewer.
+        if pub_m and pub_m.group(1) >= "2026-12-24":
+            import html as _html
+            lede_m = re.search(r'<p class="lede">(.*?)</p>', s, re.S)
+            if lede_m:
+                lede = re.sub(r"\s+", " ", _html.unescape(re.sub(r"<[^>]+>", "", lede_m.group(1)))).strip()
+                if len(lede) > 158: fails.append(f"{f}: guide() desc is {len(lede)} characters, needs 158 or fewer (the meta description would be cut with ...)")
         if re.search(r"\b(delve|game[- ]changer|in today's world|unlock the|navigate the world|buy now)\b", body, re.I): fails.append(f"{f}: banned phrase")
 # BAJUS history drift (A24, task from A35): the history must include the rate the vault shows
 try:
