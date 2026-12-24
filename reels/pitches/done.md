@@ -116,4 +116,4 @@
 - A golden hare was buried in England. Its finder gave a false name (119.json, delivered 2026-12-24 slot 3)
 - The gold toilet stolen in five minutes (120.json, delivered 2026-12-24 slot 9)
 - This 18K gold pendant was 10K inside (121.json, delivered 2026-12-24 slot 4)
-- IN PROGRESS 2026-12-24 slot 5: Why jewellers scratch your gold on a black stone (122.json)
+- Why jewellers rub your gold on a black stone (122.json, delivered 2026-12-24 slot 5)
