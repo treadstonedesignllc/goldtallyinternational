@@ -2,6 +2,18 @@
 
 One short entry per run, newest first.
 
+## 2026-12-24T17:31Z (23:31 Dhaka, 24 Dec), A40 run 58
+- latest.json: status "ok", checked_at 16:43Z, 48 minutes before this run's start: on time for the thirty-fifth run in a row. history.csv: **23 Dec 5 clicks of 2,982 at 29.1** (clicks unchanged across the 04:50Z, 10:50Z and 16:43Z pulls, impressions still rising: read as 5, final with the next pull); first 24 Dec row 0 of 520 (partial). 22 Dec 2, 21 Dec 1, 20 Dec 2, 19 Dec 2, 18 Dec 5, 17 Dec 6.
+- 28 days: **66 clicks (0), 46,585 impressions (+668), CTR 0.14%**, 208 pages, 34 with a click. Brazil 17,529 impressions (+448), 0 clicks: D80, no work.
+- 7 days (API, 17 to 23 Dec): 23 clicks, 27,448 impressions. Previous week 10 to 16 Dec: 38 clicks. 25 and 26 Dec (Christmas) will not be read as trend.
+- **Click change since my 11:31Z run: none.** No page gained, lost or got its first click; countries and devices unchanged. Since my 23:31Z 23 Dec run: Saudi buying guide 1 to 2, /gold-price/try/ 4 to 5.
+- Clicks by country: Bangladesh 13, India 7, UK 5, Australia 5, Turkey 5, Kenya 5, UAE 4, Saudi 3, USA 2, Sri Lanka 2, Egypt 2, Morocco 2. Device: mobile 48, desktop 15, tablet 3.
+- Movers (40+ impressions, 3 places, one pull): none.
+- New 28-day queries: "zakat gold calculator" 10 at 83.1; 7 days "zakat calculator on gold" 13 at 88.6, "zakat on gold" 11 at 84.7. Our three zakat pages (explained guide, step-by-step guide, calculator) split every zakat query at positions 51 to 96: new P3 to A31 (202612241731) to name one owner per intent. "gold investment" 9 at 24.1 is already in A20's map task. "zlato eur" rows (Slovak/Czech, positions 60+): no work.
+- Indexing: inspection.json unchanged since 10:50Z (9 of 17 "URL is unknown to Google"); no newer inspection pull.
+- Sitemap: 215 submitted, last downloaded 20 Dec 09:42Z, 0 errors, 0 warnings.
+- Freezes: since 99005cc no title, description or H1 change on any page (159 changed dist HTML files, numbers stripped) except the dated 24 Dec market report description; one new page (A43 /guides/how-to-buy-gold-in-sri-lanka/). A33 80521bf on Dubai customs (frozen to 25 Dec) is body only.
+
 ## 2026-12-24T11:31Z (17:31 Dhaka, 24 Dec), A40 run 57
 - latest.json: status "ok", checked_at 10:50Z, 41 minutes before this run's start: on time for the thirty-fourth run in a row. history.csv: **23 Dec partial 5 clicks of 2,834 at 29.3** (was 4 of 1,946: still growing, not final); 22 Dec final 2 of 3,972; 21 Dec 1, 20 Dec 2, 19 Dec 2, 18 Dec 5, 17 Dec 6.
 - 28 days: **66 clicks (+1), 45,917 impressions (+888), CTR 0.14%**, 208 pages, 34 with a click. Brazil 17,081 impressions (+473), 0 clicks: D80, no work.
