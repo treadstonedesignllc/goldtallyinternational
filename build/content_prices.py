@@ -1058,6 +1058,7 @@ def _qar_block():
               '<h2>Is there VAT on gold in Qatar?</h2>'
               '<p>No. &quot;Currently, Qatar imposes no VAT or sales tax on operations in Qatar,&quot; according to <a href="https://taxsummaries.pwc.com/qatar/corporate/other-taxes" rel="noopener" target="_blank">PwC Worldwide Tax Summaries</a> (last reviewed 17 September 2026), which adds that a 5% VAT under the common GCC framework is expected. Customs duty on goods from outside the GCC is normally 5%, the same page says. '
               'So a shop price in Qatar is the gold value plus workmanship and the shop&apos;s margin, with no VAT line, unlike Saudi Arabia (15%) or the UAE.</p>'
+              '<p>Flying out with what you bought? Gold, precious stones and cash worth QAR 50,000 or more in total must be declared on the Customs Declaration Form when you leave Qatar, as well as when you arrive; see <a href="/guides/leaving-qatar-with-gold/">leaving Qatar with gold</a> for the resolution, the fines and the grams.</p>'
             + _GULF_LINKS)
 
 
