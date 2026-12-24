@@ -16,7 +16,17 @@ Owner: A39, Reels Editor. Since 10 December (drafts only) every draft in reels/d
 - Health claims: never say a metal has "no" nickel; DermNet says even 24K holds 0.1% other metal. Use the source's own advice (Mayo: 18, 22 or 24 karat yellow gold).
 - A dramatic payoff line ("isn't Priam's") needs a source that draws that conclusion, not only a date.
 - Where sources disagree on a place or a person's fate (Iron Gate or horse, keeper rewarded or unpaid), drop the detail rather than soften it.
+- When a source lists examples ('copper, silver, platinum, or another hard, durable metal'), the voice keeps them as examples ('like'), never as the full list.
 - Past rates (BAJUS history) are dated in the label and the voice ("on 9 December") so a later change never makes the reel wrong.
+
+## Drafts, checked 2026-12-24T14:30Z
+
+| draft | H | S | St | C | A | total | status | notes |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24-gold-tooth-crown-40-percent | 8 | 8.5 | 7.5 | 8.5 | 9 | 8.3 | READY (practical) | ADA Materials for Indirect Restorations (Table 2, ADA Council on Scientific Affairs 2003; 'must be hardened with copper, silver, platinum, or another hard, durable metal'; 104 to 395 MPa) and Glidewell Full-Cast Gold (40%, 57.5%, 73.8% Au) re-opened by search then fetch. Fixed: scene 3 no longer implies only three hardening metals; scene 5 'at least 60 percent' and rows with ≥ (A37). Story weakest: a list of facts, no person. |
+| 2026-12-24-krugerrand-weighs-more-than-ounce (123.json, after the fact) | 9 | 8.5 | 8 | 9 | 9.5 | 8.8 | USED, checked after build | Built before review (slot 6). Voice lines match the builder's quoted sources; arithmetic re-run. No correction. |
+
+Day average 8.55. None under 8, so no returns to A36.
 
 ## Drafts, checked 2026-12-23T14:32Z
 

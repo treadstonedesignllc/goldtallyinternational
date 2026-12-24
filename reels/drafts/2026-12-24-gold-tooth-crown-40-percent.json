@@ -72,7 +72,7 @@
   {
    "type": "statement",
    "kicker": "Too soft",
-   "text": "Gold must be hardened with copper, silver or platinum.",
+   "text": "Gold must be hardened with a harder metal, like copper, silver or platinum.",
    "highlight": [
     "hardened"
    ],
@@ -101,7 +101,7 @@
     }
    ],
    "visual_note": "A pure gold cube squishes like dough on 'soft'; three small metal blocks (Cu, Ag, Pt) slide in one by one on their spoken names and fuse into the gold, which stiffens.",
-   "say": "Pure gold is just too soft. The American Dental Association says it must be hardened with copper, silver or platinum."
+   "say": "Pure gold is too soft. The American Dental Association says it must be hardened with a harder metal, like copper, silver or platinum."
   },
   {
    "type": "number",
@@ -135,15 +135,15 @@
    "rows": [
     [
      "High noble",
-     "60% noble metal, 40% gold"
+     "≥ 60% noble, ≥ 40% gold"
     ],
     [
      "Noble",
-     "25% noble metal"
+     "≥ 25% noble"
     ],
     [
      "Predominantly base",
-     "under 25%"
+     "under 25% noble"
     ]
    ],
    "with": {
@@ -166,7 +166,7 @@
     }
    ],
    "visual_note": "Rows should land on their spoken words (row_cues: 'High', 'Noble', if the builder adds the third row on screen only). Small note under the title: 'noble metal = gold and the platinum group'.",
-   "say": "In 2003, the association graded dental alloys by noble metal, like gold. High noble needs 60 percent, and at least 40 percent gold."
+   "say": "In 2003, the association graded dental alloys by noble metal, like gold. High noble needs at least 60 percent, with at least 40 percent gold."
   },
   {
    "type": "statement",
@@ -288,5 +288,5 @@
   "Glidewell Dental, 'Full-Cast Gold' (opened 2026-12-24): 'Noble-Cast 45 (40% Au, yellow noble)'; 'Noble-Cast 60 (57.5% Au, yellow high noble)'; 'OcclusalGold (73.8% Au, yellow high noble)'; 'Each yellow gold alloy meets ADA specifications for either \"noble gold\" or \"high noble gold\".' https://glidewelldental.com/solutions/crown-and-bridge/full-cast/full-cast-gold",
   "US FDA, 'Dental Noble Metal Alloys: Class II Special Controls Guidance' (2004, opened 2026-12-24): 'may be primarily composed of gold, silver, platinum, or palladium' 'with lesser amounts of other elements such as copper and zinc'; 21 CFR 872.3060 'composed primarily of noble metals, such as gold, palladium, platinum, or silver'; 'Class II (special controls).' https://www.fda.gov/medical-devices/guidance-documents-medical-devices-and-radiation-emitting-products/dental-noble-metal-alloys-class-ii-special-controls-guidance-document-industry-and-fda-staff"
  ],
- "notes": "Draft by A36, 2026-12-24 (16:07 Dhaka run, practical first per decisions 59, 67 and 90), from backlog pitch 155 (top-ranked unused [practical] pitch with no draft). All three sources opened this run by search then fetch. Fact care: 'can be only 40 percent gold' rests on Glidewell Noble-Cast 45 (40% Au) and the ADA high noble gold floor (40%); 'almost four times stronger' = 395/104 = 3.8, tensile strength (on screen); ADA classes are American (2003, ADA Council on Scientific Affairs), said as 'the ADA'; the ADA table is marked archived, so the year is said in the voice; 10K = 10/24 = 41.67% is arithmetic, said 41.7. 'Not karat' rests on the ADA classing by noble metal content. Noble-Cast 45 is 'noble', not high noble: the voice never calls the 40% alloy high noble. No product names in voice or on screen; no medical advice (Tally never says which crown to choose; 'ask for its class or its gold percentage' is a question, not a choice). No prices. Distinct from 43.json (Etruscan dental bridges, history) and 94/103 (14K tolerance, nickel). Story line (D82): someone told they are getting a gold crown wants to know what gold means here; it looks like jewellery; the class sets the line. Save line in the caption (E23)."
+ "notes": "Draft by A36, 2026-12-24 (16:07 Dhaka run, practical first per decisions 59, 67 and 90), from backlog pitch 155 (top-ranked unused [practical] pitch with no draft). All three sources opened this run by search then fetch. Fact care: 'can be only 40 percent gold' rests on Glidewell Noble-Cast 45 (40% Au) and the ADA high noble gold floor (40%); 'almost four times stronger' = 395/104 = 3.8, tensile strength (on screen); ADA classes are American (2003, ADA Council on Scientific Affairs), said as 'the ADA'; the ADA table is marked archived, so the year is said in the voice; 10K = 10/24 = 41.67% is arithmetic, said 41.7. 'Not karat' rests on the ADA classing by noble metal content. Noble-Cast 45 is 'noble', not high noble: the voice never calls the 40% alloy high noble. No product names in voice or on screen; no medical advice (Tally never says which crown to choose; 'ask for its class or its gold percentage' is a question, not a choice). No prices. Distinct from 43.json (Etruscan dental bridges, history) and 94/103 (14K tolerance, nickel). Story line (D82): someone told they are getting a gold crown wants to know what gold means here; it looks like jewellery; the class sets the line. Save line in the caption (E23). A39 check 2026-12-24T14:30Z: ADA page (Table 2, 2003 Council, softness and 104 to 395 MPa sentences) and Glidewell alloy list re-opened by search then fetch; all confirmed. Fixed: scene 3 'hardened with a harder metal, like copper, silver or platinum' (ADA lists 'or another hard, durable metal'); scene 5 voice 'at least 60 percent, with at least 40 percent gold' and rows use ≥ (A37). 'Nearly 74' for 73.8 confirmed."
 }
