@@ -34,7 +34,7 @@
      "s": "impact"
     },
     {
-     "at": "gold!",
+     "at": "percent",
      "s": "ding"
     }
    ],
@@ -67,7 +67,7 @@
     }
    ],
    "visual_note": "The crowned tooth from the hook floats right; a big ? pops above it on 'gold?', a second smaller ? on 'rest?'.",
-   "say": "So why call it gold? And what's the rest?"
+   "say": "So why call it gold? And what makes up the rest?"
   },
   {
    "type": "statement",
@@ -92,12 +92,16 @@
      "s": "pop"
     },
     {
+     "at": "silver",
+     "s": "pop"
+    },
+    {
      "at": "platinum.",
      "s": "ding"
     }
    ],
    "visual_note": "A pure gold cube squishes like dough on 'soft'; three small metal blocks (Cu, Ag, Pt) slide in one by one on their spoken names and fuse into the gold, which stiffens.",
-   "say": "Pure gold is so soft, the American Dental Association says it must be hardened with copper, silver or platinum."
+   "say": "Pure gold is just too soft. The American Dental Association says it must be hardened with copper, silver or platinum."
   },
   {
    "type": "number",
@@ -159,14 +163,10 @@
     {
      "at": "40",
      "s": "impact"
-    },
-    {
-     "at": "Noble,",
-     "s": "pop"
     }
    ],
    "visual_note": "Rows should land on their spoken words (row_cues: 'High', 'Noble', if the builder adds the third row on screen only). Small note under the title: 'noble metal = gold and the platinum group'.",
-   "say": "In 2003, the ADA graded dental alloys by noble metal, like gold and platinum. High noble needs 60 percent, with at least 40 percent gold. Noble, just 25."
+   "say": "In 2003, the association graded dental alloys by noble metal, like gold. High noble needs 60 percent, and at least 40 percent gold."
   },
   {
    "type": "statement",
@@ -188,12 +188,12 @@
      "s": "pop"
     },
     {
-     "at": "73.8.",
+     "at": "74",
      "s": "ding"
     }
    ],
    "visual_note": "Three gold crowns in a row, each with a fill gauge: 40% on '40', 57.5% between, 73.8% on '73.8'. Plain labels, no product names.",
-   "say": "One US dental lab lists yellow crown alloys from 40 percent gold up to 73.8."
+   "say": "One US dental lab lists gold crowns from 40 percent gold up to nearly 74 percent!"
   },
   {
    "type": "compare",
@@ -226,7 +226,7 @@
     }
    ],
    "visual_note": "Twist (about 30 s). Side by side: a plain 10K ring with '10/24 = 41.7%' on '41.7', and the crowned tooth with '40%'. The ring's bar ends a little higher on 'less'. If 'compare' does not fit these fields, the builder may draw it as a new scene.",
-   "say": "Here's the twist: a 10 karat ring is 41.7 percent gold. So a gold crown can hold less gold than 10 karat jewellery!"
+   "say": "Here's the twist: a 10 karat ring is 41.7 percent gold. So a gold crown can hold less gold than that ring!"
   },
   {
    "type": "rows",
@@ -260,7 +260,7 @@
      "s": "ding"
     }
    ],
-   "say": "Dental gold is graded by noble metal, not karat. So ask for its class or gold percentage."
+   "say": "Dental gold is graded by noble metal, not karat. So ask for its class, or its gold percentage."
   },
   {
    "type": "end",

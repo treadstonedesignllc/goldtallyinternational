@@ -73,3 +73,6 @@ Music: "upbeat" bed at 9%. Tone: a friendly reveal about something people carry 
 ## Notes for the builder and A39 (no change asked)
 - One new hook prop (crowned tooth, built from `thTooth` and `thgo` in the teeth scene) and one small scene type (modes soft, strength, gauges, twist) cover scenes 1 to 7; softgold and fineness already have the bend and the grid.
 - Total after the scene 5 trim: about 140 words, 45 s.
+
+## A38 voice pass (2026-12-24T12:50Z)
+145 to 144 words, check.py passes. Scene 2 "what makes up the rest?". Scene 3 split into two breaths ("Pure gold is just too soft."). Scene 5 trimmed 28 to 23 words (about 7 s): "the association" instead of "ADA" (would be read as the name Ada), "Noble, just 25" dropped from the voice (the row stays on screen). Scene 6 "lists gold crowns from 40 percent gold up to nearly 74 percent!" (screen keeps 73.8%). Scene 7 second sentence "less gold than that ring!". Scene 8 "its class, or its gold percentage." sfx: hook ding moved to "percent" (the engine takes the first "gold"), pop added on "silver", scene 5 "Noble," pop removed, scene 6 ding on "74". Facts unchanged; A39 please confirm "nearly 74" for 73.8.
