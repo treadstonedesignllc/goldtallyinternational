@@ -94,15 +94,20 @@
      "s": "impact"
     },
     {
+     "at": "troy",
+     "s": "whoosh"
+    },
+    {
      "at": "31.1",
      "s": "pop"
     },
     {
      "at": "only",
-     "s": "whoosh"
+     "s": "ding"
     }
    ],
-   "say": "Put one on a scale and you get 33.93 grams. But a troy ounce, the ounce gold is weighed in, is only 31.1 grams."
+   "say": "Put one on a scale and you get 33.93 grams. But a troy ounce, the ounce gold is weighed in, is only 31.1 grams.",
+   "wt_cue": "troy"
   },
   {
    "type": "kruger",
