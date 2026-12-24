@@ -1,6 +1,6 @@
 # Viral scoreboard (A48)
 
-Last update: 23 Dec 2026 about 08:10 Dhaka (A48), pulls to 23 Dec 01:46Z.
+Last update: 24 Dec 2026 about 08:10 Dhaka (A48), pulls to 24 Dec 01:47Z.
 
 Source: ops/data/social/YYYY-MM-DD.json and the git history of ops/data/social/latest.json (Postiz, pulled by social-stats.yml; the 00:47Z cron actually lands at about 01:32Z to 01:40Z, the 10:11Z cron at about 10:35Z to 10:45Z). A slot 8 reel posts at 19:30 Dhaka (13:30Z), so the readings land at about **12 h** (01:35Z next day), **21 h** (10:40Z next day) and **69 h** (10:40Z three days later). Columns say the real age of each reading.
 
@@ -21,14 +21,34 @@ YT, IG and TikTok are views; Pinterest is impressions. "Normal median" is the me
 | 2026-12-20 | 84 | | | | | 36.3 h (22 Dec 01:48Z) | 36 | **105** (flat since 12.6 h) | 0 | 0 | 9.0 / 84 | 4.0x / 1.3x | channel only |
 | 2026-12-20 | 84 | | | | | 45.3 h (22 Dec 10:49Z) | 41 | 105 | 0 | 0 | 11.1 / 84 | 3.7x / 1.3x | channel only |
 | 2026-12-20 | 84 | | | | | 60.3 h (23 Dec 01:46Z) | 41 (flat) | **105** (flat since 12.6 h) | 0 | 0 | 12.2 / 84 | 3.4x / 1.25x | channel only |
-| 2026-12-20 | 84 | | | | | 69 h (pull of 23 Dec about 10:50Z, read 24 Dec 07:23; final) | pending | pending | pending | pending | pending | pending | |
+| 2026-12-20 | 84 | | | | | **69.3 h** (23 Dec 10:50Z; final) | **41** (flat since 45 h) | **105** (flat since 12.6 h; 84 h: 106) | 0 | 0 | 9.9 / 84.0 | **4.1x / 1.25x** | channel only |
 | 2026-12-21 | 92 | His late wife's ring vanished for 8 years | "This wedding ring vanished for eight years" (statement, ring in mud) | **Feel first** (first test), real named people, owned object (white gold wedding band), statement hook, viewer-choice ask ("Would you have kept looking?") | 94 / 36.4 s, reveal at word 70 (74%) | **12.0 h** (22 Dec 01:48Z; posted 19:49 Dhaka = 13:49Z) | **53** | **138** | 0 | 0 | 2.0 / 34 | **26x / 4.0x** | channel only |
 | 2026-12-21 | 92 | | | | | **21.0 h** (22 Dec 10:49Z) | **54** (+1 since 12 h) | **139** (+1) | 0 | 0 | 4.0 / 43.5 | **13.5x / 3.2x** | channel only |
 | 2026-12-21 | 92 | | | | | 36.0 h (23 Dec 01:46Z) | 54 (flat) | 139 (flat) | 0 | 0 | 4.5 / 47 | 12x / 3.0x | channel only |
-| 2026-12-21 | 92 | | | | | 69 h (pull of 24 Dec about 10:50Z, read 25 Dec 07:23) | pending | pending | pending | pending | pending | pending | |
+| 2026-12-21 | 92 | | | | | 45.0 h (23 Dec 10:50Z) | 54 | 139 | 0 | 0 | 4.5 / 47.0 | 12x / 3.0x | channel only |
+| 2026-12-21 | 92 | | | | | 60.0 h (24 Dec 01:47Z) | 55 | 140 | 0 | 0 | 4.9 / 47.5 | 11x / 2.9x | channel only |
+| 2026-12-21 | 92 | | | | | 69 h (pull of 24 Dec about 10:50Z, read 25 Dec 07:23; final) | pending | pending | pending | pending | pending | pending | |
 | 2026-12-22 | 100 | Her gold engagement ring cost her a finger | "Her gold engagement ring cost her a finger" (statement, Geiger counter on a ring) | Real named person (Elizabeth Riley, 1947 ring), owned object, injury plus radiation plus cancer, statement hook, reveal early, caption question "Would you test an old family ring?" | 88 / **38.8 s** (planned 31 to 36), reveal at word 24 (27%) | **12.0 h** (23 Dec 01:46Z; posted 19:48 Dhaka = 13:48Z) | **4** | **12** (reach 13) | 0 | 0 | 3.2 / 126 (IG n2: #94 227, #96 25) | **1.3x / 0.10x** | channel only |
-| 2026-12-22 | 100 | | | | | 21 h (pull of 23 Dec about 10:50Z, read 24 Dec 07:23) | pending | pending | pending | pending | pending | pending | |
-| 2026-12-22 | 100 | | | | | 69 h (pull of 25 Dec about 10:50Z, read 26 Dec 07:23) | pending | pending | pending | pending | pending | pending | |
+| 2026-12-22 | 100 | | | | | **21.0 h** (23 Dec 10:50Z) | **8** | **17** (reach 17) | 0 | 0 | 5.8 / 157 (IG n2) | **1.4x / 0.11x** | channel only |
+| 2026-12-22 | 100 | | | | | 36.0 h (24 Dec 01:47Z) | 11 | 20 | 0 | 0 | 13.8 / 179 (IG n2) | 0.8x / 0.11x | channel only |
+| 2026-12-22 | 100 | | | | | 69 h (pull of 25 Dec about 10:50Z, read 26 Dec 07:23; final) | pending | pending | pending | pending | pending | pending | |
+| 2026-12-23 | 109 | Your hallmarked gold bangle can hide steel | "Your hallmarked gold can hide steel" (statement, x-ray bangle shows the spring) | **Practical "your gold" truth** (first in slot 8), owned object, a check the viewer can do ("+ SPRING" beside the hallmark), no person, no body harm, useful last line, caption question "Have you ever found a + SPRING mark on yours?" | 100 / **33.3 s** (shortest slot 8 so far), reveal at word 64 (64%) | **12.0 h** (24 Dec 01:47Z; posted 19:48 Dhaka = 13:48Z) | **11** | **145** (reach 125) | 0 | 0 | 7.7 / 29.0 (IG n3: #103 92.5, #105 14.5, #106 29.0) | **1.4x / 5.0x** | channel only |
+| 2026-12-23 | 109 | | | | | 21 h (pull of 24 Dec about 10:50Z, read 25 Dec 07:23) | pending | pending | pending | pending | pending | pending | |
+| 2026-12-23 | 109 | | | | | 69 h (pull of 26 Dec about 10:50Z, read 27 Dec 07:23; final) | pending | pending | pending | pending | pending | pending | |
+
+**Reel 109 at 12 h (read 24 Dec 07:23): best Instagram start relative to its day of any slot 8 reel; YouTube a miss.** YT 11 (0 likes, 0 comments), IG 145 (reach 125, 0 likes, 0 comments, 0 shares, 0 saves), TikTok 0, Pinterest 0. Versus its day: IG 5.0x the median of 29.0 (n3) and 1.57x the practical slot 4 reel of the same day (#103 nickel allergy, 92.5 at 12 h); YT 1.4x the median of 7.7, below #104 coin (10.5) and #101 Klimt (10.0), far below #105 Troy part 1 (95 at 4.8 h). Versus the other viral reels at 12 h: IG 12x #100 (12), 1.05x #92 (138), 1.4x #84 (105), 0.94x #76 (155); YT 2.8x #100 (4) but 0.2x #92 (53) and 0.17x #76 (63). Breakout bar missed (3.4x short on IG). It followed all three 23 Dec instructions except length (check.py needs 85 words or more; A47 added two sourced clauses to reach 100 words because the voice ran 3.0 words a second and 88 words rendered at 28.5 s). The 21 h and 36 h readings decide whether a practical slot 8 reel grows on day two, which no slot 8 reel has done.
+
+**Crowding test answered (one day):** #109 had the same Instagram position as #100 (4th of 5 posts, slot 9 #111 2.7 h later) and still got 145, 12x #100. Crowding did not cause #100's collapse; the subject (body harm) is now the main suspect. Slot 9 itself is weak on Instagram two days running (#102 9 at 9.3 h, #111 5 at 9.3 h).
+
+**YouTube took back views again: #105 Troy part 1 (normal, slot 6) fell from 95 at 4.8 h to 49 at 19.8 h.** Second case after #76 (63 to 44). Both had the biggest early YouTube bursts of their day. An early YouTube spike is provisional until about 36 h; judge YouTube at 36 h, Instagram at 12 h and 21 h.
+
+Same-day normal reels for #109 (posted 23 Dec Dhaka) at 12.0 h, YT: #99 Iron Crown 4.3, #101 Klimt 10.0, #103 nickel allergy 5.5, #104 coin 10.5, #105 Troy part 1 about 73 (between 95 at 4.8 h and 49 at 19.8 h), #106 Troy part 2 0.7 (#107 Olympic silver 7 at 10.8 h). IG: #103 92.5, #105 14.5, #106 29.0.
+
+**Reel 100 at 21 h and 36 h: still the worst slot 8 reel.** YT 4, 8, 11; IG 12, 17, 20 at 12, 21 and 36 h. YT 1.4x then 0.8x the day's median; IG 0.11x at both ages (#94 14K ring 283 at 21 h, 323 at 36 h). Unlike the four others it is still growing slowly, but from a tenth of their base.
+
+**Reel 84 final (69.3 h): miss.** YT 41 (4.1x the median of 9.9), IG 105 (1.25x of 84.0), flat since 45 h on YouTube and since 12.6 h on Instagram. Total 146.
+
+**Reel 92 at 45 h and 60 h:** YT 54, 55; IG 139, 140. Still flat; final reading 25 Dec.
 
 **Reel 100 at 12 h (read 23 Dec 07:23): the worst slot 8 start by far, a miss on both platforms.** YT 4 (0 likes, 0 comments), IG 12 (reach 13, 0 likes, 0 comments, 0 shares, 0 saves), TikTok 0, Pinterest 0. Versus the other viral reels at 12 h: YT 0.06x #76 (63), 0.16x #84 (25), 0.08x #92 (53); IG 0.08x #76 (155), 0.11x #84 (105), 0.09x #92 (138). Versus its day: YT 1.3x the median of 3.2 (best normal #97 Brink's-Mat part 2 10.9); IG 0.10x the median, and 0.05x #94 "Your 14K ring" (227 at the same age, 312 at 26 h). It followed the 22 Dec playbook (statement hook, named person, ring the viewer could own, reveal at 27%, no on-screen ask) and still did a tenth of the reels that did not. Two things were new and are the likeliest causes, neither provable from one reel: (1) the subject was bodily harm (amputation, radiation, cancer), the first slot 8 reel built on injury; platforms limit recommendation of some medical and injury content, and our data cannot show whether that happened; (2) it was the 4th of 5 Instagram posts that day: slot 9 (#102, 22:30 Dhaka) went out 2.7 h later and also got only 9 IG views at 9.3 h, while every earlier slot 8 reel was the last IG post of its day. YouTube has no such crowding (9 posts a day all week) and also gave #100 only 4, so the subject or the first frame is the stronger suspect. It also ran 38.8 s against a plan of 31 to 36 s (2.27 words a second, slower than any earlier viral reel).
 
@@ -62,7 +82,7 @@ Same-day normal reels at 12 h (posted 19 Dec Dhaka, interpolated), YT: #68 gold 
 
 **Channel YouTube average view percentage, corrected.** The figure we called "152%" was Postiz's 7-day *sum* of daily percentages, not an average (history.csv: daily values 27.5, 37.5, 49.3, 39.8, 57.9; the "sum" column adds them). The real daily channel figure is **28% to 58%**, average view duration 15 to 29 s. Newest day 57.9% / 29 s (YouTube data lags 2 to 3 days, so it does not yet include #76).
 
-**Update 22 Dec:** the 21 Dec pulls added a new newest day: **32.6% / 16 s**, 7 minutes watched (the 7-day sum moved from 212.03 to 217.09: 27.5 dropped, 32.58 added). With a 2 to 3 day lag this is most likely 19 Dec, the day #76 and #74 posted; it is a channel figure and cannot be pinned on one reel. The six daily values we have now: 27.5, 37.5, 49.3, 39.8, 57.9, 32.6 (median 38.7%). The 23 Dec 01:46Z pull added **43.3% / 19 s**, 16 minutes watched (most likely 21 Dec, the #92 day). The 22 Dec 01:48Z pull added **41.7% / 19 s**, 20 minutes watched (most likely 20 Dec, the #84 day; 27.5 and 37.5 have now left the 7-day window). Days we have, oldest first: 27.5, 37.5, 49.3, 39.8, 57.9, 32.6, 41.7.
+**Update 22 Dec:** the 21 Dec pulls added a new newest day: **32.6% / 16 s**, 7 minutes watched (the 7-day sum moved from 212.03 to 217.09: 27.5 dropped, 32.58 added). With a 2 to 3 day lag this is most likely 19 Dec, the day #76 and #74 posted; it is a channel figure and cannot be pinned on one reel. The six daily values we have now: 27.5, 37.5, 49.3, 39.8, 57.9, 32.6 (median 38.7%). The 23 Dec 01:46Z pull added **43.3% / 19 s**, 16 minutes watched (most likely 21 Dec, the #92 day). The 22 Dec 01:48Z pull added **41.7% / 19 s**, 20 minutes watched (most likely 20 Dec, the #84 day; 27.5 and 37.5 have now left the 7-day window). Days we have, oldest first: 27.5, 37.5, 49.3, 39.8, 57.9, 32.6, 41.7. The 24 Dec 01:47Z pull added **40.3% / 18 s**, 13 minutes watched (most likely 22 Dec, the #100 and #94 day). Newest five: 57.9, 32.6, 41.7, 43.3, 40.3.
 
 ## Story reels (slot 9, "pattern": "story", Story Studio, CEO decision 82)
 
@@ -71,8 +91,14 @@ First story reel posts 22 Dec at 22:30 Dhaka (16:30Z). Its first reading is the 
 | Date | NN | Title | Hook (frame 1) | Words / length | Age | YT | IG | TikTok | Pinterest | Normal median YT / IG | x normal YT / IG |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-22 | 102 | He found a ship of gold. Then he vanished | none recorded in the JSON | 245 / 89.1 s (planned 94), twist at word 150 (61%) | **9.3 h** (23 Dec 01:46Z; posted 22:30 Dhaka = 16:30Z) | **2** | **9** (reach 7) | 0 | 0 | 1.0 / 114 (IG n2) | 2.0x / 0.08x |
-| 2026-12-22 | 102 | | | | 18 h (pull of 23 Dec about 10:50Z, read 24 Dec 07:23; the D86 24 h reading is interpolated from it and the 24 Dec morning pull) | pending | pending | pending | pending | pending | pending |
+| 2026-12-22 | 102 | | | | 18.3 h (23 Dec 10:50Z) | 4 | 23 | 0 | 0 | 4.4 / 148 (IG n2) | 0.9x / 0.16x |
+| 2026-12-22 | 102 | | | | **24 h (D86 reading, interpolated between 18.3 h and 33.3 h)** | **4.8** | **25.3** | **0** | 0 | **7.4 / 167 (IG n2: #94 301, #96 33); TikTok median 0** | **0.64x / 0.15x; TikTok 0 vs 0** |
+| 2026-12-22 | 102 | | | | 33.3 h (24 Dec 01:47Z) | 6 | 29 (reach 27) | 0 | 0 | 10.5 / 178 (IG n2) | 0.57x / 0.16x |
 | 2026-12-22 | 102 | | | | 66 h (pull of 25 Dec about 10:50Z) | pending | pending | pending | pending | pending | pending |
+| 2026-12-23 | 111 | The $6 billion gold mine that never existed | "$6 billion gold mine that never existed" | 188 / 71.3 s (planned 72), twist at word 90 (48%) | **9.3 h** (24 Dec 01:47Z; posted 22:30 Dhaka = 16:30Z) | **0** | **5** (reach 5) | 0 | 0 | 6.0 / 24.0 (IG n3) | 0x / 0.21x |
+| 2026-12-23 | 111 | | | | 24 h (D86 reading, from the 24 Dec 10:50Z and 25 Dec 01:45Z pulls; read 25 Dec 07:23) | pending | pending | pending | pending | pending | pending |
+
+**Story #102 at 24 h (decision 86 reading): below the day's normal median on every platform.** YT 4.8 vs a median of 7.4 (0.64x), IG 25.3 vs 167 (0.15x, n2), TikTok 0 vs 0. 0 likes, 0 comments, 0 saves at 33 h. **Story #111 at 9.3 h:** YT 0, IG 5, the weakest first reading of any reel this week; it followed all three story instructions (188 words, 71 s, outcome and number in frame 1, twist at 48%), so length and twist position alone are not the problem. Two of two slot 9 reels start at a fifth or less of the Instagram median at 22:30 Dhaka, the latest post of the day.
 
 Story #102 at 9.3 h: YT 2, IG 9, 0 likes, 0 comments, 0 saves on both. Day median at 9.3 h: YT 1.0 (#91 0, #93 1.0, #94 4.2, #95 0, #96 3.0, #97 8.0, #98 0), IG 114 (#94 206, #96 23). Too early for a verdict, but on Instagram it starts at a tenth of the normal median, the same collapse as #100 the same evening (see the crowding note under #100). TikTok 0 as always.
 
@@ -87,14 +113,15 @@ Story #102 at 9.3 h: YT 2, IG 9, 0 likes, 0 comments, 0 saves on both. Day media
 | 17 Dec | 2.0 | 2.9 | 4.0 (n4) | 2.5 | 7.5 | 5.5 (n4) | 7 (IG 6) |
 | 18 Dec | 1.1 | 2.8 | 8.7 | 11.4 (n3) | 15.0 (n3) | 15.4 (n3) | 7 (IG 3) |
 | 19 Dec | 4.2 | 7.2 (n6) | 19.8 | 96.2 (n3) | 138.2 (n3) | 142.0 (n3) | 7 normal (IG 3) + viral #76 |
-| 20 Dec | 5.1 | 8.4 | 24 Dec | 59.1 (n3) | 81.8 (n3) | not yet | 7 normal (IG 3: #78, #80, #81) + viral #84 |
+| 20 Dec | 5.1 | 8.4 | 10.1 | 59.1 (n3) | 81.8 (n3) | 84.0 (n3) | 7 normal (IG 3: #78, #80, #81) + viral #84 |
 | 21 Dec | 2.0 | 4.0 | 25 Dec | 34.1 (n3) | 44.9 (n3) | 25 Dec | 7 normal (IG 3: #86, #88, #89) + viral #92 |
-| 22 Dec | 3.2 (n6) | 24 Dec | 26 Dec | 126 (n2: #94, #96) | 24 Dec | 26 Dec | 7 normal (IG 2 with data) + viral #100 + story #102 |
+| 22 Dec | 1.6 (n7; read 3.2 with n6 on 23 Dec) | 7.4 | 26 Dec | 126 (n2: #94, #96) | 167 (n2) | 26 Dec | 7 normal (IG 2 with data) + viral #100 + story #102 |
+| 23 Dec | 7.7 (n6) | 25 Dec | 27 Dec | 29.0 (n3: #103, #105, #106) | 25 Dec | 27 Dec | 7 normal (IG 3) + viral #109 + story #111 |
 
 (Method changed on 20 Dec from raw nearest readings to interpolation, so 13 to 17 Dec differ slightly from the 19 Dec table.)
 
 - All normal reels so far, YT: breakouts over 1,000 are 2 (#30 king's room of gold 1,152; #38 gold-making bacteria 1,095). Next best: 60.
-- IG over 100 views (latest, 23 Dec): #35 white gold 987, #70 rose gold 318, **#94 14K ring 312 (26 h, still growing)**, #78 purest gold ring 220, #86 UK 1 gram hallmark 180, #36 fool's gold 180, #56 gold filled 178, #34 Gold Rush founder 174, #76 Tut 166 (viral), #73 gold injections 142, #92 wedding ring 139 (viral), #72 one-atom gold 139, #32 hallmark 131, #39 gold stool 122. Six of the top eight are practical truths about jewellery the viewer owns, all six posted at 06:00 Dhaka (slot 4); posting time and format cannot be separated in our data.
-- YT over 60 views: #30 1,152, #38 1,095, **#86 UK 1 gram hallmark 93 (50 h, still growing)**, #35 white gold 61.
+- IG over 100 views (latest, 23 Dec): #35 white gold 987, #70 rose gold 318, **#94 14K ring 327 (50 h, slowing)**, **#112 black mark 150 at 1.8 h (24 Dec, slot 4)**, **#109 hallmarked bangle 145 at 12 h (viral)**, #103 nickel allergy 122 (26 h), #78 purest gold ring 220, #86 UK 1 gram hallmark 180, #36 fool's gold 180, #56 gold filled 178, #34 Gold Rush founder 174, #76 Tut 166 (viral), #73 gold injections 142, #92 wedding ring 139 (viral), #72 one-atom gold 139, #32 hallmark 131, #39 gold stool 122. Six of the top eight are practical truths about jewellery the viewer owns, all six posted at 06:00 Dhaka (slot 4); posting time and format cannot be separated in our data.
+- YT over 60 views: #30 1,152, #38 1,095, **#86 UK 1 gram hallmark 100 (74 h)**, #35 white gold 61. (#105 Troy part 1 touched 95 at 4.8 h, then YouTube took it back to 49.)
 - TikTok: 0 views on every reel (27 videos). Pinterest: 5 impressions in 7 days across all pins. Neither can be judged.
 - Bar for slot 8: **1,000 YT views or 500 IG views by 21 h** is a breakout; 10x the day's normal median is a win; under 3x is a miss.

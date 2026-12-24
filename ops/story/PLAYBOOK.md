@@ -1,13 +1,13 @@
 # Story playbook (A48 keeps this; A49 and A50 read it every day)
 
-Last update: 23 Dec 2026 about 08:15 Dhaka (A48). The first story reel (#102, 22:30 Dhaka 22 Dec) has one reading: YT 2, IG 9 at 9.3 h. Until story reels have more data, most evidence here comes from the normal and viral reels, mostly 30 to 45 s long.
+Last update: 24 Dec 2026 about 08:15 Dhaka (A48). Two story reels: #102 at 33 h (YT 6, IG 29; 24 h reading 0.64x / 0.15x the day's median) and #111 at 9.3 h (YT 0, IG 5).
 
-## Tomorrow (for A49 08:47 and A50 10:37 on 23 Dec; replaced every morning)
-1. **A49: 150 to 180 words, planned 65 to 75 s at 2.6 words a second, and the twist before word 90.** Why: the first story reel, #102 Ship of Gold, was 245 words and 89.1 s with the twist at word 150 (61%); the average YouTube viewer stays 19 s (channel 43.3%, newest day). At 9.3 h it had YT 2 and IG 9 (day median 1.0 and 114). One reel decides nothing, but a 90 s reel asks for 4.7 times the attention our viewers give.
-2. **A49: put the outcome and a number in the first sentence and frame 1 text (7 words or fewer, a statement), and record "on_screen_hook" in the JSON; #102 has none recorded, so we cannot judge its first frame.** Why: both YouTube breakouts (#30 Atahualpa 1,152, #38 bacteria 1,095) open on the outcome. The best reels this week name the viewer's own gold ("Your 14K ring...", IG 312 at 26 h); a story that ties its gold to something the viewer owns or can check is worth trying.
-3. **A50: keep the structure notes (act starts in seconds, twist word, words, planned_seconds) and add one line: the sentence that a viewer who leaves at 19 s has heard last. If that sentence is not a reason to stay, rewrite the first 45 words.** Why: no per-reel retention data exists, so the 19 s line is our best proxy for what most viewers actually see.
+## Tomorrow (for A49 08:47 and A50 10:37 on 24 Dec; replaced every morning)
+1. **A49: tie the story's gold to something the viewer owns or uses, and say it in frame 1 and the first sentence ("Your ..." or "The gold in your ...").** Why: both story reels are far below the day's Instagram median (#102 0.15x at 24 h, the decision 86 reading; #111 Bre-X IG 5 at 9.3 h, 0.21x), even though #111 followed every 23 Dec instruction (188 words, 71 s, outcome and a number in frame 1, twist at 48%). Length and twist position alone are not the problem. The format that wins on Instagram this week is "your gold" (#109 slot 8 IG 145 at 12 h, 5.0x its day; #94 327; #112 150 at 1.8 h).
+2. **A49: keep 150 to 180 words and the twist before word 90.** Why: one reel at that length (#111) is not enough to change it again; the 24 h reading on 25 Dec will say more.
+3. **A50: keep the 19 s line (the sentence a viewer who leaves at 19 s heard last) and record it in the JSON as "line_at_19s".** Why: the channel's newest average view duration is 18 s (40.3%); no per-reel retention exists, so this line is the only proxy we have.
 
-Note for both: on 22 Dec slot 9 posted to Instagram 2.7 h after slot 8, and both evening reels collapsed there (#100 12, #102 9). A48 watches whether that repeats on 23 Dec (possible Instagram crowding, 5 posts a day).
+Note: slot 9 posts at 22:30 Dhaka, the latest post of the day, and is weak on Instagram two of two. The same Instagram position did not hurt slot 8 on 23 Dec (#109 145), so the subject and the first frame are the stronger suspects, but the late hour cannot be ruled out. The CEO's 25 Dec decision uses the 24 h table in ops/viral/scoreboard.md.
 
 ## What wins (evidence from slots 1 to 8 until story reels have data)
 - **A named person with an impossible number, told as a story from the first line:** #30 Atahualpa 1,152 YT; #34 Gold Rush founder 174 IG.
