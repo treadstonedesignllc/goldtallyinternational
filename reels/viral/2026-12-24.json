@@ -1,0 +1,486 @@
+{
+ "id": "viral-2026-12-24",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "viral",
+ "slot": 8,
+ "music": "drive",
+ "title": "Your gold's 925 stamp means silver",
+ "lesson": "925 is the mark for sterling silver: 925 parts per thousand pure silver (FTC). 92.5% is not a standard gold purity, so a 925 stamp on a gold-coloured piece most likely refers to a silver core under a gold coating. In the US, gold vermeil is sterling silver plated with gold of at least 10 karat, at least 2.5 microns thick (16 CFR 23.4), thinner than the finest human hair (17 microns). Real gold is marked with its karat, such as 14K or 18K.",
+ "surprise": "The 925 on a gold-coloured chain is a silver mark, and the gold over it only has to be 2.5 microns thick to be called vermeil in the US: thinner than the finest human hair.",
+ "on_screen_hook": "Your gold's 925 stamp means silver",
+ "words": 100,
+ "reveal_at_word": 63,
+ "planned_seconds": "about 33 at 3.0 words a second (playbook 24 Dec), 32 to 35 with holds",
+ "hook_scores": [
+  {
+   "n": 1,
+   "hook": "Your gold's 925 stamp means silver.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 5,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 5,
+   "total": 30,
+   "usable": true,
+   "pick": true,
+   "note": "Pick. A statement about the mark itself, exactly true (FTC: 925 = 925 parts per thousand pure silver). Payoff shows the silver core, the thin coat and what real gold marks say."
+  },
+  {
+   "n": 2,
+   "hook": "Your 925 gold is silver.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 5,
+   "truth": 4,
+   "worldwide": 5,
+   "visual": 5,
+   "total": 29,
+   "usable": false,
+   "note": "truth 4: says the whole piece is silver; it is silver under a gold coat"
+  },
+  {
+   "n": 3,
+   "hook": "Your gold chain says 925? It's silver.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 5,
+   "truth": 4,
+   "worldwide": 5,
+   "visual": 5,
+   "total": 29,
+   "usable": false,
+   "note": "truth 4: same overreach as 2"
+  },
+  {
+   "n": 4,
+   "hook": "Your gold says 925? Look closer.",
+   "shock": 3,
+   "curiosity": 5,
+   "clarity": 3,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 25,
+   "usable": true,
+   "note": "clarity 3: does not say what 925 means"
+  },
+  {
+   "n": 5,
+   "hook": "925 on gold isn't a gold number.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 4,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 26,
+   "usable": true,
+   "note": "total 26, usable, but weaker than 1 and no 'Your'"
+  },
+  {
+   "n": 6,
+   "hook": "Your gold may be thinner than a hair.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 4,
+   "truth": 3,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 26,
+   "usable": false,
+   "note": "truth 3: 2.5 microns is the vermeil minimum only; no thickness is known for the viewer's piece"
+  },
+  {
+   "n": 7,
+   "hook": "Your gold is fake if it says 925.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 5,
+   "truth": 1,
+   "worldwide": 5,
+   "visual": 5,
+   "total": 26,
+   "usable": false,
+   "note": "truth 1: vermeil is a legal, honest product; the brief bans 'fake'"
+  },
+  {
+   "n": 8,
+   "hook": "Your gold chain is 92.5% silver.",
+   "shock": 5,
+   "curiosity": 4,
+   "clarity": 4,
+   "truth": 3,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 25,
+   "usable": false,
+   "note": "truth 3: true only for a 925 piece, and the gold coat changes the share"
+  },
+  {
+   "n": 9,
+   "hook": "The 925 stamp nobody explains.",
+   "shock": 3,
+   "curiosity": 5,
+   "clarity": 2,
+   "truth": 5,
+   "worldwide": 4,
+   "visual": 3,
+   "total": 22,
+   "usable": false,
+   "note": "clarity 2: vague"
+  },
+  {
+   "n": 10,
+   "hook": "925 means silver. Check your gold.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 5,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 27,
+   "usable": true,
+   "note": "total 27, usable; a command, not a statement"
+  },
+  {
+   "n": 11,
+   "hook": "Gold can be thinner than a human hair. Legally.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 4,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 26,
+   "usable": true,
+   "note": "total 26, usable; vermeil 2.5 microns is true, but loses the viewer's own stamp"
+  },
+  {
+   "n": 12,
+   "hook": "Your gold coat may be 2.5 microns.",
+   "shock": 3,
+   "curiosity": 3,
+   "clarity": 2,
+   "truth": 4,
+   "worldwide": 4,
+   "visual": 3,
+   "total": 19,
+   "usable": false,
+   "note": "truth 4 and clarity 2: 'may be' and microns mean little in 2 seconds"
+  },
+  {
+   "n": 13,
+   "hook": "92.5% isn't a gold purity. Check yours.",
+   "shock": 3,
+   "curiosity": 4,
+   "clarity": 3,
+   "truth": 5,
+   "worldwide": 4,
+   "visual": 3,
+   "total": 22,
+   "usable": false,
+   "note": "total 22: too technical for frame 1"
+  },
+  {
+   "n": 14,
+   "hook": "Your gold is hiding silver.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 4,
+   "truth": 4,
+   "worldwide": 5,
+   "visual": 5,
+   "total": 28,
+   "usable": false,
+   "note": "truth 4: true only for 925 pieces; reads as all gold"
+  },
+  {
+   "n": 15,
+   "hook": "Real gold never says 925.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 4,
+   "truth": 4,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 25,
+   "usable": false,
+   "note": "truth 4: Jewelry Notes says 'chances are', not never"
+  }
+ ],
+ "chosen_hook": {
+  "n": 1,
+  "hook": "Your gold's 925 stamp means silver.",
+  "total": 30,
+  "truth": 5
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "shop",
+   "camera": "punch",
+   "prop": {
+    "type": "ring",
+    "pos": "right"
+   },
+   "title": "Your gold's 925 stamp means silver",
+   "highlight": [
+    "925",
+    "silver"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "925",
+     "s": "impact"
+    },
+    {
+     "at": "gold.",
+     "s": "whoosh2"
+    },
+    {
+     "at": "Silver!",
+     "s": "impact"
+    }
+   ],
+   "say": "Your gold's 925 stamp means silver. Not gold. Silver!",
+   "visual_note": "NEW VISUAL, frame 1, no build-up: a shiny gold chain clasp (replace the ring prop with a gold chain and its little tag) under a jeweller's magnifier, the tiny stamp '925' glowing on the tag, Tally pointing. On 'Silver!' the glow on the 925 flips from gold to cool silver (hard hit). On-screen hook from the first frame: 'Your gold's 925 stamp means silver'."
+  },
+  {
+   "type": "statement",
+   "kicker": "What 925 really means",
+   "text": "925 parts in 1,000: pure silver",
+   "highlight": [
+    "silver"
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "sterling",
+     "s": "whoosh"
+    },
+    {
+     "at": "1,000",
+     "s": "impact"
+    }
+   ],
+   "say": "925 is the mark for sterling silver. 925 parts in every 1,000 are pure silver.",
+   "visual_note": "A 10 by 10 grid of tiny squares fills with silver up to 92.5% on '1,000' (hard hit); the last 7.5% stays dark grey, labelled 'other metals'."
+  },
+  {
+   "type": "statement",
+   "kicker": "Gold karats don't land there",
+   "text": "92.5% isn't a standard gold purity",
+   "highlight": [
+    "isn't"
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "shrug",
+    "emote": "question"
+   },
+   "sfx": [
+    {
+     "at": "isn't",
+     "s": "impact"
+    },
+    {
+     "at": "gold?",
+     "s": "pop"
+    }
+   ],
+   "say": "And 92.5% isn't even a standard gold purity. So where's the gold?",
+   "visual_note": "A row of gold purity cards slides past (18K 750, 22K 917, 24K 999); a '92.5%' card tries to slot in between and bounces off with a buzz."
+  },
+  {
+   "type": "story",
+   "setting": "lab",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "surprised",
+     "pose": "explain"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "coating",
+     "s": "whoosh"
+    },
+    {
+     "at": "silver.",
+     "s": "ding"
+    }
+   ],
+   "say": "On a gold-coloured 925 piece, it's most likely just a coating over the silver.",
+   "visual_note": "NEW VISUAL: the chain link slices open like a cross-section: a thick silver-grey core with a thin gold skin round it; on 'coating' the skin glints, on 'silver' a '92.5% SILVER' label rises from the core. Say 'most likely' on screen too if any text is added; never label it 'fake'."
+  },
+  {
+   "type": "number",
+   "label": "US minimum gold coat on vermeil (gold over sterling silver)",
+   "value": 2.5,
+   "suffix": " microns",
+   "sub": "thinner than the finest human hair",
+   "cue": "2.5",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "In",
+     "s": "riser"
+    },
+    {
+     "at": "2.5",
+     "s": "impact"
+    },
+    {
+     "at": "hair!",
+     "s": "impact"
+    }
+   ],
+   "say": "In the US, the gold coat on vermeil only has to be 2.5 microns thick. Thinner than the finest human hair!",
+   "visual_note": "NEW VISUAL: a zoom ruler: a human hair rolls in beside the gold layer on 'hair!'; the hair is about seven times wider than the gold skin (finest hair 17 microns vs 2.5). Label the 2.5 as 'minimum for vermeil', never as the viewer's piece."
+  },
+  {
+   "type": "statement",
+   "kicker": "Check your stamp",
+   "text": "14K or 18K = gold   925 = silver",
+   "highlight": [
+    "925"
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point",
+    "emote": "idea"
+   },
+   "sfx": [
+    {
+     "at": "karat,",
+     "s": "pop"
+    },
+    {
+     "at": "18K.",
+     "s": "coin"
+    },
+    {
+     "at": "stamp.",
+     "s": "whoosh"
+    },
+    {
+     "at": "underneath.",
+     "s": "impact"
+    }
+   ],
+   "say": "Real gold shows its karat, like 14K or 18K. So check your stamp. If it says 925, now you know what's underneath.",
+   "visual_note": "Stamp cards drop in: 14K and 18K light up gold, 925 turns silver-grey. On 'underneath' the magnifier slides back onto the chain tag with its 925 stamp: the same shot as frame 1, so the cut loops straight into the hook."
+  },
+  {
+   "type": "end",
+   "line": "925 is the sterling silver mark",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "title_options": [
+  {
+   "text": "Your gold's 925 stamp means silver",
+   "pick": true
+  },
+  {
+   "text": "925 on your gold? That number is about silver"
+  },
+  {
+   "text": "Gold thinner than a human hair, legally"
+  }
+ ],
+ "caption_options": [
+  {
+   "text": "Your gold's 925 stamp means silver.\n925 is the mark for sterling silver: 925 parts in every 1,000 are pure silver. 92.5% isn't a standard gold purity, so on a gold-coloured piece the gold is most likely a coating over silver. In the US, gold over sterling silver can be sold as vermeil when the gold is at least 10 karat and at least 2.5 microns thick, thinner than the finest human hair. That's a legal product when it's sold as what it is. Real gold is marked with its karat, like 14K or 18K.\nCheck yours: 925, or a gold number?",
+   "pick": true
+  },
+  {
+   "text": "925 on your gold is a silver mark, not a gold one.\nSterling silver is 92.5% pure silver, and 925 means 925 parts per thousand. On gold-coloured jewelry, the gold is most likely a thin coat over the silver. Gold karat marks look like 14K or 18K.\nWhat does your stamp say?"
+  },
+  {
+   "text": "Your gold chain's 925 stamp is about the silver underneath.\nThe FTC says 925 marks silver that is 925 parts per thousand pure. Vermeil, gold over sterling silver, only needs 2.5 microns of gold in the US.\nYes or no: does yours say 925?"
+  }
+ ],
+ "hashtag_options": [
+  {
+   "tags": [
+    "#gold",
+    "#925",
+    "#goldjewelry",
+    "#sterlingsilver"
+   ],
+   "pick": true
+  },
+  {
+   "tags": [
+    "#gold",
+    "#jewelry",
+    "#vermeil",
+    "#didyouknow"
+   ]
+  },
+  {
+   "tags": [
+    "#gold",
+    "#goldchain",
+    "#925silver",
+    "#jewelrytips",
+    "#goldfacts"
+   ]
+  }
+ ],
+ "caption": "Your gold's 925 stamp means silver.\n925 is the mark for sterling silver: 925 parts in every 1,000 are pure silver. 92.5% isn't a standard gold purity, so on a gold-coloured piece the gold is most likely a coating over silver. In the US, gold over sterling silver can be sold as vermeil when the gold is at least 10 karat and at least 2.5 microns thick, thinner than the finest human hair. That's a legal product when it's sold as what it is. Real gold is marked with its karat, like 14K or 18K.\nCheck yours: 925, or a gold number?",
+ "hashtags": [
+  "#gold",
+  "#925",
+  "#goldjewelry",
+  "#sterlingsilver"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-plated-vs-gold-filled-vs-vermeil/?utm_source=instagram&utm_medium=social&utm_campaign=tally-925-silver",
+ "sources": [
+  "FTC Consumer Advice, 'Buying Platinum, Gold, and Silver Jewelry' (page modified 9 Dec 2025, opened by A46 24 Dec 2026): \"The words “silver,” “sterling,” and “sterling silver” describe products that contain 92.5% pure silver.\"; \"Silver products are sometimes marked 925, which means that 925 parts per thousand are pure silver.\"; \"Vermeil is a special type of gold-plated product with a base of sterling silver coated or plated with gold.\"; \"When you shop for gold jewelry, look for the karat quality mark.\"; \"A piece marked 14K gold is 14 parts gold mixed with 10 parts of another metal.\" https://consumer.ftc.gov/node/298625",
+  "16 CFR 23.4, FTC Jewelry Guides, 'Misuse of the word vermeil' (Cornell LII, opened 24 Dec 2026): vermeil = \"a base of sterling silver coated or plated on all significant surfaces with gold, or gold alloy of not less than 10 karat fineness\" with \"a minimum thickness throughout equivalent to two and one half (2 1/2) microns (or approximately 100/1,000,000ths of an inch) of fine gold.\" https://www.law.cornell.edu/cfr/text/16/23.4",
+  "Jewelry Notes, 'What Does 925 Mean When Printed on Gold Jewelry?' (opened 24 Dec 2026): \"If you see the number 925 stamped on gold jewelry, chances are that the mark does not refer to the gold content of the piece.\"; \"92.5% is not a standard gold purity value, and it does not correspond to any commonly used karat number.\"; the 925 \"denotes the purity of the underlying silver core, not that of the gold plating.\"; its karat table pairs 18K with 750. https://www.jewelrynotes.com/what-does-a-925-mark-mean-when-stamped-on-gold-jewelry",
+  "BioNumbers ID 106856 (Harvard), 'Diameter of human hair': \"17 to 181 μm\" (opened 24 Dec 2026). 2.5 microns is about a seventh of the finest hair. https://bionumbers.hms.harvard.edu/bionumber.aspx?id=106856"
+ ],
+ "sources_checked": "All four sources opened 24 Dec 2026 by A46 (web fetch); every spoken and on-screen fact matches. Do not say: that a 925 piece is fake, a scam, or that the seller lied (vermeil is legal when sold as vermeil); that the viewer's piece is 2.5 microns thick (that is the US vermeil minimum; plain 'gold plated' has no number); that real gold never carries 925 (source says 'chances are'); 585 for 14K (Jewelry Notes lists 583; not needed); any price or value; anything about selling or buying.",
+ "visual_note": "New visuals: a gold chain with a tag stamped 925 under a magnifier (frame 1 and the loop), a silver-filling 1,000-square grid, gold purity cards rejecting a 92.5% card, a chain cross-section with a thin gold skin over a thick silver core, a zoom ruler with a human hair about seven times wider than the gold layer, and stamp cards (14K, 18K gold; 925 silver). Suggested new scene type 'stamp925' with modes tag, grid, cards, section, hair, check. Hard hits on '925', 'Silver!', '1,000', 'isn't', '2.5' and 'hair!'. Loop: the last story frame (magnifier on the 925 tag) is the same shot as frame 1."
+}
