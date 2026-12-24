@@ -74,7 +74,7 @@ rows = "".join(f'<li><a href="/newsletter/{x["date"]}/"><time datetime="{x["date
                f'<span class="sx-pill sx-neutral">Issue {x["issue"]}</span></a></li>' for x in EDITIONS)
 page("/newsletter/", "The Weekly Gold Tally: weekly gold newsletter archive",
      "Every issue of The Weekly Gold Tally: the week's gold market recap with sources, the most useful new guides and tools, with no predictions and no advice.",
-     f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>{NAME}</h1><p class="lede">A short weekly round-up from {BRAND}, published here every Thursday: what moved gold in the week, with sources, and the new guides and tools worth your time. No predictions and no advice.</p></div></div></section>
+     f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>{NAME}</h1><p class="lede">A short weekly round-up from {BRAND}, published here on Thursdays when an issue is ready: what moved gold in the week, with sources, and the new guides and tools worth your time. No predictions and no advice.</p></div></div></section>
 <section class="band"><div class="wrap narrow"><ul class="rep-list">{rows}</ul>
 <div class="prose mt2"><h2>How to follow it</h2>
 <p>Each issue is published on this page first. Email delivery has not started yet, so there is nothing to sign up for. New guides also appear in our <a href="/guides/feed.xml">guides feed</a>, and the <a href="/gold-market-report/">daily market reports</a> cover each trading day.</p>
