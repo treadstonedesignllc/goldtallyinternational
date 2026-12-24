@@ -9,3 +9,12 @@
 /privacy/
 /guides/bringing-gold-to-nepal/
 /guides/gold-rate-in-dhaka-today/
+# Added 24 Dec 2026 (P1 202612240140 from A31): oldest unseen new pages (live 18 to 20 Dec) plus one indexed control.
+/guides/bringing-gold-to-sri-lanka/
+/guides/bringing-gold-to-the-philippines/
+/guides/gold-rate-in-bangalore-today/
+/guides/vori-to-gram/
+/guides/leaving-saudi-arabia-with-gold/
+/guides/how-to-store-gold-in-a-bank-locker/
+/guides/bringing-gold-to-kenya/
+/guides/bringing-gold-to-bangladesh/

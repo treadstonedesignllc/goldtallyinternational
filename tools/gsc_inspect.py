@@ -30,17 +30,21 @@ def done(obj, msg):
     sys.exit(0)
 
 
-if "--force" not in sys.argv and JS.exists():
-    try:
-        if json.loads(JS.read_text()).get("checked_at", "")[:10] == today and json.loads(JS.read_text()).get("status") == "ok":
-            print("inspection: already ran today"); sys.exit(0)
-    except ValueError:
-        pass
-
 paths = [l.split("#")[0].strip() for l in LIST.read_text().splitlines()] if LIST.exists() else []
 paths = [p for p in paths if p.startswith("/")][:40]
 if not paths:
     print("inspection: no URLs"); sys.exit(0)
+
+# Skip when today's run already covered every listed URL. A URL added to the list later in the day
+# triggers one more run at the next pull (A34, 24 Dec), so a same-day watch-list request is not lost.
+if "--force" not in sys.argv and JS.exists():
+    try:
+        prev = json.loads(JS.read_text())
+        seen = {r.get("url") for r in prev.get("results", [])}
+        if prev.get("checked_at", "")[:10] == today and prev.get("status") == "ok" and set(paths) <= seen:
+            print("inspection: already ran today"); sys.exit(0)
+    except ValueError:
+        pass
 
 try:
     import google.auth
