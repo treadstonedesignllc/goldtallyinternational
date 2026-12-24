@@ -1,1 +1,335 @@
-{}
+{
+ "id": "sample-119",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "slot": 3,
+ "music": "rise",
+ "title": "A golden hare was buried in England. Its finder gave a false name",
+ "lesson": "In 1979 the artist Kit Williams made an 18 carat gold hare set with a ruby and turquoises, sealed it in a clay casket with wax to evade metal detectors, and buried it in Ampthill Park, Bedfordshire, by a cross for Catherine of Aragon. The clues were in his picture book Masquerade: lines from each animal's eye through its longest finger or toe point to letters in the border. In 1982 'Ken Thomas' dug it up; in 1988 a newspaper revealed that was a false name for Dugald Thompson and found a link to Williams' former girlfriend.",
+ "surprise": "The winner of Britain's most famous book treasure hunt used a false name, and a newspaper later found a link to the artist's former girlfriend.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "goldfield",
+   "camera": "punch",
+   "title": "A buried golden hare. A finder with a false name.",
+   "highlight": [
+    "golden",
+    "hare.",
+    "false",
+    "name."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "expr": "surprised",
+     "pose": "point",
+     "pos": "right"
+    }
+   ],
+   "prop": {
+    "type": "goldhare",
+    "pos": "left",
+    "size": 470,
+    "bury_cue": "buried",
+    "name_cue": "finder",
+    "false_cue": "false"
+   },
+   "instant": true,
+   "sfx": [
+    {
+     "at": "artist",
+     "s": "whoosh"
+    },
+    {
+     "at": "buried",
+     "s": "impact"
+    },
+    {
+     "at": "finder",
+     "s": "pop"
+    },
+    {
+     "at": "false",
+     "s": "impact"
+    },
+    {
+     "at": "name.",
+     "s": "ding"
+    }
+   ],
+   "say": "An artist buried a golden hare in England. Its finder gave a false name."
+  },
+  {
+   "type": "hare",
+   "mode": "make",
+   "title": "The golden hare",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "artist_cue": "Williams",
+   "gold_cue": "eighteen",
+   "ruby_cue": "ruby",
+   "turq_cue": "turquoises.",
+   "sfx": [
+    {
+     "at": "who",
+     "s": "whoosh"
+    },
+    {
+     "at": "Williams",
+     "s": "pop"
+    },
+    {
+     "at": "eighteen",
+     "s": "coin"
+    },
+    {
+     "at": "ruby",
+     "s": "ding"
+    },
+    {
+     "at": "turquoises.",
+     "s": "pop"
+    }
+   ],
+   "say": "So who found it? First, the hare. Kit Williams made it from eighteen carat gold, with a ruby and turquoises."
+  },
+  {
+   "type": "hare",
+   "mode": "bury",
+   "title": "Buried at night",
+   "riser": true,
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "date_cue": "August",
+   "casket_cue": "casket",
+   "wax_cue": "wax,",
+   "detector_cue": "detectors.",
+   "sfx": [
+    {
+     "at": "August",
+     "s": "whoosh"
+    },
+    {
+     "at": "casket",
+     "s": "impact"
+    },
+    {
+     "at": "wax,",
+     "s": "pop"
+    },
+    {
+     "at": "detectors.",
+     "s": "ding"
+    }
+   ],
+   "say": "One August night in 1979, he buried it in a clay casket, sealed with wax, to fool metal detectors."
+  },
+  {
+   "type": "hare",
+   "mode": "book",
+   "title": "The clues",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "point"
+   },
+   "book_cue": "Masquerade.",
+   "eye_cue": "eye,",
+   "finger_cue": "finger,",
+   "letter_cue": "border.",
+   "sfx": [
+    {
+     "at": "Masquerade.",
+     "s": "pop"
+    },
+    {
+     "at": "eye,",
+     "s": "whoosh"
+    },
+    {
+     "at": "finger,",
+     "s": "whoosh2"
+    },
+    {
+     "at": "border.",
+     "s": "ding"
+    }
+   ],
+   "say": "The clues? Hidden in his picture book, Masquerade. Draw a line from each animal's eye, through its longest finger, to a letter in the border."
+  },
+  {
+   "type": "hare",
+   "mode": "hunt",
+   "title": "The great hunt",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "copies_cue": "million",
+   "holes_cue": "thousands",
+   "sfx": [
+    {
+     "at": "million",
+     "s": "coin"
+    },
+    {
+     "at": "thousands",
+     "s": "whoosh2"
+    },
+    {
+     "at": "holes.",
+     "s": "pop"
+    }
+   ],
+   "say": "It sold over a million copies. Treasure hunters dug thousands of holes."
+  },
+  {
+   "type": "hare",
+   "mode": "found",
+   "title": "Found",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "date_cue": "1982,",
+   "name_cue": "Thomas",
+   "dig_cue": "dug",
+   "park_cue": "Ampthill",
+   "sfx": [
+    {
+     "at": "1982,",
+     "s": "whoosh"
+    },
+    {
+     "at": "Thomas",
+     "s": "pop"
+    },
+    {
+     "at": "dug",
+     "s": "impact"
+    },
+    {
+     "at": "Ampthill",
+     "s": "ding"
+    }
+   ],
+   "say": "In 1982, a man called Ken Thomas dug it up, beside a stone cross in Ampthill Park."
+  },
+  {
+   "type": "hare",
+   "mode": "twist",
+   "title": "The twist",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "date_cue": "1988,",
+   "paper_cue": "newspaper",
+   "false_cue": "false",
+   "link_cue": "link",
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "whoosh"
+    },
+    {
+     "at": "newspaper",
+     "s": "impact"
+    },
+    {
+     "at": "false",
+     "s": "impact"
+    },
+    {
+     "at": "link",
+     "s": "whoosh2"
+    },
+    {
+     "at": "girlfriend.",
+     "s": "ding"
+    }
+   ],
+   "say": "Here's the twist. In 1988, a newspaper revealed Ken Thomas was a false name, and found a link to the artist's former girlfriend."
+  },
+  {
+   "type": "hare",
+   "mode": "sold",
+   "title": "The verdict",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "shrug"
+   },
+   "quote_cue": "tarnished",
+   "sold_cue": "auction",
+   "price_cue": "thirty",
+   "sfx": [
+    {
+     "at": "tarnished",
+     "s": "impact"
+    },
+    {
+     "at": "auction",
+     "s": "impact"
+    },
+    {
+     "at": "thirty",
+     "s": "coin"
+    },
+    {
+     "at": "pounds.",
+     "s": "ding"
+    }
+   ],
+   "say": "Kit Williams said it tarnished Masquerade. That same year, the hare sold at auction for thirty one thousand nine hundred pounds.",
+   "hold": 1.0
+  },
+  {
+   "type": "end",
+   "line": "The golden hare's finder had a false name.",
+   "cta": "Follow for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "An artist buried a golden hare in England. Its finder gave a false name.\n\nIn 1979 the artist Kit Williams made a hare of 18 carat gold, set with a ruby and turquoises. One August night he sealed it in a clay casket with wax, to fool metal detectors, and buried it in Ampthill Park, Bedfordshire, beside a stone cross for Catherine of Aragon. TV quizmaster Bamber Gascoigne was his only witness. The clues were hidden in his picture book, Masquerade: draw a line from each animal's eye, through its longest finger or toe, to a letter in the border. The book sold over a million copies, and treasure hunters dug thousands of holes. In 1982 a man called Ken Thomas dug the hare up. In 1988 a newspaper revealed that Ken Thomas was a false name, and found a link to the artist's former girlfriend. Kit Williams said: \"This tarnishes Masquerade.\" That same year the hare sold at auction for £31,900.\n\nWould you have solved the book?\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#treasurehunt",
+  "#goldenhare",
+  "#history",
+  "#didyouknow",
+  "#goldfacts"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-karats-explained/?utm_source=instagram&utm_medium=social&utm_campaign=tally-golden-hare",
+ "sources": [
+  "Wikipedia, Masquerade (book) (https://en.wikipedia.org/wiki/Masquerade_(book)): written and illustrated by Kit Williams, published 20 September 1979; hare of 18-carat gold and precious stones (The Sunday Times: seven ounces of gold, five turquoises, two citrines and one ruby); placed in a ceramic hare-shaped casket; buried on the night of 7 to 8 August 1979 near the cross for Catherine of Aragon in Ampthill Park, with Bamber Gascoigne; a line drawn from each person or animal's eye through the longest digit to the border letters; eventually sold over a million copies worldwide; searchers dug up public and private property; Ken Thomas declared the winner in 1982; in 1988 a newspaper investigation revealed Dugald Thompson was Ken Thomas, and a link to Kit Williams' former girlfriend; Williams in the Sunday Times: 'This tarnishes Masquerade'; sold for £31,900 at Sotheby's on 5 December 1988",
+  "Sotheby's, The Masquerade Hare, Fine Jewelry, November 2025 (https://www.sothebys.com/en/buy/auction/2025/fine-jewelry-l25051/the-masquerade-hare): buried on the night of 7th August 1979 with Bamber Gascoigne as sole witness; terracotta casket sealed in wax to evade the reach of metal detectors; UK hallmark for 18 carat gold, ruby eye, turquoise; provenance Sotheby's London, 5 December 1988, lot 498",
+  "AOL / PA, Treasure hunt golden hare sold for £82k at auction (https://www.aol.com/articles/treasure-hunt-golden-hare-sold-143934522.html): 18-carat gold jewel buried in Ampthill Park, Bedfordshire, with Bamber Gascoigne as the sole witness, in a terracotta casket sealed with wax to evade metal detectors; uncovered by Dugald Thompson under the fake name Ken Thomas; a link between Mr Thomas and Mr Williams' ex-girlfriend",
+  "Just Collecting, Masquerade hare makes over £82,000 (https://news.justcollecting.com/masquerade-hare-treasure-hunt-prize-makes-over-82000-in-auction/): hare of 18-karat gold; the book caused thousands of holes to be dug; sold in 1988 for £31,900 at auction"
+ ]
+}

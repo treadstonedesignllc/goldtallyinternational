@@ -644,6 +644,29 @@ function goOwl(id, kind) {
       Array.from({ length: 16 }, (_, k) => { const a = k / 8 * Math.PI, side = k < 8 ? -46 : 46; return `<path class="godia" d="M0 -6 L5 0 L0 6 L-5 0Z" fill="#E8F6FF" stroke="#7FB8E0" stroke-width="1.5" transform="translate(${(side + Math.cos(a) * 44).toFixed(1)} ${(-200 + Math.sin(a) * 44).toFixed(1)})"/>`; }).join("")) +
     `<path d="M-16 -168 L16 -168 L0 -136Z" fill="${cp ? "#4E483C" : "#C9962E"}" stroke="${S}" stroke-width="5" stroke-linejoin="round"/>`;
 }
+/* ---------- golden hare (119.json, the Masquerade hunt): an original cartoon hare, NOT Kit Williams' jewel. Sitting, facing right, feet at 0,0, about 400 tall with the ears, about 360 wide.
+   kind "gold": gold body, red ruby eye (class ghruby), small turquoise cabochons (class ghturq); kind "clay": the same shape as a plain terracotta casket with a lid line, no gems ---------- */
+function ghHareGrads(id) {
+  const lg = (k, a, b, c) => `<linearGradient id="${id}${k}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${a}"/><stop offset=".55" stop-color="${b}"/><stop offset="1" stop-color="${c}"/></linearGradient>`;
+  return lg("g", "#FFF0B8", "#F0C75A", "#B07D22") + lg("c", "#E09A6A", "#B8643A", "#7E3E1E");
+}
+function ghHare(id, kind) {
+  const cl = kind === "clay", B = `url(#${id}${cl ? "c" : "g"})`, S = cl ? "#5A2A12" : "#7A5210";
+  return `<path d="M70 -232 Q34 -350 58 -404 Q100 -366 106 -246Z" fill="${B}" stroke="${S}" stroke-width="7" stroke-linejoin="round"/>` +
+    `<path d="M104 -240 Q112 -372 150 -398 Q166 -330 134 -236Z" fill="${B}" stroke="${S}" stroke-width="7" stroke-linejoin="round"/>` +
+    (cl ? "" : `<path d="M66 -260 Q54 -330 64 -372 M114 -258 Q124 -330 144 -370" stroke="#FFF6D2" stroke-width="7" fill="none" opacity=".6" stroke-linecap="round"/>`) +
+    `<circle cx="-170" cy="-104" r="30" fill="${B}" stroke="${S}" stroke-width="6"/>` +
+    `<path d="M-164 -6 Q-190 -120 -108 -170 Q-24 -218 70 -190 Q130 -166 128 -100 L120 -6Z" fill="${B}" stroke="${S}" stroke-width="7" stroke-linejoin="round"/>` +
+    `<path d="M-150 -24 Q-152 -136 -44 -126 Q24 -110 8 -10" stroke="${S}" stroke-width="6" fill="none" opacity=".7"/>` +
+    `<path d="M72 -110 L80 -6 M106 -110 L112 -6" stroke="${S}" stroke-width="6" fill="none" opacity=".7"/>` +
+    `<ellipse cx="124" cy="-206" rx="66" ry="48" fill="${B}" stroke="${S}" stroke-width="7"/>` +
+    `<ellipse cx="-30" cy="-2" rx="150" ry="10" fill="${S}" opacity=".25"/>` +
+    (cl ? `<path d="M-150 -132 Q0 -150 126 -132" stroke="${S}" stroke-width="5" fill="none" stroke-dasharray="14 8"/><circle cx="146" cy="-214" r="9" fill="${S}" opacity=".6"/>` :
+      `<path d="M-120 -150 Q-60 -196 20 -194" stroke="#FFF6D2" stroke-width="9" fill="none" opacity=".55" stroke-linecap="round"/>` +
+      [[-70, -150], [0, -168], [-120, -86], [40, -120]].map(([x, y]) => `<g class="ghturq" transform="translate(${x} ${y})">${[0, 1, 2, 3, 4].map(k => `<circle cx="${(Math.cos(k * 1.2566) * 13).toFixed(1)}" cy="${(Math.sin(k * 1.2566) * 13).toFixed(1)}" r="7" fill="#F0C75A" stroke="${S}" stroke-width="2"/>`).join("")}<circle r="10" fill="#3FC1C0" stroke="#1E7A78" stroke-width="3"/><circle cx="-3" cy="-3" r="3" fill="#E8FFFF"/></g>`).join("") +
+      `<g class="ghruby"><circle cx="146" cy="-216" r="14" fill="#C8102E" stroke="#5A0A14" stroke-width="4"/><circle cx="141" cy="-221" r="4.5" fill="#FFD0D8"/></g>`) +
+    `<path d="M182 -200 Q192 -196 186 -188" stroke="${S}" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M160 -184 Q170 -176 180 -184" stroke="${S}" stroke-width="4" fill="none" stroke-linecap="round" opacity=".8"/>`;
+}
 function edCrownSvg(id, dia) { return edCrownBodySvg(id) + edGemsSvg(dia); }
 // an older, simpler open crown (the medieval one), base centre 0,0
 function edOldCrownSvg(id) {
@@ -1601,6 +1624,15 @@ function prop(type, label) {
         `<g class="tjtag" opacity="0"><rect x="-6" y="62" width="160" height="74" rx="37" fill="#F0C75A" stroke="#7A5210" stroke-width="6"/><text x="74" y="113" text-anchor="middle" font-family="Inter" font-weight="900" font-size="46" fill="#3A2606">GOLD</text></g>` +
         `<g class="tjstamp" opacity="0"><g transform="translate(316 92) rotate(12)"><rect x="-90" y="-40" width="180" height="80" rx="12" fill="#FFFFFF" fill-opacity=".85" stroke="#E5534B" stroke-width="9"/><text y="19" text-anchor="middle" font-family="Inter" font-weight="900" font-size="54" fill="#E5534B">COPY</text></g></g>` +
         `<g class="tjskin" opacity="0"><rect x="10" y="262" width="380" height="68" rx="34" fill="#FFFFFF" stroke="#1B120C" stroke-width="5"/><text x="200" y="308" text-anchor="middle" font-family="Inter" font-weight="900" font-size="38" fill="#1B120C">THIN GOLD SKIN</text></g>`;
+    })(),
+    goldhare: (() => { // hook prop (119.json): see the hare block in template.html. The golden hare (ghHare) glows on a grassy mound at night; on bury_cue it sinks into the mound; on name_cue a KEN THOMAS name tag pops and a red FALSE NAME stamp slams across it
+      return `<defs>${ghHareGrads("pgh")}<radialGradient id="pghh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".85"/><stop offset="1" stop-color="#FFC93A" stop-opacity="0"/></radialGradient><clipPath id="pghclip"><path d="M-100 -400 L500 -400 L500 318 Q200 290 -100 318Z"/></clipPath></defs>` +
+        `<ellipse class="ghglow" cx="200" cy="200" rx="190" ry="180" fill="url(#pghh)" opacity=".6"/>` +
+        `<g clip-path="url(#pghclip)"><g class="ghobj"><g transform="translate(190 322) scale(.72)">${ghHare("pgh", "gold")}</g></g></g>` +
+        `<path d="M20 330 Q200 290 380 330 Q400 370 380 392 L20 392 Q0 370 20 330Z" fill="#6A4A2E" stroke="#3A2414" stroke-width="6"/><path d="M28 328 Q200 286 372 328" stroke="#4E8A3A" stroke-width="16" fill="none" stroke-linecap="round"/>` + Array.from({ length: 10 }, (_, k) => `<circle cx="${50 + (k * 61) % 300}" cy="${348 + (k * 37) % 36}" r="${4 + k % 3 * 2}" fill="#8A6440"/>`).join("") +
+        `<g class="ghdirt" opacity="0"><path d="M110 318 Q200 266 290 318Z" fill="#7A5634" stroke="#3A2414" stroke-width="5"/></g>` +
+        `<g class="ghname" opacity="0"><rect x="60" y="20" width="280" height="96" rx="20" fill="#FFFFFF" stroke="#1B120C" stroke-width="6"/><text x="200" y="52" text-anchor="middle" font-family="Inter" font-weight="700" font-size="24" fill="#8A5E12">THE FINDER</text><text x="200" y="96" text-anchor="middle" font-family="Inter" font-weight="900" font-size="40" fill="#1B120C">Ken Thomas</text></g>` +
+        `<g class="ghfalse" opacity="0"><g transform="translate(200 68) rotate(-10)"><rect x="-150" y="-38" width="300" height="76" rx="12" fill="#FFFFFF" fill-opacity=".85" stroke="#E5534B" stroke-width="9"/><text y="17" text-anchor="middle" font-family="Inter" font-weight="900" font-size="46" fill="#E5534B">FALSE NAME</text></g></g>`;
     })(),
     goldowl: (() => { // hook prop (117.json): see the owl block in template.html. The gold owl glows on a grassy mound; on hide_cue it sinks into the mound and a red ? pops; on years_cue a 31 YEARS tag pops and a spade digs beside the mound
       return `<defs>${goOwlGrads("pgo")}<radialGradient id="pgoh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".85"/><stop offset="1" stop-color="#FFC93A" stop-opacity="0"/></radialGradient><clipPath id="pgoclip"><path d="M-100 -400 L500 -400 L500 318 Q200 290 -100 318Z"/></clipPath></defs>` +
