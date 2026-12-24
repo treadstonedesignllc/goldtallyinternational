@@ -3,18 +3,18 @@
   "BD": {
     "currency": "BDT",
     "body": "Bangladesh Jewellers Association (BAJUS)",
-    "source_url": "https://bdnews24.com/business/d4densjcw1",
+    "source_url": "https://en.prothomalo.com/business/local/fco8gknwuh",
     "sources": [
-      "https://bdnews24.com/business/d4densjcw1",
-      "https://www.dhakatribune.com/bangladesh/428256/gold-gets-cheaper-by-tk3-149-a-bhori"
+      "https://en.prothomalo.com/business/local/fco8gknwuh",
+      "https://www.dhakatribune.com/business/428430/gold-prices-rise-by-tk1-526-per-bhori"
     ],
-    "announced": "2026-12-22",
-    "updated": "2026-12-22T19:40:00Z",
+    "announced": "2026-12-24",
+    "updated": "2026-12-24T17:20:00Z",
     "gold": {
-      "22": 17190,
-      "21": 16420,
-      "18": 14105,
-      "trad": 11495
+      "22": 17325,
+      "21": 16545,
+      "18": 14215,
+      "trad": 11585
     },
     "silver": {
       "22": 275,

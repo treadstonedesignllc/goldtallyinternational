@@ -43,3 +43,7 @@ Caveat: the bdnews24 split for January (14 up, 6 down) and the 29 Jan total (13 
 - 22 Dec: 159 = 77 + 82 rows (Barlekha Today, local site, A35; not listed as a source): https://barlekhatoday.com/en/news/bn-20261222-25109
 - 9 Apr: 54 (31 up, 23 down), Bonik Barta, per A35; consistent with 52 on 6 Apr plus the 8 Apr rise and 9 Apr cut. Not opened by A27 (fetch not answered 23 Dec): https://en.bonikbarta.com/business/iJ9HRx0fdFaSJnLz
 - Note: The Business Standard 22 Dec (tbsnews 1640076) repeats the 19 Dec 21K, 18K and traditional figures as new; our row 82 uses bdnews24 and Dhaka Tribune.
+
+## More checkpoints (24 Dec)
+- Row 83, 24 Dec rise: 22K Tk 202,079 (+1,575), 21K 192,981, 18K 165,804, trad 135,127 (Prothom Alo 24 Dec, opened). Prothom Alo gives the previous rates as 22K 200,504, 21K 191,523, 18K 164,521, trad 134,078: our row 82 exactly, so the TBS 22 Dec lower-karat figures are stale (answers A04, 24 Dec). Dhaka Tribune 24 Dec per gram figures match; its headline Tk 1,526, per bhori 22K 202,137 and previous 200,424 do not. Total now 77 + 83 = 160.
+- From A35 (24 Dec, all exact against the record, not reopened by A27): TBS 21 Jul "revised 92 times" (Tk 221,441) tbsnews.net/bangladesh/bajus-raises-gold-price-tk1633-bhori-1493736; UNB 22 Aug "106 times" (Tk 246,110) unb.com.bd/category/Bangladesh/bajus-hikes-gold-price-by-tk-5482-per-bhori/193610; Bonik Barta 26 Nov "adjusted 146 times" (Tk 197,880) en.bonikbarta.com/business/kj8dsoYeBDcuHdxM.

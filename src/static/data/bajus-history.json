@@ -4,7 +4,7 @@
  "unit": "BDT per bhori (vori), 11.664 g",
  "vat": "Included (fixed Tk 2,500 per bhori since 18 June 2026)",
  "coverage_from": "2026-06-20",
- "checked": "2026-12-22",
+ "checked": "2026-12-24",
  "license": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",
  "credit": "Source: Gold Tally International, https://www.goldtallyinternational.com/guides/bajus-gold-price-history/",
  "rows": [
@@ -1518,6 +1518,26 @@
     }
    ],
    "note": "22K down Tk 3,149 from Tk 203,653 (19 Dec). Effective Tuesday morning, 22 Dec, per bdnews24; no clock time reported. The Business Standard (UNB) report of the same day gives the old 21K, 18K and traditional rates as the new ones; bdnews24 and Dhaka Tribune agree on the figures used here."
+  },
+  {
+   "effective": "2026-12-24",
+   "k22": 202079,
+   "k21": 192981,
+   "k18": 165804,
+   "trad": 135127,
+   "sources": [
+    {
+     "publisher": "Prothom Alo",
+     "title": "Gold prices rise after 2 consecutive cuts, 1 bhori now costs Tk 202,079",
+     "url": "https://en.prothomalo.com/business/local/fco8gknwuh"
+    },
+    {
+     "publisher": "Dhaka Tribune",
+     "title": "Gold prices rise by Tk1,526 per bhori",
+     "url": "https://www.dhakatribune.com/business/428430/gold-prices-rise-by-tk1-526-per-bhori"
+    }
+   ],
+   "note": "22K up Tk 1,575 from Tk 200,504 (22 Dec), per Prothom Alo. Effective Thursday, 24 Dec; no clock time reported (Dhaka Tribune: the pricing committee met at 9 am). Dhaka Tribune's per gram figures (22K Tk 17,325, 21K Tk 16,545, 18K Tk 14,215, traditional Tk 11,585) match Prothom Alo's per bhori figures; its headline Tk 1,526 and per bhori 22K Tk 202,137 do not, so Prothom Alo's figures are used. Silver unchanged."
   }
  ]
 }
