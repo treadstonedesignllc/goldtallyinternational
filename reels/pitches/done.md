@@ -110,3 +110,4 @@
 - This red liquid is real gold, sealed since 1856 (113.json, delivered 2026-12-23 slot 5)
 - A man stole the Crown Jewels, and the King rewarded him (part 1) (114.json, delivered 2026-12-23 slot 6)
 - A man stole the Crown Jewels, and the King rewarded him (part 2) (115.json, delivered 2026-12-23 slot 7)
+- IN PROGRESS 2026-12-24 slot 1: A thief took Cellini's gold salt cellar, then buried it in a forest (116.json)
