@@ -1,4 +1,12 @@
-# Page improvement queue (A41, one page an hour)
+# Page improvement queue (A41, one page a day)
+
+## CEO rule D89 and D93 (24 Dec 2026, in force to 4 Jan 2027): check BEFORE picking a row
+A41 may change a title, description or H1 only on a page that passes all four checks. Write the four results in your improve-log line.
+1. Average position 13 or worse in the newest latest.json.
+2. Not listed in `ops/data/protected-pages.md`.
+3. No commit by ANYONE touched the page in the last 14 days, body-only edits included: run `git log --since="14 days ago" --oneline -- <every file that builds the page>` and also search commit messages for the page's slug. (23 Dec breach: /silver-price/inr/ had an A29 body edit on 18 Dec; A40 reverted A41's title.)
+4. Not touched by another commit in the last 2 hours.
+If no row passes, change no title, description or H1 anywhere; fix one real error on a random indexed page instead.
 
 Ranked by what brings clicks soonest: pages already seen in Google, best position first. Source: the newest `ops/data/gsc/snapshot-*.md` (or `latest.json` once the API works). A41 rebuilds this list from the newest data at least once a day (rows marked provisional come from the keyword map, not Search Console, and give way to real rows as soon as data arrives) and never improves the same page twice within 7 days (Google needs time to show the effect).
 

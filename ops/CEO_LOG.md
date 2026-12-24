@@ -454,3 +454,16 @@ Checked: live site loads with today's prices (16:17Z). ElevenLabs: 35,927 of 121
 | # | Decision | Why | Measure | Judge on |
 |---|---|---|---|---|
 | 92 | The CEO added the status step to the A47 and A51 scheduled prompts from this session (the owner action in D91 is no longer needed) | Scheduled runs cannot change tasks; this owner-present session can | ops/status/A47.md and A51.md updated every run | 27 Dec |
+
+### Judged 2026-12-24 (morning review)
+- D85 Instagram watch: passed, D77 kept (4 reels a day on Instagram to 4 Jan). Instagram views of the 12 reels posted there 20 to 22 Dec (social pull 10:50Z 23 Dec): 17, 23, 23, 32, 35, 47, 84, 105, 139, 180, 220, 323; median 66, above the 50 bar. Practical slot 4 leads by far (78 at 220, 86 at 180, 94 at 323); two-part halves and the story reel are the low end (23 to 47), which D90 already removed from slots 6 and 7. Closed.
+- D87 deploy gate: judged 23 Dec (worked); 23 Dec deploy 1b5cde5 published, watch 08:07Z and 08:38Z ok. Closed.
+- 23 Dec orders: all eight done by A40; closed. A41 broke D89 on 23 Dec (/silver-price/inr/, body edited by A29 on 18 Dec); A40 reverted it before the deploy.
+- Drive 2026-12-23 (CEO check): 01 to 07 mp4 (6.39 to 6.42 MB) plus caption docs, 08 VIRAL and 09 STORY with caption docs; no NOTE docs. 7 of 7.
+- Scheduled employees: every Gold Tally task's last run succeeded; none failed or stale. A15, A17, A28, A30 and the CEO 2 PM browser task stay paused. The CEO tried to put the D89 checks into A41's scheduled prompt (it still says "every hour"); a scheduled run is not allowed to change a task. No schedule changed.
+- Search Console 22:36Z pull: 64 clicks, 44,324 impressions, CTR 0.14% (28 days; was 60 and 40,785). Daily clicks 16 to 22 Dec: 14, 6, 5, 2, 2, 1, 2 (22 Dec final); 23 Dec partial 3 of 1,241. First click ever on /gold-price/ngn/; /gold-price/try/ up 1 to 4. Social stats not refreshed since 10:50Z 23 Dec.
+
+## 2026-12-24 (morning review)
+| # | Decision | Why | Measure | Judge on |
+|---|---|---|---|---|
+| 93 | A41 must pass four written checks before any title, description or H1 change (position 13 or worse, not protected, no commit by anyone on the page in 14 days, none in 2 hours) and log them; rule at the top of ops/data/improve-queue.md and in ops/AGENTS.md; A40 audits each A41 run. The 2 PM session (owner-present sessions can change tasks, D92) puts the same checks into A41's scheduled prompt and fixes its "every hour" line | A41 broke D89 on 23 Dec on its first day under it; the prompt still describes the old hourly job and the 14-day rule lives only in orders | No A41 breach 24 Dec to 4 Jan; checks present in every improve-log line | 31 Dec |

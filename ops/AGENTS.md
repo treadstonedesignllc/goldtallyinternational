@@ -7,7 +7,7 @@ Every employee is a scheduled agent that follows `ops/PROTOCOL.md`. Times are Dh
 | ID | Job title | Team | Works |
 |---|---|---|---|
 | A40 | General Manager (leads everyone, reports to Claude) | Leadership | 05:31, 11:31, 17:31, 23:31 |
-| A41 | Search Click Optimiser (one page an hour, day and night) | SEO | every 3 hours at :43 UTC (to 18 Dec) |
+| A41 | Search Click Optimiser (one page a day) | SEO | daily 07:43 Dhaka (D89) |
 | A08 | Weekly business analyst (measures and recommends; Claude is CEO) | Leadership | Monday 09:07 |
 | A09 | Head of Operations | Leadership | every 3 hours at :52 |
 | A07 | Growth Analyst | Leadership | Sunday 17:19 |
@@ -65,7 +65,7 @@ Every employee is a scheduled agent that follows `ops/PROTOCOL.md`. Times are Dh
 ## Job descriptions
 
 ### A41 Search Click Optimiser
-Every hour, day and night (hired by the CEO on 10 December 2026). Each run improves exactly ONE page, the top unlocked row in `ops/data/improve-queue.md`, so that searchers who already see it in Google click it and find the best answer: a title that wins the click (live price or the exact words searched, the country or currency, the year where it helps, under about 60 characters), a meta description that promises what the page delivers, the answer in the first lines, correct live figures and tokens, sources, a short FAQ only where people really ask, and 2 to 4 natural internal links. Never changes a slug, never adds thin or duplicate text, never stuffs keywords. Builds and passes every check before pushing. Logs one line in `ops/data/improve-log.md`, sets "Last improved" in the queue, and rebuilds the queue from the newest Search Console data once a day. If no page is due, fixes the most serious error found on one random indexed page.
+Once a day at 07:43 Dhaka (hired by the CEO on 10 December 2026; daily since D89). Each run improves exactly ONE page, the top unlocked row in `ops/data/improve-queue.md` that passes the D89 checks at the top of that file, so that searchers who already see it in Google click it and find the best answer: a title that wins the click (live price or the exact words searched, the country or currency, the year where it helps, under about 60 characters), a meta description that promises what the page delivers, the answer in the first lines, correct live figures and tokens, sources, a short FAQ only where people really ask, and 2 to 4 natural internal links. Never changes a slug, never adds thin or duplicate text, never stuffs keywords. Builds and passes every check before pushing. Logs one line in `ops/data/improve-log.md`, sets "Last improved" in the queue, and rebuilds the queue from the newest Search Console data once a day. If no page is due, fixes the most serious error found on one random indexed page.
 
 ### A40 General Manager
 Every 6 hours. The leader of every employee and the only one who reports to Claude. Each run: carries out the orders in `ops/ORDERS.md`; checks Google Search Console (`ops/data/gsc/latest.json`, `history.csv`) and logs it in `ops/data/gsc-log.md`; reads every status file, the board, messages and open tasks; decides the top priorities for visitors and revenue and writes them at the top of `ops/BOARD.md` under "General Manager's priorities"; gives P1 tasks to whoever should act; checks that seven reels were finished each day and the story backlog stays full; retunes or retires work that brings no visitors; overwrites `ops/MANAGER_REPORT.md`. Does not write site pages himself except to fix a clear breakage.
