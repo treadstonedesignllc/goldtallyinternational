@@ -28,15 +28,15 @@
  ],
  "on_screen_hook": "Your toilet, but in solid gold",
  "lesson": "Maurizio Cattelan's America, a working 18 karat gold toilet of about 98 kg used by more than 100,000 people at the Guggenheim, was stolen from Blenheim Palace before dawn on 14 September 2019, two days after it went on show, in a raid of about five minutes that flooded the palace. Michael Jones had visited and photographed it the day before. The gold was never recovered; in 2025 James Sheen got four years and Jones 27 months, and another edition sold at Sotheby's for $12.11 million.",
- "surprise": "The man who took photos on his three-minute turn on the gold toilet came back hours later with the gang that stole it.",
+ "surprise": "The man who checked the lock and photographed a window on his turn at the gold toilet came back hours later with the gang that stole it.",
  "acts": {
   "1": "scenes 1 to 4: the gold toilet, the palace, the artwork, 100,000 users and the three-minute booking",
   "2": "scenes 5 to 10: Jones's visit, the twist (scene 6), the raid, the flood, the melting, the cash photo",
   "3": "scenes 11 to 14: the sentences, the twin at auction, the closing line, sign-off"
  },
- "words": 183,
- "planned_seconds": 70,
- "twist_at_word": 74,
+ "words": 192,
+ "planned_seconds": 74,
+ "twist_at_word": 75,
  "scenes": [
   {
    "type": "story",
@@ -62,12 +62,12 @@
      "s": "coin"
     },
     {
-     "at": "days.",
+     "at": "gone.",
      "s": "impact"
     }
    ],
-   "say": "Your toilet is porcelain. This one is solid gold. And it lasts two days.",
-   "visual_note": "A plain white bathroom toilet morphs into a gleaming gold one under a museum spotlight. On 'two days' a big red calendar shows only two pages left. Tally at the right, wide eyed, pointing at the gold toilet."
+   "say": "Your toilet is porcelain. This one is solid gold. And in two days, it is gone.",
+   "visual_note": "A plain white bathroom toilet morphs into a gleaming gold one under a museum spotlight. On 'gone' a big red calendar shows only two pages left. Tally at the right, wide eyed, pointing at the gold toilet."
   },
   {
    "type": "story",
@@ -87,11 +87,11 @@
      "s": "whoosh"
     },
     {
-     "at": "birthplace.",
+     "at": "Palace.",
      "s": "ding"
     }
    ],
-   "say": "September 2019. Blenheim Palace, England. Winston Churchill's birthplace.",
+   "say": "September 2019. Winston Churchill's birthplace, Blenheim Palace.",
    "visual_note": "A grand baroque palace of golden stone at dusk, flags flying, tourists on the lawn. A small portrait of Churchill as a baby hangs in a hallway. Tally strolls the corridor like a tour guide."
   },
   {
@@ -116,7 +116,7 @@
      "s": "coin"
     }
    ],
-   "say": "On show: America, by Maurizio Cattelan. A working toilet of 98 kilos of eighteen karat gold.",
+   "say": "On show: America, by Maurizio Cattelan. A working toilet. 98 kilos of eighteen karat gold.",
    "visual_note": "A small wood-panelled palace bathroom with velvet rope; the gold toilet glows inside. A plaque reads AMERICA, MAURIZIO CATTELAN. A scale tips to 98 kg. Tally gestures like a game show host."
   },
   {
@@ -125,9 +125,9 @@
    "label": "People who used it in New York",
    "value": 100000,
    "suffix": "+",
-   "sub": "Here, anyone can book three minutes.",
+   "sub": "Anyone can book three minutes.",
    "cue": "100,000",
-   "say": "In New York, over 100,000 people used it. Here, anyone books three minutes.",
+   "say": "In New York, over 100,000 people used it. Here, anyone can book three minutes. And one visitor has other plans.",
    "visual_note": "A long museum queue in New York snakes around a spiral ramp; a counter spins past 100,000. Then a palace sign: 3 MINUTES PER VISIT, with an egg timer. Tally rides the counter, cheering.",
    "with": {
     "who": "tally",
@@ -167,7 +167,7 @@
      "s": "ding"
     }
    ],
-   "say": "Friday the 13th. A man named Michael Jones books his turn. He takes photos. He checks the lock. He studies a window.",
+   "say": "Friday the 13th. Michael Jones takes his turn. He checks the lock. He photographs a window.",
    "visual_note": "Michael Jones (shown, never voiced) in a cap walks out of the gold bathroom smiling, phone raised. Quick close ups: his phone photographing the door lock, then a tall old window. Tally watches him from behind a pillar, uneasy."
   },
   {
@@ -272,7 +272,7 @@
      "s": "pop"
     }
    ],
-   "say": "Police believe it is cut up, melted and sold within hours.",
+   "say": "Police believe it is melted down and sold within hours.",
    "visual_note": "A dim workshop: gold chunks glow orange in a furnace and pour into small rough lumps, which are passed from hand to hand in the dark. Tally watches the lumps disappear one by one."
   },
   {
@@ -339,7 +339,7 @@
    ],
    "sfx": [
     {
-     "at": "another",
+     "at": "one.",
      "s": "whoosh"
     },
     {
@@ -347,7 +347,7 @@
      "s": "coin"
     }
    ],
-   "say": "Cattelan made another. In November 2025, it sells at auction for 12.1 million dollars.",
+   "say": "But Cattelan made more than one. In November 2025, another sells at auction for 12.1 million dollars.",
    "visual_note": "A packed New York auction room; an identical gold toilet on a plinth under spotlights; the auctioneer's hammer comes down as the screen shows $12,110,000. Tally looks from the toilet to the empty plinth image of the stolen one."
   },
   {
@@ -361,12 +361,16 @@
    ],
    "sfx": [
     {
-     "at": "steal.",
+     "at": "steal",
+     "s": "impact"
+    },
+    {
+     "at": "found.",
      "s": "ding"
     }
    ],
-   "say": "Three minutes to sit on it. Five minutes to steal it.",
-   "visual_note": "Split screen: the egg timer from the visitor sign on one side, the 4:50 clock on the other, both running out over the empty hole where the toilet stood. Loops to frame 1. Tally looks at the camera.",
+   "say": "Three minutes to sit on it. Five minutes to steal it. Not one gram has been found.",
+   "visual_note": "Split screen: the egg timer from the visitor sign on one side, the 4:50 clock on the other, both running out over the empty hole where the toilet stood. On 'Not one gram' the hole fills with darkness. Loops to frame 1. Tally looks at the camera.",
    "with": {
     "who": "tally",
     "expr": "thinking",
@@ -397,10 +401,10 @@
    }
   }
  ],
- "caption": "Your toilet is porcelain. This one was solid gold, and it lasted two days.\n\nIn September 2019 Maurizio Cattelan's artwork America, a working toilet made of about 98 kilos of 18 karat gold, went on show at Blenheim Palace in England, Winston Churchill's birthplace. More than 100,000 people had used it at the Guggenheim in New York, and at Blenheim visitors could book three minutes on it. On Friday 13 September, Michael Jones booked a visit, took photos and checked the lock. Before dawn the next day, five men in two stolen vehicles smashed the window he had photographed, ripped the toilet out of the floor and left within about five minutes, flooding the palace. Police believe the gold was melted and sold within hours. None of it has been recovered. In 2025 James Sheen was jailed for four more years and Jones for 27 months. In November 2025 another edition sold at Sotheby's for $12.1 million.\n\nIf you had been the guard at Blenheim that night, what would you have done?",
+ "caption": "Your toilet is porcelain. This one was solid gold, and in two days it was gone.\n\nIn September 2019 Maurizio Cattelan's artwork America, a working toilet made of about 98 kilos of 18 karat gold, went on show at Blenheim Palace in England, Winston Churchill's birthplace. More than 100,000 people had used it at the Guggenheim in New York, and at Blenheim visitors could book three minutes on it. On Friday 13 September, Michael Jones booked a visit, took photos and checked the lock. Before dawn the next day, five men in two stolen vehicles smashed the window he had photographed, ripped the toilet out of the floor and left within about five minutes, flooding the palace. Police believe the gold was melted down and sold within hours. None of it has been recovered. In 2025 James Sheen was jailed for four more years and Jones for 27 months. In November 2025 another edition sold at Sotheby's for $12.1 million.\n\nIf you had been the guard at Blenheim that night, what would you have done?",
  "caption_options": [
   {
-   "text": "Your toilet is porcelain. This one was solid gold, and it lasted two days.\n\nIn September 2019 Maurizio Cattelan's artwork America, a working toilet made of about 98 kilos of 18 karat gold, went on show at Blenheim Palace in England, Winston Churchill's birthplace. More than 100,000 people had used it at the Guggenheim in New York, and at Blenheim visitors could book three minutes on it. On Friday 13 September, Michael Jones booked a visit, took photos and checked the lock. Before dawn the next day, five men in two stolen vehicles smashed the window he had photographed, ripped the toilet out of the floor and left within about five minutes, flooding the palace. Police believe the gold was melted and sold within hours. None of it has been recovered. In 2025 James Sheen was jailed for four more years and Jones for 27 months. In November 2025 another edition sold at Sotheby's for $12.1 million.\n\nIf you had been the guard at Blenheim that night, what would you have done?",
+   "text": "Your toilet is porcelain. This one was solid gold, and in two days it was gone.\n\nIn September 2019 Maurizio Cattelan's artwork America, a working toilet made of about 98 kilos of 18 karat gold, went on show at Blenheim Palace in England, Winston Churchill's birthplace. More than 100,000 people had used it at the Guggenheim in New York, and at Blenheim visitors could book three minutes on it. On Friday 13 September, Michael Jones booked a visit, took photos and checked the lock. Before dawn the next day, five men in two stolen vehicles smashed the window he had photographed, ripped the toilet out of the floor and left within about five minutes, flooding the palace. Police believe the gold was melted down and sold within hours. None of it has been recovered. In 2025 James Sheen was jailed for four more years and Jones for 27 months. In November 2025 another edition sold at Sotheby's for $12.1 million.\n\nIf you had been the guard at Blenheim that night, what would you have done?",
    "pick": true
   },
   {
@@ -464,5 +468,6 @@
   "GMA News/AFP, 17 Sept 2019 (https://www.gmanetwork.com/news/topstories/world/708296/solid-gold-toilet-stolen-from-english-stately-home/story/): more than 100,000 people used it during its year at the Guggenheim; three-minute time slots",
   "Good Morning America, 19 Nov 2025 (https://www.goodmorningamerica.com/amp/news/story/solid-gold-toilet-named-america-sells-auction-12m-127669474): Sotheby's sold America for $12,110,000; one of three made, starting bid equal to its gold value"
  ],
- "notes": "A49 24 Dec 2026. Playbook 24 Dec: 'Your' in frame 1 and the first sentence (the toilet every viewer uses), 183 words, twist at word 74. Guest 'leo' stands in for Michael Jones (never voiced); the five raiders are hooded and faceless. Dramatised: his cap and smile, the pillar, the furnace workshop, the kitchen phone; events, names, places, dates and numbers are from the sources. 'Hours later' = his Friday 13 September viewing, raid before dawn Saturday 14 September. 'Five minutes' per CPS (judge: no more than five and a half). Melting is stated as what police believe. The $12.1 million piece is another edition, not the stolen one. Backlog pitch #30 (gold toilet) is used by this script."
+ "notes": "A49 24 Dec 2026. Playbook 24 Dec: 'Your' in frame 1 and the first sentence (the toilet every viewer uses), 183 words, twist at word 74. Guest 'leo' stands in for Michael Jones (never voiced); the five raiders are hooded and faceless. Dramatised: his cap and smile, the pillar, the furnace workshop, the kitchen phone; events, names, places, dates and numbers are from the sources. 'Hours later' = his Friday 13 September viewing, raid before dawn Saturday 14 September. 'Five minutes' per CPS (judge: no more than five and a half). Melting is stated as what police believe. The $12.1 million piece is another edition, not the stolen one. Backlog pitch #30 (gold toilet) is used by this script. A50 24 Dec: see ops/story/notes-2026-12-24.md.",
+ "line_at_19s": "Here, anyone can book three minutes."
 }
