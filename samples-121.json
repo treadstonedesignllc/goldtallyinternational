@@ -1,0 +1,26 @@
+{
+  "id": "sample-121",
+  "series": "tally",
+  "title": "This 18K gold pendant was 10K inside",
+  "caption": "This pendant was sent to a gem lab as solid 18K gold. Inside, it was 10K.\n\nGIA's laboratory calls it gold-plated gold: an 18K top layer over a 10K base. Another piece, sent in as 14K, was 9K rose gold under a 13.5K yellow gold layer. Many jewellers test gold with XRF, an X-ray tester that gives a reading in seconds without a scratch. But XRF reads the surface, and GIA says the right amount of gold plating on 10K gold can make it read 14K or 18K without showing the plating. That is why labs also look under a microscope for worn plating, or check the density of the whole piece.\n\nSave this for the next time someone tests your gold.\n\nFollow for a new gold story every day.",
+  "hashtags": [
+    "#gold",
+    "#goldjewelry",
+    "#jewelrytips",
+    "#goldtesting",
+    "#didyouknow"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/how-to-tell-if-gold-is-real/?utm_source=instagram&utm_medium=social&utm_campaign=tally-xrf-plated-gold",
+  "slot_utc": null,
+  "sources": [
+    "GIA, Gems & Gemology, Summer 2025 (Vol. 61, No. 2), Lab Notes, 'Gold-Plated Gold', Carlos Bautista, GIA Carlsbad (opened 2026-12-24 by slot 4 builder via search then fetch): 'XRF metal testing is one of the most reliable ways to analyze metal composition in the jewelry industry'; Fig. 2: 'In this gold-plated pendant submitted as 18K solid gold, the base layer tested 10K and the top layer tested 18K. Arrows show where the gold plating has rubbed off due to use.'; Fig. 1: 'gold-plated rose gold item submitted as 14K, the rose gold base tested 9K and the yellow gold layer tested 13.5K'; 'coating 10K gold with a precise amount of gold plating can alter the XRF results, identifying the alloy as 14K or 18K gold without detecting any of the plating'; 'visual observation under a microscope is essential to check for metal discoloration, plating damage'. https://www.gia.edu/gems-gemology/summer-2025-lab-notes-gold-plated-gold",
+    "Evident (James Parker and Vladimir Vermus), 'Gold Analysis Testing Guide', 16 June 2026 (opened 2026-12-24 via search then fetch): 'XRF is a surface measurement.'; 'Delivers multi-elemental results in seconds with no sample damage.'; 'XRF combined with density measurement is the recommended starting point for most operations.' https://ims.evidentscientific.com/en/insights/gold-testing-webinar"
+  ],
+  "sfx_events": 37,
+  "video": "samples-121.mp4",
+  "cover": "samples-121-cover.jpg",
+  "duration": 47.62,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
