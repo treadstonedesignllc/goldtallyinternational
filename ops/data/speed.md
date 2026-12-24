@@ -481,3 +481,35 @@ Notes:
 - /guides/what-is-916-gold/ is the heaviest page measured (120 KB gzip, hero photo 50 KB, LCP 1,216 ms): inside budget, watch it.
 - Images (A14): 118 photos with an 800 px copy (120 on 23 Dec; A14 rejected photos in review 16), none over 100 KB (largest how-to-buy-gold-in-the-usa 99 KB). 3 of the 1200 px originals over 100 KB (usa 152 KB, 14k-gold-stamp-meaning 116 KB, brazil 104 KB), loaded only by 2x desktops. Every /img/guides/ path referenced by a page exists. Largest /og/ preview 50 KB.
 - Live: CEO confirms.
+
+## 2026-12-25T04:10Z (build of 269 pages, main at c5288aa; throttled phone profile, median of 3)
+
+| Page | FCP ms | LCP ms | CLS | Requests | KB gzip | LCP element |
+|---|---|---|---|---|---|---|
+| / | 664 | 792 | 0.011 | 8 | 88 | p.h2-today-n |
+| /my-gold/ | 548 | 584 | 0.001 | 9 | 99 | p |
+| /gold-market-signal/ | 632 | 632 | 0.016 | 8 | 85 | p.sx-lede |
+| /gold-price/ | 480 | 480 | 0 | 7 | 72 | p.lede |
+| /gold-price/usd/ | 512 | 512 | 0 | 7 | 76 | p.lede |
+| /gold-price/inr/ | 508 | 508 | 0 | 7 | 73 | p.lede |
+| /gold-price/bdt/ (BAJUS 24 Dec) | 492 | 492 | 0 | 7 | 72 | p.lede |
+| /bn/gold-price/bdt/ | 596 | 596 | 0 | 7 | 73 | p |
+| /gold-price/try/ | 500 | 508 | 0 | 7 | 76 | p.lede |
+| /guides/ | 552 | 568 | 0 | 7 | 77 | p.lede |
+| /guides/gold-facts-and-figures/ | 508 | 1080 | 0 | 8 | 105 | img |
+| /guides/what-is-916-gold/ | 488 | 1236 | 0.001 | 8 | 120 | img |
+| /guides/bajus-gold-price-history/ (row 83) | 504 | 504 | 0 | 7 | 80 | h1 |
+| /bn/guides/bajus-gold-price-history/ (new, A12) | 548 | 588 | 0 | 7 | 78 | p |
+| /guides/gold-rate-in-colombo-today/ (new, A44) | 512 | 516 | 0 | 7 | 72 | p.lede |
+| /guides/leaving-qatar-with-gold/ (new, A43) | 512 | 512 | 0 | 7 | 71 | h1 |
+| /tools/ | 488 | 488 | 0 | 7 | 65 | p.lede |
+| /tools/zakat-on-gold-calculator/ | 476 | 508 | 0 | 7 | 70 | p.lede |
+| /gold-market-report/ | 496 | 496 | 0 | 7 | 66 | p.lede |
+| /newsletter/ (A22 hub links) | 492 | 492 | 0 | 7 | 65 | p.lede |
+
+Notes:
+- All 20 pages within budget (LCP under 2.5 s, CLS under 0.1, under 150 KB gzip), no render-blocking files. No regression against 23 Dec 22:13Z (home 904 to 792 ms). No code change this run.
+- The 25 Dec noon deploy queue measured from the build: Colombo city page, Qatar customs guide, Bangla BAJUS history page (reads bajus-history.json, 78 KB gzip) and A22's newsletter hub add no weight or layout shift beyond their templates.
+- /guides/what-is-916-gold/ unchanged at 120 KB gzip, LCP 1,236 ms: inside budget, still the heaviest page.
+- Images (A14): 119 photos with an 800 px copy, none over 100 KB (largest how-to-buy-gold-in-the-usa 99,444 bytes). 3 of the 1200 px originals over 100 KB (usa 152 KB, 14k-gold-stamp-meaning 116 KB, brazil 104 KB), loaded only by 2x desktops. Every /img/guides/ path referenced by a page exists. Largest /og/ preview 52 KB (new Bangla BAJUS history card).
+- Live: shell check not attempted; live state is confirmed by the deploy watch.
