@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-24T06:20:00Z",
-  "price_note": "Spot gold traded around $3,628 an ounce in Asian trade on Thursday 24 December, holding above $3,600 in thin Christmas Eve trade, FXStreet reported, after ending Wednesday at $3,621.10, up 0.63%, Kitco reported.",
+  "updated": "2026-12-24T12:15:00Z",
+  "price_note": "Spot gold was $3,647.41 an ounce at 6:00 a.m. ET on Thursday 24 December, up 0.84% from the previous close of $3,616.99, USA Today reported, after trading at $3,622.24 in Asia at 0207 GMT, Reuters reported.",
   "fundamental": {
     "score": -0.55,
     "confidence": "Medium"
   },
-  "headline": "Gold holds near $3,628 in thin Christmas Eve trade as rate rise bets and a strong dollar weigh",
-  "summary": "Spot gold traded around $3,628 an ounce in Asian trade on Thursday 24 December, holding above $3,600 after a rebound from a monthly low of $3,568, FXStreet reported. November core PCE inflation of 3.4%, a three-year high, keeps bets on further Fed rate rises in place, Reuters and FXStreet reported, and the 10-year Treasury yield stood near 5.03% on Wednesday with the dollar index near its highest in nearly two years, Kitco reported. Iran said four oil tankers caught fire in the Strait of Hormuz and a Saudi-led coalition intercepted more Houthi missiles, Khaleej Times reported, while President Trump said further action against Iran was not imminent. The United States and China agreed to extend their Busan trade truce by six months to 10 July, Treasury Secretary Scott Bessent said, though Reuters reported China is weighing new rare earth curbs. Bearish weight is 6 and bullish weight 2 out of 10, a raw reading of -0.80, adjusted by 0.25 towards zero to -0.55 because a January rate rise is already largely priced in; confidence is medium.",
+  "headline": "Gold edges up in thin Christmas Eve trade as January rate rise odds reach 86% and Gulf ship attacks spread",
+  "summary": "Spot gold was $3,647.41 an ounce at 6:00 a.m. ET on Thursday 24 December, up 0.84% on the day, USA Today reported, and Reuters reported that gold is on track for its biggest annual fall since 2013, down more than 16% this year. The CME FedWatch tool showed an 86% chance of a Fed rate rise in January, up from 83% before the November inflation data, Reuters reported, and the 10-year Treasury yield stood near 5.03% on Wednesday with the dollar index near its highest in nearly two years, Kitco reported. Iran's Revolutionary Guards said three oil tankers exploded and caught fire after striking naval mines near the Strait of Hormuz, and two LNG carriers were hit near Fujairah and in Qatari operations, The National reported; the claims have not been independently verified. The United States and China extended their Busan trade truce by six months to 10 July, Reuters reported. Bearish weight is 6 and bullish weight 2 out of 10, a raw reading of -0.80, adjusted by 0.25 towards zero to -0.55 because a January rate rise is already largely priced in; confidence is medium.",
   "factors": [
     {
       "name": "US interest rates",
       "direction": "bearish",
       "weight": 3,
-      "detail": "The Fed raised its target range to 4.00% to 4.25% in December and signalled two more quarter-point rises next year, FXStreet reported; the CME FedWatch tool showed about an 83% chance of a January rise before the PCE data, Kitco reported. FXStreet said on 24 December that the hotter core PCE reading kept bets on at least two rate rises next year alive. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
+      "detail": "The CME FedWatch tool showed an 86% chance of a Fed rate rise in January, up from 83% before Wednesday's inflation data, Reuters reported on 24 December, as persistent US inflation reinforced expectations of further rises next year. The Fed raised its target range to 4.00% to 4.25% in December. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
       "source": {
-        "title": "Kitco: Precious metals recover as Wall Street rallies, investors weigh mixed U.S. economic data",
-        "url": "https://www.kitco.com/news/article/2026-12-23/precious-metals-recover-wall-street-rallies-investors-weigh-mixed-us"
+        "title": "Reuters via MarketScreener: Gold lacklustre as sticky inflation reinforces Fed rate-hike bets",
+        "url": "https://www.marketscreener.com/news/gold-lacklustre-as-sticky-inflation-reinforces-fed-rate-hike-bets-ce7959dad08ff324"
       }
     },
     {
@@ -49,13 +49,13 @@
       }
     },
     {
-      "name": "Iran and the Strait of Hormuz",
+      "name": "Iran and the Gulf shipping attacks",
       "direction": "bullish",
       "weight": 2,
-      "detail": "Iran said four oil tankers caught fire in the Strait of Hormuz, a Saudi-led coalition intercepted more Houthi missiles and Bahrain issued its first alert since November, Khaleej Times reported on 24 December. President Trump said further military action against Iran was not imminent, and US crude fell about 3.6% on Wednesday, Kitco reported. The risk of wider fighting usually supports demand for safe assets.",
+      "detail": "Iran's Revolutionary Guards said on 24 December that three oil tankers exploded and caught fire near the Strait of Hormuz after striking naval mines, The National reported, noting the claims have not been independently verified. The LNG carrier GasLog Greece was hit by a projectile near Fujairah and Qatar's Al Shamal was damaged, and Strait of Hormuz crossings fell 41.4% to 126 last week, the paper reported, citing Kpler and MarineTraffic. Wider risk to energy supply usually supports demand for safe assets.",
       "source": {
-        "title": "Khaleej Times: Middle East live updates, 24 December 2026",
-        "url": "https://www.khaleejtimes.com/world/mena/worldmenaus-israel-iran-saudi-arabia-yemen-war-live-updates-december-24-2026"
+        "title": "The National: Iran steps up attacks on shipping in and around Gulf as year draws to close",
+        "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
       }
     },
     {
@@ -72,19 +72,27 @@
   "news": [
     {
       "date": "2026-12-24",
-      "title": "Spot gold holds above $3,600 at around $3,628 in thin Christmas Eve trade in Asia",
-      "source": "FXStreet",
-      "url": "https://www.fxstreet.com/analysis/gold-price-forecast-xau-usd-holds-3-600-amid-thin-trading-on-christmas-eve-202612240322",
+      "title": "Spot gold rises 0.84% to $3,647.41 by 6:00 a.m. ET in thin Christmas Eve trade",
+      "source": "USA Today via Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-24-110915832.html",
       "impact": "neutral",
-      "why": "The move is small in thin holiday trade, and rate rise bets still weigh on gold."
+      "why": "The move is modest in thin holiday trade, while rate rise bets still weigh on gold."
     },
     {
       "date": "2026-12-24",
-      "title": "Iran says four oil tankers caught fire in the Strait of Hormuz as more Houthi missiles are intercepted and Bahrain issues an alert",
-      "source": "Khaleej Times",
-      "url": "https://www.khaleejtimes.com/world/mena/worldmenaus-israel-iran-saudi-arabia-yemen-war-live-updates-december-24-2026",
+      "title": "Iran's Revolutionary Guards say three tankers exploded after striking mines near Hormuz, and two LNG carriers are hit",
+      "source": "The National",
+      "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/",
       "impact": "bullish",
-      "why": "Attacks on shipping keep the risk to energy supply high, which usually supports demand for safe assets."
+      "why": "Attacks spreading across Gulf energy shipping raise supply risk, which usually supports demand for safe assets."
+    },
+    {
+      "date": "2026-12-24",
+      "title": "FedWatch odds of a January rate rise reach 86%, and gold heads for its biggest annual fall since 2013",
+      "source": "Reuters via MarketScreener",
+      "url": "https://www.marketscreener.com/news/gold-lacklustre-as-sticky-inflation-reinforces-fed-rate-hike-bets-ce7959dad08ff324",
+      "impact": "bearish",
+      "why": "Firmer bets on higher rates raise the cost of holding gold, which pays no interest."
     },
     {
       "date": "2026-12-24",
@@ -96,19 +104,11 @@
     },
     {
       "date": "2026-12-23",
-      "title": "Spot gold ends Wednesday at $3,621.10, up 0.63%, reversing morning losses as the dollar index nears a two-year high",
+      "title": "Spot gold ends Wednesday at $3,621.10, up 0.63%, as the dollar index nears a two-year high",
       "source": "Kitco",
       "url": "https://www.kitco.com/news/article/2026-12-23/precious-metals-recover-wall-street-rallies-investors-weigh-mixed-us",
       "impact": "neutral",
       "why": "Gold recovered even as a firm dollar and 10-year yields above 5% raise the cost of holding it."
-    },
-    {
-      "date": "2026-12-23",
-      "title": "President Trump says further military action against Iran is not imminent, and US crude falls about 3.6%",
-      "source": "Kitco",
-      "url": "https://www.kitco.com/news/article/2026-12-23/precious-metals-recover-wall-street-rallies-investors-weigh-mixed-us",
-      "impact": "bearish",
-      "why": "Less risk of renewed US strikes reduces demand for safe assets."
     },
     {
       "date": "2026-12-23",
@@ -120,11 +120,11 @@
     },
     {
       "date": "2026-12-23",
-      "title": "US jobless claims hold at 181,000, below the 190,000 expected",
+      "title": "President Trump says further military action against Iran is not imminent, and US crude falls about 3.6%",
       "source": "Kitco",
       "url": "https://www.kitco.com/news/article/2026-12-23/precious-metals-recover-wall-street-rallies-investors-weigh-mixed-us",
       "impact": "bearish",
-      "why": "A strong labour market supports the case for further rate rises."
+      "why": "Less risk of renewed US strikes reduces demand for safe assets."
     },
     {
       "date": "2026-12-22",
@@ -152,17 +152,13 @@
     }
   ],
   "watch": [
-    "Whether bets on a January Fed rate rise, about 83% before the PCE data, and on further rises in 2027 keep building.",
+    "Whether bets on a January Fed rate rise, 86% on the CME FedWatch tool, and on further rises in 2027 keep building.",
     "The 10-year Treasury yield near 5.03% and the dollar index near its highest level in nearly two years.",
-    "Attacks on tankers in the Strait of Hormuz, UN talks on safe passage and whether the United States resumes action against Iran.",
+    "Mine and projectile attacks on tankers and LNG carriers around the Strait of Hormuz, and UN talks on safe passage.",
     "Thin trade over Christmas, with US markets closing early on 24 December and shut on 25 December, which can exaggerate price moves.",
     "The Fed minutes on 30 December and the JOLTS report on 5 January."
   ],
   "history": [
-    {
-      "updated": "2026-12-09T12:21:00Z",
-      "fundamental": 0.0
-    },
     {
       "updated": "2026-12-09T18:20:00Z",
       "fundamental": -0.1
@@ -397,6 +393,10 @@
     },
     {
       "updated": "2026-12-24T06:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-24T12:15:00Z",
       "fundamental": -0.55
     }
   ]
