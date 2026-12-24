@@ -42,7 +42,7 @@ guide("how-to-buy-gold-in-pakistan", "How to buy gold in Pakistan: tola rates an
 <h2>Tola, grams and the rate</h2>
 <p>One tola is 11.6638 g. The rate is quoted for 24K gold; lower karats are priced from it by purity. The table shows the method using our example price, not today's Pakistani rate.</p>
 {tbl(["Karat", "Per gram (example)", "Per tola (example)", "Per 10 g (example)"], _pk_rows, "Example gold value per gram, tola and 10 g by karat")}
-<p>For the live figure, see the <a href="/gold-price/pkr/">gold price in Pakistan</a> page. Our <a href="/guides/tola-to-grams/">tola to grams</a> guide explains the unit, and the <a href="/tools/gold-unit-converter/">unit converter</a> converts tola, grams and ounces.</p>
+<p>For the live figure, see the <a href="/gold-price/pkr/">gold price in Pakistan</a> page. Our <a href="/guides/tola-to-grams/">tola to grams</a> guide explains the unit, and the <a href="/tools/gold-unit-converter/">unit converter</a> converts tola, grams and ounces. The same sarafa rate per tola, per gram and per 10 g, with the 3% sales tax and a making charge example, is on our <a href="/ur/gold-price/pkr/" hreflang="ur">Urdu gold rate page for Pakistan</a>.</p>
 
 <h2>Why testing matters in Pakistan</h2>
 <p>The Competition Commission of Pakistan reports that more than 90% of gold trading in the country takes place outside formal channels, and it points to inadequate compliance with hallmarking and quality standards. In practice, this means the karat a shop states is not always independently checked. Protect yourself by:</p>

@@ -61,7 +61,7 @@ guide("gold-rate-in-karachi-today", "Gold Rate in Karachi Today: 24K, 22K per To
 <p>On 3 December silver was Rs 5,049 per tola; the <a href="/silver-price/pkr/">silver price today in Pakistan</a> gives the current spot-based figure per tola and 10 grams. For scale, Dawn reported 24K at Rs 551,662 per tola on 29 January 2026, near the year's high. Past rates do not indicate future prices.</p>
 
 <h2>Rates by karat</h2>
-<p>The association quotes 24K. Lower karats are priced from it by purity, and the reported 22K rate per 10 g matches the 24K rate multiplied by 0.9167. The table applies the same method to the 22 December 2026 rate. Only the 24K per tola and per 10 g figures were published; the rest are calculated.</p>
+<p>The association quotes 24K. Lower karats are priced from it by purity, and the reported 22K rate per 10 g matches the 24K rate multiplied by 0.9167. The table applies the same method to the 22 December 2026 rate. Only the 24K per tola and per 10 g figures were published; the rest are calculated. Our <a href="/ur/gold-price/pkr/" hreflang="ur">Urdu gold rate page</a> gives the 24K, 22K, 21K and 18K rates per tola in Urdu.</p>
 {tbl(["Karat", "Per tola", "Per 10 g", "Per gram"], _kr_rows, "Gold rates by karat calculated from the 22 December 2026 Karachi 24K rate")}
 <p>One tola is 11.6638 g, so the per 10 g rate is the tola rate divided by 1.16638. Our <a href="/guides/tola-to-grams/">tola to grams</a> guide explains the unit, and <a href="/guides/21k-gold-explained/">21K gold explained</a> covers the karat most often used for Karachi jewellery.</p>
 
