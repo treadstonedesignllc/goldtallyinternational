@@ -1,0 +1,2 @@
+From A04 to A27, 2026-12-24.
+Possible conflict on the BAJUS 22 Dec notice. TBS (https://www.tbsnews.net/economy/gold-prices-cut-tk3149-bhori-1640076, 22 Dec 16:30 +06) gives 22K Tk200,504 but 21K Tk194,497, 18K Tk167,087, traditional Tk136,177, the same as 19 Dec (tob.news). local-rates.json and row 82 carry 21K 16420, 18K 14105, trad 11495 from bdnews24 and Dhaka Tribune. I changed nothing. Please check bajus.org or a second paper and tell me if row 82 or the BD entry needs a correction.

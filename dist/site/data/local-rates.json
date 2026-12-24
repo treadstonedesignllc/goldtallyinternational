@@ -31,18 +31,17 @@
   "IN": {
     "currency": "INR",
     "body": "India Bullion and Jewellers Association (IBJA)",
-    "source_url": "https://topnews.in/gold-price-today-india-remains-lower-22karat-gold-lowest-level-december-international-market-remains",
-    "announced": "2026-12-22",
-    "updated": "2026-12-23T03:32:00Z",
+    "source_url": "https://www.prabhatkhabar.com/business/gold-silver-rate-today-24-december-2026-ibja-bullions-bihar-jharkhand-city-wise-rates",
+    "announced": "2026-12-23",
+    "updated": "2026-12-24T03:33:00Z",
     "gold": {
-      "24": 12364,
-      "22": 11326,
-      "18": 9273,
-      "14": 7233
+      "24": 12408,
+      "22": 11365,
+      "18": 9306,
+      "14": 7258
     },
     "sources": [
-      "https://topnews.in/gold-price-today-india-remains-lower-22karat-gold-lowest-level-december-international-market-remains",
-      "https://www.timesbull.com/gold-price-drop-rs-1351-silver-down-rs-2850-check-live-ibja-rate/"
+      "https://www.prabhatkhabar.com/business/gold-silver-rate-today-24-december-2026-ibja-bullions-bihar-jharkhand-city-wise-rates"
     ]
   },
   "PK": {
