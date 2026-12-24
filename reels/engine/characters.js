@@ -1355,6 +1355,17 @@ function prop(type, label) {
         `<g class="sbsteel" opacity="0"><rect x="226" y="18" width="168" height="66" rx="33" fill="#9AA3B0" stroke="#FFFFFF" stroke-width="5"/><text x="310" y="63" text-anchor="middle" font-family="Inter" font-weight="900" font-size="38" fill="#1B120C">STEEL</text></g>` +
         `<g class="sblegal" opacity="0"><rect x="10" y="330" width="176" height="64" rx="32" fill="#3FA86A" stroke="#FFFFFF" stroke-width="5"/><text x="98" y="374" text-anchor="middle" font-family="Inter" font-weight="900" font-size="36" fill="#FFFFFF">LEGAL</text></g>`;
     })(),
+    platedpendant: `<defs><linearGradient id="pppg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><linearGradient id="pppp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F4F1E4"/><stop offset=".5" stop-color="#D2CAA8"/><stop offset="1" stop-color="#8F866A"/></linearGradient><radialGradient id="ppph" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".8"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient><clipPath id="pppc"><ellipse cx="200" cy="222" rx="104" ry="134"/></clipPath></defs>` +
+      // hook prop (121.json): a gold pendant on a lab tray from frame 1; an "18K SOLID" tag pops on solid_cue; on cut_cue a knife flash sweeps and the inside shows a pale 10K core under a thin bright skin; a red 10K tag pops on ten_cue
+      `<ellipse class="ppglow" cx="200" cy="215" rx="200" ry="190" fill="url(#ppph)" opacity=".6"/>` +
+      `<rect x="40" y="350" width="320" height="34" rx="12" fill="#9AA3B0" stroke="#4A5260" stroke-width="5"/>` +
+      `<g class="ppall"><rect x="176" y="40" width="48" height="46" rx="16" fill="none" stroke="#5E3F0A" stroke-width="18"/><rect x="176" y="40" width="48" height="46" rx="16" fill="none" stroke="url(#pppg)" stroke-width="9"/>` +
+      `<ellipse cx="200" cy="222" rx="112" ry="142" fill="#5E3F0A"/><ellipse cx="200" cy="219" rx="104" ry="134" fill="url(#pppg)"/>` +
+      `<g clip-path="url(#pppc)"><g class="ppcore" opacity="0"><ellipse cx="200" cy="222" rx="91" ry="121" fill="url(#pppp)" stroke="#8A7A4A" stroke-width="3"/><text x="200" y="250" text-anchor="middle" font-family="Inter" font-weight="900" font-size="74" fill="#6E5E34" opacity=".55">10K</text></g><rect class="ppknife" x="-400" y="210" width="400" height="18" fill="#FFFFFF" opacity="0"/></g>` +
+      `<ellipse class="ppskin" cx="200" cy="221" rx="98" ry="128" fill="none" stroke="#FFF6C8" stroke-width="9" opacity="0"/>` +
+      `<path class="ppshine" d="M126 150 Q150 100 204 92" stroke="#FFFFFF" stroke-width="12" fill="none" stroke-linecap="round" opacity=".6"/></g>` +
+      `<g class="ppsolid" opacity="0"><rect x="10" y="8" width="214" height="66" rx="33" fill="#F0C75A" stroke="#FFFFFF" stroke-width="5"/><text x="117" y="53" text-anchor="middle" font-family="Inter" font-weight="900" font-size="34" fill="#1B120C">18K SOLID</text></g>` +
+      `<g class="ppten" opacity="0"><rect x="262" y="290" width="128" height="70" rx="35" fill="#E5534B" stroke="#FFFFFF" stroke-width="5"/><text x="326" y="338" text-anchor="middle" font-family="Inter" font-weight="900" font-size="40" fill="#FFFFFF">10K</text></g>`,
     tag925: (() => {
       // hook and loop prop (118.json): a gold chain ending in a clasp tag; a magnifier over the tag shows a big stamped 925; the silver layer fades in on silver_cue
       let links = "";

@@ -289,7 +289,7 @@ const S = R.scenes.map((sc, i) => {
     case "gauge": el = $('<div class="sc"><div class="kicker">' + esc(sc.label || "Gold Market Signal") + '</div><div class="gwrap"><svg viewBox="0 0 860 520"><defs><linearGradient id="ga" x1="0" x2="1"><stop offset="0" stop-color="#E0705F"/><stop offset=".5" stop-color="#C9A24B"/><stop offset="1" stop-color="#4FBF8B"/></linearGradient></defs><path d="M70 430 A360 360 0 0 1 790 430" fill="none" stroke="rgba(247,241,227,.10)" stroke-width="56" stroke-linecap="round"/><path class="garc" d="M70 430 A360 360 0 0 1 790 430" fill="none" stroke="url(#ga)" stroke-width="56" stroke-linecap="round" stroke-dasharray="1131" stroke-dashoffset="1131"/><g class="needle" style="transform-origin:430px 430px"><path d="M422 430 L430 120 L438 430 Z" fill="#F7F1E3"/><circle cx="430" cy="430" r="30" fill="#F0D48A"/></g><text x="70" y="512" fill="#B7AD98" font-size="28" font-family="Inter" text-anchor="middle">Bearish</text><text x="790" y="512" fill="#B7AD98" font-size="28" font-family="Inter" text-anchor="middle">Bullish</text></svg></div><div class="greading">' + esc(sc.reading) + '</div>' + (sc.score_text ? '<div class="gscore">' + esc(sc.score_text) + '</div>' : '') + '</div>'); break;
     case "breakdown": el = $('<div class="sc"><div class="title">' + esc(sc.title) + '</div>' + (sc.total ? '<div class="bdtotal">' + esc(sc.total) + '</div>' : '') + '<div class="bdbar">' + sc.parts.map(p => '<i class="bdseg" style="background:' + (p.color || "#C9A24B") + '"></i>').join("") + '</div>' + sc.parts.map(p => '<div class="bdrow"><i class="bdsw" style="background:' + (p.color || "#C9A24B") + '"></i><div><b>' + esc(p.label) + '</b>' + (p.note ? '<em>' + esc(p.note) + '</em>' : '') + '</div><span>0</span></div>').join("") + '</div>'); break;
     case "chain": el = $(chainHtml(sc)); break;
-    case "collide": case "earth": case "cube": case "wire": case "hammer": case "light": case "xray": case "versus": case "ageing": case "shield": case "flask": case "dig": case "scales": case "roots": case "leafzoom": case "treemap": case "route": case "rain": case "drop": case "words": case "balance": case "pie": case "family": case "atom": case "beam": case "thermo": case "scope": case "cup": case "statue": case "egg": case "foil": case "sea": case "lake": case "crown": case "core": case "quake": case "vault": case "varna": case "record": case "ransom": case "heist": case "hallmark": case "goldhat": case "rush": case "alloy": case "pyrite": case "edible": case "microbe": case "stool": case "fleece": case "reef": case "hoard": case "teeth": case "spike": case "erebus": case "bigcoin": case "brennus": case "liberty": case "trophy": case "raleigh": case "blanket": case "bactria": case "andes": case "noche": case "goldrock": case "filled": case "wash": case "peacock": case "strip": case "edward": case "manzikert": case "goldrec": case "greenring": case "alaric": case "davis": case "gate": case "echelon": case "plaza": case "fungus": case "rosegold": case "tara": case "goldene": case "goldcure": case "hoop": case "palme": case "tutcoffin": case "akan": case "softgold": case "rhino": case "goldtrain": case "alchemy": case "knox": case "youphone": case "grammy": case "ukmark": case "webb": case "edinburgh": case "salvage": case "nobel": case "wimbledon": case "lostring": case "ballon": case "fineness": case "skydagger": case "brinksmat": case "holycrown": case "hotring": case "ironcrown": case "klimt": case "shipgold": case "nickel": case "tinycoin": case "troy": case "olympia": case "tutbeard": case "springcore": case "finial": case "brex": case "blackmark": case "faraday": case "blood": case "saliera": case "owl": case "stamp925": case "hare": case "toilet": el = $('<div class="sc"><div class="title">' + esc(sc.title) + '</div><div class="vis"></div></div>'); break;
+    case "collide": case "earth": case "cube": case "wire": case "hammer": case "light": case "xray": case "versus": case "ageing": case "shield": case "flask": case "dig": case "scales": case "roots": case "leafzoom": case "treemap": case "route": case "rain": case "drop": case "words": case "balance": case "pie": case "family": case "atom": case "beam": case "thermo": case "scope": case "cup": case "statue": case "egg": case "foil": case "sea": case "lake": case "crown": case "core": case "quake": case "vault": case "varna": case "record": case "ransom": case "heist": case "hallmark": case "goldhat": case "rush": case "alloy": case "pyrite": case "edible": case "microbe": case "stool": case "fleece": case "reef": case "hoard": case "teeth": case "spike": case "erebus": case "bigcoin": case "brennus": case "liberty": case "trophy": case "raleigh": case "blanket": case "bactria": case "andes": case "noche": case "goldrock": case "filled": case "wash": case "peacock": case "strip": case "edward": case "manzikert": case "goldrec": case "greenring": case "alaric": case "davis": case "gate": case "echelon": case "plaza": case "fungus": case "rosegold": case "tara": case "goldene": case "goldcure": case "hoop": case "palme": case "tutcoffin": case "akan": case "softgold": case "rhino": case "goldtrain": case "alchemy": case "knox": case "youphone": case "grammy": case "ukmark": case "webb": case "edinburgh": case "salvage": case "nobel": case "wimbledon": case "lostring": case "ballon": case "fineness": case "skydagger": case "brinksmat": case "holycrown": case "hotring": case "ironcrown": case "klimt": case "shipgold": case "nickel": case "tinycoin": case "troy": case "olympia": case "tutbeard": case "springcore": case "finial": case "brex": case "blackmark": case "faraday": case "blood": case "saliera": case "owl": case "stamp925": case "hare": case "toilet": case "xrf": el = $('<div class="sc"><div class="title">' + esc(sc.title) + '</div><div class="vis"></div></div>'); break;
     case "end": el = $('<div class="sc end"><img src="' + LOGO + '" alt=""><div class="line">' + esc(sc.line) + '</div><div class="url">' + esc(sc.url || "goldtallyinternational.com") + '</div><div class="cta">' + esc(sc.cta || "Follow for a new gold fact every day") + '</div></div>'); break;
     default: el = $('<div class="sc"><div class="statement">' + esc(sc.text || "") + '</div></div>');
   }
@@ -299,7 +299,7 @@ const S = R.scenes.map((sc, i) => {
   if (sc.with) { buddy = $('<div class="buddy"></div>'); stage.appendChild(buddy); }
   if (sc.type === "number") { const L = (String(sc.prefix || "") + String(Math.round(sc.value)) + String(sc.suffix || "")).length; if (L > 6) el.querySelector(".num").style.fontSize = Math.max(110, Math.round(196 * 6.5 / L)) + "px"; }
   const arts = [...el.querySelectorAll(".sart .m")];
-  const vis = ({ collide: () => buildCollide(el), earth: () => buildEarth(el, sc), cube: () => buildCube(el, sc), wire: () => buildWire(el, sc), hammer: () => buildHammer(el, sc), light: () => buildLight(el, sc), xray: () => buildXray(el, sc), versus: () => buildVersus(el, sc), ageing: () => buildAgeing(el, sc), shield: () => buildShield(el, sc), flask: () => buildFlask(el, sc), dig: () => buildDig(el, sc), scales: () => buildScales(el, sc), roots: () => buildRoots(el, sc), leafzoom: () => buildLeafZoom(el, sc), treemap: () => buildTreeMap(el, sc), route: () => buildRoute(el, sc), rain: () => buildRain(el, sc), drop: () => buildDrop(el, sc), words: () => buildWords(el, sc), balance: () => buildBalance(el, sc), pie: () => buildPie(el, sc), family: () => buildFamily(el, sc), atom: () => buildAtom(el, sc), beam: () => buildBeam(el, sc), thermo: () => buildThermo(el, sc), scope: () => buildScope(el, sc), cup: () => buildCup(el, sc), statue: () => buildStatue(el, sc), egg: () => buildEgg(el, sc), foil: () => buildFoil(el, sc), sea: () => buildSea(el, sc), lake: () => buildLake(el, sc), crown: () => buildCrown(el, sc), core: () => buildCore(el, sc), quake: () => buildQuake(el, sc), vault: () => buildVault(el, sc), varna: () => buildVarna(el, sc), record: () => buildRecord(el, sc), ransom: () => buildRansom(el, sc), heist: () => buildHeist(el, sc), hallmark: () => buildHallmark(el, sc), goldhat: () => buildGoldHat(el, sc), rush: () => buildRush(el, sc), alloy: () => buildAlloy(el, sc), pyrite: () => buildPyrite(el, sc), edible: () => buildEdible(el, sc), microbe: () => buildMicrobe(el, sc), stool: () => buildStool(el, sc), fleece: () => buildFleece(el, sc), reef: () => buildReef(el, sc), hoard: () => buildHoard(el, sc), teeth: () => buildTeeth(el, sc), spike: () => buildSpike(el, sc), erebus: () => buildErebus(el, sc), bigcoin: () => buildBigcoin(el, sc), brennus: () => buildBrennus(el, sc), liberty: () => buildLiberty(el, sc), trophy: () => buildTrophy(el, sc), raleigh: () => buildRaleigh(el, sc), blanket: () => buildBlanket(el, sc), bactria: () => buildBactria(el, sc), andes: () => buildAndes(el, sc), noche: () => buildNoche(el, sc), goldrock: () => buildGoldrock(el, sc), filled: () => buildFilled(el, sc), wash: () => buildWash(el, sc), peacock: () => buildPeacock(el, sc), strip: () => buildStrip(el, sc), edward: () => buildEdward(el, sc), manzikert: () => buildManzikert(el, sc), goldrec: () => buildGoldrec(el, sc), greenring: () => buildGreenring(el, sc), alaric: () => buildAlaric(el, sc), davis: () => buildDavis(el, sc), gate: () => buildGate(el, sc), echelon: () => buildEchelon(el, sc), plaza: () => buildPlaza(el, sc), fungus: () => buildFungus(el, sc), rosegold: () => buildRosegold(el, sc), tara: () => buildTara(el, sc), goldene: () => buildGoldene(el, sc), goldcure: () => buildGoldcure(el, sc), hoop: () => buildHoop(el, sc), palme: () => buildPalme(el, sc), tutcoffin: () => buildTutcoffin(el, sc), akan: () => buildAkan(el, sc), softgold: () => buildSoftgold(el, sc), rhino: () => buildRhino(el, sc), goldtrain: () => buildGoldtrain(el, sc), alchemy: () => buildAlchemy(el, sc), knox: () => buildKnox(el, sc), youphone: () => buildYouphone(el, sc), grammy: () => buildGrammy(el, sc), ukmark: () => buildUkmark(el, sc), webb: () => buildWebb(el, sc), edinburgh: () => buildEdinburgh(el, sc), salvage: () => buildSalvage(el, sc), nobel: () => buildNobel(el, sc), wimbledon: () => buildWimbledon(el, sc), hotring: () => buildHotring(el, sc), lostring: () => buildLostring(el, sc), ballon: () => buildBallon(el, sc), fineness: () => buildFineness(el, sc), skydagger: () => buildSkydagger(el, sc), brinksmat: () => buildBrinksmat(el, sc), holycrown: () => buildHolycrown(el, sc), ironcrown: () => buildIroncrown(el, sc), klimt: () => buildKlimt(el, sc), shipgold: () => buildShipgold(el, sc), nickel: () => buildNickel(el, sc), tinycoin: () => buildTinycoin(el, sc), troy: () => buildTroy(el, sc), olympia: () => buildOlympia(el, sc), tutbeard: () => buildTutbeard(el, sc), springcore: () => buildSpringcore(el, sc), finial: () => buildFinial(el, sc), brex: () => buildBrex(el, sc), blackmark: () => buildBlackmark(el, sc), faraday: () => buildFaraday(el, sc), blood: () => buildBlood(el, sc), saliera: () => buildSaliera(el, sc), owl: () => buildOwl(el, sc), stamp925: () => buildStamp925(el, sc), hare: () => buildHare(el, sc), toilet: () => buildToilet(el, sc) })[sc.type]?.() || null;
+  const vis = ({ collide: () => buildCollide(el), earth: () => buildEarth(el, sc), cube: () => buildCube(el, sc), wire: () => buildWire(el, sc), hammer: () => buildHammer(el, sc), light: () => buildLight(el, sc), xray: () => buildXray(el, sc), versus: () => buildVersus(el, sc), ageing: () => buildAgeing(el, sc), shield: () => buildShield(el, sc), flask: () => buildFlask(el, sc), dig: () => buildDig(el, sc), scales: () => buildScales(el, sc), roots: () => buildRoots(el, sc), leafzoom: () => buildLeafZoom(el, sc), treemap: () => buildTreeMap(el, sc), route: () => buildRoute(el, sc), rain: () => buildRain(el, sc), drop: () => buildDrop(el, sc), words: () => buildWords(el, sc), balance: () => buildBalance(el, sc), pie: () => buildPie(el, sc), family: () => buildFamily(el, sc), atom: () => buildAtom(el, sc), beam: () => buildBeam(el, sc), thermo: () => buildThermo(el, sc), scope: () => buildScope(el, sc), cup: () => buildCup(el, sc), statue: () => buildStatue(el, sc), egg: () => buildEgg(el, sc), foil: () => buildFoil(el, sc), sea: () => buildSea(el, sc), lake: () => buildLake(el, sc), crown: () => buildCrown(el, sc), core: () => buildCore(el, sc), quake: () => buildQuake(el, sc), vault: () => buildVault(el, sc), varna: () => buildVarna(el, sc), record: () => buildRecord(el, sc), ransom: () => buildRansom(el, sc), heist: () => buildHeist(el, sc), hallmark: () => buildHallmark(el, sc), goldhat: () => buildGoldHat(el, sc), rush: () => buildRush(el, sc), alloy: () => buildAlloy(el, sc), pyrite: () => buildPyrite(el, sc), edible: () => buildEdible(el, sc), microbe: () => buildMicrobe(el, sc), stool: () => buildStool(el, sc), fleece: () => buildFleece(el, sc), reef: () => buildReef(el, sc), hoard: () => buildHoard(el, sc), teeth: () => buildTeeth(el, sc), spike: () => buildSpike(el, sc), erebus: () => buildErebus(el, sc), bigcoin: () => buildBigcoin(el, sc), brennus: () => buildBrennus(el, sc), liberty: () => buildLiberty(el, sc), trophy: () => buildTrophy(el, sc), raleigh: () => buildRaleigh(el, sc), blanket: () => buildBlanket(el, sc), bactria: () => buildBactria(el, sc), andes: () => buildAndes(el, sc), noche: () => buildNoche(el, sc), goldrock: () => buildGoldrock(el, sc), filled: () => buildFilled(el, sc), wash: () => buildWash(el, sc), peacock: () => buildPeacock(el, sc), strip: () => buildStrip(el, sc), edward: () => buildEdward(el, sc), manzikert: () => buildManzikert(el, sc), goldrec: () => buildGoldrec(el, sc), greenring: () => buildGreenring(el, sc), alaric: () => buildAlaric(el, sc), davis: () => buildDavis(el, sc), gate: () => buildGate(el, sc), echelon: () => buildEchelon(el, sc), plaza: () => buildPlaza(el, sc), fungus: () => buildFungus(el, sc), rosegold: () => buildRosegold(el, sc), tara: () => buildTara(el, sc), goldene: () => buildGoldene(el, sc), goldcure: () => buildGoldcure(el, sc), hoop: () => buildHoop(el, sc), palme: () => buildPalme(el, sc), tutcoffin: () => buildTutcoffin(el, sc), akan: () => buildAkan(el, sc), softgold: () => buildSoftgold(el, sc), rhino: () => buildRhino(el, sc), goldtrain: () => buildGoldtrain(el, sc), alchemy: () => buildAlchemy(el, sc), knox: () => buildKnox(el, sc), youphone: () => buildYouphone(el, sc), grammy: () => buildGrammy(el, sc), ukmark: () => buildUkmark(el, sc), webb: () => buildWebb(el, sc), edinburgh: () => buildEdinburgh(el, sc), salvage: () => buildSalvage(el, sc), nobel: () => buildNobel(el, sc), wimbledon: () => buildWimbledon(el, sc), hotring: () => buildHotring(el, sc), lostring: () => buildLostring(el, sc), ballon: () => buildBallon(el, sc), fineness: () => buildFineness(el, sc), skydagger: () => buildSkydagger(el, sc), brinksmat: () => buildBrinksmat(el, sc), holycrown: () => buildHolycrown(el, sc), ironcrown: () => buildIroncrown(el, sc), klimt: () => buildKlimt(el, sc), shipgold: () => buildShipgold(el, sc), nickel: () => buildNickel(el, sc), tinycoin: () => buildTinycoin(el, sc), troy: () => buildTroy(el, sc), olympia: () => buildOlympia(el, sc), tutbeard: () => buildTutbeard(el, sc), springcore: () => buildSpringcore(el, sc), finial: () => buildFinial(el, sc), brex: () => buildBrex(el, sc), blackmark: () => buildBlackmark(el, sc), faraday: () => buildFaraday(el, sc), blood: () => buildBlood(el, sc), saliera: () => buildSaliera(el, sc), owl: () => buildOwl(el, sc), stamp925: () => buildStamp925(el, sc), hare: () => buildHare(el, sc), toilet: () => buildToilet(el, sc), xrf: () => buildXrf(el, sc) })[sc.type]?.() || null;
   const nodes = [...el.querySelectorAll(".node")], links = [...el.querySelectorAll(".link i")], cnote = el.querySelector(".chainnote");
   const segs = [...el.querySelectorAll(".bdseg")], bdrows = [...el.querySelectorAll(".bdrow")];
   if (sc.type === "breakdown") { const tot = sc.parts.reduce((n, p) => n + p.grams, 0), full = 936; let w = sc.parts.map(p => Math.max(22, p.grams / tot * full)); const over = w.reduce((a, b) => a + b, 0) - full; const big = w.indexOf(Math.max(...w)); w[big] -= over; sc._w = w; }
@@ -12740,6 +12740,246 @@ function drawStamp925(o, sc, lt) {
   const lq = eb(prog(lt, u0 - .25, .45)); o.loop.style.opacity = clamp(lq * 1.6, 0, 1); o.loop.setAttribute("transform", "translate(468 390) scale(" + (.5 + .5 * lq).toFixed(3) + ") rotate(" + (2 * Math.sin(lt * 1.7)).toFixed(2) + ") translate(-468 -390)");
   s9Spark(o, lt, u0);
 }
+/* ---------- xrf: gold plated with gold fools an X-ray tester (121.json, GIA Gems & Gemology Summer 2025 'Gold-Plated Gold'; Evident gold testing guide). Generic objects only, no brands. modes: mask (a pale 10K card; an 18K mask drops onto it on mask_cue, a big "?" pops on q_cue), tester (a pendant on a tray; a handheld X-ray tester slides in; beam fires on xray_cue; scratch and acid icons pop crossed out on scratch_cue and acid_cue; the screen reads 18K with a "reading in seconds" pill on read_cue), surface (a cut slab of metal; X-ray waves fall on surface_cue and stop at the thin top band, which lights up; "outer layer: read" on outer_cue; the core dims with "not read"), fool (a pale 10K bar, the tester reads 10K; a nozzle sprays a bright coat on plate_cue; the reading flips to 18K with a shake on read_cue; a grey "plating: not detected" tag on see_cue), twist (a big pendant cutaway: bright 18K skin round a pale 10K core; "gold plated with gold" on plated_cue, "18K layer" on layer_cue, "10K core" on core_cue), scope (a microscope view zooms in on scope_cue: bright plating with worn patches; red arrows on rub_cue; "base: 10K" tag on base_cue), check (top pill on top_cue; three cards XRF, Microscope, Density on a_cue, b_cue, c_cue) ---------- */
+function xfDefs(n) {
+  return '<defs><linearGradient id="xfg' + n + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient>' +
+    '<linearGradient id="xfp' + n + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F4F1E4"/><stop offset=".5" stop-color="#D2CAA8"/><stop offset="1" stop-color="#8F866A"/></linearGradient>' +
+    '<linearGradient id="xft' + n + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9EEF4"/><stop offset=".55" stop-color="#B9C3CF"/><stop offset="1" stop-color="#7C8794"/></linearGradient>' +
+    '<linearGradient id="xfb' + n + '" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#7FD8FF" stop-opacity=".9"/><stop offset="1" stop-color="#7FD8FF" stop-opacity=".15"/></linearGradient>' +
+    '<radialGradient id="xfh' + n + '" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".75"/><stop offset="1" stop-color="#FFC93A" stop-opacity="0"/></radialGradient>' +
+    '<clipPath id="xfbox' + n + '"><rect x="0" y="0" width="936" height="700" rx="36"/></clipPath>' +
+    '<clipPath id="xfscope' + n + '"><circle cx="468" cy="380" r="240"/></clipPath></defs>';
+}
+function xfPendant(n, fill, edge) { // a pendant centred on 0,0 (oval about 180 x 230) with a bail
+  return '<rect x="-22" y="-162" width="44" height="40" rx="14" fill="none" stroke="' + edge + '" stroke-width="16"/><rect x="-22" y="-162" width="44" height="40" rx="14" fill="none" stroke="url(#xfg' + n + ')" stroke-width="8"/>' +
+    '<ellipse cx="0" cy="0" rx="96" ry="124" fill="' + edge + '"/><ellipse cx="0" cy="-3" rx="88" ry="116" fill="' + fill + '"/>' +
+    '<ellipse cx="0" cy="-3" rx="60" ry="84" fill="none" stroke="' + edge + '" stroke-width="5" opacity=".45"/><path d="M-62 -60 Q-40 -104 4 -110" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linecap="round" opacity=".6"/>';
+}
+function xfTester(n) { // a generic handheld X-ray tester, nose pointing left at 0,0
+  return '<path d="M10 -40 L170 -60 Q200 -62 206 -30 L214 40 Q216 62 190 64 L30 60 Q8 58 4 36Z" fill="url(#xft' + n + ')" stroke="#3A4452" stroke-width="7"/>' +
+    '<rect x="-30" y="-22" width="44" height="44" rx="10" fill="#4A5462" stroke="#2A323E" stroke-width="6"/><rect x="-38" y="-12" width="14" height="24" rx="4" fill="#7FD8FF"/>' +
+    '<path d="M120 60 L150 60 L176 190 Q178 206 160 206 L132 206 Q116 206 116 190Z" fill="#5A6472" stroke="#2A323E" stroke-width="7"/>' +
+    '<rect x="60" y="-40" width="126" height="78" rx="12" fill="#0E1A2C" stroke="#2A323E" stroke-width="5"/>';
+}
+function xfIcon(kind) { // scratch file or acid drop, centred on 0,0, about 90 px
+  if (kind === "acid") return '<path d="M0 -46 Q34 -2 34 18 A34 34 0 0 1 -34 18 Q-34 -2 0 -46Z" fill="#9BE36A" stroke="#2F6A1E" stroke-width="6"/><path d="M-14 6 Q-16 20 -6 28" stroke="#FFFFFF" stroke-width="6" fill="none" stroke-linecap="round" opacity=".7"/>';
+  return '<g transform="rotate(-35)"><rect x="-10" y="-50" width="20" height="74" rx="6" fill="#B9C3CF" stroke="#3A4452" stroke-width="5"/>' + Array.from({ length: 6 }, (_, k) => '<path d="M-8 ' + (-42 + k * 11) + ' L8 ' + (-36 + k * 11) + '" stroke="#3A4452" stroke-width="3"/>').join("") + '<rect x="-14" y="22" width="28" height="34" rx="8" fill="#7A4A26" stroke="#3A2210" stroke-width="5"/></g>';
+}
+function xfCross(s, r) { const g = svgEl("g", { opacity: 0 }, s); g.innerHTML = '<circle r="' + r + '" fill="none" stroke="#E5534B" stroke-width="10"/><path d="M' + (-r * .7) + ' ' + (r * .7) + ' L' + (r * .7) + ' ' + (-r * .7) + '" stroke="#E5534B" stroke-width="10" stroke-linecap="round"/>'; return g; }
+function buildXrf(el, sc) {
+  const s = svgEl("svg", { viewBox: "0 0 936 700" }, el.querySelector(".vis"));
+  const n = "xf" + (window.KXF = (window.KXF || 0) + 1);
+  const o = { s, n, mode: sc.mode || "tester" };
+  s.innerHTML = xfDefs(n);
+  svgEl("rect", { x: 0, y: 0, width: 936, height: 700, rx: 36, fill: "#1B2A4A" }, s);
+  svgEl("rect", { x: 0, y: 0, width: 936, height: 700, rx: 36, fill: "none", stroke: "#F0C75A", "stroke-width": 4, opacity: .5 }, s);
+  const cl = svgEl("g", { "clip-path": "url(#xfbox" + n + ")" }, s);
+  o.sparks = Array.from({ length: 6 }, (_, k) => { const p = ebSparkle(cl, 18, "#FFFFFF"); p._x = 110 + k * 145; p._y = k % 2 ? 150 : 620; return p; });
+  const G = "url(#xfg" + n + ")", P = "url(#xfp" + n + ")";
+  if (o.mode === "mask") {
+    o.tTop = lakePill(s, 468, 66, 200, "#FFFFFF", "#1B120C", sc.top_label || "How does 10K pass as 18K?", 38);
+    o.glow = svgEl("ellipse", { cx: 468, cy: 380, rx: 300, ry: 250, fill: "url(#xfh" + n + ")", opacity: 0 }, cl);
+    o.card = svgEl("g", {}, cl);
+    o.card.innerHTML = '<rect x="-150" y="-170" width="300" height="340" rx="36" fill="' + P + '" stroke="#6E5E34" stroke-width="9"/><text y="40" text-anchor="middle" font-family="Inter" font-weight="900" font-size="130" fill="#4E4222">10K</text>' +
+      '<circle cx="-50" cy="-80" r="16" fill="#2A2116"/><circle cx="50" cy="-80" r="16" fill="#2A2116"/><path d="M-36 110 Q0 130 36 110" stroke="#2A2116" stroke-width="9" fill="none" stroke-linecap="round"/>';
+    o.mask = svgEl("g", { opacity: 0 }, cl);
+    o.mask.innerHTML = '<path d="M-172 -190 L172 -190 L172 40 Q172 70 140 70 L-140 70 Q-172 70 -172 40Z" fill="' + G + '" stroke="#7A5512" stroke-width="9"/>' +
+      '<path d="M-150 -168 Q0 -186 150 -168" stroke="#FFFFFF" stroke-width="10" fill="none" stroke-linecap="round" opacity=".6"/>' +
+      '<ellipse cx="-50" cy="-80" rx="34" ry="24" fill="#1B2A4A"/><ellipse cx="50" cy="-80" rx="34" ry="24" fill="#1B2A4A"/><circle cx="-50" cy="-80" r="14" fill="#2A2116"/><circle cx="50" cy="-80" r="14" fill="#2A2116"/>' +
+      '<text y="30" text-anchor="middle" font-family="Inter" font-weight="900" font-size="96" fill="#5A3A0A">18K</text>' +
+      '<path d="M-172 -60 L-230 -96 M172 -60 L230 -96" stroke="#1B120C" stroke-width="8" stroke-linecap="round"/>';
+    o.q = svgEl("g", { opacity: 0 }, s);
+    o.q.innerHTML = '<circle cx="770" cy="210" r="76" fill="#E5534B" stroke="#FFFFFF" stroke-width="8"/><text x="770" y="246" text-anchor="middle" font-family="Inter" font-weight="900" font-size="110" fill="#FFFFFF">?</text>';
+    return o;
+  }
+  if (o.mode === "tester") {
+    o.tTop = lakePill(s, 468, 66, 200, "#FFFFFF", "#1B120C", sc.top_label || "XRF: an X-ray tester", 40);
+    svgEl("rect", { x: 70, y: 520, width: 380, height: 40, rx: 14, fill: "#2B4372", stroke: "#3E5A8E", "stroke-width": 4 }, cl);
+    o.glow = svgEl("ellipse", { cx: 260, cy: 380, rx: 200, ry: 200, fill: "url(#xfh" + n + ")", opacity: .5 }, cl);
+    o.pend = svgEl("g", {}, cl); o.pend.innerHTML = '<g transform="translate(260 380) scale(.95)">' + xfPendant(n, G, "#5E3F0A") + '</g>';
+    o.beam = svgEl("polygon", { points: "560,380 330,300 330,460", fill: "url(#xfb" + n + ")", opacity: 0 }, cl);
+    o.waves = Array.from({ length: 4 }, () => svgEl("path", { d: "", stroke: "#BFEFFF", "stroke-width": 6, fill: "none", "stroke-linecap": "round", opacity: 0 }, cl));
+    o.gun = svgEl("g", {}, cl); o.gun.innerHTML = xfTester(n);
+    o.scr = svgEl("text", { x: 123, y: 16, "text-anchor": "middle", "font-family": "Inter", "font-weight": 900, "font-size": 50, fill: "#58E08A", opacity: 0 }, o.gun); o.scr.textContent = sc.reading || "18K";
+    o.dots = svgEl("text", { x: 123, y: 14, "text-anchor": "middle", "font-family": "Inter", "font-weight": 900, "font-size": 40, fill: "#7FD8FF", opacity: 0 }, o.gun); o.dots.textContent = "...";
+    o.icons = ["scratch", "acid"].map((k, j) => { const g = svgEl("g", { opacity: 0 }, s); g.innerHTML = xfIcon(k); g._x = 160 + j * 200; const x = xfCross(g, 62); x.setAttribute("class", "xfx"); g._x2 = x; return g; });
+    o.tRead = lakePill(s, 668, 620, 200, "#58E08A", "#1B120C", sc.read_label || "a reading in seconds", 36);
+    return o;
+  }
+  if (o.mode === "surface") {
+    o.tTop = lakePill(s, 468, 66, 200, "#FFFFFF", "#1B120C", sc.top_label || "What XRF reads", 40);
+    o.slab = svgEl("g", {}, cl);
+    o.slab.innerHTML = '<rect x="110" y="300" width="716" height="320" rx="24" fill="#5E3F0A"/><rect x="118" y="308" width="700" height="304" rx="18" fill="' + G + '"/>' +
+      '<path d="M140 330 L520 330" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity=".5"/>';
+    o.band = svgEl("rect", { x: 118, y: 308, width: 700, height: 34, rx: 12, fill: "#FFF6C8", opacity: 0 }, cl);
+    o.dim = svgEl("rect", { x: 118, y: 344, width: 700, height: 268, rx: 14, fill: "#0E1A2C", opacity: 0 }, cl);
+    o.waves = Array.from({ length: 5 }, (_, k) => svgEl("path", { d: "", stroke: "#BFEFFF", "stroke-width": 7, fill: "none", "stroke-linecap": "round", opacity: 0 }, cl));
+    o.emit = svgEl("g", {}, cl); o.emit.innerHTML = '<rect x="398" y="118" width="140" height="56" rx="16" fill="url(#xft' + n + ')" stroke="#3A4452" stroke-width="6"/><rect x="448" y="170" width="40" height="24" rx="6" fill="#4A5462" stroke="#2A323E" stroke-width="5"/>';
+    o.lead = svgEl("path", { d: "M826 325 L870 325 L870 250", stroke: "#FFE27A", "stroke-width": 6, fill: "none", "stroke-linecap": "round", opacity: 0 }, s);
+    o.tOuter = lakePill(s, 700, 240, 200, "#FFE27A", "#1B120C", sc.outer_label || "outer layer: read", 34);
+    o.tCore = lakePill(s, 468, 500, 200, "#2B4372", "#FFFFFF", sc.core_label || "inside: not read", 40);
+    return o;
+  }
+  if (o.mode === "fool") {
+    o.tTop = lakePill(s, 468, 66, 200, "#FFFFFF", "#1B120C", sc.top_label || "A gem lab's warning", 40);
+    o.bar = svgEl("g", {}, cl);
+    o.bar.innerHTML = '<path d="M90 470 L150 330 L400 330 L460 470Z" fill="#6E5E34"/><path d="M98 464 L154 338 L396 338 L452 464Z" fill="' + P + '"/><text x="275" y="430" text-anchor="middle" font-family="Inter" font-weight="900" font-size="72" fill="#4E4222">10K</text>';
+    o.coat = svgEl("g", { opacity: 0 }, cl);
+    o.coat.innerHTML = '<path d="M90 470 L150 330 L400 330 L460 470Z" fill="none" stroke="#FFE27A" stroke-width="14" stroke-linejoin="round"/><path d="M150 330 L400 330" stroke="#FFF6C8" stroke-width="8" stroke-linecap="round"/>';
+    o.spray = Array.from({ length: 14 }, () => svgEl("circle", { r: 7, fill: "#FFE27A", opacity: 0 }, cl));
+    o.nozzle = svgEl("g", { opacity: 0 }, cl); o.nozzle.innerHTML = '<path d="M-30 -60 L30 -60 L18 0 L-18 0Z" fill="url(#xft' + n + ')" stroke="#3A4452" stroke-width="6"/><rect x="-46" y="-96" width="92" height="40" rx="10" fill="#5A6472" stroke="#2A323E" stroke-width="6"/>';
+    o.beam = svgEl("polygon", { points: "600,410 470,360 470,450", fill: "url(#xfb" + n + ")", opacity: .8 }, cl);
+    o.gun = svgEl("g", {}, cl); o.gun.innerHTML = xfTester(n);
+    o.r10 = svgEl("text", { x: 123, y: 16, "text-anchor": "middle", "font-family": "Inter", "font-weight": 900, "font-size": 50, fill: "#F4EAC8" }, o.gun); o.r10.textContent = "10K";
+    o.r18 = svgEl("text", { x: 123, y: 16, "text-anchor": "middle", "font-family": "Inter", "font-weight": 900, "font-size": 50, fill: "#58E08A", opacity: 0 }, o.gun); o.r18.textContent = "18K";
+    o.flash = svgEl("rect", { x: 0, y: 0, width: 936, height: 700, fill: "#FFFFFF", opacity: 0 }, cl);
+    o.tSee = svgEl("g", { opacity: 0 }, s);
+    o.tSee.innerHTML = '<rect x="234" y="574" width="468" height="78" rx="39" fill="#3A4150" stroke="#9AA3B0" stroke-width="5"/><rect x="262" y="592" width="42" height="42" rx="8" fill="none" stroke="#C9D0DA" stroke-width="6"/><text x="490" y="628" text-anchor="middle" font-family="Inter" font-weight="900" font-size="36" fill="#E4EBF2">' + esc(sc.see_label || "plating: not detected") + '</text>';
+    return o;
+  }
+  if (o.mode === "twist") {
+    o.tTop = lakePill(s, 468, 66, 200, "#FFFFFF", "#1B120C", sc.top_label || "Gold-plated gold", 42);
+    o.glow = svgEl("ellipse", { cx: 400, cy: 400, rx: 290, ry: 280, fill: "url(#xfh" + n + ")", opacity: .5 }, cl);
+    o.pend = svgEl("g", {}, cl);
+    o.pend.innerHTML = '<g transform="translate(380 400) scale(1.55)"><ellipse cx="0" cy="0" rx="96" ry="124" fill="#5E3F0A"/><ellipse cx="0" cy="0" rx="90" ry="118" fill="#FFE27A"/><ellipse cx="0" cy="0" rx="78" ry="106" fill="' + P + '" stroke="#8A7A4A" stroke-width="3"/>' +
+      '<path d="M-46 -40 Q-30 -76 4 -82" stroke="#FFFFFF" stroke-width="7" fill="none" stroke-linecap="round" opacity=".45"/><rect x="-22" y="-160" width="44" height="40" rx="14" fill="none" stroke="#5E3F0A" stroke-width="16"/><rect x="-22" y="-160" width="44" height="40" rx="14" fill="none" stroke="#F0C75A" stroke-width="8"/></g>';
+    o.skin = svgEl("ellipse", { cx: 380, cy: 400, rx: 132, ry: 175, fill: "none", stroke: "#FFF6C8", "stroke-width": 9, opacity: 0 }, cl);
+    o.flash = svgEl("rect", { x: 0, y: 0, width: 936, height: 700, fill: "#FFFFFF", opacity: 0 }, cl);
+    o.lead1 = svgEl("path", { d: "M510 300 L600 250", stroke: "#FFE27A", "stroke-width": 7, "stroke-linecap": "round", opacity: 0 }, s);
+    o.lead2 = svgEl("path", { d: "M440 460 L600 480", stroke: "#F4EAC8", "stroke-width": 7, "stroke-linecap": "round", opacity: 0 }, s);
+    o.tPlated = lakePill(s, 430, 630, 200, "#F0C75A", "#1B120C", sc.plated_label || "gold plated with finer gold", 34);
+    o.tLayer = lakePill(s, 730, 250, 200, "#FFE27A", "#1B120C", sc.layer_label || "18K layer", 40);
+    o.tCore = lakePill(s, 730, 480, 200, "#F4EAC8", "#1B120C", sc.core_label || "10K core", 40);
+    const nt = svgEl("text", { x: 900, y: 680, "text-anchor": "end", "font-family": "Inter", "font-weight": 700, "font-size": 22, fill: "#9FB2D6" }, s); nt.textContent = sc.scale_note || "not to scale";
+    return o;
+  }
+  if (o.mode === "scope") {
+    o.tTop = lakePill(s, 468, 66, 200, "#FFFFFF", "#1B120C", sc.top_label || "Under the microscope", 40);
+    o.view = svgEl("g", {}, s);
+    const sc2 = svgEl("g", { "clip-path": "url(#xfscope" + n + ")" }, o.view);
+    svgEl("rect", { x: 200, y: 120, width: 540, height: 520, fill: G }, sc2);
+    let tex = ""; for (let k = 0; k < 12; k++) tex += '<path d="M' + (200 + k * 48) + ' 120 l-60 520" stroke="#FFF6C8" stroke-width="5" opacity=".25"/>';
+    const tx = svgEl("g", {}, sc2); tx.innerHTML = tex;
+    o.patches = [[400, 300, 70, 44, -12], [560, 470, 80, 50, 18], [360, 520, 52, 34, 6]].map(([x, y, rx, ry, r]) => { const g = svgEl("g", { opacity: 0 }, sc2); g.innerHTML = '<ellipse cx="' + x + '" cy="' + y + '" rx="' + (rx + 6) + '" ry="' + (ry + 6) + '" transform="rotate(' + r + ' ' + x + ' ' + y + ')" fill="#B07D22" opacity=".8"/><ellipse cx="' + x + '" cy="' + y + '" rx="' + rx + '" ry="' + ry + '" transform="rotate(' + r + ' ' + x + ' ' + y + ')" fill="' + P + '"/><path d="M' + (x - rx * .5) + ' ' + (y - ry * .2) + ' l' + (rx * .6) + ' ' + (ry * .3) + '" stroke="#9E8A56" stroke-width="4" opacity=".7"/>'; g._x = x; g._y = y; return g; });
+    svgEl("circle", { cx: 468, cy: 380, r: 240, fill: "none", stroke: "#0B111C", "stroke-width": 30 }, o.view);
+    svgEl("circle", { cx: 468, cy: 380, r: 240, fill: "none", stroke: "#DDE3EA", "stroke-width": 8 }, o.view);
+    o.arrows = o.patches.map((p, k) => { const g = svgEl("g", { opacity: 0 }, s); const dx = k === 1 ? 1 : -1; g.innerHTML = '<path d="M' + (p._x + dx * 150) + ' ' + (p._y - 90) + ' L' + (p._x + dx * 70) + ' ' + (p._y - 34) + '" stroke="#E5534B" stroke-width="12" stroke-linecap="round"/><path d="M' + (p._x + dx * 70) + ' ' + (p._y - 34) + ' l' + (dx * 34) + ' -4 M' + (p._x + dx * 70) + ' ' + (p._y - 34) + ' l' + (dx * 10) + ' -32" stroke="#E5534B" stroke-width="12" stroke-linecap="round"/>'; return g; });
+    o.tRub = lakePill(s, 260, 170, 200, "#E5534B", "#FFFFFF", sc.rub_label || "plating rubbed off", 32);
+    o.tBase = lakePill(s, 640, 630, 200, "#F4EAC8", "#1B120C", sc.base_label || "base: 10K", 44);
+    return o;
+  }
+  // check
+  o.tTop = lakePill(s, 468, 66, 200, "#FFFFFF", "#1B120C", sc.top_label || "One test is not proof", 40);
+  const C = sc.cards_text || [["XRF", "reads the surface"], ["Microscope", "finds worn plating"], ["Density", "checks the whole piece"]];
+  const ic = [
+    '<polygon points="40,0 -30,-26 -30,26" fill="#7FD8FF" opacity=".8"/><rect x="40" y="-20" width="50" height="40" rx="8" fill="#B9C3CF" stroke="#3A4452" stroke-width="5"/>',
+    '<rect x="-12" y="-60" width="24" height="70" rx="6" fill="#B9C3CF" stroke="#3A4452" stroke-width="5" transform="rotate(25)"/><path d="M-40 50 L40 50 M10 50 Q40 20 20 -10" stroke="#3A4452" stroke-width="9" fill="none" stroke-linecap="round"/>',
+    '<path d="M-36 -40 L-36 40 Q-36 54 -22 54 L22 54 Q36 54 36 40 L36 -40" fill="#7FD8FF" fill-opacity=".35" stroke="#E4EBF2" stroke-width="6"/><path d="M-32 -6 L32 -6" stroke="#7FD8FF" stroke-width="5"/><ellipse cx="0" cy="28" rx="16" ry="20" fill="' + G + '" stroke="#5E3F0A" stroke-width="4"/>'];
+  o.cards = C.map((c, k) => { const g = svgEl("g", { opacity: 0 }, cl); g.innerHTML = '<rect x="-140" y="-220" width="280" height="440" rx="30" fill="#2B4372" stroke="' + (k ? "#F0C75A" : "#7FD8FF") + '" stroke-width="7"/><g transform="translate(0 -110)">' + ic[k] + '</g>' +
+      '<text y="30" text-anchor="middle" font-family="Inter" font-weight="900" font-size="' + (c[0].length > 6 ? 40 : 60) + '" fill="#FFFFFF">' + esc(c[0]) + '</text>' +
+      c[1].split(" ").reduce((a, w) => { const L = a[a.length - 1]; if ((L + " " + w).trim().length > 12) a.push(w); else a[a.length - 1] = (L + " " + w).trim(); return a; }, [""]).map((t, j) => '<text y="' + (96 + j * 42) + '" text-anchor="middle" font-family="Inter" font-weight="800" font-size="34" fill="#E4EBF2">' + esc(t) + '</text>').join(""); g._x = 168 + k * 300; return g; });
+  return o;
+}
+function xfSpark(o, lt, t0) { o.sparks.forEach((p, j) => { const q = t0 == null ? 0 : prog(lt, t0 + j * .06, .7); const v = q > 0 && q < 1 ? Math.sin(q * Math.PI) : 0; p.setAttribute("opacity", v.toFixed(2)); p.setAttribute("transform", "translate(" + p._x + " " + p._y + ") scale(" + (.5 + .7 * v).toFixed(2) + ")"); }); }
+function xfWave(p, x0, y0, x1, y1, ph, amp) { const L = Math.hypot(x1 - x0, y1 - y0) || 1, nx = -(y1 - y0) / L, ny = (x1 - x0) / L; let d = ""; for (let k = 0; k <= 24; k++) { const u = k / 24, o = Math.sin(u * L / 26 - ph) * amp; d += (k ? "L" : "M") + (x0 + (x1 - x0) * u + nx * o).toFixed(1) + " " + (y0 + (y1 - y0) * u + ny * o).toFixed(1); } p.setAttribute("d", d); }
+function drawXrf(o, sc, lt) {
+  if (o.mode === "mask") {
+    const m0 = cueT(sc, sc.mask_cue || "pass", 1.2), q0 = cueT(sc, sc.q_cue, m0 + .8);
+    popIn(o.tTop, eb(prog(lt, .02, .35)), 468, 66);
+    o.card.setAttribute("transform", "translate(468 400) rotate(" + (2 * Math.sin(lt * 2)).toFixed(2) + ")");
+    const mq = eo(prog(lt, m0 - .35, .4)), hit = Math.max(0, 1 - Math.abs(lt - m0 - .05) / .3);
+    o.mask.style.opacity = clamp(mq * 3, 0, 1);
+    o.mask.setAttribute("transform", "translate(468 " + (400 - 520 * (1 - mq) + 8 * hit).toFixed(1) + ") rotate(" + (2 * Math.sin(lt * 2)).toFixed(2) + ")");
+    o.glow.setAttribute("opacity", (mq * (.45 + .2 * Math.sin(lt * 5))).toFixed(2));
+    const qq = eb(prog(lt, q0 - .1, .4)); o.q.style.opacity = clamp(qq * 1.6, 0, 1); o.q.setAttribute("transform", "translate(770 210) scale(" + (.3 + .7 * qq) + ") rotate(" + (8 * Math.sin(lt * 3)).toFixed(2) + ") translate(-770 -210)");
+    xfSpark(o, lt, m0);
+    return;
+  }
+  if (o.mode === "tester") {
+    const x0 = cueT(sc, sc.xray_cue || "X-ray", 1), s0 = cueT(sc, sc.scratch_cue || "scratch", 3), a0 = cueT(sc, sc.acid_cue || "acid", 3.6), r0 = cueT(sc, sc.read_cue || "seconds", 4.5);
+    popIn(o.tTop, eb(prog(lt, .02, .35)), 468, 66);
+    const gq = eo(prog(lt, Math.max(.05, x0 - .7), .5));
+    o.gun.setAttribute("transform", "translate(" + (570 + 420 * (1 - gq)).toFixed(1) + " " + (380 + 4 * Math.sin(lt * 2)).toFixed(1) + ")");
+    const on = lt >= x0 - .05 ? 1 : 0;
+    o.beam.setAttribute("opacity", (on * (.55 + .25 * Math.sin(lt * 9))).toFixed(2));
+    o.waves.forEach((w, k) => { const u = ((lt * 1.4 + k / 4) % 1); xfWave(w, 540 - 200 * u, 380 - 70 * u, 540 - 200 * u, 380 + 70 * u, 0, 0); w.setAttribute("d", "M" + (540 - 200 * u).toFixed(1) + " " + (380 - 70 * u).toFixed(1) + " Q" + (520 - 200 * u).toFixed(1) + " 380 " + (540 - 200 * u).toFixed(1) + " " + (380 + 70 * u).toFixed(1)); w.setAttribute("opacity", (on * (1 - u) * .9).toFixed(2)); });
+    const sq = [s0, a0];
+    o.icons.forEach((g, k) => { const q = eb(prog(lt, sq[k] - .1, .4)); g.style.opacity = clamp(q * 1.6, 0, 1); g.setAttribute("transform", "translate(" + g._x + " 180) scale(" + (.4 + .6 * q).toFixed(3) + ")"); g._x2.style.opacity = eo(prog(lt, sq[k] + .2, .2)); });
+    o.dots.style.opacity = on && lt < r0 ? .6 + .4 * Math.sin(lt * 10) : 0;
+    const rq = prog(lt, r0 - .05, .2), hit = Math.max(0, 1 - Math.abs(lt - r0 - .05) / .3);
+    o.scr.style.opacity = rq; o.scr.setAttribute("transform", "translate(123 0) scale(" + (1 + .25 * hit) + ") translate(-123 0)");
+    o.glow.setAttribute("opacity", (.4 + .2 * Math.sin(lt * 4) + .3 * hit).toFixed(2));
+    popIn(o.tRead, eb(prog(lt, r0, .4)), 668, 620);
+    xfSpark(o, lt, r0);
+    return;
+  }
+  if (o.mode === "surface") {
+    const s0 = cueT(sc, sc.surface_cue || "surface", 1.5), u0 = cueT(sc, sc.outer_cue || "outer", s0 + 1);
+    popIn(o.tTop, eb(prog(lt, .02, .35)), 468, 66);
+    const on = lt >= s0 - .5 ? 1 : 0;
+    o.waves.forEach((w, k) => { const u = ((lt * 1.2 + k / 5) % 1), y = 200 + 108 * u; xfWave(w, 330, y, 606, y, lt * 6 + k, 10); w.setAttribute("opacity", (on * Math.sin(u * Math.PI) * .95).toFixed(2)); });
+    const bq = eo(prog(lt, s0 - .1, .35)), hit = Math.max(0, 1 - Math.abs(lt - s0 - .05) / .3);
+    o.band.setAttribute("opacity", (bq * (.65 + .3 * Math.abs(Math.sin(lt * 5))) ).toFixed(2));
+    o.slab.setAttribute("transform", "translate(0 " + (6 * hit).toFixed(1) + ")");
+    o.dim.setAttribute("opacity", (.55 * eo(prog(lt, u0 + .2, .5))).toFixed(2));
+    o.lead.setAttribute("opacity", eo(prog(lt, u0 - .1, .3)).toFixed(2));
+    popIn(o.tOuter, eb(prog(lt, u0 - .1, .4)), 700, 240);
+    popIn(o.tCore, eb(prog(lt, u0 + .5, .4)), 468, 500);
+    xfSpark(o, lt, s0);
+    return;
+  }
+  if (o.mode === "fool") {
+    const p0 = cueT(sc, sc.plate_cue || "plating", 1.5), r0 = cueT(sc, sc.read_cue || "18", p0 + 2), e0 = cueT(sc, sc.see_cue || "see", r0 + 1.5);
+    popIn(o.tTop, eb(prog(lt, .02, .35)), 468, 66);
+    o.gun.setAttribute("transform", "translate(610 410)");
+    const nq = prog(lt, p0 - .4, 1.4), nv = nq > 0 && nq < 1 ? 1 : 0;
+    o.nozzle.style.opacity = nv; o.nozzle.setAttribute("transform", "translate(" + (130 + 290 * eo(nq)).toFixed(1) + " 250)");
+    o.spray.forEach((c, k) => { const u = ((lt * 2.2 + k / 14) % 1), x = 130 + 290 * eo(nq) + (k % 5 - 2) * 10 * u; c.setAttribute("cx", x.toFixed(1)); c.setAttribute("cy", (260 + 70 * u).toFixed(1)); c.setAttribute("opacity", (nv * (1 - u)).toFixed(2)); });
+    const cq = eo(prog(lt, p0 - .2, 1.2)); o.coat.setAttribute("opacity", cq.toFixed(2));
+    const hit = Math.max(0, 1 - Math.abs(lt - r0 - .05) / .3), fl = lt >= r0 - .05 ? 1 : 0;
+    o.r10.style.opacity = 1 - fl; o.r18.style.opacity = fl;
+    o.r18.setAttribute("transform", "translate(123 0) scale(" + (1 + .3 * hit) + ") translate(-123 0)");
+    o.gun.setAttribute("transform", "translate(" + (610 + 8 * hit * Math.sin(lt * 70)).toFixed(1) + " 410)");
+    o.flash.setAttribute("opacity", (hit * .35).toFixed(2));
+    const sq = eb(prog(lt, e0 - .1, .4)); o.tSee.style.opacity = clamp(sq * 1.6, 0, 1); o.tSee.setAttribute("transform", "translate(468 613) scale(" + (.4 + .6 * sq) + ") translate(-468 -613)");
+    xfSpark(o, lt, r0);
+    return;
+  }
+  if (o.mode === "twist") {
+    const p0 = cueT(sc, sc.plated_cue || "plated", 1.5), l0 = cueT(sc, sc.layer_cue || "layer", p0 + 1.5), c0 = cueT(sc, sc.core_cue || "core", l0 + 1);
+    popIn(o.tTop, eb(prog(lt, .02, .35)), 468, 66);
+    const hit = Math.max(0, 1 - Math.abs(lt - p0 - .05) / .3);
+    o.pend.setAttribute("transform", "translate(380 400) scale(" + (1 + .04 * hit) + ") rotate(" + (2 * Math.sin(lt * 1.5)).toFixed(2) + ") translate(-380 -400)");
+    o.flash.setAttribute("opacity", (hit * .5).toFixed(2));
+    o.glow.setAttribute("opacity", (.4 + .2 * Math.sin(lt * 4)).toFixed(2));
+    o.skin.setAttribute("opacity", (eo(prog(lt, l0 - .1, .3)) * (.5 + .5 * Math.abs(Math.sin(lt * 4)))).toFixed(2));
+    o.skin.setAttribute("transform", o.pend.getAttribute("transform"));
+    popIn(o.tPlated, eb(prog(lt, p0 - .05, .4)), 430, 630);
+    o.lead1.setAttribute("opacity", eo(prog(lt, l0 - .1, .3)).toFixed(2));
+    popIn(o.tLayer, eb(prog(lt, l0 - .1, .4)), 730, 250);
+    o.lead2.setAttribute("opacity", eo(prog(lt, c0 - .1, .3)).toFixed(2));
+    popIn(o.tCore, eb(prog(lt, c0 - .1, .4)), 730, 480);
+    xfSpark(o, lt, p0);
+    return;
+  }
+  if (o.mode === "scope") {
+    const s0 = cueT(sc, sc.scope_cue || "microscope", .5), r0 = cueT(sc, sc.rub_cue || "rubbed", 2), b0 = cueT(sc, sc.base_cue || "10", r0 + 1.5);
+    popIn(o.tTop, eb(prog(lt, .02, .35)), 468, 66);
+    const zq = eo(prog(lt, Math.max(.05, s0 - .3), .6));
+    o.view.setAttribute("transform", "translate(468 380) scale(" + (.25 + .75 * zq).toFixed(3) + ") rotate(" + (1.2 * Math.sin(lt * 1.3)).toFixed(2) + ") translate(-468 -380)");
+    o.view.style.opacity = clamp(zq * 2, 0, 1);
+    o.patches.forEach((g, k) => g.setAttribute("opacity", eo(prog(lt, r0 - .5 + k * .12, .4)).toFixed(2)));
+    o.arrows.forEach((g, k) => { const q = eb(prog(lt, r0 - .05 + k * .1, .35)); g.style.opacity = clamp(q * 1.6, 0, 1); const bob = 6 * Math.sin(lt * 5 + k); g.setAttribute("transform", "translate(0 " + bob.toFixed(1) + ")"); });
+    popIn(o.tRub, eb(prog(lt, r0 + .3, .4)), 260, 170);
+    popIn(o.tBase, eb(prog(lt, b0 - .1, .4)), 640, 630);
+    xfSpark(o, lt, b0);
+    return;
+  }
+  const t0 = cueT(sc, sc.top_cue || "one", .3), cs = [cueT(sc, sc.a_cue || "XRF", 1.8), cueT(sc, sc.b_cue || "microscope", 2.6), cueT(sc, sc.c_cue || "density", 3.4)];
+  popIn(o.tTop, eb(prog(lt, t0 - .1, .4)), 468, 66);
+  o.cards.forEach((g, k) => { const q = eb(prog(lt, cs[k] - .12, .4)); g.style.opacity = clamp(q * 1.6, 0, 1); const hit = Math.max(0, 1 - Math.abs(lt - cs[k] - .05) / .3); g.setAttribute("transform", "translate(" + g._x + " " + (410 + 5 * Math.sin(lt * 2 + k)).toFixed(1) + ") scale(" + ((.4 + .6 * q) * (1 + .05 * hit)).toFixed(3) + ")"); });
+  xfSpark(o, lt, cs[2]);
+}
 /* ---------- springcore: a hidden base metal spring inside hallmarked gold (109.json). Bangle drawn by scBangle (an elliptical gold band; x-ray copy shows a grey coil running all the way round inside). modes: rule (an "Assay Offices' rule" pill; "Base metal only" on base_cue, "where gold can't do the job" on cant_cue with can't in red; a coil drops in and boings on spring_cue with an "e.g. a spring" pill), clasp (a gold chain and lobster clasp; the gate swings open on open_cue and a tiny outlined spring pops out (never coloured steel: the source does not say what clasp springs are made of); a green CAN BE IGNORED stamp thumps on ignore_cue), scale (the x-ray bangle on the left; a "whole piece" weight bar on the right fills with grey from but_cue and slams into a dashed 50% MAX line on half_cue; the label reads "at most"), stamp (the inside of a bangle with three hallmark punches; a magnifier slides along on mark_cue and stops on "+ SPRING", which lights up gold on spring_cue; a "spring inside" pill on hide_cue) ---------- */
 function scCoilPath(cx, cy, rx, ry, turns, amp) {
   let d = ""; const n = 720;
@@ -22065,6 +22305,18 @@ function render(t) {
         if (pt) { const q = pp0 == null ? 0 : eb(prog(lt, pp0, .4)); pt.setAttribute("opacity", clamp(q * 1.6, 0, 1).toFixed(2)); pt.setAttribute("transform", "translate(91 327) scale(" + (.3 + .7 * q).toFixed(3) + ") translate(-91 -327)"); }
         if (ln) { const q = l0 == null ? 0 : eo(prog(lt, l0 - .4, .5)); ln.setAttribute("opacity", clamp(q * 1.4, 0, 1).toFixed(2)); ln.setAttribute("transform", "translate(" + (160 * (1 - q)).toFixed(1) + " " + (120 * (1 - q) + 3 * Math.sin(lt * 2)).toFixed(1) + ")");
           if (zm) zm.setAttribute("transform", "translate(200 170) scale(" + (.15 + .85 * eo(prog(lt, l0 - .1, .5))).toFixed(3) + ") translate(-200 -170)"); } }
+      if (s.pr && s.sc.prop.type === "platedpendant") { // hook prop (121.json): pendant on a tray from frame 1; "18K SOLID" tag on solid_cue; knife flash and pale 10K core under a bright skin on cut_cue; red 10K tag on ten_cue
+        const p = s.sc.prop, so0 = cueT(s.sc, p.solid_cue, null), c0 = cueT(s.sc, p.cut_cue, null), t0 = cueT(s.sc, p.ten_cue, null);
+        const all = s.pr.querySelector(".ppall"), gl = s.pr.querySelector(".ppglow"), co = s.pr.querySelector(".ppcore"), kn = s.pr.querySelector(".ppknife"), sk = s.pr.querySelector(".ppskin"), sh = s.pr.querySelector(".ppshine"), so = s.pr.querySelector(".ppsolid"), te = s.pr.querySelector(".ppten");
+        const cq = c0 == null ? 0 : eo(prog(lt, c0 - .1, .35)), kq = c0 == null ? 0 : prog(lt, c0 - .45, .35), hit = c0 == null ? 0 : Math.max(0, 1 - Math.abs(lt - c0 - .05) / .3), th = t0 == null ? 0 : Math.max(0, 1 - Math.abs(lt - t0 - .05) / .3);
+        if (gl) gl.setAttribute("opacity", (.5 + .2 * Math.sin(lt * 5) + .3 * hit).toFixed(2));
+        if (co) co.setAttribute("opacity", cq.toFixed(2));
+        if (kn) { kn.setAttribute("opacity", (kq > 0 && kq < 1 ? Math.sin(kq * Math.PI) : 0).toFixed(2)); kn.setAttribute("x", (-400 + 800 * kq).toFixed(1)); }
+        if (sk) sk.setAttribute("opacity", (cq * (.55 + .45 * Math.abs(Math.sin(lt * 4)))).toFixed(2));
+        if (sh) sh.setAttribute("opacity", (.6 * (1 - cq)).toFixed(2));
+        if (all) all.setAttribute("transform", "translate(" + (8 * (hit + th) * Math.sin(lt * 70)).toFixed(1) + " " + (4 * Math.sin(lt * 2.2)).toFixed(1) + ") translate(200 220) scale(" + (1 + .06 * hit).toFixed(3) + ") rotate(" + (2 * Math.sin(lt * 1.7)).toFixed(2) + ") translate(-200 -220)");
+        if (so) { const q = so0 == null ? 0 : eb(prog(lt, so0 - .1, .35)); so.setAttribute("opacity", clamp(q * 1.6, 0, 1).toFixed(2)); so.setAttribute("transform", "translate(117 41) scale(" + (.3 + .7 * q).toFixed(3) + ") translate(-117 -41)"); }
+        if (te) { const q = t0 == null ? 0 : eb(prog(lt, t0 - .1, .35)); te.setAttribute("opacity", clamp(q * 1.6, 0, 1).toFixed(2)); te.setAttribute("transform", "translate(326 325) scale(" + ((.3 + .7 * q) * (1 + .15 * th)).toFixed(3) + ") translate(-326 -325)"); } }
       if (s.pr && s.sc.prop.type === "tag925") { // hook and loop prop (118.json): a magnifier over a gold chain tag stamped 925 from frame 1; the stamp pulses on stamp_cue; a red NOT GOLD pill on not_cue; on silver_cue a flash, a shake, the metal turns silver and a SILVER pill pops
         const p = s.sc.prop, k0 = cueT(s.sc, p.stamp_cue, null), n0 = cueT(s.sc, p.not_cue, null), v0 = cueT(s.sc, p.silver_cue, null);
         const all = s.pr.querySelector(".t9all"), gl = s.pr.querySelector(".t9glow"), co = s.pr.querySelector(".t9cool"), sv = s.pr.querySelector(".t9silv"), fl = s.pr.querySelector(".t9flash"), pl = s.pr.querySelector(".t9pill"), nt = s.pr.querySelector(".t9not");
@@ -22336,7 +22588,7 @@ function render(t) {
       else { s.num.parentNode.style.opacity = s.sc.sub_after ? 1 : clamp(wq * 1.5, 0, 1); s.num.parentNode.style.transform = "scale(" + (s.sc.sub_after ? (1 + .1 * (1 - eo(prog(lt, nc - .12, .35)))) : (.6 + .4 * wq)) + ")"; s.num.textContent = s.sc.year ? (s.sc.prefix || "") + String(Math.round(s.sc.value - 12 * (1 - eo(prog(lt, nc - .5, .5))))) + (s.sc.suffix || "") : fmt(s.sc.value * q, s.sc.decimals || 0, s.sc.prefix, s.sc.suffix); } if (s.sc.sub_after) { const sb = s.el.querySelector(".num-sub"); if (sb) { const sq = eo(prog(lt, nc + .9, .45)); sb.style.opacity = sq; sb.style.transform = "translateY(" + ((1 - sq) * 30) + "px)"; } } const bq = clamp((lt - nc - 1.3) / .3, 0, 1); s.num.style.transform = "scale(" + (1 + .12 * Math.sin(Math.PI * bq)) + ")"; s.num.style.transformOrigin = "0 60%"; }
     if (s.delta) { const q = eb(prog(lt, 1.4, .5)); s.delta.style.opacity = clamp(q, 0, 1); s.delta.style.transform = "scale(" + (.6 + .4 * q) + ")"; }
     if (s.arc) { const f = (clamp(s.sc.score, -2, 2) + 2) / 4; const q = eo(prog(lt, .2, 1.4)); s.arc.style.strokeDashoffset = 1131 * (1 - f * q); const ang = -90 + 180 * f; const nq = eb(prog(lt, .2, 1.6)); s.needle.style.transform = "rotate(" + (-90 + (ang + 90) * nq) + "deg)"; }
-    if (s.vis) ({ collide: drawCollide, earth: drawEarth, cube: drawCube, wire: drawWire, hammer: drawHammer, light: drawLight, xray: drawXray, versus: drawVersus, ageing: drawAgeing, shield: drawShield, flask: drawFlask, dig: drawDig, scales: drawScales, roots: drawRoots, leafzoom: drawLeafZoom, treemap: drawTreeMap, route: drawRoute, rain: drawRain, drop: drawDrop, words: drawWords, balance: drawBalance, pie: drawPie, family: drawFamily, atom: drawAtom, beam: drawBeam, thermo: drawThermo, scope: drawScope , cup: drawCup, statue: drawStatue, egg: drawEgg, foil: drawFoil, sea: drawSea, lake: drawLake, crown: drawCrown, core: drawCore, quake: drawQuake, vault: drawVault, varna: drawVarna, record: drawRecord, ransom: drawRansom, heist: drawHeist, hallmark: drawHallmark, goldhat: drawGoldHat, rush: drawRush, alloy: drawAlloy, pyrite: drawPyrite, edible: drawEdible, microbe: drawMicrobe, stool: drawStool, fleece: drawFleece, reef: drawReef, hoard: drawHoard, teeth: drawTeeth, spike: drawSpike, erebus: drawErebus, bigcoin: drawBigcoin, brennus: drawBrennus, liberty: drawLiberty, trophy: drawTrophy, raleigh: drawRaleigh, blanket: drawBlanket, bactria: drawBactria, andes: drawAndes, noche: drawNoche, goldrock: drawGoldrock, filled: drawFilled, wash: drawWash, peacock: drawPeacock, strip: drawStrip, edward: drawEdward, manzikert: drawManzikert, goldrec: drawGoldrec, greenring: drawGreenring, alaric: drawAlaric, davis: drawDavis, gate: drawGate, echelon: drawEchelon, plaza: drawPlaza, fungus: drawFungus, rosegold: drawRosegold, tara: drawTara, goldene: drawGoldene, goldcure: drawGoldcure, hoop: drawHoop, palme: drawPalme, tutcoffin: drawTutcoffin, akan: drawAkan, softgold: drawSoftgold, rhino: drawRhino, goldtrain: drawGoldtrain, alchemy: drawAlchemy, knox: drawKnox, youphone: drawYouphone, grammy: drawGrammy, ukmark: drawUkmark, webb: drawWebb, edinburgh: drawEdinburgh, salvage: drawSalvage, nobel: drawNobel, wimbledon: drawWimbledon, hotring: drawHotring, lostring: drawLostring, ballon: drawBallon, fineness: drawFineness, skydagger: drawSkydagger, brinksmat: drawBrinksmat, holycrown: drawHolycrown, ironcrown: drawIroncrown, klimt: drawKlimt, shipgold: drawShipgold, nickel: drawNickel, tinycoin: drawTinycoin, troy: drawTroy, olympia: drawOlympia, tutbeard: drawTutbeard, springcore: drawSpringcore, finial: drawFinial, brex: drawBrex, blackmark: drawBlackmark, faraday: drawFaraday, blood: drawBlood, saliera: drawSaliera, owl: drawOwl, stamp925: drawStamp925, hare: drawHare, toilet: drawToilet })[s.sc.type](s.vis, s.sc, lt);
+    if (s.vis) ({ collide: drawCollide, earth: drawEarth, cube: drawCube, wire: drawWire, hammer: drawHammer, light: drawLight, xray: drawXray, versus: drawVersus, ageing: drawAgeing, shield: drawShield, flask: drawFlask, dig: drawDig, scales: drawScales, roots: drawRoots, leafzoom: drawLeafZoom, treemap: drawTreeMap, route: drawRoute, rain: drawRain, drop: drawDrop, words: drawWords, balance: drawBalance, pie: drawPie, family: drawFamily, atom: drawAtom, beam: drawBeam, thermo: drawThermo, scope: drawScope , cup: drawCup, statue: drawStatue, egg: drawEgg, foil: drawFoil, sea: drawSea, lake: drawLake, crown: drawCrown, core: drawCore, quake: drawQuake, vault: drawVault, varna: drawVarna, record: drawRecord, ransom: drawRansom, heist: drawHeist, hallmark: drawHallmark, goldhat: drawGoldHat, rush: drawRush, alloy: drawAlloy, pyrite: drawPyrite, edible: drawEdible, microbe: drawMicrobe, stool: drawStool, fleece: drawFleece, reef: drawReef, hoard: drawHoard, teeth: drawTeeth, spike: drawSpike, erebus: drawErebus, bigcoin: drawBigcoin, brennus: drawBrennus, liberty: drawLiberty, trophy: drawTrophy, raleigh: drawRaleigh, blanket: drawBlanket, bactria: drawBactria, andes: drawAndes, noche: drawNoche, goldrock: drawGoldrock, filled: drawFilled, wash: drawWash, peacock: drawPeacock, strip: drawStrip, edward: drawEdward, manzikert: drawManzikert, goldrec: drawGoldrec, greenring: drawGreenring, alaric: drawAlaric, davis: drawDavis, gate: drawGate, echelon: drawEchelon, plaza: drawPlaza, fungus: drawFungus, rosegold: drawRosegold, tara: drawTara, goldene: drawGoldene, goldcure: drawGoldcure, hoop: drawHoop, palme: drawPalme, tutcoffin: drawTutcoffin, akan: drawAkan, softgold: drawSoftgold, rhino: drawRhino, goldtrain: drawGoldtrain, alchemy: drawAlchemy, knox: drawKnox, youphone: drawYouphone, grammy: drawGrammy, ukmark: drawUkmark, webb: drawWebb, edinburgh: drawEdinburgh, salvage: drawSalvage, nobel: drawNobel, wimbledon: drawWimbledon, hotring: drawHotring, lostring: drawLostring, ballon: drawBallon, fineness: drawFineness, skydagger: drawSkydagger, brinksmat: drawBrinksmat, holycrown: drawHolycrown, ironcrown: drawIroncrown, klimt: drawKlimt, shipgold: drawShipgold, nickel: drawNickel, tinycoin: drawTinycoin, troy: drawTroy, olympia: drawOlympia, tutbeard: drawTutbeard, springcore: drawSpringcore, finial: drawFinial, brex: drawBrex, blackmark: drawBlackmark, faraday: drawFaraday, blood: drawBlood, saliera: drawSaliera, owl: drawOwl, stamp925: drawStamp925, hare: drawHare, toilet: drawToilet, xrf: drawXrf })[s.sc.type](s.vis, s.sc, lt);
     if (s.nodes && s.nodes.length) {
       const N = s.sc.nodes, times = N.map(n => n.cue ? cueT(s.sc, n.cue, null) : null);
       const first = times[0] != null ? times[0] : .3; let last = first; times.forEach(x => { if (x != null) last = Math.max(last, x); });

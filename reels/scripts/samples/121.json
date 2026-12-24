@@ -1,1 +1,275 @@
-{}
+{
+ "id": "sample-121",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "practical",
+ "music": "hype",
+ "title": "This 18K gold pendant was 10K inside",
+ "lesson": "X-ray fluorescence (XRF) metal testing is one of the most reliable ways to analyse metal composition in the jewellery industry (GIA), giving multi-elemental results in seconds with no sample damage (Evident). But XRF is a surface measurement (Evident). GIA's Carlsbad laboratory reported 'gold-plated gold' (Gems & Gemology, Summer 2025, Carlos Bautista): a pendant submitted as 18K solid gold had a base layer that tested 10K and a top layer that tested 18K, and an item submitted as 14K had a 9K rose gold base under a 13.5K yellow gold layer. GIA says coating 10K gold with a precise amount of gold plating can alter the XRF results, identifying the alloy as 14K or 18K without detecting any of the plating, so visual observation under a microscope is essential. Evident recommends XRF combined with density measurement as the starting point for most operations.",
+ "surprise": "Gold can be plated with higher karat gold, and the right plating can make an X-ray tester read 10K gold as 18K without detecting the plating.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "lab",
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.3,
+   "prop": {
+    "type": "platedpendant",
+    "pos": "left",
+    "size": 580,
+    "solid_cue": "solid",
+    "cut_cue": "Inside,",
+    "ten_cue": "10"
+   },
+   "title": "Sent in as solid 18K. Inside: 10K.",
+   "highlight": [
+    "18K.",
+    "10K."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "expr": "surprised",
+     "pose": "point",
+     "pos": "right"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "solid",
+     "s": "whoosh"
+    },
+    {
+     "at": "Inside,",
+     "s": "riser"
+    },
+    {
+     "at": "10",
+     "s": "impact"
+    }
+   ],
+   "say": "This pendant went to a lab as solid 18 karat gold. Inside, it was 10 karat!",
+   "wall": false
+  },
+  {
+   "type": "xrf",
+   "mode": "mask",
+   "title": "A disguise?",
+   "mask_cue": "pass",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "think",
+    "emote": "question"
+   },
+   "sfx": [
+    {
+     "at": "how",
+     "s": "pop"
+    },
+    {
+     "at": "pass",
+     "s": "whoosh"
+    },
+    {
+     "at": "18",
+     "s": "ding"
+    }
+   ],
+   "q_cue": "18",
+   "say": "So how can 10 karat gold pass as 18 karat?"
+  },
+  {
+   "type": "xrf",
+   "mode": "tester",
+   "title": "How jewellers test gold",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "X-ray",
+     "s": "whoosh"
+    },
+    {
+     "at": "scratch,",
+     "s": "pop"
+    },
+    {
+     "at": "acid,",
+     "s": "pop"
+    },
+    {
+     "at": "seconds.",
+     "s": "ding"
+    }
+   ],
+   "say": "Many jewellers test gold with an X-ray tester called XRF. No scratch, no acid, a reading in seconds."
+  },
+  {
+   "type": "xrf",
+   "mode": "surface",
+   "title": "But here's the catch",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "surface",
+     "s": "pop"
+    },
+    {
+     "at": "outer",
+     "s": "whoosh"
+    },
+    {
+     "at": "layer",
+     "s": "ding"
+    }
+   ],
+   "say": "But XRF only reads the surface: the outer layer of the metal."
+  },
+  {
+   "type": "xrf",
+   "mode": "fool",
+   "camera": "punch",
+   "title": "Fooling the tester",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point",
+    "emote": "idea"
+   },
+   "sfx": [
+    {
+     "at": "plating",
+     "s": "whoosh"
+    },
+    {
+     "at": "18",
+     "s": "impact"
+    },
+    {
+     "at": "see",
+     "s": "pop"
+    }
+   ],
+   "say": "A leading gem lab warns: the right plating can make 10 karat gold read 18 karat, and the tester may not see it!"
+  },
+  {
+   "type": "xrf",
+   "mode": "twist",
+   "title": "Here's the twist",
+   "hold": 0.3,
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "sfx": [
+    {
+     "at": "Here's",
+     "s": "riser"
+    },
+    {
+     "at": "plated",
+     "s": "impact"
+    },
+    {
+     "at": "layer",
+     "s": "whoosh"
+    },
+    {
+     "at": "core.",
+     "s": "ding"
+    }
+   ],
+   "say": "Here's the twist: the pendant was real gold, plated with finer gold! A thin 18 karat layer over a 10 karat core."
+  },
+  {
+   "type": "xrf",
+   "mode": "scope",
+   "title": "How it shows up",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "microscope",
+     "s": "whoosh"
+    },
+    {
+     "at": "rubbed",
+     "s": "pop"
+    },
+    {
+     "at": "10",
+     "s": "ding"
+    }
+   ],
+   "say": "Under the microscope, you can spot where the plating has rubbed off. Underneath, the base tested 10 karat."
+  },
+  {
+   "type": "xrf",
+   "mode": "check",
+   "title": "So remember",
+   "hold": 0.4,
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "proof.",
+     "s": "impact"
+    },
+    {
+     "at": "XRF",
+     "s": "pop"
+    },
+    {
+     "at": "microscope",
+     "s": "pop"
+    },
+    {
+     "at": "density",
+     "s": "ding"
+    }
+   ],
+   "say": "So remember: one test is not proof. Labs pair XRF with a microscope, or a density check."
+  },
+  {
+   "type": "end",
+   "line": "Gold under gold",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "This pendant was sent to a gem lab as solid 18K gold. Inside, it was 10K.\n\nGIA's laboratory calls it gold-plated gold: an 18K top layer over a 10K base. Another piece, sent in as 14K, was 9K rose gold under a 13.5K yellow gold layer. Many jewellers test gold with XRF, an X-ray tester that gives a reading in seconds without a scratch. But XRF reads the surface, and GIA says the right amount of gold plating on 10K gold can make it read 14K or 18K without showing the plating. That is why labs also look under a microscope for worn plating, or check the density of the whole piece.\n\nSave this for the next time someone tests your gold.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#goldjewelry",
+  "#jewelrytips",
+  "#goldtesting",
+  "#didyouknow"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-tell-if-gold-is-real/?utm_source=instagram&utm_medium=social&utm_campaign=tally-xrf-plated-gold",
+ "sources": [
+  "GIA, Gems & Gemology, Summer 2025 (Vol. 61, No. 2), Lab Notes, 'Gold-Plated Gold', Carlos Bautista, GIA Carlsbad (opened 2026-12-24 by slot 4 builder via search then fetch): 'XRF metal testing is one of the most reliable ways to analyze metal composition in the jewelry industry'; Fig. 2: 'In this gold-plated pendant submitted as 18K solid gold, the base layer tested 10K and the top layer tested 18K. Arrows show where the gold plating has rubbed off due to use.'; Fig. 1: 'gold-plated rose gold item submitted as 14K, the rose gold base tested 9K and the yellow gold layer tested 13.5K'; 'coating 10K gold with a precise amount of gold plating can alter the XRF results, identifying the alloy as 14K or 18K gold without detecting any of the plating'; 'visual observation under a microscope is essential to check for metal discoloration, plating damage'. https://www.gia.edu/gems-gemology/summer-2025-lab-notes-gold-plated-gold",
+  "Evident (James Parker and Vladimir Vermus), 'Gold Analysis Testing Guide', 16 June 2026 (opened 2026-12-24 via search then fetch): 'XRF is a surface measurement.'; 'Delivers multi-elemental results in seconds with no sample damage.'; 'XRF combined with density measurement is the recommended starting point for most operations.' https://ims.evidentscientific.com/en/insights/gold-testing-webinar"
+ ],
+ "notes": "Built by slot 4 on 2026-12-24 from READY draft 2026-12-23-xrf-gold-plated-gold.json (A36, checked by A39, 8.7). Sources re-opened via search then fetch; every voice line confirmed. 'A top gem lab' became 'A leading gem lab'. New scene type xrf (mask, tester, surface, fool, twist, scope, check) replaces the story question, statement and rows cards; new hook prop platedpendant (18K SOLID tag on 'solid', knife flash and pale 10K core under a bright skin on 'Inside,', red 10K tag on '10'). Link: how-to-tell-if-gold-is-real (closest to gold testing; 118 used the vermeil guide)."
+}
