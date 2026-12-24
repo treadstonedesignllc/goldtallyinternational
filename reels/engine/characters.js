@@ -597,6 +597,34 @@ function edCrownBodySvg(id) {
   for (let k = 0; k < 10; k++) { const x = -108 + k * 24; b += '<path d="M' + x + ' ' + (-18 + (k % 2) * 10) + ' q4 6 0 12 q-4 -6 0 -12Z" fill="#1B120C"/>'; }
   return b;
 }
+// the Cellini Salt Cellar (Saliera, finished 1543), simplified for the series (116.json): an ebony base with gold bands and medallions, a gold top with blue sea and green land enamel, Neptune (left, bearded, with his trident) and Tellus (right) reclining face to face, a little gold ship (the salt) and a little temple (the pepper). Base bottom centre at 0,0, about 350 wide, the trident tip about 270 up
+function slGrads(id) {
+  return `<linearGradient id="${id}g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><linearGradient id="${id}e" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4A3428"/><stop offset="1" stop-color="#170E0A"/></linearGradient>`;
+}
+function slFigure(id, man) {
+  const G = `url(#${id}g)`, S = "#7A5210", L = "#E3B54A";
+  return `<path d="M-6 -96 Q30 -104 58 -86 L66 -78" stroke="${S}" stroke-width="24" fill="none" stroke-linecap="round"/><path d="M-6 -96 Q30 -104 58 -86 L66 -78" stroke="${L}" stroke-width="17" fill="none" stroke-linecap="round"/>` +
+    `<path d="M2 -110 Q16 -82 40 -84" stroke="${S}" stroke-width="22" fill="none" stroke-linecap="round"/><path d="M2 -110 Q16 -82 40 -84" stroke="${L}" stroke-width="15" fill="none" stroke-linecap="round"/>` +
+    `<ellipse cx="-16" cy="-132" rx="25" ry="46" transform="rotate(-24 -16 -132)" fill="${G}" stroke="${S}" stroke-width="4"/>` +
+    `<path d="M-30 -160 Q-62 -136 -66 -100" stroke="${S}" stroke-width="16" fill="none" stroke-linecap="round"/><path d="M-30 -160 Q-62 -136 -66 -100" stroke="${L}" stroke-width="10" fill="none" stroke-linecap="round"/>` +
+    `<circle cx="-34" cy="-192" r="21" fill="${G}" stroke="${S}" stroke-width="4"/>` +
+    (man ? `<path d="M-50 -186 Q-46 -160 -30 -164 Q-18 -170 -16 -186 Q-30 -176 -50 -186Z" fill="#C9962E" stroke="${S}" stroke-width="2.5"/><path d="M-54 -200 Q-34 -222 -14 -200" stroke="#C9962E" stroke-width="7" fill="none" stroke-linecap="round"/>` +
+      `<path d="M-14 -150 Q4 -168 10 -170" stroke="${S}" stroke-width="14" fill="none" stroke-linecap="round"/><path d="M-14 -150 Q4 -168 10 -170" stroke="${L}" stroke-width="8" fill="none" stroke-linecap="round"/>` +
+      `<path d="M0 -70 L22 -270" stroke="${S}" stroke-width="8" stroke-linecap="round"/><path d="M0 -70 L22 -270" stroke="${L}" stroke-width="4" stroke-linecap="round"/><path d="M4 -262 Q22 -246 40 -258 M22 -270 L24 -244 M4 -262 L2 -284 M40 -258 L44 -280 M22 -270 L23 -294" stroke="${S}" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M4 -262 Q22 -246 40 -258 M4 -262 L2 -284 M40 -258 L44 -280 M22 -270 L23 -294" stroke="${L}" stroke-width="3.5" fill="none" stroke-linecap="round"/>`
+      : `<path d="M-56 -200 Q-36 -226 -14 -202 Q-6 -186 -12 -176" stroke="#C9962E" stroke-width="9" fill="none" stroke-linecap="round"/><circle cx="-44" cy="-214" r="9" fill="#C9962E" stroke="${S}" stroke-width="2"/>`);
+}
+function slSaliera(id) {
+  const G = `url(#${id}g)`, S = "#7A5210";
+  return `<path d="M-176 0 L-168 -58 Q0 -74 168 -58 L176 0 Q0 14 -176 0Z" fill="url(#${id}e)" stroke="#0E0806" stroke-width="5"/>` +
+    `<path d="M-171 -42 Q0 -58 171 -42" stroke="#E3B54A" stroke-width="6" fill="none"/><path d="M-174 -10 Q0 4 174 -10" stroke="#B07D22" stroke-width="4" fill="none"/>` +
+    [-126, -63, 0, 63, 126].map(x => `<ellipse cx="${x}" cy="-25" rx="15" ry="10" fill="${G}" stroke="${S}" stroke-width="2.5"/>`).join("") +
+    `<ellipse cx="0" cy="-66" rx="166" ry="24" fill="${G}" stroke="${S}" stroke-width="4"/>` +
+    `<path d="M-150 -70 Q-120 -80 -90 -70 Q-60 -60 -30 -70 Q-12 -76 0 -72 L0 -58 Q-80 -50 -150 -62Z" fill="#2E6FB8" opacity=".92"/><path d="M-140 -68 Q-120 -74 -100 -68 M-80 -64 Q-60 -70 -40 -64" stroke="#BFE0FF" stroke-width="3" fill="none"/>` +
+    `<path d="M0 -72 Q40 -80 80 -72 Q120 -64 150 -70 L150 -62 Q80 -50 0 -58Z" fill="#3E8A4A" opacity=".92"/>` +
+    `<g transform="translate(-60 0)">${slFigure(id, true)}</g><g transform="translate(60 0) scale(-1 1)">${slFigure(id, false)}</g>` +
+    `<g transform="translate(-108 -78)"><path d="M-44 -6 Q0 22 44 -6 L34 -22 L-34 -22Z" fill="${G}" stroke="${S}" stroke-width="4"/><ellipse class="slsalt" cx="0" cy="-22" rx="30" ry="8" fill="#FFFFFF" stroke="#C9CFD8" stroke-width="2"/><path d="M40 -10 Q58 -30 50 -44" stroke="#E3B54A" stroke-width="6" fill="none" stroke-linecap="round"/></g>` +
+    `<g transform="translate(108 -80)"><rect x="-26" y="-34" width="52" height="34" fill="${G}" stroke="${S}" stroke-width="4"/><path d="M-14 -34 L-14 0 M0 -34 L0 0 M14 -34 L14 0" stroke="${S}" stroke-width="3"/><path d="M-34 -34 L0 -56 L34 -34Z" fill="${G}" stroke="${S}" stroke-width="4"/></g>`;
+}
 function edCrownSvg(id, dia) { return edCrownBodySvg(id) + edGemsSvg(dia); }
 // an older, simpler open crown (the medieval one), base centre 0,0
 function edOldCrownSvg(id) {
@@ -1540,6 +1568,16 @@ function prop(type, label) {
         `<g class="tjtag" opacity="0"><rect x="-6" y="62" width="160" height="74" rx="37" fill="#F0C75A" stroke="#7A5210" stroke-width="6"/><text x="74" y="113" text-anchor="middle" font-family="Inter" font-weight="900" font-size="46" fill="#3A2606">GOLD</text></g>` +
         `<g class="tjstamp" opacity="0"><g transform="translate(316 92) rotate(12)"><rect x="-90" y="-40" width="180" height="80" rx="12" fill="#FFFFFF" fill-opacity=".85" stroke="#E5534B" stroke-width="9"/><text y="19" text-anchor="middle" font-family="Inter" font-weight="900" font-size="54" fill="#E5534B">COPY</text></g></g>` +
         `<g class="tjskin" opacity="0"><rect x="10" y="262" width="380" height="68" rx="34" fill="#FFFFFF" stroke="#1B120C" stroke-width="5"/><text x="200" y="308" text-anchor="middle" font-family="Inter" font-weight="900" font-size="38" fill="#1B120C">THIN GOLD SKIN</text></g>`;
+    })(),
+    saliera: (() => { // hook prop (116.json): see the saliera block in template.html. The Cellini Salt Cellar (slSaliera) glows on a navy museum plinth; on grab_cue a dark gloved hand swoops down and lifts it; a $60 MILLION tag pops on value_cue; on bury_cue the hand pushes it down into a mound of earth that rises in front, with a spade, and leaves only the trident tip showing
+      return `<defs>${slGrads("psl")}<radialGradient id="pslh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".85"/><stop offset="1" stop-color="#FFC93A" stop-opacity="0"/></radialGradient></defs>` +
+        `<ellipse class="slglow" cx="200" cy="200" rx="195" ry="170" fill="url(#pslh)" opacity=".6"/>` +
+        `<g class="slplinth"><rect x="54" y="304" width="292" height="96" rx="8" fill="#1F3A68" stroke="#F0C75A" stroke-width="5"/><rect x="40" y="292" width="320" height="18" rx="6" fill="#F0C75A" stroke="#7A5210" stroke-width="3"/></g>` +
+        `<g class="slobj"><g transform="translate(200 296) scale(.95)">${slSaliera("psl")}</g></g>` +
+        `<g class="sldirt" opacity="0"><path d="M-20 410 Q30 262 200 252 Q370 262 420 410Z" fill="#6A4A2E" stroke="#3A2414" stroke-width="6"/>` + Array.from({ length: 14 }, (_, k) => `<circle cx="${40 + (k * 61) % 320}" cy="${300 + (k * 37) % 90}" r="${4 + k % 3 * 2}" fill="#8A6440"/>`).join("") +
+        `<g transform="translate(330 250) rotate(28)"><rect x="-7" y="-150" width="14" height="150" rx="5" fill="#9A6A3A" stroke="#4A2A10" stroke-width="3"/><rect x="-24" y="-166" width="48" height="18" rx="8" fill="#9A6A3A" stroke="#4A2A10" stroke-width="3"/><path d="M-32 0 L32 0 L26 60 Q0 82 -26 60Z" fill="#AEB6C2" stroke="#4A5260" stroke-width="4"/></g></g>` +
+        `<g class="slhand" opacity="0"><path d="M200 -420 L200 60" stroke="#1B1B24" stroke-width="56" stroke-linecap="round"/><rect x="170" y="40" width="60" height="22" rx="8" fill="#3A3A48" stroke="#14141C" stroke-width="3"/><path d="M160 66 Q150 110 166 122 M184 70 Q178 120 192 130 M208 70 Q210 122 222 128 M234 66 Q246 108 236 120" stroke="#2A2A34" stroke-width="22" fill="none" stroke-linecap="round"/><ellipse cx="200" cy="80" rx="46" ry="30" fill="#2A2A34"/></g>` +
+        `<g class="sltag" opacity="0"><rect x="150" y="14" width="250" height="68" rx="34" fill="#F0C75A" stroke="#7A5210" stroke-width="5"/><text x="275" y="61" text-anchor="middle" font-family="Inter" font-weight="900" font-size="36" fill="#1B120C">$60 MILLION</text></g>`;
     })(),
     bar: `<path d="M70 250 L120 120 L300 120 L350 250Z" fill="#E3B54A" stroke="#A8761C" stroke-width="6"/><path d="M120 120 L300 120 L280 150 L140 150Z" fill="#FFF0B8" opacity=".6"/><text x="210" y="215" text-anchor="middle" font-family="Inter" font-weight="800" font-size="34" fill="#7A5514">999.9</text>`
   };

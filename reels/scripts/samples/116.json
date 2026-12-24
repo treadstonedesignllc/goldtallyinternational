@@ -1,1 +1,321 @@
-{}
+{
+ "id": "sample-116",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "slot": 1,
+ "music": "drive",
+ "title": "A thief stole a gold masterpiece, then buried it in a forest",
+ "lesson": "Benvenuto Cellini finished the Saliera, a gold, enamel and ebony salt and pepper holder, for King Francis I of France in 1543. On 11 May 2003 a thief climbed scaffolding into Vienna's Kunsthistorisches Museum and took it; the alarms went off but were ignored as false. A store camera caught him buying the phone used for a failed ransom text. When police released the photos in January 2006, he turned himself in, the Saliera was found buried in a box in a forest near Zwettl, and the thief, an alarm systems expert, got four years.",
+ "surprise": "The man who stole a gold masterpiece valued at about $60 million, past alarms that rang and were ignored, was an alarm systems expert.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "museum",
+   "camera": "punch",
+   "title": "A $60 million gold masterpiece, buried in a forest.",
+   "highlight": [
+    "$60",
+    "million",
+    "buried"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "expr": "surprised",
+     "pose": "point",
+     "pos": "right"
+    }
+   ],
+   "prop": {
+    "type": "saliera",
+    "pos": "left",
+    "size": 470,
+    "grab_cue": "stole",
+    "value_cue": "sixty",
+    "bury_cue": "buried"
+   },
+   "instant": true,
+   "sfx": [
+    {
+     "at": "stole",
+     "s": "whoosh"
+    },
+    {
+     "at": "sixty",
+     "s": "coin"
+    },
+    {
+     "at": "buried",
+     "s": "impact"
+    },
+    {
+     "at": "forest.",
+     "s": "ding"
+    }
+   ],
+   "say": "A thief stole a gold treasure worth sixty million dollars, then buried it in a forest."
+  },
+  {
+   "type": "saliera",
+   "mode": "king",
+   "title": "The Saliera",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "salt_cue": "salt",
+   "pepper_cue": "pepper",
+   "cellini_cue": "Cellini",
+   "king_cue": "King",
+   "year_cue": "1543.",
+   "sfx": [
+    {
+     "at": "salt",
+     "s": "pop"
+    },
+    {
+     "at": "pepper",
+     "s": "pop"
+    },
+    {
+     "at": "Cellini",
+     "s": "whoosh"
+    },
+    {
+     "at": "King",
+     "s": "ding"
+    },
+    {
+     "at": "1543.",
+     "s": "coin"
+    }
+   ],
+   "say": "It's the Saliera, a golden salt and pepper holder Benvenuto Cellini finished for King Francis the First in 1543."
+  },
+  {
+   "type": "saliera",
+   "mode": "climb",
+   "title": "Vienna, 2003",
+   "riser": true,
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "point"
+   },
+   "year_cue": "2003,",
+   "scaffold_cue": "scaffolding.",
+   "climb_cue": "climbs",
+   "gallery_cue": "gallery.",
+   "sfx": [
+    {
+     "at": "scaffolding.",
+     "s": "whoosh"
+    },
+    {
+     "at": "climbs",
+     "s": "whoosh2"
+    },
+    {
+     "at": "gallery.",
+     "s": "impact"
+    }
+   ],
+   "say": "In 2003, it sits in a museum in Vienna, covered in scaffolding. A thief climbs that scaffolding, straight into the gallery."
+  },
+  {
+   "type": "saliera",
+   "mode": "alarm",
+   "title": "The alarms",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "alarm_cue": "alarms",
+   "ignored_cue": "ignored",
+   "morning_cue": "morning.",
+   "sfx": [
+    {
+     "at": "alarms",
+     "s": "impact"
+    },
+    {
+     "at": "ignored",
+     "s": "pop"
+    },
+    {
+     "at": "morning.",
+     "s": "ding"
+    }
+   ],
+   "say": "The alarms go off! But they're ignored as a false alarm. Nobody notices it's gone until morning."
+  },
+  {
+   "type": "saliera",
+   "mode": "phone",
+   "title": "The ransom",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "point"
+   },
+   "fail_cue": "fails.",
+   "camera_cue": "camera",
+   "buying_cue": "buying",
+   "text_cue": "text",
+   "sfx": [
+    {
+     "at": "fails.",
+     "s": "impact"
+    },
+    {
+     "at": "camera",
+     "s": "whoosh"
+    },
+    {
+     "at": "buying",
+     "s": "pop"
+    },
+    {
+     "at": "text",
+     "s": "ding"
+    }
+   ],
+   "say": "A ransom attempt fails. But a store camera caught the man buying a phone, used to text the police."
+  },
+  {
+   "type": "saliera",
+   "mode": "photos",
+   "title": "Do you know this man?",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "photos_cue": "photos.",
+   "like_cue": "looks",
+   "turns_cue": "turns",
+   "sfx": [
+    {
+     "at": "photos.",
+     "s": "impact"
+    },
+    {
+     "at": "looks",
+     "s": "pop"
+    },
+    {
+     "at": "turns",
+     "s": "whoosh"
+    }
+   ],
+   "say": "Police release the photos. People he knows say he looks like the man. So he turns himself in."
+  },
+  {
+   "type": "saliera",
+   "mode": "forest",
+   "title": "Found",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer"
+   },
+   "day_cue": "next",
+   "dig_cue": "find",
+   "box_cue": "box,",
+   "zwettl_cue": "Zwettl.",
+   "sfx": [
+    {
+     "at": "find",
+     "s": "whoosh"
+    },
+    {
+     "at": "box,",
+     "s": "coin"
+    },
+    {
+     "at": "Zwettl.",
+     "s": "ding"
+    }
+   ],
+   "say": "The next day, police find the Saliera buried in a box, in a forest near Zwettl."
+  },
+  {
+   "type": "saliera",
+   "mode": "expert",
+   "title": "The twist",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "expert_cue": "expert.",
+   "years_cue": "four",
+   "worked_cue": "worked.",
+   "nobody_cue": "Nobody",
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "whoosh"
+    },
+    {
+     "at": "expert.",
+     "s": "impact"
+    },
+    {
+     "at": "four",
+     "s": "impact"
+    },
+    {
+     "at": "worked.",
+     "s": "ding"
+    },
+    {
+     "at": "Nobody",
+     "s": "pop"
+    }
+   ],
+   "say": "Here's the twist. The thief is an alarm systems expert. He gets four years. The alarms worked. Nobody listened."
+  },
+  {
+   "type": "end",
+   "line": "The alarms worked. Nobody listened.",
+   "cta": "Follow for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "A thief stole a gold masterpiece, then buried it in a forest.\n\nThe Saliera is a salt and pepper holder of gold, enamel and ebony that Benvenuto Cellini finished for King Francis I of France in 1543. On 11 May 2003 a thief climbed the scaffolding on Vienna's Kunsthistorisches Museum and took it from the gallery. The alarms went off, but they were ignored as false, and nobody noticed until 8:20 in the morning. A ransom attempt failed, but a store camera had filmed the man buying the phone used to text the police. In January 2006 police released the photos, people he knew said he looked like the man, and Robert Mang turned himself in. The next day the Saliera, valued at about $60 million, was found buried in a box in a forest near Zwettl. Mang, an alarm systems expert, got four years in prison.\n\nWould you have ignored that alarm?\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#arttheft",
+  "#history",
+  "#vienna",
+  "#didyouknow",
+  "#goldfacts"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-store-gold-safely/?utm_source=instagram&utm_medium=social&utm_campaign=tally-saliera",
+ "sources": [
+  "Wikipedia, Cellini Salt Cellar: completed in 1543 for Francis I of France; gold, vitreous enamel, ebony and ivory; temple designed to house the pepper; stolen 11 May 2003 from the Kunsthistorisches Museum, covered by scaffolding; alarms ignored as false, undiscovered until 8:20 am; insured for an estimated $60 million; recovered 21 January 2006 buried in a box in a forest near Zwettl; Robert Mang turned himself in after police released surveillance photos recognised by acquaintances; sentenced to 4 years",
+  "AP via Sun Journal, 22 Jan 2006 (https://www.sunjournal.com/2006/01/22/art-theft-suspect-turns/): $60 million Renaissance figurine; photos from a surveillance camera of him buying a cell phone used to text police during a failed ransom attempt; acquaintances told him he resembled the person sought; buried in a wooden case near Zwettl",
+  "AP via HeraldNet, 21 Jan 2006 (https://www.heraldnet.com/news/store-cam-cracks-art-heist-mystery/): store cam cracks art-heist mystery",
+  "UPI, 11 May 2004 (https://www.upi.com/Entertainment_News/2004/05/11/Year-passes-without-clue-to-Cellini-theft/35851084298735/): thieves entered a gallery from scaffolding erected for repairs; valued conservatively at $60 million",
+  "Indiana Daily Student / AP, 7 Sep 2006 (https://idsnews.com/article/2006/09/figurine-thief-sentenced-to-four-years-in-prison): Mang, an alarm systems expert, sentenced to four years; recovery a day after he turned himself in",
+  "Smarthistory (https://smarthistory.org/?p=54585): a ship bowl designed to hold salt and a temple that would have held pepper; the thief buried it in a nearby forest and turned himself in"
+ ]
+}
