@@ -18795,20 +18795,20 @@ function drawToilet(o, sc, lt) {
   }
   if (o.mode === "raid") {
     const m0 = C("men_cue", "Five", .1), c0 = C("cars_cue", "Two", 1), h0 = C("ham_cue", "Sledgehammers.", 2.6), r0 = C("rip_cue", "rip", 3.6);
-    const sw = eo(prog(lt, h0 - .3, .4)); o.out.setAttribute("opacity", (1 - sw).toFixed(2)); o.inn.setAttribute("opacity", sw.toFixed(2));
+    const sw = eo(prog(lt, h0 - .12, .3)); o.out.setAttribute("opacity", (1 - sw).toFixed(2)); o.inn.setAttribute("opacity", sw.toFixed(2));
     o.men.forEach((p, k) => { const q = eb(prog(lt, m0 + k * .12, .3)); p.g.setAttribute("opacity", clamp(q * 1.6, 0, 1)); p.g.setAttribute("transform", "translate(" + p.x + " " + (p.y + 40 * (1 - q)).toFixed(1) + ")"); });
-    const cq = prog(lt, c0 - .2, 1.1), hitG = cq > .55;
+    const cq = prog(lt, c0 - .35, .8), hitG = cq > .55;
     o.cars.forEach((g, k) => { const u = clamp(cq - k * .12, 0, 1), x = -260 + u * 680, y = 560 + k * 70 - u * 40; g.setAttribute("transform", "translate(" + x.toFixed(1) + " " + y.toFixed(1) + ") rotate(" + (-8 * u).toFixed(1) + ") translate(0 " + (Math.sin(lt * 40) * 2).toFixed(1) + ")"); });
-    const gq = hitG ? eo(prog(lt, c0 + .4, .3)) : 0;
+    const gq = hitG ? eo(prog(lt, c0 + .1, .25)) : 0;
     o.gateL.setAttribute("transform", "translate(318 470) rotate(" + (-70 * gq) + ")"); o.gateR.setAttribute("transform", "translate(618 470) rotate(" + (70 * gq) + ")");
     const rq = eo(prog(lt, r0, .8));
     o.ham.forEach((p, k) => { const sv = lt > h0 - .1 && rq < 1 ? Math.max(0, Math.sin((lt - h0) * 9 + k * 2)) : 0; p.hm.setAttribute("transform", "translate(" + (p.d * 20) + " -96) rotate(" + (p.d * (-60 + 100 * sv)).toFixed(1) + ")"); p.g.setAttribute("transform", "translate(" + p.x + " " + p.y + ")"); });
     o.toilet.setAttribute("transform", "translate(" + (468 + Math.sin(lt * 60) * 5 * (lt > h0 && rq < 1 ? 1 : 0)).toFixed(1) + " " + (610 - 200 * rq).toFixed(1) + ") rotate(" + (-14 * rq).toFixed(1) + ")");
     o.hole.setAttribute("opacity", rq.toFixed(2)); o.glow.setAttribute("cy", (470 - 200 * rq).toFixed(0));
     o.debris.forEach((d, k) => { const u = prog(lt, r0 + (k % 4) * .05, .9); d.setAttribute("opacity", (u > 0 && u < 1 ? 1 - u : 0).toFixed(2)); d.setAttribute("x", (468 + Math.cos(k * 2.1) * u * 300).toFixed(0)); d.setAttribute("y", (600 - Math.sin(k * 1.3 + 1) * u * 200 + u * u * 220).toFixed(0)); });
-    o.flash.setAttribute("opacity", (.55 * Math.max(H(lt, c0 + .5, .25), H(lt, h0, .25), H(lt, r0, .25))).toFixed(2));
+    o.flash.setAttribute("opacity", (.55 * Math.max(H(lt, c0 + .15, .2), H(lt, h0, .25), H(lt, r0, .25))).toFixed(2));
     pin(o.tMen, m0, 200, 62); popIn(o.tCars, eb(prog(lt, c0 - .1, .4)) * (1 - sw), 640, 62); popIn(o.tHam, eb(prog(lt, h0 - .1, .4)), 468, 62);
-    if (lt < h0 - .3) o.tHam.style.opacity = 0;
+    if (lt < h0 - .12) o.tHam.style.opacity = 0;
     if (lt > h0 - .1) o.tMen.style.opacity = clamp(1 - sw, 0, 1);
     return;
   }
