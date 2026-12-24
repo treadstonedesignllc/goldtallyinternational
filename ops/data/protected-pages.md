@@ -4,7 +4,7 @@ Every page with 1 or more clicks in the last 28 days of Search Console data. Unt
 
 Source: ops/data/gsc/latest.json, checked_at 2026-12-21T10:49Z, top_pages_28d (207 pages, 28-day totals 58 clicks, 34533 impressions). Written by A41, 21 Dec 2026. A page that gains a click in a later pull is protected from that pull on; A41 adds it on its next run.
 
-33 pages (Turkey buying guide added by A41 2026-12-22T13:00Z from the 10:44Z pull):
+34 pages (Turkey buying guide added by A41 2026-12-22T13:00Z from the 10:44Z pull; /gold-price/ngn/ added by A41 2026-12-24T01:55Z from the 23 Dec 22:36Z pull, first click, task 202612232331):
 
 | Clicks | Impressions | Position | Page |
 |---:|---:|---:|---|
@@ -41,6 +41,7 @@ Source: ops/data/gsc/latest.json, checked_at 2026-12-21T10:49Z, top_pages_28d (2
 | 1 | 27 | 12.7 | /guides/gold-rate-in-sharjah-today/ |
 | 1 | 25 | 6.6 | /guides/bajus-gold-price-history/ |
 | 1 | 14 | 32.4 | /guides/how-to-buy-gold-online-safely/ |
+| 1 | 138 | 28.8 | /gold-price/ngn/ |
 
 ## Near-click pages (CEO decision 89, 22 Dec 2026, owner's concern)
 Pages on Google's first page (position 12 or better) with 30 or more impressions and no click yet. Same freeze as above until 4 Jan 2027: no title, meta description or H1 change. They are closest to their first click; rewriting them resets Google's tests. A41 adds a page here when a later pull puts it in this band.

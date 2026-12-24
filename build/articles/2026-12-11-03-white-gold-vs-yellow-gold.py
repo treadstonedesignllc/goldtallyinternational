@@ -23,9 +23,9 @@ guide("white-gold-vs-yellow-gold", "White Gold vs Yellow Gold Value: Is White Go
 <p>CAMEO describes the palladium alloy as soft and the nickel alloy as hard. Many white alloys still have a faint warm tint, which is where rhodium comes in.</p>
 
 <h2>What is yellow gold made of?</h2>
-<p>Yellow gold is gold alloyed with silver and copper, and sometimes a little zinc. Pure 24K gold is also yellow, so "yellow gold" can mean either pure gold or a yellow alloy; the karat stamp tells you which. CAMEO gives these example yellow alloys, with the density of each where it lists one:</p>
+<p>Yellow gold is gold alloyed with silver and copper, and sometimes a little zinc. Pure 24K gold is also yellow, so "yellow gold" can mean either pure gold or a yellow alloy; the karat stamp tells you which. CAMEO gives these example yellow alloys, with the density of each where it lists one (the pure gold figure is the LBMA's):</p>
 {tbl(["Example alloy", "Gold", "Silver", "Copper", "Density (g/cm³)"], [
-    ["24K", "100%", "None", "None", "19.23"],
+    ["24K", "100%", "None", "None", "19.32 (LBMA figure)"],
     ["22K yellow gold", "91.7%", "5.5%", "2.8%", "17.9"],
     ["18K yellow gold", "75%", "12.5%", "12.5%", "15.45"],
     ["18K pale yellow gold", "75%", "16.0%", "9.0%", "15.6"],
