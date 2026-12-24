@@ -1527,7 +1527,7 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
         cq = 1.754 * 22 / 24
         ct = 7.016 * 22 / 24
         lede = (f"<strong>Turkish gold prices today: at the last reported price ({d}), gram altın (24 ayar) was {m(ref_karat_g(24))} per gram "
-                f"and 22 ayar {m(ref_karat_g(22))} per gram, so the gold in a çeyrek ziynet ({cq:.3f} g pure) was worth about {m(ref_karat_g(24) * cq)} "
+                f"and 22 ayar, the purity also called 916 gold, {m(ref_karat_g(22))} per gram, so the gold in a çeyrek ziynet ({cq:.3f} g pure) was worth about {m(ref_karat_g(24) * cq)} "
                 f"and in a tam (1 lira, Ata) ziynet ({ct:.3f} g pure) about {m(ref_karat_g(24) * ct)}.</strong> "
                 "These are gold values before the jeweller's margin and işçilik. The board below updates live with the time of each price; "
                 "Kapalıçarşı shops post their own buying and selling prices, so compare any quote with these figures. "
@@ -1536,6 +1536,11 @@ def price_page(slug, code, plural, title, h1, desc, paras, faqs):
                  f"At the last reported price ({d}), the gold value was {m(ref_karat_g(24))} per gram of 24 ayar (gram altın), {m(ref_karat_g(22))} of 22 ayar, "
                  f"{m(ref_karat_g(18))} of 18 ayar and {m(ref_karat_g(14))} of 14 ayar. These are spot-based figures. Jewellers sell above them and buy back below them. "
                  "The board on this page shows the live figure."),
+                ("What is the 916 gold rate today in Turkey?",
+                 f"916 gold is 22 ayar: 22 parts of 24 are gold, which is 916 parts per 1,000, the number stamped on the piece in South Asia and the Gulf. "
+                 f"At the last reported price ({d}), 916 gold was worth {m(ref_karat_g(22))} per gram, {m(ref_karat_g(22) * 10)} per 10 grams and {m(ref_karat_g(22) * 11.6638)} per tola, "
+                 "the gold value before işçilik and the jeweller's margin. The çeyrek and tam Cumhuriyet coins are 22 ayar too. "
+                 "<a href='/guides/what-is-916-gold/'>What 916 gold means</a> explains the mark."),
                 ("What is a 1 lira (tam) gold coin worth today?",
                  f"The tam or birlik Cumhuriyet coin, also called the 1 lira or Ata coin, is 22 ayar. Darphane gives the ziynet version a weight of 7.016 g, which holds {ct:.3f} g of pure gold, "
                  f"worth about {m(ref_karat_g(24) * ct)} at the last reported price ({d}). The heavier sikke version weighs 7.216 g ({7.216 * 22 / 24:.3f} g pure), about {m(ref_karat_g(24) * 7.216 * 22 / 24)}. "

@@ -311,3 +311,12 @@ Next: Pakistan customs answers 27 Dec; 10K section when FTC page opens; KES body
 - Build 263 pages, all checks and calculator tests pass; only /gold-price/10k/ changed in dist. Goes live at the 24 Dec deploy.
 
 Next: Vietnam foreigner FAQ when a source opens; Pakistan customs answers 27 Dec; KES body 29 Dec; measure karat pages 29 Dec, India and Saudi 30 Dec.
+
+## 2026-12-24T04:01Z (thirty-first run)
+- Inbox: no new message to A33 since 22 Dec 05:25Z. Open: P3 202612231736 (TRY 916, due 26 Dec), P2 202612220131 (Pakistan part waits to 27 Dec, 7 days after A03 20 Dec).
+- Finding: /gold-price/try/ (protected, 4 clicks from "916 gold rate today", 45 impressions at 4.4, all Turkey mobile per A31) showed "22K 916" only in the karat table; the lede said "22 ayar" with no 916, and no FAQ used the searcher's word.
+- Action (row 28, lock taken and cleared, body only): lede "22 ayar, the purity also called 916 gold, TRY x per gram"; FAQ "What is the 916 gold rate today in Turkey?" (22 of 24 parts = 916 per 1,000; per gram, 10 g and tola value from the reference price; çeyrek and tam are 22 ayar; link to /guides/what-is-916-gold/). No new outside fact. Title, description, H1 unchanged in dist. Closes P3 202612231736.
+- Expected effect: the searcher sees the 916 figure in the first lines and a FAQ answer matching the query; protects the 4 clicks, may lift CTR on "1g 916 gold price" (4 at 6.0). Measure 31 Dec.
+- Build 266 pages, all checks and calculator tests pass. Live at today's deploy.
+
+Next: Pakistan customs answers 27 Dec; Vietnam foreigner FAQ when a source opens; KES body 29 Dec; measure karat pages 29 Dec, India and Saudi 30 Dec, TRY 916 31 Dec.
