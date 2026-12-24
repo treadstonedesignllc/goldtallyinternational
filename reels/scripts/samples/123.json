@@ -1,1 +1,298 @@
-{}
+{
+ "id": "sample-123",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "practical",
+ "music": "drive",
+ "title": "A one-ounce Krugerrand weighs more than one ounce",
+ "lesson": "The Royal Mint lists the gold Krugerrand as 22 carat gold, fineness .9167, weight 33.930 g, minted since 1967; CoinWeek gives the alloy as 91.67% gold and 8.33% copper. 33.930 g x 0.9167 = 31.10 g, one troy ounce (31.1035 g) of pure gold, so the coin weighs about 2.8 g more than the gold it holds. The British sovereign is also 22 carat: 7.98 g (Royal Mint), fine gold 7.322 g (Chards). Rule: gold in a coin = weight x fineness.",
+ "surprise": "A one-ounce gold coin can weigh 33.93 grams, because one twelfth of it is copper; the gold inside is still exactly one troy ounce.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "shop",
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.2,
+   "wall": false,
+   "prop": {
+    "type": "krugerscale",
+    "pos": "left",
+    "size": 540,
+    "drop_cue": "Krugerrand",
+    "more_cue": "more",
+    "ok_cue": "mistake!"
+   },
+   "title": "A one-ounce Krugerrand weighs more than one ounce.",
+   "highlight": [
+    "Krugerrand",
+    "more"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Krugerrand",
+     "s": "whoosh"
+    },
+    {
+     "at": "more",
+     "s": "impact"
+    },
+    {
+     "at": "mistake!",
+     "s": "ding"
+    }
+   ],
+   "say": "A one-ounce Krugerrand weighs more than one ounce. And that's not a mistake!"
+  },
+  {
+   "type": "kruger",
+   "mode": "ask",
+   "title": "Extra grams?",
+   "extra_cue": "extra",
+   "q_cue": "from?",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "think",
+    "emote": "question"
+   },
+   "sfx": [
+    {
+     "at": "extra",
+     "s": "pop"
+    },
+    {
+     "at": "from?",
+     "s": "ding"
+    }
+   ],
+   "say": "So where do the extra grams come from?"
+  },
+  {
+   "type": "kruger",
+   "mode": "gap",
+   "title": "Coin vs troy ounce",
+   "a_cue": "33.93",
+   "b_cue": "31.1",
+   "diff_cue": "only",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "33.93",
+     "s": "impact"
+    },
+    {
+     "at": "31.1",
+     "s": "pop"
+    },
+    {
+     "at": "only",
+     "s": "whoosh"
+    }
+   ],
+   "say": "Put one on a scale and you get 33.93 grams. But a troy ounce, the ounce gold is weighed in, is only 31.1 grams."
+  },
+  {
+   "type": "kruger",
+   "mode": "blocks",
+   "title": "The clue",
+   "carat_cue": "carat",
+   "year_cue": "1967.",
+   "c22_cue": "parts",
+   "c24_cue": "24.",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "carat",
+     "s": "pop"
+    },
+    {
+     "at": "1967.",
+     "s": "whoosh"
+    },
+    {
+     "at": "parts",
+     "s": "riser"
+    },
+    {
+     "at": "24.",
+     "s": "ding"
+    }
+   ],
+   "say": "The clue? The Royal Mint lists the Krugerrand as 22 carat gold, made since 1967. That's 22 parts gold out of every 24."
+  },
+  {
+   "type": "kruger",
+   "mode": "slice",
+   "title": "The other two parts",
+   "cu_cue": "copper,",
+   "g_cue": "92",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "copper,",
+     "s": "whoosh"
+    },
+    {
+     "at": "8",
+     "s": "pop"
+    },
+    {
+     "at": "92",
+     "s": "ding"
+    }
+   ],
+   "say": "The other two parts are copper, about 8 percent. So the coin is about 92 percent gold."
+  },
+  {
+   "type": "kruger",
+   "mode": "maths",
+   "title": "Do the maths",
+   "camera": "punch",
+   "a_cue": "33.93",
+   "b_cue": "times",
+   "c_cue": "31.1",
+   "d_cue": "pure",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer",
+    "emote": "idea"
+   },
+   "sfx": [
+    {
+     "at": "33.93",
+     "s": "pop"
+    },
+    {
+     "at": "times",
+     "s": "pop"
+    },
+    {
+     "at": "31.1",
+     "s": "impact"
+    },
+    {
+     "at": "pure",
+     "s": "coin"
+    }
+   ],
+   "say": "Now multiply: 33.93 grams times 0.9167 gives 31.1 grams. That's one troy ounce of pure gold.",
+   "hold": 0.3
+  },
+  {
+   "type": "kruger",
+   "mode": "sovereign",
+   "title": "Here's the twist",
+   "sov_cue": "sovereign",
+   "rule_cue": "22",
+   "w_cue": "7.98",
+   "g_cue": "7.32",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "twist:",
+     "s": "riser"
+    },
+    {
+     "at": "sovereign",
+     "s": "whoosh"
+    },
+    {
+     "at": "7.98",
+     "s": "pop"
+    },
+    {
+     "at": "7.32",
+     "s": "impact"
+    }
+   ],
+   "say": "Here's the twist: the British sovereign follows the same 22 carat rule. It weighs 7.98 grams, but holds about 7.32 grams of gold."
+  },
+  {
+   "type": "kruger",
+   "mode": "rule",
+   "title": "So remember",
+   "a_cue": "weight",
+   "b_cue": "22",
+   "c_cue": "copper.",
+   "ow_cue": "overweight.",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "weight",
+     "s": "pop"
+    },
+    {
+     "at": "22",
+     "s": "pop"
+    },
+    {
+     "at": "overweight.",
+     "s": "impact"
+    },
+    {
+     "at": "copper.",
+     "s": "ding"
+    }
+   ],
+   "say": "So the gold in a coin is its weight times its purity. A 22 carat coin isn't overweight. It's carrying copper.",
+   "hold": 0.4
+  },
+  {
+   "type": "end",
+   "line": "Heavier than an ounce. Exactly an ounce of gold",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "A one-ounce Krugerrand weighs more than one ounce, and that's by design.\n\nThe Royal Mint lists the gold Krugerrand at 33.93 grams and 22 carat (.9167 fine), minted since 1967. A troy ounce, the unit gold is weighed in, is 31.1 grams. The rest of the coin is copper (91.67% gold, 8.33% copper). Multiply the weight by the purity, 33.93 x 0.9167, and you get 31.1 grams: one troy ounce of pure gold. The British sovereign works the same way: 7.98 grams of 22 carat gold, holding about 7.32 grams of gold.\n\nSave this for the next time you weigh a gold coin: gold = weight x purity.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#goldcoins",
+  "#krugerrand",
+  "#coincollecting",
+  "#goldfacts"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-coins/?utm_source=instagram&utm_medium=social&utm_campaign=tally-krugerrand-ounce",
+ "sources": [
+  "The Royal Mint, South African 2017 Gold Krugerrand One Ounce (archive page, opened by A36 2026-12-24 via search then fetch): 'Alloy | 22 Carat Gold'; 'Weight | 33.930g'; 'Fineness | .9167'; 'Much like The Sovereign, Krugerrand coins are .9167 fineness and are 22 carat gold.'; 'has been minted since 1967'. The page's meta description says '999.9 fine gold', which contradicts its own table; the table is used. https://royalmint.com/collect/archive/south-african-2017-gold-krugerrand-one-ounce-gold-coin",
+  "The Royal Mint, South African 2018 Gold Krugerrand One Ounce (opened 2026-12-24): 'The Krugerrand is 916.7 fineness and contains 1 troy ounce of gold'; 'Weight | 33.930g'. https://www.royalmint.com/collect/archive/south-african-2018-gold-krugerrand-one-ounce-gold-coin-7fa39e9e/",
+  "CoinWeek, 'South Africa 2017 Gold Krugerrand' (4 Apr 2017, opened 2026-12-24): 'Gold Krugerrands consist of 91.67% gold and 8.33% copper'; 'Weight: 33.93 g'; 'first produced ... in 1967'. https://coinweek.com/south-africa-2017-gold-krugerrand/",
+  "The Royal Mint, Sovereign 2022 gold coin (opened 2026-12-24): 'Alloy | 22 Carat Gold'; 'Weight | 7.98 g'. https://royalmint.com/sovereign/sovereign-2022-gold-coin",
+  "Chards, 'What is the Exact Weight and Purity of Gold Sovereigns?' (updated 12 Nov 2025, opened 2026-12-24): 'The gold content was set at 22 carats, or 91.67% pure gold.'; 'Sovereign fine gold content | 7.32238084109149 | grams'. https://chards.co.uk/guides/what-is-the-weight-&-purity-of-gold-sovereign-coins/1257"
+ ]
+}
