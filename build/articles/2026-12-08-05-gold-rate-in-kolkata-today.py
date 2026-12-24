@@ -51,7 +51,8 @@ def _kk_faq_rate():
 
 
 _kk_rates = [("1 December 2026", "Goodreturns, via HDFC Sky", 126000, 115500), ("2 December 2026", "Business Today", 125020, 114602),
-             ("4 December 2026", "Goodreturns, via HDFC Sky", 129940, 119110), ("7 December 2026", "Goenka Jewellers (excluding GST)", 131604, 121440)]
+             ("4 December 2026", "Goodreturns, via HDFC Sky", 129940, 119110), ("7 December 2026", "Goenka Jewellers (excluding GST)", 131604, 121440),
+             ("22 December 2026", "5paisa and Groww", 125890, 115400), ("23 December 2026", "5paisa and Groww", 126110, 115600)]
 _kk_rows = [[d, src, f"₹{_kk_inr(a)}", f"₹{_kk_inr(b)}", f"₹{_kk_inr(b / 10)}"] for d, src, a, b in _kk_rates]
 _kk_bill = []
 for _w in (4, 8, 10, 20):
@@ -67,9 +68,9 @@ guide("gold-rate-in-kolkata-today", "Gold Rate in Kolkata Today: 22K, 24K per Gr
 {_kk_weights()}
 
 <h2>Recent gold rates in Kolkata</h2>
-<p>The table records Kolkata rates published between 1 and 7 December 2026 by news sites and one Kolkata jeweller. The per gram column is worked out from the per 10 g figure.</p>
-{tbl(["Date", "Source", "24K per 10 g", "22K per 10 g", "22K per gram (calculated)"], _kk_rows, "Kolkata gold rates published between 1 and 7 December 2026")}
-<p>Goodreturns and Business Today publish reference rates for Indian cities that exclude taxes and making charges. A jeweller's board rate is set by the shop, so treat a reference rate as a check on the shop's figure rather than the price you will pay. These figures are a dated record, not today's rate. For a live figure converted from the world price, use the card above, our <a href="/gold-price/inr/">gold price in India</a> page or the <a href="/gold-price/22k/">22K gold price</a> page.</p>
+<p>The table records Kolkata rates published between 1 and 23 December 2026 by news and finance sites and one Kolkata jeweller. The per gram column is worked out from the per 10 g figure.</p>
+{tbl(["Date", "Source", "24K per 10 g", "22K per 10 g", "22K per gram (calculated)"], _kk_rows, "Kolkata gold rates published between 1 and 23 December 2026")}
+<p>Goodreturns, Business Today, 5paisa and Groww publish reference rates for Indian cities that exclude taxes and making charges. A jeweller's board rate is set by the shop, so treat a reference rate as a check on the shop's figure rather than the price you will pay. These figures are a dated record, not today's rate. For a live figure converted from the world price, use the card above, our <a href="/gold-price/inr/">gold price in India</a> page or the <a href="/gold-price/22k/">22K gold price</a> page.</p>
 
 <h2>Who sets the gold rate in Kolkata?</h2>
 <p>In Chennai and Kerala, a jewellers' association announces the daily rate that shops quote. We found no association that publishes a rate binding on every Kolkata shop, so each jeweller sets its own board rate from the national market. In July 2024 ThePrint, reporting a PTI story, said the Swarna Silpa Bachao Committee planned to launch a single gold rate for West Bengal and eastern India from August 2024, as a first step towards one rate for the whole country. Ask any Kolkata shop where its rate comes from and compare it with the national benchmark. Our page on the <a href="/guides/gold-rate-in-mumbai-today/">gold rate in Mumbai</a> explains the India Bullion and Jewellers Association benchmark, and the <a href="/guides/gold-rate-in-delhi-today/">gold rate in Delhi</a> page shows how a tax inclusive city rate compares with it.</p>
@@ -111,11 +112,13 @@ guide("gold-rate-in-kolkata-today", "Gold Rate in Kolkata Today: 22K, 24K per Gr
             ("Where is the main gold market in Kolkata?", "Bowbazar, near Sealdah in central Kolkata, is the traditional gold quarter, with jewellery shops and gold workshops that go back generations."),
             ("How much GST is charged on gold jewellery in Kolkata?", "GST is 3% of the total value of the jewellery, including the making charge, according to the GST Council's guidance. The rate is the same across India.")],
       tools=[("/gold-price/inr/", "Gold price in India"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator"), ("/tools/karat-purity-converter/", "Karat and Purity Converter")],
-      keyfigs=[("22K shop rate, 7 Dec 2026", "₹1,21,440 per 10 g"), ("GST on gold", "3%"), ("Import duty from May 2026", "15%")],
-      date="2026-12-08", updated="2026-12-20",
+      keyfigs=[("22K reference rate, 23 Dec 2026", "₹1,15,600 per 10 g"), ("GST on gold", "3%"), ("Import duty from May 2026", "15%")],
+      date="2026-12-08", updated="2026-12-24",
       sources=[("Central Board of Excise and Customs: GST sectoral FAQ, Gems and Jewellery (Q7, 3% on total value)", "https://gstcouncil.gov.in/sites/default/files/2024-02/sectoral-fq-gems-jewellery.pdf"),
                ("Press Information Bureau, 4 March 2023: six-digit HUID compulsory for sale of hallmarked gold jewellery", "https://pib.gov.in/PressReleasePage.aspx?PRID=1904262"),
                ("Bureau of Indian Standards: hallmarking FAQ (IS 1417 grades 22K916 and 24K, HUID)", "https://www.bis.gov.in/hallmarking-overview/hallmarking-faqs/hallmarking-faq"),
                ("Business Today, 13 May 2026: India raises gold and silver import duty to 15%", "https://www.businesstoday.in/latest/economy/story/india-hikes-gold-silver-import-duty-to-15-to-curb-imports-but-industry-warns-grey-marketers-may-531170-2026-05-13"),
                ("Income Tax Department: Mode of receipts and payments (section 269ST)", "https://www.incometaxindia.gov.in/w/mode-of-receipts-and-payments"),
-               ("India Bullion and Jewellers Association: daily rates", "https://www.ibjarates.com/")])
+               ("India Bullion and Jewellers Association: daily rates", "https://www.ibjarates.com/"),
+               ("5paisa: gold rate in Kolkata, last 10 days (22 and 23 December 2026)", "https://www.5paisa.com/commodity-trading/gold/kolkata"),
+               ("Groww: gold rate today in Kolkata, last 10 days (22 and 23 December 2026)", "https://groww.in/gold-rates/gold-rate-today-in-kolkata")])
