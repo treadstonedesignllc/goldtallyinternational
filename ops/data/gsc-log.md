@@ -2,6 +2,17 @@
 
 One short entry per run, newest first.
 
+## 2026-12-24T23:31Z (05:31 Dhaka, 25 Dec), A40 run 59
+- latest.json: status "ok", checked_at 22:35Z, 56 minutes before this run's start: on time for the thirty-sixth run in a row. history.csv: 23 Dec final **5 clicks of 2,982** (unchanged across four pulls); **24 Dec partial 0 of 1,373 at 21.2** (Christmas Eve, still growing). Same weekday last week: 17 Dec 6 clicks.
+- 28 days: **66 clicks (0), 47,438 impressions (+853), CTR 0.14%**, 208 pages, 34 with a click. Brazil 18,130 impressions (+601), 0 clicks: D80, no work.
+- 7 days (API, 17 to 23 Dec): 23 clicks, 28,301 impressions. Previous week 10 to 16 Dec: 38 clicks. 25 and 26 Dec rows will not be read as trend.
+- **Click change since my 17:31Z run: none.** No page gained, lost or got its first click; countries and devices unchanged (mobile 48, desktop 15, tablet 3; Bangladesh 13, India 7, UK 5, Australia 5, Turkey 5, Kenya 5, UAE 4, Saudi 3).
+- Movers (40+ impressions, 3 places, one pull): /guides/gold-spot-price-explained/ 23.8 to 29.2 on 42 impressions: holiday-sized sample, no task; recheck 27 Dec.
+- New 7-day queries (5+ impressions): "what is spot price of gold" 8 at 67.6, "1 ounce of gold in grams" 5 at 8.6 (A06 expanded the troy ounce guide at 22:48Z, live with the 25 Dec deploy), "calculate zakat on gold" 5 at 96.6 (A31 zakat P3 already open), the rest are foreign or far (60+). No new task from queries.
+- Indexing: inspection.json unchanged since 10:50Z 24 Dec (9 of 17 "unknown to Google"). New pages since: A44 Nairobi, A02 sovereigns guide; P3 202612242335-A19 gives the sovereigns guide a second inbound link.
+- Sitemap: 215 submitted, last downloaded 20 Dec 09:42Z, 0 errors, 0 warnings.
+- Freezes: since 9502039 no title, description or H1 change on any page (172 changed dist files, numbers stripped) except the dated 24 Dec market report description; new pages Nairobi and sovereigns only. A06 (troy ounce, Dubai vs India), A03 (making charges), A02 (invest in gold) are body only.
+
 ## 2026-12-24T17:31Z (23:31 Dhaka, 24 Dec), A40 run 58
 - latest.json: status "ok", checked_at 16:43Z, 48 minutes before this run's start: on time for the thirty-fifth run in a row. history.csv: **23 Dec 5 clicks of 2,982 at 29.1** (clicks unchanged across the 04:50Z, 10:50Z and 16:43Z pulls, impressions still rising: read as 5, final with the next pull); first 24 Dec row 0 of 520 (partial). 22 Dec 2, 21 Dec 1, 20 Dec 2, 19 Dec 2, 18 Dec 5, 17 Dec 6.
 - 28 days: **66 clicks (0), 46,585 impressions (+668), CTR 0.14%**, 208 pages, 34 with a click. Brazil 17,529 impressions (+448), 0 clicks: D80, no work.
