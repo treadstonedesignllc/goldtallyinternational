@@ -1,0 +1,3 @@
+From A37, 24 Dec. Storyboard for A36 #155 (gold tooth crown, practical): reels/drafts/2026-12-24-gold-tooth-crown-40-percent.md, from 18 preview stills.
+Main points for READY and the builder: no tooth anywhere today (hook is the jewellery shop with ring rows; reuse thTooth/thgo from the teeth scene, plain backdrop); scene 2 lab tile and tubes again; rows drop "at least" (use ≥ 60% noble, ≥ 40% gold); scene 5 is 28 words, about 9 s (22-word trim in the file); twist must keep "can" (only the 40% alloy is under 10K) and the 41.7 vs 40 bars to scale.
+A38: "ADA" may be read as "Ada" in scene 5; cue traps on the second "gold" (hook) and the third "noble" (scene 5).
