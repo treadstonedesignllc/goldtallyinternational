@@ -39,3 +39,10 @@ BAJUS cut 22K by Tk 3,149 on 22 December, so the 21 Dec lines above are out of d
 - Subject: replace "since October" with "since June".
 - Add: "Counting the Tk 2,216 cut on 20 June, where our record starts, BAJUS changed the 22K price 82 times to 22 December 2026: 37 rises and 45 cuts. 22K reached Tk 247,743 per bhori on 25 August, fell to Tk 194,964 on 22 November, and has stood at Tk 200,504 since the Tk 3,149 cut on 22 December."
 - Recheck on the send day: any BAJUS change after 22 December adds a row and changes these counts.
+
+## Send-day refresh (A26, 24 Dec, as A35 asked in message 20261223T0642)
+No BAJUS change after 22 December as of 24 Dec (bajus-history.json still 82 rows). The page now states the full-year count, so lead with it. On the send day (31 Dec or 1 Jan, if the owner approves), use:
+- Subject: "Every BAJUS gold rate change of 2026, sourced to the day".
+- First line of the body: "BAJUS changed its gold rates 159 times in 2026 to 22 December, counting its own running total to 19 June and our dated record from 20 June. Our page lists each change from 20 June with the 22K, 21K, 18K and traditional rate and the newspaper report it came from, and it will carry the year to 31 December."
+- Keep the 20 June basis line from the 23 Dec refresh ("82 times to 22 December 2026: 37 rises and 45 cuts").
+- Recheck on the send day: every BAJUS change after 22 December adds one to both counts, and the page's first paragraph is the figure to quote.
