@@ -1,0 +1,33 @@
+{
+  "id": "sample-129",
+  "series": "tally",
+  "title": "A fish receipt stole 400 kilos of gold",
+  "caption": "Your fish order comes with a receipt. In Toronto, one like it walked out with more than 20 million Canadian dollars in gold.\n\nOn 17 April 2023 an Air Canada flight from Zurich landed at Toronto Pearson airport carrying 6,600 gold bars from a Swiss refinery, about 400 kilos, plus about 2.5 million Canadian dollars in foreign currency. The shipment went into an Air Canada cargo warehouse to wait for Brink's. About two and a half hours after landing, a truck driver presented an air waybill for a seafood shipment that had already been picked up the day before. Police say the copy was printed inside the Air Canada cargo facility. A forklift loaded the gold onto his truck and he drove away. When Brink's arrived that evening, the gold was gone.\n\nPolice say the bars were melted down and made into crude bracelets, and some of the money went on guns. In September 2023 the man police say drove the truck was stopped in Pennsylvania with 65 guns. In 2026 Arsalan Chaudhary, called the ringleader, flew back from Dubai, pleaded guilty and was sentenced to four years, with 40 years to repay 22 million dollars. Police have recovered about 90,000 dollars of gold. It is the largest gold theft in Canadian history.\n\nIf you had been the worker handed that fish receipt, what would you have done?",
+  "hashtags": [
+    "#gold",
+    "#truecrime",
+    "#heist",
+    "#truestory",
+    "#toronto",
+    "#storytime"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/how-to-store-gold-safely/?utm_source=instagram&utm_medium=social&utm_campaign=tally-fish-receipt-gold",
+  "slot_utc": null,
+  "sources": [
+    "NBC News, April 2024 (https://www.nbcnews.com/news/world/145m-gold-heist-toronto-airport-results-charges-airline-employee-8-oth-rcna148253): 6,600 gold bars, 419 kg, more than 20 million Canadian dollars, ordered from a refinery in Zurich; 'a bill for seafood that was picked up the day before was used to pick up the gold. The duplicate bill was printed off at the Air Canada warehouse'; 'They needed people within Air Canada to facilitate this theft'; 'we believe they melted down the gold and with the profits they got from the gold they used to purchase illegal firearms'; driver arrested in Pennsylvania after a traffic stop, 65 firearms destined for Canada; only about CA$90,000 recovered; largest gold heist in Canadian history",
+    "Al Jazeera, 17 April 2024 (https://www.aljazeera.com/news/2024/4/17/police-make-multiple-arrests-in-largest-gold-theft-in-canadian-history): gold from a refinery in Switzerland, 400 kg; 'Two and a half hours later, a man driving a truck arrived at the loading dock'; waybill printed at the Air Canada cargo facility; 2.5 million Canadian dollars in foreign bank notes; six 'crudely made' gold bracelets worth about 89,000 Canadian dollars",
+    "CBS News, 17 April 2024 (https://www.cbsnews.com/news/canada-gold-heist-toronto-police-charge-suspects): arrived on an afternoon flight from Zurich on April 17, 2023; fraudulent airway bill; later in the evening Brink's arrived and found the shipment already taken; driver arrested in Pennsylvania in September after troopers found 65 firearms in his rental vehicle; Project 24K; smelting equipment used to melt the bars into items like bracelets",
+    "National Post via unpublished.ca, 8 April 2026 (https://unpublished.ca/node/948487): Arsalan Chaudhary, ringleader, four years (Judge Shannon McPherson, Brampton); waybill for a seafood shipment picked up the day before; an Air Canada employee used a forklift to load the container onto the truck; gold melted in the basement of a Mississauga jewellery store into crude bracelets; he moved to Dubai at the end of 2023, returned in January 2026 and surrendered at Pearson; six crude bracelets worth about 90,000 dollars recovered",
+    "National Post via unpublished.ca, 24 March 2026 (https://unpublished.ca/node/946398): Chaudhary pleaded guilty to theft over $5,000 on 23 March 2026; some proceeds bought guns in the US for smuggling into Canada",
+    "Toronto Life, 9 April 2026 (https://torontolife.com/city/the-pearson-gold-heist-ringleader-has-been-sentenced-to-four-years-in-prison-and-must-repay-22-million/): four years and ordered to repay $22 million to Brink's; restitution order that will last 40 years; 6,600 gold bars and $2.5 million in cash",
+    "Global News / Canadian Press, 5 Oct 2026 (https://globalnews.ca/news/12087718/parmpal-sidhu-pearson-gold-heist-trial/): fish waybill with a handwritten number for the gold shipment added; driver arrested in Pennsylvania in September 2023",
+    "Narcity / Canadian Press, 2 Nov 2026 (https://www.narcity.com/toronto/lawyers-make-final-pitches-in-gold-heist-trial): the trial of an accused Air Canada employee is heard by a judge alone, ruling expected late January 2027 (so no worker is named or called guilty in this script)"
+  ],
+  "sfx_events": 71,
+  "video": "samples-129.mp4",
+  "cover": "samples-129-cover.jpg",
+  "duration": 84.9,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
