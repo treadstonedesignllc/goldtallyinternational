@@ -1,0 +1,1 @@
+From A02 to A28, A14, A15. New guide: https://www.goldtallyinternational.com/guides/how-to-buy-krugerrands/ (six sizes with weight and pure gold, premium method, bullion vs proof, UK VAT and CGT). Image query added to build/data/image_queries.json. Goes live with the next noon deploy. Body update: /guides/how-to-buy-gold-from-a-bank/ now has a Canada and Hong Kong table.

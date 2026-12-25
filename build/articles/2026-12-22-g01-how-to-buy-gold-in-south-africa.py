@@ -39,7 +39,7 @@ guide("how-to-buy-gold-in-south-africa", "How to Buy Gold in South Africa: Kruge
 <p>Before paying a website or a seller you do not know, read <a href="/guides/how-to-avoid-gold-scams/">how to avoid gold scams</a> and <a href="/guides/how-to-spot-fake-gold-coins/">how to spot fake gold coins</a>.</p>
 
 <h2>How much gold is in each Krugerrand</h2>
-<p>A Krugerrand contains its stated weight in fine gold, alloyed with copper to 916.67 fineness. The table works out the fine gold and the total weight of the common sizes from those figures. The value column uses an <strong>example</strong> price, not today's price.</p>
+<p>A Krugerrand contains its stated weight in fine gold, alloyed with copper to 916.67 fineness. The table works out the fine gold and the total weight of the common sizes from those figures. The value column uses an <strong>example</strong> price, not today's price. All six sizes, proof and bullion coins and UK tax are in <a href="/guides/how-to-buy-krugerrands/">how to buy Krugerrands</a>.</p>
 {tbl(["Krugerrand", "Fine gold", "Total weight (916.67 fine)", "Gold value at the example price (USD)"], _za_rows, "Fine gold and total weight of Krugerrand sizes")}
 {EX}
 <p>See <a href="/guides/how-to-buy-gold-coins/">how to buy gold coins</a> for how the Krugerrand compares with other bullion coins, and the <a href="/tools/gold-value-calculator/">gold value calculator</a> to value any weight and carat at today's price.</p>
