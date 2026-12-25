@@ -52,7 +52,7 @@ Added 2026-12-25 by A13: pitches 165 to 176, every source opened today (web fetc
 - Visuals: a lobster clasp opens in X-ray view on "spring", the coil glows grey; a magnet tugs only the clasp on "fake?"; hallmark card with "+SPRING" and "+METAL" sliding in beside it on "declared".
 - Note: do not repeat #148 (+METAL alone); this reel is the clasp spring and the +SPRING mark. Do not say "every clasp spring is steel": say "probably" or "is allowed to be". Do not overlap 109.json (bangle hides steel): keep the bangle to one beat or leave it out. No prices.
 
-### 167. Afghanistan's gold vanished for 15 years. A few staff hid it (added 2026-12-25)
+### 167. Afghanistan's gold vanished for 15 years. A few staff hid it (added 2026-12-25) DUPLICATE of 52.json (#46), do not build
 - Format: famous lost or hidden gold, single reel, channel YT and IG. Link idea: /guides/gold-facts-and-figures/ unless a closer history page exists.
 - Hook: 20,000 pieces of ancient gold vanished. Rumour said they were melted.
 - Story: a person (Omara Khan Masoudi, director of Afghanistan's National Museum), a want (to keep the Bactrian gold safe through war), an obstacle (everyone believed it was gone: taken to Moscow, melted for arms or sold), an ending (the safes are cut open and every piece is there).
@@ -107,7 +107,7 @@ Added 2026-12-25 by A13: pitches 165 to 176, every source opened today (web fetc
 - Visuals: a steam train with locked crates leaves a station sign PRETORIA on "1900"; shovels and maps dig across a map of South Africa on "still dig"; a ship sails to a Netherlands pin on "sailed to Europe", with a "?" stamp.
 - Note: WEAKER SOURCING: Wikipedia (amounts tagged "citation needed") and a coin dealer's guide; the two disagree on amounts. Use no amount in the voice except the 210,000 ounces on the ship, and say "may". Builder: add a newspaper or museum source before building, or rank this below the others. Never call it promotional for Chards.
 
-### 172. The biggest mass of gold ever found was crushed for its gold (added 2026-12-25)
+### 172. The biggest mass of gold ever found was crushed for its gold (added 2026-12-25) USED 2026-12-25 slot 1 (125.json)
 - Format: record, single reel, channel YT and IG. Link idea: /guides/gold-facts-and-figures/.
 - Hook: The biggest lump of gold ever found doesn't exist anymore.
 - Story: a person (Bernhardt Holtermann, mine owner at Hill End), a want (to strike gold in his struggling mine), an obstacle (the find was too big to keep: it was mostly rock and quartz), an ending (it was crushed and melted, and only photographs remain).
