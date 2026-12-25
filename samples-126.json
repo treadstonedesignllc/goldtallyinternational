@@ -1,0 +1,29 @@
+{
+  "id": "sample-126",
+  "series": "tally",
+  "title": "Czechoslovakia's gold sat in London. Nazi Germany got it",
+  "caption": "In March 1939, days after German troops occupied Prague, Czechoslovakia's central bank sent an order, later found to be made under duress, to move part of its gold held at the Bank of England in London to Germany's Reichsbank. The gold was held in the name of the Bank for International Settlements, and the transfer, about £5.6 million in 1939 money, went from account No. 2 to account No. 17 on the same day. Most of it then went to banks in Belgium and the Netherlands, and the rest was sold in London. The Bank of England's own record of it was only published in 2013. Follow for a new gold story every day.",
+  "hashtags": [
+    "#gold",
+    "#history",
+    "#ww2",
+    "#didyouknow",
+    "#goldfacts",
+    "#bankofengland"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/how-to-store-gold-safely/?utm_source=instagram&utm_medium=social&utm_campaign=tally-czech-gold-london",
+  "slot_utc": null,
+  "sources": [
+    "BIS, History: the BIS during the Second World War (bis.org/about/history_2ww2.htm): in March 1939 the BIS honoured an order from the Czechoslovak National Bank to transfer part of its gold held in a BIS account at the Bank of England to a German Reichsbank account; issued days after German troops occupied Prague, 'as it later transpired, under duress'",
+    "Bank of England, 1939-1945 history, Part III, Chapter IX (archive M5/537): 21 March 1939 request to transfer about £5.6 million gold from the B.I.S. No.2 Account to their No.17 Account; 'transferred on the same day'; about £4 million to the National Bank of Belgium and the Nederlandsche Bank, the rest sold in London",
+    "Hansard, House of Commons, 5 June 1939, Czecho-Slovakia (Assets): the Bank of England holds gold 'to the order of the Bank for International Settlements'; government 'precluded by the terms of the Protocols of 1930 and 1936'",
+    "RTE News, 31 July 2013: gold then worth £5.6m moved from a Czech National Bank account at the BIS to a Reichsbank account; documents 'never published before yesterday'; £4m to banks in Belgium and Holland, the rest sold in London"
+  ],
+  "sfx_events": 40,
+  "video": "samples-126.mp4",
+  "cover": "samples-126-cover.jpg",
+  "duration": 53.98,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
