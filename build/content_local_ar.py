@@ -205,8 +205,8 @@ aed_page()
 
 
 # ---------------------------------------------------------------- /ar/gold-price/egp/
-# Second Arabic page (A12, 13 Dec 2026, CEO decision 25). Egypt has no daily published retail rate in
-# local-rates.json, so the dated figures are the reference spot price (Gold Market Signal brief) converted to pounds.
+# Second Arabic page (A12, 13 Dec 2026, CEO decision 25). Shop prices from local-rates.json "EG" sit above the
+# karat tables (A29, 25 Dec); the other dated figures are the reference spot price (Gold Market Signal brief) converted to pounds.
 # Egyptian usage: جرام (not غرام), المصنعية, عيار 21 first. Sources opened on 13 Dec 2026: ETA VAT Law 67 of 2016
 # (Articles 3 and 10), VAT Executive Regulations (Article 11), Daily News Egypt (10 Aug 2026, stamping),
 # Egyptian Streets (4 May 2026), Al Ain (9 Oct 2023, gold pound weight).
@@ -215,6 +215,27 @@ SRC_EG_REG = ("مصلحة الضرائب المصرية: اللائحة التن
 SRC_EG_STAMP = ("Daily News Egypt: وزارة التموين تطور منظومة دمغ Gold، 10 أغسطس 2026", "https://www.dailynewsegypt.com/2026/08/10/egypts-supply-ministry-to-upgrade-gold-stamping-systems-with-modern-technology-to-tighten-market-regulation/")
 SRC_EG_ST = ("Egyptian Streets: سوق Gold في مصر، 4 مايو 2026", "https://egyptianstreets.com/2026/05/04/egypts-gold-boom-makes-fakes-harder-to-spot/")
 SRC_EG_POUND = ("العين الإخبارية: أنواع الجنيه وأوزانه، 9 أكتوبر 2023", "https://al-ain.com/article/types-of-gold-pounds")
+
+
+def eg_shop_block():
+    """Egyptian shop prices per gram from local-rates.json "EG" (A04 keeps it from the national press), dated, with the
+    gold pound. A29, 25 Dec 2026, task 202612250330. Empty when the entry is missing. Labels follow this page's usage."""
+    eg, d = _rates("EG")
+    g = (eg or {}).get("gold", {})
+    if not g or not d:
+        return "", None
+    when = ar_date(d)
+    egp = lambda v: f"{v:,.0f} جنيه"  # noqa: E731
+    rows = "".join(f'<tr><th scope="row">عيار {k}</th><td>{egp(g[k])}</td><td>{egp(g[k] * 8)}</td></tr>' for k in ("21", "24", "18", "14") if k in g)
+    src = eg.get("source_url", "")
+    gp = eg.get("gold_pound")
+    pound = (f'<p>وذكر التقرير نفسه سعر جنيه Gold (8 جرامات عيار 21) عند {egp(gp)}. اسأل المحل عن سعر بيعه للجنيه وسعر شرائه منك في اليوم نفسه.</p>' if gp else "")
+    html = (f'<h2 id="eg-shop-rate">سعر جرام Gold في محلات مصر</h2>'
+            f'<p>أسعار الجرام في محلات Gold المصرية كما نشرتها <a href="{src}" rel="noopener" target="_blank">جريدة اليوم السابع</a> في {when}، رقم واحد لكل عيار. '
+            'فاتورة الصائغ تضيف المصنعية وضريبة القيمة المضافة 14% عليها، والمحل يدفع أقل عند الشراء من الزبون، فاسأل هل السعر يشمل المصنعية.</p>'
+            f'<div class="tbl-wrap"><table class="tbl"><caption>سعر Gold في محلات مصر حسب اليوم السابع، {when}</caption><thead><tr><th scope="col">العيار</th><th scope="col">للجرام</th><th scope="col">لـ 8 جرامات</th></tr></thead><tbody>{rows}</tbody></table></div>'
+            f'{pound}<p>هذا سجل مؤرخ وليس سعرا مباشرا، وقد يتغير السعر بعد {when}. الأرقام أدناه محسوبة من السعر العالمي، ولذلك تختلف عن سعر المحل.</p>')
+    return html, ("اليوم السابع: أسعار Gold في مصر، " + when, src)
 
 
 def egp_page():
@@ -240,6 +261,8 @@ def egp_page():
     pound_rows = "".join(
         f'<tr><th scope="row">{lab}</th><td>{wt:g} جرام</td><td>{egp(g21 * wt)}</td></tr>'
         for lab, wt in (("جنيه", 8), ("نصف جنيه", 4), ("ربع جنيه", 2)))
+    shop_html, shop_src = eg_shop_block()
+    shop_sec = f'<section class="band" style="padding-top:clamp(28px,4vw,48px);padding-bottom:0"><div class="wrap prose">{shop_html}</div></section>\n' if shop_html else ""
     faqs = [
         ("كم سعر جرام Gold عيار 21 اليوم في مصر؟",
          f"حسب آخر سعر مسجل ({when})، قيمة Gold في جرام عيار 21 هي {egp(g21)}، وهي سعر عيار 24 ({egp(g24)}) مضروبا في 0.875. "
@@ -264,7 +287,7 @@ def egp_page():
     ]
     body = f'''<section class="page-hero"><div class="wrap"><div>{{CRUMBS}}<h1>سعر Gold اليوم في مصر: عيار 21 و24 و18 بالجنيه</h1>
 <p class="lede">حسب آخر سعر مسجل ({when})، قيمة Gold في جرام عيار 21 هي {egp(g21)}، وعيار 24 {egp(g24)}، وعيار 18 {egp(g18)}، وقيمة Gold في الجنيه (8 جرامات عيار 21) نحو {egp(pound)}. هذه قيمة Gold قبل المصنعية والضريبة عليها وهامش التاجر. اللوحة أدناه تعرض السعر المباشر بالجنيه.</p></div></div></section>
-<section class="band" style="padding-top:clamp(28px,4vw,48px)"><div class="wrap two"><div class="prose">
+{shop_sec}<section class="band" style="padding-top:clamp(28px,4vw,48px)"><div class="wrap two"><div class="prose">
 <h2>سعر جرام Gold حسب العيار</h2>
 <p>قيمة Gold في الجرام وفي 8 جرامات (وزن الجنيه) لكل عيار، بآخر سعر مسجل. هذه أرقام مؤرخة للتوضيح وليست سعرا مباشرا.</p>
 <div class="tbl-wrap"><table class="tbl"><caption>قيمة Gold بالجنيه المصري حسب العيار، {ar_date(upd)}</caption><thead><tr><th scope="col">العيار</th><th scope="col">النقاوة</th><th scope="col">للجرام</th><th scope="col">لـ 8 جرامات</th></tr></thead><tbody>{karat_rows}</tbody></table></div>
@@ -301,7 +324,7 @@ def egp_page():
 <li><a href="/ar/gold-price/sar/">سعر Gold اليوم في السعودية</a>.</li>
 <li><a href="/tools/zakat-on-gold-calculator/">حاسبة زكاة Gold</a>: النصاب و2.5% مع كل خطوة (بالإنجليزية).</li>
 </ul>
-{sources_html([SRC_EG_LAW, SRC_EG_REG, SRC_EG_STAMP, SRC_EG_ST, SRC_EG_POUND])}
+{sources_html([SRC_EG_LAW, SRC_EG_REG, SRC_EG_STAMP, SRC_EG_ST, SRC_EG_POUND] + ([shop_src] if shop_src else []))}
 <p class="small muted">Gold Tally International لا تتوقع الأسعار ولا تنصح أحدا بالشراء أو البيع. الأرقام هنا للمعلومات فقط.</p>
 </div></section>'''
     title = "سعر Gold اليوم في مصر: عيار 21 و24 و18 للجرام"

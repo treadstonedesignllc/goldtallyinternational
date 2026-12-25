@@ -466,6 +466,11 @@ _NATIONAL = {
                 grades=[("24", "24K"), ("22", "22K"), ("21", "21K"), ("18", "18K")],
                 head="Dubai Jewellery Group gold rate per gram",
                 basis="Market opening retail rates per gram, before 5% VAT and making charges. Per tola figures are the per gram rate multiplied by 11.6638."),
+    # Egyptian shop prices (A04 keeps "EG" from the national press; A29, 25 Dec, task 202612250330). One figure per karat as reported.
+    "egp": dict(cc="EG", sym="EGP", short="Egyptian shop", unit=("Per 8 grams", 8.0),
+                grades=[("21", "21 karat (875)"), ("24", "24 karat (999)"), ("18", "18 karat (750)"), ("14", "14 karat (585)")],
+                head="Egyptian shop gold price per gram",
+                basis="Gold prices per gram in Egyptian shops as reported in the national press, one figure per karat. A jeweller's bill adds the workmanship charge (masna'eya) and 14% VAT on that charge, and a shop pays less when it buys gold back, so ask whether a quote includes the masna'eya. Per 8 gram figures are the per gram rate multiplied by 8, the weight of one gold pound."),
 }
 
 
@@ -550,6 +555,12 @@ def _national_block(slug):
         ex = ("<h2>Worked example: one tola of 22K jewellery</h2>"
               f"<p>One tola is 11.6638 g. At the 22K rate of Rs {g['22']:,} per gram, one tola of 22K gold is worth Rs {t:,.0f} before making charges. "
               "Making charges and the 3% sales tax on locally made jewellery are added on top, so ask the shop to show each as a separate figure on the receipt.</p>")
+    elif slug == "egp" and e.get("gold_pound") and "21" in g:
+        gp, p8 = e["gold_pound"], g["21"] * 8
+        same = "the same as" if gp == p8 else ("EGP {:,} above".format(gp - p8) if gp > p8 else "EGP {:,} below".format(p8 - gp))
+        ex = (f"<p><strong>Gold pound (geneih dahab).</strong> The same report gave EGP {gp:,} for one gold pound, a coin of 8 g of 21 karat gold, "
+              f"{same} 8 g at the 21 karat gram price (EGP {p8:,}). Ask a shop for its own coin price and its buy-back price on the same day. "
+              "The karat table and the bill example below show how the world price, the masna'eya and VAT add up.</p>")
     elif slug == "aed" and "22" in g:
         gold = g["22"] * 10
         mk = gold * 0.10
@@ -1223,7 +1234,7 @@ def _bdt_today():
     return vori, g, f"{d.day} {d.strftime('%B %Y')}", prev
 
 
-EXTRA = {"usd": _usd_block, "bdt": _bajus_block, "inr": lambda: _national_block("inr"), "pkr": lambda: _national_block("pkr"), "aed": lambda: _national_block("aed"), "try": lambda: _try_block() + _try_shops(), "cad": _cad_block, "aud": _aud_block, "sgd": _sgd_block, "myr": _myr_block, "egp": _egp_block, "ngn": _ngn_block, "php": _php_block, "idr": _idr_block, "lkr": _lkr_block, "hkd": _hkd_block, "sar": _sar_block, "thb": _thb_block, "jpy": _jpy_block, "chf": _chf_block, "eur": _eur_block, "dkk": _dkk_block, "kes": _kes_block, "mxn": _mxn_block, "qar": _qar_block, "kwd": _kwd_block, "omr": _omr_block, "bhd": _bhd_block}
+EXTRA = {"usd": _usd_block, "bdt": _bajus_block, "inr": lambda: _national_block("inr"), "pkr": lambda: _national_block("pkr"), "aed": lambda: _national_block("aed"), "try": lambda: _try_block() + _try_shops(), "cad": _cad_block, "aud": _aud_block, "sgd": _sgd_block, "myr": _myr_block, "egp": lambda: _national_block("egp") + _egp_block(), "ngn": _ngn_block, "php": _php_block, "idr": _idr_block, "lkr": _lkr_block, "hkd": _hkd_block, "sar": _sar_block, "thb": _thb_block, "jpy": _jpy_block, "chf": _chf_block, "eur": _eur_block, "dkk": _dkk_block, "kes": _kes_block, "mxn": _mxn_block, "qar": _qar_block, "kwd": _kwd_block, "omr": _omr_block, "bhd": _bhd_block}
 
 
 UNITS = {"bdt": "gram and vori", "inr": "gram and 10 grams", "pkr": "tola and 10 grams", "npr": "tola and 10 grams",
