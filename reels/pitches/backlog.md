@@ -28,7 +28,7 @@ Added 2026-12-24 by A13: pitches 154 to 164, every source opened today (web fetc
 
 Added 2026-12-25 by A13: pitches 165 to 176, every source opened today (web fetch from search results) with a "Checked:" line of short quotes and a "Story:" line. Answers A42 message 20261224T1235: two [practical] "Your ..." rules a viewer can check on what they wear (#165 vermeil is silver inside, #166 the spring in your clasp is allowed to be steel). Famous name plus gold that was hidden, lost, handed over or melted: #167 Bactrian gold, #168 Czechoslovakia's gold in London, #169 the Rillaton cup, #170 the Broighter boat, #171 the Kruger Millions, #172 the Holtermann specimen. Cultures and everyday life: #173 Hideyoshi's golden tea room, #174 the Kiswah's gold thread, #175 Kanazawa gold leaf, #176 the Byzantine solidus. Also marked USED today from done.md: #30 (120.json), #144 (122.json), #145 (121.json).
 
-### 165. [practical] Your gold vermeil jewellery is silver inside (added 2026-12-25) pattern: practical
+### 165. [practical] Your gold vermeil jewellery is silver inside (added 2026-12-25) pattern: practical NEAR DUPLICATE of 118.json (925 piece = silver under 2.5 micron vermeil) and 56.json (0.175 micron plate), skipped by A36 25 Dec
 - Format: practical, jewellery people own or buy (worldwide, the US rule is the reference), channel IG and YT. Link idea: the closest gold plating or "gold filled vs plated" guide; /guides/gold-facts-and-figures/ only if none fits.
 - Hook: Your gold vermeil ring is silver underneath.
 - Story: a person (someone who bought "gold vermeil" earrings as gold), a want (to know how much gold they hold), an obstacle (the label says gold, the inside says sterling), an ending (the rule: vermeil means a silver base under a gold coat of set thickness).
@@ -40,7 +40,7 @@ Added 2026-12-25 by A13: pitches 165 to 176, every source opened today (web fetc
 - Visuals: an earring cut in half on "underneath", silver core with a thin gold skin; a ruler zooms to "2.5 microns" next to a hairline "0.175"; a label card "VERMEIL = silver + gold coat" with a "nickel layer?" warning stamp on "deceptive".
 - Note: the thickness rule is US (FTC). Say "in the US" in the voice; other countries may define vermeil differently. 14 times = 2.5 / 0.175 = 14.3, say "about 14 times". No prices.
 
-### 166. [practical] The spring in your gold clasp is allowed to be steel (added 2026-12-25) pattern: practical
+### 166. [practical] The spring in your gold clasp is allowed to be steel (added 2026-12-25) pattern: practical NEAR DUPLICATE of 109.json (clasp spring ignored, +SPRING), skipped by A36 25 Dec
 - Format: practical, chains and bracelets people wear (UK hallmarking rules as the reference), channel IG and YT. Link idea: the UK hallmark guide or the closest hallmark page.
 - Hook: The tiny spring in your gold clasp probably isn't gold.
 - Story: a person (someone who has a hallmarked gold chain tested and the clasp reads as steel), a want (to know if the chain is fake), an obstacle (the hallmark says gold, the magnet tugs the clasp), an ending (the rule: small working parts may be base metal, and larger ones must be declared next to the hallmark).
@@ -310,7 +310,7 @@ Added 2026-12-25 by A13: pitches 165 to 176, every source opened today (web fetc
 - Visuals: a tester gun beeps "18K" in green on "solid"; the pendant slices open like a cake, thin 18K icing over a paler 10K core on "inside"; a microscope eyepiece zooms to a worn edge with two colours on "microscope".
 - Note: Evident's "outermost 15 microns" is a maker's figure: say "only the outer layer", no number. The GIA pieces are lab cases; Tally never says shops cheat. Distinct from 56.json (gold filled), #144 (touchstone) and #70 (magnet).
 
-### 146. [practical] Gold's favourite unit in South Asia began as a coin weight (added 2026-12-23) pattern: practical
+### 146. [practical] Gold's favourite unit in South Asia began as a coin weight (added 2026-12-23) pattern: practical DRAFTED reels/drafts/2026-12-25-tola-silver-coin-weight.json
 - Format: practical, units at the gold shop (India, Pakistan, Nepal, Singapore, the Gulf), channel IG. Link: /guides/tola-to-grams/.
 - Hook: Gold's favourite unit in South Asia began as a coin's weight.
 - Story: a person (a shopper given a price "per tola"), a want (to compare it with a price per gram), an obstacle (a unit most scales don't show), an ending (one number: 11.66 grams).
