@@ -201,3 +201,28 @@ Rejected 1. tools/pexels_images.py now also blocks toronto, canada, ontario, and
 |---|---|---|---|
 | gold-rate-in-riyadh-today | Pixabay 1298016 | Toronto skyline with the CN Tower, wrong city and country | riyadh skyline kingdom centre -> gold bangles closeup |
 Today's 11:17 Dhaka run (24 Dec) not yet committed at review time; review it next run.
+
+## Review 18, 2026-12-25T06:20Z
+Found the cause of the empty slots: the 24 Dec run logged "no photo" for 36 guides, because Pixabay matches every word of a phrase ("gold bangles closeup"). At 05:20Z I added fallback phrases to tools/pexels_images.py; the 25 Dec run (828653cf, 06:06Z) then added 21 photos. Contact sheet of all 21 viewed, plus Kathmandu and Dubai customs at full size.
+Kept 5, alt written and alt_seen set: bringing-gold-to-nigeria (embossed gold pendant), gold-rate-in-jeddah-today (mosque on the Red Sea shore), gold-rate-in-lucknow-today (gold studs and filigree pendant), gold-rate-in-mumbai-today (two-tone gold bangle), gold-rate-in-nairobi-today (skyline at dusk). Dubai customs: kept, alt now describes the photo (freeze ended).
+Rejected 17. The catch-all fallbacks ("gold jewelry", the city word alone, "silver and") caused most of them: removed. Fallbacks now keep "gold" plus a gold object, the photo must be tagged with the object the phrase names, and new filter words block guitar, cabin, toy, cutlery, chimes, dancer, Star of David and more. These photos were in the 06:06Z commit, which was today's deploy commit, so they are live until the 26 Dec deploy.
+
+| Guide | Photo | Why | Query old -> new |
+|---|---|---|---|
+| gold-rate-in-kathmandu-today | Pixabay 397 | street crowd with shop signs | kathmandu old city street shops -> gold necklace red velvet |
+| bringing-gold-to-india-from-abroad | Pixabay 6781429 | Chinese boat-shaped ingots, misleading for India | gold bangles closeup -> gold chain necklace |
+| bringing-gold-to-kenya | Pixabay 745412 | costume tree pendant with a glass bead | gold bangles -> gold chain closeup |
+| bringing-gold-to-nepal | Pixabay 3971290 | copper-looking coin ring in snow | gold bangles -> gold necklace pendant |
+| gold-hallmarks-explained | Pixabay 1873486 | notebooks with gold foil hearts, no gold | gold ring hallmark closeup -> gold ring engraving |
+| gold-rate-in-colombo-today | Pixabay 2442812 | Star of David pendant, religious symbol | colombo pettah market street -> gold chain jewellery |
+| gold-rate-in-jaipur-today | Pixabay 3933690 | tiny ring on a cord, blurred, poor | gold bangles pair -> gold earrings jhumka |
+| gold-rate-in-peshawar-today | Pixabay 1830849 | gold-coloured roof tiles pattern | traditional gold bridal necklace -> gold necklace traditional |
+| how-to-buy-gold-in-japan | Pixabay 3562180 | log cabin in a ghost town | small gold bars -> gold bullion bar |
+| how-to-buy-gold-in-south-africa | Pixabay 5013863 | cartoon toy bear on coins | gold coins on dark wooden table -> gold coin stack |
+| how-to-buy-silver-vs-gold | Pixabay 377700 | silver cutlery with maker marks | silver and gold bullion -> gold silver coins |
+| how-to-clean-gold-coins-and-bars | Pixabay 334066 | blue larimar pendant, no coin or bar | gold coin macro -> gold coin closeup |
+| how-to-diversify-with-gold | Pixabay 301462 | dancer, a person | gold coins and bars -> gold coins bars |
+| how-to-hold-gold-in-an-ira | Pixabay 1218647 | guitar with a Bigsby brand plate | gold bars stacked -> gold bullion |
+| how-to-redeem-sovereign-gold-bonds | Pixabay 1946778 | bar chimes on a stage | gold bars table -> gold coins pile |
+| leaving-saudi-arabia-with-gold | Pixabay 2643969 | pink glass costume pendant | gold bangles closeup -> gold necklace jewellery |
+| sovereign-gold-weight | Pixabay 4333036 | nugget with water drops, not a coin | gold sovereign coins on scale -> gold coin scale |

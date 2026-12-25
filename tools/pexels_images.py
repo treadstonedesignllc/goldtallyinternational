@@ -86,7 +86,11 @@ BAD = {"woman", "women", "girl", "man", "men", "person", "people", "model", "fac
        # A14 review 17 (24 Dec): Toronto skyline with the CN Tower picked for "riyadh skyline kingdom centre"
        "toronto", "canada", "ontario",
        # A14 review 18 (25 Dec): Kathmandu street crowd with shop signs
-       "crowd", "street", "traffic", "road", "motorcycle", "motorbike", "pedestrian", "pedestrians", "tourists"}
+       "crowd", "street", "traffic", "road", "motorcycle", "motorbike", "pedestrian", "pedestrians", "tourists",
+       # A14 review 18 (25 Dec): what the first fallback run let through
+       "guitar", "bigsby", "cabin", "ghost", "toy", "bear", "teddy", "cutlery", "spoon", "spoons", "fork", "forks", "knife",
+       "knives", "notebook", "notebooks", "chime", "chimes", "wind chime", "dance", "dancer", "bali", "balinese", "david",
+       "star of david", "jewish", "judaism", "larimar", "roof", "tiles", "yuan", "ingots", "drops", "water drops"}
 # Photographers whose gold bars all carry one company's logo and slogan.
 BAD_USERS = {"global_intergold", "hamiltonleen", "motionstock",  # motionstock: 3D cash renders with currency signs
              "zlaťáky"}  # Czech dealer: bars with refiner logos (Heraeus) next to platinum bars
@@ -101,6 +105,9 @@ def ok_photo(text, q):
     if "gold" not in q.lower():  # city photo: the city named first in the phrase must be in the tags (A14, 24 Dec)
         first = (re.findall(r"[a-z]+", q.lower()) or [""])[0]
         return first in words
+    want = {x.rstrip("s") for x in re.findall(r"[a-z]+", q.lower()) if x in OBJECTS}  # A14 25 Dec: "gold coin" needs a coin
+    have = {x.rstrip("s") for x in words}
+    if want and not want & have: return False
     return "gold" in words and bool(tags & OBJECTS or words & OBJECTS)
 
 # A14 25 Dec: Pixabay matches every word of a phrase, so long phrases ("gold bangles closeup") found nothing for 36 guides.
@@ -126,19 +133,22 @@ def search(q):
     return cands
 
 TOPIC = [("coin", ["gold coins", "gold coin"]), ("sovereign", ["gold coins", "gold coin"]), ("bar", ["gold bars", "gold bar", "gold bullion"]),
-         ("bullion", ["gold bullion", "gold bars"]), ("ring", ["gold ring", "gold rings"]), ("bangle", ["gold bangles", "gold bracelet"]),
-         ("bracelet", ["gold bracelet", "gold bangles"]), ("necklace", ["gold necklace", "gold jewelry"]),
-         ("earring", ["gold earrings", "gold jewelry"]), ("chain", ["gold chain", "gold necklace"])]
+         ("bullion", ["gold bullion", "gold bars"]), ("earring", ["gold earrings", "gold earring"]), ("ring", ["gold ring", "gold rings"]), ("bangle", ["gold bangles", "gold bracelet"]),
+         ("bracelet", ["gold bracelet", "gold bangles"]), ("necklace", ["gold necklace", "gold pendant"]),
+         ("chain", ["gold chain", "gold necklace"])]
 def fallbacks(q, kind):
+    # A14 review 18 (25 Dec): the first version also fell back to plain "gold jewelry" and to the city word alone, and 16 of
+    # 21 photos were off topic (guitar, log cabin, dancer, toy bear, cutlery). Now only shorter phrases that keep "gold" and
+    # a gold object (or the city), then the two topic phrases. A guide with no photo is better than a wrong one.
     out = [q]
     w = q.split()
-    out += [" ".join(w[:n]) for n in range(len(w) - 1, 1, -1)]
     low = q.lower()
+    for n in range(len(w) - 1, 1, -1):
+        sub = " ".join(w[:n]).lower()
+        if "gold" not in low or ("gold" in sub and set(re.findall(r"[a-z]+", sub)) & OBJECTS):
+            out.append(" ".join(w[:n]))
     for key, phrases in TOPIC:
         if key in low: out += phrases; break
-    if "gold" not in low:  # city phrase: the city alone, then the city's usual jewellery
-        out += [w[0]] if w else []
-    out += ["gold bars", "gold coins"] if kind in ("tola", "zakat") else ["gold jewelry", "gold necklace", "gold bracelet", "gold ring"]
     seen = []
     for x in out:
         if x and x not in seen: seen.append(x)
