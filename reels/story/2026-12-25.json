@@ -26,7 +26,7 @@
    "pick": false
   }
  ],
- "on_screen_hook": "Your fish receipt. $20 million in gold.",
+ "on_screen_hook": "Your fish receipt. C$20 million in gold.",
  "lesson": "On 17 April 2023 an Air Canada flight from Zurich landed at Toronto Pearson with 6,600 gold bars (about 400 kg, worth more than 20 million Canadian dollars) and about 2.5 million Canadian dollars in foreign currency. About two and a half hours later a truck driver collected it from the Air Canada cargo warehouse with a duplicate air waybill for a seafood shipment picked up the day before, printed inside the warehouse. Brink's arrived that evening to find it gone. Police say the gold was melted into crude bracelets and some proceeds bought guns; the man police say drove the truck was stopped in Pennsylvania in September 2023 with 65 guns. Arsalan Chaudhary pleaded guilty in 2026 and got four years and a 40-year order to repay 22 million dollars. About 90,000 dollars of gold has been recovered.",
  "surprise": "The paper that released 400 kilos of gold was a copy of a used seafood waybill, printed inside the airline's own warehouse.",
  "acts": {
@@ -34,17 +34,17 @@
   "2": "scenes 5 to 11: the truck, the seafood waybill, the twist (scene 7), the forklift, Brink's finds nothing, the melting, the guns in Pennsylvania",
   "3": "scenes 12 to 16: the ringleader lands at the same airport, the sentence, six bracelets, the closing line, sign-off"
  },
- "words": 249,
- "planned_seconds": 96,
+ "words": 245,
+ "planned_seconds": 94,
  "scenes": [
   {
    "type": "story",
    "act": 1,
    "setting": "heathrow",
    "camera": "punch",
-   "title": "Your fish receipt. $20 million in gold.",
+   "title": "Your fish receipt. C$20 million in gold.",
    "highlight": [
-    "$20",
+    "C$20",
     "gold."
    ],
    "characters": [
@@ -65,7 +65,7 @@
      "s": "impact"
     }
    ],
-   "say": "Your fish order has a receipt. One like it steals twenty million dollars of gold.",
+   "say": "Your fish order has a receipt. One like it steals twenty million Canadian dollars of gold.",
    "visual_note": "A crumpled paper receipt with a little fish printed on it lies on a dark cargo floor. On 'steals' it flips over and its shadow becomes a wall of gold bars. Tally at the right, wide eyed, pointing at it."
   },
   {
@@ -189,7 +189,7 @@
    ],
    "sfx": [
     {
-     "at": "seafood.",
+     "at": "waybill.",
      "s": "ding"
     },
     {
@@ -197,7 +197,7 @@
      "s": "impact"
     }
    ],
-   "say": "It is an air waybill. A real one. For a load of seafood that was already picked up the day before.",
+   "say": "It is a copy of a seafood waybill. That seafood was picked up the day before.",
    "visual_note": "Close up of the waybill: a fish icon, the word SEAFOOD, a COLLECTED stamp from the day before, and a handwritten number scrawled in the margin. Tally holds a magnifying glass over it."
   },
   {
@@ -216,7 +216,7 @@
    },
    "sfx": [
     {
-     "at": "printed",
+     "at": "Printed",
      "s": "whoosh"
     },
     {
@@ -224,7 +224,7 @@
      "s": "impact"
     }
    ],
-   "say": "And that copy was printed inside Air Canada's own warehouse. Police say: they needed people on the inside.",
+   "say": "And that copy? Printed inside Air Canada's own warehouse. Police say the thieves had people on the inside.",
    "visual_note": "Twist moment. Silence, then a printer in a back office whirs and pushes out the same fish waybill, in an empty room, a staff badge left on the desk. Tally gasps and points at the printer."
   },
   {
@@ -347,15 +347,15 @@
    ],
    "sfx": [
     {
-     "at": "airport.",
+     "at": "airport,",
      "s": "ding"
     },
     {
-     "at": "guilty.",
+     "at": "surrenders.",
      "s": "impact"
     }
    ],
-   "say": "In 2026, the organiser, Arsalan Chaudhary, flies back from Dubai. He lands at the very same airport. He pleads guilty.",
+   "say": "January 2026. The organiser, Arsalan Chaudhary, flies back from Dubai. He lands at the very same airport, and surrenders.",
    "visual_note": "An arrivals hall at Pearson; a man with a carry on bag walks out of the gate toward two waiting officers. A departure board behind shows TORONTO. Tally watches from the board, arms folded."
   },
   {
@@ -380,7 +380,7 @@
      "s": "coin"
     }
    ],
-   "say": "Four years in prison. Forty years to repay 22 million.",
+   "say": "He pleads guilty. Four years in prison. Forty years to repay 22 million.",
    "visual_note": "A courtroom in Brampton; a gavel falls. A long calendar unrolls across the floor, forty years of pages, a running total of 22 million at the end. Tally stands on the rolled up calendar."
   },
   {
@@ -413,10 +413,10 @@
    "type": "statement",
    "act": 3,
    "kicker": "",
-   "text": "The fish was collected. The gold never came back.",
+   "text": "The fish was already gone. Now, so is the gold.",
    "highlight": [
     "fish",
-    "gold"
+    "gold."
    ],
    "with": {
     "who": "tally",
@@ -425,15 +425,15 @@
    },
    "sfx": [
     {
-     "at": "fish",
+     "at": "gone.",
      "s": "pop"
     },
     {
-     "at": "back.",
+     "at": "gold.",
      "s": "impact"
     }
    ],
-   "say": "The seafood was collected the day before. The gold never came back.",
+   "say": "The fish was already gone. Now, so is the gold.",
    "visual_note": "The fish receipt from frame 1 drifts down onto the empty warehouse floor where the crate stood and the lights go out, row by row. Loops to frame 1. Tally looks at the camera."
   },
   {
@@ -528,7 +528,7 @@
   "Global News / Canadian Press, 5 Oct 2026 (https://globalnews.ca/news/12087718/parmpal-sidhu-pearson-gold-heist-trial/): fish waybill with a handwritten number for the gold shipment added; driver arrested in Pennsylvania in September 2023",
   "Narcity / Canadian Press, 2 Nov 2026 (https://www.narcity.com/toronto/lawyers-make-final-pitches-in-gold-heist-trial): the trial of an accused Air Canada employee is heard by a judge alone, ruling expected late January 2027 (so no worker is named or called guilty in this script)"
  ],
- "notes": "A49 25 Dec 2026. Playbook 25 Dec: 'Your' in frame 1 and the first spoken line; a famous theft (largest gold theft in Canadian history); a true money figure in the first spoken lines ('twenty million dollars' = more than CA$20 million, said as Canadian in caption and lesson); closing line recasts the opening. Twist at scene 7. Guest 'leo' stands in for the driver (never voiced, never named; his Canadian charges are untried, so he is 'the man police say drove the truck'). The accused Air Canada workers are not named: one trial awaits a ruling (late January 2027), one is a fugitive. Melting and the guns are attributed to police. Dramatised: the staff badge on the desk, the cap, the shelf, the courtroom calendar. Weight said as 'about 400 kilos' (sources give 400 to 419 kg). Backlog pitch #36 (seafood receipt) is used by this script.",
- "twist_at_word": 106,
+ "notes": "A49 25 Dec 2026. Playbook 25 Dec: 'Your' in frame 1 and the first spoken line; a famous theft (largest gold theft in Canadian history); a true money figure in the first spoken lines ('twenty million dollars' = more than CA$20 million, said as Canadian in caption and lesson); closing line recasts the opening. Twist at scene 7. Guest 'leo' stands in for the driver (never voiced, never named; his Canadian charges are untried, so he is 'the man police say drove the truck'). The accused Air Canada workers are not named: one trial awaits a ruling (late January 2027), one is a fugitive. Melting and the guns are attributed to police. Dramatised: the staff badge on the desk, the cap, the shelf, the courtroom calendar. Weight said as 'about 400 kilos' (sources give 400 to 419 kg). Backlog pitch #36 (seafood receipt) is used by this script. A50 25 Dec: hook says Canadian dollars (on screen C$20 million); scene 6 cut to two breaths; twist line reworded; Chaudhary 'surrenders' at Pearson (January 2026, source 4); guilty plea moved to the sentence scene; closing line recasts the opening.",
+ "twist_at_word": 102,
  "line_at_19s": "Brink's will collect it tonight. Someone else gets there first."
 }
