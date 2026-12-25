@@ -683,5 +683,60 @@
     "integration": "cmxkd9hku15xwmx075b5s5dow"
    }
   ]
+ },
+ "https://www.goldtallyinternational.com/guides/gold-making-charges-explained/|c": {
+  "when_dhaka": "2026-12-26 07:30",
+  "board": "gold-buying-guide",
+  "title": "How to Calculate Gold Making Charges: Formula, GST, Wastage",
+  "postiz": [
+   {
+    "postId": "cmy383ss1121rp606kb1vhctg",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/10k-gold-worth/|b": {
+  "when_dhaka": "2026-12-26 11:30",
+  "board": "gold-jewellery-guide",
+  "title": "Is 10K Gold Real and Worth Anything? Ring and Chain Value",
+  "postiz": [
+   {
+    "postId": "cmy383v0u0nu5lb07d99diniu",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/gold-price/pkr/|a": {
+  "when_dhaka": "2026-12-26 15:30",
+  "board": "gold-price-today",
+  "title": "Gold rate in Pakistan today: 24K and 22K per tola and gram",
+  "postiz": [
+   {
+    "postId": "cmy383x81121xp606boc5t8mo",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/how-to-value-inherited-gold/|a": {
+  "when_dhaka": "2026-12-26 19:30",
+  "board": "selling-gold",
+  "title": "How to value inherited gold: a step by step guide",
+  "postiz": [
+   {
+    "postId": "cmy383zb3121yp6066bgikjnr",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/gold-premium-over-spot/|a": {
+  "when_dhaka": "2026-12-26 23:30",
+  "board": "gold-basics",
+  "title": "Gold Premium Over Spot: How to Calculate and Compare It",
+  "postiz": [
+   {
+    "postId": "cmy3841dd121zp6067p05hw5t",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
  }
 }
