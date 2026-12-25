@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "checked_at": "2026-12-25T04:51Z",
+ "checked_at": "2026-12-25T10:45Z",
  "note": "Read-only URL Inspection (index status only). List: ops/data/gsc/inspect-urls.txt.",
  "results": [
   {
@@ -29,7 +29,9 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": null
+   "sitemap": [
+    "https://www.goldtallyinternational.com/sitemap.xml"
+   ]
   },
   {
    "url": "/bn/gold-price/bdt/",
@@ -55,7 +57,9 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": null
+   "sitemap": [
+    "https://www.goldtallyinternational.com/sitemap.xml"
+   ]
   },
   {
    "url": "/ar/gold-price/sar/",
@@ -233,6 +237,207 @@
    "sitemap": [
     "https://www.goldtallyinternational.com/sitemap.xml"
    ]
+  },
+  {
+   "url": "/",
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "indexingState": "INDEXING_ALLOWED",
+   "googleCanonical": "https://www.goldtallyinternational.com/",
+   "userCanonical": "https://www.goldtallyinternational.com/",
+   "lastCrawlTime": "2026-12-16T15:26:52Z",
+   "crawledAs": "MOBILE",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "sitemap": null
+  },
+  {
+   "url": "/guides/",
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "indexingState": "INDEXING_ALLOWED",
+   "googleCanonical": "https://www.goldtallyinternational.com/guides/",
+   "userCanonical": "https://www.goldtallyinternational.com/guides/",
+   "lastCrawlTime": "2026-12-25T01:34:22Z",
+   "crawledAs": "MOBILE",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "sitemap": [
+    "https://www.goldtallyinternational.com/sitemap.xml"
+   ]
+  },
+  {
+   "url": "/gold-price/",
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "indexingState": "INDEXING_ALLOWED",
+   "googleCanonical": "https://www.goldtallyinternational.com/gold-price/",
+   "userCanonical": "https://www.goldtallyinternational.com/gold-price/",
+   "lastCrawlTime": "2026-12-06T22:38:54Z",
+   "crawledAs": "MOBILE",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "sitemap": [
+    "https://www.goldtallyinternational.com/sitemap.xml"
+   ]
+  },
+  {
+   "url": "/gold-price/php/",
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "indexingState": "INDEXING_ALLOWED",
+   "googleCanonical": "https://www.goldtallyinternational.com/gold-price/php/",
+   "userCanonical": "https://www.goldtallyinternational.com/gold-price/php/",
+   "lastCrawlTime": "2026-12-06T23:15:10Z",
+   "crawledAs": "MOBILE",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "sitemap": null
+  },
+  {
+   "url": "/gold-price/sgd/",
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "indexingState": "INDEXING_ALLOWED",
+   "googleCanonical": "https://www.goldtallyinternational.com/gold-price/sgd/",
+   "userCanonical": "https://www.goldtallyinternational.com/gold-price/sgd/",
+   "lastCrawlTime": "2026-12-06T23:51:45Z",
+   "crawledAs": "MOBILE",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "sitemap": null
+  },
+  {
+   "url": "/gold-price/jpy/",
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "indexingState": "INDEXING_ALLOWED",
+   "googleCanonical": "https://www.goldtallyinternational.com/gold-price/jpy/",
+   "userCanonical": "https://www.goldtallyinternational.com/gold-price/jpy/",
+   "lastCrawlTime": "2026-12-07T00:25:01Z",
+   "crawledAs": "MOBILE",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "sitemap": [
+    "https://www.goldtallyinternational.com/sitemap.xml"
+   ]
+  },
+  {
+   "url": "/guides/how-to-buy-gold-in-qatar/",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "googleCanonical": null,
+   "userCanonical": null,
+   "lastCrawlTime": null,
+   "crawledAs": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "sitemap": null
+  },
+  {
+   "url": "/guides/gold-rate-in-nairobi-today/",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "googleCanonical": null,
+   "userCanonical": null,
+   "lastCrawlTime": null,
+   "crawledAs": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "sitemap": null
+  },
+  {
+   "url": "/guides/gold-rate-in-colombo-today/",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "googleCanonical": null,
+   "userCanonical": null,
+   "lastCrawlTime": null,
+   "crawledAs": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "sitemap": null
+  },
+  {
+   "url": "/guides/how-to-buy-gold-in-sri-lanka/",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "googleCanonical": null,
+   "userCanonical": null,
+   "lastCrawlTime": null,
+   "crawledAs": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "sitemap": null
+  },
+  {
+   "url": "/guides/leaving-qatar-with-gold/",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "googleCanonical": null,
+   "userCanonical": null,
+   "lastCrawlTime": null,
+   "crawledAs": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "sitemap": null
+  },
+  {
+   "url": "/guides/gold-rate-in-kathmandu-today/",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "googleCanonical": null,
+   "userCanonical": null,
+   "lastCrawlTime": null,
+   "crawledAs": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "sitemap": null
+  },
+  {
+   "url": "/guides/gold-rate-in-jeddah-today/",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "googleCanonical": null,
+   "userCanonical": null,
+   "lastCrawlTime": null,
+   "crawledAs": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "sitemap": null
+  },
+  {
+   "url": "/guides/how-to-buy-gold-in-nepal/",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "googleCanonical": null,
+   "userCanonical": null,
+   "lastCrawlTime": null,
+   "crawledAs": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "sitemap": null
+  },
+  {
+   "url": "/guides/leaving-oman-with-gold/",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "googleCanonical": null,
+   "userCanonical": null,
+   "lastCrawlTime": null,
+   "crawledAs": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "sitemap": null
   }
  ],
  "errors": []

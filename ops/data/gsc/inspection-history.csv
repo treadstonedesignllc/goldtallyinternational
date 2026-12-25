@@ -25,18 +25,33 @@ date,url,verdict,coverageState,indexingState,googleCanonical,lastCrawlTime
 2026-12-24,/hi/gold-price/inr/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/hi/gold-price/inr/,2026-12-16T21:24:21Z
 2026-12-24,/privacy/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/privacy/,2026-12-15T05:27:04Z
 2026-12-24,/ur/gold-price/pkr/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/ur/gold-price/pkr/,2026-12-22T01:48:00Z
+2026-12-25,/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/,2026-12-16T15:26:52Z
 2026-12-25,/ar/gold-price/aed/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/ar/gold-price/aed/,2026-12-13T21:42:41Z
 2026-12-25,/ar/gold-price/egp/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/ar/gold-price/egp/,2026-12-13T18:21:04Z
 2026-12-25,/ar/gold-price/sar/,NEUTRAL,URL is unknown to Google,INDEXING_STATE_UNSPECIFIED,,
 2026-12-25,/bn/gold-price/bdt/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/bn/gold-price/bdt/,2026-12-09T20:48:59Z
+2026-12-25,/gold-price/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/gold-price/,2026-12-06T22:38:54Z
+2026-12-25,/gold-price/jpy/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/gold-price/jpy/,2026-12-07T00:25:01Z
+2026-12-25,/gold-price/php/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/gold-price/php/,2026-12-06T23:15:10Z
+2026-12-25,/gold-price/sgd/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/gold-price/sgd/,2026-12-06T23:51:45Z
+2026-12-25,/guides/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/guides/,2026-12-25T01:34:22Z
 2026-12-25,/guides/bringing-gold-to-bangladesh/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/guides/bringing-gold-to-bangladesh/,2026-12-11T20:15:55Z
 2026-12-25,/guides/bringing-gold-to-kenya/,NEUTRAL,URL is unknown to Google,INDEXING_STATE_UNSPECIFIED,,
 2026-12-25,/guides/bringing-gold-to-nepal/,NEUTRAL,URL is unknown to Google,INDEXING_STATE_UNSPECIFIED,,
 2026-12-25,/guides/bringing-gold-to-sri-lanka/,NEUTRAL,URL is unknown to Google,INDEXING_STATE_UNSPECIFIED,,
 2026-12-25,/guides/bringing-gold-to-the-philippines/,NEUTRAL,URL is unknown to Google,INDEXING_STATE_UNSPECIFIED,,
 2026-12-25,/guides/gold-rate-in-bangalore-today/,NEUTRAL,URL is unknown to Google,INDEXING_STATE_UNSPECIFIED,,
+2026-12-25,/guides/gold-rate-in-colombo-today/,NEUTRAL,URL is unknown to Google,INDEXING_STATE_UNSPECIFIED,,
 2026-12-25,/guides/gold-rate-in-dhaka-today/,NEUTRAL,Crawled - currently not indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/guides/gold-rate-in-dhaka-today/,2026-12-09T00:02:18Z
+2026-12-25,/guides/gold-rate-in-jeddah-today/,NEUTRAL,URL is unknown to Google,INDEXING_STATE_UNSPECIFIED,,
+2026-12-25,/guides/gold-rate-in-kathmandu-today/,NEUTRAL,URL is unknown to Google,INDEXING_STATE_UNSPECIFIED,,
+2026-12-25,/guides/gold-rate-in-nairobi-today/,NEUTRAL,URL is unknown to Google,INDEXING_STATE_UNSPECIFIED,,
+2026-12-25,/guides/how-to-buy-gold-in-nepal/,NEUTRAL,URL is unknown to Google,INDEXING_STATE_UNSPECIFIED,,
+2026-12-25,/guides/how-to-buy-gold-in-qatar/,NEUTRAL,URL is unknown to Google,INDEXING_STATE_UNSPECIFIED,,
+2026-12-25,/guides/how-to-buy-gold-in-sri-lanka/,NEUTRAL,URL is unknown to Google,INDEXING_STATE_UNSPECIFIED,,
 2026-12-25,/guides/how-to-store-gold-in-a-bank-locker/,NEUTRAL,URL is unknown to Google,INDEXING_STATE_UNSPECIFIED,,
+2026-12-25,/guides/leaving-oman-with-gold/,NEUTRAL,URL is unknown to Google,INDEXING_STATE_UNSPECIFIED,,
+2026-12-25,/guides/leaving-qatar-with-gold/,NEUTRAL,URL is unknown to Google,INDEXING_STATE_UNSPECIFIED,,
 2026-12-25,/guides/leaving-saudi-arabia-with-gold/,NEUTRAL,URL is unknown to Google,INDEXING_STATE_UNSPECIFIED,,
 2026-12-25,/guides/vori-to-gram/,NEUTRAL,URL is unknown to Google,INDEXING_STATE_UNSPECIFIED,,
 2026-12-25,/hi/gold-price/inr/,PASS,Submitted and indexed,INDEXING_ALLOWED,https://www.goldtallyinternational.com/hi/gold-price/inr/,2026-12-16T21:24:21Z
