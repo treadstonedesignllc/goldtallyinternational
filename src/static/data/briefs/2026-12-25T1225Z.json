@@ -1,0 +1,393 @@
+{
+  "updated": "2026-12-25T12:25:00Z",
+  "price_note": "Spot gold was $3,638.03 an ounce at 04:43 GMT on Thursday 24 December, up 0.4% on the day and down 0.5% for the week so far, Reuters reported; most markets are closed on Friday 25 December for Christmas, so there is no newer benchmark price.",
+  "fundamental": {
+    "score": -0.42,
+    "confidence": "Medium"
+  },
+  "headline": "Gold markets closed for Christmas as Iran ties Hormuz reopening to an end of the war and Fed hike bets hold",
+  "summary": "Spot gold was $3,638.03 an ounce at 04:43 GMT on 24 December, up 0.4% on the day and down 0.5% for the week, and is on track for its biggest yearly fall since 2013, Reuters reported; markets are closed on 25 December. The CME FedWatch tool showed an 85% chance of a US rate rise in January, up from 83% before the November inflation data, Reuters reported. On 25 December Iranian Foreign Minister Abbas Araghchi said reopening the Strait of Hormuz depends on the United States ending the war, Al Jazeera reported, while Iran claimed more mine strikes on tankers and US Treasury Secretary Scott Bessent called the claims lies. Bearish weight is 5 and bullish weight 2 out of 9, a raw reading of -0.67, adjusted by 0.25 towards zero to -0.42 because a January rate rise is already largely priced in; confidence is medium. The reading is lower than this morning's -0.30 because the Asian physical demand and US and China trade factors could not be confirmed again in this run and were left out.",
+  "factors": [
+    {
+      "name": "US interest rates",
+      "direction": "bearish",
+      "weight": 3,
+      "detail": "Traders see an 85% chance of a US rate rise in January, up from 83% before the November inflation data, according to the CME FedWatch tool, Reuters reported on 24 December. Reuters also noted that central banks worldwide have raised rates to fight inflation driven by the Middle East war. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
+      "source": {
+        "title": "Reuters via The Star: Gold heads for weekly dip as Fed rate-hike bets weigh",
+        "url": "https://www.thestar.com.my/business/business-news/2026/12/24/gold-heads-for-weekly-dip-as-fed-rate-hike-bets-weigh"
+      }
+    },
+    {
+      "name": "US growth and inflation data",
+      "direction": "bearish",
+      "weight": 2,
+      "detail": "US third quarter growth accelerated sharply, and the November PCE price index, the Fed's preferred inflation gauge, \"gave markets no reason to scale back expectations of tighter monetary policy\", Frank Walbaum of Naga.com told Reuters. Strong growth and firm inflation support the case for further rate rises, which usually weighs on gold.",
+      "source": {
+        "title": "Reuters via The Star: Gold heads for weekly dip as Fed rate-hike bets weigh",
+        "url": "https://www.thestar.com.my/business/business-news/2026/12/24/gold-heads-for-weekly-dip-as-fed-rate-hike-bets-weigh"
+      }
+    },
+    {
+      "name": "The US dollar",
+      "direction": "neutral",
+      "weight": 1,
+      "detail": "The US dollar ticked 0.1% lower on 24 December, Reuters reported, and gold rose 0.4% at the same time. A softer dollar makes gold cheaper for buyers using other currencies, but the move was small in thin holiday trade, so the effect is mixed.",
+      "source": {
+        "title": "Reuters via The Star: Gold heads for weekly dip as Fed rate-hike bets weigh",
+        "url": "https://www.thestar.com.my/business/business-news/2026/12/24/gold-heads-for-weekly-dip-as-fed-rate-hike-bets-weigh"
+      }
+    },
+    {
+      "name": "Iran and Gulf shipping attacks",
+      "direction": "bullish",
+      "weight": 2,
+      "detail": "Strait of Hormuz crossings fell 41.4% to 126 last week from a revised 215 the week before, according to Kpler and MarineTraffic data reported by The National, and the LNG carriers GasLog Greece and Al Shamal were struck. Iran's military said 14 vessels hit mines over two days, and Iran said it brought down or disabled three US drones, claims that have not been independently verified, Gulf News reported. Risk to energy shipping usually supports demand for safe assets.",
+      "source": {
+        "title": "The National: Iran steps up attacks on shipping in and around Gulf as year draws to close",
+        "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
+      }
+    },
+    {
+      "name": "Statements on Hormuz and the war",
+      "direction": "neutral",
+      "weight": 1,
+      "detail": "Iranian Foreign Minister Abbas Araghchi said on 25 December that reopening the Strait of Hormuz depends on the United States ending the war, Al Jazeera reported. US Treasury Secretary Scott Bessent said the strait is open to all except Iran's Revolutionary Guards and that their mine claims are lies, Benzinga reported, and President Trump said the US controls Iran's oil and the strait. Calming US statements may reduce safe-asset demand, while Iran's conditions point to a longer dispute, so the effect is mixed.",
+      "source": {
+        "title": "Al Jazeera: Araghchi says reopening of Hormuz depends on US ending war",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz"
+      }
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-25",
+      "title": "Iran's foreign minister Araghchi says reopening the Strait of Hormuz depends on the US ending the war",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz",
+      "impact": "bullish",
+      "why": "Conditions tied to ending the war suggest disruption to energy shipping may last, which usually supports demand for safe assets."
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Iran says it brought down or disabled three US drones near the Gulf and raises its count of mine strikes on vessels to 14",
+      "source": "Gulf News",
+      "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685",
+      "impact": "bullish",
+      "why": "More reported clashes raise conflict risk, though the claims have not been independently verified."
+    },
+    {
+      "date": "2026-12-25",
+      "title": "US Treasury Secretary Bessent says Iran's Revolutionary Guards are lying about tankers hitting mines and the strait is open",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/economic-data/26/12/64440217/scott-bessent-accuses-iran-lying-tankers-hitting-mines-hormuz-open-irgc",
+      "impact": "bearish",
+      "why": "A US denial of the mine claims may lower the perceived risk to shipping and reduce demand for safe assets."
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Hormuz crossings fall 41.4% to 126 in a week as LNG carriers GasLog Greece and Al Shamal are struck",
+      "source": "The National",
+      "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/",
+      "impact": "bullish",
+      "why": "Fewer crossings show real disruption to energy shipping, which usually supports demand for safe assets."
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Trump says the United States controls Iran's oil and the Strait of Hormuz",
+      "source": "Gulf News",
+      "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685",
+      "impact": "neutral",
+      "why": "Claims of control may calm shipping fears, while the conflict itself continues."
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Gold heads for a weekly dip as FedWatch odds of a January rate rise reach 85%",
+      "source": "Reuters via The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/24/gold-heads-for-weekly-dip-as-fed-rate-hike-bets-weigh",
+      "impact": "bearish",
+      "why": "Firmer bets on a rate rise raise the cost of holding gold, which pays no interest."
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Gold is on track for its biggest yearly fall since 2013 after losing more than 15% this year",
+      "source": "Reuters via The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/24/gold-heads-for-weekly-dip-as-fed-rate-hike-bets-weigh",
+      "impact": "neutral",
+      "why": "The figure describes the year so far and sets the background for trade when markets reopen."
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Brent crude falls to $90.90 a barrel after Trump says there is no immediate plan for new action against Iran",
+      "source": "The New Arab",
+      "url": "https://www.newarab.com/news/iran-says-four-tankers-hit-mines-hormuz-us-drone-downed",
+      "impact": "bearish",
+      "why": "Lower oil prices and less talk of new strikes reduce inflation and conflict fears that usually support gold."
+    }
+  ],
+  "calendar": [
+    {
+      "when": "2026-12-30T19:00:00Z",
+      "event": "Minutes of the Federal Reserve's 8 and 9 December meeting",
+      "country": "US",
+      "why": "The minutes show how many officials favour further rate rises, which shapes yields and the dollar.",
+      "source": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    },
+    {
+      "when": "2027-01-05T15:00:00Z",
+      "event": "US Job Openings and Labor Turnover Survey (JOLTS) for November",
+      "country": "US",
+      "why": "Labour market strength shapes expectations for Fed rate rises and the dollar.",
+      "source": "https://www.bls.gov/schedule/news_release/jolts.htm"
+    }
+  ],
+  "watch": [
+    "Whether bets on a January Fed rate rise, 85% on the CME FedWatch tool, keep building before the Fed meets on 26 and 27 January.",
+    "The minutes of the Fed's December meeting on 30 December, for how many officials favour further rises.",
+    "Shipping through the Strait of Hormuz after a 41.4% weekly fall in crossings, and the disputed Iranian claims of mine strikes and downed US drones.",
+    "Whether Iran and the United States move on Araghchi's condition that the strait reopens only when the war ends.",
+    "Price moves when markets reopen after Christmas, in thin holiday trade that can exaggerate them."
+  ],
+  "history": [
+    {
+      "updated": "2026-12-10T18:21:00Z",
+      "fundamental": -0.57
+    },
+    {
+      "updated": "2026-12-11T00:21:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-11T06:21:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-11T12:20:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-11T18:23:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-12T00:20:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-12T06:22:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-12T12:20:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-12T18:22:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-13T00:16:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-13T06:15:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-13T12:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-13T18:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T00:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T06:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T12:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T18:16:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T00:14:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T12:13:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T12:21:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T18:21:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-16T00:22:00Z",
+      "fundamental": -0.33
+    },
+    {
+      "updated": "2026-12-16T06:20:00Z",
+      "fundamental": -0.33
+    },
+    {
+      "updated": "2026-12-16T12:20:00Z",
+      "fundamental": -0.33
+    },
+    {
+      "updated": "2026-12-16T18:21:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-17T00:21:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-17T06:24:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-17T12:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-17T18:22:00Z",
+      "fundamental": -0.67
+    },
+    {
+      "updated": "2026-12-18T00:17:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-18T06:20:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-18T12:20:00Z",
+      "fundamental": -0.44
+    },
+    {
+      "updated": "2026-12-18T18:20:00Z",
+      "fundamental": -0.2
+    },
+    {
+      "updated": "2026-12-19T00:21:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-19T06:20:00Z",
+      "fundamental": -0.44
+    },
+    {
+      "updated": "2026-12-19T12:20:00Z",
+      "fundamental": -0.67
+    },
+    {
+      "updated": "2026-12-19T18:21:00Z",
+      "fundamental": -0.2
+    },
+    {
+      "updated": "2026-12-20T00:21:00Z",
+      "fundamental": -0.67
+    },
+    {
+      "updated": "2026-12-20T06:21:00Z",
+      "fundamental": -0.67
+    },
+    {
+      "updated": "2026-12-20T12:20:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-20T18:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-21T00:17:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-21T06:15:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-21T12:20:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-21T18:17:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-22T00:15:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-22T06:15:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-22T12:25:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-22T18:20:00Z",
+      "fundamental": -0.44
+    },
+    {
+      "updated": "2026-12-23T00:20:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-23T06:30:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-23T12:25:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-23T18:25:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-24T00:21:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-24T06:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-24T12:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-24T18:25:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-25T00:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-25T06:20:00Z",
+      "fundamental": -0.3
+    },
+    {
+      "updated": "2026-12-25T12:25:00Z",
+      "fundamental": -0.42
+    }
+  ]
+}
