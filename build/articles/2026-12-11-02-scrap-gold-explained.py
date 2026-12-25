@@ -9,6 +9,9 @@ for _n, _k, _w in _lot:
     _pure_tot += _p
     _lot_rows.append([_n, f"{_k}K", f"{_w:g} g", f"{_p:.2f} g", money(_w * g(_k))])
 _melt = _pure_tot * g(24)
+_DWT_G = 1.55517384
+_OZT_G = 31.1034768
+_unit_rows = [[f"{k}K", money(g(k)), money(g(k) * _DWT_G), money(g(k) * _OZT_G)] for k in (9, 10, 14, 18, 22)]
 _lot_rows.append(["Total", "Mixed", f"{sum(w for _, _, w in _lot):g} g", f"{_pure_tot:.2f} g", money(_melt)])
 
 
@@ -55,6 +58,11 @@ guide("scrap-gold-explained", "Scrap Gold Price Today: How Much Is Old Gold Wort
 <p>The figures below are the full metal value at our <strong>example</strong> price, before any buyer's deduction. For today's numbers, use the karat price pages such as <a href="/gold-price/22k/">22K</a>, <a href="/gold-price/18k/">18K</a> and <a href="/gold-price/14k/">14K</a>.</p>
 {tbl(["Karat", "Fineness mark", "Gold content", "Example metal value per gram", "Example metal value of 10 g"], _rows, "Scrap gold metal value by karat at an example price")}
 
+<h2>Per gram, per pennyweight or per ounce?</h2>
+<p>Buyers quote scrap gold in different units, and an offer only means something once you know which one. Many buyers in the United States quote per pennyweight (dwt), while most of the world quotes per gram, and refiners and bullion dealers quote per troy ounce. According to the US National Institute of Standards and Technology (NIST), 1 pennyweight is 1.55517384 g, and 1 troy ounce is 20 pennyweights or 31.1034768 g. So a price per pennyweight is for about one and a half grams, and a price per troy ounce is for about 31 grams.</p>
+{tbl(["Karat", "Example metal value per gram", "Per pennyweight (1.555 g)", "Per troy ounce (31.103 g)"], _unit_rows, "Scrap gold metal value per gram, pennyweight and troy ounce at an example price")}
+<p>All figures are <strong>examples</strong> of full metal value, before any buyer's deduction. To compare two offers, convert both to the same unit with the <a href="/tools/gold-unit-converter/">gold unit converter</a>. Our guide to <a href="/guides/gold-weight-units-around-the-world/">gold weight units</a> covers the tola, bhori, tael and other local units, and <a href="/guides/how-to-sell-gold-in-the-usa/">selling gold in the USA</a> shows how American buyers set their offers.</p>
+
 <h2>Worked example: a mixed karat lot</h2>
 <p>Most people bring a bag of different karats. Sort them by karat first, because each karat has a different value per gram. All prices are <strong>examples</strong>.</p>
 {tbl(["Item", "Karat", "Weight", "Pure gold", "Example metal value"], _lot_rows, "Example scrap gold lot with mixed karats")}
@@ -89,12 +97,12 @@ guide("scrap-gold-explained", "Scrap Gold Price Today: How Much Is Old Gold Wort
             ("How is the scrap gold price calculated?", "Multiply the weight in grams by the karat's purity and by the price of one gram of pure gold. That is the metal value. A buyer pays a share of it to cover testing, refining and margin."),
             ("What percentage of spot do scrap gold buyers pay?", "It varies by buyer and lot size. JCK reported in September 2026 that one adviser told jewellers to pay the public 50% to 70% of gold content. Ask each buyer for their percentage in writing."),
             ("Is broken gold worth less than whole gold?", "As scrap, no. Buyers pay on weight and purity, so a broken 18K chain is worth the same per gram of gold as an unbroken one."),
-            ("Can I mix different karats when selling scrap gold?", "You can bring them together, but ask for each karat to be weighed and priced separately so higher karats are not paid at a lower rate."),
-            ("Do scrap buyers take gold plated items?", "Plated items hold only a thin layer of gold over base metal, so their scrap value is small. Ask the buyer before you travel.")],
-      tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/karat-purity-converter/", "Karat and Purity"), ("/gold-price/22k/", "22K gold price")],
+            ("Can I mix different karats when selling scrap gold?", "You can bring them together, but ask for each karat to be weighed and priced separately so higher karats are not paid at a lower rate.")],
+      tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/karat-purity-converter/", "Karat and Purity"), ("/gold-price/22k/", "22K gold price"), ("/tools/gold-unit-converter/", "Gold Unit Converter")],
       keyfigs=[("Jewellery share of old scrap", "over 90%"), ("Recycling Q3 2026", "314.5 t"), ("Change on a year earlier", "minus 8%")],
-      date="2026-12-11", updated="2026-12-14",
+      date="2026-12-11", updated="2026-12-26",
       sources=[("LBMA: Spotlight on Gold Recycling, chapter 2, profile of recycling", "https://www.lbma.org.uk/publications/spotlight-on-gold-recycling/chapter-2-profile-of-recycling"),
                ("LBMA: Spotlight on North American Gold and Silver Refining, chapter 3, recycling", "https://www.lbma.org.uk/publications/spotlight-on-north-american-gold-silver-refining/chapter-3-recycling"),
                ("World Gold Council: Gold Demand Trends Q3 2026, supply", "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026/supply"),
-               ("JCK, 16 September 2026: When the gold rush broke the refining pipeline", "https://www.jckonline.com/editorial-article/refining-pipeline-scrap-gold/")])
+               ("JCK, 16 September 2026: When the gold rush broke the refining pipeline", "https://www.jckonline.com/editorial-article/refining-pipeline-scrap-gold/"),
+               ("NIST Office of Weights and Measures: Conversion factors for precious metal sales", "https://www.nist.gov/document/precious-metals-conversion-information-march2015pdf")])
