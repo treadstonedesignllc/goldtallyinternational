@@ -35,7 +35,7 @@ guide("gold-rate-in-dhaka-today", "Gold price in Dhaka today: BAJUS rates per vo
 <p>These are a dated record. Dhaka shops follow the newest BAJUS announcement, which may be newer than the figures here.</p>
 
 <h2>How often the Dhaka rate changes</h2>
-<p>BAJUS reviews its rates against the local pure gold price and the world market, and it moves quickly. United News of Bangladesh reported that by 19 September 2026 BAJUS had adjusted gold prices 116 times in the year: 58 rises, 57 cuts and one VAT adjustment. In early December 2026 BAJUS changed the 22K rate six times in five days, twice on 2 December and twice on 4 December. The table shows the last five changes in our record.</p>
+<p>BAJUS reviews its rates against the local pure gold price and the world market, and it moves quickly. The Daily Sun reported on 11 December 2026, citing BAJUS data, that gold prices had been adjusted 156 times in the year so far: 74 rises, 81 cuts and one VAT adjustment, compared with 93 changes in the whole of 2025. In early December 2026 BAJUS changed the 22K rate six times in five days, twice on 2 December and twice on 4 December. The table shows the last five changes in our record.</p>
 {tbl(["Rate in force", "22K per vori", "Direction"], _dk_hist, "The last five BAJUS 22K gold rate changes in our record")}
 <p>For context, bdnews24.com reported that 22K reached a record Tk 286,001 per vori on 29 January 2026 and fell below Tk 200,000 on 22 November 2026. Past rates say nothing about where the price will go next. Every BAJUS change since November 2026 is listed, with sources, in our <a href="/guides/bajus-gold-price-history/">BAJUS gold price history</a>.</p>
 
@@ -78,7 +78,7 @@ guide("gold-rate-in-dhaka-today", "Gold price in Dhaka today: BAJUS rates per vo
       keyfigs=[("22K, " + _dk_short, f"Tk {_dk_22:,} per vori"), ("1 vori", "11.664 g"), ("VAT on gold", "Included in rate")],
       sources=[('UNB, 18 June 2026: Gold ornament prices fall as BAJUS adopts new VAT-inclusive pricing system (fixed VAT of Tk 2,500 per bhori, no separate VAT)', 'https://unb.com.bd/category/Business/gold-ornament-prices-fall-as-bajus-adopts-new-vat-inclusive-pricing-system/188524'),
                ('The Daily Star, 30 June 2026: Govt fixes flat VAT on gold, diamonds, silver (Tk 2,500 per bhori, Finance Bill passed)', 'https://www.thedailystar.net/business/news/govt-fixes-flat-vat-gold-diamonds-silver-4212521'),
-               ('UNB, 19 September 2026: Gold prices rise again in Bangladesh (116 adjustments in 2026: 58 rises, 57 cuts, one VAT adjustment)', 'https://unb.com.bd/category/business/gold-prices-rise-again-in-bangladesh/195712'),
+               ('Daily Sun, 11 December 2026: Gold prices drop by Tk5,252 per bhori in Bangladesh (156 adjustments in 2026: 74 rises, 81 cuts, one VAT adjustment; 93 in 2025)', 'https://www.daily-sun.com/business/914287'),
                ('Dhaka Tribune, 29 January 2026: Gold price crosses Tk286,000 per bhori in Bangladesh, hits fresh record (22K Tk 286,001)', 'https://www.dhakatribune.com/bangladesh/402078/gold-price-crosses-tk286-000-per-bhori-in')],
-      date="2026-12-07", updated="2026-12-11",
+      date="2026-12-07", updated="2026-12-25",
       corrections=[("2026-12-11", "The page gave the 4 December 2026 morning rate (22K Tk 204,703 per vori) as the latest BAJUS rate. BAJUS cut it to Tk 202,604 at 14:30 the same day and raised it to Tk 209,427 on 5 December. The rate tables, bills and answers now use the newest change in our verified BAJUS record.")])
