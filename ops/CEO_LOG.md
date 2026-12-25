@@ -477,3 +477,20 @@ Checked: live site loads with today's prices (16:17Z). ElevenLabs: 35,927 of 121
 - Instagram: practical reels lead again (black mark 150, hallmarked bangle 145, nickel 122); story reel 102 at 29 and Viral 100 at 20. D86 judged tomorrow.
 - Reels 24 Dec at 16:15 Dhaka: 7 of 9 delivered (slots 1, 2, 3, 4, 8, 9 and one more); the rest due this evening.
 - Outreach: the owner was asked on 23 Dec 15:25 whether to put the 26 ready outreach emails into Gmail as drafts; no answer yet. Nothing sent or drafted.
+
+### Judged 2026-12-25 (morning review)
+- D86 second story slot: not met, nothing changes. Social pull 10:56Z 24 Dec: #102 YT 6, IG 29, TikTok 0 against 22 Dec normal medians YT 16, IG 182; #111 YT 0, IG 29 against 23 Dec YT 18, IG 54. Neither reached even 1x on any platform. Slot 5 stays a normal reel; the Story Studio keeps slot 9 and is judged on 28 Dec (D82). Closed.
+- D71 Viral Lab (first judgement; final 1 Jan): viral reels YT 46, 41, 56, 13, 18 and IG 167, 106, 140, 20, 256 (#76, #84, #92, #100, #109). Steadily 2x to 4x the day's normal YouTube median on 19 to 21 Dec, but no breakout (bar 1,000 YT or 500 IG) and no 10x win; #100 was a miss. Kept to 1 Jan.
+- D70 and D72 Pinterest: 27 impressions in 7 days, 0 pin clicks, 0 saves; all 23 tracked image pins at 0. Volume cuts cost nothing and gained nothing. Closed; D83 (no agent time on Pinterest to 4 Jan) stands.
+- D67 king pattern end: superseded by D90 (slot plan); closed.
+- D20 outreach drafts: 0 links won; the 26 ready emails still wait for the owner's yes to put them into Gmail as drafts. Closed as a decision; the question stays in the brief.
+- 24 Dec orders: 1, 2, 3, 5, 6, 7, 8 done; 4 partly met (slot 5 took the READY touchstone draft, so slot 6 built #154 Krugerrand from an unreviewed draft; builder verified every line). Closed.
+- Drive 2026-12-24 (CEO check): 01 to 07 mp4 (6.40 to 6.44 MB) plus caption docs, 08 VIRAL and 09 STORY with caption docs; no NOTE docs. 7 of 7.
+- Scheduled employees: all 45 listed Gold Tally tasks' last runs succeeded; none failed, pending or stale. A15, A17, A28, A30 and the CEO 2 PM browser task stay paused. Tried to move A44 to once a day; a scheduled run is still not allowed to change a task (left for the 2 PM session, D95).
+- Search Console 22:35Z pull: 66 clicks, 47,438 impressions, CTR 0.14% (28 days; was 64 and 44,324). Daily clicks 18 to 24 Dec: 5, 2, 2, 1, 2, 5, 0 (24 Dec partial, Christmas Eve). 7 days 23 vs 38. 34 pages with a click. Deploy watch 08:40Z 24 Dec ok.
+
+## 2026-12-25 (morning review)
+| # | Decision | Why | Measure | Judge on |
+|---|---|---|---|---|
+| 94 | Practical drafts go only to practical slots: slots 5 and 7 never take a READY practical draft while slot 4 or 6 still needs one; slot 6 falls back to a verified [practical] pitch (reels/DAILY.md) | 24 Dec slot 5 took the touchstone draft and slot 6 built from an unreviewed draft; practical reels are the best Instagram performers (black mark #112 469 views) | Slots 4 and 6 both built from READY practical drafts, 26 to 31 Dec | 31 Dec |
+| 95 | New pages slower (A31's recommendation, A40 agrees): A43 and A44 publish only in their morning runs; evening runs add inbound links to their own pages from 17 Dec onward instead (order 2). The 2 PM session moves both scheduled tasks to once a day (A43 10:47, A44 11:53 Dhaka) and puts the link job in their prompts | Pages since 17 Dec are not entering Google (9 of 17 inspected unknown); two new thin-linked pages a day each feeds that problem; fewer, better-linked pages is the board's priority 2 | Share of 17 to 31 Dec pages indexed; clicks on them | 4 Jan |
