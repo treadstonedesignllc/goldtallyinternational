@@ -14,45 +14,149 @@
    "camera": "punch",
    "instant": true,
    "title": "A museum paid for this gold boat. Then a court took it.",
-   "highlight": ["gold", "boat.", "court"],
-   "characters": [{"who": "tally", "pos": "right", "expr": "surprised", "pose": "point"}],
-   "prop": {"type": "goldboat", "pos": "left", "size": 440, "left": 30, "paid_cue": "bought", "court_cue": "court"},
-   "sfx": [{"at": "bought", "s": "coin"}, {"at": "court", "s": "impact"}],
+   "highlight": [
+    "gold",
+    "boat.",
+    "court"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "prop": {
+    "type": "goldboat",
+    "pos": "left",
+    "size": 440,
+    "left": 30,
+    "paid_cue": "bought",
+    "court_cue": "court"
+   },
+   "sfx": [
+    {
+     "at": "bought",
+     "s": "coin"
+    },
+    {
+     "at": "court",
+     "s": "impact"
+    }
+   ],
    "say": "A museum in London bought this tiny gold boat. Then a court took it away."
   },
   {
    "type": "story",
    "setting": "museum",
-   "characters": [{"who": "tally", "pos": "left", "expr": "thinking", "pose": "think", "emote": "question"}],
-   "bubble": {"who": "tally"},
-   "prop": {"type": "goldboat", "pos": "right", "size": 400, "top": 880, "left": 640, "q_cue": "how"},
-   "sfx": [{"at": "how", "s": "pop"}, {"at": "paid", "s": "whoosh2"}],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "left",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "prop": {
+    "type": "goldboat",
+    "pos": "right",
+    "size": 400,
+    "top": 880,
+    "left": 640,
+    "q_cue": "how"
+   },
+   "sfx": [
+    {
+     "at": "how",
+     "s": "pop"
+    },
+    {
+     "at": "paid",
+     "s": "whoosh2"
+    }
+   ],
    "say": "So how does a museum lose gold it paid for?"
   },
   {
    "type": "broighter",
    "mode": "plough",
    "title": "Ireland, 1896",
-   "with": {"who": "tally", "expr": "happy", "pose": "explain"},
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
    "date_cue": "1896,",
    "men_cue": "Two",
    "lough_cue": "Lough",
-   "hit_cue": "gold.",
-   "sfx": [{"at": "1896,", "s": "whoosh"}, {"at": "Two", "s": "pop"}, {"at": "Lough", "s": "whoosh2"}, {"at": "gold.", "s": "impact"}],
-   "say": "1896, Ireland. Two farm workers are ploughing a field near Lough Foyle. Then the plough hits gold."
+   "hit_cue": "hits",
+   "sfx": [
+    {
+     "at": "1896,",
+     "s": "whoosh"
+    },
+    {
+     "at": "Two",
+     "s": "pop"
+    },
+    {
+     "at": "Lough",
+     "s": "whoosh2"
+    },
+    {
+     "at": "hits",
+     "s": "impact"
+    }
+   ],
+   "say": "1896, Ireland. Two farm workers are ploughing a field near Lough Foyle. Then the plough hits gold.",
+   "hold": 0.5
   },
   {
    "type": "broighter",
    "mode": "hoard",
    "title": "What came out of the ground",
-   "with": {"who": "tally", "expr": "surprised", "pose": "point"},
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
    "collar_cue": "collar,",
    "chain_cue": "chains,",
    "bowl_cue": "bowl,",
    "boat_cue": "boat",
    "size_cue": "18",
    "oar_cue": "oars.",
-   "sfx": [{"at": "collar,", "s": "pop"}, {"at": "chains,", "s": "pop"}, {"at": "bowl,", "s": "pop"}, {"at": "boat", "s": "coin"}, {"at": "18", "s": "ding"}, {"at": "oars.", "s": "whoosh"}],
+   "sfx": [
+    {
+     "at": "collar,",
+     "s": "pop"
+    },
+    {
+     "at": "chains,",
+     "s": "pop"
+    },
+    {
+     "at": "bowl,",
+     "s": "pop"
+    },
+    {
+     "at": "boat",
+     "s": "coin"
+    },
+    {
+     "at": "18",
+     "s": "ding"
+    },
+    {
+     "at": "oars.",
+     "s": "whoosh"
+    }
+   ],
    "say": "A gold collar, gold chains, a little bowl, and a gold boat about 18 centimetres long, with tiny oars.",
    "hold": 0.2
   },
@@ -60,25 +164,68 @@
    "type": "broighter",
    "mode": "court",
    "title": "Sold, then taken to court",
-   "with": {"who": "tally", "expr": "worried", "pose": "explain"},
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "explain"
+   },
    "museum_cue": "British",
    "price_cue": "600",
    "year_cue": "1903,",
    "court_cue": "court.",
-   "sfx": [{"at": "British", "s": "whoosh"}, {"at": "600", "s": "coin"}, {"at": "1903,", "s": "riser"}, {"at": "court.", "s": "impact"}],
-   "say": "The British Museum ends up buying it for 600 pounds. But in 1903, the government takes the museum to court."
+   "sfx": [
+    {
+     "at": "British",
+     "s": "whoosh"
+    },
+    {
+     "at": "600",
+     "s": "coin"
+    },
+    {
+     "at": "1903,",
+     "s": "riser"
+    },
+    {
+     "at": "court.",
+     "s": "impact"
+    }
+   ],
+   "say": "The British Museum ends up buying it for 600 pounds. But in 1903, the government takes the museum to court.",
+   "hold": 0.4
   },
   {
    "type": "broighter",
    "mode": "offering",
    "title": "Here's the twist",
    "riser": true,
-   "with": {"who": "tally", "expr": "surprised", "pose": "shrug"},
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
    "argue_cue": "argued",
    "gods_cue": "gods,",
    "water_cue": "water",
    "off_cue": "offering.",
-   "sfx": [{"at": "argued", "s": "pop"}, {"at": "gods,", "s": "ding"}, {"at": "water", "s": "whoosh"}, {"at": "offering.", "s": "coin"}],
+   "sfx": [
+    {
+     "at": "argued",
+     "s": "pop"
+    },
+    {
+     "at": "gods,",
+     "s": "ding"
+    },
+    {
+     "at": "water",
+     "s": "whoosh"
+    },
+    {
+     "at": "offering.",
+     "s": "coin"
+    }
+   ],
    "say": "Here's the twist. The museum argued the gold was a gift to the gods, left in the water as an offering.",
    "hold": 0.2
   },
@@ -86,22 +233,70 @@
    "type": "broighter",
    "mode": "verdict",
    "title": "The verdict",
-   "with": {"who": "tally", "expr": "confident", "pose": "point"},
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
    "judge_cue": "judge",
    "packed_cue": "packed",
    "buried_cue": "buried.",
    "crown_cue": "Crown.",
-   "sfx": [{"at": "judge", "s": "impact"}, {"at": "packed", "s": "pop"}, {"at": "buried.", "s": "whoosh"}, {"at": "Crown.", "s": "ding"}],
+   "sfx": [
+    {
+     "at": "judge",
+     "s": "impact"
+    },
+    {
+     "at": "packed",
+     "s": "pop"
+    },
+    {
+     "at": "buried.",
+     "s": "whoosh"
+    },
+    {
+     "at": "Crown.",
+     "s": "ding"
+    }
+   ],
    "say": "The judge wasn't convinced. The pieces were packed tightly together, a sign they'd been buried. So the gold belonged to the Crown.",
-   "hold": 0.2
+   "hold": 0.5
   },
   {
    "type": "story",
    "setting": "museum",
-   "characters": [{"who": "tally", "pos": "left", "expr": "happy", "pose": "explain", "emote": "idea"}],
-   "bubble": {"who": "tally"},
-   "prop": {"type": "goldboat", "pos": "right", "size": 400, "top": 880, "left": 640, "dublin": true, "dublin_cue": "Dublin,"},
-   "sfx": [{"at": "Dublin,", "s": "ding"}, {"at": "hidden", "s": "coin"}],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "left",
+     "expr": "happy",
+     "pose": "explain",
+     "emote": "idea"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "prop": {
+    "type": "goldboat",
+    "pos": "right",
+    "size": 400,
+    "top": 880,
+    "left": 640,
+    "dublin": true,
+    "dublin_cue": "Dublin,"
+   },
+   "sfx": [
+    {
+     "at": "Dublin,",
+     "s": "ding"
+    },
+    {
+     "at": "hidden",
+     "s": "coin"
+    }
+   ],
    "say": "So the gold went to Dublin, where the little boat still sits today. How it was hidden decided who kept it.",
    "hold": 0.4
   },
@@ -109,12 +304,23 @@
    "type": "end",
    "line": "How gold was hidden decided who kept it",
    "cta": "Follow Tally for a new gold story every day",
-   "with": {"who": "tally", "expr": "happy", "pose": "wave"},
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
    "say": "I'm Tally. Stay curious, and stay golden."
   }
  ],
  "caption": "In 1896 two farm workers ploughing a field near Lough Foyle in Ireland found a hoard of gold: a collar, chains, a little bowl and a gold boat about 18 centimetres long with tiny oars. The British Museum in London bought it for 600 pounds. In 1903 the government took the museum to court. The museum argued the gold was a gift to the gods, left in the water as an offering. The court disagreed: the pieces were packed tightly together, a sign they had been buried, so the gold was treasure trove for the Crown. It went to Dublin, where the Broighter boat is still on show at the National Museum of Ireland. Follow for a new gold story every day.",
- "hashtags": ["#gold", "#history", "#archaeology", "#didyouknow", "#goldfacts", "#treasure"],
+ "hashtags": [
+  "#gold",
+  "#history",
+  "#archaeology",
+  "#didyouknow",
+  "#goldfacts",
+  "#treasure"
+ ],
  "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-broighter-gold-boat",
  "sources": [
   "Wikipedia, Broighter Gold (copy of 4 Sep 2026): found in 1896 by Tom Nicholl and James Morrow, 'working as ploughmen for Joseph L. Gibson in February 1896', on farmland near Limavady; boat 7.25 in (18.4 cm) with two rows of nine oars; sold to the British Museum 'for £600'; 1903 court in London; 'the finds were all closely packed which was indicative of burial'; 'It was held that the treasure was not a religious offering and was therefore forfeit to the crown'; the items 'remain in the National Museum of Ireland in Dublin'",
