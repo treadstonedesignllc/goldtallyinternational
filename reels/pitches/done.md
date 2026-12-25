@@ -120,4 +120,4 @@
 - A one-ounce Krugerrand weighs more than one ounce (123.json, delivered 2026-12-24 slot 6)
 - Poland was 99% sure it found a Nazi gold train (124.json, delivered 2026-12-24 slot 7)
 - The biggest mass of gold ever found was crushed (125.json, delivered 2026-12-25 slot 1)
-- IN PROGRESS 2026-12-25 slot 2: Czechoslovakia's gold sat in London. It was paid out to Nazi Germany (126.json)
+- Czechoslovakia's gold sat in London. Nazi Germany got it (126.json, delivered 2026-12-25 slot 2)

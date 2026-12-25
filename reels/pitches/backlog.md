@@ -63,7 +63,7 @@ Added 2026-12-25 by A13: pitches 165 to 176, every source opened today (web fetc
 - Visuals: a gold disk glints in a dirt mound on "found"; three rumour cards (MOSCOW, MELTED, SOLD) pile up then get crossed out; a circular saw sparks on a safe door, light pours out on gold.
 - Note: sources differ on the opening date (NEH August 2003, Smithsonian late April 2004): say "in 2004" only if you follow Smithsonian, or leave the year out. Neither readable source blames the Taliban for the melting rumour: do not name them. "15 years" = 1989 to 2004 per Smithsonian. National Geographic page refused fetch, not used.
 
-### 168. Czechoslovakia's gold sat in London. It was paid out to Nazi Germany (added 2026-12-25) USED 2026-12-25 slot 2 (126.json)
+### 168. Czechoslovakia's gold sat in London. It was paid out to Nazi Germany (added 2026-12-25) USED 2026-12-25 slot 2 (126.json). Builder searched, then fetched the BIS history, the Bank of England chapter IX PDF, Hansard 5 June 1939 and RTE; every voice line confirmed. New scene type czgold (prague, order, bis, ledger, split) and hook prop czvault. Render 54.0 s, -14.5 LUFS
 - Format: famous lost gold, single reel, channel YT and IG. Link idea: /guides/gold-facts-and-figures/ or a central bank gold page if one exists.
 - Hook: Britain's central bank paid Czechoslovakia's gold to Nazi Germany.
 - Story: a person (the Governor of the Bank of England in 1939), a want (to follow his customer's instruction), an obstacle (the order came days after German troops took Prague), an ending (the gold moved the same day, and the Bank's own history said so only when it was released in 2013).
