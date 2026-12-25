@@ -1,1 +1,328 @@
-{}
+{
+ "id": "sample-126",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "slot": 2,
+ "music": "cinematic",
+ "title": "Czechoslovakia's gold sat in London. Nazi Germany got it",
+ "lesson": "In March 1939, days after German troops occupied Prague, the Czechoslovak National Bank sent an order, as it later transpired under duress, to transfer part of its gold held in a BIS account at the Bank of England to a German Reichsbank account (BIS history). The Bank of England held such gold to the order of the Bank for International Settlements (Chancellor, Commons, 5 June 1939). On 21 March 1939 the request came to transfer about £5.6 million in gold from the BIS No. 2 account to its No. 17 account, and it was transferred the same day; about £4 million then went to the National Bank of Belgium and the Nederlandsche Bank and the rest was sold in London (Bank of England history, ch. IX). Those Bank of England documents were first published in July 2013 (RTE).",
+ "surprise": "No ship or truck was needed: a nation's gold in London changed hands by moving from account number 2 to account number 17 in a ledger, on the same day.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "vault",
+   "wall": false,
+   "camera": "punch",
+   "instant": true,
+   "title": "Czechoslovakia's gold sat in London. Nazi Germany got it.",
+   "highlight": [
+    "gold",
+    "London.",
+    "Germany"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "prop": {
+    "type": "czvault",
+    "pos": "left",
+    "size": 440,
+    "london_cue": "London.",
+    "ger_cue": "Germany",
+    "left": 30
+   },
+   "sfx": [
+    {
+     "at": "London.",
+     "s": "pop"
+    },
+    {
+     "at": "Germany",
+     "s": "impact"
+    }
+   ],
+   "say": "In 1939, Czechoslovakia's gold sat safe in London. Then Nazi Germany got it."
+  },
+  {
+   "type": "story",
+   "setting": "vault",
+   "wall": false,
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "left",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "prop": {
+    "type": "czvault",
+    "pos": "right",
+    "size": 400,
+    "top": 880,
+    "left": 640,
+    "flipped": true,
+    "q_cue": "how"
+   },
+   "sfx": [
+    {
+     "at": "how",
+     "s": "pop"
+    },
+    {
+     "at": "Germany?",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "So how does gold in London end up with Germany?"
+  },
+  {
+   "type": "czgold",
+   "mode": "prague",
+   "title": "March 1939",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "explain"
+   },
+   "date_cue": "March",
+   "troops_cue": "troops",
+   "city_cue": "Prague.",
+   "order_cue": "order.",
+   "sfx": [
+    {
+     "at": "March",
+     "s": "whoosh"
+    },
+    {
+     "at": "troops",
+     "s": "riser"
+    },
+    {
+     "at": "Prague.",
+     "s": "impact"
+    },
+    {
+     "at": "order.",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "March 1939. German troops roll into Prague. Days later comes an order."
+  },
+  {
+   "type": "czgold",
+   "mode": "order",
+   "title": "The order",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "point"
+   },
+   "bank_cue": "central",
+   "gold_cue": "gold",
+   "reich_cue": "Reichsbank.",
+   "duress_cue": "pressure.",
+   "sfx": [
+    {
+     "at": "central",
+     "s": "pop"
+    },
+    {
+     "at": "gold",
+     "s": "whoosh"
+    },
+    {
+     "at": "Reichsbank.",
+     "s": "ding"
+    },
+    {
+     "at": "pressure.",
+     "s": "impact"
+    }
+   ],
+   "say": "Czechoslovakia's own central bank orders part of its gold moved to Germany's central bank, the Reichsbank. Later it came out: under pressure.",
+   "hold": 0.3
+  },
+  {
+   "type": "czgold",
+   "mode": "bis",
+   "title": "Whose name was on it?",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "boe_cue": "England,",
+   "bis_cue": "International",
+   "through_cue": "through.",
+   "sfx": [
+    {
+     "at": "England,",
+     "s": "pop"
+    },
+    {
+     "at": "International",
+     "s": "whoosh"
+    },
+    {
+     "at": "through.",
+     "s": "ding"
+    }
+   ],
+   "say": "The gold sat at the Bank of England, in the name of the Bank for International Settlements. So the transfer went through."
+  },
+  {
+   "type": "czgold",
+   "mode": "ledger",
+   "title": "Here's the twist",
+   "riser": true,
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "ship_cue": "ship,",
+   "truck_cue": "truck.",
+   "move_cue": "moved",
+   "two_cue": "2",
+   "seventeen_cue": "17.",
+   "same_cue": "Same",
+   "sfx": [
+    {
+     "at": "ship,",
+     "s": "pop"
+    },
+    {
+     "at": "truck.",
+     "s": "pop"
+    },
+    {
+     "at": "2",
+     "s": "whoosh"
+    },
+    {
+     "at": "17.",
+     "s": "coin"
+    },
+    {
+     "at": "Same",
+     "s": "impact"
+    }
+   ],
+   "say": "Here's the twist: no ship, no truck. The gold just moved from account number 2 to account number 17. Same day.",
+   "hold": 0.3
+  },
+  {
+   "type": "czgold",
+   "mode": "split",
+   "title": "Where it went",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "shrug"
+   },
+   "amt_cue": "5.6",
+   "most_cue": "Most",
+   "bel_cue": "Belgium",
+   "neth_cue": "Netherlands.",
+   "sold_cue": "sold",
+   "sfx": [
+    {
+     "at": "5.6",
+     "s": "impact"
+    },
+    {
+     "at": "Most",
+     "s": "whoosh"
+    },
+    {
+     "at": "Belgium",
+     "s": "coin"
+    },
+    {
+     "at": "Netherlands.",
+     "s": "coin"
+    },
+    {
+     "at": "sold",
+     "s": "ding"
+    }
+   ],
+   "say": "About 5.6 million pounds of gold, in 1939 money. Most went on to banks in Belgium and the Netherlands. The rest was sold in London."
+  },
+  {
+   "type": "story",
+   "setting": "vault",
+   "wall": false,
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "left",
+     "expr": "happy",
+     "pose": "explain",
+     "emote": "idea"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "prop": {
+    "type": "czvault",
+    "pos": "right",
+    "size": 400,
+    "top": 880,
+    "left": 640,
+    "book": true,
+    "pub_cue": "2013."
+   },
+   "sfx": [
+    {
+     "at": "2013.",
+     "s": "ding"
+    },
+    {
+     "at": "ledger.",
+     "s": "coin"
+    }
+   ],
+   "say": "The Bank's own record of it stayed unpublished until 2013. Gold can change hands with just a line in a ledger.",
+   "hold": 0.4
+  },
+  {
+   "type": "end",
+   "line": "Gold can move with one line in a ledger",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "In March 1939, days after German troops occupied Prague, Czechoslovakia's central bank sent an order, later found to be made under duress, to move part of its gold held at the Bank of England in London to Germany's Reichsbank. The gold was held in the name of the Bank for International Settlements, and the transfer, about £5.6 million in 1939 money, went from account No. 2 to account No. 17 on the same day. Most of it then went to banks in Belgium and the Netherlands, and the rest was sold in London. The Bank of England's own record of it was only published in 2013. Follow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#history",
+  "#ww2",
+  "#didyouknow",
+  "#goldfacts",
+  "#bankofengland"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-store-gold-safely/?utm_source=instagram&utm_medium=social&utm_campaign=tally-czech-gold-london",
+ "sources": [
+  "BIS, History: the BIS during the Second World War (bis.org/about/history_2ww2.htm): in March 1939 the BIS honoured an order from the Czechoslovak National Bank to transfer part of its gold held in a BIS account at the Bank of England to a German Reichsbank account; issued days after German troops occupied Prague, 'as it later transpired, under duress'",
+  "Bank of England, 1939-1945 history, Part III, Chapter IX (archive M5/537): 21 March 1939 request to transfer about £5.6 million gold from the B.I.S. No.2 Account to their No.17 Account; 'transferred on the same day'; about £4 million to the National Bank of Belgium and the Nederlandsche Bank, the rest sold in London",
+  "Hansard, House of Commons, 5 June 1939, Czecho-Slovakia (Assets): the Bank of England holds gold 'to the order of the Bank for International Settlements'; government 'precluded by the terms of the Protocols of 1930 and 1936'",
+  "RTE News, 31 July 2013: gold then worth £5.6m moved from a Czech National Bank account at the BIS to a Reichsbank account; documents 'never published before yesterday'; £4m to banks in Belgium and Holland, the rest sold in London"
+ ]
+}
