@@ -565,7 +565,7 @@ Owner's rule: "Gold" stays in English on our pages in every language, so our pag
 |---|---|---|---|---|---|---|
 | আজকের সোনার দাম, আজকের Gold এর দাম, সোনার দাম কত আজকে, বাজুস সোনার দাম | rate | BD | bn | /bn/gold-price/bdt/ | live | P1 |
 | ২২ ক্যারেট সোনার দাম, ভরি সোনার দাম, ১ ভরি সোনার দাম কত, ২১ ক্যারেট সোনার দাম | rate | BD | bn | /bn/gold-price/bdt/ | live | P1 |
-| এক ভরি কত গ্রাম, আনা রতি হিসাব | units | BD | bn | /bn/gold-price/bdt/ (unit table) | live | P2 |
+| এক ভরি কত গ্রাম, ১ ভরি সোনা কত গ্রাম, ১ আনা সোনা কত গ্রাম, ১ রতি কত গ্রাম, ১ গ্রাম সোনা কত আনা, আনা রতি হিসাব, ভরি থেকে গ্রাম | units | BD | bn | /bn/guides/vori-to-gram/ (A12 25 Dec, hreflang with /guides/vori-to-gram/); price forms ("১ ভরি সোনার দাম") stay on /bn/gold-price/bdt/, whose unit table now links the guide | live 26 Dec | P2 |
 | ১ আনা সোনার দাম, ৪ আনা সোনার দাম, আধা ভরি সোনার দাম, ১০ ভরি সোনার দাম, 1 vori gold price | rate | BD | bn | /bn/gold-price/bdt/#weights (weight table, A12 16 Dec) | live 17 Dec | P2 |
 | সোনার দাম বাংলায়, Gold Tally বাংলা | nav | BD | bn | /bn/ | live | P3 |
 | विदेश से कितना सोना ला सकते हैं, दुबई से कितना सोना ला सकते हैं, सोना लाने का नियम, गोल्ड पर कस्टम ड्यूटी | rules | IN, Gulf | hi | /hi/guides/bringing-gold-to-india-from-abroad/ (A12 23 Dec) | live 24 Dec | P1 |

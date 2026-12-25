@@ -201,7 +201,7 @@ def bdt_page():
 <tr><th scope="row">১ রতি</th><td>০.১২১৫ গ্রাম</td><td>ভরির ৯৬ ভাগের ১ ভাগ</td></tr>
 <tr><th scope="row">১ তোলা</th><td>১১.৬৬৩৮ গ্রাম</td><td>ভরির প্রায় সমান</td></tr>
 </tbody></table></div>
-<p>প্রতি ভরির দাম থেকে প্রতি গ্রামের দাম পেতে ১১.৬৬৪ দিয়ে ভাগ করুন। প্রতি গ্রাম থেকে প্রতি ভরি পেতে ১১.৬৬৪ দিয়ে গুণ করুন।</p>
+<p>প্রতি ভরির দাম থেকে প্রতি গ্রামের দাম পেতে ১১.৬৬৪ দিয়ে ভাগ করুন। প্রতি গ্রাম থেকে প্রতি ভরি পেতে ১১.৬৬৪ দিয়ে গুণ করুন। গ্রাম থেকে ভরি, আনা, রতির পুরো টেবিল আর উদাহরণ পাবেন <a href="/bn/guides/vori-to-gram/">১ ভরি Gold কত গ্রাম</a> পাতায়।</p>
 </div></div></section>
 <section class="band"><div class="wrap prose">
 <h2 id="weights">১ আনা, আধা ভরি, ১ ভরি: ওজন অনুযায়ী Gold এর দাম</h2>
@@ -268,6 +268,7 @@ def home_page():
         ("/bn/guides/bringing-gold-to-bangladesh/", "বিদেশ থেকে Gold আনা", "বছরে একবার ১০০ গ্রাম গহনা শুল্কমুক্ত আর ১১৭ গ্রামের বার, শুল্ক ও ঘোষণার নিয়ম। বাংলায়।"),
         ("/bn/guides/how-to-buy-gold-in-bangladesh/", "Gold কেনার নিয়ম", "BAJUS রেট, দামের ভেতরে ভ্যাট, মজুরি, রসিদ আর বিক্রিতে কত কাটে। বাংলায়।"),
         ("/bn/guides/bajus-gold-price-history/", "BAJUS দামের ইতিহাস", "জুন ২০২৬ থেকে BAJUS এর প্রতিটি দাম পরিবর্তন, তারিখ ও খবরের উৎসসহ। বাংলায়।"),
+        ("/bn/guides/vori-to-gram/", "ভরি থেকে গ্রাম", "১ ভরি = ১১.৬৬৪ গ্রাম = ১৬ আনা। গ্রাম থেকে ভরি, আনা, রতির টেবিল আর খাঁটি Gold এর হিসাব। বাংলায়।"),
         ("/tools/gold-unit-converter/", "একক রূপান্তর", "গ্রাম, তোলা, ট্রয় আউন্স ও আরও একক। ইংরেজিতে।"),
     ]
     cards = "".join(f'<a class="tcard" href="{h}"><h3>{n}</h3><p>{d}</p><span class="go arrow">খুলুন </span></a>' for h, n, d in tools)
@@ -344,7 +345,7 @@ def vault_page():
 <tr><th scope="row">১ রতি</th><td>০.১২১৫ গ্রাম</td><td>১০ পয়েন্ট</td></tr>
 <tr><th scope="row">১ পয়েন্ট</th><td>০.০১২১৫ গ্রাম</td><td>রতির ১০ ভাগের ১ ভাগ</td></tr>
 </tbody></table></div>
-<p>যেমন, ১ ভরি ৪ আনা ওজনের চুড়ি মানে ১১.৬৬৪ + (৪ × ০.৭২৯) = ১৪.৫৮ গ্রাম। একক নিয়ে আরও পাবেন <a href="/bn/gold-price/bdt/">আজকের Gold এর দাম</a> পাতায়।</p>
+<p>যেমন, ১ ভরি ৪ আনা ওজনের চুড়ি মানে ১১.৬৬৪ + (৪ × ০.৭২৯) = ১৪.৫৮ গ্রাম। গ্রাম থেকে ভরি, আনা, রতির পুরো টেবিল পাবেন <a href="/bn/guides/vori-to-gram/">১ ভরি Gold কত গ্রাম</a> পাতায়।</p>
 <h2>চারটি মূল্য কেন দেখানো হয়</h2>
 <ul>
 <li><b>আজকের দোকানের দাম:</b> BAJUS এর সর্বশেষ রেটে, প্রতি গ্রাম হিসাবে, মজুরি ছাড়া।</li>
@@ -705,3 +706,4 @@ import content_local_ar  # noqa: E402,F401  Arabic pages (A12)
 import content_local_ur  # noqa: E402,F401  Urdu pages (A12)
 import content_local_hi  # noqa: E402,F401  Hindi pages (A12)
 import content_local_bn_history  # noqa: E402,F401  Bangla BAJUS history (A12, 24 Dec)
+import content_local_bn_units  # noqa: E402,F401  Bangla vori to gram (A12, 25 Dec)
