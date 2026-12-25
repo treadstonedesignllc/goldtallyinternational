@@ -241,7 +241,8 @@
     "who": "tally",
     "expr": "worried",
     "pose": "think"
-   }
+   },
+   "first_cue": "else"
   },
   {
    "type": "fishbill",
@@ -293,7 +294,8 @@
     "who": "tally",
     "expr": "thinking",
     "pose": "explain"
-   }
+   },
+   "before_cue": "picked"
   },
   {
    "type": "fishbill",
@@ -347,7 +349,8 @@
     "who": "tally",
     "expr": "worried",
     "pose": "think"
-   }
+   },
+   "away_cue": "drives"
   },
   {
    "type": "fishbill",
@@ -373,7 +376,8 @@
     "who": "tally",
     "expr": "sad",
     "pose": "think"
-   }
+   },
+   "gone_cue": "already"
   },
   {
    "type": "fishbill",
@@ -403,7 +407,8 @@
     "who": "tally",
     "expr": "worried",
     "pose": "think"
-   }
+   },
+   "ring_cue": "crude"
   },
   {
    "type": "fishbill",
@@ -523,7 +528,8 @@
     "who": "tally",
     "expr": "sad",
     "pose": "think"
-   }
+   },
+   "of_cue": "dollars,"
   },
   {
    "type": "fishbill",
