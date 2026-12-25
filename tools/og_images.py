@@ -9,6 +9,7 @@ and falls back to /assets/img/og-default.png when it does not.
     python3 tools/og_images.py --limit 20   # at most 20 renders, most important and newest first
     python3 tools/og_images.py --force      # re-render everything
     python3 tools/og_images.py --only /guides/gold-karats-explained/
+    python3 tools/og_images.py --skip /gold-price/brl/,/gold-price/php/   # leave frozen pages' images as they are
 
 Only our own brand assets and art are drawn. Never other brands' logos, characters or designs.
 """
@@ -160,6 +161,8 @@ def describe(p, guides):
             return "Guide · Hallmarks and stamps", f'{g["minutes"]} min read · {human(g["date"])}', mark_art("14K", "585 · 58.5% gold"), "ink big"
         if g and parts[1] == "sovereign-gold-weight":  # coin weight and pure gold content as the guide states them (A14, 23 Dec)
             return "Guide · Coins and weights", f'{g["minutes"]} min read · {human(g["date"])}', coin_weight_art("7.98 g", "22K · 7.322 g pure gold"), "ink big"
+        if g and parts[1] == "how-to-buy-gold-sovereigns":  # a coin guide, not the 22K and 24K bars of the karat emblem (A14, 25 Dec)
+            return "How-to guide · Buying coins", f'{g["minutes"]} min read · {human(g["date"])}', coin_weight_art("7.98 g", "Full sovereign · 22K"), "ink big"
         if g and parts[1].startswith("how-to-buy-gold-in-") and g["kind"] != "dubai" and parts[1] != "how-to-buy-gold-in-instalments":
             # country buying guides read "Buying gold", not the art kind's label such as "Hallmarks and testing" (A14, 22 Dec)
             kick = ("How-to guide" if g["cat"] == "howto" else "Guide") + " · Buying gold"
@@ -265,6 +268,7 @@ def main():
     force = "--force" in ARGS
     limit = int(ARGS[ARGS.index("--limit") + 1]) if "--limit" in ARGS else None
     only = ARGS[ARGS.index("--only") + 1] if "--only" in ARGS else None
+    skip = set(ARGS[ARGS.index("--skip") + 1].split(",")) if "--skip" in ARGS else set()  # frozen pages, comma separated paths
     man = json.load(open(MANIFEST)) if os.path.exists(MANIFEST) else {}
     os.makedirs(OG_DIR, exist_ok=True)
 
@@ -275,7 +279,7 @@ def main():
 
     todo = []
     for p in sorted(PAGES, key=rank):
-        if p["noindex"] or p["path"] == "/404.html" or (only and p["path"] != only):
+        if p["noindex"] or p["path"] == "/404.html" or (only and p["path"] != only) or p["path"] in skip:
             continue
         kicker, note, a, ground = describe(p, guides)
         sig = hashlib.sha1("|".join([TEMPLATE_VERSION, p["title"], p["desc"], kicker, note]).encode()).hexdigest()[:12]
