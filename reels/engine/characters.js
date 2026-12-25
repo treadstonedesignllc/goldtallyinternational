@@ -1786,6 +1786,17 @@ function prop(type, label) {
         `<g class="czvq" opacity="0"><text x="70" y="310" text-anchor="middle" font-family="Inter" font-weight="900" font-size="150" fill="#E5534B" stroke="#FFFFFF" stroke-width="7" paint-order="stroke">?</text></g>` +
         `<g class="czvlon" opacity="0"><rect x="10" y="4" width="190" height="64" rx="32" fill="#1F3A68" stroke="#F0C75A" stroke-width="4"/><text x="105" y="48" text-anchor="middle" font-family="Inter" font-weight="900" font-size="32" fill="#FFFFFF">LONDON</text></g>`;
     })(),
+    goldcup: (() => { // hook prop (131.json): see the rillaton block in template.html. The Rillaton gold cup (ridged, ribbon handle) glows on dark wood; three collar studs drop into its mouth on studs_cue; BRONZE AGE tag on age_cue; case: true puts it on a plinth in a glass case with a RILLATON CUP plaque and a tick on case_cue
+      const n = "pgc";
+      return `${rlDefs(n).replace(/__N__/g, n).replace(/<clipPath id="rlbox[\s\S]*?<\/clipPath>/, "")}` +
+        `<ellipse class="gcglow" cx="200" cy="220" rx="185" ry="160" fill="url(#rlglow${n})" opacity=".6"/>` +
+        `<g class="gccase" style="display:none"><rect x="70" y="330" width="260" height="56" rx="8" fill="#3A3448" stroke="#1A1424" stroke-width="5"/><rect x="50" y="322" width="300" height="16" rx="6" fill="#5A5468" stroke="#1A1424" stroke-width="5"/><rect x="96" y="344" width="208" height="34" rx="8" fill="#F0C75A" stroke="#7A5210" stroke-width="4"/><text x="200" y="369" text-anchor="middle" font-family="Inter" font-weight="900" font-size="22" fill="#1B120C">RILLATON CUP</text></g>` +
+        `<g class="gccup"><g transform="translate(200 320)">${rlCup(n, 1.18)}</g></g>` +
+        [0, 1, 2].map(k => `<g class="gcs${k}" opacity="0">${rlStud(14)}</g>`).join("") +
+        `<g class="gccase" style="display:none"><rect x="50" y="60" width="300" height="264" rx="10" fill="#DDEBF2" fill-opacity=".12" stroke="#DDEBF2" stroke-width="5" stroke-opacity=".85"/><path d="M76 86 L124 86 M76 102 L100 102" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity=".7"/></g>` +
+        `<g class="gctag" opacity="0"><rect x="160" y="6" width="220" height="60" rx="30" fill="#F0C75A" stroke="#7A5210" stroke-width="5"/><text x="270" y="47" text-anchor="middle" font-family="Inter" font-weight="900" font-size="30" fill="#1B120C">BRONZE AGE</text></g>` +
+        `<g class="gctick" opacity="0"><circle cx="340" cy="70" r="40" fill="#2FA36B" stroke="#FFFFFF" stroke-width="6"/><path d="M322 70 L336 86 L360 56" stroke="#FFFFFF" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>`;
+    })(),
     goldboat: (() => { // hook prop (128.json): see the broighter block in template.html. The Broighter gold boat glows on a plinth in a glass museum case; on paid_cue a BOUGHT, LONDON tag swings in; on court_cue a gavel slams and a red TAKEN stamp lands; red ? on q_cue; dublin: true shows a DUBLIN plaque that pops with a tick on dublin_cue
       const n = "pgb";
       return `${brDefs(n).replace(/<clipPath[\s\S]*?<\/clipPath>/, "")}` +
