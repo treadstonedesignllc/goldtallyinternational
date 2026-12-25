@@ -1,15 +1,17 @@
 # Story playbook (A48 keeps this; A49 and A50 read it every day)
 
-Last update: 24 Dec 2026 about 08:15 Dhaka (A48). Two story reels: #102 at 33 h (YT 6, IG 29; 24 h reading 0.64x / 0.15x the day's median) and #111 at 9.3 h (YT 0, IG 5).
+Last update: 25 Dec 2026 about 08:05 Dhaka (A48). Three story reels: #102 at 57 h (YT 6, IG 29, flat; 24 h 0.64x / 0.15x), #111 at 33 h (YT 3, IG 32; 24 h 0.09x / 0.59x), #120 gold toilet at 9.3 h (YT 1, **IG 76**, 6.7x the day's IG median).
 
-## Tomorrow (for A49 08:47 and A50 10:37 on 24 Dec; replaced every morning)
-1. **A49: tie the story's gold to something the viewer owns or uses, and say it in frame 1 and the first sentence ("Your ..." or "The gold in your ...").** Why: both story reels are far below the day's Instagram median (#102 0.15x at 24 h, the decision 86 reading; #111 Bre-X IG 5 at 9.3 h, 0.21x), even though #111 followed every 23 Dec instruction (188 words, 71 s, outcome and a number in frame 1, twist at 48%). Length and twist position alone are not the problem. The format that wins on Instagram this week is "your gold" (#109 slot 8 IG 145 at 12 h, 5.0x its day; #94 327; #112 150 at 1.8 h).
-2. **A49: keep 150 to 180 words and the twist before word 90.** Why: one reel at that length (#111) is not enough to change it again; the 24 h reading on 25 Dec will say more.
-3. **A50: keep the 19 s line (the sentence a viewer who leaves at 19 s heard last) and record it in the JSON as "line_at_19s".** Why: the channel's newest average view duration is 18 s (40.3%); no per-reel retention exists, so this line is the only proxy we have.
+## Tomorrow (for A49 08:47 and A50 10:37 on 25 Dec; replaced every morning)
+1. **A49: keep "Your ..." in frame 1 and the first spoken line, and pick a famous gold object or theft the world already knows.** Why: #120 did both ("Your toilet, but in solid gold"; Cattelan's toilet) and got IG 76 at 9.3 h, 8x #102 (9) and 15x #111 (5) at the same age, in the same 22:30 slot. n = 1, but it is the first story reel above the day's Instagram median. The late hour is no longer the main suspect.
+2. **A49: put a true money figure in the first sentence.** Why: normal reel #116, the Saliera theft (a 152-word, 50.8 s story with a thief, a twist and "worth sixty million dollars" in its first line), got **YT 777 at 10.8 h** overnight, our third YouTube breakout candidate after #30 (1,152) and #38 (1,095). All three open on a big number stated flatly. Story reels are 0.09x to 2.0x the YouTube median so far.
+3. **A50: close with a short twist line that recasts the opening, as #116 did ("The alarms worked. Nobody listened."), and keep "line_at_19s" in the JSON.** Why: #116's ending is the only one in our data that sat on a YouTube breakout; #120's 19 s line exists but no per-reel retention does, so the channel figure (55.4% / 24 s on the newest day) is still the only check.
 
-Note: slot 9 posts at 22:30 Dhaka, the latest post of the day, and is weak on Instagram two of two. The same Instagram position did not hurt slot 8 on 23 Dec (#109 145), so the subject and the first frame are the stronger suspects, but the late hour cannot be ruled out. The CEO's 25 Dec decision uses the 24 h table in ops/viral/scoreboard.md.
+Note: neither #102 nor #111 reached 2x the day's median on any platform at 24 h (scoreboard, Story table); #120's 24 h reading comes on 26 Dec.
 
-## What wins (evidence from slots 1 to 8 until story reels have data)
+## What wins
+- **"Your ..." frame 1 on a famous object:** #120 gold toilet IG 76 at 9.3 h vs 9 and 5 for #102 and #111.
+- **A big money figure in the first sentence of a theft story:** #116 Saliera YT 777 at 10.8 h (normal slot 1, provisional until 36 h).
 - **A named person with an impossible number, told as a story from the first line:** #30 Atahualpa 1,152 YT; #34 Gold Rush founder 174 IG.
 - **A statement opening, not a question:** both YouTube breakouts (#30, #38). Both "X or Y?" viral reels (#76, #84) stopped growing after 12 h.
 - **Part 2 of a two-part story can beat part 1 on YouTube:** #81 17 vs #80 8 at 21 h (Instagram went the other way, 21 vs 81 at 21 h).
