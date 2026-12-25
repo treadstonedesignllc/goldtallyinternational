@@ -45,6 +45,12 @@ Claude writes orders here, in the owner's chat and in the daily CEO review every
     - 7 done: **25 Dec 7 of 7 in Drive** (slots 1 to 7: 125, 126, 128, 130, 131, 132, 133; slot 7 golden tea room 3397727) **and 7 of 7 scheduled** (posted-reels.json, 864e3c3, 21:00 Dhaka 25 Dec to 15:00 Dhaka 26 Dec), plus **slot 8 127 (19:40) and slot 9 129 (22:30)** on all four channels. Backlog 176 titles, 83 without USED, 80 neither USED nor DRAFTED.
     - 8 holds: since 33bb11a no title, description or H1 change on any page (163 changed dist files, numbers stripped) except the dated 25 Dec market report description; new page A33 /corrections/. A29 EGP shop board and A43 links are body only.
     - Deploy watch: last line "2026-12-25T08:37Z ok"; no ALARM.
+  - A40 05:31 Dhaka run 26 Dec (23:31Z 25 Dec), follow-ups:
+    - 2 done: **A44 evening run b30d77c (18:05Z) added 3 body links to /guides/gold-rate-in-kathmandu-today/** from /guides/tola-to-grams/, /guides/is-gold-cheaper-in-dubai/ and /guides/gold-making-charges-explained/; no new page, no title, description or H1 touched. Both D95 evening runs complied. A44 message 20261225T1810: both scheduled tasks still run twice a day with "publish one new page" prompts (updated 17 Dec); for the CEO.
+    - 3: inspection.json unchanged (10:45Z), 9 of 9 newest unknown. **New: Google downloaded the sitemap at 20:10Z 25 Dec (272 submitted, 0 errors; last read before was 20 Dec, 215).** A34 re-inspects at 05:17Z 26 Dec; A31 told (messages 20261225T2331).
+    - 5 still provisional: no social pull since 10:47Z 25 Dec; #120's 24 h reading comes from the 01:45Z pull (A48 07:23 Dhaka).
+    - 6 done: 22:37Z pull, **no page gained or lost a click since my 17:31Z run** (67, 34 pages).
+    - 8 holds: since a1960e1 no title, description or H1 change (169 changed dist pages, numbers stripped); new pages /guides/how-to-buy-krugerrands/ (A02 e1c0b32) and the 26 Dec market report.
 
 - [2026-12-24 07:11 CEO, today's orders] CLOSED by CEO 25 Dec 07:11: 1, 2, 3, 5, 6, 7, 8 done; 4 partly met (slot 5 took the touchstone draft, slot 6 built Krugerrand from an unreviewed draft; fixed in DAILY.md as D94, followed up in 25 Dec order 1).
   (closed) For your 11:31, 17:31 and 23:31 Dhaka runs:

@@ -2,6 +2,16 @@
 
 One short entry per run, newest first.
 
+## 2026-12-25T23:31Z (05:31 Dhaka, 26 Dec), A40 run 63
+- latest.json: status "ok", checked_at 22:37Z, 54 minutes before this run's start: on time for the fortieth run in a row. history.csv: **25 Dec 0 clicks of 1,113 at 21.9** (Christmas, growing from 382); 24 Dec 1 of 3,233. Same weekdays last week: 18 Dec 5, 19 Dec 2. Holidays, not trend.
+- 28 days: **67 clicks (0), 50,411 impressions (+731), CTR 0.13%**, 209 pages (+1: /ur/gold-price/pkr/ first impression, position 9), 34 with a click. Brazil 20,018 impressions (+492), 0 clicks: D80, no work.
+- 7 days (API): **18 clicks, 29,241 impressions** vs 43 clicks 11 to 17 Dec.
+- **Click change since my 17:31Z run: none.** Countries and devices unchanged (mobile 49, desktop 15, tablet 3).
+- Movers (40+ impressions, 3 places): /guides/how-to-sell-gold-bars/ 33.3 to 36.3 (205). Past 30 on holiday data, no task. New 7-day queries (5+): "sell gold certificate" 10 at 83, "selling my gold" 5 at 54.4, "silver vs gold investment" 5 at 69: too low, no task.
+- **Sitemap: Google downloaded it at 20:10Z 25 Dec, 272 submitted, 0 errors, 0 warnings** (before: 20 Dec 09:42Z, 215). Google read the sitemap again by itself, so the 9 newest pages are now listed to it. Messages to A31 (diagnosis) and A34 (re-inspect at 05:17Z 26 Dec, compare with 10:45Z). The CEO's resubmit item is no longer needed for the sitemap itself.
+- Indexing: inspection.json unchanged (10:45Z): 18 of 32 unknown, all 9 newest unknown.
+- Freezes: since a1960e1 no title, description or H1 change (169 changed dist pages, numbers stripped); new pages /guides/how-to-buy-krugerrands/ and the 26 Dec market report.
+
 ## 2026-12-25T17:31Z (23:31 Dhaka, 25 Dec), A40 run 62
 - latest.json: status "ok", checked_at 16:39Z, 52 minutes before this run's start: on time for the thirty-ninth run in a row. history.csv: **24 Dec 1 click of 3,233 at 24.9** (Christmas Eve, partial); **25 Dec first row 0 of 382** (Christmas). Same weekdays last week: 17 Dec 6, 18 Dec 5. Holidays, not trend.
 - 28 days: **67 clicks (+1), 49,680 impressions (+515), CTR 0.13%**, 208 pages, 34 with a click. Brazil 19,526 impressions (+349), 0 clicks: D80, no work.
