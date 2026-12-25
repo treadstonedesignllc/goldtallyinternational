@@ -1122,7 +1122,7 @@ Added 2026-12-25 by A13: pitches 165 to 176, every source opened today (web fetc
 - Hashtags idea: #goldring #jewelrytips #greenfinger #jewelry #gold
 - Note: Mental Floss says even gold items can change colour because they are rarely pure; do not say every 14K ring turns skin green. Keep apart from 35.json (white gold) and 11.json (why gold never rusts).
 
-### 70. [practical] A magnet can't prove your gold is real (added 2026-12-16) pattern: practical
+### 70. [practical] A magnet can't prove your gold is real (added 2026-12-16) pattern: practical USED 2026-12-25 slot 8 (viral, reels/viral/2026-12-25.json)
 - Format: practical (testing gold at home), channel IG.
 - Hook: Your gold passed the magnet test? That proves almost nothing.
 - Learns: Pure gold is weakly diamagnetic: a magnet very slightly pushes it away, so weakly it may only show in a laboratory. If a magnet grabs a "gold" piece, it is not pure gold. But silver and copper are not attracted either.
