@@ -124,3 +124,4 @@
 - Your gold passed the magnet test? So did tungsten (127.json, delivered 2026-12-25 slot 8)
 - A museum paid for this gold boat. Then a court took it (128.json, delivered 2026-12-25 slot 3)
 - IN PROGRESS 2026-12-25 slot 9: A fish receipt stole 400 kilos of gold
+- IN PROGRESS 2026-12-25 slot 4: A gold tooth can hold less gold than a 10K ring
