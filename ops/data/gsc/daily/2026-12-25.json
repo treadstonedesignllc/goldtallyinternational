@@ -1,16 +1,16 @@
 {
  "status": "ok",
  "site": "https://www.goldtallyinternational.com/",
- "checked_at": "2026-12-25T16:39Z",
+ "checked_at": "2026-12-25T22:37Z",
  "note": "Search Console data lags 1 to 3 days; the newest days are partial (dataState all).",
  "totals_last_28_days": {
   "clicks": 67,
-  "impressions": 49680,
+  "impressions": 50411,
   "ctr": 0.0013
  },
  "totals_last_7_days": {
   "clicks": 18,
-  "impressions": 28510,
+  "impressions": 29241,
   "ctr": 0.0006
  },
  "by_day": [
@@ -157,58 +157,58 @@
   {
    "date": "2026-12-25",
    "clicks": 0,
-   "impressions": 382,
+   "impressions": 1113,
    "ctr": 0,
-   "position": 21.4
+   "position": 21.9
   }
  ],
  "top_queries_28d": [
   {
    "query": "gold price for today",
    "clicks": 0,
-   "impressions": 8734,
+   "impressions": 8860,
    "ctr": 0,
    "position": 6.2
   },
   {
    "query": "gold rate today",
    "clicks": 0,
-   "impressions": 5099,
+   "impressions": 5185,
    "ctr": 0,
-   "position": 8.3
+   "position": 8.2
   },
   {
    "query": "today gold rate",
    "clicks": 0,
-   "impressions": 3898,
+   "impressions": 4104,
    "ctr": 0,
    "position": 8.6
   },
   {
    "query": "gold price today near tucson az",
    "clicks": 0,
-   "impressions": 1379,
+   "impressions": 1391,
    "ctr": 0,
    "position": 7.9
   },
   {
    "query": "gold price",
    "clicks": 7,
-   "impressions": 1087,
+   "impressions": 1089,
    "ctr": 0.0064,
-   "position": 14.7
+   "position": 14.8
   },
   {
    "query": "gold price today",
    "clicks": 0,
-   "impressions": 790,
+   "impressions": 796,
    "ctr": 0,
    "position": 13.3
   },
   {
    "query": "today gold rate 22 carat",
    "clicks": 0,
-   "impressions": 467,
+   "impressions": 480,
    "ctr": 0,
    "position": 6.3
   },
@@ -222,30 +222,37 @@
   {
    "query": "gold price for today 24 carat",
    "clicks": 0,
-   "impressions": 256,
+   "impressions": 258,
    "ctr": 0,
    "position": 6.6
   },
   {
    "query": "gold price for today per gram",
    "clicks": 0,
-   "impressions": 226,
+   "impressions": 243,
    "ctr": 0,
    "position": 7.9
   },
   {
    "query": "gold price today gram",
    "clicks": 0,
-   "impressions": 198,
+   "impressions": 206,
    "ctr": 0,
    "position": 8.2
   },
   {
    "query": "gold price today per gram",
    "clicks": 0,
-   "impressions": 111,
+   "impressions": 136,
    "ctr": 0,
    "position": 7.4
+  },
+  {
+   "query": "gold price today per gram 14k",
+   "clicks": 0,
+   "impressions": 104,
+   "ctr": 0,
+   "position": 9.3
   },
   {
    "query": "916 gold",
@@ -262,13 +269,6 @@
    "position": 9.4
   },
   {
-   "query": "gold price today per gram 14k",
-   "clicks": 0,
-   "impressions": 90,
-   "ctr": 0,
-   "position": 9.5
-  },
-  {
    "query": "today gold rate in pakistan per tola",
    "clicks": 0,
    "impressions": 88,
@@ -278,16 +278,16 @@
   {
    "query": "how to tell if gold is real using a magnet",
    "clicks": 0,
-   "impressions": 72,
+   "impressions": 79,
    "ctr": 0,
-   "position": 82.1
+   "position": 82.3
   },
   {
    "query": "buy gold",
    "clicks": 0,
-   "impressions": 69,
+   "impressions": 70,
    "ctr": 0,
-   "position": 51.2
+   "position": 50.6
   },
   {
    "query": "916 gold meaning",
@@ -327,16 +327,23 @@
   {
    "query": "how to sell gold coins",
    "clicks": 0,
-   "impressions": 50,
+   "impressions": 51,
    "ctr": 0,
-   "position": 61.9
+   "position": 62.2
   },
   {
    "query": "selling gold",
    "clicks": 0,
-   "impressions": 49,
+   "impressions": 51,
    "ctr": 0,
-   "position": 61.2
+   "position": 62.4
+  },
+  {
+   "query": "gold prices",
+   "clicks": 1,
+   "impressions": 47,
+   "ctr": 0.0213,
+   "position": 21.5
   },
   {
    "query": "14k gold price singapore",
@@ -346,18 +353,11 @@
    "position": 46.6
   },
   {
-   "query": "gold prices",
-   "clicks": 1,
-   "impressions": 46,
-   "ctr": 0.0217,
-   "position": 20.4
-  },
-  {
    "query": "1 kilo gold bar",
    "clicks": 0,
-   "impressions": 45,
+   "impressions": 46,
    "ctr": 0,
-   "position": 73.6
+   "position": 74.1
   },
   {
    "query": "how to clean gold jewellery",
@@ -372,6 +372,13 @@
    "impressions": 45,
    "ctr": 0,
    "position": 36.6
+  },
+  {
+   "query": "916 gold carat",
+   "clicks": 0,
+   "impressions": 44,
+   "ctr": 0,
+   "position": 75.5
   },
   {
    "query": "do you pay tax on gold",
@@ -395,18 +402,18 @@
    "position": 10.3
   },
   {
-   "query": "916 gold carat",
-   "clicks": 0,
-   "impressions": 42,
-   "ctr": 0,
-   "position": 74
-  },
-  {
    "query": "gold price singapore",
    "clicks": 0,
    "impressions": 42,
    "ctr": 0,
    "position": 81.6
+  },
+  {
+   "query": "gold vs silver",
+   "clicks": 0,
+   "impressions": 41,
+   "ctr": 0,
+   "position": 56.2
   },
   {
    "query": "what is scrap gold",
@@ -416,18 +423,18 @@
    "position": 89.8
   },
   {
-   "query": "gold vs silver",
+   "query": "how to clean gold jewellery at home",
    "clicks": 0,
    "impressions": 39,
    "ctr": 0,
-   "position": 55.3
+   "position": 77
   },
   {
-   "query": "how to clean gold jewellery at home",
+   "query": "scrap gold",
    "clicks": 0,
    "impressions": 38,
    "ctr": 0,
-   "position": 77.3
+   "position": 76.2
   },
   {
    "query": "silver price in dubai",
@@ -437,25 +444,18 @@
    "position": 81.8
   },
   {
+   "query": "zakat calculator on gold",
+   "clicks": 0,
+   "impressions": 38,
+   "ctr": 0,
+   "position": 87.6
+  },
+  {
    "query": "2000g of 24k gold",
    "clicks": 0,
    "impressions": 37,
    "ctr": 0,
    "position": 9.1
-  },
-  {
-   "query": "scrap gold",
-   "clicks": 0,
-   "impressions": 37,
-   "ctr": 0,
-   "position": 75.7
-  },
-  {
-   "query": "zakat calculator on gold",
-   "clicks": 0,
-   "impressions": 37,
-   "ctr": 0,
-   "position": 87.8
   },
   {
    "query": "সোনার দাম আজ",
@@ -516,9 +516,30 @@
   {
    "query": "zlato euro",
    "clicks": 0,
+   "impressions": 33,
+   "ctr": 0,
+   "position": 65.6
+  },
+  {
+   "query": "current gold price",
+   "clicks": 0,
    "impressions": 32,
    "ctr": 0,
-   "position": 65.4
+   "position": 73.3
+  },
+  {
+   "query": "how to clean a gold bracelet",
+   "clicks": 0,
+   "impressions": 32,
+   "ctr": 0,
+   "position": 93.2
+  },
+  {
+   "query": "is gold taxable",
+   "clicks": 0,
+   "impressions": 32,
+   "ctr": 0,
+   "position": 81.3
   },
   {
    "query": "14k gold price",
@@ -535,18 +556,11 @@
    "position": 75.3
   },
   {
-   "query": "current gold price",
+   "query": "buying gold",
    "clicks": 0,
    "impressions": 31,
    "ctr": 0,
-   "position": 73.1
-  },
-  {
-   "query": "is gold taxable",
-   "clicks": 0,
-   "impressions": 31,
-   "ctr": 0,
-   "position": 80.7
+   "position": 41.3
   },
   {
    "query": "916 22k gold rate today",
@@ -584,13 +598,6 @@
    "position": 82.9
   },
   {
-   "query": "how to clean a gold bracelet",
-   "clicks": 0,
-   "impressions": 29,
-   "ctr": 0,
-   "position": 92.9
-  },
-  {
    "query": "سعر جرام الذهب عيار 21 سعر الذهب اليوم",
    "clicks": 0,
    "impressions": 29,
@@ -605,13 +612,6 @@
    "position": 53.8
   },
   {
-   "query": "buying gold",
-   "clicks": 0,
-   "impressions": 28,
-   "ctr": 0,
-   "position": 41.6
-  },
-  {
    "query": "can i sell my gold",
    "clicks": 0,
    "impressions": 28,
@@ -619,11 +619,25 @@
    "position": 33.9
   },
   {
+   "query": "how to buy gold",
+   "clicks": 0,
+   "impressions": 28,
+   "ctr": 0,
+   "position": 66.2
+  },
+  {
    "query": "how to value scrap gold",
    "clicks": 0,
    "impressions": 28,
    "ctr": 0,
    "position": 77.2
+  },
+  {
+   "query": "where to buy gold",
+   "clicks": 0,
+   "impressions": 28,
+   "ctr": 0,
+   "position": 62.9
   },
   {
    "query": "what is 916 gold",
@@ -645,20 +659,6 @@
    "impressions": 26,
    "ctr": 0,
    "position": 60
-  },
-  {
-   "query": "how to buy gold",
-   "clicks": 0,
-   "impressions": 26,
-   "ctr": 0,
-   "position": 65.7
-  },
-  {
-   "query": "where to buy gold",
-   "clicks": 0,
-   "impressions": 26,
-   "ctr": 0,
-   "position": 63.0
   },
   {
    "query": "gold cleaning",
@@ -703,6 +703,13 @@
    "position": 84.6
   },
   {
+   "query": "english gold",
+   "clicks": 0,
+   "impressions": 22,
+   "ctr": 0,
+   "position": 81.2
+  },
+  {
    "query": "gold carat",
    "clicks": 0,
    "impressions": 22,
@@ -731,18 +738,18 @@
    "position": 49.8
   },
   {
-   "query": "english gold",
-   "clicks": 0,
-   "impressions": 21,
-   "ctr": 0,
-   "position": 80.6
-  },
-  {
    "query": "gold price aud",
    "clicks": 0,
    "impressions": 21,
    "ctr": 0,
    "position": 72.9
+  },
+  {
+   "query": "sell gold bars",
+   "clicks": 0,
+   "impressions": 21,
+   "ctr": 0,
+   "position": 52.3
   },
   {
    "query": "what is gold etf",
@@ -801,13 +808,6 @@
    "position": 37
   },
   {
-   "query": "sell gold bars",
-   "clicks": 0,
-   "impressions": 20,
-   "ctr": 0,
-   "position": 50.0
-  },
-  {
    "query": "silver prices in dubai",
    "clicks": 0,
    "impressions": 20,
@@ -827,6 +827,13 @@
    "impressions": 19,
    "ctr": 0,
    "position": 48.5
+  },
+  {
+   "query": "buying gold in saudi arabia",
+   "clicks": 0,
+   "impressions": 19,
+   "ctr": 0,
+   "position": 39.7
   },
   {
    "query": "gold price 999",
@@ -850,11 +857,25 @@
    "position": 65.5
   },
   {
+   "query": "how to invest in gold",
+   "clicks": 0,
+   "impressions": 19,
+   "ctr": 0,
+   "position": 46
+  },
+  {
    "query": "is gold tax free in the uk",
    "clicks": 0,
    "impressions": 19,
    "ctr": 0,
    "position": 86.5
+  },
+  {
+   "query": "price of gold today",
+   "clicks": 0,
+   "impressions": 19,
+   "ctr": 0,
+   "position": 77.5
   },
   {
    "query": "secure gold storage",
@@ -864,11 +885,18 @@
    "position": 90.1
   },
   {
-   "query": "buying gold in saudi arabia",
+   "query": "storing gold",
+   "clicks": 0,
+   "impressions": 19,
+   "ctr": 0,
+   "position": 63.5
+  },
+  {
+   "query": "australian dollar gold price",
    "clicks": 0,
    "impressions": 18,
    "ctr": 0,
-   "position": 39.8
+   "position": 72.2
   },
   {
    "query": "gold and silver",
@@ -878,18 +906,11 @@
    "position": 55.7
   },
   {
-   "query": "how to invest in gold",
+   "query": "gst on gold",
    "clicks": 0,
    "impressions": 18,
    "ctr": 0,
-   "position": 48.3
-  },
-  {
-   "query": "price of gold today",
-   "clicks": 0,
-   "impressions": 18,
-   "ctr": 0,
-   "position": 77.1
+   "position": 66.7
   },
   {
    "query": "silver price today",
@@ -899,25 +920,11 @@
    "position": 93.2
   },
   {
-   "query": "storing gold",
-   "clicks": 0,
-   "impressions": 18,
-   "ctr": 0,
-   "position": 61.8
-  },
-  {
    "query": "1kg gold bar",
    "clicks": 0,
    "impressions": 17,
    "ctr": 0,
    "position": 26.8
-  },
-  {
-   "query": "australian dollar gold price",
-   "clicks": 0,
-   "impressions": 17,
-   "ctr": 0,
-   "position": 72.1
   },
   {
    "query": "cleaning gold",
@@ -939,13 +946,6 @@
    "impressions": 17,
    "ctr": 0,
    "position": 54.4
-  },
-  {
-   "query": "gst on gold",
-   "clicks": 0,
-   "impressions": 17,
-   "ctr": 0,
-   "position": 65.1
   },
   {
    "query": "safe deposit box for gold",
@@ -1032,6 +1032,13 @@
    "position": 51.3
   },
   {
+   "query": "do you pay tax on gold investments",
+   "clicks": 0,
+   "impressions": 15,
+   "ctr": 0,
+   "position": 86.1
+  },
+  {
    "query": "euro gold",
    "clicks": 0,
    "impressions": 15,
@@ -1116,13 +1123,6 @@
    "position": 83.1
   },
   {
-   "query": "do you pay tax on gold investments",
-   "clicks": 0,
-   "impressions": 14,
-   "ctr": 0,
-   "position": 86.5
-  },
-  {
    "query": "gold 916",
    "clicks": 0,
    "impressions": 14,
@@ -1179,6 +1179,13 @@
    "position": 72.1
   },
   {
+   "query": "gold investment",
+   "clicks": 0,
+   "impressions": 13,
+   "ctr": 0,
+   "position": 18.1
+  },
+  {
    "query": "gold price graph in sri lanka",
    "clicks": 0,
    "impressions": 13,
@@ -1226,6 +1233,13 @@
    "impressions": 13,
    "ctr": 0,
    "position": 9
+  },
+  {
+   "query": "investment precious metals (ipm)",
+   "clicks": 0,
+   "impressions": 13,
+   "ctr": 0,
+   "position": 79
   },
   {
    "query": "price of gold",
@@ -1291,6 +1305,13 @@
    "position": 68.9
   },
   {
+   "query": "best state to sell gold",
+   "clicks": 0,
+   "impressions": 12,
+   "ctr": 0,
+   "position": 38.1
+  },
+  {
    "query": "buy gold tax free",
    "clicks": 0,
    "impressions": 12,
@@ -1305,18 +1326,18 @@
    "position": 56.8
   },
   {
+   "query": "can we sell gold in usa",
+   "clicks": 0,
+   "impressions": 12,
+   "ctr": 0,
+   "position": 46.8
+  },
+  {
    "query": "gold in qatar",
    "clicks": 0,
    "impressions": 12,
    "ctr": 0,
    "position": 75.2
-  },
-  {
-   "query": "gold investment",
-   "clicks": 0,
-   "impressions": 12,
-   "ctr": 0,
-   "position": 19.2
   },
   {
    "query": "gold investment shariah compliant",
@@ -1354,13 +1375,6 @@
    "position": 78.5
   },
   {
-   "query": "investment precious metals (ipm)",
-   "clicks": 0,
-   "impressions": 12,
-   "ctr": 0,
-   "position": 78.2
-  },
-  {
    "query": "is gold subject to capital gains tax",
    "clicks": 0,
    "impressions": 12,
@@ -1380,6 +1394,13 @@
    "impressions": 12,
    "ctr": 0,
    "position": 69.8
+  },
+  {
+   "query": "trade in gold",
+   "clicks": 0,
+   "impressions": 12,
+   "ctr": 0,
+   "position": 77.8
   },
   {
    "query": "transport gold to a vault",
@@ -1417,25 +1438,11 @@
    "position": 7.2
   },
   {
-   "query": "best state to sell gold",
-   "clicks": 0,
-   "impressions": 11,
-   "ctr": 0,
-   "position": 34.5
-  },
-  {
    "query": "buy gold on installments",
    "clicks": 0,
    "impressions": 11,
    "ctr": 0,
    "position": 39.1
-  },
-  {
-   "query": "can we sell gold in usa",
-   "clicks": 0,
-   "impressions": 11,
-   "ctr": 0,
-   "position": 48.4
   },
   {
    "query": "gold capital gains tax uk",
@@ -1508,6 +1515,13 @@
    "position": 83.2
   },
   {
+   "query": "gold vs silver jewellery investment",
+   "clicks": 0,
+   "impressions": 11,
+   "ctr": 0,
+   "position": 74.1
+  },
+  {
    "query": "hong kong gold",
    "clicks": 0,
    "impressions": 11,
@@ -1569,13 +1583,6 @@
    "impressions": 11,
    "ctr": 0,
    "position": 38.8
-  },
-  {
-   "query": "trade in gold",
-   "clicks": 0,
-   "impressions": 11,
-   "ctr": 0,
-   "position": 75.6
   },
   {
    "query": "turkish gold prices",
@@ -1655,13 +1662,6 @@
    "position": 6.5
   },
   {
-   "query": "gold vs silver jewellery investment",
-   "clicks": 0,
-   "impressions": 10,
-   "ctr": 0,
-   "position": 72.6
-  },
-  {
    "query": "how to buy gold etf",
    "clicks": 0,
    "impressions": 10,
@@ -1697,11 +1697,25 @@
    "position": 77.8
   },
   {
+   "query": "sell gold certificate",
+   "clicks": 0,
+   "impressions": 10,
+   "ctr": 0,
+   "position": 83
+  },
+  {
    "query": "vat on gold in saudi arabia",
    "clicks": 0,
    "impressions": 10,
    "ctr": 0,
    "position": 9.1
+  },
+  {
+   "query": "what is spot price of gold",
+   "clicks": 0,
+   "impressions": 10,
+   "ctr": 0,
+   "position": 63.4
   },
   {
    "query": "what is the best way to invest in gold",
@@ -1898,55 +1912,41 @@
    "impressions": 9,
    "ctr": 0,
    "position": 58.9
-  },
-  {
-   "query": "gold price per gram",
-   "clicks": 0,
-   "impressions": 9,
-   "ctr": 0,
-   "position": 44.2
-  },
-  {
-   "query": "gold price per gram today brazil",
-   "clicks": 0,
-   "impressions": 9,
-   "ctr": 0,
-   "position": 10.6
   }
  ],
  "queries_7d": [
   {
    "query": "gold price for today",
    "clicks": 0,
-   "impressions": 8117,
+   "impressions": 8243,
    "ctr": 0,
    "position": 6.0
   },
   {
    "query": "gold rate today",
    "clicks": 0,
-   "impressions": 4168,
+   "impressions": 4254,
    "ctr": 0,
    "position": 8.1
   },
   {
    "query": "today gold rate",
    "clicks": 0,
-   "impressions": 3713,
+   "impressions": 3919,
    "ctr": 0,
    "position": 8.5
   },
   {
    "query": "gold price",
    "clicks": 2,
-   "impressions": 519,
-   "ctr": 0.0039,
-   "position": 12.9
+   "impressions": 521,
+   "ctr": 0.0038,
+   "position": 13.2
   },
   {
    "query": "today gold rate 22 carat",
    "clicks": 0,
-   "impressions": 454,
+   "impressions": 467,
    "ctr": 0,
    "position": 6.3
   },
@@ -1960,44 +1960,51 @@
   {
    "query": "gold price today",
    "clicks": 0,
-   "impressions": 282,
+   "impressions": 288,
    "ctr": 0,
-   "position": 11.4
+   "position": 11.3
   },
   {
    "query": "gold price for today 24 carat",
    "clicks": 0,
-   "impressions": 244,
+   "impressions": 246,
    "ctr": 0,
    "position": 6.5
   },
   {
    "query": "gold price today gram",
    "clicks": 0,
-   "impressions": 170,
+   "impressions": 178,
    "ctr": 0,
-   "position": 8.6
+   "position": 8.7
   },
   {
    "query": "gold price for today per gram",
    "clicks": 0,
-   "impressions": 142,
+   "impressions": 159,
    "ctr": 0,
-   "position": 7.5
+   "position": 7.7
   },
   {
    "query": "gold price today per gram",
    "clicks": 0,
-   "impressions": 95,
+   "impressions": 120,
    "ctr": 0,
    "position": 7.6
   },
   {
    "query": "gold price today per gram 14k",
    "clicks": 0,
-   "impressions": 70,
+   "impressions": 84,
    "ctr": 0,
-   "position": 8.6
+   "position": 8.5
+  },
+  {
+   "query": "how to tell if gold is real using a magnet",
+   "clicks": 0,
+   "impressions": 58,
+   "ctr": 0,
+   "position": 82.9
   },
   {
    "query": "916 gold rate today",
@@ -2005,13 +2012,6 @@
    "impressions": 54,
    "ctr": 0.0741,
    "position": 5.6
-  },
-  {
-   "query": "how to tell if gold is real using a magnet",
-   "clicks": 0,
-   "impressions": 51,
-   "ctr": 0,
-   "position": 82.6
   },
   {
    "query": "916 gold meaning",
@@ -2030,9 +2030,9 @@
   {
    "query": "selling gold",
    "clicks": 0,
-   "impressions": 33,
+   "impressions": 35,
    "ctr": 0,
-   "position": 63.0
+   "position": 64.6
   },
   {
    "query": "silver price in dubai",
@@ -2049,18 +2049,18 @@
    "position": 74.6
   },
   {
+   "query": "1 kilo gold bar",
+   "clicks": 0,
+   "impressions": 31,
+   "ctr": 0,
+   "position": 71.4
+  },
+  {
    "query": "916 22k gold rate today",
    "clicks": 1,
    "impressions": 30,
    "ctr": 0.0333,
    "position": 9.6
-  },
-  {
-   "query": "1 kilo gold bar",
-   "clicks": 0,
-   "impressions": 30,
-   "ctr": 0,
-   "position": 70.5
   },
   {
    "query": "silver rate in uae",
@@ -2072,16 +2072,16 @@
   {
    "query": "how to sell gold coins",
    "clicks": 0,
-   "impressions": 27,
+   "impressions": 28,
    "ctr": 0,
-   "position": 58.3
+   "position": 58.8
   },
   {
    "query": "buy gold",
    "clicks": 0,
-   "impressions": 26,
+   "impressions": 27,
    "ctr": 0,
-   "position": 33.6
+   "position": 32.7
   },
   {
    "query": "how to clean gold jewellery",
@@ -2098,6 +2098,20 @@
    "position": 10
   },
   {
+   "query": "gold price today near tucson az",
+   "clicks": 0,
+   "impressions": 25,
+   "ctr": 0,
+   "position": 5.1
+  },
+  {
+   "query": "how to clean a gold bracelet",
+   "clicks": 0,
+   "impressions": 25,
+   "ctr": 0,
+   "position": 93.6
+  },
+  {
    "query": "what is the difference between gold and silver",
    "clicks": 0,
    "impressions": 25,
@@ -2107,9 +2121,16 @@
   {
    "query": "how to clean gold jewellery at home",
    "clicks": 0,
+   "impressions": 24,
+   "ctr": 0,
+   "position": 81.0
+  },
+  {
+   "query": "gold vs silver",
+   "clicks": 0,
    "impressions": 23,
    "ctr": 0,
-   "position": 81.6
+   "position": 49.3
   },
   {
    "query": "silver rate today in dubai",
@@ -2119,25 +2140,32 @@
    "position": 74.6
   },
   {
-   "query": "how to clean a gold bracelet",
-   "clicks": 0,
-   "impressions": 22,
-   "ctr": 0,
-   "position": 93.3
-  },
-  {
-   "query": "gold vs silver",
-   "clicks": 0,
-   "impressions": 21,
-   "ctr": 0,
-   "position": 47
-  },
-  {
    "query": "silver price",
    "clicks": 0,
    "impressions": 21,
    "ctr": 0,
    "position": 67.3
+  },
+  {
+   "query": "buying gold",
+   "clicks": 0,
+   "impressions": 20,
+   "ctr": 0,
+   "position": 33.9
+  },
+  {
+   "query": "how to buy gold",
+   "clicks": 0,
+   "impressions": 20,
+   "ctr": 0,
+   "position": 66.0
+  },
+  {
+   "query": "where to buy gold",
+   "clicks": 0,
+   "impressions": 20,
+   "ctr": 0,
+   "position": 65.7
   },
   {
    "query": "gold qatar",
@@ -2161,13 +2189,6 @@
    "position": 32.7
   },
   {
-   "query": "how to buy gold",
-   "clicks": 0,
-   "impressions": 18,
-   "ctr": 0,
-   "position": 65.2
-  },
-  {
    "query": "sell fine gold bars",
    "clicks": 0,
    "impressions": 18,
@@ -2175,18 +2196,11 @@
    "position": 82.9
   },
   {
-   "query": "where to buy gold",
-   "clicks": 0,
-   "impressions": 18,
-   "ctr": 0,
-   "position": 66.3
-  },
-  {
-   "query": "buying gold",
+   "query": "scrap gold",
    "clicks": 0,
    "impressions": 17,
    "ctr": 0,
-   "position": 33.1
+   "position": 82.1
   },
   {
    "query": "silver rate in dubai",
@@ -2217,13 +2231,6 @@
    "position": 87.8
   },
   {
-   "query": "scrap gold",
-   "clicks": 0,
-   "impressions": 16,
-   "ctr": 0,
-   "position": 81.3
-  },
-  {
    "query": "silver price uk",
    "clicks": 0,
    "impressions": 16,
@@ -2238,6 +2245,20 @@
    "position": 80.8
   },
   {
+   "query": "current gold price",
+   "clicks": 0,
+   "impressions": 15,
+   "ctr": 0,
+   "position": 80.9
+  },
+  {
+   "query": "english gold",
+   "clicks": 0,
+   "impressions": 15,
+   "ctr": 0,
+   "position": 82.8
+  },
+  {
    "query": "gold jewellery cleaning",
    "clicks": 0,
    "impressions": 15,
@@ -2245,11 +2266,18 @@
    "position": 94
   },
   {
-   "query": "current gold price",
+   "query": "zakat calculator on gold",
+   "clicks": 0,
+   "impressions": 15,
+   "ctr": 0,
+   "position": 88.2
+  },
+  {
+   "query": "916 gold carat",
    "clicks": 0,
    "impressions": 14,
    "ctr": 0,
-   "position": 81
+   "position": 97.7
   },
   {
    "query": "do you pay tax on gold",
@@ -2257,13 +2285,6 @@
    "impressions": 14,
    "ctr": 0,
    "position": 98.1
-  },
-  {
-   "query": "english gold",
-   "clicks": 0,
-   "impressions": 14,
-   "ctr": 0,
-   "position": 82
   },
   {
    "query": "gold cleaning",
@@ -2280,18 +2301,11 @@
    "position": 59.5
   },
   {
-   "query": "zakat calculator on gold",
+   "query": "zlato euro",
    "clicks": 0,
    "impressions": 14,
    "ctr": 0,
-   "position": 89
-  },
-  {
-   "query": "gold price today near tucson az",
-   "clicks": 0,
-   "impressions": 13,
-   "ctr": 0,
-   "position": 2.8
+   "position": 76.4
   },
   {
    "query": "how much is scrap gold worth",
@@ -2299,6 +2313,13 @@
    "impressions": 13,
    "ctr": 0,
    "position": 87.2
+  },
+  {
+   "query": "price of gold today",
+   "clicks": 0,
+   "impressions": 13,
+   "ctr": 0,
+   "position": 87.8
   },
   {
    "query": "silver price in india",
@@ -2315,20 +2336,6 @@
    "position": 42.2
   },
   {
-   "query": "zlato euro",
-   "clicks": 0,
-   "impressions": 13,
-   "ctr": 0,
-   "position": 76.8
-  },
-  {
-   "query": "916 gold carat",
-   "clicks": 0,
-   "impressions": 12,
-   "ctr": 0,
-   "position": 96.2
-  },
-  {
    "query": "gold and silver",
    "clicks": 0,
    "impressions": 12,
@@ -2336,18 +2343,18 @@
    "position": 56.4
   },
   {
+   "query": "gold prices",
+   "clicks": 0,
+   "impressions": 12,
+   "ctr": 0,
+   "position": 42.7
+  },
+  {
    "query": "goud 916",
    "clicks": 0,
    "impressions": 12,
    "ctr": 0,
    "position": 88.7
-  },
-  {
-   "query": "price of gold today",
-   "clicks": 0,
-   "impressions": 12,
-   "ctr": 0,
-   "position": 87.9
   },
   {
    "query": "silver price today",
@@ -2378,18 +2385,18 @@
    "position": 61.5
   },
   {
+   "query": "buying gold in saudi arabia",
+   "clicks": 0,
+   "impressions": 11,
+   "ctr": 0,
+   "position": 38.5
+  },
+  {
    "query": "cleaning gold",
    "clicks": 0,
    "impressions": 11,
    "ctr": 0,
    "position": 19.3
-  },
-  {
-   "query": "gold prices",
-   "clicks": 0,
-   "impressions": 11,
-   "ctr": 0,
-   "position": 39.8
   },
   {
    "query": "how to sell gold in usa",
@@ -2413,18 +2420,18 @@
    "position": 92.6
   },
   {
-   "query": "buying gold in saudi arabia",
-   "clicks": 0,
-   "impressions": 10,
-   "ctr": 0,
-   "position": 38.6
-  },
-  {
    "query": "gold vs silver investment",
    "clicks": 0,
    "impressions": 10,
    "ctr": 0,
    "position": 57.7
+  },
+  {
+   "query": "sell gold certificate",
+   "clicks": 0,
+   "impressions": 10,
+   "ctr": 0,
+   "position": 83
   },
   {
    "query": "1 kg gold bar",
@@ -2439,6 +2446,13 @@
    "impressions": 9,
    "ctr": 0,
    "position": 41.6
+  },
+  {
+   "query": "australian dollar gold price",
+   "clicks": 0,
+   "impressions": 9,
+   "ctr": 0,
+   "position": 74.1
   },
   {
    "query": "best gold rate today",
@@ -2460,6 +2474,13 @@
    "impressions": 9,
    "ctr": 0,
    "position": 73.9
+  },
+  {
+   "query": "sell gold bars",
+   "clicks": 0,
+   "impressions": 9,
+   "ctr": 0,
+   "position": 97.8
   },
   {
    "query": "sell gold uk",
@@ -2504,11 +2525,11 @@
    "position": 62.3
   },
   {
-   "query": "australian dollar gold price",
+   "query": "gold investment",
    "clicks": 0,
    "impressions": 8,
    "ctr": 0,
-   "position": 74.1
+   "position": 4.4
   },
   {
    "query": "gold prices today",
@@ -2532,6 +2553,13 @@
    "position": 84
   },
   {
+   "query": "gold vs silver jewellery investment",
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 81.5
+  },
+  {
    "query": "how to redeem sgb",
    "clicks": 0,
    "impressions": 8,
@@ -2553,11 +2581,11 @@
    "position": 7.1
   },
   {
-   "query": "sell gold bars",
+   "query": "investment precious metals (ipm)",
    "clicks": 0,
    "impressions": 8,
    "ctr": 0,
-   "position": 97.6
+   "position": 77.4
   },
   {
    "query": "sell krugerrand",
@@ -2572,6 +2600,27 @@
    "impressions": 8,
    "ctr": 0,
    "position": 44.9
+  },
+  {
+   "query": "storing gold",
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 69.1
+  },
+  {
+   "query": "trade in gold",
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 84.9
+  },
+  {
+   "query": "what is spot price of gold",
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 76.6
   },
   {
    "query": "white gold carat",
@@ -2623,6 +2672,13 @@
    "position": 52.7
   },
   {
+   "query": "best state to sell gold",
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 37.4
+  },
+  {
    "query": "can i buy gold coins at the bank",
    "clicks": 0,
    "impressions": 7,
@@ -2630,11 +2686,11 @@
    "position": 57.3
   },
   {
-   "query": "gold investment",
+   "query": "can we sell gold in usa",
    "clicks": 0,
    "impressions": 7,
    "ctr": 0,
-   "position": 4.4
+   "position": 42
   },
   {
    "query": "gold savings plan",
@@ -2651,11 +2707,11 @@
    "position": 89.9
   },
   {
-   "query": "gold vs silver jewellery investment",
+   "query": "gst on gold",
    "clicks": 0,
    "impressions": 7,
    "ctr": 0,
-   "position": 80.4
+   "position": 87.1
   },
   {
    "query": "how much does it cost to sell gold",
@@ -2684,13 +2740,6 @@
    "impressions": 7,
    "ctr": 0,
    "position": 72.1
-  },
-  {
-   "query": "investment precious metals (ipm)",
-   "clicks": 0,
-   "impressions": 7,
-   "ctr": 0,
-   "position": 75.7
   },
   {
    "query": "lira gold price",
@@ -2742,11 +2791,11 @@
    "position": 74.9
   },
   {
-   "query": "storing gold",
+   "query": "tandguld pris pr gram",
    "clicks": 0,
    "impressions": 7,
    "ctr": 0,
-   "position": 65.6
+   "position": 87
   },
   {
    "query": "tax on gold in saudi arabia",
@@ -2754,20 +2803,6 @@
    "impressions": 7,
    "ctr": 0,
    "position": 13.1
-  },
-  {
-   "query": "trade in gold",
-   "clicks": 0,
-   "impressions": 7,
-   "ctr": 0,
-   "position": 82.6
-  },
-  {
-   "query": "what is spot price of gold",
-   "clicks": 0,
-   "impressions": 7,
-   "ctr": 0,
-   "position": 74.9
   },
   {
    "query": "what is the best way to sell gold coins",
@@ -2812,18 +2847,11 @@
    "position": 6.8
   },
   {
-   "query": "best state to sell gold",
+   "query": "buying gold in turkey",
    "clicks": 0,
    "impressions": 6,
    "ctr": 0,
-   "position": 30.8
-  },
-  {
-   "query": "can we sell gold in usa",
-   "clicks": 0,
-   "impressions": 6,
-   "ctr": 0,
-   "position": 44.2
+   "position": 9.7
   },
   {
    "query": "can you buy gold from your bank",
@@ -2868,13 +2896,6 @@
    "position": 86
   },
   {
-   "query": "gst on gold",
-   "clicks": 0,
-   "impressions": 6,
-   "ctr": 0,
-   "position": 86.2
-  },
-  {
    "query": "how much can i sell an ounce of gold for",
    "clicks": 0,
    "impressions": 6,
@@ -2903,6 +2924,13 @@
    "position": 96.3
   },
   {
+   "query": "is gold taxable",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 93.7
+  },
+  {
    "query": "shariah compliant gold",
    "clicks": 0,
    "impressions": 6,
@@ -2924,13 +2952,6 @@
    "position": 80.2
   },
   {
-   "query": "tandguld pris pr gram",
-   "clicks": 0,
-   "impressions": 6,
-   "ctr": 0,
-   "position": 86.5
-  },
-  {
    "query": "today is price of gold",
    "clicks": 0,
    "impressions": 6,
@@ -2950,6 +2971,27 @@
    "impressions": 6,
    "ctr": 0,
    "position": 4.2
+  },
+  {
+   "query": "מחיר לירה זהב 21",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 64.8
+  },
+  {
+   "query": "سعر الذهب اليوم في تركيا",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 70.2
+  },
+  {
+   "query": "今日飾金價",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 9.3
   },
   {
    "query": "金粒價格",
@@ -3057,13 +3099,6 @@
    "position": 62.6
   },
   {
-   "query": "buying gold in turkey",
-   "clicks": 0,
-   "impressions": 5,
-   "ctr": 0,
-   "position": 8.8
-  },
-  {
    "query": "china gold price",
    "clicks": 0,
    "impressions": 5,
@@ -3100,6 +3135,13 @@
   },
   {
    "query": "gold coin investment scheme",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "query": "gold investment account",
    "clicks": 0,
    "impressions": 5,
    "ctr": 0,
@@ -3260,13 +3302,6 @@
    "position": 85
   },
   {
-   "query": "is gold taxable",
-   "clicks": 0,
-   "impressions": 5,
-   "ctr": 0,
-   "position": 92.6
-  },
-  {
    "query": "is gold taxable in uk",
    "clicks": 0,
    "impressions": 5,
@@ -3309,6 +3344,13 @@
    "position": 16.2
   },
   {
+   "query": "selling my gold",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 54.4
+  },
+  {
    "query": "silver bullion price",
    "clicks": 0,
    "impressions": 5,
@@ -3335,6 +3377,13 @@
    "impressions": 5,
    "ctr": 0,
    "position": 73
+  },
+  {
+   "query": "silver vs gold investment",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 69
   },
   {
    "query": "waar kan ik een gouden tientje verkopen",
@@ -3372,13 +3421,6 @@
    "position": 86.2
   },
   {
-   "query": "מחיר לירה זהב 21",
-   "clicks": 0,
-   "impressions": 5,
-   "ctr": 0,
-   "position": 61
-  },
-  {
    "query": "اسعار الذهب في تركيا",
    "clicks": 0,
    "impressions": 5,
@@ -3393,25 +3435,11 @@
    "position": 58.6
   },
   {
-   "query": "سعر الذهب اليوم في تركيا",
-   "clicks": 0,
-   "impressions": 5,
-   "ctr": 0,
-   "position": 64.8
-  },
-  {
    "query": "سعر جرام الذهب عيار 24 سعر الذهب اليوم",
    "clicks": 0,
    "impressions": 5,
    "ctr": 0,
    "position": 10.6
-  },
-  {
-   "query": "今日飾金價",
-   "clicks": 0,
-   "impressions": 5,
-   "ctr": 0,
-   "position": 9.6
   },
   {
    "query": "香港金價",
@@ -3547,6 +3575,13 @@
    "position": 23.8
   },
   {
+   "query": "5 tola gold price in uk",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 62
+  },
+  {
    "query": "53 tola chandi price in pakistan",
    "clicks": 0,
    "impressions": 4,
@@ -3573,6 +3608,13 @@
    "impressions": 4,
    "ctr": 0,
    "position": 21
+  },
+  {
+   "query": "91622 carat gold rate order",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 7.2
   },
   {
    "query": "best way to sell gold bars",
@@ -3622,48 +3664,6 @@
    "impressions": 4,
    "ctr": 0,
    "position": 79.8
-  },
-  {
-   "query": "do you pay capital gains on gold",
-   "clicks": 0,
-   "impressions": 4,
-   "ctr": 0,
-   "position": 89
-  },
-  {
-   "query": "does gold stick to a magnet",
-   "clicks": 0,
-   "impressions": 4,
-   "ctr": 0,
-   "position": 77
-  },
-  {
-   "query": "gold aud",
-   "clicks": 0,
-   "impressions": 4,
-   "ctr": 0,
-   "position": 73
-  },
-  {
-   "query": "gold dollar price",
-   "clicks": 0,
-   "impressions": 4,
-   "ctr": 0,
-   "position": 27
-  },
-  {
-   "query": "gold er jakat er hisab",
-   "clicks": 0,
-   "impressions": 4,
-   "ctr": 0,
-   "position": 10.8
-  },
-  {
-   "query": "gold investment account",
-   "clicks": 0,
-   "impressions": 4,
-   "ctr": 0,
-   "position": 8.2
   }
  ],
  "queries_prev_7d": [
@@ -5422,22 +5422,22 @@
   {
    "page": "https://www.goldtallyinternational.com/gold-price/brl/",
    "clicks": 0,
-   "impressions": 18859,
+   "impressions": 19349,
    "ctr": 0,
    "position": 7.4
   },
   {
    "page": "https://www.goldtallyinternational.com/gold-price/usd/",
    "clicks": 0,
-   "impressions": 1719,
+   "impressions": 1733,
    "ctr": 0,
    "position": 12.5
   },
   {
    "page": "https://www.goldtallyinternational.com/bn/gold-price/bdt/",
    "clicks": 10,
-   "impressions": 1360,
-   "ctr": 0.0074,
+   "impressions": 1361,
+   "ctr": 0.0073,
    "position": 10.5
   },
   {
@@ -5457,7 +5457,7 @@
   {
    "page": "https://www.goldtallyinternational.com/gold-price/gbp/",
    "clicks": 0,
-   "impressions": 773,
+   "impressions": 783,
    "ctr": 0,
    "position": 71.8
   },
@@ -5471,49 +5471,49 @@
   {
    "page": "https://www.goldtallyinternational.com/guides/what-is-916-gold/",
    "clicks": 0,
-   "impressions": 694,
+   "impressions": 699,
    "ctr": 0,
-   "position": 35.1
+   "position": 35.3
   },
   {
    "page": "https://www.goldtallyinternational.com/gold-price/try/",
    "clicks": 5,
-   "impressions": 625,
-   "ctr": 0.008,
-   "position": 37.0
+   "impressions": 629,
+   "ctr": 0.0079,
+   "position": 37.3
   },
   {
    "page": "https://www.goldtallyinternational.com/guides/how-to-buy-1-kg-gold-bar/",
    "clicks": 0,
-   "impressions": 600,
+   "impressions": 605,
    "ctr": 0,
-   "position": 33.2
+   "position": 33.4
   },
   {
    "page": "https://www.goldtallyinternational.com/guides/how-to-store-gold-safely/",
    "clicks": 2,
-   "impressions": 570,
+   "impressions": 574,
    "ctr": 0.0035,
-   "position": 36.5
+   "position": 36.9
   },
   {
    "page": "https://www.goldtallyinternational.com/gold-price/hkd/",
    "clicks": 0,
-   "impressions": 562,
+   "impressions": 564,
    "ctr": 0,
-   "position": 33.8
+   "position": 33.7
   },
   {
    "page": "https://www.goldtallyinternational.com/guides/dubai-gold-customs-allowance/",
    "clicks": 1,
-   "impressions": 559,
+   "impressions": 560,
    "ctr": 0.0018,
    "position": 9.4
   },
   {
    "page": "https://www.goldtallyinternational.com/gold-price/inr/",
    "clicks": 0,
-   "impressions": 519,
+   "impressions": 523,
    "ctr": 0,
    "position": 65.5
   },
@@ -5527,28 +5527,28 @@
   {
    "page": "https://www.goldtallyinternational.com/guides/how-to-pay-tax-on-selling-gold-in-the-uk/",
    "clicks": 0,
-   "impressions": 469,
+   "impressions": 472,
    "ctr": 0,
-   "position": 81.9
+   "position": 82.0
   },
   {
    "page": "https://www.goldtallyinternational.com/gold-price/lkr/",
    "clicks": 2,
-   "impressions": 451,
-   "ctr": 0.0044,
-   "position": 72.4
+   "impressions": 466,
+   "ctr": 0.0043,
+   "position": 72.7
   },
   {
    "page": "https://www.goldtallyinternational.com/guides/how-to-clean-gold-jewellery/",
    "clicks": 0,
-   "impressions": 417,
+   "impressions": 422,
    "ctr": 0,
-   "position": 69.7
+   "position": 70.0
   },
   {
    "page": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-saudi-arabia/",
    "clicks": 2,
-   "impressions": 414,
+   "impressions": 418,
    "ctr": 0.0048,
    "position": 11.7
   },
@@ -5576,7 +5576,7 @@
   {
    "page": "https://www.goldtallyinternational.com/gold-price/pkr/",
    "clicks": 0,
-   "impressions": 385,
+   "impressions": 387,
    "ctr": 0,
    "position": 45.1
   },
@@ -5590,9 +5590,9 @@
   {
    "page": "https://www.goldtallyinternational.com/gold-price/eur/",
    "clicks": 0,
-   "impressions": 360,
+   "impressions": 365,
    "ctr": 0,
-   "position": 42.1
+   "position": 42.3
   },
   {
    "page": "https://www.goldtallyinternational.com/silver-price/aed/",
@@ -5604,86 +5604,86 @@
   {
    "page": "https://www.goldtallyinternational.com/gold-price/aud/",
    "clicks": 1,
-   "impressions": 356,
+   "impressions": 357,
    "ctr": 0.0028,
    "position": 69.8
   },
   {
    "page": "https://www.goldtallyinternational.com/silver-price/inr/",
    "clicks": 0,
-   "impressions": 354,
+   "impressions": 355,
    "ctr": 0,
-   "position": 64.6
+   "position": 64.5
   },
   {
    "page": "https://www.goldtallyinternational.com/tools/gold-value-calculator/",
    "clicks": 0,
-   "impressions": 344,
+   "impressions": 345,
    "ctr": 0,
-   "position": 48.3
+   "position": 48.4
   },
   {
    "page": "https://www.goldtallyinternational.com/guides/white-gold-vs-yellow-gold/",
    "clicks": 0,
-   "impressions": 316,
+   "impressions": 319,
    "ctr": 0,
-   "position": 33.4
+   "position": 33.6
   },
   {
    "page": "https://www.goldtallyinternational.com/tools/gold-unit-converter/",
    "clicks": 0,
-   "impressions": 308,
+   "impressions": 310,
    "ctr": 0,
-   "position": 38.1
+   "position": 38.4
   },
   {
    "page": "https://www.goldtallyinternational.com/guides/how-to-sell-gold-in-the-uk/",
    "clicks": 0,
-   "impressions": 290,
+   "impressions": 299,
    "ctr": 0,
-   "position": 56.3
-  },
-  {
-   "page": "https://www.goldtallyinternational.com/guides/gold-rate-in-kolkata-today/",
-   "clicks": 0,
-   "impressions": 277,
-   "ctr": 0,
-   "position": 18.4
+   "position": 56.9
   },
   {
    "page": "https://www.goldtallyinternational.com/guides/scrap-gold-explained/",
    "clicks": 0,
-   "impressions": 277,
+   "impressions": 280,
    "ctr": 0,
-   "position": 72.8
+   "position": 72.9
+  },
+  {
+   "page": "https://www.goldtallyinternational.com/guides/gold-rate-in-kolkata-today/",
+   "clicks": 0,
+   "impressions": 279,
+   "ctr": 0,
+   "position": 18.6
   },
   {
    "page": "https://www.goldtallyinternational.com/guides/how-to-sell-gold-in-the-usa/",
    "clicks": 1,
-   "impressions": 259,
-   "ctr": 0.0039,
-   "position": 36.6
+   "impressions": 262,
+   "ctr": 0.0038,
+   "position": 36.7
+  },
+  {
+   "page": "https://www.goldtallyinternational.com/guides/magnet-test-for-gold/",
+   "clicks": 0,
+   "impressions": 258,
+   "ctr": 0,
+   "position": 65.7
   },
   {
    "page": "https://www.goldtallyinternational.com/guides/bringing-gold-to-pakistan/",
    "clicks": 4,
-   "impressions": 254,
+   "impressions": 255,
    "ctr": 0.0157,
    "position": 8.9
   },
   {
    "page": "https://www.goldtallyinternational.com/gold-price/bdt/",
    "clicks": 1,
-   "impressions": 251,
+   "impressions": 252,
    "ctr": 0.004,
-   "position": 24.6
-  },
-  {
-   "page": "https://www.goldtallyinternational.com/guides/magnet-test-for-gold/",
-   "clicks": 0,
-   "impressions": 251,
-   "ctr": 0,
-   "position": 65.1
+   "position": 24.5
   },
   {
    "page": "https://www.goldtallyinternational.com/gold-price/egp/",
@@ -5695,23 +5695,30 @@
   {
    "page": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-the-uk/",
    "clicks": 1,
-   "impressions": 243,
+   "impressions": 245,
    "ctr": 0.0041,
-   "position": 65.2
+   "position": 64.8
   },
   {
    "page": "https://www.goldtallyinternational.com/",
    "clicks": 0,
-   "impressions": 238,
+   "impressions": 241,
    "ctr": 0,
-   "position": 31.1
+   "position": 30.9
   },
   {
    "page": "https://www.goldtallyinternational.com/guides/check-bis-hallmark-huid/",
    "clicks": 0,
-   "impressions": 233,
+   "impressions": 237,
    "ctr": 0,
-   "position": 38.1
+   "position": 38.9
+  },
+  {
+   "page": "https://www.goldtallyinternational.com/gold-price/14k/",
+   "clicks": 0,
+   "impressions": 230,
+   "ctr": 0,
+   "position": 36.2
   },
   {
    "page": "https://www.goldtallyinternational.com/gold-price/aed/",
@@ -5721,18 +5728,11 @@
    "position": 68.3
   },
   {
-   "page": "https://www.goldtallyinternational.com/gold-price/14k/",
-   "clicks": 0,
-   "impressions": 216,
-   "ctr": 0,
-   "position": 38.0
-  },
-  {
    "page": "https://www.goldtallyinternational.com/guides/gold-hallmarks-explained/",
    "clicks": 1,
-   "impressions": 215,
-   "ctr": 0.0047,
-   "position": 37.7
+   "impressions": 216,
+   "ctr": 0.0046,
+   "position": 37.6
   },
   {
    "page": "https://www.goldtallyinternational.com/gold-price/18k/",
@@ -5744,14 +5744,21 @@
   {
    "page": "https://www.goldtallyinternational.com/guides/how-to-sell-gold-coins/",
    "clicks": 0,
-   "impressions": 211,
+   "impressions": 212,
    "ctr": 0,
-   "position": 50.2
+   "position": 50.3
+  },
+  {
+   "page": "https://www.goldtallyinternational.com/guides/how-to-sell-gold-bars/",
+   "clicks": 1,
+   "impressions": 205,
+   "ctr": 0.0049,
+   "position": 36.3
   },
   {
    "page": "https://www.goldtallyinternational.com/gold-price/npr/",
    "clicks": 0,
-   "impressions": 200,
+   "impressions": 201,
    "ctr": 0,
    "position": 53.3
   },
@@ -5763,11 +5770,11 @@
    "position": 27.7
   },
   {
-   "page": "https://www.goldtallyinternational.com/guides/how-to-sell-gold-bars/",
-   "clicks": 1,
+   "page": "https://www.goldtallyinternational.com/guides/how-to-buy-silver-vs-gold/",
+   "clicks": 0,
    "impressions": 193,
-   "ctr": 0.0052,
-   "position": 33.3
+   "ctr": 0,
+   "position": 44.4
   },
   {
    "page": "https://www.goldtallyinternational.com/guides/gold-etfs-explained/",
@@ -5777,46 +5784,39 @@
    "position": 55.0
   },
   {
-   "page": "https://www.goldtallyinternational.com/guides/how-to-buy-silver-vs-gold/",
-   "clicks": 0,
-   "impressions": 189,
-   "ctr": 0,
-   "position": 43.7
-  },
-  {
    "page": "https://www.goldtallyinternational.com/hi/gold-price/inr/",
    "clicks": 0,
-   "impressions": 189,
+   "impressions": 192,
    "ctr": 0,
-   "position": 41.1
+   "position": 41.0
   },
   {
    "page": "https://www.goldtallyinternational.com/guides/gold-karats-explained/",
    "clicks": 0,
-   "impressions": 181,
+   "impressions": 184,
    "ctr": 0,
-   "position": 28.6
+   "position": 28.3
   },
   {
    "page": "https://www.goldtallyinternational.com/gold-price/cny/",
    "clicks": 0,
-   "impressions": 178,
+   "impressions": 180,
    "ctr": 0,
-   "position": 34.6
+   "position": 35.0
   },
   {
    "page": "https://www.goldtallyinternational.com/tools/jewellery-price-calculator/",
    "clicks": 0,
-   "impressions": 166,
+   "impressions": 167,
    "ctr": 0,
-   "position": 17.2
+   "position": 17.1
   },
   {
    "page": "https://www.goldtallyinternational.com/gold-price/thb/",
    "clicks": 1,
-   "impressions": 164,
+   "impressions": 165,
    "ctr": 0.0061,
-   "position": 27.7
+   "position": 28.1
   },
   {
    "page": "https://www.goldtallyinternational.com/gold-price/kes/",
@@ -5828,14 +5828,14 @@
   {
    "page": "https://www.goldtallyinternational.com/guides/21k-gold-explained/",
    "clicks": 2,
-   "impressions": 155,
-   "ctr": 0.0129,
-   "position": 23.3
+   "impressions": 158,
+   "ctr": 0.0127,
+   "position": 23.0
   },
   {
    "page": "https://www.goldtallyinternational.com/bn/guides/zakat-on-gold-explained/",
    "clicks": 0,
-   "impressions": 151,
+   "impressions": 153,
    "ctr": 0,
    "position": 8.1
   },
@@ -5847,18 +5847,18 @@
    "position": 42.2
   },
   {
-   "page": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-from-a-bank/",
-   "clicks": 0,
-   "impressions": 146,
-   "ctr": 0,
-   "position": 38.5
-  },
-  {
    "page": "https://www.goldtallyinternational.com/gold-price/ngn/",
    "clicks": 1,
-   "impressions": 144,
-   "ctr": 0.0069,
-   "position": 31.2
+   "impressions": 147,
+   "ctr": 0.0068,
+   "position": 32.2
+  },
+  {
+   "page": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-from-a-bank/",
+   "clicks": 0,
+   "impressions": 147,
+   "ctr": 0,
+   "position": 38.8
   },
   {
    "page": "https://www.goldtallyinternational.com/gold-price/9k/",
@@ -5875,25 +5875,25 @@
    "position": 5.5
   },
   {
+   "page": "https://www.goldtallyinternational.com/guides/gold-price-history-explained/",
+   "clicks": 0,
+   "impressions": 135,
+   "ctr": 0,
+   "position": 61.1
+  },
+  {
    "page": "https://www.goldtallyinternational.com/tools/zakat-on-gold-calculator/",
    "clicks": 0,
-   "impressions": 134,
+   "impressions": 135,
    "ctr": 0,
-   "position": 80.8
+   "position": 80.7
   },
   {
    "page": "https://www.goldtallyinternational.com/gold-price/cad/",
    "clicks": 0,
-   "impressions": 133,
+   "impressions": 134,
    "ctr": 0,
-   "position": 53.3
-  },
-  {
-   "page": "https://www.goldtallyinternational.com/guides/gold-price-history-explained/",
-   "clicks": 0,
-   "impressions": 133,
-   "ctr": 0,
-   "position": 60.8
+   "position": 53.4
   },
   {
    "page": "https://www.goldtallyinternational.com/gold-price/zar/",
@@ -5947,7 +5947,7 @@
   {
    "page": "https://www.goldtallyinternational.com/guides/how-to-start-a-gold-savings-plan/",
    "clicks": 0,
-   "impressions": 123,
+   "impressions": 124,
    "ctr": 0,
    "position": 42.0
   },
@@ -5961,9 +5961,9 @@
   {
    "page": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/",
    "clicks": 0,
-   "impressions": 119,
+   "impressions": 120,
    "ctr": 0,
-   "position": 56.2
+   "position": 56.4
   },
   {
    "page": "https://www.goldtallyinternational.com/gold-price/10k/",
@@ -5973,6 +5973,13 @@
    "position": 48.7
   },
   {
+   "page": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-singapore/",
+   "clicks": 0,
+   "impressions": 118,
+   "ctr": 0,
+   "position": 49.1
+  },
+  {
    "page": "https://www.goldtallyinternational.com/guides/how-to-calculate-gold-value-at-home/",
    "clicks": 0,
    "impressions": 117,
@@ -5980,39 +5987,39 @@
    "position": 36.1
   },
   {
-   "page": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-singapore/",
-   "clicks": 0,
-   "impressions": 116,
-   "ctr": 0,
-   "position": 49.1
-  },
-  {
    "page": "https://www.goldtallyinternational.com/guides/gold-rate-in-chennai-today/",
    "clicks": 0,
-   "impressions": 114,
+   "impressions": 115,
    "ctr": 0,
-   "position": 17.4
+   "position": 17.3
   },
   {
    "page": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-turkey/",
    "clicks": 1,
-   "impressions": 112,
-   "ctr": 0.0089,
+   "impressions": 114,
+   "ctr": 0.0088,
    "position": 11.6
   },
   {
    "page": "https://www.goldtallyinternational.com/gold-price/21k/",
    "clicks": 0,
-   "impressions": 111,
+   "impressions": 114,
    "ctr": 0,
-   "position": 46.9
+   "position": 47.8
   },
   {
    "page": "https://www.goldtallyinternational.com/guides/how-to-declare-gold-at-customs/",
    "clicks": 0,
-   "impressions": 111,
+   "impressions": 112,
    "ctr": 0,
-   "position": 8.1
+   "position": 8
+  },
+  {
+   "page": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-nigeria/",
+   "clicks": 0,
+   "impressions": 110,
+   "ctr": 0,
+   "position": 49.7
   },
   {
    "page": "https://www.goldtallyinternational.com/silver-price/pkr/",
@@ -6022,18 +6029,11 @@
    "position": 52.5
   },
   {
-   "page": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-nigeria/",
-   "clicks": 0,
-   "impressions": 103,
-   "ctr": 0,
-   "position": 49.3
-  },
-  {
    "page": "https://www.goldtallyinternational.com/guides/gold-weight-units-around-the-world/",
    "clicks": 0,
-   "impressions": 95,
+   "impressions": 96,
    "ctr": 0,
-   "position": 50.7
+   "position": 51.0
   },
   {
    "page": "https://www.goldtallyinternational.com/gold-price/myr/",
@@ -6085,6 +6085,13 @@
    "position": 38.0
   },
   {
+   "page": "https://www.goldtallyinternational.com/guides/gold-rate-in-chattogram-today/",
+   "clicks": 0,
+   "impressions": 80,
+   "ctr": 0,
+   "position": 8.8
+  },
+  {
    "page": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-malaysia/",
    "clicks": 0,
    "impressions": 80,
@@ -6104,13 +6111,6 @@
    "impressions": 77,
    "ctr": 0.013,
    "position": 22.4
-  },
-  {
-   "page": "https://www.goldtallyinternational.com/guides/gold-rate-in-chattogram-today/",
-   "clicks": 0,
-   "impressions": 77,
-   "ctr": 0,
-   "position": 8.8
   },
   {
    "page": "https://www.goldtallyinternational.com/guides/how-to-insure-gold/",
@@ -6148,18 +6148,18 @@
    "position": 8.6
   },
   {
+   "page": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-vietnam/",
+   "clicks": 0,
+   "impressions": 68,
+   "ctr": 0,
+   "position": 10.8
+  },
+  {
    "page": "https://www.goldtallyinternational.com/guides/how-to-buy-physical-gold/",
    "clicks": 0,
    "impressions": 68,
    "ctr": 0,
    "position": 56.6
-  },
-  {
-   "page": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-vietnam/",
-   "clicks": 0,
-   "impressions": 67,
-   "ctr": 0,
-   "position": 10.9
   },
   {
    "page": "https://www.goldtallyinternational.com/guides/gold-rate-in-karachi-today/",
@@ -6183,18 +6183,18 @@
    "position": 47.8
   },
   {
+   "page": "https://www.goldtallyinternational.com/gold-price/sek/",
+   "clicks": 0,
+   "impressions": 64,
+   "ctr": 0,
+   "position": 40.0
+  },
+  {
    "page": "https://www.goldtallyinternational.com/guides/how-to-spot-fake-gold-bars/",
    "clicks": 0,
    "impressions": 63,
    "ctr": 0,
    "position": 38.5
-  },
-  {
-   "page": "https://www.goldtallyinternational.com/gold-price/sek/",
-   "clicks": 0,
-   "impressions": 61,
-   "ctr": 0,
-   "position": 38.0
   },
   {
    "page": "https://www.goldtallyinternational.com/guides/is-gold-cheaper-in-dubai/",
@@ -6213,9 +6213,16 @@
   {
    "page": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-australia/",
    "clicks": 0,
-   "impressions": 58,
+   "impressions": 59,
    "ctr": 0,
-   "position": 48.6
+   "position": 49.1
+  },
+  {
+   "page": "https://www.goldtallyinternational.com/gold-market-report/2026-12-12/",
+   "clicks": 2,
+   "impressions": 58,
+   "ctr": 0.0345,
+   "position": 7.4
   },
   {
    "page": "https://www.goldtallyinternational.com/tools/gold-savings-planner/",
@@ -6225,11 +6232,18 @@
    "position": 18.7
   },
   {
-   "page": "https://www.goldtallyinternational.com/gold-market-report/2026-12-12/",
-   "clicks": 2,
+   "page": "https://www.goldtallyinternational.com/guides/how-to-divide-family-gold/",
+   "clicks": 1,
    "impressions": 57,
-   "ctr": 0.0351,
-   "position": 7.4
+   "ctr": 0.0175,
+   "position": 6.7
+  },
+  {
+   "page": "https://www.goldtallyinternational.com/gold-price/dkk/",
+   "clicks": 0,
+   "impressions": 57,
+   "ctr": 0,
+   "position": 51.8
   },
   {
    "page": "https://www.goldtallyinternational.com/guides/10k-gold-worth/",
@@ -6239,11 +6253,11 @@
    "position": 39.2
   },
   {
-   "page": "https://www.goldtallyinternational.com/guides/how-to-divide-family-gold/",
-   "clicks": 1,
+   "page": "https://www.goldtallyinternational.com/guides/18k-vs-14k-gold/",
+   "clicks": 0,
    "impressions": 56,
-   "ctr": 0.0179,
-   "position": 6.8
+   "ctr": 0,
+   "position": 19.6
   },
   {
    "page": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-the-philippines/",
@@ -6274,20 +6288,6 @@
    "position": 40.8
   },
   {
-   "page": "https://www.goldtallyinternational.com/guides/18k-vs-14k-gold/",
-   "clicks": 0,
-   "impressions": 54,
-   "ctr": 0,
-   "position": 20.0
-  },
-  {
-   "page": "https://www.goldtallyinternational.com/gold-price/dkk/",
-   "clicks": 0,
-   "impressions": 52,
-   "ctr": 0,
-   "position": 49.8
-  },
-  {
    "page": "https://www.goldtallyinternational.com/gold-market-report/2026-12-09/",
    "clicks": 0,
    "impressions": 50,
@@ -6295,18 +6295,25 @@
    "position": 9.3
   },
   {
+   "page": "https://www.goldtallyinternational.com/guides/topics/investing-in-gold/",
+   "clicks": 0,
+   "impressions": 50,
+   "ctr": 0,
+   "position": 16.4
+  },
+  {
    "page": "https://www.goldtallyinternational.com/silver-price/sgd/",
    "clicks": 0,
-   "impressions": 49,
+   "impressions": 50,
    "ctr": 0,
-   "position": 79.5
+   "position": 79.6
   },
   {
    "page": "https://www.goldtallyinternational.com/gold-price/qar/",
    "clicks": 0,
-   "impressions": 47,
+   "impressions": 48,
    "ctr": 0,
-   "position": 62.4
+   "position": 61.2
   },
   {
    "page": "https://www.goldtallyinternational.com/tools/karat-purity-converter/",
@@ -6316,11 +6323,11 @@
    "position": 31.6
   },
   {
-   "page": "https://www.goldtallyinternational.com/guides/topics/investing-in-gold/",
-   "clicks": 0,
-   "impressions": 45,
-   "ctr": 0,
-   "position": 17.4
+   "page": "https://www.goldtallyinternational.com/guides/gold-spot-price-explained/",
+   "clicks": 1,
+   "impressions": 44,
+   "ctr": 0.0227,
+   "position": 31.5
   },
   {
    "page": "https://www.goldtallyinternational.com/gold-market-report/2026-12-14/",
@@ -6335,13 +6342,6 @@
    "impressions": 44,
    "ctr": 0,
    "position": 82.4
-  },
-  {
-   "page": "https://www.goldtallyinternational.com/guides/gold-spot-price-explained/",
-   "clicks": 1,
-   "impressions": 43,
-   "ctr": 0.0233,
-   "position": 30.2
   },
   {
    "page": "https://www.goldtallyinternational.com/guides/gold-rate-in-abu-dhabi-today/",
@@ -6456,6 +6456,13 @@
    "position": 12.7
   },
   {
+   "page": "https://www.goldtallyinternational.com/bn/",
+   "clicks": 0,
+   "impressions": 27,
+   "ctr": 0,
+   "position": 16.5
+  },
+  {
    "page": "https://www.goldtallyinternational.com/tools/",
    "clicks": 0,
    "impressions": 27,
@@ -6468,6 +6475,13 @@
    "impressions": 26,
    "ctr": 0,
    "position": 21.7
+  },
+  {
+   "page": "https://www.goldtallyinternational.com/guides/gold-premium-over-spot/",
+   "clicks": 0,
+   "impressions": 26,
+   "ctr": 0,
+   "position": 27.3
   },
   {
    "page": "https://www.goldtallyinternational.com/gold-market-report/2026-12-07/",
@@ -6484,18 +6498,18 @@
    "position": 37.5
   },
   {
-   "page": "https://www.goldtallyinternational.com/guides/gold-premium-over-spot/",
-   "clicks": 0,
-   "impressions": 25,
-   "ctr": 0,
-   "position": 28.2
-  },
-  {
    "page": "https://www.goldtallyinternational.com/guides/how-to-sell-gold-safely/",
    "clicks": 0,
    "impressions": 25,
    "ctr": 0,
    "position": 21.6
+  },
+  {
+   "page": "https://www.goldtallyinternational.com/silver-price/php/",
+   "clicks": 0,
+   "impressions": 25,
+   "ctr": 0,
+   "position": 34.2
   },
   {
    "page": "https://www.goldtallyinternational.com/tools/gold-price-widget/",
@@ -6505,11 +6519,11 @@
    "position": 31.4
   },
   {
-   "page": "https://www.goldtallyinternational.com/bn/",
+   "page": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-dubai/",
    "clicks": 0,
    "impressions": 23,
    "ctr": 0,
-   "position": 18.1
+   "position": 12.5
   },
   {
    "page": "https://www.goldtallyinternational.com/guides/topics/buying-gold/",
@@ -6519,25 +6533,11 @@
    "position": 15.5
   },
   {
-   "page": "https://www.goldtallyinternational.com/silver-price/php/",
-   "clicks": 0,
-   "impressions": 23,
-   "ctr": 0,
-   "position": 36.4
-  },
-  {
    "page": "https://www.goldtallyinternational.com/guides/gold-rate-in-hyderabad-today/",
    "clicks": 0,
    "impressions": 22,
    "ctr": 0,
    "position": 27.9
-  },
-  {
-   "page": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-dubai/",
-   "clicks": 0,
-   "impressions": 22,
-   "ctr": 0,
-   "position": 12.6
   },
   {
    "page": "https://www.goldtallyinternational.com/guides/how-to-invest-in-gold-with-little-money/",
@@ -6568,6 +6568,13 @@
    "position": 21.1
   },
   {
+   "page": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-bars/",
+   "clicks": 0,
+   "impressions": 19,
+   "ctr": 0,
+   "position": 50.2
+  },
+  {
    "page": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-japan/",
    "clicks": 0,
    "impressions": 19,
@@ -6587,13 +6594,6 @@
    "impressions": 18,
    "ctr": 0.0556,
    "position": 34.4
-  },
-  {
-   "page": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-bars/",
-   "clicks": 0,
-   "impressions": 18,
-   "ctr": 0,
-   "position": 52.5
   },
   {
    "page": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-hong-kong/",
@@ -6652,18 +6652,18 @@
    "position": 19.9
   },
   {
+   "page": "https://www.goldtallyinternational.com/gold-price/bhd/",
+   "clicks": 0,
+   "impressions": 13,
+   "ctr": 0,
+   "position": 61.5
+  },
+  {
    "page": "https://www.goldtallyinternational.com/ar/gold-price/aed/",
    "clicks": 0,
    "impressions": 12,
    "ctr": 0,
    "position": 78.7
-  },
-  {
-   "page": "https://www.goldtallyinternational.com/gold-price/bhd/",
-   "clicks": 0,
-   "impressions": 12,
-   "ctr": 0,
-   "position": 57.3
   },
   {
    "page": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-egypt/",
@@ -6701,18 +6701,18 @@
    "position": 26.5
   },
   {
+   "page": "https://www.goldtallyinternational.com/alerts/",
+   "clicks": 0,
+   "impressions": 10,
+   "ctr": 0,
+   "position": 19.9
+  },
+  {
    "page": "https://www.goldtallyinternational.com/guides/how-to-track-the-gold-price/",
    "clicks": 0,
    "impressions": 10,
    "ctr": 0,
    "position": 9.1
-  },
-  {
-   "page": "https://www.goldtallyinternational.com/alerts/",
-   "clicks": 0,
-   "impressions": 9,
-   "ctr": 0,
-   "position": 19.4
   },
   {
    "page": "https://www.goldtallyinternational.com/gold-market-signal/",
@@ -6738,9 +6738,16 @@
   {
    "page": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-for-a-wedding/",
    "clicks": 0,
-   "impressions": 8,
+   "impressions": 9,
    "ctr": 0,
-   "position": 6.2
+   "position": 6.4
+  },
+  {
+   "page": "https://www.goldtallyinternational.com/tools/gold-price-on-a-date/",
+   "clicks": 0,
+   "impressions": 9,
+   "ctr": 0,
+   "position": 74
   },
   {
    "page": "https://www.goldtallyinternational.com/guides/how-to-pay-zakat-on-gold-business-stock/",
@@ -6769,13 +6776,6 @@
    "impressions": 7,
    "ctr": 0,
    "position": 76.4
-  },
-  {
-   "page": "https://www.goldtallyinternational.com/tools/gold-price-on-a-date/",
-   "clicks": 0,
-   "impressions": 7,
-   "ctr": 0,
-   "position": 70.9
   },
   {
    "page": "https://www.goldtallyinternational.com/about/",
@@ -6874,6 +6874,13 @@
    "impressions": 1,
    "ctr": 0,
    "position": 5
+  },
+  {
+   "page": "https://www.goldtallyinternational.com/ur/gold-price/pkr/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
   }
  ],
  "shared_queries_28d": [
@@ -6881,7 +6888,7 @@
    "query": "gold price for today",
    "page": "https://www.goldtallyinternational.com/gold-price/brl/",
    "clicks": 0,
-   "impressions": 8455,
+   "impressions": 8581,
    "ctr": 0,
    "position": 6.0
   },
@@ -6953,7 +6960,7 @@
    "query": "gold rate today",
    "page": "https://www.goldtallyinternational.com/gold-price/brl/",
    "clicks": 0,
-   "impressions": 4563,
+   "impressions": 4649,
    "ctr": 0,
    "position": 8.2
   },
@@ -7057,7 +7064,7 @@
    "query": "today gold rate",
    "page": "https://www.goldtallyinternational.com/gold-price/brl/",
    "clicks": 0,
-   "impressions": 3771,
+   "impressions": 3977,
    "ctr": 0,
    "position": 8.5
   },
@@ -7113,7 +7120,7 @@
    "query": "gold price today near tucson az",
    "page": "https://www.goldtallyinternational.com/gold-price/usd/",
    "clicks": 0,
-   "impressions": 1356,
+   "impressions": 1368,
    "ctr": 0,
    "position": 7.9
   },
@@ -7145,9 +7152,9 @@
    "query": "gold price",
    "page": "https://www.goldtallyinternational.com/gold-price/gbp/",
    "clicks": 0,
-   "impressions": 53,
+   "impressions": 54,
    "ctr": 0,
-   "position": 80.4
+   "position": 80.5
   },
   {
    "query": "gold price",
@@ -7263,6 +7270,14 @@
   },
   {
    "query": "gold price",
+   "page": "https://www.goldtallyinternational.com/gold-price/dkk/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 91
+  },
+  {
+   "query": "gold price",
    "page": "https://www.goldtallyinternational.com/gold-price/nzd/",
    "clicks": 0,
    "impressions": 1,
@@ -7281,7 +7296,7 @@
    "query": "gold price today",
    "page": "https://www.goldtallyinternational.com/gold-price/brl/",
    "clicks": 0,
-   "impressions": 454,
+   "impressions": 460,
    "ctr": 0,
    "position": 9.3
   },
@@ -7393,7 +7408,7 @@
    "query": "today gold rate 22 carat",
    "page": "https://www.goldtallyinternational.com/gold-price/brl/",
    "clicks": 0,
-   "impressions": 454,
+   "impressions": 467,
    "ctr": 0,
    "position": 6.3
   },
@@ -7417,9 +7432,9 @@
    "query": "gold price for today 24 carat",
    "page": "https://www.goldtallyinternational.com/gold-price/brl/",
    "clicks": 0,
-   "impressions": 245,
+   "impressions": 247,
    "ctr": 0,
-   "position": 6.5
+   "position": 6.6
   },
   {
    "query": "gold price for today 24 carat",
@@ -7457,7 +7472,7 @@
    "query": "gold price for today per gram",
    "page": "https://www.goldtallyinternational.com/gold-price/brl/",
    "clicks": 0,
-   "impressions": 198,
+   "impressions": 215,
    "ctr": 0,
    "position": 8.2
   },
@@ -7481,7 +7496,7 @@
    "query": "gold price today gram",
    "page": "https://www.goldtallyinternational.com/gold-price/brl/",
    "clicks": 0,
-   "impressions": 176,
+   "impressions": 184,
    "ctr": 0,
    "position": 8.5
   },
@@ -7505,9 +7520,9 @@
    "query": "gold price today per gram",
    "page": "https://www.goldtallyinternational.com/gold-price/brl/",
    "clicks": 0,
-   "impressions": 97,
+   "impressions": 122,
    "ctr": 0,
-   "position": 6.6
+   "position": 6.8
   },
   {
    "query": "gold price today per gram",
@@ -7545,9 +7560,9 @@
    "query": "gold price today per gram 14k",
    "page": "https://www.goldtallyinternational.com/gold-price/14k/",
    "clicks": 0,
-   "impressions": 66,
+   "impressions": 80,
    "ctr": 0,
-   "position": 7.4
+   "position": 7.5
   },
   {
    "query": "gold price today per gram 14k",
@@ -7593,9 +7608,9 @@
    "query": "buy gold",
    "page": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-singapore/",
    "clicks": 0,
-   "impressions": 46,
+   "impressions": 47,
    "ctr": 0,
-   "position": 52.8
+   "position": 51.9
   },
   {
    "query": "buy gold",
@@ -7689,9 +7704,9 @@
    "query": "gold prices",
    "page": "https://www.goldtallyinternational.com/gold-price/ngn/",
    "clicks": 0,
-   "impressions": 7,
+   "impressions": 8,
    "ctr": 0,
-   "position": 68.1
+   "position": 68.9
   },
   {
    "query": "gold prices",
@@ -7854,6 +7869,70 @@
    "position": 82.5
   },
   {
+   "query": "current gold price",
+   "page": "https://www.goldtallyinternational.com/gold-price/gbp/",
+   "clicks": 0,
+   "impressions": 16,
+   "ctr": 0,
+   "position": 80.4
+  },
+  {
+   "query": "current gold price",
+   "page": "https://www.goldtallyinternational.com/gold-price/aud/",
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 93.4
+  },
+  {
+   "query": "current gold price",
+   "page": "https://www.goldtallyinternational.com/gold-price/php/",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 7.7
+  },
+  {
+   "query": "current gold price",
+   "page": "https://www.goldtallyinternational.com/gold-price/brl/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 66.5
+  },
+  {
+   "query": "current gold price",
+   "page": "https://www.goldtallyinternational.com/gold-price/try/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 73.5
+  },
+  {
+   "query": "current gold price",
+   "page": "https://www.goldtallyinternational.com/bn/gold-price/bdt/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "query": "is gold taxable",
+   "page": "https://www.goldtallyinternational.com/guides/how-to-pay-tax-on-selling-gold-in-the-uk/",
+   "clicks": 0,
+   "impressions": 29,
+   "ctr": 0,
+   "position": 81.8
+  },
+  {
+   "query": "is gold taxable",
+   "page": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-the-uk/",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 76.7
+  },
+  {
    "query": "14k gold price",
    "page": "https://www.goldtallyinternational.com/gold-price/sgd/",
    "clicks": 0,
@@ -7910,68 +7989,28 @@
    "position": 65
   },
   {
-   "query": "current gold price",
-   "page": "https://www.goldtallyinternational.com/gold-price/gbp/",
+   "query": "buying gold",
+   "page": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-nigeria/",
    "clicks": 0,
-   "impressions": 15,
+   "impressions": 24,
    "ctr": 0,
-   "position": 80.5
+   "position": 46.2
   },
   {
-   "query": "current gold price",
-   "page": "https://www.goldtallyinternational.com/gold-price/aud/",
+   "query": "buying gold",
+   "page": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-saudi-arabia/",
    "clicks": 0,
-   "impressions": 8,
+   "impressions": 6,
    "ctr": 0,
-   "position": 93.4
+   "position": 23.2
   },
   {
-   "query": "current gold price",
-   "page": "https://www.goldtallyinternational.com/gold-price/php/",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 7.7
-  },
-  {
-   "query": "current gold price",
-   "page": "https://www.goldtallyinternational.com/gold-price/brl/",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 66.5
-  },
-  {
-   "query": "current gold price",
-   "page": "https://www.goldtallyinternational.com/gold-price/try/",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 73.5
-  },
-  {
-   "query": "current gold price",
-   "page": "https://www.goldtallyinternational.com/bn/gold-price/bdt/",
+   "query": "buying gold",
+   "page": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-germany/",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 10
-  },
-  {
-   "query": "is gold taxable",
-   "page": "https://www.goldtallyinternational.com/guides/how-to-pay-tax-on-selling-gold-in-the-uk/",
-   "clicks": 0,
-   "impressions": 28,
-   "ctr": 0,
-   "position": 81.2
-  },
-  {
-   "query": "is gold taxable",
-   "page": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-the-uk/",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 76.7
+   "position": 30
   },
   {
    "query": "do you pay tax on gold uk",
@@ -8070,36 +8109,12 @@
    "position": 9
   },
   {
-   "query": "buying gold",
-   "page": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-nigeria/",
-   "clicks": 0,
-   "impressions": 21,
-   "ctr": 0,
-   "position": 47.4
-  },
-  {
-   "query": "buying gold",
-   "page": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-saudi-arabia/",
-   "clicks": 0,
-   "impressions": 6,
-   "ctr": 0,
-   "position": 23.2
-  },
-  {
-   "query": "buying gold",
-   "page": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-germany/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 30
-  },
-  {
    "query": "how to buy gold",
    "page": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-nigeria/",
    "clicks": 0,
-   "impressions": 22,
+   "impressions": 24,
    "ctr": 0,
-   "position": 64.5
+   "position": 65.2
   },
   {
    "query": "how to buy gold",
@@ -8137,9 +8152,9 @@
    "query": "where to buy gold",
    "page": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-nigeria/",
    "clicks": 0,
-   "impressions": 25,
+   "impressions": 27,
    "ctr": 0,
-   "position": 64.8
+   "position": 64.4
   },
   {
    "query": "where to buy gold",
@@ -8318,6 +8333,22 @@
    "position": 64
   },
   {
+   "query": "how to invest in gold",
+   "page": "https://www.goldtallyinternational.com/guides/how-to-invest-in-gold/",
+   "clicks": 0,
+   "impressions": 17,
+   "ctr": 0,
+   "position": 50.9
+  },
+  {
+   "query": "how to invest in gold",
+   "page": "https://www.goldtallyinternational.com/guides/topics/investing-in-gold/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 4.5
+  },
+  {
    "query": "is gold tax free in the uk",
    "page": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-the-uk/",
    "clicks": 0,
@@ -8334,28 +8365,12 @@
    "position": 88.2
   },
   {
-   "query": "how to invest in gold",
-   "page": "https://www.goldtallyinternational.com/guides/how-to-invest-in-gold/",
-   "clicks": 0,
-   "impressions": 17,
-   "ctr": 0,
-   "position": 50.9
-  },
-  {
-   "query": "how to invest in gold",
-   "page": "https://www.goldtallyinternational.com/guides/topics/investing-in-gold/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 4
-  },
-  {
    "query": "price of gold today",
    "page": "https://www.goldtallyinternational.com/gold-price/gbp/",
    "clicks": 0,
-   "impressions": 11,
+   "impressions": 12,
    "ctr": 0,
-   "position": 90.3
+   "position": 89.9
   },
   {
    "query": "price of gold today",
@@ -8406,6 +8421,22 @@
    "position": 82
   },
   {
+   "query": "gst on gold",
+   "page": "https://www.goldtallyinternational.com/guides/how-to-pay-tax-on-selling-gold-in-the-uk/",
+   "clicks": 0,
+   "impressions": 10,
+   "ctr": 0,
+   "position": 87
+  },
+  {
+   "query": "gst on gold",
+   "page": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-the-uk/",
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 41.2
+  },
+  {
    "query": "silver price today",
    "page": "https://www.goldtallyinternational.com/silver-price/usd/",
    "clicks": 0,
@@ -8452,22 +8483,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 91
-  },
-  {
-   "query": "gst on gold",
-   "page": "https://www.goldtallyinternational.com/guides/how-to-pay-tax-on-selling-gold-in-the-uk/",
-   "clicks": 0,
-   "impressions": 9,
-   "ctr": 0,
-   "position": 86.3
-  },
-  {
-   "query": "gst on gold",
-   "page": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-the-uk/",
-   "clicks": 0,
-   "impressions": 8,
-   "ctr": 0,
-   "position": 41.2
   },
   {
    "query": "selling gold price",
@@ -8566,6 +8581,22 @@
    "position": 74
   },
   {
+   "query": "do you pay tax on gold investments",
+   "page": "https://www.goldtallyinternational.com/guides/how-to-pay-tax-on-selling-gold-in-the-uk/",
+   "clicks": 0,
+   "impressions": 11,
+   "ctr": 0,
+   "position": 90.2
+  },
+  {
+   "query": "do you pay tax on gold investments",
+   "page": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-the-uk/",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 75
+  },
+  {
    "query": "gold value",
    "page": "https://www.goldtallyinternational.com/gold-price/nzd/",
    "clicks": 0,
@@ -8630,20 +8661,20 @@
    "position": 79
   },
   {
-   "query": "do you pay tax on gold investments",
-   "page": "https://www.goldtallyinternational.com/guides/how-to-pay-tax-on-selling-gold-in-the-uk/",
+   "query": "gold investment",
+   "page": "https://www.goldtallyinternational.com/guides/topics/investing-in-gold/",
    "clicks": 0,
    "impressions": 10,
    "ctr": 0,
-   "position": 91.1
+   "position": 8
   },
   {
-   "query": "do you pay tax on gold investments",
-   "page": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-the-uk/",
+   "query": "gold investment",
+   "page": "https://www.goldtallyinternational.com/guides/how-to-invest-in-gold/",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 3,
    "ctr": 0,
-   "position": 75
+   "position": 51.7
   },
   {
    "query": "gold price today 14k",
@@ -8838,22 +8869,6 @@
    "position": 74.7
   },
   {
-   "query": "gold investment",
-   "page": "https://www.goldtallyinternational.com/guides/topics/investing-in-gold/",
-   "clicks": 0,
-   "impressions": 9,
-   "ctr": 0,
-   "position": 8.4
-  },
-  {
-   "query": "gold investment",
-   "page": "https://www.goldtallyinternational.com/guides/how-to-invest-in-gold/",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 51.7
-  },
-  {
    "query": "is gold subject to capital gains tax",
    "page": "https://www.goldtallyinternational.com/guides/how-to-pay-tax-on-selling-gold-in-the-uk/",
    "clicks": 0,
@@ -8868,6 +8883,22 @@
    "impressions": 1,
    "ctr": 0,
    "position": 56
+  },
+  {
+   "query": "trade in gold",
+   "page": "https://www.goldtallyinternational.com/guides/how-to-sell-gold-in-the-uk/",
+   "clicks": 0,
+   "impressions": 10,
+   "ctr": 0,
+   "position": 78.5
+  },
+  {
+   "query": "trade in gold",
+   "page": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-nigeria/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 74
   },
   {
    "query": "10 tola gold price",
@@ -8900,22 +8931,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 69
-  },
-  {
-   "query": "trade in gold",
-   "page": "https://www.goldtallyinternational.com/guides/how-to-sell-gold-in-the-uk/",
-   "clicks": 0,
-   "impressions": 9,
-   "ctr": 0,
-   "position": 76
-  },
-  {
-   "query": "trade in gold",
-   "page": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-nigeria/",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 74
   },
   {
    "query": "1 gram of 24k gold price today",
@@ -9958,6 +9973,22 @@
    "position": 100
   },
   {
+   "query": "gold investment account",
+   "page": "https://www.goldtallyinternational.com/guides/topics/investing-in-gold/",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 7.8
+  },
+  {
+   "query": "gold investment account",
+   "page": "https://www.goldtallyinternational.com/guides/how-to-invest-in-gold/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 72
+  },
+  {
    "query": "gold market price",
    "page": "https://www.goldtallyinternational.com/gold-price/lkr/",
    "clicks": 0,
@@ -10052,30 +10083,6 @@
    "impressions": 5,
    "ctr": 0,
    "position": 78.4
-  },
-  {
-   "query": "how to sell gold",
-   "page": "https://www.goldtallyinternational.com/guides/how-to-sell-gold-in-the-usa/",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 72.5
-  },
-  {
-   "query": "is gold cheap in dubai",
-   "page": "https://www.goldtallyinternational.com/guides/is-gold-cheaper-in-dubai/",
-   "clicks": 0,
-   "impressions": 6,
-   "ctr": 0,
-   "position": 35.2
-  },
-  {
-   "query": "is gold cheap in dubai",
-   "page": "https://www.goldtallyinternational.com/tools/dubai-vs-home-gold-price/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 47
   }
  ],
  "page_top_queries_28d": {
@@ -10084,7 +10091,7 @@
     "query": "gold price for today",
     "page": "https://www.goldtallyinternational.com/gold-price/brl/",
     "clicks": 0,
-    "impressions": 8455,
+    "impressions": 8581,
     "ctr": 0,
     "position": 6.0
    },
@@ -10092,7 +10099,7 @@
     "query": "gold rate today",
     "page": "https://www.goldtallyinternational.com/gold-price/brl/",
     "clicks": 0,
-    "impressions": 4563,
+    "impressions": 4649,
     "ctr": 0,
     "position": 8.2
    },
@@ -10100,39 +10107,39 @@
     "query": "today gold rate",
     "page": "https://www.goldtallyinternational.com/gold-price/brl/",
     "clicks": 0,
-    "impressions": 3771,
+    "impressions": 3977,
     "ctr": 0,
     "position": 8.5
-   },
-   {
-    "query": "gold price today",
-    "page": "https://www.goldtallyinternational.com/gold-price/brl/",
-    "clicks": 0,
-    "impressions": 454,
-    "ctr": 0,
-    "position": 9.3
    },
    {
     "query": "today gold rate 22 carat",
     "page": "https://www.goldtallyinternational.com/gold-price/brl/",
     "clicks": 0,
-    "impressions": 454,
+    "impressions": 467,
     "ctr": 0,
     "position": 6.3
+   },
+   {
+    "query": "gold price today",
+    "page": "https://www.goldtallyinternational.com/gold-price/brl/",
+    "clicks": 0,
+    "impressions": 460,
+    "ctr": 0,
+    "position": 9.3
    },
    {
     "query": "gold price for today 24 carat",
     "page": "https://www.goldtallyinternational.com/gold-price/brl/",
     "clicks": 0,
-    "impressions": 245,
+    "impressions": 247,
     "ctr": 0,
-    "position": 6.5
+    "position": 6.6
    },
    {
     "query": "gold price for today per gram",
     "page": "https://www.goldtallyinternational.com/gold-price/brl/",
     "clicks": 0,
-    "impressions": 198,
+    "impressions": 215,
     "ctr": 0,
     "position": 8.2
    },
@@ -10140,7 +10147,7 @@
     "query": "gold price today gram",
     "page": "https://www.goldtallyinternational.com/gold-price/brl/",
     "clicks": 0,
-    "impressions": 176,
+    "impressions": 184,
     "ctr": 0,
     "position": 8.5
    }
@@ -10150,7 +10157,7 @@
     "query": "gold price today near tucson az",
     "page": "https://www.goldtallyinternational.com/gold-price/usd/",
     "clicks": 0,
-    "impressions": 1356,
+    "impressions": 1368,
     "ctr": 0,
     "position": 7.9
    },
@@ -10414,9 +10421,9 @@
     "query": "gold price",
     "page": "https://www.goldtallyinternational.com/gold-price/gbp/",
     "clicks": 0,
-    "impressions": 53,
+    "impressions": 54,
     "ctr": 0,
-    "position": 80.4
+    "position": 80.5
    },
    {
     "query": "سعر الذهب اليوم",
@@ -10430,9 +10437,9 @@
     "query": "english gold",
     "page": "https://www.goldtallyinternational.com/gold-price/gbp/",
     "clicks": 0,
-    "impressions": 21,
+    "impressions": 22,
     "ctr": 0,
-    "position": 80.6
+    "position": 81.2
    },
    {
     "query": "gold prices today",
@@ -10454,9 +10461,9 @@
     "query": "current gold price",
     "page": "https://www.goldtallyinternational.com/gold-price/gbp/",
     "clicks": 0,
-    "impressions": 15,
+    "impressions": 16,
     "ctr": 0,
-    "position": 80.5
+    "position": 80.4
    },
    {
     "query": "what is the price of gold today",
@@ -10467,12 +10474,12 @@
     "position": 82.4
    },
    {
-    "query": "gold spot price uk",
+    "query": "price of gold today",
     "page": "https://www.goldtallyinternational.com/gold-price/gbp/",
     "clicks": 0,
-    "impressions": 11,
+    "impressions": 12,
     "ctr": 0,
-    "position": 81
+    "position": 89.9
    }
   ],
   "https://www.goldtallyinternational.com/guides/bringing-gold-to-india-from-abroad/": [
@@ -10562,9 +10569,9 @@
     "query": "916 gold carat",
     "page": "https://www.goldtallyinternational.com/guides/what-is-916-gold/",
     "clicks": 0,
-    "impressions": 42,
+    "impressions": 44,
     "ctr": 0,
-    "position": 74
+    "position": 75.5
    },
    {
     "query": "what is 916 gold",
@@ -10678,9 +10685,9 @@
     "query": "1 kilo gold bar",
     "page": "https://www.goldtallyinternational.com/guides/how-to-buy-1-kg-gold-bar/",
     "clicks": 0,
-    "impressions": 45,
+    "impressions": 46,
     "ctr": 0,
-    "position": 73.6
+    "position": 74.1
    },
    {
     "query": "1kg gold bar",
@@ -10752,9 +10759,9 @@
     "query": "storing gold",
     "page": "https://www.goldtallyinternational.com/guides/how-to-store-gold-safely/",
     "clicks": 0,
-    "impressions": 18,
+    "impressions": 19,
     "ctr": 0,
-    "position": 61.8
+    "position": 63.5
    },
    {
     "query": "safe deposit box for gold",
@@ -10929,12 +10936,12 @@
     "position": 10
    },
    {
-    "query": "how many grams gold allowed in airport",
+    "query": "dubai se kitna gold la sakte hai price",
     "page": "https://www.goldtallyinternational.com/guides/dubai-gold-customs-allowance/",
     "clicks": 0,
     "impressions": 2,
     "ctr": 0,
-    "position": 6.5
+    "position": 11.5
    }
   ],
   "https://www.goldtallyinternational.com/gold-price/inr/": [
@@ -11082,9 +11089,9 @@
     "query": "is gold taxable",
     "page": "https://www.goldtallyinternational.com/guides/how-to-pay-tax-on-selling-gold-in-the-uk/",
     "clicks": 0,
-    "impressions": 28,
+    "impressions": 29,
     "ctr": 0,
-    "position": 81.2
+    "position": 81.8
    },
    {
     "query": "do you pay tax on selling gold",
@@ -11214,17 +11221,17 @@
     "query": "how to clean gold jewellery at home",
     "page": "https://www.goldtallyinternational.com/guides/how-to-clean-gold-jewellery/",
     "clicks": 0,
-    "impressions": 38,
+    "impressions": 39,
     "ctr": 0,
-    "position": 77.3
+    "position": 77
    },
    {
     "query": "how to clean a gold bracelet",
     "page": "https://www.goldtallyinternational.com/guides/how-to-clean-gold-jewellery/",
     "clicks": 0,
-    "impressions": 29,
+    "impressions": 32,
     "ctr": 0,
-    "position": 92.9
+    "position": 93.2
    },
    {
     "query": "gold cleaning",
@@ -11272,9 +11279,9 @@
     "query": "buying gold in saudi arabia",
     "page": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-saudi-arabia/",
     "clicks": 0,
-    "impressions": 18,
+    "impressions": 19,
     "ctr": 0,
-    "position": 39.8
+    "position": 39.7
    },
    {
     "query": "vat on gold in saudi arabia",
@@ -11668,9 +11675,9 @@
     "query": "zlato euro",
     "page": "https://www.goldtallyinternational.com/gold-price/eur/",
     "clicks": 0,
-    "impressions": 32,
+    "impressions": 33,
     "ctr": 0,
-    "position": 65.4
+    "position": 65.6
    },
    {
     "query": "euro gold",
@@ -11808,9 +11815,9 @@
     "query": "australian dollar gold price",
     "page": "https://www.goldtallyinternational.com/gold-price/aud/",
     "clicks": 0,
-    "impressions": 17,
+    "impressions": 18,
     "ctr": 0,
-    "position": 72.1
+    "position": 72.2
    },
    {
     "query": "gold aud",
@@ -11985,12 +11992,12 @@
     "position": 71.5
    },
    {
-    "query": "8133 tons of gold worth",
+    "query": "417 gold value",
     "page": "https://www.goldtallyinternational.com/tools/gold-value-calculator/",
     "clicks": 0,
     "impressions": 2,
     "ctr": 0,
-    "position": 71.5
+    "position": 56.5
    }
   ],
   "https://www.goldtallyinternational.com/guides/white-gold-vs-yellow-gold/": [
@@ -12038,9 +12045,9 @@
     "query": "white gold vs yellow gold price",
     "page": "https://www.goldtallyinternational.com/guides/white-gold-vs-yellow-gold/",
     "clicks": 0,
-    "impressions": 7,
+    "impressions": 8,
     "ctr": 0,
-    "position": 51.7
+    "position": 54.5
    },
    {
     "query": "gold vs white gold price",
@@ -12130,9 +12137,9 @@
     "query": "selling gold",
     "page": "https://www.goldtallyinternational.com/guides/how-to-sell-gold-in-the-uk/",
     "clicks": 0,
-    "impressions": 49,
+    "impressions": 51,
     "ctr": 0,
-    "position": 61.2
+    "position": 62.4
    },
    {
     "query": "tax on selling gold uk",
@@ -12143,20 +12150,20 @@
     "position": 86.7
    },
    {
+    "query": "trade in gold",
+    "page": "https://www.goldtallyinternational.com/guides/how-to-sell-gold-in-the-uk/",
+    "clicks": 0,
+    "impressions": 10,
+    "ctr": 0,
+    "position": 78.5
+   },
+   {
     "query": "sell gold uk",
     "page": "https://www.goldtallyinternational.com/guides/how-to-sell-gold-in-the-uk/",
     "clicks": 0,
     "impressions": 9,
     "ctr": 0,
     "position": 83.6
-   },
-   {
-    "query": "trade in gold",
-    "page": "https://www.goldtallyinternational.com/guides/how-to-sell-gold-in-the-uk/",
-    "clicks": 0,
-    "impressions": 9,
-    "ctr": 0,
-    "position": 76
    },
    {
     "query": "i want to sell gold",
@@ -12189,6 +12196,72 @@
     "impressions": 5,
     "ctr": 0,
     "position": 78.4
+   }
+  ],
+  "https://www.goldtallyinternational.com/guides/scrap-gold-explained/": [
+   {
+    "query": "what is scrap gold",
+    "page": "https://www.goldtallyinternational.com/guides/scrap-gold-explained/",
+    "clicks": 0,
+    "impressions": 40,
+    "ctr": 0,
+    "position": 89.8
+   },
+   {
+    "query": "scrap gold",
+    "page": "https://www.goldtallyinternational.com/guides/scrap-gold-explained/",
+    "clicks": 0,
+    "impressions": 38,
+    "ctr": 0,
+    "position": 76.2
+   },
+   {
+    "query": "how much is scrap gold worth",
+    "page": "https://www.goldtallyinternational.com/guides/scrap-gold-explained/",
+    "clicks": 0,
+    "impressions": 35,
+    "ctr": 0,
+    "position": 84.1
+   },
+   {
+    "query": "how to value scrap gold",
+    "page": "https://www.goldtallyinternational.com/guides/scrap-gold-explained/",
+    "clicks": 0,
+    "impressions": 28,
+    "ctr": 0,
+    "position": 77.2
+   },
+   {
+    "query": "is unwanted gold worth alot",
+    "page": "https://www.goldtallyinternational.com/guides/scrap-gold-explained/",
+    "clicks": 0,
+    "impressions": 11,
+    "ctr": 0,
+    "position": 86.4
+   },
+   {
+    "query": "scrap gold cost",
+    "page": "https://www.goldtallyinternational.com/guides/scrap-gold-explained/",
+    "clicks": 0,
+    "impressions": 11,
+    "ctr": 0,
+    "position": 19.9
+   },
+   {
+    "query": "scrap gold price",
+    "page": "https://www.goldtallyinternational.com/guides/scrap-gold-explained/",
+    "clicks": 0,
+    "impressions": 6,
+    "ctr": 0,
+    "position": 50.8
+   },
+   {
+    "query": "gold scrap",
+    "page": "https://www.goldtallyinternational.com/guides/scrap-gold-explained/",
+    "clicks": 0,
+    "impressions": 5,
+    "ctr": 0,
+    "position": 39.4
    }
   ],
   "https://www.goldtallyinternational.com/guides/gold-rate-in-kolkata-today/": [
@@ -12257,72 +12330,6 @@
     "position": 29
    }
   ],
-  "https://www.goldtallyinternational.com/guides/scrap-gold-explained/": [
-   {
-    "query": "what is scrap gold",
-    "page": "https://www.goldtallyinternational.com/guides/scrap-gold-explained/",
-    "clicks": 0,
-    "impressions": 40,
-    "ctr": 0,
-    "position": 89.8
-   },
-   {
-    "query": "scrap gold",
-    "page": "https://www.goldtallyinternational.com/guides/scrap-gold-explained/",
-    "clicks": 0,
-    "impressions": 37,
-    "ctr": 0,
-    "position": 75.7
-   },
-   {
-    "query": "how much is scrap gold worth",
-    "page": "https://www.goldtallyinternational.com/guides/scrap-gold-explained/",
-    "clicks": 0,
-    "impressions": 35,
-    "ctr": 0,
-    "position": 84.1
-   },
-   {
-    "query": "how to value scrap gold",
-    "page": "https://www.goldtallyinternational.com/guides/scrap-gold-explained/",
-    "clicks": 0,
-    "impressions": 28,
-    "ctr": 0,
-    "position": 77.2
-   },
-   {
-    "query": "is unwanted gold worth alot",
-    "page": "https://www.goldtallyinternational.com/guides/scrap-gold-explained/",
-    "clicks": 0,
-    "impressions": 11,
-    "ctr": 0,
-    "position": 86.4
-   },
-   {
-    "query": "scrap gold cost",
-    "page": "https://www.goldtallyinternational.com/guides/scrap-gold-explained/",
-    "clicks": 0,
-    "impressions": 11,
-    "ctr": 0,
-    "position": 19.9
-   },
-   {
-    "query": "scrap gold price",
-    "page": "https://www.goldtallyinternational.com/guides/scrap-gold-explained/",
-    "clicks": 0,
-    "impressions": 6,
-    "ctr": 0,
-    "position": 50.8
-   },
-   {
-    "query": "gold scrap",
-    "page": "https://www.goldtallyinternational.com/guides/scrap-gold-explained/",
-    "clicks": 0,
-    "impressions": 5,
-    "ctr": 0,
-    "position": 39.4
-   }
-  ],
   "https://www.goldtallyinternational.com/guides/how-to-sell-gold-in-the-usa/": [
    {
     "query": "can i sell my gold",
@@ -12349,28 +12356,28 @@
     "position": 83.1
    },
    {
+    "query": "best state to sell gold",
+    "page": "https://www.goldtallyinternational.com/guides/how-to-sell-gold-in-the-usa/",
+    "clicks": 0,
+    "impressions": 12,
+    "ctr": 0,
+    "position": 38.1
+   },
+   {
+    "query": "can we sell gold in usa",
+    "page": "https://www.goldtallyinternational.com/guides/how-to-sell-gold-in-the-usa/",
+    "clicks": 0,
+    "impressions": 12,
+    "ctr": 0,
+    "position": 46.8
+   },
+   {
     "query": "how much does it cost to sell gold",
     "page": "https://www.goldtallyinternational.com/guides/how-to-sell-gold-in-the-usa/",
     "clicks": 0,
     "impressions": 12,
     "ctr": 0,
     "position": 75.6
-   },
-   {
-    "query": "best state to sell gold",
-    "page": "https://www.goldtallyinternational.com/guides/how-to-sell-gold-in-the-usa/",
-    "clicks": 0,
-    "impressions": 11,
-    "ctr": 0,
-    "position": 34.5
-   },
-   {
-    "query": "can we sell gold in usa",
-    "page": "https://www.goldtallyinternational.com/guides/how-to-sell-gold-in-the-usa/",
-    "clicks": 0,
-    "impressions": 11,
-    "ctr": 0,
-    "position": 48.4
    },
    {
     "query": "cost to sell gold",
@@ -12387,6 +12394,72 @@
     "impressions": 9,
     "ctr": 0,
     "position": 62.3
+   }
+  ],
+  "https://www.goldtallyinternational.com/guides/magnet-test-for-gold/": [
+   {
+    "query": "how to tell if gold is real using a magnet",
+    "page": "https://www.goldtallyinternational.com/guides/magnet-test-for-gold/",
+    "clicks": 0,
+    "impressions": 79,
+    "ctr": 0,
+    "position": 82.3
+   },
+   {
+    "query": "is gold magnetic",
+    "page": "https://www.goldtallyinternational.com/guides/magnet-test-for-gold/",
+    "clicks": 0,
+    "impressions": 8,
+    "ctr": 0,
+    "position": 94
+   },
+   {
+    "query": "does gold stick to a magnet",
+    "page": "https://www.goldtallyinternational.com/guides/magnet-test-for-gold/",
+    "clicks": 0,
+    "impressions": 5,
+    "ctr": 0,
+    "position": 70.4
+   },
+   {
+    "query": "magnet test for gold",
+    "page": "https://www.goldtallyinternational.com/guides/magnet-test-for-gold/",
+    "clicks": 0,
+    "impressions": 4,
+    "ctr": 0,
+    "position": 74.8
+   },
+   {
+    "query": "does 22k gold attract magnet",
+    "page": "https://www.goldtallyinternational.com/guides/magnet-test-for-gold/",
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 7.3
+   },
+   {
+    "query": "does real gold stick to a magnet",
+    "page": "https://www.goldtallyinternational.com/guides/magnet-test-for-gold/",
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 79.3
+   },
+   {
+    "query": "gold magnet test",
+    "page": "https://www.goldtallyinternational.com/guides/magnet-test-for-gold/",
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 73.7
+   },
+   {
+    "query": "is gold attracted to magnets",
+    "page": "https://www.goldtallyinternational.com/guides/magnet-test-for-gold/",
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 81
    }
   ],
   "https://www.goldtallyinternational.com/guides/bringing-gold-to-pakistan/": [
@@ -12519,72 +12592,6 @@
     "impressions": 2,
     "ctr": 0,
     "position": 29
-   }
-  ],
-  "https://www.goldtallyinternational.com/guides/magnet-test-for-gold/": [
-   {
-    "query": "how to tell if gold is real using a magnet",
-    "page": "https://www.goldtallyinternational.com/guides/magnet-test-for-gold/",
-    "clicks": 0,
-    "impressions": 72,
-    "ctr": 0,
-    "position": 82.1
-   },
-   {
-    "query": "is gold magnetic",
-    "page": "https://www.goldtallyinternational.com/guides/magnet-test-for-gold/",
-    "clicks": 0,
-    "impressions": 8,
-    "ctr": 0,
-    "position": 94
-   },
-   {
-    "query": "does gold stick to a magnet",
-    "page": "https://www.goldtallyinternational.com/guides/magnet-test-for-gold/",
-    "clicks": 0,
-    "impressions": 5,
-    "ctr": 0,
-    "position": 70.4
-   },
-   {
-    "query": "magnet test for gold",
-    "page": "https://www.goldtallyinternational.com/guides/magnet-test-for-gold/",
-    "clicks": 0,
-    "impressions": 4,
-    "ctr": 0,
-    "position": 74.8
-   },
-   {
-    "query": "does 22k gold attract magnet",
-    "page": "https://www.goldtallyinternational.com/guides/magnet-test-for-gold/",
-    "clicks": 0,
-    "impressions": 3,
-    "ctr": 0,
-    "position": 7.3
-   },
-   {
-    "query": "does real gold stick to a magnet",
-    "page": "https://www.goldtallyinternational.com/guides/magnet-test-for-gold/",
-    "clicks": 0,
-    "impressions": 3,
-    "ctr": 0,
-    "position": 79.3
-   },
-   {
-    "query": "gold magnet test",
-    "page": "https://www.goldtallyinternational.com/guides/magnet-test-for-gold/",
-    "clicks": 0,
-    "impressions": 3,
-    "ctr": 0,
-    "position": 73.7
-   },
-   {
-    "query": "is gold attracted to magnets",
-    "page": "https://www.goldtallyinternational.com/guides/magnet-test-for-gold/",
-    "clicks": 0,
-    "impressions": 3,
-    "ctr": 0,
-    "position": 81
    }
   ],
   "https://www.goldtallyinternational.com/gold-price/egp/": [
@@ -12724,114 +12731,114 @@
   {
    "country": "bra",
    "clicks": 0,
-   "impressions": 19526,
+   "impressions": 20018,
    "ctr": 0,
    "position": 7.9
   },
   {
    "country": "usa",
    "clicks": 2,
-   "impressions": 5491,
+   "impressions": 5567,
    "ctr": 0.0004,
-   "position": 38.6
+   "position": 38.8
   },
   {
    "country": "gbr",
    "clicks": 5,
-   "impressions": 3983,
-   "ctr": 0.0013,
-   "position": 63.6
+   "impressions": 4015,
+   "ctr": 0.0012,
+   "position": 63.8
   },
   {
    "country": "ind",
    "clicks": 7,
-   "impressions": 2999,
+   "impressions": 3021,
    "ctr": 0.0023,
-   "position": 34.9
+   "position": 35.0
   },
   {
    "country": "bgd",
    "clicks": 13,
-   "impressions": 2348,
+   "impressions": 2363,
    "ctr": 0.0055,
    "position": 11.5
   },
   {
    "country": "are",
    "clicks": 4,
-   "impressions": 1403,
-   "ctr": 0.0029,
-   "position": 41.8
+   "impressions": 1411,
+   "ctr": 0.0028,
+   "position": 41.7
   },
   {
    "country": "sgp",
    "clicks": 0,
-   "impressions": 1329,
+   "impressions": 1335,
    "ctr": 0,
-   "position": 48.2
+   "position": 48.3
   },
   {
    "country": "phl",
    "clicks": 0,
-   "impressions": 1249,
+   "impressions": 1252,
    "ctr": 0,
    "position": 11.2
   },
   {
    "country": "aus",
    "clicks": 5,
-   "impressions": 830,
+   "impressions": 833,
    "ctr": 0.006,
    "position": 48.5
   },
   {
    "country": "pak",
    "clicks": 1,
-   "impressions": 813,
+   "impressions": 817,
    "ctr": 0.0012,
-   "position": 31.3
+   "position": 31.1
   },
   {
    "country": "can",
    "clicks": 1,
-   "impressions": 776,
+   "impressions": 780,
    "ctr": 0.0013,
-   "position": 39.0
+   "position": 38.9
   },
   {
    "country": "sau",
    "clicks": 3,
-   "impressions": 617,
-   "ctr": 0.0049,
-   "position": 29.2
+   "impressions": 620,
+   "ctr": 0.0048,
+   "position": 29.1
   },
   {
    "country": "tur",
    "clicks": 5,
-   "impressions": 506,
+   "impressions": 507,
    "ctr": 0.0099,
-   "position": 36.2
+   "position": 36.3
   },
   {
    "country": "lka",
    "clicks": 2,
-   "impressions": 481,
-   "ctr": 0.0042,
-   "position": 68.3
+   "impressions": 496,
+   "ctr": 0.004,
+   "position": 68.8
   },
   {
    "country": "hkg",
    "clicks": 0,
-   "impressions": 433,
+   "impressions": 434,
    "ctr": 0,
-   "position": 33.1
+   "position": 33.0
   },
   {
    "country": "egy",
    "clicks": 2,
-   "impressions": 419,
+   "impressions": 420,
    "ctr": 0.0048,
-   "position": 24.5
+   "position": 24.4
   },
   {
    "country": "mys",
@@ -12843,9 +12850,9 @@
   {
    "country": "nga",
    "clicks": 1,
-   "impressions": 375,
-   "ctr": 0.0027,
-   "position": 35.1
+   "impressions": 387,
+   "ctr": 0.0026,
+   "position": 35.9
   },
   {
    "country": "zaf",
@@ -12857,23 +12864,23 @@
   {
    "country": "deu",
    "clicks": 0,
-   "impressions": 276,
+   "impressions": 277,
    "ctr": 0,
-   "position": 32.3
+   "position": 32.6
   },
   {
    "country": "jpn",
    "clicks": 0,
-   "impressions": 269,
+   "impressions": 270,
    "ctr": 0,
    "position": 12.0
   },
   {
    "country": "nzl",
    "clicks": 0,
-   "impressions": 267,
+   "impressions": 268,
    "ctr": 0,
-   "position": 48.2
+   "position": 48.0
   },
   {
    "country": "ken",
@@ -12883,6 +12890,13 @@
    "position": 23.1
   },
   {
+   "country": "nld",
+   "clicks": 0,
+   "impressions": 230,
+   "ctr": 0,
+   "position": 30.9
+  },
+  {
    "country": "arg",
    "clicks": 0,
    "impressions": 227,
@@ -12890,18 +12904,11 @@
    "position": 28.1
   },
   {
-   "country": "nld",
-   "clicks": 0,
-   "impressions": 224,
-   "ctr": 0,
-   "position": 30.4
-  },
-  {
    "country": "tha",
    "clicks": 1,
-   "impressions": 201,
+   "impressions": 202,
    "ctr": 0.005,
-   "position": 27.0
+   "position": 27.3
   },
   {
    "country": "mex",
@@ -12927,23 +12934,23 @@
   {
    "country": "isr",
    "clicks": 1,
-   "impressions": 121,
-   "ctr": 0.0083,
-   "position": 50.3
+   "impressions": 123,
+   "ctr": 0.0081,
+   "position": 50.9
   },
   {
    "country": "swe",
    "clicks": 0,
-   "impressions": 119,
+   "impressions": 123,
    "ctr": 0,
-   "position": 42.9
+   "position": 44.2
   },
   {
    "country": "svn",
    "clicks": 0,
-   "impressions": 103,
+   "impressions": 104,
    "ctr": 0,
-   "position": 58.4
+   "position": 58.5
   },
   {
    "country": "qat",
@@ -12967,6 +12974,13 @@
    "position": 21.1
   },
   {
+   "country": "dnk",
+   "clicks": 0,
+   "impressions": 89,
+   "ctr": 0,
+   "position": 46.7
+  },
+  {
    "country": "kwt",
    "clicks": 0,
    "impressions": 86,
@@ -12976,16 +12990,9 @@
   {
    "country": "mar",
    "clicks": 2,
-   "impressions": 83,
-   "ctr": 0.0241,
-   "position": 47.6
-  },
-  {
-   "country": "dnk",
-   "clicks": 0,
-   "impressions": 83,
-   "ctr": 0,
-   "position": 45.6
+   "impressions": 84,
+   "ctr": 0.0238,
+   "position": 47.0
   },
   {
    "country": "col",
@@ -13004,16 +13011,16 @@
   {
    "country": "rus",
    "clicks": 0,
-   "impressions": 70,
+   "impressions": 71,
    "ctr": 0,
-   "position": 25.8
+   "position": 25.5
   },
   {
    "country": "gha",
    "clicks": 1,
-   "impressions": 68,
-   "ctr": 0.0147,
-   "position": 13.7
+   "impressions": 69,
+   "ctr": 0.0145,
+   "position": 13.5
   },
   {
    "country": "irl",
@@ -13023,18 +13030,18 @@
    "position": 21.9
   },
   {
+   "country": "kor",
+   "clicks": 0,
+   "impressions": 66,
+   "ctr": 0,
+   "position": 11.2
+  },
+  {
    "country": "che",
    "clicks": 1,
    "impressions": 65,
    "ctr": 0.0154,
    "position": 33.4
-  },
-  {
-   "country": "kor",
-   "clicks": 0,
-   "impressions": 65,
-   "ctr": 0,
-   "position": 11.3
   },
   {
    "country": "khm",
@@ -13051,18 +13058,18 @@
    "position": 22.8
   },
   {
+   "country": "bhr",
+   "clicks": 0,
+   "impressions": 55,
+   "ctr": 0,
+   "position": 27.2
+  },
+  {
    "country": "bel",
    "clicks": 0,
    "impressions": 54,
    "ctr": 0,
    "position": 33.5
-  },
-  {
-   "country": "bhr",
-   "clicks": 0,
-   "impressions": 54,
-   "ctr": 0,
-   "position": 25.6
   },
   {
    "country": "chl",
@@ -13088,9 +13095,9 @@
   {
    "country": "eth",
    "clicks": 0,
-   "impressions": 49,
+   "impressions": 50,
    "ctr": 0,
-   "position": 26.4
+   "position": 26.0
   },
   {
    "country": "tun",
@@ -13158,16 +13165,16 @@
   {
    "country": "grc",
    "clicks": 0,
-   "impressions": 36,
+   "impressions": 37,
    "ctr": 0,
-   "position": 30.0
+   "position": 30.9
   },
   {
    "country": "chn",
    "clicks": 0,
-   "impressions": 35,
+   "impressions": 36,
    "ctr": 0,
-   "position": 6.6
+   "position": 6.5
   },
   {
    "country": "mmr",
@@ -13289,6 +13296,13 @@
    "position": 35
   },
   {
+   "country": "cyp",
+   "clicks": 0,
+   "impressions": 18,
+   "ctr": 0,
+   "position": 15.6
+  },
+  {
    "country": "mkd",
    "clicks": 0,
    "impressions": 18,
@@ -13301,13 +13315,6 @@
    "impressions": 18,
    "ctr": 0,
    "position": 22.2
-  },
-  {
-   "country": "cyp",
-   "clicks": 0,
-   "impressions": 17,
-   "ctr": 0,
-   "position": 15.7
   },
   {
    "country": "irn",
@@ -13394,6 +13401,13 @@
    "position": 9.3
   },
   {
+   "country": "afg",
+   "clicks": 0,
+   "impressions": 11,
+   "ctr": 0,
+   "position": 28.1
+  },
+  {
    "country": "tto",
    "clicks": 0,
    "impressions": 11,
@@ -13406,13 +13420,6 @@
    "impressions": 11,
    "ctr": 0,
    "position": 25.6
-  },
-  {
-   "country": "afg",
-   "clicks": 0,
-   "impressions": 10,
-   "ctr": 0,
-   "position": 27.5
   },
   {
    "country": "dom",
@@ -14014,23 +14021,23 @@
   {
    "device": "MOBILE",
    "clicks": 49,
-   "impressions": 11888,
+   "impressions": 11958,
    "ctr": 0.0041,
-   "position": 20.2
+   "position": 20.3
   },
   {
    "device": "DESKTOP",
    "clicks": 15,
-   "impressions": 37574,
+   "impressions": 38231,
    "ctr": 0.0004,
-   "position": 27.5
+   "position": 27.4
   },
   {
    "device": "TABLET",
    "clicks": 3,
-   "impressions": 218,
-   "ctr": 0.0138,
-   "position": 49.4
+   "impressions": 222,
+   "ctr": 0.0135,
+   "position": 49.3
   }
  ],
  "page_country_device_28d": {
@@ -14039,7 +14046,7 @@
     {
      "country": "bra",
      "clicks": 0,
-     "impressions": 18719
+     "impressions": 19209
     },
     {
      "country": "gbr",
@@ -14061,12 +14068,12 @@
     {
      "device": "DESKTOP",
      "clicks": 0,
-     "impressions": 18590
+     "impressions": 19077
     },
     {
      "device": "MOBILE",
      "clicks": 0,
-     "impressions": 144
+     "impressions": 147
     }
    ]
   },
@@ -14075,7 +14082,7 @@
     {
      "country": "usa",
      "clicks": 0,
-     "impressions": 1325
+     "impressions": 1337
     },
     {
      "country": "bra",
@@ -14085,7 +14092,7 @@
     {
      "country": "can",
      "clicks": 0,
-     "impressions": 56
+     "impressions": 57
     },
     {
      "country": "arg",
@@ -14102,7 +14109,7 @@
     {
      "device": "DESKTOP",
      "clicks": 0,
-     "impressions": 1645
+     "impressions": 1658
     },
     {
      "device": "MOBILE",
@@ -14219,7 +14226,7 @@
     {
      "country": "gbr",
      "clicks": 0,
-     "impressions": 711
+     "impressions": 720
     },
     {
      "country": "fra",
@@ -14246,12 +14253,12 @@
     {
      "device": "DESKTOP",
      "clicks": 0,
-     "impressions": 646
+     "impressions": 655
     },
     {
      "device": "MOBILE",
      "clicks": 0,
-     "impressions": 61
+     "impressions": 62
     },
     {
      "device": "TABLET",
@@ -14311,12 +14318,12 @@
     {
      "country": "ind",
      "clicks": 0,
-     "impressions": 102
+     "impressions": 104
     },
     {
      "country": "sgp",
      "clicks": 0,
-     "impressions": 93
+     "impressions": 95
     },
     {
      "country": "usa",
@@ -14338,12 +14345,12 @@
     {
      "device": "DESKTOP",
      "clicks": 0,
-     "impressions": 292
+     "impressions": 294
     },
     {
      "device": "MOBILE",
      "clicks": 0,
-     "impressions": 244
+     "impressions": 247
     },
     {
      "device": "TABLET",
@@ -14357,7 +14364,7 @@
     {
      "country": "tur",
      "clicks": 5,
-     "impressions": 342
+     "impressions": 343
     },
     {
      "country": "usa",
@@ -14367,12 +14374,12 @@
     {
      "country": "gbr",
      "clicks": 0,
-     "impressions": 23
+     "impressions": 25
     },
     {
      "country": "deu",
      "clicks": 0,
-     "impressions": 13
+     "impressions": 14
     },
     {
      "country": "nld",
@@ -14384,7 +14391,7 @@
     {
      "device": "DESKTOP",
      "clicks": 0,
-     "impressions": 248
+     "impressions": 252
     },
     {
      "device": "MOBILE",
@@ -14398,7 +14405,7 @@
     {
      "country": "usa",
      "clicks": 0,
-     "impressions": 164
+     "impressions": 166
     },
     {
      "country": "aus",
@@ -14418,19 +14425,19 @@
     {
      "country": "are",
      "clicks": 0,
-     "impressions": 10
+     "impressions": 11
     }
    ],
    "devices": [
     {
      "device": "DESKTOP",
      "clicks": 0,
-     "impressions": 215
+     "impressions": 218
     },
     {
      "device": "MOBILE",
      "clicks": 0,
-     "impressions": 120
+     "impressions": 121
     }
    ]
   },
@@ -14449,7 +14456,7 @@
     {
      "country": "usa",
      "clicks": 0,
-     "impressions": 54
+     "impressions": 57
     },
     {
      "country": "ind",
@@ -14459,14 +14466,14 @@
     {
      "country": "isr",
      "clicks": 0,
-     "impressions": 16
+     "impressions": 17
     }
    ],
    "devices": [
     {
      "device": "DESKTOP",
      "clicks": 0,
-     "impressions": 211
+     "impressions": 215
     },
     {
      "device": "MOBILE",
@@ -14485,7 +14492,7 @@
     {
      "country": "hkg",
      "clicks": 0,
-     "impressions": 336
+     "impressions": 337
     },
     {
      "country": "usa",
@@ -14512,7 +14519,7 @@
     {
      "device": "DESKTOP",
      "clicks": 0,
-     "impressions": 432
+     "impressions": 434
     },
     {
      "device": "MOBILE",
@@ -14526,7 +14533,7 @@
     {
      "country": "are",
      "clicks": 0,
-     "impressions": 45
+     "impressions": 46
     },
     {
      "country": "ind",
@@ -14553,7 +14560,7 @@
     {
      "device": "MOBILE",
      "clicks": 0,
-     "impressions": 57
+     "impressions": 58
     },
     {
      "device": "DESKTOP",
@@ -14567,7 +14574,7 @@
     {
      "country": "ind",
      "clicks": 0,
-     "impressions": 243
+     "impressions": 247
     },
     {
      "country": "gbr",
@@ -14594,7 +14601,7 @@
     {
      "device": "DESKTOP",
      "clicks": 0,
-     "impressions": 443
+     "impressions": 447
     },
     {
      "device": "MOBILE",
@@ -14649,14 +14656,14 @@
     {
      "country": "gbr",
      "clicks": 0,
-     "impressions": 440
+     "impressions": 443
     }
    ],
    "devices": [
     {
      "device": "DESKTOP",
      "clicks": 0,
-     "impressions": 416
+     "impressions": 419
     },
     {
      "device": "MOBILE",
@@ -14675,7 +14682,7 @@
     {
      "country": "lka",
      "clicks": 2,
-     "impressions": 414
+     "impressions": 426
     },
     {
      "country": "gbr",
@@ -14702,7 +14709,7 @@
     {
      "device": "DESKTOP",
      "clicks": 2,
-     "impressions": 414
+     "impressions": 426
     },
     {
      "device": "MOBILE",
@@ -14716,7 +14723,7 @@
     {
      "country": "gbr",
      "clicks": 0,
-     "impressions": 274
+     "impressions": 278
     },
     {
      "country": "ind",
@@ -14743,7 +14750,7 @@
     {
      "device": "DESKTOP",
      "clicks": 0,
-     "impressions": 296
+     "impressions": 300
     },
     {
      "device": "MOBILE",
@@ -14753,7 +14760,7 @@
     {
      "device": "TABLET",
      "clicks": 0,
-     "impressions": 16
+     "impressions": 17
     }
    ]
   },
@@ -14762,7 +14769,7 @@
     {
      "country": "sau",
      "clicks": 0,
-     "impressions": 58
+     "impressions": 59
     },
     {
      "country": "ind",
@@ -14789,7 +14796,7 @@
     {
      "device": "MOBILE",
      "clicks": 0,
-     "impressions": 88
+     "impressions": 89
     },
     {
      "device": "DESKTOP",
@@ -14948,7 +14955,7 @@
     {
      "device": "DESKTOP",
      "clicks": 0,
-     "impressions": 304
+     "impressions": 305
     },
     {
      "device": "MOBILE",
@@ -15003,7 +15010,7 @@
     {
      "country": "svn",
      "clicks": 0,
-     "impressions": 59
+     "impressions": 60
     },
     {
      "country": "fra",
@@ -15018,7 +15025,7 @@
     {
      "country": "usa",
      "clicks": 0,
-     "impressions": 14
+     "impressions": 15
     },
     {
      "country": "deu",
@@ -15030,7 +15037,7 @@
     {
      "device": "DESKTOP",
      "clicks": 0,
-     "impressions": 240
+     "impressions": 245
     },
     {
      "device": "MOBILE",
@@ -15070,7 +15077,7 @@
     {
      "country": "aus",
      "clicks": 0,
-     "impressions": 325
+     "impressions": 326
     },
     {
      "country": "gbr",
@@ -15097,7 +15104,7 @@
     {
      "device": "DESKTOP",
      "clicks": 0,
-     "impressions": 287
+     "impressions": 288
     },
     {
      "device": "MOBILE",
@@ -15111,7 +15118,7 @@
     {
      "country": "ind",
      "clicks": 0,
-     "impressions": 209
+     "impressions": 210
     },
     {
      "country": "gbr",
@@ -15138,7 +15145,7 @@
     {
      "device": "DESKTOP",
      "clicks": 0,
-     "impressions": 286
+     "impressions": 287
     },
     {
      "device": "MOBILE",
@@ -15179,7 +15186,7 @@
     {
      "device": "DESKTOP",
      "clicks": 0,
-     "impressions": 86
+     "impressions": 87
     },
     {
      "device": "MOBILE",
@@ -15193,7 +15200,7 @@
     {
      "country": "usa",
      "clicks": 0,
-     "impressions": 69
+     "impressions": 71
     },
     {
      "country": "gbr",
@@ -15220,7 +15227,7 @@
     {
      "device": "DESKTOP",
      "clicks": 0,
-     "impressions": 144
+     "impressions": 146
     },
     {
      "device": "MOBILE",
@@ -15234,7 +15241,7 @@
     {
      "country": "usa",
      "clicks": 0,
-     "impressions": 21
+     "impressions": 23
     },
     {
      "country": "sau",
@@ -15261,7 +15268,7 @@
     {
      "device": "DESKTOP",
      "clicks": 0,
-     "impressions": 81
+     "impressions": 83
     },
     {
      "device": "MOBILE",
@@ -15275,7 +15282,7 @@
     {
      "country": "gbr",
      "clicks": 0,
-     "impressions": 202
+     "impressions": 210
     },
     {
      "country": "usa",
@@ -15302,12 +15309,12 @@
     {
      "device": "DESKTOP",
      "clicks": 0,
-     "impressions": 151
+     "impressions": 154
     },
     {
      "device": "MOBILE",
      "clicks": 0,
-     "impressions": 57
+     "impressions": 62
     },
     {
      "device": "TABLET",
@@ -15316,33 +15323,12 @@
     }
    ]
   },
-  "https://www.goldtallyinternational.com/guides/gold-rate-in-kolkata-today/": {
-   "countries": [
-    {
-     "country": "ind",
-     "clicks": 0,
-     "impressions": 60
-    }
-   ],
-   "devices": [
-    {
-     "device": "DESKTOP",
-     "clicks": 0,
-     "impressions": 56
-    },
-    {
-     "device": "MOBILE",
-     "clicks": 0,
-     "impressions": 4
-    }
-   ]
-  },
   "https://www.goldtallyinternational.com/guides/scrap-gold-explained/": {
    "countries": [
     {
      "country": "usa",
      "clicks": 0,
-     "impressions": 144
+     "impressions": 147
     },
     {
      "country": "gbr",
@@ -15369,7 +15355,7 @@
     {
      "device": "DESKTOP",
      "clicks": 0,
-     "impressions": 199
+     "impressions": 202
     },
     {
      "device": "MOBILE",
@@ -15383,12 +15369,33 @@
     }
    ]
   },
+  "https://www.goldtallyinternational.com/guides/gold-rate-in-kolkata-today/": {
+   "countries": [
+    {
+     "country": "ind",
+     "clicks": 0,
+     "impressions": 61
+    }
+   ],
+   "devices": [
+    {
+     "device": "DESKTOP",
+     "clicks": 0,
+     "impressions": 57
+    },
+    {
+     "device": "MOBILE",
+     "clicks": 0,
+     "impressions": 4
+    }
+   ]
+  },
   "https://www.goldtallyinternational.com/guides/how-to-sell-gold-in-the-usa/": {
    "countries": [
     {
      "country": "usa",
      "clicks": 0,
-     "impressions": 151
+     "impressions": 153
     },
     {
      "country": "ind",
@@ -15415,7 +15422,7 @@
     {
      "device": "DESKTOP",
      "clicks": 0,
-     "impressions": 150
+     "impressions": 152
     },
     {
      "device": "MOBILE",
@@ -15426,6 +15433,52 @@
      "device": "TABLET",
      "clicks": 0,
      "impressions": 1
+    }
+   ]
+  },
+  "https://www.goldtallyinternational.com/guides/magnet-test-for-gold/": {
+   "countries": [
+    {
+     "country": "usa",
+     "clicks": 0,
+     "impressions": 124
+    },
+    {
+     "country": "gbr",
+     "clicks": 0,
+     "impressions": 26
+    },
+    {
+     "country": "ind",
+     "clicks": 0,
+     "impressions": 19
+    },
+    {
+     "country": "can",
+     "clicks": 0,
+     "impressions": 11
+    },
+    {
+     "country": "aus",
+     "clicks": 0,
+     "impressions": 3
+    }
+   ],
+   "devices": [
+    {
+     "device": "DESKTOP",
+     "clicks": 0,
+     "impressions": 155
+    },
+    {
+     "device": "MOBILE",
+     "clicks": 0,
+     "impressions": 33
+    },
+    {
+     "device": "TABLET",
+     "clicks": 0,
+     "impressions": 13
     }
    ]
   },
@@ -15511,52 +15564,6 @@
     }
    ]
   },
-  "https://www.goldtallyinternational.com/guides/magnet-test-for-gold/": {
-   "countries": [
-    {
-     "country": "usa",
-     "clicks": 0,
-     "impressions": 117
-    },
-    {
-     "country": "gbr",
-     "clicks": 0,
-     "impressions": 26
-    },
-    {
-     "country": "ind",
-     "clicks": 0,
-     "impressions": 19
-    },
-    {
-     "country": "can",
-     "clicks": 0,
-     "impressions": 11
-    },
-    {
-     "country": "aus",
-     "clicks": 0,
-     "impressions": 3
-    }
-   ],
-   "devices": [
-    {
-     "device": "DESKTOP",
-     "clicks": 0,
-     "impressions": 152
-    },
-    {
-     "device": "MOBILE",
-     "clicks": 0,
-     "impressions": 30
-    },
-    {
-     "device": "TABLET",
-     "clicks": 0,
-     "impressions": 12
-    }
-   ]
-  },
   "https://www.goldtallyinternational.com/gold-price/egp/": {
    "countries": [
     {
@@ -15632,13 +15639,13 @@
    "isPending": false,
    "isSitemapsIndex": false,
    "type": "sitemap",
-   "lastDownloaded": "2026-12-20T09:42:30.173Z",
+   "lastDownloaded": "2026-12-25T20:10:48.379Z",
    "warnings": "0",
    "errors": "0",
    "contents": [
     {
      "type": "web",
-     "submitted": "215",
+     "submitted": "272",
      "indexed": "0"
     }
    ]
