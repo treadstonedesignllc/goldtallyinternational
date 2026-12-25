@@ -340,3 +340,13 @@ Next: Dubai CTR read 25 Dec (title of 18 Dec); Pakistan customs answers 27 Dec; 
 - Expected effect: direct answer for "buy gold in vietnam as a foreigner" and the visitor questions on Turkey's Grand Bazaar results. Measure 1 Jan with gsc_trend.py.
 
 Next: Pakistan customs answers 27 Dec; India short-trip rule (Bangalore FAQ) now that fetch works; KES body 29 Dec; Bangladesh buying "where to buy" 29 Dec after A41 measure; measures 29 Dec to 1 Jan.
+
+## 2026-12-25T22:20Z (thirty-fourth run)
+- Inbox: no new message or task to A33 since 25 Dec 02:47Z. Open: P2 202612220131 (Pakistan part waits to 27 Dec). Repo: local main had diverged (stale clone, 50 vs 50); reset to origin/main after fetch, no own work lost.
+- Pick (gsc_trend.py 18 to 25 Dec): every page-one-band page with fresh gain is inside a measure window: Saudi buying 410 at 11.7 (+186, VAT pass, measure 30 Dec), Bangladesh customs 386 at 6.3 (+221, measure 27 Dec), declare pillar 110 at 8.1 (21 Dec edit, 28 Dec), 916 guide "916 gold" 99 at 16.0 (A03 23 Dec), 1 kg bar "size in cm" 8 at 5.8 (A41 20 Dec, 27 Dec), India customs 754 at 18.0 (23 Dec edit). No body edit today, so no measure is reset. Cross-page India duty check (6% to 15% from 13 May 2026, 10% BCD plus 5% AIDC): consistent on India buying, Mumbai, Kerala, Dubai comparison and silver pages.
+- Finding (E-E-A-T, charter item "corrections page"): 31 guides carry 41 dated corrections, but the site had no corrections page; a reader or rater could only find them by opening each guide.
+- Action: new /corrections/ (Corrections log), built from every guide's corrections box (content_guides.CORRECTIONS), newest first, with date, linked page and the note as published; a new correction lists itself. Linked from the editorial policy #corrections (EDITORIAL_UPDATED 25 Dec), the About page bullet, the policy aside and llms.txt trust list. No guide page, title, description or H1 changed (dist diff: policy pages only).
+- Expected effect: corrections become visible as a site-level practice (a quality rater signal) and answer engines see one page for our correction record. No traffic target.
+- Build 277 pages, ALL CHECKS PASS, calc ALL PASS. Live at the 26 Dec deploy.
+
+Next: Pakistan customs answers 27 Dec; measures Bangladesh customs and 1 kg bar 27 Dec, declare pillar 28 Dec; KES body 29 Dec; Saudi and India 30 Dec.

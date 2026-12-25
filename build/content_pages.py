@@ -5,7 +5,7 @@ from datetime import date
 
 # Real review dates, changed by hand only when the page's content changes. A date that moves on every build would misstate freshness.
 UPDATED = "6 December 2026"
-EDITORIAL_UPDATED = "9 December 2026"
+EDITORIAL_UPDATED = "25 December 2026"  # A33: corrections log page linked
 TERMS_UPDATED = "12 December 2026"  # A35: open data licence exception
 # The tool count follows the TOOLS list (A41, 16 Dec: the page said eight while the grid shows more).
 _N_TOOLS = {8: "eight", 9: "nine", 10: "ten", 11: "eleven", 12: "twelve", 13: "thirteen", 14: "fourteen"}.get(len(TOOLS), str(len(TOOLS)))
@@ -20,7 +20,7 @@ def simple(path, title, desc, h1, lede, prose, artsvg=None, nav=None, crumbs=Non
     page(path, title, desc, body, crumbs=crumbs or [(None, h1)], nav=nav, noindex=noindex, priority=priority, schema=schema)
 
 
-POLICY_ASIDE = f'''<div class="card"><h2>Policies</h2><ul><li><a href="/methodology/">Methodology and sources</a></li><li><a href="/editorial-policy/">Editorial policy</a></li>
+POLICY_ASIDE = f'''<div class="card"><h2>Policies</h2><ul><li><a href="/methodology/">Methodology and sources</a></li><li><a href="/editorial-policy/">Editorial policy</a></li><li><a href="/corrections/">Corrections log</a></li>
 <li><a href="/disclosures/">Disclosures</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms of use</a></li><li><a href="/contact/">Contact</a></li></ul></div>'''
 
 simple("/about/", "About Gold Tally International", "Gold Tally International is a free gold price and calculator site owned by Treadstone Design LLC, a Dubai-based digital asset holding company.",
@@ -37,7 +37,7 @@ simple("/about/", "About Gold Tally International", "Gold Tally International is
 <p>Guides are written and maintained by the {AUTHOR}. Each guide follows the same process, so you can check our work for yourself:</p>
 <ul><li><strong>Primary sources, linked.</strong> Facts about weights, purity, hallmarks, tax and customs come from laws, government agencies, central banks, standards bodies, assay offices, mints and exchanges. Guides list them under "Sources" at the end, with links; we are adding these lists to our older guides one by one. If we cannot source a fact, we leave it out.</li>
 <li><strong>Dates you can see.</strong> Every guide shows the date it was published and, when its substance changes, the date it was updated. Rules that change, such as tax rates and customs allowances, are given with their date and source.</li>
-<li><strong>Corrections in the open.</strong> When we correct a fact, figure or calculation, the guide carries a dated note saying what changed.</li>
+<li><strong>Corrections in the open.</strong> When we correct a fact, figure or calculation, the guide carries a dated note saying what changed, and every such note is collected in our <a href="/corrections/">corrections log</a>.</li>
 <li><strong>Example prices labelled.</strong> Worked examples use a fixed example price, marked as an example, so the method can be checked by hand; live prices are on the price pages.</li></ul>
 <p>The full rules are in our <a href="/editorial-policy/">editorial policy</a>, including <a href="/editorial-policy/#sources">how we choose sources</a> and <a href="/editorial-policy/#corrections">how to report an error</a>. Where every price and constant comes from is set out in <a href="/methodology/">methodology and sources</a>, and the standard units and purities we use are collected, with their sources, in <a href="/guides/gold-facts-and-figures/">gold facts and figures</a>.</p>
 <h2>Who runs Gold Tally International</h2>
@@ -74,8 +74,28 @@ simple("/editorial-policy/", "Editorial policy", "How Gold Tally International r
 <p>We review guides when a rule they describe changes, such as a tax rate or a hallmarking requirement, and at least once a year. When we change the substance of a guide, we change its "Updated" date. We do not change the date for small edits such as fixing a typo or a link.</p>
 <h2 id="corrections">Corrections</h2>
 <p>If you find an error, please tell us through the <a href="/contact/">contact page</a> or at {EMAIL}, with the page address and, if you can, a source. We check every report against primary sources and correct confirmed errors promptly.</p>
-<p>When a correction changes a fact, figure or calculation, we add a dated note in a "Corrections" box at the end of the guide that says what was wrong and what it says now. Small fixes to spelling, wording or broken links are made without a note.</p>''',
+<p>When a correction changes a fact, figure or calculation, we add a dated note in a "Corrections" box at the end of the guide that says what was wrong and what it says now. The same note is added to our <a href="/corrections/">corrections log</a>, which lists every correction on the site, newest first. Small fixes to spelling, wording or broken links are made without a note.</p>''',
        nav=None, aside=POLICY_ASIDE)
+
+# Corrections log (A33, 25 Dec 2026): built from the corrections boxes of every guide, so a correction added to a guide lists itself here.
+def _corrections_page():
+    from content_guides import CORRECTIONS, _human_date
+    from html import escape as _e
+    rows = sorted(CORRECTIONS, key=lambda c: (c[0], c[1]), reverse=True)
+    if not rows:
+        return
+    n_pages = len({c[1] for c in rows})
+    items = "".join(f'<li><time datetime="{d}">{_human_date(d)}</time>, <a href="{p}">{_e(t)}</a>: {txt}</li>' for d, p, t, txt in rows)
+    simple("/corrections/", "Corrections log", "Every correction Gold Tally International has made to a fact, figure or calculation in its gold guides, newest first, with the date and what changed.",
+           "Corrections log", "Every correction we have made to a fact, figure or calculation in our guides, newest first.",
+           f'''<p class="muted small">Latest correction {_human_date(rows[0][0])}. {len(rows)} corrections on {n_pages} pages.</p>
+<p>When we find that a guide got a fact, figure or calculation wrong, we correct it and add a dated note to a "Corrections" box at the end of that guide. This page collects all of those notes in one place, so you can see what we have got wrong and what each page says now. Small fixes to spelling, wording or broken links are made without a note, as our <a href="/editorial-policy/#corrections">editorial policy</a> explains.</p>
+<p>If you find an error, tell us through the <a href="/contact/">contact page</a> or at {EMAIL}, with the page address and, if you can, a source. We check every report against primary sources.</p>
+<h2>All corrections</h2>
+<ul class="corrections-log">{items}</ul>''', nav=None, aside=POLICY_ASIDE, priority="0.3")
+
+
+_corrections_page()
 
 simple("/methodology/", "Methodology and data sources", "How Gold Tally International gets its gold and currency prices, the formulas and constants every tool uses, rounding rules and known limits.",
        "Methodology and data sources", "Where our numbers come from, and exactly how every tool turns them into an answer.",

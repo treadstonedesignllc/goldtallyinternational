@@ -388,6 +388,7 @@ Each line repeats the first statement of the live silver page: the value of pure
 ## Trust and methodology
 - [Methodology and data sources](https://www.goldtallyinternational.com/methodology/): How Gold Tally International gets its gold and currency prices, the formulas and constants every tool uses, rounding rules and known limits.
 - [Editorial policy](https://www.goldtallyinternational.com/editorial-policy/): How Gold Tally International researches, writes, checks and corrects its gold guides and tools, and how we stay independent of advertisers.
+- [Corrections log](https://www.goldtallyinternational.com/corrections/): Every correction Gold Tally International has made to a fact, figure or calculation in its gold guides, newest first, with the date and what changed.
 - [About Gold Tally International](https://www.goldtallyinternational.com/about/): Gold Tally International is a free gold price and calculator site owned by Treadstone Design LLC, a Dubai-based digital asset holding company.
 - [Contact us](https://www.goldtallyinternational.com/contact/): Contact Gold Tally International with questions about gold prices or our calculators, corrections to a guide, partnership ideas or press enquiries.
 - [Disclosures](https://www.goldtallyinternational.com/disclosures/): Gold Tally International's disclosures on affiliate links, sponsorship, ownership and why our content is not financial, tax or religious advice.

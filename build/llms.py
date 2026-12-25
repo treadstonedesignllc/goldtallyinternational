@@ -177,7 +177,7 @@ def build(out):
     bq, open_data = _bajus() if BAJUS_PAGE in pages or any(x["slug"] == "bajus-gold-price-history" for x in newest()) else ([], "")
     qa += bq
     ledes = _price_ledes(pages)
-    trust = [_line(pth, pages[pth]["title"], pages[pth]["desc"]) for pth in ("/methodology/", "/editorial-policy/", "/about/", "/contact/", "/disclosures/") if pth in pages]
+    trust = [_line(pth, pages[pth]["title"], pages[pth]["desc"]) for pth in ("/methodology/", "/editorial-policy/", "/corrections/", "/about/", "/contact/", "/disclosures/") if pth in pages]
     head = f"# {BRAND}\n\n> {SUMMARY}\n\n"
     body = (("## Quick answers\n" + "\n".join(qa) + "\n\n" if qa else "") +
             open_data +

@@ -53,6 +53,7 @@ def tbl(head, rows, cap=""):
 
 
 G = []  # guide metadata for cards
+CORRECTIONS = []  # (date, path, title, text) from every guide's corrections box; listed on /corrections/ (A33)
 
 
 def _human_date(iso):
@@ -184,6 +185,7 @@ def guide(slug, title, seo, desc, kind, minutes, body, faqs=None, tools=None, ke
             (f'<li><a href="{_esc(u)}" rel="noopener">{n}</a></li>' if u else f"<li>{n}</li>") for n, u in sources) + "</ol>")
     cor_html = ""
     if corrections:
+        CORRECTIONS.extend((d, path, title, t) for d, t in corrections)
         cor_html = ('<div class="callout" id="corrections"><p><strong>Corrections</strong></p><ul>' + "".join(
             f'<li><time datetime="{d}">{_human_date(d)}</time>: {t}</li>' for d, t in corrections) +
             '</ul><p class="sm">How we handle errors: <a href="/editorial-policy/#corrections">corrections policy</a>.</p></div>')
