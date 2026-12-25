@@ -1,0 +1,27 @@
+{
+  "id": "sample-130",
+  "series": "tally",
+  "title": "A gold tooth crown can be only 40% gold",
+  "caption": "That gold crown on a tooth can be only 40% gold.\n\nPure gold is too soft on its own: the American Dental Association says it must be hardened with copper, silver, platinum or another hard metal, and just 10% copper makes it almost four times stronger. In the US, the ADA's 2003 classes sort dental alloys by noble metal (gold and the platinum group): high noble needs at least 60% noble metal with at least 40% gold, noble at least 25%. One US dental lab lists yellow crown alloys from 40% to 73.8% gold. A 10 karat ring is 41.7% gold, so a gold crown can hold less gold than 10K jewellery.\n\nSave this: dental gold is graded by noble metal, not karat. High noble means at least 40% gold.\n\nFollow for a new gold story every day.",
+  "hashtags": [
+    "#gold",
+    "#goldcrown",
+    "#goldteeth",
+    "#10k",
+    "#goldfacts"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/gold-karats-explained/?utm_source=instagram&utm_medium=social&utm_campaign=tally-gold-crown-40",
+  "slot_utc": null,
+  "sources": [
+    "American Dental Association, 'Materials for Indirect Restorations' (Oral Health Topics; opened 2026-12-25 by slot 4 builder via search then fetch): 'Table 2. ADA dental alloy classification (ADA Council on Scientific Affairs, 2003).' rows 'High Noble Alloys | ≥ 60% (gold and platinum group) and gold ≥ 40%', 'Noble Alloys | ≥ 25% (gold and platinum group)', 'Predominantly Base Alloys | < 25% (gold and platinum group)'; 'In 2003, the ADA Council on Scientific Affairs classified alloys according to their noble metal content'; 'Because gold is so soft and malleable, it must be hardened with copper, silver, platinum, or another hard, durable metal.'; 'Adding 10% by weight of copper to gold, for instance, increases tensile strength from 104 MPa to 395 MPa.' (table marked archived, for informational purposes). https://www.ada.org/resources/ada-library/oral-health-topics/materials-for-indirect-restorations",
+    "Glidewell Dental, 'Full-Cast Gold' (opened 2026-12-25 via search then fetch): 'Noble-Cast 45 (40% Au, yellow noble)'; 'Noble-Cast 60 (57.5% Au, yellow high noble)'; 'OcclusalGold (73.8% Au, yellow high noble)'; 'Each yellow gold alloy meets ADA specifications for either “noble gold” or “high noble gold”'. https://glidewelldental.com/solutions/crown-and-bridge/full-cast/full-cast-gold",
+    "Arithmetic: 10 karat = 10/24 = 41.7% gold; 395/104 = 3.8 (almost four times)."
+  ],
+  "sfx_events": 33,
+  "video": "samples-130.mp4",
+  "cover": "samples-130-cover.jpg",
+  "duration": 52.45,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
