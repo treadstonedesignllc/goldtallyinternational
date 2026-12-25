@@ -1,0 +1,29 @@
+{
+  "id": "sample-128",
+  "series": "tally",
+  "title": "A museum paid for this gold boat. Then a court took it",
+  "caption": "In 1896 two farm workers ploughing a field near Lough Foyle in Ireland found a hoard of gold: a collar, chains, a little bowl and a gold boat about 18 centimetres long with tiny oars. The British Museum in London bought it for 600 pounds. In 1903 the government took the museum to court. The museum argued the gold was a gift to the gods, left in the water as an offering. The court disagreed: the pieces were packed tightly together, a sign they had been buried, so the gold was treasure trove for the Crown. It went to Dublin, where the Broighter boat is still on show at the National Museum of Ireland. Follow for a new gold story every day.",
+  "hashtags": [
+    "#gold",
+    "#history",
+    "#archaeology",
+    "#didyouknow",
+    "#goldfacts",
+    "#treasure"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-broighter-gold-boat",
+  "slot_utc": null,
+  "sources": [
+    "Wikipedia, Broighter Gold (copy of 4 Sep 2026): found in 1896 by Tom Nicholl and James Morrow, 'working as ploughmen for Joseph L. Gibson in February 1896', on farmland near Limavady; boat 7.25 in (18.4 cm) with two rows of nine oars; sold to the British Museum 'for £600'; 1903 court in London; 'the finds were all closely packed which was indicative of burial'; 'It was held that the treasure was not a religious offering and was therefore forfeit to the crown'; the items 'remain in the National Museum of Ireland in Dublin'",
+    "The Irish Times, How Ireland won the Broighter Hoard back from Britain (republished report of 8 Aug 1903): 'two Derry men, Thomas Nicholl and James Morrow, who were ploughing a field beside Lough Foyle'; 'a hollow collar', 'a model boat with thwarts, and a number of oars', 'a bowl', 'a solid gold torque', chains; verdict: 'the articles were treasure trove, and that accordingly they should be delivered up to the Crown'; handed to the Royal Irish Academy, on view in the National Museum, Kildare Street",
+    "The Irish Times, Broighter boat, circa 100 BC (Fintan O'Toole, 2011): boat 'just under 20cm long', 18 oars; found by the sea shore at the entrance to Lough Foyle",
+    "Nature, vol. 68 (1903), editorial on the Court of Chancery case: the ornaments were to be handed over to the Crown"
+  ],
+  "sfx_events": 41,
+  "video": "samples-128.mp4",
+  "cover": "samples-128-cover.jpg",
+  "duration": 51.56,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
