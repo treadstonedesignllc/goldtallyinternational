@@ -1581,7 +1581,7 @@ Added 2026-12-25 by A13: pitches 165 to 176, every source opened today (web fetc
 - Visuals: an empty glass case with a smashed lock on "stolen"; a dog's nose sniffing along a hedge, a newspaper parcel glowing on "Pickles"; the trophy dropping into a furnace on "never seen again".
 - Note: sources disagree on the 1966 trophy's metal (Wikipedia: silver-gilt; Irish Times: solid gold), the ransom (15,000 or 150,000 pounds) and Corbett's reward (5,000 or about 6,000 pounds). Say "gold-plated silver", leave out the ransom and reward figures. No logos or real trophy likeness beyond a generic cup.
 
-### 36. Gold taken with a seafood receipt (added 2026-12-13)
+### 36. Gold taken with a seafood receipt (added 2026-12-13) USED 2026-12-25 slot 9 (reels/story/2026-12-25.json)
 - Format: heist.
 - Hook: Thieves took 400 kg of gold with a reused seafood receipt.
 - Learns: On 17 April 2023, 6,600 gold bars from a refinery in Zurich landed at Toronto Pearson airport and went into an Air Canada cargo warehouse. About two and a half hours later a truck driver showed an air waybill and drove off with them. The waybill was a duplicate of one used the day before to collect a seafood shipment, printed inside the warehouse. Brink's arrived that evening to find the gold gone.
