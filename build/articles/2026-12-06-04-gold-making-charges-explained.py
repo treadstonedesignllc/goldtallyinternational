@@ -59,7 +59,7 @@ guide("gold-making-charges-explained", "How to Calculate Gold Making Charges: Fo
 
 <h2>How do jewellers quote making charges?</h2>
 <ul>
-<li><strong>Percentage of gold value.</strong> Common in India and Bangladesh. The charge rises and falls with the gold price.</li>
+<li><strong>Percentage of gold value.</strong> Common in India and Bangladesh. The charge rises and falls with the gold price. In Nepal the making charge is called jyala and no one fixes it: in December 2024 a government director general said some jewellers were charging up to 15%, as our <a href="/guides/gold-rate-in-kathmandu-today/">gold rate in Kathmandu</a> page reports with an example bill.</li>
 <li><strong>Amount per gram.</strong> Common in the Gulf for plain gold. Easy to compare across weights.</li>
 <li><strong>Flat amount per piece.</strong> Used for designer, branded or gem set pieces.</li>
 <li><strong>Wastage plus labour.</strong> Some South Asian jewellers add a "wastage" percentage, said to cover gold lost while making the piece, plus a labour charge. Wastage is charged at the gold rate, so it works like extra gold weight on the bill.</li>
