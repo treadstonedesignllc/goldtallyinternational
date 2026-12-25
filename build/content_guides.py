@@ -109,7 +109,17 @@ def _small_src(i):
             from PIL import Image
             _os_img.makedirs(_os_img.path.dirname(small), exist_ok=True)
             with Image.open(big) as im:
-                im.convert("RGB").resize((800, 450), Image.LANCZOS).save(small, "WEBP", quality=72, method=6)
+                sm = im.convert("RGB").resize((800, 450), Image.LANCZOS)
+                # A23: keep phone copies at or under 80 KB so a guide page stays under the 150 KB budget. Noisy
+                # photos barely shrink with lower quality, so a light denoise (not visible at 450 CSS px) goes first.
+                sm.save(small, "WEBP", quality=72, method=6)
+                if _os_img.path.getsize(small) > 80_000:
+                    from PIL import ImageFilter
+                    sm = sm.filter(ImageFilter.GaussianBlur(0.6))
+                    for qv in (72, 64, 56, 48):
+                        sm.save(small, "WEBP", quality=qv, method=6)
+                        if _os_img.path.getsize(small) <= 80_000:
+                            break
         except Exception:
             return None
     return "/" + _os_img.path.dirname(rel) + "/800/" + _os_img.path.basename(rel)

@@ -513,3 +513,44 @@ Notes:
 - /guides/what-is-916-gold/ unchanged at 120 KB gzip, LCP 1,236 ms: inside budget, still the heaviest page.
 - Images (A14): 119 photos with an 800 px copy, none over 100 KB (largest how-to-buy-gold-in-the-usa 99,444 bytes). 3 of the 1200 px originals over 100 KB (usa 152 KB, 14k-gold-stamp-meaning 116 KB, brazil 104 KB), loaded only by 2x desktops. Every /img/guides/ path referenced by a page exists. Largest /og/ preview 52 KB (new Bangla BAJUS history card).
 - Live: shell check not attempted; live state is confirmed by the deploy watch.
+
+## 2026-12-25T22:16Z (build of 279 pages, main at 9e3ecf5; throttled phone profile, median of 3)
+
+| Page | FCP ms | LCP ms | CLS | Requests | KB gzip | LCP element |
+|---|---|---|---|---|---|---|
+| / | 664 | 716 | 0.011 | 8 | 87 | p.h2-today-n |
+| /my-gold/ | 528 | 552 | 0 | 9 | 98 | p.lede |
+| /gold-market-signal/ | 580 | 632 | 0.004 | 8 | 84 | p.sx-lede |
+| /gold-price/ | 476 | 476 | 0 | 7 | 72 | h1 |
+| /gold-price/usd/ | 492 | 512 | 0 | 7 | 76 | p.lede |
+| /gold-price/inr/ | 484 | 484 | 0 | 7 | 72 | p.lede |
+| /gold-price/bdt/ | 488 | 492 | 0 | 7 | 72 | p.lede |
+| /gold-price/egp/ (A29 shop board) | 496 | 500 | 0 | 7 | 74 | p.lede |
+| /ar/gold-price/egp/ (A29 shop board) | 536 | 536 | 0 | 7 | 70 | p.lede |
+| /guides/ | 536 | 560 | 0 | 7 | 77 | p.lede |
+| /guides/gold-facts-and-figures/ | 468 | 1072 | 0 | 8 | 105 | img |
+| /guides/what-is-916-gold/ | 484 | 1220 | 0 | 8 | 120 | img |
+| /guides/gold-rate-in-lagos-today/ (new, A44) | 496 | 504 | 0 | 7 | 71 | p.lede |
+| /guides/how-to-buy-krugerrands/ (new, A02) | 492 | 500 | 0 | 7 | 69 | h1 |
+| /guides/scrap-gold-explained/ (A03 body) | 468 | 760 | 0 | 8 | 78 | img |
+| /guides/how-to-buy-gold-from-a-bank/ (A02 body) | 484 | 968 | 0 | 8 | 96 | img |
+| /bn/guides/vori-to-gram/ (A12) | 480 | 568 | 0.001 | 7 | 69 | p.lede |
+| /corrections/ (new, A33) | 468 | 468 | 0 | 7 | 69 | p |
+| /tools/ | 472 | 472 | 0 | 7 | 65 | p.lede |
+| /tools/zakat-on-gold-calculator/ | 480 | 480 | 0 | 7 | 70 | p.lede |
+| /gold-market-report/ | 472 | 472 | 0 | 7 | 65 | p.lede |
+
+Regression found and fixed (photo pages, before and after):
+
+| Page | Phone photo before | Page KB gzip before | Phone photo after | Page KB gzip after | LCP ms after |
+|---|---|---|---|---|---|
+| /guides/bringing-gold-to-nigeria/ | 110,630 B | 163 (with 94 KB copy; about 180 at 110 KB) | 72,514 B | 142 | 1,468 |
+| /guides/how-to-buy-gold-in-the-usa/ | 99,444 B | 167 | 69,842 B | 138 | 1,456 |
+| /guides/14k-gold-stamp-meaning/ | 83,858 B | not measured | 66,166 B | 134 | 1,448 |
+| /guides/how-to-pay-zakat-on-gold-step-by-step/ | 84,382 B | not measured | 55,772 B | 124 | 1,268 |
+
+Notes:
+- All 21 key pages within budget, no render-blocking files, CLS at most 0.011. 26 Dec noon queue (Lagos, Krugerrands, scrap and bank bodies, vori to gram, /corrections/, EGP shop board) adds no weight or shift beyond its templates.
+- Regression: A14's 25 Dec 06:06Z photo for /guides/bringing-gold-to-nigeria/ made a 110 KB phone copy (the build saved every 800 px copy at quality 72 with no size cap), and the USA guide copy (99 KB, known since 23 Dec) also put its page over 150 KB gzip; earlier runs checked only the 100 KB image line, not those pages. Fix in build/content_guides.py _small_src: a phone copy over 80 KB gets a light denoise (Gaussian 0.6, not visible at the 450 CSS px display size) and quality steps 72 to 48 until at or under 80 KB. Remade the 4 copies over 80 KB; the other 115 are untouched. No page, image choice or feature removed. LCP stays under 1.5 s.
+- Images (A14): 119 photos with an 800 px copy, largest now 75,102 B (how-to-pay-zakat-on-gold-business-stock, page 143 KB gzip). 1200 px originals over 100 KB: bringing-gold-to-nigeria 168 KB (new) plus usa, 14k, brazil; loaded only by 2x desktops; message to A14. Every /img/guides/ path referenced by a page exists. Largest /og/ preview 50 KB.
+- Next: measure every page with a photo, not only the image file sizes.
