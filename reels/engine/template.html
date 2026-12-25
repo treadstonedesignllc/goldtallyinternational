@@ -15090,7 +15090,7 @@ function buildChashitsu(el, sc) {
   if (o.mode === "palace") {
     top("Kyoto, January 1586");
     o.pal = svgEl("g", {}, cl); o.pal.innerHTML = csPalace(); o.pal.setAttribute("transform", "translate(468 300) scale(1.1)");
-    o.crates = [0, 1, 2].map(() => crate(96));
+    o.crates = [0, 1, 2].map(() => crate(130));
     o.glow = glow(468, 520, 300, 140); o.glow.setAttribute("opacity", 0);
     o.room = room(true, true); o.room.style.opacity = 0;
     o.steam = [0, 1, 2].map(k => svgEl("path", { d: "M0 0 q-10 -18 0 -36 q10 -18 0 -36", stroke: "#FFFFFF", "stroke-width": 5, fill: "none", "stroke-linecap": "round", opacity: 0 }, cl));
@@ -15185,7 +15185,7 @@ function drawChashitsu(o, sc, lt) {
   if (o.mode === "palace") {
     const c0 = cueT(sc, sc.carry_cue || "carried", .8), p0 = cueT(sc, sc.palace_cue || "Palace", c0 + 1), t0 = cueT(sc, sc.tea_cue || "tea", p0 + 1.2);
     o.pal.setAttribute("transform", "translate(468 " + (290 + bob(2)).toFixed(1) + ") scale(1.1)");
-    o.crates.forEach((g, k) => { const q = prog(lt, c0 - .3 + k * .25, 1.1), u = eo(q); g.style.opacity = q <= 0 ? 0 : (q < .85 ? 1 : (1 - q) / .15 + 0); csPut(g, -80 + 548 * u, 400 - 10 * Math.abs(Math.sin(u * 9)), 1 - .45 * u, 0); });
+    o.crates.forEach((g, k) => { const q = prog(lt, c0 - .35 + k * .22, 1.2), u = eo(q); g.style.opacity = q <= 0 ? 0 : (q < .85 ? 1 : (1 - q) / .15); csPut(g, -90 + 558 * u, 470 - 14 * Math.abs(Math.sin(u * 9)), 1.25 - .65 * u, 0); });
     popIn(o.tPal, eb(prog(lt, p0 - .1, .4)), 468, 150);
     const rq = eb(prog(lt, t0 - .6, .5)); o.room.style.opacity = clamp(rq * 1.6, 0, 1); csPut(o.room, 468, 505 + bob(2), .55 * (.5 + .5 * rq), 0);
     o.glow.setAttribute("opacity", (clamp(rq, 0, 1) * (.45 + .1 * Math.sin(lt * 3))).toFixed(2));
