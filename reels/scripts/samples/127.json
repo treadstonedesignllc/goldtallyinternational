@@ -1,1 +1,499 @@
-{}
+{
+ "id": "sample-127",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "viral",
+ "slot": 8,
+ "music": "cinematic",
+ "title": "Your gold passed the magnet test? So did tungsten",
+ "lesson": "Gold is not magnetic, so a magnet that grabs a piece shows it is not pure gold. But a piece that ignores the magnet is not proven gold: many fakes use metals a standard magnet cannot feel. Tungsten is the worst: gold and tungsten are both about 19.3 g/cm3, so a gold-coated tungsten bar ignores a magnet and weighs nearly right. In New York (2012) a store owner drilled into gold bars he had bought and found grey tungsten; a 10-ounce bar bought for almost 18,000 dollars was worth about 3,600. Proof takes a jeweller's or assay office's test.",
+ "surprise": "A fake gold bar filled with tungsten passes the magnet test and weighs nearly right, because tungsten has about the same density as gold (19.3 g/cm3).",
+ "on_screen_hook": "Your magnet test can't prove gold",
+ "caption": "Your gold passed the magnet test? So would a fake bar sold for almost 18,000 dollars.\nGold isn't magnetic, so a magnet that grabs a piece has caught something that isn't pure gold. But no pull proves almost nothing: plenty of fakes ignore magnets too. The worst is tungsten. Gold and tungsten are both about 19.3 grams per cubic centimetre, so a gold-coated tungsten bar can weigh nearly right, and a standard magnet can't feel tungsten's weak pull. In New York, a store owner drilled into gold bars he had bought and found grey tungsten inside: one 10-ounce bar, bought for almost 18,000 dollars, was worth about 3,600. A magnet can say fake. Only a jeweller or an assay office can say real.\nHave you ever tested your gold with a magnet?",
+ "hashtags": [
+  "#gold",
+  "#fakegold",
+  "#goldtest",
+  "#tungsten"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-tell-if-gold-is-real/?utm_source=instagram&utm_medium=social&utm_campaign=tally-magnet-tungsten",
+ "hook_scores": [
+  {
+   "n": 1,
+   "hook": "Your gold passed the magnet test? So would a fake bar sold for almost 18,000 dollars.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 5,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 5,
+   "total": 30,
+   "usable": true,
+   "pick": true,
+   "note": "Pick. Claim and the money number in the first sentence (playbook instruction 2). True: tungsten-core fakes pass the magnet test (MeltValue), a standard magnet cannot detect tungsten's weak pull (Silver Bullion), and the New York 10-ounce fake bought for almost 18,000 dollars was filled with grey tungsten (NBC). Payoff shows that bar, what was inside and what it was worth."
+  },
+  {
+   "n": 2,
+   "hook": "Your magnet test can't prove gold.",
+   "shock": 4,
+   "curiosity": 5,
+   "clarity": 5,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 28,
+   "usable": true,
+   "note": "Usable, 28; kept as the on-screen text for frame 1 (6 words, starts with 'Your'), but no number to say aloud."
+  },
+  {
+   "n": 3,
+   "hook": "Your gold passed the magnet test? So does tungsten.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 4,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 28,
+   "usable": true,
+   "note": "Usable, 28; strong, but 'tungsten' means little to many viewers in 2 seconds and there is no number."
+  },
+  {
+   "n": 4,
+   "hook": "This 18,000 dollar gold bar passed the magnet test. It was tungsten.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 5,
+   "truth": 4,
+   "worldwide": 5,
+   "visual": 5,
+   "total": 29,
+   "usable": false,
+   "note": "truth 4: no source says that bar was magnet-tested; and 'an 18,000 dollar bar' (bought for almost 18,000)."
+  },
+  {
+   "n": 5,
+   "hook": "Your magnet can catch fake gold. It can never prove real gold.",
+   "shock": 3,
+   "curiosity": 4,
+   "clarity": 4,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 3,
+   "total": 24,
+   "usable": false,
+   "note": "24: true, but a rule, not a shock."
+  },
+  {
+   "n": 6,
+   "hook": "The magnet test is useless.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 5,
+   "truth": 2,
+   "worldwide": 5,
+   "visual": 3,
+   "total": 23,
+   "usable": false,
+   "note": "truth 2: a magnet that grabs a piece is a real red flag; the brief bans 'useless'."
+  },
+  {
+   "n": 7,
+   "hook": "Your gold could be tungsten.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 4,
+   "truth": 2,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 25,
+   "usable": false,
+   "note": "truth 2: tungsten fakes are bars, not jewellery; it overreaches for the viewer's chain."
+  },
+  {
+   "n": 8,
+   "hook": "A fake gold bar worth 3,600 dollars sold for almost 18,000. A magnet missed it.",
+   "shock": 5,
+   "curiosity": 4,
+   "clarity": 3,
+   "truth": 4,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 25,
+   "usable": false,
+   "note": "truth 4: 'a magnet missed it' implies a test that no source reports; too long for 2 seconds."
+  },
+  {
+   "n": 9,
+   "hook": "Gold and tungsten weigh exactly the same.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 5,
+   "truth": 3,
+   "worldwide": 4,
+   "visual": 3,
+   "total": 23,
+   "usable": false,
+   "note": "truth 3: both 19.3 rounded (LBMA 19.32 for gold); 'exactly' is not safe."
+  },
+  {
+   "n": 10,
+   "hook": "Fridge magnet on your gold? Here's what it can't tell you.",
+   "shock": 3,
+   "curiosity": 4,
+   "clarity": 4,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 25,
+   "usable": true,
+   "note": "25, usable, but soft: no number, no shock."
+  },
+  {
+   "n": 11,
+   "hook": "Your gold passed the magnet test. That proves almost nothing.",
+   "shock": 4,
+   "curiosity": 5,
+   "clarity": 5,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 3,
+   "total": 27,
+   "usable": true,
+   "note": "Usable, 27 (backlog #70 hook); loses to 1 because it has no money figure for YouTube."
+  },
+  {
+   "n": 12,
+   "hook": "Inside this gold bar: grey metal worth a fraction of the price.",
+   "shock": 4,
+   "curiosity": 5,
+   "clarity": 3,
+   "truth": 5,
+   "worldwide": 4,
+   "visual": 5,
+   "total": 26,
+   "usable": true,
+   "note": "26, usable; not about the viewer's own piece, weaker on Instagram."
+  },
+  {
+   "n": 13,
+   "hook": "A magnet doesn't stick to your gold? Neither does tungsten.",
+   "shock": 4,
+   "curiosity": 5,
+   "clarity": 4,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 27,
+   "usable": true,
+   "note": "27, usable; kept as the idea behind the loop, not the opener."
+  },
+  {
+   "n": 14,
+   "hook": "Every fake gold bar passes the magnet test.",
+   "shock": 5,
+   "curiosity": 4,
+   "clarity": 5,
+   "truth": 1,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 24,
+   "usable": false,
+   "note": "truth 1: fakes with iron or steel inside get caught."
+  },
+  {
+   "n": 15,
+   "hook": "Jewellers hate this magnet trick.",
+   "shock": 3,
+   "curiosity": 4,
+   "clarity": 2,
+   "truth": 2,
+   "worldwide": 4,
+   "visual": 3,
+   "total": 18,
+   "usable": false,
+   "note": "truth 2 and clickbait: no jeweller said anything; clarity 2."
+  }
+ ],
+ "chosen_hook": {
+  "n": 1,
+  "hook": "Your gold passed the magnet test? So would a fake bar sold for almost 18,000 dollars.",
+  "total": 30,
+  "truth": 5
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "shop",
+   "camera": "punch",
+   "prop": {
+    "type": "magnetchain",
+    "pos": "left",
+    "size": 600,
+    "pass_cue": "test?",
+    "bar_cue": "fake",
+    "crack_cue": "18,000",
+    "top": 470
+   },
+   "title": "Your magnet test can't prove gold",
+   "highlight": [
+    "can't",
+    "prove"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Your",
+     "s": "whoosh"
+    },
+    {
+     "at": "test?",
+     "s": "impact"
+    },
+    {
+     "at": "fake",
+     "s": "impact"
+    },
+    {
+     "at": "18,000",
+     "s": "impact"
+    }
+   ],
+   "say": "Your gold passed the magnet test? So would a fake bar sold for almost 18,000 dollars.",
+   "instant": true,
+   "hold": 0.3
+  },
+  {
+   "type": "magnet",
+   "mode": "grab",
+   "title": "What a magnet does catch",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "magnetic.",
+     "s": "whoosh"
+    },
+    {
+     "at": "grabs",
+     "s": "impact"
+    },
+    {
+     "at": "not",
+     "s": "pop"
+    }
+   ],
+   "say": "Gold isn't magnetic. If a magnet grabs it, it's not pure gold.",
+   "not_cue": "not"
+  },
+  {
+   "type": "magnet",
+   "mode": "ignore",
+   "title": "But when nothing moves",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "shrug",
+    "emote": "question"
+   },
+   "sfx": [
+    {
+     "at": "But",
+     "s": "whoosh2"
+    },
+    {
+     "at": "nothing.",
+     "s": "impact"
+    },
+    {
+     "at": "Plenty",
+     "s": "pop"
+    },
+    {
+     "at": "too.",
+     "s": "pop"
+    }
+   ],
+   "say": "But no pull proves almost nothing. Plenty of fakes ignore magnets too."
+  },
+  {
+   "type": "magnet",
+   "mode": "balance",
+   "title": "The worst fake: tungsten",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "worst",
+     "s": "riser"
+    },
+    {
+     "at": "Gold:",
+     "s": "ding"
+    },
+    {
+     "at": "centimetre.",
+     "s": "whoosh"
+    },
+    {
+     "at": "too.",
+     "s": "impact"
+    }
+   ],
+   "say": "The worst is tungsten. Gold: 19.3 grams per cubic centimetre. Tungsten: 19.3 too.",
+   "hold": 0.3
+  },
+  {
+   "type": "magnet",
+   "mode": "coat",
+   "title": "Gold skin, tungsten heart",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "Coat",
+     "s": "whoosh"
+    },
+    {
+     "at": "magnets",
+     "s": "pop"
+    },
+    {
+     "at": "right.",
+     "s": "impact"
+    }
+   ],
+   "say": "Coat it in gold: it ignores magnets and weighs nearly right."
+  },
+  {
+   "type": "magnet",
+   "mode": "drill",
+   "title": "Then someone drilled in",
+   "camera": "punch",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "drilled",
+     "s": "whoosh2"
+    },
+    {
+     "at": "Grey",
+     "s": "riser"
+    },
+    {
+     "at": "tungsten",
+     "s": "impact"
+    }
+   ],
+   "say": "A New York store owner drilled into gold bars he'd bought. Grey tungsten inside.",
+   "hold": 0.3
+  },
+  {
+   "type": "magnet",
+   "mode": "tag",
+   "title": "What it was really worth",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "One",
+     "s": "riser"
+    },
+    {
+     "at": "bought",
+     "s": "coin"
+    },
+    {
+     "at": "3,600.",
+     "s": "impact"
+    }
+   ],
+   "say": "One 10-ounce bar, bought for almost 18,000 dollars, was worth about 3,600.",
+   "hold": 0.3
+  },
+  {
+   "type": "magnet",
+   "mode": "proof",
+   "title": "The only real proof",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point",
+    "emote": "idea"
+   },
+   "sfx": [
+    {
+     "at": "jeweller",
+     "s": "pop"
+    },
+    {
+     "at": "assay",
+     "s": "ding"
+    },
+    {
+     "at": "lied.",
+     "s": "whoosh"
+    },
+    {
+     "at": "said",
+     "s": "riser"
+    }
+   ],
+   "say": "Real proof takes a jeweller or an assay office. The magnet never lied. It just never said real."
+  },
+  {
+   "type": "end",
+   "line": "A magnet can catch a fake, never prove gold",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "sources": [
+  "Physics Van, University of Illinois, 'Is Gold Magnetic?' (opened by A46 25 Dec 2026): \"Pure gold is not magnetic.\"; \"If it is attracted, then it certainly is not pure gold.\"; \"if it's not attracted, that doesn't show that it is gold.\"; \"The magnet test will only show whether or not the ring is made of iron or other material with a high magnetic susceptibility.\" https://van.physics.illinois.edu/ask/listing/378",
+  "MeltValue, 'Is Gold Magnetic? What a Magnet Test Tells You' (opened 25 Dec 2026): \"Tungsten is weakly paramagnetic, so a magnet does not stick to it.\"; \"tungsten-core fakes pass both the magnet test and a density test\"; \"passing the magnet test proves very little.\"; no reaction is \"Consistent with real gold, but also with brass, copper, lead, aluminum and tungsten.\" https://meltvalue.com/is-gold-magnetic",
+  "Silver Bullion (Singapore), 'Detecting Fake Gold & Silver With Magnetism' (29 Apr 2019, opened 25 Dec 2026): \"Tungsten on the other hand is a paramagnetic metal\"; \"The weak magnetic force of a paramagnetic metal cannot be detected when using a standard magnet.\"; \"almost all high-end fake bars utilize tungsten as a filler\". https://www.silverbullion.com.sg/Articles/Detail/Detecting-Fake-Gold-Silver-With-Magnetism-Can/2903",
+  "Royal Society of Chemistry periodic table (opened 25 Dec 2026): tungsten \"Density (g cm−3) | 19.3\" https://periodic-table.rsc.org/element/74/tungsten ; gold \"Density (g cm−3) | 19.3\" https://periodic-table.rsc.org/element/79/gold . LBMA 'Density of Gold': \"19.32 at room temperature\" https://www.lbma.org.uk/wonders-of-gold/items/density-of-gold",
+  "NBC News, 'Counterfeit gold bars discovered in New York City' (image path dated 19 Sep 2012; opened 25 Dec 2026): \"bought $100,000 worth of fake gold bars\"; \"they were actually filled with gray tungsten.\"; \"A counterfeit 10-ounce gold bar bought for almost $18,000 ends up only being worth $3,600, WNYW reported.\"; tungsten used \"since it weighs nearly the same.\" https://www.nbcnews.com/news/us-news/counterfeit-gold-bars-discovered-new-york-city-flna1B5988405",
+  "Fox News, 'Fake gold bars turn up in New York City' (published 19 Sep 2012, opened 25 Dec 2026): \"Fadl, who paid $100,000 for the merchandise\"; \"found gray tungsten, which has nearly the same density as gold\". TheBlaze, 19 Sep 2012: \"store in midtown Manhattan\"; \"A 10-ounce gold bar costing nearly $18,000 turned out to be a counterfeit.\" https://www.foxnews.com/us/fools-gold-counterfeit-bars-turn-up-in-new-york ; https://www.theblaze.com/news/2012/09/19/fake-gold-bars-discovered-at-store-in-midtown-manhattan"
+ ],
+ "sources_checked": "All sources opened 25 Dec 2026 by A46 (web fetch); every spoken and on-screen fact matches. The hook says the fake bar 'would' pass: no source says that bar was magnet-tested; MeltValue says tungsten-core fakes pass the magnet test and Silver Bullion says a standard magnet cannot detect tungsten. Do not say: the magnet test is useless (a grab is a real red flag); tungsten is not magnetic at all (it is weakly paramagnetic: say 'ignores magnets' or 'a magnet does not stick'); gold and tungsten weigh 'exactly' the same (both 19.3 rounded; LBMA gives gold 19.32); that the viewer's jewellery is tungsten (tungsten fakes are bars); any current price or value (3,600 is the 2012 estimate); the store owner's name or shop. Not in done.md; backlog #70 covers the same rule: mark it USED 2026-12-25 slot 8.",
+ "from": "reels/viral/2026-12-25.json"
+}
