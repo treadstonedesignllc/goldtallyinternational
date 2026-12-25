@@ -122,4 +122,4 @@
 - The biggest mass of gold ever found was crushed (125.json, delivered 2026-12-25 slot 1)
 - Czechoslovakia's gold sat in London. Nazi Germany got it (126.json, delivered 2026-12-25 slot 2)
 - Your gold passed the magnet test? So did tungsten (127.json, delivered 2026-12-25 slot 8)
-- IN PROGRESS 2026-12-25 slot 3: Britain's museum lost a court case over a tiny gold boat (Broighter, pitch #170)
+- A museum paid for this gold boat. Then a court took it (128.json, delivered 2026-12-25 slot 3)
