@@ -84,7 +84,9 @@ BAD = {"woman", "women", "girl", "man", "men", "person", "people", "model", "fac
        # A14 review 16 (23 Dec): crystal costume ring cluster for Jaipur, silver signet ring beside a brass wax seal
        "crystal", "crystals", "rhinestone", "seal", "imprint", "wax", "signet",
        # A14 review 17 (24 Dec): Toronto skyline with the CN Tower picked for "riyadh skyline kingdom centre"
-       "toronto", "canada", "ontario"}
+       "toronto", "canada", "ontario",
+       # A14 review 18 (25 Dec): Kathmandu street crowd with shop signs
+       "crowd", "street", "traffic", "road", "motorcycle", "motorbike", "pedestrian", "pedestrians", "tourists"}
 # Photographers whose gold bars all carry one company's logo and slogan.
 BAD_USERS = {"global_intergold", "hamiltonleen", "motionstock",  # motionstock: 3D cash renders with currency signs
              "zlaťáky"}  # Czech dealer: bars with refiner logos (Heraeus) next to platinum bars
