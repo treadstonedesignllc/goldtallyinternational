@@ -462,7 +462,8 @@
      "s": "riser"
     }
    ],
-   "say": "Real proof takes a jeweller or an assay office. The magnet never lied. It just never said real."
+   "say": "Real proof takes a jeweller or an assay office. The magnet never lied. It just never said real.",
+   "hold": 0.7
   },
   {
    "type": "end",
