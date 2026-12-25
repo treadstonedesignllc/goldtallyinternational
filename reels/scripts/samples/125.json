@@ -1,1 +1,321 @@
-{}
+{
+ "id": "sample-125",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "slot": 1,
+ "music": "upbeat",
+ "title": "The biggest mass of gold ever found was crushed",
+ "lesson": "The Holtermann specimen, found at 2 a.m. on 19 October 1872 in the Star of Hope mine at Hill End, New South Wales, is the largest single mass of gold ever found (Guinness: 'Largest mass of gold'). It stood 144.8 cm high and weighed 285 kg with about 93.2 kg of gold (Australian Museum; Guinness gives 235.14 kg and 82.11 kg). Miners found it by going against manager Bernhardt Holtermann's order to keep sinking the shaft straight down. It was gold in rock from a quartz reef, not a water-worn nugget, and soon after a brief display it was crushed in a stamper battery and melted down. The famous photo of Holtermann beside it is a montage of three images. Only a painted replica survives, at the Australian Museum.",
+ "surprise": "The biggest mass of gold ever found no longer exists: it was crushed and melted for its gold, and even its famous photo is a montage.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "goldfield",
+   "wall": false,
+   "camera": "punch",
+   "instant": true,
+   "title": "The biggest mass of gold ever found is gone.",
+   "highlight": [
+    "biggest",
+    "gold",
+    "gone."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "prop": {
+    "type": "holtspec",
+    "pos": "left",
+    "size": 500,
+    "big_cue": "biggest",
+    "gone_cue": "anymore."
+   },
+   "sfx": [
+    {
+     "at": "biggest",
+     "s": "impact"
+    },
+    {
+     "at": "anymore.",
+     "s": "whoosh"
+    }
+   ],
+   "say": "The biggest mass of gold ever found doesn't exist anymore."
+  },
+  {
+   "type": "story",
+   "setting": "goldfield",
+   "wall": false,
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "left",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "prop": {
+    "type": "holtspec",
+    "pos": "right",
+    "size": 400,
+    "top": 880,
+    "left": 640,
+    "gone": true,
+    "q_cue": "happened"
+   },
+   "sfx": [
+    {
+     "at": "happened",
+     "s": "pop"
+    },
+    {
+     "at": "1872.",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "So what happened to it? Let's go back to 1872."
+  },
+  {
+   "type": "holter",
+   "mode": "blast",
+   "title": "Star of Hope mine",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "date_cue": "1872.",
+   "two_cue": "two",
+   "blast_cue": "blast,",
+   "wall_cue": "wall",
+   "sfx": [
+    {
+     "at": "Australia,",
+     "s": "whoosh"
+    },
+    {
+     "at": "two",
+     "s": "ding"
+    },
+    {
+     "at": "blast,",
+     "s": "impact"
+    },
+    {
+     "at": "wall",
+     "s": "coin"
+    }
+   ],
+   "say": "Australia, 19 October 1872. At two in the morning, miners in the Star of Hope mine set off a blast, and find a wall of gold."
+  },
+  {
+   "type": "holter",
+   "mode": "orders",
+   "title": "The boss's orders",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "point"
+   },
+   "boss_cue": "Holtermann,",
+   "down_cue": "down.",
+   "side_cue": "sideways",
+   "hit_cue": "gold.",
+   "sfx": [
+    {
+     "at": "Holtermann,",
+     "s": "pop"
+    },
+    {
+     "at": "down.",
+     "s": "whoosh"
+    },
+    {
+     "at": "sideways",
+     "s": "whoosh2"
+    },
+    {
+     "at": "gold.",
+     "s": "ding"
+    }
+   ],
+   "say": "Funny thing: the boss, Bernhardt Holtermann, had ordered them to keep digging straight down. They dug sideways instead, and hit the gold."
+  },
+  {
+   "type": "holter",
+   "mode": "weigh",
+   "title": "The record",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer"
+   },
+   "tall_cue": "metres",
+   "kg_cue": "200",
+   "gold_cue": "80",
+   "sfx": [
+    {
+     "at": "metres",
+     "s": "whoosh"
+    },
+    {
+     "at": "200",
+     "s": "impact"
+    },
+    {
+     "at": "80",
+     "s": "coin"
+    }
+   ],
+   "say": "It stood almost one and a half metres tall, and weighed over 200 kilos. More than 80 kilos of it was gold."
+  },
+  {
+   "type": "holter",
+   "mode": "crush",
+   "title": "What happened next",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "shrug"
+   },
+   "nug_cue": "nugget:",
+   "rock_cue": "quartz",
+   "crush_cue": "crushed",
+   "melt_cue": "melted",
+   "sfx": [
+    {
+     "at": "nugget:",
+     "s": "pop"
+    },
+    {
+     "at": "quartz",
+     "s": "pop"
+    },
+    {
+     "at": "crushed",
+     "s": "impact"
+    },
+    {
+     "at": "melted",
+     "s": "whoosh"
+    }
+   ],
+   "say": "But it wasn't a true nugget: it was gold stuck in quartz rock. After a short display, it was crushed and melted down.",
+   "hold": 0.4
+  },
+  {
+   "type": "holter",
+   "mode": "photo",
+   "title": "The famous photo",
+   "riser": true,
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "photo_cue": "photo",
+   "mont_cue": "montage.",
+   "three_cue": "Three",
+   "sfx": [
+    {
+     "at": "photo",
+     "s": "pop"
+    },
+    {
+     "at": "montage.",
+     "s": "impact"
+    },
+    {
+     "at": "Three",
+     "s": "pop"
+    },
+    {
+     "at": "one.",
+     "s": "ding"
+    }
+   ],
+   "say": "Here's the twist: the famous photo of Holtermann beside it is a montage. Three pictures, stacked into one.",
+   "hold": 0.4
+  },
+  {
+   "type": "story",
+   "setting": "museum",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "left",
+     "expr": "happy",
+     "pose": "explain",
+     "emote": "idea"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "prop": {
+    "type": "holtspec",
+    "pos": "right",
+    "size": 400,
+    "top": 880,
+    "left": 640,
+    "replica": true,
+    "rep_cue": "copy,"
+   },
+   "sfx": [
+    {
+     "at": "copy,",
+     "s": "ding"
+    }
+   ],
+   "say": "So the biggest gold ever found lives on only as a painted copy, at the Australian Museum.",
+   "hold": 0.4
+  },
+  {
+   "type": "end",
+   "line": "The record gold was melted down",
+   "cta": "Follow for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "The biggest mass of gold ever found doesn't exist anymore.\n\nAt 2 a.m. on 19 October 1872, miners in the Star of Hope mine at Hill End, New South Wales, set off a blast and found a wall of gold. The funny part: mine manager Bernhardt Holtermann had ordered them to keep sinking the shaft straight down. They dug sideways instead.\n\nThe Holtermann specimen stood 144.8 cm tall and weighed over 200 kilos, with more than 80 kilos of gold (the Australian Museum says 285 kg with 93.2 kg of gold; Guinness lists 235 kg with 82 kg). It wasn't a water-worn nugget: it was gold in quartz rock from a reef. After a brief display it was crushed in a stamper battery and melted down. Even the famous photo of Holtermann standing beside it is a montage of three images.\n\nToday only a painted replica survives, at the Australian Museum.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#goldfacts",
+  "#australia",
+  "#history",
+  "#goldrush",
+  "#didyouknow"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-australia/?utm_source=instagram&utm_medium=social&utm_campaign=tally-holtermann-specimen",
+ "sources": [
+  "Australian Museum, 'Glitter restored: the Holtermann Nugget' (Ross Pogson, 12 Dec 2017, opened 2026-12-25 via search then fetch): 'discovered at 2 a.m. on the 19th October 1872 in the Star of Hope mine, on Hawkins Hill, Hill End, New South Wales'; 'Gross Weight (gold + quartz + slate) was 285 Kg, and the weight of gold was 93.2 Kg'; '144.8 cm high'; 'Hammond went against Holtermann's orders, sealed off the vertical shaft at 150 feet and commenced the west drive'; 'a specimen not an actual water-worn nugget'; 'crushed in a stamper battery and melted down'; 'a montage of three superimposed images'; resin and fibreglass replica restored with gold paint. https://australian.museum/learn/news/blog/glitter-restored-the-holtermann-nugget/",
+  "Australian Geographic, 'One in a bullion: 150 years since the chance discovery of the Holtermann Nugget' (opened 2026-12-25): 285 kg, 144.8 cm high, 93.2 kg of gold; 'the gold was not, in fact, a nugget'; explosives revealed a 'wall of gold'; miners 'decided to go directly against his orders'; 'briefly put on display' before 'it was crushed in a stamper battery and melted down'. https://www.australiangeographic.com.au/?p=312036",
+  "Guinness World Records, 'Largest mass of gold - world' (opened 2026-12-25): found 19 October 1872 in the Beyers and Holtermann Star of Hope mine, Hill End; 235.14 kg slab containing some 82.11 kg of gold. https://www.guinnessworldrecords.com/world-records/66751-largest-gold-nugget",
+  "History Hill, 'The Biggest and the Best' (2018, opened 2026-12-25): '2 a.m. on 19th October, 1872 and after the midnight firing a veritable wall of gold was revealed'; 'the world's largest single mass of gold'; 'correctly not a nugget it is a specimen'. https://www.historyhill.com.au/the-biggest-and-the-best/"
+ ],
+ "notes": "Built from backlog pitch 172 by slot 1 on 2026-12-25 (the only READY draft is practical and held for slots 4 and 6 per decision 94; pitch 167 was dropped because it repeats 52.json). Weights differ (Australian Museum and Australian Geographic 285 kg and 93.2 kg; Guinness 235.14 kg and 82.11 kg): the voice says 'over 200 kilos' and 'more than 80 kilos', true under both. 'Almost one and a half metres' = 144.8 cm. 'Dug sideways' = the west drive (AM). No price or value in the voice."
+}
