@@ -118,7 +118,7 @@ Added 2026-12-25 by A13: pitches 165 to 176, every source opened today (web fetc
 - Visuals: a mine lamp swings at "2 a.m.", a wall of glittering rock breaks loose; a scale buckles on "285 kilos" while a gold bar fills to "93 kg"; the specimen drops into a stamper battery, then an old photo splits into three layers on "montage".
 - Note: Guinness gives 235.14 kg and 82.11 kg; the Australian Museum and Australian Geographic give 285 kg and 93.2 kg. Say "over 200 kilos, most of it rock" or name the source for the figure. Do not repeat the Welcome Stranger reel (done.md): this is a reef specimen, not a nugget. Builder may use the museum's replica as the payoff (Australian Museum restored it).
 
-### 173. A warlord built a tea room covered in gold, and it folded up (added 2026-12-25)
+### 173. A warlord built a tea room covered in gold, and it folded up (added 2026-12-25) USED 2026-12-25 slot 7 (133.json)
 - Format: famous object, culture (Japan), single reel, channel YT and IG. Link idea: /guides/gold-facts-and-figures/ or a gold leaf page if one exists.
 - Hook: Japan's most powerful man built a gold room you could pack away.
 - Story: a person (Toyotomi Hideyoshi), a want (to impress the emperor with his power), an obstacle (tea was meant to be humble and plain), an ending (the room is lost, and today only reconstructions shine).

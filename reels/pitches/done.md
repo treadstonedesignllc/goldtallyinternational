@@ -127,3 +127,4 @@
 - A gold tooth crown can be only 40% gold (130.json, delivered 2026-12-25 slot 4)
 - A king kept his collar studs in a Bronze Age gold cup (131.json, delivered 2026-12-25 slot 5)
 - The star on Italian gold tells you who made it (132.json, delivered 2026-12-25 slot 6)
+- IN PROGRESS 2026-12-25 slot 7: A warlord built a tea room covered in gold, and it folded up (133.json)
