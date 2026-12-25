@@ -216,12 +216,14 @@ try:
             elif _j >= 0.30: warns.append(f"{_a} and {_c}: {_j:.0%} shared text (fails at 40%)")
 except Exception as e:
     fails.append(f"Near-duplicate gate could not run: {e}")
-# Warnings (A34, 19 Dec 2026): listed, never fail the build.
-# (1) Sources list (task from A33): every English guide /guides/<slug>/ should end with id="sources" (editorial policy).
-# Hubs (/guides/, /guides/topics/...) are exempt. Switch to a failure once A11's task 202612181604-A11-sources-lists-8-guides is done.
+# (1) Sources list (task from A33; A34 19 Dec warning, failure from 25 Dec after A11 closed 202612181604): every English
+# guide /guides/<slug>/ ends with id="sources" (editorial policy). Hubs (/guides/, /guides/topics/...) are exempt, and so is
+# the price alert guide, which states only facts about our own service (A09, 23 Dec).
+_NO_SOURCES_OK = {"guides/how-to-set-a-gold-price-alert/index.html"}
 for f in sorted(glob.glob("guides/*/index.html")):
-    if f.startswith("guides/topics/"): continue
-    if 'id="sources"' not in open(f).read(): warns.append(f"{f}: no Sources list (guide(..., sources=[...]))")
+    if f.startswith("guides/topics/") or f in _NO_SOURCES_OK: continue
+    if 'id="sources"' not in open(f).read(): fails.append(f"{f}: no Sources list (guide(..., sources=[...])); every guide lists its sources (editorial policy)")
+# Warnings (A34, 19 Dec 2026): listed, never fail the build.
 # (2) Guide photo alt text (area 7): tools/pexels_images.py sets alt to the search phrase, which often does not describe the
 # photo (a "Gold ring macro" that shows a white metal ring). A14 writes what the photo shows and sets "alt_seen" to its photo_id.
 try:

@@ -18,3 +18,20 @@
 /guides/how-to-store-gold-in-a-bank-locker/
 /guides/bringing-gold-to-kenya/
 /guides/bringing-gold-to-bangladesh/
+# Added 25 Dec 2026 (P2 202612250129 from A31): hub crawl dates.
+/
+/guides/
+/gold-price/
+# Added 25 Dec 2026 (P2 202612250247 from A32): price pages that stopped earning impressions 17 Dec.
+/gold-price/php/
+/gold-price/sgd/
+/gold-price/jpy/
+# Added 25 Dec 2026 (CEO order 25 Dec item 3, via A40): the 8 newest country and city pages, live after the 25 Dec noon deploy.
+/guides/how-to-buy-gold-in-qatar/
+/guides/gold-rate-in-nairobi-today/
+/guides/gold-rate-in-colombo-today/
+/guides/how-to-buy-gold-in-sri-lanka/
+/guides/leaving-qatar-with-gold/
+/guides/gold-rate-in-kathmandu-today/
+/guides/gold-rate-in-jeddah-today/
+/guides/how-to-buy-gold-in-nepal/
