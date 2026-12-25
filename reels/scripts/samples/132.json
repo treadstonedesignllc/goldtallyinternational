@@ -1,1 +1,284 @@
-{}
+{
+ "id": "sample-132",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "practical",
+ "music": "upbeat",
+ "title": "The star on Italian gold tells you who made it",
+ "lesson": "Under Italy's Legislative Decree 251/1999, precious metal items made and sold in Italy must be at a legal fineness and carry two marks: the fineness (for gold 750, 585 or 375 thousandths) and the identification mark (Art. 4). The identification mark holds a number identifying the producer or importer and the province initials; the number is assigned by the competent chamber of commerce (Art. 8). Chambers describe the mark as a five-pointed star inside a polygon (Ferrara: a flattened hexagon; the star represents the Republic). Caserta's example is 00 CE; the number cannot be reassigned to another firm except in very special cases, and all punches go back when gold production stops. Items under 1 gram are exempt (Art. 12). Rule: on gold made in Italy, star plus number plus province letters point to one registered maker; 750, 585 or 375 is the gold in thousandths.",
+ "surprise": "A tiny star with a number on Italian gold works like a maker's ID: each number belongs to one registered firm, for good.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "museum",
+   "wall": false,
+   "plain": true,
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.3,
+   "prop": {
+    "type": "starclasp",
+    "pos": "left",
+    "size": 580,
+    "star_cue": "star",
+    "made_cue": "made"
+   },
+   "title": "The star on Italian gold names its maker.",
+   "highlight": [
+    "star"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "chain",
+     "s": "whoosh"
+    },
+    {
+     "at": "star",
+     "s": "impact"
+    },
+    {
+     "at": "made",
+     "s": "ding"
+    }
+   ],
+   "say": "Your Italian gold chain hides a tiny star that tells you who made it!"
+  },
+  {
+   "type": "itstar",
+   "mode": "brand",
+   "title": "So who made it?",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "think",
+    "emote": "question"
+   },
+   "sfx": [
+    {
+     "at": "brand",
+     "s": "pop"
+    },
+    {
+     "at": "anywhere.",
+     "s": "impact"
+    },
+    {
+     "at": "that?",
+     "s": "ding"
+    }
+   ],
+   "say": "But there's no brand name anywhere. So how can a star tell you that?"
+  },
+  {
+   "type": "itstar",
+   "mode": "law",
+   "title": "Two marks, by law",
+   "with": {
+    "who": "tally",
+    "expr": "explain",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "law",
+     "s": "whoosh"
+    },
+    {
+     "at": "made",
+     "s": "pop"
+    },
+    {
+     "at": "two",
+     "s": "impact"
+    }
+   ],
+   "say": "Italian law says gold made and sold in Italy must carry two marks."
+  },
+  {
+   "type": "itstar",
+   "mode": "fine",
+   "title": "Mark 1: gold in thousandths",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "thousandths:",
+     "s": "whoosh"
+    },
+    {
+     "at": "750,",
+     "s": "pop"
+    },
+    {
+     "at": "585",
+     "s": "pop"
+    },
+    {
+     "at": "375",
+     "s": "pop"
+    },
+    {
+     "at": "parts",
+     "s": "ding"
+    }
+   ],
+   "say": "The first is the fineness in thousandths: 750, 585 or 375 parts gold in every 1,000."
+  },
+  {
+   "type": "itstar",
+   "mode": "star",
+   "title": "Mark 2: the maker's mark",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "star",
+     "s": "pop"
+    },
+    {
+     "at": "hexagon.",
+     "s": "whoosh"
+    },
+    {
+     "at": "Republic.",
+     "s": "ding"
+    }
+   ],
+   "say": "The second is a five-pointed star inside a flattened hexagon. The star stands for the Republic."
+  },
+  {
+   "type": "itstar",
+   "mode": "number",
+   "title": "Beside the star",
+   "num_label": "maker's number",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "number",
+     "s": "pop"
+    },
+    {
+     "at": "letters,",
+     "s": "pop"
+    },
+    {
+     "at": "chamber",
+     "s": "whoosh"
+    },
+    {
+     "at": "gives",
+     "s": "coin"
+    }
+   ],
+   "say": "Beside it, a number and two letters, like 00 CE. The province's chamber of commerce gives each maker its number.",
+   "hold": 0.5
+  },
+  {
+   "type": "itstar",
+   "mode": "lock",
+   "title": "Here's the twist",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "hold": 0.4,
+   "sfx": [
+    {
+     "at": "twist:",
+     "s": "riser"
+    },
+    {
+     "at": "good.",
+     "s": "impact"
+    },
+    {
+     "at": "firm,",
+     "s": "impact"
+    },
+    {
+     "at": "cases.",
+     "s": "ding"
+    }
+   ],
+   "say": "Here's the twist: that number belongs to one maker for good. It can't go to another firm, except in very special cases."
+  },
+  {
+   "type": "itstar",
+   "mode": "check",
+   "title": "Check your Italian gold",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point",
+    "emote": "idea"
+   },
+   "sfx": [
+    {
+     "at": "star.",
+     "s": "pop"
+    },
+    {
+     "at": "number",
+     "s": "pop"
+    },
+    {
+     "at": "maker.",
+     "s": "ding"
+    }
+   ],
+   "a_cue": "star,",
+   "b_cue": "number",
+   "c_cue": "maker.",
+   "say": "So look for the tiny star. Star, number and letters point to one registered maker.",
+   "hold": 0.3
+  },
+  {
+   "type": "end",
+   "line": "Star + number + letters = one Italian maker",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Your Italian gold chain has a tiny star that tells you who made it.\n\nUnder Italy's Legislative Decree 251/1999, gold made and sold in Italy must carry two marks: the fineness (750, 585 or 375 parts gold in 1,000) and the maker's identification mark. That mark is a five-pointed star in a flattened hexagon, the star standing for the Republic, then a number and the province letters, like 00 CE. The chamber of commerce of that province assigns the number and keeps the register of mark holders, and the number cannot go to another firm except in very special cases. Pieces under 1 gram are exempt.\n\nSave this for the next time you look at Italian gold: star, number and letters point to one registered maker.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#italiangold",
+  "#hallmark",
+  "#goldchain",
+  "#750gold",
+  "#jewelry"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-hallmarks-explained/?utm_source=instagram&utm_medium=social&utm_campaign=tally-italian-star-mark",
+ "sources": [
+  "Legislative Decree 22 May 1999 n. 251 (Normattiva consolidated text in force 17-2-2016, copy hosted by the Florence Chamber of Commerce, opened by A36 2026-12-25 via search then fetch): Art. 3 c. 2 'per l'oro, 750, 585, 375 millesimi'; Art. 4 c. 1 'debbono essere a titolo legale e portare impresso il titolo stesso ed il marchio di identificazione'; Art. 8 c. 2 'il numero atto ad identificare il produttore od importatore e la sigla della provincia'; Art. 8 c. 3 'assegnato dalla camera di commercio competente'; Art. 11 c. 1 'Le matrici vengono depositate presso le camere di commercio'; Art. 12 c. 1 a) 'gli oggetti di peso inferiore ad un grammo'; Art. 14 c. 4 'Tale registro e' pubblico.' https://www.fi.camcom.gov.it/sites/default/files/d.lgs_n.251_1999.pdf",
+  "Chamber of Commerce of Ferrara and Ravenna, precious metals page (opened 2026-12-25): 'ha una forma particolare (esagono schiacciato)'; 'contiene il simbolo della stella (che rappresenta la Repubblica)'; 'seguito da un numero e dalla sigla della Provincia'. https://www.fe.camcom.it/print/pdf/node/2433",
+  "Chamber of Commerce of Caserta, 'Metalli preziosi' (opened 2026-12-25): 'questo numero seguito dalla sigla della provincia di appartenenza (00 CE)'; 'i marchi obbligatori che ogni oggetto deve contenere sono 2'; 'non può essere riassegnato a nessuna altra azienda, salvo casi molto particolari'; 'dovranno essere riconsegnati tutti i punzoni che sono stati riprodotti' (on cessation of gold production); 'Presso la Camera di Commercio viene custodita la matrice'. https://www.ce.camcom.it/sites/default/files/contenuto_redazione/metalli_preziosi.pdf",
+  "Chamber of Commerce of Basilicata, identification mark page (opened 2026-12-25): 'è costituita da una poligonale contenente una stella a cinque punte'; 'un numero atto ad identificare l'azienda assegnataria e la sigla della provincia dove questa risiede'; 'Registro degli assegnatari del marchio di identificazione'. https://www.basilicata.camcom.it/print/599",
+  "Chamber of Commerce of Brindisi, 'info oggetti preziosi' (opened 2026-12-25): 'un'impronta poligonale racchiudente una stella, un numero e sigla di provincia'; 'Numero e sigla della provincia individuano il produttore o chi cura l'immissione in commercio'. https://www.br.camcom.it/sites/default/files/contenuto_redazione/info_oggetti_preziosi.pdf"
+ ],
+ "notes": "Built by slot 6 on 2026-12-25 from A36 draft 2026-12-25-italian-star-mark-maker.json (practical, drafted for slot 6; not yet READY-listed, so the builder verified every line). Builder searched, then fetched the decree (Florence chamber copy), Ferrara, Basilicata, Brindisi and Caserta chamber pages; every voice line confirmed. Scene 8 'So check the clasp for the star' became 'So look for the tiny star' (no source places the mark at the clasp). New scene type itstar (brand, law, fine, star, number, lock, check) replaces the statement and rows cards; new hook prop starclasp (magnifier over a clasp tag with the star mark, 00 CE and 750; star flashes on 'star', WHO MADE IT? on 'made'). Music upbeat (rotation)."
+}

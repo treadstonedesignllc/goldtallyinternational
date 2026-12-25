@@ -1294,6 +1294,17 @@ function tlToiletSvg(gid, gold) {
     `<ellipse cx="0" cy="-152" rx="120" ry="36" fill="${F}" stroke="${E}" stroke-width="6"/><ellipse class="tlbowl" cx="0" cy="-150" rx="80" ry="21" fill="${D}"/>` +
     `<path d="M-92 -134 Q-90 -78 -54 -54" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linecap="round" opacity="${gold ? .45 : .7}"/><rect x="-62" y="-290" width="18" height="96" rx="9" fill="#FFFFFF" opacity="${gold ? .38 : .6}"/>`;
 }
+/* Italian maker's identification mark (132.json; Legislative Decree 251/1999 Art. 8; Ferrara chamber: star in a flattened hexagon, then a number and the province letters). Generic: 00 CE is the Caserta chamber's own example, never a real firm. Centred on 0,0, about 520 x 200. o: { fill, edge, ink, num, prov, star (false hides), hex (false hides) } */
+function itStarPath(cx, cy, R, r) { let d = ""; for (let k = 0; k < 10; k++) { const a = -Math.PI / 2 + k * Math.PI / 5, q = k % 2 ? r : R; d += (k ? "L" : "M") + (cx + q * Math.cos(a)).toFixed(1) + " " + (cy + q * Math.sin(a)).toFixed(1) + " "; } return d + "Z"; }
+const IT_HEX = "M-250 0 L-192 -96 L192 -96 L250 0 L192 96 L-192 96 Z";
+function itMarkSvg(o) {
+  o = o || {}; const ink = o.ink || "#5A3A0A";
+  return (o.fill ? '<path d="' + IT_HEX + '" fill="' + o.fill + '" stroke="' + (o.edge || "#7A5512") + '" stroke-width="8" stroke-linejoin="round"/>' : '') +
+    (o.hex === false ? '' : '<path d="M-226 0 L-178 -78 L178 -78 L226 0 L178 78 L-178 78 Z" fill="none" stroke="' + ink + '" stroke-width="11" stroke-linejoin="round"/>') +
+    (o.star === false ? '' : '<path d="' + itStarPath(-122, 4, 54, 22) + '" fill="' + ink + '"/>') +
+    (o.num ? '<text x="8" y="32" text-anchor="middle" font-family="Inter" font-weight="900" font-size="86" fill="' + ink + '">' + o.num + '</text>' : '') +
+    (o.prov ? '<text x="146" y="32" text-anchor="middle" font-family="Inter" font-weight="900" font-size="86" fill="' + ink + '">' + o.prov + '</text>' : '');
+}
 function prop(type, label) {
   const lab = label ? `<text x="200" y="380" text-anchor="middle" font-family="Inter" font-weight="800" font-size="40" fill="#F7F1E3">${label}</text>` : "";
   const P = {
@@ -1410,6 +1421,21 @@ function prop(type, label) {
         `<path d="M298 305 L372 379" stroke="#1B120C" stroke-width="40" stroke-linecap="round"/><path d="M298 305 L372 379" stroke="#6E4A22" stroke-width="26" stroke-linecap="round"/></g>` +
         `<g class="t9pill" opacity="0"><rect x="206" y="6" width="190" height="66" rx="33" fill="#C9D0DA" stroke="#FFFFFF" stroke-width="5"/><text x="301" y="51" text-anchor="middle" font-family="Inter" font-weight="900" font-size="36" fill="#1B120C">SILVER</text></g>` +
         `<g class="t9not" opacity="0"><rect x="6" y="336" width="196" height="60" rx="30" fill="#E5534B" stroke="#FFFFFF" stroke-width="5"/><text x="104" y="377" text-anchor="middle" font-family="Inter" font-weight="900" font-size="32" fill="#FFFFFF">NOT GOLD</text></g>`;
+    })(),
+    starclasp: (() => {
+      // hook and loop prop (132.json): a gold chain ending in a clasp tag stamped with a tiny star mark and 750; a magnifier over the tag shows the star in a flattened hexagon with 00 CE; on star_cue the star flashes and the lens punches in; a WHO MADE IT? pill on made_cue
+      let links = "";
+      for (let k = 0; k < 7; k++) { const u = k / 6, x = -6 + 150 * u, y = 40 + 150 * u * u, r = (Math.atan2(300 * u + 1e-3, 150) * 180 / Math.PI).toFixed(1); links += `<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${r})"><ellipse rx="22" ry="12" fill="none" stroke="#5E3F0A" stroke-width="11"/><ellipse rx="22" ry="12" fill="none" stroke="url(#pscg)" stroke-width="6"/></g>`; }
+      return `<defs><linearGradient id="pscg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><radialGradient id="psch" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".8"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient><clipPath id="pscclip"><circle cx="200" cy="207" r="134"/></clipPath></defs>` +
+        `<ellipse class="scglow" cx="200" cy="210" rx="200" ry="190" fill="url(#psch)" opacity=".6"/>` +
+        `<g class="scall">${links}<circle cx="160" cy="196" r="16" fill="none" stroke="#5E3F0A" stroke-width="12"/><circle cx="160" cy="196" r="16" fill="none" stroke="url(#pscg)" stroke-width="7"/>` +
+        `<circle cx="200" cy="207" r="134" fill="#2A2116"/><g clip-path="url(#pscclip)"><rect x="60" y="100" width="280" height="214" rx="26" fill="url(#pscg)" stroke="#7A5512" stroke-width="8"/><path d="M80 124 Q200 106 320 124" stroke="#FFFFFF" stroke-width="8" fill="none" stroke-linecap="round" opacity=".55"/>` +
+        `<g class="scmark"><g transform="translate(200 180) scale(.47)">${itMarkSvg({ num: "00", prov: "CE", ink: "#5A3A0A" })}</g></g>` +
+        `<rect x="140" y="232" width="120" height="58" rx="10" fill="none" stroke="#6A4A0E" stroke-width="6"/><text x="200" y="279" text-anchor="middle" font-family="Inter" font-weight="900" font-size="46" fill="#6A4A0E">750</text>` +
+        `<path class="scstar" d="${itStarPath(142.7, 181.9, 38, 15)}" fill="#FFFFFF" opacity="0"/><rect class="scshine" x="-60" y="90" width="40" height="240" fill="#FFFFFF" opacity=".35" transform="skewX(-18)"/></g>` +
+        `<circle cx="200" cy="207" r="134" fill="none" stroke="#1B120C" stroke-width="22"/><circle cx="200" cy="207" r="134" fill="none" stroke="#DDE3EA" stroke-width="9"/><path d="M110 140 A110 110 0 0 1 180 86" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity=".7"/>` +
+        `<path d="M298 305 L372 379" stroke="#1B120C" stroke-width="40" stroke-linecap="round"/><path d="M298 305 L372 379" stroke="#6E4A22" stroke-width="26" stroke-linecap="round"/></g>` +
+        `<g class="scmade" opacity="0"><rect x="146" y="6" width="250" height="66" rx="33" fill="#F0C75A" stroke="#FFFFFF" stroke-width="5"/><text x="271" y="50" text-anchor="middle" font-family="Inter" font-weight="900" font-size="30" fill="#1B120C">WHO MADE IT?</text></g>`;
     })(),
     magnetchain: (() => {
       // hook and loop prop (127.json): a horseshoe magnet hovers over a gold chain that does not move; a green PASSED stamp thumps onto the chain on pass_cue; a gold bar slams down with an "almost $18,000" tag on bar_cue; the stamp cracks red on crack_cue
