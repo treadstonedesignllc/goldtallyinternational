@@ -266,6 +266,7 @@ input[type=range]{width:100%;accent-color:var(--ink);height:28px}
 .alert-form .fgrid{grid-template-columns:repeat(3,minmax(0,1fr))}
 .alert-form .btn{width:100%}
 .alert-form .form-msg{color:var(--gold-l)}
+.alert-form .form-next{margin:8px 0 0;font-size:14px;line-height:1.5;color:#EFE8D8}.alert-form .form-next a{color:var(--gold-l)}
 @media (max-width:900px){.alert-grid{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:600px){.alert-form .fgrid{grid-template-columns:minmax(0,1fr)}}
 

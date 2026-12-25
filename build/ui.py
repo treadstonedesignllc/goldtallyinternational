@@ -340,7 +340,7 @@ def alert_form(cur_id="al-c"):
 <div class="field"><label for="{cur_id}">Currency</label>{cur_select(cur_id, "currency")}</div>
 <div class="field"><label for="{cur_id}-p">24K target per gram</label><input id="{cur_id}-p" name="target" type="number" inputmode="decimal" min="0" step="any" required placeholder="Target price" aria-describedby="{cur_id}-h"><small id="{cur_id}-h" data-alert-now>We email you once when 24K gold reaches this price.</small></div>
 <div class="field full"><label class="check"><input type="checkbox" name="weekly" value="yes"> Also send the weekly gold summary: prices, charts and new guides. No predictions, no spam.</label></div>
-<div class="field full"><button class="btn" type="submit">Set my alert</button><small>Unsubscribe in one click. We never share your email. See our <a href="/privacy/">privacy policy</a>.</small><p class="form-msg" role="status" hidden></p></div>
+<div class="field full"><button class="btn" type="submit">Set my alert</button><small>Unsubscribe in one click. We never share your email. See our <a href="/privacy/">privacy policy</a>.</small><p class="form-msg" role="status" hidden></p><p class="form-next" hidden>While you wait for the confirmation email: add the gold you own to <a href="/my-gold/">My Gold Vault</a> to see what it is worth each day, or read the <a href="/gold-market-signal/">Gold Market Signal</a> for what is moving gold this week.</p></div>
 </div></form>'''
 
 

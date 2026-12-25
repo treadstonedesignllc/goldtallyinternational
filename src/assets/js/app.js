@@ -547,7 +547,7 @@
         var data = new URLSearchParams(new FormData(f)).toString();
         var btn = $("button[type=submit]", f); if (btn) btn.disabled = true;
         fetch(GT.config.forms.endpoint, { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: data })
-          .then(function (r) { if (!r.ok) throw 0; f.reset(); msg.textContent = f.getAttribute("data-success") || "Thank you. We have received your details."; })
+          .then(function (r) { if (!r.ok) throw 0; f.reset(); msg.textContent = f.getAttribute("data-success") || "Thank you. We have received your details."; var nx = $(".form-next", f); if (nx) nx.hidden = false; })
           .catch(function () { msg.textContent = "Something went wrong. Please try again in a moment."; })
           .then(function () { msg.hidden = false; if (btn) btn.disabled = false; });
       });
