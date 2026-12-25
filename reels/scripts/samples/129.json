@@ -1,1 +1,575 @@
-{}
+{
+ "id": "sample-129",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "story",
+ "slot": 9,
+ "date": "2026-12-25",
+ "music": "cinematic",
+ "music_acts": {
+  "1": "cinematic: cool airport ambience, a low synth pad and a slow ticking clock; one deep note on 'Someone else gets there first'",
+  "2": "rise: a tight pulsing bass under the truck and the waybill, a hard cut to silence before 'that copy was printed', then driving percussion through the forklift, the empty floor, the melting and the highway stop",
+  "3": "cinematic, slow and hollow: a lone piano over the guilty plea and the bracelets; the last note rings out on 'never came back'"
+ },
+ "title": "A fish receipt stole 400 kilos of gold",
+ "title_options": [
+  {
+   "text": "A fish receipt stole 400 kilos of gold",
+   "pick": true
+  },
+  {
+   "text": "They stole $20 million in gold with a fish receipt",
+   "pick": false
+  },
+  {
+   "text": "Your fish receipt, worth 6,600 gold bars",
+   "pick": false
+  }
+ ],
+ "on_screen_hook": "Your fish receipt. C$20 million in gold.",
+ "lesson": "On 17 April 2023 an Air Canada flight from Zurich landed at Toronto Pearson with 6,600 gold bars (about 400 kg, worth more than 20 million Canadian dollars) and about 2.5 million Canadian dollars in foreign currency. About two and a half hours later a truck driver collected it from the Air Canada cargo warehouse with a duplicate air waybill for a seafood shipment picked up the day before, printed inside the warehouse. Brink's arrived that evening to find it gone. Police say the gold was melted into crude bracelets and some proceeds bought guns; the man police say drove the truck was stopped in Pennsylvania in September 2023 with 65 guns. Arsalan Chaudhary pleaded guilty in 2026 and got four years and a 40-year order to repay 22 million dollars. About 90,000 dollars of gold has been recovered.",
+ "surprise": "The paper that released 400 kilos of gold was a copy of a used seafood waybill, printed inside the airline's own warehouse.",
+ "acts": {
+  "1": "scenes 1 to 4: the receipt, the flight from Zurich, 6,600 bars, the warehouse and the threat",
+  "2": "scenes 5 to 11: the truck, the seafood waybill, the twist (scene 7), the forklift, Brink's finds nothing, the melting, the guns in Pennsylvania",
+  "3": "scenes 12 to 16: the ringleader lands at the same airport, the sentence, six bracelets, the closing line, sign-off"
+ },
+ "caption": "Your fish order comes with a receipt. In Toronto, one like it walked out with more than 20 million Canadian dollars in gold.\n\nOn 17 April 2023 an Air Canada flight from Zurich landed at Toronto Pearson airport carrying 6,600 gold bars from a Swiss refinery, about 400 kilos, plus about 2.5 million Canadian dollars in foreign currency. The shipment went into an Air Canada cargo warehouse to wait for Brink's. About two and a half hours after landing, a truck driver presented an air waybill for a seafood shipment that had already been picked up the day before. Police say the copy was printed inside the Air Canada cargo facility. A forklift loaded the gold onto his truck and he drove away. When Brink's arrived that evening, the gold was gone.\n\nPolice say the bars were melted down and made into crude bracelets, and some of the money went on guns. In September 2023 the man police say drove the truck was stopped in Pennsylvania with 65 guns. In 2026 Arsalan Chaudhary, called the ringleader, flew back from Dubai, pleaded guilty and was sentenced to four years, with 40 years to repay 22 million dollars. Police have recovered about 90,000 dollars of gold. It is the largest gold theft in Canadian history.\n\nIf you had been the worker handed that fish receipt, what would you have done?",
+ "caption_options": [
+  {
+   "text": "Your fish order comes with a receipt. In Toronto, one like it walked out with more than 20 million Canadian dollars in gold.\n\nOn 17 April 2023 an Air Canada flight from Zurich landed at Toronto Pearson airport carrying 6,600 gold bars from a Swiss refinery, about 400 kilos, plus about 2.5 million Canadian dollars in foreign currency. The shipment went into an Air Canada cargo warehouse to wait for Brink's. About two and a half hours after landing, a truck driver presented an air waybill for a seafood shipment that had already been picked up the day before. Police say the copy was printed inside the Air Canada cargo facility. A forklift loaded the gold onto his truck and he drove away. When Brink's arrived that evening, the gold was gone.\n\nPolice say the bars were melted down and made into crude bracelets, and some of the money went on guns. In September 2023 the man police say drove the truck was stopped in Pennsylvania with 65 guns. In 2026 Arsalan Chaudhary, called the ringleader, flew back from Dubai, pleaded guilty and was sentenced to four years, with 40 years to repay 22 million dollars. Police have recovered about 90,000 dollars of gold. It is the largest gold theft in Canadian history.\n\nIf you had been the worker handed that fish receipt, what would you have done?",
+   "pick": true
+  },
+  {
+   "text": "A paper for a seafood order that was already collected. That is all it took to drive away with 6,600 gold bars.\n\nThe true story of the April 2023 Toronto Pearson gold heist, the biggest gold theft in Canadian history, and why almost none of the gold has ever been found.\n\nWould you have checked the date on that waybill?",
+   "pick": false
+  },
+  {
+   "text": "400 kilos of gold left an airport warehouse on a fish receipt, hours before the armoured van arrived.\n\nToronto, 17 April 2023: 6,600 bars from Zurich, a waybill printed inside the warehouse, a truck, and gold melted into crude bracelets. Six bracelets are all police found.\n\nWhat would you have done if that truck pulled up to your dock?",
+   "pick": false
+  }
+ ],
+ "hashtags": [
+  "#gold",
+  "#truecrime",
+  "#heist",
+  "#truestory",
+  "#toronto",
+  "#storytime"
+ ],
+ "hashtags_options": [
+  {
+   "tags": [
+    "#gold",
+    "#truecrime",
+    "#heist",
+    "#truestory",
+    "#toronto",
+    "#storytime"
+   ],
+   "pick": true
+  },
+  {
+   "tags": [
+    "#gold",
+    "#goldheist",
+    "#truecrime",
+    "#airport",
+    "#crime"
+   ],
+   "pick": false
+  },
+  {
+   "tags": [
+    "#gold",
+    "#heist",
+    "#truestory",
+    "#canada",
+    "#robbery",
+    "#history"
+   ],
+   "pick": false
+  }
+ ],
+ "sources": [
+  "NBC News, April 2024 (https://www.nbcnews.com/news/world/145m-gold-heist-toronto-airport-results-charges-airline-employee-8-oth-rcna148253): 6,600 gold bars, 419 kg, more than 20 million Canadian dollars, ordered from a refinery in Zurich; 'a bill for seafood that was picked up the day before was used to pick up the gold. The duplicate bill was printed off at the Air Canada warehouse'; 'They needed people within Air Canada to facilitate this theft'; 'we believe they melted down the gold and with the profits they got from the gold they used to purchase illegal firearms'; driver arrested in Pennsylvania after a traffic stop, 65 firearms destined for Canada; only about CA$90,000 recovered; largest gold heist in Canadian history",
+  "Al Jazeera, 17 April 2024 (https://www.aljazeera.com/news/2024/4/17/police-make-multiple-arrests-in-largest-gold-theft-in-canadian-history): gold from a refinery in Switzerland, 400 kg; 'Two and a half hours later, a man driving a truck arrived at the loading dock'; waybill printed at the Air Canada cargo facility; 2.5 million Canadian dollars in foreign bank notes; six 'crudely made' gold bracelets worth about 89,000 Canadian dollars",
+  "CBS News, 17 April 2024 (https://www.cbsnews.com/news/canada-gold-heist-toronto-police-charge-suspects): arrived on an afternoon flight from Zurich on April 17, 2023; fraudulent airway bill; later in the evening Brink's arrived and found the shipment already taken; driver arrested in Pennsylvania in September after troopers found 65 firearms in his rental vehicle; Project 24K; smelting equipment used to melt the bars into items like bracelets",
+  "National Post via unpublished.ca, 8 April 2026 (https://unpublished.ca/node/948487): Arsalan Chaudhary, ringleader, four years (Judge Shannon McPherson, Brampton); waybill for a seafood shipment picked up the day before; an Air Canada employee used a forklift to load the container onto the truck; gold melted in the basement of a Mississauga jewellery store into crude bracelets; he moved to Dubai at the end of 2023, returned in January 2026 and surrendered at Pearson; six crude bracelets worth about 90,000 dollars recovered",
+  "National Post via unpublished.ca, 24 March 2026 (https://unpublished.ca/node/946398): Chaudhary pleaded guilty to theft over $5,000 on 23 March 2026; some proceeds bought guns in the US for smuggling into Canada",
+  "Toronto Life, 9 April 2026 (https://torontolife.com/city/the-pearson-gold-heist-ringleader-has-been-sentenced-to-four-years-in-prison-and-must-repay-22-million/): four years and ordered to repay $22 million to Brink's; restitution order that will last 40 years; 6,600 gold bars and $2.5 million in cash",
+  "Global News / Canadian Press, 5 Oct 2026 (https://globalnews.ca/news/12087718/parmpal-sidhu-pearson-gold-heist-trial/): fish waybill with a handwritten number for the gold shipment added; driver arrested in Pennsylvania in September 2023",
+  "Narcity / Canadian Press, 2 Nov 2026 (https://www.narcity.com/toronto/lawyers-make-final-pitches-in-gold-heist-trial): the trial of an accused Air Canada employee is heard by a judge alone, ruling expected late January 2027 (so no worker is named or called guilty in this script)"
+ ],
+ "line_at_19s": "Brink's will collect it tonight. Someone else gets there first.",
+ "twist_at_word": 102,
+ "music_by_act": {
+  "1": "cinematic",
+  "2": "rise",
+  "3": "cinematic"
+ },
+ "link": "https://www.goldtallyinternational.com/guides/how-to-store-gold-safely/?utm_source=instagram&utm_medium=social&utm_campaign=tally-fish-receipt-gold",
+ "scenes": [
+  {
+   "type": "story",
+   "act": 1,
+   "setting": "heathrow",
+   "camera": "punch",
+   "title": "Your fish receipt. C$20 million in gold.",
+   "highlight": [
+    "C$20",
+    "gold."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "receipt.",
+     "s": "pop"
+    },
+    {
+     "at": "steals",
+     "s": "whoosh"
+    },
+    {
+     "at": "twenty",
+     "s": "coin"
+    },
+    {
+     "at": "gold.",
+     "s": "impact"
+    }
+   ],
+   "say": "Your fish order has a receipt. One like it steals twenty million Canadian dollars of gold.",
+   "instant": true,
+   "prop": {
+    "type": "fishgold",
+    "pos": "left",
+    "size": 620,
+    "bill_cue": "receipt.",
+    "steal_cue": "steals",
+    "money_cue": "twenty"
+   }
+  },
+  {
+   "type": "fishbill",
+   "mode": "land",
+   "act": 1,
+   "title": "Toronto Pearson airport",
+   "say": "April 17, 2023. An Air Canada flight from Zurich lands in Toronto.",
+   "sfx": [
+    {
+     "at": "April",
+     "s": "whoosh"
+    },
+    {
+     "at": "Zurich",
+     "s": "whoosh2"
+    },
+    {
+     "at": "Toronto.",
+     "s": "ding"
+    }
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   }
+  },
+  {
+   "type": "fishbill",
+   "mode": "hold",
+   "act": 1,
+   "title": "In its hold",
+   "say": "In its hold: 6,600 gold bars from a Swiss refinery. About 400 kilos. Plus millions in foreign cash.",
+   "sfx": [
+    {
+     "at": "6,600",
+     "s": "riser"
+    },
+    {
+     "at": "Swiss",
+     "s": "pop"
+    },
+    {
+     "at": "400",
+     "s": "coin"
+    },
+    {
+     "at": "cash.",
+     "s": "ding"
+    }
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   }
+  },
+  {
+   "type": "fishbill",
+   "mode": "warehouse",
+   "act": 1,
+   "title": "Waiting for Brink's",
+   "say": "It goes into an Air Canada cargo warehouse. Brink's will collect it tonight. Someone else gets there first.",
+   "sfx": [
+    {
+     "at": "warehouse.",
+     "s": "whoosh"
+    },
+    {
+     "at": "Brink's",
+     "s": "pop"
+    },
+    {
+     "at": "Someone",
+     "s": "riser"
+    },
+    {
+     "at": "first.",
+     "s": "impact"
+    }
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "think"
+   }
+  },
+  {
+   "type": "fishbill",
+   "mode": "dock",
+   "act": 2,
+   "title": "The loading dock",
+   "say": "Two and a half hours after landing, a truck backs up to the loading dock. The driver hands over a paper.",
+   "sfx": [
+    {
+     "at": "Two",
+     "s": "whoosh"
+    },
+    {
+     "at": "dock.",
+     "s": "whoosh2"
+    },
+    {
+     "at": "paper.",
+     "s": "pop"
+    }
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "think"
+   }
+  },
+  {
+   "type": "fishbill",
+   "mode": "bill",
+   "act": 2,
+   "title": "The paper",
+   "say": "It is a copy of a seafood waybill. That seafood was picked up the day before.",
+   "sfx": [
+    {
+     "at": "copy",
+     "s": "pop"
+    },
+    {
+     "at": "seafood",
+     "s": "ding"
+    },
+    {
+     "at": "before.",
+     "s": "impact"
+    }
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   }
+  },
+  {
+   "type": "fishbill",
+   "mode": "printer",
+   "act": 2,
+   "title": "The twist",
+   "say": "And that copy? Printed inside Air Canada's own warehouse. Police say the thieves had people on the inside.",
+   "sfx": [
+    {
+     "at": "Printed",
+     "s": "whoosh"
+    },
+    {
+     "at": "warehouse.",
+     "s": "impact"
+    },
+    {
+     "at": "inside.",
+     "s": "impact"
+    }
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "hush": true,
+   "hold": 0.5
+  },
+  {
+   "type": "fishbill",
+   "mode": "forklift",
+   "act": 2,
+   "title": "Loaded and gone",
+   "say": "A forklift loads the gold onto his truck. He drives away.",
+   "sfx": [
+    {
+     "at": "forklift.",
+     "s": "whoosh2"
+    },
+    {
+     "at": "drives",
+     "s": "whoosh"
+    },
+    {
+     "at": "away.",
+     "s": "impact"
+    }
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "think"
+   }
+  },
+  {
+   "type": "fishbill",
+   "mode": "empty",
+   "act": 2,
+   "title": "Brink's arrives",
+   "say": "That evening, Brink's arrives. The gold is already gone.",
+   "sfx": [
+    {
+     "at": "evening,",
+     "s": "whoosh"
+    },
+    {
+     "at": "arrives.",
+     "s": "pop"
+    },
+    {
+     "at": "gone.",
+     "s": "impact"
+    }
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "sad",
+    "pose": "think"
+   }
+  },
+  {
+   "type": "fishbill",
+   "mode": "melt",
+   "act": 2,
+   "title": "Where did it go?",
+   "say": "Police say the bars are melted in the basement of a jewellery store and turned into crude bracelets.",
+   "sfx": [
+    {
+     "at": "Police",
+     "s": "whoosh"
+    },
+    {
+     "at": "melted",
+     "s": "whoosh2"
+    },
+    {
+     "at": "jewellery",
+     "s": "pop"
+    },
+    {
+     "at": "bracelets.",
+     "s": "ding"
+    }
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "think"
+   }
+  },
+  {
+   "type": "fishbill",
+   "mode": "guns",
+   "act": 2,
+   "title": "The money trail",
+   "say": "Police say some money buys guns. That September, the man they say drove the truck is stopped in Pennsylvania. 65 guns in his car.",
+   "sfx": [
+    {
+     "at": "guns.",
+     "s": "impact"
+    },
+    {
+     "at": "September,",
+     "s": "whoosh"
+    },
+    {
+     "at": "Pennsylvania.",
+     "s": "whoosh2"
+    },
+    {
+     "at": "65",
+     "s": "impact"
+    }
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   }
+  },
+  {
+   "type": "fishbill",
+   "mode": "arrive",
+   "act": 3,
+   "title": "The organiser comes back",
+   "say": "January 2026. The organiser, Arsalan Chaudhary, flies back from Dubai. He lands at the very same airport, and surrenders.",
+   "sfx": [
+    {
+     "at": "January",
+     "s": "whoosh"
+    },
+    {
+     "at": "Arsalan",
+     "s": "pop"
+    },
+    {
+     "at": "same",
+     "s": "ding"
+    },
+    {
+     "at": "surrenders.",
+     "s": "impact"
+    }
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   }
+  },
+  {
+   "type": "fishbill",
+   "mode": "court",
+   "act": 3,
+   "title": "The sentence",
+   "say": "He pleads guilty. Four years in prison. Forty years to repay 22 million.",
+   "sfx": [
+    {
+     "at": "guilty.",
+     "s": "impact"
+    },
+    {
+     "at": "Four",
+     "s": "whoosh"
+    },
+    {
+     "at": "prison.",
+     "s": "impact"
+    },
+    {
+     "at": "Forty",
+     "s": "whoosh2"
+    },
+    {
+     "at": "million.",
+     "s": "coin"
+    }
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "think"
+   }
+  },
+  {
+   "type": "fishbill",
+   "mode": "recover",
+   "act": 3,
+   "title": "And the gold?",
+   "say": "And the gold? Police find six crude bracelets. About 90,000 dollars, out of twenty million.",
+   "sfx": [
+    {
+     "at": "six",
+     "s": "pop"
+    },
+    {
+     "at": "90,000",
+     "s": "coin"
+    },
+    {
+     "at": "twenty",
+     "s": "impact"
+    }
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "sad",
+    "pose": "think"
+   }
+  },
+  {
+   "type": "fishbill",
+   "mode": "loop",
+   "act": 3,
+   "title": "The fish was already gone. Now, so is the gold.",
+   "say": "The fish was already gone. Now, so is the gold.",
+   "sfx": [
+    {
+     "at": "fish",
+     "s": "pop"
+    },
+    {
+     "at": "gold.",
+     "s": "impact"
+    }
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "point"
+   },
+   "hold": 0.6
+  },
+  {
+   "type": "end",
+   "act": 3,
+   "line": "One fish receipt. 400 kilos of gold.",
+   "cta": "A new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "notes": "A49 25 Dec 2026. Playbook 25 Dec: 'Your' in frame 1 and the first spoken line; a famous theft (largest gold theft in Canadian history); a true money figure in the first spoken lines ('twenty million dollars' = more than CA$20 million, said as Canadian in caption and lesson); closing line recasts the opening. Twist at scene 7. Guest 'leo' stands in for the driver (never voiced, never named; his Canadian charges are untried, so he is 'the man police say drove the truck'). The accused Air Canada workers are not named: one trial awaits a ruling (late January 2027), one is a fugitive. Melting and the guns are attributed to police. Dramatised: the staff badge on the desk, the cap, the shelf, the courtroom calendar. Weight said as 'about 400 kilos' (sources give 400 to 419 kg). Backlog pitch #36 (seafood receipt) is used by this script. A50 25 Dec: hook says Canadian dollars (on screen C$20 million); scene 6 cut to two breaths; twist line reworded; Chaudhary 'surrenders' at Pearson (January 2026, source 4); guilty plea moved to the sentence scene; closing line recasts the opening. A51 25 Dec 2026: built with the new fishbill scene type (14 modes) and the fishgold hook prop; the driver, attendant, guards, officers and the organiser are faceless silhouettes (guest leo dropped); no airline livery, no guns drawn (closed cases only). Source pages could not be opened this run (fetch permission unanswered); every claim is from A49's quoted source notes, which A50 also checked."
+}
