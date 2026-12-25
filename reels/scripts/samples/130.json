@@ -102,7 +102,8 @@
      "s": "ding"
     }
    ],
-   "say": "Pure gold is too soft. The American Dental Association says it must be hardened with a harder metal, like copper, silver or platinum."
+   "say": "Pure gold is too soft. The American Dental Association says it must be hardened with a harder metal, like copper, silver or platinum.",
+   "hold": 0.9
   },
   {
    "type": "dentcrown",
@@ -143,9 +144,9 @@
     ]
    ],
    "row_cues": [
-    "High",
-    "60",
-    "with"
+    "noble",
+    "like",
+    "gold."
    ],
    "with": {
     "who": "tally",
