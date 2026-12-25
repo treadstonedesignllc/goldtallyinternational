@@ -1,0 +1,29 @@
+{
+  "id": "sample-127",
+  "series": "tally",
+  "title": "Your gold passed the magnet test? So did tungsten",
+  "caption": "Your gold passed the magnet test? So would a fake bar sold for almost 18,000 dollars.\nGold isn't magnetic, so a magnet that grabs a piece has caught something that isn't pure gold. But no pull proves almost nothing: plenty of fakes ignore magnets too. The worst is tungsten. Gold and tungsten are both about 19.3 grams per cubic centimetre, so a gold-coated tungsten bar can weigh nearly right, and a standard magnet can't feel tungsten's weak pull. In New York, a store owner drilled into gold bars he had bought and found grey tungsten inside: one 10-ounce bar, bought for almost 18,000 dollars, was worth about 3,600. A magnet can say fake. Only a jeweller or an assay office can say real.\nHave you ever tested your gold with a magnet?",
+  "hashtags": [
+    "#gold",
+    "#fakegold",
+    "#goldtest",
+    "#tungsten"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/how-to-tell-if-gold-is-real/?utm_source=instagram&utm_medium=social&utm_campaign=tally-magnet-tungsten",
+  "slot_utc": null,
+  "sources": [
+    "Physics Van, University of Illinois, 'Is Gold Magnetic?' (opened by A46 25 Dec 2026): \"Pure gold is not magnetic.\"; \"If it is attracted, then it certainly is not pure gold.\"; \"if it's not attracted, that doesn't show that it is gold.\"; \"The magnet test will only show whether or not the ring is made of iron or other material with a high magnetic susceptibility.\" https://van.physics.illinois.edu/ask/listing/378",
+    "MeltValue, 'Is Gold Magnetic? What a Magnet Test Tells You' (opened 25 Dec 2026): \"Tungsten is weakly paramagnetic, so a magnet does not stick to it.\"; \"tungsten-core fakes pass both the magnet test and a density test\"; \"passing the magnet test proves very little.\"; no reaction is \"Consistent with real gold, but also with brass, copper, lead, aluminum and tungsten.\" https://meltvalue.com/is-gold-magnetic",
+    "Silver Bullion (Singapore), 'Detecting Fake Gold & Silver With Magnetism' (29 Apr 2019, opened 25 Dec 2026): \"Tungsten on the other hand is a paramagnetic metal\"; \"The weak magnetic force of a paramagnetic metal cannot be detected when using a standard magnet.\"; \"almost all high-end fake bars utilize tungsten as a filler\". https://www.silverbullion.com.sg/Articles/Detail/Detecting-Fake-Gold-Silver-With-Magnetism-Can/2903",
+    "Royal Society of Chemistry periodic table (opened 25 Dec 2026): tungsten \"Density (g cm−3) | 19.3\" https://periodic-table.rsc.org/element/74/tungsten ; gold \"Density (g cm−3) | 19.3\" https://periodic-table.rsc.org/element/79/gold . LBMA 'Density of Gold': \"19.32 at room temperature\" https://www.lbma.org.uk/wonders-of-gold/items/density-of-gold",
+    "NBC News, 'Counterfeit gold bars discovered in New York City' (image path dated 19 Sep 2012; opened 25 Dec 2026): \"bought $100,000 worth of fake gold bars\"; \"they were actually filled with gray tungsten.\"; \"A counterfeit 10-ounce gold bar bought for almost $18,000 ends up only being worth $3,600, WNYW reported.\"; tungsten used \"since it weighs nearly the same.\" https://www.nbcnews.com/news/us-news/counterfeit-gold-bars-discovered-new-york-city-flna1B5988405",
+    "Fox News, 'Fake gold bars turn up in New York City' (published 19 Sep 2012, opened 25 Dec 2026): \"Fadl, who paid $100,000 for the merchandise\"; \"found gray tungsten, which has nearly the same density as gold\". TheBlaze, 19 Sep 2012: \"store in midtown Manhattan\"; \"A 10-ounce gold bar costing nearly $18,000 turned out to be a counterfeit.\" https://www.foxnews.com/us/fools-gold-counterfeit-bars-turn-up-in-new-york ; https://www.theblaze.com/news/2012/09/19/fake-gold-bars-discovered-at-store-in-midtown-manhattan"
+  ],
+  "sfx_events": 40,
+  "video": "samples-127.mp4",
+  "cover": "samples-127-cover.jpg",
+  "duration": 42.76,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
