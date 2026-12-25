@@ -48,10 +48,11 @@ guide("how-to-pay-tax-on-selling-gold-in-the-us", "Tax on selling gold in the US
 
 <h2>Your cost basis: what you can subtract</h2>
 <p>IRS Publication 551 says the basis of property you buy is usually its cost, plus costs of buying it such as commissions. For gold, that means the full price you paid to the dealer, including the premium over spot and any commission or other cost of buying it. The Schedule D instructions ask you to keep records showing the purchase price including commissions. Our guide to the <a href="/guides/gold-premium-over-spot/">premium over spot</a> explains how that premium is made up.</p>
-<p>Two special cases:</p>
+<p>Three special cases:</p>
 <ul>
 <li><strong>Inherited gold.</strong> Publication 551 says the basis of inherited property is generally its fair market value on the date of death, or on the alternate valuation date if the estate elects it. A valuation dated to that day helps you prove the figure: see <a href="/guides/how-to-value-inherited-gold/">how to value inherited gold</a>.</li>
 <li><strong>Gold received as a gift.</strong> The basis is generally the donor's adjusted basis, so ask the giver for the original invoice.</li>
+<li><strong>Gold bought on a trip abroad.</strong> The basis is still what you paid, so keep the foreign jeweller's or dealer's invoice; it also proves the value when you declare the piece to US customs against your $800 exemption. See <a href="/guides/bringing-gold-to-the-usa/">US customs rules for gold brought from abroad</a>.</li>
 </ul>
 
 <h2>Worked examples</h2>
