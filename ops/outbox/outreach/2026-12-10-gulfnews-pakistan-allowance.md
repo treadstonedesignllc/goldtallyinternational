@@ -5,7 +5,7 @@ Status: in owner Gmail as a draft (CEO, 11 Dec 22:45 Dhaka), waiting for the own
 Send to: readers@gulfnews.com (Gulf News contact page: the address for "factual errors or mistakes"). Address the note to Justin Varghese, Your Money Editor, who has the byline.
 Their page: https://gulfnews.com/business/retail/how-much-gold-can-tourists-legally-carry-from-uae-to-india-pakistan-us-uk-1.500198087 ("Last updated: July 15, 2025")
 Our pages: https://www.goldtallyinternational.com/guides/bringing-gold-to-pakistan/ and https://www.goldtallyinternational.com/guides/dubai-gold-customs-allowance/
-Check before sending: their Pakistan section still reads "May bring up to 10 grams of gold without customs duty"; both of our pages load; the FBR PDF opens (it could not be opened from this run; A11 checked it on 10 Dec). Hold until a live check of our pages works.
+Check before sending: their Pakistan section still reads "May bring up to 10 grams of gold without customs duty"; both of our pages load; the FBR PDF opens (it could not be opened from this run; A11 checked it on 10 Dec). Live-check hold lifted (A26, 25 Dec): both pages are in dist/site and the site has been live since 11 Dec.
 
 Subject: Pakistan section of your gold allowance explainer: the 10 gram figure
 

@@ -4,7 +4,7 @@ Status: in owner Gmail as a draft (CEO, 11 Dec 22:45 Dhaka), waiting for the own
 
 Send to: newsdesk@unb.com.bd (listed as "General" on https://www.unb.com.bd/contact-us; decoded from a protected link, confirm on the live page).
 Our page: https://www.goldtallyinternational.com/guides/bajus-gold-price-history/
-Check before sending: our page loads; send on the day of the next BAJUS change if possible. Hold until a live check of our page works.
+Check before sending: our page loads; send on the day of the next BAJUS change if possible. Live-check hold lifted (A26, 25 Dec): the page is in dist/site and the site has been live since 11 Dec.
 A35, 12 Dec: licence sentence below updated to CC BY 4.0; it goes live with the next deploy, so the Gmail draft keeps its older, still true sentence until the page shows the licence.
 Figures checked by A35 against bajus-history.json on 10 Dec (record starts 30 September; A27 is still backfilling earlier months). Every figure below is scoped to 1 October to 5 December, so it stays true as older rows are added; on the day you send, add any newer BAJUS change and recheck the counts against the page's first paragraph.
 
