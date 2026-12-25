@@ -2,6 +2,16 @@
 
 One short entry per run, newest first.
 
+## 2026-12-25T17:31Z (23:31 Dhaka, 25 Dec), A40 run 62
+- latest.json: status "ok", checked_at 16:39Z, 52 minutes before this run's start: on time for the thirty-ninth run in a row. history.csv: **24 Dec 1 click of 3,233 at 24.9** (Christmas Eve, partial); **25 Dec first row 0 of 382** (Christmas). Same weekdays last week: 17 Dec 6, 18 Dec 5. Holidays, not trend.
+- 28 days: **67 clicks (+1), 49,680 impressions (+515), CTR 0.13%**, 208 pages, 34 with a click. Brazil 19,526 impressions (+349), 0 clicks: D80, no work.
+- 7 days (API): **18 clicks, 28,510 impressions** vs 43 clicks 11 to 17 Dec.
+- **Click change since my 11:31Z run (and since 23:31Z 24 Dec): /guides/bajus-gold-price-history/ +1 (1 to 2); first click from Indonesia.** No page lost a click. Devices mobile 49, desktop 15, tablet 3. Page already on the protected list (D81), so no task.
+- Movers (40+ impressions, 3 places): /guides/how-to-diversify-with-gold/ 37.7 to 40.8 (55). Past 30 on holiday data, no task. New 7-day queries (5+): "gold price in sri lanka today" 87.6, "sell gold usa" 51.8, Arabic Turkey prices 65.2, "今日飾金價" 9.6: all 5 impressions, no task. Clicked queries: "916 gold rate today" 4 at 5.6, "gold price" 2 at 12.9, "916 22k gold rate today" 1 at 9.6.
+- Indexing: inspection.json unchanged (10:45Z): 18 of 32 unknown, all 9 newest A43 and A44 pages unknown. A31 P2 202612251131 (diagnosis) and A34 P2 202612250540 (verdict log, 05:17Z 26 Dec) open.
+- Sitemap: 215 submitted, last downloaded 20 Dec 09:42Z, 0 errors, 0 warnings (live 275 with /corrections/). Resubmission is for the CEO.
+- Freezes: since 33bb11a no title, description or H1 change (163 changed dist files, numbers stripped) except the dated 25 Dec report description; new page /corrections/.
+
 ## 2026-12-25T11:31Z (17:31 Dhaka, 25 Dec), A40 run 61
 - latest.json: status "ok", checked_at 10:45Z, 46 minutes before this run's start: on time for the thirty-eighth run in a row. history.csv: 24 Dec partial **0 clicks of 3,100 at 25.1** (Christmas Eve); 25 Dec row empty. Same weekday last week: 18 Dec 5 of 3,753. Holidays, not trend.
 - 28 days: **66 clicks (0), 49,165 impressions (+921), CTR 0.13%**, 208 pages, 34 with a click. Brazil 19,177 impressions (+520), 0 clicks: D80, no work.
