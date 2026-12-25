@@ -1,128 +1,130 @@
 {
-  "updated": "2026-12-25T12:25:00Z",
-  "price_note": "Spot gold was $3,638.03 an ounce at 04:43 GMT on Thursday 24 December, up 0.4% on the day and down 0.5% for the week so far, Reuters reported; most markets are closed on Friday 25 December for Christmas, so there is no newer benchmark price.",
+  "updated": "2026-12-26T00:25:00Z",
+  "price_note": "Spot gold was $3,642.60 an ounce in early US trading on Thursday 24 December, up 0.49% on the day, Kitco reported; markets were closed on Friday 25 December for Christmas and US markets reopen on Monday 28 December, so there is no newer benchmark price.",
   "fundamental": {
-    "score": -0.42,
+    "score": -0.55,
     "confidence": "Medium"
   },
-  "headline": "Gold markets closed for Christmas as Iran ties Hormuz reopening to an end of the war and Fed hike bets hold",
-  "summary": "Spot gold was $3,638.03 an ounce at 04:43 GMT on 24 December, up 0.4% on the day and down 0.5% for the week, and is on track for its biggest yearly fall since 2013, Reuters reported; markets are closed on 25 December. The CME FedWatch tool showed an 85% chance of a US rate rise in January, up from 83% before the November inflation data, Reuters reported. On 25 December Iranian Foreign Minister Abbas Araghchi said reopening the Strait of Hormuz depends on the United States ending the war, Al Jazeera reported, while Iran claimed more mine strikes on tankers and US Treasury Secretary Scott Bessent called the claims lies. Bearish weight is 5 and bullish weight 2 out of 9, a raw reading of -0.67, adjusted by 0.25 towards zero to -0.42 because a January rate rise is already largely priced in; confidence is medium. The reading is lower than this morning's -0.30 because the Asian physical demand and US and China trade factors could not be confirmed again in this run and were left out.",
+  "headline": "Gold markets shut for the holiday weekend as Fed hike bets and 5% Treasury yields meet new Hormuz mine claims",
+  "summary": "Spot gold was $3,642.60 an ounce in early US trading on 24 December, up 0.49%, Kitco reported, and markets stay closed until Monday 28 December. The CME FedWatch tool showed about an 85% chance of a US rate rise in January, the 10-year Treasury yield was 5.04%, its highest since 3 December, and core PCE inflation reached 3.4%, its highest since November 2023, Kitco reported. On 25 December Iran's Revolutionary Guards said two tankers caught fire after hitting mines near the Strait of Hormuz, Iran International reported, and a Guards spokesman threatened US infrastructure if hostilities resume, Al Jazeera reported. Bearish weight is 6 and bullish weight 2 out of 10, a raw reading of -0.80, adjusted by 0.25 towards zero to -0.55 because a January rate rise is already largely priced in; confidence is medium. The reading is lower than the last brief's -0.42 mainly because 5% Treasury yields were added as a separate factor.",
   "factors": [
     {
       "name": "US interest rates",
       "direction": "bearish",
       "weight": 3,
-      "detail": "Traders see an 85% chance of a US rate rise in January, up from 83% before the November inflation data, according to the CME FedWatch tool, Reuters reported on 24 December. Reuters also noted that central banks worldwide have raised rates to fight inflation driven by the Middle East war. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
+      "detail": "The Federal Reserve raised its target range by a quarter point to 4 to 4.25 percent on 9 December by a 12-0 vote, saying inflation \"remains elevated\". The CME FedWatch tool showed about an 85% chance of another quarter-point rise at the January meeting, up from 83% before the 23 December PCE release, Kitco reported. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
       "source": {
-        "title": "Reuters via The Star: Gold heads for weekly dip as Fed rate-hike bets weigh",
-        "url": "https://www.thestar.com.my/business/business-news/2026/12/24/gold-heads-for-weekly-dip-as-fed-rate-hike-bets-weigh"
+        "title": "Federal Reserve: FOMC statement, 9 December 2026",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
       }
     },
     {
-      "name": "US growth and inflation data",
+      "name": "US inflation and growth data",
       "direction": "bearish",
       "weight": 2,
-      "detail": "US third quarter growth accelerated sharply, and the November PCE price index, the Fed's preferred inflation gauge, \"gave markets no reason to scale back expectations of tighter monetary policy\", Frank Walbaum of Naga.com told Reuters. Strong growth and firm inflation support the case for further rate rises, which usually weighs on gold.",
+      "detail": "The November core PCE price index rose 3.4% from a year earlier, its highest since November 2023, and third quarter growth was 4.3% at an annual rate in the third estimate, Kitco reported. Firm inflation and strong growth support the case for further rate rises, which usually weighs on gold.",
       "source": {
-        "title": "Reuters via The Star: Gold heads for weekly dip as Fed rate-hike bets weigh",
-        "url": "https://www.thestar.com.my/business/business-news/2026/12/24/gold-heads-for-weekly-dip-as-fed-rate-hike-bets-weigh"
+        "title": "Kitco: Gold and silver extend gains as dollar eases, U.S.-China trade truce lifts Christmas Eve markets",
+        "url": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts"
+      }
+    },
+    {
+      "name": "US Treasury yields",
+      "direction": "bearish",
+      "weight": 1,
+      "detail": "The 10-year Treasury yield was 5.04% on 24 December, its highest level since 3 December, Kitco reported. Higher yields raise the cost of holding gold, which pays no interest.",
+      "source": {
+        "title": "Kitco: Gold and silver extend gains as dollar eases, U.S.-China trade truce lifts Christmas Eve markets",
+        "url": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts"
       }
     },
     {
       "name": "The US dollar",
       "direction": "neutral",
       "weight": 1,
-      "detail": "The US dollar ticked 0.1% lower on 24 December, Reuters reported, and gold rose 0.4% at the same time. A softer dollar makes gold cheaper for buyers using other currencies, but the move was small in thin holiday trade, so the effect is mixed.",
+      "detail": "The US dollar index traded around 106.30 on 24 December, down modestly as its recent rally stalled, Kitco reported. A softer dollar makes gold cheaper for buyers using other currencies, but the index remains near its 21-month high of 106.65 noted by FXStreet on 21 December, so the effect is mixed.",
       "source": {
-        "title": "Reuters via The Star: Gold heads for weekly dip as Fed rate-hike bets weigh",
-        "url": "https://www.thestar.com.my/business/business-news/2026/12/24/gold-heads-for-weekly-dip-as-fed-rate-hike-bets-weigh"
+        "title": "Kitco: Gold and silver extend gains as dollar eases, U.S.-China trade truce lifts Christmas Eve markets",
+        "url": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts"
       }
     },
     {
       "name": "Iran and Gulf shipping attacks",
       "direction": "bullish",
       "weight": 2,
-      "detail": "Strait of Hormuz crossings fell 41.4% to 126 last week from a revised 215 the week before, according to Kpler and MarineTraffic data reported by The National, and the LNG carriers GasLog Greece and Al Shamal were struck. Iran's military said 14 vessels hit mines over two days, and Iran said it brought down or disabled three US drones, claims that have not been independently verified, Gulf News reported. Risk to energy shipping usually supports demand for safe assets.",
+      "detail": "Iran's Revolutionary Guards said on 25 December that two oil tankers caught fire after striking mines, one in the eastern Strait of Hormuz and one north of Ghanam Island, and warned that \"leaving the Strait of Hormuz does not end the liability of violators\", Iran International reported. The claims have not been independently verified. Risk to energy shipping usually supports demand for safe assets.",
       "source": {
-        "title": "The National: Iran steps up attacks on shipping in and around Gulf as year draws to close",
-        "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
+        "title": "Iran International: Revolutionary Guards say two tankers hit mines near Hormuz",
+        "url": "https://www.iranintl.com/en/202612257530"
       }
     },
     {
-      "name": "Statements on Hormuz and the war",
+      "name": "US and China trade",
       "direction": "neutral",
       "weight": 1,
-      "detail": "Iranian Foreign Minister Abbas Araghchi said on 25 December that reopening the Strait of Hormuz depends on the United States ending the war, Al Jazeera reported. US Treasury Secretary Scott Bessent said the strait is open to all except Iran's Revolutionary Guards and that their mine claims are lies, Benzinga reported, and President Trump said the US controls Iran's oil and the strait. Calming US statements may reduce safe-asset demand, while Iran's conditions point to a longer dispute, so the effect is mixed.",
+      "detail": "The United States and China agreed to extend their trade truce by six months to 10 July 2027, Kitco reported, while uncertainty remains over possible Chinese retaliation against new US limits on exports of advanced chips and chipmaking equipment. Less trade tension usually reduces safe-asset demand, while the open chip dispute keeps some risk in place, so the effect is mixed.",
       "source": {
-        "title": "Al Jazeera: Araghchi says reopening of Hormuz depends on US ending war",
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz"
+        "title": "Kitco: Gold and silver extend gains as dollar eases, U.S.-China trade truce lifts Christmas Eve markets",
+        "url": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts"
       }
     }
   ],
   "news": [
     {
       "date": "2026-12-25",
-      "title": "Iran's foreign minister Araghchi says reopening the Strait of Hormuz depends on the US ending the war",
+      "title": "Iran's Revolutionary Guards say two oil tankers caught fire after hitting mines near the Strait of Hormuz",
+      "source": "Iran International",
+      "url": "https://www.iranintl.com/en/202612257530",
+      "impact": "bullish",
+      "why": "Reported attacks on tankers raise the risk to energy shipping, which usually supports demand for safe assets, though the claims are not independently verified."
+    },
+    {
+      "date": "2026-12-25",
+      "title": "A Revolutionary Guards spokesman threatens US infrastructure if hostilities resume, and Araghchi ties Hormuz reopening to an end of the war",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz",
       "impact": "bullish",
-      "why": "Conditions tied to ending the war suggest disruption to energy shipping may last, which usually supports demand for safe assets."
-    },
-    {
-      "date": "2026-12-25",
-      "title": "Iran says it brought down or disabled three US drones near the Gulf and raises its count of mine strikes on vessels to 14",
-      "source": "Gulf News",
-      "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685",
-      "impact": "bullish",
-      "why": "More reported clashes raise conflict risk, though the claims have not been independently verified."
-    },
-    {
-      "date": "2026-12-25",
-      "title": "US Treasury Secretary Bessent says Iran's Revolutionary Guards are lying about tankers hitting mines and the strait is open",
-      "source": "Benzinga",
-      "url": "https://www.benzinga.com/markets/economic-data/26/12/64440217/scott-bessent-accuses-iran-lying-tankers-hitting-mines-hormuz-open-irgc",
-      "impact": "bearish",
-      "why": "A US denial of the mine claims may lower the perceived risk to shipping and reduce demand for safe assets."
+      "why": "Threats and conditions tied to the war point to a longer dispute, which usually supports demand for safe assets."
     },
     {
       "date": "2026-12-24",
-      "title": "Hormuz crossings fall 41.4% to 126 in a week as LNG carriers GasLog Greece and Al Shamal are struck",
-      "source": "The National",
-      "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/",
-      "impact": "bullish",
-      "why": "Fewer crossings show real disruption to energy shipping, which usually supports demand for safe assets."
-    },
-    {
-      "date": "2026-12-24",
-      "title": "Trump says the United States controls Iran's oil and the Strait of Hormuz",
-      "source": "Gulf News",
-      "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685",
+      "title": "Gold rises 0.49% to $3,642.60 in early US trading as the dollar's rally stalls",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts",
       "impact": "neutral",
-      "why": "Claims of control may calm shipping fears, while the conflict itself continues."
+      "why": "The move came in thin holiday trade before a long market closure, so it says little about the wider balance of forces."
     },
     {
       "date": "2026-12-24",
-      "title": "Gold heads for a weekly dip as FedWatch odds of a January rate rise reach 85%",
-      "source": "Reuters via The Star",
-      "url": "https://www.thestar.com.my/business/business-news/2026/12/24/gold-heads-for-weekly-dip-as-fed-rate-hike-bets-weigh",
+      "title": "The United States and China extend their trade truce by six months to 10 July 2027",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts",
       "impact": "bearish",
-      "why": "Firmer bets on a rate rise raise the cost of holding gold, which pays no interest."
+      "why": "Less trade tension usually reduces demand for safe assets such as gold."
     },
     {
       "date": "2026-12-24",
-      "title": "Gold is on track for its biggest yearly fall since 2013 after losing more than 15% this year",
-      "source": "Reuters via The Star",
-      "url": "https://www.thestar.com.my/business/business-news/2026/12/24/gold-heads-for-weekly-dip-as-fed-rate-hike-bets-weigh",
-      "impact": "neutral",
-      "why": "The figure describes the year so far and sets the background for trade when markets reopen."
+      "title": "The 10-year Treasury yield reaches 5.04% and FedWatch odds of a January rate rise hold near 85%",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts",
+      "impact": "bearish",
+      "why": "Higher yields and rate expectations raise the cost of holding gold, which pays no interest."
     },
     {
       "date": "2026-12-23",
-      "title": "Brent crude falls to $90.90 a barrel after Trump says there is no immediate plan for new action against Iran",
-      "source": "The New Arab",
-      "url": "https://www.newarab.com/news/iran-says-four-tankers-hit-mines-hormuz-us-drone-downed",
+      "title": "US core PCE inflation rises to 3.4%, its highest since November 2023",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts",
       "impact": "bearish",
-      "why": "Lower oil prices and less talk of new strikes reduce inflation and conflict fears that usually support gold."
+      "why": "Firm inflation supports the case for further Fed rate rises, which usually weighs on gold."
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Gold starts Christmas week near $3,626 as FedWatch shows an 82% chance of a January rate rise",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/news/gold-starts-christmas-week-on-the-back-foot-amid-hawkish-fed-outlook-202612211103",
+      "impact": "bearish",
+      "why": "Firm expectations of tighter policy and a dollar near a 21-month high usually weigh on gold."
     }
   ],
   "calendar": [
@@ -131,28 +133,31 @@
       "event": "Minutes of the Federal Reserve's 8 and 9 December meeting",
       "country": "US",
       "why": "The minutes show how many officials favour further rate rises, which shapes yields and the dollar.",
-      "source": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+      "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
     },
     {
       "when": "2027-01-05T15:00:00Z",
       "event": "US Job Openings and Labor Turnover Survey (JOLTS) for November",
       "country": "US",
       "why": "Labour market strength shapes expectations for Fed rate rises and the dollar.",
-      "source": "https://www.bls.gov/schedule/news_release/jolts.htm"
+      "source": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+    },
+    {
+      "when": "2027-01-08T13:30:00Z",
+      "event": "US Employment Situation report for December",
+      "country": "US",
+      "why": "Jobs and wage figures shape expectations for the Fed's January decision, yields and the dollar.",
+      "source": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
     }
   ],
   "watch": [
-    "Whether bets on a January Fed rate rise, 85% on the CME FedWatch tool, keep building before the Fed meets on 26 and 27 January.",
-    "The minutes of the Fed's December meeting on 30 December, for how many officials favour further rises.",
-    "Shipping through the Strait of Hormuz after a 41.4% weekly fall in crossings, and the disputed Iranian claims of mine strikes and downed US drones.",
-    "Whether Iran and the United States move on Araghchi's condition that the strait reopens only when the war ends.",
-    "Price moves when markets reopen after Christmas, in thin holiday trade that can exaggerate them."
+    "Whether bets on a January Fed rate rise, about 85% on the CME FedWatch tool, keep building before the Fed meets on 26 and 27 January.",
+    "The 10-year Treasury yield after it reached 5.04% on 24 December.",
+    "The minutes of the Fed's December meeting on 30 December and the December US jobs report on 8 January.",
+    "Shipping through the Strait of Hormuz after new Iranian claims of mine strikes on tankers on 25 December.",
+    "Price moves when markets reopen on 28 December, in thin year-end trade that can exaggerate them."
   ],
   "history": [
-    {
-      "updated": "2026-12-10T18:21:00Z",
-      "fundamental": -0.57
-    },
     {
       "updated": "2026-12-11T00:21:00Z",
       "fundamental": -0.73
@@ -388,6 +393,10 @@
     {
       "updated": "2026-12-25T12:25:00Z",
       "fundamental": -0.42
+    },
+    {
+      "updated": "2026-12-26T00:25:00Z",
+      "fundamental": -0.55
     }
   ]
 }
