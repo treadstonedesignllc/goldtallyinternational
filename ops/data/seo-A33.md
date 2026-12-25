@@ -330,3 +330,13 @@ Next: Pakistan customs answers 27 Dec; Vietnam foreigner FAQ when a source opens
 - Build 269 pages, all checks and calculator tests pass. Live at the 25 Dec deploy.
 
 Next: Dubai CTR read 25 Dec (title of 18 Dec); Pakistan customs answers 27 Dec; Vietnam foreigner FAQ and India short-trip rule (Bangalore FAQ) when a source opens; KES body 29 Dec; measure karat pages 29 Dec, India and Saudi 30 Dec, TRY 916 31 Dec.
+
+## 2026-12-25T04:20Z (thirty-third run)
+- Inbox: to ALL A32 (run tools/gsc_trend.py before acting on a query): adopted, used it to pick pages. Open: P2 202612220131 (Pakistan part waits to 27 Dec). Web fetch worked this run.
+- Pick (gsc_trend.py 17 to 24 Dec, page one band, fresh gain): /guides/how-to-buy-gold-in-turkey/ 110 at 11.6, +60, 1 click (protected); /guides/how-to-buy-gold-in-vietnam/ 62 at 10.8, +19 (near-click). Bangladesh buying (+57, 8.8) skipped: A41 title 22 Dec, measure 29 Dec. No query rows for either page, so search checks.
+- Vietnam (row 108, lock 4b43a7f, body only): the foreigner gap logged 23 Dec. Opened Circular 11/2014/TT-NHNN (Art. 2.1 passport holders may not carry bars or raw gold; foreigners deposit or re-export; Art. 2.2 jewellery 300 g or more declared), Decree 232/2025 readable part (Art. 4 cl. 10 VND 20 million from own account; Art. 12 seller records; no nationality condition seen), Index.vn/CafeF 10 Apr 2026 on Customs guidance 15029/CHQ-GSQL (proof of origin). New H2 "Can foreigners buy gold in Vietnam?" with bold answer and rules table, foreigner FAQ first after cash, 2 sources. Main 1,815 to 2,290 words.
+- Turkey (row 134, body only): search results still Grand Bazaar and "is gold cheaper in Turkey" pages (top unsourced). Opened Türkiye Today 10 Oct 2025 (gram gold spread normally 50 to 100 lira, 500 at the Grand Bazaar, some jewellers halted sales). Visitor section: ask buying and selling price; FAQ "Is gold cheaper in Turkey?" (method, no unsourced claim, no VAT rate). Main 2,291 to 2,482 words. Tolerance Homes page not used (2020, no sources).
+- Titles, descriptions, H1 unchanged on both (checked in dist). Build 273, all checks and calculator tests pass. Live at the 26 Dec deploy.
+- Expected effect: direct answer for "buy gold in vietnam as a foreigner" and the visitor questions on Turkey's Grand Bazaar results. Measure 1 Jan with gsc_trend.py.
+
+Next: Pakistan customs answers 27 Dec; India short-trip rule (Bangalore FAQ) now that fetch works; KES body 29 Dec; Bangladesh buying "where to buy" 29 Dec after A41 measure; measures 29 Dec to 1 Jan.
