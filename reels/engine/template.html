@@ -12998,7 +12998,7 @@ function drawMagnet(o, sc, lt) {
   const a0 = cueT(sc, sc.a_cue || "jeweller", .8), b0 = cueT(sc, sc.b_cue || "assay", 1.6), l0 = cueT(sc, sc.loop_cue || "magnet", b0 + 1.2), r0 = mgCue(sc, sc.real_cue || "real", l0 + 1.5, l0);
   popIn(o.tTop, eb(prog(lt, .02, .35)) * (1 - eo(prog(lt, l0 - .3, .3))), 468, 66);
   const out = eo(prog(lt, l0 - .4, .4));
-  o.cards.forEach((g, k) => { const q = eb(prog(lt, (k ? b0 : a0) - .15, .4)); g.style.opacity = clamp(q * 1.6, 0, 1) * (1 - out); g.setAttribute("transform", "translate(" + g._x + " " + (380 + 420 * out + 5 * Math.sin(lt * 2 + k)).toFixed(1) + ") scale(" + (.4 + .6 * q).toFixed(3) + ")"); });
+  o.cards.forEach((g, k) => { const p0 = eb(prog(lt, .03 + k * .1, .35)), q = eb(prog(lt, (k ? b0 : a0) - .12, .4)), hq = Math.max(0, 1 - Math.abs(lt - (k ? b0 : a0) - .1) / .3); g.style.opacity = clamp(p0 * 1.6, 0, 1) * (.4 + .6 * clamp(q, 0, 1)) * (1 - out); g.setAttribute("transform", "translate(" + g._x + " " + (380 + 420 * out + 5 * Math.sin(lt * 2 + k)).toFixed(1) + ") scale(" + ((.4 + .6 * p0) * (.82 + .18 * q) * (1 + .08 * hq)).toFixed(3) + ")"); });
   const lq = eo(prog(lt, l0 - .2, .3)); o.loop.style.opacity = lq;
   mcAnimate(o.loop, Math.max(0, lt - l0 + .2), {});
   popIn(o.tNever, eb(prog(lt, r0 - .1, .4)), 468, 650);
