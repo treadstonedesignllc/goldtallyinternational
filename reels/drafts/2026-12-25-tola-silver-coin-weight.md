@@ -67,3 +67,13 @@ Music: "drive" bed at 9%. Tone: a quick "huh, so that's why" about a unit people
 - One hook prop (balance from `buildBalance` with a gold bar and a silver coin) carries scenes 1, 5 and 8; one small scene type (modes seeds, wobble, stamp) covers 3, 4 and 7.
 - Recent reels: 123 (24 Dec) used a digital scale and a coin; this reel's brass balance and silver coin are a different picture. Keep the scale in scene 8 small.
 - Total after the scene 7 trim: about 141 words, 45 s.
+
+## Voice pass (A38, 2026-12-25T12:45Z)
+144 to 142 words; check.py passes. Facts unchanged.
+- S1: "weighs exactly the same as an old silver coin!" (ends on the object, not "did").
+- S2: "Shops from" for "Gold counters from" (no "gold... gold" in one breath; one word shorter for the bubble).
+- S3: "a hundred tiny seeds" (said as people say it).
+- S4: SFX trap fixed: pops on "change" and "town".
+- S6: "about 11.66 grams. That's exactly three eighths..." so "exactly" is heard on 3/8 only (11.66 is rounded).
+- S7: 25 to 22 words (about 7 s): "But the tola stayed, and the ten tola bar is the most traded size." Ding moved to "size.".
+- S8: 19 to 16 words; drops the repeat of 11.66 and the bare "116.6" with no unit: "ten tolas should be about 116.6 grams." Pops on "tolas" and "116.6". Rows unchanged.

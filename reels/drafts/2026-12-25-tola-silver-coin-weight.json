@@ -40,7 +40,7 @@
     }
    ],
    "visual_note": "Hook prop (new): a small gold bar stamped '1 TOLA' sits on one pan of a brass balance, an old silver coin (generic, no real design, label 'RUPEE, 1830s') drops onto the other pan on 'silver' and the beam settles dead level on 'coin!'. Gold visible from frame 1. Tally right, pointing, clear of the caption band.",
-   "say": "Your tola of gold weighs exactly what an old silver coin did!"
+   "say": "Your tola of gold weighs exactly the same as an old silver coin!"
   },
   {
    "type": "story",
@@ -68,7 +68,7 @@
     }
    ],
    "visual_note": "A gold counter with small tags reading 'per tola' slides in on 'tolas'; a big ? pops over the coin on 'coin?'.",
-   "say": "Gold counters from India to the Gulf still weigh gold in tolas. So why a coin?"
+   "say": "Shops from India to the Gulf still weigh gold in tolas. So why a coin?"
   },
   {
    "type": "statement",
@@ -94,7 +94,7 @@
     }
    ],
    "visual_note": "The word card lands on 'Sanskrit' (English only, no Devanagari: check.py bans it). On 'seeds' a tiny pan fills with 100 small red-and-black seeds (generic, labelled '100 seeds').",
-   "say": "The name comes from the Sanskrit word for weighing. A tola was once the weight of 100 tiny seeds."
+   "say": "The name comes from the Sanskrit word for weighing. A tola was once the weight of a hundred tiny seeds."
   },
   {
    "type": "statement",
@@ -111,11 +111,11 @@
    },
    "sfx": [
     {
-     "at": "town",
+     "at": "change",
      "s": "pop"
     },
     {
-     "at": "town.",
+     "at": "town",
      "s": "pop"
     }
    ],
@@ -185,7 +185,7 @@
     }
    ],
    "visual_note": "Rows land on their spoken numbers (row_cues '11.66', 'three', and the first row with the scene).",
-   "say": "Today one tola is 11.66 grams, exactly three eighths of a troy ounce."
+   "say": "Today one tola is about 11.66 grams. That's exactly three eighths of a troy ounce."
   },
   {
    "type": "statement",
@@ -214,12 +214,12 @@
      "s": "pop"
     },
     {
-     "at": "traded.",
+     "at": "size.",
      "s": "ding"
     }
    ],
    "visual_note": "A '1956: METRIC' stamp thumps onto the counter on '1956.', but the 'per tola' tags stay; ten small bars stack into one bar labelled '10 TOLA' on 'ten'.",
-   "say": "Here's the twist: India went metric in 1956. Yet the tola stayed on the counter, and the ten tola bar is the most traded size."
+   "say": "Here's the twist: India went metric in 1956. But the tola stayed, and the ten tola bar is the most traded size."
   },
   {
    "type": "rows",
@@ -241,7 +241,7 @@
    },
    "sfx": [
     {
-     "at": "grams,",
+     "at": "tolas",
      "s": "pop"
     },
     {
@@ -254,7 +254,7 @@
     }
    ],
    "visual_note": "The '1 TOLA' bar from the hook returns small top right next to a kitchen-scale readout '11.66 g', so the reel ends on its object.",
-   "say": "So check yours: one tola is 11.66 grams, ten tola about 116.6. Ask for the weight in grams too."
+   "say": "So check yours: ten tolas should be about 116.6 grams. Ask for the weight in grams too."
   },
   {
    "type": "end",
