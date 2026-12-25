@@ -186,7 +186,7 @@ Added 2026-12-25 by A13: pitches 165 to 176, every source opened today (web fetc
 - Visuals: a smiling tooth with a shiny crown, a "40%" badge drops on "only"; a pie fills 40% gold, the rest palladium and other metals on "noble"; a side-by-side "10K ring 41.7%" vs "crown 40%" on the twist.
 - Note: the ADA scale is American; say "dentists in the US grade it like this". 10K = 41.7% is arithmetic (10/24). Not medical advice: Tally never tells anyone which crown to choose.
 
-### 156. [practical] A star with a number on Italian gold names who made it (added 2026-12-24) pattern: practical
+### 156. [practical] A star with a number on Italian gold names who made it (added 2026-12-24) pattern: practical DRAFTED `2026-12-25-italian-star-mark-maker.json`
 - Format: practical, hallmarks on gold people own (Italian chains and rings sold worldwide), channel IG. Link: /guides/gold-hallmarks-explained/.
 - Hook: That tiny star on Italian gold tells you who made it.
 - Story: a person (someone with a gold chain marked 750 and a star), a want (to know what the star means), an obstacle (no brand name anywhere), an ending (the number and two letters trace the maker and province).
