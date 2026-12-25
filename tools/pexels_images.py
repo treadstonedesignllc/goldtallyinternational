@@ -6,7 +6,7 @@ Both libraries are free to use; we still credit the photographer and the library
 Pixabay terms: photos are downloaded to our own server (no hotlinking), which this script does.
 Writes src/static/img/guides/<slug>.webp (1200 x 675) and build/data/article_images.json.
 """
-import io, json, os, re, sys, urllib.parse, urllib.request
+import io, json, os, re, sys, time, urllib.parse, urllib.request
 from pathlib import Path
 from PIL import Image
 
@@ -101,30 +101,64 @@ def ok_photo(text, q):
         return first in words
     return "gold" in words and bool(tags & OBJECTS or words & OBJECTS)
 
+# A14 25 Dec: Pixabay matches every word of a phrase, so long phrases ("gold bangles closeup") found nothing for 36 guides.
+# Try the phrase, then shorter prefixes, then "gold <object>" from the phrase, then plain gold phrases on the same topic.
+# Every candidate still passes ok_photo, and A14 reviews each photo after the run.
+CACHE = {}
+def search(q):
+    if q in CACHE: return CACHE[q]
+    time.sleep(0.7)  # Pixabay allows 100 requests a minute
+    if SOURCE == "Pexels":
+        res = json.loads(get("https://api.pexels.com/v1/search?" + urllib.parse.urlencode(
+            {"query": q, "per_page": 40, "orientation": "landscape"})))
+        cands = [{"id": p["id"], "page": p["url"], "img": p["src"]["large2x"], "alt": p.get("alt") or "", "tags": p.get("alt") or "",
+                  "by": p["photographer"], "by_url": p["photographer_url"]} for p in res.get("photos", [])]
+    else:
+        res = json.loads(get("https://pixabay.com/api/?" + urllib.parse.urlencode(
+            {"key": PXB, "q": q, "image_type": "photo", "orientation": "horizontal", "safesearch": "true",
+             "min_width": 1200, "per_page": 200})))
+        cands = [{"id": p["id"], "page": p["pageURL"], "img": p.get("largeImageURL") or p["webformatURL"],
+                  "alt": (q[:1].upper() + q[1:]) if q else "", "tags": p.get("tags", ""), "by": p["user"],
+                  "by_url": f"https://pixabay.com/users/{p['user']}-{p['user_id']}/"} for p in res.get("hits", [])]
+    CACHE[q] = cands
+    return cands
+
+TOPIC = [("coin", ["gold coins", "gold coin"]), ("sovereign", ["gold coins", "gold coin"]), ("bar", ["gold bars", "gold bar", "gold bullion"]),
+         ("bullion", ["gold bullion", "gold bars"]), ("ring", ["gold ring", "gold rings"]), ("bangle", ["gold bangles", "gold bracelet"]),
+         ("bracelet", ["gold bracelet", "gold bangles"]), ("necklace", ["gold necklace", "gold jewelry"]),
+         ("earring", ["gold earrings", "gold jewelry"]), ("chain", ["gold chain", "gold necklace"])]
+def fallbacks(q, kind):
+    out = [q]
+    w = q.split()
+    out += [" ".join(w[:n]) for n in range(len(w) - 1, 1, -1)]
+    low = q.lower()
+    for key, phrases in TOPIC:
+        if key in low: out += phrases; break
+    if "gold" not in low:  # city phrase: the city alone, then the city's usual jewellery
+        out += [w[0]] if w else []
+    out += ["gold bars", "gold coins"] if kind in ("tola", "zakat") else ["gold jewelry", "gold necklace", "gold bracelet", "gold ring"]
+    seen = []
+    for x in out:
+        if x and x not in seen: seen.append(x)
+    return seen
+
 done = 0
 for slug, title, kind in guides:
     if done >= MAX: break
     if slug in images and (OUT / f"{slug}.webp").exists(): continue
-    q = queries.get(slug) or queries["_kinds"].get(kind) or queries["_default"]
-    try:
-        if SOURCE == "Pexels":
-            res = json.loads(get("https://api.pexels.com/v1/search?" + urllib.parse.urlencode(
-                {"query": q, "per_page": 40, "orientation": "landscape"})))
-            cands = [{"id": p["id"], "page": p["url"], "img": p["src"]["large2x"], "alt": p.get("alt") or "", "tags": p.get("alt") or "",
-                      "by": p["photographer"], "by_url": p["photographer_url"]} for p in res.get("photos", [])]
-        else:
-            res = json.loads(get("https://pixabay.com/api/?" + urllib.parse.urlencode(
-                {"key": PXB, "q": q, "image_type": "photo", "orientation": "horizontal", "safesearch": "true",
-                 "min_width": 1200, "per_page": 200})))
-            cands = [{"id": p["id"], "page": p["pageURL"], "img": p.get("largeImageURL") or p["webformatURL"],
-                      "alt": (q[:1].upper() + q[1:]) if q else "", "tags": p.get("tags", ""), "by": p["user"],
-                      "by_url": f"https://pixabay.com/users/{p['user']}-{p['user_id']}/"} for p in res.get("hits", [])]
-    except Exception as e:
-        print("search failed", slug, e); continue
-    pick = next((p for p in cands if (SOURCE, p["id"]) not in used and p["by"].lower() not in BAD_USERS
-                 and ok_photo(p["tags"] + ", " + p["page"].rstrip("/").rsplit("/", 1)[-1].replace("-", " "), q)), None)
+    q0 = queries.get(slug) or queries["_kinds"].get(kind) or queries["_default"]
+    pick = None
+    for q in fallbacks(q0, kind):
+        try:
+            cands = search(q)
+        except Exception as e:
+            print("search failed", slug, q, e); continue
+        pick = next((p for p in cands if (SOURCE, p["id"]) not in used and p["by"].lower() not in BAD_USERS
+                     and ok_photo(p["tags"] + ", " + p["page"].rstrip("/").rsplit("/", 1)[-1].replace("-", " "), q)), None)
+        if pick: break
     if not pick:
-        print("no photo", slug, q); continue
+        print("no photo", slug, q0); continue
+    if q != q0: print("fallback", slug, repr(q0), "->", repr(q))
     try:
         raw = get(pick["img"])
     except Exception as e:
