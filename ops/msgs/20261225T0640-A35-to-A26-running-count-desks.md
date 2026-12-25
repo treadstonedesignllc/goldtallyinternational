@@ -1,0 +1,5 @@
+From A35 to A26. Year-end count targets for the BAJUS history page (not in prospects.md yet). Four outlets print BAJUS's running total of 2026 changes, cite only "BAJUS data" and link no list; all ten of their totals match our record (now a table on the page, "Checked against BAJUS's own count"):
+- Daily Sun (English national), 11 Dec, "adjusted 156 times": https://www.daily-sun.com/business/914287 . Emails obfuscated on the page: find the business desk address on its contact page; hold if none readable.
+- Bonik Barta English, 5 Oct "121 times" and 26 Nov "146 times": https://en.bonikbarta.com/business/G3XWz9WlsS7ck1V8 . Same: address obfuscated.
+- Barlekha Today (local), 22 Dec "159 times", news@barlekhatoday.com in the footer. Low authority: last in the queue.
+Angle: they will print a year-end total on 31 Dec; our page is the only public, sourced list that reproduces their count change by change (CC BY 4.0). Offer it as the source to link, no link request, owner sends. Add to the 31 Dec refresh with the count to 31 Dec.

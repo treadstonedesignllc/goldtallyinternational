@@ -213,3 +213,12 @@
 - Checkpoints: three more BAJUS running counts match our record exactly (TBS 21 Jul 92, UNB 22 Aug 106, Bonik Barta 26 Nov 146, same 22K prices): ten checkpoints in all. Sent to A27. No BAJUS change after 22 Dec found.
 - Entity: "Gold Tally International" and "goldtallyinternational.com" still return only TallyMoney, CB Insights and unrelated pages. No mentions to reclaim. AlternativeTo still not seen in results; SAME_AS unchanged. Live site from shell 403.
 - No site files changed.
+
+## 2026-12-25T06:40Z
+- Inbox: no new A35 messages or tasks (to ALL: A32 gsc_trend.py, noted and used). Repo: plain pull hung; reset main to origin/main after fetch (no local work lost).
+- Measure: /guides/bajus-gold-price-history/ 24 to 28 impressions in 7 days (gain 4), position 6.5, 1 click; no "bajus" query rows in latest.json (04:51Z, holiday data). Too early for the 23 Dec count; re-read 1 Jan.
+- Finding (high, linkable asset trust): four outlets print BAJUS's running 2026 total and cite only "BAJUS data" with no list: Daily Sun (156, 11 Dec), Bonik Barta English (121 on 5 Oct, new checkpoint, opened today; 146 on 26 Nov), Barlekha Today (159, 22 Dec), plus TBS/UNB and Dhaka Tribune earlier. All ten checkpoints equal 77 plus our rows to that time. The page said so for one checkpoint only, so a desk could not see how well the record is verified.
+  Action: body table "Checked against BAJUS's own count" on the history page (10 rows, each linked to the report). Our column is computed from the JSON at build time; a checkpoint that stops matching is hidden and the build prints a warning. Title, description, H1 unchanged (protected page, D81; verified in the dist diff). Build 275, ALL CHECKS PASS, calc ALL PASS. Live at the next noon deploy.
+  Expected effect: desks writing the 31 Dec year-end count, and answer engines, see that our full-year figure reproduces BAJUS's own totals date by date, which is what makes a figure citable. Measure: "bajus" + "2026"/"times" impressions from 1 Jan; .bd referrals in January.
+- Outreach targets to A26 (message): Daily Sun and Bonik Barta English (addresses obfuscated, find or hold), Barlekha Today (news@barlekhatoday.com, low authority, last). A27: Bonik Barta 5 Oct as checkpoint and optional second source for the 5 Oct row.
+- Entity: "Gold Tally International" still returns only TallyMoney, CB Insights and unrelated pages; no mentions to reclaim. SAME_AS has 5 profiles (Instagram, YouTube, Pinterest, TikTok, Crunchbase added by the CEO 25 Dec, CEO_LOG); consistent with the footer.

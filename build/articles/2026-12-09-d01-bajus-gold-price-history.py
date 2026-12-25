@@ -48,6 +48,35 @@ _bj_cnt_rows = ([_bj_first] if _bj_ch0 else []) + _bj_rows[1:]
 _bj_n26 = sum(1 for r in _bj_cnt_rows if "2026-06-20" <= r["effective"][:10] <= "2026-12-31")
 _bj_y26 = 77 + _bj_n26
 _bj_y26_to = min(_bj["checked"], "2026-12-31")
+# Checkpoints (A35, 25 Dec): BAJUS's running totals as printed in the press, each opened by A27 or A35
+# (ops/drafts/A27/bajus-2026-full-year-count.md). Our side is computed: 77 + counted rows in force by that time.
+# A checkpoint is shown only while the record still matches it, so a wrong or missing row drops it from the table.
+_bj_ckpts = [
+    ("2026-06-24", "23:59", 80, "Dhaka Tribune", "https://www.dhakatribune.com/bangladesh/413478/gold-prices-see-sharp-drop-down-tk5-482-per-bhori"),
+    ("2026-07-21", "23:59", 92, "The Business Standard (UNB)", "https://www.tbsnews.net/bangladesh/bajus-raises-gold-price-tk1633-bhori-1493736"),
+    ("2026-08-06", "23:59", 98, "The Business Standard (UNB)", "https://www.tbsnews.net/bangladesh/gold-price-jumps-tk9856-bhori-1507891"),
+    ("2026-08-22", "23:59", 106, "UNB", "https://unb.com.bd/category/Bangladesh/bajus-hikes-gold-price-by-tk-5482-per-bhori/193610"),
+    ("2026-09-26", "23:59", 117, "The Business Standard (UNB)", "https://www.tbsnews.net/economy/gold-prices-cut-again-after-two-consecutive-hikes-1554531"),
+    ("2026-10-05", "23:59", 121, "Bonik Barta", "https://en.bonikbarta.com/business/G3XWz9WlsS7ck1V8"),
+    ("2026-11-13", "23:59", 137, "Dhaka Tribune", "https://www.dhakatribune.com/bangladesh/424484/gold-prices-fall-for-third-straight-day"),
+    ("2026-11-26", "23:59", 146, "Bonik Barta", "https://en.bonikbarta.com/business/kj8dsoYeBDcuHdxM"),
+    ("2026-12-11", "10:00", 156, "Daily Sun", "https://www.daily-sun.com/business/914287"),
+    ("2026-12-22", "23:59", 159, "Barlekha Today", "https://barlekhatoday.com/en/news/bn-20261222-25109"),
+]
+_bj_ck_ok = []
+for _d, _t, _rep, _pub, _url in _bj_ckpts:
+    _ours = 77 + sum(1 for r in _bj_cnt_rows if "2026-06-20" <= r["effective"][:10] and (r["effective"][:10], r.get("time") or "00:00") <= (_d, _t))
+    if _ours == _rep:
+        _bj_ck_ok.append((_d, _rep, _pub, _url))
+    else:
+        import sys as _bj_sys
+        print(f"WARNING bajus history: checkpoint {_d} reports {_rep}, record gives {_ours}; row hidden, check the record", file=_bj_sys.stderr)
+_bj_ck_html = ("" if len(_bj_ck_ok) < 3 else
+    '<h3>Checked against BAJUS\'s own count</h3><p>BAJUS gives reporters a running total of its changes in the year. Each figure below was printed in a national or local report on that day; the last column adds the changes in this record to the 77 counted before 20 June. The two agree on every date listed.</p>'
+    '<div class="tbl-wrap"><table class="tbl"><caption class="sr">BAJUS running totals of 2026 gold price changes compared with this record</caption>'
+    '<thead><tr><th scope="col">Date</th><th scope="col">BAJUS total, as reported</th><th scope="col">This record</th><th scope="col">Report</th></tr></thead><tbody>'
+    + "".join(f'<tr><td>{_bj_day(d, True)}</td><td>{n}</td><td>{n}</td><td><a href="{_bj_esc(u)}" rel="noopener">{_bj_esc(p)}</a></td></tr>' for d, n, p, u in _bj_ck_ok)
+    + '</tbody></table></div>')
 _bj_hi = max(_bj_rows, key=lambda r: r["k22"])
 _bj_lo = min(_bj_rows, key=lambda r: r["k22"])
 _bj_bigdown = min(range(1, len(_bj_rows)), key=lambda i: _bj_ch[i])
@@ -194,6 +223,7 @@ guide("bajus-gold-price-history", f"BAJUS gold price history: every change since
 
 <h2>How we built this record</h2>
 <p>BAJUS does not publish a full archive of its changes in a form we could cite row by row, and newspapers report one change per article. We searched the national English language press for every BAJUS announcement since {_bj_day(_bj_first["effective"], True)}, opened each report, and copied the rates it printed. Each row links to the report we used. Where outlets disagreed, we checked which figures fit the rates before and after the change and the per gram rate, and we note the difference below. Days with no row had no change: in every case the rate before the gap and the reported starting point of the next change are the same. We last checked on {_bj_day(_bj_upd, True)}. We are extending the record back through 2026.</p>
+{_bj_ck_html}
 <h3>Notes on individual rows</h3>
 <ul class="sm">{"".join(f"<li><strong>{_bj_when(r)}:</strong> {_bj_esc(r['note'])}</li>" for r in _bj_rows if r.get("note"))}</ul>
 <p>Spotted a rate that differs from the BAJUS announcement? Tell us through the <a href="/contact/">contact page</a> and we will check and correct it under our <a href="/editorial-policy/#corrections">corrections policy</a>. For units and conversions, see <a href="/guides/gold-facts-and-figures/">gold facts and figures</a>, and for the city markets, the <a href="/guides/gold-rate-in-dhaka-today/">gold price in Dhaka</a> and <a href="/guides/gold-rate-in-chattogram-today/">gold price in Chattogram</a>.</p>''',
