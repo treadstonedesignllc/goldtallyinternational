@@ -68,7 +68,7 @@ guide("bringing-gold-to-nigeria", "Bringing Gold to Nigeria: Allowance, Declarin
     ["New 10 g 18K bracelet", money(_ng_brace, "USD", 0) + " before making charges", "Goods: above USD 300, so declared in the red channel and charged duty and taxes"],
     ["100 g 24K bar", money(_ng_bar, "USD", 0), "Goods: declared and dutiable; above USD 10,000 at this price, so also declared under the cash and precious metals rule"],
 ], "Worked example: gold brought into Nigeria by a returning resident")}
-<p>At the example price, the bracelet's gold alone is worth more than the USD 300 allowance, so it is dutiable. The bar is dutiable as goods and, being worth more than USD 10,000, is the kind of item the Lagos airport command has told passengers to declare. Work out each piece's gold value before you fly with the <a href="/tools/gold-value-calculator/">gold value calculator</a>.</p>
+<p>At the example price, the bracelet's gold alone is worth more than the USD 300 allowance, so it is dutiable. The bar is dutiable as goods and, being worth more than USD 10,000, is the kind of item the Lagos airport command has told passengers to declare. Work out each piece's gold value before you fly with the <a href="/tools/gold-value-calculator/">gold value calculator</a>, and for what the same karats cost in Lagos markets, see the <a href="/guides/gold-rate-in-lagos-today/">gold rate in Lagos</a>.</p>
 
 <h2>Taking gold out of Nigeria</h2>
 <p>Your own jewellery can leave with you as personal effects. If it is valuable and you will bring it back, ask customs to identify it before you leave (section 165(3)) so it is not treated as new on return, and declare anything worth more than USD 10,000.</p>
