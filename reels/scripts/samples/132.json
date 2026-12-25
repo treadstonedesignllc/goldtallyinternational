@@ -100,7 +100,8 @@
      "s": "impact"
     }
    ],
-   "say": "Italian law says gold made and sold in Italy must carry two marks."
+   "say": "Italian law says gold made and sold in Italy must carry two marks.",
+   "hold": 0.5
   },
   {
    "type": "itstar",
