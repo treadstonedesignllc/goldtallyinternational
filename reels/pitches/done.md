@@ -119,3 +119,4 @@
 - Why jewellers rub your gold on a black stone (122.json, delivered 2026-12-24 slot 5)
 - A one-ounce Krugerrand weighs more than one ounce (123.json, delivered 2026-12-24 slot 6)
 - Poland was 99% sure it found a Nazi gold train (124.json, delivered 2026-12-24 slot 7)
+- IN PROGRESS 2026-12-25 slot 1: Afghanistan's Bactrian gold vanished for 15 years (pitch 167) (125.json)
