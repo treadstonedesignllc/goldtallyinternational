@@ -39,7 +39,7 @@
      "s": "ding"
     }
    ],
-   "visual_note": "Hook prop (new): a small gold bar stamped '1 TOLA' sits on one pan of a brass balance, an old silver coin (generic, no real design, label 'RUPEE, 1830s') drops onto the other pan on 'silver' and the beam settles dead level on 'coin!'. Gold visible from frame 1. Tally right, pointing, clear of the caption band.",
+   "visual_note": "Hook prop (new): a small gold bar stamped '1 TOLA' sits on one pan of a brass balance, an old silver coin (generic, no real design, label 'RUPEE, 180 grains') drops onto the other pan on 'silver' and the beam settles dead level on 'coin!'. Gold visible from frame 1. Tally right, pointing, clear of the caption band.",
    "say": "Your tola of gold weighs exactly the same as an old silver coin!"
   },
   {
@@ -185,12 +185,17 @@
     }
    ],
    "visual_note": "Rows land on their spoken numbers (row_cues '11.66', 'three', and the first row with the scene).",
-   "say": "Today one tola is about 11.66 grams. That's exactly three eighths of a troy ounce."
+   "say": "Today one tola is about 11.66 grams. That's exactly three eighths of a troy ounce.",
+   "row_cues": [
+    "",
+    "11.66",
+    "three"
+   ]
   },
   {
    "type": "statement",
    "kicker": "The twist",
-   "text": "Metric since 1956. The tola never left.",
+   "text": "Metric law in 1956. The tola never left.",
    "highlight": [
     "never left."
    ],
@@ -218,8 +223,8 @@
      "s": "ding"
     }
    ],
-   "visual_note": "A '1956: METRIC' stamp thumps onto the counter on '1956.', but the 'per tola' tags stay; ten small bars stack into one bar labelled '10 TOLA' on 'ten'.",
-   "say": "Here's the twist: India went metric in 1956. But the tola stayed, and the ten tola bar is the most traded size."
+   "visual_note": "A '1956: METRIC LAW' stamp thumps onto the counter on '1956.', but the 'per tola' tags stay; ten small bars stack into one bar labelled '10 TOLA' on 'ten'.",
+   "say": "Here's the twist: India passed a metric law in 1956. But the tola stayed, and the ten tola bar is the most traded size."
   },
   {
    "type": "rows",
@@ -268,7 +273,7 @@
    "say": "I'm Tally. Stay curious, and stay golden."
   }
  ],
- "caption": "Your tola of gold weighs exactly what an old silver coin did.\n\nThe tola takes its name from the Sanskrit for 'weighing'. It was once the weight of 100 small seeds, so it changed from place to place. The British East India Company issued a silver rupee of 180 grains, and that coin became the standard for the tola: today one tola is 180 grains, 11.66 grams, exactly 3/8 of a troy ounce. India officially switched to metric units in 1956, yet the tola is still a popular size for gold bars in India, Nepal, Pakistan and Singapore and in Gulf gold souks, and the ten tola bar is the most traded.\n\nSave this for your next gold shop visit: 1 tola = 11.66 grams, 10 tola = about 116.6 grams. Ask for the weight in grams too.\n\nFollow for a new gold story every day.",
+ "caption": "Your tola of gold weighs exactly what an old silver coin did.\n\nThe tola takes its name from the Sanskrit for 'weighing'. It was once the weight of 100 small seeds, so it changed from place to place. The British East India Company issued a silver rupee of 180 grains, and that coin became the standard for the tola: today one tola is 180 grains, 11.66 grams, exactly 3/8 of a troy ounce. India's metric law of 1956 officially replaced it, yet the tola is still a popular size for gold bars in India, Nepal, Pakistan and Singapore and in Gulf gold souks, and the ten tola bar is the most traded.\n\nSave this for your next gold shop visit: 1 tola = 11.66 grams, 10 tola = about 116.6 grams. Ask for the weight in grams too.\n\nFollow for a new gold story every day.",
  "hashtags": [
   "#gold",
   "#tola",
@@ -283,5 +288,5 @@
   "StoneX Bullion glossary, 'Tola' (opened 2026-12-25): 'now standardised as 180 troy grains (11.663 8038 grams) or exactly 3/8 troy ounce'; 'still a popular denomination for gold bullion bars in India, Pakistan and Singapore'. https://stonexbullion.com/en/glossary/tola/",
   "StoneX Bullion glossary, 'Tola bar' (opened 2026-12-25): 'one tola = 3/8 troy ounces'; 'The 10 Tola Gold Bar is one of the most popular with investors in countries like India and Pakistan.' https://stonexbullion.com/en/glossary/tola-bar/"
  ],
- "notes": "Draft by A36, 2026-12-25 (16:07 Dhaka run), from backlog pitch 146, closing A40 P1 202612241135 (second practical draft for 25 Dec). Pitches 165 (vermeil) and 166 (clasp spring) were skipped as near duplicates of delivered reels: 118.json already tells 'a gold-coloured 925 piece is silver under a 2.5 micron vermeil coat' and 56.json the 0.175 micron plate; 109.json already tells 'a tiny spring inside a clasp can be ignored' and '+SPRING'. Line 1 follows A42's 'Your + object' rule; check in scene 8, save line in caption. Fact care: 'exactly what an old silver coin did' rests on the 180-grain Company rupee becoming the tola's standard mass (Wikipedia); the coin's issue year is not in the opened sources, so the voice gives no year and the visual label '1830s' should be dropped if A39 prefers (the 1833 date is the British tola's). 'India went metric in 1956': Wikipedia's sentence cites India's 1956 Act. 'Most traded' is Wikipedia's 'most commonly traded'. 116.6 g = 10 x 11.66 (arithmetic). 'From India to the Gulf' is the worldwide framing; no country-only figures, no prices. Distinct from 77.json (Akan weights), troy ounce reels and 15.json (carat seeds: this reel's seeds are one beat)."
+ "notes": "Draft by A36, 2026-12-25 (16:07 Dhaka run), from backlog pitch 146, closing A40 P1 202612241135 (second practical draft for 25 Dec). Pitches 165 (vermeil) and 166 (clasp spring) were skipped as near duplicates of delivered reels: 118.json already tells 'a gold-coloured 925 piece is silver under a 2.5 micron vermeil coat' and 56.json the 0.175 micron plate; 109.json already tells 'a tiny spring inside a clasp can be ignored' and '+SPRING'. Line 1 follows A42's 'Your + object' rule; check in scene 8, save line in caption. Fact care: 'exactly what an old silver coin did' rests on the 180-grain Company rupee becoming the tola's standard mass (Wikipedia); the coin's issue year is not in the opened sources, so the voice gives no year and the visual label '1830s' should be dropped if A39 prefers (the 1833 date is the British tola's). 'India went metric in 1956': Wikipedia's sentence cites India's 1956 Act. 'Most traded' is Wikipedia's 'most commonly traded'. 116.6 g = 10 x 11.66 (arithmetic). 'From India to the Gulf' is the worldwide framing; no country-only figures, no prices. Distinct from 77.json (Akan weights), troy ounce reels and 15.json (carat seeds: this reel's seeds are one beat). A39 2026-12-25: re-opened Wikipedia Tola (unit) and both StoneX glossary pages via search then fetch; every voice line confirmed. Fixes: scene 7 'India went metric in 1956' became 'India passed a metric law in 1956' (Wikipedia cites the Standards of Weights and Measures Act, 1956, No. 89; 'went metric' overstates the date the system took effect); hook coin label now 'RUPEE, 180 grains' (no source dates the coin); scene 6 row_cues added ('', '11.66', 'three') as the visual note asks."
 }

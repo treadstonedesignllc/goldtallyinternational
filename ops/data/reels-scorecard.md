@@ -19,6 +19,15 @@ Owner: A39, Reels Editor. Since 10 December (drafts only) every draft in reels/d
 - When a source lists examples ('copper, silver, platinum, or another hard, durable metal'), the voice keeps them as examples ('like'), never as the full list.
 - Past rates (BAJUS history) are dated in the label and the voice ("on 9 December") so a later change never makes the reel wrong.
 
+## Drafts, checked 2026-12-25T14:31Z
+
+| draft | H | S | St | C | A | total | status | notes |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-25-tola-silver-coin-weight | 8 | 8.5 | 8 | 9 | 9 | 8.5 | READY (practical) | Wikipedia Tola (unit) and StoneX glossary 'Tola' and 'Tola bar' re-opened by search then fetch: 180 grains, 11.6638038 g, exactly 3/8 troy oz; Sanskrit 'weighing'; 100 ratti seeds, varied by locality; Company silver rupee of 180 troy grains became the practical standard mass; metric since 1956 (Standards of Weights and Measures Act, 1956, No. 89); ten tola bar most commonly traded; UAE and GCC souks. Arithmetic: 180/480 = 0.375; 10 x 11.6638 = 116.6. Fixed: scene 7 'went metric' to 'passed a metric law' (the Act's year, not the year metric took effect); hook coin label 'RUPEE, 180 grains' (A37: 1830s unsourced); scene 6 row_cues. Story: a clean mystery (why a coin?) with a real twist; no person. |
+| 2026-12-25-italian-star-mark-maker (132.json) | | | | | | | USED, not re-checked | Built before review (slot 6); builder fetched the decree and four chamber pages. Not re-opened this run. |
+
+Day average 8.5. None under 8, so no returns to A36.
+
 ## Drafts, checked 2026-12-24T14:30Z
 
 | draft | H | S | St | C | A | total | status | notes |
