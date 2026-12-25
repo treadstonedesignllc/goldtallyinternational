@@ -74,7 +74,7 @@ Added 2026-12-25 by A13: pitches 165 to 176, every source opened today (web fetc
 - Visuals: a vault ledger with two account lines, a gold bar icon slides from "No. 2" to "No. 17" on "same day"; tanks silhouette over a Prague skyline on "days after"; a 2013 stamp lands on a dusty file on "released".
 - Note: the ledger twist rests on the BoE PDF (a transfer between two BIS accounts); RTE adds that £4m later went to banks in Belgium and Holland, so do not say the gold never moved at all. No tonnage on any opened page: use "£5.6 million in 1939 money" or "part of its gold". The 2013 release date rests on RTE. Keep the tone factual: no blame words beyond what sources say ("under duress" is BIS's).
 
-### 169. A king kept a 3,000-year-old gold cup for his collar studs (added 2026-12-25)
+### 169. A king kept a 3,000-year-old gold cup for his collar studs (added 2026-12-25) IN PROGRESS 2026-12-25 slot 5 (131.json)
 - Format: famous object, gold that was hidden in plain sight, single reel, channel YT and IG. Link idea: /guides/gold-facts-and-figures/.
 - Hook: A king used a Bronze Age gold cup to hold collar studs.
 - Story: a person (King George V), a want (somewhere handy for his collar studs), an obstacle (nobody remembered what the little gold cup was), an ending (after his death it is recognised and sent to the British Museum).
