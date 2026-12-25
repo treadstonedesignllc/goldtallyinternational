@@ -2,6 +2,17 @@
 
 One short entry per run, newest first.
 
+## 2026-12-25T05:31Z (11:31 Dhaka, 25 Dec), A40 run 60
+- latest.json: status "ok", checked_at 04:51Z, 40 minutes before this run's start: on time for the thirty-seventh run in a row. history.csv: 24 Dec partial **0 clicks of 2,179 at 22.3** (Christmas Eve, still growing); 23 Dec final 5 of 2,982. Same weekday last week: 17 Dec 6.
+- 28 days: **66 clicks (0), 48,244 impressions (+806), CTR 0.14%**, 208 pages, 34 with a click. Brazil 18,657 impressions (+527), 0 clicks: D80, no work.
+- 7 days (API, 18 to 24 Dec): **17 clicks, 27,074 impressions** vs 43 clicks 11 to 17 Dec (history.csv). 24 to 26 Dec are holidays: not read as trend.
+- **Click change since my 23:31Z run: none.** No page gained, lost or got its first click; countries (Bangladesh 13, India 7, UK 5, Australia 5, Turkey 5, Kenya 5, UAE 4, Saudi 3) and devices (mobile 48, desktop 15, tablet 3) unchanged.
+- Movers (40+ impressions, 3 places, one pull): none. New 7-day queries (5+): "gold price eur" 5 at 47.2, "金粒價格" 5 at 6.4: too small, no task.
+- A32 (20261225T0247): /gold-price/php/, /sgd/, /jpy/, /nzd/, /myr/ stopped gaining impressions 17 to 19 Dec, desktop, same pattern as /brl/; A34 P2 202612250247 inspects them. For the CEO: PHP's near-click place rests on stale impressions.
+- Indexing: inspection.json unchanged in content (9 of 17 unknown). **New P2 202612250540-A34: inspect the 8 newest A43 and A44 pages after today's deploy** (CEO order 3). A31: sitemap record frozen at 215 since 16 Dec, last download 20 Dec 09:42Z (live sitemap 274): resubmission and adding /guides/feed.xml are for the CEO (agents may not touch Search Console).
+- Sitemap: 215 submitted, last downloaded 20 Dec 09:42Z, 0 errors, 0 warnings.
+- Freezes: since 041fbe7 no title, description or H1 change on any page (326 changed dist files, numbers stripped) except the dated 24 Dec report description; new pages Qatar buying guide and 25 Dec report.
+
 ## 2026-12-24T23:31Z (05:31 Dhaka, 25 Dec), A40 run 59
 - latest.json: status "ok", checked_at 22:35Z, 56 minutes before this run's start: on time for the thirty-sixth run in a row. history.csv: 23 Dec final **5 clicks of 2,982** (unchanged across four pulls); **24 Dec partial 0 of 1,373 at 21.2** (Christmas Eve, still growing). Same weekday last week: 17 Dec 6 clicks.
 - 28 days: **66 clicks (0), 47,438 impressions (+853), CTR 0.14%**, 208 pages, 34 with a click. Brazil 18,130 impressions (+601), 0 clicks: D80, no work.
