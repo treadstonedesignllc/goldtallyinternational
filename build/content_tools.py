@@ -337,7 +337,7 @@ tool_page("/tools/jewellery-price-calculator/", "Jewellery Price Calculator", "G
           [G("how-much-is-a-14k-gold-chain-worth", "How much is a 14K gold chain worth?", "Price per gram and what buyers pay."), G("how-jewellery-prices-are-calculated", "How jewellery prices are calculated", "Every line on the bill, explained."),
            G("gold-making-charges-explained", "How to calculate gold making charges", "Percentage, per gram and wastage quotes."), G("is-gold-cheaper-in-dubai", "Is gold cheaper in Dubai?", "Where the saving comes from.")], extra=jewel_extra())
 
-tool_page("/tools/zakat-on-gold-calculator/", "Zakat on Gold", "Zakat on Gold Calculator: Nisab Today and the 2.5% Due",
+tool_page("/tools/zakat-on-gold-calculator/", "Zakat Calculator", "Zakat on Gold Calculator: Nisab Today and the 2.5% Due",
           "Zakat on gold calculator: enter grams, tola or vori by karat and get the 2.5% due, with today's gold nisab (85 g and 87.48 g) in 20 currencies.",
           "Zakat on gold calculator: nisab today and the 2.5% due", "Zakat on gold is 2.5% of the value of your zakatable gold, once it and your other zakatable wealth reach the nisab of 85 g of pure gold (87.48 g for some bodies). Enter your gold by karat in grams, tola or vori: the calculator finds the pure gold, compares it with the nisab and shows the amount due, step by step.",
           art.art_zakat(), ui.zakat_tool(),

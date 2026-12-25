@@ -67,7 +67,7 @@ TOOLS = [
     ("/tools/gold-value-calculator/", "Gold Value Calculator", "Karat and weight in, melt value out, plus what buyers usually pay.", "value"),
     ("/tools/gold-unit-converter/", "Unit Converter", "Grams, troy ounces, tola, pennyweight, kilos and tael.", "convert"),
     ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator", "Gold value, making charge and tax: the real bill.", "jewel"),
-    ("/tools/zakat-on-gold-calculator/", "Zakat on Gold", "Gold or silver nisab, 2.5% due, every step of the working shown.", "zakat"),
+    ("/tools/zakat-on-gold-calculator/", "Zakat Calculator", "Gold or silver nisab, 2.5% due, every step of the working shown.", "zakat"),
     ("/tools/karat-purity-converter/", "Karat and Purity", "Karat to percentage to hallmark to value, in both directions.", "karat"),
     ("/tools/dubai-vs-home-gold-price/", "Dubai vs Home", "Dubai against your country, spot figures kept apart from retail.", "compare"),
     ("/tools/gold-price-on-a-date/", "Gold Price on a Date", "The daily closing price on any past day, per gram, ounce and tola, by karat.", "date"),
