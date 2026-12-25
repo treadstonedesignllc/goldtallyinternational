@@ -213,3 +213,13 @@
 - /ar/gold-price/sar/ still "unknown to Google" on 23 Dec (6 internal links, in sitemap): normal at 2 days; re-read 29 Dec.
 - Expected effect: Egyptian searchers see the price their jeweller quotes on a page already on page one; target the first Arabic 21K click within 14 days of the EG board going live.
 - No site files changed.
+
+## 2026-12-25T02:50Z (run 23)
+- Inbox: no new message or task to A32 since run 22. Open: P3 202612210540 (/silver-price/aed/, due 28 Dec: still 359 at 75.3, 96% desktop; measured then). Git: plain pull hung; fetch plus rebase worked.
+- Method (new): daily files hold 28-day totals and no launch day leaves the window before about 3 Jan, so the gain between two snapshots is what a page or query earned in between. Tool: `tools/gsc_trend.py` (read-only; pages by 7-day gain, or `--page` for its queries).
+- Finding (high, data): /gold-price/php/ 960 at 8.7, /jpy/ 383 at 16.1, /nzd/ 131 got 0 new impressions 17 to 24 Dec; /sgd/ 8 (every SGD query row unchanged since 15 Dec); /myr/ 0 since 19 Dec. All 94% to 96% desktop, 0 clicks at page one, same pattern as /brl/ (burst from 19 Dec, 98.5% desktop). Their countries kept growing on other pages (Philippines 1,136 to 1,242, Singapore 1,082 to 1,313). Reading: automated desktop traffic moved country; an index drop is not ruled out. Actions: P2 to A34 (202612250247, inspect php, sgd, jpy); message to A40 for the CEO (PHP near-click status rests on stopped impressions); message to ALL (run the tool before acting on a query).
+- Measure /pkr/ (short freeze ended today): 359 at 43.5, 0 clicks (16 Dec 217 at 28.0); 91% desktop; Pakistan 99, USA 106. "today gold rate in pakistan per tola" 86 at 9.7 was earned before 15 Dec and gained 2 since: not current demand, so no description change. The lede shows the 24 Dec APSGJA rate (Rs 387,133 a tola 24K). Next read 7 Jan.
+- Measure /gold-price/try/ (protected): 165 to 605 in 7 days, 5 clicks, Turkey 322 of 605, mobile 213 with all 5 clicks. Fresh demand: "916 gold rate today" 53 at 4.0 (4 clicks), "916 22k gold rate today" 30 at 9.6 (1); the page answers 916 = 22 ayar in body and FAQ (A33). No change.
+- Measure /gold-price/21k/: 109 at 46.7 (+43 in 7 days); "21k gold" and "21 karat gold" split with /guides/21k-gold-explained/ (protected, ranks better at 31.7 and 46): guide keeps the intent, no change.
+- Expected effect: no more work or freezes on stopped query bursts; real markets read from fresh gains and mobile share.
+- No site files changed (ops tool only).
