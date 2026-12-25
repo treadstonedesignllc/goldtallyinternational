@@ -1768,6 +1768,20 @@ function prop(type, label) {
         `<g class="czvq" opacity="0"><text x="70" y="310" text-anchor="middle" font-family="Inter" font-weight="900" font-size="150" fill="#E5534B" stroke="#FFFFFF" stroke-width="7" paint-order="stroke">?</text></g>` +
         `<g class="czvlon" opacity="0"><rect x="10" y="4" width="190" height="64" rx="32" fill="#1F3A68" stroke="#F0C75A" stroke-width="4"/><text x="105" y="48" text-anchor="middle" font-family="Inter" font-weight="900" font-size="32" fill="#FFFFFF">LONDON</text></g>`;
     })(),
+    goldboat: (() => { // hook prop (128.json): see the broighter block in template.html. The Broighter gold boat glows on a plinth in a glass museum case; on paid_cue a BOUGHT, LONDON tag swings in; on court_cue a gavel slams and a red TAKEN stamp lands; red ? on q_cue; dublin: true shows a DUBLIN plaque that pops with a tick on dublin_cue
+      const n = "pgb";
+      return `${brDefs(n).replace(/<clipPath[\s\S]*?<\/clipPath>/, "")}` +
+        `<ellipse class="gbglow" cx="200" cy="230" rx="185" ry="140" fill="url(#brglow${n})" opacity=".6"/>` +
+        `<rect x="60" y="300" width="280" height="80" rx="8" fill="#3A3448" stroke="#1A1424" stroke-width="5"/><rect x="40" y="290" width="320" height="18" rx="6" fill="#5A5468" stroke="#1A1424" stroke-width="5"/>` +
+        `<g class="gbboat"><g transform="translate(200 240)">${brBoat(n, 280)}</g></g>` +
+        `<rect x="40" y="96" width="320" height="196" rx="10" fill="#DDEBF2" fill-opacity=".12" stroke="#DDEBF2" stroke-width="5" stroke-opacity=".8"/><path d="M70 120 L120 120 M70 136 L96 136" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity=".7"/>` +
+        `<g class="gbtag" opacity="0"><path d="M200 96 L200 60" stroke="#1B120C" stroke-width="4"/><rect x="40" y="8" width="320" height="58" rx="14" fill="#FFFFFF" stroke="#1B120C" stroke-width="5"/><text x="200" y="47" text-anchor="middle" font-family="Inter" font-weight="900" font-size="27" fill="#1F3A68">BOUGHT, LONDON</text></g>` +
+        `<g class="gbgavel" opacity="0"><g transform="translate(330 150) rotate(-30)"><rect x="-50" y="-20" width="100" height="40" rx="10" fill="#7A4A26" stroke="#2A1608" stroke-width="5"/><rect x="-7" y="18" width="14" height="110" rx="6" fill="#8A5A30" stroke="#2A1608" stroke-width="4"/></g></g>` +
+        `<g class="gbstamp" opacity="0"><g transform="translate(200 200) rotate(-10)"><rect x="-130" y="-44" width="260" height="88" rx="14" fill="#FFFFFF" fill-opacity=".92" stroke="#E5534B" stroke-width="9"/><text y="20" text-anchor="middle" font-family="Inter" font-weight="900" font-size="58" fill="#E5534B">TAKEN</text></g></g>` +
+        `<g class="gbdub" style="display:none"><rect x="70" y="326" width="260" height="46" rx="10" fill="#F0C75A" stroke="#7A5210" stroke-width="4"/><text x="200" y="358" text-anchor="middle" font-family="Inter" font-weight="900" font-size="28" fill="#1B120C">DUBLIN</text></g>` +
+        `<g class="gbtick" opacity="0"><circle cx="340" cy="70" r="40" fill="#2FA36B" stroke="#FFFFFF" stroke-width="6"/><path d="M322 70 L336 86 L360 56" stroke="#FFFFFF" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>` +
+        `<g class="gbq" opacity="0"><text x="70" y="300" text-anchor="middle" font-family="Inter" font-weight="900" font-size="150" fill="#E5534B" stroke="#FFFFFF" stroke-width="7" paint-order="stroke">?</text></g>`;
+    })(),
     bar: `<path d="M70 250 L120 120 L300 120 L350 250Z" fill="#E3B54A" stroke="#A8761C" stroke-width="6"/><path d="M120 120 L300 120 L280 150 L140 150Z" fill="#FFF0B8" opacity=".6"/><text x="210" y="215" text-anchor="middle" font-family="Inter" font-weight="800" font-size="34" fill="#7A5514">999.9</text>`
   };
   const own = type === "phone" || (type === "magnifier" && String(label || "").trim().length <= 8);
