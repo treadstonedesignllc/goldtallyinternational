@@ -14300,7 +14300,7 @@ function drawRillaton(o, sc, lt) {
     o.glow.setAttribute("opacity", (.4 + .15 * Math.sin(lt * 4)).toFixed(2));
     o.cup.setAttribute("transform", "translate(520 540)");
     rlDrop(o.studs, [s0 - .1, s0 + .25, s0 + .6], 520, 540 - 200 * 1.15 - 22, lt);
-    slStampAt(o.tS, eb(prog(lt, s0 + .7, .3)), 250, 330, -7);
+    slStampAt(o.tS, eb(prog(lt, s0 + .3, .3)), 250, 330, -7);
     tySpark(o, lt, s0);
     return;
   }
