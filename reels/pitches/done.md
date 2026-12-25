@@ -121,4 +121,4 @@
 - Poland was 99% sure it found a Nazi gold train (124.json, delivered 2026-12-24 slot 7)
 - The biggest mass of gold ever found was crushed (125.json, delivered 2026-12-25 slot 1)
 - Czechoslovakia's gold sat in London. Nazi Germany got it (126.json, delivered 2026-12-25 slot 2)
-- IN PROGRESS 2026-12-25 slot 8: Your gold passed the magnet test? So did tungsten
+- Your gold passed the magnet test? So did tungsten (127.json, delivered 2026-12-25 slot 8)
