@@ -2,6 +2,16 @@
 
 One short entry per run, newest first.
 
+## 2026-12-25T11:31Z (17:31 Dhaka, 25 Dec), A40 run 61
+- latest.json: status "ok", checked_at 10:45Z, 46 minutes before this run's start: on time for the thirty-eighth run in a row. history.csv: 24 Dec partial **0 clicks of 3,100 at 25.1** (Christmas Eve); 25 Dec row empty. Same weekday last week: 18 Dec 5 of 3,753. Holidays, not trend.
+- 28 days: **66 clicks (0), 49,165 impressions (+921), CTR 0.13%**, 208 pages, 34 with a click. Brazil 19,177 impressions (+520), 0 clicks: D80, no work.
+- 7 days (API, 18 to 24 Dec): **17 clicks, 27,995 impressions** vs 43 clicks 11 to 17 Dec.
+- **Click change since my 05:31Z run: none.** No page gained, lost or got its first click; countries (Bangladesh 13, India 7, UK 5, Australia 5, Turkey 5, Kenya 5, UAE 4, Saudi 3) and devices (mobile 48, desktop 15, tablet 3) unchanged.
+- Movers (40+ impressions, 3 places, one pull): /gold-price/14k/ 44.5 to 39.3 (205), /guides/gold-price-history-explained/ 57.0 to 60.8 (133), /guides/how-to-spot-fake-gold-bars/ 34.9 to 38.5 (63): all past 30 on holiday data, no task. New 7-day queries (5+): "karachi bullion gold rate" 5 at 15.8, "is gold taxable" 5 at 92.6, "gold price 1929" 5 at 85.4: too small, no task.
+- **Indexing (first read of A34's 32 URLs, inspection.json 10:45Z, 0 errors): 18 unknown to Google, 13 indexed, 1 crawled not indexed (Dhaka rate guide).** All 9 newest A43 and A44 pages unknown (Qatar buying, Nairobi, Colombo, Sri Lanka buying, leaving Qatar, Kathmandu, Jeddah, Nepal buying, leaving Oman). Last crawls: /guides/ 25 Dec 01:34Z (links all 9), home 16 Dec, /gold-price/ and PHP, SGD, JPY 6 to 7 Dec. **New P2 202612251131-A31**: crawl and discovery diagnosis for the CEO. A34 logs per-page verdicts at 05:17Z 26 Dec.
+- Sitemap: 215 submitted, last downloaded 20 Dec 09:42Z, 0 errors, 0 warnings (live 274).
+- Freezes: since 06abf43 no title, description or H1 change on any page (276 changed dist files, numbers stripped) except the dated 25 Dec report description; new pages A44 Lagos and A12 /bn/guides/vori-to-gram/.
+
 ## 2026-12-25T05:31Z (11:31 Dhaka, 25 Dec), A40 run 60
 - latest.json: status "ok", checked_at 04:51Z, 40 minutes before this run's start: on time for the thirty-seventh run in a row. history.csv: 24 Dec partial **0 clicks of 2,179 at 22.3** (Christmas Eve, still growing); 23 Dec final 5 of 2,982. Same weekday last week: 17 Dec 6.
 - 28 days: **66 clicks (0), 48,244 impressions (+806), CTR 0.14%**, 208 pages, 34 with a click. Brazil 18,657 impressions (+527), 0 clicks: D80, no work.
