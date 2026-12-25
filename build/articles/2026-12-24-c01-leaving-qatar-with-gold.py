@@ -68,7 +68,7 @@ guide("leaving-qatar-with-gold", "Leaving Qatar With Gold: The QAR 50,000 Declar
 <li><strong>Show the gold and the papers.</strong> Under the GCC unified guide for first points of entry, the officer records the declaration in the customs system and stamps the form with the customs seal.</li>
 <li><strong>Keep your stamped copy.</strong> The guide says the passenger is given a copy. It shows the gold left Qatar declared, and helps if customs where you land asks where it came from.</li>
 </ol>
-<p>Bring the purchase invoices. Doha shops often issue invoices in the Ministry of Commerce and Industry format, listing weight, purity, gold rate and workmanship (see the <a href="/gold-price/qar/">Qatar price page</a>); if customs asks about the source and purpose of the gold, as Article 5 allows, that invoice is the answer.</p>
+<p>Bring the purchase invoices. Doha shops often issue invoices in the Ministry of Commerce and Industry format, listing weight, purity, gold rate and workmanship (see the <a href="/gold-price/qar/">Qatar price page</a>); if customs asks about the source and purpose of the gold, as Article 5 allows, that invoice is the answer. Since December 2026 the ministry requires every gold invoice to be dated and to list the item's type, weight, karat, price and making charge; <a href="/guides/how-to-buy-gold-in-qatar/">how to buy gold in Qatar</a> explains the rule and the QAR 50,000 cash limit in shops.</p>
 
 <h2>Worked example: a family leaving Doha for Kochi</h2>
 <p>A couple finish work in Doha and fly home to Kerala. The wife wears 80 g of 22K jewellery bought over the years and packs a new 45 g 22K set from the Gold Souq in Souq Al Najada, with its invoice. The husband carries QAR 20,000 in cash and a 20 g 24K bar.</p>
