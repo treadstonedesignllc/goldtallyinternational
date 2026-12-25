@@ -85,7 +85,7 @@ Added 2026-12-25 by A13: pitches 165 to 176, every source opened today (web fetc
 - Visuals: workmen lift a stone slab on "1837", a small ribbed gold cup glints; the cup on a dressing table, studs drop in one by one with a ding each; a museum case light switches on on "recognised".
 - Note: the collar-stud story is on the Cornwall Calling page only; the Royal Collection says the cup was in a cabinet in the Audience Room. Builder: find a second source for the collar studs (British Museum or a newspaper) before building, or say "is said to have" in the voice. Age: "Early Bronze Age" (RCT) or "3,000 year-old" (Cornwall Calling): say "Bronze Age". The sword and beads appear only on Cornwall Calling: say "a dagger".
 
-### 170. Britain's museum lost a court case over a tiny gold boat (added 2026-12-25)
+### 170. Britain's museum lost a court case over a tiny gold boat (added 2026-12-25) USED 2026-12-25 slot 3 (128.json)
 - Format: famous object, gold fought over, single reel, channel YT and IG. Link idea: /guides/gold-facts-and-figures/.
 - Hook: Two ploughmen found a gold boat smaller than your hand.
 - Story: a person (two farm workers ploughing near Lough Foyle in Ireland), a want (to plough a field), an obstacle (the gold they found was sold to the British Museum in London), an ending (a 1903 court rules it treasure trove and it goes to Dublin).
