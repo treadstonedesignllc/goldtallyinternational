@@ -1422,6 +1422,14 @@ function prop(type, label) {
         `<g class="t9pill" opacity="0"><rect x="206" y="6" width="190" height="66" rx="33" fill="#C9D0DA" stroke="#FFFFFF" stroke-width="5"/><text x="301" y="51" text-anchor="middle" font-family="Inter" font-weight="900" font-size="36" fill="#1B120C">SILVER</text></g>` +
         `<g class="t9not" opacity="0"><rect x="6" y="336" width="196" height="60" rx="30" fill="#E5534B" stroke="#FFFFFF" stroke-width="5"/><text x="104" y="377" text-anchor="middle" font-family="Inter" font-weight="900" font-size="32" fill="#FFFFFF">NOT GOLD</text></g>`;
     })(),
+    goldroom: (() => { // hook prop (133.json): see the chashitsu block in template.html. Hideyoshi's gold tea room (front cutaway: gold leaf walls, silk side doors, crimson mats, gold bowl and kettle) glows on a plain wall; on fold_cue it folds flat into a crate and a PACKS AWAY tag pops
+      const n = "pgr";
+      return `<defs>${csDefs(n)}<clipPath id="grclip"><path d="M-240 -210 L240 -210 L200 120 L-200 120 Z"/></clipPath></defs>` +
+        `<ellipse class="grglow" cx="200" cy="230" rx="200" ry="170" fill="url(#csh${n})" opacity=".6"/>` +
+        `<g class="grroom"><g transform="translate(200 238) scale(.74)">${csRoomSvg(n, { gold: true, red: true })}<g clip-path="url(#grclip)"><rect class="grshine" x="-80" y="-220" width="50" height="360" fill="#FFFFFF" opacity=".3" transform="skewX(-18)"/></g></g></g>` +
+        `<g class="grcrate" opacity="0"><g transform="translate(200 250)">${csCrate(190)}</g></g>` +
+        `<g class="grtag" opacity="0"><rect x="80" y="330" width="240" height="60" rx="30" fill="#F0C75A" stroke="#7A5210" stroke-width="5"/><text x="200" y="371" text-anchor="middle" font-family="Inter" font-weight="900" font-size="30" fill="#1B120C">PACKS AWAY</text></g>`;
+    })(),
     starclasp: (() => {
       // hook and loop prop (132.json): a gold chain ending in a clasp tag stamped with a tiny star mark and 750; a magnifier over the tag shows the star in a flattened hexagon with 00 CE; on star_cue the star flashes and the lens punches in; a WHO MADE IT? pill on made_cue
       let links = "";

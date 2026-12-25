@@ -1,1 +1,309 @@
-{}
+{
+ "id": "sample-133",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "music": "cinematic",
+ "title": "Japan's ruler had a gold tea room that folded away",
+ "lesson": "Toyotomi Hideyoshi, unifier of Japan and Imperial Regent (kampaku) from 1585, had a Golden Tea Room. It is first mentioned in January 1586, when he had it brought to the Kyoto Imperial Palace to serve tea to Emperor Ogimachi. Gold leaf covered every surface inside and outside, including the shoji sliding doors; silk gossamer covered the door lattices and the tatami were covered in crimson felt or fabric. It was probably about three tatami mats in size and could be taken apart, packed into crates and set up again elsewhere; in 1592 it was moved from Osaka to Nagoya Castle in Hizen. Its look contrasted with the rustic tea aesthetic of his own tea master, Sen no Rikyu. The original is lost; the MOA Museum of Art's reconstruction can be fully disassembled, like the original.",
+ "surprise": "The richest tea room in Japan was portable: a room of gold leaf that came apart into crates, built by a ruler whose own tea master stood for plain, rustic tea.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "museum",
+   "wall": false,
+   "plain": true,
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.2,
+   "title": "Japan's ruler had a gold room that folded away.",
+   "highlight": [
+    "gold",
+    "folded"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "prop": {
+    "type": "goldroom",
+    "pos": "left",
+    "size": 580,
+    "left": 60,
+    "gold_cue": "gold.",
+    "fold_cue": "folded"
+   },
+   "sfx": [
+    {
+     "at": "powerful",
+     "s": "whoosh"
+    },
+    {
+     "at": "gold.",
+     "s": "impact"
+    },
+    {
+     "at": "folded",
+     "s": "riser"
+    },
+    {
+     "at": "up!",
+     "s": "ding"
+    }
+   ],
+   "say": "Japan's most powerful man had a tea room covered in gold. And it folded up!"
+  },
+  {
+   "type": "chashitsu",
+   "mode": "ask",
+   "title": "Why a gold tea room?",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "think",
+    "emote": "question"
+   },
+   "sfx": [
+    {
+     "at": "gold?",
+     "s": "pop"
+    },
+    {
+     "at": "boxes?",
+     "s": "ding"
+    }
+   ],
+   "q1_cue": "gold?",
+   "q2_cue": "boxes?",
+   "say": "So why build a tea room out of gold? And why pack it into boxes?"
+  },
+  {
+   "type": "chashitsu",
+   "mode": "who",
+   "title": "Meet the owner",
+   "with": {
+    "who": "tally",
+    "expr": "explain",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "Hideyoshi,",
+     "s": "whoosh"
+    },
+    {
+     "at": "unified",
+     "s": "pop"
+    },
+    {
+     "at": "1585",
+     "s": "impact"
+    },
+    {
+     "at": "Regent.",
+     "s": "ding"
+    }
+   ],
+   "name_cue": "Hideyoshi,",
+   "uni_cue": "unified",
+   "reg_cue": "1585",
+   "say": "Meet Toyotomi Hideyoshi, the man who unified Japan. In 1585, he became Imperial Regent."
+  },
+  {
+   "type": "chashitsu",
+   "mode": "room",
+   "title": "Gold on every surface",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "leaf",
+     "s": "whoosh"
+    },
+    {
+     "at": "out.",
+     "s": "coin"
+    },
+    {
+     "at": "silk",
+     "s": "pop"
+    },
+    {
+     "at": "crimson",
+     "s": "ding"
+    }
+   ],
+   "leaf_cue": "leaf",
+   "out_cue": "out.",
+   "silk_cue": "silk",
+   "red_cue": "crimson",
+   "say": "Gold leaf covered every surface, inside and out. Silk on the sliding doors, crimson on the floor mats."
+  },
+  {
+   "type": "chashitsu",
+   "mode": "palace",
+   "title": "January 1586",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "1586,",
+     "s": "impact"
+    },
+    {
+     "at": "carried",
+     "s": "whoosh"
+    },
+    {
+     "at": "Palace",
+     "s": "pop"
+    },
+    {
+     "at": "emperor.",
+     "s": "ding"
+    }
+   ],
+   "carry_cue": "carried",
+   "palace_cue": "Palace",
+   "tea_cue": "tea",
+   "say": "In January 1586, he had it carried into the Imperial Palace in Kyoto, to serve tea to the emperor.",
+   "hold": 0.3
+  },
+  {
+   "type": "chashitsu",
+   "mode": "travel",
+   "title": "A room that travels",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "apart",
+     "s": "whoosh"
+    },
+    {
+     "at": "crates.",
+     "s": "impact"
+    },
+    {
+     "at": "1592,",
+     "s": "pop"
+    },
+    {
+     "at": "Hizen.",
+     "s": "ding"
+    }
+   ],
+   "apart_cue": "apart",
+   "crate_cue": "crates.",
+   "move_cue": "Osaka",
+   "dest_cue": "Hizen.",
+   "say": "And the boxes? It came apart and packed into crates. In 1592, it moved from Osaka to a castle in Hizen.",
+   "hold": 0.3
+  },
+  {
+   "type": "chashitsu",
+   "mode": "twist",
+   "title": "Here's the twist",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "twist:",
+     "s": "riser"
+    },
+    {
+     "at": "Rikyu,",
+     "s": "whoosh"
+    },
+    {
+     "at": "opposite.",
+     "s": "impact"
+    },
+    {
+     "at": "plain",
+     "s": "ding"
+    }
+   ],
+   "rikyu_cue": "Rikyu,",
+   "vs_cue": "opposite.",
+   "plain_cue": "Quiet,",
+   "say": "Here's the twist: his own tea master, Sen no Rikyu, stood for the opposite. Quiet, rustic, plain tea.",
+   "hold": 0.3
+  },
+  {
+   "type": "chashitsu",
+   "mode": "lost",
+   "title": "Where is it now?",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer",
+    "emote": "idea"
+   },
+   "sfx": [
+    {
+     "at": "lost.",
+     "s": "impact"
+    },
+    {
+     "at": "museum",
+     "s": "whoosh"
+    },
+    {
+     "at": "apart,",
+     "s": "pop"
+    },
+    {
+     "at": "his.",
+     "s": "ding"
+    }
+   ],
+   "lost_cue": "lost.",
+   "copy_cue": "museum",
+   "apart_cue": "apart,",
+   "say": "The original is lost. But a museum copy in Japan still comes apart, just like his.",
+   "hold": 0.4
+  },
+  {
+   "type": "end",
+   "line": "A tea room of gold that packed away",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Japan's most powerful man had a tea room covered in gold, and it folded away.\n\nToyotomi Hideyoshi, who unified Japan, became Imperial Regent in 1585. His Golden Tea Room is first mentioned in January 1586, when he had it brought to the Imperial Palace in Kyoto to serve tea to Emperor Ogimachi. Gold leaf covered every surface inside and out, silk covered the sliding doors and the floor mats were crimson. It was probably about three tatami mats in size, and it could be taken apart, packed into crates and set up again: in 1592 it moved from Osaka to Nagoya Castle in Hizen.\n\nThe twist: his own tea master, Sen no Rikyu, stood for quiet, rustic tea. The original room is lost, but the MOA Museum of Art's copy can still be taken apart, just like the original.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#goldleaf",
+  "#japan",
+  "#japanesehistory",
+  "#teaceremony",
+  "#history"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-golden-tea-room",
+ "sources": [
+  "Wikipedia, 'Golden Tea Room' (opened 2026-12-25 via search then fetch): 'The first mention of the Golden Tea Room is dated to January of the year Tensho 14 (1586)'; 'had the room brought to the Kyoto Imperial Palace to host Emperor Ogimachi'; 'The gold leaf covered every surface inside and outside of the room, including the shoji sliding doors'; 'Silk gossamer was on the latticework of the sliding doors'; mats 'covered with a crimson felt or fabric'; 'probably near the size of three tatami mats'; 'could be disassembled and packed into crates for transport'; 'transported from Osaka Castle to Hizen Nagoya Castle in the fifth month of Bunroku 1 (1592)'; 'in contrast to the rustic aesthetics codified under his tea master Sen no Rikyu'; 'The original Golden Tea Room is lost'; appointed 'Imperial Regent (kampaku)' in 1585; 'the most powerful person and unifier of the realm'. https://en.wikipedia.org/wiki/Golden_Tea_Room",
+  "MOA Museum of Art, 'The Golden Tea Room' (opened 2026-12-25): 'in the New Year of 1586 in order to hold an all-gold tea ceremony for the then Emperor - Emperor Ogimachi'; 'in 1592 he had it brought from Osaka to Nagoya Castle in Hizen'; 'It is thought that the original tea room was lost in the fall of Osaka Castle'; 'Just like the original, this tea room can be fully disassembled.' https://www.moaart.or.jp/en/?p=2434",
+  "Columbia University, 'Toyotomi Hideyoshi' (opened 2026-12-25): 'In 1585, he was appointed Kampaku'; built 'the Golden Tearoom for the aristocratic tea ceremony'. https://www1.columbia.edu/itc/ealac/V3613/taian/hideyoshi.html"
+ ]
+}
