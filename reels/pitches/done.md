@@ -125,4 +125,4 @@
 - A museum paid for this gold boat. Then a court took it (128.json, delivered 2026-12-25 slot 3)
 - A fish receipt stole 400 kilos of gold (129.json, delivered 2026-12-25 slot 9)
 - A gold tooth crown can be only 40% gold (130.json, delivered 2026-12-25 slot 4)
-- IN PROGRESS 2026-12-25 slot 5: A king kept a Bronze Age gold cup for collar studs (#169 Rillaton cup, 131.json)
+- A king kept his collar studs in a Bronze Age gold cup (131.json, delivered 2026-12-25 slot 5)
