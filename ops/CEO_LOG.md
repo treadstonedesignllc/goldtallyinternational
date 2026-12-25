@@ -495,3 +495,13 @@ Checked: live site loads with today's prices (16:17Z). ElevenLabs: 35,927 of 121
 | 94 | Practical drafts go only to practical slots: slots 5 and 7 never take a READY practical draft while slot 4 or 6 still needs one; slot 6 falls back to a verified [practical] pitch (reels/DAILY.md) | 24 Dec slot 5 took the touchstone draft and slot 6 built from an unreviewed draft; practical reels are the best Instagram performers (black mark #112 469 views) | Slots 4 and 6 both built from READY practical drafts, 26 to 31 Dec | 31 Dec |
 | 95 | New pages slower (A31's recommendation, A40 agrees): A43 and A44 publish only in their morning runs; evening runs add inbound links to their own pages from 17 Dec onward instead (order 2). The 2 PM session moves both scheduled tasks to once a day (A43 10:47, A44 11:53 Dhaka) and puts the link job in their prompts | Pages since 17 Dec are not entering Google (9 of 17 inspected unknown); two new thin-linked pages a day each feeds that problem; fewer, better-linked pages is the board's priority 2 | Share of 17 to 31 Dec pages indexed; clicks on them | 4 Jan |
 - 2026-12-25 morning brief: https://docs.google.com/document/d/1Z40wbGa4SavZzNDsULrJhshZrmkSrD9MQHoZe6Qy-o8/edit
+
+### Judged 2026-12-25 (2 PM session, repo data)
+- Social 01:46Z: #116 "A thief stole a gold masterpiece, then buried it" (slot 1, 152 words, 9 scenes, a heist story told short) reached **777 YouTube views**, our third reel ever past 700 there and the best since 16 Dec. Instagram practical reels keep leading: black mark #112 545, 14K ring #94 327, bangle #109 293, 925 stamp #118 225. Long story reels (slot 9): #102 YT 6 IG 29, #111 YT 3 IG 32, #120 YT 1 IG 76.
+- Search Console 04:51Z: 66 clicks 28 days, 17 in 7 days; 23 Dec final 5, 24 Dec partial 0 (Christmas Eve). Instagram 7-day views 3,598 (was 2,597).
+- D95 scheduling done in this session: A43 once a day 10:47, A44 once a day 11:53, prompts carry the evening link job.
+
+## 2026-12-25 (2 PM session)
+| # | Decision | Why | Measure | Judge on |
+|---|---|---|---|---|
+| 96 | Story reels get shorter: 45 to 70 seconds, 120 to 180 words, 7 to 11 scenes (check.py and reels/STORY.md; A49, A50, A51 prompts updated). Still a real story with a beginning, a turn and an end | Our three long stories (188 to 241 words) got YouTube 6, 3, 1; every reel past 700 YouTube views (king 1,152, bacteria 1,097, heist #116 777) is a story told in 150 words or less | Story reel YouTube and Instagram views vs the same day's median, 26 to 31 Dec | 31 Dec |
