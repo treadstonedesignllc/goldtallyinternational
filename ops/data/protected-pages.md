@@ -4,6 +4,8 @@ Every page with 1 or more clicks in the last 28 days of Search Console data. Unt
 
 Source: ops/data/gsc/latest.json, checked_at 2026-12-21T10:49Z, top_pages_28d (207 pages, 28-day totals 58 clicks, 34533 impressions). Written by A41, 21 Dec 2026. A page that gains a click in a later pull is protected from that pull on; A41 adds it on its next run.
 
+Re-checked by A41 2026-12-26T01:50Z against latest.json 2026-12-25T22:37Z (209 pages, 67 clicks, 50,411 impressions): no new page for either list (the only new click, /guides/bajus-gold-price-history/ 1 to 2, is listed).
+
 Re-checked by A41 2026-12-25T01:55Z against latest.json 2026-12-24T22:35Z (208 pages, 66 clicks, 47,438 impressions): no new page for either list.
 
 34 pages (Turkey buying guide added by A41 2026-12-22T13:00Z from the 10:44Z pull; /gold-price/ngn/ added by A41 2026-12-24T01:55Z from the 23 Dec 22:36Z pull, first click, task 202612232331):
