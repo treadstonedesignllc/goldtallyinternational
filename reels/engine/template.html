@@ -22064,15 +22064,15 @@ function buildDublin(el, sc) {
     return o;
   }
   if (o.mode === "keys") {
-    top(sc.top_text || "Here's the twist");
+    top(sc.top_text || "Who had the keys?");
     floor(); o.glow = glow(468, 380, 360, 240);
     o.pad = g(dbPad()); o.pad.setAttribute("transform", "translate(190 380) scale(1.15)");
     o.tForce = lakePill(s, 190, 560, 200, "#2E9E5B", "#FFFFFF", sc.force_label || "not forced", 34);
     o.keeper = g(dbKeeperSvg(), cl, 0);
     o.keys = g(dbKeysSvg(), s, 0);
     o.tKeys = lakePill(s, 450, 560, 160, "#F0C75A", "#1B120C", sc.keys_label || "only 2 keys", 34);
-    o.tName = lakePill(s, 720, 150, 200, "#1F3A68", "#FFE7A0", sc.name_label || "Sir Arthur Vicars", 34);
-    o.tKeep = lakePill(s, 720, 220, 160, "#FFFFFF", "#1B120C", sc.keep_label || "the keeper", 30);
+    o.tName = lakePill(s, 700, 230, 200, "#1F3A68", "#FFE7A0", sc.name_label || "Sir Arthur Vicars", 34);
+    o.tKeep = lakePill(s, 700, 160, 160, "#FFFFFF", "#1B120C", sc.keep_label || "the keeper", 30);
     return o;
   }
   if (o.mode === "after") {
@@ -22166,9 +22166,9 @@ function drawDublin(o, sc, lt) {
     o.keys.setAttribute("transform", "translate(" + (450 + 170 * mv).toFixed(1) + " " + (250 + 120 * mv).toFixed(1) + ") rotate(" + (14 * Math.sin(lt * 3.2)).toFixed(1) + ") scale(" + ((.3 + .7 * kq) * (1 - .3 * mv)).toFixed(3) + ")");
     popIn(o.tKeys, eb(prog(lt, k0, .4)) * (1 - mv), 450, 560);
     const pq = eo(prog(lt, m0 - .2, .5));
-    o.keeper.setAttribute("opacity", pq.toFixed(2)); o.keeper.setAttribute("transform", "translate(770 " + (660 + 80 * (1 - pq)).toFixed(1) + ") scale(1.25)");
-    popIn(o.tName, eb(prog(lt, n0 - .15, .4)), 720, 150);
-    popIn(o.tKeep, eb(prog(lt, cueT(sc, sc.keep_cue || "keeper", n0 - .6) - .1, .4)), 720, 220);
+    o.keeper.setAttribute("opacity", pq.toFixed(2)); o.keeper.setAttribute("transform", "translate(760 " + (650 + 80 * (1 - pq)).toFixed(1) + ") scale(.95)");
+    popIn(o.tName, eb(prog(lt, n0 - .15, .4)), 700, 230);
+    popIn(o.tKeep, eb(prog(lt, cueT(sc, sc.keep_cue || "keeper", n0 - .6) - .1, .4)), 700, 160);
     return;
   }
   if (o.mode === "after") {
@@ -22181,7 +22181,7 @@ function drawDublin(o, sc, lt) {
     return;
   }
   const b0 = cueT(sc, sc.back_cue || "back", .6), j0 = cueT(sc, sc.jewels_cue || "jewels", b0 + 1.2), v0 = cueT(sc, sc.never_cue || "never", j0 + .6);
-  const sq = eo(prog(lt, b0 - .7, .7));
+  const sq = eo(prog(lt, cueT(sc, sc.year_cue || "2007", b0 - .7) - .2, .6));
   lvPut(o.safe, -160 + 410 * sq, 610 + (sq >= 1 ? bob(1) : 0), 1.15, 0);
   o.glow.setAttribute("opacity", (sq * (.35 + .1 * Math.sin(lt * 3))).toFixed(2));
   popIn(o.tBack, eb(prog(lt, b0, .4)), 250, 160);
