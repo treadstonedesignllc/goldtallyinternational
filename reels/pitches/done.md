@@ -128,4 +128,4 @@
 - A king kept his collar studs in a Bronze Age gold cup (131.json, delivered 2026-12-25 slot 5)
 - The star on Italian gold tells you who made it (132.json, delivered 2026-12-25 slot 6)
 - Japan's ruler had a gold tea room that folded away (133.json, delivered 2026-12-25 slot 7)
-- IN PROGRESS 2026-12-26 slot 1: Thieves dropped an empress's gold crown as they fled the Louvre (134.json)
+- Thieves stole a gold crown from the Louvre, then dropped it (134.json, delivered 2026-12-26 slot 1)
