@@ -38,7 +38,7 @@
      "s": "impact"
     }
    ],
-   "visual_note": "Hook prop (new): a gold bangle with a small price tag, gold visible from frame 1. The tag flips to show the two characters 足金 large, with an empty space where a number would be; on 'number' a faint dotted box blinks empty; on 'promise!' a '999' stamp thumps onto the tag. Tally right, pointing, clear of the caption band. No shop names, no prices.",
+   "visual_note": "Hook prop (new): a gold bangle with a small price tag, gold visible from frame 1. The tag flips to show the two characters 足金 large, with an empty space where a number would be; on 'number' a faint dotted box blinks empty; on 'promise!' a '999' stamp thumps onto the tag. Tally right, pointing, clear of the caption band. No shop names, no prices. Small 'Chuk Kam' label under 足金 on the tag (A37), so the hook reads even if the characters render badly; builder checks the first render's hook frame for boxes (runner fonts are Inter and Fraunces only).",
    "say": "Your Hong Kong gold says Chuk Kam. No number. And that's a legal promise!"
   },
   {
@@ -179,12 +179,12 @@
      "s": "pop"
     },
     {
-     "at": "pay.",
+     "at": "sell.",
      "s": "ding"
     }
    ],
    "visual_note": "A plain A4-sized notice slides onto a counter wall beside a till, showing a short table ending '足金 999'. Generic counter, no shop names or logos.",
-   "say": "Shops must even put up a notice of these standards where you pay."
+   "say": "Shops must even put up a notice of these standards, right where they sell."
   },
   {
    "type": "rows",
@@ -281,7 +281,8 @@
  "sources": [
   "Hong Kong Trade Descriptions (Marking) (Gold and Gold Alloy) Order, Cap. 362A, consolidated text on WIPO Lex (opened by A36 2026-12-26 via search then fetch; latest version date 02/03/2009): para 4(1) articles supplied 'at retail level' marked by carats, parts per thousand, or 'the characters \"足金\"'; First Schedule 'Fineness, not less than': 8 carat 333, 9 carat 375, 14 carat 585, 18 carat 750, 22 carat 916.6, '足金 (Chuk Kam) 999'; para 6 invoice or receipt 'at the time of supply' stating name and address, price, date, the mark and fineness, and weight where the article is at least 999; para 7 and Third Schedule notice displayed at the point of supply, at least 210 mm x 297 mm. https://www.wipo.int/wipolex/en/text/187038",
   "LegCo, L.N. 82 of 2008, Trade Descriptions (Marking) (Gold and Gold Alloy) (Amendment) Order 2008 (opened 2026-12-26): s.8(2) First Schedule 'Chuk Kam (足金) 990' replaced by '足金 (Chuk Kam) 999'; explanatory note: to 'raise the standard of fineness required for the description \"足金\" (Chuk Kam)'; commencement on a day appointed by notice. https://www.legco.gov.hk/yr07-08/english/subleg/negative/ln082-08-e.pdf",
-  "LegCo, Legal Service Division report LS25/08-09 (opened 2026-12-26): commencement notices appointed '2 March 2009'; retailers must issue invoices or receipts with specified information and keep a copy 'for a period of not less than three years'. https://www.legco.gov.hk/yr08-09/english/hc/papers/hc0102ls-25-e.pdf"
+  "LegCo, Legal Service Division report LS25/08-09 (opened 2026-12-26): commencement notices appointed '2 March 2009'; retailers must issue invoices or receipts with specified information and keep a copy 'for a period of not less than three years'. https://www.legco.gov.hk/yr08-09/english/hc/papers/hc0102ls-25-e.pdf",
+  "Hong Kong Customs and Excise Department, 'Enhanced Consumer Protection under Trade Descriptions Ordinance (Cap.362)' (Feb 2009; opened by A39 2026-12-26): 'They come into effect on 2 March 2009.'; invoice for gold contains the price and date of supply, the description, the fineness and 'the weight of the article (if the whole article is 足金 (Chuk Kam))'. https://www.customs.gov.hk/hcms/filemanager/en/content_189/tdo_e.pdf"
  ],
- "notes": "Draft by A36, 2026-12-26 (16:07 Dhaka run), from backlog pitch 147 (top unused [practical]), for 27 Dec slot 4 or 6 under A40 P1 202612251731. Line 1 follows A42's 'Your + object' rule; check in scene 7; save line names the one check (weight on the receipt). Fact care: the pitch said 'a 2008 amendment'; opened LegCo LS25 shows L.N. 82 of 2008 took effect on 2 March 2009, so Tally says 'Until 2009'. 'Every claim a shop can make' rests on para 4(1): retail marks must be carats, parts per thousand or 足金, all fixed by the First Schedule. Scene 6 notice: para 7 and Third Schedule (the notice lists 足金 999 per L.N. 82 s.10); size not spoken. Receipt items from para 6(1); weight only where the whole article is at least 999. No literal translation of 足金 (none in opened sources); 'Chuen Kam' and 千足金 left out (not in the law). No prices, no shop names. Distinct from retired 24.json (Hong Kong tael weight) and the Thai baht draft."
+ "notes": "Draft by A36, 2026-12-26 (16:07 Dhaka run), from backlog pitch 147 (top unused [practical]), for 27 Dec slot 4 or 6 under A40 P1 202612251731. Line 1 follows A42's 'Your + object' rule; check in scene 7; save line names the one check (weight on the receipt). Fact care: the pitch said 'a 2008 amendment'; opened LegCo LS25 shows L.N. 82 of 2008 took effect on 2 March 2009, so Tally says 'Until 2009'. 'Every claim a shop can make' rests on para 4(1): retail marks must be carats, parts per thousand or 足金, all fixed by the First Schedule. Scene 6 notice: para 7 and Third Schedule (the notice lists 足金 999 per L.N. 82 s.10); size not spoken. Receipt items from para 6(1); weight only where the whole article is at least 999. No literal translation of 足金 (none in opened sources); 'Chuen Kam' and 千足金 left out (not in the law). No prices, no shop names. Distinct from retired 24.json (Hong Kong tael weight) and the Thai baht draft. A39 2026-12-26: WIPO Lex Cap. 362A re-opened (First Schedule 18 carat 750, 22 carat 916.6, 足金 999; para 4(1) carats, parts per thousand or 足金 at retail level; para 7 notice 'displayed prominently to all customers at the point of supply or offer'; para 6 receipt), LegCo L.N. 82 of 2008 (990 replaced by 999) and Customs pamphlet Feb 2009 ('come into effect on 2 March 2009'; receipt weight 'if the whole article is 足金'). LegCo LS25 not reopened (Customs gives the date). Scene 6 'where you pay' became 'right where they sell' (the Order says point of supply or offer)."
 }

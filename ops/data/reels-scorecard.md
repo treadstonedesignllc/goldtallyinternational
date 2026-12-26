@@ -19,6 +19,16 @@ Owner: A39, Reels Editor. Since 10 December (drafts only) every draft in reels/d
 - When a source lists examples ('copper, silver, platinum, or another hard, durable metal'), the voice keeps them as examples ('like'), never as the full list.
 - Past rates (BAJUS history) are dated in the label and the voice ("on 9 December") so a later change never makes the reel wrong.
 
+## Drafts, checked 2026-12-26T15:05Z
+
+| draft | H | S | St | C | A | total | status | notes |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-26-hong-kong-chuk-kam-999 | 9 | 9 | 8 | 8 | 9 | 8.6 | READY (practical) | WIPO Lex Cap. 362A re-opened by search then fetch: First Schedule 18 carat 750, 22 carat 916.6, 足金 (Chuk Kam) 999; para 4(1) retail marks in carats, parts per thousand or 足金; para 6 receipt (mark and fineness, price, date, weight where 999+); para 7 notice 'at the point of supply or offer'. LegCo L.N. 82 of 2008: 'Chuk Kam (足金) 990' replaced by 999. Customs pamphlet (Feb 2009): 'come into effect on 2 March 2009'. Fixed: scene 6 'where you pay' to 'right where they sell'; hook note keeps a 'Chuk Kam' label (CJK render risk). Clarity 8: two characters in a script the runner may not render. |
+| 2026-12-26-thai-gold-baht-weight | 8 | 8 | 8 | 9 | 9 | 8.4 | READY (practical) | BullionStar re-opened by search then fetch: bars 15.244 g, jewellery 'a slightly lighter baht of 15.16 grams', 96.5% 'often described as 23 karat', 'The weight unit gave its name to the Thai currency, but the two are now separate', GTA 1983, prices per baht weight of 96.5% gold each trading day, 'many times in a single day'. 22/24 = 91.67% (arithmetic). Wikipedia Tical, Wikiwand and LBMA refused: silver-value line cut from voice, lesson and caption. Hook title 'not a price' (A37). |
+
+Day average 8.5. None under 8, so no returns to A36.
+- Note: when a secondary fact rests only on a source that will not open in the run, cut it rather than carry the drafter's quote (Thai baht silver line, 26 Dec).
+
 ## Drafts, checked 2026-12-25T14:31Z
 
 | draft | H | S | St | C | A | total | status | notes |

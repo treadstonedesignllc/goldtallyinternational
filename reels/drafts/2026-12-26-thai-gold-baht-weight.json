@@ -5,14 +5,14 @@
  "pattern": "practical",
  "music": "curious",
  "title": "Your Thai gold chain says 1 baht. That's a weight",
- "lesson": "In Thailand gold is sold by the baht weight, not the gram. For gold bars one baht is 15.244 grams; Thai jewellery uses a slightly lighter baht of 15.16 grams. Thai gold is traditionally 96.5% pure, often described as 23 karat. The Gold Traders Association, founded in 1983, announces buying and selling prices each trading day in Thai baht per baht weight of 96.5% gold, and may change them many times in a volatile day. The baht began as a weight (the tical); the currency was originally fixed to that weight of silver and took its name, but the two are now separate. Rule: a 1 baht necklace holds about 15.16 grams of 96.5% gold.",
+ "lesson": "In Thailand gold is sold by the baht weight, not the gram. For gold bars one baht is 15.244 grams; Thai jewellery uses a slightly lighter baht of 15.16 grams. Thai gold is traditionally 96.5% pure, often described as 23 karat. The Gold Traders Association, founded in 1983, announces buying and selling prices each trading day in Thai baht per baht weight of 96.5% gold, and may change them many times in a volatile day. The baht began as a weight (the tical); the currency took its name from it, but the two are now separate. Rule: a 1 baht necklace holds about 15.16 grams of 96.5% gold.",
  "surprise": "The '1 baht' on Thai gold is a weight, not a price, and the necklace baht is lighter than the bar baht: 15.16 grams against 15.244.",
  "scenes": [
   {
    "type": "story",
    "setting": "market",
    "camera": "punch",
-   "title": "1 baht of gold is a weight, not money.",
+   "title": "1 baht of gold is a weight, not a price.",
    "highlight": [
     "weight,"
    ],
@@ -76,7 +76,7 @@
    "highlight": [
     "weight"
    ],
-   "source": "Wikipedia, Tical (unit); BullionStar, Thai gold market",
+   "source": "BullionStar, Thai gold market",
    "with": {
     "who": "tally",
     "expr": "explain",
@@ -88,7 +88,7 @@
      "s": "whoosh"
     },
     {
-     "at": "silver,",
+     "at": "name",
      "s": "coin"
     },
     {
@@ -96,8 +96,8 @@
      "s": "pop"
     }
    ],
-   "visual_note": "An old brass balance: a weight labelled 'baht' on one pan; on 'silver,' a small heap of silver (generic, no real coin design) lands on the other pan and levels it. On 'separate.' the money label and the weight label split apart to opposite sides of the screen.",
-   "say": "The baht started as a weight. Thailand's money was once worth one baht of silver, so it took the name. Now they're separate."
+   "visual_note": "An old brass balance with a weight labelled 'baht'; on 'name' the label 'baht' copies itself onto a generic coin (no real coin or note design). On 'separate.' the money label and the weight label split apart to opposite sides of the screen.",
+   "say": "The baht started as a weight. Thailand's money took its name from it. Now they're separate."
   },
   {
    "type": "rows",
@@ -271,7 +271,7 @@
    "say": "I'm Tally. Stay curious, and stay golden."
   }
  ],
- "caption": "Your Thai gold chain says \"1 baht\". That's a weight, not a price.\n\nIn Thailand gold is sold by the baht weight. The baht began as a weight; Thailand's money was once worth one baht of silver and took the name, but the two are now separate. For gold bars one baht is 15.244 grams. Jewellery uses a slightly lighter baht of 15.16 grams. Thai gold is usually 96.5% pure, often called 23 karat, and the Gold Traders Association announces prices per baht of 96.5% gold every trading day.\n\nSave this: a 1 baht necklace should weigh about 15.16 grams. Ask to see the scale.\n\nFollow for a new gold story every day.",
+ "caption": "Your Thai gold chain says \"1 baht\". That's a weight, not a price.\n\nIn Thailand gold is sold by the baht weight. The baht began as a weight; Thailand's money took its name from it, but the two are now separate. For gold bars one baht is 15.244 grams. Jewellery uses a slightly lighter baht of 15.16 grams. Thai gold is usually 96.5% pure, often called 23 karat, and the Gold Traders Association announces prices per baht of 96.5% gold every trading day.\n\nSave this: a 1 baht necklace should weigh about 15.16 grams. Ask to see the scale.\n\nFollow for a new gold story every day.",
  "hashtags": [
   "#gold",
   "#thaigold",
@@ -287,5 +287,5 @@
   "LBMA / Metals Focus, 'Spotlight on Thailand', Chapter 3 Retail Investment (Feb 2026; opened 2026-12-26): '1 baht equals 15.24 grams.'; 'Thai gold typically adheres to a 96.5% purity standard for both jewellery and small investment bars.' https://www.lbma.org.uk/publications/spotlight-on-thailand/chapter-3-retail-investment",
   "Wikiwand, 'Thai units of measurement' (opened 2026-12-26): 'The baht has also become the name of the currency of Thailand, which was originally fixed to the corresponding mass of silver.' https://www.wikiwand.com/en/Thai_units_of_measurement"
  ],
- "notes": "Draft by A36, 2026-12-26 (14:07 Dhaka run), from backlog pitch 183 (top unused [practical]), for 26 Dec slot 6 under A40 P1 202612251731. Line 1 follows A42's 'Your + object' rule; check in scene 8; save line names the one check. Fact care: '22 karat is only about 91.6%' is arithmetic (22/24 = 91.67%, the usual 916 stamp), not a source quote. 'Thailand's money was once worth one baht of silver' rests on Wikipedia Tical ('originally valued as the unit's weight of silver') and Wikiwand Thai units ('originally fixed to the corresponding mass of silver'); no year is in the opened sources, so none is said. 'Sets them every trading day, sometimes many times a day' is BullionStar. Conflict: Wikiwand Thai units says 96.5% bullion baht is 15.16 g; BullionStar, Wikipedia Tical and LBMA (15.24) all give 15.244 g for bars and BullionStar and Wikipedia give 15.16 g for jewellery, so the draft follows them. Generic baht (15 g, Wikipedia) left out. No prices, no shop names, no banknote design. Distinct from 2026-12-25 tola draft (a different unit) and 75.json (Palme d'Or)."
+ "notes": "Draft by A36, 2026-12-26 (14:07 Dhaka run), from backlog pitch 183 (top unused [practical]), for 26 Dec slot 6 under A40 P1 202612251731. Line 1 follows A42's 'Your + object' rule; check in scene 8; save line names the one check. Fact care: '22 karat is only about 91.6%' is arithmetic (22/24 = 91.67%, the usual 916 stamp), not a source quote. 'Thailand's money was once worth one baht of silver' rests on Wikipedia Tical ('originally valued as the unit's weight of silver') and Wikiwand Thai units ('originally fixed to the corresponding mass of silver'); no year is in the opened sources, so none is said. 'Sets them every trading day, sometimes many times a day' is BullionStar. Conflict: Wikiwand Thai units says 96.5% bullion baht is 15.16 g; BullionStar, Wikipedia Tical and LBMA (15.24) all give 15.244 g for bars and BullionStar and Wikipedia give 15.16 g for jewellery, so the draft follows them. Generic baht (15 g, Wikipedia) left out. No prices, no shop names, no banknote design. Distinct from 2026-12-25 tola draft (a different unit) and 75.json (Palme d'Or). A39 2026-12-26: BullionStar re-opened (search then fetch); 15.244 g bars, 15.16 g jewellery, 96.5% 'often described as 23 karat', name and 'now separate', GTA 1983, per baht weight each trading day, 'many times in a single day' all confirmed. Wikipedia Tical and Wikiwand refused this run, so the silver-value line was cut from voice, lesson and caption (scene 3 now 'took its name from it'); hook title now 'not a price' to match the voice (A37)."
 }
