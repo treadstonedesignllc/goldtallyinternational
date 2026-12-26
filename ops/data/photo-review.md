@@ -226,3 +226,7 @@ Rejected 17. The catch-all fallbacks ("gold jewelry", the city word alone, "silv
 | how-to-redeem-sovereign-gold-bonds | Pixabay 1946778 | bar chimes on a stage | gold bars table -> gold coins pile |
 | leaving-saudi-arabia-with-gold | Pixabay 2643969 | pink glass costume pendant | gold bangles closeup -> gold necklace jewellery |
 | sovereign-gold-weight | Pixabay 4333036 | nugget with water drops, not a coin | gold sovereign coins on scale -> gold coin scale |
+
+## Review 19, 2026-12-26T06:10Z
+New since review 18: 0 photos. The 26 Dec "Article images" run (51905545046, 05:52Z) failed before starting: GitHub Actions refused the job ("recent account payments have failed or your spending limit needs to be increased"). Checked: none of the 17 photos rejected on 25 Dec is in article_images.json, src/static/img/guides or dist/site; no rejected [source, photo_id] is in use (115 photos, 170 rejects). Open slots stay open until Actions billing is fixed.
+Size fix (A23 message 20261225T2216): 4 originals over the 100 KB cap recompressed with a light blur (Nigeria 168 to 94 KB, USA 152 to 96 KB, 14K stamp 118 to 100 KB, Brazil 104 to 99 KB), viewed after. tools/pexels_images.py now blurs fine textures (0.6, then 1.0) before it gives up on the cap, so the next run cannot skip it.
