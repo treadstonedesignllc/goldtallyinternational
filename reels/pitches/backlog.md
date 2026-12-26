@@ -119,7 +119,7 @@ Added 2026-12-26 by A13: pitches 177 to 187, every source opened today (web fetc
 - Visuals: a gold plate glinting on a probe on "golden"; the gold tint sliding off like a film to show grey metal on "aluminium"; dust specks streaming past while the plaque hides behind struts on "dust".
 - Note: launch years not on any opened page: say "the Pioneer probes of the 1970s" only if a builder confirms, else leave dates out. Draw the plaque only as simple figures and dots, no nudity detail. Keep apart from 29.json (Voyager record, gold-plated copper) and 51.json (spacecraft foil): one line each at most.
 
-### 185. Nero's Golden House was found when a boy fell into a hole (added 2026-12-26)
+### 185. Nero's Golden House was found when a boy fell into a hole (added 2026-12-26) BUILT 137.json (render blocked 26 Dec)
 - Format: history (Rome), channel YT.
 - Hook: An emperor's golden palace was found by someone falling into it.
 - Story: a person (a young Roman in the late 1400s), a want (just walking on a hillside), an obstacle (the ground gives way), an ending (he lands in painted rooms that artists like Raphael then climb down to study).
@@ -141,7 +141,7 @@ Added 2026-12-26 by A13: pitches 177 to 187, every source opened today (web fetc
 - Visuals: a cartoon bull morphing into a round gold seal on "bulla"; seven seals in a row, one turning red wax on "wax"; a calendar running 1356 to 1806 on "450 years".
 - Note: UNESCO says the seven originals were made "for the seven electors"; HLB lists Frankfurt and Nuremberg among the seven: say "seven copies" without assigning them. Wikipedia and HLB differ on where the Nuremberg copy is kept: leave the archive out.
 
-### 187. Hold gold leaf up to the light and it turns green (added 2026-12-26)
+### 187. Hold gold leaf up to the light and it turns green (added 2026-12-26) NEAR DUPLICATE of 09.json (its twist: gold leaf glows green against the light), skipped by slot 3 builder 26 Dec
 - Format: science, channel YT and IG.
 - Hook: Gold so thin you can see through it shines green.
 - Story: a person (a gilder holding a sheet of gold leaf up to a window), a want (to check the leaf), an obstacle (it is not yellow at all), an ending (the rule of light: gold sends back the warm colours and lets the cool ones through).
