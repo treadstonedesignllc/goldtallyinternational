@@ -1,0 +1,523 @@
+{
+ "id": "viral-2026-12-26",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "viral",
+ "slot": 8,
+ "music": "drive",
+ "title": "This ring is stamped 18K. It isn't 18K gold",
+ "lesson": "A karat stamp followed by letters such as GP, GE, GEP, HGE or RGP means the piece is plated: \"18K GP\" is a base metal (usually copper or brass) plated with 18 karat gold. Under the US FTC Jewelry Guides the karat number in front of the plating term describes the plating, and gold electroplate needs at least 0.175 microns of gold (heavy gold electroplate 2.5 microns).",
+ "surprise": "A ring can honestly be stamped 18K and still not be 18K gold: the two letters after the karat say the 18K is only a coat.",
+ "on_screen_hook": "Stamped 18K. Not 18K gold.",
+ "words": 97,
+ "reveal_at_word": 82,
+ "planned_seconds": "about 32 s at 3 words a second (A09, 23 Dec), about 35 s at 2.8; with holds and hits aim 33 to 37 s. Do not pad past 105 words.",
+ "hook_scores": [
+  {
+   "n": 1,
+   "hook": "This ring is stamped 18K. It isn't 18K gold.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 5,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 5,
+   "total": 30,
+   "usable": true,
+   "note": "Pick. Flat statement of the contradiction in two short sentences (playbook instruction 2), the piece on screen. True for an 18K GP piece: Jewelers Mutual, \"An \"18K GP\" stamp does not mean the piece is 18k gold but rather it is made of a base metal and plated with 18k gold.\" The payoff shows the GP letters and the base metal under the 18K coat, exactly what the hook promises.",
+   "pick": true
+  },
+  {
+   "n": 2,
+   "hook": "Stamped 18K. Not 18K gold.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 5,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 29,
+   "usable": true,
+   "note": "Usable, 29; kept as the on-screen text for frame 1 (5 words), too clipped to say aloud."
+  },
+  {
+   "n": 3,
+   "hook": "Your gold says 18K. Read the next two letters.",
+   "shock": 4,
+   "curiosity": 5,
+   "clarity": 4,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 27,
+   "usable": true,
+   "note": "Usable, 27; an instruction, not a contradiction, and it names no surprise."
+  },
+  {
+   "n": 4,
+   "hook": "18K GP means 18 karat on the outside only.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 3,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 25,
+   "usable": true,
+   "note": "Usable, 25; 'GP' means nothing to most viewers in 2 seconds."
+  },
+  {
+   "n": 5,
+   "hook": "Two letters after 18K mean it isn't solid gold.",
+   "shock": 4,
+   "curiosity": 5,
+   "clarity": 4,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 27,
+   "usable": true,
+   "note": "Usable, 27; kept as the idea behind scene 2."
+  },
+  {
+   "n": 6,
+   "hook": "This 18K ring is copper inside.",
+   "shock": 5,
+   "curiosity": 4,
+   "clarity": 5,
+   "truth": 3,
+   "worldwide": 5,
+   "visual": 5,
+   "total": 27,
+   "usable": false,
+   "note": "truth 3: Jewelers Mutual says the base of plated jewellery is typically copper or brass, not always copper; no single ring is shown to be copper."
+  },
+  {
+   "n": 7,
+   "hook": "Your 18K gold could be 0% gold inside.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 4,
+   "truth": 3,
+   "worldwide": 5,
+   "visual": 3,
+   "total": 25,
+   "usable": false,
+   "note": "truth 3: 'Your 18K gold' implies any 18K piece; only plated pieces have a base metal core."
+  },
+  {
+   "n": 8,
+   "hook": "A ring stamped GP is fake gold.",
+   "shock": 4,
+   "curiosity": 3,
+   "clarity": 4,
+   "truth": 1,
+   "worldwide": 5,
+   "visual": 3,
+   "total": 20,
+   "usable": false,
+   "note": "truth 1: a GP stamp is honest and legal (the brief bans 'fake' and 'fraud')."
+  },
+  {
+   "n": 9,
+   "hook": "18K GP: 18 karat gold, seven millionths of an inch deep.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 2,
+   "truth": 3,
+   "worldwide": 4,
+   "visual": 3,
+   "total": 20,
+   "usable": false,
+   "note": "truth 3: 0.175 microns is the US minimum for gold electroplate, not the thickness of every GP piece; clarity 2."
+  },
+  {
+   "n": 10,
+   "hook": "The stamp on your ring is telling the truth. About the skin.",
+   "shock": 3,
+   "curiosity": 5,
+   "clarity": 3,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 3,
+   "total": 24,
+   "usable": false,
+   "note": "24: true and it is our twist line, but too soft to open."
+  },
+  {
+   "n": 11,
+   "hook": "Most people stop reading at 18K. That's the trap.",
+   "shock": 4,
+   "curiosity": 5,
+   "clarity": 4,
+   "truth": 3,
+   "worldwide": 5,
+   "visual": 3,
+   "total": 24,
+   "usable": false,
+   "note": "truth 3: no source counts how people read stamps, and 'trap' implies deceit."
+  },
+  {
+   "n": 12,
+   "hook": "Jewellers don't want you to read these two letters.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 4,
+   "truth": 1,
+   "worldwide": 5,
+   "visual": 3,
+   "total": 23,
+   "usable": false,
+   "note": "truth 1: invented motive; the marking is required by the US rule."
+  },
+  {
+   "n": 13,
+   "hook": "The number on your ring isn't always about the ring.",
+   "shock": 3,
+   "curiosity": 5,
+   "clarity": 2,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 2,
+   "total": 22,
+   "usable": false,
+   "note": "22: true but vague; clarity 2."
+  },
+  {
+   "n": 14,
+   "hook": "Is your 18K ring really 18K?",
+   "shock": 3,
+   "curiosity": 4,
+   "clarity": 5,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 3,
+   "total": 25,
+   "usable": false,
+   "note": "25 but a question opening: three of three question openings lost in slot 8 (playbook); not used."
+  },
+  {
+   "n": 15,
+   "hook": "This 18K ring holds less gold than you think.",
+   "shock": 3,
+   "curiosity": 4,
+   "clarity": 4,
+   "truth": 4,
+   "worldwide": 5,
+   "visual": 3,
+   "total": 23,
+   "usable": false,
+   "note": "truth 4 and 23: 'less than you think' depends on the viewer; vague."
+  }
+ ],
+ "chosen_hook": {
+  "n": 1,
+  "hook": "This ring is stamped 18K. It isn't 18K gold.",
+  "total": 30,
+  "truth": 5
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "shop",
+   "camera": "punch",
+   "prop": {
+    "type": "ring",
+    "pos": "right"
+   },
+   "title": "Stamped 18K. Not 18K gold.",
+   "highlight": [
+    "Not"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "18K.",
+     "s": "impact"
+    },
+    {
+     "at": "isn't",
+     "s": "impact"
+    }
+   ],
+   "say": "This ring is stamped 18K. It isn't 18K gold!",
+   "visual_note": "NEW VISUAL, frame 1, no build-up: macro of a ring's inner band, '18K' glinting under a jeweller's loupe (hard hit on '18K.'); on 'isn't' a red slash crosses the word GOLD beside it. On-screen hook from the first frame: 'Stamped 18K. Not 18K gold.' Keep 'GP' hidden in the shadow of the band for now: it is revealed in scene 2."
+  },
+  {
+   "type": "statement",
+   "kicker": "Keep reading",
+   "text": "18K GP",
+   "highlight": [
+    "GP"
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "point",
+    "emote": "question"
+   },
+   "sfx": [
+    {
+     "at": "closer:",
+     "s": "whoosh"
+    },
+    {
+     "at": "GP.",
+     "s": "impact"
+    }
+   ],
+   "say": "Don't stop reading at 18K. Look closer: two more letters. GP.",
+   "visual_note": "The loupe slides along the band; on 'GP.' the two letters slide out of the shadow right after '18K' (hard hit). Same ring as frame 1."
+  },
+  {
+   "type": "statement",
+   "kicker": "GP = gold plated",
+   "text": "Base metal under an 18K coat",
+   "highlight": [
+    "Base",
+    "metal"
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "plated.",
+     "s": "pop"
+    },
+    {
+     "at": "brass,",
+     "s": "whoosh"
+    },
+    {
+     "at": "gold.",
+     "s": "impact"
+    }
+   ],
+   "say": "GP: gold plated. A base metal, usually copper or brass, under a coat of 18 karat gold.",
+   "visual_note": "NEW VISUAL: the ring is sliced in half; the gold drains from the inside leaving a reddish grey core (copper or brass colour, labelled 'base metal') and a hair thin gold line around it, '18K' tag on the line only (hard hit on 'gold.'). Label 'not to scale'."
+  },
+  {
+   "type": "list",
+   "title": "Number, then letters = plated",
+   "items": [
+    "18K GE",
+    "14K HGE",
+    "18K RGP"
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "GE,",
+     "s": "pop"
+    },
+    {
+     "at": "HGE,",
+     "s": "pop"
+    },
+    {
+     "at": "RGP:",
+     "s": "pop"
+    },
+    {
+     "at": "plated.",
+     "s": "impact"
+    }
+   ],
+   "say": "GE, HGE, RGP: plated too. A karat number, then letters, means plated.",
+   "visual_note": "Stamp cards flip in one per word: 18K GE, 14K HGE, 18K RGP; on the last 'plated.' a 'PLATED' tag thumps onto all three (hard hit). If the generic list type cannot flip cards, a small new scene type 'stampcards' would do it."
+  },
+  {
+   "type": "number",
+   "label": "US minimum for gold electroplate",
+   "value": 0.175,
+   "decimals": 3,
+   "prefix": "",
+   "suffix": " microns",
+   "sub": "About seven millionths of an inch",
+   "cue": "0.175",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "thin?",
+     "s": "riser"
+    },
+    {
+     "at": "0.175",
+     "s": "impact"
+    },
+    {
+     "at": "inch!",
+     "s": "ding"
+    }
+   ],
+   "say": "How thin? In the US, gold electroplate needs at least 0.175 microns. About seven millionths of an inch!",
+   "visual_note": "The half ring zooms in on the gold line until it fills the frame as a thin gold strip with a ruler; '0.175 microns' counts up on '0.175' (hard hit). Say 'in the US' in any extra text and 'at least': it is the FTC minimum for gold electroplate, not the thickness of every piece. No human hair comparison (not re-sourced this run). The number type supports decimals: 3 is set."
+  },
+  {
+   "type": "statement",
+   "kicker": "The twist",
+   "text": "The 18K is real. It's the skin.",
+   "highlight": [
+    "skin."
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "shrug",
+    "emote": "idea"
+   },
+   "sfx": [
+    {
+     "at": "twist:",
+     "s": "whoosh"
+    },
+    {
+     "at": "lied.",
+     "s": "impact"
+    },
+    {
+     "at": "skin.",
+     "s": "impact"
+    }
+   ],
+   "say": "Here's the twist: the stamp never lied. The 18K is real. It's just the skin.",
+   "visual_note": "The 18K tag on the thin gold line glows green ('true'); the core stays grey. Under the US rule the karat number in front of 'Gold Electroplate' describes the plating (16 CFR 23.3: 'immediately preceded by a designation of the karat fineness of the plating')."
+  },
+  {
+   "type": "story",
+   "setting": "shop",
+   "prop": {
+    "type": "ring",
+    "pos": "right"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "happy",
+     "pose": "point",
+     "emote": "idea"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "18K,",
+     "s": "pop"
+    },
+    {
+     "at": "reading.",
+     "s": "impact"
+    }
+   ],
+   "say": "So next time you see 18K, keep reading.",
+   "visual_note": "Loop: the same ring and loupe shot as frame 1, '18K' glinting with 'GP' still in shadow, so the cut runs straight back into 'This ring is stamped 18K.'"
+  },
+  {
+   "type": "end",
+   "line": "A karat number, then letters, means plated",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "title_options": [
+  {
+   "text": "This ring is stamped 18K. It isn't 18K gold",
+   "pick": true
+  },
+  {
+   "text": "Stamped 18K, but not 18K gold: read the letters"
+  },
+  {
+   "text": "18K GP: the two letters that change your gold"
+  }
+ ],
+ "caption_options": [
+  {
+   "text": "This ring is stamped 18K. It isn't 18K gold.\nLook past the karat. If letters follow it, like GP, GE, GEP, HGE or RGP, the piece is plated. \"18K GP\" means a base metal, usually copper or brass, plated with 18 karat gold. In the US, gold electroplate needs a coat of at least 0.175 microns, about seven millionths of an inch; heavy gold electroplate at least 2.5 microns. The stamp never lied: under the US rule the karat number in front of the plating mark describes the plating. It just describes the skin, not the metal underneath.\nSave this for the next time you read a gold stamp. What does the stamp on yours say?",
+   "pick": true
+  },
+  {
+   "text": "Stamped 18K. Not 18K gold.\nA karat number followed by letters means plated: GP gold plated, GE or GEP gold electroplated, HGE heavy gold electroplate, RGP rolled gold plate. The 18K describes the coat, not the metal inside.\nSave this for the next time someone gives you gold. Which letters are on yours?"
+  },
+  {
+   "text": "Your gold says 18K. Read the next two letters.\n\"18K GP\" is a base metal with an 18 karat gold coat. In the US, gold electroplate can be as thin as 0.175 microns.\nSave this for your next gold gift. Did you know this one?"
+  }
+ ],
+ "hashtag_options": [
+  {
+   "tags": [
+    "#gold",
+    "#goldjewelry",
+    "#goldplated",
+    "#18k"
+   ],
+   "pick": true
+  },
+  {
+   "tags": [
+    "#gold",
+    "#jewelrystamps",
+    "#realgold",
+    "#didyouknow"
+   ]
+  },
+  {
+   "tags": [
+    "#gold",
+    "#18kgold",
+    "#goldfacts",
+    "#jewelrytips",
+    "#goldplated"
+   ]
+  }
+ ],
+ "caption": "This ring is stamped 18K. It isn't 18K gold.\nLook past the karat. If letters follow it, like GP, GE, GEP, HGE or RGP, the piece is plated. \"18K GP\" means a base metal, usually copper or brass, plated with 18 karat gold. In the US, gold electroplate needs a coat of at least 0.175 microns, about seven millionths of an inch; heavy gold electroplate at least 2.5 microns. The stamp never lied: under the US rule the karat number in front of the plating mark describes the plating. It just describes the skin, not the metal underneath.\nSave this for the next time you read a gold stamp. What does the stamp on yours say?",
+ "hashtags": [
+  "#gold",
+  "#goldjewelry",
+  "#goldplated",
+  "#18k"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-hallmarks-explained/?utm_source=instagram&utm_medium=social&utm_campaign=tally-18k-gp",
+ "sources": [
+  "Jewelers Mutual, 'Your guide to gold markings and stamps on jewelry' (opened by A46 26 Dec 2026): \"An \"18K GP\" stamp does not mean the piece is 18k gold but rather it is made of a base metal and plated with 18k gold.\"; \"Sometimes a karat stamp will be followed by other letters such as P, GP, GF, GE or GEP, HGE, or RGP.\"; GE or GEP \"gold electroplated\"; HGE \"heavy gold electroplate\" or \"hard gold electroplate\", a slightly thicker layer than GP or GE; RGP \"rolled gold plate\". https://ode1.jewelersmutual.com/resources/individuals/how-buy/your-guide-gold-markings-and-stamps-jewelry (same article: https://www.jewelersmutual.com/the-jewelry-box/gold-markings-and-stamps-jewelry). Do not use its '0.05%' figure.",
+  "Jewelers Mutual, 'What is gold-plated jewelry?' (opened 26 Dec 2026): \"Made by electroplating a thin layer of gold over base metals like copper or brass\"; base typically \"copper or brass\"; plating \"at least seven millionths of an inch thick\" and \"at least 10-karat gold (41.7% gold)\". https://www.jewelersmutual.com/resources/individuals/gold/what-gold-plated-jewelry",
+  "US FTC Jewelry Guides, 16 CFR 23.3 (eCFR edition of 18 Nov 2026 via ecfr.io, opened 26 Dec 2026): gold electroplate of \"not less than 10 karat fineness\" with a \"minimum thickness throughout equivalent to 0.175 microns (approximately 7/1,000,000ths of an inch) of fine gold\"; heavy gold electroplate \"two and one half (2 1/2) microns (or approximately 100/1,000,000ths of an inch) of fine gold\"; the term \"is immediately preceded by a designation of the karat fineness of the plating\", examples \"12 Karat Gold Electroplate\" or \"12K G.E.P.\" https://ecfr.io/Title-16/Section-23.3 ; also https://www.law.cornell.edu/cfr/text/16/23.3"
+ ],
+ "sources_checked": "Opened 26 Dec 2026 by A46 (web fetch): Jewelers Mutual stamps guide, Jewelers Mutual gold-plated page, 16 CFR 23.3 (ecfr.io). Every spoken and on-screen fact matches. The direct Cornell LII and AJ Luxe fetches were not answered this run; the same rule text was read on ecfr.io, and AJ Luxe is not used. Safe wording kept: 0.175 microns is the US minimum for 'gold electroplate' (said with 'in the US' and 'at least'), tied to GE/electroplate, not claimed for every GP piece; 'usually copper or brass' (Jewelers Mutual 'typically'); never 'fake' or 'fraud' (a GP stamp is honest and legal); no human hair comparison (not re-opened this run). Distinct from 56.json (filled vs plated by gold weight) and 118.json (925 means silver): here the karat number itself sits on a piece that is not that karat. Not in done.md; no backlog number. Tell A13 so slot 4 does not draft a 'GP stamp' practical this week (brief note).",
+ "caption_note": "The routine asks for a last caption line that is a question for comments; the playbook (A48, instruction 3) asks for a save line. Each caption ends with one line that does both: the save line, then a short question.",
+ "visual_note": "New visuals: macro ring band with '18K' and 'GP' sliding out of shadow under a loupe (frame 1, scene 2 and the loop), a ring sliced in half showing a reddish grey base metal core inside a hair thin gold line tagged 18K (label 'not to scale'), stamp cards flipping 18K GE, 14K HGE, 18K RGP with a PLATED tag, a zoom into the gold line becoming a strip with a ruler and '0.175 microns' counting up, the 18K tag glowing green on the skin while the core stays grey. Suggested new scene type 'gpstamp' with modes reveal, slice, cards, thin, skin, loop. Hard hits on '18K.', 'isn't', 'GP.', 'gold.' (slice), 'plated.' (cards), '0.175', 'lied.', 'skin.' and 'reading.'. Loop: scene 7 is the same shot as frame 1."
+}
