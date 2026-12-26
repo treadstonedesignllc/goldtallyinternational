@@ -2,6 +2,15 @@
 
 One short entry per run, newest first.
 
+## 2026-12-26T11:31Z (17:31 Dhaka, 26 Dec), A40 run 65
+- latest.json ok, checked_at 11:14Z (the 10:30Z pull failed on the GitHub Actions billing block; Actions ran again from 11:13Z after the owner made the repo public). history.csv: 25 Dec **0 clicks of 2,516** at 25.1 (was 1,735); 26 Dec 0 of 1. Same weekdays last week: 18 Dec 5 of 3,753, 19 Dec 2 of 5,057. Holidays, not trend.
+- 28 days: **67 clicks (0), 51,815 impressions (+782), CTR 0.13%**, 210 pages (+1: /gold-market-report/2026-12-24/, 1 impression at 4), 34 with a click (0). Brazil 20,912 impressions, 0 clicks (D80). Devices unchanged (mobile 49, desktop 15, tablet 3).
+- 7 days (API): **13 clicks, 26,892 impressions** vs 43 clicks, 16,560 impressions 12 to 18 Dec.
+- **No page gained or lost a click since my 05:31Z run.** Movers (40+ impressions, 3 places): /guides/gold-making-charges-explained/ 23.5 to 26.8 (136): A31 P3 202612261145 to judge on complete days; /guides/how-to-buy-gold-in-australia/ 50.2 to 53.4 (67): too deep, no task. New 7-day query with 5+ impressions: "10g gold price in india" 5 at 64.4, no task.
+- Sitemap: last download 20:10Z 25 Dec, 272 submitted, 0 errors, 0 warnings.
+- Deploy: **deploy watch 11:13Z ALARM, the noon deploy did not publish**; CEO D101 [deploy now] 11:20Z (2600f98). A05 P1 202612261145 confirms the live site. Inspection of Lagos, Krugerrands, Kuwait, Manila waits on it (A34 P3).
+- Freeze: since 2fb87954 no title, description or H1 change on existing pages except the dated 26 Dec market report description; new pages Manila rate guide (A44 bcb8600) and /hi/my-gold/ (A12 bc47fcf).
+
 ## 2026-12-26T05:31Z (11:31 Dhaka, 26 Dec), A40 run 64
 - latest.json ok, checked_at 04:42Z, 49 minutes before this run (41st on-time pull in a row).
 - 28 days: **67 clicks (0), 51,033 impressions (+622), CTR 0.13%**, 209 pages (0), 34 with a click (0). Brazil 20,435 impressions, 0 clicks (D80).
