@@ -1,1 +1,339 @@
-{}
+{
+ "id": "sample-135",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "music": "hype",
+ "title": "He won maths' top gold medal. Minutes later, it vanished",
+ "lesson": "The Fields Medal, the most prestigious award in mathematics, is given every four years and is made of 14 karat gold, 63.5 mm across and 169 grams, with the head of Archimedes. In August 2018 at the International Congress of Mathematicians in Rio de Janeiro it went to Caucher Birkar, a Kurd who fled Iran and became a Cambridge professor. Minutes after the ceremony the medal, put in his briefcase with his wallet and phone, was gone; a security team later found the briefcase under a bench with only the phone inside. The organisers had a spare copy of the medal in Rio for display, and on Saturday 4 August 2018 they presented it to him, making him the first person ever to receive the Fields Medal twice.",
+ "surprise": "The stolen medal was replaced days later with a spare kept for display, so Birkar became the first person ever to receive the Fields Medal twice.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "museum",
+   "wall": false,
+   "plain": true,
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.2,
+   "title": "Maths' top gold medal, gone in minutes.",
+   "highlight": [
+    "gold",
+    "minutes."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "prop": {
+    "type": "fieldsbag",
+    "pos": "left",
+    "size": 560,
+    "left": 10,
+    "top": 520,
+    "gold_cue": "prestigious",
+    "gone_cue": "vanished"
+   },
+   "sfx": [
+    {
+     "at": "He",
+     "s": "whoosh"
+    },
+    {
+     "at": "prestigious",
+     "s": "coin"
+    },
+    {
+     "at": "maths.",
+     "s": "riser"
+    },
+    {
+     "at": "vanished!",
+     "s": "impact"
+    }
+   ],
+   "say": "He won the most prestigious prize in maths. Minutes later, it vanished!"
+  },
+  {
+   "type": "fields",
+   "mode": "ask",
+   "title": "How does gold vanish that fast?",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "think",
+    "emote": "question"
+   },
+   "q_cue": "vanish",
+   "rio_cue": "Rio.",
+   "sfx": [
+    {
+     "at": "vanish",
+     "s": "pop"
+    },
+    {
+     "at": "Rio.",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "So how does a gold medal vanish that fast? Let's go back to Rio.",
+   "top_text": "Gone in minutes?"
+  },
+  {
+   "type": "fields",
+   "mode": "medal",
+   "title": "The prize",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "name_cue": "Fields",
+   "four_cue": "four",
+   "k_cue": "14",
+   "g_cue": "169",
+   "arch_cue": "Archimedes",
+   "sfx": [
+    {
+     "at": "Fields",
+     "s": "impact"
+    },
+    {
+     "at": "four",
+     "s": "pop"
+    },
+    {
+     "at": "14",
+     "s": "coin"
+    },
+    {
+     "at": "169",
+     "s": "pop"
+    },
+    {
+     "at": "Archimedes",
+     "s": "ding"
+    }
+   ],
+   "say": "It's the Fields Medal, given every four years. 14 karat gold, 169 grams, with Archimedes on the front.",
+   "hold": 0.2
+  },
+  {
+   "type": "fields",
+   "mode": "rio",
+   "title": "August 2018",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "explain"
+   },
+   "rio_cue": "Rio",
+   "name_cue": "Caucher",
+   "iran_cue": "Iran",
+   "cam_cue": "Cambridge",
+   "sfx": [
+    {
+     "at": "Rio",
+     "s": "whoosh"
+    },
+    {
+     "at": "Caucher",
+     "s": "ding"
+    },
+    {
+     "at": "Iran",
+     "s": "pop"
+    },
+    {
+     "at": "Cambridge",
+     "s": "pop"
+    }
+   ],
+   "say": "Rio de Janeiro, 2018. The medal goes to Caucher Birkar, a Kurd who fled Iran and became a Cambridge professor.",
+   "hold": 0.2,
+   "top_text": "The winner",
+   "rio_label": "Rio de Janeiro, 2018"
+  },
+  {
+   "type": "fields",
+   "mode": "bag",
+   "title": "Into the briefcase",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "medal_cue": "medal",
+   "wallet_cue": "wallet",
+   "phone_cue": "phone.",
+   "min_cue": "Minutes",
+   "gone_cue": "gone.",
+   "sfx": [
+    {
+     "at": "medal",
+     "s": "coin"
+    },
+    {
+     "at": "wallet",
+     "s": "pop"
+    },
+    {
+     "at": "phone.",
+     "s": "pop"
+    },
+    {
+     "at": "Minutes",
+     "s": "riser"
+    },
+    {
+     "at": "gone.",
+     "s": "impact"
+    }
+   ],
+   "say": "He puts the medal in his briefcase, with his wallet and phone. Minutes later, the briefcase is gone.",
+   "hold": 0.2,
+   "top_text": "Medal, wallet, phone"
+  },
+  {
+   "type": "fields",
+   "mode": "bench",
+   "title": "Found under a bench",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "sec_cue": "security",
+   "bench_cue": "bench.",
+   "in_cue": "Inside?",
+   "only_cue": "phone.",
+   "sfx": [
+    {
+     "at": "security",
+     "s": "whoosh"
+    },
+    {
+     "at": "bench.",
+     "s": "impact"
+    },
+    {
+     "at": "Inside?",
+     "s": "pop"
+    },
+    {
+     "at": "phone.",
+     "s": "ding"
+    }
+   ],
+   "say": "A security team finds it under a bench. Inside? Only the phone.",
+   "hold": 0.3,
+   "top_text": "Where did it go?"
+  },
+  {
+   "type": "fields",
+   "mode": "spare",
+   "title": "Here's the twist",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point",
+    "emote": "idea"
+   },
+   "spare_cue": "spare",
+   "disp_cue": "display.",
+   "days_cue": "Days",
+   "give_cue": "give",
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "riser"
+    },
+    {
+     "at": "spare",
+     "s": "ding"
+    },
+    {
+     "at": "display.",
+     "s": "pop"
+    },
+    {
+     "at": "Days",
+     "s": "whoosh"
+    },
+    {
+     "at": "give",
+     "s": "coin"
+    }
+   ],
+   "say": "Here's the twist. The organisers had a spare medal in Rio, kept for display. Days later, they give it to him.",
+   "hold": 0.3,
+   "top_text": "A spare medal"
+  },
+  {
+   "type": "fields",
+   "mode": "twice",
+   "title": "The only one",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer"
+   },
+   "first_cue": "first",
+   "two_cue": "twice.",
+   "fam_cue": "famous.",
+   "sfx": [
+    {
+     "at": "first",
+     "s": "impact"
+    },
+    {
+     "at": "twice.",
+     "s": "ding"
+    },
+    {
+     "at": "joked",
+     "s": "whoosh"
+    },
+    {
+     "at": "famous.",
+     "s": "pop"
+    }
+   ],
+   "say": "That makes him the first person ever to receive the Fields Medal twice. And he joked he's now much more famous.",
+   "hold": 0.4
+  },
+  {
+   "type": "end",
+   "line": "The gold medal he got twice",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "He won the most prestigious prize in maths. Minutes later, it vanished.\n\nThe Fields Medal is given every four years. It is 14 karat gold, 169 grams, with Archimedes on the front. In Rio de Janeiro in 2018 it went to Caucher Birkar, a Kurd who fled Iran and became a Cambridge professor.\n\nHe put the medal in his briefcase with his wallet and phone. Minutes later the briefcase was gone. A security team found it under a bench, with only the phone inside.\n\nThe twist: the organisers had a spare medal in Rio, kept for display. Days later they gave it to him, and he became the first person ever to receive the Fields Medal twice. He joked that he was now much more famous.\n\nWould you have put a gold medal in a bag? Tell us in the comments.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#goldmedal",
+  "#mathematics",
+  "#fieldsmedal",
+  "#history",
+  "#truestory"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/14k-gold-stamp-meaning/?utm_source=instagram&utm_medium=social&utm_campaign=tally-fields-medal",
+ "sources": [
+  "NPR, 'Prestigious Mathematics Medal Stolen Minutes After It Was Awarded', 2 Aug 2018 (opened 2026-12-26 via search then fetch): 'Just minutes after Caucher Birkar was given a golden Fields Medal at a ceremony Wednesday in Rio de Janeiro, it vanished'; 'He put the 14-karat gold medal, along with his wallet and cellphone, in a briefcase'; 'A security team later found the briefcase underneath a bench, but only the phone was inside'; 'a Kurd who fled Iran and became a Cambridge University professor'. https://www.npr.org/2018/08/02/634889308/prestigious-mathematics-medal-stolen-minutes-after-it-was-awarded",
+  "International Mathematical Union, Physical medal (opened 2026-12-26): 'Material - 14KT Gold'; 'Diameter - 63.5 mm'; 'Weight - 169 g'; 'The head represents Archimedes facing right'. https://www.mathunion.org/physical-medal",
+  "International Mathematical Union, Fields Medal (opened 2026-12-26): 'the world's most prestigious mathematics award, presented every four years'. https://www.mathunion.org/imu-awards/fields-medal",
+  "University of Cambridge, 'Cambridge mathematician awarded 2018 Fields Medal', 1 Aug 2018 (opened 2026-12-26): 'the most prestigious awards in mathematics'; 'awarded every four years'; given 'at the International Congress of Mathematicians in Rio de Janeiro'; 'originally came to the UK as a Kurdish refugee'. https://www.cam.ac.uk/research/news/cambridge-mathematician-awarded-2018-fields-medal",
+  "ICM 2018 portal (IMU), 'Caucher Birkar to receive new Fields Medal', 3 Aug 2018 (opened 2026-12-26): replacement presented 'on Saturday the 4th of August'. https://www.mathunion.org/fileadmin/IMU/ICM2018/static_site/portal/caucher-birkar-to-receive-new-fields-medal.html",
+  "ICM 2018 portal (IMU), 'I'm more famous now than I would be, jokes Birkar', 4 Aug 2018 (opened 2026-12-26): 'had a spare copy of the medal in Rio, for display purposes'; 'the first person in the world ever to receive the Fields Medal twice'; 'now I'm much more famous than I would be'. https://www.mathunion.org/fileadmin/IMU/ICM2018/static_site/portal/im-more-famous-now-than-i-would-be-jokes-birkar.html",
+  "Plus magazine (University of Cambridge), 'Caucher Birkar receives new Fields Medal', 4 Aug 2018 (opened 2026-12-26): a replacement medal presented; 'I am now more famous!'. https://plus.maths.org/content/caucher-birkar-receives-new-fields-medal"
+ ]
+}

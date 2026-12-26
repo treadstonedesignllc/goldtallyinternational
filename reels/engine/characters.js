@@ -1475,6 +1475,17 @@ function prop(type, label) {
         `<g class="lcdust" opacity="0">${[-1, 1].map(s => `<circle cx="${200 + s * 90}" cy="376" r="18" fill="#D8CFC0"/><circle cx="${200 + s * 120}" cy="370" r="12" fill="#D8CFC0"/>`).join("")}</g>` +
         `<g class="lctag" opacity="0"><rect x="90" y="8" width="220" height="64" rx="32" fill="#E5534B" stroke="#FFFFFF" stroke-width="5"/><text x="200" y="52" text-anchor="middle" font-family="Inter" font-weight="900" font-size="36" fill="#FFFFFF">DROPPED!</text></g>`;
     })(),
+    fieldsbag: (() => { // hook prop (135.json): see the fields block in template.html. A gold prize medal (nobelMedalMarkup mirrored, no lettering) standing on a closed brown briefcase from frame 1; on gone_cue both blink out to dotted outlines with a ? and a GONE! tag pops
+      return `<defs><radialGradient id="fbgl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".75"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient><clipPath id="fbclip"><circle cx="200" cy="150" r="92"/></clipPath></defs>` +
+        `<ellipse class="fbglow" cx="200" cy="220" rx="200" ry="180" fill="url(#fbgl)" opacity=".6"/>` +
+        `<path d="M10 386 L390 386" stroke="#5A4A3A" stroke-width="6" stroke-linecap="round" opacity=".7"/>` +
+        `<g class="fball"><path d="M160 270 L160 250 Q160 240 170 240 L230 240 Q240 240 240 250 L240 270" fill="none" stroke="#3E220C" stroke-width="12"/>` +
+        `<rect x="70" y="270" width="260" height="116" rx="16" fill="#7A4A22" stroke="#3E220C" stroke-width="7"/><path d="M70 310 L330 310" stroke="#3E220C" stroke-width="5" opacity=".6"/><rect x="100" y="300" width="30" height="20" rx="4" fill="#F0C75A" stroke="#7A5210" stroke-width="3"/><rect x="270" y="300" width="30" height="20" rx="4" fill="#F0C75A" stroke="#7A5210" stroke-width="3"/>` +
+        `<g transform="translate(200 150) scale(-1 1)">${nobelMedalMarkup("fbm", 88)}</g><g clip-path="url(#fbclip)"><rect class="fbshine" x="-80" y="40" width="40" height="240" fill="#FFFFFF" opacity=".45" transform="skewX(-18)"/></g></g>` +
+        `<g class="fbpuff" opacity="0">${[[-120, 0], [120, 0], [-60, -110], [60, -120], [0, 90]].map(q => `<circle cx="${200 + q[0]}" cy="${250 + q[1]}" r="26" fill="#D8CFC0"/>`).join("")}</g>` +
+        `<g class="fbdot" opacity="0"><circle cx="200" cy="150" r="92" fill="none" stroke="#F0C75A" stroke-width="6" stroke-dasharray="14 12"/><rect x="70" y="270" width="260" height="116" rx="16" fill="none" stroke="#F0C75A" stroke-width="6" stroke-dasharray="14 12"/><text x="200" y="185" text-anchor="middle" font-family="Inter" font-weight="900" font-size="100" fill="#F0C75A">?</text></g>` +
+        `<g class="fbtag" opacity="0"><rect x="100" y="296" width="200" height="64" rx="32" fill="#E5534B" stroke="#FFFFFF" stroke-width="5"/><text x="200" y="340" text-anchor="middle" font-family="Inter" font-weight="900" font-size="38" fill="#FFFFFF">GONE!</text></g>`;
+    })(),
     starclasp: (() => {
       // hook and loop prop (132.json): a gold chain ending in a clasp tag stamped with a tiny star mark and 750; a magnifier over the tag shows the star in a flattened hexagon with 00 CE; on star_cue the star flashes and the lens punches in; a WHO MADE IT? pill on made_cue
       let links = "";
