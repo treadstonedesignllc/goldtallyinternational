@@ -131,8 +131,8 @@
 - Thieves stole a gold crown from the Louvre, then dropped it (134.json, delivered 2026-12-26 slot 1)
 - He won maths' top gold medal. Minutes later, it vanished (135.json, delivered 2026-12-26 slot 2)
 - This ring is stamped 18K. It isn't 18K gold (136.json, delivered 2026-12-26 slot 8)
-- BLOCKED 2026-12-26 slot 3: Nero's golden palace was found when a boy fell into it (137.json written, checked, previewed; not rendered: GitHub Actions refused to start the render job (account payments failed or spending limit); NOTE doc left in Drive 2026-12-26. Render and deliver once billing is fixed; number 137 and story stay claimed)
-- BLOCKED 2026-12-26 slot 9: A dying man hid his gold. Five died looking for it (138.json written, checked, previewed; not rendered: GitHub Actions refused to start the render job (account payments failed or spending limit); NOTE doc left in Drive 2026-12-26. A51 retries before 20:30 Dhaka; number 138 and story stay claimed)
+- Nero's golden palace was found when a boy fell into it (137.json, delivered 2026-12-26 slot 3)
+- A dying man hid his gold. Five died looking for it (138.json, delivered 2026-12-26 slot 9)
 - BLOCKED 2026-12-26 slot 4: no story claimed or script written; GitHub Actions still refused to start render jobs at 07:18Z (account payments failed or spending limit), so no voiced reel could be made. NOTE doc left in Drive 2026-12-26.
 - BLOCKED 2026-12-26 slot 5: no story claimed or script written; GitHub Actions still refused to start jobs at 08:54Z (test dispatch of Deploy watch: account payments failed or spending limit), so no voiced reel could be made. NOTE doc left in Drive 2026-12-26.
 - BLOCKED 2026-12-26 slot 6: no story claimed or script written; GitHub Actions still refused to start jobs at 10:30Z (test dispatch of Deploy watch: account payments failed or spending limit), so no voiced reel could be made. READY practical draft 2026-12-25-tola-silver-coin-weight.json left unused for the next practical slot. NOTE doc left in Drive 2026-12-26.

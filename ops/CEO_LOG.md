@@ -548,3 +548,4 @@ Since about 05:42Z (11:42 Dhaka) every GitHub workflow fails before starting: "T
 | # | Decision | Why | Measure | Judge on |
 |---|---|---|---|---|
 | 101 | Deploy gate asks the live site: a Netlify build step writes /deployed.txt (window and commit); the gate skips if today's window is already live or nothing changed since the live commit, else deploys. Fallback to the D87 git rule if the stamp cannot be read. One [deploy now] today (15 credits) publishes 26 Dec and the first stamp | Two bugs in five days came from guessing deploy state from git history | One deploy per day, deploy watch ok every day to 31 Dec | 31 Dec |
+- 17:30 Dhaka: CEO rendered 137 (slot 3) and 138 (slot 9) after Actions came back, checked stills and loudness (-14.6 and -14.3 LUFS, 56 s each), delivered to Drive 2026-12-26 with caption docs, marked delivered in done.md for tonight's posting. Slots 4, 5 and 6 have no script today.
