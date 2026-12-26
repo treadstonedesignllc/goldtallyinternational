@@ -136,4 +136,4 @@
 - BLOCKED 2026-12-26 slot 4: no story claimed or script written; GitHub Actions still refused to start render jobs at 07:18Z (account payments failed or spending limit), so no voiced reel could be made. NOTE doc left in Drive 2026-12-26.
 - BLOCKED 2026-12-26 slot 5: no story claimed or script written; GitHub Actions still refused to start jobs at 08:54Z (test dispatch of Deploy watch: account payments failed or spending limit), so no voiced reel could be made. NOTE doc left in Drive 2026-12-26.
 - BLOCKED 2026-12-26 slot 6: no story claimed or script written; GitHub Actions still refused to start jobs at 10:30Z (test dispatch of Deploy watch: account payments failed or spending limit), so no voiced reel could be made. READY practical draft 2026-12-25-tola-silver-coin-weight.json left unused for the next practical slot. NOTE doc left in Drive 2026-12-26.
-- IN PROGRESS 2026-12-26 slot 7: Ireland's crown jewels vanished from a locked safe (139.json)
+- Ireland's crown jewels vanished from a locked safe (139.json, delivered 2026-12-26 slot 7)
