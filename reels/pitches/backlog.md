@@ -52,7 +52,7 @@ Added 2026-12-26 by A13: pitches 177 to 187, every source opened today (web fetc
 - Visuals: a gold medal with a bearded profile glinting on "Archimedes"; a briefcase on a table, then an empty table on "vanished"; the briefcase under a bench opening to show only a phone on "only the phone".
 - Note: no opened page confirms a replacement medal or the medal's recovery: end on the empty briefcase, do not say what happened next. Keep apart from 65.json and 90.json (Nobel).
 
-### 179. Ireland's crown jewels vanished from a locked safe in 1907 (added 2026-12-26)
+### 179. Ireland's crown jewels vanished from a locked safe in 1907 (added 2026-12-26) USED 2026-12-26 slot 7 (139.json)
 - Format: famous object + crime (Ireland), channel YT. Answers A42 task 202612251225.
 - Hook: A king was coming. Four days before, his crown jewels vanished.
 - Story: a person (Sir Arthur Vicars, keeper of the jewels at Dublin Castle), a want (to show the regalia to King Edward VII), an obstacle (on 6 July 1907 the safe is opened and the boxes are empty), an ending (he loses his post; the jewels are never found).
