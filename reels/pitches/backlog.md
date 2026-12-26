@@ -446,7 +446,7 @@ Added 2026-12-26 by A13: pitches 177 to 187, every source opened today (web fetc
 - Visuals: a silver rupee coin on one pan of a balance and a small gold bar on the other, level, on "coin's weight"; a counter rolling 180 grains to 11.66 g on "grams"; ten small bars stacking into one bar labelled "10 tola" on "ten".
 - Note: worldwide framing (South Asia and the Gulf), nothing Bangladesh-only. A "Pakistani tola" of 12.5 g appeared only in a shop page summary, not verified: leave it out. 116.6 g is 10 x 11.66 (arithmetic). No prices. Distinct from 77.json (Akan brass weights) and #90 (troy ounce).
 
-### 147. [practical] In Hong Kong, two characters on gold mean 99.9% (added 2026-12-23) pattern: practical
+### 147. [practical] In Hong Kong, two characters on gold mean 99.9% (added 2026-12-23) pattern: practical DRAFTED reels/drafts/2026-12-26-hong-kong-chuk-kam-999.json
 - Format: practical, labels on gold people buy (Hong Kong, and gold bought there by visitors from everywhere), channel IG. Link: /guides/how-to-buy-gold-in-hong-kong/.
 - Hook: In Hong Kong, two Chinese characters on gold mean 99.9% pure.
 - Story: a person (a visitor at a Hong Kong jewellery counter), a want (to know what "足金" on the tag promises), an obstacle (no number, just two characters), an ending (the law fixes the number for them).

@@ -1,0 +1,287 @@
+{
+ "id": "draft-2026-12-26-hong-kong-chuk-kam-999",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "practical",
+ "music": "upbeat",
+ "title": "Your Hong Kong gold says 足金, no number. By law it's 99.9%",
+ "lesson": "Hong Kong's Trade Descriptions (Marking) (Gold and Gold Alloy) Order sets what each gold description means at retail. Gold marked with the Chinese characters 足金 (Chuk Kam) must be not less than 999 parts gold per 1,000. The same schedule fixes the karats, for example 18 carat at not less than 750. Until a 2008 amendment took effect on 2 March 2009, Chuk Kam meant 990. Retailers must display a notice of the standards and give an invoice or receipt that states the mark and fineness, and for gold of 999 or more, the weight. Rule: in Hong Kong 足金 is a legal claim of at least 999; anywhere else, read the number stamp.",
+ "surprise": "Two Chinese characters with no number are a legal purity claim of at least 99.9% gold, and the same two characters meant only 99.0% until 2009.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "market",
+   "camera": "punch",
+   "title": "足金 = at least 99.9% gold",
+   "highlight": [
+    "99.9%"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Kam.",
+     "s": "whoosh"
+    },
+    {
+     "at": "number",
+     "s": "pop"
+    },
+    {
+     "at": "promise!",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "Hook prop (new): a gold bangle with a small price tag, gold visible from frame 1. The tag flips to show the two characters 足金 large, with an empty space where a number would be; on 'number' a faint dotted box blinks empty; on 'promise!' a '999' stamp thumps onto the tag. Tally right, pointing, clear of the caption band. No shop names, no prices.",
+   "say": "Your Hong Kong gold says Chuk Kam. No number. And that's a legal promise!"
+  },
+  {
+   "type": "story",
+   "setting": "market",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "left",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "characters",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "The two characters 足金 float beside Tally; a big ? pops between them on 'promise?'.",
+   "say": "So what do two Chinese characters actually promise?"
+  },
+  {
+   "type": "statement",
+   "kicker": "Hong Kong's gold law",
+   "text": "18 carat: at least 750 parts in 1,000",
+   "highlight": [
+    "750"
+   ],
+   "source": "Hong Kong Cap. 362A, First Schedule (WIPO Lex)",
+   "with": {
+    "who": "tally",
+    "expr": "explain",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "law",
+     "s": "whoosh"
+    },
+    {
+     "at": "Eighteen",
+     "s": "pop"
+    },
+    {
+     "at": "750",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "A rulebook opens to a table titled 'Fineness, not less than' with rows 9 carat 375, 14 carat 585, 18 carat 750, 22 carat 916.6; the 18 carat row lights up on '750'. The 足金 row stays covered for the next scene.",
+   "say": "Hong Kong's gold marking law lists every claim a shop can make. Eighteen carat must be at least 750 parts gold in 1,000."
+  },
+  {
+   "type": "rows",
+   "title": "足金 (Chuk Kam)",
+   "rows": [
+    [
+     "Not less than",
+     "999 in 1,000"
+    ],
+    [
+     "That is",
+     "99.9% gold"
+    ]
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "999",
+     "s": "impact"
+    },
+    {
+     "at": "99.9%",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "The cover slides off the last row of the rulebook table: '足金 (Chuk Kam) 999'. A counter spins up to 999 on '999'; second row lands on 'That's'.",
+   "say": "And Chuk Kam? At least 999 parts in 1,000. That's 99.9% gold.",
+   "row_cues": [
+    "999",
+    "That's"
+   ]
+  },
+  {
+   "type": "statement",
+   "kicker": "The twist",
+   "text": "Until 2009, 足金 meant 990",
+   "highlight": [
+    "990"
+   ],
+   "source": "LegCo, L.N. 82 of 2008; LegCo LS25/08-09 (in force 2 March 2009)",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "sfx": [
+    {
+     "at": "twist:",
+     "s": "riser"
+    },
+    {
+     "at": "990.",
+     "s": "impact"
+    },
+    {
+     "at": "Purer",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "The rulebook page shows '足金 990'; the page turns to a 2009 tab and the last digit rolls from 0 to 9 on 'Purer'. The two characters stay exactly the same.",
+   "say": "Here's the twist: it used to be less! Until 2009, the law said Chuk Kam meant 990. Same two characters. Purer gold."
+  },
+  {
+   "type": "statement",
+   "kicker": "Posted where you pay",
+   "text": "Shops must display the standards",
+   "highlight": [
+    "display"
+   ],
+   "source": "Hong Kong Cap. 362A, para 7 and Third Schedule (WIPO Lex)",
+   "with": {
+    "who": "tally",
+    "expr": "explain",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "notice",
+     "s": "pop"
+    },
+    {
+     "at": "pay.",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "A plain A4-sized notice slides onto a counter wall beside a till, showing a short table ending '足金 999'. Generic counter, no shop names or logos.",
+   "say": "Shops must even put up a notice of these standards where you pay."
+  },
+  {
+   "type": "rows",
+   "title": "Check your receipt today",
+   "rows": [
+    [
+     "Mark and fineness",
+     "足金 / 999"
+    ],
+    [
+     "Price and date",
+     "required"
+    ],
+    [
+     "Weight",
+     "for 999 gold"
+    ]
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "fineness,",
+     "s": "pop"
+    },
+    {
+     "at": "price,",
+     "s": "pop"
+    },
+    {
+     "at": "weight.",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "A paper receipt prints out; each row is ticked as it is named. The bangle from the hook sits top right so the reel ends on its object. No prices shown.",
+   "say": "So check your receipt. By law it must show the fineness, the price, the date, and for Chuk Kam gold, the weight.",
+   "row_cues": [
+    "fineness,",
+    "price,",
+    "weight."
+   ]
+  },
+  {
+   "type": "statement",
+   "kicker": "Remember",
+   "text": "Hong Kong 足金 = legal 99.9%. Elsewhere: read the number.",
+   "highlight": [
+    "99.9%."
+   ],
+   "source": "Hong Kong Cap. 362A (WIPO Lex)",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "99.9%.",
+     "s": "impact"
+    },
+    {
+     "at": "number.",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "Split screen: left a Hong Kong tag '足金' with a legal-seal tick; right a ring with a magnifier over a '999' stamp on 'number.'.",
+   "say": "In Hong Kong, Chuk Kam is a legal 99.9%. Anywhere else, read the number."
+  },
+  {
+   "type": "end",
+   "line": "Hong Kong 足金 = at least 999 gold",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Your Hong Kong gold says 足金 (Chuk Kam) with no number. By law that means at least 99.9% gold.\n\nHong Kong's gold marking order fixes every description a retailer can use: 18 carat at least 750 parts in 1,000, 22 carat at least 916.6, and 足金 at least 999. Until 2 March 2009 the same two characters meant 990. Shops must display a notice of the standards, and the receipt must state the mark and fineness, the price, the date and, for gold of 999 or more, the weight.\n\nSave this: on Hong Kong 足金 gold, the receipt must show the weight.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#hongkonggold",
+  "#goldjewellery",
+  "#goldbangle",
+  "#hallmark",
+  "#jewelry"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-hong-kong/?utm_source=instagram&utm_medium=social&utm_campaign=tally-hong-kong-chuk-kam-999",
+ "sources": [
+  "Hong Kong Trade Descriptions (Marking) (Gold and Gold Alloy) Order, Cap. 362A, consolidated text on WIPO Lex (opened by A36 2026-12-26 via search then fetch; latest version date 02/03/2009): para 4(1) articles supplied 'at retail level' marked by carats, parts per thousand, or 'the characters \"足金\"'; First Schedule 'Fineness, not less than': 8 carat 333, 9 carat 375, 14 carat 585, 18 carat 750, 22 carat 916.6, '足金 (Chuk Kam) 999'; para 6 invoice or receipt 'at the time of supply' stating name and address, price, date, the mark and fineness, and weight where the article is at least 999; para 7 and Third Schedule notice displayed at the point of supply, at least 210 mm x 297 mm. https://www.wipo.int/wipolex/en/text/187038",
+  "LegCo, L.N. 82 of 2008, Trade Descriptions (Marking) (Gold and Gold Alloy) (Amendment) Order 2008 (opened 2026-12-26): s.8(2) First Schedule 'Chuk Kam (足金) 990' replaced by '足金 (Chuk Kam) 999'; explanatory note: to 'raise the standard of fineness required for the description \"足金\" (Chuk Kam)'; commencement on a day appointed by notice. https://www.legco.gov.hk/yr07-08/english/subleg/negative/ln082-08-e.pdf",
+  "LegCo, Legal Service Division report LS25/08-09 (opened 2026-12-26): commencement notices appointed '2 March 2009'; retailers must issue invoices or receipts with specified information and keep a copy 'for a period of not less than three years'. https://www.legco.gov.hk/yr08-09/english/hc/papers/hc0102ls-25-e.pdf"
+ ],
+ "notes": "Draft by A36, 2026-12-26 (16:07 Dhaka run), from backlog pitch 147 (top unused [practical]), for 27 Dec slot 4 or 6 under A40 P1 202612251731. Line 1 follows A42's 'Your + object' rule; check in scene 7; save line names the one check (weight on the receipt). Fact care: the pitch said 'a 2008 amendment'; opened LegCo LS25 shows L.N. 82 of 2008 took effect on 2 March 2009, so Tally says 'Until 2009'. 'Every claim a shop can make' rests on para 4(1): retail marks must be carats, parts per thousand or 足金, all fixed by the First Schedule. Scene 6 notice: para 7 and Third Schedule (the notice lists 足金 999 per L.N. 82 s.10); size not spoken. Receipt items from para 6(1); weight only where the whole article is at least 999. No literal translation of 足金 (none in opened sources); 'Chuen Kam' and 千足金 left out (not in the law). No prices, no shop names. Distinct from retired 24.json (Hong Kong tael weight) and the Thai baht draft."
+}
