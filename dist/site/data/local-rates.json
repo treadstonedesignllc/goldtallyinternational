@@ -47,16 +47,15 @@
   "PK": {
     "currency": "PKR",
     "body": "All Pakistan Sarafa Gems and Jewellers Association",
-    "source_url": "https://mmnews.tv/gold-and-silver-prices-surge-in-pakistan-as-gold-gains-rs4400-per-tola/",
-    "announced": "2026-12-24",
-    "updated": "2026-12-24T13:34:00Z",
+    "source_url": "https://dailytimes.com.pk/1602165/gold-price-falls-rs1000-per-tola-in-pakistan-2/",
+    "announced": "2026-12-26",
+    "updated": "2026-12-26T19:40:00Z",
     "gold": {
-      "24": 33191,
-      "22": 30426
+      "24": 33106
     },
     "sources": [
-      "https://mmnews.tv/gold-and-silver-prices-surge-in-pakistan-as-gold-gains-rs4400-per-tola/",
-      "https://en.dailypakistan.com.pk/24-Dec-2026/pakistan-gold-rates-today-december"
+      "https://dailytimes.com.pk/1602165/gold-price-falls-rs1000-per-tola-in-pakistan-2/",
+      "https://www.dialoguepakistan.com/en/pakistan/gold-prices-fall-by-rs1-000-per-tola-in-pakistan"
     ]
   },
   "AE": {
