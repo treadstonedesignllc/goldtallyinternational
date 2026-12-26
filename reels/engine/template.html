@@ -15321,6 +15321,8 @@ function buildLouvre(el, sc) {
     o.basket.innerHTML = '<g transform="translate(0 -10)">' + lvThief() + '<g transform="translate(34 0)">' + lvThief() + '</g></g><rect x="-34" y="-30" width="104" height="34" rx="4" fill="#5A606C" stroke="#2A2F3A" stroke-width="4"/>';
     o.wlight = svgEl("path", { d: "M482 405 L482 324 Q512 290 542 324 L542 405 Z", fill: "#FFE27A", opacity: 0 }, cl);
     o.tLou = lakePill(s, 300, 160, 200, "#1F3A68", "#FFE7A0", sc.louvre_label || "LOUVRE, PARIS", 36);
+    o.cal = svgEl("g", { opacity: 0 }, s);
+    o.cal.innerHTML = '<rect x="-120" y="-130" width="240" height="260" rx="22" fill="#FFFFFF" stroke="#1B120C" stroke-width="6"/><path d="M-120 -60 L-120 -108 Q-120 -130 -98 -130 L98 -130 Q120 -130 120 -108 L120 -60 Z" fill="#E5534B"/><text y="-80" text-anchor="middle" font-family="Inter" font-weight="900" font-size="40" fill="#FFFFFF">OCT 2025</text><text y="80" text-anchor="middle" font-family="Inter" font-weight="900" font-size="150" fill="#1B120C">19</text><circle cx="-60" cy="-130" r="12" fill="#3A3F47"/><circle cx="60" cy="-130" r="12" fill="#3A3F47"/>';
     o.tLift = lakePill(s, 230, 590, 160, "#FFFFFF", "#1B120C", sc.lift_label || "freight lift", 32);
     return o;
   }
@@ -15412,7 +15414,9 @@ function drawLouvre(o, sc, lt) {
   if (o.mode === "lift") {
     const d0 = cueT(sc, sc.date_cue || "October", .1), l0 = cueT(sc, sc.lift_cue || "lift", 1.6), w0 = cueT(sc, sc.window_cue || "window", l0 + 1), u0 = cueT(sc, sc.louvre_cue || "Louvre", w0 + .8);
     if (o.tTop) popIn(o.tTop, eb(prog(lt, d0 - .1, .4)), 468, 66);
-    const tq = eo(prog(lt, l0 - 1.2, .7)); lvPut(o.truck, 1000 - 300 * tq, 630, 1, 0);
+    const t0 = cueT(sc, sc.thieves_cue || "Thieves", l0 - 1);
+    const cq = eb(prog(lt, d0 - .2, .45)), cx = eo(prog(lt, t0 - .3, .4)); o.cal.setAttribute("opacity", (clamp(cq * 1.6, 0, 1) * (1 - cx)).toFixed(2)); o.cal.setAttribute("transform", "translate(" + (468 + 500 * cx).toFixed(1) + " 380) rotate(" + (-6 + 3 * Math.sin(lt * 2.5) + 30 * cx).toFixed(1) + ") scale(" + (.4 + .6 * cq).toFixed(3) + ")");
+    const tq = eo(prog(lt, t0 - .5, .7)); lvPut(o.truck, 1000 - 300 * tq, 630, 1, 0);
     o.rail.setAttribute("opacity", tq.toFixed(2));
     const bq = eo(prog(lt, l0 - .1, Math.max(.8, w0 - l0))); o.basket.style.opacity = tq; lvPut(o.basket, 740 - 110 * bq, 560 - 160 * bq, 1, 0);
     const wq = eo(prog(lt, w0 - .15, .35)); o.wlight.setAttribute("opacity", (wq * (.75 + .2 * Math.sin(lt * 9))).toFixed(2));
@@ -15435,7 +15439,7 @@ function drawLouvre(o, sc, lt) {
   }
   if (o.mode === "crown") {
     const d0 = cueT(sc, sc.drop_cue || "dropped", .3), n0 = cueT(sc, sc.name_cue || "Empress", d0 + 1), g0 = cueT(sc, sc.gold_cue || "Gold", n0 + 1), e0 = cueT(sc, sc.eagle_cue || "eagles", g0 + .8), m0 = cueT(sc, sc.em_cue || "56", e0 + .8), i0 = cueT(sc, sc.dia_cue || "1354", m0 + .8);
-    const fq = clamp(prog(lt, d0 - .35, .4), 0, 1), bo = lt > d0 + .05 ? Math.abs(Math.sin(prog(lt, d0 + .05, .5) * Math.PI * 2)) * 22 * (1 - clamp(prog(lt, d0 + .05, .5), 0, 1)) : 0;
+    const fq = clamp(prog(lt, Math.min(.05, d0 - .45), .4), 0, 1), bo = lt > d0 + .05 ? Math.abs(Math.sin(prog(lt, d0 + .05, .5) * Math.PI * 2)) * 22 * (1 - clamp(prog(lt, d0 + .05, .5), 0, 1)) : 0;
     lvPut(o.crown, 330, -200 + 720 * fq * fq - bo + (fq >= 1 ? bob(3) : 0), 1.3, 0); o.crown.style.opacity = fq > 0 ? 1 : 0;
     o.glow.setAttribute("opacity", (fq * (.4 + .1 * Math.sin(lt * 3))).toFixed(2));
     popIn(o.tName, eb(prog(lt, n0 - .1, .4)), 330, 600);
