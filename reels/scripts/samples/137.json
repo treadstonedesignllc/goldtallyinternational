@@ -1,1 +1,317 @@
-{}
+{
+ "id": "sample-137",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "slot": 3,
+ "music": "rise",
+ "title": "Nero's golden palace was found when a boy fell into it",
+ "lesson": "After the Great Fire of Rome in 64 AD, Emperor Nero built the Domus Aurea, the Golden House. Suetonius wrote that its rooms were overlaid with gold, gems and mother of pearl, and that its round main banquet hall revolved day and night like the heavens. After Nero's death it was stripped of its marble and jewels, filled with earth and built over, including by the Colosseum. In the late 1400s, the story goes, a young boy fell through a crack in the hillside into what he called painted caves; artists such as Raphael lowered themselves in on ropes, many visitors carved their names on the walls, and because the rooms looked like grottoes, their painted style gave us the word grotesque.",
+ "surprise": "A palace built to shine with gold lay buried for centuries until, legend says, a boy fell into it, and its cave-like rooms gave English the word grotesque.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "city",
+   "plain": true,
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.2,
+   "title": "His golden palace was found by a fall.",
+   "highlight": [
+    "golden",
+    "fall."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "prop": {
+    "type": "domushole",
+    "pos": "left",
+    "size": 580,
+    "left": 10,
+    "top": 520,
+    "gold_cue": "golden",
+    "lost_cue": "lost",
+    "fall_cue": "fell"
+   },
+   "sfx": [
+    {
+     "at": "An",
+     "s": "whoosh"
+    },
+    {
+     "at": "golden",
+     "s": "coin"
+    },
+    {
+     "at": "centuries.",
+     "s": "riser"
+    },
+    {
+     "at": "fell",
+     "s": "impact"
+    }
+   ],
+   "say": "An emperor's golden palace lay lost for centuries. Legend says a boy fell into it!"
+  },
+  {
+   "type": "domus",
+   "mode": "ask",
+   "title": "How do you lose a palace?",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "think",
+    "emote": "question"
+   },
+   "q_cue": "lose",
+   "rome_cue": "Rome!",
+   "sfx": [
+    {
+     "at": "lose",
+     "s": "pop"
+    },
+    {
+     "at": "Rome!",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "So how do you lose a palace? Back to ancient Rome!"
+  },
+  {
+   "type": "domus",
+   "mode": "fire",
+   "title": "Rome, 64 AD",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "fire_cue": "fire",
+   "nero_cue": "Nero",
+   "name_cue": "Domus",
+   "gold_cue": "Golden",
+   "sfx": [
+    {
+     "at": "fire",
+     "s": "whoosh"
+    },
+    {
+     "at": "Nero",
+     "s": "impact"
+    },
+    {
+     "at": "Domus",
+     "s": "ding"
+    },
+    {
+     "at": "Golden",
+     "s": "coin"
+    }
+   ],
+   "say": "In 64 AD, a great fire ruins much of Rome. On the ruins, Emperor Nero builds the Domus Aurea. The Golden House.",
+   "hold": 0.2
+  },
+  {
+   "type": "domus",
+   "mode": "gold",
+   "title": "Inside the Golden House",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "writer_cue": "Suetonius",
+   "gold_cue": "gold",
+   "gems_cue": "gems,",
+   "hall_cue": "round",
+   "day_cue": "day",
+   "sfx": [
+    {
+     "at": "Suetonius",
+     "s": "pop"
+    },
+    {
+     "at": "gold",
+     "s": "coin"
+    },
+    {
+     "at": "gems,",
+     "s": "ding"
+    },
+    {
+     "at": "round",
+     "s": "whoosh"
+    },
+    {
+     "at": "heavens!",
+     "s": "riser"
+    }
+   ],
+   "say": "Suetonius said its rooms were overlaid with gold, gems, and mother of pearl. And its round banquet hall turned, day and night, like the heavens!",
+   "hold": 0.2
+  },
+  {
+   "type": "domus",
+   "mode": "buried",
+   "title": "After Nero",
+   "with": {
+    "who": "tally",
+    "expr": "sad",
+    "pose": "shrug"
+   },
+   "strip_cue": "stripped",
+   "earth_cue": "earth,",
+   "built_cue": "built",
+   "col_cue": "Colosseum.",
+   "sfx": [
+    {
+     "at": "stripped",
+     "s": "whoosh"
+    },
+    {
+     "at": "earth,",
+     "s": "impact"
+    },
+    {
+     "at": "built",
+     "s": "pop"
+    },
+    {
+     "at": "Colosseum.",
+     "s": "ding"
+    }
+   ],
+   "say": "But after Nero died, it was stripped of its marble and jewels, filled with earth, and built over. Even by the Colosseum.",
+   "hold": 0.6
+  },
+  {
+   "type": "domus",
+   "mode": "fall",
+   "title": "Rome, the late 1400s",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "year_cue": "late",
+   "crack_cue": "crack",
+   "fall_cue": "fell",
+   "cave_cue": "painted",
+   "sfx": [
+    {
+     "at": "late",
+     "s": "whoosh2"
+    },
+    {
+     "at": "fell",
+     "s": "impact"
+    },
+    {
+     "at": "crack",
+     "s": "pop"
+    },
+    {
+     "at": "painted",
+     "s": "ding"
+    }
+   ],
+   "say": "Then in the late 1400s, the story goes, a boy fell through a crack in a hillside, into what he called painted caves.",
+   "hold": 0.2
+  },
+  {
+   "type": "domus",
+   "mode": "ropes",
+   "title": "Here's the twist",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point",
+    "emote": "idea"
+   },
+   "name_cue": "Raphael",
+   "rope_cue": "ropes,",
+   "carve_cue": "carved",
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "riser"
+    },
+    {
+     "at": "Raphael",
+     "s": "ding"
+    },
+    {
+     "at": "ropes,",
+     "s": "whoosh"
+    },
+    {
+     "at": "carved",
+     "s": "pop"
+    }
+   ],
+   "say": "Here's the twist. Artists like Raphael lowered themselves in on ropes. And many visitors carved their names on the walls!",
+   "hold": 0.2
+  },
+  {
+   "type": "domus",
+   "mode": "word",
+   "title": "A word from a golden palace",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer"
+   },
+   "grotto_cue": "grottoes.",
+   "word_cue": "grotesque.",
+   "sfx": [
+    {
+     "at": "caves,",
+     "s": "pop"
+    },
+    {
+     "at": "grottoes.",
+     "s": "whoosh"
+    },
+    {
+     "at": "grotesque.",
+     "s": "impact"
+    }
+   ],
+   "say": "The rooms looked like caves, or grottoes. So their painted style gave us a new word. Grotesque.",
+   "hold": 0.4
+  },
+  {
+   "type": "end",
+   "line": "The golden palace found by a fall",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "An emperor's golden palace lay lost for centuries. Legend says a boy fell into it.\n\nAfter the Great Fire of Rome in 64 AD, Emperor Nero built the Domus Aurea, the Golden House. The Roman writer Suetonius said its rooms were overlaid with gold, gems and mother of pearl, and that its round banquet hall turned day and night, like the heavens.\n\nAfter Nero died it was stripped of its marble and jewels, filled with earth and built over, even by the Colosseum.\n\nIn the late 1400s, the story goes, a young boy fell through a crack in a hillside into what he called painted caves. Artists like Raphael lowered themselves in on ropes to study the paintings, and many visitors carved their names on the walls.\n\nThe twist: because the rooms looked like caves, or grottoes, their painted style gave us the word grotesque.\n\nWould you climb down on a rope to see it? Tell us in the comments.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#history",
+  "#ancientrome",
+  "#nero",
+  "#domusaurea",
+  "#truestory"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/?utm_source=instagram&utm_medium=social&utm_campaign=tally-nero-golden-house",
+ "sources": [
+  "MIT, History of the Domus Aurea (opened 2026-12-26 via search then fetch): 'Commissioned by the Roman Emperor Nero to be built after the Great Fire of Rome in 64 AD'; 'the Domus Aurea, or Golden House'; Suetonius, Life of Nero 31: 'all parts were overlaid with gold and adorned with gems and mother-of-pearl'; 'The main banquet hall was circular and constantly revolved day and night, like the heavens'; 'stripped of all its marble, jewels and ivory within the decade after Nero's death'; 'The palace and the grounds were filled with earth'; 'the Baths of Trajan, the Baths of Titus, and the Coliseum were to be built over the house'; 'When a Roman teenager stumbled upon the Domus Aurea in the late 15th century'. https://web.mit.edu/course/21/21h.405/www/DomusAurea/hist.html",
+  "Smarthistory, The rediscovery and impact of the Domus Aurea (opened 2026-12-26): 'Legend has it that the remains of the palace were discovered by a young boy who fell into what he described as painted caves'; 'Visitors would then lower themselves through the ceiling using ropes and pulleys'; 'Many of these visitors carved their names into the walls and ceilings'; 'including Michelangelo, Raphael and his apprentice Giovanni da Udine'; 'the structure was quickly labeled a grotto, and it is from this term that grotesque is derived'. https://smarthistory.org/?p=73381",
+  "Atlas Obscura, Domus Aurea (opened 2026-12-26): 'The Great Fire of Rome in 64 CE left much of the city in ruins'; 'swiftly buried beneath further construction'; 'lay undiscovered until the 15th century, when a young man fell through a crack in the hillside'; artists 'were lowering themselves down carefully into the ruins of the Golden House'. https://atlasobscura.com/places/domus-aurea",
+  "World History Encyclopedia, Nero's Golden House (opened 2026-12-26): 'circular banquet hall, which revolved incessantly, day and night, like the heavens'; 'stripped of much of its precious marble for reuse elsewhere'; 'the great lake was drained and the Colosseum built on top'. https://www.worldhistory.org/article/661/neros-golden-house-domus-aurea/",
+  "NBC News (AP), Nero's rotating banquet hall unveiled in Rome (opened 2026-12-26): the palace 'rose over the ruins of a fire that destroyed much of Rome in A.D. 64'. https://www.nbcnews.com/id/wbna33077263"
+ ]
+}

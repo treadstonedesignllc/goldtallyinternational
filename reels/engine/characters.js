@@ -1336,6 +1336,36 @@ function itMarkSvg(o) {
     (o.num ? '<text x="8" y="32" text-anchor="middle" font-family="Inter" font-weight="900" font-size="86" fill="' + ink + '">' + o.num + '</text>' : '') +
     (o.prov ? '<text x="146" y="32" text-anchor="middle" font-family="Inter" font-weight="900" font-size="86" fill="' + ink + '">' + o.prov + '</text>' : '');
 }
+/* ---------- domus helpers (137.json, Nero's Golden House): a generic Roman palace, a faceless figure and a painted underground room. Shared by the domushole hook prop and the domus scene type in template.html ---------- */
+function dmPalaceSvg(n, w) { // golden palace centred on x 0, sitting on y 0, about w wide (default 360)
+  const k = (w || 360) / 360;
+  let cols = "";
+  for (let i = 0; i < 6; i++) { const x = -135 + i * 54; cols += `<rect x="${x - 11}" y="-150" width="22" height="118" fill="url(#dmg${n})" stroke="#7A5512" stroke-width="3"/><rect x="${x - 15}" y="-158" width="30" height="10" fill="#FFE9A8" stroke="#7A5512" stroke-width="2"/>`; }
+  return `<g transform="scale(${k})"><defs><linearGradient id="dmg${n}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient></defs>` +
+    `<rect x="-176" y="-16" width="352" height="16" fill="#C99A3A" stroke="#7A5512" stroke-width="3"/><rect x="-164" y="-32" width="328" height="16" fill="#E2B550" stroke="#7A5512" stroke-width="3"/>` +
+    `<rect x="-150" y="-160" width="300" height="128" fill="#8A5E12" opacity=".55"/>` + cols +
+    `<path d="M-168 -160 L0 -228 L168 -160 Z" fill="url(#dmg${n})" stroke="#7A5512" stroke-width="4"/><path d="M-120 -170 L0 -214 L120 -170 Z" fill="none" stroke="#FFF0B8" stroke-width="4" opacity=".6"/>` +
+    `<path d="M-60 -228 A60 46 0 0 1 60 -228 Z" fill="url(#dmg${n})" stroke="#7A5512" stroke-width="4"/><circle cx="0" cy="-280" r="7" fill="#FFF0B8" stroke="#7A5512" stroke-width="2"/></g>`;
+}
+function dmFigureSvg(fill, stroke) { // a faceless little figure, feet on 0,0, about 120 tall
+  const f = fill || "#E9E2D0", s = stroke || "#3A2A1A";
+  return `<circle cx="0" cy="-100" r="18" fill="${f}" stroke="${s}" stroke-width="4"/><path d="M-22 -78 Q0 -86 22 -78 L26 -30 L-26 -30 Z" fill="${f}" stroke="${s}" stroke-width="4" stroke-linejoin="round"/>` +
+    `<path d="M-12 -30 L-14 0 M12 -30 L14 0" stroke="${s}" stroke-width="9" stroke-linecap="round"/><path d="M-22 -72 L-34 -40 M22 -72 L34 -40" stroke="${s}" stroke-width="8" stroke-linecap="round"/>`;
+}
+function dmRoomSvg(n, w, h) { // a painted vaulted room, top-left at 0,0, w by h: red and ochre panels, white vine scrolls, gold trim
+  const pw = (w - 40) / 3, py = h * .42, ph = h * .5;
+  let panels = "";
+  for (let i = 0; i < 3; i++) {
+    const x = 20 + i * pw + 8, cx = x + (pw - 16) / 2;
+    panels += `<rect x="${x}" y="${py}" width="${pw - 16}" height="${ph}" fill="${i === 1 ? "#B5482F" : "#C9893A"}" stroke="#F0C75A" stroke-width="5"/>` +
+      `<path d="M${cx} ${py + ph - 14} C${cx - 30} ${py + ph * .7} ${cx + 30} ${py + ph * .5} ${cx} ${py + ph * .3} C${cx - 24} ${py + ph * .2} ${cx - 10} ${py + 14} ${cx + 12} ${py + 20}" stroke="#FFF6E0" stroke-width="4" fill="none" stroke-linecap="round"/>` +
+      `<circle cx="${cx - 18}" cy="${py + ph * .62}" r="7" fill="none" stroke="#FFF6E0" stroke-width="3"/><circle cx="${cx + 18}" cy="${py + ph * .42}" r="7" fill="none" stroke="#FFF6E0" stroke-width="3"/>`;
+  }
+  return `<path d="M0 ${h} L0 ${h * .32} Q${w / 2} ${-h * .18} ${w} ${h * .32} L${w} ${h} Z" fill="#E9D9B8" stroke="#F0C75A" stroke-width="8"/>` +
+    `<path d="M14 ${h * .34} Q${w / 2} ${-h * .1} ${w - 14} ${h * .34}" fill="none" stroke="#C9893A" stroke-width="10" opacity=".7"/>` +
+    `<path d="M20 ${py - 10} L${w - 20} ${py - 10}" stroke="#F0C75A" stroke-width="8"/>` + panels +
+    `<rect x="0" y="${h - 14}" width="${w}" height="14" fill="#8A6A40"/>`;
+}
 function prop(type, label) {
   const lab = label ? `<text x="200" y="380" text-anchor="middle" font-family="Inter" font-weight="800" font-size="40" fill="#F7F1E3">${label}</text>` : "";
   const P = {
@@ -1485,6 +1515,20 @@ function prop(type, label) {
         `<g class="fbpuff" opacity="0">${[[-120, 0], [120, 0], [-60, -110], [60, -120], [0, 90]].map(q => `<circle cx="${200 + q[0]}" cy="${250 + q[1]}" r="26" fill="#D8CFC0"/>`).join("")}</g>` +
         `<g class="fbdot" opacity="0"><circle cx="200" cy="150" r="92" fill="none" stroke="#F0C75A" stroke-width="6" stroke-dasharray="14 12"/><rect x="70" y="270" width="260" height="116" rx="16" fill="none" stroke="#F0C75A" stroke-width="6" stroke-dasharray="14 12"/><text x="200" y="185" text-anchor="middle" font-family="Inter" font-weight="900" font-size="100" fill="#F0C75A">?</text></g>` +
         `<g class="fbtag" opacity="0"><rect x="100" y="296" width="200" height="64" rx="32" fill="#E5534B" stroke="#FFFFFF" stroke-width="5"/><text x="200" y="340" text-anchor="middle" font-family="Inter" font-weight="900" font-size="38" fill="#FFFFFF">GONE!</text></g>`;
+    })(),
+    domushole: (() => { // hook prop (137.json): see the domus block in template.html. A hillside cut open: grass on top, a little faceless figure standing on it, and under the earth a buried golden painted room that glows from frame 1; shine on gold_cue; LOST FOR CENTURIES tag on lost_cue; on fall_cue a crack opens and the figure drops into the room, dust puffs and the room lights up
+      return `<defs><radialGradient id="dhgl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".8"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient><linearGradient id="dhe" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7A5636"/><stop offset="1" stop-color="#3E2A18"/></linearGradient><clipPath id="dhclip"><rect x="10" y="150" width="380" height="244" rx="26"/></clipPath></defs>` +
+        `<rect x="10" y="150" width="380" height="244" rx="26" fill="url(#dhe)" stroke="#2A1C10" stroke-width="5"/>` +
+        `<g clip-path="url(#dhclip)">${[[60, 200], [330, 210], [110, 370], [300, 372], [40, 300], [360, 300]].map(q => `<ellipse cx="${q[0]}" cy="${q[1]}" rx="16" ry="9" fill="#5E4026"/>`).join("")}` +
+        `<ellipse class="dhglow" cx="200" cy="300" rx="190" ry="110" fill="url(#dhgl)" opacity=".55"/>` +
+        `<g class="dhroom" transform="translate(80 236)">${dmRoomSvg("dh", 240, 140)}</g><rect class="dhdim" x="80" y="236" width="240" height="140" fill="#140E06" opacity=".35"/>` +
+        `<rect class="dhshine" x="-60" y="220" width="34" height="180" fill="#FFFFFF" opacity="0" transform="skewX(-18)"/>` +
+        `<path class="dhcrack" d="M200 150 L190 170 L208 186 L194 206 L204 226 L200 240" stroke="#140E06" stroke-width="10" fill="none" stroke-linejoin="round" opacity="0"/>` +
+        `<g class="dhpuff" opacity="0">${[[-30, 0], [30, 0], [0, -16], [-14, 14], [16, 14]].map(q => `<circle cx="${200 + q[0]}" cy="${360 + q[1]}" r="16" fill="#D8CFC0"/>`).join("")}</g></g>` +
+        `<path d="M10 154 Q100 136 200 146 Q300 156 390 140 L390 172 L10 172 Z" fill="#4E8A3A" stroke="#2E5A22" stroke-width="5"/>` +
+        `${[40, 90, 150, 250, 310, 360].map(x => `<path d="M${x} 150 l-6 -16 M${x} 150 l2 -18 M${x} 150 l8 -14" stroke="#6FB04E" stroke-width="4" stroke-linecap="round"/>`).join("")}` +
+        `<g class="dhboy"><g transform="scale(.62)">${dmFigureSvg()}</g></g>` +
+        `<g class="dhtag" opacity="0"><rect x="16" y="18" width="368" height="64" rx="32" fill="#E5534B" stroke="#FFFFFF" stroke-width="5"/><text x="200" y="61" text-anchor="middle" font-family="Inter" font-weight="900" font-size="28" fill="#FFFFFF">LOST FOR CENTURIES</text></g>`;
     })(),
     starclasp: (() => {
       // hook and loop prop (132.json): a gold chain ending in a clasp tag stamped with a tiny star mark and 750; a magnifier over the tag shows the star in a flattened hexagon with 00 CE; on star_cue the star flashes and the lens punches in; a WHO MADE IT? pill on made_cue
