@@ -283,7 +283,8 @@
      "s": "impact"
     }
    ],
-   "say": "Don't stop reading at 18K. Look closer: two more letters. GP."
+   "say": "Don't stop reading at 18K. Look closer: two more letters. GP.",
+   "hold": 0.4
   },
   {
    "type": "gpstamp",
@@ -347,7 +348,8 @@
     }
    ],
    "say": "GE, HGE and RGP too. A karat number, then letters, means plated.",
-   "top_cue": "karat"
+   "top_cue": "karat",
+   "hold": 0.7
   },
   {
    "type": "gpstamp",
