@@ -72,7 +72,7 @@ guide("leaving-saudi-arabia-with-gold", "Leaving Saudi Arabia With Gold: SAR 40,
     ["Husband", "6 g 21K ring and SAR 8,000 cash", money(_sa_husband, "SAR", 0), "No: below SAR 40,000"],
     ["Wife, not declaring", "The same jewellery", "First violation fine of 25%: " + money((_sa_wife_worn + _sa_wife_new) * 0.25, "SAR", 0), "Seized and fined, if no crime is suspected"],
 ], "Worked example: how the Saudi SAR 40,000 declaration applies to a family leaving with gold")}
-<p>The worn jewellery alone is worth {money(_sa_wife_worn, "SAR", 0)} at the example price, so the new necklace is what takes the wife over the line. At any 21K rate above about {money(40000 / 90, "SAR", 0)} a gram, the worn pieces alone reach SAR 40,000. Check the day's 21K rate before you fly rather than relying on the price you paid years ago; our page on the <a href="/guides/gold-rate-in-riyadh-today/">gold rate in Riyadh</a> explains how the city's jewellers set their board rates.</p>
+<p>The worn jewellery alone is worth {money(_sa_wife_worn, "SAR", 0)} at the example price, so the new necklace is what takes the wife over the line. At any 21K rate above about {money(40000 / 90, "SAR", 0)} a gram, the worn pieces alone reach SAR 40,000. Check the day's 21K rate before you fly rather than relying on the price you paid years ago; our page on the <a href="/guides/gold-rate-in-riyadh-today/">gold rate in Riyadh</a> explains how the city's jewellers set their board rates, and the <a href="/guides/gold-rate-in-jeddah-today/">gold rate in Jeddah</a> compares a souq bill with a showroom bill.</p>
 
 <h2>Where you land: one line per country</h2>
 <p>Saudi customs only checks that you declare. What you pay depends on the country you fly to:</p>
@@ -86,6 +86,7 @@ guide("leaving-saudi-arabia-with-gold", "Leaving Saudi Arabia With Gold: SAR 40,
 <li><strong>Kenya:</strong> jewellery you already own and wear pays no duty; new jewellery above the passenger allowance pays 25% import duty and 16% VAT, and gold bars are declared. See <a href="/guides/bringing-gold-to-kenya/">bringing gold to Kenya</a>, and <a href="/guides/gold-rate-in-nairobi-today/">gold rate in Nairobi today</a> for how shops there price gold.</li>
 <li><strong>Indonesia:</strong> gold bought here shares each passenger's USD 500 duty-free allowance, and above it pays 10% import duty plus VAT; umrah travellers get no larger allowance. See <a href="/guides/bringing-gold-to-indonesia/">bringing gold to Indonesia</a>.</li>
 <li><strong>United Arab Emirates:</strong> declare gold and cash over AED 60,000 on arrival or departure. See <a href="/guides/dubai-gold-customs-allowance/">the UAE gold customs rule</a>.</li>
+<li><strong>Qatar, by road or air:</strong> declare gold, precious stones and cash worth QAR 50,000 or more on arrival. See <a href="/guides/leaving-qatar-with-gold/">the Qatar declaration rule</a>.</li>
 </ul>
 
 <h2>Coming back into Saudi Arabia</h2>

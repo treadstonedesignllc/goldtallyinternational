@@ -78,7 +78,7 @@ guide("how-to-pay-tax-on-selling-gold-in-the-uk", "Do You Pay Tax on Gold in the
     ["Sovereign minted before 1837", "Not legal tender, so a chattel", "Taxable, but can qualify for the chattels exemption"],
     ["Krugerrand and other non sterling coins", "Chargeable asset; chattels exemption does not apply", "Taxable"],
 ], "How HMRC treats gold coins for capital gains tax")}
-<p>The point about foreign coins matters. Under section 262(6)(b) of the same Act, the £6,000 chattels exemption does not apply to coins that are non sterling currency, so a gain on a single Krugerrand can be taxable however small its value. Our guide to <a href="/guides/how-to-buy-gold-coins/">bullion coins</a> lists the main coins and their gold content.</p>
+<p>The point about foreign coins matters. Under section 262(6)(b) of the same Act, the £6,000 chattels exemption does not apply to coins that are non sterling currency, so a gain on a single Krugerrand can be taxable however small its value; <a href="/guides/how-to-buy-krugerrands/">how to buy Krugerrands</a> sets out the Royal Mint's VAT and capital gains position on the coin. Our guide to <a href="/guides/how-to-buy-gold-coins/">bullion coins</a> lists the main coins and their gold content.</p>
 
 <h2>How jewellery is taxed</h2>
 <p>GOV.UK lists jewellery, paintings, antiques, coins and stamps, and sets of things among the personal possessions on which you may pay capital gains tax when you sell one for £6,000 or more. HMRC's helpsheet HS293 and the GOV.UK personal possessions pages set out the rules for each item:</p>

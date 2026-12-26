@@ -92,6 +92,9 @@ guide("leaving-oman-with-gold", "Leaving Oman With Gold: The OMR 6,000 Declarati
 <li><strong>Philippines:</strong> only PHP 10,000 of new goods enters tax free, and every piece needs a true fineness stamp. See <a href="/guides/bringing-gold-to-the-philippines/">bringing gold to the Philippines</a>.</li>
 <li><strong>United Arab Emirates, by road or air:</strong> declare gold and cash over AED 60,000 on arrival. See <a href="/guides/dubai-gold-customs-allowance/">the UAE gold customs rule</a>.</li>
 <li><strong>Saudi Arabia:</strong> declare gold, worn jewellery included, and cash worth SAR 40,000 or more. See <a href="/guides/leaving-saudi-arabia-with-gold/">the Saudi declaration rule</a>.</li>
+<li><strong>Qatar, by road or air:</strong> declare gold, precious stones and cash worth QAR 50,000 or more on arrival. See <a href="/guides/leaving-qatar-with-gold/">the Qatar declaration rule</a>.</li>
+<li><strong>Kenya:</strong> jewellery you already own and wear pays no duty; new jewellery above the passenger allowance pays 25% import duty and 16% VAT, and gold bars are declared. See <a href="/guides/bringing-gold-to-kenya/">bringing gold to Kenya</a>.</li>
+<li><strong>Indonesia:</strong> gold bought abroad shares each passenger's USD 500 duty-free allowance, and above it pays 10% import duty plus VAT. See <a href="/guides/bringing-gold-to-indonesia/">bringing gold to Indonesia</a>.</li>
 </ul>
 
 <h2>Coming back into Oman</h2>

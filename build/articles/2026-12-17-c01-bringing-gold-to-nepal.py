@@ -23,7 +23,7 @@ guide("bringing-gold-to-nepal", "How Much Gold Can I Bring to Nepal? Customs Lim
 <p>The Department's answers say only that duty is paid at the prevailing rate; they publish no rupee figure per 10 grams. When the Department's 2082 baggage notice came out, Onlinekhabar reported (13 June 2025) that under Schedule 4 of the Customs Duty Act, 2081, the first 50 grams above the allowance pay the prevailing rate and the next 50 grams pay that rate plus an extra 3% customs duty. The rate is set each year in the budget: the 2083/84 budget, presented in May 2026, raised the customs duty on gold imports from 10% to 20%, as reported by NEPSE Trading on 31 May 2026. Ask the customs officer for the amount on your gold before you pay, and keep the receipt.</p>
 
 <h2>Worked example: a family returning from Doha</h2>
-<p>A woman returns from Qatar wearing a 40 gram necklace and carrying 30 grams of bangles, 70 grams in all. Her husband wears a 30 gram chain.</p>
+<p>A woman returns from Qatar wearing a 40 gram necklace and carrying 30 grams of bangles, 70 grams in all. Her husband wears a 30 gram chain. Leaving Doha, each of them declares only if their gold, precious stones and cash together reach QAR 50,000 (see <a href="/guides/leaving-qatar-with-gold/">leaving Qatar with gold</a>).</p>
 {tbl(["Passenger", "Gold jewellery", "Duty free", "With duty", "Result"], [
     ["Woman", "70 g (6.00 tola)", "50 g", "20 g", "Declare; pay duty on 20 g"],
     ["Man", "30 g (2.57 tola)", "25 g", "5 g", "Declare; pay duty on 5 g"],
