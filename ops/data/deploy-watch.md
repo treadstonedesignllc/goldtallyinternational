@@ -6,3 +6,4 @@ Daily at 13:47 Dhaka the live sitemap is compared with the repo. An ALARM line m
 - 2026-12-23T08:38Z ok: live site matches 2026-12-23T12:04:20+06:00
 - 2026-12-24T08:40Z ok: live site matches 2026-12-24T11:03:09+06:00
 - 2026-12-25T08:37Z ok: live site matches 2026-12-25T11:01:24+06:00
+- 2026-12-26T11:13Z ALARM: live site is stale (live sitemap matches the commit of 2026-12-25T11:01:24+06:00); the daily deploy did not publish. CEO: check Netlify deploys today.
