@@ -1,1 +1,324 @@
-{}
+{
+ "id": "sample-139",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "music": "upbeat",
+ "title": "Ireland's crown jewels vanished from a locked safe",
+ "lesson": "In July 1907 the Irish Crown Jewels, a diamond star with an emerald shamrock and ruby cross plus five gold collars, were found missing from an unforced safe at Dublin Castle, four days before King Edward VII's visit; the safe sat in a library because it was too big for the strong-room door, and the jewels have never been found.",
+ "surprise": "The safe holding Ireland's crown jewels was too big to fit through the strong-room door, so it stood in a library, and it was opened without being forced.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "museum",
+   "wall": false,
+   "plain": true,
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.2,
+   "title": "Gone four days before the King came.",
+   "highlight": [
+    "Gone",
+    "King"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "prop": {
+    "type": "dublinsafe",
+    "pos": "left",
+    "size": 560,
+    "left": 10,
+    "top": 560,
+    "four_cue": "Four",
+    "gone_cue": "gone!"
+   },
+   "sfx": [
+    {
+     "at": "Four",
+     "s": "whoosh"
+    },
+    {
+     "at": "King",
+     "s": "riser"
+    },
+    {
+     "at": "gone!",
+     "s": "impact"
+    }
+   ],
+   "say": "Four days before the King arrived, Ireland's crown jewels were gone!"
+  },
+  {
+   "type": "dublin",
+   "mode": "ask",
+   "title": "Who took them?",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "think",
+    "emote": "question"
+   },
+   "who_cue": "who",
+   "year_cue": "1907.",
+   "sfx": [
+    {
+     "at": "who",
+     "s": "pop"
+    },
+    {
+     "at": "1907.",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "So who took them? Let's go back to 1907."
+  },
+  {
+   "type": "dublin",
+   "mode": "jewels",
+   "title": "The jewels in the safe",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "castle_cue": "Dublin",
+   "star_cue": "star",
+   "dia_cue": "Brazilian",
+   "em_cue": "shamrock",
+   "ruby_cue": "cross",
+   "col_cue": "five",
+   "sfx": [
+    {
+     "at": "Dublin",
+     "s": "whoosh"
+    },
+    {
+     "at": "star",
+     "s": "impact"
+    },
+    {
+     "at": "Brazilian",
+     "s": "ding"
+    },
+    {
+     "at": "shamrock",
+     "s": "pop"
+    },
+    {
+     "at": "cross",
+     "s": "pop"
+    },
+    {
+     "at": "five",
+     "s": "coin"
+    }
+   ],
+   "hold": 0.2,
+   "say": "Dublin Castle. In a safe: a star of Brazilian diamonds, a shamrock of emeralds, a cross of rubies, and five gold collars."
+  },
+  {
+   "type": "dublin",
+   "mode": "door",
+   "title": "The strong room",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "big_cue": "big",
+   "lib_cue": "library.",
+   "sfx": [
+    {
+     "at": "odd",
+     "s": "whoosh"
+    },
+    {
+     "at": "big",
+     "s": "impact"
+    },
+    {
+     "at": "library.",
+     "s": "ding"
+    }
+   ],
+   "hold": 0.2,
+   "say": "Here's the odd part. The safe was too big to fit through the strong room door. So it sat in a library."
+  },
+  {
+   "type": "dublin",
+   "mode": "empty",
+   "title": "The safe is opened",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "point"
+   },
+   "date_cue": "sixth",
+   "open_cue": "unlocked.",
+   "empty_cue": "empty.",
+   "sfx": [
+    {
+     "at": "sixth",
+     "s": "pop"
+    },
+    {
+     "at": "unlocked.",
+     "s": "whoosh2"
+    },
+    {
+     "at": "empty.",
+     "s": "impact"
+    }
+   ],
+   "hold": 0.2,
+   "say": "Then, on the sixth of July, the safe was found unlocked. The boxes inside were empty."
+  },
+  {
+   "type": "dublin",
+   "mode": "keys",
+   "title": "Here's the twist",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "force_cue": "forced.",
+   "keys_cue": "keys",
+   "man_cue": "man,",
+   "keep_cue": "keeper,",
+   "name_cue": "Vicars.",
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "riser"
+    },
+    {
+     "at": "forced.",
+     "s": "impact"
+    },
+    {
+     "at": "keys",
+     "s": "coin"
+    },
+    {
+     "at": "man,",
+     "s": "whoosh"
+    },
+    {
+     "at": "Vicars.",
+     "s": "ding"
+    }
+   ],
+   "hold": 0.3,
+   "say": "Here's the twist. The lock wasn't forced. And both keys were kept by one man, the keeper, Sir Arthur Vicars."
+  },
+  {
+   "type": "dublin",
+   "mode": "after",
+   "title": "What happened next",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "post_cue": "post.",
+   "reward_cue": "thousand",
+   "claim_cue": "claimed.",
+   "sfx": [
+    {
+     "at": "post.",
+     "s": "impact"
+    },
+    {
+     "at": "thousand",
+     "s": "whoosh"
+    },
+    {
+     "at": "claimed.",
+     "s": "impact"
+    }
+   ],
+   "hold": 0.2,
+   "say": "He lost his post. A thousand pound reward was offered. It's never been claimed."
+  },
+  {
+   "type": "dublin",
+   "mode": "payoff",
+   "title": "Where are they now?",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer",
+    "emote": "idea"
+   },
+   "year_cue": "2007,",
+   "back_cue": "back",
+   "jewels_cue": "jewels?",
+   "never_cue": "never",
+   "sfx": [
+    {
+     "at": "2007,",
+     "s": "whoosh"
+    },
+    {
+     "at": "back",
+     "s": "ding"
+    },
+    {
+     "at": "jewels?",
+     "s": "pop"
+    },
+    {
+     "at": "never",
+     "s": "impact"
+    }
+   ],
+   "hold": 0.4,
+   "say": "In 2007, the safe went back to Dublin Castle. The jewels? They've never been found."
+  },
+  {
+   "type": "end",
+   "line": "The jewels that never came back",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Four days before King Edward VII arrived in 1907, Ireland's crown jewels were gone.\n\nThey were kept in a safe at Dublin Castle: a star of Brazilian diamonds with a shamrock of emeralds and a cross of rubies, a diamond badge, and five gold collars of the Knights of St Patrick. The safe was too big to fit through the strong-room door, so it stood in a library.\n\nOn 6 July 1907 the safe was found unlocked and the boxes inside were empty. The lock had not been forced, and both keys were kept by Sir Arthur Vicars, the keeper of the jewels. He lost his post. A £1,000 reward was offered and has never been claimed. The safe returned to Dublin Castle in 2007. The jewels have never been found.\n\nWhere do you think they went? Tell us in the comments.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#crownjewels",
+  "#ireland",
+  "#dublin",
+  "#history",
+  "#unsolved"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-insure-gold/?utm_source=instagram&utm_medium=social&utm_campaign=tally-irish-crown-jewels",
+ "sources": [
+  "National Archives of Ireland, Crown Jewels topic page (opened 2026-12-26 via search then fetch): kept 'in the Office of Arms in the Bedford Tower in Dublin Castle'; 'Brazilian diamonds with eight star-points with a central shamrock made of emeralds and a cross of rubies'; 'the door of the strong-room was too low and too narrow to admit the safe'; 'the safe was placed in the Library'; 'The messenger found the safe unlocked'; boxes found 'to be empty'; 'The safe was found not to have been forced and no duplicate keys had been used'; 'the only keys [two in number] to the safe were held by Vicars'; 'his services as Ulster King of Arms were no longer required'; 'A reward of £1,000 was offered' '(the reward remains unclaimed!)'. https://nationalarchives.ie/topics/crown_jewels",
+  "Dublin Castle (OPW), The theft of the Irish Crown Jewels, Jennifer Duffy (opened 2026-12-26): 'The jewels were discovered to be missing on 6 July 1907.'; 'five gold jewel-encrusted collars'; 'two keys to the safe, both of which were in Vicars' keeping.'; 'Vicars lost his post'; 'The jewels have never been recovered'. https://dublincastle.ie/the-theft-of-the-irish-crown-jewels/",
+  "Wikipedia, Irish Crown Jewels (opened 2026-12-26): 'discovered to be missing on 6 July 1907, four days before the start of a visit by King Edward VII and Queen Alexandra'; 'The new safe was too large for the doorway to the strongroom'; 'The theft has never been solved, and the items have never been recovered.' https://en.wikipedia.org/wiki/Irish_Crown_Jewels",
+  "The Irish Times, Safe for crown jewels returned, 3 Jan 2008 (opened 2026-12-26): 'just four days before the State visit of King Edward VII and Queen Alexandra on July 10th, 1907'; 'the strong-room's two-ton steel door was too small to allow the squat, square safe inside'; 'the return to Dublin Castle of the safe'; 'last month transferred to the Garda Museum at the Record Tower in Dublin Castle'. https://www.irishtimes.com/news/safe-for-crown-jewels-returned-1.925154",
+  "National Geographic, Why the case of Ireland's missing crown jewels remains unsolved (opened 2026-12-26, cross-check): 'The thieves apparently hadn't forced it open'; 'Vicars lost his position at Dublin Castle'. https://www.nationalgeographic.com/culture/article/ireland-crown-jewels-heist-unsolved-mystery",
+  "Note: no value is given in the voice (National Archives £33,000 vs National Geographic up to £50,000). The voice says 'were gone' and 'found unlocked' because only the discovery date (6 July) is known, not the moment of the theft. No suspect is named; Vicars is shown only as the keeper who held both keys and lost his post (sources differ on resigned vs dismissed, so 'lost his post'). The £1,000 reward appears only on the National Archives page."
+ ]
+}

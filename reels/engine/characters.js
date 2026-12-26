@@ -1233,6 +1233,47 @@ function hcCrownSvg(id) {
 }
 // Empress Eugenie's crown (134.json): a generic drawing of a gold crown with eight eagles around the band, arches set with diamonds, emeralds on the band and an orb and cross on top. Not a likeness of the real piece's details.
 // Base centre at 0,0, about 270 wide and 300 tall. bend (0 to 1) crushes it: the arches lean and flatten, the band dents. id makes the gradient ids unique
+// ---------- dublin (139.json): generic drawings for the Irish Crown Jewels theft, 1907. No real likenesses: an eight-point star of diamonds with an emerald shamrock on a ruby cross (National Archives of Ireland description), a generic Victorian safe, a key ring, a faceless keeper silhouette.
+function dbStarSvg(id) { // eight-point star, greater and lesser points, radius about 100, centred at 0,0
+  const g = "dbsg" + id, r = "dbsr" + id;
+  let pts = [];
+  for (let k = 0; k < 16; k++) { const a = k * Math.PI / 8 - Math.PI / 2, R = k % 2 ? 34 : (k % 4 === 0 ? 102 : 74); pts.push((R * Math.cos(a)).toFixed(1) + " " + (R * Math.sin(a)).toFixed(1)); }
+  let dots = "";
+  for (let k = 0; k < 8; k++) { const a = k * Math.PI / 4 - Math.PI / 2, L = k % 2 ? 60 : 82; for (let j = 1; j <= 3; j++) { const d = 30 + (L - 30) * j / 3.3; dots += '<circle cx="' + (d * Math.cos(a)).toFixed(1) + '" cy="' + (d * Math.sin(a)).toFixed(1) + '" r="' + (6 - j).toFixed(1) + '" fill="#FFFFFF" stroke="#8FA3B8" stroke-width="1.5"/>'; } }
+  return '<defs><linearGradient id="' + g + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".5" stop-color="#DDE7F0"/><stop offset="1" stop-color="#A9BACB"/></linearGradient><radialGradient id="' + r + '" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".6" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></radialGradient></defs>' +
+    '<path class="dbrays" d="M' + pts.join(" L") + ' Z" fill="url(#' + g + ')" stroke="#5E6E80" stroke-width="4" stroke-linejoin="round"/>' + dots +
+    '<circle r="44" fill="url(#' + r + ')" stroke="#7A5514" stroke-width="4"/><circle r="34" fill="#FFFFFF" stroke="#C9A24A" stroke-width="2"/>' +
+    '<g class="dbruby"><path d="M-24 -24 L24 24 M24 -24 L-24 24" stroke="#C8102E" stroke-width="12" stroke-linecap="round"/><path d="M-24 -24 L24 24 M24 -24 L-24 24" stroke="#FF6E7E" stroke-width="3" stroke-linecap="round" opacity=".7"/></g>' +
+    '<g class="dbem"><path d="M0 4 Q3 18 9 26" stroke="#1E7A44" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="0" cy="-11" r="10" fill="#1FA35E" stroke="#0E5A30" stroke-width="2.5"/><circle cx="-10" cy="3" r="10" fill="#1FA35E" stroke="#0E5A30" stroke-width="2.5"/><circle cx="10" cy="3" r="10" fill="#1FA35E" stroke="#0E5A30" stroke-width="2.5"/><circle cx="-3" cy="-14" r="3" fill="#B8FFD6" opacity=".8"/></g>';
+}
+function dbCollarSvg() { // a gold knight's collar: a U of gold links with a small badge, about 120 wide, centred at 0,0
+  let l = "";
+  for (let k = 0; k <= 10; k++) { const a = Math.PI * k / 10, x = -52 * Math.cos(a), y = -40 + 62 * Math.sin(a); l += '<ellipse cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" rx="9" ry="7" fill="#F0C75A" stroke="#7A5514" stroke-width="3"/>'; }
+  return l + '<circle cx="0" cy="36" r="14" fill="#F0C75A" stroke="#7A5514" stroke-width="3"/><circle cx="0" cy="36" r="6" fill="#1FA35E"/>';
+}
+function dbSafeSvg(id, inner) { // generic Victorian safe, 240 wide, 280 tall, bottom centre at 0,0. Door is class dbdoor (hinge at x -112), interior is class dbinside
+  return '<rect x="-120" y="-292" width="240" height="282" rx="12" fill="#2F4A3C" stroke="#122019" stroke-width="7"/>' +
+    '<rect x="-100" y="-10" width="30" height="12" rx="3" fill="#122019"/><rect x="70" y="-10" width="30" height="12" rx="3" fill="#122019"/>' +
+    '<g class="dbinside"><rect x="-104" y="-276" width="208" height="250" rx="6" fill="#5A101C" stroke="#122019" stroke-width="4"/><path d="M-104 -150 L104 -150" stroke="#3A0A12" stroke-width="8"/>' + (inner || "") + '</g>' +
+    '<g class="dbdoor"><rect x="-112" y="-284" width="224" height="266" rx="8" fill="#355543" stroke="#122019" stroke-width="5"/>' +
+    '<rect x="-94" y="-266" width="188" height="230" rx="6" fill="none" stroke="#F0C75A" stroke-width="3" opacity=".85"/><rect x="-84" y="-256" width="168" height="210" rx="4" fill="none" stroke="#F0C75A" stroke-width="1.5" opacity=".6"/>' +
+    '<circle cx="0" cy="-170" r="34" fill="#C9CED6" stroke="#3A3F47" stroke-width="5"/><circle cx="0" cy="-170" r="12" fill="#3A3F47"/>' + Array.from({ length: 12 }, (_, k) => { const a = k * Math.PI / 6; return '<path d="M' + (24 * Math.sin(a)).toFixed(1) + ' ' + (-170 - 24 * Math.cos(a)).toFixed(1) + ' L' + (30 * Math.sin(a)).toFixed(1) + ' ' + (-170 - 30 * Math.cos(a)).toFixed(1) + '" stroke="#3A3F47" stroke-width="3"/>'; }).join("") +
+    '<path d="M-10 -100 L-10 -76 M10 -100 L10 -76" stroke="#F0C75A" stroke-width="7" stroke-linecap="round"/><rect x="-24" y="-82" width="48" height="12" rx="6" fill="#F0C75A" stroke="#7A5514" stroke-width="2"/>' +
+    '<path d="M-14 -126 L14 -126 L8 -114 L-8 -114 Z" fill="#1B120C"/><circle cx="0" cy="-130" r="7" fill="#1B120C"/></g>';
+}
+function dbBoxSvg(open) { // small velvet jewel case, 90 wide, bottom centre at 0,0
+  return '<rect x="-45" y="-34" width="90" height="34" rx="5" fill="#1F3A68" stroke="#0E1E3A" stroke-width="3"/><rect x="-37" y="-28" width="74" height="22" rx="4" fill="#E8D9B8"/>' +
+    (open ? '<path d="M-45 -34 L-40 -78 L40 -78 L45 -34 Z" fill="#1F3A68" stroke="#0E1E3A" stroke-width="3"/><path d="M-36 -40 L-32 -70 L32 -70 L36 -40 Z" fill="#E8D9B8" opacity=".7"/>' : '<rect x="-45" y="-48" width="90" height="16" rx="5" fill="#1F3A68" stroke="#0E1E3A" stroke-width="3"/>');
+}
+function dbKeysSvg() { // a ring with two old keys hanging, ring centre at 0,0
+  const key = (r) => '<g transform="rotate(' + r + ')"><circle cx="0" cy="48" r="14" fill="none" stroke="#F0C75A" stroke-width="7"/><path d="M0 62 L0 140" stroke="#F0C75A" stroke-width="9" stroke-linecap="round"/><path d="M0 120 L18 120 L18 130 M0 136 L14 136" stroke="#F0C75A" stroke-width="8" stroke-linecap="square"/><path d="M0 62 L0 140" stroke="#7A5514" stroke-width="2" opacity=".5"/></g>';
+  return '<circle r="30" fill="none" stroke="#C9CED6" stroke-width="7"/>' + key(18) + key(-18);
+}
+function dbKeeperSvg() { // faceless navy silhouette with a top hat, feet at 0,0, about 300 tall
+  return '<rect x="-30" y="-312" width="60" height="58" rx="6" fill="#1B2A44"/><rect x="-46" y="-258" width="92" height="10" rx="5" fill="#1B2A44"/>' +
+    '<circle cx="0" cy="-222" r="32" fill="#2A3E62"/><path d="M-56 -180 Q0 -198 56 -180 L66 -40 L-66 -40 Z" fill="#2A3E62"/><path d="M-12 -186 L0 -150 L12 -186 Z" fill="#FFFFFF" opacity=".85"/>' +
+    '<path d="M-40 -40 L-36 0 L-10 0 L-6 -40 M6 -40 L10 0 L36 0 L40 -40" fill="#1B2A44"/>';
+}
 function egCrownSvg(id, bend) {
   const b = bend || 0, g = "egg" + id, d = "egd" + id;
   const topX = 46 * b, topY = -206 + 74 * b;
@@ -1490,6 +1531,17 @@ function prop(type, label) {
         `<g class="grroom"><g transform="translate(200 238) scale(.74)">${csRoomSvg(n, { gold: true, red: true })}<g clip-path="url(#grclip)"><rect class="grshine" x="-80" y="-220" width="50" height="360" fill="#FFFFFF" opacity=".3" transform="skewX(-18)"/></g></g></g>` +
         `<g class="grcrate" opacity="0"><g transform="translate(200 250)">${csCrate(190)}</g></g>` +
         `<g class="grtag" opacity="0"><rect x="80" y="330" width="240" height="60" rx="30" fill="#F0C75A" stroke="#7A5210" stroke-width="5"/><text x="200" y="371" text-anchor="middle" font-family="Inter" font-weight="900" font-size="30" fill="#1B120C">PACKS AWAY</text></g>`;
+    })(),
+    dublinsafe: (() => { // hook prop (139.json): see the dublin block in template.html. A generic Victorian safe stands open from frame 1, an eight-point diamond star (dbStarSvg) glowing on its red velvet; a 4 DAYS TO GO tag on four_cue; on gone_cue the star blinks out to a dotted outline with a ?, the glow dies and a VANISHED! tag replaces the countdown
+      const st = `<g class="dsstar"><g transform="translate(0 -214) scale(.56)">${dbStarSvg("pds")}</g></g>` +
+        `<g class="dsdot" opacity="0"><circle cx="0" cy="-214" r="56" fill="none" stroke="#F0C75A" stroke-width="5" stroke-dasharray="11 9"/><text x="0" y="-196" text-anchor="middle" font-family="Inter" font-weight="900" font-size="54" fill="#F0C75A">?</text></g>` +
+        `<g transform="translate(-50 -30)">${dbBoxSvg(false)}</g><g transform="translate(50 -30)">${dbBoxSvg(false)}</g>`;
+      return `<defs><radialGradient id="dsgl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".75"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
+        `<ellipse class="dsglow" cx="200" cy="200" rx="200" ry="180" fill="url(#dsgl)" opacity=".6"/>` +
+        `<path d="M10 392 L390 392" stroke="#5A4A3A" stroke-width="6" stroke-linecap="round" opacity=".7"/>` +
+        `<g class="dssafe" transform="translate(200 392) scale(1.02)">${dbSafeSvg("pds", st)}</g>` +
+        `<g class="dscal" opacity="0"><rect x="70" y="8" width="260" height="62" rx="31" fill="#FFFFFF" stroke="#1B120C" stroke-width="5"/><text x="200" y="51" text-anchor="middle" font-family="Inter" font-weight="900" font-size="32" fill="#1B120C">4 DAYS TO GO</text></g>` +
+        `<g class="dstag" opacity="0"><rect x="80" y="8" width="240" height="62" rx="31" fill="#E5534B" stroke="#FFFFFF" stroke-width="5"/><text x="200" y="51" text-anchor="middle" font-family="Inter" font-weight="900" font-size="34" fill="#FFFFFF">VANISHED!</text></g>`;
     })(),
     louvrecrown: (() => { // hook prop (134.json): see the louvre block in template.html. A gold crown (egCrownSvg) on a red cushion in a glass case from frame 1; on stole_cue a hole cracks in the glass and the crown lifts out through it; on drop_cue it falls to the floor, lands bent (egCrownSvg bend 1), dust puffs and a DROPPED! tag pops
       const n = "plc";
