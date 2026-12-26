@@ -738,5 +738,60 @@
     "integration": "cmxkd9hku15xwmx075b5s5dow"
    }
   ]
+ },
+ "https://www.goldtallyinternational.com/guides/how-to-set-a-gold-price-alert/|c": {
+  "when_dhaka": "2026-12-27 07:30",
+  "board": "gold-basics",
+  "title": "How to set a gold price alert, step by step",
+  "postiz": [
+   {
+    "postId": "cmy4nasn908afll08h9lkqjpp",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/how-to-pay-zakat-on-gold-business-stock/|b": {
+  "when_dhaka": "2026-12-27 11:30",
+  "board": "zakat-on-gold",
+  "title": "Zakat on jewellery shop stock: how to work it out",
+  "postiz": [
+   {
+    "postId": "cmy4naupx08uan0069xqw0wd2",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/troy-ounce-vs-ounce/|b": {
+  "when_dhaka": "2026-12-27 15:30",
+  "board": "gold-facts",
+  "title": "Troy Ounce vs Ounce: How Many Grams in a Troy Ounce?",
+  "postiz": [
+   {
+    "postId": "cmy4nax0z08agll089sj59rxl",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-bangladesh/|c": {
+  "when_dhaka": "2026-12-27 19:30",
+  "board": "gold-buying-guide",
+  "title": "How to Buy Gold in Bangladesh: 22K Rate per Vori and VAT",
+  "postiz": [
+   {
+    "postId": "cmy4naz1102hkmn07efowyani",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/18k-vs-14k-gold/|b": {
+  "when_dhaka": "2026-12-27 23:30",
+  "board": "gold-jewellery-guide",
+  "title": "18K vs 14K gold: price, durability and colour",
+  "postiz": [
+   {
+    "postId": "cmy4nb11c08ahll0800pxpzmo",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
  }
 }
