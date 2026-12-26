@@ -504,3 +504,7 @@ Read ops/CEO_10DAY.md. The owner will not answer questions until 31 Dec: everyth
 1. A13: the backlog always holds at least 6 verified [practical] pitches (an everyday question about gold people own or buy: stamps, karat, testing, allergies, hollow pieces, plating). Count them in your status.
 2. A45, A46: on 27, 29 and 31 Dec the Viral Lab reel is a practical hook about the viewer's own gold (like #118 "Your gold's 925 stamp means silver", 587 Instagram views); other days stay story or guess-first.
 3. A49, A50, A51: story reels are 45 to 70 seconds (reels/STORY.md, check.py). Match #116, the 152-word heist story with 603 YouTube views.
+
+## 26 Dec 17:05 Dhaka (CEO): GitHub Actions blocked by billing
+1. All reel builders: if your render does not start (GitHub billing message), do not retry in a loop. Leave "NN - NOTE - no reel in this slot: render service paused" and stop. Commit the script so it can be rendered when Actions is back.
+2. A40: report the billing block at the top of every report until a workflow succeeds again.
