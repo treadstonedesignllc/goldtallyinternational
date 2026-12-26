@@ -61,6 +61,9 @@ guide("how-to-buy-gold-in-hong-kong", "How to buy gold in Hong Kong: marks, tael
 <h2>Is there tax on gold in Hong Kong?</h2>
 <p>According to the Hong Kong government, Hong Kong has no sales tax, VAT, capital gains tax, dividend tax or estate tax. A shop's price therefore carries no sales tax line. If you are taking gold out of Hong Kong, the rules that matter are those of the place you are going to, which may charge duty or ask you to declare it on arrival. Our guide on <a href="/guides/how-to-declare-gold-at-customs/">how to declare gold at customs</a> explains how to check them. Japan, for example, requires a declaration for gold bullion over 1 kg: see <a href="/guides/how-to-buy-gold-in-japan/">how to buy gold in Japan</a>.</p>
 
+<h2>Large purchases: the HK$120,000 dealer rule</h2>
+<p>Since 1 April 2023, Hong Kong has run a registration regime for dealers in precious metals and stones under the Anti-Money Laundering and Counter-Terrorist Financing Ordinance (Cap. 615). According to Hong Kong Customs, a business that makes or receives payments in transactions with a total value of HK$120,000 or more in Hong Kong must register with the Commissioner of Customs and Excise, and only a Category B registrant may carry out a cash transaction of HK$120,000 or more. A dealer that breaks these rules faces a fine of up to HK$100,000 and six months in prison. If you plan to pay HK$120,000 or more, especially in cash, expect a registered dealer to ask for identity documents and records, and confirm that the shop is registered before you pay. Customs keeps the register at www.drs.customs.gov.hk.</p>
+
 <h2>Jewellery, bars or coins?</h2>
 <p>Jewellery costs more than its gold value because of design and labour, and a buyer will usually pay you only for the gold when you sell. Bars carry a smaller premium over the gold value. Compare any quote with the gold value for the same weight and fineness on the same day, and ask what the shop would pay to buy the same item back. Our guides to <a href="/guides/how-to-buy-physical-gold/">buying physical gold</a>, the <a href="/guides/gold-premium-over-spot/">premium over spot</a> and <a href="/guides/how-to-buy-gold-bars/">buying gold bars</a> explain the trade offs. For a personal investment decision, speak to a licensed adviser.</p>''',
       faqs=[("What does 足金 mean on gold in Hong Kong?", "足金 (Chuk Kam) means the gold is at least 999 parts per thousand pure, under the Trade Descriptions (Marking) (Gold and Gold Alloy) Order, Cap. 362A."),
@@ -69,11 +72,13 @@ guide("how-to-buy-gold-in-hong-kong", "How to buy gold in Hong Kong: marks, tael
             ("What should a Hong Kong gold receipt show?", "The shop's name and address, the price, the date, the mark and the fineness it stands for, and for a piece that is 999 or finer, its weight."),
             ("Is 18K gold in Hong Kong the same as 18K elsewhere?", "Yes. Hong Kong sets 18 carat at a minimum of 750 parts per thousand, the same 75% standard used in most countries.")],
       tools=[("/gold-price/hkd/", "Gold price in Hong Kong"), ("/tools/gold-unit-converter/", "Gold Unit Converter"), ("/tools/gold-value-calculator/", "Gold Value Calculator")],
-      keyfigs=[("足金 (Chuk Kam)", "999 or more"), ("1 troy tael", "37.429 g"), ("Sales tax or VAT", "none")],
-      howto=_hk_steps, date="2026-12-12", cat="howto",
+      keyfigs=[("足金 (Chuk Kam)", "999 or more"), ("1 troy tael", "37.429 g"), ("Sales tax or VAT", "none"), ("Dealer registration threshold", "HK$120,000")],
+      howto=_hk_steps, date="2026-12-12", updated="2026-12-26", cat="howto",
       sources=[("Hong Kong Trade Descriptions (Marking) (Gold and Gold Alloy) Order, Cap. 362A (WIPO Lex)", "https://www.wipo.int/wipolex/en/text/187038"),
                ("Hong Kong Customs and Excise Department: Tips for buying precious accessories (Customs Newsletter, September 2024)", "https://www.customs.gov.hk/hcms/filemanager/common/customs_newsletter/issue_71/en/article/21/"),
                ("Hong Kong Customs and Excise Department: Weights and measures", "https://www.customs.gov.hk/en/service-enforcement-information/consumer-protection/weights-measures/index.html"),
                ("Chinese Gold and Silver Exchange Society: Trading method (1 troy tael = 37.429 g)", "https://cgse.com.hk/chines/en/node/12"),
                ("Hong Kong government (HK Engage): Low tax advantage", "https://www.hkengage.gov.hk/en/why-hk/work/low-tax-advantage"),
-               ("Hong Kong Tourism Board: Shopping tips", "https://www.discoverhongkong.com/eng/shop/qts-scheme/shopping-tips.jsp")])
+               ("Hong Kong Tourism Board: Shopping tips", "https://www.discoverhongkong.com/eng/shop/qts-scheme/shopping-tips.jsp"),
+               ("Hong Kong Customs and Excise Department: non-registered precious metals and stones dealer case (23 October 2025)", "https://www.customs.gov.hk/en/customs-announcement/press-release/index_id_4878.html"),
+               ("Hong Kong government press release: cash transaction without Category B registration (20 November 2026)", "https://www.info.gov.hk/gia/general/202611/20/P2026112000568.htm")])
