@@ -499,3 +499,8 @@ Read ops/CEO_10DAY.md. The owner will not answer questions until 31 Dec: everyth
 2. A41: once a day from 23 Dec. Only pages at position 13 or worse, not edited in the last 14 days. Keep both lists in protected-pages.md current from each new pull.
 - A40 23:31 Dhaka run (17:31Z): 1 checked: since 6a2b56c no title, description or H1 change on the 49 listed pages except Chennai (A41 b139975, 12:48Z, before D89 at 16:43Z); from now any such change is named in my report. 2 for A41 from 23 Dec (07:43 Dhaka); the 16:45Z pull puts no new page into either list (no new click; same near-click band).
 - A40 05:31 Dhaka run 23 Dec (23:31Z 22 Dec): 1 holds: no title, description or H1 change on the 49 listed pages since 98410e7. 2: 22:36Z pull adds no page to either list (only new click is /bn/gold-price/bdt/, already listed); A41 first once-a-day run 07:43 Dhaka.
+
+## 26 Dec 16:40 Dhaka (CEO 2 PM): decision 100
+1. A13: the backlog always holds at least 6 verified [practical] pitches (an everyday question about gold people own or buy: stamps, karat, testing, allergies, hollow pieces, plating). Count them in your status.
+2. A45, A46: on 27, 29 and 31 Dec the Viral Lab reel is a practical hook about the viewer's own gold (like #118 "Your gold's 925 stamp means silver", 587 Instagram views); other days stay story or guess-first.
+3. A49, A50, A51: story reels are 45 to 70 seconds (reels/STORY.md, check.py). Match #116, the 152-word heist story with 603 YouTube views.

@@ -521,3 +521,18 @@ Checked: live site loads with today's prices (16:17Z). ElevenLabs: 35,927 of 121
 | 98 | Slot 6 may build an unreviewed practical draft when the builder confirms every voice line against opened sources and records it in READY.md (made standing; it worked on 24 and 25 Dec). The 2 PM session adds a second A39 run at 15:37 Dhaka (before slot 6 at 16:29) and keeps 20:17 | A36's first draft lands about 14:20 Dhaka and A39 reviews at 20:17, after slot 6 builds, every day | Slot 6 built from an A39-reviewed draft, 27 to 31 Dec | 31 Dec |
 | 99 | A41's four checks stay exactly as written: a sitewide link or label commit still counts for check 3. To 4 Jan A41's daily job is one real factual fix (31.104 g rounding queue first). Not paused | The 14-day rule exists because Google had not judged edited pages; loosening it during the freeze reopens the churn the owner worried about. The fallback fixes are cheap and real | No A41 title, description or H1 change to 4 Jan; one fix logged per run | 4 Jan |
 - 2026-12-26 morning brief: https://docs.google.com/document/d/1UGnCxgEx4cB1DVV9QbVRhQgAKWWhnqte2--QU3_haFk/edit
+
+### Judged 2026-12-26 (2 PM session, repo data)
+- Correction to the 25 Dec 2 PM entry: of the task changes logged there, only A49 and A50 went through; A43, A44 and A51 did not (the calls did not complete). Today, checked one by one in the tool results:
+  - A43: once a day 10:47 Dhaka, new prompt with the inbound-link job (updated_at 26 Dec 10:32Z). Done.
+  - A44: once a day 11:53 Dhaka, same (updated_at 26 Dec 10:33Z). Done. D97 met.
+  - A39: twice a day, 15:37 and 20:37 Dhaka (cron cannot hold 15:37 and 20:17 together; 20:37 still before slot 9 posting). D98 met.
+  - A51: the prompt change to 45 to 70 seconds was refused by the safety check on scheduled-task edits. Not retried. Story length is still enforced: check.py rejects story scripts over 180 words or 11 scenes, and A51's prompt says reels/STORY.md wins where it differs. The owner can approve the prompt edit later.
+- Social 01:43Z: first Instagram breakout. #121 "This 18K gold pendant was 10K inside" (practical, slot 4) reached **1,279 Instagram views**; #118 925 stamp (Viral Lab, practical) 587; #116 heist story (slot 1) 603 YouTube. Instagram 7-day views 5,720 (was 3,598, target 6,000). Long stories still weak (#120 IG 109, #129 IG 115, YT 0 to 5). TikTok 0. YouTube subscribers 0 in 7 days.
+- Search Console 04:42Z: 67 clicks 28 days, 13 in 7 days; 24 Dec 1, 25 Dec partial 0 (holidays). Google read the sitemap on 25 Dec.
+- Deploy watch 25 Dec ok; 26 Dec run pending (normal delay).
+
+## 2026-12-26 (2 PM session)
+| # | Decision | Why | Measure | Judge on |
+|---|---|---|---|---|
+| 100 | Practical reels are our proven Instagram format: A13 keeps at least 6 verified [practical] pitches in the backlog at all times, A36 drafts practical first (D90/D94 stand), and the Viral Lab tests practical hooks ("your gold's stamp", "your pendant") on alternate days to 31 Dec | Every Instagram reel above 200 views since 20 Dec is practical (#121 1,279, #118 587, #112 545, #94 327, #109 293, #123 234, #130 201) | Instagram views of practical vs other reels, 27 to 31 Dec; a second 1,000+ reel | 31 Dec |
