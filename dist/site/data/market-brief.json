@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-26T06:14:00Z",
-  "price_note": "Spot gold was above $3,640 an ounce on Thursday 24 December after falling below $3,580 the day before, Kitco reported; markets were closed on Friday 25 December and over the weekend, and US markets reopen on Monday 28 December, so there is no newer benchmark price.",
+  "updated": "2026-12-26T12:15:00Z",
+  "price_note": "Spot gold was up 0.5% at $3,641.19 an ounce at 13:17 GMT on Thursday 24 December, Reuters reported via Kitco, after falling below $3,580 the day before; markets were closed on Friday 25 December and over the weekend and reopen on Monday 28 December, so there is no newer benchmark price.",
   "fundamental": {
     "score": -0.55,
     "confidence": "Medium"
   },
-  "headline": "Iran claims 14 ships hit mines in two days, but an AFP check found no mine evidence; markets shut to 28 Dec",
-  "summary": "Gold recovered above $3,640 an ounce on 24 December after falling below $3,580 the day before, Kitco reported, and US markets stay closed until Monday 28 December. Markets were pricing roughly an 85% chance of another quarter-point Fed rate rise in January, and November core PCE inflation of 3.4% was its highest in three years, Kitco reported. Iran said 14 vessels hit mines in the Gulf over two days, while US Central Command says the shipping lanes were cleared of mines and an AFP investigation found no evidence of mines among about 200 reported vessel attacks since the war began, Gulf News reported. Bearish weight is 6 and bullish weight 2 out of 10, a raw reading of -0.80, adjusted by 0.25 towards zero to -0.55 because a January rate rise is already largely priced in; confidence is medium. The reading is unchanged, as the shipping claims remain disputed and no market has traded since 24 December.",
+  "headline": "Gold is down over 15% this year, Reuters says, as Iran claims four tanker mine hits on 25 Dec",
+  "summary": "Spot gold was at $3,641.19 an ounce on 24 December, down over 15% for the year and nearly 35% below its late-January record of $5,594.82, Reuters reported via Kitco, and markets stay closed until Monday 28 December. CME FedWatch showed an 85% chance of a quarter-point Fed rate rise in January and about 63% for another in March, Reuters reported, and November core PCE inflation of 3.4% was its highest in three years, Kitco reported. Iran's Revolutionary Guards said four tankers hit mines in and near the Strait of Hormuz on 25 December, AP reported via Africanews, while the US calls the mine claims false and an AFP investigation found no evidence of mines among about 200 reported vessel attacks since February, Gulf News reported. Bearish weight is 6 and bullish weight 2 out of 10, a raw reading of -0.80, adjusted by 0.25 towards zero to -0.55 because a January rate rise is already largely priced in; confidence is medium. The reading is unchanged, as the new shipping claims are unverified and no market has traded since 24 December.",
   "factors": [
     {
       "name": "US interest rates",
       "direction": "bearish",
       "weight": 3,
-      "detail": "The Federal Reserve raised its target range to 4.00% to 4.25% in December, and its dot plot pointed to two more quarter-point rises next year, Kitco reported. Markets were pricing roughly an 85% chance of another quarter-point rise in January. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
+      "detail": "The Federal Reserve raised its target range to 4.00% to 4.25% in December, Kitco reported. CME FedWatch showed an 85% chance of another quarter-point rise in January and about 63% for one more in March, Reuters reported on 24 December. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
       "source": {
-        "title": "Kitco: Gold looks to Fed minutes, jobless claims for direction in holiday-shortened week",
-        "url": "https://www.kitco.com/news/article/2026-12-24/gold-looks-fed-minutes-jobless-claims-direction-holiday-shortened-week"
+        "title": "Kitco (Reuters): Gold heads for third straight weekly loss on Fed rate hike concerns",
+        "url": "https://www.kitco.com/news/off-the-wire/2026-12-24/gold-heads-third-straight-weekly-loss-fed-rate-hike-concerns"
       }
     },
     {
@@ -42,20 +42,20 @@
       "name": "The US dollar",
       "direction": "neutral",
       "weight": 1,
-      "detail": "The US dollar eased on 24 December, Kitco reported, after a rally earlier in December. A softer dollar makes gold cheaper for buyers using other currencies, but the move came in thin holiday trade, so the effect is mixed.",
+      "detail": "The dollar index fell 0.2% on 24 December, Reuters reported via Kitco, after a rally earlier in December; Capital Economics said gold remains under pressure from a strong US dollar. A softer dollar makes gold cheaper for buyers using other currencies, but the move came in thin holiday trade, so the effect is mixed.",
       "source": {
-        "title": "Kitco: Gold and silver extend gains as dollar eases, U.S.-China trade truce lifts Christmas Eve markets",
-        "url": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts"
+        "title": "Kitco (Reuters): Gold heads for third straight weekly loss on Fed rate hike concerns",
+        "url": "https://www.kitco.com/news/off-the-wire/2026-12-24/gold-heads-third-straight-weekly-loss-fed-rate-hike-concerns"
       }
     },
     {
       "name": "Iran and Gulf shipping attacks",
       "direction": "bullish",
       "weight": 2,
-      "detail": "Iran said 14 vessels caught fire after hitting mines in the Gulf over two days, and the Revolutionary Guards said two more tankers were struck west of the Strait of Hormuz on 25 December, Gulf News and IRNA via ANI reported. US Treasury Secretary Scott Bessent called the claims false, US Central Command says the internationally recognised lanes were cleared of mines, and an AFP investigation found no evidence of mines among about 200 reported vessel attacks since 28 February, Gulf News reported. Separately, the UK Maritime Trade Operations agency said a tanker was hit by an unknown projectile about 66 nautical miles north east of Al Jubail, Saudi Arabia, on Friday. Risk to energy shipping usually supports demand for safe assets.",
+      "detail": "Iran's Revolutionary Guards said four tankers hit mines in and near the Strait of Hormuz on 25 December and warned ships against routes not coordinated with Iran's traffic control centre, AP reported via Africanews; Iran had earlier claimed 14 vessels hit mines over two days. US Treasury Secretary Scott Bessent called the claims false, US Central Command says the internationally recognised lanes were cleared of mines, and an AFP investigation found no evidence of mines among about 200 reported vessel attacks since 28 February, Gulf News reported. Risk to energy shipping usually supports demand for safe assets.",
       "source": {
-        "title": "Gulf News: Explosions in Strait of Hormuz: Iran reports tankers struck by mines, US counters",
-        "url": "https://gulfnews.com/world/mena/irgc-navy-claims-3-oil-tankers-suffered-after-striking-naval-mines-in-hormuz-1.500795626"
+        "title": "Africanews (AP): Iran says more tankers caught fire after hitting mines in Hormuz Strait",
+        "url": "https://www.africanews.com/2026/12/26/iran-says-more-tankers-caught-fire-after-hitting-mines-in-hormuz-strait/"
       }
     },
     {
@@ -71,28 +71,20 @@
   ],
   "news": [
     {
+      "date": "2026-12-26",
+      "title": "Iran's Revolutionary Guards say four tankers hit mines in and near the Strait of Hormuz on 25 December",
+      "source": "Africanews (AP)",
+      "url": "https://www.africanews.com/2026/12/26/iran-says-more-tankers-caught-fire-after-hitting-mines-in-hormuz-strait/",
+      "impact": "bullish",
+      "why": "Reported attacks on tankers raise the risk to energy shipping, which usually supports demand for safe assets, though the Guards named no vessels and the claims are not independently verified."
+    },
+    {
       "date": "2026-12-25",
       "title": "Iran raises its count to 14 vessels hit by mines in two days, and a tanker is struck by a projectile off Saudi Arabia",
       "source": "Gulf News",
       "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685",
       "impact": "bullish",
       "why": "Continued attacks near a route that normally carries about a fifth of the world's oil and liquefied natural gas exports usually support demand for safe assets."
-    },
-    {
-      "date": "2026-12-25",
-      "title": "President Trump says the US controls Iran's oil and the Strait of Hormuz",
-      "source": "Gulf News",
-      "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685",
-      "impact": "neutral",
-      "why": "The US account of control over the strait contrasts with Iran's attack claims, leaving the scale of the shipping risk unclear."
-    },
-    {
-      "date": "2026-12-25",
-      "title": "Iran's Revolutionary Guards say two more tankers hit mines west of the Strait of Hormuz",
-      "source": "The Tribune (ANI)",
-      "url": "https://www.tribuneindia.com/news/world/irgc-claims-two-more-oil-tankers-explode-west-of-strait-of-hormuz",
-      "impact": "bullish",
-      "why": "Reported attacks on tankers raise the risk to energy shipping, which usually supports demand for safe assets, though the claims are not independently verified."
     },
     {
       "date": "2026-12-25",
@@ -112,11 +104,11 @@
     },
     {
       "date": "2026-12-24",
-      "title": "Gold recovers above $3,640 after a dip below $3,580, with an 85% chance of a January Fed rate rise priced in",
-      "source": "Kitco",
-      "url": "https://www.kitco.com/news/article/2026-12-24/gold-looks-fed-minutes-jobless-claims-direction-holiday-shortened-week",
-      "impact": "neutral",
-      "why": "The move came in thin holiday trade before a long market closure, so it says little about the wider balance of forces."
+      "title": "Gold is on course for a third weekly loss, down over 15% for the year, as markets price more Fed rate rises",
+      "source": "Kitco (Reuters)",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-24/gold-heads-third-straight-weekly-loss-fed-rate-hike-concerns",
+      "impact": "bearish",
+      "why": "An 85% chance of a January rate rise and about 63% for March keep the cost of holding gold, which pays no interest, in focus."
     },
     {
       "date": "2026-12-24",
@@ -125,6 +117,14 @@
       "url": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts",
       "impact": "neutral",
       "why": "A softer dollar usually supports gold, while less trade tension usually reduces safe-asset demand."
+    },
+    {
+      "date": "2026-12-23",
+      "title": "US initial jobless claims hold at 181,000 in the week to 19 December",
+      "source": "US Department of Labor",
+      "url": "https://www.dol.gov/ui/data.pdf",
+      "impact": "bearish",
+      "why": "Low layoffs point to a firm labour market, which supports the case for further Fed rate rises."
     },
     {
       "date": "2026-12-23",
@@ -166,17 +166,13 @@
     }
   ],
   "watch": [
-    "Whether bets on a January Fed rate rise, about 85% before the holiday, keep building before the Fed meets on 26 and 27 January.",
-    "US Treasury yields after they rose above 5% on 21 December.",
+    "Whether bets on a January Fed rate rise (85%) and a March rise (about 63%) change before the Fed meets on 26 and 27 January.",
+    "US Treasury yields after they rose above 5% on 21 December, and the dollar.",
     "The minutes of the Fed's December meeting on 30 December and the December US jobs report on 8 January.",
-    "Shipping through the Strait of Hormuz, where Iran claims 14 vessels hit mines in two days while the US and an AFP check dispute the mine claims.",
+    "Shipping through the Strait of Hormuz, where Iran claims more tankers hit mines while the US and an AFP check dispute the mine claims.",
     "Price moves when markets reopen on 28 December, in thin year-end trade with US markets closed again on 1 January."
   ],
   "history": [
-    {
-      "updated": "2026-12-11T12:20:00Z",
-      "fundamental": -0.6
-    },
     {
       "updated": "2026-12-11T18:23:00Z",
       "fundamental": -0.6
@@ -411,6 +407,10 @@
     },
     {
       "updated": "2026-12-26T06:14:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-26T12:15:00Z",
       "fundamental": -0.55
     }
   ]
