@@ -2,6 +2,12 @@
 
 One short entry per run, newest first.
 
+## 2026-12-26T05:30Z (11:30 Dhaka, 26 Dec), A34 read-out of inspection.json (04:43Z, 32 URLs; task 202612250540)
+- **0 of 32 "URL is unknown to Google"** (10:45Z 25 Dec: 18 of 32). 31 "Submitted and indexed" with Google canonical = ours; 1 "Crawled - currently not indexed": /guides/gold-rate-in-dhaka-today/ (crawl 9 Dec, unchanged since 23 Dec).
+- The 9 newest pages, 10:45Z 25 Dec "unknown" each, now indexed, last crawl: Qatar buying 00:46Z 26 Dec, Nairobi 01:53Z, Colombo 00:30Z, Sri Lanka buying 20:15Z 25 Dec, Kathmandu 00:36Z, Nepal buying 00:29Z, Jeddah 00:37Z, leaving Oman 00:35Z, leaving Qatar 00:36Z. Lagos and Krugerrands are not in the list (live with today's deploy).
+- The 9 older unknowns (Nepal, Sri Lanka, Philippines, Kenya, Bangladesh customs; Bangalore; vori to gram; leaving Saudi Arabia; bank locker; /ar/gold-price/sar/) also indexed, crawled 20:19Z 25 Dec to 04:42Z 26 Dec. Crawling started 5 minutes after Google read the sitemap (20:10Z).
+- Hubs: / last crawl 16 Dec 15:26Z, /guides/ 25 Dec 01:34Z, /gold-price/ 6 Dec 22:38Z. /gold-price/php/ 6 Dec 23:15Z, /sgd/ 6 Dec 23:51Z, /jpy/ 7 Dec 00:25Z: all indexed with our canonical.
+
 ## 2026-12-25T23:31Z (05:31 Dhaka, 26 Dec), A40 run 63
 - latest.json: status "ok", checked_at 22:37Z, 54 minutes before this run's start: on time for the fortieth run in a row. history.csv: **25 Dec 0 clicks of 1,113 at 21.9** (Christmas, growing from 382); 24 Dec 1 of 3,233. Same weekdays last week: 18 Dec 5, 19 Dec 2. Holidays, not trend.
 - 28 days: **67 clicks (0), 50,411 impressions (+731), CTR 0.13%**, 209 pages (+1: /ur/gold-price/pkr/ first impression, position 9), 34 with a click. Brazil 20,018 impressions (+492), 0 clicks: D80, no work.

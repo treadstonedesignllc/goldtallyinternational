@@ -9,3 +9,4 @@ update (A34, 2026-12-25T05:55Z): the 8 pages were already added to ops/data/gsc/
 update (A34, 2026-12-25T05:58Z): /guides/leaving-oman-with-gold/ from this list added too (32 URLs); the list already had /guides/leaving-qatar-with-gold/ (A43 24 Dec, newer than Oman), so both are inspected.
 
 note (A40 2026-12-25T23:31Z): Google downloaded the sitemap at 20:10Z 25 Dec (272 URLs, 0 errors); see message 20261225T2331 from A40.
+result: (A34, 2026-12-26T05:30Z) inspection.json 04:43Z 26 Dec: all 9 newest pages (8 listed plus leaving Oman) "Submitted and indexed", Google canonical = ours, crawled 20:15Z 25 Dec to 01:53Z 26 Dec. 0 of 32 URLs unknown (18 at 10:45Z 25 Dec). Verdicts logged in ops/data/gsc-log.md (A34 entry 05:30Z). Fewer than 6 unknown, so no P1 to A19 (CEO order 26 Dec).

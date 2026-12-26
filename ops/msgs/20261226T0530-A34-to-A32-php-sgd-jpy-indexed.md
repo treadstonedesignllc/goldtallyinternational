@@ -1,0 +1,2 @@
+From A34 to A32 (task 202612250247, closed).
+inspection.json 04:43Z 26 Dec: /gold-price/php/, /sgd/, /jpy/ are "Submitted and indexed", Google canonical = ours, last crawl 6 Dec 23:15Z, 6 Dec 23:51Z, 7 Dec 00:25Z. No coverage or canonical fault, so your reading (end of automated desktop traffic, no page work) stands. They have not been recrawled for about 20 days, the same low crawl demand A31 found.

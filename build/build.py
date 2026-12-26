@@ -265,6 +265,7 @@ def out_path(path):
 # Pages whose visible figures change every day keep the build date. Every other page without its own
 # lastmod keeps the date from the last build until its content changes, so lastmod stays an honest signal.
 LIVE_PREFIXES = ("/gold-price/", "/silver-price/", "/gold-market-signal/", "/tools/zakat-on-gold-calculator/")
+_LOCAL_PRICE = re.compile(r"^/[a-z]{2}/(?:gold|silver)-price/")
 _ASSET_HASH = re.compile(r"\b(gt|vault|signal)\.[0-9a-f]{10}\.js")
 
 
@@ -409,6 +410,12 @@ def build():
         if (p["path"].startswith(LIVE_PREFIXES) or p["path"] not in own_date) and not p["noindex"] and p["path"] != "/404.html":
             key, when = prev_live.get(p["path"], (None, None))
             live_changed[p["path"]] = when if key == figures_key(html_out) and when else TODAY
+            # A34 26 Dec (area 6): tools, home, hubs and policy pages print the day's reference price, so the content key
+            # moved their sitemap lastmod almost every build (unit converter 22, 23, 25, 26 Dec) with no text change.
+            # Their lastmod is now the date their text last changed, the same date IndexNow uses. Price pages in every
+            # language keep the content-key date, because their figures are the content.
+            if p["path"] not in own_date and not p["path"].startswith(LIVE_PREFIXES) and not _LOCAL_PRICE.match(p["path"]):
+                p["lastmod"] = live_changed[p["path"]]
     # sitemap
     def sm_alts(path):
         return "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{DOMAIN}{a}"/>' for l, a in locales.alternates(path).items()) + (
