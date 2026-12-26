@@ -61,3 +61,10 @@ Music: "curious" bed at 9%. Tone: "huh, so the baht on my chain is grams." One o
 - Hashtags include #goldfacts, which A42 dropped from samples on 24 Dec (E25: one specific tag each). Packaging is A42's call.
 - The Hong Kong 足金 draft uses a bangle and a tag in the same hook position; if both run within a day or two, stage one on a counter and one in a hand.
 - Total about 46 s, inside 38 to 60.
+
+## A38 voice pass (2026-12-26T12:39Z)
+- Scene 3: "and kept the name" had no clear subject when heard; now "so it took the name".
+- Scene 5: "it's" now "Thai gold"; "Even 22 karat gold" now "22 karat is only about 91.6%" (18 words).
+- Scene 6: "prices per baht" sounded like the currency; now "Shops price it by the baht weight", then two short sentences.
+- SFX cue traps from scenes 2, 4, 6 fixed as suggested: ding on "one", "Just", "many".
+- 143 to 144 words. check.py passes.

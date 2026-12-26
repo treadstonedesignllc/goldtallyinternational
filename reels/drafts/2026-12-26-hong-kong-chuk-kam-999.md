@@ -60,3 +60,8 @@ Music: "upbeat" bed at 9%. Tone: "wait, two characters are a legal number?" One 
 - Voice: "Chuk Kam" said twice in scenes 1 and 4 and again in 7 and 8; A38 to check the voice says it as two short syllables, not "chuck cam" with a pause.
 - Recent reels: 136 (26 Dec, 18K stamp) and 121 (XRF) used rings and stamps; this one is a bangle and a tag. The Thai baht draft uses a chain and a tag in the same hook position: if both run within a day or two, stage one hook on a counter and the other in a hand.
 - Total about 44 s, inside 38 to 60.
+
+## A38 voice pass (2026-12-26T12:39Z)
+- Scene 5: "Same two characters. Purer gold." could be heard as the old gold being purer; now "meant just 990. Same two characters. Now, purer gold." Ding stays on "purer".
+- "Chuk Kam" left as written: two plain syllables close to the Cantonese; builder listens to the first render.
+- 135 to 137 words. check.py passes.

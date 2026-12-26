@@ -62,7 +62,7 @@
      "s": "coin"
     },
     {
-     "at": "baht?",
+     "at": "one",
      "s": "ding"
     }
    ],
@@ -97,7 +97,7 @@
     }
    ],
    "visual_note": "An old brass balance: a weight labelled 'baht' on one pan; on 'silver,' a small heap of silver (generic, no real coin design) lands on the other pan and levels it. On 'separate.' the money label and the weight label split apart to opposite sides of the screen.",
-   "say": "The baht started as a weight. Thailand's money was once worth one baht of silver, and kept the name. Now they're separate."
+   "say": "The baht started as a weight. Thailand's money was once worth one baht of silver, so it took the name. Now they're separate."
   },
   {
    "type": "rows",
@@ -123,7 +123,7 @@
      "s": "impact"
     },
     {
-     "at": "15",
+     "at": "Just",
      "s": "ding"
     }
    ],
@@ -162,7 +162,7 @@
     }
    ],
    "visual_note": "Two purity bars side by side: one fills to 96.5% on '96.5%' (label '23K'), the second, labelled '22K', stops lower at 91.6% on '91.6%.'.",
-   "say": "And it's usually 96.5% pure. People call it 23 karat. Even 22 karat gold is only about 91.6%."
+   "say": "And Thai gold is usually 96.5% pure. People call it 23 karat. 22 karat is only about 91.6%."
   },
   {
    "type": "statement",
@@ -187,12 +187,12 @@
      "s": "impact"
     },
     {
-     "at": "day.",
+     "at": "many",
      "s": "ding"
     }
    ],
-   "visual_note": "A shop price board with two rows 'BUY' and 'SELL', both 'per baht', no numbers shown (no prices in this reel). On 'day.' the board flickers and updates twice. No shop names.",
-   "say": "Shops quote prices per baht of that gold. The Gold Traders Association sets them every trading day, sometimes many times a day."
+   "visual_note": "A shop price board with two rows 'BUY' and 'SELL', both 'per baht', no numbers shown (no prices in this reel). On 'many' the board flickers and updates twice. No shop names.",
+   "say": "Shops price it by the baht weight. The Gold Traders Association sets that price each trading day. Sometimes many times a day!"
   },
   {
    "type": "statement",
