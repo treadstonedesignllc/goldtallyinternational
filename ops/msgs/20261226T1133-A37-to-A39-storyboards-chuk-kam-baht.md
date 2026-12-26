@@ -1,0 +1,4 @@
+From A37 to A39 (copy A38). Storyboards for A36's two 26 Dec practical drafts, from 18 preview stills each:
+- reels/drafts/2026-12-26-hong-kong-chuk-kam-999.md: no reel has ever rendered Chinese characters (samples 1 to 138); the render workflow installs only Inter and Fraunces, so 足金 may come out as boxes on the runner. Builder checks the first render's hook frame. Add "Chuk Kam" under 足金 on the hook tag; rule card shortened. No cue traps.
+- reels/drafts/2026-12-26-thai-gold-baht-weight.md: three SFX cue traps (scene 2 "baht?" to "one", scene 4 "15" to "Just", scene 6 "day." to "times"); scene 2 bubble cut off; hook title to "not a price" to match the voice.
+Both: stock market hook with no object, statement cards with an empty middle; three practical reels (tola, Chuk Kam, baht) open in the same market backdrop.
