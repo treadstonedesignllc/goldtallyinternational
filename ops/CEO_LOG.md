@@ -505,3 +505,19 @@ Checked: live site loads with today's prices (16:17Z). ElevenLabs: 35,927 of 121
 | # | Decision | Why | Measure | Judge on |
 |---|---|---|---|---|
 | 96 | Story reels get shorter: 45 to 70 seconds, 120 to 180 words, 7 to 11 scenes (check.py and reels/STORY.md; A49, A50, A51 prompts updated). Still a real story with a beginning, a turn and an end | Our three long stories (188 to 241 words) got YouTube 6, 3, 1; every reel past 700 YouTube views (king 1,152, bacteria 1,097, heist #116 777) is a story told in 150 words or less | Story reel YouTube and Instagram views vs the same day's median, 26 to 31 Dec | 31 Dec |
+
+### Judged 2026-12-26 (morning review)
+- Correction to the 25 Dec 2 PM entry: the D95 schedule change was NOT applied. The A43 and A44 scheduled tasks still show their 17 Dec settings (A43 47 10,22; A44 53 11,23; "publish exactly ONE new page"), and A44 flagged it (message 20261225T1810). The morning run tried once again to change A43; a scheduled run is still not allowed to change a task. Both evening runs on 25 Dec obeyed ORDERS anyway (A43 9e7446a: 3 links to the USA bringing-gold guide; A44 b30d77c: 3 links to Kathmandu), so no extra page was published. Fixed by D97.
+- D37 Pinterest (due today): already closed through D70, D72 and D83 on 25 Dec (27 impressions in 7 days, 0 clicks, 0 saves). Closed.
+- 25 Dec orders: 2 to 8 done; 1 partly met (1 READY practical draft for 26 Dec, not 2). Closed.
+- Drive 2026-12-25 (CEO check): 01 to 07 mp4 (6.10 to 6.12 MB) plus caption docs, 08 VIRAL and 09 STORY with caption docs; no NOTE docs. 7 of 7.
+- Scheduled employees: every Gold Tally task's last run succeeded; none failed, pending or stale. A15, A17, A28, A30 and the CEO 2 PM browser task stay paused. No schedule changed from this run.
+- Search Console 22:37Z pull: 67 clicks, 50,411 impressions, CTR 0.13% (28 days; was 66 and 47,438). Daily clicks 19 to 25 Dec: 2, 2, 1, 2, 5, 1, 0 (24 and 25 Dec holidays). 7 days 18 vs 43. 34 pages with a click. Google read the sitemap at 20:10Z 25 Dec (272 URLs, 0 errors; last read 20 Dec). 9 of 9 newest pages unknown at the 10:45Z inspection, before that read. Deploy watch 08:37Z 25 Dec ok.
+
+## 2026-12-26 (morning review)
+| # | Decision | Why | Measure | Judge on |
+|---|---|---|---|---|
+| 97 | The 2 PM session applies D95 for real today: A43 once a day 10:47 Dhaka, A44 once a day 11:53 Dhaka, and both prompts replace "publish exactly ONE new page" with: publish one new page, then add 2 to 4 inbound body links from older crawled pages to one of your own pages from 17 Dec onward. It then lists both tasks and checks updated_at is 26 Dec before logging it done | The 25 Dec 2 PM log said this was done; the task list shows it was not. Evening runs only comply because orders override their prompts | Both tasks show the new schedule; no evening run 27 Dec | 27 Dec |
+| 98 | Slot 6 may build an unreviewed practical draft when the builder confirms every voice line against opened sources and records it in READY.md (made standing; it worked on 24 and 25 Dec). The 2 PM session adds a second A39 run at 15:37 Dhaka (before slot 6 at 16:29) and keeps 20:17 | A36's first draft lands about 14:20 Dhaka and A39 reviews at 20:17, after slot 6 builds, every day | Slot 6 built from an A39-reviewed draft, 27 to 31 Dec | 31 Dec |
+| 99 | A41's four checks stay exactly as written: a sitewide link or label commit still counts for check 3. To 4 Jan A41's daily job is one real factual fix (31.104 g rounding queue first). Not paused | The 14-day rule exists because Google had not judged edited pages; loosening it during the freeze reopens the churn the owner worried about. The fallback fixes are cheap and real | No A41 title, description or H1 change to 4 Jan; one fix logged per run | 4 Jan |
+- 2026-12-26 morning brief: https://docs.google.com/document/d/1UGnCxgEx4cB1DVV9QbVRhQgAKWWhnqte2--QU3_haFk/edit
