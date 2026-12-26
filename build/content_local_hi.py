@@ -171,6 +171,7 @@ def inr_page():
 <section class="band band-cream2"><div class="wrap prose">
 <h2>और पढ़ें</h2>
 <ul>
+<li><a href="/hi/my-gold/">मेरा Gold खज़ाना</a>: अपने गहने तोला या ग्राम में जोड़ें और IBJA रेट पर उनकी आज की कीमत देखें। हिंदी में।</li>
 <li><a href="/gold-price/inr/">Gold rate in India</a>: इस पेज का अंग्रेज़ी संस्करण, पिछले दिनों के IBJA रेट के साथ।</li>
 <li><a href="/guides/how-to-buy-gold-in-india/">How to buy gold in India</a>: हॉलमार्क, बिल और मेकिंग चार्ज (अंग्रेज़ी में)।</li>
 <li><a href="/guides/gold-rate-in-mumbai-today/">Mumbai</a>, <a href="/guides/gold-rate-in-delhi-today/">Delhi</a>, <a href="/guides/gold-rate-in-lucknow-today/">Lucknow</a>, <a href="/guides/gold-rate-in-chennai-today/">Chennai</a>, <a href="/guides/gold-rate-in-kolkata-today/">Kolkata</a> और <a href="/guides/gold-rate-in-hyderabad-today/">Hyderabad</a> में Gold का भाव (अंग्रेज़ी में)।</li>
@@ -284,6 +285,7 @@ def baggage_page():
 <div class="prose"><h2 style="margin:28px 0 12px">और पढ़ें</h2>
 <ul>
 <li><a href="/hi/gold-price/inr/">भारत में आज Gold का भाव</a>: 24, 22, 18 और 14 कैरेट का IBJA रेट। हिंदी में।</li>
+<li><a href="/hi/my-gold/">मेरा Gold खज़ाना</a>: विदेश से लाए गहने तोला या ग्राम में जोड़ें और आज की कीमत देखें। हिंदी में।</li>
 <li><a href="/guides/bringing-gold-to-india-from-abroad/">Gold allowance India</a>: इस पेज का अंग्रेज़ी संस्करण।</li>
 <li><a href="/guides/dubai-gold-customs-allowance/">Dubai gold customs allowance</a>: दुबई से Gold ले जाने के नियम (अंग्रेज़ी में)।</li>
 <li><a href="/guides/is-gold-cheaper-in-dubai/">Is gold cheaper in Dubai</a>: वे ख़र्चे जो बचत ख़त्म कर सकते हैं (अंग्रेज़ी में)।</li>
@@ -302,3 +304,103 @@ def baggage_page():
 
 
 baggage_page()
+
+
+# ---------------------------------------------------------------- /hi/my-gold/ (A12, 26 Dec 2026)
+SRC_NIST = ("NIST Handbook 44 (2026), Appendix C: इकाइयों की सामान्य तालिका (1 ग्रेन = 64.79891 मिलीग्राम; 1 तोला = 180 ग्रेन)", "https://www.nist.gov/document/2026-nist-handbook-44-appendix-c")
+
+
+def vault_page():
+    """My Gold Vault in Hindi: the same tool (vault.js reads the page language and already carries Hindi strings), with its
+    text rendered in Hindi before scripts run, and a short Hindi guide to units, values and zakat below it. Strings match vault.js."""
+    import content_vault
+    body = content_vault.body
+    swaps = [
+        ('<h1 data-v="title">My Gold Vault</h1>', '<h1 data-v="title">मेरा Gold खज़ाना</h1>'),
+        ('<p class="lede" data-v="sub">Add each piece of gold you own. See what it is worth today, piece by piece and in total.</p>',
+         '<p class="lede" data-v="sub">अपने हर Gold के गहने को जोड़ें। देखें आज हर एक की और कुल कितनी कीमत है।</p>'),
+        ('data-add data-v="add">Add a piece of gold</button>', 'data-add data-v="add">Gold का गहना जोड़ें</button>'),
+        ('data-example data-v="try_ex">See an example</button>', 'data-example data-v="try_ex">उदाहरण देखें</button>'),
+        ('<span data-i18n="live">Live</span>', '<span data-i18n="live">लाइव</span>'),
+        ('<h2 data-v="empty_t">Your vault is empty</h2><p data-v="empty_b">Add your first piece. It takes five quick questions.</p>',
+         '<h2 data-v="empty_t">आपका खज़ाना खाली है</h2><p data-v="empty_b">पहला गहना जोड़ें। बस पाँच आसान सवाल।</p>'),
+        ('<span data-v="total">Your gold is worth</span>', '<span data-v="total">आपके Gold की कुल कीमत</span>'),
+        ('<span data-v="pure">Pure gold</span>', '<span data-v="pure">शुद्ध Gold</span>'),
+        ('<span data-v="weight_total">Total weight</span>', '<span data-v="weight_total">कुल वज़न</span>'),
+        ('<h3 data-v="by_item">Value by piece</h3>', '<h3 data-v="by_item">गहनों के अनुसार कीमत</h3>'),
+        ('<h3 data-v="by_karat">Value by karat</h3>', '<h3 data-v="by_karat">कैरेट के अनुसार कीमत</h3>'),
+        ('<h3 data-v="zakat">Zakat</h3>', '<h3 data-v="zakat">ज़कात</h3>'),
+        ('<h3 data-v="history">Your gold over time</h3>', '<h3 data-v="history">समय के साथ आपका Gold</h3>'),
+        ('data-v="back">Back</button>', 'data-v="back">पीछे</button>'),
+        ('data-v="skip" hidden>Skip</button>', 'data-v="skip" hidden>छोड़ें</button>'),
+        ('data-v="next">Next</button>', 'data-v="next">आगे</button>'),
+        ('aria-label="Gold vault"', 'aria-label="Gold खज़ाना"'),
+        ('class="vw-close" aria-label="Close"', 'class="vw-close" aria-label="बंद करें"'),
+    ]
+    for a, b in swaps:
+        assert a in body, a
+        body = body.replace(a, b)
+
+    g22 = (IN or {}).get("gold", {}).get("22")
+    when = hi_date(IN_DATE) if IN_DATE else ""
+    ex = ""
+    if g22:
+        w = 20  # example: a 20 g 22K chain
+        shop = w * g22
+        ex = (f'<p><b>उदाहरण:</b> 20 ग्राम की 22 कैरेट की चेन। {when} के IBJA रेट ({rs(g22)} प्रति ग्राम) पर खज़ाना इसका दुकान भाव {rs(shop)} दिखाएगा। '
+              f'उदाहरण की कटौती से बदलने पर (10%) लगभग {rs(shop * 0.90)} और बेचने पर (15%) लगभग {rs(shop * 0.85)}। '
+              'असली रकम आपके ज्वैलर की कटौती और उस दिन के रेट पर निर्भर है।</p>')
+    tola = 11.6638
+    faqs = [
+        ("मेरा Gold खज़ाना क्या है?", "यह एक मुफ़्त टूल है। अपने हर Gold के गहने, सिक्के या बार को वज़न और कैरेट के साथ जोड़ें, और आज के भाव पर हर एक की और कुल कीमत देखें। भारत में दुकान भाव IBJA के ताज़ा रेट से गिना जाता है।"),
+        ("क्या वज़न तोला और माशा में डाल सकते हैं?", f"हाँ। भारत से खोलने पर वज़न की इकाई अपने आप तोला, माशा और रत्ती हो जाती है। चाहें तो ग्राम या ट्रॉय औंस चुन सकते हैं। 1 तोला = {tola} ग्राम = 12 माशा, और 1 माशा = 8 रत्ती।"),
+        ("मेरे गहनों की जानकारी कहाँ रहती है?", "साइन इन न करें तो जानकारी सिर्फ़ आपके ब्राउज़र में रहती है, हमारे पास नहीं आती। ईमेल से साइन इन करने पर सूची आपके खाते में सेव होती है, ताकि दूसरे फ़ोन या कंप्यूटर पर भी दिखे। पासवर्ड की ज़रूरत नहीं।"),
+        ("क्या दुकान पर बेचने पर यही रकम मिलेगी?", "नहीं, यह अनुमान है। भारत के लिए खज़ाना बदलने पर 10% और बेचने पर 15% की उदाहरण कटौती लेता है। ये IBJA के जारी आंकड़े नहीं, हमारे अनुमान हैं; हर ज्वैलर की कटौती अपनी होती है। बेचने से पहले नकद और बदलने, दोनों का हिसाब लिखित में मांगें।"),
+        ("खज़ाना ज़कात कैसे गिनता है?", "आपके सब गहनों में शुद्ध Gold का कुल वज़न 85 ग्राम या उससे ज़्यादा हो तो कीमत का 2.5% दिखाया जाता है। निसाब की मात्रा और पहने जाने वाले गहनों पर ज़कात को लेकर मसलकों में राय अलग है, इसलिए किसी भरोसेमंद आलिम से पुष्टि करें।"),
+    ]
+    guide = f'''<section class="band band-cream2"><div class="wrap two"><div class="prose">
+<h2>कैसे इस्तेमाल करें</h2>
+<p>हर गहने के लिए पाँच सवाल: यह क्या है (अंगूठी, चूड़ी, चेन, सिक्का या बार), वज़न कितना है, कितने कैरेट का है, उसमें नग या पत्थर है या नहीं, और कब मिला। पत्थर का अंदाज़न वज़न डालने पर उसे घटाकर सिर्फ़ Gold के वज़न पर हिसाब होता है। ख़रीद की कीमत डालें तो यह भी दिखता है कि तब से कीमत कितनी बदली।</p>
+<p>कैरेट हॉलमार्क पर लिखा होता है, जैसे 22K916 या 18K750। BIS हॉलमार्क में BIS लोगो, शुद्धता और छह अंकों-अक्षरों का HUID होता है (<a href="{SRC_PIB[1]}" rel="noopener" target="_blank">उपभोक्ता मामले मंत्रालय</a>)। जो कैरेट हॉलमार्क में है, वही चुनें।</p>
+<h2>तोला, माशा, रत्ती: खज़ाने की इकाइयाँ</h2>
+<div class="tbl-wrap"><table class="tbl"><caption>खज़ाने में इस्तेमाल होने वाली भारतीय इकाइयाँ</caption><thead><tr><th scope="col">इकाई</th><th scope="col">ग्राम में</th><th scope="col">हिसाब</th></tr></thead><tbody>
+<tr><th scope="row">1 तोला</th><td>{tola} ग्राम</td><td>12 माशा</td></tr>
+<tr><th scope="row">1 माशा</th><td>{tola / 12:.4f} ग्राम</td><td>8 रत्ती</td></tr>
+<tr><th scope="row">1 रत्ती</th><td>{tola / 96:.4f} ग्राम</td><td>माशे का 8वाँ हिस्सा</td></tr>
+<tr><th scope="row">10 ग्राम</th><td>10 ग्राम</td><td>{10 / tola:.4f} तोला</td></tr>
+</tbody></table></div>
+<p>तोला 180 ग्रेन का होता है, और अमेरिका के National Institute of Standards and Technology (NIST) के अनुसार 1 ग्रेन ठीक 64.79891 मिलीग्राम है, इसलिए 1 तोला {tola} ग्राम। तोला 10 ग्राम से 1.6638 ग्राम भारी है, इसलिए प्रति तोला और प्रति 10 ग्राम के भाव को एक न समझें। बिल पर ग्राम में वज़न लिखा हो तो खज़ाने में ग्राम ही चुनें।</p>
+<h2>चार कीमतें क्यों दिखती हैं</h2>
+<ul>
+<li><b>आज का दुकान भाव:</b> IBJA के ताज़ा रेट से, प्रति ग्राम, 3% GST और मेकिंग चार्ज के बिना।</li>
+<li><b>नए गहनों से बदलने पर:</b> दुकान भाव में से बदलने की कटौती घटाकर।</li>
+<li><b>दुकान पर बेचने पर:</b> दुकान भाव में से नकद बिक्री की कटौती घटाकर।</li>
+<li><b>अंतरराष्ट्रीय हाजिर मूल्य:</b> दुनिया के बाज़ार का हाजिर भाव रुपये में, शुद्धता के हिसाब से।</li>
+</ul>
+<p>भारत के लिए किसी संस्था की जारी की हुई कटौती हमारे पास नहीं है, इसलिए खज़ाना 10% और 15% की उदाहरण कटौती लेता है और यह बात कीमतों के नीचे लिखी रहती है। रेट की तारीख़ भी वहीं दिखती है।</p>
+{ex}
+<p class="small muted">Gold Tally International कभी भाव का अनुमान नहीं लगाता और किसी को ख़रीदने या बेचने की सलाह नहीं देता। यहाँ के आंकड़े सिर्फ़ जानकारी के लिए हैं।</p>
+</div><div><h2 style="margin-bottom:12px">आम सवाल</h2>{faq_html(faqs)}
+<div class="prose"><h2 style="margin:28px 0 12px">और देखें</h2>
+<ul>
+<li><a href="/hi/gold-price/inr/">भारत में आज Gold का भाव</a>: 24, 22, 18 और 14 कैरेट का IBJA रेट। हिंदी में।</li>
+<li><a href="/hi/guides/bringing-gold-to-india-from-abroad/">विदेश से भारत कितना Gold ला सकते हैं</a>: विदेश से लाए गहने खज़ाने में जोड़ने से पहले ड्यूटी-फ़्री सीमा जान लें। हिंदी में।</li>
+<li><a href="/guides/check-bis-hallmark-huid/">How to check a BIS hallmark and HUID</a>: हॉलमार्क से कैरेट पहचानें (अंग्रेज़ी में)।</li>
+<li><a href="/tools/zakat-on-gold-calculator/">Zakat calculator</a>: Gold या चांदी के निसाब से विस्तार से हिसाब (अंग्रेज़ी में)।</li>
+<li><a href="/my-gold/">My Gold Vault</a>: इस पेज का अंग्रेज़ी संस्करण। एक ही ब्राउज़र में आपकी सूची दोनों पेजों पर एक जैसी रहती है।</li>
+</ul>
+{sources_html([SRC_IBJA, SRC_PIB, SRC_NIST])}</div></div></div></section>
+'''
+    i = body.index('<script src="{VAULT_JS}"')
+    body = body[:i] + guide + body[i:]
+    title = "मेरा Gold खज़ाना: अपने गहनों की आज की कीमत"
+    desc = "हर Gold के गहने को तोला, माशा या ग्राम में जोड़ें। IBJA रेट पर दुकान भाव, बदलने और बेचने की अनुमानित कीमत और ज़कात देखें। मुफ़्त, हिंदी में।"
+    app = {"@context": "https://schema.org", "@type": "WebApplication", "@id": DOMAIN + "/hi/my-gold/#app", "name": "मेरा Gold खज़ाना",
+           "url": DOMAIN + "/hi/my-gold/", "inLanguage": "hi", "publisher": ORG_REF, "applicationCategory": "FinanceApplication",
+           "operatingSystem": "Any", "isAccessibleForFree": True, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"},
+           "description": desc}
+    page("/hi/my-gold/", title, desc, body, schema=[app, faq_ld(faqs)],
+         crumbs=[(None, "मेरा Gold खज़ाना")], nav="vault", priority="0.8", lang="hi", alt_of="/my-gold/")
+
+
+vault_page()

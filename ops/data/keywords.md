@@ -626,3 +626,8 @@ Next: Bangla Dhaka page and selling guide; Bangla homepage body pass.
 | Query (Bangla) | Owner page | Note |
 |---|---|---|
 | সোনার দামের ইতিহাস, BAJUS সোনার দাম পরিবর্তন, এ বছর কতবার সোনার দাম বদলেছে, সোনার সর্বোচ্চ দাম কত ছিল | /bn/guides/bajus-gold-price-history/ | new 24 Dec (task 202612230127); today's rate stays on /bn/gold-price/bdt/ (owner rule); English twin keeps "bajus gold price history"; hreflang en, bn, x-default both ways |
+
+## Hindi vault terms (A12, 26 Dec)
+| Query (Hindi) | Owner page | Note |
+|---|---|---|
+| मेरे Gold की कीमत, गहनों की कीमत कैसे पता करें, पुराने गहनों की कीमत, 1 तोला कितने ग्राम, Gold पर ज़कात कितनी | /hi/my-gold/ | new 26 Dec; today's rupee rate stays on /hi/gold-price/inr/; English twin /my-gold/ and Bangla /bn/my-gold/; hreflang en, bn, hi, x-default both ways |
