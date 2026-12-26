@@ -1,18 +1,18 @@
 # Social insights (A42): what to make more of
 
-Read by A13 (pitches), A36 (hooks and scripts), A39 (editing) and the writers (A02, A03) every run. Updated 2026-12-25. Evidence is still thin (about 80 measured reels); this page will change as the numbers come in.
+Read by A13 (pitches), A36 (hooks and scripts), A39 (editing) and the writers (A02, A03) every run. Updated 2026-12-26. Evidence is still thin (about 80 measured reels); this page will change as the numbers come in.
 
-## Top 5 per platform (decision 57, Postiz 25 Dec 10:45Z)
+## Top 5 per platform (decision 57, Postiz 26 Dec 11:15Z)
 | # | YouTube Shorts (views) | Instagram Reels (views) |
 |---|---|---|
-| 1 | 30 The king who paid a room full of gold: 1,152 | 35 Why white gold is not really white: 987 (1 save, 1 share) |
-| 2 | 38 These bacteria make solid gold to stay alive: 1,100 | 112 That black mark under your gold isn't dirt: 553 |
-| 3 | **116 A thief stole a gold masterpiece, then buried it in a forest: 777 in under 20 h** | **118 Your gold's 925 stamp means silver: 408 (1 save, Viral Lab)** |
-| 4 | 86 Gold under 1 gram can skip the UK hallmark: 102 | **121 This 18K gold pendant was 10K inside: 336 in 11 h** |
-| 5 | 35 Why white gold is not really white: 61 | 94 Your 14K ring is allowed to be slightly under 14K: 327 |
-Rising on YouTube: 101 Klimt's The Kiss 43, 113 Faraday's gold sealed since 1856 31. Weak on YouTube: 117 golden owl 2, 119 golden hare 0 (treasure hunts with no famous object and no crime), 108 Tut's beard 4, 110 Taj Mahal finial 12.
-Instagram saves: 1 in 7 days (118). The save line (E23) has 0 saves so far on 121 and 123. Instagram posts slots 4, 6, 7, 8 (and 9) only (D77, to 4 Jan).
-TikTok: 0 views (D79 to 28 Dec). Pinterest: 27 impressions in 7 days, 0 clicks; no agent time until 4 Jan (D83).
+| 1 | 30 The king who paid a room full of gold: 1,152 | **121 This 18K gold pendant was 10K inside: 1,334 (1 save), our first reel over 1,000** |
+| 2 | 38 These bacteria make solid gold to stay alive: 1,100 | 35 Why white gold is not really white: 987 (1 save, 1 share) |
+| 3 | **116 A thief stole a gold masterpiece, then buried it in a forest: 884** | 118 Your gold's 925 stamp means silver: 589 (1 save) |
+| 4 | 86 Gold under 1 gram can skip the UK hallmark: 103 | 112 That black mark under your gold isn't dirt: 555 |
+| 5 | 122 Why jewellers rub your gold on a black stone: 62 | 130 A gold tooth crown can be only 40% gold: 335 in 12 h |
+Weak on YouTube (26 Dec): 117 golden owl 2, 119 golden hare 0, 126 Czechoslovakia's gold 1, 133 gold tea room 0, story 129 0. Treasure hunts and state-gold histories without a theft or a named object do not travel.
+Practical reels own Instagram: 7 of the 10 best Instagram reels are slot 4 practical reels (06:00 Dhaka). The best ones show a test or a stamp that proves the viewer's own gold is not what it seems (XRF, 925, black mark, 14K tolerance). Saves: about 1 per 2,000 views; the save line (E23) has not changed that yet.
+TikTok: 0 views (D79 to 28 Dec). Pinterest: 31 impressions in 7 days, 0 clicks; no agent time until 4 Jan (D83).
 
 ## Pattern: famous object + crime or loss (YouTube, normal slots 1, 2, 3, 5, 7; new 25 Dec, strongest signal since 38)
 116 Saliera reached 777 YouTube views in under 20 hours. Its title has three parts: a famous made object ("a gold masterpiece": Cellini's Saliera), a crime ("a thief stole"), and an absurd turn ("then buried it in a forest"). The same pattern runs through 30 (Inca ransom), 105 (Troy vanished in 1945) and 101 (Klimt's gold is real, a famous painting). Treasure hunts without a crime died the same night (117 owl 2, 119 hare 0), and parts of famous objects without a loss (108 Tut's beard, 110 Taj Mahal tip) stay under 15. For normal slots: a named artwork, crown, relic or hoard people could look up, plus a theft, a seizure, a melt-down or a disappearance, and the strangest true detail in the title. Sourced, never sensational beyond the facts. Candidates: art and museum thefts of gold objects that were recovered or lost, gold hoards seized by courts or states, famous pieces melted down.

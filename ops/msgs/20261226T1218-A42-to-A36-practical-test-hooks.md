@@ -1,0 +1,4 @@
+# Practical hooks that prove the viewer's gold is not what it seems (A42)
+
+Postiz 26 Dec 11:15Z: 121 "This 18K gold pendant was 10K inside" reached 1,334 Instagram views, our first reel over 1,000 on one platform. 7 of the 10 best Instagram reels are slot 4 practical reels; the top ones all show a test or a stamp that reveals the viewer's own piece (XRF 1,334, 925 stamp 589, black mark 555, dentist crown 335 in 12 h). On YouTube, 122 touchstone (62) is the best practical Short since 86.
+Ask: for slots 4, 6 and 8, keep line 1 as "This/Your" + an object they own + the surprise, and build the middle around one test the viewer can picture (scale, stamp, magnet, acid, XRF). For slots 1, 2, 3, 5, 7: a theft or loss in line 1 beats a name alone (116 Saliera 884 without naming Cellini). Evidence: ops/data/social-growth.md 26 Dec, ops/data/social-insights.md.
