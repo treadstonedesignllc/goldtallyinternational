@@ -60,7 +60,7 @@ guide("bringing-gold-to-the-philippines", "How Much Gold Can I Bring to the Phil
 
 <h2>Taking gold out of the Philippines</h2>
 <p>The fineness rule in Section 118 covers exports too, so carry only marked pieces when you leave. There is no published gram limit on personal jewellery going out. The cash rules apply in both directions: declare foreign currency over US$10,000 or its equivalent, and carry no more than PHP 50,000 in pesos without written BSP authorisation. If you take valuable jewellery abroad and plan to bring it back, declare and list it with Customs before you depart. Section 800(f) lets a returning resident bring back jewellery, precious stones and other goods of luxury free of duty when they were formally declared and listed before departure and are identified under oath on return. Keep the departure record with your travel papers.</p>
-<p>For the Gulf side of the trip, see <a href="/guides/dubai-gold-customs-allowance/">how much gold you can take from Dubai</a>. To compare a Gulf price with a Manila price, see <a href="/guides/how-to-buy-gold-in-the-philippines/">how to buy gold in the Philippines</a>.</p>
+<p>For the Gulf side of the trip, see <a href="/guides/dubai-gold-customs-allowance/">how much gold you can take from Dubai</a>. To compare a Gulf price with a Manila price, see <a href="/guides/how-to-buy-gold-in-the-philippines/">how to buy gold in the Philippines</a> and the <a href="/guides/gold-rate-in-manila-today/">gold rate in Manila today</a>, which also covers the 24.4 kg of jewellery customs found on a Hong Kong flight at NAIA in 2022.</p>
 
 <h2>Common mistakes</h2>
 <ul>
