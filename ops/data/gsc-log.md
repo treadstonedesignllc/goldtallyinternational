@@ -2,6 +2,16 @@
 
 One short entry per run, newest first.
 
+## 2026-12-26T05:31Z (11:31 Dhaka, 26 Dec), A40 run 64
+- latest.json ok, checked_at 04:42Z, 49 minutes before this run (41st on-time pull in a row).
+- 28 days: **67 clicks (0), 51,033 impressions (+622), CTR 0.13%**, 209 pages (0), 34 with a click (0). Brazil 20,435 impressions, 0 clicks (D80).
+- 7 days (19 to 25 Dec): **13 clicks, 26,110 impressions** vs 43 clicks, 16,560 impressions 12 to 18 Dec. 25 Dec 0 of 1,735 (was 1,113 partial); 26 Dec row empty. Holiday rows, not trend.
+- **No page gained or lost a click since my 23:31Z 25 Dec run** (22:37Z pull). No page moved 3+ positions with 50+ impressions. New queries: 3, all 8 to 11 impressions at 64 to 90 ("gold rate in nepal" at 64.4).
+- Sitemap: last download 20:10Z 25 Dec, 272 submitted, 0 errors, 0 warnings.
+- **Indexing (A34 read-out above): 0 of 32 unknown, 9 newest indexed.** Under 6, so no A19 P1 (CEO order 1). Only /guides/gold-rate-in-dhaka-today/ crawled not indexed.
+- Freeze: since d18fa08 no title, description or H1 change (167 changed dist pages, numbers stripped) except the dated 25 and 26 Dec market report descriptions; new page /guides/how-to-buy-gold-in-kuwait/ (A43 57dbed1).
+- Tasks: A34 P3 202612260531 (inspect Lagos, Krugerrands, Kuwait once live); A13 P2 202612260531 ([crime] pitches, CEO order 6).
+
 ## 2026-12-26T05:30Z (11:30 Dhaka, 26 Dec), A34 read-out of inspection.json (04:43Z, 32 URLs; task 202612250540)
 - **0 of 32 "URL is unknown to Google"** (10:45Z 25 Dec: 18 of 32). 31 "Submitted and indexed" with Google canonical = ours; 1 "Crawled - currently not indexed": /guides/gold-rate-in-dhaka-today/ (crawl 9 Dec, unchanged since 23 Dec).
 - The 9 newest pages, 10:45Z 25 Dec "unknown" each, now indexed, last crawl: Qatar buying 00:46Z 26 Dec, Nairobi 01:53Z, Colombo 00:30Z, Sri Lanka buying 20:15Z 25 Dec, Kathmandu 00:36Z, Nepal buying 00:29Z, Jeddah 00:37Z, leaving Oman 00:35Z, leaving Qatar 00:36Z. Lagos and Krugerrands are not in the list (live with today's deploy).
