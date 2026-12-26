@@ -1,25 +1,25 @@
 {
- "run_utc": "2026-12-26T01:43Z",
+ "run_utc": "2026-12-26T11:15Z",
  "channels": {
   "instagram": {
    "id": "cmxkai45n14acmx07d27gx30a",
    "name": "Gold Tally International",
    "last_7_days": {
     "Reach": {
-     "sum": 4973.0,
-     "last": 1682.0,
+     "sum": 4597.0,
+     "last": 1977.0,
      "change_pct": 5,
-     "days": 7
+     "days": 6
     },
     "Likes": {
-     "sum": 34.0,
-     "last": 34.0,
+     "sum": 35.0,
+     "last": 35.0,
      "change_pct": 5,
      "days": 1
     },
     "Views": {
-     "sum": 5720.0,
-     "last": 5720.0,
+     "sum": 5359.0,
+     "last": 5359.0,
      "change_pct": 5,
      "days": 1
     },
@@ -30,8 +30,8 @@
      "days": 1
     },
     "Shares": {
-     "sum": 1.0,
-     "last": 1.0,
+     "sum": 0.0,
+     "last": 0.0,
      "change_pct": 5,
      "days": 1
     },
@@ -68,20 +68,20 @@
    },
    "last_30_days": {
     "Reach": {
-     "sum": 9197.0,
-     "last": 1682.0,
+     "sum": 9492.0,
+     "last": 1977.0,
      "change_pct": 5,
-     "days": 30
+     "days": 29
     },
     "Likes": {
-     "sum": 56.0,
-     "last": 56.0,
+     "sum": 59.0,
+     "last": 59.0,
      "change_pct": 5,
      "days": 1
     },
     "Views": {
-     "sum": 10352.0,
-     "last": 10352.0,
+     "sum": 10753.0,
+     "last": 10753.0,
      "change_pct": 5,
      "days": 1
     },
@@ -110,8 +110,8 @@
      "days": 1
     },
     "Accounts Engaged": {
-     "sum": 74.0,
-     "last": 74.0,
+     "sum": 77.0,
+     "last": 77.0,
      "change_pct": 5,
      "days": 1
     },
@@ -122,8 +122,8 @@
      "days": 1
     },
     "Interactions": {
-     "sum": 79.0,
-     "last": 79.0,
+     "sum": 82.0,
+     "last": 82.0,
      "change_pct": 5,
      "days": 1
     }
@@ -137,31 +137,31 @@
      "sum": 0.0,
      "last": 0.0,
      "change_pct": null,
-     "days": 5
+     "days": 6
     },
     "Impressions": {
-     "sum": 27.0,
-     "last": 5.0,
+     "sum": 31.0,
+     "last": 4.0,
      "change_pct": null,
-     "days": 5
+     "days": 6
     },
     "Pin Clicks": {
      "sum": 0.0,
      "last": 0.0,
      "change_pct": null,
-     "days": 5
+     "days": 6
     },
     "Engagement": {
      "sum": 0.0,
      "last": 0.0,
      "change_pct": null,
-     "days": 5
+     "days": 6
     },
     "Saves": {
      "sum": 0.0,
      "last": 0.0,
      "change_pct": null,
-     "days": 5
+     "days": 6
     }
    },
    "last_30_days": {
@@ -169,31 +169,31 @@
      "sum": 0.0,
      "last": 0.0,
      "change_pct": null,
-     "days": 11
+     "days": 12
     },
     "Impressions": {
-     "sum": 32.0,
-     "last": 5.0,
+     "sum": 36.0,
+     "last": 4.0,
      "change_pct": null,
-     "days": 11
+     "days": 12
     },
     "Pin Clicks": {
      "sum": 0.0,
      "last": 0.0,
      "change_pct": null,
-     "days": 11
+     "days": 12
     },
     "Engagement": {
      "sum": 0.0,
      "last": 0.0,
      "change_pct": null,
-     "days": 11
+     "days": 12
     },
     "Saves": {
      "sum": 0.0,
      "last": 0.0,
      "change_pct": null,
-     "days": 11
+     "days": 12
     }
    }
   },
@@ -1235,14 +1235,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 112.0,
-      "last": 112.0,
+      "sum": 113.0,
+      "last": 113.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 99.0,
-      "last": 99.0,
+      "sum": 100.0,
+      "last": 100.0,
       "change_pct": 0,
       "days": 1
      },
@@ -2420,8 +2420,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 35.0,
-      "last": 35.0,
+      "sum": 37.0,
+      "last": 37.0,
       "change_pct": 0,
       "days": 1
      },
@@ -3092,8 +3092,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 9.0,
-      "last": 9.0,
+      "sum": 10.0,
+      "last": 10.0,
       "change_pct": 0,
       "days": 1
      },
@@ -4900,8 +4900,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 23.0,
-      "last": 23.0,
+      "sum": 26.0,
+      "last": 26.0,
       "change_pct": 0,
       "days": 1
      },
@@ -5022,8 +5022,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 39.0,
-      "last": 39.0,
+      "sum": 40.0,
+      "last": 40.0,
       "change_pct": 0,
       "days": 1
      },
@@ -5808,8 +5808,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 9.0,
-      "last": 9.0,
+      "sum": 11.0,
+      "last": 11.0,
       "change_pct": 0,
       "days": 1
      },
@@ -6998,8 +6998,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 9.0,
-      "last": 9.0,
+      "sum": 10.0,
+      "last": 10.0,
       "change_pct": 0,
       "days": 1
      },
@@ -7662,8 +7662,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 18.0,
-      "last": 18.0,
+      "sum": 21.0,
+      "last": 21.0,
       "change_pct": 0,
       "days": 1
      },
@@ -7778,8 +7778,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 17.0,
-      "last": 17.0,
+      "sum": 20.0,
+      "last": 20.0,
       "change_pct": 0,
       "days": 1
      },
@@ -7900,8 +7900,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 28.0,
-      "last": 28.0,
+      "sum": 29.0,
+      "last": 29.0,
       "change_pct": 0,
       "days": 1
      },
@@ -8176,14 +8176,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 20.0,
-      "last": 20.0,
+      "sum": 21.0,
+      "last": 21.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 20.0,
-      "last": 20.0,
+      "sum": 21.0,
+      "last": 21.0,
       "change_pct": 0,
       "days": 1
      },
@@ -8452,8 +8452,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 8.0,
-      "last": 8.0,
+      "sum": 9.0,
+      "last": 9.0,
       "change_pct": 0,
       "days": 1
      },
@@ -8690,8 +8690,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 33.0,
-      "last": 33.0,
+      "sum": 34.0,
+      "last": 34.0,
       "change_pct": 0,
       "days": 1
      },
@@ -8748,8 +8748,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 14.0,
-      "last": 14.0,
+      "sum": 17.0,
+      "last": 17.0,
       "change_pct": 0,
       "days": 1
      },
@@ -8940,8 +8940,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 27.0,
-      "last": 27.0,
+      "sum": 29.0,
+      "last": 29.0,
       "change_pct": 0,
       "days": 1
      },
@@ -9184,14 +9184,14 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 603.0,
-      "last": 603.0,
+      "sum": 884.0,
+      "last": 884.0,
       "change_pct": 0,
       "days": 1
      },
      "Likes": {
-      "sum": 3.0,
-      "last": 3.0,
+      "sum": 5.0,
+      "last": 5.0,
       "change_pct": 0,
       "days": 1
      },
@@ -9358,8 +9358,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 17.0,
-      "last": 17.0,
+      "sum": 25.0,
+      "last": 25.0,
       "change_pct": 0,
       "days": 1
      },
@@ -9384,14 +9384,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 1279.0,
-      "last": 1279.0,
+      "sum": 1334.0,
+      "last": 1334.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 1162.0,
-      "last": 1162.0,
+      "sum": 1218.0,
+      "last": 1218.0,
       "change_pct": 0,
       "days": 1
      },
@@ -9402,8 +9402,8 @@
       "days": 1
      },
      "Likes": {
-      "sum": 12.0,
-      "last": 12.0,
+      "sum": 14.0,
+      "last": 14.0,
       "change_pct": 0,
       "days": 1
      },
@@ -9480,8 +9480,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 53.0,
-      "last": 53.0,
+      "sum": 62.0,
+      "last": 62.0,
       "change_pct": 0,
       "days": 1
      },
@@ -9538,8 +9538,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 8.0,
-      "last": 8.0,
+      "sum": 11.0,
+      "last": 11.0,
       "change_pct": 0,
       "days": 1
      },
@@ -9564,14 +9564,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 234.0,
-      "last": 234.0,
+      "sum": 277.0,
+      "last": 277.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 205.0,
-      "last": 205.0,
+      "sum": 246.0,
+      "last": 246.0,
       "change_pct": 0,
       "days": 1
      },
@@ -9634,8 +9634,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 6.0,
-      "last": 6.0,
+      "sum": 8.0,
+      "last": 8.0,
       "change_pct": 0,
       "days": 1
      },
@@ -9660,14 +9660,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 110.0,
-      "last": 110.0,
+      "sum": 111.0,
+      "last": 111.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 104.0,
-      "last": 104.0,
+      "sum": 106.0,
+      "last": 106.0,
       "change_pct": 0,
       "days": 1
      },
@@ -9730,8 +9730,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 44.0,
-      "last": 44.0,
+      "sum": 54.0,
+      "last": 54.0,
       "change_pct": 0,
       "days": 1
      },
@@ -9756,14 +9756,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 587.0,
-      "last": 587.0,
+      "sum": 589.0,
+      "last": 589.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 534.0,
-      "last": 534.0,
+      "sum": 536.0,
+      "last": 536.0,
       "change_pct": 0,
       "days": 1
      },
@@ -9852,8 +9852,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 5.0,
-      "last": 5.0,
+      "sum": 6.0,
+      "last": 6.0,
       "change_pct": 0,
       "days": 1
      },
@@ -9974,14 +9974,14 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 9.0,
-      "last": 9.0,
+      "sum": 23.0,
+      "last": 23.0,
       "change_pct": 0,
       "days": 1
      },
      "Likes": {
-      "sum": 0.0,
-      "last": 0.0,
+      "sum": 1.0,
+      "last": 1.0,
       "change_pct": 0,
       "days": 1
      },
@@ -10064,8 +10064,8 @@
    "stats": {
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 1.0,
-      "last": 1.0,
+      "sum": 3.0,
+      "last": 3.0,
       "change_pct": 0,
       "days": 1
      },
@@ -10122,8 +10122,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 1.0,
-      "last": 1.0,
+      "sum": 4.0,
+      "last": 4.0,
       "change_pct": 0,
       "days": 1
      },
@@ -10148,14 +10148,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 201.0,
-      "last": 201.0,
+      "sum": 335.0,
+      "last": 335.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 182.0,
-      "last": 182.0,
+      "sum": 315.0,
+      "last": 315.0,
       "change_pct": 0,
       "days": 1
      },
@@ -10186,6 +10186,204 @@
     },
     "cmxpwbq8o071ntj07n6hhtyml": {
      "Views": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Shares": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    }
+   }
+  },
+  "131": {
+   "title": "A king kept his collar studs in a Bronze Age gold cup",
+   "posted_dhaka": "2026-12-26 09:00",
+   "stats": {
+    "cmxk91c3z13f1mx07edexhf2x": {
+     "Views": {
+      "sum": 5.0,
+      "last": 5.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Favorites": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    }
+   }
+  },
+  "132": {
+   "title": "The star on Italian gold tells you who made it",
+   "posted_dhaka": "2026-12-26 12:00",
+   "stats": {
+    "cmxkd9hku15xwmx075b5s5dow": {
+     "Impressions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Pin Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Outbound Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxk91c3z13f1mx07edexhf2x": {
+     "Views": {
+      "sum": 8.0,
+      "last": 8.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Favorites": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxkai45n14acmx07d27gx30a": {
+     "Views": {
+      "sum": 163.0,
+      "last": 163.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Reach": {
+      "sum": 142.0,
+      "last": 142.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 1.0,
+      "last": 1.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Shares": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    }
+   }
+  },
+  "133": {
+   "title": "Japan's ruler had a gold tea room that folded away",
+   "posted_dhaka": "2026-12-26 15:00",
+   "stats": {
+    "cmxk91c3z13f1mx07edexhf2x": {
+     "Views": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Favorites": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxkai45n14acmx07d27gx30a": {
+     "Views": {
+      "sum": 18.0,
+      "last": 18.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Reach": {
+      "sum": 10.0,
+      "last": 10.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
       "sum": 0.0,
       "last": 0.0,
       "change_pct": 0,
@@ -10244,14 +10442,14 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 18.0,
-      "last": 18.0,
+      "sum": 26.0,
+      "last": 26.0,
       "change_pct": 0,
       "days": 1
      },
      "Likes": {
-      "sum": 0.0,
-      "last": 0.0,
+      "sum": 1.0,
+      "last": 1.0,
       "change_pct": 0,
       "days": 1
      },
@@ -10270,14 +10468,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 161.0,
-      "last": 161.0,
+      "sum": 219.0,
+      "last": 219.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 156.0,
-      "last": 156.0,
+      "sum": 203.0,
+      "last": 203.0,
       "change_pct": 0,
       "days": 1
      },
@@ -10392,14 +10590,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 115.0,
-      "last": 115.0,
+      "sum": 116.0,
+      "last": 116.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 104.0,
-      "last": 104.0,
+      "sum": 105.0,
+      "last": 105.0,
       "change_pct": 0,
       "days": 1
      },
@@ -10524,139 +10722,714 @@
    "title": "Gold Karat Chart: 24K to 9K Purity, Hallmarks and Value",
    "board": "gold-jewellery-guide",
    "posted_dhaka": "2026-12-20 15:30",
-   "stats": {}
+   "stats": {
+    "Impressions": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Pin Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Outbound Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Saves": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    }
+   }
   },
   "https://www.goldtallyinternational.com/gold-price/php/|c": {
    "title": "Gold rate today in the Philippines, per gram in pesos",
    "board": "gold-price-today",
    "posted_dhaka": "2026-12-20 19:30",
-   "stats": {}
+   "stats": {
+    "Impressions": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Pin Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Outbound Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Saves": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    }
+   }
   },
   "https://www.goldtallyinternational.com/guides/how-to-sell-gold-bars/|c": {
    "title": "How to Sell Gold Bars: Best Buyers and How Much You Get",
    "board": "selling-gold",
    "posted_dhaka": "2026-12-20 23:30",
-   "stats": {}
+   "stats": {
+    "Impressions": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Pin Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Outbound Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Saves": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    }
+   }
   },
   "https://www.goldtallyinternational.com/guides/zakat-deduction-from-bank-accounts-in-pakistan/|a": {
    "title": "Zakat Nisab in Pakistan: Bank Deduction Limit and 2.5%",
    "board": "zakat-on-gold",
    "posted_dhaka": "2026-12-21 07:30",
-   "stats": {}
+   "stats": {
+    "Impressions": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Pin Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Outbound Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Saves": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    }
+   }
   },
   "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-saudi-arabia/|c": {
    "title": "Buying Gold in Saudi Arabia: 15% VAT, 21K Jewellery, Marks",
    "board": "gold-buying-guide",
    "posted_dhaka": "2026-12-21 11:30",
-   "stats": {}
+   "stats": {
+    "Impressions": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Pin Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Outbound Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Saves": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    }
+   }
   },
   "https://www.goldtallyinternational.com/guides/how-to-insure-gold/|c": {
    "title": "Gold Insurance: How to Insure Gold Jewellery and Bullion",
    "board": "gold-coins-and-bars",
    "posted_dhaka": "2026-12-21 15:30",
-   "stats": {}
+   "stats": {
+    "Impressions": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Pin Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Outbound Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Saves": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    }
+   }
   },
   "https://www.goldtallyinternational.com/guides/how-to-clean-gold-jewellery/|b": {
    "title": "How to Clean Gold Jewellery at Home: 6 Safe Steps",
    "board": "gold-jewellery-guide",
    "posted_dhaka": "2026-12-21 19:30",
-   "stats": {}
+   "stats": {
+    "Impressions": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Pin Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Outbound Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Saves": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    }
+   }
   },
   "https://www.goldtallyinternational.com/gold-price/sgd/|a": {
    "title": "Gold price in Singapore today, 916 and 999 per gram",
    "board": "gold-price-today",
    "posted_dhaka": "2026-12-21 23:30",
-   "stats": {}
+   "stats": {
+    "Impressions": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Pin Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Outbound Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Saves": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    }
+   }
   },
   "https://www.goldtallyinternational.com/gold-price/hkd/|c": {
    "title": "Gold price in Hong Kong today, per tael and per gram",
    "board": "gold-price-today",
    "posted_dhaka": "2026-12-22 07:30",
-   "stats": {}
+   "stats": {
+    "Impressions": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Pin Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Outbound Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Saves": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    }
+   }
   },
   "https://www.goldtallyinternational.com/guides/how-to-sell-gold-in-the-usa/|b": {
    "title": "Where to Sell Gold in the USA: Buyers, ID and State Rules",
    "board": "selling-gold",
    "posted_dhaka": "2026-12-22 11:30",
-   "stats": {}
+   "stats": {
+    "Impressions": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Pin Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Outbound Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Saves": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    }
+   }
   },
   "https://www.goldtallyinternational.com/tools/gold-price-on-a-date/|a": {
    "title": "Gold price on a date",
    "board": "gold-calculators",
    "posted_dhaka": "2026-12-22 15:30",
-   "stats": {}
+   "stats": {
+    "Impressions": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Pin Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Outbound Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Saves": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    }
+   }
   },
   "https://www.goldtallyinternational.com/guides/how-to-start-a-gold-savings-plan/|c": {
    "title": "How to Start a Gold Savings Plan: Monthly Amounts and Costs",
    "board": "gold-basics",
    "posted_dhaka": "2026-12-22 19:30",
-   "stats": {}
+   "stats": {
+    "Impressions": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Pin Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Outbound Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Saves": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    }
+   }
   },
   "https://www.goldtallyinternational.com/guides/bringing-gold-to-bangladesh/|b": {
    "title": "Gold Allowance in Bangladesh: 100 g Duty Free, 117 g Bar",
    "board": "gold-buying-guide",
    "posted_dhaka": "2026-12-22 23:30",
-   "stats": {}
+   "stats": {
+    "Impressions": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Pin Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Outbound Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Saves": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    }
+   }
   },
   "https://www.goldtallyinternational.com/guides/how-to-spot-fake-gold-bars/|c": {
    "title": "How to Spot Fake Gold Bars: Weight, Size and Tungsten Tests",
    "board": "gold-coins-and-bars",
    "posted_dhaka": "2026-12-23 07:30",
-   "stats": {}
+   "stats": {
+    "Impressions": {
+     "sum": 1.0,
+     "last": 1.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Pin Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Outbound Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Saves": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    }
+   }
   },
   "https://www.goldtallyinternational.com/guides/21k-gold-explained/|b": {
    "title": "What Is 21K Gold? 87.5% Pure, 875 Stamp and Markings",
    "board": "gold-jewellery-guide",
    "posted_dhaka": "2026-12-23 11:30",
-   "stats": {}
+   "stats": {
+    "Impressions": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Pin Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Outbound Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Saves": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    }
+   }
   },
   "https://www.goldtallyinternational.com/gold-price/try/|a": {
    "title": "Gold rate today in Turkey (Türkiye): gram altın and çeyrek in lira",
    "board": "gold-price-today",
    "posted_dhaka": "2026-12-23 15:30",
-   "stats": {}
+   "stats": {
+    "Impressions": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Pin Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Outbound Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Saves": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    }
+   }
   },
   "https://www.goldtallyinternational.com/guides/how-to-calculate-gold-value-at-home/|c": {
    "title": "How to Calculate Gold Value at Home: Weight × Purity × Price",
    "board": "selling-gold",
    "posted_dhaka": "2026-12-23 19:30",
-   "stats": {}
+   "stats": {
+    "Impressions": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Pin Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Outbound Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Saves": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    }
+   }
   },
   "https://www.goldtallyinternational.com/guides/is-gold-investment-halal/|c": {
    "title": "Is gold investment halal? What the Shariah standard says",
    "board": "gold-basics",
    "posted_dhaka": "2026-12-23 23:30",
-   "stats": {}
+   "stats": {
+    "Impressions": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Pin Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Outbound Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Saves": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    }
+   }
   },
   "https://www.goldtallyinternational.com/guides/bringing-gold-to-pakistan/|b": {
    "title": "How Much Gold Can I Bring to Pakistan? Airport Rules 2026",
    "board": "gold-buying-guide",
    "posted_dhaka": "2026-12-24 07:30",
-   "stats": {}
+   "stats": {
+    "Impressions": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Pin Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Outbound Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Saves": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    }
+   }
   },
   "https://www.goldtallyinternational.com/guides/how-to-buy-gold-coins/|a": {
    "title": "How to buy gold coins: bullion coins compared",
    "board": "gold-coins-and-bars",
    "posted_dhaka": "2026-12-24 11:30",
-   "stats": {}
+   "stats": {
+    "Impressions": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Pin Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Outbound Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Saves": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    }
+   }
   },
   "https://www.goldtallyinternational.com/guides/how-much-is-a-14k-gold-chain-worth/|b": {
    "title": "14K Gold Chain Price per Gram: How Much Is It Worth?",
    "board": "gold-jewellery-guide",
    "posted_dhaka": "2026-12-24 15:30",
-   "stats": {}
+   "stats": {
+    "Impressions": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Pin Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Outbound Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Saves": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    }
+   }
   },
   "https://www.goldtallyinternational.com/gold-price/inr/|a": {
    "title": "Gold rate in India today: 22K (916) and 24K per gram and 10 grams",
    "board": "gold-price-today",
    "posted_dhaka": "2026-12-24 19:30",
-   "stats": {}
+   "stats": {
+    "Impressions": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Pin Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Outbound Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Saves": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    }
+   }
   },
   "https://www.goldtallyinternational.com/guides/how-to-sell-gold-safely/|c": {
    "title": "How to sell gold safely and get a fair price",
    "board": "selling-gold",
    "posted_dhaka": "2026-12-24 23:30",
-   "stats": {}
+   "stats": {
+    "Impressions": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Pin Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Outbound Clicks": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    },
+    "Saves": {
+     "sum": 0.0,
+     "last": 0.0,
+     "change_pct": 0,
+     "days": 1
+    }
+   }
   },
   "https://www.goldtallyinternational.com/guides/gold-spot-price-explained/|b": {
    "title": "Gold Spot Price Explained: How It Is Set and When It Moves",
@@ -10692,6 +11465,18 @@
    "title": "How to Calculate Gold Making Charges: Formula, GST, Wastage",
    "board": "gold-buying-guide",
    "posted_dhaka": "2026-12-26 07:30",
+   "stats": {}
+  },
+  "https://www.goldtallyinternational.com/guides/10k-gold-worth/|b": {
+   "title": "Is 10K Gold Real and Worth Anything? Ring and Chain Value",
+   "board": "gold-jewellery-guide",
+   "posted_dhaka": "2026-12-26 11:30",
+   "stats": {}
+  },
+  "https://www.goldtallyinternational.com/gold-price/pkr/|a": {
+   "title": "Gold rate in Pakistan today: 24K and 22K per tola and gram",
+   "board": "gold-price-today",
+   "posted_dhaka": "2026-12-26 15:30",
    "stats": {}
   }
  }
