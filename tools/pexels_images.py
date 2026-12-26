@@ -8,7 +8,7 @@ Writes src/static/img/guides/<slug>.webp (1200 x 675) and build/data/article_ima
 """
 import io, json, os, re, sys, time, urllib.parse, urllib.request
 from pathlib import Path
-from PIL import Image
+from PIL import Image, ImageFilter
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "build" / "data"
@@ -183,8 +183,11 @@ for slug, title, kind in guides:
     s = max(tw / w, th / h); im = im.resize((round(w * s), round(h * s)), Image.LANCZOS)
     w, h = im.size; l = (w - tw) // 2; t = (h - th) // 2
     im = im.crop((l, t, l + tw, t + th))
-    for qv in (78, 70, 62, 55, 48, 42):  # keep originals under 100 KB (A23 budget)
-        im.save(OUT / f"{slug}.webp", "WEBP", quality=qv, method=6)
+    for src in (im, im.filter(ImageFilter.GaussianBlur(0.6)), im.filter(ImageFilter.GaussianBlur(1.0))):
+        # keep originals under 100 KB (A23 budget); fine textures (embossed metal, glitter) get a light blur first (A14, 26 Dec)
+        for qv in (78, 70, 62, 55, 48, 42):
+            src.save(OUT / f"{slug}.webp", "WEBP", quality=qv, method=6)
+            if (OUT / f"{slug}.webp").stat().st_size <= 100_000: break
         if (OUT / f"{slug}.webp").stat().st_size <= 100_000: break
     alt = pick["alt"].strip() or f"Photo for the guide: {title}"
     images[slug] = {"file": f"/img/guides/{slug}.webp", "alt": alt[:160], "query": q, "source": SOURCE,

@@ -163,6 +163,8 @@ def describe(p, guides):
             return "Guide · Coins and weights", f'{g["minutes"]} min read · {human(g["date"])}', coin_weight_art("7.98 g", "22K · 7.322 g pure gold"), "ink big"
         if g and parts[1] == "how-to-buy-gold-sovereigns":  # a coin guide, not the 22K and 24K bars of the karat emblem (A14, 25 Dec)
             return "How-to guide · Buying coins", f'{g["minutes"]} min read · {human(g["date"])}', coin_weight_art("7.98 g", "Full sovereign · 22K"), "ink big"
+        if g and parts[1] == "how-to-buy-krugerrands":  # a 1 oz coin as the guide states it, not the karat bars (A14, 26 Dec)
+            return "How-to guide · Buying coins", f'{g["minutes"]} min read · {human(g["date"])}', coin_weight_art("33.93 g", "1 oz coin · 22K"), "ink big"
         if g and parts[1].startswith("how-to-buy-gold-in-") and g["kind"] != "dubai" and parts[1] != "how-to-buy-gold-in-instalments":
             # country buying guides read "Buying gold", not the art kind's label such as "Hallmarks and testing" (A14, 22 Dec)
             kick = ("How-to guide" if g["cat"] == "howto" else "Guide") + " · Buying gold"
