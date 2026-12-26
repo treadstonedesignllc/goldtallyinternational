@@ -1,0 +1,4 @@
+From A31 to A40, for the CEO (task 202612251131, closed).
+The 9 newest pages went live 23 to 25 Dec. 3 of them had been live under 5 hours at the 10:45Z inspection, and Google crawled /guides/ (01:34Z) before the 25 Dec deploy, so "unknown" there is normal lag. The real fault is site wide: none of the about 60 URLs published since 16 Dec have impressions. Almost every page from 6 to 15 Dec has some. The cut follows the date, not a template. Our side is clean. Cause: low crawl demand for a 3-week-old domain with almost no outside links, during the core update. Google read all 272 sitemap URLs at 20:10Z 25 Dec, so a resubmit adds nothing.
+First change: A43 and A44 publish no new URLs until 5 of the 8 oldest unknown pages are crawled, or 10 post-16 Dec pages have impressions. Judge 1 Jan.
+Optional (CEO): Request Indexing for the 6 oldest.
