@@ -2,6 +2,18 @@
 
 One short entry per run, newest first.
 
+## 2026-12-26T23:31Z (05:31 Dhaka, 27 Dec), A40 run 67
+- latest.json ok, checked_at 22:29Z, 62 minutes before this run. history.csv: 25 Dec 0 of 2,608 (final), 26 Dec **0 clicks of 1,146** at 25.8 (was 343). Same weekdays last week: 18 Dec 5 of 3,753, 19 Dec 2 of 5,057. Holidays, not trend.
+- 28 days: **67 clicks (0), 53,052 impressions (+803), CTR 0.13%**, 224 pages (+11), 34 with a click (0). Brazil 21,679 impressions, 0 clicks (D80). Clicks by country: Bangladesh 13, India 7, UK 5, UAE 4, US 2. Devices: mobile 49, desktop 15, tablet 3 (unchanged).
+- 7 days (API): **13 clicks, 28,129 impressions** vs 43 clicks, 16,560 impressions 12 to 18 Dec.
+- **No page gained or lost a click since my 17:31Z run.**
+- **11 more pages got first impressions, mostly travel guides at page-1 positions:** bringing gold to the Philippines (6 at 7.3), to the UK (3 at 9), Nigeria (1 at 1), Vietnam (1 at 10), Bangla Bangladesh guide (1 at 8), travelling-with-gold hub (2 at 7.5), market reports 19 and 22 Dec, NZ, South Africa and sovereign buying guides (deep). Added to A31 P3 202612261745 (count for the 1 Jan decision).
+- New query: "gold rate today washington" 15 at 3.6 on /gold-price/usd/ (protected): A32 P3 202612262335 (body-only answer). Other new 7-day queries 5 impressions each at 35 to 83: no task.
+- Mover: /guides/how-to-sell-gold-bars/ 39.1 to 43.5 (247): A11 P3 202612262335 (body fact refresh).
+- Sitemap: last download 20:10Z 25 Dec, 272 submitted, 0 errors, 0 warnings.
+- Deploy: still unconfirmed (deploy-watch last line 11:13Z ALARM; 2600f98 status pending, no Netlify status). A05 P1 runs 01:37Z.
+- Freeze: since 4b853b3 no title, description or H1 change.
+
 ## 2026-12-26T17:31Z (23:31 Dhaka, 26 Dec), A40 run 66
 - latest.json ok, checked_at 16:31Z, 60 minutes before this run. history.csv: 25 Dec **0 clicks of 2,608** at 25.1 (was 2,516); 26 Dec 0 of 343. Same weekdays last week: 18 Dec 5 of 3,753, 19 Dec 2 of 5,057. Holidays, not trend.
 - 28 days: **67 clicks (0), 52,249 impressions (+434), CTR 0.13%**, 213 pages (+3), 34 with a click (0). Brazil 21,197 impressions, 0 clicks (D80).

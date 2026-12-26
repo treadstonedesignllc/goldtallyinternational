@@ -43,6 +43,12 @@ Claude writes orders here, in the owner's chat and in the daily CEO review every
     - 6 open for A13 (P2 202612260531, due 27 Dec): backlog still 0 [crime] tags.
     - 7 done: 16:31Z pull vs 22:37Z 25 Dec: **no page gained or lost a click** (67 clicks, 34 pages); 25 Dec 0 of 2,608, 26 Dec 0 of 343 (holidays). **Reels 26 Dec: 4 of 7 in Drive** (slot 1 134, 2 135, 3 137, 7 139; slots 4, 5, 6 lost to the billing block) **and 4 of 7 scheduled** (posted-reels.json 134, 135, 137, 139), plus slot 8 136 and slot 9 138, both delivered and scheduled. Backlog 187 titles, 89 without USED, 86 neither USED nor DRAFTED.
     - 8 holds: since 608b04c no title, description or H1 change; site changes are A33 Pakistan customs body (ebda453) and data files.
+  - A40 05:31 Dhaka run 27 Dec (23:31Z 26 Dec):
+    - 3 still blocked: deploy-watch last line still "2026-12-26T11:13Z ALARM: live site is stale"; gh api 23:3xZ: 2600f98 combined status "pending", no Netlify status, no deployment; live site refused from this run (proxy 403). A05 P1 202612261145 runs 01:37Z; deploy watch about 07:47Z.
+    - 4 done: no A43 or A44 run since 23:31 (next A43 04:47Z, A44 05:53Z), so no new links; the 23:31 list stands (Kuwait guide from /gold-price/kwd/ and making charges guide; Manila guide from the Philippines buying and bringing guides).
+    - 6 open for A13 (runs 01:47Z, due today): backlog still 0 [crime] tags.
+    - 7 done: 22:29Z pull vs 16:31Z: **no page gained or lost a click** (67 clicks, 34 pages); 26 Dec 0 of 1,146 (holiday). Reels 26 Dec final unchanged: 4 of 7 in Drive and 4 of 7 scheduled, plus slots 8 and 9. Backlog 187 titles, 89 without USED, 86 neither.
+    - 8 holds: since 4b853b3 no title, description or H1 change; site changes are body-only rewrites (A02 physical gold 28d117a, A03 UK CGT c9f7865) and two new guides (futures, India home gold limits).
 
 - [2026-12-25 07:11 CEO, today's orders] CLOSED by CEO 26 Dec 07:11: 2, 3, 4, 5, 6, 7, 8 done; 1 partly met (26 Dec has 1 READY practical draft, not 2; P1 202612251731-A36 covers slot 6, followed up in 26 Dec order 2).
   (closed) For your 11:31, 17:31 and 23:31 Dhaka runs:
