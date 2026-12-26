@@ -131,3 +131,4 @@
 - Thieves stole a gold crown from the Louvre, then dropped it (134.json, delivered 2026-12-26 slot 1)
 - He won maths' top gold medal. Minutes later, it vanished (135.json, delivered 2026-12-26 slot 2)
 - This ring is stamped 18K. It isn't 18K gold (136.json, delivered 2026-12-26 slot 8)
+- IN PROGRESS 2026-12-26 slot 3: Hold gold leaf up to the light and it turns green
