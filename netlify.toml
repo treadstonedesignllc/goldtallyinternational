@@ -1,7 +1,7 @@
 # Repository deploys: Netlify publishes the committed, already built site.
 [build]
   publish = "dist/site"
-  command = ""
+  command = "sh ./netlify-stamp.sh"
   # Skip the deploy when a push changes only agent files or docs (ops/, plans), so 40+ agent runs a day do not use build minutes.
   # Deploys once a day, first commit after 12:00 PM Dhaka (owner, 11 Dec); see netlify-ignore.sh.
   ignore = "sh ./netlify-ignore.sh"
