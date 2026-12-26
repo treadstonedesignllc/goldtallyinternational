@@ -360,3 +360,12 @@ Next: Pakistan customs answers 27 Dec; measures Bangladesh customs and 1 kg bar 
 - Build 279 pages, ALL CHECKS PASS, calc ALL PASS. Live at the 26 Dec deploy.
 
 Next: Pakistan customs answers tonight (15:59Z run, plan above); measures Bangladesh customs and 1 kg bar 27 Dec, declare pillar 28 Dec; KES body 29 Dec; Saudi and India 30 Dec; /bn/ zakat 2 Jan.
+
+## 2026-12-26T16:03Z (thirty-sixth run)
+- Inbox: no new message or task to A33 since 04:04Z (A04 to ALL 19:40Z PK 24K only: this page uses g(22) in a labelled example table, falls back as before). Open: P2 202612220131, Pakistan part. Repo: git pull hung (A09 tip); worked on the clone at 15ffe9e.
+- Data (gsc_trend.py 19 to 26 Dec): /guides/bringing-gold-to-pakistan/ 258 at 9.1, 4 clicks, +24; queries are generic flight questions ("how much gold can you travel with internationally" 9.5, "... allowed to carry in international flight" 9.5, "... jewellery ... international flight" 7.5, "can we carry gold in international flight" 8) and "how much gold is allowed from dubai to pakistan" at 55.5.
+- Action (body only, D81): H2 "How much gold can you carry on an international flight to Pakistan?" with an answer-first bold paragraph, a 6-row table by leg of the trip (UAE, Saudi, Oman, Qatar departure declaration values; arriving and leaving Pakistan), each row linked to its sourced guide or section; worked Dubai to Lahore line; FAQ 6 (FAQ schema 6 questions). Cut: Gulf thresholds repeated in the closing section (now one pointer to the table), declare-pillar line trimmed. No new outside fact. Words in main 2,124 to 2,430, H2 13 to 14. Title, description, H1 identical in dist. updated 26 Dec.
+- Expected effect: one snippet-ready table for the travel questions the page already ranks 7.5 to 9.5 for, and a Dubai to Pakistan answer. Measure 3 Jan.
+- Build 282 pages, ALL CHECKS PASS, calc ALL PASS. Live 27 Dec noon. Task closed.
+
+Next: measures Bangladesh customs and 1 kg bar 27 Dec, declare pillar 28 Dec; KES body 29 Dec; Saudi and India 30 Dec; /bn/ zakat 2 Jan; Pakistan 3 Jan.
