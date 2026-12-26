@@ -439,7 +439,8 @@
     }
    ],
    "say": "So next time you see 18K, keep reading.",
-   "hold": 0.3
+   "hold": 0.3,
+   "instant": true
   },
   {
    "type": "end",
