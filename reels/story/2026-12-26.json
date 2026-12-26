@@ -1,0 +1,420 @@
+{
+ "id": "story-2026-12-26",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "story",
+ "slot": 9,
+ "date": "2026-12-26",
+ "music": "cinematic",
+ "music_acts": {
+  "1": "cinematic: wind through a canyon, a low cello and a slow heartbeat; one deep note on 'cancer'",
+  "2": "rise: a travelling pulse under the poem and the searchers, cut to near silence on 'deadly', then a swelling string line into 'Found'",
+  "3": "cinematic, quiet: a lone piano over the empty chair; the last note hangs on 'cross it'"
+ },
+ "title": "A dying man hid his gold. Five died looking for it",
+ "title_options": [
+  {
+   "text": "A dying man hid his gold. Five died looking for it",
+   "pick": true
+  },
+  {
+   "text": "His treasure map was a poem. Five people died",
+   "pick": false
+  },
+  {
+   "text": "Your treasure map is a poem: 40 pounds of gold",
+   "pick": false
+  }
+ ],
+ "on_screen_hook": "Your treasure map: one poem. Five died.",
+ "lesson": "Forrest Fenn, a Santa Fe art and antiquities dealer and former Air Force fighter pilot, was diagnosed with cancer and given a few years to live; an early version of his poem had him dying beside his treasure. He survived, and in 2010 hid a bronze chest of about 40 pounds holding gold coins, gold nuggets, gold dust and jewels, reported to be worth more than 1 million dollars, somewhere in the Rocky Mountains. The only map was a 24-line poem in his memoir The Thrill of the Chase. Hundreds of thousands searched and at least five searchers died. On 6 June 2020 Fenn announced it had been found; a federal court order later led his family to name the finder, Jack Stuef, a 32-year-old medical student from Michigan, who found it in Wyoming after about two years. Fenn died on 7 September 2020, aged 90, without revealing the spot.",
+ "surprise": "The place the treasure was found is where Fenn had written he wished to die, and neither he nor the finder ever revealed it.",
+ "acts": {
+  "1": "scenes 1 to 3: the poem that kills, Fenn and the cancer, the plan to die beside the gold",
+  "2": "scenes 4 to 8: he survives and hides 40 pounds of gold, the poem, the searchers, the twist (scene 7, five dead), found",
+  "3": "scenes 9 to 11: Fenn dies, the spot stays hidden and turns to the viewer, sign-off"
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "act": 1,
+   "setting": "mountain",
+   "camera": "punch",
+   "title": "Your treasure map: one poem. Five died.",
+   "highlight": [
+    "poem.",
+    "Five"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "poem.",
+     "s": "pop"
+    },
+    {
+     "at": "die",
+     "s": "impact"
+    }
+   ],
+   "say": "Your treasure map is a poem. Five people die following it.",
+   "visual_note": "A torn page of verse flutters down a dark canyon wall; the lines glow gold like a trail. On 'die' the trail ends at a cliff edge. Tally at the right, wide eyed, pointing."
+  },
+  {
+   "type": "story",
+   "act": 1,
+   "setting": "city",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "thinking",
+     "pose": "explain"
+    },
+    {
+     "who": "leo",
+     "pos": "left",
+     "expr": "sad",
+     "pose": "think"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Mexico.",
+     "s": "whoosh"
+    },
+    {
+     "at": "cancer.",
+     "s": "impact"
+    }
+   ],
+   "say": "Santa Fe, New Mexico. Forrest Fenn, art dealer, old fighter pilot, hears the word cancer.",
+   "visual_note": "A sunlit adobe gallery full of old pottery. An older man in a cowboy hat (Fenn, shown, never voiced) sits holding a doctor's letter, the light going grey around him. Tally on the desk beside him, quiet."
+  },
+  {
+   "type": "story",
+   "act": 1,
+   "setting": "mountain",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "worried",
+     "pose": "think"
+    },
+    {
+     "who": "leo",
+     "pos": "left",
+     "expr": "thinking",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "chest",
+     "s": "coin"
+    },
+    {
+     "at": "beside",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "His plan? Fill a bronze chest with gold, carry it into the wild, and die beside it.",
+   "visual_note": "Fenn kneels in pine forest beside a small bronze chest, lid open, gold glinting. He looks up at the sky. Tally sits on the lid, worried."
+  },
+  {
+   "type": "number",
+   "act": 2,
+   "label": "Pounds of treasure he hides",
+   "value": 40,
+   "suffix": "",
+   "sub": "Gold coins, nuggets and dust, hidden in 2010",
+   "cue": "forty",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "survives.",
+     "s": "ding"
+    },
+    {
+     "at": "forty",
+     "s": "coin"
+    }
+   ],
+   "say": "But he survives. So in 2010, he hides it anyway. Gold coins, gold nuggets, gold dust. Forty pounds.",
+   "visual_note": "Coins, nuggets and a stream of gold dust pour into the chest as a counter spins up to 40. Fenn closes the lid and walks off alone into the trees. Tally rides the counter."
+  },
+  {
+   "type": "story",
+   "act": 2,
+   "setting": "home",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "thinking",
+     "pose": "point"
+    },
+    {
+     "who": "leo",
+     "pos": "left",
+     "expr": "happy",
+     "pose": "explain"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "poem",
+     "s": "pop"
+    },
+    {
+     "at": "halt.",
+     "s": "ding"
+    }
+   ],
+   "say": "The only map is a poem in his memoir. Twenty four lines. It begins: where warm waters halt.",
+   "visual_note": "A book falls open on a kitchen table; the poem's lines lift off the page and curl into a river. Tally traces the first line with a glove."
+  },
+  {
+   "type": "story",
+   "act": 2,
+   "setting": "mountain",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "thousands",
+     "s": "whoosh"
+    },
+    {
+     "at": "Cliffs.",
+     "s": "impact"
+    }
+   ],
+   "say": "Hundreds of thousands of people go looking. Rivers. Canyons. Cliffs. For ten years, nobody finds it.",
+   "visual_note": "A montage of headlamps and backpacks streaming across a map of the Rockies, hundreds of tiny lights in canyons and riverbeds. A calendar flips through ten years. Tally in the middle, amazed."
+  },
+  {
+   "type": "statement",
+   "act": 2,
+   "kicker": "The hunt turns",
+   "text": "At least five never come home.",
+   "highlight": [
+    "five"
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "sad",
+    "pose": "think"
+   },
+   "sfx": [
+    {
+     "at": "deadly.",
+     "s": "impact"
+    },
+    {
+     "at": "cliff.",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "Then the hunt turns deadly. At least five searchers die. Swept away by rivers. Fallen from a cliff.",
+   "visual_note": "Five empty backpacks sit in a row on a riverbank at dusk, rescue lights blinking on the far side of the canyon. No bodies shown. Tally stands beside them, head down."
+  },
+  {
+   "type": "story",
+   "act": 2,
+   "setting": "mountain",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "cheer"
+    },
+    {
+     "who": "leo",
+     "pos": "left",
+     "expr": "happy",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "2020.",
+     "s": "whoosh"
+    },
+    {
+     "at": "Found.",
+     "s": "coin"
+    }
+   ],
+   "say": "June 2020. Fenn makes the call. Found. A medical student from Michigan, two years into his search.",
+   "visual_note": "Night in a Wyoming forest under a canopy of stars. A flashlight finds the bronze chest in the undergrowth; a young man in a hiking jacket (seen from behind, face never shown) lifts the lid. Fenn on a phone far away, smiling. Tally gasps."
+  },
+  {
+   "type": "story",
+   "act": 3,
+   "setting": "home",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "sad",
+     "pose": "think"
+    },
+    {
+     "who": "leo",
+     "pos": "left",
+     "expr": "sad",
+     "pose": "think"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "dies.",
+     "s": "ding"
+    },
+    {
+     "at": "where.",
+     "s": "pop"
+    }
+   ],
+   "say": "Three months later, Fenn dies. He's ninety. He never tells anyone where.",
+   "visual_note": "An empty armchair by a window in Santa Fe at sunset, a cowboy hat resting on it. Tally sits on the arm, quiet."
+  },
+  {
+   "type": "statement",
+   "act": 3,
+   "kicker": "Wyoming",
+   "text": "The spot is still out there.",
+   "highlight": [
+    "still"
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "either.",
+     "s": "pop"
+    },
+    {
+     "at": "you.",
+     "s": "impact"
+    }
+   ],
+   "say": "The finder won't say either. So the place he chose to die stays hidden. Your next hike could cross it.",
+   "visual_note": "A hiker's boots step over a mossy hollow under pines; the camera tilts down to a faint empty imprint the size of a small chest. Loops to the poem in frame 1. Tally looks straight at the camera."
+  },
+  {
+   "type": "end",
+   "act": 3,
+   "line": "One poem. Forty pounds of gold.",
+   "cta": "A new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden.",
+   "visual_note": "End card, Tally waves."
+  }
+ ],
+ "caption": "Your treasure map is a 24-line poem. Five people died following it.\n\nForrest Fenn was a Santa Fe art and antiquities dealer and a former Air Force fighter pilot. When he was diagnosed with cancer and given a few years to live, he planned to carry a bronze chest of gold into the wild and die beside it. He survived. In 2010 he hid the chest anyway: about 40 pounds of gold coins, gold nuggets, gold dust and jewels, said to be worth more than a million dollars. The only clue was a poem in his memoir, The Thrill of the Chase.\n\nHundreds of thousands of people went looking across the Rocky Mountains, and at least five searchers died. On 6 June 2020 Fenn announced the treasure had been found. Months later a court order made his family name the finder: Jack Stuef, a 32-year-old medical student from Michigan, who found it in Wyoming after about two years of searching. Fenn died on 7 September 2020, aged 90. Neither man ever said exactly where it was.\n\nWould you have gone looking, knowing the risks?",
+ "caption_options": [
+  {
+   "text": "Your treasure map is a 24-line poem. Five people died following it.\n\nForrest Fenn was a Santa Fe art and antiquities dealer and a former Air Force fighter pilot. When he was diagnosed with cancer and given a few years to live, he planned to carry a bronze chest of gold into the wild and die beside it. He survived. In 2010 he hid the chest anyway: about 40 pounds of gold coins, gold nuggets, gold dust and jewels, said to be worth more than a million dollars. The only clue was a poem in his memoir, The Thrill of the Chase.\n\nHundreds of thousands of people went looking across the Rocky Mountains, and at least five searchers died. On 6 June 2020 Fenn announced the treasure had been found. Months later a court order made his family name the finder: Jack Stuef, a 32-year-old medical student from Michigan, who found it in Wyoming after about two years of searching. Fenn died on 7 September 2020, aged 90. Neither man ever said exactly where it was.\n\nWould you have gone looking, knowing the risks?",
+   "pick": true
+  },
+  {
+   "text": "A dying man hid a chest of gold in the Rockies and left one poem as the map. It took ten years and cost at least five lives.\n\nThe true story of Forrest Fenn's treasure, and the medical student who finally found it in Wyoming in 2020.\n\nWhat would you have done with that poem?",
+   "pick": false
+  },
+  {
+   "text": "He planned to die next to his gold. Instead, hundreds of thousands of people went looking for it.\n\nSanta Fe, 2010: 40 pounds of gold coins, nuggets and dust in a bronze chest, a 24-line poem, and a hunt that ended in Wyoming in June 2020.\n\nWould you have searched, or stayed home?",
+   "pick": false
+  }
+ ],
+ "hashtags": [
+  "#gold",
+  "#truestory",
+  "#treasurehunt",
+  "#storytime",
+  "#mystery",
+  "#rockymountains"
+ ],
+ "hashtags_options": [
+  {
+   "tags": [
+    "#gold",
+    "#truestory",
+    "#treasurehunt",
+    "#storytime",
+    "#mystery",
+    "#rockymountains"
+   ],
+   "pick": true
+  },
+  {
+   "tags": [
+    "#gold",
+    "#treasure",
+    "#forrestfenn",
+    "#truestory",
+    "#adventure"
+   ],
+   "pick": false
+  },
+  {
+   "tags": [
+    "#gold",
+    "#hiddentreasure",
+    "#wyoming",
+    "#storytime",
+    "#history",
+    "#unsolved"
+   ],
+   "pick": false
+  }
+ ],
+ "link": "https://www.goldtallyinternational.com/?utm_source=instagram&utm_medium=social&utm_campaign=story-fenn-treasure-gold",
+ "sources": [
+  "AP via KOMO News, 8 Sep 2020 (https://komonews.com/news/entertainment/art-dealer-whose-treasure-sent-hunters-scouring-us-west-dies): antiquities dealer and author Forrest Fenn died 7 Sep 2020 at his Santa Fe home, aged 90; nearly two decades in the Air Force; the idea came 'when he was diagnosed with cancer and given just a few years to live'; bronze chest of gold dust, 'hundreds of rare gold coins and gold nuggets', pre-Columbian figures and jewellery; 40 pounds; poem in his 2010 memoir; 'hundreds of thousands' searched",
+  "AP via KSL, 15 Jun 2020 (https://www.ksl.com/article/46765073/rescuers-relieved-after-forrest-fenns-legendary-2m-treasure-found): 'Fenn stashed the chest in 2010'; decorated U.S. Air Force fighter pilot in the Vietnam War; 40-pound chest; purported 2 million dollar treasure; announced found on 6 June 2020: 'It was under a canopy of stars in the lush, forested vegetation of the Rocky Mountains'; 24-line poem",
+  "CBS News 48 Hours (https://www.cbsnews.com/news/forrest-fenn-treasure-five-deaths-48-hours): five people died searching (Randy Bilyeu and Paris Wallace on the Rio Grande, Eric Ashby in the Arkansas River, Jeff Murphy fell in Yellowstone, Mike Sexson in the Dinosaur National Monument area); an original version of the poem talked about his bones being next to the chest; estimated 1 million dollars; tens of thousands searched",
+  "Good Morning America / ABC, 8 Dec 2020 (https://www.goodmorningamerica.com/news/story/finder-rocky-mountain-treasure-chest-identified-32-year-74603009): finder Jack Stuef, 'a 32-year-old medical student', Michigan native; 'Stuef found it on June 6 in Wyoming', 'two years after his quest began'; found 'in the place where Fenn wrote that he wished to die'; at least five people died; more than 1 million dollars",
+  "CBS Colorado, 7 Dec 2020 (https://www.cbsnews.com/colorado/news/forrest-fenn-jack-steuf-hidden-treasure-wyoming): 'The treasure was found in June in Wyoming'; finder named as a result of a federal court order; the Fenn family faces lawsuits from other treasure hunters"
+ ],
+ "notes": "A49 26 Dec 2026. Playbook 26 Dec: 'Your' in frame 1 and the first spoken line on a famous gold hunt; the last line turns back to the viewer ('Your next hike could cross it': the spot has never been revealed). Twist at scene 7 (the deaths, about 47% in). Fenn's cancer year is not given in the sources read, so no year is said. Death count: 'at least five' (48 Hours, GMA; AP said at least four in June 2020). Value said only in the caption and lesson ('more than a million dollars'), never in a price sense. Guest 'leo' stands in for Fenn (shown, never voiced); the finder is shown from behind only. The poem is quoted for four words only ('where warm waters halt'). Dramatised: the doctor's letter, the empty armchair, the backpacks on the riverbank, the hiker's boots. No images of the deaths. Not in done.md or backlog. Big Maple Leaf (31.json) was considered and rejected as a repeat.",
+ "words": 169,
+ "planned_seconds": 65,
+ "twist_at_word": 96
+}
