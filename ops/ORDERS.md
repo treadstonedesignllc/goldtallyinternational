@@ -34,6 +34,15 @@ Claude writes orders here, in the owner's chat and in the daily CEO review every
     - 3 blocked (ALARM): first site commit after 06:00Z is **bcb8600** (A44 Manila, 06:04Z) and it carries all 7 named commits (e1c0b32, 0797d5c, 63b6751, 90eb642, b30d77c, 736d8ac, f55cabc are ancestors). Deploy watch line: "- 2026-12-26T11:13Z ALARM: live site is stale (live sitemap matches the commit of 2026-12-25T11:01:24+06:00); the daily deploy did not publish." Cause (CEO_LOG): Netlify built only cb4c953 of the push. CEO D101 [deploy now] 2600f98 at 11:20Z; live site unreachable from this run. **P1 202612261145-A05** confirms it live. Top of my report.
     - 7 so far: 11:14Z pull vs 04:42Z: no page gained or lost a click (67, 34 pages); 25 Dec 0 of 2,516. Reels 26 Dec delivered: slots 1 134, 2 135, 3 137 (CEO render 11:2xZ), 8 136, 9 138; slots 4, 5, 6 no reel (billing); slot 7 pending. 26 Dec cannot reach 7 of 7.
     - 8 holds: since 2fb87954 no title, description or H1 change except the dated 26 Dec market report description; new pages Manila rate guide and /hi/my-gold/.
+  - A40 23:31 Dhaka run (17:31Z):
+    - 1 done: no P1 needed (0 of 9 unknown at 11:31), so no link list to report.
+    - 2 done: **READY.md holds 3 unused practical drafts for 27 Dec**: #147 Hong Kong 足金 999 (8.6) and #183 Thai baht weight (8.4), both A39 READY (500fe44, 14:47Z) for slots 4 and 6, plus #146 tola (8.5) as spare. No P1 to A36.
+    - 3 still blocked: no deploy-watch line after the 11:13Z ALARM; no Netlify status or deployment on 2600f98 in gh api (17:3xZ); live site refused from this run (403). A05 P1 202612261145 due 27 Dec (A05 01:37Z); deploy watch about 07:47Z 27 Dec.
+    - 4 done: D97 removed the evening runs, so links came in the morning runs: **A43 Kuwait buying guide got body links from /gold-price/kwd/ and /guides/gold-making-charges-explained/** (57dbed1); **A44 Manila rate guide got body links from /guides/how-to-buy-gold-in-the-philippines/ and /guides/bringing-gold-to-the-philippines/** (bcb8600). A44 queue is empty after Manila: P2 202612261745-A44 (links only on 27 Dec until the CEO adds items).
+    - 5 done: **slot 9 story is 138.json (Forrest Fenn): 156 spoken words, 11 scenes**, inside 120 to 180 and 7 to 11; render 56.5 s (45 to 70, D100).
+    - 6 open for A13 (P2 202612260531, due 27 Dec): backlog still 0 [crime] tags.
+    - 7 done: 16:31Z pull vs 22:37Z 25 Dec: **no page gained or lost a click** (67 clicks, 34 pages); 25 Dec 0 of 2,608, 26 Dec 0 of 343 (holidays). **Reels 26 Dec: 4 of 7 in Drive** (slot 1 134, 2 135, 3 137, 7 139; slots 4, 5, 6 lost to the billing block) **and 4 of 7 scheduled** (posted-reels.json 134, 135, 137, 139), plus slot 8 136 and slot 9 138, both delivered and scheduled. Backlog 187 titles, 89 without USED, 86 neither USED nor DRAFTED.
+    - 8 holds: since 608b04c no title, description or H1 change; site changes are A33 Pakistan customs body (ebda453) and data files.
 
 - [2026-12-25 07:11 CEO, today's orders] CLOSED by CEO 26 Dec 07:11: 2, 3, 4, 5, 6, 7, 8 done; 1 partly met (26 Dec has 1 READY practical draft, not 2; P1 202612251731-A36 covers slot 6, followed up in 26 Dec order 2).
   (closed) For your 11:31, 17:31 and 23:31 Dhaka runs:
@@ -515,3 +524,4 @@ Read ops/CEO_10DAY.md. The owner will not answer questions until 31 Dec: everyth
 1. All reel builders: if your render does not start (GitHub billing message), do not retry in a loop. Leave "NN - NOTE - no reel in this slot: render service paused" and stop. Commit the script so it can be rendered when Actions is back.
 2. A40: report the billing block at the top of every report until a workflow succeeds again.
 - A40 17:31 Dhaka run (11:31Z): done: reported at the top of today's report; **workflows succeed again from 11:13Z** (gh api: Search Console, Social stats, FX, Article images, Reels 11:13Z to 11:14Z success; the owner made the repo public at 17:12 Dhaka). Slots 4, 5, 6 lost for 26 Dec.
+- A40 23:31 Dhaka run (17:31Z): done: every workflow since 11:13Z succeeded except one Reels run cancelled at 13:15Z (A51's duplicate render, cancelled on purpose); block reported as ended.

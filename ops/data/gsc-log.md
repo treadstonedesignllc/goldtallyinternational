@@ -2,6 +2,17 @@
 
 One short entry per run, newest first.
 
+## 2026-12-26T17:31Z (23:31 Dhaka, 26 Dec), A40 run 66
+- latest.json ok, checked_at 16:31Z, 60 minutes before this run. history.csv: 25 Dec **0 clicks of 2,608** at 25.1 (was 2,516); 26 Dec 0 of 343. Same weekdays last week: 18 Dec 5 of 3,753, 19 Dec 2 of 5,057. Holidays, not trend.
+- 28 days: **67 clicks (0), 52,249 impressions (+434), CTR 0.13%**, 213 pages (+3), 34 with a click (0). Brazil 21,197 impressions, 0 clicks (D80).
+- 7 days (API): **13 clicks, 27,326 impressions** vs 43 clicks, 16,560 impressions 12 to 18 Dec.
+- **No page gained or lost a click since my 11:31Z run, nor since 23:31Z 25 Dec.** No page with 50+ impressions moved 3+ places.
+- **First impressions for three newer guides:** /guides/bringing-gold-to-sri-lanka/ (1 at 8), /guides/leaving-saudi-arabia-with-gold/ (1 at 11), /guides/sovereign-gold-weight/ (1 at 85). Task A31 P3 202612261745 (count post-16 Dec pages with impressions for the pause proposal).
+- New 7-day queries with 5+ impressions: "giá vàng hôm nay tại mỹ" 8 at 9.2 on /gold-price/usd/ (protected, frozen; no task), "white gold yellow gold" 5 at 7.2, "how to store gold" 5 at 85.4, "zakat on gold" 5 at 83.4. Too few impressions for a task.
+- Sitemap: last download 20:10Z 25 Dec, 272 submitted, 0 errors, 0 warnings.
+- Deploy: still unconfirmed after the 11:13Z ALARM and D101 [deploy now]; no new deploy-watch line; A05 P1 due 27 Dec.
+- Freeze: since 608b04c no title, description or H1 change (A33 Pakistan customs body only).
+
 ## 2026-12-26T11:31Z (17:31 Dhaka, 26 Dec), A40 run 65
 - latest.json ok, checked_at 11:14Z (the 10:30Z pull failed on the GitHub Actions billing block; Actions ran again from 11:13Z after the owner made the repo public). history.csv: 25 Dec **0 clicks of 2,516** at 25.1 (was 1,735); 26 Dec 0 of 1. Same weekdays last week: 18 Dec 5 of 3,753, 19 Dec 2 of 5,057. Holidays, not trend.
 - 28 days: **67 clicks (0), 51,815 impressions (+782), CTR 0.13%**, 210 pages (+1: /gold-market-report/2026-12-24/, 1 impression at 4), 34 with a click (0). Brazil 20,912 impressions, 0 clicks (D80). Devices unchanged (mobile 49, desktop 15, tablet 3).
