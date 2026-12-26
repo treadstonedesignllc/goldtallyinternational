@@ -96,7 +96,7 @@ Added 2026-12-26 by A13: pitches 177 to 187, every source opened today (web fetc
 - Visuals: gold discs and a gold pipe packed into crates on "1874"; the crates flying back across a map to Kumasi on "home"; a library card stamped "LOAN" and then "2030" on "borrowed".
 - Note: keep apart from 39.json (Golden Stool) and 77.json (brass gold weights): one line on the stool only. Say "gold regalia", since Al Jazeera counts silver too. Respectful tone, no jokes about looting.
 
-### 183. [practical] Your Thai gold necklace is weighed in baht, not grams (added 2026-12-26) pattern: practical
+### 183. [practical] Your Thai gold necklace is weighed in baht, not grams (added 2026-12-26) pattern: practical DRAFTED reels/drafts/2026-12-26-thai-gold-baht-weight.json
 - Format: practical, gold people buy in Thailand and across Southeast Asia, channel IG and YT. Grep check: no sample or pitch mentions baht (tola is #146, a different unit). Link idea: a gold units or Thailand guide if one exists; /guides/gold-facts-and-figures/ otherwise.
 - Hook: Your Thai gold chain says "1 baht". That's a weight.
 - Story: a person (a traveller buying a gold chain in Bangkok), a want (to know how much gold is in "1 baht"), an obstacle (baht is also the name of the money), an ending (the rule: 1 baht of gold is about 15 grams of 96.5% gold).
