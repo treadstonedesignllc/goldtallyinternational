@@ -554,3 +554,34 @@ Notes:
 - Regression: A14's 25 Dec 06:06Z photo for /guides/bringing-gold-to-nigeria/ made a 110 KB phone copy (the build saved every 800 px copy at quality 72 with no size cap), and the USA guide copy (99 KB, known since 23 Dec) also put its page over 150 KB gzip; earlier runs checked only the 100 KB image line, not those pages. Fix in build/content_guides.py _small_src: a phone copy over 80 KB gets a light denoise (Gaussian 0.6, not visible at the 450 CSS px display size) and quality steps 72 to 48 until at or under 80 KB. Remade the 4 copies over 80 KB; the other 115 are untouched. No page, image choice or feature removed. LCP stays under 1.5 s.
 - Images (A14): 119 photos with an 800 px copy, largest now 75,102 B (how-to-pay-zakat-on-gold-business-stock, page 143 KB gzip). 1200 px originals over 100 KB: bringing-gold-to-nigeria 168 KB (new) plus usa, 14k, brazil; loaded only by 2x desktops; message to A14. Every /img/guides/ path referenced by a page exists. Largest /og/ preview 50 KB.
 - Next: measure every page with a photo, not only the image file sizes.
+
+## 2026-12-26T22:13Z (build of 284 pages, main at cf63aea6; throttled phone profile, median of 3)
+
+| Page | FCP ms | LCP ms | CLS | Requests | KB gzip | LCP element |
+|---|---|---|---|---|---|---|
+| / | 676 | 680 | 0.024 | 8 | 88 | p.h2-today-n |
+| /my-gold/ | 564 | 568 | 0 | 9 | 99 | p.lede |
+| /hi/my-gold/ (new, A12) | 608 | 608 | 0 | 9 | 100 | p.lede |
+| /gold-market-signal/ (A22 sideways scroll fix) | 588 | 640 | 0.016 | 8 | 85 | p.sx-lede |
+| /gold-price/ | 484 | 484 | 0 | 7 | 72 | p.lede |
+| /gold-price/usd/ | 480 | 520 | 0 | 7 | 76 | p.lede |
+| /gold-price/inr/ | 496 | 496 | 0 | 7 | 73 | h1 |
+| /gold-price/bdt/ | 468 | 504 | 0.001 | 7 | 72 | p.lede |
+| /gold-price/pkr/ | 480 | 496 | 0 | 7 | 73 | p.lede |
+| /guides/ | 540 | 564 | 0 | 7 | 77 | p.lede |
+| /guides/gold-facts-and-figures/ | 496 | 1088 | 0 | 8 | 105 | img |
+| /guides/what-is-916-gold/ | 472 | 1228 | 0.001 | 8 | 120 | img |
+| /guides/how-to-buy-physical-gold/ (A02 rewrite) | 500 | 1360 | 0 | 8 | 134 | img |
+| /guides/how-to-understand-gold-futures/ (new, A02) | 492 | 532 | 0 | 7 | 70 | p.lede |
+| /guides/how-to-pay-tax-on-selling-gold-in-the-uk/ (A03 body) | 516 | 900 | 0 | 8 | 86 | img |
+| /guides/how-much-gold-can-you-keep-at-home-in-india/ (new, A03) | 472 | 520 | 0 | 7 | 70 | p |
+| /guides/bringing-gold-to-pakistan/ (A33 body) | 468 | 772 | 0.001 | 8 | 79 | img |
+| /tools/ | 476 | 476 | 0 | 7 | 65 | p.lede |
+| /tools/zakat-on-gold-calculator/ | 480 | 480 | 0 | 7 | 70 | p.lede |
+| /gold-market-report/ | 484 | 484 | 0 | 7 | 66 | p.lede |
+
+Notes:
+- All 20 pages within budget, no render-blocking files, no code change. 27 Dec noon queue (physical gold rewrite, futures, UK CGT, India home gold, Pakistan customs, Hindi vault, signal fix) adds no weight beyond its templates.
+- Home CLS 0.024 (was 0.011 to 0.018 on earlier runs): still far under 0.1; watch next run.
+- Every photo page (123 pages with a /img/guides/ photo), static weight of HTML, CSS, JS and the 1200 px photo (an upper bound; phones load the 800 px copy): largest 144 KB (bringing-gold-to-india-from-abroad, gold-rate-in-manila-today), none over 150 KB.
+- Images (A14): 127 phone copies, largest 75,102 B (how-to-pay-zakat-on-gold-business-stock); no 1200 px original over 100 KB now (Nigeria's 168 KB original is gone); no /og/ preview over 60 KB.
