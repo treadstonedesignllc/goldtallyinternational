@@ -193,6 +193,7 @@ Each line repeats the first statement of the live silver page: the value of pure
 - [Silver Price Today in Singapore: Per Ounce and Kilo](https://www.goldtallyinternational.com/silver-price/sgd/): Silver price today in Singapore dollars per troy ounce, gram and kilo, for 999 and 925 silver, with GST rules and the date and source of every figure.
 
 ## How-to guides
+- [How Gold Futures Work: Contracts, Margin and Risks](https://www.goldtallyinternational.com/guides/how-to-understand-gold-futures/): How gold futures work: contract sizes on COMEX and BSE, margin and daily settlement with a worked example, expiry, rolling, delivery, regulators and risks.
 - [How to Buy Krugerrands: Sizes, Gold Content and Premiums](https://www.goldtallyinternational.com/guides/how-to-buy-krugerrands/): How to buy Krugerrands: weight and pure gold of all six sizes, how to judge a dealer's premium, buy back prices, UK VAT and CGT, and how to check a coin.
 - [How to Buy Gold in Kuwait: Cash Ban, Stamps, Making Charges](https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-kuwait/): How to buy gold in Kuwait: no VAT, the full cash ban for gold shops, making charges by type of piece, the ministry stamp, ID checks and a worked 21K bill.
 - [How to Buy Gold Sovereigns: Sizes, Premiums, VAT and Checks](https://www.goldtallyinternational.com/guides/how-to-buy-gold-sovereigns/): How to buy gold sovereigns: gold content of each size, bullion versus proof and dated coins, premium over gold value, UK VAT and how to check a coin.

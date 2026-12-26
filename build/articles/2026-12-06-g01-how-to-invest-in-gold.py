@@ -41,7 +41,7 @@ guide("how-to-invest-in-gold", "How to Invest in Gold: 6 Ways Compared, Costs an
 <p>Shares in mining companies tend to move with the gold price but also with each company's costs, debt, management and production. They can rise or fall much more than gold itself, and a company can fail. They are an investment in businesses, not in gold.</p>
 
 <h2>6. Futures and other derivatives</h2>
-<p>Futures let traders control a large amount of gold with a small deposit, called margin. That leverage magnifies gains and losses, and losses can exceed the deposit. Contracts expire and must be rolled over. A futures contract gives the right to buy or sell gold at a later date; as the CFTC points out, it does not give ownership of the gold itself. They are designed for professional and experienced traders.</p>
+<p>Futures let traders control a large amount of gold with a small deposit, called margin. That leverage magnifies gains and losses, and losses can exceed the deposit. Contracts expire and must be rolled over. A futures contract gives the right to buy or sell gold at a later date; as the CFTC points out, it does not give ownership of the gold itself. They are designed for professional and experienced traders. <a href="/guides/how-to-understand-gold-futures/">How gold futures work</a> explains margin, daily settlement, expiry and delivery with a worked example.</p>
 <p>On CME Group's COMEX exchange, the main gold contracts come in three sizes, according to CME's own comparison sheet:</p>
 {tbl(["Contract", "Gold per contract", "Smallest price move", "How it settles"], [
     ["Gold (GC)", "100 troy ounces", "$0.10 an ounce, $10.00 a contract", "Physical delivery"],
