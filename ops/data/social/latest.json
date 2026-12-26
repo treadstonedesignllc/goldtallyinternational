@@ -1,25 +1,25 @@
 {
- "run_utc": "2026-12-25T10:45Z",
+ "run_utc": "2026-12-26T01:43Z",
  "channels": {
   "instagram": {
    "id": "cmxkai45n14acmx07d27gx30a",
    "name": "Gold Tally International",
    "last_7_days": {
     "Reach": {
-     "sum": 3289.0,
-     "last": 915.0,
+     "sum": 4973.0,
+     "last": 1682.0,
      "change_pct": 5,
-     "days": 6
+     "days": 7
     },
     "Likes": {
-     "sum": 17.0,
-     "last": 17.0,
+     "sum": 34.0,
+     "last": 34.0,
      "change_pct": 5,
      "days": 1
     },
     "Views": {
-     "sum": 3749.0,
-     "last": 3749.0,
+     "sum": 5720.0,
+     "last": 5720.0,
      "change_pct": 5,
      "days": 1
     },
@@ -36,8 +36,8 @@
      "days": 1
     },
     "Saves": {
-     "sum": 0.0,
-     "last": 0.0,
+     "sum": 3.0,
+     "last": 3.0,
      "change_pct": 5,
      "days": 1
     },
@@ -48,8 +48,8 @@
      "days": 1
     },
     "Accounts Engaged": {
-     "sum": 20.0,
-     "last": 20.0,
+     "sum": 37.0,
+     "last": 37.0,
      "change_pct": 5,
      "days": 1
     },
@@ -60,28 +60,28 @@
      "days": 1
     },
     "Interactions": {
-     "sum": 20.0,
-     "last": 20.0,
+     "sum": 41.0,
+     "last": 41.0,
      "change_pct": 5,
      "days": 1
     }
    },
    "last_30_days": {
     "Reach": {
-     "sum": 7513.0,
-     "last": 915.0,
+     "sum": 9197.0,
+     "last": 1682.0,
      "change_pct": 5,
-     "days": 29
+     "days": 30
     },
     "Likes": {
-     "sum": 39.0,
-     "last": 39.0,
+     "sum": 56.0,
+     "last": 56.0,
      "change_pct": 5,
      "days": 1
     },
     "Views": {
-     "sum": 8381.0,
-     "last": 8381.0,
+     "sum": 10352.0,
+     "last": 10352.0,
      "change_pct": 5,
      "days": 1
     },
@@ -98,8 +98,8 @@
      "days": 1
     },
     "Saves": {
-     "sum": 6.0,
-     "last": 6.0,
+     "sum": 9.0,
+     "last": 9.0,
      "change_pct": 5,
      "days": 1
     },
@@ -110,8 +110,8 @@
      "days": 1
     },
     "Accounts Engaged": {
-     "sum": 57.0,
-     "last": 57.0,
+     "sum": 74.0,
+     "last": 74.0,
      "change_pct": 5,
      "days": 1
     },
@@ -122,8 +122,8 @@
      "days": 1
     },
     "Interactions": {
-     "sum": 58.0,
-     "last": 58.0,
+     "sum": 79.0,
+     "last": 79.0,
      "change_pct": 5,
      "days": 1
     }
@@ -137,31 +137,31 @@
      "sum": 0.0,
      "last": 0.0,
      "change_pct": null,
-     "days": 6
+     "days": 5
     },
     "Impressions": {
      "sum": 27.0,
      "last": 5.0,
      "change_pct": null,
-     "days": 6
+     "days": 5
     },
     "Pin Clicks": {
      "sum": 0.0,
      "last": 0.0,
      "change_pct": null,
-     "days": 6
+     "days": 5
     },
     "Engagement": {
      "sum": 0.0,
      "last": 0.0,
      "change_pct": null,
-     "days": 6
+     "days": 5
     },
     "Saves": {
      "sum": 0.0,
      "last": 0.0,
      "change_pct": null,
-     "days": 6
+     "days": 5
     }
    },
    "last_30_days": {
@@ -220,8 +220,8 @@
      "days": 1
     },
     "Videos": {
-     "sum": 49.0,
-     "last": 49.0,
+     "sum": 52.0,
+     "last": 52.0,
      "change_pct": 0,
      "days": 1
     },
@@ -270,8 +270,8 @@
      "days": 1
     },
     "Videos": {
-     "sum": 49.0,
-     "last": 49.0,
+     "sum": 52.0,
+     "last": 52.0,
      "change_pct": 0,
      "days": 1
     },
@@ -306,20 +306,20 @@
    "name": "Gold Tally International",
    "last_7_days": {
     "Estimated Minutes Watched": {
-     "sum": 73.0,
+     "sum": 83.0,
      "last": 17.0,
      "change_pct": null,
      "days": 5
     },
     "Average View Duration": {
-     "sum": 96.0,
-     "last": 24.0,
+     "sum": 98.0,
+     "last": 18.0,
      "change_pct": null,
      "days": 5
     },
     "Average View Percentage": {
-     "sum": 213.15,
-     "last": 55.35,
+     "sum": 220.95,
+     "last": 40.38,
      "change_pct": null,
      "days": 5
     },
@@ -336,28 +336,28 @@
      "days": 5
     },
     "Likes": {
-     "sum": 4.0,
-     "last": 0.0,
+     "sum": 5.0,
+     "last": 1.0,
      "change_pct": null,
      "days": 5
     }
    },
    "last_30_days": {
     "Estimated Minutes Watched": {
-     "sum": 350.0,
+     "sum": 367.0,
      "last": 17.0,
      "change_pct": null,
      "days": 28
     },
     "Average View Duration": {
-     "sum": 223.0,
-     "last": 24.0,
+     "sum": 241.0,
+     "last": 18.0,
      "change_pct": null,
      "days": 28
     },
     "Average View Percentage": {
-     "sum": 462.76,
-     "last": 55.35,
+     "sum": 503.14,
+     "last": 40.38,
      "change_pct": null,
      "days": 28
     },
@@ -374,8 +374,8 @@
      "days": 28
     },
     "Likes": {
-     "sum": 27.0,
-     "last": 0.0,
+     "sum": 28.0,
+     "last": 1.0,
      "change_pct": null,
      "days": 28
     }
@@ -2062,14 +2062,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 2.0,
-      "last": 2.0,
+      "sum": 3.0,
+      "last": 3.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 2.0,
-      "last": 2.0,
+      "sum": 3.0,
+      "last": 3.0,
       "change_pct": 0,
       "days": 1
      },
@@ -2132,8 +2132,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 23.0,
-      "last": 23.0,
+      "sum": 24.0,
+      "last": 24.0,
       "change_pct": 0,
       "days": 1
      },
@@ -3214,8 +3214,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 10.0,
-      "last": 10.0,
+      "sum": 11.0,
+      "last": 11.0,
       "change_pct": 0,
       "days": 1
      },
@@ -3336,8 +3336,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 6.0,
-      "last": 6.0,
+      "sum": 8.0,
+      "last": 8.0,
       "change_pct": 0,
       "days": 1
      },
@@ -3946,8 +3946,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 41.0,
-      "last": 41.0,
+      "sum": 43.0,
+      "last": 43.0,
       "change_pct": 0,
       "days": 1
      },
@@ -4114,8 +4114,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 13.0,
-      "last": 13.0,
+      "sum": 15.0,
+      "last": 15.0,
       "change_pct": 0,
       "days": 1
      },
@@ -4648,8 +4648,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 13.0,
-      "last": 13.0,
+      "sum": 14.0,
+      "last": 14.0,
       "change_pct": 0,
       "days": 1
      },
@@ -4732,8 +4732,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 9.0,
-      "last": 9.0,
+      "sum": 10.0,
+      "last": 10.0,
       "change_pct": 0,
       "days": 1
      },
@@ -4900,8 +4900,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 21.0,
-      "last": 21.0,
+      "sum": 23.0,
+      "last": 23.0,
       "change_pct": 0,
       "days": 1
      },
@@ -5228,8 +5228,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 31.0,
-      "last": 31.0,
+      "sum": 33.0,
+      "last": 33.0,
       "change_pct": 0,
       "days": 1
      },
@@ -5628,14 +5628,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 221.0,
-      "last": 221.0,
+      "sum": 222.0,
+      "last": 222.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 196.0,
-      "last": 196.0,
+      "sum": 197.0,
+      "last": 197.0,
       "change_pct": 0,
       "days": 1
      },
@@ -5724,8 +5724,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 13.0,
-      "last": 13.0,
+      "sum": 14.0,
+      "last": 14.0,
       "change_pct": 0,
       "days": 1
      },
@@ -6052,8 +6052,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 47.0,
-      "last": 47.0,
+      "sum": 48.0,
+      "last": 48.0,
       "change_pct": 0,
       "days": 1
      },
@@ -6078,14 +6078,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 167.0,
-      "last": 167.0,
+      "sum": 168.0,
+      "last": 168.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 154.0,
-      "last": 154.0,
+      "sum": 155.0,
+      "last": 155.0,
       "change_pct": 0,
       "days": 1
      },
@@ -6174,8 +6174,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 8.0,
-      "last": 8.0,
+      "sum": 9.0,
+      "last": 9.0,
       "change_pct": 0,
       "days": 1
      },
@@ -6426,8 +6426,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 102.0,
-      "last": 102.0,
+      "sum": 103.0,
+      "last": 103.0,
       "change_pct": 0,
       "days": 1
      },
@@ -6452,14 +6452,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 181.0,
-      "last": 181.0,
+      "sum": 182.0,
+      "last": 182.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 162.0,
-      "last": 162.0,
+      "sum": 163.0,
+      "last": 163.0,
       "change_pct": 0,
       "days": 1
      },
@@ -7173,14 +7173,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 327.0,
-      "last": 327.0,
+      "sum": 329.0,
+      "last": 329.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 300.0,
-      "last": 300.0,
+      "sum": 301.0,
+      "last": 301.0,
       "change_pct": 0,
       "days": 1
      },
@@ -7327,8 +7327,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 26.0,
-      "last": 26.0,
+      "sum": 27.0,
+      "last": 27.0,
       "change_pct": 0,
       "days": 1
      },
@@ -7423,8 +7423,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 28.0,
-      "last": 28.0,
+      "sum": 30.0,
+      "last": 30.0,
       "change_pct": 0,
       "days": 1
      },
@@ -7482,8 +7482,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 56.0,
-      "last": 56.0,
+      "sum": 58.0,
+      "last": 58.0,
       "change_pct": 0,
       "days": 1
      },
@@ -7720,8 +7720,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 43.0,
-      "last": 43.0,
+      "sum": 46.0,
+      "last": 46.0,
       "change_pct": 0,
       "days": 1
      },
@@ -7900,8 +7900,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 27.0,
-      "last": 27.0,
+      "sum": 28.0,
+      "last": 28.0,
       "change_pct": 0,
       "days": 1
      },
@@ -8452,8 +8452,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 4.0,
-      "last": 4.0,
+      "sum": 8.0,
+      "last": 8.0,
       "change_pct": 0,
       "days": 1
      },
@@ -8510,8 +8510,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 12.0,
-      "last": 12.0,
+      "sum": 14.0,
+      "last": 14.0,
       "change_pct": 0,
       "days": 1
      },
@@ -8568,8 +8568,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 18.0,
-      "last": 18.0,
+      "sum": 19.0,
+      "last": 19.0,
       "change_pct": 0,
       "days": 1
      },
@@ -8594,20 +8594,20 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 553.0,
-      "last": 553.0,
+      "sum": 555.0,
+      "last": 555.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 520.0,
-      "last": 520.0,
+      "sum": 522.0,
+      "last": 522.0,
       "change_pct": 0,
       "days": 1
      },
      "Saves": {
-      "sum": 0.0,
-      "last": 0.0,
+      "sum": 1.0,
+      "last": 1.0,
       "change_pct": 0,
       "days": 1
      },
@@ -8690,8 +8690,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 31.0,
-      "last": 31.0,
+      "sum": 33.0,
+      "last": 33.0,
       "change_pct": 0,
       "days": 1
      },
@@ -8748,8 +8748,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 12.0,
-      "last": 12.0,
+      "sum": 14.0,
+      "last": 14.0,
       "change_pct": 0,
       "days": 1
      },
@@ -8844,8 +8844,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 2.0,
-      "last": 2.0,
+      "sum": 1.0,
+      "last": 1.0,
       "change_pct": 0,
       "days": 1
      },
@@ -8940,8 +8940,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 24.0,
-      "last": 24.0,
+      "sum": 27.0,
+      "last": 27.0,
       "change_pct": 0,
       "days": 1
      },
@@ -9184,8 +9184,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 777.0,
-      "last": 777.0,
+      "sum": 603.0,
+      "last": 603.0,
       "change_pct": 0,
       "days": 1
      },
@@ -9358,8 +9358,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 4.0,
-      "last": 4.0,
+      "sum": 17.0,
+      "last": 17.0,
       "change_pct": 0,
       "days": 1
      },
@@ -9384,26 +9384,26 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 336.0,
-      "last": 336.0,
+      "sum": 1279.0,
+      "last": 1279.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 300.0,
-      "last": 300.0,
+      "sum": 1162.0,
+      "last": 1162.0,
       "change_pct": 0,
       "days": 1
      },
      "Saves": {
-      "sum": 0.0,
-      "last": 0.0,
+      "sum": 1.0,
+      "last": 1.0,
       "change_pct": 0,
       "days": 1
      },
      "Likes": {
-      "sum": 2.0,
-      "last": 2.0,
+      "sum": 12.0,
+      "last": 12.0,
       "change_pct": 0,
       "days": 1
      },
@@ -9480,8 +9480,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 12.0,
-      "last": 12.0,
+      "sum": 53.0,
+      "last": 53.0,
       "change_pct": 0,
       "days": 1
      },
@@ -9538,8 +9538,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 1.0,
-      "last": 1.0,
+      "sum": 8.0,
+      "last": 8.0,
       "change_pct": 0,
       "days": 1
      },
@@ -9564,14 +9564,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 164.0,
-      "last": 164.0,
+      "sum": 234.0,
+      "last": 234.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 144.0,
-      "last": 144.0,
+      "sum": 205.0,
+      "last": 205.0,
       "change_pct": 0,
       "days": 1
      },
@@ -9582,8 +9582,8 @@
       "days": 1
      },
      "Likes": {
-      "sum": 0.0,
-      "last": 0.0,
+      "sum": 1.0,
+      "last": 1.0,
       "change_pct": 0,
       "days": 1
      },
@@ -9634,8 +9634,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 2.0,
-      "last": 2.0,
+      "sum": 6.0,
+      "last": 6.0,
       "change_pct": 0,
       "days": 1
      },
@@ -9660,14 +9660,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 10.0,
-      "last": 10.0,
+      "sum": 110.0,
+      "last": 110.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 10.0,
-      "last": 10.0,
+      "sum": 104.0,
+      "last": 104.0,
       "change_pct": 0,
       "days": 1
      },
@@ -9730,8 +9730,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 21.0,
-      "last": 21.0,
+      "sum": 44.0,
+      "last": 44.0,
       "change_pct": 0,
       "days": 1
      },
@@ -9756,14 +9756,14 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 408.0,
-      "last": 408.0,
+      "sum": 587.0,
+      "last": 587.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 360.0,
-      "last": 360.0,
+      "sum": 534.0,
+      "last": 534.0,
       "change_pct": 0,
       "days": 1
      },
@@ -9774,8 +9774,8 @@
       "days": 1
      },
      "Likes": {
-      "sum": 6.0,
-      "last": 6.0,
+      "sum": 8.0,
+      "last": 8.0,
       "change_pct": 0,
       "days": 1
      },
@@ -9852,8 +9852,8 @@
     },
     "cmxk91c3z13f1mx07edexhf2x": {
      "Views": {
-      "sum": 2.0,
-      "last": 2.0,
+      "sum": 5.0,
+      "last": 5.0,
       "change_pct": 0,
       "days": 1
      },
@@ -9878,14 +9878,528 @@
     },
     "cmxkai45n14acmx07d27gx30a": {
      "Views": {
-      "sum": 105.0,
-      "last": 105.0,
+      "sum": 109.0,
+      "last": 109.0,
       "change_pct": 0,
       "days": 1
      },
      "Reach": {
-      "sum": 96.0,
-      "last": 96.0,
+      "sum": 101.0,
+      "last": 101.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Shares": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxpwbq8o071ntj07n6hhtyml": {
+     "Views": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Shares": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    }
+   }
+  },
+  "125": {
+   "title": "The biggest mass of gold ever found was crushed",
+   "posted_dhaka": "2026-12-25 21:00",
+   "stats": {
+    "cmxkd9hku15xwmx075b5s5dow": {
+     "Impressions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Pin Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Outbound Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxk91c3z13f1mx07edexhf2x": {
+     "Views": {
+      "sum": 9.0,
+      "last": 9.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Favorites": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    }
+   }
+  },
+  "126": {
+   "title": "Czechoslovakia's gold sat in London. Nazi Germany got it",
+   "posted_dhaka": "2026-12-26 00:00",
+   "stats": {
+    "cmxkd9hku15xwmx075b5s5dow": {
+     "Impressions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Pin Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Outbound Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxk91c3z13f1mx07edexhf2x": {
+     "Views": {
+      "sum": 1.0,
+      "last": 1.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Favorites": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    }
+   }
+  },
+  "128": {
+   "title": "A museum paid for this gold boat. Then a court took it",
+   "posted_dhaka": "2026-12-26 03:00",
+   "stats": {
+    "cmxk91c3z13f1mx07edexhf2x": {
+     "Views": {
+      "sum": 1.0,
+      "last": 1.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Favorites": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    }
+   }
+  },
+  "130": {
+   "title": "A gold tooth crown can be only 40% gold",
+   "posted_dhaka": "2026-12-26 06:00",
+   "stats": {
+    "cmxkd9hku15xwmx075b5s5dow": {
+     "Impressions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Pin Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Outbound Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxk91c3z13f1mx07edexhf2x": {
+     "Views": {
+      "sum": 1.0,
+      "last": 1.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Favorites": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxkai45n14acmx07d27gx30a": {
+     "Views": {
+      "sum": 201.0,
+      "last": 201.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Reach": {
+      "sum": 182.0,
+      "last": 182.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Shares": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxpwbq8o071ntj07n6hhtyml": {
+     "Views": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Shares": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    }
+   }
+  },
+  "127": {
+   "title": "Your gold passed the magnet test? So did tungsten",
+   "posted_dhaka": "2026-12-25 19:40",
+   "stats": {
+    "cmxkd9hku15xwmx075b5s5dow": {
+     "Impressions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Pin Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Outbound Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxk91c3z13f1mx07edexhf2x": {
+     "Views": {
+      "sum": 18.0,
+      "last": 18.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Favorites": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxkai45n14acmx07d27gx30a": {
+     "Views": {
+      "sum": 161.0,
+      "last": 161.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Reach": {
+      "sum": 156.0,
+      "last": 156.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 2.0,
+      "last": 2.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Shares": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxpwbq8o071ntj07n6hhtyml": {
+     "Views": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Shares": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    }
+   }
+  },
+  "129": {
+   "title": "A fish receipt stole 400 kilos of gold",
+   "posted_dhaka": "2026-12-25 22:30",
+   "stats": {
+    "cmxkd9hku15xwmx075b5s5dow": {
+     "Impressions": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Pin Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Outbound Clicks": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Saves": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxk91c3z13f1mx07edexhf2x": {
+     "Views": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Likes": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Comments": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Favorites": {
+      "sum": 0.0,
+      "last": 0.0,
+      "change_pct": 0,
+      "days": 1
+     }
+    },
+    "cmxkai45n14acmx07d27gx30a": {
+     "Views": {
+      "sum": 115.0,
+      "last": 115.0,
+      "change_pct": 0,
+      "days": 1
+     },
+     "Reach": {
+      "sum": 104.0,
+      "last": 104.0,
       "change_pct": 0,
       "days": 1
      },
@@ -10010,156 +10524,31 @@
    "title": "Gold Karat Chart: 24K to 9K Purity, Hallmarks and Value",
    "board": "gold-jewellery-guide",
    "posted_dhaka": "2026-12-20 15:30",
-   "stats": {
-    "Impressions": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    },
-    "Pin Clicks": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    },
-    "Outbound Clicks": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    },
-    "Saves": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    }
-   }
+   "stats": {}
   },
   "https://www.goldtallyinternational.com/gold-price/php/|c": {
    "title": "Gold rate today in the Philippines, per gram in pesos",
    "board": "gold-price-today",
    "posted_dhaka": "2026-12-20 19:30",
-   "stats": {
-    "Impressions": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    },
-    "Pin Clicks": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    },
-    "Outbound Clicks": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    },
-    "Saves": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    }
-   }
+   "stats": {}
   },
   "https://www.goldtallyinternational.com/guides/how-to-sell-gold-bars/|c": {
    "title": "How to Sell Gold Bars: Best Buyers and How Much You Get",
    "board": "selling-gold",
    "posted_dhaka": "2026-12-20 23:30",
-   "stats": {
-    "Impressions": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    },
-    "Pin Clicks": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    },
-    "Outbound Clicks": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    },
-    "Saves": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    }
-   }
+   "stats": {}
   },
   "https://www.goldtallyinternational.com/guides/zakat-deduction-from-bank-accounts-in-pakistan/|a": {
    "title": "Zakat Nisab in Pakistan: Bank Deduction Limit and 2.5%",
    "board": "zakat-on-gold",
    "posted_dhaka": "2026-12-21 07:30",
-   "stats": {
-    "Impressions": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    },
-    "Pin Clicks": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    },
-    "Outbound Clicks": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    },
-    "Saves": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    }
-   }
+   "stats": {}
   },
   "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-saudi-arabia/|c": {
    "title": "Buying Gold in Saudi Arabia: 15% VAT, 21K Jewellery, Marks",
    "board": "gold-buying-guide",
    "posted_dhaka": "2026-12-21 11:30",
-   "stats": {
-    "Impressions": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    },
-    "Pin Clicks": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    },
-    "Outbound Clicks": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    },
-    "Saves": {
-     "sum": 0.0,
-     "last": 0.0,
-     "change_pct": 0,
-     "days": 1
-    }
-   }
+   "stats": {}
   },
   "https://www.goldtallyinternational.com/guides/how-to-insure-gold/|c": {
    "title": "Gold Insurance: How to Insure Gold Jewellery and Bullion",
@@ -10285,6 +10674,24 @@
    "title": "Bank Locker for Gold: RBI Rules and What the Bank Pays",
    "board": "gold-coins-and-bars",
    "posted_dhaka": "2026-12-25 15:30",
+   "stats": {}
+  },
+  "https://www.goldtallyinternational.com/guides/how-jewellery-prices-are-calculated/|a": {
+   "title": "How Gold Jewellery Price Is Calculated: Formula and Example",
+   "board": "gold-jewellery-guide",
+   "posted_dhaka": "2026-12-25 19:30",
+   "stats": {}
+  },
+  "https://www.goldtallyinternational.com/gold-price/lkr/|a": {
+   "title": "Gold price in Sri Lanka today, per pawn and per gram",
+   "board": "gold-price-today",
+   "posted_dhaka": "2026-12-25 23:30",
+   "stats": {}
+  },
+  "https://www.goldtallyinternational.com/guides/gold-making-charges-explained/|c": {
+   "title": "How to Calculate Gold Making Charges: Formula, GST, Wastage",
+   "board": "gold-buying-guide",
+   "posted_dhaka": "2026-12-26 07:30",
    "stats": {}
   }
  }
