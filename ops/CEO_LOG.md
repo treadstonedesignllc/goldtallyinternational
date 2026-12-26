@@ -536,3 +536,4 @@ Checked: live site loads with today's prices (16:17Z). ElevenLabs: 35,927 of 121
 | # | Decision | Why | Measure | Judge on |
 |---|---|---|---|---|
 | 100 | Practical reels are our proven Instagram format: A13 keeps at least 6 verified [practical] pitches in the backlog at all times, A36 drafts practical first (D90/D94 stand), and the Viral Lab tests practical hooks ("your gold's stamp", "your pendant") on alternate days to 31 Dec | Every Instagram reel above 200 views since 20 Dec is practical (#121 1,279, #118 587, #112 545, #94 327, #109 293, #123 234, #130 201) | Instagram views of practical vs other reels, 27 to 31 Dec; a second 1,000+ reel | 31 Dec |
+- 2026-12-26 16:55 Dhaka: A51 prompt now says 45 to 70 seconds (owner present and approved; updated_at 10:54Z). All three Story Studio prompts match D96.
