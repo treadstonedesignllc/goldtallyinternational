@@ -129,4 +129,4 @@
 - The star on Italian gold tells you who made it (132.json, delivered 2026-12-25 slot 6)
 - Japan's ruler had a gold tea room that folded away (133.json, delivered 2026-12-25 slot 7)
 - Thieves stole a gold crown from the Louvre, then dropped it (134.json, delivered 2026-12-26 slot 1)
-- IN PROGRESS 2026-12-26 slot 2: A maths genius's gold medal was stolen minutes after he won it (135.json)
+- He won maths' top gold medal. Minutes later, it vanished (135.json, delivered 2026-12-26 slot 2)
