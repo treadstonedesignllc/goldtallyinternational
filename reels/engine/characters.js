@@ -1231,6 +1231,37 @@ function hcCrownSvg(id) {
     Array.from({ length: 17 }, (_, k) => { const x = -120 + k * 15; return `<circle cx="${x}" cy="${(-68 + 16 * (1 - Math.pow(x / 124, 2))).toFixed(1)}" r="4" fill="#FFFDF4" stroke="#B8A880" stroke-width="1.5"/><circle cx="${x}" cy="${(-4 + 14 * (1 - Math.pow(x / 124, 2))).toFixed(1)}" r="4" fill="#FFFDF4" stroke="#B8A880" stroke-width="1.5"/>`; }).join("") +
     `<path d="M-110 -16 Q0 2 110 -16" stroke="#FFFFFF" stroke-width="5" fill="none" opacity=".25"/>`;
 }
+// Empress Eugenie's crown (134.json): a generic drawing of a gold crown with eight eagles around the band, arches set with diamonds, emeralds on the band and an orb and cross on top. Not a likeness of the real piece's details.
+// Base centre at 0,0, about 270 wide and 300 tall. bend (0 to 1) crushes it: the arches lean and flatten, the band dents. id makes the gradient ids unique
+function egCrownSvg(id, bend) {
+  const b = bend || 0, g = "egg" + id, d = "egd" + id;
+  const topX = 46 * b, topY = -206 + 74 * b;
+  const bandY = x => (-62 + 14 * (1 - Math.pow(x / 124, 2)) + (b ? 16 * b * Math.exp(-Math.pow((x - 40) / 50, 2)) : 0));
+  const bandB = x => (-4 + 14 * (1 - Math.pow(x / 124, 2)) + (b ? 10 * b * Math.exp(-Math.pow((x - 40) / 50, 2)) : 0));
+  const xs = [-112, -56, 0, 56, 112];
+  const arch = x => { const y0 = bandY(x), cx = x * (0.95 - .25 * b) + 30 * b, cy = -184 + 60 * b + (x > 0 ? 30 * b : 0); return [x, y0, cx, cy]; };
+  const pt = (a, t) => { const [x0, y0, cx, cy] = a, u = 1 - t; return [u * u * x0 + 2 * u * t * cx + t * t * topX, u * u * y0 + 2 * u * t * cy + t * t * topY]; };
+  let s = `<defs><linearGradient id="${g}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><linearGradient id="${d}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3FCB86"/><stop offset="1" stop-color="#14794A"/></linearGradient></defs>`;
+  // back arches (thin, darker), then front arches
+  [-84, -28, 28, 84].forEach(x => { const a = arch(x); s += `<path d="M${a[0]} ${a[1].toFixed(1)} Q${a[2].toFixed(1)} ${(a[3] + 12).toFixed(1)} ${topX.toFixed(1)} ${topY.toFixed(1)}" fill="none" stroke="#8A5E12" stroke-width="12" stroke-linecap="round" opacity=".7"/>`; });
+  xs.forEach(x => { const a = arch(x), p = `M${a[0]} ${a[1].toFixed(1)} Q${a[2].toFixed(1)} ${a[3].toFixed(1)} ${topX.toFixed(1)} ${topY.toFixed(1)}`;
+    s += `<path d="${p}" fill="none" stroke="#7A5514" stroke-width="24" stroke-linecap="round"/><path d="${p}" fill="none" stroke="url(#${g})" stroke-width="16" stroke-linecap="round"/>`;
+    for (let k = 1; k < 6; k++) { const q = pt(a, k / 6.4); s += `<circle class="egdia" cx="${q[0].toFixed(1)}" cy="${q[1].toFixed(1)}" r="4.6" fill="#FFFFFF" stroke="#B8C4D0" stroke-width="1.5"/>`; } });
+  // orb and cross on top
+  s += `<g transform="translate(${topX.toFixed(1)} ${(topY - 14).toFixed(1)}) rotate(${(22 * b).toFixed(1)})"><circle r="22" fill="url(#${g})" stroke="#7A5514" stroke-width="4"/><path d="M-22 0 Q0 8 22 0" stroke="url(#${d})" stroke-width="7" fill="none"/><circle cx="-8" cy="-8" r="6" fill="#FFFFFF" opacity=".55"/>` +
+    `<rect x="-6" y="-60" width="12" height="40" rx="3" fill="url(#${g})" stroke="#7A5514" stroke-width="3"/><rect x="-19" y="-50" width="38" height="11" rx="3" fill="url(#${g})" stroke="#7A5514" stroke-width="3"/><circle cy="-44" r="4" fill="#FFFFFF"/></g>`;
+  // the band
+  let top = "", bot = ""; for (let x = -124; x <= 124; x += 8) { top += (x === -124 ? "M" : " L") + x + " " + bandY(x).toFixed(1); bot = " L" + x + " " + bandB(x).toFixed(1) + bot; }
+  s += `<path d="${top}${bot.replace(/^ L/, " L")} Z" fill="url(#${g})" stroke="#7A5514" stroke-width="5" stroke-linejoin="round"/>`;
+  for (let x = -116; x <= 116; x += 14) { s += `<circle class="egdia" cx="${x}" cy="${(bandY(x) + 7).toFixed(1)}" r="4" fill="#FFFFFF" stroke="#B8C4D0" stroke-width="1.5"/><circle class="egdia" cx="${x}" cy="${(bandB(x) - 7).toFixed(1)}" r="4" fill="#FFFFFF" stroke="#B8C4D0" stroke-width="1.5"/>`; }
+  [-90, -30, 30, 90].forEach(x => { const y = (bandY(x) + bandB(x)) / 2; s += `<ellipse class="egem" cx="${x}" cy="${y.toFixed(1)}" rx="13" ry="10" fill="url(#${d})" stroke="#0E5A36" stroke-width="3"/><ellipse cx="${x - 4}" cy="${(y - 3).toFixed(1)}" rx="4" ry="3" fill="#FFFFFF" opacity=".6"/>`; });
+  [-120, -60, 0, 60, 120].forEach(x => { const y = (bandY(x) + bandB(x)) / 2; s += `<circle cx="${x}" cy="${y.toFixed(1)}" r="9" fill="#FFFFFF" stroke="#B8C4D0" stroke-width="2"/>`; });
+  // eagles at the foot of the arches (five of the eight show from the front)
+  xs.forEach(x => { const y = bandY(x) - 20, r = (b ? 20 * b * (x > 0 ? 1 : -.4) : 0);
+    s += `<g class="egeagle" transform="translate(${x} ${y.toFixed(1)}) rotate(${r.toFixed(1)})"><path d="M0 -12 L7 -3 L26 -12 L20 2 L8 2 L5 16 L-5 16 L-8 2 L-20 2 L-26 -12 L-7 -3 Z" fill="url(#${g})" stroke="#7A5514" stroke-width="3" stroke-linejoin="round"/><circle cy="-14" r="6" fill="url(#${g})" stroke="#7A5514" stroke-width="3"/></g>`; });
+  s += `<path d="M-110 ${(bandB(-110) - 12).toFixed(1)} Q0 ${(bandB(0) - 10).toFixed(1)} 110 ${(bandB(110) - 12).toFixed(1)}" stroke="#FFFFFF" stroke-width="4" fill="none" opacity=".25"/>`;
+  return s;
+}
 function icCrownSvg(id, band) {
   // the Iron Crown (99.json): a low circlet of hinged gold panels with gems and enamel rosettes, seen slightly from above; the thin inner band (class icband) shows along the back rim.
   // Base centre at 0,0, about 300 wide and 140 tall. band: colour of the inner band ("#4E545E" reads as iron, "#E4E9F0" as silver)
@@ -1429,6 +1460,20 @@ function prop(type, label) {
         `<g class="grroom"><g transform="translate(200 238) scale(.74)">${csRoomSvg(n, { gold: true, red: true })}<g clip-path="url(#grclip)"><rect class="grshine" x="-80" y="-220" width="50" height="360" fill="#FFFFFF" opacity=".3" transform="skewX(-18)"/></g></g></g>` +
         `<g class="grcrate" opacity="0"><g transform="translate(200 250)">${csCrate(190)}</g></g>` +
         `<g class="grtag" opacity="0"><rect x="80" y="330" width="240" height="60" rx="30" fill="#F0C75A" stroke="#7A5210" stroke-width="5"/><text x="200" y="371" text-anchor="middle" font-family="Inter" font-weight="900" font-size="30" fill="#1B120C">PACKS AWAY</text></g>`;
+    })(),
+    louvrecrown: (() => { // hook prop (134.json): see the louvre block in template.html. A gold crown (egCrownSvg) on a red cushion in a glass case from frame 1; on stole_cue a hole cracks in the glass and the crown lifts out through it; on drop_cue it falls to the floor, lands bent (egCrownSvg bend 1), dust puffs and a DROPPED! tag pops
+      const n = "plc";
+      return `<defs><radialGradient id="lcgl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".7"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient><linearGradient id="lcgs" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E8F4FF" stop-opacity=".34"/><stop offset="1" stop-color="#9CC4E8" stop-opacity=".14"/></linearGradient></defs>` +
+        `<ellipse class="lcglow" cx="200" cy="230" rx="190" ry="170" fill="url(#lcgl)" opacity=".6"/>` +
+        `<path d="M10 386 L390 386" stroke="#5A4A3A" stroke-width="6" stroke-linecap="round" opacity=".7"/>` +
+        `<g class="lccase"><rect x="96" y="300" width="208" height="62" rx="6" fill="#2A2F3A" stroke="#151820" stroke-width="5"/><rect x="104" y="308" width="192" height="8" fill="#F0C75A" opacity=".7"/>` +
+        `<ellipse cx="200" cy="300" rx="92" ry="14" fill="#A61E2A" stroke="#5E0E16" stroke-width="4"/>` +
+        `<rect x="106" y="96" width="188" height="204" fill="url(#lcgs)" stroke="#E6F3FF" stroke-width="5"/><path d="M126 116 L176 116 M126 128 L150 128" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity=".6"/></g>` +
+        `<g class="lchole" opacity="0"><circle cx="200" cy="150" r="30" fill="#0E1626" opacity=".55" stroke="#FFFFFF" stroke-width="4"/><path d="M200 150 L150 106 M200 150 L262 112 M200 150 L282 182 M200 150 L124 196 M200 150 L214 238" stroke="#FFFFFF" stroke-width="3" opacity=".85"/></g>` +
+        `<g class="lccrown"><g transform="translate(200 292) scale(.56)">${egCrownSvg(n + "a", 0)}</g></g>` +
+        `<g class="lcbent" opacity="0"><g transform="translate(200 386) scale(.56)">${egCrownSvg(n + "b", 1)}</g></g>` +
+        `<g class="lcdust" opacity="0">${[-1, 1].map(s => `<circle cx="${200 + s * 90}" cy="376" r="18" fill="#D8CFC0"/><circle cx="${200 + s * 120}" cy="370" r="12" fill="#D8CFC0"/>`).join("")}</g>` +
+        `<g class="lctag" opacity="0"><rect x="90" y="8" width="220" height="64" rx="32" fill="#E5534B" stroke="#FFFFFF" stroke-width="5"/><text x="200" y="52" text-anchor="middle" font-family="Inter" font-weight="900" font-size="36" fill="#FFFFFF">DROPPED!</text></g>`;
     })(),
     starclasp: (() => {
       // hook and loop prop (132.json): a gold chain ending in a clasp tag stamped with a tiny star mark and 750; a magnifier over the tag shows the star in a flattened hexagon with 00 CE; on star_cue the star flashes and the lens punches in; a WHO MADE IT? pill on made_cue

@@ -1,1 +1,335 @@
-{}
+{
+ "id": "sample-134",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "music": "drive",
+ "title": "Thieves stole a gold crown from the Louvre, then dropped it",
+ "lesson": "On the morning of 19 October 2025, thieves reached a window of the Louvre's Apollo Gallery in Paris with a freight lift, forced their way in and cut through display cases. The robbery took under eight minutes (Euronews: six to seven) and they made away with eight pieces of royal jewellery. Empress Eugenie's gold crown, made by Alexandre-Gabriel Lemonnier for the 1855 Universal Exhibition and set with eight golden eagles, 56 emeralds and 1,354 diamonds, was found damaged on the pavement outside the museum after being dropped. The Louvre's director said it was likely damaged when it was pulled out of its case through the small cut made in the glass, rather than by the fall. It is the only piece recovered; the other seven were still missing as of October 2026. The museum says it can be fully restored without reconstruction.",
+ "surprise": "The one crown the Louvre thieves dropped was not crushed by the fall: it was crushed being pulled through the small hole they cut in its case. And it is the only piece that came back.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "museum",
+   "wall": false,
+   "plain": true,
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.2,
+   "title": "A stolen gold crown, dropped.",
+   "highlight": [
+    "gold",
+    "dropped."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "prop": {
+    "type": "louvrecrown",
+    "pos": "left",
+    "size": 580,
+    "left": 0,
+    "stole_cue": "stole",
+    "drop_cue": "dropped",
+    "top": 500
+   },
+   "sfx": [
+    {
+     "at": "Thieves",
+     "s": "whoosh"
+    },
+    {
+     "at": "stole",
+     "s": "impact"
+    },
+    {
+     "at": "Louvre.",
+     "s": "riser"
+    },
+    {
+     "at": "dropped",
+     "s": "impact"
+    }
+   ],
+   "say": "Thieves stole an empress's gold crown from the Louvre. Then they dropped it!"
+  },
+  {
+   "type": "louvre",
+   "mode": "ask",
+   "title": "Did the fall crush it?",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "think",
+    "emote": "question"
+   },
+   "crush_cue": "crush",
+   "rewind_cue": "rewind.",
+   "sfx": [
+    {
+     "at": "crush",
+     "s": "pop"
+    },
+    {
+     "at": "rewind.",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "So did the fall crush it? Let's rewind."
+  },
+  {
+   "type": "louvre",
+   "mode": "lift",
+   "title": "Paris, 19 October 2025",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "date_cue": "October",
+   "lift_cue": "lift",
+   "window_cue": "window",
+   "louvre_cue": "Louvre.",
+   "sfx": [
+    {
+     "at": "October",
+     "s": "impact"
+    },
+    {
+     "at": "lift",
+     "s": "riser"
+    },
+    {
+     "at": "window",
+     "s": "pop"
+    },
+    {
+     "at": "Louvre.",
+     "s": "ding"
+    }
+   ],
+   "say": "October 19, 2025, in Paris. Thieves ride a freight lift up to a window of the Louvre.",
+   "hold": 0.2
+  },
+  {
+   "type": "louvre",
+   "mode": "cut",
+   "title": "Under eight minutes",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "cut_cue": "cut",
+   "min_cue": "under",
+   "eight_cue": "royal",
+   "gone_cue": "gone.",
+   "sfx": [
+    {
+     "at": "force",
+     "s": "whoosh"
+    },
+    {
+     "at": "cut",
+     "s": "riser"
+    },
+    {
+     "at": "minutes,",
+     "s": "ding"
+    },
+    {
+     "at": "royal",
+     "s": "pop"
+    },
+    {
+     "at": "gone.",
+     "s": "impact"
+    }
+   ],
+   "say": "They force their way in and cut through the glass cases. In under eight minutes, eight royal jewels are gone.",
+   "hold": 0.2
+  },
+  {
+   "type": "louvre",
+   "mode": "crown",
+   "title": "The crown they dropped",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "drop_cue": "dropped",
+   "name_cue": "Empress",
+   "gold_cue": "Gold,",
+   "eagle_cue": "eagles,",
+   "em_cue": "56",
+   "dia_cue": "1,354",
+   "sfx": [
+    {
+     "at": "dropped",
+     "s": "impact"
+    },
+    {
+     "at": "Empress",
+     "s": "whoosh"
+    },
+    {
+     "at": "Gold,",
+     "s": "coin"
+    },
+    {
+     "at": "eagles,",
+     "s": "pop"
+    },
+    {
+     "at": "56",
+     "s": "pop"
+    },
+    {
+     "at": "1,354",
+     "s": "ding"
+    }
+   ],
+   "say": "But one more is dropped as they flee: Empress Eugénie's crown. Gold, eight golden eagles, 56 emeralds and 1,354 diamonds.",
+   "hold": 0.3
+  },
+  {
+   "type": "louvre",
+   "mode": "found",
+   "title": "Found on the pavement",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "out_cue": "outside",
+   "crush_cue": "crushed",
+   "sfx": [
+    {
+     "at": "found",
+     "s": "whoosh"
+    },
+    {
+     "at": "outside",
+     "s": "pop"
+    },
+    {
+     "at": "crushed",
+     "s": "impact"
+    }
+   ],
+   "say": "It's found on the pavement outside the museum, crushed and bent.",
+   "hold": 0.2
+  },
+  {
+   "type": "louvre",
+   "mode": "twist",
+   "title": "Here's the twist",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "fall_cue": "didn't",
+   "dir_cue": "director",
+   "squeeze_cue": "squeezed",
+   "hole_cue": "hole",
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "riser"
+    },
+    {
+     "at": "didn't",
+     "s": "impact"
+    },
+    {
+     "at": "director",
+     "s": "pop"
+    },
+    {
+     "at": "squeezed",
+     "s": "whoosh2"
+    },
+    {
+     "at": "hole",
+     "s": "ding"
+    }
+   ],
+   "say": "Here's the twist. The fall didn't crush it. The museum's director says it was squeezed through the small hole they cut in its case.",
+   "hold": 0.3
+  },
+  {
+   "type": "louvre",
+   "mode": "payoff",
+   "title": "Where is it now?",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer",
+    "emote": "idea"
+   },
+   "rec_cue": "recovered.",
+   "seven_cue": "seven",
+   "miss_cue": "missing.",
+   "fix_cue": "restored.",
+   "sfx": [
+    {
+     "at": "recovered.",
+     "s": "ding"
+    },
+    {
+     "at": "seven",
+     "s": "pop"
+    },
+    {
+     "at": "missing.",
+     "s": "impact"
+    },
+    {
+     "at": "crown?",
+     "s": "whoosh"
+    },
+    {
+     "at": "restored.",
+     "s": "coin"
+    }
+   ],
+   "say": "It's the only piece recovered. The other seven are still missing. And the crown? It can be fully restored.",
+   "hold": 0.4
+  },
+  {
+   "type": "end",
+   "line": "The crown the thieves dropped",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Thieves stole an empress's gold crown from the Louvre, then dropped it.\n\nOn the morning of 19 October 2025, thieves used a freight lift to reach a window of the Louvre's Apollo Gallery in Paris, forced their way in and cut through the display cases. In under eight minutes they got away with eight pieces of royal jewellery.\n\nOne more piece was dropped as they fled: Empress Eugénie's gold crown, made for the 1855 Universal Exhibition, with eight golden eagles, 56 emeralds and 1,354 diamonds. It was found damaged outside the museum.\n\nThe twist: the fall is not what crushed it. The Louvre's director said it was likely damaged as it was pulled out through the small cut in its case. It is the only piece recovered so far, and the museum says it can be fully restored.\n\nWhat would you have guessed crushed it? Tell us in the comments.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#louvre",
+  "#crownjewels",
+  "#paris",
+  "#history",
+  "#truecrime"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-store-gold-safely/?utm_source=instagram&utm_medium=social&utm_campaign=tally-louvre-crown",
+ "sources": [
+  "PBS NewsHour (AP), 'Louvre promises to restore imperial crown dropped by thieves during museum heist', 7 Nov 2025 (opened 2026-12-26 via search then fetch): 'with the help of a freight lift'; 'using disc cutters to cut through display cases'; 'eight objects on display'; 'found damaged outside the Louvre after apparently being dropped'; the director said it was 'likely damaged when it was removed from its display case through a \"small cut\" made by the disc cutter, rather than when it fell down on the ground'. https://www.pbs.org/newshour/world/louvre-promises-to-restore-imperial-crown-dropped-by-thieves-during-museum-heist",
+  "Smithsonian Magazine, 10 Feb 2026 (opened 2026-12-26): 'on the morning of October 19, 2025'; 'through a second-floor window'; 'adorned with 56 emeralds, eight golden eagles and 1,354 diamonds'; made by 'Alexandre Gabriel Lemonnier', 'Created for the Universal Exhibition in Paris in 1855'; 'the only stolen piece recovered on the day of the theft'; 'the other jewels haven't been found'. https://www.smithsonianmag.com/smart-news/jewel-thieves-dropped-this-crushed-crown-as-they-fled-the-louvre-now-the-historic-headdress-will-be-restored-to-its-former-glory-180988151/",
+  "Euronews, 5 Feb 2026 (opened 2026-12-26): 'The robbery on 19 October lasted between six and seven minutes'; 'Its complete restoration will therefore be possible without reconstruction or restitution'. https://www.euronews.com/2026/02/05/louvre-heist-empress-eugenies-crown-left-by-thieves-will-be-fully-restored",
+  "Wikipedia, '2025 Louvre heist' (opened 2026-12-26): 'eight pieces of the French Crown Jewels'; 'The entire robbery took just under eight minutes'; the crown was crushed by 'pulling it through an opening in the glass cases that was too small for it'; 'The location of the jewels remains unknown as of October 2026'. Wikipedia, 'Crown of Empress Eugénie': 'The gold crown is set with diamonds and emeralds'; 'dropped on the sidewalk outside of the museum'. https://en.wikipedia.org/wiki/2025_Louvre_heist ; https://en.wikipedia.org/wiki/Crown_of_Empress_Eug%C3%A9nie",
+  "Sortiraparis, updated 21 Jul 2026 (opened 2026-12-26): 'the seven other stolen jewels remain missing'. https://www.sortiraparis.com/en/news/in-paris/articles/349408-have-the-stolen-jewels-from-the-louvre-museum-been-recovered",
+  "Note: duration differs (Euronews six to seven minutes, Wikipedia just under eight), so the reel says 'under eight minutes'. What is missing from the crown differs (Euronews one decorative element, AP one gold eagle, Wikipedia an eagle and 10 diamonds), so the reel says only that it can be fully restored. No loot value, suspects or arrests (live case)."
+ ]
+}
