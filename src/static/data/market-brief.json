@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-27T00:25:00Z",
+  "updated": "2026-12-27T06:20:00Z",
   "price_note": "Spot gold was up 0.5% at $3,641.19 an ounce at 13:17 GMT on Thursday 24 December, Reuters reported via Kitco; markets were closed on Friday 25 December and over the weekend and reopen on Monday 28 December, so there is no newer benchmark price.",
   "fundamental": {
     "score": -0.55,
     "confidence": "Medium"
   },
-  "headline": "Gold markets reopen 28 Dec after a 15% yearly fall, with Iran's 26 Dec tanker mine claims unverified",
-  "summary": "Spot gold was at $3,641.19 an ounce on 24 December, down over 15% for the year, Reuters reported via Kitco, and markets stay closed until Monday 28 December. Markets were pricing about an 85% chance of a quarter-point Fed rate rise in January, Reuters reported, and November core PCE inflation of 3.4% was its highest in three years, Kitco reported. Iran's military said on 26 December that four tankers caught fire after hitting mines near the Strait of Hormuz while using channels not authorised by Tehran, Reuters reported, adding that the reports cannot be verified; the US has called earlier mine claims false. Bearish weight is 6 and bullish weight 2 out of 10, a raw reading of -0.80, adjusted by 0.25 towards zero to -0.55 because a January rate rise is already largely priced in; confidence is medium. The reading is unchanged: no market has traded since 24 December, and our analysis desk found no newer reports on rates, inflation or Gulf shipping overnight.",
+  "headline": "Gold markets reopen 28 Dec as Iran says tankers using unauthorised Hormuz routes had US air cover",
+  "summary": "Spot gold was at $3,641.19 an ounce on 24 December, down over 15% for the year, Reuters reported via Kitco, and markets stay closed until Monday 28 December. Markets were pricing about an 85% chance of a quarter-point Fed rate rise in January, Reuters reported, and November core PCE inflation of 3.4% was its highest in three years, Kitco reported. Iran's Revolutionary Guards navy said the latest two tankers hit by mines west of the Strait of Hormuz were moving oil through unauthorised routes under the protection of US military aircraft, The Nation reported on 27 December citing IRNA; the claims are not independently verified and the US has called earlier mine claims false. Bearish weight is 6 and bullish weight 2 out of 10, a raw reading of -0.80, adjusted by 0.25 towards zero to -0.55 because a January rate rise is already largely priced in; confidence is medium. The reading is unchanged: no market has traded since 24 December, and the only new reports overnight are Iranian statements on Gulf shipping.",
   "factors": [
     {
       "name": "US interest rates",
@@ -52,7 +52,7 @@
       "name": "Iran and Gulf shipping attacks",
       "direction": "bullish",
       "weight": 2,
-      "detail": "Iran's military said on 26 December that four tankers caught fire after hitting mines near the Strait of Hormuz while trying to cross through channels not authorised by Tehran, according to Iranian state television, Reuters reported, adding that the reports cannot immediately be verified. Iran's Revolutionary Guards had said four tankers hit mines on 25 December, AP reported via Africanews. US Treasury Secretary Scott Bessent has called the mine claims false. Risk to energy shipping usually supports demand for safe assets.",
+      "detail": "Iran's military said on 26 December that four tankers caught fire after hitting mines near the Strait of Hormuz while using channels not authorised by Tehran, Reuters reported, adding that the reports cannot immediately be verified. The Revolutionary Guards navy said the latest two had US military air cover and that its action would not be limited to the waterway, The Nation reported on 27 December citing IRNA. US Treasury Secretary Scott Bessent has called the mine claims false, and President Trump said on 24 December that the US controls the Strait of Hormuz. Risk to energy shipping usually supports demand for safe assets.",
       "source": {
         "title": "The Times of Israel (Reuters): Four tankers catch fire after hitting mines in Hormuz, Iran's military claims",
         "url": "https://www.timesofisrael.com/liveblog_entry/four-tankers-catch-fire-after-hitting-mines-in-hormuz-irans-military-claims/"
@@ -70,6 +70,14 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-27",
+      "title": "Iran's Revolutionary Guards navy says the latest two mined tankers used unauthorised routes under US military air cover",
+      "source": "The Nation (Pakistan), citing IRNA",
+      "url": "https://www.nation.com.pk/27-Dec-2026/iran-says-four-oil-tankers-hit-mines-near-strait-hormuz",
+      "impact": "bullish",
+      "why": "A warning that action would not be limited to the waterway keeps the risk to energy shipping in place, which usually supports demand for safe assets, though the claims are not independently verified."
+    },
     {
       "date": "2026-12-26",
       "title": "Iran's military says four tankers caught fire after hitting mines near the Strait of Hormuz on 26 December",
@@ -103,28 +111,20 @@
       "why": "The US denial leaves the scale of the shipping risk unclear, which limits how much the Iranian claims add to safe-asset demand."
     },
     {
-      "date": "2026-12-25",
-      "title": "An AFP investigation finds no evidence of naval mines among about 200 reported vessel attacks since February",
-      "source": "Gulf News",
-      "url": "https://gulfnews.com/world/mena/irgc-navy-claims-3-oil-tankers-suffered-after-striking-naval-mines-in-hormuz-1.500795626",
-      "impact": "neutral",
-      "why": "Doubt over the mine claims limits how much they add to safe-asset demand, though attacks by missiles and drones continue."
-    },
-    {
-      "date": "2026-12-24",
-      "title": "44% of 214 retail investors in a Kitco survey name gold as the metal they expect to do best in 2027",
-      "source": "Kitco",
-      "url": "https://www.kitco.com/news/article/2026-12-24/retail-traders-see-gold-top-metal-2027-wall-street-experts-see-potential",
-      "impact": "neutral",
-      "why": "Survey views show sentiment among individual investors but do not change the rate and dollar forces driving the market now."
-    },
-    {
       "date": "2026-12-24",
       "title": "Gold is on course for a third weekly loss, down over 15% for the year, as markets price more Fed rate rises",
       "source": "Kitco (Reuters)",
       "url": "https://www.kitco.com/news/off-the-wire/2026-12-24/gold-heads-third-straight-weekly-loss-fed-rate-hike-concerns",
       "impact": "bearish",
       "why": "An 85% chance of a January rate rise and about 63% for March keep the cost of holding gold, which pays no interest, in focus."
+    },
+    {
+      "date": "2026-12-24",
+      "title": "President Trump says the US controls Iran's oil and the Strait of Hormuz and warns Iran to behave",
+      "source": "The Times of Israel",
+      "url": "https://www.timesofisrael.com/liveblog_entry/trump-on-iran-if-they-dont-behave-they-wont-be-around-very-long/",
+      "impact": "neutral",
+      "why": "The warning raises tension, but the claim of US control points to shipping staying open, so the effect on safe-asset demand is mixed."
     },
     {
       "date": "2026-12-23",
@@ -169,14 +169,10 @@
     "Whether bets on a January Fed rate rise (about 85%) change before the Fed meets on 26 and 27 January.",
     "US Treasury yields after they rose above 5% on 21 December, and the dollar.",
     "The minutes of the Fed's December meeting on 30 December and the December US jobs report on 8 January.",
-    "Shipping through the Strait of Hormuz, where Iran reports more tankers hit by mines and the US disputes the mine claims.",
+    "Shipping through the Strait of Hormuz, where Iran reports more tankers hit by mines and warns of wider action, and the US disputes the mine claims.",
     "Price moves when markets reopen on 28 December, in thin year-end trade with US markets closed on 1 January."
   ],
   "history": [
-    {
-      "updated": "2026-12-12T06:22:00Z",
-      "fundamental": -0.73
-    },
     {
       "updated": "2026-12-12T12:20:00Z",
       "fundamental": -0.73
@@ -411,6 +407,10 @@
     },
     {
       "updated": "2026-12-27T00:25:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-27T06:20:00Z",
       "fundamental": -0.55
     }
   ]
