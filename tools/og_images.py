@@ -172,9 +172,14 @@ def describe(p, guides):
         if g and ("locker" in parts[1] or "store-gold" in parts[1]):  # storage guides are not "Selling gold" (A14, 21 Dec)
             kick = ("How-to guide" if g["cat"] == "howto" else "Guide") + " · Storing gold"
             return kick, f'{g["minutes"]} min read · {human(g["date"])}', locker_art(), "ink big"
+        if g and ("futures" in parts[1] or "invest" in parts[1] or "etf" in parts[1]):  # investing guides (incl. halal investing) got tola or hallmark emblems (A14, 27 Dec)
+            kick = ("How-to guide" if g["cat"] == "howto" else "Guide") + " · Investing in gold"
+            return kick, f'{g["minutes"]} min read · {human(g["date"])}', art.art_price(), "cream"
         if g:
             kick = ("How-to guide" if g["cat"] == "howto" else "Guide") + " · " + GUIDE_KIND.get(g["kind"], "Gold")
             return kick, f'{g["minutes"]} min read · {human(g["date"])}', art.art_guide(g["kind"]), "ink big"
+    if parts[0] == "guides" and "storing" in parts[-1]:  # storing and inheriting hub: the locker wall, not the tola emblem (A14, 27 Dec)
+        return "Guides · Storing and inheriting", "Sourced, dated, no predictions", locker_art(), "ink big"
     if parts[0] == "guides" and parts[-1] == "travelling-with-gold":
         return "Guides · Travel and customs", "Allowances by country, sourced and dated", travel_art(), "ink big"
     if parts[0] == "guides":

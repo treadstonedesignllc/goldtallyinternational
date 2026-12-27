@@ -90,7 +90,10 @@ BAD = {"woman", "women", "girl", "man", "men", "person", "people", "model", "fac
        # A14 review 18 (25 Dec): what the first fallback run let through
        "guitar", "bigsby", "cabin", "ghost", "toy", "bear", "teddy", "cutlery", "spoon", "spoons", "fork", "forks", "knife",
        "knives", "notebook", "notebooks", "chime", "chimes", "wind chime", "dance", "dancer", "bali", "balinese", "david",
-       "star of david", "jewish", "judaism", "larimar", "roof", "tiles", "yuan", "ingots", "drops", "water drops"}
+       "star of david", "jewish", "judaism", "larimar", "roof", "tiles", "yuan", "ingots", "drops", "water drops",
+       # A14 review 20 (27 Dec): ship figurehead in Portsmouth, church relic locket, seashell pendants, sink plug chain
+       "ship", "boat", "bow", "figurehead", "portsmouth", "relic", "holy", "saint", "church", "religion", "seashell",
+       "seashells", "shell", "shells", "beach", "plug", "fontaine", "sink"}
 # Photographers whose gold bars all carry one company's logo and slogan.
 BAD_USERS = {"global_intergold", "hamiltonleen", "motionstock",  # motionstock: 3D cash renders with currency signs
              "zlaťáky"}  # Czech dealer: bars with refiner logos (Heraeus) next to platinum bars

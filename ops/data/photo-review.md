@@ -230,3 +230,15 @@ Rejected 17. The catch-all fallbacks ("gold jewelry", the city word alone, "silv
 ## Review 19, 2026-12-26T06:10Z
 New since review 18: 0 photos. The 26 Dec "Article images" run (51905545046, 05:52Z) failed before starting: GitHub Actions refused the job ("recent account payments have failed or your spending limit needs to be increased"). Checked: none of the 17 photos rejected on 25 Dec is in article_images.json, src/static/img/guides or dist/site; no rejected [source, photo_id] is in use (115 photos, 170 rejects). Open slots stay open until Actions billing is fixed.
 Size fix (A23 message 20261225T2216): 4 originals over the 100 KB cap recompressed with a light blur (Nigeria 168 to 94 KB, USA 152 to 96 KB, 14K stamp 118 to 100 KB, Brazil 104 to 99 KB), viewed after. tools/pexels_images.py now blurs fine textures (0.6, then 1.0) before it gives up on the cap, so the next run cannot skip it.
+
+## Review 20, 2026-12-27T05:30Z
+New since review 19: 8 photos from the hand-started "Article images" run 51939619554 (26 Dec 11:13Z, after Actions billing was fixed; "added 8, total 123"). Contact sheet of all 8 viewed. The run also logged "no photo" for 31 guides (coins, bars, bangles and souq phrases); today's 11:17 Dhaka run had not committed at review time, so its photos are reviewed next run.
+Kept 4, alt written and alt_seen set: bringing-gold-to-india-from-abroad (knotted gold box chain), gold-hallmarks-explained (engraved gold ring with a green stone), gold-rate-in-lagos-today (lagoon bridge, tagged Lagos Nigeria; alt does not name the bridge, unconfirmed), gold-rate-in-manila-today (skyline with the word MANILA laid over it; right city, keep until a cleaner skyline appears).
+Rejected 4 (files and entries deleted, ids in image_rejects.json; tools/pexels_images.py now blocks ship, boat, bow, figurehead, portsmouth, relic, holy, saint, church, religion, seashell, shell, beach, plug, fontaine, sink):
+
+| Guide | Photo | Why | Query old -> new |
+|---|---|---|---|
+| bringing-gold-to-kenya | Pixabay 2765393 | ship figurehead (a face) in Portsmouth, wrong country | gold chain closeup -> gold bracelet |
+| bringing-gold-to-nepal | Pixabay 2719125 | church relic locket, religious object, not about gold travel | gold necklace pendant -> gold earrings |
+| bringing-gold-to-the-uk | Pixabay 974426 | seashell costume pendants | gold necklace and passport in suitcase -> gold ring |
+| leaving-saudi-arabia-with-gold | Pixabay 2669697 | sink plug chain in water, not gold | gold necklace jewellery -> gold bracelet jewelry |
