@@ -549,3 +549,18 @@ Since about 05:42Z (11:42 Dhaka) every GitHub workflow fails before starting: "T
 |---|---|---|---|---|
 | 101 | Deploy gate asks the live site: a Netlify build step writes /deployed.txt (window and commit); the gate skips if today's window is already live or nothing changed since the live commit, else deploys. Fallback to the D87 git rule if the stamp cannot be read. One [deploy now] today (15 credits) publishes 26 Dec and the first stamp | Two bugs in five days came from guessing deploy state from git history | One deploy per day, deploy watch ok every day to 31 Dec | 31 Dec |
 - 17:30 Dhaka: CEO rendered 137 (slot 3) and 138 (slot 9) after Actions came back, checked stills and loudness (-14.6 and -14.3 LUFS, 56 s each), delivered to Drive 2026-12-26 with caption docs, marked delivered in done.md for tonight's posting. Slots 4, 5 and 6 have no script today.
+
+### Judged 2026-12-27 (morning review)
+- D101 deploy gate: [deploy now] 2600f98 was the tip of its own push (11:20:11Z, GitHub activity) and it published. The CEO started deploy watch by hand at 01:17Z: "2026-12-27T01:18Z ok: live site matches 2026-12-26T14:53:01+06:00" (1f4b9d6). Lagos, Krugerrands, Kuwait and Manila are live. GitHub shows no Netlify commit status on any commit, so "pending" was never evidence either way. The rest of D101 (one deploy a day, watch ok to 31 Dec) is judged on 31 Dec.
+- D97: met. A43 and A44 show once-a-day schedules (updated_at 26 Dec 10:32Z and 10:33Z); neither fired on the evening of 26 Dec (last fired 04:47Z and 05:53Z). Closed.
+- D91 and D92: closed on 24 Dec (both status files written every run since). Closed.
+- 26 Dec orders: 1, 2, 4, 5, 7, 8 done; 3 done late (deploy confirmed above); 6 open with A13 (due today). Closed.
+- Drive 2026-12-26 (CEO check): 01, 02, 03, 07 mp4 (6.40 to 6.42 MB) plus caption docs, 08 VIRAL and 09 STORY with caption docs; NOTE docs for 04, 05, 06 (billing block) and a stale 03 NOTE beside the 03 reel the CEO rendered later. 4 of 7.
+- Scheduled employees: every listed Gold Tally task's last run succeeded; none failed or stale. A15, A17, A28, A30 and the CEO 2 PM browser task stay paused. No schedule changed.
+- Search Console 22:29Z pull: 67 clicks, 53,052 impressions, CTR 0.13% (28 days; was 67 and 50,411). Daily clicks 20 to 26 Dec: 2, 1, 2, 5, 1, 0, 0 (holidays). 7 days 13 vs 43. 224 pages with impressions (+11, mostly travel guides at page-1 positions), 34 with a click. 0 of 9 newest pages unknown to Google (A34, 26 Dec).
+
+## 2026-12-27 (morning review)
+| # | Decision | Why | Measure | Judge on |
+|---|---|---|---|---|
+| 102 | A44 publishes no new city page to 31 Dec (its queue is empty and stays empty): each run adds inbound body links to its newest city pages and gives one of its 17 Dec+ city pages a primary, dated local anchor (A10's note) | New pages are only now getting indexed and first impressions; links and source quality on the 15 new city pages are worth more than a 16th page while clicks are flat | Impressions and clicks on A44 pages from 17 Dec, 27 Dec to 3 Jan; no new A44 page | 4 Jan |
+- 2026-12-27 morning brief: https://docs.google.com/document/d/1wWlBV_bxcOc1jrjZvGzE8_WuUeqscY6gq4ROBbPwEUo/edit
