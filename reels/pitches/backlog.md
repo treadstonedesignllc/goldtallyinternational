@@ -54,7 +54,7 @@ Added 2026-12-27 by A13: pitches 188 to 198, every source opened today (web fetc
 - Visuals: a gold band with blue beads in a lab safe on "safe"; the bracelet hopping between three hands with price tags on "sold"; a crucible glowing and the shape vanishing into liquid on "melted".
 - Note: the money figures are the sale chain, not a value of the object; show them as small tags, no price talk. Bead count differs (CBS "beads", Smithsonian "one bead"): say "lapis lazuli beads" only if shown, else "a blue stone". Respectful tone; the suspects are not named on screen. NBC refused fetch.
 
-### 190. [crime] The gentleman robber who left poems for the gold company (added 2026-12-27)
+### 190. [crime] The gentleman robber who left poems for the gold company (added 2026-12-27) USED 2026-12-27 slot 3 (143.json). Builder searched, then fetched Smithsonian, HISTORY.com, Mental Floss, CDCR and Wikipedia; every voice line confirmed. Voice says 'about 90 laundries' (Wikipedia around 90, Mental Floss 91), mark read 'F, X, O, 7' (Smithsonian 0, Wikipedia O), 'he said it was never loaded' (CDCR), 'shots rang out' (shooter differs), 'carried much of its gold' (HISTORY.com), no start year (1875 vs 1877). New scene type bart (gold, sack, poem, last, mark, gent, payoff) and hook prop bartcoach. Render 57.4 s, -14.5 LUFS
 - Format: crime, Wild West (USA), channel YT.
 - Hook: He robbed 28 gold coaches and never fired a shot.
 - Story: a person (Charles Boles, known as Black Bart), a want (the Wells Fargo treasure boxes on California's stagecoaches), an obstacle (eight years of detectives), an ending (a dropped handkerchief and its laundry mark).
