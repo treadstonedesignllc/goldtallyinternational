@@ -37,3 +37,14 @@ Spend money, post as the owner, create new accounts, send emails or outreach, ch
 - 27 Dec: weekly growth review.
 - 28 Dec: TikTok verdict.
 - 31 Dec: 10-day report to the owner.
+
+## Status at the weekly review, 27 Dec (Search Console 26 Dec 22:29Z, social 26 Dec)
+| Target for 31 Dec | Now | Read |
+|---|---|---|
+| Google 7-day clicks 80 | 13 | Far behind. Core update (done 18 Dec) plus Christmas; 49 of 67 clicks in 28 days are mobile |
+| Weekday clicks 12/day | 0 to 5 | Far behind |
+| Pages with clicks 70 | 34 of 224 seen | Behind |
+| New pages 50 | about 30 since 21 Dec (280 live) | Behind but moving |
+| Viral reels over 1,000 views 2 | 1 (#121 pendant, Instagram 1,279) | Halfway |
+| Instagram 7-day views 6,000 | 5,720 | Close |
+| TikTok any distribution | 0 views | Missed so far |

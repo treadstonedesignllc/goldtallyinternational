@@ -30,6 +30,9 @@ Quality bar (both agents): every page answers one real question for one country 
 21. how-to-buy-gold-in-thailand
 22. how-to-buy-gold-in-south-africa [done 2026-12-21 20:00Z by A02 (c65c8a0), not A43: A43 skips it; note by A09]
 
+## Weekly review 27 Dec: top priority for A44 (CEO decision 102)
+0. **916-gold-rate-today** (new page, before the rest of the A44 queue): "916 gold rate today" has 4 clicks at position 4.1 and "916 22k gold rate today" 1 click at 9.6, but Google sends them to /gold-price/try/ (Turkish lira), which cannot answer them. Build one page that answers the query: today's 22K (916) price per gram and per 8 g sovereign/pavan in INR, AED, SAR, QAR, KWD, OMR, MYR and SGD from the live data, what 916 means (91.6% gold, BIS hallmark HUID, Gulf and Malaysian 916 stamps), why shop rates differ from spot (making charges, GST/VAT), sourced. Link it from what-is-916-gold, 22k-vs-24k-gold, the INR and Gulf price pages and gold-rate-in-mumbai/chennai pages. Do not change /gold-price/try/ (protected, D89).
+
 ## A44 queue: city gold rate pages (top first, only where a real local rate or market source exists)
 1. gold-rate-in-bangalore-today [done 2026-12-18, A44]
 2. gold-rate-in-ahmedabad-today [done 2026-12-18, A44]

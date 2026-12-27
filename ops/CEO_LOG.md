@@ -564,3 +564,14 @@ Since about 05:42Z (11:42 Dhaka) every GitHub workflow fails before starting: "T
 |---|---|---|---|---|
 | 102 | A44 publishes no new city page to 31 Dec (its queue is empty and stays empty): each run adds inbound body links to its newest city pages and gives one of its 17 Dec+ city pages a primary, dated local anchor (A10's note) | New pages are only now getting indexed and first impressions; links and source quality on the 15 new city pages are worth more than a 16th page while clicks are flat | Impressions and clicks on A44 pages from 17 Dec, 27 Dec to 3 Jan; no new A44 page | 4 Jan |
 - 2026-12-27 morning brief: https://docs.google.com/document/d/1wWlBV_bxcOc1jrjZvGzE8_WuUeqscY6gq4ROBbPwEUo/edit
+
+## Weekly review 27 Dec 2026 (CEO, run unattended; owner hand-over week)
+Data: Search Console API 26 Dec 22:29Z (Chrome not used).
+- 28 days: 67 clicks, 53,052 impressions, CTR 0.13%. 7 days: 13 clicks, 28,129 impressions. Daily 13 to 26 Dec: 4, 7, 3, 14, 6, 5, 2, 2, 1, 2, 5, 1, 0, 0 (last two partial and holidays).
+- Real demand is mobile: 49 clicks of 12,149 mobile impressions (0.40%). Desktop shows 40,676 impressions and 15 clicks, mostly Brazil: /gold-price/brl/ has 14,189 impressions for English "gold price for today" and "gold rate today" at positions 6 to 8 with zero clicks, the rank-checker pattern of D80. Desktop impressions are noise; judge growth on mobile and on clicks.
+- What earns clicks: the Bangla BDT page (10, position 10.5), customs guides for India, Pakistan and Bangladesh (4, 4, 3), Kenya and Turkey price pages (5 each), Saudi buying guide, 21K explainer, Mumbai rate page, BAJUS history.
+- New opportunity: "916 gold rate today" clicks at position 4.1 land on the Turkish lira page, a mismatch. Decision 102 gives A44 a dedicated 916 page first. "silver rate today grt" (380 impressions, position 6.4 on /silver-price/) noted for A33; no title change to protected pages.
+- Priorities kept: freeze on clicked and near-click pages to 4 Jan (D81, D89); A43 continues the buying-guide queue (Oman, Kenya, Indonesia, Thailand); A43/A44 inbound links daily (D97); practical reels first on social (D100); links from other sites remain the biggest gap (owner asked 23 Dec about the 26 outreach drafts; no answer, nothing sent).
+| # | Decision | Why | Measure | Judge on |
+|---|---|---|---|---|
+| 102 | A44 builds /guides/916-gold-rate-today/ before the rest of its queue (22K per gram in INR and Gulf, Malaysian, Singapore currencies, sourced 916 explainer, linked from the 916, 22K and city pages) | Google already shows us at position 4.1 for "916 gold rate today", but on the Turkish lira page; a matching page should take that click and its siblings | The new page's impressions and clicks for 916 queries | 10 Jan |
