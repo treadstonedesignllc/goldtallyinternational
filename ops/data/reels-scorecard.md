@@ -19,6 +19,15 @@ Owner: A39, Reels Editor. Since 10 December (drafts only) every draft in reels/d
 - When a source lists examples ('copper, silver, platinum, or another hard, durable metal'), the voice keeps them as examples ('like'), never as the full list.
 - Past rates (BAJUS history) are dated in the label and the voice ("on 9 December") so a later change never makes the reel wrong.
 
+## Drafts, checked 2026-12-27T14:50Z
+
+| draft | H | S | St | C | A | total | status | notes |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-27-uk-hallmark-anchor-birmingham | 8.5 | 8 | 8 | 8.5 | 9 | 8.4 | READY (practical) | Re-opened by search then fetch: Hallmarking Act 1973 Sch. 2 Pt I (London 'A leopard's head', Edinburgh 'A castle', Birmingham 'An anchor', Sheffield 'A rose'; para 4 'Optional date letter', substituted 1.1.1999); Assay Office London (sponsor's, fineness and assay office marks each 'Compulsory mark', 'inside a surrounding shield shape', 'to establish responsibility', 'tested and hallmarked the article', date letter 'A non-compulsory mark'); SLV 'Since 1999, the date letter has been optional'; GOV.UK PDF '3 COMPULSORY SYMBOLS', '4 Assay Offices'; GOV.UK summary '9 carat gold is 375'. Fixed (A37 and A38 questions): the mark names the office, so hook, title, scene 6 and scene 8 say 'assay office', not the city; 'turn your gold over' became 'look closely at your gold'. Surprise 8: hallmark basics, twist is mild. 146 words. |
+
+Day average 8.4. None under 8, so no returns to A36.
+- Note: a hallmark's office mark names the assay office, not the town the piece came from; say 'the office' (UK anchor, 27 Dec).
+
 ## Drafts, checked 2026-12-27T09:55Z
 
 | draft | H | S | St | C | A | total | status | notes |
