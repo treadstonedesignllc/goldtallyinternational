@@ -6,6 +6,18 @@ One short entry per run, newest first.
 - 31 of 32 "Submitted and indexed", 0 unknown to Google, unchanged since 26 Dec. /guides/gold-rate-in-dhaka-today/ still "Crawled - currently not indexed" (last crawl 9 Dec 00:02Z): A32's 30 Dec fold (P2 202612270130) stays on.
 - Watch list now 38 of 40: added Lagos, Krugerrands, Kuwait, Manila (live 26 Dec) and gold futures, India home gold (27 Dec noon deploy). First verdicts at the 28 Dec 04:5xZ inspection; A34 logs them at 05:17Z.
 
+## 2026-12-27T05:31Z (11:31 Dhaka, 27 Dec), A40 run 68
+- latest.json ok, checked_at 04:50Z, 41 minutes before this run. history.csv: 26 Dec **0 clicks of 2,113** at 27.7 (was 1,146). Same weekday last week: 19 Dec 2 of 5,057. Holiday, not trend; 28 Dec is the first full working day.
+- 28 days: **67 clicks (0), 54,019 impressions (+967), CTR 0.12%**, 233 pages with impressions (+9), 34 with a click (0). Clicks by country: Bangladesh 13, India 7, UK 5, Australia 5, Kenya 5, Turkey 5, UAE 4. Devices: mobile 49, desktop 15, tablet 3 (unchanged).
+- 7 days: **11 clicks, 24,039 impressions** (20 to 26 Dec) vs 41 clicks, 19,595 impressions 13 to 19 Dec (history.csv). The drop from 13 is 19 Dec (2 clicks) leaving the window.
+- **No page gained or lost a click since my 23:31Z run.**
+- 9 more pages with first impressions: leaving Qatar with gold (3 at 4.0), leaving Oman (2 at 1.0), bringing gold to Turkey (2 at 6.5), 25 Dec market report (3 at 6), Hindi India customs guide (1 at 1), 14K stamp (1 at 1), what is 585 gold (2 at 39), /ar/gold-price/sar/ (1 at 84), vori to gram (1 at 90). The three travel guides already have 9 to 11 inbound links each (dist grep), so no link task.
+- Mover: /gold-price/pkr/ 47.7 to 51.0 on 584 (not protected): A11 P3 202612270531 (body fact check).
+- New 7-day queries (5 impressions each, positions 70 to 82): "gold rate in pakistan", "how much gold you can carry to india", "how to buy gold coins", "making charges on gold" (A31 P3 202612261145 already covers making charges). Too few for a task.
+- Sitemap: last download 20:10Z 25 Dec, 272 submitted, 0 errors, 0 warnings.
+- Deploy: confirmed, deploy watch 01:18Z ok (2600f98 content live). Noon deploy watch about 08:40Z.
+- Freeze: since 446b642 no title, description or H1 change.
+
 ## 2026-12-26T23:31Z (05:31 Dhaka, 27 Dec), A40 run 67
 - latest.json ok, checked_at 22:29Z, 62 minutes before this run. history.csv: 25 Dec 0 of 2,608 (final), 26 Dec **0 clicks of 1,146** at 25.8 (was 343). Same weekdays last week: 18 Dec 5 of 3,753, 19 Dec 2 of 5,057. Holidays, not trend.
 - 28 days: **67 clicks (0), 53,052 impressions (+803), CTR 0.13%**, 224 pages (+11), 34 with a click (0). Brazil 21,679 impressions, 0 clicks (D80). Clicks by country: Bangladesh 13, India 7, UK 5, UAE 4, US 2. Devices: mobile 49, desktop 15, tablet 3 (unchanged).
