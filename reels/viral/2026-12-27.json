@@ -1,0 +1,548 @@
+{
+ "id": "viral-2026-12-27",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "viral",
+ "slot": 8,
+ "music": "cinematic",
+ "title": "Hallmarked 22 karat gold that was really about 20",
+ "lesson": "In a November 2026 investigation in India, 1 gram of rhenium (a rare metal denser than gold) was mixed into 7.83 grams of 24 karat gold; the 9.58 gram ornament got a 916 (22 karat) hallmark and a showroom XRF read 93.70% gold, yet it held only about 81.7% gold, roughly 20 karat. India's Consumer Affairs Secretary says XRF alone cannot detect rhenium; BIS has proposed banning rhenium and tungsten in jewellery.",
+ "surprise": "A heavier filler kept the weight right, so both the hallmark and the tester said 22 karat on a piece that was about 20.",
+ "on_screen_hook": "Hallmarked 22K. Really about 20K.",
+ "words": 102,
+ "reveal_at_word": 67,
+ "planned_seconds": "102 words: about 34 s at 3 words a second (A09, 23 Dec); with holds and hits aim 34 to 37 s. Do not pad past 105 words.",
+ "hook_scores": [
+  {
+   "n": 1,
+   "hook": "This gold was hallmarked 22 karat. Inside, it was about 20!",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 5,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 5,
+   "total": 30,
+   "usable": true,
+   "note": "Pick. Flat statement, both clashing numbers in sentence one (playbook instruction 2). True for the investigation piece: Business Standard (via brief) '92K916 mark, indicating 22-carat gold' and 'around 81.7 per cent actual gold, equivalent to approximately 20-carat purity'. 'about' kept because both sources say approximately. Payoff shows 7.83 of 9.58 grams gold = about 20 karat, exactly what the hook promises.",
+   "pick": true
+  },
+  {
+   "n": 2,
+   "hook": "Hallmarked 22K. Really about 20K.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 5,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 29,
+   "usable": true,
+   "note": "29; on-screen text for frame 1 (5 words), too clipped to say aloud."
+  },
+  {
+   "n": 3,
+   "hook": "The machine said 93.7% gold. It was 81.7.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 4,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 28,
+   "usable": true,
+   "note": "28; two numbers, but a machine reading needs a beat of context. Used as scene 5 and 6 idea."
+  },
+  {
+   "n": 4,
+   "hook": "A metal heavier than gold can hide inside 22 karat gold.",
+   "shock": 4,
+   "curiosity": 5,
+   "clarity": 4,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 27,
+   "usable": true,
+   "note": "27; true (rhenium density 21 vs 19.3; the test piece), but no number clash."
+  },
+  {
+   "n": 5,
+   "hook": "A 22 karat hallmark can be fooled. Here's how.",
+   "shock": 4,
+   "curiosity": 5,
+   "clarity": 5,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 3,
+   "total": 27,
+   "usable": true,
+   "note": "27; the safe 'you' line from the brief; 'here's how' is weak."
+  },
+  {
+   "n": 6,
+   "hook": "The scale was right. The gold wasn't.",
+   "shock": 4,
+   "curiosity": 5,
+   "clarity": 3,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 26,
+   "usable": true,
+   "note": "26; twist line, kept for scene 7; unclear as an opener."
+  },
+  {
+   "n": 7,
+   "hook": "Your 22 karat gold may be 20 karat.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 5,
+   "truth": 2,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 26,
+   "usable": false,
+   "note": "truth 2: one investigation piece, not the viewer's gold; the brief bans 'your gold has rhenium'."
+  },
+  {
+   "n": 8,
+   "hook": "Hallmarked 22 karat gold is fake.",
+   "shock": 5,
+   "curiosity": 4,
+   "clarity": 5,
+   "truth": 1,
+   "worldwide": 5,
+   "visual": 3,
+   "total": 23,
+   "usable": false,
+   "note": "truth 1: generalises one test piece; brief bans 'fake'."
+  },
+  {
+   "n": 9,
+   "hook": "No machine can detect this metal in gold.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 4,
+   "truth": 1,
+   "worldwide": 5,
+   "visual": 3,
+   "total": 23,
+   "usable": false,
+   "note": "truth 1: official machines have been upgraded; only XRF alone cannot detect it."
+  },
+  {
+   "n": 10,
+   "hook": "Chinese powder is hiding in Indian gold.",
+   "shock": 5,
+   "curiosity": 4,
+   "clarity": 4,
+   "truth": 1,
+   "worldwide": 3,
+   "visual": 3,
+   "total": 20,
+   "usable": false,
+   "note": "truth 1: supply claim 'not independently established' (Moneylife); not worldwide."
+  },
+  {
+   "n": 11,
+   "hook": "1 gram of powder made 22 karat gold a lie.",
+   "shock": 4,
+   "curiosity": 5,
+   "clarity": 3,
+   "truth": 4,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 25,
+   "usable": false,
+   "note": "truth 4: the centre stamped 22K, but 'a lie' implies intent nobody proved; 25 but truth under 5."
+  },
+  {
+   "n": 12,
+   "hook": "Is your hallmarked gold really 22 karat?",
+   "shock": 3,
+   "curiosity": 4,
+   "clarity": 5,
+   "truth": 5,
+   "worldwide": 4,
+   "visual": 3,
+   "total": 24,
+   "usable": false,
+   "note": "24 and a question opening: four of four question openings lost in slot 8."
+  },
+  {
+   "n": 13,
+   "hook": "Jewellers are mixing rhenium into gold.",
+   "shock": 5,
+   "curiosity": 4,
+   "clarity": 4,
+   "truth": 1,
+   "worldwide": 4,
+   "visual": 3,
+   "total": 21,
+   "usable": false,
+   "note": "truth 1: it was a newspaper's test piece, not a found trade."
+  },
+  {
+   "n": 14,
+   "hook": "This ornament weighed exactly right. 1 gram of it wasn't gold.",
+   "shock": 4,
+   "curiosity": 5,
+   "clarity": 3,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 26,
+   "usable": true,
+   "note": "26; 'exactly right' is loose and the clash is weaker than 22 vs 20. truth 5 only read as 'weighed right for its look'; kept as a backup."
+  },
+  {
+   "n": 15,
+   "hook": "916 on the stamp. 817 in the metal.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 2,
+   "truth": 4,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 23,
+   "usable": false,
+   "note": "truth 4: 817 is a rounding of 81.7%, not a fineness anyone measured as a mark; clarity 2."
+  }
+ ],
+ "chosen_hook": {
+  "n": 1,
+  "hook": "This gold was hallmarked 22 karat. Inside, it was about 20!",
+  "total": 30,
+  "truth": 5
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "lab",
+   "camera": "punch",
+   "prop": {
+    "type": "ring",
+    "pos": "right"
+   },
+   "title": "Hallmarked 22K. Really about 20K.",
+   "highlight": [
+    "20K."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "karat.",
+     "s": "impact"
+    },
+    {
+     "at": "20!",
+     "s": "impact"
+    }
+   ],
+   "say": "This gold was hallmarked 22 karat. Inside, it was about 20!",
+   "visual_note": "NEW VISUAL, frame 1, no build-up: a gold ornament with a glowing '916 / 22K' stamp (hard hit on 'karat.'); on '20!' the 22K cracks and 'about 20K' shows through. On-screen hook from the first frame: 'Hallmarked 22K. Really about 20K.' Generic ornament, no shop or centre names."
+  },
+  {
+   "type": "statement",
+   "kicker": "An investigation in India",
+   "text": "7.83 g gold + 1 g rhenium",
+   "highlight": [
+    "rhenium"
+   ],
+   "sfx": [
+    {
+     "at": "India",
+     "s": "whoosh"
+    },
+    {
+     "at": "rhenium,",
+     "s": "impact"
+    },
+    {
+     "at": "heavier",
+     "s": "pop"
+    },
+    {
+     "at": "7.83",
+     "s": "pop"
+    }
+   ],
+   "say": "A newspaper team in India mixed 1 gram of rhenium, a rare metal heavier than gold, into 7.83 grams of 24 karat gold.",
+   "visual_note": "NEW VISUAL: a balance; a 7.83 g pile of gold, then a 1 g pile of rhenium powder poured in (hard hit on 'rhenium,'); on 'heavier' a small density tag 'Re about 21 g/cm3 vs Au 19.3' pops (Business Standard figures via brief). No colour or country label on the powder; supplier claims are unverified.",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain",
+    "emote": "question"
+   }
+  },
+  {
+   "type": "statement",
+   "kicker": "9.58 g ornament",
+   "text": "Stamped 916: 22 karat",
+   "highlight": [
+    "916"
+   ],
+   "sfx": [
+    {
+     "at": "ornament",
+     "s": "whoosh"
+    },
+    {
+     "at": "916",
+     "s": "impact"
+    }
+   ],
+   "say": "The 9.58 gram ornament got a 916 stamp: 22 karat.",
+   "visual_note": "The powder and gold melt into one ornament on the scale, reading 9.58 g; a stamp slams down '916' (hard hit). No centre name.",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   }
+  },
+  {
+   "type": "number",
+   "label": "Showroom tester reading",
+   "value": 93.7,
+   "decimals": 1,
+   "prefix": "",
+   "suffix": "% gold",
+   "sub": "No rhenium found",
+   "cue": "93.7%",
+   "sfx": [
+    {
+     "at": "93.7%",
+     "s": "impact"
+    },
+    {
+     "at": "rhenium.",
+     "s": "ding"
+    }
+   ],
+   "say": "A showroom tester read 93.7% gold. It never saw the rhenium.",
+   "visual_note": "A tester screen counts up to 'Au 93.70%' with a green tick; then an x-ray style cutaway shows grey specks inside the gold that the screen never shows.",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   }
+  },
+  {
+   "type": "number",
+   "label": "Real gold in the ornament",
+   "value": 81.7,
+   "decimals": 1,
+   "prefix": "about ",
+   "suffix": "%",
+   "sub": "7.83 g of 9.58 g. 22 karat needs 91.6%",
+   "cue": "7.83",
+   "sfx": [
+    {
+     "at": "grams",
+     "s": "riser"
+    },
+    {
+     "at": "gold.",
+     "s": "impact"
+    },
+    {
+     "at": "karat.",
+     "s": "impact"
+    }
+   ],
+   "say": "But only 7.83 of those 9.58 grams were gold. Roughly 20 karat.",
+   "visual_note": "Bar fills to 'about 81.7% gold' against a line labelled '22K needs 91.6%' (both labelled, on screen only; spoken: 'Roughly 20 karat'). Hard hits on 'gold.' and 'karat.'",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   }
+  },
+  {
+   "type": "statement",
+   "kicker": "The twist",
+   "text": "The scale was right. The gold wasn't.",
+   "highlight": [
+    "wasn't."
+   ],
+   "sfx": [
+    {
+     "at": "twist:",
+     "s": "whoosh"
+    },
+    {
+     "at": "right.",
+     "s": "pop"
+    },
+    {
+     "at": "wasn't.",
+     "s": "impact"
+    }
+   ],
+   "say": "The twist: the scale was right. The gold wasn't.",
+   "visual_note": "The 9.58 g scale glows green; the ornament beside it turns half grey. Heavier filler keeps the weight right.",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "shrug",
+    "emote": "idea"
+   }
+  },
+  {
+   "type": "statement",
+   "kicker": "India, December 2026",
+   "text": "XRF alone can't detect it. Ban proposed.",
+   "highlight": [
+    "Ban"
+   ],
+   "sfx": [
+    {
+     "at": "India's",
+     "s": "pop"
+    },
+    {
+     "at": "it.",
+     "s": "impact"
+    }
+   ],
+   "say": "India's government now says X-ray testers alone can't catch it.",
+   "visual_note": "Text card only, no logos, on screen while Tally speaks: 'XRF alone cannot detect it' (Consumer Affairs Secretary, 24 Dec) and 'Ban proposed: rhenium and tungsten' (BIS proposal, 4 Dec). Official machines have since been upgraded: never show 'no machine can detect it'.",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   }
+  },
+  {
+   "type": "story",
+   "setting": "lab",
+   "prop": {
+    "type": "ring",
+    "pos": "right"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "happy",
+     "pose": "point",
+     "emote": "idea"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "perfect.",
+     "s": "pop"
+    },
+    {
+     "at": "paper.",
+     "s": "impact"
+    }
+   ],
+   "say": "So a hallmark isn't perfect. 22 karat, on paper.",
+   "visual_note": "Loop: the same ornament and glowing '916 / 22K' stamp as frame 1, uncracked, so the cut runs straight back into 'This gold was hallmarked 22 karat.'"
+  },
+  {
+   "type": "end",
+   "line": "A hallmark is a strong check, not a perfect one",
+   "cta": "Follow Tally for a new gold story every day",
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden.",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   }
+  }
+ ],
+ "title_options": [
+  {
+   "text": "Hallmarked 22K gold that was really about 20K",
+   "pick": true
+  },
+  {
+   "text": "916 hallmark, 81.7% gold: how rhenium fooled the test"
+  },
+  {
+   "text": "Rhenium in 22K gold: the machine read 93.7%"
+  }
+ ],
+ "caption_options": [
+  {
+   "text": "This gold was hallmarked 22 karat. Inside, it was about 20.\nAn investigation in India mixed 1 gram of rhenium powder, a rare metal heavier than gold, into 7.83 grams of 24 karat gold. The finished ornament weighed 9.58 grams. A hallmarking centre stamped it 916, the 22 karat mark, and a showroom tester read 93.7% gold without finding the rhenium. The real gold content: about 81.7%, roughly 20 karat. India's Consumer Affairs Secretary has since said an X-ray tester alone cannot detect rhenium, official machines have been upgraded, and a ban on rhenium in jewellery has been proposed.\nThe scale was right. The gold wasn't. A hallmark is a strong check, not a perfect one; for a big piece, a lab assay is the final word.\nSave this for the next time someone tells you a machine proved your gold. Would you trust a tester reading now?",
+   "pick": true
+  },
+  {
+   "text": "Hallmarked 22K. Really about 20K.\n1 gram of rhenium, heavier than gold, in 7.83 grams of 24 karat gold. Stamped 916. Tester read 93.7%. Real gold: about 81.7%.\nSave this for your next big gold purchase. Did you know a tester could miss this?"
+  },
+  {
+   "text": "The machine said 93.7% gold. It was about 81.7.\nAn investigation in India hid 1 gram of rhenium in a 9.58 gram ornament; it still got a 22 karat hallmark. A hallmark is a strong check, not a perfect one.\nSave this before you test your gold. Has your gold ever been lab tested?"
+  }
+ ],
+ "hashtag_options": [
+  {
+   "tags": [
+    "#gold",
+    "#22kgold",
+    "#hallmark",
+    "#goldjewellery"
+   ],
+   "pick": true
+  },
+  {
+   "tags": [
+    "#gold",
+    "#rhenium",
+    "#goldpurity",
+    "#916gold"
+   ]
+  },
+  {
+   "tags": [
+    "#gold",
+    "#goldtest",
+    "#jewelrytips",
+    "#didyouknow",
+    "#22k"
+   ]
+  }
+ ],
+ "caption": "This gold was hallmarked 22 karat. Inside, it was about 20.\nAn investigation in India mixed 1 gram of rhenium powder, a rare metal heavier than gold, into 7.83 grams of 24 karat gold. The finished ornament weighed 9.58 grams. A hallmarking centre stamped it 916, the 22 karat mark, and a showroom tester read 93.7% gold without finding the rhenium. The real gold content: about 81.7%, roughly 20 karat. India's Consumer Affairs Secretary has since said an X-ray tester alone cannot detect rhenium, official machines have been upgraded, and a ban on rhenium in jewellery has been proposed.\nThe scale was right. The gold wasn't. A hallmark is a strong check, not a perfect one; for a big piece, a lab assay is the final word.\nSave this for the next time someone tells you a machine proved your gold. Would you trust a tester reading now?",
+ "hashtags": [
+  "#gold",
+  "#22kgold",
+  "#hallmark",
+  "#goldjewellery"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-hallmarks-explained/?utm_source=instagram&utm_medium=social&utm_campaign=tally-rhenium-22k",
+ "sources": [
+  "Business Standard, 18 Nov 2026 (quotes as read by A45 on 27 Dec; A46 re-open blocked, see sources_checked): 'Investigators added 1 gram of rhenium powder to 7.830 grams of 24-carat gold'; after 0.75 g alloying metal the ornament weighed 9.580 g; a hallmarking centre 'reportedly issued it a 92K916 mark, indicating 22-carat gold'; showroom machine read 93.70% gold, 5.39% silver, 0.90% copper 'without identifying the presence of rhenium'; 'around 81.7 per cent actual gold, equivalent to approximately 20-carat purity'; rhenium about 21 g/cm3 vs about 19.3 for gold. https://www.business-standard.com/india-news/gold-jewellery-passes-hallmark-test-despite-adulteration-what-we-know-126111800495_1.html",
+  "Moneylife, 19 Nov 2026: same figures; Dainik Bhaskar investigation in Jodhpur; Shenzhen supply claims 'not independently established'. https://www.moneylife.in/article/is-your-hallmarked-gold-really-22carat-cag-audit-and-investigation-raise-questions-over-purity-checks/82221.html",
+  "Gulf News, 20 Nov 2026: same numbers, 81.73%; 22K should be 91.6%; rhenium 'a rare and heavy metal'. https://gulfnews.com/business/markets/gold-scam-in-india-is-your-22k-hallmarked-jewellery-really-pure-how-rhenium-powder-raises-concerns-1.500754497",
+  "Open, 21 Nov 2026: XRF 'did not identify the rhenium'; BIS lists prescribed assaying methods including fire assay. https://openthemagazine.com/india/quick-take-can-hallmarked-gold-still-be-adulterated-seven-things-to-know",
+  "Swarajya, 5 Dec 2026: Consumer Affairs Ministry said on 4 Dec that BIS proposed amending IS 1417 to prohibit rhenium and tungsten in jewellery. https://swarajyamag.com/business/india-moves-to-tighten-gold-purity-standards-as-bis-proposes-ban-on-rhenium-and-tungsten-in-jewellery",
+  "Deccan Herald, 24 Dec 2026: Consumer Affairs Secretary Nidhi Khare: an 'X-ray fluorescence (XRF) spectrometer alone cannot detect it'; BIS machines upgraded to detect rhenium. https://www.deccanherald.com/business/markets/no-nod-for-goldsense-device-gadgets-for-detecting-rhenium-in-gold-not-reliable-consumer-affairs-secretary-4266407"
+ ],
+ "sources_checked": "NOT RE-OPENED BY A46 (27 Dec 2026). Every web fetch this run (Business Standard, Moneylife, Gulf News, Deccan Herald, Swarajya, Open, and the reserve's gov.uk and Assay Office pages) was refused by the fetch permission system (PROVENANCE_REQUIRED: permission prompt unanswered in an unattended run), so no page could be opened. A web search confirmed the Gulf News, Moneylife and Open articles exist under these titles, but search results show no figures. Every spoken and on-screen figure is taken only from the quotes A45 read on 27 Dec (brief-2026-12-27.md) and kept inside its safe wording. A47 MUST re-open Business Standard (or Moneylife) and Deccan Herald and confirm 1 g, 7.83 g, 9.58 g, 916, 93.7%, 81.7% and 'XRF alone cannot detect it' before building (DAILY.md rule 3); if they cannot be opened, do not build this script.",
+ "caption_note": "The routine asks for a last caption line that is a question for comments; the playbook (A48 instruction 3 of 26 Dec) asks for a save line. Each caption ends with one line that does both.",
+ "visual_note": "New visuals: a gold ornament with a glowing '916 / 22K' stamp that cracks to 'about 20K' (frame 1 and loop), a balance with 7.83 g gold plus 1 g powder becoming a 9.58 g ornament, a density tag (Re about 21 vs Au 19.3 g/cm3), a tester screen 'Au 93.70%' with green tick and an x-ray cutaway of grey specks, a bar 81.7 vs 91.6, a green scale beside a half grey ornament, a text-only government card. Suggested new scene type 'rhenium' with modes stamp, pour, tester, bar, twist, card, loop. No names of the centre, showroom, supplier or any country of supply. Hard hits on 'karat.', '20!', 'rhenium,', '916:', '93.7%', '81.7%.', 'wasn't.', 'proposed.', 'paper.'.",
+ "end_note": "Spoken check line and the 81.7% figure live on screen and in the caption to keep the voice at about 100 words."
+}
