@@ -87,7 +87,7 @@ Added 2026-12-27 by A13: pitches 188 to 198, every source opened today (web fetc
 - Visuals: two crowns and an orb on cushions in a brick church on "crowns"; a bicycle then a speedboat spray streaking across a lake map on "speedboat"; the crowns perched on a green street bin on "rubbish bin".
 - Note: Quartz says 30 July; use the court date (31 July 2018) or "summer 2018". Do not name the convicted men on screen. Keep apart from #179 (Irish crown jewels) and 139.json.
 
-### 193. [crime] On Christmas night, two students emptied Mexico's great museum (added 2026-12-27)
+### 193. [crime] On Christmas night, two students emptied Mexico's great museum (added 2026-12-27) CLAIMED 2026-12-27 slot 7 (148.json)
 - Format: crime, museum heist (Mexico), channel YT.
 - Hook: Two vet students stole 94 gold pieces on Christmas night.
 - Story: a person (two veterinary students from Mexico City), a want (the treasures of the National Museum of Anthropology), an obstacle (nine guards on duty), an ending (they crawled in through an air duct while the guards celebrated, then hid the treasures at home for over three years).
