@@ -1547,6 +1547,56 @@ function sdLens(r, inner, clipId) { // a magnifier: dark glass, clipped content,
 }
 function sdFlag(s) { s = s || 60; return `<rect x="${-s / 2}" y="${-s / 2}" width="${s}" height="${s}" rx="${s * .08}" fill="#D52B1E"/><path d="M${-s * .1} ${-s * .31} h${s * .2} v${s * .21} h${s * .21} v${s * .2} h${-s * .21} v${s * .21} h${-s * .2} v${-s * .21} h${-s * .21} v${-s * .2} h${s * .21} Z" fill="#FFFFFF"/>`; }
 function sdGlobe(s) { s = s || 60; const r = s / 2; return `<circle r="${r}" fill="#3E8FE0" stroke="#FFFFFF" stroke-width="${s * .06}"/><ellipse rx="${r * .45}" ry="${r}" fill="none" stroke="#FFFFFF" stroke-width="${s * .05}"/><path d="M${-r} 0 L${r} 0 M${-r * .86} ${-r * .5} L${r * .86} ${-r * .5} M${-r * .86} ${r * .5} L${r * .86} ${r * .5}" stroke="#FFFFFF" stroke-width="${s * .05}"/>`; }
+// ---------- mexheist helpers (148.json): Mexico's National Museum of Anthropology theft, Christmas 1985. Generic drawings only: no real likeness of any piece, thieves, guards and police are faceless silhouettes, no names.
+function mxGrad(id) { return '<linearGradient id="mxg' + id + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#A8741C"/></linearGradient><linearGradient id="mxj' + id + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7AD8A0"/><stop offset="1" stop-color="#1E7A4A"/></linearGradient>'; }
+function mxDisc(id, r) { // generic gold disc pendant with a spiral, centre 0,0
+  const R = r || 40;
+  return '<circle r="' + R + '" fill="url(#mxg' + id + ')" stroke="#7A5210" stroke-width="' + (R * .09).toFixed(1) + '"/><circle r="' + (R * .66).toFixed(1) + '" fill="none" stroke="#9A6A18" stroke-width="' + (R * .07).toFixed(1) + '"/><path d="M0 0 m-' + (R * .1).toFixed(1) + ' 0 a' + (R * .1).toFixed(1) + ' ' + (R * .1).toFixed(1) + ' 0 1 1 ' + (R * .2).toFixed(1) + ' 0 a' + (R * .25).toFixed(1) + ' ' + (R * .25).toFixed(1) + ' 0 1 1 -' + (R * .45).toFixed(1) + ' 0" fill="none" stroke="#9A6A18" stroke-width="' + (R * .07).toFixed(1) + '"/><circle cx="0" cy="-' + (R * 1.06).toFixed(1) + '" r="' + (R * .14).toFixed(1) + '" fill="none" stroke="#7A5210" stroke-width="' + (R * .07).toFixed(1) + '"/>';
+}
+function mxFrog(id, k) { // generic little gold frog pendant, centre 0,0, about 80 wide
+  return '<g transform="scale(' + (k || 1) + ')"><path d="M-30 18 Q-44 30 -36 36 L-20 28 M30 18 Q44 30 36 36 L20 28" stroke="#9A6A18" stroke-width="8" fill="none" stroke-linecap="round"/><ellipse cx="0" cy="6" rx="30" ry="24" fill="url(#mxg' + id + ')" stroke="#7A5210" stroke-width="4"/><circle cx="-13" cy="-16" r="10" fill="url(#mxg' + id + ')" stroke="#7A5210" stroke-width="4"/><circle cx="13" cy="-16" r="10" fill="url(#mxg' + id + ')" stroke="#7A5210" stroke-width="4"/><circle cx="-13" cy="-16" r="3.5" fill="#5A3A0A"/><circle cx="13" cy="-16" r="3.5" fill="#5A3A0A"/><path d="M-10 10 Q0 16 10 10" stroke="#9A6A18" stroke-width="4" fill="none"/></g>';
+}
+function mxBell(id, k) { // generic small gold bell, centre 0,0
+  return '<g transform="scale(' + (k || 1) + ')"><path d="M-22 18 Q-24 -20 0 -24 Q24 -20 22 18 Z" fill="url(#mxg' + id + ')" stroke="#7A5210" stroke-width="4"/><path d="M-26 18 L26 18" stroke="#7A5210" stroke-width="6" stroke-linecap="round"/><circle cx="0" cy="-30" r="6" fill="none" stroke="#7A5210" stroke-width="4"/><path d="M-8 4 L8 4" stroke="#5A3A0A" stroke-width="5" stroke-linecap="round"/></g>';
+}
+function mxMask(id, k) { // generic green jade mosaic mask, centre 0,0, about 120 wide and 150 tall
+  let t = '';
+  for (let y = -66; y < 70; y += 16) for (let x = -56; x < 58; x += 16) t += '<rect x="' + (x + ((y / 16) % 2 ? 4 : 0)) + '" y="' + y + '" width="13" height="13" rx="2" fill="#2E9A62" opacity="' + (.55 + ((x * 7 + y * 3) % 5) * .09).toFixed(2) + '"/>';
+  return '<g transform="scale(' + (k || 1) + ')"><defs><clipPath id="mxmc' + id + '"><path d="M0 -74 Q58 -74 58 -10 Q58 52 0 76 Q-58 52 -58 -10 Q-58 -74 0 -74 Z"/></clipPath></defs><path d="M0 -74 Q58 -74 58 -10 Q58 52 0 76 Q-58 52 -58 -10 Q-58 -74 0 -74 Z" fill="url(#mxj' + id + ')" stroke="#0E4A2A" stroke-width="5"/><g clip-path="url(#mxmc' + id + ')">' + t + '</g>' +
+    '<path d="M-40 -14 Q-24 -26 -8 -14 Q-24 -6 -40 -14 Z M40 -14 Q24 -26 8 -14 Q24 -6 40 -14 Z" fill="#F4F4EC" stroke="#0E4A2A" stroke-width="3"/><circle cx="-24" cy="-15" r="5" fill="#14202A"/><circle cx="24" cy="-15" r="5" fill="#14202A"/><path d="M-4 -6 L-8 22 L8 22 L4 -6" fill="#228052" stroke="#0E4A2A" stroke-width="3"/><path d="M-20 42 Q0 50 20 42 Q0 36 -20 42 Z" fill="#B8423A" stroke="#0E4A2A" stroke-width="3"/></g>';
+}
+function mxSet(id, k) { // the stolen treasures together: jade mask centre, gold disc, frog and bell around it, centre bottom 0,0, about 300 wide
+  return '<g transform="scale(' + (k || 1) + ')">' + mxGrad(id) + '<g transform="translate(-112 -60)">' + mxDisc(id, 42) + '</g><g transform="translate(0 -88)">' + mxMask(id, .8) + '</g><g transform="translate(110 -48)">' + mxFrog(id, 1.05) + '</g><g transform="translate(-60 -14)">' + mxBell(id, .8) + '</g><g transform="translate(60 -10)">' + mxBell(id, .7) + '</g></g>';
+}
+function mxDots(k) { // dotted outlines where the treasures were
+  return '<g transform="scale(' + (k || 1) + ')"><circle cx="-112" cy="-60" r="42" fill="none" stroke="#F0C75A" stroke-width="6" stroke-dasharray="13 10"/><path d="M0 -150 Q46 -150 46 -100 Q46 -50 0 -28 Q-46 -50 -46 -100 Q-46 -150 0 -150 Z" fill="none" stroke="#7AD8A0" stroke-width="6" stroke-dasharray="13 10"/><circle cx="110" cy="-48" r="34" fill="none" stroke="#F0C75A" stroke-width="6" stroke-dasharray="13 10"/></g>';
+}
+function mxCaseSvg(w, h) { // glass display case on a dark plinth, bottom centre 0,0
+  return '<rect x="' + (-w / 2) + '" y="' + (-h) + '" width="' + w + '" height="' + h + '" rx="10" fill="#9CC4E8" fill-opacity=".12" stroke="#CFE3F4" stroke-width="6"/><path d="M' + (-w / 2 + 26) + ' ' + (-h + 22) + ' L' + (-w / 2 + 80) + ' -22" stroke="#FFFFFF" stroke-width="6" opacity=".22"/><rect x="' + (-w / 2 - 12) + '" y="0" width="' + (w + 24) + '" height="26" rx="5" fill="#3A3026"/>';
+}
+function mxGuard(col) { // faceless guard silhouette with a peaked cap, feet at 0,0, about 210 tall
+  const c = col || "#24324E";
+  return swPerson(c) + '<path d="M-30 -196 Q0 -214 30 -196 L32 -186 L-32 -186 Z" fill="' + c + '" stroke="#0E1424" stroke-width="3"/><path d="M-34 -186 L40 -186" stroke="#0E1424" stroke-width="7" stroke-linecap="round"/><circle cx="0" cy="-200" r="4" fill="#F0C75A"/>';
+}
+function mxTree() { // small Christmas tree with lights, base centre 0,0, about 150 tall
+  const lights = [[-24, -40, "#E5534B"], [18, -52, "#FFE27A"], [-10, -76, "#5AA8E8"], [14, -96, "#E5534B"], [-6, -118, "#FFE27A"], [28, -30, "#5AA8E8"]];
+  return '<rect x="-10" y="-22" width="20" height="22" fill="#6A4422"/><path d="M0 -150 L44 -84 L26 -84 L56 -22 L-56 -22 L-26 -84 L-44 -84 Z" fill="#2E8A4A" stroke="#14502A" stroke-width="4" stroke-linejoin="round"/>' +
+    lights.map((l, k) => '<circle class="mxl" data-k="' + k + '" cx="' + l[0] + '" cy="' + l[1] + '" r="7" fill="' + l[2] + '"/>').join('') + '<path d="M0 -166 L5 -156 L16 -155 L8 -148 L10 -137 L0 -143 L-10 -137 L-8 -148 L-16 -155 L-5 -156 Z" fill="#FFE27A"/>';
+}
+function mxBag(id, open) { // dark duffel bag, bottom centre 0,0, about 340 wide; open: zip parted, treasures wrapped in toilet paper peek out
+  return '<path d="M-170 -20 Q-176 -130 -120 -140 L120 -140 Q176 -130 170 -20 Q170 0 140 0 L-140 0 Q-170 0 -170 -20 Z" fill="#2E4A3A" stroke="#14241C" stroke-width="6"/><path d="M-100 -140 Q-90 -200 0 -204 Q90 -200 100 -140" stroke="#14241C" stroke-width="12" fill="none"/><path d="M-170 -60 L170 -60" stroke="#24382C" stroke-width="5"/>' +
+    (open ? '<path d="M-130 -140 Q0 -188 130 -140 Q0 -120 -130 -140 Z" fill="#0E1812"/>' + mxGrad(id) + mxGrad(id + "b") +
+      '<g transform="translate(-70 -150)"><circle r="34" fill="url(#mxg' + id + ')" stroke="#7A5210" stroke-width="4"/><path d="M-34 -6 Q0 -30 34 -6 L34 14 Q0 -8 -34 14 Z" fill="#FAFAF4" stroke="#C9CCC4" stroke-width="2"/><path d="M-20 -14 L-20 6 M0 -20 L0 0 M20 -14 L20 6" stroke="#D8DAD2" stroke-width="2" stroke-dasharray="3 3"/></g>' +
+      '<g transform="translate(10 -172)"><g transform="scale(.5)">' + mxMask(id + "b") + '</g><path d="M-30 6 Q0 -10 30 6 L30 26 Q0 10 -30 26 Z" fill="#FAFAF4" stroke="#C9CCC4" stroke-width="2"/></g>' +
+      '<g transform="translate(86 -146)">' + mxBell(id, .9) + '<path d="M-26 -2 L26 -10 L26 10 L-26 18 Z" fill="#FAFAF4" stroke="#C9CCC4" stroke-width="2"/></g>' +
+      '<path d="M-120 -140 Q-150 -170 -128 -196 Q-110 -214 -96 -190" stroke="#FAFAF4" stroke-width="16" fill="none" stroke-linecap="round"/>' : '<path d="M-110 -140 L110 -140" stroke="#C9CED6" stroke-width="5" stroke-dasharray="6 5"/><rect x="96" y="-150" width="14" height="22" rx="3" fill="#C9CED6"/>');
+}
+function mxRoll() { // toilet paper roll, centre 0,0, about 90 wide
+  return '<rect x="-40" y="-36" width="70" height="72" rx="8" fill="#FAFAF4" stroke="#B8BCB4" stroke-width="4"/><ellipse cx="30" cy="0" rx="14" ry="36" fill="#F0F0E8" stroke="#B8BCB4" stroke-width="4"/><ellipse cx="30" cy="0" rx="6" ry="14" fill="#C8B89A"/><path d="M-40 36 Q-46 60 -30 74 L0 66" fill="#FAFAF4" stroke="#B8BCB4" stroke-width="3"/>';
+}
+function mxCloset() { // plain wooden wardrobe with a bag on top, bottom centre 0,0, about 300 wide, 460 tall
+  return '<rect x="-150" y="-420" width="300" height="420" rx="8" fill="#8A5A34" stroke="#4A2E18" stroke-width="6"/><path d="M0 -410 L0 -10" stroke="#4A2E18" stroke-width="5"/><rect x="-136" y="-404" width="126" height="384" rx="5" fill="none" stroke="#6A4224" stroke-width="4"/><rect x="10" y="-404" width="126" height="384" rx="5" fill="none" stroke="#6A4224" stroke-width="4"/><circle cx="-16" cy="-210" r="8" fill="#F0C75A"/><circle cx="16" cy="-210" r="8" fill="#F0C75A"/>';
+}
 function prop(type, label) {
   const lab = label ? `<text x="200" y="380" text-anchor="middle" font-family="Inter" font-weight="800" font-size="40" fill="#F7F1E3">${label}</text>` : "";
   const P = {
@@ -1671,6 +1721,18 @@ function prop(type, label) {
         `<g class="grroom"><g transform="translate(200 238) scale(.74)">${csRoomSvg(n, { gold: true, red: true })}<g clip-path="url(#grclip)"><rect class="grshine" x="-80" y="-220" width="50" height="360" fill="#FFFFFF" opacity=".3" transform="skewX(-18)"/></g></g></g>` +
         `<g class="grcrate" opacity="0"><g transform="translate(200 250)">${csCrate(190)}</g></g>` +
         `<g class="grtag" opacity="0"><rect x="80" y="330" width="240" height="60" rx="30" fill="#F0C75A" stroke="#7A5210" stroke-width="5"/><text x="200" y="371" text-anchor="middle" font-family="Inter" font-weight="900" font-size="30" fill="#1B120C">PACKS AWAY</text></g>`;
+    })(),
+    mxcase: (() => { // hook prop (148.json): see the mexheist block in template.html. A museum glass case glows from frame 1 with a generic jade mosaic mask and gold pieces; a CHRISTMAS 1985 tag with a tiny tree on xmas_cue; on rob_cue the glass lid lifts, the treasures lift away to dotted outlines with a red ?; on gold_cue a 94 GOLD PIECES tag replaces the date
+      return `<defs><radialGradient id="mxpgl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".75"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
+        `<ellipse class="mxglow" cx="200" cy="250" rx="200" ry="150" fill="url(#mxpgl)" opacity=".6"/>` +
+        `<rect x="18" y="130" width="364" height="196" rx="10" fill="#9CC4E8" fill-opacity=".1" stroke="#CFE3F4" stroke-width="5"/>` +
+        `<g class="mxset"><g transform="translate(200 312) scale(.95)">${mxSet("pmx", 1)}</g></g>` +
+        `<g class="mxdots" opacity="0"><g transform="translate(200 312) scale(.95)">${mxDots(1)}</g><text x="200" y="250" text-anchor="middle" font-family="Inter" font-weight="900" font-size="72" fill="#E5534B" stroke="#FFFFFF" stroke-width="3">?</text></g>` +
+        `<g class="mxlid"><rect x="12" y="116" width="376" height="18" rx="5" fill="#CFE3F4" fill-opacity=".55" stroke="#FFFFFF" stroke-width="3"/></g>` +
+        `<path d="M40 150 L84 300" stroke="#FFFFFF" stroke-width="6" opacity=".22"/>` +
+        `<rect x="10" y="326" width="380" height="16" rx="4" fill="#3A3026"/>` +
+        `<g class="mxtag1" opacity="0"><rect x="28" y="20" width="344" height="62" rx="31" fill="#1F7A4A" stroke="#FFFFFF" stroke-width="5"/><text x="226" y="62" text-anchor="middle" font-family="Inter" font-weight="900" font-size="28" fill="#FFFFFF">CHRISTMAS 1985</text><g transform="translate(62 76) scale(.32)">${mxTree()}</g></g>` +
+        `<g class="mxtag2" opacity="0"><rect x="60" y="20" width="280" height="62" rx="31" fill="#F0C75A" stroke="#7A5210" stroke-width="5"/><text x="200" y="63" text-anchor="middle" font-family="Inter" font-weight="900" font-size="32" fill="#1B120C">94 GOLD PIECES</text></g>`;
     })(),
     swedecrowns: (() => { // hook prop (146.json): see the strangnas block in template.html. Two gold crowns and an orb glow on red cushions in a glass case from frame 1 with a ROYAL GOLD tag; on grab_cue the glass cracks, the case shakes and the regalia lift away to dotted outlines; on boat_cue water slides in and a white motorboat carrying the two crowns races in with spray, BY SPEEDBOAT! replaces the tag
       const dots = `<g class="swdots" opacity="0"><circle cx="88" cy="250" r="44" fill="none" stroke="#F0C75A" stroke-width="5" stroke-dasharray="11 9"/><circle cx="200" cy="270" r="30" fill="none" stroke="#F0C75A" stroke-width="5" stroke-dasharray="11 9"/><circle cx="312" cy="262" r="40" fill="none" stroke="#F0C75A" stroke-width="5" stroke-dasharray="11 9"/><text x="200" y="215" text-anchor="middle" font-family="Inter" font-weight="900" font-size="64" fill="#E5534B" stroke="#FFFFFF" stroke-width="3">?</text></g>`;
