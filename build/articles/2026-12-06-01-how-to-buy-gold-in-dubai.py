@@ -69,6 +69,7 @@ guide("how-to-buy-gold-in-dubai", "How to Buy Gold in Dubai: Rate per Gram, Maki
     ["Less 13% of the VAT", "AED 65.00"],
     ["Less fee per transaction", "AED 3.60"],
     ["Refund to the visitor", "AED 431.40"]], "Example tourist VAT refund on one AED 10,000 purchase")}
+<p><strong>Faster refunds since October 2026.</strong> On 21 October 2026 the FTA and Planet launched a paperless, app based validation at Dubai International, Zayed International in Abu Dhabi and Sharjah International airports. According to Khaleej Times and The National, eligible visitors complete the steps in the Planet app before departure, and the refund is paid in one business day, compared with about nine days before. Gulf News reports that smart gates handle any extra checks. The deduction and the conditions above did not change in these reports.</p>
 <p>The government portal u.ae still describes an older split (85% of the VAT after an AED 4.80 fee per tag), so the exact deduction may differ when you travel. Confirm the current rules on the FTA or Planet website before you buy.</p>
 
 <h2>What to check before you pay</h2>
@@ -90,8 +91,11 @@ guide("how-to-buy-gold-in-dubai", "How to Buy Gold in Dubai: Rate per Gram, Maki
             ("How can I tell Dubai gold is real?", "Look for the karat or fineness stamp (999, 916, 875, 750 or 585), watch the piece being weighed, and ask for a tax invoice that shows the weight, karat, rate, making charge, VAT and the shop's TRN. Keep the invoice: you need it for the VAT refund and if you sell the piece later.")],
       tools=[("/tools/jewellery-price-calculator/", "Jewellery Price Calculator"), ("/tools/dubai-vs-home-gold-price/", "Dubai vs Home"), ("/gold-price/aed/", "Gold rate in Dubai today")],
       keyfigs=[("UAE VAT", "5%"), ("Tourist refund minimum", "AED 250 before VAT"), ("22K purity", "91.67%")],
-      date="2026-12-06", updated="2026-12-12",
+      date="2026-12-06", updated="2026-12-27",
       sources=[("Federal Tax Authority: VAT refund for tourists", "https://tax.gov.ae/en/services/tourist.vat.refunds.aspx"),
                ("UAE Government portal: VAT refund for tourists", "https://u.ae/en/information-and-services/finance-and-investment/taxation/vat/tax-refund-for-tourists"),
                ("Ministry of Finance: Cabinet Decision No. 52 of 2017 on the Executive Regulation of the VAT Decree-Law, with amendments (Article 36)", "https://mof.gov.ae/wp-content/uploads/2026/10/Cabinet-Decision-No.-52-of-2017-of-the-Executive-Regulation-of-Federal-Decree-Law-No-8-of-2017-and-its-amendments_En.pdf"),
+               ("The National: new platform cuts UAE tourist VAT refund time to one day (21 October 2026)", "https://www.thenationalnews.com/news/uae/2026/10/21/uaes-new-ai-platform-to-slash-vat-refund-time-for-tourists-to-one-day/"),
+               ("Khaleej Times: UAE launches paperless VAT refund app for tourists (21 October 2026)", "https://www.khaleejtimes.com/business/uae-launches-paperless-ai-powered-vat-refund-app-tourists"),
+               ("Gulf News: UAE tourist VAT refunds cut to one business day (21 October 2026)", "https://gulfnews.com/business/tax-news/uae-tourist-vat-refunds-cut-to-one-business-day-with-new-ai-platform-1.500718133"),
                ("Khaleej Times: 14K gold price revealed for first time in Dubai (29 November 2025)", "https://www.khaleejtimes.com/uae-14k-gold-price-revealed-for-first-time-in-dubai")])

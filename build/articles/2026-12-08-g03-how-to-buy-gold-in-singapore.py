@@ -53,10 +53,19 @@ guide("how-to-buy-gold-in-singapore", "How to Buy Gold in Singapore: GST, 916 Je
 ], "GST treatment of gold in Singapore")}
 
 <h2>Bringing gold into Singapore</h2>
-<p>Singapore Customs says IPM imported for personal use is exempt from GST. Up to 0.5 kg in total needs no permit. Above 0.5 kg, a GST relief permit is needed, and travellers should use the red channel on arrival and declare the metal with invoices and purity certificates. Confirm the current rules with Singapore Customs before you travel.</p>
+<p>Singapore Customs says IPM imported for personal use is exempt from GST. Up to 0.5 kg in total needs no permit. Above 0.5 kg, a GST relief permit (an In-Non Payment permit) is needed before you import, and travellers should use the red channel on arrival and declare the metal with invoices and purity certificates. The Customs page (last updated 28 May 2026) sets different rules for other routes:</p>
+{tbl(["How the IPM arrives", "Customs permit"], [
+    ["Hand carried for personal use, 0.5 kg or less", "Not needed"],
+    ["Hand carried for personal use, more than 0.5 kg", "GST relief permit, obtained before import"],
+    ["By post", "Not needed"],
+    ["By air freight, value (CIF) S$400 or less", "Not needed"],
+    ["By air freight, value above S$400", "GST relief permit"],
+    ["By sea or land freight, any value", "GST relief permit"],
+], "Singapore Customs permits for importing investment precious metals")}
+<p>Whether an item counts as IPM is decided by the IRAS rules above. Confirm the current rules with Singapore Customs before you travel or ship.</p>
 
 <h2>Dealer rules under the PSPM Act</h2>
-<p>Dealers in precious stones and precious metals are regulated by the Anti-Money Laundering and Countering the Financing of Terrorism Division of the Ministry of Law, under the Precious Stones and Precious Metals (Prevention of Money Laundering, Terrorism Financing and Proliferation Financing) Act 2019, known as the PSPM Act. Regulated dealers must register unless exempt, for example pawnbrokers and firms regulated by the Monetary Authority of Singapore. According to the Singapore Police Force, a regulated dealer must file a cash transaction report when it receives more than S$20,000 in cash or cash equivalent from a customer, including two or more sales to the same customer on the same day that add up to more than S$20,000. Expect identity checks on large purchases. The Ministry of Law publishes the complete list of registered dealers, and a separate table of suspended and cancelled ones, on its AML/CFT Division website, so you can check a seller's name before you pay. Exempt sellers, such as pawnbrokers, are not on that list.</p>
+<p>Dealers in precious stones and precious metals are regulated by the Anti-Money Laundering and Countering the Financing of Terrorism Division of the Ministry of Law, under the Precious Stones and Precious Metals (Prevention of Money Laundering, Terrorism Financing and Proliferation Financing) Act 2019, known as the PSPM Act. Regulated dealers must register unless exempt, for example pawnbrokers and firms regulated by the Monetary Authority of Singapore. According to the Singapore Police Force, a regulated dealer must file a cash transaction report when it receives more than S$20,000 in cash or cash equivalent from a customer, including two or more sales to the same customer on the same day that add up to more than S$20,000. The Ministry of Law's page on transaction based requirements (updated 2026) says the report goes to the Suspicious Transaction Reporting Office within 15 business days. Expect identity checks on large purchases. The Ministry of Law publishes the complete list of registered dealers, and a separate table of suspended and cancelled ones, on its AML/CFT Division website, so you can check a seller's name before you pay. Exempt sellers, such as pawnbrokers, are not on that list.</p>
 
 <h2>Where to buy gold in Singapore</h2>
 <ul>
@@ -89,8 +98,10 @@ guide("how-to-buy-gold-in-singapore", "How to Buy Gold in Singapore: GST, 916 Je
             ("How much gold can I bring into Singapore?", "According to Singapore Customs, investment precious metals for personal use up to 0.5 kg need no permit. Above 0.5 kg a GST relief permit is needed. Check the current rules before travel.")],
       tools=[("/gold-price/sgd/", "Gold price in Singapore dollars"), ("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator")],
       keyfigs=[("IPM minimum gold purity", "99.5%"), ("GST on jewellery", "9%"), ("Cash report threshold", "Above S$20,000")],
-      howto=_sg_steps, date="2026-12-08", updated="2026-12-13", cat="howto",
+      howto=_sg_steps, date="2026-12-08", updated="2026-12-27", cat="howto",
       sources=[("IRAS: GST Guide on Exemption of Investment Precious Metals, twentieth edition (30 January 2026)", "https://www.iras.gov.sg/media/docs/default-source/e-tax/gst-guide-on-exemption-of-investment-precious-metals7f0062ff-780a-4a53-90fa-e1f3b1e25770.pdf"),
                ("Singapore Customs: Importing Investment Precious Metals", "https://www.customs.gov.sg/doing-business/import-operations/import-procedures/importing-investment-precious-metals/"),
                ("Ministry of Law, AML/CFT Division: Regulatory Regime", "https://acd.mlaw.gov.sg/regulated-dealers/regulatory-regime/"),
+               ("Ministry of Law, AML/CFT Division: Transaction-Based Requirements", "https://acd.mlaw.gov.sg/compliance/transaction-based-requirements/"),
+               ("Singapore Police Force: Cash Transaction Reporting for precious stones and precious metals dealers", "https://www.police.gov.sg/advisories/commercial-crimes/suspicious-transaction-reporting-office/cash-transaction-reporting"),
                ("Ministry of Law, AML/CFT Division: List of Registered Dealers", "https://acd.mlaw.gov.sg/regulated-dealers/list-of-registered-dealers/")])
