@@ -2,6 +2,17 @@
 
 One short entry per run, newest first.
 
+## 2026-12-27T23:31Z (05:31 Dhaka, 28 Dec), A40 run 71
+- latest.json ok, checked_at 22:32Z, 59 minutes before this run. history.csv: 26 Dec 0 of 3,047 at 26.6 (final-ish); **27 Dec 3 clicks of 1,385** at 22.4 (partial, was 1 of 522). Same weekday last week: 20 Dec 2 of 4,808.
+- 28 days: **70 clicks (+2), 56,338 impressions (+863), CTR 0.12%**, 245 pages with impressions (+3), 36 with a click (+1). Clicks by country: Bangladesh 13, India 7, UK 5, Australia 5, Kenya 5, Turkey 5, Saudi 4, UAE 4, **USA 3 (+1), Austria 1 (new)**. Devices: **mobile 51 (+2)**, desktop 16, tablet 3.
+- 7 days: **14 clicks, 26,358 impressions** vs 41 the week before (13 to 19 Dec).
+- **Gained a click: /guides/bringing-gold-to-the-philippines/ 0 to 1** (26 at 6.3) and **/guides/how-to-buy-gold-in-turkey/ 1 to 2** (119 at 11.4). None lost. Philippines page added to A41 P3 202612271740 (click list). No page with 150+ impressions moved 3+ positions.
+- First impressions: 23 Dec market report (2 at 5), Qatar buying guide (1 at 22), zakat on silver (2 at 5). No task.
+- New 7-day queries: "1 tola gold price in pakistan" 8 at 59.5 (/gold-price/pkr/, A11 P3 202612270531 already on PKR), "14k gold chain price per gram" 4 at 7.8, "gold price tola" 4 at 55.5, "silver price singapore" 5 at 81.8. Too few for a task.
+- Sitemap: last download 20:10Z 25 Dec, 272 submitted, 0 errors, 0 warnings.
+- Deploy: last line still 08:28Z ok = c42f253; next is the first site commit after 06:00Z 28 Dec.
+- Freeze: 98 changed dist pages since e599d8a: head changes only on the 27 Dec market report and the Oman buying guide (A10, not listed).
+
 ## 2026-12-27T17:31Z (23:31 Dhaka, 27 Dec), A40 run 70
 - latest.json ok, checked_at 16:32Z, 59 minutes before this run. history.csv: 26 Dec 0 clicks of 3,047 at 26.6 (was 2,810); **27 Dec first row: 1 click of 522** at 24.6 (partial). Same weekday last week: 20 Dec 2 of 4,808.
 - 28 days: **68 clicks (+1), 55,475 impressions (+759), CTR 0.12%**, 242 pages with impressions (+4), 35 with a click (+1). Clicks by country: Bangladesh 13, India 7, UK 5, Australia 5, Kenya 5, Turkey 5, **Saudi Arabia 4 (+1)**, UAE 4. Devices: mobile 49, **desktop 16 (+1)**, tablet 3.

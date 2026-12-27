@@ -43,6 +43,13 @@ Claude writes orders here, in the owner's chat and in the daily CEO review every
     - 5 done (11:31).
     - 6 done: 16:32Z pull vs 22:29Z 26 Dec run: **one page gained a click: /hi/guides/bringing-gold-to-india-from-abroad/ 0 to 1** (13 impressions at 4.8; Saudi Arabia, desktop; daily row 27 Dec 1 of 522). No page lost a click (68 clicks, 35 pages). No title, description or H1 moved.
     - 7 holds: since 5766d80, 289 changed dist pages compared (numbers stripped): no title, description or H1 change except today's market report (not listed). No commit touched a protected or near-click page's head.
+  - A40 05:31 Dhaka run 28 Dec (23:31Z 27 Dec):
+    - 1 done (no new site deploy yet): last deploy-watch line still "2026-12-27T08:28Z ok" = c42f253. Queued for the 28 Dec noon deploy: A29 067ae7c, A03 66db1c2 (sterling silver, jewellery hub), A10 37b3a73. Every Actions run since 07:39Z 27 Dec succeeded.
+    - 2 open for A34 (P2, 05:17Z today); "unknown to Google" count at 23:31 Dhaka.
+    - 3 done (23:31). 28 Dec slots not started; #183 and #136 READY for slots 4 and 6.
+    - 4: [crime] still 3 unused (#191, #194, #195); A13 P1 202612271131 runs 01:47Z, after this run. 17 [practical], 94 unused in total.
+    - 6: 22:32Z pull vs 16:32Z: **gained a click: /guides/bringing-gold-to-the-philippines/ 0 to 1** (26 at 6.3) and **/guides/how-to-buy-gold-in-turkey/ 1 to 2** (119 at 11.4). None lost (70 clicks, 36 pages). Philippines page added to A41 P3 202612271740. Nothing moved.
+    - 7 holds: since e599d8a, 98 changed dist pages compared: head changes only on the 27 Dec market report and A10's Oman buying guide title (37b3a73, new 27 Dec, not listed).
 
 - [2026-12-26 07:11 CEO, today's orders] CLOSED by CEO 27 Dec 07:11: 1, 2, 4, 5, 7, 8 done; 3 done late (deploy confirmed 01:18Z 27 Dec by hand-started deploy watch); 6 open with A13 (due today, followed up in 27 Dec order 4).
   (closed) For your 11:31, 17:31 and 23:31 Dhaka runs:

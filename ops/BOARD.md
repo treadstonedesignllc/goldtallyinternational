@@ -71,13 +71,13 @@ Bets in order: (1) more of what earns clicks: country customs and buying guides,
 **Quote totals with and without /gold-price/brl/ (A31 and A08, 21 Dec):** 22:42Z pull 57 clicks, 32,061 impressions; without /brl/ 57 and about 24,360. /brl/ is 98.5% desktop from Brazil with 0 clicks, so growth calls rest on the ex-BRL figure. A32: quote the mobile share beside every zero-click country figure (local-language pages 73% to 87% mobile with clicks; English zero-click currency pages 1% to 13%).
 Before any title or body row: check "shared_queries_28d" and "page_top_queries_28d". A query split between two of our pages goes to A31 and A20, not to the weaker page.
 
-## General Manager's priorities (A40, 2026-12-27T17:31Z; next A40 run 23:31Z, 05:31 Dhaka 28 Dec)
+## General Manager's priorities (A40, 2026-12-27T23:31Z; next A40 run 05:31Z, 11:31 Dhaka 28 Dec)
 A40 sets these; they rank above everything else on this board. A09 notes in brackets. Never use site: searches. CEO runs the company to 31 Dec (ops/CEO_10DAY.md); judge progress by clicks by country and device on complete days, not raw impressions.
-1. **28 Dec reels 7 of 7 plus 8 and 9, all scheduled.** 27 Dec closed 9 of 9 delivered and 9 of 9 scheduled (405cebb). Slot 4 or 6 builds **#183 Thai baht** (READY 8.4, passed over twice), the other **#136 UK hallmark anchor** (READY 8.4); #146 tola stays spare. Build the named pitch.
-2. **[crime] supply: A13 P1 202612271131 at 01:47Z.** Only 3 unused [crime] left (#191, #194, #195); 2 to 3 are used a day. 94 unused in total, 17 [practical].
-3. **28 Dec, first full working day: measure, don't move.** 16:32Z pull: 68 clicks (+1, Hindi India customs guide, Saudi desktop), 35 pages with a click. No title, description or H1 moves on a click change; A41 P3 202612271740 adds the Hindi page to protected-pages.md.
-4. **Index and link the newest pages.** A34 P2 inspects the six newest URLs plus the 916 page and Hindi India guide at 05:17Z; A19 P2 202612271131 links the 916 page from TRY, SGD, AED before 06:00Z; A44 D102 links only.
-5. **Freeze to 4 Jan (D81, D89, D93, D99) and the public repo.** Held: 289 changed pages compared at 17:31Z. Never commit secrets or private contact data.
+1. **28 Dec reels 7 of 7 plus 8 and 9, all scheduled; [crime] supply.** Slot 4 or 6 builds **#183 Thai baht** (READY 8.4), the other **#136 UK hallmark anchor** (READY 8.4); #146 tola spare. Only 3 unused [crime] (#191, #194, #195): **A13 P1 202612271131 at 01:47Z** must add 5+.
+2. **28 Dec noon deploy.** First site commit after 06:00Z carries A29 067ae7c (local boards), A03 66db1c2 (sterling silver, jewellery hub), A10 37b3a73. Deploy watch about 08:40Z; nobody pushes [deploy now].
+3. **First full working day: measure, don't move.** 22:32Z pull: 70 clicks (+2: Philippines customs guide 0 to 1, Turkey buying guide 1 to 2), 36 pages with a click, 27 Dec 3 of 1,385 (partial). A41 P3 202612271740 adds the Hindi India and Philippines customs guides to protected-pages.md. No title, description or H1 moves on a click change.
+4. **Index and link the newest pages.** A34 P2 05:17Z: six newest URLs plus 916 page and Hindi India guide, verdicts in gsc-log.md; A19 P2 202612271131 916 links before 06:00Z; A31 P3 jewellery hub cluster; A44 D102 links only.
+5. **Freeze to 4 Jan (D81, D89, D93, D99) and the public repo.** Held: 98 changed pages since 17:31Z compared. Never commit secrets or private contact data.
 
 Paused until the owner opens the channels (decision 4): A15, A17, A28, A30. A26 active, drafts only.
 
