@@ -683,7 +683,7 @@ Added 2026-12-27 by A13: pitches 188 to 198, every source opened today (web fetc
 - Visuals: a gold ring sliding up a finger leaving a grey smudge, Tally gasping on "black mark"; a zoom into powder grains scraping tiny gold flecks off like sandpaper on "rub"; a checklist "1 makeup, 2 dry, 3 gold" on "first".
 - Note: health topic: "harmless" and "not an allergy" are the Cutis wording; no treatment advice beyond "ask a dermatologist". "Apply makeup first and let it dry" is a common-sense step, not in the sources: Tally can say "keep makeup and gold apart", which Cutis supports. Distinct from 63.json (green skin from copper) and #130 (nickel itch). Hashtags idea: #goldjewelry #jewelrytips #makeuptips #goldring.
 
-### 136. [practical] A tiny anchor on your gold means Birmingham (added 2026-12-22) pattern: practical
+### 136. [practical] A tiny anchor on your gold means Birmingham (added 2026-12-22) pattern: practical DRAFTED reels/drafts/2026-12-27-uk-hallmark-anchor-birmingham.json (A36 2026-12-27)
 - Format: practical, hallmarks on gold people own (United Kingdom, any UK-hallmarked piece worldwide), channel IG.
 - Hook: A tiny anchor on your gold means it was tested in Birmingham.
 - Story: a person (the viewer holding a ring under a lamp), a want (to know where it was tested), an obstacle (marks too small to read), an ending (four animals and objects to remember).

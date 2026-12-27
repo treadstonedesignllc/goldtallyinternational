@@ -1,0 +1,297 @@
+{
+ "id": "draft-2026-12-27-uk-hallmark-anchor-birmingham",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "practical",
+ "music": "upbeat",
+ "title": "A tiny anchor on your gold means Birmingham tested it",
+ "lesson": "A British hallmark has three compulsory marks: the sponsor's mark (initials inside a shield, showing who is responsible for the piece), the millesimal fineness mark (parts of precious metal per thousand, for example 375 for 9 carat gold) and the assay office mark, which tells you which of the four UK assay offices tested and hallmarked it. The Hallmarking Act 1973 sets those office marks: a leopard's head for London, an anchor for Birmingham, a rose for Sheffield and a castle for Edinburgh. The date letter has been optional since 1999. Rule: turn the piece over and find the shield, the number and the symbol; the symbol tells you the city.",
+ "surprise": "The tiny leopard, anchor, rose and castle on British gold are written into the law itself, and the date letter collectors hunt for has been optional since 1999.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "shop",
+   "camera": "punch",
+   "title": "A tiny anchor = tested in Birmingham",
+   "highlight": [
+    "anchor",
+    "Birmingham"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "ring",
+     "s": "whoosh"
+    },
+    {
+     "at": "anchor.",
+     "s": "pop"
+    },
+    {
+     "at": "Birmingham",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "Hook prop (new): a plain gold ring, no brand, visible from frame 1, turns on 'ring' to show the inside of the band. A magnifier swoops in and finds three tiny stamps; on 'anchor.' the anchor stamp glows; on 'Birmingham' a small map pin labelled Birmingham drops beside it. Tally right, pointing, clear of the caption band.",
+   "say": "Your gold ring might hide a tiny anchor. It means Birmingham tested it!"
+  },
+  {
+   "type": "story",
+   "setting": "shop",
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "left",
+     "expr": "thinking",
+     "pose": "think",
+     "emote": "question"
+    }
+   ],
+   "bubble": {
+    "who": "tally"
+   },
+   "sfx": [
+    {
+     "at": "anchor?",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "The magnified anchor stamp floats beside Tally with the other two stamps blurred behind it; a big ? pops on 'anchor?'.",
+   "say": "So why an anchor? And what are the other tiny marks?"
+  },
+  {
+   "type": "statement",
+   "kicker": "A British hallmark",
+   "text": "Three marks that must be there",
+   "highlight": [
+    "Three",
+    "must"
+   ],
+   "source": "Assay Office London, UK hallmarks; GOV.UK hallmarking guidance notes (Nov 2022)",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "three",
+     "s": "pop"
+    },
+    {
+     "at": "sent",
+     "s": "whoosh"
+    },
+    {
+     "at": "pure",
+     "s": "whoosh"
+    },
+    {
+     "at": "tested.",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "Three empty stamp outlines appear in a row on 'three'; each fills with a small icon on its word: a parcel on 'sent', a purity gauge on 'pure', a building on 'tested.'.",
+   "say": "A British hallmark has three marks that must be there: who sent it in, how pure it is, and where it was tested."
+  },
+  {
+   "type": "statement",
+   "kicker": "Mark 1: the sponsor",
+   "text": "Initials in a shield",
+   "highlight": [
+    "shield"
+   ],
+   "source": "Assay Office London: initials 'inside a surrounding shield shape'; purpose 'to establish responsibility'",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "shield",
+     "s": "pop"
+    },
+    {
+     "at": "responsible",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "A shield outline stamps down with two generic letters inside (AB, not a real sponsor) on 'shield'; a small badge reading 'responsible' pins to it on 'responsible'.",
+   "say": "First, a shield with initials. That's the sponsor, the person or company responsible for the piece."
+  },
+  {
+   "type": "statement",
+   "kicker": "Mark 2: the fineness",
+   "text": "Parts of gold per 1,000",
+   "highlight": [
+    "1,000"
+   ],
+   "source": "Assay Office London: the millesimal fineness mark 'tells you how fine... the metal is'; GOV.UK: 9 carat gold is 375",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "number",
+     "s": "pop"
+    },
+    {
+     "at": "375",
+     "s": "ding"
+    },
+    {
+     "at": "thousand.",
+     "s": "whoosh"
+    }
+   ],
+   "visual_note": "A number stamp reading 375 lands on '375'; a grid of 1,000 small squares fills 375 of them gold on 'thousand.'.",
+   "say": "Next, a number like 375. That's how many parts of gold in every thousand."
+  },
+  {
+   "type": "statement",
+   "kicker": "Mark 3: the city",
+   "text": "Leopard, anchor, rose, castle",
+   "highlight": [
+    "anchor,"
+   ],
+   "source": "Hallmarking Act 1973, Sch. 2 Pt I; Goldsmiths' Company, A Field Guide to Hallmarking",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "sfx": [
+    {
+     "at": "London,",
+     "s": "pop"
+    },
+    {
+     "at": "Birmingham,",
+     "s": "pop"
+    },
+    {
+     "at": "Sheffield,",
+     "s": "pop"
+    },
+    {
+     "at": "Edinburgh.",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "An outline map of Great Britain; each symbol pops out over its city on the spoken city name: leopard's head on London, anchor on Birmingham, rose on Sheffield, castle on Edinburgh.",
+   "say": "Then the city: a leopard's head for London, an anchor for Birmingham, a rose for Sheffield, a castle for Edinburgh."
+  },
+  {
+   "type": "statement",
+   "kicker": "The twist",
+   "text": "Written into the law",
+   "highlight": [
+    "law"
+   ],
+   "source": "Hallmarking Act 1973, Sch. 2 Pt I; State Library Victoria: 'Since 1999, the date letter has been optional.'",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "sfx": [
+    {
+     "at": "twist:",
+     "s": "riser"
+    },
+    {
+     "at": "law",
+     "s": "impact"
+    },
+    {
+     "at": "letter",
+     "s": "pop"
+    },
+    {
+     "at": "1999.",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "An open law book with the four symbols printed on its page on 'law'; then a small date letter stamp slides in and gets an 'optional' tag on '1999.'.",
+   "say": "Here's the twist: those four symbols are written into the law itself. And the date letter people hunt for? Optional since 1999."
+  },
+  {
+   "type": "statement",
+   "kicker": "Check yours",
+   "text": "Shield, number, symbol",
+   "highlight": [
+    "symbol"
+   ],
+   "source": "Assay Office London, UK hallmarks",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "over.",
+     "s": "whoosh"
+    },
+    {
+     "at": "shield,",
+     "s": "pop"
+    },
+    {
+     "at": "number",
+     "s": "pop"
+    },
+    {
+     "at": "symbol.",
+     "s": "pop"
+    },
+    {
+     "at": "city.",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "The hook ring returns and turns over on 'over.'; the magnifier lands on each of the three stamps on its spoken word; the map pin from the hook returns on 'city.'.",
+   "say": "So turn your gold over. Find the shield, the number and the symbol. The symbol tells you the city."
+  },
+  {
+   "type": "end",
+   "line": "Shield, number, symbol: read your hallmark",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "That tiny anchor on your gold is a city.\n\nA British hallmark has three compulsory marks: a shield with initials (the sponsor responsible for the piece), a number showing parts of gold per thousand (375 is 9 carat), and the assay office mark that shows where it was tested. The Hallmarking Act 1973 sets the four symbols: a leopard's head for London, an anchor for Birmingham, a rose for Sheffield, a castle for Edinburgh. The date letter has been optional since 1999.\n\nSave this: shield, number, symbol. The symbol tells you the city.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#hallmark",
+  "#goldjewellery",
+  "#9ctgold",
+  "#jewellerytips",
+  "#goldfacts"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-hallmarks-explained/?utm_source=instagram&utm_medium=social&utm_campaign=tally-uk-hallmark-anchor-birmingham",
+ "sources": [
+  "Hallmarking Act 1973, Schedule 2 Part I, para 1, assay office marks (opened by A36 2026-12-27 via search then fetch): 'London... A leopard's head'; 'Edinburgh... A castle'; 'Birmingham... An anchor'; 'Sheffield... A rose'; para 4 date letter as directed by the Council; Part I substituted with effect from 1.1.1999. https://legislation.gov.uk/ukpga/1973/43/schedule/2/2009-07-22/data.xht",
+  "Assay Office London, 'UK hallmarks' (opened 2026-12-27): 'Sponsor's mark - compulsory'; 'Millesimal fineness mark - compulsory'; 'Assay Office mark - compulsory'; sponsor's mark is 'the initials chosen by that person or company inside a surrounding shield shape'; 'its purpose has always been to establish responsibility rather than identify the manufacturer'; assay office mark 'tells you which Assay Office tested and hallmarked the article'; 'A non-compulsory mark, the date letter changes annually on January 1st.' https://assayofficelondon.co.uk/hallmarking/uk-hallmarks",
+  "The Goldsmiths' Company, 'A Field Guide to Hallmarking' (opened 2026-12-27): 'a leopard for London, an anchor for Birmingham, a rose for Sheffield, and a castle for Edinburgh'; 'three of them are compulsory and two are optional'; 'The Date Letter is optional'. https://www.thegoldsmiths.co.uk/hallmarking-stories/a-field-guide-to-hallmarking",
+  "GOV.UK (Office for Product Safety and Standards), hallmarking guidance notes, Nov 2022 (opened 2026-12-27): 'A HALLMARK IS MADE UP OF 3 COMPULSORY SYMBOLS'; 'There are 4 Assay Offices in the UK'; 'Until 1999 the date letter was compulsory.' https://assets.publishing.service.gov.uk/media/63a333b9d3bf7f37654767e0/hallmarking-guidance-notes.pdf",
+  "State Library Victoria, Hallmarking guide, identification (opened 2026-12-27): 'Since 1999, the date letter has been optional.'; 'Birmingham uses an anchor'. https://guides.slv.vic.gov.au/hallmarking/identification",
+  "GOV.UK, 'Hallmarking: practical guidance - summary' (British Hallmarking Council; not re-opened this run, quoted from 86.json, where A36 opened it 2026-12-19 and the slot 4 builder re-opened it 2026-12-20): 'the fineness mark of 9 carat gold is 375'. Builder: re-open before render. https://www.gov.uk/government/publications/hallmarking-guidance-notes/hallmarking-is-the-law-guidance-summary"
+ ],
+ "notes": "Draft by A36, 2026-12-27 (16:07 Dhaka run), from backlog pitch 136 (top unused [practical] with no draft), for a practical slot (4 or 6). Line 1 follows A42's 'Your + object + surprise' rule (message 20261226T1218); the middle is one check the viewer can picture (turn the piece over, find three stamps); save line names that check. Fact care: 'tested' is the London Assay Office's own word ('tested and hallmarked'); 'responsible' follows its 'establish responsibility' (the sponsor is not always the maker, so the voice never says 'maker'). 'Written into the law' = Hallmarking Act 1973 Sch. 2 Pt I (the voice names no Act year, to keep it short). 750 or 916 not spoken: only 375 = 9 carat is sourced in this repo (GOV.UK, 86.json). No guess at why Birmingham uses an anchor (not on any opened page); the question in scene 2 is answered with what the anchor means, not its origin. Date letter gets one line only (distinct from #121 date letter, #122 Convention mark, 32.json leopard history, 86.json under 1 gram). Say 'a British hallmark': other countries use other systems. Sponsor initials on screen are generic (AB). Every non-standard visual is a visual_note; the builder may add a scene type (e.g. 'ukoffice') and hook prop."
+}
