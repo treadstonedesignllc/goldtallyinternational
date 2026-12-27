@@ -22463,7 +22463,7 @@ function buildRhenium(el, sc) {
       '<text x="-55" y="-224" text-anchor="middle" font-family="Inter" font-weight="900" font-size="34" fill="#DDE3EA">21.0</text><text x="55" y="-207" text-anchor="middle" font-family="Inter" font-weight="900" font-size="34" fill="#FFE7A0">19.3</text>' +
       '<text x="-55" y="40" text-anchor="middle" font-family="Inter" font-weight="900" font-size="34" fill="#DDE3EA">Re</text><text x="55" y="40" text-anchor="middle" font-family="Inter" font-weight="900" font-size="34" fill="#FFE7A0">Au</text>' +
       '<text x="0" y="80" text-anchor="middle" font-family="Inter" font-weight="700" font-size="26" fill="#B8C2CE">density, g/cm³</text>', cl, 0);
-    o.tHeavy = lakePill(s, 468, 170, 200, "#E5534B", "#FFFFFF", sc.heavy_label || "heavier than gold", 36);
+    o.tHeavy = lakePill(s, 468, 160, 200, "#E5534B", "#FFFFFF", sc.heavy_label || "heavier than gold", 36);
     o.pile = g('<ellipse cx="0" cy="0" rx="130" ry="36" fill="#DDE3EA" stroke="#2A2F3A" stroke-width="6"/><path d="M-100 -6 Q-60 -90 0 -96 Q64 -90 104 -6 Z" fill="url(#reg' + n + ')" stroke="#5E3F0A" stroke-width="6"/><path d="M-50 -60 Q-10 -84 30 -80" stroke="#FFFFFF" stroke-width="7" fill="none" stroke-linecap="round" opacity=".6"/>', cl, 0);
     o.tGold = lakePill(s, 300, 600, 200, "#F0C75A", "#1B120C", sc.gold_label || "7.83 g of 24K gold", 38);
     o.dust = Array.from({ length: 14 }, () => svgEl("circle", { r: 7, fill: "#9AA4B0", opacity: 0 }, cl));
@@ -22531,8 +22531,8 @@ function drawRhenium(o, sc, lt) {
     mcPop(o.dish, eb(prog(lt, .05, .4)), 700, 520 + bob(3), 1.2);
     popIn(o.tRe, rq, 700, 600);
     const ch = clamp(1 - eo(prog(lt, g0 - .3, .4)), 0, 1);
-    o.cols.setAttribute("opacity", (clamp(hq * 1.6, 0, 1) * ch).toFixed(2)); mcPut(o.cols, 468, 430, .6 + .4 * hq, 0);
-    o.tHeavy.style.opacity = clamp(hq * 1.6, 0, 1) * ch; o.tHeavy.setAttribute("transform", "translate(468 170) scale(" + (.4 + .6 * hq) + ") translate(-468 -170)");
+    o.cols.setAttribute("opacity", (clamp(hq * 1.6, 0, 1) * ch).toFixed(2)); mcPut(o.cols, 380, 500, 1.05 * (.6 + .4 * hq), 0);
+    o.tHeavy.style.opacity = clamp(hq * 1.6, 0, 1) * ch; o.tHeavy.setAttribute("transform", "translate(468 160) scale(" + (.4 + .6 * hq) + ") translate(-468 -160)");
     mcPop(o.pile, gq, 300, 520 + bob(3), 1.2);
     popIn(o.tGold, gq, 300, 600);
     o.glow.setAttribute("opacity", (gq * (.5 + .15 * Math.sin(lt * 4))).toFixed(2));
