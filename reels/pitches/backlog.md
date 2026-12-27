@@ -87,7 +87,7 @@ Added 2026-12-27 by A13: pitches 188 to 198, every source opened today (web fetc
 - Visuals: two crowns and an orb on cushions in a brick church on "crowns"; a bicycle then a speedboat spray streaking across a lake map on "speedboat"; the crowns perched on a green street bin on "rubbish bin".
 - Note: Quartz says 30 July; use the court date (31 July 2018) or "summer 2018". Do not name the convicted men on screen. Keep apart from #179 (Irish crown jewels) and 139.json.
 
-### 193. [crime] On Christmas night, two students emptied Mexico's great museum (added 2026-12-27) CLAIMED 2026-12-27 slot 7 (148.json)
+### 193. [crime] On Christmas night, two students emptied Mexico's great museum (added 2026-12-27) USED 2026-12-27 slot 7 (148.json). Builder searched, then fetched Wikipedia, Trafficking Culture and Mexico News Daily; every voice line confirmed. #191 (Perth Mint) skipped for now: its 'framed' claim about named police needs more care. 'Christmas night' became 'Christmas' (early hours of 25 Dec); no names; drugs left out ('a man arrested by police'); 'For over three years, police couldn't find them' (Dec 1985 to June 1989); payoff 'robbery of the century was solved in a closet' (Wikipedia: parents' closet). New scene type mexheist (plan, duct, guards, cases, twist, found, payoff) and hook prop mxcase. Render 54.9 s, -14.4 LUFS
 - Format: crime, museum heist (Mexico), channel YT.
 - Hook: Two vet students stole 94 gold pieces on Christmas night.
 - Story: a person (two veterinary students from Mexico City), a want (the treasures of the National Museum of Anthropology), an obstacle (nine guards on duty), an ending (they crawled in through an air duct while the guards celebrated, then hid the treasures at home for over three years).
