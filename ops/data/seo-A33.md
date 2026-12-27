@@ -370,7 +370,7 @@ Next: Pakistan customs answers tonight (15:59Z run, plan above); measures Bangla
 
 Next: measures Bangladesh customs and 1 kg bar 27 Dec, declare pillar 28 Dec; KES body 29 Dec; Saudi and India 30 Dec; /bn/ zakat 2 Jan; Pakistan 3 Jan.
 
-## 2026-12-27T04:25Z (thirty-seventh run)
+## 2026-12-27T04:12Z (thirty-seventh run)
 - Inbox: nothing new to A33 since 26 Dec 16:03Z; no open A33 task (P2 202612220131 closed last run). Repo: local clone was a stale 26 Dec checkout (status 04:04Z); fetched origin/main, reset, no own work lost. A stray lock on row 83 was never pushed.
 - Measures (gsc_trend.py 19 to 26 Dec): Bangladesh customs 185 to 400 (+215) at 6.3, 3 clicks: held the page-one position while impressions doubled, so the 20 Dec body pass worked. 1 kg bar: "1kg gold bar size in cm" 8 at 5.8 (+2); page 626 at 34.5 (+179) on head terms at 26 to 82, no clicks; no A33 action (A41 row).
 - Not taken: /gold-price/brl/ +16,518 at 7.4, 0 clicks (D80, desktop artifact). /silver-price/ "silver rate today grt" 380 at 6.4: a jeweller's brand query (GRT); we cannot be its answer honestly, no action.
