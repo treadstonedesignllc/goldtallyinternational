@@ -1,1 +1,444 @@
-{}
+{
+ "id": "sample-144",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "story",
+ "slot": 9,
+ "date": "2026-12-27",
+ "music": "cinematic",
+ "music_acts": {
+  "1": "cinematic: desert wind, a low drone and a slow heartbeat; one bright chime on 'gold', a deep note on 'kills'",
+  "2": "rise: a travelling pulse under the expedition, a crash hit on 'nose', near silence on 'charlatan', building strings into 'bolt'",
+  "3": "quiet: a lone piano and wind under the cave and the diary; silence before 'dies'; one low note on 'gold at all'; the last note hangs on 'go looking?'"
+ },
+ "title": "£50,000 to find his gold reef. It killed him",
+ "title_options": [
+  {
+   "text": "£50,000 to find his gold reef. It killed him",
+   "pick": true
+  },
+  {
+   "text": "He swore he found a reef of gold. He starved",
+   "pick": false
+  },
+  {
+   "text": "His gold reef was never found. Neither was the map",
+   "pick": false
+  }
+ ],
+ "on_screen_hook": "£50,000 for his gold reef. He starved.",
+ "lesson": "In 1929 Harold Lasseter claimed he had once found a huge gold reef in central Australia while lost, and had been saved by an Afghan camel driver. Investors raised about £50,000 and the Central Australian Gold Exploration expedition left Alice Springs on 21 July 1930 with a truck and a plane, the Golden Quest, which ended on its nose on take off. Leader Fred Blakeley called Lasseter a charlatan and turned back. Lasseter went on with dingo trapper Paul Johns, came back with rock samples, said he had found the reef but would not say where; Johns called him a liar and left, and Lasseter's camels bolted. Losing his sight, he was fed by Pitjantjatjara people, hid his notes under the fire, wrote 'Too late to benefit me' and 'God have mercy on me', and died in early 1931. His diary says he pegged the reef but gives no place. It has never been found.",
+ "surprise": "His diary claims he pegged the reef but gives no place, and geologists in 1931 doubted the area held gold at all.",
+ "acts": {
+  "1": "scenes 1 to 3: the £50,000 bet that kills, the story of the reef, the expedition sets out",
+  "2": "scenes 4 to 6: the plane crash and the leader quits, Lasseter claims he found it but won't say where, the trapper leaves and the camels bolt (twist, about 50%)",
+  "3": "scenes 7 to 11: blind and fed by strangers, the diary and his death, the reef never found, geologists doubt there was gold at all, the question to the viewer, sign-off"
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "act": 1,
+   "setting": "outback",
+   "camera": "punch",
+   "title": "£50,000 for his gold reef. He starved.",
+   "highlight": [
+    "£50,000",
+    "starved."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "fifty",
+     "s": "coin"
+    },
+    {
+     "at": "kills",
+     "s": "impact"
+    }
+   ],
+   "say": "Investors bet fifty thousand pounds on one man's reef of gold. The hunt kills him.",
+   "visual_note": "Red desert at dusk. A glowing seam of gold runs along a low rocky ridge, then fades to bare rock as a lone pair of boot prints walks away from it. Tally at the right, wide eyed, pointing.",
+   "instant": true,
+   "prop": {
+    "type": "lsreef",
+    "pos": "left",
+    "size": 620,
+    "fifty_cue": "fifty",
+    "kills_cue": "kills"
+   }
+  },
+  {
+   "type": "lasseter",
+   "mode": "lost",
+   "act": 1,
+   "title": "His story",
+   "say": "Harold Lasseter swears he found it years ago, lost in the desert. A camel driver saved him.",
+   "sfx": [
+    {
+     "at": "lost",
+     "s": "whoosh"
+    },
+    {
+     "at": "found",
+     "s": "coin"
+    },
+    {
+     "at": "saved",
+     "s": "ding"
+    }
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "visual_note": "Flashback in warm sepia: a young man (Lasseter, shown, never voiced) staggers across dunes, falls beside a ridge veined with gold; a camel train appears over the crest. Tally sits on a rock, listening."
+  },
+  {
+   "type": "lasseter",
+   "mode": "money",
+   "act": 1,
+   "title": "The money",
+   "say": "In 1930, the money buys a truck, a plane and a crew.",
+   "sfx": [
+    {
+     "at": "1930,",
+     "s": "whoosh"
+    },
+    {
+     "at": "money",
+     "s": "coin"
+    },
+    {
+     "at": "truck,",
+     "s": "pop"
+    },
+    {
+     "at": "plane",
+     "s": "whoosh2"
+    },
+    {
+     "at": "crew.",
+     "s": "ding"
+    }
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "visual_note": "Banknotes stack up in a Sydney office as men in suits shake hands with Lasseter; the counter spins to £50,000. A six wheel truck and a small biplane appear beside the money. Tally rides the counter."
+  },
+  {
+   "type": "lasseter",
+   "mode": "crash",
+   "act": 2,
+   "title": "The Golden Quest",
+   "say": "Their plane, the Golden Quest, flips onto its nose. No reef. The leader calls him a charlatan and goes home.",
+   "sfx": [
+    {
+     "at": "plane,",
+     "s": "whoosh"
+    },
+    {
+     "at": "nose.",
+     "s": "impact"
+    },
+    {
+     "at": "No",
+     "s": "pop"
+    },
+    {
+     "at": "charlatan",
+     "s": "impact"
+    },
+    {
+     "at": "home.",
+     "s": "whoosh2"
+    }
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "point"
+   },
+   "visual_note": "A dusty bush airstrip: a little yellow biplane with GOLDEN QUEST on its side tips onto its nose on take off. Cut to heat haze: the truck's dust trail heads back east while Lasseter stands alone by a few camels. Tally covers its eyes, then watches the truck go."
+  },
+  {
+   "type": "lasseter",
+   "mode": "rocks",
+   "act": 2,
+   "title": "He found it?",
+   "say": "Lasseter pushes on with a dingo trapper. He comes back with rocks. Found it, he says. Where? He won't say.",
+   "sfx": [
+    {
+     "at": "pushes",
+     "s": "whoosh"
+    },
+    {
+     "at": "rocks.",
+     "s": "coin"
+    },
+    {
+     "at": "Found",
+     "s": "ding"
+    },
+    {
+     "at": "Where?",
+     "s": "whoosh2"
+    },
+    {
+     "at": "say.",
+     "s": "impact"
+    }
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "point"
+   },
+   "visual_note": "Campfire at night. Lasseter opens his hand to show rock samples that glint in the firelight, then closes his fist as a weathered bushman (seen from behind) leans in. Tally peers at the rocks."
+  },
+  {
+   "type": "lasseter",
+   "mode": "bolt",
+   "act": 2,
+   "title": "The turn",
+   "say": "The trapper calls him a liar and leaves. Then his camels bolt.",
+   "sfx": [
+    {
+     "at": "liar",
+     "s": "impact"
+    },
+    {
+     "at": "leaves.",
+     "s": "whoosh"
+    },
+    {
+     "at": "bolt.",
+     "s": "impact"
+    }
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "visual_note": "Dawn. The trapper leads his camels away over a dune. Moments later Lasseter's own camels break loose and gallop off into the haze, packs swinging, leaving a scatter of gear on the sand. Tally spins to watch them go.",
+   "hold": 0.8,
+   "top_text": "Dawn"
+  },
+  {
+   "type": "lasseter",
+   "mode": "cave",
+   "act": 3,
+   "title": "Alone, going blind",
+   "say": "Alone, going blind, he's fed by Pitjantjatjara people. He buries his notes under the fire.",
+   "sfx": [
+    {
+     "at": "blind,",
+     "s": "whoosh2"
+    },
+    {
+     "at": "fed",
+     "s": "pop"
+    },
+    {
+     "at": "fire.",
+     "s": "ding"
+    }
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "sad",
+    "pose": "think"
+   },
+   "visual_note": "A shallow rock cave in red hills. Lasseter, thin, eyes bandaged with cloth, sits against the wall while a family shares food at the cave mouth. He scrapes ash over a small tin under the fire. Tally sits quietly beside him.",
+   "top_text": "Early 1931"
+  },
+  {
+   "type": "lasseter",
+   "mode": "diary",
+   "act": 3,
+   "title": "His diary",
+   "say": "He writes: too late to benefit me. God have mercy on me. Early 1931, he dies.",
+   "sfx": [
+    {
+     "at": "me.",
+     "s": "impact"
+    },
+    {
+     "at": "mercy",
+     "s": "whoosh2"
+    },
+    {
+     "at": "dies.",
+     "s": "impact"
+    }
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "sad",
+    "pose": "think"
+   },
+   "visual_note": "Close on a pencil moving shakily across a stained notebook page by firelight; the words blur. The fire burns down to embers and the cave goes dark. Tally lowers its head.",
+   "hold": 1.0,
+   "top_text": "His last pages"
+  },
+  {
+   "type": "lasseter",
+   "mode": "where",
+   "act": 3,
+   "title": "The reef",
+   "say": "His diary says he pegged the reef. It never says where. Nobody has found it since.",
+   "sfx": [
+    {
+     "at": "pegged",
+     "s": "coin"
+    },
+    {
+     "at": "where.",
+     "s": "impact"
+    },
+    {
+     "at": "since.",
+     "s": "ding"
+    }
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "point"
+   },
+   "visual_note": "Close on the open diary, a line about pegging the claim, then a blank where a place name should be. Pull out to the endless red desert at sunrise. Tally points at the empty page.",
+   "top_text": "No place named"
+  },
+  {
+   "type": "lasseter",
+   "mode": "nogold",
+   "act": 3,
+   "title": "The last twist",
+   "say": "In 1931, geologists doubt that land holds gold at all. Would you still go looking?",
+   "sfx": [
+    {
+     "at": "geologists",
+     "s": "whoosh2"
+    },
+    {
+     "at": "all.",
+     "s": "impact"
+    },
+    {
+     "at": "looking?",
+     "s": "ding"
+    }
+   ],
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "point"
+   },
+   "visual_note": "Wide aerial over the red desert; for a heartbeat a thin gold line flickers along a distant ridge, then fades to plain rock. Loops back to the ridge in frame 1. Tally looks straight at the camera.",
+   "hold": 0.6
+  },
+  {
+   "type": "end",
+   "act": 3,
+   "line": "One reef. No map.",
+   "cta": "A new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden.",
+   "visual_note": "End card, Tally waves."
+  }
+ ],
+ "caption": "Investors put up £50,000 to find one man's reef of gold in the Australian desert. He died starving there.\n\nIn 1929 Harold Lasseter claimed that, years earlier, lost near the border of Western Australia and the Northern Territory, he had stumbled on a huge gold reef, and that a passing Afghan camel driver had saved his life. Investors formed the Central Australian Gold Exploration company and raised about £50,000. The expedition left Alice Springs on 21 July 1930 with a Thornycroft truck and a Gipsy Moth plane named Golden Quest, which ended up on its nose on take off.\n\nNo reef was found. Leader Fred Blakeley called Lasseter a charlatan and took the party home. Lasseter went on with dingo trapper Paul Johns and camels, came back with rock samples, said he had found the reef and would not say where. Johns called him a liar and left. Then Lasseter's camels bolted.\n\nAlone and losing his sight, he was given food and shelter by Pitjantjatjara people and hid his notes under the fire. In his diary he wrote \"Too late to benefit me\" and \"God have mercy on me\". He died in early 1931. Bob Buck's search party found his body in March 1931. His diary says he pegged the reef, but gives no place. No one has found it since, and geologists in 1931 doubted the area held gold at all.\n\nWhat would you have done: stayed with Lasseter, or gone home?",
+ "caption_options": [
+  {
+   "text": "Investors put up £50,000 to find one man's reef of gold in the Australian desert. He died starving there.\n\nIn 1929 Harold Lasseter claimed that, years earlier, lost near the border of Western Australia and the Northern Territory, he had stumbled on a huge gold reef, and that a passing Afghan camel driver had saved his life. Investors formed the Central Australian Gold Exploration company and raised about £50,000. The expedition left Alice Springs on 21 July 1930 with a Thornycroft truck and a Gipsy Moth plane named Golden Quest, which ended up on its nose on take off.\n\nNo reef was found. Leader Fred Blakeley called Lasseter a charlatan and took the party home. Lasseter went on with dingo trapper Paul Johns and camels, came back with rock samples, said he had found the reef and would not say where. Johns called him a liar and left. Then Lasseter's camels bolted.\n\nAlone and losing his sight, he was given food and shelter by Pitjantjatjara people and hid his notes under the fire. In his diary he wrote \"Too late to benefit me\" and \"God have mercy on me\". He died in early 1931. Bob Buck's search party found his body in March 1931. His diary says he pegged the reef, but gives no place. No one has found it since, and geologists in 1931 doubted the area held gold at all.\n\nWhat would you have done: stayed with Lasseter, or gone home?",
+   "pick": true
+  },
+  {
+   "text": "Investors paid £50,000 to find one man's gold reef. He walked into the desert and never came back.\n\nThe true story of Harold Lasseter, the camels that bolted, and the diary that says he pegged the reef but never says where.\n\nWould you have kept going, or turned back?",
+   "pick": false
+  },
+  {
+   "text": "\"Too late to benefit me.\" Harold Lasseter wrote that in a desert cave in 1931, with a gold reef he swore was real somewhere nearby.\n\nNobody has found it since.\n\nWhat would you have done in his place?",
+   "pick": false
+  }
+ ],
+ "hashtags": [
+  "#gold",
+  "#truestory",
+  "#storytime",
+  "#australia",
+  "#lostgold",
+  "#mystery"
+ ],
+ "hashtags_options": [
+  {
+   "tags": [
+    "#gold",
+    "#truestory",
+    "#storytime",
+    "#australia",
+    "#lostgold",
+    "#mystery"
+   ],
+   "pick": true
+  },
+  {
+   "tags": [
+    "#gold",
+    "#lasseter",
+    "#outback",
+    "#history",
+    "#treasure"
+   ],
+   "pick": false
+  },
+  {
+   "tags": [
+    "#gold",
+    "#goldrush",
+    "#survival",
+    "#storytime",
+    "#unsolved",
+    "#australianhistory"
+   ],
+   "pick": false
+  }
+ ],
+ "link": "https://www.goldtallyinternational.com/?utm_source=instagram&utm_medium=social&utm_campaign=story-lasseter-reef-gold",
+ "sources": [
+  "State Library of NSW, Lasseter's diary (https://www2.sl.nsw.gov.au/archive/discover_collections/history_nation/exploration/lasseter/diary/index.html): diary transcript lines 'God have mercy on me & be good to those I leave behind', 'beaten by Sandy Blight', 'Too late to benefit me.', 'the ninth day after the camels bolted'; Paul Johns 'experienced bushman and dingo trapper'; films buried under the fire, reburied in the cave; diary claims he had rediscovered the reef and 'pegged and claimed the area (but gave no date or no location)'; died early 1931",
+  "State Library of NSW, First expedition (https://www2.sl.nsw.gov.au/archive/discover_collections/history_nation/exploration/lasseter/first_expedition.html): Central Australian Gold Exploration company; left Alice Springs 21 July 1930; six wheel, two and a half ton Thornycroft truck; Gipsy Moth renamed Golden Quest 'ended upside down, standing on its nose' on take off at Aiai Creek",
+  "Wikipedia, Lasseter's Reef (https://en.wikipedia.org/wiki/Lasseter%27s_Reef): claim made 1929 and 1930; rescued by 'a passing Afghan camel driver'; about £50,000; Blakeley called him a 'charlatan' and ended the expedition; Johns called him a liar after he returned with rock samples and would not show the spot; after Johns left 'Lasseter's camels bolted'; Pitjantjatjara group gave 'food and shelter'; 'weakened and blinded' he died of malnutrition and exhaustion; notes hidden 'by being buried under camp fires'; 'No maps showing the location of the fabled gold reef were ever found'",
+  "Wikipedia, Lewis Harold Bell Lasseter (https://en.wikipedia.org/wiki/Lewis_Harold_Bell_Lasseter): born 27 September 1880; died c. 31 January 1931 near the WA and NT border; body found and reburied in Lasseter's Cave in March 1931 by Bob Buck",
+  "State Library of NSW, Solving a cold case (https://www.sl.nsw.gov.au/stories/solving-cold-case): Buck's party found the body; diary returned to his wife Rene as he wished; 1931 geologists doubted the area was gold bearing at all"
+ ],
+ "notes": "A49 27 Dec 2026. Playbook 27 Dec: 160 spoken words; a death in the first sentence ('That promise kills him') and the £50,000 figure in scene 3; frame 1 states the outcome without a 'Your' stretch; the last spoken line turns to the viewer ('Would you go looking?'). Twist (Johns leaves, camels bolt) in scene 7, starting about 55% in. Diary lines spoken are exact from the State Library of NSW transcript ('Too late to benefit me.', 'God have mercy on me'). The 'loaf of bread' line on the end card is quoted only in the Library's narrative, not its transcript: A50 may swap it for 'One reef. No map.' if preferred. Death given as 'early 1931' (Wikipedia c. 31 January 1931). The first-find year differs between his accounts (1897 or 1911), so no year is said. Dramatised: boot prints, the campfire, the tin under the ash, the aerial flicker. Guest 'leo' stands in for Lasseter (shown, never voiced); Johns seen from behind only. Not in done.md or the backlog. A50 27 Dec: recut to 165 words, 11 scenes; £50,000 moved into the first sentence and frame 1; plane crash and Blakeley merged; geologists' 1931 doubt (State Library of NSW, Solving a cold case) added as the closing sting; end-card line now 'One reef. No map.' A51 27 Dec 2026: built with the new lasseter scene type (9 modes: lost, money, crash, rocks, bolt, cave, diary, where, nogold), the lsreef hook prop and a new outback setting; every person is a faceless figure (Lasseter in a slouch hat, the trapper from behind, the Pitjantjatjara family as warm silhouettes); no body is shown. Source pages could not be reopened this run; facts are from A49's quoted source notes, which A50 checked.",
+ "words": 165,
+ "planned_seconds": 63,
+ "twist_at_word": 94
+}
