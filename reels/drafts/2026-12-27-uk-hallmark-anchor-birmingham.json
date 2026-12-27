@@ -99,7 +99,7 @@
     }
    ],
    "visual_note": "Three empty stamp outlines appear in a row on 'three'; each fills with a small icon on its word: a parcel on 'sent', a purity gauge on 'pure', a building on 'tested.'.",
-   "say": "A British hallmark has three marks that must be there: who sent it in, how pure it is, and where it was tested."
+   "say": "A British hallmark needs three marks. Who sent it in, how pure it is, and where it was tested."
   },
   {
    "type": "statement",
@@ -125,7 +125,7 @@
     }
    ],
    "visual_note": "A shield outline stamps down with two generic letters inside (AB, not a real sponsor) on 'shield'; a small badge reading 'responsible' pins to it on 'responsible'.",
-   "say": "First, a shield with initials. That's the sponsor, the person or company responsible for the piece."
+   "say": "First, a shield with initials. That's the sponsor, whoever is responsible for the piece."
   },
   {
    "type": "statement",
@@ -155,7 +155,7 @@
     }
    ],
    "visual_note": "A number stamp reading 375 lands on '375'; a grid of 1,000 small squares fills 375 of them gold on 'thousand.'.",
-   "say": "Next, a number like 375. That's how many parts of gold in every thousand."
+   "say": "Next, a number like 375. That means 375 parts of gold in every thousand."
   },
   {
    "type": "statement",
@@ -189,7 +189,7 @@
     }
    ],
    "visual_note": "An outline map of Great Britain; each symbol pops out over its city on the spoken city name: leopard's head on London, anchor on Birmingham, rose on Sheffield, castle on Edinburgh.",
-   "say": "Then the city: a leopard's head for London, an anchor for Birmingham, a rose for Sheffield, a castle for Edinburgh."
+   "say": "Then the city: a leopard's head for London, an anchor for Birmingham, a rose for Sheffield, and a castle for Edinburgh."
   },
   {
    "type": "statement",
@@ -223,7 +223,7 @@
     }
    ],
    "visual_note": "An open law book with the four symbols printed on its page on 'law'; then a small date letter stamp slides in and gets an 'optional' tag on '1999.'.",
-   "say": "Here's the twist: those four symbols are written into the law itself. And the date letter people hunt for? Optional since 1999."
+   "say": "Here's the twist: those four symbols are written into the law itself. But the date letter, the one that shows the year? Optional since 1999."
   },
   {
    "type": "statement",

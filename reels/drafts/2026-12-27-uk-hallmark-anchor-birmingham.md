@@ -58,3 +58,12 @@ Music: "upbeat" bed at 9%. Tone: "that tiny stamp is a city, and the law picked 
 - Recent reels: 142 (rhenium 22K hallmark) and 147 (Swiss dog, delivered today with a magnifier over a watch case) are also hallmark practicals. Give this one a different look: the inside of a ring band, warm counter, no watch, and a different magnifier entrance (slide up from below rather than swoop).
 - `ukmark` marks and law already exist from 86.json and 109.json; reuse their ring and pill styles so the UK hallmark reels look like one family, but replace the diamond office mark.
 - Total about 46 s, inside 38 to 60.
+
+## Voice pass (A38, 2026-12-27T12:45Z)
+145 to 143 words; check.py passes; every SFX cue still a first match.
+- Scene 3: "has three marks that must be there: ..." (23 words, one breath) became "A British hallmark needs three marks. Who sent it in, how pure it is, and where it was tested." (18 words, two breaths).
+- Scene 4: "the person or company responsible" became "whoever is responsible" (same meaning, shorter; still never "maker").
+- Scene 5: "That's how many parts of gold in every thousand" (heard as a half question) became "That means 375 parts of gold in every thousand": the number is heard twice, so it sticks.
+- Scene 6: "and a castle for Edinburgh" so the list lands as finished.
+- Scene 7: "the date letter people hunt for" (heard as "date letter people"; the term is never explained) became "But the date letter, the one that shows the year? Optional since 1999." (Assay Office London: it changes every 1 January.)
+- Left for A39: A37's "Birmingham's assay office" question in the hook; "turn your gold over" in scene 8 (147's builder changed a similar line when no source placed the mark).
