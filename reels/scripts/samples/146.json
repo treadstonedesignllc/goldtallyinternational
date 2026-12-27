@@ -1,1 +1,309 @@
-{}
+{
+ "id": "sample-146",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "music": "hype",
+ "title": "Thieves stole Sweden's royal crowns and fled by speedboat",
+ "lesson": "On 31 July 2018, just before noon, two thieves smashed a display case in Strängnäs Cathedral, Sweden, and took two 17th-century funeral crowns and an orb made of gold, pearls and precious stones, then fled on stolen bicycles and a motorboat across the lakes; in February 2019 a security guard found the regalia on top of a rubbish bin in Åkersberga, north of Stockholm.",
+ "surprise": "Sweden's stolen royal gold crowns, worth about 65 million kronor, turned up months later sitting on top of a rubbish bin.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "museum",
+   "wall": false,
+   "plain": true,
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.6,
+   "title": "Two royal gold crowns. Gone by speedboat.",
+   "highlight": [
+    "gold",
+    "speedboat."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "prop": {
+    "type": "swedecrowns",
+    "pos": "left",
+    "size": 560,
+    "left": 10,
+    "top": 560,
+    "grab_cue": "grabbed",
+    "boat_cue": "speedboat!"
+   },
+   "sfx": [
+    {
+     "at": "grabbed",
+     "s": "impact"
+    },
+    {
+     "at": "escaped",
+     "s": "riser"
+    },
+    {
+     "at": "speedboat!",
+     "s": "whoosh"
+    }
+   ],
+   "say": "Two thieves grabbed two royal gold crowns, and escaped by speedboat!"
+  },
+  {
+   "type": "strangnas",
+   "mode": "ask",
+   "title": "Where did they end up?",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "think",
+    "emote": "question"
+   },
+   "where_cue": "where",
+   "year_cue": "Sweden,",
+   "sfx": [
+    {
+     "at": "where",
+     "s": "pop"
+    },
+    {
+     "at": "Sweden,",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "So where did the crowns end up? Let's go to Sweden, 2018."
+  },
+  {
+   "type": "strangnas",
+   "mode": "cathedral",
+   "title": "The crowns in the cathedral",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "church_cue": "brick",
+   "case_cue": "crowns",
+   "gold_cue": "gold,",
+   "fun_cue": "funerals",
+   "year_cue": "1600s.",
+   "sfx": [
+    {
+     "at": "brick",
+     "s": "whoosh"
+    },
+    {
+     "at": "crowns",
+     "s": "ding"
+    },
+    {
+     "at": "gold,",
+     "s": "coin"
+    },
+    {
+     "at": "funerals",
+     "s": "pop"
+    },
+    {
+     "at": "1600s.",
+     "s": "pop"
+    }
+   ],
+   "hold": 0.2,
+   "say": "In a red brick cathedral sat two crowns and an orb, made of gold, pearls and gems, for the funerals of a king and queen in the 1600s."
+  },
+  {
+   "type": "strangnas",
+   "mode": "smash",
+   "title": "31 July 2018",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "date_cue": "31st",
+   "noon_cue": "noon,",
+   "vis_cue": "visitors",
+   "smash_cue": "smashed",
+   "alarm_cue": "alarm",
+   "sfx": [
+    {
+     "at": "31st",
+     "s": "pop"
+    },
+    {
+     "at": "noon,",
+     "s": "ding"
+    },
+    {
+     "at": "smashed",
+     "s": "impact"
+    },
+    {
+     "at": "alarm",
+     "s": "riser"
+    }
+   ],
+   "hold": 0.2,
+   "say": "On the 31st of July, just before noon, with visitors inside, the thieves smashed the glass case. The alarm blared."
+  },
+  {
+   "type": "strangnas",
+   "mode": "escape",
+   "title": "The getaway",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "bike_cue": "bikes,",
+   "boat_cue": "motorboat",
+   "gone_cue": "vanished",
+   "sfx": [
+    {
+     "at": "bikes,",
+     "s": "whoosh"
+    },
+    {
+     "at": "motorboat",
+     "s": "whoosh2"
+    },
+    {
+     "at": "vanished",
+     "s": "impact"
+    }
+   ],
+   "hold": 0.2,
+   "say": "They raced off on stolen bikes, then jumped into a motorboat and vanished across the lakes."
+  },
+  {
+   "type": "strangnas",
+   "mode": "bin",
+   "title": "Here's the twist",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "date_cue": "February",
+   "guard_cue": "guard",
+   "bin_cue": "rubbish",
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "riser"
+    },
+    {
+     "at": "February",
+     "s": "pop"
+    },
+    {
+     "at": "guard",
+     "s": "whoosh"
+    },
+    {
+     "at": "rubbish",
+     "s": "impact"
+    }
+   ],
+   "hold": 0.3,
+   "say": "Here's the twist. Months later, in February 2019, a security guard found the treasures, sitting on top of a rubbish bin outside Stockholm!"
+  },
+  {
+   "type": "strangnas",
+   "mode": "court",
+   "title": "What happened next",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "four_cue": "four",
+   "three_cue": "three,",
+   "back_cue": "back.",
+   "sfx": [
+    {
+     "at": "thief",
+     "s": "impact"
+    },
+    {
+     "at": "three,",
+     "s": "impact"
+    },
+    {
+     "at": "back.",
+     "s": "ding"
+    }
+   ],
+   "hold": 0.2,
+   "say": "One thief got four and a half years in prison. A second man got three, cut because he helped get the treasures back."
+  },
+  {
+   "type": "strangnas",
+   "mode": "payoff",
+   "title": "400 years of royal gold",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer",
+    "emote": "idea"
+   },
+   "old_cue": "centuries",
+   "found_cue": "bin.",
+   "sfx": [
+    {
+     "at": "centuries",
+     "s": "whoosh"
+    },
+    {
+     "at": "bin.",
+     "s": "ding"
+    }
+   ],
+   "hold": 0.4,
+   "say": "Crowns that lasted four centuries, found on top of a bin."
+  },
+  {
+   "type": "end",
+   "line": "Royal gold, found on a bin",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Two thieves grabbed two royal gold crowns, then escaped by speedboat.\n\nOn 31 July 2018, just before noon, with visitors inside Strängnäs Cathedral in Sweden, the thieves smashed a locked, alarmed display case. They took two 17th-century crowns and an orb, made of gold, pearls and precious stones for the funerals of King Karl IX and Queen Kristina. They rode off on stolen bicycles and fled by motorboat across the lakes west of Stockholm. The regalia were valued at about 65 million kronor.\n\nIn February 2019 a security guard found them on top of a rubbish bin in Åkersberga, north of Stockholm. One man who confessed to the theft was jailed for four and a half years; a second man got three years, a lower sentence because he helped recover the treasures.\n\nWhere would you have looked? Tell us in the comments.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#crownjewels",
+  "#sweden",
+  "#heist",
+  "#truecrime",
+  "#history"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-insure-gold/?utm_source=instagram&utm_medium=social&utm_campaign=tally-swedish-crowns",
+ "sources": [
+  "NBC News, Sweden's stolen crown jewels have 'likely' been found (opened 2026-12-27 via search then fetch): 'The theft happened just before noon on a weekday, when the cathedral was open to visitors.'; 'Two 17th-century crowns ... as well as a royal orb'; 'made of gold, precious stones and pearls'; 'locked away in alarmed displays'; found 'on top of a trash can in a Stockholm suburb' by 'a security guard', 'the northern suburb of Åkersberga'. https://www.nbcnews.com/news/world/sweden-s-stolen-crown-jewels-have-likely-been-found-police-n966966",
+  "AP via Inquirer and KSL, Second Swede jailed for royal jewels heist, 11 Jun 2019 (opened 2026-12-27): 'stealing the objects on July 31'; 'two crowns and an orb used at the funerals of King Karl IX and Queen Kristina'; 'estimated to be worth 65 million kronor ($7 million)'; 'two thieves were seen dashing away from the 13th-century red-brick church on stolen bicycles'; 'then fled by motorboat via the vast system of lakes west of Stockholm'; 'discovered Feb. 5 in a garbage bin north of Stockholm'; first man 'was given four-and-a-half years in prison'; second 'sentenced Tuesday to three years in prison', lower 'because he had been instrumental in helping to recover the items'. https://newsinfo.inquirer.net/1129305/second-swede-jailed-for-royal-jewels-heist ; https://www.ksl.com/article/46571318/second-swede-jailed-for-royal-jewels-heist",
+  "Fortune, 1 Aug 2018 (opened 2026-12-27): 'around lunchtime on Tuesday'; 'a locked and alarmed display cabinet'; police: 'The thieves must have broken the glass in the case'; 'they vanished onto Lake Mälaren'. https://fortune.com/2018/08/01/swedish-crowns-heist/",
+  "The History Blog, 6 Feb 2019 (opened 2026-12-27): crown and orb 'made for the funeral of King Karl IX in 1611', crown 'made for his Queen Consort Kristina's funeral in 1625'; thieves 'smashed the glass display case and ran. With the security alarm blaring'; found 'on top of a garbage can in Åkersberga'. https://www.thehistoryblog.com/archives/54209",
+  "Euronews, 5 Feb 2019 (opened 2026-12-27): 'a speedboat moored nearby'; 'believed to be worth 65 million kronor'; the thief 'jailed for four and a half years'. https://www.euronews.com/2019/02/05/police-believe-they-have-found-sweden-s-stolen-crown-jewels"
+ ]
+}

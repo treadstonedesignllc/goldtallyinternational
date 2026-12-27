@@ -1243,6 +1243,64 @@ function hcCrownSvg(id) {
 }
 // Empress Eugenie's crown (134.json): a generic drawing of a gold crown with eight eagles around the band, arches set with diamonds, emeralds on the band and an orb and cross on top. Not a likeness of the real piece's details.
 // Base centre at 0,0, about 270 wide and 300 tall. bend (0 to 1) crushes it: the arches lean and flatten, the band dents. id makes the gradient ids unique
+// ---------- strangnas (146.json): generic drawings for the 2018 theft of the Swedish royal funeral regalia from Strängnäs Cathedral. No real likenesses: a closed gold crown with arches and a cross (a king's), an open gold crown with pointed fleurons (a queen's), a gold orb with a cross, red cushions, a green wheelie bin, a small white motorboat, faceless silhouettes only.
+function swGrad(id) { return '<defs><linearGradient id="' + id + 'g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient></defs>'; }
+function swCrownSvg(id, queen) { // base centre at 0,0, about 200 wide; king about 210 tall, queen about 120 tall. Uses gradient id+"g" (call swGrad(id) once first)
+  const G = 'url(#' + id + 'g)';
+  let s = '';
+  if (!queen) {
+    [-70, 70].forEach(x => { s += '<path d="M' + x + ' -50 Q' + (x * .85) + ' -160 0 -160" fill="none" stroke="#8A5E12" stroke-width="12" opacity=".7"/>'; });
+    [-96, 0, 96].forEach(x => { const p = 'M' + x + ' -50 Q' + (x * .9) + ' -170 0 -164'; s += '<path d="' + p + '" fill="none" stroke="#7A5514" stroke-width="22" stroke-linecap="round"/><path d="' + p + '" fill="none" stroke="' + G + '" stroke-width="14" stroke-linecap="round"/>'; });
+    [-58, 58].forEach(x => { s += '<circle cx="' + x + '" cy="-128" r="5" fill="#FFFDF4" stroke="#B8A880" stroke-width="1.5"/><circle cx="' + (x * .6) + '" cy="-152" r="5" fill="#FFFDF4" stroke="#B8A880" stroke-width="1.5"/>'; });
+    s += '<circle cy="-180" r="20" fill="' + G + '" stroke="#7A5514" stroke-width="4"/><path d="M-20 -180 L20 -180" stroke="#7A5514" stroke-width="4"/><rect x="-5" y="-230" width="10" height="36" rx="3" fill="' + G + '" stroke="#7A5514" stroke-width="3"/><rect x="-16" y="-220" width="32" height="10" rx="3" fill="' + G + '" stroke="#7A5514" stroke-width="3"/>';
+  } else {
+    for (let k = 0; k < 5; k++) { const x = -88 + k * 44; s += '<path d="M' + (x - 22) + ' -48 L' + x + ' -112 L' + (x + 22) + ' -48 Z" fill="' + G + '" stroke="#7A5514" stroke-width="4" stroke-linejoin="round"/><circle cx="' + x + '" cy="-118" r="8" fill="#FFFDF4" stroke="#B8A880" stroke-width="2"/><circle cx="' + x + '" cy="-70" r="7" fill="' + (k % 2 ? "#2F6FD0" : "#C8102E") + '" stroke="#5A3A08" stroke-width="2"/>'; }
+  }
+  s += '<path d="M-104 -54 Q0 -38 104 -54 L104 -6 Q0 10 -104 -6 Z" fill="' + G + '" stroke="#7A5514" stroke-width="5" stroke-linejoin="round"/>';
+  for (let x = -92; x <= 92; x += 16) s += '<circle cx="' + x + '" cy="' + (-44 + 8 * (1 - Math.pow(x / 104, 2))).toFixed(1) + '" r="4.5" fill="#FFFDF4" stroke="#B8A880" stroke-width="1.5"/>';
+  [-66, -22, 22, 66].forEach((x, k) => { s += '<ellipse cx="' + x + '" cy="' + (-20 + 7 * (1 - Math.pow(x / 104, 2))).toFixed(1) + '" rx="11" ry="9" fill="' + (k % 2 ? "#2F6FD0" : "#C8102E") + '" stroke="#5A3A08" stroke-width="2.5"/>'; });
+  return s + '<path d="M-90 -12 Q0 2 90 -12" stroke="#FFFFFF" stroke-width="4" fill="none" opacity=".3"/>';
+}
+function swOrbSvg(id) { // gold orb with a band and a cross, base centre 0,0, about 110 tall
+  const G = 'url(#' + id + 'g)';
+  return '<circle cy="-44" r="40" fill="' + G + '" stroke="#7A5514" stroke-width="5"/><path d="M-40 -44 Q0 -30 40 -44 M0 -84 L0 -4" stroke="#B07D22" stroke-width="7" fill="none"/><circle cx="0" cy="-37" r="7" fill="#C8102E" stroke="#5A3A08" stroke-width="2"/><circle cx="-14" cy="-60" r="8" fill="#FFFFFF" opacity=".5"/>' +
+    '<rect x="-5" y="-118" width="10" height="38" rx="3" fill="' + G + '" stroke="#7A5514" stroke-width="3"/><rect x="-15" y="-108" width="30" height="9" rx="3" fill="' + G + '" stroke="#7A5514" stroke-width="3"/>';
+}
+function swCushion(w) { const h = w * .28; return '<path d="M' + (-w / 2) + ' 0 Q' + (-w / 2 - 8) + ' ' + (-h) + ' ' + (-w / 2 + 10) + ' ' + (-h) + ' L' + (w / 2 - 10) + ' ' + (-h) + ' Q' + (w / 2 + 8) + ' ' + (-h) + ' ' + (w / 2) + ' 0 Z" fill="#A61E2A" stroke="#5A0E16" stroke-width="4"/><path d="M' + (-w / 2 + 14) + ' ' + (-h + 8) + ' L' + (w / 2 - 14) + ' ' + (-h + 8) + '" stroke="#E0525E" stroke-width="4" opacity=".6"/>'; }
+function swRegalia(id, k) { // the set: king's crown on a cushion (left), orb (middle), queen's crown on a cushion (right); base centre 0,0, about 520 wide at k = 1
+  return '<g transform="scale(' + (k || 1) + ')">' + swGrad(id) +
+    '<g class="swk"><g transform="translate(-180 0)">' + swCushion(230) + '<g transform="translate(0 -56) scale(.9)">' + swCrownSvg(id, false) + '</g></g></g>' +
+    '<g class="swo"><g transform="translate(0 0)">' + swCushion(120) + '<g transform="translate(0 -30)">' + swOrbSvg(id) + '</g></g></g>' +
+    '<g class="swq"><g transform="translate(180 0)">' + swCushion(230) + '<g transform="translate(0 -56) scale(.9)">' + swCrownSvg(id, true) + '</g></g></g></g>';
+}
+function swBinSvg() { // green wheelie bin, bottom centre 0,0, about 150 wide, 230 tall; the lid top is at y -232
+  return '<circle cx="-48" cy="-12" r="16" fill="#1B1E24"/><circle cx="-48" cy="-12" r="6" fill="#5A606C"/>' +
+    '<path d="M-66 -200 L66 -200 L56 -22 L-56 -22 Z" fill="#2E7D4A" stroke="#123A22" stroke-width="6" stroke-linejoin="round"/><path d="M-40 -180 L-34 -40 M0 -180 L0 -40 M40 -180 L34 -40" stroke="#1F5A34" stroke-width="6" opacity=".6"/>' +
+    '<rect x="-78" y="-232" width="156" height="34" rx="8" fill="#38935A" stroke="#123A22" stroke-width="6"/><rect x="-40" y="-246" width="80" height="16" rx="6" fill="#123A22"/>';
+}
+function swBoatSvg(id, cargo) { // small white motorboat, waterline centre 0,0, facing right, about 300 long; cargo puts tiny crowns in the back
+  return '<path d="M-150 -40 L120 -40 Q160 -40 160 -20 L130 0 L-140 0 Z" fill="#F4F6FA" stroke="#2A2E36" stroke-width="6" stroke-linejoin="round"/><path d="M-148 -22 L150 -22" stroke="#1F3A68" stroke-width="8"/>' +
+    '<path d="M-10 -40 L10 -80 L70 -80 L90 -40" fill="#9CC4E8" stroke="#2A2E36" stroke-width="5" stroke-linejoin="round" opacity=".9"/>' +
+    '<rect x="-170" y="-60" width="22" height="50" rx="4" fill="#2A2E36"/>' +
+    (cargo ? '<g transform="translate(-90 -40) scale(.22)">' + swGrad(id) + swCrownSvg(id, false) + '</g><g transform="translate(-40 -40) scale(.2)">' + swCrownSvg(id, true) + '</g>' : '');
+}
+function swBikeSvg(col) { // a faceless rider on a bicycle, wheels on y 0, about 150 wide, facing right
+  const c = col || "#1B1E24";
+  return '<circle cx="-50" cy="-30" r="30" fill="none" stroke="#2A2E36" stroke-width="7"/><circle cx="50" cy="-30" r="30" fill="none" stroke="#2A2E36" stroke-width="7"/><path d="M-50 -30 L-10 -30 L20 -76 L-24 -76 Z M20 -76 L50 -30 M14 -90 L30 -90" stroke="#C9CED6" stroke-width="6" fill="none" stroke-linejoin="round"/>' +
+    '<path d="M-26 -84 L-4 -150 Q6 -160 18 -150 L30 -96 L16 -90 L4 -128 L-10 -84 Z" fill="' + c + '"/><circle cx="10" cy="-172" r="18" fill="' + c + '"/><path d="M-10 -84 L-12 -40 M-6 -84 L14 -50" stroke="' + c + '" stroke-width="12" stroke-linecap="round"/>';
+}
+function swPerson(col, hood) { // faceless standing silhouette, feet at 0,0, about 200 tall
+  const c = col || "#2A3040";
+  return '<path d="M-34 -150 Q0 -166 34 -150 L42 -40 L-42 -40 Z" fill="' + c + '"/><circle cx="0" cy="-178" r="26" fill="' + c + '"/>' + (hood ? '<path d="M-30 -176 Q-30 -212 0 -212 Q30 -212 30 -176 L22 -160 L-22 -160 Z" fill="' + c + '" stroke="#0E1018" stroke-width="3"/>' : '') + '<path d="M-30 -40 L-26 0 L-6 0 L-4 -40 M4 -40 L6 0 L26 0 L30 -40" fill="' + c + '"/>';
+}
+function swChurchSvg() { // generic red brick church with a tall tower and a green copper spire, base centre 0,0, about 440 wide, 560 tall
+  let b = '';
+  for (let y = -20; y > -300; y -= 22) b += '<path d="M-210 ' + y + ' L120 ' + y + '" stroke="#7A2A1E" stroke-width="2" opacity=".45"/>';
+  return '<path d="M-210 0 L-210 -260 L-140 -340 L-70 -260 L-70 -300 L50 -300 L50 0 Z" fill="#A8432E" stroke="#5A1E14" stroke-width="6" stroke-linejoin="round"/>' + b +
+    [-170, -120, -30, 10].map(x => '<path d="M' + x + ' -60 L' + x + ' -170 Q' + (x + 15) + ' -196 ' + (x + 30) + ' -170 L' + (x + 30) + ' -60 Z" fill="#3A4A6A" stroke="#5A1E14" stroke-width="4"/>').join('') +
+    '<rect x="50" y="-380" width="120" height="380" fill="#B04A32" stroke="#5A1E14" stroke-width="6"/><path d="M50 -380 L110 -560 L170 -380 Z" fill="#4E9A7E" stroke="#1E4A3A" stroke-width="6" stroke-linejoin="round"/><path d="M110 -560 L110 -600 M98 -586 L122 -586" stroke="#F0C75A" stroke-width="6"/>' +
+    '<circle cx="110" cy="-300" r="26" fill="#F3E6C4" stroke="#5A1E14" stroke-width="4"/><path d="M110 -300 L110 -318 M110 -300 L122 -296" stroke="#1B120C" stroke-width="4"/><path d="M90 0 L90 -70 Q110 -96 130 -70 L130 0 Z" fill="#4A2A1A" stroke="#2A140A" stroke-width="4"/>';
+}
 // ---------- dublin (139.json): generic drawings for the Irish Crown Jewels theft, 1907. No real likenesses: an eight-point star of diamonds with an emerald shamrock on a ruby cross (National Archives of Ireland description), a generic Victorian safe, a key ring, a faceless keeper silhouette.
 function dbStarSvg(id) { // eight-point star, greater and lesser points, radius about 100, centred at 0,0
   const g = "dbsg" + id, r = "dbsr" + id;
@@ -1556,6 +1614,19 @@ function prop(type, label) {
         `<g class="grroom"><g transform="translate(200 238) scale(.74)">${csRoomSvg(n, { gold: true, red: true })}<g clip-path="url(#grclip)"><rect class="grshine" x="-80" y="-220" width="50" height="360" fill="#FFFFFF" opacity=".3" transform="skewX(-18)"/></g></g></g>` +
         `<g class="grcrate" opacity="0"><g transform="translate(200 250)">${csCrate(190)}</g></g>` +
         `<g class="grtag" opacity="0"><rect x="80" y="330" width="240" height="60" rx="30" fill="#F0C75A" stroke="#7A5210" stroke-width="5"/><text x="200" y="371" text-anchor="middle" font-family="Inter" font-weight="900" font-size="30" fill="#1B120C">PACKS AWAY</text></g>`;
+    })(),
+    swedecrowns: (() => { // hook prop (146.json): see the strangnas block in template.html. Two gold crowns and an orb glow on red cushions in a glass case from frame 1 with a ROYAL GOLD tag; on grab_cue the glass cracks, the case shakes and the regalia lift away to dotted outlines; on boat_cue water slides in and a white motorboat carrying the two crowns races in with spray, BY SPEEDBOAT! replaces the tag
+      const dots = `<g class="swdots" opacity="0"><circle cx="88" cy="250" r="44" fill="none" stroke="#F0C75A" stroke-width="5" stroke-dasharray="11 9"/><circle cx="200" cy="270" r="30" fill="none" stroke="#F0C75A" stroke-width="5" stroke-dasharray="11 9"/><circle cx="312" cy="262" r="40" fill="none" stroke="#F0C75A" stroke-width="5" stroke-dasharray="11 9"/><text x="200" y="215" text-anchor="middle" font-family="Inter" font-weight="900" font-size="64" fill="#E5534B" stroke="#FFFFFF" stroke-width="3">?</text></g>`;
+      return `<defs><radialGradient id="swgl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".75"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient><clipPath id="swpc"><rect x="0" y="0" width="400" height="400" rx="30"/></clipPath></defs>` +
+        `<ellipse class="swglow" cx="200" cy="250" rx="200" ry="150" fill="url(#swgl)" opacity=".6"/>` +
+        `<g class="swcase"><rect x="18" y="110" width="364" height="216" rx="10" fill="#9CC4E8" fill-opacity=".12" stroke="#CFE3F4" stroke-width="5"/><path d="M40 130 L90 300" stroke="#FFFFFF" stroke-width="6" opacity=".25"/>` +
+        `<g class="swset"><g transform="translate(200 318) scale(.62)">${swRegalia("psw", 1)}</g></g>` + dots +
+        `<g class="swcrack" opacity="0"><path d="M150 150 L176 186 L160 214 L196 240 M176 186 L214 172 L240 196 M160 214 L120 226 M196 240 L230 268 L262 254" stroke="#FFFFFF" stroke-width="5" fill="none" stroke-linejoin="round"/><circle cx="176" cy="186" r="10" fill="#FFFFFF" opacity=".8"/></g>` +
+        `<rect x="12" y="326" width="376" height="14" rx="4" fill="#5A4A3A"/></g>` +
+        `<g clip-path="url(#swpc)"><g class="swwater" opacity="0"><rect x="0" y="330" width="400" height="70" fill="#2A6AA8"/><path d="M0 336 Q50 326 100 336 T200 336 T300 336 T400 336" stroke="#9CD0F4" stroke-width="5" fill="none"/></g>` +
+        `<g class="swboat" opacity="0"><g class="swspray">${[0, 1, 2, 3, 4].map(k => `<circle cx="${-60 - k * 26}" cy="${-6 - (k % 2) * 10}" r="${12 - k * 1.6}" fill="#FFFFFF" opacity="${.9 - k * .15}"/>`).join("")}</g><g transform="scale(.9)">${swBoatSvg("pswb", true)}</g></g></g>` +
+        `<g class="swtag1" opacity="0"><rect x="90" y="20" width="220" height="62" rx="31" fill="#F0C75A" stroke="#7A5210" stroke-width="5"/><text x="200" y="63" text-anchor="middle" font-family="Inter" font-weight="900" font-size="32" fill="#1B120C">ROYAL GOLD</text></g>` +
+        `<g class="swtag2" opacity="0"><rect x="60" y="20" width="280" height="62" rx="31" fill="#E5534B" stroke="#FFFFFF" stroke-width="5"/><text x="200" y="63" text-anchor="middle" font-family="Inter" font-weight="900" font-size="32" fill="#FFFFFF">BY SPEEDBOAT!</text></g>`;
     })(),
     dublinsafe: (() => { // hook prop (139.json): see the dublin block in template.html. A generic Victorian safe stands open from frame 1, an eight-point diamond star (dbStarSvg) glowing on its red velvet; a 4 DAYS TO GO tag on four_cue; on gone_cue the star blinks out to a dotted outline with a ?, the glow dies and a VANISHED! tag replaces the countdown
       const st = `<g class="dsstar"><g transform="translate(0 -214) scale(.56)">${dbStarSvg("pds")}</g></g>` +
