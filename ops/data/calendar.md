@@ -1,13 +1,12 @@
 # 30-day content calendar
 
-Owner: A18, Content Strategist. Shared with Marketing (A28 social, A13 email, A15 community). Updated: 2026-12-26T06:42Z.
-Window: 21 December 2026 to 20 January 2027, with the next dates after it. Each line: date | event | what people ask | page to push or publish by.
+Owner: A18, Content Strategist. Shared with Marketing (A28 social, A13 email, A15 community). Updated: 2026-12-27T06:45Z.
+Window: 27 December 2026 to 26 January 2027, with the next dates after it. Each line: date | event | what people ask | page to push or publish by.
 
 | Date | Event | What people ask | Page and deadline |
 |---|---|---|---|
 | 16 Dec to about 14 Jan | Kharmas: weddings paused in north India | can I buy gold in Kharmas | no page; social calendar note only |
 | Dec to Jan | Gulf winter travel to India (Baggage Rules 2026) | how much gold can I bring from Dubai to India | /guides/bringing-gold-to-india-from-abroad/ (live 10 Dec), pillar /guides/how-to-declare-gold-at-customs/ (live 11 Dec, US section) for US returning travellers |
-| 24 to 25 Dec | Christmas gifts (US, UK) | can I give gold coins to my grandchildren, is a gold gift taxed (Fidelity UK 9 Dec 2026; Money Talks News 19 Nov 2026) | how-to-give-gold-as-a-gift (GUIDES_PLAN, scope note 21 Dec) not live; no push this year; social may link /guides/how-to-buy-gold-coins/ (live), never advise buying |
 | 31 Dec | UK: last day to report a 2025 to 2026 gain through the real time Capital Gains Tax service (GOV.UK report-and-pay page, updated 14 Dec 2026: report by 31 December 2026, pay by 31 January 2027) | do I have to tell HMRC I sold gold, by when | /guides/how-to-pay-tax-on-selling-gold-in-the-uk/ (states this example); UK tax queries rising ("do you pay tax on selling gold" 21 at 82.7, pull 20 Dec 04:36Z); social and email reminder from 22 Dec, no advice |
 | 31 Dec | end of the US tax year for individuals | tax on gold sold this year, do dealers report to the IRS | /guides/how-to-pay-tax-on-selling-gold-in-the-us/ (live 10 Dec); /guides/how-to-know-when-gold-dealers-report-to-the-irs/ (live 11 Dec) |
 | 1 Jan | US gift tax annual exclusion rises to $20,000 for 2027 gifts (Money Talks News 19 Nov 2026; Morgan Lewis LawFlash 10 Nov 2026: "$20,000 per recipient for 2027", lifetime exemption $15.48 million; Revenue Procedure number still to be read on irs.gov before use) | how much gold can I give without tax | how-to-give-gold-as-a-gift (planned) |
