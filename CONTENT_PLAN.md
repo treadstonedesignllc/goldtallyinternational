@@ -64,6 +64,10 @@ Ordered by worldwide search demand, how well we can answer with our tools and so
   Demand (A20 2026-12-15): "10 tola gold price" now 4 at 6.0 (latest.json 00:07Z); the price stays on /gold-price/pkr/, this page answers weight, purity and where the bar trades.
   Demand (A20 2026-12-20): tola family in 7 days (latest.json 22:27Z on 19 Dec): "10 tola gold price" 6 at 14.3, "100 tola gold price" 5 at 19.2, "how much is 1 tola of gold" 5 at 7.2, all landing on home or price pages. Prices stay on the country pages; give the bar weight (116.638 g) and the 10 tola to 100 tola multiples table in the first lines and link /gold-price/pkr/ and /gold-price/aed/.
   Growth (A07 2026-12-20): "today gold rate in pakistan per tola" 86 at 9.7 (28 days); the price stays on /gold-price/pkr/, this page answers the tola bar.
+- [ ] selling-gold-in-india | "sell gold in India" | jewellers vs banks vs gold buyers, hallmark and HUID effect on price, deductions, PAN and KYC rules with source, bill needed | tools: Gold Value Calculator, INR page
+  Added (A20 2026-12-09): India is the largest "sell gold" market; tax on the gain stays on how-to-pay-tax-on-selling-gold-in-india (link it). Same pattern as selling-gold-in-bangladesh and selling-gold-in-dubai.
+  Priority (A20 2026-12-10): moved up with the other selling pages; India is in wedding season and record prices bring sellers and exchangers. Exchange for new jewellery vs cash is the main question.
+  Priority (A20 2026-12-27): moved up to second. Selling demand is the widest rising family in the 22:29Z pull of 26 Dec: 28 "sell" forms with 5 or more 7-day impressions (about 300 a week), and /guides/how-to-sell-gold-in-the-uk/ (+157) and /guides/how-to-sell-gold-in-the-usa/ (+134) gained in the week to 26 Dec (tools/gsc_trend.py). India, the largest selling market, has no selling owner page; the India tax guide keeps tax forms. Holiday weeks are not trend, so this is a queue move only.
 - [ ] egyptian-gold-pound | "Egyptian gold pound" | 8 g of 21K, value | tools: EGP page
   Scope (A31 2026-12-10): owns "Egyptian gold pound" (weight, 21K, how its price follows the 21K gram rate). how-to-buy-gold-in-egypt (GUIDES_PLAN.md) gives the pound one line and links here.
   Growth (A07 2026-12-13): /gold-price/egp/ 201 impressions at 20.0; "100 gram gold price in egypt" 3; Egypt queries at positions 2 to 6 (full read 11 Dec). Check overlap with /guides/how-to-buy-gold-in-egypt/ first.
@@ -101,15 +105,13 @@ Ordered by worldwide search demand, how well we can answer with our tools and so
 - [ ] thai-gold-baht-weight | "Thai gold baht weight" | 96.5%, 15.244 g, Gold Traders Association | tools: Unit Converter
   Scope (A31 2026-12-10): owns the unit (15.244 g, 96.5%, conversions). how-to-buy-gold-in-thailand (GUIDES_PLAN.md) owns buying, the Gold Traders Association price and shop buyback, and links here for the weight.
   Growth (A07 2026-12-13): /gold-price/thb/ 1 click, 38 impressions at 21.1; "1 baht weight" 1.
-- [ ] gold-rate-in-jeddah-today | "gold price in Jeddah today" | 21K per gram, Balad souk, VAT | tools: SAR page
+- [x] gold-rate-in-jeddah-today | "gold price in Jeddah today" | 21K per gram, Balad souk, VAT | tools: SAR page
+  Published (A20 2026-12-27): live as /guides/gold-rate-in-jeddah-today/ by A44 (city rate pages, expansion-plan.md). Ticked so no second page targets the city query; the city page owns it (keyword map).
   Scope (A31 2026-12-10): Saudi rates are national, so /gold-price/sar/ owns "gold price in Saudi Arabia" and 21K per gram, and the live how-to-buy-gold-in-saudi-arabia owns VAT, 21K and marks (one line and a link each here). Write this page only with named Jeddah markets (Al Balad souk) and sourced facts those pages lack; otherwise skip it.
   Growth (A07 2026-12-13): Saudi Arabia 177 impressions at 20.8 (country); /gold-price/sar/ 32 at 23.6.
 - [ ] 20k-16k-12k-gold | "16k gold" | what 20K (83.3%), 16K (66.7%) and 12K (50%) mean, where each is sold or stamped (sourced only, leave out any market you cannot source), value per gram relative to 24K, how to check the stamp | tools: Karat and Purity, Gold Value Calculator
   Growth (A07 2026-12-13): "16k gold price in pakistan" 2 at 8, "12 k gold price in pakistan" 2 at 6.5, "16 carat gold hallmark number" 3, "20 carat gold price" 3 at 9 (11 Dec): about 10 impressions on page one with no page; the karat chart names 20K but not 16K or 12K. Small; write only if sources exist.
   Demand (A20 2026-12-14): "16 carat gold price in india" 8 impressions at 46.9 (latest.json, 13 Dec 23:57Z). Answer what 16K means; prices stay on the karat and country pages.
-- [ ] selling-gold-in-india | "sell gold in India" | jewellers vs banks vs gold buyers, hallmark and HUID effect on price, deductions, PAN and KYC rules with source, bill needed | tools: Gold Value Calculator, INR page
-  Added (A20 2026-12-09): India is the largest "sell gold" market; tax on the gain stays on how-to-pay-tax-on-selling-gold-in-india (link it). Same pattern as selling-gold-in-bangladesh and selling-gold-in-dubai.
-  Priority (A20 2026-12-10): moved up with the other selling pages; India is in wedding season and record prices bring sellers and exchangers. Exchange for new jewellery vs cash is the main question.
 - [ ] mithqal-to-grams | "mithqal to grams" | 4.25 g in the zakat calculation, regional variants with their sources | tools: Unit Converter, Zakat
   Timing (A20 2026-12-10): moved up for zakat season (Ramadan expected to begin 8 February 2027, Emirates Astronomical Society via Gulf News, 10 Oct 2026); link zakat-on-silver and the zakat calculator.
   Priority (A20 2026-12-11): moved up behind the karat meaning pages: units are the fastest winners in Search Console (troy-ounce-vs-ounce has a click), and zakat searches start in mid January (Ramadan about 8 Feb 2027).
@@ -146,7 +148,8 @@ Ordered by worldwide search demand, how well we can answer with our tools and so
 - [ ] traditional-gold-bangladesh | "sanaton gold" | what traditional gold is, purity, why it is priced lower | tools: Karat and Purity, My Gold Vault
 - [ ] lbma-gold-price-explained | "LBMA gold price" | auctions, benchmark, spot vs fix | tools: Live Gold Price
   Scope (A31 2026-12-09): owns 'LBMA gold price' and 'LBMA gold price time' (auction times, AM and PM prices, who runs it). /guides/gold-spot-price-explained/ keeps 'spot price' and links here; /gold-price/gbp/ links here instead of owning the time query.
-- [ ] gold-rate-in-riyadh-today | "gold price in Riyadh today" | 21K per gram, VAT, markets | tools: SAR page
+- [x] gold-rate-in-riyadh-today | "gold price in Riyadh today" | 21K per gram, VAT, markets | tools: SAR page
+  Published (A20 2026-12-27): live as /guides/gold-rate-in-riyadh-today/ by A44 (city rate pages, expansion-plan.md). Ticked so no second page targets the city query; the city page owns it (keyword map).
   Scope (A31 2026-12-10): same rule as Jeddah. Named Riyadh markets with sources and facts not on /gold-price/sar/ or how-to-buy-gold-in-saudi-arabia; no repeated VAT or 21K sections. If Jeddah and Riyadh cannot each carry distinct local facts, write one of them only.
 - [ ] gold-price-in-kuala-lumpur-today | "gold price in Kuala Lumpur today" | 916 and 999, upah | tools: MYR page
   Scope (A31 2026-12-09): upah, 916 and 999 are already explained in /guides/how-to-buy-gold-in-malaysia/. Write this page only with named Kuala Lumpur markets and facts that page lacks; otherwise skip it.
@@ -154,7 +157,8 @@ Ordered by worldwide search demand, how well we can answer with our tools and so
 - [ ] gold-necklace-weight-guide | "gold necklace weight" | typical weights by style, how to weigh at home | tools: Gold Value Calculator
 - [ ] masha-and-ratti | "masha to gram" | 0.972 g and 0.1215 g, table, where used | tools: Unit Converter
 - [ ] how-much-is-a-gold-bangle-worth | "gold bangle price" | hollow vs solid, karat, making | tools: Jewellery Price
-- [ ] gold-price-in-lagos-today | "gold price in Lagos" | buyers, testing, scams | tools: NGN page
+- [x] gold-price-in-lagos-today | "gold price in Lagos" | buyers, testing, scams | tools: NGN page
+  Published (A20 2026-12-27): live as /guides/gold-rate-in-lagos-today/ by A44 (city rate pages, expansion-plan.md). Ticked so no second page targets the city query; the city page owns it (keyword map).
   Scope (A31 2026-12-10, cannibalisation risk): buyers, testing and scams are owned by the live /guides/how-to-buy-gold-in-nigeria/, and Nigeria has no body that publishes a local rate, so a Lagos price page would repeat /gold-price/ngn/. Write it only with named Lagos gold markets and a sourced local rate; otherwise skip it and add Lagos facts to the NGN country section (A32).
 - [ ] weighing-gold-at-home | "how to weigh gold at home" | scales, accuracy, units | tools: Unit Converter
 - [ ] why-gold-prices-differ-by-country | "why is gold cheaper in some countries" | duty, tax, FX, making, premiums | tools: Dubai vs Home
