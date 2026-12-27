@@ -75,7 +75,7 @@ def board_ur(fixed="PKR", curname="Pakistani rupee"):
 <div class="board-oz" data-o="oz">{oz}</div><div data-o="change"></div></div>
 <div class="board-units"><div><span>فی گرام</span><b data-o="g">{g}</b></div><div><span>فی تولہ</span><b data-o="tola">{tola}</b></div><div><span>فی کلو</span><b data-o="kg">{kg}</b></div></div>
 <div class="tbl-scroll" style="overflow-x:auto"><table><caption class="sr">قیراط کے لحاظ سے Gold کی قیمت</caption><thead><tr><th scope=col>قیراط</th><th scope=col>فی گرام</th><th scope=col>فی 10 گرام</th><th scope=col>فی تولہ</th><th scope=col>فی اونس</th><th scope=col>فی کلو</th></tr></thead><tbody data-o="rows">{rows}</tbody></table></div>
-<div class="board-foot dark"><div class="stamp" data-stamp>{ref_stamp()}</div></div>
+<div class="board-foot dark"><div class="stamp" data-stamp>{ref_stamp(lang="ur")}</div></div>
 </section>'''
 
 

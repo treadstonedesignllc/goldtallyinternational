@@ -48,17 +48,19 @@
 
   /* ---------- source stamp ---------- */
   function stampHTML(snap) {
+    var sp = document.documentElement.getAttribute("data-page-lang") ? '<span dir="ltr">' : "<span>"; /* English stamp text on local pages: keep its punctuation in place in RTL */
     if (snap.status === "live") {
       var t = snap.updated;
       var when = t.toLocaleString("en-GB", { hour: "2-digit", minute: "2-digit", day: "numeric", month: "short", year: "numeric", timeZone: "UTC" }) + " UTC";
       var fxw = snap.fxUpdated ? " (updated " + snap.fxUpdated.toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" }) + ")" : "";
       var fxs = snap.fxSource === "ExchangeRate-API" ? ' Currency rates: <a href="https://www.exchangerate-api.com" rel="noopener">Rates By Exchange Rate API</a>' + esc(fxw) + "." : "";
-      return '<span class="badge badge-live"><i></i>' + (snap.stale ? "Last price" : "Live") + '</span><span>Gold and silver: ' + esc(snap.source) + ", " + esc(when) + "." + fxs + "</span>";
+      return '<span class="badge badge-live"><i></i>' + (snap.stale ? "Last price" : "Live") + '</span>' + sp + 'Gold and silver: ' + esc(snap.source) + ", " + esc(when) + "." + fxs + "</span>";
     }
     if (snap.status === "reported") {
       var rw = snap.updated.toLocaleString("en-GB", { hour: "2-digit", minute: "2-digit", day: "numeric", month: "short", year: "numeric", timeZone: "UTC" }) + " UTC";
       var rf = snap.fxUpdated ? " (" + snap.fxUpdated.toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" }) + ")" : "";
-      return '<span class="badge badge-sample">Last reported price</span><span>Spot gold ' + money(snap.usdPerOz, "USD", 2) + ' an ounce. Source: <a href="/gold-market-signal/">Gold Market Signal brief</a>, ' + esc(rw) +
+      var lb = { bn: "সর্বশেষ জানানো দাম", hi: "अंतिम दर्ज भाव", ur: "آخری رپورٹ شدہ قیمت", ar: "آخر سعر مُعلن" }[document.documentElement.getAttribute("data-page-lang")] || "Last reported price"; /* A29, 27 Dec: local boards, A12 wording */
+      return '<span class="badge badge-sample">' + lb + '</span>' + sp + 'Spot gold ' + money(snap.usdPerOz, "USD", 2) + ' an ounce. Source: <a href="/gold-market-signal/">Gold Market Signal brief</a>, ' + esc(rw) +
         '. Currency rates: <a href="https://www.exchangerate-api.com" rel="noopener">Rates By Exchange Rate API</a>' + esc(rf) + ". The live feed is not answering; figures update when it returns.</span>";
     }
     return '<span class="badge badge-sample">Example figures, not live</span><span>Source: Gold Tally International example set. Live market prices will replace these figures; every formula works the same way.</span>';

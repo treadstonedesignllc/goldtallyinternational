@@ -185,7 +185,16 @@ def ref_karat_g(k):
     return REF["oz"] / OZT_G * PURITY[k]
 
 
-def ref_stamp(dark=False, note=True):
+# Stamp words on the local-language boards (A29, 27 Dec, task 202612231000; wording by A12, 20261224T0734).
+STAMP_I18N = {
+    "bn": ("সর্বশেষ জানানো দাম", "লাইভ দাম আপনার ব্রাউজারে লোড হয়।"),
+    "hi": ("अंतिम दर्ज भाव", "लाइव भाव आपके ब्राउज़र में लोड होते हैं।"),
+    "ur": ("آخری رپورٹ شدہ قیمت", "تازہ قیمتیں آپ کے براؤزر میں لوڈ ہوتی ہیں۔"),
+    "ar": ("آخر سعر مُعلن", "تُحمَّل الأسعار المباشرة في متصفحك."),
+}
+
+
+def ref_stamp(dark=False, note=True, lang="en"):
     """Server-rendered stamp: the dated, sourced reference price. app.js replaces it with the live stamp.
     note=False (A23, 12 Dec): leaves out the brief's price_note sentence where the figure already shows above the
     stamp (home price strip). The note runs to 3 or 4 lines on phones and the shorter live stamp replaced it,
@@ -193,10 +202,14 @@ def ref_stamp(dark=False, note=True):
     if not REF:
         return '<span class="badge badge-sample">Loading prices</span>'
     when = REF["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0")
-    return ('<span class="badge badge-sample">Last reported price</span><span>' + (html_escape(REF["note"]) + ' ' if note else '') +
-            f'Source: <a href="/gold-market-signal/">Gold Market Signal brief</a>, {when}.' +
+    badge, live = STAMP_I18N.get(lang, ("Last reported price", "Live prices load in your browser."))
+    if lang in STAMP_I18N:
+        note = False  # the brief's note is an English sentence; the local board shows the figures above the stamp
+    loc = lang in STAMP_I18N
+    return (f'<span class="badge badge-sample">{badge}</span><span>' + (html_escape(REF["note"]) + ' ' if note else '') +
+            ('<bdi>' if loc else '') + f'Source: <a href="/gold-market-signal/">Gold Market Signal brief</a>, {when}.' +
             (f' Currency rates: <a href="https://www.exchangerate-api.com" rel="noopener">Rates By Exchange Rate API</a>, {REF_FX["updated"].strftime("%d %b %Y").lstrip("0")}.' if REF_FX else "") +
-            ' Live prices load in your browser.</span>')
+            ('</bdi>' if loc else '') + f' {live}</span>')
 
 
 def ref_mk(cur, label, k2=22):

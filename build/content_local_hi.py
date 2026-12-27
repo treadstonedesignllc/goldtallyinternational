@@ -76,7 +76,7 @@ def board_hi(fixed="INR", curname="Indian rupee"):
 <div class="board-oz" data-o="oz">{oz}</div><div data-o="change"></div></div>
 <div class="board-units"><div><span>प्रति ग्राम</span><b data-o="g">{g}</b></div><div><span>प्रति तोला</span><b data-o="tola">{tola}</b></div><div><span>प्रति किलो</span><b data-o="kg">{kg}</b></div></div>
 <div class="tbl-scroll" style="overflow-x:auto"><table><caption class="sr">कैरेट के हिसाब से Gold का भाव</caption><thead><tr><th scope=col>कैरेट</th><th scope=col>प्रति ग्राम</th><th scope=col>प्रति 10 ग्राम</th><th scope=col>प्रति तोला</th><th scope=col>प्रति औंस</th><th scope=col>प्रति किलो</th></tr></thead><tbody data-o="rows">{rows}</tbody></table></div>
-<div class="board-foot dark"><div class="stamp" data-stamp>{ref_stamp()}</div></div>
+<div class="board-foot dark"><div class="stamp" data-stamp>{ref_stamp(lang="hi")}</div></div>
 </section>'''
 
 

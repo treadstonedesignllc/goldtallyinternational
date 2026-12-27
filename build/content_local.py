@@ -60,7 +60,7 @@ def board_bn(fixed="BDT"):
 <div class="board-oz" data-o="oz">{oz}</div><div data-o="change"></div></div>
 <div class="board-units"><div><span>প্রতি গ্রাম</span><b data-o="g">{g}</b></div><div><span>প্রতি তোলা</span><b data-o="tola">{tola}</b></div><div><span>প্রতি কেজি</span><b data-o="kg">{kg}</b></div></div>
 <div class="tbl-scroll" style="overflow-x:auto"><table><caption class="sr">ক্যারেট অনুযায়ী Gold এর দাম</caption><thead><tr><th scope=col>ক্যারেট</th><th scope=col>প্রতি গ্রাম</th><th scope=col>প্রতি ১০ গ্রাম</th><th scope=col>প্রতি তোলা</th><th scope=col>প্রতি ট্রয় আউন্স</th><th scope=col>প্রতি কেজি</th></tr></thead><tbody data-o="rows">{rows}</tbody></table></div>
-<div class="board-foot dark"><div class="stamp" data-stamp>{ref_stamp()}</div></div>
+<div class="board-foot dark"><div class="stamp" data-stamp>{ref_stamp(lang="bn")}</div></div>
 </section>'''
 
 

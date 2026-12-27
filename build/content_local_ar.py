@@ -77,7 +77,7 @@ def board_ar(fixed="AED", curname="الدرهم الإماراتي", gram="غر�
 <div class="board-oz" data-o="oz">{oz}</div><div data-o="change"></div></div>
 <div class="board-units"><div><span>لل{gram}</span><b data-o="g">{g}</b></div><div><span>للتولة</span><b data-o="tola">{tola}</b></div><div><span>للكيلو</span><b data-o="kg">{kg}</b></div></div>
 <div class="tbl-scroll" style="overflow-x:auto"><table><caption class="sr">سعر Gold حسب العيار</caption><thead><tr><th scope=col>العيار</th><th scope=col>لل{gram}</th><th scope=col>لـ 10 {gram}ات</th><th scope=col>للتولة</th><th scope=col>للأونصة</th><th scope=col>للكيلو</th></tr></thead><tbody data-o="rows">{rows}</tbody></table></div>
-<div class="board-foot dark"><div class="stamp" data-stamp>{ref_stamp()}</div></div>
+<div class="board-foot dark"><div class="stamp" data-stamp>{ref_stamp(lang="ar")}</div></div>
 </section>'''
 
 
