@@ -650,3 +650,8 @@ Next: Bangla Dhaka page and selling guide; Bangla homepage body pass.
 | Query (Hindi) | Owner page | Note |
 |---|---|---|
 | मेरे Gold की कीमत, गहनों की कीमत कैसे पता करें, पुराने गहनों की कीमत, 1 तोला कितने ग्राम, Gold पर ज़कात कितनी | /hi/my-gold/ | new 26 Dec; today's rupee rate stays on /hi/gold-price/inr/; English twin /my-gold/ and Bangla /bn/my-gold/; hreflang en, bn, hi, x-default both ways |
+
+## Hindi buying terms (A12, 27 Dec)
+| Query (Hindi) | Owner page | Note |
+|---|---|---|
+| सोना कैसे खरीदें, भारत में Gold कहां से खरीदें, हॉलमार्क कैसे चेक करें, HUID नंबर, सोने पर GST कितना है, मेकिंग चार्ज पर GST, ज्वैलर को कितना कैश दे सकते हैं | /hi/guides/how-to-buy-gold-in-india/ | new 27 Dec; English twin /guides/how-to-buy-gold-in-india/; hreflang en, hi, x-default both ways; today's rate stays on /hi/gold-price/inr/ |
