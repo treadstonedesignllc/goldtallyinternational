@@ -1,4 +1,4 @@
-_sc_coins = [("Britannia, 1 oz", 31.104), ("Maple Leaf, 1 oz", 31.104), ("Krugerrand, 1 oz", 31.104), ("American Eagle, 1 oz", 31.104),
+_sc_coins = [("Britannia, 1 oz", 31.207), ("Maple Leaf, 1 oz", 31.103), ("Krugerrand, 1 oz", 31.103), ("American Eagle, 1 oz", 31.103),
              ("Sovereign", 7.322), ("Half sovereign", 3.661), ("1/10 oz bullion coin", 3.110)]
 _sc_rows = [[n, f"{w:.3f} g", money(melt(w, 24)), money(melt(w, 24) * 0.98), money(melt(w, 24) * 0.95)] for n, w in _sc_coins]
 
@@ -60,7 +60,7 @@ guide("how-to-sell-gold-coins", "How to Sell Gold Coins: Best Places and How Muc
 <ol>{"".join(f"<li><strong>{a}.</strong> {b}</li>" for a, b in _sc_steps)}</ol>
 
 <h2>How much gold is in your coins?</h2>
-<p>A 1 ounce bullion coin contains one troy ounce (31.104 g) of pure gold, whether it is 24K like the Britannia or 22K like the Krugerrand. The 22K coins simply weigh more. The table shows the gold value of common coins at the example price, and what offers at 98% and 95% of that value would be. These percentages are examples to show the arithmetic, not typical prices.</p>
+<p>A 1 ounce bullion coin contains at least one troy ounce (31.103 g) of pure gold, whether it is 24K like the Britannia or 22K like the Krugerrand. The Royal Mint states 31.210 g at 999.9 fineness for the 1 oz Britannia, which is 31.207 g of pure gold. The 22K coins simply weigh more. The table shows the gold value of common coins at the example price, and what offers at 98% and 95% of that value would be. These percentages are examples to show the arithmetic, not typical prices.</p>
 {tbl(["Coin", "Pure gold", "Gold value (example)", "Offer at 98% (example)", "Offer at 95% (example)"], _sc_rows, "Gold content of common coins and example offers")}
 <p>For today's value, enter the pure gold weight in the <a href="/tools/gold-value-calculator/">gold value calculator</a>, or read the price per gram on the <a href="/gold-price/24k/">24K gold price</a> page. Our <a href="/guides/how-to-buy-gold-coins/">bullion coins guide</a> lists the weight and fineness of each major coin.</p>
 
@@ -106,13 +106,14 @@ guide("how-to-sell-gold-coins", "How to Sell Gold Coins: Best Places and How Muc
             ("Are proof gold coins worth more when selling?", "Sometimes, but often not. Proof coins sell new at a large premium, and many buyers pay little more than the gold value for modern proofs. Rare older proofs can be different."),
             ("Do I pay tax when I sell gold coins?", "It depends on your country. UK residents pay no capital gains tax on Britannias and sovereigns. Gains on other coins may be taxable. Check with your tax authority.")],
       tools=[("/tools/gold-value-calculator/", "Gold Value Calculator"), ("/gold-price/24k/", "24K gold price today"), ("/tools/gold-unit-converter/", "Unit Converter")],
-      keyfigs=[("1 oz coin gold", "31.104 g"), ("Sovereign gold", "7.322 g"), ("US cash report", "Over $10,000")],
-      howto=_sc_steps, date="2026-12-07", updated="2026-12-20", cat="howto",
+      keyfigs=[("1 oz coin gold", "31.103 g"), ("Sovereign gold", "7.322 g"), ("US cash report", "Over $10,000")],
+      howto=_sc_steps, date="2026-12-07", updated="2026-12-27", cat="howto",
       sources=[("IRS: Form 8300 and reporting cash payments of over $10,000", "https://www.irs.gov/businesses/small-businesses-self-employed/form-8300-and-reporting-cash-payments-of-over-10000"),
                ("IRS: Instructions for Form 1099-B (2026), Sales of precious metals", "https://www.irs.gov/pub/irs-prior/i1099b--2026.pdf"),
                ("The Royal Mint: Sell your precious metals (buyback prices and payment times)", "https://royalmint.com/invest/sell-your-precious-metals"),
                ("The Royal Mint: Buy back of bullion terms and conditions", "https://www.royalmint.com/terms/buy-back-of-bullion/"),
                ("CFTC: Customer Advisory, 10 Things to Ask Before Buying Physical Gold, Silver, or Other Metals", "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/Metals10Things.html"),
+               ("The Royal Mint: Britannia 2018 one ounce gold bullion coin (31.210 g, 999.9)", "https://www.royalmint.com/collect/archive/britannia-2018-one-ounce-gold-bullion-coin/"),
                ("HMRC Capital Gains Manual: CG78305 Foreign currency (sovereigns and Britannias)", "https://www.gov.uk/hmrc-internal-manuals/capital-gains-manual/cg78305")],
-      corrections=[("2026-12-17", "The page said US dealers report sales of 1 oz Krugerrands, Maple Leafs and Mexican Onzas in lots of 25 or more on Form 1099-B. The IRS removed its example from the 2025 and 2026 instructions and lists no coins. The page now gives the corrected IRS rule: a sale is reportable only if the CFTC has approved a regulated futures contract for that form of gold and the quantity meets its minimum, with sales within 24 hours combined."),
+      corrections=[("2026-12-27", "The coins table, the text and the key figures gave the pure gold in 1 oz coins as 31.104 g. One troy ounce is 31.1034768 g (NIST Handbook 44), so the Maple Leaf, Krugerrand and American Eagle now read 31.103 g. The Britannia row now reads 31.207 g, from the Royal Mint figure of 31.210 g at 999.9 fineness."), ("2026-12-17", "The page said US dealers report sales of 1 oz Krugerrands, Maple Leafs and Mexican Onzas in lots of 25 or more on Form 1099-B. The IRS removed its example from the 2025 and 2026 instructions and lists no coins. The page now gives the corrected IRS rule: a sale is reportable only if the CFTC has approved a regulated futures contract for that form of gold and the quantity meets its minimum, with sales within 24 hours combined."),
                    ("2026-12-17", "The page said the US Federal Trade Commission explains that a seller can recover only part of a coin's premium at resale. We could not find that statement in the FTC guidance we opened, so the sentence no longer names the FTC.")])
