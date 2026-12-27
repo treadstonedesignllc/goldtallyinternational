@@ -14,7 +14,7 @@ guide("magnet-test-for-gold", "How to Tell If Gold Is Real With a Magnet: The Ma
     ["Pull only at the clasp or spring", "The clasp or spring may contain iron or steel; the rest may still be gold", "Test the chain or band away from the clasp"],
     ["Faint or no reaction", "Could be gold, or a non magnetic fake", "Check marks, weight and a proper test"],
 ], "What a magnet test result means for gold")}
-<p>The <a href="/guides/how-to-tell-if-gold-is-real/">how to tell if gold is real</a> guide covers the tests that can confirm gold, from acid and electronic testers to XRF. The magnet test is only a first screen.</p>
+<p>The <a href="/guides/how-to-tell-if-gold-is-real/">how to tell if gold is real</a> guide covers the tests that can confirm gold, from acid and electronic testers to XRF. The magnet test is only a first screen. Where no assay office marks jewellery, buyers lean on traders' own checks: our <a href="/guides/gold-rate-in-lagos-today/">gold rate in Lagos</a> page sets out how market traders in Aguda and Tejuosho test a piece, and why a stamp alone can be faked.</p>
 
 <h2>Why gold is not magnetic</h2>
 <p>Most materials respond to a magnet in one of three ways. Ferromagnetic metals such as iron and nickel are strongly attracted. Paramagnetic materials are attracted very weakly. Diamagnetic materials are very weakly repelled. The sources below place the metals you are most likely to meet:</p>
