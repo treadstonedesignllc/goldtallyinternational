@@ -1,1 +1,333 @@
-{}
+{
+ "id": "sample-147",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "practical",
+ "slot": 6,
+ "date": "2026-12-27",
+ "music": "curious",
+ "title": "This tiny dog on your gold watch means it was checked",
+ "on_screen_hook": "A tiny dog's head = officially checked",
+ "lesson": "Switzerland uses a single official hallmark for all precious metals and all fineness standards: the head of a St Bernard dog, with the distinctive symbol of the assay office that checked the piece inside it. Every watch case in gold, silver, platinum or palladium sold in Switzerland, made there or imported, is subject to control and compulsory official marking. For all other precious metal articles the control is optional. Older Swiss watch-case hallmarks used other figures, including Helvetia, a squirrel, a bear, a grouse and a chamois head. Rule: on a gold watch case sold in Switzerland, look for the St Bernard's head; on other Swiss gold, a missing dog is allowed.",
+ "surprise": "A tiny St Bernard dog's head is the Swiss state's proof that a watch case was officially checked, yet a Swiss gold ring is allowed to carry no dog at all.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "shop",
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.2,
+   "wall": false,
+   "prop": {
+    "type": "dogwatch",
+    "pos": "left",
+    "size": 600,
+    "flip_cue": "hides",
+    "dog_cue": "dog's",
+    "tick_cue": "checked!"
+   },
+   "title": "A tiny dog's head = officially checked",
+   "highlight": [
+    "dog's",
+    "checked"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "hides",
+     "s": "whoosh"
+    },
+    {
+     "at": "dog's",
+     "s": "pop"
+    },
+    {
+     "at": "checked!",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "Hook prop dogwatch: a plain gold wristwatch, no brand, face up from frame 1; flips to its case back on 'hides'; a magnifier pops over the tiny dog's head hallmark on 'dog's'; green tick and OFFICIAL MARK pill on 'checked'.",
+   "say": "This gold watch hides a tiny dog's head. And it means the metal was checked!"
+  },
+  {
+   "type": "swissdog",
+   "mode": "ask",
+   "title": "Who checked it?",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "think",
+    "emote": "question"
+   },
+   "who_cue": "who",
+   "dog_cue": "dog?",
+   "sfx": [
+    {
+     "at": "who",
+     "s": "whoosh"
+    },
+    {
+     "at": "dog?",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "Big dog's head stamp; WHO CHECKED IT? pill on 'who'; WHY A DOG? pill and a red ? on 'dog'.",
+   "say": "So who checked it? And why a dog?"
+  },
+  {
+   "type": "swissdog",
+   "mode": "one",
+   "title": "One stamp for every precious metal",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "swiss_cue": "Switzerland,",
+   "metal_cue": "metal",
+   "purity_cue": "purity:",
+   "bern_cue": "Bernard",
+   "sfx": [
+    {
+     "at": "Switzerland,",
+     "s": "whoosh"
+    },
+    {
+     "at": "purity:",
+     "s": "pop"
+    },
+    {
+     "at": "Bernard",
+     "s": "impact"
+    },
+    {
+     "at": "dog.",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "Swiss flag on 'Switzerland'; four bars Gold, Silver, Platinum, Palladium, labels on 'metal'; a hand stamp hovers on 'purity' and thumps the dog's head onto each bar from 'Bernard'.",
+   "say": "In Switzerland, one official stamp covers every precious metal and every purity: the head of a St Bernard dog."
+  },
+  {
+   "type": "swissdog",
+   "mode": "office",
+   "title": "Inside the dog: the assay office's symbol",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "closer_cue": "closer:",
+   "sym_cue": "symbol",
+   "chk_cue": "checked",
+   "sfx": [
+    {
+     "at": "closer:",
+     "s": "whoosh"
+    },
+    {
+     "at": "symbol",
+     "s": "pop"
+    },
+    {
+     "at": "checked",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "The stamp zooms on 'closer'; a generic letter (not a real office symbol) glows inside the dog on 'symbol'; dotted line to an assay office building on 'checked'.",
+   "say": "Look closer: inside the dog sits the symbol of the assay office that checked it."
+  },
+  {
+   "type": "swissdog",
+   "mode": "law",
+   "title": "Watch cases: it's the law",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "law_cue": "law.",
+   "stamp_cue": "gold,",
+   "gap": 0.42,
+   "swiss_cue": "Swiss-made",
+   "imp_cue": "imported.",
+   "sfx": [
+    {
+     "at": "law.",
+     "s": "impact"
+    },
+    {
+     "at": "gold,",
+     "s": "pop"
+    },
+    {
+     "at": "stamped,",
+     "s": "pop"
+    },
+    {
+     "at": "Swiss-made",
+     "s": "whoosh"
+    },
+    {
+     "at": "imported.",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "Four watch cases, gold, silver, platinum, palladium; a COMPULSORY press thumps a dog onto each as its metal is named; Swiss-made flag pill and imported globe pill on their words.",
+   "say": "And for watch cases, it's the law. Every gold, silver, platinum or palladium case sold in Switzerland must be checked and stamped, Swiss-made or imported."
+  },
+  {
+   "type": "swissdog",
+   "mode": "twist",
+   "title": "The twist",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "opt_cue": "optional.",
+   "none_cue": "no",
+   "all_cue": "all!",
+   "sfx": [
+    {
+     "at": "twist:",
+     "s": "riser"
+    },
+    {
+     "at": "optional.",
+     "s": "impact"
+    },
+    {
+     "at": "no",
+     "s": "whoosh"
+    },
+    {
+     "at": "all!",
+     "s": "pop"
+    }
+   ],
+   "visual_note": "Left a stamped watch case, 'watch case: compulsory'; right a plain gold ring; 'everything else: optional' on 'optional'; a lens sweeps the ring and finds an empty mark box on 'no dog'; 'still allowed' on 'all'.",
+   "say": "Here's the twist: for everything else, it's optional. So a Swiss gold ring might carry no dog at all!"
+  },
+  {
+   "type": "swissdog",
+   "mode": "parade",
+   "title": "Before the dog",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer"
+   },
+   "a_cue": "squirrel,",
+   "b_cue": "bear,",
+   "c_cue": "grouse,",
+   "d_cue": "chamois",
+   "today_cue": "head.",
+   "sfx": [
+    {
+     "at": "squirrel,",
+     "s": "pop"
+    },
+    {
+     "at": "bear,",
+     "s": "pop"
+    },
+    {
+     "at": "grouse,",
+     "s": "pop"
+    },
+    {
+     "at": "chamois",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "Older watch-case marks land on their words: squirrel, bear, grouse, chamois head; no metal or purity labels. The dog's head waits faded and lights up with a TODAY pill.",
+   "say": "And the dog wasn't first. Older Swiss watch cases wore a squirrel, a bear, a grouse, even a chamois head."
+  },
+  {
+   "type": "story",
+   "setting": "shop",
+   "wall": false,
+   "prop": {
+    "type": "dogwatch",
+    "pos": "left",
+    "size": 600,
+    "flip_cue": "case.",
+    "dog_cue": "dog.",
+    "tick_cue": "check."
+   },
+   "title": "Sold in Switzerland? Find the dog",
+   "highlight": [
+    "dog"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "confident",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "case.",
+     "s": "whoosh"
+    },
+    {
+     "at": "dog.",
+     "s": "pop"
+    },
+    {
+     "at": "check.",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "The hook watch returns face up and flips to its case back on 'case'; the magnifier lands on the dog on 'dog'; green tick and OFFICIAL MARK pill on 'check'.",
+   "say": "So if your gold watch was sold in Switzerland, look closely at the case. Find the tiny dog. That's the official check.",
+   "hold": 0.5
+  },
+  {
+   "type": "end",
+   "line": "Sold in Switzerland? Look for the dog",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "That tiny dog's head on a Swiss gold watch case is an official hallmark.\n\nSwitzerland uses one official hallmark for all precious metals and all purities: the head of a St Bernard dog, with the symbol of the assay office that checked the piece inside it. Every watch case in gold, silver, platinum or palladium sold in Switzerland, Swiss-made or imported, must be controlled and officially marked. For other gold, like rings and chains, the control is optional, so a missing dog is allowed. Before the dog, Swiss watch cases carried other figures, including a squirrel, a bear, a grouse and a chamois head.\n\nSave this: on a gold watch case sold in Switzerland, look for the St Bernard's head.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#goldwatch",
+  "#swisswatch",
+  "#hallmark",
+  "#watchcollector",
+  "#goldfacts"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/gold-hallmarks-explained/?utm_source=instagram&utm_medium=social&utm_campaign=tally-swiss-dog-head-hallmark",
+ "sources": [
+  "Swiss Federal Office for Customs and Border Security (BAZG), 'Official controlling and hallmarking' (opened 2026-12-27 by the slot 6 builder via search then fetch): 'A single official hallmark will be used for all precious metals and all fineness standards, the \"head of a St. Bernhard dog\"'; 'The official hallmark bears the distinctive symbol of the Assay Office'; 'All watch-cases in gold, silver, platinum or palladium, of foreign or local manufacture, sold in Switzerland, are subject to control and compulsory official marking.'; 'Apart from watch-cases, that is for all other precious metal articles, and multimetal goods, the control procedure is optional.' https://bazg.admin.ch/bazg/en/home/topics/precious-metal-control/official-controlling-and-hallmarking.html",
+  "BAZG, 'Reproduction of the ancient official hallmarks since 1880' (PDF, opened 2026-12-27 by the slot 6 builder): under 'Official hallmarks of the Precious Metals Control Act of 23.12.1880', 'Official hallmarks for watch-cases' lists 'Helvetia Écureuil Ours Coq de bruyère Tête de chamois' (squirrel, bear, grouse, chamois head). https://www.bazg.admin.ch/dam/en/sd-web/XoWWl5ESLCTv/reproduction_of_theancientofficialhallmarkssince1880.pdf"
+ ],
+ "notes": "Built 2026-12-27 slot 6 (practical, CEO decisions 56, 90 and 94) from READY draft 2026-12-27-swiss-dog-head-hallmark.json (A36, A39 8.5/10). Builder searched, then fetched the BAZG hallmarking page and the 1880-onward hallmarks PDF; every voice line confirmed. Scene 8 'turn it over' became 'look closely at the case' (no opened source says where on the case the mark sits). Statement cards replaced by new scene type swissdog (ask, one, office, law, twist, parade) and hook and loop prop dogwatch (plain gold watch flips to its case back, magnifier on the dog's head, green tick). Dog, squirrel, bear, grouse and chamois marks are generic cartoon drawings (sdDogSvg and friends in characters.js); the office symbol is a generic letter; no watch brands."
+}

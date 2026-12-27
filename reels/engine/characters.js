@@ -1490,6 +1490,63 @@ function dmRoomSvg(n, w, h) { // a painted vaulted room, top-left at 0,0, w by h
     `<path d="M20 ${py - 10} L${w - 20} ${py - 10}" stroke="#F0C75A" stroke-width="8"/>` + panels +
     `<rect x="0" y="${h - 14}" width="${w}" height="14" fill="#8A6A40"/>`;
 }
+/* swissdog (147.json): Swiss official hallmark drawings. Generic cartoon marks only, not copies of the real punches. Each centred at (0 0), about 200 across, single ink colour. */
+function sdDogSvg(ink, letter, light) { // St Bernard dog's head in profile facing left; a small generic letter (the assay office's symbol) on the cheek
+  ink = ink || "#5A3A0A"; light = light || "#F0C75A";
+  return `<g transform="translate(16 10)"><path d="M70 -62 Q30 -96 -26 -82 Q-50 -76 -58 -52 L-92 -46 Q-114 -42 -114 -20 Q-114 0 -96 6 Q-84 30 -54 32 Q-30 58 8 66 L84 74 Q100 4 70 -62 Z" fill="${ink}"/>` +
+    `<path d="M4 -66 Q52 -70 56 -22 Q58 22 30 40 Q8 18 2 -20 Z" fill="${light}" opacity=".35"/><path d="M4 -66 Q52 -70 56 -22 Q58 22 30 40 Q8 18 2 -20 Z" fill="none" stroke="${light}" stroke-width="5" opacity=".9"/>` +
+    `<path d="M-66 -62 Q-48 -70 -34 -62" stroke="${light}" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="-46" cy="-46" r="8" fill="${light}"/>` +
+    `<ellipse cx="-108" cy="-26" rx="12" ry="9" fill="${light}"/><path d="M-110 -6 Q-86 10 -58 4" stroke="${light}" stroke-width="5" fill="none" stroke-linecap="round"/>` +
+    `<path d="M-60 -48 Q-70 -20 -58 4" stroke="${light}" stroke-width="4" fill="none" opacity=".7"/>` +
+    (letter ? `<text class="sdlet" x="-24" y="38" text-anchor="middle" font-family="Inter" font-weight="900" font-size="38" fill="${light}">${letter}</text>` : "") + `</g>`;
+}
+function sdSquirrelSvg(ink) {
+  ink = ink || "#5A3A0A";
+  return `<path d="M30 70 Q110 60 104 -10 Q100 -80 40 -86 Q0 -88 10 -50 Q60 -60 62 -10 Q64 30 26 40 Z" fill="${ink}"/>` +
+    `<ellipse cx="-10" cy="30" rx="44" ry="48" fill="${ink}"/><circle cx="-40" cy="-30" r="30" fill="${ink}"/><path d="M-52 -56 L-46 -82 L-32 -58 Z" fill="${ink}"/>` +
+    `<path d="M-70 -24 L-82 -18 L-68 -12 Z" fill="${ink}"/><path d="M-40 70 L20 74 L22 82 L-44 80 Z" fill="${ink}"/><path d="M-40 20 Q-64 20 -66 2" stroke="${ink}" stroke-width="12" fill="none" stroke-linecap="round"/>`;
+}
+function sdBearSvg(ink) { // rampant bear, standing up, facing left
+  ink = ink || "#5A3A0A";
+  return `<ellipse cx="6" cy="10" rx="46" ry="62" fill="${ink}" transform="rotate(-12 6 10)"/><circle cx="-22" cy="-56" r="30" fill="${ink}"/><circle cx="-6" cy="-84" r="11" fill="${ink}"/>` +
+    `<path d="M-46 -60 L-74 -48 L-48 -38 Z" fill="${ink}"/><path d="M-20 -20 Q-60 -40 -78 -76" stroke="${ink}" stroke-width="22" fill="none" stroke-linecap="round"/><path d="M-6 10 Q-50 6 -72 -18" stroke="${ink}" stroke-width="20" fill="none" stroke-linecap="round"/>` +
+    `<path d="M-6 56 L-24 92 M28 56 L30 94" stroke="${ink}" stroke-width="24" stroke-linecap="round"/><path d="M48 40 Q62 44 64 30" stroke="${ink}" stroke-width="12" fill="none" stroke-linecap="round"/>`;
+}
+function sdGrouseSvg(ink) { // a plump game bird facing left with a fanned tail
+  ink = ink || "#5A3A0A";
+  return `<path d="M40 0 L104 -60 L112 -30 L114 4 L104 36 L44 30 Z" fill="${ink}"/><ellipse cx="0" cy="14" rx="66" ry="46" fill="${ink}"/><circle cx="-56" cy="-34" r="26" fill="${ink}"/>` +
+    `<path d="M-46 -20 Q-34 0 -38 20" stroke="${ink}" stroke-width="22" fill="none"/><path d="M-80 -38 L-102 -30 L-80 -24 Z" fill="${ink}"/>` +
+    `<path d="M-16 56 L-22 90 L-34 92 M16 56 L14 90 L2 92" stroke="${ink}" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`;
+}
+function sdChamoisSvg(ink, light) { // chamois head facing left with two hooked horns
+  ink = ink || "#5A3A0A"; light = light || "#F0C75A";
+  return `<path d="M-14 -60 Q-16 -104 12 -104 Q34 -102 28 -78" stroke="${ink}" stroke-width="14" fill="none" stroke-linecap="round"/><path d="M6 -56 Q8 -96 34 -94 Q54 -90 46 -68" stroke="${ink}" stroke-width="14" fill="none" stroke-linecap="round"/>` +
+    `<path d="M40 -50 Q30 -70 -10 -64 Q-40 -60 -60 -30 L-100 20 Q-108 36 -92 42 L-60 40 Q-30 46 -6 56 L50 96 Q78 20 40 -50 Z" fill="${ink}"/>` +
+    `<path d="M30 -48 L74 -64 L50 -30 Z" fill="${ink}"/><circle cx="-36" cy="-26" r="7" fill="${light}"/><path d="M-50 -34 Q-70 0 -92 30" stroke="${light}" stroke-width="5" fill="none" opacity=".7"/>`;
+}
+function sdStampSvg(inner, w, ink, plate) { // an engraved mark: a rounded shield outline around a drawing
+  w = w || 220; ink = ink || "#5A3A0A"; const h = w * 1.05, k = w / 260;
+  return `<path d="M${-w / 2} ${-h / 2 + 30} Q${-w / 2} ${-h / 2} ${-w / 2 + 30} ${-h / 2} L${w / 2 - 30} ${-h / 2} Q${w / 2} ${-h / 2} ${w / 2} ${-h / 2 + 30} L${w / 2} ${h / 6} Q${w / 2} ${h / 2} 0 ${h / 2} Q${-w / 2} ${h / 2} ${-w / 2} ${h / 6} Z" fill="${plate || "none"}" stroke="${ink}" stroke-width="${Math.max(5, 10 * k)}"/>` +
+    `<g transform="scale(${(k * .86).toFixed(3)})">${inner}</g>`;
+}
+function sdStrap(G) { return `<path d="M-62 -110 L-56 -230 L56 -230 L62 -110 Z M-62 110 L-56 230 L56 230 L62 110 Z" fill="#6B4424" stroke="#2E1C0E" stroke-width="6" stroke-linejoin="round"/><path d="M-50 -200 L50 -200 M-50 200 L50 200 M-50 170 L50 170" stroke="#4A2E16" stroke-width="4"/>`; }
+function sdWatchFront(G) { // a plain gold wristwatch, no brand: round case, white dial, simple hands, crown on the right
+  let ticks = ""; for (let k = 0; k < 12; k++) { const a = k * Math.PI / 6, r1 = k % 3 ? 82 : 74; ticks += `<path d="M${(r1 * Math.sin(a)).toFixed(1)} ${(-r1 * Math.cos(a)).toFixed(1)} L${(90 * Math.sin(a)).toFixed(1)} ${(-90 * Math.cos(a)).toFixed(1)}" stroke="#2A2118" stroke-width="${k % 3 ? 4 : 8}" stroke-linecap="round"/>`; }
+  return sdStrap(G) + `<rect x="118" y="-16" width="26" height="32" rx="6" fill="${G}" stroke="#5E3F0A" stroke-width="5"/><circle r="124" fill="${G}" stroke="#5E3F0A" stroke-width="8"/><circle r="104" fill="#FFFDF6" stroke="#8A5E12" stroke-width="6"/>` + ticks +
+    `<path class="sdhh" d="M0 0 L0 -48" transform="rotate(-60)" stroke="#2A2118" stroke-width="10" stroke-linecap="round"/><path class="sdmh" d="M0 0 L0 -76" transform="rotate(60)" stroke="#2A2118" stroke-width="6" stroke-linecap="round"/><circle r="9" fill="#B07D22" stroke="#2A2118" stroke-width="3"/><path d="M-96 -50 A110 110 0 0 1 -40 -100" stroke="#FFFFFF" stroke-width="8" fill="none" stroke-linecap="round" opacity=".55"/>`;
+}
+function sdWatchBack(G, ink) { // the plain gold case back with engraved rings and a tiny dog's head hallmark in the middle
+  return sdStrap(G) + `<rect x="-144" y="-16" width="26" height="32" rx="6" fill="${G}" stroke="#5E3F0A" stroke-width="5"/><circle r="124" fill="${G}" stroke="#5E3F0A" stroke-width="8"/><circle r="100" fill="none" stroke="#8A5E12" stroke-width="4"/><circle r="92" fill="none" stroke="#FFF0B8" stroke-width="3" opacity=".7"/>` +
+    `<g class="sdmini">${sdStampSvg(sdDogSvg(ink || "#5A3A0A", "", "#F0C75A"), 54, ink || "#5A3A0A")}</g><path d="M-96 -50 A110 110 0 0 1 -40 -100" stroke="#FFFFFF" stroke-width="8" fill="none" stroke-linecap="round" opacity=".55"/>`;
+}
+function sdRing(G) { return `<ellipse rx="110" ry="48" fill="none" stroke="#5E3F0A" stroke-width="38"/><ellipse rx="110" ry="48" fill="none" stroke="${G}" stroke-width="28"/><path d="M-96 -20 Q-44 -46 32 -44" stroke="#FFFFFF" stroke-width="7" fill="none" stroke-linecap="round" opacity=".6"/>`; }
+function sdLens(r, inner, clipId) { // a magnifier: dark glass, clipped content, silver rim and wooden handle down-right
+  return `<circle r="${r}" fill="#2A2116"/><g clip-path="url(#${clipId})">${inner}</g><circle r="${r}" fill="none" stroke="#1B120C" stroke-width="${r * .16}"/><circle r="${r}" fill="none" stroke="#DDE3EA" stroke-width="${r * .065}"/>` +
+    `<path d="M${-r * .66} ${-r * .44} A${r * .8} ${r * .8} 0 0 1 ${-r * .12} ${-r * .82}" fill="none" stroke="#FFFFFF" stroke-width="${r * .07}" stroke-linecap="round" opacity=".7"/>` +
+    `<path d="M${r * .72} ${r * .72} L${r * 1.28} ${r * 1.28}" stroke="#1B120C" stroke-width="${r * .3}" stroke-linecap="round"/><path d="M${r * .72} ${r * .72} L${r * 1.28} ${r * 1.28}" stroke="#6E4A22" stroke-width="${r * .19}" stroke-linecap="round"/>`;
+}
+function sdFlag(s) { s = s || 60; return `<rect x="${-s / 2}" y="${-s / 2}" width="${s}" height="${s}" rx="${s * .08}" fill="#D52B1E"/><path d="M${-s * .1} ${-s * .31} h${s * .2} v${s * .21} h${s * .21} v${s * .2} h${-s * .21} v${s * .21} h${-s * .2} v${-s * .21} h${-s * .21} v${-s * .2} h${s * .21} Z" fill="#FFFFFF"/>`; }
+function sdGlobe(s) { s = s || 60; const r = s / 2; return `<circle r="${r}" fill="#3E8FE0" stroke="#FFFFFF" stroke-width="${s * .06}"/><ellipse rx="${r * .45}" ry="${r}" fill="none" stroke="#FFFFFF" stroke-width="${s * .05}"/><path d="M${-r} 0 L${r} 0 M${-r * .86} ${-r * .5} L${r * .86} ${-r * .5} M${-r * .86} ${r * .5} L${r * .86} ${r * .5}" stroke="#FFFFFF" stroke-width="${s * .05}"/>`; }
 function prop(type, label) {
   const lab = label ? `<text x="200" y="380" text-anchor="middle" font-family="Inter" font-weight="800" font-size="40" fill="#F7F1E3">${label}</text>` : "";
   const P = {
@@ -1750,6 +1807,15 @@ function prop(type, label) {
         `<g class="ckstamp" opacity="0"><rect x="194" y="206" width="136" height="66" rx="12" fill="#FFFFFF" stroke="#E5534B" stroke-width="7"/><text x="262" y="256" text-anchor="middle" font-family="Inter" font-weight="900" font-size="50" fill="#E5534B">999</text></g>` +
         `<rect class="ckflash" x="152" y="34" width="220" height="252" rx="22" fill="#FFFFFF" opacity="0"/></g></g></g>` +
         `<g class="cklaw" opacity="0"><rect x="6" y="10" width="146" height="62" rx="31" fill="#E5534B" stroke="#FFFFFF" stroke-width="5"/><text x="79" y="52" text-anchor="middle" font-family="Inter" font-weight="900" font-size="28" fill="#FFFFFF">BY LAW</text></g>`;
+    })(),
+    dogwatch: (() => {
+      // hook and loop prop (147.json): a plain gold wristwatch, no brand, face up from frame 1; on flip_cue it flips to its case back, which carries a tiny St Bernard dog's head hallmark; on dog_cue a magnifier pops over the case back and shows the dog's head with a generic office letter; on tick_cue a green tick and an OFFICIAL MARK pill
+      return `<defs><linearGradient id="pdwg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><radialGradient id="pdwh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".85"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient><clipPath id="pdwclip"><circle r="112"/></clipPath></defs>` +
+        `<ellipse class="dwglow" cx="200" cy="210" rx="200" ry="190" fill="url(#pdwh)" opacity=".6"/>` +
+        `<g class="dwall"><g class="dwwatch" transform="translate(200 214) scale(.74)"><g class="dwfront">${sdWatchFront("url(#pdwg)")}</g><g class="dwback" opacity="0">${sdWatchBack("url(#pdwg)")}</g></g>` +
+        `<g class="dwlens" opacity="0">${sdLens(112, `<rect x="-120" y="-120" width="240" height="240" fill="url(#pdwg)"/><circle r="150" fill="none" stroke="#8A5E12" stroke-width="5"/><g class="dwstamp">${sdStampSvg(sdDogSvg("#5A3A0A", "A"), 160, "#5A3A0A")}</g>`, "pdwclip")}</g></g>` +
+        `<g class="dwtick" opacity="0"><circle r="40" fill="#2FA36B" stroke="#FFFFFF" stroke-width="6"/><path d="M-18 0 L-4 14 L20 -14" stroke="#FFFFFF" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>` +
+        `<g class="dwoff" opacity="0"><rect x="10" y="6" width="270" height="62" rx="31" fill="#2FA36B" stroke="#FFFFFF" stroke-width="5"/><text x="145" y="48" text-anchor="middle" font-family="Inter" font-weight="900" font-size="32" fill="#FFFFFF">OFFICIAL MARK</text></g>`;
     })(),
     re916: (() => {
       // hook and loop prop (142.json): a gold bangle lying flat; a magnifier over its hallmark plate reads 916 and 22K from frame 1; the stamp pulses on stamp_cue; on crack_cue a red crack splits the 22K, grey specks show inside the metal, flash and shake, a red ABOUT 20K pill; on paper_cue (loop) an ON PAPER pill
