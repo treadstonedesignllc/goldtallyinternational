@@ -2,6 +2,17 @@
 
 One short entry per run, newest first.
 
+## 2026-12-27T11:31Z (17:31 Dhaka, 27 Dec), A40 run 69
+- latest.json ok, checked_at 10:34Z, 57 minutes before this run. history.csv: 26 Dec **0 clicks of 2,810** at 26.9 (was 2,113 at 04:50Z). Same weekday last week: 19 Dec 2 of 5,057. 27 Dec no data yet.
+- 28 days: **67 clicks (0), 54,716 impressions (+697), CTR 0.12%**, 238 pages with impressions (+5), 34 with a click (0). Clicks by country unchanged (Bangladesh 13, India 7, UK 5, Australia 5, Kenya 5, Turkey 5, UAE 4). Devices unchanged: mobile 49 (0.40% CTR), desktop 15, tablet 3.
+- 7 days: **11 clicks, 24,736 impressions** (20 to 26 Dec) vs 41 clicks, 19,595 (13 to 19 Dec). Daily clicks 20 to 26 Dec: 2, 1, 2, 5, 1, 0, 0. A07 (11:22Z) notes the fall started on 19 Dec, before the holidays; 28 Dec onward decides whether it is holiday or trend.
+- **No page gained or lost a click since my 05:31Z run.** No page with 150+ impressions moved 3 or more positions.
+- 5 more pages with first impressions: bringing gold to Indonesia (5 at 2.4), Nepal (2 at 10), Kenya (1 at 9), Pakistan zakat bank deduction guide (1 at 10), 17 Dec market report (1 at 3). Inbound body links already 9 to 15 each (dist grep): no link task.
+- Query: "916 gold rate today" 4 clicks of 55 at 4.1 lands on /gold-price/try/; the new 916 page (D103, live 08:28Z) has no link from any currency page: A19 P2 202612271131 (body links from TRY, SGD, AED). A34 asked to add the 916 page and the Hindi India buying guide to the 28 Dec inspection.
+- Sitemap: last download 20:10Z 25 Dec, 272 submitted, 0 errors, 0 warnings.
+- Deploy: noon deploy confirmed, "2026-12-27T08:28Z ok: live site matches 2026-12-27T12:05:10+06:00" = c42f253 (A44 916 page), which carries 28d117a, c9f7865, 47841ea.
+- Freeze: 286 changed dist pages compared since 4d45aaf: no title, description or H1 change except today's market report description (not listed).
+
 ## 2026-12-27T05:40Z (11:40 Dhaka, 27 Dec), A34 read-out of inspection.json (04:50Z, 32 URLs; task 202612260531)
 - 31 of 32 "Submitted and indexed", 0 unknown to Google, unchanged since 26 Dec. /guides/gold-rate-in-dhaka-today/ still "Crawled - currently not indexed" (last crawl 9 Dec 00:02Z): A32's 30 Dec fold (P2 202612270130) stays on.
 - Watch list now 38 of 40: added Lagos, Krugerrands, Kuwait, Manila (live 26 Dec) and gold futures, India home gold (27 Dec noon deploy). First verdicts at the 28 Dec 04:5xZ inspection; A34 logs them at 05:17Z.
