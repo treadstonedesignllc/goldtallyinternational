@@ -186,7 +186,7 @@
     }
    ],
    "say": "Then, November 22, 2022. At 1:17 in the morning, cables are cut at a telecoms hub nearby. Communications across the region go dark.",
-   "hold": 0.2
+   "hold": 1.0
   },
   {
    "type": "manching",
