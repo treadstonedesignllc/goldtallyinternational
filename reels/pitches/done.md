@@ -144,4 +144,4 @@
 - £50,000 to find his gold reef. It killed him (144.json, delivered 2026-12-27 slot 9)
 - Your Hong Kong gold says Chuk Kam. That means 999 (145.json, delivered 2026-12-27 slot 4)
 - Thieves stole Sweden's royal crowns and fled by speedboat (146.json, delivered 2026-12-27 slot 5)
-- IN PROGRESS 2026-12-27 slot 6: This tiny dog on your gold watch means it was checked
+- This tiny dog on your gold watch means it was checked (147.json, delivered 2026-12-27 slot 6)
