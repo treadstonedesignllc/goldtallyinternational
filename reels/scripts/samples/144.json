@@ -195,7 +195,7 @@
      "s": "whoosh2"
     },
     {
-     "at": "say.",
+     "at": "won't",
      "s": "impact"
     }
    ],
@@ -204,7 +204,8 @@
     "expr": "thinking",
     "pose": "point"
    },
-   "visual_note": "Campfire at night. Lasseter opens his hand to show rock samples that glint in the firelight, then closes his fist as a weathered bushman (seen from behind) leans in. Tally peers at the rocks."
+   "visual_note": "Campfire at night. Lasseter opens his hand to show rock samples that glint in the firelight, then closes his fist as a weathered bushman (seen from behind) leans in. Tally peers at the rocks.",
+   "say_cue": "won't"
   },
   {
    "type": "lasseter",
