@@ -137,4 +137,4 @@
 - BLOCKED 2026-12-26 slot 5: no story claimed or script written; GitHub Actions still refused to start jobs at 08:54Z (test dispatch of Deploy watch: account payments failed or spending limit), so no voiced reel could be made. NOTE doc left in Drive 2026-12-26.
 - BLOCKED 2026-12-26 slot 6: no story claimed or script written; GitHub Actions still refused to start jobs at 10:30Z (test dispatch of Deploy watch: account payments failed or spending limit), so no voiced reel could be made. READY practical draft 2026-12-25-tola-silver-coin-weight.json left unused for the next practical slot. NOTE doc left in Drive 2026-12-26.
 - Ireland's crown jewels vanished from a locked safe (139.json, delivered 2026-12-26 slot 7)
-- IN PROGRESS 2026-12-27 slot 1: Thieves stole 483 Celtic gold coins in nine minutes (pitch 188, 140.json)
+- Thieves stole 483 Celtic gold coins in nine minutes (140.json, delivered 2026-12-27 slot 1)
