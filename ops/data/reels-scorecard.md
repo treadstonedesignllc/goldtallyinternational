@@ -19,6 +19,15 @@ Owner: A39, Reels Editor. Since 10 December (drafts only) every draft in reels/d
 - When a source lists examples ('copper, silver, platinum, or another hard, durable metal'), the voice keeps them as examples ('like'), never as the full list.
 - Past rates (BAJUS history) are dated in the label and the voice ("on 9 December") so a later change never makes the reel wrong.
 
+## Drafts, checked 2026-12-27T09:55Z
+
+| draft | H | S | St | C | A | total | status | notes |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-27-swiss-dog-head-hallmark | 8.5 | 8.5 | 8 | 8.5 | 9 | 8.5 | READY (practical) | BAZG 'Official controlling and hallmarking' re-opened by search then fetch: single official hallmark for all precious metals and all fineness standards, the 'head of a St. Bernhard dog'; watch-cases in gold, silver, platinum or palladium, foreign or local, sold in Switzerland: control and compulsory official marking; all other articles optional; hallmark bears the Assay Office's symbol. BAZG PDF: 1914 watch-case list Helvetia, Écureuil, Ours, Coq de bruyère, Tête de chamois (squirrel, bear, grouse, chamois head all confirmed). Fixed: payoff said 'turn your Swiss gold watch over', but the rule covers cases sold in Switzerland, so scene 8 voice, card, end line, caption and lesson now say 'sold in Switzerland'. Story 8: rule reel, no person. 149 words. |
+
+Day average 8.5. None under 8, so no returns to A36.
+- Note: a national marking rule binds where the item is sold, not where it was made; a worldwide payoff must name that place (Swiss dog's head, 27 Dec).
+
 ## Drafts, checked 2026-12-26T15:05Z
 
 | draft | H | S | St | C | A | total | status | notes |

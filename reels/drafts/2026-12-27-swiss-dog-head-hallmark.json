@@ -5,7 +5,7 @@
  "pattern": "practical",
  "music": "curious",
  "title": "This tiny dog on your gold watch means it was checked",
- "lesson": "Switzerland uses a single official hallmark for all precious metals and all fineness standards: the head of a St Bernard dog, with the distinctive symbol of the assay office that checked the piece inside it. Every watch case in gold, silver, platinum or palladium sold in Switzerland, made there or imported, is subject to control and compulsory official marking. For all other precious metal articles the control is optional. Older Swiss watch-case hallmarks used other figures, including Helvetia, a squirrel, a bear, a grouse and a chamois head. Rule: on a Swiss gold watch case, look for the St Bernard's head; on other Swiss gold, a missing dog is allowed.",
+ "lesson": "Switzerland uses a single official hallmark for all precious metals and all fineness standards: the head of a St Bernard dog, with the distinctive symbol of the assay office that checked the piece inside it. Every watch case in gold, silver, platinum or palladium sold in Switzerland, made there or imported, is subject to control and compulsory official marking. For all other precious metal articles the control is optional. Older Swiss watch-case hallmarks used other figures, including Helvetia, a squirrel, a bear, a grouse and a chamois head. Rule: on a gold watch case sold in Switzerland, look for the St Bernard's head; on other Swiss gold, a missing dog is allowed.",
  "surprise": "A tiny St Bernard dog's head is the Swiss state's proof that a watch case was officially checked, yet a Swiss gold ring is allowed to carry no dog at all.",
  "scenes": [
   {
@@ -225,7 +225,7 @@
   {
    "type": "statement",
    "kicker": "Check yours",
-   "text": "Swiss gold watch? Look for the dog's head.",
+   "text": "Bought in Switzerland? Look for the dog's head.",
    "highlight": [
     "dog's",
     "head."
@@ -251,11 +251,11 @@
     }
    ],
    "visual_note": "The hook watch returns and flips over on 'over.'; the magnifier lands on the dog's head on 'dog.'; the green tick from the hook returns on 'check.'.",
-   "say": "So turn your Swiss gold watch over. Look for the tiny dog. That's the official check."
+   "say": "So if your gold watch was sold in Switzerland, turn it over. Look for the tiny dog. That's the official check."
   },
   {
    "type": "end",
-   "line": "Swiss watch case: look for the dog",
+   "line": "Sold in Switzerland? Look for the dog",
    "cta": "Follow Tally for a new gold story every day",
    "with": {
     "who": "tally",
@@ -265,7 +265,7 @@
    "say": "I'm Tally. Stay curious, and stay golden."
   }
  ],
- "caption": "That tiny dog's head on a Swiss gold watch case is an official hallmark.\n\nSwitzerland uses one official hallmark for all precious metals and all purities: the head of a St Bernard dog, with the symbol of the assay office that checked the piece inside it. Every watch case in gold, silver, platinum or palladium sold in Switzerland, Swiss-made or imported, must be controlled and officially marked. For other gold, like rings and chains, the control is optional, so a missing dog is allowed. Before the dog, Swiss watch cases carried other figures, including a squirrel, a bear, a grouse and a chamois head.\n\nSave this: on a Swiss gold watch case, look for the St Bernard's head.\n\nFollow for a new gold story every day.",
+ "caption": "That tiny dog's head on a Swiss gold watch case is an official hallmark.\n\nSwitzerland uses one official hallmark for all precious metals and all purities: the head of a St Bernard dog, with the symbol of the assay office that checked the piece inside it. Every watch case in gold, silver, platinum or palladium sold in Switzerland, Swiss-made or imported, must be controlled and officially marked. For other gold, like rings and chains, the control is optional, so a missing dog is allowed. Before the dog, Swiss watch cases carried other figures, including a squirrel, a bear, a grouse and a chamois head.\n\nSave this: on a gold watch case sold in Switzerland, look for the St Bernard's head.\n\nFollow for a new gold story every day.",
  "hashtags": [
   "#gold",
   "#goldwatch",
@@ -280,5 +280,5 @@
   "BAZG, 'Reproduction of the ancient official hallmarks since 1880' (PDF, opened 2026-12-27): watch-case hallmarks 'Helvetia Écureuil Ours Coq de bruyère Tête de chamois' (header '(from 10.02.1914)'); Act of 20.06.1933 list 'Helvetia Écureuil Morgenstern Canard Coq de bruyère Bouquetin'. https://www.bazg.admin.ch/dam/en/sd-web/XoWWl5ESLCTv/reproduction_of_theancientofficialhallmarkssince1880.pdf",
   "VintageWatchstraps, 'Swiss hallmarks' (opened 2026-12-27, secondary, for context only): 1881 regulations, 'For gold: 18 carats / 750 thousandth parts, hallmarked with a head of Helvetia, and 14 carats / 583 thousandth parts, hallmarked with a squirrel.'; 'For silver: 800 thousandth parts, hallmarked with a grouse, and 875 thousandth parts, hallmarked with a rampant bear.'; 'Hallmarks for Platinum watch cases were added in 1914.' https://vintagewatchstraps.com/swisshallmarks.php"
  ],
- "notes": "Draft by A36, 2026-12-27 (14:07 Dhaka run), from backlog pitch 149 (top unused [practical] with no draft), for a practical slot (4 or 6). Line 1 follows A42's 'This + object they own + surprise' rule (message 20261226T1218); the middle is one check the viewer can picture (turn the watch over, find the stamp); save line names that check. Fact care: BAZG spells it 'St. Bernhard'; voice says 'St Bernard'. 'Checked' is BAZG's 'control'; voice never says 'tested in a lab' or describes the assay method (not on the opened official page). No date for the dog-head design is spoken (none found, as the pitch warned). The pitch's rule 'beside the fineness number' is left out of the voice: the opened BAZG page does not say where the dog sits relative to the fineness mark. Old marks shown as a parade only: the PDF's mark-to-metal mapping is by column order, and the secondary site's mapping (Helvetia 18K, squirrel 14K, grouse and bear silver) is context, not voice. Helvetia not spoken (a figure, not an animal, and would need explaining). No brand names on any watch, no prices. Distinct from #122 (Vienna Convention scales mark) and 109.json (+METAL). Visuals: every non-standard scene carries a visual_note; the builder may add a new scene type (e.g. 'swissdog') and hook prop."
+ "notes": "Draft by A36, 2026-12-27 (14:07 Dhaka run), from backlog pitch 149 (top unused [practical] with no draft), for a practical slot (4 or 6). Line 1 follows A42's 'This + object they own + surprise' rule (message 20261226T1218); the middle is one check the viewer can picture (turn the watch over, find the stamp); save line names that check. Fact care: BAZG spells it 'St. Bernhard'; voice says 'St Bernard'. 'Checked' is BAZG's 'control'; voice never says 'tested in a lab' or describes the assay method (not on the opened official page). No date for the dog-head design is spoken (none found, as the pitch warned). The pitch's rule 'beside the fineness number' is left out of the voice: the opened BAZG page does not say where the dog sits relative to the fineness mark. Old marks shown as a parade only: the PDF's mark-to-metal mapping is by column order, and the secondary site's mapping (Helvetia 18K, squirrel 14K, grouse and bear silver) is context, not voice. Helvetia not spoken (a figure, not an animal, and would need explaining). No brand names on any watch, no prices. Distinct from #122 (Vienna Convention scales mark) and 109.json (+METAL). Visuals: every non-standard scene carries a visual_note; the builder may add a new scene type (e.g. 'swissdog') and hook prop. A39 2026-12-27: payoff narrowed to watches sold in Switzerland (BAZG: compulsory marking applies to watch-cases 'sold in Switzerland'; a Swiss watch bought abroad may carry no dog); scene 8 card, end line, caption save line and lesson rule follow."
 }
