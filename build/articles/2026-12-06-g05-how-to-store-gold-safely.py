@@ -19,7 +19,7 @@ guide("how-to-store-gold-safely", "Where to Store Gold Safely: Home, Safe Deposi
 <li><strong>Bolt it down.</strong> A safe that can be carried away can be opened somewhere else. Fix it to the floor or a wall, out of sight.</li>
 <li><strong>Ask your insurer before you buy.</strong> Home policies often cap cover for valuables or exclude bullion. Insurers may set a minimum safe grade or a limit on what can be kept at home, so ask which rating they accept and get the answer in writing.</li>
 <li><strong>Tell few people.</strong> The fewer people who know gold is in the house, the lower the risk.</li>
-<li><strong>Keep the records somewhere else.</strong> Invoices, photos and serial numbers belong in a scanned copy or with someone you trust, not in the safe.</li>
+<li><strong>Keep the records somewhere else.</strong> Invoices, photos and serial numbers belong in a scanned copy or with someone you trust, not in the safe. In India the same papers show where the gold came from if income tax officers search a home, as our guide on <a href="/guides/how-much-gold-can-you-keep-at-home-in-india/">how much gold you can keep at home in India</a> explains.</li>
 </ul>
 
 <h2>Can I keep gold in a bank?</h2>

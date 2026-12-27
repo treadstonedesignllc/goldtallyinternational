@@ -957,7 +957,7 @@ guide("gold-spot-price-explained", "Gold Spot Price Explained: How It Is Set and
 <h2>How is the spot price of gold determined?</h2>
 <p>No single body sets spot. It comes from three kinds of trading that stay close to each other:</p>
 <ul><li><strong>The London over the counter market.</strong> Most physical gold trades directly between banks and dealers in London. The Perth Mint notes that these quotes are indications, and dealers read them from Reuters or Bloomberg screens or from the LBMA benchmark.</li>
-<li><strong>Futures exchanges.</strong> Gold futures trade on COMEX in New York and the Shanghai Futures Exchange. According to the Perth Mint, the price of the nearest futures contract is often quoted as the spot price, and arbitrage keeps futures and London prices in line.</li>
+<li><strong>Futures exchanges.</strong> <a href="/guides/how-to-understand-gold-futures/">Gold futures</a> trade on COMEX in New York and the Shanghai Futures Exchange. According to the Perth Mint, the price of the nearest futures contract is often quoted as the spot price, and arbitrage keeps futures and London prices in line.</li>
 <li><strong>Regional physical markets.</strong> The Shanghai Gold Exchange, Dubai and Mumbai have their own markets, where local premiums or discounts to spot reflect demand and duties.</li></ul>
 <p>The Royal Canadian Mint describes spot as a price that "continually changes according to market dynamics based on what buyers and sellers are doing", driven mostly by institutional and large investors.</p>
 <h2>Is the spot price the same as the LBMA Gold Price?</h2>
@@ -1224,7 +1224,7 @@ TOPICS = [
     ("selling", "Selling, exchanging and gold loans", "What buyers deduct, how to compare offers and how exchange and gold loans work.",
      ["how-to-sell-gold-safely"], r"sell|selling|buyback|exchange|scrap|dental|pawning|loan|irs"),
     ("storing", "Storing, insuring and inheriting gold", "Safes, vaults and bank lockers, insurance, cleaning and care, records and dividing family gold.",
-     ["how-to-store-gold-safely"], r"store|storage|insure|inherit|inherited|divide|records|locker|clean|ship|relocating"),
+     ["how-to-store-gold-safely"], r"store|storage|keep|insure|inherit|inherited|divide|records|locker|clean|ship|relocating"),
     ("investing", "Investing in gold", "Bars, coins, ETFs and savings plans compared on cost, regulation and risk.",
      ["how-to-invest-in-gold"], r"invest|etfs?|savings|diversify|digital|silver-vs|allocated|unallocated|pension|ira|futures|mining|stocks|bonds?"),
     ("jewellery", "Jewellery prices and value", "Making charges, the full jewellery bill and what a chain, ring or bangle is worth.",

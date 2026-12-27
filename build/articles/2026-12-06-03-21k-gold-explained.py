@@ -18,8 +18,8 @@ guide("21k-gold-explained", "What Is 21K Gold? 87.5% Pure, 875 Stamp and Marking
 <ul>
 <li><strong>Saudi Arabia:</strong> 21K is the most common karat for everyday and bridal jewellery, and it is the karat most people mean when they ask about the gold price. The <a href="/gold-price/sar/">gold price in Saudi Arabia</a> page shows 21K per gram in riyals, and <a href="/guides/how-to-buy-gold-in-saudi-arabia/">how to buy gold in Saudi Arabia</a> covers VAT, marks and invoices.</li>
 <li><strong>Egypt:</strong> 21K is the most widely traded jewellery standard, especially for traditional and bridal pieces, alongside 18K. See the <a href="/gold-price/egp/">gold price in Egypt</a>.</li>
-<li><strong>UAE and the rest of the Gulf:</strong> 21K sits beside 22K and 18K in most shops. The Dubai Jewellery Group publishes a daily 21K rate along with its other karats.</li>
-<li><strong>Elsewhere:</strong> 21K is uncommon in Europe and North America, so pieces bought in the Gulf often surprise buyers abroad. In the Philippines, 21K jewellery brought home from the Gulf is often called "Saudi gold".</li>
+<li><strong>UAE and the rest of the Gulf:</strong> 21K sits beside 22K and 18K in most shops. The Dubai Jewellery Group publishes a daily 21K rate along with its other karats. In Kuwait every piece must carry the Ministry of Commerce and Industry purity stamp, and shops take no cash, as our guide on <a href="/guides/how-to-buy-gold-in-kuwait/">how to buy gold in Kuwait</a> explains.</li>
+<li><strong>Elsewhere:</strong> 21K is uncommon in Europe and North America, so pieces bought in the Gulf often surprise buyers abroad. In the Philippines, 21K jewellery brought home from the Gulf is often called "Saudi gold"; our <a href="/guides/gold-rate-in-manila-today/">gold rate in Manila</a> page gives its value per gram in pesos.</li>
 </ul>
 
 <h2>Why the Gulf prefers 21K</h2>

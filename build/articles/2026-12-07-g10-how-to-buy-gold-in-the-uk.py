@@ -75,7 +75,7 @@ guide("how-to-buy-gold-in-the-uk", "How to Buy Gold in the UK: VAT Free Bars, Co
 
 <h2>Where to buy gold in the UK</h2>
 <ul>
-<li><strong>The Royal Mint.</strong> Sells Britannias, sovereigns and bars directly. Our guide on <a href="/guides/how-to-buy-physical-gold/">how to buy physical gold</a> lists the checks to make with any seller.</li>
+<li><strong>The Royal Mint.</strong> Sells Britannias, sovereigns and bars directly. Our guide on <a href="/guides/how-to-buy-gold-sovereigns/">how to buy gold sovereigns</a> compares bullion, proof and dated coins. Our guide on <a href="/guides/how-to-buy-physical-gold/">how to buy physical gold</a> lists the checks to make with any seller.</li>
 <li><strong>Bullion dealers.</strong> Publish buy and sell prices for coins and bars. Check the business address, how long it has traded, and its delivery and insurance terms.</li>
 <li><strong>Jewellers.</strong> Sell hallmarked jewellery, priced on gold plus making costs and VAT.</li>
 <li><strong>Gold funds.</strong> Exchange traded products listed on the London Stock Exchange, bought through a broker. See <a href="/guides/gold-etfs-explained/">gold ETFs explained</a>.</li>

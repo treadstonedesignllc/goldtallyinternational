@@ -34,7 +34,7 @@ guide("how-to-track-the-gold-price", "How to track the gold price: spot, benchma
 <p>Live results go to subscribers of services such as Reuters and Bloomberg. The LBMA's own website shows the price with a delay to midnight on the auction day. Contracts, central banks and funds often use this price for valuations, which is why it matters even to people who never trade.</p>
 
 <h2>COMEX futures and the Shanghai benchmark</h2>
-<p>CME Group's COMEX gold futures contract, code GC, covers 100 troy ounces and is quoted in US dollars and cents per ounce. Because it trades nearly 23 hours a day, some websites show the nearest futures contract when they show a live gold chart, so a quoted figure can differ slightly from spot.</p>
+<p>CME Group's <a href="/guides/how-to-understand-gold-futures/">COMEX gold futures</a> contract, code GC, covers 100 troy ounces and is quoted in US dollars and cents per ounce. Because it trades nearly 23 hours a day, some websites show the nearest futures contract when they show a live gold chart, so a quoted figure can differ slightly from spot.</p>
 <p>The Shanghai Gold Exchange sets the Shanghai Gold Benchmark Price in yuan per gram on its contract for 1 kg bars of at least 999.9 fineness. Its rules describe a central fixing at 10:15 and 15:00 Beijing time, run in rounds until buying and selling balance. It is the main reference price for gold traded in China.</p>
 
 <h2>Local rates: what shops near you charge</h2>
