@@ -793,5 +793,60 @@
     "integration": "cmxkd9hku15xwmx075b5s5dow"
    }
   ]
+ },
+ "https://www.goldtallyinternational.com/guides/what-moves-the-gold-price/|a": {
+  "when_dhaka": "2026-12-28 07:30",
+  "board": "gold-basics",
+  "title": "What affects the price of gold? The main drivers",
+  "postiz": [
+   {
+    "postId": "cmy62r8ty12wgn00612fu42q7",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/gold-facts-and-figures/|a": {
+  "when_dhaka": "2026-12-28 11:30",
+  "board": "gold-facts",
+  "title": "Gold facts: troy ounce and tola in grams, karats, density, melting point",
+  "postiz": [
+   {
+    "postId": "cmy62rb5p03swmu07uoioqto8",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-singapore/|a": {
+  "when_dhaka": "2026-12-28 15:30",
+  "board": "gold-buying-guide",
+  "title": "How to Buy Gold in Singapore: GST, 916 Jewellery, Dealers",
+  "postiz": [
+   {
+    "postId": "cmy62rdgh12wln006zmpdhep9",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/guides/how-to-buy-gold-jewellery-as-an-investment/|a": {
+  "when_dhaka": "2026-12-28 19:30",
+  "board": "gold-jewellery-guide",
+  "title": "Is gold jewellery a good investment? The real costs",
+  "postiz": [
+   {
+    "postId": "cmy62rfpz0o52mo07r6s8vd7h",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
+ },
+ "https://www.goldtallyinternational.com/gold-price/eur/|c": {
+  "when_dhaka": "2026-12-28 23:30",
+  "board": "gold-price-today",
+  "title": "Gold price today in euros: 24K, 18K (750) and 14K (585) per gram",
+  "postiz": [
+   {
+    "postId": "cmy62ri2f03szmu0796nhxd5p",
+    "integration": "cmxkd9hku15xwmx075b5s5dow"
+   }
+  ]
  }
 }
