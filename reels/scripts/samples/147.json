@@ -113,7 +113,8 @@
     }
    ],
    "visual_note": "Swiss flag on 'Switzerland'; four bars Gold, Silver, Platinum, Palladium, labels on 'metal'; a hand stamp hovers on 'purity' and thumps the dog's head onto each bar from 'Bernard'.",
-   "say": "In Switzerland, one official stamp covers every precious metal and every purity: the head of a St Bernard dog."
+   "say": "In Switzerland, one official stamp covers every precious metal and every purity: the head of a St Bernard dog.",
+   "hold": 0.5
   },
   {
    "type": "swissdog",
@@ -126,7 +127,7 @@
    },
    "closer_cue": "closer:",
    "sym_cue": "symbol",
-   "chk_cue": "checked",
+   "chk_cue": "assay",
    "sfx": [
     {
      "at": "closer:",
@@ -137,12 +138,13 @@
      "s": "pop"
     },
     {
-     "at": "checked",
+     "at": "assay",
      "s": "ding"
     }
    ],
-   "visual_note": "The stamp zooms on 'closer'; a generic letter (not a real office symbol) glows inside the dog on 'symbol'; dotted line to an assay office building on 'checked'.",
-   "say": "Look closer: inside the dog sits the symbol of the assay office that checked it."
+   "visual_note": "The stamp zooms on 'closer'; a generic letter (not a real office symbol) glows inside the dog on 'symbol'; dotted line to an assay office building on 'assay office'.",
+   "say": "Look closer: inside the dog sits the symbol of the assay office that checked it.",
+   "hold": 0.4
   },
   {
    "type": "swissdog",
@@ -181,7 +183,8 @@
     }
    ],
    "visual_note": "Four watch cases, gold, silver, platinum, palladium; a COMPULSORY press thumps a dog onto each as its metal is named; Swiss-made flag pill and imported globe pill on their words.",
-   "say": "And for watch cases, it's the law. Every gold, silver, platinum or palladium case sold in Switzerland must be checked and stamped, Swiss-made or imported."
+   "say": "And for watch cases, it's the law. Every gold, silver, platinum or palladium case sold in Switzerland must be checked and stamped, Swiss-made or imported.",
+   "hold": 0.7
   },
   {
    "type": "swissdog",
