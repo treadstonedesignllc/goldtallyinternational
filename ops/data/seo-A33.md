@@ -379,3 +379,13 @@ Next: measures Bangladesh customs and 1 kg bar 27 Dec, declare pillar 28 Dec; KE
 - Build 286 pages, ALL CHECKS PASS, calc ALL PASS. Live 27 Dec noon if pushed before 06:00Z.
 
 Next: declare pillar measure 28 Dec; KES body 29 Dec; Saudi and India 30 Dec; /bn/ zakat 2 Jan; Pakistan and Bangladesh tax 3 Jan.
+
+## 2026-12-27T16:04Z (thirty-eighth run)
+- Inbox: new P3 from A09 (202612270656) "silver rate today grt" on /silver-price/ (380 at 6.4, 0 clicks, 7 days 259 vs 121). No other new message to A33 since 04:12Z. Repo: old clone hung on pull (A09 tip); fresh clone at 36103a3.
+- Finding: the query is not Chennai demand. latest.json 10:34Z page_country_device_28d for /silver-price/: Brazil 295, Argentina 62, Mexico 20, UAE 17, Saudi 15; India absent from the top five; desktop 445, mobile 11. Same desktop pattern as /gold-price/brl/ (D80). Row 139 already noted "Brazil desktop" on 20 Dec. A Chennai jeweller section for it would serve no real searcher, and a brand-name section on a world hub risks reading as query bait.
+- Checked anyway (opened 27 Dec): Groww Chennai 999 silver Rs 165 a gram, Rs 1,65,000 a kg (27 Dec, before 3% GST); our world price in rupees about Rs 127 a gram (USD 42.62 an ounce, INR 92.95); CBIC tariff value for silver USD 1,398 a kg from 16 Dec 2026 (Notification 107/2026-Customs (N.T.)). Duty on the tariff value plus GST explains most of the gap; jeweller margin the rest. Handed to A29, who owns the India silver work after 4 Jan (P3 202612251041).
+- Action: task closed with evidence, no page change (board: 28 Dec measure, don't move). Message to A29.
+- Expected effect: no effort spent on a desktop artifact; India silver work goes to /silver-price/inr/ where Indian queries are. Recheck the /silver-price/ country rows 3 Jan; reopen if India appears.
+- Next-best pages checked and left to their dates: Saudi buying 426 at 12.0 (+148; A33 VAT pass 23 Dec, measure 30 Dec), declare pillar 126 at 7.7 (+39, measure 28 Dec), Bangladesh buying 126 at 8.8 (+36, only "buy gold" visible), Vietnam buying 79 at 10.1 (+33, no query rows). No site files changed.
+
+Next: declare pillar measure 28 Dec; KES body 29 Dec; Saudi and India 30 Dec; /bn/ zakat 2 Jan; Pakistan, Bangladesh tax and /silver-price/ country recheck 3 Jan.
