@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-26T18:15:00Z",
+  "updated": "2026-12-27T00:25:00Z",
   "price_note": "Spot gold was up 0.5% at $3,641.19 an ounce at 13:17 GMT on Thursday 24 December, Reuters reported via Kitco; markets were closed on Friday 25 December and over the weekend and reopen on Monday 28 December, so there is no newer benchmark price.",
   "fundamental": {
     "score": -0.55,
     "confidence": "Medium"
   },
-  "headline": "Iran says four more tankers hit mines on 26 Dec, unverified, as gold markets stay shut until Monday",
-  "summary": "Spot gold was at $3,641.19 an ounce on 24 December, down over 15% for the year, Reuters reported via Kitco, and markets stay closed until Monday 28 December. Markets were pricing about an 85% chance of a quarter-point Fed rate rise in January, Reuters reported, and November core PCE inflation of 3.4% was its highest in three years, Kitco reported. Iran's military said on 26 December that four tankers caught fire after hitting mines near the Strait of Hormuz while using channels not authorised by Tehran, Reuters reported, adding that the reports cannot be verified; the US has called earlier mine claims false. Bearish weight is 6 and bullish weight 2 out of 10, a raw reading of -0.80, adjusted by 0.25 towards zero to -0.55 because a January rate rise is already largely priced in; confidence is medium. The reading is unchanged, as the new shipping claims are unverified and no market has traded since 24 December.",
+  "headline": "Gold markets reopen 28 Dec after a 15% yearly fall, with Iran's 26 Dec tanker mine claims unverified",
+  "summary": "Spot gold was at $3,641.19 an ounce on 24 December, down over 15% for the year, Reuters reported via Kitco, and markets stay closed until Monday 28 December. Markets were pricing about an 85% chance of a quarter-point Fed rate rise in January, Reuters reported, and November core PCE inflation of 3.4% was its highest in three years, Kitco reported. Iran's military said on 26 December that four tankers caught fire after hitting mines near the Strait of Hormuz while using channels not authorised by Tehran, Reuters reported, adding that the reports cannot be verified; the US has called earlier mine claims false. Bearish weight is 6 and bullish weight 2 out of 10, a raw reading of -0.80, adjusted by 0.25 towards zero to -0.55 because a January rate rise is already largely priced in; confidence is medium. The reading is unchanged: no market has traded since 24 December, and our analysis desk found no newer reports on rates, inflation or Gulf shipping overnight.",
   "factors": [
     {
       "name": "US interest rates",
@@ -173,10 +173,6 @@
     "Price moves when markets reopen on 28 December, in thin year-end trade with US markets closed on 1 January."
   ],
   "history": [
-    {
-      "updated": "2026-12-12T00:20:00Z",
-      "fundamental": -0.73
-    },
     {
       "updated": "2026-12-12T06:22:00Z",
       "fundamental": -0.73
@@ -411,6 +407,10 @@
     },
     {
       "updated": "2026-12-26T18:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-27T00:25:00Z",
       "fundamental": -0.55
     }
   ]
