@@ -1251,6 +1251,21 @@ function dbCollarSvg() { // a gold knight's collar: a U of gold links with a sma
   for (let k = 0; k <= 10; k++) { const a = Math.PI * k / 10, x = -52 * Math.cos(a), y = -40 + 62 * Math.sin(a); l += '<ellipse cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" rx="9" ry="7" fill="#F0C75A" stroke="#7A5514" stroke-width="3"/>'; }
   return l + '<circle cx="0" cy="36" r="14" fill="#F0C75A" stroke="#7A5514" stroke-width="3"/><circle cx="0" cy="36" r="6" fill="#1FA35E"/>';
 }
+function phBandSvg(id) { // pharaoh's bracelet (141.json): a plain gold band seen at an angle with one round blue lapis lazuli bead in front (Smithsonian: a simple gold band with one spherical lapis lazuli bead), centre 0,0, about 230 wide. Generic drawing, not a copy of the real piece
+  return '<defs><linearGradient id="' + id + 'g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><radialGradient id="' + id + 'b" cx=".35" cy=".32" r=".75"><stop offset="0" stop-color="#6E95EC"/><stop offset=".55" stop-color="#2346A8"/><stop offset="1" stop-color="#0E2160"/></radialGradient></defs>' +
+    '<ellipse rx="100" ry="40" fill="none" stroke="#7A5210" stroke-width="34"/><ellipse rx="100" ry="40" fill="none" stroke="#A8761C" stroke-width="26"/>' +
+    '<path d="M-100 0 A100 40 0 0 0 100 0" fill="none" stroke="#5E3F0A" stroke-width="34"/><path d="M-100 0 A100 40 0 0 0 100 0" fill="none" stroke="url(#' + id + 'g)" stroke-width="28"/>' +
+    '<path d="M-90 10 A92 34 0 0 0 90 10" fill="none" stroke="#FFF6D0" stroke-width="5" opacity=".75"/>' +
+    '<rect x="-40" y="25" width="14" height="32" rx="4" fill="#F0C75A" stroke="#7A5210" stroke-width="3"/><rect x="26" y="25" width="14" height="32" rx="4" fill="#F0C75A" stroke="#7A5210" stroke-width="3"/>' +
+    '<circle cx="0" cy="41" r="27" fill="url(#' + id + 'b)" stroke="#0A1A4A" stroke-width="3"/><circle cx="-8" cy="50" r="2.5" fill="#F0C75A"/><circle cx="9" cy="36" r="2" fill="#F0C75A"/><circle cx="12" cy="54" r="2" fill="#F0C75A"/><ellipse cx="-9" cy="30" rx="9" ry="5" fill="#FFFFFF" opacity=".6"/>';
+}
+function phPotSvg(id) { // a gold smelter's crucible over flames, base centre at 0,0, about 260 wide, 300 tall. class phmolten is the glowing top, class phflame the flames
+  return '<defs><radialGradient id="' + id + 'm" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFF4C0"/><stop offset=".5" stop-color="#FFB02E"/><stop offset="1" stop-color="#E8590C"/></radialGradient></defs>' +
+    '<rect x="-150" y="-70" width="300" height="70" rx="10" fill="#3A3F47" stroke="#1B1E24" stroke-width="6"/><rect x="-120" y="-60" width="240" height="40" rx="6" fill="#1B1E24"/>' +
+    '<g class="phflame">' + [-80, -40, 0, 40, 80].map((x, k) => '<path d="M' + (x - 18) + ' -24 Q' + (x - 22) + ' -60 ' + x + ' ' + (-96 - (k % 2) * 18) + ' Q' + (x + 22) + ' -60 ' + (x + 18) + ' -24 Z" fill="' + (k % 2 ? "#FFB02E" : "#FF6A2E") + '"/>').join("") + '</g>' +
+    '<path d="M-96 -270 L96 -270 L72 -96 Q0 -78 -72 -96 Z" fill="#6E6A66" stroke="#2E2C2A" stroke-width="7" stroke-linejoin="round"/><path d="M-80 -250 L-64 -110" stroke="#9C9690" stroke-width="8" opacity=".5"/>' +
+    '<ellipse cx="0" cy="-270" rx="96" ry="22" fill="#2E2C2A"/><ellipse class="phmolten" cx="0" cy="-268" rx="86" ry="17" fill="url(#' + id + 'm)"/>';
+}
 function dbSafeSvg(id, inner) { // generic Victorian safe, 240 wide, 280 tall, bottom centre at 0,0. Door is class dbdoor (hinge at x -112), interior is class dbinside
   return '<rect x="-120" y="-292" width="240" height="282" rx="12" fill="#2F4A3C" stroke="#122019" stroke-width="7"/>' +
     '<rect x="-100" y="-10" width="30" height="12" rx="3" fill="#122019"/><rect x="70" y="-10" width="30" height="12" rx="3" fill="#122019"/>' +
@@ -1542,6 +1557,16 @@ function prop(type, label) {
         `<g class="dssafe" transform="translate(200 392) scale(1.02)">${dbSafeSvg("pds", st)}</g>` +
         `<g class="dscal" opacity="0"><rect x="70" y="8" width="260" height="62" rx="31" fill="#FFFFFF" stroke="#1B120C" stroke-width="5"/><text x="200" y="51" text-anchor="middle" font-family="Inter" font-weight="900" font-size="32" fill="#1B120C">4 DAYS TO GO</text></g>` +
         `<g class="dstag" opacity="0"><rect x="80" y="8" width="240" height="62" rx="31" fill="#E5534B" stroke="#FFFFFF" stroke-width="5"/><text x="200" y="51" text-anchor="middle" font-family="Inter" font-weight="900" font-size="34" fill="#FFFFFF">VANISHED!</text></g>`;
+    })(),
+    pharaohband: (() => { // hook prop (141.json): see the pharaoh block in template.html. A gold band with a blue lapis bead (phBandSvg) glowing on a stone museum plinth from frame 1; a 3,000 YEARS tag on surv_cue; on melt_cue the band glows red hot, slumps and turns into a puddle of gold, heat shimmers rise and a MELTED! tag replaces the years tag
+      return `<defs><radialGradient id="pbgl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".75"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient><radialGradient id="pbhot" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFB02E" stop-opacity=".85"/><stop offset="1" stop-color="#E8590C" stop-opacity="0"/></radialGradient></defs>` +
+        `<ellipse class="pbglow" cx="200" cy="230" rx="200" ry="170" fill="url(#pbgl)" opacity=".6"/><ellipse class="pbhot" cx="200" cy="260" rx="190" ry="130" fill="url(#pbhot)" opacity="0"/>` +
+        `<rect x="90" y="300" width="220" height="92" rx="6" fill="#C9BFA8" stroke="#6E6450" stroke-width="6"/><rect x="76" y="290" width="248" height="22" rx="6" fill="#D9CFB8" stroke="#6E6450" stroke-width="6"/>` +
+        `<g class="pbband"><g transform="translate(200 220) scale(1.2)">${phBandSvg("pbb")}</g></g>` +
+        `<g class="pblump" opacity="0"><path d="M90 290 Q100 262 150 258 Q200 246 252 258 Q304 264 310 290 Z" fill="#E3B54A" stroke="#7A5210" stroke-width="5"/><ellipse cx="170" cy="268" rx="34" ry="7" fill="#FFF0B8" opacity=".8"/><path d="M150 290 Q170 300 190 290" fill="#FF8A3D" opacity=".7"/></g>` +
+        `<g class="pbheat" opacity="0">${[130, 200, 270].map(x => `<path d="M${x} 250 Q${x - 14} 220 ${x} 190 Q${x + 14} 160 ${x} 130" stroke="#FF8A3D" stroke-width="8" fill="none" stroke-linecap="round"/>`).join("")}</g>` +
+        `<g class="pbyrs" opacity="0"><rect x="70" y="8" width="260" height="64" rx="32" fill="#FFFFFF" stroke="#1B120C" stroke-width="5"/><text x="200" y="52" text-anchor="middle" font-family="Inter" font-weight="900" font-size="34" fill="#1B120C">3,000 YEARS</text></g>` +
+        `<g class="pbtag" opacity="0"><rect x="80" y="8" width="240" height="64" rx="32" fill="#E5534B" stroke="#FFFFFF" stroke-width="5"/><text x="200" y="52" text-anchor="middle" font-family="Inter" font-weight="900" font-size="36" fill="#FFFFFF">MELTED!</text></g>`;
     })(),
     celticcase: (() => { // hook prop (140.json): see the manching block in template.html. A glass display case on a plinth with a heap of plain cup-shaped gold coins (mcPile) glowing from frame 1; on stole_cue the coins blink out to a dotted outline with ?; on nine_cue a GONE IN 9 MIN tag pops; on alarm_cue a grey silent bell with a red slash pops
       return `<defs><radialGradient id="ccgl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".75"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +

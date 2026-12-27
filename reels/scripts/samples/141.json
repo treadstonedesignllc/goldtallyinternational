@@ -1,1 +1,307 @@
-{}
+{
+ "id": "sample-141",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "music": "drive",
+ "title": "A pharaoh's gold bracelet survived 3,000 years. Then it was melted",
+ "lesson": "In September 2025 a gold bracelet with lapis lazuli, made for King Amenemope of Egypt's 21st Dynasty about 3,000 years ago, was stolen from a safe in the restoration lab of the Egyptian Museum in Cairo. Egypt's Interior Ministry said a restoration specialist at the museum took it; it passed to a silver trader, then to a goldsmith for about 3,700 dollars, then to a gold smelter for about 4,000 dollars, who melted it down with other scrap gold. Four people were arrested.",
+ "surprise": "The thief was a museum restoration specialist, and within a few hand-offs a 3,000-year-old royal bracelet became plain scrap gold.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "museum",
+   "wall": false,
+   "plain": true,
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.2,
+   "title": "Survived 3,000 years. Then it was melted.",
+   "highlight": [
+    "3,000",
+    "melted."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "prop": {
+    "type": "pharaohband",
+    "pos": "left",
+    "size": 580,
+    "left": 0,
+    "top": 500,
+    "surv_cue": "survived",
+    "melt_cue": "melted"
+   },
+   "sfx": [
+    {
+     "at": "pharaoh's",
+     "s": "whoosh"
+    },
+    {
+     "at": "survived",
+     "s": "ding"
+    },
+    {
+     "at": "Then",
+     "s": "riser"
+    },
+    {
+     "at": "melted",
+     "s": "impact"
+    }
+   ],
+   "say": "A pharaoh's gold bracelet survived 3,000 years. Then someone melted it down!"
+  },
+  {
+   "type": "pharaoh",
+   "mode": "ask",
+   "title": "How?",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "think",
+    "emote": "question"
+   },
+   "q_cue": "melting",
+   "go_cue": "Cairo.",
+   "sfx": [
+    {
+     "at": "melting",
+     "s": "pop"
+    },
+    {
+     "at": "Cairo.",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "So how does a king's treasure end up in a melting pot? Let's go to Cairo."
+  },
+  {
+   "type": "pharaoh",
+   "mode": "band",
+   "title": "The bracelet",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "gold_cue": "gold",
+   "lapis_cue": "lapis",
+   "king_cue": "Amenemope,",
+   "age_cue": "3000",
+   "sfx": [
+    {
+     "at": "gold",
+     "s": "ding"
+    },
+    {
+     "at": "lapis",
+     "s": "pop"
+    },
+    {
+     "at": "Amenemope,",
+     "s": "coin"
+    },
+    {
+     "at": "3000",
+     "s": "whoosh"
+    }
+   ],
+   "hold": 0.2,
+   "say": "Meet a gold band set with blue lapis lazuli. It was made for King Amenemope, who ruled Egypt about 3,000 years ago."
+  },
+  {
+   "type": "pharaoh",
+   "mode": "lab",
+   "title": "In the museum lab",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "date_cue": "September",
+   "safe_cue": "safe",
+   "lab_cue": "restoration",
+   "rome_cue": "Rome,",
+   "gone_cue": "gone.",
+   "sfx": [
+    {
+     "at": "September",
+     "s": "whoosh"
+    },
+    {
+     "at": "safe",
+     "s": "pop"
+    },
+    {
+     "at": "Rome,",
+     "s": "whoosh2"
+    },
+    {
+     "at": "gone.",
+     "s": "impact"
+    }
+   ],
+   "hold": 0.2,
+   "say": "September 2025. It's kept in a metal safe in the restoration lab of Cairo's Egyptian Museum. While staff pack treasures for a show in Rome, it's gone."
+  },
+  {
+   "type": "pharaoh",
+   "mode": "inside",
+   "title": "Who took it?",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "ministry_cue": "Interior",
+   "staff_cue": "worked",
+   "job_cue": "restoration",
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "riser"
+    },
+    {
+     "at": "Interior",
+     "s": "whoosh"
+    },
+    {
+     "at": "worked",
+     "s": "impact"
+    },
+    {
+     "at": "restoration",
+     "s": "ding"
+    }
+   ],
+   "hold": 0.2,
+   "say": "Here's the twist. Egypt's Interior Ministry says the thief worked right there: a restoration specialist at the museum."
+  },
+  {
+   "type": "pharaoh",
+   "mode": "chain",
+   "title": "Hand to hand",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "point"
+   },
+   "hop1_cue": "silver",
+   "hop2_cue": "goldsmith",
+   "hop3_cue": "smelter",
+   "sfx": [
+    {
+     "at": "silver",
+     "s": "whoosh"
+    },
+    {
+     "at": "goldsmith",
+     "s": "coin"
+    },
+    {
+     "at": "smelter",
+     "s": "coin"
+    },
+    {
+     "at": "4000.",
+     "s": "impact"
+    }
+   ],
+   "hold": 0.2,
+   "say": "She passed it to a silver trader. He sold it to a goldsmith for about 3,700 dollars. The goldsmith sold it to a gold smelter for about 4,000."
+  },
+  {
+   "type": "pharaoh",
+   "mode": "melt",
+   "title": "Into the pot",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "shrug"
+   },
+   "drop_cue": "melted",
+   "scrap_cue": "scrap",
+   "arrest_cue": "Four",
+   "sfx": [
+    {
+     "at": "melted",
+     "s": "impact"
+    },
+    {
+     "at": "scrap",
+     "s": "pop"
+    },
+    {
+     "at": "Four",
+     "s": "impact"
+    }
+   ],
+   "hold": 0.2,
+   "say": "The smelter melted it down with other scrap gold. Four people were arrested."
+  },
+  {
+   "type": "pharaoh",
+   "mode": "payoff",
+   "title": "Gone for good",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain",
+    "emote": "idea"
+   },
+   "years_cue": "3000",
+   "pot_cue": "melting",
+   "scrap_cue": "scrap",
+   "sfx": [
+    {
+     "at": "3000",
+     "s": "ding"
+    },
+    {
+     "at": "melting",
+     "s": "whoosh"
+    },
+    {
+     "at": "scrap",
+     "s": "impact"
+    }
+   ],
+   "hold": 0.3,
+   "say": "Gold can survive 3,000 years. But one melting pot turned a king's bracelet into plain scrap gold."
+  },
+  {
+   "type": "end",
+   "line": "A pharaoh's bracelet, melted",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "A pharaoh's gold bracelet survived 3,000 years. Then someone melted it down.\n\nThe bracelet, a gold band set with blue lapis lazuli, was made for King Amenemope, who ruled Egypt during the 21st Dynasty, about 3,000 years ago. In September 2025 it was kept in a metal safe in the restoration lab of the Egyptian Museum in Cairo. While staff prepared treasures for an exhibition in Rome, they found it missing.\n\nThe twist: Egypt's Interior Ministry said the thief was a restoration specialist at the museum. The bracelet passed to a silver trader, then to a goldsmith for about 3,700 dollars, then to a gold smelter for about 4,000 dollars, who melted it down with other scrap gold. Four people were arrested.\n\nGold can survive thousands of years. A melting pot turns history into plain metal. What surprised you most? Tell us in the comments.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#truecrime",
+  "#ancientegypt",
+  "#history",
+  "#archaeology",
+  "#pharaoh"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/scrap-gold-explained/?utm_source=instagram&utm_medium=social&utm_campaign=tally-pharaoh-bracelet",
+ "sources": [
+  "Smithsonian Magazine, 'A 3,000-Year-Old Bracelet Belonging to an Ancient Egyptian Pharaoh Has Been Stolen, Sold and Melted Down for Gold', 19 Sep 2025 (opened 2026-12-27 via search then fetch): 'a simple gold band decorated by one spherical lapis lazuli bead'; Amenemope ruled from Tanis during Egypt's 21st Dynasty, Third Intermediate Period; about 3,000 years old; stolen from a restoration lab in Cairo's Egyptian Museum; Egypt's Interior Ministry (via Reuters): a museum restoration specialist, the owner of a jewelry workshop, a gold smelter, melted down; 'Four suspects have been arrested'. https://www.smithsonianmag.com/smart-news/a-3000-year-old-bracelet-belonging-to-an-ancient-egyptian-pharaoh-has-been-stolen-sold-and-melted-down-for-gold-180987374/",
+  "The National, 'Four arrested after ancient Egyptian bracelet stolen from museum and melted', 18 Sep 2025 (opened 2026-12-27): 'stored in a secure steel cabinet in the museum's restoration laboratory'; theft 'carried out on September 9'; 'a female restoration specialist working at the museum'; found missing 'during preparations to ship artefacts to Rome for an upcoming exhibition'; 'a silver merchant in Cairo's Sayeda Zeinab district'; then a goldsmith for 180,000 Egyptian pounds ($3,736); then a gold foundry worker for 194,000 ($4,026); 'arrested all four suspects'; 'the Interior Ministry announced'. https://www.thenationalnews.com/news/mena/2025/09/18/four-arrested-after-ancient-egyptian-bracelet-stolen-from-museum-and-melted",
+  "Arab News (AFP), 18 Sep 2025 (opened 2026-12-27): 'a gold band adorned with lapis lazuli beads'; 'a metal safe in the museum's conservation lab'; the restoration specialist 'stole the bracelet on September 9 while on duty'; sold for 180,000 pounds ($3,735) and 194,000 pounds ($4,025); 'melted down along with other scrap gold'; 'a museum employee and three alleged accomplices'; meant to be exhibited in Italy ('Treasures of the Pharaohs', Rome). https://www.arabnews.com/node/2615837",
+  "CBS News (AFP), 17 Sep 2025 (opened 2026-12-27): 'spherical lapis lazuli beads'; 'a restoration laboratory of Cairo's Egyptian Museum'. https://www.cbsnews.com/amp/news/gold-bracelet-pharaoh-missing-museum-cairo-egypt",
+  "Note: bead count differs (Smithsonian one bead, others beads), so the voice says 'set with blue lapis lazuli' and the drawing shows one bead; reign dates differ, so the reel says 'about 3,000 years ago'. The sale amounts are the reported sale chain, not a value. No suspect is named; the first hand-off amount is not reported, so the reel says 'passed'."
+ ]
+}
