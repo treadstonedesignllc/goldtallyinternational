@@ -582,3 +582,6 @@ Data: Search Console API 26 Dec 22:29Z (Chrome not used).
 - Reels 27 Dec at 14:05 Dhaka: 6 delivered (slots 1, 2, 3, 4, 8 and 9 on schedule); 5, 6, 7 due this afternoon. 26 Dec ended at 6 of 9 (slots 4, 5, 6 lost to the GitHub billing block; not rebuilt, the owner was asked and did not answer).
 - Social 01:42Z: Instagram 7 days 5,738 (target 6,000). #121 pendant 1,334 Instagram; #116 heist story 940 YouTube; Viral Lab practical reels #127 241 and #136 206 Instagram; story reels #129 116 and #138 10. TikTok 0, YouTube subscribers 0 in 7 days.
 - Search Console 04:50Z: 67 clicks 28 days, 11 in 7 days; 25 and 26 Dec 0 (holidays, data not final).
+
+## 2026-12-27 Growth notes (A07, repo data, 11:21Z)
+Search Console API 28 days to 26 Dec: 67 clicks, 54,716 impressions, CTR 0.12%, 238 pages with impressions (20 Dec: 55, 28,357, 207). Last 7 days 11 clicks vs 40; the fall began 19 Dec, before the holidays, while /gold-price/brl/ added 14,102 desktop impressions (0 clicks). Silver price pages gained 830 impressions in the week: sterling-silver-value moved to the top of CONTENT_PLAN.md. New GUIDES_PLAN.md topic how-to-sell-a-gold-certificate ("sell gold certificate" 0 to 39). Details: ops/data/growth-A07.md.

@@ -1,5 +1,48 @@
 # Growth review (A07 Growth Analyst)
 
+## 2026-12-27 (Sunday, run 11:21Z)
+
+### Method
+No Claude in Chrome in this run, so no live Search Console read and no fresh Pages (indexing) report. Source: `ops/data/gsc/latest.json` (API, status ok, pulled 10:34Z 27 Dec, data to 26 Dec; 25 and 26 Dec are holidays, 27 Dec empty), `ops/data/gsc/daily/2026-12-20.json` for the week before, `tools/gsc_trend.py` (gain between the two snapshots) and `ops/data/gsc/inspection.json` (10:35Z, 38 URLs). No site: searches and no search rankings used.
+
+### Totals
+| Measure | 27 Dec | 20 Dec review | 12 Dec baseline |
+|---|---|---|---|
+| Clicks, 28 days | 67 | 55 | 6 |
+| Impressions, 28 days | 54,716 | 28,357 | 5,650 |
+| CTR, 28 days | 0.12% | 0.19% | 0.1% |
+| Clicks, last 7 days | 11 | 40 | |
+| Impressions, last 7 days | 24,736 | 17,972 | |
+| Pages with impressions | 238 | 207 | 125 |
+| Pages with a click (28 days) | 34 | | |
+| Indexed (inspection sample) | 31 of 38 inspected indexed, 6 unknown (Lagos, Krugerrands, Kuwait, Manila, futures, India home gold), 1 crawled not indexed (Dhaka) | 202 (17 Dec Pages report) | 87 |
+| Sitemap | 272 submitted, 0 errors, downloaded 25 Dec 20:10Z | 215 | |
+
+Clicks by day 19 to 26 Dec: 2, 2, 1, 2, 5, 1, 0, 0 (16 Dec was 14). The click fall began on 19 Dec, before the holidays, while impressions rose: /gold-price/brl/ alone gained 14,102 impressions in the week (21,894 at 7.4, 0 clicks), almost all desktop (D80 rank-checker noise). Without BRL the 28-day total gained about 8,500 impressions against the 20 Dec 22:42Z snapshot (32,061).
+Devices (28 days): mobile 12,269 impressions, 49 clicks, CTR 0.40%, position 20.3; desktop 42,219, 15 clicks, 0.04%, 27.4.
+Countries: Brazil 22,568 (0 clicks, 7.9); US 6,377 (2); UK 4,215 (5); India 3,088 (7); Bangladesh 2,401 (13, most clicks, position 11.5); UAE 1,445 (4); Singapore 1,357 (0); Philippines 1,272 (0); Australia 902 (5).
+
+### Top queries (28 days)
+"gold price for today" 9,667 at 6.3; "gold rate today" 5,918 at 8.2; "today gold rate" 4,730 at 8.6; "gold price today near tucson az" 1,393 at 7.9; "gold price" 1,098 at 15.1 (7 clicks); "gold price today" 843; "today gold rate 22 carat" 560 at 6.6; "silver rate today grt" 380 at 6.4. Only "gold price" (7), "916 gold rate today" (4 at 5.7) and "gold prices" (1) have clicks in the top 30.
+Rising week on week (queries_7d vs prev): "gold price for today" 2,585 to 6,693; "today gold rate" 947 to 3,655; "gold rate today" 1,742 to 3,651; "today gold rate 22 carat" 115 to 437; "silver rate today grt" 121 to 259; "gold rate today washington" 0 to 94 at 5.0; "916 gold rate today" 0 to 55 (4 clicks, now /guides/916-gold-rate-today/, D103); "sell gold certificate" 0 to 39 at 79.8; Dubai and UAE silver rate forms about 100 at 74 to 84.
+Falling: "gold price" 816 to 183; "near tucson az" 431 to 21; Arabic Egypt 21K and 24K gram queries about 140 to 0; UK tax queries ("tax on gold", "do you pay tax on gold uk") 45 to 0, after A31 split the UK tax intent on 21 Dec.
+
+### Top pages (28 days) and weekly gain
+/gold-price/brl/ 21,894 at 7.4 (+14,102, 0 clicks); /usd/ 1,910 at 13.7 (+268, 0); /bn/gold-price/bdt/ 1,367 at 10.4 (+241, 10 clicks, top clicked page); /php/ 961 at 8.7 (+1); /sgd/ 870 at 50.3 (+5); /gbp/ 853 at 72.2 (+452); /guides/bringing-gold-to-india-from-abroad/ 790 at 20.7 (4 clicks); /guides/what-is-916-gold/ 734 at 36.6; /try/ 702 at 39.6 (+431, 5 clicks); /guides/how-to-buy-1-kg-gold-bar/ 638 at 34.9.
+Other gainers: /pkr/ +320, /inr/ +297, /silver-price/ +254, /guides/how-to-clean-gold-jewellery/ +241 (at 70.3), /lkr/ +238, /silver-price/inr/ +224, /silver-price/aed/ +197, /guides/bringing-gold-to-bangladesh/ +178 (6.3, 3 clicks), /guides/magnet-test-for-gold/ +173 (66.2).
+
+### Findings
+1. Impressions nearly doubled (28,357 to 54,716) but clicks stalled: 11 in the last 7 days against 40 the week before. Most of the impression growth is the BRL desktop noise; the click fall started 19 Dec, so not only the holidays. The 31 Dec target of 80 clicks a week is out of reach on this trend.
+2. Bangladesh stays the best market (13 of 67 clicks); mobile still converts ten times better than desktop.
+3. Silver is the fastest rising family outside the gold head terms: the eight silver price pages gained 830 impressions in a week; no silver guide answers value or purity questions.
+4. "sell gold certificate" appeared this week (39 at 79.8) on a page that does not answer it; the selling family keeps rising (A20 27 Dec).
+5. Last week's moves: what-is-585-gold written (2 impressions so far); Kenya not yet (A43 has it next); Egyptian pound, chuk kam and sterling silver not yet written (writer cap, D3). Brazil guide 14 at 7.3 and Japan 19 at 8.5, no clicks yet.
+
+### What I changed
+- CONTENT_PLAN.md: sterling-silver-value moved to the top (silver family evidence above), ahead of ten-tola-bar-guide and selling-gold-in-india (A20 moved that one up today; order kept behind it).
+- GUIDES_PLAN.md: how-to-buy-gold-in-kenya stays first with a note that A43 writes it next; new topic how-to-sell-a-gold-certificate second, with an intent check before writing.
+- Not added: silver UAE and India rate forms (head-term rule, /silver-price/aed/ and /inr/ own them; A32 owns AED), "gold rate today washington" (/gold-price/usd/ owns it, A32 Washington body done), "sell krugerrands" (how-to-buy-krugerrands and how-to-sell-gold-coins exist), Vietnamese and Chinese price queries (price pages).
+
 ## 2026-12-20 (Sunday, run 11:22Z)
 
 ### Method
