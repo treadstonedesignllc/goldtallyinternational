@@ -45,7 +45,7 @@ _ob_steps = [
     ("Keep the official invoice", "Ask for weight, karat, gold rate, making charge and 5% VAT on separate lines. The ministry tells buyers to get an official invoice, and you need it to sell, to complain or at the airport."),
 ]
 
-guide("how-to-buy-gold-in-oman", "How to Buy Gold in Oman: Stamps, 5% VAT and the OMR 5,000 Rule", "How to buy gold in Oman",
+guide("how-to-buy-gold-in-oman", "How to Buy Gold in Oman: Stamps, 5% VAT and OMR 5,000 Rule", "How to buy gold in Oman",
       "How to buy gold in Oman: the legal karats and stamp, 5% VAT on jewellery but not on 99% bars, ID checks, card payment from OMR 5,000, and a worked bill.",
       "bill", 8, live("OMR", "Oman") + f'''
 <p><strong>In Oman you pay the day's gold rate per gram for the karat, plus a making charge, plus 5% VAT on jewellery. Bars of 99% purity or more that trade on world bullion markets are taxed at 0%.</strong> The shop must sell only stamped gold in one of four legal gold standards (24K, 22K, 21K or 18K). It should see your ID. Any deal of OMR 5,000 or more must be paid by card, cheque or bank transfer, not cash.</p>
