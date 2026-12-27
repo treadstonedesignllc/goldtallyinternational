@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "checked_at": "2026-12-27T04:50Z",
+ "checked_at": "2026-12-27T10:35Z",
  "note": "Read-only URL Inspection (index status only). List: ops/data/gsc/inspect-urls.txt.",
  "results": [
   {
@@ -29,9 +29,7 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": [
-    "https://www.goldtallyinternational.com/sitemap.xml"
-   ]
+   "sitemap": null
   },
   {
    "url": "/bn/gold-price/bdt/",
@@ -89,7 +87,9 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": null
+   "sitemap": [
+    "https://www.goldtallyinternational.com/sitemap.xml"
+   ]
   },
   {
    "url": "/privacy/",
@@ -102,9 +102,7 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": [
-    "https://www.goldtallyinternational.com/sitemap.xml"
-   ]
+   "sitemap": null
   },
   {
    "url": "/guides/bringing-gold-to-nepal/",
@@ -192,7 +190,9 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": null
+   "sitemap": [
+    "https://www.goldtallyinternational.com/sitemap.xml"
+   ]
   },
   {
    "url": "/guides/leaving-saudi-arabia-with-gold/",
@@ -205,9 +205,7 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": [
-    "https://www.goldtallyinternational.com/sitemap.xml"
-   ]
+   "sitemap": null
   },
   {
    "url": "/guides/how-to-store-gold-in-a-bank-locker/",
@@ -235,9 +233,7 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": [
-    "https://www.goldtallyinternational.com/sitemap.xml"
-   ]
+   "sitemap": null
   },
   {
    "url": "/guides/bringing-gold-to-bangladesh/",
@@ -250,9 +246,7 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": [
-    "https://www.goldtallyinternational.com/sitemap.xml"
-   ]
+   "sitemap": null
   },
   {
    "url": "/",
@@ -295,9 +289,7 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": [
-    "https://www.goldtallyinternational.com/sitemap.xml"
-   ]
+   "sitemap": null
   },
   {
    "url": "/gold-price/php/",
@@ -310,9 +302,7 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": [
-    "https://www.goldtallyinternational.com/sitemap.xml"
-   ]
+   "sitemap": null
   },
   {
    "url": "/gold-price/sgd/",
@@ -340,9 +330,7 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": [
-    "https://www.goldtallyinternational.com/sitemap.xml"
-   ]
+   "sitemap": null
   },
   {
    "url": "/guides/how-to-buy-gold-in-qatar/",
@@ -355,9 +343,7 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": [
-    "https://www.goldtallyinternational.com/sitemap.xml"
-   ]
+   "sitemap": null
   },
   {
    "url": "/guides/gold-rate-in-nairobi-today/",
@@ -370,9 +356,7 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": [
-    "https://www.goldtallyinternational.com/sitemap.xml"
-   ]
+   "sitemap": null
   },
   {
    "url": "/guides/gold-rate-in-colombo-today/",
@@ -385,9 +369,7 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": [
-    "https://www.goldtallyinternational.com/sitemap.xml"
-   ]
+   "sitemap": null
   },
   {
    "url": "/guides/how-to-buy-gold-in-sri-lanka/",
@@ -400,9 +382,7 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": [
-    "https://www.goldtallyinternational.com/sitemap.xml"
-   ]
+   "sitemap": null
   },
   {
    "url": "/guides/leaving-qatar-with-gold/",
@@ -475,9 +455,85 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": [
-    "https://www.goldtallyinternational.com/sitemap.xml"
-   ]
+   "sitemap": null
+  },
+  {
+   "url": "/guides/gold-rate-in-lagos-today/",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "googleCanonical": null,
+   "userCanonical": null,
+   "lastCrawlTime": null,
+   "crawledAs": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "sitemap": null
+  },
+  {
+   "url": "/guides/how-to-buy-krugerrands/",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "googleCanonical": null,
+   "userCanonical": null,
+   "lastCrawlTime": null,
+   "crawledAs": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "sitemap": null
+  },
+  {
+   "url": "/guides/how-to-buy-gold-in-kuwait/",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "googleCanonical": null,
+   "userCanonical": null,
+   "lastCrawlTime": null,
+   "crawledAs": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "sitemap": null
+  },
+  {
+   "url": "/guides/gold-rate-in-manila-today/",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "googleCanonical": null,
+   "userCanonical": null,
+   "lastCrawlTime": null,
+   "crawledAs": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "sitemap": null
+  },
+  {
+   "url": "/guides/how-to-understand-gold-futures/",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "googleCanonical": null,
+   "userCanonical": null,
+   "lastCrawlTime": null,
+   "crawledAs": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "sitemap": null
+  },
+  {
+   "url": "/guides/how-much-gold-can-you-keep-at-home-in-india/",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "googleCanonical": null,
+   "userCanonical": null,
+   "lastCrawlTime": null,
+   "crawledAs": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "sitemap": null
   }
  ],
  "errors": []
