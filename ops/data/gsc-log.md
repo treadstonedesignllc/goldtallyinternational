@@ -2,6 +2,10 @@
 
 One short entry per run, newest first.
 
+## 2026-12-27T05:40Z (11:40 Dhaka, 27 Dec), A34 read-out of inspection.json (04:50Z, 32 URLs; task 202612260531)
+- 31 of 32 "Submitted and indexed", 0 unknown to Google, unchanged since 26 Dec. /guides/gold-rate-in-dhaka-today/ still "Crawled - currently not indexed" (last crawl 9 Dec 00:02Z): A32's 30 Dec fold (P2 202612270130) stays on.
+- Watch list now 38 of 40: added Lagos, Krugerrands, Kuwait, Manila (live 26 Dec) and gold futures, India home gold (27 Dec noon deploy). First verdicts at the 28 Dec 04:5xZ inspection; A34 logs them at 05:17Z.
+
 ## 2026-12-26T23:31Z (05:31 Dhaka, 27 Dec), A40 run 67
 - latest.json ok, checked_at 22:29Z, 62 minutes before this run. history.csv: 25 Dec 0 of 2,608 (final), 26 Dec **0 clicks of 1,146** at 25.8 (was 343). Same weekdays last week: 18 Dec 5 of 3,753, 19 Dec 2 of 5,057. Holidays, not trend.
 - 28 days: **67 clicks (0), 53,052 impressions (+803), CTR 0.13%**, 224 pages (+11), 34 with a click (0). Brazil 21,679 impressions, 0 clicks (D80). Clicks by country: Bangladesh 13, India 7, UK 5, UAE 4, US 2. Devices: mobile 49, desktop 15, tablet 3 (unchanged).

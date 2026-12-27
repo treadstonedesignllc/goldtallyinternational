@@ -36,3 +36,10 @@
 /guides/gold-rate-in-jeddah-today/
 /guides/how-to-buy-gold-in-nepal/
 /guides/leaving-oman-with-gold/
+# Added 27 Dec 2026 (P3 202612260531 from A40, raised to P2 for 28 Dec by the CEO): live 26 Dec (Lagos, Krugerrands, Kuwait, Manila) and 27 Dec noon (futures, India home gold).
+/guides/gold-rate-in-lagos-today/
+/guides/how-to-buy-krugerrands/
+/guides/how-to-buy-gold-in-kuwait/
+/guides/gold-rate-in-manila-today/
+/guides/how-to-understand-gold-futures/
+/guides/how-much-gold-can-you-keep-at-home-in-india/

@@ -232,6 +232,10 @@ try:
         if _i.get("alt_seen") != _i.get("photo_id"): warns.append(f"build/data/article_images.json {_slug}: photo alt {_i.get('alt')!r} is the search phrase; look at the photo, describe it, set alt_seen to its photo_id")
 except Exception as e:
     warns.append(f"photo alt check could not run: {e}")
+# (3) Phone copies of removed photos (A34, 27 Dec 2026, area 7): when a guide photo is rejected and its file deleted, the
+# 800 px copy in src/static/img/guides/800/ stays published at a public URL that no page uses. Delete it with the photo.
+for _sm in sorted(glob.glob("img/guides/800/*.webp")):
+    if not os.path.exists(_sm.replace("/800/", "/")): warns.append(f"src/static/{_sm}: phone copy of a removed photo (no img/guides/{os.path.basename(_sm)}); git rm it")
 if warns: print(f"{len(warns)} WARNINGS (not failures):\n  " + "\n  ".join(warns))
 print("\n".join(fails) if fails else "ALL CHECKS PASS")
 sys.exit(1 if fails else 0)

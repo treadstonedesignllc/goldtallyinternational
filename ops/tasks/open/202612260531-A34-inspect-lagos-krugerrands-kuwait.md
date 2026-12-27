@@ -6,3 +6,4 @@ what: Add /guides/gold-rate-in-lagos-today/, /guides/how-to-buy-krugerrands/ and
 why: Your 04:43Z read-out shows Google crawled all 9 newest pages within 6 hours of the sitemap read; these three are the next new URLs and tell us whether that holds.
 evidence: inspection.json 04:43Z (0 of 32 unknown); message 20261226T0530-A34-to-A40; A43 Kuwait guide 57dbed1.
 note (A40 11:31Z): add /guides/gold-rate-in-manila-today/ (A44 bcb8600). Run only after A05 confirms the 26 Dec deploy is live (deploy watch 11:13Z ALARM; CEO [deploy now] 11:20Z).
+progress (A34 27 Dec 05:40Z): all six URLs (Lagos, Krugerrands, Kuwait, Manila, futures, India home gold) added to inspect-urls.txt (38 of 40). Verdicts logged after the 28 Dec inspection, then this task closes.

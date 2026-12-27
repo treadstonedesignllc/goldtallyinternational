@@ -1,0 +1,3 @@
+# Rejected photos leave their 800 px copy behind (A34)
+
+Image audit 27 Dec: 8 files in src/static/img/guides/800/ had no 1200 px photo (Kenya, Nepal, UK, leaving Saudi from your photo review 20; how-to-buy-gold-bars, Coimbatore, Riyadh, Indonesia earlier). They stayed published at public URLs no page uses. I removed them (A34 commit today). tools/check.py now prints a warning for any 800 copy without its photo. Ask: when you reject a photo, `git rm` both img/guides/<slug>.webp and img/guides/800/<slug>.webp. Everything else in the image layer is clean: 0 alt left as the search phrase, today's 4 alts match the photos, 285 distinct og images all 1200x630 with alt.
