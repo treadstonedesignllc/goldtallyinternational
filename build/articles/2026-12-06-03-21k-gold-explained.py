@@ -35,9 +35,9 @@ guide("21k-gold-explained", "What Is 21K Gold? 87.5% Pure, 875 Stamp and Marking
 <p>For today's numbers, use the <a href="/gold-price/21k/">21K gold price</a> page or enter your own weight in the <a href="/tools/gold-value-calculator/">gold value calculator</a>.</p>
 
 <h2>Which countries make 21K a legal standard</h2>
-<p>21K is written into law in the two largest Gulf markets. Both list it at a fineness of 875, so a correctly stamped 21K piece reads 875 or 21.</p>
-{tbl(["Country", "Legal gold standards (karat and fineness)", "21K listed", "Rule"], [["Saudi Arabia", "24K 999.9, 22K 916, 21K 875, 18K 750", "Yes, 875", "Implementing Regulation of the Law of Precious Metals and Gemstones (2025), Article 3"], ["United Arab Emirates", "24K 999, 22K 916, 21K 875, 18K 750, 16K 666, 14K 583, 12K 500", "Yes, 875", "Federal Law No. 11 of 2015, Article 2"]], "Where 21K is a legal gold standard")}
-<p>Saudi Arabia lists only those four standards for gold jewellery, and 14K is not among them. Many countries outside the Gulf have no 21K standard at all, which is one reason 21K pieces can be undervalued when sold there.</p>
+<p>21K is written into law in the two largest Gulf markets and in Oman. Each lists it at a fineness of 875, so a correctly stamped 21K piece reads 875 or 21.</p>
+{tbl(["Country", "Legal gold standards (karat and fineness)", "21K listed", "Rule"], [["Saudi Arabia", "24K 999.9, 22K 916, 21K 875, 18K 750", "Yes, 875", "Implementing Regulation of the Law of Precious Metals and Gemstones (2025), Article 3"], ["United Arab Emirates", "24K 999, 22K 916, 21K 875, 18K 750, 16K 666, 14K 583, 12K 500", "Yes, 875", "Federal Law No. 11 of 2015, Article 2"], ["Oman", "24K 999, 22K 916, 21K 875, 18K 750", "Yes, 875", "Royal Decree No. 109/2000 (Precious Metals Control Law), Article 2"]], "Where 21K is a legal gold standard")}
+<p>Saudi Arabia and Oman list only those four standards for gold jewellery, and 14K is not among them; in Oman, gold below the legal standards must be marked with its content in thousandths (see <a href="/guides/how-to-buy-gold-in-oman/">how to buy gold in Oman</a>). Many countries outside the Gulf have no 21K standard at all, which is one reason 21K pieces can be undervalued when sold there.</p>
 
 <h2>How to recognise 21K gold</h2>
 <ul>
@@ -59,7 +59,7 @@ guide("21k-gold-explained", "What Is 21K Gold? 87.5% Pure, 875 Stamp and Marking
             ("How do I calculate the price of 21K gold per gram?", "Multiply the price of pure 24K gold per gram by 0.875.")],
       tools=[("/gold-price/21k/", "21K gold price today"), ("/gold-price/sar/", "Gold price in Saudi Arabia"), ("/tools/gold-value-calculator/", "Gold Value Calculator")],
       keyfigs=[("21K purity", "87.5%"), ("Hallmark", "875"), ("vs 22K", "4.8% less gold")],
-      sources=[("Saudi Arabia, Implementing Regulation of the Law of Precious Metals and Gemstones, Ministerial Decision 74 of 2025 (Article 3: 21 karat at 875; Articles 4 and 10)", "https://qanoniah.com/en/File/R3BwpVm2vnpwrAP71AgM0bXra-Implementing-Regulation-of-the-Law-of-Precious-Metals-and-Gemstones"),
+      sources=[("Oman, Royal Decree No. 109/2000 issuing the Precious Metals Control Law (Article 2: gold standards; Article 4: below-standard marking)", "https://qanoon.om/p/2000/rd2000109/"), ("Ministry of Commerce and Industry, Kuwait: Annual Report 2021 (gold stamping by karat)", "https://mocidata.s3.amazonaws.com/media/filer_public/7c/4a/7c4a603c-9d19-4218-a271-b6748e0711a7/2021_ltqryr_lsnwy_english.pdf"), ("Saudi Arabia, Implementing Regulation of the Law of Precious Metals and Gemstones, Ministerial Decision 74 of 2025 (Article 3: 21 karat at 875; Articles 4 and 10)", "https://qanoniah.com/en/File/R3BwpVm2vnpwrAP71AgM0bXra-Implementing-Regulation-of-the-Law-of-Precious-Metals-and-Gemstones"),
                ("UAE Federal Law No. 11 of 2015 on trade in and stamping of precious stones and metals (Article 2: 21 karat at 875; Article 7: hallmark contents)", "https://uaelegislation.gov.ae/en/legislations/1055/download"),
                ("Khaleej Times, 18 September 2026: Dubai gold rates per gram for 24K, 22K, 21K, 18K and 14K", "https://www.khaleejtimes.com/business/gold-prices-hold-steady-in-dubai-as-21k-trades-at-dh400-per-gram")],
       date="2026-12-06", updated="2026-12-17")
