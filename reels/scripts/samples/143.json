@@ -1,1 +1,376 @@
-{}
+{
+ "id": "sample-143",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "music": "rise",
+ "title": "He robbed 28 stagecoaches. A laundry mark caught him",
+ "lesson": "Black Bart, really Charles Boles, robbed at least 28 Wells Fargo stagecoaches in Northern California between 1875 and 1883, when coaches carried much of California's gold, and never fired a shot; a handkerchief with the laundry mark F.X.0.7. dropped at his last robbery led detectives through about 90 San Francisco laundries to him.",
+ "surprise": "The Wild West robber who never fired a shot was a well-dressed San Francisco gentleman, caught by a laundry mark on a handkerchief.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "desert",
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.2,
+   "title": "28 robberies. Not one shot fired.",
+   "highlight": [
+    "28",
+    "shot"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "prop": {
+    "type": "bartcoach",
+    "pos": "left",
+    "size": 640,
+    "left": -10,
+    "top": 470,
+    "rob_cue": "28",
+    "shot_cue": "shot.",
+    "catch_cue": "catch"
+   },
+   "sfx": [
+    {
+     "at": "held",
+     "s": "whoosh"
+    },
+    {
+     "at": "28",
+     "s": "impact"
+    },
+    {
+     "at": "shot.",
+     "s": "ding"
+    },
+    {
+     "at": "catch",
+     "s": "riser"
+    }
+   ],
+   "say": "He held up 28 stagecoaches and never fired a shot. So how did they catch him?"
+  },
+  {
+   "type": "bart",
+   "mode": "gold",
+   "title": "Gold on the road",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "place_cue": "California,",
+   "coach_cue": "Stagecoaches",
+   "gold_cue": "gold.",
+   "box_cue": "Wells",
+   "sfx": [
+    {
+     "at": "California,",
+     "s": "whoosh"
+    },
+    {
+     "at": "Stagecoaches",
+     "s": "whoosh2"
+    },
+    {
+     "at": "gold.",
+     "s": "coin"
+    },
+    {
+     "at": "target?",
+     "s": "pop"
+    },
+    {
+     "at": "treasure",
+     "s": "ding"
+    }
+   ],
+   "hold": 0.2,
+   "say": "California, the 1870s. Stagecoaches carried much of its gold. His target? The Wells Fargo treasure box."
+  },
+  {
+   "type": "bart",
+   "mode": "sack",
+   "title": "How he did it",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "step_cue": "step",
+   "sack_cue": "flour",
+   "box_cue": "box",
+   "mail_cue": "mail,",
+   "alone_cue": "alone.",
+   "sfx": [
+    {
+     "at": "step",
+     "s": "whoosh"
+    },
+    {
+     "at": "flour",
+     "s": "pop"
+    },
+    {
+     "at": "box",
+     "s": "impact"
+    },
+    {
+     "at": "mail,",
+     "s": "pop"
+    },
+    {
+     "at": "alone.",
+     "s": "ding"
+    }
+   ],
+   "hold": 0.2,
+   "say": "He'd step out on foot, a flour sack over his head. He took the treasure box and the mail, and left the passengers alone."
+  },
+  {
+   "type": "bart",
+   "mode": "poem",
+   "title": "His calling card",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer",
+    "emote": "idea"
+   },
+   "twice_cue": "Twice,",
+   "poem_cue": "poem,",
+   "sign_cue": "Black",
+   "poet_cue": "Poet!",
+   "sfx": [
+    {
+     "at": "Twice,",
+     "s": "pop"
+    },
+    {
+     "at": "poem,",
+     "s": "whoosh"
+    },
+    {
+     "at": "Black",
+     "s": "ding"
+    },
+    {
+     "at": "Poet!",
+     "s": "coin"
+    }
+   ],
+   "hold": 0.3,
+   "say": "Twice, he even left a poem, signed: Black Bart, the Po-eight. Get it? Poet!"
+  },
+  {
+   "type": "bart",
+   "mode": "last",
+   "title": "November 1883",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "point"
+   },
+   "date_cue": "November",
+   "shot_cue": "Shots",
+   "ran_cue": "ran,",
+   "drop_cue": "dropped",
+   "mark_cue": "laundry",
+   "sfx": [
+    {
+     "at": "November",
+     "s": "whoosh"
+    },
+    {
+     "at": "Shots",
+     "s": "impact"
+    },
+    {
+     "at": "ran,",
+     "s": "whoosh2"
+    },
+    {
+     "at": "dropped",
+     "s": "pop"
+    },
+    {
+     "at": "laundry",
+     "s": "ding"
+    }
+   ],
+   "hold": 0.2,
+   "say": "November 1883, his last robbery. Shots rang out. He ran, and dropped a handkerchief with a tiny laundry mark."
+  },
+  {
+   "type": "bart",
+   "mode": "mark",
+   "title": "Follow the mark",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "f_cue": "F,",
+   "x_cue": "X,",
+   "o_cue": "O,",
+   "n7_cue": "7.",
+   "count_cue": "90",
+   "sf_cue": "San",
+   "sfx": [
+    {
+     "at": "F,",
+     "s": "pop"
+    },
+    {
+     "at": "X,",
+     "s": "pop"
+    },
+    {
+     "at": "O,",
+     "s": "pop"
+    },
+    {
+     "at": "7.",
+     "s": "impact"
+    },
+    {
+     "at": "checked",
+     "s": "whoosh"
+    },
+    {
+     "at": "90",
+     "s": "coin"
+    },
+    {
+     "at": "San",
+     "s": "ding"
+    }
+   ],
+   "hold": 0.3,
+   "say": "F, X, O, 7. Detectives checked about 90 laundries, and found the right one in San Francisco."
+  },
+  {
+   "type": "bart",
+   "mode": "gent",
+   "title": "Here's the twist",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "name_cue": "Charles",
+   "gent_cue": "gentleman",
+   "mine_cue": "mining.",
+   "shot_cue": "shotgun?",
+   "gun_cue": "loaded.",
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "riser"
+    },
+    {
+     "at": "Charles",
+     "s": "impact"
+    },
+    {
+     "at": "gentleman",
+     "s": "whoosh"
+    },
+    {
+     "at": "mining.",
+     "s": "pop"
+    },
+    {
+     "at": "shotgun?",
+     "s": "whoosh2"
+    },
+    {
+     "at": "loaded.",
+     "s": "impact"
+    }
+   ],
+   "hold": 0.3,
+   "say": "Here's the twist. The robber was Charles Boles, a city gentleman who claimed he was in mining. His shotgun? He said it was never loaded."
+  },
+  {
+   "type": "bart",
+   "mode": "payoff",
+   "title": "What happened next",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer",
+    "emote": "idea"
+   },
+   "jail_cue": "Six",
+   "out_cue": "out",
+   "gone_cue": "disappeared.",
+   "mark_cue": "laundry",
+   "sfx": [
+    {
+     "at": "Six",
+     "s": "impact"
+    },
+    {
+     "at": "out",
+     "s": "pop"
+    },
+    {
+     "at": "disappeared.",
+     "s": "whoosh"
+    },
+    {
+     "at": "laundry",
+     "s": "ding"
+    }
+   ],
+   "hold": 0.4,
+   "say": "Six years in San Quentin, out in just over four. Then he disappeared. A Wild West legend, undone by one laundry mark."
+  },
+  {
+   "type": "end",
+   "line": "Caught by a laundry mark",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "He held up 28 stagecoaches and never fired a single shot.\n\nIn the 1870s, stagecoaches and Wells Fargo wagons carried much of California's gold. Between 1875 and 1883 a robber in Northern California would step out on foot with a flour sack over his head and a shotgun, take the Wells Fargo treasure box and the mail, and leave the passengers alone. Twice he left a poem, signed \"Black Bart, the Po-8\".\n\nAt his last robbery, in November 1883, shots were fired at him and he ran, dropping a handkerchief with the laundry mark F.X.0.7. Detectives checked about 90 laundries and traced it to one on Bush Street in San Francisco. Black Bart was Charles Boles, a well-dressed gentleman who said he was in mining. He said his guns were never loaded. He was sentenced to six years in San Quentin, served just over four, and after his release he disappeared.\n\nWould you have guessed the gentleman? Tell us in the comments.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#wildwest",
+  "#history",
+  "#truecrime",
+  "#goldrush",
+  "#didyouknow"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-the-usa/?utm_source=instagram&utm_medium=social&utm_campaign=tally-black-bart",
+ "sources": [
+  "Smithsonian Magazine, The Poetic Tale of Literary Outlaw Black Bart, Kat Eschner (opened 2026-12-27 via search then fetch): 'robbed at least 28 Wells Fargo stagecoaches in Northern California'; 'Between 1875 and 1883'; 'a flour bag over his head'; 'leaving the stagecoach passengers alone'; poems 'though he only did this twice'; handkerchief 'bearing the mark F.X.0.7.'; 'he looked every inch the successful San Francisco businessman'; 'Boles' cover story was that he was in mining'. https://www.smithsonianmag.com/smart-news/poetic-tale-literary-outlaw-black-bart-180965356/",
+  "HISTORY.com, Black Bart makes his last stagecoach robbery, 3 November (opened 2026-12-27): 'Black Bart was born Charles E. Boles'; 'stagecoaches and Wells Fargo wagons transported much of the huge output of gold from California'; 'never shot anyone nor robbed a single stage passenger'; 'signed by \"Black Bart, the Po-8.\"'; 'a sentence of six years in San Quentin prison'; 'He served just over four years'. https://www.history.com/this-day-in-history/november-3/black-bart-makes-his-last-stagecoach-robbery",
+  "CDCR, Inside CDCR, Unlocking History: 1870s stagecoach bandit Black Bart (24 May 2018, opened 2026-12-27): 'demanded the treasure box and mail bags be thrown to him'; 'never fired a shot'; on 'the Sonora and Milton stage' the driver fired at him and 'Black Bart ran'; 'his handkerchief fell out of his pocket'; 'a launderer with that mark in San Francisco on Bush Street'; 'he admitted his guns were never loaded because he didn't want to hurt anyone'. https://www.cdcr.ca.gov/insidecdcr/2018/05/24/unlocking-history-1870s-stagecoach-bandit-black-bart-reforms-learns-job-skills",
+  "Wikipedia, Black Bart (outlaw) (opened 2026-12-27): 'at least 28 times across northern California between 1875 and 1883'; 'he wrote only two poems'; 'a handkerchief with a laundry mark F.X.O.7'; 'After contacting around 90 laundries'; 'claimed to be a mining engineer'; 'sentenced to six years in San Quentin Prison'; 'The last known sighting of Boles was on February 28, 1888'. https://en.wikipedia.org/wiki/Black_Bart_(outlaw)",
+  "Mental Floss, How a Handkerchief Led to Black Bart's Capture (opened 2026-12-27, cross-check): 'On November 3, 1883, Bart held up the stagecoach running from Sonora to Milton'; 'After checking 91 laundries'; 'never to be heard from again'. https://www.mentalfloss.com/crime/how-handkerchief-led-black-barts-capture",
+  "Note: the voice says 'about 90 laundries' (Wikipedia around 90, Mental Floss 91), 'O' for the mark's third character (Smithsonian prints a zero, Wikipedia a letter O; both read 'oh'), 'he said it was never loaded' (his own admission, CDCR only), 'shots rang out' without naming the shooter (CDCR and Wikipedia differ). The first robbery year differs (CDCR 1877), so the voice gives no start year. No value of the loot is given."
+ ]
+}
