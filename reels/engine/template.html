@@ -22384,9 +22384,9 @@ function drawPharaoh(o, sc, lt) {
   if (o.mode === "lab") {
     const d0 = cueT(sc, sc.date_cue || "September", .1), s0 = cueT(sc, sc.safe_cue || "safe", d0 + 1.2), b0 = cueT(sc, sc.lab_cue || "restoration", s0 + .6), r0 = cueT(sc, sc.rome_cue || "Rome", b0 + 2), x0 = cueT(sc, sc.gone_cue || "gone", r0 + 1.2);
     popIn(o.tDate, eb(prog(lt, d0 - .1, .4)), 720, 170);
-    const sq = eb(prog(lt, s0 - .3, .45)), xq = eo(prog(lt, x0 - .1, .3)), hit = Math.max(0, 1 - Math.abs(lt - x0) / .3);
+    const sq = eb(prog(lt, 0, .45)), xq = eo(prog(lt, x0 - .1, .3)), hit = Math.max(0, 1 - Math.abs(lt - x0) / .3);
     o.safe.setAttribute("opacity", clamp(sq * 1.6, 0, 1).toFixed(2)); mcPut(o.safe, 400 + 8 * hit * Math.sin(lt * 70), 600, 1.2 * (.6 + .4 * sq), 0);
-    if (o.door) o.door.setAttribute("transform", "translate(-112 0) scale(" + (1 - 1.3 * eo(prog(lt, s0, .5))).toFixed(3) + " 1) translate(112 0)");
+    if (o.door) o.door.setAttribute("transform", "translate(-112 0) scale(" + (1 - 1.3 * eo(prog(lt, s0 - .15, .5))).toFixed(3) + " 1) translate(112 0)");
     if (o.inB) { o.inB.style.opacity = (1 - xq).toFixed(2); }
     if (o.dot) o.dot.setAttribute("opacity", (xq * (.8 + .2 * Math.sin(lt * 5))).toFixed(2));
     popIn(o.tLab, eb(prog(lt, b0 - .1, .4)), 250, 640);
@@ -22397,9 +22397,9 @@ function drawPharaoh(o, sc, lt) {
   if (o.mode === "inside") {
     const m0 = cueT(sc, sc.ministry_cue || "Interior", .8), s0 = cueT(sc, sc.staff_cue || "worked", m0 + 1.2), j0 = cueT(sc, sc.job_cue || "restoration", s0 + 1);
     popIn(o.tMin, eb(prog(lt, m0 - .15, .4)), 468, 170);
-    const mq = eo(prog(lt, s0 - .4, .5));
+    const mq = eo(prog(lt, s0 - .4, .5)), iq = eo(prog(lt, 0, .5));
     o.spot.setAttribute("opacity", (mq * .22).toFixed(2));
-    o.man.setAttribute("opacity", clamp(mq * 1.6, 0, 1).toFixed(2)); mcPut(o.man, 450, 600 + 30 * (1 - mq), 1.25, 0);
+    o.man.setAttribute("opacity", clamp(iq * 1.6, 0, 1).toFixed(2)); o.man.style.filter = "brightness(" + (.35 + .65 * mq).toFixed(2) + ")"; mcPut(o.man, 450, 600 + 30 * (1 - iq), 1.25, 0);
     const bq = eb(prog(lt, s0, .4)); o.badgeGlow.setAttribute("opacity", (bq * (.6 + .3 * Math.sin(lt * 6))).toFixed(2)); o.badgeGlow.setAttribute("cx", 450 + 42 * 1.25); o.badgeGlow.setAttribute("cy", 600 - 112 * 1.25);
     popIn(o.tStaff, bq, 720, 330);
     popIn(o.tJob, eb(prog(lt, j0 - .1, .4)), 468, 640);
@@ -22418,9 +22418,9 @@ function drawPharaoh(o, sc, lt) {
   if (o.mode === "melt") {
     const d0 = cueT(sc, sc.drop_cue || "melted", .5), s0 = cueT(sc, sc.scrap_cue || "scrap", d0 + 1), a0 = cueT(sc, sc.arrest_cue || "Four", s0 + 1.2);
     hot(o.molten); fl(o.flame); o.fire.setAttribute("opacity", (.45 + .12 * Math.sin(lt * 5)).toFixed(2));
-    const fq = clamp(prog(lt, d0 - .6, .6), 0, 1), sk = eo(prog(lt, d0, .7));
+    const fq = clamp(prog(lt, d0 - .2, .8), 0, 1), sk = eo(prog(lt, d0 + .6, .9));
     const iq = eb(prog(lt, 0, .4)); o.band.setAttribute("opacity", (clamp(iq * 1.6, 0, 1) * (1 - sk)).toFixed(2)); mcPut(o.band, 400, 150 + 150 * fq * fq + 40 * sk + (fq > 0 ? 0 : bob(6)), .9 * (.6 + .4 * iq) * (1 - .4 * sk), 10 * fq);
-    o.band.style.filter = "sepia(1) saturate(" + (1 + 3 * fq).toFixed(2) + ") hue-rotate(-" + (20 * fq).toFixed(0) + "deg) brightness(" + (1 + .3 * fq).toFixed(2) + ")";
+    o.band.style.filter = fq > 0 ? "sepia(" + fq.toFixed(2) + ") saturate(" + (1 + 3 * fq).toFixed(2) + ") hue-rotate(-" + (20 * fq).toFixed(0) + "deg) brightness(" + (1 + .3 * fq).toFixed(2) + ")" : "";
     o.lumps.forEach((l, i) => { const q = clamp(prog(lt, s0 - .4 + i * .12, .55), 0, 1); l.setAttribute("opacity", (q > 0 && q < 1 ? 1 : 0).toFixed(2)); mcPut(l, 300 + i * 66, 140 + 190 * q * q, 1, 30 * q); });
     popIn(o.tScrap, eb(prog(lt, s0 - .1, .4)), 400, 160);
     const aq = eb(prog(lt, a0 - .15, .4)); popIn(o.tArr, aq, 760, 520); mcPop(o.cuffs, aq, 760, 420, 1.4);
