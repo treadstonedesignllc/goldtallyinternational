@@ -1,0 +1,417 @@
+{
+  "updated": "2026-12-27T18:15:00Z",
+  "price_note": "Spot gold was up 0.5% at $3,641.19 an ounce at 13:17 GMT on Thursday 24 December, Reuters reported via Kitco; markets have been closed since 25 December and reopen in Asian trading late on Sunday 27 December GMT, so there is no newer benchmark price.",
+  "fundamental": {
+    "score": -0.55,
+    "confidence": "Medium"
+  },
+  "headline": "Iran says two more tankers hit mines near Hormuz as gold markets reopen with a January Fed rise expected",
+  "summary": "Spot gold was at $3,641.19 an ounce on 24 December, down over 15% for the year, Reuters reported via Kitco, and markets reopen in Asian trading late on 27 December GMT. Markets were pricing about an 85% chance of a quarter-point Fed rate rise in January, Reuters reported, and AP wrote on 26 December that Wall Street expects another rise in January, with the minutes of the December meeting due on 30 December. Iran's navy said two more oil tankers caught fire early on 27 December after striking naval mines east of the Strait of Hormuz, AP reported via Gulf News, claims that have not been independently confirmed and that the US has called false in earlier cases. Bearish weight is 6 and bullish weight 2 out of 10, a raw reading of -0.80, adjusted by 0.25 towards zero to -0.55 because a January rate rise is already largely priced in; confidence is medium. The reading is unchanged, as no market has traded since 24 December.",
+  "factors": [
+    {
+      "name": "US interest rates",
+      "direction": "bearish",
+      "weight": 3,
+      "detail": "The Federal Reserve raised its target range to 4.00% to 4.25% in December, Kitco reported. CME FedWatch showed an 85% chance of another quarter-point rise in January and about 63% for one more in March, Reuters reported on 24 December. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
+      "source": {
+        "title": "Kitco (Reuters): Gold heads for third straight weekly loss on Fed rate hike concerns",
+        "url": "https://www.kitco.com/news/off-the-wire/2026-12-24/gold-heads-third-straight-weekly-loss-fed-rate-hike-concerns"
+      }
+    },
+    {
+      "name": "US inflation data",
+      "direction": "bearish",
+      "weight": 2,
+      "detail": "The November core PCE price index rose 3.4% from a year earlier, its highest level in three years, Kitco reported. Firm inflation supports the case for further rate rises, which usually weighs on gold.",
+      "source": {
+        "title": "Kitco: Gold looks to Fed minutes, jobless claims for direction in holiday-shortened week",
+        "url": "https://www.kitco.com/news/article/2026-12-24/gold-looks-fed-minutes-jobless-claims-direction-holiday-shortened-week"
+      }
+    },
+    {
+      "name": "US Treasury yields",
+      "direction": "bearish",
+      "weight": 1,
+      "detail": "US Treasury yields rose above 5% on 21 December, Kitco reported. Higher yields raise the cost of holding gold, which pays no interest.",
+      "source": {
+        "title": "Kitco: Gold and silver prices ease as Treasury yields breach 5%, investors await PCE data",
+        "url": "https://www.kitco.com/news/article/2026-12-21/gold-and-silver-prices-ease-treasury-yields-breach-5-investors-await-pce"
+      }
+    },
+    {
+      "name": "The US dollar",
+      "direction": "neutral",
+      "weight": 1,
+      "detail": "The dollar index fell 0.2% on 24 December, Reuters reported via Kitco, after a rally earlier in December; Capital Economics said gold remains under pressure from a strong US dollar. A softer dollar makes gold cheaper for buyers using other currencies, but the move came in thin holiday trade, so the effect is mixed.",
+      "source": {
+        "title": "Kitco (Reuters): Gold heads for third straight weekly loss on Fed rate hike concerns",
+        "url": "https://www.kitco.com/news/off-the-wire/2026-12-24/gold-heads-third-straight-weekly-loss-fed-rate-hike-concerns"
+      }
+    },
+    {
+      "name": "Iran and Gulf shipping attacks",
+      "direction": "bullish",
+      "weight": 2,
+      "detail": "Iran's navy said two oil tankers caught fire early on 27 December after striking naval mines east of the Strait of Hormuz, saying they had entered a restricted area and ignored warnings, AP reported via Gulf News. Iran's military said on 26 December that four tankers caught fire after hitting mines, Reuters reported, adding that the reports cannot immediately be verified, and US Treasury Secretary Scott Bessent has called the mine claims false. On 25 December a projectile struck a tanker northeast of Saudi Arabia's Al Jubail, causing a fire that was put out, UKMTO said. Risk to energy shipping usually supports demand for safe assets.",
+      "source": {
+        "title": "Gulf News (AP): Middle East war, 10 key updates for UAE residents, 27 December",
+        "url": "https://gulfnews.com/world/mena/middle-east-war-10-key-updates-for-uae-residents-this-evening-december-27-1.500797551"
+      }
+    },
+    {
+      "name": "US and China trade",
+      "direction": "neutral",
+      "weight": 1,
+      "detail": "An extension of the US and China trade truce lifted markets on 24 December, Kitco reported. Less trade tension usually reduces safe-asset demand, but the truce is temporary, so the effect is mixed.",
+      "source": {
+        "title": "Kitco: Gold and silver extend gains as dollar eases, U.S.-China trade truce lifts Christmas Eve markets",
+        "url": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts"
+      }
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-27",
+      "title": "Iran's navy says two more oil tankers caught fire after striking mines east of the Strait of Hormuz and warns US protection is no guarantee of safety",
+      "source": "Gulf News (AP)",
+      "url": "https://gulfnews.com/world/mena/middle-east-war-10-key-updates-for-uae-residents-this-evening-december-27-1.500797551",
+      "impact": "bullish",
+      "why": "Continued reports of tanker attacks keep the risk to energy shipping in place, which usually supports demand for safe assets, though the claims are not independently confirmed."
+    },
+    {
+      "date": "2026-12-26",
+      "title": "AP says Fed minutes lead a holiday-shortened week and Wall Street expects another rate rise in January",
+      "source": "The Boston Globe (AP)",
+      "url": "https://www.bostonglobe.com/2026/12/26/business/inflation-fight-federal-reserve-holiday-shortened-week/",
+      "impact": "bearish",
+      "why": "Expectations of further rate rises raise the cost of holding gold, which pays no interest; AP also noted employers cut 6,000 jobs in November, a softer signal for rates."
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Iran's military says four tankers caught fire after hitting mines near the Strait of Hormuz on 26 December",
+      "source": "The Times of Israel (Reuters)",
+      "url": "https://www.timesofisrael.com/liveblog_entry/four-tankers-catch-fire-after-hitting-mines-in-hormuz-irans-military-claims/",
+      "impact": "bullish",
+      "why": "Reported attacks on tankers raise the risk to energy shipping, which usually supports demand for safe assets, though Reuters says the reports cannot immediately be verified."
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Iran's foreign minister says there are no serious negotiations on the Strait of Hormuz",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/economy-news/iran-says-third-tanker-on-fire-after-mine-strike-east-of-hormuz-5104140",
+      "impact": "bullish",
+      "why": "No talks to reopen the strait keep the risk to energy shipping in place, which usually supports demand for safe assets."
+    },
+    {
+      "date": "2026-12-25",
+      "title": "A projectile strikes a tanker 66 nautical miles northeast of Al Jubail in the Persian Gulf, UKMTO says",
+      "source": "The Times of Israel (Reuters)",
+      "url": "https://www.timesofisrael.com/liveblog_entry/uk-maritime-agency-tanker-struck-in-persian-gulf-all-crew-safe-after-fire-extinguished",
+      "impact": "bullish",
+      "why": "An attack on a tanker inside the Gulf, away from the strait, widens the risk to energy shipping, which usually supports demand for safe assets; the fire was put out and all crew are safe."
+    },
+    {
+      "date": "2026-12-25",
+      "title": "US Treasury Secretary Scott Bessent says the Revolutionary Guards are lying about tankers hitting mines",
+      "source": "The Defense Post",
+      "url": "https://thedefensepost.com/2026/12/25/us-says-iran-is-lying-about-tankers-hitting-mines-in-strait-of-hormuz/",
+      "impact": "neutral",
+      "why": "The US denial leaves the scale of the shipping risk unclear, which limits how much the Iranian claims add to safe-asset demand."
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Brent crude closes at $90.80 a barrel, almost flat for the week, after Trump rules out immediate military action against Iran",
+      "source": "The National",
+      "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/",
+      "impact": "neutral",
+      "why": "Oil prices held steady despite the shipping attacks, which suggests markets had already priced much of the Gulf risk, so the effect on safe-asset demand is mixed."
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Gold is on course for a third weekly loss, down over 15% for the year, as markets price more Fed rate rises",
+      "source": "Kitco (Reuters)",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-24/gold-heads-third-straight-weekly-loss-fed-rate-hike-concerns",
+      "impact": "bearish",
+      "why": "An 85% chance of a January rate rise and about 63% for March keep the cost of holding gold, which pays no interest, in focus."
+    }
+  ],
+  "calendar": [
+    {
+      "when": "2026-12-28T13:30:00Z",
+      "event": "US Advance Economic Indicators report for November (goods trade, retail and wholesale inventories)",
+      "country": "US",
+      "why": "Trade and inventory figures feed growth estimates, which shape expectations for Fed rate rises.",
+      "source": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+    },
+    {
+      "when": "2026-12-30T19:00:00Z",
+      "event": "Minutes of the Federal Reserve's 8 and 9 December meeting",
+      "country": "US",
+      "why": "The minutes show how many officials favour further rate rises, which shapes yields and the dollar.",
+      "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "when": "2027-01-05T15:00:00Z",
+      "event": "US Job Openings and Labor Turnover Survey (JOLTS) for November",
+      "country": "US",
+      "why": "Labour market strength shapes expectations for Fed rate rises and the dollar.",
+      "source": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+    },
+    {
+      "when": "2027-01-08T13:30:00Z",
+      "event": "US Employment Situation report for December",
+      "country": "US",
+      "why": "Jobs and wage figures shape expectations for the Fed's January decision, yields and the dollar.",
+      "source": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+    }
+  ],
+  "watch": [
+    "Whether bets on a January Fed rate rise (about 85%) change before the Fed meets on 26 and 27 January.",
+    "US Treasury yields after they rose above 5% on 21 December, and the dollar.",
+    "The minutes of the Fed's December meeting on 30 December, where AP says Wall Street expects signs of a January rise, and the December US jobs report on 8 January.",
+    "Shipping through the Strait of Hormuz and the wider Gulf, after Iran said two more tankers hit mines on 27 December, claims the US has disputed in earlier cases.",
+    "Price moves when gold markets reopen in Asian trading late on 27 December GMT, in thin year-end trade with US markets closed on 1 January."
+  ],
+  "history": [
+    {
+      "updated": "2026-12-13T00:16:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-13T06:15:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-13T12:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-13T18:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T00:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T06:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T12:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T18:16:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T00:14:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T12:13:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T12:21:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T18:21:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-16T00:22:00Z",
+      "fundamental": -0.33
+    },
+    {
+      "updated": "2026-12-16T06:20:00Z",
+      "fundamental": -0.33
+    },
+    {
+      "updated": "2026-12-16T12:20:00Z",
+      "fundamental": -0.33
+    },
+    {
+      "updated": "2026-12-16T18:21:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-17T00:21:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-17T06:24:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-17T12:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-17T18:22:00Z",
+      "fundamental": -0.67
+    },
+    {
+      "updated": "2026-12-18T00:17:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-18T06:20:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-18T12:20:00Z",
+      "fundamental": -0.44
+    },
+    {
+      "updated": "2026-12-18T18:20:00Z",
+      "fundamental": -0.2
+    },
+    {
+      "updated": "2026-12-19T00:21:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-19T06:20:00Z",
+      "fundamental": -0.44
+    },
+    {
+      "updated": "2026-12-19T12:20:00Z",
+      "fundamental": -0.67
+    },
+    {
+      "updated": "2026-12-19T18:21:00Z",
+      "fundamental": -0.2
+    },
+    {
+      "updated": "2026-12-20T00:21:00Z",
+      "fundamental": -0.67
+    },
+    {
+      "updated": "2026-12-20T06:21:00Z",
+      "fundamental": -0.67
+    },
+    {
+      "updated": "2026-12-20T12:20:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-20T18:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-21T00:17:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-21T06:15:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-21T12:20:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-21T18:17:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-22T00:15:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-22T06:15:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-22T12:25:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-22T18:20:00Z",
+      "fundamental": -0.44
+    },
+    {
+      "updated": "2026-12-23T00:20:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-23T06:30:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-23T12:25:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-23T18:25:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-24T00:21:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-24T06:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-24T12:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-24T18:25:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-25T00:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-25T06:20:00Z",
+      "fundamental": -0.3
+    },
+    {
+      "updated": "2026-12-25T12:25:00Z",
+      "fundamental": -0.42
+    },
+    {
+      "updated": "2026-12-26T00:25:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-26T00:26:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-26T06:14:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-26T12:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-26T18:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-27T00:25:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-27T06:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-27T12:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-27T18:15:00Z",
+      "fundamental": -0.55
+    }
+  ]
+}

@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-27T12:15:00Z",
-  "price_note": "Spot gold was up 0.5% at $3,641.19 an ounce at 13:17 GMT on Thursday 24 December, Reuters reported via Kitco; markets were closed on Friday 25 December and over the weekend and reopen on Monday 28 December, so there is no newer benchmark price.",
+  "updated": "2026-12-27T18:15:00Z",
+  "price_note": "Spot gold was up 0.5% at $3,641.19 an ounce at 13:17 GMT on Thursday 24 December, Reuters reported via Kitco; markets have been closed since 25 December and reopen in Asian trading late on Sunday 27 December GMT, so there is no newer benchmark price.",
   "fundamental": {
     "score": -0.55,
     "confidence": "Medium"
   },
-  "headline": "Wall Street expects a January Fed rate rise as gold markets reopen 28 Dec after Gulf tanker strikes",
-  "summary": "Spot gold was at $3,641.19 an ounce on 24 December, down over 15% for the year, Reuters reported via Kitco, and markets stay closed until Monday 28 December. Markets were pricing about an 85% chance of a quarter-point Fed rate rise in January, Reuters reported, and AP wrote on 26 December that Wall Street expects another rise in January, with the minutes of the December meeting due on 30 December. In the Gulf, Reuters reported a projectile strike on a tanker 66 nautical miles northeast of Saudi Arabia's Al Jubail on 25 December, and Iran's Revolutionary Guards say more tankers hit mines near the Strait of Hormuz, claims the US has called false. Bearish weight is 6 and bullish weight 2 out of 10, a raw reading of -0.80, adjusted by 0.25 towards zero to -0.55 because a January rate rise is already largely priced in; confidence is medium. The reading is unchanged, as no market has traded since 24 December.",
+  "headline": "Iran says two more tankers hit mines near Hormuz as gold markets reopen with a January Fed rise expected",
+  "summary": "Spot gold was at $3,641.19 an ounce on 24 December, down over 15% for the year, Reuters reported via Kitco, and markets reopen in Asian trading late on 27 December GMT. Markets were pricing about an 85% chance of a quarter-point Fed rate rise in January, Reuters reported, and AP wrote on 26 December that Wall Street expects another rise in January, with the minutes of the December meeting due on 30 December. Iran's navy said two more oil tankers caught fire early on 27 December after striking naval mines east of the Strait of Hormuz, AP reported via Gulf News, claims that have not been independently confirmed and that the US has called false in earlier cases. Bearish weight is 6 and bullish weight 2 out of 10, a raw reading of -0.80, adjusted by 0.25 towards zero to -0.55 because a January rate rise is already largely priced in; confidence is medium. The reading is unchanged, as no market has traded since 24 December.",
   "factors": [
     {
       "name": "US interest rates",
@@ -52,10 +52,10 @@
       "name": "Iran and Gulf shipping attacks",
       "direction": "bullish",
       "weight": 2,
-      "detail": "Iran's military said on 26 December that four tankers caught fire after hitting mines near the Strait of Hormuz while using channels not authorised by Tehran, Reuters reported, adding that the reports cannot immediately be verified. On 25 December a projectile struck a tanker 66 nautical miles northeast of Saudi Arabia's Al Jubail, causing a fire that was put out, the UK Maritime Trade Operations agency said, Reuters reported. US Treasury Secretary Scott Bessent has called the mine claims false. Risk to energy shipping usually supports demand for safe assets.",
+      "detail": "Iran's navy said two oil tankers caught fire early on 27 December after striking naval mines east of the Strait of Hormuz, saying they had entered a restricted area and ignored warnings, AP reported via Gulf News. Iran's military said on 26 December that four tankers caught fire after hitting mines, Reuters reported, adding that the reports cannot immediately be verified, and US Treasury Secretary Scott Bessent has called the mine claims false. On 25 December a projectile struck a tanker northeast of Saudi Arabia's Al Jubail, causing a fire that was put out, UKMTO said. Risk to energy shipping usually supports demand for safe assets.",
       "source": {
-        "title": "The Times of Israel (Reuters): Four tankers catch fire after hitting mines in Hormuz, Iran's military claims",
-        "url": "https://www.timesofisrael.com/liveblog_entry/four-tankers-catch-fire-after-hitting-mines-in-hormuz-irans-military-claims/"
+        "title": "Gulf News (AP): Middle East war, 10 key updates for UAE residents, 27 December",
+        "url": "https://gulfnews.com/world/mena/middle-east-war-10-key-updates-for-uae-residents-this-evening-december-27-1.500797551"
       }
     },
     {
@@ -72,11 +72,11 @@
   "news": [
     {
       "date": "2026-12-27",
-      "title": "Iran's Revolutionary Guards navy says the latest two mined tankers used unauthorised routes under US military air cover",
-      "source": "The Nation (Pakistan), citing IRNA",
-      "url": "https://www.nation.com.pk/27-Dec-2026/iran-says-four-oil-tankers-hit-mines-near-strait-hormuz",
+      "title": "Iran's navy says two more oil tankers caught fire after striking mines east of the Strait of Hormuz and warns US protection is no guarantee of safety",
+      "source": "Gulf News (AP)",
+      "url": "https://gulfnews.com/world/mena/middle-east-war-10-key-updates-for-uae-residents-this-evening-december-27-1.500797551",
       "impact": "bullish",
-      "why": "A warning that action would not be limited to the waterway keeps the risk to energy shipping in place, which usually supports demand for safe assets, though the claims are not independently verified."
+      "why": "Continued reports of tanker attacks keep the risk to energy shipping in place, which usually supports demand for safe assets, though the claims are not independently confirmed."
     },
     {
       "date": "2026-12-26",
@@ -169,14 +169,10 @@
     "Whether bets on a January Fed rate rise (about 85%) change before the Fed meets on 26 and 27 January.",
     "US Treasury yields after they rose above 5% on 21 December, and the dollar.",
     "The minutes of the Fed's December meeting on 30 December, where AP says Wall Street expects signs of a January rise, and the December US jobs report on 8 January.",
-    "Shipping through the Strait of Hormuz and the wider Gulf, after Iranian mine claims the US disputes and a projectile strike off Saudi Arabia's Al Jubail on 25 December.",
-    "Price moves when markets reopen on 28 December, in thin year-end trade with US markets closed on 1 January."
+    "Shipping through the Strait of Hormuz and the wider Gulf, after Iran said two more tankers hit mines on 27 December, claims the US has disputed in earlier cases.",
+    "Price moves when gold markets reopen in Asian trading late on 27 December GMT, in thin year-end trade with US markets closed on 1 January."
   ],
   "history": [
-    {
-      "updated": "2026-12-12T18:22:00Z",
-      "fundamental": -0.73
-    },
     {
       "updated": "2026-12-13T00:16:00Z",
       "fundamental": -0.73
@@ -411,6 +407,10 @@
     },
     {
       "updated": "2026-12-27T12:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-27T18:15:00Z",
       "fundamental": -0.55
     }
   ]
