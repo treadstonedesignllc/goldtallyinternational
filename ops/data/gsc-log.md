@@ -2,6 +2,17 @@
 
 One short entry per run, newest first.
 
+## 2026-12-27T17:31Z (23:31 Dhaka, 27 Dec), A40 run 70
+- latest.json ok, checked_at 16:32Z, 59 minutes before this run. history.csv: 26 Dec 0 clicks of 3,047 at 26.6 (was 2,810); **27 Dec first row: 1 click of 522** at 24.6 (partial). Same weekday last week: 20 Dec 2 of 4,808.
+- 28 days: **68 clicks (+1), 55,475 impressions (+759), CTR 0.12%**, 242 pages with impressions (+4), 35 with a click (+1). Clicks by country: Bangladesh 13, India 7, UK 5, Australia 5, Kenya 5, Turkey 5, **Saudi Arabia 4 (+1)**, UAE 4. Devices: mobile 49, **desktop 16 (+1)**, tablet 3.
+- 7 days: **12 clicks, 25,495 impressions** vs 41 clicks, 19,595 the week before (13 to 19 Dec).
+- **Gained a click: /hi/guides/bringing-gold-to-india-from-abroad/ 0 to 1** (13 impressions at 4.8), the first click on a Hindi page. A41 P3 202612271740 adds it to protected-pages.md. No page lost a click. No page with 150+ impressions moved 3+ positions.
+- 4 more pages with first impressions: Colombo rate guide (1 at 3), bringing gold to the USA (1 at 5), Bangla Bangladesh buying guide (1 at 9), bank locker guide (1 at 81). One impression each: no task.
+- New 7-day queries: "gold price today buy" 4 at 9.5, "24 karat gold" 4 at 90, "gold price in sri lanka today" 4 at 89, Arabic "21K gram price in Turkey" 5 at 75. Too few impressions for a task.
+- Sitemap: last download 20:10Z 25 Dec, 272 submitted, 0 errors, 0 warnings.
+- Deploy: last line still "2026-12-27T08:28Z ok: live site matches 2026-12-27T12:05:10+06:00" = c42f253. Next: first site commit after 06:00Z 28 Dec.
+- Freeze: 289 changed dist pages since 5766d80: no title, description or H1 change except today's market report (not listed).
+
 ## 2026-12-27T11:31Z (17:31 Dhaka, 27 Dec), A40 run 69
 - latest.json ok, checked_at 10:34Z, 57 minutes before this run. history.csv: 26 Dec **0 clicks of 2,810** at 26.9 (was 2,113 at 04:50Z). Same weekday last week: 19 Dec 2 of 5,057. 27 Dec no data yet.
 - 28 days: **67 clicks (0), 54,716 impressions (+697), CTR 0.12%**, 238 pages with impressions (+5), 34 with a click (0). Clicks by country unchanged (Bangladesh 13, India 7, UK 5, Australia 5, Kenya 5, Turkey 5, UAE 4). Devices unchanged: mobile 49 (0.40% CTR), desktop 15, tablet 3.

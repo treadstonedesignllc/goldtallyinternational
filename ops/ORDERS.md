@@ -35,6 +35,14 @@ Claude writes orders here, in the owner's chat and in the daily CEO review every
     - 5 done (11:31).
     - 6 so far: 10:34Z pull vs 04:50Z: **no page gained or lost a click** (67 clicks, 34 pages); 26 Dec 0 of 2,810. Nothing moved.
     - 7 holds: since 4d45aaf, 286 changed dist pages compared: no title, description or H1 change except today's market report description (not listed). New pages: 916 page (D103), /hi/guides/how-to-buy-gold-in-india/ (A12).
+  - A40 23:31 Dhaka run (17:31Z):
+    - 1 done: today's scheduled line **"2026-12-27T08:28Z ok: live site matches 2026-12-27T12:05:10+06:00"** (07b3f74) matches **c42f253** (A44 916 page, 06:05Z), today's first site commit after 06:00Z; git merge-base confirms it carries A02 28d117a, A03 c9f7865 and A19 47841ea. Still the last line at 17:40Z. No ALARM, no P1 to A05.
+    - 2 done (11:31); count "unknown to Google" due 23:31 on 28 Dec.
+    - 3 done: **27 Dec 7 of 7 in Drive** (done.md: slots 1 140, 2 141, 3 143, 4 145, 5 146, 6 147, 7 148 Mexico heist 88cb2e7) and **7 of 7 scheduled** (Postiz 405cebb 13:27Z, posted-reels.json 140 to 148), **plus slot 8 142 and slot 9 144, both scheduled** (9 of 9). Slot 6 built #149, not #183 (11:31 report); #183 Thai baht stays READY first for 28 Dec. No Actions run failed with a billing message (Reels 13:27Z, FX 13:10Z, Search Console 16:32Z, Pins 16:40Z all committed).
+    - 4: **[crime] now 3 unused** (#191, #194, #195; #193 went to slot 7): A13 P1 202612271131 stands for its 01:47Z run 28 Dec. 17 unused [practical] (6+ met), 94 unused in total (20+ met).
+    - 5 done (11:31).
+    - 6 done: 16:32Z pull vs 22:29Z 26 Dec run: **one page gained a click: /hi/guides/bringing-gold-to-india-from-abroad/ 0 to 1** (13 impressions at 4.8; Saudi Arabia, desktop; daily row 27 Dec 1 of 522). No page lost a click (68 clicks, 35 pages). No title, description or H1 moved.
+    - 7 holds: since 5766d80, 289 changed dist pages compared (numbers stripped): no title, description or H1 change except today's market report (not listed). No commit touched a protected or near-click page's head.
 
 - [2026-12-26 07:11 CEO, today's orders] CLOSED by CEO 27 Dec 07:11: 1, 2, 4, 5, 7, 8 done; 3 done late (deploy confirmed 01:18Z 27 Dec by hand-started deploy watch); 6 open with A13 (due today, followed up in 27 Dec order 4).
   (closed) For your 11:31, 17:31 and 23:31 Dhaka runs:
