@@ -712,6 +712,10 @@ function goldRockPagodaSvg(id) {
     '<path d="M-14 -238 L0 -252 L14 -238Z" fill="#FFE9A0" stroke="#6E4A10" stroke-width="3"/><circle cx="0" cy="-256" r="5" fill="#FFFFFF"/></g>';
 }
 function goldRockSvg(id) { return goldRockBodySvg(id) + goldRockPagodaSvg(id); }
+// Chuk Kam (145.json): the two Chinese characters drawn as outline paths (Noto Sans CJK HK Black, SIL OFL), so they never depend on a CJK font being installed where the reel renders. Each glyph sits in a 1000 x 1000 box, y down, baseline at 880.
+const CK_GLYPH = { zu: "M296 203H717V306H296ZM186 495C172 629 130 789 29 872C59 894 108 941 132 970C187 924 228 860 260 788C368 933 525 968 721 968H930C937 927 959 860 979 827C916 829 780 830 730 829C680 829 631 826 585 819V683H906V549H585V444H872V64H151V444H435V769C384 739 342 695 313 631C323 591 331 552 338 513Z", jin: "M479 13C384 162 205 254 15 305C52 342 92 398 112 440C150 427 188 412 224 396V442H420V528H115V658H230L170 683C199 726 229 782 245 825H64V957H938V825H745C773 787 806 736 838 686L759 658H881V528H577V442H769V384C809 403 850 419 891 433C913 396 958 337 991 306C842 268 686 195 589 115L617 74ZM635 309H383C426 280 467 248 504 212C544 246 588 279 635 309ZM420 658V825H305L378 793C365 755 335 702 304 658ZM577 658H691C672 706 643 764 618 803L672 825H577Z" };
+function ckGlyph(which, cx, cy, h, fill, extra) { const k = h / 1000; return '<g transform="translate(' + (cx - h / 2).toFixed(1) + ' ' + (cy - h / 2).toFixed(1) + ') scale(' + k.toFixed(4) + ')" fill="' + fill + '"' + (extra ? ' ' + extra : '') + '><path d="' + CK_GLYPH[which] + '"/></g>'; }
+function ckChars(cx, cy, h, fill, extra) { return '<g' + (extra ? ' ' + extra : '') + '>' + ckGlyph("zu", cx - h / 2, cy, h, fill) + ckGlyph("jin", cx + h / 2, cy, h, fill) + '</g>'; }
 function propEsc(v) { return String(v).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]); }
 /* ---------- Peacock Throne (58.json): Shah Jahan's jewelled gold throne with a peacock on the canopy and a fanned tail behind the back.
    Base centre 0,0, about 380 wide and 440 tall. ptThroneDefs(id) once per svg; ptThroneParts(id) returns the parts so scenes can build or break it piece by piece. ---------- */
@@ -1660,6 +1664,21 @@ function prop(type, label) {
         `<circle cx="200" cy="207" r="134" fill="none" stroke="#1B120C" stroke-width="22"/><circle cx="200" cy="207" r="134" fill="none" stroke="#DDE3EA" stroke-width="9"/><path d="M110 140 A110 110 0 0 1 180 86" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity=".7"/>` +
         `<path d="M298 305 L372 379" stroke="#1B120C" stroke-width="40" stroke-linecap="round"/><path d="M298 305 L372 379" stroke="#6E4A22" stroke-width="26" stroke-linecap="round"/></g>` +
         `<g class="scmade" opacity="0"><rect x="146" y="6" width="250" height="66" rx="33" fill="#F0C75A" stroke="#FFFFFF" stroke-width="5"/><text x="271" y="50" text-anchor="middle" font-family="Inter" font-weight="900" font-size="30" fill="#1B120C">WHO MADE IT?</text></g>`;
+    })(),
+    chukkam: (() => {
+      // hook prop (145.json): a gold bangle lying flat with a white tag on a string; the tag reads the characters 足金 (drawn as paths) with "Chuk Kam" under them and an empty dashed box where a number would be. Tag pulses on flip_cue; the box blinks with a red ? on num_cue; on stamp_cue a red 999 stamp thumps into the box with a flash and a BY LAW pill
+      return `<defs><linearGradient id="pckg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient><radialGradient id="pckh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".85"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
+        `<ellipse cx="150" cy="350" rx="150" ry="40" fill="#120C06" opacity=".35"/><ellipse class="ckglow" cx="140" cy="300" rx="160" ry="120" fill="url(#pckh)" opacity=".6"/>` +
+        `<g class="ckall"><g transform="translate(118 318)"><ellipse rx="104" ry="44" fill="none" stroke="#5E3F0A" stroke-width="36"/><ellipse rx="104" ry="44" fill="none" stroke="url(#pckg)" stroke-width="26"/><path d="M-90 -18 Q-40 -42 30 -40" stroke="#FFFFFF" stroke-width="6" fill="none" stroke-linecap="round" opacity=".6"/></g>` +
+        `<path d="M178 300 Q200 250 182 200" stroke="#8A6A40" stroke-width="5" fill="none"/>` +
+        `<g class="cktag"><g transform="rotate(-5 262 160)"><rect x="152" y="34" width="220" height="252" rx="22" fill="#FFFDF6" stroke="#2A2118" stroke-width="7"/><circle cx="178" cy="60" r="10" fill="none" stroke="#2A2118" stroke-width="5"/>` +
+        ckChars(262, 116, 92, "#B3261E") +
+        `<text x="262" y="192" text-anchor="middle" font-family="Inter" font-weight="900" font-size="32" fill="#2A2118">Chuk Kam</text>` +
+        `<rect class="ckbox" x="196" y="208" width="132" height="62" rx="10" fill="none" stroke="#7A6E5A" stroke-width="5" stroke-dasharray="12 9"/>` +
+        `<text class="ckq" x="262" y="254" text-anchor="middle" font-family="Inter" font-weight="900" font-size="44" fill="#E5534B" opacity="0">?</text>` +
+        `<g class="ckstamp" opacity="0"><rect x="194" y="206" width="136" height="66" rx="12" fill="#FFFFFF" stroke="#E5534B" stroke-width="7"/><text x="262" y="256" text-anchor="middle" font-family="Inter" font-weight="900" font-size="50" fill="#E5534B">999</text></g>` +
+        `<rect class="ckflash" x="152" y="34" width="220" height="252" rx="22" fill="#FFFFFF" opacity="0"/></g></g></g>` +
+        `<g class="cklaw" opacity="0"><rect x="6" y="10" width="146" height="62" rx="31" fill="#E5534B" stroke="#FFFFFF" stroke-width="5"/><text x="79" y="52" text-anchor="middle" font-family="Inter" font-weight="900" font-size="28" fill="#FFFFFF">BY LAW</text></g>`;
     })(),
     re916: (() => {
       // hook and loop prop (142.json): a gold bangle lying flat; a magnifier over its hallmark plate reads 916 and 22K from frame 1; the stamp pulses on stamp_cue; on crack_cue a red crack splits the 22K, grey specks show inside the metal, flash and shake, a red ABOUT 20K pill; on paper_cue (loop) an ON PAPER pill

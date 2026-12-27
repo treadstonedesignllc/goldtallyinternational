@@ -1,1 +1,287 @@
-{}
+{
+ "id": "sample-145",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "practical",
+ "slot": 4,
+ "date": "2026-12-27",
+ "music": "upbeat",
+ "title": "Your Hong Kong gold says Chuk Kam. That means 999",
+ "on_screen_hook": "No number. By law, 99.9% gold.",
+ "lesson": "Hong Kong's Trade Descriptions (Marking) (Gold and Gold Alloy) Order (Cap. 362A) sets what each gold description means at retail. Gold may be marked in carats, in parts per thousand, or with the Chinese characters 足金 (Chuk Kam), and 足金 must be not less than 999 parts gold per 1,000. The same schedule fixes the karats, for example 18 carat at not less than 750. Until the 2008 amendment took effect on 2 March 2009, Chuk Kam meant 990. Retailers must display a notice of the standards at the point of supply and give an invoice or receipt stating the price, the date, the mark and fineness and, for gold of 999 or more, the weight. Rule: in Hong Kong 足金 is a legal claim of at least 999; anywhere else, read the number stamp.",
+ "surprise": "Two Chinese characters with no number are a legal purity claim of at least 99.9% gold, and the same two characters meant only 99.0% until 2009.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "shop",
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.2,
+   "wall": false,
+   "prop": {
+    "type": "chukkam",
+    "pos": "left",
+    "size": 600,
+    "flip_cue": "Kam.",
+    "num_cue": "number.",
+    "stamp_cue": "promise!"
+   },
+   "title": "No number. By law, 99.9% gold.",
+   "highlight": [
+    "99.9%"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Kam.",
+     "s": "whoosh"
+    },
+    {
+     "at": "number.",
+     "s": "pop"
+    },
+    {
+     "at": "promise!",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "Hook prop chukkam: a gold bangle with a white tag reading 足金 (drawn as paths) and 'Chuk Kam', an empty dashed box where a number would be; tag pulses on 'Kam', box blinks red with ? on 'number', red 999 stamp and BY LAW pill on 'promise'.",
+   "say": "Your Hong Kong gold says Chuk Kam. No number. And that's a legal promise!"
+  },
+  {
+   "type": "chukkam",
+   "mode": "ask",
+   "title": "What do they promise?",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "think",
+    "emote": "question"
+   },
+   "sfx": [
+    {
+     "at": "two",
+     "s": "whoosh"
+    },
+    {
+     "at": "characters",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "Tiles 足 and 金 slide in from both sides; a dashed empty box with a 'no number' pill; a red ? pops between the tiles on 'characters'.",
+   "say": "So what do two Chinese characters actually promise?"
+  },
+  {
+   "type": "chukkam",
+   "mode": "law",
+   "title": "Every claim, fixed by law",
+   "with": {
+    "who": "tally",
+    "expr": "explain",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "law",
+     "s": "whoosh"
+    },
+    {
+     "at": "Eighteen",
+     "s": "pop"
+    },
+    {
+     "at": "750",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "Rulebook card 'Fineness, not less than' slides up on 'law'; rows 9, 14, 18, 22 carat land; 18 carat row lights on 'Eighteen' and pulses on '750'; the last row hides under a gold slip with ?.",
+   "say": "Hong Kong's gold marking law lists every claim a shop can make. Eighteen carat must be at least 750 parts gold in 1,000."
+  },
+  {
+   "type": "chukkam",
+   "mode": "reveal",
+   "title": "And Chuk Kam?",
+   "camera": "punch",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "reveal_cue": "Kam?",
+   "num_cue": "999",
+   "pct_cue": "That's",
+   "sfx": [
+    {
+     "at": "Kam?",
+     "s": "whoosh"
+    },
+    {
+     "at": "999",
+     "s": "impact"
+    },
+    {
+     "at": "99.9%",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "The slip slides off the last row on 'Kam?': 足金 (Chuk Kam); the number counts up and lands on 999 on '999'; '= 99.9% gold' pill on 'That's'.",
+   "say": "And Chuk Kam? At least 999 parts in 1,000. That's 99.9% gold."
+  },
+  {
+   "type": "chukkam",
+   "mode": "twist",
+   "title": "The twist",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "old_cue": "990.",
+   "same_cue": "Same",
+   "now_cue": "Today,",
+   "sfx": [
+    {
+     "at": "twist:",
+     "s": "riser"
+    },
+    {
+     "at": "990.",
+     "s": "impact"
+    },
+    {
+     "at": "Same",
+     "s": "pop"
+    },
+    {
+     "at": "Today,",
+     "s": "whoosh"
+    },
+    {
+     "at": "999.",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "Big 足金 tag left; a display thumps in reading 990 under an 'until 2009' pill on '990'; 'same two characters' pill on 'Same'; on 'Today' the pill turns 'today' and the last digit rolls 0 to 9.",
+   "say": "Here's the twist: it used to be less! Until 2009, the law said Chuk Kam meant just 990. Same two characters. Today, they mean 999."
+  },
+  {
+   "type": "chukkam",
+   "mode": "notice",
+   "title": "Posted on the wall",
+   "with": {
+    "who": "tally",
+    "expr": "explain",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "notice",
+     "s": "pop"
+    },
+    {
+     "at": "sell.",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "Plain shop wall and counter with a generic till; an A4 notice slides onto the wall on 'notice', grey lines and a legible 足金 999 row; glow and 'right where they sell' pill on 'sell'. No shop names or logos.",
+   "say": "Shops must even put up a notice of these standards, right where they sell."
+  },
+  {
+   "type": "chukkam",
+   "mode": "receipt",
+   "title": "Check your receipt",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "sfx": [
+    {
+     "at": "fineness,",
+     "s": "pop"
+    },
+    {
+     "at": "price,",
+     "s": "pop"
+    },
+    {
+     "at": "date,",
+     "s": "pop"
+    },
+    {
+     "at": "weight.",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "A receipt prints from a slot; rows Fineness 足金 999, Price, Date, Weight appear and tick on their words. No prices shown.",
+   "say": "So check your receipt. By law it must show the fineness, the price, the date, and for Chuk Kam gold, the weight."
+  },
+  {
+   "type": "chukkam",
+   "mode": "rule",
+   "title": "Remember",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "sfx": [
+    {
+     "at": "99.9%.",
+     "s": "impact"
+    },
+    {
+     "at": "number.",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "Split: left the 足金 tag with a green tick and '99.9% by law' pill on '99.9%'; right a ring under a magnifier reading 750 with 'read the number' pill on 'number'.",
+   "say": "In Hong Kong, Chuk Kam is a legal 99.9%. Anywhere else, read the number."
+  },
+  {
+   "type": "end",
+   "line": "Hong Kong Chuk Kam: at least 999 gold",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Your Hong Kong gold says 足金 (Chuk Kam) with no number. By law that means at least 99.9% gold.\n\nHong Kong's gold marking order fixes every description a retailer can use: 18 carat at least 750 parts in 1,000, 22 carat at least 916.6, and 足金 at least 999. Until 2 March 2009 the same two characters meant 990. Shops must display a notice of the standards, and the receipt must state the mark and fineness, the price, the date and, for gold of 999 or more, the weight.\n\nSave this: on Hong Kong 足金 gold, the receipt must show the weight.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#hongkonggold",
+  "#goldjewellery",
+  "#goldbangle",
+  "#hallmark",
+  "#jewelry"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-hong-kong/?utm_source=instagram&utm_medium=social&utm_campaign=tally-hong-kong-chuk-kam-999",
+ "sources": [
+  "Hong Kong Trade Descriptions (Marking) (Gold and Gold Alloy) Order, Cap. 362A, consolidated text on WIPO Lex (opened 2026-12-27 by the slot 4 builder via search then fetch): para 4(1) mark 'consisting of the Chinese characters \"足金\"' for supply 'at retail level'; First Schedule: '9 carat 375 ... 14 carat 585 ... 18 carat 750 22 carat 916.6' and '足金 (Chuk Kam) 999'; para 6(1) invoice: price, date of supply, mark and fineness, and 'where the whole article is of gold or gold alloy the fineness of which is not less than 999 ... the weight of the article'; para 7: notice 'displayed prominently to all customers at the point of supply or offer'. https://www.wipo.int/wipolex/en/text/187038",
+  "LegCo, L.N. 82 of 2008, Trade Descriptions (Marking) (Gold and Gold Alloy) (Amendment) Order 2008 (opened 2026-12-27): para 8(2) 'The First Schedule is amended by repealing \"Chuk Kam (足金) 990\" and substituting \"足金 (Chuk Kam) 999\"'. https://www.legco.gov.hk/yr07-08/english/subleg/negative/ln082-08-e.pdf",
+  "Hong Kong Government press release, 'New legislation to enhance consumer protection from March 2' (23 Feb 2009; opened 2026-12-27): 'raise the standard of fineness of \"Chuk Kam\" from 990 to 999'; 'will come into effect on March 2'. https://www.info.gov.hk/gia/general/200902/23/P200902230147_print.htm",
+  "Hong Kong Customs and Excise Department, 'Enhanced Consumer Protection under Trade Descriptions Ordinance (Cap.362)' (Feb 2009; opened 2026-12-27): 'They come into effect on 2 March 2009.'; invoice includes the weight 'if the whole article is 足金 (Chuk Kam)'. https://www.customs.gov.hk/hcms/filemanager/en/content_189/tdo_e.pdf"
+ ],
+ "notes": "Built 2026-12-27 slot 4 (practical, CEO decisions 56 and 94) from READY draft 2026-12-26-hong-kong-chuk-kam-999.json (A36, A37 storyboard, A38 voice, A39 8.6/10). Builder searched, then fetched WIPO Lex Cap. 362A, LegCo L.N. 82 of 2008, the government press release of 23 Feb 2009 and the Customs pamphlet; every voice line confirmed. Changes: scene 5 last line 'Now, purer gold' became 'Today, they mean 999' (clearer, A38's ambiguity note); end card and every title use 'Chuk Kam' in Latin letters, and every 足金 on screen is drawn as an outline path (CK_GLYPH in characters.js, Noto Sans CJK HK Black, OFL), so no CJK font is needed on the render runner (A37 problem 3). New scene type chukkam (ask, law, reveal, twist, notice, receipt, rule) and hook prop chukkam (tagged bangle, 999 stamp on 'promise'); hook on a plain shop wall (wall: false), not the market backdrop."
+}
