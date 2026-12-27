@@ -369,3 +369,13 @@ Next: Pakistan customs answers tonight (15:59Z run, plan above); measures Bangla
 - Build 282 pages, ALL CHECKS PASS, calc ALL PASS. Live 27 Dec noon. Task closed.
 
 Next: measures Bangladesh customs and 1 kg bar 27 Dec, declare pillar 28 Dec; KES body 29 Dec; Saudi and India 30 Dec; /bn/ zakat 2 Jan; Pakistan 3 Jan.
+
+## 2026-12-27T04:25Z (thirty-seventh run)
+- Inbox: nothing new to A33 since 26 Dec 16:03Z; no open A33 task (P2 202612220131 closed last run). Repo: local clone was a stale 26 Dec checkout (status 04:04Z); fetched origin/main, reset, no own work lost. A stray lock on row 83 was never pushed.
+- Measures (gsc_trend.py 19 to 26 Dec): Bangladesh customs 185 to 400 (+215) at 6.3, 3 clicks: held the page-one position while impressions doubled, so the 20 Dec body pass worked. 1 kg bar: "1kg gold bar size in cm" 8 at 5.8 (+2); page 626 at 34.5 (+179) on head terms at 26 to 82, no clicks; no A33 action (A41 row).
+- Not taken: /gold-price/brl/ +16,518 at 7.4, 0 clicks (D80, desktop artifact). /silver-price/ "silver rate today grt" 380 at 6.4: a jeweller's brand query (GRT); we cannot be its answer honestly, no action.
+- Action (row 87, lock taken and cleared, body only, D81): /guides/bringing-gold-to-bangladesh/ queries "gold tax in bangladesh" 7.8 (+2), "bangladesh gold tax rate" 9, "gold tax free" 6, "gold law in bangladesh" 6.6: the page answered only customs duty. New H2 "What is the tax on gold in Bangladesh?" with an answer-first bold paragraph and a 4-row table (airport jewellery duty free, bar Tk 5,000 per bhori, shop VAT Tk 2,500 per bhori inside the BAJUS price, CGT 5% as reported), pointing to the buying guide that holds the VAT sources; FAQ 1 gets the VAT sentence. No new outside fact (VAT and CGT figures from our buying guide; web fetch of the Daily Star and PwC refused this run, so neither was added to this page's source list). Words in main 2,105 to 2,333, H2 13 to 14. Title, description, H1 identical in dist (hash). updated 27 Dec.
+- Expected effect: one page answers both meanings of "gold tax in Bangladesh" (duty and VAT) at position 6 to 8. Measure 3 Jan.
+- Build 286 pages, ALL CHECKS PASS, calc ALL PASS. Live 27 Dec noon if pushed before 06:00Z.
+
+Next: declare pillar measure 28 Dec; KES body 29 Dec; Saudi and India 30 Dec; /bn/ zakat 2 Jan; Pakistan and Bangladesh tax 3 Jan.

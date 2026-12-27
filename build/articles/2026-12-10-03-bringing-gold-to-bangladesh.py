@@ -42,12 +42,22 @@ guide("bringing-gold-to-bangladesh", "Gold Allowance in Bangladesh: 100 g Duty F
 <h2>What happens to undeclared or excess gold?</h2>
 <p>The airport customs page says gold carried without declaration is illegal, that gold above 117 g is confiscated, and that undeclared gold leads to detention and a criminal case. The limits are per passenger and per year, so plan purchases with that in mind. For a recent case at Sylhet, where the duty collected matched Tk 5,000 per vori, see our <a href="/guides/gold-rate-in-sylhet-today/">gold price in Sylhet</a> page.</p>
 
+<h2>What is the tax on gold in Bangladesh?</h2>
+<p><strong>At the airport, gold jewellery within the 100 g yearly allowance pays no duty, and a gold bar pays a fixed Tk 5,000 per bhori. At a jewellery shop in Bangladesh, VAT on gold is a fixed Tk 2,500 per bhori under the Finance Act, 2026, already included in the BAJUS price.</strong> The two are separate: customs duty is paid on gold brought in from abroad, VAT on gold bought in the country.</p>
+{tbl(["Where", "Tax on gold", "Amount"], [
+    ["Airport, jewellery", "Customs duty", "None within 100 g a year"],
+    ["Airport, bar up to 117 g", "Customs duty", "Tk 5,000 per bhori, about Tk 50,154 for 117 g"],
+    ["Shop in Bangladesh", "VAT", "Tk 2,500 per bhori, inside the BAJUS price"],
+    ["Selling gold later", "Capital gains tax", "5% as reported for the Finance Act, 2026; keep the purchase receipt"],
+], "Taxes on gold in Bangladesh for travellers and buyers")}
+<p class="sm">The airport rows come from the Baggage Rules sources on this page. The VAT and capital gains rows, with their sources (The Daily Star, PwC Bangladesh and UNB), are explained in our guide on <a href="/guides/how-to-buy-gold-in-bangladesh/">how to buy gold in Bangladesh</a>. Tax rules change with each budget, so confirm with the National Board of Revenue.</p>
+
 <h2>What about gold coins?</h2>
 <p>The official summaries we read set limits for ornaments and for bars or ingots, but do not mention coins. Ask airport customs how a coin will be treated before you buy one abroad.</p>
 
 <h2>Is it cheaper to bring gold from the Gulf?</h2>
 <p>The answer depends on the price gap with the BAJUS rate, making charges and, for bars, the duty. The <a href="/tools/dubai-vs-home-gold-price/">Dubai vs home calculator</a> works out the total cost. On the UAE side, read <a href="/guides/dubai-gold-customs-allowance/">how much gold you can take from Dubai</a>; flying from Muscat, gold, gemstones and cash worth OMR 6,000 or more in total must be declared, as our guide to <a href="/guides/leaving-oman-with-gold/">leaving Oman with gold</a> explains; flying from Doha, precious metals, precious stones and cash worth QAR 50,000 or more in total must be declared (<a href="/guides/leaving-qatar-with-gold/">leaving Qatar with gold</a>). At home, <a href="/guides/how-to-buy-gold-in-bangladesh/">how to buy gold in Bangladesh</a> explains how shops price gold, and <a href="/guides/bajus-gold-price-history/">BAJUS gold price history</a> shows past rates. This page explains the rules; it is not advice to buy, and you should confirm the current rules with NBR before you travel.</p>''',
-      faqs=[("What is the law on bringing gold into Bangladesh, and what is the tax?", "The Baggage Rules for Non Tourist Passengers, 2025, issued by the National Board of Revenue on 2 June 2025 and amended in July 2025, set the limits. Up to 100 grams of gold ornaments come in duty free (once a year, as national newspapers report). One gold bar of up to 117 grams is allowed once a year, and its duty is Tk 5,000 per bhori (11.664 grams), about Tk 50,154 for the full 117 grams. Gold above 117 grams is confiscated, and undeclared gold can lead to detention and a criminal case. Confirm the current rules with NBR before you travel."),
+      faqs=[("What is the law on bringing gold into Bangladesh, and what is the tax?", "The Baggage Rules for Non Tourist Passengers, 2025, issued by the National Board of Revenue on 2 June 2025 and amended in July 2025, set the limits. Up to 100 grams of gold ornaments come in duty free (once a year, as national newspapers report). One gold bar of up to 117 grams is allowed once a year, and its duty is Tk 5,000 per bhori (11.664 grams), about Tk 50,154 for the full 117 grams. Gold above 117 grams is confiscated, and undeclared gold can lead to detention and a criminal case. Gold bought in Bangladesh carries a fixed VAT of Tk 2,500 per bhori instead, already included in the BAJUS price. Confirm the current rules with NBR before you travel."),
             ("How much gold can I bring to Bangladesh duty free?", "Up to 100 grams of gold ornaments, with no more than 12 pieces of any one type, under the Baggage Rules for Non Tourist Passengers, 2025. National newspapers report this as a once a year allowance; confirm with airport customs if you travel more than once a year."),
             ("What is the duty on a gold bar in Bangladesh?", "Tk 5,000 per 11.664 grams (one bhori). One bar of up to 117 grams is allowed once a year, so the duty on the full 117 grams is about Tk 50,154."),
             ("Can I bring a gold bar to Bangladesh more than once a year?", "No. Since the 2025 rules, the 117 gram bar allowance can be used once a year. Before that, passengers could bring a bar on each trip by paying duty."),
@@ -55,7 +65,7 @@ guide("bringing-gold-to-bangladesh", "Gold Allowance in Bangladesh: 100 g Duty F
             ("What happens if I bring more than 117 grams of gold to Bangladesh?", "The airport customs page says gold above 117 grams is confiscated, and undeclared gold can lead to detention and a criminal case.")],
       tools=[("/tools/dubai-vs-home-gold-price/", "Dubai vs Home"), ("/gold-price/bdt/", "Gold price in Bangladesh"), ("/tools/gold-unit-converter/", "Gold Unit Converter")],
       keyfigs=[("Jewellery, duty free", "100 g a year"), ("Gold bar", "117 g a year"), ("Bar duty", "Tk 5,000 per bhori")],
-      date="2026-12-10", updated="2026-12-20",
+      date="2026-12-10", updated="2026-12-27",
       sources=[("Hazrat Shahjalal International Airport: Customs, baggage rules", "https://www.hsia.gov.bd/content-details/10/Customs,-HSIA"),
                ("National Board of Revenue: Baggage rules", "https://nbr.gov.bd/information-library/baggage-rules/eng"),
                ("The Daily Star: Baggage rules for gold tightened, June 2025", "https://www.thedailystar.net/business/news/baggage-rules-gold-tightened-3911786"),
