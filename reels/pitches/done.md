@@ -142,3 +142,4 @@
 - Hallmarked 22K gold that was really about 20K (142.json, delivered 2026-12-27 slot 8)
 - He robbed 28 stagecoaches. A laundry mark caught him (143.json, delivered 2026-12-27 slot 3)
 - £50,000 to find his gold reef. It killed him (144.json, delivered 2026-12-27 slot 9)
+- IN PROGRESS 2026-12-27 slot 4: Hong Kong gold marked 足金 is legally 99.9% (145.json)
