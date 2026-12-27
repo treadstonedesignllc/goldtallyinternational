@@ -138,4 +138,4 @@
 - BLOCKED 2026-12-26 slot 6: no story claimed or script written; GitHub Actions still refused to start jobs at 10:30Z (test dispatch of Deploy watch: account payments failed or spending limit), so no voiced reel could be made. READY practical draft 2026-12-25-tola-silver-coin-weight.json left unused for the next practical slot. NOTE doc left in Drive 2026-12-26.
 - Ireland's crown jewels vanished from a locked safe (139.json, delivered 2026-12-26 slot 7)
 - Thieves stole 483 Celtic gold coins in nine minutes (140.json, delivered 2026-12-27 slot 1)
-- IN PROGRESS 2026-12-27 slot 2: A pharaoh's gold bracelet survived 3,000 years. Then it was melted (141.json)
+- A pharaoh's gold bracelet survived 3,000 years. Then it was melted (141.json, delivered 2026-12-27 slot 2)

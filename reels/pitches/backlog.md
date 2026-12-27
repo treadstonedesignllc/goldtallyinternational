@@ -43,7 +43,7 @@ Added 2026-12-27 by A13: pitches 188 to 198, every source opened today (web fetc
 - Visuals: a ticking clock from 1:17 to 1:35 on "nine minutes"; a town's lights and phone icons blinking off on "cables"; a pile of shiny coins turning into a few dull lumps on "melted".
 - Note: Artnet says the break-in came "about an hour" after the cable cut; use CBS's timeline (1:17, 1:26, 1:35) or just "nine minutes" inside the museum. Do not give a value. Keep apart from 37.json (hammer, 15,000 coins) and 14.json (Staffordshire hoard).
 
-### 189. [crime] A 3,000-year-old pharaoh's bracelet was melted for under $4,000 (added 2026-12-27) CLAIMED 2026-12-27 slot 2 (141.json)
+### 189. [crime] A 3,000-year-old pharaoh's bracelet was melted for under $4,000 (added 2026-12-27) USED 2026-12-27 slot 2 (141.json). Builder searched, then fetched Smithsonian, The National, Arab News (AFP) and CBS; every voice line confirmed. Voice says 'set with blue lapis lazuli' (bead count differs), 'passed it to a silver trader' (no amount reported for that hand-off), 'a metal safe' (Arab News; The National: steel cabinet), Rome per The National and Arab News. New scene type pharaoh (ask, band, lab, inside, chain, melt, payoff) and hook prop pharaohband. Second render: safe and staffer on screen from scene start, slower drop into the pot. Render 56.3 s, -14.3 LUFS
 - Format: crime, museum theft (Egypt), channel YT and IG.
 - Hook: A pharaoh's gold bracelet survived 3,000 years. Then someone melted it.
 - Story: a person (a restoration specialist at the Egyptian Museum in Cairo), a want (quick money), an obstacle (a bracelet of a known king, kept in a lab safe), an ending (it passes through three sets of hands and into a smelter's pot within days).
