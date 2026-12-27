@@ -143,3 +143,4 @@
 - He robbed 28 stagecoaches. A laundry mark caught him (143.json, delivered 2026-12-27 slot 3)
 - £50,000 to find his gold reef. It killed him (144.json, delivered 2026-12-27 slot 9)
 - Your Hong Kong gold says Chuk Kam. That means 999 (145.json, delivered 2026-12-27 slot 4)
+- IN PROGRESS 2026-12-27 slot 5: Thieves stole Sweden's royal crowns and fled by speedboat (146.json, backlog #192)

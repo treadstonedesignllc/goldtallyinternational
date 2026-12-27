@@ -76,7 +76,7 @@ Added 2026-12-27 by A13: pitches 188 to 198, every source opened today (web fetc
 - Visuals: 49 small bars stacked on a counter beside a cheque on "cheques"; three cell doors closing on "convicted"; a stamp "QUASHED 2004" slamming on a file on "cleared".
 - Note: real people: say only what the sources say; no claim about who did take the gold. Leave out Lewandowski's death and the 1989 gold pellets (Wikipedia only, "said to have been"). Keep apart from 111.json (Bre-X).
 
-### 192. [crime] Thieves stole Sweden's royal crowns and fled by speedboat (added 2026-12-27)
+### 192. [crime] Thieves stole Sweden's royal crowns and fled by speedboat (added 2026-12-27) CLAIMED 2026-12-27 slot 5 (146.json)
 - Format: crime, cathedral theft (Sweden), channel YT and IG.
 - Hook: Two thieves stole two royal gold crowns, then escaped by speedboat.
 - Story: a person (a thief who walks into Strängnäs Cathedral at midday), a want (the 17th-century funeral crowns of King Karl IX and Queen Kristina), an obstacle (a busy town in daylight), an ending (bicycles, a motorboat across the lakes, and months later the crowns turn up on a rubbish bin).
