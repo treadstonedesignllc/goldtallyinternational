@@ -3,18 +3,18 @@
   "BD": {
     "currency": "BDT",
     "body": "Bangladesh Jewellers Association (BAJUS)",
-    "source_url": "https://en.prothomalo.com/business/local/fco8gknwuh",
+    "source_url": "https://www.banglatribune.com/business/990084/%E0%A6%95%E0%A6%AE%E0%A6%B2%E0%A7%8B-%E0%A6%B8%E0%A7%8B%E0%A6%A8%E0%A6%BE%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AE-%E0%A6%AD%E0%A6%B0%E0%A6%BF-%E0%A6%95%E0%A6%A4",
     "sources": [
-      "https://en.prothomalo.com/business/local/fco8gknwuh",
-      "https://www.dhakatribune.com/business/428430/gold-prices-rise-by-tk1-526-per-bhori"
+      "https://www.banglatribune.com/business/990084/%E0%A6%95%E0%A6%AE%E0%A6%B2%E0%A7%8B-%E0%A6%B8%E0%A7%8B%E0%A6%A8%E0%A6%BE%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AE-%E0%A6%AD%E0%A6%B0%E0%A6%BF-%E0%A6%95%E0%A6%A4",
+      "https://www.deshebideshe.com/466407/gold-price-per-bhori-in-the-domestic-market/"
     ],
-    "announced": "2026-12-24",
-    "updated": "2026-12-24T17:20:00Z",
+    "announced": "2026-12-27",
+    "updated": "2026-12-27T17:20:00Z",
     "gold": {
-      "22": 17325,
-      "21": 16545,
-      "18": 14215,
-      "trad": 11585
+      "22": 17190,
+      "21": 16420,
+      "18": 14105,
+      "trad": 11495
     },
     "silver": {
       "22": 275,

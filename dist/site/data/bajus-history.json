@@ -4,7 +4,7 @@
  "unit": "BDT per bhori (vori), 11.664 g",
  "vat": "Included (fixed Tk 2,500 per bhori since 18 June 2026)",
  "coverage_from": "2026-06-20",
- "checked": "2026-12-24",
+ "checked": "2026-12-27",
  "license": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",
  "credit": "Source: Gold Tally International, https://www.goldtallyinternational.com/guides/bajus-gold-price-history/",
  "rows": [
@@ -1538,6 +1538,31 @@
     }
    ],
    "note": "22K up Tk 1,575 from Tk 200,504 (22 Dec), per Prothom Alo. Effective Thursday, 24 Dec; no clock time reported (Dhaka Tribune: the pricing committee met at 9 am). Dhaka Tribune's per gram figures (22K Tk 17,325, 21K Tk 16,545, 18K Tk 14,215, traditional Tk 11,585) match Prothom Alo's per bhori figures; its headline Tk 1,526 and per bhori 22K Tk 202,137 do not, so Prothom Alo's figures are used. Silver unchanged."
+  },
+  {
+   "effective": "2026-12-27",
+   "k22": 200504,
+   "k21": 191523,
+   "k18": 164521,
+   "trad": 134078,
+   "sources": [
+    {
+     "publisher": "Bangla Tribune",
+     "title": "Gold price falls: how much a bhori? (in Bangla)",
+     "url": "https://www.banglatribune.com/business/990084/%E0%A6%95%E0%A6%AE%E0%A6%B2%E0%A7%8B-%E0%A6%B8%E0%A7%8B%E0%A6%A8%E0%A6%BE%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AE-%E0%A6%AD%E0%A6%B0%E0%A6%BF-%E0%A6%95%E0%A6%A4"
+    },
+    {
+     "publisher": "DesheBideshe",
+     "title": "Gold falls Tk 1,575 a bhori in the local market, silver unchanged (in Bangla)",
+     "url": "https://www.deshebideshe.com/466407/gold-price-per-bhori-in-the-domestic-market/"
+    },
+    {
+     "publisher": "Ajker Patrika",
+     "title": "Gold and silver prices fall in the local market (in Bangla)",
+     "url": "https://www.ajkerpatrika.com/business/ajp5jwysb7zed"
+    }
+   ],
+   "note": "22K down Tk 1,575 from Tk 202,079 (24 Dec), back to the 22 Dec rates. Effective Sunday, 27 Dec; no clock time reported (Ajker Patrika: the pricing committee met at 9 am). Bangla Tribune gives 22K Tk 200,504 a bhori and Tk 17,190 a gram, matching DesheBideshe's table (21K down Tk 1,458, 18K down Tk 1,283, traditional down Tk 1,049); Ajker Patrika prints 22K as Tk 200,500 with the same 21K, 18K and traditional rates. Silver unchanged."
   }
  ]
 }
