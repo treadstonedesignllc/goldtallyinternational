@@ -684,6 +684,27 @@ def _zakat_dated():
             + tbl(["Currency", "Nisab, 85 g", "Nisab, 87.48 g", "2.5% on 100 g of 22K"], rows, "Gold nisab in money at the dated spot price"))
 
 
+def _zakat_tola():
+    """Zakat due on one tola by karat (A03, task 202612231041): from the dated reference spot price when present,
+    otherwise from the labelled example price in figs.py."""
+    from registry import REF, money_ref
+    rows_k = (("24K", 0.999), ("22K", 0.9167), ("21K", 0.875), ("18K", 0.75))
+    if REF:
+        pg = REF["oz"] / 31.1034768
+        when = REF["updated"].strftime("%d %B %Y").lstrip("0")
+        intro = (f'<p>At the last reported spot price of {money_ref(REF["oz"], "USD", 0)} an ounce ({when}), one gram of pure gold was worth '
+                 f'{money_ref(pg, "USD")}. On that price, 2.5% of one tola comes to:</p>')
+        cell = lambda v: money_ref(v, "USD")
+        cap = "Zakat on one tola of gold at the dated spot price"
+    else:
+        pg = g()
+        intro = (f'<p>Using an <strong>example</strong> price of {money(pg)} per gram of pure gold, 2.5% of one tola comes to:</p>')
+        cell = money
+        cap = "Zakat on one tola of gold at an example price"
+    rows = [[k, f"{TOLA * f:.3f} g", f"{TOLA * f * 0.025:.4f} g", cell(TOLA * f * pg * 0.025)] for k, f in rows_k]
+    return intro + tbl(["Karat", "Pure gold in 1 tola", "Zakat in pure gold", "Zakat in US dollars"], rows, cap)
+
+
 def _zakat_faq_nisab():
     from registry import REF, money_ref
     base = ("85 grams of pure gold for many zakat bodies, or 87.48 grams (7.5 tola) for others; both come from the classical 20 mithqal. "
@@ -725,6 +746,10 @@ guide("zakat-on-gold-explained", "Zakat on Gold: Nisab, the 2.5% Rate and Jewell
 <li>Nisab: 85 g × {money(g())} = {money(zn)}. The holding is above it.</li>
 <li>Zakat: 2.5% × {money(zv)} = <strong>{money(zv * 0.025)}</strong>, or {zp * 0.025:.3f} g of pure gold if given in gold.</li></ol>
 <p>The same holding of 50 g of 22K gold (45.84 g pure) would fall below the gold nisab, so no zakat would be due on the gold alone. If you also hold cash, add it and compare the total with the nisab you follow.</p>
+<h2>How much zakat is due on one tola of gold?</h2>
+<p><strong>Zakat on one tola of gold is 2.5% of the value of the pure gold in it: 11.6638 grams × purity × the price of one gram of pure gold × 2.5%.</strong> For 22K gold that is 11.6638 × 91.67% = {TOLA * 0.9167:.3f} grams of pure gold, and 2.5% of it is {TOLA * 0.9167 * 0.025:.4f} grams of pure gold, or its value in money.</p>
+{_zakat_tola()}
+<p>This is the share of each tola once zakat is due. It is not a charge on one tola held alone: 1 tola of 24K gold holds about 11.65 grams of pure gold, far below the gold nisab of 85 grams, so a person who owns only that gold and follows the gold nisab owes nothing on it. Add up all your zakatable gold first and compare the total with the nisab you follow; if you also hold cash and use the silver nisab, a smaller total can be zakatable. For the figure in your currency on your zakat date, enter the weight in tola in the <a href="/tools/zakat-on-gold-calculator/">zakat on gold calculator</a>.</p>
 <h2>Which price to use</h2>
 <p>Use the market value of gold on the day your zakat falls due. Buyers' prices, which sit below melt value, are sometimes used by people who want the value they could actually realise. Both approaches are followed; the spot-based figure is the more common basis and the one Gold Tally International shows.</p>
 <h2>Paying in money or in gold</h2>
@@ -732,10 +757,9 @@ guide("zakat-on-gold-explained", "Zakat on Gold: Nisab, the 2.5% Rate and Jewell
 <p>For the method in order, from fixing your zakat date to recording the payment, read <a href="/guides/how-to-pay-zakat-on-gold-step-by-step/">how to pay zakat on gold step by step</a>. For a jeweller's stock held for sale, see <a href="/guides/how-to-pay-zakat-on-gold-business-stock/">zakat on jewellery shop stock</a>.</p>''',
       faqs=[("What is the nisab for gold?", _zakat_faq_nisab()),
             ("Is zakat due on gold jewellery I wear?", "Scholars differ. The Hanafi school says yes; the majority view in the other three Sunni schools is that jewellery for permissible personal use is exempt. Please ask a scholar you trust."),
-            ("Do I pay zakat on 22K gold by its full weight?", "No. Zakat is assessed on the pure gold content. Multiply the weight by 91.67% for 22K, 87.5% for 21K or 75% for 18K."),
             ("Should I use the gold or silver nisab?", "Both are followed. Many scholars recommend the silver nisab when gold is combined with cash and other assets. Gold Tally International lets you choose and shows the working for each."),
-            ("Is the gold nisab 85 grams or 87.48 grams?", "Both come from the classical 20 mithqal and both are widely used. Islamic Relief Worldwide and the National Zakat Foundation use 87.48 grams (7.5 tola); the Zakat Foundation of America uses 85 grams. It only matters for holdings between the two figures."),
-            ("How much 22K gold before zakat is due?", "92.72 grams of 22K gold holds 85 grams of pure gold, the gold nisab. For 21K it is 97.14 grams and for 18K 113.33 grams.")],
+            ("How much 22K gold before zakat is due?", "92.72 grams of 22K gold holds 85 grams of pure gold, the gold nisab. For 21K it is 97.14 grams and for 18K 113.33 grams."),
+            ("How much zakat is due on one tola of gold?", f"2.5% of the pure gold in it, once your total gold reaches the nisab: {TOLA * 0.999 * 0.025:.4f} g of pure gold for 1 tola of 24K, {TOLA * 0.9167 * 0.025:.4f} g for 22K, {TOLA * 0.875 * 0.025:.4f} g for 21K and {TOLA * 0.75 * 0.025:.4f} g for 18K. Multiply that by the price of one gram of pure gold on your zakat date to get the amount in money.")],
       tools=[("/tools/zakat-on-gold-calculator/", "Zakat on Gold calculator"), ("/tools/karat-purity-converter/", "Karat and Purity"), ("/tools/gold-unit-converter/", "Unit Converter")],
       keyfigs=[("Gold nisab", "85 g"), ("Silver nisab", "595 g"), ("Rate", "2.5%")],
       sources=[("Zakat Foundation of America: How do you calculate zakat on gold (85 g gold nisab, 595 g silver nisab, 2.5%, jewellery views)", "https://www.zakat.org/how-do-you-calculate-zakat-on-gold"),
@@ -746,7 +770,7 @@ guide("zakat-on-gold-explained", "Zakat on Gold: Nisab, the 2.5% Rate and Jewell
                ("Islamic Relief Australia: Nisab (85 g gold, 87.48 g as another opinion)", "https://islamicrelief.org.au/our-work/islamic-giving/nisab/"),
                ("Al Jazeera, 26 February 2026: How higher gold prices are affecting zakat calculations", "https://aljazeera.com/features/2026/2/26/how-higher-gold-prices-are-affecting-zakat-calculations-this-ramadan")],
       corrections=[("2026-12-09", "The page said most zakat organisations use 85 grams. That was not supported: Islamic Relief Worldwide, Islamic Relief Canada and the National Zakat Foundation use 87.48 grams, and the Zakat Foundation of America and Islamic Relief Australia use 85 grams. It now says both figures are widely used and names bodies on each side.")],
-      updated="2026-12-13")
+      updated="2026-12-27")
 
 # 7 ---------------------------------------------------------------
 def _dubai_india():

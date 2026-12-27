@@ -27,7 +27,7 @@ guide("zakat-on-silver", "Zakat on silver: 595 g nisab, 2.5% and examples", "Zak
 <h2>Only the pure silver counts</h2>
 <p>Islam Question and Answer (fatwa 193553) says zakat is due when the amount of pure gold or pure silver reaches the threshold, and that alloyed items are judged by the pure metal they contain. Silver jewellery, cutlery and coins are usually alloys, so multiply the weight by the fineness mark and divide by 1,000. A fineness mark of 925 means 925 parts of silver per 1,000.</p>
 {tbl(["Fineness mark", "Common name", "Silver content", "Pure silver in 100 g", "Weight needed to reach 595 g pure"], _grades, "Pure silver content by fineness and weight needed to reach the nisab")}
-<p>So you need about 643 grams of sterling silver, not 595, before the sterling alone reaches the nisab. Stones, enamel and non silver parts do not count. Weigh items on a scale that reads to at least one gram, and read the mark with the help of our <a href="/guides/gold-hallmarks-explained/">hallmarks guide</a>.</p>
+<p>So you need about 643 grams of sterling silver, not 595, before the sterling alone reaches the nisab. Stones, enamel and non silver parts do not count. Weigh items on a scale that reads to at least one gram, and read the mark with the help of our <a href="/guides/gold-hallmarks-explained/">hallmarks guide</a>. For the melt value of sterling pieces by weight, see <a href="/guides/sterling-silver-value/">how much sterling silver is worth</a>.</p>
 
 <h2>Worked example</h2>
 <p>All prices are <strong>examples</strong>. A household owns {_ster} g of sterling silver (tableware and jewellery not covered by the worn jewellery exemption, if they follow it) and a {_bar} g fine silver bar marked 999. They have held this amount for a lunar year.</p>
