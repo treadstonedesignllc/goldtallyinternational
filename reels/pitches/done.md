@@ -140,3 +140,4 @@
 - Thieves stole 483 Celtic gold coins in nine minutes (140.json, delivered 2026-12-27 slot 1)
 - A pharaoh's gold bracelet survived 3,000 years. Then it was melted (141.json, delivered 2026-12-27 slot 2)
 - Hallmarked 22K gold that was really about 20K (142.json, delivered 2026-12-27 slot 8)
+- IN PROGRESS 2026-12-27 slot 3: The gentleman robber who left poems (Black Bart)
