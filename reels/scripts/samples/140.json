@@ -1,1 +1,330 @@
-{}
+{
+ "id": "sample-140",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "music": "hype",
+ "title": "Thieves stole 483 Celtic gold coins in nine minutes",
+ "lesson": "In 1999 archaeologists digging near Manching in Bavaria found 483 Celtic gold coins from around 100 BC in a sack buried beneath building foundations, described as the biggest trove of Celtic gold found in the 20th century and possibly a tribal chief's war chest. They went on show in the town's Celtic and Roman Museum. On 22 November 2022, cables were cut at a nearby telecoms hub at 1:17 a.m., leaving the region without communications networks; the museum door was pried open at 1:26 a.m. and the thieves left at 1:35 a.m. No alarm was triggered and there was no overnight guard. Months later, police found lumps of gold on a suspect that appear to come from part of the treasure being melted down. In July 2025 a court in Ingolstadt convicted three men, with jail terms of up to 11 years. Most of the treasure is still missing.",
+ "surprise": "The thieves cut a region's communications cables first, then emptied the case in nine minutes without a single alarm; the gold found later appears to be melted coins, and most of the 483 are still missing.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "museum",
+   "wall": false,
+   "plain": true,
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.2,
+   "title": "483 gold coins, gone in nine minutes.",
+   "highlight": [
+    "483",
+    "nine"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "prop": {
+    "type": "celticcase",
+    "pos": "left",
+    "size": 580,
+    "left": 0,
+    "top": 500,
+    "stole_cue": "minutes.",
+    "nine_cue": "nine",
+    "alarm_cue": "alarm"
+   },
+   "sfx": [
+    {
+     "at": "Thieves",
+     "s": "whoosh"
+    },
+    {
+     "at": "stole",
+     "s": "impact"
+    },
+    {
+     "at": "nine",
+     "s": "riser"
+    },
+    {
+     "at": "alarm",
+     "s": "impact"
+    }
+   ],
+   "say": "Thieves stole 483 ancient gold coins in nine minutes. And no alarm rang!"
+  },
+  {
+   "type": "manching",
+   "mode": "ask",
+   "title": "How, with no alarm?",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "think",
+    "emote": "question"
+   },
+   "q_cue": "alarm",
+   "rewind_cue": "rewind.",
+   "sfx": [
+    {
+     "at": "alarm",
+     "s": "pop"
+    },
+    {
+     "at": "rewind.",
+     "s": "whoosh2"
+    }
+   ],
+   "say": "So how do you rob a museum without setting off a single alarm? Let's rewind."
+  },
+  {
+   "type": "manching",
+   "mode": "dig",
+   "title": "A sack under the floor",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "year_cue": "1999,",
+   "sack_cue": "sack",
+   "found_cue": "foundations.",
+   "n_cue": "483",
+   "cel_cue": "Celtic",
+   "bc_cue": "100",
+   "sfx": [
+    {
+     "at": "1999,",
+     "s": "impact"
+    },
+    {
+     "at": "sack",
+     "s": "riser"
+    },
+    {
+     "at": "foundations.",
+     "s": "pop"
+    },
+    {
+     "at": "483",
+     "s": "coin"
+    },
+    {
+     "at": "Celtic",
+     "s": "ding"
+    },
+    {
+     "at": "100",
+     "s": "pop"
+    }
+   ],
+   "say": "1999, Manching, Germany. Archaeologists dig up a sack buried under old building foundations. Inside: 483 Celtic gold coins from around 100 BC.",
+   "hold": 0.2
+  },
+  {
+   "type": "manching",
+   "mode": "chest",
+   "title": "Treasure on show",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "chest_cue": "war",
+   "museum_cue": "show",
+   "sfx": [
+    {
+     "at": "war",
+     "s": "ding"
+    },
+    {
+     "at": "show",
+     "s": "whoosh"
+    },
+    {
+     "at": "Museum.",
+     "s": "coin"
+    }
+   ],
+   "say": "Maybe a tribal chief's war chest! The coins go on show in the town's Celtic and Roman Museum.",
+   "hold": 0.2
+  },
+  {
+   "type": "manching",
+   "mode": "cables",
+   "title": "1:17 in the morning",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "explain"
+   },
+   "date_cue": "November",
+   "time_cue": "117",
+   "cut_cue": "cables",
+   "dark_cue": "dark.",
+   "sfx": [
+    {
+     "at": "November",
+     "s": "impact"
+    },
+    {
+     "at": "117",
+     "s": "ding"
+    },
+    {
+     "at": "cables",
+     "s": "whoosh"
+    },
+    {
+     "at": "dark.",
+     "s": "impact"
+    }
+   ],
+   "say": "Then, November 22, 2022. At 1:17 in the morning, cables are cut at a telecoms hub nearby. Communications across the region go dark.",
+   "hold": 0.2
+  },
+  {
+   "type": "manching",
+   "mode": "clock",
+   "title": "In and out",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "door_cue": "126",
+   "gone_cue": "135",
+   "nine_cue": "Nine",
+   "alarm_cue": "alarm.",
+   "guard_cue": "guard",
+   "sfx": [
+    {
+     "at": "126",
+     "s": "impact"
+    },
+    {
+     "at": "135",
+     "s": "whoosh2"
+    },
+    {
+     "at": "Nine",
+     "s": "riser"
+    },
+    {
+     "at": "alarm.",
+     "s": "pop"
+    },
+    {
+     "at": "guard",
+     "s": "pop"
+    }
+   ],
+   "say": "1:26, the museum door is pried open. 1:35, they're gone. Nine minutes. No alarm. No guard overnight.",
+   "hold": 0.3
+  },
+  {
+   "type": "manching",
+   "mode": "twist",
+   "title": "Here's the twist",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "lumps_cue": "lumps",
+   "melt_cue": "melted",
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "riser"
+    },
+    {
+     "at": "arrest",
+     "s": "impact"
+    },
+    {
+     "at": "lumps",
+     "s": "coin"
+    },
+    {
+     "at": "melted",
+     "s": "whoosh"
+    }
+   ],
+   "say": "Here's the twist. Months later, police arrest suspects. One is carrying lumps of gold that appear to be melted coins.",
+   "hold": 0.3
+  },
+  {
+   "type": "manching",
+   "mode": "payoff",
+   "title": "Where are the coins?",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer",
+    "emote": "idea"
+   },
+   "court_cue": "jailed",
+   "years_cue": "11",
+   "miss_cue": "missing.",
+   "history_cue": "history",
+   "sfx": [
+    {
+     "at": "jailed",
+     "s": "impact"
+    },
+    {
+     "at": "11",
+     "s": "ding"
+    },
+    {
+     "at": "missing.",
+     "s": "pop"
+    },
+    {
+     "at": "melted,",
+     "s": "whoosh"
+    },
+    {
+     "at": "history",
+     "s": "impact"
+    }
+   ],
+   "say": "In 2025, three men are jailed, for up to 11 years. But most of the coins are still missing. And once a coin is melted, its history is gone forever.",
+   "hold": 0.4
+  },
+  {
+   "type": "end",
+   "line": "483 coins, gone in nine minutes",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Thieves stole 483 ancient gold coins in nine minutes, and no alarm rang.\n\nIn 1999, archaeologists digging near Manching in Bavaria, Germany, found a sack buried beneath building foundations. Inside were 483 Celtic gold coins from around 100 BC, possibly a tribal chief's war chest. They went on show in the town's Celtic and Roman Museum.\n\nOn 22 November 2022, at 1:17 in the morning, cables were cut at a telecoms hub nearby, leaving the region without communications networks. At 1:26 the museum door was pried open. By 1:35 the thieves were gone. No alarm was triggered, and there was no overnight guard.\n\nThe twist: months later, police found lumps of gold on one suspect that appear to come from part of the treasure being melted down. In 2025 a court in Ingolstadt convicted three men, with jail terms of up to 11 years. Most of the coins are still missing.\n\nOnce an ancient coin is melted, its history is gone for good. What surprised you most? Tell us in the comments.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#truecrime",
+  "#heist",
+  "#history",
+  "#archaeology",
+  "#celtic"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-germany/?utm_source=instagram&utm_medium=social&utm_campaign=tally-manching-coins",
+ "sources": [
+  "CBS News (AP), '3 convicted in audacious theft of ancient gold coins from German museum', 29 Jul 2025 (opened 2026-12-27 via search then fetch): '483 Celtic coins discovered during a 1999 archaeological dig were stolen'; 'in the Bavarian town of Manching'; 'a Nov. 22, 2022, break-in at the Celtic and Roman Museum'; 'At 1:17 a.m., cables were cut at a telecoms hub nearby'; 'The museum's door was pried open at 1:26 a.m.'; thieves left at 1:35 a.m.; 'No alarms were triggered'; 'The museum did not have an overnight guard'; 'lumps of gold on one of the suspects when he was arrested that appear to have resulted from part of the treasure being melted down'; 'A court in the southern city of Ingolstadt convicted'; 'Most of the stolen treasure is still missing'; 'The coins dated to around 100 B.C.'. https://www.cbsnews.com/amp/news/theft-ancient-celtic-gold-coins-german-museum-conviction",
+  "NPR (AP), 'Gone in 9 minutes: How a Celtic gold heist unfolded in Germany', 24 Nov 2022 (opened 2026-12-27): 'It was found inside a sack buried beneath building foundations'; 'dating back to about 100 B.C.'; 'knocking out communications networks in the region'; 'there was no guard at the museum overnight'; the hoard might have been 'the war chest of a tribal chief'. https://www.npr.org/2022/11/24/1139145514/gone-in-9-minutes-how-a-celtic-gold-heist-unfolded-in-germany",
+  "PBS NewsHour (AP), 23 Nov 2022 (opened 2026-12-27): '483 Celtic coins and a lump of unworked gold'; 'discovered during an archeological dig near the present-day town of Manching in 1999'. https://www.pbs.org/newshour/amp/world/hundreds-of-ancient-gold-coins-stolen-from-german-museum-in-under-10-minutes-officials-say",
+  "Euronews, 29 Jul 2025 (opened 2026-12-27): '483 Celtic coins were taken'; 'in nine minutes without triggering an alarm'; three men given 'jail terms of up to 11 years'; 'Most of the stolen treasure is still missing'. https://www.euronews.com/2025/07/29/three-men-found-guilty-of-stealing-ancient-celtic-gold-coins-in-daring-heist-at-german-mus",
+  "Note: no value is given (live interest in the loot); suspects are not named. CBS gives sentences of 'four years and nine months to 11 years' and Euronews 'up to 11 years', so the reel says 'up to 11 years'. 'War chest' is the museum archaeologist's 'might have been', so the reel says 'Maybe'."
+ ]
+}

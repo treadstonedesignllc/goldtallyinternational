@@ -294,7 +294,7 @@ const S = R.scenes.map((sc, i) => {
     case "gauge": el = $('<div class="sc"><div class="kicker">' + esc(sc.label || "Gold Market Signal") + '</div><div class="gwrap"><svg viewBox="0 0 860 520"><defs><linearGradient id="ga" x1="0" x2="1"><stop offset="0" stop-color="#E0705F"/><stop offset=".5" stop-color="#C9A24B"/><stop offset="1" stop-color="#4FBF8B"/></linearGradient></defs><path d="M70 430 A360 360 0 0 1 790 430" fill="none" stroke="rgba(247,241,227,.10)" stroke-width="56" stroke-linecap="round"/><path class="garc" d="M70 430 A360 360 0 0 1 790 430" fill="none" stroke="url(#ga)" stroke-width="56" stroke-linecap="round" stroke-dasharray="1131" stroke-dashoffset="1131"/><g class="needle" style="transform-origin:430px 430px"><path d="M422 430 L430 120 L438 430 Z" fill="#F7F1E3"/><circle cx="430" cy="430" r="30" fill="#F0D48A"/></g><text x="70" y="512" fill="#B7AD98" font-size="28" font-family="Inter" text-anchor="middle">Bearish</text><text x="790" y="512" fill="#B7AD98" font-size="28" font-family="Inter" text-anchor="middle">Bullish</text></svg></div><div class="greading">' + esc(sc.reading) + '</div>' + (sc.score_text ? '<div class="gscore">' + esc(sc.score_text) + '</div>' : '') + '</div>'); break;
     case "breakdown": el = $('<div class="sc"><div class="title">' + esc(sc.title) + '</div>' + (sc.total ? '<div class="bdtotal">' + esc(sc.total) + '</div>' : '') + '<div class="bdbar">' + sc.parts.map(p => '<i class="bdseg" style="background:' + (p.color || "#C9A24B") + '"></i>').join("") + '</div>' + sc.parts.map(p => '<div class="bdrow"><i class="bdsw" style="background:' + (p.color || "#C9A24B") + '"></i><div><b>' + esc(p.label) + '</b>' + (p.note ? '<em>' + esc(p.note) + '</em>' : '') + '</div><span>0</span></div>').join("") + '</div>'); break;
     case "chain": el = $(chainHtml(sc)); break;
-    case "collide": case "earth": case "cube": case "wire": case "hammer": case "light": case "xray": case "versus": case "ageing": case "shield": case "flask": case "dig": case "scales": case "roots": case "leafzoom": case "treemap": case "route": case "rain": case "drop": case "words": case "balance": case "pie": case "family": case "atom": case "beam": case "thermo": case "scope": case "cup": case "statue": case "egg": case "foil": case "sea": case "lake": case "crown": case "core": case "quake": case "vault": case "varna": case "record": case "ransom": case "heist": case "hallmark": case "goldhat": case "rush": case "alloy": case "pyrite": case "edible": case "microbe": case "stool": case "fleece": case "reef": case "hoard": case "teeth": case "spike": case "erebus": case "bigcoin": case "brennus": case "liberty": case "trophy": case "raleigh": case "blanket": case "bactria": case "andes": case "noche": case "goldrock": case "filled": case "wash": case "peacock": case "strip": case "edward": case "manzikert": case "goldrec": case "greenring": case "alaric": case "davis": case "gate": case "echelon": case "plaza": case "fungus": case "rosegold": case "tara": case "goldene": case "goldcure": case "hoop": case "palme": case "tutcoffin": case "akan": case "softgold": case "rhino": case "goldtrain": case "alchemy": case "knox": case "youphone": case "grammy": case "ukmark": case "webb": case "edinburgh": case "salvage": case "nobel": case "wimbledon": case "lostring": case "ballon": case "fineness": case "skydagger": case "brinksmat": case "holycrown": case "hotring": case "ironcrown": case "klimt": case "shipgold": case "nickel": case "tinycoin": case "troy": case "olympia": case "tutbeard": case "springcore": case "finial": case "brex": case "blackmark": case "faraday": case "blood": case "saliera": case "owl": case "stamp925": case "hare": case "toilet": case "xrf": case "touchstone": case "kruger": case "riese": case "holter": case "czgold": case "magnet": case "broighter": case "fishbill": case "dentcrown": case "rillaton": case "itstar": case "chashitsu": case "louvre": case "fields": case "gpstamp": case "domus": case "fenn": case "dublin": el = $('<div class="sc"><div class="title">' + esc(sc.title) + '</div><div class="vis"></div></div>'); break;
+    case "collide": case "earth": case "cube": case "wire": case "hammer": case "light": case "xray": case "versus": case "ageing": case "shield": case "flask": case "dig": case "scales": case "roots": case "leafzoom": case "treemap": case "route": case "rain": case "drop": case "words": case "balance": case "pie": case "family": case "atom": case "beam": case "thermo": case "scope": case "cup": case "statue": case "egg": case "foil": case "sea": case "lake": case "crown": case "core": case "quake": case "vault": case "varna": case "record": case "ransom": case "heist": case "hallmark": case "goldhat": case "rush": case "alloy": case "pyrite": case "edible": case "microbe": case "stool": case "fleece": case "reef": case "hoard": case "teeth": case "spike": case "erebus": case "bigcoin": case "brennus": case "liberty": case "trophy": case "raleigh": case "blanket": case "bactria": case "andes": case "noche": case "goldrock": case "filled": case "wash": case "peacock": case "strip": case "edward": case "manzikert": case "goldrec": case "greenring": case "alaric": case "davis": case "gate": case "echelon": case "plaza": case "fungus": case "rosegold": case "tara": case "goldene": case "goldcure": case "hoop": case "palme": case "tutcoffin": case "akan": case "softgold": case "rhino": case "goldtrain": case "alchemy": case "knox": case "youphone": case "grammy": case "ukmark": case "webb": case "edinburgh": case "salvage": case "nobel": case "wimbledon": case "lostring": case "ballon": case "fineness": case "skydagger": case "brinksmat": case "holycrown": case "hotring": case "ironcrown": case "klimt": case "shipgold": case "nickel": case "tinycoin": case "troy": case "olympia": case "tutbeard": case "springcore": case "finial": case "brex": case "blackmark": case "faraday": case "blood": case "saliera": case "owl": case "stamp925": case "hare": case "toilet": case "xrf": case "touchstone": case "kruger": case "riese": case "holter": case "czgold": case "magnet": case "broighter": case "fishbill": case "dentcrown": case "rillaton": case "itstar": case "chashitsu": case "louvre": case "fields": case "gpstamp": case "domus": case "fenn": case "dublin": case "manching": el = $('<div class="sc"><div class="title">' + esc(sc.title) + '</div><div class="vis"></div></div>'); break;
     case "end": el = $('<div class="sc end"><img src="' + LOGO + '" alt=""><div class="line">' + esc(sc.line) + '</div><div class="url">' + esc(sc.url || "goldtallyinternational.com") + '</div><div class="cta">' + esc(sc.cta || "Follow for a new gold fact every day") + '</div></div>'); break;
     default: el = $('<div class="sc"><div class="statement">' + esc(sc.text || "") + '</div></div>');
   }
@@ -304,7 +304,7 @@ const S = R.scenes.map((sc, i) => {
   if (sc.with) { buddy = $('<div class="buddy"></div>'); stage.appendChild(buddy); }
   if (sc.type === "number") { const L = (String(sc.prefix || "") + String(Math.round(sc.value)) + String(sc.suffix || "")).length; if (L > 6) el.querySelector(".num").style.fontSize = Math.max(110, Math.round(196 * 6.5 / L)) + "px"; }
   const arts = [...el.querySelectorAll(".sart .m")];
-  const vis = ({ collide: () => buildCollide(el), earth: () => buildEarth(el, sc), cube: () => buildCube(el, sc), wire: () => buildWire(el, sc), hammer: () => buildHammer(el, sc), light: () => buildLight(el, sc), xray: () => buildXray(el, sc), versus: () => buildVersus(el, sc), ageing: () => buildAgeing(el, sc), shield: () => buildShield(el, sc), flask: () => buildFlask(el, sc), dig: () => buildDig(el, sc), scales: () => buildScales(el, sc), roots: () => buildRoots(el, sc), leafzoom: () => buildLeafZoom(el, sc), treemap: () => buildTreeMap(el, sc), route: () => buildRoute(el, sc), rain: () => buildRain(el, sc), drop: () => buildDrop(el, sc), words: () => buildWords(el, sc), balance: () => buildBalance(el, sc), pie: () => buildPie(el, sc), family: () => buildFamily(el, sc), atom: () => buildAtom(el, sc), beam: () => buildBeam(el, sc), thermo: () => buildThermo(el, sc), scope: () => buildScope(el, sc), cup: () => buildCup(el, sc), statue: () => buildStatue(el, sc), egg: () => buildEgg(el, sc), foil: () => buildFoil(el, sc), sea: () => buildSea(el, sc), lake: () => buildLake(el, sc), crown: () => buildCrown(el, sc), core: () => buildCore(el, sc), quake: () => buildQuake(el, sc), vault: () => buildVault(el, sc), varna: () => buildVarna(el, sc), record: () => buildRecord(el, sc), ransom: () => buildRansom(el, sc), heist: () => buildHeist(el, sc), hallmark: () => buildHallmark(el, sc), goldhat: () => buildGoldHat(el, sc), rush: () => buildRush(el, sc), alloy: () => buildAlloy(el, sc), pyrite: () => buildPyrite(el, sc), edible: () => buildEdible(el, sc), microbe: () => buildMicrobe(el, sc), stool: () => buildStool(el, sc), fleece: () => buildFleece(el, sc), reef: () => buildReef(el, sc), hoard: () => buildHoard(el, sc), teeth: () => buildTeeth(el, sc), spike: () => buildSpike(el, sc), erebus: () => buildErebus(el, sc), bigcoin: () => buildBigcoin(el, sc), brennus: () => buildBrennus(el, sc), liberty: () => buildLiberty(el, sc), trophy: () => buildTrophy(el, sc), raleigh: () => buildRaleigh(el, sc), blanket: () => buildBlanket(el, sc), bactria: () => buildBactria(el, sc), andes: () => buildAndes(el, sc), noche: () => buildNoche(el, sc), goldrock: () => buildGoldrock(el, sc), filled: () => buildFilled(el, sc), wash: () => buildWash(el, sc), peacock: () => buildPeacock(el, sc), strip: () => buildStrip(el, sc), edward: () => buildEdward(el, sc), manzikert: () => buildManzikert(el, sc), goldrec: () => buildGoldrec(el, sc), greenring: () => buildGreenring(el, sc), alaric: () => buildAlaric(el, sc), davis: () => buildDavis(el, sc), gate: () => buildGate(el, sc), echelon: () => buildEchelon(el, sc), plaza: () => buildPlaza(el, sc), fungus: () => buildFungus(el, sc), rosegold: () => buildRosegold(el, sc), tara: () => buildTara(el, sc), goldene: () => buildGoldene(el, sc), goldcure: () => buildGoldcure(el, sc), hoop: () => buildHoop(el, sc), palme: () => buildPalme(el, sc), tutcoffin: () => buildTutcoffin(el, sc), akan: () => buildAkan(el, sc), softgold: () => buildSoftgold(el, sc), rhino: () => buildRhino(el, sc), goldtrain: () => buildGoldtrain(el, sc), alchemy: () => buildAlchemy(el, sc), knox: () => buildKnox(el, sc), youphone: () => buildYouphone(el, sc), grammy: () => buildGrammy(el, sc), ukmark: () => buildUkmark(el, sc), webb: () => buildWebb(el, sc), edinburgh: () => buildEdinburgh(el, sc), salvage: () => buildSalvage(el, sc), nobel: () => buildNobel(el, sc), wimbledon: () => buildWimbledon(el, sc), hotring: () => buildHotring(el, sc), lostring: () => buildLostring(el, sc), ballon: () => buildBallon(el, sc), fineness: () => buildFineness(el, sc), skydagger: () => buildSkydagger(el, sc), brinksmat: () => buildBrinksmat(el, sc), holycrown: () => buildHolycrown(el, sc), ironcrown: () => buildIroncrown(el, sc), klimt: () => buildKlimt(el, sc), shipgold: () => buildShipgold(el, sc), nickel: () => buildNickel(el, sc), tinycoin: () => buildTinycoin(el, sc), troy: () => buildTroy(el, sc), olympia: () => buildOlympia(el, sc), tutbeard: () => buildTutbeard(el, sc), springcore: () => buildSpringcore(el, sc), finial: () => buildFinial(el, sc), brex: () => buildBrex(el, sc), blackmark: () => buildBlackmark(el, sc), faraday: () => buildFaraday(el, sc), blood: () => buildBlood(el, sc), saliera: () => buildSaliera(el, sc), owl: () => buildOwl(el, sc), stamp925: () => buildStamp925(el, sc), hare: () => buildHare(el, sc), toilet: () => buildToilet(el, sc), xrf: () => buildXrf(el, sc), touchstone: () => buildTouchstone(el, sc), kruger: () => buildKruger(el, sc), riese: () => buildRiese(el, sc), holter: () => buildHolter(el, sc), czgold: () => buildCzgold(el, sc), magnet: () => buildMagnet(el, sc), broighter: () => buildBroighter(el, sc), fishbill: () => buildFishbill(el, sc), dentcrown: () => buildDentcrown(el, sc), rillaton: () => buildRillaton(el, sc), itstar: () => buildItstar(el, sc), chashitsu: () => buildChashitsu(el, sc), dublin: () => buildDublin(el, sc), louvre: () => buildLouvre(el, sc), fields: () => buildFields(el, sc), gpstamp: () => buildGpstamp(el, sc), domus: () => buildDomus(el, sc), fenn: () => buildFenn(el, sc) })[sc.type]?.() || null;
+  const vis = ({ collide: () => buildCollide(el), earth: () => buildEarth(el, sc), cube: () => buildCube(el, sc), wire: () => buildWire(el, sc), hammer: () => buildHammer(el, sc), light: () => buildLight(el, sc), xray: () => buildXray(el, sc), versus: () => buildVersus(el, sc), ageing: () => buildAgeing(el, sc), shield: () => buildShield(el, sc), flask: () => buildFlask(el, sc), dig: () => buildDig(el, sc), scales: () => buildScales(el, sc), roots: () => buildRoots(el, sc), leafzoom: () => buildLeafZoom(el, sc), treemap: () => buildTreeMap(el, sc), route: () => buildRoute(el, sc), rain: () => buildRain(el, sc), drop: () => buildDrop(el, sc), words: () => buildWords(el, sc), balance: () => buildBalance(el, sc), pie: () => buildPie(el, sc), family: () => buildFamily(el, sc), atom: () => buildAtom(el, sc), beam: () => buildBeam(el, sc), thermo: () => buildThermo(el, sc), scope: () => buildScope(el, sc), cup: () => buildCup(el, sc), statue: () => buildStatue(el, sc), egg: () => buildEgg(el, sc), foil: () => buildFoil(el, sc), sea: () => buildSea(el, sc), lake: () => buildLake(el, sc), crown: () => buildCrown(el, sc), core: () => buildCore(el, sc), quake: () => buildQuake(el, sc), vault: () => buildVault(el, sc), varna: () => buildVarna(el, sc), record: () => buildRecord(el, sc), ransom: () => buildRansom(el, sc), heist: () => buildHeist(el, sc), hallmark: () => buildHallmark(el, sc), goldhat: () => buildGoldHat(el, sc), rush: () => buildRush(el, sc), alloy: () => buildAlloy(el, sc), pyrite: () => buildPyrite(el, sc), edible: () => buildEdible(el, sc), microbe: () => buildMicrobe(el, sc), stool: () => buildStool(el, sc), fleece: () => buildFleece(el, sc), reef: () => buildReef(el, sc), hoard: () => buildHoard(el, sc), teeth: () => buildTeeth(el, sc), spike: () => buildSpike(el, sc), erebus: () => buildErebus(el, sc), bigcoin: () => buildBigcoin(el, sc), brennus: () => buildBrennus(el, sc), liberty: () => buildLiberty(el, sc), trophy: () => buildTrophy(el, sc), raleigh: () => buildRaleigh(el, sc), blanket: () => buildBlanket(el, sc), bactria: () => buildBactria(el, sc), andes: () => buildAndes(el, sc), noche: () => buildNoche(el, sc), goldrock: () => buildGoldrock(el, sc), filled: () => buildFilled(el, sc), wash: () => buildWash(el, sc), peacock: () => buildPeacock(el, sc), strip: () => buildStrip(el, sc), edward: () => buildEdward(el, sc), manzikert: () => buildManzikert(el, sc), goldrec: () => buildGoldrec(el, sc), greenring: () => buildGreenring(el, sc), alaric: () => buildAlaric(el, sc), davis: () => buildDavis(el, sc), gate: () => buildGate(el, sc), echelon: () => buildEchelon(el, sc), plaza: () => buildPlaza(el, sc), fungus: () => buildFungus(el, sc), rosegold: () => buildRosegold(el, sc), tara: () => buildTara(el, sc), goldene: () => buildGoldene(el, sc), goldcure: () => buildGoldcure(el, sc), hoop: () => buildHoop(el, sc), palme: () => buildPalme(el, sc), tutcoffin: () => buildTutcoffin(el, sc), akan: () => buildAkan(el, sc), softgold: () => buildSoftgold(el, sc), rhino: () => buildRhino(el, sc), goldtrain: () => buildGoldtrain(el, sc), alchemy: () => buildAlchemy(el, sc), knox: () => buildKnox(el, sc), youphone: () => buildYouphone(el, sc), grammy: () => buildGrammy(el, sc), ukmark: () => buildUkmark(el, sc), webb: () => buildWebb(el, sc), edinburgh: () => buildEdinburgh(el, sc), salvage: () => buildSalvage(el, sc), nobel: () => buildNobel(el, sc), wimbledon: () => buildWimbledon(el, sc), hotring: () => buildHotring(el, sc), lostring: () => buildLostring(el, sc), ballon: () => buildBallon(el, sc), fineness: () => buildFineness(el, sc), skydagger: () => buildSkydagger(el, sc), brinksmat: () => buildBrinksmat(el, sc), holycrown: () => buildHolycrown(el, sc), ironcrown: () => buildIroncrown(el, sc), klimt: () => buildKlimt(el, sc), shipgold: () => buildShipgold(el, sc), nickel: () => buildNickel(el, sc), tinycoin: () => buildTinycoin(el, sc), troy: () => buildTroy(el, sc), olympia: () => buildOlympia(el, sc), tutbeard: () => buildTutbeard(el, sc), springcore: () => buildSpringcore(el, sc), finial: () => buildFinial(el, sc), brex: () => buildBrex(el, sc), blackmark: () => buildBlackmark(el, sc), faraday: () => buildFaraday(el, sc), blood: () => buildBlood(el, sc), saliera: () => buildSaliera(el, sc), owl: () => buildOwl(el, sc), stamp925: () => buildStamp925(el, sc), hare: () => buildHare(el, sc), toilet: () => buildToilet(el, sc), xrf: () => buildXrf(el, sc), touchstone: () => buildTouchstone(el, sc), kruger: () => buildKruger(el, sc), riese: () => buildRiese(el, sc), holter: () => buildHolter(el, sc), czgold: () => buildCzgold(el, sc), magnet: () => buildMagnet(el, sc), broighter: () => buildBroighter(el, sc), fishbill: () => buildFishbill(el, sc), dentcrown: () => buildDentcrown(el, sc), rillaton: () => buildRillaton(el, sc), itstar: () => buildItstar(el, sc), chashitsu: () => buildChashitsu(el, sc), dublin: () => buildDublin(el, sc), louvre: () => buildLouvre(el, sc), fields: () => buildFields(el, sc), gpstamp: () => buildGpstamp(el, sc), domus: () => buildDomus(el, sc), fenn: () => buildFenn(el, sc), manching: () => buildManching(el, sc) })[sc.type]?.() || null;
   const nodes = [...el.querySelectorAll(".node")], links = [...el.querySelectorAll(".link i")], cnote = el.querySelector(".chainnote");
   const segs = [...el.querySelectorAll(".bdseg")], bdrows = [...el.querySelectorAll(".bdrow")];
   if (sc.type === "breakdown") { const tot = sc.parts.reduce((n, p) => n + p.grams, 0), full = 936; let w = sc.parts.map(p => Math.max(22, p.grams / tot * full)); const over = w.reduce((a, b) => a + b, 0) - full; const big = w.indexOf(Math.max(...w)); w[big] -= over; sc._w = w; }
@@ -21978,6 +21978,262 @@ function drawHolycrown(o, sc, lt) {
   }
 }
 
+/* ---------- manching: the Celtic gold coins stolen from Manching, Bavaria, 22 November 2022 (140.json; CBS/AP 29 Jul 2025: 483 Celtic coins found in a 1999 dig, dated to around 100 B.C.; cables cut at a telecoms hub nearby at 1:17 a.m., leaving the region without communications networks; door pried open at 1:26 a.m., thieves left at 1:35 a.m.; no alarms triggered; no overnight guard; lumps of gold found on a suspect that appear to come from part of the treasure being melted down; court in Ingolstadt convicted three men; most of the treasure still missing. NPR/PBS (AP, Nov 2022): found inside a sack buried beneath building foundations; might have been "the war chest of a tribal chief"; Celtic and Roman Museum. Euronews 29 Jul 2025: nine minutes, jail terms of up to 11 years). Generic drawings only: plain coins, no real coin designs, thieves and suspects are faceless silhouettes, no names, nobody is shown hurt. modes: ask (silent alarm bell, red ? on q_cue, rewind icon on rewind_cue), dig (soil under foundation stones; year pill on year_cue; sack rises on sack_cue; coins spill and a 483 counter rolls on n_cue; around 100 BC pill on bc_cue), chest (open chest of coins; war chest? pill on chest_cue; museum front with the coins in a case slides in on museum_cue), cables (night town with lit windows and a mast; date pill on date_cue; 1:17 AM clock on time_cue; scissors snip the cable with sparks on cut_cue; windows and signal waves go dark and a NO SIGNAL pill pops on dark_cue), clock (digital clock 1:26 on door_cue as the door pries open; 1:35 on gone_cue as two silhouettes run off and the case turns to a dotted outline; 9 MIN on nine_cue; NO ALARM on alarm_cue; NO GUARD on guard_cue), twist (suspect silhouette; open hand with gold lumps on lumps_cue; a row of coins melts into lumps on melt_cue), payoff (gavel strikes on court_cue; 3 men, up to 11 years pill on years_cue; dotted coin outlines with ? on miss_cue; a coin melts and its 2,100 YEARS label is crossed out on history_cue) ---------- */
+function mcCoin(r) { // a small cup-shaped Celtic gold coin, plain (no design), radius r, centred at 0,0
+  return '<circle r="' + r + '" fill="#E3B54A" stroke="#7A5210" stroke-width="' + Math.max(2, r * .12).toFixed(1) + '"/>' +
+    '<ellipse cx="0" cy="' + (r * .18).toFixed(1) + '" rx="' + (r * .72).toFixed(1) + '" ry="' + (r * .58).toFixed(1) + '" fill="#B07D22" opacity=".55"/>' +
+    '<ellipse cx="' + (-r * .3).toFixed(1) + '" cy="' + (-r * .38).toFixed(1) + '" rx="' + (r * .38).toFixed(1) + '" ry="' + (r * .2).toFixed(1) + '" fill="#FFF0B8" opacity=".8"/>';
+}
+function mcLump(r, k) { // an irregular melted gold lump
+  const pts = [], m = 9;
+  for (let j = 0; j < m; j++) { const a = j / m * Math.PI * 2, rr = r * (.75 + .3 * Math.abs(Math.sin(j * 2.3 + k * 1.7))); pts.push([Math.cos(a) * rr, Math.sin(a) * rr * .7]); }
+  let d = "M" + pts[0][0].toFixed(1) + " " + pts[0][1].toFixed(1);
+  for (let j = 0; j < m; j++) { const p = pts[j], q = pts[(j + 1) % m]; d += " Q" + (p[0] * 1.12).toFixed(1) + " " + (p[1] * 1.12).toFixed(1) + " " + ((p[0] + q[0]) / 2).toFixed(1) + " " + ((p[1] + q[1]) / 2).toFixed(1); }
+  return '<path d="' + d + ' Z" fill="#E3B54A" stroke="#7A5210" stroke-width="4" stroke-linejoin="round"/><ellipse cx="' + (-r * .25).toFixed(1) + '" cy="' + (-r * .22).toFixed(1) + '" rx="' + (r * .32).toFixed(1) + '" ry="' + (r * .14).toFixed(1) + '" fill="#FFF0B8" opacity=".8"/>';
+}
+function mcPile(n, w, h, r, seed) { // a heap of coins, base centre at 0,0, roughly w wide and h tall
+  let out = "";
+  for (let k = 0; k < n; k++) { const u = (Math.sin(k * 12.9898 + seed) * 43758.5453) % 1, v = (Math.sin(k * 78.233 + seed) * 12345.678) % 1; const fu = Math.abs(u), fv = Math.abs(v); const y = -fv * h, half = w / 2 * (1 - fv * .8); const x = (fu * 2 - 1) * half; out += '<g transform="translate(' + x.toFixed(1) + ' ' + (y - r * .6).toFixed(1) + ')">' + mcCoin(r) + '</g>'; }
+  return out;
+}
+function mcBell(on) { // alarm bell, base centre at 0,0, about 200 wide
+  const f = on ? "#E5534B" : "#8C93A0", e = on ? "#8E2A24" : "#4A505C";
+  return '<rect x="-14" y="-200" width="28" height="30" rx="8" fill="' + e + '"/><circle cx="0" cy="-100" r="92" fill="' + f + '" stroke="' + e + '" stroke-width="8"/><circle cx="0" cy="-100" r="62" fill="none" stroke="' + e + '" stroke-width="6" opacity=".6"/><circle cx="0" cy="-100" r="16" fill="' + e + '"/><rect x="-60" y="-12" width="120" height="16" rx="8" fill="' + e + '"/>';
+}
+function mcSack() { // cloth sack, base centre at 0,0, about 180 wide, 200 tall
+  return '<path d="M-60 -170 Q-40 -150 -70 -120 Q-100 -40 -80 -10 Q0 10 80 -10 Q100 -40 70 -120 Q40 -150 60 -170 Q0 -150 -60 -170 Z" fill="#A88660" stroke="#5E4428" stroke-width="7" stroke-linejoin="round"/><path d="M-62 -140 Q0 -126 62 -140" stroke="#5E4428" stroke-width="8" fill="none"/><path d="M-30 -100 Q-20 -60 -40 -30 M30 -96 Q20 -60 34 -26" stroke="#7A5C3C" stroke-width="4" fill="none" opacity=".6"/>';
+}
+function mcMuseum() { // small plain museum front, base centre at 0,0, about 440 wide, 300 tall
+  return '<path d="M-240 -230 L0 -320 L240 -230 Z" fill="#C9BFA8" stroke="#6E6450" stroke-width="7" stroke-linejoin="round"/>' +
+    '<rect x="-220" y="-230" width="440" height="230" fill="#E9DFC8" stroke="#8A7E62" stroke-width="7"/>' +
+    [-180, -100, 100, 180].map(x => '<rect x="' + (x - 14) + '" y="-222" width="28" height="222" fill="#D5CAB0" stroke="#9C9074" stroke-width="3"/>').join("") +
+    '<rect class="mcdoor" x="-46" y="-150" width="92" height="150" fill="#5E3F22" stroke="#2E1E10" stroke-width="6"/><circle cx="30" cy="-74" r="7" fill="#F0C75A"/>';
+}
+function mcCase() { // glass case on a plinth with a heap of coins, base centre at 0,0, about 240 wide
+  return '<rect x="-110" y="-70" width="220" height="70" rx="6" fill="#2A2F3A" stroke="#151820" stroke-width="5"/>' +
+    '<g class="mccoins"><g transform="translate(0 -74)">' + mcPile(26, 170, 60, 15, 3) + '</g></g>' +
+    '<rect x="-100" y="-200" width="200" height="130" fill="#BFE0FF" fill-opacity=".18" stroke="#DDEEFF" stroke-width="5" opacity=".9"/><path d="M-80 -186 L-50 -186 M-80 -172 L-64 -172" stroke="#FFFFFF" stroke-width="5" opacity=".6"/>';
+}
+function mcClock(txt, fs) { return '<rect x="-150" y="-60" width="300" height="120" rx="20" fill="#151820" stroke="#F0C75A" stroke-width="6"/><text class="mct" x="0" y="26" text-anchor="middle" font-family="Inter" font-weight="900" font-size="' + (fs || 76) + '" fill="#FF5A4E">' + txt + '</text>'; }
+function mcSil(run) { // faceless dark silhouette, feet at 0,0, about 150 tall
+  return '<circle cx="0" cy="-130" r="24" fill="#0E1118"/><path d="M-32 -100 Q0 -112 32 -100 L36 -40 L-36 -40 Z" fill="#0E1118"/>' +
+    (run ? '<path d="M-14 -42 L-40 -4 M14 -42 L36 -2" stroke="#0E1118" stroke-width="20" stroke-linecap="round"/><path d="M-30 -92 L-58 -60 M30 -92 L56 -116" stroke="#0E1118" stroke-width="16" stroke-linecap="round"/>' : '<path d="M-16 -42 L-18 0 M16 -42 L18 0" stroke="#0E1118" stroke-width="22" stroke-linecap="round"/>');
+}
+function mcPut(g, x, y, k, r) { g.setAttribute("transform", "translate(" + x.toFixed(1) + " " + y.toFixed(1) + ")" + (r ? " rotate(" + r.toFixed(2) + ")" : "") + " scale(" + k.toFixed(3) + ")"); }
+function mcPop(g, q, x, y, base) { g.setAttribute("opacity", clamp(q * 1.6, 0, 1).toFixed(2)); mcPut(g, x, y, (base || 1) * (.4 + .6 * q), 0); }
+function buildManching(el, sc) {
+  const s = svgEl("svg", { viewBox: "0 0 936 700" }, el.querySelector(".vis"));
+  const n = "mc" + (window.KMC = (window.KMC || 0) + 1);
+  const o = { s, n, mode: sc.mode || "ask" };
+  s.innerHTML = '<defs><radialGradient id="mch' + n + '" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".8"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient><clipPath id="mcbox' + n + '"><rect x="0" y="0" width="936" height="700" rx="36"/></clipPath></defs>';
+  svgEl("rect", { x: 0, y: 0, width: 936, height: 700, rx: 36, fill: "#1C2232" }, s);
+  svgEl("rect", { x: 0, y: 0, width: 936, height: 700, rx: 36, fill: "none", stroke: "#F0C75A", "stroke-width": 4, opacity: .5 }, s);
+  const cl = svgEl("g", { "clip-path": "url(#mcbox" + n + ")" }, s); o.cl = cl;
+  const top = (txt) => { o.tTop = lakePill(s, 468, 66, 200, "#FFFFFF", "#1B120C", sc.top_label || txt, 40); };
+  const glow = (cx, cy, rx, ry) => svgEl("ellipse", { cx, cy, rx, ry, fill: "url(#mch" + n + ")", opacity: .45 }, cl);
+  const g = (html, parent, op) => { const e = svgEl("g", op == null ? {} : { opacity: op }, parent || cl); e.innerHTML = html; return e; };
+  const floor = () => svgEl("rect", { x: 0, y: 600, width: 936, height: 100, fill: "#151A26", opacity: .8 }, cl);
+  const dotted = (r) => '<circle r="' + r + '" fill="none" stroke="#F0C75A" stroke-width="5" stroke-dasharray="10 8"/><text y="' + (r * .4).toFixed(0) + '" text-anchor="middle" font-family="Inter" font-weight="900" font-size="' + (r * 1.1).toFixed(0) + '" fill="#F0C75A">?</text>';
+  if (o.mode === "ask") {
+    top(sc.top_text || "No alarm?");
+    floor(); o.glow = glow(360, 420, 260, 200);
+    o.bell = g(mcBell(false)); o.zz = g('<text x="0" y="0" font-family="Inter" font-weight="900" font-size="56" fill="#AAB2C0">z z z</text>', s, 0);
+    o.q = g('<text x="0" y="0" text-anchor="middle" font-family="Inter" font-weight="900" font-size="190" fill="#E5534B" stroke="#FFFFFF" stroke-width="6">?</text>', s, 0);
+    o.rw = g('<circle r="74" fill="#1F3A68" stroke="#F0C75A" stroke-width="6"/><path d="M-8 -32 L-8 32 L-54 0 Z M42 -32 L42 32 L-4 0 Z" fill="#FFFFFF"/>', s, 0);
+    o.tRw = lakePill(s, 700, 560, 160, "#F0C75A", "#1B120C", sc.rw_label || "rewind", 36);
+    return o;
+  }
+  if (o.mode === "dig") {
+    top(sc.top_text || "Manching, Germany, 1999");
+    svgEl("rect", { x: 0, y: 0, width: 936, height: 200, fill: "#33476E", opacity: .6 }, cl);
+    svgEl("rect", { x: 0, y: 200, width: 936, height: 500, fill: "#5E4026" }, cl);
+    for (let k = 0; k < 7; k++) svgEl("rect", { x: 20 + k * 130, y: 210, width: 118, height: 64, rx: 8, fill: "#8C8576", stroke: "#4A453C", "stroke-width": 5 }, cl);
+    o.tFound = lakePill(s, 760, 300, 200, "#1F3A68", "#FFE7A0", sc.found_label || "old foundations", 30);
+    [[90, 420], [820, 470], [200, 640], [720, 650], [470, 680]].forEach(p => svgEl("ellipse", { cx: p[0], cy: p[1], rx: 22, ry: 12, fill: "#4A3220" }, cl));
+    o.glow = glow(468, 480, 260, 170); o.glow.setAttribute("opacity", 0);
+    o.sack = g(mcSack());
+    o.coins = Array.from({ length: 22 }, (_, k) => { const e = g('<g>' + mcCoin(20) + '</g>', cl, 0); e._a = -Math.PI / 2 + (k / 21 - .5) * 2.6; e._d = 150 + (k % 5) * 34; return e; });
+    o.cnt = g('<rect x="-150" y="-62" width="300" height="124" rx="24" fill="#F0C75A" stroke="#5E3F0A" stroke-width="6"/><text class="mcn" x="0" y="30" text-anchor="middle" font-family="Inter" font-weight="900" font-size="84" fill="#1B120C">483</text>', s, 0);
+    o.cntT = o.cnt.querySelector(".mcn");
+    o.tCel = lakePill(s, 300, 640, 200, "#FFFFFF", "#1B120C", sc.cel_label || "Celtic gold coins", 34);
+    o.tBc = lakePill(s, 700, 640, 200, "#1F3A68", "#FFE7A0", sc.bc_label || "around 100 BC", 34);
+    return o;
+  }
+  if (o.mode === "chest") {
+    top(sc.top_text || "A chief's war chest?");
+    floor(); o.glow = glow(468, 420, 300, 200);
+    o.chest = g('<rect x="-170" y="-150" width="340" height="150" rx="14" fill="#7A4A22" stroke="#3E220C" stroke-width="8"/><path d="M-170 -100 L170 -100" stroke="#3E220C" stroke-width="6" opacity=".6"/><rect x="-24" y="-120" width="48" height="44" rx="6" fill="#F0C75A" stroke="#7A5210" stroke-width="4"/>' +
+      '<g transform="translate(0 -150)">' + mcPile(30, 300, 70, 18, 7) + '</g>');
+    o.tChest = lakePill(s, 468, 180, 200, "#F0C75A", "#1B120C", sc.chest_label || "war chest?", 40);
+    o.mus = g(mcMuseum(), cl, 0);
+    o.case = g(mcCase(), cl, 0);
+    o.tMus = lakePill(s, 468, 640, 200, "#1F3A68", "#FFE7A0", sc.mus_label || "Celtic and Roman Museum", 34);
+    o.sp = [[220, 260], [720, 260], [300, 520], [640, 520]].map(p => { const e = ebSparkle(cl, 18, "#FFFFFF"); e._x = p[0]; e._y = p[1]; return e; });
+    return o;
+  }
+  if (o.mode === "cables") {
+    top(sc.top_text || "22 November 2022");
+    svgEl("rect", { x: 0, y: 0, width: 936, height: 700, fill: "#0E1424" }, cl);
+    for (let k = 0; k < 30; k++) svgEl("circle", { cx: (k * 137) % 936, cy: 120 + (k * 53) % 200, r: 2.5, fill: "#FFFFFF", opacity: .6 }, cl);
+    o.wins = [];
+    [[90, 150, 190], [270, 130, 230], [620, 140, 210], [800, 160, 180]].forEach(h => {
+      const x = h[0], w = h[1], hh = h[2];
+      svgEl("path", { d: "M" + (x - w / 2 - 10) + " " + (620 - hh) + " L" + x + " " + (620 - hh - 70) + " L" + (x + w / 2 + 10) + " " + (620 - hh) + " Z", fill: "#3A2A30" }, cl);
+      svgEl("rect", { x: x - w / 2, y: 620 - hh, width: w, height: hh, fill: "#2A3040", stroke: "#151820", "stroke-width": 4 }, cl);
+      for (let r = 0; r < 2; r++) for (let c = 0; c < 2; c++) o.wins.push(svgEl("rect", { x: x - w / 2 + 20 + c * (w / 2 - 10), y: 620 - hh + 30 + r * 80, width: w / 2 - 40, height: 50, fill: "#FFD66B" }, cl));
+    });
+    svgEl("rect", { x: 0, y: 620, width: 936, height: 80, fill: "#151820" }, cl);
+    o.mast = g('<path d="M-40 0 L0 -330 L40 0 M-30 -80 L30 -80 M-22 -160 L22 -160 M-14 -240 L14 -240 M-30 -80 L22 -160 M30 -80 L-22 -160 M-22 -160 L14 -240 M22 -160 L-14 -240" stroke="#8C93A0" stroke-width="8" fill="none" stroke-linejoin="round"/><circle cy="-336" r="10" fill="#E5534B"/>');
+    mcPut(o.mast, 450, 620, 1, 0);
+    o.waves = g([1, 2, 3].map(k => '<path d="M' + (-30 * k) + ' ' + (-20 * k) + ' Q0 ' + (-44 * k) + ' ' + (30 * k) + ' ' + (-20 * k) + '" stroke="#7FD4FF" stroke-width="8" fill="none" stroke-linecap="round"/>').join(""));
+    mcPut(o.waves, 450, 270, 1, 0);
+    o.cable = svgEl("path", { d: "M450 610 Q520 650 600 640 Q700 630 936 650", stroke: "#2A2F3A", "stroke-width": 12, fill: "none" }, cl);
+    o.cableHi = svgEl("path", { d: "M450 610 Q520 650 600 640 Q700 630 936 650", stroke: "#7FD4FF", "stroke-width": 4, fill: "none", opacity: .7 }, cl);
+    o.sc = g('<g transform="rotate(-20)"><circle cx="-26" cy="40" r="20" fill="none" stroke="#E5534B" stroke-width="10"/><circle cx="26" cy="40" r="20" fill="none" stroke="#E5534B" stroke-width="10"/><path class="mcb1" d="M-14 22 L18 -60" stroke="#C9CED6" stroke-width="12" stroke-linecap="round"/><path class="mcb2" d="M14 22 L-18 -60" stroke="#C9CED6" stroke-width="12" stroke-linecap="round"/></g>', s, 0);
+    o.spk = Array.from({ length: 8 }, () => svgEl("circle", { r: 6, fill: "#FFE27A", opacity: 0 }, s));
+    o.clk = g(mcClock("1:17 AM", 62), s, 0);
+    o.tDark = lakePill(s, 300, 560, 200, "#E5534B", "#FFFFFF", sc.dark_label || "NO SIGNAL", 36);
+    return o;
+  }
+  if (o.mode === "clock") {
+    top(sc.top_text || "Nine minutes");
+    svgEl("rect", { x: 0, y: 0, width: 936, height: 700, fill: "#141B2C" }, cl);
+    svgEl("rect", { x: 0, y: 610, width: 936, height: 90, fill: "#0E1118" }, cl);
+    o.mus = g(mcMuseum()); mcPut(o.mus, 250, 612, .85, 0);
+    o.door = o.mus.querySelector(".mcdoor");
+    o.dlight = svgEl("rect", { x: 250 - 39, y: 612 - 127, width: 78, height: 127, fill: "#FFD66B", opacity: 0 }, cl);
+    o.case = g(mcCase(), cl, 0); o.dot = g('<g transform="translate(0 -130)">' + dotted(70) + '</g>', cl, 0);
+    o.th = [g(mcSil(true), cl, 0), g(mcSil(true), cl, 0)];
+    o.clk = g(mcClock("1:26"), s, 0); o.clkT = o.clk.querySelector(".mct");
+    o.nine = g('<circle r="92" fill="#F0C75A" stroke="#5E3F0A" stroke-width="7"/><text y="10" text-anchor="middle" font-family="Inter" font-weight="900" font-size="80" fill="#1B120C">9</text><text y="56" text-anchor="middle" font-family="Inter" font-weight="900" font-size="34" fill="#1B120C">MIN</text>', s, 0);
+    o.tAl = lakePill(s, 790, 420, 220, "#E5534B", "#FFFFFF", sc.alarm_label || "NO ALARM", 36);
+    o.tGu = lakePill(s, 790, 520, 220, "#E5534B", "#FFFFFF", sc.guard_label || "NO GUARD", 36);
+    return o;
+  }
+  if (o.mode === "twist") {
+    top(sc.top_text || "Months later");
+    floor(); o.glow = glow(560, 360, 240, 180); o.glow.setAttribute("opacity", 0);
+    o.spot = svgEl("ellipse", { cx: 200, cy: 420, rx: 170, ry: 240, fill: "#5A6E96", opacity: .55 }, cl); o.sil = g(mcSil(false)); mcPut(o.sil, 200, 600, 2.4, 0);
+    o.hand = g('<path d="M-90 0 Q-100 -40 -60 -50 L60 -50 Q100 -40 90 0 Q60 30 0 30 Q-60 30 -90 0 Z" fill="#E8C9A8" stroke="#7A5A3A" stroke-width="6"/>' +
+      [[-40, -62, 30, 1], [10, -70, 34, 2], [52, -58, 26, 3], [-10, -94, 24, 4]].map(p => '<g transform="translate(' + p[0] + ' ' + p[1] + ')">' + mcLump(p[2], p[3]) + '</g>').join(""), cl, 0);
+    o.tLump = lakePill(s, 560, 180, 200, "#F0C75A", "#1B120C", sc.lump_label || "lumps of gold", 38);
+    o.row = Array.from({ length: 4 }, (_, k) => { const c = g('<g>' + mcCoin(40) + '</g>'), l = g('<g>' + mcLump(44, k) + '</g>', cl, 0); c._x = l._x = 120 + k * 230; return [c, l]; });
+    o.heat = Array.from({ length: 4 }, (_, k) => g('<path d="M-20 0 Q-30 -20 -18 -40 Q-6 -60 -16 -80 M20 0 Q10 -20 22 -40 Q34 -60 24 -80" stroke="#FF8A3D" stroke-width="7" fill="none" stroke-linecap="round"/>', cl, 0));
+    o.tMelt = lakePill(s, 468, 640, 200, "#E5534B", "#FFFFFF", sc.melt_label || "melted coins?", 36);
+    return o;
+  }
+  // payoff
+  top(sc.top_text || "Ingolstadt, 2025");
+  floor();
+  o.gav = g('<g class="mchd"><rect x="-200" y="-14" width="200" height="28" rx="12" fill="#8C5A2C" stroke="#3E220C" stroke-width="6"/><rect x="-250" y="-70" width="90" height="140" rx="20" fill="#7A4A22" stroke="#3E220C" stroke-width="7"/><rect x="-250" y="-20" width="90" height="16" fill="#F0C75A" opacity=".8"/></g>');
+  o.block = g('<rect x="-110" y="-30" width="220" height="40" rx="10" fill="#5E3A1A" stroke="#2E1E10" stroke-width="6"/>');
+  mcPut(o.block, 195, 380, 1, 0);
+  o.tYrs = lakePill(s, 260, 470, 260, "#1F3A68", "#FFE7A0", sc.years_label || "3 men, up to 11 years", 34);
+  o.dots = Array.from({ length: 5 }, (_, k) => { const e = g(dotted(44), cl, 0); e._x = 560 + (k % 3) * 120 + (k > 2 ? 60 : 0); e._y = 250 + (k > 2 ? 130 : 0); return e; });
+  o.tMiss = lakePill(s, 680, 470, 220, "#E5534B", "#FFFFFF", sc.miss_label || "STILL MISSING", 36);
+  o.coin = g('<g>' + mcCoin(56) + '</g>'); o.lump = g('<g>' + mcLump(60, 2) + '</g>', cl, 0);
+  o.tHist = g('<rect x="-170" y="-36" width="340" height="72" rx="36" fill="#FFFFFF"/><text x="0" y="13" text-anchor="middle" font-family="Inter" font-weight="900" font-size="36" fill="#1B120C">' + esc(sc.hist_label || "2,100 YEARS") + '</text><path class="mcx" d="M-160 0 L160 0" stroke="#E5534B" stroke-width="10" stroke-linecap="round"/>', s, 0);
+  o.x = o.tHist.querySelector(".mcx");
+  return o;
+}
+function drawManching(o, sc, lt) {
+  if (o.tTop) popIn(o.tTop, eb(prog(lt, cueT(sc, sc.top_cue, .02), .35)), 468, 66);
+  const bob = (a) => (a || 4) * Math.sin(lt * 2.2);
+  if (o.mode === "ask") {
+    const q0 = cueT(sc, sc.q_cue || "alarm", 1), r0 = cueT(sc, sc.rewind_cue || "rewind", q0 + 1.2);
+    o.glow.setAttribute("opacity", (.3 + .1 * Math.sin(lt * 3)).toFixed(2));
+    mcPut(o.bell, 360, 560 + bob(2), 1.3, 0);
+    o.zz.setAttribute("opacity", (.6 + .3 * Math.sin(lt * 3)).toFixed(2)); mcPut(o.zz, 470, 260 - 10 * Math.sin(lt * 1.5), 1, -8);
+    const q = eb(prog(lt, q0 - .2, .45)); mcPop(o.q, q, 690, 330 + 6 * Math.sin(lt * 4), 1);
+    const w = eb(prog(lt, r0 - .2, .4)); o.rw.setAttribute("opacity", clamp(w * 1.6, 0, 1).toFixed(2)); mcPut(o.rw, 700, 450, (.3 + .7 * w) * (1 + .05 * Math.sin(lt * 8)), -360 * eo(prog(lt, r0, .8)));
+    popIn(o.tRw, eb(prog(lt, r0 + .1, .4)), 700, 560);
+    if (w > .05) o.q.setAttribute("opacity", (1 - clamp(w * 1.5, 0, 1)).toFixed(2));
+    return;
+  }
+  if (o.mode === "dig") {
+    const y0 = cueT(sc, sc.year_cue || "1999", .05), s0 = cueT(sc, sc.sack_cue || "sack", y0 + 1.2), f0 = cueT(sc, sc.found_cue || "foundations", s0 + .6), n0 = cueT(sc, sc.n_cue || "483", f0 + 1), c0 = cueT(sc, sc.cel_cue || "Celtic", n0 + .5), b0 = cueT(sc, sc.bc_cue || "100", c0 + 1);
+    if (o.tTop) popIn(o.tTop, eb(prog(lt, y0 - .1, .4)), 468, 66);
+    const sq = eo(prog(lt, s0 - .2, .6)), oq = eo(prog(lt, n0 - .2, .5));
+    mcPut(o.sack, 468, 640 - 140 * sq + (sq >= 1 ? bob(3) : 0), 1, 3 * Math.sin(lt * 2) * sq);
+    o.sack.style.opacity = 1 - .35 * oq;
+    popIn(o.tFound, eb(prog(lt, f0 - .1, .4)), 760, 300);
+    o.glow.setAttribute("opacity", (oq * (.45 + .1 * Math.sin(lt * 3))).toFixed(2));
+    o.coins.forEach((c, k) => { const q = eo(prog(lt, n0 - .15 + k * .03, .5)); c.setAttribute("opacity", clamp(q * 2, 0, 1).toFixed(2)); mcPut(c, 468 + Math.cos(c._a) * c._d * q, 430 + Math.sin(c._a) * c._d * .8 * q + 40 * q * q, .6 + .4 * q, 0); });
+    const cq = eb(prog(lt, n0 - .1, .4)); mcPop(o.cnt, cq, 468, 160, 1);
+    o.cntT.textContent = String(Math.round(483 * clamp(prog(lt, n0 - .1, .7), 0, 1)));
+    popIn(o.tCel, eb(prog(lt, c0 - .1, .4)), 300, 640);
+    popIn(o.tBc, eb(prog(lt, b0 - .2, .4)), 700, 640);
+    return;
+  }
+  if (o.mode === "chest") {
+    const c0 = cueT(sc, sc.chest_cue || "war", .5), m0 = cueT(sc, sc.museum_cue || "show", c0 + 1.5);
+    const mq = eo(prog(lt, m0 - .2, .6));
+    o.glow.setAttribute("opacity", ((.35 + .1 * Math.sin(lt * 3)) * (1 - .5 * mq)).toFixed(2));
+    mcPut(o.chest, 468 - 820 * mq, 560 + bob(2), 1.1, 0);
+    popIn(o.tChest, eb(prog(lt, c0 - .1, .4)) * (1 - mq), 468, 180);
+    o.mus.setAttribute("opacity", mq.toFixed(2)); mcPut(o.mus, 340 + 400 * (1 - mq), 600, 1.05, 0);
+    o.case.setAttribute("opacity", mq.toFixed(2)); mcPut(o.case, 720 + 400 * (1 - mq), 600 + bob(2), 1.05, 0);
+    popIn(o.tMus, eb(prog(lt, m0 + .3, .4)), 468, 640);
+    lvSpark(o.sp, lt, c0);
+    return;
+  }
+  if (o.mode === "cables") {
+    const d0 = cueT(sc, sc.date_cue || "November", .1), t0 = cueT(sc, sc.time_cue || "117", d0 + 1.2), c0 = cueT(sc, sc.cut_cue || "cables", t0 + 1), k0 = cueT(sc, sc.dark_cue || "dark", c0 + 1.5);
+    if (o.tTop) popIn(o.tTop, eb(prog(lt, d0 - .1, .4)), 468, 66);
+    const kq = eo(prog(lt, k0 - .15, .35));
+    o.wins.forEach((w, j) => { const q = eo(prog(lt, k0 - .2 + (j % 5) * .06, .25)); w.setAttribute("opacity", ((1 - q) * (.85 + .1 * Math.sin(lt * 2 + j)) + .05).toFixed(2)); });
+    o.waves.setAttribute("opacity", ((1 - kq) * (.5 + .5 * Math.abs(Math.sin(lt * 3)))).toFixed(2));
+    const tq = eb(prog(lt, t0 - .15, .4)); mcPop(o.clk, tq, 720, 200, .9);
+    const sq = eb(prog(lt, c0 - .5, .4)), snip = clamp(prog(lt, c0 - .05, .2), 0, 1);
+    o.sc.setAttribute("opacity", (clamp(sq * 1.6, 0, 1) * (1 - eo(prog(lt, Math.max(c0 + 1, k0 - .3), .4)))).toFixed(2)); mcPut(o.sc, 600, 580, 1, 0);
+    const ang = 14 * (1 - snip) * (snip < 1 ? 1 : 0);
+    o.sc.querySelector(".mcb1").setAttribute("transform", "rotate(" + (ang + (snip >= 1 ? 0 : 0)) + " 0 22)"); o.sc.querySelector(".mcb2").setAttribute("transform", "rotate(" + (-ang) + " 0 22)");
+    o.cableHi.setAttribute("opacity", (lt > c0 ? 0 : .7).toFixed(2));
+    o.cable.setAttribute("stroke-dasharray", lt > c0 ? "155 30 2000" : "none");
+    o.spk.forEach((p, j) => { const q = prog(lt, c0 + j * .02, .5); const on = q > 0 && q < 1; p.setAttribute("opacity", on ? (1 - q).toFixed(2) : 0); p.setAttribute("cx", (600 + Math.cos(j * .8) * 80 * q).toFixed(1)); p.setAttribute("cy", (640 - Math.abs(Math.sin(j * .8)) * 90 * q).toFixed(1)); });
+    popIn(o.tDark, eb(prog(lt, k0, .4)), 300, 560);
+    return;
+  }
+  if (o.mode === "clock") {
+    const d0 = cueT(sc, sc.door_cue || "126", .2), g0 = cueT(sc, sc.gone_cue || "135", d0 + 1.8), n0 = cueT(sc, sc.nine_cue || "nine", g0 + 1), a0 = cueT(sc, sc.alarm_cue || "alarm", n0 + .8), u0 = cueT(sc, sc.guard_cue || "guard", a0 + .8);
+    const cq = eb(prog(lt, d0 - .3, .4)); mcPop(o.clk, cq, 700, 210, .95);
+    o.clkT.textContent = lt < g0 - .1 ? "1:26" : "1:35";
+    if (lt > g0 - .1 && lt < g0 + .3) mcPut(o.clk, 700, 210, .95 * (1 + .12 * Math.sin(prog(lt, g0 - .1, .4) * Math.PI)), 0);
+    const dq = eo(prog(lt, d0 - .05, .3)); o.door.setAttribute("transform", "skewY(" + (-12 * dq).toFixed(1) + ")"); o.dlight.setAttribute("opacity", (dq * (.6 + .2 * Math.sin(lt * 9)) * (1 - eo(prog(lt, g0 + 1.5, .5)))).toFixed(2));
+    const iq = eb(prog(lt, d0 + .3, .4)), gq = eo(prog(lt, g0 - .1, .35));
+    o.case.setAttribute("opacity", (clamp(iq * 1.6, 0, 1) * (1 - gq)).toFixed(2)); mcPut(o.case, 560, 612, .8, 0);
+    o.dot.setAttribute("opacity", gq.toFixed(2)); mcPut(o.dot, 560, 612, .8, 0);
+    o.th.forEach((t, k) => { const q = prog(lt, g0 - .1 + k * .2, 1.6); const on = q > 0 && q < 1; t.setAttribute("opacity", on ? 1 : 0); mcPut(t, 250 - 30 * k - 470 * q, 612 - 6 * Math.abs(Math.sin(lt * 14 + k)), 1, -6); });
+    const nq = eb(prog(lt, n0 - .15, .4)); mcPop(o.nine, nq, 720, 210, 1); if (lt > n0 - .15) o.clk.setAttribute("opacity", (1 - clamp(nq * 4, 0, 1)).toFixed(2));
+    popIn(o.tAl, eb(prog(lt, a0 - .1, .4)), 790, 420);
+    popIn(o.tGu, eb(prog(lt, u0 - .1, .4)), 790, 520);
+    return;
+  }
+  if (o.mode === "twist") {
+    const l0 = cueT(sc, sc.lumps_cue || "lumps", 1.5), m0 = cueT(sc, sc.melt_cue || "melted", l0 + 1.2);
+    const lq = eb(prog(lt, l0 - .2, .45)), mq = eo(prog(lt, m0 - .4, .5));
+    o.sil.setAttribute("opacity", (1 - mq).toFixed(2)); o.spot.setAttribute("opacity", (.55 * (1 - mq)).toFixed(2));
+    o.glow.setAttribute("opacity", (clamp(lq, 0, 1) * (1 - mq) * (.45 + .1 * Math.sin(lt * 3))).toFixed(2));
+    o.hand.setAttribute("opacity", (clamp(lq * 1.6, 0, 1) * (1 - mq)).toFixed(2)); mcPut(o.hand, 560, 400 + bob(3), 1.6 * (.5 + .5 * lq), 0);
+    popIn(o.tLump, eb(prog(lt, l0, .4)) * (1 - mq), 560, 180);
+    o.row.forEach((p, k) => { const q = eo(prog(lt, m0 + .1 + k * .15, .6)), a = mq; p[0].setAttribute("opacity", (a * (1 - q)).toFixed(2)); mcPut(p[0], p[0]._x, 380 + 30 * q, 1, 0); p[0].setAttribute("transform", p[0].getAttribute("transform") + " scale(1 " + (1 - .6 * q).toFixed(3) + ")"); p[1].setAttribute("opacity", (a * q).toFixed(2)); mcPut(p[1], p[1]._x, 410, .6 + .4 * q, 0); const h = o.heat[k]; h.setAttribute("opacity", (a * (q > 0 && q < 1 ? 1 : (q >= 1 ? .35 : 0)) * (.6 + .4 * Math.sin(lt * 8 + k))).toFixed(2)); mcPut(h, p[0]._x, 320 - 10 * Math.sin(lt * 4 + k), 1, 0); });
+    popIn(o.tMelt, eb(prog(lt, m0 + .4, .4)), 468, 640);
+    return;
+  }
+  const c0 = cueT(sc, sc.court_cue || "jailed", .8), y0 = cueT(sc, sc.years_cue || "11", c0 + .8), s0 = cueT(sc, sc.miss_cue || "missing", y0 + 1.2), h0 = cueT(sc, sc.history_cue || "history", s0 + 2);
+  const w0 = cueT(sc, sc.once_cue || "once", h0 - 1.2), hq = eo(prog(lt, w0 - .15, .4));
+  const sw = prog(lt, c0 - .35, .3), hit = lt > c0 - .05 && lt < c0 + .25 ? Math.sin(prog(lt, c0 - .05, .3) * Math.PI) : 0;
+  mcPut(o.gav, 400, 270, 1, 40 - 40 * clamp(sw, 0, 1) + 6 * hit);
+  [o.gav, o.block].forEach(e => e.style.opacity = 1 - hq);
+  popIn(o.tYrs, eb(prog(lt, y0 - .2, .4)) * (1 - hq), 260, 470);
+  o.dots.forEach((d, k) => { const q = eb(prog(lt, s0 - .3 + k * .07, .35)); d.setAttribute("opacity", (clamp(q * 1.6, 0, 1) * (1 - hq)).toFixed(2)); mcPut(d, d._x, d._y + bob(3), .4 + .6 * q, 0); });
+  popIn(o.tMiss, eb(prog(lt, s0, .4)) * (1 - hq), 680, 470);
+  const mq = eo(prog(lt, cueT(sc, sc.melt_cue || "melted", h0 - .5) - .1, .6));
+  o.coin.setAttribute("opacity", (hq * (1 - mq)).toFixed(2)); mcPut(o.coin, 468, 360 + 30 * mq, 2.2, 0);
+  o.lump.setAttribute("opacity", (hq * mq).toFixed(2)); mcPut(o.lump, 468, 390, 1.4 + .6 * mq, 0);
+  const tq = eb(prog(lt, w0, .4)); mcPop(o.tHist, tq, 468, 180, 1);
+  const xq = clamp(prog(lt, h0 + .1, .3), 0, 1); o.x.setAttribute("d", "M-160 0 L" + (-160 + 320 * xq).toFixed(1) + " 0"); o.x.setAttribute("opacity", xq > 0 ? 1 : 0);
+}
 /* ---------- dublin: the Irish Crown Jewels, Dublin Castle, 1907 (139.json; National Archives of Ireland, Crown Jewels topic: kept in the Office of Arms in the Bedford Tower, Dublin Castle; star of Brazilian diamonds with eight points, a central shamrock of emeralds and a cross of rubies; the strong-room door was too low and too narrow to admit the safe, so the safe was placed in the Library; on Saturday 6 July the messenger found the safe unlocked and the boxes empty; the safe had not been forced and no duplicate keys were used; the only keys, two, were held by Vicars; his services were no longer required; a reward of £1,000 remains unclaimed. Dublin Castle (the theft of the Irish Crown Jewels): missing on 6 July 1907; five gold jewel-encrusted collars; two keys, both in Vicars' keeping; Vicars lost his post; never recovered. Wikipedia: four days before the visit of King Edward VII; never solved, never recovered. Irish Times, 3 Jan 2008: the safe returned to Dublin Castle, Garda Museum, last month). Generic drawings only (characters.js dbStarSvg, dbSafeSvg, dbBoxSvg, dbKeysSvg, dbKeeperSvg, dbCollarSvg): no real likeness, the keeper is a faceless silhouette, no suspect is named or shown. modes: ask (closed safe; red ? on who_cue; 1907 calendar on year_cue), jewels (Dublin Castle, 1907 pill on castle_cue; star spins in on star_cue; Brazilian diamonds on dia_cue with sparkles; emerald shamrock glows on em_cue; ruby cross glows on ruby_cue; five gold collars pop on col_cue), door (safe slides toward a low, narrow strong-room door and bumps it on big_cue: shake, red X, TOO BIG; on lib_cue bookshelves fade in, the door fades out, the safe settles in the library and a LIBRARY pill pops), empty (calendar 6 JULY 1907 on date_cue; the safe door swings open on open_cue; inside, two open empty cases and a dotted star outline; EMPTY stamp on empty_cue), keys (padlock with a green NOT FORCED pill on force_cue; a ring of two keys swings in on keys_cue with a 2 keys pill; a faceless keeper silhouette rises on man_cue and the keys float to him; name pill on name_cue), after (keeper silhouette; LOST HIS POST stamp on post_cue; reward poster pops on reward_cue; UNCLAIMED stamp on claim_cue), payoff (the safe slides in with a back in Dublin Castle pill and a 2007 tag on back_cue; a dotted star outline with ? on jewels_cue; NEVER FOUND on never_cue) ---------- */
 function dbCal(top, big, sub) {
   return '<rect x="-120" y="-130" width="240" height="260" rx="22" fill="#FFFFFF" stroke="#1B120C" stroke-width="6"/><path d="M-120 -60 L-120 -108 Q-120 -130 -98 -130 L98 -130 Q120 -130 120 -108 L120 -60 Z" fill="#1F7A4A"/>' +
@@ -26563,6 +26819,16 @@ function render(t) {
         if (dt) dt.setAttribute("opacity", (gq * (.75 + .25 * Math.sin(lt * 5))).toFixed(2));
         if (ca) { const q = eb(prog(lt, f0 - .05, .35)); ca.setAttribute("opacity", (clamp(q * 1.6, 0, 1) * (1 - gq)).toFixed(2)); ca.setAttribute("transform", "translate(200 39) rotate(" + (-3 + 2 * Math.sin(lt * 4)).toFixed(1) + ") scale(" + (.3 + .7 * q).toFixed(3) + ") translate(-200 -39)"); }
         if (tg) { const q = g0 == null ? 0 : eb(prog(lt, g0, .4)); tg.setAttribute("opacity", clamp(q * 1.6, 0, 1).toFixed(2)); tg.setAttribute("transform", "translate(200 39) rotate(" + (-4 + 3 * Math.sin(lt * 5)).toFixed(1) + ") scale(" + ((.3 + .7 * q) * (1 + .1 * hit)).toFixed(3) + ") translate(-200 -39)"); } }
+      if (s.pr && s.sc.prop.type === "celticcase") { // hook prop (140.json): coins glow in a glass case from frame 1; on stole_cue they blink out to a dotted outline with ? and dust puffs; GONE IN 9 MIN tag on nine_cue; silent bell with red slash on alarm_cue
+        const p = s.sc.prop, s0 = cueT(s.sc, p.stole_cue, null), n0 = cueT(s.sc, p.nine_cue, null), a0 = cueT(s.sc, p.alarm_cue, null);
+        const gl = s.pr.querySelector(".ccglow"), co = s.pr.querySelector(".cccoins"), dt = s.pr.querySelector(".ccdot"), pf = s.pr.querySelector(".ccpuff"), tg = s.pr.querySelector(".cctag"), bl = s.pr.querySelector(".ccbell");
+        const vq = s0 == null ? 0 : eo(prog(lt, s0 - .05, .3));
+        if (gl) gl.setAttribute("opacity", ((.55 + .15 * Math.sin(lt * 4)) * (1 - .7 * vq)).toFixed(2));
+        if (co) { co.style.opacity = (1 - vq).toFixed(2); co.setAttribute("transform", "translate(200 260) scale(" + (1 - .3 * vq).toFixed(3) + ") translate(-200 -260) translate(0 " + (3 * Math.sin(lt * 2.2)).toFixed(1) + ")"); }
+        if (dt) dt.setAttribute("opacity", (vq * (.8 + .2 * Math.sin(lt * 5))).toFixed(2));
+        if (pf) { const q = s0 == null ? 0 : prog(lt, s0 - .02, .5); pf.setAttribute("opacity", (q > 0 && q < 1 ? 1 - q : 0).toFixed(2)); pf.setAttribute("transform", "translate(200 270) scale(" + (.8 + .8 * q).toFixed(2) + ") translate(-200 -270)"); }
+        if (tg) { const q = n0 == null ? 0 : eb(prog(lt, n0 - .1, .4)); tg.setAttribute("opacity", clamp(q * 1.6, 0, 1).toFixed(2)); tg.setAttribute("transform", "translate(200 40) rotate(" + (-4 + 3 * Math.sin(lt * 5)).toFixed(1) + ") scale(" + (.3 + .7 * q).toFixed(3) + ") translate(-200 -40)"); }
+        if (bl) { const q = a0 == null ? 0 : eb(prog(lt, a0 - .1, .4)); bl.setAttribute("opacity", clamp(q * 1.6, 0, 1).toFixed(2)); bl.setAttribute("transform", "translate(352 84) scale(" + (.3 + .7 * q).toFixed(3) + ") translate(-352 -84)"); } }
       if (s.pr && s.sc.prop.type === "louvrecrown") { // hook prop (134.json): crown in a glass case from frame 1; on stole_cue the glass cracks and the crown lifts out; on drop_cue it falls, lands bent, dust puffs, DROPPED! tag
         const p = s.sc.prop, s0 = cueT(s.sc, p.stole_cue, null), d0 = cueT(s.sc, p.drop_cue, null);
         const gl = s.pr.querySelector(".lcglow"), cs = s.pr.querySelector(".lccase"), ho = s.pr.querySelector(".lchole"), cr = s.pr.querySelector(".lccrown"), bt = s.pr.querySelector(".lcbent"), du = s.pr.querySelector(".lcdust"), tg = s.pr.querySelector(".lctag");
@@ -26919,7 +27185,7 @@ function render(t) {
       else { s.num.parentNode.style.opacity = s.sc.sub_after ? 1 : clamp(wq * 1.5, 0, 1); s.num.parentNode.style.transform = "scale(" + (s.sc.sub_after ? (1 + .1 * (1 - eo(prog(lt, nc - .12, .35)))) : (.6 + .4 * wq)) + ")"; s.num.textContent = s.sc.year ? (s.sc.prefix || "") + String(Math.round(s.sc.value - 12 * (1 - eo(prog(lt, nc - .5, .5))))) + (s.sc.suffix || "") : fmt(s.sc.value * q, s.sc.decimals || 0, s.sc.prefix, s.sc.suffix); } if (s.sc.sub_after) { const sb = s.el.querySelector(".num-sub"); if (sb) { const sq = eo(prog(lt, nc + .9, .45)); sb.style.opacity = sq; sb.style.transform = "translateY(" + ((1 - sq) * 30) + "px)"; } } const bq = clamp((lt - nc - 1.3) / .3, 0, 1); s.num.style.transform = "scale(" + (1 + .12 * Math.sin(Math.PI * bq)) + ")"; s.num.style.transformOrigin = "0 60%"; }
     if (s.delta) { const q = eb(prog(lt, 1.4, .5)); s.delta.style.opacity = clamp(q, 0, 1); s.delta.style.transform = "scale(" + (.6 + .4 * q) + ")"; }
     if (s.arc) { const f = (clamp(s.sc.score, -2, 2) + 2) / 4; const q = eo(prog(lt, .2, 1.4)); s.arc.style.strokeDashoffset = 1131 * (1 - f * q); const ang = -90 + 180 * f; const nq = eb(prog(lt, .2, 1.6)); s.needle.style.transform = "rotate(" + (-90 + (ang + 90) * nq) + "deg)"; }
-    if (s.vis) ({ collide: drawCollide, earth: drawEarth, cube: drawCube, wire: drawWire, hammer: drawHammer, light: drawLight, xray: drawXray, versus: drawVersus, ageing: drawAgeing, shield: drawShield, flask: drawFlask, dig: drawDig, scales: drawScales, roots: drawRoots, leafzoom: drawLeafZoom, treemap: drawTreeMap, route: drawRoute, rain: drawRain, drop: drawDrop, words: drawWords, balance: drawBalance, pie: drawPie, family: drawFamily, atom: drawAtom, beam: drawBeam, thermo: drawThermo, scope: drawScope , cup: drawCup, statue: drawStatue, egg: drawEgg, foil: drawFoil, sea: drawSea, lake: drawLake, crown: drawCrown, core: drawCore, quake: drawQuake, vault: drawVault, varna: drawVarna, record: drawRecord, ransom: drawRansom, heist: drawHeist, hallmark: drawHallmark, goldhat: drawGoldHat, rush: drawRush, alloy: drawAlloy, pyrite: drawPyrite, edible: drawEdible, microbe: drawMicrobe, stool: drawStool, fleece: drawFleece, reef: drawReef, hoard: drawHoard, teeth: drawTeeth, spike: drawSpike, erebus: drawErebus, bigcoin: drawBigcoin, brennus: drawBrennus, liberty: drawLiberty, trophy: drawTrophy, raleigh: drawRaleigh, blanket: drawBlanket, bactria: drawBactria, andes: drawAndes, noche: drawNoche, goldrock: drawGoldrock, filled: drawFilled, wash: drawWash, peacock: drawPeacock, strip: drawStrip, edward: drawEdward, manzikert: drawManzikert, goldrec: drawGoldrec, greenring: drawGreenring, alaric: drawAlaric, davis: drawDavis, gate: drawGate, echelon: drawEchelon, plaza: drawPlaza, fungus: drawFungus, rosegold: drawRosegold, tara: drawTara, goldene: drawGoldene, goldcure: drawGoldcure, hoop: drawHoop, palme: drawPalme, tutcoffin: drawTutcoffin, akan: drawAkan, softgold: drawSoftgold, rhino: drawRhino, goldtrain: drawGoldtrain, alchemy: drawAlchemy, knox: drawKnox, youphone: drawYouphone, grammy: drawGrammy, ukmark: drawUkmark, webb: drawWebb, edinburgh: drawEdinburgh, salvage: drawSalvage, nobel: drawNobel, wimbledon: drawWimbledon, hotring: drawHotring, lostring: drawLostring, ballon: drawBallon, fineness: drawFineness, skydagger: drawSkydagger, brinksmat: drawBrinksmat, holycrown: drawHolycrown, ironcrown: drawIroncrown, klimt: drawKlimt, shipgold: drawShipgold, nickel: drawNickel, tinycoin: drawTinycoin, troy: drawTroy, olympia: drawOlympia, tutbeard: drawTutbeard, springcore: drawSpringcore, finial: drawFinial, brex: drawBrex, blackmark: drawBlackmark, faraday: drawFaraday, blood: drawBlood, saliera: drawSaliera, owl: drawOwl, stamp925: drawStamp925, hare: drawHare, toilet: drawToilet, xrf: drawXrf, touchstone: drawTouchstone, kruger: drawKruger, riese: drawRiese, holter: drawHolter, czgold: drawCzgold, magnet: drawMagnet, broighter: drawBroighter, fishbill: drawFishbill, dentcrown: drawDentcrown, rillaton: drawRillaton, itstar: drawItstar, chashitsu: drawChashitsu, louvre: drawLouvre, dublin: drawDublin, fields: drawFields, gpstamp: drawGpstamp, domus: drawDomus, fenn: drawFenn })[s.sc.type](s.vis, s.sc, lt);
+    if (s.vis) ({ collide: drawCollide, earth: drawEarth, cube: drawCube, wire: drawWire, hammer: drawHammer, light: drawLight, xray: drawXray, versus: drawVersus, ageing: drawAgeing, shield: drawShield, flask: drawFlask, dig: drawDig, scales: drawScales, roots: drawRoots, leafzoom: drawLeafZoom, treemap: drawTreeMap, route: drawRoute, rain: drawRain, drop: drawDrop, words: drawWords, balance: drawBalance, pie: drawPie, family: drawFamily, atom: drawAtom, beam: drawBeam, thermo: drawThermo, scope: drawScope , cup: drawCup, statue: drawStatue, egg: drawEgg, foil: drawFoil, sea: drawSea, lake: drawLake, crown: drawCrown, core: drawCore, quake: drawQuake, vault: drawVault, varna: drawVarna, record: drawRecord, ransom: drawRansom, heist: drawHeist, hallmark: drawHallmark, goldhat: drawGoldHat, rush: drawRush, alloy: drawAlloy, pyrite: drawPyrite, edible: drawEdible, microbe: drawMicrobe, stool: drawStool, fleece: drawFleece, reef: drawReef, hoard: drawHoard, teeth: drawTeeth, spike: drawSpike, erebus: drawErebus, bigcoin: drawBigcoin, brennus: drawBrennus, liberty: drawLiberty, trophy: drawTrophy, raleigh: drawRaleigh, blanket: drawBlanket, bactria: drawBactria, andes: drawAndes, noche: drawNoche, goldrock: drawGoldrock, filled: drawFilled, wash: drawWash, peacock: drawPeacock, strip: drawStrip, edward: drawEdward, manzikert: drawManzikert, goldrec: drawGoldrec, greenring: drawGreenring, alaric: drawAlaric, davis: drawDavis, gate: drawGate, echelon: drawEchelon, plaza: drawPlaza, fungus: drawFungus, rosegold: drawRosegold, tara: drawTara, goldene: drawGoldene, goldcure: drawGoldcure, hoop: drawHoop, palme: drawPalme, tutcoffin: drawTutcoffin, akan: drawAkan, softgold: drawSoftgold, rhino: drawRhino, goldtrain: drawGoldtrain, alchemy: drawAlchemy, knox: drawKnox, youphone: drawYouphone, grammy: drawGrammy, ukmark: drawUkmark, webb: drawWebb, edinburgh: drawEdinburgh, salvage: drawSalvage, nobel: drawNobel, wimbledon: drawWimbledon, hotring: drawHotring, lostring: drawLostring, ballon: drawBallon, fineness: drawFineness, skydagger: drawSkydagger, brinksmat: drawBrinksmat, holycrown: drawHolycrown, ironcrown: drawIroncrown, klimt: drawKlimt, shipgold: drawShipgold, nickel: drawNickel, tinycoin: drawTinycoin, troy: drawTroy, olympia: drawOlympia, tutbeard: drawTutbeard, springcore: drawSpringcore, finial: drawFinial, brex: drawBrex, blackmark: drawBlackmark, faraday: drawFaraday, blood: drawBlood, saliera: drawSaliera, owl: drawOwl, stamp925: drawStamp925, hare: drawHare, toilet: drawToilet, xrf: drawXrf, touchstone: drawTouchstone, kruger: drawKruger, riese: drawRiese, holter: drawHolter, czgold: drawCzgold, magnet: drawMagnet, broighter: drawBroighter, fishbill: drawFishbill, dentcrown: drawDentcrown, rillaton: drawRillaton, itstar: drawItstar, chashitsu: drawChashitsu, louvre: drawLouvre, dublin: drawDublin, fields: drawFields, gpstamp: drawGpstamp, domus: drawDomus, fenn: drawFenn, manching: drawManching })[s.sc.type](s.vis, s.sc, lt);
     if (s.nodes && s.nodes.length) {
       const N = s.sc.nodes, times = N.map(n => n.cue ? cueT(s.sc, n.cue, null) : null);
       const first = times[0] != null ? times[0] : .3; let last = first; times.forEach(x => { if (x != null) last = Math.max(last, x); });
