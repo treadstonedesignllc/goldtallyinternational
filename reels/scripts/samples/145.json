@@ -152,6 +152,10 @@
      "s": "riser"
     },
     {
+     "at": "less!",
+     "s": "whoosh"
+    },
+    {
      "at": "990.",
      "s": "impact"
     },
@@ -168,8 +172,10 @@
      "s": "ding"
     }
    ],
-   "visual_note": "Big 足金 tag left; a display thumps in reading 990 under an 'until 2009' pill on '990'; 'same two characters' pill on 'Same'; on 'Today' the pill turns 'today' and the last digit rolls 0 to 9.",
-   "say": "Here's the twist: it used to be less! Until 2009, the law said Chuk Kam meant just 990. Same two characters. Today, they mean 999."
+   "visual_note": "Big 足金 tag left; a display reads 999 from the start; on 'less' the last digit rolls down to 990, 'until 2009' pill on 'Until', the display thumps on '990'; 'same two characters' pill on 'Same'; on 'Today' the pill turns 'today' and the digit rolls back to 9.",
+   "say": "Here's the twist: it used to be less! Until 2009, the law said Chuk Kam meant just 990. Same two characters. Today, they mean 999.",
+   "less_cue": "less!",
+   "until_cue": "Until"
   },
   {
    "type": "chukkam",
@@ -238,12 +244,18 @@
      "s": "impact"
     },
     {
+     "at": "read",
+     "s": "pop"
+    },
+    {
      "at": "number.",
      "s": "ding"
     }
    ],
    "visual_note": "Split: left the 足金 tag with a green tick and '99.9% by law' pill on '99.9%'; right a ring under a magnifier reading 750 with 'read the number' pill on 'number'.",
-   "say": "In Hong Kong, Chuk Kam is a legal 99.9%. Anywhere else, read the number."
+   "say": "In Hong Kong, Chuk Kam is a legal 99.9%. Anywhere else, read the number.",
+   "else_cue": "read",
+   "hold": 0.6
   },
   {
    "type": "end",
@@ -283,5 +295,5 @@
   "Hong Kong Government press release, 'New legislation to enhance consumer protection from March 2' (23 Feb 2009; opened 2026-12-27): 'raise the standard of fineness of \"Chuk Kam\" from 990 to 999'; 'will come into effect on March 2'. https://www.info.gov.hk/gia/general/200902/23/P200902230147_print.htm",
   "Hong Kong Customs and Excise Department, 'Enhanced Consumer Protection under Trade Descriptions Ordinance (Cap.362)' (Feb 2009; opened 2026-12-27): 'They come into effect on 2 March 2009.'; invoice includes the weight 'if the whole article is 足金 (Chuk Kam)'. https://www.customs.gov.hk/hcms/filemanager/en/content_189/tdo_e.pdf"
  ],
- "notes": "Built 2026-12-27 slot 4 (practical, CEO decisions 56 and 94) from READY draft 2026-12-26-hong-kong-chuk-kam-999.json (A36, A37 storyboard, A38 voice, A39 8.6/10). Builder searched, then fetched WIPO Lex Cap. 362A, LegCo L.N. 82 of 2008, the government press release of 23 Feb 2009 and the Customs pamphlet; every voice line confirmed. Changes: scene 5 last line 'Now, purer gold' became 'Today, they mean 999' (clearer, A38's ambiguity note); end card and every title use 'Chuk Kam' in Latin letters, and every 足金 on screen is drawn as an outline path (CK_GLYPH in characters.js, Noto Sans CJK HK Black, OFL), so no CJK font is needed on the render runner (A37 problem 3). New scene type chukkam (ask, law, reveal, twist, notice, receipt, rule) and hook prop chukkam (tagged bangle, 999 stamp on 'promise'); hook on a plain shop wall (wall: false), not the market backdrop."
+ "notes": "Built 2026-12-27 slot 4 (practical, CEO decisions 56 and 94) from READY draft 2026-12-26-hong-kong-chuk-kam-999.json (A36, A37 storyboard, A38 voice, A39 8.6/10). Builder searched, then fetched WIPO Lex Cap. 362A, LegCo L.N. 82 of 2008, the government press release of 23 Feb 2009 and the Customs pamphlet; every voice line confirmed. Changes: scene 5 last line 'Now, purer gold' became 'Today, they mean 999' (clearer, A38's ambiguity note); end card and every title use 'Chuk Kam' in Latin letters, and every 足金 on screen is drawn as an outline path (CK_GLYPH in characters.js, Noto Sans CJK HK Black, OFL), so no CJK font is needed on the render runner (A37 problem 3). New scene type chukkam (ask, law, reveal, twist, notice, receipt, rule) and hook prop chukkam (tagged bangle, 999 stamp on 'promise'); hook on a plain shop wall (wall: false), not the market backdrop. First render (52075694931): 足金 paths render on the runner; twist display now shows 999 from the start and rolls down on 'less' (no empty frame), receipt rows show faintly while printing, rule scene holds 0.6 s so 'read the number' stays on screen."
 }
