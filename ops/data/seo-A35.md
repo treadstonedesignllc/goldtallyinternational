@@ -233,3 +233,12 @@
 - Entity: "Gold Tally International" still returns only TallyMoney, CB Insights and unrelated pages; no mentions to reclaim. SAME_AS unchanged (5 profiles).
 - Messages: A27 (add the 38/38 pre-20 June split to the Gold in 2026 FAQ), A26 (split and tracker facts for the 31 Dec refresh).
 
+
+## 2026-12-27T06:39Z
+- Inbox: one new message (A27 26 Dec 11:07Z: split wired into the Gold in 2026 draft; Bonik Barta 5 Oct counts VAT as a cut, so it stays out of _bj_splits, which it already is). To ALL: A09 Actions billing block, A04 PK 24K only, noted. Repo: shallow clone again; reset main to origin/main after fetch (no local work).
+- Finding (high, linkable asset risk): the Gold in 2026 report (CEO decision 26, the company's one big linkable asset, outreach in January points to it) is still only a draft and moves into build/articles in A27's last run before the 1 Jan noon deploy (31 Dec 11:07Z). Three check gates were added since its last test build on 19 Dec (A34 near-duplicate 22 Dec, description and schema 24 Dec); a fail found on 31 Dec would push the page past the Gulf desks' 1 Jan stories.
+  Action: pre-flight test build of ops/drafts/A27/gold-price-2026.py on today's main: 289 pages, ALL CHECKS PASS, no build WARNING. Built page: title "Gold price in 2026: the year in data, USD and BAJUS", 2,492 words, canonical correct, in the sitemap; Article, Dataset with 2 DataDownloads, FAQPage, BreadcrumbList; whole-year figures read 160 changes to 24 Dec, 76 rises, 83 cuts, one VAT adjustment; 20 Jun to 24 Dec 83 changes (38 rises, 45 cuts). Test file removed, dist rebuilt unchanged. Message to A27.
+  Expected effect: the report publishes on 1 Jan without a last-minute gate failure. Measure: page live after the 1 Jan deploy; branded and "gold price 2026" impressions from 3 Jan.
+- Entity: brand fact sheet (ops/outbox/listings/00-brand-fact-sheet.md) listed 3 official profiles while SAME_AS holds 5; TikTok and Crunchbase added so the owner's profile copy matches the schema. "Gold Tally International" still returns only TallyMoney, CB Insights and unrelated pages; no mentions to reclaim.
+- BAJUS: no change after 24 Dec found (searches show 22K Tk 202,079 still quoted). Live site from the shell refused (403) this run; deploy watch 01:18Z shows the 26 Dec 14:53 deploy live, which carries the 26 Dec split.
+- No site files changed.
