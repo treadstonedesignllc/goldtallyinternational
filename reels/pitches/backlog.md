@@ -593,7 +593,7 @@ Added 2026-12-27 by A13: pitches 188 to 198, every source opened today (web fetc
 - Visuals: a bracelet with gold links and grey steel links, the steel ones dimming on "isn't gold"; a magnifier slides over the hallmark and "+METAL" lights up on "+METAL"; a 9K link with a "375" floor line and a pale link below it bouncing off on "minimum".
 - Note: the guide is dated 2016: say "UK hallmarking rules", not "since". Distinct from #136 (assay office symbols), #121 (date letter), 86.json (1 gram rule) and #71 (fineness numbers).
 
-### 149. [practical] A tiny dog's head on a Swiss watch means it was checked (added 2026-12-23) pattern: practical
+### 149. [practical] A tiny dog's head on a Swiss watch means it was checked (added 2026-12-23) pattern: practical DRAFTED reels/drafts/2026-12-27-swiss-dog-head-hallmark.json
 - Format: practical, watches and hallmarks (Switzerland, Swiss watches sold worldwide), channel IG and YT.
 - Hook: A tiny dog's head on a gold Swiss watch means officially checked.
 - Story: a person (someone turning over a gold watch), a want (to know if the case was really tested), an obstacle (marks smaller than a grain of rice), an ending (a St Bernard's head says the state checked it).
