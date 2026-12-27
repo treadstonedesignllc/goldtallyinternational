@@ -585,3 +585,34 @@ Notes:
 - Home CLS 0.024 (was 0.011 to 0.018 on earlier runs): still far under 0.1; watch next run.
 - Every photo page (123 pages with a /img/guides/ photo), static weight of HTML, CSS, JS and the 1200 px photo (an upper bound; phones load the 800 px copy): largest 144 KB (bringing-gold-to-india-from-abroad, gold-rate-in-manila-today), none over 150 KB.
 - Images (A14): 127 phone copies, largest 75,102 B (how-to-pay-zakat-on-gold-business-stock); no 1200 px original over 100 KB now (Nigeria's 168 KB original is gone); no /og/ preview over 60 KB.
+
+## 2026-12-28T04:20Z (build of 291 pages, main at 7b1ba18; throttled phone profile, median of 3)
+
+| Page | FCP ms | LCP ms | CLS | Requests | KB gzip | LCP element |
+|---|---|---|---|---|---|---|
+| / | 676 | 772 | 0.011 | 8 | 88 | p.h2-today-n |
+| /my-gold/ | 548 | 548 | 0 | 9 | 100 | p.lede |
+| /gold-market-signal/ | 584 | 644 | 0.016 | 8 | 85 | p.sx-lede |
+| /gold-price/ | 472 | 484 | 0 | 7 | 72 | p.lede |
+| /gold-price/usd/ | 500 | 500 | 0 | 7 | 77 | p.lede |
+| /gold-price/inr/ | 504 | 504 | 0 | 7 | 73 | p.lede |
+| /gold-price/bdt/ | 488 | 492 | 0 | 7 | 73 | p.lede |
+| /gold-price/pkr/ | 488 | 488 | 0 | 7 | 73 | p.lede |
+| /bn/gold-price/bdt/ (A29 stamp badge) | 556 | 556 | 0 | 7 | 73 | p |
+| /ar/gold-price/aed/ (A29 stamp badge) | 500 | 572 | 0.026 | 7 | 71 | p |
+| /guides/ | 540 | 580 | 0 | 7 | 78 | p.lede |
+| /guides/gold-facts-and-figures/ | 488 | 1084 | 0 | 8 | 106 | img |
+| /guides/what-is-916-gold/ | 472 | 1220 | 0.001 | 8 | 121 | img |
+| /guides/sterling-silver-value/ (new, A03) | 476 | 480 | 0 | 7 | 69 | h1 |
+| /guides/topics/jewellery-prices/ (new hub) | 480 | 504 | 0 | 7 | 67 | p |
+| /guides/zakat-on-gold-explained/ (A03 body) | 488 | 800 | 0 | 8 | 79 | img |
+| /guides/how-to-clean-gold-jewellery/ (A03 body) | 488 | 1272 | 0 | 8 | 126 | img |
+| /tools/ | 476 | 476 | 0 | 7 | 66 | p.lede |
+| /tools/zakat-on-gold-calculator/ | 484 | 484 | 0 | 7 | 70 | p.lede |
+| /gold-market-report/ | 472 | 472 | 0 | 7 | 66 | p.lede |
+
+Notes:
+- All 20 pages within budget, no render-blocking files, no code change. 28 Dec noon queue (sterling silver article, jewellery hub, zakat and cleaning bodies, A29 local board stamps) adds no weight beyond its templates.
+- Home CLS back to 0.011 (0.024 last run); single-run noise, not a trend. /ar/gold-price/aed/ CLS 0.026 is the highest today, far under 0.1; watch.
+- Images (A14): 119 phone copies in /img/guides/800/, largest 75,102 B (business stock zakat); no 1200 px original over 100 KB (largest 99,934 B, Hyderabad); no /og/ preview over 60 KB.
+- First tools/speed.py start failed once (page load before the local server was ready after 1 s); the rerun worked. Not changed in this run.
