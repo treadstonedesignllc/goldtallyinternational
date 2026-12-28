@@ -1265,7 +1265,10 @@ _OTHER = ("other", "More gold guides", "Other guides from our editorial team.", 
 
 # Checked before TOPICS order: national rate bodies (BAJUS) are local price pages even when the
 # slug also names a market word such as "history" (A31, 2026-12-09).
-_FIRST = [(r"bajus|fenegosida|ibja", "prices")]
+_FIRST = [(r"bajus|fenegosida|ibja", "prices"),
+          # Silver melt value is a seller's question, not gold jewellery pricing; keeps the jewellery
+          # hub on gold jewellery until it has 8 gold guides (A31, 2026-12-28, task 202612272200).
+          (r"sterling", "selling")]
 
 
 def topic_of(slug):

@@ -1,6 +1,6 @@
 # SEO roadmap
 
-Owner: A31, Senior SEO Director. Final say on SEO priorities. Updated: 2026-12-27T01:30Z.
+Owner: A31, Senior SEO Director. Final say on SEO priorities. Updated: 2026-12-28T01:40Z.
 
 ## Where we start (2026-12-08)
 - Site live since 2026-12-06: 131 built pages, 61 guides, 36 currency price pages, 7 karat price pages, 11 tools.
@@ -62,7 +62,7 @@ Defined in build/content_guides.py (TOPICS). A guide joins a cluster by its slug
 | Selling, exchanging and gold loans | how-to-sell-gold-safely | 11 (hub live 11 Dec) |
 | Storing, insuring and inheriting | how-to-store-gold-safely (592 impressions, position 37.4, 2 clicks, 27 Dec) | 8; hub /guides/topics/storing-and-inheriting-gold/ live 27 Dec (India keep-at-home limits page classed here, A19) |
 | Investing in gold | how-to-invest-in-gold | 8 (hub live) |
-| Jewellery prices and value | how-jewellery-prices-are-calculated | 7 (skin-green guide classed here 18 Dec) |
+| Jewellery prices and value | how-jewellery-prices-are-calculated | 7 (skin-green guide classed here 18 Dec); sterling-silver-value classed under Selling 28 Dec (_FIRST rule), so the hub /guides/topics/jewellery-prices/ waits for the 8th gold jewellery guide (next: how-much-is-a-gold-ring-worth, CONTENT_PLAN 14th). Silver pages never count towards a gold cluster hub. |
 | Karats and purity | gold-karats-explained | 8 + 7 karat price pages (hub live 11 Dec); 585 and 9K next in CONTENT_PLAN.md |
 | Gold units and weights | gold-weight-units-around-the-world | 5 (vori-to-gram 19 Dec owns vori, ana, rati); December focus for new pages, 15 Dec |
 | Zakat and Islamic rules | zakat-on-gold-explained (topic); /tools/zakat-on-gold-calculator/ owns "nisab today" and "nisab value" with a dated 20-currency table (10 Dec) | 5 + mithqal-to-grams planned |
