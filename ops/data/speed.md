@@ -616,3 +616,35 @@ Notes:
 - Home CLS back to 0.011 (0.024 last run); single-run noise, not a trend. /ar/gold-price/aed/ CLS 0.026 is the highest today, far under 0.1; watch.
 - Images (A14): 119 phone copies in /img/guides/800/, largest 75,102 B (business stock zakat); no 1200 px original over 100 KB (largest 99,934 B, Hyderabad); no /og/ preview over 60 KB.
 - First tools/speed.py start failed once (page load before the local server was ready after 1 s); the rerun worked. Not changed in this run.
+
+## 2026-12-28T22:13Z (build of 294 pages, main at 8954455; throttled phone profile, median of 3)
+
+| Page | FCP ms | LCP ms | CLS | Requests | KB gzip | LCP element |
+|---|---|---|---|---|---|---|
+| / | 676 | 680 | 0.023 | 8 | 88 | p.h2-today-n |
+| /my-gold/ | 536 | 552 | 0 | 9 | 99 | p.lede |
+| /gold-market-signal/ | 612 | 612 | 0.017 | 8 | 85 | p.sx-lede |
+| /gold-price/ | 484 | 484 | 0 | 7 | 72 | p.lede |
+| /gold-price/usd/ | 484 | 516 | 0 | 7 | 77 | p.lede |
+| /gold-price/inr/ | 504 | 504 | 0 | 7 | 73 | p.lede |
+| /gold-price/bdt/ | 472 | 512 | 0.001 | 7 | 72 | p.lede |
+| /gold-price/pkr/ | 468 | 492 | 0 | 7 | 73 | p.lede |
+| /bn/gold-price/bdt/ | 568 | 568 | 0 | 7 | 73 | p |
+| /ar/gold-price/aed/ | 576 | 576 | 0 | 7 | 70 | p.lede |
+| /guides/ | 540 | 568 | 0 | 7 | 78 | p.lede |
+| /guides/gold-facts-and-figures/ | 488 | 1084 | 0 | 8 | 106 | img |
+| /guides/what-is-916-gold/ | 476 | 1224 | 0.001 | 8 | 120 | img |
+| /guides/magnet-test-for-gold/ (A03 body) | 496 | 884 | 0 | 8 | 85 | img |
+| /guides/how-to-sell-a-gold-certificate/ (new, A02) | 476 | 512 | 0.001 | 7 | 70 | p.lede |
+| /guides/gold-rate-in-chattogram-today/ (A33 body) | 484 | 1016 | 0 | 8 | 99 | img |
+| /guides/how-to-clean-gold-jewellery/ | 472 | 1264 | 0.001 | 8 | 126 | img |
+| /tools/ | 468 | 488 | 0 | 7 | 66 | p |
+| /tools/zakat-on-gold-calculator/ | 464 | 504 | 0.001 | 7 | 70 | p.lede |
+| /alerts/ (A29 POST confirm change) | 460 | 460 | 0 | 7 | 66 | p.lede |
+
+Notes:
+- All 20 pages within budget, no render-blocking files, no site change. 29 Dec noon queue (magnet test body, certificate guide, Chattogram body, A22 calculator links, A29 alert pages) adds no weight beyond its templates.
+- /ar/gold-price/aed/ CLS 0.026 to 0 (A29 board stamp settled). Home CLS 0.023 (0.011 last run), noise band 0.01 to 0.025; far under 0.1.
+- Images (A14): 120 phone copies in /img/guides/800/, largest 75,102 B; no 1200 px original over 100 KB (largest 99,934 B); no /og/ preview over 60 KB. Magnet photo 15 KB phone, 33 KB full.
+- tools/speed.py now polls the local server until it answers (up to 10 s) instead of a fixed 1 s sleep, the cause of the 28 Dec failed start.
+- Last entry's stamp "2026-12-28T04:20Z" was Dhaka time; that run was at 2026-12-27T22:13Z (A09 message 20261228T0100).

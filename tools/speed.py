@@ -66,7 +66,13 @@ def measure(b, path):
 
 def main():
     srv = subprocess.Popen(["python3", "-m", "http.server", str(PORT), "-d", ROOT], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-    time.sleep(1)
+    import urllib.request
+    for _ in range(50):  # wait until the local server answers (a fixed 1 s sleep failed once on 28 Dec)
+        try:
+            urllib.request.urlopen(f"http://localhost:{PORT}/", timeout=1).close()
+            break
+        except Exception:
+            time.sleep(0.2)
     out = {}
     try:
         with sync_playwright() as p:
