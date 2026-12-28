@@ -68,7 +68,7 @@
     }
    ],
    "visual_note": "The dotted crown outline floats above Tally with a big ? on 'whose'; a calendar flips back to 1858 on '1858.'",
-   "say": "So whose crown was it? Let's go back to Spain, in 1858."
+   "say": "So whose crown was it? Let's go back to Spain in 1858."
   },
   {
    "type": "dig",
@@ -93,7 +93,7 @@
    ],
    "visual_note": "If the existing dig scene does not fit: a field near Toledo with a small stone spring; a spade bites the earth on 'spring' and a gold glint bursts out on 'gold.'; gold crowns and crosses rise from the soil on 'crosses'. A small label 'Guarrazar, near Toledo, Spain'.",
    "source": "The History Blog, 21 Jan 2019: 'It was August 25th, 1858.' Francisco Morales, Maria Perez and daughter Escolastica, digging at the Guarrazar spring. Google Arts and Culture (Museo Arqueologico Nacional): 'discovered by chance in 1858 near Guarrazar fountain by locals in Guadamur'. Wikipedia, Treasure of Guarrazar: 'twenty-six votive crowns and gold crosses'",
-   "say": "Near Toledo, a family digging by a spring struck gold. Crowns and crosses, given by Visigoth kings over 1,300 years ago."
+   "say": "Near Toledo, a family digging by a spring struck gold. Crowns and crosses from Visigoth kings, more than 1,300 years old!"
   },
   {
    "type": "statement",
@@ -149,7 +149,7 @@
     }
    ],
    "visual_note": "The crown of Recceswinth fills the frame; on 'letters' gold letters swing down one by one from its lower edge, R-E-C-C-E-S...; on 'offers' the line 'King Recceswinth offers this' types under it; blue stones glint on 'sapphires'.",
-   "say": "One crown spells a message in hanging gold letters: King Recceswinth offers this. It's set with blue sapphires."
+   "say": "One crown spells a message in hanging gold letters: King Recceswinth offers this. And the crown is set with blue sapphires."
   },
   {
    "type": "statement",
@@ -179,7 +179,7 @@
     }
    ],
    "visual_note": "The pile of crowns splits in two on 'split'; one half slides along a map line to a museum label 'Paris' on 'Paris.'; most of it slides back to Spain on '1941.' as a year counter ticks.",
-   "say": "Then the treasure was split up. In 1859, crowns were sold to a museum in Paris. Most only came back to Spain in 1941."
+   "say": "Then the treasure was split up. Crowns were sold to a museum in Paris. Most of them came home only in 1941."
   },
   {
    "type": "statement",
@@ -233,7 +233,7 @@
    },
    "sfx": [
     {
-     "at": "1,200",
+     "at": "centuries",
      "s": "whoosh"
     },
     {
@@ -241,8 +241,8 @@
      "s": "impact"
     }
    ],
-   "visual_note": "A timeline bar runs from '7th century' to '1921' on '1,200'; it snaps at the end on 'palace.'",
-   "say": "It survived over 1,200 years, then vanished from a royal palace. Where do you think it went?"
+   "visual_note": "A timeline bar runs from '7th century' to '1921' on 'centuries'; it snaps at the end on 'palace.'",
+   "say": "It survived for centuries, then vanished from a royal palace. Where do you think it went?"
   },
   {
    "type": "end",
@@ -273,5 +273,5 @@
   "LBMA Alchemist 111, Simon Rostron, The Votive Crown and the Unification of the Hispanic Peoples (opened 2026-12-28): 'twenty-six crowns and gold crosses dating from the seventh century CE'; Recceswinth (653 to 672 CE) crown 'decorated with Sri Lankan blue sapphires' with hanging letters spelling RECCESVINTHUS REX. https://www.lbma.org.uk/alchemist/alchemist-111/the-votive-crown-and-the-unification-of-the-hispanic-peoples",
   "The Vintage News, 8 Apr 2017 (opened 2026-12-28): crowns 'were hung over the altar of the church'; 'in 1921 the crown of King Suinthila was stolen and had never been recovered.' https://www.thevintagenews.com/2017/04/08/the-treasure-of-guarrazar-one-of-the-most-important-visigothic-treasures-in-the-iberian-peninsula"
  ],
- "notes": "Draft by A36, 2026-12-28 (16:07 Dhaka run), from backlog pitch 203 (top unused pitch with no draft; [crime], victim: gold). Line 1 follows A42 (27 Dec): the gold object and what happened to it. Fact care: 'crowns and crosses', no count spoken (sources disagree on counts). 'Over 1,300 years ago' rests on Suintila r. 621 to 631 and Recceswinth to 672 (History Blog, LBMA); 'over 1,200 years' in scene 8 is the crown's age at the 1921 theft. 'Royal Palace' rests on the Wikipedia copy opened today (the pitch note said no page named it). Letters: the museum's own legend is RECCESVINTHVS REX OFFERET; the voice gives the English meaning only, spelling the king 'Recceswinth' (Wikipedia's spelling) for the voice. The 1941 return is History Blog only: who arranged it is left out, as the pitch asks. Finders' names and the exact date stay in sources, not voice. Nothing says it was melted: no source states that, so scene 8 asks instead. New visuals are visual_notes (hook prop: empty case with a dotted crown outline; a scene type such as 'guarrazar' with modes dig, altar, letters, split, theft, timeline would cover scenes 3 to 8). Link: /gold-price/eur/ (Spain; no Spain guide exists). Kept apart from holycrown and ironcrown scripts (different crowns, no theft)."
+ "notes": "Draft by A36, 2026-12-28 (16:07 Dhaka run), from backlog pitch 203 (top unused pitch with no draft; [crime], victim: gold). Line 1 follows A42 (27 Dec): the gold object and what happened to it. Fact care: 'crowns and crosses', no count spoken (sources disagree on counts). 'Over 1,300 years ago' rests on Suintila r. 621 to 631 and Recceswinth to 672 (History Blog, LBMA); 'over 1,200 years' in scene 8 is the crown's age at the 1921 theft. 'Royal Palace' rests on the Wikipedia copy opened today (the pitch note said no page named it). Letters: the museum's own legend is RECCESVINTHVS REX OFFERET; the voice gives the English meaning only, spelling the king 'Recceswinth' (Wikipedia's spelling) for the voice. The 1941 return is History Blog only: who arranged it is left out, as the pitch asks. Finders' names and the exact date stay in sources, not voice. Nothing says it was melted: no source states that, so scene 8 asks instead. New visuals are visual_notes (hook prop: empty case with a dotted crown outline; a scene type such as 'guarrazar' with modes dig, altar, letters, split, theft, timeline would cover scenes 3 to 8). Link: /gold-price/eur/ (Spain; no Spain guide exists). Kept apart from holycrown and ironcrown scripts (different crowns, no theft). A38 voice pass 2026-12-28: scene 2 comma dropped; scene 3 'given by ... over 1,300 years ago' became 'from Visigoth kings, more than 1,300 years old!' (no 'given over' mishearing); scene 5 'It's' now 'the crown' (it could mean the message); scene 6 cut from 24 to 22 words, 1859 left to the card so three years are not heard in two breaths; scene 8 'over 1,200 years' became 'for centuries' (heard soon after 'more than 1,300 years', two different spans confuse; cue and timeline note moved to 'centuries'). 154 words, same as before."
 }
