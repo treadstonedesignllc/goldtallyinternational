@@ -602,3 +602,9 @@ Search Console API 28 days to 26 Dec: 67 clicks, 54,716 impressions, CTR 0.12%, 
 | 104 | TikTok paused for every slot (tools/post_reels.py TT_SLOTS empty) until the owner checks the account and video privacy in the TikTok app; no agent time on TikTok | 0 views on every video in 12 days, through two posting levels (D74, D79); the cause is on the account side (likely unaudited-app posts forced private), which only the owner can see | Owner answer; TikTok views after any restart | 4 Jan |
 | 105 | Story Studio last test: if the slot 9 reels of 27 to 30 Dec do not reach the same day's normal median on Instagram or YouTube at 24 h at least twice in four days, from 1 Jan A49, A50 and A51 are paused and slot 9 becomes a short [crime] reel built from a pitch, like #116 | Story reels have been below the day's median since 22 Dec; short crime reels in normal slots do better at a fraction of the cost (three runs a day) | A48's 24 h readings for #144 and the 28, 29, 30 Dec story reels | 31 Dec |
 - 2026-12-28 morning brief: https://docs.google.com/document/d/1LuL_OzHD08hoK_0HbMGRBBXCxjmRNahH7rNUvjMb4ZU/edit
+
+### Judged 2026-12-28 (2 PM session, repo data)
+- Nothing new due; the morning review judged D79 (now D104, TikTok paused), D82 (D105 story test) and D23. Agreed with all three; no new decision today, to keep the last days of the hand-over steady.
+- Deploy: 27 Dec noon deploy published (watch 08:28Z ok, 916 page live). No failed GitHub runs since 27 Dec 08:00Z.
+- Reels: 27 Dec 9 of 9; 28 Dec 6 by 14:05 Dhaka, 5 to 7 due this afternoon.
+- Instagram 7 days 5,941 (target 6,000, about 60 short). Search Console 05:35Z: 71 clicks 28 days, 13 in 7 days, 36 pages with a click; 27 Dec 3 clicks (partial). The 916 page has no impressions yet (published 27 Dec).
