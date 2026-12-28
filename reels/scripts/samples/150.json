@@ -256,7 +256,7 @@
    },
    "free_cue": "freed,",
    "leave_cue": "leave",
-   "gov_cue": "government!",
+   "gov_cue": "down",
    "sfx": [
     {
      "at": "twist.",
@@ -271,11 +271,15 @@
      "s": "whoosh"
     },
     {
-     "at": "government!",
+     "at": "down",
      "s": "impact"
+    },
+    {
+     "at": "government!",
+     "s": "ding"
     }
    ],
-   "hold": 0.3,
+   "hold": 0.7,
    "say": "Here's the twist. Ten years in, he was freed, on one condition: leave Australia. His release helped bring down the government!"
   },
   {
