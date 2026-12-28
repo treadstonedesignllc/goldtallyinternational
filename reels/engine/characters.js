@@ -1866,6 +1866,21 @@ function prop(type, label) {
         `<g class="lr50" opacity="0"><rect x="80" y="8" width="240" height="64" rx="32" fill="#FFFFFF" stroke="#1B120C" stroke-width="5"/><text x="200" y="52" text-anchor="middle" font-family="Inter" font-weight="900" font-size="38" fill="#1B120C">£50,000</text></g>` +
         `<g class="lrst" opacity="0"><rect x="70" y="296" width="260" height="68" rx="12" fill="#FFFFFF" fill-opacity=".9" stroke="#E5534B" stroke-width="9"/><text x="200" y="345" text-anchor="middle" font-family="Inter" font-weight="900" font-size="46" fill="#E5534B">STARVED</text></g>`;
     })(),
+    pmbars: (() => { // hook prop (153.json): see the perthmint block in template.html. A mint counter with 49 gold bars stacked in a pyramid and a 49 GOLD BARS tag, all from frame 1; on walk_cue the stack slides toward the door; on prison_cue cell bars slam down over the panel and a red 3 JAILED stamp lands
+      const ok = typeof pmBar === "function" && typeof pmPyrPos === "function";
+      const bars = ok ? pmPyrPos(30, 14).map(p => `<g transform="translate(${p[0].toFixed(1)} ${p[1].toFixed(1)})">${pmBar("ppm", 30, 14)}</g>`).join("") : "";
+      let cell = ""; for (let k = 0; k < 7; k++) cell += `<rect x="${30 + k * 54}" y="80" width="14" height="310" rx="6" fill="#4A4E56" stroke="#22252A" stroke-width="3"/>`;
+      return `<defs>${ok ? pmDefs("ppm") : ""}<clipPath id="ppmc"><rect x="10" y="80" width="380" height="310" rx="36"/></clipPath></defs>` +
+        `<g clip-path="url(#ppmc)"><rect x="10" y="80" width="380" height="310" fill="#2A3550"/>` +
+        [0, 1, 2].map(k => `<rect x="${40 + k * 120}" y="110" width="80" height="150" rx="38" fill="#36456A" stroke="#4A5A86" stroke-width="4"/>`).join("") +
+        `<rect x="10" y="318" width="380" height="80" fill="#5A3418"/><rect x="10" y="308" width="380" height="14" fill="#8A5A2A"/>` +
+        `<ellipse class="pmglow" cx="200" cy="270" rx="190" ry="90" fill="url(#pmhppm)" opacity=".7"/>` +
+        `<g class="pmstack"><g transform="translate(200 310)">${bars}</g></g>` +
+        `<g class="pmcellbars" opacity="0">${cell}<rect x="10" y="80" width="380" height="16" fill="#3A3E46"/><rect x="10" y="230" width="380" height="12" fill="#3A3E46"/></g></g>` +
+        `<rect x="10" y="80" width="380" height="310" rx="36" fill="none" stroke="#F0C75A" stroke-width="5" opacity=".6"/>` +
+        `<g class="pmtag" opacity="0"><rect x="60" y="8" width="280" height="64" rx="32" fill="#F0C75A" stroke="#1B120C" stroke-width="5"/><text x="200" y="52" text-anchor="middle" font-family="Inter" font-weight="900" font-size="34" fill="#1B120C">49 GOLD BARS</text></g>` +
+        `<g class="pmjail" opacity="0"><rect x="70" y="300" width="260" height="70" rx="12" fill="#FFFFFF" fill-opacity=".92" stroke="#E5534B" stroke-width="9"/><text x="200" y="350" text-anchor="middle" font-family="Inter" font-weight="900" font-size="44" fill="#E5534B">3 JAILED</text></g>`;
+    })(),
     confessscroll: (() => { // hook prop (152.json): see the tombrob block in template.html. A papyrus sheet with made-up marks and a small heap of gold glows in a dark tomb from frame 1 with an OVER 3,000 YEARS OLD tag; on conf_cue a red CONFESSION stamp slams onto the sheet and it shakes; on words_cue the marks glow gold one row at a time
       const ok = typeof trSheet === "function" && typeof mcPile === "function";
       return `<defs><radialGradient id="cfgl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".7"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
