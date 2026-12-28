@@ -149,4 +149,4 @@
 - Thieves used a bomb to steal a 2,500-year-old gold helmet (149.json, delivered 2026-12-28 slot 1)
 - Eight bushrangers hid behind a rock to rob a gold coach (150.json, delivered 2026-12-28 slot 2)
 - A $20 gold coin sold for $18.9 million (151.json, delivered 2026-12-28 slot 8)
-- IN PROGRESS 2026-12-28 slot 3: Egyptian tomb robbers confessed 3,100 years ago (152.json, pitch #201)
+- Tomb robbers confessed 3,000 years ago. We have their words (152.json, delivered 2026-12-28 slot 3)
