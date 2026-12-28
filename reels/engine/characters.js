@@ -1597,6 +1597,48 @@ function mxRoll() { // toilet paper roll, centre 0,0, about 90 wide
 function mxCloset() { // plain wooden wardrobe with a bag on top, bottom centre 0,0, about 300 wide, 460 tall
   return '<rect x="-150" y="-420" width="300" height="420" rx="8" fill="#8A5A34" stroke="#4A2E18" stroke-width="6"/><path d="M0 -410 L0 -10" stroke="#4A2E18" stroke-width="5"/><rect x="-136" y="-404" width="126" height="384" rx="5" fill="none" stroke="#6A4224" stroke-width="4"/><rect x="10" y="-404" width="126" height="384" rx="5" fill="none" stroke="#6A4224" stroke-width="4"/><circle cx="-16" cy="-210" r="8" fill="#F0C75A"/><circle cx="16" cy="-210" r="8" fill="#F0C75A"/>';
 }
+// ---------- tombrob (152.json): generic drawings for the tomb robbers of King Sobekemsaf's pyramid and their papyrus confession (Wikipedia Papyrus Leopold II, Lapham's Quarterly, Polis 2020, World History Encyclopedia). No real likeness: a papyrus sheet with made-up glyph-like marks (not real hieroglyphs or the real text), a wrapped mummy with plain gold pieces, a plain wooden figurine, faceless silhouettes only.
+function trGlyphs(w, rows, seed, col) { // rows of made-up marks inside a w-wide box centred on 0, first row at y=0, row gap 46
+  let h = "";
+  for (let r = 0; r < rows; r++) {
+    let x = -w / 2 + 14;
+    for (let k = 0; x < w / 2 - 30; k++) {
+      const u = Math.abs(Math.sin((r * 31 + k * 7 + seed) * 12.9898) * 43758.5453) % 1, y = r * 46, c = col || "#5A3A1A";
+      if (u < .22) h += '<circle cx="' + (x + 10).toFixed(1) + '" cy="' + (y - 8) + '" r="9" fill="none" stroke="' + c + '" stroke-width="4"/>';
+      else if (u < .42) h += '<path d="M' + x.toFixed(1) + ' ' + (y - 2) + ' l6 -10 l6 10 l6 -10 l6 10" fill="none" stroke="' + c + '" stroke-width="4" stroke-linejoin="round"/>';
+      else if (u < .6) h += '<path d="M' + (x + 10).toFixed(1) + ' ' + (y - 22) + ' l0 22" stroke="' + c + '" stroke-width="5" stroke-linecap="round"/>';
+      else if (u < .78) h += '<path d="M' + x.toFixed(1) + ' ' + (y - 2) + ' q10 -24 22 -8 l-6 -10" fill="none" stroke="' + c + '" stroke-width="4" stroke-linecap="round"/>';
+      else h += '<rect x="' + x.toFixed(1) + '" y="' + (y - 16) + '" width="20" height="12" rx="3" fill="none" stroke="' + c + '" stroke-width="4"/>';
+      x += 30;
+    }
+  }
+  return h;
+}
+function trSheet(w, h, seed, opts) { // papyrus sheet centred at 0,0 with rolled ends left and right and glyph rows; opts.glow adds class trink to the ink group
+  const o = opts || {}, rows = Math.max(1, Math.floor((h - 50) / 46));
+  return '<rect x="' + (-w / 2) + '" y="' + (-h / 2) + '" width="' + w + '" height="' + h + '" rx="6" fill="#E9D3A0" stroke="#9A7440" stroke-width="5"/>' +
+    Array.from({ length: 6 }, (_, k) => '<path d="M' + (-w / 2 + 10) + ' ' + (-h / 2 + 14 + k * (h - 28) / 5).toFixed(1) + ' L' + (w / 2 - 10) + ' ' + (-h / 2 + 14 + k * (h - 28) / 5).toFixed(1) + '" stroke="#D2B67E" stroke-width="2"/>').join("") +
+    '<g class="trink" transform="translate(0 ' + (-h / 2 + 50) + ')">' + trGlyphs(w - 30, rows, seed || 1, o.col) + '</g>' +
+    (o.ends === false ? '' : '<rect x="' + (-w / 2 - 16) + '" y="' + (-h / 2 - 8) + '" width="28" height="' + (h + 16) + '" rx="14" fill="#D8BC82" stroke="#9A7440" stroke-width="5"/><rect x="' + (w / 2 - 12) + '" y="' + (-h / 2 - 8) + '" width="28" height="' + (h + 16) + '" rx="14" fill="#D8BC82" stroke="#9A7440" stroke-width="5"/>');
+}
+function trMummy(id) { // wrapped mummy lying down, head to the left, centre 0,0, about 380 wide. Gold pieces are class trgold (a gold face cover, a gold collar, gold bands)
+  return '<defs><linearGradient id="' + id + 'g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient></defs>' +
+    '<path d="M-190 0 Q-190 -52 -140 -56 L120 -44 Q190 -36 190 0 Q190 36 120 44 L-140 56 Q-190 52 -190 0 Z" fill="#D9CCAA" stroke="#7A6A4A" stroke-width="6"/>' +
+    Array.from({ length: 9 }, (_, k) => '<path d="M' + (-110 + k * 30) + ' -50 L' + (-96 + k * 30) + ' 50" stroke="#B8A880" stroke-width="4"/>').join("") +
+    '<g class="trgold"><ellipse cx="-150" cy="0" rx="40" ry="46" fill="url(#' + id + 'g)" stroke="#7A5210" stroke-width="5"/><path d="M-164 -12 L-150 -12 M-140 -12 L-126 -12" stroke="#5A3A0A" stroke-width="5" stroke-linecap="round"/></g>' +
+    '<g class="trgold"><path d="M-110 -46 Q-80 0 -110 46 L-90 48 Q-60 0 -90 -48 Z" fill="url(#' + id + 'g)" stroke="#7A5210" stroke-width="4"/></g>' +
+    [0, 1, 2].map(k => '<g class="trgold"><rect x="' + (-20 + k * 70) + '" y="-44" width="18" height="88" rx="6" fill="url(#' + id + 'g)" stroke="#7A5210" stroke-width="4"/></g>').join("");
+}
+function trCoffin() { // open wooden coffin box seen from the side, top centre 0,0, about 440 wide
+  return '<path d="M-220 0 L220 0 L200 90 L-200 90 Z" fill="#7A4E26" stroke="#3E2610" stroke-width="7" stroke-linejoin="round"/><path d="M-200 30 L200 30" stroke="#5E3A18" stroke-width="4"/>';
+}
+function trFigurine() { // plain wooden figurine standing on a base, base centre 0,0, about 110 wide, 300 tall; class trhole is a dark slot in its body
+  return '<rect x="-60" y="-26" width="120" height="26" rx="6" fill="#6A4220" stroke="#3E2610" stroke-width="5"/>' +
+    '<path d="M-34 -26 Q-44 -150 -36 -210 Q-30 -250 0 -256 Q30 -250 36 -210 Q44 -150 34 -26 Z" fill="#A8743E" stroke="#3E2610" stroke-width="6"/>' +
+    '<path d="M0 -256 Q-18 -290 0 -310 Q18 -290 0 -256 Z" fill="#A8743E" stroke="#3E2610" stroke-width="5"/>' +
+    '<path d="M-30 -190 Q0 -176 30 -190 M-32 -120 Q0 -108 32 -120 M-30 -60 Q0 -50 30 -60" stroke="#7A4E26" stroke-width="4" fill="none"/>' +
+    '<rect class="trhole" x="-14" y="-170" width="28" height="90" rx="6" fill="#2A1808"/>';
+}
 // ---------- goldhelm (149.json): generic drawings for the January 2025 theft of a Dacian gold helmet and three gold armbands from the Drents Museum in Assen (PBS/AP, Smithsonian, DutchNews, OM, CBS). No real likeness: a rounded gold helmet with two big eyes under curved brows above a face opening, rows of studs and zigzag cheek bands; spiral-ended gold armbands; a museum door; faceless silhouettes only, no names.
 function ghGrad(id) { return '<defs><linearGradient id="' + id + 'g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient></defs>'; }
 function ghHelmet(id, dent) { // bottom centre 0,0, about 250 wide, 290 tall. Includes its own gradient. Eyes are class ghEye (for blinking); dent adds a small dent mark (class ghDent)
@@ -1823,6 +1865,15 @@ function prop(type, label) {
         `<rect x="10" y="80" width="380" height="310" rx="36" fill="none" stroke="#F0C75A" stroke-width="5" opacity=".6"/>` +
         `<g class="lr50" opacity="0"><rect x="80" y="8" width="240" height="64" rx="32" fill="#FFFFFF" stroke="#1B120C" stroke-width="5"/><text x="200" y="52" text-anchor="middle" font-family="Inter" font-weight="900" font-size="38" fill="#1B120C">£50,000</text></g>` +
         `<g class="lrst" opacity="0"><rect x="70" y="296" width="260" height="68" rx="12" fill="#FFFFFF" fill-opacity=".9" stroke="#E5534B" stroke-width="9"/><text x="200" y="345" text-anchor="middle" font-family="Inter" font-weight="900" font-size="46" fill="#E5534B">STARVED</text></g>`;
+    })(),
+    confessscroll: (() => { // hook prop (152.json): see the tombrob block in template.html. A papyrus sheet with made-up marks and a small heap of gold glows in a dark tomb from frame 1 with an OVER 3,000 YEARS OLD tag; on conf_cue a red CONFESSION stamp slams onto the sheet and it shakes; on words_cue the marks glow gold one row at a time
+      const ok = typeof trSheet === "function" && typeof mcPile === "function";
+      return `<defs><radialGradient id="cfgl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".7"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient></defs>` +
+        `<ellipse class="cfglow" cx="200" cy="240" rx="200" ry="170" fill="url(#cfgl)" opacity=".6"/>` +
+        `<g class="cfsheet"><g transform="translate(200 220)">${ok ? trSheet(300, 200, 3) : '<rect x="-150" y="-100" width="300" height="200" fill="#E9D3A0"/>'}</g></g>` +
+        (ok ? `<g class="cfgold"><g transform="translate(320 372)">${mcPile(14, 110, 40, 12, 5)}</g></g>` : "") +
+        `<g class="cfstamp" opacity="0"><rect x="70" y="190" width="260" height="70" rx="10" fill="#FFFFFF" fill-opacity=".85" stroke="#E5534B" stroke-width="8"/><text x="200" y="240" text-anchor="middle" font-family="Inter" font-weight="900" font-size="40" fill="#E5534B">CONFESSION</text></g>` +
+        `<g class="cftag" opacity="0"><rect x="30" y="8" width="340" height="64" rx="32" fill="#F0C75A" stroke="#7A5210" stroke-width="5"/><text x="200" y="52" text-anchor="middle" font-family="Inter" font-weight="900" font-size="25" fill="#1B120C">OVER 3,000 YEARS OLD</text></g>`;
     })(),
     eagle20: (() => { // hook prop (151.json): see the eagle33 block in template.html. A generic gold coin marked $20 and 1933 (never the real Saint-Gaudens design) glowing on dark velvet under a price tag, all from frame 1
       const ok = typeof e3Coin === "function";

@@ -1,1 +1,137 @@
-{}
+{
+ "id": "sample-152",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "crime",
+ "music": "cinematic",
+ "title": "Tomb robbers confessed 3,000 years ago. We have their words",
+ "lesson": "About 1100 BC, under Pharaoh Ramesses IX, a gang who had broken into the pyramid of King Sobekemsaf with copper tools confessed that they stripped the gold from the king's mummy and the queen's, set fire to the coffins and divided 160 deben of gold (about 14.5 kg). One of them had earlier bribed his way free with 20 deben of gold. Tomb robbing was punishable by death. The papyrus with their confessions was later cut in half: the lower half is in New York, and the upper half was found in 1935 hidden inside a wooden statuette that the future King Leopold II of Belgium had brought back from Egypt.",
+ "surprise": "We still have a tomb robbers' confession, in their own words, from over 3,000 years ago, and half of it was found hidden inside a little wooden statue.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "temple",
+   "wall": false,
+   "plain": true,
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.4,
+   "title": "Tomb robbers confessed. We still have their words.",
+   "highlight": ["confessed.", "words."],
+   "characters": [{"who": "tally", "pos": "right", "expr": "surprised", "pose": "point"}],
+   "prop": {"type": "confessscroll", "pos": "left", "size": 560, "left": 30, "top": 560, "conf_cue": "confessed.", "words_cue": "words!"},
+   "sfx": [{"at": "3,000", "s": "whoosh"}, {"at": "confessed.", "s": "impact"}, {"at": "words!", "s": "ding"}],
+   "say": "Over 3,000 years ago, tomb robbers confessed. And we still have their words!"
+  },
+  {
+   "type": "tombrob",
+   "mode": "dig",
+   "title": "What did they steal?",
+   "with": {"who": "tally", "expr": "thinking", "pose": "think", "emote": "question"},
+   "q_cue": "steal?",
+   "egypt_cue": "Egypt,",
+   "date_cue": "1100",
+   "tools_cue": "copper",
+   "in_cue": "broke",
+   "king_cue": "Sobekemsaf.",
+   "sfx": [{"at": "steal?", "s": "pop"}, {"at": "Egypt,", "s": "whoosh2"}, {"at": "copper", "s": "pop"}, {"at": "broke", "s": "impact"}, {"at": "Sobekemsaf.", "s": "ding"}],
+   "hold": 0.3,
+   "say": "So what did they steal? Egypt, about 1100 BC. A gang with copper tools broke into the pyramid of King Sobekemsaf."
+  },
+  {
+   "type": "tombrob",
+   "mode": "strip",
+   "title": "In their own words",
+   "with": {"who": "tally", "expr": "surprised", "pose": "explain"},
+   "quote_cue": "We",
+   "strip_cue": "stripped",
+   "sfx": [{"at": "words:", "s": "whoosh"}, {"at": "stripped", "s": "riser"}, {"at": "gold,", "s": "coin"}, {"at": "god.", "s": "impact"}],
+   "hold": 0.3,
+   "say": "In their own words: We stripped off the gold, which we found on the august mummy of this god."
+  },
+  {
+   "type": "tombrob",
+   "mode": "split",
+   "title": "The queen, too",
+   "with": {"who": "tally", "expr": "worried", "pose": "shrug"},
+   "queen_cue": "queen",
+   "fire_cue": "fire",
+   "split_cue": "split",
+   "deben_cue": "160",
+   "kilo_cue": "14.5",
+   "sfx": [{"at": "queen", "s": "pop"}, {"at": "fire", "s": "impact"}, {"at": "split", "s": "whoosh"}, {"at": "160", "s": "coin"}, {"at": "14.5", "s": "ding"}],
+   "hold": 0.3,
+   "say": "They robbed the queen too, and set fire to the coffins. Then they split the gold: 160 deben, about 14.5 kilos!"
+  },
+  {
+   "type": "tombrob",
+   "mode": "bribe",
+   "title": "Caught once before",
+   "with": {"who": "tally", "expr": "thinking", "pose": "explain"},
+   "caught_cue": "caught",
+   "pay_cue": "paid",
+   "deben_cue": "20",
+   "free_cue": "free.",
+   "death_cue": "death",
+   "sfx": [{"at": "caught", "s": "impact"}, {"at": "paid", "s": "whoosh2"}, {"at": "20", "s": "coin"}, {"at": "free.", "s": "ding"}, {"at": "death", "s": "impact"}],
+   "hold": 0.3,
+   "say": "One robber had been caught before. He paid 20 deben of gold to walk free. This time, they faced the death penalty."
+  },
+  {
+   "type": "tombrob",
+   "mode": "cut",
+   "title": "Here's the twist",
+   "with": {"who": "tally", "expr": "surprised", "pose": "cheer"},
+   "conf_cue": "confession",
+   "cut_cue": "cut",
+   "ny_cue": "York.",
+   "sfx": [{"at": "twist.", "s": "riser"}, {"at": "cut", "s": "impact"}, {"at": "York.", "s": "whoosh"}],
+   "hold": 0.3,
+   "say": "Here's the twist. Their written confession was cut in half, and one half ended up in New York."
+  },
+  {
+   "type": "tombrob",
+   "mode": "statue",
+   "title": "The other half",
+   "with": {"who": "tally", "expr": "surprised", "pose": "point"},
+   "year_cue": "1935,",
+   "hide_cue": "hidden",
+   "king_cue": "Leopold",
+   "king_label": "future King Leopold II of Belgium",
+   "egypt_cue": "Egypt!",
+   "sfx": [{"at": "1935,", "s": "pop"}, {"at": "hidden", "s": "riser"}, {"at": "statue", "s": "ding"}, {"at": "Leopold", "s": "pop"}, {"at": "Egypt!", "s": "whoosh2"}],
+   "hold": 0.3,
+   "say": "The other half was found in 1935, hidden inside a little wooden statue that Belgium's future King Leopold the Second brought back from Egypt!"
+  },
+  {
+   "type": "tombrob",
+   "mode": "payoff",
+   "title": "What survived",
+   "with": {"who": "tally", "expr": "happy", "pose": "cheer", "emote": "idea"},
+   "gone_cue": "vanished",
+   "words_cue": "survived.",
+   "sfx": [{"at": "vanished", "s": "whoosh2"}, {"at": "survived.", "s": "ding"}],
+   "hold": 0.4,
+   "say": "The gold vanished long ago. Their words survived."
+  },
+  {
+   "type": "end",
+   "line": "The gold vanished. Their words survived.",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {"who": "tally", "expr": "happy", "pose": "wave"},
+   "sfx": [{"at": "Tally.", "s": "coin"}, {"at": "golden.", "s": "coin"}],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Over 3,000 years ago, tomb robbers in Egypt confessed, and we still have their words.\n\nAbout 1100 BC, in the reign of Pharaoh Ramesses IX, a gang went on trial for breaking into the pyramid of King Sobekemsaf with copper tools. On papyrus, their confession says: \"We stripped off the gold, which we found on the august mummy of this god.\" They robbed the queen as well, set fire to the coffins and divided the gold: 160 deben, about 14.5 kilos. One of them said he had been caught once before and paid 20 deben of gold to go free. Robbing a royal tomb was punishable by death.\n\nThe papyrus was later cut in half. The lower half went to New York. The upper half was found in 1935, hidden inside a small wooden statuette that the future King Leopold II of Belgium had brought back from Egypt.\n\nThe gold is long gone. Their words survived. Would you have looked inside the statue? Tell us in the comments.\n\nFollow for a new gold story every day.",
+ "hashtags": ["#gold", "#ancientegypt", "#truecrime", "#history", "#archaeology", "#goldfacts"],
+ "link": "https://www.goldtallyinternational.com/guides/gold-weight-units-around-the-world/?utm_source=instagram&utm_medium=social&utm_campaign=tally-tomb-robbers-papyrus",
+ "sources": [
+  "Wikipedia, Papyrus Leopold II (opened 2026-12-28 via search then fetch): 'dates to Year 16 of Ramesses IX'; 'the confessions of eight men who had broken into the tomb of'; 'We stripped off the gold, which we found on the august mummy of this god'; 'we also found the royal wife and collected all that we found on her'; lower half bought by Lord Amherst, 'sold to John Pierpont Morgan in 1913'; 'In 1935 the missing upper part was found by the Belgian Egyptologist' Jean Capart; the fragment 'had been hidden inside a wooden statuette' 'acquired by the future Belgian king Leopold II during one of his visits to Egypt in 1854 or 1862'. https://en.wikipedia.org/wiki/Papyrus_Leopold_II",
+  "Maria Golia, Policing the Necropolis, Lapham's Quarterly, 2022 (opened 2026-12-28): 'a Seventeenth Dynasty pharaoh'; '160 debens of pure gold, 14.5 kilograms (32 pounds)'; year 16 '(c. 1107 bc)'; 'impalement was reserved for the greatest of crimes, among which tomb-raiding ranked highly'. https://www.laphamsquarterly.org/roundtable/policing-necropolis",
+  "Stephane Polis, Papyrus Leopold II (exhibition catalogue, University of Liege, 2020) (opened 2026-12-28): '(around 1100 BC)'; 'a trial that took place in year 16 of Ramesses IX'; 'set fire to their coffins'; 'divided it all among ourselves'; 'I then took twenty gold deben' ... 'He freed me'; 'punishable by death'; the papyrus 'had been deliberately cut in half'; the Morgan Library holds the Amherst part, Brussels the upper part, found in an 'Osiride statuette brought back from his first voyage'. https://orbi.uliege.be/bitstream/2268/248652/1/Polis_2020_PapyrusLeopoldII_Eng.pdf",
+  "The Morgan Library and Museum, Amherst papyrus record (opened 2026-12-28): 'Purchased by J. Pierpont Morgan (1837-1913) in 1912'. https://themorgan.org/node/940006",
+  "World History Encyclopedia, Joshua J. Mark, Tomb Robbing in Ancient Egypt, 2017 (opened 2026-12-28): 'We took our copper tools and forced a way into the pyramid of this king through its innermost part'; 'We set fire to their coffins'; confession 'dated c. 1110 BCE'. https://www.worldhistory.org/article/1095/",
+  "Wikipedia, Sobekemsaf II (opened 2026-12-28): '160 deben of gold'; '32 lbs (14.5 kg)'; 'we set fire to their coffins'; 'a probable death sentence'. https://en.wikipedia.org/wiki/Sobekemsaf_II"
+ ]
+}
