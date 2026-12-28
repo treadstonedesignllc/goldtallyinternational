@@ -200,18 +200,28 @@ def price_webpage_ld(p, body):
     These 50+ pages carry most of our impressions but had only FAQPage and BreadcrumbList: no page node, no publisher
     link to /#org and no date, while the Bangla, Arabic, Urdu and Hindi price pages already had a WebPage node.
     dateModified is the exact time of the reference price printed on the page (the "Last reported price" stamp), and
-    is added only when that time is visible in the body, so structured and visible dates always agree."""
-    m = re.match(r"^/(gold|silver)-price/(?:[a-z0-9]+/)?$", p["path"])
-    if not m or p.get("noindex") or any(s.get("@type") in _PAGE_NODES for s in p["schema"]):
+    is added only when that time is visible in the body, so structured and visible dates always agree.
+    Local-language price pages (/bn/, /hi/, /ur/, /ar/ gold-price, task 202612280403 from A33) already carry their own
+    WebPage node without a date: the same rule adds dateModified to that node (they print the same English stamp)."""
+    m = re.match(r"^/(?:([a-z]{2})/)?(gold|silver)-price/(?:[a-z0-9]+/)?$", p["path"])
+    if not m or p.get("noindex"):
         return p["schema"]
     ref = registry.REF
-    if m.group(1) == "silver":
+    if m.group(2) == "silver":
         import content_silver
         ref = content_silver.SREF
+    stamp = ref and ref["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0") in body
+    if m.group(1):
+        if not stamp:
+            return p["schema"]
+        iso = ref["updated"].strftime("%Y-%m-%dT%H:%M:%S+00:00")
+        return [dict(s, dateModified=iso) if s.get("@type") == "WebPage" and not s.get("dateModified") else s for s in p["schema"]]
+    if any(s.get("@type") in _PAGE_NODES for s in p["schema"]):
+        return p["schema"]
     node = {"@context": "https://schema.org", "@type": "WebPage", "@id": DOMAIN + p["path"] + "#webpage", "url": DOMAIN + p["path"],
             "name": p["title"], "description": p["desc"], "inLanguage": p.get("lang", "en"),
             "isPartOf": {"@id": SITE_ID}, "publisher": ORG_REF}
-    if ref and ref["updated"].strftime("%d %b %Y, %H:%M UTC").lstrip("0") in body:
+    if stamp:
         node["dateModified"] = ref["updated"].strftime("%Y-%m-%dT%H:%M:%S+00:00")
     return [node] + p["schema"]
 
