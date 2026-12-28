@@ -1,0 +1,585 @@
+{
+ "id": "viral-2026-12-28",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "viral",
+ "slot": 8,
+ "music": "drive",
+ "title": "A $20 gold coin sold for $18.9 million",
+ "lesson": "In 1933 the US Mint struck 445,500 Saint-Gaudens double eagles ($20 gold coins) and released none; all but two (sent to the Smithsonian) were ordered melted. Some were stolen from the Mint; agents recovered and destroyed nine (1944 to 1952). One surfaced in 1996 and, after a settlement, became the only one legal to own privately; it sold for $7.59 million in 2002 and $18,872,250 at Sotheby's on 8 June 2021, the auction record for a coin. Ten more surrendered by the family of the Philadelphia jeweller who had distributed the stolen coins were ruled US property by a jury in 2011.",
+ "surprise": "A coin with a face value of $20 set the auction record for any coin at $18.9 million, and ten identical coins of the same gold belong to the United States and sit in Fort Knox.",
+ "on_screen_hook": "$20 gold coin. Sold for $18.9 million.",
+ "words": 105,
+ "reveal_at_word": 60,
+ "planned_seconds": "about 35 at 3.0 words a second (A09, 23 Dec); 36 to 38 with holds and hits. Do not pad past 108 words.",
+ "hook_scores": [
+  {
+   "n": 1,
+   "hook": "This twenty dollar gold coin sold for 18.9 million dollars.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 5,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 5,
+   "total": 30,
+   "usable": true,
+   "note": "Pick. Object and figure in sentence one (playbook 28 Dec). Exactly true: $18,872,250 at Sotheby's, 8 June 2021, face value $20. The reel delivers the why: 445,500 struck, ordered melted, a few stolen, one legal.",
+   "pick": true
+  },
+  {
+   "n": 2,
+   "hook": "445,500 of these gold coins were melted. One is legal to own.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 3,
+   "truth": 4,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 26,
+   "usable": false,
+   "note": "truth 4: Wikipedia counts 13 survivors (2 Smithsonian, 10 Fort Knox, 1 private); 'were melted' for all 445,500 overstates; clarity 3: two numbers"
+  },
+  {
+   "n": 3,
+   "hook": "Same gold coin: one sold for $18.9 million, ten can't be sold.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 3,
+   "truth": 4,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 26,
+   "usable": false,
+   "note": "truth 4: 'can't be sold' is a reading of government ownership, not a sourced statement; clarity 3: long"
+  },
+  {
+   "n": 4,
+   "hook": "A $20 coin. $18.9 million.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 5,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 5,
+   "total": 30,
+   "usable": true,
+   "note": "Total 30 too, but no verb and no 'gold' in the line; picked 1 for the spoken version and used this shape on screen"
+  },
+  {
+   "n": 5,
+   "hook": "The most valuable coin ever sold cost $20.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 4,
+   "truth": 3,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 24,
+   "usable": false,
+   "note": "truth 3: it never 'cost' $20; it was never released"
+  },
+  {
+   "n": 6,
+   "hook": "America ordered 445,500 gold coins melted. A few escaped.",
+   "shock": 4,
+   "curiosity": 5,
+   "clarity": 4,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 27,
+   "usable": true,
+   "note": "total 27, usable, but the money figure (the YouTube winner) is missing"
+  },
+  {
+   "n": 7,
+   "hook": "This gold coin is illegal to own. Except one.",
+   "shock": 5,
+   "curiosity": 5,
+   "clarity": 3,
+   "truth": 4,
+   "worldwide": 5,
+   "visual": 3,
+   "total": 25,
+   "usable": false,
+   "note": "truth 4: 'illegal' fits the 1933 coins only, and the line hides the year"
+  },
+  {
+   "n": 8,
+   "hook": "Thieves stole these gold coins from the US Mint.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 5,
+   "truth": 5,
+   "worldwide": 4,
+   "visual": 4,
+   "total": 26,
+   "usable": true,
+   "note": "total 26, usable; no figure, weaker shock"
+  },
+  {
+   "n": 9,
+   "hook": "Your $20 bill can't buy this $20 coin.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 3,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 3,
+   "total": 24,
+   "usable": false,
+   "note": "total 24, under 25; cute, not clear in 2 s"
+  },
+  {
+   "n": 10,
+   "hook": "A $20 gold coin is worth more than a mansion.",
+   "shock": 4,
+   "curiosity": 4,
+   "clarity": 4,
+   "truth": 3,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 24,
+   "usable": false,
+   "note": "truth 3: 'worth' implies a current value; we only state a past auction result"
+  },
+  {
+   "n": 11,
+   "hook": "Ten identical gold coins sit in Fort Knox. Nobody can buy them.",
+   "shock": 4,
+   "curiosity": 5,
+   "clarity": 4,
+   "truth": 4,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 26,
+   "usable": false,
+   "note": "truth 4: 'nobody can buy them' is not a sourced statement"
+  },
+  {
+   "n": 12,
+   "hook": "They melted 445,500 gold coins. Then the hunt began.",
+   "shock": 4,
+   "curiosity": 5,
+   "clarity": 4,
+   "truth": 4,
+   "worldwide": 4,
+   "visual": 4,
+   "total": 25,
+   "usable": false,
+   "note": "truth 4: same overstatement as 2"
+  },
+  {
+   "n": 13,
+   "hook": "The US government sued to get 10 gold coins back.",
+   "shock": 3,
+   "curiosity": 4,
+   "clarity": 4,
+   "truth": 4,
+   "worldwide": 4,
+   "visual": 3,
+   "total": 22,
+   "usable": false,
+   "note": "truth 4: the family sued the government after surrendering the coins"
+  },
+  {
+   "n": 14,
+   "hook": "One gold coin. 18.9 million dollars. Here's why.",
+   "shock": 4,
+   "curiosity": 5,
+   "clarity": 5,
+   "truth": 5,
+   "worldwide": 5,
+   "visual": 4,
+   "total": 28,
+   "usable": true,
+   "note": "total 28, usable; 'here's why' is filler next to 1"
+  },
+  {
+   "n": 15,
+   "hook": "This coin was supposed to be melted in 1933.",
+   "shock": 3,
+   "curiosity": 4,
+   "clarity": 4,
+   "truth": 4,
+   "worldwide": 4,
+   "visual": 3,
+   "total": 22,
+   "usable": false,
+   "note": "truth 4: melt year differs by source (1934 or 1937); weak shock"
+  }
+ ],
+ "chosen_hook": {
+  "n": 1,
+  "hook": "This twenty dollar gold coin sold for 18.9 million dollars.",
+  "total": 30,
+  "truth": 5
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "vault",
+   "camera": "punch",
+   "prop": {
+    "type": "ring",
+    "pos": "right"
+   },
+   "title": "$20 gold coin. Sold for $18.9 million.",
+   "highlight": [
+    "$18.9",
+    "million."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "twenty",
+     "s": "coin"
+    },
+    {
+     "at": "18.9",
+     "s": "impact"
+    },
+    {
+     "at": "dollars.",
+     "s": "impact"
+    }
+   ],
+   "say": "This twenty dollar gold coin sold for 18.9 million dollars.",
+   "instant": true,
+   "hold": 0.3,
+   "visual_note": "NEW VISUAL, frame 1, no build-up: one generic gold coin spinning on black velvet, '$20' and '1933' stamped on it (do NOT draw the real Saint-Gaudens design: no Liberty with torch, no flying eagle); a price counter races from $20 to $18,900,000 and stops with a hard hit on '18.9'. On-screen hook from the first frame: '$20 gold coin. Sold for $18.9 million.' The ring prop is a placeholder: replace with the coin."
+  },
+  {
+   "type": "number",
+   "label": "Struck in 1933",
+   "value": 445500,
+   "decimals": 0,
+   "prefix": "",
+   "suffix": " coins",
+   "sub": "Not one released",
+   "cue": "445,500",
+   "sfx": [
+    {
+     "at": "1933,",
+     "s": "whoosh"
+    },
+    {
+     "at": "445,500",
+     "s": "impact"
+    },
+    {
+     "at": "Not",
+     "s": "pop"
+    },
+    {
+     "at": "released.",
+     "s": "impact"
+    }
+   ],
+   "say": "In 1933, the US Mint struck 445,500. Not one was ever released.",
+   "visual_note": "NEW VISUAL: a coin press spitting out a flood of identical generic $20 coins while the counter runs to 445,500; on 'Not' a red 'NEVER RELEASED' stamp hits the pile.",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   }
+  },
+  {
+   "type": "statement",
+   "kicker": "The order",
+   "text": "Melt them all.",
+   "highlight": [
+    "Melt"
+   ],
+   "sfx": [
+    {
+     "at": "order",
+     "s": "riser"
+    },
+    {
+     "at": "Melt",
+     "s": "impact"
+    },
+    {
+     "at": "Two",
+     "s": "pop"
+    },
+    {
+     "at": "saved.",
+     "s": "ding"
+    }
+   ],
+   "say": "Then the order: melt them all. Two were saved.",
+   "visual_note": "NEW VISUAL: the pile slides toward a furnace glow; two coins hop out into a small museum case labelled 'Smithsonian'. No melt year on screen (sources differ).",
+   "with": {
+    "who": "tally",
+    "expr": "worried",
+    "pose": "explain"
+   }
+  },
+  {
+   "type": "statement",
+   "kicker": "Philadelphia Mint",
+   "text": "Some walked out the door.",
+   "highlight": [
+    "walked"
+   ],
+   "sfx": [
+    {
+     "at": "But",
+     "s": "whoosh"
+    },
+    {
+     "at": "stolen",
+     "s": "impact"
+    },
+    {
+     "at": "Mint.",
+     "s": "pop"
+    }
+   ],
+   "say": "But some were stolen from the Mint.",
+   "visual_note": "NEW VISUAL: two coins slip off a bench into a coat pocket in shadow; the door closes. No faces, no names.",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   }
+  },
+  {
+   "type": "number",
+   "label": "Recovered by US agents",
+   "value": 9,
+   "decimals": 0,
+   "prefix": "",
+   "suffix": " coins",
+   "sub": "Found and destroyed",
+   "cue": "Nine",
+   "sfx": [
+    {
+     "at": "Agents",
+     "s": "whoosh"
+    },
+    {
+     "at": "Nine",
+     "s": "impact"
+    },
+    {
+     "at": "destroyed.",
+     "s": "impact"
+    }
+   ],
+   "say": "Agents hunted them. Nine found, nine destroyed.",
+   "visual_note": "NEW VISUAL: a 1940s case file and magnifying glass; nine coins tick onto the file one by one, then each gets a red X. Do not write the agency's name on screen (check.py bans the word).",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "point"
+   }
+  },
+  {
+   "type": "statement",
+   "kicker": "1996, then a court settlement",
+   "text": "The only one you may legally own",
+   "highlight": [
+    "only"
+   ],
+   "sfx": [
+    {
+     "at": "1996.",
+     "s": "impact"
+    },
+    {
+     "at": "became",
+     "s": "whoosh"
+    },
+    {
+     "at": "only",
+     "s": "impact"
+    },
+    {
+     "at": "privately.",
+     "s": "coin"
+    }
+   ],
+   "say": "One more surfaced in 1996. It became the only one legal to own privately.",
+   "visual_note": "NEW VISUAL: one coin under a spotlight with a 'LEGAL' ribbon; an auction gavel comes down twice, cards '2002: $7.59 million' and '2021: $18.9 million' on screen only (hard hit on 'privately.'). The sale prices are not spoken, to keep the voice near 100 words.",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer"
+   }
+  },
+  {
+   "type": "statement",
+   "kicker": "The twist",
+   "text": "2004: ten more turn up",
+   "highlight": [
+    "ten"
+   ],
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "whoosh"
+    },
+    {
+     "at": "jeweller",
+     "s": "pop"
+    },
+    {
+     "at": "ten",
+     "s": "impact"
+    },
+    {
+     "at": "jury",
+     "s": "riser"
+    },
+    {
+     "at": "States.",
+     "s": "impact"
+    }
+   ],
+   "say": "The twist. In 2004, the family of the jeweller who helped pass them on turned up ten more. A jury ruled they belong to the United States.",
+   "visual_note": "NEW VISUAL: a metal box opens on ten identical coins; a jury box, a gavel, and a 'PROPERTY OF THE UNITED STATES' seal stamps across them. No family or jeweller names.",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   }
+  },
+  {
+   "type": "story",
+   "setting": "vault",
+   "prop": {
+    "type": "ring",
+    "pos": "right"
+   },
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "center",
+     "expr": "surprised",
+     "pose": "shrug",
+     "emote": "question"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "Same",
+     "s": "pop"
+    },
+    {
+     "at": "Knox.",
+     "s": "impact"
+    },
+    {
+     "at": "This",
+     "s": "coin"
+    }
+   ],
+   "say": "Same coin, same gold. Those ten sit in Fort Knox. This one?",
+   "visual_note": "Loop: Tally holds one coin up beside the ten (they slide behind a vault door marked 'Fort Knox'); on 'This one?' cut to the same spinning '$20 / 1933' coin as frame 1, counter reset to $20, so the reel runs straight back into 'This twenty dollar gold coin sold for 18.9 million dollars.'"
+  },
+  {
+   "type": "end",
+   "line": "Same coin, same gold. One legal to own.",
+   "cta": "Follow Tally for a new gold story every day",
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden.",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   }
+  }
+ ],
+ "title_options": [
+  {
+   "text": "A $20 gold coin sold for $18.9 million",
+   "pick": true
+  },
+  {
+   "text": "1933 Double Eagle: the $20 coin that sold for $18.9M"
+  },
+  {
+   "text": "445,500 gold coins melted. One sold for $18.9 million"
+  }
+ ],
+ "caption_options": [
+  {
+   "text": "This $20 gold coin sold for $18.9 million.\nIn 1933 the US Mint struck 445,500 twenty dollar gold coins, the 1933 Double Eagle, and released not one. All but two were ordered melted; those two went to the Smithsonian. Some were stolen from the Mint, and federal agents tracked down nine and destroyed them. One more surfaced in 1996 and, after a court settlement, became the only 1933 Double Eagle legal for private ownership. It sold for $7.59 million in 2002 and for $18,872,250 at Sotheby's on 8 June 2021, the most ever paid for a coin at auction.\nThe twist: in 2004 the family of the Philadelphia jeweller who had helped pass the stolen coins on produced ten more. In 2011 a jury ruled they belong to the United States. Same coin, same gold.\nSave this for the next time someone says a coin is only worth its face value. Which part of the story surprised you most?",
+   "pick": true
+  },
+  {
+   "text": "445,500 gold coins were struck in 1933. Not one was released.\nTwo went to the Smithsonian, a few were stolen from the Mint, and one became the only 1933 Double Eagle legal to own privately. In 2021 it sold for $18.9 million, the auction record for a coin. Ten more turned up in 2004; a jury ruled they belong to the United States.\nSave this. Would you have handed the ten back?"
+  },
+  {
+   "text": "Same coin, same gold: one sold for $18.9 million, ten sit with the US government.\nThe 1933 Double Eagle was a $20 gold coin that was ordered melted before release. One survivor is legal to own privately and set the auction record in 2021. Ten found with a jeweller's family in 2004 were ruled US property in 2011.\nSave this. Which side would you have taken in that trial?"
+  }
+ ],
+ "hashtag_options": [
+  {
+   "tags": [
+    "#gold",
+    "#1933doubleeagle",
+    "#goldcoin",
+    "#coincollecting",
+    "#history"
+   ],
+   "pick": true
+  },
+  {
+   "tags": [
+    "#gold",
+    "#doubleeagle",
+    "#numismatics",
+    "#rarecoins"
+   ]
+  },
+  {
+   "tags": [
+    "#gold",
+    "#goldcoins",
+    "#usmint",
+    "#truecrime"
+   ]
+  }
+ ],
+ "caption": "This $20 gold coin sold for $18.9 million.\nIn 1933 the US Mint struck 445,500 twenty dollar gold coins, the 1933 Double Eagle, and released not one. All but two were ordered melted; those two went to the Smithsonian. Some were stolen from the Mint, and federal agents tracked down nine and destroyed them. One more surfaced in 1996 and, after a court settlement, became the only 1933 Double Eagle legal for private ownership. It sold for $7.59 million in 2002 and for $18,872,250 at Sotheby's on 8 June 2021, the most ever paid for a coin at auction.\nThe twist: in 2004 the family of the Philadelphia jeweller who had helped pass the stolen coins on produced ten more. In 2011 a jury ruled they belong to the United States. Same coin, same gold.\nSave this for the next time someone says a coin is only worth its face value. Which part of the story surprised you most?",
+ "hashtags": [
+  "#gold",
+  "#1933doubleeagle",
+  "#goldcoin",
+  "#coincollecting",
+  "#history"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-spot-fake-gold-coins/?utm_source=instagram&utm_medium=social&utm_campaign=tally-1933-double-eagle",
+ "sources": [
+  "Smithsonian Magazine, 11 Jun 2021, 'The World's Most Valuable Coin Sells at Auction for $18.9 Million' (opened via fetch for A46, 28 Dec 2026; stored copy of 27 Dec 2026): \"the U.S. Mint's director ordered the melting of all 1933 Double Eagles, which had been struck but never issued\"; \"Two specimens were given to the Smithsonian Institution.\"; Weitzman \"purchased the gold $20 coin for $7.59 million in 2002\"; \"the only legally privately owned 1933 Double Eagle known to survive today\"; sold at auction on June 8, 2021. https://www.smithsonianmag.com/smart-news/1933-double-eagle-sells-189-million-sets-world-record-most-valuable-coin-180977965/",
+  "Wikipedia, '1933 double eagle' (opened 28 Dec 2026; stored copy of 23 Nov 2026): \"445,500 specimens of this Saint-Gaudens double eagle were minted in 1933\"; \"none were officially circulated\"; \"all but two were ordered to be melted down\"; coins \"were stolen, possibly by the U.S. Mint cashier\"; investigation began March 1944, \"A ninth coin was recovered and destroyed in 1952\"; \"In 1996, a double eagle surfaced again\"; 2002 \"final sale price to $7,590,020.00\"; \"sold that day for $18,872,250\" (8 June 2021), \"the most expensive coin ever sold\"; ten surrendered September 2004 by the jeweller's daughter; \"On July 20, 2011, after a ten-day trial, a jury ruled unanimously in favor of the United States government\"; survivors: 2 Smithsonian, 10 Fort Knox, 1 private; face value $20. https://en.wikipedia.org/wiki/1933_double_eagle",
+  "CoinNews, 31 Jul 2026, 'U.S. Mint to Unite All 11 1933 $20 Double Eagles in Pittsburgh' (opened 28 Dec 2026): \"The Philadelphia Mint produced 445,500 Double Eagles dated 1933, but the $20 gold pieces were never released into circulation.\"; \"Other pieces left the Mint without authorization.\"; an investigation \"beginning in 1944 recovered nine of those coins over the next decade\"; \"It sold for $7.59 million in 2002\"; \"the only 1933 Double Eagle that may be privately owned\"; \"Ten more 1933 Double Eagles emerged in 2004\"; \"a jury ruled for the government in 2011.\" https://www.coinnews.net/2026/07/31/1933-double-eagles-pittsburgh/",
+  "US Mint press release, 28 Jul 2026, quoted by A45 in brief-2026-12-28.md (refused to the fetch tool for A46 this run): \"A 10th piece was recovered in 1996, with that case ending in a unique settlement\"; \"Ten more specimens surfaced in 2004, this time in the possession of the family of the Philadelphia jeweler who had facilitated the distribution of the stolen Double Eagles in the 1930s\"; they \"remain the property of the United States\". https://www.usmint.gov/news/press-releases/united-states-mint-to-display-11-1933-double-eagle-gold-coins-together-for-the-first-time",
+  "PCGS, 7 Feb 2022, quoted by A45 (refused to the fetch tool for A46 this run): \"sold for $18,872,250 on June 8, 2021, at a Sotheby's auction to become the world's most valuable coin ever sold at auction\"; \"Only one 1933 Saint-Gaudens Double Eagle is legal for private ownership\". https://www.pcgs.com/news/majestic-1933-saint-gaudens-double-eagle"
+ ],
+ "sources_checked": "28 Dec 2026, A46: the US Mint, PCGS, Money Metals and US Mint 2002 pages were refused to the fetch tool (PROVENANCE_REQUIRED, unattended run). Every spoken and on-screen fact was re-confirmed on three other pages that did open (Smithsonian Magazine, Wikipedia, CoinNews), and matches A45's US Mint and PCGS quotes: $20 face value; 445,500 struck in 1933, none released; all but two ordered melted, two to the Smithsonian; some stolen from the Mint; nine recovered and destroyed; one surfaced in 1996, the only one legal to own privately; $7.59 million (2002) and $18,872,250 (8 Jun 2021, Sotheby's, most ever for a coin); 2004 ten more with the family of the jeweller who distributed the stolen coins; 2011 jury for the government; ten at Fort Knox (Wikipedia). Do not say: a melt year (1934 or 1937 by source); 'the only one that exists' (13 survive); that the ten 'can never be sold'; 'first time' the coins were shown together (CoinNews: ten were shown in Denver in 2006); 11 coins held by the Mint (Wikipedia counts 10); the sting or the Waldorf-Astoria; King Farouk; any names of the cashier, jeweller, family, dealer or buyer; the reason gold coins were withdrawn (not re-opened); any value today or later. 'Agents' stands for the federal investigators the sources name; the agency's name is kept off screen because check.py bans its first word.",
+ "caption_note": "The routine asks for a last caption line that is a question for comments; the playbook (A48, 28 Dec, instruction 3) asks for a save line. Each caption ends with one line that does both. The 2002 and 2021 sale prices live on screen and in the caption to keep the voice near 105 words.",
+ "visual_note": "New visuals: one generic gold coin marked '$20' and '1933' (never the real Saint-Gaudens design: no Liberty with torch, no flying eagle), a price counter $20 to $18,900,000 (frame 1 and loop), a coin press and the 445,500 counter, a furnace with two coins hopping into a 'Smithsonian' case, a coat pocket at a Mint bench, a 1940s case file with nine coins crossed out, a 'LEGAL' ribbon with gavel cards '2002: $7.59 million' and '2021: $18.9 million', a metal box of ten coins, a jury box and a 'PROPERTY OF THE UNITED STATES' seal, a vault door marked 'Fort Knox'. Suggested new scene type 'eagle33' with modes spin, press, melt, pocket, file, legal, jury, knox. setting 'vault' is the closest existing setting; the ring prop in scenes 1 and 8 is a placeholder for the coin. Hard hits on '18.9', '445,500', 'Melt', 'stolen', 'Nine', 'only', 'ten', 'States.', 'Knox.'.",
+ "end_note": "Twist line ('Same coin, same gold. Those ten sit in Fort Knox. This one?') sits before the sign-off and cuts back to the frame 1 coin, so the loop lands on 'This twenty dollar gold coin sold for 18.9 million dollars.'"
+}
