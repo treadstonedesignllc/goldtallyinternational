@@ -83,7 +83,7 @@ guide("scrap-gold-explained", "Scrap Gold Price Today: How Much Is Old Gold Wort
 
 <h2>How much scrap gold is sold?</h2>
 <p>The World Gold Council reports recycled gold supply each quarter. In the third quarter of 2026, recycling was 314.5 tonnes, down 8% from 342.7 tonnes a year earlier and the lowest quarterly total since the fourth quarter of 2023. The Council said India's recycling fell 12% year on year as households pledged gold for loans and exchanged old jewellery for new instead of selling it. Exchange has no net effect on supply, so it is not counted. Recycling rose 12% in Europe and 8% in the United States over the same period.</p>
-<p>Exchange matters for sellers too. In India, the Gulf and much of Asia, a jeweller will often credit old gold against a new piece. Compare that credit with a cash offer, and check the making charge on the new item, explained in <a href="/guides/gold-making-charges-explained/">gold making charges</a>.</p>
+<p>Exchange matters for sellers too. In India, the Gulf and much of Asia, a jeweller will often credit old gold against a new piece. Compare that credit with a cash offer, and check the making charge on the new item, explained in <a href="/guides/gold-making-charges-explained/">gold making charges</a>. Some local trade bodies publish their buy-back figure: the Coimbatore Jewellers Association's list of 19 December 2026 gave a 22K return rate of ₹10,633 per gram against a selling rate of ₹11,685, about 91% of it, as our <a href="/guides/gold-rate-in-coimbatore-today/">gold rate in Coimbatore</a> page records.</p>
 
 <h2>Getting a fair scrap offer</h2>
 <ol>
