@@ -148,3 +148,4 @@
 - On Christmas, two students stole 94 gold treasures (148.json, delivered 2026-12-27 slot 7)
 - Thieves used a bomb to steal a 2,500-year-old gold helmet (149.json, delivered 2026-12-28 slot 1)
 - Eight bushrangers hid behind a rock to rob a gold coach (150.json, delivered 2026-12-28 slot 2)
+- IN PROGRESS 2026-12-28 slot 8: A $20 gold coin sold for $18.9 million
