@@ -24098,7 +24098,7 @@ function buildEugowra(el, sc) {
     o.tTop = pill(468, 66, "#FFFFFF", "#1B120C", sc.top_text || "Near Eugowra", 38);
     o.tTime = pill(200, 170, "#1F3A68", "#FFE7A0", sc.time_label || "about 5 p.m.");
     o.stamp = g(dbStamp("BLOCKED", 340, null, 60), s, 0);
-    o.tSlow = pill(300, 300, "#FFFFFF", "#1B120C", sc.slow_label || "slowed to a walk");
+    o.tSlow = pill(270, 370, "#FFFFFF", "#1B120C", sc.slow_label || "slowed to a walk");
     return o;
   }
   if (o.mode === "ambush") {
@@ -24179,7 +24179,7 @@ function drawEugowra(o, sc, lt) {
     const aq = eb(prog(lt, a0 - .2, .4)) * (1 - eo(prog(lt, c0 - .3, .3)));
     o.ask.setAttribute("opacity", clamp(aq * 1.6, 0, 1).toFixed(2)); o.ask.setAttribute("transform", "translate(468 360) rotate(" + (6 * Math.sin(lt * 4)).toFixed(1) + ") scale(" + (.3 + .7 * aq).toFixed(3) + ")");
     popIn(o.tTop, eb(prog(lt, p0 - .1, .4)), 468, 66);
-    const mq = eo(prog(lt, c0 - .3, 1.4)), x = 1220 - 620 * mq, moving = mq < 1;
+    const mq = eo(prog(lt, c0 - .3, 1.4)), x = 1500 - 900 * mq;
     coachAt(x, 610, 1.1, lt);
     const bx = x - 60 * 1.1, by = 610 - 184 * 1.1 - 18;
     o.glints.forEach((e, k) => { const q = clamp(prog(lt, g0 - .1 + k * .1, .5), 0, 1), sx = 760 + (k % 3) * 50, sy = 240 + (k % 2) * 40; const px = sx + (bx - sx) * q, py = sy + (by - sy) * q - 110 * Math.sin(q * Math.PI); e.setAttribute("opacity", (q > 0 && q < 1 ? 1 : 0).toFixed(2)); e.setAttribute("transform", "translate(" + px.toFixed(1) + " " + py.toFixed(1) + ")"); });
@@ -24198,8 +24198,8 @@ function drawEugowra(o, sc, lt) {
     const cq = eo(clamp(lt / Math.max(.5, s0 + .3), 0, 1)), x = -120 + 420 * cq;
     coachAt(x, 620, .95, lt < s0 + .3 ? lt * (1 - .7 * cq) : (s0 + .3) * .3);
     o.drays.forEach((d, k) => { const q = eo(prog(lt, b0 - .5 + k * .2, .8)), dx = 1200 - 640 * q + k * 240, dy = 600 - k * 4; d.innerHTML = egDray(q < 1 ? lt : 0); d.setAttribute("transform", "translate(" + dx.toFixed(1) + " " + dy + ") scale(" + (.82 - k * .06) + ")"); });
-    stamp(o.stamp, b0 + .2, 640, 300, -8);
-    popIn(o.tSlow, eb(prog(lt, s0 - .1, .4)), 300, 300);
+    stamp(o.stamp, b0 + .2, 680, 260, -8);
+    popIn(o.tSlow, eb(prog(lt, s0 - .1, .4)), 270, 370);
     return;
   }
   if (o.mode === "ambush") {
