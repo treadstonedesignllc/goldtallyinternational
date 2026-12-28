@@ -1597,6 +1597,47 @@ function mxRoll() { // toilet paper roll, centre 0,0, about 90 wide
 function mxCloset() { // plain wooden wardrobe with a bag on top, bottom centre 0,0, about 300 wide, 460 tall
   return '<rect x="-150" y="-420" width="300" height="420" rx="8" fill="#8A5A34" stroke="#4A2E18" stroke-width="6"/><path d="M0 -410 L0 -10" stroke="#4A2E18" stroke-width="5"/><rect x="-136" y="-404" width="126" height="384" rx="5" fill="none" stroke="#6A4224" stroke-width="4"/><rect x="10" y="-404" width="126" height="384" rx="5" fill="none" stroke="#6A4224" stroke-width="4"/><circle cx="-16" cy="-210" r="8" fill="#F0C75A"/><circle cx="16" cy="-210" r="8" fill="#F0C75A"/>';
 }
+// ---------- goldhelm (149.json): generic drawings for the January 2025 theft of a Dacian gold helmet and three gold armbands from the Drents Museum in Assen (PBS/AP, Smithsonian, DutchNews, OM, CBS). No real likeness: a rounded gold helmet with two big eyes under curved brows above a face opening, rows of studs and zigzag cheek bands; spiral-ended gold armbands; a museum door; faceless silhouettes only, no names.
+function ghGrad(id) { return '<defs><linearGradient id="' + id + 'g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".5" stop-color="#F0C75A"/><stop offset="1" stop-color="#B07D22"/></linearGradient></defs>'; }
+function ghHelmet(id, dent) { // bottom centre 0,0, about 250 wide, 290 tall. Includes its own gradient. Eyes are class ghEye (for blinking); dent adds a small dent mark (class ghDent)
+  const G = 'url(#' + id + 'g)';
+  let s = ghGrad(id);
+  s += '<path d="M-124 0 L-124 -150 Q-124 -292 0 -292 Q124 -292 124 -150 L124 0 Z" fill="' + G + '" stroke="#7A5514" stroke-width="6" stroke-linejoin="round"/>';
+  s += '<path d="M-70 0 L-70 -92 Q-70 -128 0 -128 Q70 -128 70 -92 L70 0 Z" fill="#241A12" stroke="#7A5514" stroke-width="6"/>';
+  [-1, 1].forEach(d => {
+    s += '<path d="M' + (d * 120) + ' -30 l' + (-d * 13) + ' -16 l' + (-d * 13) + ' 16 l' + (-d * 13) + ' -16 l' + (-d * 10) + ' 12" stroke="#8A5E12" stroke-width="5" fill="none" stroke-linejoin="round"/>';
+    s += '<path d="M' + (d * 120) + ' -74 l' + (-d * 13) + ' -16 l' + (-d * 13) + ' 16 l' + (-d * 13) + ' -16" stroke="#8A5E12" stroke-width="5" fill="none" stroke-linejoin="round"/>';
+    for (let y = -14; y > -120; y -= 22) s += '<circle cx="' + (d * 76) + '" cy="' + y + '" r="5" fill="#FFF0B8" stroke="#8A5E12" stroke-width="2"/>';
+    s += '<path d="M' + (d * 12) + ' -198 Q' + (d * 52) + ' -232 ' + (d * 98) + ' -196" stroke="#7A5514" stroke-width="9" fill="none" stroke-linecap="round"/>';
+    s += '<g class="ghEye"><ellipse cx="' + (d * 54) + '" cy="-166" rx="36" ry="22" fill="#FFF6D8" stroke="#7A5514" stroke-width="5"/><circle cx="' + (d * 54) + '" cy="-166" r="12" fill="#8A5E12"/><circle cx="' + (d * 54 - 4) + '" cy="-170" r="4" fill="#FFFFFF"/></g>';
+  });
+  for (let k = -5; k <= 5; k++) { const a = k * .26; s += '<circle cx="' + (112 * Math.sin(a)).toFixed(1) + '" cy="' + (-150 - 128 * Math.cos(a)).toFixed(1) + '" r="5.5" fill="#FFF0B8" stroke="#8A5E12" stroke-width="2"/>'; }
+  s += '<path d="M-124 -138 Q0 -112 124 -138" stroke="#8A5E12" stroke-width="5" fill="none"/>';
+  s += '<path d="M-96 -232 Q-70 -272 -20 -280" stroke="#FFFFFF" stroke-width="10" fill="none" stroke-linecap="round" opacity=".35"/>';
+  if (dent) s += '<g class="ghDent"><path d="M60 -258 Q76 -246 92 -256" stroke="#7A5514" stroke-width="5" fill="none"/><path d="M62 -252 Q76 -242 90 -250" stroke="#5E3F0A" stroke-width="3" fill="none" opacity=".7"/></g>';
+  return s;
+}
+function ghBand(id) { // gold armband with spiral ends, centre 0,0, about 150 wide. Uses gradient id+"g" (call ghGrad(id) first or draw after ghHelmet(id))
+  const G = 'url(#' + id + 'g)';
+  return '<ellipse cx="0" cy="0" rx="62" ry="26" fill="none" stroke="#7A5514" stroke-width="20"/><ellipse cx="0" cy="0" rx="62" ry="26" fill="none" stroke="' + G + '" stroke-width="13"/>' +
+    [-1, 1].map(d => '<circle cx="' + (d * 70) + '" cy="-4" r="16" fill="' + G + '" stroke="#7A5514" stroke-width="5"/><path d="M' + (d * 70) + ' -4 m-7 0 a7 7 0 1 1 7 7 a4 4 0 1 1 -4 -4" stroke="#7A5514" stroke-width="3" fill="none"/>').join('') +
+    '<path d="M-40 -20 Q0 -30 40 -20" stroke="#FFFFFF" stroke-width="4" fill="none" opacity=".4"/>';
+}
+function ghDots(withBands) { // dotted outline of the helmet (and three bands), bottom centre 0,0
+  let s = '<path d="M-124 0 L-124 -150 Q-124 -292 0 -292 Q124 -292 124 -150 L124 0" fill="none" stroke="#F0C75A" stroke-width="7" stroke-dasharray="16 12"/>';
+  if (withBands) [-200, 200, 0].forEach((x, k) => { s += '<ellipse cx="' + x + '" cy="' + (k === 2 ? 50 : -20) + '" rx="62" ry="26" fill="none" stroke="#F0C75A" stroke-width="6" stroke-dasharray="12 10"/>'; });
+  return s;
+}
+function ghDoor() { // museum entrance: stone frame and double door, bottom centre 0,0, about 300 wide, 380 tall; leaves are class ghL and ghR
+  return '<rect x="-160" y="-390" width="320" height="390" rx="6" fill="#C9C1B0" stroke="#6A6254" stroke-width="6"/><rect x="-120" y="-340" width="240" height="340" fill="#140E0A"/>' +
+    '<g class="ghL"><rect x="-120" y="-340" width="120" height="340" fill="#5A3A22" stroke="#2A1A0E" stroke-width="5"/><rect x="-104" y="-320" width="88" height="130" rx="4" fill="none" stroke="#3A2414" stroke-width="5"/><circle cx="-16" cy="-160" r="7" fill="#C9A24B"/></g>' +
+    '<g class="ghR"><rect x="0" y="-340" width="120" height="340" fill="#5A3A22" stroke="#2A1A0E" stroke-width="5"/><rect x="16" y="-320" width="88" height="130" rx="4" fill="none" stroke="#3A2414" stroke-width="5"/><circle cx="16" cy="-160" r="7" fill="#C9A24B"/></g>';
+}
+function ghFlag(nl) { // small flag on a pin, pin foot at 0,0, about 110 tall
+  const f = nl ? '<rect x="0" y="-100" width="72" height="16" fill="#AE1C28"/><rect x="0" y="-84" width="72" height="16" fill="#FFFFFF"/><rect x="0" y="-68" width="72" height="16" fill="#21468B"/>'
+    : '<rect x="0" y="-100" width="24" height="48" fill="#002B7F"/><rect x="24" y="-100" width="24" height="48" fill="#FCD116"/><rect x="48" y="-100" width="24" height="48" fill="#CE1126"/>';
+  return '<path d="M0 0 L0 -104" stroke="#3A3026" stroke-width="6" stroke-linecap="round"/>' + f + '<rect x="0" y="-100" width="72" height="48" fill="none" stroke="#1B120C" stroke-width="3"/><circle r="9" fill="#E5534B" stroke="#7A1A14" stroke-width="3"/>';
+}
 function prop(type, label) {
   const lab = label ? `<text x="200" y="380" text-anchor="middle" font-family="Inter" font-weight="800" font-size="40" fill="#F7F1E3">${label}</text>` : "";
   const P = {
@@ -1733,6 +1774,19 @@ function prop(type, label) {
         `<rect x="10" y="326" width="380" height="16" rx="4" fill="#3A3026"/>` +
         `<g class="mxtag1" opacity="0"><rect x="28" y="20" width="344" height="62" rx="31" fill="#1F7A4A" stroke="#FFFFFF" stroke-width="5"/><text x="226" y="62" text-anchor="middle" font-family="Inter" font-weight="900" font-size="28" fill="#FFFFFF">CHRISTMAS 1985</text><g transform="translate(62 76) scale(.32)">${mxTree()}</g></g>` +
         `<g class="mxtag2" opacity="0"><rect x="60" y="20" width="280" height="62" rx="31" fill="#F0C75A" stroke="#7A5210" stroke-width="5"/><text x="200" y="63" text-anchor="middle" font-family="Inter" font-weight="900" font-size="32" fill="#1B120C">94 GOLD PIECES</text></g>`;
+    })(),
+    helmbomb: (() => { // hook prop (149.json): see the goldhelm block in template.html. A gold helmet with two big eyes glows on a plinth in a glass case from frame 1 with a 2,500 YEARS OLD tag; on bomb_cue a flash and smoke puffs burst, the glass cracks and the case shakes; on grab_cue the helmet lifts away to a dotted outline with a red ? and STOLEN! replaces the tag
+      return `<defs><radialGradient id="ghgl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".75"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient><radialGradient id="ghfl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFFFFF" stop-opacity="1"/><stop offset=".4" stop-color="#FFD24A" stop-opacity=".85"/><stop offset="1" stop-color="#FF7A2A" stop-opacity="0"/></radialGradient></defs>` +
+        `<ellipse class="ghglow" cx="200" cy="230" rx="200" ry="160" fill="url(#ghgl)" opacity=".6"/>` +
+        `<g class="ghcase"><rect x="50" y="100" width="300" height="236" rx="10" fill="#9CC4E8" fill-opacity=".12" stroke="#CFE3F4" stroke-width="5"/><path d="M70 120 L110 310" stroke="#FFFFFF" stroke-width="6" opacity=".25"/>` +
+        `<g class="ghhelm"><g transform="translate(200 318) scale(.66)">${ghHelmet("pgh")}</g></g>` +
+        `<g class="ghdots" opacity="0"><g transform="translate(200 318) scale(.66)">${ghDots(false)}</g><text x="200" y="250" text-anchor="middle" font-family="Inter" font-weight="900" font-size="72" fill="#E5534B" stroke="#FFFFFF" stroke-width="3">?</text></g>` +
+        `<g class="ghcrack" opacity="0"><path d="M150 150 L176 186 L160 214 L196 240 M176 186 L214 172 L240 196 M160 214 L120 226 M196 240 L230 268 L262 254" stroke="#FFFFFF" stroke-width="5" fill="none" stroke-linejoin="round"/><circle cx="176" cy="186" r="10" fill="#FFFFFF" opacity=".8"/></g>` +
+        `<rect x="40" y="326" width="320" height="16" rx="4" fill="#5A4A3A"/></g>` +
+        `<ellipse class="ghflash" cx="200" cy="230" rx="220" ry="200" fill="url(#ghfl)" opacity="0"/>` +
+        [0, 1, 2, 3, 4, 5].map(k => `<circle class="ghsmoke" data-k="${k}" r="${34 + (k % 3) * 10}" fill="#8A8F98" opacity="0"/>`).join("") +
+        `<g class="ghtag1" opacity="0"><rect x="50" y="20" width="300" height="62" rx="31" fill="#F0C75A" stroke="#7A5210" stroke-width="5"/><text x="200" y="63" text-anchor="middle" font-family="Inter" font-weight="900" font-size="30" fill="#1B120C">2,500 YEARS OLD</text></g>` +
+        `<g class="ghtag2" opacity="0"><rect x="90" y="20" width="220" height="62" rx="31" fill="#E5534B" stroke="#FFFFFF" stroke-width="5"/><text x="200" y="63" text-anchor="middle" font-family="Inter" font-weight="900" font-size="34" fill="#FFFFFF">STOLEN!</text></g>`;
     })(),
     swedecrowns: (() => { // hook prop (146.json): see the strangnas block in template.html. Two gold crowns and an orb glow on red cushions in a glass case from frame 1 with a ROYAL GOLD tag; on grab_cue the glass cracks, the case shakes and the regalia lift away to dotted outlines; on boat_cue water slides in and a white motorboat carrying the two crowns races in with spray, BY SPEEDBOAT! replaces the tag
       const dots = `<g class="swdots" opacity="0"><circle cx="88" cy="250" r="44" fill="none" stroke="#F0C75A" stroke-width="5" stroke-dasharray="11 9"/><circle cx="200" cy="270" r="30" fill="none" stroke="#F0C75A" stroke-width="5" stroke-dasharray="11 9"/><circle cx="312" cy="262" r="40" fill="none" stroke="#F0C75A" stroke-width="5" stroke-dasharray="11 9"/><text x="200" y="215" text-anchor="middle" font-family="Inter" font-weight="900" font-size="64" fill="#E5534B" stroke="#FFFFFF" stroke-width="3">?</text></g>`;

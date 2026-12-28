@@ -1,1 +1,178 @@
-{}
+{
+ "id": "sample-149",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "music": "drive",
+ "title": "Thieves used a bomb to steal a 2,500-year-old gold helmet",
+ "lesson": "In the early hours of 25 January 2025, on the last weekend of a six-month exhibition, thieves used a homemade firework bomb and a sledgehammer to break into the Drents Museum in Assen, the Netherlands, and took the 2,500-year-old Coțofenești helmet of almost pure gold and three gold armbands on loan from Romania; in April 2026 the helmet and two armbands came back in a deal with the three men arrested, and were returned to Romania.",
+ "surprise": "A famous gold helmet is almost impossible to sell, so experts feared it had been melted, yet it came back over a year later with only a small dent.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "museum",
+   "wall": false,
+   "plain": true,
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.6,
+   "title": "A 2,500-year-old gold helmet. Stolen with a bomb.",
+   "highlight": ["gold", "bomb."],
+   "characters": [
+    {"who": "tally", "pos": "right", "expr": "surprised", "pose": "point"}
+   ],
+   "prop": {"type": "helmbomb", "pos": "left", "size": 560, "left": 10, "top": 560, "bomb_cue": "bomb,", "grab_cue": "grab"},
+   "sfx": [
+    {"at": "bomb,", "s": "impact"},
+    {"at": "grab", "s": "whoosh"},
+    {"at": "helmet!", "s": "riser"}
+   ],
+   "say": "Thieves broke into a museum with a homemade bomb, to grab a golden helmet!"
+  },
+  {
+   "type": "goldhelm",
+   "mode": "ask",
+   "title": "Did anyone see it again?",
+   "with": {"who": "tally", "expr": "thinking", "pose": "think", "emote": "question"},
+   "where_cue": "see",
+   "year_cue": "Netherlands,",
+   "sfx": [
+    {"at": "see", "s": "pop"},
+    {"at": "Netherlands,", "s": "whoosh2"}
+   ],
+   "say": "So did anyone ever see it again? Let's go to the Netherlands, 2025."
+  },
+  {
+   "type": "goldhelm",
+   "mode": "loan",
+   "title": "A helmet from Romania",
+   "with": {"who": "tally", "expr": "happy", "pose": "point"},
+   "from_cue": "Romania,",
+   "loan_cue": "loan",
+   "show_cue": "six-month",
+   "gold_cue": "gold,",
+   "age_cue": "2,500",
+   "eyes_cue": "eyes.",
+   "sfx": [
+    {"at": "Romania,", "s": "pop"},
+    {"at": "loan", "s": "whoosh"},
+    {"at": "six-month", "s": "pop"},
+    {"at": "gold,", "s": "coin"},
+    {"at": "2,500", "s": "ding"},
+    {"at": "eyes.", "s": "pop"}
+   ],
+   "hold": 0.3,
+   "say": "It came from Romania, on loan for a six-month show: almost pure gold, 2,500 years old, with two big eyes."
+  },
+  {
+   "type": "goldhelm",
+   "mode": "blast",
+   "title": "3:25 in the morning",
+   "with": {"who": "tally", "expr": "surprised", "pose": "shrug"},
+   "weekend_cue": "weekend,",
+   "time_cue": "3:25",
+   "blast_cue": "blast",
+   "hammer_cue": "sledgehammer.",
+   "gone_cue": "vanished.",
+   "sfx": [
+    {"at": "weekend,", "s": "pop"},
+    {"at": "3:25", "s": "ding"},
+    {"at": "blast", "s": "impact"},
+    {"at": "sledgehammer.", "s": "impact"},
+    {"at": "vanished.", "s": "whoosh2"}
+   ],
+   "hold": 0.3,
+   "say": "On the show's last weekend, at 3:25 in the morning, a blast shattered the windows. Then, a sledgehammer. The helmet and three gold armbands vanished."
+  },
+  {
+   "type": "goldhelm",
+   "mode": "arrest",
+   "title": "Where was the gold?",
+   "with": {"who": "tally", "expr": "thinking", "pose": "explain"},
+   "arrest_cue": "arrested",
+   "days_cue": "days.",
+   "nogold_cue": "gold.",
+   "melt_cue": "melted,",
+   "sell_cue": "sell.",
+   "sfx": [
+    {"at": "arrested", "s": "impact"},
+    {"at": "days.", "s": "pop"},
+    {"at": "gold.", "s": "pop"},
+    {"at": "melted,", "s": "riser"},
+    {"at": "sell.", "s": "impact"}
+   ],
+   "hold": 0.3,
+   "say": "Police arrested three men within days. But no gold. Experts feared it was melted, because a famous helmet is nearly impossible to sell."
+  },
+  {
+   "type": "goldhelm",
+   "mode": "deal",
+   "title": "Here's the twist",
+   "with": {"who": "tally", "expr": "surprised", "pose": "cheer"},
+   "year_cue": "year",
+   "deal_cue": "deal,",
+   "home_cue": "home",
+   "sfx": [
+    {"at": "twist.", "s": "riser"},
+    {"at": "year", "s": "whoosh"},
+    {"at": "deal,", "s": "pop"},
+    {"at": "home", "s": "ding"}
+   ],
+   "hold": 0.3,
+   "say": "Here's the twist. Over a year later, the men made a deal, and in April 2026 the helmet went home to Romania!"
+  },
+  {
+   "type": "goldhelm",
+   "mode": "dent",
+   "title": "What came back",
+   "with": {"who": "tally", "expr": "thinking", "pose": "explain"},
+   "dent_cue": "dent,",
+   "bands_cue": "armbands",
+   "court_cue": "47",
+   "miss_cue": "missing.",
+   "sfx": [
+    {"at": "dent,", "s": "pop"},
+    {"at": "armbands", "s": "coin"},
+    {"at": "47", "s": "impact"},
+    {"at": "missing.", "s": "whoosh2"}
+   ],
+   "hold": 0.3,
+   "say": "A tiny dent, no lasting damage. Two armbands came back too. The three men got 47 months each. But the third armband is still missing."
+  },
+  {
+   "type": "goldhelm",
+   "mode": "payoff",
+   "title": "Gold that came home",
+   "with": {"who": "tally", "expr": "happy", "pose": "cheer", "emote": "idea"},
+   "old_cue": "2,500",
+   "night_cue": "night.",
+   "sfx": [
+    {"at": "2,500", "s": "whoosh"},
+    {"at": "night.", "s": "ding"}
+   ],
+   "hold": 0.4,
+   "say": "Gold that survived 2,500 years, nearly lost forever in one night."
+  },
+  {
+   "type": "end",
+   "line": "A gold helmet, home again",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {"who": "tally", "expr": "happy", "pose": "wave"},
+   "sfx": [
+    {"at": "Tally.", "s": "coin"},
+    {"at": "golden.", "s": "coin"}
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Thieves broke into a museum with a homemade bomb to grab a 2,500-year-old gold helmet.\n\nIn the early hours of 25 January 2025, on the last weekend of a six-month exhibition at the Drents Museum in Assen, the Netherlands, thieves used a homemade firework bomb and a sledgehammer to get in. They took the Coțofenești helmet, made of almost pure gold, and three gold armbands, all on loan from the National History Museum in Bucharest, Romania.\n\nThree men were arrested within days, but the gold had vanished. Experts feared it had been melted down, because a world-famous helmet is virtually unsellable. Then, in April 2026, the helmet and two of the armbands were recovered in a deal with the three men, slightly dented but with no permanent damage, and handed back to Romania. In June 2026 the three were each sentenced to 47 months in prison. At that time the third armband was still missing.\n\nWhat would you have guessed: melted, or hidden? Tell us in the comments.\n\nFollow for a new gold story every day.",
+ "hashtags": ["#gold", "#heist", "#romania", "#museum", "#truecrime", "#history"],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-store-gold-safely/?utm_source=instagram&utm_medium=social&utm_campaign=tally-gold-helmet",
+ "sources": [
+  "PBS NewsHour (AP), A priceless Romanian helmet is recovered after thieves broke in with a homemade bomb and sledgehammer, 2 Apr 2026 (opened 2026-12-28 via search then fetch): 'Thieves used a homemade firework bomb and sledgehammer to break into the museum'; 'the last weekend of a six-month-long exhibition'; 'the 2,500-year-old Cotofenesti helmet'; 'along with three golden wristbands'; 'There were fears the helmet may have been melted down'; 'virtually unsellable'; 'as part of a deal prosecutors reached with three men arrested for the heist'; 'The helmet is slightly dented, but there will be no permanent damage'; 'Two of three missing armbands were also recovered'. https://www.pbs.org/newshour/arts/a-priceless-romanian-helmet-is-recovered-after-thieves-broke-in-with-a-homemade-bomb-and-sledgehammer",
+  "DutchNews, Stolen Romanian helmet has been recovered, Apr 2026 (opened 2026-12-28): 'The heist occurred at around 3:25 am on a Saturday morning'; 'an explosion shattered windows'; 'crafted from almost pure gold and dating from 500 BC'; 'loaned to the museum by the National History Museum in Bucharest'. https://www.dutchnews.nl/2026/04/stolen-romanian-helmet-has-been-recovered-dutch-media/",
+  "Smithsonian Magazine (opened 2026-12-28): 'in the early hours of January 25, 2025'; 'Dutch police arrested three people in connection with the burglary just a few days later'; 'Above the helmet's face cut-out are two large, detailed eyes below curved eyebrows'. https://www.smithsonianmag.com/smart-news/thieves-allegedly-stole-gold-helmet-lost-european-culture-returned-it-180988487/",
+  "Openbaar Ministerie (Dutch Public Prosecution Service), Stolen Romanian art treasures returned to Romania, 2 Apr 2026 (opened 2026-12-28): 'The Coțofenești Helmet and two of the three Dacian gold bracelets ... have been returned to Romania.' https://www.om.nl/actueel/nieuws/2026/04/02/stolen-romanian-art-treasures-returned-to-romania",
+  "CBS News, 5 Jun 2026 (opened 2026-12-28): 'Three men were each sentenced to 47 months in prison on Friday'; 'The third bracelet is still missing.' https://www.cbsnews.com/news/dutch-museum-theft-romania-relics-robbery-sentencing/",
+  "Drents Museum statement after the ruling, 5 Jun 2026 (opened 2026-12-28): 'the helmet and two bracelets have now been safely returned to Romania with limited damage'; appeal for 'the last missing bracelet'. https://drentsmuseum.nl/en/news/statement-from-de-drents-museum-following-the-judges-ruling"
+ ]
+}
