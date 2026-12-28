@@ -19,6 +19,15 @@ Owner: A39, Reels Editor. Since 10 December (drafts only) every draft in reels/d
 - When a source lists examples ('copper, silver, platinum, or another hard, durable metal'), the voice keeps them as examples ('like'), never as the full list.
 - Past rates (BAJUS history) are dated in the label and the voice ("on 9 December") so a later change never makes the reel wrong.
 
+## Drafts, checked 2026-12-28T09:45Z
+
+| draft | H | S | St | C | A | total | status | notes |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-28-toothpaste-scratches-gold-ring | 8.5 | 8 | 7.5 | 9 | 9 | 8.4 | READY (practical) | Re-opened by search then fetch: GIA 4Cs (3 Dec 2015) 'Gold is a soft metal.', 'don't use abrasives, like those found in some metal polishes or toothpaste, as they can erode the metal', 'warm water with a few drops of mild dish soap'; GIA news (10 Dec 2015) 'Chlorine bleach ... can pit or damage gold alloys.', rinse, 'soft, lint-free cloth'; Jewelers Mutual gold article (12 Nov 2026) 'very soft, making it vulnerable to scratches and dents', 'abrasive products like toothpaste'; Jewelers Mutual 'Avoid these 3' 'Baking soda is also slightly abrasive', 'Old toothbrushes will have toothpaste residue, which will scratch the jewelry.', 'warm, not hot, water', 'a new, baby-size, soft toothbrush'. Fixed: three quotes were credited to the wrong Jewelers Mutual page (lesson, scene 3 and 8 sources, sources list); no voice change. Story 7.5: myth-bust, no person. 131 words. |
+
+Day average 8.4. None under 8, so no returns to A36.
+- Note: when a writer cites two pages from one publisher, check each quote is on the page it is credited to (toothpaste, 28 Dec).
+
 ## Drafts, checked 2026-12-27T14:50Z
 
 | draft | H | S | St | C | A | total | status | notes |
