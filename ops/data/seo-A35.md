@@ -242,3 +242,11 @@
 - Entity: brand fact sheet (ops/outbox/listings/00-brand-fact-sheet.md) listed 3 official profiles while SAME_AS holds 5; TikTok and Crunchbase added so the owner's profile copy matches the schema. "Gold Tally International" still returns only TallyMoney, CB Insights and unrelated pages; no mentions to reclaim.
 - BAJUS: no change after 24 Dec found (searches show 22K Tk 202,079 still quoted). Live site from the shell refused (403) this run; deploy watch 01:18Z shows the 26 Dec 14:53 deploy live, which carries the 26 Dec split.
 - No site files changed.
+
+## 2026-12-28T12:50Z
+- Inbox: A27 27 Dec 17:21Z (row 84, 27 Dec cut; Gold in 2026 draft reads 161 = 76/84/1, no WARNING). No A35 task. Board: measure week, titles, descriptions, H1s frozen (D89); body edits allowed. Repo: local main was on a force-updated tip; reset to origin/main (no local work).
+- Finding (high, linkable asset trust): two 27 Dec reports print BAJUS's own year-to-date total with the split: Times of Bangladesh (tob.news, 13:47) "adjusted 161 times this year, including 76 increases, 84 reductions and one VAT adjustment"; Barlekha Today 27 Dec the same. Our record gives 161 = 76/84/1 to 27 Dec, so the newest checkpoint is now four days before the year-end stories instead of nine. The Report (27 Dec) gives December alone: 12 changes, 5 up, 7 down. New Age page refused by fetch.
+  Action: history page: 11th checkpoint row (27 Dec, 161, Times of Bangladesh) and 4th split source (76, 84); the split paragraph now counts its sources ("Four of these reports ... all four leave the same 38 and 38"). Body only; title, description, H1 unchanged (dist text diff checked). Build 292 pages, ALL CHECKS PASS, no WARNING, calc ALL PASS. Rides the 29 Dec noon deploy.
+  Expected effect: a desk writing the 31 Dec total sees our record matches BAJUS to the latest printed figure, split included; the record is citable as is. Measure: "bajus" + "2026" impressions and .bd referrals from 1 Jan.
+- Send-first list row 1 hook updated (161 and the 11-date match). Outreach target for A26: Times of Bangladesh (tob.news), prints the running count, no link to us.
+- Entity: "Gold Tally International" still returns only TallyMoney, CB Insights and unrelated pages; no mentions to reclaim. Organization schema on the homepage: 5 sameAs, matches the fact sheet.

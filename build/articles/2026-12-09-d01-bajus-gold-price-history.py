@@ -62,6 +62,7 @@ _bj_ckpts = [
     ("2026-11-26", "23:59", 146, "Bonik Barta", "https://en.bonikbarta.com/business/kj8dsoYeBDcuHdxM"),
     ("2026-12-11", "10:00", 156, "Daily Sun", "https://www.daily-sun.com/business/914287"),
     ("2026-12-22", "23:59", 159, "Barlekha Today", "https://barlekhatoday.com/en/news/bn-20261222-25109"),
+    ("2026-12-27", "23:59", 161, "Times of Bangladesh", "https://tob.news/bajus-announces-fresh-gold-price-cut-2/"),
 ]
 _bj_ck_ok = []
 for _d, _t, _rep, _pub, _url in _bj_ckpts:
@@ -78,7 +79,11 @@ _bj_splits = [
     ("2026-07-21", "23:59", 44, 47, "The Business Standard (UNB)", "https://www.tbsnews.net/bangladesh/bajus-raises-gold-price-tk1633-bhori-1493736"),
     ("2026-08-22", "23:59", 54, 51, "UNB", "https://unb.com.bd/category/Bangladesh/bajus-hikes-gold-price-by-tk-5482-per-bhori/193610"),
     ("2026-11-26", "23:59", 68, 77, "Bonik Barta", "https://en.bonikbarta.com/business/kj8dsoYeBDcuHdxM"),
+    # A35, 28 Dec: Times of Bangladesh 27 Dec 13:47 (opened 28 Dec): "adjusted 161 times this year, including 76 increases,
+    # 84 reductions and one VAT adjustment"; Barlekha Today 27 Dec prints the same figures.
+    ("2026-12-27", "23:59", 76, 84, "Times of Bangladesh", "https://tob.news/bajus-announces-fresh-gold-price-cut-2/"),
 ]
+_bj_nw = {2: "Two", 3: "Three", 4: "Four", 5: "Five", 6: "Six"}.get(len(_bj_splits), str(len(_bj_splits)))
 _bj_dir = [(_bj_ch0 or 0)] + _bj_ch[1:]  # 22K change made by each row (0 for an oldest row without a known prior rate)
 def _bj_ud(_d, _t):
     _sel = [c for r, c in zip(_bj_rows, _bj_dir) if "2026-06-20" <= r["effective"][:10] and (r["effective"][:10], r.get("time") or "00:00") <= (_d, _t)]
@@ -96,9 +101,9 @@ _bj_u26, _bj_d26 = _bj_ud("2026-12-31", "23:59")
 _bj_up26, _bj_down26 = _bj_pre_up + _bj_u26, _bj_pre_down + _bj_d26
 _bj_split_txt = (f": {_bj_up26} rises, {_bj_down26} cuts and one VAT adjustment" if _bj_split_ok and _bj_up26 + _bj_down26 + 1 == _bj_y26 else ", including one VAT adjustment")
 _bj_split_html = ("" if not _bj_split_ok else
-    "<p>Three of these reports also split BAJUS's total into rises and cuts: "
+    f"<p>{_bj_nw} of these reports also split BAJUS's total into rises and cuts: "
     + "; ".join(f'<a href="{_bj_esc(u)}" rel="noopener">{_bj_esc(p)}</a>, {_bj_day(d, True)}: {ru} rises, {rd} cuts' for d, t, ru, rd, p, u in _bj_splits)
-    + f", each with one VAT adjustment. Take this record's changes from 20 June off each figure and all three leave the same {_bj_pre_up} rises and {_bj_pre_down} cuts for 1 January to 19 June, so BAJUS's own tally agrees with the direction of every change listed here.</p>")
+    + f", each with one VAT adjustment. Take this record's changes from 20 June off each figure and all {_bj_nw.lower()} leave the same {_bj_pre_up} rises and {_bj_pre_down} cuts for 1 January to 19 June, so BAJUS's own tally agrees with the direction of every change listed here.</p>")
 _bj_ck_html = ("" if len(_bj_ck_ok) < 3 else
     '<h3>Checked against BAJUS\'s own count</h3><p>BAJUS gives reporters a running total of its changes in the year. Each figure below was printed in a national or local report on that day; the last column adds the changes in this record to the 77 counted before 20 June. The two agree on every date listed.</p>'
     '<div class="tbl-wrap"><table class="tbl"><caption class="sr">BAJUS running totals of 2026 gold price changes compared with this record</caption>'

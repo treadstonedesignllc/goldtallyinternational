@@ -4,7 +4,7 @@ For the owner on his return (31 Dec). There are 52 drafts in this folder; nothin
 
 | # | Draft | Outlet and address | Our page (clicks, impressions, position, 28 days) | Why it is high value |
 |---|---|---|---|---|
-| 1 | 2026-12-10-bdnews24-bajus-history.md (in Gmail drafts) | bdnews24, newsroom@bdnews24.com | /guides/bajus-gold-price-history/ (1, 25, 6.6) | Source of most rows in our record. Hook: BAJUS changed its rates 159 times in 2026 to 22 Dec, the only sourced full-year count (last year outlets printed 75, 91 and 93). Year-end stories run 31 Dec. |
+| 1 | 2026-12-10-bdnews24-bajus-history.md (in Gmail drafts) | bdnews24, newsroom@bdnews24.com | /guides/bajus-gold-price-history/ (1, 25, 6.6) | Source of most rows in our record. Hook: the only sourced full-year record; BAJUS's own total printed on 27 Dec (161: 76 rises, 84 cuts, 1 VAT, Times of Bangladesh and Barlekha Today) equals our record on all 11 checkpoint dates (A35, 28 Dec; A26 refreshes the figure the morning you send). Last year outlets printed 75, 91 and 93. Year-end stories run 31 Dec. |
 | 2 | 2026-12-10-unb-bajus-history.md (in Gmail drafts) | UNB, newsdesk@unb.com.bd | same | UNB's year-end gold story ran 31 Dec last year and was carried by TBS. |
 | 3 | 2026-12-10-financialexpress-bajus-history.md (in Gmail drafts) | The Financial Express, editor@thefinancialexpress.com.bd | same | Business daily read by the trade; one row sourced to it. |
 | 4 | 2026-12-16-khaleejtimes-nri-gold-caps.md | Khaleej Times, news@khaleejtimes.com (for Waheed Abbas) | /guides/bringing-gold-to-india-from-abroad/ (4, 670, 11.3) | National UAE daily; the article still states the 2016 value caps that the Baggage Rules 2026 removed. Same writer does the 1 Jan gold year review. |
