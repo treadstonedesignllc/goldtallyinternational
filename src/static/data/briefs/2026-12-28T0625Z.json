@@ -1,0 +1,376 @@
+{
+  "updated": "2026-12-28T06:25:00Z",
+  "price_note": "Spot gold fell 1.3% to $3,592.51 an ounce by 04:13 GMT on Monday 28 December, Reuters reported, and US gold futures for February fell 1.1% to $3,605.00, in thin holiday trade.",
+  "fundamental": {
+    "score": -0.64,
+    "confidence": "Medium"
+  },
+  "headline": "Gold falls 1.3% as a firm dollar and January Fed rate rise bets weigh; more tankers hit near Hormuz",
+  "summary": "Spot gold fell 1.3% to $3,592.51 an ounce by 04:13 GMT on 28 December, Reuters reported, and is down over 16% this year. Traders saw an 85% chance of a US rate rise in January on CME's FedWatch tool and the dollar held firm, Reuters reported; the minutes of the Fed's December meeting are due on 30 December. The Joint Maritime Information Center kept the Strait of Hormuz threat at severe and said more tanker attacks were highly likely, and Iran's army said three more tankers hit mines overnight, while the centre says Iran's mine claims remain unconfirmed. Bearish weight is 6 and bullish weight 2 out of 9, a raw reading of -0.89, adjusted by 0.25 towards zero to -0.64 because a January rate rise is already largely priced in; confidence is medium.",
+  "factors": [
+    {
+      "name": "US interest rates",
+      "direction": "bearish",
+      "weight": 3,
+      "detail": "Traders saw an 85% chance of a US rate rise in January on CME's FedWatch tool, Reuters reported on 28 December, and the minutes of the Fed's latest meeting are due on Wednesday 30 December. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
+      "source": {
+        "title": "MyJoyOnline (Reuters): Gold drops over 1% as Fed rate-hike bets, firm dollar weigh",
+        "url": "https://www.myjoyonline.com/gold-drops-over-1-as-fed-rate-hike-bets-firm-dollar-weigh/"
+      }
+    },
+    {
+      "name": "The US dollar",
+      "direction": "bearish",
+      "weight": 2,
+      "detail": "The US dollar held firm on 28 December, Reuters reported, naming it with rate rise bets as the weight on gold; FXStreet said the dollar index remained within a 105.75 to 106.60 range. A firm dollar makes gold more expensive for buyers using other currencies.",
+      "source": {
+        "title": "Business Recorder (Reuters): Gold slips as firm dollar, Fed rate-hike bets weigh",
+        "url": "https://www.brecorder.com/news/40455588/gold-slips-as-firm-dollar-fed-rate-hike-bets-weigh"
+      }
+    },
+    {
+      "name": "Year-end selling and thin trade",
+      "direction": "bearish",
+      "weight": 1,
+      "detail": "Gold posted a third straight weekly fall on Thursday, is down more than 13% in the quarter and over 16% this year, on track for its biggest annual fall since 2013, Reuters reported. Ajay Kedia of Kedia Commodities pointed to profit-taking in thin holiday trading. Low volumes can make price moves larger than usual.",
+      "source": {
+        "title": "MyJoyOnline (Reuters): Gold drops over 1% as Fed rate-hike bets, firm dollar weigh",
+        "url": "https://www.myjoyonline.com/gold-drops-over-1-as-fed-rate-hike-bets-firm-dollar-weigh/"
+      }
+    },
+    {
+      "name": "US Treasury yields",
+      "direction": "neutral",
+      "weight": 1,
+      "detail": "US Treasury yields dipped in early trade on 28 December, FXStreet reported, without giving levels. Lower yields reduce the cost of holding gold, but a small move in thin holiday trade has a limited effect.",
+      "source": {
+        "title": "FXStreet: Morning briefing, the US Treasury yields have dipped",
+        "url": "https://www.fxstreet.com/analysis/morning-briefing-the-us-treasury-yields-have-dipped-202612280437"
+      }
+    },
+    {
+      "name": "Iran and Gulf shipping attacks",
+      "direction": "bullish",
+      "weight": 2,
+      "detail": "The Joint Maritime Information Center kept its threat level for the Strait of Hormuz at severe and said further attacks on tankers remained highly likely, counting 16 vessels struck in the strait since the start of December. Iran's army said three more tankers hit mines and caught fire overnight into 28 December; the centre says Iran's mine claims are unconfirmed and official reports point to projectile hits. Risk to energy shipping usually supports demand for safe assets.",
+      "source": {
+        "title": "Israel National News: Maritime security center warns of further attacks in Hormuz",
+        "url": "https://www.israelnationalnews.com/news/439736"
+      }
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-28",
+      "title": "Iran's army says three more tankers struck mines and caught fire east of the Strait of Hormuz overnight",
+      "source": "The Express Tribune (Anadolu)",
+      "url": "https://tribune.com.pk/story/2647794/iran-says-3-more-tankers-struck-sea-mines-caught-fire-east-of-strait-of-hormuz",
+      "impact": "bullish",
+      "why": "Further reported attacks keep the risk to energy shipping in place, which usually supports demand for safe assets; Iran did not name the tankers and the claims are not independently confirmed."
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Spot gold falls 1.3% to $3,592.51 as a firm dollar and an 85% chance of a January Fed rate rise weigh",
+      "source": "MyJoyOnline (Reuters)",
+      "url": "https://www.myjoyonline.com/gold-drops-over-1-as-fed-rate-hike-bets-firm-dollar-weigh/",
+      "impact": "bearish",
+      "why": "Expected rate rises and a firm dollar raise the cost of holding gold, which pays no interest, and thin holiday volumes can enlarge moves."
+    },
+    {
+      "date": "2026-12-28",
+      "title": "US Treasury yields dip in early trade while the dollar index stays within a 105.75 to 106.60 range",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/analysis/morning-briefing-the-us-treasury-yields-have-dipped-202612280437",
+      "impact": "neutral",
+      "why": "Lower yields usually ease pressure on gold, while a steady dollar gives no relief, so the two pull in different directions."
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Maritime security centre keeps the Hormuz threat at severe, counts 251 incidents since 1 March and says US forces helped 105 vessels pass from 24 to 26 December",
+      "source": "Israel National News",
+      "url": "https://www.israelnationalnews.com/news/439736",
+      "impact": "bullish",
+      "why": "A formal warning that more tanker attacks are highly likely keeps the risk to energy shipping in place, which usually supports demand for safe assets."
+    },
+    {
+      "date": "2026-12-27",
+      "title": "A tanker is struck by an unknown projectile 18 nautical miles northeast of Khasab in Oman, UKMTO says, with all crew safe",
+      "source": "GMA News (Reuters)",
+      "url": "https://www.gmanetwork.com/news/topstories/world/1013877/tanker-struck-by-unknown-projectile-off-oman-s-khasab-ukmto-says/story/",
+      "impact": "bullish",
+      "why": "An attack confirmed by the UK maritime agency, near a strait that carried nearly a fifth of global crude supply before the war, keeps shipping risk in focus."
+    }
+  ],
+  "calendar": [
+    {
+      "when": "2026-12-30T19:00:00Z",
+      "event": "Minutes of the Federal Reserve's 8 and 9 December meeting",
+      "country": "US",
+      "why": "The minutes show how many officials favour further rate rises, which shapes yields and the dollar.",
+      "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "when": "2027-01-05T15:00:00Z",
+      "event": "US Job Openings and Labor Turnover Survey (JOLTS) for November",
+      "country": "US",
+      "why": "Labour market strength shapes expectations for Fed rate rises and the dollar.",
+      "source": "https://www.bls.gov/schedule/news_release/jolts.htm"
+    },
+    {
+      "when": "2027-01-08T13:30:00Z",
+      "event": "US Employment Situation report for December",
+      "country": "US",
+      "why": "Jobs and wage figures shape expectations for the Fed's January decision, yields and the dollar.",
+      "source": "https://www.bls.gov/schedule/news_release/empsit.htm"
+    }
+  ],
+  "watch": [
+    "Whether bets on a January Fed rate rise (85% on CME FedWatch) change before the Fed meets on 26 and 27 January.",
+    "The minutes of the Fed's December meeting on 30 December, the November JOLTS report on 5 January and the December US jobs report on 8 January.",
+    "The dollar, which held firm on 28 December, and US Treasury yields after they dipped in early trade.",
+    "Shipping through the Strait of Hormuz, where the maritime security centre says more tanker attacks are highly likely and calls Iran's mine claims unconfirmed.",
+    "Price moves in thin year-end trade, with US markets closed for New Year's Day on 1 January."
+  ],
+  "history": [
+    {
+      "updated": "2026-12-13T12:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-13T18:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T00:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T06:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T12:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T18:16:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T00:14:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T12:13:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T12:21:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T18:21:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-16T00:22:00Z",
+      "fundamental": -0.33
+    },
+    {
+      "updated": "2026-12-16T06:20:00Z",
+      "fundamental": -0.33
+    },
+    {
+      "updated": "2026-12-16T12:20:00Z",
+      "fundamental": -0.33
+    },
+    {
+      "updated": "2026-12-16T18:21:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-17T00:21:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-17T06:24:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-17T12:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-17T18:22:00Z",
+      "fundamental": -0.67
+    },
+    {
+      "updated": "2026-12-18T00:17:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-18T06:20:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-18T12:20:00Z",
+      "fundamental": -0.44
+    },
+    {
+      "updated": "2026-12-18T18:20:00Z",
+      "fundamental": -0.2
+    },
+    {
+      "updated": "2026-12-19T00:21:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-19T06:20:00Z",
+      "fundamental": -0.44
+    },
+    {
+      "updated": "2026-12-19T12:20:00Z",
+      "fundamental": -0.67
+    },
+    {
+      "updated": "2026-12-19T18:21:00Z",
+      "fundamental": -0.2
+    },
+    {
+      "updated": "2026-12-20T00:21:00Z",
+      "fundamental": -0.67
+    },
+    {
+      "updated": "2026-12-20T06:21:00Z",
+      "fundamental": -0.67
+    },
+    {
+      "updated": "2026-12-20T12:20:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-20T18:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-21T00:17:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-21T06:15:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-21T12:20:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-21T18:17:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-22T00:15:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-22T06:15:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-22T12:25:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-22T18:20:00Z",
+      "fundamental": -0.44
+    },
+    {
+      "updated": "2026-12-23T00:20:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-23T06:30:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-23T12:25:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-23T18:25:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-24T00:21:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-24T06:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-24T12:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-24T18:25:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-25T00:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-25T06:20:00Z",
+      "fundamental": -0.3
+    },
+    {
+      "updated": "2026-12-25T12:25:00Z",
+      "fundamental": -0.42
+    },
+    {
+      "updated": "2026-12-26T00:25:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-26T00:26:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-26T06:14:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-26T12:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-26T18:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-27T00:25:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-27T06:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-27T12:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-27T18:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-28T00:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-28T06:25:00Z",
+      "fundamental": -0.64
+    }
+  ]
+}
