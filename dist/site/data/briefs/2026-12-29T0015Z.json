@@ -1,0 +1,402 @@
+{
+  "updated": "2026-12-29T00:15:00Z",
+  "price_note": "Spot gold was around $3,607 an ounce at the US open on Monday 28 December, down more than 1% on the day, Euronews reported; US gold futures for February were $3,598.70 at 9:52 a.m. ET (14:52 GMT), after opening at $3,659.70, Yahoo Finance reported.",
+  "fundamental": {
+    "score": -0.35,
+    "confidence": "Medium"
+  },
+  "headline": "Gold slips below $3,600 as the dollar firms after US strikes on Cuba; Iran rejects direct talks",
+  "summary": "US gold futures fell to $3,598.70 an ounce on 28 December from an opening price of $3,659.70, Yahoo Finance reported, and spot gold was down more than 1% at around $3,607 by the US open, Euronews reported. The dollar rose after President Trump said US forces struck a military facility and naval shipyard in Havana, with the dollar index near a 21-month high at 106.37, and markets still price an 85% chance of a Fed rate rise in January, The National reported; the US 10-year yield was around 5.015%. Iran confirmed it received a US message proposing direct talks but rejected talks unless its demands are met, the Times of Israel reported, while restrictions on the Strait of Hormuz remain. Bearish weight is 6 and bullish weight 3 out of 10, with one neutral factor, a raw reading of -0.60, adjusted by 0.25 towards zero to -0.35 because a January rate rise is already largely priced in; confidence is medium.",
+  "factors": [
+    {
+      "name": "US interest rates",
+      "direction": "bearish",
+      "weight": 3,
+      "detail": "Markets price an 85% chance of one more Fed rate rise in January and US 10-year Treasury yields are above 5%, Vijay Valecha of Century Financial told The National on 28 December; Euronews put the 10-year yield at around 5.015%. Higher rates and yields make interest-paying assets more attractive than gold, which pays no interest.",
+      "source": {
+        "title": "The National: Dollar gains and stocks falter as US strike on Cuba rattles investor sentiment",
+        "url": "https://www.thenationalnews.com/business/markets/2026/12/28/dollar-gains-and-stocks-falter-as-us-strike-on-cuba-rattles-investor-sentiment/"
+      }
+    },
+    {
+      "name": "The US dollar",
+      "direction": "bearish",
+      "weight": 2,
+      "detail": "The dollar index rose 0.2% to 106.37 on 28 December, near a 21-month high, after the US strikes on Cuba, The National reported, citing Reuters. A stronger dollar makes dollar-priced gold more expensive for buyers overseas.",
+      "source": {
+        "title": "The National: Dollar gains and stocks falter as US strike on Cuba rattles investor sentiment",
+        "url": "https://www.thenationalnews.com/business/markets/2026/12/28/dollar-gains-and-stocks-falter-as-us-strike-on-cuba-rattles-investor-sentiment/"
+      }
+    },
+    {
+      "name": "Year-end selling and thin trade",
+      "direction": "bearish",
+      "weight": 1,
+      "detail": "Gold is down more than 13% in the quarter and over 16% this year, on track for its biggest annual fall since 2013, Reuters reported on 28 December. Ajay Kedia of Kedia Commodities pointed to profit-taking amid thin holiday trading volumes. Low volumes can make price moves larger than usual.",
+      "source": {
+        "title": "Business Recorder (Reuters): Gold slips as firm dollar, Fed rate-hike bets weigh",
+        "url": "https://www.brecorder.com/news/40455588/gold-slips-as-firm-dollar-fed-rate-hike-bets-weigh"
+      }
+    },
+    {
+      "name": "US strikes on Cuba",
+      "direction": "neutral",
+      "weight": 1,
+      "detail": "President Trump said US forces destroyed a military facility and naval shipyard in the Port of Havana on 28 December, and Cuban state media confirmed strikes on the port, Euronews reported. Gold fell rather than rose; Vijay Valecha of Century Financial said this reflects monetary policy dominating safe-haven demand and expects the market effect to be short-lived unless energy shipping is threatened.",
+      "source": {
+        "title": "Euronews: Wall Street slips and dollar rises after US strikes on Cuba",
+        "url": "https://www.euronews.com/2026/12/28/wall-street-slips-and-dollar-rises-after-us-strikes-on-cuba"
+      }
+    },
+    {
+      "name": "Iran, the Strait of Hormuz and shipping attacks",
+      "direction": "bullish",
+      "weight": 2,
+      "detail": "Iran confirmed on 28 December that it received a US message proposing direct talks but rejected talks unless its demands are met, the Times of Israel reported; Iran keeps restrictions on the Strait of Hormuz and the US blockades Iranian ports. A tanker was struck off Oman's Khasab on 27 December, UKMTO said. Risk to energy shipping usually supports demand for safe assets.",
+      "source": {
+        "title": "Times of Israel: Iran rejects direct talks with Washington, confirms US proposed meeting",
+        "url": "https://www.timesofisrael.com/iran-rejects-direct-talks-with-washington-confirms-us-proposed-meeting/"
+      }
+    },
+    {
+      "name": "Central bank gold buying",
+      "direction": "bullish",
+      "weight": 1,
+      "detail": "Central banks bought a net 321 tonnes of gold in the third quarter, 42% more than a year earlier, and 675 tonnes in the first nine months, 6% more than in the same period of 2025, the World Gold Council reported. Steady official buying supports demand over the longer term but is not driving daily moves.",
+      "source": {
+        "title": "World Gold Council: Gold Demand Trends Q3 2026, central banks",
+        "url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026/central-banks"
+      }
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-28",
+      "title": "US gold futures fall to $3,598.70 at 9:52 a.m. ET after opening at $3,659.70",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/personal-finance/investing/article/gold-prices-today-monday-december-28-2026-gold-prices-down-significantly-following-airstrikes-on-cuba-145844423.html",
+      "impact": "bearish",
+      "why": "Gold extended its losses into the US session, falling below $3,600 even after the US strikes on Cuba."
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Wall Street slips and the dollar rises after US strikes on Cuba; gold falls more than 1% to around $3,607",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/28/wall-street-slips-and-dollar-rises-after-us-strikes-on-cuba",
+      "impact": "bearish",
+      "why": "A firmer dollar and US 10-year yields near 5% weigh on gold, which pays no interest; Brent eased 0.3% to $90.53."
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Iran confirms the US proposed direct talks but rejects them unless its demands are met",
+      "source": "Times of Israel",
+      "url": "https://www.timesofisrael.com/iran-rejects-direct-talks-with-washington-confirms-us-proposed-meeting/",
+      "impact": "bullish",
+      "why": "No sign of talks keeps tension between Washington and Tehran, and the risk to Gulf shipping, in place."
+    },
+    {
+      "date": "2026-12-28",
+      "title": "The dollar index rises to 106.37, near a 21-month high, as markets price an 85% chance of a January Fed rate rise",
+      "source": "The National",
+      "url": "https://www.thenationalnews.com/business/markets/2026/12/28/dollar-gains-and-stocks-falter-as-us-strike-on-cuba-rattles-investor-sentiment/",
+      "impact": "bearish",
+      "why": "A strong dollar and expected rate rises raise the cost of holding gold for buyers outside the US."
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Spot gold falls 1% to $3,602.04 by 02:33 GMT as a firm dollar and Fed rate rise bets weigh",
+      "source": "Business Recorder (Reuters)",
+      "url": "https://www.brecorder.com/news/40455588/gold-slips-as-firm-dollar-fed-rate-hike-bets-weigh",
+      "impact": "bearish",
+      "why": "Gold opened the last trading week of the year lower, down more than 16% for 2026."
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Iran's army says three more tankers struck mines and caught fire east of the Strait of Hormuz overnight",
+      "source": "Open (with inputs from ANI)",
+      "url": "https://openthemagazine.com/world/strait-of-hormuz-iran-claims-three-more-tankers-caught-fire-after-hitting-naval-mines",
+      "impact": "bullish",
+      "why": "Further reported attacks keep the risk to energy shipping in place, which usually supports demand for safe assets; Iran did not name the tankers and the claims are not independently verified."
+    },
+    {
+      "date": "2026-12-27",
+      "title": "A tanker is struck by an unknown projectile 18 nautical miles northeast of Khasab in Oman, UKMTO says, with all crew safe",
+      "source": "MarineLink (Reuters)",
+      "url": "https://www.marinelink.com/news/tanker-struck-off-oman-crew-reported-safe-545360",
+      "impact": "bullish",
+      "why": "An attack reported by the UK maritime agency at the entrance to the Strait of Hormuz keeps shipping risk in focus."
+    }
+  ],
+  "calendar": [
+    {
+      "when": "2026-12-30T19:00:00Z",
+      "event": "Minutes of the Federal Reserve's 8 and 9 December meeting",
+      "country": "US",
+      "why": "The minutes show how many officials favour further rate rises, which shapes yields and the dollar.",
+      "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "when": "2027-01-05T15:00:00Z",
+      "event": "US Job Openings and Labor Turnover Survey (JOLTS) for November",
+      "country": "US",
+      "why": "Labour market strength shapes expectations for Fed rate rises and the dollar.",
+      "source": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+    },
+    {
+      "when": "2027-01-08T13:30:00Z",
+      "event": "US Employment Situation report for December",
+      "country": "US",
+      "why": "Jobs and wage figures shape expectations for the Fed's January decision, yields and the dollar.",
+      "source": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+    }
+  ],
+  "watch": [
+    "Whether bets on a January Fed rate rise (85%) change before the Fed meets on 26 and 27 January.",
+    "The minutes of the Fed's December meeting on 30 December, the November JOLTS report on 5 January and the December US jobs report on 8 January.",
+    "The dollar index, near a 21-month high at 106.37, and US 10-year yields around 5%.",
+    "Any further US action on Cuba, Iran's response on talks, and shipping through the Strait of Hormuz.",
+    "Price moves in thin year-end trade, with US markets closed for New Year's Day on 1 January."
+  ],
+  "history": [
+    {
+      "updated": "2026-12-14T00:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T06:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T12:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-14T18:16:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T00:14:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T12:13:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T12:21:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-15T18:21:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-16T00:22:00Z",
+      "fundamental": -0.33
+    },
+    {
+      "updated": "2026-12-16T06:20:00Z",
+      "fundamental": -0.33
+    },
+    {
+      "updated": "2026-12-16T12:20:00Z",
+      "fundamental": -0.33
+    },
+    {
+      "updated": "2026-12-16T18:21:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-17T00:21:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-17T06:24:00Z",
+      "fundamental": -0.73
+    },
+    {
+      "updated": "2026-12-17T12:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-17T18:22:00Z",
+      "fundamental": -0.67
+    },
+    {
+      "updated": "2026-12-18T00:17:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-18T06:20:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-18T12:20:00Z",
+      "fundamental": -0.44
+    },
+    {
+      "updated": "2026-12-18T18:20:00Z",
+      "fundamental": -0.2
+    },
+    {
+      "updated": "2026-12-19T00:21:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-19T06:20:00Z",
+      "fundamental": -0.44
+    },
+    {
+      "updated": "2026-12-19T12:20:00Z",
+      "fundamental": -0.67
+    },
+    {
+      "updated": "2026-12-19T18:21:00Z",
+      "fundamental": -0.2
+    },
+    {
+      "updated": "2026-12-20T00:21:00Z",
+      "fundamental": -0.67
+    },
+    {
+      "updated": "2026-12-20T06:21:00Z",
+      "fundamental": -0.67
+    },
+    {
+      "updated": "2026-12-20T12:20:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-20T18:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-21T00:17:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-21T06:15:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-21T12:20:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-21T18:17:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-22T00:15:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-22T06:15:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-22T12:25:00Z",
+      "fundamental": -0.4
+    },
+    {
+      "updated": "2026-12-22T18:20:00Z",
+      "fundamental": -0.44
+    },
+    {
+      "updated": "2026-12-23T00:20:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-23T06:30:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-23T12:25:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-23T18:25:00Z",
+      "fundamental": -0.6
+    },
+    {
+      "updated": "2026-12-24T00:21:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-24T06:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-24T12:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-24T18:25:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-25T00:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-25T06:20:00Z",
+      "fundamental": -0.3
+    },
+    {
+      "updated": "2026-12-25T12:25:00Z",
+      "fundamental": -0.42
+    },
+    {
+      "updated": "2026-12-26T00:25:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-26T00:26:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-26T06:14:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-26T12:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-26T18:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-27T00:25:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-27T06:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-27T12:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-27T18:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-28T00:15:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-28T06:25:00Z",
+      "fundamental": -0.64
+    },
+    {
+      "updated": "2026-12-28T12:20:00Z",
+      "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-29T00:15:00Z",
+      "fundamental": -0.35
+    }
+  ]
+}

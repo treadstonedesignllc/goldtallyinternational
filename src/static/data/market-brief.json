@@ -1,61 +1,61 @@
 {
-  "updated": "2026-12-28T12:20:00Z",
-  "price_note": "Spot gold was $3,601.06 an ounce at 6:00 a.m. ET (11:00 GMT) on Monday 28 December, down 0.63% from the previous close of $3,623.82, USA Today reported; Reuters had it down 1% at $3,604.49 at 05:54 GMT.",
+  "updated": "2026-12-29T00:15:00Z",
+  "price_note": "Spot gold was around $3,607 an ounce at the US open on Monday 28 December, down more than 1% on the day, Euronews reported; US gold futures for February were $3,598.70 at 9:52 a.m. ET (14:52 GMT), after opening at $3,659.70, Yahoo Finance reported.",
   "fundamental": {
-    "score": -0.55,
+    "score": -0.35,
     "confidence": "Medium"
   },
-  "headline": "Gold trades near $3,600, down on the day, as Fed hike bets weigh; a US talks offer to Iran eases oil",
-  "summary": "Spot gold was $3,601.06 an ounce at 11:00 GMT on 28 December, down 0.63% on the day, USA Today reported, after Reuters had it down as much as 1.3% earlier in Asian trade. Traders saw an 85% chance of a US rate rise in January on CME's FedWatch tool and the dollar held firm, Reuters reported; the minutes of the Fed's December meeting are due on Wednesday 30 December. Brent crude edged down to $90.67 a barrel as a reported US offer of direct talks with Iran offset more tanker attacks near the Strait of Hormuz, Reuters reported, while Iran says it will not lift its restrictions on the strait until seven conditions are met. Bearish weight is 7 and bullish weight 3 out of 10, a raw reading of -0.80, adjusted by 0.25 towards zero to -0.55 because a January rate rise is already largely priced in; confidence is medium.",
+  "headline": "Gold slips below $3,600 as the dollar firms after US strikes on Cuba; Iran rejects direct talks",
+  "summary": "US gold futures fell to $3,598.70 an ounce on 28 December from an opening price of $3,659.70, Yahoo Finance reported, and spot gold was down more than 1% at around $3,607 by the US open, Euronews reported. The dollar rose after President Trump said US forces struck a military facility and naval shipyard in Havana, with the dollar index near a 21-month high at 106.37, and markets still price an 85% chance of a Fed rate rise in January, The National reported; the US 10-year yield was around 5.015%. Iran confirmed it received a US message proposing direct talks but rejected talks unless its demands are met, the Times of Israel reported, while restrictions on the Strait of Hormuz remain. Bearish weight is 6 and bullish weight 3 out of 10, with one neutral factor, a raw reading of -0.60, adjusted by 0.25 towards zero to -0.35 because a January rate rise is already largely priced in; confidence is medium.",
   "factors": [
     {
       "name": "US interest rates",
       "direction": "bearish",
       "weight": 3,
-      "detail": "Traders saw an 85% chance of a US rate rise in January on CME's FedWatch tool, Reuters reported on 28 December, and the minutes of the Fed's latest meeting are due on Wednesday 30 December. Higher rates make interest-paying assets more attractive than gold, which pays no interest.",
+      "detail": "Markets price an 85% chance of one more Fed rate rise in January and US 10-year Treasury yields are above 5%, Vijay Valecha of Century Financial told The National on 28 December; Euronews put the 10-year yield at around 5.015%. Higher rates and yields make interest-paying assets more attractive than gold, which pays no interest.",
       "source": {
-        "title": "Business Day (Reuters): Gold drops 1% as Fed rate hike bets, firm dollar weigh",
-        "url": "https://www.businessday.co.za/markets/2026-12-28-gold-drops-1-as-fed-rate-hike-bets-firm-dollar-weigh/"
+        "title": "The National: Dollar gains and stocks falter as US strike on Cuba rattles investor sentiment",
+        "url": "https://www.thenationalnews.com/business/markets/2026/12/28/dollar-gains-and-stocks-falter-as-us-strike-on-cuba-rattles-investor-sentiment/"
       }
     },
     {
       "name": "The US dollar",
       "direction": "bearish",
       "weight": 2,
-      "detail": "The US dollar held firm on 28 December, making dollar-priced gold more expensive for buyers overseas, Reuters reported, naming it with rate rise bets as the main weight on gold.",
+      "detail": "The dollar index rose 0.2% to 106.37 on 28 December, near a 21-month high, after the US strikes on Cuba, The National reported, citing Reuters. A stronger dollar makes dollar-priced gold more expensive for buyers overseas.",
       "source": {
-        "title": "Business Day (Reuters): Gold drops 1% as Fed rate hike bets, firm dollar weigh",
-        "url": "https://www.businessday.co.za/markets/2026-12-28-gold-drops-1-as-fed-rate-hike-bets-firm-dollar-weigh/"
+        "title": "The National: Dollar gains and stocks falter as US strike on Cuba rattles investor sentiment",
+        "url": "https://www.thenationalnews.com/business/markets/2026/12/28/dollar-gains-and-stocks-falter-as-us-strike-on-cuba-rattles-investor-sentiment/"
       }
     },
     {
       "name": "Year-end selling and thin trade",
       "direction": "bearish",
       "weight": 1,
-      "detail": "Gold posted a third straight weekly fall on Thursday, is down more than 13% in the quarter and over 16% this year, on track for its biggest annual fall since 2013, Reuters reported. Ajay Kedia of Kedia Commodities pointed to profit-taking in thin holiday trading. Low volumes can make price moves larger than usual.",
+      "detail": "Gold is down more than 13% in the quarter and over 16% this year, on track for its biggest annual fall since 2013, Reuters reported on 28 December. Ajay Kedia of Kedia Commodities pointed to profit-taking amid thin holiday trading volumes. Low volumes can make price moves larger than usual.",
       "source": {
-        "title": "Business Day (Reuters): Gold drops 1% as Fed rate hike bets, firm dollar weigh",
-        "url": "https://www.businessday.co.za/markets/2026-12-28-gold-drops-1-as-fed-rate-hike-bets-firm-dollar-weigh/"
+        "title": "Business Recorder (Reuters): Gold slips as firm dollar, Fed rate-hike bets weigh",
+        "url": "https://www.brecorder.com/news/40455588/gold-slips-as-firm-dollar-fed-rate-hike-bets-weigh"
       }
     },
     {
-      "name": "US offer of direct talks with Iran",
-      "direction": "bearish",
+      "name": "US strikes on Cuba",
+      "direction": "neutral",
       "weight": 1,
-      "detail": "A senior Iranian official said on 27 December that US Vice President JD Vance proposed direct talks with Iran in a message earlier this month, Reuters reported, citing Axios; Tehran has yet to respond and says it will not lift restrictions on the Strait of Hormuz until seven conditions are met. Hopes of easing tension can reduce demand for safe assets.",
+      "detail": "President Trump said US forces destroyed a military facility and naval shipyard in the Port of Havana on 28 December, and Cuban state media confirmed strikes on the port, Euronews reported. Gold fell rather than rose; Vijay Valecha of Century Financial said this reflects monetary policy dominating safe-haven demand and expects the market effect to be short-lived unless energy shipping is threatened.",
       "source": {
-        "title": "Business Day (Reuters): Brent futures edge lower as hopes of US-Iran talks offset tanker attacks",
-        "url": "https://www.businessday.co.za/markets/2026-12-28-brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks/"
+        "title": "Euronews: Wall Street slips and dollar rises after US strikes on Cuba",
+        "url": "https://www.euronews.com/2026/12/28/wall-street-slips-and-dollar-rises-after-us-strikes-on-cuba"
       }
     },
     {
-      "name": "Iran and Gulf shipping attacks",
+      "name": "Iran, the Strait of Hormuz and shipping attacks",
       "direction": "bullish",
       "weight": 2,
-      "detail": "A tanker was struck by an unknown projectile 18 nautical miles northeast of Oman's Khasab on 27 December, with all crew reported safe, UKMTO said, and Iran's army said three more tankers hit mines and caught fire east of the strait overnight into 28 December, claims not independently verified. Risk to energy shipping usually supports demand for safe assets.",
+      "detail": "Iran confirmed on 28 December that it received a US message proposing direct talks but rejected talks unless its demands are met, the Times of Israel reported; Iran keeps restrictions on the Strait of Hormuz and the US blockades Iranian ports. A tanker was struck off Oman's Khasab on 27 December, UKMTO said. Risk to energy shipping usually supports demand for safe assets.",
       "source": {
-        "title": "MarineLink (Reuters): Tanker struck off Oman, all crew reported safe",
-        "url": "https://www.marinelink.com/news/tanker-struck-off-oman-crew-reported-safe-545360"
+        "title": "Times of Israel: Iran rejects direct talks with Washington, confirms US proposed meeting",
+        "url": "https://www.timesofisrael.com/iran-rejects-direct-talks-with-washington-confirms-us-proposed-meeting/"
       }
     },
     {
@@ -72,27 +72,43 @@
   "news": [
     {
       "date": "2026-12-28",
-      "title": "Spot gold is $3,601.06 an ounce at 6:00 a.m. ET, down 0.63% from the previous close of $3,623.82",
-      "source": "USA Today (via Yahoo Finance)",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-28-110950626.html",
+      "title": "US gold futures fall to $3,598.70 at 9:52 a.m. ET after opening at $3,659.70",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/personal-finance/investing/article/gold-prices-today-monday-december-28-2026-gold-prices-down-significantly-following-airstrikes-on-cuba-145844423.html",
       "impact": "bearish",
-      "why": "Gold remains lower on the day in thin holiday trade, after a deeper fall in Asian hours."
+      "why": "Gold extended its losses into the US session, falling below $3,600 even after the US strikes on Cuba."
     },
     {
       "date": "2026-12-28",
-      "title": "Brent edges down to $90.67 as a reported US offer of direct talks with Iran offsets more tanker attacks",
-      "source": "Business Day (Reuters)",
-      "url": "https://www.businessday.co.za/markets/2026-12-28-brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks/",
-      "impact": "neutral",
-      "why": "Hopes of talks can ease demand for safe assets, while continued attacks on tankers keep the risk to energy shipping in place, so the two pull in different directions."
+      "title": "Wall Street slips and the dollar rises after US strikes on Cuba; gold falls more than 1% to around $3,607",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/28/wall-street-slips-and-dollar-rises-after-us-strikes-on-cuba",
+      "impact": "bearish",
+      "why": "A firmer dollar and US 10-year yields near 5% weigh on gold, which pays no interest; Brent eased 0.3% to $90.53."
     },
     {
       "date": "2026-12-28",
-      "title": "Spot gold falls 1% to $3,604.49 by 05:54 GMT as an 85% chance of a January Fed rate rise and a firm dollar weigh",
-      "source": "Business Day (Reuters)",
-      "url": "https://www.businessday.co.za/markets/2026-12-28-gold-drops-1-as-fed-rate-hike-bets-firm-dollar-weigh/",
+      "title": "Iran confirms the US proposed direct talks but rejects them unless its demands are met",
+      "source": "Times of Israel",
+      "url": "https://www.timesofisrael.com/iran-rejects-direct-talks-with-washington-confirms-us-proposed-meeting/",
+      "impact": "bullish",
+      "why": "No sign of talks keeps tension between Washington and Tehran, and the risk to Gulf shipping, in place."
+    },
+    {
+      "date": "2026-12-28",
+      "title": "The dollar index rises to 106.37, near a 21-month high, as markets price an 85% chance of a January Fed rate rise",
+      "source": "The National",
+      "url": "https://www.thenationalnews.com/business/markets/2026/12/28/dollar-gains-and-stocks-falter-as-us-strike-on-cuba-rattles-investor-sentiment/",
       "impact": "bearish",
-      "why": "Expected rate rises and a firm dollar raise the cost of holding gold, which pays no interest; spot silver fell 1.3% to $41.90."
+      "why": "A strong dollar and expected rate rises raise the cost of holding gold for buyers outside the US."
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Spot gold falls 1% to $3,602.04 by 02:33 GMT as a firm dollar and Fed rate rise bets weigh",
+      "source": "Business Recorder (Reuters)",
+      "url": "https://www.brecorder.com/news/40455588/gold-slips-as-firm-dollar-fed-rate-hike-bets-weigh",
+      "impact": "bearish",
+      "why": "Gold opened the last trading week of the year lower, down more than 16% for 2026."
     },
     {
       "date": "2026-12-28",
@@ -109,14 +125,6 @@
       "url": "https://www.marinelink.com/news/tanker-struck-off-oman-crew-reported-safe-545360",
       "impact": "bullish",
       "why": "An attack reported by the UK maritime agency at the entrance to the Strait of Hormuz keeps shipping risk in focus."
-    },
-    {
-      "date": "2026-12-27",
-      "title": "A senior Iranian official says the US proposed direct talks in a message earlier this month; Tehran has not replied",
-      "source": "Business Day (Reuters)",
-      "url": "https://www.businessday.co.za/markets/2026-12-28-brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks/",
-      "impact": "bearish",
-      "why": "Any sign of easing tension between Washington and Tehran can reduce demand for gold as a safe asset."
     }
   ],
   "calendar": [
@@ -143,17 +151,13 @@
     }
   ],
   "watch": [
-    "Whether bets on a January Fed rate rise (85% on CME FedWatch) change before the Fed meets on 26 and 27 January.",
+    "Whether bets on a January Fed rate rise (85%) change before the Fed meets on 26 and 27 January.",
     "The minutes of the Fed's December meeting on 30 December, the November JOLTS report on 5 January and the December US jobs report on 8 January.",
-    "Whether Iran replies to the reported US offer of direct talks, and shipping through the Strait of Hormuz after more tanker attacks.",
-    "The dollar, which held firm on 28 December, as it heads into year end.",
+    "The dollar index, near a 21-month high at 106.37, and US 10-year yields around 5%.",
+    "Any further US action on Cuba, Iran's response on talks, and shipping through the Strait of Hormuz.",
     "Price moves in thin year-end trade, with US markets closed for New Year's Day on 1 January."
   ],
   "history": [
-    {
-      "updated": "2026-12-13T18:20:00Z",
-      "fundamental": -0.55
-    },
     {
       "updated": "2026-12-14T00:15:00Z",
       "fundamental": -0.55
@@ -389,6 +393,10 @@
     {
       "updated": "2026-12-28T12:20:00Z",
       "fundamental": -0.55
+    },
+    {
+      "updated": "2026-12-29T00:15:00Z",
+      "fundamental": -0.35
     }
   ]
 }
