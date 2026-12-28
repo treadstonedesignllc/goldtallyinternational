@@ -1,7 +1,13 @@
 _ct_vori = 11.664
 # Rates come from src/static/data/bajus-history.json (newest verified BAJUS change, with its report URL), A11 refresh 11 Dec 2026.
 import json as _ct_json, datetime as _ct_dt
-_ct_last = _ct_json.load(open(_os.path.join(_os.path.dirname(__file__), "..", "src", "static", "data", "bajus-history.json"), encoding="utf-8"))["rows"][-1]
+_ct_all = _ct_json.load(open(_os.path.join(_os.path.dirname(__file__), "..", "src", "static", "data", "bajus-history.json"), encoding="utf-8"))["rows"]
+_ct_last = _ct_all[-1]
+_ct_prev = _ct_all[-2]
+_ct_pd = _ct_dt.date.fromisoformat(_ct_prev["effective"])
+_ct_diff = _ct_last["k22"] - _ct_prev["k22"]
+_ct_move = (f"down Tk {-_ct_diff:,}" if _ct_diff < 0 else f"up Tk {_ct_diff:,}" if _ct_diff > 0 else "unchanged") + f" per vori from the change of {_ct_pd.day} {_ct_pd.strftime('%B')}"
+_ct_at = (f"{_ct_last['time']} on " if _ct_last.get("time") else "") + "%s"
 _ct_d = _ct_dt.date.fromisoformat(_ct_last["effective"])
 _ct_date = f"{_ct_d.day} {_ct_d.strftime('%B %Y')}"
 _ct_short = f"{_ct_d.day} {_ct_d.strftime('%b %Y')}"
@@ -14,12 +20,12 @@ _ct_wrows = [[n, f"{a * _ct_vori / 16:.3f} g", f"Tk {_ct_last['k22'] * a / 16:,.
 guide("gold-rate-in-chattogram-today", "Gold price in Chittagong today: rates per vori and gram", "Gold price in Chattogram",
       "Gold price in Chittagong (Chattogram) today: BAJUS rates per vori and gram, what common weights cost, the city's gold markets, VAT and selling tips.",
       "tola", 8, live("BDT", "Chattogram") + featured("gold-rate-in-chattogram-today") + f'''
-<p><strong>The gold price in Chittagong (Chattogram) is the national rate announced by the Bangladesh Jewellers Association (BAJUS), the same rate used in Dhaka. In the latest change in our record, effective {_ct_date}, 22K gold was Tk {_ct_last['k22']:,} per vori (about Tk {_ct_last['k22'] / _ct_vori:,.0f} per gram) and 21K was Tk {_ct_last['k21']:,} per vori, with VAT included.</strong> Making charges are added by each shop and are where Chattogram jewellers differ. BAJUS revises its rates often, so check the newest announcement on the day you buy.</p>
+<p><strong>The gold price in Chittagong (Chattogram) is the national rate announced by the Bangladesh Jewellers Association (BAJUS), the same rate used in Dhaka. The rate in force since {_ct_at % _ct_date} is Tk {_ct_last['k22']:,} per vori for 22K gold (about Tk {_ct_last['k22'] / _ct_vori:,.0f} per gram), {_ct_move}, and Tk {_ct_last['k21']:,} per vori for 21K, with VAT included.</strong> Making charges are added by each shop and are where Chattogram jewellers differ. A BAJUS rate stays in force until the association announces the next change, and it changes often, so check the date of the newest announcement on the day you buy.</p>
 
 <h2>BAJUS gold rates used in Chattogram</h2>
 <p>BAJUS rates take effect nationwide, so a shop in Hazari Goli and a shop in Dhaka start from the same figure. The rates below took effect on {_ct_date}, as reported by {_ct_src}. Every change since November 2026 is listed in our <a href="/guides/bajus-gold-price-history/">BAJUS gold price history</a>. Per gram and per 10 g figures are calculated from the per vori rate, with 1 vori = 11.664 g.</p>
 {tbl(["Grade", "Per vori, " + _ct_short, "Per gram (calculated)", "Per 10 g (calculated)"], _ct_rows, "BAJUS gold rates effective " + _ct_date + ", VAT included")}
-<p>This is a dated record, not today's rate. For a live value based on the world price in taka, see the card above or the <a href="/gold-price/bdt/">gold price in Bangladesh</a> page.</p>
+<p>These rates apply until BAJUS announces its next change. The card above shows a different kind of figure: the world price converted into taka for 24K and 22K gold, which does not include VAT or the BAJUS rate setting. BAJUS announces rates for 22K, 21K, 18K and traditional gold, and these are the rates Chattogram shops sell at. A 24K price per gram for Chittagong on a website is that site's own conversion, not a BAJUS rate. For the national picture, see the <a href="/gold-price/bdt/">gold price in Bangladesh</a> page.</p>
 
 <h2>What common weights cost</h2>
 <p>Jewellery in Chattogram is sold in vori and ana, and 16 ana make one vori. The table shows the gold value of common weights at the {_ct_date} rates for 22K and 18K, before making charges. It shows the method; use the newest BAJUS rate for a real quote.</p>
@@ -56,11 +62,12 @@ guide("gold-rate-in-chattogram-today", "Gold price in Chittagong today: rates pe
       faqs=[("Is the gold price in Chittagong the same as in Dhaka?", "Yes. BAJUS rates take effect nationwide, so Chattogram and Dhaka shops start from the same rate per vori. Making charges and buy back deductions differ by shop."),
             ("What is the 22K gold price in Chattogram?", f"In the latest BAJUS change in our record, effective {_ct_date}, 22K gold was Tk {_ct_last['k22']:,} per vori, or about Tk {_ct_last['k22'] / _ct_vori:,.0f} per gram, VAT included. Check the newest BAJUS announcement on the day you buy."),
             ("What are the 21K and 18K gold prices in Chattogram?", f"In the latest BAJUS change in our record, effective {_ct_date}, 21K gold was Tk {_ct_last['k21']:,} per vori (about Tk {_ct_last['k21'] / _ct_vori:,.0f} per gram) and 18K was Tk {_ct_last['k18']:,} per vori (about Tk {_ct_last['k18'] / _ct_vori:,.0f} per gram), VAT included. Traditional gold was Tk {_ct_last['trad']:,} per vori."),
+            ("Why do websites show a different gold price for Chittagong?", "BAJUS announces rates for 22K, 21K, 18K and traditional gold, VAT included, and Chattogram shops sell at those rates. A 24K price per gram on a website is that site's own conversion of a world or local price, not a BAJUS rate, so it will not match a shop's board. For a shop price, use the newest BAJUS rate for the karat you are buying."),
             ("Where are the gold shops in Chattogram?", "Prothom Alo names Biponi Bitan, Mimi Supermarket, Dewan Bazar and Hazari Lane (Hazari Goli) among the city's jewellery markets."),
             ("How much do Chattogram jewellers deduct when buying back gold?", "It varies by shop. Prothom Alo reported in September 2025 that jewellers deduct around 17% of the weight when setting resale value, and that some deduct 22% to 24%. Ask for the figure in writing and compare two shops.")],
       tools=[("/gold-price/bdt/", "Gold price in Bangladesh"), ("/tools/gold-unit-converter/", "Unit Converter"), ("/tools/jewellery-price-calculator/", "Jewellery Price Calculator")],
       keyfigs=[("22K, " + _ct_short, f"Tk {_ct_last['k22']:,} per vori"), ("1 ana", "0.729 g"), ("VAT on gold", "Tk 2,500 per vori, included")],
-      date="2026-12-07", updated="2026-12-15",
+      date="2026-12-07", updated="2026-12-28",
       sources=[(f"{x['publisher']}: {x['title']} (BAJUS rate effective {_ct_date})", x["url"]) for x in _ct_last["sources"]] + [
                ("Prothom Alo: Gold price nearing Tk 300,000 per bhori (30 January 2026; Chattogram markets, wedding orders, VAT and making charges)", "https://en.prothomalo.com/business/local/i1glxekwmb"),
                ("Prothom Alo: Gold price is nearly Tk 200,000 per bhori, will you buy or sell? (11 September 2025; buy-back deductions)", "https://en.prothomalo.com/business/local/rhldeesezo"),

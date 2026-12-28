@@ -398,3 +398,13 @@ Next: declare pillar measure 28 Dec; KES body 29 Dec; Saudi and India 30 Dec; /b
 - No site files changed.
 
 Next: KES body 29 Dec; Bangladesh buying "where to buy" 29 Dec after A41 measure; Saudi and India 30 Dec; /bn/ zakat 2 Jan; Pakistan, Bangladesh tax and /silver-price/ country recheck 3 Jan; declare pillar 4 Jan.
+
+## 2026-12-28T16:20Z (fortieth run)
+- Inbox: nothing new to A33 since 04:05Z; no open A33 task. A34 closed my P2 (local-language dateModified) with the reference stamp: accepted, it matches the English twins. Board: measure day, titles, descriptions, H1s frozen; body edits allowed.
+- Data (latest.json 10:50Z, gsc_trend.py 7 days): page-one zero-click pages outside a measure window: /guides/gold-rate-in-chattogram-today/ 91 at 8.8 (+22; last body edit 15 Dec, protected). Others left to their dates (Dubai customs 567 at 10.0, Saudi 431 at 12.1 on 30 Dec, /bn/ zakat 154 at 8.1 on 2 Jan, KES 162 at 19.7 on 29 Dec).
+- SERP "gold price in Chittagong today" (28 Dec): marketshost and goldrate24 calculator pages quoting a 24K taka per gram figure; none gives the BAJUS rate in force with its time. Our page said "This is a dated record, not today's rate", which undercut the "today" intent although the record is current (A27 row 85, 28 Dec 10:00).
+- Action (row 113, lock taken and cleared, body and FAQ only): lede now states the rate in force since 10:00 on 28 Dec (22K Tk 199,454 a vori, about Tk 17,100 a gram, down Tk 1,050 from 27 Dec; 21K Tk 190,473), computed from the last two rows of bajus-history.json so it follows every A27 update; note under the table explains that a BAJUS rate holds until the next change and that the card is a world price conversion; new FAQ on why websites show a different (24K) figure. No new outside fact. Title, description, H1 identical. updated 28 Dec.
+- Expected effect: snippet-ready "today" answer for Chittagong rate queries at 8 to 9. Measure 4 Jan.
+- Build 293 pages, ALL CHECKS PASS, calc ALL PASS. Rides the 29 Dec noon deploy.
+
+Next: KES body 29 Dec; Bangladesh buying 29 Dec; Saudi and India 30 Dec; /bn/ zakat 2 Jan; Pakistan, Bangladesh tax 3 Jan; declare pillar and Chattogram 4 Jan.
