@@ -1824,6 +1824,18 @@ function prop(type, label) {
         `<g class="lr50" opacity="0"><rect x="80" y="8" width="240" height="64" rx="32" fill="#FFFFFF" stroke="#1B120C" stroke-width="5"/><text x="200" y="52" text-anchor="middle" font-family="Inter" font-weight="900" font-size="38" fill="#1B120C">£50,000</text></g>` +
         `<g class="lrst" opacity="0"><rect x="70" y="296" width="260" height="68" rx="12" fill="#FFFFFF" fill-opacity=".9" stroke="#E5534B" stroke-width="9"/><text x="200" y="345" text-anchor="middle" font-family="Inter" font-weight="900" font-size="46" fill="#E5534B">STARVED</text></g>`;
     })(),
+    escortrock: (() => { // hook prop (150.json): see the eugowra block in template.html. A red coach with its horses and a glowing treasure box on a dusk road, beside a huge boulder, all from frame 1; eight slouch hats rise behind the rock and an 8 BUSHRANGERS tag pops on eight_cue; muzzle flashes burst from the rock on rob_cue; a THE GOLD ESCORT tag replaces the first on gold_cue
+      const ok = typeof bbCoach === "function" && typeof egRock === "function";
+      return `<defs>${ok ? bbDefs("per") : ""}<linearGradient id="egrockper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A8988A"/><stop offset=".55" stop-color="#7A6A5C"/><stop offset="1" stop-color="#4E4238"/></linearGradient></defs>` +
+        `<ellipse cx="200" cy="260" rx="200" ry="160" fill="#120C06" opacity=".3"/><path d="M0 330 Q200 316 400 330" stroke="#8A6640" stroke-width="10" stroke-linecap="round" opacity=".8"/>` +
+        `<ellipse class="erglow" cx="85" cy="236" rx="80" ry="56" fill="url(#bbhper)" opacity=".7"/>` +
+        (ok ? `<g transform="translate(-10 330) scale(.5)">${bbHorses(0)}</g><g transform="translate(115 330) scale(.5)">${bbCoach("per", 0)}</g>` : "") +
+        Array.from({ length: 8 }, (_, k) => `<g class="erhat" data-k="${k}" opacity="0"><g transform="translate(${228 + k * 22} ${(174 + Math.pow((228 + k * 22 - 306) / 115, 2) * 70).toFixed(1)}) scale(.62)">${ok ? egHat() : ""}</g></g>`).join("") +
+        (ok ? `<g class="errock"><g transform="translate(306 340) scale(.62)">${egRock("per")}</g></g>` : "") +
+        [0, 1, 2].map(k => `<circle class="erfl" cx="${250 + k * 50}" cy="${210 + (k % 2) * 14}" r="22" fill="url(#bbflper)" opacity="0"/>`).join("") +
+        `<g class="er8" opacity="0"><rect x="50" y="8" width="300" height="64" rx="32" fill="#2A2018" stroke="#FFE7A0" stroke-width="5"/><text x="200" y="52" text-anchor="middle" font-family="Inter" font-weight="900" font-size="32" fill="#FFE7A0">8 BUSHRANGERS</text></g>` +
+        `<g class="ergold" opacity="0"><rect x="25" y="8" width="350" height="64" rx="32" fill="#F0C75A" stroke="#1B120C" stroke-width="5"/><text x="200" y="52" text-anchor="middle" font-family="Inter" font-weight="900" font-size="30" fill="#1B120C">THE GOLD ESCORT</text></g>`;
+    })(),
     bartcoach: (() => { // hook prop (143.json): see the bart block in template.html. A red stagecoach with its horses on a dusk road, the treasure box glowing under the driver's seat, and the faceless flour-sack robber with a shotgun in front, all from frame 1; a 28 ROBBERIES tag on rob_cue; a green 0 SHOTS FIRED tag on shot_cue; a red ? pops over the robber on catch_cue
       const ok = typeof bbCoach === "function";
       return `<defs>${ok ? bbDefs("pbc") : ""}</defs>` +

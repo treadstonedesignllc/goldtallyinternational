@@ -1,1 +1,349 @@
-{}
+{
+ "id": "sample-150",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "music": "hype",
+ "title": "Eight bushrangers hid behind a rock to rob a gold coach",
+ "lesson": "On 15 June 1862, near Eugowra in New South Wales, eight bushrangers hidden behind a large rock ambushed the police gold escort from Forbes after two bullock teams blocked the road, and took about £14,000 in gold and cash, Australia's biggest gold robbery; police found part of the gold, and the leader, Frank Gardiner, was traced to a Queensland store in 1864, sentenced to 32 years' hard labour, and released in 1874 on condition he left Australia, a release that led to the fall of the Parkes government.",
+ "surprise": "The robbery ended up bringing down a government: freeing its leader early caused such a row that the New South Wales government fell, and he ended up running a saloon in San Francisco.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "outback",
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.2,
+   "title": "Eight men. One rock. A coach carrying gold.",
+   "highlight": [
+    "rock.",
+    "gold."
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "prop": {
+    "type": "escortrock",
+    "pos": "left",
+    "size": 640,
+    "left": -10,
+    "top": 470,
+    "eight_cue": "Eight",
+    "rob_cue": "rob",
+    "gold_cue": "gold!"
+   },
+   "sfx": [
+    {
+     "at": "Eight",
+     "s": "impact"
+    },
+    {
+     "at": "rock,",
+     "s": "whoosh"
+    },
+    {
+     "at": "rob",
+     "s": "impact"
+    },
+    {
+     "at": "gold!",
+     "s": "riser"
+    }
+   ],
+   "say": "Eight bushrangers hid behind one giant rock, to rob a police coach carrying gold!"
+  },
+  {
+   "type": "eugowra",
+   "mode": "escort",
+   "title": "Did they get away with it?",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain",
+    "emote": "question"
+   },
+   "ask_cue": "away",
+   "place_cue": "1862,",
+   "coach_cue": "coach",
+   "gold_cue": "gold",
+   "from_cue": "Forbes",
+   "police_cue": "four",
+   "sfx": [
+    {
+     "at": "away",
+     "s": "pop"
+    },
+    {
+     "at": "1862,",
+     "s": "whoosh"
+    },
+    {
+     "at": "coach",
+     "s": "whoosh2"
+    },
+    {
+     "at": "gold",
+     "s": "coin"
+    },
+    {
+     "at": "Forbes",
+     "s": "pop"
+    },
+    {
+     "at": "four",
+     "s": "ding"
+    }
+   ],
+   "hold": 0.2,
+   "say": "So, did they get away with it? Australia, 1862. A coach carries gold from Forbes to Sydney, guarded by four police."
+  },
+  {
+   "type": "eugowra",
+   "mode": "block",
+   "title": "Near Eugowra",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "time_cue": "five",
+   "block_cue": "blocked",
+   "slow_cue": "walk.",
+   "sfx": [
+    {
+     "at": "five",
+     "s": "ding"
+    },
+    {
+     "at": "bullock",
+     "s": "whoosh"
+    },
+    {
+     "at": "blocked",
+     "s": "impact"
+    },
+    {
+     "at": "walk.",
+     "s": "pop"
+    }
+   ],
+   "hold": 0.2,
+   "say": "Near Eugowra, around five in the afternoon, two bullock teams blocked the road. The coach slowed to a walk."
+  },
+  {
+   "type": "eugowra",
+   "mode": "ambush",
+   "title": "The ambush",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "men_cue": "eight",
+   "fire_cue": "fire,",
+   "took_cue": "took",
+   "sum_cue": "14,000",
+   "big_cue": "biggest",
+   "sfx": [
+    {
+     "at": "eight",
+     "s": "pop"
+    },
+    {
+     "at": "fire,",
+     "s": "impact"
+    },
+    {
+     "at": "took",
+     "s": "whoosh2"
+    },
+    {
+     "at": "14,000",
+     "s": "coin"
+    },
+    {
+     "at": "biggest",
+     "s": "impact"
+    }
+   ],
+   "hold": 0.3,
+   "say": "Then eight men behind a huge boulder opened fire, and took about 14,000 pounds in gold and cash. Australia's biggest gold robbery!"
+  },
+  {
+   "type": "eugowra",
+   "mode": "chase",
+   "title": "Where did the gold go?",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "explain"
+   },
+   "found_cue": "part",
+   "leader_cue": "Frank",
+   "away_cue": "away.",
+   "sfx": [
+    {
+     "at": "chased",
+     "s": "whoosh"
+    },
+    {
+     "at": "part",
+     "s": "coin"
+    },
+    {
+     "at": "Frank",
+     "s": "pop"
+    },
+    {
+     "at": "away.",
+     "s": "whoosh2"
+    }
+   ],
+   "hold": 0.2,
+   "say": "Police chased them, and found part of the gold on a pack-horse. But the leader, Frank Gardiner, got away."
+  },
+  {
+   "type": "eugowra",
+   "mode": "store",
+   "title": "Hiding in plain sight",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "year_cue": "1864,",
+   "qld_cue": "Queensland,",
+   "store_cue": "store",
+   "name_cue": "false",
+   "sent_cue": "32",
+   "sfx": [
+    {
+     "at": "1864,",
+     "s": "whoosh"
+    },
+    {
+     "at": "Queensland,",
+     "s": "pop"
+    },
+    {
+     "at": "store",
+     "s": "pop"
+    },
+    {
+     "at": "false",
+     "s": "impact"
+    },
+    {
+     "at": "32",
+     "s": "impact"
+    }
+   ],
+   "hold": 0.3,
+   "say": "In 1864, police found him in Queensland, running a store under a false name. His sentence? 32 years' hard labour."
+  },
+  {
+   "type": "eugowra",
+   "mode": "twist",
+   "title": "Here's the twist",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "cheer"
+   },
+   "free_cue": "freed,",
+   "leave_cue": "leave",
+   "gov_cue": "government!",
+   "sfx": [
+    {
+     "at": "twist.",
+     "s": "riser"
+    },
+    {
+     "at": "freed,",
+     "s": "pop"
+    },
+    {
+     "at": "leave",
+     "s": "whoosh"
+    },
+    {
+     "at": "government!",
+     "s": "impact"
+    }
+   ],
+   "hold": 0.3,
+   "say": "Here's the twist. Ten years in, he was freed, on one condition: leave Australia. His release helped bring down the government!"
+  },
+  {
+   "type": "eugowra",
+   "mode": "saloon",
+   "title": "From bushranger to barman",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "cheer",
+    "emote": "idea"
+   },
+   "sf_cue": "saloon",
+   "rock_cue": "rock",
+   "sfx": [
+    {
+     "at": "saloon",
+     "s": "whoosh"
+    },
+    {
+     "at": "San",
+     "s": "ding"
+    },
+    {
+     "at": "rock",
+     "s": "coin"
+    }
+   ],
+   "hold": 0.4,
+   "say": "He ended up running a saloon in San Francisco. All because of one rock on a country road."
+  },
+  {
+   "type": "end",
+   "line": "One rock, one gold robbery",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Eight bushrangers hid behind one giant rock to rob a police coach carrying gold.\n\nOn Sunday 15 June 1862, the gold escort left Forbes in New South Wales on its way to Sydney, with four police on board. Near Eugowra, at about five in the afternoon, two bullock teams were blocking the road and the coach slowed to a walk. Then eight men hidden behind a large rock opened fire. They got away with about £14,000 in gold and cash, the biggest gold robbery in Australia's history.\n\nPolice chased the gang and found part of the gold on a pack-horse, but the leader, Frank Gardiner, escaped. In February 1864 he was traced to Queensland, where he was running a store under a false name, and he was sentenced to 32 years' hard labour. In 1874, after ten years, he was released on condition that he left Australia, and that release led to the fall of Parkes's government. He ended up running a saloon in San Francisco. Today the rock is known as Escort Rock.\n\nWould you have let him go? Tell us in the comments.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#history",
+  "#australia",
+  "#truecrime",
+  "#goldrush",
+  "#heist"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-australia/?utm_source=instagram&utm_medium=social&utm_campaign=tally-eugowra-escort",
+ "sources": [
+  "Wikipedia, Escort Rock (opened 2026-12-28 via search then fetch): 'On Sunday, 15 June 1862, a group of bushrangers ambushed the gold escort near Eugowra'; 'At about five o'clock in the afternoon'; 'The regular gold escort from the Lachlan diggings had departed from Forbes late in the morning on its journey to Sydney'; 'The coach was carrying four policemen of the Western Escort'; 'two drays and their teams which were blocking the road, forcing the coach-driver ... to slow the horses to a walk'; 'a group of eight men who had been concealed behind the large rock'; 'The total plunder stolen from the coach was 2,719 ounces of gold and £3,700 in cash'; 'about 1,500 ounces of gold' strapped to the pack-horse. https://en.wikipedia.org/wiki/Escort_Rock",
+  "Australian Geographic, On this day in history: Australia's biggest gold robbery (opened 2026-12-28): 'forced two passing bullock teams to stop in the middle of the road, blocking the coach's path'; '14,000 pounds in gold and cash: the biggest-ever gold robbery in Australia's history'; released 'after ten years, conditional on his leaving Australia'; 'saloon owner in San Francisco'. https://www.australiangeographic.com.au/?p=21792",
+  "Australian Dictionary of Biography, Gardiner, Francis (Frank) (opened 2026-12-28): 'On 15 June 1862 at the Coonbong Rock near Eugowra'; 'got away with £14,000'; 'as Mr and Mrs Frank Christie they ran a store and shanty at Apis Creek'; 'In February 1864 he was traced by the New South Wales police and arrested'; 'a cumulative sentence of thirty-two years' hard labour'; 'in 1874 released him subject to his exile'; the release 'led to the fall of Parkes's government'; 'ran the Twilight Saloon' in San Francisco. https://adb.anu.edu.au/biography/gardiner-francis-frank-3589",
+  "The New Daily, Gin, guns and getaways: How a bushranger gang pulled off Australia's largest gold heist (opened 2026-12-28): 'Australia's largest gold robbery'; 'The eight bushrangers'; 'protected by just four officers with guns'. https://thenewdaily.com.au/news/state/nsw/2018/08/26/bushrangers-australia-gold",
+  "Wikipedia, Frank Gardiner (opened 2026-12-28): 'Much of the gold was recovered by mounted police'; 'sentenced in July 1864 to 32 years' hard labour'; 'pardoned after 10 years and exiled'. https://en.wikipedia.org/wiki/Frank_Gardiner"
+ ]
+}
