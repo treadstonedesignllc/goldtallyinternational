@@ -1,1 +1,328 @@
-{}
+{
+ "id": "sample-154",
+ "series": "tally",
+ "series_label": "Tally's gold stories",
+ "pattern": "practical",
+ "slot": 4,
+ "date": "2026-12-28",
+ "music": "drive",
+ "title": "Your tola of gold weighs the same as an old silver coin",
+ "on_screen_hook": "A tola of gold weighs the same as an old coin",
+ "lesson": "A tola is now standardised as 180 troy grains, 11.6638038 grams, exactly 3/8 troy ounce. The name comes from the Sanskrit for 'weighing'. Traditionally a tola was the weight of 100 ratti seeds and varied by locality. The British East India Company issued a silver rupee of 180 troy grains, which became the practical standard mass for the tola; the British tola of 180 troy grains dates from 1833. Metric units officially replaced the tola in India from 1956 (Standards of Weights and Measures Act), yet it is still a popular size for gold bars in India, Nepal, Pakistan and Singapore and is used in Gulf gold souks; the ten tola bar is the most commonly traded. Rule: 1 tola = 11.66 grams, 10 tola = about 116.6 grams.",
+ "surprise": "The tola on today's gold counter is the weight of a silver rupee coin from the East India Company days, and it outlived India's switch to metric in 1956.",
+ "scenes": [
+  {
+   "type": "story",
+   "setting": "market",
+   "camera": "punch",
+   "instant": true,
+   "hold": 0.2,
+   "wall": false,
+   "prop": {
+    "type": "tolabal",
+    "pos": "left",
+    "size": 600,
+    "silver_cue": "silver",
+    "coin_cue": "coin!"
+   },
+   "title": "A tola of gold weighs the same as an old coin",
+   "highlight": [
+    "tola",
+    "coin"
+   ],
+   "characters": [
+    {
+     "who": "tally",
+     "pos": "right",
+     "expr": "surprised",
+     "pose": "point"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "tola",
+     "s": "whoosh"
+    },
+    {
+     "at": "silver",
+     "s": "impact"
+    },
+    {
+     "at": "coin!",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "Hook prop tolabal: brass balance, a gold bar stamped 1 TOLA on the left pan from frame 1, beam leaning to it; a generic silver coin (RUPEE, 180 grains) drops onto the right pan on 'silver'; the beam swings level; SAME WEIGHT pill on 'coin'.",
+   "say": "Your tola of gold weighs exactly the same as an old silver coin!"
+  },
+  {
+   "type": "tola",
+   "mode": "ask",
+   "title": "Why a coin?",
+   "with": {
+    "who": "tally",
+    "expr": "thinking",
+    "pose": "think",
+    "emote": "question"
+   },
+   "gulf_cue": "Gulf",
+   "tolas_cue": "tolas.",
+   "coin_cue": "coin?",
+   "sfx": [
+    {
+     "at": "Gulf",
+     "s": "whoosh"
+    },
+    {
+     "at": "tolas.",
+     "s": "pop"
+    },
+    {
+     "at": "coin?",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "Gold counter with a 1 TOLA bar, a bangle and a 10 TOLA bar; 'from India to the Gulf' pill on 'Gulf'; 'per tola' tags pop on 'tolas'; a plain silver coin and a red ? pop on 'coin?'.",
+   "say": "Shops from India to the Gulf still weigh gold in tolas. So why a coin?"
+  },
+  {
+   "type": "tola",
+   "mode": "seeds",
+   "title": "A word for weighing",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "explain"
+   },
+   "sans_cue": "Sanskrit",
+   "weigh_cue": "weighing.",
+   "hundred_cue": "hundred",
+   "seeds_cue": "seeds.",
+   "sfx": [
+    {
+     "at": "Sanskrit",
+     "s": "whoosh"
+    },
+    {
+     "at": "weighing.",
+     "s": "pop"
+    },
+    {
+     "at": "hundred",
+     "s": "riser"
+    },
+    {
+     "at": "seeds.",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "Tola word card; 'from Sanskrit' pill on 'Sanskrit', 'means weighing' on 'weighing'; 100 small seeds pour onto a balance pan from 'hundred', counter to 100, beam level on 'seeds'.",
+   "say": "The name comes from the Sanskrit word for weighing. A tola was once the weight of a hundred tiny seeds."
+  },
+  {
+   "type": "tola",
+   "mode": "towns",
+   "title": "One tola, many weights",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "shrug"
+   },
+   "every_cue": "everywhere.",
+   "change_cue": "change",
+   "town_cue": "town.",
+   "sfx": [
+    {
+     "at": "everywhere.",
+     "s": "pop"
+    },
+    {
+     "at": "change",
+     "s": "whoosh"
+    },
+    {
+     "at": "town.",
+     "s": "impact"
+    }
+   ],
+   "visual_note": "Three balances labelled 1 tola, level at first; little towns pop under them on 'everywhere'; each settles at a different tilt on 'change'; red ≠ signs and 'not the same everywhere' on 'town'.",
+   "say": "But a tola wasn't the same everywhere. It could change from town to town."
+  },
+  {
+   "type": "tola",
+   "mode": "rupee",
+   "title": "The fix: a silver coin",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "rupee_cue": "rupee",
+   "g_cue": "180",
+   "tola_cue": "tola.",
+   "hold": 0.3,
+   "sfx": [
+    {
+     "at": "Company",
+     "s": "whoosh"
+    },
+    {
+     "at": "rupee",
+     "s": "coin"
+    },
+    {
+     "at": "180",
+     "s": "impact"
+    },
+    {
+     "at": "tola.",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "Balance with a 1 TOLA bar, right pan empty; the silver rupee rolls in on 'rupee'; counter rolls to 180 grains on '180'; the coin drops onto the pan and the beam levels; 'that weight = 1 tola' on 'tola'.",
+   "say": "Then the British East India Company made a silver rupee weighing 180 grains. That weight became the tola."
+  },
+  {
+   "type": "tola",
+   "mode": "today",
+   "title": "One tola today",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "point"
+   },
+   "row_cues": [
+    "",
+    "11.66",
+    "three"
+   ],
+   "exact_cue": "exactly",
+   "sfx": [
+    {
+     "at": "11.66",
+     "s": "pop"
+    },
+    {
+     "at": "exactly",
+     "s": "whoosh"
+    },
+    {
+     "at": "three",
+     "s": "pop"
+    },
+    {
+     "at": "ounce.",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "1 TOLA bar left; rows 180 grains, 11.66 grams, 3/8 troy ounce land on their words; 'exactly' pill on 'exactly'.",
+   "say": "Today one tola is about 11.66 grams. That's exactly three eighths of a troy ounce."
+  },
+  {
+   "type": "tola",
+   "mode": "twist",
+   "title": "The twist",
+   "with": {
+    "who": "tally",
+    "expr": "surprised",
+    "pose": "point"
+   },
+   "law_cue": "1956.",
+   "stay_cue": "stayed,",
+   "ten_cue": "ten",
+   "pop_cue": "popular.",
+   "hold": 0.4,
+   "sfx": [
+    {
+     "at": "twist:",
+     "s": "riser"
+    },
+    {
+     "at": "1956.",
+     "s": "impact"
+    },
+    {
+     "at": "stayed,",
+     "s": "pop"
+    },
+    {
+     "at": "ten",
+     "s": "whoosh"
+    },
+    {
+     "at": "popular.",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "1956 METRIC LAW stamp thumps onto the counter on '1956'; the per tola tags bounce and 'the tola stayed' pill on 'stayed'; ten small 1 TOLA bars pop on 'ten' and merge into one 10 TOLA bar; 'one of the most popular' on 'popular'.",
+   "say": "Here's the twist: India passed a metric law in 1956. But the tola stayed, and ten tola bars are still among the most popular."
+  },
+  {
+   "type": "tola",
+   "mode": "check",
+   "title": "Check your gold",
+   "with": {
+    "who": "tally",
+    "expr": "confident",
+    "pose": "point"
+   },
+   "ten_cue": "ten",
+   "g_cue": "116.6",
+   "grams_cue": "grams",
+   "hold": 0.4,
+   "sfx": [
+    {
+     "at": "ten",
+     "s": "whoosh"
+    },
+    {
+     "at": "116.6",
+     "s": "pop"
+    },
+    {
+     "at": "grams",
+     "s": "ding"
+    }
+   ],
+   "visual_note": "A 10 TOLA bar drops onto a kitchen scale on 'ten'; the display counts up to 116.6 g on '116.6'; a receipt slip 'Weight in grams' with a tick slides in on 'grams'.",
+   "say": "So check yours: ten tolas should be about 116.6 grams. Ask for the weight in grams too."
+  },
+  {
+   "type": "end",
+   "line": "1 tola = 11.66 grams",
+   "cta": "Follow Tally for a new gold story every day",
+   "with": {
+    "who": "tally",
+    "expr": "happy",
+    "pose": "wave"
+   },
+   "sfx": [
+    {
+     "at": "Tally.",
+     "s": "coin"
+    },
+    {
+     "at": "golden.",
+     "s": "coin"
+    }
+   ],
+   "say": "I'm Tally. Stay curious, and stay golden."
+  }
+ ],
+ "caption": "Your tola of gold weighs exactly what an old silver coin did.\n\nThe tola takes its name from the Sanskrit for 'weighing'. It was once the weight of 100 small seeds, and its exact weight changed from place to place. The British East India Company issued a silver rupee of 180 grains, and that coin became the standard for the tola: today one tola is 180 grains, about 11.66 grams, exactly 3/8 of a troy ounce. Metric units officially replaced it in India from 1956, yet the tola is still a popular size for gold bars, it is used in Gulf gold souks, and the ten tola bar is one of the most popular.\n\nSave this for your next gold shop visit: 1 tola = 11.66 grams, 10 tola = about 116.6 grams. Ask for the weight in grams too.\n\nFollow for a new gold story every day.",
+ "hashtags": [
+  "#gold",
+  "#tola",
+  "#goldbar",
+  "#goldjewellery",
+  "#goldfacts",
+  "#jewelry"
+ ],
+ "link": "https://www.goldtallyinternational.com/guides/tola-to-grams/?utm_source=instagram&utm_medium=social&utm_campaign=tally-tola-coin-weight",
+ "sources": [
+  "Wikipedia, 'Tola (unit)' (opened by the builder 2026-12-28 via search then fetch): 'now standardised as 180 grains (11.6638038 grams) or exactly 3/8 troy ounce'; name 'derived from the Sanskrit' meaning 'weighing' or 'weight'; 'One tola was traditionally the weight of 100 Ratti (ruttee) seeds, and its exact weight varied according to locality'; the British East India Company 'issued a silver rupee coin of 180 troy grains, and this became the practical standard mass for the tola'; 'officially replaced by metric units since 1956' (footnote: Standards of Weights and Measures Act, 1956, No. 89 of 1956); popular for gold bullion bars with 'a ten tola bar being the most commonly traded'; 'used in most gold markets (bazars/souks) in the United Arab Emirates'. https://en.wikipedia.org/wiki/Tola_(unit)",
+  "StoneX Bullion glossary, 'Tola' (opened 2026-12-28): 'now standardised as 180 troy grains (11.663 8038 grams) or exactly 3/8 troy ounce'; 'still a popular denomination for gold bullion bars in India, Pakistan and Singapore'. https://stonexbullion.com/en/glossary/tola/",
+  "StoneX Bullion glossary, 'Tola bar' (opened 2026-12-28): 'The 10 Tola Gold Bar is one of the most popular with investors in countries like India and Pakistan.' https://stonexbullion.com/en/glossary/tola-bar/"
+ ],
+ "notes": "Built 2026-12-28 slot 4 (practical, D56/D94) from READY draft 2026-12-25-tola-silver-coin-weight.json (A36, checked by A39). Builder searched, then fetched Wikipedia Tola (unit) and both StoneX glossary pages; every voice line confirmed. Changes: scene 4 'But seeds aren't all the same' became 'But a tola wasn't the same everywhere' (sources say the weight varied by locality, not why); scene 7 'the ten tola bar is the most traded size' became 'ten tola bars are still among the most popular' (Wikipedia's 'most commonly traded' cites a 1970 book; StoneX today says 'one of the most popular'). Statement and rows cards replaced by new scene type tola (ask, seeds, towns, rupee, today, twist, check) and hook prop tolabal; generic coin, no real design."
+}
