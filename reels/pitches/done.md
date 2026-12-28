@@ -152,3 +152,4 @@
 - Tomb robbers confessed 3,000 years ago. We have their words (152.json, delivered 2026-12-28 slot 3)
 - 49 gold bars stolen from the Perth Mint. Confessions faked (153.json, delivered 2026-12-28 slot 9)
 - Your tola of gold weighs the same as an old silver coin (154.json, delivered 2026-12-28 slot 4)
+- IN PROGRESS 2026-12-28 slot 5: Robbers fled Tutankhamun's tomb and left their gold rings behind (155.json)

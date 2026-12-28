@@ -67,7 +67,7 @@ Added 2026-12-28 by A13: pitches 199 to 208, every source opened today (web fetc
 - Visuals: a torch in a dark pyramid and a glint of gold on a mummy on "stripped"; a papyrus scroll unrolling with the words appearing on "confessed"; the scroll tearing in two, one half flying to a New York skyline, the other sliding into a tiny statue on "cut in half".
 - Note: the trial was in year 16 of Ramesses IX, the robbery a few years earlier: say "about 3,100 years ago". The sentence actually carried out is not recorded: say "the punishment was death", not "he was impaled". Sources spell the name Amenpnufer, Amunpanefer or Amenpanefer: use "Amenpanefer" or just "one robber"; no opened page gives his trade.
 
-### 202. [crime] Robbers fled Tutankhamun's tomb and left their gold rings behind (added 2026-12-28) victim: gold
+### 202. [crime] Robbers fled Tutankhamun's tomb and left their gold rings behind (added 2026-12-28) victim: gold IN PROGRESS 2026-12-28 slot 5 (155.json)
 - Format: crime, ancient theft (Egypt), channel YT and IG. [crime]; victim: gold.
 - Hook: Robbers fled Tutankhamun's tomb and left their gold rings behind.
 - Story: a person (a tomb robber soon after Tut's burial), a want (small gold things he can carry), an obstacle (the guards and the tomb's officials), an ending (a knotted bundle of gold rings dropped and packed back into a box, found by Howard Carter 3,000 years later).
