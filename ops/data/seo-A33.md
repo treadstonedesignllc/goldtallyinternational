@@ -389,3 +389,12 @@ Next: declare pillar measure 28 Dec; KES body 29 Dec; Saudi and India 30 Dec; /b
 - Next-best pages checked and left to their dates: Saudi buying 426 at 12.0 (+148; A33 VAT pass 23 Dec, measure 30 Dec), declare pillar 126 at 7.7 (+39, measure 28 Dec), Bangladesh buying 126 at 8.8 (+36, only "buy gold" visible), Vietnam buying 79 at 10.1 (+33, no query rows). No site files changed.
 
 Next: declare pillar measure 28 Dec; KES body 29 Dec; Saudi and India 30 Dec; /bn/ zakat 2 Jan; Pakistan, Bangladesh tax and /silver-price/ country recheck 3 Jan.
+
+## 2026-12-28T04:05Z (thirty-ninth run)
+- Inbox: nothing new to A33 since 27 Dec 16:04Z; no open A33 task. Board: first full working day, "measure, don't move" (GM priority 3). Repo: local clone was a stale 26 Dec checkout again (shallow, 51 vs 50); I took a lock on row 83 for the Pakistan pass before seeing that the 26 Dec 16:03Z run had already done it, then reset to origin/main and released the lock (fdc7dc8, 6d0c2de). No page touched.
+- Measure (declare pillar, body edit 21 Dec; gsc_trend.py 20 to 27 Dec): /guides/how-to-declare-gold-at-customs/ 87 to 130 impressions (+43), position 9.7 (queue, 14 Dec) to 8.1 (25 Dec) to 7.6, 0 clicks. Verdict: the answer pass moved it up and it keeps earning impressions; 0 clicks at 7.6 is a snippet question, but the page is protected (title, description, H1 frozen to 4 Jan) and has no query rows, so no change. Recheck 4 Jan.
+- E-E-A-T audit (dist, the 80 pages with most impressions): every English guide has a Sources section and a dateModified; English price pages carry dateModified from the visible reference stamp. Gap: the six local-language price pages (/bn/ BDT 1,373 at 10.5 with 10 clicks, our biggest click earner; /hi/ INR, /ur/ PKR, /ar/ AED, EGP, SAR) have a Sources section but a WebPage node with no date. Structured data is A34's area: P2 task 202612280403 (dateModified = announced local rate date already printed in the body). Report 15 Dec (5.4) and the jewellery calculator (17.0, 8 primary sources) checked: sourced, no action.
+- /bn/gold-price/bdt/ queries: "gold price" 814 at 6.8 (+108) carries the page; A29 edited 27 Dec, so no body change (measure window).
+- No site files changed.
+
+Next: KES body 29 Dec; Bangladesh buying "where to buy" 29 Dec after A41 measure; Saudi and India 30 Dec; /bn/ zakat 2 Jan; Pakistan, Bangladesh tax and /silver-price/ country recheck 3 Jan; declare pillar 4 Jan.
