@@ -68,7 +68,7 @@ guide("how-to-sell-gold-bars", "How to Sell Gold Bars: Value Today and Where to 
 
 <h2>Where to sell a gold bar</h2>
 {tbl(["Buyer", "What to expect", "Before you go"], [list(b) for b in _sb_buyers], "Where to sell a gold bar")}
-<p>Whoever you sell to, compare each written offer with the gold value above. Country rules on identity checks and tax differ: see <a href="/guides/how-to-sell-gold-in-the-usa/">selling gold in the USA</a> and <a href="/guides/how-to-sell-gold-in-the-uk/">selling gold in the UK</a>.</p>
+<p>Whoever you sell to, compare each written offer with the gold value above. Country rules on identity checks and tax differ: see <a href="/guides/how-to-sell-gold-in-the-usa/">selling gold in the USA</a> and <a href="/guides/how-to-sell-gold-in-the-uk/">selling gold in the UK</a>. If you hold metal through a mint or bank certificate rather than a bar in your hand, see <a href="/guides/how-to-sell-a-gold-certificate/">how to sell a gold certificate</a>.</p>
 
 <h2>Step by step</h2>
 <ol>{"".join(f"<li><strong>{a}.</strong> {b}</li>" for a, b in _sb_steps)}</ol>

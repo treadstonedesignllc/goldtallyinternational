@@ -52,6 +52,18 @@ guide("how-to-buy-silver-vs-gold", "Gold or silver investment: how the two metal
 <p>Recent history shows how sharply silver can move. The Silver Institute reports that silver averaged $40.03 an ounce in 2025, up from $28.27 in 2024. It reached an all time high above $121 on 29 January 2026 and then fell 38% from peak to trough in a single day. Gold's average LBMA price in 2025 was $3,431.5 an ounce, according to the World Gold Council.</p>
 <p>A larger swing works in both directions: a holding can gain or lose more in a short time. Neither metal pays interest or dividends, so any result depends only on the price when you sell and on your costs. We do not forecast either price.</p>
 
+<h2>Which metal is easier to sell?</h2>
+<p><strong>Gold trades in a much larger and deeper market than silver, and costs less to trade in wholesale markets: the World Gold Council measured an average bid to ask spread of about 2 basis points (0.02%) for gold against about 9 basis points (0.09%) for silver.</strong> In its March 2026 report "Gold, the safe haven versus silver, the wildcard", the Council estimates gold held in financial form at about US$15 trillion, mostly physical bullion, and describes the silver market as considerably smaller. It also finds silver's price volatility to be roughly twice gold's.</p>
+{tbl(["Average daily trading volume, five years to February 2026", "Gold", "Silver"], [
+    ["Exchange traded funds", "US$2.3 billion", "US$0.7 billion"],
+    ["Futures", "US$55 billion", "US$11 billion"],
+    ["Over the counter (OTC) market", "US$97 billion", "US$13 billion"],
+    ["Average bid to ask spread, Feb 2025 to Feb 2026", "2.3 basis points", "9.3 basis points"],
+    ["Widest spread measured in that period", "11.0 basis points", "125.3 basis points"],
+], "Gold and silver market liquidity compared (World Gold Council data)")}
+<p>A basis point is one hundredth of one per cent. The spread figures come from one minute market data between 5 February 2025 and 17 February 2026, and show that silver's trading cost can widen sharply when the market is stressed. The Council also notes that silver trading surged in early 2026, with silver futures averaging about US$71 billion a day and silver ETFs about US$11.4 billion, so volumes vary a lot from year to year.</p>
+<p>These are wholesale and exchange figures. When you sell bars or coins to a shop or dealer, your cost is the gap between its selling price and its buy back price, which is usually far wider than the wholesale spread and differs for each metal and product. Ask for both prices before you pay, and see our guide on <a href="/guides/how-to-sell-gold-safely/">how to sell gold safely</a> for the steps.</p>
+
 <h2>What is the gold to silver ratio?</h2>
 <p>The gold to silver ratio is the number of ounces of silver that one ounce of gold would buy: the gold price per ounce divided by the silver price per ounce. At our <strong>example</strong> prices of {money(_gpo)} for gold and {money(_spo)} for silver, the ratio is {_ratio:.1f}. It changes every day: compare the live <a href="/gold-price/usd/">gold price</a> with the <a href="/silver-price/usd/">silver price per ounce in US dollars</a>, or see the <a href="/silver-price/">silver price today</a> in other currencies. The Silver Institute reports that it peaked at 107 to 1 in April 2025 and fell below 55 to 1 in December 2025. The ratio describes relative prices; it is not a signal that either metal is cheap or dear.</p>
 
@@ -88,14 +100,15 @@ guide("how-to-buy-silver-vs-gold", "Gold or silver investment: how the two metal
             ("Is silver or gold a better investment?", "Neither is better for everyone. Gold demand comes mainly from investors, jewellery and central banks; about 58% of silver demand in 2025 was industrial, and silver's price has swung more sharply. A licensed adviser can help with a personal decision."),
             ("Does the UK VAT exemption for investment gold cover silver?", "No. HMRC VAT Notice 701/21 exempts investment gold only. Check with HMRC how silver bars and coins are taxed before you compare prices."),
             ("What is the gold to silver ratio?", f"It is the gold price per ounce divided by the silver price per ounce. At our example prices of {money(_gpo)} and {money(_spo)} it is {_ratio:.1f}. The Silver Institute reports it peaked at 107 to 1 in April 2025 and fell below 55 to 1 in December 2025."),
-            ("What size is a Good Delivery silver bar?", "The LBMA specifies 1,000 troy ounces, plus or minus 10%, about 32 kg, at a minimum fineness of 999.0. A Good Delivery gold bar is 350 to 430 fine troy ounces at a minimum of 995.0.")],
+            ("Is silver harder to sell than gold?", "In wholesale markets, yes. The World Gold Council measured an average bid to ask spread of about 9 basis points for silver against about 2 for gold between February 2025 and February 2026, and gold trades far larger daily volumes. A dealer's buy back price for bars and coins is a separate figure, so ask for it before you pay.")],
       tools=[("/tools/gold-unit-converter/", "Unit Converter"), ("/gold-price/usd/", "Gold price in US dollars"), ("/gold-price/24k/", "24K gold price today")],
       keyfigs=[("Industrial share of silver demand, 2025", "About 58%"), ("Gold demand, 2025", "5,002.3 t"), ("Example gold to silver ratio", f"{_ratio:.1f}")],
-      howto=_sg_steps, date="2026-12-10", cat="howto",
+      howto=_sg_steps, date="2026-12-10", updated="2026-12-28", cat="howto",
       sources=[("HMRC: Gold imports and exports (VAT Notice 701/21)", "https://www.gov.uk/guidance/gold-acquisitions-imports-investments-and-vat-notice-70121"),
                ("Royal Society of Chemistry: Periodic table, gold", "https://periodic-table.rsc.org/element/79/gold"),
                ("Royal Society of Chemistry: Periodic table, silver", "https://periodic-table.rsc.org/element/47/silver"),
                ("Los Alamos National Laboratory: Periodic table, gold", "https://periodic.lanl.gov/79.shtml"),
                ("LBMA: Good Delivery technical specifications", "https://www.lbma.org.uk/publications/good-delivery-rules/technical-specifications"),
                ("The Silver Institute: World Silver Survey 2026 (April 2026)", "https://silverinstitute.org/wp-content/uploads/2026/04/World-Silver-Survey-2026.pdf"),
+               ("World Gold Council: Gold the safe haven versus silver the wildcard (March 2026), as published by the Perth Mint", "https://www.perthmint.com/globalassets/assets/documents/invest/gold-the-safe-haven-versus-silver-the-wildcard.pdf"),
                ("World Gold Council: Gold Demand Trends full year 2025 (29 January 2026)", "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-full-year-2025")])

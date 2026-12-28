@@ -198,6 +198,7 @@ Each line repeats the first statement of the live silver page: the value of pure
 - [Silver Price Today in Singapore: Per Ounce and Kilo](https://www.goldtallyinternational.com/silver-price/sgd/): Silver price today in Singapore dollars per troy ounce, gram and kilo, for 999 and 925 silver, with GST rules and the date and source of every figure.
 
 ## How-to guides
+- [How to Sell a Gold Certificate: Bullion and Old Paper Notes](https://www.goldtallyinternational.com/guides/how-to-sell-a-gold-certificate/): How to sell a gold certificate: bullion certificates from mints and banks, the fees, documents and payment times, and how old US paper notes are sold.
 - [How to Buy Gold in Kenya: Dealers, 16% VAT and NSE Gold ETF](https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-kenya/): How to buy gold in Kenya: licensed dealers, 16% VAT and the KES 5 million rule, ID checks under the AML law, the NewGold ETF on the NSE, and a worked example.
 - [How to Buy Gold in Oman: Stamps, 5% VAT and OMR 5,000 Rule](https://www.goldtallyinternational.com/guides/how-to-buy-gold-in-oman/): How to buy gold in Oman: the legal karats and stamp, 5% VAT on jewellery but not on 99% bars, ID checks, card payment from OMR 5,000, and a worked bill.
 - [How Gold Futures Work: Contracts, Margin and Risks](https://www.goldtallyinternational.com/guides/how-to-understand-gold-futures/): How gold futures work: contract sizes on COMEX and BSE, margin and daily settlement with a worked example, expiry, rolling, delivery, regulators and risks.
