@@ -242,3 +242,15 @@ Rejected 4 (files and entries deleted, ids in image_rejects.json; tools/pexels_i
 | bringing-gold-to-nepal | Pixabay 2719125 | church relic locket, religious object, not about gold travel | gold necklace pendant -> gold earrings |
 | bringing-gold-to-the-uk | Pixabay 974426 | seashell costume pendants | gold necklace and passport in suitcase -> gold ring |
 | leaving-saudi-arabia-with-gold | Pixabay 2669697 | sink plug chain in water, not gold | gold necklace jewellery -> gold bracelet jewelry |
+
+## Review 21, 2026-12-28T06:30Z
+New since review 20: 0 photos from the 27 Dec run (52065572691, "added 0, total 119", 36 guides "no photo"), 4 from today's run 52237577838 (06:12Z, commit f8f4366). Contact sheet of all 4 viewed.
+Before today's run: tools/pexels_images.py now reads up to 3 Pixabay pages per phrase, tries the next candidate after a cut-out, and logs hits and unused counts on "no photo". Log shows 500+ unused hits per phrase for all 36, so the word filter, not the pool, empties them; the next run also logs which filter words reject most (top 6 per phrase).
+Kept 1, alt written and alt_seen set: how-to-buy-gold-in-kenya (gold ring with a round red coral stone).
+Rejected 3 (files, 800 copies and entries deleted, ids in image_rejects.json; filter now blocks fish, goldfish, aquarium, underwater, koi, skull, skulls, crossbones, casket, carton, and "scale" no longer counts as the coin or bar a phrase asks for). f8f4366 is likely today's deploy commit, so the 3 photos may be live until the 29 Dec deploy.
+
+| Guide | Photo | Why | Query old -> new |
+|---|---|---|---|
+| what-is-585-gold | Pixabay 2100956 | 3D render of skull-studded rings, novelty prop look | plain gold ring -> gold rings jewelry |
+| bringing-gold-to-the-uk | Pixabay 4703986 | white metal diamond ring in a gilded picture-frame casket | gold ring -> gold chain necklace |
+| sovereign-gold-weight | Pixabay 5294918 | goldfish in an aquarium, an animal, no coin | gold coin scale -> gold coins |

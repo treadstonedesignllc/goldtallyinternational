@@ -93,7 +93,9 @@ BAD = {"woman", "women", "girl", "man", "men", "person", "people", "model", "fac
        "star of david", "jewish", "judaism", "larimar", "roof", "tiles", "yuan", "ingots", "drops", "water drops",
        # A14 review 20 (27 Dec): ship figurehead in Portsmouth, church relic locket, seashell pendants, sink plug chain
        "ship", "boat", "bow", "figurehead", "portsmouth", "relic", "holy", "saint", "church", "religion", "seashell",
-       "seashells", "shell", "shells", "beach", "plug", "fontaine", "sink"}
+       "seashells", "shell", "shells", "beach", "plug", "fontaine", "sink",
+       # A14 review 21 (28 Dec): goldfish for "gold coin scale" (fish scales), skull rings, diamond ring in a gilded casket
+       "fish", "goldfish", "aquarium", "underwater", "koi", "skull", "skulls", "crossbones", "casket", "carton"}
 # Photographers whose gold bars all carry one company's logo and slogan.
 BAD_USERS = {"global_intergold", "hamiltonleen", "motionstock",  # motionstock: 3D cash renders with currency signs
              "zlaťáky"}  # Czech dealer: bars with refiner logos (Heraeus) next to platinum bars
@@ -108,7 +110,8 @@ def ok_photo(text, q):
     if "gold" not in q.lower():  # city photo: the city named first in the phrase must be in the tags (A14, 24 Dec)
         first = (re.findall(r"[a-z]+", q.lower()) or [""])[0]
         return first in words
-    want = {x.rstrip("s") for x in re.findall(r"[a-z]+", q.lower()) if x in OBJECTS}  # A14 25 Dec: "gold coin" needs a coin
+    # A14 25 Dec: "gold coin" needs a coin. 28 Dec: "scale" never stands in for the coin or bar (a goldfish passed on its scales)
+    want = {x.rstrip("s") for x in re.findall(r"[a-z]+", q.lower()) if x in OBJECTS and x != "scale"}
     have = {x.rstrip("s") for x in words}
     if want and not want & have: return False
     return "gold" in words and bool(tags & OBJECTS or words & OBJECTS)
@@ -180,7 +183,13 @@ for slug, title, kind in guides:
             fresh = [p for p in cands if (SOURCE, p["id"]) not in used and p["by"].lower() not in BAD_USERS]
             pick = next((p for p in fresh
                          if ok_photo(p["tags"] + ", " + p["page"].rstrip("/").rsplit("/", 1)[-1].replace("-", " "), q)), None)
-            tally.append(f"{q!r} {len(cands)} hits {len(fresh)} unused")
+            hit = {}
+            for p in fresh:  # which filter words cost the most candidates (A14 28 Dec: 36 guides found nothing among 500+ unused hits)
+                t = p["tags"] + ", " + p["page"].rstrip("/").rsplit("/", 1)[-1].replace("-", " ")
+                for w in (set(re.findall(r"[a-z]+", t.lower())) | {x.strip().lower() for x in t.split(",")}) & BAD:
+                    hit[w] = hit.get(w, 0) + 1
+            top = ",".join(f"{w}:{n}" for w, n in sorted(hit.items(), key=lambda x: -x[1])[:6])
+            tally.append(f"{q!r} {len(cands)} hits {len(fresh)} unused [{top}]")
             if pick: break
         if not pick: break
         try:
