@@ -1,0 +1,29 @@
+{
+  "id": "sample-151",
+  "series": "tally",
+  "title": "A $20 gold coin sold for $18.9 million",
+  "caption": "This $20 gold coin sold for $18.9 million.\nIn 1933 the US Mint struck 445,500 twenty dollar gold coins, the 1933 Double Eagle, and released not one. All but two were ordered melted; those two went to the Smithsonian. Some were stolen from the Mint, and federal agents tracked down nine and destroyed them. One more surfaced in 1996 and, after a court settlement, became the only 1933 Double Eagle legal for private ownership. It sold for $7.59 million in 2002 and for $18,872,250 at Sotheby's on 8 June 2021, the most ever paid for a coin at auction.\nThe twist: in 2004 the family of the Philadelphia jeweller who had helped pass the stolen coins on produced ten more. In 2011 a jury ruled they belong to the United States. Same coin, same gold.\nSave this for the next time someone says a coin is only worth its face value. Which part of the story surprised you most?",
+  "hashtags": [
+    "#gold",
+    "#1933doubleeagle",
+    "#goldcoin",
+    "#coincollecting",
+    "#history"
+  ],
+  "link": "https://www.goldtallyinternational.com/guides/how-to-spot-fake-gold-coins/?utm_source=instagram&utm_medium=social&utm_campaign=tally-1933-double-eagle",
+  "slot_utc": null,
+  "sources": [
+    "Smithsonian Magazine, 11 Jun 2021, 'The World's Most Valuable Coin Sells at Auction for $18.9 Million' (opened via fetch for A46, 28 Dec 2026; stored copy of 27 Dec 2026): \"the U.S. Mint's director ordered the melting of all 1933 Double Eagles, which had been struck but never issued\"; \"Two specimens were given to the Smithsonian Institution.\"; Weitzman \"purchased the gold $20 coin for $7.59 million in 2002\"; \"the only legally privately owned 1933 Double Eagle known to survive today\"; sold at auction on June 8, 2021. https://www.smithsonianmag.com/smart-news/1933-double-eagle-sells-189-million-sets-world-record-most-valuable-coin-180977965/",
+    "Wikipedia, '1933 double eagle' (opened 28 Dec 2026; stored copy of 23 Nov 2026): \"445,500 specimens of this Saint-Gaudens double eagle were minted in 1933\"; \"none were officially circulated\"; \"all but two were ordered to be melted down\"; coins \"were stolen, possibly by the U.S. Mint cashier\"; investigation began March 1944, \"A ninth coin was recovered and destroyed in 1952\"; \"In 1996, a double eagle surfaced again\"; 2002 \"final sale price to $7,590,020.00\"; \"sold that day for $18,872,250\" (8 June 2021), \"the most expensive coin ever sold\"; ten surrendered September 2004 by the jeweller's daughter; \"On July 20, 2011, after a ten-day trial, a jury ruled unanimously in favor of the United States government\"; survivors: 2 Smithsonian, 10 Fort Knox, 1 private; face value $20. https://en.wikipedia.org/wiki/1933_double_eagle",
+    "CoinNews, 31 Jul 2026, 'U.S. Mint to Unite All 11 1933 $20 Double Eagles in Pittsburgh' (opened 28 Dec 2026): \"The Philadelphia Mint produced 445,500 Double Eagles dated 1933, but the $20 gold pieces were never released into circulation.\"; \"Other pieces left the Mint without authorization.\"; an investigation \"beginning in 1944 recovered nine of those coins over the next decade\"; \"It sold for $7.59 million in 2002\"; \"the only 1933 Double Eagle that may be privately owned\"; \"Ten more 1933 Double Eagles emerged in 2004\"; \"a jury ruled for the government in 2011.\" https://www.coinnews.net/2026/07/31/1933-double-eagles-pittsburgh/",
+    "US Mint press release, 28 Jul 2026, quoted by A45 in brief-2026-12-28.md (refused to the fetch tool for A46 this run): \"A 10th piece was recovered in 1996, with that case ending in a unique settlement\"; \"Ten more specimens surfaced in 2004, this time in the possession of the family of the Philadelphia jeweler who had facilitated the distribution of the stolen Double Eagles in the 1930s\"; they \"remain the property of the United States\". https://www.usmint.gov/news/press-releases/united-states-mint-to-display-11-1933-double-eagle-gold-coins-together-for-the-first-time",
+    "PCGS, 7 Feb 2022, quoted by A45 (refused to the fetch tool for A46 this run): \"sold for $18,872,250 on June 8, 2021, at a Sotheby's auction to become the world's most valuable coin ever sold at auction\"; \"Only one 1933 Saint-Gaudens Double Eagle is legal for private ownership\". https://www.pcgs.com/news/majestic-1933-saint-gaudens-double-eagle"
+  ],
+  "sfx_events": 43,
+  "video": "samples-151.mp4",
+  "cover": "samples-151-cover.jpg",
+  "duration": 39.83,
+  "voice": true,
+  "data_as_of": null,
+  "data_live": null
+}
