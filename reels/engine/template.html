@@ -23391,12 +23391,12 @@ function drawPerthmint(o, sc, lt) {
   const stamp = (e, t0, x, y, r) => { const q = eo(prog(lt, t0 - .12, .22)), sh = Math.max(0, 1 - Math.abs(lt - t0 - .07) / .3); e.setAttribute("opacity", clamp(q * 2, 0, 1).toFixed(2)); e.setAttribute("transform", "translate(" + x + " " + y + ") rotate(" + (r == null ? -8 : r) + ") scale(" + (2 - q + .1 * sh).toFixed(3) + ")"); return sh; };
   const qmark = (e, t0, x, y) => { const q = eb(prog(lt, t0 - .1, .4)); e.setAttribute("opacity", clamp(q * 1.6, 0, 1).toFixed(2)); e.setAttribute("transform", "translate(" + x + " " + y + ") scale(" + (.3 + .7 * q).toFixed(3) + ") rotate(" + (6 * Math.sin(lt * 4)).toFixed(2) + ")"); };
   if (o.mode === "order") {
-    const c0 = cueT(sc, sc.call_cue || "callers", .6), v0 = cueT(sc, sc.van_cue || "vans", c0 + 1.2), q0 = cueT(sc, sc.cheque_cue || "cheques", v0 + 1.4);
+    const c0 = cueT(sc, sc.call_cue || "callers", .6), v0 = cueT(sc, sc.van_cue || "vans", c0 + 1.2), q0 = cueT(sc, sc.cheque_cue || "building", v0 + 1.2);
     o.phones.forEach((e, k) => { const t = c0 - .2 + k * .25, q = eb(prog(lt, t, .3)), ring = lt > t && lt < v0 ? Math.sin(lt * 40 + k) : 0; e.innerHTML = pmPhone(ring); e.setAttribute("opacity", clamp(q * 1.6, 0, 1).toFixed(2)); e.setAttribute("transform", "translate(" + (580 + k * 130) + " " + (260 + (k % 2) * 20) + ") scale(" + (.3 + .45 * q).toFixed(3) + ")");
       o.waves[k].setAttribute("opacity", (lt > t && lt < v0 ? .5 + .5 * Math.abs(Math.sin(lt * 8 + k)) : 0).toFixed(2)); o.waves[k].setAttribute("transform", "translate(" + (580 + k * 130) + " " + (262 + (k % 2) * 20) + ") scale(.75)"); });
     popIn(o.tCall, eb(prog(lt, c0 - .1, .4)) * (1 - eo(prog(lt, v0 - .3, .3))), 700, 160);
     o.vans.forEach((e, k) => { const t = v0 - .4 + k * .35, q = eo(prog(lt, t, .9)); e.innerHTML = pmVan(o.n, q > 0 && q < 1 ? lt : 0); e.setAttribute("transform", "translate(" + (1180 - (700 - k * 210) * q).toFixed(1) + " " + (640 + k * 0) + ") scale(" + (.62 - k * .0) + ")"); });
-    o.guards.forEach((e, k) => { const t = q0 - .3 + k * .15; pop(e, t, 300 + k * 180, 570, 0, .8); });
+    o.guards.forEach((e, k) => { const t = v0 + .9 + k * .3; pop(e, t, 300 + k * 180, 570, 0, .8); });
     popIn(o.tChq, eb(prog(lt, q0 - .1, .4)), 468, 300);
     return;
   }
@@ -23429,7 +23429,7 @@ function drawPerthmint(o, sc, lt) {
   }
   if (o.mode === "jail") {
     const c0 = cueT(sc, sc.conf_cue || "confessed", 1.2), j0 = cueT(sc, sc.jail_cue || "jailed", c0 + 1.2);
-    const yrs = [cueT(sc, "twenty", j0 + .8), cueT(sc, "sixteen", j0 + 1.6), cueT(sc, "twelve", j0 + 2.4)];
+    const yrs = [cueT(sc, "Ray", j0 + .8), cueT(sc, "Peter", j0 + 1.6), cueT(sc, "Brian", j0 + 2.4)];
     const pq = eo(prog(lt, .1, Math.max(.6, c0 - .2)));
     const out = eo(prog(lt, j0 - .3, .5));
     o.paper.setAttribute("transform", "translate(" + (468 + 380 * (1 - pq)).toFixed(1) + " " + (400 + 380 * out).toFixed(1) + ") rotate(" + (-6 + 6 * pq).toFixed(1) + ") scale(.95)");
@@ -23457,7 +23457,7 @@ function drawPerthmint(o, sc, lt) {
     const y0 = cueT(sc, sc.year_cue || "2002", .1), r0 = cueT(sc, sc.who_cue || "retired", y0 + .7), a0 = cueT(sc, sc.aff_cue || "affidavit", r0 + 1), c0 = cueT(sc, sc.conf_cue || "confessions", a0 + .6), u0 = cueT(sc, sc.up_cue || "up", c0 + 1.4);
     popIn(o.tWho, eb(prog(lt, r0 - .1, .4)), 700, 170);
     const aq = eo(prog(lt, r0 - .3, .7));
-    o.aff.setAttribute("transform", "translate(600 " + (430 + 400 * (1 - aq)).toFixed(1) + ") rotate(3)");
+    o.aff.setAttribute("opacity", clamp(aq * 2, 0, 1).toFixed(2)); o.aff.setAttribute("transform", "translate(600 " + (430 + 400 * (1 - aq)).toFixed(1) + ") rotate(3)");
     const sq = clamp(prog(lt, a0 - .1, .9), 0, 1);
     o.sig.setAttribute("stroke-dasharray", "400"); o.sig.setAttribute("stroke-dashoffset", (400 * (1 - sq)).toFixed(1));
     const px = 600 - 90 + 170 * sq, py = 430 + 140 + 8 * Math.sin(lt * 30) * (sq > 0 && sq < 1 ? 1 : 0);
