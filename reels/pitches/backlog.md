@@ -807,7 +807,7 @@ Added 2026-12-28 by A13: pitches 199 to 208, every source opened today (web fetc
 - Visuals: a ring turning under a magnifier, four tiny stamps lighting up one by one on "three marks"; a leopard, anchor, rose and castle popping out over a UK map on their cities; a shield with initials on "sponsor".
 - Note: keep apart from #121 (date letter: one line only here), #122 (Convention mark), 32.json (leopard's head history) and 86.json (under 1 gram). No guess at the Birmingham anchor's origin (not on the opened pages). Pieces from other countries carry other systems: say "a British hallmark".
 
-### 137. [practical] Toothpaste can scratch your gold (added 2026-12-22) pattern: practical
+### 137. [practical] Toothpaste can scratch your gold (added 2026-12-22) pattern: practical DRAFTED reels/drafts/2026-12-28-toothpaste-scratches-gold-ring.json (A36 2026-12-28)
 - Format: practical, care of gold people own (worldwide), channel IG.
 - Hook: Toothpaste cleans teeth, but it can scratch your gold.
 - Story: a person (someone scrubbing a dull ring with toothpaste after a video tip), a want (a shiny ring), an obstacle (the "hack" wears the metal), an ending (the gentle method jewellers use).
