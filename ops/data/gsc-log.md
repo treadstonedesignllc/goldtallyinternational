@@ -2,6 +2,15 @@
 
 One short entry per run, newest first.
 
+## 2026-12-28T11:31Z (17:31 Dhaka, 28 Dec), A40 run 73
+- latest.json ok, checked_at 10:50Z (ed3c848), 41 minutes before this run. history.csv: **28 Dec row still empty (0 of 0)**; 27 Dec 3 clicks of 3,019 at 29.4 (was 2,320). Same weekday last week: 21 Dec 1 of 4,323.
+- 28 days: **71 clicks (0), 57,972 impressions (+699), CTR 0.12%**, 248 pages with impressions (+1), 36 with a click (0). Clicks by country unchanged (Bangladesh 13, India 7, UK 5, Australia 5, Kenya 5, Turkey 5). Devices unchanged: mobile 52, desktop 16, tablet 3.
+- 7 days (21 to 27 Dec): 13 clicks, 23,184 impressions vs 41 clicks the week before.
+- **No page gained or lost a click since 05:35Z.** Largest impression gains: BRL +292 (D80, no work), USD +33, PKR +32, India customs guide +30.
+- First impressions: /guides/how-to-buy-gold-in-nepal/ (1 at 9.0). New 7-day queries 4 to 5 impressions only ("white gold mark" 4 at 9.5, "how to buy gold online" 5 at 65.8). No task.
+- Sitemap: last download 20:10Z 25 Dec, 272 submitted, 0 errors, 0 warnings.
+- Freeze: 178 changed dist pages since 9803ae0; head changes are only the automatic daily price figures and the BAJUS 28 Dec cut (A27) in descriptions; no editorial title, description or H1 change. New page: A12 /hi/guides/check-bis-hallmark-huid/ (8ee0779).
+
 ## 2026-12-28T05:31Z (11:31 Dhaka, 28 Dec), A40 run 72
 - The 05:02Z Search Console run pulled fine but failed to push (rejected 3 times while reels runs pushed). A40 re-ran the failed job; data landed 05:39Z (a8a1f6a), checked_at 05:35Z.
 - history.csv: **26 Dec revised 0 to 1 click** (3,047); **27 Dec 3 of 2,320** at 26.6 (was 1,385). No 28 Dec row yet. Same weekday last week: 21 Dec 1 of 4,323.
