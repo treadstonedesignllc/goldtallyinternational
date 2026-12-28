@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "checked_at": "2026-12-27T10:35Z",
+ "checked_at": "2026-12-28T05:35Z",
  "note": "Read-only URL Inspection (index status only). List: ops/data/gsc/inspect-urls.txt.",
  "results": [
   {
@@ -14,9 +14,7 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": [
-    "https://www.goldtallyinternational.com/sitemap.xml"
-   ]
+   "sitemap": null
   },
   {
    "url": "/hi/gold-price/inr/",
@@ -29,7 +27,9 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": null
+   "sitemap": [
+    "https://www.goldtallyinternational.com/sitemap.xml"
+   ]
   },
   {
    "url": "/bn/gold-price/bdt/",
@@ -42,9 +42,7 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": [
-    "https://www.goldtallyinternational.com/sitemap.xml"
-   ]
+   "sitemap": null
   },
   {
    "url": "/ar/gold-price/egp/",
@@ -57,9 +55,7 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": [
-    "https://www.goldtallyinternational.com/sitemap.xml"
-   ]
+   "sitemap": null
   },
   {
    "url": "/ar/gold-price/sar/",
@@ -130,9 +126,7 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": [
-    "https://www.goldtallyinternational.com/sitemap.xml"
-   ]
+   "sitemap": null
   },
   {
    "url": "/guides/bringing-gold-to-sri-lanka/",
@@ -145,9 +139,7 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": [
-    "https://www.goldtallyinternational.com/sitemap.xml"
-   ]
+   "sitemap": null
   },
   {
    "url": "/guides/bringing-gold-to-the-philippines/",
@@ -205,7 +197,9 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": null
+   "sitemap": [
+    "https://www.goldtallyinternational.com/sitemap.xml"
+   ]
   },
   {
    "url": "/guides/how-to-store-gold-in-a-bank-locker/",
@@ -218,9 +212,7 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": [
-    "https://www.goldtallyinternational.com/sitemap.xml"
-   ]
+   "sitemap": null
   },
   {
    "url": "/guides/bringing-gold-to-kenya/",
@@ -246,7 +238,9 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": null
+   "sitemap": [
+    "https://www.goldtallyinternational.com/sitemap.xml"
+   ]
   },
   {
    "url": "/",
@@ -270,13 +264,11 @@
    "indexingState": "INDEXING_ALLOWED",
    "googleCanonical": "https://www.goldtallyinternational.com/guides/",
    "userCanonical": "https://www.goldtallyinternational.com/guides/",
-   "lastCrawlTime": "2026-12-26T11:08:28Z",
+   "lastCrawlTime": "2026-12-27T12:29:44Z",
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": [
-    "https://www.goldtallyinternational.com/sitemap.xml"
-   ]
+   "sitemap": null
   },
   {
    "url": "/gold-price/",
@@ -289,7 +281,9 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": null
+   "sitemap": [
+    "https://www.goldtallyinternational.com/sitemap.xml"
+   ]
   },
   {
    "url": "/gold-price/php/",
@@ -343,7 +337,9 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": null
+   "sitemap": [
+    "https://www.goldtallyinternational.com/sitemap.xml"
+   ]
   },
   {
    "url": "/guides/gold-rate-in-nairobi-today/",
@@ -356,7 +352,9 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": null
+   "sitemap": [
+    "https://www.goldtallyinternational.com/sitemap.xml"
+   ]
   },
   {
    "url": "/guides/gold-rate-in-colombo-today/",
@@ -369,7 +367,9 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": null
+   "sitemap": [
+    "https://www.goldtallyinternational.com/sitemap.xml"
+   ]
   },
   {
    "url": "/guides/how-to-buy-gold-in-sri-lanka/",
@@ -382,7 +382,9 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": null
+   "sitemap": [
+    "https://www.goldtallyinternational.com/sitemap.xml"
+   ]
   },
   {
    "url": "/guides/leaving-qatar-with-gold/",
@@ -455,19 +457,21 @@
    "crawledAs": "MOBILE",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "sitemap": null
+   "sitemap": [
+    "https://www.goldtallyinternational.com/sitemap.xml"
+   ]
   },
   {
    "url": "/guides/gold-rate-in-lagos-today/",
-   "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED",
-   "googleCanonical": null,
-   "userCanonical": null,
-   "lastCrawlTime": null,
-   "crawledAs": null,
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "indexingState": "INDEXING_ALLOWED",
+   "googleCanonical": "https://www.goldtallyinternational.com/guides/gold-rate-in-lagos-today/",
+   "userCanonical": "https://www.goldtallyinternational.com/guides/gold-rate-in-lagos-today/",
+   "lastCrawlTime": "2026-12-27T16:12:38Z",
+   "crawledAs": "MOBILE",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
    "sitemap": null
   },
   {
